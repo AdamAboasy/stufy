@@ -1,0 +1,165 @@
+import React from 'react';
+import { BookOpen } from 'lucide-react';
+import {
+  BAC_SPECS,
+  BAC_TRACKS,
+  LANG_TRACKS,
+  SECOND_LANGUAGES,
+  STREAMS_BY_STAGE,
+  asksSecondLanguage,
+  isSecondaryTrackStage,
+  patchPath,
+  requiredQuestions,
+  systemOptions,
+  type ChoiceOption,
+  type PathDraft
+} from '../../data/academicPath';
+
+const ChoiceGrid: React.FC<{
+  options: ChoiceOption[];
+  value?: string;
+  onChange: (v: string) => void;
+  isArabic: boolean;
+  cols?: string;
+}> = ({ options, value, onChange, isArabic, cols = 'grid-cols-2' }) => (
+  <div className={`grid gap-2 ${cols}`}>
+    {options.map(o => (
+      <button
+        key={o.v}
+        type="button"
+        onClick={() => onChange(o.v)}
+        className={`py-3 rounded-xl text-xs sm:text-sm font-bold border transition-colors ${
+          value === o.v
+            ? 'bg-brand-blue/20 text-brand-blue-electric border-brand-blue/50'
+            : 'bg-slate-950 text-slate-400 border-slate-800 hover:border-slate-700'
+        }`}
+      >
+        {isArabic ? o.ar : o.en}
+      </button>
+    ))}
+  </div>
+);
+
+const Label: React.FC<{ children: React.ReactNode }> = ({ children }) => (
+  <label className="block text-xs font-semibold text-slate-300 mb-1.5">{children}</label>
+);
+
+interface PathQuestionsProps {
+  stageId: string;
+  value: PathDraft;
+  onChange: (next: PathDraft) => void;
+  isArabic: boolean;
+  /** إخفاء العنوان (لما الصفحة بتعرض عنوانها) */
+  hideHeader?: boolean;
+}
+
+/** أسئلة المسار الدراسي — نفس الكومبوننت في التسجيل والإعدادات */
+export const PathQuestions: React.FC<PathQuestionsProps> = ({
+  stageId,
+  value,
+  onChange,
+  isArabic,
+  hideHeader
+}) => {
+  const shown = requiredQuestions(stageId, value);
+  const patch = (p: PathDraft) => onChange(patchPath(stageId, value, p));
+  const secondary = isSecondaryTrackStage(stageId);
+
+  return (
+    <div className="space-y-4">
+      {!hideHeader && (
+        <div className="flex items-center gap-2">
+          <div className="p-2 rounded-xl bg-brand-blue/15 text-brand-blue-electric border border-brand-blue/25">
+            <BookOpen className="w-4 h-4" />
+          </div>
+          <div>
+            <h3 className="text-sm font-bold text-white">{isArabic ? 'المسار الدراسي' : 'Academic path'}</h3>
+            <p className="text-[10px] text-slate-500">
+              {isArabic
+                ? 'أسئلة بتظبط المنهج والمواد على مسارك'
+                : 'Questions that tailor your curriculum to your track'}
+            </p>
+          </div>
+        </div>
+      )}
+
+      <div>
+        <Label>{isArabic ? 'هل أنت لغات ولا عربي؟' : 'Languages or Arabic?'}</Label>
+        <ChoiceGrid
+          options={LANG_TRACKS}
+          value={value.languageTrack}
+          onChange={v => patch({ languageTrack: v as PathDraft['languageTrack'] })}
+          isArabic={isArabic}
+        />
+      </div>
+
+      <div>
+        <Label>{isArabic ? 'النظام الدراسي' : 'Education system'}</Label>
+        <ChoiceGrid
+          options={systemOptions(stageId)}
+          value={value.system}
+          onChange={v => patch({ system: v as PathDraft['system'] })}
+          isArabic={isArabic}
+          cols={secondary ? 'grid-cols-3' : 'grid-cols-2'}
+        />
+      </div>
+
+      {shown.includes('generalStream') && (
+        <div>
+          <Label>{isArabic ? 'الشعبة (عام)' : 'Stream (General)'}</Label>
+          <ChoiceGrid
+            options={STREAMS_BY_STAGE[stageId] || []}
+            value={value.generalStream}
+            onChange={v => patch({ generalStream: v as PathDraft['generalStream'] })}
+            isArabic={isArabic}
+            cols={stageId === 'sec-3' ? 'grid-cols-3' : 'grid-cols-2'}
+          />
+        </div>
+      )}
+
+      {shown.includes('bacTrack') && (
+        <div>
+          <Label>{isArabic ? 'مسار البكالوريا' : 'Baccalaureate track'}</Label>
+          <ChoiceGrid
+            options={BAC_TRACKS}
+            value={value.bacTrack}
+            onChange={v => patch({ bacTrack: v as PathDraft['bacTrack'] })}
+            isArabic={isArabic}
+          />
+        </div>
+      )}
+
+      {shown.includes('bacSpecialization') && value.bacTrack && (
+        <div>
+          <Label>{isArabic ? 'مادة التخصص' : 'Specialization subject'}</Label>
+          <ChoiceGrid
+            options={BAC_SPECS[value.bacTrack] || []}
+            value={value.bacSpecialization}
+            onChange={v => patch({ bacSpecialization: v })}
+            isArabic={isArabic}
+          />
+        </div>
+      )}
+
+      {asksSecondLanguage(stageId) && (
+        <div>
+          <Label>{isArabic ? 'لغتك التانية' : 'Your second language'}</Label>
+          <ChoiceGrid
+            options={SECOND_LANGUAGES}
+            value={value.secondLanguage}
+            onChange={v => patch({ secondLanguage: v })}
+            isArabic={isArabic}
+            cols="grid-cols-2 sm:grid-cols-3"
+          />
+          {value.bacSpecialization === 'second-language' && (
+            <p className="mt-1.5 text-[10px] text-slate-500">
+              {isArabic
+                ? 'تخصصك لغة تانية، فاللغة اللي هتختارها هنا هي مادة تخصصك.'
+                : 'Your specialization is the second language — this choice is that subject.'}
+            </p>
+          )}
+        </div>
+      )}
+    </div>
+  );
+};

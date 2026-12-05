@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { Student, AuditLog, ViewTab, UserRole, GeneratedActivationCode, SubscriptionPlan, Gender, GeneratedPlan, StudyProfile } from './types';
+import { Student, AuditLog, ViewTab, UserRole, GeneratedActivationCode, SubscriptionPlan, Gender, GeneratedPlan, StudyProfile, AcademicPath } from './types';
 import { findAcademicStage } from './data/academicStages';
 import { Logo } from './components/brand/Logo';
 import { StudentMonitoring } from './components/admin/StudentMonitoring';
@@ -412,6 +412,7 @@ export const App: React.FC = () => {
     password: string;
     activationCode: string;
     stage?: string;
+    academicPath?: AcademicPath;
     gender?: Gender;
     phoneNumber?: string;
   }): Promise<{ success: boolean; error?: string }> => {
@@ -520,6 +521,7 @@ export const App: React.FC = () => {
       academicYearAr: findAcademicStage(data.stage)?.labelAr || 'الصف الثالث الثانوي',
       // السنة اللي اختارها وقت التسجيل — بيبدأ منها المنهج (ويقدر يغيّرها في الإعداد)
       curriculumStageId: findAcademicStage(data.stage)?.id || 'sec-3',
+      academicPath: data.academicPath,
       studyProfile: null,
       status: 'Active',
       subscriptionPlan: plan,

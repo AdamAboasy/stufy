@@ -200,6 +200,11 @@ export interface GeneratedPlan {
   rounds: RevisionRound[];
   /** السنة الدراسية اللي الخطة مبنية على منهجها */
   stageId?: string;
+  /** دروس مدخلتش الجدول لأن الوقت مش كافي (لازم يتعالج بتقليل المواد/زيادة الساعات) */
+  unscheduledLessons?: number;
+  /** تحذير واقعي بيتعرض للطالب لو الجدول مضغوط أو ناقص */
+  warningAr?: string;
+  warningEn?: string;
 }
 
 export interface ActivationHistoryItem {

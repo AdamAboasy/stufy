@@ -1,7 +1,8 @@
 import React, { useMemo, useState } from 'react';
 import { GeneratedPlan, Student, StudyProfile } from '../../types';
 import { ACADEMIC_STAGES } from '../../data/academicStages';
-import { getStageCurriculum, totalLessons } from '../../data/curriculum';
+import { totalLessons } from '../../data/curriculum';
+import { buildPathCurriculum } from '../../data/pathCurriculum';
 import {
   buildCurriculumPlan,
   checkCurriculumFeasibility,
@@ -78,7 +79,10 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
   const [routineNotes, setRoutineNotes] = useState('');
   const [error, setError] = useState<string | null>(null);
 
-  const curriculum = useMemo(() => getStageCurriculum(stageId), [stageId]);
+  const curriculum = useMemo(
+    () => buildPathCurriculum({ stageId, path: student.academicPath }),
+    [stageId, student.academicPath]
+  );
   const selectedSubjects = useMemo(
     () => (subjectIds.length > 0 ? subjectIds : curriculum?.subjects.map(s => s.id) || []),
     [subjectIds, curriculum]
@@ -212,7 +216,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                   {ACADEMIC_STAGES.map(stage => {
-                    const stageCurriculum = getStageCurriculum(stage.id);
+                    const stageCurriculum = buildPathCurriculum({ stageId: stage.id, path: student.academicPath });
                     const selected = stageId === stage.id;
                     return (
                       <button
