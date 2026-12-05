@@ -24,6 +24,10 @@ export interface CurriculumSubject {
   id: string;
   name: string;
   nameAr: string;
+  /** زمن الدرس الواحد بالدقيقة (فهم + تمرين) — بيستخدمه محرك الخطة */
+  minutesPerLesson?: number;
+  /** هل عناوين المادة دي موثّقة من مصدر رسمي؟ (false = تقدير هيكلي) */
+  verified?: boolean;
   /** عدد الأبواب — بيتحسب تلقائياً من chapters */
   chapters: CurriculumChapter[];
 }
@@ -35,6 +39,9 @@ export interface StageCurriculum {
   /** ساعات مقترحة أسبوعياً لكل مادة */
   weeklyHours: number;
   subjects: CurriculumSubject[];
+  /** ملاحظة مصدر المنهج بتتعرض للطالب */
+  sourceNoteAr?: string;
+  sourceNoteEn?: string;
 }
 
 interface RawChapter {
@@ -54,6 +61,30 @@ interface RawStage {
   weeklyHours: number;
   subjects: RawSubject[];
 }
+
+/** زمن الدرس الواحد لكل مادة (دقيقة): مادة حسابية/علمية أطول من حفظ/قراءة */
+export const MINUTES_PER_LESSON: Record<string, number> = {
+  math: 55, physics: 55, chemistry: 50, science: 45, biology: 45, geology: 40,
+  arabic: 40, english: 40, social: 40, history: 40, geography: 40, psychology: 40,
+  statistics: 45, programming: 50, accounting: 45, 'business-admin': 45, economics: 45,
+  'second-language': 35
+};
+export const minutesPerLessonFor = (subjectId: string): number => MINUTES_PER_LESSON[subjectId] || 45;
+
+/**
+ * عدد الدروس (جلسات المذاكرة) داخل الباب — تقدير واقعي:
+ * - عنوان زي "Unit 1–4" بيمثّل 4 وحدات × 3 دروس.
+ * - غير كده حسب المادة (باب الجبر مثلاً ≈ 8 دروس مش 3).
+ */
+export const estimateLessons = (subjectId: string, titleEn: string): number => {
+  const range = titleEn.match(/Unit\s*(\d+)\s*[–-]\s*(\d+)/i);
+  if (range) return Math.max(1, (Number(range[2]) - Number(range[1]) + 1) * 3);
+  const base: Record<string, number> = {
+    math: 8, physics: 7, chemistry: 7, biology: 6, science: 7, geology: 6, arabic: 6,
+    social: 6, english: 5, general: 6
+  };
+  return base[subjectId] ?? 6;
+};
 
 const ch = (titleAr: string, titleEn: string, lessons = 3): RawChapter => ({
   titleAr,
@@ -158,15 +189,19 @@ export const STAGE_CURRICULUM: Record<string, StageCurriculum> = Object.fromEntr
         labelAr: labels.ar,
         labelEn: labels.en,
         weeklyHours: data.weeklyHours,
+        sourceNoteAr: 'هيكل المنهج تقديري (أبواب عامة) — يتحدّث لما نراجعه على كتاب الوزارة.',
+        sourceNoteEn: 'Curriculum structure is an estimate (general chapters) until verified against the ministry book.',
         subjects: data.subjects.map(subject => ({
           id: subject.id,
           name: subject.name,
           nameAr: subject.nameAr,
+          minutesPerLesson: minutesPerLessonFor(subject.id),
+          verified: false,
           chapters: subject.chapters.map((chapter, index) => ({
             id: `${stageId}-${subject.id}-ch-${index + 1}`,
             titleAr: chapter.titleAr,
             titleEn: chapter.titleEn,
-            lessons: chapter.lessons
+            lessons: estimateLessons(subject.id, chapter.titleEn)
           }))
         }))
       }

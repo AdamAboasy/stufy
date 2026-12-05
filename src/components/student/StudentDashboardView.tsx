@@ -2,8 +2,9 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { GeneratedPlan, Student, StudyProfile, StudySession } from '../../types';
 import { Logo } from '../brand/Logo';
 import { StudySetupWizard } from './StudySetupWizard';
-import { getStageCurriculum } from '../../data/curriculum';
+import { buildPathCurriculum } from '../../data/pathCurriculum';
 import { StudentSettings } from './StudentSettings';
+import { MinistryLinks } from './MinistryLinks';
 import { formatDateAr, planProgressPercent } from '../../lib/planEngine';
 import {
   Flame,
@@ -73,7 +74,10 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
 }) => {
   const [activeSubTab, setActiveSubTab] = useState<SubTab>('home');
   const [showBuilder, setShowBuilder] = useState(false);
-  const curriculum = getStageCurriculum(student.curriculumStageId);
+  const curriculum = buildPathCurriculum({
+    stageId: student.curriculumStageId,
+    path: student.academicPath
+  });
   const [menuOpen, setMenuOpen] = useState(false);
   const [saveNote, setSaveNote] = useState<string | null>(null);
 
@@ -560,12 +564,19 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                 </div>
               </div>
             )}
+
+            <MinistryLinks isArabic={isArabic} />
           </div>
         )}
 
         {/* ---------- PLAN ---------- */}
         {activeSubTab === 'plan' && (
           <div className="space-y-4">
+            {plan && (plan.warningAr || plan.warningEn) && (
+              <div className="rounded-2xl border border-amber-500/30 bg-amber-950/30 px-4 py-3 text-xs text-amber-200 font-semibold">
+                {isArabic ? plan.warningAr : plan.warningEn}
+              </div>
+            )}
             {!plan ? (
               <div className="glass-panel rounded-3xl border border-slate-800 p-8 text-center space-y-3">
                 <Calendar className="w-10 h-10 text-slate-600 mx-auto" />
@@ -734,7 +745,17 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                       {curriculum.subjects.reduce((sum, sub) => sum + sub.chapters.length, 0)}{' '}
                       {isArabic ? 'باب' : 'topics'}
                     </span>
+                    {student.academicPath?.languageTrack === 'languages' && (
+                      <span className="text-[10px] px-2 py-0.5 rounded-full bg-slate-900 text-slate-300 border border-slate-700 font-bold">
+                        {isArabic ? 'المواد العلمية بالإنجليزي' : 'Science subjects in English'}
+                      </span>
+                    )}
                   </div>
+                  {(curriculum.sourceNoteAr || curriculum.sourceNoteEn) && (
+                    <p className="text-[10px] text-slate-500 leading-relaxed">
+                      {isArabic ? curriculum.sourceNoteAr : curriculum.sourceNoteEn}
+                    </p>
+                  )}
                   {student.studyProfile?.routineNotes && (
                     <p className="text-[11px] text-slate-400 leading-relaxed">
                       {isArabic ? 'طريقة مذاكرتك: ' : 'Your routine: '}

@@ -1,8 +1,16 @@
 import React, { useState } from 'react';
 import { Logo } from '../brand/Logo';
 import { WhatsAppButton } from '../whatsapp/WhatsAppButton';
-import { UserRole, GeneratedActivationCode, Gender } from '../../types';
+import { UserRole, GeneratedActivationCode, Gender, AcademicPath } from '../../types';
 import { ACADEMIC_STAGES } from '../../data/academicStages';
+import {
+  QUESTION_ERRORS,
+  finalizePath,
+  firstMissingQuestion,
+  sanitizePath,
+  type PathDraft
+} from '../../data/academicPath';
+import { PathQuestions } from '../student/PathQuestions';
 import { 
   Lock, 
   Mail, 
@@ -38,6 +46,7 @@ export interface LoginPageProps {
     password: string;
     activationCode: string;
     stage?: string;
+    academicPath?: AcademicPath;
     gender?: Gender;
     phoneNumber?: string;
   }) => Promise<{ success: boolean; error?: string }>;
@@ -65,6 +74,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   const [activationCode, setActivationCode] = useState('');
   const [phoneNumber, setPhoneNumber] = useState('');
   const [stage, setStage] = useState('');
+  const [path, setPath] = useState<PathDraft>({});
   const [gender, setGender] = useState<Gender | ''>('');
   const [showPassword, setShowPassword] = useState(false);
   
@@ -150,6 +160,14 @@ export const LoginPage: React.FC<LoginPageProps> = ({
           return;
         }
 
+        const missingQuestion = firstMissingQuestion(stage, path);
+        const academicPath = finalizePath(stage, path);
+        if (missingQuestion || !academicPath) {
+          const msg = QUESTION_ERRORS[missingQuestion || 'languageTrack'];
+          setErrorMessage(isArabic ? msg.ar : msg.en);
+          return;
+        }
+
         if (!gender) {
           setErrorMessage(isArabic ? 'يرجى تحديد الجنس (ذكر / أنثى).' : 'Please select your gender.');
           return;
@@ -172,6 +190,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
           password,
           activationCode: cleanCode,
           stage,
+          academicPath,
           gender: gender as Gender,
           phoneNumber: cleanPhone
         });
@@ -432,7 +451,10 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                   <select
                     required
                     value={stage}
-                    onChange={(e) => setStage(e.target.value)}
+                    onChange={(e) => {
+                      setStage(e.target.value);
+                      setPath(prev => sanitizePath(e.target.value, prev));
+                    }}
                     className="w-full appearance-none px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-700 focus:border-brand-blue-electric text-white text-xs pl-10 rtl:pl-4 rtl:pr-10"
                   >
                     <option value="">{isArabic ? 'اختر مرحلتك الدراسية...' : 'Select your stage...'}</option>
@@ -444,6 +466,13 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                   </select>
                   <GraduationCap className="w-4 h-4 text-slate-400 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5 pointer-events-none" />
                 </div>
+              </div>
+            )}
+
+            {/* Academic path questions (Register Mode Only) */}
+            {role === 'STUDENT' && studentAuthMode === 'register' && stage && (
+              <div className="p-3 rounded-2xl bg-slate-900/60 border border-slate-800">
+                <PathQuestions stageId={stage} value={path} onChange={setPath} isArabic={isArabic} />
               </div>
             )}
 
