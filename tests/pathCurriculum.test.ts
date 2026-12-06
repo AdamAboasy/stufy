@@ -51,3 +51,15 @@ test('arabic track keeps Arabic names', () => {
   const c = buildPathCurriculum({ stageId: 'prep-1', path: { languageTrack: 'arabic', system: 'general', secondLanguage: 'french' } })!;
   assert.equal(c.subjects.find(s => s.id === 'math')!.nameAr, 'الرياضيات');
 });
+
+test('prep-3 term 1 is verified from the ministry books TOCs', async () => {
+  const { buildPathCurriculum } = await import('../src/data/pathCurriculum.ts');
+  const c = buildPathCurriculum({ stageId: 'prep-3' });
+  assert.ok(c);
+  assert.equal(c!.subjects.length, 5);
+  assert.ok(c!.subjects.every(s => s.verified));
+  const science = c!.subjects.find(s => s.id === 'science')!;
+  assert.deepEqual(science.chapters.map(x => x.lessons), [4, 3, 4, 2]);
+  const social = c!.subjects.find(s => s.id === 'social')!;
+  assert.equal(social.chapters.length, 4);
+});

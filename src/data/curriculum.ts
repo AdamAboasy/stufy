@@ -47,18 +47,24 @@ export interface StageCurriculum {
 interface RawChapter {
   titleAr: string;
   titleEn: string;
-  lessons: number;
+  /** لو متحدد (من فهرس الكتاب) بيتستخدم، غير كده بنقدّره */
+  lessons?: number;
 }
 
 interface RawSubject {
   id: string;
   name: string;
   nameAr: string;
+  /** عناوين وعدد الدروس متأكدة من فهرس الكتاب الرسمي */
+  verified?: boolean;
   chapters: RawChapter[];
 }
 
 interface RawStage {
   weeklyHours: number;
+  /** ملاحظة مصدر مخصصة للمرحلة (لما تكون موثّقة من الكتب) */
+  sourceNoteAr?: string;
+  sourceNoteEn?: string;
   subjects: RawSubject[];
 }
 
@@ -86,7 +92,7 @@ export const estimateLessons = (subjectId: string, titleEn: string): number => {
   return base[subjectId] ?? 6;
 };
 
-const ch = (titleAr: string, titleEn: string, lessons = 3): RawChapter => ({
+const ch = (titleAr: string, titleEn: string, lessons?: number): RawChapter => ({
   titleAr,
   titleEn,
   lessons
@@ -114,14 +120,70 @@ const STAGE_CURRICULUM_RAW: Record<string, RawStage> = {
       { id: 'social', name: 'Social Studies', nameAr: 'الدراسات الاجتماعية', chapters: [ch('جغرافيا مصر', 'Geography of Egypt'), ch('التاريخ الإسلامي', 'Islamic History')] }
     ]
   },
+  // الصف الثالث الإعدادي — الترم الأول: مأخوذ من فهارس كتب الوزارة (طبعة الترم الأول)
   'prep-3': {
     weeklyHours: 14,
+    sourceNoteAr: 'الترم الأول: أبواب ودروس المواد الخمسة من فهارس كتب الوزارة. عدد الجلسات داخل الوحدة الإنجليزي تقديري.',
+    sourceNoteEn: 'Term 1: units and lessons of all five subjects taken from the ministry books\' tables of contents. Sessions per English unit are estimated.',
     subjects: [
-      { id: 'arabic', name: 'Arabic', nameAr: 'اللغة العربية', chapters: [ch('القراءة', 'Reading'), ch('النحو', 'Grammar'), ch('النصوص', 'Texts'), ch('التعبير', 'Composition')] },
-      { id: 'english', name: 'English', nameAr: 'اللغة الإنجليزية', chapters: [ch('Unit 1–5', 'Unit 1–5'), ch('Unit 6–10', 'Unit 6–10'), ch('Writing & Comprehension', 'Writing & Comprehension')] },
-      { id: 'math', name: 'Math', nameAr: 'الرياضيات', chapters: [ch('الجبر', 'Algebra'), ch('الهندسة التحليلية', 'Coordinate Geometry'), ch('حساب المثلثات', 'Trigonometry')] },
-      { id: 'science', name: 'Science', nameAr: 'العلوم', chapters: [ch('الكيمياء', 'Chemistry'), ch('الفيزياء', 'Physics'), ch('الأحياء', 'Biology')] },
-      { id: 'social', name: 'Social Studies', nameAr: 'الدراسات الاجتماعية', chapters: [ch('الجغرافيا', 'Geography'), ch('التاريخ', 'History')] }
+      {
+        id: 'arabic', name: 'Arabic', nameAr: 'اللغة العربية', verified: true,
+        chapters: [
+          ch('مراجعة: مهارات قرائية ومفاهيم أدبية وبلاغية', 'Review: reading skills, literary & rhetorical concepts', 3),
+          ch('الوحدة 1: قيم تحمي شبابنا (4 دروس)', 'Unit 1: Values that protect our youth', 4),
+          ch('الوحدة 2: نحو تفكير سليم (4 دروس)', 'Unit 2: Towards sound thinking', 4),
+          ch('الوحدة 3: أنا والمستقبل (4 دروس)', 'Unit 3: Me and the future', 4),
+          ch('النحو: اسم الفاعل والمفعول وصيغ المبالغة', 'Grammar: active/passive participle & intensive forms', 3),
+          ch('النحو: اسم المكان والزمان والآلة + ثوابت نحوية', 'Grammar: nouns of place, time, instrument', 4),
+          ch('الإملاء: الألف اللينة والهمزة (3 موضوعات)', 'Spelling: alif maqsura & hamza', 3),
+          ch('التعبير الكتابي: نص إقناعي وتقرير صحفي', 'Writing: persuasive text & press report', 2)
+        ]
+      },
+      {
+        id: 'english', name: 'English', nameAr: 'اللغة الإنجليزية', verified: true,
+        chapters: [
+          ch('Pre-Assessment (3 rounds)', 'Pre-Assessment (3 rounds)', 2),
+          ch('Unit 1: Personal Identity', 'Unit 1: Personal Identity', 5),
+          ch('Unit 2: Communication with Family and Friends', 'Unit 2: Communication with Family and Friends', 5),
+          ch('Unit 3: Artificial Intelligence', 'Unit 3: Artificial Intelligence', 5),
+          ch('Review 1', 'Review 1', 2),
+          ch('Unit 4: Screen Time', 'Unit 4: Screen Time', 5),
+          ch('Unit 5: Design Thinking', 'Unit 5: Design Thinking', 5),
+          ch('Unit 6: Why Do We Like Stories?', 'Unit 6: Why Do We Like Stories?', 5),
+          ch('Review 2 + The Story: The School Garden Project', 'Review 2 + The Story: The School Garden Project', 3)
+        ]
+      },
+      {
+        id: 'math', name: 'Math', nameAr: 'الرياضيات', verified: true,
+        chapters: [
+          ch('Unit 1: Numbers and operations on them (Powers of Powers, Exponential Equations)', 'Unit 1: Numbers and operations on them', 2),
+          ch('Unit 2 Algebra: Quadratic Function, Real Zeros of Polynomial Functions', 'Unit 2 Algebra: Quadratic Function, Real Zeros', 2),
+          ch('Unit 2 Algebra: Rational Functions & Equivalent Rational Fractions', 'Unit 2 Algebra: Rational Functions & Equivalent Fractions', 2),
+          ch('Unit 2 Algebra: Operations on Rational Algebraic Fractions', 'Unit 2 Algebra: Operations on Rational Algebraic Fractions', 2),
+          ch('Unit 3 Geometry: Similarity of Polygons & Triangles, Dilation', 'Unit 3 Geometry: Similarity & Dilation', 3),
+          ch('Unit 3 Geometry: Trigonometric Ratios (acute & special angles)', 'Unit 3 Geometry: Trigonometric Ratios', 2),
+          ch('Unit 3 Geometry: Slopes of Parallel/Perpendicular Lines, Equation of the Straight Line', 'Unit 3 Geometry: Slopes & Equation of the Straight Line', 2),
+          ch('Unit 4 Statistics: Measures of Dispersion (Range, IQR, Standard Deviation)', 'Unit 4 Statistics: Measures of Dispersion', 2)
+        ]
+      },
+      {
+        id: 'science', name: 'Science', nameAr: 'العلوم', verified: true,
+        chapters: [
+          ch('Unit 1: Chemical Reactions and Their Environmental Impacts', 'Unit 1: Chemical Reactions and Their Environmental Impacts', 4),
+          ch('Unit 2: Electricity and Magnetism', 'Unit 2: Electricity and Magnetism', 3),
+          ch('Unit 3: Variation of Traits in Living Organisms', 'Unit 3: Variation of Traits in Living Organisms', 4),
+          ch('Unit 4: Dating Planet Earth', 'Unit 4: Dating Planet Earth', 2)
+        ]
+      },
+      {
+        id: 'social', name: 'Social Studies', nameAr: 'الدراسات الاجتماعية', verified: true,
+        chapters: [
+          ch('الوحدة 1: الملامح الطبيعية والحضارية لقارات العالم الجديد', 'Unit 1: Physical & civilisational features of the New World continents', 3),
+          ch('الوحدة 2: مصر في عصر محمد علي وخلفائه', 'Unit 2: Egypt in the era of Muhammad Ali and his successors', 3),
+          ch('الوحدة 3: النظم البيئية في قارات العالم الجديد', 'Unit 3: Ecosystems of the New World continents', 3),
+          ch('الوحدة 4: الحركة الوطنية في مواجهة الاحتلال البريطاني', 'Unit 4: The national movement against British occupation', 2)
+        ]
+      }
     ]
   },
   'sec-1': {
@@ -189,19 +251,19 @@ export const STAGE_CURRICULUM: Record<string, StageCurriculum> = Object.fromEntr
         labelAr: labels.ar,
         labelEn: labels.en,
         weeklyHours: data.weeklyHours,
-        sourceNoteAr: 'هيكل المنهج تقديري (أبواب عامة) — يتحدّث لما نراجعه على كتاب الوزارة.',
-        sourceNoteEn: 'Curriculum structure is an estimate (general chapters) until verified against the ministry book.',
+        sourceNoteAr: data.sourceNoteAr ?? 'هيكل المنهج تقديري (أبواب عامة) — يتحدّث لما نراجعه على كتاب الوزارة.',
+        sourceNoteEn: data.sourceNoteEn ?? 'Curriculum structure is an estimate (general chapters) until verified against the ministry book.',
         subjects: data.subjects.map(subject => ({
           id: subject.id,
           name: subject.name,
           nameAr: subject.nameAr,
           minutesPerLesson: minutesPerLessonFor(subject.id),
-          verified: false,
+          verified: subject.verified === true,
           chapters: subject.chapters.map((chapter, index) => ({
             id: `${stageId}-${subject.id}-ch-${index + 1}`,
             titleAr: chapter.titleAr,
             titleEn: chapter.titleEn,
-            lessons: estimateLessons(subject.id, chapter.titleEn)
+            lessons: chapter.lessons ?? estimateLessons(subject.id, chapter.titleEn)
           }))
         }))
       }
