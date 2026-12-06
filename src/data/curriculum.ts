@@ -100,14 +100,59 @@ const ch = (titleAr: string, titleEn: string, lessons?: number): RawChapter => (
 
 /** المصري: إعدادي + ثانوي (عام) + جامعي (هيكل عام) */
 const STAGE_CURRICULUM_RAW: Record<string, RawStage> = {
+  // الصف الأول الإعدادي — الترم الأول: الإنجليزي/الرياضيات/العلوم/الدراسات من فهارس كتب الوزارة. العربي لسه تقديري (مستني فهرس الكتاب).
   'prep-1': {
     weeklyHours: 12,
+    sourceNoteAr: 'الترم الأول: الإنجليزي والرياضيات والعلوم والدراسات من فهارس كتب الوزارة. العربي تقديري لحد ما نراجع كتابه.',
+    sourceNoteEn: 'Term 1: English, Math, Science and Social Studies from the ministry books\' tables of contents. Arabic is still an estimate.',
     subjects: [
       { id: 'arabic', name: 'Arabic', nameAr: 'اللغة العربية', chapters: [ch('القراءة والنصوص', 'Reading & Texts'), ch('النحو', 'Grammar'), ch('التعبير', 'Composition')] },
-      { id: 'english', name: 'English', nameAr: 'اللغة الإنجليزية', chapters: [ch('Unit 1–3', 'Unit 1–3'), ch('Unit 4–6', 'Unit 4–6'), ch('Grammar & Writing', 'Grammar & Writing')] },
-      { id: 'math', name: 'Math', nameAr: 'الرياضيات', chapters: [ch('الأعداد النسبية', 'Rational Numbers'), ch('الجبر', 'Algebra'), ch('الهندسة', 'Geometry')] },
-      { id: 'science', name: 'Science', nameAr: 'العلوم', chapters: [ch('المادة وخصائصها', 'Matter & Properties'), ch('الطاقة', 'Energy'), ch('الأحياء', 'Living Organisms')] },
-      { id: 'social', name: 'Social Studies', nameAr: 'الدراسات الاجتماعية', chapters: [ch('الجغرافيا', 'Geography'), ch('التاريخ', 'History')] }
+      {
+        id: 'english', name: 'English', nameAr: 'اللغة الإنجليزية', verified: true,
+        chapters: [
+          ch('Pre-Assessment (3 rounds)', 'Pre-Assessment (3 rounds)', 2),
+          ch('Unit 1: Life in a Digital World', 'Unit 1: Life in a Digital World', 5),
+          ch('Unit 2: Learning to Learn', 'Unit 2: Learning to Learn', 5),
+          ch('Unit 3: Role Models', 'Unit 3: Role Models', 5),
+          ch('Review 1', 'Review 1', 2),
+          ch('Unit 4: Smart Choices', 'Unit 4: Smart Choices', 5),
+          ch('Unit 5: Future Dreams', 'Unit 5: Future Dreams', 5),
+          ch('Unit 6: Global Citizens', 'Unit 6: Global Citizens', 5),
+          ch('Review 2', 'Review 2', 2),
+          ch('Story 1: The Magic Classroom + Story 2: The Dream Team', 'Story 1: The Magic Classroom + Story 2: The Dream Team', 3)
+        ]
+      },
+      {
+        id: 'math', name: 'Math', nameAr: 'الرياضيات', verified: true,
+        chapters: [
+          ch('الوحدة 1: النسبة والتناسب وتطبيقاتها (3 دروس)', 'Unit 1: Proportion and its applications (Lessons 1–4)', 4),
+          ch('الوحدة 1: المجموعات والأعداد الصحيحة والنسبية', 'Unit 1: Sets, Integers and Rational Numbers (Lessons 5–7)', 3),
+          ch('الوحدة 2 الجبر: التعبيرات والصيغ الرياضية وجمع وطرح الحدود والمقادير الجبرية', 'Unit 2 Algebra: Expressions, addition & subtraction of algebraic terms/expressions', 2),
+          ch('الوحدة 2 الجبر: المعادلات الخطية', 'Unit 2 Algebra: Linear Equations', 1),
+          ch('الوحدة 3 الهندسة: أنواع الزوايا والعلاقات بينها والتوازي', 'Unit 3 Geometry: Angles and Parallelism (Lessons 1–3)', 3),
+          ch('الوحدة 3 الهندسة: المثلث والأشكال الرباعية والمضلعات', 'Unit 3 Geometry: Triangle, Quadrilaterals, Polygons (Lessons 4–7)', 4),
+          ch('الوحدة 3 الهندسة: الإحداثيات', 'Unit 3 Geometry: Coordinates', 1),
+          ch('الوحدة 4 الإحصاء: تنظيم البيانات والوسط الحسابي والتمثيل بالقطاعات الدائرية', 'Unit 4 Statistics: Organizing data, Arithmetic mean, Pie charts', 3)
+        ]
+      },
+      {
+        id: 'science', name: 'Science', nameAr: 'العلوم', verified: true,
+        chapters: [
+          ch('الوحدة 1: المادة (تركيب الذرة، الجدول الدوري، خواص المادة، الروابط الكيميائية)', 'Unit 1: The Matter (Atom, Periodic Table, Properties, Chemical Bonds)', 4),
+          ch('الوحدة 2: مجالات القوى (الكهربية، المغناطيسية، الجاذبية)', 'Unit 2: Force Fields (Electric, Magnetic, Gravitational)', 3),
+          ch('الوحدة 3: الكائنات الحية وتراكيبها وعملياتها (الخلية، خصائص الكائنات، الميكروبات)', 'Unit 3: Living Organisms, Their Structure and Processes', 3),
+          ch('الوحدة 4: نظام الأرض–الشمس–القمر (الأرض والمجموعة الشمسية، خسوف القمر)', 'Unit 4: Earth–Sun–Moon System (Solar System, Lunar Eclipse)', 2)
+        ]
+      },
+      {
+        id: 'social', name: 'Social Studies', nameAr: 'الدراسات الاجتماعية', verified: true,
+        chapters: [
+          ch('الوحدة 1: الملامح الطبيعية لقارة إفريقيا وحضاراتها القديمة', 'Unit 1: Physical features of Africa & its ancient civilisations', 3),
+          ch('الوحدة 2: الحضارة المصرية القديمة وعلاقاتها بحضارات إفريقيا', 'Unit 2: Ancient Egyptian civilisation & its links with Africa', 3),
+          ch('الوحدة 3: النظم البيئية في قارة إفريقيا', 'Unit 3: Ecosystems of Africa', 3),
+          ch('الوحدة 4: علاقة مصر بإفريقيا خلال العصور الوسطى', 'Unit 4: Egypt\'s relations with Africa in the Middle Ages', 2)
+        ]
+      }
     ]
   },
   'prep-2': {
@@ -156,23 +201,23 @@ const STAGE_CURRICULUM_RAW: Record<string, RawStage> = {
       {
         id: 'math', name: 'Math', nameAr: 'الرياضيات', verified: true,
         chapters: [
-          ch('Unit 1: Numbers and operations on them (Powers of Powers, Exponential Equations)', 'Unit 1: Numbers and operations on them', 2),
-          ch('Unit 2 Algebra: Quadratic Function, Real Zeros of Polynomial Functions', 'Unit 2 Algebra: Quadratic Function, Real Zeros', 2),
-          ch('Unit 2 Algebra: Rational Functions & Equivalent Rational Fractions', 'Unit 2 Algebra: Rational Functions & Equivalent Fractions', 2),
-          ch('Unit 2 Algebra: Operations on Rational Algebraic Fractions', 'Unit 2 Algebra: Operations on Rational Algebraic Fractions', 2),
-          ch('Unit 3 Geometry: Similarity of Polygons & Triangles, Dilation', 'Unit 3 Geometry: Similarity & Dilation', 3),
-          ch('Unit 3 Geometry: Trigonometric Ratios (acute & special angles)', 'Unit 3 Geometry: Trigonometric Ratios', 2),
-          ch('Unit 3 Geometry: Slopes of Parallel/Perpendicular Lines, Equation of the Straight Line', 'Unit 3 Geometry: Slopes & Equation of the Straight Line', 2),
-          ch('Unit 4 Statistics: Measures of Dispersion (Range, IQR, Standard Deviation)', 'Unit 4 Statistics: Measures of Dispersion', 2)
+          ch('الوحدة 1: الأعداد والعمليات عليها (قوى القوى، المعادلات الأسية)', 'Unit 1: Numbers and operations on them', 2),
+          ch('الجبر: الدالة التربيعية وأصفار الدوال كثيرات الحدود', 'Unit 2 Algebra: Quadratic Function, Real Zeros', 2),
+          ch('الجبر: الدوال الجبرية النسبية والكسور المتكافئة', 'Unit 2 Algebra: Rational Functions & Equivalent Fractions', 2),
+          ch('الجبر: العمليات على الكسور الجبرية النسبية', 'Unit 2 Algebra: Operations on Rational Algebraic Fractions', 2),
+          ch('الهندسة: تشابه المضلعات والمثلثات والتكبير', 'Unit 3 Geometry: Similarity & Dilation', 3),
+          ch('الهندسة: النسب المثلثية للزاوية الحادة والزوايا الخاصة', 'Unit 3 Geometry: Trigonometric Ratios', 2),
+          ch('الهندسة: ميل المستقيمات المتوازية والمتعامدة ومعادلة الخط المستقيم', 'Unit 3 Geometry: Slopes & Equation of the Straight Line', 2),
+          ch('الإحصاء: مقاييس التشتت (المدى، الربيعي، الانحراف المعياري)', 'Unit 4 Statistics: Measures of Dispersion', 2)
         ]
       },
       {
         id: 'science', name: 'Science', nameAr: 'العلوم', verified: true,
         chapters: [
-          ch('Unit 1: Chemical Reactions and Their Environmental Impacts', 'Unit 1: Chemical Reactions and Their Environmental Impacts', 4),
-          ch('Unit 2: Electricity and Magnetism', 'Unit 2: Electricity and Magnetism', 3),
-          ch('Unit 3: Variation of Traits in Living Organisms', 'Unit 3: Variation of Traits in Living Organisms', 4),
-          ch('Unit 4: Dating Planet Earth', 'Unit 4: Dating Planet Earth', 2)
+          ch('الوحدة 1: التفاعلات الكيميائية وتأثيراتها البيئية', 'Unit 1: Chemical Reactions and Their Environmental Impacts', 4),
+          ch('الوحدة 2: الكهرباء والمغناطيسية', 'Unit 2: Electricity and Magnetism', 3),
+          ch('الوحدة 3: تباين الصفات في الكائنات الحية', 'Unit 3: Variation of Traits in Living Organisms', 4),
+          ch('الوحدة 4: تأريخ كوكب الأرض', 'Unit 4: Dating Planet Earth', 2)
         ]
       },
       {

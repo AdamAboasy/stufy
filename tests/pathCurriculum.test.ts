@@ -63,3 +63,24 @@ test('prep-3 term 1 is verified from the ministry books TOCs', async () => {
   const social = c!.subjects.find(s => s.id === 'social')!;
   assert.equal(social.chapters.length, 4);
 });
+
+test('math/science: Arabic track in Arabic, languages track in English (any stage)', () => {
+  for (const stageId of ['prep-1', 'prep-3']) {
+    const ar = buildPathCurriculum({ stageId, path: { languageTrack: 'arabic' } })!;
+    const en = buildPathCurriculum({ stageId, path: { languageTrack: 'languages' } })!;
+    for (const id of ['math', 'science']) {
+      const a = ar.subjects.find(s => s.id === id)!;
+      const e = en.subjects.find(s => s.id === id)!;
+      assert.match(a.nameAr, /[؀-ۿ]/);
+      assert.ok(a.chapters.every(c => /[؀-ۿ]/.test(c.titleAr)), `${stageId}/${id} Arabic titles`);
+      assert.ok(!/[؀-ۿ]/.test(e.nameAr));
+      assert.ok(e.chapters.every(c => !/[؀-ۿ]/.test(c.titleAr)), `${stageId}/${id} English titles`);
+    }
+  }
+});
+
+test('prep-1 term 1 verified subjects', () => {
+  const c = buildPathCurriculum({ stageId: 'prep-1' })!;
+  const v = c.subjects.filter(s => s.verified).map(s => s.id);
+  assert.deepEqual(v, ['english', 'math', 'science', 'social']);
+});
