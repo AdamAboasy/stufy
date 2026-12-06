@@ -1,0 +1,71 @@
+/**
+ * منطق شاشة «ابدأ دلوقتي» — دوال نقية (بتتختبر بـ node --test).
+ * الفكرة: نقلّل احتكاك البداية. الطالب يشوف جلسة واحدة بس، ويقدر يبدأ بـ ٥ دقايق.
+ */
+import type { StudySession } from '../types/index.ts';
+
+export type DayPart = 'morning' | 'afternoon' | 'evening' | 'night';
+
+export const dayPartOf = (hour: number): DayPart => {
+  if (hour >= 5 && hour < 12) return 'morning';
+  if (hour >= 12 && hour < 17) return 'afternoon';
+  if (hour >= 17 && hour < 22) return 'evening';
+  return 'night';
+};
+
+export const greeting = (hour: number, isArabic: boolean): string => {
+  const part = dayPartOf(hour);
+  const ar: Record<DayPart, string> = {
+    morning: 'صباح الخير',
+    afternoon: 'نهارك سعيد',
+    evening: 'مساء الخير',
+    night: 'ليلة هادية'
+  };
+  const en: Record<DayPart, string> = {
+    morning: 'Good morning',
+    afternoon: 'Good afternoon',
+    evening: 'Good evening',
+    night: 'Good night'
+  };
+  return (isArabic ? ar : en)[part];
+};
+
+/**
+ * الجلسة اللي المفروض يبدأ بيها: أول جلسة ناقصة النهاردة،
+ * وإلا أقدم جلسة متأخرة، وإلا أقرب جلسة جاية.
+ */
+export const pickNextSession = (
+  sessions: StudySession[],
+  today: string
+): { session: StudySession; kind: 'today' | 'overdue' | 'upcoming' } | null => {
+  const open = sessions.filter(s => !s.isCompleted);
+  const todays = open.find(s => s.date === today);
+  if (todays) return { session: todays, kind: 'today' };
+  const overdue = open.filter(s => s.date < today).sort((a, b) => a.date.localeCompare(b.date))[0];
+  if (overdue) return { session: overdue, kind: 'overdue' };
+  const upcoming = open.filter(s => s.date > today).sort((a, b) => a.date.localeCompare(b.date))[0];
+  return upcoming ? { session: upcoming, kind: 'upcoming' } : null;
+};
+
+/** رسالة تشجيع هادية حسب تقدّم اليوم (من غير ضغط أو تأنيب) */
+export const encouragement = (done: number, total: number, isArabic: boolean): string => {
+  if (total === 0) return isArabic ? 'النهارده يوم راحة. استريح، بتستاهل.' : 'Rest day today. You earned it.';
+  if (done >= total) return isArabic ? 'خلّصت يومك. فخور بيك 🌿' : 'Day done. Well done 🌿';
+  if (done === 0) return isArabic ? 'خطوة صغيرة بتبدأ اليوم.' : 'One small step starts the day.';
+  if (done / total >= 0.5) return isArabic ? 'عدّيت النص. كمّل بهدوء.' : 'Past halfway. Keep a calm pace.';
+  return isArabic ? 'بداية حلوة. كمّل.' : 'Nice start. Keep going.';
+};
+
+/** مدة «ابدأ بخمس دقايق بس»: لو الجلسة أقصر من كده نفس مدتها */
+export const MICRO_START_MINUTES = 5;
+export const microMinutes = (sessionMinutes: number): number =>
+  Math.max(1, Math.min(MICRO_START_MINUTES, Math.round(sessionMinutes) || MICRO_START_MINUTES));
+
+export const formatClock = (totalSeconds: number): string => {
+  const s = Math.max(0, Math.ceil(totalSeconds));
+  const m = Math.floor(s / 60);
+  return `${`${m}`.padStart(2, '0')}:${`${s % 60}`.padStart(2, '0')}`;
+};
+
+/** الثواني المتبقية من موعد الانتهاء (بيعتمد على الساعة فمايتأثرش لو التاب اتأجّل) */
+export const secondsLeft = (endsAt: number, now: number): number => Math.max(0, Math.ceil((endsAt - now) / 1000));
