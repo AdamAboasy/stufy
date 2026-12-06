@@ -430,6 +430,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                 <div className="relative">
                   <input
                     type="text"
+                    autoComplete="name"
                     required
                     value={fullName}
                     onChange={(e) => setFullName(e.target.value)}
@@ -518,6 +519,8 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                 <div className="relative">
                   <input
                     type="tel"
+                    inputMode="tel"
+                    autoComplete="tel"
                     required
                     value={phoneNumber}
                     onChange={(e) => setPhoneNumber(e.target.value)}
@@ -540,6 +543,8 @@ export const LoginPage: React.FC<LoginPageProps> = ({
               <div className="relative">
                 <input
                   type="email"
+                  inputMode="email"
+                  autoComplete="email"
                   required
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
@@ -569,6 +574,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
               <div className="relative">
                 <input
                   type={showPassword ? 'text' : 'password'}
+                  autoComplete={role === 'STUDENT' && studentAuthMode === 'register' ? 'new-password' : 'current-password'}
                   required
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
@@ -602,6 +608,9 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                 <div className="relative">
                   <input
                     type="text"
+                    autoComplete="off"
+                    autoCapitalize="characters"
+                    spellCheck={false}
                     required
                     value={activationCode}
                     onChange={(e) => setActivationCode(e.target.value.toUpperCase())}

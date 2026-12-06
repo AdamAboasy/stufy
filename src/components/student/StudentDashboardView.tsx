@@ -5,6 +5,7 @@ import { StudySetupWizard } from './StudySetupWizard';
 import { buildPathCurriculum } from '../../data/pathCurriculum';
 import { StudentSettings } from './StudentSettings';
 import { MinistryLinks } from './MinistryLinks';
+import { FocusCard } from './FocusCard';
 import { formatDateAr, planProgressPercent } from '../../lib/planEngine';
 import {
   Flame,
@@ -394,6 +395,18 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                 </div>
               </div>
             </div>
+
+            {plan && (
+              <FocusCard
+                sessions={plan.sessions}
+                today={today}
+                name={(isArabic ? student.fullNameAr || student.fullName : student.fullName).split(' ')[0]}
+                isArabic={isArabic}
+                onComplete={session => {
+                  if (!session.isCompleted) handleToggleSession(session);
+                }}
+              />
+            )}
 
             {!plan ? (
               /* Empty state: الطالب يختار سنته ويوصف يومه → البرنامج يوزّع المنهج */
