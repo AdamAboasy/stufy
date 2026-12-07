@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  app:
+    name: Types, build, unit tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Unit tests
+        run: npm test
+      - name: Build
+        run: npm run build
+      # أول تشغيل: بنكشف أخطاء الأنواع من غير ما نمنع الدمج. بعد ما نصلحها نشيل continue-on-error.
+      - name: Type check (report only for now)
+        run: npx tsc --noEmit
+        continue-on-error: true
+
+  firestore-rules:
+    name: Firestore rules (emulator)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Install rules-test deps
+        working-directory: rules-tests
+        run: npm install --no-audit --no-fund
+      - name: Run rules tests against the emulator
+        run: npx --yes firebase-tools@13 emulators:exec --only firestore --project demo-study "node --test rules-tests/*.test.mjs"
