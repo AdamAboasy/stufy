@@ -6,6 +6,7 @@ import { buildPathCurriculum } from '../../data/pathCurriculum';
 import { StudentSettings } from './StudentSettings';
 import { MinistryLinks } from './MinistryLinks';
 import { FocusCard } from './FocusCard';
+import { overdueSessions, rescheduleOverdue } from '../../lib/reschedule';
 import { formatDateAr, planProgressPercent } from '../../lib/planEngine';
 import {
   Flame,
@@ -395,6 +396,32 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                 </div>
               </div>
             </div>
+
+            {plan && overdueSessions(plan, today).length > 0 && onUpdateStudent && (
+              <div className="rounded-2xl border border-amber-400/30 bg-amber-950/30 p-4 flex flex-col sm:flex-row sm:items-center gap-3">
+                <p className="flex-1 text-sm text-amber-100/90 leading-relaxed">
+                  {isArabic
+                    ? `عندك ${overdueSessions(plan, today).length} جلسة اتأجلت. عادي جداً، نرتّبها لك على الأيام الجاية.`
+                    : `${overdueSessions(plan, today).length} session(s) were postponed. That's fine — we'll fit them into the coming days.`}
+                </p>
+                <button
+                  onClick={() => {
+                    const r = rescheduleOverdue(plan, today);
+                    if (r.moved > 0) onUpdateStudent({ ...activeStudent, generatedPlan: r.plan });
+                    flash(
+                      r.unplaced > 0
+                        ? (isArabic
+                            ? `اتنقلت ${r.moved} جلسة. و${r.unplaced} ملقيناش لها مكان قبل الامتحان — زوّد وقت المذاكرة اليومي.`
+                            : `${r.moved} moved. ${r.unplaced} did not fit before the exam — increase daily study time.`)
+                        : (isArabic ? `اتنقلت ${r.moved} جلسة لأيام جاية ✓` : `${r.moved} session(s) moved ✓`)
+                    );
+                  }}
+                  className="px-4 py-2.5 rounded-xl bg-amber-400 text-amber-950 text-sm font-black"
+                >
+                  {isArabic ? 'رتّب المتأجل' : 'Reschedule'}
+                </button>
+              </div>
+            )}
 
             {plan && (
               <FocusCard
