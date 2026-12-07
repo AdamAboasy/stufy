@@ -43,6 +43,6 @@ jobs:
           java-version: 21
       - name: Install rules-test deps
         working-directory: rules-tests
-        run: npm install --no-audit --no-fund
+        run: npm install --no-audit --no-fund --legacy-peer-deps
       - name: Run rules tests against the emulator
         run: npx --yes firebase-tools@13 emulators:exec --only firestore --project demo-study "node --test rules-tests/*.test.mjs"
