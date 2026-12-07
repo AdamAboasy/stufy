@@ -69,3 +69,31 @@ export const formatClock = (totalSeconds: number): string => {
 
 /** الثواني المتبقية من موعد الانتهاء (بيعتمد على الساعة فمايتأثرش لو التاب اتأجّل) */
 export const secondsLeft = (endsAt: number, now: number): number => Math.max(0, Math.ceil((endsAt - now) / 1000));
+
+export type DayStatus = 'done' | 'partial' | 'missed' | 'rest' | 'today' | 'future';
+export interface WeekDay { date: string; status: DayStatus }
+
+const addDays = (iso: string, n: number): string => {
+  const d = new Date(`${iso}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+};
+
+/**
+ * إيقاع آخر ٧ أيام (ينتهي النهاردة). «يوم راحة» محايد — مش بيتعدّ فشل.
+ */
+export const weekRhythm = (sessions: StudySession[], today: string): WeekDay[] => {
+  const days: WeekDay[] = [];
+  for (let i = 6; i >= 0; i--) {
+    const date = addDays(today, -i);
+    const day = sessions.filter(s => s.date === date);
+    const done = day.filter(s => s.isCompleted).length;
+    let status: DayStatus;
+    if (date === today) status = day.length > 0 && done === day.length ? 'done' : done > 0 ? 'partial' : day.length === 0 ? 'rest' : 'today';
+    else if (day.length === 0) status = 'rest';
+    else if (done === day.length) status = 'done';
+    else status = done > 0 ? 'partial' : 'missed';
+    days.push({ date, status });
+  }
+  return days;
+};

@@ -44,3 +44,16 @@ test('micro start and clock', () => {
   assert.equal(secondsLeft(10_000, 4_500), 6);
   assert.equal(secondsLeft(1_000, 5_000), 0);
 });
+
+import { weekRhythm } from '../src/lib/focus.ts';
+
+test('weekRhythm: 7 days ending today, rest days are neutral', () => {
+  const list = [
+    s('a', '2026-12-01', true), s('b', '2026-12-02', false), s('c', '2026-12-04', true),
+    s('d', '2026-12-04', false), s('e', '2026-12-07', false)
+  ];
+  const w = weekRhythm(list, '2026-12-07');
+  assert.equal(w.length, 7);
+  assert.equal(w[0].date, '2026-12-01');
+  assert.deepEqual(w.map(d => d.status), ['done', 'missed', 'rest', 'partial', 'rest', 'rest', 'today']);
+});
