@@ -6,6 +6,7 @@ import { buildPathCurriculum } from '../../data/pathCurriculum';
 import { StudentSettings } from './StudentSettings';
 import { MinistryLinks } from './MinistryLinks';
 import { FocusCard } from './FocusCard';
+import { WeekRhythm } from './WeekRhythm';
 import { overdueSessions, rescheduleOverdue } from '../../lib/reschedule';
 import { formatDateAr, planProgressPercent } from '../../lib/planEngine';
 import {
@@ -434,6 +435,8 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                 }}
               />
             )}
+
+            {plan && <WeekRhythm sessions={plan.sessions} today={today} isArabic={isArabic} />}
 
             {!plan ? (
               /* Empty state: الطالب يختار سنته ويوصف يومه → البرنامج يوزّع المنهج */
