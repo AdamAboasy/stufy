@@ -1,0 +1,137 @@
+// اختبارات قواعد Firestore على الـ Emulator.
+// التشغيل المحلي:  cd rules-tests && npm i && cd .. &&
+//   npx firebase-tools emulators:exec --only firestore --project demo-study "node --test rules-tests/*.test.mjs"
+import { test, before, after, beforeEach } from 'node:test';
+import { readFileSync } from 'node:fs';
+import { initializeTestEnvironment, assertFails, assertSucceeds } from '@firebase/rules-unit-testing';
+import { doc, getDoc, setDoc, updateDoc, deleteDoc, getDocs, collection, writeBatch } from 'firebase/firestore';
+
+let env;
+
+before(async () => {
+  env = await initializeTestEnvironment({
+    projectId: 'demo-study',
+    firestore: { rules: readFileSync(new URL('../firestore.rules', import.meta.url), 'utf8') }
+  });
+});
+after(async () => env.cleanup());
+
+const student = (uid, extra = {}) => ({
+  ownerUid: uid, email: `${uid}@x.com`, studentId: uid, fullName: 'Name', isAdmin: false,
+  status: 'Active', subscriptionPlan: 'monthly', activationHistory: [{ code: 'OLD' }],
+  registrationDate: '2026-01-01', ...extra
+});
+
+beforeEach(async () => {
+  await env.clearFirestore();
+  await env.withSecurityRulesDisabled(async ctx => {
+    const db = ctx.firestore();
+    await setDoc(doc(db, 'staff/root'), { uid: 'root', email: 'root@x.com', role: 'SUPER_ADMIN' });
+    await setDoc(doc(db, 'staff/adm'), { uid: 'adm', email: 'adm@x.com', role: 'STUDENT_ADMIN' });
+    await setDoc(doc(db, 'students/stu1'), student('stu1'));
+    await setDoc(doc(db, 'students/stu3'), student('stu3'));
+    await setDoc(doc(db, 'activationCodes/CODE1'), {
+      code: 'CODE1', status: 'Active', plan: 'monthly', durationMonths: 1, maxDevices: 2
+    });
+  });
+});
+
+const as = (uid, claims = {}) => env.authenticatedContext(uid, { email: `${uid}@x.com`, ...claims }).firestore();
+const anon = () => env.unauthenticatedContext().firestore();
+
+test('anonymous cannot read students', async () => {
+  await assertFails(getDoc(doc(anon(), 'students/stu1')));
+});
+
+test('student reads own doc but not another student', async () => {
+  await assertSucceeds(getDoc(doc(as('stu1'), 'students/stu1')));
+  await assertFails(getDoc(doc(as('stu1'), 'students/stu3')));
+});
+
+test('student cannot change subscription, status or admin flag', async () => {
+  const db = as('stu1');
+  await assertFails(updateDoc(doc(db, 'students/stu1'), { subscriptionPlan: 'yearly' }));
+  await assertFails(updateDoc(doc(db, 'students/stu1'), { status: 'Active', isAdmin: true }));
+  await assertFails(updateDoc(doc(db, 'students/stu1'), { subscriptionExpiryDate: '2099-01-01' }));
+});
+
+test('student can update ordinary fields of own doc', async () => {
+  await assertSucceeds(updateDoc(doc(as('stu1'), 'students/stu1'), { fullName: 'New Name' }));
+});
+
+test('student cannot update another student', async () => {
+  await assertFails(updateDoc(doc(as('stu1'), 'students/stu3'), { fullName: 'Hacked' }));
+});
+
+test('student cannot create a staff doc with an admin role', async () => {
+  await assertFails(setDoc(doc(as('stu1'), 'staff/stu1'), { uid: 'stu1', email: 'stu1@x.com', role: 'SUPER_ADMIN', studentId: 'stu1', updatedAt: 1 }));
+});
+
+test('student can link only a STUDENT role for self (after student doc exists)', async () => {
+  await assertSucceeds(setDoc(doc(as('stu1'), 'staff/stu1'), { uid: 'stu1', email: 'stu1@x.com', role: 'STUDENT', studentId: 'stu1', updatedAt: 1 }));
+});
+
+test('admin reads students; only super admin deletes', async () => {
+  await assertSucceeds(getDoc(doc(as('adm'), 'students/stu1')));
+  await assertFails(deleteDoc(doc(as('adm'), 'students/stu1')));
+  await assertSucceeds(deleteDoc(doc(as('root'), 'students/stu1')));
+});
+
+test('appMeta is public to read, super admin only to write', async () => {
+  await assertSucceeds(getDoc(doc(anon(), 'appMeta/config')));
+  await assertFails(setDoc(doc(as('adm'), 'appMeta/config'), { a: 1 }));
+  await assertSucceeds(setDoc(doc(as('root'), 'appMeta/config'), { a: 1 }));
+});
+
+test('activation codes: public get, admin-only list, super-admin create', async () => {
+  await assertSucceeds(getDoc(doc(anon(), 'activationCodes/CODE1')));
+  await assertFails(getDocs(collection(as('stu1'), 'activationCodes')));
+  await assertSucceeds(getDocs(collection(as('adm'), 'activationCodes')));
+  const fresh = { code: 'NEW', status: 'Active', plan: 'monthly', durationMonths: 1, maxDevices: 2 };
+  await assertFails(setDoc(doc(as('adm'), 'activationCodes/NEW'), fresh));
+  await assertSucceeds(setDoc(doc(as('root'), 'activationCodes/NEW'), fresh));
+});
+
+test('self-registration without redeeming a code is rejected', async () => {
+  await assertFails(setDoc(doc(as('stu2'), 'students/stu2'), student('stu2', { activationHistory: [{ code: 'CODE1' }] })));
+});
+
+test('self-registration with a real Active code (same batch) succeeds, once', async () => {
+  const db = as('stu2');
+  const batch = writeBatch(db);
+  batch.update(doc(db, 'activationCodes/CODE1'), { status: 'Redeemed', redeemedByUid: 'stu2' });
+  batch.set(doc(db, 'students/stu2'), student('stu2', { activationHistory: [{ code: 'CODE1' }] }));
+  await assertSucceeds(batch.commit());
+
+  // نفس الكود تاني لطالب تاني لازم يفشل
+  const db4 = as('stu4');
+  const b2 = writeBatch(db4);
+  b2.update(doc(db4, 'activationCodes/CODE1'), { status: 'Redeemed', redeemedByUid: 'stu4' });
+  b2.set(doc(db4, 'students/stu4'), student('stu4', { activationHistory: [{ code: 'CODE1' }] }));
+  await assertFails(b2.commit());
+});
+
+test('registering as admin or with a mismatched plan is rejected', async () => {
+  const db = as('stu2');
+  const b = writeBatch(db);
+  b.update(doc(db, 'activationCodes/CODE1'), { status: 'Redeemed', redeemedByUid: 'stu2' });
+  b.set(doc(db, 'students/stu2'), student('stu2', { isAdmin: true, activationHistory: [{ code: 'CODE1' }] }));
+  await assertFails(b.commit());
+
+  const db5 = as('stu5');
+  const b2 = writeBatch(db5);
+  b2.update(doc(db5, 'activationCodes/CODE1'), { status: 'Redeemed', redeemedByUid: 'stu5' });
+  b2.set(doc(db5, 'students/stu5'), student('stu5', { subscriptionPlan: 'yearly', activationHistory: [{ code: 'CODE1' }] }));
+  await assertFails(b2.commit());
+});
+
+test('audit logs: students may only write STUDENT-sourced entries; nobody edits', async () => {
+  await assertSucceeds(setDoc(doc(as('stu1'), 'auditLogs/l1'), { actionSource: 'STUDENT' }));
+  await assertFails(setDoc(doc(as('stu1'), 'auditLogs/l2'), { actionSource: 'ADMIN' }));
+  await assertFails(getDoc(doc(as('stu1'), 'auditLogs/l1')));
+  await assertFails(updateDoc(doc(as('root'), 'auditLogs/l1'), { x: 1 }));
+});
+
+test('bookFiles are closed to everyone', async () => {
+  await assertFails(getDoc(doc(as('root'), 'bookFiles/x')));
+});
