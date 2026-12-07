@@ -86,7 +86,9 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
     // الخطة والمدة بتتقرأ من مستند الكود على السيرفر، مش من الواجهة.
     let result: { success: boolean; error?: string } | undefined;
     try {
-      result = await onActivateSuccess?.(cleanCode, undefined, studentName, studentEmail, studentPassword);
+      result = (await onActivateSuccess?.(cleanCode, undefined, studentName, studentEmail, studentPassword)) as
+        | { success: boolean; error?: string }
+        | undefined;
     } catch {
       result = { success: false };
     }

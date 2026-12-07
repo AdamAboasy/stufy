@@ -24,10 +24,8 @@ jobs:
         run: npm test
       - name: Build
         run: npm run build
-      # أول تشغيل: بنكشف أخطاء الأنواع من غير ما نمنع الدمج. بعد ما نصلحها نشيل continue-on-error.
-      - name: Type check (report only for now)
+      - name: Type check
         run: npx tsc --noEmit
-        continue-on-error: true
 
   firestore-rules:
     name: Firestore rules (emulator)
