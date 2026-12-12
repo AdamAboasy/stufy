@@ -40,6 +40,7 @@ import { subscribeAuditLogs, pushAuditLog } from './lib/auditService';
 import { initAnalytics } from './lib/firebase';
 import { generateStudentCode } from './lib/ids';
 import { initialsAvatar } from './lib/avatar';
+import { clampDailyHours } from './lib/studyHours';
 import { currentDeviceInfo } from './lib/device';
 import { wipeAllAppData } from './lib/wipeService';
 import {
@@ -413,6 +414,7 @@ export const App: React.FC = () => {
     activationCode: string;
     stage?: string;
     academicPath?: AcademicPath;
+    preferredDailyHours?: number;
     gender?: Gender;
     phoneNumber?: string;
   }): Promise<{ success: boolean; error?: string }> => {
@@ -522,6 +524,7 @@ export const App: React.FC = () => {
       // السنة اللي اختارها وقت التسجيل — بيبدأ منها المنهج (ويقدر يغيّرها في الإعداد)
       curriculumStageId: findAcademicStage(data.stage)?.id || 'sec-3',
       academicPath: data.academicPath,
+      preferredDailyHours: clampDailyHours(data.preferredDailyHours),
       studyProfile: null,
       status: 'Active',
       subscriptionPlan: plan,

@@ -126,7 +126,13 @@ test('registering as admin or with a mismatched plan is rejected', async () => {
 });
 
 test('audit logs: students may only write STUDENT-sourced entries; nobody edits', async () => {
-  await assertSucceeds(setDoc(doc(as('stu1'), 'auditLogs/l1'), { actionSource: 'STUDENT' }));
+  const log = {
+    id: 'l1', adminId: 'SYSTEM-AUTH', adminName: 'Registration System', targetStudentId: 'stu1', studentName: 'N',
+    actionSource: 'STUDENT', changedField: 'x', oldValue: 'a', newValue: 'b', reason: 'r', timestamp: '2026-01-01'
+  };
+  await assertSucceeds(setDoc(doc(as('stu1'), 'auditLogs/l1'), log));
+  await assertFails(setDoc(doc(as('stu1'), 'auditLogs/l3'), { ...log, extra: 'x' }));
+  await assertFails(setDoc(doc(as('stu1'), 'auditLogs/l4'), { ...log, reason: 'x'.repeat(500) }));
   await assertFails(setDoc(doc(as('stu1'), 'auditLogs/l2'), { actionSource: 'ADMIN' }));
   await assertFails(getDoc(doc(as('stu1'), 'auditLogs/l1')));
   await assertFails(updateDoc(doc(as('root'), 'auditLogs/l1'), { x: 1 }));

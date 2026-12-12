@@ -1,3 +1,4 @@
+import { clampDailyHours } from '../../lib/studyHours';
 import React, { useMemo, useState } from 'react';
 import { GeneratedPlan, Student, StudyProfile } from '../../types';
 import { ACADEMIC_STAGES } from '../../data/academicStages';
@@ -71,7 +72,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
 
   const [step, setStep] = useState<1 | 2 | 3>(guessedStage ? 2 : 1);
   const [stageId, setStageId] = useState(guessedStage);
-  const [dailyHours, setDailyHours] = useState(2);
+  const [dailyHours, setDailyHours] = useState(() => clampDailyHours(student.preferredDailyHours));
   const [daysOff, setDaysOff] = useState<number[]>([5]);
   const [examDate, setExamDate] = useState(defaultExamDate());
   const [revisionRounds, setRevisionRounds] = useState(1);
