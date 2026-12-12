@@ -1,3 +1,4 @@
+import { passwordIssue, passwordIssueMessage } from '../../lib/passwordPolicy';
 import { clampDailyHours, DEFAULT_DAILY_HOURS, formatHours, hoursHint, STUDY_HOUR_OPTIONS } from '../../lib/studyHours';
 import React, { useState } from 'react';
 import { Logo } from '../brand/Logo';
@@ -147,8 +148,9 @@ export const LoginPage: React.FC<LoginPageProps> = ({
           return;
         }
 
-        if (password.length < 4) {
-          setErrorMessage(isArabic ? 'كلمة المرور يجب أن لا تقل عن 4 خانات.' : 'Password must be at least 4 characters.');
+        const pwIssue = passwordIssue(password);
+        if (pwIssue) {
+          setErrorMessage(passwordIssueMessage(pwIssue, isArabic));
           return;
         }
 

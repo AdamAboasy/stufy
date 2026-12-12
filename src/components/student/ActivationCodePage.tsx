@@ -1,3 +1,4 @@
+import { passwordIssue, passwordIssueMessage } from '../../lib/passwordPolicy';
 import React, { useState } from 'react';
 import { Logo } from '../brand/Logo';
 import { WhatsAppButton } from '../whatsapp/WhatsAppButton';
@@ -74,8 +75,9 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
         setError(isArabic ? 'اكتب بريد إلكتروني صحيح.' : 'Please enter a valid email address.');
         return;
       }
-      if (studentPassword.length < 6) {
-        setError(isArabic ? 'كلمة المرور لازم ٦ أحرف على الأقل.' : 'Password must be at least 6 characters.');
+      const pwIssue = passwordIssue(studentPassword);
+      if (pwIssue) {
+        setError(passwordIssueMessage(pwIssue, isArabic));
         return;
       }
     }
