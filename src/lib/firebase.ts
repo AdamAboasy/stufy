@@ -15,6 +15,7 @@ import {
   type Firestore
 } from 'firebase/firestore';
 import { getAuth, type Auth } from 'firebase/auth';
+import { initializeAppCheck, ReCaptchaV3Provider } from 'firebase/app-check';
 import { getAnalytics, isSupported, type Analytics } from 'firebase/analytics';
 
 const env = import.meta.env;
@@ -30,6 +31,26 @@ export const firebaseConfig = {
 };
 
 export const app: FirebaseApp = getApps().length ? getApp() : initializeApp(firebaseConfig);
+
+/**
+ * App Check (reCAPTCHA v3): بيثبت إن الطلبات جاية من موقعنا الحقيقي مش من سكريبت.
+ * بيشتغل بس لما VITE_APPCHECK_SITE_KEY يتحط في Vercel — من غيره مفيش أي تأثير.
+ * ⚠️ فعّل «Enforce» في Console بعد ما تتأكد إن المفتاح اتنشر (راجع docs/SECURITY_CHECKLIST.md).
+ */
+const appCheckSiteKey = env.VITE_APPCHECK_SITE_KEY;
+if (appCheckSiteKey && typeof window !== 'undefined') {
+  try {
+    if (!env.PROD) {
+      (self as unknown as { FIREBASE_APPCHECK_DEBUG_TOKEN?: boolean }).FIREBASE_APPCHECK_DEBUG_TOKEN = true;
+    }
+    initializeAppCheck(app, {
+      provider: new ReCaptchaV3Provider(appCheckSiteKey),
+      isTokenAutoRefreshEnabled: true
+    });
+  } catch (error) {
+    console.warn('App Check initialisation skipped:', error);
+  }
+}
 
 /**
  * Firestore with an IndexedDB persistent cache:

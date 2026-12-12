@@ -55,6 +55,11 @@ test('student cannot change subscription, status or admin flag', async () => {
   await assertFails(updateDoc(doc(db, 'students/stu1'), { subscriptionExpiryDate: '2099-01-01' }));
 });
 
+test('student cannot edit the registered devices list (device limit tamper)', async () => {
+  await assertFails(updateDoc(doc(as('stu1'), 'students/stu1'), { registeredDevices: [] }));
+  await assertSucceeds(updateDoc(doc(as('adm'), 'students/stu1'), { registeredDevices: [] }));
+});
+
 test('student can update ordinary fields of own doc', async () => {
   await assertSucceeds(updateDoc(doc(as('stu1'), 'students/stu1'), { fullName: 'New Name' }));
 });

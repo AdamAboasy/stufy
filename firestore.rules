@@ -68,7 +68,7 @@ service cloud.firestore {
     // الحقول اللي الطالب مينفعش يغيّرها بنفسه
     function lockedStudentKeys() {
       return ['subscriptionPlan', 'subscriptionExpiryDate', 'status', 'email', 'studentId',
-              'isAdmin', 'activationHistory', 'registrationDate', 'notes'];
+              'isAdmin', 'activationHistory', 'registrationDate', 'notes', 'registeredDevices'];
     }
 
     function ownerUnchangedOrMine() {
