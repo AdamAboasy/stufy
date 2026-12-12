@@ -6,7 +6,7 @@ test('password policy for new accounts', () => {
   assert.equal(passwordIssue('abc123'), 'short');
   assert.equal(passwordIssue('aaaaaaaa'), 'repeated');
   assert.equal(passwordIssue('12345678'), 'common');
-  assert.equal(passwordIssue('Password'.toLowerCase()), 'short');
+  assert.equal(passwordIssue('Password'), 'common');
   assert.equal(passwordIssue('PASSWORD1'), 'common');
   assert.equal(passwordIssue('Nile-2026-sun'), null);
   assert.ok(passwordIssueMessage('short', true).includes('8'));
