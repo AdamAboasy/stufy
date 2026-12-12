@@ -1,3 +1,4 @@
+import { clampDailyHours, DEFAULT_DAILY_HOURS, formatHours, hoursHint, STUDY_HOUR_OPTIONS } from '../../lib/studyHours';
 import React, { useState } from 'react';
 import { Logo } from '../brand/Logo';
 import { WhatsAppButton } from '../whatsapp/WhatsAppButton';
@@ -47,6 +48,7 @@ export interface LoginPageProps {
     activationCode: string;
     stage?: string;
     academicPath?: AcademicPath;
+    preferredDailyHours?: number;
     gender?: Gender;
     phoneNumber?: string;
   }) => Promise<{ success: boolean; error?: string }>;
@@ -75,6 +77,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   const [phoneNumber, setPhoneNumber] = useState('');
   const [stage, setStage] = useState('');
   const [path, setPath] = useState<PathDraft>({});
+  const [dailyHours, setDailyHours] = useState<number>(DEFAULT_DAILY_HOURS);
   const [gender, setGender] = useState<Gender | ''>('');
   const [showPassword, setShowPassword] = useState(false);
   
@@ -191,6 +194,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
           activationCode: cleanCode,
           stage,
           academicPath,
+          preferredDailyHours: clampDailyHours(dailyHours),
           gender: gender as Gender,
           phoneNumber: cleanPhone
         });
@@ -474,6 +478,37 @@ export const LoginPage: React.FC<LoginPageProps> = ({
             {role === 'STUDENT' && studentAuthMode === 'register' && stage && (
               <div className="p-3 rounded-2xl bg-slate-900/60 border border-slate-800">
                 <PathQuestions stageId={stage} value={path} onChange={setPath} isArabic={isArabic} />
+              </div>
+            )}
+
+            {/* Daily study hours (Register Mode Only) */}
+            {role === 'STUDENT' && studentAuthMode === 'register' && (
+              <div className="p-3 rounded-2xl bg-slate-900/60 border border-slate-800">
+                <p className="text-sm font-bold text-white mb-1">
+                  {isArabic ? 'هتذاكر كام ساعة في اليوم؟' : 'How many hours will you study per day?'}
+                </p>
+                <p className="text-xs text-slate-400 mb-3">
+                  {isArabic ? 'اختار رقم تقدر تلتزم بيه. تقدر تغيّره بعدين.' : 'Pick a number you can really keep. You can change it later.'}
+                </p>
+                <div className="flex flex-wrap gap-2" role="radiogroup" aria-label={isArabic ? 'ساعات المذاكرة اليومية' : 'Daily study hours'}>
+                  {STUDY_HOUR_OPTIONS.map(h => (
+                    <button
+                      key={h}
+                      type="button"
+                      role="radio"
+                      aria-checked={dailyHours === h}
+                      onClick={() => setDailyHours(h)}
+                      className={`px-3.5 py-2.5 rounded-xl text-sm font-bold border transition-colors ${
+                        dailyHours === h
+                          ? 'bg-brand-blue text-white border-brand-blue'
+                          : 'bg-slate-900 text-slate-300 border-slate-700 hover:border-slate-500'
+                      }`}
+                    >
+                      {formatHours(h, isArabic)}
+                    </button>
+                  ))}
+                </div>
+                <p className="text-xs text-emerald-300/80 mt-3">{hoursHint(dailyHours, isArabic)}</p>
               </div>
             )}
 

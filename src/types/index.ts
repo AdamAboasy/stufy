@@ -282,6 +282,8 @@ export interface Student {
   studyProfile?: StudyProfile | null;
   /** المسار الدراسي من صفحة الإعدادات (لغات/عربي، النظام، الشعبة والمسار) */
   academicPath?: AcademicPath;
+  /** عدد ساعات المذاكرة اليومية اللي اختارها وقت التسجيل (يبدأ منها معالج الخطة) */
+  preferredDailyHours?: number;
   overallProgress: number; // 0-100
   notes?: string;
 }
