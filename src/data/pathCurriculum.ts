@@ -20,11 +20,12 @@ import {
   type CurriculumSubject,
   type StageCurriculum
 } from './curriculum.ts';
+import { applyMinistry, integratedScience, secondLanguageBook, subjectFromBook } from './ministryCurriculum.ts';
 
 /** مواد بتتدرّس بالإنجليزي في مدارس اللغات */
 export const ENGLISH_MEDIUM_SUBJECTS = new Set([
   'math', 'science', 'physics', 'chemistry', 'biology', 'geology',
-  'programming', 'accounting', 'business-admin', 'economics'
+  'programming', 'accounting', 'business-admin', 'economics', 'integrated-science'
 ]);
 
 const SECOND_LANG_NAMES: Record<string, { ar: string; en: string }> = {
@@ -304,15 +305,29 @@ export const buildPathCurriculum = ({ stageId, path }: PathCurriculumInput): Sta
     subjects = base.subjects.map(s => ({ ...s, chapters: s.chapters.map(c => ({ ...c })) }));
   }
 
+  // فهارس كتب الوزارة (الترم الأول 2026/27) بتحل محل التقدير لو متوفرة
+  if (p.system !== 'azhar') {
+    if (stageId === 'sec-1') {
+      const sci = integratedScience(stageId, p);
+      if (sci) {
+        subjects = subjects.filter(s => !['physics', 'chemistry', 'biology'].includes(s.id));
+        subjects.push(sci);
+      }
+    }
+    subjects = subjects.map(s => applyMinistry(s, stageId, p));
+  }
+
   // اللغة التانية: لكل طالب مدرسة. لو تخصصه «لغة تانية» (بكالوريا آداب) بتبقى مادة تخصص بوزن أكبر.
   if (school && p.secondLanguage) {
-    subjects.push(secondLanguageSubject(p.secondLanguage, p.bacSpecialization === 'second-language'));
+    const sl = secondLanguageSubject(p.secondLanguage, p.bacSpecialization === 'second-language');
+    const slBook = p.system === 'azhar' ? undefined : secondLanguageBook(stageId, p.secondLanguage, p);
+    subjects.push(slBook ? subjectFromBook(sl, stageId, slBook) : sl);
   }
 
   if (p.languageTrack === 'languages') subjects = subjects.map(localizeForLanguages);
 
   const note =
-    keys && subjects.some(s => s.verified)
+    subjects.some(s => s.verified) && (keys || p.system !== 'azhar')
       ? {
           sourceNoteAr:
             'قوائم المواد من الخطة المنشورة، وعناوين الأبواب تقديرية إلا المواد المعلّمة «موثّق» (من ملفات وزارة التربية والتعليم).',
