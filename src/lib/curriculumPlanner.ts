@@ -135,6 +135,8 @@ type Lesson = {
   chapterTitleEn: string;
   lessonNo: number;
   lessonsInChapter: number;
+  lessonTitle?: string;
+  page?: number;
   minutes: number;
 };
 
@@ -144,7 +146,10 @@ const orderLessons = (subjects: CurriculumSubject[]): Lesson[] => {
     const items: Lesson[] = [];
     subject.chapters.forEach((chapter, chapterIndex) => {
       for (let n = 1; n <= chapter.lessons; n++) {
+        const real = chapter.lessonList?.[n - 1];
         items.push({
+          lessonTitle: real?.title,
+          page: real?.page,
           subject,
           chapterIndex,
           chapterTitleAr: chapter.titleAr,
@@ -233,13 +238,17 @@ export const buildCurriculumPlan = (input: CurriculumPlanInput): GeneratedPlan =
         date,
         chapterTitle: lesson.chapterTitleEn,
         chapterTitleAr: lesson.chapterTitleAr,
-        pageFrom: 0,
-        pageTo: 0,
+        pageFrom: lesson.page || 0,
+        pageTo: lesson.page || 0,
         durationMinutes: lesson.minutes,
         kind: 'study',
         roundNumber: 0,
-        title: `${lesson.subject.name} — ${lesson.chapterTitleEn} (${lesson.lessonNo}/${lesson.lessonsInChapter})`,
-        titleAr: `${lesson.subject.nameAr} — ${lesson.chapterTitleAr} (درس ${lesson.lessonNo} من ${lesson.lessonsInChapter})`,
+        title: lesson.lessonTitle
+          ? `${lesson.subject.name} — ${lesson.chapterTitleEn}: ${lesson.lessonTitle}${lesson.page ? ` (p. ${lesson.page})` : ''}`
+          : `${lesson.subject.name} — ${lesson.chapterTitleEn} (${lesson.lessonNo}/${lesson.lessonsInChapter})`,
+        titleAr: lesson.lessonTitle
+          ? `${lesson.subject.nameAr} — ${lesson.chapterTitleAr}: ${lesson.lessonTitle}${lesson.page ? ` (ص ${lesson.page})` : ''}`
+          : `${lesson.subject.nameAr} — ${lesson.chapterTitleAr} (درس ${lesson.lessonNo} من ${lesson.lessonsInChapter})`,
         isCompleted: false
       });
       dayMinutes += lesson.minutes;

@@ -60,3 +60,19 @@ test('study load is spread: no long idle stretch then cram', () => {
   const avg = values.reduce((a, b) => a + b, 0) / values.length;
   assert.ok(max <= avg * 1.8, `max ${max} avg ${avg}`);
 });
+
+test('ministry lessons: session title carries the real lesson name and page', async () => {
+  const { buildPathCurriculum } = await import('../src/data/pathCurriculum.ts');
+  const { buildCurriculumPlan } = await import('../src/lib/curriculumPlanner.ts');
+  const cur = buildPathCurriculum({ stageId: 'prep-3', path: { system: 'general', languageTrack: 'arabic' } })!;
+  const plan = buildCurriculumPlan({
+    curriculum: cur, subjectIds: ['science'], dailyHours: 3, revisionRounds: 1,
+    startDate: '2026-12-20', examDate: '2027-01-20'
+  } as any);
+  const study = plan.sessions.filter((s: any) => s.kind === 'study');
+  const real = cur.subjects.find(s => s.id === 'science')!.chapters.flatMap(c => c.lessonList || []);
+  assert.ok(real.length > 0);
+  assert.ok(study.some((s: any) => s.titleAr.includes(real[0].title)));
+  const paged = real.find(l => l.page);
+  if (paged) assert.ok(study.some((s: any) => s.titleAr.includes(`ص ${paged.page}`) && s.pageFrom === paged.page));
+});

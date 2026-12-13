@@ -59,7 +59,7 @@ test('prep-3 term 1 is verified from the ministry books TOCs', async () => {
   assert.equal(c!.subjects.length, 5);
   assert.ok(c!.subjects.every(s => s.verified));
   const science = c!.subjects.find(s => s.id === 'science')!;
-  assert.deepEqual(science.chapters.map(x => x.lessons), [4, 3, 4, 2]);
+  assert.deepEqual(science.chapters.map(x => x.lessons), [3, 3, 2, 2]);
   const social = c!.subjects.find(s => s.id === 'social')!;
   assert.equal(social.chapters.length, 4);
 });
@@ -82,5 +82,34 @@ test('math/science: Arabic track in Arabic, languages track in English (any stag
 test('prep-1 term 1 verified subjects', () => {
   const c = buildPathCurriculum({ stageId: 'prep-1' })!;
   const v = c.subjects.filter(s => s.verified).map(s => s.id);
-  assert.deepEqual(v, ['english', 'math', 'science', 'social']);
+  assert.deepEqual(v, ['arabic', 'english', 'math', 'science', 'social']);
+});
+
+test('ministry xlsx: prep-3 science has real lessons with printed pages', () => {
+  const c = buildPathCurriculum({ stageId: 'prep-3', path: { system: 'general', languageTrack: 'arabic' } })!;
+  const sci = c.subjects.find(s => s.id === 'science')!;
+  assert.equal(sci.chapters.length, 4);
+  assert.equal(sci.chapters.reduce((a, x) => a + x.lessons, 0), 10);
+  const withList = sci.chapters.filter(x => x.lessonList && x.lessonList.length);
+  assert.ok(withList.length > 0);
+  assert.ok(withList.every(x => x.lessonList!.every(l => l.title.length > 0 && (l.page === undefined || l.page > 0))));
+});
+
+test('ministry xlsx: units without lessons are flagged as estimated', () => {
+  const c = buildPathCurriculum({ stageId: 'prep-1', path: { system: 'general', languageTrack: 'arabic' } })!;
+  const en = c.subjects.find(s => s.id === 'english')!;
+  assert.equal(en.chapters.length, 6);
+  assert.ok(en.chapters.every(x => x.lessonsEstimated && x.lessons >= 1));
+});
+
+test('ministry xlsx: sec-1 uses Integrated Science instead of physics/chemistry/biology', () => {
+  const c = buildPathCurriculum({ stageId: 'sec-1', path: { system: 'general', languageTrack: 'arabic' } })!;
+  const ids = c.subjects.map(s => s.id);
+  assert.ok(ids.includes('integrated-science'));
+  assert.ok(!ids.includes('physics') && !ids.includes('chemistry') && !ids.includes('biology'));
+});
+
+test('azhar path is untouched by ministry data', () => {
+  const c = buildPathCurriculum({ stageId: 'prep-3', path: { system: 'azhar', languageTrack: 'arabic' } })!;
+  assert.ok(c.subjects.every(s => !s.chapters.some(ch => ch.lessonList)));
 });

@@ -16,8 +16,12 @@ export interface CurriculumChapter {
   id: string;
   titleAr: string;
   titleEn: string;
-  /** تقدير عدد الدروس/الأفكار داخل الباب — بيُستخدم لتقسيم الجلسات */
+  /** عدد الدروس داخل الباب — بيُستخدم لتقسيم الجلسات */
   lessons: number;
+  /** دروس الباب بأسمائها وأرقام صفحاتها من فهرس الكتاب الرسمي (لو متوفرة) */
+  lessonList?: { title: string; page?: number }[];
+  /** true لو عدد الدروس تقديري (الفهرس بيعرض وحدات بس) */
+  lessonsEstimated?: boolean;
 }
 
 export interface CurriculumSubject {
