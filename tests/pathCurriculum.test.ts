@@ -109,7 +109,43 @@ test('ministry xlsx: sec-1 uses Integrated Science instead of physics/chemistry/
   assert.ok(!ids.includes('physics') && !ids.includes('chemistry') && !ids.includes('biology'));
 });
 
-test('azhar path is untouched by ministry data', () => {
+test('azhar path does not get the general-system books for civil subjects', () => {
   const c = buildPathCurriculum({ stageId: 'prep-3', path: { system: 'azhar', languageTrack: 'arabic' } })!;
-  assert.ok(c.subjects.every(s => !s.chapters.some(ch => ch.lessonList)));
+  for (const id of ['math', 'science', 'english', 'social']) {
+    const s = c.subjects.find(x => x.id === id)!;
+    assert.ok(!s.chapters.some(ch => ch.lessonList), id);
+  }
+});
+
+test('azhar: prep-3 uses Azhar Arabic + religious books, fiqh follows the chosen madhhab', () => {
+  const c = buildPathCurriculum({ stageId: 'prep-3', path: { system: 'azhar', languageTrack: 'arabic', fiqhMadhhab: 'shafii' } })!;
+  const ids = c.subjects.map(s => s.id);
+  for (const id of ['arabic', 'usul-din', 'tawhid-tafsir', 'hadith-sira', 'fiqh']) assert.ok(ids.includes(id), id);
+  assert.equal(c.subjects.find(s => s.id === 'fiqh')!.nameAr, 'الفقه شافعي');
+  const arabic = c.subjects.find(s => s.id === 'arabic')!;
+  assert.ok(arabic.verified && arabic.chapters.every(ch => ch.lessonList && ch.lessonList.length > 0));
+  // المواد المدنية بتفضل
+  assert.ok(ids.includes('math') && ids.includes('science'));
+});
+
+test('azhar: no madhhab chosen means no fiqh subject (never guessed)', () => {
+  const c = buildPathCurriculum({ stageId: 'sec-1', path: { system: 'azhar', languageTrack: 'arabic' } })!;
+  assert.ok(!c.subjects.some(s => s.id === 'fiqh'));
+  assert.ok(c.subjects.some(s => s.id === 'balagha') && c.subjects.some(s => s.id === 'tawhid'));
+});
+
+test('azhar: sec-2 replaces generic Arabic with language sciences; lessons carry page ranges in order', () => {
+  const c = buildPathCurriculum({ stageId: 'sec-2', path: { system: 'azhar', languageTrack: 'arabic', fiqhMadhhab: 'hanafi' } })!;
+  const ids = c.subjects.map(s => s.id);
+  assert.ok(!ids.includes('arabic'));
+  for (const id of ['balagha', 'nahw', 'sarf', 'mantiq', 'arud']) assert.ok(ids.includes(id), id);
+  for (const s of c.subjects.filter(x => x.chapters.some(ch => ch.lessonList))) {
+    const pages = s.chapters.flatMap(ch => ch.lessonList || []).map(l => l.page).filter((p): p is number => !!p);
+    assert.deepEqual(pages, [...pages].sort((a, b) => a - b), `${s.id} pages ascending`);
+  }
+});
+
+test('azhar: other systems never get religious subjects', () => {
+  const c = buildPathCurriculum({ stageId: 'sec-1', path: { system: 'general', languageTrack: 'arabic', fiqhMadhhab: 'hanafi' } })!;
+  assert.ok(!c.subjects.some(s => s.id === 'fiqh' || s.id === 'tawhid'));
 });

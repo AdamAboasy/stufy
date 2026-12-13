@@ -19,7 +19,7 @@ export interface CurriculumChapter {
   /** عدد الدروس داخل الباب — بيُستخدم لتقسيم الجلسات */
   lessons: number;
   /** دروس الباب بأسمائها وأرقام صفحاتها من فهرس الكتاب الرسمي (لو متوفرة) */
-  lessonList?: { title: string; page?: number }[];
+  lessonList?: { title: string; page?: number; pageTo?: number }[];
   /** true لو عدد الدروس تقديري (الفهرس بيعرض وحدات بس) */
   lessonsEstimated?: boolean;
 }

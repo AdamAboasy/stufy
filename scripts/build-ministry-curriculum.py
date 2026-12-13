@@ -6,7 +6,8 @@
 المفتاح = "<system>|<stage>|<subjectId>|<variant>" حيث:
   system  : g (عام/ثانوية عامة) أو b (بكالوريا)
   variant : ar / en / any  (لغة تدريس المادة)
-الأزهر والترم الثاني مستبعدين (التطبيق لسه مش بيعرض مواد الأزهر).
+الأزهر: system = a. فهارس كتبه مسطّحة (من غير وحدات)، فبتتقسّم لجلسات بحسب نطاق الصفحات
+(حوالي AZ_PAGES صفحة للجلسة) وبتتجمّع في أبواب كل AZ_PER_CHAPTER جلسات. الترم الثاني مستبعد.
 """
 import sys, re, json, collections, openpyxl
 
@@ -53,6 +54,59 @@ def subject_id(stage, system, name, lang):
     if n.startswith('العلوم المتكاملة'): return 'integrated-science'
     return None
 
+AZ_PAGES = 8
+AZ_PER_CHAPTER = 6
+GENERIC = re.compile(r'^(المناقشة|التدريبات|تدريبات|أسئلة|مناقشة|مقدمة|الأنشطة|نشاط|تقويم|اختبر)', re.I)
+
+def pick_title(ch):
+    for t, _ in ch:
+        if not GENERIC.search(t): return t
+    return ch[0][0]
+AZ_IDS = [
+    (r'^اللغة العربية - الفصل الدراسي الأول', 'arabic'),
+    (r'^أصول الدين', 'usul-din'), (r'^توحيد وتفسير', 'tawhid-tafsir'), (r'^حديث وسيرة', 'hadith-sira'),
+    (r'التوحيد', 'tawhid'), (r'تفسير', 'tafsir'), (r'^الحديث|فتح المبدي', 'hadith'),
+    (r'^الثقافة الإسلامية', 'islamic-culture'),
+    (r'فقه حنفي|^الفقه الحنفي', 'fiqh-hanafi'), (r'فقه شافعي|^الفقه الشافعي', 'fiqh-shafii'),
+    (r'فقه مالكي|^الفقه المالكي', 'fiqh-maliki'),
+    (r'^البلاغة', 'balagha'), (r'^الصرف', 'sarf'), (r'ابن عقيل', 'nahw'), (r'^المنطق', 'mantiq'),
+    (r'^تاريخ الأدب', 'tarikh-adab'), (r'^المطالعة', 'mutalaa'), (r'^العروض', 'arud'),
+    (r'الميراث', 'mirath'), (r'^مذكرة الفرق', 'firaq'),
+]
+
+def azhar_id(name):
+    for pat, sid in AZ_IDS:
+        if re.search(pat, name): return sid
+    return None
+
+def azhar_chapters(rs):
+    ents = [((r[6] or '').strip(), num(r[7])) for r in rs if (r[6] or '').strip()]
+    # صفوف الملف مش دايمًا بترتيب الكتاب: بنرتّب بالصفحة (والصف من غير صفحة بيلزق في اللي قبله)
+    keyed, last_pg = [], 0
+    for i, (t, pg) in enumerate(ents):
+        if pg is not None: last_pg = pg
+        keyed.append((last_pg, i, t, pg))
+    ents = [(t, pg) for _, _, t, pg in sorted(keyed)]
+    chunks, cur = [], []
+    for t, pg in ents:
+        if cur and pg is not None and cur[0][1] is not None and pg - cur[0][1] >= AZ_PAGES:
+            chunks.append(cur); cur = []
+        cur.append((t, pg))
+    if cur: chunks.append(cur)
+    lessons = []
+    for i, ch in enumerate(chunks):
+        first = ch[0][1]
+        nxt = next((c[0][1] for c in chunks[i + 1:] if c[0][1] is not None), None)
+        last = max([p for _, p in ch if p is not None], default=first)
+        end = max(last, nxt - 1) if nxt is not None and nxt - 1 >= (last or 0) and (first is not None) and nxt - 1 - first < 2 * AZ_PAGES else last
+        lessons.append([pick_title(ch), first, end if (first is not None and end is not None and end > first) else None])
+    out = []
+    for i in range(0, len(lessons), AZ_PER_CHAPTER):
+        grp = lessons[i:i + AZ_PER_CHAPTER]
+        a = next((l[1] for l in grp if l[1]), None); b = max([l[2] or l[1] or 0 for l in grp] or [0])
+        out.append({'t': grp[0][0] + (f' (ص {a}–{b})' if a and b and b > a else ''), 'l': grp})
+    return out
+
 def num(v):
     try: return int(str(v).strip())
     except Exception: return None
@@ -63,12 +117,19 @@ def main(path):
     books = collections.OrderedDict()
     for r in rows:
         grade, lang, subj, term, lvl, unit, lesson, page, status, note, url, track, system = r
-        if system == 'الأزهر' or term == 'الترم الثاني' or grade not in GRADE: continue
+        if term == 'الترم الثاني' or grade not in GRADE: continue
         books.setdefault((url, subj), []).append(r)
     out = collections.OrderedDict()
     for (url, subj), rs in books.items():
         grade, lang = rs[0][0], rs[0][1]
-        system = 'b' if rs[0][12] == 'البكالوريا' else 'g'
+        system = 'b' if rs[0][12] == 'البكالوريا' else 'a' if rs[0][12] == 'الأزهر' else 'g'
+        if system == 'a':
+            sid = azhar_id(subj)
+            if not sid or len(rs) < 5: continue
+            chapters = azhar_chapters(rs)
+            key = f"a|{GRADE[grade]}|{sid}|any"
+            if key not in out and chapters: out[key] = {'src': url, 'chapters': chapters}
+            continue
         sid = subject_id(GRADE[grade], system, subj, lang)
         if not sid: continue
         v = variant(subj, lang)
@@ -100,7 +161,7 @@ def main(path):
     with open('src/data/ministry/term1-2026-27.ts', 'w', encoding='utf8') as f:
         f.write('// ملف مولَّد — لا تعدّله يدويًا. المصدر: scripts/build-ministry-curriculum.py + ملف فهارس كتب الوزارة (xlsx)\n')
         f.write('// Generated file. Ministry books, Term 1, 2026/27.\n')
-        f.write('export interface MinistryChapterData { t: string; l: [string, number | null][] }\n')
+        f.write('export interface MinistryChapterData { t: string; l: [string, number | null, number?][] }\n')
         f.write('export interface MinistryBookData { src: string; chapters: MinistryChapterData[] }\n')
         f.write('export const MINISTRY_TERM1: Record<string, MinistryBookData> = ' + body + ';\n')
     print(len(out), 'subjects')

@@ -45,3 +45,13 @@ test('second language is required for every school stage, not for university', (
   });
   assert.equal(finalizePath('prep-2', { languageTrack: 'languages', system: 'general' }), null);
 });
+
+test('azhar asks for the fiqh madhhab, others drop it', () => {
+  assert.ok(requiredQuestions('prep-1', { system: 'azhar' }).includes('fiqhMadhhab'));
+  assert.ok(!requiredQuestions('prep-1', { system: 'general' }).includes('fiqhMadhhab'));
+  assert.equal(firstMissingQuestion('prep-1', { languageTrack: 'arabic', system: 'azhar', secondLanguage: 'french' }), 'fiqhMadhhab');
+  const ok = finalizePath('prep-1', { languageTrack: 'arabic', system: 'azhar', secondLanguage: 'french', fiqhMadhhab: 'maliki' });
+  assert.equal(ok?.fiqhMadhhab, 'maliki');
+  assert.equal(sanitizePath('prep-1', { system: 'general', fiqhMadhhab: 'maliki' }).fiqhMadhhab, undefined);
+  assert.equal(patchPath('prep-1', { system: 'azhar', fiqhMadhhab: 'maliki' }, { system: 'general' }).fiqhMadhhab, undefined);
+});
