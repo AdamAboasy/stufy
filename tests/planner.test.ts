@@ -99,3 +99,26 @@ test('doneLessons: study skips finished lessons but revision still covers every 
   const f1 = checkCurriculumFeasibility(cur, ['science'], '2027-02-20', 3, [], '2026-12-20', { science: 4 });
   assert.equal(f1.lessons, f0.lessons - 4);
 });
+
+test('recommendDailyHours: advice follows start point, and confirms good hours', async () => {
+  const { buildPathCurriculum } = await import('../src/data/pathCurriculum.ts');
+  const { recommendDailyHours } = await import('../src/lib/curriculumPlanner.ts');
+  const cur = buildPathCurriculum({ stageId: 'prep-3', path: { system: 'general', languageTrack: 'arabic' } })!;
+  const ids = cur.subjects.map(s => s.id);
+  const total = Object.fromEntries(cur.subjects.map(s => [s.id, s.chapters.reduce((a, c) => a + c.lessons, 0)]));
+  const args = (hours: number, done: Record<string, number> = {}) =>
+    recommendDailyHours(cur, ids, '2027-02-20', hours, [5], '2026-12-20', done, 1);
+  const scratch = args(2);
+  const mostlyDone = args(2, total);
+  assert.equal(scratch.fromScratch, true);
+  assert.ok(scratch.recommendedHours >= 0.5);
+  assert.ok(mostlyDone.recommendedHours <= scratch.recommendedHours);
+  // ساعات تساوي التوصية = مظبوطة
+  assert.equal(args(scratch.recommendedHours).verdict, 'ok');
+  // أقل من التوصية = low أو impossible، أكتر بكتير = plenty
+  assert.ok(['low', 'impossible'].includes(args(0.5).verdict) || scratch.recommendedHours <= 0.5);
+  assert.equal(args(scratch.recommendedHours + 3).verdict, 'plenty');
+  // مفيش أيام
+  assert.equal(recommendDailyHours(cur, ids, '2026-12-20', 2, [], '2026-12-20').verdict, 'no-days');
+  assert.match(scratch.messageAr, /[؀-ۿ]/);
+});

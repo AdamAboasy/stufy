@@ -138,6 +138,104 @@ export const checkCurriculumFeasibility = (
   };
 };
 
+export type HoursVerdict = 'ok' | 'plenty' | 'low' | 'impossible' | 'no-days';
+
+export interface HoursRecommendation {
+  /** ساعات يومية مريحة (استخدام ~70% من الوقت المتاح) */
+  recommendedHours: number;
+  verdict: HoursVerdict;
+  /** الطالب هيبدأ كل المواد من الأول؟ */
+  fromScratch: boolean;
+  /** هل الرقم الموصى بيه واقعي (≤ 8 ساعات)؟ */
+  realistic: boolean;
+  remainingLessons: number;
+  messageAr: string;
+  messageEn: string;
+}
+
+const COMFORT_UTILIZATION = 0.7;
+const MAX_REALISTIC_HOURS = 8;
+
+/**
+ * توصية بعدد ساعات المذاكرة اليومية بحسب اللي فاضل من المنهج (بعد نقطة البداية) وتاريخ الامتحان.
+ * المقياس: الدراسة + جولات المراجعة تاخد ~70% بس من الوقت المتاح، عشان ميبقاش فيه ضغط ويفضل هامش.
+ */
+export const recommendDailyHours = (
+  curriculum: StageCurriculum,
+  subjectIds: string[],
+  examDate: string,
+  dailyHours: number,
+  daysOff: number[] = [],
+  startDate: string = toIsoDate(new Date()),
+  doneLessons: Record<string, number> = {},
+  revisionRounds = 1
+): HoursRecommendation => {
+  const subjects = selectSubjects(curriculum, subjectIds);
+  const studyMinutes = subjects.reduce((sum, s) => sum + subjectMinutes(s, doneLessons[s.id]), 0);
+  const remainingLessons = subjects.reduce(
+    (sum, s) => sum + s.chapters.reduce((i, c) => i + c.lessons, 0) - clampDone(s, doneLessons[s.id]),
+    0
+  );
+  const fromScratch = subjects.every(s => clampDone(s, doneLessons[s.id]) === 0);
+  const usable = usableDayOffsets(startDate, examDate, daysOff).length;
+  const rounds = Math.max(0, Math.min(4, Math.round(revisionRounds)));
+  const need = studyMinutes * (1 + REVISION_RATIO * rounds);
+
+  if (usable === 0) {
+    return {
+      recommendedHours: 0, verdict: 'no-days', fromScratch, realistic: false, remainingLessons,
+      messageAr: 'مفيش أيام مذاكرة قبل الامتحان. غيّر تاريخ الامتحان أو قلّل أيام الراحة.',
+      messageEn: 'No study days before the exam. Change the exam date or reduce days off.'
+    };
+  }
+
+  const perHour = usable * 60 * STUDY_EFFICIENCY * COMFORT_UTILIZATION;
+  const recommendedHours = Math.max(0.5, Math.ceil((need / perHour) * 2) / 2);
+  const realistic = recommendedHours <= MAX_REALISTIC_HOURS;
+  const availableAtChosen = usable * dailyCapacityMinutes(dailyHours);
+  const hardFits = studyMinutes <= availableAtChosen;
+
+  let verdict: HoursVerdict;
+  if (dailyHours >= recommendedHours + 2 && studyMinutes > 0) verdict = 'plenty';
+  else if (dailyHours >= recommendedHours) verdict = 'ok';
+  else if (hardFits) verdict = 'low';
+  else verdict = 'impossible';
+  if (studyMinutes === 0) verdict = 'ok';
+
+  const h = (n: number, ar: boolean) => (ar ? (n === 1 ? 'ساعة' : n === 2 ? 'ساعتين' : `${n} ساعة`) : `${n} h`);
+  const why = {
+    ar: fromScratch ? `علشان هتبدأ من الأول (${remainingLessons} درس)` : `علشان فاضل ${remainingLessons} درس`,
+    en: fromScratch ? `since you start from the beginning (${remainingLessons} lessons)` : `with ${remainingLessons} lessons left`
+  };
+  const tooMuchAr = realistic ? '' : ' ده كتير على كل يوم: قلّل المواد أو ابدأ من درس أبعد.';
+  const tooMuchEn = realistic ? '' : ' That is a lot for every day: drop a subject or start further in.';
+
+  const messages: Record<HoursVerdict, { ar: string; en: string }> = {
+    ok: {
+      ar: `ساعاتك مظبوطة (${h(dailyHours, true)} في اليوم). كده هتخلّص المنهج وتراجع من غير ضغط.`,
+      en: `Your hours are right (${h(dailyHours, false)} a day). You will finish and revise without pressure.`
+    },
+    plenty: {
+      ar: `عندك وقت زيادة. ${h(recommendedHours, true)} في اليوم كفاية ${why.ar}، وتفضل مرتاح.`,
+      en: `You have spare time. ${h(recommendedHours, false)} a day is enough ${why.en}, and you stay comfortable.`
+    },
+    low: {
+      ar: `${why.ar} ننصحك بـ${h(recommendedHours, true)} في اليوم عشان ميبقاش فيه ضغط. بـ${h(dailyHours, true)} هتخلّص بس من غير مراجعة كفاية.${tooMuchAr}`,
+      en: `${why.en} we suggest ${h(recommendedHours, false)} a day to avoid pressure. With ${h(dailyHours, false)} you finish but with little revision.${tooMuchEn}`
+    },
+    impossible: {
+      ar: `${why.ar} بـ${h(dailyHours, true)} مش هتلحق. محتاج على الأقل ${h(recommendedHours, true)} في اليوم.${tooMuchAr}`,
+      en: `${why.en} ${h(dailyHours, false)} a day will not be enough. You need about ${h(recommendedHours, false)}.${tooMuchEn}`
+    },
+    'no-days': { ar: '', en: '' }
+  };
+
+  return {
+    recommendedHours, verdict, fromScratch, realistic, remainingLessons,
+    messageAr: messages[verdict].ar, messageEn: messages[verdict].en
+  };
+};
+
 type Lesson = {
   subject: CurriculumSubject;
   chapterIndex: number;

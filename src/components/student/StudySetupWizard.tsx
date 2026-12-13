@@ -1,4 +1,4 @@
-import { clampDailyHours } from '../../lib/studyHours';
+import { clampDailyHours, formatHours } from '../../lib/studyHours';
 import React, { useMemo, useState } from 'react';
 import { GeneratedPlan, Student, StudyProfile } from '../../types';
 import { ACADEMIC_STAGES } from '../../data/academicStages';
@@ -7,6 +7,7 @@ import { buildPathCurriculum } from '../../data/pathCurriculum';
 import {
   buildCurriculumPlan,
   checkCurriculumFeasibility,
+  recommendDailyHours,
   clampDone,
   availableStudyHours
 } from '../../lib/curriculumPlanner';
@@ -24,7 +25,8 @@ import {
   BookOpen,
   ListChecks,
   NotebookPen,
-  Flag
+  Flag,
+  Lightbulb
 } from 'lucide-react';
 
 interface StudySetupWizardProps {
@@ -96,6 +98,11 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
     if (!curriculum || !examDate) return null;
     return checkCurriculumFeasibility(curriculum, selectedSubjects, examDate, dailyHours, daysOff, undefined, doneLessons);
   }, [curriculum, selectedSubjects, examDate, dailyHours, daysOff, doneLessons]);
+
+  const recommendation = useMemo(() => {
+    if (!curriculum || !examDate) return null;
+    return recommendDailyHours(curriculum, selectedSubjects, examDate, dailyHours, daysOff, undefined, doneLessons, revisionRounds);
+  }, [curriculum, selectedSubjects, examDate, dailyHours, daysOff, doneLessons, revisionRounds]);
 
   const toggleDayOff = (day: number) =>
     setDaysOff(prev => (prev.includes(day) ? prev.filter(d => d !== day) : [...prev, day]));
@@ -476,6 +483,34 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                     className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white text-[11px] leading-relaxed resize-none"
                   />
                 </div>
+
+                {recommendation && recommendation.verdict !== 'no-days' && (
+                  <div
+                    className={`p-3 rounded-2xl border text-[11px] leading-relaxed flex items-start gap-2 ${
+                      recommendation.verdict === 'ok' || recommendation.verdict === 'plenty'
+                        ? 'bg-emerald-950/30 border-emerald-500/30 text-emerald-200'
+                        : 'bg-amber-950/30 border-amber-500/30 text-amber-200'
+                    }`}
+                    role="status"
+                  >
+                    <Lightbulb className="w-4 h-4 shrink-0 mt-0.5" />
+                    <div className="space-y-1.5">
+                      <div className="font-bold">{isArabic ? 'توصيتنا لساعات المذاكرة' : 'Our study-hours tip'}</div>
+                      <div>{isArabic ? recommendation.messageAr : recommendation.messageEn}</div>
+                      {recommendation.verdict !== 'ok' && recommendation.realistic && recommendation.recommendedHours !== dailyHours && (
+                        <button
+                          type="button"
+                          onClick={() => setDailyHours(clampDailyHours(recommendation.recommendedHours))}
+                          className="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-white text-[10px] font-bold"
+                        >
+                          {isArabic
+                            ? `خلّيها ${formatHours(recommendation.recommendedHours, true)} في اليوم`
+                            : `Set to ${formatHours(recommendation.recommendedHours, false)} a day`}
+                        </button>
+                      )}
+                    </div>
+                  </div>
+                )}
 
                 {feasibility && (
                   <div
