@@ -76,3 +76,26 @@ test('ministry lessons: session title carries the real lesson name and page', as
   const paged = real.find(l => l.page);
   if (paged) assert.ok(study.some((s: any) => s.titleAr.includes(`ص ${paged.page}`) && s.pageFrom === paged.page));
 });
+
+test('doneLessons: study skips finished lessons but revision still covers every chapter', async () => {
+  const { buildPathCurriculum } = await import('../src/data/pathCurriculum.ts');
+  const { buildCurriculumPlan, checkCurriculumFeasibility, clampDone } = await import('../src/lib/curriculumPlanner.ts');
+  const cur = buildPathCurriculum({ stageId: 'prep-3', path: { system: 'general', languageTrack: 'arabic' } })!;
+  const sci = cur.subjects.find(s => s.id === 'science')!;
+  const total = sci.chapters.reduce((a, c) => a + c.lessons, 0);
+  const base = { curriculum: cur, subjectIds: ['science'], dailyHours: 3, revisionRounds: 1, startDate: '2026-12-20', examDate: '2027-02-20' };
+  const full: any = buildCurriculumPlan(base as any);
+  const part: any = buildCurriculumPlan({ ...base, doneLessons: { science: 4 } } as any);
+  const study = (p: any) => p.sessions.filter((s: any) => s.kind === 'study');
+  assert.equal(study(full).length, total);
+  assert.equal(study(part).length, total - 4);
+  const firstReal = sci.chapters.flatMap(c => c.lessonList || [])[0].title;
+  assert.ok(!study(part).some((s: any) => s.titleAr.includes(firstReal)));
+  const rev = (p: any) => p.sessions.filter((s: any) => s.kind !== 'study').length;
+  assert.equal(rev(part) > 0, rev(full) > 0);
+  assert.equal(clampDone(sci, 999), total);
+  assert.equal(clampDone(sci, -3), 0);
+  const f0 = checkCurriculumFeasibility(cur, ['science'], '2027-02-20', 3, [], '2026-12-20', {});
+  const f1 = checkCurriculumFeasibility(cur, ['science'], '2027-02-20', 3, [], '2026-12-20', { science: 4 });
+  assert.equal(f1.lessons, f0.lessons - 4);
+});
