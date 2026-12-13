@@ -7,6 +7,7 @@ import { buildPathCurriculum } from '../../data/pathCurriculum';
 import {
   buildCurriculumPlan,
   checkCurriculumFeasibility,
+  clampDone,
   availableStudyHours
 } from '../../lib/curriculumPlanner';
 import {
@@ -22,7 +23,8 @@ import {
   Coffee,
   BookOpen,
   ListChecks,
-  NotebookPen
+  NotebookPen,
+  Flag
 } from 'lucide-react';
 
 interface StudySetupWizardProps {
@@ -77,6 +79,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
   const [examDate, setExamDate] = useState(defaultExamDate());
   const [revisionRounds, setRevisionRounds] = useState(1);
   const [subjectIds, setSubjectIds] = useState<string[]>([]);
+  const [doneLessons, setDoneLessons] = useState<Record<string, number>>({});
   const [routineNotes, setRoutineNotes] = useState('');
   const [error, setError] = useState<string | null>(null);
 
@@ -91,8 +94,8 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
 
   const feasibility = useMemo(() => {
     if (!curriculum || !examDate) return null;
-    return checkCurriculumFeasibility(curriculum, selectedSubjects, examDate, dailyHours, daysOff);
-  }, [curriculum, selectedSubjects, examDate, dailyHours, daysOff]);
+    return checkCurriculumFeasibility(curriculum, selectedSubjects, examDate, dailyHours, daysOff, undefined, doneLessons);
+  }, [curriculum, selectedSubjects, examDate, dailyHours, daysOff, doneLessons]);
 
   const toggleDayOff = (day: number) =>
     setDaysOff(prev => (prev.includes(day) ? prev.filter(d => d !== day) : [...prev, day]));
@@ -105,6 +108,8 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
     !!examDate &&
     new Date(`${examDate}T00:00:00`).getTime() > Date.now() &&
     selectedSubjects.length > 0;
+
+  const hasDone = Object.values(doneLessons).some(n => n > 0);
 
   const handleBuild = () => {
     if (!curriculum) {
@@ -127,7 +132,8 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
       dailyHours,
       daysOff,
       revisionRounds,
-      startDate: todayIso()
+      startDate: todayIso(),
+      doneLessons: hasDone ? doneLessons : undefined
     });
 
     const profile: StudyProfile = {
@@ -398,6 +404,59 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                     })}
                   </div>
                 </div>
+
+                {/* where to start */}
+                {selectedSubjects.length > 0 && (
+                  <div className="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2.5">
+                    <span className="text-[11px] font-bold text-slate-200 flex items-center gap-1.5">
+                      <Flag className="w-3.5 h-3.5 text-brand-blue-electric" />
+                      {isArabic ? 'هتبدأ كل مادة من فين؟' : 'Where do you start each subject?'}
+                    </span>
+                    <p className="text-[10px] text-slate-500 leading-relaxed">
+                      {isArabic
+                        ? 'لو ذاكرت جزء قبل كده، اختار أول درس لسه ما ذاكرتوش. الخطة هتبدأ منه، والمراجعة هتفضل شاملة المنهج كله.'
+                        : 'If you already studied part of it, pick the first lesson you have not studied. The plan starts there; revision still covers everything.'}
+                    </p>
+                    {curriculum.subjects.filter(s => selectedSubjects.includes(s.id)).map(subject => {
+                      const flat = subject.chapters.flatMap((c, ci) =>
+                        Array.from({ length: c.lessons }, (_, n) => {
+                          const real = c.lessonList?.[n];
+                          const chapter = isArabic ? c.titleAr : c.titleEn;
+                          const label = real
+                            ? `${real.title}${real.page ? ` (${isArabic ? 'ص' : 'p.'} ${real.page})` : ''}`
+                            : `${chapter} — ${isArabic ? 'درس' : 'lesson'} ${n + 1}`;
+                          return { key: `${ci}-${n}`, label };
+                        })
+                      );
+                      const done = clampDone(subject, doneLessons[subject.id]);
+                      return (
+                        <div key={subject.id} className="space-y-1">
+                          <div className="flex items-center justify-between gap-2">
+                            <span className="text-[10px] font-bold text-slate-300">
+                              {isArabic ? subject.nameAr : subject.name}
+                            </span>
+                            <span className="text-[10px] text-slate-500 font-mono">
+                              {isArabic ? `ذاكرت ${done} من ${flat.length}` : `${done} of ${flat.length} done`}
+                            </span>
+                          </div>
+                          <select
+                            value={done}
+                            onChange={e => setDoneLessons(prev => ({ ...prev, [subject.id]: Number(e.target.value) }))}
+                            aria-label={isArabic ? `ابدأ ${subject.nameAr} من` : `Start ${subject.name} from`}
+                            className="w-full px-2.5 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white text-[11px]"
+                          >
+                            <option value={0}>{isArabic ? 'من الأول' : 'From the beginning'}</option>
+                            {flat.slice(1).map((l, i) => (
+                              <option key={l.key} value={i + 1}>
+                                {isArabic ? 'ابدأ من: ' : 'Start from: '}{l.label}
+                              </option>
+                            ))}
+                          </select>
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
 
                 {/* routine notes */}
                 <div className="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2">

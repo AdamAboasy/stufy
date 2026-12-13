@@ -49,7 +49,16 @@ export interface CurriculumPlanInput {
   /** عدد جولات المراجعة المطلوبة (قد ينقص تلقائياً لو الوقت ضيق) */
   revisionRounds: number; // 0..4
   startDate?: string;
+  /** عدد الدروس اللي الطالب خلّصها فعلاً في كل مادة (بترتيب الكتاب) — بتتخطّى في الدراسة وبتفضل في المراجعة */
+  doneLessons?: Record<string, number>;
 }
+
+/** عدد الدروس المتخطّاة لمادة (بين 0 وعدد دروسها) */
+export const clampDone = (subject: CurriculumSubject, done?: number): number => {
+  const total = subject.chapters.reduce((s, c) => s + c.lessons, 0);
+  const n = Math.floor(Number(done) || 0);
+  return Math.max(0, Math.min(total, n));
+};
 
 const lessonMinutes = (s: CurriculumSubject): number => s.minutesPerLesson || DEFAULT_LESSON_MINUTES;
 
@@ -81,8 +90,8 @@ export const availableStudyHours = (
 const selectSubjects = (curriculum: StageCurriculum, subjectIds?: string[]): CurriculumSubject[] =>
   curriculum.subjects.filter(s => (subjectIds && subjectIds.length > 0 ? subjectIds.includes(s.id) : true));
 
-const subjectMinutes = (s: CurriculumSubject): number =>
-  s.chapters.reduce((sum, c) => sum + c.lessons, 0) * lessonMinutes(s);
+const subjectMinutes = (s: CurriculumSubject, done = 0): number =>
+  Math.max(0, s.chapters.reduce((sum, c) => sum + c.lessons, 0) - clampDone(s, done)) * lessonMinutes(s);
 
 /** هل الوقت كافي لتغطية المنهج؟ */
 export const checkCurriculumFeasibility = (
@@ -91,11 +100,12 @@ export const checkCurriculumFeasibility = (
   examDate: string,
   dailyHours: number,
   daysOff: number[] = [],
-  startDate: string = toIsoDate(new Date())
+  startDate: string = toIsoDate(new Date()),
+  doneLessons: Record<string, number> = {}
 ) => {
   const subjects = selectSubjects(curriculum, subjectIds);
-  const lessons = subjects.reduce((sum, s) => sum + s.chapters.reduce((i, c) => i + c.lessons, 0), 0);
-  const neededMinutes = subjects.reduce((sum, s) => sum + subjectMinutes(s), 0);
+  const lessons = subjects.reduce((sum, s) => sum + s.chapters.reduce((i, c) => i + c.lessons, 0) - clampDone(s, doneLessons[s.id]), 0);
+  const neededMinutes = subjects.reduce((sum, s) => sum + subjectMinutes(s, doneLessons[s.id]), 0);
   const usable = usableDayOffsets(startDate, examDate, daysOff).length;
   const capacity = dailyCapacityMinutes(dailyHours);
   const availableMinutes = usable * capacity;
@@ -142,7 +152,7 @@ type Lesson = {
 };
 
 /** ترتيب الدروس: داخل كل مادة بترتيب الأبواب، وبين المواد بالتناوب حسب نسبة الإنجاز */
-const orderLessons = (subjects: CurriculumSubject[]): Lesson[] => {
+const orderLessons = (subjects: CurriculumSubject[], done: Record<string, number> = {}): Lesson[] => {
   const queues = subjects.map(subject => {
     const items: Lesson[] = [];
     subject.chapters.forEach((chapter, chapterIndex) => {
@@ -162,7 +172,7 @@ const orderLessons = (subjects: CurriculumSubject[]): Lesson[] => {
         });
       }
     });
-    return { items, done: 0 };
+    return { items: items.slice(clampDone(subject, done[subject.id])), done: 0 };
   });
 
   const out: Lesson[] = [];
@@ -194,7 +204,9 @@ export const buildCurriculumPlan = (input: CurriculumPlanInput): GeneratedPlan =
   let usable = usableDayOffsets(startDate, examDate, input.daysOff || []);
   if (usable.length === 0) usable = [0];
 
-  const lessons = orderLessons(subjects);
+  const lessons = orderLessons(subjects, input.doneLessons);
+  // المراجعة بتغطي كل الأبواب حتى اللي الطالب خلّص دروسها قبل كده
+  const allLessons = input.doneLessons ? orderLessons(subjects) : lessons;
   const studyMinutesTotal = lessons.reduce((sum, l) => sum + l.minutes, 0);
 
   // مراجعة جولة واحدة = 35% من زمن الدراسة
@@ -267,7 +279,7 @@ export const buildCurriculumPlan = (input: CurriculumPlanInput): GeneratedPlan =
   {
     // نفس ترتيب الدراسة، لكن بباب واحد = مراجعة واحدة
     const seen = new Set<string>();
-    for (const l of lessons) {
+    for (const l of allLessons) {
       const key = `${l.subject.id}:${l.chapterIndex}`;
       if (seen.has(key)) continue;
       seen.add(key);
