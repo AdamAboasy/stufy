@@ -20,7 +20,7 @@ import {
   type CurriculumSubject,
   type StageCurriculum
 } from './curriculum.ts';
-import { applyMinistry, integratedScience, secondLanguageBook, subjectFromBook } from './ministryCurriculum.ts';
+import { applyAzhar, applyMinistry, integratedScience, secondLanguageBook, subjectFromBook } from './ministryCurriculum.ts';
 
 /** مواد بتتدرّس بالإنجليزي في مدارس اللغات */
 export const ENGLISH_MEDIUM_SUBJECTS = new Set([
@@ -315,6 +315,8 @@ export const buildPathCurriculum = ({ stageId, path }: PathCurriculumInput): Sta
       }
     }
     subjects = subjects.map(s => applyMinistry(s, stageId, p));
+  } else {
+    subjects = applyAzhar(subjects, stageId, p);
   }
 
   // اللغة التانية: لكل طالب مدرسة. لو تخصصه «لغة تانية» (بكالوريا آداب) بتبقى مادة تخصص بوزن أكبر.
@@ -327,7 +329,7 @@ export const buildPathCurriculum = ({ stageId, path }: PathCurriculumInput): Sta
   if (p.languageTrack === 'languages') subjects = subjects.map(localizeForLanguages);
 
   const note =
-    subjects.some(s => s.verified) && (keys || p.system !== 'azhar')
+    subjects.some(s => s.verified)
       ? {
           sourceNoteAr:
             'قوائم المواد من الخطة المنشورة، وعناوين الأبواب تقديرية إلا المواد المعلّمة «موثّق» (من ملفات وزارة التربية والتعليم).',

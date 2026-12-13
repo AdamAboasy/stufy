@@ -55,7 +55,7 @@ export const ministryIdFor = (
 };
 
 const chapterFrom = (subjectId: string, stageId: string, c: MinistryBookData['chapters'][number], index: number): CurriculumChapter => {
-  const lessonList = c.l.map(([title, page]) => ({ title, ...(page ? { page } : {}) }));
+  const lessonList = c.l.map(([title, page, pageTo]) => ({ title, ...(page ? { page } : {}), ...(pageTo && page && pageTo > page ? { pageTo } : {}) }));
   const estimated = lessonList.length === 0;
   return {
     id: `${stageId}-${subjectId}-m${index + 1}`,
@@ -105,3 +105,63 @@ export const secondLanguageBook = (
 ): MinistryBookData | undefined =>
   (path.system === 'baccalaureate' ? MINISTRY_TERM1[`b|${stageId}|second-${code}|any`] : undefined) ||
   MINISTRY_TERM1[`g|${stageId}|second-${code}|any`];
+
+/** مواد الأزهر (كتب الوزارة/الأزهر) — الاسم بالعربي والإنجليزي */
+export const AZHAR_SUBJECT_NAMES: Record<string, { ar: string; en: string }> = {
+  arabic: { ar: 'اللغة العربية', en: 'Arabic' },
+  'usul-din': { ar: 'أصول الدين', en: 'Usul al-Din' },
+  tawhid: { ar: 'التوحيد', en: 'Tawhid' },
+  tafsir: { ar: 'التفسير', en: 'Tafsir' },
+  hadith: { ar: 'الحديث', en: 'Hadith' },
+  'tawhid-tafsir': { ar: 'التوحيد والتفسير', en: 'Tawhid & Tafsir' },
+  'hadith-sira': { ar: 'الحديث والسيرة', en: 'Hadith & Sira' },
+  'islamic-culture': { ar: 'الثقافة الإسلامية', en: 'Islamic Culture' },
+  fiqh: { ar: 'الفقه', en: 'Fiqh' },
+  balagha: { ar: 'البلاغة', en: 'Balagha' },
+  sarf: { ar: 'الصرف', en: 'Sarf' },
+  nahw: { ar: 'النحو', en: 'Nahw' },
+  mantiq: { ar: 'المنطق', en: 'Logic' },
+  'tarikh-adab': { ar: 'تاريخ الأدب', en: 'History of Literature' },
+  mutalaa: { ar: 'المطالعة والإنشاء', en: 'Reading & Composition' },
+  arud: { ar: 'العروض والقافية', en: 'Arud & Qafiya' },
+  mirath: { ar: 'الميراث', en: 'Mirath' },
+  firaq: { ar: 'الفرق', en: 'Islamic Sects' }
+};
+
+const MADHHAB_AR: Record<string, string> = { hanafi: 'حنفي', shafii: 'شافعي', maliki: 'مالكي' };
+
+/**
+ * الأزهر: مواد الأزهر (دين/لغة عربية) بكتبها الحقيقية، والمواد المدنية (رياضيات/علوم/إنجليزي…) بتفضل زي ما هي.
+ * - إعدادي: العربي بيتبدل بكتاب الأزهر.
+ * - ثانوي: العربي العام بيتبدل بعلوم اللغة (بلاغة/نحو/صرف…).
+ * - الفقه: بالمذهب اللي الطالب اختاره (من غير مذهب مبنضيفش الفقه).
+ */
+export const applyAzhar = (subjects: CurriculumSubject[], stageId: string, path: Partial<AcademicPath>): CurriculumSubject[] => {
+  const prefix = `a|${stageId}|`;
+  const ids = Object.keys(MINISTRY_TERM1)
+    .filter(k => k.startsWith(prefix))
+    .map(k => k.split('|')[2]);
+  if (ids.length === 0) return subjects;
+  let out = subjects.slice();
+  const hasArabicSciences = ids.some(i => ['balagha', 'nahw', 'sarf', 'mutalaa', 'tarikh-adab'].includes(i));
+  const make = (id: string, bookId: string, nameAr: string, name: string): CurriculumSubject | null => {
+    const book = MINISTRY_TERM1[`${prefix}${bookId}|any`];
+    return book ? subjectFromBook({ id, name, nameAr, minutesPerLesson: 45, chapters: [] }, stageId, book) : null;
+  };
+  const arabic = ids.includes('arabic') ? make('arabic', 'arabic', 'اللغة العربية', 'Arabic') : null;
+  if (arabic) out = out.map(s => (s.id === 'arabic' ? arabic : s));
+  else if (hasArabicSciences) out = out.filter(s => s.id !== 'arabic');
+
+  for (const id of ids) {
+    if (id === 'arabic' || id.startsWith('fiqh-')) continue;
+    const n = AZHAR_SUBJECT_NAMES[id];
+    const sub = n && make(id, id, n.ar, n.en);
+    if (sub) out.push(sub);
+  }
+  const m = path.fiqhMadhhab;
+  if (m) {
+    const fiqh = make('fiqh', `fiqh-${m}`, `الفقه ${MADHHAB_AR[m]}`, `Fiqh (${m})`);
+    if (fiqh) out.push(fiqh);
+  }
+  return out;
+};

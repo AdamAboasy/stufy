@@ -3,6 +3,7 @@ import { BookOpen } from 'lucide-react';
 import {
   BAC_SPECS,
   BAC_TRACKS,
+  FIQH_MADHHABS,
   LANG_TRACKS,
   SECOND_LANGUAGES,
   STREAMS_BY_STAGE,
@@ -103,6 +104,19 @@ export const PathQuestions: React.FC<PathQuestionsProps> = ({
           cols={secondary ? 'grid-cols-3' : 'grid-cols-2'}
         />
       </div>
+
+      {shown.includes('fiqhMadhhab') && (
+        <div>
+          <Label>{isArabic ? 'مذهب الفقه' : 'Fiqh school'}</Label>
+          <ChoiceGrid
+            options={FIQH_MADHHABS}
+            value={value.fiqhMadhhab}
+            onChange={v => patch({ fiqhMadhhab: v as PathDraft['fiqhMadhhab'] })}
+            isArabic={isArabic}
+            cols="grid-cols-3"
+          />
+        </div>
+      )}
 
       {shown.includes('generalStream') && (
         <div>

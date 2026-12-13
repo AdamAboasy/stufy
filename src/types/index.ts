@@ -242,6 +242,8 @@ export interface AcademicPath {
   bacSpecialization?: string;
   /** اللغة التانية — لما التخصص = لغة تانية (آداب) */
   secondLanguage?: string;
+  /** مذهب الفقه (الأزهر) */
+  fiqhMadhhab?: 'hanafi' | 'shafii' | 'maliki';
 }
 
 export interface Student {

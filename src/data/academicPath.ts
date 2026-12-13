@@ -23,6 +23,12 @@ export const LANG_TRACKS: ChoiceOption[] = [
 ];
 
 const SYSTEM_GENERAL: ChoiceOption = { v: 'general', ar: 'عام', en: 'General' };
+export const FIQH_MADHHABS: ChoiceOption[] = [
+  { v: 'hanafi', ar: 'حنفي', en: 'Hanafi' },
+  { v: 'shafii', ar: 'شافعي', en: "Shafi'i" },
+  { v: 'maliki', ar: 'مالكي', en: 'Maliki' }
+];
+
 const SYSTEM_AZHAR: ChoiceOption = { v: 'azhar', ar: 'أزهر', en: 'Al-Azhar' };
 const SYSTEM_BAC: ChoiceOption = { v: 'baccalaureate', ar: 'بكالوريا', en: 'Baccalaureate' };
 
@@ -109,6 +115,7 @@ export const sanitizePath = (stageId: string | undefined, draft: PathDraft): Pat
   ) {
     delete next.bacSpecialization;
   }
+  if (next.system !== 'azhar' || !FIQH_MADHHABS.some(o => o.v === next.fiqhMadhhab)) delete next.fiqhMadhhab;
   if (!asksSecondLanguage(stageId)) delete next.secondLanguage;
   return next;
 };
@@ -125,7 +132,7 @@ export const patchPath = (stageId: string | undefined, prev: PathDraft, patch: P
   return sanitizePath(stageId, next);
 };
 
-export type PathQuestion = 'languageTrack' | 'system' | 'generalStream' | 'bacTrack' | 'bacSpecialization' | 'secondLanguage';
+export type PathQuestion = 'languageTrack' | 'system' | 'fiqhMadhhab' | 'generalStream' | 'bacTrack' | 'bacSpecialization' | 'secondLanguage';
 
 /** الأسئلة المطلوبة حالياً (بالترتيب) — اللي لسه ما اتجاوبش بيتحدد في validatePath */
 export const requiredQuestions = (stageId: string | undefined, path: PathDraft): PathQuestion[] => {
@@ -134,6 +141,7 @@ export const requiredQuestions = (stageId: string | undefined, path: PathDraft):
     if (path.system === 'general') q.push('generalStream');
     if (path.system === 'baccalaureate') q.push('bacTrack', 'bacSpecialization');
   }
+  if (path.system === 'azhar') q.push('fiqhMadhhab');
   if (asksSecondLanguage(stageId)) q.push('secondLanguage');
   return q;
 };
@@ -158,12 +166,14 @@ export const finalizePath = (stageId: string | undefined, path: PathDraft): Acad
   if (clean.bacTrack) out.bacTrack = clean.bacTrack as BacTrack;
   if (clean.bacSpecialization) out.bacSpecialization = clean.bacSpecialization;
   if (clean.secondLanguage) out.secondLanguage = clean.secondLanguage;
+  if (clean.fiqhMadhhab) out.fiqhMadhhab = clean.fiqhMadhhab;
   return out;
 };
 
 export const QUESTION_ERRORS: Record<PathQuestion, { ar: string; en: string }> = {
   languageTrack: { ar: 'اختار لغتك: لغات ولا عربي.', en: 'Choose Languages or Arabic.' },
   system: { ar: 'اختار النظام الدراسي.', en: 'Choose your education system.' },
+  fiqhMadhhab: { ar: 'اختار مذهب الفقه: حنفي، شافعي أو مالكي.', en: 'Choose your Fiqh school: Hanafi, Shafi\'i or Maliki.' },
   generalStream: { ar: 'اختار شعبتك في العام.', en: 'Choose your general stream.' },
   bacTrack: {
     ar: 'اختار مسار البكالوريا: طب وعلوم حياة، هندسة وعلوم حاسب، أعمال أو آداب.',
