@@ -137,7 +137,7 @@ export const Logo: React.FC<LogoProps> = ({
         onClick={onClick}
         className={`inline-flex items-center justify-center ${onClick ? 'cursor-pointer' : ''} ${className}`}
         style={{ height: currentHeight, width: currentHeight }}
-        title="Smart Study Planner"
+        title="SSP"
       >
         {renderSymbol(currentHeight)}
       </div>
@@ -184,7 +184,7 @@ export const Logo: React.FC<LogoProps> = ({
         {showText && (
           <div className="text-center">
             <h3 className="text-xl font-bold text-slate-900">
-              Smart Study Planner
+              SSP
             </h3>
             <p className="text-xs text-slate-500 font-medium mt-1">
               {isArabic ? 'جاري تحميل نظام المتابعة الذكي...' : 'Loading Smart Academic Planner...'}

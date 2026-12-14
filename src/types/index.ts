@@ -289,6 +289,13 @@ export interface Student {
   academicPath?: AcademicPath;
   /** عدد ساعات المذاكرة اليومية اللي اختارها وقت التسجيل (يبدأ منها معالج الخطة) */
   preferredDailyHours?: number;
+  /** الحساب اتعمل بس لسه مستني كود التفعيل — التطبيق مقفول لحد ما يدخل الكود */
+  activationPending?: boolean;
+  /** الباقة والمدة اللي اختارها وقت التسجيل (طلب بس — الباقة الفعلية بتيجي من الكود) */
+  requestedPlan?: SubscriptionPlan;
+  requestedMonths?: number;
+  /** الاسم بالإنجليزي */
+  fullNameEn?: string;
   overallProgress: number; // 0-100
   notes?: string;
 }

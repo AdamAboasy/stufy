@@ -13,8 +13,8 @@ export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({
 }) => {
   const phoneNumber = '201010014590';
   const prefilledText = isArabic
-    ? 'مرحباً، أود الاستفسار والحصول على كود تفعيل لتطبيق مخطط الدراسة الذكي (Smart Study Planner)'
-    : 'Hello, I would like to get an activation code for Smart Study Planner';
+    ? 'مرحباً، أود الاستفسار والحصول على كود تفعيل لتطبيق SSP'
+    : 'Hello, I would like to get an activation code for SSP';
 
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(prefilledText)}`;
 

@@ -109,8 +109,8 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
   const shareViaWhatsApp = (codeObj: GeneratedActivationCode) => {
     const studentName = codeObj.assignedStudentName ? ` للطالب (${codeObj.assignedStudentName})` : '';
     const message = isArabic
-      ? `🎉 أهلاً بك في Smart Study Planner (مخطط الدراسة الذكي)!\n\nكود تفعيل باقة (${codeObj.plan})${studentName}:\n🔑 *${codeObj.code}*\n\n⏱️ الصلاحية: ${codeObj.durationDays ? `${codeObj.durationDays} أيام (تجربة مجانية)` : `${codeObj.durationMonths} شهر`}\n📱 الأجهزة المسموحة: ${codeObj.maxDevices}\n\nلتفعيل حسابك مباشرة تفضل بزيارة صفحة التفعيل:\nhttps://study-psi-ashen.vercel.app`
-      : `🎉 Welcome to Smart Study Planner!\n\nYour activation code for (${codeObj.plan})${studentName}:\n🔑 *${codeObj.code}*\n\n⏱️ Duration: ${codeObj.durationDays ? `${codeObj.durationDays} days (free trial)` : `${codeObj.durationMonths} months`}\n📱 Devices: ${codeObj.maxDevices}\n\nActivate your account directly at:\nhttps://study-psi-ashen.vercel.app`;
+      ? `🎉 أهلاً بك في SSP!\n\nكود تفعيل باقة (${codeObj.plan})${studentName}:\n🔑 *${codeObj.code}*\n\n⏱️ الصلاحية: ${codeObj.durationDays ? `${codeObj.durationDays} أيام (تجربة مجانية)` : `${codeObj.durationMonths} شهر`}\n📱 الأجهزة المسموحة: ${codeObj.maxDevices}\n\nلتفعيل حسابك مباشرة تفضل بزيارة صفحة التفعيل:\nhttps://study-psi-ashen.vercel.app`
+      : `🎉 Welcome to SSP!\n\nYour activation code for (${codeObj.plan})${studentName}:\n🔑 *${codeObj.code}*\n\n⏱️ Duration: ${codeObj.durationDays ? `${codeObj.durationDays} days (free trial)` : `${codeObj.durationMonths} months`}\n📱 Devices: ${codeObj.maxDevices}\n\nActivate your account directly at:\nhttps://study-psi-ashen.vercel.app`;
 
     const url = `https://wa.me/?text=${encodeURIComponent(message)}`;
     window.open(url, '_blank');

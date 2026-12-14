@@ -7,6 +7,8 @@ export default {
   theme: {
     extend: {
       colors: {
+        // أبيض أهدى شوية (للخلفيات والنص الأبيض) بدل #FFF الصريح
+        white: '#F7F8FB',
         brand: {
           navy: {
             950: '#070D1E',

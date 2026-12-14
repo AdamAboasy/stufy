@@ -14,6 +14,8 @@ import {
 } from '../../data/academicPath';
 import { PathQuestions } from '../student/PathQuestions';
 import { PlansSection } from '../plans/PlansSection';
+import { RegistrationWizard, type RegistrationPayload } from './RegistrationWizard';
+import { verifyCaptcha, captchaFailedMessage, preloadCaptcha } from '../../lib/recaptcha';
 import { 
   Lock, 
   Mail, 
@@ -54,6 +56,8 @@ export interface LoginPageProps {
     gender?: Gender;
     phoneNumber?: string;
   }) => Promise<{ success: boolean; error?: string }>;
+  /** تسجيل بالمعالج: ينشئ الحساب «مستني كود التفعيل» ويبعت الإيميل */
+  onRegisterPending?: (p: RegistrationPayload) => Promise<{ success: boolean; error?: string }>;
   onGoToActivation: () => void;
   onToggleLanguage?: () => void;
 }
@@ -65,6 +69,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   onAdminAuthSignIn,
   onAdminPasswordReset,
   onRegisterStudent,
+  onRegisterPending,
   onGoToActivation,
   onToggleLanguage
 }) => {
@@ -105,6 +110,8 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   const isNetworkError = errorLower.includes('network');
   const isDomainError = errorLower.includes('unauthorized-domain') || errorLower.includes('غير مصرح');
 
+  React.useEffect(() => preloadCaptcha(), []);
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setErrorMessage(null);
@@ -131,6 +138,11 @@ export const LoginPage: React.FC<LoginPageProps> = ({
           return;
         }
 
+        const cap = await verifyCaptcha('login');
+        if (!cap.ok) {
+          setErrorMessage(captchaFailedMessage(isArabic));
+          return;
+        }
         const result = await onAdminAuthSignIn(cleanEmail, password);
         if (!result.success) {
           setErrorMessage(result.error || (isArabic ? 'بيانات الدخول غير صحيحة.' : 'Invalid credentials.'));
@@ -219,6 +231,11 @@ export const LoginPage: React.FC<LoginPageProps> = ({
       if (studentAuthMode === 'signin') {
         if (cleanEmail && password.length >= 6) {
           if (onStudentSignIn) {
+            const cap = await verifyCaptcha('login');
+            if (cap.ok === false) {
+              setErrorMessage(captchaFailedMessage(isArabic));
+              return;
+            }
             const result = await onStudentSignIn(cleanEmail, password);
             if (!result.success) {
               setErrorMessage(result.error || (isArabic ? 'تعذّر تسجيل الدخول.' : 'Sign in failed.'));
@@ -350,7 +367,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                 }`}
               >
                 <UserPlus aria-hidden="true" className="w-3.5 h-3.5 text-brand-blue-dark" />
-                <span>{isArabic ? 'إنشاء حساب جديد وتفعيل' : 'Register & Activate'}</span>
+                <span>{isArabic ? 'إنشاء حساب جديد' : 'Create account'}</span>
               </button>
 
               <button
@@ -426,7 +443,10 @@ export const LoginPage: React.FC<LoginPageProps> = ({
             </div>
           )}
 
-          {/* Form */}
+          {/* معالج التسجيل (٤ خطوات) */}
+          {role === 'STUDENT' && studentAuthMode === 'register' && onRegisterPending ? (
+            <RegistrationWizard isArabic={isArabic} onSubmit={onRegisterPending} />
+          ) : (
           <form onSubmit={handleSubmit} className="space-y-3.5">
             
             {/* Field 1: Full Name (Student Register Mode Only) */}
@@ -717,6 +737,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
               )}
             </button>
           </form>
+          )}
 
           {/* الباقات للزائر في تسجيل الدخول (في التسجيل بتظهر قبل خانة الكود) */}
           {!(role === 'STUDENT' && studentAuthMode === 'register') && role === 'STUDENT' && (
@@ -780,7 +801,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
 
       {/* Footer */}
       <footer className="max-w-5xl mx-auto w-full text-center text-xs text-slate-500 py-2">
-        Smart Study Planner • Official Security Architecture
+        SSP
       </footer>
 
     </div>

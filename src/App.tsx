@@ -33,6 +33,7 @@ import {
   revokeActivationCode,
   getActivationCode,
   redeemCodeAndCreateStudent,
+  createPendingStudent,
   describeDataError
 } from './lib/activationService';
 
@@ -44,12 +45,16 @@ import { clampDailyHours } from './lib/studyHours';
 import { currentDeviceInfo } from './lib/device';
 import { wipeAllAppData } from './lib/wipeService';
 import { codeExpiry } from './lib/plans';
+import { verifyCaptcha, captchaFailedMessage } from './lib/recaptcha';
+import { PendingActivationPage } from './components/student/PendingActivationPage';
+import type { RegistrationPayload } from './components/auth/RegistrationWizard';
 import {
   watchSession,
   adminSignIn,
   adminSignOut,
   sendAdminPasswordReset,
   studentEnsureAccount,
+  getCurrentIdToken,
   deleteCurrentAuthUser,
   studentSignIn,
   linkStudentAccount,
@@ -129,6 +134,7 @@ export const App: React.FC = () => {
 
   // Currently logged-in student session (resolved from the shared DB)
   const [currentStudent, setCurrentStudent] = useState<Student | null>(null);
+  const [pendingEmailSent, setPendingEmailSent] = useState<boolean | null>(null);
 
   const [auditLogs, setAuditLogs] = useState<AuditLog[]>([]);
   const [activationCodes, setActivationCodes] = useState<GeneratedActivationCode[]>([]);
@@ -653,6 +659,111 @@ export const App: React.FC = () => {
         ? `🎉 أهلاً بك يا ${data.fullName}! تم تفعيل كود (${cleanCode}) وفتح صفحتك الرئيسية بنجاح.`
         : `🎉 Welcome ${data.fullName}! Code (${cleanCode}) redeemed and home page opened.`
     );
+
+    return { success: true };
+  };
+
+  /**
+   * تسجيل بالمعالج (٤ خطوات): بينشئ حساب Firebase + ملف طالب «مستني كود التفعيل»
+   * (باقة Free + activationPending)، ويبعت الإيميل لفريق SSP، وبعدها تظهر صفحة إدخال الكود.
+   */
+  const handleRegisterPending = async (p: RegistrationPayload): Promise<{ success: boolean; error?: string }> => {
+    const cap = await verifyCaptcha('register');
+    if (!cap.ok) return { success: false, error: captchaFailedMessage(isArabic) };
+
+    const account = await studentEnsureAccount(p.email, p.password, isArabic);
+    if (!account.ok || !account.uid) {
+      return { success: false, error: account.error || (isArabic ? '❌ تعذّر إنشاء حساب الدخول.' : '❌ Could not create the sign-in account.') };
+    }
+    const uid = account.uid;
+    const nowIso = new Date().toISOString();
+    const stageInfo = findAcademicStage(p.stage);
+    const newStudentId = generateStudentCode(new Date().getFullYear());
+
+    const newStudent: Student = {
+      id: uid,
+      studentId: newStudentId,
+      ownerUid: uid,
+      fullName: p.nameEn,
+      fullNameAr: p.nameAr,
+      fullNameEn: p.nameEn,
+      email: p.email,
+      phoneNumber: p.phone,
+      guardianPhoneNumber: '',
+      nationalId: '',
+      gender: p.gender,
+      isAdmin: false,
+      avatarUrl: initialsAvatar(p.nameAr),
+      academicYear: stageInfo?.labelEn || '3rd Secondary (Thanawya)',
+      academicYearAr: stageInfo?.labelAr || 'الصف الثالث الثانوي',
+      curriculumStageId: stageInfo?.id || 'sec-3',
+      academicPath: p.academicPath,
+      preferredDailyHours: clampDailyHours(p.hours),
+      studyProfile: null,
+      status: 'Active',
+      subscriptionPlan: 'Free',
+      activationPending: true,
+      requestedPlan: p.plan,
+      requestedMonths: p.months,
+      registrationDate: nowIso,
+      subscriptionExpiryDate: nowIso,
+      lastActivity: nowIso,
+      overallProgress: 0,
+      notes: 'Registered via wizard — awaiting activation code',
+      registeredDevices: [currentDeviceInfo(nowIso)],
+      uploadedPdfs: [],
+      subjects: [],
+      studyPreferences: null,
+      generatedPlan: null,
+      dailyTasks: [],
+      studyPlans: [],
+      revisionPlanner: { targetExamDate: '', daysRemaining: 0, rounds: [], weakPoints: [], nextMockExam: '' },
+      performanceReport: {
+        overallScore: 0, studyStreakDays: 0, totalHoursStudied: 0, quizAccuracyPercent: 0,
+        averageDailyMinutes: 0, subjectMastery: [], weeklyActivity: []
+      },
+      activationHistory: []
+    };
+
+    const created = await createPendingStudent(uid, newStudent as unknown as Record<string, unknown>);
+    if (!created.ok) {
+      if (account.created) await deleteCurrentAuthUser().catch(() => undefined);
+      else await adminSignOut().catch(() => undefined);
+      return { success: false, error: describeDataError(created.error || 'unknown', isArabic) };
+    }
+
+    const linked = await linkStudentAccount(uid, p.email, uid);
+    if (!linked.ok) {
+      showToast(isArabic ? '⚠️ الحساب اتسجل بس تعذّر ربط الدور — جرّب تسجيل الدخول تاني.' : '⚠️ Account created but the role link failed — try signing in again.');
+    }
+
+    setStudents(prev => [newStudent, ...prev.filter(st => st.id !== uid)]);
+    setCurrentStudent(newStudent);
+    setCurrentRole('STUDENT');
+    localStorage.setItem('ssp_student_id', uid);
+    localStorage.setItem('ssp_student_email', p.email);
+    setActiveTab('student_dashboard');
+
+    // إيميل لفريق SSP — لو فشل، الحساب فضل شغال وصفحة الانتظار فيها زر واتساب بنفس البيانات
+    setPendingEmailSent(null);
+    void (async () => {
+      try {
+        const token = await getCurrentIdToken();
+        const r = await fetch('/api/register-notify', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json', authorization: `Bearer ${token || ''}` },
+          body: JSON.stringify({
+            nameAr: p.nameAr, nameEn: p.nameEn, gender: p.gender, phone: p.phone, email: p.email,
+            stageLabel: stageInfo?.labelAr || p.stage,
+            pathLabel: Object.entries(p.academicPath).map(([k, v]) => `${k}=${v}`).join(' | '),
+            hours: p.hours, plan: p.plan, months: p.months, price: p.price
+          })
+        });
+        setPendingEmailSent(r.ok);
+      } catch {
+        setPendingEmailSent(false);
+      }
+    })();
 
     return { success: true };
   };
@@ -1216,8 +1327,22 @@ export const App: React.FC = () => {
         onAdminAuthSignIn={handleAdminAuthSignIn}
         onAdminPasswordReset={handleAdminPasswordReset}
         onRegisterStudent={handleRegisterStudent}
+        onRegisterPending={handleRegisterPending}
         onGoToActivation={() => setActiveTab('activation_page')}
         onToggleLanguage={toggleLanguage}
+      />
+    );
+  }
+
+  // حساب اتعمل وبيستنى كود التفعيل: التطبيق مقفول لحد ما يدخل كود صحيح
+  if (currentStudent?.activationPending && !canSeeAdminPanel) {
+    return (
+      <PendingActivationPage
+        student={currentStudent}
+        isArabic={isArabic}
+        emailSent={pendingEmailSent}
+        onActivate={code => handleStudentRedeemCode(code)}
+        onLogout={handleLogout}
       />
     );
   }
@@ -1232,6 +1357,7 @@ export const App: React.FC = () => {
         onAdminAuthSignIn={handleAdminAuthSignIn}
         onAdminPasswordReset={handleAdminPasswordReset}
         onRegisterStudent={handleRegisterStudent}
+        onRegisterPending={handleRegisterPending}
         onGoToActivation={() => setActiveTab('activation_page')}
         onToggleLanguage={toggleLanguage}
       />
@@ -1283,6 +1409,7 @@ export const App: React.FC = () => {
           onAdminAuthSignIn={handleAdminAuthSignIn}
           onAdminPasswordReset={handleAdminPasswordReset}
           onRegisterStudent={handleRegisterStudent}
+          onRegisterPending={handleRegisterPending}
           onGoToActivation={() => setActiveTab('activation_page')}
           onToggleLanguage={toggleLanguage}
         />
@@ -1647,7 +1774,7 @@ export const App: React.FC = () => {
       {/* Footer */}
       <footer className="max-w-7xl mx-auto w-full text-center text-xs text-slate-500 py-5 border-t border-slate-200/80 mb-16 md:mb-0">
         <div className="flex flex-col sm:flex-row items-center justify-between gap-2 px-4">
-          <p>© 2026 Smart Study Planner • {isArabic ? 'لوحة التحكم' : 'Control Center'}</p>
+          <p>© 2026 SSP • {isArabic ? 'لوحة التحكم' : 'Control Center'}</p>
           <div className="flex items-center gap-4 text-slate-500">
             <span>{isArabic ? 'الخادم: نشط' : 'Server: Active'}</span>
             <span>{isArabic ? 'حماية: سجل تدقيق مشفر' : 'Security: SHA-256 Audit'}</span>

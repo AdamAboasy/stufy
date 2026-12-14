@@ -1,0 +1,316 @@
+import React, { useEffect, useState } from 'react';
+import { ArrowLeft, ArrowRight, Check, Eye, EyeOff, GraduationCap, Mail, Phone, User } from 'lucide-react';
+import { ACADEMIC_STAGES } from '../../data/academicStages';
+import { QUESTION_ERRORS, finalizePath, firstMissingQuestion, sanitizePath, type PathDraft } from '../../data/academicPath';
+import { PathQuestions } from '../student/PathQuestions';
+import { PlansSection } from '../plans/PlansSection';
+import { formatHours, hoursHint, STUDY_HOUR_OPTIONS } from '../../lib/studyHours';
+import { monthLabel, priceFor } from '../../lib/pricing';
+import { ERROR_TEXT, cleanPhone, emptyDraft, firstStepError, type RegStep, type RegistrationDraft } from '../../lib/registration';
+import { passwordIssueMessage, passwordIssue } from '../../lib/passwordPolicy';
+import { preloadCaptcha } from '../../lib/recaptcha';
+import type { AcademicPath, Gender, SubscriptionPlan } from '../../types';
+
+export interface RegistrationPayload {
+  nameAr: string;
+  nameEn: string;
+  gender: Gender;
+  phone: string;
+  email: string;
+  password: string;
+  stage: string;
+  academicPath: AcademicPath;
+  hours: number;
+  plan: SubscriptionPlan;
+  months: number;
+  price: number;
+}
+
+interface Props {
+  isArabic: boolean;
+  onSubmit: (p: RegistrationPayload) => Promise<{ success: boolean; error?: string }>;
+}
+
+const INPUT = 'w-full px-4 py-2.5 rounded-xl bg-slate-50/90 border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-xs';
+const BTN_MAIN = 'min-h-[44px] flex-1 px-3 py-2.5 rounded-xl font-bold text-xs text-white bg-brand-blue hover:bg-brand-blue-dark inline-flex items-center justify-center gap-2 disabled:opacity-60';
+const BTN_BACK = 'min-h-[44px] px-4 py-2.5 rounded-xl font-bold text-xs text-slate-700 bg-slate-50 border border-slate-300 hover:bg-slate-100 inline-flex items-center justify-center gap-2';
+
+export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
+  const [step, setStep] = useState<RegStep>(1);
+  const [d, setD] = useState<RegistrationDraft>(emptyDraft());
+  const [path, setPath] = useState<PathDraft>({});
+  const [error, setError] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [showPw, setShowPw] = useState(false);
+
+  useEffect(() => preloadCaptcha(), []);
+
+  const set = (patch: Partial<RegistrationDraft>) => setD(prev => ({ ...prev, ...patch }));
+  const Next = isArabic ? ArrowLeft : ArrowRight;
+  const Prev = isArabic ? ArrowRight : ArrowLeft;
+
+  const go = (to: RegStep) => {
+    setError(null);
+    setStep(to);
+    window.scrollTo?.({ top: 0 });
+  };
+
+  const next = async () => {
+    setError(null);
+    const e = firstStepError(step, d);
+    if (e && !(step === 4 && e === 'password')) {
+      setError(isArabic ? ERROR_TEXT[e].ar : ERROR_TEXT[e].en);
+      return;
+    }
+    if (step === 1) {
+      const missing = firstMissingQuestion(d.stage, path);
+      if (missing || !finalizePath(d.stage, path)) {
+        const m = QUESTION_ERRORS[missing || 'languageTrack'];
+        setError(isArabic ? m.ar : m.en);
+        return;
+      }
+    }
+    if (step === 4) {
+      const issue = passwordIssue(d.password);
+      if (issue) {
+        setError(passwordIssueMessage(issue, isArabic));
+        return;
+      }
+      const academicPath = finalizePath(d.stage, path);
+      if (!academicPath) {
+        setStep(1);
+        return;
+      }
+      setBusy(true);
+      const res = await onSubmit({
+        nameAr: d.nameAr.trim(),
+        nameEn: d.nameEn.trim(),
+        gender: d.gender as Gender,
+        phone: cleanPhone(d.phone),
+        email: d.email.trim().toLowerCase(),
+        password: d.password,
+        stage: d.stage,
+        academicPath,
+        hours: d.hours,
+        plan: d.plan as SubscriptionPlan,
+        months: d.months,
+        price: priceFor(d.plan as SubscriptionPlan, d.months) ?? 0
+      });
+      setBusy(false);
+      if (!res.success) setError(res.error || (isArabic ? 'تعذّر إنشاء الحساب.' : 'Could not create the account.'));
+      return;
+    }
+    go((step + 1) as RegStep);
+  };
+
+  const titles = isArabic
+    ? ['المرحلة والمسار', 'ساعات المذاكرة', 'الباقة', 'بياناتك']
+    : ['Stage & path', 'Study hours', 'Plan', 'Your details'];
+
+  return (
+    <div className="space-y-4">
+      {/* progress */}
+      <div>
+        <div className="flex items-center justify-between text-[11px] font-bold text-slate-600 mb-1.5">
+          <span>{isArabic ? `الخطوة ${step} من 4` : `Step ${step} of 4`}</span>
+          <span>{titles[step - 1]}</span>
+        </div>
+        <div className="grid grid-cols-4 gap-1.5" aria-hidden="true">
+          {[1, 2, 3, 4].map(n => (
+            <div key={n} className={`h-1.5 rounded-full ${n <= step ? 'bg-brand-blue' : 'bg-slate-200'}`} />
+          ))}
+        </div>
+      </div>
+
+      {error && (
+        <div role="alert" className="p-3 rounded-xl bg-red-50 border border-red-300/60 text-red-800 text-xs leading-relaxed">
+          {error}
+        </div>
+      )}
+
+      {step === 1 && (
+        <div className="space-y-3.5">
+          <div>
+            <label htmlFor="reg-stage" className="block text-xs font-semibold text-slate-600 mb-1">
+              {isArabic ? 'المرحلة الدراسية' : 'Academic stage'}
+            </label>
+            <div className="relative">
+              <select
+                id="reg-stage"
+                value={d.stage}
+                onChange={e => {
+                  set({ stage: e.target.value });
+                  setPath(prev => sanitizePath(e.target.value, prev));
+                }}
+                className={`${INPUT} appearance-none pl-10 rtl:pl-4 rtl:pr-10`}
+              >
+                <option value="">{isArabic ? 'اختر مرحلتك الدراسية...' : 'Select your stage...'}</option>
+                {ACADEMIC_STAGES.map(st => (
+                  <option key={st.id} value={st.id}>
+                    {isArabic ? st.labelAr : st.labelEn}
+                  </option>
+                ))}
+              </select>
+              <GraduationCap aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5 pointer-events-none" />
+            </div>
+          </div>
+          {d.stage && (
+            <div className="p-3 rounded-2xl bg-slate-50/60 border border-slate-200">
+              <PathQuestions stageId={d.stage} value={path} onChange={setPath} isArabic={isArabic} />
+            </div>
+          )}
+        </div>
+      )}
+
+      {step === 2 && (
+        <div className="p-3 rounded-2xl bg-slate-50/60 border border-slate-200">
+          <p className="text-sm font-bold text-slate-900 mb-1">{isArabic ? 'هتذاكر كام ساعة في اليوم؟' : 'How many hours will you study per day?'}</p>
+          <p className="text-xs text-slate-500 mb-3">
+            {isArabic ? 'من ساعة لعشر ساعات. اختار رقم تقدر تلتزم بيه، وتقدر تغيّره بعدين.' : 'From 1 to 10 hours. Pick a number you can keep; you can change it later.'}
+          </p>
+          <div className="grid grid-cols-5 gap-2" role="radiogroup" aria-label={isArabic ? 'ساعات المذاكرة اليومية' : 'Daily study hours'}>
+            {STUDY_HOUR_OPTIONS.map(h => (
+              <button
+                key={h}
+                type="button"
+                role="radio"
+                aria-checked={d.hours === h}
+                onClick={() => set({ hours: h })}
+                className={`min-h-[44px] rounded-xl text-sm font-black border transition-colors ${
+                  d.hours === h ? 'bg-brand-blue text-white border-brand-blue' : 'bg-slate-50 text-slate-700 border-slate-300 hover:border-slate-500'
+                }`}
+              >
+                {h}
+              </button>
+            ))}
+          </div>
+          {d.hours > 0 && (
+            <p className="text-xs text-emerald-700 mt-3">
+              <b>{formatHours(d.hours, isArabic)}</b> — {hoursHint(d.hours, isArabic)}
+            </p>
+          )}
+        </div>
+      )}
+
+      {step === 3 && (
+        <div className="space-y-3">
+          <p className="text-xs text-slate-500 leading-relaxed">
+            {isArabic
+              ? 'اختار الباقة والمدة بس — مفيش دفع هنا. هنبعتلك كود التفعيل بعد التحويل، وتدخله في الصفحة اللي بعد التسجيل.'
+              : 'Just pick a plan and length — nothing is charged here. We send your activation code after payment and you enter it on the page after sign-up.'}
+          </p>
+          <PlansSection
+            isArabic={isArabic}
+            selected={d.plan ? { plan: d.plan, months: d.months } : null}
+            onSelect={(plan, months) => set({ plan, months })}
+          />
+          {d.plan && (
+            <p className="text-xs font-bold text-brand-blue-dark">
+              {isArabic
+                ? `اخترت: ${d.plan} — ${monthLabel(d.months, true)} — ${priceFor(d.plan as SubscriptionPlan, d.months)} جنيه`
+                : `Selected: ${d.plan} — ${monthLabel(d.months, false)} — ${priceFor(d.plan as SubscriptionPlan, d.months)} EGP`}
+            </p>
+          )}
+        </div>
+      )}
+
+      {step === 4 && (
+        <div className="space-y-3.5">
+          <div>
+            <label htmlFor="reg-name-ar" className="block text-xs font-semibold text-slate-600 mb-1">{isArabic ? 'الاسم بالعربي' : 'Name in Arabic'}</label>
+            <div className="relative">
+              <input id="reg-name-ar" type="text" autoComplete="name" dir="rtl" value={d.nameAr} onChange={e => set({ nameAr: e.target.value })} placeholder="يوسف أحمد منصور" className={`${INPUT} pl-10 rtl:pl-4 rtl:pr-10`} />
+              <User aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />
+            </div>
+          </div>
+          <div>
+            <label htmlFor="reg-name-en" className="block text-xs font-semibold text-slate-600 mb-1">{isArabic ? 'الاسم بالإنجليزي' : 'Name in English'}</label>
+            <div className="relative">
+              <input id="reg-name-en" type="text" dir="ltr" value={d.nameEn} onChange={e => set({ nameEn: e.target.value })} placeholder="Youssef Ahmed Mansour" className={`${INPUT} pl-10 rtl:pl-4 rtl:pr-10`} />
+              <User aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />
+            </div>
+          </div>
+          <div>
+            <span className="block text-xs font-semibold text-slate-600 mb-1">{isArabic ? 'الجنس' : 'Gender'}</span>
+            <div className="grid grid-cols-2 gap-2">
+              {(['male', 'female'] as const).map(g => (
+                <button
+                  key={g}
+                  type="button"
+                  aria-pressed={d.gender === g}
+                  onClick={() => set({ gender: g })}
+                  className={`min-h-[44px] py-2.5 rounded-xl text-xs font-bold border transition-colors ${
+                    d.gender === g ? 'bg-brand-blue/20 text-brand-blue-dark border-brand-blue/50' : 'bg-slate-50/90 text-slate-500 border-slate-300'
+                  }`}
+                >
+                  {g === 'male' ? (isArabic ? '👦 ذكر' : '👦 Male') : isArabic ? '👧 أنثى' : '👧 Female'}
+                </button>
+              ))}
+            </div>
+          </div>
+          <div>
+            <label htmlFor="reg-phone" className="block text-xs font-semibold text-slate-600 mb-1">{isArabic ? 'رقم التليفون' : 'Phone number'}</label>
+            <div className="relative">
+              <input id="reg-phone" type="tel" inputMode="tel" autoComplete="tel" dir="ltr" value={d.phone} onChange={e => set({ phone: e.target.value })} placeholder="01012345678" className={`${INPUT} font-mono pl-10 rtl:pl-4 rtl:pr-10`} />
+              <Phone aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />
+            </div>
+          </div>
+          <div>
+            <label htmlFor="reg-email" className="block text-xs font-semibold text-slate-600 mb-1">{isArabic ? 'البريد الإلكتروني' : 'Email'}</label>
+            <div className="relative">
+              <input id="reg-email" type="email" inputMode="email" autoComplete="email" dir="ltr" value={d.email} onChange={e => set({ email: e.target.value })} placeholder="name@example.com" className={`${INPUT} pl-10 rtl:pl-4 rtl:pr-10`} />
+              <Mail aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />
+            </div>
+          </div>
+          <div>
+            <label htmlFor="reg-pw" className="block text-xs font-semibold text-slate-600 mb-1">{isArabic ? 'كلمة المرور (للدخول بيها بعدين)' : 'Password (to sign in later)'}</label>
+            <div className="relative">
+              <input id="reg-pw" type={showPw ? 'text' : 'password'} autoComplete="new-password" dir="ltr" value={d.password} onChange={e => set({ password: e.target.value })} className={`${INPUT} pr-12`} />
+              <button
+                type="button"
+                onClick={() => setShowPw(v => !v)}
+                aria-label={showPw ? (isArabic ? 'إخفاء كلمة المرور' : 'Hide password') : isArabic ? 'إظهار كلمة المرور' : 'Show password'}
+                className="absolute top-1/2 -translate-y-1/2 right-0.5 w-11 h-11 flex items-center justify-center rounded-lg text-slate-500 hover:text-slate-900"
+              >
+                {showPw ? <EyeOff aria-hidden="true" className="w-4 h-4" /> : <Eye aria-hidden="true" className="w-4 h-4" />}
+              </button>
+            </div>
+          </div>
+          <div>
+            <label htmlFor="reg-pw2" className="block text-xs font-semibold text-slate-600 mb-1">{isArabic ? 'تأكيد كلمة المرور' : 'Confirm password'}</label>
+            <input id="reg-pw2" type={showPw ? 'text' : 'password'} autoComplete="new-password" dir="ltr" value={d.password2} onChange={e => set({ password2: e.target.value })} className={INPUT} />
+          </div>
+          <p className="text-[11px] text-slate-500 leading-relaxed">
+            {isArabic
+              ? 'بعد الإنهاء هنبعت بياناتك لفريق SSP وهتفتحلك صفحة إدخال كود التفعيل. محمي بـ Google reCAPTCHA.'
+              : 'When you finish we send your details to the SSP team and open the activation-code page. Protected by Google reCAPTCHA.'}
+          </p>
+        </div>
+      )}
+
+      <div className="flex items-center gap-2 pt-1">
+        {step > 1 && (
+          <button type="button" onClick={() => go((step - 1) as RegStep)} disabled={busy} className={BTN_BACK}>
+            <Prev aria-hidden="true" className="w-4 h-4" />
+            {isArabic ? 'رجوع' : 'Back'}
+          </button>
+        )}
+        <button type="button" onClick={next} disabled={busy} className={BTN_MAIN}>
+          {busy ? (
+            <span className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" />
+          ) : step === 4 ? (
+            <>
+              <Check aria-hidden="true" className="w-4 h-4" />
+              {isArabic ? 'إنهاء وإنشاء الحساب' : 'Finish & create account'}
+            </>
+          ) : (
+            <>
+              {isArabic ? 'استكمال' : 'Continue'}
+              <Next aria-hidden="true" className="w-4 h-4" />
+            </>
+          )}
+        </button>
+      </div>
+    </div>
+  );
+};

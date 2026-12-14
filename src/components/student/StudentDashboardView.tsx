@@ -1058,7 +1058,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
       )}
 
       <footer className="max-w-7xl mx-auto w-full text-center text-[11px] text-slate-500 py-4 border-t border-slate-200/60 mb-16 md:mb-0">
-        © 2026 Smart Study Planner • {isArabic ? 'جدولك مبني على منهج سنتك' : 'Your schedule is built on your year’s curriculum'}
+        © 2026 SSP • {isArabic ? 'جدولك مبني على منهج سنتك' : 'Your schedule is built on your year’s curriculum'}
       </footer>
 
     </div>

@@ -146,3 +146,42 @@ test('audit logs: students may only write STUDENT-sourced entries; nobody edits'
 test('bookFiles are closed to everyone', async () => {
   await assertFails(getDoc(doc(as('root'), 'bookFiles/x')));
 });
+
+// ---- تسجيل «مستني كود التفعيل» ----
+const pending = (uid, extra = {}) => ({
+  ownerUid: uid, email: `${uid}@x.com`, studentId: 'STU-1', fullName: 'N', isAdmin: false,
+  status: 'Active', subscriptionPlan: 'Free', activationPending: true, activationHistory: [],
+  registrationDate: '2026-01-01', ...extra
+});
+
+test('student can create own pending (Free, no code) profile', async () => {
+  await assertSucceeds(setDoc(doc(as('newbie'), 'students/newbie'), pending('newbie')));
+});
+
+test('pending create cannot grant a paid plan, admin flag, history or another uid', async () => {
+  const db = as('newbie');
+  await assertFails(setDoc(doc(db, 'students/newbie'), pending('newbie', { subscriptionPlan: 'Elite' })));
+  await assertFails(setDoc(doc(db, 'students/newbie'), pending('newbie', { isAdmin: true })));
+  await assertFails(setDoc(doc(db, 'students/newbie'), pending('newbie', { activationHistory: [{ code: 'X' }] })));
+  await assertFails(setDoc(doc(db, 'students/newbie'), pending('newbie', { activationPending: false })));
+  await assertFails(setDoc(doc(as('other'), 'students/newbie'), pending('newbie')));
+});
+
+test('pending student cannot clear the flag or upgrade without a code', async () => {
+  await env.withSecurityRulesDisabled(async ctx => setDoc(doc(ctx.firestore(), 'students/pend'), pending('pend')));
+  const db = as('pend');
+  await assertFails(updateDoc(doc(db, 'students/pend'), { activationPending: false }));
+  await assertFails(updateDoc(doc(db, 'students/pend'), { subscriptionPlan: 'Elite' }));
+  await assertSucceeds(updateDoc(doc(db, 'students/pend'), { fullName: 'Edited' }));
+});
+
+test('pending student activates by redeeming a real code (flag cleared in the same batch)', async () => {
+  await env.withSecurityRulesDisabled(async ctx => setDoc(doc(ctx.firestore(), 'students/pend'), pending('pend')));
+  const db = as('pend');
+  const b = writeBatch(db);
+  b.update(doc(db, 'students/pend'), {
+    subscriptionPlan: 'monthly', activationPending: false, activationHistory: [{ code: 'CODE1' }]
+  });
+  b.update(doc(db, 'activationCodes/CODE1'), { status: 'Redeemed', redeemedByUid: 'pend' });
+  await assertSucceeds(b.commit());
+});

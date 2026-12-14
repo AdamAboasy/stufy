@@ -36,3 +36,10 @@ Firestore → Rules → الصق `firestore.rules` كله → Publish. افتح 
 
 ## ملاحظة عن «حد الأجهزة»
 القواعد دلوقتي بتمنع الطالب يعدّل قائمة أجهزته بنفسه، والأدمن بس اللي يشيل جهاز. لكن **منع الدخول من جهاز رابع** محتاج تتبّع جلسات على سيرفر (Cloud Functions ← خطة Blaze المدفوعة). لحد ما ده يتعمل، الحد ده توثيقي مش مُنفَّذ.
+
+## reCAPTCHA والإيميل (التسجيل بالمعالج)
+
+1. https://www.google.com/recaptcha/admin → أنشئ مفتاح **reCAPTCHA v3** للدومين. حط الـ Site key في Vercel باسم `VITE_RECAPTCHA_SITE_KEY` والـ Secret باسم `RECAPTCHA_SECRET_KEY` (من غير VITE_).
+2. https://resend.com → افتح حساب **بنفس smartstudyplanner641@gmail.com** → API Keys → حط المفتاح في Vercel باسم `RESEND_API_KEY`.
+3. أعد النشر (Redeploy). لو أي مفتاح ناقص: reCAPTCHA بيتخطّى، والإيميل بيرجّع «غير مفعّل» والطالب يكمل عادي (صفحة الكود فيها زر واتساب بنفس البيانات).
+4. ملحوظة: تحقق reCAPTCHA في المتصفح ما بيمنعش حد يكلّم Firebase مباشرة؛ الحماية الفعلية للبيانات من **App Check (Enforce)** + قواعد Firestore.

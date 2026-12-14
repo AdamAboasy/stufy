@@ -68,7 +68,21 @@ service cloud.firestore {
     // الحقول اللي الطالب مينفعش يغيّرها بنفسه
     function lockedStudentKeys() {
       return ['subscriptionPlan', 'subscriptionExpiryDate', 'status', 'email', 'studentId',
-              'isAdmin', 'activationHistory', 'registrationDate', 'notes', 'registeredDevices'];
+              'isAdmin', 'activationHistory', 'registrationDate', 'notes', 'registeredDevices',
+              'activationPending'];
+    }
+
+    // تسجيل «مستني كود»: ملف بباقة Free وعلم activationPending، من غير كود ولا سجل تفعيل.
+    // العلم ما يتشالش إلا في تحديث بكود حقيقي (activationPending مقفول في lockedStudentKeys).
+    function pendingStudentCreate(studentId) {
+      return isSelf(studentId)
+        && request.resource.data.ownerUid == request.auth.uid
+        && request.resource.data.email == request.auth.token.email
+        && request.resource.data.isAdmin == false
+        && request.resource.data.status == 'Active'
+        && request.resource.data.subscriptionPlan == 'Free'
+        && request.resource.data.get('activationPending', false) == true
+        && request.resource.data.activationHistory.size() == 0;
     }
 
     function ownerUnchangedOrMine() {
@@ -99,6 +113,7 @@ service cloud.firestore {
       allow read: if isAdmin() || isSelf(studentId);
 
       allow create: if isAdmin()
+                    || pendingStudentCreate(studentId)
                     || (isSelf(studentId)
                         && request.resource.data.ownerUid == request.auth.uid
                         && request.resource.data.email == request.auth.token.email
