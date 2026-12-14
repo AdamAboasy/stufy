@@ -79,7 +79,7 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
                 <p className="text-xs text-slate-500">{isArabic ? 'متاحة من غير اشتراك.' : 'Available without a subscription.'}</p>
               ) : (
                 <>
-                  <div className="grid grid-cols-5 gap-1.5" role="group" aria-label={isArabic ? 'مدة الاشتراك' : 'Subscription length'}>
+                  <div className="grid grid-cols-3 gap-1.5" role="group" aria-label={isArabic ? 'مدة الاشتراك' : 'Subscription length'}>
                     {DURATIONS.map(d => {
                       const save = savingsPercent(plan.id, d);
                       const on = m === d;
@@ -94,7 +94,7 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
                           }}
                           className={`${CHIP} ${on ? 'border-brand-whatsapp bg-brand-whatsapp/15' : 'border-slate-200 bg-slate-50'}`}
                         >
-                          <span className="text-[11px] font-bold text-slate-700">{monthLabel(d, isArabic)}</span>
+                          <span className="text-xs font-bold text-slate-700 leading-tight">{monthLabel(d, isArabic)}</span>
                           <span className="text-xs font-black text-slate-900">{priceFor(plan.id, d)}</span>
                           {save > 0 && <span className="text-[10px] text-emerald-700">-{save}%</span>}
                         </button>

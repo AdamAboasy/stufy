@@ -28,10 +28,10 @@ export const PlansModal: React.FC<PlansModalProps> = ({ isArabic, onClose, stude
   const expired = student ? isExpired(student) : false;
 
   return (
-    <div className="fixed inset-0 layer-sheet bg-white backdrop-blur-sm overflow-y-auto" role="dialog" aria-modal="true">
-      <div className="min-h-full flex items-end sm:items-center justify-center p-0 sm:p-4">
-        <div className="w-full sm:max-w-3xl rounded-t-3xl sm:rounded-3xl bg-slate-50 border border-slate-200 shadow-lg p-4 sm:p-6 space-y-4">
-          <div className="flex items-start justify-between gap-3">
+    <div className="fixed inset-0 layer-sheet bg-slate-900/25 flex items-end sm:items-center justify-center" role="dialog" aria-modal="true">
+      {/* شيت بحد أقصى ٩٢٪ من طول الشاشة: رأس ثابت فيه زرار الإغلاق، والجسم هو اللي بيسكرول */}
+      <div className="w-full sm:max-w-3xl max-h-[92vh] flex flex-col rounded-t-3xl sm:rounded-3xl bg-slate-50 border border-slate-200 shadow-lg overflow-hidden">
+        <div className="shrink-0 flex items-start justify-between gap-3 p-4 sm:p-6 border-b border-slate-200">
             <div>
               <h2 className="text-base font-black text-slate-900">{isArabic ? 'اختار باقتك' : 'Choose your plan'}</h2>
               <p className="text-xs text-slate-500 mt-1 leading-relaxed">
@@ -43,7 +43,9 @@ export const PlansModal: React.FC<PlansModalProps> = ({ isArabic, onClose, stude
             <button onClick={onClose} aria-label={isArabic ? 'إغلاق' : 'Close'} className="min-h-[44px] min-w-[44px] rounded-xl bg-slate-100 text-slate-600 shrink-0 flex items-center justify-center">
               <X aria-hidden="true" className="w-4 h-4" />
             </button>
-          </div>
+        </div>
+
+        <div className="flex-1 overflow-y-auto p-4 sm:p-6 space-y-4">
 
           {reason && (
             <div className="p-3 rounded-2xl border border-amber-300/30 bg-amber-50/30 text-amber-800 text-xs leading-relaxed">{reason}</div>
@@ -81,6 +83,7 @@ export const PlansModal: React.FC<PlansModalProps> = ({ isArabic, onClose, stude
               {isArabic ? 'عندي كود تفعيل' : 'I have a code'}
             </button>
           )}
+
         </div>
       </div>
     </div>
