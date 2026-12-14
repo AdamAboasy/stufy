@@ -1,7 +1,4 @@
-/**
- * أسعار الاشتراك (جنيه مصري). السيرفر (api/_lib/pricing.mjs) هو اللي بيحسب السعر الفعلي؛
- * النسخة دي للعرض بس، وفيه اختبار بيتأكد إنهم متطابقين.
- */
+/** أسعار الاشتراك (جنيه مصري) — بتتعرض للطالب وبتتبعت في رسالة الواتساب. */
 import type { SubscriptionPlan } from '../types/index.ts';
 
 export const DURATIONS = [1, 3, 6, 10, 12] as const;
@@ -34,6 +31,3 @@ export const monthLabel = (months: number, isArabic: boolean): string => {
   if (months === 12) return 'سنة';
   return months <= 10 ? `${months} ${months <= 10 && months >= 3 ? 'شهور' : 'شهر'}` : `${months} شهر`;
 };
-
-/** رقم فودافون كاش/محفظة مصري: 01[0125] + 8 أرقام */
-export const isEgyptianMobile = (v: string): boolean => /^01[0125][0-9]{8}$/.test(v.replace(/\s+/g, ''));
