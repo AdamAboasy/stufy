@@ -95,7 +95,7 @@ service cloud.firestore {
         && request.resource.data.email == request.auth.token.email
         && request.resource.data.isAdmin == false
         && request.resource.data.status == 'Active'
-        && request.resource.data.subscriptionPlan in ['Basic', 'Pro', 'Elite VIP']
+        && request.resource.data.subscriptionPlan in ['Basic', 'Pro', 'Elite VIP', 'Elite']
         && request.resource.data.activationHistory.size() == 1
         && request.resource.data.activationHistory[0].isTrial == true
         && request.resource.data.trialStartedAt == request.time;

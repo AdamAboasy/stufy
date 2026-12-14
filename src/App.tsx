@@ -34,7 +34,8 @@ import {
   getActivationCode,
   redeemCodeAndCreateStudent,
   createPendingStudent,
-  describeDataError
+  describeDataError,
+  createTrialStudent
 } from './lib/activationService';
 
 import { subscribeAuditLogs, pushAuditLog } from './lib/auditService';
@@ -701,15 +702,14 @@ export const App: React.FC = () => {
       preferredDailyHours: clampDailyHours(p.hours),
       studyProfile: null,
       status: 'Active',
-      subscriptionPlan: 'Free',
-      activationPending: true,
+      subscriptionPlan: p.plan,
       requestedPlan: p.plan,
       requestedMonths: p.months,
       registrationDate: nowIso,
       subscriptionExpiryDate: nowIso,
       lastActivity: nowIso,
       overallProgress: 0,
-      notes: 'Registered via wizard — awaiting activation code',
+      notes: 'Registered with a 3-day trial on the chosen plan',
       registeredDevices: [currentDeviceInfo(nowIso)],
       uploadedPdfs: [],
       subjects: [],
@@ -722,10 +722,24 @@ export const App: React.FC = () => {
         overallScore: 0, studyStreakDays: 0, totalHoursStudied: 0, quizAccuracyPercent: 0,
         averageDailyMinutes: 0, subjectMastery: [], weeklyActivity: []
       },
-      activationHistory: []
+      activationHistory: [
+        {
+          id: `trial-${Date.now()}`,
+          code: 'TRIAL',
+          plan: p.plan,
+          durationMonths: 0,
+          durationDays: 3,
+          isTrial: true,
+          activatedAt: nowIso,
+          expiresAt: nowIso,
+          status: 'Active',
+          paymentReference: 'TRIAL',
+          paymentMethod: 'Free Trial'
+        }
+      ]
     };
 
-    const created = await createPendingStudent(uid, newStudent as unknown as Record<string, unknown>);
+    const created = await createTrialStudent(uid, newStudent as unknown as Record<string, unknown>);
     if (!created.ok) {
       if (account.created) await deleteCurrentAuthUser().catch(() => undefined);
       else await adminSignOut().catch(() => undefined);
