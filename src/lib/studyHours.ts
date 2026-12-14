@@ -1,5 +1,5 @@
 /** اختيار «هذاكر كام ساعة في اليوم» وقت التسجيل — منطق نقي بيتختبر */
-export const STUDY_HOUR_OPTIONS = [1, 1.5, 2, 3, 4, 5, 6] as const;
+export const STUDY_HOUR_OPTIONS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] as const;
 export const DEFAULT_DAILY_HOURS = 2;
 
 export const clampDailyHours = (value: unknown): number => {

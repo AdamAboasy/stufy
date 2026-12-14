@@ -20,26 +20,30 @@ interface PlansSectionProps {
   who?: WhatsAppWho;
   /** الباقة الحالية (لو الطالب متسجّل) */
   current?: SubscriptionPlan | null;
+  /** وضع الاختيار (التسجيل): الطالب يحدد باقة ومدة بس — من غير شراء ولا واتساب */
+  onSelect?: (plan: SubscriptionPlan, months: number) => void;
+  selected?: { plan: string; months: number } | null;
 }
 
 /** الباقات مباشرة: الطالب يختار الباقة والمدة ويبعت طلبه على واتساب */
-export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, current = null }) => {
+export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, current = null, onSelect, selected = null }) => {
   const [months, setMonths] = useState<Record<string, number>>({});
   const monthsFor = (id: string) => months[id] ?? 3;
 
   return (
     <div className="space-y-3">
       <div className="grid grid-cols-1 gap-3">
-        {PLAN_CATALOG.map(plan => {
+        {PLAN_CATALOG.filter(p => !onSelect || p.id !== 'Free').map(plan => {
           const free = plan.id === 'Free';
           const isCurrent = current === plan.id;
+          const isChosen = !!onSelect && selected?.plan === plan.id;
           const m = monthsFor(plan.id);
           const price = priceFor(plan.id, m);
           return (
             <div
               key={plan.id}
               className={`p-4 rounded-2xl border space-y-3 ${
-                isCurrent ? 'border-brand-blue/60 bg-brand-blue/10' : 'border-slate-200 bg-white'
+                isCurrent || isChosen ? 'border-brand-blue/60 bg-brand-blue/10' : 'border-slate-200 bg-white'
               }`}
             >
               <div className="flex items-center justify-between gap-2">
@@ -84,7 +88,10 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
                           key={d}
                           type="button"
                           aria-pressed={on}
-                          onClick={() => setMonths(prev => ({ ...prev, [plan.id]: d }))}
+                          onClick={() => {
+                            setMonths(prev => ({ ...prev, [plan.id]: d }));
+                            if (isChosen) onSelect?.(plan.id, d);
+                          }}
                           className={`${CHIP} ${on ? 'border-brand-whatsapp bg-brand-whatsapp/15' : 'border-slate-200 bg-slate-50'}`}
                         >
                           <span className="text-[11px] font-bold text-slate-700">{monthLabel(d, isArabic)}</span>
@@ -95,6 +102,20 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
                     })}
                   </div>
 
+                  {onSelect ? (
+                    <button
+                      type="button"
+                      aria-pressed={isChosen}
+                      onClick={() => onSelect(plan.id, m)}
+                      className={`${BTN} ${isChosen ? 'bg-brand-blue-dark text-white' : 'bg-brand-blue text-white hover:bg-brand-blue-dark'}`}
+                    >
+                      {isChosen && <Check aria-hidden="true" className="w-4 h-4" />}
+                      {isChosen
+                        ? isArabic ? `تم اختيار ${isArabic ? plan.nameAr : plan.nameEn} (${price} جنيه)` : `${plan.nameEn} selected (${price} EGP)`
+                        : isArabic ? `اختار ${plan.nameAr} (${price} جنيه)` : `Choose ${plan.nameEn} (${price} EGP)`}
+                    </button>
+                  ) : (
+                    <>
                   <a
                     href={planRequestUrl('subscribe', plan.id, who, isArabic, {
                       months: m,
@@ -117,17 +138,21 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
                     <Play aria-hidden="true" className="w-4 h-4" />
                     {isArabic ? `جرّب ${TRIAL_DAYS} أيام مجاناً` : `${TRIAL_DAYS}-day free trial`}
                   </a>
+                    </>
+                  )}
                 </>
               )}
             </div>
           );
         })}
       </div>
+      {!onSelect && (
       <p className="text-xs text-slate-500 leading-relaxed">
         {isArabic
           ? 'اختار الباقة والمدة واضغط «اطلب الاشتراك»: هتفتح لك رسالة واتساب جاهزة بالباقة والسعر. بعد التحويل بنبعتلك كود التفعيل. كود التجربة مدته ٣ أيام من لحظة تفعيله.'
           : 'Pick a plan and a length, then tap “Request”: a ready WhatsApp message opens with the plan and price. After you pay we send your activation code. A trial code lasts 3 days from activation.'}
       </p>
+      )}
     </div>
   );
 };

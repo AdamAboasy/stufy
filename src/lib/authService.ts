@@ -339,3 +339,12 @@ export const studentSignIn = async (
     return { ok: false, error: mapAuthError(errCode(error), isArabic) };
   }
 };
+
+/** ID token للمستخدم الحالي (بيتبعت لدوال الخادم عشان تتأكد إنه هو) */
+export const getCurrentIdToken = async (): Promise<string | null> => {
+  try {
+    return (await auth.currentUser?.getIdToken()) || null;
+  } catch {
+    return null;
+  }
+};

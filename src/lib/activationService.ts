@@ -178,6 +178,20 @@ export const redeemCodeAndCreateStudent = async (params: {
   }
 };
 
+/** إنشاء ملف طالب «مستني كود التفعيل» (من غير كود) — القواعد بتفرض باقة Free و activationPending */
+export const createPendingStudent = async (
+  studentId: string,
+  studentData: Record<string, unknown>
+): Promise<{ ok: boolean; error?: string }> => {
+  try {
+    const clean = Object.fromEntries(Object.entries(studentData).filter(([, v]) => v !== undefined));
+    await setDoc(doc(db, COLLECTIONS.students, studentId), { ...clean, updatedAt: serverTimestamp() });
+    return { ok: true };
+  } catch (error) {
+    return { ok: false, error: errCode(error) };
+  }
+};
+
 /**
  * تجديد/ترقية باقة طالب موجود بكود حقيقي — معاملة ذرّية.
  * الخطة والمدة بتتقرأ من **مستند الكود نفسه** (مش من الواجهة)، والقواعد
@@ -225,6 +239,7 @@ export const renewStudentWithCode = async (params: {
 
       transaction.update(studentRef, {
         subscriptionPlan: plan,
+        activationPending: false,
         status: 'Active',
         subscriptionExpiryDate: expiry.toISOString(),
         activationHistory: history,
@@ -242,6 +257,7 @@ export const renewStudentWithCode = async (params: {
         ...params.student,
         subscriptionPlan: plan,
         status: 'Active' as const,
+        activationPending: false,
         subscriptionExpiryDate: expiry.toISOString(),
         activationHistory: history
       } as Student;

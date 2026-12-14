@@ -40,6 +40,8 @@ interface StudySetupWizardProps {
 }
 
 const DAY_NAMES_AR = ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
+/** اختصارات أيام الراحة: الأحد=ح الاثنين=ن الثلاثاء=ث الأربعاء=ر الخميس=خ الجمعة=ج السبت=س */
+const DAY_LETTERS_AR = ['ح', 'ن', 'ث', 'ر', 'خ', 'ج', 'س'];
 const DAY_NAMES_EN = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 
 const todayIso = () => {
@@ -362,13 +364,16 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                         <button
                           key={day}
                           onClick={() => toggleDayOff(day)}
-                          className={`py-2 rounded-lg text-[10px] font-bold border transition-colors ${
+                          aria-pressed={off}
+                          aria-label={isArabic ? DAY_NAMES_AR[day] : DAY_NAMES_EN[day]}
+                          title={isArabic ? DAY_NAMES_AR[day] : DAY_NAMES_EN[day]}
+                          className={`min-h-[44px] py-2 rounded-lg text-sm font-bold border transition-colors ${
                             off
                               ? 'bg-amber-500/20 text-amber-700 border-amber-300/40'
                               : 'bg-slate-50 text-slate-500 border-slate-200'
                           }`}
                         >
-                          {isArabic ? DAY_NAMES_AR[day].slice(0, 3) : DAY_NAMES_EN[day]}
+                          {isArabic ? DAY_LETTERS_AR[day] : DAY_NAMES_EN[day]}
                         </button>
                       );
                     })}

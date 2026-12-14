@@ -306,7 +306,7 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
 
       {/* Footer */}
       <footer className="max-w-5xl mx-auto w-full text-center text-xs text-slate-500 py-4 border-t border-slate-200/60">
-        © 2026 Smart Study Planner (مخطط الدراسة الذكي). All rights reserved.
+        © 2026 SSP. All rights reserved.
       </footer>
     </div>
   );
