@@ -28,7 +28,7 @@ interface ActivationCodePageProps {
     studentName?: string,
     studentEmail?: string,
     studentPassword?: string
-  ) => Promise<{ success: boolean; error?: string }> | void;
+  ) => Promise<{ success: boolean; error?: string }>;
   onBackToDashboard?: () => void;
   isLoggedIn?: boolean;
 }
