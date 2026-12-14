@@ -1,9 +1,18 @@
 name: Load test (students)
 
 # اختبار حمل السيرفر: 100 → 2000 طالب على Firestore emulator.
-# التشغيل اليدوي: gh api -X POST repos/OWNER/REPO/actions/workflows/loadtest.yml/dispatches -f ref=BRANCH
+# بينشغل أوتوماتيك مع أي push يلمس loadtest/ أو هذا الملف (وكمان يدويًا
+# من Actions → Load test → Run workflow).
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'loadtest/**'
+      - '.github/workflows/loadtest.yml'
+
+concurrency:
+  group: loadtest-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   students-load:
