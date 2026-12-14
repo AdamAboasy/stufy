@@ -44,14 +44,14 @@ export const InstallPrompt: React.FC<{ isArabic: boolean }> = ({ isArabic }) => 
         </span>
         <button
           onClick={install}
-          className="rounded-xl bg-brand-blue px-3 py-1.5 text-xs font-bold text-white hover:bg-brand-blue-dark"
+          className="min-h-[44px] rounded-xl bg-brand-blue px-3 py-1.5 text-xs font-bold text-white hover:bg-brand-blue-dark"
         >
           {isArabic ? 'تثبيت' : 'Install'}
         </button>
         <button
           onClick={() => setHidden(true)}
           aria-label={isArabic ? 'إغلاق' : 'Dismiss'}
-          className="rounded-lg p-1 text-slate-500 hover:text-slate-900"
+          className="min-h-[44px] min-w-[44px] rounded-lg p-1 text-slate-500 hover:text-slate-900 flex items-center justify-center"
         >
           <X aria-hidden="true" className="w-4 h-4" />
         </button>
