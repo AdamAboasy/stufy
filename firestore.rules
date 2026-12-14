@@ -52,7 +52,9 @@ service cloud.firestore {
 
     // الكود المستخدم = أحدث عنصر في activationHistory (بيتحط وقت التسجيل/التجديد)
     function usedCodeId(data) {
-      return data.activationHistory[0].code;
+      // من غير الشرط ده، أي ملف من غير سجل تفعيل كان بيطلّع «evaluation error»
+      // في السلسلة بدل رفض نضيف. الرفض كان صح، بس ده أنضف وأسهل في التشخيص.
+      return data.activationHistory.size() > 0 ? data.activationHistory[0].code : '';
     }
 
     // الكود كان Active قبل العملية، واتعلّم Redeemed بنفس المستخدم بعدها،
