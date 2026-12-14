@@ -34,9 +34,9 @@ export const InstallPrompt: React.FC<{ isArabic: boolean }> = ({ isArabic }) => 
   };
 
   return (
-    <div className="fixed bottom-20 md:bottom-6 inset-x-4 md:inset-x-auto md:end-6 z-50 flex items-center gap-3 rounded-2xl border border-slate-700 bg-slate-900/95 px-4 py-3 shadow-2xl">
-      <Download aria-hidden="true" className="w-5 h-5 text-brand-blue-light shrink-0" />
-      <span className="text-xs font-semibold text-slate-200">
+    <div className="fixed bottom-20 md:bottom-6 inset-x-4 md:inset-x-auto md:end-6 z-50 flex items-center gap-3 rounded-2xl border border-slate-300 bg-slate-50/95 px-4 py-3 shadow-lg">
+      <Download aria-hidden="true" className="w-5 h-5 text-brand-blue-dark shrink-0" />
+      <span className="text-xs font-semibold text-slate-700">
         {isArabic ? 'ثبّت التطبيق على جهازك' : 'Install the app on your device'}
       </span>
       <button
@@ -48,7 +48,7 @@ export const InstallPrompt: React.FC<{ isArabic: boolean }> = ({ isArabic }) => 
       <button
         onClick={() => setHidden(true)}
         aria-label={isArabic ? 'إغلاق' : 'Dismiss'}
-        className="rounded-lg p-1 text-slate-400 hover:text-white"
+        className="rounded-lg p-1 text-slate-500 hover:text-slate-900"
       >
         <X aria-hidden="true" className="w-4 h-4" />
       </button>

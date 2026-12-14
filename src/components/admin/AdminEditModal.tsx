@@ -154,20 +154,20 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
   const changesList = getChanges();
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-950/85 backdrop-blur-md flex items-center justify-center p-3 sm:p-6 animate-in fade-in duration-200">
-      <div className="panel w-full max-w-3xl rounded-3xl border border-slate-800 shadow-2xl overflow-hidden bg-slate-950">
+    <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-50/50 backdrop-blur-md flex items-center justify-center p-3 sm:p-6 animate-in fade-in duration-200">
+      <div className="panel w-full max-w-3xl rounded-3xl border border-slate-200 shadow-lg overflow-hidden bg-white">
         
         {/* Header */}
-        <div className="p-5 border-b border-slate-800 bg-slate-900/60 flex items-center justify-between">
+        <div className="p-5 border-b border-slate-200 bg-slate-50/60 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-brand-blue/20 text-brand-blue-light border border-brand-blue/30">
+            <div className="p-2.5 rounded-xl bg-brand-blue/20 text-brand-blue-dark border border-brand-blue/30">
               <ShieldCheck aria-hidden="true" className="w-6 h-6" />
             </div>
             <div>
-              <h3 className="text-lg font-bold text-white">
+              <h3 className="text-lg font-bold text-slate-900">
                 {isArabic ? 'تعديل بيانات الطالب وصلاحيات الحساب' : 'Edit Student & Academic Parameters'}
               </h3>
-              <p className="text-xs text-slate-400 mt-0.5">
+              <p className="text-xs text-slate-500 mt-0.5">
                 {isArabic ? `الطالب: ${student.fullNameAr} (${student.studentId})` : `Student: ${student.fullName} (${student.studentId})`}
               </p>
             </div>
@@ -175,7 +175,7 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
 
           <button
             onClick={onClose}
-            className="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-white transition-colors"
+            className="p-2 rounded-xl bg-slate-100 hover:bg-slate-300 text-slate-500 hover:text-slate-900 transition-colors"
           >
             <X aria-hidden="true" className="w-5 h-5" />
           </button>
@@ -185,71 +185,71 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
         <form onSubmit={handleInitialSubmit} className="p-6 space-y-5">
           
           {validationError && (
-            <div className="p-4 rounded-xl bg-red-950/60 border border-red-500/40 text-red-200 text-xs flex items-start gap-2.5">
-              <AlertTriangle aria-hidden="true" className="w-4 h-4 text-red-400 shrink-0 mt-0.5" />
+            <div className="p-4 rounded-xl bg-red-50/60 border border-red-300/40 text-red-800 text-xs flex items-start gap-2.5">
+              <AlertTriangle aria-hidden="true" className="w-4 h-4 text-red-700 shrink-0 mt-0.5" />
               <span>{validationError}</span>
             </div>
           )}
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+              <label className="block text-xs font-semibold text-slate-600 mb-1.5">
                 {isArabic ? 'الاسم بالكامل (بالعربية)' : 'Full Name (Arabic)'}
               </label>
               <input
                 type="text"
                 value={fullNameAr}
                 onChange={(e) => setFullNameAr(e.target.value)}
-                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-light text-white text-sm"
+                className="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-sm"
               />
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+              <label className="block text-xs font-semibold text-slate-600 mb-1.5">
                 {isArabic ? 'الاسم بالكامل (بالإنجليزية)' : 'Full Name (English)'}
               </label>
               <input
                 type="text"
                 value={fullName}
                 onChange={(e) => setFullName(e.target.value)}
-                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-light text-white text-sm"
+                className="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-sm"
               />
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+              <label className="block text-xs font-semibold text-slate-600 mb-1.5">
                 {isArabic ? 'رقم هاتف الطالب' : 'Student Phone Number'}
               </label>
               <input
                 type="text"
                 value={phoneNumber}
                 onChange={(e) => setPhoneNumber(e.target.value)}
-                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-light text-white text-sm"
+                className="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-sm"
                 dir="ltr"
               />
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+              <label className="block text-xs font-semibold text-slate-600 mb-1.5">
                 {isArabic ? 'رقم هاتف ولي الأمر' : 'Guardian Phone Number'}
               </label>
               <input
                 type="text"
                 value={guardianPhoneNumber}
                 onChange={(e) => setGuardianPhoneNumber(e.target.value)}
-                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-light text-white text-sm"
+                className="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-sm"
                 dir="ltr"
               />
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+              <label className="block text-xs font-semibold text-slate-600 mb-1.5">
                 {isArabic ? 'حالة الحساب' : 'Account Status'}
               </label>
               <select
                 value={status}
                 onChange={(e) => setStatus(e.target.value as AccountStatus)}
-                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-light text-white text-sm"
+                className="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-sm"
               >
                 <option value="Active">{isArabic ? 'نشط (Active)' : 'Active'}</option>
                 <option value="Suspended">{isArabic ? 'معلّق (Suspended)' : 'Suspended'}</option>
@@ -259,13 +259,13 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+              <label className="block text-xs font-semibold text-slate-600 mb-1.5">
                 {isArabic ? 'باقة الاشتراك' : 'Subscription Plan'}
               </label>
               <select
                 value={subscriptionPlan}
                 onChange={(e) => setSubscriptionPlan(e.target.value as SubscriptionPlan)}
-                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-light text-white text-sm"
+                className="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-sm"
               >
                 <option value="Free">Free Trial</option>
                 <option value="Basic">Basic Plan</option>
@@ -276,19 +276,19 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+              <label className="block text-xs font-semibold text-slate-600 mb-1.5">
                 {isArabic ? 'تاريخ انتهاء الاشتراك' : 'Subscription Expiry Date'}
               </label>
               <input
                 type="date"
                 value={subscriptionExpiryDate}
                 onChange={(e) => setSubscriptionExpiryDate(e.target.value)}
-                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-light text-white text-sm"
+                className="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-sm"
               />
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+              <label className="block text-xs font-semibold text-slate-600 mb-1.5">
                 {isArabic ? 'نسبة التقدم الكلي (%)' : 'Overall Progress (%)'}
               </label>
               <input
@@ -297,13 +297,13 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
                 max="100"
                 value={overallProgress}
                 onChange={(e) => setOverallProgress(Number(e.target.value))}
-                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-light text-white text-sm"
+                className="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-sm"
               />
             </div>
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+            <label className="block text-xs font-semibold text-slate-600 mb-1.5">
               {isArabic ? 'ملاحظات الإدارة' : 'Admin Internal Notes'}
             </label>
             <textarea
@@ -311,13 +311,13 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
               value={notes}
               onChange={(e) => setNotes(e.target.value)}
               placeholder={isArabic ? 'ملاحظات خاصة بمتابعة مستوى الطالب...' : 'Internal notes on student pacing...'}
-              className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-light text-white text-sm"
+              className="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-sm"
             />
           </div>
 
           {/* Mandatory Audit Reason */}
-          <div className="p-4 rounded-2xl bg-amber-950/30 border border-amber-500/30">
-            <label className="block text-xs font-bold text-amber-300 mb-1.5 flex items-center gap-1.5">
+          <div className="p-4 rounded-2xl bg-amber-50/30 border border-amber-300/30">
+            <label className="block text-xs font-bold text-amber-700 mb-1.5 flex items-center gap-1.5">
               <ShieldAlert aria-hidden="true" className="w-4 h-4" />
               <span>{isArabic ? 'سبب التعديل (إلزامي لتوثيق سجل التدقيق Immutable Audit Log)' : 'Reason for Modification (Mandatory for Audit Trail)'}</span>
             </label>
@@ -327,16 +327,16 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
               value={adminReason}
               onChange={(e) => setAdminReason(e.target.value)}
               placeholder={isArabic ? 'مثال: تمديد الاشتراك لشهر إضافي بناءً على سداد إيصال فودافون كاش' : 'e.g. Extended subscription 1 month upon payment confirmation'}
-              className="w-full px-4 py-2 rounded-xl bg-slate-950 border border-amber-500/40 focus:border-amber-400 text-white text-xs"
+              className="w-full px-4 py-2 rounded-xl bg-white border border-amber-300/40 focus:border-amber-400 text-slate-900 text-xs"
             />
           </div>
 
           {/* Buttons */}
-          <div className="flex items-center justify-end gap-3 pt-4 border-t border-slate-800">
+          <div className="flex items-center justify-end gap-3 pt-4 border-t border-slate-200">
             <button
               type="button"
               onClick={onClose}
-              className="px-5 py-2.5 rounded-xl text-xs font-bold bg-slate-800 hover:bg-slate-700 text-slate-300 transition-colors"
+              className="px-5 py-2.5 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-300 text-slate-600 transition-colors"
             >
               {isArabic ? 'إلغاء' : 'Cancel'}
             </button>
@@ -352,34 +352,34 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
 
         {/* CONFIRMATION MODAL OVERLAY */}
         {showConfirmation && (
-          <div className="fixed inset-0 z-60 bg-slate-950/90 backdrop-blur-md flex items-center justify-center p-4">
-            <div className="panel max-w-lg w-full rounded-3xl p-6 border-2 border-amber-500/50 shadow-2xl space-y-4 bg-slate-900">
-              <div className="flex items-center gap-3 text-amber-400">
+          <div className="fixed inset-0 z-60 bg-slate-50/50 backdrop-blur-md flex items-center justify-center p-4">
+            <div className="panel max-w-lg w-full rounded-3xl p-6 border-2 border-amber-300/50 shadow-lg space-y-4 bg-slate-50">
+              <div className="flex items-center gap-3 text-amber-700">
                 <AlertTriangle aria-hidden="true" className="w-8 h-8 shrink-0" />
                 <div>
-                  <h4 className="text-base font-bold text-white">
+                  <h4 className="text-base font-bold text-slate-900">
                     {isArabic ? 'تأكيد اعتماد التعديلات على حساب الطالب' : 'Confirm Student Record Modification'}
                   </h4>
-                  <p className="text-xs text-amber-300/80">
+                  <p className="text-xs text-amber-700/80">
                     {isArabic ? 'سيتم تسجيل هذه التعديلات في سجل التدقيق الأمني الدائم.' : 'This modification will be permanently logged in the Immutable Audit Log.'}
                   </p>
                 </div>
               </div>
 
-              <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 space-y-2.5 max-h-56 overflow-y-auto">
-                <div className="text-xs font-bold text-slate-400 uppercase tracking-wider">{isArabic ? 'ملخص التغييرات المطلوبة:' : 'Summary of Changes:'}</div>
+              <div className="p-4 rounded-xl bg-white border border-slate-200 space-y-2.5 max-h-56 overflow-y-auto">
+                <div className="text-xs font-bold text-slate-500 uppercase tracking-wider">{isArabic ? 'ملخص التغييرات المطلوبة:' : 'Summary of Changes:'}</div>
                 {changesList.map((ch, idx) => (
-                  <div key={idx} className="text-xs p-2 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-between">
-                    <span className="font-semibold text-slate-300">{ch.label}:</span>
+                  <div key={idx} className="text-xs p-2 rounded-lg bg-slate-50 border border-slate-200 flex items-center justify-between">
+                    <span className="font-semibold text-slate-600">{ch.label}:</span>
                     <div className="flex items-center gap-1.5 text-xs">
-                      <span className="text-red-400 line-through">{ch.oldVal}</span>
+                      <span className="text-red-700 line-through">{ch.oldVal}</span>
                       <span>➔</span>
-                      <span className="text-emerald-400 font-bold">{ch.newVal}</span>
+                      <span className="text-emerald-700 font-bold">{ch.newVal}</span>
                     </div>
                   </div>
                 ))}
-                <div className="pt-2 border-t border-slate-800 text-xs text-slate-400">
-                  <span className="font-semibold text-amber-300">{isArabic ? 'سبب التعديل: ' : 'Reason: '}</span>
+                <div className="pt-2 border-t border-slate-200 text-xs text-slate-500">
+                  <span className="font-semibold text-amber-700">{isArabic ? 'سبب التعديل: ' : 'Reason: '}</span>
                   {adminReason}
                 </div>
               </div>
@@ -387,13 +387,13 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
               <div className="flex items-center justify-end gap-3 pt-2">
                 <button
                   onClick={() => setShowConfirmation(false)}
-                  className="px-4 py-2 rounded-xl text-xs font-bold bg-slate-800 hover:bg-slate-700 text-slate-300"
+                  className="px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-300 text-slate-600"
                 >
                   {isArabic ? 'مراجعة وتعديل' : 'Go Back'}
                 </button>
                 <button
                   onClick={handleConfirmSave}
-                  className="px-5 py-2 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-500 text-white  flex items-center gap-1.5"
+                  className="px-5 py-2 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-500 text-slate-900  flex items-center gap-1.5"
                 >
                   <CheckCircle2 aria-hidden="true" className="w-4 h-4" />
                   <span>{isArabic ? 'تأكيد وحفظ الآن' : 'Confirm & Write to Audit'}</span>

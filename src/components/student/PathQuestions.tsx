@@ -31,8 +31,8 @@ const ChoiceGrid: React.FC<{
         onClick={() => onChange(o.v)}
         className={`py-3 rounded-xl text-xs sm:text-sm font-bold border transition-colors ${
           value === o.v
-            ? 'bg-brand-blue/20 text-brand-blue-light border-brand-blue/50'
-            : 'bg-slate-950 text-slate-400 border-slate-800 hover:border-slate-700'
+            ? 'bg-brand-blue/20 text-brand-blue-dark border-brand-blue/50'
+            : 'bg-white text-slate-500 border-slate-200 hover:border-slate-300'
         }`}
       >
         {isArabic ? o.ar : o.en}
@@ -42,7 +42,7 @@ const ChoiceGrid: React.FC<{
 );
 
 const Label: React.FC<{ children: React.ReactNode }> = ({ children }) => (
-  <label className="block text-xs font-semibold text-slate-300 mb-1.5">{children}</label>
+  <label className="block text-xs font-semibold text-slate-600 mb-1.5">{children}</label>
 );
 
 interface PathQuestionsProps {
@@ -70,12 +70,12 @@ export const PathQuestions: React.FC<PathQuestionsProps> = ({
     <div className="space-y-4">
       {!hideHeader && (
         <div className="flex items-center gap-2">
-          <div className="p-2 rounded-xl bg-brand-blue/15 text-brand-blue-light border border-brand-blue/25">
+          <div className="p-2 rounded-xl bg-brand-blue/15 text-brand-blue-dark border border-brand-blue/25">
             <BookOpen aria-hidden="true" className="w-4 h-4" />
           </div>
           <div>
-            <h3 className="text-sm font-bold text-white">{isArabic ? 'المسار الدراسي' : 'Academic path'}</h3>
-            <p className="text-[10px] text-slate-400">
+            <h3 className="text-sm font-bold text-slate-900">{isArabic ? 'المسار الدراسي' : 'Academic path'}</h3>
+            <p className="text-[10px] text-slate-500">
               {isArabic
                 ? 'أسئلة بتظبط المنهج والمواد على مسارك'
                 : 'Questions that tailor your curriculum to your track'}
@@ -166,7 +166,7 @@ export const PathQuestions: React.FC<PathQuestionsProps> = ({
             cols="grid-cols-2 sm:grid-cols-3"
           />
           {value.bacSpecialization === 'second-language' && (
-            <p className="mt-1.5 text-[10px] text-slate-400">
+            <p className="mt-1.5 text-[10px] text-slate-500">
               {isArabic
                 ? 'تخصصك لغة تانية، فاللغة اللي هتختارها هنا هي مادة تخصصك.'
                 : 'Your specialization is the second language — this choice is that subject.'}

@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <defs>
     <linearGradient id="fav-blue" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38BDF8" />
-      <stop offset="100%" stop-color="#2563EB" />
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#F1F5F9" />
     </linearGradient>
   </defs>
 
@@ -11,11 +11,11 @@
   <path d="M32 46 C43 40 52 43 59 48 L59 28 C52 23 43 21 32 26 Z" fill="url(#fav-blue)" />
   
   <!-- Clock Circle with contrasting ring -->
-  <circle cx="32" cy="22" r="16" fill="#0A1128" stroke="#38BDF8" stroke-width="3" />
+  <circle cx="32" cy="22" r="16" fill="#FFFFFF" stroke="#F8FAFC" stroke-width="3" />
   
   <!-- Hands at 10:10 -->
-  <line x1="32" y1="22" x2="24" y2="15" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" />
-  <line x1="32" y1="22" x2="40" y2="13" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" />
-  <circle cx="32" cy="22" r="2" fill="#FFFFFF" />
-  <circle cx="32" cy="4" r="2" fill="#38BDF8" />
+  <line x1="32" y1="22" x2="24" y2="15" stroke="#F8FAFC" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="32" y1="22" x2="40" y2="13" stroke="#F8FAFC" stroke-width="2" stroke-linecap="round" />
+  <circle cx="32" cy="22" r="2" fill="#F8FAFC" />
+  <circle cx="32" cy="4" r="2" fill="#F8FAFC" />
 </svg>

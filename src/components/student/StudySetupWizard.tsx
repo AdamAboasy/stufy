@@ -193,21 +193,21 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
   ];
 
   return (
-    <div className="fixed inset-0 z-[60] bg-slate-950/95 backdrop-blur-sm overflow-y-auto">
+    <div className="fixed inset-0 z-[60] bg-white backdrop-blur-sm overflow-y-auto">
       <div className="min-h-full flex items-end sm:items-center justify-center p-0 sm:p-4">
-        <div className="w-full sm:max-w-2xl rounded-t-3xl sm:rounded-3xl bg-slate-900 border border-slate-800 shadow-2xl max-h-[96vh] overflow-y-auto">
+        <div className="w-full sm:max-w-2xl rounded-t-3xl sm:rounded-3xl bg-slate-50 border border-slate-200 shadow-lg max-h-[96vh] overflow-y-auto">
 
           {/* Header */}
-          <div className="sticky top-0 z-10 bg-slate-900/95 border-b border-slate-800 px-4 sm:px-6 py-3.5 space-y-3">
+          <div className="sticky top-0 z-10 bg-slate-50/95 border-b border-slate-200 px-4 sm:px-6 py-3.5 space-y-3">
             <div className="flex items-center gap-2.5 min-w-0">
-              <div className="p-2 rounded-xl bg-brand-blue/20 text-brand-blue-light border border-brand-blue/30 shrink-0">
+              <div className="p-2 rounded-xl bg-brand-blue/20 text-brand-blue-dark border border-brand-blue/30 shrink-0">
                 <CheckCircle2 aria-hidden="true" className="w-5 h-5" />
               </div>
               <div className="min-w-0">
-                <h2 className="font-bold text-white text-sm sm:text-base truncate">
+                <h2 className="font-bold text-slate-900 text-sm sm:text-base truncate">
                   {isArabic ? 'خلّينا نظبط برنامجك' : "Let's set up your schedule"}
                 </h2>
-                <p className="text-[11px] text-slate-400">
+                <p className="text-[11px] text-slate-500">
                   {isArabic
                     ? 'سنتك + وقتك في اليوم = جدول كامل موزّع على المنهج'
                     : 'Your year + your daily time = a full curriculum-based schedule'}
@@ -224,10 +224,10 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                     key={s.n}
                     className={`flex-1 flex items-center justify-center gap-1.5 py-1.5 rounded-xl text-[10px] font-bold border ${
                       active
-                        ? 'bg-brand-blue/15 text-brand-blue-light border-brand-blue/40'
+                        ? 'bg-brand-blue/15 text-brand-blue-dark border-brand-blue/40'
                         : done
-                        ? 'bg-emerald-950/50 text-emerald-300 border-emerald-500/30'
-                        : 'bg-slate-950 text-slate-400 border-slate-800'
+                        ? 'bg-emerald-50/50 text-emerald-700 border-emerald-300/30'
+                        : 'bg-white text-slate-500 border-slate-200'
                     }`}
                   >
                     {done ? <CheckCircle2 aria-hidden="true" className="w-3.5 h-3.5" /> : <Icon className="w-3.5 h-3.5" />}
@@ -244,11 +244,11 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
             {step === 1 && (
               <div className="space-y-3">
                 <div>
-                  <h3 className="text-sm font-bold text-white flex items-center gap-2">
-                    <GraduationCap aria-hidden="true" className="w-4 h-4 text-brand-blue-light" />
+                  <h3 className="text-sm font-bold text-slate-900 flex items-center gap-2">
+                    <GraduationCap aria-hidden="true" className="w-4 h-4 text-brand-blue-dark" />
                     {isArabic ? 'إنت في سنة كام؟' : 'Which year are you in?'}
                   </h3>
-                  <p className="text-[11px] text-slate-400 mt-1 leading-relaxed">
+                  <p className="text-[11px] text-slate-500 mt-1 leading-relaxed">
                     {isArabic
                       ? 'المنهج محفوظ عندنا لكل سنة — بمجرد ما تختار، البرنامج يوزّع أبواب المنهج على أيامك.'
                       : 'The curriculum for every year is already stored — pick yours and we distribute its chapters across your days.'}
@@ -266,16 +266,16 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                         className={`p-3 rounded-2xl border text-start transition-colors ${
                           selected
                             ? 'bg-brand-blue/15 border-brand-blue/50'
-                            : 'bg-slate-950 border-slate-800 hover:border-slate-700'
+                            : 'bg-white border-slate-200 hover:border-slate-300'
                         }`}
                       >
                         <div className="flex items-center justify-between gap-2">
-                          <span className={`text-xs font-bold ${selected ? 'text-white' : 'text-slate-200'}`}>
+                          <span className={`text-xs font-bold ${selected ? 'text-slate-900' : 'text-slate-700'}`}>
                             {isArabic ? stage.labelAr : stage.labelEn}
                           </span>
-                          {selected && <CheckCircle2 aria-hidden="true" className="w-4 h-4 text-brand-blue-light shrink-0" />}
+                          {selected && <CheckCircle2 aria-hidden="true" className="w-4 h-4 text-brand-blue-dark shrink-0" />}
                         </div>
-                        <div className="text-[10px] text-slate-400 mt-1">
+                        <div className="text-[10px] text-slate-500 mt-1">
                           {stageCurriculum
                             ? `${stageCurriculum.subjects.length} ${isArabic ? 'مواد' : 'subjects'} • ${totalLessons(stageCurriculum)} ${
                                 isArabic ? 'باب/درس' : 'topics'
@@ -291,7 +291,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
 
                 <div className="flex items-center justify-between gap-2 pt-1">
                   {onRestart ? (
-                    <button onClick={onRestart} className="text-[11px] text-slate-400 hover:text-white font-bold">
+                    <button onClick={onRestart} className="text-[11px] text-slate-500 hover:text-slate-900 font-bold">
                       {isArabic ? 'إلغاء' : 'Cancel'}
                     </button>
                   ) : (
@@ -313,11 +313,11 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
             {step === 2 && curriculum && (
               <div className="space-y-4">
                 <div>
-                  <h3 className="text-sm font-bold text-white flex items-center gap-2">
-                    <Clock aria-hidden="true" className="w-4 h-4 text-brand-blue-light" />
+                  <h3 className="text-sm font-bold text-slate-900 flex items-center gap-2">
+                    <Clock aria-hidden="true" className="w-4 h-4 text-brand-blue-dark" />
                     {isArabic ? 'يومك بيشبه إيه؟' : 'What does your day look like?'}
                   </h3>
-                  <p className="text-[11px] text-slate-400 mt-1 leading-relaxed">
+                  <p className="text-[11px] text-slate-500 mt-1 leading-relaxed">
                     {isArabic
                       ? 'قولنا بتذاكر قد إيه في اليوم وإمتى بترتاح — والبرنامج يبني الجدول على كده.'
                       : 'Tell us how long you study each day and when you rest — the schedule is built around it.'}
@@ -325,12 +325,12 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                 </div>
 
                 {/* daily hours */}
-                <div className="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2">
+                <div className="p-3.5 rounded-2xl bg-white border border-slate-200 space-y-2">
                   <div className="flex items-center justify-between">
-                    <span className="text-[11px] font-bold text-slate-200">
+                    <span className="text-[11px] font-bold text-slate-700">
                       {isArabic ? 'ساعات المذاكرة في اليوم' : 'Study hours per day'}
                     </span>
-                    <span className="text-xs font-black text-brand-blue-light font-mono">
+                    <span className="text-xs font-black text-brand-blue-dark font-mono">
                       {dailyHours} {isArabic ? 'ساعة' : 'h'}
                     </span>
                   </div>
@@ -343,16 +343,16 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                     onChange={e => setDailyHours(Number(e.target.value))}
                     className="w-full accent-blue-500"
                   />
-                  <div className="flex justify-between text-[10px] text-slate-400 font-mono">
+                  <div className="flex justify-between text-[10px] text-slate-500 font-mono">
                     <span>0.5h</span>
                     <span>10h</span>
                   </div>
                 </div>
 
                 {/* days off */}
-                <div className="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2">
-                  <span className="text-[11px] font-bold text-slate-200 flex items-center gap-1.5">
-                    <Coffee aria-hidden="true" className="w-3.5 h-3.5 text-amber-400" />
+                <div className="p-3.5 rounded-2xl bg-white border border-slate-200 space-y-2">
+                  <span className="text-[11px] font-bold text-slate-700 flex items-center gap-1.5">
+                    <Coffee aria-hidden="true" className="w-3.5 h-3.5 text-amber-700" />
                     {isArabic ? 'أيام الراحة' : 'Days off'}
                   </span>
                   <div className="grid grid-cols-7 gap-1">
@@ -364,8 +364,8 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                           onClick={() => toggleDayOff(day)}
                           className={`py-2 rounded-lg text-[10px] font-bold border transition-colors ${
                             off
-                              ? 'bg-amber-500/20 text-amber-300 border-amber-500/40'
-                              : 'bg-slate-900 text-slate-400 border-slate-800'
+                              ? 'bg-amber-500/20 text-amber-700 border-amber-300/40'
+                              : 'bg-slate-50 text-slate-500 border-slate-200'
                           }`}
                         >
                           {isArabic ? DAY_NAMES_AR[day].slice(0, 3) : DAY_NAMES_EN[day]}
@@ -377,9 +377,9 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
 
                 {/* exam date + rounds */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                  <div className="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2">
-                    <span className="text-[11px] font-bold text-slate-200 flex items-center gap-1.5">
-                      <CalendarDays aria-hidden="true" className="w-3.5 h-3.5 text-blue-400" />
+                  <div className="p-3.5 rounded-2xl bg-white border border-slate-200 space-y-2">
+                    <span className="text-[11px] font-bold text-slate-700 flex items-center gap-1.5">
+                      <CalendarDays aria-hidden="true" className="w-3.5 h-3.5 text-blue-700" />
                       {isArabic ? 'يوم الامتحان' : 'Exam date'}
                     </span>
                     <input
@@ -387,12 +387,12 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                       value={examDate}
                       min={todayIso()}
                       onChange={e => setExamDate(e.target.value)}
-                      className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white text-xs"
+                      className="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-xs"
                     />
                   </div>
-                  <div className="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2">
-                    <span className="text-[11px] font-bold text-slate-200 flex items-center gap-1.5">
-                      <Repeat aria-hidden="true" className="w-3.5 h-3.5 text-emerald-400" />
+                  <div className="p-3.5 rounded-2xl bg-white border border-slate-200 space-y-2">
+                    <span className="text-[11px] font-bold text-slate-700 flex items-center gap-1.5">
+                      <Repeat aria-hidden="true" className="w-3.5 h-3.5 text-emerald-700" />
                       {isArabic ? 'جولات المراجعة' : 'Revision rounds'}
                     </span>
                     <div className="grid grid-cols-4 gap-1">
@@ -402,8 +402,8 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                           onClick={() => setRevisionRounds(n)}
                           className={`py-2 rounded-lg text-[11px] font-bold border ${
                             revisionRounds === n
-                              ? 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40'
-                              : 'bg-slate-900 text-slate-400 border-slate-800'
+                              ? 'bg-emerald-500/20 text-emerald-700 border-emerald-300/40'
+                              : 'bg-slate-50 text-slate-500 border-slate-200'
                           }`}
                         >
                           {n === 0 ? (isArabic ? 'بدون' : 'None') : n}
@@ -414,13 +414,13 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                 </div>
 
                 {/* subjects */}
-                <div className="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2">
-                  <span className="text-[11px] font-bold text-slate-200 flex items-center gap-1.5">
-                    <BookOpen aria-hidden="true" className="w-3.5 h-3.5 text-brand-blue-light" />
+                <div className="p-3.5 rounded-2xl bg-white border border-slate-200 space-y-2">
+                  <span className="text-[11px] font-bold text-slate-700 flex items-center gap-1.5">
+                    <BookOpen aria-hidden="true" className="w-3.5 h-3.5 text-brand-blue-dark" />
                     {isArabic ? 'المواد اللي هتذاكرها' : 'Subjects to study'}
-                    <span className="mx-1 font-mono text-slate-400">{selectedSubjects.length}/{isUnlimited(planLimit) ? '∞' : planLimit}</span>
+                    <span className="mx-1 font-mono text-slate-500">{selectedSubjects.length}/{isUnlimited(planLimit) ? '∞' : planLimit}</span>
                   </span>
-                  <p className="text-[10px] text-slate-400 leading-relaxed">
+                  <p className="text-[10px] text-slate-500 leading-relaxed">
                     {isArabic
                       ? isUnlimited(planLimit)
                         ? `باقتك ${effectivePlan(student)}: ${limitLabel(planLimit, true)} من غير حد.`
@@ -429,7 +429,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                       ? `Your ${effectivePlan(student)} plan: no subject limit.`
                       : `Your ${effectivePlan(student)} plan: up to ${planLimit} subjects. You can pick fewer.`}
                     {!isUnlimited(planLimit) && defaultCount > planLimit && (
-                      <button type="button" onClick={() => setPlansReason(isArabic ? 'منهج سنتك فيه مواد أكتر من حد باقتك.' : 'Your year has more subjects than your plan allows.')} className="mx-1 underline text-brand-blue-light">
+                      <button type="button" onClick={() => setPlansReason(isArabic ? 'منهج سنتك فيه مواد أكتر من حد باقتك.' : 'Your year has more subjects than your plan allows.')} className="mx-1 underline text-brand-blue-dark">
                         {isArabic ? 'شوف الباقات' : 'See plans'}
                       </button>
                     )}
@@ -443,8 +443,8 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                           onClick={() => toggleSubject(subject.id)}
                           className={`px-2.5 py-1.5 rounded-lg text-[10px] font-bold border ${
                             selected
-                              ? 'bg-brand-blue/20 text-brand-blue-light border-brand-blue/40'
-                              : 'bg-slate-900 text-slate-400 border-slate-800'
+                              ? 'bg-brand-blue/20 text-brand-blue-dark border-brand-blue/40'
+                              : 'bg-slate-50 text-slate-500 border-slate-200'
                           }`}
                         >
                           {isArabic ? subject.nameAr : subject.name}
@@ -456,12 +456,12 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
 
                 {/* where to start */}
                 {selectedSubjects.length > 0 && (
-                  <div className="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2.5">
-                    <span className="text-[11px] font-bold text-slate-200 flex items-center gap-1.5">
-                      <Flag aria-hidden="true" className="w-3.5 h-3.5 text-brand-blue-light" />
+                  <div className="p-3.5 rounded-2xl bg-white border border-slate-200 space-y-2.5">
+                    <span className="text-[11px] font-bold text-slate-700 flex items-center gap-1.5">
+                      <Flag aria-hidden="true" className="w-3.5 h-3.5 text-brand-blue-dark" />
                       {isArabic ? 'هتبدأ كل مادة من فين؟' : 'Where do you start each subject?'}
                     </span>
-                    <p className="text-[10px] text-slate-400 leading-relaxed">
+                    <p className="text-[10px] text-slate-500 leading-relaxed">
                       {isArabic
                         ? 'لو ذاكرت جزء قبل كده، اختار أول درس لسه ما ذاكرتوش. الخطة هتبدأ منه، والمراجعة هتفضل شاملة المنهج كله.'
                         : 'If you already studied part of it, pick the first lesson you have not studied. The plan starts there; revision still covers everything.'}
@@ -481,10 +481,10 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                       return (
                         <div key={subject.id} className="space-y-1">
                           <div className="flex items-center justify-between gap-2">
-                            <span className="text-[10px] font-bold text-slate-300">
+                            <span className="text-[10px] font-bold text-slate-600">
                               {isArabic ? subject.nameAr : subject.name}
                             </span>
-                            <span className="text-[10px] text-slate-400 font-mono">
+                            <span className="text-[10px] text-slate-500 font-mono">
                               {isArabic ? `ذاكرت ${done} من ${flat.length}` : `${done} of ${flat.length} done`}
                             </span>
                           </div>
@@ -492,7 +492,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                             value={done}
                             onChange={e => setDoneLessons(prev => ({ ...prev, [subject.id]: Number(e.target.value) }))}
                             aria-label={isArabic ? `ابدأ ${subject.nameAr} من` : `Start ${subject.name} from`}
-                            className="w-full px-2.5 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white text-[11px]"
+                            className="w-full px-2.5 py-2 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-[11px]"
                           >
                             <option value={0}>{isArabic ? 'من الأول' : 'From the beginning'}</option>
                             {flat.slice(1).map((l, i) => (
@@ -508,9 +508,9 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                 )}
 
                 {/* routine notes */}
-                <div className="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2">
-                  <span className="text-[11px] font-bold text-slate-200 flex items-center gap-1.5">
-                    <NotebookPen aria-hidden="true" className="w-3.5 h-3.5 text-slate-400" />
+                <div className="p-3.5 rounded-2xl bg-white border border-slate-200 space-y-2">
+                  <span className="text-[11px] font-bold text-slate-700 flex items-center gap-1.5">
+                    <NotebookPen aria-hidden="true" className="w-3.5 h-3.5 text-slate-500" />
                     {isArabic ? 'احكي لنا عن يومك (اختياري)' : 'Describe your day (optional)'}
                   </span>
                   <textarea
@@ -522,7 +522,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                         ? 'مثال: بذاكر بعد المدرسة من ٦ لـ ٩، وباخد بريك كل ساعة، وبحب أبدأ بالرياضيات.'
                         : 'e.g. I study after school 6–9pm, take a break every hour, and prefer starting with math.'
                     }
-                    className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white text-[11px] leading-relaxed resize-none"
+                    className="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-[11px] leading-relaxed resize-none"
                   />
                 </div>
 
@@ -530,8 +530,8 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                   <div
                     className={`p-3 rounded-2xl border text-[11px] leading-relaxed flex items-start gap-2 ${
                       recommendation.verdict === 'ok' || recommendation.verdict === 'plenty'
-                        ? 'bg-emerald-950/30 border-emerald-500/30 text-emerald-200'
-                        : 'bg-amber-950/30 border-amber-500/30 text-amber-200'
+                        ? 'bg-emerald-50/30 border-emerald-300/30 text-emerald-800'
+                        : 'bg-amber-50/30 border-amber-300/30 text-amber-800'
                     }`}
                     role="status"
                   >
@@ -543,7 +543,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                         <button
                           type="button"
                           onClick={() => setDailyHours(clampDailyHours(recommendation.recommendedHours))}
-                          className="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-white text-[10px] font-bold"
+                          className="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-300 text-slate-900 text-[10px] font-bold"
                         >
                           {isArabic
                             ? `خلّيها ${formatHours(recommendation.recommendedHours, true)} في اليوم`
@@ -558,10 +558,10 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                   <div
                     className={`p-3 rounded-2xl border text-[11px] leading-relaxed flex items-start gap-2 ${
                       feasibility.isImpossible
-                        ? 'bg-red-950/40 border-red-500/40 text-red-200'
+                        ? 'bg-red-50/40 border-red-300/40 text-red-800'
                         : feasibility.isTight
-                        ? 'bg-amber-950/40 border-amber-500/40 text-amber-200'
-                        : 'bg-emerald-950/40 border-emerald-500/40 text-emerald-200'
+                        ? 'bg-amber-50/40 border-amber-300/40 text-amber-800'
+                        : 'bg-emerald-50/40 border-emerald-300/40 text-emerald-800'
                     }`}
                   >
                     <AlertTriangle aria-hidden="true" className="w-4 h-4 shrink-0 mt-0.5" />
@@ -581,7 +581,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                 <div className="flex items-center justify-between gap-2 pt-1">
                   <button
                     onClick={() => setStep(1)}
-                    className="inline-flex items-center gap-1.5 px-3 py-2.5 rounded-xl bg-slate-800 text-slate-200 text-xs font-bold"
+                    className="inline-flex items-center gap-1.5 px-3 py-2.5 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold"
                   >
                     {isArabic ? <ChevronRight aria-hidden="true" className="w-4 h-4" /> : <ChevronLeft className="w-4 h-4" />}
                     {isArabic ? 'السنة' : 'Year'}
@@ -602,8 +602,8 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
             {step === 3 && curriculum && (
               <div className="space-y-4">
                 <div>
-                  <h3 className="text-sm font-bold text-white flex items-center gap-2">
-                    <ListChecks aria-hidden="true" className="w-4 h-4 text-emerald-400" />
+                  <h3 className="text-sm font-bold text-slate-900 flex items-center gap-2">
+                    <ListChecks aria-hidden="true" className="w-4 h-4 text-emerald-700" />
                     {isArabic ? 'مراجعة سريعة قبل بناء الجدول' : 'Quick check before we build it'}
                   </h3>
                 </div>
@@ -619,15 +619,15 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                     },
                     { labelAr: 'المراجعات', labelEn: 'Revisions', value: `${revisionRounds}` }
                   ].map(item => (
-                    <div key={item.labelEn} className="p-3 rounded-xl bg-slate-950 border border-slate-800">
-                      <div className="text-[10px] text-slate-400">{isArabic ? item.labelAr : item.labelEn}</div>
-                      <div className="text-xs font-bold text-white mt-0.5 truncate">{item.value}</div>
+                    <div key={item.labelEn} className="p-3 rounded-xl bg-white border border-slate-200">
+                      <div className="text-[10px] text-slate-500">{isArabic ? item.labelAr : item.labelEn}</div>
+                      <div className="text-xs font-bold text-slate-900 mt-0.5 truncate">{item.value}</div>
                     </div>
                   ))}
                 </div>
 
-                <div className="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 space-y-1.5">
-                  <div className="text-[11px] font-bold text-slate-200">
+                <div className="p-3.5 rounded-2xl bg-white border border-slate-200 space-y-1.5">
+                  <div className="text-[11px] font-bold text-slate-700">
                     {isArabic ? 'المنهج اللي هيتوزّع' : 'The curriculum being distributed'}
                   </div>
                   <div className="flex flex-wrap gap-1">
@@ -636,14 +636,14 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                       .map(subject => (
                         <span
                           key={subject.id}
-                          className="px-2 py-0.5 rounded-md bg-slate-900 border border-slate-800 text-[10px] text-slate-300"
+                          className="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-[10px] text-slate-600"
                         >
                           {isArabic ? subject.nameAr : subject.name} ·{' '}
                           {subject.chapters.reduce((sum, c) => sum + c.lessons, 0)}
                         </span>
                       ))}
                   </div>
-                  <p className="text-[10px] text-slate-400 leading-relaxed pt-1">
+                  <p className="text-[10px] text-slate-500 leading-relaxed pt-1">
                     {isArabic
                       ? 'التوزيع بيتم على أبواب/دروس المنهج — مش على عدد صفحات.'
                       : 'Distribution is over curriculum chapters/lessons — never page counts.'}
@@ -651,7 +651,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                 </div>
 
                 {error && (
-                  <div className="p-3 rounded-xl bg-red-950/50 border border-red-500/40 text-red-200 text-[11px] font-bold">
+                  <div className="p-3 rounded-xl bg-red-50/50 border border-red-300/40 text-red-800 text-[11px] font-bold">
                     {error}
                   </div>
                 )}
@@ -659,7 +659,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                 <div className="flex items-center justify-between gap-2">
                   <button
                     onClick={() => setStep(2)}
-                    className="inline-flex items-center gap-1.5 px-3 py-2.5 rounded-xl bg-slate-800 text-slate-200 text-xs font-bold"
+                    className="inline-flex items-center gap-1.5 px-3 py-2.5 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold"
                   >
                     {isArabic ? <ChevronRight aria-hidden="true" className="w-4 h-4" /> : <ChevronLeft className="w-4 h-4" />}
                     {isArabic ? 'رجوع' : 'Back'}

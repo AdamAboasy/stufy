@@ -46,16 +46,16 @@ export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({
 
   if (variant === 'banner') {
     return (
-      <div className={`p-4 rounded-2xl bg-gradient-to-r from-emerald-950/70 via-slate-900 to-emerald-950/70 border border-brand-whatsapp/40 flex flex-col sm:flex-row items-center justify-between gap-4  ${customClass}`}>
+      <div className={`p-4 rounded-2xl bg-gradient-to-r from-emerald-50/70 via-slate-50 to-emerald-50/70 border border-brand-whatsapp/40 flex flex-col sm:flex-row items-center justify-between gap-4  ${customClass}`}>
         <div className="flex items-center gap-3">
           <div className="w-12 h-12 rounded-xl bg-brand-whatsapp flex items-center justify-center text-emerald-950 shadow-md shrink-0">
             <WhatsAppIcon className="w-7 h-7" />
           </div>
           <div>
-            <h4 className="font-bold text-white text-base">
+            <h4 className="font-bold text-slate-900 text-base">
               {isArabic ? 'معندكش كود تفعيل؟' : "Don't have an activation code?"}
             </h4>
-            <p className="text-xs text-emerald-300/80 mt-0.5">
+            <p className="text-xs text-emerald-700/80 mt-0.5">
               {isArabic 
                 ? 'فريق الدعم متاح 24/7 عبر واتساب لتسليمك كود التفعيل فوراً وتفعيل باقتك'
                 : 'Our support team is online 24/7 on WhatsApp to issue your activation code instantly.'}
@@ -89,14 +89,14 @@ export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({
       
       {/* WhatsApp Official Icon */}
       <span className="p-1.5 rounded-lg bg-black/15 group-hover:scale-110 transition-transform duration-300">
-        <WhatsAppIcon className="w-6 h-6 text-white" />
+        <WhatsAppIcon className="w-6 h-6 text-slate-900" />
       </span>
 
       <span className="tracking-tight text-center">
         {isArabic ? 'معندكش كود؟ تواصل معانا على واتساب' : "Don't have an activation code? Contact us on WhatsApp"}
       </span>
 
-      <span className="hidden md:inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-black/20 text-emerald-100">
+      <span className="hidden md:inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-black/20 text-emerald-800">
         01010014590
       </span>
     </a>

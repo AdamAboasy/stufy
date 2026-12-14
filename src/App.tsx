@@ -1190,9 +1190,9 @@ export const App: React.FC = () => {
   // (من غير كده الأدمن المسجّل كان هيشوف شاشة الدخول لكل تحميل)
   if (!authReady) {
     return (
-      <div className="min-h-screen bg-slate-950 text-slate-200 flex flex-col items-center justify-center gap-4">
+      <div className="min-h-screen bg-white text-slate-700 flex flex-col items-center justify-center gap-4">
         <Logo variant="main" size="md" isArabic={isArabic} />
-        <div className="flex items-center gap-2 text-sm text-slate-400">
+        <div className="flex items-center gap-2 text-sm text-slate-500">
           <span className="w-4 h-4 border-2 border-brand-blue border-t-transparent rounded-full animate-spin" />
           <span>{isArabic ? 'جاري التحقق من الجلسة...' : 'Verifying your session...'}</span>
         </div>
@@ -1269,8 +1269,8 @@ export const App: React.FC = () => {
       // الجلسة رجعت بس ملف الطالب لسه بيتحمّل — مبنعرضش صفحة دخول كأنه خرج
       if (authReady && session && !isAdminRole(session?.role) && !studentDocLoaded) {
         return (
-          <div className="min-h-screen bg-slate-950 flex flex-col items-center justify-center gap-3 text-slate-400">
-            <div className="w-10 h-10 rounded-full border-2 border-brand-blue-light border-t-transparent animate-spin" />
+          <div className="min-h-screen bg-white flex flex-col items-center justify-center gap-3 text-slate-500">
+            <div className="w-10 h-10 rounded-full border-2 border-brand-blue-dark border-t-transparent animate-spin" />
             <p className="text-xs font-semibold">{isArabic ? 'جاري فتح صفحتك…' : 'Opening your page…'}</p>
           </div>
         );
@@ -1349,18 +1349,18 @@ export const App: React.FC = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col font-sans selection:bg-brand-blue selection:text-white">
+    <div className="min-h-screen bg-white text-slate-800 flex flex-col font-sans selection:bg-brand-blue selection:text-white">
 
       {/* Toast Notification Banner */}
       {toastMessage && (
-        <div className="fixed top-3 sm:top-5 left-1/2 -translate-x-1/2 z-[70] w-[calc(100%-1.5rem)] sm:w-auto sm:max-w-lg bg-emerald-900/95 border border-emerald-400/50 text-emerald-100 px-4 sm:px-6 py-3 rounded-2xl  text-[11px] sm:text-xs font-bold flex items-center gap-2 text-center">
-          <ShieldCheck aria-hidden="true" className="w-4 h-4 text-emerald-300 shrink-0" />
+        <div className="fixed top-3 sm:top-5 left-1/2 -translate-x-1/2 z-[70] w-[calc(100%-1.5rem)] sm:w-auto sm:max-w-lg bg-emerald-900/95 border border-emerald-400/50 text-emerald-800 px-4 sm:px-6 py-3 rounded-2xl  text-[11px] sm:text-xs font-bold flex items-center gap-2 text-center">
+          <ShieldCheck aria-hidden="true" className="w-4 h-4 text-emerald-700 shrink-0" />
           <span>{toastMessage}</span>
         </div>
       )}
 
       {/* Admin Top Navigation Bar */}
-      <header className="bg-slate-900/95 border-b border-slate-800 sticky top-0 z-40">
+      <header className="bg-slate-50/95 border-b border-slate-200 sticky top-0 z-40">
         <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-2.5 flex items-center justify-between gap-3">
 
           <Logo
@@ -1371,13 +1371,13 @@ export const App: React.FC = () => {
           />
 
           {/* Desktop Navigation Tabs */}
-          <nav className="hidden md:flex items-center gap-1.5 bg-slate-950/80 p-1.5 rounded-2xl border border-slate-800">
+          <nav className="hidden md:flex items-center gap-1.5 bg-slate-50 p-1.5 rounded-2xl border border-slate-200">
             <button
               onClick={() => setActiveTab('students')}
               className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
                 activeTab === 'students'
                   ? 'bg-brand-blue text-white '
-                  : 'text-slate-400 hover:text-white hover:bg-slate-900'
+                  : 'text-slate-500 hover:text-slate-900 hover:bg-slate-100'
               }`}
             >
               <Users aria-hidden="true" className="w-4 h-4" />
@@ -1389,12 +1389,12 @@ export const App: React.FC = () => {
               className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
                 activeTab === 'code_generator'
                   ? 'bg-brand-blue text-white '
-                  : 'text-slate-400 hover:text-white hover:bg-slate-900'
+                  : 'text-slate-500 hover:text-slate-900 hover:bg-slate-100'
               }`}
             >
               <KeyRound aria-hidden="true" className="w-4 h-4 text-brand-whatsapp" />
               <span>{isArabic ? 'إنشاء أكواد التفعيل' : 'Code Generator'}</span>
-              <span className="px-1.5 py-0.2 rounded-full text-[10px] font-bold bg-emerald-950 text-emerald-300 border border-emerald-500/40">
+              <span className="px-1.5 py-0.2 rounded-full text-[10px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-300/40">
                 {activeCodesCount}
               </span>
             </button>
@@ -1404,12 +1404,12 @@ export const App: React.FC = () => {
               className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
                 activeTab === 'audit_logs'
                   ? 'bg-brand-blue text-white '
-                  : 'text-slate-400 hover:text-white hover:bg-slate-900'
+                  : 'text-slate-500 hover:text-slate-900 hover:bg-slate-100'
               }`}
             >
               <FileCheck2 aria-hidden="true" className="w-4 h-4" />
               <span>{isArabic ? 'سجلات التدقيق' : 'Audit Logs'}</span>
-              <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-blue-950 text-blue-300 border border-blue-500/40">
+              <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-blue-50 text-blue-700 border border-blue-300/40">
                 {auditLogs.length}
               </span>
             </button>
@@ -1420,8 +1420,8 @@ export const App: React.FC = () => {
                 onClick={() => setActiveTab('delete_students')}
                 className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
                   activeTab === 'delete_students'
-                    ? 'bg-red-600 text-white shadow-lg'
-                    : 'text-slate-400 hover:text-red-300 hover:bg-red-950/40'
+                    ? 'bg-red-600 text-slate-900 shadow-lg'
+                    : 'text-slate-500 hover:text-red-700 hover:bg-red-100/40'
                 }`}
               >
                 <UserX aria-hidden="true" className="w-4 h-4" />
@@ -1437,8 +1437,8 @@ export const App: React.FC = () => {
             <span
               className={`hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-xl text-[10px] font-bold border ${
                 cloudConnected
-                  ? 'bg-emerald-950/60 text-emerald-300 border-emerald-500/40'
-                  : 'bg-amber-950/50 text-amber-300 border-amber-500/40'
+                  ? 'bg-emerald-50/60 text-emerald-700 border-emerald-300/40'
+                  : 'bg-amber-50/50 text-amber-700 border-amber-300/40'
               }`}
               title={
                 cloudConnected
@@ -1458,19 +1458,19 @@ export const App: React.FC = () => {
 
             <button
               onClick={toggleLanguage}
-              className="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors flex items-center gap-1.5 text-xs font-bold"
+              className="p-2 rounded-xl bg-slate-100 hover:bg-slate-300 text-slate-600 hover:text-slate-900 transition-colors flex items-center gap-1.5 text-xs font-bold"
               title={isArabic ? 'Switch to English' : 'التحويل إلى العربية'}
             >
-              <Globe aria-hidden="true" className="w-4 h-4 text-brand-blue-light" />
+              <Globe aria-hidden="true" className="w-4 h-4 text-brand-blue-dark" />
               <span className="hidden sm:inline">{isArabic ? 'EN' : 'عربي'}</span>
             </button>
 
-            <div className="flex items-center gap-1.5 sm:gap-2 pl-1.5 rtl:pl-0 rtl:pr-1.5 border-l rtl:border-l-0 rtl:border-r border-slate-800">
+            <div className="flex items-center gap-1.5 sm:gap-2 pl-1.5 rtl:pl-0 rtl:pr-1.5 border-l rtl:border-l-0 rtl:border-r border-slate-200">
               <div className="hidden sm:flex flex-col text-right rtl:text-left text-xs">
-                <span className="font-bold text-white leading-none">
+                <span className="font-bold text-slate-900 leading-none">
                   {isSuperAdmin ? adminName : (isArabic ? currentStudent?.fullNameAr : currentStudent?.fullName) || 'Student Admin'}
                 </span>
-                <span className="text-[10px] text-blue-400 font-mono mt-0.5 truncate max-w-[140px]" dir="ltr">
+                <span className="text-[10px] text-blue-700 font-mono mt-0.5 truncate max-w-[140px]" dir="ltr">
                   {isSuperAdmin ? adminEmail : (isArabic ? 'أدمن طالب' : 'Student Admin')}
                 </span>
               </div>
@@ -1482,7 +1482,7 @@ export const App: React.FC = () => {
               {!isSuperAdmin && (
                 <button
                   onClick={() => setActiveTab('student_dashboard')}
-                  className="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors"
+                  className="p-2 rounded-xl bg-slate-100 hover:bg-slate-300 text-slate-600 hover:text-slate-900 transition-colors"
                   aria-label={isArabic ? 'العودة لصفحتي' : 'Back to my page'}
                   title={isArabic ? 'العودة لصفحتي' : 'Back to my page'}
                 >
@@ -1492,7 +1492,7 @@ export const App: React.FC = () => {
 
               <button
                 onClick={handleLogout}
-                className="p-2 rounded-xl bg-slate-800 hover:bg-red-950 text-slate-400 hover:text-red-400 transition-colors"
+                className="p-2 rounded-xl bg-slate-100 hover:bg-red-100 text-slate-500 hover:text-red-700 transition-colors"
                 aria-label={isArabic ? 'تسجيل الخروج وقفل اللوحة' : 'Lock & Sign Out'}
                 title={isArabic ? 'تسجيل الخروج وقفل اللوحة' : 'Lock & Sign Out'}
               >
@@ -1509,14 +1509,14 @@ export const App: React.FC = () => {
 
         {/* Data-layer banner: shows exactly why the shared DB is not reachable */}
         {(activeTab === 'students' || activeTab === 'delete_students' || activeTab === 'audit_logs') && !cloudConnected && (
-          <div className="rounded-2xl border border-amber-500/40 bg-amber-950/30 p-3.5 space-y-1.5">
-            <div className="flex items-center gap-2 text-amber-300 text-xs font-bold">
+          <div className="rounded-2xl border border-amber-300/40 bg-amber-50/30 p-3.5 space-y-1.5">
+            <div className="flex items-center gap-2 text-amber-700 text-xs font-bold">
               {sync.status === 'connecting' ? <Cloud aria-hidden="true" className="w-4 h-4 animate-pulse" /> : <CloudOff className="w-4 h-4" />}
               {sync.status === 'connecting'
                 ? (isArabic ? 'جاري الاتصال بقاعدة البيانات المشتركة...' : 'Connecting to the shared database...')
                 : (isArabic ? 'مش متصل بقاعدة البيانات المشتركة' : 'Not connected to the shared database')}
             </div>
-            <p className="text-[11px] text-amber-100/90 leading-relaxed">
+            <p className="text-[11px] text-amber-800/90 leading-relaxed">
               {dataError
                 ? dataError
                 : (isArabic
@@ -1524,7 +1524,7 @@ export const App: React.FC = () => {
                     : 'If this persists: Firebase Console → Firestore → Rules → paste firestore.rules → Publish.')}
             </p>
             {!studentsLoaded && sync.status !== 'connecting' && (
-              <p className="text-[11px] text-slate-400">
+              <p className="text-[11px] text-slate-500">
                 {isArabic
                   ? 'التطبيق مش بيعرض بيانات تجريبية — كل الطلاب اللي هتشوفهم جايين من قاعدة البيانات بس.'
                   : 'No demo data is shown — every student you see comes from the database only.'}
@@ -1581,7 +1581,7 @@ export const App: React.FC = () => {
       </main>
 
       {/* Mobile Bottom Navigation (app-like, thumb friendly) */}
-      <nav className="md:hidden fixed bottom-0 inset-x-0 z-40 bg-slate-900/95 border-t border-slate-800 px-2 pt-1.5 pb-[max(0.4rem,env(safe-area-inset-bottom))]">
+      <nav className="md:hidden fixed bottom-0 inset-x-0 z-40 bg-slate-50/95 border-t border-slate-200 px-2 pt-1.5 pb-[max(0.4rem,env(safe-area-inset-bottom))]">
         <div className={`grid gap-1 ${isSuperAdmin ? 'grid-cols-4' : 'grid-cols-3'}`}>
           {navItems.map(item => (
             <button
@@ -1589,8 +1589,8 @@ export const App: React.FC = () => {
               onClick={() => setActiveTab(item.key)}
               className={`flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-xl text-[10px] font-bold transition-colors ${
                 activeTab === item.key
-                  ? 'bg-brand-blue/15 text-brand-blue-light'
-                  : 'text-slate-400 active:bg-slate-800'
+                  ? 'bg-brand-blue/15 text-brand-blue-dark'
+                  : 'text-slate-500 active:bg-slate-100'
               }`}
             >
               {item.icon}
@@ -1645,10 +1645,10 @@ export const App: React.FC = () => {
       )}
 
       {/* Footer */}
-      <footer className="max-w-7xl mx-auto w-full text-center text-xs text-slate-400 py-5 border-t border-slate-800/80 mb-16 md:mb-0">
+      <footer className="max-w-7xl mx-auto w-full text-center text-xs text-slate-500 py-5 border-t border-slate-200/80 mb-16 md:mb-0">
         <div className="flex flex-col sm:flex-row items-center justify-between gap-2 px-4">
           <p>© 2026 Smart Study Planner • {isArabic ? 'لوحة التحكم' : 'Control Center'}</p>
-          <div className="flex items-center gap-4 text-slate-400">
+          <div className="flex items-center gap-4 text-slate-500">
             <span>{isArabic ? 'الخادم: نشط' : 'Server: Active'}</span>
             <span>{isArabic ? 'حماية: سجل تدقيق مشفر' : 'Security: SHA-256 Audit'}</span>
           </div>
