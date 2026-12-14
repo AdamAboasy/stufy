@@ -47,6 +47,9 @@ import { wipeAllAppData } from './lib/wipeService';
 import { codeExpiry } from './lib/plans';
 import { verifyCaptcha, captchaFailedMessage } from './lib/recaptcha';
 import { PendingActivationPage } from './components/student/PendingActivationPage';
+import { AdminInvites } from './components/admin/AdminInvites';
+import { AdminInviteAccept } from './components/auth/AdminInviteAccept';
+import { getInviteTokenFromUrl } from './lib/invites';
 import type { RegistrationPayload } from './components/auth/RegistrationWizard';
 import {
   watchSession,
@@ -1311,6 +1314,18 @@ export const App: React.FC = () => {
     );
   }
 
+  // INVITE GATE: لينك دعوة أدمن — المدعو بيعمل كلمة مروره هنا وحسابه يبقى إدارة عليا
+  const inviteToken = getInviteTokenFromUrl();
+  if (inviteToken && !session) {
+    return (
+      <AdminInviteAccept
+        token={inviteToken}
+        isArabic={isArabic}
+        onAccepted={() => window.location.replace('/?admin=1')}
+      />
+    );
+  }
+
   // ROUTE PROTECTION: Admin views require either the Super Admin session or a student promoted to admin
   const isProtectedAdminTab =
     activeTab === 'students' ||
@@ -1466,6 +1481,11 @@ export const App: React.FC = () => {
     },
     ...(isSuperAdmin
       ? [
+          {
+            key: 'admins' as ViewTab,
+            label: isArabic ? 'الإدارة' : 'Admins',
+            icon: <ShieldCheck aria-hidden="true" className="w-5 h-5" />
+          },
           {
             key: 'delete_students' as ViewTab,
             label: isArabic ? 'حذف الطلاب' : 'Delete Students',
@@ -1673,6 +1693,10 @@ export const App: React.FC = () => {
             onToggleStudentAdmin={handleToggleStudentAdmin}
           />
           </div>
+        )}
+
+        {activeTab === 'admins' && isSuperAdmin && (
+          <AdminInvites isArabic={isArabic} adminUid={adminId} adminName={adminName} />
         )}
 
         {activeTab === 'code_generator' && (

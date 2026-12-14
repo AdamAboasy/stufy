@@ -38,6 +38,16 @@ service cloud.firestore {
       return signedIn() && staffRole() == 'SUPER_ADMIN';
     }
 
+    // دعوة إدارة عليا سارية للإيميل ده؟ (التوكن هو مستند الدعوة نفسه)
+    function inviteForMe(token) {
+      return token is string
+        && token.size() == 32
+        && exists(/databases/$(database)/documents/adminInvites/$(token))
+        && get(/databases/$(database)/documents/adminInvites/$(token)).data.email == request.auth.token.email
+        && get(/databases/$(database)/documents/adminInvites/$(token)).data.role == 'SUPER_ADMIN'
+        && get(/databases/$(database)/documents/adminInvites/$(token)).data.status == 'pending';
+    }
+
     function isAdmin() {
       return signedIn() && staffRole() in ['SUPER_ADMIN', 'STUDENT_ADMIN'];
     }
@@ -99,7 +109,35 @@ service cloud.firestore {
                     && request.resource.data.role == 'STUDENT'
                     && request.resource.data.studentId == uid
                     && exists(/databases/$(database)/documents/students/$(uid));
+      // المدعو بيكتب ملفه بنفسه بدور SUPER_ADMIN، بشرط دعوة سارية على إيميله،
+      // وبشرط إنه يعلّم الدعوة إنها اتستخدمت في نفس العملية (getAfter).
+      allow create: if signedIn()
+                    && request.auth.uid == uid
+                    && request.resource.data.keys().hasOnly(['uid', 'email', 'role', 'inviteToken', 'updatedAt'])
+                    && request.resource.data.uid == uid
+                    && request.resource.data.role == 'SUPER_ADMIN'
+                    && request.resource.data.email == request.auth.token.email
+                    && inviteForMe(request.resource.data.inviteToken)
+                    && getAfter(/databases/$(database)/documents/adminInvites/$(request.resource.data.inviteToken)).data.status == 'redeemed';
       allow create, update, delete: if isSuperAdmin();
+    }
+
+    // ---- Admin invites (دعوات الإدارة العليا) ----
+    // المستند بيتكتب بالتوكن من السوبر أدمن، والمدعو بس هو اللي يقدر يقراه
+    // ويعلّمه redeemed على إيميله هو.
+    match /adminInvites/{token} {
+      allow read: if isSuperAdmin()
+                  || (signedIn()
+                      && resource.data.email == request.auth.token.email
+                      && resource.data.status == 'pending');
+      allow create, delete: if isSuperAdmin();
+      allow update: if isSuperAdmin()
+                    || (signedIn()
+                        && resource.data.email == request.auth.token.email
+                        && resource.data.status == 'pending'
+                        && request.resource.data.status == 'redeemed'
+                        && request.resource.data.redeemedBy == request.auth.uid
+                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'redeemedBy', 'redeemedAt']));
     }
 
     // ---- App meta (إعدادات عامة قابلة للقراءة، الكتابة للسوبر أدمن) ----
