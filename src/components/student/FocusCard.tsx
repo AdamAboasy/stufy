@@ -124,7 +124,7 @@ export const FocusCard: React.FC<FocusCardProps> = ({ sessions, today, name, isA
                 onClick={() => start(minutes, false)}
                 className="focus-start inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl text-base font-black"
               >
-                <Play className="w-5 h-5" aria-hidden="true" />
+                <Play aria-hidden="true" className="w-5 h-5" />
                 {isArabic ? `ابدأ دلوقتي (${minutes} د)` : `Start now (${minutes} min)`}
               </button>
               {minutes > microMin && (
@@ -132,7 +132,7 @@ export const FocusCard: React.FC<FocusCardProps> = ({ sessions, today, name, isA
                   onClick={() => start(microMin, true)}
                   className="focus-soft inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl text-sm font-bold"
                 >
-                  <Sprout className="w-5 h-5" aria-hidden="true" />
+                  <Sprout aria-hidden="true" className="w-5 h-5" />
                   {isArabic ? `ابدأ ${microMin} دقايق بس` : `Just ${microMin} minutes`}
                 </button>
               )}
@@ -164,13 +164,13 @@ export const FocusCard: React.FC<FocusCardProps> = ({ sessions, today, name, isA
             <div className="flex flex-wrap justify-center gap-2">
               {phase === 'running' && (
                 <button onClick={pause} className="focus-soft inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-sm font-bold">
-                  <Pause className="w-4 h-4" aria-hidden="true" />
+                  <Pause aria-hidden="true" className="w-4 h-4" />
                   {isArabic ? 'إيقاف' : 'Pause'}
                 </button>
               )}
               {phase === 'paused' && (
                 <button onClick={resume} className="focus-start inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-sm font-bold">
-                  <Play className="w-4 h-4" aria-hidden="true" />
+                  <Play aria-hidden="true" className="w-4 h-4" />
                   {isArabic ? 'كمّل' : 'Resume'}
                 </button>
               )}
@@ -179,12 +179,12 @@ export const FocusCard: React.FC<FocusCardProps> = ({ sessions, today, name, isA
                   onClick={() => start(minutes - microMin, false)}
                   className="focus-soft inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-sm font-bold"
                 >
-                  <RotateCcw className="w-4 h-4" aria-hidden="true" />
+                  <RotateCcw aria-hidden="true" className="w-4 h-4" />
                   {isArabic ? `كمّل ${minutes - microMin} د` : `Continue ${minutes - microMin} min`}
                 </button>
               )}
               <button onClick={finish} className="focus-start inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-sm font-bold">
-                <Check className="w-4 h-4" aria-hidden="true" />
+                <Check aria-hidden="true" className="w-4 h-4" />
                 {isArabic ? 'خلّصت الجلسة' : 'I finished'}
               </button>
             </div>

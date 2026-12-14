@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useModalEscape } from '../../lib/useModalEscape';
 import { Student, SubscriptionPlan, AccountStatus, AuditLog } from '../../types';
 import { 
   X, 
@@ -51,6 +52,7 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
   // Mandatory Reason for Audit Log
   const [adminReason, setAdminReason] = useState('');
   const [showConfirmation, setShowConfirmation] = useState(false);
+  useModalEscape(true, showConfirmation ? () => setShowConfirmation(false) : onClose);
   const [validationError, setValidationError] = useState<string | null>(null);
 
   // Compute what actually changed
@@ -153,13 +155,13 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-950/85 backdrop-blur-md flex items-center justify-center p-3 sm:p-6 animate-in fade-in duration-200">
-      <div className="glass-panel w-full max-w-3xl rounded-3xl border border-slate-800 shadow-2xl overflow-hidden bg-slate-950">
+      <div className="panel w-full max-w-3xl rounded-3xl border border-slate-800 shadow-2xl overflow-hidden bg-slate-950">
         
         {/* Header */}
         <div className="p-5 border-b border-slate-800 bg-slate-900/60 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-brand-blue/20 text-brand-blue-electric border border-brand-blue/30">
-              <ShieldCheck className="w-6 h-6" />
+            <div className="p-2.5 rounded-xl bg-brand-blue/20 text-brand-blue-light border border-brand-blue/30">
+              <ShieldCheck aria-hidden="true" className="w-6 h-6" />
             </div>
             <div>
               <h3 className="text-lg font-bold text-white">
@@ -175,7 +177,7 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
             onClick={onClose}
             className="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-white transition-colors"
           >
-            <X className="w-5 h-5" />
+            <X aria-hidden="true" className="w-5 h-5" />
           </button>
         </div>
 
@@ -184,7 +186,7 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
           
           {validationError && (
             <div className="p-4 rounded-xl bg-red-950/60 border border-red-500/40 text-red-200 text-xs flex items-start gap-2.5">
-              <AlertTriangle className="w-4 h-4 text-red-400 shrink-0 mt-0.5" />
+              <AlertTriangle aria-hidden="true" className="w-4 h-4 text-red-400 shrink-0 mt-0.5" />
               <span>{validationError}</span>
             </div>
           )}
@@ -198,7 +200,7 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
                 type="text"
                 value={fullNameAr}
                 onChange={(e) => setFullNameAr(e.target.value)}
-                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-electric text-white text-sm"
+                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-light text-white text-sm"
               />
             </div>
 
@@ -210,7 +212,7 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
                 type="text"
                 value={fullName}
                 onChange={(e) => setFullName(e.target.value)}
-                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-electric text-white text-sm"
+                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-light text-white text-sm"
               />
             </div>
 
@@ -222,7 +224,7 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
                 type="text"
                 value={phoneNumber}
                 onChange={(e) => setPhoneNumber(e.target.value)}
-                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-electric text-white text-sm"
+                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-light text-white text-sm"
                 dir="ltr"
               />
             </div>
@@ -235,7 +237,7 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
                 type="text"
                 value={guardianPhoneNumber}
                 onChange={(e) => setGuardianPhoneNumber(e.target.value)}
-                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-electric text-white text-sm"
+                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-light text-white text-sm"
                 dir="ltr"
               />
             </div>
@@ -247,7 +249,7 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
               <select
                 value={status}
                 onChange={(e) => setStatus(e.target.value as AccountStatus)}
-                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-electric text-white text-sm"
+                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-light text-white text-sm"
               >
                 <option value="Active">{isArabic ? 'نشط (Active)' : 'Active'}</option>
                 <option value="Suspended">{isArabic ? 'معلّق (Suspended)' : 'Suspended'}</option>
@@ -263,7 +265,7 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
               <select
                 value={subscriptionPlan}
                 onChange={(e) => setSubscriptionPlan(e.target.value as SubscriptionPlan)}
-                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-electric text-white text-sm"
+                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-light text-white text-sm"
               >
                 <option value="Free">Free Trial</option>
                 <option value="Basic">Basic Plan</option>
@@ -281,7 +283,7 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
                 type="date"
                 value={subscriptionExpiryDate}
                 onChange={(e) => setSubscriptionExpiryDate(e.target.value)}
-                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-electric text-white text-sm"
+                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-light text-white text-sm"
               />
             </div>
 
@@ -295,7 +297,7 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
                 max="100"
                 value={overallProgress}
                 onChange={(e) => setOverallProgress(Number(e.target.value))}
-                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-electric text-white text-sm"
+                className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-light text-white text-sm"
               />
             </div>
           </div>
@@ -309,14 +311,14 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
               value={notes}
               onChange={(e) => setNotes(e.target.value)}
               placeholder={isArabic ? 'ملاحظات خاصة بمتابعة مستوى الطالب...' : 'Internal notes on student pacing...'}
-              className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-electric text-white text-sm"
+              className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-brand-blue-light text-white text-sm"
             />
           </div>
 
           {/* Mandatory Audit Reason */}
           <div className="p-4 rounded-2xl bg-amber-950/30 border border-amber-500/30">
             <label className="block text-xs font-bold text-amber-300 mb-1.5 flex items-center gap-1.5">
-              <ShieldAlert className="w-4 h-4" />
+              <ShieldAlert aria-hidden="true" className="w-4 h-4" />
               <span>{isArabic ? 'سبب التعديل (إلزامي لتوثيق سجل التدقيق Immutable Audit Log)' : 'Reason for Modification (Mandatory for Audit Trail)'}</span>
             </label>
             <input
@@ -340,9 +342,9 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
             </button>
             <button
               type="submit"
-              className="px-6 py-2.5 rounded-xl text-xs font-bold bg-brand-blue hover:bg-brand-blue-dark text-white transition-colors shadow-glow-blue flex items-center gap-2"
+              className="px-6 py-2.5 rounded-xl text-xs font-bold bg-brand-blue hover:bg-brand-blue-dark text-white transition-colors  flex items-center gap-2"
             >
-              <Save className="w-4 h-4" />
+              <Save aria-hidden="true" className="w-4 h-4" />
               <span>{isArabic ? 'حفظ التعديلات وتوثيق السجل' : 'Save & Log Changes'}</span>
             </button>
           </div>
@@ -351,9 +353,9 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
         {/* CONFIRMATION MODAL OVERLAY */}
         {showConfirmation && (
           <div className="fixed inset-0 z-60 bg-slate-950/90 backdrop-blur-md flex items-center justify-center p-4">
-            <div className="glass-panel max-w-lg w-full rounded-3xl p-6 border-2 border-amber-500/50 shadow-2xl space-y-4 bg-slate-900">
+            <div className="panel max-w-lg w-full rounded-3xl p-6 border-2 border-amber-500/50 shadow-2xl space-y-4 bg-slate-900">
               <div className="flex items-center gap-3 text-amber-400">
-                <AlertTriangle className="w-8 h-8 shrink-0 animate-bounce" />
+                <AlertTriangle aria-hidden="true" className="w-8 h-8 shrink-0" />
                 <div>
                   <h4 className="text-base font-bold text-white">
                     {isArabic ? 'تأكيد اعتماد التعديلات على حساب الطالب' : 'Confirm Student Record Modification'}
@@ -391,9 +393,9 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
                 </button>
                 <button
                   onClick={handleConfirmSave}
-                  className="px-5 py-2 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-500 text-white shadow-glow-whatsapp flex items-center gap-1.5"
+                  className="px-5 py-2 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-500 text-white  flex items-center gap-1.5"
                 >
-                  <CheckCircle2 className="w-4 h-4" />
+                  <CheckCircle2 aria-hidden="true" className="w-4 h-4" />
                   <span>{isArabic ? 'تأكيد وحفظ الآن' : 'Confirm & Write to Audit'}</span>
                 </button>
               </div>

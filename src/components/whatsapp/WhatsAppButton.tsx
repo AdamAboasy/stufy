@@ -36,7 +36,7 @@ export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({
         href={whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
-        className={`inline-flex items-center justify-center gap-2 px-4 py-2.5 min-h-[44px] rounded-full font-bold text-sm text-white bg-brand-whatsapp hover:bg-brand-whatsapp-hover transition-all duration-300 shadow-glow-whatsapp active:scale-95 ${customClass}`}
+        className={`inline-flex items-center justify-center gap-2 px-4 py-2.5 min-h-[44px] rounded-full font-bold text-sm text-emerald-950 bg-brand-whatsapp hover:bg-brand-whatsapp-hover transition-all duration-300  active:scale-95 ${customClass}`}
       >
         <WhatsAppIcon className="w-5 h-5" />
         <span>{isArabic ? 'معندكش كود؟ تواصل معانا على واتساب' : "Don't have an activation code? Contact us on WhatsApp"}</span>
@@ -46,9 +46,9 @@ export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({
 
   if (variant === 'banner') {
     return (
-      <div className={`p-4 rounded-2xl bg-gradient-to-r from-emerald-950/70 via-slate-900 to-emerald-950/70 border border-brand-whatsapp/40 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-glow-whatsapp ${customClass}`}>
+      <div className={`p-4 rounded-2xl bg-gradient-to-r from-emerald-950/70 via-slate-900 to-emerald-950/70 border border-brand-whatsapp/40 flex flex-col sm:flex-row items-center justify-between gap-4  ${customClass}`}>
         <div className="flex items-center gap-3">
-          <div className="w-12 h-12 rounded-xl bg-brand-whatsapp flex items-center justify-center text-white shadow-md shrink-0 animate-pulse">
+          <div className="w-12 h-12 rounded-xl bg-brand-whatsapp flex items-center justify-center text-emerald-950 shadow-md shrink-0">
             <WhatsAppIcon className="w-7 h-7" />
           </div>
           <div>
@@ -67,7 +67,7 @@ export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({
           href={whatsappUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-xl font-bold text-sm text-white bg-brand-whatsapp hover:bg-brand-whatsapp-hover transition-all duration-200 shadow-md active:scale-95 shrink-0"
+          className="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-xl font-bold text-sm text-emerald-950 bg-brand-whatsapp hover:bg-brand-whatsapp-hover transition-all duration-200 shadow-md active:scale-95 shrink-0"
         >
           <WhatsAppIcon className="w-5 h-5" />
           <span>{isArabic ? 'تواصل معانا على واتساب' : 'Contact on WhatsApp'}</span>
@@ -82,7 +82,7 @@ export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({
       href={whatsappUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className={`group relative inline-flex items-center justify-center gap-3 w-full sm:w-auto px-6 py-4 rounded-xl font-bold text-base text-white bg-brand-whatsapp hover:bg-brand-whatsapp-hover transition-all duration-300 shadow-lg shadow-emerald-500/30 hover:shadow-glow-whatsapp active:scale-[0.98] overflow-hidden ${customClass}`}
+      className={`group relative inline-flex items-center justify-center gap-3 w-full sm:w-auto px-6 py-4 rounded-xl font-bold text-base text-emerald-950 bg-brand-whatsapp hover:bg-brand-whatsapp-hover transition-all duration-300 shadow-lg shadow-emerald-500/30  active:scale-[0.98] overflow-hidden ${customClass}`}
     >
       {/* Background highlight shine */}
       <span className="absolute top-0 right-0 -mt-1 -mr-1 w-24 h-24 bg-white/10 rounded-full blur-xl group-hover:scale-150 transition-transform duration-500" />

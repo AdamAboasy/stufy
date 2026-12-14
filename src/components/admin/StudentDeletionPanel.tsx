@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from 'react';
+import { useModalEscape } from '../../lib/useModalEscape';
 import { Student } from '../../types';
 import {
   Search,
@@ -48,6 +49,8 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
   const [doneName, setDoneName] = useState<string | null>(null);
   // تصفير شامل
   const [showReset, setShowReset] = useState(false);
+  useModalEscape(target !== null, () => setTarget(null));
+  useModalEscape(showReset, () => setShowReset(false));
   const [resetWord, setResetWord] = useState('');
   const [resetBusy, setResetBusy] = useState(false);
   const [resetResult, setResetResult] = useState<{ summary: string; errors: string[] } | null>(null);
@@ -104,11 +107,11 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
     <div className="space-y-5">
 
       {/* Header banner */}
-      <div className="glass-panel rounded-3xl border border-red-500/30 bg-gradient-to-br from-red-950/25 via-slate-900/60 to-slate-950 p-4 sm:p-6">
+      <div className="panel rounded-3xl border border-red-500/30 bg-gradient-to-br from-red-950/25 via-slate-900/60 to-slate-950 p-4 sm:p-6">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="flex items-start gap-3">
             <div className="p-2.5 rounded-2xl bg-red-950 text-red-400 border border-red-500/40 shrink-0">
-              <ShieldAlert className="w-6 h-6" />
+              <ShieldAlert aria-hidden="true" className="w-6 h-6" />
             </div>
             <div>
               <h2 className="text-base sm:text-lg font-bold text-white">
@@ -129,7 +132,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
                 : 'bg-amber-950/60 text-amber-300 border-amber-500/40'
             }`}
           >
-            {cloudConnected ? <ShieldCheck className="w-3.5 h-3.5" /> : <CloudOff className="w-3.5 h-3.5" />}
+            {cloudConnected ? <ShieldCheck aria-hidden="true" className="w-3.5 h-3.5" /> : <CloudOff className="w-3.5 h-3.5" />}
             {cloudConnected
               ? (isArabic ? 'Firebase متصل' : 'Firebase connected')
               : (isArabic ? 'وضع محلي (Firebase غير متاح)' : 'Local mode (Firebase offline)')}
@@ -145,7 +148,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
 
         {doneName && (
           <div className="mt-3 p-3 rounded-xl bg-emerald-950/60 border border-emerald-500/40 text-emerald-200 text-xs flex items-center gap-2">
-            <CheckCircle2 className="w-4 h-4 shrink-0" />
+            <CheckCircle2 aria-hidden="true" className="w-4 h-4 shrink-0" />
             <span>
               {isArabic
                 ? `تم حذف حساب (${doneName}) نهائياً وتوثيق العملية في سجل التدقيق.`
@@ -157,7 +160,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
 
 
       {/* Rules hint — needed once so Firebase accepts writes/deletes */}
-      <details className="glass-panel rounded-2xl border border-slate-800 p-3.5 text-[11px] text-slate-400">
+      <details className="panel rounded-2xl border border-slate-800 p-3.5 text-[11px] text-slate-400">
         <summary className="cursor-pointer font-bold text-slate-300">
           {isArabic ? '⚙️ إعداد Firebase (خطوة واحدة قبل الاستخدام)' : '⚙️ Firebase setup (one-time step)'}
         </summary>
@@ -186,7 +189,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
         <div className="rounded-2xl border border-red-500/40 bg-red-950/25 p-3.5 space-y-3">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div className="flex items-start gap-2.5">
-              <RotateCcw className="w-4 h-4 text-red-300 shrink-0 mt-0.5" />
+              <RotateCcw aria-hidden="true" className="w-4 h-4 text-red-300 shrink-0 mt-0.5" />
               <div>
                 <div className="text-xs font-bold text-red-200">
                   {isArabic ? 'حذف كل البيانات' : 'Delete all data'}
@@ -206,7 +209,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
               }}
               className="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-red-600 hover:bg-red-500 text-white text-[11px] font-black"
             >
-              <Trash2 className="w-3.5 h-3.5" />
+              <Trash2 aria-hidden="true" className="w-3.5 h-3.5" />
               {isArabic ? (showReset ? 'إغلاق' : 'حذف كل البيانات') : showReset ? 'Close' : 'Delete all data'}
             </button>
           </div>
@@ -256,7 +259,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
                   </>
                 ) : (
                   <>
-                    <Trash2 className="w-3.5 h-3.5" />
+                    <Trash2 aria-hidden="true" className="w-3.5 h-3.5" />
                     {isArabic ? 'احذف كل حاجة نهائياً' : 'Delete everything now'}
                   </>
                 )}
@@ -285,10 +288,10 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
       )}
 
       {/* Search */}
-      <div className="glass-panel rounded-2xl border border-slate-800 p-3">
+      <div className="panel rounded-2xl border border-slate-800 p-3">
         <div className="flex items-center gap-2">
           <div className="relative flex-1">
-            <Search className="w-4 h-4 text-slate-400 absolute top-3 right-3 rtl:right-3 rtl:left-auto" />
+            <Search aria-hidden="true" className="w-4 h-4 text-slate-400 absolute top-3 right-3 rtl:right-3 rtl:left-auto" />
             <input
               type="text"
               value={search}
@@ -307,13 +310,13 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
               className="p-2.5 rounded-xl bg-slate-800 text-slate-300 hover:text-white"
               title={isArabic ? 'مسح البحث' : 'Clear search'}
             >
-              <RotateCcw className="w-4 h-4" />
+              <RotateCcw aria-hidden="true" className="w-4 h-4" />
             </button>
           )}
         </div>
         <div className="flex items-center justify-between mt-2.5 px-1 text-[11px] text-slate-400">
           <span className="inline-flex items-center gap-1.5">
-            <Users className="w-3.5 h-3.5" />
+            <Users aria-hidden="true" className="w-3.5 h-3.5" />
             {isArabic ? 'عدد الطلاب' : 'Students'}: <span className="font-bold text-white">{filtered.length}</span>
           </span>
           <span>{isArabic ? 'الحذف نهائي ولا يمكن التراجع عنه' : 'Deletion is permanent'}</span>
@@ -323,7 +326,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
       {/* Students list */}
       <div className="space-y-2.5">
         {filtered.length === 0 && (
-          <div className="glass-panel rounded-2xl border border-slate-800 p-8 text-center text-slate-500 text-xs">
+          <div className="panel rounded-2xl border border-slate-800 p-8 text-center text-slate-400 text-xs">
             {isArabic ? 'مفيش طلاب مطابقين للبحث.' : 'No students match your search.'}
           </div>
         )}
@@ -331,7 +334,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
         {filtered.map(student => (
           <div
             key={student.id}
-            className="glass-panel rounded-2xl border border-slate-800 p-3.5 flex items-center gap-3 hover:border-red-500/30 transition-colors"
+            className="panel rounded-2xl border border-slate-800 p-3.5 flex items-center gap-3 hover:border-red-500/30 transition-colors"
           >
             <img
               src={student.avatarUrl}
@@ -345,7 +348,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
                   {isArabic ? student.fullNameAr || student.fullName : student.fullName}
                 </h3>
                 {student.isAdmin && (
-                  <span className="text-[9px] px-1.5 py-0.5 rounded bg-purple-950 text-purple-300 border border-purple-500/40">
+                  <span className="text-[9px] px-1.5 py-0.5 rounded bg-blue-950 text-blue-300 border border-blue-500/40">
                     {isArabic ? 'أدمن' : 'ADMIN'}
                   </span>
                 )}
@@ -355,16 +358,16 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
                   {student.studentId}
                 </span>
                 <span className="inline-flex items-center gap-1 truncate max-w-[150px]">
-                  <Mail className="w-3 h-3" /> {student.email}
+                  <Mail aria-hidden="true" className="w-3 h-3" /> {student.email}
                 </span>
                 <span className="inline-flex items-center gap-1 font-mono" dir="ltr">
-                  <Phone className="w-3 h-3" /> {student.phoneNumber}
+                  <Phone aria-hidden="true" className="w-3 h-3" /> {student.phoneNumber}
                 </span>
                 <span className="inline-flex items-center gap-1">
-                  <GraduationCap className="w-3 h-3" /> {isArabic ? student.academicYearAr : student.academicYear}
+                  <GraduationCap aria-hidden="true" className="w-3 h-3" /> {isArabic ? student.academicYearAr : student.academicYear}
                 </span>
                 <span className="inline-flex items-center gap-1">
-                  <GraduationCap className="w-3 h-3" /> {student.generatedPlan?.chapters.length || 0}{' '}
+                  <GraduationCap aria-hidden="true" className="w-3 h-3" /> {student.generatedPlan?.chapters.length || 0}{' '}
                   {isArabic ? 'باب في الجدول' : 'topics scheduled'}
                 </span>
               </div>
@@ -374,7 +377,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
               onClick={() => openConfirm(student)}
               className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-red-950/70 hover:bg-red-900/80 text-red-300 border border-red-500/40 text-[11px] font-bold shrink-0 active:scale-95 transition-transform"
             >
-              <Trash2 className="w-4 h-4" />
+              <Trash2 aria-hidden="true" className="w-4 h-4" />
               <span className="hidden sm:inline">{isArabic ? 'حذف' : 'Delete'}</span>
             </button>
           </div>
@@ -390,7 +393,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
 
             <div className="flex items-start gap-3">
               <div className="p-2.5 rounded-2xl bg-red-950 text-red-400 border border-red-500/40 shrink-0">
-                <AlertTriangle className="w-6 h-6" />
+                <AlertTriangle aria-hidden="true" className="w-6 h-6" />
               </div>
               <div className="flex-1 min-w-0">
                 <h3 className="font-bold text-white text-base">
@@ -407,7 +410,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
                 disabled={busy}
                 className="p-1.5 rounded-lg bg-slate-800 text-slate-400 hover:text-white disabled:opacity-40"
               >
-                <X className="w-4 h-4" />
+                <X aria-hidden="true" className="w-4 h-4" />
               </button>
             </div>
 
@@ -424,7 +427,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
                   </div>
                 </div>
               </div>
-              <div className="text-[10px] text-slate-500">
+              <div className="text-[10px] text-slate-400">
                 {isArabic
                   ? `${target.generatedPlan?.chapters.length || 0} باب • ${
                       target.generatedPlan ? 'جدول مذاكرة مبني' : 'بدون جدول'
@@ -477,12 +480,12 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
               <button
                 onClick={handleConfirm}
                 disabled={!confirmationMatches || busy}
-                className="flex-1 py-3 rounded-xl bg-red-600 hover:bg-red-500 disabled:bg-slate-800 disabled:text-slate-500 text-white text-sm font-bold flex items-center justify-center gap-2"
+                className="flex-1 py-3 rounded-xl bg-red-600 hover:bg-red-500 disabled:bg-slate-800 disabled:text-slate-400 text-white text-sm font-bold flex items-center justify-center gap-2"
               >
                 {busy ? (
                   <span className="w-4 h-4 border-2 border-white/70 border-t-transparent rounded-full animate-spin" />
                 ) : (
-                  <Trash2 className="w-4 h-4" />
+                  <Trash2 aria-hidden="true" className="w-4 h-4" />
                 )}
                 {isArabic ? 'حذف نهائي' : 'Delete permanently'}
               </button>

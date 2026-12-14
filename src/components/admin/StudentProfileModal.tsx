@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useModalEscape } from '../../lib/useModalEscape';
 import { Student, RegisteredDevice, Subject, StudyPlan, DailyTask, RevisionRound, ActivationHistoryItem } from '../../types';
 import { 
   X, 
@@ -54,6 +55,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
   onDeleteStudent,
   onToggleStudentAdmin
 }) => {
+  useModalEscape(isOpen, onClose);
   const [activeTab, setActiveTab] = useState<number>(1);
   const [copiedToken, setCopiedToken] = useState(false);
   const [confirmDelete, setConfirmDelete] = useState(false);
@@ -91,11 +93,11 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
       case 'Elite':
         return <span className="px-3 py-1 rounded-full text-xs font-black bg-amber-950/80 text-amber-300 border border-amber-500/40">💎 Elite</span>;
       case 'Elite VIP':
-        return <span className="px-3 py-1 rounded-full text-xs font-black bg-purple-950/80 text-purple-300 border border-purple-500/40 shadow-glow-purple/20">👑 Elite VIP</span>;
+        return <span className="px-3 py-1 rounded-full text-xs font-black bg-blue-950/80 text-blue-300 border border-blue-500/40 ">👑 Elite VIP</span>;
       case 'Pro':
-        return <span className="px-3 py-1 rounded-full text-xs font-black bg-blue-950/80 text-brand-blue-electric border border-brand-blue/40 shadow-glow-blue/20">⚡ Pro</span>;
+        return <span className="px-3 py-1 rounded-full text-xs font-black bg-blue-950/80 text-brand-blue-light border border-brand-blue/40 ">⚡ Pro</span>;
       case 'Basic':
-        return <span className="px-3 py-1 rounded-full text-xs font-bold bg-slate-800 text-sky-300 border border-slate-700">Basic</span>;
+        return <span className="px-3 py-1 rounded-full text-xs font-bold bg-slate-800 text-blue-300 border border-slate-700">Basic</span>;
       default:
         return <span className="px-3 py-1 rounded-full text-xs font-bold bg-slate-800 text-slate-400 border border-slate-700">Free Trial</span>;
     }
@@ -103,7 +105,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-950/80 backdrop-blur-md flex items-center justify-center p-2 sm:p-4 md:p-6 animate-in fade-in duration-200">
-      <div className="glass-panel relative w-full max-w-6xl max-h-[92vh] rounded-3xl border border-slate-800 shadow-2xl flex flex-col overflow-hidden bg-slate-950/95">
+      <div className="panel relative w-full max-w-6xl max-h-[92vh] rounded-3xl border border-slate-800 shadow-2xl flex flex-col overflow-hidden bg-slate-950/95">
         
         {/* Top Header */}
         <div className="p-4 sm:p-6 border-b border-slate-800 bg-slate-900/60 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
@@ -111,7 +113,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
             <img
               src={student.avatarUrl}
               alt={student.fullName}
-              className="w-16 h-16 rounded-2xl object-cover border-2 border-brand-blue/40 shadow-glow-blue/30 shrink-0"
+              className="w-16 h-16 rounded-2xl object-cover border-2 border-brand-blue/40  shrink-0"
             />
             <div>
               <div className="flex flex-wrap items-center gap-2">
@@ -124,22 +126,22 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                 {getStatusBadge(student.status)}
                 {getPlanBadge(student.subscriptionPlan)}
                 {student.isAdmin && (
-                  <span className="px-2.5 py-0.5 rounded-full text-xs font-bold bg-purple-950 text-purple-300 border border-purple-500/40">
+                  <span className="px-2.5 py-0.5 rounded-full text-xs font-bold bg-blue-950 text-blue-300 border border-blue-500/40">
                     {isArabic ? 'أدمن' : 'ADMIN'}
                   </span>
                 )}
               </div>
               <div className="flex flex-wrap items-center gap-4 mt-1.5 text-xs text-slate-400">
                 <span className="flex items-center gap-1">
-                  <Mail className="w-3.5 h-3.5 text-slate-500" />
+                  <Mail aria-hidden="true" className="w-3.5 h-3.5 text-slate-400" />
                   {student.email}
                 </span>
                 <span className="flex items-center gap-1">
-                  <Phone className="w-3.5 h-3.5 text-slate-500" />
+                  <Phone aria-hidden="true" className="w-3.5 h-3.5 text-slate-400" />
                   <span dir="ltr">{student.phoneNumber}</span>
                 </span>
                 <span className="flex items-center gap-1">
-                  <GraduationCap className="w-3.5 h-3.5 text-slate-500" />
+                  <GraduationCap aria-hidden="true" className="w-3.5 h-3.5 text-slate-400" />
                   {isArabic ? student.academicYearAr : student.academicYear}
                 </span>
               </div>
@@ -153,23 +155,23 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
               className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-500/30 transition-colors"
               title="Secure inspection without modifying account"
             >
-              <Eye className="w-4 h-4" />
+              <Eye aria-hidden="true" className="w-4 h-4" />
               <span>{isArabic ? 'معاينة تجربة الطالب (Support Mode)' : 'Inspect Student Experience'}</span>
             </button>
 
             <button
               onClick={() => onEdit(student)}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-brand-blue/20 hover:bg-brand-blue/30 text-brand-blue-electric border border-brand-blue/40 transition-colors"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-brand-blue/20 hover:bg-brand-blue/30 text-brand-blue-light border border-brand-blue/40 transition-colors"
             >
-              <Edit3 className="w-4 h-4" />
+              <Edit3 aria-hidden="true" className="w-4 h-4" />
               <span>{isArabic ? 'تعديل البيانات' : 'Edit Student'}</span>
             </button>
 
             <button
               onClick={() => onGeneratePasswordReset(student)}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-purple-950/60 hover:bg-purple-900/60 text-purple-300 border border-purple-500/30 transition-colors"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-blue-950/60 hover:bg-blue-900/60 text-blue-300 border border-blue-500/30 transition-colors"
             >
-              <Key className="w-4 h-4" />
+              <Key aria-hidden="true" className="w-4 h-4" />
               <span>{isArabic ? 'إعادة ضبط كلمة المرور' : 'Reset Password'}</span>
             </button>
 
@@ -182,7 +184,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                     : 'bg-emerald-950/50 hover:bg-emerald-900/60 text-emerald-300 border-emerald-500/30'
                 }`}
               >
-                <ShieldCheck className="w-4 h-4" />
+                <ShieldCheck aria-hidden="true" className="w-4 h-4" />
                 <span>
                   {student.isAdmin
                     ? (isArabic ? 'إلغاء صلاحية الأدمن' : 'Remove Admin Role')
@@ -196,7 +198,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                 onClick={() => setConfirmDelete(true)}
                 className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-red-950/60 hover:bg-red-900/70 text-red-300 border border-red-500/40 transition-colors"
               >
-                <Trash2 className="w-4 h-4" />
+                <Trash2 aria-hidden="true" className="w-4 h-4" />
                 <span>{isArabic ? 'حذف الطالب' : 'Delete Student'}</span>
               </button>
             )}
@@ -205,7 +207,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
               onClick={onClose}
               className="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-white transition-colors"
             >
-              <X className="w-5 h-5" />
+              <X aria-hidden="true" className="w-5 h-5" />
             </button>
           </div>
         </div>
@@ -221,7 +223,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                 onClick={() => setActiveTab(tab.id)}
                 className={`flex items-center gap-2 px-3.5 py-3 text-xs font-bold border-b-2 whitespace-nowrap transition-all ${
                   isActive
-                    ? 'border-brand-blue-electric text-brand-blue-electric bg-brand-blue/10'
+                    ? 'border-brand-blue-light text-brand-blue-light bg-brand-blue/10'
                     : 'border-transparent text-slate-400 hover:text-slate-200 hover:bg-slate-800/40'
                 }`}
               >
@@ -294,7 +296,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                   <div className="text-xs text-slate-400">{isArabic ? 'المرحلة الدراسية والشعبة' : 'Academic Year & Stream'}</div>
                   <div className="text-lg font-bold text-white mt-0.5">{isArabic ? student.academicYearAr : student.academicYear}</div>
                 </div>
-                <span className="px-3 py-1 rounded-full text-xs font-bold bg-brand-blue/20 text-brand-blue-electric border border-brand-blue/30">
+                <span className="px-3 py-1 rounded-full text-xs font-bold bg-brand-blue/20 text-brand-blue-light border border-brand-blue/30">
                   {student.subjects.length} {isArabic ? 'مواد مسجلة' : 'Enrolled Subjects'}
                 </span>
               </div>
@@ -315,7 +317,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
 
                     <div className="w-full bg-slate-800 h-2 rounded-full overflow-hidden mt-4">
                       <div 
-                        className="bg-gradient-to-r from-brand-blue to-brand-purple h-full rounded-full" 
+                        className="bg-brand-blue h-full rounded-full" 
                         style={{ width: `${sub.progressPercent}%` }} 
                       />
                     </div>
@@ -329,7 +331,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
           {activeTab === 3 && (
             <div className="space-y-4">
               {!student.studyProfile ? (
-                <div className="text-center py-12 text-slate-500 text-sm">
+                <div className="text-center py-12 text-slate-400 text-sm">
                   {isArabic
                     ? 'الطالب لسه ما اختارش سنته ولا وصف يومه — الجدول بيتبني أول ما يدخل.'
                     : 'The student has not picked a year / described their day yet.'}
@@ -345,7 +347,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                     </div>
                     <div className="p-3 rounded-2xl bg-slate-900/80 border border-slate-800">
                       <div className="text-slate-400">{isArabic ? 'ساعات/يوم' : 'Hours/day'}</div>
-                      <div className="font-bold text-brand-blue-electric mt-0.5">{student.studyProfile.dailyHours}</div>
+                      <div className="font-bold text-brand-blue-light mt-0.5">{student.studyProfile.dailyHours}</div>
                     </div>
                     <div className="p-3 rounded-2xl bg-slate-900/80 border border-slate-800">
                       <div className="text-slate-400">{isArabic ? 'أيام الراحة' : 'Days off'}</div>
@@ -355,7 +357,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                     </div>
                     <div className="p-3 rounded-2xl bg-slate-900/80 border border-slate-800">
                       <div className="text-slate-400">{isArabic ? 'الامتحان' : 'Exam'}</div>
-                      <div className="font-bold text-purple-300 mt-0.5 font-mono">{student.studyProfile.examDate}</div>
+                      <div className="font-bold text-blue-300 mt-0.5 font-mono">{student.studyProfile.examDate}</div>
                     </div>
                   </div>
 
@@ -377,7 +379,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                             {student.generatedPlan.rounds.length} {isArabic ? 'جولة مراجعة' : 'revision rounds'}
                           </div>
                         </div>
-                        <span className="text-xs font-black text-brand-blue-electric shrink-0">
+                        <span className="text-xs font-black text-brand-blue-light shrink-0">
                           {Math.round(
                             (student.generatedPlan.sessions.filter(x => x.isCompleted).length /
                               Math.max(1, student.generatedPlan.sessions.length)) *
@@ -399,13 +401,13 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                                 {isArabic ? session.titleAr : session.title}
                               </span>
                             </div>
-                            <span className="font-mono text-slate-500 shrink-0">{session.date}</span>
+                            <span className="font-mono text-slate-400 shrink-0">{session.date}</span>
                           </div>
                         ))}
                       </div>
                     </>
                   ) : (
-                    <div className="text-center py-8 text-slate-500 text-sm">
+                    <div className="text-center py-8 text-slate-400 text-sm">
                       {isArabic ? 'الجدول لسه ما اتبناش للطالب.' : 'No schedule built for this student yet.'}
                     </div>
                   )}
@@ -422,14 +424,14 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
               </h3>
 
               {student.subjects.flatMap(s => s.chapters).length === 0 ? (
-                <div className="text-center py-12 text-slate-500 text-sm">
+                <div className="text-center py-12 text-slate-400 text-sm">
                   {isArabic ? 'لا توجد فصول دراسية محملة لهذا الطالب بعد.' : 'No detailed chapters loaded yet.'}
                 </div>
               ) : (
                 <div className="space-y-4">
                   {student.subjects.map(s => (
                     <div key={s.id} className="space-y-3">
-                      <div className="text-xs font-bold text-brand-blue-electric uppercase tracking-wider">
+                      <div className="text-xs font-bold text-brand-blue-light uppercase tracking-wider">
                         {isArabic ? s.nameAr : s.name}
                       </div>
 
@@ -449,8 +451,8 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                                   </span>
                                 </div>
                                 <div className="flex items-center gap-2 shrink-0">
-                                  <span className="text-slate-500">{les.durationMinutes}m</span>
-                                  <span className="px-2 py-0.5 rounded text-[11px] font-bold bg-purple-950 text-purple-300 border border-purple-500/30">
+                                  <span className="text-slate-400">{les.durationMinutes}m</span>
+                                  <span className="px-2 py-0.5 rounded text-[11px] font-bold bg-blue-950 text-blue-300 border border-blue-500/30">
                                     {les.masteryScore}% {isArabic ? 'إتقان' : 'mastery'}
                                   </span>
                                 </div>
@@ -474,7 +476,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                   <div key={sp.id} className="p-5 rounded-2xl bg-slate-900/80 border border-slate-800 flex flex-col justify-between">
                     <div>
                       <div className="flex items-center justify-between mb-2">
-                        <span className="px-2.5 py-0.5 rounded-full text-xs font-bold bg-brand-blue/20 text-brand-blue-electric border border-brand-blue/30">
+                        <span className="px-2.5 py-0.5 rounded-full text-xs font-bold bg-brand-blue/20 text-brand-blue-light border border-brand-blue/30">
                           {sp.pacing} {isArabic ? 'سرعة' : 'Pacing'}
                         </span>
                         <span className="text-xs text-slate-400">
@@ -500,7 +502,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                         <span className="font-bold text-brand-blue-light">{sp.completionRate}%</span>
                       </div>
                       <div className="w-full bg-slate-800 h-2 rounded-full overflow-hidden">
-                        <div className="bg-brand-blue-electric h-full rounded-full" style={{ width: `${sp.completionRate}%` }} />
+                        <div className="bg-brand-blue-light h-full rounded-full" style={{ width: `${sp.completionRate}%` }} />
                       </div>
                     </div>
                   </div>
@@ -522,7 +524,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                 {student.dailyTasks.map(t => (
                   <div key={t.id} className="p-4 rounded-xl bg-slate-900/80 border border-slate-800 flex items-center justify-between text-xs">
                     <div className="flex items-center gap-3">
-                      <div className={`w-3 h-3 rounded-full ${t.isCompleted ? 'bg-emerald-400 shadow-glow-whatsapp' : 'bg-amber-400'}`} />
+                      <div className={`w-3 h-3 rounded-full ${t.isCompleted ? 'bg-emerald-400 ' : 'bg-amber-400'}`} />
                       <div>
                         <div className={`font-bold ${t.isCompleted ? 'text-slate-200' : 'text-white'}`}>
                           {isArabic ? t.titleAr : t.title}
@@ -553,15 +555,15 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
           {/* TAB 7: Exam Revision Planner and revision rounds */}
           {activeTab === 7 && (
             <div className="space-y-6">
-              <div className="p-4 rounded-2xl bg-purple-950/40 border border-purple-500/30 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div className="p-4 rounded-2xl bg-blue-950/40 border border-blue-500/30 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div>
-                  <div className="text-xs text-purple-300 font-semibold">{isArabic ? 'الموعد المستهدف لامتحانات الثانوية' : 'Target Official Exam Date'}</div>
+                  <div className="text-xs text-blue-300 font-semibold">{isArabic ? 'الموعد المستهدف لامتحانات الثانوية' : 'Target Official Exam Date'}</div>
                   <div className="text-xl font-black text-white mt-0.5">{student.revisionPlanner.targetExamDate}</div>
                   <div className="text-xs text-slate-400 mt-1">{isArabic ? `متبقي ${student.revisionPlanner.daysRemaining} يوماً` : `${student.revisionPlanner.daysRemaining} days left`}</div>
                 </div>
                 <div className="text-right rtl:text-left">
                   <div className="text-xs text-slate-400">{isArabic ? 'الامتحان التجريبي القادم' : 'Next Mock Exam'}</div>
-                  <div className="text-xs font-bold text-brand-blue-electric mt-0.5">{student.revisionPlanner.nextMockExam}</div>
+                  <div className="text-xs font-bold text-brand-blue-light mt-0.5">{student.revisionPlanner.nextMockExam}</div>
                 </div>
               </div>
 
@@ -571,7 +573,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                   <div key={r.id} className="p-4 rounded-2xl bg-slate-900/80 border border-slate-800">
                     <div className="flex items-center justify-between">
                       <div className="flex items-center gap-2">
-                        <span className="w-6 h-6 rounded-lg bg-brand-purple/20 text-purple-300 border border-purple-500/30 flex items-center justify-center font-bold text-xs">
+                        <span className="w-6 h-6 rounded-lg bg-brand-blue/20 text-blue-300 border border-blue-500/30 flex items-center justify-center font-bold text-xs">
                           {r.roundNumber}
                         </span>
                         <h4 className="font-bold text-white text-sm">{isArabic ? r.titleAr : r.title}</h4>
@@ -580,7 +582,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                     </div>
 
                     <div className="w-full bg-slate-800 h-2 rounded-full overflow-hidden mt-3">
-                      <div className="bg-gradient-to-r from-brand-blue to-brand-purple h-full" style={{ width: `${r.progressPercent}%` }} />
+                      <div className="bg-brand-blue h-full" style={{ width: `${r.progressPercent}%` }} />
                     </div>
 
                     <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400 mt-3">
@@ -603,7 +605,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
                 <div className="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 text-center">
                   <div className="text-xs text-slate-400">{isArabic ? 'الدرجة التقديرية' : 'Overall Score'}</div>
-                  <div className="text-2xl font-black text-brand-blue-electric mt-1">{student.performanceReport.overallScore}%</div>
+                  <div className="text-2xl font-black text-brand-blue-light mt-1">{student.performanceReport.overallScore}%</div>
                 </div>
                 <div className="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 text-center">
                   <div className="text-xs text-slate-400">{isArabic ? 'ساعات المذاكرة الكلية' : 'Total Hours'}</div>
@@ -649,7 +651,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
               </div>
 
               {student.activationHistory.length === 0 ? (
-                <div className="text-center py-12 text-slate-500 text-sm">
+                <div className="text-center py-12 text-slate-400 text-sm">
                   {isArabic ? 'لم يتم تفعيل أكواد لهذا الطالب بعد.' : 'No redeemed activation codes found.'}
                 </div>
               ) : (
@@ -658,7 +660,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                     <div key={act.id} className="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 flex flex-col md:flex-row md:items-center justify-between gap-4">
                       <div>
                         <div className="flex items-center gap-2">
-                          <span className="font-mono text-sm font-bold text-brand-blue-electric">{act.code}</span>
+                          <span className="font-mono text-sm font-bold text-brand-blue-light">{act.code}</span>
                           <span className="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-800 text-slate-300">{act.plan}</span>
                         </div>
                         <div className="text-xs text-slate-400 mt-1">
@@ -687,7 +689,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                   <h3 className="text-sm font-bold text-slate-300">
                     {isArabic ? `الأجهزة المسجلة (${student.registeredDevices.length})` : `Registered Devices (${student.registeredDevices.length})`}
                   </h3>
-                  <p className="text-xs text-slate-500 mt-0.5">
+                  <p className="text-xs text-slate-400 mt-0.5">
                     {isArabic ? 'الحد الأقصى للأجهزة المتزامنة 3 أجهزة لمنع مشاركة الحسابات.' : 'Max 3 concurrent devices per student.'}
                   </p>
                 </div>
@@ -697,8 +699,8 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                 {student.registeredDevices.map(dev => (
                   <div key={dev.id} className="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 flex flex-col md:flex-row md:items-center justify-between gap-4">
                     <div className="flex items-start gap-3">
-                      <div className="p-3 rounded-xl bg-slate-800 text-brand-blue-electric border border-slate-700 shrink-0">
-                        <Smartphone className="w-5 h-5" />
+                      <div className="p-3 rounded-xl bg-slate-800 text-brand-blue-light border border-slate-700 shrink-0">
+                        <Smartphone aria-hidden="true" className="w-5 h-5" />
                       </div>
                       <div>
                         <div className="flex items-center gap-2">
@@ -712,7 +714,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                         <div className="text-xs text-slate-400 mt-1">
                           {dev.os} • {dev.browser} • IP: {dev.ipAddress}
                         </div>
-                        <div className="font-mono text-[11px] text-slate-500 mt-0.5">
+                        <div className="font-mono text-[11px] text-slate-400 mt-0.5">
                           Fingerprint: {dev.deviceFingerprint} • Last Active: {new Date(dev.lastActive).toLocaleString()}
                         </div>
                       </div>
@@ -722,7 +724,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                       onClick={() => onRevokeDevice(student.id, dev.id)}
                       className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-red-950/60 hover:bg-red-900/60 text-red-300 border border-red-500/30 transition-colors self-end md:self-center"
                     >
-                      <Trash2 className="w-3.5 h-3.5" />
+                      <Trash2 aria-hidden="true" className="w-3.5 h-3.5" />
                       <span>{isArabic ? 'إلغاء ربط الجهاز' : 'Revoke Device'}</span>
                     </button>
                   </div>
@@ -738,7 +740,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
           <div className="absolute inset-0 z-20 bg-slate-950/90 backdrop-blur-sm flex items-center justify-center p-4">
             <div className="w-full max-w-md rounded-3xl bg-slate-900 border border-red-500/40 p-5 space-y-4">
               <div className="flex items-center gap-2 text-red-400">
-                <AlertTriangle className="w-6 h-6" />
+                <AlertTriangle aria-hidden="true" className="w-6 h-6" />
                 <h4 className="font-bold text-white">{isArabic ? 'تأكيد الحذف النهائي' : 'Confirm permanent deletion'}</h4>
               </div>
               <p className="text-xs text-slate-300 leading-relaxed">
@@ -769,7 +771,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
 
         {/* Modal Footer */}
         <div className="p-4 border-t border-slate-800 bg-slate-900/40 flex items-center justify-between">
-          <div className="text-xs text-slate-500">
+          <div className="text-xs text-slate-400">
             {isArabic ? `معرف الطالب الداخلي: ${student.id}` : `System ID: ${student.id}`}
           </div>
           <button

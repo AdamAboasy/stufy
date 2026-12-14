@@ -146,11 +146,11 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
 
   return (
     <div className="space-y-5">
-      <div className="glass-panel rounded-3xl border border-slate-800 p-5 sm:p-7 space-y-6">
+      <div className="panel rounded-3xl border border-slate-800 p-5 sm:p-7 space-y-6">
 
         <div className="flex items-center gap-3">
-          <div className="p-2.5 rounded-2xl bg-brand-blue/20 text-brand-blue-electric border border-brand-blue/30">
-            <User className="w-5 h-5" />
+          <div className="p-2.5 rounded-2xl bg-brand-blue/20 text-brand-blue-light border border-brand-blue/30">
+            <User aria-hidden="true" className="w-5 h-5" />
           </div>
           <div>
             <h2 className="text-lg font-bold text-white">{isArabic ? 'إعدادات حسابي' : 'My Account Settings'}</h2>
@@ -174,7 +174,7 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
               className="absolute -bottom-2 -left-2 rtl:-left-auto rtl:-right-2 p-2 rounded-xl bg-brand-blue text-white shadow-lg active:scale-95"
               title={isArabic ? 'تغيير الصورة' : 'Change photo'}
             >
-              <Camera className="w-4 h-4" />
+              <Camera aria-hidden="true" className="w-4 h-4" />
             </button>
           </div>
 
@@ -191,7 +191,7 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
               onClick={() => fileRef.current?.click()}
               className="w-full py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-bold flex items-center justify-center gap-2"
             >
-              <ImageIcon className="w-4 h-4" />
+              <ImageIcon aria-hidden="true" className="w-4 h-4" />
               {isArabic ? 'ارفع صورة من جهازك' : 'Upload a photo'}
             </button>
 
@@ -202,7 +202,7 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
                   type="button"
                   onClick={() => setAvatarUrl(p)}
                   className={`w-9 h-9 rounded-xl overflow-hidden border-2 transition-all ${
-                    avatarUrl === p ? 'border-brand-blue-electric scale-105' : 'border-transparent opacity-70'
+                    avatarUrl === p ? 'border-brand-blue-light scale-105' : 'border-transparent opacity-70'
                   }`}
                 >
                   <img src={p} alt={`avatar-${i}`} className="w-full h-full object-cover" />
@@ -214,14 +214,14 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
 
         {error && (
           <div className="p-3 rounded-xl bg-red-950/60 border border-red-500/40 text-red-200 text-xs flex items-start gap-2">
-            <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" />
+            <AlertTriangle aria-hidden="true" className="w-4 h-4 shrink-0 mt-0.5" />
             <span>{error}</span>
           </div>
         )}
 
         {saved && (
           <div className="p-3 rounded-xl bg-emerald-950/60 border border-emerald-500/40 text-emerald-200 text-xs flex items-center gap-2">
-            <CheckCircle2 className="w-4 h-4" />
+            <CheckCircle2 aria-hidden="true" className="w-4 h-4" />
             <span>{isArabic ? 'تم حفظ بياناتك بنجاح!' : 'Your details were saved successfully!'}</span>
           </div>
         )}
@@ -232,12 +232,12 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
               {isArabic ? 'الاسم بالكامل' : 'Full name'}
             </label>
             <div className="relative">
-              <User className="w-4 h-4 text-slate-500 absolute top-3.5 left-3.5 rtl:left-auto rtl:right-3.5" />
+              <User aria-hidden="true" className="w-4 h-4 text-slate-400 absolute top-3.5 left-3.5 rtl:left-auto rtl:right-3.5" />
               <input
                 type="text"
                 value={fullName}
                 onChange={(e) => setFullName(e.target.value)}
-                className="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 focus:border-brand-blue-electric text-white text-sm pl-10 rtl:pl-4 rtl:pr-10"
+                className="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 focus:border-brand-blue-light text-white text-sm pl-10 rtl:pl-4 rtl:pr-10"
               />
             </div>
           </div>
@@ -248,12 +248,12 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
                 {isArabic ? 'البريد الإلكتروني' : 'Email'}
               </label>
               <div className="relative">
-                <Mail className="w-4 h-4 text-slate-500 absolute top-3.5 left-3.5 rtl:left-auto rtl:right-3.5" />
+                <Mail aria-hidden="true" className="w-4 h-4 text-slate-400 absolute top-3.5 left-3.5 rtl:left-auto rtl:right-3.5" />
                 <input
                   type="email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  className="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 focus:border-brand-blue-electric text-white text-sm pl-10 rtl:pl-4 rtl:pr-10"
+                  className="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 focus:border-brand-blue-light text-white text-sm pl-10 rtl:pl-4 rtl:pr-10"
                   dir="ltr"
                 />
               </div>
@@ -264,13 +264,13 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
                 {isArabic ? 'رقم التليفون' : 'Phone number'}
               </label>
               <div className="relative">
-                <Phone className="w-4 h-4 text-slate-500 absolute top-3.5 left-3.5 rtl:left-auto rtl:right-3.5" />
+                <Phone aria-hidden="true" className="w-4 h-4 text-slate-400 absolute top-3.5 left-3.5 rtl:left-auto rtl:right-3.5" />
                 <input
                   type="tel"
                   value={phoneNumber}
                   onChange={(e) => setPhoneNumber(e.target.value)}
                   placeholder="01xxxxxxxxx"
-                  className="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 focus:border-brand-blue-electric text-white text-sm pl-10 rtl:pl-4 rtl:pr-10 font-mono"
+                  className="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 focus:border-brand-blue-light text-white text-sm pl-10 rtl:pl-4 rtl:pr-10 font-mono"
                   dir="ltr"
                 />
               </div>
@@ -292,7 +292,7 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
                   onClick={() => setGender(g.v)}
                   className={`py-3 rounded-xl text-sm font-bold border transition-colors ${
                     gender === g.v
-                      ? 'bg-brand-blue/20 text-brand-blue-electric border-brand-blue/50'
+                      ? 'bg-brand-blue/20 text-brand-blue-light border-brand-blue/50'
                       : 'bg-slate-950 text-slate-400 border-slate-800'
                   }`}
                 >
@@ -307,7 +307,7 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
               {isArabic ? 'المرحلة الدراسية' : 'Academic stage'}
             </label>
             <div className="relative">
-              <GraduationCap className="w-4 h-4 text-slate-500 absolute top-3.5 left-3.5 rtl:left-auto rtl:right-3.5 pointer-events-none" />
+              <GraduationCap aria-hidden="true" className="w-4 h-4 text-slate-400 absolute top-3.5 left-3.5 rtl:left-auto rtl:right-3.5 pointer-events-none" />
               <select
                 value={stageId}
                 onChange={(e) => handleStageChange(e.target.value)}
@@ -334,15 +334,15 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
                 onClick={onBack}
                 className="sm:flex-1 py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-sm font-bold flex items-center justify-center gap-2"
               >
-                <X className="w-4 h-4" />
+                <X aria-hidden="true" className="w-4 h-4" />
                 {isArabic ? 'إلغاء' : 'Cancel'}
               </button>
             )}
             <button
               type="submit"
-              className="sm:flex-[2] py-3.5 rounded-xl bg-brand-blue hover:bg-brand-blue-dark text-white text-sm font-bold flex items-center justify-center gap-2 shadow-glow-blue/30"
+              className="sm:flex-[2] py-3.5 rounded-xl bg-brand-blue hover:bg-brand-blue-dark text-white text-sm font-bold flex items-center justify-center gap-2 "
             >
-              <Save className="w-4 h-4" />
+              <Save aria-hidden="true" className="w-4 h-4" />
               {isArabic ? 'حفظ التعديلات' : 'Save changes'}
             </button>
           </div>
@@ -351,14 +351,14 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
       </div>
 
       {/* Account meta */}
-      <div className="glass-panel rounded-2xl border border-slate-800 p-4 text-[11px] text-slate-400 space-y-1.5">
+      <div className="panel rounded-2xl border border-slate-800 p-4 text-[11px] text-slate-400 space-y-1.5">
         <div className="flex justify-between">
           <span>{isArabic ? 'كود الطالب' : 'Student ID'}</span>
           <span className="font-mono text-slate-300">{student.studentId}</span>
         </div>
         <div className="flex justify-between">
           <span>{isArabic ? 'الباقة' : 'Plan'}</span>
-          <span className="font-bold text-brand-blue-electric">{student.subscriptionPlan}</span>
+          <span className="font-bold text-brand-blue-light">{student.subscriptionPlan}</span>
         </div>
         <div className="flex justify-between">
           <span>{isArabic ? 'تاريخ الانتهاء' : 'Expires'}</span>

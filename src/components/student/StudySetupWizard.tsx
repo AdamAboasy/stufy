@@ -18,7 +18,6 @@ import {
   Clock,
   CalendarDays,
   Repeat,
-  Sparkles,
   CheckCircle2,
   AlertTriangle,
   ChevronLeft,
@@ -190,7 +189,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
   const steps = [
     { n: 1, ar: 'سنتك', en: 'Your year', icon: GraduationCap },
     { n: 2, ar: 'يومك', en: 'Your day', icon: Clock },
-    { n: 3, ar: 'التأكيد', en: 'Confirm', icon: Sparkles }
+    { n: 3, ar: 'التأكيد', en: 'Confirm', icon: CheckCircle2 }
   ];
 
   return (
@@ -199,10 +198,10 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
         <div className="w-full sm:max-w-2xl rounded-t-3xl sm:rounded-3xl bg-slate-900 border border-slate-800 shadow-2xl max-h-[96vh] overflow-y-auto">
 
           {/* Header */}
-          <div className="sticky top-0 z-10 bg-slate-900/95 backdrop-blur border-b border-slate-800 px-4 sm:px-6 py-3.5 space-y-3">
+          <div className="sticky top-0 z-10 bg-slate-900/95 border-b border-slate-800 px-4 sm:px-6 py-3.5 space-y-3">
             <div className="flex items-center gap-2.5 min-w-0">
-              <div className="p-2 rounded-xl bg-brand-blue/20 text-brand-blue-electric border border-brand-blue/30 shrink-0">
-                <Sparkles className="w-5 h-5" />
+              <div className="p-2 rounded-xl bg-brand-blue/20 text-brand-blue-light border border-brand-blue/30 shrink-0">
+                <CheckCircle2 aria-hidden="true" className="w-5 h-5" />
               </div>
               <div className="min-w-0">
                 <h2 className="font-bold text-white text-sm sm:text-base truncate">
@@ -225,13 +224,13 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                     key={s.n}
                     className={`flex-1 flex items-center justify-center gap-1.5 py-1.5 rounded-xl text-[10px] font-bold border ${
                       active
-                        ? 'bg-brand-blue/15 text-brand-blue-electric border-brand-blue/40'
+                        ? 'bg-brand-blue/15 text-brand-blue-light border-brand-blue/40'
                         : done
                         ? 'bg-emerald-950/50 text-emerald-300 border-emerald-500/30'
-                        : 'bg-slate-950 text-slate-500 border-slate-800'
+                        : 'bg-slate-950 text-slate-400 border-slate-800'
                     }`}
                   >
-                    {done ? <CheckCircle2 className="w-3.5 h-3.5" /> : <Icon className="w-3.5 h-3.5" />}
+                    {done ? <CheckCircle2 aria-hidden="true" className="w-3.5 h-3.5" /> : <Icon className="w-3.5 h-3.5" />}
                     {isArabic ? s.ar : s.en}
                   </div>
                 );
@@ -246,7 +245,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
               <div className="space-y-3">
                 <div>
                   <h3 className="text-sm font-bold text-white flex items-center gap-2">
-                    <GraduationCap className="w-4 h-4 text-brand-blue-electric" />
+                    <GraduationCap aria-hidden="true" className="w-4 h-4 text-brand-blue-light" />
                     {isArabic ? 'إنت في سنة كام؟' : 'Which year are you in?'}
                   </h3>
                   <p className="text-[11px] text-slate-400 mt-1 leading-relaxed">
@@ -274,7 +273,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                           <span className={`text-xs font-bold ${selected ? 'text-white' : 'text-slate-200'}`}>
                             {isArabic ? stage.labelAr : stage.labelEn}
                           </span>
-                          {selected && <CheckCircle2 className="w-4 h-4 text-brand-blue-electric shrink-0" />}
+                          {selected && <CheckCircle2 aria-hidden="true" className="w-4 h-4 text-brand-blue-light shrink-0" />}
                         </div>
                         <div className="text-[10px] text-slate-400 mt-1">
                           {stageCurriculum
@@ -304,7 +303,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                     className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-brand-blue hover:bg-brand-blue-dark disabled:opacity-40 text-white text-xs font-bold"
                   >
                     {isArabic ? 'التالي' : 'Next'}
-                    {isArabic ? <ChevronLeft className="w-4 h-4" /> : <ChevronRight className="w-4 h-4" />}
+                    {isArabic ? <ChevronLeft aria-hidden="true" className="w-4 h-4" /> : <ChevronRight className="w-4 h-4" />}
                   </button>
                 </div>
               </div>
@@ -315,7 +314,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
               <div className="space-y-4">
                 <div>
                   <h3 className="text-sm font-bold text-white flex items-center gap-2">
-                    <Clock className="w-4 h-4 text-brand-blue-electric" />
+                    <Clock aria-hidden="true" className="w-4 h-4 text-brand-blue-light" />
                     {isArabic ? 'يومك بيشبه إيه؟' : 'What does your day look like?'}
                   </h3>
                   <p className="text-[11px] text-slate-400 mt-1 leading-relaxed">
@@ -331,7 +330,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                     <span className="text-[11px] font-bold text-slate-200">
                       {isArabic ? 'ساعات المذاكرة في اليوم' : 'Study hours per day'}
                     </span>
-                    <span className="text-xs font-black text-brand-blue-electric font-mono">
+                    <span className="text-xs font-black text-brand-blue-light font-mono">
                       {dailyHours} {isArabic ? 'ساعة' : 'h'}
                     </span>
                   </div>
@@ -342,9 +341,9 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                     step={0.5}
                     value={dailyHours}
                     onChange={e => setDailyHours(Number(e.target.value))}
-                    className="w-full accent-sky-500"
+                    className="w-full accent-blue-500"
                   />
-                  <div className="flex justify-between text-[10px] text-slate-500 font-mono">
+                  <div className="flex justify-between text-[10px] text-slate-400 font-mono">
                     <span>0.5h</span>
                     <span>10h</span>
                   </div>
@@ -353,7 +352,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                 {/* days off */}
                 <div className="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2">
                   <span className="text-[11px] font-bold text-slate-200 flex items-center gap-1.5">
-                    <Coffee className="w-3.5 h-3.5 text-amber-400" />
+                    <Coffee aria-hidden="true" className="w-3.5 h-3.5 text-amber-400" />
                     {isArabic ? 'أيام الراحة' : 'Days off'}
                   </span>
                   <div className="grid grid-cols-7 gap-1">
@@ -380,7 +379,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                   <div className="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2">
                     <span className="text-[11px] font-bold text-slate-200 flex items-center gap-1.5">
-                      <CalendarDays className="w-3.5 h-3.5 text-purple-400" />
+                      <CalendarDays aria-hidden="true" className="w-3.5 h-3.5 text-blue-400" />
                       {isArabic ? 'يوم الامتحان' : 'Exam date'}
                     </span>
                     <input
@@ -393,7 +392,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                   </div>
                   <div className="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2">
                     <span className="text-[11px] font-bold text-slate-200 flex items-center gap-1.5">
-                      <Repeat className="w-3.5 h-3.5 text-emerald-400" />
+                      <Repeat aria-hidden="true" className="w-3.5 h-3.5 text-emerald-400" />
                       {isArabic ? 'جولات المراجعة' : 'Revision rounds'}
                     </span>
                     <div className="grid grid-cols-4 gap-1">
@@ -417,11 +416,11 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                 {/* subjects */}
                 <div className="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2">
                   <span className="text-[11px] font-bold text-slate-200 flex items-center gap-1.5">
-                    <BookOpen className="w-3.5 h-3.5 text-brand-blue-electric" />
+                    <BookOpen aria-hidden="true" className="w-3.5 h-3.5 text-brand-blue-light" />
                     {isArabic ? 'المواد اللي هتذاكرها' : 'Subjects to study'}
                     <span className="mx-1 font-mono text-slate-400">{selectedSubjects.length}/{isUnlimited(planLimit) ? '∞' : planLimit}</span>
                   </span>
-                  <p className="text-[10px] text-slate-500 leading-relaxed">
+                  <p className="text-[10px] text-slate-400 leading-relaxed">
                     {isArabic
                       ? isUnlimited(planLimit)
                         ? `باقتك ${effectivePlan(student)}: ${limitLabel(planLimit, true)} من غير حد.`
@@ -430,7 +429,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                       ? `Your ${effectivePlan(student)} plan: no subject limit.`
                       : `Your ${effectivePlan(student)} plan: up to ${planLimit} subjects. You can pick fewer.`}
                     {!isUnlimited(planLimit) && defaultCount > planLimit && (
-                      <button type="button" onClick={() => setPlansReason(isArabic ? 'منهج سنتك فيه مواد أكتر من حد باقتك.' : 'Your year has more subjects than your plan allows.')} className="mx-1 underline text-brand-blue-electric">
+                      <button type="button" onClick={() => setPlansReason(isArabic ? 'منهج سنتك فيه مواد أكتر من حد باقتك.' : 'Your year has more subjects than your plan allows.')} className="mx-1 underline text-brand-blue-light">
                         {isArabic ? 'شوف الباقات' : 'See plans'}
                       </button>
                     )}
@@ -444,7 +443,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                           onClick={() => toggleSubject(subject.id)}
                           className={`px-2.5 py-1.5 rounded-lg text-[10px] font-bold border ${
                             selected
-                              ? 'bg-brand-blue/20 text-brand-blue-electric border-brand-blue/40'
+                              ? 'bg-brand-blue/20 text-brand-blue-light border-brand-blue/40'
                               : 'bg-slate-900 text-slate-400 border-slate-800'
                           }`}
                         >
@@ -459,10 +458,10 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                 {selectedSubjects.length > 0 && (
                   <div className="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2.5">
                     <span className="text-[11px] font-bold text-slate-200 flex items-center gap-1.5">
-                      <Flag className="w-3.5 h-3.5 text-brand-blue-electric" />
+                      <Flag aria-hidden="true" className="w-3.5 h-3.5 text-brand-blue-light" />
                       {isArabic ? 'هتبدأ كل مادة من فين؟' : 'Where do you start each subject?'}
                     </span>
-                    <p className="text-[10px] text-slate-500 leading-relaxed">
+                    <p className="text-[10px] text-slate-400 leading-relaxed">
                       {isArabic
                         ? 'لو ذاكرت جزء قبل كده، اختار أول درس لسه ما ذاكرتوش. الخطة هتبدأ منه، والمراجعة هتفضل شاملة المنهج كله.'
                         : 'If you already studied part of it, pick the first lesson you have not studied. The plan starts there; revision still covers everything.'}
@@ -485,7 +484,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                             <span className="text-[10px] font-bold text-slate-300">
                               {isArabic ? subject.nameAr : subject.name}
                             </span>
-                            <span className="text-[10px] text-slate-500 font-mono">
+                            <span className="text-[10px] text-slate-400 font-mono">
                               {isArabic ? `ذاكرت ${done} من ${flat.length}` : `${done} of ${flat.length} done`}
                             </span>
                           </div>
@@ -511,7 +510,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                 {/* routine notes */}
                 <div className="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2">
                   <span className="text-[11px] font-bold text-slate-200 flex items-center gap-1.5">
-                    <NotebookPen className="w-3.5 h-3.5 text-slate-400" />
+                    <NotebookPen aria-hidden="true" className="w-3.5 h-3.5 text-slate-400" />
                     {isArabic ? 'احكي لنا عن يومك (اختياري)' : 'Describe your day (optional)'}
                   </span>
                   <textarea
@@ -536,7 +535,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                     }`}
                     role="status"
                   >
-                    <Lightbulb className="w-4 h-4 shrink-0 mt-0.5" />
+                    <Lightbulb aria-hidden="true" className="w-4 h-4 shrink-0 mt-0.5" />
                     <div className="space-y-1.5">
                       <div className="font-bold">{isArabic ? 'توصيتنا لساعات المذاكرة' : 'Our study-hours tip'}</div>
                       <div>{isArabic ? recommendation.messageAr : recommendation.messageEn}</div>
@@ -565,7 +564,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                         : 'bg-emerald-950/40 border-emerald-500/40 text-emerald-200'
                     }`}
                   >
-                    <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" />
+                    <AlertTriangle aria-hidden="true" className="w-4 h-4 shrink-0 mt-0.5" />
                     <div>
                       <div className="font-bold">
                         {isArabic ? feasibility.messageAr : feasibility.messageEn}
@@ -584,7 +583,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                     onClick={() => setStep(1)}
                     className="inline-flex items-center gap-1.5 px-3 py-2.5 rounded-xl bg-slate-800 text-slate-200 text-xs font-bold"
                   >
-                    {isArabic ? <ChevronRight className="w-4 h-4" /> : <ChevronLeft className="w-4 h-4" />}
+                    {isArabic ? <ChevronRight aria-hidden="true" className="w-4 h-4" /> : <ChevronLeft className="w-4 h-4" />}
                     {isArabic ? 'السنة' : 'Year'}
                   </button>
                   <button
@@ -593,7 +592,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                     className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-brand-blue hover:bg-brand-blue-dark disabled:opacity-40 text-white text-xs font-bold"
                   >
                     {isArabic ? 'التالي' : 'Next'}
-                    {isArabic ? <ChevronLeft className="w-4 h-4" /> : <ChevronRight className="w-4 h-4" />}
+                    {isArabic ? <ChevronLeft aria-hidden="true" className="w-4 h-4" /> : <ChevronRight className="w-4 h-4" />}
                   </button>
                 </div>
               </div>
@@ -604,7 +603,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
               <div className="space-y-4">
                 <div>
                   <h3 className="text-sm font-bold text-white flex items-center gap-2">
-                    <ListChecks className="w-4 h-4 text-emerald-400" />
+                    <ListChecks aria-hidden="true" className="w-4 h-4 text-emerald-400" />
                     {isArabic ? 'مراجعة سريعة قبل بناء الجدول' : 'Quick check before we build it'}
                   </h3>
                 </div>
@@ -644,7 +643,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                         </span>
                       ))}
                   </div>
-                  <p className="text-[10px] text-slate-500 leading-relaxed pt-1">
+                  <p className="text-[10px] text-slate-400 leading-relaxed pt-1">
                     {isArabic
                       ? 'التوزيع بيتم على أبواب/دروس المنهج — مش على عدد صفحات.'
                       : 'Distribution is over curriculum chapters/lessons — never page counts.'}
@@ -662,14 +661,14 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                     onClick={() => setStep(2)}
                     className="inline-flex items-center gap-1.5 px-3 py-2.5 rounded-xl bg-slate-800 text-slate-200 text-xs font-bold"
                   >
-                    {isArabic ? <ChevronRight className="w-4 h-4" /> : <ChevronLeft className="w-4 h-4" />}
+                    {isArabic ? <ChevronRight aria-hidden="true" className="w-4 h-4" /> : <ChevronLeft className="w-4 h-4" />}
                     {isArabic ? 'رجوع' : 'Back'}
                   </button>
                   <button
                     onClick={handleBuild}
-                    className="inline-flex items-center gap-1.5 px-5 py-3 rounded-xl bg-gradient-to-r from-brand-blue to-brand-purple text-white text-xs font-black shadow-glow-combo"
+                    className="inline-flex items-center gap-1.5 px-5 py-3 rounded-xl bg-brand-blue text-white text-xs font-black "
                   >
-                    <Sparkles className="w-4 h-4" />
+                    <CalendarDays aria-hidden="true" className="w-4 h-4" />
                     {isArabic ? 'ابنِ جدولي كامل' : 'Build my full schedule'}
                   </button>
                 </div>
