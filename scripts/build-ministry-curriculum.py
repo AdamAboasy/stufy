@@ -174,7 +174,7 @@ def main(path):
     with open('src/data/ministry/term1-2026-27.ts', 'w', encoding='utf8') as f:
         f.write('// ملف مولَّد — لا تعدّله يدويًا. المصدر: scripts/build-ministry-curriculum.py + ملف فهارس كتب الوزارة (xlsx)\n')
         f.write('// Generated file. Ministry books, Term 1, 2026/27.\n')
-        f.write('export interface MinistryChapterData { t: string; l: [string, number | null, number?][] }\n')
+        f.write('export interface MinistryChapterData { t: string; l: [string, number | null, (number | null)?][] }\n')
         f.write('export interface MinistryBookData { src: string; chapters: MinistryChapterData[] }\n')
         f.write('export const MINISTRY_TERM1: Record<string, MinistryBookData> = ' + body + ';\n')
     print(len(out), 'subjects')
