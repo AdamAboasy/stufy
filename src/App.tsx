@@ -40,6 +40,7 @@ import {
 
 import { subscribeAuditLogs, pushAuditLog } from './lib/auditService';
 import { initAnalytics } from './lib/firebase';
+import { track } from './lib/analytics';
 import { generateStudentCode } from './lib/ids';
 import { initialsAvatar } from './lib/avatar';
 import { clampDailyHours } from './lib/studyHours';
@@ -740,6 +741,10 @@ export const App: React.FC = () => {
     };
 
     const created = await createTrialStudent(uid, newStudent as unknown as Record<string, unknown>);
+    if (created.ok) {
+      void track('account_created', { plan: p.plan, months: p.months, stage: p.stage });
+      void track('trial_started', { plan: p.plan });
+    }
     if (!created.ok) {
       if (account.created) await deleteCurrentAuthUser().catch(() => undefined);
       else await adminSignOut().catch(() => undefined);
