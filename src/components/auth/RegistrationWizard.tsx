@@ -196,7 +196,7 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
         <div className="space-y-3">
           <p className="text-xs text-slate-500 leading-relaxed">
             {isArabic
-              ? 'اختار الباقة والمدة بس، مفيش دفع هنا. هنبعتلك كود التفعيل بعد التحويل، وتدخله في الصفحة اللي بعد التسجيل.'
+              ? 'اختار الباقة والمدة بس، مفيش دفع هنا. تجربتك ٣ أيام تبدأ على طول، والكود بيبقى للتجديد بعد كده.'
               : 'Just pick a plan and length — nothing is charged here. We send your activation code after payment and you enter it on the page after sign-up.'}
           </p>
           <PlansSection
@@ -282,7 +282,7 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
           </div>
           <p className="text-[11px] text-slate-500 leading-relaxed">
             {isArabic
-              ? 'بعد الإنهاء هنبعت بياناتك لفريق SSP وهتفتحلك صفحة إدخال كود التفعيل. محمي بـ Google reCAPTCHA.'
+              ? 'بعد الإنهاء تجربتك ٣ أيام تبدأ على طول على الباقة اللي اخترتها، ومش محتاج كود. محمي بـ Google reCAPTCHA.'
               : 'When you finish we send your details to the SSP team and open the activation-code page. Protected by Google reCAPTCHA.'}
           </p>
         </div>
