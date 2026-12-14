@@ -1,5 +1,5 @@
-import React from 'react';
-import { X, Check, Sparkles, MessageCircle, KeyRound } from 'lucide-react';
+import React, { useState } from 'react';
+import { X, Check, Sparkles, MessageCircle, KeyRound, Smartphone } from 'lucide-react';
 import type { SubscriptionPlan } from '../../types';
 import {
   PLAN_CATALOG,
@@ -13,6 +13,8 @@ import {
   planRequestUrl,
   type WhatsAppWho
 } from '../../lib/plans';
+import { DURATIONS, isEgyptianMobile, monthLabel, priceFor, savingsPercent } from '../../lib/pricing';
+import { createPaymentOrder, paymentErrorMessage } from '../../lib/payments';
 
 interface PlansModalProps {
   isArabic: boolean;
@@ -35,6 +37,28 @@ export const PlansModal: React.FC<PlansModalProps> = ({ isArabic, onClose, stude
   const who: WhatsAppWho = { name: student?.fullName, email: student?.email, studentId: student?.studentId };
   const current: SubscriptionPlan | null = student ? effectivePlan(student) : null;
   const left = student ? daysLeft(student) : null;
+  const [buying, setBuying] = useState<SubscriptionPlan | null>(null);
+  const [months, setMonths] = useState<number>(3);
+  const [phone, setPhone] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [payError, setPayError] = useState<string | null>(null);
+
+  const startPayment = async () => {
+    if (!buying) return;
+    if (!isEgyptianMobile(phone)) {
+      setPayError(paymentErrorMessage('bad-phone', isArabic));
+      return;
+    }
+    setBusy(true);
+    setPayError(null);
+    const r = await createPaymentOrder({ plan: buying, months, phone: phone.replace(/\s+/g, ''), name: student?.fullName, email: student?.email });
+    if (r.ok) {
+      window.location.assign(r.url);
+      return;
+    }
+    setBusy(false);
+    setPayError(paymentErrorMessage(r.error, isArabic));
+  };
   const expired = student ? isExpired(student) : false;
 
   return (
@@ -117,15 +141,14 @@ export const PlansModal: React.FC<PlansModalProps> = ({ isArabic, onClose, stude
                         <Sparkles className="w-3 h-3" />
                         {isArabic ? `جرّب ${TRIAL_DAYS} أيام مجاناً` : `${TRIAL_DAYS}-day free trial`}
                       </a>
-                      <a
-                        href={planRequestUrl('subscribe', plan.id, who, isArabic)}
-                        target="_blank"
-                        rel="noopener noreferrer"
+                      <button
+                        type="button"
+                        onClick={() => { setBuying(plan.id); setPayError(null); }}
                         className="px-2 py-2 rounded-xl bg-brand-whatsapp text-white text-[10px] font-bold text-center flex items-center justify-center gap-1"
                       >
-                        <MessageCircle className="w-3 h-3" />
-                        {isArabic ? 'اشترك الآن' : 'Subscribe now'}
-                      </a>
+                        <Smartphone className="w-3 h-3" />
+                        {isArabic ? 'اشترك بفودافون كاش' : 'Pay with Vodafone Cash'}
+                      </button>
                     </div>
                   )}
                 </div>
@@ -133,11 +156,74 @@ export const PlansModal: React.FC<PlansModalProps> = ({ isArabic, onClose, stude
             })}
           </div>
 
+          {buying && (
+            <div className="p-4 rounded-2xl border border-brand-whatsapp/40 bg-slate-950 space-y-3" role="region" aria-label={isArabic ? 'الدفع' : 'Payment'}>
+              <div className="flex items-center justify-between gap-2">
+                <div className="text-sm font-black text-white">
+                  {isArabic ? `اشتراك ${buying}` : `${buying} subscription`}
+                </div>
+                <button type="button" onClick={() => setBuying(null)} className="text-[10px] text-slate-400 underline">
+                  {isArabic ? 'إلغاء' : 'Cancel'}
+                </button>
+              </div>
+              <div className="grid grid-cols-2 sm:grid-cols-5 gap-2">
+                {DURATIONS.map(m => {
+                  const save = savingsPercent(buying, m);
+                  return (
+                    <button
+                      key={m}
+                      type="button"
+                      onClick={() => setMonths(m)}
+                      aria-pressed={months === m}
+                      className={`p-2.5 rounded-xl border text-center ${months === m ? 'border-brand-whatsapp bg-brand-whatsapp/10' : 'border-slate-800 bg-slate-900'}`}
+                    >
+                      <div className="text-[11px] font-bold text-white">{monthLabel(m, isArabic)}</div>
+                      <div className="text-sm font-black text-white">{priceFor(buying, m)} <span className="text-[10px] text-slate-400">{isArabic ? 'جنيه' : 'EGP'}</span></div>
+                      {save > 0 && <div className="text-[10px] text-emerald-400">{isArabic ? `وفّر ${save}%` : `Save ${save}%`}</div>}
+                    </button>
+                  );
+                })}
+              </div>
+              <label className="block text-[11px] text-slate-300">
+                {isArabic ? 'رقم فودافون كاش اللي هتدفع منه' : 'Vodafone Cash number you pay from'}
+                <input
+                  type="tel"
+                  inputMode="numeric"
+                  autoComplete="tel"
+                  dir="ltr"
+                  value={phone}
+                  onChange={e => setPhone(e.target.value)}
+                  placeholder="01012345678"
+                  className="mt-1 w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm font-mono"
+                />
+              </label>
+              {payError && <div className="text-[11px] text-rose-300" role="alert">{payError}</div>}
+              <button
+                type="button"
+                disabled={busy}
+                onClick={startPayment}
+                className="w-full py-3 rounded-xl bg-brand-whatsapp text-white text-xs font-black disabled:opacity-60"
+              >
+                {busy
+                  ? isArabic ? 'بنحضّر الدفع…' : 'Preparing payment…'
+                  : isArabic ? `ادفع ${priceFor(buying, months)} جنيه` : `Pay ${priceFor(buying, months)} EGP`}
+              </button>
+              <p className="text-[10px] text-slate-500 leading-relaxed">
+                {isArabic
+                  ? 'هتتحوّل لصفحة الدفع الآمنة. أول ما الدفع يتم، كود التفعيل بيظهر لك تلقائياً وتدخل بيه على طول.'
+                  : 'You will be sent to the secure payment page. As soon as payment completes, your activation code appears automatically.'}
+              </p>
+              <a href={planRequestUrl('subscribe', buying, who, isArabic)} target="_blank" rel="noopener noreferrer" className="text-[10px] text-slate-400 underline">
+                {isArabic ? 'أو اسأل على واتساب الأول' : 'Or ask on WhatsApp first'}
+              </a>
+            </div>
+          )}
+
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-[11px] text-slate-400 leading-relaxed">
             <p>
               {isArabic
-                ? 'الاشتراك والتجربة بيتمّوا عن طريق واتساب: بتبعت طلبك ونرد عليك بكود تفعيل. كود التجربة مدته ٣ أيام من لحظة تفعيله.'
-                : 'Subscription and trials go through WhatsApp: send your request and we reply with an activation code. A trial code lasts 3 days from activation.'}
+                ? 'الاشتراك بيتم بفودافون كاش والكود بيظهر تلقائياً بعد الدفع. التجربة المجانية بتطلبها من واتساب وكودها مدته ٣ أيام من لحظة تفعيله.'
+                : 'Subscribe with Vodafone Cash and your code appears automatically after payment. Free trials are requested on WhatsApp; a trial code lasts 3 days from activation.'}
             </p>
             {onGoToActivation && (
               <button
