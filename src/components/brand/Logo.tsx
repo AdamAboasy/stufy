@@ -290,14 +290,13 @@ export const Logo: React.FC<LogoProps> = ({
       {renderSymbol(currentHeight)}
       {showText && (
         <div className="flex flex-col justify-center min-w-0">
-          <div className="flex items-center gap-1 sm:gap-1.5 leading-none whitespace-nowrap">
-            <span className={`font-black text-[13px] sm:text-lg tracking-tight ${theme === 'light' ? 'text-slate-900' : 'text-slate-900'}`}>
-              Smart Study
-            </span>
-            <span className="font-black text-[13px] sm:text-lg text-slate-900">
-              Planner
-            </span>
-          </div>
+          {/* اسم المنتج عنصر واحد باتجاهه الصح، عشان يترتب مرة واحدة في العربي والإنجليزي */}
+          <span
+            dir="ltr"
+            className="font-black text-[13px] sm:text-lg tracking-tight text-slate-900 leading-none whitespace-nowrap"
+          >
+            Smart Study Planner
+          </span>
           <p className="text-[10px] sm:text-[11px] font-semibold text-slate-500 mt-1 leading-none whitespace-nowrap">
             {isArabic ? 'مخطط الدراسة الذكي' : 'AI Academic Planner'}
           </p>

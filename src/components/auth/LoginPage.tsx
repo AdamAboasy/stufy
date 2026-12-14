@@ -276,8 +276,8 @@ export const LoginPage: React.FC<LoginPageProps> = ({
     <div className="min-h-screen bg-white text-slate-800 flex flex-col justify-between p-4 sm:p-6 lg:p-8 relative overflow-hidden font-sans">
       
       {/* Background Decorative Auras */}
-      <div className="absolute -top-32 -right-32 w-[550px] h-[550px] bg-brand-blue/15 rounded-full blur-[110px] pointer-events-none" />
-      <div className="absolute -bottom-32 -left-32 w-[550px] h-[550px] bg-brand-blue/15 rounded-full blur-[110px] pointer-events-none" />
+      <div className="hidden sm:block absolute -top-32 -right-32 w-[550px] h-[550px] bg-brand-blue/15 rounded-full blur-[110px] pointer-events-none" />
+      <div className="hidden sm:block absolute -bottom-32 -left-32 w-[550px] h-[550px] bg-brand-blue/15 rounded-full blur-[110px] pointer-events-none" />
 
       {/* Top Bar */}
       <header className="max-w-5xl mx-auto w-full flex items-center justify-between py-2 border-b border-slate-200/60 pb-4">
@@ -293,18 +293,11 @@ export const LoginPage: React.FC<LoginPageProps> = ({
             </button>
           )}
 
-          <button
-            onClick={onGoToActivation}
-            className="min-h-[44px] inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-bold bg-slate-50 hover:bg-slate-200 text-slate-600 border border-slate-200 transition-colors"
-          >
-            <KeyRound aria-hidden="true" className="w-3.5 h-3.5" />
-            <span>{isArabic ? 'صفحة التفعيل' : 'Code Activation'}</span>
-          </button>
         </div>
       </header>
 
       {/* Main Login / Registration Card */}
-      <main className="max-w-md mx-auto w-full my-6">
+      <main className="max-w-md mx-auto w-full my-4">
         <div className="panel rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-lg relative">
           
           {/* Official Brand Identity Hero on Login Page */}
@@ -753,7 +746,17 @@ export const LoginPage: React.FC<LoginPageProps> = ({
           )}
 
         </div>
-      </main>
+      
+        <div className="mt-3 flex justify-center">
+          <button
+            onClick={onGoToActivation}
+            className="inline-flex items-center gap-1.5 min-h-[44px] px-3 text-xs font-bold text-slate-600 hover:text-brand-blue-dark"
+          >
+            <KeyRound aria-hidden="true" className="w-3.5 h-3.5" />
+            <span>{isArabic ? 'صفحة التفعيل' : 'Code Activation'}</span>
+          </button>
+        </div>
+</main>
 
       {/* Forgot Password Workflow Modal */}
       {showForgotModal && (
@@ -800,8 +803,8 @@ export const LoginPage: React.FC<LoginPageProps> = ({
       )}
 
       {/* Footer */}
-      <footer className="max-w-5xl mx-auto w-full text-center text-xs text-slate-500 py-2">
-        SSP
+      <footer className="max-w-5xl mx-auto w-full flex flex-col items-center gap-1 pt-1 pb-2">
+        <span className="text-xs text-slate-500">SSP</span>
       </footer>
 
     </div>
