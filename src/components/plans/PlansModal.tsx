@@ -7,6 +7,8 @@ import {
   daysLeft,
   effectivePlan,
   isExpired,
+  isUnlimited,
+  limitLabel,
   isTrial,
   planRequestUrl,
   type WhatsAppWho
@@ -80,7 +82,7 @@ export const PlansModal: React.FC<PlansModalProps> = ({ isArabic, onClose, stude
               return (
                 <div
                   key={plan.id}
-                  className={`p-4 rounded-2xl border space-y-3 ${
+                  className={`p-4 rounded-2xl border space-y-3 ${plan.id === 'Elite' ? 'sm:col-span-2 ' : ''}${
                     isCurrent ? 'border-brand-blue/60 bg-brand-blue/10' : 'border-slate-800 bg-slate-950'
                   }`}
                 >
@@ -93,12 +95,14 @@ export const PlansModal: React.FC<PlansModalProps> = ({ isArabic, onClose, stude
                     )}
                   </div>
                   <div className="text-2xl font-black text-white">
-                    {plan.maxSubjects}
-                    <span className="text-[11px] font-bold text-slate-400 mx-1">{isArabic ? 'مواد كحد أقصى' : 'subjects max'}</span>
+                    {limitLabel(plan.maxSubjects, isArabic)}
+                    {!isUnlimited(plan.maxSubjects) && (
+                      <span className="text-[11px] font-bold text-slate-400 mx-1">{isArabic ? 'مواد كحد أقصى' : 'subjects max'}</span>
+                    )}
                   </div>
                   <ul className="text-[11px] text-slate-300 space-y-1">
                     <li className="flex items-center gap-1.5"><Check className="w-3.5 h-3.5 text-emerald-400" />{isArabic ? 'خطة من كتاب الوزارة بدروسه وصفحاته' : 'Plan built from the ministry book'}</li>
-                    <li className="flex items-center gap-1.5"><Check className="w-3.5 h-3.5 text-emerald-400" />{isArabic ? 'تقدر تختار أقل من الحد' : 'Pick fewer if you like'}</li>
+                    <li className="flex items-center gap-1.5"><Check className="w-3.5 h-3.5 text-emerald-400" />{isUnlimited(plan.maxSubjects) ? (isArabic ? 'كل مواد سنتك، حتى الاختيارية، من غير أي حد' : 'Every subject of your year, optional ones too, no limits') : (isArabic ? 'تقدر تختار أقل من الحد' : 'Pick fewer if you like')}</li>
                   </ul>
                   {free ? (
                     <p className="text-[10px] text-slate-500">{isArabic ? 'متاحة من غير اشتراك.' : 'Available without a subscription.'}</p>

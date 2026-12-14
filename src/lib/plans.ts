@@ -11,7 +11,7 @@ export interface PlanInfo {
   id: SubscriptionPlan;
   nameAr: string;
   nameEn: string;
-  /** أقصى عدد مواد في الخطة (ممكن يختار أقل) */
+  /** أقصى عدد مواد في الخطة (ممكن يختار أقل). Infinity = من غير حد (Elite) */
   maxSubjects: number;
   taglineAr: string;
   taglineEn: string;
@@ -21,7 +21,8 @@ export const PLAN_CATALOG: PlanInfo[] = [
   { id: 'Free', nameAr: 'مجانية', nameEn: 'Free', maxSubjects: 2, taglineAr: 'جرّب التطبيق بمادتين', taglineEn: 'Try the app with two subjects' },
   { id: 'Basic', nameAr: 'Basic', nameEn: 'Basic', maxSubjects: 4, taglineAr: 'لحد ٤ مواد', taglineEn: 'Up to 4 subjects' },
   { id: 'Pro', nameAr: 'Pro', nameEn: 'Pro', maxSubjects: 6, taglineAr: 'لحد ٦ مواد', taglineEn: 'Up to 6 subjects' },
-  { id: 'Elite VIP', nameAr: 'Elite VIP', nameEn: 'Elite VIP', maxSubjects: 8, taglineAr: 'لحد ٨ مواد', taglineEn: 'Up to 8 subjects' }
+  { id: 'Elite VIP', nameAr: 'Elite VIP', nameEn: 'Elite VIP', maxSubjects: 8, taglineAr: 'لحد ٨ مواد', taglineEn: 'Up to 8 subjects' },
+  { id: 'Elite', nameAr: 'Elite', nameEn: 'Elite', maxSubjects: Infinity, taglineAr: 'كل المواد من غير حد', taglineEn: 'Every subject, no limit' }
 ];
 
 export const PAID_PLANS = PLAN_CATALOG.filter(p => p.id !== 'Free');
@@ -72,6 +73,12 @@ export const codeExpiry = (base: Date, durationMonths: number, durationDays?: nu
   return out;
 };
 
+export const isUnlimited = (limit: number): boolean => !Number.isFinite(limit);
+
+/** نص حد المواد للعرض: «4» أو «كل المواد» */
+export const limitLabel = (limit: number, isArabic: boolean): string =>
+  isUnlimited(limit) ? (isArabic ? 'كل المواد' : 'All subjects') : String(limit);
+
 /** قص قائمة المواد على حد الباقة (بنحافظ على الترتيب) */
 export const clampSubjects = (ids: string[], limit: number): string[] => ids.slice(0, Math.max(0, limit));
 
@@ -94,10 +101,10 @@ export const planRequestUrl = (kind: PlanRequestKind, plan: SubscriptionPlan, w:
   const p = planInfo(plan);
   const text = isArabic
     ? kind === 'trial'
-      ? `مرحباً، عايز كود تجربة مجانية ${TRIAL_DAYS} أيام لباقة ${p.nameAr} (لحد ${p.maxSubjects} مواد) في Smart Study Planner.${who(w, true)}`
-      : `مرحباً، عايز أشترك في باقة ${p.nameAr} (لحد ${p.maxSubjects} مواد) في Smart Study Planner.${who(w, true)}`
+      ? `مرحباً، عايز كود تجربة مجانية ${TRIAL_DAYS} أيام لباقة ${p.nameAr} (${limitLabel(p.maxSubjects, true) === 'كل المواد' ? 'كل المواد' : `لحد ${p.maxSubjects} مواد`}) في Smart Study Planner.${who(w, true)}`
+      : `مرحباً، عايز أشترك في باقة ${p.nameAr} (${isUnlimited(p.maxSubjects) ? 'كل المواد' : `لحد ${p.maxSubjects} مواد`}) في Smart Study Planner.${who(w, true)}`
     : kind === 'trial'
-    ? `Hello, I would like a ${TRIAL_DAYS}-day free trial code for the ${p.nameEn} plan (up to ${p.maxSubjects} subjects) in Smart Study Planner.${who(w, false)}`
-    : `Hello, I would like to subscribe to the ${p.nameEn} plan (up to ${p.maxSubjects} subjects) in Smart Study Planner.${who(w, false)}`;
+    ? `Hello, I would like a ${TRIAL_DAYS}-day free trial code for the ${p.nameEn} plan (${isUnlimited(p.maxSubjects) ? 'all subjects' : `up to ${p.maxSubjects} subjects`}) in Smart Study Planner.${who(w, false)}`
+    : `Hello, I would like to subscribe to the ${p.nameEn} plan (${isUnlimited(p.maxSubjects) ? 'all subjects' : `up to ${p.maxSubjects} subjects`}) in Smart Study Planner.${who(w, false)}`;
   return `https://wa.me/${SUPPORT_WHATSAPP}?text=${encodeURIComponent(text)}`;
 };

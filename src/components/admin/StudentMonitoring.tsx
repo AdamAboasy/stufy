@@ -165,6 +165,8 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
 
   const getPlanBadge = (plan: SubscriptionPlan) => {
     switch (plan) {
+      case 'Elite':
+        return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-black bg-amber-950 text-amber-300 border border-amber-500/40">💎 Elite</span>;
       case 'Elite VIP':
         return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-black bg-purple-950 text-purple-300 border border-purple-500/40">👑 Elite VIP</span>;
       case 'Pro':
@@ -261,6 +263,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
             >
               <option value="ALL">{isArabic ? 'جميع الباقات (All Plans)' : 'All Subscription Plans'}</option>
               <option value="Elite VIP">👑 Elite VIP</option>
+              <option value="Elite">💎 Elite</option>
               <option value="Pro">⚡ Pro</option>
               <option value="Basic">Basic</option>
               <option value="Free">Free Trial</option>

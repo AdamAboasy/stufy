@@ -4,7 +4,7 @@ export type UserRole = 'SUPER_ADMIN' | 'STUDENT' | 'STUDENT_ADMIN';
 
 export type Gender = 'male' | 'female';
 
-export type SubscriptionPlan = 'Free' | 'Basic' | 'Pro' | 'Elite VIP';
+export type SubscriptionPlan = 'Free' | 'Basic' | 'Pro' | 'Elite VIP' | 'Elite';
 export type AccountStatus = 'Active' | 'Suspended' | 'Expired' | 'Pending';
 
 export interface RegisteredDevice {

@@ -61,7 +61,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
   const handleGenerate = (e: React.FormEvent) => {
     e.preventDefault();
 
-    const planPrefix = selectedPlan === 'Elite VIP' ? 'ELITE' : selectedPlan.toUpperCase().replace(/\s+/g, '');
+    const planPrefix = selectedPlan === 'Elite VIP' || selectedPlan === 'Elite' ? 'ELITE' : selectedPlan.toUpperCase().replace(/\s+/g, '');
     const prefix = customPrefix.trim() ? customPrefix.trim().toUpperCase() : `SSP-${planPrefix}`;
     const year = new Date().getFullYear();
     const codeString = generateActivationCodeString(prefix, year);
@@ -218,7 +218,8 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
             <option value="Free">Free Trial</option>
             <option value="Basic">Basic</option>
             <option value="Pro">Pro</option>
-            <option value="Elite VIP">Elite VIP</option>
+            <option value="Elite VIP">Elite VIP (8 مواد)</option>
+            <option value="Elite">Elite (كل المواد)</option>
           </select>
         </div>
       </div>
@@ -275,7 +276,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                       {/* Plan & Duration */}
                       <td className="py-4 px-4">
                         <span className={`px-2 py-0.5 rounded text-[10px] font-black ${
-                          code.plan === 'Elite VIP' ? 'bg-purple-950 text-purple-300 border border-purple-500/40' :
+                          (code.plan === 'Elite VIP' || code.plan === 'Elite') ? 'bg-purple-950 text-purple-300 border border-purple-500/40' :
                           code.plan === 'Pro' ? 'bg-blue-950 text-brand-blue-electric border border-brand-blue/40' :
                           'bg-slate-800 text-slate-300'
                         }`}>
@@ -387,7 +388,8 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                   <option value="Free">Free Trial</option>
                   <option value="Basic">Basic Plan</option>
                   <option value="Pro">Pro Plan (موصى به)</option>
-                  <option value="Elite VIP">Elite VIP</option>
+                  <option value="Elite VIP">Elite VIP (8 مواد)</option>
+                  <option value="Elite">Elite (كل المواد)</option>
                 </select>
               </div>
 

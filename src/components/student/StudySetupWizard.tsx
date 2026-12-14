@@ -1,5 +1,5 @@
 import { clampDailyHours, formatHours } from '../../lib/studyHours';
-import { clampSubjects, effectivePlan, subjectLimit } from '../../lib/plans';
+import { clampSubjects, effectivePlan, isUnlimited, limitLabel, subjectLimit } from '../../lib/plans';
 import { PlansModal } from '../plans/PlansModal';
 import React, { useMemo, useState } from 'react';
 import { GeneratedPlan, Student, StudyProfile } from '../../types';
@@ -419,13 +419,17 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                   <span className="text-[11px] font-bold text-slate-200 flex items-center gap-1.5">
                     <BookOpen className="w-3.5 h-3.5 text-brand-blue-electric" />
                     {isArabic ? 'المواد اللي هتذاكرها' : 'Subjects to study'}
-                    <span className="mx-1 font-mono text-slate-400">{selectedSubjects.length}/{planLimit}</span>
+                    <span className="mx-1 font-mono text-slate-400">{selectedSubjects.length}/{isUnlimited(planLimit) ? '∞' : planLimit}</span>
                   </span>
                   <p className="text-[10px] text-slate-500 leading-relaxed">
                     {isArabic
-                      ? `باقتك ${effectivePlan(student)}: لحد ${planLimit} مواد. تقدر تختار أقل.`
+                      ? isUnlimited(planLimit)
+                        ? `باقتك ${effectivePlan(student)}: ${limitLabel(planLimit, true)} من غير حد.`
+                        : `باقتك ${effectivePlan(student)}: لحد ${planLimit} مواد. تقدر تختار أقل.`
+                      : isUnlimited(planLimit)
+                      ? `Your ${effectivePlan(student)} plan: no subject limit.`
                       : `Your ${effectivePlan(student)} plan: up to ${planLimit} subjects. You can pick fewer.`}
-                    {defaultCount > planLimit && (
+                    {!isUnlimited(planLimit) && defaultCount > planLimit && (
                       <button type="button" onClick={() => setPlansReason(isArabic ? 'منهج سنتك فيه مواد أكتر من حد باقتك.' : 'Your year has more subjects than your plan allows.')} className="mx-1 underline text-brand-blue-electric">
                         {isArabic ? 'شوف الباقات' : 'See plans'}
                       </button>
