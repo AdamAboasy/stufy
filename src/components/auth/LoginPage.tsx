@@ -2,7 +2,6 @@ import { passwordIssue, passwordIssueMessage } from '../../lib/passwordPolicy';
 import { clampDailyHours, DEFAULT_DAILY_HOURS, formatHours, hoursHint, STUDY_HOUR_OPTIONS } from '../../lib/studyHours';
 import React, { useState } from 'react';
 import { Logo } from '../brand/Logo';
-import { WhatsAppButton } from '../whatsapp/WhatsAppButton';
 import { UserRole, GeneratedActivationCode, Gender, AcademicPath } from '../../types';
 import { ACADEMIC_STAGES } from '../../data/academicStages';
 import {
@@ -631,6 +630,21 @@ export const LoginPage: React.FC<LoginPageProps> = ({
               </div>
             </div>
 
+            {/* الباقات: اختار وابعت طلبك، وبعدها اكتب الكود اللي هيوصلك في الخانة اللي تحت */}
+            {role === 'STUDENT' && studentAuthMode === 'register' && (
+              <div className="pt-2 space-y-3" id="plans">
+                <div>
+                  <h2 className="text-sm font-black text-white">{isArabic ? 'الباقات' : 'Plans'}</h2>
+                  <p className="text-xs text-slate-400 mt-1">
+                    {isArabic
+                      ? 'معندكش كود؟ اختار باقتك ومدتها وابعت طلبك على واتساب، وبعدها اكتب الكود اللي هيوصلك تحت.'
+                      : 'No code yet? Pick a plan and length, send your request on WhatsApp, then enter the code you receive below.'}
+                  </p>
+                </div>
+                <PlansSection isArabic={isArabic} />
+              </div>
+            )}
+
             {/* Field 4: Activation Code (Student Register Mode Only) */}
             {role === 'STUDENT' && studentAuthMode === 'register' && (
               <div className="p-3 rounded-2xl bg-brand-blue/10 border border-brand-blue/30 space-y-2">
@@ -696,24 +710,18 @@ export const LoginPage: React.FC<LoginPageProps> = ({
             </button>
           </form>
 
-          {/* WhatsApp Direct Help */}
-          <div className="mt-5 pt-4 border-t border-slate-800/80 text-center">
-            <p className="text-xs text-slate-400 mb-2.5">
-              {isArabic ? 'معندكش كود تفعيل؟ تواصل معانا على واتساب فوراً' : "Don't have an activation code? Contact us on WhatsApp"}
-            </p>
-            <WhatsAppButton isArabic={isArabic} variant="pill" customClass="w-full justify-center" />
-          </div>
-
-          {/* الباقات: اختار وابعت طلبك على طول */}
-          <div className="mt-5 pt-4 border-t border-slate-800/80 space-y-3" id="plans">
-            <div>
-              <h2 className="text-sm font-black text-white">{isArabic ? 'الباقات' : 'Plans'}</h2>
-              <p className="text-xs text-slate-400 mt-1">
-                {isArabic ? 'اختار باقتك ومدتها وابعت طلبك على واتساب.' : 'Pick your plan and length, then send your request on WhatsApp.'}
-              </p>
+          {/* الباقات للزائر في تسجيل الدخول (في التسجيل بتظهر قبل خانة الكود) */}
+          {!(role === 'STUDENT' && studentAuthMode === 'register') && role === 'STUDENT' && (
+            <div className="mt-5 pt-4 border-t border-slate-800/80 space-y-3" id="plans">
+              <div>
+                <h2 className="text-sm font-black text-white">{isArabic ? 'الباقات' : 'Plans'}</h2>
+                <p className="text-xs text-slate-400 mt-1">
+                  {isArabic ? 'اختار باقتك ومدتها وابعت طلبك على واتساب.' : 'Pick your plan and length, then send your request on WhatsApp.'}
+                </p>
+              </div>
+              <PlansSection isArabic={isArabic} />
             </div>
-            <PlansSection isArabic={isArabic} />
-          </div>
+          )}
 
         </div>
       </main>
