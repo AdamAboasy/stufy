@@ -35,7 +35,7 @@ export const InstallPrompt: React.FC<{ isArabic: boolean }> = ({ isArabic }) => 
 
   return (
     <>
-      <div className="layer-banner mx-auto mb-3 w-[calc(100%-1.5rem)] max-w-md flex items-center gap-3 rounded-2xl border border-slate-300 bg-slate-50/95 px-4 py-3 shadow-sm">
+      <div className="layer-banner mx-auto mb-3 w-[calc(100%-1.5rem)] max-w-md flex items-center gap-3 rounded-2xl border border-slate-300 bg-slate-50/95 px-4 py-3 shadow-sm lg:hidden">
         <Download aria-hidden="true" className="w-5 h-5 text-brand-blue-dark shrink-0" />
         <span className="text-xs font-semibold text-slate-700">
           {isArabic ? 'ثبّت التطبيق على جهازك' : 'Install the app on your device'}
