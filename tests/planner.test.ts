@@ -31,7 +31,7 @@ test('a single session is never longer than 90 minutes (except mock exam)', () =
 
 test('every lesson is scheduled when time is enough', () => {
   const { curriculum, plan: p } = plan('prep-1', { languageTrack: 'arabic', system: 'general', secondLanguage: 'french' }, 2, 1);
-  const lessons = curriculum.subjects.reduce((n, s) => n + s.chapters.reduce((m, c) => m + c.lessons, 0), 0);
+  const lessons = curriculum.subjects.filter(s => !s.optionalByDefault).reduce((n, s) => n + s.chapters.reduce((m, c) => m + c.lessons, 0), 0);
   assert.equal(p.sessions.filter(s => s.kind === 'study').length, lessons);
   assert.equal(p.unscheduledLessons, 0);
 });
@@ -121,4 +121,16 @@ test('recommendDailyHours: advice follows start point, and confirms good hours',
   // مفيش أيام
   assert.equal(recommendDailyHours(cur, ids, '2026-12-20', 2, [], '2026-12-20').verdict, 'no-days');
   assert.match(scratch.messageAr, /[؀-ۿ]/);
+});
+
+test('optional subjects stay out of the plan unless chosen explicitly', () => {
+  const curriculum = buildPathCurriculum({ stageId: 'prep-2', path: { system: 'general', languageTrack: 'arabic' } })!;
+  const base = { curriculum, examDate, dailyHours: 3, revisionRounds: 1, startDate };
+  const study = (p: any) => p.sessions.filter((s: any) => s.kind === 'study').length;
+  const core = curriculum.subjects.filter(s => !s.optionalByDefault);
+  const coreLessons = core.reduce((n, s) => n + s.chapters.reduce((m, c) => m + c.lessons, 0), 0);
+  assert.equal(study(buildCurriculumPlan(base)), coreLessons);
+  const withReligion = buildCurriculumPlan({ ...base, subjectIds: [...core.map(s => s.id), 'religion-islamic'] });
+  const rel = curriculum.subjects.find(s => s.id === 'religion-islamic')!;
+  assert.equal(study(withReligion), coreLessons + rel.chapters.reduce((m, c) => m + c.lessons, 0));
 });

@@ -12,6 +12,7 @@ type Variant = 'ar' | 'en' | 'fr' | 'any';
 
 /** مواد لغة تدريسها واحدة للكل (مش بتتفرّق بين عربي ولغات) */
 const SHARED_LANGUAGE = new Set([
+  'religion-islamic', 'religion-christian', 'media', 'theatre', 'library', 'industry-skills', 'agri-skills', 'philosophy',
   'arabic', 'english', 'social', 'history', 'geography', 'psychology',
   'second-english', 'second-french', 'second-german', 'second-italian', 'second-spanish', 'second-chinese'
 ]);
@@ -162,6 +163,50 @@ export const applyAzhar = (subjects: CurriculumSubject[], stageId: string, path:
   if (m) {
     const fiqh = make('fiqh', `fiqh-${m}`, `الفقه ${MADHHAB_AR[m]}`, `Fiqh (${m})`);
     if (fiqh) out.push(fiqh);
+  }
+  return out;
+};
+
+/**
+ * مواد إضافية من فهرس الوزارة (دين، حاسب، أنشطة…). بتتضاف لو الوزارة نشرت كتاب لها في المرحلة دي.
+ * optional=true: بتظهر في اختيار المواد لكن مش مفعّلة تلقائياً.
+ */
+export const EXTRA_SUBJECTS: { id: string; nameAr: string; name: string; optional: boolean; minutes?: number }[] = [
+  { id: 'arabic-grammar', nameAr: 'القواعد الأساسية للنحو والصرف', name: 'Arabic Grammar', optional: false },
+  { id: 'philosophy', nameAr: 'الفلسفة والمنطق', name: 'Philosophy & Logic', optional: false },
+  { id: 'citizenship', nameAr: 'المواطنة وحقوق الإنسان', name: 'Citizenship & Human Rights', optional: true },
+  { id: 'national-ed', nameAr: 'التربية الوطنية', name: 'National Education', optional: true },
+  { id: 'financial-literacy', nameAr: 'الثقافة المالية', name: 'Financial Literacy', optional: true },
+  { id: 'ict', nameAr: 'الكمبيوتر وتكنولوجيا المعلومات', name: 'Computer & ICT', optional: true },
+  { id: 'religion-islamic', nameAr: 'التربية الدينية الإسلامية', name: 'Islamic Religious Education', optional: true },
+  { id: 'religion-christian', nameAr: 'التربية الدينية المسيحية', name: 'Christian Religious Education', optional: true },
+  { id: 'media', nameAr: 'الإعلام التربوي', name: 'Educational Media', optional: true },
+  { id: 'theatre', nameAr: 'التربية المسرحية', name: 'Theatre Education', optional: true },
+  { id: 'library', nameAr: 'المكتبات ومهارات البحث', name: 'Libraries & Research Skills', optional: true },
+  { id: 'industry-skills', nameAr: 'مهارات الصناعة وريادة الأعمال', name: 'Industrial Skills & Entrepreneurship', optional: true },
+  { id: 'agri-skills', nameAr: 'مهارات الزراعة وريادة الأعمال', name: 'Agricultural Skills & Entrepreneurship', optional: true }
+];
+
+export const addExtraSubjects = (
+  subjects: CurriculumSubject[],
+  stageId: string,
+  path: Partial<AcademicPath>
+): CurriculumSubject[] => {
+  if (path.system === 'azhar') return subjects;
+  const sys = path.system === 'baccalaureate' ? 'b' : 'g';
+  const out = subjects.slice();
+  for (const x of EXTRA_SUBJECTS) {
+    if (out.some(s => s.id === x.id)) continue;
+    const book =
+      findMinistryBook(sys, stageId, x.id, path) ||
+      (sys === 'b' ? findMinistryBook('g', stageId, x.id, path) : undefined);
+    if (!book) continue;
+    const sub = subjectFromBook(
+      { id: x.id, name: x.name, nameAr: x.nameAr, minutesPerLesson: x.minutes ?? 40, chapters: [] },
+      stageId,
+      book
+    );
+    out.push(x.optional ? { ...sub, optionalByDefault: true } : sub);
   }
   return out;
 };
