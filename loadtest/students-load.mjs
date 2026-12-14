@@ -286,8 +286,9 @@ async function main() {
         const t0 = hr();
         const snap = await getDocs(collection(adminDb, 'students'));
         const dt = hr() - t0;
-        if (snap.size !== target) {
-          throw new Error(`expected ${target} docs, got ${snap.size}`);
+        // المسجّلين الجداد (load-reg-*) بيضيفوا فوق المزروع — العدد أقل حد
+        if (snap.size < target) {
+          throw new Error(`expected >= ${target} docs, got ${snap.size}`);
         }
         return dt;
       });

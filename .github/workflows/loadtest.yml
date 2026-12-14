@@ -45,7 +45,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if grep -q "LOADTEST_RESULT::" loadtest-run.log 2>/dev/null; then
+          if grep -q '"ok":true' loadtest-run.log 2>/dev/null; then
             conclusion=success
           else
             conclusion=failure
