@@ -8,6 +8,8 @@ import { buildPathCurriculum } from '../../data/pathCurriculum';
 import { StudentSettings } from './StudentSettings';
 import { MinistryLinks } from './MinistryLinks';
 import { TodayScreen } from './TodayScreen';
+import { PlanScreen } from './PlanScreen';
+import { CurriculumScreen } from './CurriculumScreen';
 import { buildTodayNote } from '../../lib/todayNote';
 import { WeekRhythm } from './WeekRhythm';
 import { overdueSessions, rescheduleOverdue } from '../../lib/reschedule';
@@ -186,11 +188,6 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
 
   /* ---------- small UI helpers ---------- */
 
-  const kindStyles = (kind: StudySession['kind']) => {
-    if (kind === 'revision') return { bg: 'bg-blue-50/60', text: 'text-blue-700', border: 'border-blue-300/30', labelAr: 'مراجعة', labelEn: 'Revision' };
-    if (kind === 'mock') return { bg: 'bg-emerald-50/60', text: 'text-emerald-700', border: 'border-emerald-300/30', labelAr: 'امتحان تجريبي', labelEn: 'Mock exam' };
-    return { bg: 'bg-brand-blue/15', text: 'text-brand-blue-dark', border: 'border-brand-blue/30', labelAr: 'مذاكرة', labelEn: 'Study' };
-  };
 
   const navItems: { key: SubTab; labelAr: string; labelEn: string; icon: React.ReactNode }[] = [
     { key: 'home', labelAr: 'الرئيسية', labelEn: 'Home', icon: <Home aria-hidden="true" className="w-5 h-5" /> },
@@ -357,257 +354,25 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
 
         {/* ---------- PLAN ---------- */}
         {activeSubTab === 'plan' && (
-          <div className="space-y-4">
-            {plan && (plan.warningAr || plan.warningEn) && (
-              <div className="rounded-2xl border border-amber-300/30 bg-amber-50/30 px-4 py-3 text-xs text-amber-800 font-semibold">
-                {isArabic ? plan.warningAr : plan.warningEn}
-              </div>
-            )}
-            {!plan ? (
-              <div className="panel rounded-3xl border border-slate-200 p-8 text-center space-y-3">
-                <Calendar aria-hidden="true" className="w-10 h-10 text-slate-600 mx-auto" />
-                <p className="text-sm text-slate-600 font-bold">{isArabic ? 'لسه ما اتظبطش جدولك' : 'No schedule yet'}</p>
-                <button
-                  onClick={() => setShowBuilder(true)}
-                  className="px-5 py-2.5 rounded-xl bg-brand-blue text-white text-xs font-bold"
-                >
-                  {isArabic ? 'اختار سنتك وابدأ' : 'Pick your year & start'}
-                </button>
-              </div>
-            ) : (
-              <>
-                {/* Plan header */}
-                <div className="panel rounded-3xl border border-slate-200 p-5 space-y-4">
-                  <div className="flex items-start justify-between gap-3">
-                    <div className="min-w-0">
-                      <h2 className="text-sm sm:text-base font-bold text-slate-900 truncate">{plan.bookTitle}</h2>
-                      <p className="text-[11px] text-slate-500 mt-0.5">
-                        {plan.subject} • {plan.chapters.length} {isArabic ? 'باب' : 'topics'} •{' '}
-                        {plan.dailyMinutes / 60} {isArabic ? 'ساعة/يوم' : 'h/day'}
-                      </p>
-                    </div>
-                    <button
-                      onClick={handleDeletePlan}
-                      className="p-2 rounded-xl bg-red-50/60 text-red-700 border border-red-300/30 shrink-0"
-                      aria-label={isArabic ? 'حذف الخطة' : 'Delete plan'}
-                      title={isArabic ? 'حذف الخطة' : 'Delete plan'}
-                    >
-                      <Trash2 aria-hidden="true" className="w-4 h-4" />
-                    </button>
-                  </div>
-
-                  <div>
-                    <div className="flex justify-between text-[11px] mb-1">
-                      <span className="text-slate-500">{isArabic ? 'تقدم الخطة' : 'Plan progress'}</span>
-                      <span className="font-bold text-brand-blue-dark">{overallPlanProgress}%</span>
-                    </div>
-                    <div className="w-full bg-slate-100 h-2.5 rounded-full overflow-hidden">
-                      <div
-                        className="bg-gradient-to-r from-brand-blue to-emerald-400 h-full transition-all duration-500"
-                        style={{ width: `${overallPlanProgress}%` }}
-                      />
-                    </div>
-                  </div>
-
-                  <div className="grid grid-cols-3 gap-2 text-center">
-                    <div className="p-2.5 rounded-xl bg-slate-50 border border-slate-200">
-                      <div className="text-[10px] text-slate-500">{isArabic ? 'البداية' : 'Start'}</div>
-                      <div className="text-[11px] font-bold text-slate-900 font-mono">{plan.startDate.slice(5)}</div>
-                    </div>
-                    <div className="p-2.5 rounded-xl bg-slate-50 border border-slate-200">
-                      <div className="text-[10px] text-slate-500">{isArabic ? 'نهاية القراءة' : 'First pass'}</div>
-                      <div className="text-[11px] font-bold text-slate-900 font-mono">{plan.firstPassEndDate.slice(5)}</div>
-                    </div>
-                    <div className="p-2.5 rounded-xl bg-slate-50 border border-slate-200">
-                      <div className="text-[10px] text-slate-500">{isArabic ? 'الامتحان' : 'Exam'}</div>
-                      <div className="text-[11px] font-bold text-blue-700 font-mono">{plan.examDate.slice(5)}</div>
-                    </div>
-                  </div>
-                </div>
-
-                {/* Revision rounds */}
-                {plan.rounds.length > 0 && (
-                  <div className="panel rounded-3xl border border-slate-200 p-5 space-y-3">
-                    <h3 className="text-sm font-bold text-slate-900 flex items-center gap-2">
-                      <RefreshCw aria-hidden="true" className="w-4 h-4 text-brand-blue-dark" />
-                      {isArabic ? 'جولات المراجعة' : 'Revision rounds'}
-                    </h3>
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
-                      {plan.rounds.map(r => (
-                        <div key={r.id} className="p-3 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5">
-                          <div className="flex items-center justify-between">
-                            <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-brand-blue/20 text-brand-blue-dark border border-brand-blue/30">
-                              {isArabic ? `جولة ${r.roundNumber}` : `Round ${r.roundNumber}`}
-                            </span>
-                            <span className="text-[10px] text-slate-500 font-mono">{r.status}</span>
-                          </div>
-                          <h4 className="text-[11px] font-bold text-slate-900 leading-snug">{isArabic ? r.titleAr : r.title}</h4>
-                          <div className="text-[10px] text-slate-500 font-mono">{r.startDate} → {r.targetDate}</div>
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-                )}
-
-                {/* Full schedule grouped by date */}
-                <div className="panel rounded-3xl border border-slate-200 p-5 space-y-3">
-                  <h3 className="text-sm font-bold text-slate-900">{isArabic ? 'جدول المذاكرة كامل' : 'Full schedule'}</h3>
-                  <div className="space-y-2 max-h-[26rem] overflow-y-auto pr-1">
-                    {plan.sessions.map(session => {
-                      const st = kindStyles(session.kind);
-                      return (
-                        <div
-                          key={session.id}
-                          onClick={() => handleToggleSession(session)}
-                          className={`p-2.5 rounded-xl border cursor-pointer flex items-center gap-2.5 ${
-                            session.isCompleted ? 'bg-slate-50/40 border-emerald-300/25' : 'bg-slate-50 border-slate-200'
-                          }`}
-                        >
-                          <div className={`w-4 h-4 rounded-md flex items-center justify-center shrink-0 ${
-                            session.isCompleted ? 'bg-emerald-500' : 'border-2 border-slate-300'
-                          }`}>
-                            {session.isCompleted && <CheckCircle aria-hidden="true" className="w-3 h-3 text-slate-900" />}
-                          </div>
-                          <div className="min-w-0 flex-1">
-                            <div className={`text-[11px] font-semibold truncate ${session.isCompleted ? 'text-slate-500 line-through' : 'text-slate-700'}`}>
-                              {isArabic ? session.titleAr : session.title}
-                            </div>
-                            <div className="flex items-center gap-1.5 text-[10px] text-slate-500 mt-0.5">
-                              <span className={`px-1 rounded ${st.bg} ${st.text}`}>{isArabic ? st.labelAr : st.labelEn}</span>
-                              <span className="font-mono">{session.date}</span>
-                              <span>• {session.durationMinutes}m</span>
-                            </div>
-                          </div>
-                        </div>
-                      );
-                    })}
-                  </div>
-                </div>
-              </>
-            )}
-          </div>
+          <PlanScreen
+            plan={plan}
+            isArabic={isArabic}
+            progress={overallPlanProgress}
+            onDelete={handleDeletePlan}
+            onToggleSession={handleToggleSession}
+            onRebuild={() => setShowBuilder(true)}
+          />
         )}
 
         {/* ---------- CURRICULUM (منهج سنتي) ---------- */}
         {activeSubTab === 'curriculum' && (
-          <div className="space-y-4">
-            <div className="flex items-center justify-between gap-2">
-              <h2 className="text-sm sm:text-base font-bold text-slate-900 flex items-center gap-2">
-                <Library aria-hidden="true" className="w-5 h-5 text-brand-blue-dark" />
-                {isArabic ? 'منهج سنتي' : 'My curriculum'}
-              </h2>
-              <button
-                onClick={() => setShowBuilder(true)}
-                className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 text-slate-700 text-[11px] font-bold"
-              >
-                <RefreshCw aria-hidden="true" className="w-4 h-4" />
-                {isArabic ? 'إعادة ضبط الجدول' : 'Rebuild schedule'}
-              </button>
-            </div>
-
-            {!curriculum ? (
-              <div className="panel rounded-3xl border border-slate-200 p-8 text-center space-y-3">
-                <GraduationCap aria-hidden="true" className="w-10 h-10 text-slate-600 mx-auto" />
-                <p className="text-xs text-slate-500">
-                  {isArabic ? 'اختار سنتك الدراسية عشان نحمّل منهجك.' : 'Pick your academic year to load your curriculum.'}
-                </p>
-                <button
-                  onClick={() => setShowBuilder(true)}
-                  className="px-5 py-2.5 rounded-xl bg-brand-blue text-white text-xs font-bold"
-                >
-                  {isArabic ? 'اختار سنتي' : 'Pick my year'}
-                </button>
-              </div>
-            ) : (
-              <>
-                <div className="panel rounded-3xl border border-slate-200 p-4 space-y-2">
-                  <div className="flex flex-wrap items-center gap-2">
-                    <span className="text-xs font-black text-slate-900">
-                      {isArabic ? curriculum.labelAr : curriculum.labelEn}
-                    </span>
-                    <span className="text-[10px] px-2 py-0.5 rounded-full bg-brand-blue/20 text-brand-blue-dark border border-brand-blue/30 font-bold">
-                      {curriculum.subjects.length} {isArabic ? 'مواد' : 'subjects'}
-                    </span>
-                    <span className="text-[10px] px-2 py-0.5 rounded-full bg-slate-50 text-slate-600 border border-slate-300 font-bold">
-                      {curriculum.subjects.reduce((sum, sub) => sum + sub.chapters.length, 0)}{' '}
-                      {isArabic ? 'باب' : 'topics'}
-                    </span>
-                    {student.academicPath?.languageTrack === 'languages' && (
-                      <span className="text-[10px] px-2 py-0.5 rounded-full bg-slate-50 text-slate-600 border border-slate-300 font-bold">
-                        {isArabic ? 'المواد العلمية بالإنجليزي' : 'Science subjects in English'}
-                      </span>
-                    )}
-                  </div>
-                  {(curriculum.sourceNoteAr || curriculum.sourceNoteEn) && (
-                    <p className="text-[10px] text-slate-500 leading-relaxed">
-                      {isArabic ? curriculum.sourceNoteAr : curriculum.sourceNoteEn}
-                    </p>
-                  )}
-                  {student.studyProfile?.routineNotes && (
-                    <p className="text-[11px] text-slate-500 leading-relaxed">
-                      {isArabic ? 'طريقة مذاكرتك: ' : 'Your routine: '}
-                      {student.studyProfile.routineNotes}
-                    </p>
-                  )}
-                </div>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                  {curriculum.subjects.map(subject => {
-                    const chosen = !student.studyProfile?.subjectIds?.length
-                      ? true
-                      : student.studyProfile.subjectIds.includes(subject.id);
-                    const subjectSessions = plan?.sessions.filter(
-                      sess => sess.titleAr.startsWith(subject.nameAr) || sess.title.startsWith(subject.name)
-                    ) || [];
-                    const done = subjectSessions.filter(x => x.isCompleted).length;
-                    return (
-                      <div
-                        key={subject.id}
-                        className={`panel rounded-2xl border p-4 space-y-2.5 ${
-                          chosen ? 'border-slate-200' : 'border-slate-200/50 opacity-60'
-                        }`}
-                      >
-                        <div className="flex items-start justify-between gap-2">
-                          <h3 className="text-xs font-bold text-slate-900">
-                            {isArabic ? subject.nameAr : subject.name}
-                          </h3>
-                          <span className="text-[10px] text-slate-500 font-mono shrink-0">
-                            {subject.chapters.length} {isArabic ? 'باب' : 'topics'}
-                          </span>
-                        </div>
-                        <div className="flex flex-wrap gap-1">
-                          {subject.chapters.map(chapter => {
-                            const chapterSessions = subjectSessions.filter(
-                              sess => sess.chapterTitleAr === chapter.titleAr
-                            );
-                            const chapterDone =
-                              chapterSessions.length > 0 && chapterSessions.every(x => x.isCompleted);
-                            return (
-                              <span
-                                key={chapter.id}
-                                className={`px-2 py-0.5 rounded-md text-[10px] border ${
-                                  chapterDone
-                                    ? 'bg-emerald-50/60 text-emerald-700 border-emerald-300/30'
-                                    : 'bg-slate-50 text-slate-600 border-slate-200'
-                                }`}
-                              >
-                                {isArabic ? chapter.titleAr : chapter.titleEn}
-                              </span>
-                            );
-                          })}
-                        </div>
-                        {subjectSessions.length > 0 && (
-                          <div className="text-[10px] text-slate-500 font-mono">
-                            {done}/{subjectSessions.length} {isArabic ? 'جلسة مكتملة' : 'sessions done'}
-                          </div>
-                        )}
-                      </div>
-                    );
-                  })}
-                </div>
-              </>
-            )}
-          </div>
+          <CurriculumScreen
+            curriculum={curriculum}
+            student={activeStudent}
+            plan={plan}
+            isArabic={isArabic}
+            onRebuild={() => setShowBuilder(true)}
+          />
         )}
 
         {/* ---------- EXAM ---------- */}

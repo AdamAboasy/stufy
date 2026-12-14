@@ -1,0 +1,179 @@
+import React from 'react';
+import type { GeneratedPlan, StudySession } from '../../types';
+import { Calendar, CheckCircle, RefreshCw, Trash2 } from 'lucide-react';
+import { kindStyles } from '../../lib/sessionKind';
+import { formatDateAr } from '../../lib/planEngine';
+
+interface PlanScreenProps {
+  plan: GeneratedPlan | null;
+  isArabic: boolean;
+  progress: number;
+  onDelete: () => void;
+  onToggleSession: (session: StudySession) => void;
+  onRebuild: () => void;
+}
+
+/** جدول المذاكرة كامل: قائمة يوم بيوم على الموبايل، مش جدول بيتسحب أفقي */
+export const PlanScreen: React.FC<PlanScreenProps> = ({ plan, isArabic, progress, onDelete, onToggleSession, onRebuild }) => {
+  const days = plan
+    ? Array.from(new Set(plan.sessions.map(s => s.date))).sort()
+    : [];
+  return (
+          <div className="space-y-4">
+            {plan && (plan.warningAr || plan.warningEn) && (
+              <div className="rounded-2xl border border-amber-300/30 bg-amber-50/30 px-4 py-3 text-xs text-amber-800 font-semibold">
+                {isArabic ? plan.warningAr : plan.warningEn}
+              </div>
+            )}
+            {!plan ? (
+              <div className="panel rounded-3xl border border-slate-200 p-8 text-center space-y-3">
+                <Calendar aria-hidden="true" className="w-10 h-10 text-slate-600 mx-auto" />
+                <p className="text-sm text-slate-600 font-bold">{isArabic ? 'لسه ما اتظبطش جدولك' : 'No schedule yet'}</p>
+                <button
+                  onClick={() => onRebuild()}
+                  className="px-5 py-2.5 rounded-xl bg-brand-blue text-white text-xs font-bold"
+                >
+                  {isArabic ? 'اختار سنتك وابدأ' : 'Pick your year & start'}
+                </button>
+              </div>
+            ) : (
+              <>
+                {/* Plan header */}
+                <div className="panel rounded-3xl border border-slate-200 p-5 space-y-4">
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="min-w-0">
+                      <h2 className="text-sm sm:text-base font-bold text-slate-900 truncate">{plan.bookTitle}</h2>
+                      <p className="text-[11px] text-slate-500 mt-0.5">
+                        {plan.subject} • {plan.chapters.length} {isArabic ? 'باب' : 'topics'} •{' '}
+                        {plan.dailyMinutes / 60} {isArabic ? 'ساعة/يوم' : 'h/day'}
+                      </p>
+                    </div>
+                    <button
+                      onClick={onDelete}
+                      className="p-2 rounded-xl bg-red-50/60 text-red-700 border border-red-300/30 shrink-0"
+                      aria-label={isArabic ? 'حذف الخطة' : 'Delete plan'}
+                      title={isArabic ? 'حذف الخطة' : 'Delete plan'}
+                    >
+                      <Trash2 aria-hidden="true" className="w-4 h-4" />
+                    </button>
+                  </div>
+
+                  <div>
+                    <div className="flex justify-between text-[11px] mb-1">
+                      <span className="text-slate-500">{isArabic ? 'تقدم الخطة' : 'Plan progress'}</span>
+                      <span className="font-bold text-brand-blue-dark">{progress}%</span>
+                    </div>
+                    <div className="w-full bg-slate-100 h-2.5 rounded-full overflow-hidden">
+                      <div
+                        className="bg-gradient-to-r from-brand-blue to-emerald-400 h-full transition-all duration-500"
+                        style={{ width: `${progress}%` }}
+                      />
+                    </div>
+                  </div>
+
+                  <div className="grid grid-cols-3 gap-2 text-center">
+                    <div className="p-2.5 rounded-xl bg-slate-50 border border-slate-200">
+                      <div className="text-[10px] text-slate-500">{isArabic ? 'البداية' : 'Start'}</div>
+                      <div className="text-[11px] font-bold text-slate-900 font-mono">{plan.startDate.slice(5)}</div>
+                    </div>
+                    <div className="p-2.5 rounded-xl bg-slate-50 border border-slate-200">
+                      <div className="text-[10px] text-slate-500">{isArabic ? 'نهاية القراءة' : 'First pass'}</div>
+                      <div className="text-[11px] font-bold text-slate-900 font-mono">{plan.firstPassEndDate.slice(5)}</div>
+                    </div>
+                    <div className="p-2.5 rounded-xl bg-slate-50 border border-slate-200">
+                      <div className="text-[10px] text-slate-500">{isArabic ? 'الامتحان' : 'Exam'}</div>
+                      <div className="text-[11px] font-bold text-blue-700 font-mono">{plan.examDate.slice(5)}</div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Revision rounds */}
+                {plan.rounds.length > 0 && (
+                  <div className="panel rounded-3xl border border-slate-200 p-5 space-y-3">
+                    <h3 className="text-sm font-bold text-slate-900 flex items-center gap-2">
+                      <RefreshCw aria-hidden="true" className="w-4 h-4 text-brand-blue-dark" />
+                      {isArabic ? 'جولات المراجعة' : 'Revision rounds'}
+                    </h3>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
+                      {plan.rounds.map(r => (
+                        <div key={r.id} className="p-3 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5">
+                          <div className="flex items-center justify-between">
+                            <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-brand-blue/20 text-brand-blue-dark border border-brand-blue/30">
+                              {isArabic ? `جولة ${r.roundNumber}` : `Round ${r.roundNumber}`}
+                            </span>
+                            <span className="text-[10px] text-slate-500">
+                              {isArabic
+                                ? (r.status === 'Completed' ? 'خلصت' : r.status === 'In Progress' ? 'شغالة' : 'لسه')
+                                : r.status}
+                            </span>
+                          </div>
+                          <h4 className="text-[11px] font-bold text-slate-900 leading-snug">{isArabic ? r.titleAr : r.title}</h4>
+                          <div className="text-[10px] text-slate-500 font-mono">{r.startDate} → {r.targetDate}</div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {/* Full schedule grouped by date */}
+                <div className="panel rounded-3xl border border-slate-200 p-5 space-y-3">
+                  <div className="flex items-center justify-between gap-2">
+                    <h3 className="text-sm font-bold text-slate-900">{isArabic ? 'جدول المذاكرة كامل' : 'Full schedule'}</h3>
+                    <span className="text-[11px] text-slate-500 font-mono">
+                      {plan.sessions.length} {isArabic ? 'جلسة' : 'sessions'} · {days.length} {isArabic ? 'يوم' : 'days'}
+                    </span>
+                  </div>
+
+                  <div className="max-h-[26rem] overflow-y-auto pr-1 space-y-3">
+                    {days.map(date => {
+                      const daySessions = plan.sessions.filter(s => s.date === date);
+                      const done = daySessions.filter(s => s.isCompleted).length;
+                      const minutes = daySessions.reduce((sum, s) => sum + s.durationMinutes, 0);
+                      return (
+                        <section key={date} aria-label={date}>
+                          <div className="sticky top-0 z-10 flex items-baseline justify-between gap-2 bg-white/95 py-1">
+                            <span className="text-[11px] font-black text-slate-700">{formatDateAr(date)}</span>
+                            <span className="text-[10px] text-slate-500">
+                              {done}/{daySessions.length} · {minutes} {isArabic ? 'دقيقة' : 'min'}
+                            </span>
+                          </div>
+                          <ul className="space-y-1.5">
+                            {daySessions.map(session => {
+                              const st = kindStyles(session.kind);
+                              return (
+                                <li key={session.id}>
+                                  <button
+                                    onClick={() => onToggleSession(session)}
+                                    className={`w-full p-2.5 rounded-xl border text-start flex items-center gap-2.5 ${
+                                      session.isCompleted ? 'bg-slate-50/40 border-emerald-300/25' : 'bg-slate-50 border-slate-200'
+                                    }`}
+                                  >
+                                    <span className={`w-4 h-4 rounded-md flex items-center justify-center shrink-0 ${
+                                      session.isCompleted ? 'bg-emerald-500' : 'border-2 border-slate-300'
+                                    }`}>
+                                      {session.isCompleted && <CheckCircle aria-hidden="true" className="w-3 h-3 text-slate-900" />}
+                                    </span>
+                                    <span className="min-w-0 flex-1">
+                                      <span className={`block text-[11px] font-semibold leading-snug ${session.isCompleted ? 'text-slate-500 line-through' : 'text-slate-700'}`}>
+                                        {isArabic ? session.titleAr : session.title}
+                                      </span>
+                                      <span className="flex items-center gap-1.5 text-[10px] text-slate-500 mt-0.5">
+                                        <span className={`px-1 rounded ${st.bg} ${st.text}`}>{isArabic ? st.labelAr : st.labelEn}</span>
+                                        <span>· {session.durationMinutes} {isArabic ? 'دقيقة' : 'min'}</span>
+                                      </span>
+                                    </span>
+                                  </button>
+                                </li>
+                              );
+                            })}
+                          </ul>
+                        </section>
+                      );
+                    })}
+                  </div>
+                </div>
+              </>
+            )}
+          </div>
+  );
+};

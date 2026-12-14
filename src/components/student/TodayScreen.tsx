@@ -2,7 +2,6 @@ import React from 'react';
 import type { DailyTask, GeneratedPlan, Student, StudySession } from '../../types';
 import { FocusCard } from './FocusCard';
 import { WeekRhythm } from './WeekRhythm';
-import { MinistryLinks } from './MinistryLinks';
 import { AlertTriangle, ArrowLeft, CheckCircle, Clock, GraduationCap, Play, SlidersHorizontal } from 'lucide-react';
 import type { TodayNote } from '../../lib/todayNote';
 
@@ -247,8 +246,6 @@ export const TodayScreen: React.FC<TodayScreenProps> = ({
           </p>
         </>
       )}
-
-      <MinistryLinks isArabic={isArabic} />
     </div>
   );
 };
