@@ -32,6 +32,8 @@ export interface CurriculumSubject {
   minutesPerLesson?: number;
   /** هل عناوين المادة دي موثّقة من مصدر رسمي؟ (false = تقدير هيكلي) */
   verified?: boolean;
+  /** مادة اختيارية/نشاط: بتظهر للطالب لكن مش بتتفعّل تلقائياً في الخطة (يفعّلها لو بيذاكرها) */
+  optionalByDefault?: boolean;
   /** عدد الأبواب — بيتحسب تلقائياً من chapters */
   chapters: CurriculumChapter[];
 }

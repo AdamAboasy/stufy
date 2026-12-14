@@ -88,7 +88,9 @@ export const availableStudyHours = (
 };
 
 const selectSubjects = (curriculum: StageCurriculum, subjectIds?: string[]): CurriculumSubject[] =>
-  curriculum.subjects.filter(s => (subjectIds && subjectIds.length > 0 ? subjectIds.includes(s.id) : true));
+  curriculum.subjects.filter(s =>
+    subjectIds && subjectIds.length > 0 ? subjectIds.includes(s.id) : !s.optionalByDefault
+  );
 
 const subjectMinutes = (s: CurriculumSubject, done = 0): number =>
   Math.max(0, s.chapters.reduce((sum, c) => sum + c.lessons, 0) - clampDone(s, done)) * lessonMinutes(s);

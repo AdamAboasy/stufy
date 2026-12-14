@@ -1,8 +1,11 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { buildPathCurriculum } from '../src/data/pathCurriculum.ts';
+import { EXTRA_SUBJECTS } from '../src/data/ministryCurriculum.ts';
 
-const ids = (c: ReturnType<typeof buildPathCurriculum>) => c!.subjects.map(s => s.id);
+const EXTRA = new Set(EXTRA_SUBJECTS.map(x => x.id));
+/** المواد الأساسية فقط (من غير المواد الإضافية/الاختيارية) */
+const ids = (c: ReturnType<typeof buildPathCurriculum>) => c!.subjects.map(s => s.id).filter(id => !EXTRA.has(id));
 
 test('sec-3 general streams follow the published subject lists', () => {
   const sci = buildPathCurriculum({ stageId: 'sec-3', path: { languageTrack: 'arabic', system: 'general', generalStream: 'science' } });
@@ -56,8 +59,9 @@ test('prep-3 term 1 is verified from the ministry books TOCs', async () => {
   const { buildPathCurriculum } = await import('../src/data/pathCurriculum.ts');
   const c = buildPathCurriculum({ stageId: 'prep-3' });
   assert.ok(c);
-  assert.equal(c!.subjects.length, 5);
-  assert.ok(c!.subjects.every(s => s.verified));
+  const core = c!.subjects.filter(s => !EXTRA.has(s.id));
+  assert.equal(core.length, 5);
+  assert.ok(core.every(s => s.verified));
   const science = c!.subjects.find(s => s.id === 'science')!;
   assert.deepEqual(science.chapters.map(x => x.lessons), [3, 3, 2, 2]);
   const social = c!.subjects.find(s => s.id === 'social')!;
@@ -81,7 +85,7 @@ test('math/science: Arabic track in Arabic, languages track in English (any stag
 
 test('prep-1 term 1 verified subjects', () => {
   const c = buildPathCurriculum({ stageId: 'prep-1' })!;
-  const v = c.subjects.filter(s => s.verified).map(s => s.id);
+  const v = c.subjects.filter(s => s.verified && !EXTRA.has(s.id)).map(s => s.id);
   assert.deepEqual(v, ['arabic', 'english', 'math', 'science', 'social']);
 });
 
@@ -148,4 +152,32 @@ test('azhar: sec-2 replaces generic Arabic with language sciences; lessons carry
 test('azhar: other systems never get religious subjects', () => {
   const c = buildPathCurriculum({ stageId: 'sec-1', path: { system: 'general', languageTrack: 'arabic', fiqhMadhhab: 'hanafi' } })!;
   assert.ok(!c.subjects.some(s => s.id === 'fiqh' || s.id === 'tawhid'));
+});
+
+test('extra ministry subjects: added as optional where a book exists, never for Azhar', () => {
+  const prep = buildPathCurriculum({ stageId: 'prep-2', path: { system: 'general', languageTrack: 'arabic' } })!;
+  const ids = prep.subjects.map(s => s.id);
+  for (const id of ['religion-islamic', 'religion-christian', 'ict', 'library', 'industry-skills', 'agri-skills']) assert.ok(ids.includes(id), id);
+  const rel = prep.subjects.find(s => s.id === 'religion-islamic')!;
+  assert.ok(rel.optionalByDefault && rel.verified && rel.chapters.length > 0);
+  // المواد الأساسية مش اختيارية
+  assert.ok(!prep.subjects.find(s => s.id === 'math')!.optionalByDefault);
+
+  const sec1 = buildPathCurriculum({ stageId: 'sec-1', path: { system: 'general', languageTrack: 'arabic' } })!;
+  assert.ok(!sec1.subjects.find(s => s.id === 'arabic-grammar')!.optionalByDefault);
+  assert.ok(sec1.subjects.some(s => s.id === 'philosophy'));
+  const sec2 = buildPathCurriculum({ stageId: 'sec-2', path: { system: 'general', languageTrack: 'arabic', generalStream: 'science' } })!;
+  assert.ok(sec2.subjects.some(s => s.id === 'arabic-grammar') && sec2.subjects.some(s => s.id === 'citizenship'));
+  const bac = buildPathCurriculum({ stageId: 'sec-2', path: { system: 'baccalaureate', languageTrack: 'arabic', bacTrack: 'medicine' } as any })!;
+  assert.ok(bac.subjects.some(s => s.id === 'financial-literacy'));
+
+  const az = buildPathCurriculum({ stageId: 'prep-2', path: { system: 'azhar', languageTrack: 'arabic' } })!;
+  assert.ok(!az.subjects.some(s => s.id === 'religion-islamic' || s.id === 'ict'));
+});
+
+test('extra subjects: language track gets the English ICT book', () => {
+  const c = buildPathCurriculum({ stageId: 'prep-3', path: { system: 'general', languageTrack: 'languages' } })!;
+  const ict = c.subjects.find(s => s.id === 'ict')!;
+  const a = buildPathCurriculum({ stageId: 'prep-3', path: { system: 'general', languageTrack: 'arabic' } })!.subjects.find(s => s.id === 'ict')!;
+  assert.notDeepEqual(ict.chapters.map(x => x.titleAr), a.chapters.map(x => x.titleAr));
 });

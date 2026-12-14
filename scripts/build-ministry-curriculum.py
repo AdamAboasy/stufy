@@ -26,6 +26,17 @@ def variant(name, lang):
 def norm(name):
     return re.sub(r'\s*-\s*كتاب الطالب.*$', '', name).strip()
 
+# مواد إضافية/نشاط (بتظهر في التطبيق كمواد اختيارية)
+EXTRA_IDS = [
+    (r'^التربية الدينية الإسلامية', 'religion-islamic'), (r'^التربية الدينية المسيحية', 'religion-christian'),
+    (r'^(الكمبيوتر و)?تكنولوجيا المعلومات والاتصالات', 'ict'),
+    (r'^الإعلام التربو', 'media'), (r'^التربية المسرحية', 'theatre'), (r'^المكتبات ومهارات البحث', 'library'),
+    (r'^مهارات الصناعة', 'industry-skills'), (r'^مهارات الزراعة', 'agri-skills'),
+    (r'^الفلسفة والمنطق', 'philosophy'), (r'^اللغة العربية-القواعد الأساسية للنحو والصرف', 'arabic-grammar'),
+    (r'^المواطنة وحقوق الإنسان', 'citizenship'), (r'^التربية الوطنية', 'national-ed'),
+    (r'^الثقافة المالية', 'financial-literacy'),
+]
+
 def subject_id(stage, system, name, lang):
     """اسم المادة في الملف → id المادة في التطبيق (أو None)"""
     n = norm(name)
@@ -52,6 +63,8 @@ def subject_id(stage, system, name, lang):
     if n.startswith('إدارة الأعمال'): return 'business-admin'
     if n.startswith('المحاسبة'): return 'accounting'
     if n.startswith('العلوم المتكاملة'): return 'integrated-science'
+    for pat, sid in EXTRA_IDS:
+        if re.match(pat, n): return sid
     return None
 
 AZ_PAGES = 8
@@ -118,9 +131,9 @@ def main(path):
     for r in rows:
         grade, lang, subj, term, lvl, unit, lesson, page, status, note, url, track, system = r
         if term == 'الترم الثاني' or grade not in GRADE: continue
-        books.setdefault((url, subj), []).append(r)
+        books.setdefault((grade, url, subj), []).append(r)
     out = collections.OrderedDict()
-    for (url, subj), rs in books.items():
+    for (_g, url, subj), rs in books.items():
         grade, lang = rs[0][0], rs[0][1]
         system = 'b' if rs[0][12] == 'البكالوريا' else 'a' if rs[0][12] == 'الأزهر' else 'g'
         if system == 'a':

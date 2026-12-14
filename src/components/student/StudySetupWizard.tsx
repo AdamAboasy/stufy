@@ -90,7 +90,8 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
     [stageId, student.academicPath]
   );
   const selectedSubjects = useMemo(
-    () => (subjectIds.length > 0 ? subjectIds : curriculum?.subjects.map(s => s.id) || []),
+    () =>
+      subjectIds.length > 0 ? subjectIds : curriculum?.subjects.filter(s => !s.optionalByDefault).map(s => s.id) || [],
     [subjectIds, curriculum]
   );
 
@@ -108,7 +109,9 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
     setDaysOff(prev => (prev.includes(day) ? prev.filter(d => d !== day) : [...prev, day]));
 
   const toggleSubject = (id: string) =>
-    setSubjectIds(prev => (prev.includes(id) ? prev.filter(s => s !== id) : [...prev, id]));
+    setSubjectIds(() =>
+      selectedSubjects.includes(id) ? selectedSubjects.filter(s => s !== id) : [...selectedSubjects, id]
+    );
 
   const canBuild =
     !!curriculum &&

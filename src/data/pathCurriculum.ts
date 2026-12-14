@@ -20,7 +20,7 @@ import {
   type CurriculumSubject,
   type StageCurriculum
 } from './curriculum.ts';
-import { applyAzhar, applyMinistry, integratedScience, secondLanguageBook, subjectFromBook } from './ministryCurriculum.ts';
+import { addExtraSubjects, applyAzhar, applyMinistry, integratedScience, secondLanguageBook, subjectFromBook } from './ministryCurriculum.ts';
 
 /** مواد بتتدرّس بالإنجليزي في مدارس اللغات */
 export const ENGLISH_MEDIUM_SUBJECTS = new Set([
@@ -314,7 +314,7 @@ export const buildPathCurriculum = ({ stageId, path }: PathCurriculumInput): Sta
         subjects.push(sci);
       }
     }
-    subjects = subjects.map(s => applyMinistry(s, stageId, p));
+    subjects = addExtraSubjects(subjects.map(s => applyMinistry(s, stageId, p)), stageId, p);
   } else {
     subjects = applyAzhar(subjects, stageId, p);
   }
