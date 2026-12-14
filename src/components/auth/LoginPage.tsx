@@ -13,7 +13,7 @@ import {
   type PathDraft
 } from '../../data/academicPath';
 import { PathQuestions } from '../student/PathQuestions';
-import { PlansModal } from '../plans/PlansModal';
+import { PlansSection } from '../plans/PlansSection';
 import { 
   Lock, 
   Mail, 
@@ -68,7 +68,6 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   onGoToActivation,
   onToggleLanguage
 }) => {
-  const [showPlans, setShowPlans] = useState(false);
   const [role, setRole] = useState<UserRole>('STUDENT');
   const [studentAuthMode, setStudentAuthMode] = useState<'register' | 'signin'>('register');
   
@@ -270,7 +269,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
           {onToggleLanguage && (
             <button
               onClick={onToggleLanguage}
-              className="px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition-colors"
+              className="min-h-[44px] px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition-colors"
             >
               {isArabic ? 'English' : 'عربي'}
             </button>
@@ -278,7 +277,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
 
           <button
             onClick={onGoToActivation}
-            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-bold bg-slate-900 hover:bg-slate-800 text-brand-blue-electric border border-brand-blue/30 transition-colors"
+            className="min-h-[44px] inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-bold bg-slate-900 hover:bg-slate-800 text-brand-blue-electric border border-brand-blue/30 transition-colors"
           >
             <KeyRound className="w-3.5 h-3.5" />
             <span>{isArabic ? 'صفحة التفعيل' : 'Code Activation'}</span>
@@ -343,7 +342,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                   setStudentAuthMode('register');
                   setErrorMessage(null);
                 }}
-                className={`py-2 rounded-lg text-xs font-bold transition-all flex items-center justify-center gap-1.5 ${
+                className={`min-h-[44px] py-2 rounded-lg text-xs font-bold transition-all flex items-center justify-center gap-1.5 ${
                   studentAuthMode === 'register'
                     ? 'bg-slate-800 text-white shadow-sm border border-slate-700/50'
                     : 'text-slate-400 hover:text-slate-200'
@@ -359,7 +358,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                   setStudentAuthMode('signin');
                   setErrorMessage(null);
                 }}
-                className={`py-2 rounded-lg text-xs font-bold transition-all flex items-center justify-center gap-1.5 ${
+                className={`min-h-[44px] py-2 rounded-lg text-xs font-bold transition-all flex items-center justify-center gap-1.5 ${
                   studentAuthMode === 'signin'
                     ? 'bg-slate-800 text-white shadow-sm border border-slate-700/50'
                     : 'text-slate-400 hover:text-slate-200'
@@ -502,7 +501,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                       role="radio"
                       aria-checked={dailyHours === h}
                       onClick={() => setDailyHours(h)}
-                      className={`px-3.5 py-2.5 rounded-xl text-sm font-bold border transition-colors ${
+                      className={`min-h-[44px] px-3.5 py-2.5 rounded-xl text-sm font-bold border transition-colors ${
                         dailyHours === h
                           ? 'bg-brand-blue text-white border-brand-blue'
                           : 'bg-slate-900 text-slate-300 border-slate-700 hover:border-slate-500'
@@ -526,7 +525,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                   <button
                     type="button"
                     onClick={() => setGender('male')}
-                    className={`py-2.5 rounded-xl text-xs font-bold border transition-colors ${
+                    className={`min-h-[44px] py-2.5 rounded-xl text-xs font-bold border transition-colors ${
                       gender === 'male'
                         ? 'bg-brand-blue/20 text-brand-blue-electric border-brand-blue/50'
                         : 'bg-slate-900/90 text-slate-400 border-slate-700'
@@ -537,7 +536,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                   <button
                     type="button"
                     onClick={() => setGender('female')}
-                    className={`py-2.5 rounded-xl text-xs font-bold border transition-colors ${
+                    className={`min-h-[44px] py-2.5 rounded-xl text-xs font-bold border transition-colors ${
                       gender === 'female'
                         ? 'bg-brand-purple/20 text-brand-purple-light border-brand-purple/50'
                         : 'bg-slate-900/90 text-slate-400 border-slate-700'
@@ -670,7 +669,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
             <button
               type="submit"
               disabled={loading}
-              className={`w-full py-3.5 rounded-xl font-bold text-xs sm:text-sm text-white transition-all shadow-glow-combo active:scale-[0.99] flex items-center justify-center gap-2 mt-4 ${
+              className={`min-h-[44px] w-full py-3.5 rounded-xl font-bold text-xs sm:text-sm text-white transition-all shadow-glow-combo active:scale-[0.99] flex items-center justify-center gap-2 mt-4 ${
                 role === 'SUPER_ADMIN'
                   ? 'bg-gradient-to-r from-brand-purple to-purple-800 hover:from-purple-600 hover:to-purple-900 shadow-glow-purple/40'
                   : 'bg-gradient-to-r from-brand-blue to-brand-blue-dark hover:from-blue-600 hover:to-blue-800 shadow-glow-blue/40'
@@ -703,15 +702,18 @@ export const LoginPage: React.FC<LoginPageProps> = ({
               {isArabic ? 'معندكش كود تفعيل؟ تواصل معانا على واتساب فوراً' : "Don't have an activation code? Contact us on WhatsApp"}
             </p>
             <WhatsAppButton isArabic={isArabic} variant="pill" customClass="w-full justify-center" />
-            <button
-              type="button"
-              onClick={() => setShowPlans(true)}
-              className="mt-2 w-full py-2 rounded-full border border-slate-700 bg-slate-900 text-white text-xs font-bold"
-            >
-              {isArabic ? 'شوف الباقات وجرّب ٣ أيام مجاناً' : 'See plans & try 3 days free'}
-            </button>
           </div>
-          {showPlans && <PlansModal isArabic={isArabic} onClose={() => setShowPlans(false)} />}
+
+          {/* الباقات: اختار وابعت طلبك على طول */}
+          <div className="mt-5 pt-4 border-t border-slate-800/80 space-y-3" id="plans">
+            <div>
+              <h2 className="text-sm font-black text-white">{isArabic ? 'الباقات' : 'Plans'}</h2>
+              <p className="text-xs text-slate-400 mt-1">
+                {isArabic ? 'اختار باقتك ومدتها وابعت طلبك على واتساب.' : 'Pick your plan and length, then send your request on WhatsApp.'}
+              </p>
+            </div>
+            <PlansSection isArabic={isArabic} />
+          </div>
 
         </div>
       </main>
@@ -750,7 +752,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
               ) : (
                 <button
                   type="submit"
-                  className="w-full py-2.5 rounded-xl font-bold text-xs bg-brand-blue text-white hover:bg-brand-blue-dark"
+                  className="min-h-[44px] w-full py-2.5 rounded-xl font-bold text-xs bg-brand-blue text-white hover:bg-brand-blue-dark"
                 >
                   {isArabic ? 'إرسال رابط إعادة الضبط' : 'Send Encrypted Reset Link'}
                 </button>

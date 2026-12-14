@@ -1,0 +1,133 @@
+import React, { useState } from 'react';
+import { Check, Sparkles, MessageCircle } from 'lucide-react';
+import type { SubscriptionPlan } from '../../types';
+import {
+  PLAN_CATALOG,
+  TRIAL_DAYS,
+  isUnlimited,
+  limitLabel,
+  planRequestUrl,
+  type WhatsAppWho
+} from '../../lib/plans';
+import { DURATIONS, monthLabel, priceFor, savingsPercent } from '../../lib/pricing';
+
+/** مقاسات موحّدة للأزرار: ارتفاع 44px (مناسب للمس) وخط 12px */
+const BTN = 'min-h-[44px] px-3 py-2.5 rounded-xl text-xs font-bold text-center inline-flex items-center justify-center gap-1.5 w-full transition-colors';
+const CHIP = 'min-h-[44px] px-1 py-1.5 rounded-xl border text-center flex flex-col items-center justify-center leading-tight';
+
+interface PlansSectionProps {
+  isArabic: boolean;
+  who?: WhatsAppWho;
+  /** الباقة الحالية (لو الطالب متسجّل) */
+  current?: SubscriptionPlan | null;
+}
+
+/** الباقات مباشرة: الطالب يختار الباقة والمدة ويبعت طلبه على واتساب */
+export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, current = null }) => {
+  const [months, setMonths] = useState<Record<string, number>>({});
+  const monthsFor = (id: string) => months[id] ?? 3;
+
+  return (
+    <div className="space-y-3">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        {PLAN_CATALOG.map(plan => {
+          const free = plan.id === 'Free';
+          const isCurrent = current === plan.id;
+          const m = monthsFor(plan.id);
+          const price = priceFor(plan.id, m);
+          return (
+            <div
+              key={plan.id}
+              className={`p-4 rounded-2xl border space-y-3 ${plan.id === 'Elite' ? 'sm:col-span-2 ' : ''}${
+                isCurrent ? 'border-brand-blue/60 bg-brand-blue/10' : 'border-slate-800 bg-slate-950'
+              }`}
+            >
+              <div className="flex items-center justify-between gap-2">
+                <div className="text-sm font-black text-white">{isArabic ? plan.nameAr : plan.nameEn}</div>
+                {isCurrent && (
+                  <span className="px-2 py-0.5 rounded-full text-[11px] font-bold bg-brand-blue/20 text-brand-blue-electric">
+                    {isArabic ? 'باقتك' : 'Current'}
+                  </span>
+                )}
+              </div>
+
+              <div className="text-2xl font-black text-white">
+                {limitLabel(plan.maxSubjects, isArabic)}
+                {!isUnlimited(plan.maxSubjects) && (
+                  <span className="text-xs font-bold text-slate-400 mx-1">{isArabic ? 'مواد كحد أقصى' : 'subjects max'}</span>
+                )}
+              </div>
+
+              <ul className="text-xs text-slate-300 space-y-1">
+                <li className="flex items-center gap-1.5">
+                  <Check className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                  {isArabic ? 'خطة من كتاب الوزارة بدروسه وصفحاته' : 'Plan built from the ministry book'}
+                </li>
+                <li className="flex items-center gap-1.5">
+                  <Check className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                  {isUnlimited(plan.maxSubjects)
+                    ? isArabic ? 'كل مواد سنتك، حتى الاختيارية، من غير حد' : 'Every subject, optional ones too, no limit'
+                    : isArabic ? 'تقدر تختار أقل من الحد' : 'Pick fewer if you like'}
+                </li>
+              </ul>
+
+              {free ? (
+                <p className="text-xs text-slate-500">{isArabic ? 'متاحة من غير اشتراك.' : 'Available without a subscription.'}</p>
+              ) : (
+                <>
+                  <div className="grid grid-cols-5 gap-1.5" role="group" aria-label={isArabic ? 'مدة الاشتراك' : 'Subscription length'}>
+                    {DURATIONS.map(d => {
+                      const save = savingsPercent(plan.id, d);
+                      const on = m === d;
+                      return (
+                        <button
+                          key={d}
+                          type="button"
+                          aria-pressed={on}
+                          onClick={() => setMonths(prev => ({ ...prev, [plan.id]: d }))}
+                          className={`${CHIP} ${on ? 'border-brand-whatsapp bg-brand-whatsapp/15' : 'border-slate-800 bg-slate-900'}`}
+                        >
+                          <span className="text-[11px] font-bold text-slate-200">{monthLabel(d, isArabic)}</span>
+                          <span className="text-xs font-black text-white">{priceFor(plan.id, d)}</span>
+                          {save > 0 && <span className="text-[10px] text-emerald-400">-{save}%</span>}
+                        </button>
+                      );
+                    })}
+                  </div>
+
+                  <a
+                    href={planRequestUrl('subscribe', plan.id, who, isArabic, {
+                      months: m,
+                      price: price ?? undefined,
+                      monthsLabel: monthLabel(m, isArabic)
+                    })}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`${BTN} bg-brand-whatsapp text-white`}
+                  >
+                    <MessageCircle className="w-4 h-4" />
+                    {isArabic ? `اطلب الاشتراك (${price} جنيه) على واتساب` : `Request on WhatsApp (${price} EGP)`}
+                  </a>
+                  <a
+                    href={planRequestUrl('trial', plan.id, who, isArabic)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`${BTN} border border-slate-700 bg-slate-900 text-white`}
+                  >
+                    <Sparkles className="w-4 h-4" />
+                    {isArabic ? `جرّب ${TRIAL_DAYS} أيام مجاناً` : `${TRIAL_DAYS}-day free trial`}
+                  </a>
+                </>
+              )}
+            </div>
+          );
+        })}
+      </div>
+      <p className="text-xs text-slate-400 leading-relaxed">
+        {isArabic
+          ? 'اختار الباقة والمدة واضغط «اطلب الاشتراك»: هتفتح لك رسالة واتساب جاهزة بالباقة والسعر. بعد التحويل بنبعتلك كود التفعيل. كود التجربة مدته ٣ أيام من لحظة تفعيله.'
+          : 'Pick a plan and a length, then tap “Request”: a ready WhatsApp message opens with the plan and price. After you pay we send your activation code. A trial code lasts 3 days from activation.'}
+      </p>
+    </div>
+  );
+};

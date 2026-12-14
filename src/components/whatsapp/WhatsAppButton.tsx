@@ -36,7 +36,7 @@ export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({
         href={whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
-        className={`inline-flex items-center gap-2 px-4 py-2 rounded-full font-bold text-sm text-white bg-brand-whatsapp hover:bg-brand-whatsapp-hover transition-all duration-300 shadow-glow-whatsapp active:scale-95 ${customClass}`}
+        className={`inline-flex items-center justify-center gap-2 px-4 py-2.5 min-h-[44px] rounded-full font-bold text-sm text-white bg-brand-whatsapp hover:bg-brand-whatsapp-hover transition-all duration-300 shadow-glow-whatsapp active:scale-95 ${customClass}`}
       >
         <WhatsAppIcon className="w-5 h-5" />
         <span>{isArabic ? 'معندكش كود؟ تواصل معانا على واتساب' : "Don't have an activation code? Contact us on WhatsApp"}</span>

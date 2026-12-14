@@ -97,14 +97,31 @@ const who = (w: WhatsAppWho, ar: boolean): string => {
 export type PlanRequestKind = 'subscribe' | 'trial';
 
 /** رابط واتساب برسالة جاهزة لطلب الاشتراك أو كود التجربة */
-export const planRequestUrl = (kind: PlanRequestKind, plan: SubscriptionPlan, w: WhatsAppWho, isArabic: boolean): string => {
+export interface PlanRequestExtra {
+  months?: number;
+  price?: number;
+  monthsLabel?: string;
+}
+
+export const planRequestUrl = (
+  kind: PlanRequestKind,
+  plan: SubscriptionPlan,
+  w: WhatsAppWho,
+  isArabic: boolean,
+  extra: PlanRequestExtra = {}
+): string => {
   const p = planInfo(plan);
+  const dur = extra.months && extra.price
+    ? isArabic
+      ? `\nالمدة: ${extra.monthsLabel || `${extra.months} شهر`}\nالسعر: ${extra.price} جنيه`
+      : `\nDuration: ${extra.monthsLabel || `${extra.months} month(s)`}\nPrice: ${extra.price} EGP`
+    : '';
   const text = isArabic
     ? kind === 'trial'
-      ? `مرحباً، عايز كود تجربة مجانية ${TRIAL_DAYS} أيام لباقة ${p.nameAr} (${limitLabel(p.maxSubjects, true) === 'كل المواد' ? 'كل المواد' : `لحد ${p.maxSubjects} مواد`}) في Smart Study Planner.${who(w, true)}`
-      : `مرحباً، عايز أشترك في باقة ${p.nameAr} (${isUnlimited(p.maxSubjects) ? 'كل المواد' : `لحد ${p.maxSubjects} مواد`}) في Smart Study Planner.${who(w, true)}`
+      ? `مرحباً، عايز كود تجربة مجانية ${TRIAL_DAYS} أيام لباقة ${p.nameAr} (${limitLabel(p.maxSubjects, true) === 'كل المواد' ? 'كل المواد' : `لحد ${p.maxSubjects} مواد`}) في Smart Study Planner.${dur}${who(w, true)}`
+      : `مرحباً، عايز أشترك في باقة ${p.nameAr} (${isUnlimited(p.maxSubjects) ? 'كل المواد' : `لحد ${p.maxSubjects} مواد`}) في Smart Study Planner.${dur}${who(w, true)}`
     : kind === 'trial'
-    ? `Hello, I would like a ${TRIAL_DAYS}-day free trial code for the ${p.nameEn} plan (${isUnlimited(p.maxSubjects) ? 'all subjects' : `up to ${p.maxSubjects} subjects`}) in Smart Study Planner.${who(w, false)}`
-    : `Hello, I would like to subscribe to the ${p.nameEn} plan (${isUnlimited(p.maxSubjects) ? 'all subjects' : `up to ${p.maxSubjects} subjects`}) in Smart Study Planner.${who(w, false)}`;
+    ? `Hello, I would like a ${TRIAL_DAYS}-day free trial code for the ${p.nameEn} plan (${isUnlimited(p.maxSubjects) ? 'all subjects' : `up to ${p.maxSubjects} subjects`}) in Smart Study Planner.${dur}${who(w, false)}`
+    : `Hello, I would like to subscribe to the ${p.nameEn} plan (${isUnlimited(p.maxSubjects) ? 'all subjects' : `up to ${p.maxSubjects} subjects`}) in Smart Study Planner.${dur}${who(w, false)}`;
   return `https://wa.me/${SUPPORT_WHATSAPP}?text=${encodeURIComponent(text)}`;
 };

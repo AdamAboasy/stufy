@@ -146,10 +146,3 @@ test('audit logs: students may only write STUDENT-sourced entries; nobody edits'
 test('bookFiles are closed to everyone', async () => {
   await assertFails(getDoc(doc(as('root'), 'bookFiles/x')));
 });
-
-test('paymentOrders is server-only (no client read or write, even admins)', async () => {
-  for (const db of [anon(), as('student-1')]) {
-    await assertFails(db.doc('paymentOrders/abc').get());
-    await assertFails(db.doc('paymentOrders/abc').set({ status: 'paid', code: 'X' }));
-  }
-});

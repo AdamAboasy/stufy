@@ -17,7 +17,6 @@ export const ACADEMIC_STAGES: AcademicStage[] = [
   { id: 'sec-1', labelAr: 'الصف الأول الثانوي', labelEn: '1st Secondary', codeAr: 'الأول الثانوي', codeEn: 'Sec 1' },
   { id: 'sec-2', labelAr: 'الصف الثاني الثانوي', labelEn: '2nd Secondary', codeAr: 'الثاني الثانوي', codeEn: 'Sec 2' },
   { id: 'sec-3', labelAr: 'الصف الثالث الثانوي', labelEn: '3rd Secondary (Thanawya)', codeAr: 'الثالث الثانوي', codeEn: 'Sec 3' },
-  { id: 'university', labelAr: 'طالب جامعي', labelEn: 'University Student', codeAr: 'جامعي', codeEn: 'University' },
 ];
 
 export const findAcademicStage = (value?: string): AcademicStage | undefined => {
