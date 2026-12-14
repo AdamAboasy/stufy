@@ -14,6 +14,10 @@ concurrency:
   group: loadtest-${{ github.ref }}
   cancel-in-progress: true
 
+permissions:
+  contents: read
+  checks: write
+
 jobs:
   students-load:
     name: 100→2000 students (Firestore emulator)
@@ -31,4 +35,41 @@ jobs:
         working-directory: loadtest
         run: npm install --no-audit --no-fund
       - name: Run load test (100 → 2000 students)
-        run: npx --yes firebase-tools@13 emulators:exec --only firestore --project demo-loadtest "node loadtest/students-load.mjs"
+        run: |
+          set -o pipefail
+          npx --yes firebase-tools@13 emulators:exec --only firestore --project demo-loadtest "node loadtest/students-load.mjs" 2>&1 | tee loadtest-run.log
+      # اللوجات محجوبة عن السيندو (results-receiver مش متاح) — بنشر النتيجة
+      # كـ check-run نقدر نقراها من api.github.com.
+      - name: Publish results as check-run
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if grep -q "LOADTEST_RESULT::" loadtest-run.log 2>/dev/null; then
+            conclusion=success
+          else
+            conclusion=failure
+            echo "::error title=Load test failed::See the check-run summary for the captured output"
+          fi
+          {
+            echo "## Load test — 100 → 2000 students (Firestore emulator)"
+            echo ""
+            echo '```'
+            if [ -f loadtest-run.log ]; then
+              # أول400 سطر + آخر400 (نهاية الجدول + أي خطأ)
+              head -400 loadtest-run.log
+              lines=$(wc -l < loadtest-run.log)
+              if [ "$lines" -gt 800 ]; then
+                echo "… ($lines lines total) …"
+                tail -400 loadtest-run.log
+              fi
+            else
+              echo "no log captured"
+            fi
+            echo '```'
+          } > /tmp/summary.md
+          jq -n --arg SHA "$GITHUB_SHA" --arg CONCL "$conclusion" --rawfile s /tmp/summary.md \
+            '{name:"Load test results (100→2000)", head_sha:$SHA, status:"completed", conclusion:$CONCL, output:{title:"Students load test", summary:$s}}' \
+            > /tmp/checkrun.json
+          gh api -X POST "repos/$GITHUB_REPOSITORY/check-runs" --input /tmp/checkrun.json \
+            || echo "::warning::check-run publish failed"
