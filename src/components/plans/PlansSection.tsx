@@ -29,7 +29,7 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
 
   return (
     <div className="space-y-3">
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+      <div className="grid grid-cols-1 gap-3">
         {PLAN_CATALOG.map(plan => {
           const free = plan.id === 'Free';
           const isCurrent = current === plan.id;
@@ -38,7 +38,7 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
           return (
             <div
               key={plan.id}
-              className={`p-4 rounded-2xl border space-y-3 ${plan.id === 'Elite' ? 'sm:col-span-2 ' : ''}${
+              className={`p-4 rounded-2xl border space-y-3 ${
                 isCurrent ? 'border-brand-blue/60 bg-brand-blue/10' : 'border-slate-800 bg-slate-950'
               }`}
             >
