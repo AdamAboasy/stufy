@@ -297,7 +297,7 @@ export const Logo: React.FC<LogoProps> = ({
           >
             Smart Study Planner
           </span>
-          <p className="text-[10px] sm:text-[11px] font-semibold text-slate-500 mt-1 leading-none whitespace-nowrap">
+          <p className="text-[10px] sm:text-[11px] font-semibold text-slate-600 mt-1 leading-none whitespace-nowrap">
             {isArabic ? 'مخطط الدراسة الذكي' : 'AI Academic Planner'}
           </p>
         </div>
