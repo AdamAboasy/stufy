@@ -673,7 +673,8 @@ export const App: React.FC = () => {
     const cap = await verifyCaptcha('register');
     if (!cap.ok) return { success: false, error: captchaFailedMessage(isArabic) };
 
-    const account = await studentEnsureAccount(p.email, p.password, isArabic);
+    // false: الإيميل المسجّل بالفعل يرجّع رسالة واضحة بدل ما يسجّل الدخول في نص التسجيل
+    const account = await studentEnsureAccount(p.email, p.password, isArabic, false);
     if (!account.ok || !account.uid) {
       return { success: false, error: account.error || (isArabic ? '❌ تعذّر إنشاء حساب الدخول.' : '❌ Could not create the sign-in account.') };
     }
