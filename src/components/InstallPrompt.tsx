@@ -35,9 +35,7 @@ export const InstallPrompt: React.FC<{ isArabic: boolean }> = ({ isArabic }) => 
 
   return (
     <>
-      {/* المساحة اللي البانر الثابت بيغطيها، عشان آخر حاجة في الصفحة تفضل قابلة للوصول */}
-      <div aria-hidden="true" className="h-36 md:h-24" />
-      <div className="fixed bottom-20 md:bottom-6 inset-x-4 md:inset-x-auto md:end-6 layer-banner flex items-center gap-3 rounded-2xl border border-slate-300 bg-slate-50/95 px-4 py-3 shadow-lg">
+      <div className="layer-banner mx-auto mb-3 w-[calc(100%-1.5rem)] max-w-md flex items-center gap-3 rounded-2xl border border-slate-300 bg-slate-50/95 px-4 py-3 shadow-sm">
         <Download aria-hidden="true" className="w-5 h-5 text-brand-blue-dark shrink-0" />
         <span className="text-xs font-semibold text-slate-700">
           {isArabic ? 'ثبّت التطبيق على جهازك' : 'Install the app on your device'}

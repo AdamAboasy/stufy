@@ -13,8 +13,8 @@ ReactDOM.createRoot(document.getElementById('root') as HTMLElement).render(
       <Suspense fallback={<PageSkeleton />}>
         <App />
       </Suspense>
+      <InstallPrompt isArabic={document.documentElement.lang !== 'en'} />
     </ErrorBoundary>
-    <InstallPrompt isArabic={document.documentElement.lang !== 'en'} />
   </React.StrictMode>
 );
 
