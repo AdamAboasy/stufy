@@ -28,7 +28,7 @@ export const PlansModal: React.FC<PlansModalProps> = ({ isArabic, onClose, stude
   const expired = student ? isExpired(student) : false;
 
   return (
-    <div className="fixed inset-0 z-[70] bg-white backdrop-blur-sm overflow-y-auto" role="dialog" aria-modal="true">
+    <div className="fixed inset-0 layer-sheet bg-white backdrop-blur-sm overflow-y-auto" role="dialog" aria-modal="true">
       <div className="min-h-full flex items-end sm:items-center justify-center p-0 sm:p-4">
         <div className="w-full sm:max-w-3xl rounded-t-3xl sm:rounded-3xl bg-slate-50 border border-slate-200 shadow-lg p-4 sm:p-6 space-y-4">
           <div className="flex items-start justify-between gap-3">

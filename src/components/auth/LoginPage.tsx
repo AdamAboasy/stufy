@@ -757,7 +757,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
 
       {/* Forgot Password Workflow Modal */}
       {showForgotModal && (
-        <div className="fixed inset-0 z-50 bg-slate-50/50 backdrop-blur-sm flex items-center justify-center p-4">
+        <div className="fixed inset-0 layer-modal bg-slate-50/50 backdrop-blur-sm flex items-center justify-center p-4">
           <div className="panel max-w-md w-full rounded-3xl p-6 border border-slate-200 bg-slate-50 space-y-4">
             <div className="flex items-center justify-between">
               <h3 className="font-bold text-slate-900 text-base">

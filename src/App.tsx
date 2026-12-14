@@ -1480,7 +1480,7 @@ export const App: React.FC = () => {
 
       {/* Toast Notification Banner */}
       {toastMessage && (
-        <div className="fixed top-3 sm:top-5 left-1/2 -translate-x-1/2 z-[70] w-[calc(100%-1.5rem)] sm:w-auto sm:max-w-lg bg-emerald-900/95 border border-emerald-400/50 text-emerald-800 px-4 sm:px-6 py-3 rounded-2xl  text-[11px] sm:text-xs font-bold flex items-center gap-2 text-center">
+        <div className="fixed top-3 sm:top-5 left-1/2 -translate-x-1/2 layer-toast w-[calc(100%-1.5rem)] sm:w-auto sm:max-w-lg bg-emerald-900/95 border border-emerald-400/50 text-emerald-800 px-4 sm:px-6 py-3 rounded-2xl  text-[11px] sm:text-xs font-bold flex items-center gap-2 text-center">
           <ShieldCheck aria-hidden="true" className="w-4 h-4 text-emerald-700 shrink-0" />
           <span>{toastMessage}</span>
         </div>

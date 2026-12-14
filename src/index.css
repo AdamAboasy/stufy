@@ -111,6 +111,19 @@ body { line-height: 1.7; }
     linear-gradient(135deg, #0E2A3B 0%, #12303F 45%, #17324A 100%);
   border: 1px solid rgba(110, 231, 183, 0.22);
 }
+/* ============================================================
+   سلّم الطبقات الواحد (المرحلة ١)
+   بانر ٣٠ · شيت ٤٠ · مودال ٥٠ · توست ٦٠
+   أي عنصر عائم بياخد طبقة من دول، مش رقم من دمّه.
+   ============================================================ */
+.layer-banner { z-index: 30; }
+.layer-sheet  { z-index: 40; }
+.layer-modal  { z-index: 50; }
+.layer-toast  { z-index: 60; }
+
+/* مساحة آمنة تحت بانر التثبيت وعلى حواف الشاشة */
+:root { --safe-bottom: max(0.5rem, env(safe-area-inset-bottom)); }
+
 .focus-start {
   background: linear-gradient(135deg, #34D399 0%, #2DD4BF 100%);
   color: #052E2B;
