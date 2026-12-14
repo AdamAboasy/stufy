@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useModalEscape } from '../../lib/useModalEscape';
 import { GeneratedActivationCode, SubscriptionPlan, Student } from '../../types';
 import { generateActivationCodeString } from '../../lib/ids';
 import { TRIAL_DAYS, codeExpiry } from '../../lib/plans';
@@ -13,7 +14,6 @@ import {
   Trash2, 
   ShieldCheck, 
   CheckCircle2, 
-  Sparkles, 
   Clock, 
   Smartphone, 
   Calendar,
@@ -50,6 +50,8 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
 
   // Generated Result Modal
   const [latestCode, setLatestCode] = useState<GeneratedActivationCode | null>(null);
+  useModalEscape(showGenerateModal, () => setShowGenerateModal(false));
+  useModalEscape(!!latestCode, () => setLatestCode(null));
   const [copiedCodeId, setCopiedCodeId] = useState<string | null>(null);
 
   // Filters State
@@ -135,10 +137,10 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
     <div className="space-y-6">
       
       {/* Top Banner & Quick Generation Button */}
-      <div className="glass-panel rounded-3xl p-6 border border-slate-800 flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div className="panel rounded-3xl p-6 border border-slate-800 flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div className="flex items-center gap-3">
-          <div className="p-3 rounded-2xl bg-brand-blue/20 text-brand-blue-electric border border-brand-blue/30 shadow-glow-blue/20">
-            <KeyRound className="w-7 h-7" />
+          <div className="p-3 rounded-2xl bg-brand-blue/20 text-brand-blue-light border border-brand-blue/30 ">
+            <KeyRound aria-hidden="true" className="w-7 h-7" />
           </div>
           <div>
             <h2 className="text-xl font-bold text-white flex items-center gap-2">
@@ -157,28 +159,28 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
 
         <button
           onClick={() => setShowGenerateModal(true)}
-          className="inline-flex items-center gap-2 px-5 py-3 rounded-2xl font-bold text-xs text-white bg-gradient-to-r from-brand-blue to-brand-purple hover:from-brand-blue-dark hover:to-brand-purple-dark transition-all duration-300 shadow-glow-combo active:scale-95 shrink-0"
+          className="inline-flex items-center gap-2 px-5 py-3 rounded-2xl font-bold text-xs text-white bg-brand-blue hover:bg-brand-blue-dark transition-all duration-300  active:scale-95 shrink-0"
         >
-          <Plus className="w-4 h-4" />
+          <Plus aria-hidden="true" className="w-4 h-4" />
           <span>{isArabic ? '+ إنشاء كود تفعيل جديد' : '+ Generate New Code'}</span>
         </button>
       </div>
 
       {/* KPI Counters */}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-        <div className="glass-panel p-4 rounded-2xl border border-slate-800 text-center">
+        <div className="panel p-4 rounded-2xl border border-slate-800 text-center">
           <div className="text-xs text-slate-400 font-semibold">{isArabic ? 'إجمالي الأكواد' : 'Total Codes'}</div>
           <div className="text-2xl font-black text-white mt-1">{codes.length}</div>
         </div>
-        <div className="glass-panel p-4 rounded-2xl border border-slate-800 text-center">
+        <div className="panel p-4 rounded-2xl border border-slate-800 text-center">
           <div className="text-xs text-slate-400 font-semibold">{isArabic ? 'أكواد جاهزة وغير مستخدمة' : 'Available Active'}</div>
           <div className="text-2xl font-black text-emerald-400 mt-1">{activeCount}</div>
         </div>
-        <div className="glass-panel p-4 rounded-2xl border border-slate-800 text-center">
+        <div className="panel p-4 rounded-2xl border border-slate-800 text-center">
           <div className="text-xs text-slate-400 font-semibold">{isArabic ? 'أكواد تم تفعيلها' : 'Redeemed'}</div>
           <div className="text-2xl font-black text-brand-blue-light mt-1">{redeemedCount}</div>
         </div>
-        <div className="glass-panel p-4 rounded-2xl border border-slate-800 text-center">
+        <div className="panel p-4 rounded-2xl border border-slate-800 text-center">
           <div className="text-xs text-slate-400 font-semibold">{isArabic ? 'أكواد ملغاة' : 'Revoked'}</div>
           <div className="text-2xl font-black text-red-400 mt-1">{codes.filter(c => c.status === 'Revoked').length}</div>
         </div>
@@ -187,13 +189,13 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
       {/* Filters Bar */}
       <div className="flex flex-col sm:flex-row items-center justify-between gap-3 bg-slate-900/60 p-4 rounded-2xl border border-slate-800">
         <div className="relative w-full sm:w-80">
-          <Search className="w-4 h-4 text-slate-400 absolute top-3 right-3 rtl:right-3 rtl:left-auto" />
+          <Search aria-hidden="true" className="w-4 h-4 text-slate-400 absolute top-3 right-3 rtl:right-3 rtl:left-auto" />
           <input
             type="text"
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             placeholder={isArabic ? 'بحث بالرمز، اسم الطالب، الملاحظات...' : 'Search code, student, notes...'}
-            className="w-full pr-9 pl-4 rtl:pr-9 rtl:pl-4 py-2 rounded-xl bg-slate-950 border border-slate-700 focus:border-brand-blue-electric text-white text-xs"
+            className="w-full pr-9 pl-4 rtl:pr-9 rtl:pl-4 py-2 rounded-xl bg-slate-950 border border-slate-700 focus:border-brand-blue-light text-white text-xs"
           />
         </div>
 
@@ -225,7 +227,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
       </div>
 
       {/* Codes Table */}
-      <div className="glass-panel rounded-3xl border border-slate-800 overflow-hidden shadow-2xl">
+      <div className="panel rounded-3xl border border-slate-800 overflow-hidden shadow-2xl">
         <div className="overflow-x-auto">
           <table className="w-full text-right rtl:text-right ltr:text-left text-xs">
             <thead className="bg-slate-900/80 border-b border-slate-800 text-slate-400 uppercase font-bold tracking-wider">
@@ -242,7 +244,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
             <tbody className="divide-y divide-slate-800/70">
               {filteredCodes.length === 0 ? (
                 <tr>
-                  <td colSpan={7} className="py-12 text-center text-slate-500 text-sm">
+                  <td colSpan={7} className="py-12 text-center text-slate-400 text-sm">
                     {isArabic ? 'لا توجد أكواد تفعيل مطابقة للبحث.' : 'No activation codes found.'}
                   </td>
                 </tr>
@@ -257,7 +259,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                       {/* Code String */}
                       <td className="py-4 px-4">
                         <div className="flex items-center gap-2">
-                          <span className="font-mono text-xs font-black text-brand-blue-electric tracking-wider bg-slate-950 px-2.5 py-1 rounded-lg border border-slate-800">
+                          <span className="font-mono text-xs font-black text-brand-blue-light tracking-wider bg-slate-950 px-2.5 py-1 rounded-lg border border-slate-800">
                             {code.code}
                           </span>
                           <button
@@ -265,7 +267,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                             className="p-1 rounded text-slate-400 hover:text-white transition-colors"
                             title="Copy code"
                           >
-                            {copiedCodeId === code.id ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5" />}
+                            {copiedCodeId === code.id ? <Check aria-hidden="true" className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5" />}
                           </button>
                         </div>
                         {code.notes && (
@@ -276,8 +278,9 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                       {/* Plan & Duration */}
                       <td className="py-4 px-4">
                         <span className={`px-2 py-0.5 rounded text-[10px] font-black ${
-                          (code.plan === 'Elite VIP' || code.plan === 'Elite') ? 'bg-purple-950 text-purple-300 border border-purple-500/40' :
-                          code.plan === 'Pro' ? 'bg-blue-950 text-brand-blue-electric border border-brand-blue/40' :
+                          code.plan === 'Elite VIP' ? 'bg-brand-blue text-white border border-transparent' :
+                          code.plan === 'Elite' ? 'bg-amber-950 text-amber-300 border border-amber-500/40' :
+                          code.plan === 'Pro' ? 'bg-blue-950 text-brand-blue-light border border-brand-blue/40' :
                           'bg-slate-800 text-slate-300'
                         }`}>
                           {code.plan}
@@ -290,7 +293,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                       {/* Max Devices */}
                       <td className="py-4 px-4">
                         <div className="flex items-center gap-1 text-slate-300">
-                          <Smartphone className="w-3.5 h-3.5 text-brand-blue-light" />
+                          <Smartphone aria-hidden="true" className="w-3.5 h-3.5 text-brand-blue-light" />
                           <span>{code.maxDevices} {isArabic ? 'أجهزة' : 'devices'}</span>
                         </div>
                       </td>
@@ -301,25 +304,25 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                           <div>
                             <div className="font-bold text-white text-xs">{code.assignedStudentName}</div>
                             {code.assignedStudentId && (
-                              <div className="text-[10px] font-mono text-slate-500">{code.assignedStudentId}</div>
+                              <div className="text-[10px] font-mono text-slate-400">{code.assignedStudentId}</div>
                             )}
                           </div>
                         ) : (
-                          <span className="text-slate-500 text-xs italic">{isArabic ? 'غير مخصص (عام)' : 'Unassigned / Voucher'}</span>
+                          <span className="text-slate-400 text-xs italic">{isArabic ? 'غير مخصص (عام)' : 'Unassigned / Voucher'}</span>
                         )}
                       </td>
 
                       {/* Dates */}
                       <td className="py-4 px-4 text-[11px] text-slate-400">
                         <div>{new Date(code.createdAt).toLocaleDateString()}</div>
-                        <div className="text-[10px] text-slate-500">{isArabic ? 'ينتهي: ' : 'Exp: '}{new Date(code.expiresAt).toLocaleDateString()}</div>
+                        <div className="text-[10px] text-slate-400">{isArabic ? 'ينتهي: ' : 'Exp: '}{new Date(code.expiresAt).toLocaleDateString()}</div>
                       </td>
 
                       {/* Status */}
                       <td className="py-4 px-4">
                         <span className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold ${
                           code.status === 'Active' ? 'bg-emerald-950 text-emerald-400 border border-emerald-500/30' :
-                          code.status === 'Redeemed' ? 'bg-sky-950 text-sky-300 border border-sky-500/30' :
+                          code.status === 'Redeemed' ? 'bg-blue-950 text-blue-300 border border-blue-500/30' :
                           'bg-red-950 text-red-400 border border-red-500/30'
                         }`}>
                           {code.status === 'Active' ? (isArabic ? 'متاح' : 'Active') :
@@ -336,7 +339,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                             className="p-1.5 rounded-lg bg-emerald-950 hover:bg-emerald-900 text-emerald-300 border border-emerald-500/30 transition-colors"
                             title={isArabic ? 'مشاركة عبر واتساب' : 'Share on WhatsApp'}
                           >
-                            <Share2 className="w-3.5 h-3.5" />
+                            <Share2 aria-hidden="true" className="w-3.5 h-3.5" />
                           </button>
 
                           {!isRevoked && !isRedeemed && (
@@ -345,7 +348,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                               className="p-1.5 rounded-lg bg-red-950/60 hover:bg-red-900/60 text-red-300 border border-red-500/30 transition-colors"
                               title={isArabic ? 'إلغاء تفعيل الكود' : 'Revoke Code'}
                             >
-                              <Trash2 className="w-3.5 h-3.5" />
+                              <Trash2 aria-hidden="true" className="w-3.5 h-3.5" />
                             </button>
                           )}
                         </div>
@@ -363,11 +366,11 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
       {/* GENERATE CODE FORM MODAL */}
       {showGenerateModal && (
         <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-950/85 backdrop-blur-md flex items-center justify-center p-4">
-          <div className="glass-panel max-w-lg w-full rounded-3xl p-6 border border-slate-800 shadow-2xl space-y-4 bg-slate-900">
+          <div className="panel max-w-lg w-full rounded-3xl p-6 border border-slate-800 shadow-2xl space-y-4 bg-slate-900">
             <div className="flex items-center justify-between border-b border-slate-800 pb-3">
               <div className="flex items-center gap-2.5">
-                <div className="p-2 rounded-xl bg-brand-blue/20 text-brand-blue-electric">
-                  <KeyRound className="w-5 h-5" />
+                <div className="p-2 rounded-xl bg-brand-blue/20 text-brand-blue-light">
+                  <KeyRound aria-hidden="true" className="w-5 h-5" />
                 </div>
                 <h3 className="font-bold text-white text-base">
                   {isArabic ? 'توليد كود تفعيل جديد' : 'Generate New Activation Code'}
@@ -483,9 +486,9 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2 rounded-xl text-xs font-bold bg-brand-blue hover:bg-brand-blue-dark text-white shadow-glow-blue flex items-center gap-1.5"
+                  className="px-5 py-2 rounded-xl text-xs font-bold bg-brand-blue hover:bg-brand-blue-dark text-white  flex items-center gap-1.5"
                 >
-                  <Sparkles className="w-4 h-4" />
+                  <KeyRound aria-hidden="true" className="w-4 h-4" />
                   <span>{isArabic ? 'توليد الكود الآن' : 'Generate Code Now'}</span>
                 </button>
               </div>
@@ -498,9 +501,9 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
       {/* RESULT MODAL UPON GENERATION */}
       {latestCode && (
         <div className="fixed inset-0 z-60 overflow-y-auto bg-slate-950/90 backdrop-blur-md flex items-center justify-center p-4">
-          <div className="glass-panel max-w-md w-full rounded-3xl p-6 border-2 border-emerald-500/50 shadow-2xl space-y-4 bg-slate-900 text-center">
-            <div className="w-14 h-14 rounded-2xl bg-emerald-950 text-emerald-400 border border-emerald-500/40 flex items-center justify-center mx-auto shadow-glow-whatsapp animate-bounce">
-              <CheckCircle2 className="w-8 h-8" />
+          <div className="panel max-w-md w-full rounded-3xl p-6 border-2 border-emerald-500/50 shadow-2xl space-y-4 bg-slate-900 text-center">
+            <div className="w-14 h-14 rounded-2xl bg-emerald-950 text-emerald-400 border border-emerald-500/40 flex items-center justify-center mx-auto">
+              <CheckCircle2 aria-hidden="true" className="w-8 h-8" />
             </div>
 
             <div>
@@ -513,7 +516,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
             </div>
 
             <div className="p-4 rounded-2xl bg-slate-950 border border-slate-800 space-y-2">
-              <div className="font-mono text-base font-black text-brand-blue-electric tracking-widest select-all">
+              <div className="font-mono text-base font-black text-brand-blue-light tracking-widest select-all">
                 {latestCode.code}
               </div>
               <div className="text-xs text-slate-400">
@@ -526,15 +529,15 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                 onClick={() => copyToClipboard(latestCode.code, 'latest')}
                 className="flex-1 py-2.5 rounded-xl text-xs font-bold bg-slate-800 hover:bg-slate-700 text-white flex items-center justify-center gap-1.5 transition-colors"
               >
-                {copiedCodeId === 'latest' ? <Check className="w-4 h-4 text-emerald-400" /> : <Copy className="w-4 h-4" />}
+                {copiedCodeId === 'latest' ? <Check aria-hidden="true" className="w-4 h-4 text-emerald-400" /> : <Copy className="w-4 h-4" />}
                 <span>{copiedCodeId === 'latest' ? (isArabic ? 'تم النسخ!' : 'Copied!') : (isArabic ? 'نسخ الكود' : 'Copy Code')}</span>
               </button>
 
               <button
                 onClick={() => shareViaWhatsApp(latestCode)}
-                className="flex-1 py-2.5 rounded-xl text-xs font-bold bg-brand-whatsapp hover:bg-brand-whatsapp-hover text-white flex items-center justify-center gap-1.5 transition-colors shadow-glow-whatsapp"
+                className="flex-1 py-2.5 rounded-xl text-xs font-bold bg-brand-whatsapp hover:bg-brand-whatsapp-hover text-white flex items-center justify-center gap-1.5 transition-colors "
               >
-                <Share2 className="w-4 h-4" />
+                <Share2 aria-hidden="true" className="w-4 h-4" />
                 <span>{isArabic ? 'إرسال عبر واتساب' : 'WhatsApp Share'}</span>
               </button>
             </div>

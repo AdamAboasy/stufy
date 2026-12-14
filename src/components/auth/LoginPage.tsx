@@ -1,4 +1,5 @@
 import { passwordIssue, passwordIssueMessage } from '../../lib/passwordPolicy';
+import { useModalEscape } from '../../lib/useModalEscape';
 import { clampDailyHours, DEFAULT_DAILY_HOURS, formatHours, hoursHint, STUDY_HOUR_OPTIONS } from '../../lib/studyHours';
 import React, { useState } from 'react';
 import { Logo } from '../brand/Logo';
@@ -23,7 +24,7 @@ import {
   ShieldAlert,
   UserCheck,
   User,
-  Sparkles,
+  UserPlus,
   ArrowRight,
   ArrowLeft,
   Phone,
@@ -88,6 +89,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   
   // Forgot Password Modal
   const [showForgotModal, setShowForgotModal] = useState(false);
+  useModalEscape(showForgotModal, () => setShowForgotModal(false));
   const [forgotEmail, setForgotEmail] = useState('');
   const [forgotSent, setForgotSent] = useState(false);
 
@@ -258,7 +260,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
       
       {/* Background Decorative Auras */}
       <div className="absolute -top-32 -right-32 w-[550px] h-[550px] bg-brand-blue/15 rounded-full blur-[110px] pointer-events-none" />
-      <div className="absolute -bottom-32 -left-32 w-[550px] h-[550px] bg-brand-purple/15 rounded-full blur-[110px] pointer-events-none" />
+      <div className="absolute -bottom-32 -left-32 w-[550px] h-[550px] bg-brand-blue/15 rounded-full blur-[110px] pointer-events-none" />
 
       {/* Top Bar */}
       <header className="max-w-5xl mx-auto w-full flex items-center justify-between py-2 border-b border-slate-800/60 pb-4">
@@ -276,9 +278,9 @@ export const LoginPage: React.FC<LoginPageProps> = ({
 
           <button
             onClick={onGoToActivation}
-            className="min-h-[44px] inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-bold bg-slate-900 hover:bg-slate-800 text-brand-blue-electric border border-brand-blue/30 transition-colors"
+            className="min-h-[44px] inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-bold bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition-colors"
           >
-            <KeyRound className="w-3.5 h-3.5" />
+            <KeyRound aria-hidden="true" className="w-3.5 h-3.5" />
             <span>{isArabic ? 'صفحة التفعيل' : 'Code Activation'}</span>
           </button>
         </div>
@@ -286,7 +288,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
 
       {/* Main Login / Registration Card */}
       <main className="max-w-md mx-auto w-full my-6">
-        <div className="glass-panel rounded-3xl p-6 sm:p-8 border border-slate-800 shadow-2xl relative">
+        <div className="panel rounded-3xl p-6 sm:p-8 border border-slate-800 shadow-2xl relative">
           
           {/* Official Brand Identity Hero on Login Page */}
           <div className="mb-6">
@@ -305,11 +307,11 @@ export const LoginPage: React.FC<LoginPageProps> = ({
               }}
               className={`flex-1 py-2 rounded-xl text-xs font-bold transition-all flex items-center justify-center gap-1.5 ${
                 role === 'STUDENT'
-                  ? 'bg-brand-blue text-white shadow-glow-blue/40'
+                  ? 'bg-brand-blue/15 text-brand-blue-light'
                   : 'text-slate-400 hover:text-white'
               }`}
             >
-              <UserCheck className="w-3.5 h-3.5" />
+              <UserCheck aria-hidden="true" className="w-3.5 h-3.5" />
               <span>{isArabic ? 'بوابة الطلاب' : 'Student Portal'}</span>
             </button>
 
@@ -323,11 +325,11 @@ export const LoginPage: React.FC<LoginPageProps> = ({
               }}
               className={`flex-1 py-2 rounded-xl text-xs font-bold transition-all flex items-center justify-center gap-1.5 ${
                 role === 'SUPER_ADMIN'
-                  ? 'bg-brand-purple text-white shadow-glow-purple/40'
+                  ? 'bg-brand-blue/15 text-brand-blue-light'
                   : 'text-slate-400 hover:text-white'
               }`}
             >
-              <ShieldCheck className="w-3.5 h-3.5" />
+              <ShieldCheck aria-hidden="true" className="w-3.5 h-3.5" />
               <span>{isArabic ? 'الإدارة العليا' : 'Super Admin'}</span>
             </button>
           </div>
@@ -347,7 +349,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                     : 'text-slate-400 hover:text-slate-200'
                 }`}
               >
-                <Sparkles className="w-3.5 h-3.5 text-brand-blue-electric" />
+                <UserPlus aria-hidden="true" className="w-3.5 h-3.5 text-brand-blue-light" />
                 <span>{isArabic ? 'إنشاء حساب جديد وتفعيل' : 'Register & Activate'}</span>
               </button>
 
@@ -363,7 +365,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                     : 'text-slate-400 hover:text-slate-200'
                 }`}
               >
-                <User className="w-3.5 h-3.5" />
+                <User aria-hidden="true" className="w-3.5 h-3.5" />
                 <span>{isArabic ? 'تسجيل دخول مسجل' : 'Sign In'}</span>
               </button>
             </div>
@@ -371,8 +373,8 @@ export const LoginPage: React.FC<LoginPageProps> = ({
 
           {/* Security Alert Notice for Super Admin Role */}
           {role === 'SUPER_ADMIN' && (
-            <div className="mb-4 p-3 rounded-2xl bg-purple-950/40 border border-purple-500/30 text-[11px] text-purple-200 flex items-start gap-2">
-              <ShieldAlert className="w-4 h-4 text-brand-purple-light shrink-0 mt-0.5" />
+            <div className="mb-4 p-3 rounded-2xl bg-blue-950/40 border border-blue-500/30 text-[11px] text-blue-200 flex items-start gap-2">
+              <ShieldAlert aria-hidden="true" className="w-4 h-4 text-brand-blue-light shrink-0 mt-0.5" />
               <span className="leading-relaxed">
                 {isArabic
                   ? 'منطقة محمية: الدخول بحساب Firebase Auth آمن (كلمة المرور مشفّرة ولا تُخزَّن في الكود).'
@@ -385,7 +387,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
           {errorMessage && (
             <div className="mb-4 p-3.5 rounded-2xl bg-red-950/70 border border-red-500/50 text-red-200 text-xs space-y-2 animate-in fade-in">
               <div className="flex items-start gap-2.5">
-                <AlertCircle className="w-4 h-4 text-red-400 shrink-0 mt-0.5" />
+                <AlertCircle aria-hidden="true" className="w-4 h-4 text-red-400 shrink-0 mt-0.5" />
                 <span className="leading-relaxed">{errorMessage}</span>
               </div>
 
@@ -419,7 +421,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
           {/* Success Alert */}
           {successMessage && (
             <div className="mb-4 p-3.5 rounded-2xl bg-emerald-950/70 border border-emerald-500/50 text-emerald-200 text-xs flex items-start gap-2.5 animate-in fade-in">
-              <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+              <CheckCircle2 aria-hidden="true" className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
               <span>{successMessage}</span>
             </div>
           )}
@@ -430,20 +432,21 @@ export const LoginPage: React.FC<LoginPageProps> = ({
             {/* Field 1: Full Name (Student Register Mode Only) */}
             {role === 'STUDENT' && studentAuthMode === 'register' && (
               <div>
-                <label className="block text-xs font-semibold text-slate-300 mb-1">
+                <label htmlFor="reg-name" className="block text-xs font-semibold text-slate-300 mb-1">
                   {isArabic ? 'اسم الطالب بالكامل' : 'Full Student Name'}
                 </label>
                 <div className="relative">
                   <input
+                    id="reg-name"
                     type="text"
                     autoComplete="name"
                     required
                     value={fullName}
                     onChange={(e) => setFullName(e.target.value)}
                     placeholder={isArabic ? 'مثال: يوسف أحمد منصور' : 'e.g., Youssef Ahmed'}
-                    className="w-full px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-700 focus:border-brand-blue-electric text-white text-xs pl-10 rtl:pl-4 rtl:pr-10"
+                    className="w-full px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-700 focus:border-brand-blue-light text-white text-xs pl-10 rtl:pl-4 rtl:pr-10"
                   />
-                  <User className="w-4 h-4 text-slate-400 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />
+                  <User aria-hidden="true" className="w-4 h-4 text-slate-400 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />
                 </div>
               </div>
             )}
@@ -451,18 +454,19 @@ export const LoginPage: React.FC<LoginPageProps> = ({
             {/* Field: Academic Stage (Register Mode Only) */}
             {role === 'STUDENT' && studentAuthMode === 'register' && (
               <div>
-                <label className="block text-xs font-semibold text-slate-300 mb-1">
+                <label htmlFor="reg-stage" className="block text-xs font-semibold text-slate-300 mb-1">
                   {isArabic ? 'المرحلة الدراسية' : 'Academic Stage'}
                 </label>
                 <div className="relative">
                   <select
+                    id="reg-stage"
                     required
                     value={stage}
                     onChange={(e) => {
                       setStage(e.target.value);
                       setPath(prev => sanitizePath(e.target.value, prev));
                     }}
-                    className="w-full appearance-none px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-700 focus:border-brand-blue-electric text-white text-xs pl-10 rtl:pl-4 rtl:pr-10"
+                    className="w-full appearance-none px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-700 focus:border-brand-blue-light text-white text-xs pl-10 rtl:pl-4 rtl:pr-10"
                   >
                     <option value="">{isArabic ? 'اختر مرحلتك الدراسية...' : 'Select your stage...'}</option>
                     {ACADEMIC_STAGES.map(st => (
@@ -471,7 +475,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                       </option>
                     ))}
                   </select>
-                  <GraduationCap className="w-4 h-4 text-slate-400 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5 pointer-events-none" />
+                  <GraduationCap aria-hidden="true" className="w-4 h-4 text-slate-400 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5 pointer-events-none" />
                 </div>
               </div>
             )}
@@ -526,7 +530,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                     onClick={() => setGender('male')}
                     className={`min-h-[44px] py-2.5 rounded-xl text-xs font-bold border transition-colors ${
                       gender === 'male'
-                        ? 'bg-brand-blue/20 text-brand-blue-electric border-brand-blue/50'
+                        ? 'bg-brand-blue/20 text-brand-blue-light border-brand-blue/50'
                         : 'bg-slate-900/90 text-slate-400 border-slate-700'
                     }`}
                   >
@@ -537,7 +541,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                     onClick={() => setGender('female')}
                     className={`min-h-[44px] py-2.5 rounded-xl text-xs font-bold border transition-colors ${
                       gender === 'female'
-                        ? 'bg-brand-purple/20 text-brand-purple-light border-brand-purple/50'
+                        ? 'bg-brand-blue/20 text-brand-blue-light border-brand-blue/50'
                         : 'bg-slate-900/90 text-slate-400 border-slate-700'
                     }`}
                   >
@@ -550,11 +554,12 @@ export const LoginPage: React.FC<LoginPageProps> = ({
             {/* Field: Phone (Register Mode Only) */}
             {role === 'STUDENT' && studentAuthMode === 'register' && (
               <div>
-                <label className="block text-xs font-semibold text-slate-300 mb-1">
+                <label htmlFor="reg-phone" className="block text-xs font-semibold text-slate-300 mb-1">
                   {isArabic ? 'رقم التليفون' : 'Phone Number'}
                 </label>
                 <div className="relative">
                   <input
+                    id="reg-phone"
                     type="tel"
                     inputMode="tel"
                     autoComplete="tel"
@@ -562,23 +567,24 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                     value={phoneNumber}
                     onChange={(e) => setPhoneNumber(e.target.value)}
                     placeholder="01012345678"
-                    className="w-full px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-700 focus:border-brand-blue-electric text-white text-xs pl-10 rtl:pl-4 rtl:pr-10 font-mono"
+                    className="w-full px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-700 focus:border-brand-blue-light text-white text-xs pl-10 rtl:pl-4 rtl:pr-10 font-mono"
                     dir="ltr"
                   />
-                  <Phone className="w-4 h-4 text-slate-400 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />
+                  <Phone aria-hidden="true" className="w-4 h-4 text-slate-400 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />
                 </div>
               </div>
             )}
 
             {/* Field 2: Email */}
             <div>
-              <label className="block text-xs font-semibold text-slate-300 mb-1">
+              <label htmlFor="auth-email" className="block text-xs font-semibold text-slate-300 mb-1">
                 {role === 'SUPER_ADMIN' 
                   ? (isArabic ? 'البريد الإلكتروني المعتمد للمشرف' : 'Authorized Admin Email')
                   : (isArabic ? 'البريد الإلكتروني للطالب' : 'Student Email Address')}
               </label>
               <div className="relative">
                 <input
+                  id="auth-email"
                   type="email"
                   inputMode="email"
                   autoComplete="email"
@@ -586,16 +592,16 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="name@example.com"
-                  className="w-full px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-700 focus:border-brand-blue-electric text-white text-xs pl-10 rtl:pl-4 rtl:pr-10"
+                  className="w-full px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-700 focus:border-brand-blue-light text-white text-xs pl-10 rtl:pl-4 rtl:pr-10"
                 />
-                <Mail className="w-4 h-4 text-slate-400 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />
+                <Mail aria-hidden="true" className="w-4 h-4 text-slate-400 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />
               </div>
             </div>
 
             {/* Field 3: Password */}
             <div>
               <div className="flex items-center justify-between mb-1">
-                <label className="text-xs font-semibold text-slate-300">
+                <label htmlFor="auth-password" className="text-xs font-semibold text-slate-300">
                   {isArabic ? 'كلمة المرور' : 'Password'}
                 </label>
                 {studentAuthMode === 'signin' && (
@@ -610,22 +616,23 @@ export const LoginPage: React.FC<LoginPageProps> = ({
               </div>
               <div className="relative">
                 <input
+                  id="auth-password"
                   type={showPassword ? 'text' : 'password'}
                   autoComplete={role === 'STUDENT' && studentAuthMode === 'register' ? 'new-password' : 'current-password'}
                   required
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="••••••••••••"
-                  className="w-full px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-700 focus:border-brand-blue-electric text-white text-xs pl-10 pr-10 rtl:pl-10 rtl:pr-10"
+                  className="w-full px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-700 focus:border-brand-blue-light text-white text-xs pl-10 pr-10 rtl:pl-10 rtl:pr-10"
                 />
-                <Lock className="w-4 h-4 text-slate-400 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />
+                <Lock aria-hidden="true" className="w-4 h-4 text-slate-400 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />
                 <button
                   type="button"
                   onClick={() => setShowPassword(v => !v)}
-                  className="absolute top-2.5 right-3 rtl:right-auto rtl:left-3 text-slate-400 hover:text-white"
-                  tabIndex={-1}
+                  aria-label={showPassword ? (isArabic ? 'إخفاء كلمة المرور' : 'Hide password') : (isArabic ? 'إظهار كلمة المرور' : 'Show password')}
+                  className="absolute top-1/2 -translate-y-1/2 right-0.5 rtl:right-auto rtl:left-0.5 w-11 h-11 flex items-center justify-center rounded-lg text-slate-400 hover:text-white"
                 >
-                  {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                  {showPassword ? <EyeOff aria-hidden="true" className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                 </button>
               </div>
             </div>
@@ -634,7 +641,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
             {role === 'STUDENT' && studentAuthMode === 'register' && (
               <div className="pt-2 space-y-3" id="plans">
                 <div>
-                  <h2 className="text-sm font-black text-white">{isArabic ? 'الباقات' : 'Plans'}</h2>
+                  <h2 className="text-lg font-black text-white">{isArabic ? 'الباقات' : 'Plans'}</h2>
                   <p className="text-xs text-slate-400 mt-1">
                     {isArabic
                       ? 'معندكش كود؟ اختار باقتك ومدتها وابعت طلبك على واتساب، وبعدها اكتب الكود اللي هيوصلك تحت.'
@@ -649,8 +656,8 @@ export const LoginPage: React.FC<LoginPageProps> = ({
             {role === 'STUDENT' && studentAuthMode === 'register' && (
               <div className="p-3 rounded-2xl bg-brand-blue/10 border border-brand-blue/30 space-y-2">
                 <div className="flex items-center justify-between">
-                  <label className="block text-xs font-bold text-brand-blue-electric flex items-center gap-1.5">
-                    <KeyRound className="w-3.5 h-3.5" />
+                  <label htmlFor="reg-activation" className="block text-xs font-bold text-brand-blue-light flex items-center gap-1.5">
+                    <KeyRound aria-hidden="true" className="w-3.5 h-3.5" />
                     <span>{isArabic ? 'كود التفعيل (Activation Code)' : 'Activation Code'}</span>
                   </label>
                   <span className="text-[10px] text-slate-400 font-medium">
@@ -659,6 +666,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                 </div>
                 <div className="relative">
                   <input
+                    id="reg-activation"
                     type="text"
                     autoComplete="off"
                     autoCapitalize="characters"
@@ -667,9 +675,9 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                     value={activationCode}
                     onChange={(e) => setActivationCode(e.target.value.toUpperCase())}
                     placeholder="SSP-PRO-2026-XXXX"
-                    className="w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-brand-blue/40 focus:border-brand-blue-electric text-white font-mono text-xs pl-10 rtl:pl-4 rtl:pr-10 uppercase tracking-wider"
+                    className="w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-brand-blue/40 focus:border-brand-blue-light text-white font-mono text-xs pl-10 rtl:pl-4 rtl:pr-10 uppercase tracking-wider"
                   />
-                  <KeyRound className="w-4 h-4 text-brand-blue-light absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />
+                  <KeyRound aria-hidden="true" className="w-4 h-4 text-brand-blue-light absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />
                 </div>
                 <p className="text-[11px] text-slate-400">
                   {isArabic 
@@ -683,27 +691,27 @@ export const LoginPage: React.FC<LoginPageProps> = ({
             <button
               type="submit"
               disabled={loading}
-              className={`min-h-[44px] w-full py-3.5 rounded-xl font-bold text-xs sm:text-sm text-white transition-all shadow-glow-combo active:scale-[0.99] flex items-center justify-center gap-2 mt-4 ${
+              className={`min-h-[44px] w-full px-3 py-2.5 rounded-xl font-bold text-xs text-white transition-all  active:scale-[0.99] flex items-center justify-center gap-2 mt-4 ${
                 role === 'SUPER_ADMIN'
-                  ? 'bg-gradient-to-r from-brand-purple to-purple-800 hover:from-purple-600 hover:to-purple-900 shadow-glow-purple/40'
-                  : 'bg-gradient-to-r from-brand-blue to-brand-blue-dark hover:from-blue-600 hover:to-blue-800 shadow-glow-blue/40'
+                  ? 'bg-brand-blue hover:bg-brand-blue-dark '
+                  : 'bg-brand-blue hover:bg-brand-blue-dark '
               }`}
             >
               {loading ? (
                 <span className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" />
               ) : role === 'SUPER_ADMIN' ? (
                 <>
-                  <ShieldCheck className="w-4 h-4" />
+                  <ShieldCheck aria-hidden="true" className="w-4 h-4" />
                   <span>{isArabic ? 'دخول لوحة المشرف العام' : 'Sign In as Super Admin'}</span>
                 </>
               ) : studentAuthMode === 'register' ? (
                 <>
-                  <Sparkles className="w-4 h-4" />
+                  <KeyRound aria-hidden="true" className="w-4 h-4" />
                   <span>{isArabic ? 'تفعيل الكود والدخول للصفحة الرئيسية' : 'Activate Code & Enter Home Page'}</span>
                 </>
               ) : (
                 <>
-                  <UserCheck className="w-4 h-4" />
+                  <UserCheck aria-hidden="true" className="w-4 h-4" />
                   <span>{isArabic ? 'تسجيل الدخول إلى حسابي' : 'Sign In to My Account'}</span>
                 </>
               )}
@@ -714,7 +722,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
           {!(role === 'STUDENT' && studentAuthMode === 'register') && role === 'STUDENT' && (
             <div className="mt-5 pt-4 border-t border-slate-800/80 space-y-3" id="plans">
               <div>
-                <h2 className="text-sm font-black text-white">{isArabic ? 'الباقات' : 'Plans'}</h2>
+                <h2 className="text-lg font-black text-white">{isArabic ? 'الباقات' : 'Plans'}</h2>
                 <p className="text-xs text-slate-400 mt-1">
                   {isArabic ? 'اختار باقتك ومدتها وابعت طلبك على واتساب.' : 'Pick your plan and length, then send your request on WhatsApp.'}
                 </p>
@@ -729,7 +737,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
       {/* Forgot Password Workflow Modal */}
       {showForgotModal && (
         <div className="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="glass-panel max-w-md w-full rounded-3xl p-6 border border-slate-800 bg-slate-900 space-y-4">
+          <div className="panel max-w-md w-full rounded-3xl p-6 border border-slate-800 bg-slate-900 space-y-4">
             <div className="flex items-center justify-between">
               <h3 className="font-bold text-white text-base">
                 {isArabic ? 'استعادة كلمة المرور المشفرة' : 'Secure Password Recovery'}
@@ -754,7 +762,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
               />
               {forgotSent ? (
                 <div className="p-3 rounded-xl bg-emerald-950 text-emerald-300 text-xs flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4" />
+                  <CheckCircle2 aria-hidden="true" className="w-4 h-4" />
                   <span>{isArabic ? 'تم إرسال رابط إعادة الضبط لبريدك الإلكتروني بنجاح!' : 'Encrypted reset token dispatched to your email!'}</span>
                 </div>
               ) : (
@@ -771,7 +779,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
       )}
 
       {/* Footer */}
-      <footer className="max-w-5xl mx-auto w-full text-center text-xs text-slate-500 py-2">
+      <footer className="max-w-5xl mx-auto w-full text-center text-xs text-slate-400 py-2">
         Smart Study Planner • Official Security Architecture
       </footer>
 

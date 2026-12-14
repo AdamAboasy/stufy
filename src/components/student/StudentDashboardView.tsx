@@ -1,4 +1,5 @@
 import { PlansModal } from '../plans/PlansModal';
+import { useModalEscape } from '../../lib/useModalEscape';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { GeneratedPlan, Student, StudyProfile, StudySession } from '../../types';
 import { Logo } from '../brand/Logo';
@@ -11,35 +12,37 @@ import { WeekRhythm } from './WeekRhythm';
 import { overdueSessions, rescheduleOverdue } from '../../lib/reschedule';
 import { formatDateAr, planProgressPercent } from '../../lib/planEngine';
 import {
-  Flame,
-  Calendar,
-  Clock,
-  CheckCircle,
-  BookOpen,
+  AlertTriangle,
   Award,
-  Sparkles,
-  KeyRound,
-  TrendingUp,
-  FileText,
-  LogOut,
-  Shield,
-  Laptop,
-  Smartphone,
-  Tablet,
+  BookOpen,
+  Calendar,
+  CheckCircle,
   CheckCircle2,
-  Library,
+  Clock,
+  FileText,
+  Flame,
+  Globe,
   GraduationCap,
-  ShieldCheck,
-  Target,
   Home,
-  Settings,
+  KeyRound,
+  Laptop,
+  Library,
+  ListTodo,
+  LogOut,
+  MoreHorizontal,
+  Package,
+  Play,
   PlusCircle,
   RefreshCw,
-  Globe,
-  MoreHorizontal,
+  Settings,
+  Shield,
+  ShieldCheck,
+  Smartphone,
+  Tablet,
+  Target,
   Trash2,
-  AlertTriangle,
-  X
+  TrendingUp,
+  X,
 } from 'lucide-react';
 
 interface StudentDashboardViewProps {
@@ -84,6 +87,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
     path: student.academicPath
   });
   const [menuOpen, setMenuOpen] = useState(false);
+  useModalEscape(menuOpen, () => setMenuOpen(false));
   const [saveNote, setSaveNote] = useState<string | null>(null);
 
   const plan = student.generatedPlan || null;
@@ -163,29 +167,29 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
   /* ---------- small UI helpers ---------- */
 
   const kindStyles = (kind: StudySession['kind']) => {
-    if (kind === 'revision') return { bg: 'bg-purple-950/60', text: 'text-purple-300', border: 'border-purple-500/30', labelAr: 'مراجعة', labelEn: 'Revision' };
+    if (kind === 'revision') return { bg: 'bg-blue-950/60', text: 'text-blue-300', border: 'border-blue-500/30', labelAr: 'مراجعة', labelEn: 'Revision' };
     if (kind === 'mock') return { bg: 'bg-emerald-950/60', text: 'text-emerald-300', border: 'border-emerald-500/30', labelAr: 'امتحان تجريبي', labelEn: 'Mock exam' };
-    return { bg: 'bg-brand-blue/15', text: 'text-brand-blue-electric', border: 'border-brand-blue/30', labelAr: 'مذاكرة', labelEn: 'Study' };
+    return { bg: 'bg-brand-blue/15', text: 'text-brand-blue-light', border: 'border-brand-blue/30', labelAr: 'مذاكرة', labelEn: 'Study' };
   };
 
   const navItems: { key: SubTab; labelAr: string; labelEn: string; icon: React.ReactNode }[] = [
-    { key: 'home', labelAr: 'الرئيسية', labelEn: 'Home', icon: <Home className="w-5 h-5" /> },
-    { key: 'plan', labelAr: 'خطتي', labelEn: 'My plan', icon: <Calendar className="w-5 h-5" /> },
-    { key: 'curriculum', labelAr: 'منهجي', labelEn: 'Curriculum', icon: <Library className="w-5 h-5" /> },
-    { key: 'exam', labelAr: 'الامتحان', labelEn: 'Exam', icon: <Target className="w-5 h-5" /> },
-    { key: 'settings', labelAr: 'إعداداتي', labelEn: 'Settings', icon: <Settings className="w-5 h-5" /> }
+    { key: 'home', labelAr: 'الرئيسية', labelEn: 'Home', icon: <Home aria-hidden="true" className="w-5 h-5" /> },
+    { key: 'plan', labelAr: 'خطتي', labelEn: 'My plan', icon: <Calendar aria-hidden="true" className="w-5 h-5" /> },
+    { key: 'curriculum', labelAr: 'منهجي', labelEn: 'Curriculum', icon: <Library aria-hidden="true" className="w-5 h-5" /> },
+    { key: 'exam', labelAr: 'الامتحان', labelEn: 'Exam', icon: <Target aria-hidden="true" className="w-5 h-5" /> },
+    { key: 'settings', labelAr: 'إعداداتي', labelEn: 'Settings', icon: <Settings aria-hidden="true" className="w-5 h-5" /> }
   ];
 
   const desktopTabs: { key: SubTab; labelAr: string; labelEn: string; icon: React.ReactNode }[] = [
     ...navItems,
-    { key: 'devices', labelAr: 'الأجهزة والاشتراك', labelEn: 'Devices & Plan', icon: <ShieldCheck className="w-5 h-5" /> }
+    { key: 'devices', labelAr: 'الأجهزة والاشتراك', labelEn: 'Devices & Plan', icon: <ShieldCheck aria-hidden="true" className="w-5 h-5" /> }
   ];
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col font-sans selection:bg-brand-blue selection:text-white">
 
       {/* ============ Header ============ */}
-      <header className="bg-slate-900/95 border-b border-slate-800 sticky top-0 z-40 backdrop-blur-md">
+      <header className="bg-slate-900/95 border-b border-slate-800 sticky top-0 z-40">
         <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-2.5 flex items-center justify-between gap-2">
 
           <button onClick={() => setActiveSubTab('home')} className="flex items-center gap-2 min-w-0">
@@ -195,8 +199,8 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
           <div className="flex items-center gap-1.5 sm:gap-2">
 
             {/* Subscription badge (desktop) */}
-            <div className="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-gradient-to-r from-brand-purple/20 to-brand-blue/20 border border-brand-purple/40 text-xs font-bold text-white">
-              <Award className="w-4 h-4 text-brand-purple-light" />
+            <div className="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-gradient-to-r from-brand-blue/20 to-brand-blue/20 border border-brand-blue/40 text-xs font-bold text-white">
+              <Award aria-hidden="true" className="w-4 h-4 text-brand-blue-light" />
               <span>{student.subscriptionPlan}</span>
             </div>
 
@@ -204,9 +208,10 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
               <button
                 onClick={onToggleLanguage}
                 className="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-bold"
+                aria-label={isArabic ? 'Switch to English' : 'التحويل للعربية'}
                 title={isArabic ? 'Switch to English' : 'التحويل للعربية'}
               >
-                <Globe className="w-4 h-4" />
+                <Globe aria-hidden="true" className="w-4 h-4" />
               </button>
             )}
 
@@ -241,7 +246,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                       onClick={() => { setMenuOpen(false); setActiveSubTab('settings'); }}
                       className="w-full flex items-center gap-2 px-3 py-2.5 rounded-xl text-xs font-semibold text-slate-200 hover:bg-slate-800"
                     >
-                      <Settings className="w-4 h-4 text-brand-blue-electric" />
+                      <Settings aria-hidden="true" className="w-4 h-4 text-brand-blue-light" />
                       {isArabic ? 'إعدادات الحساب' : 'Account settings'}
                     </button>
 
@@ -249,16 +254,16 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                       onClick={() => { setMenuOpen(false); onGoToActivation(); }}
                       className="w-full flex items-center gap-2 px-3 py-2.5 rounded-xl text-xs font-semibold text-slate-200 hover:bg-slate-800"
                     >
-                      <KeyRound className="w-4 h-4 text-brand-blue-electric" />
+                      <KeyRound aria-hidden="true" className="w-4 h-4 text-brand-blue-light" />
                       {isArabic ? 'تفعيل كود' : 'Redeem code'}
                     </button>
 
                     {isAdmin && (
                       <button
                         onClick={() => { setMenuOpen(false); onSwitchToAdmin(); }}
-                        className="w-full flex items-center gap-2 px-3 py-2.5 rounded-xl text-xs font-semibold text-purple-200 hover:bg-purple-950/50"
+                        className="w-full flex items-center gap-2 px-3 py-2.5 rounded-xl text-xs font-semibold text-blue-200 hover:bg-blue-950/50"
                       >
-                        <Shield className="w-4 h-4 text-purple-400" />
+                        <Shield aria-hidden="true" className="w-4 h-4 text-blue-400" />
                         {isArabic ? 'لوحة الإدارة' : 'Admin dashboard'}
                       </button>
                     )}
@@ -267,7 +272,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                       onClick={() => { setMenuOpen(false); onLogout(); }}
                       className="w-full flex items-center gap-2 px-3 py-2.5 rounded-xl text-xs font-semibold text-red-300 hover:bg-red-950/50"
                     >
-                      <LogOut className="w-4 h-4" />
+                      <LogOut aria-hidden="true" className="w-4 h-4" />
                       {isArabic ? 'تسجيل الخروج' : 'Log out'}
                     </button>
                   </div>
@@ -303,7 +308,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
 
         {saveNote && (
           <div className="p-3 rounded-2xl bg-emerald-950/80 border border-emerald-500/40 text-emerald-200 text-xs font-bold flex items-center gap-2">
-            <CheckCircle2 className="w-4 h-4" />
+            <CheckCircle2 aria-hidden="true" className="w-4 h-4" />
             {saveNote}
           </div>
         )}
@@ -313,18 +318,16 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
           <div className="space-y-4 sm:space-y-6">
 
             {/* Welcome hero */}
-            <div className="glass-panel rounded-3xl p-5 sm:p-7 border border-slate-800 relative overflow-hidden bg-gradient-to-br from-slate-900/90 via-slate-900/60 to-brand-navy-900/40">
-              <div className="absolute top-0 right-0 w-64 h-64 bg-brand-blue/15 rounded-full blur-3xl pointer-events-none" />
-              <div className="absolute bottom-0 left-0 w-64 h-64 bg-brand-purple/15 rounded-full blur-3xl pointer-events-none" />
+            <div className="panel rounded-3xl p-5 sm:p-7 border border-slate-800 relative overflow-hidden bg-gradient-to-br from-slate-900/90 via-slate-900/60 to-brand-navy-900/40">
 
               <div className="relative z-10 space-y-4">
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-brand-blue/20 text-brand-blue-electric border border-brand-blue/30">
-                    <Sparkles className="w-3 h-3" />
+                  <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-brand-blue/20 text-brand-blue-light border border-brand-blue/30">
+                    <GraduationCap aria-hidden="true" className="w-3 h-3" />
                     {isArabic ? student.academicYearAr || student.academicYear : student.academicYear}
                   </span>
                   <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-950/60 text-emerald-400 border border-emerald-500/30">
-                    <CheckCircle2 className="w-3 h-3" />
+                    <CheckCircle2 aria-hidden="true" className="w-3 h-3" />
                     {isArabic ? `باقة ${student.subscriptionPlan}` : `${student.subscriptionPlan} plan`}
                   </span>
                 </div>
@@ -349,9 +352,9 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                 {/* Primary CTA */}
                 <button
                   onClick={() => setShowBuilder(true)}
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-gradient-to-r from-brand-blue to-brand-purple text-white text-sm font-bold shadow-glow-combo active:scale-[0.99]"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-brand-blue text-white text-sm font-bold  active:scale-[0.99]"
                 >
-                  <PlusCircle className="w-5 h-5" />
+                  <PlusCircle aria-hidden="true" className="w-5 h-5" />
                   {plan
                     ? (isArabic ? 'إعادة توزيع الجدول' : 'Rebuild the schedule')
                     : (isArabic ? 'اختار سنتك وابنِ جدولك' : 'Pick your year & build your schedule')}
@@ -361,7 +364,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
                   <div className="p-3 rounded-2xl bg-slate-900/90 border border-slate-800 text-center">
                     <div className="flex items-center justify-center gap-1 text-amber-400 text-[10px] font-bold mb-0.5">
-                      <Flame className="w-3.5 h-3.5 fill-amber-400" />
+                      <Flame aria-hidden="true" className="w-3.5 h-3.5 fill-amber-400" />
                       {isArabic ? 'التزام' : 'Streak'}
                     </div>
                     <div className="text-lg font-black text-white">
@@ -371,27 +374,27 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                   </div>
 
                   <div className="p-3 rounded-2xl bg-slate-900/90 border border-slate-800 text-center">
-                    <div className="flex items-center justify-center gap-1 text-brand-blue-electric text-[10px] font-bold mb-0.5">
-                      <TrendingUp className="w-3.5 h-3.5" />
+                    <div className="flex items-center justify-center gap-1 text-brand-blue-light text-[10px] font-bold mb-0.5">
+                      <TrendingUp aria-hidden="true" className="w-3.5 h-3.5" />
                       {isArabic ? 'الخطة' : 'Plan'}
                     </div>
-                    <div className="text-lg font-black text-brand-blue-electric">{overallPlanProgress}%</div>
+                    <div className="text-lg font-black text-brand-blue-light">{overallPlanProgress}%</div>
                   </div>
 
                   <div className="p-3 rounded-2xl bg-slate-900/90 border border-slate-800 text-center">
                     <div className="flex items-center justify-center gap-1 text-emerald-400 text-[10px] font-bold mb-0.5">
-                      <CheckCircle className="w-3.5 h-3.5" />
+                      <CheckCircle aria-hidden="true" className="w-3.5 h-3.5" />
                       {isArabic ? 'خلصت' : 'Done'}
                     </div>
                     <div className="text-lg font-black text-white">{completedSessions}</div>
                   </div>
 
                   <div className="p-3 rounded-2xl bg-slate-900/90 border border-slate-800 text-center">
-                    <div className="flex items-center justify-center gap-1 text-purple-400 text-[10px] font-bold mb-0.5">
-                      <Target className="w-3.5 h-3.5" />
+                    <div className="flex items-center justify-center gap-1 text-blue-400 text-[10px] font-bold mb-0.5">
+                      <Target aria-hidden="true" className="w-3.5 h-3.5" />
                       {isArabic ? 'للامتحان' : 'Exam in'}
                     </div>
-                    <div className="text-lg font-black text-purple-300">
+                    <div className="text-lg font-black text-blue-300">
                       {examDaysLeft}
                       <span className="text-[10px] font-normal text-slate-400 mr-1 rtl:mr-0 rtl:ml-1">{isArabic ? 'يوم' : 'd'}</span>
                     </div>
@@ -442,9 +445,9 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
 
             {!plan ? (
               /* Empty state: الطالب يختار سنته ويوصف يومه → البرنامج يوزّع المنهج */
-              <div className="glass-panel rounded-3xl border border-slate-800 p-6 sm:p-10 text-center space-y-4">
+              <div className="panel rounded-3xl border border-slate-800 p-6 sm:p-10 text-center space-y-4">
                 <div className="w-16 h-16 mx-auto rounded-3xl bg-brand-blue/15 border border-brand-blue/30 flex items-center justify-center">
-                  <GraduationCap className="w-8 h-8 text-brand-blue-electric" />
+                  <GraduationCap aria-hidden="true" className="w-8 h-8 text-brand-blue-light" />
                 </div>
                 <h2 className="text-lg font-bold text-white">
                   {isArabic ? 'خطوتين ونطلعلك جدول كامل' : 'Two steps to your full schedule'}
@@ -456,11 +459,11 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 max-w-md mx-auto pt-2 text-start">
                   {[
-                    { ar: '١. اختار سنتك', en: '1. Pick your year', icon: <GraduationCap className="w-4 h-4" /> },
-                    { ar: '٢. وصف يومك', en: '2. Describe your day', icon: <Clock className="w-4 h-4" /> }
+                    { ar: '١. اختار سنتك', en: '1. Pick your year', icon: <GraduationCap aria-hidden="true" className="w-4 h-4" /> },
+                    { ar: '٢. وصف يومك', en: '2. Describe your day', icon: <Clock aria-hidden="true" className="w-4 h-4" /> }
                   ].map((st, i) => (
                     <div key={i} className="p-3 rounded-xl bg-slate-900 border border-slate-800 text-[11px] font-semibold text-slate-300 flex items-center gap-2">
-                      <span className="text-brand-blue-electric">{st.icon}</span>
+                      <span className="text-brand-blue-light">{st.icon}</span>
                       {isArabic ? st.ar : st.en}
                     </div>
                   ))}
@@ -469,14 +472,14 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                   onClick={() => setShowBuilder(true)}
                   className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-brand-blue hover:bg-brand-blue-dark text-white text-sm font-bold"
                 >
-                  <Sparkles className="w-4 h-4" />
+                  <Play aria-hidden="true" className="w-4 h-4" />
                   {isArabic ? 'يلا نبدأ' : "Let's start"}
                 </button>
 
                 {activeStudent.dailyTasks?.length > 0 && (
                   <div className="pt-4 border-t border-slate-800 text-start space-y-2">
                     <h3 className="text-xs font-bold text-slate-300 flex items-center gap-1.5">
-                      <Clock className="w-4 h-4 text-brand-blue-electric" />
+                      <Clock aria-hidden="true" className="w-4 h-4 text-brand-blue-light" />
                       {isArabic ? 'مهامك الحالية' : 'Your current tasks'}
                     </h3>
                     {activeStudent.dailyTasks.map(task => (
@@ -490,13 +493,13 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                         <div className={`w-4 h-4 rounded-md flex items-center justify-center shrink-0 ${
                           task.isCompleted ? 'bg-emerald-500' : 'border-2 border-slate-600'
                         }`}>
-                          {task.isCompleted && <CheckCircle className="w-3 h-3 text-white" />}
+                          {task.isCompleted && <CheckCircle aria-hidden="true" className="w-3 h-3 text-white" />}
                         </div>
                         <div className="min-w-0 flex-1">
                           <div className={`text-[11px] font-semibold truncate ${task.isCompleted ? 'text-slate-400 line-through' : 'text-slate-200'}`}>
                             {isArabic ? task.titleAr || task.title : task.title}
                           </div>
-                          <div className="text-[10px] text-slate-500 mt-0.5">
+                          <div className="text-[10px] text-slate-400 mt-0.5">
                             {task.subject} • {task.scheduledTime} • {task.durationMinutes}m
                           </div>
                         </div>
@@ -509,10 +512,10 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
               <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-6">
 
                 {/* Today's sessions */}
-                <div className="lg:col-span-2 glass-panel rounded-3xl p-5 border border-slate-800 space-y-4">
+                <div className="lg:col-span-2 panel rounded-3xl p-5 border border-slate-800 space-y-4">
                   <div className="flex items-center justify-between gap-2">
                     <h2 className="text-sm sm:text-base font-bold text-white flex items-center gap-2">
-                      <Clock className="w-5 h-5 text-brand-blue-electric" />
+                      <Clock aria-hidden="true" className="w-5 h-5 text-brand-blue-light" />
                       {isArabic ? 'مهام النهاردة' : "Today's sessions"}
                     </h2>
                     <span className="text-[11px] text-slate-400 font-mono">
@@ -541,7 +544,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                             <div className={`mt-0.5 w-5 h-5 rounded-lg flex items-center justify-center shrink-0 ${
                               session.isCompleted ? 'bg-emerald-500 text-white' : 'border-2 border-slate-600'
                             }`}>
-                              {session.isCompleted && <CheckCircle className="w-3.5 h-3.5" />}
+                              {session.isCompleted && <CheckCircle aria-hidden="true" className="w-3.5 h-3.5" />}
                             </div>
                             <div className="min-w-0 flex-1">
                               <h3 className={`text-xs sm:text-sm font-bold ${session.isCompleted ? 'text-slate-400 line-through' : 'text-white'}`}>
@@ -572,15 +575,15 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
 
                 {/* Side: exam countdown + next up */}
                 <div className="space-y-4">
-                  <div className="glass-panel rounded-3xl p-5 border border-slate-800 space-y-3 bg-gradient-to-br from-brand-purple/10 to-transparent">
+                  <div className="panel rounded-3xl p-5 border border-slate-800 space-y-3 bg-gradient-to-br from-brand-blue/10 to-transparent">
                     <h3 className="text-sm font-bold text-white flex items-center gap-2">
-                      <Calendar className="w-4 h-4 text-brand-purple-light" />
+                      <Calendar aria-hidden="true" className="w-4 h-4 text-brand-blue-light" />
                       {isArabic ? 'الامتحان' : 'Exam'}
                     </h3>
                     <div className="p-3 rounded-2xl bg-slate-900 border border-slate-800 space-y-1">
                       <div className="text-[11px] text-slate-400">{isArabic ? 'تاريخ الامتحان' : 'Exam date'}</div>
                       <div className="text-sm font-black text-white">{formatDateAr(plan.examDate)}</div>
-                      <div className="text-brand-purple-light font-bold text-xs">
+                      <div className="text-brand-blue-light font-bold text-xs">
                         {isArabic ? `باقي ${examDaysLeft} يوم` : `${examDaysLeft} days left`}
                       </div>
                     </div>
@@ -591,9 +594,9 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                     </div>
                   </div>
 
-                  <div className="glass-panel rounded-3xl p-5 border border-slate-800 space-y-2.5">
+                  <div className="panel rounded-3xl p-5 border border-slate-800 space-y-2.5">
                     <h3 className="text-sm font-bold text-white flex items-center gap-2">
-                      <Sparkles className="w-4 h-4 text-brand-blue-electric" />
+                      <ListTodo aria-hidden="true" className="w-4 h-4 text-brand-blue-light" />
                       {isArabic ? 'الجاي في خطتك' : 'Up next'}
                     </h3>
                     {nextSessions.length === 0 && (
@@ -602,7 +605,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                     {nextSessions.map(s => (
                       <div key={`next-${s.id}`} className="p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-[11px] flex items-center justify-between gap-2">
                         <span className="text-slate-300 truncate">{isArabic ? s.titleAr : s.title}</span>
-                        <span className="text-slate-500 font-mono shrink-0">{s.date.slice(5)}</span>
+                        <span className="text-slate-400 font-mono shrink-0">{s.date.slice(5)}</span>
                       </div>
                     ))}
                   </div>
@@ -623,8 +626,8 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
               </div>
             )}
             {!plan ? (
-              <div className="glass-panel rounded-3xl border border-slate-800 p-8 text-center space-y-3">
-                <Calendar className="w-10 h-10 text-slate-600 mx-auto" />
+              <div className="panel rounded-3xl border border-slate-800 p-8 text-center space-y-3">
+                <Calendar aria-hidden="true" className="w-10 h-10 text-slate-600 mx-auto" />
                 <p className="text-sm text-slate-300 font-bold">{isArabic ? 'لسه ما اتظبطش جدولك' : 'No schedule yet'}</p>
                 <button
                   onClick={() => setShowBuilder(true)}
@@ -636,7 +639,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
             ) : (
               <>
                 {/* Plan header */}
-                <div className="glass-panel rounded-3xl border border-slate-800 p-5 space-y-4">
+                <div className="panel rounded-3xl border border-slate-800 p-5 space-y-4">
                   <div className="flex items-start justify-between gap-3">
                     <div className="min-w-0">
                       <h2 className="text-sm sm:text-base font-bold text-white truncate">{plan.bookTitle}</h2>
@@ -648,16 +651,17 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                     <button
                       onClick={handleDeletePlan}
                       className="p-2 rounded-xl bg-red-950/60 text-red-300 border border-red-500/30 shrink-0"
+                      aria-label={isArabic ? 'حذف الخطة' : 'Delete plan'}
                       title={isArabic ? 'حذف الخطة' : 'Delete plan'}
                     >
-                      <Trash2 className="w-4 h-4" />
+                      <Trash2 aria-hidden="true" className="w-4 h-4" />
                     </button>
                   </div>
 
                   <div>
                     <div className="flex justify-between text-[11px] mb-1">
                       <span className="text-slate-400">{isArabic ? 'تقدم الخطة' : 'Plan progress'}</span>
-                      <span className="font-bold text-brand-blue-electric">{overallPlanProgress}%</span>
+                      <span className="font-bold text-brand-blue-light">{overallPlanProgress}%</span>
                     </div>
                     <div className="w-full bg-slate-800 h-2.5 rounded-full overflow-hidden">
                       <div
@@ -678,23 +682,23 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                     </div>
                     <div className="p-2.5 rounded-xl bg-slate-900 border border-slate-800">
                       <div className="text-[10px] text-slate-400">{isArabic ? 'الامتحان' : 'Exam'}</div>
-                      <div className="text-[11px] font-bold text-purple-300 font-mono">{plan.examDate.slice(5)}</div>
+                      <div className="text-[11px] font-bold text-blue-300 font-mono">{plan.examDate.slice(5)}</div>
                     </div>
                   </div>
                 </div>
 
                 {/* Revision rounds */}
                 {plan.rounds.length > 0 && (
-                  <div className="glass-panel rounded-3xl border border-slate-800 p-5 space-y-3">
+                  <div className="panel rounded-3xl border border-slate-800 p-5 space-y-3">
                     <h3 className="text-sm font-bold text-white flex items-center gap-2">
-                      <RefreshCw className="w-4 h-4 text-brand-purple-light" />
+                      <RefreshCw aria-hidden="true" className="w-4 h-4 text-brand-blue-light" />
                       {isArabic ? 'جولات المراجعة' : 'Revision rounds'}
                     </h3>
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
                       {plan.rounds.map(r => (
                         <div key={r.id} className="p-3 rounded-2xl bg-slate-900 border border-slate-800 space-y-1.5">
                           <div className="flex items-center justify-between">
-                            <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-brand-purple/20 text-brand-purple-light border border-brand-purple/30">
+                            <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-brand-blue/20 text-brand-blue-light border border-brand-blue/30">
                               {isArabic ? `جولة ${r.roundNumber}` : `Round ${r.roundNumber}`}
                             </span>
                             <span className="text-[10px] text-slate-400 font-mono">{r.status}</span>
@@ -708,7 +712,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                 )}
 
                 {/* Full schedule grouped by date */}
-                <div className="glass-panel rounded-3xl border border-slate-800 p-5 space-y-3">
+                <div className="panel rounded-3xl border border-slate-800 p-5 space-y-3">
                   <h3 className="text-sm font-bold text-white">{isArabic ? 'جدول المذاكرة كامل' : 'Full schedule'}</h3>
                   <div className="space-y-2 max-h-[26rem] overflow-y-auto pr-1">
                     {plan.sessions.map(session => {
@@ -724,13 +728,13 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                           <div className={`w-4 h-4 rounded-md flex items-center justify-center shrink-0 ${
                             session.isCompleted ? 'bg-emerald-500' : 'border-2 border-slate-600'
                           }`}>
-                            {session.isCompleted && <CheckCircle className="w-3 h-3 text-white" />}
+                            {session.isCompleted && <CheckCircle aria-hidden="true" className="w-3 h-3 text-white" />}
                           </div>
                           <div className="min-w-0 flex-1">
                             <div className={`text-[11px] font-semibold truncate ${session.isCompleted ? 'text-slate-400 line-through' : 'text-slate-200'}`}>
                               {isArabic ? session.titleAr : session.title}
                             </div>
-                            <div className="flex items-center gap-1.5 text-[10px] text-slate-500 mt-0.5">
+                            <div className="flex items-center gap-1.5 text-[10px] text-slate-400 mt-0.5">
                               <span className={`px-1 rounded ${st.bg} ${st.text}`}>{isArabic ? st.labelAr : st.labelEn}</span>
                               <span className="font-mono">{session.date}</span>
                               <span>• {session.durationMinutes}m</span>
@@ -751,21 +755,21 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
           <div className="space-y-4">
             <div className="flex items-center justify-between gap-2">
               <h2 className="text-sm sm:text-base font-bold text-white flex items-center gap-2">
-                <Library className="w-5 h-5 text-brand-blue-electric" />
+                <Library aria-hidden="true" className="w-5 h-5 text-brand-blue-light" />
                 {isArabic ? 'منهج سنتي' : 'My curriculum'}
               </h2>
               <button
                 onClick={() => setShowBuilder(true)}
                 className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-800 text-slate-200 text-[11px] font-bold"
               >
-                <RefreshCw className="w-4 h-4" />
+                <RefreshCw aria-hidden="true" className="w-4 h-4" />
                 {isArabic ? 'إعادة ضبط الجدول' : 'Rebuild schedule'}
               </button>
             </div>
 
             {!curriculum ? (
-              <div className="glass-panel rounded-3xl border border-slate-800 p-8 text-center space-y-3">
-                <GraduationCap className="w-10 h-10 text-slate-600 mx-auto" />
+              <div className="panel rounded-3xl border border-slate-800 p-8 text-center space-y-3">
+                <GraduationCap aria-hidden="true" className="w-10 h-10 text-slate-600 mx-auto" />
                 <p className="text-xs text-slate-400">
                   {isArabic ? 'اختار سنتك الدراسية عشان نحمّل منهجك.' : 'Pick your academic year to load your curriculum.'}
                 </p>
@@ -778,12 +782,12 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
               </div>
             ) : (
               <>
-                <div className="glass-panel rounded-3xl border border-slate-800 p-4 space-y-2">
+                <div className="panel rounded-3xl border border-slate-800 p-4 space-y-2">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="text-xs font-black text-white">
                       {isArabic ? curriculum.labelAr : curriculum.labelEn}
                     </span>
-                    <span className="text-[10px] px-2 py-0.5 rounded-full bg-brand-blue/20 text-brand-blue-electric border border-brand-blue/30 font-bold">
+                    <span className="text-[10px] px-2 py-0.5 rounded-full bg-brand-blue/20 text-brand-blue-light border border-brand-blue/30 font-bold">
                       {curriculum.subjects.length} {isArabic ? 'مواد' : 'subjects'}
                     </span>
                     <span className="text-[10px] px-2 py-0.5 rounded-full bg-slate-900 text-slate-300 border border-slate-700 font-bold">
@@ -797,7 +801,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                     )}
                   </div>
                   {(curriculum.sourceNoteAr || curriculum.sourceNoteEn) && (
-                    <p className="text-[10px] text-slate-500 leading-relaxed">
+                    <p className="text-[10px] text-slate-400 leading-relaxed">
                       {isArabic ? curriculum.sourceNoteAr : curriculum.sourceNoteEn}
                     </p>
                   )}
@@ -821,7 +825,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                     return (
                       <div
                         key={subject.id}
-                        className={`glass-panel rounded-2xl border p-4 space-y-2.5 ${
+                        className={`panel rounded-2xl border p-4 space-y-2.5 ${
                           chosen ? 'border-slate-800' : 'border-slate-800/50 opacity-60'
                         }`}
                       >
@@ -871,9 +875,9 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
         {/* ---------- EXAM ---------- */}
         {activeSubTab === 'exam' && (
           <div className="space-y-4">
-            <div className="glass-panel rounded-3xl border border-slate-800 p-5 space-y-4">
+            <div className="panel rounded-3xl border border-slate-800 p-5 space-y-4">
               <h2 className="text-sm sm:text-base font-bold text-white flex items-center gap-2">
-                <Target className="w-5 h-5 text-brand-purple-light" />
+                <Target aria-hidden="true" className="w-5 h-5 text-brand-blue-light" />
                 {isArabic ? 'خطة الامتحان' : 'Exam plan'}
               </h2>
 
@@ -889,13 +893,13 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                 </div>
               ) : (
                 <>
-                  <div className="p-4 rounded-2xl bg-gradient-to-br from-brand-purple/15 to-slate-900 border border-brand-purple/30 flex items-center justify-between gap-3">
+                  <div className="p-4 rounded-2xl bg-gradient-to-br from-brand-blue/15 to-slate-900 border border-brand-blue/30 flex items-center justify-between gap-3">
                     <div>
                       <div className="text-[11px] text-slate-400">{isArabic ? 'يوم الامتحان' : 'Exam date'}</div>
                       <div className="text-base font-black text-white">{formatDateAr(plan.examDate)}</div>
                     </div>
                     <div className="text-center shrink-0">
-                      <div className="text-2xl font-black text-purple-300">{examDaysLeft}</div>
+                      <div className="text-2xl font-black text-blue-300">{examDaysLeft}</div>
                       <div className="text-[10px] text-slate-400">{isArabic ? 'يوم متبقي' : 'days left'}</div>
                     </div>
                   </div>
@@ -952,15 +956,15 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
         {/* ---------- DEVICES & SUBSCRIPTION ---------- */}
         {activeSubTab === 'devices' && (
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-            <div className="glass-panel rounded-3xl p-5 border border-slate-800 space-y-3">
+            <div className="panel rounded-3xl p-5 border border-slate-800 space-y-3">
               <h2 className="text-sm font-bold text-white flex items-center gap-2">
-                <Award className="w-5 h-5 text-brand-blue-electric" />
+                <Award aria-hidden="true" className="w-5 h-5 text-brand-blue-light" />
                 {isArabic ? 'باقة الاشتراك' : 'Subscription'}
               </h2>
               <div className="p-3.5 rounded-2xl bg-slate-900 border border-brand-blue/30 space-y-2 text-[11px]">
                 <div className="flex justify-between">
                   <span className="text-slate-400">{isArabic ? 'الباقة' : 'Plan'}</span>
-                  <span className="font-black text-brand-blue-electric">{student.subscriptionPlan}</span>
+                  <span className="font-black text-brand-blue-light">{student.subscriptionPlan}</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-slate-400">{isArabic ? 'التفعيل' : 'Activated'}</span>
@@ -973,23 +977,23 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
               </div>
               <button
                 onClick={onGoToActivation}
-                className="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-brand-blue-electric border border-brand-blue/40 text-[11px] font-bold flex items-center justify-center gap-1.5"
+                className="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-brand-blue-light border border-brand-blue/40 text-[11px] font-bold flex items-center justify-center gap-1.5"
               >
-                <KeyRound className="w-3.5 h-3.5" />
+                <KeyRound aria-hidden="true" className="w-3.5 h-3.5" />
                 {isArabic ? 'تفعيل كود تجديد' : 'Redeem renewal code'}
               </button>
               <button
                 onClick={() => setShowPlans(true)}
                 className="w-full py-2.5 rounded-xl bg-brand-blue/20 text-white border border-brand-blue/40 text-[11px] font-bold flex items-center justify-center gap-1.5"
               >
-                <Sparkles className="w-3.5 h-3.5" />
+                <Package aria-hidden="true" className="w-3.5 h-3.5" />
                 {isArabic ? 'الباقات والتجربة المجانية' : 'Plans & free trial'}
               </button>
             </div>
 
-            <div className="glass-panel rounded-3xl p-5 border border-slate-800 space-y-3">
+            <div className="panel rounded-3xl p-5 border border-slate-800 space-y-3">
               <h2 className="text-sm font-bold text-white flex items-center gap-2">
-                <ShieldCheck className="w-5 h-5 text-emerald-400" />
+                <ShieldCheck aria-hidden="true" className="w-5 h-5 text-emerald-400" />
                 {isArabic ? 'الأجهزة المسجلة' : 'Devices'}
               </h2>
               <div className="space-y-2">
@@ -997,9 +1001,9 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                   <div key={dev.id} className="p-3 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-between gap-2 text-[11px]">
                     <div className="flex items-center gap-2.5 min-w-0">
                       <div className="w-8 h-8 rounded-lg bg-slate-800 flex items-center justify-center text-brand-blue-light shrink-0">
-                        {dev.deviceType === 'desktop' && <Laptop className="w-4 h-4" />}
-                        {dev.deviceType === 'mobile' && <Smartphone className="w-4 h-4" />}
-                        {dev.deviceType === 'tablet' && <Tablet className="w-4 h-4" />}
+                        {dev.deviceType === 'desktop' && <Laptop aria-hidden="true" className="w-4 h-4" />}
+                        {dev.deviceType === 'mobile' && <Smartphone aria-hidden="true" className="w-4 h-4" />}
+                        {dev.deviceType === 'tablet' && <Tablet aria-hidden="true" className="w-4 h-4" />}
                       </div>
                       <div className="min-w-0">
                         <div className="font-bold text-white truncate">{dev.deviceName}</div>
@@ -1021,14 +1025,14 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
       </main>
 
       {/* ============ Mobile bottom navigation ============ */}
-      <nav className="md:hidden fixed bottom-0 inset-x-0 z-40 bg-slate-900/95 backdrop-blur-md border-t border-slate-800 px-1.5 pt-1.5 pb-[max(0.4rem,env(safe-area-inset-bottom))]">
+      <nav className="md:hidden fixed bottom-0 inset-x-0 z-40 bg-slate-900/95 border-t border-slate-800 px-1.5 pt-1.5 pb-[max(0.4rem,env(safe-area-inset-bottom))]">
         <div className="grid grid-cols-5 gap-0.5">
           {navItems.map(item => (
             <button
               key={item.key}
               onClick={() => setActiveSubTab(item.key)}
               className={`flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-xl text-[10px] font-bold transition-colors ${
-                activeSubTab === item.key ? 'bg-brand-blue/15 text-brand-blue-electric' : 'text-slate-400'
+                activeSubTab === item.key ? 'bg-brand-blue/15 text-brand-blue-light' : 'text-slate-400'
               }`}
             >
               {item.icon}
@@ -1053,7 +1057,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
         />
       )}
 
-      <footer className="max-w-7xl mx-auto w-full text-center text-[11px] text-slate-500 py-4 border-t border-slate-800/60 mb-16 md:mb-0">
+      <footer className="max-w-7xl mx-auto w-full text-center text-[11px] text-slate-400 py-4 border-t border-slate-800/60 mb-16 md:mb-0">
         © 2026 Smart Study Planner • {isArabic ? 'جدولك مبني على منهج سنتك' : 'Your schedule is built on your year’s curriculum'}
       </footer>
 

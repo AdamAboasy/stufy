@@ -1,4 +1,5 @@
 import React, { useState, useMemo } from 'react';
+import { useModalEscape } from '../../lib/useModalEscape';
 import { Student, SubscriptionPlan, AccountStatus } from '../../types';
 import { 
   Search, 
@@ -19,7 +20,6 @@ import {
   AlertCircle, 
   GraduationCap, 
   BookOpen, 
-  Sparkles,
   ChevronDown,
   RotateCcw,
   Trash2,
@@ -56,6 +56,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
   const launchSupport = onSupportMode || onLaunchSupportMode;
   // Student awaiting delete confirmation
   const [studentToDelete, setStudentToDelete] = useState<Student | null>(null);
+  useModalEscape(!!studentToDelete, () => setStudentToDelete(null));
 
   // Search & Filter State
   const [searchTerm, setSearchTerm] = useState('');
@@ -168,11 +169,11 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
       case 'Elite':
         return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-black bg-amber-950 text-amber-300 border border-amber-500/40">💎 Elite</span>;
       case 'Elite VIP':
-        return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-black bg-purple-950 text-purple-300 border border-purple-500/40">👑 Elite VIP</span>;
+        return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-black bg-brand-blue text-white border border-transparent">👑 Elite VIP</span>;
       case 'Pro':
-        return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-black bg-blue-950 text-brand-blue-electric border border-brand-blue/40">⚡ Pro</span>;
+        return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-black bg-blue-950 text-brand-blue-light border border-brand-blue/40">⚡ Pro</span>;
       case 'Basic':
-        return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-800 text-sky-300 border border-slate-700">Basic</span>;
+        return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-800 text-blue-300 border border-slate-700">Basic</span>;
       default:
         return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-800 text-slate-400 border border-slate-700">Free Trial</span>;
     }
@@ -183,62 +184,62 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
       
       {/* KPI Metric Summary Cards */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4">
-        <div className="glass-panel p-3.5 sm:p-5 rounded-2xl sm:rounded-3xl border border-slate-800 flex items-center justify-between gap-2">
+        <div className="panel p-3.5 sm:p-5 rounded-2xl sm:rounded-3xl border border-slate-800 flex items-center justify-between gap-2">
           <div>
             <div className="text-xs text-slate-400 font-semibold">{isArabic ? 'إجمالي الطلاب المسجلين' : 'Total Registered Students'}</div>
             <div className="text-xl sm:text-2xl font-black text-white mt-0.5 sm:mt-1">{students.length}</div>
             <div className="text-[11px] text-emerald-400 mt-0.5">{isArabic ? 'جميع المراحل الثانوية' : 'All Academic Stages'}</div>
           </div>
-          <div className="p-2 sm:p-3 rounded-2xl bg-brand-blue/20 text-brand-blue-electric border border-brand-blue/30 shadow-glow-blue/20 shrink-0">
-            <GraduationCap className="w-6 h-6" />
+          <div className="p-2 sm:p-3 rounded-2xl bg-brand-blue/20 text-brand-blue-light border border-brand-blue/30  shrink-0">
+            <GraduationCap aria-hidden="true" className="w-6 h-6" />
           </div>
         </div>
 
-        <div className="glass-panel p-3.5 sm:p-5 rounded-2xl sm:rounded-3xl border border-slate-800 flex items-center justify-between gap-2">
+        <div className="panel p-3.5 sm:p-5 rounded-2xl sm:rounded-3xl border border-slate-800 flex items-center justify-between gap-2">
           <div>
             <div className="text-xs text-slate-400 font-semibold">{isArabic ? 'المشتركون النشطون' : 'Active Subscriptions'}</div>
             <div className="text-xl sm:text-2xl font-black text-emerald-400 mt-0.5 sm:mt-1">{activeCount}</div>
             <div className="text-[10px] sm:text-[11px] text-slate-400 mt-0.5">{Math.round((activeCount / students.length) * 100)}% {isArabic ? 'نسبة النشاط' : 'Active Ratio'}</div>
           </div>
           <div className="p-2 sm:p-3 rounded-2xl bg-emerald-950 text-emerald-400 border border-emerald-500/30">
-            <UserCheck className="w-6 h-6" />
+            <UserCheck aria-hidden="true" className="w-6 h-6" />
           </div>
         </div>
 
-        <div className="glass-panel p-3.5 sm:p-5 rounded-2xl sm:rounded-3xl border border-slate-800 flex items-center justify-between gap-2">
+        <div className="panel p-3.5 sm:p-5 rounded-2xl sm:rounded-3xl border border-slate-800 flex items-center justify-between gap-2">
           <div>
             <div className="text-xs text-slate-400 font-semibold">{isArabic ? 'ينتهي خلال 7 أيام' : 'Expiring Within 7 Days'}</div>
             <div className="text-xl sm:text-2xl font-black text-amber-400 mt-0.5 sm:mt-1">{expiring7Count}</div>
             <div className="text-[11px] text-amber-300 mt-0.5">{isArabic ? 'يتطلب إشعار تجديد' : 'Renewal Needed'}</div>
           </div>
           <div className="p-2 sm:p-3 rounded-2xl bg-amber-950 text-amber-400 border border-amber-500/30">
-            <Clock className="w-6 h-6" />
+            <Clock aria-hidden="true" className="w-6 h-6" />
           </div>
         </div>
 
-        <div className="glass-panel p-3.5 sm:p-5 rounded-2xl sm:rounded-3xl border border-slate-800 flex items-center justify-between gap-2">
+        <div className="panel p-3.5 sm:p-5 rounded-2xl sm:rounded-3xl border border-slate-800 flex items-center justify-between gap-2">
           <div>
             <div className="text-xs text-slate-400 font-semibold">{isArabic ? 'متوسط التقدم الدراسي' : 'Avg Study Progress'}</div>
-            <div className="text-xl sm:text-2xl font-black bg-gradient-to-r from-brand-blue-electric to-brand-purple-light bg-clip-text text-transparent mt-0.5 sm:mt-1">
+            <div className="text-xl sm:text-2xl font-black bg-gradient-to-r from-brand-blue-light to-brand-blue-light bg-clip-text text-transparent mt-0.5 sm:mt-1">
               {avgProgress}%
             </div>
             <div className="text-[10px] sm:text-[11px] text-slate-400 mt-0.5">{isArabic ? 'معدل إكمال المهام' : 'Curriculum Completion'}</div>
           </div>
-          <div className="p-2 sm:p-3 rounded-2xl bg-purple-950 text-brand-purple-light border border-purple-500/30 shadow-glow-purple/20">
-            <TrendingUp className="w-6 h-6" />
+          <div className="p-2 sm:p-3 rounded-2xl bg-blue-950 text-brand-blue-light border border-blue-500/30 ">
+            <TrendingUp aria-hidden="true" className="w-6 h-6" />
           </div>
         </div>
       </div>
 
       {/* Search, Multi-Filter, and Sorting Controls Card */}
-      <div className="glass-panel rounded-3xl p-5 border border-slate-800 space-y-4">
+      <div className="panel rounded-3xl p-5 border border-slate-800 space-y-4">
         
         {/* Row 1: Search & Filter Dropdowns */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5 sm:gap-3">
           
           {/* Search Box */}
           <div className="lg:col-span-2 relative">
-            <Search className="w-4 h-4 text-slate-400 absolute top-3.5 right-3.5 rtl:right-3.5 rtl:left-auto" />
+            <Search aria-hidden="true" className="w-4 h-4 text-slate-400 absolute top-3.5 right-3.5 rtl:right-3.5 rtl:left-auto" />
             <input
               type="text"
               value={searchTerm}
@@ -247,7 +248,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                 setCurrentPage(1);
               }}
               placeholder={isArabic ? 'بحث بالاسم، الإيميل، رقم الهاتف، أو كود الطالب...' : 'Search student name, email, phone, or ID...'}
-              className="w-full pr-10 pl-4 rtl:pr-10 rtl:pl-4 py-2.5 rounded-2xl bg-slate-900 border border-slate-700 focus:border-brand-blue-electric focus:ring-2 focus:ring-brand-blue-electric/20 text-white text-xs placeholder-slate-500 transition-all"
+              className="w-full pr-10 pl-4 rtl:pr-10 rtl:pl-4 py-2.5 rounded-2xl bg-slate-900 border border-slate-700 focus:border-brand-blue-light focus:ring-2 focus:ring-brand-blue-light/20 text-white text-xs placeholder-slate-500 transition-all"
             />
           </div>
 
@@ -259,7 +260,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                 setPlanFilter(e.target.value);
                 setCurrentPage(1);
               }}
-              className="w-full px-3 py-2.5 rounded-2xl bg-slate-900 border border-slate-700 focus:border-brand-blue-electric text-white text-xs"
+              className="w-full px-3 py-2.5 rounded-2xl bg-slate-900 border border-slate-700 focus:border-brand-blue-light text-white text-xs"
             >
               <option value="ALL">{isArabic ? 'جميع الباقات (All Plans)' : 'All Subscription Plans'}</option>
               <option value="Elite VIP">👑 Elite VIP</option>
@@ -278,7 +279,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                 setStatusFilter(e.target.value);
                 setCurrentPage(1);
               }}
-              className="w-full px-3 py-2.5 rounded-2xl bg-slate-900 border border-slate-700 focus:border-brand-blue-electric text-white text-xs"
+              className="w-full px-3 py-2.5 rounded-2xl bg-slate-900 border border-slate-700 focus:border-brand-blue-light text-white text-xs"
             >
               <option value="ALL">{isArabic ? 'جميع الحالات (All Status)' : 'All Account Statuses'}</option>
               <option value="Active">{isArabic ? 'نشط (Active)' : 'Active'}</option>
@@ -296,7 +297,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                 setExpiryFilter(e.target.value);
                 setCurrentPage(1);
               }}
-              className="w-full px-3 py-2.5 rounded-2xl bg-slate-900 border border-slate-700 focus:border-brand-blue-electric text-white text-xs"
+              className="w-full px-3 py-2.5 rounded-2xl bg-slate-900 border border-slate-700 focus:border-brand-blue-light text-white text-xs"
             >
               <option value="ALL">{isArabic ? 'كل تواريخ الانتهاء' : 'All Expiry Dates'}</option>
               <option value="EXPIRING_7">{isArabic ? 'ينتهي خلال 7 أيام' : 'Expiring in 7 Days'}</option>
@@ -330,7 +331,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
               className="p-1.5 rounded-xl bg-slate-900 border border-slate-700 text-slate-300 hover:text-white transition-colors flex items-center gap-1"
               title="Toggle sort direction"
             >
-              <ArrowUpDown className="w-3.5 h-3.5" />
+              <ArrowUpDown aria-hidden="true" className="w-3.5 h-3.5" />
               <span>{sortOrder === 'asc' ? (isArabic ? 'تصاعدي' : 'Asc') : (isArabic ? 'تنازلي' : 'Desc')}</span>
             </button>
 
@@ -339,7 +340,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                 onClick={resetAllFilters}
                 className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-semibold bg-red-950/50 hover:bg-red-900/50 text-red-300 border border-red-500/30 transition-colors"
               >
-                <RotateCcw className="w-3 h-3" />
+                <RotateCcw aria-hidden="true" className="w-3 h-3" />
                 <span>{isArabic ? 'إعادة ضبط الفلاتر' : 'Reset Filters'}</span>
               </button>
             )}
@@ -367,7 +368,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
       </div>
 
       {/* Main Student Records Interactive Table */}
-      <div className="glass-panel rounded-3xl border border-slate-800 overflow-hidden shadow-2xl hidden md:block">
+      <div className="panel rounded-3xl border border-slate-800 overflow-hidden shadow-2xl hidden md:block">
         <div className="overflow-x-auto">
           <table className="w-full text-right rtl:text-right ltr:text-left text-xs">
             
@@ -389,7 +390,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
             <tbody className="divide-y divide-slate-800/70">
               {paginatedStudents.length === 0 ? (
                 <tr>
-                  <td colSpan={8} className="py-12 text-center text-slate-500 text-sm">
+                  <td colSpan={8} className="py-12 text-center text-slate-400 text-sm">
                     {isArabic ? 'لم يتم العثور على أي طلاب مطابقين لمعايير البحث الحالية.' : 'No students match your query criteria.'}
                   </td>
                 </tr>
@@ -413,7 +414,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                             className="w-10 h-10 rounded-xl object-cover border border-slate-700 shrink-0 group-hover:border-brand-blue transition-colors"
                           />
                           <div>
-                            <div className="font-bold text-white text-sm group-hover:text-brand-blue-electric transition-colors">
+                            <div className="font-bold text-white text-sm group-hover:text-brand-blue-light transition-colors">
                               {isArabic ? student.fullNameAr : student.fullName}
                             </div>
                             <div className="flex items-center gap-1.5 mt-0.5">
@@ -422,7 +423,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                               </span>
                               {getStatusBadge(student.status)}
                               {student.isAdmin && (
-                                <span className="font-mono text-[10px] px-1.5 py-0.5 rounded bg-purple-950 text-purple-300 border border-purple-500/40">
+                                <span className="font-mono text-[10px] px-1.5 py-0.5 rounded bg-blue-950 text-blue-300 border border-blue-500/40">
                                   {isArabic ? 'أدمن' : 'ADMIN'}
                                 </span>
                               )}
@@ -455,7 +456,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                       {/* Registered Devices */}
                       <td className="py-4 px-4">
                         <div className="flex items-center gap-1.5">
-                          <Smartphone className="w-4 h-4 text-brand-blue-light shrink-0" />
+                          <Smartphone aria-hidden="true" className="w-4 h-4 text-brand-blue-light shrink-0" />
                           <span className="font-bold text-white">
                             {student.registeredDevices.length}
                           </span>
@@ -463,7 +464,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                             {isArabic ? 'أجهزة' : 'devices'}
                           </span>
                         </div>
-                        <div className="text-[10px] text-slate-500 truncate max-w-[120px] mt-0.5">
+                        <div className="text-[10px] text-slate-400 truncate max-w-[120px] mt-0.5">
                           {student.registeredDevices[0]?.deviceName || 'None'}
                         </div>
                       </td>
@@ -471,7 +472,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                       {/* Curriculum plan status */}
                       <td className="py-4 px-4">
                         <div className="flex items-center gap-1.5 text-slate-300">
-                          <BookOpen className="w-3.5 h-3.5 text-emerald-400" />
+                          <BookOpen aria-hidden="true" className="w-3.5 h-3.5 text-emerald-400" />
                           <span className="font-semibold">
                             {student.generatedPlan
                               ? `${student.generatedPlan.chapters.length} ${isArabic ? 'باب' : 'topics'}`
@@ -481,7 +482,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                           </span>
                         </div>
                         <div className="flex items-center gap-1.5 text-slate-400 text-[11px] mt-0.5">
-                          <Calendar className="w-3.5 h-3.5 text-brand-blue-light" />
+                          <Calendar aria-hidden="true" className="w-3.5 h-3.5 text-brand-blue-light" />
                           <span>
                             {student.generatedPlan
                               ? `${student.generatedPlan.sessions.length} ${isArabic ? 'جلسة' : 'sessions'}`
@@ -500,7 +501,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                         </div>
                         <div className="w-full bg-slate-800 h-2 rounded-full overflow-hidden">
                           <div 
-                            className="bg-gradient-to-r from-brand-blue to-brand-purple h-full rounded-full transition-all duration-500" 
+                            className="bg-brand-blue h-full rounded-full transition-all duration-500" 
                             style={{ width: `${student.overallProgress}%` }}
                           />
                         </div>
@@ -511,7 +512,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                         <div className="font-medium text-slate-300">
                           {new Date(student.lastActivity).toLocaleDateString()}
                         </div>
-                        <div className="font-mono text-[10px] text-slate-500">
+                        <div className="font-mono text-[10px] text-slate-400">
                           {new Date(student.lastActivity).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}
                         </div>
                       </td>
@@ -527,7 +528,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                               title={isArabic ? 'معاينة تجربة الطالب (Support Mode)' : 'Inspect Student Experience (Support Mode)'}
                               className="p-1.5 rounded-lg bg-amber-500/10 hover:bg-amber-500/20 text-amber-300 border border-amber-500/30 transition-colors"
                             >
-                              <Eye className="w-4 h-4" />
+                              <Eye aria-hidden="true" className="w-4 h-4" />
                             </button>
                           )}
 
@@ -535,18 +536,18 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                           <button
                             onClick={() => onEditStudent(student)}
                             title={isArabic ? 'تعديل بيانات الطالب' : 'Edit Student'}
-                            className="p-1.5 rounded-lg bg-brand-blue/15 hover:bg-brand-blue/25 text-brand-blue-electric border border-brand-blue/30 transition-colors"
+                            className="p-1.5 rounded-lg bg-brand-blue/15 hover:bg-brand-blue/25 text-brand-blue-light border border-brand-blue/30 transition-colors"
                           >
-                            <Edit3 className="w-4 h-4" />
+                            <Edit3 aria-hidden="true" className="w-4 h-4" />
                           </button>
 
                           {/* Password Reset Workflow */}
                           <button
                             onClick={() => onSelectStudent(student)}
                             title={isArabic ? 'إعادة ضبط كلمة المرور' : 'Password Reset'}
-                            className="p-1.5 rounded-lg bg-purple-950/60 hover:bg-purple-900/60 text-purple-300 border border-purple-500/30 transition-colors"
+                            className="p-1.5 rounded-lg bg-blue-950/60 hover:bg-blue-900/60 text-blue-300 border border-blue-500/30 transition-colors"
                           >
-                            <Key className="w-4 h-4" />
+                            <Key aria-hidden="true" className="w-4 h-4" />
                           </button>
 
                           {/* Full Profile */}
@@ -569,10 +570,10 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                               className={`p-1.5 rounded-lg border transition-colors ${
                                 student.isAdmin
                                   ? 'bg-red-950/60 hover:bg-red-900/60 text-red-300 border-red-500/30'
-                                  : 'bg-purple-950/60 hover:bg-purple-900/60 text-purple-300 border-purple-500/30'
+                                  : 'bg-blue-950/60 hover:bg-blue-900/60 text-blue-300 border-blue-500/30'
                               }`}
                             >
-                              {student.isAdmin ? <ShieldMinus className="w-4 h-4" /> : <ShieldPlus className="w-4 h-4" />}
+                              {student.isAdmin ? <ShieldMinus aria-hidden="true" className="w-4 h-4" /> : <ShieldPlus className="w-4 h-4" />}
                             </button>
                           )}
 
@@ -583,7 +584,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                               title={isArabic ? 'حذف الطالب نهائياً' : 'Delete student'}
                               className="p-1.5 rounded-lg bg-red-950/60 hover:bg-red-900/80 text-red-300 border border-red-500/40 transition-colors"
                             >
-                              <Trash2 className="w-4 h-4" />
+                              <Trash2 aria-hidden="true" className="w-4 h-4" />
                             </button>
                           )}
 
@@ -613,7 +614,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
               className="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 disabled:opacity-40 disabled:pointer-events-none text-slate-300 transition-colors"
               title="Previous Page"
             >
-              <ChevronRight className="w-4 h-4 rtl:rotate-0 ltr:rotate-180" />
+              <ChevronRight aria-hidden="true" className="w-4 h-4 rtl:rotate-0 ltr:rotate-180" />
             </button>
 
             {Array.from({ length: totalPages }).map((_, idx) => {
@@ -624,7 +625,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                   onClick={() => setCurrentPage(pageNum)}
                   className={`w-8 h-8 rounded-xl font-bold transition-colors ${
                     currentPage === pageNum
-                      ? 'bg-brand-blue text-white shadow-glow-blue/40'
+                      ? 'bg-brand-blue text-white '
                       : 'bg-slate-900 text-slate-400 hover:text-white hover:bg-slate-800'
                   }`}
                 >
@@ -639,7 +640,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
               className="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 disabled:opacity-40 disabled:pointer-events-none text-slate-300 transition-colors"
               title="Next Page"
             >
-              <ChevronLeft className="w-4 h-4 rtl:rotate-0 ltr:rotate-180" />
+              <ChevronLeft aria-hidden="true" className="w-4 h-4 rtl:rotate-0 ltr:rotate-180" />
             </button>
           </div>
         </div>
@@ -650,7 +651,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
       {/* ================= MOBILE CARD LIST (hidden on desktop) ================= */}
       <div className="md:hidden space-y-3">
         {paginatedStudents.length === 0 && (
-          <div className="glass-panel rounded-2xl p-8 text-center text-slate-500 text-sm border border-slate-800">
+          <div className="panel rounded-2xl p-8 text-center text-slate-400 text-sm border border-slate-800">
             {isArabic ? 'لا يوجد طلاب مطابقين للبحث.' : 'No students match your query.'}
           </div>
         )}
@@ -660,7 +661,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
           const isExpiringSoon = (expiryDateObj.getTime() - new Date().getTime()) / (1000 * 3600 * 24) <= 7;
 
           return (
-            <div key={student.id} className="glass-panel rounded-2xl border border-slate-800 p-4 space-y-3">
+            <div key={student.id} className="panel rounded-2xl border border-slate-800 p-4 space-y-3">
               <div className="flex items-start gap-3">
                 <img
                   src={student.avatarUrl}
@@ -673,7 +674,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                       {isArabic ? student.fullNameAr : student.fullName}
                     </h3>
                     {student.isAdmin && (
-                      <span className="text-[10px] px-1.5 py-0.5 rounded bg-purple-950 text-purple-300 border border-purple-500/40">
+                      <span className="text-[10px] px-1.5 py-0.5 rounded bg-blue-950 text-blue-300 border border-blue-500/40">
                         {isArabic ? 'أدمن' : 'ADMIN'}
                       </span>
                     )}
@@ -694,7 +695,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
               <div className="grid grid-cols-3 gap-2 text-center">
                 <div className="rounded-xl bg-slate-900 border border-slate-800 p-2">
                   <div className="text-[10px] text-slate-400">{isArabic ? 'التقدم' : 'Progress'}</div>
-                  <div className="text-sm font-black text-brand-blue-electric">{student.overallProgress}%</div>
+                  <div className="text-sm font-black text-brand-blue-light">{student.overallProgress}%</div>
                 </div>
                 <div className="rounded-xl bg-slate-900 border border-slate-800 p-2">
                   <div className="text-[10px] text-slate-400">{isArabic ? 'أبواب' : 'Topics'}</div>
@@ -717,15 +718,15 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                   onClick={() => onSelectStudent(student)}
                   className="flex flex-col items-center gap-1 py-2 rounded-xl bg-slate-800 text-white text-[10px] font-bold active:scale-95 transition-transform"
                 >
-                  <Eye className="w-4 h-4" />
+                  <Eye aria-hidden="true" className="w-4 h-4" />
                   {isArabic ? 'الملف' : 'Profile'}
                 </button>
 
                 <button
                   onClick={() => onEditStudent(student)}
-                  className="flex flex-col items-center gap-1 py-2 rounded-xl bg-brand-blue/15 text-brand-blue-electric border border-brand-blue/30 text-[10px] font-bold active:scale-95 transition-transform"
+                  className="flex flex-col items-center gap-1 py-2 rounded-xl bg-brand-blue/15 text-brand-blue-light border border-brand-blue/30 text-[10px] font-bold active:scale-95 transition-transform"
                 >
-                  <Edit3 className="w-4 h-4" />
+                  <Edit3 aria-hidden="true" className="w-4 h-4" />
                   {isArabic ? 'تعديل' : 'Edit'}
                 </button>
 
@@ -734,7 +735,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                     onClick={() => launchSupport(student)}
                     className="flex flex-col items-center gap-1 py-2 rounded-xl bg-amber-500/10 text-amber-300 border border-amber-500/30 text-[10px] font-bold active:scale-95 transition-transform"
                   >
-                    <Eye className="w-4 h-4" />
+                    <Eye aria-hidden="true" className="w-4 h-4" />
                     {isArabic ? 'معاينة' : 'Inspect'}
                   </button>
                 )}
@@ -745,10 +746,10 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                     className={`flex flex-col items-center gap-1 py-2 rounded-xl border text-[10px] font-bold active:scale-95 transition-transform ${
                       student.isAdmin
                         ? 'bg-red-950/50 text-red-300 border-red-500/30'
-                        : 'bg-purple-950/50 text-purple-300 border-purple-500/30'
+                        : 'bg-blue-950/50 text-blue-300 border-blue-500/30'
                     }`}
                   >
-                    {student.isAdmin ? <ShieldMinus className="w-4 h-4" /> : <ShieldPlus className="w-4 h-4" />}
+                    {student.isAdmin ? <ShieldMinus aria-hidden="true" className="w-4 h-4" /> : <ShieldPlus className="w-4 h-4" />}
                     {student.isAdmin ? (isArabic ? 'إلغاء أدمن' : 'Demote') : (isArabic ? 'ترقية' : 'Promote')}
                   </button>
                 )}
@@ -758,7 +759,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                     onClick={() => setStudentToDelete(student)}
                     className="flex flex-col items-center gap-1 py-2 rounded-xl bg-red-950/60 text-red-300 border border-red-500/40 text-[10px] font-bold active:scale-95 transition-transform"
                   >
-                    <Trash2 className="w-4 h-4" />
+                    <Trash2 aria-hidden="true" className="w-4 h-4" />
                     {isArabic ? 'حذف' : 'Delete'}
                   </button>
                 )}
@@ -794,7 +795,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
           <div className="w-full sm:max-w-md rounded-t-3xl sm:rounded-3xl bg-slate-900 border border-red-500/40 p-5 sm:p-6 space-y-4">
             <div className="flex items-start gap-3">
               <div className="p-2.5 rounded-2xl bg-red-950 text-red-400 border border-red-500/40 shrink-0">
-                <AlertTriangle className="w-6 h-6" />
+                <AlertTriangle aria-hidden="true" className="w-6 h-6" />
               </div>
               <div className="flex-1">
                 <h3 className="font-bold text-white text-base">
@@ -810,7 +811,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                 onClick={() => setStudentToDelete(null)}
                 className="p-1.5 rounded-lg bg-slate-800 text-slate-400 hover:text-white"
               >
-                <X className="w-4 h-4" />
+                <X aria-hidden="true" className="w-4 h-4" />
               </button>
             </div>
 
@@ -833,7 +834,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                 }}
                 className="flex-1 py-3 rounded-xl bg-red-600 hover:bg-red-500 text-white text-sm font-bold flex items-center justify-center gap-2 shadow-lg"
               >
-                <Trash2 className="w-4 h-4" />
+                <Trash2 aria-hidden="true" className="w-4 h-4" />
                 {isArabic ? 'حذف نهائي' : 'Delete permanently'}
               </button>
             </div>

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Check, Sparkles, MessageCircle } from 'lucide-react';
+import { Check, Play, MessageCircle } from 'lucide-react';
 import type { SubscriptionPlan } from '../../types';
 import {
   PLAN_CATALOG,
@@ -45,13 +45,13 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
               <div className="flex items-center justify-between gap-2">
                 <div className="text-sm font-black text-white">{isArabic ? plan.nameAr : plan.nameEn}</div>
                 {isCurrent && (
-                  <span className="px-2 py-0.5 rounded-full text-[11px] font-bold bg-brand-blue/20 text-brand-blue-electric">
+                  <span className="px-2 py-0.5 rounded-full text-[11px] font-bold bg-brand-blue/20 text-brand-blue-light">
                     {isArabic ? 'باقتك' : 'Current'}
                   </span>
                 )}
               </div>
 
-              <div className="text-2xl font-black text-white">
+              <div className="text-lg font-black text-white">
                 {limitLabel(plan.maxSubjects, isArabic)}
                 {!isUnlimited(plan.maxSubjects) && (
                   <span className="text-xs font-bold text-slate-400 mx-1">{isArabic ? 'مواد كحد أقصى' : 'subjects max'}</span>
@@ -60,11 +60,11 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
 
               <ul className="text-xs text-slate-300 space-y-1">
                 <li className="flex items-center gap-1.5">
-                  <Check className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                  <Check aria-hidden="true" className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
                   {isArabic ? 'خطة من كتاب الوزارة بدروسه وصفحاته' : 'Plan built from the ministry book'}
                 </li>
                 <li className="flex items-center gap-1.5">
-                  <Check className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                  <Check aria-hidden="true" className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
                   {isUnlimited(plan.maxSubjects)
                     ? isArabic ? 'كل مواد سنتك، حتى الاختيارية، من غير حد' : 'Every subject, optional ones too, no limit'
                     : isArabic ? 'تقدر تختار أقل من الحد' : 'Pick fewer if you like'}
@@ -72,7 +72,7 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
               </ul>
 
               {free ? (
-                <p className="text-xs text-slate-500">{isArabic ? 'متاحة من غير اشتراك.' : 'Available without a subscription.'}</p>
+                <p className="text-xs text-slate-400">{isArabic ? 'متاحة من غير اشتراك.' : 'Available without a subscription.'}</p>
               ) : (
                 <>
                   <div className="grid grid-cols-5 gap-1.5" role="group" aria-label={isArabic ? 'مدة الاشتراك' : 'Subscription length'}>
@@ -103,18 +103,18 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
                     })}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className={`${BTN} bg-brand-whatsapp text-white`}
+                    className={`${BTN} bg-brand-whatsapp text-emerald-950`}
                   >
-                    <MessageCircle className="w-4 h-4" />
+                    <MessageCircle aria-hidden="true" className="w-4 h-4" />
                     {isArabic ? `اطلب الاشتراك (${price} جنيه) على واتساب` : `Request on WhatsApp (${price} EGP)`}
                   </a>
                   <a
                     href={planRequestUrl('trial', plan.id, who, isArabic)}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className={`${BTN} border border-slate-700 bg-slate-900 text-white`}
+                    className={`${BTN} bg-brand-blue text-white hover:bg-brand-blue-dark`}
                   >
-                    <Sparkles className="w-4 h-4" />
+                    <Play aria-hidden="true" className="w-4 h-4" />
                     {isArabic ? `جرّب ${TRIAL_DAYS} أيام مجاناً` : `${TRIAL_DAYS}-day free trial`}
                   </a>
                 </>

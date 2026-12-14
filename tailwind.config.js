@@ -19,16 +19,7 @@ export default {
           blue: {
             DEFAULT: '#2563EB',
             light: '#38BDF8',
-            electric: '#00D2FF',
-            glow: '#00D2FF33',
             dark: '#1D4ED8',
-          },
-          purple: {
-            DEFAULT: '#7C3AED',
-            light: '#A855F7',
-            electric: '#C084FC',
-            glow: '#7C3AED33',
-            dark: '#6D28D9',
           },
           whatsapp: {
             DEFAULT: '#25D366',
@@ -39,21 +30,14 @@ export default {
         }
       },
       boxShadow: {
-        'glow-blue': '0 0 25px -5px rgba(0, 210, 255, 0.45)',
-        'glow-purple': '0 0 25px -5px rgba(124, 58, 237, 0.45)',
-        'glow-combo': '0 0 35px -5px rgba(37, 99, 235, 0.35), 0 0 20px -5px rgba(124, 58, 237, 0.25)',
-        'glow-whatsapp': '0 0 25px -3px rgba(37, 211, 102, 0.45)',
+        // ظلال ارتفاع هادئة فقط (R-12): لا توهج ملوّن (R-13)
+        'panel': '0 1px 2px 0 rgb(0 0 0 / 0.25)',
+        'card': '0 4px 12px -6px rgb(0 0 0 / 0.4)',
       },
       animation: {
-        'pulse-glow': 'pulseGlow 2.5s infinite ease-in-out',
         'spin-slow': 'spin 12s linear infinite',
       },
-      keyframes: {
-        pulseGlow: {
-          '0%, 100%': { opacity: '0.4', transform: 'scale(1)' },
-          '50%': { opacity: '0.8', transform: 'scale(1.05)' },
-        }
-      }
+      keyframes: {},
     },
   },
   plugins: [],

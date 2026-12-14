@@ -13,7 +13,8 @@ import {
   FileText, 
   Award, 
   Flame,
-  CheckCircle
+  CheckCircle,
+  GraduationCap
 } from 'lucide-react';
 
 interface StudentSupportModeProps {
@@ -46,7 +47,7 @@ export const StudentSupportMode: React.FC<StudentSupportModeProps> = ({
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
           <div className="flex items-center gap-3">
             <div className="p-2 rounded-lg bg-amber-500/20 text-amber-400 border border-amber-500/30">
-              <ShieldAlert className="w-5 h-5 animate-pulse" />
+              <ShieldAlert aria-hidden="true" className="w-5 h-5" />
             </div>
             <div>
               <div className="flex items-center gap-2">
@@ -69,14 +70,14 @@ export const StudentSupportMode: React.FC<StudentSupportModeProps> = ({
             onClick={onExitSupportMode}
             className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold bg-amber-500 hover:bg-amber-400 text-slate-950 transition-colors shadow-md"
           >
-            <LogOut className="w-4 h-4" />
+            <LogOut aria-hidden="true" className="w-4 h-4" />
             <span>{isArabic ? 'إنهاء المعاينة والعودة للوحة الإدارة' : 'Exit Support Mode'}</span>
           </button>
         </div>
       </div>
 
       {notice && (
-        <div className="bg-amber-500/90 text-slate-950 font-bold text-center py-2 px-4 text-xs transition-all animate-bounce">
+        <div className="bg-amber-500/90 text-slate-950 font-bold text-center py-2 px-4 text-xs transition-all">
           {notice}
         </div>
       )}
@@ -98,7 +99,7 @@ export const StudentSupportMode: React.FC<StudentSupportModeProps> = ({
                   onClick={() => setActiveTab(tab.id as any)}
                   className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-colors ${
                     activeTab === tab.id
-                      ? 'bg-brand-blue/20 text-brand-blue-electric border border-brand-blue/30'
+                      ? 'bg-brand-blue/20 text-brand-blue-light border border-brand-blue/30'
                       : 'text-slate-400 hover:text-white'
                   }`}
                 >
@@ -110,7 +111,7 @@ export const StudentSupportMode: React.FC<StudentSupportModeProps> = ({
 
           <div className="flex items-center gap-3">
             <div className="flex items-center gap-2 bg-slate-800/80 px-3 py-1.5 rounded-xl border border-slate-700/60 text-xs">
-              <Flame className="w-4 h-4 text-amber-400" />
+              <Flame aria-hidden="true" className="w-4 h-4 text-amber-400" />
               <span className="font-bold text-amber-300">{student.performanceReport.studyStreakDays} {isArabic ? 'أيام متتالية' : 'Day Streak'}</span>
             </div>
             <img
@@ -126,11 +127,11 @@ export const StudentSupportMode: React.FC<StudentSupportModeProps> = ({
       <main className="max-w-7xl mx-auto w-full p-4 sm:p-6 lg:p-8 flex-1">
         
         {/* Welcome Hero Widget */}
-        <div className="glass-panel rounded-3xl p-6 mb-8 border border-slate-800 relative overflow-hidden">
+        <div className="panel rounded-3xl p-6 mb-8 border border-slate-800 relative overflow-hidden">
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <div className="space-y-2">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-brand-blue/15 text-brand-blue-light border border-brand-blue/30">
-                <SparkleIcon className="w-3.5 h-3.5" />
+                <GraduationCap aria-hidden="true" className="w-3.5 h-3.5" />
                 <span>{isArabic ? student.academicYearAr : student.academicYear}</span>
               </div>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white">
@@ -146,7 +147,7 @@ export const StudentSupportMode: React.FC<StudentSupportModeProps> = ({
             <div className="flex items-center gap-4 bg-slate-900/80 p-4 rounded-2xl border border-slate-800 shrink-0">
               <div className="text-center">
                 <div className="text-xs text-slate-400 font-medium">{isArabic ? 'نسبة الإنجاز الكلي' : 'Overall Progress'}</div>
-                <div className="text-3xl font-black bg-gradient-to-r from-brand-blue-electric to-brand-purple-light bg-clip-text text-transparent mt-1">
+                <div className="text-3xl font-black bg-gradient-to-r from-brand-blue-light to-brand-blue-light bg-clip-text text-transparent mt-1">
                   {student.overallProgress}%
                 </div>
               </div>
@@ -160,7 +161,7 @@ export const StudentSupportMode: React.FC<StudentSupportModeProps> = ({
                     d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"
                   />
                   <path
-                    className="text-brand-blue-electric"
+                    className="text-brand-blue-light"
                     strokeDasharray={`${student.overallProgress}, 100`}
                     strokeWidth="3.5"
                     strokeLinecap="round"
@@ -169,7 +170,7 @@ export const StudentSupportMode: React.FC<StudentSupportModeProps> = ({
                     d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"
                   />
                 </svg>
-                <Award className="w-6 h-6 text-brand-blue-electric absolute" />
+                <Award aria-hidden="true" className="w-6 h-6 text-brand-blue-light absolute" />
               </div>
             </div>
           </div>
@@ -179,10 +180,10 @@ export const StudentSupportMode: React.FC<StudentSupportModeProps> = ({
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
           
           {/* Today's Tasks */}
-          <div className="lg:col-span-2 glass-panel rounded-2xl p-6 border border-slate-800">
+          <div className="lg:col-span-2 panel rounded-2xl p-6 border border-slate-800">
             <div className="flex items-center justify-between mb-4">
               <h3 className="text-lg font-bold text-white flex items-center gap-2">
-                <Clock className="w-5 h-5 text-brand-blue-light" />
+                <Clock aria-hidden="true" className="w-5 h-5 text-brand-blue-light" />
                 <span>{isArabic ? 'مهام اليوم المجدولة' : "Today's Study Schedule"}</span>
               </h3>
               <span className="text-xs text-slate-400">
@@ -214,7 +215,7 @@ export const StudentSupportMode: React.FC<StudentSupportModeProps> = ({
                             : 'border-2 border-slate-600 hover:border-brand-blue'
                         }`}
                       >
-                        {task.isCompleted && <CheckCircle className="w-4 h-4" />}
+                        {task.isCompleted && <CheckCircle aria-hidden="true" className="w-4 h-4" />}
                       </button>
                       <div>
                         <h4 className={`text-sm font-bold ${task.isCompleted ? 'text-slate-400 line-through' : 'text-white'}`}>
@@ -235,7 +236,7 @@ export const StudentSupportMode: React.FC<StudentSupportModeProps> = ({
                         {isArabic ? 'مكتمل' : 'Completed'}
                       </span>
                     ) : (
-                      <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-sky-950/80 text-sky-300 border border-sky-500/30 shrink-0">
+                      <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-blue-950/80 text-blue-300 border border-blue-500/30 shrink-0">
                         {isArabic ? 'قيد المذاكرة' : 'Pending'}
                       </span>
                     )}
@@ -249,14 +250,14 @@ export const StudentSupportMode: React.FC<StudentSupportModeProps> = ({
           <div className="space-y-6">
             
             {/* Exam Countdown & Current Revision */}
-            <div className="glass-panel rounded-2xl p-6 border border-slate-800">
+            <div className="panel rounded-2xl p-6 border border-slate-800">
               <h3 className="text-base font-bold text-white flex items-center gap-2 mb-3">
-                <Calendar className="w-5 h-5 text-brand-purple-light" />
+                <Calendar aria-hidden="true" className="w-5 h-5 text-brand-blue-light" />
                 <span>{isArabic ? 'مخطط مراجعة الثانوية' : 'Exam Revision Countdown'}</span>
               </h3>
               
-              <div className="p-3.5 rounded-xl bg-purple-950/40 border border-purple-500/30 mb-4">
-                <div className="text-xs text-purple-300 font-semibold">{isArabic ? 'موعد امتحانات الدور الأول' : 'Target Exam Date'}</div>
+              <div className="p-3.5 rounded-xl bg-blue-950/40 border border-blue-500/30 mb-4">
+                <div className="text-xs text-blue-300 font-semibold">{isArabic ? 'موعد امتحانات الدور الأول' : 'Target Exam Date'}</div>
                 <div className="text-xl font-black text-white mt-0.5">{student.revisionPlanner.targetExamDate}</div>
                 <div className="text-xs text-slate-400 mt-1">
                   {isArabic ? `متبقي ${student.revisionPlanner.daysRemaining} يوماً على بدء الامتحانات` : `${student.revisionPlanner.daysRemaining} days remaining`}
@@ -271,7 +272,7 @@ export const StudentSupportMode: React.FC<StudentSupportModeProps> = ({
                   <div key={r.id} className="p-3 rounded-xl bg-slate-900 border border-slate-800 text-xs">
                     <div className="font-bold text-white">{isArabic ? r.titleAr : r.title}</div>
                     <div className="w-full bg-slate-800 h-2 rounded-full overflow-hidden mt-2">
-                      <div className="bg-gradient-to-r from-brand-blue to-brand-purple h-full" style={{ width: `${r.progressPercent}%` }} />
+                      <div className="bg-brand-blue h-full" style={{ width: `${r.progressPercent}%` }} />
                     </div>
                     <div className="flex justify-between text-[11px] text-slate-400 mt-1">
                       <span>{isArabic ? 'إنجاز الجولة' : 'Round Progress'}</span>
@@ -283,9 +284,9 @@ export const StudentSupportMode: React.FC<StudentSupportModeProps> = ({
             </div>
 
             {/* Curriculum & schedule */}
-            <div className="glass-panel rounded-2xl p-6 border border-slate-800">
+            <div className="panel rounded-2xl p-6 border border-slate-800">
               <h3 className="text-base font-bold text-white flex items-center gap-2 mb-3">
-                <BookOpen className="w-5 h-5 text-emerald-400" />
+                <BookOpen aria-hidden="true" className="w-5 h-5 text-emerald-400" />
                 <span>{isArabic ? 'المنهج والجدول' : 'Curriculum & schedule'}</span>
               </h3>
 
@@ -338,9 +339,3 @@ export const StudentSupportMode: React.FC<StudentSupportModeProps> = ({
     </div>
   );
 };
-
-const SparkleIcon = ({ className }: { className?: string }) => (
-  <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor">
-    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 3v4M3 5h4M6 17v4M4 19h4m9-15v4m-2-2h4m5 13v4m-2-2h4M12 3a9 9 0 110 18 9 9 0 010-18z" />
-  </svg>
-);

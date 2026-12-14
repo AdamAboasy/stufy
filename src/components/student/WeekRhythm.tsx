@@ -6,7 +6,7 @@ const dot: Record<DayStatus, string> = {
   done: 'bg-emerald-400 text-emerald-950',
   partial: 'bg-emerald-400/40 text-emerald-100',
   missed: 'bg-slate-700 text-slate-300',
-  rest: 'bg-transparent border border-slate-700 text-slate-500',
+  rest: 'bg-transparent border border-slate-700 text-slate-400',
   today: 'bg-transparent border-2 border-emerald-300 text-emerald-200',
   future: 'bg-transparent border border-slate-800 text-slate-600'
 };
@@ -45,7 +45,7 @@ export const WeekRhythm: React.FC<{ sessions: StudySession[]; today: string; isA
               >
                 {d.status === 'done' ? '✓' : ''}
               </span>
-              <span className="text-xs text-slate-500">{wd}</span>
+              <span className="text-xs text-slate-400">{wd}</span>
             </li>
           );
         })}

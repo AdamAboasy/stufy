@@ -39,10 +39,10 @@ export const AuditLogViewer: React.FC<AuditLogViewerProps> = ({ logs, isArabic }
     <div className="space-y-6">
       
       {/* Top Banner */}
-      <div className="glass-panel rounded-3xl p-6 border border-slate-800 flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div className="panel rounded-3xl p-6 border border-slate-800 flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div className="flex items-center gap-3">
-          <div className="p-3 rounded-2xl bg-purple-950/80 text-brand-purple-light border border-purple-500/40 shadow-glow-purple/20">
-            <FileCheck2 className="w-7 h-7" />
+          <div className="p-3 rounded-2xl bg-blue-950/80 text-brand-blue-light border border-blue-500/40 ">
+            <FileCheck2 aria-hidden="true" className="w-7 h-7" />
           </div>
           <div>
             <div className="flex items-center gap-2">
@@ -50,7 +50,7 @@ export const AuditLogViewer: React.FC<AuditLogViewerProps> = ({ logs, isArabic }
                 {isArabic ? 'سجل التدقيق الأمني غير القابل للتعديل' : 'Immutable Security Audit Trail'}
               </h2>
               <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-emerald-950 text-emerald-400 border border-emerald-500/30 flex items-center gap-1">
-                <Lock className="w-3 h-3" />
+                <Lock aria-hidden="true" className="w-3 h-3" />
                 {isArabic ? 'سجل مشفر غير قابل للمسح' : 'Tamper-Proof & Append-Only'}
               </span>
             </div>
@@ -75,13 +75,13 @@ export const AuditLogViewer: React.FC<AuditLogViewerProps> = ({ logs, isArabic }
         
         {/* Search */}
         <div className="relative w-full sm:w-80">
-          <Search className="w-4 h-4 text-slate-400 absolute top-3 right-3 rtl:right-3 rtl:left-auto" />
+          <Search aria-hidden="true" className="w-4 h-4 text-slate-400 absolute top-3 right-3 rtl:right-3 rtl:left-auto" />
           <input
             type="text"
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             placeholder={isArabic ? 'بحث باسم الطالب، المعرف، الحقل...' : 'Search student, ID, field...'}
-            className="w-full pr-9 pl-4 rtl:pr-9 rtl:pl-4 py-2 rounded-xl bg-slate-950 border border-slate-700 focus:border-brand-blue-electric text-white text-xs"
+            className="w-full pr-9 pl-4 rtl:pr-9 rtl:pl-4 py-2 rounded-xl bg-slate-950 border border-slate-700 focus:border-brand-blue-light text-white text-xs"
           />
         </div>
 
@@ -101,22 +101,22 @@ export const AuditLogViewer: React.FC<AuditLogViewerProps> = ({ logs, isArabic }
             onClick={() => setSourceFilter('ADMIN')}
             className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-colors flex items-center gap-1 ${
               sourceFilter === 'ADMIN'
-                ? 'bg-brand-purple text-white shadow-glow-purple/40'
-                : 'bg-slate-950 text-purple-300 hover:bg-slate-800'
+                ? 'bg-brand-blue text-white '
+                : 'bg-slate-950 text-blue-300 hover:bg-slate-800'
             }`}
           >
-            <ShieldAlert className="w-3.5 h-3.5" />
+            <ShieldAlert aria-hidden="true" className="w-3.5 h-3.5" />
             <span>{isArabic ? 'إجراءات الإدارة فقط' : 'Admin Actions'}</span>
           </button>
           <button
             onClick={() => setSourceFilter('STUDENT')}
             className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-colors flex items-center gap-1 ${
               sourceFilter === 'STUDENT'
-                ? 'bg-brand-blue text-white shadow-glow-blue/40'
-                : 'bg-slate-950 text-sky-300 hover:bg-slate-800'
+                ? 'bg-brand-blue text-white '
+                : 'bg-slate-950 text-blue-300 hover:bg-slate-800'
             }`}
           >
-            <User className="w-3.5 h-3.5" />
+            <User aria-hidden="true" className="w-3.5 h-3.5" />
             <span>{isArabic ? 'إجراءات الطالب فقط' : 'Student Actions'}</span>
           </button>
         </div>
@@ -126,7 +126,7 @@ export const AuditLogViewer: React.FC<AuditLogViewerProps> = ({ logs, isArabic }
       {/* Logs Table / Cards */}
       <div className="space-y-3">
         {filteredLogs.length === 0 ? (
-          <div className="text-center py-16 text-slate-500 text-sm">
+          <div className="text-center py-16 text-slate-400 text-sm">
             {isArabic ? 'لا توجد سجلات مطابقة لمعايير البحث.' : 'No audit records match the current filters.'}
           </div>
         ) : (
@@ -137,7 +137,7 @@ export const AuditLogViewer: React.FC<AuditLogViewerProps> = ({ logs, isArabic }
                 key={log.id}
                 className={`p-4 sm:p-5 rounded-2xl border transition-all ${
                   isAdmin 
-                    ? 'bg-slate-900/90 border-purple-500/30 hover:border-purple-500/60'
+                    ? 'bg-slate-900/90 border-blue-500/30 hover:border-blue-500/60'
                     : 'bg-slate-900/60 border-slate-800 hover:border-slate-700'
                 }`}
               >
@@ -146,17 +146,17 @@ export const AuditLogViewer: React.FC<AuditLogViewerProps> = ({ logs, isArabic }
                   {/* Left: Source Badge & Target Student */}
                   <div className="flex items-start gap-3">
                     <div className={`p-2 rounded-xl shrink-0 mt-0.5 ${
-                      isAdmin ? 'bg-purple-950 text-purple-300 border border-purple-500/40' : 'bg-slate-800 text-sky-300'
+                      isAdmin ? 'bg-blue-950 text-blue-300 border border-blue-500/40' : 'bg-slate-800 text-blue-300'
                     }`}>
-                      {isAdmin ? <ShieldCheck className="w-5 h-5" /> : <User className="w-5 h-5" />}
+                      {isAdmin ? <ShieldCheck aria-hidden="true" className="w-5 h-5" /> : <User className="w-5 h-5" />}
                     </div>
 
                     <div>
                       <div className="flex flex-wrap items-center gap-2">
                         <span className={`px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider ${
                           isAdmin 
-                            ? 'bg-purple-950 text-purple-300 border border-purple-500/40' 
-                            : 'bg-blue-950 text-sky-300 border border-sky-500/40'
+                            ? 'bg-blue-950 text-blue-300 border border-blue-500/40' 
+                            : 'bg-blue-950 text-blue-300 border border-blue-500/40'
                         }`}>
                           {isAdmin ? (isArabic ? 'إجراء مسؤول (ADMIN)' : 'ADMIN ACTION') : (isArabic ? 'إجراء طالب (STUDENT)' : 'STUDENT SELF-ACTION')}
                         </span>
@@ -184,7 +184,7 @@ export const AuditLogViewer: React.FC<AuditLogViewerProps> = ({ logs, isArabic }
 
                   {/* Right: Timestamp */}
                   <div className="flex items-center gap-1.5 text-xs text-slate-400 shrink-0 self-end lg:self-center font-mono">
-                    <Clock className="w-3.5 h-3.5" />
+                    <Clock aria-hidden="true" className="w-3.5 h-3.5" />
                     <span>{new Date(log.timestamp).toLocaleString()}</span>
                   </div>
 
@@ -197,7 +197,7 @@ export const AuditLogViewer: React.FC<AuditLogViewerProps> = ({ logs, isArabic }
                     <span className="px-2.5 py-1 rounded-lg bg-red-950/50 text-red-300 font-mono line-through border border-red-500/30">
                       {log.oldValue}
                     </span>
-                    <ArrowRight className="w-3.5 h-3.5 text-slate-500 rtl:rotate-180" />
+                    <ArrowRight aria-hidden="true" className="w-3.5 h-3.5 text-slate-400 rtl:rotate-180" />
                     <span className="text-slate-400 font-medium">{isArabic ? 'القيمة الجديدة:' : 'New Value:'}</span>
                     <span className="px-2.5 py-1 rounded-lg bg-emerald-950/50 text-emerald-300 font-mono font-bold border border-emerald-500/30">
                       {log.newValue}

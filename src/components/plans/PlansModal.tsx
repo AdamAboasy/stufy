@@ -1,4 +1,5 @@
 import React from 'react';
+import { useModalEscape } from '../../lib/useModalEscape';
 import { X, KeyRound } from 'lucide-react';
 import { PlansSection } from './PlansSection';
 import { daysLeft, effectivePlan, isExpired, isTrial } from '../../lib/plans';
@@ -21,6 +22,7 @@ interface PlansModalProps {
 }
 
 export const PlansModal: React.FC<PlansModalProps> = ({ isArabic, onClose, student, reason, onGoToActivation }) => {
+  useModalEscape(true, onClose);
   const current = student ? effectivePlan(student) : null;
   const left = student ? daysLeft(student) : null;
   const expired = student ? isExpired(student) : false;
@@ -39,7 +41,7 @@ export const PlansModal: React.FC<PlansModalProps> = ({ isArabic, onClose, stude
               </p>
             </div>
             <button onClick={onClose} aria-label={isArabic ? 'إغلاق' : 'Close'} className="min-h-[44px] min-w-[44px] rounded-xl bg-slate-800 text-slate-300 shrink-0 flex items-center justify-center">
-              <X className="w-4 h-4" />
+              <X aria-hidden="true" className="w-4 h-4" />
             </button>
           </div>
 
@@ -75,7 +77,7 @@ export const PlansModal: React.FC<PlansModalProps> = ({ isArabic, onClose, stude
               onClick={onGoToActivation}
               className="w-full min-h-[44px] px-3 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-white text-xs font-bold flex items-center justify-center gap-1.5"
             >
-              <KeyRound className="w-4 h-4" />
+              <KeyRound aria-hidden="true" className="w-4 h-4" />
               {isArabic ? 'عندي كود تفعيل' : 'I have a code'}
             </button>
           )}
