@@ -109,14 +109,14 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
   };
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col justify-between p-4 sm:p-6 lg:p-8 relative overflow-hidden font-sans">
+    <div className="min-h-screen bg-white text-slate-800 flex flex-col justify-between p-4 sm:p-6 lg:p-8 relative overflow-hidden font-sans">
       {/* Top Bar */}
-      <header className="max-w-5xl mx-auto w-full flex items-center justify-between py-4 border-b border-slate-800/80">
+      <header className="max-w-5xl mx-auto w-full flex items-center justify-between py-4 border-b border-slate-200/80">
         <Logo variant="main" size="md" isArabic={isArabic} />
         {onBackToDashboard && (
           <button
             onClick={onBackToDashboard}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-700/60 transition-colors"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-slate-50 hover:bg-slate-200 text-slate-600 border border-slate-300/60 transition-colors"
           >
             {isArabic ? <ArrowRight aria-hidden="true" className="w-4 h-4" /> : <ArrowLeft className="w-4 h-4" />}
             <span>{isArabic ? 'العودة للرئيسية' : 'Back to Dashboard'}</span>
@@ -126,17 +126,17 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
 
       {/* Main Activation Container */}
       <main className="max-w-3xl mx-auto w-full my-8">
-        <div className="panel rounded-3xl p-6 sm:p-10 border border-slate-800 shadow-2xl relative">
+        <div className="panel rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-lg relative">
           
           {/* Card Header */}
           <div className="text-center max-w-lg mx-auto mb-8">
             <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-brand-blue text-white mb-4 ">
               <KeyRound aria-hidden="true" className="w-8 h-8" />
             </div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
               {isArabic ? 'تفعيل حساب الطالب والدخول للصفحة الرئيسية' : 'Activate Account & Enter Home Page'}
             </h2>
-            <p className="text-sm sm:text-base text-slate-400 mt-2">
+            <p className="text-sm sm:text-base text-slate-500 mt-2">
               {isArabic 
                 ? 'أدخل كود التفعيل المخصص لك لفتح جدول المذاكرة الذكي، وتحليل الكتب بصيغة PDF، وخطة المراجعة النهائية.'
                 : 'Enter your activation code to unlock AI study schedules, PDF book analysis, and final revision planners.'}
@@ -150,7 +150,7 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
             {!isLoggedIn && (
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pb-2">
                 <div>
-                  <label className="block text-xs font-semibold text-slate-300 mb-1">
+                  <label className="block text-xs font-semibold text-slate-600 mb-1">
                     {isArabic ? 'اسمك بالكامل' : 'Full Name'}
                   </label>
                   <div className="relative">
@@ -159,14 +159,14 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
                       value={studentName}
                       onChange={(e) => setStudentName(e.target.value)}
                       placeholder={isArabic ? 'مثال: يوسف منصور' : 'e.g. Youssef'}
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white text-xs pl-9 rtl:pl-3 rtl:pr-9"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-xs pl-9 rtl:pl-3 rtl:pr-9"
                     />
-                    <User aria-hidden="true" className="w-3.5 h-3.5 text-slate-400 absolute top-3 left-3 rtl:left-auto rtl:right-3" />
+                    <User aria-hidden="true" className="w-3.5 h-3.5 text-slate-500 absolute top-3 left-3 rtl:left-auto rtl:right-3" />
                   </div>
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-slate-300 mb-1">
+                  <label className="block text-xs font-semibold text-slate-600 mb-1">
                     {isArabic ? 'البريد الإلكتروني' : 'Email'}
                   </label>
                   <div className="relative">
@@ -175,14 +175,14 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
                       value={studentEmail}
                       onChange={(e) => setStudentEmail(e.target.value)}
                       placeholder="student@example.com"
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white text-xs pl-9 rtl:pl-3 rtl:pr-9"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-xs pl-9 rtl:pl-3 rtl:pr-9"
                     />
-                    <Mail aria-hidden="true" className="w-3.5 h-3.5 text-slate-400 absolute top-3 left-3 rtl:left-auto rtl:right-3" />
+                    <Mail aria-hidden="true" className="w-3.5 h-3.5 text-slate-500 absolute top-3 left-3 rtl:left-auto rtl:right-3" />
                   </div>
                 </div>
 
                 <div className="sm:col-span-2">
-                  <label className="block text-xs font-semibold text-slate-300 mb-1">
+                  <label className="block text-xs font-semibold text-slate-600 mb-1">
                     {isArabic ? 'كلمة مرور الحساب (٦ أحرف على الأقل)' : 'Account password (6+ characters)'}
                   </label>
                   <div className="relative">
@@ -192,16 +192,16 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
                       value={studentPassword}
                       onChange={(e) => setStudentPassword(e.target.value)}
                       placeholder="••••••••"
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white text-xs pl-9 rtl:pl-3 rtl:pr-9"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-xs pl-9 rtl:pl-3 rtl:pr-9"
                     />
-                    <Lock aria-hidden="true" className="w-3.5 h-3.5 text-slate-400 absolute top-3 left-3 rtl:left-auto rtl:right-3" />
+                    <Lock aria-hidden="true" className="w-3.5 h-3.5 text-slate-500 absolute top-3 left-3 rtl:left-auto rtl:right-3" />
                   </div>
                 </div>
               </div>
             )}
 
             <div>
-              <label className="block text-sm font-semibold text-slate-300 mb-2">
+              <label className="block text-sm font-semibold text-slate-600 mb-2">
                 {isArabic ? 'رمز / كود التفعيل المعتمد' : 'Activation Code'}
               </label>
               <div className="relative">
@@ -211,29 +211,29 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
                   value={code}
                   onChange={(e) => setCode(e.target.value.toUpperCase())}
                   placeholder={isArabic ? 'مثال: SSP-PRO-2026-XXXX' : 'e.g. SSP-PRO-2026-XXXX'}
-                  className="w-full px-5 py-4 rounded-2xl bg-slate-900/90 border-2 border-slate-700 focus:border-brand-blue-light focus:ring-4 focus:ring-brand-blue-light/20 text-white placeholder-slate-500 font-mono text-center text-lg tracking-wider transition-all"
+                  className="w-full px-5 py-4 rounded-2xl bg-slate-50/90 border-2 border-slate-300 focus:border-brand-blue-dark focus:ring-4 focus:ring-brand-blue-dark/20 text-slate-900 placeholder-slate-500 font-mono text-center text-lg tracking-wider transition-all"
                   dir="ltr"
                 />
-                <div className="absolute inset-y-0 right-4 rtl:right-auto rtl:left-4 flex items-center pointer-events-none text-slate-400">
-                  <ShieldCheck aria-hidden="true" className="w-6 h-6 text-brand-blue-light" />
+                <div className="absolute inset-y-0 right-4 rtl:right-auto rtl:left-4 flex items-center pointer-events-none text-slate-500">
+                  <ShieldCheck aria-hidden="true" className="w-6 h-6 text-brand-blue-dark" />
                 </div>
               </div>
             </div>
 
             {error && (
-              <div className="p-4 rounded-xl bg-red-950/60 border border-red-500/40 text-red-200 text-sm flex items-start gap-3 animate-in fade-in">
-                <AlertCircle aria-hidden="true" className="w-5 h-5 text-red-400 shrink-0 mt-0.5" />
+              <div className="p-4 rounded-xl bg-red-50/60 border border-red-300/40 text-red-800 text-sm flex items-start gap-3 animate-in fade-in">
+                <AlertCircle aria-hidden="true" className="w-5 h-5 text-red-700 shrink-0 mt-0.5" />
                 <span>{error}</span>
               </div>
             )}
 
             {success && (
-              <div className="p-4 rounded-xl bg-emerald-950/70 border border-emerald-500/50 text-emerald-200 text-sm flex items-start gap-3 animate-in fade-in">
-                <CheckCircle2 aria-hidden="true" className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
+              <div className="p-4 rounded-xl bg-emerald-50/70 border border-emerald-300/50 text-emerald-800 text-sm flex items-start gap-3 animate-in fade-in">
+                <CheckCircle2 aria-hidden="true" className="w-5 h-5 text-emerald-700 shrink-0 mt-0.5" />
                 <div>
                   <div className="font-bold">{success}</div>
                   {redirecting && (
-                    <div className="text-xs text-emerald-300/80 mt-1 flex items-center gap-2">
+                    <div className="text-xs text-emerald-700/80 mt-1 flex items-center gap-2">
                       <span className="w-3 h-3 border-2 border-emerald-400 border-t-transparent rounded-full animate-spin" />
                       <span>{isArabic ? 'جاري فتح صفحتك الرئيسية...' : 'Launching your home dashboard...'}</span>
                     </div>
@@ -259,17 +259,17 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
           </form>
 
           {/* HIGHLY VISIBLE WHATSAPP ACTIVATION SECTION */}
-          <div className="mt-10 pt-8 border-t border-slate-800/80">
-            <div className="bg-slate-900/80 rounded-2xl p-6 border border-brand-whatsapp/30 flex flex-col items-center text-center">
-              <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-brand-whatsapp/20 text-emerald-400 border border-brand-whatsapp/40 mb-3">
+          <div className="mt-10 pt-8 border-t border-slate-200/80">
+            <div className="bg-slate-50/80 rounded-2xl p-6 border border-brand-whatsapp/30 flex flex-col items-center text-center">
+              <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-brand-whatsapp/20 text-emerald-700 border border-brand-whatsapp/40 mb-3">
                 <HelpCircle aria-hidden="true" className="w-3.5 h-3.5 mr-1 rtl:mr-0 rtl:ml-1" />
                 {isArabic ? 'مساعدة فورية 24/7' : 'Instant 24/7 Help'}
               </span>
 
-              <h3 className="text-lg font-bold text-white mb-1">
+              <h3 className="text-lg font-bold text-slate-900 mb-1">
                 {isArabic ? 'معندكش كود تفعيل حتى الآن؟' : "Don't have an activation code yet?"}
               </h3>
-              <p className="text-sm text-slate-300 max-w-md mb-5">
+              <p className="text-sm text-slate-600 max-w-md mb-5">
                 {isArabic
                   ? 'تقدر تتواصل مباشرة مع فريق الدعم الفني وتستلم كودك في خلال دقائق عبر واتساب للاشتراك في الباقات الشهرية أو السنوية.'
                   : 'You can directly contact our support team on WhatsApp to get your code within minutes for monthly or annual plans.'}
@@ -284,20 +284,20 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
 
           {/* Plans Summary Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-8">
-            <div className="p-4 rounded-2xl bg-slate-900/40 border border-slate-800 text-center">
-              <span className="text-xs font-bold text-slate-400 uppercase tracking-wider">{isArabic ? 'الباقة الأساسية' : 'Basic Plan'}</span>
-              <div className="text-lg font-bold text-white mt-1">100 EGP / {isArabic ? 'شهرياً' : 'mo'}</div>
-              <p className="text-xs text-slate-400 mt-1">{isArabic ? 'مادتين دراسيتين + خطة أسبوعية' : '2 Subjects + Weekly Plan'}</p>
+            <div className="p-4 rounded-2xl bg-slate-50/40 border border-slate-200 text-center">
+              <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">{isArabic ? 'الباقة الأساسية' : 'Basic Plan'}</span>
+              <div className="text-lg font-bold text-slate-900 mt-1">100 EGP / {isArabic ? 'شهرياً' : 'mo'}</div>
+              <p className="text-xs text-slate-500 mt-1">{isArabic ? 'مادتين دراسيتين + خطة أسبوعية' : '2 Subjects + Weekly Plan'}</p>
             </div>
-            <div className="p-4 rounded-2xl bg-brand-navy-800/60 border border-brand-blue/30 text-center ">
-              <span className="text-xs font-bold text-brand-blue-light uppercase tracking-wider">{isArabic ? 'باقة برو (الأكثر طلباً)' : 'Pro Plan (Popular)'}</span>
-              <div className="text-lg font-bold text-white mt-1">250 EGP / {isArabic ? 'شهرياً' : 'mo'}</div>
-              <p className="text-xs text-slate-300 mt-1">{isArabic ? 'جميع المواد + تحليل PDF ذكي' : 'All Subjects + Smart PDF AI'}</p>
+            <div className="p-4 rounded-2xl bg-slate-100 border border-brand-blue/30 text-center ">
+              <span className="text-xs font-bold text-brand-blue-dark uppercase tracking-wider">{isArabic ? 'باقة برو (الأكثر طلباً)' : 'Pro Plan (Popular)'}</span>
+              <div className="text-lg font-bold text-slate-900 mt-1">250 EGP / {isArabic ? 'شهرياً' : 'mo'}</div>
+              <p className="text-xs text-slate-600 mt-1">{isArabic ? 'جميع المواد + تحليل PDF ذكي' : 'All Subjects + Smart PDF AI'}</p>
             </div>
-            <div className="p-4 rounded-2xl bg-slate-900/40 border border-blue-500/30 text-center ">
-              <span className="text-xs font-bold text-blue-400 uppercase tracking-wider">{isArabic ? 'باقة النخبة VIP' : 'Elite VIP'}</span>
-              <div className="text-lg font-bold text-white mt-1">1800 EGP / {isArabic ? 'سنوياً' : 'yr'}</div>
-              <p className="text-xs text-slate-300 mt-1">{isArabic ? 'معسكر المراجعة الشامل + دعم مباشر' : 'Full Exam Blitz + Mentorship'}</p>
+            <div className="p-4 rounded-2xl bg-slate-50/40 border border-blue-300/30 text-center ">
+              <span className="text-xs font-bold text-blue-700 uppercase tracking-wider">{isArabic ? 'باقة النخبة VIP' : 'Elite VIP'}</span>
+              <div className="text-lg font-bold text-slate-900 mt-1">1800 EGP / {isArabic ? 'سنوياً' : 'yr'}</div>
+              <p className="text-xs text-slate-600 mt-1">{isArabic ? 'معسكر المراجعة الشامل + دعم مباشر' : 'Full Exam Blitz + Mentorship'}</p>
             </div>
           </div>
 
@@ -305,7 +305,7 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
       </main>
 
       {/* Footer */}
-      <footer className="max-w-5xl mx-auto w-full text-center text-xs text-slate-400 py-4 border-t border-slate-800/60">
+      <footer className="max-w-5xl mx-auto w-full text-center text-xs text-slate-500 py-4 border-t border-slate-200/60">
         © 2026 Smart Study Planner (مخطط الدراسة الذكي). All rights reserved.
       </footer>
     </div>

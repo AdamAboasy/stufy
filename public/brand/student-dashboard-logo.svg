@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 70" fill="none">
   <defs>
     <linearGradient id="sdl-blue" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38BDF8" />
-      <stop offset="100%" stop-color="#2563EB" />
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#F1F5F9" />
     </linearGradient>
   </defs>
 
@@ -10,23 +10,23 @@
   <g transform="translate(0, 5) scale(0.3)">
     <path d="M100 142 C70 128 42 134 24 146 L24 90 C42 78 70 74 100 86 Z" fill="url(#sdl-blue)" />
     <path d="M100 142 C130 128 158 134 176 146 L176 90 C158 78 130 74 100 86 Z" fill="url(#sdl-blue)" />
-    <circle cx="100" cy="74" r="40" fill="#0A1128" stroke="url(#sdl-blue)" stroke-width="4.5" />
-    <line x1="100" y1="74" x2="84" y2="58" stroke="#38BDF8" stroke-width="4" stroke-linecap="round" />
-    <line x1="100" y1="74" x2="122" y2="54" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" />
-    <circle cx="100" cy="74" r="5" fill="#38BDF8" />
+    <circle cx="100" cy="74" r="40" fill="#FFFFFF" stroke="url(#sdl-blue)" stroke-width="4.5" />
+    <line x1="100" y1="74" x2="84" y2="58" stroke="#F8FAFC" stroke-width="4" stroke-linecap="round" />
+    <line x1="100" y1="74" x2="122" y2="54" stroke="#F8FAFC" stroke-width="3" stroke-linecap="round" />
+    <circle cx="100" cy="74" r="5" fill="#F8FAFC" />
   </g>
 
   <!-- Brand Title -->
-  <text x="68" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">
+  <text x="68" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">
     Smart Study
   </text>
-  <text x="172" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#38BDF8">
+  <text x="172" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">
     Planner
   </text>
   
   <!-- Student Portal Badge -->
-  <rect x="68" y="40" width="112" height="18" rx="9" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
-  <circle cx="78" cy="49" r="3.5" fill="#38BDF8" />
+  <rect x="68" y="40" width="112" height="18" rx="9" fill="#F1F5F9" stroke="#F8FAFC" stroke-width="1" />
+  <circle cx="78" cy="49" r="3.5" fill="#F8FAFC" />
   <text x="86" y="53" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="700" fill="#93C5FD" letter-spacing="0.5">
     STUDENT PORTAL
   </text>

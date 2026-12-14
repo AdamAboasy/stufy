@@ -46,42 +46,42 @@ export const PasswordResetModal: React.FC<PasswordResetModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-60 overflow-y-auto bg-slate-950/85 backdrop-blur-md flex items-center justify-center p-4">
-      <div className="panel max-w-lg w-full rounded-3xl border border-slate-800 shadow-2xl p-6 bg-slate-950 space-y-5">
-        <div className="flex items-center justify-between border-b border-slate-800 pb-4">
+    <div className="fixed inset-0 z-60 overflow-y-auto bg-slate-50/50 backdrop-blur-md flex items-center justify-center p-4">
+      <div className="panel max-w-lg w-full rounded-3xl border border-slate-200 shadow-lg p-6 bg-white space-y-5">
+        <div className="flex items-center justify-between border-b border-slate-200 pb-4">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-blue-950 text-brand-blue-light border border-blue-500/30">
+            <div className="p-2.5 rounded-xl bg-blue-50 text-brand-blue-dark border border-blue-300/30">
               <KeyRound aria-hidden="true" className="w-6 h-6" />
             </div>
             <div>
-              <h3 className="text-lg font-bold text-white">
+              <h3 className="text-lg font-bold text-slate-900">
                 {isArabic ? 'إعادة ضبط كلمة المرور' : 'Password Reset'}
               </h3>
-              <p className="text-xs text-slate-400 mt-0.5">
+              <p className="text-xs text-slate-500 mt-0.5">
                 {isArabic ? `حساب الطالب: ${student.fullNameAr || student.fullName}` : `Student: ${student.fullName}`}
               </p>
             </div>
           </div>
-          <button onClick={onClose} className="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-400">
+          <button onClick={onClose} className="p-2 rounded-xl bg-slate-100 hover:bg-slate-300 text-slate-500">
             <X aria-hidden="true" className="w-5 h-5" />
           </button>
         </div>
 
-        <div className="p-4 rounded-2xl bg-brand-navy-900/60 border border-brand-blue/30 text-xs text-slate-300 space-y-1.5">
-          <div className="flex items-center gap-1.5 font-bold text-brand-blue-light">
+        <div className="p-4 rounded-2xl bg-slate-100 border border-brand-blue/30 text-xs text-slate-600 space-y-1.5">
+          <div className="flex items-center gap-1.5 font-bold text-brand-blue-dark">
             <ShieldCheck aria-hidden="true" className="w-4 h-4" />
             <span>{isArabic ? 'رابط رسمي من Firebase' : 'Official Firebase reset link'}</span>
           </div>
-          <p className="text-slate-400">
+          <p className="text-slate-500">
             {isArabic
               ? 'هيوصل الطالب إيميل فيه رابط آمن لتعيين كلمة مرور جديدة. كلمات المرور لا تُعرض ولا تُخزّن في التطبيق.'
               : 'The student receives an email with a secure link to set a new password. Passwords are never shown or stored by the app.'}
           </p>
         </div>
 
-        <div className="p-3 rounded-xl bg-slate-900 border border-slate-800 text-xs flex justify-between">
-          <span className="text-slate-400">{isArabic ? 'البريد الإلكتروني:' : 'Email:'}</span>
-          <span className="text-white font-mono">{student.email}</span>
+        <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs flex justify-between">
+          <span className="text-slate-500">{isArabic ? 'البريد الإلكتروني:' : 'Email:'}</span>
+          <span className="text-slate-900 font-mono">{student.email}</span>
         </div>
 
         {error && (
@@ -92,7 +92,7 @@ export const PasswordResetModal: React.FC<PasswordResetModalProps> = ({
         )}
 
         {sent ? (
-          <div className="p-3 rounded-xl bg-emerald-950/40 border border-emerald-500/30 text-xs text-emerald-300 flex items-center gap-2">
+          <div className="p-3 rounded-xl bg-emerald-50/40 border border-emerald-300/30 text-xs text-emerald-700 flex items-center gap-2">
             <Check aria-hidden="true" className="w-4 h-4" />
             <span>
               {isArabic
@@ -115,10 +115,10 @@ export const PasswordResetModal: React.FC<PasswordResetModalProps> = ({
           </button>
         )}
 
-        <div className="pt-2 border-t border-slate-800 flex justify-end">
+        <div className="pt-2 border-t border-slate-200 flex justify-end">
           <button
             onClick={onClose}
-            className="px-5 py-2 rounded-xl text-xs font-bold bg-slate-800 hover:bg-slate-700 text-white transition-colors"
+            className="px-5 py-2 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-300 text-slate-900 transition-colors"
           >
             {isArabic ? 'إغلاق' : 'Close'}
           </button>

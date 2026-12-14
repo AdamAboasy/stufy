@@ -4,7 +4,6 @@ export default {
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
-  darkMode: 'class',
   theme: {
     extend: {
       colors: {
@@ -30,9 +29,9 @@ export default {
         }
       },
       boxShadow: {
-        // ظلال ارتفاع هادئة فقط (R-12): لا توهج ملوّن (R-13)
-        'panel': '0 1px 2px 0 rgb(0 0 0 / 0.25)',
-        'card': '0 4px 12px -6px rgb(0 0 0 / 0.4)',
+        // ظلال ارتفاع هادئة على خلفية بيضاء (R-12): لا توهج ملوّن (R-13)
+        'panel': '0 1px 2px 0 rgb(15 23 42 / 0.05)',
+        'card': '0 4px 12px -6px rgb(15 23 42 / 0.12)',
       },
       animation: {
         'spin-slow': 'spin 12s linear infinite',

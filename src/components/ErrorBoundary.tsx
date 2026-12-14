@@ -18,11 +18,11 @@ export class ErrorBoundary extends React.Component<{ children: React.ReactNode }
     if (!this.state.failed) return this.props.children;
     const ar = document.documentElement.lang !== 'en';
     return (
-      <div role="alert" className="min-h-screen flex items-center justify-center p-6 bg-slate-950 text-slate-100">
+      <div role="alert" className="min-h-screen flex items-center justify-center p-6 bg-white text-slate-800">
         <div className="max-w-sm text-center space-y-4">
           <div className="text-4xl" aria-hidden="true">🌿</div>
           <h1 className="text-lg font-bold">{ar ? 'حصلت مشكلة بسيطة' : 'Something went wrong'}</h1>
-          <p className="text-sm text-slate-400 leading-relaxed">
+          <p className="text-sm text-slate-500 leading-relaxed">
             {ar ? 'متقلقش، بياناتك وخطتك محفوظة. جرّب تعيد تحميل الصفحة.' : 'Your data and plan are safe. Try reloading the page.'}
           </p>
           <button
