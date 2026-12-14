@@ -1410,7 +1410,6 @@ export const App: React.FC = () => {
           onAdminPasswordReset={handleAdminPasswordReset}
           onRegisterStudent={handleRegisterStudent}
           onRegisterPending={handleRegisterPending}
-        onRegisterPending={handleRegisterPending}
           onGoToActivation={() => setActiveTab('activation_page')}
           onToggleLanguage={toggleLanguage}
         />
