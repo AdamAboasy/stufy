@@ -73,7 +73,15 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   onGoToActivation,
   onToggleLanguage
 }) => {
-  const [role, setRole] = useState<UserRole>('STUDENT');
+  // دخول الإدارة مش معلن على الشاشة العامة: نفس الشاشة ونفس الصلاحيات،
+  // وتتفتح من /?admin=1 بدل زرار ظاهر لكل طالب.
+  const [role, setRole] = useState<UserRole>(() => {
+    try {
+      return new URLSearchParams(window.location.search).get('admin') === '1' ? 'SUPER_ADMIN' : 'STUDENT';
+    } catch {
+      return 'STUDENT';
+    }
+  });
   const [studentAuthMode, setStudentAuthMode] = useState<'register' | 'signin'>('register');
   
   // Form fields
@@ -312,7 +320,9 @@ export const LoginPage: React.FC<LoginPageProps> = ({
             <Logo variant="login" size={72} isArabic={isArabic} />
           </div>
 
+          {/* مبدّل الدور: يظهر فقط وإنت داخل وضع الإدارة، عشان الطالب يشوف بوابة الطلاب بس */}
           {/* Role Switcher: Student Portal vs Super Admin */}
+          {role === 'SUPER_ADMIN' && (
           <div className="p-1 rounded-2xl bg-slate-50 border border-slate-200 flex items-center gap-1 mb-5">
             <button
               type="button"
@@ -323,9 +333,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                 setErrorMessage(null);
               }}
               className={`flex-1 py-2 rounded-xl text-xs font-bold transition-all flex items-center justify-center gap-1.5 ${
-                role === 'STUDENT'
-                  ? 'bg-brand-blue/15 text-brand-blue-dark'
-                  : 'text-slate-600 hover:text-slate-900'
+'text-slate-600 hover:text-slate-900'
               }`}
             >
               <UserCheck aria-hidden="true" className="w-3.5 h-3.5" />
@@ -341,15 +349,14 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                 setErrorMessage(null);
               }}
               className={`flex-1 py-2 rounded-xl text-xs font-bold transition-all flex items-center justify-center gap-1.5 ${
-                role === 'SUPER_ADMIN'
-                  ? 'bg-brand-blue/15 text-brand-blue-dark'
-                  : 'text-slate-600 hover:text-slate-900'
+'bg-brand-blue/15 text-brand-blue-dark'
               }`}
             >
               <ShieldCheck aria-hidden="true" className="w-3.5 h-3.5" />
               <span>{isArabic ? 'الإدارة العليا' : 'Super Admin'}</span>
             </button>
           </div>
+          )}
 
           {/* Student Sub-Tabs: Register (Name + Email + Password + Code) vs Sign In */}
           {role === 'STUDENT' && (
