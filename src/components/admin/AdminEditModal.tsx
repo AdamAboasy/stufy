@@ -269,6 +269,7 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
                 <option value="Basic">Basic Plan</option>
                 <option value="Pro">Pro Plan</option>
                 <option value="Elite VIP">Elite VIP</option>
+                <option value="Elite">Elite</option>
               </select>
             </div>
 

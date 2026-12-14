@@ -88,6 +88,8 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
 
   const getPlanBadge = (plan: string) => {
     switch (plan) {
+      case 'Elite':
+        return <span className="px-3 py-1 rounded-full text-xs font-black bg-amber-950/80 text-amber-300 border border-amber-500/40">💎 Elite</span>;
       case 'Elite VIP':
         return <span className="px-3 py-1 rounded-full text-xs font-black bg-purple-950/80 text-purple-300 border border-purple-500/40 shadow-glow-purple/20">👑 Elite VIP</span>;
       case 'Pro':
