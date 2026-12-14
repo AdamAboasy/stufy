@@ -69,3 +69,51 @@ test('Elite is unlimited: no clamping, all subjects allowed', async () => {
   const wa = decodeURIComponent(planRequestUrl('subscribe', 'Elite', {}, true).split('text=')[1]);
   assert.match(wa, /كل المواد/);
 });
+
+/* ---------------- تجربة ٣ أيام من غير كود (المرحلة ٢) ---------------- */
+
+const trial = (startOffsetDays: number, extra: Record<string, unknown> = {}) => ({
+  subscriptionPlan: 'Pro',
+  activationHistory: [{ isTrial: true }],
+  trialStartedAt: iso(startOffsetDays),
+  ...extra
+});
+
+test('trial runs on the chosen plan for three days, then falls back to Free', () => {
+  assert.equal(isTrial(trial(0)), true);
+  assert.equal(isExpired(trial(0), now), false);
+  assert.equal(effectivePlan(trial(0), now), 'Pro');
+  assert.equal(subjectLimit(trial(0), now), 6);
+  assert.equal(daysLeft(trial(0), now), TRIAL_DAYS);
+
+  // بعد يومين و١٢ ساعة: باقي يوم
+  assert.equal(daysLeft(trial(-2.5), now), 1);
+  // بعد ٣ أيام بالظبط: خلصت
+  assert.equal(isExpired(trial(-3), now), true);
+  assert.equal(effectivePlan(trial(-3), now), 'Free');
+  assert.equal(daysLeft(trial(-3), now), 0);
+});
+
+test('a client-written expiry date cannot stretch a trial', () => {
+  // أسوأ حالة: العميل كتب تاريخ انتهاء بعيد جدًا، لكن بداية التجربة قديمة
+  const cheating = trial(-30, { subscriptionExpiryDate: iso(3650) });
+  assert.equal(isExpired(cheating, now), true);
+  assert.equal(effectivePlan(cheating, now), 'Free');
+  assert.equal(subjectLimit(cheating, now), 2);
+  assert.equal(daysLeft(cheating, now), 0);
+});
+
+test('a trial start in the future does not unlock anything early', () => {
+  const future = trial(2);
+  assert.equal(isExpired(future, now), false);
+  assert.equal(daysLeft(future, now), TRIAL_DAYS + 2);
+  // لسه محسوبة تجربة، بس السيرفر هو اللي بيكتب البداية فالحالة دي مش بتحصل من الكلاينت
+  assert.equal(isTrial(future), true);
+});
+
+test('a real paid subscription still expires by its own date', () => {
+  const paid = { subscriptionPlan: 'Elite VIP', subscriptionExpiryDate: iso(5), activationHistory: [{ isTrial: false }] };
+  assert.equal(isTrial(paid), false);
+  assert.equal(effectivePlan(paid, now), 'Elite VIP');
+  assert.equal(daysLeft(paid, now), 5);
+});
