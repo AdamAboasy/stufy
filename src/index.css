@@ -121,6 +121,19 @@ body { line-height: 1.7; }
 .layer-modal  { z-index: 50; }
 .layer-toast  { z-index: 60; }
 
+/* على الموبايل الهيكل القديم زي ما هو: الحاوية والتقسيم بيتلاشوا من الشجرة
+   البصرية (display: contents)، فالترتيب والمسافات ما بتتغيرش ولا بكسل. */
+@media (max-width: 1023.98px) {
+  .band-main, .band { display: contents; }
+}
+
+/* الحاوية الواحدة للصفحة: كل الأقسام بتقف على نفس الخط (المرحلة ١) */
+.wrap {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+}
+
 /* مساحة آمنة تحت بانر التثبيت وعلى حواف الشاشة */
 :root { --safe-bottom: max(0.5rem, env(safe-area-inset-bottom)); }
 

@@ -273,14 +273,16 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   };
 
   return (
-    <div className="min-h-screen bg-white text-slate-800 flex flex-col justify-between p-4 sm:p-6 lg:p-8 relative overflow-hidden font-sans">
+    <div className="min-h-screen bg-white text-slate-800 relative overflow-hidden font-sans">
+
+      <div className="wrap relative mx-auto flex min-h-[100svh] flex-col justify-between px-4 py-4 sm:px-6 sm:py-6 lg:block lg:px-8 lg:py-8">
       
       {/* Background Decorative Auras */}
       <div className="hidden sm:block absolute -top-32 -right-32 w-[550px] h-[550px] bg-brand-blue/15 rounded-full blur-[110px] pointer-events-none" />
       <div className="hidden sm:block absolute -bottom-32 -left-32 w-[550px] h-[550px] bg-brand-blue/15 rounded-full blur-[110px] pointer-events-none" />
 
       {/* Top Bar */}
-      <header className="max-w-5xl mx-auto w-full flex items-center justify-between py-2 border-b border-slate-200/60 pb-4">
+      <header className="flex items-center justify-between py-2 pb-4 border-b border-slate-200/60 lg:border-none lg:py-6">
         <Logo variant="main" size="md" isArabic={isArabic} />
         
         <div className="flex items-center gap-2">
@@ -297,7 +299,22 @@ export const LoginPage: React.FC<LoginPageProps> = ({
       </header>
 
       {/* Main Login / Registration Card */}
-      <main className="max-w-md mx-auto w-full my-4">
+      <main className="band-main lg:flex lg:flex-col">
+      <section className="band lg:grid lg:grid-cols-2 lg:items-center lg:gap-16 lg:pt-4">
+
+        {/* العمود ده للديسكتوب بس، وعلى الموبايل مش موجود خالص */}
+        <div className="hidden lg:flex lg:order-1 lg:flex-col lg:gap-5">
+          <h2 className="text-xl font-black text-slate-900 leading-tight">
+            {isArabic ? 'خطة مذاكرة يومية، خطوة بخطوة' : 'A daily study plan, one step at a time'}
+          </h2>
+          <p className="text-sm text-slate-600 leading-relaxed max-w-md">
+            {isArabic
+              ? 'بتختار مرحلتك ونظامك، والتطبيق يبنيلك خطة على كتاب الوزارة، ويقولك تذاكر إيه النهاردة.'
+              : 'Pick your stage and your system, and the app builds a plan on the Ministry book and tells you what to study today.'}
+          </p>
+        </div>
+
+      <div className="order-2 mx-auto my-4 w-full max-w-md lg:my-0 lg:max-w-none">
         <div className="panel rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-lg relative">
           
           {/* Official Brand Identity Hero on Login Page */}
@@ -756,7 +773,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
             </button>
           </div>
 </div>
-      </main>
+      </div>
 
       {/* Forgot Password Workflow Modal */}
       {showForgotModal && (
@@ -803,9 +820,15 @@ export const LoginPage: React.FC<LoginPageProps> = ({
       )}
 
       {/* Footer */}
-      <footer className="max-w-5xl mx-auto w-full flex flex-col items-center gap-1 pt-1 pb-2">
+      <footer className="order-3 flex w-full flex-col items-center gap-1 pt-1 pb-2 lg:col-span-2 lg:flex-row lg:justify-between lg:self-end lg:pb-6">
         <span className="text-xs text-slate-500">SSP</span>
+        <span className="hidden lg:inline text-xs text-slate-500">
+          {isArabic ? 'مخطط الدراسة الذكي' : 'Smart Study Planner'}
+        </span>
       </footer>
+      </section>
+    </main>
+      </div>
 
     </div>
   );
