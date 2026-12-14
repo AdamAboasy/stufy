@@ -1,0 +1,25 @@
+name: Load test (students)
+
+# اختبار حمل السيرفر: 100 → 2000 طالب على Firestore emulator.
+# التشغيل اليدوي: gh api -X POST repos/OWNER/REPO/actions/workflows/loadtest.yml/dispatches -f ref=BRANCH
+on:
+  workflow_dispatch:
+
+jobs:
+  students-load:
+    name: 100→2000 students (Firestore emulator)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Install load-test deps
+        working-directory: loadtest
+        run: npm install --no-audit --no-fund
+      - name: Run load test (100 → 2000 students)
+        run: npx --yes firebase-tools@13 emulators:exec --only firestore --project demo-loadtest "node loadtest/students-load.mjs"
