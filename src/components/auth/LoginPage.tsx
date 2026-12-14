@@ -745,18 +745,18 @@ export const LoginPage: React.FC<LoginPageProps> = ({
             </div>
           )}
 
-        </div>
-      
-        <div className="mt-3 flex justify-center">
-          <button
-            onClick={onGoToActivation}
-            className="inline-flex items-center gap-1.5 min-h-[44px] px-3 text-xs font-bold text-slate-600 hover:text-brand-blue-dark"
-          >
-            <KeyRound aria-hidden="true" className="w-3.5 h-3.5" />
-            <span>{isArabic ? 'صفحة التفعيل' : 'Code Activation'}</span>
-          </button>
-        </div>
-</main>
+        
+          <div className="mt-4 pt-3 border-t border-slate-200/70 flex justify-center">
+            <button
+              onClick={onGoToActivation}
+              className="inline-flex items-center gap-1.5 min-h-[44px] px-3 text-xs font-bold text-slate-600 hover:text-brand-blue-dark"
+            >
+              <KeyRound aria-hidden="true" className="w-3.5 h-3.5" />
+              <span>{isArabic ? 'صفحة التفعيل' : 'Code Activation'}</span>
+            </button>
+          </div>
+</div>
+      </main>
 
       {/* Forgot Password Workflow Modal */}
       {showForgotModal && (
