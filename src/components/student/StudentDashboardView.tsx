@@ -7,7 +7,8 @@ import { StudySetupWizard } from './StudySetupWizard';
 import { buildPathCurriculum } from '../../data/pathCurriculum';
 import { StudentSettings } from './StudentSettings';
 import { MinistryLinks } from './MinistryLinks';
-import { FocusCard } from './FocusCard';
+import { TodayScreen } from './TodayScreen';
+import { buildTodayNote } from '../../lib/todayNote';
 import { WeekRhythm } from './WeekRhythm';
 import { overdueSessions, rescheduleOverdue } from '../../lib/reschedule';
 import { formatDateAr, planProgressPercent } from '../../lib/planEngine';
@@ -124,6 +125,12 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
 
   const activeStudent = student;
 
+  /** جملة المحرك عن حالة الخطة (كانت بتتحسب ومش بتظهر للطالب) */
+  const todayNote = useMemo(
+    () => (plan && curriculum ? buildTodayNote({ curriculum, student, plan, isArabic }) : null),
+    [curriculum, student, plan, isArabic]
+  );
+
   const flash = (msg: string) => {
     setSaveNote(msg);
     setTimeout(() => setSaveNote(null), 3000);
@@ -138,6 +145,19 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
       sessions: plan.sessions.map(s => (s.id === session.id ? { ...s, isCompleted: !s.isCompleted } : s))
     };
     onUpdateStudent({ ...activeStudent, generatedPlan: updatedPlan });
+  };
+
+  const handleReschedule = () => {
+    if (!plan || !onUpdateStudent) return;
+    const r = rescheduleOverdue(plan, today);
+    if (r.moved > 0) onUpdateStudent({ ...activeStudent, generatedPlan: r.plan });
+    flash(
+      r.unplaced > 0
+        ? (isArabic
+            ? `اتنقلت ${r.moved} جلسة. و${r.unplaced} ملقيناش لها مكان قبل الامتحان، زوّد وقت المذاكرة اليومي.`
+            : `${r.moved} moved. ${r.unplaced} did not fit before the exam, increase daily study time.`)
+        : (isArabic ? `اتنقلت ${r.moved} جلسة لأيام جاية ✓` : `${r.moved} session(s) moved ✓`)
+    );
   };
 
   const handleSetupFinish = (profile: StudyProfile, generated: GeneratedPlan) => {
@@ -315,306 +335,24 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
 
         {/* ---------- HOME ---------- */}
         {activeSubTab === 'home' && (
-          <div className="space-y-4 sm:space-y-6">
-
-            {/* Welcome hero */}
-            <div className="panel rounded-3xl p-5 sm:p-7 border border-slate-200 relative overflow-hidden bg-gradient-to-br from-slate-50/90 via-slate-50/60 to-brand-blue/10">
-
-              <div className="relative z-10 space-y-4">
-                <div className="flex flex-wrap items-center gap-2">
-                  <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-brand-blue/20 text-brand-blue-dark border border-brand-blue/30">
-                    <GraduationCap aria-hidden="true" className="w-3 h-3" />
-                    {isArabic ? student.academicYearAr || student.academicYear : student.academicYear}
-                  </span>
-                  <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-50/60 text-emerald-700 border border-emerald-300/30">
-                    <CheckCircle2 aria-hidden="true" className="w-3 h-3" />
-                    {isArabic ? `باقة ${student.subscriptionPlan}` : `${student.subscriptionPlan} plan`}
-                  </span>
-                </div>
-
-                <div>
-                  <h1 className="text-xl sm:text-2xl lg:text-3xl font-black text-slate-900 leading-tight">
-                    {isArabic
-                      ? `أهلاً ${student.fullNameAr || student.fullName} 👋`
-                      : `Welcome back, ${student.fullName} 👋`}
-                  </h1>
-                  <p className="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
-                    {plan
-                      ? (isArabic
-                          ? `خطتك جاهزة على منهج سنتك: باقي ${examDaysLeft} يوم على الامتحان، ومحتاج تخلص ${todaySessions.filter(s => !s.isCompleted).length} جلسة النهاردة.`
-                          : `Your curriculum plan is ready: ${examDaysLeft} days to the exam, ${todaySessions.filter(s => !s.isCompleted).length} session(s) left today.`)
-                      : (isArabic
-                          ? 'اختار سنتك وقولنا بتذاكر قد إيه في اليوم، وإحنا نوزّع المنهج على أيامك.'
-                          : 'Pick your year and tell us your daily study time — we distribute the curriculum across your days.')}
-                  </p>
-                </div>
-
-                {/* Primary CTA */}
-                <button
-                  onClick={() => setShowBuilder(true)}
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-brand-blue text-white text-sm font-bold  active:scale-[0.99]"
-                >
-                  <PlusCircle aria-hidden="true" className="w-5 h-5" />
-                  {plan
-                    ? (isArabic ? 'إعادة توزيع الجدول' : 'Rebuild the schedule')
-                    : (isArabic ? 'اختار سنتك وابنِ جدولك' : 'Pick your year & build your schedule')}
-                </button>
-
-                {/* Metrics */}
-                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
-                  <div className="p-3 rounded-2xl bg-slate-50/90 border border-slate-200 text-center">
-                    <div className="flex items-center justify-center gap-1 text-amber-700 text-[10px] font-bold mb-0.5">
-                      <Flame aria-hidden="true" className="w-3.5 h-3.5 fill-amber-400" />
-                      {isArabic ? 'التزام' : 'Streak'}
-                    </div>
-                    <div className="text-lg font-black text-slate-900">
-                      {student.performanceReport?.studyStreakDays || 0}
-                      <span className="text-[10px] font-normal text-slate-500 mr-1 rtl:mr-0 rtl:ml-1">{isArabic ? 'يوم' : 'd'}</span>
-                    </div>
-                  </div>
-
-                  <div className="p-3 rounded-2xl bg-slate-50/90 border border-slate-200 text-center">
-                    <div className="flex items-center justify-center gap-1 text-brand-blue-dark text-[10px] font-bold mb-0.5">
-                      <TrendingUp aria-hidden="true" className="w-3.5 h-3.5" />
-                      {isArabic ? 'الخطة' : 'Plan'}
-                    </div>
-                    <div className="text-lg font-black text-brand-blue-dark">{overallPlanProgress}%</div>
-                  </div>
-
-                  <div className="p-3 rounded-2xl bg-slate-50/90 border border-slate-200 text-center">
-                    <div className="flex items-center justify-center gap-1 text-emerald-700 text-[10px] font-bold mb-0.5">
-                      <CheckCircle aria-hidden="true" className="w-3.5 h-3.5" />
-                      {isArabic ? 'خلصت' : 'Done'}
-                    </div>
-                    <div className="text-lg font-black text-slate-900">{completedSessions}</div>
-                  </div>
-
-                  <div className="p-3 rounded-2xl bg-slate-50/90 border border-slate-200 text-center">
-                    <div className="flex items-center justify-center gap-1 text-blue-700 text-[10px] font-bold mb-0.5">
-                      <Target aria-hidden="true" className="w-3.5 h-3.5" />
-                      {isArabic ? 'للامتحان' : 'Exam in'}
-                    </div>
-                    <div className="text-lg font-black text-blue-700">
-                      {examDaysLeft}
-                      <span className="text-[10px] font-normal text-slate-500 mr-1 rtl:mr-0 rtl:ml-1">{isArabic ? 'يوم' : 'd'}</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {plan && overdueSessions(plan, today).length > 0 && onUpdateStudent && (
-              <div className="rounded-2xl border border-amber-400/30 bg-amber-50/30 p-4 flex flex-col sm:flex-row sm:items-center gap-3">
-                <p className="flex-1 text-sm text-amber-800/90 leading-relaxed">
-                  {isArabic
-                    ? `عندك ${overdueSessions(plan, today).length} جلسة اتأجلت. عادي جداً، نرتّبها لك على الأيام الجاية.`
-                    : `${overdueSessions(plan, today).length} session(s) were postponed. That's fine — we'll fit them into the coming days.`}
-                </p>
-                <button
-                  onClick={() => {
-                    const r = rescheduleOverdue(plan, today);
-                    if (r.moved > 0) onUpdateStudent({ ...activeStudent, generatedPlan: r.plan });
-                    flash(
-                      r.unplaced > 0
-                        ? (isArabic
-                            ? `اتنقلت ${r.moved} جلسة. و${r.unplaced} ملقيناش لها مكان قبل الامتحان، زوّد وقت المذاكرة اليومي.`
-                            : `${r.moved} moved. ${r.unplaced} did not fit before the exam — increase daily study time.`)
-                        : (isArabic ? `اتنقلت ${r.moved} جلسة لأيام جاية ✓` : `${r.moved} session(s) moved ✓`)
-                    );
-                  }}
-                  className="px-4 py-2.5 rounded-xl bg-amber-400 text-amber-950 text-sm font-black"
-                >
-                  {isArabic ? 'رتّب المتأجل' : 'Reschedule'}
-                </button>
-              </div>
-            )}
-
-            {plan && (
-              <FocusCard
-                sessions={plan.sessions}
-                today={today}
-                name={(isArabic ? student.fullNameAr || student.fullName : student.fullName).split(' ')[0]}
-                isArabic={isArabic}
-                onComplete={session => {
-                  if (!session.isCompleted) handleToggleSession(session);
-                }}
-              />
-            )}
-
-            {plan && <WeekRhythm sessions={plan.sessions} today={today} isArabic={isArabic} />}
-
-            {!plan ? (
-              /* Empty state: الطالب يختار سنته ويوصف يومه → البرنامج يوزّع المنهج */
-              <div className="panel rounded-3xl border border-slate-200 p-6 sm:p-10 text-center space-y-4">
-                <div className="w-16 h-16 mx-auto rounded-3xl bg-brand-blue/15 border border-brand-blue/30 flex items-center justify-center">
-                  <GraduationCap aria-hidden="true" className="w-8 h-8 text-brand-blue-dark" />
-                </div>
-                <h2 className="text-lg font-bold text-slate-900">
-                  {isArabic ? 'خطوتين ونطلعلك جدول كامل' : 'Two steps to your full schedule'}
-                </h2>
-                <p className="text-xs text-slate-500 max-w-md mx-auto leading-relaxed">
-                  {isArabic
-                    ? 'اختار سنتك الدراسية (المنهج محفوظ عندنا جاهز)، وقولنا بتذاكر قد إيه في اليوم، والبرنامج يوزّع أبواب المنهج على أيامك قبل الامتحان.'
-                    : 'Pick your academic year (the curriculum is already stored), tell us how long you study daily, and we distribute its chapters across your days before the exam.'}
-                </p>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 max-w-md mx-auto pt-2 text-start">
-                  {[
-                    { ar: '١. اختار سنتك', en: '1. Pick your year', icon: <GraduationCap aria-hidden="true" className="w-4 h-4" /> },
-                    { ar: '٢. وصف يومك', en: '2. Describe your day', icon: <Clock aria-hidden="true" className="w-4 h-4" /> }
-                  ].map((st, i) => (
-                    <div key={i} className="p-3 rounded-xl bg-slate-50 border border-slate-200 text-[11px] font-semibold text-slate-600 flex items-center gap-2">
-                      <span className="text-brand-blue-dark">{st.icon}</span>
-                      {isArabic ? st.ar : st.en}
-                    </div>
-                  ))}
-                </div>
-                <button
-                  onClick={() => setShowBuilder(true)}
-                  className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-brand-blue hover:bg-brand-blue-dark text-white text-sm font-bold"
-                >
-                  <Play aria-hidden="true" className="w-4 h-4" />
-                  {isArabic ? 'يلا نبدأ' : "Let's start"}
-                </button>
-
-                {activeStudent.dailyTasks?.length > 0 && (
-                  <div className="pt-4 border-t border-slate-200 text-start space-y-2">
-                    <h3 className="text-xs font-bold text-slate-600 flex items-center gap-1.5">
-                      <Clock aria-hidden="true" className="w-4 h-4 text-brand-blue-dark" />
-                      {isArabic ? 'مهامك الحالية' : 'Your current tasks'}
-                    </h3>
-                    {activeStudent.dailyTasks.map(task => (
-                      <div
-                        key={task.id}
-                        onClick={() => handleToggleLegacyTask(task.id)}
-                        className={`p-3 rounded-xl border cursor-pointer flex items-center gap-2.5 ${
-                          task.isCompleted ? 'bg-slate-50/40 border-emerald-300/25' : 'bg-slate-50 border-slate-200'
-                        }`}
-                      >
-                        <div className={`w-4 h-4 rounded-md flex items-center justify-center shrink-0 ${
-                          task.isCompleted ? 'bg-emerald-500' : 'border-2 border-slate-300'
-                        }`}>
-                          {task.isCompleted && <CheckCircle aria-hidden="true" className="w-3 h-3 text-slate-900" />}
-                        </div>
-                        <div className="min-w-0 flex-1">
-                          <div className={`text-[11px] font-semibold truncate ${task.isCompleted ? 'text-slate-500 line-through' : 'text-slate-700'}`}>
-                            {isArabic ? task.titleAr || task.title : task.title}
-                          </div>
-                          <div className="text-[10px] text-slate-500 mt-0.5">
-                            {task.subject} • {task.scheduledTime} • {task.durationMinutes}m
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                )}
-              </div>
-            ) : (
-              <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-6">
-
-                {/* Today's sessions */}
-                <div className="lg:col-span-2 panel rounded-3xl p-5 border border-slate-200 space-y-4">
-                  <div className="flex items-center justify-between gap-2">
-                    <h2 className="text-sm sm:text-base font-bold text-slate-900 flex items-center gap-2">
-                      <Clock aria-hidden="true" className="w-5 h-5 text-brand-blue-dark" />
-                      {isArabic ? 'مهام النهاردة' : "Today's sessions"}
-                    </h2>
-                    <span className="text-[11px] text-slate-500 font-mono">
-                      {todaySessions.filter(s => s.isCompleted).length}/{todaySessions.length}
-                    </span>
-                  </div>
-
-                  {todaySessions.length === 0 ? (
-                    <div className="p-6 rounded-2xl bg-slate-50/70 border border-slate-200 text-center text-xs text-slate-500">
-                      {isArabic ? 'مفيش جلسات النهاردة (يوم راحة أو الخطة لسه ما بدأتش).' : 'No sessions today (rest day or plan not started).'}
-                    </div>
-                  ) : (
-                    <div className="space-y-2.5">
-                      {todaySessions.map(session => {
-                        const st = kindStyles(session.kind);
-                        return (
-                          <div
-                            key={session.id}
-                            onClick={() => handleToggleSession(session)}
-                            className={`p-3.5 rounded-2xl border cursor-pointer active:scale-[0.99] transition-all flex items-start gap-3 ${
-                              session.isCompleted
-                                ? 'bg-slate-50/40 border-emerald-300/30'
-                                : 'bg-slate-50/90 border-slate-300'
-                            }`}
-                          >
-                            <div className={`mt-0.5 w-5 h-5 rounded-lg flex items-center justify-center shrink-0 ${
-                              session.isCompleted ? 'bg-emerald-500 text-slate-900' : 'border-2 border-slate-300'
-                            }`}>
-                              {session.isCompleted && <CheckCircle aria-hidden="true" className="w-3.5 h-3.5" />}
-                            </div>
-                            <div className="min-w-0 flex-1">
-                              <h3 className={`text-xs sm:text-sm font-bold ${session.isCompleted ? 'text-slate-500 line-through' : 'text-slate-900'}`}>
-                                {isArabic ? session.titleAr : session.title}
-                              </h3>
-                              <div className="flex flex-wrap items-center gap-2 text-[10px] text-slate-500 mt-1">
-                                <span className={`px-1.5 py-0.5 rounded ${st.bg} ${st.text} border ${st.border} font-bold`}>
-                                  {isArabic ? st.labelAr : st.labelEn}
-                                </span>
-                                <span>{session.durationMinutes} {isArabic ? 'دقيقة' : 'min'}</span>
-                                <span>•</span>
-                                <span className="font-mono">{session.date}</span>
-                              </div>
-                            </div>
-                          </div>
-                        );
-                      })}
-                    </div>
-                  )}
-
-                  <button
-                    onClick={() => setActiveSubTab('plan')}
-                    className="w-full py-2.5 rounded-xl bg-slate-50 hover:bg-slate-200 text-brand-blue-dark text-xs font-bold border border-slate-300"
-                  >
-                    {isArabic ? 'عرض الخطة كاملة' : 'View the full plan'}
-                  </button>
-                </div>
-
-                {/* Side: exam countdown + next up */}
-                <div className="space-y-4">
-                  <div className="panel rounded-3xl p-5 border border-slate-200 space-y-3 bg-gradient-to-br from-brand-blue/10 to-transparent">
-                    <h3 className="text-sm font-bold text-slate-900 flex items-center gap-2">
-                      <Calendar aria-hidden="true" className="w-4 h-4 text-brand-blue-dark" />
-                      {isArabic ? 'الامتحان' : 'Exam'}
-                    </h3>
-                    <div className="p-3 rounded-2xl bg-slate-50 border border-slate-200 space-y-1">
-                      <div className="text-[11px] text-slate-500">{isArabic ? 'تاريخ الامتحان' : 'Exam date'}</div>
-                      <div className="text-sm font-black text-slate-900">{formatDateAr(plan.examDate)}</div>
-                      <div className="text-brand-blue-dark font-bold text-xs">
-                        {isArabic ? `باقي ${examDaysLeft} يوم` : `${examDaysLeft} days left`}
-                      </div>
-                    </div>
-                    <div className="text-[11px] text-slate-500">
-                      {isArabic
-                        ? `${plan.revisionRounds} جولة مراجعة • ${plan.sessions.length} جلسة إجمالاً`
-                        : `${plan.revisionRounds} revision round(s) • ${plan.sessions.length} sessions`}
-                    </div>
-                  </div>
-
-                  <div className="panel rounded-3xl p-5 border border-slate-200 space-y-2.5">
-                    <h3 className="text-sm font-bold text-slate-900 flex items-center gap-2">
-                      <ListTodo aria-hidden="true" className="w-4 h-4 text-brand-blue-dark" />
-                      {isArabic ? 'الجاي في خطتك' : 'Up next'}
-                    </h3>
-                    {nextSessions.length === 0 && (
-                      <p className="text-[11px] text-slate-500">{isArabic ? 'مفيش جلسات قادمة.' : 'No upcoming sessions.'}</p>
-                    )}
-                    {nextSessions.map(s => (
-                      <div key={`next-${s.id}`} className="p-2.5 rounded-xl bg-slate-50 border border-slate-200 text-[11px] flex items-center justify-between gap-2">
-                        <span className="text-slate-600 truncate">{isArabic ? s.titleAr : s.title}</span>
-                        <span className="text-slate-500 font-mono shrink-0">{s.date.slice(5)}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            )}
-
-            <MinistryLinks isArabic={isArabic} />
-          </div>
+          <TodayScreen
+            student={activeStudent}
+            plan={plan}
+            today={today}
+            isArabic={isArabic}
+            examDaysLeft={examDaysLeft}
+            overallPlanProgress={overallPlanProgress}
+            completedSessions={completedSessions}
+            todaySessions={todaySessions}
+            legacyTasks={activeStudent.dailyTasks || []}
+            note={todayNote}
+            overdueCount={plan ? overdueSessions(plan, today).length : 0}
+            onRebuild={() => setShowBuilder(true)}
+            onToggleSession={handleToggleSession}
+            onToggleLegacyTask={handleToggleLegacyTask}
+            onReschedule={handleReschedule}
+            onViewPlan={() => setActiveSubTab('plan')}
+          />
         )}
 
         {/* ---------- PLAN ---------- */}
