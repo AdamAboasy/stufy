@@ -25,10 +25,10 @@ export const EVENT_PARAMS: Record<AnalyticsEvent, readonly string[]> = {
   signup_error: ['step', 'kind'],
   account_created: ['plan', 'months', 'stage'],
   trial_started: ['plan'],
-  plan_created: ['subjects', 'hours'],
+  plan_created: ['subject', 'hours'],
   plan_infeasible: ['subjects', 'hours', 'needed_hours'],
-  session_started: ['subject', 'minutes'],
-  session_done: ['subject', 'minutes', 'completed'],
+  session_started: ['chapter', 'minutes'],
+  session_done: ['chapter', 'minutes', 'completed'],
   return_d1: ['days_since'],
   plans_opened: ['from']
 };

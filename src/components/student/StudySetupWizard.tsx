@@ -1,7 +1,8 @@
 import { clampDailyHours, formatHours } from '../../lib/studyHours';
 import { clampSubjects, effectivePlan, isUnlimited, limitLabel, subjectLimit } from '../../lib/plans';
 import { PlansModal } from '../plans/PlansModal';
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { track } from '../../lib/analytics';
 import { GeneratedPlan, Student, StudyProfile } from '../../types';
 import { ACADEMIC_STAGES } from '../../data/academicStages';
 import { totalLessons } from '../../data/curriculum';
@@ -110,6 +111,20 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
     if (!curriculum || !examDate) return null;
     return checkCurriculumFeasibility(curriculum, selectedSubjects, examDate, dailyHours, daysOff, undefined, doneLessons);
   }, [curriculum, selectedSubjects, examDate, dailyHours, daysOff, doneLessons]);
+
+  // «الوقت مش كافي» — بيتبعت مرة واحدة لكل تشكيلة مواد، مش مع كل إعادة رسم
+  const infeasibleSent = useRef('');
+  useEffect(() => {
+    if (!feasibility || !feasibility.isImpossible) return;
+    const signature = `${selectedSubjects.length}-${dailyHours}-${examDate}`;
+    if (infeasibleSent.current === signature) return;
+    infeasibleSent.current = signature;
+    void track('plan_infeasible', {
+      subjects: selectedSubjects.length,
+      hours: dailyHours,
+      needed_hours: Math.round(Number((feasibility as { requiredHours?: number }).requiredHours ?? 0))
+    });
+  }, [feasibility, selectedSubjects.length, dailyHours, examDate]);
 
   const recommendation = useMemo(() => {
     if (!curriculum || !examDate) return null;

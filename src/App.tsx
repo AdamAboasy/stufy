@@ -1288,6 +1288,10 @@ export const App: React.FC = () => {
         updatedAt: new Date().toISOString()
       };
     await handleSaveSetup(profile, plan, student);
+    void track('plan_created', {
+      subject: plan.subject,
+      hours: Math.round((plan.dailyMinutes / 60) * 10) / 10
+    });
   };
 
   // Password Reset Log Handler
