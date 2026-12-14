@@ -59,7 +59,7 @@ export const PlansModal: React.FC<PlansModalProps> = ({ isArabic, onClose, stude
                   : 'Your subscription or trial ended, so you are on the Free plan. Request a new one to get more subjects.'
                 : left !== null
                 ? isArabic
-                  ? `باقتك الحالية: ${current}${isTrial(student) ? ' (تجربة مجانية)' : ''} — باقي ${left} يوم.`
+                  ? `باقتك الحالية: ${current}${isTrial(student) ? ' (تجربة مجانية)' : ''}، باقي ${left} يوم.`
                   : `Current plan: ${current}${isTrial(student) ? ' (free trial)' : ''} — ${left} days left.`
                 : isArabic
                 ? 'باقتك الحالية: المجانية.'

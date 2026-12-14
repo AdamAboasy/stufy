@@ -51,7 +51,7 @@ export const mapAuthError = (code: string, isArabic: boolean): string => {
     'auth/email-already-in-use': 'هذا البريد مسجّل بالفعل، جرّب تسجيل الدخول.',
     'auth/weak-password': 'كلمة المرور ضعيفة (٦ أحرف على الأقل).',
     'auth/invalid-email': 'صيغة البريد الإلكتروني غير صحيحة.',
-    'auth/too-many-requests': 'محاولات كثيرة — جرّب بعد شوية.',
+    'auth/too-many-requests': 'محاولات كثيرة، جرّب بعد شوية.',
     'auth/network-request-failed': 'مشكلة في الشبكة.',
     'auth/operation-not-allowed':
       'تسجيل الدخول بالإيميل/الباسورد غير مُفعّل في Firebase Auth (فعّله من Console → Authentication → Sign-in method).',

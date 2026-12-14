@@ -417,7 +417,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                     flash(
                       r.unplaced > 0
                         ? (isArabic
-                            ? `اتنقلت ${r.moved} جلسة. و${r.unplaced} ملقيناش لها مكان قبل الامتحان — زوّد وقت المذاكرة اليومي.`
+                            ? `اتنقلت ${r.moved} جلسة. و${r.unplaced} ملقيناش لها مكان قبل الامتحان، زوّد وقت المذاكرة اليومي.`
                             : `${r.moved} moved. ${r.unplaced} did not fit before the exam — increase daily study time.`)
                         : (isArabic ? `اتنقلت ${r.moved} جلسة لأيام جاية ✓` : `${r.moved} session(s) moved ✓`)
                     );
@@ -454,7 +454,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                 </h2>
                 <p className="text-xs text-slate-500 max-w-md mx-auto leading-relaxed">
                   {isArabic
-                    ? 'اختار سنتك الدراسية (المنهج محفوظ عندنا جاهز)، وقولنا بتذاكر قد إيه في اليوم — والبرنامج يوزّع أبواب المنهج على أيامك قبل الامتحان.'
+                    ? 'اختار سنتك الدراسية (المنهج محفوظ عندنا جاهز)، وقولنا بتذاكر قد إيه في اليوم، والبرنامج يوزّع أبواب المنهج على أيامك قبل الامتحان.'
                     : 'Pick your academic year (the curriculum is already stored), tell us how long you study daily, and we distribute its chapters across your days before the exam.'}
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 max-w-md mx-auto pt-2 text-start">

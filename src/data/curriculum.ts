@@ -302,7 +302,7 @@ export const STAGE_CURRICULUM: Record<string, StageCurriculum> = Object.fromEntr
         labelAr: labels.ar,
         labelEn: labels.en,
         weeklyHours: data.weeklyHours,
-        sourceNoteAr: data.sourceNoteAr ?? 'هيكل المنهج تقديري (أبواب عامة) — يتحدّث لما نراجعه على كتاب الوزارة.',
+        sourceNoteAr: data.sourceNoteAr ?? 'هيكل المنهج تقديري (أبواب عامة)، يتحدّث لما نراجعه على كتاب الوزارة.',
         sourceNoteEn: data.sourceNoteEn ?? 'Curriculum structure is an estimate (general chapters) until verified against the ministry book.',
         subjects: data.subjects.map(subject => ({
           id: subject.id,

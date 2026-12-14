@@ -40,8 +40,8 @@ const errCode = (error: unknown) => (error as { code?: string })?.code || String
 const mapDataError = (code: string, isArabic: boolean): string => {
   const ar: Record<string, string> = {
     'permission-denied':
-      'القواعد منعت العملية (permission-denied) — تأكد إنك مسجّل دخول وإن firestore.rules منشورة من Console.',
-    unavailable: 'قاعدة البيانات مش متاحة دلوقتي (unavailable) — جرّب بعد لحظات.',
+      'القواعد منعت العملية (permission-denied)، تأكد إنك مسجّل دخول وإن firestore.rules منشورة من Console.',
+    unavailable: 'قاعدة البيانات مش متاحة دلوقتي (unavailable)، جرّب بعد لحظات.',
     unauthenticated: 'لازم تسجّل دخول الأول.',
     'not-found': 'المستند مش موجود.'
   };

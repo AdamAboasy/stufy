@@ -87,7 +87,7 @@ export const FocusCard: React.FC<FocusCardProps> = ({ sessions, today, name, isA
 
   const chip =
     next?.kind === 'overdue'
-      ? (isArabic ? 'جلسة اتأجلت — من غير قلق، ابدأ بيها' : 'A postponed session — no worries, start here')
+      ? (isArabic ? 'جلسة اتأجلت، من غير قلق، ابدأ بيها' : 'A postponed session، no worries, start here')
       : next?.kind === 'upcoming'
         ? (isArabic ? 'يومك خلص. تقدر تسبق بجلسة جاية' : 'Today is done. You can get ahead')
         : (isArabic ? 'جلستك الجاية' : 'Your next session');

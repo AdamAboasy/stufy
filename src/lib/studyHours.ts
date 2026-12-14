@@ -24,7 +24,7 @@ export const hoursHint = (hours: number, isArabic: boolean): string => {
   if (hours <= 1.5)
     return isArabic ? 'خفيفة وسهل الالتزام بيها. مناسبة لو الامتحان لسه بعيد.' : 'Light and easy to keep. Fine if the exam is far away.';
   if (hours <= 3)
-    return isArabic ? 'مناسبة لمعظم الطلاب. تقدر تلتزم بيها كل يوم.' : 'A good fit for most students — easy to keep every day.';
+    return isArabic ? 'مناسبة لمعظم الطلاب. تقدر تلتزم بيها كل يوم.' : 'A good fit for most students، easy to keep every day.';
   if (hours <= 4)
     return isArabic ? 'جيدة قبل الامتحان. خد استراحة ١٠ دقايق كل ساعة.' : 'Good near exams. Take a 10-minute break every hour.';
   return isArabic

@@ -405,7 +405,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
               {isMissingAccountError && (
                 <p className="text-[11px] text-red-800/90 bg-red-900/40 rounded-xl p-2 leading-relaxed">
                   {isArabic
-                    ? 'حساب الإدارة واحد وثابت — التطبيق مش بيعمل حسابات إدارة. لو الحساب مش موجود، اتعمله مرة واحدة من Firebase Console → Authentication → Users، وبعدها يقدر يدخل من هنا. مفيش خطوة «إنشاء» جوه التطبيق.'
+                    ? 'حساب الإدارة واحد وثابت، التطبيق مش بيعمل حسابات إدارة. لو الحساب مش موجود، اتعمله مرة واحدة من Firebase Console → Authentication → Users، وبعدها يقدر يدخل من هنا. مفيش خطوة «إنشاء» جوه التطبيق.'
                     : 'There is exactly one admin account and the app never creates admin accounts. If it is missing, create it once in Firebase Console → Authentication → Users, then sign in here. There is no “create” step inside the app.'}
                 </p>
               )}
@@ -421,7 +421,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
               {(isNetworkError || isDomainError) && (
                 <p className="text-[11px] text-red-800/90 bg-red-900/40 rounded-xl p-2 leading-relaxed">
                   {isArabic
-                    ? 'افتح أداة التشخيص: /docs/diagnostics/auth-check.html — بتقولك هل الإيميل/الباسورد مفعّل والدومين مسموح.'
+                    ? 'افتح أداة التشخيص: /docs/diagnostics/auth-check.html، بتقولك هل الإيميل/الباسورد مفعّل والدومين مسموح.'
                     : 'Open /docs/diagnostics/auth-check.html — it reports whether Email/Password is enabled and the domain is authorized.'}
                 </p>
               )}

@@ -361,8 +361,8 @@ export const buildCurriculumPlan = (input: CurriculumPlanInput): GeneratedPlan =
           ? `${lesson.subject.name} — ${lesson.chapterTitleEn}: ${lesson.lessonTitle}${lesson.page ? ` (p. ${lesson.page}${lesson.pageTo ? `–${lesson.pageTo}` : ''})` : ''}`
           : `${lesson.subject.name} — ${lesson.chapterTitleEn} (${lesson.lessonNo}/${lesson.lessonsInChapter})`,
         titleAr: lesson.lessonTitle
-          ? `${lesson.subject.nameAr} — ${lesson.chapterTitleAr}: ${lesson.lessonTitle}${lesson.page ? ` (ص ${lesson.page}${lesson.pageTo ? `–${lesson.pageTo}` : ''})` : ''}`
-          : `${lesson.subject.nameAr} — ${lesson.chapterTitleAr} (درس ${lesson.lessonNo} من ${lesson.lessonsInChapter})`,
+          ? `${lesson.subject.nameAr}، ${lesson.chapterTitleAr}: ${lesson.lessonTitle}${lesson.page ? ` (ص ${lesson.page}${lesson.pageTo ? `–${lesson.pageTo}` : ''})` : ''}`
+          : `${lesson.subject.nameAr}، ${lesson.chapterTitleAr} (درس ${lesson.lessonNo} من ${lesson.lessonsInChapter})`,
         isCompleted: false
       });
       dayMinutes += lesson.minutes;
@@ -406,7 +406,7 @@ export const buildCurriculumPlan = (input: CurriculumPlanInput): GeneratedPlan =
         id: `cr-${input.curriculum.stageId}-${round}`,
         roundNumber: round,
         title: `Revision round ${round} — all subjects`,
-        titleAr: `جولة مراجعة ${round} — كل المواد`,
+        titleAr: `جولة مراجعة ${round}، كل المواد`,
         targetSubjects: subjects.map(s => s.name),
         progressPercent: 0,
         status: round === 1 ? 'In Progress' : 'Upcoming',
@@ -444,7 +444,7 @@ export const buildCurriculumPlan = (input: CurriculumPlanInput): GeneratedPlan =
           kind: 'revision',
           roundNumber: round,
           title: `Revision ${round} — ${item.subject.name}: ${item.titleEn}`,
-          titleAr: `مراجعة ${round} — ${item.subject.nameAr}: ${item.titleAr}`,
+          titleAr: `مراجعة ${round}، ${item.subject.nameAr}: ${item.titleAr}`,
           isCompleted: false
         });
       });
@@ -465,7 +465,7 @@ export const buildCurriculumPlan = (input: CurriculumPlanInput): GeneratedPlan =
       kind: 'mock',
       roundNumber: rounds + 1,
       title: 'Full mock exam — all subjects',
-      titleAr: 'امتحان تجريبي شامل — كل المواد',
+      titleAr: 'امتحان تجريبي شامل، كل المواد',
       isCompleted: false
     });
   }
@@ -495,7 +495,7 @@ export const buildCurriculumPlan = (input: CurriculumPlanInput): GeneratedPlan =
   return {
     id: `plan-${input.curriculum.stageId}-${Date.now()}`,
     bookId: `curriculum-${input.curriculum.stageId}`,
-    bookTitle: `${input.curriculum.labelAr} — المنهج الكامل`,
+    bookTitle: `${input.curriculum.labelAr}، المنهج الكامل`,
     subject: subjects.map(s => s.nameAr).join(' • '),
     totalPages: 0,
     chapters: [...chapterWeights.values()].map((c, index) => ({

@@ -333,7 +333,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
               {!student.studyProfile ? (
                 <div className="text-center py-12 text-slate-500 text-sm">
                   {isArabic
-                    ? 'الطالب لسه ما اختارش سنته ولا وصف يومه — الجدول بيتبني أول ما يدخل.'
+                    ? 'الطالب لسه ما اختارش سنته ولا وصف يومه، الجدول بيتبني أول ما يدخل.'
                     : 'The student has not picked a year / described their day yet.'}
                 </div>
               ) : (

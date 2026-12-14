@@ -196,7 +196,7 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
         <div className="space-y-3">
           <p className="text-xs text-slate-500 leading-relaxed">
             {isArabic
-              ? 'اختار الباقة والمدة بس — مفيش دفع هنا. هنبعتلك كود التفعيل بعد التحويل، وتدخله في الصفحة اللي بعد التسجيل.'
+              ? 'اختار الباقة والمدة بس، مفيش دفع هنا. هنبعتلك كود التفعيل بعد التحويل، وتدخله في الصفحة اللي بعد التسجيل.'
               : 'Just pick a plan and length — nothing is charged here. We send your activation code after payment and you enter it on the page after sign-up.'}
           </p>
           <PlansSection
@@ -207,7 +207,7 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
           {d.plan && (
             <p className="text-xs font-bold text-brand-blue-dark">
               {isArabic
-                ? `اخترت: ${d.plan} — ${monthLabel(d.months, true)} — ${priceFor(d.plan as SubscriptionPlan, d.months)} جنيه`
+                ? `اخترت: ${d.plan}، ${monthLabel(d.months, true)}، ${priceFor(d.plan as SubscriptionPlan, d.months)} جنيه`
                 : `Selected: ${d.plan} — ${monthLabel(d.months, false)} — ${priceFor(d.plan as SubscriptionPlan, d.months)} EGP`}
             </p>
           )}

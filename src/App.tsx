@@ -78,7 +78,7 @@ import {
 /* ============================================================
    حفظ موضع الصفحة والتبويب عبر الريفريش
    sessionStorage بيتمسح لوحة المتصفح نفسها، فالتطبيق بيرجع
-   لنفس الحتة (تبويب + موضع تمرير) بعد الفريش بس — مش بعد إغلاق التبويب.
+   لنفس الحتة (تبويب + موضع تمرير) بعد الفريش بس، مش بعد إغلاق التبويب.
    ============================================================ */
 const UI_STATE_KEY = 'ssp_ui_state';
 type SavedUiState = { tab: ViewTab; y: number };
@@ -603,7 +603,7 @@ export const App: React.FC = () => {
             : '❌ This activation code has been revoked.'
           : redeem.error === 'code-missing'
           ? isArabic
-            ? '❌ الكود مش موجود في قاعدة البيانات — تأكد منه أو اطلب كود جديد.'
+            ? '❌ الكود مش موجود في قاعدة البيانات، تأكد منه أو اطلب كود جديد.'
             : '❌ The code is not in the database — check it or request a new one.'
           : describeDataError(redeem.error || 'unknown', isArabic);
 
@@ -625,7 +625,7 @@ export const App: React.FC = () => {
     if (!linked.ok) {
       showToast(
         isArabic
-          ? '⚠️ الحساب اتسجل بس تعذّر ربط الدور — جرّب تسجيل الدخول تاني.'
+          ? '⚠️ الحساب اتسجل بس تعذّر ربط الدور، جرّب تسجيل الدخول تاني.'
           : '⚠️ Account created but the role link failed — try signing in again.'
       );
     }
@@ -734,7 +734,7 @@ export const App: React.FC = () => {
 
     const linked = await linkStudentAccount(uid, p.email, uid);
     if (!linked.ok) {
-      showToast(isArabic ? '⚠️ الحساب اتسجل بس تعذّر ربط الدور — جرّب تسجيل الدخول تاني.' : '⚠️ Account created but the role link failed — try signing in again.');
+      showToast(isArabic ? '⚠️ الحساب اتسجل بس تعذّر ربط الدور، جرّب تسجيل الدخول تاني.' : '⚠️ Account created but the role link failed، try signing in again.');
     }
 
     setStudents(prev => [newStudent, ...prev.filter(st => st.id !== uid)]);
@@ -793,7 +793,7 @@ export const App: React.FC = () => {
     if (!saved.ok) {
       showToast(
         isArabic
-          ? `❌ لم يتم حفظ الكود في قاعدة البيانات (${describeDataError(saved.error || 'unknown', isArabic)}) — مفيش كود اتعمل.`
+          ? `❌ لم يتم حفظ الكود في قاعدة البيانات (${describeDataError(saved.error || 'unknown', isArabic)})، مفيش كود اتعمل.`
           : `❌ The code was not saved (${describeDataError(saved.error || 'unknown', false)}) — nothing was created.`
       );
       return;
@@ -910,7 +910,7 @@ export const App: React.FC = () => {
       setDataError(describeDataError(saved.error || 'unknown', isArabic));
       showToast(
         isArabic
-          ? `❌ لم يتم حفظ التعديلات (${saved.error}) — مفيش أي حاجة اتغيرت.`
+          ? `❌ لم يتم حفظ التعديلات (${saved.error})، مفيش أي حاجة اتغيرت.`
           : `❌ Changes were not saved (${saved.error}) — nothing was modified.`
       );
       return { success: false, error: saved.error };
@@ -1018,7 +1018,7 @@ export const App: React.FC = () => {
     if (!gone) {
       setDataError(
         isArabic
-          ? 'السيرفر لسه بيرجّع الطالب بعد الحذف — راجع قواعد Firestore.'
+          ? 'السيرفر لسه بيرجّع الطالب بعد الحذف، راجع قواعد Firestore.'
           : 'The server still returns this student after deletion — check Firestore rules.'
       );
       return;
@@ -1065,7 +1065,7 @@ export const App: React.FC = () => {
   };
 
   /* ============================================================
-     تصفير النظام (Super Admin only) — بداية نظيفة
+     تصفير النظام (Super Admin only)، بداية نظيفة
      ============================================================ */
   const handleResetAllData = async () => {
     const report = await wipeAllAppData();
@@ -1087,10 +1087,10 @@ export const App: React.FC = () => {
     showToast(
       report.ok
         ? isArabic
-          ? '✅ تم حذف كل البيانات — حسابك لسه شغّال ومحدش غيرك يقدر يدخل.'
+          ? '✅ تم حذف كل البيانات، حسابك لسه شغّال ومحدش غيرك يقدر يدخل.'
           : '✅ All data deleted — your account still works and nobody else can sign in.'
         : isArabic
-        ? '⚠️ تم الحذف لكن فيه عناصر فشلت — شوف التفاصيل.'
+        ? '⚠️ تم الحذف لكن فيه عناصر فشلت، شوف التفاصيل.'
         : '⚠️ Deletion finished but some items failed — see details.'
     );
 
@@ -1112,7 +1112,7 @@ export const App: React.FC = () => {
     if (!roleSynced) {
       showToast(
         isArabic
-          ? '⚠️ تم تحديث الملف لكن تعذّر تحديث دور الحساب في staff — سجّل دخول تاني للطالب.'
+          ? '⚠️ تم تحديث الملف لكن تعذّر تحديث دور الحساب في staff، سجّل دخول تاني للطالب.'
           : '⚠️ Profile updated but the account role in staff was not updated — the student must sign in again.'
       );
     }
@@ -1232,7 +1232,7 @@ export const App: React.FC = () => {
     if (!verified?.generatedPlan || !verified?.studyProfile) {
       showToast(
         isArabic
-          ? '⚠️ السيرفر مارجّعش الجدول بعد الحفظ — جرّب تحديث الصفحة.'
+          ? '⚠️ السيرفر مارجّعش الجدول بعد الحفظ، جرّب تحديث الصفحة.'
           : '⚠️ The server did not return the schedule after saving — try refreshing.'
       );
     }
@@ -1572,7 +1572,7 @@ export const App: React.FC = () => {
                   ? (isArabic ? `متصل بقاعدة البيانات المشتركة${sync.total !== undefined ? ` (${sync.total} طالب)` : ''}` : `Connected to the shared database${sync.total !== undefined ? ` (${sync.total} students)` : ''}`)
                   : sync.status === 'connecting'
                   ? (isArabic ? 'جاري الاتصال بقاعدة البيانات...' : 'Connecting to the database...')
-                  : (isArabic ? 'غير متصل بقاعدة البيانات — البيانات مش هتتزامن' : 'Database offline — data will not sync')
+                  : (isArabic ? 'غير متصل بقاعدة البيانات، البيانات مش هتتزامن' : 'Database offline، data will not sync')
               }
             >
               {cloudConnected ? <Cloud aria-hidden="true" className="w-3.5 h-3.5" /> : <CloudOff className="w-3.5 h-3.5" />}
@@ -1653,7 +1653,7 @@ export const App: React.FC = () => {
             {!studentsLoaded && sync.status !== 'connecting' && (
               <p className="text-[11px] text-slate-500">
                 {isArabic
-                  ? 'التطبيق مش بيعرض بيانات تجريبية — كل الطلاب اللي هتشوفهم جايين من قاعدة البيانات بس.'
+                  ? 'التطبيق مش بيعرض بيانات تجريبية، كل الطلاب اللي هتشوفهم جايين من قاعدة البيانات بس.'
                   : 'No demo data is shown — every student you see comes from the database only.'}
               </p>
             )}

@@ -252,7 +252,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                   </h3>
                   <p className="text-[11px] text-slate-500 mt-1 leading-relaxed">
                     {isArabic
-                      ? 'المنهج محفوظ عندنا لكل سنة — بمجرد ما تختار، البرنامج يوزّع أبواب المنهج على أيامك.'
+                      ? 'المنهج محفوظ عندنا لكل سنة، بمجرد ما تختار، البرنامج يوزّع أبواب المنهج على أيامك.'
                       : 'The curriculum for every year is already stored — pick yours and we distribute its chapters across your days.'}
                   </p>
                 </div>
@@ -321,7 +321,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                   </h3>
                   <p className="text-[11px] text-slate-500 mt-1 leading-relaxed">
                     {isArabic
-                      ? 'قولنا بتذاكر قد إيه في اليوم وإمتى بترتاح — والبرنامج يبني الجدول على كده.'
+                      ? 'قولنا بتذاكر قد إيه في اليوم وإمتى بترتاح، والبرنامج يبني الجدول على كده.'
                       : 'Tell us how long you study each day and when you rest — the schedule is built around it.'}
                   </p>
                 </div>
@@ -478,7 +478,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                           const chapter = isArabic ? c.titleAr : c.titleEn;
                           const label = real
                             ? `${real.title}${real.page ? ` (${isArabic ? 'ص' : 'p.'} ${real.page})` : ''}`
-                            : `${chapter} — ${isArabic ? 'درس' : 'lesson'} ${n + 1}`;
+                            : `${chapter}، ${isArabic ? 'درس' : 'lesson'} ${n + 1}`;
                           return { key: `${ci}-${n}`, label };
                         })
                       );
@@ -650,7 +650,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                   </div>
                   <p className="text-[10px] text-slate-500 leading-relaxed pt-1">
                     {isArabic
-                      ? 'التوزيع بيتم على أبواب/دروس المنهج — مش على عدد صفحات.'
+                      ? 'التوزيع بيتم على أبواب/دروس المنهج، مش على عدد صفحات.'
                       : 'Distribution is over curriculum chapters/lessons — never page counts.'}
                   </p>
                 </div>

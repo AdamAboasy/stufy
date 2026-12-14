@@ -178,7 +178,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
           </p>
           <p className="text-amber-700">
             {isArabic
-              ? 'ملاحظة: دلوقتي قواعد Firestore الافتراضية (Test mode) بتسمح بالكتابة بس الحذف محتاج القواعد اللي فوق — ولو ظهر «وضع محلي» يبقى القواعد لسه مقفولة والبيانات محفوظة على الجهاز فقط.'
+              ? 'ملاحظة: دلوقتي قواعد Firestore الافتراضية (Test mode) بتسمح بالكتابة بس الحذف محتاج القواعد اللي فوق، ولو ظهر «وضع محلي» يبقى القواعد لسه مقفولة والبيانات محفوظة على الجهاز فقط.'
               : 'Note: default test-mode rules allow writes but deleting needs the rules above. If you see “Local mode”, rules are still locked and data stays on this device only.'}
           </p>
         </div>
@@ -196,7 +196,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
                 </div>
                 <p className="text-[11px] text-red-800/70 mt-0.5 leading-relaxed">
                   {isArabic
-                    ? 'بيمسح كل الطلاب والأكواد وسجلات التدقيق وأي دور تاني — إنت (الإدارة العليا) بتفضل موجود، فبعد المسح التطبيق يرجع نضيف تماماً ومحدش غيرك يقدر يدخل.'
+                    ? 'بيمسح كل الطلاب والأكواد وسجلات التدقيق وأي دور تاني، إنت (الإدارة العليا) بتفضل موجود، فبعد المسح التطبيق يرجع نضيف تماماً ومحدش غيرك يقدر يدخل.'
                     : 'Deletes every student, code, audit-log entry and any other role — you (the Super Admin) are kept, so afterwards the app is clean again and nobody else can sign in.'}
                 </p>
               </div>
@@ -219,7 +219,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
               <ul className="text-[11px] text-red-800 leading-relaxed space-y-1">
                 <li>• {isArabic ? 'الطلاب وخططهم وكل ما يخصهم' : 'Students, their plans and everything about them'}</li>
                 <li>• {isArabic ? 'أكواد التفعيل' : 'Activation codes'}</li>
-                <li>• {isArabic ? 'سجلات التدقيق بالكامل (مش أرشفة — حذف)' : 'The whole audit trail (deleted, not archived)'}</li>
+                <li>• {isArabic ? 'سجلات التدقيق بالكامل (مش أرشفة، حذف)' : 'The whole audit trail (deleted, not archived)'}</li>
                 <li>• {isArabic ? 'الأدارات التانية (دورك إنت بيتسجل)' : 'Other roles (your own role is kept)'}</li>
                 <li>• {isArabic ? 'حسابك وتسجيل دخولك: بيفضلوا زي ما هما' : 'Your account and sign-in: kept as-is'}</li>
               </ul>
@@ -279,7 +279,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
               )}
               <p className="text-[10px] text-slate-500 leading-relaxed pt-1">
                 {isArabic
-                  ? 'حسابك مش بيتمسح — الحذف مقصود على البيانات فقط، فمفيش حاجة اسمها تسجيل خروج وإعادة دخول.'
+                  ? 'حسابك مش بيتمسح، الحذف مقصود على البيانات فقط، فمفيش حاجة اسمها تسجيل خروج وإعادة دخول.'
                   : 'Your account is never deleted — the wipe targets data only, so there is nothing to re-authenticate.'}
               </p>
             </div>

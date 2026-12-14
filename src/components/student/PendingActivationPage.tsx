@@ -61,7 +61,7 @@ export const PendingActivationPage: React.FC<Props> = ({ student, isArabic, onAc
             <div className="font-bold text-slate-900">{isArabic ? 'طلبك' : 'Your request'}</div>
             <div>
               {plan} — {monthLabel(months, isArabic)}
-              {price ? (isArabic ? ` — ${price} جنيه` : ` — ${price} EGP`) : ''}
+              {price ? (isArabic ? `، ${price} جنيه` : `، ${price} EGP`) : ''}
             </div>
             {emailSent === true && (
               <div className="flex items-center gap-1.5 text-emerald-700">
