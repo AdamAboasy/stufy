@@ -1,3 +1,4 @@
+import { PlansModal } from '../plans/PlansModal';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { GeneratedPlan, Student, StudyProfile, StudySession } from '../../types';
 import { Logo } from '../brand/Logo';
@@ -77,6 +78,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
 }) => {
   const [activeSubTab, setActiveSubTab] = useState<SubTab>('home');
   const [showBuilder, setShowBuilder] = useState(false);
+  const [showPlans, setShowPlans] = useState(false);
   const curriculum = buildPathCurriculum({
     stageId: student.curriculumStageId,
     path: student.academicPath
@@ -976,6 +978,13 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                 <KeyRound className="w-3.5 h-3.5" />
                 {isArabic ? 'تفعيل كود تجديد' : 'Redeem renewal code'}
               </button>
+              <button
+                onClick={() => setShowPlans(true)}
+                className="w-full py-2.5 rounded-xl bg-brand-blue/20 text-white border border-brand-blue/40 text-[11px] font-bold flex items-center justify-center gap-1.5"
+              >
+                <Sparkles className="w-3.5 h-3.5" />
+                {isArabic ? 'الباقات والتجربة المجانية' : 'Plans & free trial'}
+              </button>
             </div>
 
             <div className="glass-panel rounded-3xl p-5 border border-slate-800 space-y-3">
@@ -1029,6 +1038,10 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
         </div>
       </nav>
 
+      {showPlans && (
+        <PlansModal isArabic={isArabic} student={student} onClose={() => setShowPlans(false)} onGoToActivation={onGoToActivation} />
+      )}
+
       {/* ============ First-run setup / rebuild schedule ============ */}
       {showBuilder && (
         <StudySetupWizard
@@ -1036,6 +1049,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
           isArabic={isArabic}
           onRestart={plan ? () => setShowBuilder(false) : undefined}
           onFinish={handleSetupFinish}
+          onGoToActivation={onGoToActivation}
         />
       )}
 

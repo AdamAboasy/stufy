@@ -43,6 +43,7 @@ import { initialsAvatar } from './lib/avatar';
 import { clampDailyHours } from './lib/studyHours';
 import { currentDeviceInfo } from './lib/device';
 import { wipeAllAppData } from './lib/wipeService';
+import { codeExpiry } from './lib/plans';
 import {
   watchSession,
   adminSignIn,
@@ -465,6 +466,7 @@ export const App: React.FC = () => {
 
     let plan: SubscriptionPlan = 'Pro';
     let durationMonths = 6;
+    let durationDays: number | undefined;
     let maxDevices = 3;
 
     if (matchedCode) {
@@ -482,6 +484,7 @@ export const App: React.FC = () => {
       }
       plan = matchedCode.plan;
       durationMonths = matchedCode.durationMonths;
+      durationDays = matchedCode.durationDays;
       maxDevices = matchedCode.maxDevices;
     } else if (!cleanCode.startsWith('SSP-') && !cleanCode.includes('2026') && cleanCode.length < 6) {
       return {
@@ -505,7 +508,7 @@ export const App: React.FC = () => {
     // معرّف المستند = uid بتاع Auth ⇒ القواعد تقدر تتحقق إن الطالب بيعدّل ملفه هو
     const newStudentInternalId = account.uid;
     const nowIso = new Date().toISOString();
-    const expiryDate = new Date(Date.now() + durationMonths * 30 * 24 * 3600 * 1000).toISOString();
+    const expiryDate = codeExpiry(new Date(), durationMonths, durationDays).toISOString();
 
     const newStudent: Student = {
       id: newStudentInternalId,
@@ -563,6 +566,7 @@ export const App: React.FC = () => {
           code: cleanCode,
           plan: plan,
           durationMonths: durationMonths,
+          ...(durationDays ? { durationDays, isTrial: true } : {}),
           activatedAt: nowIso,
           expiresAt: expiryDate,
           status: 'Active',

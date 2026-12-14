@@ -1,4 +1,6 @@
 import { clampDailyHours, formatHours } from '../../lib/studyHours';
+import { clampSubjects, effectivePlan, subjectLimit } from '../../lib/plans';
+import { PlansModal } from '../plans/PlansModal';
 import React, { useMemo, useState } from 'react';
 import { GeneratedPlan, Student, StudyProfile } from '../../types';
 import { ACADEMIC_STAGES } from '../../data/academicStages';
@@ -35,6 +37,7 @@ interface StudySetupWizardProps {
   /** حذف الخطة وإعادة الإعداد من الأول */
   onRestart?: () => void;
   onFinish: (profile: StudyProfile, plan: GeneratedPlan) => void;
+  onGoToActivation?: () => void;
 }
 
 const DAY_NAMES_AR = ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
@@ -65,7 +68,8 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
   student,
   isArabic,
   onRestart,
-  onFinish
+  onFinish,
+  onGoToActivation
 }) => {
   const guessedStage =
     student.curriculumStageId ||
@@ -81,6 +85,7 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
   const [examDate, setExamDate] = useState(defaultExamDate());
   const [revisionRounds, setRevisionRounds] = useState(1);
   const [subjectIds, setSubjectIds] = useState<string[]>([]);
+  const [plansReason, setPlansReason] = useState<string | null>(null);
   const [doneLessons, setDoneLessons] = useState<Record<string, number>>({});
   const [routineNotes, setRoutineNotes] = useState('');
   const [error, setError] = useState<string | null>(null);
@@ -89,11 +94,16 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
     () => buildPathCurriculum({ stageId, path: student.academicPath }),
     [stageId, student.academicPath]
   );
+  const planLimit = subjectLimit(student);
   const selectedSubjects = useMemo(
     () =>
-      subjectIds.length > 0 ? subjectIds : curriculum?.subjects.filter(s => !s.optionalByDefault).map(s => s.id) || [],
-    [subjectIds, curriculum]
+      clampSubjects(
+        subjectIds.length > 0 ? subjectIds : curriculum?.subjects.filter(s => !s.optionalByDefault).map(s => s.id) || [],
+        planLimit
+      ),
+    [subjectIds, curriculum, planLimit]
   );
+  const defaultCount = curriculum?.subjects.filter(s => !s.optionalByDefault).length || 0;
 
   const feasibility = useMemo(() => {
     if (!curriculum || !examDate) return null;
@@ -108,10 +118,21 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
   const toggleDayOff = (day: number) =>
     setDaysOff(prev => (prev.includes(day) ? prev.filter(d => d !== day) : [...prev, day]));
 
-  const toggleSubject = (id: string) =>
-    setSubjectIds(() =>
-      selectedSubjects.includes(id) ? selectedSubjects.filter(s => s !== id) : [...selectedSubjects, id]
-    );
+  const toggleSubject = (id: string) => {
+    if (selectedSubjects.includes(id)) {
+      setSubjectIds(selectedSubjects.filter(s => s !== id));
+      return;
+    }
+    if (selectedSubjects.length >= planLimit) {
+      setPlansReason(
+        isArabic
+          ? `باقتك (${effectivePlan(student)}) بتسمح بـ ${planLimit} مواد كحد أقصى. شيل مادة أو اختار باقة أكبر.`
+          : `Your plan (${effectivePlan(student)}) allows up to ${planLimit} subjects. Remove one or choose a bigger plan.`
+      );
+      return;
+    }
+    setSubjectIds([...selectedSubjects, id]);
+  };
 
   const canBuild =
     !!curriculum &&
@@ -132,6 +153,10 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
     }
     if (selectedSubjects.length === 0) {
       setError(isArabic ? 'اختار مادة واحدة على الأقل.' : 'Pick at least one subject.');
+      return;
+    }
+    if (selectedSubjects.length > planLimit) {
+      setPlansReason(isArabic ? `باقتك بتسمح بـ ${planLimit} مواد كحد أقصى.` : `Your plan allows up to ${planLimit} subjects.`);
       return;
     }
 
@@ -394,7 +419,18 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                   <span className="text-[11px] font-bold text-slate-200 flex items-center gap-1.5">
                     <BookOpen className="w-3.5 h-3.5 text-brand-blue-electric" />
                     {isArabic ? 'المواد اللي هتذاكرها' : 'Subjects to study'}
+                    <span className="mx-1 font-mono text-slate-400">{selectedSubjects.length}/{planLimit}</span>
                   </span>
+                  <p className="text-[10px] text-slate-500 leading-relaxed">
+                    {isArabic
+                      ? `باقتك ${effectivePlan(student)}: لحد ${planLimit} مواد. تقدر تختار أقل.`
+                      : `Your ${effectivePlan(student)} plan: up to ${planLimit} subjects. You can pick fewer.`}
+                    {defaultCount > planLimit && (
+                      <button type="button" onClick={() => setPlansReason(isArabic ? 'منهج سنتك فيه مواد أكتر من حد باقتك.' : 'Your year has more subjects than your plan allows.')} className="mx-1 underline text-brand-blue-electric">
+                        {isArabic ? 'شوف الباقات' : 'See plans'}
+                      </button>
+                    )}
+                  </p>
                   <div className="flex flex-wrap gap-1.5">
                     {curriculum.subjects.map(subject => {
                       const selected = selectedSubjects.includes(subject.id);
@@ -638,6 +674,15 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
           </div>
         </div>
       </div>
+      {plansReason && (
+        <PlansModal
+          isArabic={isArabic}
+          student={student}
+          reason={plansReason}
+          onClose={() => setPlansReason(null)}
+          onGoToActivation={onGoToActivation}
+        />
+      )}
     </div>
   );
 };

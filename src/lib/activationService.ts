@@ -28,6 +28,7 @@ import {
 } from 'firebase/firestore';
 import { db, auth, COLLECTIONS } from './firebase';
 import { GeneratedActivationCode, Student, SubscriptionPlan } from '../types';
+import { codeExpiry } from './plans';
 
 const codesCol = () => collection(db, COLLECTIONS.activationCodes);
 
@@ -202,8 +203,8 @@ export const renewStudentWithCode = async (params: {
         new Date(params.student.subscriptionExpiryDate).getTime() > now.getTime()
           ? new Date(params.student.subscriptionExpiryDate)
           : now;
-      const expiry = new Date(base);
-      expiry.setMonth(expiry.getMonth() + Number(code.durationMonths));
+      const durationDays = Number((code as { durationDays?: number }).durationDays) || undefined;
+      const expiry = codeExpiry(base, Number(code.durationMonths), durationDays);
 
       const plan = code.plan as SubscriptionPlan;
       const history = [
@@ -212,6 +213,7 @@ export const renewStudentWithCode = async (params: {
           code: docId(params.code),
           plan,
           durationMonths: code.durationMonths,
+          ...(durationDays ? { durationDays, isTrial: true } : {}),
           activatedAt: now.toISOString(),
           expiresAt: expiry.toISOString(),
           status: 'Active' as const,
