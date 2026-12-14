@@ -1,0 +1,103 @@
+/**
+ * الباقات + التجربة المجانية — منطق نقي بيتختبر.
+ * الاشتراك والتجربة بيتمّوا عن طريق الواتساب (الأدمن يبعت الكود)، والباقة بتتحدد من الكود نفسه.
+ */
+import type { SubscriptionPlan } from '../types/index.ts';
+
+export const TRIAL_DAYS = 3;
+export const SUPPORT_WHATSAPP = '201010014590';
+
+export interface PlanInfo {
+  id: SubscriptionPlan;
+  nameAr: string;
+  nameEn: string;
+  /** أقصى عدد مواد في الخطة (ممكن يختار أقل) */
+  maxSubjects: number;
+  taglineAr: string;
+  taglineEn: string;
+}
+
+export const PLAN_CATALOG: PlanInfo[] = [
+  { id: 'Free', nameAr: 'مجانية', nameEn: 'Free', maxSubjects: 2, taglineAr: 'جرّب التطبيق بمادتين', taglineEn: 'Try the app with two subjects' },
+  { id: 'Basic', nameAr: 'Basic', nameEn: 'Basic', maxSubjects: 4, taglineAr: 'لحد ٤ مواد', taglineEn: 'Up to 4 subjects' },
+  { id: 'Pro', nameAr: 'Pro', nameEn: 'Pro', maxSubjects: 6, taglineAr: 'لحد ٦ مواد', taglineEn: 'Up to 6 subjects' },
+  { id: 'Elite VIP', nameAr: 'Elite VIP', nameEn: 'Elite VIP', maxSubjects: 8, taglineAr: 'لحد ٨ مواد', taglineEn: 'Up to 8 subjects' }
+];
+
+export const PAID_PLANS = PLAN_CATALOG.filter(p => p.id !== 'Free');
+
+export const planInfo = (plan: string | undefined): PlanInfo =>
+  PLAN_CATALOG.find(p => p.id === plan) || PLAN_CATALOG[0];
+
+export const DAY_MS = 24 * 3600 * 1000;
+
+interface PlanHolder {
+  subscriptionPlan?: string;
+  subscriptionExpiryDate?: string;
+  activationHistory?: { isTrial?: boolean }[];
+}
+
+/** الاشتراك انتهى؟ (الباقة المجانية مبتنتهيش) */
+export const isExpired = (s: PlanHolder, now = Date.now()): boolean => {
+  if (!s.subscriptionPlan || s.subscriptionPlan === 'Free') return false;
+  const t = s.subscriptionExpiryDate ? new Date(s.subscriptionExpiryDate).getTime() : NaN;
+  return Number.isFinite(t) && t < now;
+};
+
+/** الباقة اللي بتتطبّق فعلاً دلوقتي: لو الاشتراك/التجربة خلصت بيرجع للمجانية */
+export const effectivePlan = (s: PlanHolder, now = Date.now()): SubscriptionPlan =>
+  isExpired(s, now) ? 'Free' : planInfo(s.subscriptionPlan).id;
+
+export const subjectLimit = (s: PlanHolder, now = Date.now()): number => planInfo(effectivePlan(s, now)).maxSubjects;
+
+/** آخر تفعيل كان كود تجربة؟ */
+export const isTrial = (s: PlanHolder): boolean => !!s.activationHistory?.[0]?.isTrial;
+
+/** الأيام الباقية (تقريب لفوق). null لو الباقة مجانية أو مفيش تاريخ */
+export const daysLeft = (s: PlanHolder, now = Date.now()): number | null => {
+  if (!s.subscriptionPlan || s.subscriptionPlan === 'Free' || !s.subscriptionExpiryDate) return null;
+  const t = new Date(s.subscriptionExpiryDate).getTime();
+  if (!Number.isFinite(t)) return null;
+  return Math.max(0, Math.ceil((t - now) / DAY_MS));
+};
+
+/** تاريخ انتهاء الكود: أيام (تجربة) لو durationDays موجودة، وإلا شهور */
+export const codeExpiry = (base: Date, durationMonths: number, durationDays?: number): Date => {
+  const out = new Date(base);
+  if (durationDays && durationDays > 0) {
+    out.setTime(out.getTime() + durationDays * DAY_MS);
+  } else {
+    out.setMonth(out.getMonth() + Number(durationMonths || 0));
+  }
+  return out;
+};
+
+/** قص قائمة المواد على حد الباقة (بنحافظ على الترتيب) */
+export const clampSubjects = (ids: string[], limit: number): string[] => ids.slice(0, Math.max(0, limit));
+
+export interface WhatsAppWho {
+  name?: string;
+  email?: string;
+  studentId?: string;
+}
+
+const who = (w: WhatsAppWho, ar: boolean): string => {
+  const parts = [w.name && `${ar ? 'الاسم' : 'Name'}: ${w.name}`, w.studentId && `${ar ? 'كود الطالب' : 'Student ID'}: ${w.studentId}`, w.email && `${ar ? 'الإيميل' : 'Email'}: ${w.email}`]
+    .filter(Boolean);
+  return parts.length ? `\n${parts.join('\n')}` : '';
+};
+
+export type PlanRequestKind = 'subscribe' | 'trial';
+
+/** رابط واتساب برسالة جاهزة لطلب الاشتراك أو كود التجربة */
+export const planRequestUrl = (kind: PlanRequestKind, plan: SubscriptionPlan, w: WhatsAppWho, isArabic: boolean): string => {
+  const p = planInfo(plan);
+  const text = isArabic
+    ? kind === 'trial'
+      ? `مرحباً، عايز كود تجربة مجانية ${TRIAL_DAYS} أيام لباقة ${p.nameAr} (لحد ${p.maxSubjects} مواد) في Smart Study Planner.${who(w, true)}`
+      : `مرحباً، عايز أشترك في باقة ${p.nameAr} (لحد ${p.maxSubjects} مواد) في Smart Study Planner.${who(w, true)}`
+    : kind === 'trial'
+    ? `Hello, I would like a ${TRIAL_DAYS}-day free trial code for the ${p.nameEn} plan (up to ${p.maxSubjects} subjects) in Smart Study Planner.${who(w, false)}`
+    : `Hello, I would like to subscribe to the ${p.nameEn} plan (up to ${p.maxSubjects} subjects) in Smart Study Planner.${who(w, false)}`;
+  return `https://wa.me/${SUPPORT_WHATSAPP}?text=${encodeURIComponent(text)}`;
+};

@@ -13,6 +13,7 @@ import {
   type PathDraft
 } from '../../data/academicPath';
 import { PathQuestions } from '../student/PathQuestions';
+import { PlansModal } from '../plans/PlansModal';
 import { 
   Lock, 
   Mail, 
@@ -67,6 +68,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   onGoToActivation,
   onToggleLanguage
 }) => {
+  const [showPlans, setShowPlans] = useState(false);
   const [role, setRole] = useState<UserRole>('STUDENT');
   const [studentAuthMode, setStudentAuthMode] = useState<'register' | 'signin'>('register');
   
@@ -701,7 +703,15 @@ export const LoginPage: React.FC<LoginPageProps> = ({
               {isArabic ? 'معندكش كود تفعيل؟ تواصل معانا على واتساب فوراً' : "Don't have an activation code? Contact us on WhatsApp"}
             </p>
             <WhatsAppButton isArabic={isArabic} variant="pill" customClass="w-full justify-center" />
+            <button
+              type="button"
+              onClick={() => setShowPlans(true)}
+              className="mt-2 w-full py-2 rounded-full border border-slate-700 bg-slate-900 text-white text-xs font-bold"
+            >
+              {isArabic ? 'شوف الباقات وجرّب ٣ أيام مجاناً' : 'See plans & try 3 days free'}
+            </button>
           </div>
+          {showPlans && <PlansModal isArabic={isArabic} onClose={() => setShowPlans(false)} />}
 
         </div>
       </main>

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { GeneratedActivationCode, SubscriptionPlan, Student } from '../../types';
 import { generateActivationCodeString } from '../../lib/ids';
+import { TRIAL_DAYS, codeExpiry } from '../../lib/plans';
 import { 
   KeyRound, 
   Plus, 
@@ -40,6 +41,8 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
   const [showGenerateModal, setShowGenerateModal] = useState(false);
   const [selectedPlan, setSelectedPlan] = useState<SubscriptionPlan>('Pro');
   const [durationMonths, setDurationMonths] = useState<number>(3);
+  /** كود تجربة: مدته بالأيام (بتتجاهل الشهور) */
+  const [trialMode, setTrialMode] = useState<boolean>(false);
   const [maxDevices, setMaxDevices] = useState<number>(2);
   const [assignedStudentId, setAssignedStudentId] = useState<string>('');
   const [customPrefix, setCustomPrefix] = useState<string>('');
@@ -65,7 +68,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
 
     const now = new Date();
     const expiry = new Date(now);
-    expiry.setMonth(expiry.getMonth() + Number(durationMonths));
+    expiry.setTime(codeExpiry(now, Number(durationMonths), trialMode ? TRIAL_DAYS : undefined).getTime());
 
     const targetStudent = students.find(s => s.id === assignedStudentId);
 
@@ -73,7 +76,8 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
       id: codeString,
       code: codeString,
       plan: selectedPlan,
-      durationMonths: Number(durationMonths),
+      durationMonths: trialMode ? 0 : Number(durationMonths),
+      ...(trialMode ? { durationDays: TRIAL_DAYS } : {}),
       maxDevices: Number(maxDevices),
       status: 'Active',
       createdAt: now.toISOString(),
@@ -103,8 +107,8 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
   const shareViaWhatsApp = (codeObj: GeneratedActivationCode) => {
     const studentName = codeObj.assignedStudentName ? ` للطالب (${codeObj.assignedStudentName})` : '';
     const message = isArabic
-      ? `🎉 أهلاً بك في Smart Study Planner (مخطط الدراسة الذكي)!\n\nكود تفعيل باقة (${codeObj.plan})${studentName}:\n🔑 *${codeObj.code}*\n\n⏱️ الصلاحية: ${codeObj.durationMonths} شهر\n📱 الأجهزة المسموحة: ${codeObj.maxDevices}\n\nلتفعيل حسابك مباشرة تفضل بزيارة صفحة التفعيل:\nhttps://study-psi-ashen.vercel.app`
-      : `🎉 Welcome to Smart Study Planner!\n\nYour activation code for (${codeObj.plan})${studentName}:\n🔑 *${codeObj.code}*\n\n⏱️ Duration: ${codeObj.durationMonths} months\n📱 Devices: ${codeObj.maxDevices}\n\nActivate your account directly at:\nhttps://study-psi-ashen.vercel.app`;
+      ? `🎉 أهلاً بك في Smart Study Planner (مخطط الدراسة الذكي)!\n\nكود تفعيل باقة (${codeObj.plan})${studentName}:\n🔑 *${codeObj.code}*\n\n⏱️ الصلاحية: ${codeObj.durationDays ? `${codeObj.durationDays} أيام (تجربة مجانية)` : `${codeObj.durationMonths} شهر`}\n📱 الأجهزة المسموحة: ${codeObj.maxDevices}\n\nلتفعيل حسابك مباشرة تفضل بزيارة صفحة التفعيل:\nhttps://study-psi-ashen.vercel.app`
+      : `🎉 Welcome to Smart Study Planner!\n\nYour activation code for (${codeObj.plan})${studentName}:\n🔑 *${codeObj.code}*\n\n⏱️ Duration: ${codeObj.durationDays ? `${codeObj.durationDays} days (free trial)` : `${codeObj.durationMonths} months`}\n📱 Devices: ${codeObj.maxDevices}\n\nActivate your account directly at:\nhttps://study-psi-ashen.vercel.app`;
 
     const url = `https://wa.me/?text=${encodeURIComponent(message)}`;
     window.open(url, '_blank');
@@ -278,7 +282,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                           {code.plan}
                         </span>
                         <div className="text-[11px] text-slate-400 mt-1">
-                          {code.durationMonths} {isArabic ? 'أشهر' : 'months'}
+                          {code.durationDays ? `${code.durationDays} ${isArabic ? 'أيام (تجربة)' : 'days (trial)'}` : `${code.durationMonths} ${isArabic ? 'أشهر' : 'months'}`}
                         </div>
                       </td>
 
@@ -390,7 +394,12 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
               <div className="grid grid-cols-2 gap-3">
                 <div>
                   <label className="block font-semibold text-slate-300 mb-1">{isArabic ? 'مدة الصلاحية' : 'Duration'}</label>
+                  <label className="flex items-center gap-2 mb-1.5 text-[11px] text-slate-300 cursor-pointer">
+                    <input type="checkbox" checked={trialMode} onChange={e => setTrialMode(e.target.checked)} />
+                    {isArabic ? `كود تجربة مجانية (${TRIAL_DAYS} أيام)` : `Free trial code (${TRIAL_DAYS} days)`}
+                  </label>
                   <select
+                    disabled={trialMode}
                     value={durationMonths}
                     onChange={(e) => setDurationMonths(Number(e.target.value))}
                     className="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-white"
@@ -506,7 +515,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                 {latestCode.code}
               </div>
               <div className="text-xs text-slate-400">
-                {latestCode.plan} • {latestCode.durationMonths} {isArabic ? 'أشهر' : 'months'} • {latestCode.maxDevices} {isArabic ? 'أجهزة' : 'devices'}
+                {latestCode.plan} • {latestCode.durationDays ? `${latestCode.durationDays} ${isArabic ? 'أيام (تجربة)' : 'days (trial)'}` : `${latestCode.durationMonths} ${isArabic ? 'أشهر' : 'months'}`} • {latestCode.maxDevices} {isArabic ? 'أجهزة' : 'devices'}
               </div>
             </div>
 

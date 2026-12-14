@@ -212,6 +212,9 @@ export interface ActivationHistoryItem {
   code: string;
   plan: SubscriptionPlan;
   durationMonths: number;
+  /** كود تجربة بالأيام (بدل الشهور) */
+  durationDays?: number;
+  isTrial?: boolean;
   activatedAt: string;
   expiresAt: string;
   status: 'Active' | 'Expired' | 'Renewed';
@@ -309,6 +312,8 @@ export interface GeneratedActivationCode {
   code: string;
   plan: SubscriptionPlan;
   durationMonths: number;
+  /** لو موجودة: الكود مدته بالأيام (كود تجربة) بدل الشهور */
+  durationDays?: number;
   maxDevices: number;
   status: 'Active' | 'Redeemed' | 'Revoked' | 'Expired';
   createdAt: string;
