@@ -1,0 +1,53 @@
+/**
+ * القياس — إرسال الأحداث لـFirebase Analytics.
+ * العقد (أسماء الأحداث والمعاملات المسموحة) في analyticsEvents.ts،
+ * عشان يتختبر من غير Firebase.
+ */
+import { logEvent, setUserId } from 'firebase/analytics';
+import { initAnalytics } from './firebase';
+import { AnalyticsEvent, cleanParams } from './analyticsEvents';
+
+export { EVENT_PARAMS } from './analyticsEvents';
+export type { AnalyticsEvent } from './analyticsEvents';
+
+const ANON_KEY = 'ssp_anon_id';
+
+/** معرّف مجهول للجهاز الحالي — عشوائي، مالوش أي علاقة بالإيميل أو الاسم */
+export const anonymousId = (): string => {
+  try {
+    const existing = localStorage.getItem(ANON_KEY);
+    if (existing) return existing;
+    const bytes = new Uint8Array(9);
+    crypto.getRandomValues(bytes);
+    const id = Array.from(bytes, b => b.toString(16).padStart(2, '0')).join('');
+    localStorage.setItem(ANON_KEY, id);
+    return id;
+  } catch {
+    return '';
+  }
+};
+
+/** ربط الأحداث بالحساب (مش بالجهاز) — بيتنادى مرة بعد الدخول/التسجيل */
+export const identifyAccount = async (): Promise<void> => {
+  try {
+    const analytics = await initAnalytics();
+    if (!analytics) return;
+    setUserId(analytics, anonymousId());
+  } catch {
+    /* القياس ما بيكسرش التطبيق */
+  }
+};
+
+/** تسجيل حدث. ما بترجعش حاجة وما بترميش أخطاء. */
+export const track = async (
+  event: AnalyticsEvent,
+  params?: Record<string, unknown>
+): Promise<void> => {
+  try {
+    const analytics = await initAnalytics();
+    if (!analytics) return;
+    logEvent(analytics, event, cleanParams(event, params));
+  } catch {
+    /* القياس ما بيكسرش التطبيق */
+  }
+};
