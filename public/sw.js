@@ -7,7 +7,10 @@ const VERSION = 'ssp-__BUILD__';
 const SHELL = ['/', '/manifest.webmanifest', '/brand/mobile-icon.png', '/brand/app-icon.png', '/brand/favicon.svg'];
 
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(VERSION).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting()));
+  // مش بنعمل skipWaiting هنا: لو النسخة الجديدة خدت مكان القديمة والصفحة لسه مفتوحة،
+  // الصفحة القديمة بتطلب ملفات باسم قديم مش موجودة على السيرفر، والصفحة بتقع.
+  // التبديل بيحصل بس لما التطبيق يقول للطالب «فيه نسخة جديدة» ويوافق.
+  event.waitUntil(caches.open(VERSION).then(cache => cache.addAll(SHELL)));
 });
 
 // النسخة الجديدة بتاخد مكان القديمة فوراً لما التطبيق يقول للطالب «فيه نسخة جديدة»

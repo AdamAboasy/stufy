@@ -49,6 +49,25 @@ const stepFromUrl = (): RegStep | null => {
   }
 };
 
+const KNOWN_STAGE = (id?: string) => !!id && ACADEMIC_STAGES.some(s => s.id === id);
+
+/**
+ * الخطوة اللي نرجع لها فعلاً.
+ *
+ * المسودة ممكن تكون ناقصة أو قديمة أو مكتوبة غلط (تخزين اتقطع، أو شكل قديم)،
+ * فمش بنرجع لخطوة محتاجة بيانات مش موجودة: بننزل لأقرب خطوة ليها معنى.
+ */
+const restoreStep = (rawStep: unknown, draft?: Partial<RegistrationDraft>, path?: PathDraft): RegStep => {
+  // لينك مباشر فيه الخطوة: الطالب طلبها بنفسه، فبنحترمها زي ما هي
+  const url = stepFromUrl();
+  if (url) return url;
+  const n = Number(rawStep);
+  const asked: RegStep = n >= 1 && n <= 4 ? (n as RegStep) : 1;
+  if (asked >= 2 && !KNOWN_STAGE(draft?.stage)) return 1;
+  if (asked >= 3 && !finalizePath(draft?.stage, path || {})) return 2;
+  return asked;
+};
+
 /** المسودة المحفوظة: الخطوة والإجابات، من غير كلمة المرور */
 const savedDraft = (): { step?: RegStep; d?: Partial<RegistrationDraft>; path?: PathDraft } => {
   try {
@@ -61,7 +80,7 @@ const savedDraft = (): { step?: RegStep; d?: Partial<RegistrationDraft>; path?: 
 
 export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
   const saved = React.useMemo(savedDraft, []);
-  const [step, setStep] = useState<RegStep>(() => stepFromUrl() ?? saved.step ?? 1);
+  const [step, setStep] = useState<RegStep>(() => restoreStep(saved.step, saved.d, saved.path));
   const [d, setD] = useState<RegistrationDraft>(() => ({ ...emptyDraft(), ...(saved.d || {}), password: '' }));
   const [path, setPath] = useState<PathDraft>(() => saved.path || {});
   const [error, setError] = useState<string | null>(null);
