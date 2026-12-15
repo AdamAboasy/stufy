@@ -321,6 +321,11 @@
   {
    "book": "g|sec-3|ict|ar",
    "title": "الموضوع الأول: النظم العددية Numerical Systems"
+  },
+  {
+   "book": "g|sec-2|psychology|ar",
+   "title": "المراجع",
+   "why": "قائمة مراجع: مفيش محتوى يتسأل عنه. مش درس — اتساب فاضي عن قصد (المالك، ٣٨٨)."
   }
  ],
  "dropTitles": [
@@ -783,6 +788,26 @@
    "book": "*",
    "issue": "optionsCollapse",
    "note": "712 سؤال في 59 بنك فيهم اختيارين بيتطابقوا بعد normalizeAnswer (بتحذف كل الرموز). مسجلين كدين في optionsCollapseAllowed؛ أي بنك جديد فيه الحالة بيفشل."
+  },
+  {
+   "book": "g|sec-2|psychology|ar",
+   "issue": "non-lesson-lesson",
+   "note": "الدرس 33 «المراجع» فاضي عن قصد. متسجل non-lesson في dropLessons + emptyLessonsAllowed. الشاشة أصلًا بتخفي أي درس صفر أسئلة (lessonsWithAnyQuestions في src/lib/questions.ts)."
+  },
+  {
+   "book": "g|sec-3|math-pure|fr",
+   "issue": "partial-book",
+   "note": "الكتاب image-only (١١ حرف في ٢٠٣ صفحة). وصل 136 سؤال في 2 من 24 درس لحد دلوقتي — مسجل كدين مش كخلل. باقي 22 درس فاضيين عن قصد لحد ما المصدر يوصل."
+  },
+  {
+   "book": "*",
+   "issue": "blank-answer-empty-after-normalisation",
+   "note": "7 بنك فيهم blank إجابته رمز (% ! != ∫ ≅ ∪ @...) — normalizeAnswer بتحذف كل حاجة غير الحروف والأرقام، فالإجابة بتصبح فاضية وأي إدخال بيتصحح صح. مسجلين كدين؛ أي بنك جديد فيه الحالة بيفشل في البوابة."
+  },
+  {
+   "book": "b|sec-2|business-admin|fr",
+   "issue": "partial-book",
+   "note": "وصل 282 سؤال في الوحدات 1-3. الوحدتان 4 و5 (ص70-112) فاضيين لحد ما المصدر يوصل. Glossaire متسجل non-lesson."
   }
  ],
  "partFiles": {
@@ -1294,14 +1319,15 @@
   "g|sec-3|arabic|ar",
   "g|sec-3|biology|ar",
   "g|sec-3|ict|ar",
-  "g|sec-3|psychology|ar"
+  "g|sec-3|psychology|ar",
+  "g|sec-3|math-pure|fr",
+  "b|sec-2|business-admin|fr"
  ],
  "optionsCollapseAllowed": [
   "a|prep-2|arabic|any",
   "a|prep-3|arabic|any",
   "a|sec-2|sarf|any",
   "b|sec-2|accounting|en",
-  "b|sec-2|business-admin|en",
   "b|sec-2|chemistry|en",
   "b|sec-2|chemistry|fr",
   "b|sec-2|math|ar",
@@ -1313,10 +1339,6 @@
   "g|prep-2|math|ar",
   "g|prep-2|science|ar",
   "g|prep-2|second-english|any",
-  "g|prep-2|second-italian|any",
-  "g|prep-3|arabic|ar",
-  "g|prep-3|math|ar",
-  "g|prep-3|math|en",
   "g|prep-3|math|fr",
   "g|prep-3|science|ar",
   "g|prep-3|science|en",
@@ -1324,37 +1346,90 @@
   "g|sec-1|arabic|ar",
   "g|sec-1|english|any",
   "g|sec-1|integrated-science|ar",
-  "g|sec-1|math|ar",
   "g|sec-1|math|en",
   "g|sec-1|math|fr",
   "g|sec-1|philosophy|ar",
-  "g|sec-1|programming|ar",
-  "g|sec-1|programming|en",
-  "g|sec-1|second-german|any",
   "g|sec-1|second-italian|any",
   "g|sec-2|arabic-grammar|ar",
   "g|sec-2|chemistry|ar",
   "g|sec-2|chemistry|en",
   "g|sec-2|chemistry|fr",
   "g|sec-2|ict|en",
-  "g|sec-2|math-applied|fr",
-  "g|sec-2|math-general|en",
-  "g|sec-2|math-pure|ar",
   "g|sec-2|physics|ar",
-  "g|sec-2|physics|en",
-  "g|sec-2|physics|fr",
   "g|sec-3|arabic|ar",
   "g|sec-3|chemistry|ar",
   "g|sec-3|ict|ar",
   "g|sec-3|math-applied|ar",
   "g|sec-3|math-applied|en",
   "g|sec-3|math-applied|fr",
-  "g|sec-3|math-pure|ar",
-  "g|sec-3|math-pure|en",
-  "g|sec-3|physics|ar",
   "g|sec-3|second-italian|any",
-  "g|sec-3|statistics|ar",
   "g|sec-3|statistics|en",
   "g|sec-3|statistics|fr"
+ ],
+ "nonLessonLessons": [
+  {
+   "book": "g|sec-3|psychology|ar",
+   "lessonId": "g|sec-3|psychology|ar|0",
+   "title": "نواتج تعلم",
+   "why": "قائمة نواتج تعلم — مفيش محتوى يتسأل عنه"
+  },
+  {
+   "book": "g|sec-3|psychology|ar",
+   "lessonId": "g|sec-3|psychology|ar|14",
+   "title": "أهداف وحدة",
+   "why": "صفحة أهداف وحدة"
+  },
+  {
+   "book": "g|sec-3|psychology|ar",
+   "lessonId": "g|sec-3|psychology|ar|29",
+   "title": "مراجع",
+   "why": "قائمة مراجع"
+  },
+  {
+   "book": "g|sec-2|psychology|ar",
+   "lessonId": "g|sec-2|psychology|ar|33",
+   "title": "المراجع",
+   "why": "قائمة مراجع (المالك، ٣٨٨)"
+  },
+  {
+   "book": "b|sec-2|english|any",
+   "lessonId": "b|sec-2|english|any|0",
+   "title": "CONCEPT 6: A World for All / Unit 6 The Space We Share",
+   "why": "صفحة فاصل الوحدة (صفحة واحدة، صفر محتوى). الدرس الحقيقي هو اللي بعديها."
+  },
+  {
+   "book": "b|sec-2|english|any",
+   "lessonId": "b|sec-2|english|any|3",
+   "title": "CONCEPT 7: Passion & Purpose / Unit 7 Discovering Your Passion",
+   "why": "صفحة فاصل الوحدة (صفحة واحدة، صفر محتوى). الدرس الحقيقي هو اللي بعديها."
+  },
+  {
+   "book": "b|sec-2|english|any",
+   "lessonId": "b|sec-2|english|any|6",
+   "title": "CONCEPT 8: Identity Across Time / Unit 8 Pathways to Progress",
+   "why": "صفحة فاصل الوحدة (صفحة واحدة، صفر محتوى). الدرس الحقيقي هو اللي بعديها."
+  },
+  {
+   "book": "g|sec-1|second-german|any",
+   "lessonId": "g|sec-1|second-german|any|0",
+   "title": "Einstieg",
+   "why": "صفحة تمهيد (٨-٩) صفر أسئلة في ملف المالك نفسه"
+  },
+  {
+   "book": "b|sec-2|business-admin|fr",
+   "lessonId": "b|sec-2|business-admin|fr|6",
+   "title": "Glossaire",
+   "why": "مسرد مصطلحات"
+  }
+ ],
+ "_note_nonLesson": "nonLessonLessons: دروس مش محتوى (نواتج/أهداف/مراجع). البوابة بتتخطاها في فحص الدرس الفاضي، والشاشة بتحفيها أصلًا لأن lessonsWithAnyQuestions بتخفي أي درس صفر أسئلة. أي درس تاني فاضي بيفشل.",
+ "blankEmptyAnswerAllowed": [
+  "b|sec-2|math|ar",
+  "b|sec-2|math|en",
+  "g|prep-2|math|ar",
+  "g|prep-3|math|ar",
+  "g|prep-3|math|fr",
+  "g|sec-1|programming|ar",
+  "g|sec-2|ict|en"
  ]
 }

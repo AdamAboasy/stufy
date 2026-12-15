@@ -349,12 +349,12 @@
    "format": "mcq",
    "prompt": "ما الفترة الناتجة عن [2, 5] ∪ {2}؟",
    "options": [
-    "]2, 5[",
-    "[2, 5]",
-    "[2, 5[",
-    "]2, 5]"
+    "]2, 5[ (مفتوحة الطرفين)",
+    "[2, 5] (مغلقة الطرفين)",
+    "[2, 5[ (مغلقة يسارًا مفتوحة يمينًا)",
+    "]2, 5] (مفتوحة يسارًا مغلقة يمينًا)"
    ],
-   "answer": "[2, 5]",
+   "answer": "[2, 5] (مغلقة الطرفين)",
    "generated": true,
    "sourcePage": 12,
    "source": "printed",
@@ -423,22 +423,6 @@
   {
    "id": "g|prep-2|math|ar|1#13",
    "lessonId": "g|prep-2|math|ar|1",
-   "format": "mcq",
-   "prompt": "أي الفترات التالية تعبر عن مجموعة الأعداد الحقيقية الأكبر من أو تساوي a؟",
-   "options": [
-    "]a , ∞[",
-    "[a , ∞[",
-    "]–∞ , a]",
-    "[–∞ , a["
-   ],
-   "answer": "[a , ∞[",
-   "generated": true,
-   "sourcePage": 10,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-2|math|ar|1#14",
-   "lessonId": "g|prep-2|math|ar|1",
    "format": "blank",
    "prompt": "الفترة ]–∞ , ∞[ تعبر عن مجموعة الأعداد ______.",
    "answer": "الحقيقية",
@@ -447,7 +431,7 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-2|math|ar|1#15",
+   "id": "g|prep-2|math|ar|1#14",
    "lessonId": "g|prep-2|math|ar|1",
    "format": "mcq",
    "prompt": "مجموعة العناصر التي تنتمي إلى X و Y معًا تسمى:",
@@ -463,7 +447,7 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-2|math|ar|1#16",
+   "id": "g|prep-2|math|ar|1#15",
    "lessonId": "g|prep-2|math|ar|1",
    "format": "blank",
    "prompt": "مجموعة العناصر التي تنتمي إلى X ولا تنتمي إلى Y تسمى ______ المجموعتين.",
@@ -473,7 +457,7 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-2|math|ar|1#17",
+   "id": "g|prep-2|math|ar|1#16",
    "lessonId": "g|prep-2|math|ar|1",
    "format": "mcq",
    "prompt": "المجموعة الشاملة يرمز لها بالرمز:",
@@ -489,7 +473,7 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-2|math|ar|1#18",
+   "id": "g|prep-2|math|ar|1#17",
    "lessonId": "g|prep-2|math|ar|1",
    "format": "mcq",
    "prompt": "إذا كانت A = ]1 , 3] فإن العدد 2:",
@@ -509,11 +493,11 @@
    "prompt": "إذا كان a + √5 = 0 فما قيمة a؟",
    "options": [
     "0",
-    "√5",
-    "−√5",
+    "√5 (جذر)",
+    "−√5 (سالب)",
     "1/√5"
    ],
-   "answer": "−√5",
+   "answer": "−√5 (سالب)",
    "generated": true,
    "sourcePage": 18,
    "source": "printed",
@@ -526,8 +510,8 @@
    "prompt": "إذا كان 1 = a × √2 فما قيمة a؟",
    "options": [
     "1",
-    "√2",
-    "−√2",
+    "√2 (جذر)",
+    "−√2 (سالب)",
     "√2/2"
    ],
    "answer": "√2/2",
@@ -542,10 +526,10 @@
    "format": "mcq",
    "prompt": "ما قيمة √3 + √3؟",
    "options": [
-    "√3",
+    "√3 (جذر)",
     "2√3",
     "√6",
-    "3"
+    "3 (صيغة أخرى)"
    ],
    "answer": "2√3",
    "generated": true,
@@ -577,11 +561,11 @@
    "prompt": "ما المعكوس الجمعي للعدد 7/√7 في أبسط صورة؟",
    "options": [
     "√7/7",
-    "7",
-    "−√7",
-    "−7"
+    "7 (صيغة أخرى)",
+    "−√7 (سالب, جذر)",
+    "−7 (سالب)"
    ],
-   "answer": "−√7",
+   "answer": "−√7 (سالب, جذر)",
    "generated": true,
    "sourcePage": 18,
    "source": "printed",
@@ -594,9 +578,7 @@
    "prompt": "ما المعكوس الضربي للعدد 2 − √3؟",
    "options": [
     "2 − √3",
-    "√3 + 2",
-    "−√3 − 2",
-    "√3 − 2"
+    "√3 + 2"
    ],
    "answer": "√3 + 2",
    "generated": true,
@@ -744,12 +726,12 @@
    "format": "mcq",
    "prompt": "المعكوس الجمعي للعدد a هو:",
    "options": [
-    "–a",
+    "–a (سالب)",
     "1/a",
-    "a",
+    "a (صيغة أخرى)",
     "صفر"
    ],
-   "answer": "–a",
+   "answer": "–a (سالب)",
    "generated": true,
    "sourcePage": 16,
    "source": "authored"
@@ -798,10 +780,10 @@
    "options": [
     "√2",
     "1/√2",
-    "√2/2",
-    "−√2/2"
+    "√2/2 (جذر)",
+    "−√2/2 (سالب)"
    ],
-   "answer": "−√2/2",
+   "answer": "−√2/2 (سالب)",
    "generated": true,
    "sourcePage": 22,
    "source": "printed",
@@ -865,8 +847,8 @@
    "prompt": "أي مما يلي يكافئ √25 ÷ √15؟",
    "options": [
     "5/15",
-    "5/3",
-    "√5/3",
+    "5/3 (صيغة أخرى)",
+    "√5/3 (جذر)",
     "√15/3"
    ],
    "answer": "√15/3",
@@ -898,12 +880,12 @@
    "format": "mcq",
    "prompt": "إذا كان 2√3 × 4a = 8√6 فما قيمة a؟",
    "options": [
-    "√2",
+    "√2 (جذر)",
     "√3",
-    "2",
+    "2 (صيغة أخرى)",
     "√6"
    ],
-   "answer": "√2",
+   "answer": "√2 (جذر)",
    "generated": true,
    "sourcePage": 23,
    "source": "printed",
@@ -915,9 +897,9 @@
    "format": "mcq",
    "prompt": "إذا كان √3 ÷ √a = √2 ÷ √6 فما قيمة a؟",
    "options": [
-    "√3",
+    "√3 (جذر)",
     "√6",
-    "3",
+    "3 (صيغة أخرى)",
     "9"
    ],
    "answer": "9",
@@ -932,12 +914,12 @@
    "format": "mcq",
    "prompt": "إذا كان x + √28 = √7 فما قيمة x؟",
    "options": [
-    "√21",
-    "−√21",
-    "√7",
-    "−√7"
+    "√21 (جذر)",
+    "−√21 (سالب)",
+    "√7 (جذر)",
+    "−√7 (سالب)"
    ],
-   "answer": "−√7",
+   "answer": "−√7 (سالب)",
    "generated": true,
    "sourcePage": 23,
    "source": "printed",
@@ -1019,22 +1001,6 @@
   {
    "id": "g|prep-2|math|ar|3#16",
    "lessonId": "g|prep-2|math|ar|3",
-   "format": "mcq",
-   "prompt": "قانون ضرب الجذور التربيعية هو:",
-   "options": [
-    "√a × √b = √(a b)",
-    "√a × √b = √(a + b)",
-    "√a × √b = a b",
-    "√a × √b = √a + √b"
-   ],
-   "answer": "√a × √b = √(a b)",
-   "generated": true,
-   "sourcePage": 20,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-2|math|ar|3#17",
-   "lessonId": "g|prep-2|math|ar|3",
    "format": "blank",
    "prompt": "الخطوة الأولى في جمع الحدود الجذرية غير المتشابهة هي ______ كل حد على حدة.",
    "answer": "تبسيط",
@@ -1043,7 +1009,7 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-2|math|ar|3#18",
+   "id": "g|prep-2|math|ar|3#17",
    "lessonId": "g|prep-2|math|ar|3",
    "format": "blank",
    "prompt": "لتبسيط ∛24 نحلله إلى عاملين أحدهما 8 وهو أكبر عامل ______ كامل.",
@@ -1087,9 +1053,9 @@
    "prompt": "ما قيمة (7/√7)0 − (7/√7)0؟",
    "options": [
     "0",
-    "6",
+    "6 (صيغة أخرى)",
     "1",
-    "−6"
+    "−6 (سالب)"
    ],
    "answer": "0",
    "generated": true,
@@ -1103,9 +1069,9 @@
    "format": "mcq",
    "prompt": "ما ناتج (√3)3 × (√3)−4؟",
    "options": [
-    "√3",
+    "√3 (جذر)",
     "√3/3",
-    "3",
+    "3 (صيغة أخرى)",
     "1/3"
    ],
    "answer": "√3/3",
@@ -1137,12 +1103,12 @@
    "format": "mcq",
    "prompt": "ما محيط المربع الذي مساحته a سم2؟",
    "options": [
-    "a4 سم",
-    "(√a)4 سم",
-    "4√a سم",
-    "4a سم"
+    "a4 سم (صيغة أخرى)",
+    "(√a)4 سم (جذر)",
+    "4√a سم (جذر)",
+    "4a سم (صيغة أخرى)"
    ],
-   "answer": "4√a سم",
+   "answer": "4√a سم (جذر)",
    "generated": true,
    "sourcePage": 29,
    "source": "printed",
@@ -1172,11 +1138,11 @@
    "prompt": "إذا كان 1 = 2^(x−1) فما قيمة x؟",
    "options": [
     "0",
-    "1",
-    "−1",
+    "1 (صيغة أخرى)",
+    "−1 (سالب)",
     "−2"
    ],
-   "answer": "1",
+   "answer": "1 (صيغة أخرى)",
    "generated": true,
    "sourcePage": 29,
    "source": "printed",
@@ -1189,11 +1155,11 @@
    "prompt": "إذا كان 1 = (√6)^x × √6 فما قيمة x؟",
    "options": [
     "0",
-    "1",
-    "−1",
+    "1 (صيغة أخرى)",
+    "−1 (سالب)",
     "−2"
    ],
-   "answer": "−1",
+   "answer": "−1 (سالب)",
    "generated": true,
    "sourcePage": 29,
    "source": "printed",
@@ -1205,12 +1171,12 @@
    "format": "mcq",
    "prompt": "ما 1/5 العدد (∛5)6؟",
    "options": [
-    "5",
+    "5 (صيغة أخرى)",
     "25",
-    "∛5",
+    "∛5 (جذر تكعيبي)",
     "(∛5)8"
    ],
-   "answer": "5",
+   "answer": "5 (صيغة أخرى)",
    "generated": true,
    "sourcePage": 29,
    "source": "printed",
@@ -1320,9 +1286,7 @@
    "prompt": "قيمة (a × b)^n تساوي:",
    "options": [
     "a^n × b^n",
-    "a^n + b^n",
-    "a × b^n",
-    "a^n ÷ b^n"
+    "a × b^n"
    ],
    "answer": "a^n × b^n",
    "generated": true,
@@ -1345,9 +1309,9 @@
    "format": "mcq",
    "prompt": "قيمة a^(–n) حيث a لا تساوي الصفر تساوي:",
    "options": [
-    "–a^n",
+    "–a^n (سالب, أس)",
     "1/a^n",
-    "a^n",
+    "a^n (أس)",
     "صفر"
    ],
    "answer": "1/a^n",
@@ -1447,23 +1411,6 @@
    "id": "g|prep-2|math|ar|5#5",
    "lessonId": "g|prep-2|math|ar|5",
    "format": "mcq",
-   "prompt": "X(a + b) + y(a + b) = ......",
-   "options": [
-    "(X − y)(a − b)",
-    "(X + y)(a + b)",
-    "(X − y)(a + b)",
-    "(X + y)(a − b)"
-   ],
-   "answer": "(X + y)(a + b)",
-   "generated": true,
-   "sourcePage": 37,
-   "source": "printed",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|5#6",
-   "lessonId": "g|prep-2|math|ar|5",
-   "format": "mcq",
    "prompt": "إذا كان a − b = 7، X + y = 10 فإن X(a − b) − y(b − a) = ......",
    "options": [
     "3",
@@ -1478,7 +1425,7 @@
    "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
   },
   {
-   "id": "g|prep-2|math|ar|5#7",
+   "id": "g|prep-2|math|ar|5#6",
    "lessonId": "g|prep-2|math|ar|5",
    "format": "open",
    "prompt": "حلل بإخراج العامل المشترك الأكبر: 12y + 4",
@@ -1489,7 +1436,7 @@
    "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
   },
   {
-   "id": "g|prep-2|math|ar|5#8",
+   "id": "g|prep-2|math|ar|5#7",
    "lessonId": "g|prep-2|math|ar|5",
    "format": "open",
    "prompt": "حلل بإخراج العامل المشترك الأكبر: 4m − mn",
@@ -1500,7 +1447,7 @@
    "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
   },
   {
-   "id": "g|prep-2|math|ar|5#9",
+   "id": "g|prep-2|math|ar|5#8",
    "lessonId": "g|prep-2|math|ar|5",
    "format": "open",
    "prompt": "حلل بإخراج العامل المشترك الأكبر: 15a − 25b",
@@ -1511,7 +1458,7 @@
    "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
   },
   {
-   "id": "g|prep-2|math|ar|5#10",
+   "id": "g|prep-2|math|ar|5#9",
    "lessonId": "g|prep-2|math|ar|5",
    "format": "open",
    "prompt": "حلل بإخراج العامل المشترك الأكبر: 18a + 27ab",
@@ -1522,7 +1469,7 @@
    "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
   },
   {
-   "id": "g|prep-2|math|ar|5#11",
+   "id": "g|prep-2|math|ar|5#10",
    "lessonId": "g|prep-2|math|ar|5",
    "format": "open",
    "prompt": "حلل بإخراج العامل المشترك الأكبر: 9a2b − 6ab2 + 3ab",
@@ -1533,7 +1480,7 @@
    "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
   },
   {
-   "id": "g|prep-2|math|ar|5#12",
+   "id": "g|prep-2|math|ar|5#11",
    "lessonId": "g|prep-2|math|ar|5",
    "format": "open",
    "prompt": "حلل بإخراج العامل المشترك الأكبر: 16a6 − 4a4 + 12a2",
@@ -1544,7 +1491,7 @@
    "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
   },
   {
-   "id": "g|prep-2|math|ar|5#13",
+   "id": "g|prep-2|math|ar|5#12",
    "lessonId": "g|prep-2|math|ar|5",
    "format": "blank",
    "prompt": "كثيرة الحدود هي تعبير رياضي فيه جميع أسس متغيراته أعداد صحيحة ______.",
@@ -1554,7 +1501,7 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-2|math|ar|5#14",
+   "id": "g|prep-2|math|ar|5#13",
    "lessonId": "g|prep-2|math|ar|5",
    "format": "mcq",
    "prompt": "أي مما يلي ليس كثيرة حدود؟",
@@ -1570,7 +1517,7 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-2|math|ar|5#15",
+   "id": "g|prep-2|math|ar|5#14",
    "lessonId": "g|prep-2|math|ar|5",
    "format": "blank",
    "prompt": "لإيجاد العامل المشترك الأكبر بين حدود كثيرات الحدود نأخذ كل متغير مكرر في كل الحدود بأصغر ______ له.",
@@ -1580,7 +1527,7 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-2|math|ar|5#16",
+   "id": "g|prep-2|math|ar|5#15",
    "lessonId": "g|prep-2|math|ar|5",
    "format": "mcq",
    "prompt": "تحليل 6x^2 – 15x بإخراج العامل المشترك الأكبر يساوي:",
@@ -1596,7 +1543,7 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-2|math|ar|5#17",
+   "id": "g|prep-2|math|ar|5#16",
    "lessonId": "g|prep-2|math|ar|5",
    "format": "blank",
    "prompt": "إذا كان a × b = صفر فإن إما a = صفر أو b = ______.",
@@ -1606,7 +1553,7 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-2|math|ar|5#18",
+   "id": "g|prep-2|math|ar|5#17",
    "lessonId": "g|prep-2|math|ar|5",
    "format": "mcq",
    "prompt": "كثيرة الحدود التي لا يمكن تحليلها تسمى:",
@@ -1622,7 +1569,7 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-2|math|ar|5#19",
+   "id": "g|prep-2|math|ar|5#18",
    "lessonId": "g|prep-2|math|ar|5",
    "format": "blank",
    "prompt": "إذا كان معامل الحد الأول في كثيرة الحدود سالبًا فيفضل أخذ (______) كعامل مشترك من كل حد.",
@@ -1632,7 +1579,7 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-2|math|ar|5#20",
+   "id": "g|prep-2|math|ar|5#19",
    "lessonId": "g|prep-2|math|ar|5",
    "format": "blank",
    "prompt": "للتحقق من صحة التحليل نضرب العوامل الناتجة بعضها ببعض للحصول على كثيرة الحدود ______.",
@@ -1644,23 +1591,6 @@
   {
    "id": "g|prep-2|math|ar|6#1",
    "lessonId": "g|prep-2|math|ar|6",
-   "format": "mcq",
-   "prompt": "ما مجموعة حل المعادلة x2 − 4x + 3 = 0 في R؟",
-   "options": [
-    "{1, 3}",
-    "{−1, −3}",
-    "{1, −3}",
-    "{−1, 3}"
-   ],
-   "answer": "{1, 3}",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "printed",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|6#2",
-   "lessonId": "g|prep-2|math|ar|6",
    "format": "open",
    "prompt": "حلل: 4X2 + 14X − 30",
    "answer": "2(2X − 3)(X + 5)",
@@ -1670,7 +1600,7 @@
    "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
   },
   {
-   "id": "g|prep-2|math|ar|6#3",
+   "id": "g|prep-2|math|ar|6#2",
    "lessonId": "g|prep-2|math|ar|6",
    "format": "blank",
    "prompt": "لتحليل ثلاثية الحدود x^2 + b x + c نبحث عن عددين صحيحين حاصل ضربهما ______ ومجموعهما b.",
@@ -1680,23 +1610,23 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-2|math|ar|6#4",
+   "id": "g|prep-2|math|ar|6#3",
    "lessonId": "g|prep-2|math|ar|6",
    "format": "mcq",
    "prompt": "تحليل x^2 + 5x + 6 يساوي:",
    "options": [
-    "(x + 2)(x + 3)",
+    "(x + 2)(x + 3) (موجب)",
     "(x + 1)(x + 6)",
-    "(x – 2)(x – 3)",
+    "(x – 2)(x – 3) (سالب)",
     "(x + 5)(x + 1)"
    ],
-   "answer": "(x + 2)(x + 3)",
+   "answer": "(x + 2)(x + 3) (موجب)",
    "generated": true,
    "sourcePage": 40,
    "source": "authored"
   },
   {
-   "id": "g|prep-2|math|ar|6#5",
+   "id": "g|prep-2|math|ar|6#4",
    "lessonId": "g|prep-2|math|ar|6",
    "format": "blank",
    "prompt": "في تحليل x^2 + b x + c إذا كانت c موجبة فإن العددين لهما نفس إشارة ______.",
@@ -1706,7 +1636,7 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-2|math|ar|6#6",
+   "id": "g|prep-2|math|ar|6#5",
    "lessonId": "g|prep-2|math|ar|6",
    "format": "mcq",
    "prompt": "لتحليل x^2 – 6x + 8 يكون العددان المطلوبان:",
@@ -1721,7 +1651,7 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-2|math|ar|6#7",
+   "id": "g|prep-2|math|ar|6#6",
    "lessonId": "g|prep-2|math|ar|6",
    "format": "blank",
    "prompt": "عملية تحليل ثلاثية الحدود هي عملية ______ لعملية الضرب.",
@@ -1731,15 +1661,13 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-2|math|ar|6#8",
+   "id": "g|prep-2|math|ar|6#7",
    "lessonId": "g|prep-2|math|ar|6",
    "format": "mcq",
    "prompt": "تحليل x^2 + x – 12 يساوي:",
    "options": [
     "(x + 4)(x – 3)",
-    "(x – 4)(x + 3)",
-    "(x + 6)(x – 2)",
-    "(x – 6)(x + 2)"
+    "(x + 6)(x – 2)"
    ],
    "answer": "(x + 4)(x – 3)",
    "generated": true,
@@ -1747,7 +1675,7 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-2|math|ar|6#9",
+   "id": "g|prep-2|math|ar|6#8",
    "lessonId": "g|prep-2|math|ar|6",
    "format": "blank",
    "prompt": "التحليل التام هو كتابة كثيرة الحدود في صورة حاصل ضرب كثيرات حدود ______.",
@@ -1757,15 +1685,13 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-2|math|ar|6#10",
+   "id": "g|prep-2|math|ar|6#9",
    "lessonId": "g|prep-2|math|ar|6",
    "format": "mcq",
    "prompt": "لتحليل x^2 – 7x – 18 يكون العددان المطلوبان:",
    "options": [
     "–9 و +2",
-    "+9 و –2",
-    "–6 و –3",
-    "+6 و +3"
+    "–6 و –3"
    ],
    "answer": "–9 و +2",
    "generated": true,
@@ -1828,9 +1754,9 @@
    "prompt": "تحليل x^2 – 9 يساوي:",
    "options": [
     "(x – 3)(x + 3)",
-    "(x – 3)^2",
+    "(x – 3)^2 (سالب, أس)",
     "(x – 9)(x + 1)",
-    "(x + 3)^2"
+    "(x + 3)^2 (أس, موجب)"
    ],
    "answer": "(x – 3)(x + 3)",
    "generated": true,
@@ -2596,8 +2522,8 @@
    "prompt": "في الشكل المقابل: ما قيمة X؟",
    "options": [
     "1",
-    "3",
-    "√3",
+    "3 (صيغة أخرى)",
+    "√3 (جذر)",
     "√5"
    ],
    "answer": "√5",
@@ -3987,6 +3913,72 @@
    "generated": true,
    "sourcePage": 113,
    "source": "authored"
+  },
+  {
+   "id": "g|prep-2|math|ar|1#19",
+   "lessonId": "g|prep-2|math|ar|1",
+   "format": "mcq",
+   "prompt": "أي الفترات التالية تعبر عن مجموعة الأعداد الحقيقية الأكبر من أو تساوي a؟",
+   "options": [
+    "]a , ∞[",
+    "[a , ∞[",
+    "]–∞ , a]",
+    "[–∞ , a["
+   ],
+   "answer": "[a , ∞[",
+   "generated": true,
+   "sourcePage": 10,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-2|math|ar|3#18",
+   "lessonId": "g|prep-2|math|ar|3",
+   "format": "mcq",
+   "prompt": "قانون ضرب الجذور التربيعية هو:",
+   "options": [
+    "√a × √b = √(a b)",
+    "√a × √b = √(a + b)",
+    "√a × √b = a b",
+    "√a × √b = √a + √b"
+   ],
+   "answer": "√a × √b = √(a b)",
+   "generated": true,
+   "sourcePage": 20,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-2|math|ar|5#20",
+   "lessonId": "g|prep-2|math|ar|5",
+   "format": "mcq",
+   "prompt": "X(a + b) + y(a + b) = ......",
+   "options": [
+    "(X − y)(a − b)",
+    "(X + y)(a + b)",
+    "(X − y)(a + b)",
+    "(X + y)(a − b)"
+   ],
+   "answer": "(X + y)(a + b)",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "printed",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|6#10",
+   "lessonId": "g|prep-2|math|ar|6",
+   "format": "mcq",
+   "prompt": "ما مجموعة حل المعادلة x2 − 4x + 3 = 0 في R؟",
+   "options": [
+    "{1, 3}",
+    "{−1, −3}",
+    "{1, −3}",
+    "{−1, 3}"
+   ],
+   "answer": "{1, 3}",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "printed",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
   }
  ],
  "perLesson": [

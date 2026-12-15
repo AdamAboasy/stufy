@@ -149,6 +149,7 @@ import g_sec_3_math_applied_en from './g_sec-3_math-applied_en.json';
 import g_sec_3_math_applied_fr from './g_sec-3_math-applied_fr.json';
 import g_sec_3_math_pure_ar from './g_sec-3_math-pure_ar.json';
 import g_sec_3_math_pure_en from './g_sec-3_math-pure_en.json';
+import g_sec_3_math_pure_fr from './g_sec-3_math-pure_fr.json';
 import g_sec_3_national_ed_ar from './g_sec-3_national-ed_ar.json';
 import g_sec_3_physics_ar from './g_sec-3_physics_ar.json';
 import g_sec_3_psychology_ar from './g_sec-3_psychology_ar.json';
@@ -315,6 +316,7 @@ const BANKS: Record<string, QuestionBank> = {
   'g|sec-3|math-applied|fr': g_sec_3_math_applied_fr as QuestionBank,
   'g|sec-3|math-pure|ar': g_sec_3_math_pure_ar as QuestionBank,
   'g|sec-3|math-pure|en': g_sec_3_math_pure_en as QuestionBank,
+  'g|sec-3|math-pure|fr': g_sec_3_math_pure_fr as QuestionBank,
   'g|sec-3|national-ed|ar': g_sec_3_national_ed_ar as QuestionBank,
   'g|sec-3|physics|ar': g_sec_3_physics_ar as QuestionBank,
   'g|sec-3|psychology|ar': g_sec_3_psychology_ar as QuestionBank,

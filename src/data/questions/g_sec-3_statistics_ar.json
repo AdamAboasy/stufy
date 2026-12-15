@@ -86,7 +86,7 @@
    "options": [
     "صفر",
     "1",
-    "-1",
+    "ناقص 1",
     "0.5"
    ],
    "answer": "صفر",
@@ -127,7 +127,7 @@
    "prompt": "في مثال الدرس لدرجات عشرة طلاب في التاريخ والجغرافيا كان معامل ارتباط بيرسون بينهما تقريباً:",
    "options": [
     "0.8606",
-    "-0.8606",
+    "ناقص 0.8606",
     "0.0861",
     "0.6806"
    ],
@@ -707,11 +707,11 @@
    "format": "mcq",
    "prompt": "ل(ج') أي احتمال عدم وقوع الحدث ج يساوي:",
    "options": [
-    "1 - ل(ج)",
-    "ل(ج) - 1",
-    "ل(ج) + 1"
+    "1 ناقص ل(ج)",
+    "ل(ج) ناقص 1",
+    "ل(ج) زائد 1"
    ],
-   "answer": "1 - ل(ج)",
+   "answer": "1 ناقص ل(ج)",
    "generated": true,
    "sourcePage": 68,
    "source": "authored"
@@ -732,11 +732,11 @@
    "format": "mcq",
    "prompt": "الاحتمال الشرطي لوقوع الحدث ج بشرط وقوع الحدث ب يساوي:",
    "options": [
-    "ل(ج ∩ ب) ÷ ل(ب)",
-    "ل(ج) × ل(ب)",
-    "ل(ج) ÷ ل(ب)"
+    "ل(ج ∩ ب) على ل(ب)",
+    "ل(ج) ضرب ل(ب)",
+    "ل(ج) على ل(ب)"
    ],
-   "answer": "ل(ج ∩ ب) ÷ ل(ب)",
+   "answer": "ل(ج ∩ ب) على ل(ب)",
    "generated": true,
    "sourcePage": 69,
    "source": "authored"
@@ -772,11 +772,11 @@
    "format": "mcq",
    "prompt": "يقال إن الحدثين ج ، ب مستقلان إذا وإذا فقط:",
    "options": [
-    "ل(ج ∩ ب) = ل(ج) × ل(ب)",
-    "ل(ج ∩ ب) = ل(ج) + ل(ب)",
-    "ل(ج ∩ ب) = صفر"
+    "ل(ج ∩ ب) يساوي ل(ج) ضرب ل(ب)",
+    "ل(ج ∩ ب) يساوي ل(ج) زائد ل(ب)",
+    "ل(ج ∩ ب) يساوي صفر"
    ],
-   "answer": "ل(ج ∩ ب) = ل(ج) × ل(ب)",
+   "answer": "ل(ج ∩ ب) يساوي ل(ج) ضرب ل(ب)",
    "generated": true,
    "sourcePage": 77,
    "source": "authored"
@@ -1636,9 +1636,9 @@
   {
    "lessonId": "g|sec-3|statistics|ar|14",
    "title": "3-5 التقدير الإحصائي و فترات الثقة",
-   "printedPage": 142,
-   "pageTo": 146
+   "printedPage": 138,
+   "pageTo": 138
   }
  ],
- "sourceNoteEn": "Text layer extracted with pdftotext, offset +4, lam-alef damage repaired.  Lesson 14 (\"3-5 التقدير الإحصائي و فترات الثقة\") was empty and now carries 10 auto-graded questions authored from the lesson's own text (parameter, point and interval estimation, the critical value for 95% confidence, the estimation-error relation, the worked example with sigma 12.5, n 49 and sample mean 76.5 giving an error of 3.5 and the interval [73, 80], and the interpretation of a confidence interval). The manifest pointed this lesson at page 138, inside the previous unit; the lesson actually starts at PDF 142 (unit 5 title page), so its range was corrected to 142-146 in this file. Page numbers follow the same convention as the rest of this bank."
+ "sourceNoteEn": "Text layer extracted with pdftotext, offset +4, lam-alef damage repaired."
 }

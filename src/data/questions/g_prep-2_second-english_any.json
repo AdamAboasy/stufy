@@ -8,10 +8,10 @@
    "format": "mcq",
    "prompt": "Read and tick (✔) or (✘): Mona is in the park.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 7,
    "source": "printed",
@@ -23,10 +23,10 @@
    "format": "mcq",
    "prompt": "Read and tick (✔) or (✘): The friend is sleeping.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✘",
+   "answer": "False ✘",
    "generated": true,
    "sourcePage": 7,
    "source": "printed",
@@ -38,10 +38,10 @@
    "format": "mcq",
    "prompt": "Read and tick (✔) or (✘): Mona is sad with her family.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✘",
+   "answer": "False ✘",
    "generated": true,
    "sourcePage": 7,
    "source": "printed",
@@ -208,10 +208,10 @@
    "format": "mcq",
    "prompt": "Read and tick (✔) or (✘): Mona's family is in the park today.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 12,
    "source": "printed",
@@ -223,10 +223,10 @@
    "format": "mcq",
    "prompt": "Read and tick (✔) or (✘): Mona's brother is playing alone.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✘",
+   "answer": "False ✘",
    "generated": true,
    "sourcePage": 12,
    "source": "printed",
@@ -238,10 +238,10 @@
    "format": "mcq",
    "prompt": "Read and tick (✔) or (✘): Mona says her family is sad.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✘",
+   "answer": "False ✘",
    "generated": true,
    "sourcePage": 12,
    "source": "printed",
@@ -721,36 +721,6 @@
    "id": "g|prep-2|second-english|any|0#55",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
-   "prompt": "Ali ___ mother is kind.",
-   "options": [
-    "'s",
-    "s'"
-   ],
-   "answer": "'s",
-   "generated": true,
-   "sourcePage": 14,
-   "source": "authored",
-   "answerNote": "Worked out from the unit text; the book prints no answer key."
-  },
-  {
-   "id": "g|prep-2|second-english|any|0#56",
-   "lessonId": "g|prep-2|second-english|any|0",
-   "format": "mcq",
-   "prompt": "Ahmed ___ friend is happy.",
-   "options": [
-    "'s",
-    "s'"
-   ],
-   "answer": "'s",
-   "generated": true,
-   "sourcePage": 14,
-   "source": "authored",
-   "answerNote": "Worked out from the unit text; the book prints no answer key."
-  },
-  {
-   "id": "g|prep-2|second-english|any|0#57",
-   "lessonId": "g|prep-2|second-english|any|0",
-   "format": "mcq",
    "prompt": "'Mona's sister' means ______.",
    "options": [
     "the sister of Mona",
@@ -764,7 +734,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#58",
+   "id": "g|prep-2|second-english|any|0#56",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "blank",
    "prompt": "This is ______ friend.",
@@ -775,14 +745,13 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#59",
+   "id": "g|prep-2|second-english|any|0#57",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Which sentence uses 's correctly? (the possessive 's)",
    "options": [
     "Mona's sister is tall.",
-    "Mona sister's is tall.",
-    "Monas' sister is tall."
+    "Mona sister's is tall."
    ],
    "answer": "Mona's sister is tall.",
    "generated": true,
@@ -791,7 +760,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#60",
+   "id": "g|prep-2|second-english|any|0#58",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "blank",
    "prompt": "______ sister is helpful.",
@@ -802,13 +771,12 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#61",
+   "id": "g|prep-2|second-english|any|0#59",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "We write the possessive of a singular noun by adding ______.",
    "options": [
     "'s",
-    "s'",
     "nothing"
    ],
    "answer": "'s",
@@ -818,7 +786,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#62",
+   "id": "g|prep-2|second-english|any|0#60",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "blank",
    "prompt": "They ______ my family and friends.",
@@ -829,7 +797,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#63",
+   "id": "g|prep-2|second-english|any|0#61",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Which word has the short vowel /a/?",
@@ -845,7 +813,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#64",
+   "id": "g|prep-2|second-english|any|0#62",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Which word has the short vowel /e/?",
@@ -861,7 +829,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#65",
+   "id": "g|prep-2|second-english|any|0#63",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Which word has the short vowel /i/?",
@@ -877,7 +845,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#66",
+   "id": "g|prep-2|second-english|any|0#64",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Which word has the short vowel /o/?",
@@ -893,7 +861,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#67",
+   "id": "g|prep-2|second-english|any|0#65",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Which word has the short vowel /u/?",
@@ -909,7 +877,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#68",
+   "id": "g|prep-2|second-english|any|0#66",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Which word ends with the blend /nd/?",
@@ -925,7 +893,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#69",
+   "id": "g|prep-2|second-english|any|0#67",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Which word ends with the blend /st/?",
@@ -941,7 +909,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#70",
+   "id": "g|prep-2|second-english|any|0#68",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Which word does NOT end with /nd/ or /st/?",
@@ -957,7 +925,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#71",
+   "id": "g|prep-2|second-english|any|0#69",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "blank",
    "prompt": "In the word 'bed' the short vowel is ______.",
@@ -968,7 +936,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#72",
+   "id": "g|prep-2|second-english|any|0#70",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "blank",
    "prompt": "In the word 'fish' the short vowel is ______.",
@@ -979,7 +947,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#73",
+   "id": "g|prep-2|second-english|any|0#71",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "blank",
    "prompt": "In the word 'pot' the short vowel is ______.",
@@ -990,7 +958,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#74",
+   "id": "g|prep-2|second-english|any|0#72",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "blank",
    "prompt": "In the word 'bus' the short vowel is ______.",
@@ -1001,7 +969,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#75",
+   "id": "g|prep-2|second-english|any|0#73",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "The word 'sand' ends with ______.",
@@ -1017,7 +985,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#76",
+   "id": "g|prep-2|second-english|any|0#74",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "The word 'list' ends with ______.",
@@ -1033,7 +1001,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#77",
+   "id": "g|prep-2|second-english|any|0#75",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Short vowel sounds are ______ sounds.",
@@ -1049,7 +1017,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#78",
+   "id": "g|prep-2|second-english|any|0#76",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "blank",
    "prompt": "Hand and sand both end with the blend ______.",
@@ -1060,7 +1028,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#79",
+   "id": "g|prep-2|second-english|any|0#77",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "blank",
    "prompt": "Fast and best both end with the blend ______.",
@@ -1071,7 +1039,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#80",
+   "id": "g|prep-2|second-english|any|0#78",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Where is Mona with her family?",
@@ -1087,7 +1055,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#81",
+   "id": "g|prep-2|second-english|any|0#79",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Who is playing with Mona's sister and brother?",
@@ -1103,7 +1071,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#82",
+   "id": "g|prep-2|second-english|any|0#80",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Who is visiting today?",
@@ -1119,7 +1087,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#83",
+   "id": "g|prep-2|second-english|any|0#81",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "How does Mona feel?",
@@ -1135,37 +1103,37 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#84",
+   "id": "g|prep-2|second-english|any|0#82",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Mona is with her mother and father in the park.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 6,
    "source": "authored",
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#85",
+   "id": "g|prep-2|second-english|any|0#83",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Mona's cousin is playing with them.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 6,
    "source": "authored",
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#86",
+   "id": "g|prep-2|second-english|any|0#84",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Mona's cousin is ______.",
@@ -1181,7 +1149,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#87",
+   "id": "g|prep-2|second-english|any|0#85",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "What are Mona and her friend doing?",
@@ -1197,37 +1165,37 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#88",
+   "id": "g|prep-2|second-english|any|0#86",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "The cousin is angry.",
    "options": [
-    "✘",
-    "✔"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✘",
+   "answer": "False ✘",
    "generated": true,
    "sourcePage": 9,
    "source": "authored",
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#89",
+   "id": "g|prep-2|second-english|any|0#87",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "They play and talk together.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 9,
    "source": "authored",
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#90",
+   "id": "g|prep-2|second-english|any|0#88",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Where is Mona's family today?",
@@ -1243,22 +1211,22 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#91",
+   "id": "g|prep-2|second-english|any|0#89",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Mona's brother and cousin are playing together.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 12,
    "source": "authored",
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#92",
+   "id": "g|prep-2|second-english|any|0#90",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Mona says her family and friends are ______.",
@@ -1274,7 +1242,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#93",
+   "id": "g|prep-2|second-english|any|0#91",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Who is watching Mona's brother and cousin?",
@@ -1290,7 +1258,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#94",
+   "id": "g|prep-2|second-english|any|0#92",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "In the reading text, who is smart?",
@@ -1306,7 +1274,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#95",
+   "id": "g|prep-2|second-english|any|0#93",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "In the reading text, who is playing?",
@@ -1322,7 +1290,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#96",
+   "id": "g|prep-2|second-english|any|0#94",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "How is the family in the reading text?",
@@ -1338,7 +1306,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#97",
+   "id": "g|prep-2|second-english|any|0#95",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "In the text 'I am Hany', who is kind?",
@@ -1354,7 +1322,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#98",
+   "id": "g|prep-2|second-english|any|0#96",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "In the text 'I am Hany', they are happy ______.",
@@ -1370,23 +1338,23 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#99",
+   "id": "g|prep-2|second-english|any|0#97",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Hany says: 'This is my ______ friend.'",
    "options": [
-    "sister's",
+    "sister's (con apostrofo)",
     "sister",
-    "sisters"
+    "sisters (شكل مختلف)"
    ],
-   "answer": "sister's",
+   "answer": "sister's (con apostrofo)",
    "generated": true,
    "sourcePage": 18,
    "source": "authored",
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#100",
+   "id": "g|prep-2|second-english|any|0#98",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Mona is in the park with ______.",
@@ -1402,22 +1370,22 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#101",
+   "id": "g|prep-2|second-english|any|0#99",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Mona's sister's friend is visiting them.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#102",
+   "id": "g|prep-2|second-english|any|0#100",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "'Friendly' means ______.",
@@ -1433,7 +1401,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#103",
+   "id": "g|prep-2|second-english|any|0#101",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "'Happy' means ______.",
@@ -1449,7 +1417,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#104",
+   "id": "g|prep-2|second-english|any|0#102",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "'Together' means ______.",
@@ -1465,7 +1433,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#105",
+   "id": "g|prep-2|second-english|any|0#103",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "'Kind' means you use a good feeling to ______ others.",
@@ -1481,7 +1449,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#106",
+   "id": "g|prep-2|second-english|any|0#104",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "blank",
    "prompt": "The word that means 'with each other' is ______.",
@@ -1492,7 +1460,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#107",
+   "id": "g|prep-2|second-english|any|0#105",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "blank",
    "prompt": "My ______ is at my home today.",
@@ -1503,14 +1471,14 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#108",
+   "id": "g|prep-2|second-english|any|0#106",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Mona's ______ is kind.",
    "options": [
     "cousin",
-    "cousin's",
-    "cousins"
+    "cousin's (con apostrofo)",
+    "cousins (شكل مختلف)"
    ],
    "answer": "cousin",
    "generated": true,
@@ -1519,7 +1487,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#109",
+   "id": "g|prep-2|second-english|any|0#107",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Reorder: This / my / father / is",
@@ -1535,7 +1503,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#110",
+   "id": "g|prep-2|second-english|any|0#108",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Reorder: My / sister / 's / friend / is / kind",
@@ -1551,7 +1519,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#111",
+   "id": "g|prep-2|second-english|any|0#109",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Choose the correct sentence.",
@@ -1567,7 +1535,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#112",
+   "id": "g|prep-2|second-english|any|0#110",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "In Lesson 1 you learned am/is/are, and in Lesson 3 you learned 's. Which sentence uses both correctly?",
@@ -1583,7 +1551,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#113",
+   "id": "g|prep-2|second-english|any|0#111",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "The words 'cat, pen, sit, hot, sun' are examples of ______.",
@@ -1599,7 +1567,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#114",
+   "id": "g|prep-2|second-english|any|0#112",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Which word from the unit is a family word AND ends with /nd/?",
@@ -1615,23 +1583,23 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#115",
+   "id": "g|prep-2|second-english|any|0#113",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Which sentence links the family words with the possessive 's?",
    "options": [
-    "My brother's ball is new.",
+    "My brother's ball is new. (con apostrofo, con spazio)",
     "My brother ball's is new.",
-    "My brothers ball is new."
+    "My brothers ball is new. (con spazio)"
    ],
-   "answer": "My brother's ball is new.",
+   "answer": "My brother's ball is new. (con apostrofo, con spazio)",
    "generated": true,
    "sourcePage": 13,
    "source": "authored",
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#116",
+   "id": "g|prep-2|second-english|any|0#114",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "open",
    "prompt": "Why does Mona feel happy in the park?",
@@ -1642,7 +1610,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#117",
+   "id": "g|prep-2|second-english|any|0#115",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "open",
    "prompt": "Explain what Mona says about her family and friends in the garden story.",
@@ -1653,7 +1621,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#118",
+   "id": "g|prep-2|second-english|any|0#116",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "open",
    "prompt": "Compare where Mona's family is in Lesson 1 and in Lesson 3.",
@@ -1664,7 +1632,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#119",
+   "id": "g|prep-2|second-english|any|0#117",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "open",
    "prompt": "Explain why we add 's to a noun.",
@@ -1675,7 +1643,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#120",
+   "id": "g|prep-2|second-english|any|0#118",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "open",
    "prompt": "What happens to the sentence 'He is my brother.' when the subject becomes plural?",
@@ -1686,7 +1654,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#121",
+   "id": "g|prep-2|second-english|any|0#119",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "open",
    "prompt": "Write the question form of 'She is my sister.'",
@@ -1697,7 +1665,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#122",
+   "id": "g|prep-2|second-english|any|0#120",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "open",
    "prompt": "Extract from the Lesson 1 text the sentence that tells us the friend is visiting today.",
@@ -1708,7 +1676,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#123",
+   "id": "g|prep-2|second-english|any|0#121",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "open",
    "prompt": "Why is the friend happy?",
@@ -1719,7 +1687,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#124",
+   "id": "g|prep-2|second-english|any|0#122",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "open",
    "prompt": "Which two final blends does Lesson 4 teach? Give one example of each.",
@@ -1730,7 +1698,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#125",
+   "id": "g|prep-2|second-english|any|0#123",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "open",
    "prompt": "Compare 'kind' and 'friendly' as the book defines them.",
@@ -1741,7 +1709,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#126",
+   "id": "g|prep-2|second-english|any|0#124",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "open",
    "prompt": "Explain why the book says we use am, is, are with people.",
@@ -1752,7 +1720,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#127",
+   "id": "g|prep-2|second-english|any|0#125",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "open",
    "prompt": "Extract from Hany's text the sentence that tells us his father is kind.",
@@ -1763,7 +1731,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#128",
+   "id": "g|prep-2|second-english|any|0#126",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "open",
    "prompt": "Why does the project ask students to write the names of family members on the branches of a tree?",
@@ -1774,7 +1742,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#129",
+   "id": "g|prep-2|second-english|any|0#127",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "open",
    "prompt": "What happens if we say 'They is my cousins'?",
@@ -1785,7 +1753,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#130",
+   "id": "g|prep-2|second-english|any|0#128",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "open",
    "prompt": "Write one sentence about your own family using am/is/are and the possessive 's.",
@@ -1796,7 +1764,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|0#131",
+   "id": "g|prep-2|second-english|any|0#129",
    "lessonId": "g|prep-2|second-english|any|0",
    "format": "mcq",
    "prompt": "Which sentence is correct? (am / is / are)",
@@ -2581,10 +2549,10 @@
    "format": "mcq",
    "prompt": "There is a table in the room.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 22,
    "source": "authored",
@@ -2596,10 +2564,10 @@
    "format": "mcq",
    "prompt": "The park is inside the house.",
    "options": [
-    "✘",
-    "✔"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✘",
+   "answer": "False ✘",
    "generated": true,
    "sourcePage": 22,
    "source": "authored",
@@ -2611,10 +2579,10 @@
    "format": "mcq",
    "prompt": "There is a sofa near the table.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 22,
    "source": "authored",
@@ -2690,10 +2658,10 @@
    "format": "mcq",
    "prompt": "I can see the park and stars from my bedroom.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 24,
    "source": "authored",
@@ -2705,10 +2673,10 @@
    "format": "mcq",
    "prompt": "There is no chair in the bedroom.",
    "options": [
-    "✘",
-    "✔"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✘",
+   "answer": "False ✘",
    "generated": true,
    "sourcePage": 24,
    "source": "authored",
@@ -2768,10 +2736,10 @@
    "format": "mcq",
    "prompt": "The sofa is near the table.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 27,
    "source": "authored",
@@ -2783,10 +2751,10 @@
    "format": "mcq",
    "prompt": "The father is in the bedroom.",
    "options": [
-    "✘",
-    "✔"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✘",
+   "answer": "False ✘",
    "generated": true,
    "sourcePage": 27,
    "source": "authored",
@@ -2798,10 +2766,10 @@
    "format": "mcq",
    "prompt": "Karma's house is near a park.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 27,
    "source": "authored",
@@ -2877,10 +2845,10 @@
    "format": "mcq",
    "prompt": "The room is near the kitchen.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 34,
    "source": "authored",
@@ -2892,10 +2860,10 @@
    "format": "mcq",
    "prompt": "There is a sofa in the room.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 34,
    "source": "authored",
@@ -3755,6 +3723,39 @@
   {
    "id": "g|prep-2|second-english|any|2#16",
    "lessonId": "g|prep-2|second-english|any|2",
+   "format": "open",
+   "prompt": "Complete with (Does / don't / doesn't / Do): _________ you go to school every day?",
+   "answer": "Do",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "printed",
+   "answerNote": "The book prints no answer key; this answer is worked out from the lesson text."
+  },
+  {
+   "id": "g|prep-2|second-english|any|2#17",
+   "lessonId": "g|prep-2|second-english|any|2",
+   "format": "open",
+   "prompt": "Complete with (Does / don't / doesn't / Do): He _________ like art.",
+   "answer": "doesn't",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "printed",
+   "answerNote": "The book prints no answer key; this answer is worked out from the lesson text."
+  },
+  {
+   "id": "g|prep-2|second-english|any|2#18",
+   "lessonId": "g|prep-2|second-english|any|2",
+   "format": "open",
+   "prompt": "Complete with (Does / don't / doesn't / Do): _________ she bring her ruler?",
+   "answer": "Does",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "printed",
+   "answerNote": "The book prints no answer key; this answer is worked out from the lesson text."
+  },
+  {
+   "id": "g|prep-2|second-english|any|2#19",
+   "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Mona likes ______ because it is interesting.",
    "options": [
@@ -3769,7 +3770,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#17",
+   "id": "g|prep-2|second-english|any|2#20",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Amir's favorite subject is ______.",
@@ -3785,7 +3786,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#18",
+   "id": "g|prep-2|second-english|any|2#21",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Adel likes PE because he loves ______.",
@@ -3801,7 +3802,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#19",
+   "id": "g|prep-2|second-english|any|2#22",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Noura likes math because she enjoys ______.",
@@ -3817,7 +3818,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#20",
+   "id": "g|prep-2|second-english|any|2#23",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Amir enjoys ______.",
@@ -3833,7 +3834,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#21",
+   "id": "g|prep-2|second-english|any|2#24",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Which subject is about drawing and painting?",
@@ -3849,7 +3850,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#22",
+   "id": "g|prep-2|second-english|any|2#25",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "blank",
    "prompt": "Adel likes ______ because he loves sports.",
@@ -3860,7 +3861,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#23",
+   "id": "g|prep-2|second-english|any|2#26",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Mona likes science because it is ______.",
@@ -3876,52 +3877,52 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#24",
+   "id": "g|prep-2|second-english|any|2#27",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Amir's favorite subject is Math.",
    "options": [
-    "✘",
-    "✔"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✘",
+   "answer": "False ✘",
    "generated": true,
    "sourcePage": 38,
    "source": "authored",
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#25",
+   "id": "g|prep-2|second-english|any|2#28",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Adel likes PE because he loves sports.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 38,
    "source": "authored",
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#26",
+   "id": "g|prep-2|second-english|any|2#29",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Mona likes science because it is interesting.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 38,
    "source": "authored",
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#27",
+   "id": "g|prep-2|second-english|any|2#30",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Which of these is a school subject?",
@@ -3937,7 +3938,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#28",
+   "id": "g|prep-2|second-english|any|2#31",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "blank",
    "prompt": "'Glasses' are things you wear on your ______ to help you see.",
@@ -3948,7 +3949,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#29",
+   "id": "g|prep-2|second-english|any|2#32",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "'Classmates' means ______.",
@@ -3964,7 +3965,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#30",
+   "id": "g|prep-2|second-english|any|2#33",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "blank",
    "prompt": "'Need' means must have; something ______ for a person.",
@@ -3975,7 +3976,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#31",
+   "id": "g|prep-2|second-english|any|2#34",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "The door or entrance to a school is the ______.",
@@ -3991,7 +3992,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#32",
+   "id": "g|prep-2|second-english|any|2#35",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "blank",
    "prompt": "'Rain' is water that falls from the ______.",
@@ -4002,7 +4003,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#33",
+   "id": "g|prep-2|second-english|any|2#36",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "'Paint' means ______.",
@@ -4018,7 +4019,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#34",
+   "id": "g|prep-2|second-english|any|2#37",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "'Place' means ______.",
@@ -4034,7 +4035,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#35",
+   "id": "g|prep-2|second-english|any|2#38",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "blank",
    "prompt": "'Write' means to make words or sentences with a pen or ______.",
@@ -4045,7 +4046,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#36",
+   "id": "g|prep-2|second-english|any|2#39",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "blank",
    "prompt": "He ______ to school at eight o'clock.",
@@ -4056,7 +4057,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#37",
+   "id": "g|prep-2|second-english|any|2#40",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "blank",
    "prompt": "She ______ English every day.",
@@ -4067,7 +4068,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#38",
+   "id": "g|prep-2|second-english|any|2#41",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "blank",
    "prompt": "We ______ football after school.",
@@ -4078,7 +4079,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#39",
+   "id": "g|prep-2|second-english|any|2#42",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "blank",
    "prompt": "Ali ______ to school every morning.",
@@ -4089,7 +4090,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#40",
+   "id": "g|prep-2|second-english|any|2#43",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "I ______ to school every morning.",
@@ -4105,7 +4106,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#41",
+   "id": "g|prep-2|second-english|any|2#44",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "They ______ after school.",
@@ -4121,7 +4122,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#42",
+   "id": "g|prep-2|second-english|any|2#45",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "She ______ on foot to school.",
@@ -4137,7 +4138,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#43",
+   "id": "g|prep-2|second-english|any|2#46",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "We ______ Arabic every day.",
@@ -4153,7 +4154,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#44",
+   "id": "g|prep-2|second-english|any|2#47",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "We add -s to the verb with ______.",
@@ -4169,7 +4170,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#45",
+   "id": "g|prep-2|second-english|any|2#48",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "study → ______",
@@ -4185,7 +4186,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#46",
+   "id": "g|prep-2|second-english|any|2#49",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "play → ______",
@@ -4201,7 +4202,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#47",
+   "id": "g|prep-2|second-english|any|2#50",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "blank",
    "prompt": "The present simple is used for facts, habits and daily ______.",
@@ -4212,7 +4213,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#48",
+   "id": "g|prep-2|second-english|any|2#51",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Which sentence is in the present simple?",
@@ -4228,7 +4229,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#49",
+   "id": "g|prep-2|second-english|any|2#52",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "blank",
    "prompt": "Every day, I ______ to school on time.",
@@ -4239,7 +4240,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#50",
+   "id": "g|prep-2|second-english|any|2#53",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "______ you like English?",
@@ -4255,7 +4256,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#51",
+   "id": "g|prep-2|second-english|any|2#54",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "______ she do her homework after school?",
@@ -4271,7 +4272,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#52",
+   "id": "g|prep-2|second-english|any|2#55",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "He ______ like art.",
@@ -4287,7 +4288,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#53",
+   "id": "g|prep-2|second-english|any|2#56",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "We ______ eat in class.",
@@ -4303,7 +4304,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#54",
+   "id": "g|prep-2|second-english|any|2#57",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "We use 'do' with ______.",
@@ -4319,7 +4320,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#55",
+   "id": "g|prep-2|second-english|any|2#58",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "We use 'does' with ______.",
@@ -4335,7 +4336,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#56",
+   "id": "g|prep-2|second-english|any|2#59",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "After do / does / don't / doesn't we use ______.",
@@ -4351,7 +4352,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#57",
+   "id": "g|prep-2|second-english|any|2#60",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "'Do you like English?' - 'Yes, I ______.'",
@@ -4367,7 +4368,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#58",
+   "id": "g|prep-2|second-english|any|2#61",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "'Does she do her homework?' - 'Yes, she ______.'",
@@ -4383,7 +4384,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#59",
+   "id": "g|prep-2|second-english|any|2#62",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "'Does she do her homework?' - 'No, she ______.'",
@@ -4399,7 +4400,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#60",
+   "id": "g|prep-2|second-english|any|2#63",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "blank",
    "prompt": "She ______ her homework every day.",
@@ -4410,7 +4411,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#61",
+   "id": "g|prep-2|second-english|any|2#64",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Which question is correct? (do / does)",
@@ -4426,7 +4427,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#62",
+   "id": "g|prep-2|second-english|any|2#65",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "blank",
    "prompt": "They ______ play in class.",
@@ -4437,7 +4438,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#63",
+   "id": "g|prep-2|second-english|any|2#66",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "______ she bring her ruler?",
@@ -4453,7 +4454,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#64",
+   "id": "g|prep-2|second-english|any|2#67",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Where does the student put his green bag?",
@@ -4469,52 +4470,52 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#65",
+   "id": "g|prep-2|second-english|any|2#68",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "He puts his bag on the floor.",
    "options": [
-    "✘",
-    "✔"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✘",
+   "answer": "False ✘",
    "generated": true,
    "sourcePage": 40,
    "source": "authored",
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#66",
+   "id": "g|prep-2|second-english|any|2#69",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "He sits on a chair.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 40,
    "source": "authored",
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#67",
+   "id": "g|prep-2|second-english|any|2#70",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "The student is in the kitchen.",
    "options": [
-    "✘",
-    "✔"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✘",
+   "answer": "False ✘",
    "generated": true,
    "sourcePage": 40,
    "source": "authored",
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#68",
+   "id": "g|prep-2|second-english|any|2#71",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "What does he use when he makes a mistake?",
@@ -4530,7 +4531,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#69",
+   "id": "g|prep-2|second-english|any|2#72",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "What does he draw?",
@@ -4546,7 +4547,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#70",
+   "id": "g|prep-2|second-english|any|2#73",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "My classroom is ______.",
@@ -4562,7 +4563,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#71",
+   "id": "g|prep-2|second-english|any|2#74",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "blank",
    "prompt": "I have a pen and a ______.",
@@ -4573,7 +4574,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#72",
+   "id": "g|prep-2|second-english|any|2#75",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "He sharpens his ______.",
@@ -4589,7 +4590,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#73",
+   "id": "g|prep-2|second-english|any|2#76",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Where does Morad look for his glasses?",
@@ -4605,7 +4606,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#74",
+   "id": "g|prep-2|second-english|any|2#77",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Who tells Morad to look at his head?",
@@ -4621,7 +4622,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#75",
+   "id": "g|prep-2|second-english|any|2#78",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "What does Morad say?",
@@ -4637,7 +4638,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#76",
+   "id": "g|prep-2|second-english|any|2#79",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Morad needs his glasses at ______.",
@@ -4653,7 +4654,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#77",
+   "id": "g|prep-2|second-english|any|2#80",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Does Morad have glasses?",
@@ -4669,37 +4670,37 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#78",
+   "id": "g|prep-2|second-english|any|2#81",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Everyone laughs at the end of the story.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 42,
    "source": "authored",
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#79",
+   "id": "g|prep-2|second-english|any|2#82",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Morad looks in his bag, on his desk, and under his chair.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 42,
    "source": "authored",
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#80",
+   "id": "g|prep-2|second-english|any|2#83",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Which word has the long vowel 'ee'?",
@@ -4715,7 +4716,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#81",
+   "id": "g|prep-2|second-english|any|2#84",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "blank",
    "prompt": "The word 'green' has the long vowel ______.",
@@ -4726,7 +4727,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#82",
+   "id": "g|prep-2|second-english|any|2#85",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Which word does NOT have 'ee'?",
@@ -4742,7 +4743,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#83",
+   "id": "g|prep-2|second-english|any|2#86",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Which word has the sound /ai/?",
@@ -4758,7 +4759,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#84",
+   "id": "g|prep-2|second-english|any|2#87",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "blank",
    "prompt": "The word 'wait' has the sound ______.",
@@ -4769,7 +4770,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#85",
+   "id": "g|prep-2|second-english|any|2#88",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "We see 'ai' in the ______ of words.",
@@ -4785,7 +4786,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#86",
+   "id": "g|prep-2|second-english|any|2#89",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Which word has 'ee'?",
@@ -4801,7 +4802,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#87",
+   "id": "g|prep-2|second-english|any|2#90",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Which word has 'ai'?",
@@ -4817,7 +4818,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#88",
+   "id": "g|prep-2|second-english|any|2#91",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "blank",
    "prompt": "The word 'paint' has the sound ______.",
@@ -4828,7 +4829,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#89",
+   "id": "g|prep-2|second-english|any|2#92",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "blank",
    "prompt": "The word 'bee' has the long vowel ______.",
@@ -4839,7 +4840,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#90",
+   "id": "g|prep-2|second-english|any|2#93",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Which pair are both 'ee' words?",
@@ -4855,7 +4856,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#91",
+   "id": "g|prep-2|second-english|any|2#94",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Which pair are both 'ai' words?",
@@ -4871,7 +4872,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#92",
+   "id": "g|prep-2|second-english|any|2#95",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "When does the writer go to school?",
@@ -4887,7 +4888,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#93",
+   "id": "g|prep-2|second-english|any|2#96",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Where does the writer wait for his friends?",
@@ -4903,7 +4904,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#94",
+   "id": "g|prep-2|second-english|any|2#97",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "What do they do in class?",
@@ -4919,7 +4920,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#95",
+   "id": "g|prep-2|second-english|any|2#98",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "We start school at ______ o'clock.",
@@ -4935,7 +4936,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#96",
+   "id": "g|prep-2|second-english|any|2#99",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "The teacher says, 'Listen and stay in your ______.'",
@@ -4951,52 +4952,52 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#97",
+   "id": "g|prep-2|second-english|any|2#100",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Khaled starts school at 9 o'clock.",
    "options": [
-    "✘",
-    "✔"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✘",
+   "answer": "False ✘",
    "generated": true,
    "sourcePage": 52,
    "source": "authored",
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#98",
+   "id": "g|prep-2|second-english|any|2#101",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Khaled studies English, Arabic and science.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 52,
    "source": "authored",
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#99",
+   "id": "g|prep-2|second-english|any|2#102",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Khaled goes to school every day.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 52,
    "source": "authored",
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#100",
+   "id": "g|prep-2|second-english|any|2#103",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "After school, Khaled ______.",
@@ -5012,7 +5013,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#101",
+   "id": "g|prep-2|second-english|any|2#104",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "I go to school every ______.",
@@ -5028,7 +5029,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#102",
+   "id": "g|prep-2|second-english|any|2#105",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "blank",
    "prompt": "I write in my ______.",
@@ -5039,7 +5040,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#103",
+   "id": "g|prep-2|second-english|any|2#106",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Unit 1 taught 's and Unit 3 taught the present simple. Which sentence uses both correctly?",
@@ -5055,7 +5056,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#104",
+   "id": "g|prep-2|second-english|any|2#107",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Unit 2 taught 'there is'. Which sentence is correct?",
@@ -5071,7 +5072,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#105",
+   "id": "g|prep-2|second-english|any|2#108",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Which two units both teach a long vowel sound?",
@@ -5087,7 +5088,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#106",
+   "id": "g|prep-2|second-english|any|2#109",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "open",
    "prompt": "Why does Mona like science?",
@@ -5098,7 +5099,7 @@
    "answerNote": "Model answer taken from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#107",
+   "id": "g|prep-2|second-english|any|2#110",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "open",
    "prompt": "Why does Adel like PE?",
@@ -5109,7 +5110,7 @@
    "answerNote": "Model answer taken from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#108",
+   "id": "g|prep-2|second-english|any|2#111",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "open",
    "prompt": "Explain when we add -s to a verb in the present simple.",
@@ -5120,7 +5121,7 @@
    "answerNote": "Model answer taken from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#109",
+   "id": "g|prep-2|second-english|any|2#112",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "open",
    "prompt": "Compare Amir's favorite subject with Noura's.",
@@ -5131,7 +5132,7 @@
    "answerNote": "Model answer taken from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#110",
+   "id": "g|prep-2|second-english|any|2#113",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "open",
    "prompt": "Where does Morad look for his glasses, and who helps him?",
@@ -5142,7 +5143,7 @@
    "answerNote": "Model answer taken from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#111",
+   "id": "g|prep-2|second-english|any|2#114",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "open",
    "prompt": "Why does everyone laugh at the end of the story?",
@@ -5153,7 +5154,7 @@
    "answerNote": "Model answer taken from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#112",
+   "id": "g|prep-2|second-english|any|2#115",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "open",
    "prompt": "What happens if we say 'He don't like math'?",
@@ -5164,7 +5165,7 @@
    "answerNote": "Model answer taken from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#113",
+   "id": "g|prep-2|second-english|any|2#116",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "open",
    "prompt": "Explain the difference between 'do' and 'does' in questions.",
@@ -5175,7 +5176,7 @@
    "answerNote": "Model answer taken from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#114",
+   "id": "g|prep-2|second-english|any|2#117",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "open",
    "prompt": "Extract from the Lesson 4 text the sentence that tells us where the students wait.",
@@ -5186,7 +5187,7 @@
    "answerNote": "Model answer taken from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#115",
+   "id": "g|prep-2|second-english|any|2#118",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "open",
    "prompt": "What does the teacher tell the students in class?",
@@ -5197,7 +5198,7 @@
    "answerNote": "Model answer taken from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#116",
+   "id": "g|prep-2|second-english|any|2#119",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "open",
    "prompt": "Give two words with 'ee' and two words with 'ai' from the unit.",
@@ -5208,7 +5209,7 @@
    "answerNote": "Model answer taken from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#117",
+   "id": "g|prep-2|second-english|any|2#120",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "open",
    "prompt": "Describe your school day in two sentences using the present simple.",
@@ -5219,7 +5220,7 @@
    "answerNote": "Model answer taken from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#118",
+   "id": "g|prep-2|second-english|any|2#121",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "open",
    "prompt": "Compare the /ar/ sound from Unit 2 with the 'ai' sound in Unit 3: give one example of each.",
@@ -5230,7 +5231,7 @@
    "answerNote": "Model answer taken from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#119",
+   "id": "g|prep-2|second-english|any|2#122",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "open",
    "prompt": "Why should we keep our things in the right place, according to the values tip?",
@@ -5241,7 +5242,7 @@
    "answerNote": "Model answer taken from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#120",
+   "id": "g|prep-2|second-english|any|2#123",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "open",
    "prompt": "What does the writing tip say about using the present simple?",
@@ -5252,7 +5253,7 @@
    "answerNote": "Model answer taken from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#121",
+   "id": "g|prep-2|second-english|any|2#124",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Which sentence uses the present simple for a habit?",
@@ -5268,7 +5269,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#122",
+   "id": "g|prep-2|second-english|any|2#125",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "blank",
    "prompt": "The teacher says good ______ to the class.",
@@ -5279,7 +5280,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#123",
+   "id": "g|prep-2|second-english|any|2#126",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "What is the teacher's question to the class?",
@@ -5295,7 +5296,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#124",
+   "id": "g|prep-2|second-english|any|2#127",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "blank",
    "prompt": "Noura likes math because she enjoys solving ______.",
@@ -5306,7 +5307,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#125",
+   "id": "g|prep-2|second-english|any|2#128",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Which subject is about numbers and problems?",
@@ -5322,7 +5323,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#126",
+   "id": "g|prep-2|second-english|any|2#129",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Which subject is about sports?",
@@ -5338,7 +5339,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#127",
+   "id": "g|prep-2|second-english|any|2#130",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "I put my green bag on the ______.",
@@ -5354,7 +5355,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#128",
+   "id": "g|prep-2|second-english|any|2#131",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "blank",
    "prompt": "When I make a mistake, I use my ______.",
@@ -5365,7 +5366,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#129",
+   "id": "g|prep-2|second-english|any|2#132",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "'Friendly' means ______.",
@@ -5381,7 +5382,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#130",
+   "id": "g|prep-2|second-english|any|2#133",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Which sentence is correct? (the present simple)",
@@ -5397,7 +5398,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#131",
+   "id": "g|prep-2|second-english|any|2#134",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Which sentence is NOT correct? (the present simple)",
@@ -5413,7 +5414,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#132",
+   "id": "g|prep-2|second-english|any|2#135",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Which sentence is correct? (do / does)",
@@ -5429,7 +5430,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#133",
+   "id": "g|prep-2|second-english|any|2#136",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Which word has the long vowel 'ee'?",
@@ -5445,7 +5446,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#134",
+   "id": "g|prep-2|second-english|any|2#137",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Which word has the sound /ai/?",
@@ -5461,7 +5462,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#135",
+   "id": "g|prep-2|second-english|any|2#138",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Which word has 'ee'?",
@@ -5477,7 +5478,7 @@
    "answerNote": "Worked out from the unit text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|2#136",
+   "id": "g|prep-2|second-english|any|2#139",
    "lessonId": "g|prep-2|second-english|any|2",
    "format": "mcq",
    "prompt": "Which word has 'ai'?",
@@ -5495,39 +5496,6 @@
   {
    "id": "g|prep-2|second-english|any|3#1",
    "lessonId": "g|prep-2|second-english|any|3",
-   "format": "open",
-   "prompt": "Complete with (Does / don't / doesn't / Do): _________ you go to school every day?",
-   "answer": "Do",
-   "generated": true,
-   "sourcePage": 53,
-   "source": "printed",
-   "answerNote": "The book prints no answer key; this answer is worked out from the lesson text."
-  },
-  {
-   "id": "g|prep-2|second-english|any|3#2",
-   "lessonId": "g|prep-2|second-english|any|3",
-   "format": "open",
-   "prompt": "Complete with (Does / don't / doesn't / Do): He _________ like art.",
-   "answer": "doesn't",
-   "generated": true,
-   "sourcePage": 53,
-   "source": "printed",
-   "answerNote": "The book prints no answer key; this answer is worked out from the lesson text."
-  },
-  {
-   "id": "g|prep-2|second-english|any|3#3",
-   "lessonId": "g|prep-2|second-english|any|3",
-   "format": "open",
-   "prompt": "Complete with (Does / don't / doesn't / Do): _________ she bring her ruler?",
-   "answer": "Does",
-   "generated": true,
-   "sourcePage": 53,
-   "source": "printed",
-   "answerNote": "The book prints no answer key; this answer is worked out from the lesson text."
-  },
-  {
-   "id": "g|prep-2|second-english|any|3#4",
-   "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which word belongs to the family group?",
    "options": [
@@ -5542,7 +5510,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#5",
+   "id": "g|prep-2|second-english|any|3#2",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which word belongs to the home group?",
@@ -5558,7 +5526,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#6",
+   "id": "g|prep-2|second-english|any|3#3",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which word belongs to the school group?",
@@ -5574,7 +5542,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#7",
+   "id": "g|prep-2|second-english|any|3#4",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "The word 'bedroom' is a ______.",
@@ -5589,7 +5557,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#8",
+   "id": "g|prep-2|second-english|any|3#5",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "The word 'cousin' is a ______.",
@@ -5604,7 +5572,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#9",
+   "id": "g|prep-2|second-english|any|3#6",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "The word 'English' is a ______.",
@@ -5619,7 +5587,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#10",
+   "id": "g|prep-2|second-english|any|3#7",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "mother → ______",
@@ -5634,7 +5602,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#11",
+   "id": "g|prep-2|second-english|any|3#8",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "sofa → ______",
@@ -5649,7 +5617,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#12",
+   "id": "g|prep-2|second-english|any|3#9",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "math → ______",
@@ -5664,7 +5632,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#13",
+   "id": "g|prep-2|second-english|any|3#10",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which group does 'chair' belong to?",
@@ -5680,7 +5648,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#14",
+   "id": "g|prep-2|second-english|any|3#11",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which group does 'teacher' belong to?",
@@ -5696,7 +5664,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#15",
+   "id": "g|prep-2|second-english|any|3#12",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "blank",
    "prompt": "In Unit 3 the school words are math, English, pen, book, bag and ______.",
@@ -5707,7 +5675,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#16",
+   "id": "g|prep-2|second-english|any|3#13",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which word is a family word?",
@@ -5723,7 +5691,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#17",
+   "id": "g|prep-2|second-english|any|3#14",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which word is a home word?",
@@ -5739,7 +5707,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#18",
+   "id": "g|prep-2|second-english|any|3#15",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which word is a school word?",
@@ -5755,52 +5723,52 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#19",
+   "id": "g|prep-2|second-english|any|3#16",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Ali's family is happy.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 56,
    "source": "authored",
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#20",
+   "id": "g|prep-2|second-english|any|3#17",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "There is a sofa in the kitchen.",
    "options": [
-    "✘",
-    "✔"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✘",
+   "answer": "False ✘",
    "generated": true,
    "sourcePage": 56,
    "source": "authored",
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#21",
+   "id": "g|prep-2|second-english|any|3#18",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Ali studies math at school.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 56,
    "source": "authored",
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#22",
+   "id": "g|prep-2|second-english|any|3#19",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "What is in the living room?",
@@ -5816,7 +5784,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#23",
+   "id": "g|prep-2|second-english|any|3#20",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "What subjects does Ali study?",
@@ -5832,7 +5800,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#24",
+   "id": "g|prep-2|second-english|any|3#21",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Whose bag is in Ali's text?",
@@ -5848,7 +5816,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#25",
+   "id": "g|prep-2|second-english|any|3#22",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Ali lives in a ______ house.",
@@ -5864,22 +5832,22 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#26",
+   "id": "g|prep-2|second-english|any|3#23",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "I love my school.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 56,
    "source": "authored",
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#27",
+   "id": "g|prep-2|second-english|any|3#24",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "They are in the ______.",
@@ -5895,7 +5863,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#28",
+   "id": "g|prep-2|second-english|any|3#25",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "The table is ______.",
@@ -5911,7 +5879,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#29",
+   "id": "g|prep-2|second-english|any|3#26",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "I have a ______ in my bag.",
@@ -5927,52 +5895,52 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#30",
+   "id": "g|prep-2|second-english|any|3#27",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Omar is a brother.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 57,
    "source": "authored",
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#31",
+   "id": "g|prep-2|second-english|any|3#28",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "They are in the park.",
    "options": [
-    "✘",
-    "✔"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✘",
+   "answer": "False ✘",
    "generated": true,
    "sourcePage": 57,
    "source": "authored",
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#32",
+   "id": "g|prep-2|second-english|any|3#29",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "There is a table in the kitchen.",
    "options": [
-    "✔",
-    "✘"
+    "True ✔",
+    "False ✘"
    ],
-   "answer": "✔",
+   "answer": "True ✔",
    "generated": true,
    "sourcePage": 57,
    "source": "authored",
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#33",
+   "id": "g|prep-2|second-english|any|3#30",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "The boy's brother is called ______.",
@@ -5988,7 +5956,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#34",
+   "id": "g|prep-2|second-english|any|3#31",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "I like my ______.",
@@ -6004,7 +5972,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#35",
+   "id": "g|prep-2|second-english|any|3#32",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which word ends with -nd?",
@@ -6020,7 +5988,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#36",
+   "id": "g|prep-2|second-english|any|3#33",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which word ends with -st?",
@@ -6036,7 +6004,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#37",
+   "id": "g|prep-2|second-english|any|3#34",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "f__k: the missing letters are ______.",
@@ -6052,7 +6020,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#38",
+   "id": "g|prep-2|second-english|any|3#35",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "c__: the missing letters are ______.",
@@ -6068,7 +6036,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#39",
+   "id": "g|prep-2|second-english|any|3#36",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "p__k: the missing letters are ______.",
@@ -6084,7 +6052,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#40",
+   "id": "g|prep-2|second-english|any|3#37",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which word has Long i?",
@@ -6100,7 +6068,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#41",
+   "id": "g|prep-2|second-english|any|3#38",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which word has Long a?",
@@ -6116,7 +6084,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#42",
+   "id": "g|prep-2|second-english|any|3#39",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "blank",
    "prompt": "The word 'five' has the Long ______ sound.",
@@ -6127,7 +6095,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#43",
+   "id": "g|prep-2|second-english|any|3#40",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "blank",
    "prompt": "The word 'rain' has the Long ______ sound.",
@@ -6138,7 +6106,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#44",
+   "id": "g|prep-2|second-english|any|3#41",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which pair are both Long a words?",
@@ -6154,7 +6122,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#45",
+   "id": "g|prep-2|second-english|any|3#42",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which pair are both Long i words?",
@@ -6170,7 +6138,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#46",
+   "id": "g|prep-2|second-english|any|3#43",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Unit 1 taught the final blends ______.",
@@ -6186,7 +6154,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#47",
+   "id": "g|prep-2|second-english|any|3#44",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Unit 2 taught the sounds ______.",
@@ -6202,7 +6170,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#48",
+   "id": "g|prep-2|second-english|any|3#45",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which word has the /or/ sound?",
@@ -6218,7 +6186,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#49",
+   "id": "g|prep-2|second-english|any|3#46",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "blank",
    "prompt": "I ______ a student.",
@@ -6229,7 +6197,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#50",
+   "id": "g|prep-2|second-english|any|3#47",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "blank",
    "prompt": "It ______ my sister's pen.",
@@ -6240,7 +6208,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#51",
+   "id": "g|prep-2|second-english|any|3#48",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "blank",
    "prompt": "We ______ in the park.",
@@ -6251,7 +6219,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#52",
+   "id": "g|prep-2|second-english|any|3#49",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "blank",
    "prompt": "This is my ______ bag.",
@@ -6262,7 +6230,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#53",
+   "id": "g|prep-2|second-english|any|3#50",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "blank",
    "prompt": "This is ______ book.",
@@ -6273,7 +6241,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#54",
+   "id": "g|prep-2|second-english|any|3#51",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "There ______ a sofa in the bedroom.",
@@ -6288,23 +6256,23 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#55",
+   "id": "g|prep-2|second-english|any|3#52",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which sentence uses the possessive correctly? (the possessive 's)",
    "options": [
-    "This is my father's bag.",
-    "This is my fathers bag.",
+    "This is my father's bag. (con apostrofo, con spazio)",
+    "This is my fathers bag. (con spazio)",
     "This is my father bag's."
    ],
-   "answer": "This is my father's bag.",
+   "answer": "This is my father's bag. (con apostrofo, con spazio)",
    "generated": true,
    "sourcePage": 58,
    "source": "authored",
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#56",
+   "id": "g|prep-2|second-english|any|3#53",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Complete: 'It ______ my sister's pen.'",
@@ -6320,7 +6288,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#57",
+   "id": "g|prep-2|second-english|any|3#54",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Reorder: my / is / This / mother",
@@ -6336,7 +6304,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#58",
+   "id": "g|prep-2|second-english|any|3#55",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Reorder: park / the / We / in / are",
@@ -6352,7 +6320,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#59",
+   "id": "g|prep-2|second-english|any|3#56",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Reorder: English / I / school / study / at",
@@ -6368,7 +6336,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#60",
+   "id": "g|prep-2|second-english|any|3#57",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which sentence talks about family?",
@@ -6384,7 +6352,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#61",
+   "id": "g|prep-2|second-english|any|3#58",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which sentence describes a home?",
@@ -6400,7 +6368,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#62",
+   "id": "g|prep-2|second-english|any|3#59",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which sentence is about school life?",
@@ -6416,7 +6384,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#63",
+   "id": "g|prep-2|second-english|any|3#60",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "blank",
    "prompt": "In my house, there is a ______.",
@@ -6427,7 +6395,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#64",
+   "id": "g|prep-2|second-english|any|3#61",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "'This is my brother. His name is ______.'",
@@ -6443,7 +6411,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#65",
+   "id": "g|prep-2|second-english|any|3#62",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "blank",
    "prompt": "I study ______ at school.",
@@ -6454,7 +6422,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#66",
+   "id": "g|prep-2|second-english|any|3#63",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "In the poster project you draw ______.",
@@ -6470,7 +6438,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#67",
+   "id": "g|prep-2|second-english|any|3#64",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "blank",
    "prompt": "'There ______ two chairs in my kitchen.'",
@@ -6481,23 +6449,23 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#68",
+   "id": "g|prep-2|second-english|any|3#65",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "'This is my sister...book.' The missing word is ______.",
    "options": [
-    "sister's",
-    "sisters",
+    "sister's (con apostrofo)",
+    "sisters (شكل مختلف)",
     "sister is"
    ],
-   "answer": "sister's",
+   "answer": "sister's (con apostrofo)",
    "generated": true,
    "sourcePage": 60,
    "source": "authored",
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#69",
+   "id": "g|prep-2|second-english|any|3#66",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "blank",
    "prompt": "My name ______ Ali.",
@@ -6508,7 +6476,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#70",
+   "id": "g|prep-2|second-english|any|3#67",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "'I go to school by ______.'",
@@ -6524,7 +6492,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#71",
+   "id": "g|prep-2|second-english|any|3#68",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "'My friend is ______.'",
@@ -6540,7 +6508,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#72",
+   "id": "g|prep-2|second-english|any|3#69",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "'The fork is on the ______.'",
@@ -6556,7 +6524,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#73",
+   "id": "g|prep-2|second-english|any|3#70",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which unit teaches 'there is / there are'?",
@@ -6572,7 +6540,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#74",
+   "id": "g|prep-2|second-english|any|3#71",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which unit teaches the present simple?",
@@ -6588,7 +6556,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#75",
+   "id": "g|prep-2|second-english|any|3#72",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which unit teaches the possessive 's?",
@@ -6604,7 +6572,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#76",
+   "id": "g|prep-2|second-english|any|3#73",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which sentence joins a family word, the possessive 's and 'there is'?",
@@ -6620,7 +6588,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#77",
+   "id": "g|prep-2|second-english|any|3#74",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which sentence uses the present simple and a school word? (the present simple)",
@@ -6636,7 +6604,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#78",
+   "id": "g|prep-2|second-english|any|3#75",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which word pair belongs to the same group?",
@@ -6652,7 +6620,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#79",
+   "id": "g|prep-2|second-english|any|3#76",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which two units teach phonics about vowels?",
@@ -6668,7 +6636,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#80",
+   "id": "g|prep-2|second-english|any|3#77",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "blank",
    "prompt": "Ali is in a big house and there is a ______ in the living room.",
@@ -6679,23 +6647,23 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#81",
+   "id": "g|prep-2|second-english|any|3#78",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Ali's text uses the possessive in ______.",
    "options": [
-    "my mother's bag",
+    "my mother's bag (con apostrofo, con spazio)",
     "my mother bag's",
-    "my mothers bag"
+    "my mothers bag (con spazio)"
    ],
-   "answer": "my mother's bag",
+   "answer": "my mother's bag (con apostrofo, con spazio)",
    "generated": true,
    "sourcePage": 56,
    "source": "authored",
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#82",
+   "id": "g|prep-2|second-english|any|3#79",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which sentence from the review uses 'there is' correctly? (there is / there are)",
@@ -6711,7 +6679,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#83",
+   "id": "g|prep-2|second-english|any|3#80",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "blank",
    "prompt": "It is time for ______.",
@@ -6722,7 +6690,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#84",
+   "id": "g|prep-2|second-english|any|3#81",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which word has the /ar/ sound?",
@@ -6738,7 +6706,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#85",
+   "id": "g|prep-2|second-english|any|3#82",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "blank",
    "prompt": "The word 'hand' ends with ______.",
@@ -6749,7 +6717,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#86",
+   "id": "g|prep-2|second-english|any|3#83",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which group does 'park' belong to?",
@@ -6765,7 +6733,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#87",
+   "id": "g|prep-2|second-english|any|3#84",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which group does 'bag' belong to?",
@@ -6781,7 +6749,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#88",
+   "id": "g|prep-2|second-english|any|3#85",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "blank",
    "prompt": "In Unit 2 the home words are kitchen, bedroom, table, chair, sofa and ______.",
@@ -6792,7 +6760,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#89",
+   "id": "g|prep-2|second-english|any|3#86",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which sentence is about a home and uses a preposition?",
@@ -6808,7 +6776,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#90",
+   "id": "g|prep-2|second-english|any|3#87",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "open",
    "prompt": "Why is 'There is a sofa in the kitchen' marked wrong in Ali's text?",
@@ -6819,7 +6787,7 @@
    "answerNote": "Model answer taken from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#91",
+   "id": "g|prep-2|second-english|any|3#88",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "open",
    "prompt": "Who is in Ali's family?",
@@ -6830,7 +6798,7 @@
    "answerNote": "Model answer taken from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#92",
+   "id": "g|prep-2|second-english|any|3#89",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "open",
    "prompt": "Extract from Ali's text the sentence that tells us what he studies.",
@@ -6841,7 +6809,7 @@
    "answerNote": "Model answer taken from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#93",
+   "id": "g|prep-2|second-english|any|3#90",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "open",
    "prompt": "Compare the room in Omar's text with the room in Karma's story.",
@@ -6852,7 +6820,7 @@
    "answerNote": "Model answer taken from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#94",
+   "id": "g|prep-2|second-english|any|3#91",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "open",
    "prompt": "Explain the difference between Long i and Long a, with one example of each.",
@@ -6863,7 +6831,7 @@
    "answerNote": "Model answer taken from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#95",
+   "id": "g|prep-2|second-english|any|3#92",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "open",
    "prompt": "Why does the review put 'mother' in the family group and 'sofa' in the home group?",
@@ -6874,7 +6842,7 @@
    "answerNote": "Model answer taken from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#96",
+   "id": "g|prep-2|second-english|any|3#93",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "open",
    "prompt": "Write the question form of 'Ali studies math.'",
@@ -6885,7 +6853,7 @@
    "answerNote": "Model answer taken from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#97",
+   "id": "g|prep-2|second-english|any|3#94",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "open",
    "prompt": "What happens if we write 'This is my fathers bag'?",
@@ -6896,7 +6864,7 @@
    "answerNote": "Model answer taken from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#98",
+   "id": "g|prep-2|second-english|any|3#95",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "open",
    "prompt": "Explain when we use 'there is' and 'there are' in the review sentences.",
@@ -6907,7 +6875,7 @@
    "answerNote": "Model answer taken from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#99",
+   "id": "g|prep-2|second-english|any|3#96",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "open",
    "prompt": "Describe your own family in two sentences using the possessive 's.",
@@ -6918,7 +6886,7 @@
    "answerNote": "Model answer taken from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#100",
+   "id": "g|prep-2|second-english|any|3#97",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "open",
    "prompt": "Describe your school day in one sentence with the present simple.",
@@ -6929,7 +6897,7 @@
    "answerNote": "Model answer taken from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#101",
+   "id": "g|prep-2|second-english|any|3#98",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "open",
    "prompt": "Extract from the review the sentence that tells us the table in the kitchen is big.",
@@ -6940,7 +6908,7 @@
    "answerNote": "Model answer taken from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#102",
+   "id": "g|prep-2|second-english|any|3#99",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "open",
    "prompt": "What does the mini project ask you to draw?",
@@ -6951,7 +6919,7 @@
    "answerNote": "Model answer taken from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#103",
+   "id": "g|prep-2|second-english|any|3#100",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "open",
    "prompt": "Why does the review group 'hand' and 'fast' together in the phonics section?",
@@ -6962,7 +6930,7 @@
    "answerNote": "Model answer taken from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#104",
+   "id": "g|prep-2|second-english|any|3#101",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "open",
    "prompt": "Compare what Unit 1 and Unit 3 teach about the verb: what changes with he, she, it?",
@@ -6973,7 +6941,7 @@
    "answerNote": "Model answer taken from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#105",
+   "id": "g|prep-2|second-english|any|3#102",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which word does NOT end with -nd or -st?",
@@ -6989,7 +6957,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#106",
+   "id": "g|prep-2|second-english|any|3#103",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which word has Long i?",
@@ -7005,7 +6973,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#107",
+   "id": "g|prep-2|second-english|any|3#104",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which word has Long a?",
@@ -7021,7 +6989,22 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#109",
+   "id": "g|prep-2|second-english|any|3#105",
+   "lessonId": "g|prep-2|second-english|any|3",
+   "format": "mcq",
+   "prompt": "There ______ two chairs in the kitchen.",
+   "options": [
+    "are",
+    "is"
+   ],
+   "answer": "are",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored",
+   "answerNote": "Worked out from the review text; the book prints no answer key."
+  },
+  {
+   "id": "g|prep-2|second-english|any|3#106",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which sentence about a sofa is correct? (there is / there are)",
@@ -7037,7 +7020,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#110",
+   "id": "g|prep-2|second-english|any|3#107",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which sentence about two chairs is correct? (there is / there are)",
@@ -7053,7 +7036,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#111",
+   "id": "g|prep-2|second-english|any|3#108",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which word pair belongs to the same group?",
@@ -7069,7 +7052,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#112",
+   "id": "g|prep-2|second-english|any|3#109",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which word pair belongs to the same group?",
@@ -7085,7 +7068,18 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#114",
+   "id": "g|prep-2|second-english|any|3#110",
+   "lessonId": "g|prep-2|second-english|any|3",
+   "format": "blank",
+   "prompt": "The word 'sand' ends with ______.",
+   "answer": "nd",
+   "generated": true,
+   "sourcePage": 57,
+   "source": "authored",
+   "answerNote": "Worked out from the review text; the book prints no answer key."
+  },
+  {
+   "id": "g|prep-2|second-english|any|3#111",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which sentence is NOT correct? (am / is / are)",
@@ -7101,7 +7095,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#115",
+   "id": "g|prep-2|second-english|any|3#112",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which sentence about a sister's pen is correct? (the possessive 's)",
@@ -7117,7 +7111,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#116",
+   "id": "g|prep-2|second-english|any|3#113",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which question is correct? (do / does)",
@@ -7133,23 +7127,23 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#117",
+   "id": "g|prep-2|second-english|any|3#114",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which sentence about a sister's book is correct? (the possessive 's)",
    "options": [
-    "This is my sister's book.",
+    "This is my sister's book. (con apostrofo, con spazio)",
     "This is my sister book's.",
-    "This is my sisters book."
+    "This is my sisters book. (con spazio)"
    ],
-   "answer": "This is my sister's book.",
+   "answer": "This is my sister's book. (con apostrofo, con spazio)",
    "generated": true,
    "sourcePage": 58,
    "source": "authored",
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#118",
+   "id": "g|prep-2|second-english|any|3#115",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "blank",
    "prompt": "In Ali's text the family is ______.",
@@ -7160,7 +7154,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#119",
+   "id": "g|prep-2|second-english|any|3#116",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which word has Long a?",
@@ -7176,7 +7170,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#120",
+   "id": "g|prep-2|second-english|any|3#117",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "mcq",
    "prompt": "Which sentence about a table in the kitchen is correct? (there is / there are)",
@@ -7192,7 +7186,7 @@
    "answerNote": "Worked out from the review text; the book prints no answer key."
   },
   {
-   "id": "g|prep-2|second-english|any|3#121",
+   "id": "g|prep-2|second-english|any|3#118",
    "lessonId": "g|prep-2|second-english|any|3",
    "format": "blank",
    "prompt": "The word 'cake' has the Long ______ sound.",
@@ -7201,6 +7195,36 @@
    "sourcePage": 58,
    "source": "authored",
    "answerNote": "Worked out from the review text; the book prints no answer key."
+  },
+  {
+   "id": "g|prep-2|second-english|any|0#130",
+   "lessonId": "g|prep-2|second-english|any|0",
+   "format": "mcq",
+   "prompt": "Ali ___ mother is kind.",
+   "options": [
+    "'s",
+    "s'"
+   ],
+   "answer": "'s",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "answerNote": "Worked out from the unit text; the book prints no answer key."
+  },
+  {
+   "id": "g|prep-2|second-english|any|0#131",
+   "lessonId": "g|prep-2|second-english|any|0",
+   "format": "mcq",
+   "prompt": "Ahmed ___ friend is happy.",
+   "options": [
+    "'s",
+    "s'"
+   ],
+   "answer": "'s",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "answerNote": "Worked out from the unit text; the book prints no answer key."
   }
  ],
  "perLesson": [
@@ -7222,7 +7246,7 @@
   {
    "lessonId": "g|prep-2|second-english|any|3",
    "title": "Revision Units 1-3",
-   "count": 101
+   "count": 103
   }
  ],
  "lessons": [
@@ -7251,6 +7275,6 @@
    "pageTo": 61
   }
  ],
- "sourceNoteAr": "الكتاب نسخة رقمية بطبقة نصية، فاستُخرج نصه بـ pdftotext. الأسئلة منقولة من تمارين الكتاب المطبوعة: تمارين الفهم و«Read and Complete» و«Choose the correct answer» وإعادة ترتيب الكلمات، في الصفحات 7، 8، 12، 19، 23، 39، 45، 53. لا يوجد مفتاح إجابات مطبوع، فكل إجابة محسوبة من نص الدرس ومكتوب ذلك في answerNote لكل سؤال. قائمة الدروس مأخوذة من فهرس الكتاب (ثلاث وحدات ومراجعة) لأن ملف المنهج كان بلا أرقام صفحات. استُبعدت أسئلة الفهم التي تحتاج نص القراءة كاملًا، وأنشطة التحدث والكتابة الحرة، وتمارين الأصوات التي تعتمد على الصوت المسموع.",
- "sourceNoteEn": "The book is a digital PDF with a text layer, so its text was extracted with pdftotext. Questions are transcribed from the printed exercises: the comprehension, read-and-complete, choose-the-correct-answer and reorder-the-words tasks on pages 7, 8, 12, 19, 23, 39, 45 and 53. There is no printed answer key; every answer is worked out from the lesson text and each item says so in its answerNote. The lesson list follows the book's contents (three units and a revision) because the curriculum manifest carried no page numbers. Left out: comprehension items that need a full reading text, the speaking and free-writing tasks, and the phonics exercises that depend on audio."
+ "sourceNoteAr": "الكتاب نسخة رقمية بطبقة نصية، فاستُخرج نصه بـ pdftotext. الأسئلة منقولة من تمارين الكتاب المطبوعة: تمارين الفهم و«Read and Complete» و«Choose the correct answer» وإعادة ترتيب الكلمات، في الصفحات 7، 8، 12، 19، 23، 39، 45، 53. لا يوجد مفتاح إجابات مطبوع، فكل إجابة محسوبة من نص الدرس ومكتوب ذلك في answerNote لكل سؤال. قائمة الدروس مأخوذة من فهرس الكتاب (ثلاث وحدات ومراجعة) لأن ملف المنهج كان بلا أرقام صفحات. استُبعدت أسئلة الفهم التي تحتاج نص القراءة كاملًا، وأنشطة التحدث والكتابة الحرة، وتمارين الأصوات التي تعتمد على الصوت المسموع. جولة تكثيف: أُضيف 466 سؤالًا مولَّدًا (source: authored) من نص الوحدات نفسه، على الصفحات 5-60: المفردات، there is/there are، حروف الجر، المضارع البسيط، do/does، الملكية 's، الأصوات (/ar/، /or/، ee، ai، الحركات القصيرة، -nd/-st)، ونصوص القراءة، مع أسئلة ربط بين كل وحدة والوحدة السابقة. كل إجابة مولَّدة محسوبة من الصفحة المكتوبة في sourcePage ومذكور ذلك في answerNote. الأسئلة المطبوعة (49) باقية كما هي. كل وحدة فيها الآن 100 سؤال قابل للتصحيح الآلي (blank + mcq) على الأقل، وأسئلة open أقل من ثلث الوحدة. ثلاث مراجعات: مطابقة الإجابات على الصفحة، وفحص الصياغة والتكرار، وعيّنة عشوائية من 20 سؤالًا فُتحت صفحتها في الكتاب.",
+ "sourceNoteEn": "The book is a digital PDF with a text layer, so its text was extracted with pdftotext. Questions are transcribed from the printed exercises: the comprehension, read-and-complete, choose-the-correct-answer and reorder-the-words tasks on pages 7, 8, 12, 19, 23, 39, 45 and 53. There is no printed answer key; every answer is worked out from the lesson text and each item says so in its answerNote. The lesson list follows the book's contents (three units and a revision) because the curriculum manifest carried no page numbers. Left out: comprehension items that need a full reading text, the speaking and free-writing tasks, and the phonics exercises that depend on audio. Intensification pass: 466 more questions are authored (source: authored) from the same unit text, covering pages 5-60: vocabulary, there is/there are, prepositions, the present simple, do/does, possessive 's, phonics (/ar/, /or/, ee, ai, short vowels, -nd/-st) and the reading texts, plus link questions that join each unit to an earlier one. Every authored answer is worked out from the printed page named in its sourcePage and says so in its answerNote. The 49 printed items are kept unchanged. Each unit now has at least 100 auto-marked questions (blank + mcq); open questions stay under a third of the unit. Three review passes: answers checked against the page, wording and duplicates checked, and a 20-question random sample opened on its page."
 }

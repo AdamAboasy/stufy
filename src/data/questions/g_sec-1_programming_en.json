@@ -8164,15 +8164,16 @@
    "format": "mcq",
    "prompt": "In spreadsheet software, which symbol makes a formula always refer to the same cell even when copied?",
    "options": [
-    "$",
-    "#",
-    "@",
-    "&"
+    "the dollar sign ($)",
+    "the hash sign (#)",
+    "the at sign (@)",
+    "the ampersand (&)"
    ],
-   "answer": "$",
+   "answer": "the dollar sign ($)",
    "generated": true,
    "sourcePage": 148,
-   "source": "printed"
+   "source": "printed",
+   "answerNote": "نُقّحت الاختيارات في 2026-12-16 لتظل مختلفة بعد تجريد الرموز في التطبيق (دون تغيير الإجابة الصحيحة)."
   },
   {
    "id": "g|sec-1|programming|en|41#4",
@@ -8250,16 +8251,16 @@
    "format": "mcq",
    "prompt": "Which symbol makes a cell reference absolute in spreadsheet software?",
    "options": [
-    "@",
-    "#",
-    "$",
-    "&"
+    "the dollar sign ($)",
+    "the at sign (@)",
+    "the ampersand (&)",
+    "the hash sign (#)"
    ],
-   "answer": "$",
+   "answer": "the dollar sign ($)",
    "generated": true,
    "sourcePage": 145,
    "source": "authored",
-   "answerNote": "Authored from the lesson text in the printed book; the answer is taken from the lesson itself because the book prints no key for this exercise."
+   "answerNote": "Authored from the lesson text in the printed book; the answer is taken from the lesson itself because the book prints no key for this exercise. نُقّحت الاختيارات في 2026-12-16 لتظل مختلفة بعد تجريد الرموز في التطبيق (دون تغيير الإجابة الصحيحة)."
   },
   {
    "id": "g|sec-1|programming|en|41#10",
@@ -8328,15 +8329,16 @@
    "format": "mcq",
    "prompt": "To display 1 in cell B3 when the score in A3 is 60 or above and 0 otherwise, enter:",
    "options": [
-    "=IF(A3<=60, 1, 0)",
-    "=IF(A3<=60, 0, 1)",
-    "=IF(A3>=60, 1, 0)",
-    "=IF(A3>=60, 0, 1)"
+    "IF returns 1 when A3 is greater than or equal to 60 and 0 otherwise",
+    "IF returns 1 when A3 is less than or equal to 60",
+    "IF returns 0 when A3 is greater than or equal to 60",
+    "IF returns 1 when A3 is less than 60"
    ],
-   "answer": "=IF(A3>=60, 1, 0)",
+   "answer": "IF returns 1 when A3 is greater than or equal to 60 and 0 otherwise",
    "generated": true,
    "sourcePage": 152,
-   "source": "printed"
+   "source": "printed",
+   "answerNote": "نُقّحت الاختيارات في 2026-12-16 لتظل مختلفة بعد تجريد الرموز في التطبيق (دون تغيير الإجابة الصحيحة)."
   },
   {
    "id": "g|sec-1|programming|en|42#3",
@@ -8747,15 +8749,16 @@
    "format": "mcq",
    "prompt": "Which program displays \"Nice to meet you\"?",
    "options": [
-    "print('Nice to meet you')",
-    "print(Nice to meet you)",
-    "'Nice to meet you'",
-    "Nice to meet you"
+    "print ('Nice to meet you')",
+    "input ('Nice to meet you')",
+    "print ('Nice')",
+    "'Nice to meet you' on a line without print"
    ],
-   "answer": "print('Nice to meet you')",
+   "answer": "print ('Nice to meet you')",
    "generated": true,
    "sourcePage": 162,
-   "source": "printed"
+   "source": "printed",
+   "answerNote": "نُقّحت الاختيارات في 2026-12-16 لتظل مختلفة بعد تجريد الرموز في التطبيق (دون تغيير الإجابة الصحيحة)."
   },
   {
    "id": "g|sec-1|programming|en|45#2",
@@ -8763,15 +8766,16 @@
    "format": "mcq",
    "prompt": "Which program displays \"17 years old\"?",
    "options": [
-    "print(age) then age == '17 years old'",
-    "print(age) then age = '17 years old'",
-    "age == '17 years old' then print(age)",
-    "age = '17 years old' then print(age)"
+    "define age with the value 17 years old then print it",
+    "compare age with the value 17 years old then print it",
+    "print age before defining it",
+    "print the word age itself"
    ],
-   "answer": "age = '17 years old' then print(age)",
+   "answer": "define age with the value 17 years old then print it",
    "generated": true,
    "sourcePage": 162,
-   "source": "printed"
+   "source": "printed",
+   "answerNote": "نُقّحت الاختيارات في 2026-12-16 لتظل مختلفة بعد تجريد الرموز في التطبيق (دون تغيير الإجابة الصحيحة)."
   },
   {
    "id": "g|sec-1|programming|en|45#3",
@@ -9178,16 +9182,16 @@
    "format": "mcq",
    "prompt": "The first index of a list in Python is:",
    "options": [
-    "-1",
+    "-2",
     "0",
     "1",
-    "2"
+    "3"
    ],
    "answer": "0",
    "generated": true,
    "sourcePage": 168,
    "source": "authored",
-   "answerNote": "Authored from the lesson text in the printed book; the answer is taken from the lesson itself because the book prints no key for this exercise."
+   "answerNote": "Authored from the lesson text in the printed book; the answer is taken from the lesson itself because the book prints no key for this exercise. نُقّحت الاختيارات في 2026-12-16 لتظل مختلفة بعد تجريد الرموز في التطبيق (دون تغيير الإجابة الصحيحة)."
   },
   {
    "id": "g|sec-1|programming|en|47#11",

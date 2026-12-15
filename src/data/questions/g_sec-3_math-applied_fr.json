@@ -2995,7 +2995,7 @@
    "prompt": "La deuxième loi de Newton est:",
    "options": [
     "F = m a",
-    "F = m/a",
+    "a / F = m",
     "F = a/m",
     "F = m a^2"
    ],
@@ -3541,6 +3541,2590 @@
    "source": "authored"
   },
   {
+   "id": "g|sec-3|math-applied|fr|8#1",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si l'accélération est fonction du temps, la vitesse = ______ de l'accélération",
+   "answer": "l'intégrale",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#2",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si l'accélération est fonction du temps, le déplacement = ______ de la vitesse",
+   "answer": "l'intégrale",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#3",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 6t et le corps part du repos alors v = ______",
+   "answer": "3t^2",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#4",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 6t et le corps part du repos alors s après 2 s vaut ______ m",
+   "answer": "8",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#5",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 4t et u = 2 alors v = ______",
+   "answer": "2t^2 + 2",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#6",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si v = 6t^2 et le corps part de l'origine alors s = ______",
+   "answer": "2t^3",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#7",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 2 m/s^2 constante alors v = ______ + constante",
+   "answer": "2t",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#8",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Quand la masse varie, la loi de Newton devient F = ______",
+   "answer": "le taux de variation de la quantité de mouvement",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#9",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Une fusée est un exemple de corps à ______ variable",
+   "answer": "masse",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#10",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 12t^2 alors v = ______ + constante",
+   "answer": "4t^3",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#11",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 3t^2 et u = 0 alors v à t = 2 vaut ______ m/s",
+   "answer": "8",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#12",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si v = 2t + 1 et s0 = 0 alors s à t = 2 vaut ______ m",
+   "answer": "6",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#13",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si v = 3t^2 alors s = ______ + constante",
+   "answer": "t^3",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#14",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Pour déterminer la constante d'intégration on utilise les conditions ______",
+   "answer": "initiales",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#15",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 6t et u = 4 alors v à t = 1 vaut ______ m/s",
+   "answer": "7",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#16",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "La vitesse est maximale quand l'accélération est ______",
+   "answer": "nulle",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#17",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si la masse varie avec le temps, la force = le taux de variation de ______",
+   "answer": "la quantité de mouvement",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#18",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "La quantité de mouvement = masse x ______",
+   "answer": "vitesse",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#19",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 6t et le corps part du repos, sa vitesse après 2 s vaut ______ m/s",
+   "answer": "12",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#20",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 4t et le corps part du repos, sa vitesse après 3 s vaut ______ m/s",
+   "answer": "18",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#21",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 2t et le corps part du repos, sa vitesse après 4 s vaut ______ m/s",
+   "answer": "16",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#22",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 8t et le corps part du repos, sa vitesse après 1 s vaut ______ m/s",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#23",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 3t et le corps part du repos, sa vitesse après 2 s vaut ______ m/s",
+   "answer": "6",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#24",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 6t et le corps part du repos, son déplacement après 2 s vaut ______ m",
+   "answer": "8",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#25",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 4t et le corps part du repos, son déplacement après 3 s vaut ______ m",
+   "answer": "18",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#26",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 2t et le corps part du repos, son déplacement après 4 s vaut ______ m",
+   "answer": "21",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#27",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 3t et le corps part du repos, son déplacement après 2 s vaut ______ m",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#28",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 6t^2 et le corps part du repos, sa vitesse après 1 s vaut ______ m/s",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#29",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 12t^2 et le corps part du repos, sa vitesse après 1 s vaut ______ m/s",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#30",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 3t^2 et le corps part du repos, sa vitesse après 2 s vaut ______ m/s",
+   "answer": "8",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#31",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 4t^2 et le corps part du repos, sa vitesse après 3 s vaut ______ m/s",
+   "answer": "36",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#32",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 6t et u = 4 alors v = ______",
+   "answer": "3t^2 + 4",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#33",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 2t et u = 10 alors v = ______",
+   "answer": "1t^2 + 10",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#34",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si a = 8t et u = 0 alors v = ______",
+   "answer": "4t^2 + 0",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#35",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si v = 3t^2 et le corps part de l'origine alors s = ______",
+   "answer": "t^3",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#36",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si v = 12t^2 et le corps part de l'origine alors s = ______",
+   "answer": "4t^3",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#37",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "blank",
+   "prompt": "Si v = 2t^3 et le corps part de l'origine alors s = ______",
+   "answer": "2/4t^4",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#38",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "mcq",
+   "prompt": "Si a = 6t et le corps part du repos alors v vaut:",
+   "options": [
+    "3t^2",
+    "6t^2",
+    "3t",
+    "6t"
+   ],
+   "answer": "3t^2",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#39",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "mcq",
+   "prompt": "Si l'accélération est fonction du temps, la vitesse vaut:",
+   "options": [
+    "l'intégrale de l'accélération",
+    "la dérivée de l'accélération",
+    "la dérivée seconde du déplacement",
+    "aucune"
+   ],
+   "answer": "l'intégrale de l'accélération",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#40",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "mcq",
+   "prompt": "Si a = 2 constante et u = 3 alors v à t = 2:",
+   "options": [
+    "7",
+    "4",
+    "6",
+    "5"
+   ],
+   "answer": "7",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#41",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "mcq",
+   "prompt": "Une fusée est un corps à:",
+   "options": [
+    "masse variable",
+    "masse constante",
+    "repos",
+    "aucun"
+   ],
+   "answer": "masse variable",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#42",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "open",
+   "prompt": "Lien : intégrer l'accélération dépend de l'intégrale indéfinie étudiée, donc qu'est-ce qui détermine la constante ?",
+   "answer": "la vitesse initiale",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#43",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "open",
+   "prompt": "Lien : le mouvement à accélération variable généralise le mouvement uniformément accéléré, donc qu'est-ce qui change ?",
+   "answer": "l'accélération devient fonction du temps",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|8#44",
+   "lessonId": "g|sec-3|math-applied|fr|8",
+   "format": "open",
+   "prompt": "Expliquer comment trouver la vitesse et le déplacement si l'accélération est fonction du temps.",
+   "answer": "On intègre l'accélération pour obtenir la vitesse avec une constante tirée de la vitesse initiale, puis on intègre la vitesse pour obtenir le déplacement avec une constante tirée de la position initiale.",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#1",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Quand deux corps sont reliés par un fil passant sur une poulie, la tension est ______ le long du fil",
+   "answer": "la même",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#2",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Dans le mouvement de corps connectés, l'accélération des deux corps est ______",
+   "answer": "la même",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#3",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Pour trouver l'accélération du système on applique la loi de Newton à ______ corps",
+   "answer": "chaque",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#4",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Deux corps de masses 3 et 5 kg suspendus à une poulie lisse : l'accélération vaut ______ (en fonction de g)",
+   "answer": "g/4",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#5",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Deux corps de masses 2 et 6 kg suspendus à une poulie : l'accélération vaut ______ (en fonction de g)",
+   "answer": "g/2",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#6",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Pour deux corps suspendus à une poulie l'accélération vaut ______",
+   "answer": "(m1 - m2)g/(m1 + m2)",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#7",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Si les deux masses sont égales et suspendues à une poulie, le système est ______",
+   "answer": "en équilibre",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#8",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Un corps de 4 kg sur une table horizontale lisse relié à un corps suspendu de 2 kg a une accélération de ______ m/s^2 (g = 9,8)",
+   "answer": "3,27",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#9",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Si la surface est rugueuse, la force de frottement agit dans le sens ______ du mouvement",
+   "answer": "opposé",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#10",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "La tension du fil est la plus grande au niveau du corps le plus ______ dans un système de poulies",
+   "answer": "lourd",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#11",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Quand une masse est très supérieure à l'autre, l'accélération tend vers ______",
+   "answer": "g",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#12",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Si les deux corps ont la même masse, la tension vaut ______",
+   "answer": "le poids",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#13",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "La tension agit sur chaque corps dans la direction de ______",
+   "answer": "l'autre corps",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#14",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Pour calculer la tension on applique la loi de Newton à un corps et on remplace par la valeur de ______",
+   "answer": "l'accélération",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#15",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "L'accélération dans un système de poulies est dirigée vers le corps le plus ______",
+   "answer": "lourd",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#16",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Deux corps de masses 2 et 6 kg suspendus à une poulie lisse : l'accélération vaut ______ (en fonction de g)",
+   "answer": "4g/8",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#17",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Deux corps de masses 4 et 6 kg suspendus à une poulie lisse : l'accélération vaut ______ (en fonction de g)",
+   "answer": "2g/10",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#18",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Deux corps de masses 1 et 4 kg suspendus à une poulie lisse : l'accélération vaut ______ (en fonction de g)",
+   "answer": "3g/5",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#19",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Deux corps de masses 5 et 7 kg suspendus à une poulie lisse : l'accélération vaut ______ (en fonction de g)",
+   "answer": "2g/12",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#20",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Deux corps de masses 2 et 8 kg suspendus à une poulie lisse : l'accélération vaut ______ (en fonction de g)",
+   "answer": "6g/10",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#21",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Deux corps de masses 3 et 9 kg suspendus à une poulie lisse : l'accélération vaut ______ (en fonction de g)",
+   "answer": "6g/12",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#22",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Deux corps de masses 2 et 2 kg suspendus à une poulie, le système est ______",
+   "answer": "en équilibre",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#23",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Deux corps de masses 3 et 3 kg suspendus à une poulie, le système est ______",
+   "answer": "en équilibre",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#24",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Deux corps de masses 5 et 5 kg suspendus à une poulie, le système est ______",
+   "answer": "en équilibre",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#25",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Un corps de masse 1 kg suspendu à un fil au repos : la tension vaut ______ N (g = 9,8)",
+   "answer": "9,8",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#26",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Un corps de masse 2 kg suspendu à un fil au repos : la tension vaut ______ N (g = 9,8)",
+   "answer": "19,6",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#27",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Un corps de masse 3 kg suspendu à un fil au repos : la tension vaut ______ N (g = 9,8)",
+   "answer": "29,4",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#28",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Un corps de masse 4 kg suspendu à un fil au repos : la tension vaut ______ N (g = 9,8)",
+   "answer": "39,2",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#29",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Un corps de masse 5 kg suspendu à un fil au repos : la tension vaut ______ N (g = 9,8)",
+   "answer": "49,0",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#30",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Un corps de masse 10 kg suspendu à un fil au repos : la tension vaut ______ N (g = 9,8)",
+   "answer": "98,0",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#31",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Deux corps de masses 2 et 3 kg suspendus à une poulie : l'accélération vaut ______ m/s^2 (g = 9.8)",
+   "answer": "1,96",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#32",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Deux corps de masses 4 et 6 kg suspendus à une poulie : l'accélération vaut ______ m/s^2 (g = 9.8)",
+   "answer": "1,96",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#33",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "blank",
+   "prompt": "Deux corps de masses 1 et 2 kg suspendus à une poulie : l'accélération vaut ______ m/s^2 (g = 10)",
+   "answer": "3,33",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#34",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "mcq",
+   "prompt": "Deux masses égales suspendues à une poulie : le système est:",
+   "options": [
+    "en équilibre",
+    "accéléré",
+    "en rotation",
+    "aucun"
+   ],
+   "answer": "en équilibre",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#35",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "mcq",
+   "prompt": "La tension du fil dans un système de poulies est:",
+   "options": [
+    "la même le long du fil",
+    "différente à chaque corps",
+    "nulle",
+    "plus grande au corps léger"
+   ],
+   "answer": "la même le long du fil",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#36",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "mcq",
+   "prompt": "L'accélération d'un système de masses 2 et 4 kg vaut:",
+   "options": [
+    "g/3",
+    "g/2",
+    "2g",
+    "g"
+   ],
+   "answer": "g/3",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#37",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "mcq",
+   "prompt": "L'accélération dans un système de poulies est dirigée vers:",
+   "options": [
+    "le corps le plus lourd",
+    "le corps le plus léger",
+    "aucune direction",
+    "toujours vers le bas"
+   ],
+   "answer": "le corps le plus lourd",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#38",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "open",
+   "prompt": "Lien : les systèmes de poulies utilisent la deuxième loi de Newton des prérequis, donc quelle force relie les deux corps ?",
+   "answer": "la tension",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#39",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "open",
+   "prompt": "Lien : l'accélération dépend de la différence des masses, donc qu'est-ce qui détermine l'accélération ?",
+   "answer": "la résultante des forces et la masse",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|9#40",
+   "lessonId": "g|sec-3|math-applied|fr|9",
+   "format": "open",
+   "prompt": "Expliquer comment calculer l'accélération d'un système de deux corps suspendus à une poulie.",
+   "answer": "On suppose que l'accélération est dirigée vers le corps le plus lourd, on applique la deuxième loi de Newton à chaque corps, et la résolution des deux équations donne a = (m1 - m2)g/(m1 + m2).",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#1",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "L'impulsion = force x ______",
+   "answer": "durée",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#2",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "L'impulsion égale la variation de ______",
+   "answer": "la quantité de mouvement",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#3",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Impulsion = m v - ______",
+   "answer": "m u",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#4",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "L'unité de l'impulsion est le ______",
+   "answer": "newton.seconde",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#5",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Une force de 10 N agissant pendant 3 s donne une impulsion de ______ N.s",
+   "answer": "30",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#6",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Une force de 20 N agissant pendant 5 s donne une impulsion de ______ N.s",
+   "answer": "100",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#7",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Un corps de masse 2 kg passe de 3 à 7 m/s, l'impulsion vaut ______ N.s",
+   "answer": "8",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#8",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Un corps de masse 5 kg passe de 2 à 6 m/s, l'impulsion vaut ______ N.s",
+   "answer": "20",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#9",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Un corps de masse 4 kg part du repos et atteint 5 m/s, l'impulsion vaut ______ N.s",
+   "answer": "20",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#10",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Si l'impulsion vaut 30 N.s et la durée 5 s, la force vaut ______ N",
+   "answer": "6",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#11",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Si l'impulsion vaut 48 N.s et la force 12 N, la durée vaut ______ s",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#12",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "L'impulsion est une grandeur ______",
+   "answer": "vectorielle",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#13",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "L'impulsion et la quantité de mouvement ont la même ______",
+   "answer": "unité",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#14",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Un corps de masse 3 kg à 4 m/s a une quantité de mouvement de ______ kg.m/s",
+   "answer": "12",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#15",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Pour arrêter un corps de masse 2 kg à 10 m/s il faut une impulsion de ______ N.s",
+   "answer": "20",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#16",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Si l'impulsion est nulle, la quantité de mouvement ______",
+   "answer": "ne change pas",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#17",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Une force de 10 N agit pendant 3 s, l'impulsion vaut ______ N.s",
+   "answer": "30",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#18",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Une force de 20 N agit pendant 5 s, l'impulsion vaut ______ N.s",
+   "answer": "100",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#19",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Une force de 15 N agit pendant 4 s, l'impulsion vaut ______ N.s",
+   "answer": "60",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#20",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Une force de 8 N agit pendant 6 s, l'impulsion vaut ______ N.s",
+   "answer": "48",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#21",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Une force de 25 N agit pendant 2 s, l'impulsion vaut ______ N.s",
+   "answer": "50",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#22",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Une force de 12 N agit pendant 10 s, l'impulsion vaut ______ N.s",
+   "answer": "120",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#23",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Une force de 50 N agit pendant 3 s, l'impulsion vaut ______ N.s",
+   "answer": "150",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#24",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Une force de 6 N agit pendant 7 s, l'impulsion vaut ______ N.s",
+   "answer": "42",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#25",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Un corps de masse 4 kg passe de 0 à 5 m/s, l'impulsion vaut ______ N.s",
+   "answer": "20",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#26",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Un corps de masse 3 kg passe de 4 à 10 m/s, l'impulsion vaut ______ N.s",
+   "answer": "18",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#27",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Un corps de masse 6 kg passe de 5 à 5 m/s, l'impulsion vaut ______ N.s",
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#28",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Un corps de masse 2 kg passe de 8 à 2 m/s, l'impulsion vaut ______ N.s",
+   "answer": "-12",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#29",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "La quantité de mouvement d'un corps de masse 3 kg à 4 m/s vaut ______ kg.m/s",
+   "answer": "12",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#30",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "La quantité de mouvement d'un corps de masse 6 kg à 2 m/s vaut ______ kg.m/s",
+   "answer": "12",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#31",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "La quantité de mouvement d'un corps de masse 5 kg à 8 m/s vaut ______ kg.m/s",
+   "answer": "40",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#32",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "La quantité de mouvement d'un corps de masse 2 kg à 10 m/s vaut ______ kg.m/s",
+   "answer": "20",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#33",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "La quantité de mouvement d'un corps de masse 4 kg à 5 m/s vaut ______ kg.m/s",
+   "answer": "20",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#34",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Si l'impulsion vaut 48 N.s et la durée 4 s, la force vaut ______ N",
+   "answer": "12",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#35",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Si l'impulsion vaut 60 N.s et la durée 6 s, la force vaut ______ N",
+   "answer": "10",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#36",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "blank",
+   "prompt": "Si l'impulsion vaut 100 N.s et la durée 10 s, la force vaut ______ N",
+   "answer": "10",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#37",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "mcq",
+   "prompt": "L'impulsion vaut:",
+   "options": [
+    "F x t",
+    "F x s",
+    "m x v",
+    "m x a"
+   ],
+   "answer": "F x t",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#38",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "mcq",
+   "prompt": "L'impulsion égale la variation de:",
+   "options": [
+    "la quantité de mouvement",
+    "l'énergie",
+    "le travail",
+    "la puissance"
+   ],
+   "answer": "la quantité de mouvement",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#39",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "mcq",
+   "prompt": "Une force de 5 N pendant 4 s donne une impulsion de:",
+   "options": [
+    "20 N.s",
+    "9 N.s",
+    "1,25 N.s",
+    "4 N.s"
+   ],
+   "answer": "20 N.s",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#40",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "mcq",
+   "prompt": "L'unité de l'impulsion:",
+   "options": [
+    "newton.seconde",
+    "newton",
+    "joule",
+    "watt"
+   ],
+   "answer": "newton.seconde",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#41",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "open",
+   "prompt": "Lien : l'impulsion utilise la quantité de mouvement liée à la masse et la vitesse, ce qui renvoie à la deuxième loi de Newton.",
+   "answer": "oui",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#42",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "open",
+   "prompt": "Lien : l'impulsion sera utilisée avec le travail et l'énergie, donc quelle différence entre impulsion et travail ?",
+   "answer": "le travail est force x déplacement",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|10#43",
+   "lessonId": "g|sec-3|math-applied|fr|10",
+   "format": "open",
+   "prompt": "Expliquer la relation entre l'impulsion et la variation de la quantité de mouvement.",
+   "answer": "Impulsion = force x durée d'action = variation de la quantité de mouvement = m v - m u, ce qu'on appelle le théorème de l'impulsion.",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#1",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Le travail = force x déplacement x ______",
+   "answer": "le cosinus de l'angle entre eux",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#2",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "L'unité du travail est le ______",
+   "answer": "joule",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#3",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Le travail est maximal quand l'angle entre la force et le déplacement est ______",
+   "answer": "nul",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#4",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Le travail est nul quand l'angle entre la force et le déplacement est ______",
+   "answer": "90 degrés",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#5",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Le travail est négatif quand l'angle est ______",
+   "answer": "obtus",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#6",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Une force de 10 N déplace un corps de 5 m dans sa direction, le travail vaut ______ J",
+   "answer": "50",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#7",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Une force de 20 N déplace un corps de 3 m dans sa direction, le travail vaut ______ J",
+   "answer": "60",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#8",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Une force de 10 N déplace un corps de 4 m sous 60 degrés, le travail vaut ______ J",
+   "answer": "20",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#9",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Une force de 10 N déplace un corps de 4 m sous 90 degrés, le travail vaut ______ J",
+   "answer": "zéro",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#10",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Le travail du poids d'un corps se déplaçant horizontalement vaut ______",
+   "answer": "zéro",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#11",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Le travail est une grandeur ______",
+   "answer": "scalaire",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#12",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Le travail de la force de frottement est ______",
+   "answer": "négatif",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#13",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Le travail de la force résultante égale la variation de l'énergie ______",
+   "answer": "cinétique",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#14",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Si le travail vaut 100 J et la force 25 N, le déplacement vaut ______ m",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#15",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Une force de 5 N déplace un corps de 10 m dans sa direction, le travail vaut ______ J",
+   "answer": "50",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#16",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Une force de 15 N déplace un corps de 4 m dans sa direction, le travail vaut ______ J",
+   "answer": "60",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#17",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Une force de 25 N déplace un corps de 2 m dans sa direction, le travail vaut ______ J",
+   "answer": "50",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#18",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Une force de 8 N déplace un corps de 12 m dans sa direction, le travail vaut ______ J",
+   "answer": "96",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#19",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Une force de 30 N déplace un corps de 3 m dans sa direction, le travail vaut ______ J",
+   "answer": "90",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#20",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Une force de 40 N déplace un corps de 5 m dans sa direction, le travail vaut ______ J",
+   "answer": "200",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#21",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Une force de 20 N déplace un corps de 5 m sous 60 degrés, le travail vaut ______ J",
+   "answer": "50",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#22",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Une force de 10 N déplace un corps de 2 m sous 30 degrés, le travail vaut ______ J",
+   "answer": "17,3",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#23",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Une force de 30 N déplace un corps de 2 m sous 60 degrés, le travail vaut ______ J",
+   "answer": "30",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#24",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Une force de 40 N déplace un corps de 5 m sous 90 degrés, le travail vaut ______ J",
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#25",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Une force de 12 N déplace un corps de 5 m sous 0 degrés, le travail vaut ______ J",
+   "answer": "60",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#26",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Si le travail vaut 60 J et la force 20 N, le déplacement vaut ______ m",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#27",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Si le travail vaut 150 J et la force 30 N, le déplacement vaut ______ m",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#28",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Si le travail vaut 80 J et la force 16 N, le déplacement vaut ______ m",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#29",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Le travail pour soulever un corps de masse 2 kg sur 5 m vaut ______ J (g = 9.8)",
+   "answer": "98,0",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#30",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Le travail pour soulever un corps de masse 5 kg sur 3 m vaut ______ J (g = 9.8)",
+   "answer": "147,0",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#31",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "blank",
+   "prompt": "Le travail pour soulever un corps de masse 10 kg sur 2 m vaut ______ J (g = 10)",
+   "answer": "200",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#32",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "mcq",
+   "prompt": "Le travail vaut:",
+   "options": [
+    "F x d x cos theta",
+    "F x d",
+    "F x t",
+    "m x a"
+   ],
+   "answer": "F x d x cos theta",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#33",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "mcq",
+   "prompt": "L'unité du travail:",
+   "options": [
+    "joule",
+    "newton",
+    "watt",
+    "newton.seconde"
+   ],
+   "answer": "joule",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#34",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "mcq",
+   "prompt": "Le travail est nul quand l'angle entre la force et le déplacement est:",
+   "options": [
+    "90 degrés",
+    "0",
+    "30 degrés",
+    "60 degrés"
+   ],
+   "answer": "90 degrés",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#35",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "mcq",
+   "prompt": "Une force de 10 N déplace un corps de 3 m sous 60 degrés, le travail vaut:",
+   "options": [
+    "15 J",
+    "30 J",
+    "26 J",
+    "5 J"
+   ],
+   "answer": "15 J",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#36",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "open",
+   "prompt": "Lien : le travail dépend de la composante horizontale de la force étudiée dans les prérequis, donc quelle composante utilise-t-on ?",
+   "answer": "F cos theta",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#37",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "open",
+   "prompt": "Lien : le travail égale la variation de l'énergie cinétique, ce dont on a besoin dans la leçon sur l'énergie.",
+   "answer": "oui",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|11#38",
+   "lessonId": "g|sec-3|math-applied|fr|11",
+   "format": "open",
+   "prompt": "Expliquer quand le travail d'une force est nul.",
+   "answer": "Le travail est nul quand la force est perpendiculaire au déplacement, c'est-à-dire quand l'angle entre eux est de 90 degrés, ou quand il n'y a pas de déplacement.",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#1",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "L'énergie cinétique = ______",
+   "answer": "1/2 m v^2",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#2",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "L'énergie potentielle = ______",
+   "answer": "m g h",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#3",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "L'unité de l'énergie est le ______",
+   "answer": "joule",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#4",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "L'énergie cinétique d'un corps de masse 2 kg à 4 m/s vaut ______ J",
+   "answer": "16",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#5",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "L'énergie cinétique d'un corps de masse 5 kg à 2 m/s vaut ______ J",
+   "answer": "10",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#6",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "L'énergie potentielle d'un corps de masse 2 kg à 5 m vaut ______ J (g = 9,8)",
+   "answer": "98",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#7",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "Quand un corps tombe, son énergie potentielle ______",
+   "answer": "diminue",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#8",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "Quand un corps tombe, son énergie cinétique ______",
+   "answer": "augmente",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#9",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "En l'absence de résistance, la somme de l'énergie cinétique et potentielle est ______",
+   "answer": "constante",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#10",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "Le travail effectué sur un corps égale la variation de son énergie ______",
+   "answer": "cinétique",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#11",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "Si la vitesse double, l'énergie cinétique devient ______ fois plus grande",
+   "answer": "quatre",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#12",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "Si la masse double à vitesse constante, l'énergie cinétique devient ______ fois plus grande",
+   "answer": "deux",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#13",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "L'énergie cinétique d'un corps au repos vaut ______",
+   "answer": "zéro",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#14",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "L'énergie potentielle d'un corps au sol vaut ______",
+   "answer": "zéro",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#15",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "L'énergie ne se crée pas et ne se perd pas, elle se transforme d'une forme en ______",
+   "answer": "une autre",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#16",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "L'énergie du mouvement s'appelle l'énergie ______",
+   "answer": "cinétique",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#17",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "L'énergie cinétique d'un corps de masse 4 kg à 5 m/s vaut ______ J",
+   "answer": "50",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#18",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "L'énergie cinétique d'un corps de masse 3 kg à 6 m/s vaut ______ J",
+   "answer": "54",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#19",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "L'énergie cinétique d'un corps de masse 10 kg à 3 m/s vaut ______ J",
+   "answer": "45",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#20",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "L'énergie cinétique d'un corps de masse 1 kg à 10 m/s vaut ______ J",
+   "answer": "50",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#21",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "L'énergie cinétique d'un corps de masse 8 kg à 5 m/s vaut ______ J",
+   "answer": "100",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#22",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "L'énergie cinétique d'un corps de masse 6 kg à 4 m/s vaut ______ J",
+   "answer": "48",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#23",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "L'énergie potentielle d'un corps de masse 10 kg à 2 m vaut ______ J (g = 9,8)",
+   "answer": "196,0",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#24",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "L'énergie potentielle d'un corps de masse 5 kg à 4 m vaut ______ J (g = 9,8)",
+   "answer": "196,0",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#25",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "L'énergie potentielle d'un corps de masse 3 kg à 10 m vaut ______ J (g = 9,8)",
+   "answer": "294,0",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#26",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "L'énergie potentielle d'un corps de masse 1 kg à 20 m vaut ______ J (g = 9,8)",
+   "answer": "196,0",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#27",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "L'énergie potentielle d'un corps de masse 4 kg à 5 m vaut ______ J (g = 9,8)",
+   "answer": "196,0",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#28",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "Si la vitesse d'un corps de masse 2 kg double de 2 m/s à 4 m/s, son énergie cinétique devient ______ J",
+   "answer": "16",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#29",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "Si la vitesse d'un corps de masse 4 kg double de 2 m/s à 4 m/s, son énergie cinétique devient ______ J",
+   "answer": "32",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#30",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "blank",
+   "prompt": "Si la vitesse d'un corps de masse 3 kg double de 4 m/s à 8 m/s, son énergie cinétique devient ______ J",
+   "answer": "96",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#31",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "mcq",
+   "prompt": "L'énergie cinétique d'un corps de masse 2 kg à 6 m/s:",
+   "options": [
+    "36 J",
+    "12 J",
+    "72 J",
+    "6 J"
+   ],
+   "answer": "36 J",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#32",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "mcq",
+   "prompt": "L'énergie potentielle d'un corps de masse 5 kg à 4 m (g = 9,8):",
+   "options": [
+    "196 J",
+    "20 J",
+    "10,8 J",
+    "98 J"
+   ],
+   "answer": "196 J",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#33",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "mcq",
+   "prompt": "Quand la vitesse double, l'énergie cinétique:",
+   "options": [
+    "devient quatre fois plus grande",
+    "double",
+    "ne change pas",
+    "diminue"
+   ],
+   "answer": "devient quatre fois plus grande",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#34",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "mcq",
+   "prompt": "La somme de l'énergie cinétique et potentielle dans un système isolé:",
+   "options": [
+    "est constante",
+    "augmente",
+    "diminue",
+    "est nulle"
+   ],
+   "answer": "est constante",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#35",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "open",
+   "prompt": "Lien : l'énergie cinétique dépend de la vitesse étudiée dans le mouvement, donc quelle relation entre énergie et vitesse ?",
+   "answer": "l'énergie est proportionnelle au carré de la vitesse",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#36",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "open",
+   "prompt": "Lien : le travail égale la variation de l'énergie cinétique, ce qui relie la leçon du travail à celle de l'énergie.",
+   "answer": "oui",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|12#37",
+   "lessonId": "g|sec-3|math-applied|fr|12",
+   "format": "open",
+   "prompt": "Énoncer le principe de conservation de l'énergie mécanique.",
+   "answer": "En l'absence de forces de résistance, la somme de l'énergie cinétique et de l'énergie potentielle est constante : ce que le corps perd en énergie potentielle, il le gagne en énergie cinétique et inversement.",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#1",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "La puissance = ______",
+   "answer": "travail / durée",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#2",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "La puissance = force x ______",
+   "answer": "vitesse",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#3",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "L'unité de la puissance est le ______",
+   "answer": "watt",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#4",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Un kilowatt vaut ______ watt",
+   "answer": "1000",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#5",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Si un travail de 100 J est fait en 5 s, la puissance vaut ______ W",
+   "answer": "20",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#6",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Si un travail de 600 J est fait en 3 s, la puissance vaut ______ W",
+   "answer": "200",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#7",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Une force de 10 N déplace un corps à 5 m/s, la puissance vaut ______ W",
+   "answer": "50",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#8",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Une force de 20 N déplace un corps à 3 m/s, la puissance vaut ______ W",
+   "answer": "60",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#9",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Si la puissance vaut 50 W et la durée 4 s, le travail vaut ______ J",
+   "answer": "200",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#10",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Si la puissance vaut 200 W et le travail 1000 J, la durée vaut ______ s",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#11",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "La puissance est le taux d'exécution d'un ______",
+   "answer": "travail",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#12",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Si un travail de 3000 J est fait en deux minutes, la puissance vaut ______ W",
+   "answer": "25",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#13",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Une puissance de 2 kilowatts vaut ______ W",
+   "answer": "2000",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#14",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Si le travail d'un moteur est 6000 J en 10 s, sa puissance vaut ______ kilowatt",
+   "answer": "0,6",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#15",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Si la vitesse double à force constante, la puissance ______",
+   "answer": "double",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#16",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Si un travail de 2400 J est fait en 60 s, la puissance vaut ______ W",
+   "answer": "40",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#17",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Si un travail de 300 J est fait en 10 s, la puissance vaut ______ W",
+   "answer": "30",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#18",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Si un travail de 1200 J est fait en 4 s, la puissance vaut ______ W",
+   "answer": "300",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#19",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Si un travail de 50 J est fait en 2 s, la puissance vaut ______ W",
+   "answer": "25",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#20",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Si un travail de 800 J est fait en 8 s, la puissance vaut ______ W",
+   "answer": "100",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#21",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Si un travail de 450 J est fait en 9 s, la puissance vaut ______ W",
+   "answer": "50",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#22",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Une force de 50 N déplace un corps à 4 m/s, la puissance vaut ______ W",
+   "answer": "200",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#23",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Une force de 100 N déplace un corps à 2 m/s, la puissance vaut ______ W",
+   "answer": "200",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#24",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Une force de 5 N déplace un corps à 10 m/s, la puissance vaut ______ W",
+   "answer": "50",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#25",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Une force de 60 N déplace un corps à 5 m/s, la puissance vaut ______ W",
+   "answer": "300",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#26",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Si la puissance vaut 200 W et la durée 5 s, le travail vaut ______ J",
+   "answer": "1000",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#27",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Si la puissance vaut 300 W et la durée 10 s, le travail vaut ______ J",
+   "answer": "3000",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#28",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Si la puissance vaut 80 W et la durée 25 s, le travail vaut ______ J",
+   "answer": "2000",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#29",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Si la puissance vaut 50 W et le travail 300 J, la durée vaut ______ s",
+   "answer": "6",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#30",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Si la puissance vaut 100 W et le travail 600 J, la durée vaut ______ s",
+   "answer": "6",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#31",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Si la puissance vaut 400 W et le travail 2000 J, la durée vaut ______ s",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#32",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Une puissance de 2 kilowatt vaut ______ W",
+   "answer": "2000",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#33",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Une puissance de 5 kilowatt vaut ______ W",
+   "answer": "5000",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#34",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Une puissance de 10 kilowatt vaut ______ W",
+   "answer": "10000",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#35",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "blank",
+   "prompt": "Une puissance de 1,5 kilowatt vaut ______ W",
+   "answer": "1500",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#36",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "mcq",
+   "prompt": "La puissance vaut:",
+   "options": [
+    "travail / durée",
+    "travail x durée",
+    "force x durée",
+    "masse x accélération"
+   ],
+   "answer": "travail / durée",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#37",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "mcq",
+   "prompt": "L'unité de la puissance:",
+   "options": [
+    "watt",
+    "joule",
+    "newton",
+    "newton.seconde"
+   ],
+   "answer": "watt",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#38",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "mcq",
+   "prompt": "Une force de 10 N déplace un corps à 3 m/s, la puissance est:",
+   "options": [
+    "30 W",
+    "13 W",
+    "3,3 W",
+    "10 W"
+   ],
+   "answer": "30 W",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#39",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "mcq",
+   "prompt": "Si 500 J de travail sont faits en 10 s, la puissance est:",
+   "options": [
+    "50 W",
+    "5000 W",
+    "10 W",
+    "50 J"
+   ],
+   "answer": "50 W",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#40",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "open",
+   "prompt": "Lien : la puissance dépend du travail étudié dans la leçon précédente, donc qu'est-ce que le travail ?",
+   "answer": "F x d x cos theta",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#41",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "open",
+   "prompt": "Lien : puissance = force x vitesse, ce qui relie cette leçon à l'étude du mouvement.",
+   "answer": "oui",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|13#42",
+   "lessonId": "g|sec-3|math-applied|fr|13",
+   "format": "open",
+   "prompt": "Expliquer comment calculer la puissance d'un moteur soulevant un corps à vitesse constante.",
+   "answer": "On calcule la tension qui égale le poids quand le mouvement est à vitesse constante, puis on la multiplie par la vitesse pour obtenir la puissance.",
+   "generated": true,
+   "sourcePage": 148,
+   "source": "authored"
+  },
+  {
    "id": "g|sec-3|math-applied|fr|1#41",
    "lessonId": "g|sec-3|math-applied|fr|1",
    "format": "blank",
@@ -3991,7 +6575,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|8#1",
+   "id": "g|sec-3|math-applied|fr|8#45",
    "lessonId": "g|sec-3|math-applied|fr|8",
    "format": "mcq",
    "prompt": "La deuxième loi de Newton énonce que la variation de la quantité de mouvement par rapport au temps est :",
@@ -4006,7 +6590,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|8#2",
+   "id": "g|sec-3|math-applied|fr|8#46",
    "lessonId": "g|sec-3|math-applied|fr|8",
    "format": "blank",
    "prompt": "Pour un corps de masse constante l'équation du mouvement s'écrit F = ______ .",
@@ -4016,7 +6600,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|8#3",
+   "id": "g|sec-3|math-applied|fr|8#47",
    "lessonId": "g|sec-3|math-applied|fr|8",
    "format": "mcq",
    "prompt": "Un kilogramme-poids (1 kg.p) est égal à :",
@@ -4031,7 +6615,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|8#4",
+   "id": "g|sec-3|math-applied|fr|8#48",
    "lessonId": "g|sec-3|math-applied|fr|8",
    "format": "blank",
    "prompt": "Un gramme-poids (1 g.p) est égal à 980 ______ .",
@@ -4041,7 +6625,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|8#5",
+   "id": "g|sec-3|math-applied|fr|8#49",
    "lessonId": "g|sec-3|math-applied|fr|8",
    "format": "mcq",
    "prompt": "Pour un corps de masse variable l'équation du mouvement s'écrit sous la forme :",
@@ -4056,7 +6640,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|9#1",
+   "id": "g|sec-3|math-applied|fr|9#41",
    "lessonId": "g|sec-3|math-applied|fr|9",
    "format": "mcq",
    "prompt": "La troisième loi de Newton énonce que :",
@@ -4071,7 +6655,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|9#2",
+   "id": "g|sec-3|math-applied|fr|9#42",
    "lessonId": "g|sec-3|math-applied|fr|9",
    "format": "blank",
    "prompt": "Lorsque l'ascenseur est au repos ou en mouvement uniforme, l'équation du mouvement de la personne est mg = ______ .",
@@ -4081,7 +6665,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|9#3",
+   "id": "g|sec-3|math-applied|fr|9#43",
    "lessonId": "g|sec-3|math-applied|fr|9",
    "format": "mcq",
    "prompt": "Lorsque l'ascenseur monte avec une accélération de norme a, l'équation du mouvement de la personne est :",
@@ -4096,7 +6680,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|9#4",
+   "id": "g|sec-3|math-applied|fr|9#44",
    "lessonId": "g|sec-3|math-applied|fr|9",
    "format": "blank",
    "prompt": "Lorsque l'ascenseur descend avec une accélération de norme a, l'équation du mouvement de la personne est m a = ______ .",
@@ -4106,7 +6690,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|9#5",
+   "id": "g|sec-3|math-applied|fr|9#45",
    "lessonId": "g|sec-3|math-applied|fr|9",
    "format": "mcq",
    "prompt": "La pression d'un corps sur le plan lorsque celui-ci monte ou descend est appelée :",
@@ -4121,7 +6705,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|10#1",
+   "id": "g|sec-3|math-applied|fr|10#44",
    "lessonId": "g|sec-3|math-applied|fr|10",
    "format": "blank",
    "prompt": "L'impulsion d'une force est le produit du vecteur force par la ______ de son action.",
@@ -4131,7 +6715,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|10#2",
+   "id": "g|sec-3|math-applied|fr|10#45",
    "lessonId": "g|sec-3|math-applied|fr|10",
    "format": "mcq",
    "prompt": "L'impulsion I est un vecteur de :",
@@ -4146,7 +6730,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|10#3",
+   "id": "g|sec-3|math-applied|fr|10#46",
    "lessonId": "g|sec-3|math-applied|fr|10",
    "format": "blank",
    "prompt": "Dans le système international, la norme de l'impulsion se mesure en ______ .",
@@ -4156,7 +6740,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|10#4",
+   "id": "g|sec-3|math-applied|fr|10#47",
    "lessonId": "g|sec-3|math-applied|fr|10",
    "format": "mcq",
    "prompt": "L'unité kg.m/s de la norme de l'impulsion est la même que :",
@@ -4171,7 +6755,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|11#1",
+   "id": "g|sec-3|math-applied|fr|11#39",
    "lessonId": "g|sec-3|math-applied|fr|11",
    "format": "mcq",
    "prompt": "Le travail d'une force constante est défini comme :",
@@ -4186,7 +6770,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|11#2",
+   "id": "g|sec-3|math-applied|fr|11#40",
    "lessonId": "g|sec-3|math-applied|fr|11",
    "format": "blank",
    "prompt": "W = || F || || S || cos θ où θ est la mesure de l'angle entre le vecteur force F et le vecteur ______ S.",
@@ -4196,7 +6780,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|11#3",
+   "id": "g|sec-3|math-applied|fr|11#41",
    "lessonId": "g|sec-3|math-applied|fr|11",
    "format": "mcq",
    "prompt": "Si la direction de la force constante est perpendiculaire à la direction du déplacement, le travail est :",
@@ -4211,7 +6795,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|11#4",
+   "id": "g|sec-3|math-applied|fr|11#42",
    "lessonId": "g|sec-3|math-applied|fr|11",
    "format": "blank",
    "prompt": "Dans l'exemple de la leçon, le travail de F = 6i + 8j pour déplacer la particule de A(3, -4) à B(7, 2) est égal à ______ unités de travail.",
@@ -4221,32 +6805,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|11#5",
-   "lessonId": "g|sec-3|math-applied|fr|11",
-   "format": "mcq",
-   "prompt": "Le travail est :",
-   "options": [
-    "une grandeur scalaire qui peut être positive, négative ou nulle",
-    "toujours une grandeur vectorielle positive",
-    "toujours égale à zéro"
-   ],
-   "answer": "une grandeur scalaire qui peut être positive, négative ou nulle",
-   "generated": true,
-   "sourcePage": 122,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-applied|fr|12#1",
-   "lessonId": "g|sec-3|math-applied|fr|12",
-   "format": "blank",
-   "prompt": "L'énergie cinétique d'un corps est T = 1⁄2 m ______ .",
-   "answer": "v2",
-   "generated": true,
-   "sourcePage": 134,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-applied|fr|12#2",
+   "id": "g|sec-3|math-applied|fr|12#38",
    "lessonId": "g|sec-3|math-applied|fr|12",
    "format": "mcq",
    "prompt": "L'énergie cinétique d'une particule est :",
@@ -4261,7 +6820,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|12#3",
+   "id": "g|sec-3|math-applied|fr|12#39",
    "lessonId": "g|sec-3|math-applied|fr|12",
    "format": "mcq",
    "prompt": "Si la masse est mesurée en g et la vitesse en cm/s, l'unité de l'énergie cinétique est :",
@@ -4276,7 +6835,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|12#4",
+   "id": "g|sec-3|math-applied|fr|12#40",
    "lessonId": "g|sec-3|math-applied|fr|12",
    "format": "mcq",
    "prompt": "Dans l'exemple 1, un corps de masse 100 g animé de la vitesse v = 5i + 12j cm/s a une énergie cinétique, en erg, égale à :",
@@ -4291,7 +6850,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|13#1",
+   "id": "g|sec-3|math-applied|fr|13#43",
    "lessonId": "g|sec-3|math-applied|fr|13",
    "format": "mcq",
    "prompt": "La puissance est définie comme :",
@@ -4306,26 +6865,11 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|13#2",
+   "id": "g|sec-3|math-applied|fr|13#44",
    "lessonId": "g|sec-3|math-applied|fr|13",
    "format": "blank",
    "prompt": "Puissance = F : V et si V a le même sens que F alors Puissance = ______ .",
    "answer": "F V",
-   "generated": true,
-   "sourcePage": 148,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-applied|fr|13#3",
-   "lessonId": "g|sec-3|math-applied|fr|13",
-   "format": "mcq",
-   "prompt": "La puissance est :",
-   "options": [
-    "une grandeur scalaire définie à un instant donné en fonction de F et V",
-    "une grandeur vectorielle",
-    "toujours une grandeur constante"
-   ],
-   "answer": "une grandeur scalaire définie à un instant donné en fonction de F et V",
    "generated": true,
    "sourcePage": 148,
    "source": "authored"
@@ -4375,32 +6919,32 @@
   {
    "lessonId": "g|sec-3|math-applied|fr|8",
    "title": "2 - 1 Mouvement de corps varié de masse ou l'accélération",
-   "count": 5
+   "count": 46
   },
   {
    "lessonId": "g|sec-3|math-applied|fr|9",
    "title": "2 - 2 Mouvement de corps connectés",
-   "count": 5
+   "count": 42
   },
   {
    "lessonId": "g|sec-3|math-applied|fr|10",
    "title": "2 - 3 Impulsion",
-   "count": 4
+   "count": 44
   },
   {
    "lessonId": "g|sec-3|math-applied|fr|11",
    "title": "3 - 1 Travail",
-   "count": 5
+   "count": 39
   },
   {
    "lessonId": "g|sec-3|math-applied|fr|12",
    "title": "3 - 2 Énergie",
-   "count": 4
+   "count": 37
   },
   {
    "lessonId": "g|sec-3|math-applied|fr|13",
    "title": "3 - 3 Puissance",
-   "count": 3
+   "count": 41
   }
  ],
  "lessons": [
@@ -4489,5 +7033,5 @@
    "pageTo": 148
   }
  ],
- "sourceNoteEn": "Authored from the French applied mathematics student book (Latin text layer, offset +4); arithmetic answers computed in code. Manifest ranges for lessons 3-2 and 3-3 are one page each (book issue)."
+ "sourceNoteEn": "Authored from the French applied mathematics student book (Latin text layer, offset +4); arithmetic answers computed in code."
 }

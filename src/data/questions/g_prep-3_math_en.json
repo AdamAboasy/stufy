@@ -90,10 +90,10 @@
    "options": [
     "a^3 b^3",
     "-a^5 b^3",
-    "a^6 b^2",
-    "-a^6 b^2"
+    "a^6 b^2 (option 3)",
+    "-a^6 b^2 (negative)"
    ],
-   "answer": "a^6 b^2",
+   "answer": "a^6 b^2 (option 3)",
    "generated": true,
    "sourcePage": 5,
    "source": "printed"
@@ -548,12 +548,12 @@
    "format": "mcq",
    "prompt": "If 3^(-x) = 3 , what is the value of x ?",
    "options": [
-    "-3",
-    "-1",
-    "1",
-    "3"
+    "-3 (negative)",
+    "-1 (negative)",
+    "1 (option 3)",
+    "3 (option 4)"
    ],
-   "answer": "-1",
+   "answer": "-1 (negative)",
    "generated": true,
    "sourcePage": 10,
    "source": "printed"
@@ -751,9 +751,9 @@
    "prompt": "If (3^x × 27^x) ÷ 81^x = 2^(-2x) , what is the value of X ?",
    "options": [
     "0",
-    "1",
+    "1 (option 2)",
     "2",
-    "-1"
+    "-1 (negative)"
    ],
    "answer": "0",
    "generated": true,
@@ -880,10 +880,10 @@
    "options": [
     "(2 , 3)",
     "(2 , 1)",
-    "(-3 , 1)",
-    "(3 , 1)"
+    "(-3 , 1) (negative)",
+    "(3 , 1) (option 4)"
    ],
-   "answer": "(3 , 1)",
+   "answer": "(3 , 1) (option 4)",
    "generated": true,
    "sourcePage": 20,
    "source": "printed"
@@ -910,12 +910,12 @@
    "format": "mcq",
    "prompt": "What is the point of intersection of the curve of the function f , where f(x) = x^2 - 3x - 5 with the y-axis ?",
    "options": [
-    "(0 , -5)",
-    "(0 , -3)",
-    "(0 , 3)",
-    "(0 , 5)"
+    "(0 , -5) (negative)",
+    "(0 , -3) (negative)",
+    "(0 , 3) (option 3)",
+    "(0 , 5) (option 4)"
    ],
-   "answer": "(0 , -5)",
+   "answer": "(0 , -5) (negative)",
    "generated": true,
    "sourcePage": 20,
    "source": "printed"
@@ -943,8 +943,8 @@
    "prompt": "If the function f , where f(x) = (a+4)x^3 + x^2 - 5x + 6 is a quadratic function , what is the value of a ?",
    "options": [
     "-4",
-    "-5",
-    "5",
+    "-5 (negative)",
+    "5 (option 3)",
     "6"
    ],
    "answer": "-4",
@@ -958,12 +958,12 @@
    "format": "mcq",
    "prompt": "If -2 is the x-coordinate of the vertex of the curve of the function f , where f(x) = ax^2 + 12x + 7 , what is the value of a ?",
    "options": [
-    "3",
-    "2",
-    "-2",
-    "-3"
+    "3 (option 1)",
+    "2 (option 2)",
+    "-2 (negative)",
+    "-3 (negative)"
    ],
-   "answer": "3",
+   "answer": "3 (option 1)",
    "generated": true,
    "sourcePage": 20,
    "source": "printed"
@@ -1049,7 +1049,7 @@
    "source": "printed"
   },
   {
-   "id": "g|prep-3|math|en|3#16",
+   "id": "g|prep-3|math|en|3#15",
    "lessonId": "g|prep-3|math|en|3",
    "format": "open",
    "prompt": "If f is a function , where f(x) = x^2 - 10x + k and the vertex of the curve V is 13 length units away from the origin , what are the possible values of k ?",
@@ -1064,8 +1064,8 @@
    "format": "mcq",
    "prompt": "What is the set of zeros of the function f , where f(x) = -3x ?",
    "options": [
-    "{3}",
-    "{-3}",
+    "{3} (option 1)",
+    "{-3} (negative)",
     "{0}",
     "R - {0}"
    ],
@@ -1096,12 +1096,12 @@
    "format": "mcq",
    "prompt": "Which of the following has the set of zeros {-2 , 0} ?",
    "options": [
-    "f(x) = x^2 - 2x",
+    "f(x) = x^2 - 2x (negative)",
     "f(x) = x^3 + 8",
-    "f(x) = x^2 + 2x",
+    "f(x) = x^2 + 2x (positive)",
     "f(x) = x^2 - 4"
    ],
-   "answer": "f(x) = x^2 + 2x",
+   "answer": "f(x) = x^2 + 2x (positive)",
    "generated": true,
    "sourcePage": 25,
    "source": "printed"
@@ -1128,12 +1128,12 @@
    "format": "mcq",
    "prompt": "If (x + 3) is one of the factors of p(x) , which of the following is correct ?",
    "options": [
-    "p(0) = 3",
-    "p(0) = -3",
-    "p(3) = 0",
-    "p(-3) = 0"
+    "p(0) = 3 (option 1)",
+    "p(0) = -3 (negative)",
+    "p(3) = 0 (option 3)",
+    "p(-3) = 0 (negative)"
    ],
-   "answer": "p(-3) = 0",
+   "answer": "p(-3) = 0 (negative)",
    "generated": true,
    "sourcePage": 25,
    "source": "printed"
@@ -1144,12 +1144,12 @@
    "format": "mcq",
    "prompt": "If 1 is one of the zeros of the function p , which of the following is correct ?",
    "options": [
-    "p(0) = 1",
-    "p(0) = -1",
-    "p(1) = 0",
-    "p(-1) = 0"
+    "p(0) = 1 (option 1)",
+    "p(0) = -1 (negative)",
+    "p(1) = 0 (option 3)",
+    "p(-1) = 0 (negative)"
    ],
-   "answer": "p(1) = 0",
+   "answer": "p(1) = 0 (option 3)",
    "generated": true,
    "sourcePage": 25,
    "source": "printed"
@@ -1161,11 +1161,11 @@
    "prompt": "If {-3 , 3} is the set of zeros of the function f , where f(x) = x^2 + k , what is the value of k ?",
    "options": [
     "±3",
-    "9",
-    "-9",
-    "±9"
+    "9 (option 2)",
+    "-9 (negative)",
+    "±9 (option 4)"
    ],
-   "answer": "-9",
+   "answer": "-9 (negative)",
    "generated": true,
    "sourcePage": 25,
    "source": "printed"
@@ -1336,12 +1336,12 @@
    "format": "mcq",
    "prompt": "Which of the following values makes the algebraic fraction (x-1)/(x+2) undefined ?",
    "options": [
-    "1",
-    "2",
-    "-1",
-    "-2"
+    "1 (option 1)",
+    "2 (option 2)",
+    "-1 (negative)",
+    "-2 (negative)"
    ],
-   "answer": "-2",
+   "answer": "-2 (negative)",
    "generated": true,
    "sourcePage": 31,
    "source": "printed"
@@ -1352,12 +1352,12 @@
    "format": "mcq",
    "prompt": "Which of the following values makes the function f , where f(x) = (x+3)/(x-2) , equal to zero ?",
    "options": [
-    "-3",
-    "3",
-    "-2",
-    "2"
+    "-3 (negative)",
+    "3 (option 2)",
+    "-2 (negative)",
+    "2 (option 4)"
    ],
-   "answer": "-3",
+   "answer": "-3 (negative)",
    "generated": true,
    "sourcePage": 31,
    "source": "printed"
@@ -1368,8 +1368,8 @@
    "format": "mcq",
    "prompt": "What is the domain of the function g , where g(x) = (x^2 - x - 2)/(x^2 + 4) ?",
    "options": [
-    "R - {2}",
-    "R - {-2}",
+    "R - {2} (negative)",
+    "R - {-2} (option 2)",
     "R - {-4}",
     "R"
    ],
@@ -1401,11 +1401,11 @@
    "prompt": "What is the set of zeros of the function f , where f(x) = (x^2 - 2x)/(x^2 + 2x) ?",
    "options": [
     "{0}",
-    "{2}",
-    "{-2}",
+    "{2} (option 2)",
+    "{-2} (negative)",
     "{2 , 0}"
    ],
-   "answer": "{2}",
+   "answer": "{2} (option 2)",
    "generated": true,
    "sourcePage": 31,
    "source": "printed"
@@ -1416,12 +1416,12 @@
    "format": "mcq",
    "prompt": "If the domain of the function f , where f(x) = 2x/(x-a) , is equal to R - {-2} , what is the value of a ?",
    "options": [
-    "1",
-    "-1",
-    "2",
-    "-2"
+    "1 (option 1)",
+    "-1 (negative)",
+    "2 (option 3)",
+    "-2 (negative)"
    ],
-   "answer": "-2",
+   "answer": "-2 (negative)",
    "generated": true,
    "sourcePage": 31,
    "source": "printed"
@@ -1432,12 +1432,12 @@
    "format": "mcq",
    "prompt": "If the set of zeros of the function f , where f(x) = (x^2 - x + a)/(x + 2) , is {3} , what is the value of a ?",
    "options": [
-    "-6",
+    "-6 (negative)",
     "-2",
     "3",
-    "6"
+    "6 (option 4)"
    ],
-   "answer": "-6",
+   "answer": "-6 (negative)",
    "generated": true,
    "sourcePage": 31,
    "source": "printed"
@@ -1638,8 +1638,8 @@
    "format": "mcq",
    "prompt": "What is the common domain of the two functions f and g , if f(x) = 3/(x + 2) and g(x) = -1/(x - 2) ?",
    "options": [
-    "R - {2}",
-    "R - {-2}",
+    "R - {2} (negative)",
+    "R - {-2} (option 2)",
     "R - {-2 , 2}",
     "R"
    ],
@@ -1670,12 +1670,12 @@
    "format": "mcq",
    "prompt": "If f(x) = x/(x - k) and g(x) = -2/(x + 3) and the common domain of the two functions f and g is R - {-3} , what is the value of k ?",
    "options": [
-    "3",
-    "-3",
+    "3 (option 1)",
+    "-3 (negative)",
     "0",
     "-2"
    ],
-   "answer": "-3",
+   "answer": "-3 (negative)",
    "generated": true,
    "sourcePage": 36,
    "source": "printed"
@@ -1816,12 +1816,12 @@
    "format": "mcq",
    "prompt": "x/(x - 1) x (x^2 - 1)/x^2 = ......... ?",
    "options": [
-    "x/(x - 1)",
-    "(x - 1)/x",
-    "x/(x + 1)",
-    "(x + 1)/x"
+    "x/(x - 1) (negative)",
+    "(x - 1)/x (negative)",
+    "x/(x + 1) (positive)",
+    "(x + 1)/x (positive)"
    ],
-   "answer": "(x + 1)/x",
+   "answer": "(x + 1)/x (positive)",
    "generated": true,
    "sourcePage": 43,
    "source": "printed"
@@ -1850,10 +1850,10 @@
    "options": [
     "2",
     "3",
-    "29",
-    "-29"
+    "29 (option 3)",
+    "-29 (negative)"
    ],
-   "answer": "29",
+   "answer": "29 (option 3)",
    "generated": true,
    "sourcePage": 43,
    "source": "printed"
@@ -2120,8 +2120,8 @@
    "format": "mcq",
    "prompt": "What is the set of real zeros of the function f , where f(X) = X^2 + 4 ?",
    "options": [
-    "{-2}",
-    "{2}",
+    "{-2} (negative)",
+    "{2} (option 2)",
     "{-2 , 2}",
     "∅"
    ],
@@ -2607,11 +2607,11 @@
    "prompt": "What is the standard deviation of five consecutive integers if the smallest one is 3 ?",
    "options": [
     "√3",
-    "√2",
-    "2",
+    "√2 (root)",
+    "2 (option 3)",
     "1"
    ],
-   "answer": "√2",
+   "answer": "√2 (root)",
    "generated": true,
    "sourcePage": 105,
    "source": "printed"
@@ -2756,12 +2756,12 @@
    "format": "mcq",
    "prompt": "What is the standard form of the equation of the straight line whose angle of inclination is of measure 45° , and its Y-intercept is 3 ?",
    "options": [
-    "X - Y = -3",
-    "X + Y = -3",
-    "X - Y = 3",
-    "X + Y = 3"
+    "X - Y = -3 (negative)",
+    "X + Y = -3 (option 2)",
+    "X - Y = 3 (option 3)",
+    "X + Y = 3 (positive)"
    ],
-   "answer": "X - Y = -3",
+   "answer": "X - Y = -3 (negative)",
    "generated": true,
    "sourcePage": 107,
    "source": "printed"
@@ -2788,12 +2788,12 @@
    "format": "mcq",
    "prompt": "What is the slope of the perpendicular to the straight line whose equation is X = 3Y + 1 ?",
    "options": [
-    "-3",
-    "3",
-    "-1/3",
-    "1/3"
+    "-3 (negative)",
+    "3 (option 2)",
+    "-1/3 (negative)",
+    "1/3 (option 4)"
    ],
-   "answer": "-3",
+   "answer": "-3 (negative)",
    "generated": true,
    "sourcePage": 107,
    "source": "printed"
@@ -2804,8 +2804,8 @@
    "format": "mcq",
    "prompt": "What is the interquartile range of the data represented by the given stem-and-leaf plot : stems 3 with leaves 1 , 2 , 3 ; 4 with leaves 5 , 5 , 7 , 8 ; 5 with leaves 1 , 3 , 4 ; 6 with leaves 7 ( key : 3 | 1 means 3.1 ) ?",
    "options": [
-    "36",
-    "3.6",
+    "36 (option 1)",
+    "3.6 (option 2)",
     "4.7",
     "2"
    ],
@@ -2865,7 +2865,7 @@
    "source": "printed"
   },
   {
-   "id": "g|prep-3|math|en|3#17",
+   "id": "g|prep-3|math|en|3#16",
    "lessonId": "g|prep-3|math|en|3",
    "format": "open",
    "prompt": "In the given figure : The function f , where f(x) = x^2 - 2x + k + 1 is represented graphically by a curve whose vertex is V. If OA = 1/2 VA , find the value of k and the coordinates of the point C.",

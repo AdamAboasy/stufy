@@ -2390,9 +2390,9 @@
    "format": "mcq",
    "prompt": "The amplitude of z = -1 - sqrt3 i equals:",
    "options": [
-    "pi/3",
+    "3 / pi",
     "-2pi/3",
-    "2pi/3",
+    "3 / 2pi",
     "-pi/3"
    ],
    "answer": "-2pi/3",
@@ -2439,7 +2439,7 @@
    "prompt": "If the amplitude of z is pi/4 and of w is pi/3 then the amplitude of z w is:",
    "options": [
     "7pi/12",
-    "pi/12",
+    "12 / pi",
     "pi/7",
     "-pi/12"
    ],
@@ -2456,7 +2456,7 @@
    "options": [
     "pi/6",
     "5pi/6",
-    "-pi/6",
+    "-pi/7",
     "pi/5"
    ],
    "answer": "pi/6",
@@ -3167,8 +3167,8 @@
    "prompt": "The value of (1 + i)^4 equals:",
    "options": [
     "-4",
-    "4",
-    "4i",
+    "5",
+    "5i",
     "-4i"
    ],
    "answer": "-4",
@@ -3865,7 +3865,7 @@
    "prompt": "The value of 1 + omega + omega^2 equals:",
    "options": [
     "0",
-    "1",
+    "2",
     "3",
     "-1"
    ],
@@ -3883,7 +3883,7 @@
     "1",
     "omega",
     "omega^2",
-    "-1"
+    "-2"
    ],
    "answer": "1",
    "generated": true,
@@ -3931,7 +3931,7 @@
     "omega",
     "omega^2",
     "1",
-    "-omega"
+    "2omega"
    ],
    "answer": "omega",
    "generated": true,
@@ -5105,7 +5105,7 @@
    "prompt": "If a + b = 0 then:",
    "options": [
     "a = -b",
-    "a = b",
+    "b = a",
     "a = 2b",
     "a perpendicular to b"
    ],
@@ -5809,7 +5809,7 @@
    "prompt": "The cross product (1, 0, 0) x (0, 1, 0) equals:",
    "options": [
     "(0, 0, 1)",
-    "(0, 0, -1)",
+    "(1, 0, -1)",
     "(1, 1, 0)",
     "(0, 0, 0)"
    ],
@@ -5825,7 +5825,7 @@
    "prompt": "The cross product (0, 1, 0) x (1, 0, 0) equals:",
    "options": [
     "(0, 0, -1)",
-    "(0, 0, 1)",
+    "(1, 0, 1)",
     "(1, 1, 0)",
     "(0, 0, 0)"
    ],
@@ -7357,7 +7357,7 @@
    "prompt": "The derivative of sin x + cos x equals:",
    "options": [
     "cos x - sin x",
-    "cos x + sin x",
+    "2cos x",
     "-sin x - cos x",
     "sec^2 x"
    ],
@@ -7423,7 +7423,7 @@
     "2(x+1)",
     "(x+1)",
     "2x",
-    "2x+1"
+    "3x+1"
    ],
    "answer": "2(x+1)",
    "generated": true,
@@ -7853,9 +7853,9 @@
    "prompt": "The slope of the tangent to x^2+y^2=25 at (4, 3) equals:",
    "options": [
     "-4/3",
-    "4/3",
+    "4/5",
     "-3/4",
-    "3/4"
+    "3/5"
    ],
    "answer": "-4/3",
    "generated": true,
@@ -8327,9 +8327,9 @@
    "prompt": "The second derivative of y = sin x equals:",
    "options": [
     "-sin x",
-    "sin x",
+    "2sin x",
     "cos x",
-    "-cos x"
+    "2cos x"
    ],
    "answer": "-sin x",
    "generated": true,
@@ -9989,7 +9989,7 @@
    "prompt": "The critical point of y = x^2 + 4x is:",
    "options": [
     "x = -2",
-    "x = 2",
+    "2 = x",
     "x = 4",
     "x = 0"
    ],
@@ -10891,7 +10891,7 @@
    "prompt": "The point of inflection of y = x^3 is at:",
    "options": [
     "x = 0",
-    "x = 1",
+    "1 = x",
     "x = -1",
     "none"
    ],
@@ -12059,7 +12059,7 @@
     "2^x/ln 2 + c",
     "2^x + c",
     "x 2^x + c",
-    "2^x ln 2 + c"
+    "3^x ln 2 + c"
    ],
    "answer": "2^x/ln 2 + c",
    "generated": true,
@@ -12577,7 +12577,7 @@
     "(x - 1)e^x + c",
     "x e^x + c",
     "e^x + c",
-    "(x + 1)e^x + c"
+    "(x + 2)e^x + c"
    ],
    "answer": "(x - 1)e^x + c",
    "generated": true,
@@ -12623,7 +12623,7 @@
    "prompt": "The integral of x cos x dx equals:",
    "options": [
     "x sin x + cos x + c",
-    "x sin x - cos x + c",
+    "x cos x + sin x + c",
     "-x cos x + c",
     "sin x + c"
    ],
@@ -13062,7 +13062,7 @@
    "options": [
     "0",
     "1",
-    "2",
+    "3",
     "-2"
    ],
    "answer": "0",

@@ -186,6 +186,8 @@ def check(path):
         elif bank['bookKey'] in ALLOWED_EMPTY:
             print('   warn: lesson with no questions (allow-listed): %s' % lid, file=sys.stderr)
         else:
+            if (bank['bookKey'], lid) in NON_LESSON:
+                continue
             problems.append('lesson with no questions and the book is not in emptyLessonsAllowed: %s' % lid)
 
     def _n(a):
@@ -195,6 +197,13 @@ def check(path):
         a = a.replace('\u0649', '\u064a').replace('\u0629', '\u0647')
         return re.sub(r'[^\w]', '', a, flags=re.UNICODE)
     for question in bank['questions']:
+        if question.get('format') == 'blank':
+            a = re.sub(r'[\u064B-\u0652\u0670\u06D6-\u06ED]', '', question.get('answer') or '')
+            a = re.sub(r'[\u0623\u0625\u0622\u0671]', '\u0627', a).replace('\u0649', '\u064a').replace('\u0629', '\u0647')
+            a = re.sub(r'[^\w]|_', '', a, flags=re.UNICODE).strip()
+            if not a and bank['bookKey'] not in BLANK_EMPTY_ALLOWED:
+                problems.append('blank answer normalises to empty (any input grades correct): %s answer=%r'
+                                % (question.get('id'), question.get('answer')))
         opts = question.get('options') or []
         if len(opts) < 2:
             continue
@@ -240,6 +249,30 @@ def _allowed_empty():
 
 
 ALLOWED_EMPTY = _allowed_empty()
+
+def _non_lesson_ids():
+    path = os.path.join(ROOT, 'src', 'data', 'ministry', 'overrides.json')
+    try:
+        rules = json.load(open(path, encoding='utf-8'))
+    except Exception:
+        return set()
+    return {(r.get('book'), r.get('lessonId')) for r in rules.get('nonLessonLessons', [])}
+
+
+NON_LESSON = _non_lesson_ids()
+
+def _blank_empty_allowed():
+    path = os.path.join(ROOT, 'src', 'data', 'ministry', 'overrides.json')
+    try:
+        rules = json.load(open(path, encoding='utf-8'))
+    except Exception:
+        return set()
+    return set(rules.get('blankEmptyAnswerAllowed', []))
+
+
+BLANK_EMPTY_ALLOWED = _blank_empty_allowed()
+
+
 
 def _allowed_option_collapse():
     path = os.path.join(ROOT, 'src', 'data', 'ministry', 'overrides.json')

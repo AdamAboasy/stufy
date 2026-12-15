@@ -348,7 +348,7 @@
    "prompt": "La résultante de deux forces de même sens a pour intensité :",
    "options": [
     "F1 + F2",
-    "F1 – F2",
+    "Aucune de ces réponses",
     "√(F12 + F22)"
    ],
    "answer": "F1 + F2",
@@ -363,7 +363,7 @@
    "prompt": "La résultante de deux forces opposées a pour intensité :",
    "options": [
     "|F1 – F2|",
-    "F1 + F2",
+    "Aucune de ces réponses",
     "√(F12 + F22)"
    ],
    "answer": "|F1 – F2|",
@@ -378,8 +378,8 @@
    "prompt": "La résultante de deux forces perpendiculaires a pour intensité :",
    "options": [
     "√(F12 + F22)",
-    "F1 + F2",
-    "|F1 – F2|"
+    "la somme des deux intensités",
+    "la différence des deux intensités"
    ],
    "answer": "√(F12 + F22)",
    "generated": true,
@@ -592,7 +592,7 @@
    "options": [
     "f = μ N",
     "f = N / μ",
-    "f = μ / N"
+    "Aucune de ces réponses"
    ],
    "answer": "f = μ N",
    "generated": true,
@@ -1264,7 +1264,7 @@
    "prompt": "L'équation d'un cercle de centre (a, b) et de rayon r est :",
    "options": [
     "(x - a)2 + (y - b)2 = r2",
-    "(x + a)2 + (y + b)2 = r2",
+    "Aucune de ces réponses",
     "x2 + y2 = r"
    ],
    "answer": "(x - a)2 + (y - b)2 = r2",
@@ -1378,7 +1378,7 @@
    "prompt": "Écrivez l'équation du cercle si son centre est le point M(7 ; -5) et il passe par le point A(3 ; 2).",
    "options": [
     "(x - 7)2 + (y + 5)2 = 65",
-    "(x + 7)2 + (y - 5)2 = 65",
+    "(x + 8)2 + (y - 5)2 = 65",
     "(x - 7)2 + (y + 5)2 = 33"
    ],
    "answer": "(x - 7)2 + (y + 5)2 = 65",
@@ -1393,7 +1393,7 @@
    "prompt": "Écrivez l'équation du cercle de diamètre [AB] où A(6 ; -4) et B(0 ; 2).",
    "options": [
     "(x - 3)2 + (y + 1)2 = 18",
-    "(x - 3)2 + (y - 1)2 = 18",
+    "(x - 4)2 + (y - 1)2 = 18",
     "(x - 6)2 + (y + 4)2 = 36"
    ],
    "answer": "(x - 3)2 + (y + 1)2 = 18",
@@ -1438,7 +1438,7 @@
    "prompt": "Trouvez le centre et la longueur du rayon du cercle (x + 3)2 + (y - 5)2 = 49.",
    "options": [
     "centre (-3 ; 5), rayon 7",
-    "centre (3 ; -5), rayon 7",
+    "centre (4 ; -5), rayon 7",
     "centre (-3 ; 5), rayon 49"
    ],
    "answer": "centre (-3 ; 5), rayon 7",
@@ -1453,7 +1453,7 @@
    "prompt": "Trouvez le centre et la longueur du rayon du cercle x2 + (y + 7)2 = 24.",
    "options": [
     "centre (0 ; -7), rayon 2√6",
-    "centre (0 ; 7), rayon 2√6",
+    "centre (1 ; 7), rayon 2√6",
     "centre (0 ; -7), rayon 24"
    ],
    "answer": "centre (0 ; -7), rayon 2√6",
@@ -1484,7 +1484,7 @@
    "options": [
     "x2 + y2 - 10 = 0",
     "x2 + y2 - 4 = 0",
-    "x2 + y2 + 10 = 0"
+    "x2 + y2 + 11 = 0"
    ],
    "answer": "x2 + y2 - 10 = 0",
    "generated": true,
@@ -1498,7 +1498,7 @@
    "prompt": "Écrivez la forme générale de l'équation du cercle de diamètre [AB] où A(3 ; -7) et B(5 ; 1).",
    "options": [
     "x2 + y2 - 8x + 6y + 8 = 0",
-    "x2 + y2 - 8x - 6y + 8 = 0",
+    "x2 + y2 - 9x - 6y + 8 = 0",
     "x2 + y2 - 4x + 3y + 8 = 0"
    ],
    "answer": "x2 + y2 - 8x + 6y + 8 = 0",
@@ -1513,7 +1513,7 @@
    "prompt": "Trouvez le centre et la longueur du rayon du cercle x2 + y2 - 4x + 6y - 12 = 0.",
    "options": [
     "centre (2 ; -3), rayon 5",
-    "centre (-2 ; 3), rayon 5",
+    "centre (-3 ; 3), rayon 5",
     "centre (2 ; -3), rayon 25"
    ],
    "answer": "centre (2 ; -3), rayon 5",
@@ -1528,7 +1528,7 @@
    "prompt": "Trouvez le centre et la longueur du rayon du cercle x2 + y2 + 2x = 8.",
    "options": [
     "centre (-1 ; 0), rayon 3",
-    "centre (1 ; 0), rayon 3",
+    "centre (2 ; 0), rayon 3",
     "centre (-1 ; 0), rayon 8"
    ],
    "answer": "centre (-1 ; 0), rayon 3",
@@ -1543,7 +1543,7 @@
    "prompt": "Trouvez le centre et la longueur du rayon du cercle x2 + y2 - 8x = 12.",
    "options": [
     "centre (4 ; 0), rayon 2√7",
-    "centre (-4 ; 0), rayon 2√7",
+    "centre (-5 ; 0), rayon 2√7",
     "centre (4 ; 0), rayon 12"
    ],
    "answer": "centre (4 ; 0), rayon 2√7",
@@ -1573,8 +1573,8 @@
    "prompt": "Laquelle de ces équations représente un cercle de centre (-4 ; 8) et de rayon 9 ?",
    "options": [
     "x2 + y2 + 8x - 16y - 1 = 0",
-    "x2 + y2 + 8x - 16y + 1 = 0",
-    "x2 + y2 - 8x + 16y - 1 = 0"
+    "x2 + y2 + 9x - 16y + 1 = 0",
+    "x2 + y2 - 7x + 16y - 1 = 0"
    ],
    "answer": "x2 + y2 + 8x - 16y - 1 = 0",
    "generated": true,

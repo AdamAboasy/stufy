@@ -86,7 +86,7 @@
    "id": "b|sec-2|math|fr|0#6",
    "lessonId": "b|sec-2|math|fr|0",
    "format": "blank",
-   "prompt": "Dans la formule n C r = n P r ÷ ______, on divise le nombre d'arrangements par la factorielle de r.",
+   "prompt": "Complétez la formule : n C r = n P r ÷ ______.",
    "answer": "r!",
    "generated": true,
    "sourcePage": 4,
@@ -1258,8 +1258,8 @@
    "id": "b|sec-2|math|fr|5#11",
    "lessonId": "b|sec-2|math|fr|5",
    "format": "blank",
-   "prompt": "Si la condition donnée est a > b, on la réécrit sous la forme a − b ______ 0 afin de faire apparaître un facteur positif.",
-   "answer": ">",
+   "prompt": "Si la condition donnée est a > b, on la réécrit sous la forme a − b est un nombre ______.",
+   "answer": "positif",
    "generated": true,
    "sourcePage": 31,
    "source": "authored"
@@ -3927,9 +3927,15 @@
   {
    "id": "b|sec-2|math|fr|15#13",
    "lessonId": "b|sec-2|math|fr|15",
-   "format": "blank",
-   "prompt": "Le reste de la division de P(x) par 4x + 3 est P(______).",
-   "answer": "−3/4",
+   "format": "mcq",
+   "prompt": "Le reste de la division de P(x) par 4x + 3 est :",
+   "options": [
+    "P(−3/4)",
+    "P(4/3)",
+    "P(3/2)",
+    "P(1/4)"
+   ],
+   "answer": "P(−3/4)",
    "generated": true,
    "sourcePage": 132,
    "source": "authored"
@@ -4943,7 +4949,27 @@
    "source": "authored"
   },
   {
+   "id": "b|sec-2|math|fr|5#12",
+   "lessonId": "b|sec-2|math|fr|5",
+   "format": "blank",
+   "prompt": "Si la condition donnée est a > b, on la réécrit sous la forme a − b est un nombre ______, afin de faire apparaître un facteur positif.",
+   "answer": "positif",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored"
+  },
+  {
    "id": "b|sec-2|math|fr|0#12",
+   "lessonId": "b|sec-2|math|fr|0",
+   "format": "blank",
+   "prompt": "Dans la formule n C r = n P r ÷ ______, on divise le nombre d'arrangements par la factorielle de r.",
+   "answer": "r!",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|0#13",
    "lessonId": "b|sec-2|math|fr|0",
    "format": "open",
    "prompt": "Quel est le terme de rang k + 1 dans le développement de (a + b)n ?",
@@ -4953,7 +4979,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|0#13",
+   "id": "b|sec-2|math|fr|0#14",
    "lessonId": "b|sec-2|math|fr|0",
    "format": "open",
    "prompt": "Dans le développement de (a + b + c)n, comment s'écrit le terme contenant apbᑫcr ?",
@@ -5313,7 +5339,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|5#12",
+   "id": "b|sec-2|math|fr|5#13",
    "lessonId": "b|sec-2|math|fr|5",
    "format": "open",
    "prompt": "Si x > y, démontrez que 3x − 4y > 2x − 3y.",
@@ -5323,7 +5349,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|5#13",
+   "id": "b|sec-2|math|fr|5#14",
    "lessonId": "b|sec-2|math|fr|5",
    "format": "open",
    "prompt": "Si a > c et b > d, démontrez que ab + cd > ad + bc.",
@@ -5333,7 +5359,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|5#14",
+   "id": "b|sec-2|math|fr|5#15",
    "lessonId": "b|sec-2|math|fr|5",
    "format": "open",
    "prompt": "Si a > 1 et b > 1, démontrez que ab + 1 > a + b.",
@@ -5343,7 +5369,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|5#15",
+   "id": "b|sec-2|math|fr|5#16",
    "lessonId": "b|sec-2|math|fr|5",
    "format": "open",
    "prompt": "Si a > b > x > y, démontrez que ax + by > ay + bx.",
@@ -5353,7 +5379,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|5#16",
+   "id": "b|sec-2|math|fr|5#17",
    "lessonId": "b|sec-2|math|fr|5",
    "format": "open",
    "prompt": "Si a > b > c > 0 et x > y > z > 0, démontrez que ax + by + cz > ay + bz + cx.",
@@ -5997,7 +6023,7 @@
   {
    "lessonId": "b|sec-2|math|fr|0",
    "title": "Chapitre 1 - Démonstrations algébriques",
-   "count": 11
+   "count": 12
   },
   {
    "lessonId": "b|sec-2|math|fr|1",
@@ -6022,7 +6048,7 @@
   {
    "lessonId": "b|sec-2|math|fr|5",
    "title": "Concept 5 Inégalités",
-   "count": 11
+   "count": 12
   },
   {
    "lessonId": "b|sec-2|math|fr|6",

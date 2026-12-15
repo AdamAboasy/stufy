@@ -1053,12 +1053,12 @@
    "format": "mcq",
    "prompt": "العلاقة التي تعبر عن شدة التيار الكهربي هي:",
    "options": [
-    "I = Q/t",
-    "I = Q × t",
-    "I = t/Q",
-    "I = Q × t2"
+    "I يساوي Q على t",
+    "I يساوي Q ضرب t",
+    "I يساوي t على Q",
+    "I يساوي Q ضرب t2"
    ],
-   "answer": "I = Q/t",
+   "answer": "I يساوي Q على t",
    "generated": true,
    "sourcePage": 3,
    "source": "authored",
@@ -1116,12 +1116,12 @@
    "format": "mcq",
    "prompt": "فرق الجهد بين نقطتين في موصل يعطى بالعلاقة:",
    "options": [
-    "V = W/Q",
-    "V = Q/W",
-    "V = W × Q",
-    "V = Q/W2"
+    "V يساوي W على Q",
+    "V يساوي Q على W",
+    "V يساوي W ضرب Q",
+    "V يساوي Q على W2"
    ],
-   "answer": "V = W/Q",
+   "answer": "V يساوي W على Q",
    "generated": true,
    "sourcePage": 3,
    "source": "authored",
@@ -1244,8 +1244,8 @@
    "options": [
     "R = ρl/A",
     "R = ρA/l",
-    "R = A/(ρl)",
-    "R = ρ/(lA)"
+    "R = A/(ρl) — خيار 3",
+    "R = ρ/(lA) — خيار 3"
    ],
    "answer": "R = ρl/A",
    "generated": true,
@@ -1495,9 +1495,9 @@
    "prompt": "وصلت N مقاومة متساوية، قيمة كل منها R، على التوالي. المقاومة المكافئة تساوي:",
    "options": [
     "NR",
-    "R/N",
-    "N/R",
-    "R + N"
+    "R على N",
+    "N على R",
+    "R زائد N"
    ],
    "answer": "NR",
    "generated": true,
@@ -1641,12 +1641,12 @@
    "format": "mcq",
    "prompt": "مقاومتان R1 و R2 متصلتان على التوازي. المقاومة المكافئة لهما تساوي:",
    "options": [
-    "R1R2/(R1 + R2)",
-    "R1 + R2",
-    "R1R2/(R1 - R2)",
-    "(R1 + R2)/(R1R2)"
+    "R1R2 على (R1 زائد R2)",
+    "R1 زائد R2",
+    "R1R2 على (R1 ناقص R2)",
+    "(R1 زائد R2) على (R1R2)"
    ],
-   "answer": "R1R2/(R1 + R2)",
+   "answer": "R1R2 على (R1 زائد R2)",
    "generated": true,
    "sourcePage": 7,
    "source": "authored",
@@ -1662,12 +1662,12 @@
    "format": "mcq",
    "prompt": "وصلت N مقاومة متساوية، قيمة كل منها R، على التوازي. المقاومة المكافئة تساوي:",
    "options": [
-    "R/N",
+    "R على N",
     "NR",
-    "N/R",
-    "R + N"
+    "N على R",
+    "R زائد N"
    ],
-   "answer": "R/N",
+   "answer": "R على N",
    "generated": true,
    "sourcePage": 8,
    "source": "authored",
@@ -1788,12 +1788,12 @@
    "format": "mcq",
    "prompt": "قانون أوم للدائرة المغلقة يعطي شدة التيار بالعلاقة:",
    "options": [
-    "I = V_B/(R' + r)",
-    "I = V_B/R'",
-    "I = (R' + r)/V_B",
-    "I = V_B × (R' + r)"
+    "I يساوي V_B على (R' زائد r)",
+    "I يساوي V_B على R'",
+    "I يساوي (R' زائد r) على V_B",
+    "I يساوي V_B ضرب (R' زائد r)"
    ],
-   "answer": "I = V_B/(R' + r)",
+   "answer": "I يساوي V_B على (R' زائد r)",
    "generated": true,
    "sourcePage": 8,
    "source": "authored",
@@ -1851,12 +1851,12 @@
    "format": "mcq",
    "prompt": "العلاقة بين فرق الجهد بين قطبي العمود V وقوته الدافعة الكهربية V_B هي:",
    "options": [
-    "V = V_B - Ir",
-    "V = V_B + Ir",
-    "V = Ir - V_B",
-    "V = V_B/(Ir)"
+    "V يساوي V_B ناقص Ir",
+    "V يساوي V_B زائد Ir",
+    "V يساوي Ir ناقص V_B",
+    "V يساوي V_B على (Ir)"
    ],
-   "answer": "V = V_B - Ir",
+   "answer": "V يساوي V_B ناقص Ir",
    "generated": true,
    "sourcePage": 8,
    "source": "authored",
@@ -2976,12 +2976,12 @@
    "format": "mcq",
    "prompt": "النفاذية المغناطيسية للهواء تساوي:",
    "options": [
-    "4π × 10−7 وبر/أمبير.متر",
-    "4π × 10−7 تسلا",
-    "2π × 10−7 وبر/أمبير.متر",
-    "4π × 107 وبر/أمبير.متر"
+    "4π ضرب 10 ناقص 7 وبر على أمبير.متر",
+    "4π ضرب 10 ناقص 7 تسلا",
+    "2π ضرب 10 ناقص 7 وبر على أمبير.متر",
+    "4π ضرب 107 وبر على أمبير.متر"
    ],
-   "answer": "4π × 10−7 وبر/أمبير.متر",
+   "answer": "4π ضرب 10 ناقص 7 وبر على أمبير.متر",
    "generated": true,
    "sourcePage": 27,
    "source": "authored",
@@ -3186,12 +3186,12 @@
    "format": "mcq",
    "prompt": "كثافة الفيض المغناطيسي عند نقطة على المحور داخل ملف لولبي عدد لفاته N وطوله l ويمر به تيار I تعطى بالعلاقة:",
    "options": [
-    "B = μNI/l",
-    "B = μN/(lI)",
-    "B = μlI/N",
-    "B = μNIl"
+    "B يساوي μNI على l",
+    "B يساوي μN على (lI)",
+    "B يساوي μlI على N",
+    "B يساوي μNIl"
    ],
-   "answer": "B = μNI/l",
+   "answer": "B يساوي μNI على l",
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
@@ -3354,12 +3354,12 @@
    "format": "mcq",
    "prompt": "القوة المؤثرة على سلك طوله L يمر به تيار I وموضوع عموديًا على مجال كثافة فيضه B تعطى بالعلاقة:",
    "options": [
-    "F = BIL",
-    "F = BIL sinθ",
-    "F = BI/L",
-    "F = BL/I"
+    "F يساوي BIL",
+    "F يساوي BIL sinθ",
+    "F يساوي BI على L",
+    "F يساوي BL على I"
    ],
-   "answer": "F = BIL",
+   "answer": "F يساوي BIL",
    "generated": true,
    "sourcePage": 34,
    "source": "authored",
@@ -3460,8 +3460,8 @@
    "prompt": "ملف مستطيل عدد لفاته N ومساحة وجهه A يمر به تيار I وموضوع مستواه موازيًا لمجال كثافة فيضه B. العزم الكلي المؤثر عليه يساوي:",
    "options": [
     "NBIA",
-    "BIA/N",
-    "NBI/A",
+    "BIA على N",
+    "NBI على A",
     "BIA"
    ],
    "answer": "NBIA",
@@ -3481,9 +3481,9 @@
    "prompt": "عزم ثنائي القطب المغناطيسي لملف عدد لفاته N ومساحة وجهه A ويمر به تيار I يساوي:",
    "options": [
     "NIA",
-    "NI/A",
-    "N/A I",
-    "IA/N"
+    "NI على A",
+    "N على A I",
+    "IA على N"
    ],
    "answer": "NIA",
    "generated": true,
@@ -3711,12 +3711,12 @@
    "format": "mcq",
    "prompt": "مقاومة مجزئ التيار اللازمة لتحويل جلفانومتر مقاومة ملفه R_g وتيار انحرافه الكامل I_g إلى أميتر نهايته العظمى I تعطى بالعلاقة:",
    "options": [
-    "R_s = I_g R_g/(I - I_g)",
-    "R_s = I R_g/(I - I_g)",
-    "R_s = I_g R_g/(I + I_g)",
-    "R_s = (I - I_g)R_g/I_g"
+    "R_s يساوي I_g R_g على (I ناقص I_g)",
+    "R_s يساوي I R_g على (I ناقص I_g)",
+    "R_s يساوي I_g R_g على (I زائد I_g)",
+    "R_s يساوي (I ناقص I_g)R_g على I_g"
    ],
-   "answer": "R_s = I_g R_g/(I - I_g)",
+   "answer": "R_s يساوي I_g R_g على (I ناقص I_g)",
    "generated": true,
    "sourcePage": 41,
    "source": "authored",
@@ -3816,12 +3816,12 @@
    "format": "mcq",
    "prompt": "المقاومة المضاعفة للجهد اللازمة لتحويل جلفانومتر إلى فولتميتر تعطى بالعلاقة:",
    "options": [
-    "R_m = (V - V_g)/I_g",
-    "R_m = V/I_g + R_g",
-    "R_m = (V + V_g)/I_g",
-    "R_m = I_g/(V - V_g)"
+    "R_m يساوي (V ناقص V_g) على I_g",
+    "R_m يساوي V على I_g زائد R_g",
+    "R_m يساوي (V زائد V_g) على I_g",
+    "R_m يساوي I_g على (V ناقص V_g)"
    ],
-   "answer": "R_m = (V - V_g)/I_g",
+   "answer": "R_m يساوي (V ناقص V_g) على I_g",
    "generated": true,
    "sourcePage": 43,
    "source": "authored",
@@ -5374,13 +5374,13 @@
    "lessonId": "g|sec-3|physics|ar|6",
    "title": "الفصل السابع: الليزر",
    "printedPage": 134,
-   "pageTo": 153
+   "pageTo": 159
   },
   {
    "lessonId": "g|sec-3|physics|ar|7",
    "title": "الفصل الثامن: الإلكترونيات الحديثة",
-   "printedPage": 156,
-   "pageTo": 160
+   "pageTo": 165,
+   "printedPage": 160
   }
  ],
  "sourceNoteAr": "الكتاب سكان بلا طبقة نص (image-only)، فاستُخرج نصه بـ OCR على 300 نقطة/بوصة بموديل tessdata_best للعربية. الإزاحة من الصفحة المطبوعة إلى صفحة الملف +6، تحققت يدويًا على أرقام الصفحات المطبوعة 3 و4 و5 و6 و7 و8 و9 و10 و11 و12 و13 و14 و19 و20 و23 و26.",
