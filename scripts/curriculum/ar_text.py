@@ -10,9 +10,13 @@ import unicodedata
 
 LIGATURES = [('األ', 'الأ'), ('اإل', 'الإ'), ('اآل', 'الآ'), ('اال', 'الا')]
 
+# Whole-word repairs only. As substring rules these two would corrupt correct
+# words: تعالى would become تعإلى, والى would become وإلى.
+EXACT = {'فى': 'في', 'الى': 'إلى'}
+
 WORDS = [
     ('العالق', 'العلاق'), ('الذى', 'الذي'), ('التى', 'التي'),
-    ('اللذى', 'اللذي'), ('اللتى', 'اللتي'), ('فى', 'في'), ('الى', 'إلى'),
+    ('اللذى', 'اللذي'), ('اللتى', 'اللتي'),
     ('مجاالت', 'مجالات'), ('الحاالت', 'الحالات'), ('حاالت', 'حالات'),
     ('مالحظ', 'ملاحظ'), ('خالل', 'خلال'), ('الاختالف', 'الاختلاف'),
     ('اختالف', 'اختلاف'), ('استخدام', 'استخدام'),
@@ -31,6 +35,8 @@ def clean(text):
 
 
 def _fix_word(word):
+    if word in EXACT:
+        return EXACT[word]
     for bad, good in LIGATURES:
         word = word.replace(bad, good)
     for bad, good in WORDS:
