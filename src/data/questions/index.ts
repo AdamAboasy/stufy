@@ -24,6 +24,7 @@ import a_sec_1_sarf_any from './a_sec-1_sarf_any.json';
 import a_sec_1_tafsir_any from './a_sec-1_tafsir_any.json';
 import a_sec_1_tawhid_any from './a_sec-1_tawhid_any.json';
 import a_sec_2_arud_any from './a_sec-2_arud_any.json';
+import a_sec_2_balagha_any from './a_sec-2_balagha_any.json';
 import a_sec_2_fiqh_hanafi_any from './a_sec-2_fiqh-hanafi_any.json';
 import a_sec_2_fiqh_maliki_any from './a_sec-2_fiqh-maliki_any.json';
 import a_sec_2_fiqh_shafii_any from './a_sec-2_fiqh-shafii_any.json';
@@ -173,6 +174,7 @@ const BANKS: Record<string, QuestionBank> = {
   'a|sec-1|tafsir|any': a_sec_1_tafsir_any as QuestionBank,
   'a|sec-1|tawhid|any': a_sec_1_tawhid_any as QuestionBank,
   'a|sec-2|arud|any': a_sec_2_arud_any as QuestionBank,
+  'a|sec-2|balagha|any': a_sec_2_balagha_any as QuestionBank,
   'a|sec-2|fiqh-hanafi|any': a_sec_2_fiqh_hanafi_any as QuestionBank,
   'a|sec-2|fiqh-maliki|any': a_sec_2_fiqh_maliki_any as QuestionBank,
   'a|sec-2|fiqh-shafii|any': a_sec_2_fiqh_shafii_any as QuestionBank,
