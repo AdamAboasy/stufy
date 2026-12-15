@@ -41,8 +41,8 @@ export const PendingActivationPage: React.FC<Props> = ({ student, isArabic, onAc
   };
 
   return (
-    <div className="min-h-screen bg-white text-slate-800 flex flex-col items-center justify-center p-4">
-      <div className="w-full max-w-md panel rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-lg space-y-5">
+    <div className="min-h-screen bg-surface text-slate-800 flex flex-col items-center justify-center p-4">
+      <div className="w-full max-w-md panel rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-md space-y-5">
         <Logo variant="main" size="md" isArabic={isArabic} />
 
         <div className="space-y-1">
@@ -60,8 +60,8 @@ export const PendingActivationPage: React.FC<Props> = ({ student, isArabic, onAc
           <div className="p-3 rounded-2xl bg-slate-50 border border-slate-200 text-xs text-slate-700 space-y-1">
             <div className="font-bold text-slate-900">{isArabic ? 'طلبك' : 'Your request'}</div>
             <div>
-              {plan} — {monthLabel(months, isArabic)}
-              {price ? (isArabic ? ` — ${price} جنيه` : ` — ${price} EGP`) : ''}
+              {plan}, {monthLabel(months, isArabic)}
+              {price ? (isArabic ? `، ${price} جنيه` : `، ${price} EGP`) : ''}
             </div>
             {emailSent === true && (
               <div className="flex items-center gap-1.5 text-emerald-700">
@@ -87,7 +87,7 @@ export const PendingActivationPage: React.FC<Props> = ({ student, isArabic, onAc
             value={code}
             onChange={e => setCode(e.target.value.toUpperCase())}
             placeholder="SSP-PRO-2026-XXXX"
-            className="w-full px-4 py-2.5 rounded-xl bg-white border border-brand-blue/40 focus:border-brand-blue-dark text-slate-900 font-mono text-xs uppercase tracking-wider"
+            className="w-full px-4 py-2.5 rounded-xl bg-surface border border-brand-blue/40 focus:border-brand-blue-dark text-slate-900 font-mono text-xs uppercase tracking-wider"
           />
           {error && (
             <div role="alert" className="p-3 rounded-xl bg-red-50 border border-red-300/60 text-red-800 text-xs">

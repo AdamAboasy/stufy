@@ -7,6 +7,7 @@ import { PlansSection } from '../plans/PlansSection';
 import { formatHours, hoursHint, STUDY_HOUR_OPTIONS } from '../../lib/studyHours';
 import { monthLabel, priceFor } from '../../lib/pricing';
 import { ERROR_TEXT, cleanPhone, emptyDraft, firstStepError, type RegStep, type RegistrationDraft } from '../../lib/registration';
+import { track } from '../../lib/analytics';
 import { passwordIssueMessage, passwordIssue } from '../../lib/passwordPolicy';
 import { preloadCaptcha } from '../../lib/recaptcha';
 import type { AcademicPath, Gender, SubscriptionPlan } from '../../types';
@@ -42,6 +43,13 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [showPw, setShowPw] = useState(false);
+  const started = React.useRef(false);
+
+  /** كل رسالة خطأ بقت تمر من هنا، فالقياس ما بيفوتش حالة */
+  const fail = (message: string, kind: string) => {
+    setError(message);
+    void track('signup_error', { step, kind });
+  };
 
   useEffect(() => preloadCaptcha(), []);
 
@@ -52,6 +60,7 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
   const go = (to: RegStep) => {
     setError(null);
     setStep(to);
+    void track('signup_step', { step: to, lang: isArabic ? 'ar' : 'en' });
     window.scrollTo?.({ top: 0 });
   };
 
@@ -59,21 +68,21 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
     setError(null);
     const e = firstStepError(step, d);
     if (e && !(step === 4 && e === 'password')) {
-      setError(isArabic ? ERROR_TEXT[e].ar : ERROR_TEXT[e].en);
+      fail(isArabic ? ERROR_TEXT[e].ar : ERROR_TEXT[e].en, e);
       return;
     }
     if (step === 1) {
       const missing = firstMissingQuestion(d.stage, path);
       if (missing || !finalizePath(d.stage, path)) {
         const m = QUESTION_ERRORS[missing || 'languageTrack'];
-        setError(isArabic ? m.ar : m.en);
+        fail(isArabic ? m.ar : m.en, missing || 'path');
         return;
       }
     }
     if (step === 4) {
       const issue = passwordIssue(d.password);
       if (issue) {
-        setError(passwordIssueMessage(issue, isArabic));
+        fail(passwordIssueMessage(issue, isArabic), issue);
         return;
       }
       const academicPath = finalizePath(d.stage, path);
@@ -97,7 +106,7 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
         price: priceFor(d.plan as SubscriptionPlan, d.months) ?? 0
       });
       setBusy(false);
-      if (!res.success) setError(res.error || (isArabic ? 'تعذّر إنشاء الحساب.' : 'Could not create the account.'));
+      if (!res.success) fail(res.error || (isArabic ? 'تعذّر إنشاء الحساب.' : 'Could not create the account.'), 'submit');
       return;
     }
     go((step + 1) as RegStep);
@@ -107,8 +116,14 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
     ? ['المرحلة والمسار', 'ساعات المذاكرة', 'الباقة', 'بياناتك']
     : ['Stage & path', 'Study hours', 'Plan', 'Your details'];
 
+  const markStarted = () => {
+    if (started.current) return;
+    started.current = true;
+    void track('signup_start', { lang: isArabic ? 'ar' : 'en' });
+  };
+
   return (
-    <div className="space-y-4">
+    <div className="space-y-4" onClick={markStarted} onKeyDown={markStarted}>
       {/* progress */}
       <div>
         <div className="flex items-center justify-between text-[11px] font-bold text-slate-600 mb-1.5">
@@ -156,6 +171,13 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
           </div>
           {d.stage && (
             <div className="p-3 rounded-2xl bg-slate-50/60 border border-slate-200">
+              {(d.stage === 'sec-2' || d.stage === 'sec-3') && (
+                <p className="mb-2.5 text-[11px] leading-relaxed text-slate-600">
+                  {isArabic
+                    ? 'البكالوريا نظام دراسي جوه تانية وتالتة ثانوي، مش مرحلة لوحدها، فبتختارها هنا في نفس الخطوة.'
+                    : 'Baccalaureate is a study system inside second and third secondary, not a stage of its own, so you pick it here in the same step.'}
+                </p>
+              )}
               <PathQuestions stageId={d.stage} value={path} onChange={setPath} isArabic={isArabic} />
             </div>
           )}
@@ -186,7 +208,7 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
           </div>
           {d.hours > 0 && (
             <p className="text-xs text-emerald-700 mt-3">
-              <b>{formatHours(d.hours, isArabic)}</b> — {hoursHint(d.hours, isArabic)}
+              <b>{formatHours(d.hours, isArabic)}</b>, {hoursHint(d.hours, isArabic)}
             </p>
           )}
         </div>
@@ -196,8 +218,8 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
         <div className="space-y-3">
           <p className="text-xs text-slate-500 leading-relaxed">
             {isArabic
-              ? 'اختار الباقة والمدة بس — مفيش دفع هنا. هنبعتلك كود التفعيل بعد التحويل، وتدخله في الصفحة اللي بعد التسجيل.'
-              : 'Just pick a plan and length — nothing is charged here. We send your activation code after payment and you enter it on the page after sign-up.'}
+              ? 'اختار الباقة والمدة بس، مفيش دفع هنا. تجربتك ٣ أيام تبدأ على طول، والكود بيبقى للتجديد بعد كده.'
+              : 'Just pick a plan and length, nothing is charged here. We send your activation code after payment and you enter it on the page after sign-up.'}
           </p>
           <PlansSection
             isArabic={isArabic}
@@ -207,8 +229,8 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
           {d.plan && (
             <p className="text-xs font-bold text-brand-blue-dark">
               {isArabic
-                ? `اخترت: ${d.plan} — ${monthLabel(d.months, true)} — ${priceFor(d.plan as SubscriptionPlan, d.months)} جنيه`
-                : `Selected: ${d.plan} — ${monthLabel(d.months, false)} — ${priceFor(d.plan as SubscriptionPlan, d.months)} EGP`}
+                ? `اخترت: ${d.plan}، ${monthLabel(d.months, true)}، ${priceFor(d.plan as SubscriptionPlan, d.months)} جنيه`
+                : `Selected: ${d.plan}, ${monthLabel(d.months, false)}, ${priceFor(d.plan as SubscriptionPlan, d.months)} EGP`}
             </p>
           )}
         </div>
@@ -282,7 +304,7 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
           </div>
           <p className="text-[11px] text-slate-500 leading-relaxed">
             {isArabic
-              ? 'بعد الإنهاء هنبعت بياناتك لفريق SSP وهتفتحلك صفحة إدخال كود التفعيل. محمي بـ Google reCAPTCHA.'
+              ? 'بعد الإنهاء تجربتك ٣ أيام تبدأ على طول على الباقة اللي اخترتها، ومش محتاج كود. محمي بـ Google reCAPTCHA.'
               : 'When you finish we send your details to the SSP team and open the activation-code page. Protected by Google reCAPTCHA.'}
           </p>
         </div>

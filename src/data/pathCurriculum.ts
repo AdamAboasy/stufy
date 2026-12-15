@@ -332,9 +332,9 @@ export const buildPathCurriculum = ({ stageId, path }: PathCurriculumInput): Sta
     subjects.some(s => s.verified)
       ? {
           sourceNoteAr:
-            'قوائم المواد من الخطة المنشورة، وعناوين الأبواب تقديرية إلا المواد المعلّمة «موثّق» (من ملفات وزارة التربية والتعليم).',
+            'قوائم المواد من الخطة المنشورة. الأبواب المكتوب جنبها «من فهرس كتاب الوزارة» ماخوذة من كتاب الوزارة نفسه، واللي مكتوب عليها «تقديري» فهرس كتابها مش منشور للترم ده.',
           sourceNoteEn:
-            'Subject lists follow the published plan; chapter titles are estimates except subjects marked verified (ministry files).'
+            'Subject lists follow the published plan. Topics marked "from the ministry book index" come from the ministry book itself; "estimated" means that book index is not published for this term.'
         }
       : { sourceNoteAr: base.sourceNoteAr, sourceNoteEn: base.sourceNoteEn };
 

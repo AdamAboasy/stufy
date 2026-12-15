@@ -1,17 +1,23 @@
-import React, { useState, useEffect, useRef, lazy } from 'react';
+import React, { useState, useEffect, useRef, lazy, Suspense } from 'react';
 import { Student, AuditLog, ViewTab, UserRole, GeneratedActivationCode, SubscriptionPlan, Gender, GeneratedPlan, StudyProfile, AcademicPath } from './types';
 import { findAcademicStage } from './data/academicStages';
 import { Logo } from './components/brand/Logo';
+import { UPDATE_EVENT, applyUpdate } from './lib/pwa';
 const StudentMonitoring = lazy(() => import('./components/admin/StudentMonitoring').then(m => ({ default: m.StudentMonitoring })));
 const StudentDeletionPanel = lazy(() => import('./components/admin/StudentDeletionPanel').then(m => ({ default: m.StudentDeletionPanel })));
 const ActivationCodeGenerator = lazy(() => import('./components/admin/ActivationCodeGenerator').then(m => ({ default: m.ActivationCodeGenerator })));
 const StudentProfileModal = lazy(() => import('./components/admin/StudentProfileModal').then(m => ({ default: m.StudentProfileModal })));
 const AdminEditModal = lazy(() => import('./components/admin/AdminEditModal').then(m => ({ default: m.AdminEditModal })));
 const PasswordResetModal = lazy(() => import('./components/admin/PasswordResetModal').then(m => ({ default: m.PasswordResetModal })));
+const MeasurementDashboard = lazy(() => import('./components/admin/MeasurementDashboard').then(m => ({ default: m.MeasurementDashboard })));
 const AuditLogViewer = lazy(() => import('./components/admin/AuditLogViewer').then(m => ({ default: m.AuditLogViewer })));
 const StudentSupportMode = lazy(() => import('./components/admin/StudentSupportMode').then(m => ({ default: m.StudentSupportMode })));
 import { ActivationCodePage } from './components/student/ActivationCodePage';
-import { StudentDashboardView } from './components/student/StudentDashboardView';
+// لوحة الطالب بتحمّل محرك الخطة و٢١٦ كتاب منهج، فمش من حقها تكون في نفس
+// الملف اللي بيرسم شاشة الدخول. بتتحمّل بعد ما الطالب يدخل بس.
+const StudentDashboardView = lazy(() =>
+  import('./components/student/StudentDashboardView').then(m => ({ default: m.StudentDashboardView }))
+);
 import { LoginPage } from './components/auth/LoginPage';
 import {
   subscribeStudents,
@@ -34,11 +40,13 @@ import {
   getActivationCode,
   redeemCodeAndCreateStudent,
   createPendingStudent,
-  describeDataError
+  describeDataError,
+  createTrialStudent
 } from './lib/activationService';
 
 import { subscribeAuditLogs, pushAuditLog } from './lib/auditService';
 import { initAnalytics } from './lib/firebase';
+import { track } from './lib/analytics';
 import { generateStudentCode } from './lib/ids';
 import { initialsAvatar } from './lib/avatar';
 import { clampDailyHours } from './lib/studyHours';
@@ -67,6 +75,7 @@ import {
 } from './lib/authService';
 import { 
   Users, 
+  BarChart3,
   FileCheck2, 
   KeyRound, 
   Globe, 
@@ -81,7 +90,7 @@ import {
 /* ============================================================
    حفظ موضع الصفحة والتبويب عبر الريفريش
    sessionStorage بيتمسح لوحة المتصفح نفسها، فالتطبيق بيرجع
-   لنفس الحتة (تبويب + موضع تمرير) بعد الفريش بس — مش بعد إغلاق التبويب.
+   لنفس الحتة (تبويب + موضع تمرير) بعد الفريش بس، مش بعد إغلاق التبويب.
    ============================================================ */
 const UI_STATE_KEY = 'ssp_ui_state';
 type SavedUiState = { tab: ViewTab; y: number };
@@ -100,7 +109,7 @@ export const App: React.FC = () => {
   // Global App & Language State
   const [isArabic, setIsArabic] = useState<boolean>(true);
 
-  /* ---------- Authentication (Firebase Auth — no passwords in code) ---------- */
+  /* ---------- Authentication (Firebase Auth, no passwords in code) ---------- */
   const [session, setSession] = useState<AppSession | null>(null);
   // هوية الأدمن الفعلي (من جلسة Firebase) تتسجّل في سجل التدقيق
   const adminId = session?.uid || 'UNKNOWN-ADMIN';
@@ -127,7 +136,7 @@ export const App: React.FC = () => {
   }, [activeTab]);
 
   /* ============================================================
-     DATA LAYER — Firestore is the ONLY source of truth.
+     DATA LAYER, Firestore is the ONLY source of truth.
      مفيش أي نسخة محلية بتتخلط مع السيرفر: كل الأجهزة تشوف نفس البيانات.
      ============================================================ */
   const [students, setStudents] = useState<Student[]>([]);
@@ -167,7 +176,7 @@ export const App: React.FC = () => {
       }
     );
 
-    // Audit trail (best effort — needs rules to allow reads)
+    // Audit trail (best effort, needs rules to allow reads)
     const unsubscribeAudit = subscribeAuditLogs(
       logs => setAuditLogs(logs),
       error => console.warn('[firebase] audit listener', error)
@@ -606,8 +615,8 @@ export const App: React.FC = () => {
             : '❌ This activation code has been revoked.'
           : redeem.error === 'code-missing'
           ? isArabic
-            ? '❌ الكود مش موجود في قاعدة البيانات — تأكد منه أو اطلب كود جديد.'
-            : '❌ The code is not in the database — check it or request a new one.'
+            ? '❌ الكود مش موجود في قاعدة البيانات، تأكد منه أو اطلب كود جديد.'
+            : '❌ The code is not in the database, check it or request a new one.'
           : describeDataError(redeem.error || 'unknown', isArabic);
 
       // تنظيف: لو الحساب اتعمل للتو وفشلت أي خطوة بعده نمسحه فوراً
@@ -628,8 +637,8 @@ export const App: React.FC = () => {
     if (!linked.ok) {
       showToast(
         isArabic
-          ? '⚠️ الحساب اتسجل بس تعذّر ربط الدور — جرّب تسجيل الدخول تاني.'
-          : '⚠️ Account created but the role link failed — try signing in again.'
+          ? '⚠️ الحساب اتسجل بس تعذّر ربط الدور، جرّب تسجيل الدخول تاني.'
+          : '⚠️ Account created but the role link failed, try signing in again.'
       );
     }
 
@@ -674,7 +683,8 @@ export const App: React.FC = () => {
     const cap = await verifyCaptcha('register');
     if (!cap.ok) return { success: false, error: captchaFailedMessage(isArabic) };
 
-    const account = await studentEnsureAccount(p.email, p.password, isArabic);
+    // false: الإيميل المسجّل بالفعل يرجّع رسالة واضحة بدل ما يسجّل الدخول في نص التسجيل
+    const account = await studentEnsureAccount(p.email, p.password, isArabic, false);
     if (!account.ok || !account.uid) {
       return { success: false, error: account.error || (isArabic ? '❌ تعذّر إنشاء حساب الدخول.' : '❌ Could not create the sign-in account.') };
     }
@@ -704,15 +714,14 @@ export const App: React.FC = () => {
       preferredDailyHours: clampDailyHours(p.hours),
       studyProfile: null,
       status: 'Active',
-      subscriptionPlan: 'Free',
-      activationPending: true,
+      subscriptionPlan: p.plan,
       requestedPlan: p.plan,
       requestedMonths: p.months,
       registrationDate: nowIso,
       subscriptionExpiryDate: nowIso,
       lastActivity: nowIso,
       overallProgress: 0,
-      notes: 'Registered via wizard — awaiting activation code',
+      notes: 'Registered with a 3-day trial on the chosen plan',
       registeredDevices: [currentDeviceInfo(nowIso)],
       uploadedPdfs: [],
       subjects: [],
@@ -725,10 +734,28 @@ export const App: React.FC = () => {
         overallScore: 0, studyStreakDays: 0, totalHoursStudied: 0, quizAccuracyPercent: 0,
         averageDailyMinutes: 0, subjectMastery: [], weeklyActivity: []
       },
-      activationHistory: []
+      activationHistory: [
+        {
+          id: `trial-${Date.now()}`,
+          code: 'TRIAL',
+          plan: p.plan,
+          durationMonths: 0,
+          durationDays: 3,
+          isTrial: true,
+          activatedAt: nowIso,
+          expiresAt: nowIso,
+          status: 'Active',
+          paymentReference: 'TRIAL',
+          paymentMethod: 'Free Trial'
+        }
+      ]
     };
 
-    const created = await createPendingStudent(uid, newStudent as unknown as Record<string, unknown>);
+    const created = await createTrialStudent(uid, newStudent as unknown as Record<string, unknown>);
+    if (created.ok) {
+      void track('account_created', { plan: p.plan, months: p.months, stage: p.stage });
+      void track('trial_started', { plan: p.plan });
+    }
     if (!created.ok) {
       if (account.created) await deleteCurrentAuthUser().catch(() => undefined);
       else await adminSignOut().catch(() => undefined);
@@ -737,7 +764,7 @@ export const App: React.FC = () => {
 
     const linked = await linkStudentAccount(uid, p.email, uid);
     if (!linked.ok) {
-      showToast(isArabic ? '⚠️ الحساب اتسجل بس تعذّر ربط الدور — جرّب تسجيل الدخول تاني.' : '⚠️ Account created but the role link failed — try signing in again.');
+      showToast(isArabic ? '⚠️ الحساب اتسجل بس تعذّر ربط الدور، جرّب تسجيل الدخول تاني.' : '⚠️ Account created but the role link failed، try signing in again.');
     }
 
     setStudents(prev => [newStudent, ...prev.filter(st => st.id !== uid)]);
@@ -796,8 +823,8 @@ export const App: React.FC = () => {
     if (!saved.ok) {
       showToast(
         isArabic
-          ? `❌ لم يتم حفظ الكود في قاعدة البيانات (${describeDataError(saved.error || 'unknown', isArabic)}) — مفيش كود اتعمل.`
-          : `❌ The code was not saved (${describeDataError(saved.error || 'unknown', false)}) — nothing was created.`
+          ? `❌ لم يتم حفظ الكود في قاعدة البيانات (${describeDataError(saved.error || 'unknown', isArabic)})، مفيش كود اتعمل.`
+          : `❌ The code was not saved (${describeDataError(saved.error || 'unknown', false)}), nothing was created.`
       );
       return;
     }
@@ -913,8 +940,8 @@ export const App: React.FC = () => {
       setDataError(describeDataError(saved.error || 'unknown', isArabic));
       showToast(
         isArabic
-          ? `❌ لم يتم حفظ التعديلات (${saved.error}) — مفيش أي حاجة اتغيرت.`
-          : `❌ Changes were not saved (${saved.error}) — nothing was modified.`
+          ? `❌ لم يتم حفظ التعديلات (${saved.error})، مفيش أي حاجة اتغيرت.`
+          : `❌ Changes were not saved (${saved.error}), nothing was modified.`
       );
       return { success: false, error: saved.error };
     }
@@ -1021,8 +1048,8 @@ export const App: React.FC = () => {
     if (!gone) {
       setDataError(
         isArabic
-          ? 'السيرفر لسه بيرجّع الطالب بعد الحذف — راجع قواعد Firestore.'
-          : 'The server still returns this student after deletion — check Firestore rules.'
+          ? 'السيرفر لسه بيرجّع الطالب بعد الحذف، راجع قواعد Firestore.'
+          : 'The server still returns this student after deletion, check Firestore rules.'
       );
       return;
     }
@@ -1068,7 +1095,7 @@ export const App: React.FC = () => {
   };
 
   /* ============================================================
-     تصفير النظام (Super Admin only) — بداية نظيفة
+     تصفير النظام (Super Admin only)، بداية نظيفة
      ============================================================ */
   const handleResetAllData = async () => {
     const report = await wipeAllAppData();
@@ -1090,11 +1117,11 @@ export const App: React.FC = () => {
     showToast(
       report.ok
         ? isArabic
-          ? '✅ تم حذف كل البيانات — حسابك لسه شغّال ومحدش غيرك يقدر يدخل.'
-          : '✅ All data deleted — your account still works and nobody else can sign in.'
+          ? '✅ تم حذف كل البيانات، حسابك لسه شغّال ومحدش غيرك يقدر يدخل.'
+          : '✅ All data deleted, your account still works and nobody else can sign in.'
         : isArabic
-        ? '⚠️ تم الحذف لكن فيه عناصر فشلت — شوف التفاصيل.'
-        : '⚠️ Deletion finished but some items failed — see details.'
+        ? '⚠️ تم الحذف لكن فيه عناصر فشلت، شوف التفاصيل.'
+        : '⚠️ Deletion finished but some items failed, see details.'
     );
 
     return { ok: report.ok, summary, errors: report.errors };
@@ -1115,8 +1142,8 @@ export const App: React.FC = () => {
     if (!roleSynced) {
       showToast(
         isArabic
-          ? '⚠️ تم تحديث الملف لكن تعذّر تحديث دور الحساب في staff — سجّل دخول تاني للطالب.'
-          : '⚠️ Profile updated but the account role in staff was not updated — the student must sign in again.'
+          ? '⚠️ تم تحديث الملف لكن تعذّر تحديث دور الحساب في staff، سجّل دخول تاني للطالب.'
+          : '⚠️ Profile updated but the account role in staff was not updated, the student must sign in again.'
       );
     }
 
@@ -1235,8 +1262,8 @@ export const App: React.FC = () => {
     if (!verified?.generatedPlan || !verified?.studyProfile) {
       showToast(
         isArabic
-          ? '⚠️ السيرفر مارجّعش الجدول بعد الحفظ — جرّب تحديث الصفحة.'
-          : '⚠️ The server did not return the schedule after saving — try refreshing.'
+          ? '⚠️ السيرفر مارجّعش الجدول بعد الحفظ، جرّب تحديث الصفحة.'
+          : '⚠️ The server did not return the schedule after saving, try refreshing.'
       );
     }
 
@@ -1250,7 +1277,7 @@ export const App: React.FC = () => {
     showToast(
       isArabic
         ? 'تم توزيع منهج سنتك على أيامك وبناء الجدول الكامل!'
-        : 'Your year’s curriculum was distributed across your days — schedule ready!'
+        : 'Your year’s curriculum was distributed across your days, schedule ready!'
     );
   };
 
@@ -1272,6 +1299,10 @@ export const App: React.FC = () => {
         updatedAt: new Date().toISOString()
       };
     await handleSaveSetup(profile, plan, student);
+    void track('plan_created', {
+      subject: plan.subject,
+      hours: Math.round((plan.dailyMinutes / 60) * 10) / 10
+    });
   };
 
   // Password Reset Log Handler
@@ -1302,9 +1333,19 @@ export const App: React.FC = () => {
 
   // BOOTSTRAP GATE: بنستنى Firebase Auth يرجّع الجلسة قبل ما نقرر نعرض الدخول
   // (من غير كده الأدمن المسجّل كان هيشوف شاشة الدخول لكل تحميل)
-  if (!authReady) {
+  // شاشة الدخول مش مستنية التحقق من الجلسة: الزائر الجديد بيشوف الفورم فوراً،
+  // والتحقق بيكمّل في الخلفية. اللي داخل قبل كده بيفضل على السبينر لحد ما جلسته تتأكد.
+  const hasStoredSession = (() => {
+    try {
+      return !!localStorage.getItem('ssp_student_id');
+    } catch {
+      return false;
+    }
+  })();
+
+  if (!authReady && hasStoredSession) {
     return (
-      <div className="min-h-screen bg-white text-slate-700 flex flex-col items-center justify-center gap-4">
+      <div className="min-h-screen bg-surface text-slate-700 flex flex-col items-center justify-center gap-4">
         <Logo variant="main" size="md" isArabic={isArabic} />
         <div className="flex items-center gap-2 text-sm text-slate-500">
           <span className="w-4 h-4 border-2 border-brand-blue border-t-transparent rounded-full animate-spin" />
@@ -1331,6 +1372,7 @@ export const App: React.FC = () => {
     activeTab === 'students' ||
     activeTab === 'code_generator' ||
     activeTab === 'audit_logs' ||
+    activeTab === 'measurement' ||
     activeTab === 'delete_students';
 
   if (isProtectedAdminTab && !canSeeAdminPanel) {
@@ -1410,7 +1452,7 @@ export const App: React.FC = () => {
       // الجلسة رجعت بس ملف الطالب لسه بيتحمّل — مبنعرضش صفحة دخول كأنه خرج
       if (authReady && session && !isAdminRole(session?.role) && !studentDocLoaded) {
         return (
-          <div className="min-h-screen bg-white flex flex-col items-center justify-center gap-3 text-slate-500">
+          <div className="min-h-screen bg-surface flex flex-col items-center justify-center gap-3 text-slate-500">
             <div className="w-10 h-10 rounded-full border-2 border-brand-blue-dark border-t-transparent animate-spin" />
             <p className="text-xs font-semibold">{isArabic ? 'جاري فتح صفحتك…' : 'Opening your page…'}</p>
           </div>
@@ -1431,6 +1473,7 @@ export const App: React.FC = () => {
       );
     }
     return (
+      <Suspense fallback={<div className="min-h-screen bg-surface" aria-busy="true" />}>
       <StudentDashboardView
         student={activeStudentObj}
         isArabic={isArabic}
@@ -1457,6 +1500,7 @@ export const App: React.FC = () => {
         onSaveSetup={handleSaveSetup}
         onSavePlan={handleSaveGeneratedPlan}
       />
+      </Suspense>
     );
   }
 
@@ -1479,6 +1523,11 @@ export const App: React.FC = () => {
       label: isArabic ? 'سجلات التدقيق' : 'Audit Logs',
       icon: <FileCheck2 aria-hidden="true" className="w-5 h-5" />
     },
+    {
+      key: 'measurement',
+      label: isArabic ? 'القياس' : 'Measurement',
+      icon: <BarChart3 aria-hidden="true" className="w-5 h-5" />
+    },
     ...(isSuperAdmin
       ? [
           {
@@ -1495,12 +1544,52 @@ export const App: React.FC = () => {
       : [])
   ];
 
+  const [updateReady, setUpdateReady] = useState(false);
+
+  // أول فتح في يوم تاني — أهم رقم في التطبيق
+  useEffect(() => {
+    try {
+      const FIRST = 'ssp_first_seen_day';
+      const today = new Date();
+      const key = `${today.getFullYear()}-${`${today.getMonth() + 1}`.padStart(2, '0')}-${`${today.getDate()}`.padStart(2, '0')}`;
+      const first = localStorage.getItem(FIRST);
+      if (!first) {
+        localStorage.setItem(FIRST, key);
+        return;
+      }
+      if (first !== key && localStorage.getItem('ssp_return_d1_sent') !== key) {
+        const days = Math.round((new Date(`${key}T00:00:00`).getTime() - new Date(`${first}T00:00:00`).getTime()) / 86400000);
+        localStorage.setItem('ssp_return_d1_sent', key);
+        void track('return_d1', { days_since: days });
+      }
+    } catch {
+      /* نتجاهل */
+    }
+  }, []);
+
+  useEffect(() => {
+    const onUpdate = () => setUpdateReady(true);
+    window.addEventListener(UPDATE_EVENT, onUpdate);
+    return () => window.removeEventListener(UPDATE_EVENT, onUpdate);
+  }, []);
+
   return (
-    <div className="min-h-screen bg-white text-slate-800 flex flex-col font-sans selection:bg-brand-blue selection:text-white">
+    <div className="min-h-screen bg-surface text-slate-800 flex flex-col font-sans selection:bg-brand-blue selection:text-white">
+      {updateReady && (
+        <div className="sticky top-0 z-50 flex items-center justify-center gap-3 bg-slate-900 px-3 py-2 text-white" role="status">
+          <span className="text-xs font-bold">{isArabic ? 'فيه نسخة جديدة من التطبيق' : 'A new version is ready'}</span>
+          <button
+            onClick={() => void applyUpdate()}
+            className="min-h-[36px] rounded-lg bg-surface px-3 text-xs font-black text-slate-900"
+          >
+            {isArabic ? 'حدّث دلوقتي' : 'Update now'}
+          </button>
+        </div>
+      )}
 
       {/* Toast Notification Banner */}
       {toastMessage && (
-        <div className="fixed top-3 sm:top-5 left-1/2 -translate-x-1/2 z-[70] w-[calc(100%-1.5rem)] sm:w-auto sm:max-w-lg bg-emerald-900/95 border border-emerald-400/50 text-emerald-800 px-4 sm:px-6 py-3 rounded-2xl  text-[11px] sm:text-xs font-bold flex items-center gap-2 text-center">
+        <div className="fixed top-3 sm:top-5 left-1/2 -translate-x-1/2 layer-toast w-[calc(100%-1.5rem)] sm:w-auto sm:max-w-lg bg-emerald-900/95 border border-emerald-400/50 text-emerald-800 px-4 sm:px-6 py-3 rounded-2xl  text-[11px] sm:text-xs font-bold flex items-center gap-2 text-center">
           <ShieldCheck aria-hidden="true" className="w-4 h-4 text-emerald-700 shrink-0" />
           <span>{toastMessage}</span>
         </div>
@@ -1547,6 +1636,18 @@ export const App: React.FC = () => {
             </button>
 
             <button
+              onClick={() => setActiveTab('measurement')}
+              className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
+                activeTab === 'measurement'
+                  ? 'bg-brand-blue text-white'
+                  : 'text-slate-500 hover:text-slate-900 hover:bg-slate-100'
+              }`}
+            >
+              <BarChart3 aria-hidden="true" className="w-4 h-4" />
+              <span>{isArabic ? 'القياس' : 'Measurement'}</span>
+            </button>
+
+            <button
               onClick={() => setActiveTab('audit_logs')}
               className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
                 activeTab === 'audit_logs'
@@ -1567,7 +1668,7 @@ export const App: React.FC = () => {
                 onClick={() => setActiveTab('delete_students')}
                 className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
                   activeTab === 'delete_students'
-                    ? 'bg-red-600 text-slate-900 shadow-lg'
+                    ? 'bg-red-600 text-slate-900 shadow-md'
                     : 'text-slate-500 hover:text-red-700 hover:bg-red-100/40'
                 }`}
               >
@@ -1592,7 +1693,7 @@ export const App: React.FC = () => {
                   ? (isArabic ? `متصل بقاعدة البيانات المشتركة${sync.total !== undefined ? ` (${sync.total} طالب)` : ''}` : `Connected to the shared database${sync.total !== undefined ? ` (${sync.total} students)` : ''}`)
                   : sync.status === 'connecting'
                   ? (isArabic ? 'جاري الاتصال بقاعدة البيانات...' : 'Connecting to the database...')
-                  : (isArabic ? 'غير متصل بقاعدة البيانات — البيانات مش هتتزامن' : 'Database offline — data will not sync')
+                  : (isArabic ? 'غير متصل بقاعدة البيانات، البيانات مش هتتزامن' : 'Database offline، data will not sync')
               }
             >
               {cloudConnected ? <Cloud aria-hidden="true" className="w-3.5 h-3.5" /> : <CloudOff className="w-3.5 h-3.5" />}
@@ -1673,8 +1774,8 @@ export const App: React.FC = () => {
             {!studentsLoaded && sync.status !== 'connecting' && (
               <p className="text-[11px] text-slate-500">
                 {isArabic
-                  ? 'التطبيق مش بيعرض بيانات تجريبية — كل الطلاب اللي هتشوفهم جايين من قاعدة البيانات بس.'
-                  : 'No demo data is shown — every student you see comes from the database only.'}
+                  ? 'التطبيق مش بيعرض بيانات تجريبية، كل الطلاب اللي هتشوفهم جايين من قاعدة البيانات بس.'
+                  : 'No demo data is shown, every student you see comes from the database only.'}
               </p>
             )}
           </div>
@@ -1708,6 +1809,12 @@ export const App: React.FC = () => {
             onGenerateCode={handleGenerateCode}
             onRevokeCode={handleRevokeCode}
           />
+        )}
+
+        {activeTab === 'measurement' && (
+          <Suspense fallback={<div className="min-h-[40vh]" aria-busy="true" />}>
+            <MeasurementDashboard isArabic={isArabic} />
+          </Suspense>
         )}
 
         {activeTab === 'audit_logs' && (

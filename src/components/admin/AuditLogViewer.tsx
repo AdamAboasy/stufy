@@ -81,7 +81,7 @@ export const AuditLogViewer: React.FC<AuditLogViewerProps> = ({ logs, isArabic }
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             placeholder={isArabic ? 'بحث باسم الطالب، المعرف، الحقل...' : 'Search student, ID, field...'}
-            className="w-full pr-9 pl-4 rtl:pr-9 rtl:pl-4 py-2 rounded-xl bg-white border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-xs"
+            className="w-full pr-9 pl-4 rtl:pr-9 rtl:pl-4 py-2 rounded-xl bg-surface border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-xs"
           />
         </div>
 
@@ -92,7 +92,7 @@ export const AuditLogViewer: React.FC<AuditLogViewerProps> = ({ logs, isArabic }
             className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-colors ${
               sourceFilter === 'ALL'
                 ? 'bg-slate-200 text-slate-900'
-                : 'bg-white text-slate-500 hover:text-slate-900'
+                : 'bg-surface text-slate-500 hover:text-slate-900'
             }`}
           >
             {isArabic ? 'الكل' : 'All Events'}
@@ -102,7 +102,7 @@ export const AuditLogViewer: React.FC<AuditLogViewerProps> = ({ logs, isArabic }
             className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-colors flex items-center gap-1 ${
               sourceFilter === 'ADMIN'
                 ? 'bg-brand-blue text-white '
-                : 'bg-white text-blue-700 hover:bg-slate-200'
+                : 'bg-surface text-blue-700 hover:bg-slate-200'
             }`}
           >
             <ShieldAlert aria-hidden="true" className="w-3.5 h-3.5" />
@@ -113,7 +113,7 @@ export const AuditLogViewer: React.FC<AuditLogViewerProps> = ({ logs, isArabic }
             className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-colors flex items-center gap-1 ${
               sourceFilter === 'STUDENT'
                 ? 'bg-brand-blue text-white '
-                : 'bg-white text-blue-700 hover:bg-slate-200'
+                : 'bg-surface text-blue-700 hover:bg-slate-200'
             }`}
           >
             <User aria-hidden="true" className="w-3.5 h-3.5" />

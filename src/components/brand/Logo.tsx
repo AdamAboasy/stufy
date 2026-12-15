@@ -116,7 +116,6 @@ export const Logo: React.FC<LogoProps> = ({
     return (
       <div className={`flex flex-col items-center justify-center gap-4 ${className}`}>
         <div className="relative">
-          <div className="absolute inset-0 rounded-full bg-brand-blue/20 blur-xl animate-pulse" />
           {renderSymbol(currentHeight || 90)}
         </div>
         {showText && (
@@ -145,11 +144,11 @@ export const Logo: React.FC<LogoProps> = ({
         {showText && (
           <div className="flex flex-col justify-center">
             <div className="flex items-center gap-2">
-              <span className={`font-black text-lg tracking-tight ${theme === 'light' ? 'text-slate-900' : 'text-slate-900'}`}>
-                Smart Study
-              </span>
-              <span className="font-black text-lg text-slate-900">
-                Planner
+              <span
+                dir="ltr"
+                className="font-black text-lg tracking-tight text-slate-900"
+              >
+                Smart Study Planner
               </span>
             </div>
             <div className="flex items-center gap-1.5 mt-0.5">
@@ -176,11 +175,11 @@ export const Logo: React.FC<LogoProps> = ({
         {showText && (
           <div className="flex flex-col justify-center">
             <div className="flex items-center gap-2">
-              <span className={`font-black text-lg tracking-tight ${theme === 'light' ? 'text-slate-900' : 'text-slate-900'}`}>
-                Smart Study
-              </span>
-              <span className="font-black text-lg text-slate-900">
-                Planner
+              <span
+                dir="ltr"
+                className="font-black text-lg tracking-tight text-slate-900"
+              >
+                Smart Study Planner
               </span>
             </div>
             <div className="flex items-center gap-1.5 mt-0.5">
@@ -205,10 +204,9 @@ export const Logo: React.FC<LogoProps> = ({
         {showText && (
           <>
             <h1 className="text-2xl font-black tracking-tight text-slate-900 flex items-center justify-center gap-2">
-              <span>Smart Study</span>
-              <span className="text-slate-900">
-                Planner
-              </span>
+              {/* اسم لاتيني جوّه صفحة عربية: لازم عنصر واحد باتجاه ltr،
+                  وإلا الكلمتين بيتقلبوا (Planner Smart Study) */}
+              <span dir="ltr">Smart Study Planner</span>
             </h1>
             <p className="text-sm font-semibold text-slate-600 mt-1">
               {isArabic ? 'مخطط الدراسة والامتحانات الذكي' : 'Intelligent Academic Study & Revision System'}
@@ -228,15 +226,14 @@ export const Logo: React.FC<LogoProps> = ({
       {renderSymbol(currentHeight)}
       {showText && (
         <div className="flex flex-col justify-center min-w-0">
-          <div className="flex items-center gap-1 sm:gap-1.5 leading-none whitespace-nowrap">
-            <span className={`font-black text-[13px] sm:text-lg tracking-tight ${theme === 'light' ? 'text-slate-900' : 'text-slate-900'}`}>
-              Smart Study
-            </span>
-            <span className="font-black text-[13px] sm:text-lg text-slate-900">
-              Planner
-            </span>
-          </div>
-          <p className="text-[10px] sm:text-[11px] font-semibold text-slate-500 mt-1 leading-none whitespace-nowrap">
+          {/* اسم المنتج عنصر واحد باتجاهه الصح، عشان يترتب مرة واحدة في العربي والإنجليزي */}
+          <span
+            dir="ltr"
+            className="font-black text-[13px] sm:text-lg tracking-tight text-slate-900 leading-none whitespace-nowrap"
+          >
+            Smart Study Planner
+          </span>
+          <p className="text-[10px] sm:text-[11px] font-semibold text-slate-600 mt-1 leading-none whitespace-nowrap">
             {isArabic ? 'مخطط الدراسة الذكي' : 'AI Academic Planner'}
           </p>
         </div>

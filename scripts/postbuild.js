@@ -38,3 +38,14 @@ for (const [from, to] of copies) {
     console.warn(`[postbuild] could not copy ${from} → ${to}: ${err.message}`);
   }
 }
+
+// ختم رقم البناء في الـ service worker: النسخة القديمة بتتشال والجديدة بتحل مكانها،
+// والطالب بيشوف «فيه نسخة جديدة» بدل ما يقعد على نسخة قديمة.
+const buildId = Date.now().toString(36);
+for (const dir of ['dist', '.next']) {
+  const swPath = path.join(dir, 'sw.js');
+  if (fs.existsSync(swPath)) {
+    const stamped = fs.readFileSync(swPath, 'utf8').replace(/__BUILD__/g, buildId);
+    fs.writeFileSync(swPath, stamped);
+  }
+}

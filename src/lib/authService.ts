@@ -51,7 +51,7 @@ export const mapAuthError = (code: string, isArabic: boolean): string => {
     'auth/email-already-in-use': 'هذا البريد مسجّل بالفعل، جرّب تسجيل الدخول.',
     'auth/weak-password': 'كلمة المرور ضعيفة (٦ أحرف على الأقل).',
     'auth/invalid-email': 'صيغة البريد الإلكتروني غير صحيحة.',
-    'auth/too-many-requests': 'محاولات كثيرة — جرّب بعد شوية.',
+    'auth/too-many-requests': 'محاولات كثيرة، جرّب بعد شوية.',
     'auth/network-request-failed': 'مشكلة في الشبكة.',
     'auth/operation-not-allowed':
       'تسجيل الدخول بالإيميل/الباسورد غير مُفعّل في Firebase Auth (فعّله من Console → Authentication → Sign-in method).',
@@ -245,7 +245,14 @@ export const sendAdminPasswordReset = async (
 export const studentEnsureAccount = async (
   email: string,
   password: string,
-  isArabic: boolean
+  isArabic: boolean,
+  /**
+   * لو الإيميل مسجّل بالفعل: نسجّل الدخول ونكمّل (السلوك القديم)، ولا نرجّع خطأ واضح.
+   * التسجيل بتجربة ٣ أيام لازم يستخدم false: حساب موجود يعني إن الطالب عنده ملف
+   * بالفعل، وتسجيل الدخول في نص التسجيل كان بيقلب حالة الدخول ويعيد رسم الشاشة،
+   * فالطالب كان بيرجع لخطوة ١ من غير أي رسالة.
+   */
+  resumeExisting = true
 ): Promise<{ ok: boolean; uid?: string; created?: boolean; error?: string }> => {
   const clean = email.trim().toLowerCase();
   const isTaken = (code: string) =>
@@ -258,6 +265,14 @@ export const studentEnsureAccount = async (
     return { ok: true, uid: credential.user.uid, created: true };
   } catch (error) {
     if (isTaken(errCode(error))) {
+      if (!resumeExisting) {
+        return {
+          ok: false,
+          error: isArabic
+            ? '❌ البريد الإلكتروني ده عليه حساب بالفعل. سجّل دخولك من الشاشة الأولى، أو استخدم بريد تاني.'
+            : '❌ This email already has an account. Sign in from the first screen, or use another email.'
+        };
+      }
       try {
         const credential = await signInWithEmailAndPassword(auth, clean, password);
         return { ok: true, uid: credential.user.uid, created: false };

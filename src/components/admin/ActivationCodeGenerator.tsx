@@ -195,7 +195,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             placeholder={isArabic ? 'بحث بالرمز، اسم الطالب، الملاحظات...' : 'Search code, student, notes...'}
-            className="w-full pr-9 pl-4 rtl:pr-9 rtl:pl-4 py-2 rounded-xl bg-white border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-xs"
+            className="w-full pr-9 pl-4 rtl:pr-9 rtl:pl-4 py-2 rounded-xl bg-surface border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-xs"
           />
         </div>
 
@@ -203,7 +203,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
           <select
             value={statusFilter}
             onChange={(e) => setStatusFilter(e.target.value)}
-            className="px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 text-xs"
+            className="px-3 py-2 rounded-xl bg-surface border border-slate-300 text-slate-900 text-xs"
           >
             <option value="ALL">{isArabic ? 'جميع الحالات' : 'All Statuses'}</option>
             <option value="Active">{isArabic ? 'نشط وغير مستخدم' : 'Active (Available)'}</option>
@@ -214,7 +214,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
           <select
             value={planFilter}
             onChange={(e) => setPlanFilter(e.target.value)}
-            className="px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 text-xs"
+            className="px-3 py-2 rounded-xl bg-surface border border-slate-300 text-slate-900 text-xs"
           >
             <option value="ALL">{isArabic ? 'جميع الباقات' : 'All Plans'}</option>
             <option value="Free">Free Trial</option>
@@ -227,7 +227,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
       </div>
 
       {/* Codes Table */}
-      <div className="panel rounded-3xl border border-slate-200 overflow-hidden shadow-lg">
+      <div className="panel rounded-3xl border border-slate-200 overflow-hidden shadow-md">
         <div className="overflow-x-auto">
           <table className="w-full text-right rtl:text-right ltr:text-left text-xs">
             <thead className="bg-slate-50/80 border-b border-slate-200 text-slate-500 uppercase font-bold tracking-wider">
@@ -259,7 +259,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                       {/* Code String */}
                       <td className="py-4 px-4">
                         <div className="flex items-center gap-2">
-                          <span className="font-mono text-xs font-black text-brand-blue-dark tracking-wider bg-white px-2.5 py-1 rounded-lg border border-slate-200">
+                          <span className="font-mono text-xs font-black text-brand-blue-dark tracking-wider bg-surface px-2.5 py-1 rounded-lg border border-slate-200">
                             {code.code}
                           </span>
                           <button
@@ -366,7 +366,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
       {/* GENERATE CODE FORM MODAL */}
       {showGenerateModal && (
         <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-50/50 backdrop-blur-md flex items-center justify-center p-4">
-          <div className="panel max-w-lg w-full rounded-3xl p-6 border border-slate-200 shadow-lg space-y-4 bg-slate-50">
+          <div className="panel max-w-lg w-full rounded-3xl p-6 border border-slate-200 shadow-md space-y-4 bg-slate-50">
             <div className="flex items-center justify-between border-b border-slate-200 pb-3">
               <div className="flex items-center gap-2.5">
                 <div className="p-2 rounded-xl bg-brand-blue/20 text-brand-blue-dark">
@@ -386,7 +386,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                 <select
                   value={selectedPlan}
                   onChange={(e) => setSelectedPlan(e.target.value as SubscriptionPlan)}
-                  className="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900"
+                  className="w-full px-3 py-2 rounded-xl bg-surface border border-slate-300 text-slate-900"
                 >
                   <option value="Free">Free Trial</option>
                   <option value="Basic">Basic Plan</option>
@@ -407,7 +407,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                     disabled={trialMode}
                     value={durationMonths}
                     onChange={(e) => setDurationMonths(Number(e.target.value))}
-                    className="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900"
+                    className="w-full px-3 py-2 rounded-xl bg-surface border border-slate-300 text-slate-900"
                   >
                     <option value={1}>1 {isArabic ? 'شهر' : 'Month'}</option>
                     <option value={3}>3 {isArabic ? 'أشهر' : 'Months'}</option>
@@ -422,7 +422,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                   <select
                     value={maxDevices}
                     onChange={(e) => setMaxDevices(Number(e.target.value))}
-                    className="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900"
+                    className="w-full px-3 py-2 rounded-xl bg-surface border border-slate-300 text-slate-900"
                   >
                     <option value={1}>1 {isArabic ? 'جهاز واحد' : 'Device'}</option>
                     <option value={2}>2 {isArabic ? 'جهازان' : 'Devices'}</option>
@@ -438,7 +438,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                 <select
                   value={assignedStudentId}
                   onChange={(e) => setAssignedStudentId(e.target.value)}
-                  className="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900"
+                  className="w-full px-3 py-2 rounded-xl bg-surface border border-slate-300 text-slate-900"
                 >
                   <option value="">{isArabic ? '-- بدون تخصيص (كود عام / قسيمة) --' : '-- Generic / Voucher Code --'}</option>
                   {students.map(s => (
@@ -458,7 +458,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                   value={customPrefix}
                   onChange={(e) => setCustomPrefix(e.target.value)}
                   placeholder="e.g. SSP-PRO-VIP"
-                  className="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 font-mono"
+                  className="w-full px-3 py-2 rounded-xl bg-surface border border-slate-300 text-slate-900 font-mono"
                   dir="ltr"
                 />
               </div>
@@ -472,7 +472,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                   value={notes}
                   onChange={(e) => setNotes(e.target.value)}
                   placeholder={isArabic ? 'مثال: فودافون كاش رقم الإيصال 99410' : 'e.g. Vodafone Cash Ref #99410'}
-                  className="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900"
+                  className="w-full px-3 py-2 rounded-xl bg-surface border border-slate-300 text-slate-900"
                 />
               </div>
 
@@ -501,7 +501,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
       {/* RESULT MODAL UPON GENERATION */}
       {latestCode && (
         <div className="fixed inset-0 z-60 overflow-y-auto bg-slate-50/50 backdrop-blur-md flex items-center justify-center p-4">
-          <div className="panel max-w-md w-full rounded-3xl p-6 border-2 border-emerald-300/50 shadow-lg space-y-4 bg-slate-50 text-center">
+          <div className="panel max-w-md w-full rounded-3xl p-6 border-2 border-emerald-300/50 shadow-md space-y-4 bg-slate-50 text-center">
             <div className="w-14 h-14 rounded-2xl bg-emerald-50 text-emerald-700 border border-emerald-300/40 flex items-center justify-center mx-auto">
               <CheckCircle2 aria-hidden="true" className="w-8 h-8" />
             </div>
@@ -515,7 +515,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
               </p>
             </div>
 
-            <div className="p-4 rounded-2xl bg-white border border-slate-200 space-y-2">
+            <div className="p-4 rounded-2xl bg-surface border border-slate-200 space-y-2">
               <div className="font-mono text-base font-black text-brand-blue-dark tracking-widest select-all">
                 {latestCode.code}
               </div>

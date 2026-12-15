@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Check, Pause, Play, RotateCcw, Sprout } from 'lucide-react';
+import { track } from '../../lib/analytics';
 import type { StudySession } from '../../types';
 import {
   encouragement, formatClock, greeting, microMinutes, pickNextSession, secondsLeft
@@ -53,6 +54,7 @@ export const FocusCard: React.FC<FocusCardProps> = ({ sessions, today, name, isA
 
   const start = (minutes: number, isMicro: boolean) => {
     if (!next) return;
+    void track('session_started', { minutes, chapter: next.session.chapterTitle });
     activeId.current = next.session.id;
     setMicro(isMicro);
     const t = Date.now();
@@ -87,7 +89,7 @@ export const FocusCard: React.FC<FocusCardProps> = ({ sessions, today, name, isA
 
   const chip =
     next?.kind === 'overdue'
-      ? (isArabic ? 'جلسة اتأجلت — من غير قلق، ابدأ بيها' : 'A postponed session — no worries, start here')
+      ? (isArabic ? 'جلسة اتأجلت، من غير قلق، ابدأ بيها' : 'A postponed session، no worries, start here')
       : next?.kind === 'upcoming'
         ? (isArabic ? 'يومك خلص. تقدر تسبق بجلسة جاية' : 'Today is done. You can get ahead')
         : (isArabic ? 'جلستك الجاية' : 'Your next session');
@@ -99,19 +101,19 @@ export const FocusCard: React.FC<FocusCardProps> = ({ sessions, today, name, isA
     >
       <div className="relative z-10 flex flex-col sm:flex-row sm:items-center gap-5 sm:gap-8">
         <div className="flex-1 min-w-0 space-y-3">
-          <p className="text-sm sm:text-base text-emerald-100/90 font-semibold">
+          <p className="text-sm sm:text-base font-semibold text-[color:var(--fc-muted)]">
             {greeting(hour, isArabic)} {name}
           </p>
           {next ? (
             <>
-              <p className="text-xs text-emerald-200/70">{chip}</p>
-              <h2 className="text-lg sm:text-2xl font-black text-white leading-snug break-words">{title}</h2>
-              <p className="text-sm text-emerald-100/70">
+              <p className="text-xs text-[color:var(--fc-muted)]">{chip}</p>
+              <h2 className="text-lg sm:text-2xl font-black leading-snug break-words text-[color:var(--fc-ink)]">{title}</h2>
+              <p className="text-sm text-[color:var(--fc-muted)]">
                 {minutes} {isArabic ? 'دقيقة' : 'min'} · {encouragement(doneToday, todays.length, isArabic)}
               </p>
             </>
           ) : (
-            <h2 className="text-lg sm:text-2xl font-black text-white leading-snug">
+            <h2 className="text-lg sm:text-2xl font-black leading-snug text-[color:var(--fc-ink)]">
               {todays.length > 0
                 ? (isArabic ? 'خلّصت كل جلساتك. استريح 🌿' : 'All sessions done. Rest up 🌿')
                 : (isArabic ? 'مفيش جلسات دلوقتي' : 'No sessions right now')}
@@ -144,18 +146,18 @@ export const FocusCard: React.FC<FocusCardProps> = ({ sessions, today, name, isA
           <div className="flex flex-col items-center gap-3 shrink-0">
             <div className="relative w-36 h-36" role="timer" aria-live="off">
               <svg viewBox="0 0 120 120" className="w-full h-full -rotate-90" aria-hidden="true">
-                <circle cx="60" cy="60" r={R} fill="none" stroke="rgba(255,255,255,0.12)" strokeWidth="8" />
+                <circle cx="60" cy="60" r={R} fill="none" stroke="var(--fc-track)" strokeWidth="8" />
                 <circle
-                  cx="60" cy="60" r={R} fill="none" stroke="#6EE7B7" strokeWidth="8" strokeLinecap="round"
+                  cx="60" cy="60" r={R} fill="none" stroke="var(--fc-ring)" strokeWidth="8" strokeLinecap="round"
                   strokeDasharray={C} strokeDashoffset={C * (1 - ratio)}
                   style={{ transition: 'stroke-dashoffset 0.5s linear' }}
                 />
               </svg>
               <div className="absolute inset-0 flex flex-col items-center justify-center">
-                <span className="text-3xl font-black text-white font-mono tabular-nums" dir="ltr">
+                <span className="text-3xl font-black font-mono tabular-nums text-[color:var(--fc-ink)]" dir="ltr">
                   {phase === 'done' ? '00:00' : formatClock(left)}
                 </span>
-                <span className="text-xs text-emerald-100/70">
+                <span className="text-xs text-[color:var(--fc-muted)]">
                   {phase === 'paused' ? (isArabic ? 'متوقف' : 'Paused') : phase === 'done' ? (isArabic ? 'خلص الوقت' : "Time's up") : (isArabic ? 'ركّز' : 'Focus')}
                 </span>
               </div>
