@@ -33,8 +33,11 @@ import g_prep_1_library_any from './g_prep-1_library_any.json';
 import g_prep_1_theatre_any from './g_prep-1_theatre_any.json';
 import g_prep_2_ict_ar from './g_prep-2_ict_ar.json';
 import g_prep_2_ict_en from './g_prep-2_ict_en.json';
+import g_prep_3_arabic_ar from './g_prep-3_arabic_ar.json';
 import g_prep_3_ict_ar from './g_prep-3_ict_ar.json';
 import g_prep_3_ict_en from './g_prep-3_ict_en.json';
+import g_prep_3_math_ar from './g_prep-3_math_ar.json';
+import g_prep_3_science_ar from './g_prep-3_science_ar.json';
 import g_sec_2_arabic_grammar_ar from './g_sec-2_arabic-grammar_ar.json';
 import g_sec_2_arabic_ar from './g_sec-2_arabic_ar.json';
 import g_sec_2_chemistry_ar from './g_sec-2_chemistry_ar.json';
@@ -90,8 +93,11 @@ const BANKS: Record<string, QuestionBank> = {
   'g|prep-1|theatre|any': g_prep_1_theatre_any as QuestionBank,
   'g|prep-2|ict|ar': g_prep_2_ict_ar as QuestionBank,
   'g|prep-2|ict|en': g_prep_2_ict_en as QuestionBank,
+  'g|prep-3|arabic|ar': g_prep_3_arabic_ar as QuestionBank,
   'g|prep-3|ict|ar': g_prep_3_ict_ar as QuestionBank,
   'g|prep-3|ict|en': g_prep_3_ict_en as QuestionBank,
+  'g|prep-3|math|ar': g_prep_3_math_ar as QuestionBank,
+  'g|prep-3|science|ar': g_prep_3_science_ar as QuestionBank,
   'g|sec-2|arabic-grammar|ar': g_sec_2_arabic_grammar_ar as QuestionBank,
   'g|sec-2|arabic|ar': g_sec_2_arabic_ar as QuestionBank,
   'g|sec-2|chemistry|ar': g_sec_2_chemistry_ar as QuestionBank,
