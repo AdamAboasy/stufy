@@ -125,6 +125,7 @@ import g_sec_2_physics_ar from './g_sec-2_physics_ar.json';
 import g_sec_2_physics_en from './g_sec-2_physics_en.json';
 import g_sec_2_physics_fr from './g_sec-2_physics_fr.json';
 import g_sec_2_psychology_ar from './g_sec-2_psychology_ar.json';
+import g_sec_2_religion_islamic_any from './g_sec-2_religion-islamic_any.json';
 import g_sec_3_arabic_ar from './g_sec-3_arabic_ar.json';
 import g_sec_3_biology_ar from './g_sec-3_biology_ar.json';
 import g_sec_3_biology_en from './g_sec-3_biology_en.json';
@@ -278,6 +279,7 @@ const BANKS: Record<string, QuestionBank> = {
   'g|sec-2|physics|en': g_sec_2_physics_en as QuestionBank,
   'g|sec-2|physics|fr': g_sec_2_physics_fr as QuestionBank,
   'g|sec-2|psychology|ar': g_sec_2_psychology_ar as QuestionBank,
+  'g|sec-2|religion-islamic|any': g_sec_2_religion_islamic_any as QuestionBank,
   'g|sec-3|arabic|ar': g_sec_3_arabic_ar as QuestionBank,
   'g|sec-3|biology|ar': g_sec_3_biology_ar as QuestionBank,
   'g|sec-3|biology|en': g_sec_3_biology_en as QuestionBank,
