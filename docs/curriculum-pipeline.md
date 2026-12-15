@@ -321,7 +321,12 @@ Hard requirements the app enforces (`src/lib/questions.ts`, `validateBank`):
   stripping punctuation, so `-0.8` and `0.8-` are the same; do not rely on that).
 - `blank` prompts contain the gap as six underscores: `______`.
 - `format` is `blank` or `mcq`. Nothing else is auto-marked.
-- `sourceNote` (Arabic) and `sourceNoteEn` (English) are optional and free text.
+- `sourceNoteAr` (Arabic) and `sourceNoteEn` (English) are optional and free text,
+  and they are an **internal audit trail**: never shown to a student, never
+  rendered in the quiz, the review screen or anywhere else in the UI. They exist
+  so a reviewer can tell later how the text behind a bank was obtained. The older
+  spellings `sourceNote` and `note` are read by the builder as aliases and
+  rewritten under these names; write the canonical ones.
   Set them whenever the way the text was obtained could matter to a reviewer
   later: a text layer that was scrambled and needed OCR, a book that was OCR'd at
   300 dpi with tessdata_best, a translation of another edition, a chapter the

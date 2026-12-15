@@ -8,8 +8,9 @@ never in src/data/questions, where register_banks.py would ship it:
   python3 scripts/curriculum/build_bank.py "<bookKey>" .cache/authored/<bookKey>.json .cache/inprogress
 
 The authored file is a JSON list of objects, or an object with a "questions" list
-plus optional "sourceNote" (Arabic) and "sourceNoteEn" (English) strings that are
-copied onto the bank. Notes already on the bank file are preserved across
+plus optional "sourceNoteAr" (Arabic) and "sourceNoteEn" (English) strings that
+are copied onto the bank. The older spellings "sourceNote" and "note" are read as
+aliases and rewritten under the canonical names. Notes already on the bank file are preserved across
 rebuilds, because they are the only record of how the source text was obtained:
   {"lesson": <lesson index from extract>, "format": "blank" | "mcq",
    "prompt": "...", "options": ["...", "..."], "answer": "...", "sourcePage": <printed page>}
@@ -40,15 +41,36 @@ def normalise(value):
     return re.sub(r'[^\w]', '', value, flags=re.U).strip().lower()
 
 
+CANONICAL_NOTES = ('sourceNoteAr', 'sourceNoteEn')
+# sourceNote and note are older spellings found in banks written before the field
+# names were settled. They are read, and written back under the canonical names,
+# so no note is lost and nothing new is written under an old name.
+NOTE_ALIASES = {'sourceNote': 'sourceNoteAr', 'note': 'sourceNoteEn'}
+
+
+def pick_notes(source):
+    """Read the source notes from a dict, canonical names first, aliases after."""
+    notes = {}
+    if not isinstance(source, dict):
+        return notes
+    for name in CANONICAL_NOTES:
+        value = source.get(name)
+        if isinstance(value, str) and value.strip():
+            notes[name] = value.strip()
+    for alias, canonical in NOTE_ALIASES.items():
+        value = source.get(alias)
+        if canonical not in notes and isinstance(value, str) and value.strip():
+            notes[canonical] = value.strip()
+    return notes
+
+
 def build(key, authored_path):
     ranges = booklib.lesson_ranges(key)
     authored = json.load(open(authored_path, encoding='utf-8'))
     # The authored file may be a plain list of questions, or an object carrying
     # the list plus the source notes that describe how the text was obtained.
-    notes = {}
+    notes = pick_notes(authored) if isinstance(authored, dict) else {}
     if isinstance(authored, dict):
-        notes = {name: authored[name] for name in ('sourceNote', 'sourceNoteEn')
-                 if isinstance(authored.get(name), str) and authored[name].strip()}
         authored = authored['questions']
     lessons = [{'lessonId': '%s|%d' % (key, n), 'title': repair(title),
                 'printedPage': first, 'pageTo': last}
@@ -97,9 +119,7 @@ def build(key, authored_path):
     # layer, OCR at 300 dpi, a translation of another edition), and a rebuild
     # must not quietly erase it.
     if not notes and os.path.exists(path):
-        previous = json.load(open(path, encoding='utf-8'))
-        notes = {name: previous[name] for name in ('sourceNote', 'sourceNoteEn')
-                 if isinstance(previous.get(name), str) and previous[name].strip()}
+        notes = pick_notes(json.load(open(path, encoding='utf-8')))
     bank = {'bookKey': key, 'generated': True, 'questions': questions,
             'perLesson': [{'lessonId': lessons[n]['lessonId'], 'title': lessons[n]['title'],
                            'count': len(buckets[n])} for n in range(len(ranges))],
@@ -119,8 +139,8 @@ def main(argv):
     path, bank = build(argv[1], argv[2])
     empty = [p['lessonId'] for p in bank['perLesson'] if p['count'] == 0]
     print('wrote %s' % path)
-    if 'sourceNote' in bank or 'sourceNoteEn' in bank:
-        print('source note kept: %s' % (bank.get('sourceNoteEn') or bank.get('sourceNote'))[:120])
+    if any(name in bank for name in CANONICAL_NOTES):
+        print('source note kept: %s' % (bank.get('sourceNoteEn') or bank.get('sourceNoteAr'))[:120])
     print('lessons %d, questions %d, lessons with questions %d'
           % (len(bank['lessons']), len(bank['questions']),
              sum(1 for p in bank['perLesson'] if p['count'])))
