@@ -22,6 +22,7 @@ from urllib.parse import quote
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 MANIFEST = os.path.join(ROOT, 'src', 'data', 'ministry', 'term1-2026-27.ts')
 CACHE = os.path.join(ROOT, '.cache')
+DERIVED = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'derived-ranges')
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ar_text import repair  # noqa: E402
 
@@ -157,7 +158,7 @@ def find_offset(key, path=None):
               file=sys.stderr)
         return value
     path = path or fetch(key)
-    lessons = [row for row in lesson_ranges(key) if row[1]]
+    lessons = [row for row in (derived_ranges(key) or _manifest_ranges(key)) if row[1]]
     if not lessons:
         return 0
     sample = lessons[:8]
@@ -184,12 +185,64 @@ def find_offset(key, path=None):
     return best
 
 
-def lesson_ranges(key):
-    """[[title, firstPrintedPage, lastPrintedPage], ...] from the manifest.
+def derived_ranges(key):
+    """[[title, first, last], ...] from scripts/curriculum/derived-ranges/<key>.json.
 
-    A lesson runs from its own page to the page before the next lesson starts,
-    capped at 14 pages so one bad manifest entry cannot swallow a chapter.
+    A book whose manifest chapters are empty or truncated gets a sidecar read by
+    hand off its own contents page. The sidecar wins outright: whoever read the
+    contents page judged which entries are real lessons, so no page cap and no
+    manifest merging applies. Returns None when there is no sidecar.
     """
+    for name in (key + '.json', re.sub(r'[^A-Za-z0-9._-]', '_', key) + '.json'):
+        path = os.path.join(DERIVED, name)
+        if os.path.exists(path):
+            break
+    else:
+        return None
+    with open(path, encoding='utf-8') as fh:
+        data = json.load(fh)
+    lessons = data.get('lessons') if isinstance(data, dict) else data
+    out = []
+    for entry in lessons or []:
+        if isinstance(entry, dict):
+            title = entry.get('title') or ''
+            first, last = entry.get('first'), entry.get('last')
+        else:
+            title = entry[0] if entry else ''
+            first = entry[1] if len(entry) > 1 else 0
+            last = entry[2] if len(entry) > 2 else 0
+        out.append([title, int(first or 0), int(last or 0)])
+    if not out:
+        return None
+    for n in range(len(out)):
+        nxt = out[n + 1][1] if n + 1 < len(out) else 0
+        if out[n][1] and nxt and not out[n][2]:
+            out[n][2] = nxt - 1
+    return out
+
+
+def lesson_ranges_with_source(key):
+    """(ranges, 'derived'|'manifest'). Logs which one it used."""
+    derived = derived_ranges(key)
+    if derived:
+        sys.stderr.write('derived ranges: derived-ranges/%s (%d lessons, manifest skipped)\n'
+                         % (os.path.basename(key) + '.json', len(derived)))
+        return derived, 'derived'
+    return _manifest_ranges(key), 'manifest'
+
+
+def lesson_ranges(key):
+    """[[title, firstPrintedPage, lastPrintedPage], ...].
+
+    Uses the hand-read sidecar in scripts/curriculum/derived-ranges/ when the key
+    has one, and says so in the log. Otherwise the manifest.
+    """
+    return lesson_ranges_with_source(key)[0]
+
+
+def _manifest_ranges(key):
+    """A lesson runs from its own page to the page before the next lesson starts,
+    capped at 14 pages so one bad manifest entry cannot swallow a chapter."""
     out = []
     for chapter in book(key)['chapters']:
         for entry in chapter['l']:
@@ -210,7 +263,8 @@ def extract(key):
     outdir = os.path.join(CACHE, 'lessons', re.sub(r'[^A-Za-z0-9._-]', '_', key))
     os.makedirs(outdir, exist_ok=True)
     rows = []
-    for n, (title, first, last) in enumerate(lesson_ranges(key)):
+    ranges, source = lesson_ranges_with_source(key)
+    for n, (title, first, last) in enumerate(ranges):
         if not first:
             open(os.path.join(outdir, '%02d.txt' % n), 'w', encoding='utf-8').write('')
             rows.append({'n': n, 'title': title, 'from': 0, 'to': 0, 'chars': 0})
@@ -219,7 +273,9 @@ def extract(key):
         text = repair(raw)
         open(os.path.join(outdir, '%02d.txt' % n), 'w', encoding='utf-8').write(text)
         rows.append({'n': n, 'title': title, 'from': first, 'to': last, 'chars': len(text)})
-    return {'bookKey': key, 'offset': offset, 'pdf': path, 'dir': outdir, 'lessons': rows}
+    return {'bookKey': key, 'offset': offset, 'pdf': path, 'dir': outdir,
+            'rangesSource': source,
+            'lessons': rows}
 
 
 def ocr_language(key):
@@ -297,9 +353,9 @@ def main(argv):
         print(json.dumps(probe(key), ensure_ascii=False))
     elif command == 'extract':
         summary = extract(key)
-        print('offset %+d, %d lessons, %d chars' %
+        print('offset %+d, %d lessons, %d chars (ranges from %s)' %
               (summary['offset'], len(summary['lessons']),
-               sum(r['chars'] for r in summary['lessons'])))
+               sum(r['chars'] for r in summary['lessons']), summary['rangesSource']))
         for row in summary['lessons']:
             print('  %02d p%s-%s %6dch %s' % (row['n'], row['from'], row['to'], row['chars'], row['title'][:60]))
     elif command == 'ocr':

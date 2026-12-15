@@ -251,6 +251,57 @@ range in order; do not re-run tesseract per lesson.
 Read each lesson file before you write questions for it. Do not write questions
 from a summary of the book or from what you know about the subject.
 
+### When the manifest has no usable page ranges: derived-ranges sidecars
+
+30 of the 216 manifest entries give no usable lesson pages, so `extract` produces
+no lesson text at all for them. Two shapes:
+
+- 20 keys have empty chapter lists (`l: []`). Examples: every `chemistry` book,
+  `g|sec-3|english|any`, `g|prep-3|media|any`, the `english` and `second-english`
+  books in most years, `g|sec-2|second-spanish|any`, `g|sec-2|second-italian|any`.
+- 10 keys list chapter and lesson titles but no page numbers. Examples:
+  `g|sec-2|english|any` (30 entries), `g|sec-1|second-spanish|any` (26),
+  `g|prep-1|social|any` (11), `g|prep-2|library|any` (11),
+  `g|sec-2|second-french|any` (10), `g|sec-1|second-french|any` (10),
+  `g|sec-3|second-french|any` (8), `g|sec-2|second-english|any` (4),
+  `g|sec-3|second-spanish|any` (1), `b|sec-2|accounting|fr` (1).
+
+For those, read the book's own contents page by hand and write the ranges into
+`scripts/curriculum/derived-ranges/<bookKey>.json`:
+
+```json
+{"bookKey": "g|sec-3|english|any", "lessons": [
+  {"title": "Unit 1: ...", "first": 9,  "last": 24},
+  {"title": "Unit 2: ...", "first": 25, "last": 40}
+]}
+```
+
+`first` and `last` are printed page numbers, exactly as the manifest would have
+carried them. A bare list of the same objects, or of `[title, first, last]`
+triples, works too. The filename is the book key verbatim (the key has `|` in it;
+that is fine on every filesystem we build on), and a key with `|` replaced by `_`
+is accepted as well.
+
+`extract` and every other tool that needs lesson ranges check the sidecar first:
+
+- Sidecar present: it wins outright, the manifest is not read, and the log says
+  `derived ranges: derived-ranges/<key>.json (N lessons, manifest skipped)`. The
+  summary line ends `(ranges from derived)`. No page cap and no manifest merging
+  is applied, because the person who read the contents page judged which entries
+  are real lessons.
+- No sidecar: the manifest path above, and the summary says `(ranges from
+  manifest)`.
+
+Rules for the sidecar:
+
+- Only real lessons. Skip the contents page itself, the introduction if it is not
+  taught, answer keys, and reference lists.
+- Use the printed page numbers from the contents page, not PDF page numbers. The
+  offset is applied on top, the same as for the manifest.
+- If a lesson's last page is not printed, leave `last` out (or `0`) and the next
+  lesson's first page is used as the boundary.
+- Leave `title` in the book's own words. It is what the student sees.
+
 ## 7. The text repair map
 
 `scripts/curriculum/ar_text.py`. Two functions:
