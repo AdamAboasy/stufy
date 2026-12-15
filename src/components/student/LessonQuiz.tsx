@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { X, Check, AlertCircle, Sparkles } from 'lucide-react';
-import { gradeQuiz, openQuestionsForLesson, questionsForLesson, type QuestionBank } from '../../lib/questions';
+import { gradeQuiz, openQuestionsForLesson, questionsForLesson, startsWithNumber, type QuestionBank } from '../../lib/questions';
 import { dirProps } from '../../lib/bidi';
 
 interface Props {
@@ -24,20 +24,35 @@ const qWord = (n: number): string => (n === 1 ? 'سؤال' : n === 2 ? 'سؤال
  * قصّة الشكل من صفحة الكتاب. بتاخد عرض الكارت كله بحد أقصى، وارتفاعها تلقائي
  * فمش بتكسر الشكل على الموبايل، وبتتحمّل متأخرة عشان ما تعطّلش فتح الكويز.
  */
-const QuestionImage: React.FC<{ src: string; isArabic: boolean }> = ({ src, isArabic }) => (
-  <img
-    src={src}
-    alt={isArabic ? 'شكل من صفحة الكتاب' : 'Figure from the book page'}
-    loading="lazy"
-    decoding="async"
-    className="w-full h-auto max-h-[60svh] object-contain rounded-xl border border-line bg-white"
-  />
+const QuestionImage: React.FC<{ src: string; isArabic: boolean; onZoom: (src: string) => void }> = ({ src, isArabic, onZoom }) => (
+  <button type="button" onClick={() => onZoom(src)} className="block w-full" aria-label={isArabic ? 'كبّر الشكل' : 'Enlarge the figure'}>
+    <img
+      src={src}
+      alt={isArabic ? 'شكل من صفحة الكتاب' : 'Figure from the book page'}
+      loading="lazy"
+      decoding="async"
+      className="w-full h-auto max-h-[60svh] object-contain rounded-xl border border-line bg-white"
+    />
+    <span className="mt-1 inline-block text-[10px] font-bold text-brand-blue">
+      {isArabic ? 'كبّر الشكل' : 'Enlarge'}
+    </span>
+  </button>
 );
+
+/** أول سؤال في كل صورة: الشكل بيتعرض مرة واحدة مش مع كل سؤال */
+const firstUse = (list: { id: string; image?: string }[]): Map<string, string> => {
+  const out = new Map<string, string>();
+  for (const q of list) if (q.image && !out.has(q.image)) out.set(q.image, q.id);
+  return out;
+};
 
 export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTitle, onClose }) => {
   const questions = useMemo(() => questionsForLesson(bank, lessonId), [bank, lessonId]);
   const openQuestions = useMemo(() => openQuestionsForLesson(bank, lessonId), [bank, lessonId]);
   const [revealed, setRevealed] = useState<Record<string, boolean>>({});
+  const [zoomed, setZoomed] = useState<string | null>(null);
+  const gradedFirst = useMemo(() => firstUse(questions), [questions]);
+  const openFirst = useMemo(() => firstUse(openQuestions), [openQuestions]);
   const anyPrinted =
     questions.some(q => q.source === 'printed') || openQuestions.some(q => q.source === 'printed');
   const [answers, setAnswers] = useState<Record<string, string>>({});
@@ -78,9 +93,11 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
             const correct = result && !graded;
             return (
               <div key={q.id} className="space-y-2">
-                {q.image && <QuestionImage src={q.image} isArabic={isArabic} />}
+                {q.image && gradedFirst.get(q.image) === q.id && (
+                  <QuestionImage src={q.image} isArabic={isArabic} onZoom={setZoomed} />
+                )}
                 <p className="text-xs font-semibold text-slate-800 leading-relaxed" {...dirProps(q.prompt)}>
-                  {i + 1}. {q.prompt}
+                  {startsWithNumber(q.prompt) ? q.prompt : `${i + 1}. ${q.prompt}`}
                 </p>
                 {q.format === 'mcq' && q.options ? (
                   <div className="grid grid-cols-1 gap-1.5">
@@ -129,7 +146,9 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
             </p>
             {openQuestions.map((q, i) => (
               <div key={q.id} className="space-y-1.5">
-                {q.image && <QuestionImage src={q.image} isArabic={isArabic} />}
+                {q.image && gradedFirst.get(q.image) === q.id && (
+                  <QuestionImage src={q.image} isArabic={isArabic} onZoom={setZoomed} />
+                )}
                 <p className="text-xs font-semibold text-slate-800 leading-relaxed" {...dirProps(q.prompt)}>{i + 1}. {q.prompt}</p>
                 {revealed[q.id] ? (
                   <p className="text-[11px] text-slate-700 bg-surface border border-line rounded-xl px-3 py-2 leading-relaxed" {...dirProps(q.answer)}>
@@ -145,6 +164,25 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
                 )}
               </div>
             ))}
+          </div>
+        )}
+
+        {zoomed && (
+          <div
+            className="fixed inset-0 z-[60] flex items-center justify-center bg-slate-900/90 p-2"
+            role="dialog"
+            aria-modal="true"
+            onClick={() => setZoomed(null)}
+          >
+            <img src={zoomed} alt={isArabic ? 'شكل من صفحة الكتاب' : 'Figure from the book page'} className="max-h-full max-w-full object-contain" />
+            <button
+              type="button"
+              onClick={() => setZoomed(null)}
+              className="absolute top-3 end-3 min-h-[44px] min-w-[44px] rounded-full bg-white/90 text-slate-900 font-bold"
+              aria-label={isArabic ? 'إغلاق' : 'Close'}
+            >
+              ✕
+            </button>
           </div>
         )}
 

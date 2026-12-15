@@ -71,6 +71,15 @@ export interface QuestionBank {
   lessons?: LessonRange[];
 }
 
+/**
+ * السؤال جاي من الكتاب وعليه رقمه المطبوع في أوله؟ ("1." أو "١-" أو "(2)")
+ * لو أيوه، الشاشة ما بتحطش رقمها هي كمان، عشان ما يتكتبش «1. 1. …».
+ * الرقم لازم يتبعه فاصل وتبدأ بعده حروف، فالأسئلة اللي بتبدأ برقم حقيقي
+ * زي "2.5 kg" مش بتتأثر.
+ */
+export const startsWithNumber = (prompt: string): boolean =>
+  /^\s*(?:\(\s*)?[0-9\u0660-\u0669]{1,3}\s*[.)\-\u2013\u066B\u066C]\s*(?=[^\d\s])/.test(prompt);
+
 /** تطبيع للمقارنة بس: الهمزات والتاء المربوطة والتشكيل والمسافات */
 export const normalizeAnswer = (value: string): string =>
   String(value ?? '')

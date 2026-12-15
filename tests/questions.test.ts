@@ -10,6 +10,7 @@ import {
   lessonForPages,
   visibleQuestionsForLesson,
   lessonQuestionCounts,
+  startsWithNumber,
   lessonsWithAnyQuestions,
   validateBank,
   type GeneratedQuestion,
@@ -237,4 +238,14 @@ test('صورة السؤال: مسارها تحت /questions/ وبامتداد ص
       bad
     );
   }
+});
+
+test('الترقيم المكرر: السؤال اللي بيبدأ برقمه المطبوع ما بياخدش رقم التطبيق', () => {
+  assert.equal(startsWithNumber('1. Cochez la bonne case'), true);
+  assert.equal(startsWithNumber('١- اذكر القولين'), true);
+  assert.equal(startsWithNumber('(2) ما نوع التفاعل؟'), true);
+  assert.equal(startsWithNumber('2) ما نوع التفاعل؟'), true);
+  assert.equal(startsWithNumber('2.5 kg من الماء'), false); // رقم حقيقي مش ترقيم
+  assert.equal(startsWithNumber('ما الفكرة التي يريد عمرو إبرازها؟'), false);
+  assert.equal(startsWithNumber('  3 – علل لما يأتي'), true);
 });
