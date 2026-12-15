@@ -38,6 +38,11 @@ export interface GeneratedQuestion {
    * بيتعرض زي ما هو بالظبط.
    */
   image?: string;
+  /**
+   * ملاحظة على الإجابة، اختيارية: بتظهر تحت الإجابة بعد كشفها. بتتستخدم لما
+   * الإجابة تكون نموذجًا استرشاديًا من إعدادنا مش منقولًا من كتاب الوزارة.
+   */
+  answerNote?: string;
 }
 
 export interface LessonSummary {

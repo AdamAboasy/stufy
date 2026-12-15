@@ -166,9 +166,16 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
         )}
         <p className="text-xs font-semibold text-slate-800 leading-relaxed" {...dirProps(q.prompt)}>{i + 1}. {q.prompt}</p>
         {revealed[q.id] ? (
-          <p className="text-[11px] text-slate-700 bg-surface border border-line rounded-xl px-3 py-2 leading-relaxed" {...dirProps(q.answer)}>
-            {q.answer}
-          </p>
+          <div className="bg-surface border border-line rounded-xl px-3 py-2 space-y-1">
+            <p className="text-[11px] text-slate-700 leading-relaxed" {...dirProps(q.answer)}>
+              {q.answer}
+            </p>
+            {q.answerNote && (
+              <p className="text-[10px] text-amber-700 leading-relaxed" {...dirProps(q.answerNote)}>
+                {q.answerNote}
+              </p>
+            )}
+          </div>
         ) : (
           <button
             onClick={() => setRevealed(r => ({ ...r, [q.id]: true }))}

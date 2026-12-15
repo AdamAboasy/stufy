@@ -122,6 +122,9 @@ export const QuestionsReview: React.FC<Props> = ({ isArabic, hidden }) => {
                             <p className="mt-1 text-slate-500">
                               {isArabic ? 'الإجابة: ' : 'Answer: '}
                               <span className="font-bold text-slate-700" {...dirProps(q.answer)}>{q.answer}</span>
+                              {q.answerNote && (
+                                <span className="block text-[10px] text-amber-700 mt-0.5" {...dirProps(q.answerNote)}>{q.answerNote}</span>
+                              )}
                               {' · '}
                               {isAutoMarkable(q) ? (isArabic ? 'تصحيح آلي' : 'auto-marked') : (isArabic ? 'محتاج مراجعة' : 'needs review')}
                               {' · '}
