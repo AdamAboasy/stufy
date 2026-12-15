@@ -66,6 +66,14 @@ def apply(out, rules=None):
                 keep.append(row)
             ch['l'] = keep
 
+    for rule in rules.get('dropTitlesAll', []):
+        rx = re.compile(rule['regex'], re.I)
+        for book, rec in out.items():
+            for ch in rec['chapters']:
+                keep = [row for row in ch['l'] if not rx.search((row[0] or '').strip())]
+                stats['dropped'] += len(ch['l']) - len(keep)
+                ch['l'] = keep
+
     for rule in rules.get('renameLessons', []):
         for ch, row in lessons(rule['book']):
             if (row[0] or '').strip() == rule['from'].strip():
