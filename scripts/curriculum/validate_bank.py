@@ -153,6 +153,23 @@ def check(path):
                 problems.append('open question carries options: %s' % qid)
         else:
             problems.append('unsupported format %r: %s' % (fmt, qid))
+    known = {l['lessonId'] for l in bank.get('lessons', [])}
+    orphans = {}
+    for question in bank['questions']:
+        lid = question.get('lessonId')
+        if lid not in known:
+            orphans[lid] = orphans.get(lid, 0) + 1
+    for lid, n in orphans.items():
+        problems.append('question lessonId not in lessons[]: %s (%d questions)' % (lid, n))
+
+    if '--strict-empty' in sys.argv:
+        have = {}
+        for question in bank['questions']:
+            have[question['lessonId']] = have.get(question['lessonId'], 0) + 1
+        for row in bank['perLesson']:
+            if have.get(row['lessonId'], 0) == 0:
+                problems.append('lesson has no questions: %s' % row['lessonId'])
+
     ids = {}
     for question in bank['questions']:
         qid = question.get('id', '?')
@@ -201,7 +218,7 @@ def main(argv):
     if len(argv) < 2:
         raise SystemExit(__doc__)
     failed = 0
-    for path in argv[1:]:
+    for path in [a for a in argv[1:] if not a.startswith('--')]:
         problems = check(path)
         rel = os.path.relpath(path, ROOT)
         if problems:
