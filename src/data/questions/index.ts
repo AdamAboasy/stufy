@@ -8,6 +8,7 @@ import a_prep_2_usul_din_any from './a_prep-2_usul-din_any.json';
 import a_prep_3_arabic_any from './a_prep-3_arabic_any.json';
 import a_prep_3_hadith_sira_any from './a_prep-3_hadith-sira_any.json';
 import a_prep_3_islamic_culture_any from './a_prep-3_islamic-culture_any.json';
+import a_prep_3_tawhid_tafsir_any from './a_prep-3_tawhid-tafsir_any.json';
 import a_sec_1_balagha_any from './a_sec-1_balagha_any.json';
 import a_sec_1_fiqh_hanafi_any from './a_sec-1_fiqh-hanafi_any.json';
 import a_sec_1_fiqh_maliki_any from './a_sec-1_fiqh-maliki_any.json';
@@ -21,6 +22,7 @@ import a_sec_1_sarf_any from './a_sec-1_sarf_any.json';
 import a_sec_1_tafsir_any from './a_sec-1_tafsir_any.json';
 import a_sec_1_tawhid_any from './a_sec-1_tawhid_any.json';
 import a_sec_2_arud_any from './a_sec-2_arud_any.json';
+import a_sec_2_fiqh_hanafi_any from './a_sec-2_fiqh-hanafi_any.json';
 import a_sec_2_fiqh_maliki_any from './a_sec-2_fiqh-maliki_any.json';
 import a_sec_2_firaq_any from './a_sec-2_firaq_any.json';
 import a_sec_2_hadith_any from './a_sec-2_hadith_any.json';
@@ -47,6 +49,7 @@ import b_sec_2_english_any from './b_sec-2_english_any.json';
 import b_sec_2_history_any from './b_sec-2_history_any.json';
 import b_sec_2_math_ar from './b_sec-2_math_ar.json';
 import b_sec_2_math_en from './b_sec-2_math_en.json';
+import b_sec_2_math_fr from './b_sec-2_math_fr.json';
 import b_sec_2_physics_ar from './b_sec-2_physics_ar.json';
 import b_sec_2_physics_en from './b_sec-2_physics_en.json';
 import b_sec_2_programming_ar from './b_sec-2_programming_ar.json';
@@ -54,11 +57,13 @@ import b_sec_2_programming_en from './b_sec-2_programming_en.json';
 import b_sec_2_psychology_any from './b_sec-2_psychology_any.json';
 import b_sec_2_second_chinese_any from './b_sec-2_second-chinese_any.json';
 import b_sec_2_second_french_any from './b_sec-2_second-french_any.json';
+import b_sec_2_second_spanish_any from './b_sec-2_second-spanish_any.json';
 import g_prep_1_ict_ar from './g_prep-1_ict_ar.json';
 import g_prep_1_library_any from './g_prep-1_library_any.json';
 import g_prep_1_theatre_any from './g_prep-1_theatre_any.json';
 import g_prep_2_agri_skills_any from './g_prep-2_agri-skills_any.json';
 import g_prep_2_arabic_any from './g_prep-2_arabic_any.json';
+import g_prep_2_english_any from './g_prep-2_english_any.json';
 import g_prep_2_ict_ar from './g_prep-2_ict_ar.json';
 import g_prep_2_ict_en from './g_prep-2_ict_en.json';
 import g_prep_2_industry_skills_any from './g_prep-2_industry-skills_any.json';
@@ -69,6 +74,8 @@ import g_prep_2_religion_islamic_any from './g_prep-2_religion-islamic_any.json'
 import g_prep_2_science_ar from './g_prep-2_science_ar.json';
 import g_prep_2_science_en from './g_prep-2_science_en.json';
 import g_prep_2_science_fr from './g_prep-2_science_fr.json';
+import g_prep_2_second_english_any from './g_prep-2_second-english_any.json';
+import g_prep_2_second_italian_any from './g_prep-2_second-italian_any.json';
 import g_prep_2_social_any from './g_prep-2_social_any.json';
 import g_prep_3_arabic_ar from './g_prep-3_arabic_ar.json';
 import g_prep_3_ict_ar from './g_prep-3_ict_ar.json';
@@ -81,6 +88,7 @@ import g_prep_3_social_ar from './g_prep-3_social_ar.json';
 import g_sec_1_arabic_ar from './g_sec-1_arabic_ar.json';
 import g_sec_1_integrated_science_ar from './g_sec-1_integrated-science_ar.json';
 import g_sec_1_integrated_science_en from './g_sec-1_integrated-science_en.json';
+import g_sec_1_math_fr from './g_sec-1_math_fr.json';
 import g_sec_1_philosophy_ar from './g_sec-1_philosophy_ar.json';
 import g_sec_1_programming_ar from './g_sec-1_programming_ar.json';
 import g_sec_1_programming_en from './g_sec-1_programming_en.json';
@@ -94,6 +102,8 @@ import g_sec_2_geography_ar from './g_sec-2_geography_ar.json';
 import g_sec_2_history_ar from './g_sec-2_history_ar.json';
 import g_sec_2_ict_en from './g_sec-2_ict_en.json';
 import g_sec_2_math_applied_ar from './g_sec-2_math-applied_ar.json';
+import g_sec_2_math_pure_ar from './g_sec-2_math-pure_ar.json';
+import g_sec_2_math_pure_en from './g_sec-2_math-pure_en.json';
 import g_sec_2_physics_ar from './g_sec-2_physics_ar.json';
 import g_sec_2_physics_en from './g_sec-2_physics_en.json';
 import g_sec_2_psychology_ar from './g_sec-2_psychology_ar.json';
@@ -127,6 +137,7 @@ const BANKS: Record<string, QuestionBank> = {
   'a|prep-3|arabic|any': a_prep_3_arabic_any as QuestionBank,
   'a|prep-3|hadith-sira|any': a_prep_3_hadith_sira_any as QuestionBank,
   'a|prep-3|islamic-culture|any': a_prep_3_islamic_culture_any as QuestionBank,
+  'a|prep-3|tawhid-tafsir|any': a_prep_3_tawhid_tafsir_any as QuestionBank,
   'a|sec-1|balagha|any': a_sec_1_balagha_any as QuestionBank,
   'a|sec-1|fiqh-hanafi|any': a_sec_1_fiqh_hanafi_any as QuestionBank,
   'a|sec-1|fiqh-maliki|any': a_sec_1_fiqh_maliki_any as QuestionBank,
@@ -140,6 +151,7 @@ const BANKS: Record<string, QuestionBank> = {
   'a|sec-1|tafsir|any': a_sec_1_tafsir_any as QuestionBank,
   'a|sec-1|tawhid|any': a_sec_1_tawhid_any as QuestionBank,
   'a|sec-2|arud|any': a_sec_2_arud_any as QuestionBank,
+  'a|sec-2|fiqh-hanafi|any': a_sec_2_fiqh_hanafi_any as QuestionBank,
   'a|sec-2|fiqh-maliki|any': a_sec_2_fiqh_maliki_any as QuestionBank,
   'a|sec-2|firaq|any': a_sec_2_firaq_any as QuestionBank,
   'a|sec-2|hadith|any': a_sec_2_hadith_any as QuestionBank,
@@ -166,6 +178,7 @@ const BANKS: Record<string, QuestionBank> = {
   'b|sec-2|history|any': b_sec_2_history_any as QuestionBank,
   'b|sec-2|math|ar': b_sec_2_math_ar as QuestionBank,
   'b|sec-2|math|en': b_sec_2_math_en as QuestionBank,
+  'b|sec-2|math|fr': b_sec_2_math_fr as QuestionBank,
   'b|sec-2|physics|ar': b_sec_2_physics_ar as QuestionBank,
   'b|sec-2|physics|en': b_sec_2_physics_en as QuestionBank,
   'b|sec-2|programming|ar': b_sec_2_programming_ar as QuestionBank,
@@ -173,11 +186,13 @@ const BANKS: Record<string, QuestionBank> = {
   'b|sec-2|psychology|any': b_sec_2_psychology_any as QuestionBank,
   'b|sec-2|second-chinese|any': b_sec_2_second_chinese_any as QuestionBank,
   'b|sec-2|second-french|any': b_sec_2_second_french_any as QuestionBank,
+  'b|sec-2|second-spanish|any': b_sec_2_second_spanish_any as QuestionBank,
   'g|prep-1|ict|ar': g_prep_1_ict_ar as QuestionBank,
   'g|prep-1|library|any': g_prep_1_library_any as QuestionBank,
   'g|prep-1|theatre|any': g_prep_1_theatre_any as QuestionBank,
   'g|prep-2|agri-skills|any': g_prep_2_agri_skills_any as QuestionBank,
   'g|prep-2|arabic|any': g_prep_2_arabic_any as QuestionBank,
+  'g|prep-2|english|any': g_prep_2_english_any as QuestionBank,
   'g|prep-2|ict|ar': g_prep_2_ict_ar as QuestionBank,
   'g|prep-2|ict|en': g_prep_2_ict_en as QuestionBank,
   'g|prep-2|industry-skills|any': g_prep_2_industry_skills_any as QuestionBank,
@@ -188,6 +203,8 @@ const BANKS: Record<string, QuestionBank> = {
   'g|prep-2|science|ar': g_prep_2_science_ar as QuestionBank,
   'g|prep-2|science|en': g_prep_2_science_en as QuestionBank,
   'g|prep-2|science|fr': g_prep_2_science_fr as QuestionBank,
+  'g|prep-2|second-english|any': g_prep_2_second_english_any as QuestionBank,
+  'g|prep-2|second-italian|any': g_prep_2_second_italian_any as QuestionBank,
   'g|prep-2|social|any': g_prep_2_social_any as QuestionBank,
   'g|prep-3|arabic|ar': g_prep_3_arabic_ar as QuestionBank,
   'g|prep-3|ict|ar': g_prep_3_ict_ar as QuestionBank,
@@ -200,6 +217,7 @@ const BANKS: Record<string, QuestionBank> = {
   'g|sec-1|arabic|ar': g_sec_1_arabic_ar as QuestionBank,
   'g|sec-1|integrated-science|ar': g_sec_1_integrated_science_ar as QuestionBank,
   'g|sec-1|integrated-science|en': g_sec_1_integrated_science_en as QuestionBank,
+  'g|sec-1|math|fr': g_sec_1_math_fr as QuestionBank,
   'g|sec-1|philosophy|ar': g_sec_1_philosophy_ar as QuestionBank,
   'g|sec-1|programming|ar': g_sec_1_programming_ar as QuestionBank,
   'g|sec-1|programming|en': g_sec_1_programming_en as QuestionBank,
@@ -213,6 +231,8 @@ const BANKS: Record<string, QuestionBank> = {
   'g|sec-2|history|ar': g_sec_2_history_ar as QuestionBank,
   'g|sec-2|ict|en': g_sec_2_ict_en as QuestionBank,
   'g|sec-2|math-applied|ar': g_sec_2_math_applied_ar as QuestionBank,
+  'g|sec-2|math-pure|ar': g_sec_2_math_pure_ar as QuestionBank,
+  'g|sec-2|math-pure|en': g_sec_2_math_pure_en as QuestionBank,
   'g|sec-2|physics|ar': g_sec_2_physics_ar as QuestionBank,
   'g|sec-2|physics|en': g_sec_2_physics_en as QuestionBank,
   'g|sec-2|psychology|ar': g_sec_2_psychology_ar as QuestionBank,
