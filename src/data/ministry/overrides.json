@@ -706,6 +706,11 @@
    "book": "g|sec-1|religion-islamic|any",
    "issue": "manifest gave single pages for lessons 3, 6 and 9: lesson 3 and 6 swallowed the next unit cover and lesson 9 stopped before its exercises. Pages 63 (unit-3 exercises) and 64 (sample exam paper) are not lessons and are not in the manifest.",
    "severity": "medium"
+  },
+  {
+   "book": "*",
+   "issue": "lessonBlockDirection: an exercise block can sit after the last page of a lesson range (fiqh-hanafi prep-3: the block belongs to the lesson before and lands on the next one) or be the first page of the next lesson range (fiqh-maliki sec-2: lesson 2 range starts at 21 and page 21 is lesson 1 exercises). The direction differs per book, so the rule is not \"the block follows the range\". For every lesson, open the first and last page of its range and confirm both belong to it.",
+   "severity": "high"
   }
  ],
  "partFiles": {
