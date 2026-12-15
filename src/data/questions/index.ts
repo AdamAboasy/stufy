@@ -46,6 +46,7 @@ import b_sec_2_chemistry_ar from './b_sec-2_chemistry_ar.json';
 import b_sec_2_chemistry_en from './b_sec-2_chemistry_en.json';
 import b_sec_2_chemistry_fr from './b_sec-2_chemistry_fr.json';
 import b_sec_2_english_any from './b_sec-2_english_any.json';
+import b_sec_2_financial_literacy_ar from './b_sec-2_financial-literacy_ar.json';
 import b_sec_2_history_any from './b_sec-2_history_any.json';
 import b_sec_2_math_ar from './b_sec-2_math_ar.json';
 import b_sec_2_math_en from './b_sec-2_math_en.json';
@@ -188,6 +189,7 @@ const BANKS: Record<string, QuestionBank> = {
   'b|sec-2|chemistry|en': b_sec_2_chemistry_en as QuestionBank,
   'b|sec-2|chemistry|fr': b_sec_2_chemistry_fr as QuestionBank,
   'b|sec-2|english|any': b_sec_2_english_any as QuestionBank,
+  'b|sec-2|financial-literacy|ar': b_sec_2_financial_literacy_ar as QuestionBank,
   'b|sec-2|history|any': b_sec_2_history_any as QuestionBank,
   'b|sec-2|math|ar': b_sec_2_math_ar as QuestionBank,
   'b|sec-2|math|en': b_sec_2_math_en as QuestionBank,
