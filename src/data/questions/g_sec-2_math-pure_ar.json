@@ -1704,6 +1704,114 @@
    "source": "authored"
   },
   {
+   "id": "g|sec-2|math-pure|ar|6#19",
+   "lessonId": "g|sec-2|math-pure|ar|6",
+   "format": "blank",
+   "prompt": "تكون الدالة د(س) = أ^س دالة أسية إذا كانت أ ______.",
+   "answer": "أكبر من صفر ولا تساوي 1",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar|6#20",
+   "lessonId": "g|sec-2|math-pure|ar|6",
+   "format": "blank",
+   "prompt": "الدالة الأسية د(س) = 3^س أساسها هو ______.",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar|6#21",
+   "lessonId": "g|sec-2|math-pure|ar|6",
+   "format": "mcq",
+   "prompt": "تكون الدالة الأسية التي أساسها أ تزايدية إذا كانت:",
+   "options": [
+    "أ > 1",
+    "0 < أ < 1",
+    "أ = 1"
+   ],
+   "answer": "أ > 1",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar|6#22",
+   "lessonId": "g|sec-2|math-pure|ar|6",
+   "format": "mcq",
+   "prompt": "تكون الدالة الأسية التي أساسها أ تناقصية إذا كانت:",
+   "options": [
+    "0 < أ < 1",
+    "أ > 1",
+    "أ = 1"
+   ],
+   "answer": "0 < أ < 1",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar|6#23",
+   "lessonId": "g|sec-2|math-pure|ar|6",
+   "format": "mcq",
+   "prompt": "الدالة الأسية د(س) = أ^س حيث 0 < أ < 1 يقترب خطها البياني من:",
+   "options": [
+    "محور السينات في الاتجاه الموجب",
+    "محور السينات في الاتجاه السالب",
+    "محور الصادات في الاتجاه الموجب",
+    "محور الصادات في الاتجاه السالب"
+   ],
+   "answer": "محور السينات في الاتجاه الموجب",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar|6#24",
+   "lessonId": "g|sec-2|math-pure|ar|6",
+   "format": "mcq",
+   "prompt": "الدالة د(س) = أ^س حيث أ > 1 تكون د(س) > 1 عندما:",
+   "options": [
+    "س > 0",
+    "س < 0",
+    "س = 0",
+    "س ≠ 0"
+   ],
+   "answer": "س > 0",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar|6#25",
+   "lessonId": "g|sec-2|math-pure|ar|6",
+   "format": "mcq",
+   "prompt": "الدالة د(س) = أ^س حيث 0 < أ < 1 تكون 0 < د(س) < 1 عندما:",
+   "options": [
+    "س > 0",
+    "س < 0",
+    "س = 0",
+    "س = 1"
+   ],
+   "answer": "س > 0",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar|6#26",
+   "lessonId": "g|sec-2|math-pure|ar|6",
+   "format": "blank",
+   "prompt": "الدالة د(س) = 2^س تمر بالنقطة (0، ______).",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "printed"
+  },
+  {
    "id": "g|sec-2|math-pure|ar|7#1",
    "lessonId": "g|sec-2|math-pure|ar|7",
    "format": "mcq",
@@ -4448,7 +4556,7 @@
   {
    "lessonId": "g|sec-2|math-pure|ar|6",
    "title": "2-2 الدالة الأسية وتطبيقاتها",
-   "count": 18
+   "count": 26
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|7",
@@ -4627,6 +4735,6 @@
    "pageTo": 136
   }
  ],
- "sourceNoteAr": "بنك أسئلة كتاب الرياضيات البحتة (علمي) — الصف الثاني الثانوي، الفصل الدراسي الأول. الكتاب بلا طبقة نصية، فاستُخرج نصه بالتعرف الضوئي بدقة 300 بنموذج tessdata_best لجميع صفحاته (148 صفحة). عشرة أسئلة منقولة من بند «تمارين» المطبوع في الكتاب (تمارين 1-1 ص14-16 وتمارين 1-5 ص53) وموسومة printed، وباقي البنك (145 سؤالًا) مؤلَّف من قواعد كل درس وموسوم authored: مجال الدوال ومداها وتركيبها، الرتابة والزوجية والفردية، التحويلات الهندسية، القيمة المطلقة، الأسس الكسرية، الدالة الأسية ومعادلاتها، الدالة العكسية، اللوغاريتمات وخواصها، النهايات وطرق إيجادها، الاتصال، قانونا الجيب وجيب التمام. كل إجابة محسوبة ومتحققة حسابيًا. تمارين الأشكال البيانية تُركت لأن الطالب في التطبيق لا يرى الشكل.",
- "sourceNoteEn": "Pure mathematics (science stream), second secondary, term 1. The PDF has no text layer, so all 148 pages were OCRed at 300 dpi with tessdata_best. Ten questions are transcribed from the book's printed 'تمارين' block (drills 1-1 pp.14-16 and 1-5 p.53) and labelled printed; the other 145 are authored from each lesson's rules and labelled authored: domain and range, composition, monotony, even/odd, transformations, absolute value, rational exponents, exponential function and equations, inverse function, logarithms and their properties, limits and their evaluation, continuity, sine and cosine rules. Every answer is computed and cross-checked. Figure-reading exercises were left out because the student in the app does not see the figure."
+ "sourceNoteAr": "بنك أسئلة كتاب الرياضيات البحتة (علمي) — الصف الثاني الثانوي، الفصل الدراسي الأول. الكتاب بلا طبقة نصية، فاستُخرج نصه بالتعرف الضوئي بدقة 300 بنموذج tessdata_best لجميع صفحاته (148 صفحة). الكتاب فيه بند «تمارين» مطبوع آخر كل درس على الصفحات 14-16 (تمارين 1-1)، 28 (تمارين 1-3)، 53 (تمارين 1-5)، 66 (تمارين 2-2)، 89-90 (تمارين 3-1)، 96 (تمارين 3-2)، 131-132 (تمارين 4-1). الأسئلة الموسومة printed منقولة من هذه البنود: ما كان منها بلا شكل بياني وبإجابة محددة أو محسوبة (مثل تمارين 1-1 و1-5 و2-2). تمارين الأشكال البيانية (1-3 ص28 وبعض بنود 4-1) تُركت لأن الطالب لا يرى الشكل. باقي البنك مؤلَّف من قواعد كل درس وموسوم authored. صفحة كل سؤال printed هي صفحة الدرس التي تُقرَّر فيها القاعدة (لأن بند التمارين قد يقع بعد نهاية مدى الدرس في المانيفست).",
+ "sourceNoteEn": "Pure mathematics (science stream), second secondary, term 1. The PDF has no text layer, so all 148 pages were OCRed at 300 dpi with tessdata_best. The book prints a 'تمارين' block at the end of every lesson on pages 14-16 (drills 1-1), 28 (1-3), 53 (1-5), 66 (2-2), 89-90 (3-1), 96 (3-2) and 131-132 (4-1). Items labelled printed are transcribed from those blocks: the ones with no figure and a determinate or computable answer (drills 1-1, 1-5, 2-2 so far). Figure-based drills (1-3 on p.28 and part of 4-1) were left out because the student does not see the figure. The rest of the bank is authored from each lesson's rules and labelled authored. The sourcePage of a printed item is the lesson page that states its rule, because a drill block can sit after the lesson range the manifest gives."
 }
