@@ -215,6 +215,8 @@ export interface ActivationHistoryItem {
   /** كود تجربة بالأيام (بدل الشهور) */
   durationDays?: number;
   isTrial?: boolean;
+  /** بداية التجربة — بيكتبها السيرفر وقت إنشاء الحساب */
+  trialStartedAt?: unknown;
   activatedAt: string;
   expiresAt: string;
   status: 'Active' | 'Expired' | 'Renewed';

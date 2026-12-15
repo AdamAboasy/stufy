@@ -1,8 +1,9 @@
 import { passwordIssue, passwordIssueMessage } from '../../lib/passwordPolicy';
 import { useModalEscape } from '../../lib/useModalEscape';
 import { clampDailyHours, DEFAULT_DAILY_HOURS, formatHours, hoursHint, STUDY_HOUR_OPTIONS } from '../../lib/studyHours';
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Logo } from '../brand/Logo';
+import { track } from '../../lib/analytics';
 import { UserRole, GeneratedActivationCode, Gender, AcademicPath } from '../../types';
 import { ACADEMIC_STAGES } from '../../data/academicStages';
 import {
@@ -73,6 +74,10 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   onGoToActivation,
   onToggleLanguage
 }) => {
+  useEffect(() => {
+    void track('entry_view', { lang: isArabic ? 'ar' : 'en' });
+  }, [isArabic]);
+
   const [role, setRole] = useState<UserRole>('STUDENT');
   const [studentAuthMode, setStudentAuthMode] = useState<'register' | 'signin'>('register');
   

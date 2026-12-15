@@ -36,13 +36,36 @@ interface PlanHolder {
   subscriptionPlan?: string;
   subscriptionExpiryDate?: string;
   activationHistory?: { isTrial?: boolean }[];
+  /** وقت بداية التجربة — بيكتبه السيرفر نفسه وقت إنشاء الحساب */
+  trialStartedAt?: unknown;
 }
+
+/** بيحوّل أي شكل وقت جاي من Firestore (Timestamp أو ISO) لميلي ثانية */
+const toMs = (value: unknown): number => {
+  if (!value) return NaN;
+  if (typeof value === 'string') return new Date(value).getTime();
+  const maybe = value as { toDate?: () => Date; seconds?: number };
+  if (typeof maybe.toDate === 'function') return maybe.toDate().getTime();
+  if (typeof maybe.seconds === 'number') return maybe.seconds * 1000;
+  return NaN;
+};
+
+/** نهاية التجربة = بدايتها + ٣ أيام، والبداية من السيرفر مش من العميل */
+export const trialEndsAt = (s: PlanHolder): number => {
+  const start = toMs(s.trialStartedAt);
+  return Number.isFinite(start) ? start + TRIAL_DAYS * DAY_MS : NaN;
+};
 
 /** الاشتراك انتهى؟ (الباقة المجانية مبتنتهيش) */
 export const isExpired = (s: PlanHolder, now = Date.now()): boolean => {
   if (!s.subscriptionPlan || s.subscriptionPlan === 'Free') return false;
+  // التجربة بتخلص من وقت بدايتها المحفوظ على السيرفر، مش من تاريخ بيكتبه العميل
+  if (isTrial(s)) {
+    const trialEnd = trialEndsAt(s);
+    if (Number.isFinite(trialEnd)) return trialEnd <= now;
+  }
   const t = s.subscriptionExpiryDate ? new Date(s.subscriptionExpiryDate).getTime() : NaN;
-  return Number.isFinite(t) && t < now;
+  return Number.isFinite(t) && t <= now;
 };
 
 /** الباقة اللي بتتطبّق فعلاً دلوقتي: لو الاشتراك/التجربة خلصت بيرجع للمجانية */
@@ -56,8 +79,13 @@ export const isTrial = (s: PlanHolder): boolean => !!s.activationHistory?.[0]?.i
 
 /** الأيام الباقية (تقريب لفوق). null لو الباقة مجانية أو مفيش تاريخ */
 export const daysLeft = (s: PlanHolder, now = Date.now()): number | null => {
-  if (!s.subscriptionPlan || s.subscriptionPlan === 'Free' || !s.subscriptionExpiryDate) return null;
-  const t = new Date(s.subscriptionExpiryDate).getTime();
+  if (!s.subscriptionPlan || s.subscriptionPlan === 'Free') return null;
+  const trialEnd = isTrial(s) ? trialEndsAt(s) : NaN;
+  const t = Number.isFinite(trialEnd)
+    ? trialEnd
+    : s.subscriptionExpiryDate
+    ? new Date(s.subscriptionExpiryDate).getTime()
+    : NaN;
   if (!Number.isFinite(t)) return null;
   return Math.max(0, Math.ceil((t - now) / DAY_MS));
 };

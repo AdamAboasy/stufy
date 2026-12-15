@@ -52,7 +52,9 @@ service cloud.firestore {
 
     // الكود المستخدم = أحدث عنصر في activationHistory (بيتحط وقت التسجيل/التجديد)
     function usedCodeId(data) {
-      return data.activationHistory[0].code;
+      // من غير الشرط ده، أي ملف من غير سجل تفعيل كان بيطلّع «evaluation error»
+      // في السلسلة بدل رفض نضيف. الرفض كان صح، بس ده أنضف وأسهل في التشخيص.
+      return data.activationHistory.size() > 0 ? data.activationHistory[0].code : '';
     }
 
     // الكود كان Active قبل العملية، واتعلّم Redeemed بنفس المستخدم بعدها،
@@ -69,7 +71,7 @@ service cloud.firestore {
     function lockedStudentKeys() {
       return ['subscriptionPlan', 'subscriptionExpiryDate', 'status', 'email', 'studentId',
               'isAdmin', 'activationHistory', 'registrationDate', 'notes', 'registeredDevices',
-              'activationPending'];
+              'activationPending', 'trialStartedAt'];
     }
 
     // تسجيل «مستني كود»: ملف بباقة Free وعلم activationPending، من غير كود ولا سجل تفعيل.
@@ -83,6 +85,22 @@ service cloud.firestore {
         && request.resource.data.subscriptionPlan == 'Free'
         && request.resource.data.get('activationPending', false) == true
         && request.resource.data.activationHistory.size() == 0;
+    }
+
+    // تجربة ٣ أيام من غير كود: الطالب بيكتب ملفه مرة واحدة، بس بشرط إن بداية التجربة
+    // تكون ساعة السيرفر بالظبط (serverTimestamp)، وإن الباقة تكون واحدة من الباقات.
+    // يعني ما يقدرش يكتب تاريخ بداية في المستقبل ولا يمدد التجربة، وبعد ما الملف
+    // اتعمل الحقل ده مقفول في lockedStudentKeys.
+    function trialStudentCreate(studentId) {
+      return isSelf(studentId)
+        && request.resource.data.ownerUid == request.auth.uid
+        && request.resource.data.email == request.auth.token.email
+        && request.resource.data.isAdmin == false
+        && request.resource.data.status == 'Active'
+        && request.resource.data.subscriptionPlan in ['Basic', 'Pro', 'Elite VIP', 'Elite']
+        && request.resource.data.activationHistory.size() == 1
+        && request.resource.data.activationHistory[0].isTrial == true
+        && request.resource.data.trialStartedAt == request.time;
     }
 
     function ownerUnchangedOrMine() {
@@ -114,6 +132,7 @@ service cloud.firestore {
 
       allow create: if isAdmin()
                     || pendingStudentCreate(studentId)
+                    || trialStudentCreate(studentId)
                     || (isSelf(studentId)
                         && request.resource.data.ownerUid == request.auth.uid
                         && request.resource.data.email == request.auth.token.email

@@ -193,6 +193,28 @@ export const createPendingStudent = async (
 };
 
 /**
+ * إنشاء ملف الطالب بتجربة ٣ أيام من غير كود (المرحلة ٢).
+ * `trialStartedAt` بيتكتب بـserverTimestamp، وده اللي قواعد الأمان بتتحقق منه
+ * (لازم يساوي request.time)، فمفيش طريقة العميل يبدأ تجربة في المستقبل أو يمددها.
+ */
+export const createTrialStudent = async (
+  studentId: string,
+  studentData: Record<string, unknown>
+): Promise<{ ok: boolean; error?: string }> => {
+  try {
+    const clean = Object.fromEntries(Object.entries(studentData).filter(([, v]) => v !== undefined));
+    await setDoc(doc(db, COLLECTIONS.students, studentId), {
+      ...clean,
+      trialStartedAt: serverTimestamp(),
+      updatedAt: serverTimestamp()
+    });
+    return { ok: true };
+  } catch (error) {
+    return { ok: false, error: errCode(error) };
+  }
+};
+
+/**
  * تجديد/ترقية باقة طالب موجود بكود حقيقي — معاملة ذرّية.
  * الخطة والمدة بتتقرأ من **مستند الكود نفسه** (مش من الواجهة)، والقواعد
  * بتتأكد بـ getAfter إن الكود اتعلّم Redeemed بنفس الطالب وبنفس الباقة.

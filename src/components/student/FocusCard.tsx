@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Check, Pause, Play, RotateCcw, Sprout } from 'lucide-react';
+import { track } from '../../lib/analytics';
 import type { StudySession } from '../../types';
 import {
   encouragement, formatClock, greeting, microMinutes, pickNextSession, secondsLeft
@@ -53,6 +54,7 @@ export const FocusCard: React.FC<FocusCardProps> = ({ sessions, today, name, isA
 
   const start = (minutes: number, isMicro: boolean) => {
     if (!next) return;
+    void track('session_started', { minutes, chapter: next.session.chapterTitle });
     activeId.current = next.session.id;
     setMicro(isMicro);
     const t = Date.now();

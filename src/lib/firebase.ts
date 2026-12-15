@@ -12,9 +12,10 @@ import {
   initializeFirestore,
   persistentLocalCache,
   persistentMultipleTabManager,
-  type Firestore
+  type Firestore, connectFirestoreEmulator
 } from 'firebase/firestore';
-import { getAuth, type Auth } from 'firebase/auth';
+import { getAuth, type Auth, connectAuthEmulator
+} from 'firebase/auth';
 import { initializeAppCheck, ReCaptchaV3Provider } from 'firebase/app-check';
 import { getAnalytics, isSupported, type Analytics } from 'firebase/analytics';
 
@@ -77,6 +78,21 @@ export const db: Firestore = (() => {
 
 /** Firebase Auth — تسجيل دخول حقيقي (كلمة السر مش في الكود) */
 export const auth: Auth = getAuth(app);
+
+/**
+ * محاكيات Firebase للتطوير فقط — البوابة مزدوجة:
+ *   1) `import.meta.env.DEV` (Vite بيحطها false في أي بناء إنتاج، ومينفعش تتغيّر من env)
+ *   2) `VITE_FIREBASE_EMULATOR === '1'` (لازم تتحدد صراحةً)
+ * فحتى لو العلم اتحدد بالغلط في الإنتاج، الشرط الأول بيمنعه.
+ */
+if (import.meta.env.DEV && import.meta.env.VITE_FIREBASE_EMULATOR === '1') {
+  try {
+    connectAuthEmulator(auth, 'http://127.0.0.1:9099', { disableWarnings: true });
+    connectFirestoreEmulator(db, '127.0.0.1', 8085);
+  } catch {
+    /* HMR: الاتصال اتعمل قبل كده */
+  }
+}
 
 /** Analytics is optional (unsupported in some browsers / SSR previews). */
 let analyticsInstance: Analytics | null = null;

@@ -34,11 +34,13 @@ import {
   getActivationCode,
   redeemCodeAndCreateStudent,
   createPendingStudent,
-  describeDataError
+  describeDataError,
+  createTrialStudent
 } from './lib/activationService';
 
 import { subscribeAuditLogs, pushAuditLog } from './lib/auditService';
 import { initAnalytics } from './lib/firebase';
+import { track } from './lib/analytics';
 import { generateStudentCode } from './lib/ids';
 import { initialsAvatar } from './lib/avatar';
 import { clampDailyHours } from './lib/studyHours';
@@ -671,7 +673,8 @@ export const App: React.FC = () => {
     const cap = await verifyCaptcha('register');
     if (!cap.ok) return { success: false, error: captchaFailedMessage(isArabic) };
 
-    const account = await studentEnsureAccount(p.email, p.password, isArabic);
+    // false: الإيميل المسجّل بالفعل يرجّع رسالة واضحة بدل ما يسجّل الدخول في نص التسجيل
+    const account = await studentEnsureAccount(p.email, p.password, isArabic, false);
     if (!account.ok || !account.uid) {
       return { success: false, error: account.error || (isArabic ? '❌ تعذّر إنشاء حساب الدخول.' : '❌ Could not create the sign-in account.') };
     }
@@ -701,15 +704,14 @@ export const App: React.FC = () => {
       preferredDailyHours: clampDailyHours(p.hours),
       studyProfile: null,
       status: 'Active',
-      subscriptionPlan: 'Free',
-      activationPending: true,
+      subscriptionPlan: p.plan,
       requestedPlan: p.plan,
       requestedMonths: p.months,
       registrationDate: nowIso,
       subscriptionExpiryDate: nowIso,
       lastActivity: nowIso,
       overallProgress: 0,
-      notes: 'Registered via wizard — awaiting activation code',
+      notes: 'Registered with a 3-day trial on the chosen plan',
       registeredDevices: [currentDeviceInfo(nowIso)],
       uploadedPdfs: [],
       subjects: [],
@@ -722,10 +724,28 @@ export const App: React.FC = () => {
         overallScore: 0, studyStreakDays: 0, totalHoursStudied: 0, quizAccuracyPercent: 0,
         averageDailyMinutes: 0, subjectMastery: [], weeklyActivity: []
       },
-      activationHistory: []
+      activationHistory: [
+        {
+          id: `trial-${Date.now()}`,
+          code: 'TRIAL',
+          plan: p.plan,
+          durationMonths: 0,
+          durationDays: 3,
+          isTrial: true,
+          activatedAt: nowIso,
+          expiresAt: nowIso,
+          status: 'Active',
+          paymentReference: 'TRIAL',
+          paymentMethod: 'Free Trial'
+        }
+      ]
     };
 
-    const created = await createPendingStudent(uid, newStudent as unknown as Record<string, unknown>);
+    const created = await createTrialStudent(uid, newStudent as unknown as Record<string, unknown>);
+    if (created.ok) {
+      void track('account_created', { plan: p.plan, months: p.months, stage: p.stage });
+      void track('trial_started', { plan: p.plan });
+    }
     if (!created.ok) {
       if (account.created) await deleteCurrentAuthUser().catch(() => undefined);
       else await adminSignOut().catch(() => undefined);
@@ -1269,6 +1289,10 @@ export const App: React.FC = () => {
         updatedAt: new Date().toISOString()
       };
     await handleSaveSetup(profile, plan, student);
+    void track('plan_created', {
+      subject: plan.subject,
+      hours: Math.round((plan.dailyMinutes / 60) * 10) / 10
+    });
   };
 
   // Password Reset Log Handler
