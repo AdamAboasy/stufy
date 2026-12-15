@@ -105,6 +105,7 @@ import g_sec_1_math_fr from './g_sec-1_math_fr.json';
 import g_sec_1_philosophy_ar from './g_sec-1_philosophy_ar.json';
 import g_sec_1_programming_ar from './g_sec-1_programming_ar.json';
 import g_sec_1_programming_en from './g_sec-1_programming_en.json';
+import g_sec_1_religion_christian_any from './g_sec-1_religion-christian_any.json';
 import g_sec_1_second_german_any from './g_sec-1_second-german_any.json';
 import g_sec_1_second_italian_any from './g_sec-1_second-italian_any.json';
 import g_sec_2_arabic_grammar_ar from './g_sec-2_arabic-grammar_ar.json';
@@ -260,6 +261,7 @@ const BANKS: Record<string, QuestionBank> = {
   'g|sec-1|philosophy|ar': g_sec_1_philosophy_ar as QuestionBank,
   'g|sec-1|programming|ar': g_sec_1_programming_ar as QuestionBank,
   'g|sec-1|programming|en': g_sec_1_programming_en as QuestionBank,
+  'g|sec-1|religion-christian|any': g_sec_1_religion_christian_any as QuestionBank,
   'g|sec-1|second-german|any': g_sec_1_second_german_any as QuestionBank,
   'g|sec-1|second-italian|any': g_sec_1_second_italian_any as QuestionBank,
   'g|sec-2|arabic-grammar|ar': g_sec_2_arabic_grammar_ar as QuestionBank,
