@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { decideSend, localParts } from '../api/send-reminders.mjs';
+import { decideSend, localParts } from '../api/send-reminders.ts';
 import { decideReminder, isoDate, type ReminderSettings } from '../src/lib/reminders.ts';
 
 /**

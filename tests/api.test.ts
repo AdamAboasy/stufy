@@ -6,11 +6,11 @@ import { mkdtempSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 // @ts-ignore — ملفات .mjs بتاعة Vercel
-import { evaluateCaptcha, verifyCaptchaToken } from '../api/_lib/captcha.mjs';
+import { evaluateCaptcha, verifyCaptchaToken } from '../api/_lib/captcha.ts';
 // @ts-ignore
-import { sanitizeRegistration, buildRegistrationEmail } from '../api/_lib/notify.mjs';
+import { sanitizeRegistration, buildRegistrationEmail } from '../api/_lib/notify.ts';
 // @ts-ignore
-import { verifyIdToken } from '../api/_lib/idtoken.mjs';
+import { verifyIdToken } from '../api/_lib/idtoken.ts';
 
 test('evaluateCaptcha needs success, same action and score >= 0.5', () => {
   assert.equal(evaluateCaptcha({ success: true, score: 0.9, action: 'login' }, { action: 'login' }), true);

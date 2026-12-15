@@ -8,7 +8,8 @@
     "build": "vite build && node scripts/postbuild.js",
     "next": "vite build && node scripts/postbuild.js",
     "preview": "vite preview",
-    "test": "node --test tests/*.test.ts"
+    "test": "node --test tests/*.test.ts",
+    "typecheck:api": "tsc -p tsconfig.api.json"
   },
   "dependencies": {
     "clsx": "^2.1.1",

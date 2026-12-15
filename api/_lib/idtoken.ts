@@ -2,27 +2,37 @@
 import { X509Certificate, createVerify } from 'node:crypto';
 
 const CERTS_URL = 'https://www.googleapis.com/robot/v1/metadata/x509/securetoken@system.gserviceaccount.com';
-let certCache = { at: 0, certs: null };
 
-const b64urlJson = part => JSON.parse(Buffer.from(part, 'base64url').toString('utf8'));
+interface TokenHeader { alg?: string; kid?: string }
+interface TokenPayload { aud?: string; iss?: string; sub?: string; exp?: number; iat?: number; email?: string }
+type CertCache = { at: number; certs: Record<string, string> | null };
 
-const loadCerts = async fetchImpl => {
-  if (certCache.certs && Date.now() - certCache.at < 3600_000) return certCache.certs;
+let certCache: CertCache = { at: 0, certs: null };
+
+export type IdTokenResult = { ok: true; uid: string; email: string } | { ok: false; error: string };
+
+const b64urlJson = <T>(part: string): T => JSON.parse(Buffer.from(part, 'base64url').toString('utf8')) as T;
+
+const loadCerts = async (fetchImpl: typeof fetch): Promise<Record<string, string>> => {
+  if (certCache.certs && Date.now() - certCache.at < 3_600_000) return certCache.certs;
   const r = await fetchImpl(CERTS_URL);
   if (!r.ok) throw new Error('certs-unavailable');
-  certCache = { at: Date.now(), certs: await r.json() };
-  return certCache.certs;
+  const certs = (await r.json()) as Record<string, string>;
+  certCache = { at: Date.now(), certs };
+  return certs;
 };
 
-/**
- * @returns {Promise<{ok:true, uid:string, email:string}|{ok:false, error:string}>}
- */
-export const verifyIdToken = async (token, projectId, fetchImpl = fetch, now = Date.now()) => {
+export const verifyIdToken = async (
+  token: unknown,
+  projectId: string,
+  fetchImpl: typeof fetch = fetch,
+  now: number = Date.now()
+): Promise<IdTokenResult> => {
   try {
     if (typeof token !== 'string' || token.split('.').length !== 3 || token.length > 5000) return { ok: false, error: 'bad-token' };
     const [h, p, s] = token.split('.');
-    const header = b64urlJson(h);
-    const payload = b64urlJson(p);
+    const header = b64urlJson<TokenHeader>(h);
+    const payload = b64urlJson<TokenPayload>(p);
     if (header.alg !== 'RS256' || !header.kid) return { ok: false, error: 'bad-alg' };
     const certs = await loadCerts(fetchImpl);
     const pem = certs[header.kid];
