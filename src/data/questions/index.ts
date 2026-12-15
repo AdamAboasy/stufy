@@ -47,6 +47,7 @@ import b_sec_2_accounting_ar from './b_sec-2_accounting_ar.json';
 import b_sec_2_accounting_en from './b_sec-2_accounting_en.json';
 import b_sec_2_arabic_any from './b_sec-2_arabic_any.json';
 import b_sec_2_business_admin_en from './b_sec-2_business-admin_en.json';
+import b_sec_2_business_admin_fr from './b_sec-2_business-admin_fr.json';
 import b_sec_2_chemistry_ar from './b_sec-2_chemistry_ar.json';
 import b_sec_2_chemistry_en from './b_sec-2_chemistry_en.json';
 import b_sec_2_chemistry_fr from './b_sec-2_chemistry_fr.json';
@@ -204,6 +205,7 @@ const BANKS: Record<string, QuestionBank> = {
   'b|sec-2|accounting|en': b_sec_2_accounting_en as QuestionBank,
   'b|sec-2|arabic|any': b_sec_2_arabic_any as QuestionBank,
   'b|sec-2|business-admin|en': b_sec_2_business_admin_en as QuestionBank,
+  'b|sec-2|business-admin|fr': b_sec_2_business_admin_fr as QuestionBank,
   'b|sec-2|chemistry|ar': b_sec_2_chemistry_ar as QuestionBank,
   'b|sec-2|chemistry|en': b_sec_2_chemistry_en as QuestionBank,
   'b|sec-2|chemistry|fr': b_sec_2_chemistry_fr as QuestionBank,
