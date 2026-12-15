@@ -162,13 +162,29 @@ def check(path):
     for lid, n in orphans.items():
         problems.append('question lessonId not in lessons[]: %s (%d questions)' % (lid, n))
 
-    if '--strict-empty' in sys.argv:
-        have = {}
-        for question in bank['questions']:
-            have[question['lessonId']] = have.get(question['lessonId'], 0) + 1
-        for row in bank['perLesson']:
-            if have.get(row['lessonId'], 0) == 0:
-                problems.append('lesson has no questions: %s' % row['lessonId'])
+    have = {}
+    for question in bank['questions']:
+        have[question['lessonId']] = have.get(question['lessonId'], 0) + 1
+    ranges = {}
+    for lesson in bank.get('lessons', []):
+        a = lesson.get('printedPage'); b = lesson.get('pageTo')
+        if a is not None and b is not None:
+            ranges[lesson['lessonId']] = (a, b)
+    for row in bank['perLesson']:
+        lid = row['lessonId']
+        if have.get(lid, 0):
+            continue
+        span = ranges.get(lid)
+        swallows = []
+        if span:
+            for other, other_span in ranges.items():
+                if other == lid: continue
+                if span[0] <= other_span[0] and other_span[1] <= span[1] and other_span != span and have.get(other, 0):
+                    swallows.append(other)
+        if swallows:
+            problems.append('empty unit-level entry swallows %d narrower lesson(s): %s' % (len(swallows), lid))
+        else:
+            print('   warn: lesson with no questions: %s' % lid, file=sys.stderr)
 
     ids = {}
     for question in bank['questions']:
