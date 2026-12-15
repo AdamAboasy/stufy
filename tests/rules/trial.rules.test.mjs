@@ -65,6 +65,24 @@ await check('moving trialStartedAt later',
   updateDoc(doc(db, 'students', UID), { trialStartedAt: Timestamp.fromDate(new Date(Date.now() + 30 * 86400000)) }), 'denied');
 await env.clearFirestore();
 
+// 7. reminder settings on my own document
+await setDoc(doc(db, 'students', UID), student());
+await check('a valid reminder on my own document',
+  updateDoc(doc(db, 'students', UID), { reminder: { enabled: true, time: '19:00', restDays: [5], timeZone: 'Africa/Cairo' } }), 'allowed');
+await check('a reminder with a nonsense time',
+  updateDoc(doc(db, 'students', UID), { reminder: { enabled: true, time: '99:99', restDays: [] } }), 'denied');
+await check('a reminder with extra keys',
+  updateDoc(doc(db, 'students', UID), { reminder: { enabled: true, time: '19:00', restDays: [], admin: true } }), 'denied');
+await env.clearFirestore();
+
+// 8. push device registrations
+await setDoc(doc(db, 'students', UID), student());
+await check('my own device subscription',
+  setDoc(doc(db, 'students', UID, 'devices', 'tok1'), { token: 'abc', platform: 'web' }), 'allowed');
+await check('someone else writing a device on my document',
+  setDoc(doc(env.authenticatedContext('intruder', { email: 'a@b.com' }).firestore(), 'students', UID, 'devices', 'tok2'), { token: 'x' }), 'denied');
+await env.clearFirestore();
+
 let bad = 0;
 for (const [name, got, want] of results) {
   const ok = got === want;
