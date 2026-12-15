@@ -385,6 +385,11 @@
    "book": "_pattern|two-terms-in-one-file",
    "issue": "second-term-uncovered",
    "note": "كتب فيها الترم الأول والتاني في نفس الـPDF: البنك بيغطي الترم الأول بس. مثال مؤكد: g|sec-1|religion-christian (160 صفحة، الترم التاني من ص78). بند تقرير الصبح — مش شغل الليلة."
+  },
+  {
+   "book": "_pattern|lesson-overlap",
+   "issue": "intentional",
+   "note": "تداخل ≤2 صفحة بين مديات الدروس مقصود — مدى الدرس بيشمل صفحة تمارينه فبيمس بداية الدرس اللي بعده. التداخل >2 صفحة يستاهل مراجعة (metric في تقرير الصبح)."
   }
  ],
  "partFiles": {
