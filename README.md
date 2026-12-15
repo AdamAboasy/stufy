@@ -1,223 +1,99 @@
-# Smart Study Planner (مخطط الدراسة الذكي) 📚⏱️
-
 <div align="center">
-  <img src="public/brand/main-logo.svg" alt="Smart Study Planner Logo" width="450"/>
-  <p><strong>نظام متكامل لمتابعة ومراقبة الطلاب وإدارة الخطط الدراسية والمراجعات الذكية</strong></p>
-  <p><em>Intelligent Academic Management & Student Monitoring Super Admin System</em></p>
+  <img src="public/brand/main-logo.svg" alt="SSP" width="380" />
+  <h1>SSP — Smart Study Planner</h1>
+  <p><strong>A study planner for Egyptian secondary-school students: the ministry curriculum, split into daily sessions, with a teacher-facing view of who is falling behind.</strong></p>
+  <p><a href="https://study-psi-ashen.vercel.app/">Live app</a> · <a href="#run-it-locally">Run it locally</a> · <a href="#deploy">Deploy</a></p>
 </div>
 
 ---
 
-## 🌟 نظرة عامة | Overview
+## What it is
 
-**Smart Study Planner** هو نظام تعليمي وإداري متطور مخصص لمتابعة طلاب الثانوية العامة والمراحل الأكاديمية المختلفة. يوفر النظام لوحة تحكم متقدمة للإدارة العليا (**Super Admin Dashboard**) لمراقبة تقدم الطلاب الدراسي، **توزيع المنهج الجاهز لكل سنة** على أيام الطالب، متابعة جولات المراجعة والمهام اليومية، وإدارة الأجهزة المسجلة واشتراكات الباقات بكل دقة وأمان.
+SSP turns an official school year into a plan a student can actually follow. It ships the Ministry of Education book indexes for **216 textbooks** across three systems (general, Al-Azhar, baccalaureate) and six grades, maps every lesson to the pages it occupies, and spreads the year over the days the student actually has. The student sees one session a day, not a syllabus. The teacher sees who stopped.
 
----
+It is built for Arabic first, RTL by default, and it works on a phone as an installable app.
 
-## ✨ المميزات الرئيسية | Key Features
+<div align="center">
+  <img src="docs/screenshots/entry.png" alt="Sign-up, step 1" width="260" />
+  <img src="docs/screenshots/signup-plans.png" alt="Choosing a plan" width="260" />
+</div>
 
-### 1. مراقبة ومتابعة الطلاب (Student Monitoring)
-- 📊 **بطاقات مؤشرات أداء فورية (KPIs):** إجمالي الطلاب، الاشتراكات النشطة، الاشتراكات المنتهية قريباً، ومتوسط التقدم الدراسي.
-- 🔍 **محرك بحث فوري متقدم:** البحث بالاسم (عربي وإنجليزي)، البريد، الهاتف، أو كود الطالب (`Student ID`).
-- 🎯 **فلاتر متعددة متزامنة:** تصفية حسب الباقة (`Free`, `Basic`, `Pro`, `Elite VIP`)، حالة الحساب (`Active`, `Suspended`, `Expired`, `Pending`)، وتاريخ انتهاء الصلاحية.
-- 📋 **جدول بيانات تفصيلي متكامل:** يعرض اسم الطالب، الهوية، الأجهزة المسجلة، جدول المذاكرة المبني على منهج سنته، شريط نسبة التقدم، وتاريخ آخر نشاط.
+## Features
 
-### 2. الملف الكامل للطالب (Full Student Profile) - 10 أقسام متكاملة
-1. **البيانات الشخصية (Personal Info):** الاسم، الرقم القومي، البريد، هاتف الطالب وولي الأمر.
-2. **السنة الدراسية والمواد (Academic & Subjects):** المرحلة الدراسية، المواد المسجلة ونسب التقدم فيها.
-3. **المنهج والجدول (Curriculum & Schedule):** السنة الدراسية المختارة، أبواب المنهج، والجدول المبني عليها.
-4. **الفصول والدروس والمفاهيم (Chapters & Lessons):** شجرة المناهج، زمن المذاكرة، ودرجات الإتقان.
-5. **خطط المذاكرة (Study Plans):** الخطط الأسبوعية والشهرية، الساعات المنجزة وسرعة الإنجاز.
-6. **المهام اليومية (Daily Tasks):** جدول المذاكرة اليومي، الالتزام وسلسلة الأيام (`Streak Days`).
-7. **مخطط المراجعة وجولاتها (Revision Planner):** العد التنازلي للامتحانات، الجولات الثلاث، ونقاط الضعف.
-8. **الإحصائيات والأداء (Performance Reports):** درجات الاختبارات، دقة الحل، وساعات المذاكرة الكلية.
-9. **سجل الاشتراكات والتفعيل (Subscription History):** الأكواد المفعلة، تواريخ التفعيل، ومراجع الدفع.
-10. **الأجهزة المسجلة (Registered Devices):** الأجهزة النشطة، البصمة الرقمية، مع إمكانية **إلغاء ربط الأجهزة (Revoke Device)**.
+**For the student**
+- A four-step sign-up that asks the questions that decide the curriculum: stage, language track, education system, stream or baccalaureate track, and second language.
+- The year's curriculum from the ministry book indexes, split into daily sessions by study hours and rest days.
+- Reminders at the student's own time, one a day, with a window rather than a nag.
+- A three-day trial that starts without an activation code.
 
-### 3. التعديل الإداري وسجل التدقيق الأمني (Audit Logs)
-- 🔒 **سجل تدقيق أمني غير قابل للتعديل (Immutable Audit Trail):** توثيق كل تغيير متضمناً معرّف المسؤول، كود الطالب، الحقل المعدل، القيمة القديمة والجديدة، والوقت الدقيق بالثانية.
-- ⚠️ **نافذة تأكيد التعديل الإلزامية:** توجب كتابة سبب رسمي لكل تعديل ولا يمكن تجاوزه.
-- 🏷️ **فصل بصري واضح** بين إجراءات الإدارة (`ADMIN ACTION`) وإجراءات الطالب الذاتية (`STUDENT ACTION`).
-- 🛡️ **إعادة ضبط كلمة المرور الآمنة:** عدم تخزين أو عرض كلمات المرور كنص مجرد نهائياً (`Zero Plaintext`)، والاعتماد على روابط مشفرة أحادية الاستخدام صالحة لـ 15 دقيقة فقط.
+**For the teacher and the admin**
+- Student monitoring: KPIs, search by name, phone or student ID, and filters by plan and account state.
+- A full student profile: personal data, subjects and progress, curriculum tree, plans, revision rounds.
+- Activation codes, plan changes, device limits, and an audit log of every privileged action.
+- A weekly measurement view built on twelve product events and one funnel, answering a single question: where do students stop.
 
-### 4. وضع الدعم الفني الآمن (Student Support Mode)
-- فحص ومعاينة تجربة الطالب الحقيقية داخل التطبيق في بيئة معزولة وآمنة (`Read-Only Inspection`) دون إمكانية التعديل على بياناته أو انتحال شخصيته.
+## Stack
 
-### 5. زر تفعيل الواتساب المباشر (WhatsApp Activation Button)
-- زر بارز باللون الأخضر الرسمي لواتساب (`#25D366`) على صفحة إدخال كود التفعيل وبوابة الطالب.
-- نص عربي: `"معندكش كود؟ تواصل معانا على واتساب"`
-- نص إنجليزي: `"Don't have an activation code? Contact us on WhatsApp"`
-- الرابط المباشر مع رسالة استفسار مسبقة: `https://wa.me/201010014590`
+| Layer | Choice |
+|---|---|
+| UI | React 19 + TypeScript, Vite, Tailwind CSS |
+| Data | Firebase (Firestore, Auth, Storage) with security rules tested in the emulator |
+| Server | Vercel serverless functions in `api/` |
+| Email | Resend |
+| PWA | Self-hosted Cairo font, build-stamped service worker, installable on Android and iOS |
 
-### 6. الهوية البصرية الرسمية (Official Brand Identity & Logo System)
-- الشعار المعتمد: **رمز الكتاب المفتوح وساعة الإنجاز الأكاديمية (10:10)**.
-- الألوان الأساسية: الكحلي الداكن (`#0A1128`)، الأزرق الكهربائي (`#00D2FF` / `#2563EB`)، والبنفسجي الملكي (`#7C3AED`).
-- جميع الأصول متوفرة بصيغتي **SVG** و **PNG** بدقة فائقة داخل `/public/brand/`:
-  - `logo.svg`, `logo-light.svg`, `app-icon.png` (512x512), `favicon.svg`, `login-logo.svg`, `student-dashboard-logo.svg`, `admin-dashboard-logo.svg`, `loading-logo.svg`, `mobile-icon.svg`.
-
----
-
-## 🆕 تحديثات النسخة الحالية | Latest Updates
-
-### 1. حذف الطالب من لوحة الإدارة (Delete Student)
-- زر حذف 🗑️ في جدول الطلاب وفي الملف الكامل للطالب.
-- نافذة تأكيد واضحة قبل الحذف النهائي.
-- كل عملية حذف تُسجَّل تلقائياً في **سجل التدقيق** (اسم الطالب، الإيميل، الوقت، ونوع العملية).
-- الحذف متاح للـ **Super Admin** فقط.
-
-### 2. ترقية طالب لأدمن (Student promoted to Admin)
-- المسؤول الأعلى فقط يمكنه ترقية أي طالب أو إلغاء الترقية.
-- الطالب المُرقّى (`STUDENT_ADMIN`) يشاهد **لوحة الإدارة** من حسابه العادي (بدون بيانات السوبر أدمن).
-- زر لوحة الإدارة يظهر للطالب الأدمن فقط، والطالب العادي لا يرى أي أثر للوحة الإدارة.
-- كل ترقية/إلغاء تُوثَّق في سجل التدقيق.
-
-### 3. واجهة موبايل أولاً (Mobile-first UI)
-- شريط تنقل سفلي (Bottom Navigation) على الموبايل في لوحة الإدارة وصفحة الطالب.
-- الطلاب يظهرون ككروت على الموبايل بدل الجدول العريض، بأزرار كبيرة مناسبة للمس.
-- النوافذ المنبثقة (Modals) تنفتح من الأسفل على الموبايل (Bottom Sheets).
-- حالات `viewport-fit=cover` و `safe-area-inset` لآيفون، ومنع التحريك الأفقي، ومنع تكبير الشاشة عند الكتابة في الحقول.
-
-### 4. المنهج جاهز لكل سنة — والطالب يختار سنته ويوصف يومه
-مفيش رفع كتب ومفيش تقسيم بالصفحات. المنهج لكل سنة دراسية **محفوظ جوه التطبيق**
-(`src/data/curriculum.ts`: مواد + أبواب + تقدير عدد الدروس لكل باب)، والطالب بيعمل خطوتين:
-
-1. **يختار سنته** (إعدادي / ثانوي / جامعي) — أول ما يدخل، والمنهج بيتحمّل جاهز.
-2. **يوصف يومه:** ساعات المذاكرة في اليوم، أيام الراحة، يوم الامتحان، عدد جولات المراجعة،
-   والمواد اللي عايز يذاكرها + ملاحظات عن روتينه ("بذاكر بعد المدرسة من ٦ لـ ٩").
-
-المحرك (`src/lib/curriculumPlanner.ts`) بيوزّع **أبواب/دروس المنهج** على الأيام المتاحة
-بالترتيب التدويري بين المواد (مفيش مادة بتتأخر)، وبعدها يبني **جولات المراجعة** (كل جولة
-بتغطي كل الأبواب) و**امتحان تجريبي** قبل الامتحان، مع تقييم واقعية الجدول:
-
-- `neededHours` = عدد الدروس × 60 دقيقة، مقارنة بالساعات المتاحة (بعد أيام الراحة × 80% وقت فعلي).
-- تحذير بالأحمر لو الوقت مش كافي، وأصفر لو مضغوط، وأخضر لو مريح.
-
-> ⚠️ محتوى المنهج التفصيلي (عناوين الأبواب لكل سنة) بيتحدّث من ملف واحد بس:
-> `src/data/curriculum.ts` → `STAGE_CURRICULUM`. مفيش أي كود تاني بيتأثر.
-
-### 5. إعدادات الطالب (Student Settings)
-- تغيير الاسم، رفع صورة شخصية من الجهاز أو اختيار صورة جاهزة، تعديل رقم التليفون، الجنس، والمرحلة الدراسية.
-- بيانات الطالب بتُحفظ في قاعدة البيانات المشتركة (Firestore) — `localStorage` فيه معرّف الجلسة بس.
-- تغيير السنة الدراسية بيلغي الجدول القديم ويطلب إعادة التوزيع (المنهج بقى مختلف).
-
-### 5.1 تاب «منهجي» (Curriculum)
-- بيعرض السنة المختارة، كل المواد وأبوابها، وحالة كل باب (خلص / لسه) بناءً على الجلسات المكتملة في الجدول.
-- زر **«إعادة ضبط الجدول»** بيفتح نفس شاشة الإعداد (سنة + يوم) لبناء جدول جديد على نفس المنهج.
-
-### 6. تسجيل الطالب الجديد (Registration)
-- إضافة **المرحلة الدراسية** (إعدادي / ثانوي / جامعي) كاختيار من قائمة.
-- إضافة **الجنس** (ذكر / أنثى).
-- **رقم التليفون** إلزامي مع تحقق من صيغة الرقم.
-- زر إظهار/إخفاء كلمة المرور.
-
-
----
-
-## 🔥 Firebase Integration (الربط بالسحابة)
-
-> 📘 دليل الإعداد المنظّم: **[FIREBASE_SETUP.md](./FIREBASE_SETUP.md)**
-> 💡 **مش محتاج Blaze ومش محتاج Storage:** مفيش رفع ملفات خالص — المنهج محفوظ جوه الكود،
-> والبيانات كلها على **Firestore** (الخطة المجانية). التفاصيل في `FIREBASE_SETUP.md`.
->
-> 🔐 **تسجيل الدخول** بيتم بـ **Firebase Auth** (كلمة السر مشفّرة، مفيش كلمة سر في الكود)
-> والأدوار في `staff/{uid}` — التفاصيل في الأقسام 1–4.
-
-المشروع بقى مربوط بمشروع Firebase: **study-managment-45332**.
-
-| الخدمة | الاستخدام |
-| --- | --- |
-| **Authentication** | دخول حقيقي بالإيميل/كلمة السر (Super Admin / Student Admin / Student) — مفيش كلمة سر في الكود |
-| **Firestore** | `students` (مستند لكل طالب)، `staff` (الأدوار)، `auditLogs` (إضافة فقط + حذف للسوبر أدمن)، `activationCodes`، `appMeta` |
-| ~~**Storage**~~ | **مش مستخدم نهائي (مقفول 100%)** — رفع الملفات اتشال، و`storage.rules` بيمنع كل المسارات |
-| **Analytics** | يُفعَّل تلقائياً لو المتصفح بيدعمه (اختياري ولا يعطّل التطبيق) |
-
-**الإعداد:**
-1. الإعدادات في `src/lib/firebase.ts` بتُقرأ من `VITE_FIREBASE_*` (شوف `.env.example`) مع fallback على إعدادات المشروع.
-2. انشر قواعد الأمان:
-   ```bash
-   firebase deploy --only firestore:rules,storage
-   ```
-   *(الملفات: `firestore.rules` و `storage.rules` و `firebase.json`)*
-3. فعّل من Firebase Console: **Firestore** + **Authentication → Sign-in method → Email/Password → Enable**
-   (**Storage مش مطلوب خالص** — التطبيق مش بيستخدمه).
-4. أول مرة: افتح التطبيق → «الإدارة» → **إنشاء أول حساب سوبر أدمن** (بيظهر بس لما مفيش أي أدمن).
-
-**لو ظهر «محلي / Local mode» — الخطوات بالترتيب:**
-1. **تأكد إن Firestore متفعّل**: Firebase Console → Build → Firestore Database → *Create database* (اختر Production mode).
-2. **الصق القواعد** (أسهل طريقة بدون CLI): Firestore → تبويب **Rules** → الصق محتوى `firestore.rules` من الريبو → **Publish**.
-   - `firestore.rules` دلوقتي **نسخة إنتاج مشدّدة**: كل قراءة/كتابة حسّاسة لازم مستخدم مسجّل بدور سليم.
-   - الطالب بيقرأ/يعدّل ملفه هو بس، والأدوار في `staff/{uid}`، والحذف للسوبر أدمن فقط.
-3. اضغط Refresh — الشيب في الهيدر يبقى **«سحابي / Cloud»** أخضر.
-4. في تاب «حذف الطلاب» فيه بلوك بيعرض **سبب الخطأ الحقيقي** لو لسه مش متصل.
-
-**بنية الكود الجديدة (مصدر واحد للحقيقة):**
-
-| الملف | المسؤولية |
-| --- | --- |
-| `src/lib/firebase.ts` | تهيئة التطبيق + Firestore (كاش IndexedDB) + Auth + Analytics (بدون Storage) |
-| `src/data/curriculum.ts` | المنهج الجاهز لكل سنة (مواد + أبواب + دروس) |
-| `src/lib/curriculumPlanner.ts` | محرك توزيع المنهج على الأيام + جولات المراجعة + تقييم الوقت |
-| `src/lib/wipeService.ts` | «حذف كل البيانات»: الطلاب + الأكواد + سجل التدقيق + باقي الأدوار (حسابك بيتسجل) |
-| `src/lib/authService.ts` | Firebase Auth: جلسة، دخول أدمن/طالب (تسجيل فقط — مفيش إنشاء إدارة)، الأدوار في `staff/{uid}` |
-| `src/lib/studentsService.ts` | الطلاب: اشتراك لحظي، بحث بالإيميل، إضافة/تحديث/حذف، تأكيد الحذف |
-| `src/lib/activationService.ts` | أكواد التفعيل (الكود = معرّف المستند) |
-| `src/lib/auditService.ts` | سجل التدقيق (إضافة فقط) |
-
-**قواعد التشغيل الحالية:**
-- **مفيش بيانات تجريبية** بتترفع تلقائياً — القائمة تبدأ فاضية لحد أول تسجيل حقيقي.
-- **مفيش دمج** بين نسخة محلية والسيرفر: `students` في Firestore هو المصدر الوحيد.
-- **دخول الطالب** بكلمة سر حقيقية (Firebase Auth) وبعدها بيقرأ ملفه من قاعدة البيانات.
-- **التسجيل الذاتي** من جهاز الطالب بأكود التفعيل: فحص الإيميل المكرر عبر
-  `email-already-in-use` في Firebase Auth + حماية المعاملة من الكتابة فوق ملف موجود،
-  وبيتعمل حساب Firebase Auth قبل كتابة الملف.
-- بنر واضح في اللوحة بيقول سبب عدم الاتصال (`permission-denied` / `unavailable` …) بدل ما يعرض بيانات وهمية.
-- **حذف كل البيانات** (`src/lib/wipeService.ts`): بيمسح كل المجموعات + سجلات التدقيق + باقي الأدوار،
-  و**بيحفظ حسابك** — بعد المسح التطبيق نضيف تماماً ومحدش غيرك يقدر يدخل.
-
-**الأمان (Auth + Rules):**
-- كلمات المرور في **Firebase Auth** فقط (مشفّرة) — مفيش أي باسورد في الكود.
-- الأدوار في `staff/{uid}`: `SUPER_ADMIN` / `STUDENT_ADMIN` / `STUDENT`.
-- **مفيش أي صفحة تسجيل/إنشاء إدارة** في التطبيق — حساب الإدارة الواحد بيتعمل مرة واحدة من
-  Firebase Console → Authentication → Users، وبعدها التطبيق مقفول عليه (لو مفيش أدمن في
-  `staff/` التطبيق بيعرض رسالة توضيح بدل ما يسمح بإنشاء واحد).
-- **الحذف بيتحقق فعلياً:** لو Firestore رفض الحذف (`permission-denied`) بيتم إلغاء الحذف وإظهار السبب.
-
-### تاب «حذف الطلاب» (Delete Students Tab)
-- تاب مخصص في لوحة الإدارة يظهر **للسوبر أدمن فقط**.
-- بحث بالاسم/الكود/الإيميل/التليفون + بطاقة لكل طالب (الباقة، المرحلة، عدد الكتب).
-- تأكيد مزدوج: كتابة سبب الحذف **+ كتابة اسم الطالب** قبل التنفيذ.
-- الحذف بيشيل مستند الطالب من Firestore نهائياً وبيتسجل في `auditLogs` مع السبب.
-- فوقيهم بلوك أحمر **«حذف كل البيانات»**: بيمسح الطلاب + الأكواد + سجلات التدقيق + باقي
-  الأدوار — وحسابك بيفضل موجود، فالتطبيق يرجع نضيف تماماً ومحدش غيرك يقدر يدخل.
-- زرار الواتساب اتشال من هيدر السوبر أدمن (باقي موجود للطالب وصفحة التفعيل).
-
----
-
-## 🚀 التشغيل والتثبيت محلياً | Local Development
+## Run it locally
 
 ```bash
-# 1. الدخول إلى مجلد المشروع
-cd F:\programing\SSP
-
-# 2. تثبيت الحزم
 npm install
-
-# 3. تشغيل خادم التطوير
-npm run dev
-
-# 4. بناء نسخة الإنتاج
-npm run build
+cp .env.example .env.local     # fill in the Firebase values
+npm run dev                    # http://localhost:5173
 ```
 
-يعمل التطبيق افتراضياً على:
-**http://localhost:5173**
+Checks:
 
----
+```bash
+npm test          # unit tests (node --test)
+npm run build     # production build
+```
 
-## 🛠️ التقنيات المستخدمة | Tech Stack
+Firestore rules have their own suite against the emulator; see `rules-tests/`.
 
-- **Framework:** React 18 + Vite + TypeScript
-- **Styling:** Tailwind CSS + Glassmorphism + Custom Glows
-- **Icons:** Lucide React + Custom SVG Vectors
-- **Asset Rendering:** @resvg/resvg-js (Vector to High-Res PNG)
-- **Internationalization:** Full Arabic (RTL) & English (LTR) Support
+## Environment variables
+
+All of these are documented with their purpose in [`.env.example`](.env.example).
+
+| Variable | Where | What it is |
+|---|---|---|
+| `VITE_FIREBASE_*` | browser | Firebase web config (api key, auth domain, project id, …) |
+| `VITE_RECAPTCHA_SITE_KEY` | browser | reCAPTCHA v3 site key used during sign-up |
+| `RECAPTCHA_SECRET_KEY` | server | the matching secret, used by `api/verify-captcha` |
+| `RESEND_API_KEY` | server | sending key for the registration notification |
+| `CRON_SECRET` | server | bearer token the reminder endpoint requires |
+| `NOTIFY_TO`, `NOTIFY_FROM` | server | who the registration notification goes to and from |
+
+## Deploy
+
+The app deploys to **Vercel** from `main`; every push builds and publishes `study-psi-ashen.vercel.app`. Firestore rules deploy with `firebase deploy --only firestore:rules`.
+
+Two things worth knowing:
+
+- **Cron.** `api/send-reminders` is called every 15 minutes. Vercel's Hobby plan only allows daily cron jobs, so the schedule lives outside `vercel.json`.
+- **Service worker.** It never calls `skipWaiting()` on install. A new build waits until the student accepts the update, so an open page is never left asking for chunks that no longer exist.
+
+## Project structure
+
+```
+src/
+  components/     auth, student, admin, plans, brand
+  data/           ministry curriculum, academic stages, paths
+  lib/            firebase, analytics, events, funnel, plans, reminders
+api/              serverless functions (reminders, reCAPTCHA, notify)
+scripts/          build-time helpers (curriculum builder, postbuild stamping)
+tests/            unit tests
+rules-tests/      Firestore rules against the emulator
+```
+
+## License
+
+MIT — see [LICENSE](LICENSE).
