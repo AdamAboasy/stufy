@@ -56,6 +56,7 @@ import b_sec_2_programming_ar from './b_sec-2_programming_ar.json';
 import b_sec_2_programming_en from './b_sec-2_programming_en.json';
 import b_sec_2_psychology_any from './b_sec-2_psychology_any.json';
 import b_sec_2_second_chinese_any from './b_sec-2_second-chinese_any.json';
+import b_sec_2_second_english_any from './b_sec-2_second-english_any.json';
 import b_sec_2_second_french_any from './b_sec-2_second-french_any.json';
 import b_sec_2_second_spanish_any from './b_sec-2_second-spanish_any.json';
 import g_prep_1_ict_ar from './g_prep-1_ict_ar.json';
@@ -187,6 +188,7 @@ const BANKS: Record<string, QuestionBank> = {
   'b|sec-2|programming|en': b_sec_2_programming_en as QuestionBank,
   'b|sec-2|psychology|any': b_sec_2_psychology_any as QuestionBank,
   'b|sec-2|second-chinese|any': b_sec_2_second_chinese_any as QuestionBank,
+  'b|sec-2|second-english|any': b_sec_2_second_english_any as QuestionBank,
   'b|sec-2|second-french|any': b_sec_2_second_french_any as QuestionBank,
   'b|sec-2|second-spanish|any': b_sec_2_second_spanish_any as QuestionBank,
   'g|prep-1|ict|ar': g_prep_1_ict_ar as QuestionBank,
