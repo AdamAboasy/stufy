@@ -1437,6 +1437,151 @@
       "answerNote": "إجابة محسوبة من نص الدرس — الكتاب لا يطبع مفتاحًا لأسئلة الاختيار من متعدد."
     },
     {
+      "id": "g|sec-2|physics|en|4#2",
+      "lessonId": "g|sec-2|physics|en|4",
+      "format": "mcq",
+      "prompt": "Pressure at a point is defined as:",
+      "options": [
+        "the average force acting perpendicularly to unit area surrounding that point",
+        "the force acting parallel to the surface",
+        "the mass per unit volume",
+        "the weight of the liquid column"
+      ],
+      "answer": "the average force acting perpendicularly to unit area surrounding that point",
+      "generated": true,
+      "sourcePage": 63,
+      "source": "authored",
+      "answerNote": "Generated from the lesson text of Chapter Five."
+    },
+    {
+      "id": "g|sec-2|physics|en|4#3",
+      "lessonId": "g|sec-2|physics|en|4",
+      "format": "blank",
+      "prompt": "The relation between pressure, force and area is P = ______.",
+      "answer": "F/A",
+      "generated": true,
+      "sourcePage": 62,
+      "source": "authored",
+      "answerNote": "Generated from the lesson text of Chapter Five."
+    },
+    {
+      "id": "g|sec-2|physics|en|4#4",
+      "lessonId": "g|sec-2|physics|en|4",
+      "format": "mcq",
+      "prompt": "The measuring unit of pressure is:",
+      "options": [
+        "N/m2",
+        "kg/m3",
+        "m/s2",
+        "N·m"
+      ],
+      "answer": "N/m2",
+      "generated": true,
+      "sourcePage": 63,
+      "source": "authored",
+      "answerNote": "Generated from the lesson text of Chapter Five."
+    },
+    {
+      "id": "g|sec-2|physics|en|4#5",
+      "lessonId": "g|sec-2|physics|en|4",
+      "format": "mcq",
+      "prompt": "The direction of the force due to pressure on a surface is:",
+      "options": [
+        "always perpendicular to that surface",
+        "always parallel to the surface",
+        "always vertical",
+        "always horizontal"
+      ],
+      "answer": "always perpendicular to that surface",
+      "generated": true,
+      "sourcePage": 63,
+      "source": "authored",
+      "answerNote": "Generated from the lesson text of Chapter Five."
+    },
+    {
+      "id": "g|sec-2|physics|en|4#6",
+      "lessonId": "g|sec-2|physics|en|4",
+      "format": "blank",
+      "prompt": "The deeper the liquid, the ______ the pressure.",
+      "answer": "greater",
+      "generated": true,
+      "sourcePage": 63,
+      "source": "authored",
+      "answerNote": "Generated from the lesson text of Chapter Five."
+    },
+    {
+      "id": "g|sec-2|physics|en|4#7",
+      "lessonId": "g|sec-2|physics|en|4",
+      "format": "mcq",
+      "prompt": "The weight of the liquid column is given by:",
+      "options": [
+        "Fg = Ahρg",
+        "Fg = Aρ",
+        "Fg = hρ",
+        "Fg = mg/A"
+      ],
+      "answer": "Fg = Ahρg",
+      "generated": true,
+      "sourcePage": 65,
+      "source": "authored",
+      "answerNote": "Generated from the lesson text of Chapter Five."
+    },
+    {
+      "id": "g|sec-2|physics|en|4#8",
+      "lessonId": "g|sec-2|physics|en|4",
+      "format": "blank",
+      "prompt": "The pressure of the liquid at depth h is given by P = ______.",
+      "answer": "hρg",
+      "generated": true,
+      "sourcePage": 65,
+      "source": "authored",
+      "answerNote": "Generated from the lesson text of Chapter Five."
+    },
+    {
+      "id": "g|sec-2|physics|en|4#9",
+      "lessonId": "g|sec-2|physics|en|4",
+      "format": "open",
+      "prompt": "Explain why the pressure exerted by a pointed human heel can be greater than that of an elephant’s foot.",
+      "answer": "Pressure is force per unit area; the area of the pointed heel is extremely small, so the pressure it exerts can be greater even though the force is smaller.",
+      "generated": true,
+      "sourcePage": 63,
+      "source": "authored",
+      "answerNote": "Generated from the lesson text of Chapter Five."
+    },
+    {
+      "id": "g|sec-2|physics|en|4#10",
+      "lessonId": "g|sec-2|physics|en|4",
+      "format": "open",
+      "prompt": "Explain why a piece of cork pushed under water rises back to the surface.",
+      "answer": "The water exerts an upward force on the submerged cork arising from the difference in water pressure acting on it.",
+      "generated": true,
+      "sourcePage": 63,
+      "source": "authored",
+      "answerNote": "Generated from the lesson text of Chapter Five."
+    },
+    {
+      "id": "g|sec-2|physics|en|4#11",
+      "lessonId": "g|sec-2|physics|en|4",
+      "format": "open",
+      "prompt": "Derive the relation P = hρg from the weight of a liquid column.",
+      "answer": "The volume of the column is Ah and its mass is Ahρ, so its weight is Fg = Ahρg; the pressure on the base plate is F/A = Ahρg/A = hρg.",
+      "generated": true,
+      "sourcePage": 64,
+      "source": "authored",
+      "answerNote": "Generated from the lesson text of Chapter Five."
+    },
+    {
+      "id": "g|sec-2|physics|en|4#12",
+      "lessonId": "g|sec-2|physics|en|4",
+      "format": "open",
+      "prompt": "Link the pressure at a point inside a liquid to the depth and the density of the liquid.",
+      "answer": "The pressure equals hρg, so it increases with depth h and with the density ρ of the liquid.",
+      "generated": true,
+      "sourcePage": 63,
+      "source": "authored",
+      "answerNote": "Generated from the lesson text of Chapter Five."
+    },
+    {
       "id": "g|sec-2|physics|en|5#1",
       "lessonId": "g|sec-2|physics|en|5",
       "format": "open",
@@ -1501,7 +1646,7 @@
     {
       "lessonId": "g|sec-2|physics|en|4",
       "title": "Chapter Five: Properties of Hydrostatics",
-      "count": 0
+      "count": 7
     },
     {
       "lessonId": "g|sec-2|physics|en|5",
