@@ -149,7 +149,21 @@ Settings, fixed, do not tune them:
   minutes. Say so in your report rather than sitting silent for an hour.
 
 OCR is only for reading the book. When the book is OCR'd you build lesson text
-from the per-page files instead of `pdftotext` (step 6, option B).
+from the per-page files instead of `pdftotext` (step 6, option B):
+
+```bash
+python3 scripts/curriculum/booklib.py extract "<bookKey>" --from-ocr
+```
+
+`--from-ocr` assembles the same `.cache/lessons/<bookKey>/NN.txt` files from
+`.cache/ocr/<bookKey>/pNNN.txt`, using the same printed ranges shifted by the
+offset, and prints how many pages were missing rather than skipping them quietly.
+Run `ocr` to completion first: a page that has not been OCR'd yet shows up as a
+missing page, not as empty text.
+
+For a scan the offset cannot be read off the text layer, because there is none.
+Set it from a printed folio you can see in an OCR'd page (`CURRICULUM_OFFSET`,
+step 5) and say in your report which page you checked it against.
 
 ## 5. Printed page → PDF page offset
 
