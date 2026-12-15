@@ -334,6 +334,7 @@ export interface GeneratedActivationCode {
 
 export type ViewTab =
   | 'students'
+  | 'admins'
   | 'delete_students'
   | 'code_generator'
   | 'audit_logs'
