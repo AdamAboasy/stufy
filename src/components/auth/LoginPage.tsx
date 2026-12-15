@@ -273,11 +273,11 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   };
 
   return (
-    <div className="min-h-screen bg-white text-slate-800 flex flex-col justify-between p-4 sm:p-6 lg:p-8 relative overflow-hidden font-sans">
+    <div className="min-h-screen bg-paper-100 text-slate-800 flex flex-col justify-between p-4 sm:p-6 lg:p-8 relative overflow-hidden font-sans">
       
       {/* Background Decorative Auras */}
-      <div className="absolute -top-32 -right-32 w-[550px] h-[550px] bg-brand-blue/15 rounded-full blur-[110px] pointer-events-none" />
-      <div className="absolute -bottom-32 -left-32 w-[550px] h-[550px] bg-brand-blue/15 rounded-full blur-[110px] pointer-events-none" />
+      <div className="absolute -top-32 -right-32 w-[550px] h-[550px] bg-brand-blue/[0.07] rounded-full blur-[110px] pointer-events-none" />
+      <div className="absolute -bottom-32 -left-32 w-[550px] h-[550px] bg-brand-blue/[0.07] rounded-full blur-[110px] pointer-events-none" />
 
       {/* Top Bar */}
       <header className="max-w-5xl mx-auto w-full flex items-center justify-between py-2 border-b border-slate-200/60 pb-4">

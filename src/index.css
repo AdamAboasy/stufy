@@ -32,27 +32,27 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: rgba(241, 245, 249, 0.8);
+  background: rgba(239, 235, 225, 0.8);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(148, 163, 184, 0.35);
+  background: rgba(160, 150, 132, 0.35);
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(148, 163, 184, 0.6);
+  background: rgba(160, 150, 132, 0.6);
 }
 
 /* أسطح صلبة على الخلفية البيضاء — بلا blur (R-10: blur للنوافذ المنبثقة فقط) */
 .panel {
-  background-color: #F7F8FB;
-  border: 1px solid #E2E8F0;
+  background-color: #FBFAF6;
+  border: 1px solid #E4DED0;
 }
 
 .panel-light {
-  background: rgba(247, 248, 251, 0.96);
-  border: 1px solid rgba(226, 232, 240, 0.9);
+  background: rgba(251, 250, 246, 0.96);
+  border: 1px solid rgba(228, 222, 208, 0.9);
 }
 
 /* ------------------------------------------------------------------
