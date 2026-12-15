@@ -60,6 +60,7 @@ import { PendingActivationPage } from './components/student/PendingActivationPag
 import { AdminInvites } from './components/admin/AdminInvites';
 import { AdminInviteAccept } from './components/auth/AdminInviteAccept';
 import { getInviteTokenFromUrl } from './lib/invites';
+import { isWizardOpen } from './lib/uiFlags';
 import type { RegistrationPayload } from './components/auth/RegistrationWizard';
 import {
   watchSession,
@@ -206,7 +207,15 @@ export const App: React.FC = () => {
 
       if (!next) {
         // مفيش جلسة ⇒ نرجع صفحة الدخول (إلا لو صفحة التفعيل مفتوحة)
-        setActiveTab(prev => (prev === 'activation_page' ? prev : 'login'));
+        //
+        // ومعالج التسجيل مفتوح كمان: لما ملف الطالب يفشل في الكتابة، التطبيق
+        // بيمسح حساب Auth اللي لسه اتعمل، وده بيطلّع حدث «مفيش جلسة» هنا. لو
+        // رجّعنا الطالب لصفحة الدخول، المعالج بيتركّب من جديد فرسالة الخطأ
+        // بتضيع، وكلمة المرور بتتمسح (المسودة مش بتخزّنها)، فالطالب بيشوف
+        // الفورم رجع فاضي من غير أي سبب. نسيب المعالج مكانه يعرض رسالته.
+        if (!isWizardOpen()) {
+          setActiveTab(prev => (prev === 'activation_page' ? prev : 'login'));
+        }
         return;
       }
 
@@ -760,9 +769,16 @@ export const App: React.FC = () => {
       void track('trial_started', { plan: p.plan });
     }
     if (!created.ok) {
-      if (account.created) await deleteCurrentAuthUser().catch(() => undefined);
-      else await adminSignOut().catch(() => undefined);
-      return { success: false, error: describeDataError(created.error || 'unknown', isArabic) };
+      // الرسالة الأول، والتراجع بعدها: مسح حساب Auth بيرجّع حدث «مفيش جلسة»
+      // بيعيد رسم الشاشة، فلو مسحناه قبل ما الطالب يقرأ السبب بيشوف الفورم
+      // رجع فاضي من غير أي تفسير (وده اللي كان بيحصل في الإنتاج).
+      const message = describeDataError(created.error || 'unknown', isArabic);
+      const rollback = () =>
+        account.created ? deleteCurrentAuthUser() : adminSignOut();
+      setTimeout(() => {
+        void rollback().catch(() => undefined);
+      }, 0);
+      return { success: false, error: message };
     }
 
     const linked = await linkStudentAccount(uid, p.email, uid);
