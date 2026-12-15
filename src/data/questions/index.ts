@@ -145,6 +145,7 @@ import g_sec_3_physics_ar from './g_sec-3_physics_ar.json';
 import g_sec_3_psychology_ar from './g_sec-3_psychology_ar.json';
 import g_sec_3_religion_christian_any from './g_sec-3_religion-christian_any.json';
 import g_sec_3_second_english_any from './g_sec-3_second-english_any.json';
+import g_sec_3_second_german_any from './g_sec-3_second-german_any.json';
 import g_sec_3_second_italian_any from './g_sec-3_second-italian_any.json';
 import g_sec_3_statistics_ar from './g_sec-3_statistics_ar.json';
 import g_sec_3_statistics_en from './g_sec-3_statistics_en.json';
@@ -301,6 +302,7 @@ const BANKS: Record<string, QuestionBank> = {
   'g|sec-3|psychology|ar': g_sec_3_psychology_ar as QuestionBank,
   'g|sec-3|religion-christian|any': g_sec_3_religion_christian_any as QuestionBank,
   'g|sec-3|second-english|any': g_sec_3_second_english_any as QuestionBank,
+  'g|sec-3|second-german|any': g_sec_3_second_german_any as QuestionBank,
   'g|sec-3|second-italian|any': g_sec_3_second_italian_any as QuestionBank,
   'g|sec-3|statistics|ar': g_sec_3_statistics_ar as QuestionBank,
   'g|sec-3|statistics|en': g_sec_3_statistics_en as QuestionBank,
