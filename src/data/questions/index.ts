@@ -12,6 +12,7 @@ import a_sec_1_fiqh_hanafi_any from './a_sec-1_fiqh-hanafi_any.json';
 import a_sec_1_fiqh_maliki_any from './a_sec-1_fiqh-maliki_any.json';
 import a_sec_1_fiqh_shafii_any from './a_sec-1_fiqh-shafii_any.json';
 import a_sec_1_hadith_any from './a_sec-1_hadith_any.json';
+import a_sec_1_islamic_culture_any from './a_sec-1_islamic-culture_any.json';
 import a_sec_1_mantiq_any from './a_sec-1_mantiq_any.json';
 import a_sec_1_mutalaa_any from './a_sec-1_mutalaa_any.json';
 import a_sec_1_nahw_any from './a_sec-1_nahw_any.json';
@@ -115,6 +116,7 @@ const BANKS: Record<string, QuestionBank> = {
   'a|sec-1|fiqh-maliki|any': a_sec_1_fiqh_maliki_any as QuestionBank,
   'a|sec-1|fiqh-shafii|any': a_sec_1_fiqh_shafii_any as QuestionBank,
   'a|sec-1|hadith|any': a_sec_1_hadith_any as QuestionBank,
+  'a|sec-1|islamic-culture|any': a_sec_1_islamic_culture_any as QuestionBank,
   'a|sec-1|mantiq|any': a_sec_1_mantiq_any as QuestionBank,
   'a|sec-1|mutalaa|any': a_sec_1_mutalaa_any as QuestionBank,
   'a|sec-1|nahw|any': a_sec_1_nahw_any as QuestionBank,
