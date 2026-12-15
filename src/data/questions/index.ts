@@ -51,6 +51,7 @@ import g_prep_3_science_ar from './g_prep-3_science_ar.json';
 import g_prep_3_social_ar from './g_prep-3_social_ar.json';
 import g_sec_1_arabic_ar from './g_sec-1_arabic_ar.json';
 import g_sec_1_integrated_science_ar from './g_sec-1_integrated-science_ar.json';
+import g_sec_1_philosophy_ar from './g_sec-1_philosophy_ar.json';
 import g_sec_2_arabic_grammar_ar from './g_sec-2_arabic-grammar_ar.json';
 import g_sec_2_arabic_ar from './g_sec-2_arabic_ar.json';
 import g_sec_2_chemistry_ar from './g_sec-2_chemistry_ar.json';
@@ -129,6 +130,7 @@ const BANKS: Record<string, QuestionBank> = {
   'g|prep-3|social|ar': g_prep_3_social_ar as QuestionBank,
   'g|sec-1|arabic|ar': g_sec_1_arabic_ar as QuestionBank,
   'g|sec-1|integrated-science|ar': g_sec_1_integrated_science_ar as QuestionBank,
+  'g|sec-1|philosophy|ar': g_sec_1_philosophy_ar as QuestionBank,
   'g|sec-2|arabic-grammar|ar': g_sec_2_arabic_grammar_ar as QuestionBank,
   'g|sec-2|arabic|ar': g_sec_2_arabic_ar as QuestionBank,
   'g|sec-2|chemistry|ar': g_sec_2_chemistry_ar as QuestionBank,
