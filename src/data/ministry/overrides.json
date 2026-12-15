@@ -773,6 +773,11 @@
    "book": "b|sec-2|accounting|ar",
    "issue": "duplicated-entries",
    "note": "5 مدخلات على مستوى الوحدة كانت بتلف دروس أضيق تحتها وكلها صفر أسئلة. اتشالت من lessons[] (5-9). نفس العيب في accounting|en (مدخل واحد)."
+  },
+  {
+   "book": "*",
+   "issue": "emptyLessons",
+   "note": "47 بنك فيهم دروس فاضية مسجلة كدين في emptyLessonsAllowed. أي بنك جديد بيدخل بدروس فاضية بيفشل في البوابة."
   }
  ],
  "partFiles": {
@@ -1236,5 +1241,54 @@
     }
    ]
   }
+ ],
+ "emptyLessonsAllowed": [
+  "a|prep-1|arabic|any",
+  "a|prep-2|arabic|any",
+  "a|sec-1|balagha|any",
+  "a|sec-1|mantiq|any",
+  "a|sec-1|nahw|any",
+  "a|sec-1|sarf|any",
+  "a|sec-2|arud|any",
+  "a|sec-2|fiqh-hanafi|any",
+  "a|sec-2|fiqh-shafii|any",
+  "a|sec-2|firaq|any",
+  "a|sec-2|mutalaa|any",
+  "a|sec-2|tafsir|any",
+  "a|sec-2|tawhid|any",
+  "a|sec-3|fiqh-hanafi|any",
+  "a|sec-3|fiqh-maliki|any",
+  "a|sec-3|fiqh-shafii|any",
+  "a|sec-3|hadith|any",
+  "a|sec-3|mirath|any",
+  "a|sec-3|mutalaa|any",
+  "a|sec-3|tawhid|any",
+  "b|sec-2|accounting|ar",
+  "b|sec-2|chemistry|fr",
+  "b|sec-2|financial-literacy|ar",
+  "b|sec-2|history|any",
+  "b|sec-2|programming|ar",
+  "b|sec-2|programming|en",
+  "b|sec-2|second-english|any",
+  "g|prep-1|library|any",
+  "g|prep-2|religion-christian|any",
+  "g|prep-2|religion-islamic|any",
+  "g|prep-2|science|en",
+  "g|prep-2|science|fr",
+  "g|prep-2|social|any",
+  "g|prep-3|ict|ar",
+  "g|prep-3|math|en",
+  "g|prep-3|religion-christian|any",
+  "g|prep-3|religion-islamic|any",
+  "g|sec-1|integrated-science|en",
+  "g|sec-1|second-italian|any",
+  "g|sec-2|arabic-grammar|ar",
+  "g|sec-2|history|ar",
+  "g|sec-2|psychology|ar",
+  "g|sec-2|religion-islamic|any",
+  "g|sec-3|arabic|ar",
+  "g|sec-3|biology|ar",
+  "g|sec-3|ict|ar",
+  "g|sec-3|psychology|ar"
  ]
 }

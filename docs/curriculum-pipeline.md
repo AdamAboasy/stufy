@@ -595,3 +595,20 @@ count. If it ever needs to be measured, the cheapest change is a fixed token suc
 `link:` at the start of `answerNote` on those questions, which needs no schema or
 validator change. Not applied: adding a fourth format or touching the validator while
 44k questions are in flight is a risk with no upside.
+
+## 16. Getting text out of a book: what actually works
+
+| book | method that worked |
+| --- | --- |
+| fiqh-maliki, fiqh-shafii (tables, fractions, inheritance) | `pdftotext -raw` |
+| religion-islamic | default `pdftotext`, then strip the direction marks `\u202b \u202c \u200e \u200f \u200b \u2060` |
+| math\|fr, math\|ar, math-pure (scanned) | page images, read by eye |
+| Arabic books with a broken text layer | Arabic OCR at 200 dpi |
+| French/English (Latin text) | plain `pdftotext` |
+
+`-raw` is **not** a general rule: on some Arabic books it returns presentation
+forms ("اﻟﻐﻔﻮر" instead of "الغفور"). Use it only for books whose content is
+tables. Pages with heavy decoration, ornate headings or overlapping text come out
+with doubled letters even in the default mode; those pages are images, so read
+them as images.
+

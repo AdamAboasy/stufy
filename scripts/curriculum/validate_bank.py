@@ -183,8 +183,10 @@ def check(path):
                     swallows.append(other)
         if swallows:
             problems.append('empty unit-level entry swallows %d narrower lesson(s): %s' % (len(swallows), lid))
+        elif bank['bookKey'] in ALLOWED_EMPTY:
+            print('   warn: lesson with no questions (allow-listed): %s' % lid, file=sys.stderr)
         else:
-            print('   warn: lesson with no questions: %s' % lid, file=sys.stderr)
+            problems.append('lesson with no questions and the book is not in emptyLessonsAllowed: %s' % lid)
 
     ids = {}
     for question in bank['questions']:
@@ -207,6 +209,19 @@ def check(path):
                             % (row['count'], row['lessonId'], counted.get(row['lessonId'], 0)))
     return problems
 
+
+
+def _allowed_empty():
+    """Banks allowed to keep empty lessons (recorded debt, not a silent pass)."""
+    path = os.path.join(ROOT, 'src', 'data', 'ministry', 'overrides.json')
+    try:
+        rules = json.load(open(path, encoding='utf-8'))
+    except Exception:
+        return set()
+    return set(rules.get('emptyLessonsAllowed', []))
+
+
+ALLOWED_EMPTY = _allowed_empty()
 
 IMAGE_PATH = re.compile(r'^/questions/[A-Za-z0-9_-]+(/[A-Za-z0-9_-]+)*/[A-Za-z0-9._-]+\.(webp|jpe?g|png)$')
 MAX_IMAGE_BYTES = 300 * 1024
