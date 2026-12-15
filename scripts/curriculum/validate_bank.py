@@ -80,6 +80,11 @@ def check(path):
         split = split_blank(question)
         if split:
             problems.append('blank splits a word: %s -> %r' % (qid, split))
+        # التطويل (U+0640) مش ليه لازمة في سؤال بنكتبه، وهو اللي بيخبّي الحرف
+        # الملزوق بالفراغ: "بـ ______" بيبان كأنه كلمة لوحده لأي فحص بيدوّر على
+        # حرف + مسافة. وجوده في أي مكان في السؤال عيب في حد ذاته.
+        if '\u0640' in (question.get('prompt') or '') or '\u0640' in str(question.get('answer') or ''):
+            problems.append('prompt or answer contains a tatweel (U+0640): %s' % qid)
         # ل + ال = لل، مش لال: الإجابة "لالكتلة" معناها إن حرف الجر اتزق قدام أداة
         # التعريف بدل ما يدوب فيها.
         if str(question.get('answer') or '').startswith('لال'):

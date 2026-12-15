@@ -135,6 +135,10 @@ export const validateBank = (bank: QuestionBank): string[] => {
       else if (GLUED_LETTER.test(q.prompt) || SPLIT_AFTER.test(q.prompt))
         problems.push(`blank splits a word: ${q.id}`);
     }
+    // التطويل (U+0640) بيخبّي الحرف الملزوق بالفراغ: "بـ ______" بيبان كأنه كلمة
+    // لوحده لأي فحص بيدوّر على حرف + مسافة. مفيش سبب مشروع ليه في سؤال بنكتبه.
+    if (q.prompt.includes('\u0640') || (q.answer || '').includes('\u0640'))
+      problems.push(`question contains a tatweel (U+0640): ${q.id}`);
   }
   return problems;
 };
