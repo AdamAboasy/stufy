@@ -12,7 +12,7 @@ LIGATURES = [('األ', 'الأ'), ('اإل', 'الإ'), ('اآل', 'الآ'), (
 
 # Whole-word repairs only. As substring rules these two would corrupt correct
 # words: تعالى would become تعإلى, والى would become وإلى.
-EXACT = {'فى': 'في', 'الى': 'إلى'}
+EXACT = {'فى': 'في', 'الى': 'إلى', 'ىف': 'في', 'ىفى': 'في'}
 
 WORDS = [
     ('العالق', 'العلاق'), ('الذى', 'الذي'), ('التى', 'التي'),

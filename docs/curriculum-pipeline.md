@@ -385,6 +385,11 @@ in `lessons[]`, that every question has a numeric `sourcePage`, and that the
 
 ## 11. Naming, so two workers never collide
 
+- A half-finished book stays out of `src/data/questions`. Build it into
+  `.cache/inprogress` until the last lesson is written (`build_bank.py` takes an
+  optional output directory as its third argument), then build it into
+  `src/data/questions`. A partial bank left in the questions directory gets
+  registered and shipped by the next `register_banks.py`.
 - The bank file is `src/data/questions/` + the book key with `|` replaced by `_` +
   `.json`. `g|sec-3|statistics|ar` becomes `g_sec-3_statistics_ar.json`. The
   builder does this for you and refuses nothing else, so one worker per book key

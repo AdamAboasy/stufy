@@ -1,7 +1,11 @@
 """Turn authored questions into a question bank the app can load.
 
 Usage:
-  python3 scripts/curriculum/build_bank.py "<bookKey>" /path/to/authored.json
+  python3 scripts/curriculum/build_bank.py "<bookKey>" /path/to/authored.json [outDir]
+
+While a book is half done, build it into .cache/inprogress so a partial bank is
+never in src/data/questions, where register_banks.py would ship it:
+  python3 scripts/curriculum/build_bank.py "<bookKey>" .cache/authored/<bookKey>.json .cache/inprogress
 
 The authored file is a JSON list of objects:
   {"lesson": <lesson index from extract>, "format": "blank" | "mcq",
@@ -87,8 +91,12 @@ def build(key, authored_path):
 
 
 def main(argv):
-    if len(argv) != 3:
+    if len(argv) not in (3, 4):
         raise SystemExit(__doc__)
+    if len(argv) == 4:
+        global OUT_DIR
+        OUT_DIR = os.path.abspath(argv[3])
+        os.makedirs(OUT_DIR, exist_ok=True)
     path, bank = build(argv[1], argv[2])
     empty = [p['lessonId'] for p in bank['perLesson'] if p['count'] == 0]
     print('wrote %s' % path)
