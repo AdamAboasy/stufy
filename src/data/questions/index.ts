@@ -17,6 +17,7 @@ import a_sec_1_sarf_any from './a_sec-1_sarf_any.json';
 import a_sec_1_tafsir_any from './a_sec-1_tafsir_any.json';
 import a_sec_1_tawhid_any from './a_sec-1_tawhid_any.json';
 import a_sec_2_fiqh_maliki_any from './a_sec-2_fiqh-maliki_any.json';
+import a_sec_2_firaq_any from './a_sec-2_firaq_any.json';
 import a_sec_2_hadith_any from './a_sec-2_hadith_any.json';
 import a_sec_3_balagha_any from './a_sec-3_balagha_any.json';
 import a_sec_3_fiqh_hanafi_any from './a_sec-3_fiqh-hanafi_any.json';
@@ -75,6 +76,7 @@ import g_sec_2_citizenship_ar from './g_sec-2_citizenship_ar.json';
 import g_sec_2_geography_ar from './g_sec-2_geography_ar.json';
 import g_sec_2_history_ar from './g_sec-2_history_ar.json';
 import g_sec_2_ict_en from './g_sec-2_ict_en.json';
+import g_sec_2_physics_ar from './g_sec-2_physics_ar.json';
 import g_sec_2_physics_en from './g_sec-2_physics_en.json';
 import g_sec_2_psychology_ar from './g_sec-2_psychology_ar.json';
 import g_sec_3_arabic_ar from './g_sec-3_arabic_ar.json';
@@ -113,6 +115,7 @@ const BANKS: Record<string, QuestionBank> = {
   'a|sec-1|tafsir|any': a_sec_1_tafsir_any as QuestionBank,
   'a|sec-1|tawhid|any': a_sec_1_tawhid_any as QuestionBank,
   'a|sec-2|fiqh-maliki|any': a_sec_2_fiqh_maliki_any as QuestionBank,
+  'a|sec-2|firaq|any': a_sec_2_firaq_any as QuestionBank,
   'a|sec-2|hadith|any': a_sec_2_hadith_any as QuestionBank,
   'a|sec-3|balagha|any': a_sec_3_balagha_any as QuestionBank,
   'a|sec-3|fiqh-hanafi|any': a_sec_3_fiqh_hanafi_any as QuestionBank,
@@ -171,6 +174,7 @@ const BANKS: Record<string, QuestionBank> = {
   'g|sec-2|geography|ar': g_sec_2_geography_ar as QuestionBank,
   'g|sec-2|history|ar': g_sec_2_history_ar as QuestionBank,
   'g|sec-2|ict|en': g_sec_2_ict_en as QuestionBank,
+  'g|sec-2|physics|ar': g_sec_2_physics_ar as QuestionBank,
   'g|sec-2|physics|en': g_sec_2_physics_en as QuestionBank,
   'g|sec-2|psychology|ar': g_sec_2_psychology_ar as QuestionBank,
   'g|sec-3|arabic|ar': g_sec_3_arabic_ar as QuestionBank,
