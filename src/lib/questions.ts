@@ -27,11 +27,22 @@ export interface LessonSummary {
   count: number;
 }
 
+export interface LessonRange {
+  lessonId: string;
+  title: string;
+  /** أول صفحة مطبوعة في الكتاب للدرس */
+  printedPage: number;
+  /** آخر صفحة مطبوعة (شاملة) */
+  pageTo: number;
+}
+
 export interface QuestionBank {
   bookKey: string;
   generated: true;
   questions: GeneratedQuestion[];
   perLesson: LessonSummary[];
+  /** نطاق صفحات كل درس — بيه بنعرف جلسة الطالب تخص أنهي درس */
+  lessons?: LessonRange[];
 }
 
 /** تطبيع للمقارنة بس: الهمزات والتاء المربوطة والتشكيل والمسافات */
@@ -103,3 +114,34 @@ export const validateBank = (bank: QuestionBank): string[] => {
   }
   return problems;
 };
+
+/**
+ * الدرس اللي بيغطي أكبر جزء من نطاق صفحات الجلسة.
+ *
+ * الجلسة في خطة الطالب معاها `pageFrom`/`pageTo` بس، مفيش lessonId.
+ * فبدل ما نخترع جدول ربط ثابت، بنسأل الكتاب نفسه: أنهي درس صفحاته
+ * بتتقاطع أكتر مع الجلسة. لو مفيش تقاطع خالص بنرجّع null، والزرار مش بيظهر.
+ */
+export const lessonForPages = (
+  bank: QuestionBank,
+  pageFrom: number,
+  pageTo: number
+): LessonRange | null => {
+  if (!bank.lessons || bank.lessons.length === 0) return null;
+  const from = Math.min(pageFrom, pageTo);
+  const to = Math.max(pageFrom, pageTo);
+  let best: { lesson: LessonRange; overlap: number } | null = null;
+  for (const lesson of bank.lessons) {
+    const overlap = Math.min(to, lesson.pageTo) - Math.max(from, lesson.printedPage) + 1;
+    if (overlap <= 0) continue;
+    if (!best || overlap > best.overlap) best = { lesson, overlap };
+  }
+  return best ? best.lesson : null;
+};
+
+/** الأسئلة المتاحة لدرس بعد استبعاد اللي الإدارة شالتها */
+export const visibleQuestionsForLesson = (
+  bank: QuestionBank,
+  lessonId: string,
+  hidden: Set<string>
+): GeneratedQuestion[] => questionsForLesson(bank, lessonId).filter(q => !hidden.has(q.id));

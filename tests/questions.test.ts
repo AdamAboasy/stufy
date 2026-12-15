@@ -6,6 +6,8 @@ import {
   isAutoMarkable,
   normalizeAnswer,
   questionsForLesson,
+  lessonForPages,
+  visibleQuestionsForLesson,
   validateBank,
   type GeneratedQuestion,
   type QuestionBank
@@ -86,4 +88,32 @@ test('أسئلة الدرس بتيجي بترتيب ثابت ومحدش بيتك
   };
   assert.deepEqual(questionsForLesson(bank, 'l1').map(x => x.id), ['1', '2']);
   assert.deepEqual(questionsForLesson(bank, 'l1').map(x => x.id), ['1', '2']);
+});
+
+test('الجلسة بتتربط بالدرس اللي صفحاته بتتقاطع أكتر معاها', () => {
+  const bank: QuestionBank = {
+    bookKey: 'b',
+    generated: true,
+    perLesson: [],
+    questions: [],
+    lessons: [
+      { lessonId: 'a', title: 'أ', printedPage: 1, pageTo: 4 },
+      { lessonId: 'b', title: 'ب', printedPage: 5, pageTo: 9 }
+    ]
+  };
+  assert.equal(lessonForPages(bank, 5, 7)?.lessonId, 'b');
+  assert.equal(lessonForPages(bank, 3, 6)?.lessonId, 'a');   // ٣ صفحات مقابل ٢
+  assert.equal(lessonForPages(bank, 20, 25), null);          // مفيش تقاطع
+  assert.equal(lessonForPages({ ...bank, lessons: [] }, 1, 3), null);
+});
+
+test('الأسئلة المشالة مش بتبان للطالب', () => {
+  const bank: QuestionBank = {
+    bookKey: 'b',
+    generated: true,
+    perLesson: [],
+    questions: [q({ id: 'x1' }), q({ id: 'x2' })]
+  };
+  assert.equal(visibleQuestionsForLesson(bank, 'l1', new Set()).length, 2);
+  assert.equal(visibleQuestionsForLesson(bank, 'l1', new Set(['x1'])).length, 1);
 });
