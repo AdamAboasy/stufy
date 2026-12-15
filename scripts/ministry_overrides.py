@@ -80,6 +80,17 @@ def apply(out, rules=None):
                 row[0] = rule['to']
                 stats['renamed'] += 1
 
+    for rule in rules.get('lessonRanges', []):
+        want = {r['title'].strip(): r for r in rule.get('ranges', [])}
+        for ch, row in lessons(rule['book']):
+            r = want.get((row[0] or '').strip())
+            if not r:
+                continue
+            row[1] = r['from']
+            if len(row) > 2:
+                row[2] = r['to']
+            stats['paged'] += 1
+
     for rule in rules.get('pageFixes', []):
         for ch, row in lessons(rule['book']):
             if (row[0] or '').strip() == rule.get('title', '').strip():

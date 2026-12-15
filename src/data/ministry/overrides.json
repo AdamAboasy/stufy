@@ -45,6 +45,10 @@
    "book": "g|prep-1|library|any",
    "title": "المصطلحات",
    "why": "ملحق مصطلحات مش درس"
+  },
+  {
+   "book": "a|prep-3|fiqh-hanafi|any",
+   "title": "نموذج استرشادي"
   }
  ],
  "dropTitles": [
@@ -395,6 +399,11 @@
    "book": "_pattern|range-checks-must-split-parts",
    "issue": "rule",
    "note": "أي metric أو بوابة بتقارن أرقام صفحات لازم تفصل الأجزاء الأول (الجزء التاني بيرجع ترقيم من 1). بدون الفصل: accounting|ar طلع 27 صفحة تداخل وهو 3، وarabic|any 18 وهو 0، وchinese 14 وهو 1، وpsychology 12 وهو 0."
+  },
+  {
+   "book": "a|prep-3|fiqh-hanafi|any",
+   "issue": "manifest lesson ranges stop before each lesson's exercise block, so exercise questions were attributed to the next lesson (13 of 20 lessons). Ranges corrected from the book pages.",
+   "severity": "high"
   }
  ],
  "partFiles": {
@@ -437,6 +446,109 @@
     "b|sec-2|business-admin|en",
     "b|sec-2|programming|ar",
     "b|sec-2|psychology|any"
+   ]
+  }
+ ],
+ "lessonRanges": [
+  {
+   "book": "a|prep-3|fiqh-hanafi|any",
+   "reason": "مديات المانيفست بتقف قبل بلوك «المناقشة والتدريبات» بتاع كل درس، فأسئلة التدريبات كانت بتتحسب على الدرس اللي بعده. المديات هنا هي المديات اللي اتأكدت من صفحات الكتاب.",
+   "ranges": [
+    {
+     "title": "أهداف دراسة الجنايات والحدود والديات",
+     "from": 4,
+     "to": 19
+    },
+    {
+     "title": "كتاب الديات",
+     "from": 20,
+     "to": 26
+    },
+    {
+     "title": "كتاب الحدود",
+     "from": 27,
+     "to": 35
+    },
+    {
+     "title": "باب حد القذف",
+     "from": 36,
+     "to": 41
+    },
+    {
+     "title": "باب السرقة",
+     "from": 42,
+     "to": 52
+    },
+    {
+     "title": "أهداف دراسة الصيد والذبائح والأضحية",
+     "from": 53,
+     "to": 61
+    },
+    {
+     "title": "حكم الجنين",
+     "from": 62,
+     "to": 66
+    },
+    {
+     "title": "أهداف دراسة كتاب الأيمان",
+     "from": 67,
+     "to": 77
+    },
+    {
+     "title": "أهداف دراسة الدعاوى والقضاء والشهادات",
+     "from": 78,
+     "to": 84
+    },
+    {
+     "title": "كتاب الشهادات",
+     "from": 85,
+     "to": 95
+    },
+    {
+     "title": "كتاب أدب القاضي",
+     "from": 96,
+     "to": 102
+    },
+    {
+     "title": "أهداف دراسة الحظر والإباحة",
+     "from": 103,
+     "to": 112
+    },
+    {
+     "title": "أهداف دراسة الوصايا والميراث",
+     "from": 113,
+     "to": 119
+    },
+    {
+     "title": "كتاب أحكام الفرائض (المواريث)",
+     "from": 121,
+     "to": 131
+    },
+    {
+     "title": "الفروض المقدرة",
+     "from": 132,
+     "to": 140
+    },
+    {
+     "title": "أصحاب الثمن",
+     "from": 141,
+     "to": 148
+    },
+    {
+     "title": "أصحاب السدس",
+     "from": 149,
+     "to": 158
+    },
+    {
+     "title": "العصبات",
+     "from": 159,
+     "to": 167
+    },
+    {
+     "title": "نماذج على الحجب",
+     "from": 168,
+     "to": 177
+    }
    ]
   }
  ]
