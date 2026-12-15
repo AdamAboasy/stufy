@@ -1,8 +1,6 @@
 {
  "bookKey": "a|sec-3|tawhid|any",
  "generated": true,
- "sourceNoteAr": "ملاحظة على المصدر: الطبقة النصية لهذا الكتاب مشوَّشة (تنعكس الحروف: الحمد -> احلمد، على -> عىل، الله -> اهلل، المال -> املال). الأسئلة كُتبت بعربية صحيحة يدوياً بعد قراءة الدرس، ولم تُنسخ من الطبقة النصية. قياس التلف: 4 من 10 كلمات شائعة رجعت مشوَّشة.",
- "sourceNoteEn": "Source note: this book's embedded text layer is glyph-mangled (letter forms reverse: الحمد comes out as احلمد, على as عىل, الله as اهلل). Questions were hand-written in correct Arabic after reading each lesson; nothing was copied from the text layer. Measured damage: 4 of 10 common words came back damaged.",
  "questions": [
   {
    "id": "a|sec-3|tawhid|any|0#1",
@@ -396,6 +394,38 @@
   {
    "id": "a|sec-3|tawhid|any|3#6",
    "lessonId": "a|sec-3|tawhid|any|3",
+   "format": "blank",
+   "prompt": "الإيمان بالموت شرعاً على وجهين: الأول أن نؤمن بأن كل الخلق إلى ______، ولا يبقى إلا الله تعالى.",
+   "answer": "فناء",
+   "generated": true,
+   "sourcePage": 27
+  },
+  {
+   "id": "a|sec-3|tawhid|any|3#7",
+   "lessonId": "a|sec-3|tawhid|any|3",
+   "format": "mcq",
+   "prompt": "سبب الموت عند أهل الحق هو:",
+   "options": [
+    "انتهاء الأجل الذي قدره الله لنا",
+    "اختلال نظام الطبيعة",
+    "تدافع الأرحام والأرض"
+   ],
+   "answer": "انتهاء الأجل الذي قدره الله لنا",
+   "generated": true,
+   "sourcePage": 27
+  },
+  {
+   "id": "a|sec-3|tawhid|any|3#8",
+   "lessonId": "a|sec-3|tawhid|any|3",
+   "format": "blank",
+   "prompt": "الإنسان مكون من روح و______، والجسد من عالم الشهادة يخضع للمعرفة الإنسانية.",
+   "answer": "جسد",
+   "generated": true,
+   "sourcePage": 28
+  },
+  {
+   "id": "a|sec-3|tawhid|any|4#1",
+   "lessonId": "a|sec-3|tawhid|any|4",
    "format": "mcq",
    "prompt": "مذهب أهل السنة في أجل المقتول:",
    "options": [
@@ -408,8 +438,8 @@
    "sourcePage": 29
   },
   {
-   "id": "a|sec-3|tawhid|any|3#7",
-   "lessonId": "a|sec-3|tawhid|any|3",
+   "id": "a|sec-3|tawhid|any|4#2",
+   "lessonId": "a|sec-3|tawhid|any|4",
    "format": "blank",
    "prompt": "قال صلى الله عليه وسلم: «إن روح القدس نفث في روعي أنه لن تموت نفس حتى تستكمل ______ وأجلها».",
    "answer": "رزقها",
@@ -417,8 +447,8 @@
    "sourcePage": 29
   },
   {
-   "id": "a|sec-3|tawhid|any|3#8",
-   "lessonId": "a|sec-3|tawhid|any|3",
+   "id": "a|sec-3|tawhid|any|4#3",
+   "lessonId": "a|sec-3|tawhid|any|4",
    "format": "blank",
    "prompt": "قال أبو الهذيل العلاف من المعتزلة: للمقتول أجل واحد وهو ______ الذي قتل فيه، فلو لم يقتل لمات فيه.",
    "answer": "الوقت",
@@ -426,8 +456,8 @@
    "sourcePage": 30
   },
   {
-   "id": "a|sec-3|tawhid|any|3#9",
-   "lessonId": "a|sec-3|tawhid|any|3",
+   "id": "a|sec-3|tawhid|any|4#4",
+   "lessonId": "a|sec-3|tawhid|any|4",
    "format": "blank",
    "prompt": "ذهب جمهور المعتزلة إلى أن القاتل ______ على المقتول أجله، فلو لم يقتله لعاش إلى أجله الذي حدده الله له.",
    "answer": "قطع",
@@ -435,8 +465,8 @@
    "sourcePage": 31
   },
   {
-   "id": "a|sec-3|tawhid|any|3#10",
-   "lessonId": "a|sec-3|tawhid|any|3",
+   "id": "a|sec-3|tawhid|any|4#5",
+   "lessonId": "a|sec-3|tawhid|any|4",
    "format": "blank",
    "prompt": "حُمل المدّ في العمر في حديث «من سره أن يعظم الله رزقه وأن يمد في أجله فليصل رحمه» على البركة في العمر، أو على الزيادة بالنسبة لما جاء في صحف ______.",
    "answer": "الملائكة",
@@ -444,8 +474,54 @@
    "sourcePage": 30
   },
   {
-   "id": "a|sec-3|tawhid|any|4#1",
+   "id": "a|sec-3|tawhid|any|4#6",
    "lessonId": "a|sec-3|tawhid|any|4",
+   "format": "mcq",
+   "prompt": "مذهب الكعبي من المعتزلة في أجل المقتول:",
+   "options": [
+    "القتل فعل العبد والموت فعل الله، فالمقتول ليس بميت، وهناك أجلان",
+    "للمقتول أجل واحد هو الوقت الذي قُتل فيه",
+    "للمقتول أجل واحد هو أجل الموت، والقاتل قطع عليه أجله"
+   ],
+   "answer": "القتل فعل العبد والموت فعل الله، فالمقتول ليس بميت، وهناك أجلان",
+   "generated": true,
+   "sourcePage": 31
+  },
+  {
+   "id": "a|sec-3|tawhid|any|4#7",
+   "lessonId": "a|sec-3|tawhid|any|4",
+   "format": "blank",
+   "prompt": "استدل الكعبي على وجود أجلين بعطف ______ على الموت في الآية؛ لأن العطف يقتضي المغايرة.",
+   "answer": "القتل",
+   "generated": true,
+   "sourcePage": 31
+  },
+  {
+   "id": "a|sec-3|tawhid|any|4#8",
+   "lessonId": "a|sec-3|tawhid|any|4",
+   "format": "blank",
+   "prompt": "الإنسان وسائر الحيوانات والجن والملائكة لا يموت أحد منهم حتى يتم ______ الذي قدره الله له، سواء مات حتف أنفه أو مقتولاً.",
+   "answer": "أجله",
+   "generated": true,
+   "sourcePage": 29
+  },
+  {
+   "id": "a|sec-3|tawhid|any|4#9",
+   "lessonId": "a|sec-3|tawhid|any|4",
+   "format": "mcq",
+   "prompt": "موقف أهل السنة من عقوبة القاتل مع أن المقتول مات بأجله:",
+   "options": [
+    "يُعاقب على فعله وكسبه ومخالفته أمر الله في صيانة النفس",
+    "لا يُعاقب؛ لأن الموت كان بأجل المقتول",
+    "يُعاقب لأنه قطع أجل المقتول وقصّر عمره"
+   ],
+   "answer": "يُعاقب على فعله وكسبه ومخالفته أمر الله في صيانة النفس",
+   "generated": true,
+   "sourcePage": 30
+  },
+  {
+   "id": "a|sec-3|tawhid|any|5#1",
+   "lessonId": "a|sec-3|tawhid|any|5",
    "format": "blank",
    "prompt": "النفخة الأولى في الصور تسمى نفخة ______، والنفخة الثانية تسمى نفخة البعث.",
    "answer": "الفناء",
@@ -453,8 +529,8 @@
    "sourcePage": 35
   },
   {
-   "id": "a|sec-3|tawhid|any|4#2",
-   "lessonId": "a|sec-3|tawhid|any|4",
+   "id": "a|sec-3|tawhid|any|5#2",
+   "lessonId": "a|sec-3|tawhid|any|5",
    "format": "blank",
    "prompt": "الملك الموكل بالنفخ في الصور هو ______.",
    "answer": "إسرافيل",
@@ -462,8 +538,8 @@
    "sourcePage": 35
   },
   {
-   "id": "a|sec-3|tawhid|any|4#3",
-   "lessonId": "a|sec-3|tawhid|any|4",
+   "id": "a|sec-3|tawhid|any|5#3",
+   "lessonId": "a|sec-3|tawhid|any|5",
    "format": "blank",
    "prompt": "بين النفختين ______ عاماً.",
    "answer": "أربعون",
@@ -471,8 +547,8 @@
    "sourcePage": 36
   },
   {
-   "id": "a|sec-3|tawhid|any|4#4",
-   "lessonId": "a|sec-3|tawhid|any|4",
+   "id": "a|sec-3|tawhid|any|5#4",
+   "lessonId": "a|sec-3|tawhid|any|5",
    "format": "mcq",
    "prompt": "اختار الإمام تقي الدين السبكي في فناء الروح عند النفخة الأولى:",
    "options": [
@@ -485,8 +561,8 @@
    "sourcePage": 35
   },
   {
-   "id": "a|sec-3|tawhid|any|4#5",
-   "lessonId": "a|sec-3|tawhid|any|4",
+   "id": "a|sec-3|tawhid|any|5#5",
+   "lessonId": "a|sec-3|tawhid|any|5",
    "format": "blank",
    "prompt": "الدليل على بقاء الروح بعد النفخة الأولى هو ______، لأن الأصل في كل باقٍ استمراره حتى يظهر ما يصرفه عنه.",
    "answer": "الاستصحاب",
@@ -494,8 +570,8 @@
    "sourcePage": 36
   },
   {
-   "id": "a|sec-3|tawhid|any|4#6",
-   "lessonId": "a|sec-3|tawhid|any|4",
+   "id": "a|sec-3|tawhid|any|5#6",
+   "lessonId": "a|sec-3|tawhid|any|5",
    "format": "blank",
    "prompt": "عجب الذنب هو عظم ______ في آخر سلسلة ظهر الإنسان.",
    "answer": "صغير",
@@ -503,8 +579,8 @@
    "sourcePage": 36
   },
   {
-   "id": "a|sec-3|tawhid|any|4#7",
-   "lessonId": "a|sec-3|tawhid|any|4",
+   "id": "a|sec-3|tawhid|any|5#7",
+   "lessonId": "a|sec-3|tawhid|any|5",
    "format": "mcq",
    "prompt": "ذهب جمهور العلماء في عجب الذنب إلى أنه:",
    "options": [
@@ -517,8 +593,31 @@
    "sourcePage": 36
   },
   {
-   "id": "a|sec-3|tawhid|any|4#8",
-   "lessonId": "a|sec-3|tawhid|any|4",
+   "id": "a|sec-3|tawhid|any|5#8",
+   "lessonId": "a|sec-3|tawhid|any|5",
+   "format": "blank",
+   "prompt": "لا خلاف بين المسلمين في ______ الروح قبل نفخ إسرافيل النفخة الأولى.",
+   "answer": "بقاء",
+   "generated": true,
+   "sourcePage": 35
+  },
+  {
+   "id": "a|sec-3|tawhid|any|5#9",
+   "lessonId": "a|sec-3|tawhid|any|5",
+   "format": "mcq",
+   "prompt": "الملائكة الأربعة الرؤساء الذين لا يغشى عليهم عند النفخة الأولى هم:",
+   "options": [
+    "جبريل وميكائيل وإسرافيل وملك الموت",
+    "جبريل وميكائيل وإسرافيل ومنكر",
+    "منكر ونكير ورقيب وعتيد"
+   ],
+   "answer": "جبريل وميكائيل وإسرافيل وملك الموت",
+   "generated": true,
+   "sourcePage": 35
+  },
+  {
+   "id": "a|sec-3|tawhid|any|6#1",
+   "lessonId": "a|sec-3|tawhid|any|6",
    "format": "mcq",
    "prompt": "مذهب أهل السنة من المتكلمين والمحدثين والفقهاء والصوفية في الروح أنه:",
    "options": [
@@ -531,8 +630,8 @@
    "sourcePage": 40
   },
   {
-   "id": "a|sec-3|tawhid|any|4#9",
-   "lessonId": "a|sec-3|tawhid|any|4",
+   "id": "a|sec-3|tawhid|any|6#2",
+   "lessonId": "a|sec-3|tawhid|any|6",
    "format": "blank",
    "prompt": "ذهب الإمام ______ إلى أن البحث في الروح حرام.",
    "answer": "الجنيد",
@@ -540,8 +639,8 @@
    "sourcePage": 40
   },
   {
-   "id": "a|sec-3|tawhid|any|4#10",
-   "lessonId": "a|sec-3|tawhid|any|4",
+   "id": "a|sec-3|tawhid|any|6#3",
+   "lessonId": "a|sec-3|tawhid|any|6",
    "format": "blank",
    "prompt": "أجمع العلماء على ______ الروح؛ لأنها من العالم، وهو حادث.",
    "answer": "حدوث",
@@ -549,8 +648,8 @@
    "sourcePage": 41
   },
   {
-   "id": "a|sec-3|tawhid|any|4#11",
-   "lessonId": "a|sec-3|tawhid|any|4",
+   "id": "a|sec-3|tawhid|any|6#4",
+   "lessonId": "a|sec-3|tawhid|any|6",
    "format": "mcq",
    "prompt": "ذهب الإمام أبو حامد الغزالي في ترتيب خلق الروح والبدن إلى أن:",
    "options": [
@@ -563,8 +662,63 @@
    "sourcePage": 42
   },
   {
-   "id": "a|sec-3|tawhid|any|5#1",
-   "lessonId": "a|sec-3|tawhid|any|5",
+   "id": "a|sec-3|tawhid|any|6#5",
+   "lessonId": "a|sec-3|tawhid|any|6",
+   "format": "blank",
+   "prompt": "قال بعض العلماء: البحث في الروح ______، ومنهم من قال بتحريمه وهو الإمام الجنيد.",
+   "answer": "مكروه",
+   "generated": true,
+   "sourcePage": 40
+  },
+  {
+   "id": "a|sec-3|tawhid|any|6#6",
+   "lessonId": "a|sec-3|tawhid|any|6",
+   "format": "mcq",
+   "prompt": "ذهب جماعة من الصوفية والمعتزلة في الروح إلى أنها:",
+   "options": [
+    "ليست بجسم ولا عرض، بل جوهر مجرد يتعلق بالبدن تعلق تدبير",
+    "جسم له صورة وأعضاء كالبدن",
+    "جسم لطيف مشتبك بالبدن كاشتباك الماء بالعود الأخضر"
+   ],
+   "answer": "ليست بجسم ولا عرض، بل جوهر مجرد يتعلق بالبدن تعلق تدبير",
+   "generated": true,
+   "sourcePage": 40
+  },
+  {
+   "id": "a|sec-3|tawhid|any|6#7",
+   "lessonId": "a|sec-3|tawhid|any|6",
+   "format": "mcq",
+   "prompt": "ذهب العز بن عبد السلام إلى أن لكل فرد:",
+   "options": [
+    "روحين: روح اليقظة وروح الحياة",
+    "روحاً واحدة تخرج عند النوم والموت",
+    "ثلاث أرواح: للنفس والبدن والعقل"
+   ],
+   "answer": "روحين: روح اليقظة وروح الحياة",
+   "generated": true,
+   "sourcePage": 41
+  },
+  {
+   "id": "a|sec-3|tawhid|any|6#8",
+   "lessonId": "a|sec-3|tawhid|any|6",
+   "format": "blank",
+   "prompt": "الرأي الراجح في ترتيب الخلق أن الروح مخلوقة ______ البدن.",
+   "answer": "قبل",
+   "generated": true,
+   "sourcePage": 42
+  },
+  {
+   "id": "a|sec-3|tawhid|any|6#9",
+   "lessonId": "a|sec-3|tawhid|any|6",
+   "format": "blank",
+   "prompt": "ذهب أكثر أهل السنة إلى أن الأسلم ______ البحث في الروح؛ حتى لا تزل العقول.",
+   "answer": "عدم",
+   "generated": true,
+   "sourcePage": 42
+  },
+  {
+   "id": "a|sec-3|tawhid|any|7#1",
+   "lessonId": "a|sec-3|tawhid|any|7",
    "format": "blank",
    "prompt": "القبر هو كل ______ يضم جسد الميت؛ سواء كان في بقعة من الأرض، أو في جوف الأسماك، أو في قاع البحر.",
    "answer": "مكان",
@@ -572,8 +726,8 @@
    "sourcePage": 44
   },
   {
-   "id": "a|sec-3|tawhid|any|5#2",
-   "lessonId": "a|sec-3|tawhid|any|5",
+   "id": "a|sec-3|tawhid|any|7#2",
+   "lessonId": "a|sec-3|tawhid|any|7",
    "format": "blank",
    "prompt": "الحياة ______ هي المرحلة الفاصلة بين الحياة الدنيا التي يفارقها الإنسان والحياة الآخرة التي ينتظرها.",
    "answer": "البرزخية",
@@ -581,8 +735,8 @@
    "sourcePage": 44
   },
   {
-   "id": "a|sec-3|tawhid|any|5#3",
-   "lessonId": "a|sec-3|tawhid|any|5",
+   "id": "a|sec-3|tawhid|any|7#3",
+   "lessonId": "a|sec-3|tawhid|any|7",
    "format": "blank",
    "prompt": "إذا فارق الإنسان الدنيا ودخل القبر أتاه ملكان: أحدهما ______ والآخر نكير.",
    "answer": "منكر",
@@ -590,8 +744,8 @@
    "sourcePage": 45
   },
   {
-   "id": "a|sec-3|tawhid|any|5#4",
-   "lessonId": "a|sec-3|tawhid|any|5",
+   "id": "a|sec-3|tawhid|any|7#4",
+   "lessonId": "a|sec-3|tawhid|any|7",
    "format": "blank",
    "prompt": "سؤال القبر عام لجميع ______، مؤمنهم وكافرهم، طائعهم وعاصيهم.",
    "answer": "المكلفين",
@@ -599,8 +753,8 @@
    "sourcePage": 46
   },
   {
-   "id": "a|sec-3|tawhid|any|5#5",
-   "lessonId": "a|sec-3|tawhid|any|5",
+   "id": "a|sec-3|tawhid|any|7#5",
+   "lessonId": "a|sec-3|tawhid|any|7",
    "format": "mcq",
    "prompt": "يُسأل الميت في قبره عن:",
    "options": [
@@ -613,8 +767,8 @@
    "sourcePage": 46
   },
   {
-   "id": "a|sec-3|tawhid|any|5#6",
-   "lessonId": "a|sec-3|tawhid|any|5",
+   "id": "a|sec-3|tawhid|any|7#6",
+   "lessonId": "a|sec-3|tawhid|any|7",
    "format": "mcq",
    "prompt": "المعذب في القبر عند أهل الحق هو:",
    "options": [
@@ -627,8 +781,8 @@
    "sourcePage": 47
   },
   {
-   "id": "a|sec-3|tawhid|any|5#7",
-   "lessonId": "a|sec-3|tawhid|any|5",
+   "id": "a|sec-3|tawhid|any|7#7",
+   "lessonId": "a|sec-3|tawhid|any|7",
    "format": "blank",
    "prompt": "خالف ابن جرير الطبري أهل الحق فقال: المعذب ______ فقط، ويخلق الله فيه إدراكاً بحيث يسمع ويعلم ويتألم.",
    "answer": "البدن",
@@ -636,8 +790,8 @@
    "sourcePage": 47
   },
   {
-   "id": "a|sec-3|tawhid|any|5#8",
-   "lessonId": "a|sec-3|tawhid|any|5",
+   "id": "a|sec-3|tawhid|any|7#8",
+   "lessonId": "a|sec-3|tawhid|any|7",
    "format": "blank",
    "prompt": "بلغت الأحاديث الدالة على نعيم القبر وعذابه في مجموعها مبلغ ______ المعنوي.",
    "answer": "التواتر",
@@ -645,8 +799,8 @@
    "sourcePage": 48
   },
   {
-   "id": "a|sec-3|tawhid|any|5#9",
-   "lessonId": "a|sec-3|tawhid|any|5",
+   "id": "a|sec-3|tawhid|any|7#9",
+   "lessonId": "a|sec-3|tawhid|any|7",
    "format": "mcq",
    "prompt": "قال رسول الله صلى الله عليه وسلم: «إنما القبر:",
    "options": [
@@ -659,8 +813,8 @@
    "sourcePage": 48
   },
   {
-   "id": "a|sec-3|tawhid|any|5#10",
-   "lessonId": "a|sec-3|tawhid|any|5",
+   "id": "a|sec-3|tawhid|any|7#10",
+   "lessonId": "a|sec-3|tawhid|any|7",
    "format": "blank",
    "prompt": "أجمع ______ قبل ظهور المخالف على إثبات عذاب القبر، ولم يُعرف عنهم مخالف في ذلك.",
    "answer": "السلف",
@@ -668,8 +822,8 @@
    "sourcePage": 48
   },
   {
-   "id": "a|sec-3|tawhid|any|5#11",
-   "lessonId": "a|sec-3|tawhid|any|5",
+   "id": "a|sec-3|tawhid|any|7#11",
+   "lessonId": "a|sec-3|tawhid|any|7",
    "format": "blank",
    "prompt": "سبب إنكار المنكرين لنعيم القبر وعذابه أن ______ لم تتسع لما أثبته الله ورسوله.",
    "answer": "عقولهم",
@@ -677,8 +831,8 @@
    "sourcePage": 49
   },
   {
-   "id": "a|sec-3|tawhid|any|6#1",
-   "lessonId": "a|sec-3|tawhid|any|6",
+   "id": "a|sec-3|tawhid|any|8#1",
+   "lessonId": "a|sec-3|tawhid|any|8",
    "format": "blank",
    "prompt": "البعث عبارة عن إحياء الله الموتى وإخراجهم من ______.",
    "answer": "قبورهم",
@@ -686,8 +840,8 @@
    "sourcePage": 52
   },
   {
-   "id": "a|sec-3|tawhid|any|6#2",
-   "lessonId": "a|sec-3|tawhid|any|6",
+   "id": "a|sec-3|tawhid|any|8#2",
+   "lessonId": "a|sec-3|tawhid|any|8",
    "format": "blank",
    "prompt": "البعث أمر ممكن؛ لأن القادر على البدء قادر على ______، بل إن الإعادة أهون في نظر العقلاء.",
    "answer": "الإعادة",
@@ -695,8 +849,8 @@
    "sourcePage": 52
   },
   {
-   "id": "a|sec-3|tawhid|any|6#3",
-   "lessonId": "a|sec-3|tawhid|any|6",
+   "id": "a|sec-3|tawhid|any|8#3",
+   "lessonId": "a|sec-3|tawhid|any|8",
    "format": "mcq",
    "prompt": "اختلف المتكلمون في الإعادة على رأيين، هما:",
    "options": [
@@ -709,8 +863,8 @@
    "sourcePage": 53
   },
   {
-   "id": "a|sec-3|tawhid|any|6#4",
-   "lessonId": "a|sec-3|tawhid|any|6",
+   "id": "a|sec-3|tawhid|any|8#4",
+   "lessonId": "a|sec-3|tawhid|any|8",
    "format": "blank",
    "prompt": "الواجب على المكلف أن يعتقد أن المعاد هو الجسم الأول ______ وليس مثيلاً له.",
    "answer": "بعينه",
@@ -718,8 +872,8 @@
    "sourcePage": 54
   },
   {
-   "id": "a|sec-3|tawhid|any|6#5",
-   "lessonId": "a|sec-3|tawhid|any|6",
+   "id": "a|sec-3|tawhid|any|8#5",
+   "lessonId": "a|sec-3|tawhid|any|8",
    "format": "mcq",
    "prompt": "الأجزاء التي تشملها الإعادة من جسم الإنسان هي:",
    "options": [
@@ -732,8 +886,8 @@
    "sourcePage": 54
   },
   {
-   "id": "a|sec-3|tawhid|any|6#6",
-   "lessonId": "a|sec-3|tawhid|any|6",
+   "id": "a|sec-3|tawhid|any|8#6",
+   "lessonId": "a|sec-3|tawhid|any|8",
    "format": "blank",
    "prompt": "الحشر هو ______ الناس جميعاً إلى الموقف الذي يحاسبون فيه بعد بعثهم من قبورهم.",
    "answer": "سوق",
@@ -741,8 +895,8 @@
    "sourcePage": 55
   },
   {
-   "id": "a|sec-3|tawhid|any|6#7",
-   "lessonId": "a|sec-3|tawhid|any|6",
+   "id": "a|sec-3|tawhid|any|8#7",
+   "lessonId": "a|sec-3|tawhid|any|8",
    "format": "mcq",
    "prompt": "الحشر الأول في الدنيا هو:",
    "options": [
@@ -755,8 +909,8 @@
    "sourcePage": 55
   },
   {
-   "id": "a|sec-3|tawhid|any|6#8",
-   "lessonId": "a|sec-3|tawhid|any|6",
+   "id": "a|sec-3|tawhid|any|8#8",
+   "lessonId": "a|sec-3|tawhid|any|8",
    "format": "blank",
    "prompt": "الحشر ______ في الآخرة هو صرف الناس من الموقف إلى الجنة أو النار.",
    "answer": "الرابع",
@@ -764,8 +918,8 @@
    "sourcePage": 55
   },
   {
-   "id": "a|sec-3|tawhid|any|6#9",
-   "lessonId": "a|sec-3|tawhid|any|6",
+   "id": "a|sec-3|tawhid|any|8#9",
+   "lessonId": "a|sec-3|tawhid|any|8",
    "format": "blank",
    "prompt": "الحكمة من حشر البهائم هي إظهار كامل ______ الله تعالى.",
    "answer": "عدل",
@@ -773,8 +927,8 @@
    "sourcePage": 56
   },
   {
-   "id": "a|sec-3|tawhid|any|6#10",
-   "lessonId": "a|sec-3|tawhid|any|6",
+   "id": "a|sec-3|tawhid|any|8#10",
+   "lessonId": "a|sec-3|tawhid|any|8",
    "format": "mcq",
    "prompt": "مراتب الناس في الحشر هي:",
    "options": [
@@ -787,8 +941,8 @@
    "sourcePage": 56
   },
   {
-   "id": "a|sec-3|tawhid|any|6#11",
-   "lessonId": "a|sec-3|tawhid|any|6",
+   "id": "a|sec-3|tawhid|any|8#11",
+   "lessonId": "a|sec-3|tawhid|any|8",
    "format": "blank",
    "prompt": "أول من تنشق الأرض عنه هو نبينا ______ صلى الله عليه وسلم.",
    "answer": "محمد",
@@ -796,8 +950,8 @@
    "sourcePage": 56
   },
   {
-   "id": "a|sec-3|tawhid|any|6#12",
-   "lessonId": "a|sec-3|tawhid|any|6",
+   "id": "a|sec-3|tawhid|any|8#12",
+   "lessonId": "a|sec-3|tawhid|any|8",
    "format": "mcq",
    "prompt": "الناس تجاه الحساب ثلاثة أقسام، هي:",
    "options": [
@@ -810,8 +964,8 @@
    "sourcePage": 57
   },
   {
-   "id": "a|sec-3|tawhid|any|6#13",
-   "lessonId": "a|sec-3|tawhid|any|6",
+   "id": "a|sec-3|tawhid|any|8#13",
+   "lessonId": "a|sec-3|tawhid|any|8",
    "format": "blank",
    "prompt": "من حكمة الحساب إظهار تفاوت المراتب في الكامل، وفضائح أهل ______.",
    "answer": "النقص",
@@ -819,8 +973,8 @@
    "sourcePage": 57
   },
   {
-   "id": "a|sec-3|tawhid|any|6#14",
-   "lessonId": "a|sec-3|tawhid|any|6",
+   "id": "a|sec-3|tawhid|any|8#14",
+   "lessonId": "a|sec-3|tawhid|any|8",
    "format": "blank",
    "prompt": "الحساب ثابت بالكتاب والسنة والإجماع، فمنكره ______.",
    "answer": "كافر",
@@ -828,8 +982,8 @@
    "sourcePage": 58
   },
   {
-   "id": "a|sec-3|tawhid|any|7#1",
-   "lessonId": "a|sec-3|tawhid|any|7",
+   "id": "a|sec-3|tawhid|any|9#1",
+   "lessonId": "a|sec-3|tawhid|any|9",
    "format": "blank",
    "prompt": "اليوم الآخر هو يوم ______، وأوله من وقت الحشر إلى ما لا يتناهى على الصحيح.",
    "answer": "القيامة",
@@ -837,8 +991,8 @@
    "sourcePage": 62
   },
   {
-   "id": "a|sec-3|tawhid|any|7#2",
-   "lessonId": "a|sec-3|tawhid|any|7",
+   "id": "a|sec-3|tawhid|any|9#2",
+   "lessonId": "a|sec-3|tawhid|any|9",
    "format": "mcq",
    "prompt": "سُمي يوم القيامة بهذا الاسم؛ لأن الناس فيه:",
    "options": [
@@ -851,8 +1005,8 @@
    "sourcePage": 62
   },
   {
-   "id": "a|sec-3|tawhid|any|7#3",
-   "lessonId": "a|sec-3|tawhid|any|7",
+   "id": "a|sec-3|tawhid|any|9#3",
+   "lessonId": "a|sec-3|tawhid|any|9",
    "format": "blank",
    "prompt": "أخبر النبي صلى الله عليه وسلم أن الناس يُحشرون حفاة عراة ______.",
    "answer": "غرلاً",
@@ -860,8 +1014,8 @@
    "sourcePage": 63
   },
   {
-   "id": "a|sec-3|tawhid|any|7#4",
-   "lessonId": "a|sec-3|tawhid|any|7",
+   "id": "a|sec-3|tawhid|any|9#4",
+   "lessonId": "a|sec-3|tawhid|any|9",
    "format": "mcq",
    "prompt": "حكم الإيمان باليوم الآخر:",
    "options": [
@@ -874,8 +1028,8 @@
    "sourcePage": 64
   },
   {
-   "id": "a|sec-3|tawhid|any|7#5",
-   "lessonId": "a|sec-3|tawhid|any|7",
+   "id": "a|sec-3|tawhid|any|9#5",
+   "lessonId": "a|sec-3|tawhid|any|9",
    "format": "mcq",
    "prompt": "من علامات يوم القيامة الصغرى:",
    "options": [
@@ -888,17 +1042,54 @@
    "sourcePage": 64
   },
   {
-   "id": "a|sec-3|tawhid|any|7#6",
-   "lessonId": "a|sec-3|tawhid|any|7",
+   "id": "a|sec-3|tawhid|any|9#6",
+   "lessonId": "a|sec-3|tawhid|any|9",
    "format": "blank",
-   "prompt": "من علامات يوم القيامة الكبرى الدخان، ______، والدابة، وطلوع الشمس من مغربها.",
-   "answer": "والدجال",
+   "prompt": "من علامات يوم القيامة الكبرى الدخان، و______، والدابة، وطلوع الشمس من مغربها.",
+   "answer": "الدجال",
    "generated": true,
    "sourcePage": 64
   },
   {
-   "id": "a|sec-3|tawhid|any|7#7",
-   "lessonId": "a|sec-3|tawhid|any|7",
+   "id": "a|sec-3|tawhid|any|9#7",
+   "lessonId": "a|sec-3|tawhid|any|9",
+   "format": "mcq",
+   "prompt": "من أشهر أسماء اليوم الآخر الواردة في الدرس:",
+   "options": [
+    "اليوم الآخر، والقيامة، والقارعة، والحاقة",
+    "الغاشية، والواقعة، والطارق",
+    "الفجر، والبلد، والشمس"
+   ],
+   "answer": "اليوم الآخر، والقيامة، والقارعة، والحاقة",
+   "generated": true,
+   "sourcePage": 62
+  },
+  {
+   "id": "a|sec-3|tawhid|any|9#8",
+   "lessonId": "a|sec-3|tawhid|any|9",
+   "format": "blank",
+   "prompt": "المراد بهول الموقف ما ينال الناس فيه من ______ كطول الموقف.",
+   "answer": "الشدائد",
+   "generated": true,
+   "sourcePage": 62
+  },
+  {
+   "id": "a|sec-3|tawhid|any|9#9",
+   "lessonId": "a|sec-3|tawhid|any|9",
+   "format": "mcq",
+   "prompt": "ورد أن اليوم الآخر كألف سنة، وورد أنه كخمسين ألف سنة، ووجه الجمع بينهما:",
+   "options": [
+    "المقصود طول المدة والعدد لا مفهوم له، أو أن اليوم يختلف باختلاف أحوال الناس",
+    "الخبران متعارضان وأحدهما غير ثابت",
+    "الألف سنة للكفار والخمسون ألفاً للمؤمنين"
+   ],
+   "answer": "المقصود طول المدة والعدد لا مفهوم له، أو أن اليوم يختلف باختلاف أحوال الناس",
+   "generated": true,
+   "sourcePage": 62
+  },
+  {
+   "id": "a|sec-3|tawhid|any|10#1",
+   "lessonId": "a|sec-3|tawhid|any|10",
    "format": "blank",
    "prompt": "الشفاعة اصطلاحاً: هي ______ الخير من الغير للغير.",
    "answer": "سؤال",
@@ -906,8 +1097,8 @@
    "sourcePage": 66
   },
   {
-   "id": "a|sec-3|tawhid|any|7#8",
-   "lessonId": "a|sec-3|tawhid|any|7",
+   "id": "a|sec-3|tawhid|any|10#2",
+   "lessonId": "a|sec-3|tawhid|any|10",
    "format": "blank",
    "prompt": "______ هو مقبول الشفاعة، وأول من يشفع يوم القيامة نبينا صلى الله عليه وسلم.",
    "answer": "المشفَّع",
@@ -915,8 +1106,8 @@
    "sourcePage": 67
   },
   {
-   "id": "a|sec-3|tawhid|any|7#9",
-   "lessonId": "a|sec-3|tawhid|any|7",
+   "id": "a|sec-3|tawhid|any|10#3",
+   "lessonId": "a|sec-3|tawhid|any|10",
    "format": "mcq",
    "prompt": "الشفاعة لمرتكب الكبيرة الذي مات دون توبة أثبتها:",
    "options": [
@@ -929,8 +1120,8 @@
    "sourcePage": 68
   },
   {
-   "id": "a|sec-3|tawhid|any|7#10",
-   "lessonId": "a|sec-3|tawhid|any|7",
+   "id": "a|sec-3|tawhid|any|10#4",
+   "lessonId": "a|sec-3|tawhid|any|10",
    "format": "blank",
    "prompt": "شفاعة الملائكة على الترتيب، فأولهم ______، وآخرهم التسعة عشر ملكاً الذين على النار.",
    "answer": "جبريل",
@@ -938,8 +1129,8 @@
    "sourcePage": 69
   },
   {
-   "id": "a|sec-3|tawhid|any|7#11",
-   "lessonId": "a|sec-3|tawhid|any|7",
+   "id": "a|sec-3|tawhid|any|10#5",
+   "lessonId": "a|sec-3|tawhid|any|10",
    "format": "mcq",
    "prompt": "قال رسول الله صلى الله عليه وسلم: «الصيام والقرآن:",
    "options": [
@@ -952,8 +1143,54 @@
    "sourcePage": 69
   },
   {
-   "id": "a|sec-3|tawhid|any|8#1",
-   "lessonId": "a|sec-3|tawhid|any|8",
+   "id": "a|sec-3|tawhid|any|10#6",
+   "lessonId": "a|sec-3|tawhid|any|10",
+   "format": "blank",
+   "prompt": "الشفاعة لغة: ______ والطلب.",
+   "answer": "الوسيلة",
+   "generated": true,
+   "sourcePage": 66
+  },
+  {
+   "id": "a|sec-3|tawhid|any|10#7",
+   "lessonId": "a|sec-3|tawhid|any|10",
+   "format": "blank",
+   "prompt": "الشافع هو طالب الخير من الغير للغير، والمشفَّع هو ______ الشفاعة.",
+   "answer": "مقبول",
+   "generated": true,
+   "sourcePage": 67
+  },
+  {
+   "id": "a|sec-3|tawhid|any|10#8",
+   "lessonId": "a|sec-3|tawhid|any|10",
+   "format": "mcq",
+   "prompt": "فسر بعض العلماء المقام المحمود الذي وعد الله به نبيه صلى الله عليه وسلم بأنه:",
+   "options": [
+    "أول الشفاعة وأول من يفتح باب الشفاعة لغيره من الأنبياء والصالحين",
+    "استقرار أهل الجنة في الجنة وأهل النار في النار",
+    "رفع درجات بعض المؤمنين في الجنة"
+   ],
+   "answer": "أول الشفاعة وأول من يفتح باب الشفاعة لغيره من الأنبياء والصالحين",
+   "generated": true,
+   "sourcePage": 67
+  },
+  {
+   "id": "a|sec-3|tawhid|any|10#9",
+   "lessonId": "a|sec-3|tawhid|any|10",
+   "format": "mcq",
+   "prompt": "الشفاعات الثلاث التي هي موضع اتفاق بين علماء الكلام:",
+   "options": [
+    "الشفاعة العظمى، والشفاعة في إدخال فريق من الأمة الجنة بغير حساب، والشفاعة في رفع درجات بعض المؤمنين",
+    "الشفاعة في إخراج الكفار من النار، والشفاعة في إدخالهم الجنة، والشفاعة في رفع درجاتهم",
+    "الشفاعة في تعذيب العصاة، والشفاعة في مضاعفة سيئاتهم، والشفاعة في خلدهم في النار"
+   ],
+   "answer": "الشفاعة العظمى، والشفاعة في إدخال فريق من الأمة الجنة بغير حساب، والشفاعة في رفع درجات بعض المؤمنين",
+   "generated": true,
+   "sourcePage": 67
+  },
+  {
+   "id": "a|sec-3|tawhid|any|11#1",
+   "lessonId": "a|sec-3|tawhid|any|11",
    "format": "blank",
    "prompt": "الحسنات جمع حسنة، وهي ما ______ فاعلها شرعاً.",
    "answer": "يمدح",
@@ -961,8 +1198,8 @@
    "sourcePage": 73
   },
   {
-   "id": "a|sec-3|tawhid|any|8#2",
-   "lessonId": "a|sec-3|tawhid|any|8",
+   "id": "a|sec-3|tawhid|any|11#2",
+   "lessonId": "a|sec-3|tawhid|any|11",
    "format": "blank",
    "prompt": "سميت الحسنة حسنة؛ لحسن وجه فاعلها عند رؤيتها يوم ______.",
    "answer": "القيامة",
@@ -970,8 +1207,8 @@
    "sourcePage": 73
   },
   {
-   "id": "a|sec-3|tawhid|any|8#3",
-   "lessonId": "a|sec-3|tawhid|any|8",
+   "id": "a|sec-3|tawhid|any|11#3",
+   "lessonId": "a|sec-3|tawhid|any|11",
    "format": "blank",
    "prompt": "أقل مراتب تضعيف الحسنات ______.",
    "answer": "عشر",
@@ -979,8 +1216,8 @@
    "sourcePage": 73
   },
   {
-   "id": "a|sec-3|tawhid|any|8#4",
-   "lessonId": "a|sec-3|tawhid|any|8",
+   "id": "a|sec-3|tawhid|any|11#4",
+   "lessonId": "a|sec-3|tawhid|any|11",
    "format": "mcq",
    "prompt": "تتفاوت مراتب تضعيف الحسنات تبعاً لتفاوت:",
    "options": [
@@ -993,8 +1230,8 @@
    "sourcePage": 74
   },
   {
-   "id": "a|sec-3|tawhid|any|8#5",
-   "lessonId": "a|sec-3|tawhid|any|8",
+   "id": "a|sec-3|tawhid|any|11#5",
+   "lessonId": "a|sec-3|tawhid|any|11",
    "format": "blank",
    "prompt": "إذا همّ العبد بحسنة فلم يعملها فإنها تكتب ______ واحدة من غير مضاعفة.",
    "answer": "حسنة",
@@ -1002,8 +1239,8 @@
    "sourcePage": 74
   },
   {
-   "id": "a|sec-3|tawhid|any|8#6",
-   "lessonId": "a|sec-3|tawhid|any|8",
+   "id": "a|sec-3|tawhid|any|11#6",
+   "lessonId": "a|sec-3|tawhid|any|11",
    "format": "blank",
    "prompt": "السيئات جمع سيئة، وهي ما ______ فاعلها شرعاً، صغيرة كانت أو كبيرة.",
    "answer": "يذم",
@@ -1011,8 +1248,8 @@
    "sourcePage": 74
   },
   {
-   "id": "a|sec-3|tawhid|any|8#7",
-   "lessonId": "a|sec-3|tawhid|any|8",
+   "id": "a|sec-3|tawhid|any|11#7",
+   "lessonId": "a|sec-3|tawhid|any|11",
    "format": "mcq",
    "prompt": "من فعل سيئة فإنها:",
    "options": [
@@ -1025,8 +1262,31 @@
    "sourcePage": 74
   },
   {
-   "id": "a|sec-3|tawhid|any|8#8",
-   "lessonId": "a|sec-3|tawhid|any|8",
+   "id": "a|sec-3|tawhid|any|11#8",
+   "lessonId": "a|sec-3|tawhid|any|11",
+   "format": "mcq",
+   "prompt": "مضاعفة الحسنات من خصائص:",
+   "options": [
+    "هذه الأمة",
+    "الأنبياء وحدهم",
+    "الصحابة وحدهم"
+   ],
+   "answer": "هذه الأمة",
+   "generated": true,
+   "sourcePage": 73
+  },
+  {
+   "id": "a|sec-3|tawhid|any|11#9",
+   "lessonId": "a|sec-3|tawhid|any|11",
+   "format": "blank",
+   "prompt": "المراد بالحسنة ______ الأصلية التي عملها العبد، أو ما في حكمها كصدقة تصدق بها عنه غيره.",
+   "answer": "المقبولة",
+   "generated": true,
+   "sourcePage": 73
+  },
+  {
+   "id": "a|sec-3|tawhid|any|12#1",
+   "lessonId": "a|sec-3|tawhid|any|12",
    "format": "mcq",
    "prompt": "أركان التوبة الثلاثة هي:",
    "options": [
@@ -1039,8 +1299,8 @@
    "sourcePage": 75
   },
   {
-   "id": "a|sec-3|tawhid|any|8#9",
-   "lessonId": "a|sec-3|tawhid|any|8",
+   "id": "a|sec-3|tawhid|any|12#2",
+   "lessonId": "a|sec-3|tawhid|any|12",
    "format": "blank",
    "prompt": "إن تعلقت المعصية بالآدمي فلها ركن رابع، وهو ______ المظلمة إلى ذلك الآدمي أو تحصيل البراءة منه.",
    "answer": "رد",
@@ -1048,8 +1308,8 @@
    "sourcePage": 75
   },
   {
-   "id": "a|sec-3|tawhid|any|8#10",
-   "lessonId": "a|sec-3|tawhid|any|8",
+   "id": "a|sec-3|tawhid|any|12#3",
+   "lessonId": "a|sec-3|tawhid|any|12",
    "format": "blank",
    "prompt": "التوبة واجبة ______ على من ارتكب ذنباً، سواء أكان صغيراً أم كبيراً.",
    "answer": "فوراً",
@@ -1057,8 +1317,8 @@
    "sourcePage": 76
   },
   {
-   "id": "a|sec-3|tawhid|any|8#11",
-   "lessonId": "a|sec-3|tawhid|any|8",
+   "id": "a|sec-3|tawhid|any|12#4",
+   "lessonId": "a|sec-3|tawhid|any|12",
    "format": "mcq",
    "prompt": "دليل وجوب التوبة عند الأشاعرة:",
    "options": [
@@ -1071,8 +1331,8 @@
    "sourcePage": 76
   },
   {
-   "id": "a|sec-3|tawhid|any|8#12",
-   "lessonId": "a|sec-3|tawhid|any|8",
+   "id": "a|sec-3|tawhid|any|12#5",
+   "lessonId": "a|sec-3|tawhid|any|12",
    "format": "mcq",
    "prompt": "حكم من عاد إلى الذنب بعد التوبة عند أهل السنة:",
    "options": [
@@ -1085,8 +1345,8 @@
    "sourcePage": 77
   },
   {
-   "id": "a|sec-3|tawhid|any|8#13",
-   "lessonId": "a|sec-3|tawhid|any|8",
+   "id": "a|sec-3|tawhid|any|12#6",
+   "lessonId": "a|sec-3|tawhid|any|12",
    "format": "blank",
    "prompt": "ذهب ______ إلى أن الله تعالى يجب عليه أن يقبل توبة عباده إن تابوا واستجمعت توبتهم الشروط.",
    "answer": "المعتزلة",
@@ -1094,8 +1354,40 @@
    "sourcePage": 78
   },
   {
-   "id": "a|sec-3|tawhid|any|9#1",
-   "lessonId": "a|sec-3|tawhid|any|9",
+   "id": "a|sec-3|tawhid|any|12#7",
+   "lessonId": "a|sec-3|tawhid|any|12",
+   "format": "blank",
+   "prompt": "التوبة لغة: مطلق ______، وكذلك الإنابة بمعنى التوبة.",
+   "answer": "الرجوع",
+   "generated": true,
+   "sourcePage": 75
+  },
+  {
+   "id": "a|sec-3|tawhid|any|12#8",
+   "lessonId": "a|sec-3|tawhid|any|12",
+   "format": "mcq",
+   "prompt": "الحق في حكم التوبة عند الغرغرة:",
+   "options": [
+    "قول الأشاعرة: لا تصح التوبة عند الغرغرة من كافر ولا من عاصٍ",
+    "قول الماتريدية: توبة العاصي مقبولة عند الغرغرة دون الكافر",
+    "عكس قول الماتريدية: توبة الكافر مقبولة عند الغرغرة دون العاصي"
+   ],
+   "answer": "قول الأشاعرة: لا تصح التوبة عند الغرغرة من كافر ولا من عاصٍ",
+   "generated": true,
+   "sourcePage": 75
+  },
+  {
+   "id": "a|sec-3|tawhid|any|12#9",
+   "lessonId": "a|sec-3|tawhid|any|12",
+   "format": "blank",
+   "prompt": "من شروط التوبة أن تكون قبل طلوع ______ من مغربها.",
+   "answer": "الشمس",
+   "generated": true,
+   "sourcePage": 76
+  },
+  {
+   "id": "a|sec-3|tawhid|any|13#1",
+   "lessonId": "a|sec-3|tawhid|any|13",
    "format": "mcq",
    "prompt": "الكبائر هي الذنوب العظيمة التي:",
    "options": [
@@ -1108,8 +1400,8 @@
    "sourcePage": 83
   },
   {
-   "id": "a|sec-3|tawhid|any|9#2",
-   "lessonId": "a|sec-3|tawhid|any|9",
+   "id": "a|sec-3|tawhid|any|13#2",
+   "lessonId": "a|sec-3|tawhid|any|13",
    "format": "blank",
    "prompt": "أعظم الكبائر هو ______.",
    "answer": "الشرك",
@@ -1117,8 +1409,8 @@
    "sourcePage": 83
   },
   {
-   "id": "a|sec-3|tawhid|any|9#3",
-   "lessonId": "a|sec-3|tawhid|any|9",
+   "id": "a|sec-3|tawhid|any|13#3",
+   "lessonId": "a|sec-3|tawhid|any|13",
    "format": "mcq",
    "prompt": "من السبع الموبقات التي حذّر منها النبي صلى الله عليه وسلم:",
    "options": [
@@ -1131,8 +1423,8 @@
    "sourcePage": 83
   },
   {
-   "id": "a|sec-3|tawhid|any|9#4",
-   "lessonId": "a|sec-3|tawhid|any|9",
+   "id": "a|sec-3|tawhid|any|13#4",
+   "lessonId": "a|sec-3|tawhid|any|13",
    "format": "blank",
    "prompt": "الصغائر هي ما ليس فيها حد في الدنيا، ولا توعد بعذاب في ______.",
    "answer": "الآخرة",
@@ -1140,17 +1432,17 @@
    "sourcePage": 83
   },
   {
-   "id": "a|sec-3|tawhid|any|9#5",
-   "lessonId": "a|sec-3|tawhid|any|9",
+   "id": "a|sec-3|tawhid|any|13#5",
+   "lessonId": "a|sec-3|tawhid|any|13",
    "format": "blank",
-   "prompt": "تُعطى الصغائر حكم الكبائر بالإصرار عليها ______ بها.",
-   "answer": "والتفاخر",
+   "prompt": "تُعطى الصغائر حكم الكبائر بالإصرار عليها و______ بها.",
+   "answer": "التفاخر",
    "generated": true,
    "sourcePage": 83
   },
   {
-   "id": "a|sec-3|tawhid|any|9#6",
-   "lessonId": "a|sec-3|tawhid|any|9",
+   "id": "a|sec-3|tawhid|any|13#6",
+   "lessonId": "a|sec-3|tawhid|any|13",
    "format": "mcq",
    "prompt": "ذهب المرجئة في الذنوب إلى أنها:",
    "options": [
@@ -1163,8 +1455,8 @@
    "sourcePage": 84
   },
   {
-   "id": "a|sec-3|tawhid|any|9#7",
-   "lessonId": "a|sec-3|tawhid|any|9",
+   "id": "a|sec-3|tawhid|any|13#7",
+   "lessonId": "a|sec-3|tawhid|any|13",
    "format": "mcq",
    "prompt": "ذهب الخوارج في الذنوب إلى أنها:",
    "options": [
@@ -1177,17 +1469,17 @@
    "sourcePage": 84
   },
   {
-   "id": "a|sec-3|tawhid|any|9#8",
-   "lessonId": "a|sec-3|tawhid|any|9",
+   "id": "a|sec-3|tawhid|any|13#8",
+   "lessonId": "a|sec-3|tawhid|any|13",
    "format": "blank",
-   "prompt": "من مكفرات الذنوب الوضوء، ______، وصلة الرحم، والصدقة.",
-   "answer": "والعمرة",
+   "prompt": "من مكفرات الذنوب الوضوء، و______، وصلة الرحم، والصدقة.",
+   "answer": "العمرة",
    "generated": true,
    "sourcePage": 84
   },
   {
-   "id": "a|sec-3|tawhid|any|9#9",
-   "lessonId": "a|sec-3|tawhid|any|9",
+   "id": "a|sec-3|tawhid|any|13#9",
+   "lessonId": "a|sec-3|tawhid|any|13",
    "format": "blank",
    "prompt": "الذنوب المتعلقة بالناس لا بد فيها من ______ المظالم إلى أهلها.",
    "answer": "رد",
@@ -1195,8 +1487,8 @@
    "sourcePage": 85
   },
   {
-   "id": "a|sec-3|tawhid|any|9#10",
-   "lessonId": "a|sec-3|tawhid|any|9",
+   "id": "a|sec-3|tawhid|any|14#1",
+   "lessonId": "a|sec-3|tawhid|any|14",
    "format": "mcq",
    "prompt": "مذهب أهل السنة في مرتكب الكبيرة الذي مات قبل أن يتوب منها:",
    "options": [
@@ -1209,8 +1501,8 @@
    "sourcePage": 86
   },
   {
-   "id": "a|sec-3|tawhid|any|9#11",
-   "lessonId": "a|sec-3|tawhid|any|9",
+   "id": "a|sec-3|tawhid|any|14#2",
+   "lessonId": "a|sec-3|tawhid|any|14",
    "format": "mcq",
    "prompt": "الوعيد هو:",
    "options": [
@@ -1223,8 +1515,8 @@
    "sourcePage": 87
   },
   {
-   "id": "a|sec-3|tawhid|any|9#12",
-   "lessonId": "a|sec-3|tawhid|any|9",
+   "id": "a|sec-3|tawhid|any|14#3",
+   "lessonId": "a|sec-3|tawhid|any|14",
    "format": "mcq",
    "prompt": "اتفق الأشاعرة والماتريدية على أن وعد الله سبحانه:",
    "options": [
@@ -1237,8 +1529,8 @@
    "sourcePage": 87
   },
   {
-   "id": "a|sec-3|tawhid|any|9#13",
-   "lessonId": "a|sec-3|tawhid|any|9",
+   "id": "a|sec-3|tawhid|any|14#4",
+   "lessonId": "a|sec-3|tawhid|any|14",
    "format": "blank",
    "prompt": "ذهب ______ إلى جواز الخلف في الوعيد؛ لأن الخلف في الوعيد يعد كرماً يمتدح به وليس نقصاً.",
    "answer": "الأشاعرة",
@@ -1246,8 +1538,59 @@
    "sourcePage": 87
   },
   {
-   "id": "a|sec-3|tawhid|any|10#1",
-   "lessonId": "a|sec-3|tawhid|any|10",
+   "id": "a|sec-3|tawhid|any|14#5",
+   "lessonId": "a|sec-3|tawhid|any|14",
+   "format": "mcq",
+   "prompt": "مذهب المعتزلة في مرتكب الكبيرة:",
+   "options": [
+    "مخلد في النار، لكنهم لا يكفرونه بل يسمونه فاسقاً",
+    "كافر مخلد في النار",
+    "أمره مفوض إلى الله إن شاء غفر له"
+   ],
+   "answer": "مخلد في النار، لكنهم لا يكفرونه بل يسمونه فاسقاً",
+   "generated": true,
+   "sourcePage": 86
+  },
+  {
+   "id": "a|sec-3|tawhid|any|14#6",
+   "lessonId": "a|sec-3|tawhid|any|14",
+   "format": "blank",
+   "prompt": "من مات قبل أن يتوب من الكبائر فأمره مفوض إلى الله، إن شاء غفر له وإن شاء أدخله النار دون ______ فيها.",
+   "answer": "خلود",
+   "generated": true,
+   "sourcePage": 86
+  },
+  {
+   "id": "a|sec-3|tawhid|any|14#7",
+   "lessonId": "a|sec-3|tawhid|any|14",
+   "format": "mcq",
+   "prompt": "الوعد في اصطلاح الدرس:",
+   "options": [
+    "ما وعد الله به عباده المتقين من النعيم والثواب في الآخرة",
+    "ما توعد الله به العصاة من العقاب في الآخرة",
+    "ما وعد النبي صلى الله عليه وسلم أمته من الشفاعة"
+   ],
+   "answer": "ما وعد الله به عباده المتقين من النعيم والثواب في الآخرة",
+   "generated": true,
+   "sourcePage": 87
+  },
+  {
+   "id": "a|sec-3|tawhid|any|14#8",
+   "lessonId": "a|sec-3|tawhid|any|14",
+   "format": "mcq",
+   "prompt": "مذهب الماتريدية في الخلف في الوعيد:",
+   "options": [
+    "لا يجوز؛ لأن الخلف كرم في حق العباد ويستحيل في حق الله",
+    "يجوز؛ لأن الخلف في الوعيد كرم يمتدح به",
+    "توقفوا فيه فلم يقطعوا بشيء"
+   ],
+   "answer": "لا يجوز؛ لأن الخلف كرم في حق العباد ويستحيل في حق الله",
+   "generated": true,
+   "sourcePage": 88
+  },
+  {
+   "id": "a|sec-3|tawhid|any|15#1",
+   "lessonId": "a|sec-3|tawhid|any|15",
    "format": "blank",
    "prompt": "صحف الأعمال هي التي سطّرت فيها ______ كل ما يفعله المرء في الدنيا.",
    "answer": "الملائكة",
@@ -1255,17 +1598,17 @@
    "sourcePage": 90
   },
   {
-   "id": "a|sec-3|tawhid|any|10#2",
-   "lessonId": "a|sec-3|tawhid|any|10",
+   "id": "a|sec-3|tawhid|any|15#2",
+   "lessonId": "a|sec-3|tawhid|any|15",
    "format": "blank",
-   "prompt": "يأخذ المؤمن كتابه ______ إكراماً له، أما الكافر فيأخذه بشماله من وراء ظهره.",
-   "answer": "بيمينه",
+   "prompt": "يأخذ المؤمن كتابه ب______ إكراماً له، أما الكافر فيأخذه بشماله من وراء ظهره.",
+   "answer": "يمينه",
    "generated": true,
    "sourcePage": 90
   },
   {
-   "id": "a|sec-3|tawhid|any|10#3",
-   "lessonId": "a|sec-3|tawhid|any|10",
+   "id": "a|sec-3|tawhid|any|15#3",
+   "lessonId": "a|sec-3|tawhid|any|15",
    "format": "mcq",
    "prompt": "إعطاء الكتب يوم القيامة:",
    "options": [
@@ -1278,8 +1621,8 @@
    "sourcePage": 91
   },
   {
-   "id": "a|sec-3|tawhid|any|10#4",
-   "lessonId": "a|sec-3|tawhid|any|10",
+   "id": "a|sec-3|tawhid|any|15#4",
+   "lessonId": "a|sec-3|tawhid|any|15",
    "format": "mcq",
    "prompt": "الصحيح في المؤمن العاصي أنه يأخذ كتابه:",
    "options": [
@@ -1292,8 +1635,8 @@
    "sourcePage": 91
   },
   {
-   "id": "a|sec-3|tawhid|any|10#5",
-   "lessonId": "a|sec-3|tawhid|any|10",
+   "id": "a|sec-3|tawhid|any|15#5",
+   "lessonId": "a|sec-3|tawhid|any|15",
    "format": "blank",
    "prompt": "حكم الإيمان بثبوت صحائف الأعمال واجب، ومنكره ______.",
    "answer": "كافر",
@@ -1301,8 +1644,40 @@
    "sourcePage": 91
   },
   {
-   "id": "a|sec-3|tawhid|any|10#6",
-   "lessonId": "a|sec-3|tawhid|any|10",
+   "id": "a|sec-3|tawhid|any|15#6",
+   "lessonId": "a|sec-3|tawhid|any|15",
+   "format": "blank",
+   "prompt": "قيل: إن لكل يوم ______؛ فإذا طُويت وليس فيها استغفار طُويت وهي سوداء مظلمة.",
+   "answer": "صحيفة",
+   "generated": true,
+   "sourcePage": 90
+  },
+  {
+   "id": "a|sec-3|tawhid|any|15#7",
+   "lessonId": "a|sec-3|tawhid|any|15",
+   "format": "mcq",
+   "prompt": "الذي يدفع الصحف للعباد كما ورد:",
+   "options": [
+    "ملك يخرج الكتب من خزانة تحت العرش فلا تخطئ صحيفة عنق صاحبها",
+    "الملائكة الكتبة يسلمونها لأصحابها في الدنيا",
+    "الأنبياء يعطونها أممهم يوم القيامة"
+   ],
+   "answer": "ملك يخرج الكتب من خزانة تحت العرش فلا تخطئ صحيفة عنق صاحبها",
+   "generated": true,
+   "sourcePage": 91
+  },
+  {
+   "id": "a|sec-3|tawhid|any|15#8",
+   "lessonId": "a|sec-3|tawhid|any|15",
+   "format": "blank",
+   "prompt": "من عافاه الله من الحساب كالأنبياء لا حاجة لإعطائهم ______.",
+   "answer": "كتبهم",
+   "generated": true,
+   "sourcePage": 91
+  },
+  {
+   "id": "a|sec-3|tawhid|any|16#1",
+   "lessonId": "a|sec-3|tawhid|any|16",
    "format": "blank",
    "prompt": "يكون الوزن لمن يُعطى ______ استعداداً للحساب.",
    "answer": "الكتاب",
@@ -1310,8 +1685,8 @@
    "sourcePage": 93
   },
   {
-   "id": "a|sec-3|tawhid|any|10#7",
-   "lessonId": "a|sec-3|tawhid|any|10",
+   "id": "a|sec-3|tawhid|any|16#2",
+   "lessonId": "a|sec-3|tawhid|any|16",
    "format": "mcq",
    "prompt": "ذهب المعتزلة في الميزان إلى أنه:",
    "options": [
@@ -1324,8 +1699,8 @@
    "sourcePage": 94
   },
   {
-   "id": "a|sec-3|tawhid|any|10#8",
-   "lessonId": "a|sec-3|tawhid|any|10",
+   "id": "a|sec-3|tawhid|any|16#3",
+   "lessonId": "a|sec-3|tawhid|any|16",
    "format": "blank",
    "prompt": "الحكمة من الوزن إظهار العدالة الإلهية المطلقة، وطمأنة المؤمنين، وإنذار المجرمين، وإقامة ______ على المخالفين.",
    "answer": "الحجة",
@@ -1333,8 +1708,68 @@
    "sourcePage": 95
   },
   {
-   "id": "a|sec-3|tawhid|any|10#9",
-   "lessonId": "a|sec-3|tawhid|any|10",
+   "id": "a|sec-3|tawhid|any|16#4",
+   "lessonId": "a|sec-3|tawhid|any|16",
+   "format": "blank",
+   "prompt": "من أعفوا من الحساب لا يعطون صحفاً ولا ______ لهم أعمال.",
+   "answer": "توزن",
+   "generated": true,
+   "sourcePage": 93
+  },
+  {
+   "id": "a|sec-3|tawhid|any|16#5",
+   "lessonId": "a|sec-3|tawhid|any|16",
+   "format": "mcq",
+   "prompt": "شبهة المعتزلة في إنكار الميزان الحقيقي:",
+   "options": [
+    "أن الأعمال أمور معنوية ليس لها ثقل حتى توزن",
+    "أن نصوص الميزان أخبار آحاد لا تفيد اليقين",
+    "أن الميزان آلة من آلات الدنيا لا تليق بالآخرة"
+   ],
+   "answer": "أن الأعمال أمور معنوية ليس لها ثقل حتى توزن",
+   "generated": true,
+   "sourcePage": 94
+  },
+  {
+   "id": "a|sec-3|tawhid|any|16#6",
+   "lessonId": "a|sec-3|tawhid|any|16",
+   "format": "blank",
+   "prompt": "استدل أهل السنة على إثبات الميزان بحديث ______ الذي فيه كلمة التوحيد فتشيط السجلات.",
+   "answer": "البطاقة",
+   "generated": true,
+   "sourcePage": 94
+  },
+  {
+   "id": "a|sec-3|tawhid|any|16#7",
+   "lessonId": "a|sec-3|tawhid|any|16",
+   "format": "mcq",
+   "prompt": "هل توزن أعمال الكفار؟",
+   "options": [
+    "الظاهر أن أعمالهم توزن؛ لأنه قد تكون للكافر حسنات وسيئات غير الكفر",
+    "لا توزن أعمالهم، ويكفيهم الكفر ليدخلوا النار",
+    "توزن حسناتهم وحدها دون سيئاتهم"
+   ],
+   "answer": "الظاهر أن أعمالهم توزن؛ لأنه قد تكون للكافر حسنات وسيئات غير الكفر",
+   "generated": true,
+   "sourcePage": 93
+  },
+  {
+   "id": "a|sec-3|tawhid|any|16#8",
+   "lessonId": "a|sec-3|tawhid|any|16",
+   "format": "mcq",
+   "prompt": "حكم منكر الوزن والميزان:",
+   "options": [
+    "كافر",
+    "فاسق غير كافر",
+    "مبتدع لا يُخرَج به عن الإيمان"
+   ],
+   "answer": "كافر",
+   "generated": true,
+   "sourcePage": 95
+  },
+  {
+   "id": "a|sec-3|tawhid|any|17#1",
+   "lessonId": "a|sec-3|tawhid|any|17",
    "format": "blank",
    "prompt": "الصراط لغة: الطريق الواضح ______.",
    "answer": "الصحيح",
@@ -1342,8 +1777,8 @@
    "sourcePage": 96
   },
   {
-   "id": "a|sec-3|tawhid|any|10#10",
-   "lessonId": "a|sec-3|tawhid|any|10",
+   "id": "a|sec-3|tawhid|any|17#2",
+   "lessonId": "a|sec-3|tawhid|any|17",
    "format": "mcq",
    "prompt": "حكم منكر تفاصيل الصراط:",
    "options": [
@@ -1356,17 +1791,17 @@
    "sourcePage": 98
   },
   {
-   "id": "a|sec-3|tawhid|any|10#11",
-   "lessonId": "a|sec-3|tawhid|any|10",
+   "id": "a|sec-3|tawhid|any|17#3",
+   "lessonId": "a|sec-3|tawhid|any|17",
    "format": "blank",
-   "prompt": "الحكمة من الصراط إظهار فرح المؤمنين ______ الكافرين.",
-   "answer": "وحسرة",
+   "prompt": "الحكمة من الصراط إظهار فرح المؤمنين و______ الكافرين.",
+   "answer": "حسرة",
    "generated": true,
    "sourcePage": 98
   },
   {
-   "id": "a|sec-3|tawhid|any|10#12",
-   "lessonId": "a|sec-3|tawhid|any|10",
+   "id": "a|sec-3|tawhid|any|17#4",
+   "lessonId": "a|sec-3|tawhid|any|17",
    "format": "mcq",
    "prompt": "المرور على الصراط يتفاوت بتفاوت الأعمال، فمن الناس من يمر:",
    "options": [
@@ -1379,8 +1814,54 @@
    "sourcePage": 97
   },
   {
-   "id": "a|sec-3|tawhid|any|11#1",
-   "lessonId": "a|sec-3|tawhid|any|11",
+   "id": "a|sec-3|tawhid|any|17#5",
+   "lessonId": "a|sec-3|tawhid|any|17",
+   "format": "mcq",
+   "prompt": "الصراط في الاصطلاح:",
+   "options": [
+    "جسر ممدود على متن جهنم ترده جميع الخلائق ما عدا طائفة من الكفار",
+    "الطريق الواضح الصحيح في الدنيا",
+    "الأدلة الواضحة على وجود الله تعالى"
+   ],
+   "answer": "جسر ممدود على متن جهنم ترده جميع الخلائق ما عدا طائفة من الكفار",
+   "generated": true,
+   "sourcePage": 96
+  },
+  {
+   "id": "a|sec-3|tawhid|any|17#6",
+   "lessonId": "a|sec-3|tawhid|any|17",
+   "format": "blank",
+   "prompt": "يسير على الصراط جميع الناس حتى من يدخل الجنة بغير حساب، والكل صامت لا يتكلم إلا ______ فإنهم يقولون: اللهم سلم سلم.",
+   "answer": "الأنبياء",
+   "generated": true,
+   "sourcePage": 96
+  },
+  {
+   "id": "a|sec-3|tawhid|any|17#7",
+   "lessonId": "a|sec-3|tawhid|any|17",
+   "format": "mcq",
+   "prompt": "تأويل المعتزلة للصراط:",
+   "options": [
+    "المراد به طريق الجنة وطريق النار أو الأدلة الواضحة، وليس هناك صراط حقيقي",
+    "المراد به الميزان",
+    "المراد به الحوض"
+   ],
+   "answer": "المراد به طريق الجنة وطريق النار أو الأدلة الواضحة، وليس هناك صراط حقيقي",
+   "generated": true,
+   "sourcePage": 96
+  },
+  {
+   "id": "a|sec-3|tawhid|any|17#8",
+   "lessonId": "a|sec-3|tawhid|any|17",
+   "format": "blank",
+   "prompt": "ورد أن الملائكة تقوم على جانبي الصراط، وكذلك ______ التي تأخذ العصاة فتلقيهم في النار.",
+   "answer": "الكلاليب",
+   "generated": true,
+   "sourcePage": 97
+  },
+  {
+   "id": "a|sec-3|tawhid|any|18#1",
+   "lessonId": "a|sec-3|tawhid|any|18",
    "format": "blank",
    "prompt": "الحوض جسم مخصوص كبير متسع الجوانب يكون على الأرض ______.",
    "answer": "المبدلة",
@@ -1388,8 +1869,8 @@
    "sourcePage": 99
   },
   {
-   "id": "a|sec-3|tawhid|any|11#2",
-   "lessonId": "a|sec-3|tawhid|any|11",
+   "id": "a|sec-3|tawhid|any|18#2",
+   "lessonId": "a|sec-3|tawhid|any|18",
    "format": "mcq",
    "prompt": "قال صلى الله عليه وسلم في وصف الحوض: «حوضي مسيرة شهر، وزواياه سواء، ماؤه أبيض من اللبن، وريحه أطيب من المسك، وكيزانه أكثر من نجوم السماء، من شرب منه:",
    "options": [
@@ -1402,8 +1883,8 @@
    "sourcePage": 99
   },
   {
-   "id": "a|sec-3|tawhid|any|11#3",
-   "lessonId": "a|sec-3|tawhid|any|11",
+   "id": "a|sec-3|tawhid|any|18#3",
+   "lessonId": "a|sec-3|tawhid|any|18",
    "format": "mcq",
    "prompt": "الذين أنكروا الحوض وأوّلوه بأنه نوع من رضوان الله هم:",
    "options": [
@@ -1416,8 +1897,8 @@
    "sourcePage": 100
   },
   {
-   "id": "a|sec-3|tawhid|any|11#4",
-   "lessonId": "a|sec-3|tawhid|any|11",
+   "id": "a|sec-3|tawhid|any|18#4",
+   "lessonId": "a|sec-3|tawhid|any|18",
    "format": "blank",
    "prompt": "الصحيح في عصاة المؤمنين أنهم يُمنعون من الشرب من الحوض أولاً عقاباً لهم، ثم ______ لهم الشرب.",
    "answer": "يباح",
@@ -1425,8 +1906,59 @@
    "sourcePage": 100
   },
   {
-   "id": "a|sec-3|tawhid|any|11#5",
-   "lessonId": "a|sec-3|tawhid|any|11",
+   "id": "a|sec-3|tawhid|any|18#5",
+   "lessonId": "a|sec-3|tawhid|any|18",
+   "format": "mcq",
+   "prompt": "المقصود من اختلاف الروايات في مساحة الحوض:",
+   "options": [
+    "أنه واسع لحد كبير",
+    "تعارض الروايات وترجيح بعضها",
+    "أن الحوض يختلف باختلاف الشاربين"
+   ],
+   "answer": "أنه واسع لحد كبير",
+   "generated": true,
+   "sourcePage": 100
+  },
+  {
+   "id": "a|sec-3|tawhid|any|18#6",
+   "lessonId": "a|sec-3|tawhid|any|18",
+   "format": "mcq",
+   "prompt": "مكان الحوض:",
+   "options": [
+    "لم يرد في السنة الصحيحة تحديد له، وقيل قبل الصراط وقيل بعده وقيل هما حوضان",
+    "تحت العرش",
+    "على باب الجنة لا غير"
+   ],
+   "answer": "لم يرد في السنة الصحيحة تحديد له، وقيل قبل الصراط وقيل بعده وقيل هما حوضان",
+   "generated": true,
+   "sourcePage": 100
+  },
+  {
+   "id": "a|sec-3|tawhid|any|18#7",
+   "lessonId": "a|sec-3|tawhid|any|18",
+   "format": "blank",
+   "prompt": "الأحاديث الواردة في الحوض كثيرة جداً تكاد تكون ______.",
+   "answer": "متواترة",
+   "generated": true,
+   "sourcePage": 100
+  },
+  {
+   "id": "a|sec-3|tawhid|any|18#8",
+   "lessonId": "a|sec-3|tawhid|any|18",
+   "format": "mcq",
+   "prompt": "الذين يطردون عن الحوض فلا يشربون منه:",
+   "options": [
+    "الكفار والمرتدون الذين أحدثوا وبدلوا بعده",
+    "عصاة المؤمنين",
+    "من فعل صغيرة ولم يتب"
+   ],
+   "answer": "الكفار والمرتدون الذين أحدثوا وبدلوا بعده",
+   "generated": true,
+   "sourcePage": 100
+  },
+  {
+   "id": "a|sec-3|tawhid|any|19#1",
+   "lessonId": "a|sec-3|tawhid|any|19",
    "format": "blank",
    "prompt": "العرش جسم عظيم نوراني علوي فوق العالم، تحمله ملائكة ______ في الدنيا، وثمانية في الآخرة.",
    "answer": "أربعة",
@@ -1434,8 +1966,8 @@
    "sourcePage": 104
   },
   {
-   "id": "a|sec-3|tawhid|any|11#6",
-   "lessonId": "a|sec-3|tawhid|any|11",
+   "id": "a|sec-3|tawhid|any|19#2",
+   "lessonId": "a|sec-3|tawhid|any|19",
    "format": "blank",
    "prompt": "الكرسي جسم عظيم نوراني تحت العرش، فوق السماء ______.",
    "answer": "السابعة",
@@ -1443,8 +1975,8 @@
    "sourcePage": 104
   },
   {
-   "id": "a|sec-3|tawhid|any|11#7",
-   "lessonId": "a|sec-3|tawhid|any|11",
+   "id": "a|sec-3|tawhid|any|19#3",
+   "lessonId": "a|sec-3|tawhid|any|19",
    "format": "blank",
    "prompt": "القلم جسم عظيم نوراني خلقه الله، وأمره أن يكتب ما كان وما يكون إلى يوم ______.",
    "answer": "القيامة",
@@ -1452,8 +1984,8 @@
    "sourcePage": 104
   },
   {
-   "id": "a|sec-3|tawhid|any|11#8",
-   "lessonId": "a|sec-3|tawhid|any|11",
+   "id": "a|sec-3|tawhid|any|19#4",
+   "lessonId": "a|sec-3|tawhid|any|19",
    "format": "mcq",
    "prompt": "هذه الأمور الغيبية من عرش وكرسي وقلم ولوح خلقها الله:",
    "options": [
@@ -1466,8 +1998,54 @@
    "sourcePage": 105
   },
   {
-   "id": "a|sec-3|tawhid|any|11#9",
-   "lessonId": "a|sec-3|tawhid|any|11",
+   "id": "a|sec-3|tawhid|any|19#5",
+   "lessonId": "a|sec-3|tawhid|any|19",
+   "format": "mcq",
+   "prompt": "الكاتبون من الملائكة:",
+   "options": [
+    "منهم من يكتب أفعال العباد، ومنهم من يكتب من اللوح المحفوظ في صحف الملائكة لتنفيذها",
+    "هم الكتبة الذين يكتبون أعمال العباد فقط",
+    "هم حملة العرش"
+   ],
+   "answer": "منهم من يكتب أفعال العباد، ومنهم من يكتب من اللوح المحفوظ في صحف الملائكة لتنفيذها",
+   "generated": true,
+   "sourcePage": 104
+  },
+  {
+   "id": "a|sec-3|tawhid|any|19#6",
+   "lessonId": "a|sec-3|tawhid|any|19",
+   "format": "blank",
+   "prompt": "اللوح المحفوظ جسم كتب فيه ______ بإذن الله ما كان وما يكون إلى يوم القيامة.",
+   "answer": "القلم",
+   "generated": true,
+   "sourcePage": 105
+  },
+  {
+   "id": "a|sec-3|tawhid|any|19#7",
+   "lessonId": "a|sec-3|tawhid|any|19",
+   "format": "mcq",
+   "prompt": "الحكمة من خلق هذه الأمور الغيبية من عرش وكرسي وقلم ولوح:",
+   "options": [
+    "خلقها الله لحكم تقصر عقولنا عن إدراكها، وليست لحاجة الله إليها",
+    "خلقها الله لحاجته إليها",
+    "خلقها لتكون آلات يعمل بها الملائكة في الدنيا"
+   ],
+   "answer": "خلقها الله لحكم تقصر عقولنا عن إدراكها، وليست لحاجة الله إليها",
+   "generated": true,
+   "sourcePage": 105
+  },
+  {
+   "id": "a|sec-3|tawhid|any|19#8",
+   "lessonId": "a|sec-3|tawhid|any|19",
+   "format": "blank",
+   "prompt": "العرش جسم عظيم نوراني علوي فوق ______، تحمله ملائكة أربعة في الدنيا وثمانية في الآخرة.",
+   "answer": "العالم",
+   "generated": true,
+   "sourcePage": 104
+  },
+  {
+   "id": "a|sec-3|tawhid|any|20#1",
+   "lessonId": "a|sec-3|tawhid|any|20",
    "format": "mcq",
    "prompt": "أفضل درجات الجنة وأعلاها هي:",
    "options": [
@@ -1480,8 +2058,8 @@
    "sourcePage": 106
   },
   {
-   "id": "a|sec-3|tawhid|any|11#10",
-   "lessonId": "a|sec-3|tawhid|any|11",
+   "id": "a|sec-3|tawhid|any|20#2",
+   "lessonId": "a|sec-3|tawhid|any|20",
    "format": "mcq",
    "prompt": "أعلى دركات النار، وهي لعصاة المؤمنين:",
    "options": [
@@ -1494,8 +2072,8 @@
    "sourcePage": 107
   },
   {
-   "id": "a|sec-3|tawhid|any|11#11",
-   "lessonId": "a|sec-3|tawhid|any|11",
+   "id": "a|sec-3|tawhid|any|20#3",
+   "lessonId": "a|sec-3|tawhid|any|20",
    "format": "mcq",
    "prompt": "ذهب جمهور المسلمين في وجود الجنة والنار إلى أنهما:",
    "options": [
@@ -1508,17 +2086,63 @@
    "sourcePage": 107
   },
   {
-   "id": "a|sec-3|tawhid|any|11#12",
-   "lessonId": "a|sec-3|tawhid|any|11",
+   "id": "a|sec-3|tawhid|any|20#4",
+   "lessonId": "a|sec-3|tawhid|any|20",
    "format": "blank",
-   "prompt": "الخلود في النار خاص ______ ، أما عصاة المؤمنين فإنهم يخرجون منها ويدخلون الجنة فيخلدون فيها.",
+   "prompt": "الخلود في النار خاص ______، أما عصاة المؤمنين فإنهم يخرجون منها ويدخلون الجنة فيخلدون فيها.",
    "answer": "بالكافرين",
    "generated": true,
    "sourcePage": 108
   },
   {
-   "id": "a|sec-3|tawhid|any|12#1",
-   "lessonId": "a|sec-3|tawhid|any|12",
+   "id": "a|sec-3|tawhid|any|20#5",
+   "lessonId": "a|sec-3|tawhid|any|20",
+   "format": "blank",
+   "prompt": "الجنة في اللغة ______، وفي الاصطلاح دار الثواب التي أعدها الله للمؤمنين.",
+   "answer": "البستان",
+   "generated": true,
+   "sourcePage": 106
+  },
+  {
+   "id": "a|sec-3|tawhid|any|20#6",
+   "lessonId": "a|sec-3|tawhid|any|20",
+   "format": "mcq",
+   "prompt": "الصحيح في الجنات:",
+   "options": [
+    "أنها جنة واحدة تتفاوت درجاتها",
+    "أنها أربع جنات فقط",
+    "أنها سبع جنات منفصلة لا يجمعها مقام واحد"
+   ],
+   "answer": "أنها جنة واحدة تتفاوت درجاتها",
+   "generated": true,
+   "sourcePage": 106
+  },
+  {
+   "id": "a|sec-3|tawhid|any|20#7",
+   "lessonId": "a|sec-3|tawhid|any|20",
+   "format": "blank",
+   "prompt": "قالت ______ بفناء الجنة والنار بعد النعيم والعذاب، وشذوا بذلك عن الإجماع.",
+   "answer": "الجهمية",
+   "generated": true,
+   "sourcePage": 109
+  },
+  {
+   "id": "a|sec-3|tawhid|any|20#8",
+   "lessonId": "a|sec-3|tawhid|any|20",
+   "format": "mcq",
+   "prompt": "شبهة المعتزلة في عدم وجود الجنة والنار الآن:",
+   "options": [
+    "أنه لا داعي لوجودهما الآن، وقد ذكر الله أن عرض الجنة كعرض السماء والأرض",
+    "أن الآيات الواردة فيهما أخبار آحاد",
+    "أنهما ستخلقان يوم القيامة"
+   ],
+   "answer": "أنه لا داعي لوجودهما الآن، وقد ذكر الله أن عرض الجنة كعرض السماء والأرض",
+   "generated": true,
+   "sourcePage": 108
+  },
+  {
+   "id": "a|sec-3|tawhid|any|21#1",
+   "lessonId": "a|sec-3|tawhid|any|21",
    "format": "blank",
    "prompt": "من آثار الإيمان بالملائكة أنه يدفع الإنسان إلى ______ بهم في الطاعة والمداومة على عمل الصالحات.",
    "answer": "التشبه",
@@ -1526,8 +2150,8 @@
    "sourcePage": 110
   },
   {
-   "id": "a|sec-3|tawhid|any|12#2",
-   "lessonId": "a|sec-3|tawhid|any|12",
+   "id": "a|sec-3|tawhid|any|21#2",
+   "lessonId": "a|sec-3|tawhid|any|21",
    "format": "blank",
    "prompt": "من آثار الإيمان بالملائكة أنه يدفع المرء إلى ______ من الله تعالى؛ ليقينه بأن الملائكة تتولى كتابة أعماله.",
    "answer": "الاستحياء",
@@ -1535,8 +2159,8 @@
    "sourcePage": 110
   },
   {
-   "id": "a|sec-3|tawhid|any|12#3",
-   "lessonId": "a|sec-3|tawhid|any|12",
+   "id": "a|sec-3|tawhid|any|21#3",
+   "lessonId": "a|sec-3|tawhid|any|21",
    "format": "mcq",
    "prompt": "الإيمان باليوم الآخر يزرع في نفس المسلم نفسياً:",
    "options": [
@@ -1549,8 +2173,63 @@
    "sourcePage": 111
   },
   {
-   "id": "a|sec-3|tawhid|any|12#4",
-   "lessonId": "a|sec-3|tawhid|any|12",
+   "id": "a|sec-3|tawhid|any|21#4",
+   "lessonId": "a|sec-3|tawhid|any|21",
+   "format": "mcq",
+   "prompt": "من آثار الإيمان بالملائكة أنه يوضح:",
+   "options": [
+    "مركز الإنسان الكبير في الكون؛ فالملائكة وهم أشد قوة أمروا بالسجود لآدم عليه السلام",
+    "أن الإنسان أعلى منزلة من الملائكة في كل شيء",
+    "أن الملائكة لا شأن لهم بأمور الدنيا"
+   ],
+   "answer": "مركز الإنسان الكبير في الكون؛ فالملائكة وهم أشد قوة أمروا بالسجود لآدم عليه السلام",
+   "generated": true,
+   "sourcePage": 110
+  },
+  {
+   "id": "a|sec-3|tawhid|any|21#5",
+   "lessonId": "a|sec-3|tawhid|any|21",
+   "format": "blank",
+   "prompt": "من آثار الإيمان بالملائكة استشعار الإنسان بالأنس وعدم ______ أو الاستسلام لليأس.",
+   "answer": "الوحشة",
+   "generated": true,
+   "sourcePage": 110
+  },
+  {
+   "id": "a|sec-3|tawhid|any|21#6",
+   "lessonId": "a|sec-3|tawhid|any|21",
+   "format": "mcq",
+   "prompt": "أثر الإيمان باليوم الآخر فكرياً:",
+   "options": [
+    "يجد المؤمن تفسيراً لكثير من ظواهر الحياة الإنسانية التي لا يدرك معناها إلا به",
+    "يزيد الاهتمام بالدنيا وعمارتها",
+    "يدفع إلى العزلة عن الناس"
+   ],
+   "answer": "يجد المؤمن تفسيراً لكثير من ظواهر الحياة الإنسانية التي لا يدرك معناها إلا به",
+   "generated": true,
+   "sourcePage": 110
+  },
+  {
+   "id": "a|sec-3|tawhid|any|21#7",
+   "lessonId": "a|sec-3|tawhid|any|21",
+   "format": "blank",
+   "prompt": "أثر الإيمان باليوم الآخر نفسياً أنه يزرع في نفس المسلم شعوراً بالرضا و______ والقناعة.",
+   "answer": "الطمأنينة",
+   "generated": true,
+   "sourcePage": 111
+  },
+  {
+   "id": "a|sec-3|tawhid|any|21#8",
+   "lessonId": "a|sec-3|tawhid|any|21",
+   "format": "blank",
+   "prompt": "أثر الإيمان باليوم الآخر خلقياً أنه يعمل على ______ بالقيم الأخلاقية؛ لأن المؤمن يوقن بأن ما يقدمه سيحاسب عليه.",
+   "answer": "الالتزام",
+   "generated": true,
+   "sourcePage": 111
+  },
+  {
+   "id": "a|sec-3|tawhid|any|22#1",
+   "lessonId": "a|sec-3|tawhid|any|22",
    "format": "blank",
    "prompt": "الدين هو ما شرعه الله لعباده من الأحكام، والمراد بحفظه صيانته عن ______ وانتهاك حرمة المحرمات.",
    "answer": "الكفر",
@@ -1558,8 +2237,8 @@
    "sourcePage": 114
   },
   {
-   "id": "a|sec-3|tawhid|any|12#5",
-   "lessonId": "a|sec-3|tawhid|any|12",
+   "id": "a|sec-3|tawhid|any|22#2",
+   "lessonId": "a|sec-3|tawhid|any|22",
    "format": "mcq",
    "prompt": "حفظ النفس شُرع له:",
    "options": [
@@ -1572,8 +2251,8 @@
    "sourcePage": 114
   },
   {
-   "id": "a|sec-3|tawhid|any|12#6",
-   "lessonId": "a|sec-3|tawhid|any|12",
+   "id": "a|sec-3|tawhid|any|22#3",
+   "lessonId": "a|sec-3|tawhid|any|22",
    "format": "mcq",
    "prompt": "حفظ المال شُرع له:",
    "options": [
@@ -1586,8 +2265,8 @@
    "sourcePage": 114
   },
   {
-   "id": "a|sec-3|tawhid|any|12#7",
-   "lessonId": "a|sec-3|tawhid|any|12",
+   "id": "a|sec-3|tawhid|any|22#4",
+   "lessonId": "a|sec-3|tawhid|any|22",
    "format": "blank",
    "prompt": "العقل هو مناط ______، وحفظه شُرع حد شرب الخمر.",
    "answer": "التكليف",
@@ -1595,8 +2274,8 @@
    "sourcePage": 114
   },
   {
-   "id": "a|sec-3|tawhid|any|12#8",
-   "lessonId": "a|sec-3|tawhid|any|12",
+   "id": "a|sec-3|tawhid|any|22#5",
+   "lessonId": "a|sec-3|tawhid|any|22",
    "format": "blank",
    "prompt": "العرض هو موضع المدح والذم من الإنسان، وحفظه شُرع حد ______.",
    "answer": "القذف",
@@ -1604,8 +2283,45 @@
    "sourcePage": 114
   },
   {
-   "id": "a|sec-3|tawhid|any|12#9",
-   "lessonId": "a|sec-3|tawhid|any|12",
+   "id": "a|sec-3|tawhid|any|22#6",
+   "lessonId": "a|sec-3|tawhid|any|22",
+   "format": "mcq",
+   "prompt": "عدد الكليات التي أوجب الشارع حفظها على الراجح:",
+   "options": [
+    "ست: الدين والنفس والمال والنسب والعقل والعرض",
+    "خمس فقط",
+    "سبع"
+   ],
+   "answer": "ست: الدين والنفس والمال والنسب والعقل والعرض",
+   "generated": true,
+   "sourcePage": 114
+  },
+  {
+   "id": "a|sec-3|tawhid|any|22#7",
+   "lessonId": "a|sec-3|tawhid|any|22",
+   "format": "blank",
+   "prompt": "سميت الكليات بهذا الاسم لأنه يتفرع عليها أحكام كثيرة، ولأنها وجبت في كل ______.",
+   "answer": "ملة",
+   "generated": true,
+   "sourcePage": 114
+  },
+  {
+   "id": "a|sec-3|tawhid|any|22#8",
+   "lessonId": "a|sec-3|tawhid|any|22",
+   "format": "mcq",
+   "prompt": "لحفظ الدين شرع:",
+   "options": [
+    "القتال",
+    "القصاص",
+    "حد السرقة"
+   ],
+   "answer": "القتال",
+   "generated": true,
+   "sourcePage": 114
+  },
+  {
+   "id": "a|sec-3|tawhid|any|23#1",
+   "lessonId": "a|sec-3|tawhid|any|23",
    "format": "blank",
    "prompt": "المعلوم من الدين بالضرورة هو ما يعلمه ______ المسلمين وعوامهم، وذلك كوجوب الصلاة وحرمة الزنا.",
    "answer": "خواص",
@@ -1613,8 +2329,8 @@
    "sourcePage": 115
   },
   {
-   "id": "a|sec-3|tawhid|any|12#10",
-   "lessonId": "a|sec-3|tawhid|any|12",
+   "id": "a|sec-3|tawhid|any|23#2",
+   "lessonId": "a|sec-3|tawhid|any|23",
    "format": "mcq",
    "prompt": "حكم من أنكر المعلوم من الدين بالضرورة:",
    "options": [
@@ -1627,8 +2343,72 @@
    "sourcePage": 115
   },
   {
-   "id": "a|sec-3|tawhid|any|12#11",
-   "lessonId": "a|sec-3|tawhid|any|12",
+   "id": "a|sec-3|tawhid|any|23#3",
+   "lessonId": "a|sec-3|tawhid|any|23",
+   "format": "blank",
+   "prompt": "المعلوم من الدين بالضرورة هو ما يعلمه خواص المسلمين وعوامهم، وذلك كوجوب ______ وحرمة الزنا.",
+   "answer": "الصلاة",
+   "generated": true,
+   "sourcePage": 115
+  },
+  {
+   "id": "a|sec-3|tawhid|any|23#4",
+   "lessonId": "a|sec-3|tawhid|any|23",
+   "format": "mcq",
+   "prompt": "الراجح فيمن أنكر شيئاً أُجمع عليه إجماعاً قطعياً:",
+   "options": [
+    "لا يكفر إلا إذا كان معلوماً من الدين بالضرورة",
+    "يكفر مطلقاً بمجرد إنكار المجمع عليه",
+    "لا يكفر بحال"
+   ],
+   "answer": "لا يكفر إلا إذا كان معلوماً من الدين بالضرورة",
+   "generated": true,
+   "sourcePage": 115
+  },
+  {
+   "id": "a|sec-3|tawhid|any|23#5",
+   "lessonId": "a|sec-3|tawhid|any|23",
+   "format": "blank",
+   "prompt": "حكم منكر المعلوم من الدين بالضرورة كافر؛ لأن جحده مستلزم لتكذيب ______، وذلك بعد إقامة الحجة عليه.",
+   "answer": "النبي",
+   "generated": true,
+   "sourcePage": 115
+  },
+  {
+   "id": "a|sec-3|tawhid|any|23#6",
+   "lessonId": "a|sec-3|tawhid|any|23",
+   "format": "mcq",
+   "prompt": "اعتقاد إباحة محرم معلوم من الدين بالضرورة يشمل:",
+   "options": [
+    "الكبائر والصغائر كالكذب",
+    "الكبائر فقط دون الصغائر",
+    "ما حرم لعينه فقط دون ما حرم لعارض"
+   ],
+   "answer": "الكبائر والصغائر كالكذب",
+   "generated": true,
+   "sourcePage": 115
+  },
+  {
+   "id": "a|sec-3|tawhid|any|23#7",
+   "lessonId": "a|sec-3|tawhid|any|23",
+   "format": "blank",
+   "prompt": "صوم يوم العيد محرم لعارض، وهو ______ عن ضيافة الله تعالى.",
+   "answer": "الإعراض",
+   "generated": true,
+   "sourcePage": 115
+  },
+  {
+   "id": "a|sec-3|tawhid|any|23#8",
+   "lessonId": "a|sec-3|tawhid|any|23",
+   "format": "blank",
+   "prompt": "المعوَّل عليه في تكفير منكر المجمع عليه هو المعلوم من الدين بالضرورة، وليس شيئاً ______.",
+   "answer": "آخر",
+   "generated": true,
+   "sourcePage": 115
+  },
+  {
+   "id": "a|sec-3|tawhid|any|24#1",
+   "lessonId": "a|sec-3|tawhid|any|24",
    "format": "blank",
    "prompt": "الإمامة هي رئاسة عامة في ______ والدنيا.",
    "answer": "الدين",
@@ -1636,8 +2416,8 @@
    "sourcePage": 117
   },
   {
-   "id": "a|sec-3|tawhid|any|12#12",
-   "lessonId": "a|sec-3|tawhid|any|12",
+   "id": "a|sec-3|tawhid|any|24#2",
+   "lessonId": "a|sec-3|tawhid|any|24",
    "format": "mcq",
    "prompt": "حكم تنصيب إمام عدل عند عدم النص من الله أو رسوله على شخص معين:",
    "options": [
@@ -1650,8 +2430,8 @@
    "sourcePage": 117
   },
   {
-   "id": "a|sec-3|tawhid|any|12#13",
-   "lessonId": "a|sec-3|tawhid|any|12",
+   "id": "a|sec-3|tawhid|any|24#3",
+   "lessonId": "a|sec-3|tawhid|any|24",
    "format": "mcq",
    "prompt": "شروط الإمام المذكورة في الدرس هي:",
    "options": [
@@ -1664,8 +2444,8 @@
    "sourcePage": 118
   },
   {
-   "id": "a|sec-3|tawhid|any|12#14",
-   "lessonId": "a|sec-3|tawhid|any|12",
+   "id": "a|sec-3|tawhid|any|24#4",
+   "lessonId": "a|sec-3|tawhid|any|24",
    "format": "blank",
    "prompt": "الذي يوجب خلع الإمام كفره، أو أمره بكفر، أو أن يوجد منه ما يوجب ______ أحوال المسلمين.",
    "answer": "اختلال",
@@ -1673,8 +2453,59 @@
    "sourcePage": 118
   },
   {
-   "id": "a|sec-3|tawhid|any|13#1",
-   "lessonId": "a|sec-3|tawhid|any|13",
+   "id": "a|sec-3|tawhid|any|24#5",
+   "lessonId": "a|sec-3|tawhid|any|24",
+   "format": "mcq",
+   "prompt": "المبادئ الثلاثة التي يقوم عليها الحكم في الإسلام:",
+   "options": [
+    "العدل، والشورى، والطاعة لأولي الأمر فيما أحب المؤمن أو كره إلا في معصية",
+    "العدل، والمساواة، والحرية",
+    "الشورى، والجماعة، والاجتهاد"
+   ],
+   "answer": "العدل، والشورى، والطاعة لأولي الأمر فيما أحب المؤمن أو كره إلا في معصية",
+   "generated": true,
+   "sourcePage": 116
+  },
+  {
+   "id": "a|sec-3|tawhid|any|24#6",
+   "lessonId": "a|sec-3|tawhid|any|24",
+   "format": "blank",
+   "prompt": "الإمامة من المصالح العامة، وليس الإيمان بها من ______ الدين كما تزعم الشيعة.",
+   "answer": "أركان",
+   "generated": true,
+   "sourcePage": 117
+  },
+  {
+   "id": "a|sec-3|tawhid|any|24#7",
+   "lessonId": "a|sec-3|tawhid|any|24",
+   "format": "mcq",
+   "prompt": "من الوجوه الدالة على وجوب نصب الإمام:",
+   "options": [
+    "أن الشارع أمر بإقامة الحدود وسد الثغور وتجهيز الجيوش، وهذا لا يتم إلا بإمام يرجعون إليه",
+    "أن العقل يوجبه ابتداء دون الشرع",
+    "أن الصحابة سموه خليفة رسول الله"
+   ],
+   "answer": "أن الشارع أمر بإقامة الحدود وسد الثغور وتجهيز الجيوش، وهذا لا يتم إلا بإمام يرجعون إليه",
+   "generated": true,
+   "sourcePage": 117
+  },
+  {
+   "id": "a|sec-3|tawhid|any|24#8",
+   "lessonId": "a|sec-3|tawhid|any|24",
+   "format": "mcq",
+   "prompt": "سبب ذكر علماء التوحيد الإمامة في كتبهم:",
+   "options": [
+    "لبيان حكمها والرد على من جعلها من أصول الدين كالرافضة",
+    "لأنها من أركان الإيمان",
+    "لأنها من مباحث الإلهيات"
+   ],
+   "answer": "لبيان حكمها والرد على من جعلها من أصول الدين كالرافضة",
+   "generated": true,
+   "sourcePage": 117
+  },
+  {
+   "id": "a|sec-3|tawhid|any|25#1",
+   "lessonId": "a|sec-3|tawhid|any|25",
    "format": "blank",
    "prompt": "المعروف هو ما عرّف الشرع خيره، وطلبه على سبيل الندب أو ______.",
    "answer": "الوجوب",
@@ -1682,8 +2513,8 @@
    "sourcePage": 121
   },
   {
-   "id": "a|sec-3|tawhid|any|13#2",
-   "lessonId": "a|sec-3|tawhid|any|13",
+   "id": "a|sec-3|tawhid|any|25#2",
+   "lessonId": "a|sec-3|tawhid|any|25",
    "format": "blank",
    "prompt": "المنكر هو ما أنكره الشرع، ونهى عن فعله على سبيل الكراهة أو ______.",
    "answer": "التحريم",
@@ -1691,8 +2522,8 @@
    "sourcePage": 121
   },
   {
-   "id": "a|sec-3|tawhid|any|13#3",
-   "lessonId": "a|sec-3|tawhid|any|13",
+   "id": "a|sec-3|tawhid|any|25#3",
+   "lessonId": "a|sec-3|tawhid|any|25",
    "format": "mcq",
    "prompt": "مراتب إنكار المنكر ثلاث، أفضلها:",
    "options": [
@@ -1705,8 +2536,8 @@
    "sourcePage": 121
   },
   {
-   "id": "a|sec-3|tawhid|any|13#4",
-   "lessonId": "a|sec-3|tawhid|any|13",
+   "id": "a|sec-3|tawhid|any|25#4",
+   "lessonId": "a|sec-3|tawhid|any|25",
    "format": "mcq",
    "prompt": "من شروط الأمر بالمعروف والنهي عن المنكر:",
    "options": [
@@ -1719,8 +2550,8 @@
    "sourcePage": 122
   },
   {
-   "id": "a|sec-3|tawhid|any|13#5",
-   "lessonId": "a|sec-3|tawhid|any|13",
+   "id": "a|sec-3|tawhid|any|25#5",
+   "lessonId": "a|sec-3|tawhid|any|25",
    "format": "blank",
    "prompt": "الأمر بالواجب والنهي عن الحرام واجب وجوباً ______، والبعض قال عينياً.",
    "answer": "كفائياً",
@@ -1728,8 +2559,8 @@
    "sourcePage": 122
   },
   {
-   "id": "a|sec-3|tawhid|any|13#6",
-   "lessonId": "a|sec-3|tawhid|any|13",
+   "id": "a|sec-3|tawhid|any|25#6",
+   "lessonId": "a|sec-3|tawhid|any|25",
    "format": "blank",
    "prompt": "النميمة هي نقل كلام الناس بعضهم إلى بعض على وجه ______ بينهم.",
    "answer": "الإفساد",
@@ -1737,8 +2568,8 @@
    "sourcePage": 122
   },
   {
-   "id": "a|sec-3|tawhid|any|13#7",
-   "lessonId": "a|sec-3|tawhid|any|13",
+   "id": "a|sec-3|tawhid|any|25#7",
+   "lessonId": "a|sec-3|tawhid|any|25",
    "format": "mcq",
    "prompt": "الغيبة هي:",
    "options": [
@@ -1751,8 +2582,8 @@
    "sourcePage": 123
   },
   {
-   "id": "a|sec-3|tawhid|any|13#8",
-   "lessonId": "a|sec-3|tawhid|any|13",
+   "id": "a|sec-3|tawhid|any|25#8",
+   "lessonId": "a|sec-3|tawhid|any|25",
    "format": "blank",
    "prompt": "قال صلى الله عليه وسلم: «إن كان فيه فقد اغتبته، وإن لم يكن فيه فقد ______».",
    "answer": "بهتّه",
@@ -1760,8 +2591,8 @@
    "sourcePage": 123
   },
   {
-   "id": "a|sec-3|tawhid|any|13#9",
-   "lessonId": "a|sec-3|tawhid|any|13",
+   "id": "a|sec-3|tawhid|any|25#9",
+   "lessonId": "a|sec-3|tawhid|any|25",
    "format": "mcq",
    "prompt": "العجب هو:",
    "options": [
@@ -1774,8 +2605,8 @@
    "sourcePage": 123
   },
   {
-   "id": "a|sec-3|tawhid|any|13#10",
-   "lessonId": "a|sec-3|tawhid|any|13",
+   "id": "a|sec-3|tawhid|any|25#10",
+   "lessonId": "a|sec-3|tawhid|any|25",
    "format": "mcq",
    "prompt": "الكبر هو:",
    "options": [
@@ -1788,8 +2619,8 @@
    "sourcePage": 124
   },
   {
-   "id": "a|sec-3|tawhid|any|13#11",
-   "lessonId": "a|sec-3|tawhid|any|13",
+   "id": "a|sec-3|tawhid|any|25#11",
+   "lessonId": "a|sec-3|tawhid|any|25",
    "format": "mcq",
    "prompt": "الحسد هو تمني زوال النعمة عن الغير، أما إذا تمنى أن يكون له مثلها:",
    "options": [
@@ -1802,8 +2633,8 @@
    "sourcePage": 124
   },
   {
-   "id": "a|sec-3|tawhid|any|13#12",
-   "lessonId": "a|sec-3|tawhid|any|13",
+   "id": "a|sec-3|tawhid|any|25#12",
+   "lessonId": "a|sec-3|tawhid|any|25",
    "format": "blank",
    "prompt": "دواء الحسد معرفة الإنسان ______ المترتب عليه.",
    "answer": "بالوعيد",
@@ -1811,8 +2642,8 @@
    "sourcePage": 124
   },
   {
-   "id": "a|sec-3|tawhid|any|13#13",
-   "lessonId": "a|sec-3|tawhid|any|13",
+   "id": "a|sec-3|tawhid|any|26#1",
+   "lessonId": "a|sec-3|tawhid|any|26",
    "format": "blank",
    "prompt": "الرجاء هو تعلق القلب بمرغوب فيه مع الأخذ في ______، وإلا فهو طمع مذموم.",
    "answer": "الأسباب",
@@ -1820,8 +2651,8 @@
    "sourcePage": 125
   },
   {
-   "id": "a|sec-3|tawhid|any|13#14",
-   "lessonId": "a|sec-3|tawhid|any|13",
+   "id": "a|sec-3|tawhid|any|26#2",
+   "lessonId": "a|sec-3|tawhid|any|26",
    "format": "blank",
    "prompt": "الإخلاص هو قصد الله بالعبادة ______، وهو واجب عيني على كل مكلف في جميع الطاعات.",
    "answer": "وحده",
@@ -1829,8 +2660,8 @@
    "sourcePage": 125
   },
   {
-   "id": "a|sec-3|tawhid|any|13#15",
-   "lessonId": "a|sec-3|tawhid|any|13",
+   "id": "a|sec-3|tawhid|any|26#3",
+   "lessonId": "a|sec-3|tawhid|any|26",
    "format": "mcq",
    "prompt": "الرياء هو:",
    "options": [
@@ -1843,8 +2674,8 @@
    "sourcePage": 126
   },
   {
-   "id": "a|sec-3|tawhid|any|13#16",
-   "lessonId": "a|sec-3|tawhid|any|13",
+   "id": "a|sec-3|tawhid|any|26#4",
+   "lessonId": "a|sec-3|tawhid|any|26",
    "format": "mcq",
    "prompt": "كل من الرياء والتسميع:",
    "options": [
@@ -1855,12 +2686,67 @@
    "answer": "مبطل للثواب مع صحة العمل",
    "generated": true,
    "sourcePage": 126
+  },
+  {
+   "id": "a|sec-3|tawhid|any|26#5",
+   "lessonId": "a|sec-3|tawhid|any|26",
+   "format": "blank",
+   "prompt": "من الأمور المعينة على الإخلاص ______.",
+   "answer": "الخلوة",
+   "generated": true,
+   "sourcePage": 125
+  },
+  {
+   "id": "a|sec-3|tawhid|any|26#6",
+   "lessonId": "a|sec-3|tawhid|any|26",
+   "format": "mcq",
+   "prompt": "التسميع:",
+   "options": [
+    "أن يعمل العمل وحده ثم يخبر به الناس لأجل تعظيمهم له",
+    "أن يعمل العمل رياءً للناس",
+    "أن يترك العمل مخافة الرياء"
+   ],
+   "answer": "أن يعمل العمل وحده ثم يخبر به الناس لأجل تعظيمهم له",
+   "generated": true,
+   "sourcePage": 126
+  },
+  {
+   "id": "a|sec-3|tawhid|any|26#7",
+   "lessonId": "a|sec-3|tawhid|any|26",
+   "format": "blank",
+   "prompt": "الرجيم هو الشيطان ______، أي المطرود من رحمة الله أو الراجم للناس بوسوسته.",
+   "answer": "المرجوم",
+   "generated": true,
+   "sourcePage": 126
+  },
+  {
+   "id": "a|sec-3|tawhid|any|26#8",
+   "lessonId": "a|sec-3|tawhid|any|26",
+   "format": "mcq",
+   "prompt": "المراد بالنفس في قول الناظم: (ثم في الخلاص من الرجيم ثم نفسي والهوى):",
+   "options": [
+    "النفس الأمارة بالسوء التي تأمر بالسوء ولا تأمر بالخير",
+    "النفس المطمئنة",
+    "الروح التي بين جنبي الإنسان"
+   ],
+   "answer": "النفس الأمارة بالسوء التي تأمر بالسوء ولا تأمر بالخير",
+   "generated": true,
+   "sourcePage": 126
+  },
+  {
+   "id": "a|sec-3|tawhid|any|26#9",
+   "lessonId": "a|sec-3|tawhid|any|26",
+   "format": "blank",
+   "prompt": "الهوى ميل النفس إلى مرغوبها، ويستعمل غالباً في ميل النفس عن ______.",
+   "answer": "الحق",
+   "generated": true,
+   "sourcePage": 126
   }
  ],
  "perLesson": [
   {
    "lessonId": "a|sec-3|tawhid|any|0",
-   "title": "أهداف مقرر الصف الثالث الثانوي",
+   "title": "مقدمة الكتاب وأهداف المقرر والسمعيات",
    "count": 9
   },
   {
@@ -1876,60 +2762,125 @@
   {
    "lessonId": "a|sec-3|tawhid|any|3",
    "title": "(٣) الموت",
-   "count": 10
+   "count": 8
   },
   {
    "lessonId": "a|sec-3|tawhid|any|4",
-   "title": "النفخ في الصور",
-   "count": 11
+   "title": "(٤) أجل المقتول",
+   "count": 9
   },
   {
    "lessonId": "a|sec-3|tawhid|any|5",
+   "title": "النفخ في الصور",
+   "count": 9
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|6",
+   "title": "(٥) الروح",
+   "count": 9
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|7",
    "title": "(٦) سؤال القبر ونعيمه وعذابه",
    "count": 11
   },
   {
-   "lessonId": "a|sec-3|tawhid|any|6",
+   "lessonId": "a|sec-3|tawhid|any|8",
    "title": "(٧) البعث والحساب",
    "count": 14
   },
   {
-   "lessonId": "a|sec-3|tawhid|any|7",
-   "title": "(٨) اليوم الآخر",
-   "count": 11
-  },
-  {
-   "lessonId": "a|sec-3|tawhid|any|8",
-   "title": "(١٠) الحسنات والسيئات",
-   "count": 13
-  },
-  {
    "lessonId": "a|sec-3|tawhid|any|9",
-   "title": "(١٢) الذنوب كبائر وصغائر",
-   "count": 13
+   "title": "(٨) اليوم الآخر",
+   "count": 9
   },
   {
    "lessonId": "a|sec-3|tawhid|any|10",
-   "title": "(١٤) صحائف الأعمال",
-   "count": 12
+   "title": "(٩) الشفاعة",
+   "count": 9
   },
   {
    "lessonId": "a|sec-3|tawhid|any|11",
-   "title": "(١٧) الحوض",
-   "count": 12
+   "title": "(١٠) الحسنات والسيئات",
+   "count": 9
   },
   {
    "lessonId": "a|sec-3|tawhid|any|12",
-   "title": "الآثار المترتبة على الإيمان بالسمعيات",
-   "count": 14
+   "title": "(١١) التوبة",
+   "count": 9
   },
   {
    "lessonId": "a|sec-3|tawhid|any|13",
-   "title": "(٢٣) الأمر بالمعروف والنهي عن المنكر",
-   "count": 16
+   "title": "(١٢) الذنوب كبائر وصغائر",
+   "count": 9
   },
   {
    "lessonId": "a|sec-3|tawhid|any|14",
+   "title": "(١٣) حكم مرتكب الكبيرة",
+   "count": 8
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|15",
+   "title": "(١٤) صحائف الأعمال",
+   "count": 8
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|16",
+   "title": "(١٥) الوزن والميزان",
+   "count": 8
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|17",
+   "title": "(١٦) الصراط",
+   "count": 8
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|18",
+   "title": "(١٧) الحوض",
+   "count": 8
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|19",
+   "title": "(١٨) الإيمان بالعرش والكرسي والقلم واللوح المحفوظ",
+   "count": 8
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|20",
+   "title": "(١٩) الجنة والنار",
+   "count": 8
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|21",
+   "title": "الآثار المترتبة على الإيمان بالسمعيات",
+   "count": 8
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|22",
+   "title": "(٢٠) الكليات الخمس التي أوجب الشرع حفظها",
+   "count": 8
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|23",
+   "title": "(٢١) المعلوم من الدين بالضرورة",
+   "count": 8
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|24",
+   "title": "(٢٢) الإمامة",
+   "count": 8
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|25",
+   "title": "(٢٣) الأمر بالمعروف والنهي عن المنكر",
+   "count": 12
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|26",
+   "title": "خاتمة المنظومة المباركة",
+   "count": 9
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|27",
    "title": "جدول متابعة الطالب",
    "count": 0
   }
@@ -1937,93 +2888,173 @@
  "lessons": [
   {
    "lessonId": "a|sec-3|tawhid|any|0",
-   "title": "أهداف مقرر الصف الثالث الثانوي",
+   "title": "مقدمة الكتاب وأهداف المقرر والسمعيات",
    "printedPage": 3,
-   "pageTo": 10
+   "pageTo": 11
   },
   {
    "lessonId": "a|sec-3|tawhid|any|1",
    "title": "(١) الملائكة",
-   "printedPage": 11,
-   "pageTo": 18
+   "printedPage": 12,
+   "pageTo": 20
   },
   {
    "lessonId": "a|sec-3|tawhid|any|2",
    "title": "(٢) الجن والشياطين",
-   "printedPage": 19,
+   "printedPage": 21,
    "pageTo": 26
   },
   {
    "lessonId": "a|sec-3|tawhid|any|3",
    "title": "(٣) الموت",
    "printedPage": 27,
-   "pageTo": 34
+   "pageTo": 28
   },
   {
    "lessonId": "a|sec-3|tawhid|any|4",
-   "title": "النفخ في الصور",
-   "printedPage": 35,
-   "pageTo": 42
+   "title": "(٤) أجل المقتول",
+   "printedPage": 29,
+   "pageTo": 34
   },
   {
    "lessonId": "a|sec-3|tawhid|any|5",
-   "title": "(٦) سؤال القبر ونعيمه وعذابه",
-   "printedPage": 43,
-   "pageTo": 50
+   "title": "النفخ في الصور",
+   "printedPage": 35,
+   "pageTo": 39
   },
   {
    "lessonId": "a|sec-3|tawhid|any|6",
-   "title": "(٧) البعث والحساب",
-   "printedPage": 51,
-   "pageTo": 59
+   "title": "(٥) الروح",
+   "printedPage": 40,
+   "pageTo": 43
   },
   {
    "lessonId": "a|sec-3|tawhid|any|7",
-   "title": "(٨) اليوم الآخر",
-   "printedPage": 60,
-   "pageTo": 70
+   "title": "(٦) سؤال القبر ونعيمه وعذابه",
+   "printedPage": 44,
+   "pageTo": 51
   },
   {
    "lessonId": "a|sec-3|tawhid|any|8",
-   "title": "(١٠) الحسنات والسيئات",
-   "printedPage": 71,
-   "pageTo": 80
+   "title": "(٧) البعث والحساب",
+   "printedPage": 52,
+   "pageTo": 61
   },
   {
    "lessonId": "a|sec-3|tawhid|any|9",
-   "title": "(١٢) الذنوب كبائر وصغائر",
-   "printedPage": 81,
-   "pageTo": 88
+   "title": "(٨) اليوم الآخر",
+   "printedPage": 62,
+   "pageTo": 65
   },
   {
    "lessonId": "a|sec-3|tawhid|any|10",
-   "title": "(١٤) صحائف الأعمال",
-   "printedPage": 89,
-   "pageTo": 98
+   "title": "(٩) الشفاعة",
+   "printedPage": 66,
+   "pageTo": 72
   },
   {
    "lessonId": "a|sec-3|tawhid|any|11",
-   "title": "(١٧) الحوض",
-   "printedPage": 99,
-   "pageTo": 109
+   "title": "(١٠) الحسنات والسيئات",
+   "printedPage": 73,
+   "pageTo": 74
   },
   {
    "lessonId": "a|sec-3|tawhid|any|12",
-   "title": "الآثار المترتبة على الإيمان بالسمعيات",
-   "printedPage": 110,
-   "pageTo": 118
+   "title": "(١١) التوبة",
+   "printedPage": 75,
+   "pageTo": 82
   },
   {
    "lessonId": "a|sec-3|tawhid|any|13",
-   "title": "(٢٣) الأمر بالمعروف والنهي عن المنكر",
-   "printedPage": 119,
-   "pageTo": 126
+   "title": "(١٢) الذنوب كبائر وصغائر",
+   "printedPage": 83,
+   "pageTo": 85
   },
   {
    "lessonId": "a|sec-3|tawhid|any|14",
+   "title": "(١٣) حكم مرتكب الكبيرة",
+   "printedPage": 86,
+   "pageTo": 89
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|15",
+   "title": "(١٤) صحائف الأعمال",
+   "printedPage": 90,
+   "pageTo": 92
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|16",
+   "title": "(١٥) الوزن والميزان",
+   "printedPage": 93,
+   "pageTo": 95
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|17",
+   "title": "(١٦) الصراط",
+   "printedPage": 96,
+   "pageTo": 98
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|18",
+   "title": "(١٧) الحوض",
+   "printedPage": 99,
+   "pageTo": 103
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|19",
+   "title": "(١٨) الإيمان بالعرش والكرسي والقلم واللوح المحفوظ",
+   "printedPage": 104,
+   "pageTo": 105
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|20",
+   "title": "(١٩) الجنة والنار",
+   "printedPage": 106,
+   "pageTo": 109
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|21",
+   "title": "الآثار المترتبة على الإيمان بالسمعيات",
+   "printedPage": 110,
+   "pageTo": 113
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|22",
+   "title": "(٢٠) الكليات الخمس التي أوجب الشرع حفظها",
+   "printedPage": 114,
+   "pageTo": 114
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|23",
+   "title": "(٢١) المعلوم من الدين بالضرورة",
+   "printedPage": 115,
+   "pageTo": 115
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|24",
+   "title": "(٢٢) الإمامة",
+   "printedPage": 116,
+   "pageTo": 120
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|25",
+   "title": "(٢٣) الأمر بالمعروف والنهي عن المنكر",
+   "printedPage": 121,
+   "pageTo": 124
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|26",
+   "title": "خاتمة المنظومة المباركة",
+   "printedPage": 125,
+   "pageTo": 129
+  },
+  {
+   "lessonId": "a|sec-3|tawhid|any|27",
    "title": "جدول متابعة الطالب",
-   "printedPage": 127,
+   "printedPage": 130,
    "pageTo": 133
   }
- ]
+ ],
+ "sourceNoteAr": "ملاحظة على المصدر: الطبقة النصية لهذا الكتاب مشوَّشة (تنعكس الحروف: الحمد -> احلمد، على -> عىل، الله -> اهلل، المال -> املال). الأسئلة كُتبت بعربية صحيحة يدوياً بعد قراءة الدرس، ولم تُنسخ من الطبقة النصية. قياس التلف: 4 من 10 كلمات شائعة رجعت مشوَّشة. وقُرئت الطبقة النصية للكتاب كله بالـ OCR بمحرك tesseract بنموذج tessdata_best على دقة 300 dpi لضبط المتن. مقابلة فهرس الكتاب: قوبلت قائمة الموضوعات المطبوعة في آخر الملف (صفحات الملف 134-137) بقائمة دروس دليل المنهج، فتبين أن الدليل أسقط أقساماً كثيرة (الدليل 15 درساً، وفهرس الكتاب 23 قسماً مرقماً زيادة على النفخ في الصور والآثار المترتبة على الإيمان بالسمعيات وخاتمة المنظومة)، فأُعيد تقطيع البنك إلى 28 درساً حسب فهرس الكتاب نفسه. ترقيم الصفحات المطبوعة في هذا الجزء متصل من 3 إلى 133 بلا انقطاع ولا إعادة بدء، والإزاحة واحدة: رقم الصفحة المطبوعة = رقم صفحة الملف (إزاحة صفر)، وقد تُحقق من ذلك بمقابلة عنوان كل قسم من الفهرس مع الصفحة التي ورد فيها في بداية الكتاب (السمعيات ص8) ووسطه (البعث والحساب ص52) وآخره (خاتمة المنظومة ص125، جدول متابعة الطالب ص130). وحُفظت كل أسئلة البنك السابق (168 سؤالاً) ونُقلت إلى الدروس الجديدة بحسب الصفحة المطبوعة لكل سؤال، وأُضيفت أسئلة للأقسام التي كانت رقيقة. جدول متابعة الطالب (ص130-133) وصفحة رمز QR بلا أسئلة وتمت أيضًا قراءة رقم الصفحة المطبوع في تذييل الصفحة بالعين لا بالبرنامج عند بداية الكتاب ووسطه وآخره (ص8 وص60 وص125)، فطابقت أرقام التذييل أرقام صفحات الملف، فالكتاب على إزاحة واحدة = صفر، ولم يُعتمد على أداة find_offset التلقائية.",
+ "sourceNoteEn": "Source note: this book's text layer is scrambled (letters are reordered: الحمد renders as احلمد, على as عىل, الله as اهلل). The questions were written in correct Arabic by hand after reading each lesson; none were copied from the text layer. Damaged-form test: 4 of 10 common words came back damaged. The whole book was also read with tesseract OCR using tessdata_best at 300 dpi to check the body text. Contents-page comparison: the printed table of contents at the end of the file (PDF pages 134-137) was compared with the curriculum manifest's lesson list. The manifest dropped many sections (15 manifest lessons against 23 numbered sections in the book, plus النفخ في الصور, الآثار المترتبة على الإيمان بالسمعيات and خاتمة المنظومة), so the bank was re-cut into 28 lessons following the book's own contents page. Printed page numbering in this part runs continuously from 3 to 133 with no restart, and there is a single offset: printed page = PDF page (offset 0), checked by matching each contents entry against the page its heading actually appears on at the start (السمعيات p8), the middle (البعث والحساب p52) and the end (خاتمة المنظومة p125, جدول متابعة الطالب p130). All 168 questions of the earlier bank were kept and re-mapped to the new lessons by their printed sourcePage, and questions were authored for the sections that came out thin. جدول متابعة الطالب (p130-133) and the QR page carry no questions The printed footer number was also read by hand (not by the automatic finder) at the start, middle and end of the book (p8, p60, p125); each footer printed its own page number, so the book sits on a single offset of 0 and find_offset was not relied on."
 }

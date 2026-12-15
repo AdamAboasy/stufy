@@ -15,6 +15,7 @@ import a_sec_3_fiqh_hanafi_any from './a_sec-3_fiqh-hanafi_any.json';
 import a_sec_3_fiqh_maliki_any from './a_sec-3_fiqh-maliki_any.json';
 import a_sec_3_fiqh_shafii_any from './a_sec-3_fiqh-shafii_any.json';
 import a_sec_3_hadith_any from './a_sec-3_hadith_any.json';
+import a_sec_3_mirath_any from './a_sec-3_mirath_any.json';
 import a_sec_3_tarikh_adab_any from './a_sec-3_tarikh-adab_any.json';
 import a_sec_3_tawhid_any from './a_sec-3_tawhid_any.json';
 import b_sec_2_arabic_any from './b_sec-2_arabic_any.json';
@@ -70,6 +71,7 @@ const BANKS: Record<string, QuestionBank> = {
   'a|sec-3|fiqh-maliki|any': a_sec_3_fiqh_maliki_any as QuestionBank,
   'a|sec-3|fiqh-shafii|any': a_sec_3_fiqh_shafii_any as QuestionBank,
   'a|sec-3|hadith|any': a_sec_3_hadith_any as QuestionBank,
+  'a|sec-3|mirath|any': a_sec_3_mirath_any as QuestionBank,
   'a|sec-3|tarikh-adab|any': a_sec_3_tarikh_adab_any as QuestionBank,
   'a|sec-3|tawhid|any': a_sec_3_tawhid_any as QuestionBank,
   'b|sec-2|arabic|any': b_sec_2_arabic_any as QuestionBank,
