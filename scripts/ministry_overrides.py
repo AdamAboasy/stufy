@@ -91,6 +91,19 @@ def apply(out, rules=None):
                 row[2] = r['to']
             stats['paged'] += 1
 
+    for rule in rules.get('lessonRows', []):
+        rec = out.get(rule['book'])
+        if not rec:
+            continue
+        chs = rec['chapters']
+        for grp in rule.get('chapters', []):
+            idx = grp['index']
+            if idx >= len(chs):
+                continue
+            for row in grp['rows']:
+                chs[idx]['l'].append(list(row))
+                stats['paged'] += 1
+
     for rule in rules.get('pageFixes', []):
         for ch, row in lessons(rule['book']):
             if (row[0] or '').strip() == rule.get('title', '').strip():

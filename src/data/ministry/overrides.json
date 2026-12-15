@@ -738,6 +738,11 @@
    "book": "*",
    "issue": "inconsistent-blocks",
    "note": "بلوكات التدريبات مش متسقة جوه نفس الكتاب: دروس MCQ و✓/✗ ودروس مقالي بالكامل. أي builder بيفترض نمط واحد هيضيع أسئلة."
+  },
+  {
+   "book": "g|sec-1|english|any",
+   "issue": "manifest-incomplete",
+   "note": "كل الفصول الثمانية في المانيفست بدون أي سطور دروس. الـ32 درس اتنقلوا من قراءة الكتاب (sidecar) واتضافوا بـlessonRows. 482 سؤال مطبوع من الكتاب."
   }
  ],
  "partFiles": {
@@ -990,6 +995,214 @@
      "title": "الموضوع الأول: الهجرة إلى المدينة وأسبابها",
      "from": 164,
      "to": 172
+    }
+   ]
+  }
+ ],
+ "lessonRows": [
+  {
+   "book": "g|sec-1|english|any",
+   "reason": "المانيفست فيه 8 فصول بدون أي سطر دروس. الـ32 درس هنا من قراءة الكتاب صفحة بصفحة (sidecar الوكيل).",
+   "chapters": [
+    {
+     "index": 0,
+     "rows": [
+      [
+       "Unit 1: Egypt's Heritage – Lesson 1: Pride in Our Beloved Egypt",
+       12,
+       14
+      ],
+      [
+       "Unit 1: Egypt's Heritage – Lesson 2: Moments That Shaped Us",
+       15,
+       16
+      ],
+      [
+       "Unit 1: Egypt's Heritage – Lesson 3: Now Starts Long Ago",
+       17,
+       18
+      ],
+      [
+       "Unit 1: Egypt's Heritage – Lesson 4: Where Pride Begins",
+       19,
+       21
+      ],
+      [
+       "Unit 1: Egypt's Heritage – Lesson 5: An Essay about Technology",
+       22,
+       23
+      ]
+     ]
+    },
+    {
+     "index": 1,
+     "rows": [
+      [
+       "Unit 2: Hands Help, Hearts Care – Lesson 1: The Warm Bread",
+       25,
+       27
+      ],
+      [
+       "Unit 2: Hands Help, Hearts Care – Lesson 2: Planting Trees, Growing Myself",
+       28,
+       29
+      ],
+      [
+       "Unit 2: Hands Help, Hearts Care – Lesson 3: Voluntary Work",
+       30,
+       31
+      ],
+      [
+       "Unit 2: Hands Help, Hearts Care – Lesson 4: Serving the Community in Times of Danger",
+       32,
+       33
+      ],
+      [
+       "Unit 2: Hands Help, Hearts Care – Lesson 5: Show, Don't Just Tell",
+       34,
+       35
+      ]
+     ]
+    },
+    {
+     "index": 2,
+     "rows": [
+      [
+       "Unit 3: Truth Vs. Lies – Lesson 1: When Appearances Lie",
+       37,
+       39
+      ],
+      [
+       "Unit 3: Truth Vs. Lies – Lesson 2: Wise Choices in a World Full of Traps",
+       40,
+       41
+      ],
+      [
+       "Unit 3: Truth Vs. Lies – Lesson 3: Fake Appearance",
+       42,
+       43
+      ],
+      [
+       "Unit 3: Truth Vs. Lies – Lesson 4: The Truth Trap",
+       44,
+       45
+      ],
+      [
+       "Unit 3: Truth Vs. Lies – Lesson 5: Essay Writing",
+       46,
+       47
+      ]
+     ]
+    },
+    {
+     "index": 3,
+     "rows": [
+      [
+       "Review 1 (Units 1-3)",
+       48,
+       56
+      ]
+     ]
+    },
+    {
+     "index": 4,
+     "rows": [
+      [
+       "Unit 4: Save and Shine – Lesson 1: Go Green",
+       58,
+       60
+      ],
+      [
+       "Unit 4: Save and Shine – Lesson 2: One Bag at a Time",
+       61,
+       62
+      ],
+      [
+       "Unit 4: Save and Shine – Lesson 3: Actions Can Make a Small Difference",
+       63,
+       64
+      ],
+      [
+       "Unit 4: Save and Shine – Lesson 4: Helping Our Community",
+       65,
+       67
+      ],
+      [
+       "Unit 4: Save and Shine – Lesson 5: Formal Email Writing",
+       68,
+       68
+      ]
+     ]
+    },
+    {
+     "index": 5,
+     "rows": [
+      [
+       "Unit 5: Using Technology at Schools – Lesson 1: Why Learning a Foreign Language Matters",
+       70,
+       72
+      ],
+      [
+       "Unit 5: Using Technology at Schools – Lesson 2: My Journey as a Multilingual",
+       73,
+       74
+      ],
+      [
+       "Unit 5: Using Technology at Schools – Lesson 3: Modern Technology and Learning Foreign Languages",
+       75,
+       76
+      ],
+      [
+       "Unit 5: Using Technology at Schools – Lesson 4: Ramy's Journey with English",
+       77,
+       78
+      ],
+      [
+       "Unit 5: Using Technology at Schools – Lesson 5: Informal Email",
+       79,
+       79
+      ]
+     ]
+    },
+    {
+     "index": 6,
+     "rows": [
+      [
+       "Unit 6: Job Hunting – Lesson 1: The Modern Job Hunt",
+       81,
+       83
+      ],
+      [
+       "Unit 6: Job Hunting – Lesson 2: Job Interview",
+       84,
+       85
+      ],
+      [
+       "Unit 6: Job Hunting – Lesson 3: Career Decisions",
+       86,
+       87
+      ],
+      [
+       "Unit 6: Job Hunting – Lesson 4: My Resume",
+       88,
+       89
+      ],
+      [
+       "Unit 6: Job Hunting – Lesson 5: Curriculum Vitae (CV)",
+       90,
+       91
+      ]
+     ]
+    },
+    {
+     "index": 7,
+     "rows": [
+      [
+       "Review 2 (Units 4-6)",
+       92,
+       99
+      ]
+     ]
     }
    ]
   }
