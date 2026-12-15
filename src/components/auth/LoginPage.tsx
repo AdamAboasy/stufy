@@ -813,7 +813,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
       )}
 
       {/* Footer */}
-      <footer className="order-3 flex w-full flex-col items-center gap-1 pt-1 pb-2 lg:mt-6 lg:flex-row lg:justify-between lg:pb-0">
+      <footer className="order-3 flex w-full max-w-[944px] mx-auto flex-col items-center gap-1 pt-1 pb-2 lg:mt-6 lg:flex-row lg:justify-between lg:pb-0">
         <span className="text-xs text-slate-600">SSP</span>
         <span className="hidden lg:inline text-xs text-slate-600">
           {isArabic ? 'مخطط الدراسة الذكي' : 'Smart Study Planner'}
