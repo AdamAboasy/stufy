@@ -29,7 +29,7 @@ TIMEOUT = 120      # seconds per download attempt
 ATTEMPTS = 3
 BACKOFF = 3        # seconds between attempts
 OCR_DPI = 300
-OCR_LANG = 'ara'
+OCR_LANG = None        # chosen per book: 'ara' or 'eng', see ocr_language()
 MIN_TEXT_CHARS = 400   # below this a "text layer" is really just headings
 
 
@@ -129,7 +129,8 @@ def probe(key):
     else:
         cat = 'image-only'         # scanned pages, no text layer -> OCR
     return {'cat': cat, 'pages': pages, 'chars': chars, 'scrambled': scrambled,
-            'offset': find_offset(key, path)}
+            'offset': find_offset(key, path),
+            'offset_forced': 'CURRICULUM_OFFSET' in os.environ}
 
 
 def find_offset(key, path=None):
@@ -142,6 +143,17 @@ def find_offset(key, path=None):
     every lesson's first page open with the lesson's first content word; a
     wrong one makes the pages open with the previous lesson's text.
     """
+    forced = os.environ.get('CURRICULUM_OFFSET')
+    if forced is not None:
+        try:
+            value = int(forced)
+        except ValueError:
+            raise SystemExit('CURRICULUM_OFFSET must be an integer, got %r. '
+                             'Fix it or unset it; there is no default.' % forced)
+        print('offset forced to %+d by CURRICULUM_OFFSET. This value must come from a '
+              'hand check against a printed folio, not from a guess.' % value,
+              file=sys.stderr)
+        return value
     path = path or fetch(key)
     lessons = [row for row in lesson_ranges(key) if row[1]]
     if not lessons:
@@ -208,11 +220,29 @@ def extract(key):
     return {'bookKey': key, 'offset': offset, 'pdf': path, 'dir': outdir, 'lessons': rows}
 
 
+def ocr_language(key):
+    """Which tesseract model this book needs.
+
+    Arabic books need `ara`; Latin-script books need `eng`, and running `ara`
+    over an English page returns junk. CURRICULUM_OCR_LANG overrides the guess.
+    """
+    forced = os.environ.get('CURRICULUM_OCR_LANG')
+    if forced:
+        return forced
+    path = fetch(key)
+    sample = page_text(path, 4, 12)
+    arabic = len(re.findall(r'[\u0600-\u06FF]', sample))
+    latin = len(re.findall(r'[A-Za-z\u00C0-\u024F]', sample))
+    return 'ara' if arabic >= latin else 'eng'
+
+
 def ocr(key, pages=None):
     """OCR pages into .cache/ocr/<bookKey>/pNNN.txt. One page at a time, cached."""
     path = fetch(key)
     outdir = os.path.join(CACHE, 'ocr', re.sub(r'[^A-Za-z0-9._-]', '_', key))
     os.makedirs(outdir, exist_ok=True)
+    lang = ocr_language(key)
+    print('ocr language: %s' % lang, file=sys.stderr)
     total = pdf_pages(path)
     wanted = range(1, total + 1) if not pages else pages
     done = 0
@@ -223,12 +253,12 @@ def ocr(key, pages=None):
         png = os.path.join(outdir, 'p%03d.png' % page)
         subprocess.run(['pdftoppm', '-r', str(OCR_DPI), '-f', str(page), '-l', str(page),
                         '-png', '-singlefile', path, png[:-4]], check=True)
-        text = subprocess.run(['tesseract', png, '-', '-l', OCR_LANG],
+        text = subprocess.run(['tesseract', png, '-', '-l', lang],
                               capture_output=True, text=True).stdout
         open(target, 'w', encoding='utf-8').write(repair(text))
         os.remove(png)
         done += 1
-    return {'ocr_dir': outdir, 'pages': total, 'newly_done': done}
+    return {'ocr_dir': outdir, 'pages': total, 'newly_done': done, 'language': lang}
 
 
 def main(argv):

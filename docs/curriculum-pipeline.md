@@ -131,8 +131,12 @@ Settings, fixed, do not tune them:
 
 - `pdftoppm -r 300` — 300 dpi. 200 dpi is 2.25 s a page instead of 4.2 s and
   visibly corrupts Arabic letter shapes. It is not an acceptable trade.
-- `tesseract -l ara` — the Arabic model. It must exist at `$TESSDATA_PREFIX/ara.traineddata`;
-  if the box does not have it, fetch it before you start OCR.
+- `tesseract -l <language>` — chosen per book by `ocr_language()`: `ara` when the
+  page sample is mostly Arabic, `eng` when it is mostly Latin. An English book read
+  with `ara` comes back as junk; this is not a tuning knob. Override with
+  `CURRICULUM_OCR_LANG=eng` only if the guess is wrong, and say so in your report.
+  The model must exist at `$TESSDATA_PREFIX/<lang>.traineddata`; if the box does
+  not have it, fetch it before you start OCR.
 - output: one text file per PDF page, `.cache/ocr/<bookKey>/pNNN.txt`, already
   passed through the repair map. Pages are cached individually, so an interrupted
   run resumes where it stopped and re-running is free.
@@ -165,6 +169,43 @@ number, so there is nothing to match).
 Verified offsets, for reference: statistics ar and fr +4, applied mathematics en
 and fr +4, ICT ar +1. They differ per book, including between the Arabic and the
 English edition of the same book.
+
+### When the automatic offset cannot work: `CURRICULUM_OFFSET`
+
+Some books cannot be scored at all. If every lesson title in the manifest begins
+with the same word (`الفصل`, `الوحدة`, `الباب`, `احلديث`), that word appears in the
+running header of every page, so every candidate offset scores the same and the
+answer is arbitrary. Do not accept an arbitrary offset.
+
+Set it by hand instead:
+
+```bash
+export CURRICULUM_OFFSET=5      # the value you established, not a guess
+python3 scripts/curriculum/booklib.py extract "<bookKey>"
+```
+
+`probe` then reports `"offset_forced": true`, and the offset printed by `extract`
+carries a line on stderr saying it was forced and to what. If the variable is set
+to something that is not an integer the tool stops rather than falling back to
+the automatic search, because a silent fallback would hide the fact that nobody
+checked.
+
+How to establish the value by hand, every time:
+
+1. Pick a printed page you can identify, usually the first page of the first
+   lesson, and read its printed folio number in the page image or footer.
+2. Find which PDF page that is: `pdftotext -f N -l N book.pdf -` for a few N, or
+   render pages with `pdftoppm -f N -l N -r 100 -png book.pdf out` and look.
+3. `offset = pdfPage - printedPage`.
+4. Confirm on a second lesson, far from the first. If the two disagree, the book
+   has pages inserted mid-file and no single offset is right: stop and report it.
+
+Unset the variable (`unset CURRICULUM_OFFSET`) as soon as that book is done, or
+every later book in the same shell inherits it.
+
+A forced offset with no hand check behind it is worse than a wrong automatic one,
+because nobody questions it and every question in the bank is grounded in the
+wrong page.
 
 It is reported by `probe` and by `extract`. Still check it: print the first 100
 characters of two or three lesson files. Each should open with its own heading,
