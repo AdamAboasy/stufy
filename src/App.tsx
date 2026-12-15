@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef, lazy } from 'react';
 import { Student, AuditLog, ViewTab, UserRole, GeneratedActivationCode, SubscriptionPlan, Gender, GeneratedPlan, StudyProfile, AcademicPath } from './types';
 import { findAcademicStage } from './data/academicStages';
 import { Logo } from './components/brand/Logo';
+import { UPDATE_EVENT, applyUpdate } from './lib/pwa';
 const StudentMonitoring = lazy(() => import('./components/admin/StudentMonitoring').then(m => ({ default: m.StudentMonitoring })));
 const StudentDeletionPanel = lazy(() => import('./components/admin/StudentDeletionPanel').then(m => ({ default: m.StudentDeletionPanel })));
 const ActivationCodeGenerator = lazy(() => import('./components/admin/ActivationCodeGenerator').then(m => ({ default: m.ActivationCodeGenerator })));
@@ -1499,8 +1500,26 @@ export const App: React.FC = () => {
       : [])
   ];
 
+  const [updateReady, setUpdateReady] = useState(false);
+  useEffect(() => {
+    const onUpdate = () => setUpdateReady(true);
+    window.addEventListener(UPDATE_EVENT, onUpdate);
+    return () => window.removeEventListener(UPDATE_EVENT, onUpdate);
+  }, []);
+
   return (
     <div className="min-h-screen bg-white text-slate-800 flex flex-col font-sans selection:bg-brand-blue selection:text-white">
+      {updateReady && (
+        <div className="sticky top-0 z-50 flex items-center justify-center gap-3 bg-slate-900 px-3 py-2 text-white" role="status">
+          <span className="text-xs font-bold">{isArabic ? 'فيه نسخة جديدة من التطبيق' : 'A new version is ready'}</span>
+          <button
+            onClick={() => void applyUpdate()}
+            className="min-h-[36px] rounded-lg bg-white px-3 text-xs font-black text-slate-900"
+          >
+            {isArabic ? 'حدّث دلوقتي' : 'Update now'}
+          </button>
+        </div>
+      )}
 
       {/* Toast Notification Banner */}
       {toastMessage && (

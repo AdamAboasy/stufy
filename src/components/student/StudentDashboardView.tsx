@@ -246,6 +246,8 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                 <img
                   src={student.avatarUrl}
                   alt={student.fullName}
+                  width={32}
+                  height={32}
                   className="w-8 h-8 rounded-lg object-cover border border-brand-blue/40"
                 />
               </button>

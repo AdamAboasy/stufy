@@ -206,7 +206,7 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
                     avatarUrl === p ? 'border-brand-blue-dark scale-105' : 'border-transparent opacity-70'
                   }`}
                 >
-                  <img src={p} alt={`avatar-${i}`} className="w-full h-full object-cover" />
+                  <img src={p} alt={`avatar-${i}`} width={200} height={200} className="w-full h-full object-cover" />
                 </button>
               ))}
             </div>

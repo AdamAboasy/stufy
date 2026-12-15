@@ -3,11 +3,16 @@
  * - صفحات التنقل: network-first مع رجوع لآخر نسخة لما الشبكة تقع.
  * - Firebase/Firestore/Auth وأي طلب خارجي: مبنلمسوش أبداً (البيانات دايماً من السيرفر).
  */
-const VERSION = 'ssp-v2';
+const VERSION = 'ssp-__BUILD__';
 const SHELL = ['/', '/manifest.webmanifest', '/brand/mobile-icon.png', '/brand/app-icon.png', '/brand/favicon.svg'];
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(VERSION).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting()));
+});
+
+// النسخة الجديدة بتاخد مكان القديمة فوراً لما التطبيق يقول للطالب «فيه نسخة جديدة»
+self.addEventListener('message', event => {
+  if (event.data && event.data.type === 'SKIP_WAITING') self.skipWaiting();
 });
 
 self.addEventListener('activate', event => {
