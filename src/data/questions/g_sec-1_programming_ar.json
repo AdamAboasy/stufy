@@ -1790,6 +1790,2026 @@
    "generated": true,
    "sourcePage": 111,
    "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|23#20",
+   "lessonId": "g|sec-1|programming|ar|23",
+   "format": "mcq",
+   "prompt": "اختر المثال المناسب لعنوان IPv4 لجهاز كمبيوتر:",
+   "options": [
+    "saiyo@example.co.jp",
+    "070-1234-5678",
+    "https://www.example.co.jp",
+    "203.216.206.63"
+   ],
+   "answer": "203.216.206.63",
+   "generated": true,
+   "sourcePage": 113,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|23#21",
+   "lessonId": "g|sec-1|programming|ar|23",
+   "format": "mcq",
+   "prompt": "يُشار إلى عنوان IP الذي يمكن استخدامه بحرية داخل شبكة محلية مثل LAN باسم:",
+   "options": [
+    "العنوان الخاص (private IP)",
+    "العنوان العام (global IP)",
+    "اسم النطاق",
+    "عنوان البريد الإلكتروني"
+   ],
+   "answer": "العنوان الخاص (private IP)",
+   "generated": true,
+   "sourcePage": 113,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|23#22",
+   "lessonId": "g|sec-1|programming|ar|23",
+   "format": "mcq",
+   "prompt": "اختر الشرح الصحيح بخصوص DNS:",
+   "options": [
+    "رقم تعريف فريد يتم تعيينه للأجهزة على شبكة المعلومات والاتصالات",
+    "سلسلة من الأحرف يتم تعيينها لعنوان IP لتسهيل فهمه للبشر",
+    "نظام يقوم بربط أسماء النطاقات بعناوين IP والعكس",
+    "عنوان IP يتم تعيينه بشكل فريد على الإنترنت بدون تكرار"
+   ],
+   "answer": "نظام يقوم بربط أسماء النطاقات بعناوين IP والعكس",
+   "generated": true,
+   "sourcePage": 113,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|24#1",
+   "lessonId": "g|sec-1|programming|ar|24",
+   "format": "mcq",
+   "prompt": "يُشار إلى رقم تعريف فريد يعادل عنوانًا يتم تعيينه للأجهزة على شبكة المعلومات والاتصالات باسم:",
+   "options": [
+    "IP address",
+    "TCP/IP",
+    "Protocol",
+    "Route"
+   ],
+   "answer": "IP address",
+   "generated": true,
+   "sourcePage": 116,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|24#2",
+   "lessonId": "g|sec-1|programming|ar|24",
+   "format": "mcq",
+   "prompt": "يُشار إلى مجموعة من القواعد المشتركة داخل شبكة المعلومات والاتصالات باسم:",
+   "options": [
+    "IP address",
+    "TCP/IP",
+    "Protocol",
+    "Route"
+   ],
+   "answer": "Protocol",
+   "generated": true,
+   "sourcePage": 116,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|24#3",
+   "lessonId": "g|sec-1|programming|ar|24",
+   "format": "mcq",
+   "prompt": "البروتوكول الذي يركز على إرسال البيانات في الوقت الفعلي ويُستخدم للمكالمات الصوتية وتدفق الفيديو هو:",
+   "options": [
+    "TCP/IP",
+    "TCP",
+    "Packet",
+    "UDP"
+   ],
+   "answer": "UDP",
+   "generated": true,
+   "sourcePage": 116,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|24#4",
+   "lessonId": "g|sec-1|programming|ar|24",
+   "format": "mcq",
+   "prompt": "البيانات التي يتم تقسيمها عند الاتصال عبر الشبكة تُسمى:",
+   "options": [
+    "TCP/IP",
+    "TCP",
+    "Packet",
+    "UDP"
+   ],
+   "answer": "Packet",
+   "generated": true,
+   "sourcePage": 116,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|24#5",
+   "lessonId": "g|sec-1|programming|ar|24",
+   "format": "mcq",
+   "prompt": "البروتوكولات التي تُستخدم على الإنترنت ومقسمة إلى أربع طبقات هي:",
+   "options": [
+    "TCP/IP",
+    "TCP",
+    "Packet",
+    "UDP"
+   ],
+   "answer": "TCP/IP",
+   "generated": true,
+   "sourcePage": 116,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|24#6",
+   "lessonId": "g|sec-1|programming|ar|24",
+   "format": "mcq",
+   "prompt": "البروتوكول الذي يقسم البيانات المراد إرسالها إلى حزم ويعيد إرسال أي حزم مفقودة أثناء الإرسال هو:",
+   "options": [
+    "TCP/IP",
+    "TCP",
+    "Packet",
+    "UDP"
+   ],
+   "answer": "TCP",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|24#7",
+   "lessonId": "g|sec-1|programming|ar|24",
+   "format": "open",
+   "prompt": "في نموذج الطبقات الأربع ل TCP/IP: ما الوظيفة الرئيسية لطبقة التطبيق، وطبقة النقل، وطبقة الإنترنت، وطبقة واجهة الشبكة على الترتيب؟",
+   "answer": "طبقة التطبيق: الاتصال بين التطبيقات. طبقة النقل: التحكم في الاتصال وكشف الأخطاء وإعادة إرسال البيانات. طبقة الإنترنت: تخصيص عنوان IP وقرار التوجيه. طبقة واجهة الشبكة: الاتصال المادي والتفاعل بين الأجهزة.",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|24#8",
+   "lessonId": "g|sec-1|programming|ar|24",
+   "format": "open",
+   "prompt": "عند إرسال البيانات على الإنترنت: (1) قسّم البيانات التي تريد إرسالها إلى ( أ ). (2) عيّن ( ب ) للمرسل أو المستلم في رأس كل حزمة. أكمل الفراغين.",
+   "answer": "(أ) حزم (packets)، (ب) عناوين IP.",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|25#1",
+   "lessonId": "g|sec-1|programming|ar|25",
+   "format": "mcq",
+   "prompt": "عند إدخال \"https://www.example.com.eg\" في متصفح الويب، ما أول خطوة في ترتيب المعالجة لعرض صفحة الويب؟",
+   "options": [
+    "يرسل خادم الويب بيانات صفحة الويب",
+    "الوصول إلى عنوان IP الذي تم إرجاعه من خادم DNS",
+    "يرد خادم DNS بعنوان IP لخادم الويب المقابل لاسم النطاق",
+    "استفسار المتصفح من خادم DNS عن عنوان IP المقابل لاسم النطاق"
+   ],
+   "answer": "استفسار المتصفح من خادم DNS عن عنوان IP المقابل لاسم النطاق",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|25#2",
+   "lessonId": "g|sec-1|programming|ar|25",
+   "format": "mcq",
+   "prompt": "يتكون عنوان البريد الإلكتروني من username@، والجزء الذي يأتي بعد علامة @ هو:",
+   "options": [
+    "اسم النطاق",
+    "اسم الملف",
+    "اسم المضيف",
+    "اسم المخطط"
+   ],
+   "answer": "اسم النطاق",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|25#3",
+   "lessonId": "g|sec-1|programming|ar|25",
+   "format": "mcq",
+   "prompt": "البروتوكول المستخدم لإرسال رسائل البريد الإلكتروني هو:",
+   "options": [
+    "SMTP",
+    "IMAP",
+    "POP",
+    "DNS"
+   ],
+   "answer": "SMTP",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|25#4",
+   "lessonId": "g|sec-1|programming|ar|25",
+   "format": "mcq",
+   "prompt": "تُكتب صفحات الويب بلغة تسمى:",
+   "options": [
+    "URL",
+    "HTML",
+    "WWW",
+    "DNS"
+   ],
+   "answer": "HTML",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|25#5",
+   "lessonId": "g|sec-1|programming|ar|25",
+   "format": "mcq",
+   "prompt": "يتم تحديد موقع صفحة الويب وبروتوكول الاتصال بواسطة:",
+   "options": [
+    "HTML",
+    "URL",
+    "DNS",
+    "WWW"
+   ],
+   "answer": "URL",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|25#6",
+   "lessonId": "g|sec-1|programming|ar|25",
+   "format": "mcq",
+   "prompt": "ما اسم الخدمة التي تتيح لك عرض صفحات الويب على الإنترنت؟",
+   "options": [
+    "HTML",
+    "URL",
+    "DNS",
+    "WWW"
+   ],
+   "answer": "WWW",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|25#7",
+   "lessonId": "g|sec-1|programming|ar|25",
+   "format": "open",
+   "prompt": "في عنوان URL التالي: https://www.mext.go.jp/index.html — رتّب أسماء الأجزاء من [1] إلى [6]: اسم المخطط، اسم المضيف، اسم المنظمة، اسم نوع المنظمة، اسم الدولة، اسم الملف.",
+   "answer": "[1] اسم المخطط (https)، [2] اسم المضيف (www)، [3] اسم المنظمة (mext)، [4] اسم نوع المنظمة (go)، [5] اسم الدولة (jp)، [6] اسم الملف (index.html).",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|25#8",
+   "lessonId": "g|sec-1|programming|ar|25",
+   "format": "mcq",
+   "prompt": "اختر الشرح الأنسب ل DNS:",
+   "options": [
+    "نظام يربط عددًا لا يحصى من المحتويات على الإنترنت ويُسمى عادة \"الويب\"",
+    "يمثل موقع صفحة الويب على الإنترنت وطريقة الاتصال",
+    "لغة تم تطويرها لإنشاء صفحات الويب",
+    "نظام يقوم بربط أسماء النطاقات بعناوين IP والعكس"
+   ],
+   "answer": "نظام يقوم بربط أسماء النطاقات بعناوين IP والعكس",
+   "generated": true,
+   "sourcePage": 121,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|25#9",
+   "lessonId": "g|sec-1|programming|ar|25",
+   "format": "mcq",
+   "prompt": "البروتوكول الذي يقوم بتنزيل رسائل البريد الإلكتروني من خادم البريد وحذفها من الخادم هو:",
+   "options": [
+    "SMTP",
+    "IMAP",
+    "POP",
+    "DNS"
+   ],
+   "answer": "POP",
+   "generated": true,
+   "sourcePage": 121,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|26#1",
+   "lessonId": "g|sec-1|programming|ar|26",
+   "format": "mcq",
+   "prompt": "افترض أن 8 bits = 1 Byte و1000 bit = 1 KB. ما الوقت اللازم لنقل 20 MB من البيانات بسرعة اتصال 40 Mbps بكفاءة نقل 100%؟",
+   "options": [
+    "2 ثانية",
+    "4 ثوانٍ",
+    "8 ثوانٍ",
+    "40 ثانية"
+   ],
+   "answer": "4 ثوانٍ",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|26#2",
+   "lessonId": "g|sec-1|programming|ar|26",
+   "format": "mcq",
+   "prompt": "ما الوقت اللازم لنقل 1 GB من البيانات بسرعة اتصال 100 Mbps بكفاءة نقل 80%؟",
+   "options": [
+    "80 ثانية",
+    "100 ثانية",
+    "125 ثانية",
+    "800 ثانية"
+   ],
+   "answer": "100 ثانية",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|26#3",
+   "lessonId": "g|sec-1|programming|ar|26",
+   "format": "mcq",
+   "prompt": "ما أقصى حجم للبيانات بالبايت يمكن نقله في دقيقة واحدة بسرعة اتصال 120 bps؟",
+   "options": [
+    "120 بايت",
+    "720 بايت",
+    "900 بايت",
+    "7200 بايت"
+   ],
+   "answer": "900 بايت",
+   "generated": true,
+   "sourcePage": 123,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|26#4",
+   "lessonId": "g|sec-1|programming|ar|26",
+   "format": "mcq",
+   "prompt": "ما حجم البيانات بالميجابايت الذي يمكن نقله في ثلاث دقائق بسرعة اتصال 20 Mbps؟",
+   "options": [
+    "60 ميجابايت",
+    "180 ميجابايت",
+    "360 ميجابايت",
+    "450 ميجابايت"
+   ],
+   "answer": "450 ميجابايت",
+   "generated": true,
+   "sourcePage": 123,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|26#5",
+   "lessonId": "g|sec-1|programming|ar|26",
+   "format": "mcq",
+   "prompt": "ما الوقت اللازم لنقل 15 MB من البيانات بسرعة اتصال 60 Mbps بكفاءة 100%؟",
+   "options": [
+    "1 ثانية",
+    "2 ثانية",
+    "4 ثوانٍ",
+    "15 ثانية"
+   ],
+   "answer": "2 ثانية",
+   "generated": true,
+   "sourcePage": 123,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|26#6",
+   "lessonId": "g|sec-1|programming|ar|26",
+   "format": "mcq",
+   "prompt": "ما الوقت اللازم لنقل 1 GB من البيانات بسرعة اتصال 25 Mbps بكفاءة نقل 80%؟",
+   "options": [
+    "200 ثانية",
+    "320 ثانية",
+    "400 ثانية",
+    "500 ثانية"
+   ],
+   "answer": "400 ثانية",
+   "generated": true,
+   "sourcePage": 123,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|28#1",
+   "lessonId": "g|sec-1|programming|ar|28",
+   "format": "mcq",
+   "prompt": "ما المصطلح للمعلومات التي يتم تنظيمها وتخزينها في شكل يسهل الوصول إليها لغرض محدد؟",
+   "options": [
+    "قاعدة البيانات",
+    "نظام إدارة قواعد البيانات",
+    "البيانات الضخمة",
+    "جدول البيانات"
+   ],
+   "answer": "قاعدة البيانات",
+   "generated": true,
+   "sourcePage": 125,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|28#2",
+   "lessonId": "g|sec-1|programming|ar|28",
+   "format": "mcq",
+   "prompt": "اختر العبارة الصحيحة المتعلقة بتكامل البيانات:",
+   "options": [
+    "وظيفة يتم فيها إدارة قاعدة البيانات بشكل منفصل عن البرامج التي تستخدمها",
+    "وظيفة تمنح حقوق الوصول إلى البيانات المستخدمة وتحد من المستخدمين",
+    "وظيفة تمنع التكرار والعبث والتسجيل أو التحديث غير المصرح به للبيانات",
+    "وظيفة للنسخ الاحتياطي والاستعداد لفشل استعادة البيانات"
+   ],
+   "answer": "وظيفة تمنع التكرار والعبث والتسجيل أو التحديث غير المصرح به للبيانات",
+   "generated": true,
+   "sourcePage": 125,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|28#3",
+   "lessonId": "g|sec-1|programming|ar|28",
+   "format": "mcq",
+   "prompt": "قاعدة البيانات التي يتم تمثيل البيانات فيها في هيكل هرمي يشبه الشجرة تُسمى:",
+   "options": [
+    "قاعدة بيانات علائقية",
+    "قاعدة بيانات هرمية",
+    "قاعدة بيانات شبكية",
+    "قاعدة بيانات كائنية"
+   ],
+   "answer": "قاعدة بيانات هرمية",
+   "generated": true,
+   "sourcePage": 126,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|28#4",
+   "lessonId": "g|sec-1|programming|ar|28",
+   "format": "mcq",
+   "prompt": "يُشار إلى البيانات التي يتم إدارتها وتخزينها بشكل معين لتسهيل استخدام كميات كبيرة من البيانات باسم:",
+   "options": [
+    "قاعدة البيانات",
+    "نظام إدارة قواعد البيانات",
+    "نظام التشغيل",
+    "البرنامج التطبيقي"
+   ],
+   "answer": "قاعدة البيانات",
+   "generated": true,
+   "sourcePage": 126,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|28#5",
+   "lessonId": "g|sec-1|programming|ar|28",
+   "format": "mcq",
+   "prompt": "النظام الذي ينشئ قاعدة البيانات ويقوم بتشغيلها وإدارتها يُسمى:",
+   "options": [
+    "نظام إدارة قواعد البيانات (DBMS)",
+    "نظام التشغيل",
+    "خادم الملفات",
+    "بروتوكول الاتصال"
+   ],
+   "answer": "نظام إدارة قواعد البيانات (DBMS)",
+   "generated": true,
+   "sourcePage": 126,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|28#6",
+   "lessonId": "g|sec-1|programming|ar|28",
+   "format": "mcq",
+   "prompt": "الوظيفة التي توفّر آلية لضمان عدم وجود عدم تناسق في العلاقات بين البيانات هي:",
+   "options": [
+    "استقلالية البيانات",
+    "تكامل البيانات",
+    "تناسق البيانات",
+    "سرية البيانات"
+   ],
+   "answer": "تناسق البيانات",
+   "generated": true,
+   "sourcePage": 126,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|28#7",
+   "lessonId": "g|sec-1|programming|ar|28",
+   "format": "mcq",
+   "prompt": "الوظيفة التي تحدّد أذونات الوصول وتجري المصادقة للبيانات هي:",
+   "options": [
+    "استقلالية البيانات",
+    "تكامل البيانات",
+    "تناسق البيانات",
+    "سرية البيانات"
+   ],
+   "answer": "سرية البيانات",
+   "generated": true,
+   "sourcePage": 126,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|28#8",
+   "lessonId": "g|sec-1|programming|ar|28",
+   "format": "mcq",
+   "prompt": "الوظيفة التي تعمل نسخًا احتياطية وتتخذ تدابير أخرى لتسهيل استعادة البيانات بعد الفشل هي:",
+   "options": [
+    "استقلالية البيانات",
+    "توافر البيانات",
+    "تناسق البيانات",
+    "سرية البيانات"
+   ],
+   "answer": "توافر البيانات",
+   "generated": true,
+   "sourcePage": 126,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|28#9",
+   "lessonId": "g|sec-1|programming|ar|28",
+   "format": "mcq",
+   "prompt": "الطريقة التي تُدار بها البيانات المخزنة بشكل منفصل وفقًا لاستخدامها تُسمى:",
+   "options": [
+    "استقلالية البيانات",
+    "تكامل البيانات",
+    "تناسق البيانات",
+    "توافر البيانات"
+   ],
+   "answer": "استقلالية البيانات",
+   "generated": true,
+   "sourcePage": 126,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|28#10",
+   "lessonId": "g|sec-1|programming|ar|28",
+   "format": "mcq",
+   "prompt": "اختر العبارة الصحيحة بخصوص إتاحة البيانات:",
+   "options": [
+    "هي وظيفة لإدارة قاعدة البيانات بشكل منفصل عن البرامج التي تستخدمها",
+    "هي وظيفة تمنح حقوق الوصول إلى البيانات المستخدمة وتحد من المستخدمين",
+    "هي وظيفة تمنع ازدواجية البيانات والعبث بها والتسجيل أو التحديث غير المصرح به",
+    "هي وظيفة لعمل نسخ احتياطية واستعادة البيانات للتحضير لحالات فشل استعادة"
+   ],
+   "answer": "هي وظيفة لعمل نسخ احتياطية واستعادة البيانات للتحضير لحالات فشل استعادة",
+   "generated": true,
+   "sourcePage": 127,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|28#11",
+   "lessonId": "g|sec-1|programming|ar|28",
+   "format": "mcq",
+   "prompt": "تتضمن سرية البيانات تحديد حقوق الوصول إلى البيانات وتنفيذ المصادقة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 128,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|28#12",
+   "lessonId": "g|sec-1|programming|ar|28",
+   "format": "mcq",
+   "prompt": "تعني سلامة البيانات ضمان أن العمليات المتزامنة للبيانات المشتركة لا تسبب عدم تناسق.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 128,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|28#13",
+   "lessonId": "g|sec-1|programming|ar|28",
+   "format": "mcq",
+   "prompt": "تنطوي توافر البيانات على إجراء نسخ احتياطي واستعادة واسترجاع للتحضير لحالات فشل استعادة البيانات.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 128,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|28#14",
+   "lessonId": "g|sec-1|programming|ar|28",
+   "format": "mcq",
+   "prompt": "تشير استقلالية البيانات إلى إدارة قواعد البيانات بشكل منفصل عن البرامج التي تستخدمها.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 128,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|28#15",
+   "lessonId": "g|sec-1|programming|ar|28",
+   "format": "mcq",
+   "prompt": "قاعدة البيانات التي يتم فيها تنظيم وإدارة البيانات المجمّعة عبر جداول مرتبطة ببعضها هي:",
+   "options": [
+    "قاعدة بيانات هرمية",
+    "قاعدة بيانات شبكية",
+    "قاعدة بيانات علائقية",
+    "قاعدة بيانات كائنية"
+   ],
+   "answer": "قاعدة بيانات علائقية",
+   "generated": true,
+   "sourcePage": 128,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|29#1",
+   "lessonId": "g|sec-1|programming|ar|29",
+   "format": "mcq",
+   "prompt": "قاعدة البيانات التي تُدار فيها البيانات في جدول تُسمى:",
+   "options": [
+    "قاعدة بيانات هرمية",
+    "قاعدة بيانات شبكية",
+    "قاعدة بيانات علائقية",
+    "قاعدة بيانات كائنية"
+   ],
+   "answer": "قاعدة بيانات علائقية",
+   "generated": true,
+   "sourcePage": 131,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|29#2",
+   "lessonId": "g|sec-1|programming|ar|29",
+   "format": "open",
+   "prompt": "في قاعدة البيانات العلائقية: ماذا يُسمى الصف، وماذا يُسمى العمود، وماذا يُسمى إنشاء الروابط بين جداول متعددة؟",
+   "answer": "الصف: سجل (record)، والعمود: حقل (field)، والروابط بين الجداول: العلاقات (relationships).",
+   "generated": true,
+   "sourcePage": 130,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|29#3",
+   "lessonId": "g|sec-1|programming|ar|29",
+   "format": "open",
+   "prompt": "إذا أُنتج جدول جديد بضمّ أعمدة \"رمز الطالب\" و\"اسم الطالب\" من جدول الطلاب مع \"نشاط النادي\" من جدول الأندية، وحُذف عمود \"رمز النادي\"، فما العمليتان اللتان أُجريتا؟",
+   "answer": "الربط (join) ثم العرض/الإسقاط (projection).",
+   "generated": true,
+   "sourcePage": 130,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|29#4",
+   "lessonId": "g|sec-1|programming|ar|29",
+   "format": "mcq",
+   "prompt": "عملية استخراج عدة أعمدة من جدول لإنشاء جدول جديد تُسمى:",
+   "options": [
+    "العرض (Projection)",
+    "الانتقاء (Selection)",
+    "الربط (Join)",
+    "التسوية (Normalization)"
+   ],
+   "answer": "العرض (Projection)",
+   "generated": true,
+   "sourcePage": 131,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|29#5",
+   "lessonId": "g|sec-1|programming|ar|29",
+   "format": "mcq",
+   "prompt": "عملية استخراج الصفوف التي تستوفي الشروط المعطاة فقط لإنشاء جدول جديد تُسمى:",
+   "options": [
+    "العرض (Projection)",
+    "الانتقاء (Selection)",
+    "الربط (Join)",
+    "التسوية (Normalization)"
+   ],
+   "answer": "الانتقاء (Selection)",
+   "generated": true,
+   "sourcePage": 131,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|29#6",
+   "lessonId": "g|sec-1|programming|ar|29",
+   "format": "mcq",
+   "prompt": "عملية ربط جداول متعددة بناءً على العلاقة بين عناصر معينة لإنشاء جدول جديد تُسمى:",
+   "options": [
+    "العرض (Projection)",
+    "الانتقاء (Selection)",
+    "الربط (Join)",
+    "التسوية (Normalization)"
+   ],
+   "answer": "الربط (Join)",
+   "generated": true,
+   "sourcePage": 131,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|29#7",
+   "lessonId": "g|sec-1|programming|ar|29",
+   "format": "mcq",
+   "prompt": "في جدول قاعدة البيانات العلائقية، السطر الذي يحمل بيانات طالب واحد (S2023010101، عادل، نادي الرقص) يُسمى:",
+   "options": [
+    "عمود (Column)",
+    "حقل (Field)",
+    "سجل (Record)",
+    "جدول (Table)"
+   ],
+   "answer": "سجل (Record)",
+   "generated": true,
+   "sourcePage": 131,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|29#8",
+   "lessonId": "g|sec-1|programming|ar|29",
+   "format": "mcq",
+   "prompt": "اختر العبارة الصحيحة بخصوص قواعد البيانات العلائقية:",
+   "options": [
+    "عملية البحث عن السجلات التي تستوفي شروطًا معينة واستخراجها من جدول تُسمى \"العرض\"",
+    "يتكون الجدول من سجلات وحقول، ويسمح بإدارة البيانات في شكل جدول",
+    "للحفاظ على سلامة البيانات لا يمكن ربط البيانات من جداول متعددة",
+    "من خلال عرض أعمدة محددة فقط من جدول يمكن التخلص من تكرار البيانات"
+   ],
+   "answer": "يتكون الجدول من سجلات وحقول، ويسمح بإدارة البيانات في شكل جدول",
+   "generated": true,
+   "sourcePage": 132,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|29#9",
+   "lessonId": "g|sec-1|programming|ar|29",
+   "format": "mcq",
+   "prompt": "اختر العبارة الصحيحة بخصوص SQL:",
+   "options": [
+    "آلية تضمن سلامة البيانات المخزنة في قاعدة بيانات علائقية",
+    "التخلص من البيانات المكررة من قاعدة بيانات علائقية",
+    "لغة برمجة لمعالجة قواعد البيانات العلائقية",
+    "عمليات تُجرى على قاعدة بيانات علائقية مثل الانتقاء والعرض والربط"
+   ],
+   "answer": "لغة برمجة لمعالجة قواعد البيانات العلائقية",
+   "generated": true,
+   "sourcePage": 132,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|29#10",
+   "lessonId": "g|sec-1|programming|ar|29",
+   "format": "mcq",
+   "prompt": "اختر العبارة الصحيحة بخصوص عملية \"الربط\" (join):",
+   "options": [
+    "إنشاء جدول جديد عن طريق ربط المعلومات من جداول متعددة بناءً على شروط معينة",
+    "باستخدام لغة تسمى SQL لتسجيل أو حذف البيانات في جدول",
+    "استخراج السجلات التي تستوفي شروطًا محددة فقط من جدول",
+    "استخراج الحقول التي تستوفي شروطًا محددة فقط من المعلومات الواردة في جدول"
+   ],
+   "answer": "إنشاء جدول جديد عن طريق ربط المعلومات من جداول متعددة بناءً على شروط معينة",
+   "generated": true,
+   "sourcePage": 132,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|30#1",
+   "lessonId": "g|sec-1|programming|ar|30",
+   "format": "mcq",
+   "prompt": "اختر الشرح الأنسب لنظام POS:",
+   "options": [
+    "نظام يستخدم الأقمار الصناعية لتحديد المواقع الحالية",
+    "نظام يعمل عن طريق استخدام الشبكات لجمع وتبادل ونقل مختلف البيانات والمعلومات",
+    "نظام يُستخدم في المتاجر الصغيرة والمحلات التجارية الأخرى لإدارة معلومات مبيعات المنتجات",
+    "نظام لنقل واستقبال معلومات الطرق لحل مشكلات مثل حوادث المرور والازدحام"
+   ],
+   "answer": "نظام يُستخدم في المتاجر الصغيرة والمحلات التجارية الأخرى لإدارة معلومات مبيعات المنتجات",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|30#2",
+   "lessonId": "g|sec-1|programming|ar|30",
+   "format": "mcq",
+   "prompt": "اختر الشرح الأنسب للتكامل الرأسي:",
+   "options": [
+    "ربط النظم على نفس المستوى عبر أقسام مختلفة من المنظمة",
+    "ربط النظم على مستويات مختلفة من المنظمة",
+    "ربط النظم على مستوى واحد داخل قسم معين",
+    "ربط النظم بين أقسام غير مترابطة"
+   ],
+   "answer": "ربط النظم على مستويات مختلفة من المنظمة",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|30#3",
+   "lessonId": "g|sec-1|programming|ar|30",
+   "format": "mcq",
+   "prompt": "النظام الذي يقوم بتسجيل ومعالجة المعاملات اليومية الروتينية للشركة، مثل نظام نقاط البيع ونظام حجوزات الطيران، هو:",
+   "options": [
+    "نظام معالجة المعاملات (TPS)",
+    "نظام المعلومات الإدارية (MIS)",
+    "نظام دعم القرار (DSS)",
+    "نظام المعلومات التنفيذي (EIS)"
+   ],
+   "answer": "نظام معالجة المعاملات (TPS)",
+   "generated": true,
+   "sourcePage": 133,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|30#4",
+   "lessonId": "g|sec-1|programming|ar|30",
+   "format": "mcq",
+   "prompt": "النظام الذي يدعم المديرين في اتخاذ قرارات غير روتينية من خلال النمذجة والمحاكاة، مثل تحليل \"ماذا لو\"، هو:",
+   "options": [
+    "نظام معالجة المعاملات (TPS)",
+    "نظام المعلومات الإدارية (MIS)",
+    "نظام دعم القرار (DSS)",
+    "نظام المعلومات التنفيذي (EIS)"
+   ],
+   "answer": "نظام دعم القرار (DSS)",
+   "generated": true,
+   "sourcePage": 133,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|30#5",
+   "lessonId": "g|sec-1|programming|ar|30",
+   "format": "mcq",
+   "prompt": "ربط نظام المبيعات مع نظام المخزون على نفس المستوى عبر أقسام مختلفة يُسمى:",
+   "options": [
+    "التكامل الرأسي",
+    "التكامل الأفقي",
+    "نظام تخطيط موارد المؤسسة",
+    "نظام المعلومات التنفيذي"
+   ],
+   "answer": "التكامل الأفقي",
+   "generated": true,
+   "sourcePage": 133,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|31#1",
+   "lessonId": "g|sec-1|programming|ar|31",
+   "format": "mcq",
+   "prompt": "درجة الحرارة تُصنَّف من حيث نوع البيانات ومقياسها على الترتيب بأنها:",
+   "options": [
+    "كمية - بيانات فاصلة (interval)",
+    "نوعية - مقياس اسمي",
+    "كمية - بيانات نسبية (ratio)",
+    "نوعية - مقياس ترتيبي"
+   ],
+   "answer": "كمية - بيانات فاصلة (interval)",
+   "generated": true,
+   "sourcePage": 137,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|31#2",
+   "lessonId": "g|sec-1|programming|ar|31",
+   "format": "mcq",
+   "prompt": "المهنة تُصنَّف من حيث نوع البيانات ومقياسها على الترتيب بأنها:",
+   "options": [
+    "كمية - بيانات فاصلة",
+    "نوعية - مقياس اسمي",
+    "كمية - بيانات نسبية",
+    "نوعية - مقياس ترتيبي"
+   ],
+   "answer": "نوعية - مقياس اسمي",
+   "generated": true,
+   "sourcePage": 137,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|31#3",
+   "lessonId": "g|sec-1|programming|ar|31",
+   "format": "mcq",
+   "prompt": "عدد زوار مدينة الملاهي يُصنَّف بأنه:",
+   "options": [
+    "بيانات فاصلة",
+    "بيانات اسمية",
+    "بيانات نسبية",
+    "بيانات ترتيبية"
+   ],
+   "answer": "بيانات نسبية",
+   "generated": true,
+   "sourcePage": 137,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|31#4",
+   "lessonId": "g|sec-1|programming|ar|31",
+   "format": "mcq",
+   "prompt": "ترتيب المتسابقين في الماراثون يُصنَّف بأنه:",
+   "options": [
+    "بيانات فاصلة",
+    "بيانات اسمية",
+    "بيانات نسبية",
+    "بيانات ترتيبية"
+   ],
+   "answer": "بيانات ترتيبية",
+   "generated": true,
+   "sourcePage": 137,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|31#5",
+   "lessonId": "g|sec-1|programming|ar|31",
+   "format": "mcq",
+   "prompt": "اختر الشرح الصحيح للبيانات النسبية:",
+   "options": [
+    "البيانات التي يتم التعبير عنها بأرقام ويكون لحجم الأرقام معنى",
+    "البيانات التي تنشرها الحكومات أو الشركات على الإنترنت ويمكن الوصول إليها واستخدامها بحرية",
+    "البيانات التي تُخصص لها أرقام ذات ترتيب ذو معنى، ولكن الفواصل الزمنية ليس لها معنى",
+    "البيانات التي يتم تمثيلها بالأسماء أو الخصائص لتمييز الموضوعات وتصنيفها"
+   ],
+   "answer": "البيانات التي يتم التعبير عنها بأرقام ويكون لحجم الأرقام معنى",
+   "generated": true,
+   "sourcePage": 137,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|32#1",
+   "lessonId": "g|sec-1|programming|ar|32",
+   "format": "mcq",
+   "prompt": "لمجموعة الدرجات: 9، 7، 5، 5، 10، 6، 7، 9، 4، 3، 7، 3، 6، 8، 10، 7، 5، 1، 8، 6 — ما المتوسط؟",
+   "options": [
+    "5.5",
+    "6",
+    "6.3",
+    "7"
+   ],
+   "answer": "6.3",
+   "generated": true,
+   "sourcePage": 140,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|32#2",
+   "lessonId": "g|sec-1|programming|ar|32",
+   "format": "mcq",
+   "prompt": "لمجموعة الدرجات السابقة (20 درجة)، ما الوسيط؟",
+   "options": [
+    "6",
+    "6.3",
+    "6.5",
+    "7"
+   ],
+   "answer": "6",
+   "generated": true,
+   "sourcePage": 140,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|32#3",
+   "lessonId": "g|sec-1|programming|ar|32",
+   "format": "mcq",
+   "prompt": "لمجموعة الدرجات السابقة (20 درجة)، ما المنوال؟",
+   "options": [
+    "5",
+    "6 و7",
+    "8",
+    "10"
+   ],
+   "answer": "6 و7",
+   "generated": true,
+   "sourcePage": 140,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|32#4",
+   "lessonId": "g|sec-1|programming|ar|32",
+   "format": "mcq",
+   "prompt": "في برامج جداول البيانات، الدالة التي تحدد المتوسط هي:",
+   "options": [
+    "MODE",
+    "AVERAGE",
+    "MEDIAN",
+    "SUM"
+   ],
+   "answer": "AVERAGE",
+   "generated": true,
+   "sourcePage": 140,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|32#5",
+   "lessonId": "g|sec-1|programming|ar|32",
+   "format": "mcq",
+   "prompt": "في برامج جداول البيانات، الدالة التي تحدد الوسيط هي:",
+   "options": [
+    "MODE",
+    "AVERAGE",
+    "MEDIAN",
+    "SUM"
+   ],
+   "answer": "MEDIAN",
+   "generated": true,
+   "sourcePage": 140,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|32#6",
+   "lessonId": "g|sec-1|programming|ar|32",
+   "format": "mcq",
+   "prompt": "في برامج جداول البيانات، الدالة التي تحدد المنوال هي:",
+   "options": [
+    "MODE",
+    "AVERAGE",
+    "MEDIAN",
+    "SUM"
+   ],
+   "answer": "MODE",
+   "generated": true,
+   "sourcePage": 140,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|32#7",
+   "lessonId": "g|sec-1|programming|ar|32",
+   "format": "mcq",
+   "prompt": "لمجموعة القيم: 7، 7، 5، 9، 7، 6، 8، 4، 8، 10، 3، 8، 6، 8، 9، 5، 8، 6، 8، 8 — ما المتوسط؟",
+   "options": [
+    "6.5",
+    "7",
+    "7.5",
+    "8"
+   ],
+   "answer": "7",
+   "generated": true,
+   "sourcePage": 141,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|32#8",
+   "lessonId": "g|sec-1|programming|ar|32",
+   "format": "mcq",
+   "prompt": "لمجموعة القيم السابقة (20 قيمة)، ما الوسيط؟",
+   "options": [
+    "7",
+    "7.5",
+    "8",
+    "8.5"
+   ],
+   "answer": "7.5",
+   "generated": true,
+   "sourcePage": 141,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|32#9",
+   "lessonId": "g|sec-1|programming|ar|32",
+   "format": "mcq",
+   "prompt": "لمجموعة القيم السابقة (20 قيمة)، ما المنوال؟",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": "8",
+   "generated": true,
+   "sourcePage": 141,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|32#10",
+   "lessonId": "g|sec-1|programming|ar|32",
+   "format": "mcq",
+   "prompt": "يمكن تحديد المنوال باستخدام دالة SUM في برامج جداول البيانات.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 141,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|33#1",
+   "lessonId": "g|sec-1|programming|ar|33",
+   "format": "open",
+   "prompt": "لمجموعة درجات اختبار اللغة اليابانية: 66، 77، 79، 46، 30، 25، 54، 95، 50، 86 — حدد الرباعي الأول والثاني والثالث.",
+   "answer": "الرباعي الأول = 46، والثاني (الوسيط) = 60، والثالث = 79.",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|34#1",
+   "lessonId": "g|sec-1|programming|ar|34",
+   "format": "open",
+   "prompt": "أوزان ثماني حبات فراولة: 22، 25، 18، 17، 22، 21، 20، 15 (جرام). احسب المتوسط، ثم التباين والانحراف المعياري.",
+   "answer": "المتوسط = 20 جرامًا، والتباين = 9، والانحراف المعياري = 3.",
+   "generated": true,
+   "sourcePage": 146,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|34#2",
+   "lessonId": "g|sec-1|programming|ar|34",
+   "format": "open",
+   "prompt": "درجات الرياضيات لخمسة طلاب: 7، 9، 6، 10، 8 ودرجات اللغة الإنجليزية: 10، 8، 6، 4، 2. احسب التباين لدرجات الرياضيات، والانحراف المعياري للإنجليزية لأقرب رقمين عشريين، وأي المادتين تباينها أكبر.",
+   "answer": "تباين الرياضيات = 2، والانحراف المعياري للإنجليزية ≈ 2.83، وتباين اللغة الإنجليزية (8) أكبر من تباين الرياضيات.",
+   "generated": true,
+   "sourcePage": 146,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|35#1",
+   "lessonId": "g|sec-1|programming|ar|35",
+   "format": "mcq",
+   "prompt": "لبيانات المتغيرين x: 7، 4، 6، 2، 8، 3، 8، 1، 6، 3 و y: 3، 6، 5، 8، 3، 4، 2، 8، 2، 5 — ما نوع الارتباط الملاحظ بين x و y؟",
+   "options": [
+    "ارتباط إيجابي قوي",
+    "ارتباط إيجابي ضعيف",
+    "ارتباط سلبي قوي",
+    "لا يوجد ارتباط"
+   ],
+   "answer": "ارتباط سلبي قوي",
+   "generated": true,
+   "sourcePage": 149,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|35#2",
+   "lessonId": "g|sec-1|programming|ar|35",
+   "format": "mcq",
+   "prompt": "عند مقارنة مخطط مبعثر لوقت الدراسة مع درجات الاختبار (الشكل 1) بمخطط لوقت التنقل مع درجات الاختبار (الشكل 2):",
+   "options": [
+    "يظهر الشكل 1 ارتباطًا إيجابيًا قويًا، بينما يظهر الشكل 2 ارتباطًا سلبيًا قويًا",
+    "يظهر الشكل 1 ارتباطًا إيجابيًا قويًا، بينما يظهر الشكل 2 ارتباطًا سلبيًا ضعيفًا",
+    "يظهر الشكل 1 ارتباطًا إيجابيًا ضعيفًا، بينما يظهر الشكل 2 ارتباطًا سلبيًا قويًا",
+    "يظهر الشكل 1 ارتباطًا إيجابيًا ضعيفًا، بينما يظهر الشكل 2 ارتباطًا سلبيًا ضعيفًا"
+   ],
+   "answer": "يظهر الشكل 1 ارتباطًا إيجابيًا قويًا، بينما يظهر الشكل 2 ارتباطًا سلبيًا قويًا",
+   "generated": true,
+   "sourcePage": 149,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|35#3",
+   "lessonId": "g|sec-1|programming|ar|35",
+   "format": "mcq",
+   "prompt": "لبيانات المتغيرين x: 6، 4، 7، 5، 8، 6، 2، 9، 8، 5 و y: 7، 10، 2، 4، 3، 4، 4، 5، 4، 7 — ما الاتجاه الملاحظ؟",
+   "options": [
+    "ارتباط إيجابي",
+    "ارتباط سلبي",
+    "لا ارتباط",
+    "ارتباط إيجابي ضعيف جدًا"
+   ],
+   "answer": "ارتباط سلبي",
+   "generated": true,
+   "sourcePage": 150,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|35#4",
+   "lessonId": "g|sec-1|programming|ar|35",
+   "format": "mcq",
+   "prompt": "في دراسة العلاقة بين حجم الغرفة والإيجار (الشكل 1) وبين المسافة إلى أقرب محطة والإيجار (الشكل 2):",
+   "options": [
+    "يظهر الشكل 1 ارتباطًا إيجابيًا قويًا، بينما يظهر الشكل 2 ارتباطًا سلبيًا قويًا",
+    "يظهر الشكل 1 ارتباطًا إيجابيًا ضعيفًا، بينما يظهر الشكل 2 ارتباطًا سلبيًا قويًا",
+    "يظهر الشكل 1 ارتباطًا سلبيًا قويًا، بينما يظهر الشكل 2 ارتباطًا إيجابيًا ضعيفًا",
+    "يظهر الشكل 1 ارتباطًا سلبيًا ضعيفًا، بينما يظهر الشكل 2 ارتباطًا إيجابيًا ضعيفًا"
+   ],
+   "answer": "يظهر الشكل 1 ارتباطًا إيجابيًا قويًا، بينما يظهر الشكل 2 ارتباطًا سلبيًا قويًا",
+   "generated": true,
+   "sourcePage": 150,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|36#1",
+   "lessonId": "g|sec-1|programming|ar|36",
+   "format": "mcq",
+   "prompt": "ما المصطلح الذي يصف عملية تحديد معادلة خط مستقيم بالصيغة y = ax + b تمثل العلاقة بين متغيرين، المتغير التفسيري x والمتغير الناتج y؟",
+   "options": [
+    "مخطط مبعثر",
+    "تحليل الانحدار",
+    "الجدولة المتقاطعة",
+    "جدول التوزيع التكراري"
+   ],
+   "answer": "تحليل الانحدار",
+   "generated": true,
+   "sourcePage": 151,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|36#2",
+   "lessonId": "g|sec-1|programming|ar|36",
+   "format": "mcq",
+   "prompt": "الطريقة التي تُستخدم لتقليل الخطأ الرأسي (المتبقي) بين نقاط البيانات الفعلية وخط الانحدار تُسمى:",
+   "options": [
+    "طريقة المربعات الصغرى",
+    "طريقة الانتقاء",
+    "طريقة الربط",
+    "طريقة العرض"
+   ],
+   "answer": "طريقة المربعات الصغرى",
+   "generated": true,
+   "sourcePage": 151,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|36#3",
+   "lessonId": "g|sec-1|programming|ar|36",
+   "format": "mcq",
+   "prompt": "إذا كانت معادلة خط الانحدار بين الطول والوزن هي y = 0.5511x - 32.958، فما الوزن التقريبي (لأقرب عدد صحيح) عندما يكون الطول 173 سم؟",
+   "options": [
+    "52 كجم",
+    "62 كجم",
+    "72 كجم",
+    "95 كجم"
+   ],
+   "answer": "62 كجم",
+   "generated": true,
+   "sourcePage": 152,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|36#4",
+   "lessonId": "g|sec-1|programming|ar|36",
+   "format": "open",
+   "prompt": "في مخطط مبعثر يزداد فيه الوزن مع زيادة الطول: أكمل الفراغين — \"عندما [1] يُشار إلى ذلك على أنه [2] بين المتغيرين\"، ثم اذكر معادلة خط الانحدار العامة.",
+   "answer": "[1] قيمة واحدة تزداد والأخرى تزداد أيضًا، [2] ارتباط إيجابي؛ ومعادلة خط الانحدار: y = ax + b.",
+   "generated": true,
+   "sourcePage": 152,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|37#1",
+   "lessonId": "g|sec-1|programming|ar|37",
+   "format": "mcq",
+   "prompt": "العلاقة بين نصف قطر الدائرة ومساحتها تُصنَّف كنموذج:",
+   "options": [
+    "ثابت (Static)",
+    "حتمي (Deterministic)",
+    "احتمالي (Probabilistic)",
+    "ديناميكي (Dynamic)"
+   ],
+   "answer": "ثابت (Static)",
+   "generated": true,
+   "sourcePage": 155,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|37#2",
+   "lessonId": "g|sec-1|programming|ar|37",
+   "format": "mcq",
+   "prompt": "نتيجة رمي النرد تُصنَّف كنموذج:",
+   "options": [
+    "ثابت",
+    "حتمي",
+    "احتمالي",
+    "فيزيائي"
+   ],
+   "answer": "احتمالي",
+   "generated": true,
+   "sourcePage": 155,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|37#3",
+   "lessonId": "g|sec-1|programming|ar|37",
+   "format": "mcq",
+   "prompt": "توقعات الطقس تُصنَّف كنموذج:",
+   "options": [
+    "ثابت",
+    "حتمي",
+    "احتمالي",
+    "تخطيطي"
+   ],
+   "answer": "احتمالي",
+   "generated": true,
+   "sourcePage": 155,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|37#4",
+   "lessonId": "g|sec-1|programming|ar|37",
+   "format": "mcq",
+   "prompt": "العلاقة بين الوقت والمسافة المقطوعة لدراجة تسير بسرعة ثابتة تُصنَّف كنموذج:",
+   "options": [
+    "ثابت",
+    "حتمي",
+    "احتمالي",
+    "تخطيطي"
+   ],
+   "answer": "حتمي",
+   "generated": true,
+   "sourcePage": 155,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|37#5",
+   "lessonId": "g|sec-1|programming|ar|37",
+   "format": "mcq",
+   "prompt": "يُشار إلى تمثيل مبسط لظاهرة مستهدفة باسم:",
+   "options": [
+    "النموذج (Model)",
+    "النمذجة (Modeling)",
+    "المحاكاة (Simulation)",
+    "الارتباط (Correlation)"
+   ],
+   "answer": "النموذج (Model)",
+   "generated": true,
+   "sourcePage": 154,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|37#6",
+   "lessonId": "g|sec-1|programming|ar|37",
+   "format": "mcq",
+   "prompt": "عملية إنشاء نماذج للأحداث أو الظواهر تُسمى:",
+   "options": [
+    "النموذج",
+    "النمذجة",
+    "المحاكاة",
+    "التحليل"
+   ],
+   "answer": "النمذجة",
+   "generated": true,
+   "sourcePage": 156,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|37#7",
+   "lessonId": "g|sec-1|programming|ar|37",
+   "format": "mcq",
+   "prompt": "النموذج الذي لا يخضع للتغييرات بمرور الوقت يُسمى نموذجًا:",
+   "options": [
+    "ديناميكيًّا",
+    "ثابتًا",
+    "احتماليًّا",
+    "تخطيطيًّا"
+   ],
+   "answer": "ثابتًا",
+   "generated": true,
+   "sourcePage": 156,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|37#8",
+   "lessonId": "g|sec-1|programming|ar|37",
+   "format": "mcq",
+   "prompt": "النموذج الذي يتأثر بالتغيرات بمرور الوقت يُسمى نموذجًا:",
+   "options": [
+    "ديناميكيًّا",
+    "ثابتًا",
+    "حتميًّا",
+    "فيزيائيًّا"
+   ],
+   "answer": "ديناميكيًّا",
+   "generated": true,
+   "sourcePage": 156,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|37#9",
+   "lessonId": "g|sec-1|programming|ar|37",
+   "format": "open",
+   "prompt": "صنِّف النماذج الآتية: (أ) نموذج بالستيكي، (ب) مخطط تدفق لبرنامج، (ج) قانون أوم، (د) دمية بالحجم الطبيعي، (ه) خريطة الطريق، (و) نموذج الحمض النووي DNA.",
+   "answer": "نماذج فيزيائية: (أ) و(د) و(و)؛ نماذج تخطيطية: (ب) و(ه)؛ نموذج رياضي: (ج).",
+   "generated": true,
+   "sourcePage": 156,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|38#1",
+   "lessonId": "g|sec-1|programming|ar|38",
+   "format": "mcq",
+   "prompt": "في برامج جداول البيانات، طريقة الإشارة التي تحافظ على ثبات موضع الصف أو العمود للخلية المشار إليها تُسمى:",
+   "options": [
+    "المرجع النسبي (Relative Reference)",
+    "المرجع المطلق (Absolute Reference)",
+    "المرجع الدائري",
+    "المرجع الخارجي"
+   ],
+   "answer": "المرجع المطلق (Absolute Reference)",
+   "generated": true,
+   "sourcePage": 160,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|38#2",
+   "lessonId": "g|sec-1|programming|ar|38",
+   "format": "mcq",
+   "prompt": "في برامج جداول البيانات، طريقة الإشارة التي يتغير فيها موضع الخلية المشار إليها تلقائيًا تُسمى:",
+   "options": [
+    "المرجع النسبي (Relative Reference)",
+    "المرجع المطلق (Absolute Reference)",
+    "المرجع الثابت",
+    "المرجع المنطقي"
+   ],
+   "answer": "المرجع النسبي (Relative Reference)",
+   "generated": true,
+   "sourcePage": 160,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|38#3",
+   "lessonId": "g|sec-1|programming|ar|38",
+   "format": "mcq",
+   "prompt": "في برامج جداول البيانات، الرمز المستخدم لجعل الصيغة تشير دائمًا إلى نفس الخلية حتى عند نسخ الصيغة هو:",
+   "options": [
+    "$",
+    "#",
+    "@",
+    "&"
+   ],
+   "answer": "$",
+   "generated": true,
+   "sourcePage": 160,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|38#4",
+   "lessonId": "g|sec-1|programming|ar|38",
+   "format": "mcq",
+   "prompt": "جدول يحاكي العلاقة بين وقت تدفق المياه وحجمها في حاوية عند سكب الماء بمعدل ثابت: هل يمثل نموذجًا حتميًّا أم احتماليًّا؟",
+   "options": [
+    "نموذج حتمي",
+    "نموذج احتمالي",
+    "نموذج عشوائي",
+    "نموذج ثابت غير متغير"
+   ],
+   "answer": "نموذج حتمي",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|38#5",
+   "lessonId": "g|sec-1|programming|ar|38",
+   "format": "open",
+   "prompt": "في محاكاة حجم الماء بجدول بيانات: حجم الماء = [A] × [B]. املأ الفراغين بالمصطلحات المناسبة.",
+   "answer": "A = معدل تدفق المياه (Water inflow rate)، B = الوقت المنقضي (Elapsed time).",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|38#6",
+   "lessonId": "g|sec-1|programming|ar|38",
+   "format": "open",
+   "prompt": "في محاكاة رسوم الكهرباء حيث استهلاك الطاقة 0.5 كيلوواط وسعر الوحدة 10 جنيه/كيلوواط ساعة: اكتب العلاقة التي تحدد سعر الكهرباء.",
+   "answer": "سعر الكهرباء = استهلاك الطاقة (kW) × سعر الوحدة (جنيه/كيلوواط ساعة) × وقت الاستخدام (ساعة).",
+   "generated": true,
+   "sourcePage": 160,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|39#1",
+   "lessonId": "g|sec-1|programming|ar|39",
+   "format": "mcq",
+   "prompt": "ما المصطلح الذي يطلق على الطريقة التي تحل المشكلات باستخدام الأرقام العشوائية؟",
+   "options": [
+    "طريقة مونت كارلو",
+    "طريقة المربعات الصغرى",
+    "تحليل الانحدار",
+    "الجدولة المتقاطعة"
+   ],
+   "answer": "طريقة مونت كارلو",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|39#2",
+   "lessonId": "g|sec-1|programming|ar|39",
+   "format": "mcq",
+   "prompt": "كيف تتغير دقة القيمة المقدرة ل Pi مع زيادة عدد النقاط المرسومة داخل المربع؟",
+   "options": [
+    "تقل الدقة",
+    "تزداد الدقة",
+    "لا تتغير الدقة",
+    "تصبح القيمة صفرًا"
+   ],
+   "answer": "تزداد الدقة",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|39#3",
+   "lessonId": "g|sec-1|programming|ar|39",
+   "format": "mcq",
+   "prompt": "عند رسم 10,000 نقطة عشوائيًا داخل مربع وُجد أن 8,000 منها داخل ربع دائرة. ما القيمة التقريبية ل Pi؟",
+   "options": [
+    "2.5",
+    "3.14",
+    "3.2",
+    "4"
+   ],
+   "answer": "3.2",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|39#4",
+   "lessonId": "g|sec-1|programming|ar|39",
+   "format": "mcq",
+   "prompt": "الترتيب الصحيح لوسائط دالة IF في برامج جداول البيانات هو:",
+   "options": [
+    "تعبير منطقي، قيمة إذا صحيح، قيمة إذا كانت خاطئة",
+    "قيمة إذا صحيح، تعبير منطقي، قيمة إذا كانت خاطئة",
+    "قيمة إذا كانت خاطئة، قيمة إذا صحيح، تعبير منطقي",
+    "تعبير منطقي، قيمة إذا كانت خاطئة، قيمة إذا صحيح"
+   ],
+   "answer": "تعبير منطقي، قيمة إذا صحيح، قيمة إذا كانت خاطئة",
+   "generated": true,
+   "sourcePage": 164,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|39#5",
+   "lessonId": "g|sec-1|programming|ar|39",
+   "format": "mcq",
+   "prompt": "لعرض الرقم 1 في الخلية B3 إذا كانت النتيجة في A3 تساوي 60 أو أكثر، و0 إذا لم تكن كذلك، تُستخدم الدالة:",
+   "options": [
+    "=IF(A3 <= 60, 1, 0)",
+    "=IF(A3 <= 60, 0, 1)",
+    "=IF(A3 >= 60, 1, 0)",
+    "=IF(A3 >= 60, 0, 1)"
+   ],
+   "answer": "=IF(A3 >= 60, 1, 0)",
+   "generated": true,
+   "sourcePage": 164,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|40#1",
+   "lessonId": "g|sec-1|programming|ar|40",
+   "format": "mcq",
+   "prompt": "في نمذجة طابور الانتظار، كيف يُحسب وقت الانتظار؟",
+   "options": [
+    "وقت الانتظار = وقت بدء الخدمة - وقت الوصول",
+    "وقت الانتظار = وقت الوصول - وقت بدء الخدمة",
+    "وقت الانتظار = وقت انتهاء الخدمة + وقت الوصول",
+    "وقت الانتظار = مدة الخدمة × عدد العملاء"
+   ],
+   "answer": "وقت الانتظار = وقت بدء الخدمة - وقت الوصول",
+   "generated": true,
+   "sourcePage": 165,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|40#2",
+   "lessonId": "g|sec-1|programming|ar|40",
+   "format": "mcq",
+   "prompt": "في نمذجة طابور الانتظار، كيف يُحسب وقت انتهاء الخدمة؟",
+   "options": [
+    "وقت انتهاء الخدمة = وقت بدء الخدمة + مدة الخدمة",
+    "وقت انتهاء الخدمة = وقت الوصول + وقت الانتظار",
+    "وقت انتهاء الخدمة = وقت بدء الخدمة - مدة الخدمة",
+    "وقت انتهاء الخدمة = وقت الوصول - مدة الخدمة"
+   ],
+   "answer": "وقت انتهاء الخدمة = وقت بدء الخدمة + مدة الخدمة",
+   "generated": true,
+   "sourcePage": 165,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|40#3",
+   "lessonId": "g|sec-1|programming|ar|40",
+   "format": "mcq",
+   "prompt": "عندما يكون هناك عميل سابق عند الكاشير (يوجد طابور)، فإن وقت بدء خدمة العميل الجديد يساوي:",
+   "options": [
+    "الوقت الذي وصل فيه العميل إلى الكاشير",
+    "الوقت الذي انتهى فيه العميل السابق من الحصول على الخدمة",
+    "الوقت الذي بدأ فيه العميل السابق خدمته",
+    "الوقت الذي يغادر فيه العميل المتجر"
+   ],
+   "answer": "الوقت الذي انتهى فيه العميل السابق من الحصول على الخدمة",
+   "generated": true,
+   "sourcePage": 165,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|40#4",
+   "lessonId": "g|sec-1|programming|ar|40",
+   "format": "mcq",
+   "prompt": "يُطبَّق نموذج قائمة الانتظار (Queue) أيضًا على:",
+   "options": [
+    "معالجة المهام في وحدة المعالجة المركزية وطابور الطباعة في الطابعة",
+    "حساب الفائدة البنكية فقط",
+    "رسم المخططات المبعثرة",
+    "تحويل أسماء النطاقات إلى عناوين IP"
+   ],
+   "answer": "معالجة المهام في وحدة المعالجة المركزية وطابور الطباعة في الطابعة",
+   "generated": true,
+   "sourcePage": 165,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|41#1",
+   "lessonId": "g|sec-1|programming|ar|41",
+   "format": "mcq",
+   "prompt": "يُشار إلى طريقة أو إجراء لحل مشكلة معينة باسم:",
+   "options": [
+    "برنامج",
+    "خوارزمية",
+    "مخطط انسيابي",
+    "لغة الآلة"
+   ],
+   "answer": "خوارزمية",
+   "generated": true,
+   "sourcePage": 170,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|41#2",
+   "lessonId": "g|sec-1|programming|ar|41",
+   "format": "mcq",
+   "prompt": "اللغة التي أُنشئت لتوجيه جهاز الكمبيوتر لتنفيذ تعليمات تُسمى:",
+   "options": [
+    "لغة برمجة",
+    "لغة الآلة",
+    "خوارزمية",
+    "مخطط نشاط"
+   ],
+   "answer": "لغة برمجة",
+   "generated": true,
+   "sourcePage": 170,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|41#3",
+   "lessonId": "g|sec-1|programming|ar|41",
+   "format": "mcq",
+   "prompt": "إنشاء برنامج باستخدام لغة البرمجة يُسمى:",
+   "options": [
+    "برمجة",
+    "خوارزمية",
+    "تجميع",
+    "ترجمة"
+   ],
+   "answer": "برمجة",
+   "generated": true,
+   "sourcePage": 170,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|41#4",
+   "lessonId": "g|sec-1|programming|ar|41",
+   "format": "mcq",
+   "prompt": "يتم تحويل لغة البرمجة إلى ما يمكن لجهاز الكمبيوتر فهمه، وهو مجموعة من التعليمات من الأصفار والآحاد، وتُسمى:",
+   "options": [
+    "لغة الآلة",
+    "شفرة المصدر",
+    "مخطط انسيابي",
+    "مخطط النشاط"
+   ],
+   "answer": "لغة الآلة",
+   "generated": true,
+   "sourcePage": 170,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|41#5",
+   "lessonId": "g|sec-1|programming|ar|41",
+   "format": "open",
+   "prompt": "في المخططات الانسيابية، ما الرمز المناسب لكل معنى: (1) بداية/نهاية، (2) عرض على الشاشة، (3) إدخال وإخراج البيانات، (4) العمليات، (5) التفرع حسب الشروط، (6) بداية/نهاية التكرار، (7) تدفق البيانات والتحكم؟",
+   "answer": "(1) Terminal، (2) Display، (3) Data، (4) Process، (5) Conditional branch، (6) Repetition، (7) Line.",
+   "generated": true,
+   "sourcePage": 170,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|41#6",
+   "lessonId": "g|sec-1|programming|ar|41",
+   "format": "mcq",
+   "prompt": "المخطط المناسب لتمثيل تدفق عملية واحدة يُسمى:",
+   "options": [
+    "مخطط انسيابي",
+    "مخطط نشاط",
+    "مخطط مبعثر",
+    "مخطط صندوق وشوارب"
+   ],
+   "answer": "مخطط انسيابي",
+   "generated": true,
+   "sourcePage": 171,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|41#7",
+   "lessonId": "g|sec-1|programming|ar|41",
+   "format": "mcq",
+   "prompt": "المخطط المناسب لتمثيل تدفق العمليات المتوازية يُسمى:",
+   "options": [
+    "مخطط انسيابي",
+    "مخطط نشاط",
+    "مخطط مبعثر",
+    "مخطط التوزيع التكراري"
+   ],
+   "answer": "مخطط نشاط",
+   "generated": true,
+   "sourcePage": 171,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|42#1",
+   "lessonId": "g|sec-1|programming|ar|42",
+   "format": "mcq",
+   "prompt": "أي برنامج يعرض \"HelloWorld!\"؟",
+   "options": [
+    "HelloWorld!",
+    "'HelloWorld!'",
+    "print (HelloWorld!)",
+    "print ('HelloWorld!')"
+   ],
+   "answer": "print ('HelloWorld!')",
+   "generated": true,
+   "sourcePage": 173,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|42#2",
+   "lessonId": "g|sec-1|programming|ar|42",
+   "format": "mcq",
+   "prompt": "أي برنامج يعرض \"Mr. Suzuki\"؟",
+   "options": [
+    "print (name)",
+    "print (name) ثم name == 'Mr.Suzuki'",
+    "name = 'Mr.Suzuki' ثم print (name)",
+    "name == 'Mr.Suzuki' ثم print (name)"
+   ],
+   "answer": "name = 'Mr.Suzuki' ثم print (name)",
+   "generated": true,
+   "sourcePage": 173,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|42#3",
+   "lessonId": "g|sec-1|programming|ar|42",
+   "format": "mcq",
+   "prompt": "عند تنفيذ a = 6 ثم print(a + 4)، تكون النتيجة:",
+   "options": [
+    "4",
+    "6",
+    "10",
+    "64"
+   ],
+   "answer": "10",
+   "generated": true,
+   "sourcePage": 173,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|42#4",
+   "lessonId": "g|sec-1|programming|ar|42",
+   "format": "mcq",
+   "prompt": "عند تنفيذ a = 6 ثم print(a // 2)، تكون النتيجة:",
+   "options": [
+    "2",
+    "3",
+    "3.0",
+    "12"
+   ],
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 173,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|42#5",
+   "lessonId": "g|sec-1|programming|ar|42",
+   "format": "mcq",
+   "prompt": "عند تنفيذ a = 6 ثم print(a ** 3)، تكون النتيجة:",
+   "options": [
+    "18",
+    "36",
+    "216",
+    "666"
+   ],
+   "answer": "216",
+   "generated": true,
+   "sourcePage": 173,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|42#6",
+   "lessonId": "g|sec-1|programming|ar|42",
+   "format": "mcq",
+   "prompt": "أي برنامج يعرض \"Nice to meet you\"؟",
+   "options": [
+    "print('Nice to meet you)",
+    "print(Nice to meet you)",
+    "'Nice to meet you'",
+    "Nice to meet you"
+   ],
+   "answer": "print('Nice to meet you)",
+   "generated": true,
+   "sourcePage": 174,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|42#7",
+   "lessonId": "g|sec-1|programming|ar|42",
+   "format": "open",
+   "prompt": "أكمل البرنامج الذي يعرض إجمالي ومتوسط الأعداد الصحيحة من 1 إلى 10: total = 0 / for i in range(1, A): / total = total B i / average = C / 10",
+   "answer": "A = 11، B = +، C = total.",
+   "generated": true,
+   "sourcePage": 179,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|42#8",
+   "lessonId": "g|sec-1|programming|ar|42",
+   "format": "mcq",
+   "prompt": "ما نتيجة تنفيذ: for i in range(0, 5, 1): print(i) ؟",
+   "options": [
+    "1 2 3 4 5",
+    "0 1 2 3 4",
+    "0 1 2 3 4 5",
+    "1 2 3 4"
+   ],
+   "answer": "0 1 2 3 4",
+   "generated": true,
+   "sourcePage": 179,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|42#9",
+   "lessonId": "g|sec-1|programming|ar|42",
+   "format": "mcq",
+   "prompt": "أي برنامج ينتج نفس نتيجة: for i in range(3): print(i) ؟",
+   "options": [
+    "for i in range(0, 3): print(i)",
+    "for i in range(0, 3, 1): print(3)",
+    "for i in range(0, 3, 2): print(i)",
+    "for i in range(0, 3): print(3)"
+   ],
+   "answer": "for i in range(0, 3): print(i)",
+   "generated": true,
+   "sourcePage": 180,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|42#10",
+   "lessonId": "g|sec-1|programming|ar|42",
+   "format": "mcq",
+   "prompt": "عند تنفيذ: x = 7 / if x < 3: print(\"We will seat you at the counter\") / elif x <= 10: print(\"We will seat you at a table\") / else: print(\"No seats are available\") — ما الناتج؟",
+   "options": [
+    "We will seat you at the counter",
+    "We will seat you at a table",
+    "No seats are available",
+    "لا يطبع شيئًا"
+   ],
+   "answer": "We will seat you at a table",
+   "generated": true,
+   "sourcePage": 180,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|43#1",
+   "lessonId": "g|sec-1|programming|ar|43",
+   "format": "mcq",
+   "prompt": "في بايثون: a = [0, 1, 2, 3] ثم print(a[1]). ما الناتج؟",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 185,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|43#2",
+   "lessonId": "g|sec-1|programming|ar|43",
+   "format": "mcq",
+   "prompt": "في بايثون: a = ['A'] ثم a.append('B') ثم a.append('C') ثم print(a[1]). ما الناتج؟",
+   "options": [
+    "'A'",
+    "'B'",
+    "'C'",
+    "['A', 'B']"
+   ],
+   "answer": "'B'",
+   "generated": true,
+   "sourcePage": 185,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|43#3",
+   "lessonId": "g|sec-1|programming|ar|43",
+   "format": "mcq",
+   "prompt": "في بايثون: a = [['Japanese', 'Mathematics', 'English'], ['Social studies', 'Science', 'Information studies']] ثم print(a[1][2]). ما الناتج؟",
+   "options": [
+    "English",
+    "Science",
+    "Information studies",
+    "Social studies"
+   ],
+   "answer": "Information studies",
+   "generated": true,
+   "sourcePage": 185,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|43#4",
+   "lessonId": "g|sec-1|programming|ar|43",
+   "format": "open",
+   "prompt": "أكمل برنامج إيجاد القيمة الدنيا في مصفوفة: a = [24, 43, 9, 25, 17] / min = A / for i in range(0, B, 1): / if a[i] < min: / min = C",
+   "answer": "A = a[0]، B = 5، C = a[i].",
+   "generated": true,
+   "sourcePage": 185,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|43#5",
+   "lessonId": "g|sec-1|programming|ar|43",
+   "format": "open",
+   "prompt": "أكمل برنامج عدّ العناصر التي تزيد عن 10 في المصفوفة a = [12, 8, 9, 13, 11]: count = 0 / for i in range(A, B, 1): / if C > 10: / count = count + 1",
+   "answer": "A = 0، B = 5، C = a[i].",
+   "generated": true,
+   "sourcePage": 185,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|43#6",
+   "lessonId": "g|sec-1|programming|ar|43",
+   "format": "mcq",
+   "prompt": "في بايثون، تبدأ أرقام العناصر (index) في المصفوفة من:",
+   "options": [
+    "0",
+    "1",
+    "-1",
+    "حسب تعريف المصفوفة"
+   ],
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 182,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|44#1",
+   "lessonId": "g|sec-1|programming|ar|44",
+   "format": "open",
+   "prompt": "أكمل تعريف دالة تجمع رقمين: A add_numbers(a, b): / return B / result = add_numbers(3, 5) / print(result)",
+   "answer": "A = def، B = a + b (والناتج 8).",
+   "generated": true,
+   "sourcePage": 189,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|44#2",
+   "lessonId": "g|sec-1|programming|ar|44",
+   "format": "open",
+   "prompt": "أكمل دالة حساب مساحة شكل رباعي: def area(width, height): / S = A / B S / ثم area(10, 6) و area(7, 5)",
+   "answer": "A = width * height، B = return؛ والناتجان 60 و35.",
+   "generated": true,
+   "sourcePage": 189,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|44#3",
+   "lessonId": "g|sec-1|programming|ar|44",
+   "format": "open",
+   "prompt": "أكمل دالة تصنيف حجم البيضة: def check_size(weight): / if weight < 45: print(\"S\") / elif weight A 55: print(\"M\") / B: print(\"L\")",
+   "answer": "A = \"<\" (أي weight < 55)، B = else.",
+   "generated": true,
+   "sourcePage": 189,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|44#4",
+   "lessonId": "g|sec-1|programming|ar|44",
+   "format": "mcq",
+   "prompt": "ما المصطلح الذي يطلق على دالة توفر كميزة قياسية للغة البرمجة مثل print()؟",
+   "options": [
+    "دالة مدمجة (built-in function)",
+    "دالة معرّفة من المستخدم",
+    "متغير عام",
+    "وسيطة (argument)"
+   ],
+   "answer": "دالة مدمجة (built-in function)",
+   "generated": true,
+   "sourcePage": 189,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|44#5",
+   "lessonId": "g|sec-1|programming|ar|44",
+   "format": "mcq",
+   "prompt": "في تعريف الدالة def function_name(...): ما المصطلح الذي يطلق على القيمة داخل الأقواس التي تُمرَّر إلى الدالة؟",
+   "options": [
+    "قيمة الإرجاع",
+    "وسيطة (argument)",
+    "مكمل",
+    "رقم عشوائي"
+   ],
+   "answer": "وسيطة (argument)",
+   "generated": true,
+   "sourcePage": 188,
+   "source": "printed"
   }
  ],
  "perLesson": [
@@ -1911,22 +3931,22 @@
   {
    "lessonId": "g|sec-1|programming|ar|23",
    "title": "شبكات الكمبيوتر",
-   "count": 16
+   "count": 19
   },
   {
    "lessonId": "g|sec-1|programming|ar|24",
    "title": "عناوين IP وأسماء النطاقات",
-   "count": 0
+   "count": 6
   },
   {
    "lessonId": "g|sec-1|programming|ar|25",
    "title": "بروتوكول الاتصال",
-   "count": 0
+   "count": 8
   },
   {
    "lessonId": "g|sec-1|programming|ar|26",
    "title": "آلية عمل صفحات الويب والبريد الإلكتروني",
-   "count": 0
+   "count": 6
   },
   {
    "lessonId": "g|sec-1|programming|ar|27",
@@ -1936,27 +3956,27 @@
   {
    "lessonId": "g|sec-1|programming|ar|28",
    "title": "سرعة نقل البيانات على الشبكات",
-   "count": 0
+   "count": 15
   },
   {
    "lessonId": "g|sec-1|programming|ar|29",
    "title": "قواعد البيانات [1]",
-   "count": 0
+   "count": 8
   },
   {
    "lessonId": "g|sec-1|programming|ar|30",
    "title": "قواعد بيانات [2]",
-   "count": 0
+   "count": 5
   },
   {
    "lessonId": "g|sec-1|programming|ar|31",
    "title": "أنواع البيانات والتحليل",
-   "count": 0
+   "count": 5
   },
   {
    "lessonId": "g|sec-1|programming|ar|32",
    "title": "تحليل البيانات [1]",
-   "count": 0
+   "count": 10
   },
   {
    "lessonId": "g|sec-1|programming|ar|33",
@@ -1971,52 +3991,52 @@
   {
    "lessonId": "g|sec-1|programming|ar|35",
    "title": "تحليل البيانات [4]",
-   "count": 0
+   "count": 4
   },
   {
    "lessonId": "g|sec-1|programming|ar|36",
    "title": "تحليل البيانات [5]",
-   "count": 0
+   "count": 3
   },
   {
    "lessonId": "g|sec-1|programming|ar|37",
    "title": "النمذجة",
-   "count": 0
+   "count": 8
   },
   {
    "lessonId": "g|sec-1|programming|ar|38",
    "title": "المحاكاة [1]",
-   "count": 0
+   "count": 4
   },
   {
    "lessonId": "g|sec-1|programming|ar|39",
    "title": "المحاكاة [2]",
-   "count": 0
+   "count": 5
   },
   {
    "lessonId": "g|sec-1|programming|ar|40",
    "title": "Queues (قوائم الانتظار)",
-   "count": 0
+   "count": 4
   },
   {
    "lessonId": "g|sec-1|programming|ar|41",
    "title": "الخوارزميات",
-   "count": 0
+   "count": 6
   },
   {
    "lessonId": "g|sec-1|programming|ar|42",
    "title": "أساسيات البرمجة [1]",
-   "count": 0
+   "count": 9
   },
   {
    "lessonId": "g|sec-1|programming|ar|43",
    "title": "أساسيات البرمجة [2]",
-   "count": 0
+   "count": 4
   },
   {
    "lessonId": "g|sec-1|programming|ar|44",
    "title": "البرمجة التطبيقية [1]",
-   "count": 0
+   "count": 2
   },
   {
    "lessonId": "g|sec-1|programming|ar|45",
