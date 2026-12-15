@@ -1,0 +1,12 @@
+# كيت تصميم متبرّع بيه (أدوات ومكوّنات جاهزة)، مش كود المشروع
+.agents/** linguist-vendored
+
+# صفحات التشخيص والوثائق مش كود تطبيق
+docs/** linguist-documentation
+
+# مخرجات بناء وملفات مولّدة
+dist/** linguist-generated linguist-vendored
+.next/** linguist-generated linguist-vendored
+package-lock.json linguist-generated
+*.min.js linguist-generated
+*.min.css linguist-generated
