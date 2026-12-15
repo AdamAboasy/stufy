@@ -45,6 +45,8 @@ import g_sec_2_chemistry_en from './g_sec-2_chemistry_en.json';
 import g_sec_2_chemistry_fr from './g_sec-2_chemistry_fr.json';
 import g_sec_2_ict_en from './g_sec-2_ict_en.json';
 import g_sec_2_psychology_ar from './g_sec-2_psychology_ar.json';
+import g_sec_3_arabic_ar from './g_sec-3_arabic_ar.json';
+import g_sec_3_chemistry_ar from './g_sec-3_chemistry_ar.json';
 import g_sec_3_ict_ar from './g_sec-3_ict_ar.json';
 import g_sec_3_ict_en from './g_sec-3_ict_en.json';
 import g_sec_3_math_applied_en from './g_sec-3_math-applied_en.json';
@@ -105,6 +107,8 @@ const BANKS: Record<string, QuestionBank> = {
   'g|sec-2|chemistry|fr': g_sec_2_chemistry_fr as QuestionBank,
   'g|sec-2|ict|en': g_sec_2_ict_en as QuestionBank,
   'g|sec-2|psychology|ar': g_sec_2_psychology_ar as QuestionBank,
+  'g|sec-3|arabic|ar': g_sec_3_arabic_ar as QuestionBank,
+  'g|sec-3|chemistry|ar': g_sec_3_chemistry_ar as QuestionBank,
   'g|sec-3|ict|ar': g_sec_3_ict_ar as QuestionBank,
   'g|sec-3|ict|en': g_sec_3_ict_en as QuestionBank,
   'g|sec-3|math-applied|en': g_sec_3_math_applied_en as QuestionBank,
