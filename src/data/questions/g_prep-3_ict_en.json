@@ -1,0 +1,460 @@
+{
+ "bookKey": "g|prep-3|ict|en",
+ "generated": true,
+ "questions": [
+  {
+   "id": "g|prep-3|ict|en|0#1",
+   "lessonId": "g|prep-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "Computational thinking is best described as:",
+   "options": [
+    "A systematic way of thinking that helps solve problems like a computer",
+    "A programming language used to build apps",
+    "A type of computer hardware",
+    "A social media application"
+   ],
+   "answer": "A systematic way of thinking that helps solve problems like a computer",
+   "generated": true,
+   "sourcePage": 5
+  },
+  {
+   "id": "g|prep-3|ict|en|0#2",
+   "lessonId": "g|prep-3|ict|en|0",
+   "format": "blank",
+   "prompt": "The four steps of computational thinking are problem decomposition, pattern recognition, abstraction, and ______ design.",
+   "answer": "algorithm",
+   "generated": true,
+   "sourcePage": 5
+  },
+  {
+   "id": "g|prep-3|ict|en|0#3",
+   "lessonId": "g|prep-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "Which computational thinking step means breaking a large problem into smaller parts?",
+   "options": [
+    "Problem decomposition",
+    "Pattern recognition",
+    "Abstraction",
+    "Algorithm design"
+   ],
+   "answer": "Problem decomposition",
+   "generated": true,
+   "sourcePage": 6
+  },
+  {
+   "id": "g|prep-3|ict|en|1#1",
+   "lessonId": "g|prep-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "An algorithm is:",
+   "options": [
+    "A set of ordered and logical steps for solving a specific problem",
+    "A computer screen shape",
+    "A file format for images",
+    "A type of network cable"
+   ],
+   "answer": "A set of ordered and logical steps for solving a specific problem",
+   "generated": true,
+   "sourcePage": 20
+  },
+  {
+   "id": "g|prep-3|ict|en|1#2",
+   "lessonId": "g|prep-3|ict|en|1",
+   "format": "blank",
+   "prompt": "In a flowchart, the diamond shape is used for ______ .",
+   "answer": "decision making",
+   "generated": true,
+   "sourcePage": 20
+  },
+  {
+   "id": "g|prep-3|ict|en|1#3",
+   "lessonId": "g|prep-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "Which shape in a flowchart is used for input and output?",
+   "options": [
+    "Parallelogram",
+    "Oval",
+    "Rectangle",
+    "Diamond"
+   ],
+   "answer": "Parallelogram",
+   "generated": true,
+   "sourcePage": 21
+  },
+  {
+   "id": "g|prep-3|ict|en|2#1",
+   "lessonId": "g|prep-3|ict|en|2",
+   "format": "mcq",
+   "prompt": "A string in Python is:",
+   "options": [
+    "A sequence of characters enclosed in double or single quotes",
+    "A number used for arithmetic",
+    "A type of loop",
+    "A function that adds two numbers"
+   ],
+   "answer": "A sequence of characters enclosed in double or single quotes",
+   "generated": true,
+   "sourcePage": 36
+  },
+  {
+   "id": "g|prep-3|ict|en|2#2",
+   "lessonId": "g|prep-3|ict|en|2",
+   "format": "blank",
+   "prompt": "In Python, string indexing starts from ______ .",
+   "answer": "zero",
+   "generated": true,
+   "sourcePage": 36
+  },
+  {
+   "id": "g|prep-3|ict|en|2#3",
+   "lessonId": "g|prep-3|ict|en|2",
+   "format": "mcq",
+   "prompt": "What does text[-1] return for text = \"hello\"?",
+   "options": [
+    "o",
+    "h",
+    "e",
+    "An error"
+   ],
+   "answer": "o",
+   "generated": true,
+   "sourcePage": 37
+  },
+  {
+   "id": "g|prep-3|ict|en|3#1",
+   "lessonId": "g|prep-3|ict|en|3",
+   "format": "mcq",
+   "prompt": "A function is:",
+   "options": [
+    "A set of instructions written once and used many times in a program",
+    "A variable that stores one value",
+    "A kind of error message",
+    "A list of strings"
+   ],
+   "answer": "A set of instructions written once and used many times in a program",
+   "generated": true,
+   "sourcePage": 46
+  },
+  {
+   "id": "g|prep-3|ict|en|3#2",
+   "lessonId": "g|prep-3|ict|en|3",
+   "format": "blank",
+   "prompt": "Values passed to a function so that it can work on them are called ______ .",
+   "answer": "parameters",
+   "generated": true,
+   "sourcePage": 46
+  },
+  {
+   "id": "g|prep-3|ict|en|3#3",
+   "lessonId": "g|prep-3|ict|en|3",
+   "format": "mcq",
+   "prompt": "In the Python definition def add_numbers(a, b):, what are a and b?",
+   "options": [
+    "Parameters of the function",
+    "Names of two variables outside the function",
+    "Loops inside the function",
+    "Strings printed by the function"
+   ],
+   "answer": "Parameters of the function",
+   "generated": true,
+   "sourcePage": 47
+  },
+  {
+   "id": "g|prep-3|ict|en|4#1",
+   "lessonId": "g|prep-3|ict|en|4",
+   "format": "mcq",
+   "prompt": "Which error appears when the program tries to convert a word into a number with int()?",
+   "options": [
+    "ValueError",
+    "NameError",
+    "IndexError",
+    "SyntaxError"
+   ],
+   "answer": "ValueError",
+   "generated": true,
+   "sourcePage": 55
+  },
+  {
+   "id": "g|prep-3|ict|en|4#2",
+   "lessonId": "g|prep-3|ict|en|4",
+   "format": "blank",
+   "prompt": "To handle an expected error without stopping the program, Python uses try and ______ .",
+   "answer": "except",
+   "generated": true,
+   "sourcePage": 55
+  },
+  {
+   "id": "g|prep-3|ict|en|4#3",
+   "lessonId": "g|prep-3|ict|en|4",
+   "format": "mcq",
+   "prompt": "What does the except block do in a Python program?",
+   "options": [
+    "Runs when an error happens inside try",
+    "Repeats the try block forever",
+    "Stops the whole program",
+    "Deletes the user input"
+   ],
+   "answer": "Runs when an error happens inside try",
+   "generated": true,
+   "sourcePage": 56
+  },
+  {
+   "id": "g|prep-3|ict|en|5#1",
+   "lessonId": "g|prep-3|ict|en|5",
+   "format": "mcq",
+   "prompt": "An artificial intelligence model differs from a traditional program because it:",
+   "options": [
+    "Learns from data instead of relying on fixed written commands",
+    "Needs no data at all",
+    "Cannot predict anything",
+    "Works only without a computer"
+   ],
+   "answer": "Learns from data instead of relying on fixed written commands",
+   "generated": true,
+   "sourcePage": 65
+  },
+  {
+   "id": "g|prep-3|ict|en|5#2",
+   "lessonId": "g|prep-3|ict|en|5",
+   "format": "blank",
+   "prompt": "An artificial intelligence model learns a ______ from past data and uses it to predict new results.",
+   "answer": "pattern",
+   "generated": true,
+   "sourcePage": 65
+  },
+  {
+   "id": "g|prep-3|ict|en|5#3",
+   "lessonId": "g|prep-3|ict|en|5",
+   "format": "mcq",
+   "prompt": "Prediction means estimating an unknown value based on:",
+   "options": [
+    "Previous data that contains a pattern",
+    "Random guessing without data",
+    "The size of the program file",
+    "The colour of the screen"
+   ],
+   "answer": "Previous data that contains a pattern",
+   "generated": true,
+   "sourcePage": 66
+  },
+  {
+   "id": "g|prep-3|ict|en|6#1",
+   "lessonId": "g|prep-3|ict|en|6",
+   "format": "mcq",
+   "prompt": "The three sources rule for verifying information produced with artificial intelligence puts which source first?",
+   "options": [
+    "The artificial intelligence, used only for an initial idea",
+    "A search engine or encyclopedia",
+    "A government website",
+    "A scientific journal"
+   ],
+   "answer": "The artificial intelligence, used only for an initial idea",
+   "generated": true,
+   "sourcePage": 75
+  },
+  {
+   "id": "g|prep-3|ict|en|6#2",
+   "lessonId": "g|prep-3|ict|en|6",
+   "format": "blank",
+   "prompt": "Passing off other people's text or ideas as your own without citing the source is called ______ .",
+   "answer": "plagiarism",
+   "generated": true,
+   "sourcePage": 75
+  },
+  {
+   "id": "g|prep-3|ict|en|6#3",
+   "lessonId": "g|prep-3|ict|en|6",
+   "format": "mcq",
+   "prompt": "Why should you check the output of an artificial intelligence application?",
+   "options": [
+    "It may quote passages from other works without citing their source",
+    "It never gives any information",
+    "It always refuses to answer",
+    "It cannot produce text"
+   ],
+   "answer": "It may quote passages from other works without citing their source",
+   "generated": true,
+   "sourcePage": 75
+  },
+  {
+   "id": "g|prep-3|ict|en|7#1",
+   "lessonId": "g|prep-3|ict|en|7",
+   "format": "mcq",
+   "prompt": "Loot boxes in video games are described in the lesson as similar to:",
+   "options": [
+    "Legalized gambling",
+    "A school exam",
+    "A programming language",
+    "A kind of antivirus software"
+   ],
+   "answer": "Legalized gambling",
+   "generated": true,
+   "sourcePage": 79
+  },
+  {
+   "id": "g|prep-3|ict|en|7#2",
+   "lessonId": "g|prep-3|ict|en|7",
+   "format": "blank",
+   "prompt": "The psychological tricks games use to keep players addicted are called Dark ______ .",
+   "answer": "Patterns",
+   "generated": true,
+   "sourcePage": 79
+  },
+  {
+   "id": "g|prep-3|ict|en|7#3",
+   "lessonId": "g|prep-3|ict|en|7",
+   "format": "mcq",
+   "prompt": "Which measure is used worldwide to limit the harm of games rated dangerous for children under 18?",
+   "options": [
+    "Limiting children's playing time to weekends with a weekly maximum",
+    "Giving every child a free copy",
+    "Removing all games from shops",
+    "Allowing unlimited play at school"
+   ],
+   "answer": "Limiting children's playing time to weekends with a weekly maximum",
+   "generated": true,
+   "sourcePage": 79
+  },
+  {
+   "id": "g|prep-3|ict|en|8#1",
+   "lessonId": "g|prep-3|ict|en|8",
+   "format": "mcq",
+   "prompt": "A deepfake is:",
+   "options": [
+    "The use of artificial intelligence to make fake images, videos or voices that look real",
+    "A very large computer file",
+    "A type of network cable",
+    "A programming language for robots"
+   ],
+   "answer": "The use of artificial intelligence to make fake images, videos or voices that look real",
+   "generated": true,
+   "sourcePage": 83
+  },
+  {
+   "id": "g|prep-3|ict|en|8#2",
+   "lessonId": "g|prep-3|ict|en|8",
+   "format": "blank",
+   "prompt": "In GANs technology, the ______ creates fake data and tries to make it look as real as possible.",
+   "answer": "Generator",
+   "generated": true,
+   "sourcePage": 83
+  },
+  {
+   "id": "g|prep-3|ict|en|8#3",
+   "lessonId": "g|prep-3|ict|en|8",
+   "format": "mcq",
+   "prompt": "What is the job of the Discriminator in GANs technology?",
+   "options": [
+    "Detecting whether the data is real or fake",
+    "Creating the fake data",
+    "Storing the data in a database",
+    "Printing the data on paper"
+   ],
+   "answer": "Detecting whether the data is real or fake",
+   "generated": true,
+   "sourcePage": 83
+  }
+ ],
+ "perLesson": [
+  {
+   "lessonId": "g|prep-3|ict|en|0",
+   "title": "Lesson 1: Computational Thinking and Problem Solving",
+   "count": 3
+  },
+  {
+   "lessonId": "g|prep-3|ict|en|1",
+   "title": "Lesson 2: Artificial Intelligence Algorithms",
+   "count": 3
+  },
+  {
+   "lessonId": "g|prep-3|ict|en|2",
+   "title": "Lesson 3: Strings and Lists in Python",
+   "count": 3
+  },
+  {
+   "lessonId": "g|prep-3|ict|en|3",
+   "title": "Lesson 4: Functions with Parameters in Python",
+   "count": 3
+  },
+  {
+   "lessonId": "g|prep-3|ict|en|4",
+   "title": "Lesson 5: Handling User Input Errors in Python",
+   "count": 3
+  },
+  {
+   "lessonId": "g|prep-3|ict|en|5",
+   "title": "Lesson 1: Prediction Using an Artificial Intelligence Model",
+   "count": 3
+  },
+  {
+   "lessonId": "g|prep-3|ict|en|6",
+   "title": "Lesson 2: Artificial Intelligence and Intellectual Property Rights",
+   "count": 3
+  },
+  {
+   "lessonId": "g|prep-3|ict|en|7",
+   "title": "Lesson 3: Cyber Awareness and Dangerous Electronic Games",
+   "count": 3
+  },
+  {
+   "lessonId": "g|prep-3|ict|en|8",
+   "title": "Lesson 4: Artificial Intelligence and Deepfakes",
+   "count": 3
+  }
+ ],
+ "lessons": [
+  {
+   "lessonId": "g|prep-3|ict|en|0",
+   "title": "Lesson 1: Computational Thinking and Problem Solving",
+   "printedPage": 5,
+   "pageTo": 19
+  },
+  {
+   "lessonId": "g|prep-3|ict|en|1",
+   "title": "Lesson 2: Artificial Intelligence Algorithms",
+   "printedPage": 20,
+   "pageTo": 34
+  },
+  {
+   "lessonId": "g|prep-3|ict|en|2",
+   "title": "Lesson 3: Strings and Lists in Python",
+   "printedPage": 35,
+   "pageTo": 45
+  },
+  {
+   "lessonId": "g|prep-3|ict|en|3",
+   "title": "Lesson 4: Functions with Parameters in Python",
+   "printedPage": 46,
+   "pageTo": 54
+  },
+  {
+   "lessonId": "g|prep-3|ict|en|4",
+   "title": "Lesson 5: Handling User Input Errors in Python",
+   "printedPage": 55,
+   "pageTo": 64
+  },
+  {
+   "lessonId": "g|prep-3|ict|en|5",
+   "title": "Lesson 1: Prediction Using an Artificial Intelligence Model",
+   "printedPage": 65,
+   "pageTo": 74
+  },
+  {
+   "lessonId": "g|prep-3|ict|en|6",
+   "title": "Lesson 2: Artificial Intelligence and Intellectual Property Rights",
+   "printedPage": 75,
+   "pageTo": 78
+  },
+  {
+   "lessonId": "g|prep-3|ict|en|7",
+   "title": "Lesson 3: Cyber Awareness and Dangerous Electronic Games",
+   "printedPage": 79,
+   "pageTo": 82
+  },
+  {
+   "lessonId": "g|prep-3|ict|en|8",
+   "title": "Lesson 4: Artificial Intelligence and Deepfakes",
+   "printedPage": 83,
+   "pageTo": 83
+  }
+ ]
+}
