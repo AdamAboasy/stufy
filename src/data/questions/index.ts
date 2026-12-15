@@ -81,6 +81,7 @@ import g_sec_2_citizenship_ar from './g_sec-2_citizenship_ar.json';
 import g_sec_2_geography_ar from './g_sec-2_geography_ar.json';
 import g_sec_2_history_ar from './g_sec-2_history_ar.json';
 import g_sec_2_ict_en from './g_sec-2_ict_en.json';
+import g_sec_2_math_applied_ar from './g_sec-2_math-applied_ar.json';
 import g_sec_2_physics_ar from './g_sec-2_physics_ar.json';
 import g_sec_2_physics_en from './g_sec-2_physics_en.json';
 import g_sec_2_psychology_ar from './g_sec-2_psychology_ar.json';
@@ -185,6 +186,7 @@ const BANKS: Record<string, QuestionBank> = {
   'g|sec-2|geography|ar': g_sec_2_geography_ar as QuestionBank,
   'g|sec-2|history|ar': g_sec_2_history_ar as QuestionBank,
   'g|sec-2|ict|en': g_sec_2_ict_en as QuestionBank,
+  'g|sec-2|math-applied|ar': g_sec_2_math_applied_ar as QuestionBank,
   'g|sec-2|physics|ar': g_sec_2_physics_ar as QuestionBank,
   'g|sec-2|physics|en': g_sec_2_physics_en as QuestionBank,
   'g|sec-2|psychology|ar': g_sec_2_psychology_ar as QuestionBank,
