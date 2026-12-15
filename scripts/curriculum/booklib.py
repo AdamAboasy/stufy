@@ -278,6 +278,44 @@ def extract(key):
             'lessons': rows}
 
 
+def extract_from_ocr(key):
+    """Build the lesson files from OCR'd pages instead of the PDF text layer.
+
+    For image-only and glyph-mangled books there is no text layer to slice, so the
+    pages come from .cache/ocr/<bookKey>/pNNN.txt. The lesson boundaries are the
+    same printed ranges as ever, shifted by the offset, which for a scan cannot be
+    read off the text layer and has to be checked by hand against a printed folio
+    (CURRICULUM_OFFSET). Missing pages are reported, never silently skipped.
+    """
+    ranges, source = lesson_ranges_with_source(key)
+    offset = find_offset(key)
+    safe = re.sub(r'[^A-Za-z0-9._-]', '_', key)
+    ocrdir = os.path.join(CACHE, 'ocr', safe)
+    outdir = os.path.join(CACHE, 'lessons', safe)
+    if not os.path.isdir(ocrdir):
+        raise SystemExit('no OCR pages for %s: run `booklib.py ocr "%s"` first' % (key, key))
+    os.makedirs(outdir, exist_ok=True)
+    rows, missing = [], []
+    for n, (title, first, last) in enumerate(ranges):
+        if not first:
+            open(os.path.join(outdir, '%02d.txt' % n), 'w', encoding='utf-8').write('')
+            rows.append({'n': n, 'title': title, 'from': 0, 'to': 0, 'chars': 0})
+            continue
+        parts = []
+        for printed in range(first, last + 1):
+            page = printed + offset
+            path = os.path.join(ocrdir, 'p%03d.txt' % page)
+            if os.path.exists(path):
+                parts.append(open(path, encoding='utf-8').read())
+            else:
+                missing.append(page)
+        text = '\n'.join(parts)
+        open(os.path.join(outdir, '%02d.txt' % n), 'w', encoding='utf-8').write(text)
+        rows.append({'n': n, 'title': title, 'from': first, 'to': last, 'chars': len(text)})
+    return {'bookKey': key, 'offset': offset, 'ocrDir': ocrdir, 'rangesSource': source,
+            'missingPages': sorted(set(missing)), 'dir': outdir, 'lessons': rows}
+
+
 def ocr_language(key):
     """Which tesseract model this book needs.
 
@@ -351,6 +389,16 @@ def main(argv):
     command, key = argv[1], argv[2]
     if command == 'probe':
         print(json.dumps(probe(key), ensure_ascii=False))
+    elif command == 'extract' and '--from-ocr' in argv:
+        summary = extract_from_ocr(key)
+        print('offset %+d from OCR pages, %d lessons, %d chars, %d missing pages (ranges from %s)' %
+              (summary['offset'], len(summary['lessons']),
+               sum(r['chars'] for r in summary['lessons']),
+               len(summary['missingPages']), summary['rangesSource']))
+        for row in summary['lessons']:
+            print('  %02d p%s-%s %6dch %s' % (row['n'], row['from'], row['to'], row['chars'], row['title'][:60]))
+        if summary['missingPages']:
+            print('  missing OCR pages: %s' % summary['missingPages'][:20])
     elif command == 'extract':
         summary = extract(key)
         print('offset %+d, %d lessons, %d chars (ranges from %s)' %
