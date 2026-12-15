@@ -42,6 +42,15 @@ for (const [from, to] of copies) {
 // ختم رقم البناء في الـ service worker: النسخة القديمة بتتشال والجديدة بتحل مكانها،
 // والطالب بيشوف «فيه نسخة جديدة» بدل ما يقعد على نسخة قديمة.
 const buildId = Date.now().toString(36);
+// رقم البناء بيتكتب في ملف صغير، فالواجهة تقدر تقوله للطالب وتبعته مع أي خطأ
+for (const dir of ['dist', '.next']) {
+  try {
+    fs.writeFileSync(path.join(dir, 'build.json'), JSON.stringify({ buildId, builtAt: new Date().toISOString() }));
+  } catch (err) {
+    console.warn(`[postbuild] could not write build.json: ${err.message}`);
+  }
+}
+
 for (const dir of ['dist', '.next']) {
   const swPath = path.join(dir, 'sw.js');
   if (fs.existsSync(swPath)) {
