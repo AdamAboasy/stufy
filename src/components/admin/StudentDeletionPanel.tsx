@@ -120,7 +120,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
               <p className="text-[11px] sm:text-xs text-slate-500 mt-0.5 leading-relaxed">
                 {isArabic
                   ? 'منطقة حساسة للسوبر أدمن فقط: اختار الطالب واكتب سبب الحذف، وهيتسجل كل حاجة في سجل التدقيق.'
-                  : 'Super Admin only. Pick a student, provide a reason — every deletion is written to the audit trail.'}
+                  : 'Super Admin only. Pick a student, provide a reason, every deletion is written to the audit trail.'}
               </p>
             </div>
           </div>
@@ -159,7 +159,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
       </div>
 
 
-      {/* Rules hint — needed once so Firebase accepts writes/deletes */}
+      {/* Rules hint, needed once so Firebase accepts writes/deletes */}
       <details className="panel rounded-2xl border border-slate-200 p-3.5 text-[11px] text-slate-500">
         <summary className="cursor-pointer font-bold text-slate-600">
           {isArabic ? '⚙️ إعداد Firebase (خطوة واحدة قبل الاستخدام)' : '⚙️ Firebase setup (one-time step)'}
@@ -170,7 +170,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
               ? 'الحذف والتعديل من التطبيق محتاجين قواعد أمان مناسبة على Firestore و Storage. القواعد موجودة في ملفات المشروع:'
               : 'Deleting/updating from the app requires the security rules shipped in the repo:'}
           </p>
-          <pre className="p-2.5 rounded-xl bg-white border border-slate-200 overflow-x-auto text-[10px] font-mono" dir="ltr">{`firebase deploy --only firestore:rules,storage`}</pre>
+          <pre className="p-2.5 rounded-xl bg-surface border border-slate-200 overflow-x-auto text-[10px] font-mono" dir="ltr">{`firebase deploy --only firestore:rules,storage`}</pre>
           <p>
             {isArabic
               ? 'وتأكد إن Firestore و Storage مفعّلين في Firebase Console للمشروع study-managment-45332، وإن دور السوبر أدمن مضبوط كـ Custom Claim: role = SUPER_ADMIN.'
@@ -178,7 +178,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
           </p>
           <p className="text-amber-700">
             {isArabic
-              ? 'ملاحظة: دلوقتي قواعد Firestore الافتراضية (Test mode) بتسمح بالكتابة بس الحذف محتاج القواعد اللي فوق — ولو ظهر «وضع محلي» يبقى القواعد لسه مقفولة والبيانات محفوظة على الجهاز فقط.'
+              ? 'ملاحظة: دلوقتي قواعد Firestore الافتراضية (Test mode) بتسمح بالكتابة بس الحذف محتاج القواعد اللي فوق، ولو ظهر «وضع محلي» يبقى القواعد لسه مقفولة والبيانات محفوظة على الجهاز فقط.'
               : 'Note: default test-mode rules allow writes but deleting needs the rules above. If you see “Local mode”, rules are still locked and data stays on this device only.'}
           </p>
         </div>
@@ -196,8 +196,8 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
                 </div>
                 <p className="text-[11px] text-red-800/70 mt-0.5 leading-relaxed">
                   {isArabic
-                    ? 'بيمسح كل الطلاب والأكواد وسجلات التدقيق وأي دور تاني — إنت (الإدارة العليا) بتفضل موجود، فبعد المسح التطبيق يرجع نضيف تماماً ومحدش غيرك يقدر يدخل.'
-                    : 'Deletes every student, code, audit-log entry and any other role — you (the Super Admin) are kept, so afterwards the app is clean again and nobody else can sign in.'}
+                    ? 'بيمسح كل الطلاب والأكواد وسجلات التدقيق وأي دور تاني، إنت (الإدارة العليا) بتفضل موجود، فبعد المسح التطبيق يرجع نضيف تماماً ومحدش غيرك يقدر يدخل.'
+                    : 'Deletes every student, code, audit-log entry and any other role, you (the Super Admin) are kept, so afterwards the app is clean again and nobody else can sign in.'}
                 </p>
               </div>
             </div>
@@ -219,7 +219,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
               <ul className="text-[11px] text-red-800 leading-relaxed space-y-1">
                 <li>• {isArabic ? 'الطلاب وخططهم وكل ما يخصهم' : 'Students, their plans and everything about them'}</li>
                 <li>• {isArabic ? 'أكواد التفعيل' : 'Activation codes'}</li>
-                <li>• {isArabic ? 'سجلات التدقيق بالكامل (مش أرشفة — حذف)' : 'The whole audit trail (deleted, not archived)'}</li>
+                <li>• {isArabic ? 'سجلات التدقيق بالكامل (مش أرشفة، حذف)' : 'The whole audit trail (deleted, not archived)'}</li>
                 <li>• {isArabic ? 'الأدارات التانية (دورك إنت بيتسجل)' : 'Other roles (your own role is kept)'}</li>
                 <li>• {isArabic ? 'حسابك وتسجيل دخولك: بيفضلوا زي ما هما' : 'Your account and sign-in: kept as-is'}</li>
               </ul>
@@ -279,8 +279,8 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
               )}
               <p className="text-[10px] text-slate-500 leading-relaxed pt-1">
                 {isArabic
-                  ? 'حسابك مش بيتمسح — الحذف مقصود على البيانات فقط، فمفيش حاجة اسمها تسجيل خروج وإعادة دخول.'
-                  : 'Your account is never deleted — the wipe targets data only, so there is nothing to re-authenticate.'}
+                  ? 'حسابك مش بيتمسح، الحذف مقصود على البيانات فقط، فمفيش حاجة اسمها تسجيل خروج وإعادة دخول.'
+                  : 'Your account is never deleted, the wipe targets data only, so there is nothing to re-authenticate.'}
               </p>
             </div>
           )}
@@ -415,7 +415,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
             </div>
 
             {/* Student summary */}
-            <div className="p-3 rounded-2xl bg-white border border-slate-200 space-y-1.5">
+            <div className="p-3 rounded-2xl bg-surface border border-slate-200 space-y-1.5">
               <div className="flex items-center gap-2.5">
                 <img src={target.avatarUrl} alt="" className="w-10 h-10 rounded-xl object-cover border border-slate-300" />
                 <div className="min-w-0">
@@ -450,7 +450,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
                 placeholder={
                   isArabic ? 'مثال: طلب الطالب حذف حسابه / حساب مكرر' : 'e.g. Student request / duplicate account'
                 }
-                className="w-full px-3 py-2.5 rounded-xl bg-white border border-slate-300 focus:border-amber-400/60 text-slate-900 text-xs"
+                className="w-full px-3 py-2.5 rounded-xl bg-surface border border-slate-300 focus:border-amber-400/60 text-slate-900 text-xs"
               />
             </div>
 
@@ -465,7 +465,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
                 type="text"
                 value={typedName}
                 onChange={e => setTypedName(e.target.value)}
-                className="w-full px-3 py-2.5 rounded-xl bg-white border border-slate-300 focus:border-red-400/60 text-slate-900 text-xs"
+                className="w-full px-3 py-2.5 rounded-xl bg-surface border border-slate-300 focus:border-red-400/60 text-slate-900 text-xs"
               />
             </div>
 

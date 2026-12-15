@@ -215,6 +215,8 @@ export interface ActivationHistoryItem {
   /** كود تجربة بالأيام (بدل الشهور) */
   durationDays?: number;
   isTrial?: boolean;
+  /** بداية التجربة — بيكتبها السيرفر وقت إنشاء الحساب */
+  trialStartedAt?: unknown;
   activatedAt: string;
   expiresAt: string;
   status: 'Active' | 'Expired' | 'Renewed';
@@ -275,6 +277,14 @@ export interface Student {
   studyPlans: StudyPlan[];
   subjects: Subject[];
   dailyTasks: DailyTask[];
+  /** التذكير اليومي: مفعّل/مقفول، الساعة، أيام الراحة، وآخر يوم اتبعت فيه */
+  reminder?: {
+    enabled: boolean;
+    time: string;
+    restDays: number[];
+    timeZone?: string;
+    lastSentOn?: string;
+  };
   revisionPlanner: ExamRevisionPlanner;
   performanceReport: PerformanceReport;
   activationHistory: ActivationHistoryItem[];
@@ -338,6 +348,7 @@ export type ViewTab =
   | 'delete_students'
   | 'code_generator'
   | 'audit_logs'
+  | 'measurement'
   | 'activation_page'
   | 'student_dashboard'
   | 'login';

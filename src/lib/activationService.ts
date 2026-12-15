@@ -40,8 +40,8 @@ const errCode = (error: unknown) => (error as { code?: string })?.code || String
 const mapDataError = (code: string, isArabic: boolean): string => {
   const ar: Record<string, string> = {
     'permission-denied':
-      'القواعد منعت العملية (permission-denied) — تأكد إنك مسجّل دخول وإن firestore.rules منشورة من Console.',
-    unavailable: 'قاعدة البيانات مش متاحة دلوقتي (unavailable) — جرّب بعد لحظات.',
+      'القواعد منعت العملية (permission-denied)، تأكد إنك مسجّل دخول وإن firestore.rules منشورة من Console.',
+    unavailable: 'قاعدة البيانات مش متاحة دلوقتي (unavailable)، جرّب بعد لحظات.',
     unauthenticated: 'لازم تسجّل دخول الأول.',
     'not-found': 'المستند مش موجود.'
   };
@@ -186,6 +186,28 @@ export const createPendingStudent = async (
   try {
     const clean = Object.fromEntries(Object.entries(studentData).filter(([, v]) => v !== undefined));
     await setDoc(doc(db, COLLECTIONS.students, studentId), { ...clean, updatedAt: serverTimestamp() });
+    return { ok: true };
+  } catch (error) {
+    return { ok: false, error: errCode(error) };
+  }
+};
+
+/**
+ * إنشاء ملف الطالب بتجربة ٣ أيام من غير كود (المرحلة ٢).
+ * `trialStartedAt` بيتكتب بـserverTimestamp، وده اللي قواعد الأمان بتتحقق منه
+ * (لازم يساوي request.time)، فمفيش طريقة العميل يبدأ تجربة في المستقبل أو يمددها.
+ */
+export const createTrialStudent = async (
+  studentId: string,
+  studentData: Record<string, unknown>
+): Promise<{ ok: boolean; error?: string }> => {
+  try {
+    const clean = Object.fromEntries(Object.entries(studentData).filter(([, v]) => v !== undefined));
+    await setDoc(doc(db, COLLECTIONS.students, studentId), {
+      ...clean,
+      trialStartedAt: serverTimestamp(),
+      updatedAt: serverTimestamp()
+    });
     return { ok: true };
   } catch (error) {
     return { ok: false, error: errCode(error) };

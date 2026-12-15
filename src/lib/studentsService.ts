@@ -70,7 +70,7 @@ export const subscribeStudents = (
         status: 'offline',
         error:
           code === 'permission-denied'
-            ? 'permission-denied — قواعد Firestore مش بتسمح بالقراءة. الصق محتوى firestore.rules في Console → Firestore → Rules → Publish.'
+            ? 'permission-denied، قواعد Firestore مش بتسمح بالقراءة. الصق محتوى firestore.rules في Console → Firestore → Rules → Publish.'
             : code
       });
     }

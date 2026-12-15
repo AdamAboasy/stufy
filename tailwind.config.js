@@ -26,6 +26,15 @@ export default {
           // النص الباهت أغمق شوية عشان يفضل AA على الأسطح الدافئة (٥.٠:١ على أغمق سطح)
           500: '#5B6472',
         },
+        // الأسطح بأسماء ومعاني. الهيكس بيتكتب في :root في src/index.css مرة واحدة،
+        // والقيم تحت هي نفس درجات الورق الدافئ فوق.
+        surface: {
+          DEFAULT: 'var(--surface)',
+          raised: 'var(--surface-raised)',
+          muted: 'var(--surface-muted)'
+        },
+        line: 'var(--line)',
+        ink: 'var(--ink)',
         brand: {
           navy: {
             950: '#070D1E',

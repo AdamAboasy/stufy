@@ -17,6 +17,15 @@ const SHARED_LANGUAGE = new Set([
   'second-english', 'second-french', 'second-german', 'second-italian', 'second-spanish', 'second-chinese'
 ]);
 
+/** أسماء مواد البكالوريا في التطبيق → اسم المادة في مفاتيح الوزارة */
+const BAC_SUBJECT_TO_MINISTRY: Record<string, string> = {
+  'math-sec2': 'math', 'math-sec3': 'math', 'math-pure': 'math', 'math-general': 'math',
+  'physics-sec2': 'physics', 'physics-sec3': 'physics',
+  'chemistry-sec2': 'chemistry', 'chemistry-sec3': 'chemistry',
+  'biology-sec2': 'biology', 'biology-sec3': 'biology',
+  'egypt-history': 'history'
+};
+
 const variantsFor = (ministryId: string, path: Partial<AcademicPath>): Variant[] => {
   if (SHARED_LANGUAGE.has(ministryId)) return ['any', 'ar', 'en'];
   return path.languageTrack === 'languages' ? ['en', 'fr', 'ar'] : ['ar', 'any'];
@@ -43,8 +52,14 @@ export const ministryIdFor = (
 ): string | null => {
   const bac = path.system === 'baccalaureate';
   if (path.system === 'azhar') return null;
-  if (subjectId === 'math') {
-    if (stageId === 'sec-2' && !bac) return path.generalStream === 'science' ? 'math-pure' : 'math-general';
+
+  // مواد البكالوريا بتيجي بأسماء مركّبة (math-sec2، chemistry-sec3، egypt-history)،
+  // ومفاتيح الوزارة ليها أسماء أساسية، فبنوحّدها قبل البحث.
+  const base = BAC_SUBJECT_TO_MINISTRY[subjectId] || subjectId;
+
+  if (base === 'math') {
+    if (bac) return 'math';
+    if (stageId === 'sec-2') return path.generalStream === 'science' ? 'math-pure' : 'math-general';
     if (stageId === 'sec-3') return 'math-pure';
     return 'math';
   }
@@ -52,7 +67,7 @@ export const ministryIdFor = (
     'arabic', 'english', 'social', 'science', 'physics', 'chemistry', 'biology', 'history', 'geography',
     'psychology', 'statistics', 'programming', 'business-admin', 'accounting'
   ]);
-  return direct.has(subjectId) ? subjectId : null;
+  return direct.has(base) ? base : null;
 };
 
 const chapterFrom = (subjectId: string, stageId: string, c: MinistryBookData['chapters'][number], index: number): CurriculumChapter => {
@@ -71,6 +86,7 @@ const chapterFrom = (subjectId: string, stageId: string, c: MinistryBookData['ch
 export const subjectFromBook = (base: CurriculumSubject, stageId: string, book: MinistryBookData): CurriculumSubject => ({
   ...base,
   verified: true,
+  bookSource: book.src,
   chapters: book.chapters.map((c, i) => chapterFrom(base.id, stageId, c, i))
 });
 
@@ -82,8 +98,9 @@ export const applyMinistry = (
 ): CurriculumSubject => {
   const id = ministryIdFor(stageId, subject.id, path);
   if (!id) return subject;
-  const book = findMinistryBook(path.system === 'baccalaureate' ? 'b' : 'g', stageId, id, path)
-    || (path.system === 'baccalaureate' ? findMinistryBook('g', stageId, id, path) : undefined);
+  // البكالوريا مالهاش رجوع لكتب «عام»: منهجها مختلف، ولو مفيش كتاب بكالوريا
+  // للمرحلة دي بنسيب الأبواب تقديرية ومعلّمة للطالب بدل ما ندّيله منهج مش منه.
+  const book = findMinistryBook(path.system === 'baccalaureate' ? 'b' : 'g', stageId, id, path);
   return book ? subjectFromBook(subject, stageId, book) : subject;
 };
 

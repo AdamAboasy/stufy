@@ -82,11 +82,8 @@ export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({
       href={whatsappUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className={`group relative inline-flex items-center justify-center gap-3 w-full sm:w-auto px-6 py-4 rounded-xl font-bold text-base text-emerald-950 bg-brand-whatsapp hover:bg-brand-whatsapp-hover transition-all duration-300 shadow-lg shadow-emerald-500/30  active:scale-[0.98] overflow-hidden ${customClass}`}
+      className={`group relative inline-flex items-center justify-center gap-3 w-full sm:w-auto px-6 py-4 rounded-xl font-bold text-base text-emerald-950 bg-brand-whatsapp hover:bg-brand-whatsapp-hover transition-all duration-300 shadow-md shadow-emerald-500/30  active:scale-[0.98] overflow-hidden ${customClass}`}
     >
-      {/* Background highlight shine */}
-      <span className="absolute top-0 right-0 -mt-1 -mr-1 w-24 h-24 bg-white/10 rounded-full blur-xl group-hover:scale-150 transition-transform duration-500" />
-      
       {/* WhatsApp Official Icon */}
       <span className="p-1.5 rounded-lg bg-black/15 group-hover:scale-110 transition-transform duration-300">
         <WhatsAppIcon className="w-6 h-6 text-slate-900" />
