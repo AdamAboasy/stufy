@@ -15,6 +15,31 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 
+# A blank that splits a word. The generator that turns an answer into a gap has
+# to replace a whole word: replacing the "ال" inside "بالثقافة" leaves a bare "ب"
+# stuck to the gap and the rest of the word after it, and a student reads
+# "المتعلقة ب______ الثقافة". Two shapes catch it: a one-letter preposition stuck
+# to the gap when the article follows or the answer itself carries the article,
+# and a gap with letters immediately after it and no space.
+SPLIT_PREFIX = re.compile(r"(?<![\u0621-\u064A])([بلك])\s*_{3,}")
+SPLIT_AFTER = re.compile(r'_{3,}[\u0621-\u064A]')
+ARTICLE_NEXT = re.compile(r'\s+ال')
+
+
+def split_blank(question):
+    """The offending snippet, or None. Only ب ل ك: و and ف are conjunctions that
+    attach to a following word legitimately, so they are not evidence of a split."""
+    prompt = question.get('prompt') or ''
+    m = SPLIT_AFTER.search(prompt)
+    if m:
+        return prompt[max(0, m.start() - 25):m.end() + 15]
+    for m in SPLIT_PREFIX.finditer(prompt):
+        rest = prompt[m.end():]
+        if ARTICLE_NEXT.match(rest) or str(question.get('answer') or '').startswith('ال'):
+            return prompt[max(0, m.start() - 25):m.end() + 20]
+    return None
+
+
 def normalise(value):
     return re.sub(r'[^\w]', '', value, flags=re.U).strip().lower()
 
@@ -49,6 +74,9 @@ def check(path):
             problems.append('question points at a lesson that is not in lessons[]: %s' % qid)
         if not isinstance(question.get('sourcePage'), int):
             problems.append('question without a numeric sourcePage: %s' % qid)
+        split = split_blank(question)
+        if split:
+            problems.append('blank splits a word: %s -> %r' % (qid, split))
         fmt = question.get('format')
         if fmt == 'mcq':
             options = question.get('options') or []

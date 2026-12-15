@@ -28,6 +28,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ar_text import repair  # noqa: E402
 import booklib  # noqa: E402
+from validate_bank import split_blank  # noqa: E402
 
 ROOT = booklib.ROOT
 OUT_DIR = os.path.join(ROOT, 'src', 'data', 'questions')
@@ -107,6 +108,9 @@ def build(key, authored_path):
             problems.append('blank without a gap: ' + q['id'])
         if q['format'] not in ('blank', 'mcq'):
             problems.append('unsupported format: ' + q['id'])
+        snippet = split_blank(q)
+        if snippet:
+            problems.append('blank splits a word, reword it: %s -> %r' % (q['id'], snippet))
     if problems:
         print('INVALID BANK, nothing written:')
         for p in problems:
@@ -127,6 +131,20 @@ def build(key, authored_path):
     bank.update(notes)
     json.dump(bank, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     return path, bank
+
+
+def check_gaps(questions):
+    """Refuse a bank whose prompt would show a bare letter stuck to the gap.
+
+    The gap is written after repair(), so a prompt that reads fine before repair
+    can still ship split: "لـ______" loses its tatweel and becomes "ل______".
+    """
+    bad = []
+    for q in questions:
+        snippet = split_blank(q)
+        if snippet:
+            bad.append('%s -> %r' % (q.get('id', '?'), snippet))
+    return bad
 
 
 def main(argv):

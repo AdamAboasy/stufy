@@ -372,6 +372,14 @@ Hard requirements the app enforces (`src/lib/questions.ts`, `validateBank`):
   stripping punctuation, so `-0.8` and `0.8-` are the same; do not rely on that).
 - `blank` prompts contain the gap as six underscores: `______`.
 - `format` is `blank` or `mcq`. Nothing else is auto-marked.
+- the gap replaces a **whole word**. A gap cut out of the middle of a word ships a
+  bare letter to the student: replacing the article inside `بالثقافة` gives
+  `المتعلقة ب______ الثقافة`, and `لـ______` loses its tatweel in the repair pass
+  and becomes `ل______`. Both the builder and `validate_bank.py` refuse a bank
+  whose gap has a bare `ب`, `ل` or `ك` stuck to it when the article follows or the
+  answer carries the article, or a gap with letters straight after it. `و` and `ف`
+  are conjunctions and attach to the next word legitimately, so they are allowed.
+  Reword the prompt rather than moving the gap half a word.
 - `sourceNoteAr` (Arabic) and `sourceNoteEn` (English) are optional and free text,
   and they are an **internal audit trail**: never shown to a student, never
   rendered in the quiz, the review screen or anywhere else in the UI. They exist
