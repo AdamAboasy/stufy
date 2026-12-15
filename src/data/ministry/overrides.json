@@ -185,5 +185,27 @@
    "regex": "^(Quaderno|Glossario|Soluzioni|Indice|Test di progresso|Schede|Eserciziario|Appendice|Lessico)",
    "why": "ملاحق ودفاتر تمارين في كتب اللغات — مش دروس"
   }
+ ],
+ "pageConvention": [
+  {
+   "book": "g|sec-2|math|ar",
+   "pages": "pdf",
+   "note": "أرقام PDF (إزاحة +5 عن المطبوع)؛ المانيفست نفسه بأرقام PDF"
+  },
+  {
+   "book": "g|sec-2|math|en",
+   "pages": "printed",
+   "note": "أرقام مطبوعة متحققة بالـOCR (PDF 36 = مطبوع 31 = Unit One Assessment)"
+  },
+  {
+   "book": "g|sec-2|math|fr",
+   "pages": "printed",
+   "note": "أرقام مطبوعة متحققة بالـOCR"
+  },
+  {
+   "book": "b|sec-2|business-admin|en",
+   "pages": "printed",
+   "note": "إزاحة صفر (104/113 و98/107 مطابقين)"
+  }
  ]
 }
