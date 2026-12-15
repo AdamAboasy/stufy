@@ -369,5 +369,18 @@
    "b|sec-2|second-spanish|any",
    "b|sec-2|accounting|fr"
   ]
- }
+ },
+ "inertFields": [
+  {
+   "field": "sourcePart",
+   "status": "inert",
+   "evidence": "grep على الريبو كله: الحقل موجود في 3 ملفات بنوك بس (business-admin|en · programming|ar · psychology|any) ومش موجود في build_bank.py ولا validate_bank.py ولا booklib.py ولا docs ولا src/lib/questions.ts. البوابات بتقبله لأنه حقل زيادة بيتجاهله الvalidator — مش بيتقرأ ولا بيتنقل.",
+   "replacement": "sourceNoteAr/sourceNoteEn بالنص («الجزء الثاني، ص N»)",
+   "books": [
+    "b|sec-2|business-admin|en",
+    "b|sec-2|programming|ar",
+    "b|sec-2|psychology|any"
+   ]
+  }
+ ]
 }
