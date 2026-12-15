@@ -3,6 +3,11 @@ import a_prep_1_arabic_any from './a_prep-1_arabic_any.json';
 import a_prep_1_usul_din_any from './a_prep-1_usul-din_any.json';
 import a_prep_2_arabic_any from './a_prep-2_arabic_any.json';
 import a_prep_2_usul_din_any from './a_prep-2_usul-din_any.json';
+import a_sec_1_fiqh_shafii_any from './a_sec-1_fiqh-shafii_any.json';
+import a_sec_1_mantiq_any from './a_sec-1_mantiq_any.json';
+import a_sec_1_sarf_any from './a_sec-1_sarf_any.json';
+import a_sec_1_tafsir_any from './a_sec-1_tafsir_any.json';
+import a_sec_1_tawhid_any from './a_sec-1_tawhid_any.json';
 import a_sec_3_balagha_any from './a_sec-3_balagha_any.json';
 import a_sec_3_fiqh_hanafi_any from './a_sec-3_fiqh-hanafi_any.json';
 import a_sec_3_fiqh_maliki_any from './a_sec-3_fiqh-maliki_any.json';
@@ -50,6 +55,11 @@ const BANKS: Record<string, QuestionBank> = {
   'a|prep-1|usul-din|any': a_prep_1_usul_din_any as QuestionBank,
   'a|prep-2|arabic|any': a_prep_2_arabic_any as QuestionBank,
   'a|prep-2|usul-din|any': a_prep_2_usul_din_any as QuestionBank,
+  'a|sec-1|fiqh-shafii|any': a_sec_1_fiqh_shafii_any as QuestionBank,
+  'a|sec-1|mantiq|any': a_sec_1_mantiq_any as QuestionBank,
+  'a|sec-1|sarf|any': a_sec_1_sarf_any as QuestionBank,
+  'a|sec-1|tafsir|any': a_sec_1_tafsir_any as QuestionBank,
+  'a|sec-1|tawhid|any': a_sec_1_tawhid_any as QuestionBank,
   'a|sec-3|balagha|any': a_sec_3_balagha_any as QuestionBank,
   'a|sec-3|fiqh-hanafi|any': a_sec_3_fiqh_hanafi_any as QuestionBank,
   'a|sec-3|fiqh-maliki|any': a_sec_3_fiqh_maliki_any as QuestionBank,
