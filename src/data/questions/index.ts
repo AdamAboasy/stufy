@@ -57,6 +57,7 @@ import g_prep_2_ict_en from './g_prep-2_ict_en.json';
 import g_prep_2_industry_skills_any from './g_prep-2_industry-skills_any.json';
 import g_prep_2_library_any from './g_prep-2_library_any.json';
 import g_prep_2_math_ar from './g_prep-2_math_ar.json';
+import g_prep_2_religion_christian_any from './g_prep-2_religion-christian_any.json';
 import g_prep_2_science_ar from './g_prep-2_science_ar.json';
 import g_prep_2_social_any from './g_prep-2_social_any.json';
 import g_prep_3_arabic_ar from './g_prep-3_arabic_ar.json';
@@ -165,6 +166,7 @@ const BANKS: Record<string, QuestionBank> = {
   'g|prep-2|industry-skills|any': g_prep_2_industry_skills_any as QuestionBank,
   'g|prep-2|library|any': g_prep_2_library_any as QuestionBank,
   'g|prep-2|math|ar': g_prep_2_math_ar as QuestionBank,
+  'g|prep-2|religion-christian|any': g_prep_2_religion_christian_any as QuestionBank,
   'g|prep-2|science|ar': g_prep_2_science_ar as QuestionBank,
   'g|prep-2|social|any': g_prep_2_social_any as QuestionBank,
   'g|prep-3|arabic|ar': g_prep_3_arabic_ar as QuestionBank,
