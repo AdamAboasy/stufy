@@ -131,6 +131,13 @@ def truefalse_answer(raw):
     return text
 
 
+def same_text_key(value):
+    """نفس تطبيع same_text بس بيرجّع المفتاح، عشان نقارن بداية النص."""
+    v = re.sub(r'[\u064B-\u0652\u0670\u06D6-\u06ED]', '', value or '')
+    v = re.sub(r'[أإآٱ]', 'ا', v).replace('ى', 'ي').replace('ة', 'ه')
+    return re.sub(r'[^\w\u0621-\u064A]', '', v)
+
+
 def same_text(a, b):
     def norm(v):
         v = re.sub(r'[\u064B-\u0652\u0670\u06D6-\u06ED]', '', v)

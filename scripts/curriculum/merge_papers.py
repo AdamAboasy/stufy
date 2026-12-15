@@ -99,8 +99,16 @@ def main(source_path, book_key, bank_file):
             elif mark in ('×', 'x', 'X', 'خطأ'):
                 answer = 'خطأ'
         if options and not any(imp.same_text(o, answer) for o in options):
-            unverified.append(item)
-            continue
+            # الإجابة المطبوعة بتبدأ بنص الاختيار وبعدها تعليله: «التدريب على الكتابة
+            # والتلخيص؛ فقد قال المعلم...». الاختيار نفسه هو الجواب والباقي شرح مطبوع
+            # مكانه ملف التدقيق — إحنا بنقرا المطبوع، مش بنألّف إجابة.
+            prefixed = [o for o in options if len(imp.same_text_key(o)) >= 3
+                        and imp.same_text_key(answer).startswith(imp.same_text_key(o))]
+            if prefixed:
+                answer = max(prefixed, key=len)
+            else:
+                unverified.append(item)
+                continue
         key = norm(prompt)
         if key in seen:
             duplicates.append(item)
