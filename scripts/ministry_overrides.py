@@ -50,6 +50,22 @@ def apply(out, rules=None):
             stats['dropped'] += len(ch['l']) - len(keep)
             ch['l'] = keep
 
+    for rule in rules.get('dropIndices', []):
+        rec = out.get(rule['book'])
+        if not rec:
+            continue
+        drop = set(rule['indices'])
+        idx = -1
+        for ch in rec['chapters']:
+            keep = []
+            for row in ch['l']:
+                idx += 1
+                if idx in drop:
+                    stats['dropped'] += 1
+                    continue
+                keep.append(row)
+            ch['l'] = keep
+
     for rule in rules.get('renameLessons', []):
         for ch, row in lessons(rule['book']):
             if (row[0] or '').strip() == rule['from'].strip():

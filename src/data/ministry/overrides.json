@@ -1,21 +1,81 @@
 {
   "_note": "أي تصحيح على المانيفست يتكتب هنا، مش في الملف المولَّد (term1-2026-27.ts). الملف ده ثابت، وبيتطبّق بعد التوليد عن طريق scripts/ministry_overrides.py — من build-ministry-curriculum.py ومن scripts/apply-ministry-overrides.py.",
   "dropLessons": [
-    {"book": "g|prep-1|library|any", "title": "المقدمة", "why": "مدخل ناقص البيانات: صفحات 0-0 وصفر أسئلة"},
-    {"book": "a|prep-2|arabic|any", "title": "المقدمة", "why": "مقدمة دليل معلم، مش كتاب طالب"},
-    {"book": "a|sec-1|mutalaa|any", "title": "المقدمة", "why": "مقدمة دليل معلم"},
-    {"book": "a|sec-2|firaq|any", "title": "المقدمة", "why": "مقدمة دليل معلم"},
-    {"book": "a|sec-2|mutalaa|any", "title": "المقدمة", "why": "مقدمة دليل معلم"},
-    {"book": "a|sec-3|fiqh-shafii|any", "title": "المقدمة والأهداف العامة", "why": "مقدمة دليل معلم"},
-    {"book": "a|sec-3|mutalaa|any", "title": "المقدمة والأهداف العامة", "why": "مقدمة دليل معلم"},
-    {"book": "a|prep-3|hadith-sira|any", "title": "المقدمة", "why": "مقدمة دليل معلم (فلسفة الدليل ونواتج التعلم واستراتيجيات التدريس)"}
+    {
+      "book": "g|prep-1|library|any",
+      "title": "المقدمة",
+      "why": "مدخل ناقص البيانات: صفحات 0-0 وصفر أسئلة"
+    },
+    {
+      "book": "a|prep-2|arabic|any",
+      "title": "المقدمة",
+      "why": "مقدمة دليل معلم، مش كتاب طالب"
+    },
+    {
+      "book": "a|sec-1|mutalaa|any",
+      "title": "المقدمة",
+      "why": "مقدمة دليل معلم"
+    },
+    {
+      "book": "a|sec-2|firaq|any",
+      "title": "المقدمة",
+      "why": "مقدمة دليل معلم"
+    },
+    {
+      "book": "a|sec-2|mutalaa|any",
+      "title": "المقدمة",
+      "why": "مقدمة دليل معلم"
+    },
+    {
+      "book": "a|sec-3|fiqh-shafii|any",
+      "title": "المقدمة والأهداف العامة",
+      "why": "مقدمة دليل معلم"
+    },
+    {
+      "book": "a|sec-3|mutalaa|any",
+      "title": "المقدمة والأهداف العامة",
+      "why": "مقدمة دليل معلم"
+    },
+    {
+      "book": "a|prep-3|hadith-sira|any",
+      "title": "المقدمة",
+      "why": "مقدمة دليل معلم (فلسفة الدليل ونواتج التعلم واستراتيجيات التدريس)"
+    }
   ],
   "dropTitles": [
-    {"book": "b|sec-2|accounting|ar", "regex": "^الوحدة (السادسة|السابعة|الثامنة|التاسعة|العاشرة)", "why": "وحدات وهمية: الكتاب 5 وحدات، ودي بترقيم صفحات بيبدأ من 1 بعد آخر صفحة"},
-    {"book": "g|sec-3|second-italian|any", "regex": "^(Glossario|Soluzioni|Indice)", "why": "ملاحق مرجعية مش دروس"}
+    {
+      "book": "b|sec-2|accounting|ar",
+      "regex": "^الوحدة (السادسة|السابعة|الثامنة|التاسعة|العاشرة)",
+      "why": "وحدات وهمية: الكتاب 5 وحدات، ودي بترقيم صفحات بيبدأ من 1 بعد آخر صفحة"
+    },
+    {
+      "book": "g|sec-3|second-italian|any",
+      "regex": "^(Glossario|Soluzioni|Indice)",
+      "why": "ملاحق مرجعية مش دروس"
+    }
   ],
   "renameLessons": [
-    {"book": "g|prep-1|library|any", "from": "الموضوع التاسع: سر الحياة", "to": "الموضوع التاسع: مفتاح الحياة", "why": "العنوان المطبوع في الكتاب"}
+    {
+      "book": "g|prep-1|library|any",
+      "from": "الموضوع التاسع: سر الحياة",
+      "to": "الموضوع التاسع: مفتاح الحياة",
+      "why": "العنوان المطبوع في الكتاب"
+    }
   ],
-  "pageFixes": []
+  "pageFixes": [],
+  "dropIndices": [
+    {
+      "book": "b|sec-2|physics|ar",
+      "indices": [
+        0,
+        13,
+        25,
+        32,
+        39,
+        42,
+        48
+      ],
+      "why": "صفحات عنوان فصول بلا نص ولا أسئلة مطبوع (الخمسة الأخيرة فصولها في الجزء الثاني اللي مش في ملف الوزارة)"
+    }
+  ]
 }
