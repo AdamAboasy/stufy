@@ -28,29 +28,51 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 # so the gap replaces one whole word. Second, letters running straight on after
 # the gap with no space, which means the gap ate the front of a word.
 # الفراغ لازم يستبدل كلمة كاملة، والقاعدة واحدة في الأدوات كلها:
-#   A) حرف ملزوق بالفراغ من غير مسافة: "ول______"، "بال______"
-#   B) حرف جر أو عطف واقف لوحده قبل الفراغ: "ب ______"، "و ______" — الحرف
-#      مكانه جوه الإجابة ("بحالة"، "والجزم")، مش عريان جانب الشرطات
-#   C) حروف ملزوقة بعد الفراغ: "______ية" معناها إن الفراغ أكل أول الكلمة
-# نفس التعبيرات موجودة في src/lib/questions.ts. لو غيّرت واحدة غيّر التانية،
+#   A) حرف ملزوق بالفراغ من غير مسافة: "ول______"، "بال______" — الفراغ أكل
+#      جزء من كلمة، مرفوض.
+#   B) حرف جر أو عطف واحد ملزوق بالفراغ: "و______"، "ب______" — ده هو الشكل
+#      الصحيح، لأن الحرف مبيتكتبش لوحده في العربي. مقبول.
+#      لكن الحرف لو واقف لوحده بمسافة: "و ______" — الحرف عريان جانب الشرطات،
+#      مرفوض.
+#   C) حروف ملزوقة بعد الفراغ: "______ية" معناها إن الفراغ أكل أول الكلمة.
+# نفس القاعدة موجودة في src/lib/questions.ts. لو غيّرت واحدة غيّر التانية،
 # واختبر الاتنين على tests/fixtures/gap-cases.json.
-GAP_BEFORE_LETTER = re.compile(r'[\u0621-\u064A\u064B-\u0652\u0670\u0640]_{3,}')
-GAP_BEFORE_PARTICLE = re.compile(r'(^|[^\u0621-\u064A\u064B-\u0652\u0670\u0640])([بلكوف])[\u0640\u200c\u200d]*\s*_{3,}')
+GAP = re.compile(r'_{3,}')
 SPLIT_AFTER = re.compile(r'_{3,}[\u0621-\u064A]')
+PARTICLES = 'وفبلك'
+# سوابق بتتكتب ملزوقة: الحرف لوحده، أو الحرف + ال (بال/كال/وال/فال)، أو ل+ل
+PREFIX_CLUSTERS = set(PARTICLES) | {'ال', 'بال', 'فال', 'كال', 'وال', 'لل'}
+LETTER = re.compile(r'[\u0621-\u064A\u064B-\u0652\u0670\u0640]')
+
+
+def _is_letter(ch):
+    return bool(ch) and bool(LETTER.match(ch))
 
 
 def split_blank(question):
     """The offending snippet, or None."""
     prompt = question.get('prompt') or ''
+    if '\u0640' in prompt:
+        i = prompt.index('\u0640')
+        return prompt[max(0, i - 20):i + 30]
     m = SPLIT_AFTER.search(prompt)
     if m:
         return prompt[max(0, m.start() - 25):m.end() + 15]
-    m = GAP_BEFORE_LETTER.search(prompt)
-    if m:
-        return prompt[max(0, m.start() - 25):m.end() + 20]
-    m = GAP_BEFORE_PARTICLE.search(prompt)
-    if m:
-        return prompt[max(0, m.start() - 25):m.end() + 20]
+    for m in GAP.finditer(prompt):
+        i = m.start()
+        j = i
+        while j > 0 and _is_letter(prompt[j - 1]):
+            j -= 1
+        glued = prompt[j:i]
+        if glued:
+            if glued not in PREFIX_CLUSTERS:
+                return prompt[max(0, j - 20):i + len(m.group()) + 15]
+        else:
+            k = i
+            while k > 0 and prompt[k - 1].isspace():
+                k -= 1
+            if k > 0 and prompt[k - 1] in PARTICLES and not (k >= 2 and _is_letter(prompt[k - 2])):
+                return prompt[max(0, k - 25):i + len(m.group()) + 15]
     return None
 
 

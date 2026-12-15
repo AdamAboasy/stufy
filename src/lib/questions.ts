@@ -238,9 +238,49 @@ export const lessonsWithAnyQuestions = (bank: QuestionBank, hidden?: Set<string>
  */
 // نفس القاعدة موجودة في scripts/curriculum/validate_bank.py. لو غيّرت واحدة
 // غيّر التانية، واختبر الاتنين على tests/fixtures/gap-cases.json.
-const GAP_BEFORE_LETTER = /[\u0621-\u064A\u064B-\u0652\u0670\u0640]_{3,}/;
-const GAP_BEFORE_PARTICLE = /(^|[^\u0621-\u064A\u064B-\u0652\u0670\u0640])([بلكوف])[\u0640\u200c\u200d]*\s*_{3,}/;
+const GAP = /_{3,}/g;
 const SPLIT_AFTER = /_{3,}[\u0621-\u064A]/;
+const PARTICLES = 'وفبلك';
+// سوابق بتتكتب ملزوقة: الحرف لوحده، أو الحرف + ال (بال/كال/وال/فال)، أو ل+ل
+const PREFIX_CLUSTERS = new Set([...PARTICLES, 'ال', 'بال', 'فال', 'كال', 'وال', 'لل']);
+const LETTER = /[\u0621-\u064A\u064B-\u0652\u0670\u0640]/;
+
+const isLetter = (ch: string | undefined): boolean => !!ch && LETTER.test(ch);
+
+/**
+ * الفراغ بيقطع كلمة؟ بيرجّع المقطع الغلط، أو null.
+ *
+ * حرف جر أو عطف واحد ملزوق بالفراغ ("و______"، "ب______") هو الشكل الصحيح:
+ * الحرف مبيتكتبش لوحده في العربي. المرفوض: حرفين أو أكتر ملزوقين
+ * ("ول______"، "بال______")، أو الحرف واقف لوحده بمسافة ("و ______")، أو
+ * الفراغ أكل أول الكلمة ("______ية").
+ */
+const splitGap = (prompt: string): string | null => {
+  if (prompt.includes('\u0640')) {
+    const i = prompt.indexOf('\u0640');
+    return prompt.slice(Math.max(0, i - 20), i + 30);
+  }
+  const after = SPLIT_AFTER.exec(prompt);
+  if (after) return prompt.slice(Math.max(0, after.index - 25), after.index + after[0].length + 15);
+  GAP.lastIndex = 0;
+  let m: RegExpExecArray | null;
+  while ((m = GAP.exec(prompt))) {
+    const i = m.index;
+    let j = i;
+    while (j > 0 && isLetter(prompt[j - 1])) j -= 1;
+    const glued = prompt.slice(j, i);
+    if (glued) {
+      if (!PREFIX_CLUSTERS.has(glued))
+        return prompt.slice(Math.max(0, j - 20), i + m[0].length + 15);
+    } else {
+      let k = i;
+      while (k > 0 && /\s/.test(prompt[k - 1])) k -= 1;
+      if (k > 0 && PARTICLES.includes(prompt[k - 1]) && !(k >= 2 && isLetter(prompt[k - 2])))
+        return prompt.slice(Math.max(0, k - 25), i + m[0].length + 15);
+    }
+  }
+  return null;
+};
 
 /** مسار صورة سؤال: تحت /questions/ وبامتداد معروف، من غير أي شرطة مائلة طالعة برّه */
 export const IMAGE_PATH = /^\/questions\/[A-Za-z0-9_-]+(\/[A-Za-z0-9_-]+)*\/[A-Za-z0-9._-]+\.(webp|jpe?g|png)$/;
@@ -269,7 +309,7 @@ export const validateBank = (bank: QuestionBank): string[] => {
     }
     if (q.format === 'blank') {
       if (!q.prompt.includes('______')) problems.push(`blank without a gap: ${q.id}`);
-      else if (GAP_BEFORE_LETTER.test(q.prompt) || GAP_BEFORE_PARTICLE.test(q.prompt) || SPLIT_AFTER.test(q.prompt))
+      else if (splitGap(q.prompt))
         problems.push(`blank splits a word: ${q.id}`);
     }
     // التطويل (U+0640) بيخبّي الحرف الملزوق بالفراغ: "بـ ______" بيبان كأنه كلمة
