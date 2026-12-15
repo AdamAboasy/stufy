@@ -211,7 +211,7 @@ def check(path):
         for opt in opts:
             seen.setdefault(_n(opt), []).append(opt)
         for group in seen.values():
-            if len(group) > 1 and bank['bookKey'] not in ALLOWED_OPTION_COLLAPSE:
+            if len(group) > 1 and bank['bookKey'] not in ALLOWED_OPTION_COLLAPSE and question.get('id') not in ALLOWED_COLLAPSE_Q:
                 problems.append('two options collapse to the same text after normalisation: %s (%s)'
                                 % (question.get('id'), ' / '.join(map(str, group))))
 
@@ -271,6 +271,18 @@ def _blank_empty_allowed():
 
 
 BLANK_EMPTY_ALLOWED = _blank_empty_allowed()
+
+def _allowed_collapse_questions():
+    path = os.path.join(ROOT, 'src', 'data', 'ministry', 'overrides.json')
+    try:
+        rules = json.load(open(path, encoding='utf-8'))
+    except Exception:
+        return set()
+    return set(rules.get('optionsCollapseAllowedQuestions', []))
+
+
+ALLOWED_COLLAPSE_Q = _allowed_collapse_questions()
+
 
 
 
