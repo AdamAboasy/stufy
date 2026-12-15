@@ -153,6 +153,14 @@ def check(path):
                 problems.append('open question carries options: %s' % qid)
         else:
             problems.append('unsupported format %r: %s' % (fmt, qid))
+    ids = {}
+    for question in bank['questions']:
+        qid = question.get('id', '?')
+        ids[qid] = ids.get(qid, 0) + 1
+    for qid, n in ids.items():
+        if n > 1:
+            problems.append('duplicate id %s appears %d times' % (qid, n))
+
     counted = {}
     for question in bank['questions']:
         # نفس قاعدة التطبيق: questionsForLesson بيرجّع الأسئلة اللي بتتصحح آليًا
