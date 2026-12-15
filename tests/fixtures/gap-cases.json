@@ -1,0 +1,12 @@
+[
+  {"prompt": "للتنبؤ ______ المادة.", "defect": false, "why": "whole-word gap"},
+  {"prompt": "للتنبؤ بحالة ______ المادة.", "defect": false, "why": "whole-word gap after a normal word"},
+  {"prompt": "للتنبؤ ب______ المادة.", "defect": true, "why": "preposition glued to the gap"},
+  {"prompt": "للتنبؤ ب ______ المادة.", "defect": true, "why": "preposition with a space still belongs inside the answer"},
+  {"prompt": "النصب و______ .", "defect": true, "why": "conjunction glued to the gap"},
+  {"prompt": "قابليته للوجود ول______ .", "defect": true, "why": "multi-letter prefix glued to the gap"},
+  {"prompt": "إشباع الدافع بال______ فإذا لم تتحقق.", "defect": true, "why": "preposition plus article glued to the gap"},
+  {"prompt": "بـ ______ الثقافة.", "defect": true, "why": "tatweel hides the glued letter"},
+  {"prompt": "الظاهرة ______ية.", "defect": true, "why": "gap ate the front of a word"},
+  {"prompt": "المحلِّل ______ له.", "defect": false, "why": "letter before the gap belongs to the previous word and is separated by a space"}
+]

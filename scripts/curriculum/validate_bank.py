@@ -27,10 +27,15 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 # answer carries it. The letter belongs inside the answer ("بحالة", "والجزم"),
 # so the gap replaces one whole word. Second, letters running straight on after
 # the gap with no space, which means the gap ate the front of a word.
-GLUED_LETTER = re.compile(
-    r"([\u0621-\u064A])[\u0640\u200c\u200d]*(_{3,})"
-    r"|([بلكوف])[\u0640](_{3,})"
-)
+# الفراغ لازم يستبدل كلمة كاملة، والقاعدة واحدة في الأدوات كلها:
+#   A) حرف ملزوق بالفراغ من غير مسافة: "ول______"، "بال______"
+#   B) حرف جر أو عطف واقف لوحده قبل الفراغ: "ب ______"، "و ______" — الحرف
+#      مكانه جوه الإجابة ("بحالة"، "والجزم")، مش عريان جانب الشرطات
+#   C) حروف ملزوقة بعد الفراغ: "______ية" معناها إن الفراغ أكل أول الكلمة
+# نفس التعبيرات موجودة في src/lib/questions.ts. لو غيّرت واحدة غيّر التانية،
+# واختبر الاتنين على tests/fixtures/gap-cases.json.
+GAP_BEFORE_LETTER = re.compile(r'[\u0621-\u064A\u064B-\u0652\u0670\u0640]_{3,}')
+GAP_BEFORE_PARTICLE = re.compile(r'(^|[^\u0621-\u064A\u064B-\u0652\u0670\u0640])([بلكوف])[\u0640\u200c\u200d]*\s*_{3,}')
 SPLIT_AFTER = re.compile(r'_{3,}[\u0621-\u064A]')
 
 
@@ -40,7 +45,10 @@ def split_blank(question):
     m = SPLIT_AFTER.search(prompt)
     if m:
         return prompt[max(0, m.start() - 25):m.end() + 15]
-    m = GLUED_LETTER.search(prompt)
+    m = GAP_BEFORE_LETTER.search(prompt)
+    if m:
+        return prompt[max(0, m.start() - 25):m.end() + 20]
+    m = GAP_BEFORE_PARTICLE.search(prompt)
     if m:
         return prompt[max(0, m.start() - 25):m.end() + 20]
     return None
@@ -114,7 +122,26 @@ def check(path):
     return problems
 
 
+FIXTURE = os.path.join(ROOT, 'tests', 'fixtures', 'gap-cases.json')
+
+
+def selftest():
+    """Same fixture the app test uses, so the two rules cannot drift apart."""
+    cases = json.load(open(FIXTURE, encoding='utf-8'))
+    bad = 0
+    for case in cases:
+        got = split_blank({'prompt': case['prompt']}) is not None
+        if got != case['defect']:
+            bad += 1
+            print('MISMATCH %r: expected defect=%s, got %s (%s)'
+                  % (case['prompt'], case['defect'], got, case['why']))
+    print('gap-cases: %d checked, %d mismatched' % (len(cases), bad))
+    return 1 if bad else 0
+
+
 def main(argv):
+    if len(argv) > 1 and argv[1] == '--selftest':
+        return selftest()
     if len(argv) < 2:
         raise SystemExit(__doc__)
     failed = 0

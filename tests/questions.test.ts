@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import {
   gradeAnswer,
   gradeQuiz,
@@ -142,4 +143,20 @@ test('الفراغ لازم يستبدل كلمة كاملة: حرف ملزوق 
   assert.deepEqual(validateBank(bankWith('الظاهرة ______ية.', 'واقع')), ['blank splits a word: g1']);
   // حرف ملزوق بكلمة (مش فراغ) مش مشكلة
   assert.deepEqual(validateBank(bankWith('المحلِّل ______ له.', 'والمحلَّل')), []);
+});
+
+test('قاعدة الفراغ واحدة: نفس الحالات في التطبيق وفي validate_bank.py', () => {
+  const cases = JSON.parse(
+    readFileSync(new URL('./fixtures/gap-cases.json', import.meta.url), 'utf8')
+  ) as { prompt: string; defect: boolean; why: string }[];
+  for (const c of cases) {
+    const bank: QuestionBank = {
+      bookKey: 'b',
+      generated: true,
+      perLesson: [],
+      questions: [q({ id: 'gap1', prompt: c.prompt, answer: 'إجابة' })]
+    };
+    const defect = validateBank(bank).some(p => p.startsWith('blank splits a word'));
+    assert.equal(defect, c.defect, `${c.why}: ${c.prompt}`);
+  }
 });

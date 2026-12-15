@@ -117,7 +117,10 @@ export const lessonsWithQuestions = (bank: QuestionBank): LessonSummary[] =>
  * يستبدل كلمة واحدة. والحروف اللي بتيجي ملزوقة بعد الفراغ معناها إن الفراغ
  * أكل أول الكلمة.
  */
-const GLUED_LETTER = /(^|[^\u0621-\u064A\u064B-\u0652\u0670\u0640])([بلكوف])[\u0640\u200c\u200d]*\s*_{3,}/;
+// نفس القاعدة موجودة في scripts/curriculum/validate_bank.py. لو غيّرت واحدة
+// غيّر التانية، واختبر الاتنين على tests/fixtures/gap-cases.json.
+const GAP_BEFORE_LETTER = /[\u0621-\u064A\u064B-\u0652\u0670\u0640]_{3,}/;
+const GAP_BEFORE_PARTICLE = /(^|[^\u0621-\u064A\u064B-\u0652\u0670\u0640])([بلكوف])[\u0640\u200c\u200d]*\s*_{3,}/;
 const SPLIT_AFTER = /_{3,}[\u0621-\u064A]/;
 
 /** بنك ناقص (سؤال من غير إجابة، أو إجابة من غير سؤال) بيترفض قبل ما يوصل للطالب */
@@ -132,7 +135,7 @@ export const validateBank = (bank: QuestionBank): string[] => {
       problems.push(`mcq answer is not one of its options: ${q.id}`);
     if (q.format === 'blank') {
       if (!q.prompt.includes('______')) problems.push(`blank without a gap: ${q.id}`);
-      else if (GLUED_LETTER.test(q.prompt) || SPLIT_AFTER.test(q.prompt))
+      else if (GAP_BEFORE_LETTER.test(q.prompt) || GAP_BEFORE_PARTICLE.test(q.prompt) || SPLIT_AFTER.test(q.prompt))
         problems.push(`blank splits a word: ${q.id}`);
     }
     // التطويل (U+0640) بيخبّي الحرف الملزوق بالفراغ: "بـ ______" بيبان كأنه كلمة
