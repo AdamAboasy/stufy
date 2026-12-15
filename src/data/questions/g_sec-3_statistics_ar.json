@@ -1315,6 +1315,160 @@
    "generated": true,
    "sourcePage": 132,
    "source": "authored"
+  },
+  {
+   "id": "g|sec-3|statistics|ar|14#1",
+   "lessonId": "g|sec-3|statistics|ar|14",
+   "format": "mcq",
+   "prompt": "المعلمة (Parameter) في الإحصاء هي:",
+   "answer": "قيمة عددية ثابتة تميز المجتمع وغالبًا تكون غير معلومة",
+   "generated": true,
+   "sourcePage": 142,
+   "source": "authored",
+   "options": [
+    "قيمة عددية ثابتة تميز المجتمع وغالبًا تكون غير معلومة",
+    "متوسط العينة",
+    "فترة الثقة",
+    "خطأ التقدير"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|ar|14#2",
+   "lessonId": "g|sec-3|statistics|ar|14",
+   "format": "mcq",
+   "prompt": "تقدير متوسط المجتمع بمتوسط العينة يُسمى:",
+   "answer": "تقديرًا بنقطة",
+   "generated": true,
+   "sourcePage": 142,
+   "source": "authored",
+   "options": [
+    "تقديرًا بنقطة",
+    "تقديرًا بفترة",
+    "خطأ في التقدير",
+    "قيمة حرجة"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|ar|14#3",
+   "lessonId": "g|sec-3|statistics|ar|14",
+   "format": "mcq",
+   "prompt": "القيمة الحرجة المناظرة لمستوى ثقة 95% باستخدام التوزيع الطبيعي المعياري تساوي:",
+   "answer": "1.96",
+   "generated": true,
+   "sourcePage": 143,
+   "source": "authored",
+   "options": [
+    "1.28",
+    "1.645",
+    "1.96",
+    "2.58"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|ar|14#4",
+   "lessonId": "g|sec-3|statistics|ar|14",
+   "format": "mcq",
+   "prompt": "الخطأ في التقدير عند مستوى ثقة 1 − α يُعيَّن من العلاقة:",
+   "answer": "ه = القيمة الحرجة × الانحراف المعياري للمجتمع ÷ الجذر التربيعي لحجم العينة",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "authored",
+   "options": [
+    "ه = القيمة الحرجة × الانحراف المعياري للمجتمع ÷ الجذر التربيعي لحجم العينة",
+    "ه = متوسط العينة ÷ حجم العينة",
+    "ه = القيمة الحرجة × حجم العينة",
+    "ه = الانحراف المعياري × حجم العينة"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|ar|14#5",
+   "lessonId": "g|sec-3|statistics|ar|14",
+   "format": "mcq",
+   "prompt": "إذا كان الانحراف المعياري للمجتمع 12.5 وحجم العينة 49 والقيمة الحرجة 1.96 فإن الخطأ في التقدير يساوي:",
+   "answer": "3.5",
+   "generated": true,
+   "sourcePage": 145,
+   "source": "authored",
+   "options": [
+    "1.75",
+    "3.5",
+    "5",
+    "12.5"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|ar|14#6",
+   "lessonId": "g|sec-3|statistics|ar|14",
+   "format": "mcq",
+   "prompt": "إذا كان متوسط العينة 76.5 والخطأ في التقدير 3.5 فإن فترة الثقة هي:",
+   "answer": "[73 ، 80]",
+   "generated": true,
+   "sourcePage": 145,
+   "source": "authored",
+   "options": [
+    "[73 ، 80]",
+    "[70 ، 83]",
+    "[76.5 ، 80]",
+    "[73 ، 76.5]"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|ar|14#7",
+   "lessonId": "g|sec-3|statistics|ar|14",
+   "format": "blank",
+   "prompt": "فترة الثقة لمتوسط المجتمع تُكتب في الصورة [متوسط العينة − ه ، ______].",
+   "answer": "متوسط العينة + ه",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|statistics|ar|14#8",
+   "lessonId": "g|sec-3|statistics|ar|14",
+   "format": "mcq",
+   "prompt": "التفسير الصحيح لفترة ثقة 95% أننا إذا اخترنا 100 عينة عشوائية بنفس الحجم فإننا نتوقع أن:",
+   "answer": "95 فترة منها تحوي القيمة الحقيقية للمتوسط",
+   "generated": true,
+   "sourcePage": 145,
+   "source": "authored",
+   "options": [
+    "95 فترة منها تحوي القيمة الحقيقية للمتوسط",
+    "كل الفترات تحوي القيمة الحقيقية للمتوسط",
+    "5 فترات منها تحوي القيمة الحقيقية للمتوسط",
+    "لا فترة منها تحوي القيمة الحقيقية للمتوسط"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|ar|14#9",
+   "lessonId": "g|sec-3|statistics|ar|14",
+   "format": "mcq",
+   "prompt": "لإيجاد القيمة الحرجة المناظرة لمستوى ثقة 95% من جدول المساحات أسفل المنحنى الطبيعي المعياري نكشف عن المساحة:",
+   "answer": "0.475",
+   "generated": true,
+   "sourcePage": 143,
+   "source": "authored",
+   "options": [
+    "0.95",
+    "0.475",
+    "0.05",
+    "0.025"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|ar|14#10",
+   "lessonId": "g|sec-3|statistics|ar|14",
+   "format": "mcq",
+   "prompt": "التقدير بفترة (Interval Estimation) يهدف إلى:",
+   "answer": "تقدير متوسط المجتمع بفترة ثقة",
+   "generated": true,
+   "sourcePage": 142,
+   "source": "authored",
+   "options": [
+    "تقدير متوسط المجتمع بفترة ثقة",
+    "تقدير متوسط المجتمع برقم واحد",
+    "حساب تباين المجتمع فقط",
+    "رسم منحنى التوزيع الطبيعي"
+   ]
   }
  ],
  "perLesson": [
@@ -1391,7 +1545,7 @@
   {
    "lessonId": "g|sec-3|statistics|ar|14",
    "title": "3-5 التقدير الإحصائي و فترات الثقة",
-   "count": 0
+   "count": 10
   }
  ],
  "lessons": [
@@ -1482,9 +1636,9 @@
   {
    "lessonId": "g|sec-3|statistics|ar|14",
    "title": "3-5 التقدير الإحصائي و فترات الثقة",
-   "printedPage": 138,
-   "pageTo": 138
+   "printedPage": 142,
+   "pageTo": 146
   }
  ],
- "sourceNoteEn": "Text layer extracted with pdftotext, offset +4, lam-alef damage repaired."
+ "sourceNoteEn": "Text layer extracted with pdftotext, offset +4, lam-alef damage repaired.  Lesson 14 (\"3-5 التقدير الإحصائي و فترات الثقة\") was empty and now carries 10 auto-graded questions authored from the lesson's own text (parameter, point and interval estimation, the critical value for 95% confidence, the estimation-error relation, the worked example with sigma 12.5, n 49 and sample mean 76.5 giving an error of 3.5 and the interval [73, 80], and the interpretation of a confidence interval). The manifest pointed this lesson at page 138, inside the previous unit; the lesson actually starts at PDF 142 (unit 5 title page), so its range was corrected to 142-146 in this file. Page numbers follow the same convention as the rest of this bank."
 }
