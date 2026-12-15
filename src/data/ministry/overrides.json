@@ -728,6 +728,16 @@
    "kind": "questionKeyMismatch",
    "issue": "a printed question whose printed options do not include the answer given in the book answer key. Different from a wrong answer: the question, its options and the key disagree with each other. Record it and leave it; the book is the authority and we do not invent a fourth option.",
    "severity": "medium"
+  },
+  {
+   "book": "b|sec-2|business-admin|en",
+   "issue": "manifest-incomplete",
+   "note": "البنك فيه 63 درس والمانيفست 10 سطور للجزء الأول بس. الكتاب من جزئين: جزء 1 الوحدات 1-5 (ص8-111) وجزء 2 الوحدات 6-10 (ص6-105 والترقيم بيرجع لـ6). الجزء التاني على Business-En-EB-part2.pdf (حروف صغيرة؛ Part2 بترجع 404). كل الـ63 درس فيهم أسئلة، مفيش درس فاضي."
+  },
+  {
+   "book": "*",
+   "issue": "inconsistent-blocks",
+   "note": "بلوكات التدريبات مش متسقة جوه نفس الكتاب: دروس MCQ و✓/✗ ودروس مقالي بالكامل. أي builder بيفترض نمط واحد هيضيع أسئلة."
   }
  ],
  "partFiles": {
