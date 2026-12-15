@@ -1,0 +1,344 @@
+{
+  "bookKey": "g|sec-3|math-pure|en",
+  "generated": true,
+  "questions": [
+    {
+      "id": "g|sec-3|math-pure|en|0#1",
+      "lessonId": "g|sec-3|math-pure|en|0",
+      "format": "open",
+      "prompt": "Write the expansion of (3x + y)^5.",
+      "answer": "(3x + y)^5 = 243x^5 + 405x^4y + 270x^3y^2 + 90x^2y^3 + 15xy^4 + y^5, applying the binomial expansion with a = 3x, b = y, n = 5. (Answer computed by us from the lesson's own method and examples; the book prints no answer key.)",
+      "generated": true,
+      "sourcePage": 6,
+      "source": "printed"
+    },
+    {
+      "id": "g|sec-3|math-pure|en|0#2",
+      "lessonId": "g|sec-3|math-pure|en|0",
+      "format": "open",
+      "prompt": "Write the expansion of (x^2 − 1)^6.",
+      "answer": "(x^2 − 1)^6 = x^12 − 6x^10 + 15x^8 − 20x^6 + 15x^4 − 6x^2 + 1, applying the expansion of (a − b)^n with a = x^2, b = 1, n = 6. (Answer computed by us from the lesson's own method and examples; the book prints no answer key.)",
+      "generated": true,
+      "sourcePage": 6,
+      "source": "printed"
+    },
+    {
+      "id": "g|sec-3|math-pure|en|0#3",
+      "lessonId": "g|sec-3|math-pure|en|0",
+      "format": "open",
+      "prompt": "In the expansion of (2x − 1/(3x^2))^11, find the fourth term from the end.",
+      "answer": "The fourth term from the end is the eighth term from the beginning, since 11 + 1 − 4 = 8. T8 = 11C7 (2x)^4 (−1/(3x^2))^7 = 330 × 16x^4 × (−1/(3^7 x^14)) = −1760/729 x^−10. (Answer computed by us from the lesson's own method and examples; the book prints no answer key.)",
+      "generated": true,
+      "sourcePage": 7,
+      "source": "printed"
+    },
+    {
+      "id": "g|sec-3|math-pure|en|0#4",
+      "lessonId": "g|sec-3|math-pure|en|0",
+      "format": "open",
+      "prompt": "Find in the simplest form (1 + √x)^5 − (1 − √x)^5.",
+      "answer": "Expanding both and adding like terms: (1 + √x)^5 − (1 − √x)^5 = 2[5√x + 10(√x)^3 + (√x)^5] = 10√x + 20x^(3/2) + 2x^(5/2). (Answer computed by us from the lesson's own method and examples; the book prints no answer key.)",
+      "generated": true,
+      "sourcePage": 7,
+      "source": "printed"
+    },
+    {
+      "id": "g|sec-3|math-pure|en|0#5",
+      "lessonId": "g|sec-3|math-pure|en|0",
+      "format": "open",
+      "prompt": "In the expansion (1 − x)^8 + 24x(1 − x)^7 + 252x^2(1 − x)^6 + ... + 6561x^8, find the numerical value of the sixth term when x = 2.",
+      "answer": "The expression is the expansion of [(1 − x) + 3x]^8 = (1 + 2x)^8, because 8C1 × 3 = 24 and 8C2 × 3^2 = 252 and 3^8 = 6561. Its sixth term is T6 = 8C5 (2x)^5 = 56 × 32x^5 = 1792x^5, and at x = 2 its value is 1792 × 32 = 57344. (Answer computed by us from the lesson's own method and examples; the book prints no answer key.)",
+      "generated": true,
+      "sourcePage": 8,
+      "source": "printed"
+    },
+    {
+      "id": "g|sec-3|math-pure|en|0#6",
+      "lessonId": "g|sec-3|math-pure|en|0",
+      "format": "open",
+      "prompt": "Find the middle term in the expansion of (x^2 + 1/(2x))^10. If the value of this term = 28/27, find the value of x.",
+      "answer": "n = 10 is even, so the middle term is of order 10/2 + 1 = 6. T6 = 10C5 (x^2)^5 (1/(2x))^5 = 252 × x^10/(32x^5) = 63/8 x^5. Setting 63/8 x^5 = 28/27 gives x^5 = 32/243 = (2/3)^5, so x = 2/3. (Answer computed by us from the lesson's own method and examples; the book prints no answer key.)",
+      "generated": true,
+      "sourcePage": 9,
+      "source": "printed"
+    },
+    {
+      "id": "g|sec-3|math-pure|en|0#7",
+      "lessonId": "g|sec-3|math-pure|en|0",
+      "format": "open",
+      "prompt": "If the two middle terms of the expansion of (3x + 2y)^13 are equal, prove that x/y = 2/3.",
+      "answer": "n = 13 is odd, so the two middle terms are of orders (13+1)/2 = 7 and (13+3)/2 = 8. T7 = 13C6 (3x)^7 (2y)^6 and T8 = 13C7 (3x)^6 (2y)^7, and 13C6 = 13C7. Equality gives (3x)^7 (2y)^6 = (3x)^6 (2y)^7, so 3x = 2y, that is x/y = 2/3. (Answer computed by us from the lesson's own method and examples; the book prints no answer key.)",
+      "generated": true,
+      "sourcePage": 9,
+      "source": "printed"
+    }
+  ],
+  "perLesson": [
+    {
+      "lessonId": "g|sec-3|math-pure|en|0",
+      "title": "1 - 1 Binomial theorem for integer positive power",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|1",
+      "title": "1 - 2 Finding the term containing x^k in the expansion of binomial",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|2",
+      "title": "1 - 3 Ratio between two consecutive terms of the Binomial expansion",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|3",
+      "title": "2 - 1 The trigonometric form of a complex number",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|4",
+      "title": "2 - 2 De Moivre's theorem",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|5",
+      "title": "2 - 3 The cubic roots of unity",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|6",
+      "title": "3 - 1 The 3D orthogonal coordinate system",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|7",
+      "title": "3 - 2 vectors in space.",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|8",
+      "title": "3 - 3 Vector multiplication",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|9",
+      "title": "4 - 1 The equation of a straight line in space.",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|10",
+      "title": "4 - 2 The equation of a plane in space.",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|11",
+      "title": "Pre requisites",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|12",
+      "title": "1 - 1 Implicit and parametric differentiation",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|13",
+      "title": "1 - 2 Heigher devivatives of the function",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|14",
+      "title": "1 - 3 Derivatives of the exponential and logarithmic functions",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|15",
+      "title": "1 - 4 Related time rates",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|16",
+      "title": "2 - 1 Increasing and decreasing of the functions.",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|17",
+      "title": "2 - 2 Maximum and minimum values",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|18",
+      "title": "2 - 3 Study curves",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|19",
+      "title": "2 - 4 Applications on maximum and minimum values.",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|20",
+      "title": "3 - 1 Integration of the exponential and logarithmic functions.",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|21",
+      "title": "3 - 2 Methods of integration.",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|22",
+      "title": "3 - 3 Definite integration.",
+      "count": 0
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|23",
+      "title": "3 - 4 Application on definite integral.",
+      "count": 0
+    }
+  ],
+  "lessons": [
+    {
+      "lessonId": "g|sec-3|math-pure|en|0",
+      "title": "1 - 1 Binomial theorem for integer positive power",
+      "printedPage": 4,
+      "pageTo": 11
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|1",
+      "title": "1 - 2 Finding the term containing x^k in the expansion of binomial",
+      "printedPage": 12,
+      "pageTo": 16
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|2",
+      "title": "1 - 3 Ratio between two consecutive terms of the Binomial expansion",
+      "printedPage": 17,
+      "pageTo": 23
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|3",
+      "title": "2 - 1 The trigonometric form of a complex number",
+      "printedPage": 24,
+      "pageTo": 35
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|4",
+      "title": "2 - 2 De Moivre's theorem",
+      "printedPage": 36,
+      "pageTo": 40
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|5",
+      "title": "2 - 3 The cubic roots of unity",
+      "printedPage": 41,
+      "pageTo": 47
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|6",
+      "title": "3 - 1 The 3D orthogonal coordinate system",
+      "printedPage": 48,
+      "pageTo": 53
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|7",
+      "title": "3 - 2 vectors in space.",
+      "printedPage": 54,
+      "pageTo": 62
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|8",
+      "title": "3 - 3 Vector multiplication",
+      "printedPage": 63,
+      "pageTo": 79
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|9",
+      "title": "4 - 1 The equation of a straight line in space.",
+      "printedPage": 80,
+      "pageTo": 89
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|10",
+      "title": "4 - 2 The equation of a plane in space.",
+      "printedPage": 90,
+      "pageTo": 101
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|11",
+      "title": "Pre requisites",
+      "printedPage": 102,
+      "pageTo": 105
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|12",
+      "title": "1 - 1 Implicit and parametric differentiation",
+      "printedPage": 106,
+      "pageTo": 111
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|13",
+      "title": "1 - 2 Heigher devivatives of the function",
+      "printedPage": 112,
+      "pageTo": 115
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|14",
+      "title": "1 - 3 Derivatives of the exponential and logarithmic functions",
+      "printedPage": 116,
+      "pageTo": 125
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|15",
+      "title": "1 - 4 Related time rates",
+      "printedPage": 126,
+      "pageTo": 135
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|16",
+      "title": "2 - 1 Increasing and decreasing of the functions.",
+      "printedPage": 136,
+      "pageTo": 139
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|17",
+      "title": "2 - 2 Maximum and minimum values",
+      "printedPage": 140,
+      "pageTo": 145
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|18",
+      "title": "2 - 3 Study curves",
+      "printedPage": 146,
+      "pageTo": 155
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|19",
+      "title": "2 - 4 Applications on maximum and minimum values.",
+      "printedPage": 156,
+      "pageTo": 163
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|20",
+      "title": "3 - 1 Integration of the exponential and logarithmic functions.",
+      "printedPage": 164,
+      "pageTo": 169
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|21",
+      "title": "3 - 2 Methods of integration.",
+      "printedPage": 170,
+      "pageTo": 179
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|22",
+      "title": "3 - 3 Definite integration.",
+      "printedPage": 180,
+      "pageTo": 186
+    },
+    {
+      "lessonId": "g|sec-3|math-pure|en|23",
+      "title": "3 - 4 Application on definite integral.",
+      "printedPage": 187,
+      "pageTo": 187
+    }
+  ]
+}
