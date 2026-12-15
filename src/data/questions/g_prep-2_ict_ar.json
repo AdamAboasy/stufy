@@ -1749,6 +1749,154 @@
    "generated": true,
    "sourcePage": 93,
    "source": "printed"
+  },
+  {
+   "id": "g|prep-2|ict|ar|6#1",
+   "lessonId": "g|prep-2|ict|ar|6",
+   "format": "mcq",
+   "prompt": "في كود صفحة بيانات المدرسة، أي وسم يُعدّ العنصر الأساسي الذي يحتوي على كامل محتويات الصفحة؟",
+   "answer": "<html>",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "authored",
+   "options": [
+    "<head>",
+    "<body>",
+    "<html>",
+    "<footer>"
+   ]
+  },
+  {
+   "id": "g|prep-2|ict|ar|6#2",
+   "lessonId": "g|prep-2|ict|ar|6",
+   "format": "mcq",
+   "prompt": "ما وظيفة الوسم <head> في صفحة الويب؟",
+   "answer": "يحتوي معلومات مهمة للمتصفح لا تظهر ضمن محتوى الصفحة",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "authored",
+   "options": [
+    "يعرض محتوى الصفحة للزائر",
+    "يحتوي معلومات مهمة للمتصفح لا تظهر ضمن محتوى الصفحة",
+    "يحدد صورة الصفحة الرئيسية",
+    "يربط الصفحة بقاعدة بيانات المدرسة"
+   ]
+  },
+  {
+   "id": "g|prep-2|ict|ar|6#3",
+   "lessonId": "g|prep-2|ict|ar|6",
+   "format": "mcq",
+   "prompt": "الوسم <title> في صفحة بيانات المدرسة يحدد:",
+   "answer": "العنوان الذي يظهر في شريط المتصفح",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "authored",
+   "options": [
+    "العنوان الذي يظهر في شريط المتصفح",
+    "العنوان الرئيسي داخل الصفحة",
+    "اسم ملف التنسيق",
+    "تذييل الصفحة"
+   ]
+  },
+  {
+   "id": "g|prep-2|ict|ar|6#4",
+   "lessonId": "g|prep-2|ict|ar|6",
+   "format": "mcq",
+   "prompt": "ما وظيفة السطر <link rel=\"stylesheet\" href=\"style.css\"> في كود الصفحة؟",
+   "answer": "ربط ملف HTML بملف CSS خارجي باسم style.css لتنسيق الصفحات",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "authored",
+   "options": [
+    "إضافة صورة إلى الصفحة",
+    "ربط ملف HTML بملف CSS خارجي باسم style.css لتنسيق الصفحات",
+    "إنشاء جدول بيانات",
+    "تحديد عنوان الصفحة"
+   ]
+  },
+  {
+   "id": "g|prep-2|ict|ar|6#5",
+   "lessonId": "g|prep-2|ict|ar|6",
+   "format": "mcq",
+   "prompt": "أي وسم يُستخدم لوضع عنوان رئيسي للصفحة؟",
+   "answer": "h1",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "authored",
+   "options": [
+    "h1",
+    "p",
+    "footer",
+    "section"
+   ]
+  },
+  {
+   "id": "g|prep-2|ict|ar|6#6",
+   "lessonId": "g|prep-2|ict|ar|6",
+   "format": "mcq",
+   "prompt": "تم تقسيم الحاوية في صفحة بيانات المدرسة إلى قسمين باستخدام الوسم <section>، وهما:",
+   "answer": "معلومات المدرسة الأساسية وأنشطة المدرسة",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "authored",
+   "options": [
+    "المقدمة والخاتمة",
+    "معلومات المدرسة الأساسية وأنشطة المدرسة",
+    "الصور والفيديو",
+    "الرأس والتذييل"
+   ]
+  },
+  {
+   "id": "g|prep-2|ict|ar|6#7",
+   "lessonId": "g|prep-2|ict|ar|6",
+   "format": "mcq",
+   "prompt": "الوسم <footer> في الصفحة يمثل:",
+   "answer": "الجزء السفلي من الصفحة أو الحاوية ويحتوي غالبًا على حقوق النشر أو معلومات الاتصال",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "authored",
+   "options": [
+    "الجزء العلوي من الصفحة",
+    "الجزء السفلي من الصفحة أو الحاوية ويحتوي غالبًا على حقوق النشر أو معلومات الاتصال",
+    "العنوان الرئيسي",
+    "قائمة الروابط فقط"
+   ]
+  },
+  {
+   "id": "g|prep-2|ict|ar|6#8",
+   "lessonId": "g|prep-2|ict|ar|6",
+   "format": "blank",
+   "prompt": "في نشاط الدرس يُطلب كتابة كود HTML الخاص بتصميم صفحة بيانات المدرسة داخل ملف باسم ______ وحفظه.",
+   "answer": "school.htm",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-2|ict|ar|6#9",
+   "lessonId": "g|prep-2|ict|ar|6",
+   "format": "blank",
+   "prompt": "الوسم ______ يُستخدم لإدراج صورة في صفحة بيانات المدرسة.",
+   "answer": "<img>",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-2|ict|ar|6#10",
+   "lessonId": "g|prep-2|ict|ar|6",
+   "format": "mcq",
+   "prompt": "أي وسم يُستخدم لعرض فقرة نصية في صفحة بيانات المدرسة؟",
+   "answer": "p",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "authored",
+   "options": [
+    "p",
+    "h1",
+    "img",
+    "title"
+   ]
   }
  ],
  "perLesson": [
@@ -1785,7 +1933,7 @@
   {
    "lessonId": "g|prep-2|ict|ar|6",
    "title": "الدرس الثالث: مشروعي الرقمي لمدرستي",
-   "count": 0
+   "count": 10
   },
   {
    "lessonId": "g|prep-2|ict|ar|7",
@@ -1844,5 +1992,5 @@
   }
  ],
  "sourceNoteAr": "الكتاب: تكنولوجيا المعلومات والاتصالات، الصف الثاني الإعدادي، الفصل الدراسي الأول. الأسئلة كلها منقولة حرفيًا من أسئلة الكتاب المطبوعة: بلوكات «أسئلة وتدريبات» آخر كل درس في الصفحات 12-15 و27-28 و34-35 و41-42 و54-55 و65-66 و91-93 (أرقام صفحات الملف، لأن ترتيب الصفحات المطبوعة في هذا الملف متبدل). الكتاب مافيهوش مفتاح إجابات مطبوع، فكل إجابة مأخوذة من نص الدرس نفسه: درس الأنظمة الذكية (ص6-11)، والتهديدات السيبرانية (ص23-26)، والبيانات الضخمة (ص30-33)، والبيانات الضخمة والذكاء الاصطناعي (ص37-40)، وUX/UI (ص45-48)، وCSS (ص59-64)، وإنشاء المواقع بالذكاء الاصطناعي (ص79-85). الإجمالي المطبوع 130 بندًا، دخل منها البنك 121 بندًا، وسُقط 9 بنود لعدم وجود إجابة صريحة في نص الدرس: ثلاثة في الدرس الأول (سقي النباتات آليًا، وتحليل أنماط الاستخدام لتوفير الطاقة، وري التربة تلقائيًا)، وثلاثة في الدرس الثاني (معنى «التحديثات الأمنية»، وعبارة أمان مشاركة المعلومات مع من تثق به، وبند «برنامج مكافحة الفيروسات»)، وثلاثة في الدرس الرابع من الوحدة الثانية (بندان «أكمل» إجابتهما غير محددة، وسؤال مقالي مفتوح). الدرس السابع (مشروعي الرقمي) مالوش أسئلة مطبوعة في الكتاب فجاء بلا أسئلة. بنود صواب/خطأ دخلت فقط حيث نص الدرس يثبت التصحيح، وأُضيفت لها اختياران «صواب/خطأ» لأن الكتاب يطبعها بعلامة صح أو خطأ.",
- "sourceNoteEn": "Book: Information and Communication Technology, Grade 8, Term 1. Every question is transcribed word for word from the book's own printed exercises: the «أسئلة وتدريبات» blocks at the end of each lesson, on file pages 12-15, 27-28, 34-35, 41-42, 54-55, 65-66 and 91-93 (file page numbers, because the printed page order in this PDF is shuffled). The book has no printed answer key, so every answer is taken from the lesson text itself: smart systems (pp. 6-11), cyber threats (pp. 23-26), big data (pp. 30-33), big data and AI (pp. 37-40), UX/UI (pp. 45-48), CSS (pp. 59-64) and creating sites with AI (pp. 79-85). Printed items total 130; 121 are in the bank and 9 were dropped because the lesson text states no answer: three in lesson 1 (automatic plant watering, AI usage-pattern energy saving, automatic soil irrigation), three in lesson 2 (the meaning of security updates, the claim that sharing personal data with someone you trust is safe, and the anti-virus fill-in), and three in the last lesson (two fill-ins with no single stated answer and one open essay question). Lesson 7 (my digital project) carries no printed questions, so it has none. True/false items were kept only where the lesson text establishes the correction; they are offered as صواب/خطأ because the book prints them as tick/cross statements."
+ "sourceNoteEn": "Book: Information and Communication Technology, Grade 8, Term 1. Every question is transcribed word for word from the book's own printed exercises: the «أسئلة وتدريبات» blocks at the end of each lesson, on file pages 12-15, 27-28, 34-35, 41-42, 54-55, 65-66 and 91-93 (file page numbers, because the printed page order in this PDF is shuffled). The book has no printed answer key, so every answer is taken from the lesson text itself: smart systems (pp. 6-11), cyber threats (pp. 23-26), big data (pp. 30-33), big data and AI (pp. 37-40), UX/UI (pp. 45-48), CSS (pp. 59-64) and creating sites with AI (pp. 79-85). Printed items total 130; 121 are in the bank and 9 were dropped because the lesson text states no answer: three in lesson 1 (automatic plant watering, AI usage-pattern energy saving, automatic soil irrigation), three in lesson 2 (the meaning of security updates, the claim that sharing personal data with someone you trust is safe, and the anti-virus fill-in), and three in the last lesson (two fill-ins with no single stated answer and one open essay question). Lesson 7 (my digital project) carries no printed questions, so it has none. True/false items were kept only where the lesson text establishes the correction; they are offered as صواب/خطأ because the book prints them as tick/cross statements.  Lesson 7 (\"الدرس الثالث: مشروعي الرقمي لمدرستي\") was empty and now carries 10 auto-graded questions authored from the lesson's own text on printed pages 68-71 (the activity brief and the explanation of each HTML tag used in the school-data page), labelled authored."
 }
