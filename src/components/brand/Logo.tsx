@@ -144,11 +144,11 @@ export const Logo: React.FC<LogoProps> = ({
         {showText && (
           <div className="flex flex-col justify-center">
             <div className="flex items-center gap-2">
-              <span className={`font-black text-lg tracking-tight ${theme === 'light' ? 'text-slate-900' : 'text-slate-900'}`}>
-                Smart Study
-              </span>
-              <span className="font-black text-lg text-slate-900">
-                Planner
+              <span
+                dir="ltr"
+                className="font-black text-lg tracking-tight text-slate-900"
+              >
+                Smart Study Planner
               </span>
             </div>
             <div className="flex items-center gap-1.5 mt-0.5">
@@ -175,11 +175,11 @@ export const Logo: React.FC<LogoProps> = ({
         {showText && (
           <div className="flex flex-col justify-center">
             <div className="flex items-center gap-2">
-              <span className={`font-black text-lg tracking-tight ${theme === 'light' ? 'text-slate-900' : 'text-slate-900'}`}>
-                Smart Study
-              </span>
-              <span className="font-black text-lg text-slate-900">
-                Planner
+              <span
+                dir="ltr"
+                className="font-black text-lg tracking-tight text-slate-900"
+              >
+                Smart Study Planner
               </span>
             </div>
             <div className="flex items-center gap-1.5 mt-0.5">
@@ -204,10 +204,9 @@ export const Logo: React.FC<LogoProps> = ({
         {showText && (
           <>
             <h1 className="text-2xl font-black tracking-tight text-slate-900 flex items-center justify-center gap-2">
-              <span>Smart Study</span>
-              <span className="text-slate-900">
-                Planner
-              </span>
+              {/* اسم لاتيني جوّه صفحة عربية: لازم عنصر واحد باتجاه ltr،
+                  وإلا الكلمتين بيتقلبوا (Planner Smart Study) */}
+              <span dir="ltr">Smart Study Planner</span>
             </h1>
             <p className="text-sm font-semibold text-slate-600 mt-1">
               {isArabic ? 'مخطط الدراسة والامتحانات الذكي' : 'Intelligent Academic Study & Revision System'}
