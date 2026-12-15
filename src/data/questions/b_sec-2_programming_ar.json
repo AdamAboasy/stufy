@@ -8143,38 +8143,2030 @@
    "sourcePage": 38,
    "source": "printed",
    "answerNote": "ربط بين 6-1 و6-2: مؤشرات التقييم في 6-2 تؤدي وظيفة القياس الرقمي التي يؤديها مستوى الدلالة في 6-1."
+  },
+  {
+   "id": "b|sec-2|programming|ar|28#19",
+   "lessonId": "b|sec-2|programming|ar|28",
+   "format": "mcq",
+   "prompt": "تحتوي الشبكة العصبية على ثلاثة أنواع من الطبقات: طبقة الإدخال، والطبقة المخفية، وطبقة الإخراج.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "printed",
+   "answerNote": "مثال محلول في الكتاب، والإجابة مطبوعة في صندوق الحل بصفحة 63."
+  },
+  {
+   "id": "b|sec-2|programming|ar|28#20",
+   "lessonId": "b|sec-2|programming|ar|28",
+   "format": "mcq",
+   "prompt": "طبقة الإدخال هي الطبقة التي تُخرج نتائج المعالجة كإجابة إلى الخارج.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "خاطئة",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 63: الطبقة التي تُخرج النتائج هي طبقة الإخراج."
+  },
+  {
+   "id": "b|sec-2|programming|ar|28#21",
+   "lessonId": "b|sec-2|programming|ar|28",
+   "format": "mcq",
+   "prompt": "التعلم العميق هو تقنية تستخدم شبكة عصبية بطبقة مخفية واحدة فقط.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "خاطئة",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 63."
+  },
+  {
+   "id": "b|sec-2|programming|ar|28#22",
+   "lessonId": "b|sec-2|programming|ar|28",
+   "format": "mcq",
+   "prompt": "تدريب الشبكة العصبية هو عملية ضبط الأوزان بين الخلايا العصبية باستخدام كميات كبيرة من البيانات.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 63."
+  },
+  {
+   "id": "b|sec-2|programming|ar|28#23",
+   "lessonId": "b|sec-2|programming|ar|28",
+   "format": "mcq",
+   "prompt": "في الشبكة العصبية، ما الطبقة التي تستقبل البيانات من الخارج؟",
+   "options": [
+    "الطبقة المخفية",
+    "الوزن",
+    "طبقة الإدخال"
+   ],
+   "answer": "طبقة الإدخال",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|28#24",
+   "lessonId": "b|sec-2|programming|ar|28",
+   "format": "mcq",
+   "prompt": "في الشبكة العصبية، ما المصطلح الذي يُطلق على قيمة عددية تمثل مقدار التركيز على كل مدخل؟",
+   "options": [
+    "الطبقة المخفية",
+    "الوزن",
+    "طبقة الإدخال"
+   ],
+   "answer": "الوزن",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|28#25",
+   "lessonId": "b|sec-2|programming|ar|28",
+   "format": "mcq",
+   "prompt": "في الشبكة العصبية، ما الطبقة التي تعالج معلومات الإدخال وتستخرج السمات؟",
+   "options": [
+    "الطبقة المخفية",
+    "الوزن",
+    "طبقة الإدخال"
+   ],
+   "answer": "الطبقة المخفية",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|29#20",
+   "lessonId": "b|sec-2|programming|ar|29",
+   "format": "mcq",
+   "prompt": "نموذج اللغة هو نموذج يتنبأ بالكلمة المرجّح أن تأتي بعد ذلك في الجملة.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "printed",
+   "answerNote": "مثال محلول في الكتاب، والإجابة مطبوعة في صندوق الحل بصفحة 71."
+  },
+  {
+   "id": "b|sec-2|programming|ar|29#21",
+   "lessonId": "b|sec-2|programming|ar|29",
+   "format": "mcq",
+   "prompt": "ينتهي نموذج اللغة من المعالجة بعد التنبؤ بكلمة واحدة فقط، ولا يقوم بتوليد النص.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "خاطئة",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 71."
+  },
+  {
+   "id": "b|sec-2|programming|ar|29#22",
+   "lessonId": "b|sec-2|programming|ar|29",
+   "format": "mcq",
+   "prompt": "قد تتحسن بعض القدرات مع زيادة مناسبة في حجم النموذج والبيانات والحوسبة، لكن لا يوجد حد ثابت يضمن قدرة جديدة.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 71."
+  },
+  {
+   "id": "b|sec-2|programming|ar|29#23",
+   "lessonId": "b|sec-2|programming|ar|29",
+   "format": "mcq",
+   "prompt": "تعدد الوسائط هو خاصية التعامل مع النص فقط.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "خاطئة",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 71."
+  },
+  {
+   "id": "b|sec-2|programming|ar|29#24",
+   "lessonId": "b|sec-2|programming|ar|29",
+   "format": "mcq",
+   "prompt": "ما المصطلح الذي يُطلق على نموذج لغوي ذي عدد كبير من المعلمات ومدرّب على بيانات واسعة من مصادر متنوعة؟",
+   "options": [
+    "الهلوسة",
+    "نموذج اللغة الكبير",
+    "RLHF"
+   ],
+   "answer": "نموذج اللغة الكبير",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 71."
+  },
+  {
+   "id": "b|sec-2|programming|ar|29#25",
+   "lessonId": "b|sec-2|programming|ar|29",
+   "format": "mcq",
+   "prompt": "ما المصطلح الذي يُطلق على طريقة ضبط تستخدم تفصيلات بشرية لبناء إشارة مكافأة لتحسين سلوك النموذج؟",
+   "options": [
+    "الهلوسة",
+    "نموذج اللغة الكبير",
+    "RLHF"
+   ],
+   "answer": "RLHF",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 71."
+  },
+  {
+   "id": "b|sec-2|programming|ar|29#26",
+   "lessonId": "b|sec-2|programming|ar|29",
+   "format": "mcq",
+   "prompt": "ما المصطلح الذي يُطلق على إنتاج معلومات غير صحيحة أو مختلفة أو غير مدعومة بصياغة قد تبدو مقنعة؟",
+   "options": [
+    "الهلوسة",
+    "نموذج اللغة الكبير",
+    "RLHF"
+   ],
+   "answer": "الهلوسة",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 71."
+  },
+  {
+   "id": "b|sec-2|programming|ar|1#29",
+   "lessonId": "b|sec-2|programming|ar|1",
+   "format": "mcq",
+   "prompt": "أي الخيارات التالية رتّب مراحل تطور تكنولوجيا المعلومات بالترتيب الزمني الصحيح؟",
+   "options": [
+    "بداية ظهور الحاسب ← ظهور الهواتف الذكية ← تسويق الإنترنت تجاريًا ← انتشار الحوسبة السحابية",
+    "بداية ظهور الحاسب ← تسويق الإنترنت تجاريًا ← ظهور الهواتف الذكية ← انتشار الحوسبة السحابية",
+    "تسويق الإنترنت تجاريًا ← بداية ظهور الحاسب ← انتشار الحوسبة السحابية ← ظهور الهواتف الذكية",
+    "ظهور الهواتف الذكية ← تسويق الإنترنت تجاريًا ← ظهور الحاسب ← انتشار الحوسبة السحابية"
+   ],
+   "answer": "بداية ظهور الحاسب ← تسويق الإنترنت تجاريًا ← ظهور الهواتف الذكية ← انتشار الحوسبة السحابية",
+   "generated": true,
+   "sourcePage": 8,
+   "source": "printed",
+   "answerNote": "مثال محلول، والإجابة مطبوعة في صندوق الحل بصفحة 9."
+  },
+  {
+   "id": "b|sec-2|programming|ar|1#30",
+   "lessonId": "b|sec-2|programming|ar|1",
+   "format": "mcq",
+   "prompt": "قانون مور هو الملاحظة التجريبية القائلة إن عدد الترانزستورات في الدائرة المتكاملة يتضاعف تقريبًا كل عامين.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 8,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 9."
+  },
+  {
+   "id": "b|sec-2|programming|ar|1#31",
+   "lessonId": "b|sec-2|programming|ar|1",
+   "format": "mcq",
+   "prompt": "يواجه استمرار تصغير مكونات الدوائر تحديات هندسية وفيزيائية تُبطئ هذا الاتجاه الذي وصفه قانون مور.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 8,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 9."
+  },
+  {
+   "id": "b|sec-2|programming|ar|1#32",
+   "lessonId": "b|sec-2|programming|ar|1",
+   "format": "mcq",
+   "prompt": "شبكات التواصل الاجتماعي خدمات فعالة جدًا في نشر المعلومات بسرعة.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 8,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 9."
+  },
+  {
+   "id": "b|sec-2|programming|ar|1#33",
+   "lessonId": "b|sec-2|programming|ar|1",
+   "format": "mcq",
+   "prompt": "التجارة الإلكترونية تعني شراء السلع من المتاجر الفعلية باستخدام النقد.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "خاطئة",
+   "generated": true,
+   "sourcePage": 8,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 9: التجارة الإلكترونية هي البيع والشراء عبر الإنترنت."
+  },
+  {
+   "id": "b|sec-2|programming|ar|1#34",
+   "lessonId": "b|sec-2|programming|ar|1",
+   "format": "mcq",
+   "prompt": "ما التقنية التي تُضيف معلومات رقمية فوق صور من العالم الحقيقي؟",
+   "options": [
+    "القيادة الذاتية",
+    "الواقع المعزز",
+    "الواقع الافتراضي"
+   ],
+   "answer": "الواقع المعزز",
+   "generated": true,
+   "sourcePage": 8,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 9."
+  },
+  {
+   "id": "b|sec-2|programming|ar|1#35",
+   "lessonId": "b|sec-2|programming|ar|1",
+   "format": "mcq",
+   "prompt": "ما التقنية التي تقود مركبة بأقل تدخل بشري بحسب مستوى الأتمتة؟",
+   "options": [
+    "القيادة الذاتية",
+    "الواقع المعزز",
+    "الواقع الافتراضي"
+   ],
+   "answer": "القيادة الذاتية",
+   "generated": true,
+   "sourcePage": 8,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 9."
+  },
+  {
+   "id": "b|sec-2|programming|ar|1#36",
+   "lessonId": "b|sec-2|programming|ar|1",
+   "format": "mcq",
+   "prompt": "ما التقنية التي تتيح للمستخدمين الانغماس في فضاء افتراضي يولّده الحاسب؟",
+   "options": [
+    "القيادة الذاتية",
+    "الواقع المعزز",
+    "الواقع الافتراضي"
+   ],
+   "answer": "الواقع الافتراضي",
+   "generated": true,
+   "sourcePage": 8,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 9."
+  },
+  {
+   "id": "b|sec-2|programming|ar|2#33",
+   "lessonId": "b|sec-2|programming|ar|2",
+   "format": "mcq",
+   "prompt": "التعلم الآلي إحدى التقنيات التي تجعل الذكاء الاصطناعي يعمل.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 15."
+  },
+  {
+   "id": "b|sec-2|programming|ar|2#34",
+   "lessonId": "b|sec-2|programming|ar|2",
+   "format": "mcq",
+   "prompt": "التعلم العميق تقنية مختلفة تمامًا عن التعلم الآلي.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "خاطئة",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 15: التعلم العميق نوع من التعلم الآلي."
+  },
+  {
+   "id": "b|sec-2|programming|ar|2#35",
+   "lessonId": "b|sec-2|programming|ar|2",
+   "format": "mcq",
+   "prompt": "الذكاء الاصطناعي التوليدي تقنية تستخدم التعلم العميق لتوليد بيانات جديدة.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 15."
+  },
+  {
+   "id": "b|sec-2|programming|ar|2#36",
+   "lessonId": "b|sec-2|programming|ar|2",
+   "format": "mcq",
+   "prompt": "الذكاء الاصطناعي والتعلم الآلي لهما المعنى نفسه.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "خاطئة",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 15."
+  },
+  {
+   "id": "b|sec-2|programming|ar|2#37",
+   "lessonId": "b|sec-2|programming|ar|2",
+   "format": "mcq",
+   "prompt": "ما التقنية التي تتعلم الأنماط من البيانات لإجراء التنبؤات وإصدار الأحكام؟",
+   "options": [
+    "التعلم الآلي",
+    "التعلم العميق",
+    "الذكاء الاصطناعي التوليدي"
+   ],
+   "answer": "التعلم الآلي",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 15."
+  },
+  {
+   "id": "b|sec-2|programming|ar|2#38",
+   "lessonId": "b|sec-2|programming|ar|2",
+   "format": "mcq",
+   "prompt": "ما التقنية التي تستخدم الشبكات العصبية لتعلم أنماط معقدة؟",
+   "options": [
+    "التعلم الآلي",
+    "التعلم العميق",
+    "الذكاء الاصطناعي التوليدي"
+   ],
+   "answer": "التعلم العميق",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 15."
+  },
+  {
+   "id": "b|sec-2|programming|ar|2#39",
+   "lessonId": "b|sec-2|programming|ar|2",
+   "format": "mcq",
+   "prompt": "ما التقنية التي تولّد بيانات جديدة مثل النصوص والصور؟",
+   "options": [
+    "التعلم الآلي",
+    "التعلم العميق",
+    "الذكاء الاصطناعي التوليدي"
+   ],
+   "answer": "الذكاء الاصطناعي التوليدي",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 15."
+  },
+  {
+   "id": "b|sec-2|programming|ar|3#23",
+   "lessonId": "b|sec-2|programming|ar|3",
+   "format": "mcq",
+   "prompt": "يوتيوب يوصي بمقاطع فيديو تناسب تفضيلات المستخدم: أي مصطلح ينطبق؟",
+   "options": [
+    "نظام التوصية",
+    "المساعد الصوتي",
+    "الترجمة الآلية",
+    "التعرف على الوجه"
+   ],
+   "answer": "نظام التوصية",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 21."
+  },
+  {
+   "id": "b|sec-2|programming|ar|3#24",
+   "lessonId": "b|sec-2|programming|ar|3",
+   "format": "mcq",
+   "prompt": "التحدث إلى هاتف ذكي للتحقق من الطقس: أي مصطلح ينطبق؟",
+   "options": [
+    "نظام التوصية",
+    "المساعد الصوتي",
+    "الترجمة الآلية",
+    "التعرف على الوجه"
+   ],
+   "answer": "المساعد الصوتي",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 21."
+  },
+  {
+   "id": "b|sec-2|programming|ar|3#25",
+   "lessonId": "b|sec-2|programming|ar|3",
+   "format": "mcq",
+   "prompt": "ترجمة موقع إلكتروني بلغة أجنبية إلى اللغة الأم: أي مصطلح ينطبق؟",
+   "options": [
+    "نظام التوصية",
+    "المساعد الصوتي",
+    "الترجمة الآلية",
+    "التعرف على الوجه"
+   ],
+   "answer": "الترجمة الآلية",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 21."
+  },
+  {
+   "id": "b|sec-2|programming|ar|3#26",
+   "lessonId": "b|sec-2|programming|ar|3",
+   "format": "mcq",
+   "prompt": "كاميرا الهاتف الذكي تكتشف وجه الشخص تلقائيًا: أي مصطلح ينطبق؟",
+   "options": [
+    "نظام التوصية",
+    "المساعد الصوتي",
+    "الترجمة الآلية",
+    "التعرف على الوجه"
+   ],
+   "answer": "التعرف على الوجه",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 21."
+  },
+  {
+   "id": "b|sec-2|programming|ar|3#27",
+   "lessonId": "b|sec-2|programming|ar|3",
+   "format": "mcq",
+   "prompt": "الذكاء الاصطناعي بارع في الاستدلال الاحتمالي والتنبؤ استنادًا إلى البيانات.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 21."
+  },
+  {
+   "id": "b|sec-2|programming|ar|3#28",
+   "lessonId": "b|sec-2|programming|ar|3",
+   "format": "mcq",
+   "prompt": "الذكاء الاصطناعي بارع في التعرف على الصور والصوت.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 21."
+  },
+  {
+   "id": "b|sec-2|programming|ar|3#29",
+   "lessonId": "b|sec-2|programming|ar|3",
+   "format": "mcq",
+   "prompt": "لا بأس بترك الأحكام الأخلاقية بالكامل للذكاء الاصطناعي.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "خاطئة",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 21."
+  },
+  {
+   "id": "b|sec-2|programming|ar|3#30",
+   "lessonId": "b|sec-2|programming|ar|3",
+   "format": "mcq",
+   "prompt": "يمكن أن تصبح أحكام الذكاء الاصطناعي غير دقيقة عندما تكون بيانات التدريب متحيزة.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 21."
+  },
+  {
+   "id": "b|sec-2|programming|ar|3#31",
+   "lessonId": "b|sec-2|programming|ar|3",
+   "format": "mcq",
+   "prompt": "أي الخيارات التالية لا يتماشى مع ما يتطلب الحذر عند استخدام الذكاء الاصطناعي؟",
+   "options": [
+    "الأحكام الأخلاقية",
+    "إيجاد الأنماط وتصنيفها",
+    "الأحكام التي تشمل المعلومات الشخصية أو الخصوصية",
+    "اتخاذ القرار النهائي"
+   ],
+   "answer": "إيجاد الأنماط وتصنيفها",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "printed",
+   "answerNote": "إيجاد الأنماط وتصنيفها قوة للذكاء الاصطناعي، وليست موضع حذر."
+  },
+  {
+   "id": "b|sec-2|programming|ar|3#32",
+   "lessonId": "b|sec-2|programming|ar|3",
+   "format": "mcq",
+   "prompt": "تحسين مسارات التوصيل يرتبط بأي صناعة أكثر؟",
+   "options": [
+    "الرعاية الصحية",
+    "الزراعة",
+    "التصنيع",
+    "الخدمات اللوجستية"
+   ],
+   "answer": "الخدمات اللوجستية",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|3#33",
+   "lessonId": "b|sec-2|programming|ar|3",
+   "format": "mcq",
+   "prompt": "الكشف عن الأمراض من صور الأشعة السينية يرتبط بأي صناعة أكثر؟",
+   "options": [
+    "الرعاية الصحية",
+    "الزراعة",
+    "التصنيع",
+    "الخدمات اللوجستية"
+   ],
+   "answer": "الرعاية الصحية",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|3#34",
+   "lessonId": "b|sec-2|programming|ar|3",
+   "format": "mcq",
+   "prompt": "الكشف عن الآفات والأمراض يرتبط بأي صناعة أكثر؟",
+   "options": [
+    "الرعاية الصحية",
+    "الزراعة",
+    "التصنيع",
+    "الخدمات اللوجستية"
+   ],
+   "answer": "الزراعة",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|3#35",
+   "lessonId": "b|sec-2|programming|ar|3",
+   "format": "mcq",
+   "prompt": "أتمتة فحص جودة المنتج ترتبط بأي صناعة أكثر؟",
+   "options": [
+    "الرعاية الصحية",
+    "الزراعة",
+    "التصنيع",
+    "الخدمات اللوجستية"
+   ],
+   "answer": "التصنيع",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|3#36",
+   "lessonId": "b|sec-2|programming|ar|3",
+   "format": "mcq",
+   "prompt": "أي الخيارات التالية ليس وصفًا مناسبًا للخدمات التي تستخدم الذكاء الاصطناعي؟",
+   "options": [
+    "نظام التوصية يتنبأ بالتفضيلات من بيانات السلوك السابق ويعرض التوصيات",
+    "المساعد الصوتي يتعرف على الصوت، ويفهم الأوامر، وينفذها",
+    "الترجمة الآلية هي نظام يترجم فيه البشر اللغات الأجنبية يدويًا",
+    "التعرف على الوجه يكتشف وجوه الأشخاص في الصور ويتعرف عليها تلقائيًا"
+   ],
+   "answer": "الترجمة الآلية هي نظام يترجم فيه البشر اللغات الأجنبية يدويًا",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|4#28",
+   "lessonId": "b|sec-2|programming|ar|4",
+   "format": "mcq",
+   "prompt": "أي الخيارات التالية ليس سببًا مناسبًا للتحيز الخوارزمي؟",
+   "options": [
+    "بيانات التدريب متحيزة",
+    "انعكاس نزعات تمييزية سابقة في البيانات",
+    "سرعة معالجة الحاسوب بطيئة",
+    "هناك بيانات غير كافية عن سمات معينة"
+   ],
+   "answer": "سرعة معالجة الحاسوب بطيئة",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|4#29",
+   "lessonId": "b|sec-2|programming|ar|4",
+   "format": "mcq",
+   "prompt": "ضمان أن يقدّم ذكاء اصطناعي للتوظيف بعدالة بغض النظر عن الجنس يرتبط بأي مبدأ من مبادئ أخلاقيات الذكاء الاصطناعي؟",
+   "options": [
+    "العدالة",
+    "الشفافية",
+    "حماية الخصوصية",
+    "المساءلة"
+   ],
+   "answer": "العدالة",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|4#30",
+   "lessonId": "b|sec-2|programming|ar|4",
+   "format": "mcq",
+   "prompt": "الإفصاح عن عملية اتخاذ القرار للمستخدمين بطريقة سهلة الفهم يرتبط بأي مبدأ من مبادئ أخلاقيات الذكاء الاصطناعي؟",
+   "options": [
+    "العدالة",
+    "الشفافية",
+    "حماية الخصوصية",
+    "المساءلة"
+   ],
+   "answer": "الشفافية",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|4#31",
+   "lessonId": "b|sec-2|programming|ar|4",
+   "format": "mcq",
+   "prompt": "عدم استخدام البيانات الشخصية المجمعة لأغراض غير الغرض الأصلي منها يرتبط بأي مبدأ من مبادئ أخلاقيات الذكاء الاصطناعي؟",
+   "options": [
+    "العدالة",
+    "الشفافية",
+    "حماية الخصوصية",
+    "المساءلة"
+   ],
+   "answer": "حماية الخصوصية",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|4#32",
+   "lessonId": "b|sec-2|programming|ar|4",
+   "format": "mcq",
+   "prompt": "أي الخيارات التالية يصف بشكل أنسب القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي؟",
+   "options": [
+    "لا توجد قضايا أخلاقية متعلقة بالذكاء الاصطناعي",
+    "التحيز الخوارزمي ناتج عن سرعة معالجة الذكاء الاصطناعي",
+    "يمكن أن يتسبب التحيز في بيانات التدريب في تحيز تمييزي في أحكام الذكاء الاصطناعي",
+    "حتى لو كانت عملية اتخاذ القرار في الذكاء الاصطناعي غير واضحة، لا توجد مشكلة بالنسبة للمستخدمين"
+   ],
+   "answer": "يمكن أن يتسبب التحيز في بيانات التدريب في تحيز تمييزي في أحكام الذكاء الاصطناعي",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|6#28",
+   "lessonId": "b|sec-2|programming|ar|6",
+   "format": "mcq",
+   "prompt": "يستخدم اتصال HTTPS كلا من التشفير بالمفتاح العام والتشفير المتماثل.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 34,
+   "source": "printed",
+   "answerNote": "مثال محلول؛ التعريفات مطبوعة في جدول تقنيات الأمان بالصفحة نفسها."
+  },
+  {
+   "id": "b|sec-2|programming|ar|6#29",
+   "lessonId": "b|sec-2|programming|ar|6",
+   "format": "mcq",
+   "prompt": "يتبادل اتصال HTTPS جميع البيانات باستخدام التشفير بالمفتاح العام.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "خاطئة",
+   "generated": true,
+   "sourcePage": 34,
+   "source": "printed",
+   "answerNote": "مثال محلول؛ HTTPS يستخدم المفتاح العام في المصافحة ثم تشفيرًا متماثلًا أسرع للبيانات."
+  },
+  {
+   "id": "b|sec-2|programming|ar|6#30",
+   "lessonId": "b|sec-2|programming|ar|6",
+   "format": "mcq",
+   "prompt": "المصادقة الثنائية (2FA) تستخدم عاملين مستقلين من فئتين مختلفتين لإثبات الهوية.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 34,
+   "source": "printed",
+   "answerNote": "مثال محلول؛ التعريف مطبوع في الصفحة نفسها."
+  },
+  {
+   "id": "b|sec-2|programming|ar|6#31",
+   "lessonId": "b|sec-2|programming|ar|6",
+   "format": "mcq",
+   "prompt": "من أمثلة المصادقة الثنائية (2FA) تعيين كلمتي مرور.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "خاطئة",
+   "generated": true,
+   "sourcePage": 34,
+   "source": "printed",
+   "answerNote": "مثال محلول؛ العاملان يجب أن يكونا من فئتين مختلفتين، وكلمتا مرور من فئة واحدة."
+  },
+  {
+   "id": "b|sec-2|programming|ar|6#32",
+   "lessonId": "b|sec-2|programming|ar|6",
+   "format": "mcq",
+   "prompt": "أي تقنية تريدها لمنع قراءة محتوى الاتصال من قبل أطراف ثالثة؟",
+   "options": [
+    "التشفير بالمفتاح العام",
+    "التوقيع الرقمي",
+    "الشهادة الرقمية"
+   ],
+   "answer": "التشفير بالمفتاح العام",
+   "generated": true,
+   "sourcePage": 34,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|6#33",
+   "lessonId": "b|sec-2|programming|ar|6",
+   "format": "mcq",
+   "prompt": "أي تقنية تريدها للتحقق من أن رسالة موقعة لم يتم تعديلها وأنها صدرت عن الموقع المزعوم؟",
+   "options": [
+    "التشفير بالمفتاح العام",
+    "التوقيع الرقمي",
+    "الشهادة الرقمية"
+   ],
+   "answer": "التوقيع الرقمي",
+   "generated": true,
+   "sourcePage": 34,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|6#34",
+   "lessonId": "b|sec-2|programming|ar|6",
+   "format": "mcq",
+   "prompt": "أي تقنية تريدها للتحقق من أن الطرف المقابل في الاتصال حقيقي؟",
+   "options": [
+    "التشفير بالمفتاح العام",
+    "التوقيع الرقمي",
+    "الشهادة الرقمية"
+   ],
+   "answer": "الشهادة الرقمية",
+   "generated": true,
+   "sourcePage": 34,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|7#28",
+   "lessonId": "b|sec-2|programming|ar|7",
+   "format": "mcq",
+   "prompt": "يمكن أن يقلل استخدام الشبكة الافتراضية الخاصة من مخاطر التنصت حتى على شبكة Wi-Fi عامة.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|7#29",
+   "lessonId": "b|sec-2|programming|ar|7",
+   "format": "mcq",
+   "prompt": "المنطقة المعزولة نظام يعرّض جميع الخوادم للخارج.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "خاطئة",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|7#30",
+   "lessonId": "b|sec-2|programming|ar|7",
+   "format": "mcq",
+   "prompt": "الدفاع في العمق هو مفهوم تكديس عدة إجراءات أمنية في طبقات متعددة.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|7#31",
+   "lessonId": "b|sec-2|programming|ar|7",
+   "format": "mcq",
+   "prompt": "ما التقنية التي تنشئ خطًا خاصًا افتراضيًا مشفرًا عبر الإنترنت للاتصال الآمن من موقع بعيد؟",
+   "options": [
+    "جدار الحماية",
+    "الشبكة الافتراضية الخاصة",
+    "المنطقة المعزولة"
+   ],
+   "answer": "الشبكة الافتراضية الخاصة",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|7#32",
+   "lessonId": "b|sec-2|programming|ar|7",
+   "format": "mcq",
+   "prompt": "ما المنطقة التي تُوضع فيها الخوادم المعرّضة للخارج بشكل منفصل عن الشبكة الداخلية؟",
+   "options": [
+    "جدار الحماية",
+    "الشبكة الافتراضية الخاصة",
+    "المنطقة المعزولة"
+   ],
+   "answer": "المنطقة المعزولة",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|7#33",
+   "lessonId": "b|sec-2|programming|ar|7",
+   "format": "mcq",
+   "prompt": "ما النظام الذي يسمح بالاتصال أو يمنعه استنادًا إلى قواعد محددة مسبقًا؟",
+   "options": [
+    "جدار الحماية",
+    "الشبكة الافتراضية الخاصة",
+    "المنطقة المعزولة"
+   ],
+   "answer": "جدار الحماية",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|11#29",
+   "lessonId": "b|sec-2|programming|ar|11",
+   "format": "mcq",
+   "prompt": "الواجهة الأمامية هي مكوّن الشاشة الذي يراه المستخدمون مباشرة.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "printed",
+   "answerNote": "مثال محلول، والإجابة مطبوعة في صندوق الحل بصفحة 53."
+  },
+  {
+   "id": "b|sec-2|programming|ar|11#30",
+   "lessonId": "b|sec-2|programming|ar|11",
+   "format": "mcq",
+   "prompt": "الواجهة الخلفية هي الجزء الذي يعمل على المتصفح.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "خاطئة",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "printed",
+   "answerNote": "مثال محلول، والإجابة مطبوعة في صندوق الحل بصفحة 53."
+  },
+  {
+   "id": "b|sec-2|programming|ar|11#31",
+   "lessonId": "b|sec-2|programming|ar|11",
+   "format": "mcq",
+   "prompt": "قاعدة البيانات هي نظام ينظم البيانات ويخزنها ويديرها.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "printed",
+   "answerNote": "مثال محلول، والإجابة مطبوعة في صندوق الحل بصفحة 53."
+  },
+  {
+   "id": "b|sec-2|programming|ar|11#32",
+   "lessonId": "b|sec-2|programming|ar|11",
+   "format": "mcq",
+   "prompt": "يعمل تطبيق الويب بالواجهة الأمامية وحدها.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "خاطئة",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "printed",
+   "answerNote": "مثال محلول، والإجابة مطبوعة في صندوق الحل بصفحة 53."
+  },
+  {
+   "id": "b|sec-2|programming|ar|11#33",
+   "lessonId": "b|sec-2|programming|ar|11",
+   "format": "mcq",
+   "prompt": "أي طبقة هي الجزء المسؤول عن المعالجة من جانب الخادم التي لا يراها المستخدمون؟",
+   "options": [
+    "الواجهة الأمامية",
+    "الواجهة الخلفية",
+    "قاعدة البيانات"
+   ],
+   "answer": "الواجهة الخلفية",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 53."
+  },
+  {
+   "id": "b|sec-2|programming|ar|11#34",
+   "lessonId": "b|sec-2|programming|ar|11",
+   "format": "mcq",
+   "prompt": "أي طبقة هي مكوّن الشاشة الذي يتفاعل معه المستخدمون مباشرة؟",
+   "options": [
+    "الواجهة الأمامية",
+    "الواجهة الخلفية",
+    "قاعدة البيانات"
+   ],
+   "answer": "الواجهة الأمامية",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 53."
+  },
+  {
+   "id": "b|sec-2|programming|ar|11#35",
+   "lessonId": "b|sec-2|programming|ar|11",
+   "format": "mcq",
+   "prompt": "أي طبقة هي نظام ينظم البيانات ويخزنها ويديرها؟",
+   "options": [
+    "الواجهة الأمامية",
+    "الواجهة الخلفية",
+    "قاعدة البيانات"
+   ],
+   "answer": "قاعدة البيانات",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 53."
+  },
+  {
+   "id": "b|sec-2|programming|ar|11#36",
+   "lessonId": "b|sec-2|programming|ar|11",
+   "format": "mcq",
+   "prompt": "شاشة الخط الزمني في شبكة تواصل اجتماعي تنتمي إلى أي طبقة من طبقات تطبيق الويب؟",
+   "options": [
+    "الواجهة الأمامية",
+    "الواجهة الخلفية",
+    "قاعدة البيانات"
+   ],
+   "answer": "الواجهة الأمامية",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|11#37",
+   "lessonId": "b|sec-2|programming|ar|11",
+   "format": "mcq",
+   "prompt": "معالجة تحديد الجمهور المستهدف للنشر تنتمي إلى أي طبقة من طبقات تطبيق الويب؟",
+   "options": [
+    "الواجهة الأمامية",
+    "الواجهة الخلفية",
+    "قاعدة البيانات"
+   ],
+   "answer": "الواجهة الخلفية",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|11#38",
+   "lessonId": "b|sec-2|programming|ar|11",
+   "format": "mcq",
+   "prompt": "تخزين بيانات المنشورات ينتمي إلى أي طبقة من طبقات تطبيق الويب؟",
+   "options": [
+    "الواجهة الأمامية",
+    "الواجهة الخلفية",
+    "قاعدة البيانات"
+   ],
+   "answer": "قاعدة البيانات",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|11#39",
+   "lessonId": "b|sec-2|programming|ar|11",
+   "format": "mcq",
+   "prompt": "شاشة النشر تنتمي إلى أي طبقة من طبقات تطبيق الويب؟",
+   "options": [
+    "الواجهة الأمامية",
+    "الواجهة الخلفية",
+    "قاعدة البيانات"
+   ],
+   "answer": "الواجهة الأمامية",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|11#40",
+   "lessonId": "b|sec-2|programming|ar|11",
+   "format": "mcq",
+   "prompt": "معالجة الإشعارات تنتمي إلى أي طبقة من طبقات تطبيق الويب؟",
+   "options": [
+    "الواجهة الأمامية",
+    "الواجهة الخلفية",
+    "قاعدة البيانات"
+   ],
+   "answer": "الواجهة الخلفية",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|11#41",
+   "lessonId": "b|sec-2|programming|ar|11",
+   "format": "mcq",
+   "prompt": "تخزين علاقات المتابعة ينتمي إلى أي طبقة من طبقات تطبيق الويب؟",
+   "options": [
+    "الواجهة الأمامية",
+    "الواجهة الخلفية",
+    "قاعدة البيانات"
+   ],
+   "answer": "قاعدة البيانات",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|11#42",
+   "lessonId": "b|sec-2|programming|ar|11",
+   "format": "mcq",
+   "prompt": "أي الخيارات التالية يصف بشكل أنسب بنية الطبقات الثلاث لتطبيق الويب؟",
+   "options": [
+    "الواجهة الأمامية لها دور تخزين البيانات وإدارتها",
+    "الواجهة الخلفية هي الجزء الذي يتفاعل معه المستخدمون مباشرة على المتصفح",
+    "استجابة لإجراءات المستخدم، تتعاون الواجهة الأمامية والواجهة الخلفية وقاعدة البيانات لتنفيذ المعالجة",
+    "قاعدة البيانات لها دور عرض الشاشات للمستخدمين"
+   ],
+   "answer": "استجابة لإجراءات المستخدم، تتعاون الواجهة الأمامية والواجهة الخلفية وقاعدة البيانات لتنفيذ المعالجة",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|12#26",
+   "lessonId": "b|sec-2|programming|ar|12",
+   "format": "mcq",
+   "prompt": "العميل هو الجانب الذي يطلب البيانات أو المعالجة من الخادم، والخادم هو الجانب الذي يعيد الاستجابة.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed",
+   "answerNote": "مثال محلول، والإجابة مطبوعة في صندوق الحل بصفحة 59."
+  },
+  {
+   "id": "b|sec-2|programming|ar|12#27",
+   "lessonId": "b|sec-2|programming|ar|12",
+   "format": "mcq",
+   "prompt": "HTTPS هو استخدام HTTP عبر اتصال محمي بواسطة TLS.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed",
+   "answerNote": "مثال محلول، والإجابة مطبوعة في صندوق الحل بصفحة 59."
+  },
+  {
+   "id": "b|sec-2|programming|ar|12#28",
+   "lessonId": "b|sec-2|programming|ar|12",
+   "format": "mcq",
+   "prompt": "أسلوب GET مخصص لإرسال البيانات إلى الخادم.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "خاطئة",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed",
+   "answerNote": "مثال محلول، والإجابة مطبوعة في صندوق الحل بصفحة 59."
+  },
+  {
+   "id": "b|sec-2|programming|ar|12#29",
+   "lessonId": "b|sec-2|programming|ar|12",
+   "format": "mcq",
+   "prompt": "رمز حالة HTTP 404 يشير إلى أن المورد المطلوب غير موجود.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed",
+   "answerNote": "مثال محلول، والإجابة مطبوعة في صندوق الحل بصفحة 59."
+  },
+  {
+   "id": "b|sec-2|programming|ar|12#30",
+   "lessonId": "b|sec-2|programming|ar|12",
+   "format": "mcq",
+   "prompt": "ما بروتوكول الاتصال المستخدم لتبادل البيانات بين متصفحات الويب والخوادم؟",
+   "options": [
+    "HTTP",
+    "API",
+    "HTTPS"
+   ],
+   "answer": "HTTP",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 59."
+  },
+  {
+   "id": "b|sec-2|programming|ar|12#31",
+   "lessonId": "b|sec-2|programming|ar|12",
+   "format": "mcq",
+   "prompt": "ما الواجهة أو مجموعة القواعد المحددة التي تتيح لبرنامج طلب بيانات أو وظائف من برنامج أو خدمة أخرى؟",
+   "options": [
+    "HTTP",
+    "API",
+    "HTTPS"
+   ],
+   "answer": "API",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 59."
+  },
+  {
+   "id": "b|sec-2|programming|ar|12#32",
+   "lessonId": "b|sec-2|programming|ar|12",
+   "format": "mcq",
+   "prompt": "ما بروتوكول الاتصال الذي يضيف تشفيرًا إلى HTTP؟",
+   "options": [
+    "HTTP",
+    "API",
+    "HTTPS"
+   ],
+   "answer": "HTTPS",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 59."
+  },
+  {
+   "id": "b|sec-2|programming|ar|16#25",
+   "lessonId": "b|sec-2|programming|ar|12",
+   "format": "mcq",
+   "prompt": "HTML تقنية تحدد بنية (هيكل) صفحة الويب.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 65,
+   "source": "printed",
+   "answerNote": "مثال محلول، والإجابة مطبوعة في صندوق الحل بصفحة 65."
+  },
+  {
+   "id": "b|sec-2|programming|ar|16#26",
+   "lessonId": "b|sec-2|programming|ar|12",
+   "format": "mcq",
+   "prompt": "CSS تقنية تضيف سلوكًا إلى صفحة الويب.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "خاطئة",
+   "generated": true,
+   "sourcePage": 65,
+   "source": "printed",
+   "answerNote": "مثال محلول، والإجابة مطبوعة في صندوق الحل بصفحة 65."
+  },
+  {
+   "id": "b|sec-2|programming|ar|16#27",
+   "lessonId": "b|sec-2|programming|ar|12",
+   "format": "mcq",
+   "prompt": "التصميم المتجاوب مفهوم يُضبط فيه التخطيط تلقائيًا وفقًا لأحجام الشاشات المختلفة.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 65,
+   "source": "printed",
+   "answerNote": "مثال محلول، والإجابة مطبوعة في صندوق الحل بصفحة 65."
+  },
+  {
+   "id": "b|sec-2|programming|ar|16#28",
+   "lessonId": "b|sec-2|programming|ar|12",
+   "format": "mcq",
+   "prompt": "استخدام إطار عمل يُلغي الحاجة إلى كتابة كل الكود من الصفر ويُتيح التطوير بكفاءة.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 65,
+   "source": "printed",
+   "answerNote": "مثال محلول، والإجابة مطبوعة في صندوق الحل بصفحة 65."
+  },
+  {
+   "id": "b|sec-2|programming|ar|16#29",
+   "lessonId": "b|sec-2|programming|ar|12",
+   "format": "mcq",
+   "prompt": "أي تقنية تحدد بنية صفحة الويب؟",
+   "options": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+   ],
+   "answer": "HTML",
+   "generated": true,
+   "sourcePage": 65,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 65."
+  },
+  {
+   "id": "b|sec-2|programming|ar|16#30",
+   "lessonId": "b|sec-2|programming|ar|12",
+   "format": "mcq",
+   "prompt": "أي تقنية تحدد مظهر صفحة الويب؟",
+   "options": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+   ],
+   "answer": "CSS",
+   "generated": true,
+   "sourcePage": 65,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 65."
+  },
+  {
+   "id": "b|sec-2|programming|ar|16#31",
+   "lessonId": "b|sec-2|programming|ar|12",
+   "format": "mcq",
+   "prompt": "أي تقنية تضيف السلوك والتفاعلية إلى صفحة الويب؟",
+   "options": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+   ],
+   "answer": "JavaScript",
+   "generated": true,
+   "sourcePage": 65,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 65."
+  },
+  {
+   "id": "b|sec-2|programming|ar|17#29",
+   "lessonId": "b|sec-2|programming|ar|14",
+   "format": "mcq",
+   "prompt": "يمكن للموقع الإلكتروني عرض معلومات متنوعة مثل النص والصور والفيديو مجتمعة.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "printed",
+   "answerNote": "مثال محلول، والإجابة مطبوعة في صندوق الحل بصفحة 71."
+  },
+  {
+   "id": "b|sec-2|programming|ar|17#30",
+   "lessonId": "b|sec-2|programming|ar|14",
+   "format": "mcq",
+   "prompt": "التلفزيون وسيلة تتيح التفاعل ثنائي الاتجاه مع المستخدمين.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "خاطئة",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "printed",
+   "answerNote": "مثال محلول، والإجابة مطبوعة في صندوق الحل بصفحة 71."
+  },
+  {
+   "id": "b|sec-2|programming|ar|17#31",
+   "lessonId": "b|sec-2|programming|ar|14",
+   "format": "mcq",
+   "prompt": "وسائل التواصل الاجتماعي وسيلة فعالة للغاية في نشر المعلومات بسرعة.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "printed",
+   "answerNote": "مثال محلول، والإجابة مطبوعة في صندوق الحل بصفحة 71."
+  },
+  {
+   "id": "b|sec-2|programming|ar|17#32",
+   "lessonId": "b|sec-2|programming|ar|14",
+   "format": "mcq",
+   "prompt": "يمكن عادة مشاهدة الموقع الإلكتروني حتى دون اتصال بالإنترنت.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "خاطئة",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "printed",
+   "answerNote": "مثال محلول، والإجابة مطبوعة في صندوق الحل بصفحة 71."
+  },
+  {
+   "id": "b|sec-2|programming|ar|17#33",
+   "lessonId": "b|sec-2|programming|ar|14",
+   "format": "mcq",
+   "prompt": "أي وسيلة تتيح معلومات تفصيلية للاطلاع عليها في أي وقت؟",
+   "options": [
+    "التلفزيون",
+    "الموقع الإلكتروني",
+    "وسائل التواصل الاجتماعي"
+   ],
+   "answer": "الموقع الإلكتروني",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 71."
+  },
+  {
+   "id": "b|sec-2|programming|ar|17#34",
+   "lessonId": "b|sec-2|programming|ar|14",
+   "format": "mcq",
+   "prompt": "أي وسيلة تجعل المستخدمين ينشرون المعلومات عن طريق التناقل الشفهي؟",
+   "options": [
+    "التلفزيون",
+    "الموقع الإلكتروني",
+    "وسائل التواصل الاجتماعي"
+   ],
+   "answer": "وسائل التواصل الاجتماعي",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 71."
+  },
+  {
+   "id": "b|sec-2|programming|ar|17#35",
+   "lessonId": "b|sec-2|programming|ar|14",
+   "format": "mcq",
+   "prompt": "أي وسيلة تُعلم عددًا كبيرًا من الناس في وقت واحد بالفيديو؟",
+   "options": [
+    "التلفزيون",
+    "الموقع الإلكتروني",
+    "وسائل التواصل الاجتماعي"
+   ],
+   "answer": "التلفزيون",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في صندوق الحل بصفحة 71."
+  },
+  {
+   "id": "b|sec-2|programming|ar|15#23",
+   "lessonId": "b|sec-2|programming|ar|15",
+   "format": "mcq",
+   "prompt": "أي الخيارات التالية لا يُعد معلومة مناسبة لإدراجها عند إعداد شخصية نموذجية؟",
+   "options": [
+    "عمر المستخدم ومهنيته",
+    "غرض المستخدم من استخدام الموقع الإلكتروني",
+    "أداء خادم الموقع الإلكتروني",
+    "التحديات التي يواجهها المستخدم"
+   ],
+   "answer": "أداء خادم الموقع الإلكتروني",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|15#24",
+   "lessonId": "b|sec-2|programming|ar|15",
+   "format": "mcq",
+   "prompt": "جعل العناوين كبيرة وغامقة لتمييزها عن نص المحتوى يقابل أي مبدأ من مبادئ التصميم الأربعة؟",
+   "options": [
+    "التباين",
+    "التكرار",
+    "المحاذاة",
+    "التقارب"
+   ],
+   "answer": "التباين",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|15#25",
+   "lessonId": "b|sec-2|programming|ar|15",
+   "format": "mcq",
+   "prompt": "تجميع أسماء المنتجات وأسعارها وصورها قريبة من بعضها يقابل أي مبدأ من مبادئ التصميم الأربعة؟",
+   "options": [
+    "التباين",
+    "التكرار",
+    "المحاذاة",
+    "التقارب"
+   ],
+   "answer": "التقارب",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|15#26",
+   "lessonId": "b|sec-2|programming|ar|15",
+   "format": "mcq",
+   "prompt": "محاذاة الحواف اليمنى للنص العربي والعناصر المرتبطة وفق شبكة التصميم تقابل أي مبدأ من مبادئ التصميم الأربعة؟",
+   "options": [
+    "التباين",
+    "التكرار",
+    "المحاذاة",
+    "التقارب"
+   ],
+   "answer": "المحاذاة",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|15#27",
+   "lessonId": "b|sec-2|programming|ar|15",
+   "format": "mcq",
+   "prompt": "توحيد خط ولون العناوين في جميع الصفحات يقابل أي مبدأ من مبادئ التصميم الأربعة؟",
+   "options": [
+    "التباين",
+    "التكرار",
+    "المحاذاة",
+    "التقارب"
+   ],
+   "answer": "التكرار",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|15#28",
+   "lessonId": "b|sec-2|programming|ar|15",
+   "format": "mcq",
+   "prompt": "أي الخيارات التالية غير مدرج ضمن المبادئ الأربعة للتصميم (مبادئ CRAP)؟",
+   "options": [
+    "التباين",
+    "التشفير",
+    "المحاذاة",
+    "التقارب"
+   ],
+   "answer": "التشفير",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|15#29",
+   "lessonId": "b|sec-2|programming|ar|15",
+   "format": "mcq",
+   "prompt": "أي الخيارات التالية يصف مفهوم التصميم المتمحور حول المستخدم بأفضل شكل؟",
+   "options": [
+    "إعطاء الأولوية للتصميم الذي يجده المطور سهل الاستخدام",
+    "إعطاء الأهمية القصوى للتصميم البصري",
+    "بدء التصميم انطلاقًا مما يحتاجه المستخدم",
+    "استخدام أكبر عدد ممكن من أحدث التقنيات"
+   ],
+   "answer": "بدء التصميم انطلاقًا مما يحتاجه المستخدم",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|16#25",
+   "lessonId": "b|sec-2|programming|ar|16",
+   "format": "mcq",
+   "prompt": "التقييم النوعي طريقة تستخدم بيانات عددية للتقييم كميًا.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "خاطئة",
+   "generated": true,
+   "sourcePage": 84,
+   "source": "printed",
+   "answerNote": "مثال محلول ص84، والإجابة مطبوعة في صندوق الحل."
+  },
+  {
+   "id": "b|sec-2|programming|ar|16#26",
+   "lessonId": "b|sec-2|programming|ar|16",
+   "format": "mcq",
+   "prompt": "معدل الارتداد مؤشر يوضح عدد مرات مشاهدة صفحة ما.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "خاطئة",
+   "generated": true,
+   "sourcePage": 84,
+   "source": "printed",
+   "answerNote": "مثال محلول ص84، والإجابة مطبوعة في صندوق الحل."
+  },
+  {
+   "id": "b|sec-2|programming|ar|16#27",
+   "lessonId": "b|sec-2|programming|ar|16",
+   "format": "mcq",
+   "prompt": "التقييم الإرشادي طريقة يحدد فيها الخبراء مشكلات واجهة المستخدم استنادًا إلى قواعد عملية.",
+   "options": [
+    "صحيحة",
+    "خاطئة"
+   ],
+   "answer": "صحيحة",
+   "generated": true,
+   "sourcePage": 84,
+   "source": "printed",
+   "answerNote": "مثال محلول ص84، والإجابة مطبوعة في صندوق الحل."
+  },
+  {
+   "id": "b|sec-2|programming|ar|16#28",
+   "lessonId": "b|sec-2|programming|ar|16",
+   "format": "mcq",
+   "prompt": "أي مؤشر يوضح عدد مرات مشاهدة صفحة ما؟",
+   "options": [
+    "PV",
+    "معدل الارتداد",
+    "معدل التحويل"
+   ],
+   "answer": "PV",
+   "generated": true,
+   "sourcePage": 84,
+   "source": "printed",
+   "answerNote": "مطابقة مطبوعة ص84 مع إجاباتها في صندوق الحل."
+  },
+  {
+   "id": "b|sec-2|programming|ar|16#29",
+   "lessonId": "b|sec-2|programming|ar|16",
+   "format": "mcq",
+   "prompt": "أي مؤشر يوضح نسبة المستخدمين الذين غادروا الموقع بعد مشاهدته؟",
+   "options": [
+    "PV",
+    "معدل الارتداد",
+    "معدل التحويل"
+   ],
+   "answer": "معدل الارتداد",
+   "generated": true,
+   "sourcePage": 84,
+   "source": "printed",
+   "answerNote": "مطابقة مطبوعة ص84 مع إجاباتها في صندوق الحل."
+  },
+  {
+   "id": "b|sec-2|programming|ar|16#30",
+   "lessonId": "b|sec-2|programming|ar|16",
+   "format": "mcq",
+   "prompt": "أي مؤشر يوضح نسبة المستخدمين أو الجلسات التي حققت إجراءً مستهدفًا؟",
+   "options": [
+    "PV",
+    "معدل الارتداد",
+    "معدل التحويل"
+   ],
+   "answer": "معدل التحويل",
+   "generated": true,
+   "sourcePage": 84,
+   "source": "printed",
+   "answerNote": "مطابقة مطبوعة ص84 مع إجاباتها في صندوق الحل."
+  },
+  {
+   "id": "b|sec-2|programming|ar|16#31",
+   "lessonId": "b|sec-2|programming|ar|16",
+   "format": "mcq",
+   "prompt": "ما المصطلح الذي يُطلق على الطريقة التي تُقيّم الموقع نوعيًا من خلال مراقبة آراء المستخدمين وسلوكهم؟",
+   "options": [
+    "التقييم النوعي",
+    "التقييم الكمي",
+    "التقييم الإرشادي",
+    "اختبار A/B"
+   ],
+   "answer": "التقييم النوعي",
+   "generated": true,
+   "sourcePage": 84,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|16#32",
+   "lessonId": "b|sec-2|programming|ar|16",
+   "format": "mcq",
+   "prompt": "ما المصطلح الذي يُطلق على الطريقة التي تُقيّم الموقع كميًا باستخدام بيانات عددية؟",
+   "options": [
+    "التقييم النوعي",
+    "التقييم الكمي",
+    "التقييم الإرشادي",
+    "اختبار A/B"
+   ],
+   "answer": "التقييم الكمي",
+   "generated": true,
+   "sourcePage": 84,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|16#33",
+   "lessonId": "b|sec-2|programming|ar|16",
+   "format": "mcq",
+   "prompt": "ما المصطلح الذي يُطلق على الطريقة التي يحدد فيها الخبراء مشكلات واجهة المستخدم استنادًا إلى قواعد عملية؟",
+   "options": [
+    "التقييم النوعي",
+    "التقييم الكمي",
+    "التقييم الإرشادي",
+    "اختبار A/B"
+   ],
+   "answer": "التقييم الإرشادي",
+   "generated": true,
+   "sourcePage": 84,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|16#34",
+   "lessonId": "b|sec-2|programming|ar|16",
+   "format": "mcq",
+   "prompt": "أي المصطلحات التالية يُعد جزءًا من طرق التقييم الكمي؟",
+   "options": [
+    "تحليلات الويب",
+    "المقابلات",
+    "الملاحظة",
+    "اختبار قابلية الاستخدام"
+   ],
+   "answer": "تحليلات الويب",
+   "generated": true,
+   "sourcePage": 84,
+   "source": "printed",
+   "answerNote": "سؤال اختيار متعدد مطبوع ص84، والإجابات المقبولة فيه تحليلات الويب واختبار A/B."
+  },
+  {
+   "id": "b|sec-2|programming|ar|16#35",
+   "lessonId": "b|sec-2|programming|ar|16",
+   "format": "mcq",
+   "prompt": "أي نوع من التقييم يساعد على فهم تجربة المستخدم من خلال الملاحظة والمقابلات؟",
+   "options": [
+    "التقييم النوعي",
+    "التقييم الكمي",
+    "اختبار A/B",
+    "تحليلات الويب"
+   ],
+   "answer": "التقييم النوعي",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|16#36",
+   "lessonId": "b|sec-2|programming|ar|16",
+   "format": "mcq",
+   "prompt": "أي نوع من التقييم يقيس السلوك والنتائج بالأرقام؟",
+   "options": [
+    "التقييم الكمي",
+    "التقييم النوعي",
+    "التقييم الإرشادي",
+    "اختبار A/B"
+   ],
+   "answer": "التقييم الكمي",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|16#37",
+   "lessonId": "b|sec-2|programming|ar|16",
+   "format": "mcq",
+   "prompt": "إحصاء عدد مرات الوصول ومشاهدات الصفحة للموقع الإلكتروني يندرج تحت أي فئة؟",
+   "options": [
+    "التقييم الكمي",
+    "التقييم النوعي"
+   ],
+   "answer": "التقييم الكمي",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في تمارين ص86."
+  },
+  {
+   "id": "b|sec-2|programming|ar|16#38",
+   "lessonId": "b|sec-2|programming|ar|16",
+   "format": "mcq",
+   "prompt": "إجراء مقابلات مع المستخدمين للاستماع إلى انطباعاتهم وطلبات التحسين يندرج تحت أي فئة؟",
+   "options": [
+    "التقييم النوعي",
+    "التقييم الكمي"
+   ],
+   "answer": "التقييم النوعي",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في تمارين ص86."
+  },
+  {
+   "id": "b|sec-2|programming|ar|16#39",
+   "lessonId": "b|sec-2|programming|ar|16",
+   "format": "mcq",
+   "prompt": "أي الخيارات التالية يصف التقييم الإرشادي بأفضل شكل؟",
+   "options": [
+    "طريقة يستكشف فيها المستخدمون الموقع ويُراقب قابليتهم للاستخدام",
+    "طريقة يتم فيها إحصاء بيانات عددية وتحليل استخدام الموقع",
+    "طريقة يحدد فيها الخبراء مشكلات واجهة المستخدم استنادًا إلى قواعد عملية",
+    "طريقة يتم فيها إعداد نمطين ومقارنتهما بالبيانات لمعرفة أيهما أكثر فعالية"
+   ],
+   "answer": "طريقة يحدد فيها الخبراء مشكلات واجهة المستخدم استنادًا إلى قواعد عملية",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "printed",
+   "answerNote": "إجابة مطبوعة في تمارين ص86."
+  },
+  {
+   "id": "b|sec-2|programming|ar|17#29",
+   "lessonId": "b|sec-2|programming|ar|17",
+   "format": "mcq",
+   "prompt": "ما مصطلح طريقة التحسين التي تكرر الخطوات الأربع خطط ← نفّذ ← تحقق ← تصرّف؟",
+   "options": [
+    "دورة PDCA",
+    "اختبار A/B",
+    "التفكير التصميمي",
+    "التقييم الإرشادي"
+   ],
+   "answer": "دورة PDCA",
+   "generated": true,
+   "sourcePage": 91,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|17#30",
+   "lessonId": "b|sec-2|programming|ar|17",
+   "format": "mcq",
+   "prompt": "ما مصطلح طريقة التفكير التي تؤدي إلى اكتشاف المشكلات وتوليد الحلول من منظور المستخدم؟",
+   "options": [
+    "دورة PDCA",
+    "اختبار A/B",
+    "التفكير التصميمي",
+    "التقييم الإرشادي"
+   ],
+   "answer": "التفكير التصميمي",
+   "generated": true,
+   "sourcePage": 91,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|17#31",
+   "lessonId": "b|sec-2|programming|ar|17",
+   "format": "mcq",
+   "prompt": "ما مصطلح الطريقة التي يُعد فيها نمطان ويُقارنان بالبيانات لمعرفة أيهما أكثر فعالية؟",
+   "options": [
+    "دورة PDCA",
+    "اختبار A/B",
+    "التفكير التصميمي",
+    "التقييم الإرشادي"
+   ],
+   "answer": "اختبار A/B",
+   "generated": true,
+   "sourcePage": 91,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|17#32",
+   "lessonId": "b|sec-2|programming|ar|17",
+   "format": "mcq",
+   "prompt": "ما الخطوة التي تقابل «تحقق (Check)» في دورة PDCA؟",
+   "options": [
+    "تحديد هدف خفض معدل الارتداد بنسبة 10%",
+    "تغيير تصميم الصفحة الرئيسية",
+    "قياس معدل الارتداد بعد التغيير",
+    "التفكير في إجراء تحسين آخر"
+   ],
+   "answer": "قياس معدل الارتداد بعد التغيير",
+   "generated": true,
+   "sourcePage": 91,
+   "source": "printed",
+   "answerNote": "تمارين ص91 مع المثال المحلول في الشريط الجانبي."
+  },
+  {
+   "id": "b|sec-2|programming|ar|17#33",
+   "lessonId": "b|sec-2|programming|ar|17",
+   "format": "mcq",
+   "prompt": "أي الإجراءات التالية لا يُعد طريقة مناسبة لإجراء اختبار A/B؟",
+   "options": [
+    "إعداد نمطين ومقارنتهما",
+    "تغيير عدة عناصر في الوقت نفسه",
+    "اتخاذ القرارات فقط بعد جمع كمية كافية من البيانات",
+    "عرض كل نمط على مستخدمين فعليين"
+   ],
+   "answer": "تغيير عدة عناصر في الوقت نفسه",
+   "generated": true,
+   "sourcePage": 91,
+   "source": "printed",
+   "answerNote": "تمارين ص91، والدرس يوجب تخطيط تغيير واحد فقط في كل دورة."
+  },
+  {
+   "id": "b|sec-2|programming|ar|17#34",
+   "lessonId": "b|sec-2|programming|ar|17",
+   "format": "mcq",
+   "prompt": "أي الخيارات التالية يصف التفكير التصميمي بأفضل شكل؟",
+   "options": [
+    "طريقة تستخدم بيانات عددية لتحليل استخدام الموقع الإلكتروني",
+    "طريقة تفكير تؤدي إلى اكتشاف المشكلات وتوليد الحلول من منظور المستخدم",
+    "طريقة يحدد فيها الخبراء مشكلات واجهة المستخدم استنادًا إلى قواعد عملية",
+    "طريقة لإنشاء مخطط أولي يوضح تقريبًا تخطيط صفحة ويب"
+   ],
+   "answer": "طريقة تفكير تؤدي إلى اكتشاف المشكلات وتوليد الحلول من منظور المستخدم",
+   "generated": true,
+   "sourcePage": 92,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|17#35",
+   "lessonId": "b|sec-2|programming|ar|17",
+   "format": "mcq",
+   "prompt": "أي الخيارات التالية يصف مفهوم عملية تحسين المواقع الإلكترونية بأفضل شكل؟",
+   "options": [
+    "إذا بُني موقع إلكتروني مثالي في البداية فلا حاجة لأي تحسين",
+    "يكفي تحسين التصميم البصري فقط",
+    "من المهم التحسين تدريجيًا من خلال التقييم والتحسين",
+    "ينبغي أن تتم جميع التحسينات باختبار A/B وحده"
+   ],
+   "answer": "من المهم التحسين تدريجيًا من خلال التقييم والتحسين",
+   "generated": true,
+   "sourcePage": 92,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|17#36",
+   "lessonId": "b|sec-2|programming|ar|17",
+   "format": "mcq",
+   "prompt": "في دورة PDCA، أي خطوة تأتي مباشرة بعد خطوة «خطط»؟",
+   "options": [
+    "خطط",
+    "نفّذ",
+    "تحقق",
+    "تصرّف"
+   ],
+   "answer": "نفّذ",
+   "generated": true,
+   "sourcePage": 92,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|17#37",
+   "lessonId": "b|sec-2|programming|ar|17",
+   "format": "mcq",
+   "prompt": "في دورة PDCA، أي خطوة تُستخدم لتقييم النتائج؟",
+   "options": [
+    "خطط",
+    "نفّذ",
+    "تحقق",
+    "تصرّف"
+   ],
+   "answer": "تحقق",
+   "generated": true,
+   "sourcePage": 92,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|programming|ar|17#38",
+   "lessonId": "b|sec-2|programming|ar|17",
+   "format": "mcq",
+   "prompt": "في دورة PDCA، أي خطوة تُعتمد فيها النتائج الناجحة أو تُغيَّر الخطة؟",
+   "options": [
+    "خطط",
+    "نفّذ",
+    "تحقق",
+    "تصرّف"
+   ],
+   "answer": "تصرّف",
+   "generated": true,
+   "sourcePage": 92,
+   "source": "printed"
   }
  ],
  "perLesson": [
   {
    "lessonId": "b|sec-2|programming|ar|1",
    "title": "1-1 تطور تكنولوجيا المعلومات والتحول الاجتماعي",
-   "count": 23
+   "count": 31
   },
   {
    "lessonId": "b|sec-2|programming|ar|2",
    "title": "1-2 كيف يعمل الذكاء الاصطناعي",
-   "count": 27
+   "count": 34
   },
   {
    "lessonId": "b|sec-2|programming|ar|3",
    "title": "1-3 الذكاء الاصطناعي في الحياة اليومية والصناعة",
-   "count": 22
+   "count": 36
   },
   {
    "lessonId": "b|sec-2|programming|ar|4",
    "title": "1-4 القضايا الأخلاقية للذكاء الاصطناعي",
-   "count": 26
+   "count": 31
   },
   {
    "lessonId": "b|sec-2|programming|ar|6",
    "title": "2-1 تقنيات التشفير والمصادقة",
-   "count": 26
+   "count": 33
   },
   {
    "lessonId": "b|sec-2|programming|ar|7",
    "title": "2-2 تصميم أمن الشبكات",
-   "count": 23
+   "count": 29
   },
   {
    "lessonId": "b|sec-2|programming|ar|8",
@@ -8189,32 +10181,32 @@
   {
    "lessonId": "b|sec-2|programming|ar|11",
    "title": "3-2 طرق الاتصال في تطبيقات الويب",
-   "count": 24
+   "count": 38
   },
   {
    "lessonId": "b|sec-2|programming|ar|12",
    "title": "3-3 أساسيات تكنولوجيا الواجهة الأمامية",
-   "count": 21
+   "count": 35
   },
   {
    "lessonId": "b|sec-2|programming|ar|14",
    "title": "4-1 أنواع الوسائط وخصائصها",
-   "count": 20
+   "count": 27
   },
   {
    "lessonId": "b|sec-2|programming|ar|15",
    "title": "4-2 تصميم المعلومات وتجربة المستخدم للمواقع",
-   "count": 19
+   "count": 26
   },
   {
    "lessonId": "b|sec-2|programming|ar|16",
    "title": "4-3 أساليب تقييم المواقع الإلكترونية",
-   "count": 19
+   "count": 34
   },
   {
    "lessonId": "b|sec-2|programming|ar|17",
    "title": "4-4 عملية التحسين التكراري للمواقع الإلكترونية",
-   "count": 22
+   "count": 32
   },
   {
    "lessonId": "b|sec-2|programming|ar|19",
@@ -8254,12 +10246,12 @@
   {
    "lessonId": "b|sec-2|programming|ar|28",
    "title": "7-2 الشبكات العصبية والتعلم العميق",
-   "count": 18
+   "count": 25
   },
   {
    "lessonId": "b|sec-2|programming|ar|29",
    "title": "7-3 نماذج اللغة الكبيرة والذكاء الاصطناعي التوليدي",
-   "count": 19
+   "count": 26
   }
  ],
  "lessons": [
