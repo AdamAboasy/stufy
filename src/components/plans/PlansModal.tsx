@@ -30,7 +30,7 @@ export const PlansModal: React.FC<PlansModalProps> = ({ isArabic, onClose, stude
   return (
     <div className="fixed inset-0 layer-sheet bg-slate-900/25 flex items-end sm:items-center justify-center" role="dialog" aria-modal="true">
       {/* شيت بحد أقصى ٩٢٪ من طول الشاشة: رأس ثابت فيه زرار الإغلاق، والجسم هو اللي بيسكرول */}
-      <div className="w-full sm:max-w-3xl max-h-[92vh] flex flex-col rounded-t-3xl sm:rounded-3xl bg-slate-50 border border-slate-200 shadow-lg overflow-hidden">
+      <div className="w-full sm:max-w-3xl max-h-[92vh] flex flex-col rounded-t-3xl sm:rounded-3xl bg-slate-50 border border-slate-200 shadow-md overflow-hidden">
         <div className="shrink-0 flex items-start justify-between gap-3 p-4 sm:p-6 border-b border-slate-200">
             <div>
               <h2 className="text-base font-black text-slate-900">{isArabic ? 'اختار باقتك' : 'Choose your plan'}</h2>
@@ -52,7 +52,7 @@ export const PlansModal: React.FC<PlansModalProps> = ({ isArabic, onClose, stude
           )}
 
           {student && (
-            <div className="p-3 rounded-2xl border border-slate-200 bg-white text-xs text-slate-600 leading-relaxed" role="status">
+            <div className="p-3 rounded-2xl border border-slate-200 bg-surface text-xs text-slate-600 leading-relaxed" role="status">
               {expired
                 ? isArabic
                   ? 'اشتراكك أو تجربتك انتهت، فرجعت للباقة المجانية. اطلب اشتراك جديد عشان ترجع لمواد أكتر.'
@@ -60,7 +60,7 @@ export const PlansModal: React.FC<PlansModalProps> = ({ isArabic, onClose, stude
                 : left !== null
                 ? isArabic
                   ? `باقتك الحالية: ${current}${isTrial(student) ? ' (تجربة مجانية)' : ''}، باقي ${left} يوم.`
-                  : `Current plan: ${current}${isTrial(student) ? ' (free trial)' : ''} — ${left} days left.`
+                  : `Current plan: ${current}${isTrial(student) ? ' (free trial)' : ''}, ${left} days left.`
                 : isArabic
                 ? 'باقتك الحالية: المجانية.'
                 : 'Current plan: Free.'}

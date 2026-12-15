@@ -141,7 +141,7 @@ export const PlanScreen: React.FC<PlanScreenProps> = ({ plan, isArabic, progress
                       const minutes = daySessions.reduce((sum, s) => sum + s.durationMinutes, 0);
                       return (
                         <section key={date} aria-label={date}>
-                          <div className="sticky top-0 z-10 flex items-baseline justify-between gap-2 bg-white/95 py-1">
+                          <div className="sticky top-0 z-10 flex items-baseline justify-between gap-2 bg-surface/95 py-1">
                             <span className="text-[11px] font-black text-slate-700">{formatDateAr(date)}</span>
                             <span className="text-[10px] text-slate-500">
                               {done}/{daySessions.length} · {minutes} {isArabic ? 'دقيقة' : 'min'}

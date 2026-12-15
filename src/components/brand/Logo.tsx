@@ -178,7 +178,6 @@ export const Logo: React.FC<LogoProps> = ({
     return (
       <div className={`flex flex-col items-center justify-center gap-4 ${className}`}>
         <div className="relative">
-          <div className="absolute inset-0 rounded-full bg-brand-blue/20 blur-xl animate-pulse" />
           {renderSymbol(currentHeight || 90)}
         </div>
         {showText && (

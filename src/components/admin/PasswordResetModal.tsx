@@ -47,7 +47,7 @@ export const PasswordResetModal: React.FC<PasswordResetModalProps> = ({
 
   return (
     <div className="fixed inset-0 z-60 overflow-y-auto bg-slate-50/50 backdrop-blur-md flex items-center justify-center p-4">
-      <div className="panel max-w-lg w-full rounded-3xl border border-slate-200 shadow-lg p-6 bg-white space-y-5">
+      <div className="panel max-w-lg w-full rounded-3xl border border-slate-200 shadow-md p-6 bg-surface space-y-5">
         <div className="flex items-center justify-between border-b border-slate-200 pb-4">
           <div className="flex items-center gap-3">
             <div className="p-2.5 rounded-xl bg-blue-50 text-brand-blue-dark border border-blue-300/30">

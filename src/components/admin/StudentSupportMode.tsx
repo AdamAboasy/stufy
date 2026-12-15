@@ -41,9 +41,9 @@ export const StudentSupportMode: React.FC<StudentSupportModeProps> = ({
   };
 
   return (
-    <div className="min-h-screen bg-white text-slate-800 flex flex-col font-sans">
+    <div className="min-h-screen bg-surface text-slate-800 flex flex-col font-sans">
       {/* Top Prominent Support Mode Security Banner */}
-      <div className="bg-gradient-to-r from-amber-50 via-slate-50 to-amber-50 border-b border-amber-300/40 px-4 py-3 sticky top-0 z-50 shadow-lg">
+      <div className="bg-gradient-to-r from-amber-50 via-slate-50 to-amber-50 border-b border-amber-300/40 px-4 py-3 sticky top-0 z-50 shadow-md">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
           <div className="flex items-center gap-3">
             <div className="p-2 rounded-lg bg-amber-500/20 text-amber-700 border border-amber-300/30">

@@ -7,8 +7,15 @@ export default {
   theme: {
     extend: {
       colors: {
-        // أبيض أهدى شوية (للخلفيات والنص الأبيض) بدل #FFF الصريح
-        white: '#F7F8FB',
+        // الأسطح بأسماء ومعاني. الهيكس بيتكتب في :root في src/index.css مرة واحدة،
+        // و`white` رجع أبيض حقيقي #FFFFFF بدل ما يكون هو نفسه الخلفية.
+        surface: {
+          DEFAULT: 'var(--surface)',
+          raised: 'var(--surface-raised)',
+          muted: 'var(--surface-muted)'
+        },
+        line: 'var(--line)',
+        ink: 'var(--ink)',
         brand: {
           navy: {
             950: '#070D1E',

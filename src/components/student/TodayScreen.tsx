@@ -83,7 +83,7 @@ export const TodayScreen: React.FC<TodayScreenProps> = ({
           )}
           <button
             onClick={onRebuild}
-            className="mt-2 inline-flex items-center gap-1.5 rounded-xl border border-current/20 bg-white/70 px-3 py-2 text-[11px] font-bold"
+            className="mt-2 inline-flex items-center gap-1.5 rounded-xl border border-current/20 bg-surface/70 px-3 py-2 text-[11px] font-bold"
           >
             <SlidersHorizontal aria-hidden="true" className="w-3.5 h-3.5" />
             {isArabic ? 'عدّل الساعات أو المواد' : 'Change hours or subjects'}
@@ -217,7 +217,7 @@ export const TodayScreen: React.FC<TodayScreenProps> = ({
                           {isArabic ? session.titleAr : session.title}
                         </span>
                         <span className="mt-1 flex flex-wrap items-center gap-2 text-[10px] text-slate-500">
-                          <span className="rounded bg-white px-1.5 py-0.5 font-bold text-slate-600 border border-slate-200">
+                          <span className="rounded bg-surface px-1.5 py-0.5 font-bold text-slate-600 border border-slate-200">
                             {kindLabel(session.kind, isArabic)}
                           </span>
                           <span>{session.durationMinutes} {isArabic ? 'دقيقة' : 'min'}</span>
