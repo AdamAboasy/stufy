@@ -107,6 +107,19 @@ export const questionsForLesson = (bank: QuestionBank, lessonId: string): Genera
 export const lessonsWithQuestions = (bank: QuestionBank): LessonSummary[] =>
   bank.perLesson.filter(l => l.count > 0);
 
+/**
+ * فراغ بيقطع كلمة.
+ *
+ * الفراغ لازم يستبدل كلمة كاملة. لو حرف واحد ملزوق بالفراغ — ب ل ك (جر) أو
+ * و ف (عطف) — الطالب بيشوف حرف عريان ملزوق بالشرطات وما يعرفش هل الإجابة
+ * بتحمله ولا لأ، والصفحة بتبان مليانة أخطاء مطبعية: "المتعلقة ب______ الثقافة"
+ * و"النصب و______". الحرف مكانه جوه الإجابة ("بحالة"، "والجزم")، والفراغ
+ * يستبدل كلمة واحدة. والحروف اللي بتيجي ملزوقة بعد الفراغ معناها إن الفراغ
+ * أكل أول الكلمة.
+ */
+const GLUED_LETTER = /(^|[^\u0621-\u064A\u064B-\u0652\u0670\u0640])([بلكوف])[\u0640\u200c\u200d]*\s*_{3,}/;
+const SPLIT_AFTER = /_{3,}[\u0621-\u064A]/;
+
 /** بنك ناقص (سؤال من غير إجابة، أو إجابة من غير سؤال) بيترفض قبل ما يوصل للطالب */
 export const validateBank = (bank: QuestionBank): string[] => {
   const problems: string[] = [];
@@ -117,7 +130,11 @@ export const validateBank = (bank: QuestionBank): string[] => {
     if (q.format === 'mcq' && (!q.options || q.options.length < 2)) problems.push(`mcq without options: ${q.id}`);
     if (q.format === 'mcq' && q.options && !q.options.some(o => normalizeAnswer(o) === normalizeAnswer(q.answer)))
       problems.push(`mcq answer is not one of its options: ${q.id}`);
-    if (!q.prompt.includes('______') && q.format === 'blank') problems.push(`blank without a gap: ${q.id}`);
+    if (q.format === 'blank') {
+      if (!q.prompt.includes('______')) problems.push(`blank without a gap: ${q.id}`);
+      else if (GLUED_LETTER.test(q.prompt) || SPLIT_AFTER.test(q.prompt))
+        problems.push(`blank splits a word: ${q.id}`);
+    }
   }
   return problems;
 };

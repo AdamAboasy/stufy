@@ -117,3 +117,29 @@ test('الأسئلة المشالة مش بتبان للطالب', () => {
   assert.equal(visibleQuestionsForLesson(bank, 'l1', new Set()).length, 2);
   assert.equal(visibleQuestionsForLesson(bank, 'l1', new Set(['x1'])).length, 1);
 });
+
+test('الفراغ لازم يستبدل كلمة كاملة: حرف ملزوق بالفراغ بيترفض', () => {
+  const bankWith = (prompt: string, answer: string): QuestionBank => ({
+    bookKey: 'b',
+    generated: true,
+    perLesson: [],
+    questions: [q({ id: 'g1', prompt, answer })]
+  });
+  // الحرف جوه الإجابة: مقبول
+  assert.deepEqual(validateBank(bankWith('للتنبؤ ______ المادة.', 'بحالة')), []);
+  assert.deepEqual(validateBank(bankWith('النصب ______ .', 'والجزم')), []);
+  // حرف عريان ملزوق بالفراغ: مرفوض (ب ل ك جر، و ف عطف)
+  for (const [prompt, answer] of [
+    ['للتنبؤ ب ______ المادة.', 'حالة'],
+    ['للتنبؤ ب______ المادة.', 'حالة'],
+    ['لا تكتحل المحدة إلا ل______ .', 'ضرورة'],
+    ['النصب و______ .', 'الجزم'],
+    ['ف______ النكاح.', 'أجاز']
+  ]) {
+    assert.deepEqual(validateBank(bankWith(prompt, answer)), ['blank splits a word: g1'], prompt);
+  }
+  // الفراغ أكل أول الكلمة
+  assert.deepEqual(validateBank(bankWith('الظاهرة ______ية.', 'واقع')), ['blank splits a word: g1']);
+  // حرف ملزوق بكلمة (مش فراغ) مش مشكلة
+  assert.deepEqual(validateBank(bankWith('المحلِّل ______ له.', 'والمحلَّل')), []);
+});

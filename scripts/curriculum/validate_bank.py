@@ -18,25 +18,28 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 # A blank that splits a word. The generator that turns an answer into a gap has
 # to replace a whole word: replacing the "ال" inside "بالثقافة" leaves a bare "ب"
 # stuck to the gap and the rest of the word after it, and a student reads
-# "المتعلقة ب______ الثقافة". Two shapes catch it: a one-letter preposition stuck
-# to the gap when the article follows or the answer itself carries the article,
-# and a gap with letters immediately after it and no space.
-SPLIT_PREFIX = re.compile(r"(?<![\u0621-\u064A])([بلك])\s*_{3,}")
+# "المتعلقة ب______ الثقافة".
+#
+# Two shapes catch it. First, a single letter touching the gap. It does not
+# matter whether the letter is a preposition (ب ل ك) or a conjunction (و ف): in
+# "المتعلقة ب______ الثقافة" and in "النصب و______" the reader sees a bare letter
+# against the underscores, and the student cannot tell whether the expected
+# answer carries it. The letter belongs inside the answer ("بحالة", "والجزم"),
+# so the gap replaces one whole word. Second, letters running straight on after
+# the gap with no space, which means the gap ate the front of a word.
+GLUED_LETTER = re.compile(r"(?<![\u0621-\u064A\u064B-\u0652\u0670\u0640])([بلكوف])[\u0640\u200c\u200d]*\s*(_{3,})")
 SPLIT_AFTER = re.compile(r'_{3,}[\u0621-\u064A]')
-ARTICLE_NEXT = re.compile(r'\s+ال')
 
 
 def split_blank(question):
-    """The offending snippet, or None. Only ب ل ك: و and ف are conjunctions that
-    attach to a following word legitimately, so they are not evidence of a split."""
+    """The offending snippet, or None."""
     prompt = question.get('prompt') or ''
     m = SPLIT_AFTER.search(prompt)
     if m:
         return prompt[max(0, m.start() - 25):m.end() + 15]
-    for m in SPLIT_PREFIX.finditer(prompt):
-        rest = prompt[m.end():]
-        if ARTICLE_NEXT.match(rest) or str(question.get('answer') or '').startswith('ال'):
-            return prompt[max(0, m.start() - 25):m.end() + 20]
+    m = GLUED_LETTER.search(prompt)
+    if m:
+        return prompt[max(0, m.start() - 25):m.end() + 20]
     return None
 
 
