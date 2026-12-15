@@ -17,6 +17,7 @@ import b_sec_2_chemistry_fr from './b_sec-2_chemistry_fr.json';
 import b_sec_2_english_any from './b_sec-2_english_any.json';
 import b_sec_2_math_ar from './b_sec-2_math_ar.json';
 import b_sec_2_math_en from './b_sec-2_math_en.json';
+import b_sec_2_physics_ar from './b_sec-2_physics_ar.json';
 import b_sec_2_physics_en from './b_sec-2_physics_en.json';
 import g_prep_1_ict_ar from './g_prep-1_ict_ar.json';
 import g_prep_1_library_any from './g_prep-1_library_any.json';
@@ -63,6 +64,7 @@ const BANKS: Record<string, QuestionBank> = {
   'b|sec-2|english|any': b_sec_2_english_any as QuestionBank,
   'b|sec-2|math|ar': b_sec_2_math_ar as QuestionBank,
   'b|sec-2|math|en': b_sec_2_math_en as QuestionBank,
+  'b|sec-2|physics|ar': b_sec_2_physics_ar as QuestionBank,
   'b|sec-2|physics|en': b_sec_2_physics_en as QuestionBank,
   'g|prep-1|ict|ar': g_prep_1_ict_ar as QuestionBank,
   'g|prep-1|library|any': g_prep_1_library_any as QuestionBank,

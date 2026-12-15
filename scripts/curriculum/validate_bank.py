@@ -80,6 +80,10 @@ def check(path):
         split = split_blank(question)
         if split:
             problems.append('blank splits a word: %s -> %r' % (qid, split))
+        # ل + ال = لل، مش لال: الإجابة "لالكتلة" معناها إن حرف الجر اتزق قدام أداة
+        # التعريف بدل ما يدوب فيها.
+        if str(question.get('answer') or '').startswith('لال'):
+            problems.append('answer glues ل to ال instead of لل: %s' % qid)
         fmt = question.get('format')
         if fmt == 'mcq':
             options = question.get('options') or []
