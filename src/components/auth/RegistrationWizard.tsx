@@ -171,6 +171,13 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
           </div>
           {d.stage && (
             <div className="p-3 rounded-2xl bg-slate-50/60 border border-slate-200">
+              {(d.stage === 'sec-2' || d.stage === 'sec-3') && (
+                <p className="mb-2.5 text-[11px] leading-relaxed text-slate-600">
+                  {isArabic
+                    ? 'البكالوريا نظام دراسي جوه تانية وتالتة ثانوي، مش مرحلة لوحدها، فبتختارها هنا في نفس الخطوة.'
+                    : 'Baccalaureate is a study system inside second and third secondary, not a stage of its own, so you pick it here in the same step.'}
+                </p>
+              )}
               <PathQuestions stageId={d.stage} value={path} onChange={setPath} isArabic={isArabic} />
             </div>
           )}

@@ -8,18 +8,28 @@ interface PlanScreenProps {
   plan: GeneratedPlan | null;
   isArabic: boolean;
   progress: number;
+  /** مواد أبوابها تقديرية لأن فهرس كتاب الوزارة مش منشور */
+  estimatedSubjects: number;
   onDelete: () => void;
   onToggleSession: (session: StudySession) => void;
   onRebuild: () => void;
 }
 
 /** جدول المذاكرة كامل: قائمة يوم بيوم على الموبايل، مش جدول بيتسحب أفقي */
-export const PlanScreen: React.FC<PlanScreenProps> = ({ plan, isArabic, progress, onDelete, onToggleSession, onRebuild }) => {
+export const PlanScreen: React.FC<PlanScreenProps> = ({ plan, isArabic, progress, estimatedSubjects, onDelete, onToggleSession, onRebuild }) => {
   const days = plan
     ? Array.from(new Set(plan.sessions.map(s => s.date))).sort()
     : [];
   return (
           <div className="space-y-4">
+            {estimatedSubjects > 0 && (
+              <p className="rounded-2xl border border-amber-300/50 bg-amber-50/40 px-3.5 py-2.5 text-[11px] leading-relaxed text-amber-900">
+                {isArabic
+                  ? `${estimatedSubjects} مادة في خطتك أبوابها تقديرية، لأن الوزارة ما نشرتش فهرس كتابها للترم ده. شوفها في «منهجي».`
+                  : `${estimatedSubjects} subject(s) in your plan have estimated topics, because the ministry has not published their book index for this term. See them in Curriculum.`}
+              </p>
+            )}
+
             {plan && (plan.warningAr || plan.warningEn) && (
               <div className="rounded-2xl border border-amber-300/30 bg-amber-50/30 px-4 py-3 text-xs text-amber-800 font-semibold">
                 {isArabic ? plan.warningAr : plan.warningEn}
