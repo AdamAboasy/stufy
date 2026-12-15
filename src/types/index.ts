@@ -347,6 +347,7 @@ export type ViewTab =
   | 'delete_students'
   | 'code_generator'
   | 'audit_logs'
+  | 'measurement'
   | 'activation_page'
   | 'student_dashboard'
   | 'login';
