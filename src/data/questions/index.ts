@@ -7,6 +7,7 @@ import a_prep_2_usul_din_any from './a_prep-2_usul-din_any.json';
 import a_prep_3_arabic_any from './a_prep-3_arabic_any.json';
 import a_prep_3_islamic_culture_any from './a_prep-3_islamic-culture_any.json';
 import a_sec_1_balagha_any from './a_sec-1_balagha_any.json';
+import a_sec_1_fiqh_hanafi_any from './a_sec-1_fiqh-hanafi_any.json';
 import a_sec_1_fiqh_maliki_any from './a_sec-1_fiqh-maliki_any.json';
 import a_sec_1_fiqh_shafii_any from './a_sec-1_fiqh-shafii_any.json';
 import a_sec_1_hadith_any from './a_sec-1_hadith_any.json';
@@ -59,6 +60,7 @@ import g_prep_3_ict_ar from './g_prep-3_ict_ar.json';
 import g_prep_3_ict_en from './g_prep-3_ict_en.json';
 import g_prep_3_math_ar from './g_prep-3_math_ar.json';
 import g_prep_3_math_en from './g_prep-3_math_en.json';
+import g_prep_3_math_fr from './g_prep-3_math_fr.json';
 import g_prep_3_science_ar from './g_prep-3_science_ar.json';
 import g_prep_3_social_ar from './g_prep-3_social_ar.json';
 import g_sec_1_arabic_ar from './g_sec-1_arabic_ar.json';
@@ -80,6 +82,7 @@ import g_sec_2_physics_ar from './g_sec-2_physics_ar.json';
 import g_sec_2_physics_en from './g_sec-2_physics_en.json';
 import g_sec_2_psychology_ar from './g_sec-2_psychology_ar.json';
 import g_sec_3_arabic_ar from './g_sec-3_arabic_ar.json';
+import g_sec_3_biology_en from './g_sec-3_biology_en.json';
 import g_sec_3_chemistry_ar from './g_sec-3_chemistry_ar.json';
 import g_sec_3_ict_ar from './g_sec-3_ict_ar.json';
 import g_sec_3_ict_en from './g_sec-3_ict_en.json';
@@ -105,6 +108,7 @@ const BANKS: Record<string, QuestionBank> = {
   'a|prep-3|arabic|any': a_prep_3_arabic_any as QuestionBank,
   'a|prep-3|islamic-culture|any': a_prep_3_islamic_culture_any as QuestionBank,
   'a|sec-1|balagha|any': a_sec_1_balagha_any as QuestionBank,
+  'a|sec-1|fiqh-hanafi|any': a_sec_1_fiqh_hanafi_any as QuestionBank,
   'a|sec-1|fiqh-maliki|any': a_sec_1_fiqh_maliki_any as QuestionBank,
   'a|sec-1|fiqh-shafii|any': a_sec_1_fiqh_shafii_any as QuestionBank,
   'a|sec-1|hadith|any': a_sec_1_hadith_any as QuestionBank,
@@ -157,6 +161,7 @@ const BANKS: Record<string, QuestionBank> = {
   'g|prep-3|ict|en': g_prep_3_ict_en as QuestionBank,
   'g|prep-3|math|ar': g_prep_3_math_ar as QuestionBank,
   'g|prep-3|math|en': g_prep_3_math_en as QuestionBank,
+  'g|prep-3|math|fr': g_prep_3_math_fr as QuestionBank,
   'g|prep-3|science|ar': g_prep_3_science_ar as QuestionBank,
   'g|prep-3|social|ar': g_prep_3_social_ar as QuestionBank,
   'g|sec-1|arabic|ar': g_sec_1_arabic_ar as QuestionBank,
@@ -178,6 +183,7 @@ const BANKS: Record<string, QuestionBank> = {
   'g|sec-2|physics|en': g_sec_2_physics_en as QuestionBank,
   'g|sec-2|psychology|ar': g_sec_2_psychology_ar as QuestionBank,
   'g|sec-3|arabic|ar': g_sec_3_arabic_ar as QuestionBank,
+  'g|sec-3|biology|en': g_sec_3_biology_en as QuestionBank,
   'g|sec-3|chemistry|ar': g_sec_3_chemistry_ar as QuestionBank,
   'g|sec-3|ict|ar': g_sec_3_ict_ar as QuestionBank,
   'g|sec-3|ict|en': g_sec_3_ict_en as QuestionBank,
