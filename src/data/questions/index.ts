@@ -91,6 +91,7 @@ import g_sec_1_history_ar from './g_sec-1_history_ar.json';
 import g_sec_1_integrated_science_ar from './g_sec-1_integrated-science_ar.json';
 import g_sec_1_integrated_science_en from './g_sec-1_integrated-science_en.json';
 import g_sec_1_math_ar from './g_sec-1_math_ar.json';
+import g_sec_1_math_en from './g_sec-1_math_en.json';
 import g_sec_1_math_fr from './g_sec-1_math_fr.json';
 import g_sec_1_philosophy_ar from './g_sec-1_philosophy_ar.json';
 import g_sec_1_programming_ar from './g_sec-1_programming_ar.json';
@@ -226,6 +227,7 @@ const BANKS: Record<string, QuestionBank> = {
   'g|sec-1|integrated-science|ar': g_sec_1_integrated_science_ar as QuestionBank,
   'g|sec-1|integrated-science|en': g_sec_1_integrated_science_en as QuestionBank,
   'g|sec-1|math|ar': g_sec_1_math_ar as QuestionBank,
+  'g|sec-1|math|en': g_sec_1_math_en as QuestionBank,
   'g|sec-1|math|fr': g_sec_1_math_fr as QuestionBank,
   'g|sec-1|philosophy|ar': g_sec_1_philosophy_ar as QuestionBank,
   'g|sec-1|programming|ar': g_sec_1_programming_ar as QuestionBank,
