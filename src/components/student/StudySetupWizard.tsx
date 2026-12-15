@@ -267,8 +267,8 @@ export const StudySetupWizard: React.FC<StudySetupWizardProps> = ({
                   </h3>
                   <p className="text-[11px] text-slate-500 mt-1 leading-relaxed">
                     {isArabic
-                      ? 'المنهج محفوظ عندنا لكل سنة، بمجرد ما تختار، البرنامج يوزّع أبواب المنهج على أيامك.'
-                      : 'The curriculum for every year is already stored — pick yours and we distribute its chapters across your days.'}
+                      ? 'المنهج محفوظ عندنا لكل سنة، وبمجرد ما تختار، البرنامج يوزّع أبواب المنهج على أيامك. البكالوريا نظام جوه تانية وتالتة ثانوي، فاختار سنتك وبعدها النظام في نفس الخطوة.'
+                      : 'The curriculum for every year is already stored. Pick yours and we distribute its chapters across your days. Baccalaureate is a system inside second and third secondary, so pick your year and then the system in the same step.'}
                   </p>
                 </div>
 

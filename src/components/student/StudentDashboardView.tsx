@@ -124,6 +124,8 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
 
   const completedSessions = plan ? plan.sessions.filter(s => s.isCompleted).length : 0;
   const overallPlanProgress = planProgressPercent(plan);
+  /** مواد المنهج اللي أبوابها تقديرية (مفيش فهرس كتاب وزارة ليها) */
+  const estimatedSubjects = curriculum ? curriculum.subjects.filter(s => !s.bookSource).length : 0;
 
   const activeStudent = student;
 
@@ -358,6 +360,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
             plan={plan}
             isArabic={isArabic}
             progress={overallPlanProgress}
+            estimatedSubjects={estimatedSubjects}
             onDelete={handleDeletePlan}
             onToggleSession={handleToggleSession}
             onRebuild={() => setShowBuilder(true)}

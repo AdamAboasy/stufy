@@ -1,7 +1,7 @@
 import React from 'react';
 import type { GeneratedPlan, Student } from '../../types';
 import type { StageCurriculum } from '../../data/curriculum.ts';
-import { GraduationCap, Library, RefreshCw } from 'lucide-react';
+import { AlertTriangle, FileText, GraduationCap, Library, RefreshCw } from 'lucide-react';
 import { MinistryLinks } from './MinistryLinks';
 
 interface CurriculumScreenProps {
@@ -100,6 +100,23 @@ export const CurriculumScreen: React.FC<CurriculumScreenProps> = ({ curriculum, 
                             {subject.chapters.length} {isArabic ? 'باب' : 'topics'}
                           </span>
                         </div>
+
+                        {subject.bookSource ? (
+                          <a
+                            href={subject.bookSource}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1 rounded-md border border-emerald-300/40 bg-emerald-50/50 px-1.5 py-0.5 text-[10px] font-bold text-emerald-800"
+                          >
+                            <FileText aria-hidden="true" className="w-3 h-3" />
+                            {isArabic ? 'الأبواب من فهرس كتاب الوزارة' : 'Topics from the ministry book index'}
+                          </a>
+                        ) : (
+                          <span className="inline-flex items-center gap-1 rounded-md border border-amber-300/50 bg-amber-50/50 px-1.5 py-0.5 text-[10px] font-bold text-amber-900">
+                            <AlertTriangle aria-hidden="true" className="w-3 h-3" />
+                            {isArabic ? 'تقديري: مفيش فهرس كتاب من الوزارة للمادة دي' : 'Estimated: no ministry book index for this subject'}
+                          </span>
+                        )}
                         <div className="flex flex-wrap gap-1">
                           {subject.chapters.map(chapter => {
                             const chapterSessions = subjectSessions.filter(
@@ -117,6 +134,11 @@ export const CurriculumScreen: React.FC<CurriculumScreenProps> = ({ curriculum, 
                                 }`}
                               >
                                 {isArabic ? chapter.titleAr : chapter.titleEn}
+                                {chapter.lessonsEstimated && (
+                                  <span className="ms-1 font-bold text-amber-800">
+                                    · {isArabic ? 'تقديري' : 'estimated'}
+                                  </span>
+                                )}
                               </span>
                             );
                           })}
