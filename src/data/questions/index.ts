@@ -5,7 +5,6 @@ import a_prep_2_arabic_any from './a_prep-2_arabic_any.json';
 import a_prep_2_usul_din_any from './a_prep-2_usul-din_any.json';
 import a_prep_3_arabic_any from './a_prep-3_arabic_any.json';
 import a_prep_3_islamic_culture_any from './a_prep-3_islamic-culture_any.json';
-import a_sec_1_arabic_any from './a_sec-1_arabic_any.json';
 import a_sec_1_balagha_any from './a_sec-1_balagha_any.json';
 import a_sec_1_fiqh_shafii_any from './a_sec-1_fiqh-shafii_any.json';
 import a_sec_1_mantiq_any from './a_sec-1_mantiq_any.json';
@@ -48,6 +47,7 @@ import g_prep_3_ict_ar from './g_prep-3_ict_ar.json';
 import g_prep_3_ict_en from './g_prep-3_ict_en.json';
 import g_prep_3_math_ar from './g_prep-3_math_ar.json';
 import g_prep_3_science_ar from './g_prep-3_science_ar.json';
+import g_sec_1_arabic_ar from './g_sec-1_arabic_ar.json';
 import g_sec_2_arabic_grammar_ar from './g_sec-2_arabic-grammar_ar.json';
 import g_sec_2_arabic_ar from './g_sec-2_arabic_ar.json';
 import g_sec_2_chemistry_ar from './g_sec-2_chemistry_ar.json';
@@ -80,7 +80,6 @@ const BANKS: Record<string, QuestionBank> = {
   'a|prep-2|usul-din|any': a_prep_2_usul_din_any as QuestionBank,
   'a|prep-3|arabic|any': a_prep_3_arabic_any as QuestionBank,
   'a|prep-3|islamic-culture|any': a_prep_3_islamic_culture_any as QuestionBank,
-  'a|sec-1|arabic|any': a_sec_1_arabic_any as QuestionBank,
   'a|sec-1|balagha|any': a_sec_1_balagha_any as QuestionBank,
   'a|sec-1|fiqh-shafii|any': a_sec_1_fiqh_shafii_any as QuestionBank,
   'a|sec-1|mantiq|any': a_sec_1_mantiq_any as QuestionBank,
@@ -123,6 +122,7 @@ const BANKS: Record<string, QuestionBank> = {
   'g|prep-3|ict|en': g_prep_3_ict_en as QuestionBank,
   'g|prep-3|math|ar': g_prep_3_math_ar as QuestionBank,
   'g|prep-3|science|ar': g_prep_3_science_ar as QuestionBank,
+  'g|sec-1|arabic|ar': g_sec_1_arabic_ar as QuestionBank,
   'g|sec-2|arabic-grammar|ar': g_sec_2_arabic_grammar_ar as QuestionBank,
   'g|sec-2|arabic|ar': g_sec_2_arabic_ar as QuestionBank,
   'g|sec-2|chemistry|ar': g_sec_2_chemistry_ar as QuestionBank,
