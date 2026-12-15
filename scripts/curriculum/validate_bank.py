@@ -100,6 +100,17 @@ def check(path):
         # التعريف بدل ما يدوب فيها.
         if str(question.get('answer') or '').startswith('لال'):
             problems.append('answer glues ل to ال instead of لل: %s' % qid)
+        img = question.get('image')
+        if img is not None:
+            if not IMAGE_PATH.match(str(img)) or '..' in str(img):
+                problems.append('bad image path (must be /questions/<bankKey>/<file>.webp): %s' % qid)
+            else:
+                file = os.path.join(ROOT, 'public', str(img).lstrip('/'))
+                if not os.path.exists(file):
+                    problems.append('image file missing: %s -> %s' % (qid, img))
+                elif os.path.getsize(file) > MAX_IMAGE_BYTES:
+                    problems.append('image over %dKB: %s -> %s'
+                                    % (MAX_IMAGE_BYTES // 1024, qid, img))
         fmt = question.get('format')
         src = question.get('source')
         if src not in ('printed', 'authored'):
@@ -133,6 +144,9 @@ def check(path):
                             % (row['count'], row['lessonId'], counted.get(row['lessonId'], 0)))
     return problems
 
+
+IMAGE_PATH = re.compile(r'^/questions/[A-Za-z0-9_-]+(/[A-Za-z0-9_-]+)*/[A-Za-z0-9._-]+\.(webp|jpe?g|png)$')
+MAX_IMAGE_BYTES = 300 * 1024
 
 FIXTURE = os.path.join(ROOT, 'tests', 'fixtures', 'gap-cases.json')
 

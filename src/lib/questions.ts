@@ -32,6 +32,12 @@ export interface GeneratedQuestion {
   sourcePage: number;
   /** منقول من الكتاب ولا مولّد — إلزامي وقت التحقق */
   source?: QuestionSource;
+  /**
+   * قصّة الشكل من صفحة الكتاب، اختيارية: مسار ثابت تحت public/questions/
+   * (مثال "/questions/g_sec-1_arabic_ar/t12-3.webp"). السؤال من غير صورة
+   * بيتعرض زي ما هو بالظبط.
+   */
+  image?: string;
 }
 
 export interface LessonSummary {
@@ -171,6 +177,9 @@ const GAP_BEFORE_LETTER = /[\u0621-\u064A\u064B-\u0652\u0670\u0640]_{3,}/;
 const GAP_BEFORE_PARTICLE = /(^|[^\u0621-\u064A\u064B-\u0652\u0670\u0640])([بلكوف])[\u0640\u200c\u200d]*\s*_{3,}/;
 const SPLIT_AFTER = /_{3,}[\u0621-\u064A]/;
 
+/** مسار صورة سؤال: تحت /questions/ وبامتداد معروف، من غير أي شرطة مائلة طالعة برّه */
+export const IMAGE_PATH = /^\/questions\/[A-Za-z0-9_-]+(\/[A-Za-z0-9_-]+)*\/[A-Za-z0-9._-]+\.(webp|jpe?g|png)$/;
+
 /** بنك ناقص (سؤال من غير إجابة، أو إجابة من غير سؤال) بيترفض قبل ما يوصل للطالب */
 export const validateBank = (bank: QuestionBank): string[] => {
   const problems: string[] = [];
@@ -187,6 +196,12 @@ export const validateBank = (bank: QuestionBank): string[] => {
       problems.push(`unsupported format: ${q.id}`);
     if (q.source !== 'printed' && q.source !== 'authored')
       problems.push(`question without a source label: ${q.id}`);
+    if (q.image !== undefined) {
+      // المسار لازم يكون تحت مجلد الأصول وبامتداد صورة معروفة، عشان مفيش صورة
+      // من برّه الريبو ولا ملف مش صورة يتعرض للطالب
+      if (typeof q.image !== 'string' || !IMAGE_PATH.test(q.image) || q.image.includes('..'))
+        problems.push(`bad image path: ${q.id}`);
+    }
     if (q.format === 'blank') {
       if (!q.prompt.includes('______')) problems.push(`blank without a gap: ${q.id}`);
       else if (GAP_BEFORE_LETTER.test(q.prompt) || GAP_BEFORE_PARTICLE.test(q.prompt) || SPLIT_AFTER.test(q.prompt))

@@ -99,6 +99,9 @@ export const QuestionsReview: React.FC<Props> = ({ isArabic, hidden }) => {
                       <ul className="mt-2 space-y-2 ps-6">
                         {qs.map(q => (
                           <li key={q.id} className={`text-[11px] rounded-lg border p-2 ${hidden.has(q.id) ? 'border-line bg-surface text-slate-400 line-through' : 'border-line bg-surface text-slate-700'}`}>
+                            {q.image && (
+                              <img src={q.image} alt="" loading="lazy" className="mb-1 max-h-40 w-auto rounded border border-line bg-white" />
+                            )}
                             <p className="leading-relaxed" {...dirProps(q.prompt)}>{q.prompt}</p>
                             <p className="mt-1 text-slate-500">
                               {isArabic ? 'الإجابة: ' : 'Answer: '}

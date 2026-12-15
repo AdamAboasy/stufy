@@ -222,3 +222,19 @@ test('اتجاه النص: اللاتيني ltr والعربي rtl والمخل�
   assert.deepEqual(dirProps('Hello there'), { dir: 'ltr', style: { textAlign: 'left' } });
   assert.deepEqual(dirProps('مرحبا'), { dir: 'rtl', style: { textAlign: 'right' } });
 });
+
+test('صورة السؤال: مسارها تحت /questions/ وبامتداد صورة، والسؤال من غير صورة زي ما هو', () => {
+  const bankWith = (image?: string): QuestionBank => ({
+    bookKey: 'b', generated: true, perLesson: [],
+    questions: [q({ id: 'img1', image })]
+  });
+  assert.deepEqual(validateBank(bankWith(undefined)), []);
+  assert.deepEqual(validateBank(bankWith('/questions/g_sec-1_arabic_ar/p121-geometry-triangle.webp')), []);
+  assert.deepEqual(validateBank(bankWith('/questions/b/p1-figure.jpg')), []);
+  for (const bad of ['questions/p1.webp', '/other/p1.webp', '/questions/p1.gif', '/questions/../secret.webp', '']) {
+    assert.ok(
+      validateBank(bankWith(bad)).some(p => p.startsWith('bad image path')),
+      bad
+    );
+  }
+});

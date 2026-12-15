@@ -7,20 +7,50 @@
  * src/lib/questions.ts, and also checks that questionsForLesson returns exactly
  * the count perLesson claims. It exits non-zero if any bank fails.
  */
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
+import { join } from 'node:path';
 import { validateBank, questionsForLesson } from '../../src/lib/questions.ts';
 import type { QuestionBank } from '../../src/lib/questions.ts';
 
 const dir = './src/data/questions';
+const root = process.cwd();
+const MAX_IMAGE_BYTES = 300 * 1024;
 let total = 0;
 let problems = 0;
 let books = 0;
+let images = 0;
+
+/**
+ * كل صورة سؤال لازم تكون موجودة فعلًا تحت public/questions/ وبحجم معقول.
+ * validateBank بيتحقق من شكل المسار؛ هنا بنتأكد من الملف نفسه.
+ */
+const imageIssues = (bank: QuestionBank): string[] => {
+  const out: string[] = [];
+  const seen = new Map<string, string>();
+  for (const q of bank.questions) {
+    if (!q.image) continue;
+    const first = seen.get(q.image);
+    if (first) continue; // نفس الشكل بيخدم أكتر من سؤال: بيتفحص مرة واحدة
+    seen.set(q.image, q.id);
+    const file = join(root, 'public', q.image.replace(/^\//, ''));
+    if (!existsSync(file)) {
+      out.push(`${q.id}: image file missing ${q.image}`);
+      continue;
+    }
+    const size = statSync(file).size;
+    if (size > MAX_IMAGE_BYTES) {
+      out.push(`${q.id}: image ${q.image} is ${Math.round(size / 1024)}KB, over ${MAX_IMAGE_BYTES / 1024}KB`);
+    }
+  }
+  return out;
+};
 
 for (const name of readdirSync(dir).filter((n) => n.endsWith('.json')).sort()) {
   const bank = JSON.parse(readFileSync(`${dir}/${name}`, 'utf8')) as QuestionBank;
   books += 1;
   total += bank.questions.length;
   const issues = validateBank(bank);
+  images += bank.questions.filter((q) => q.image).length;
   if (issues.length) {
     problems += issues.length;
     console.log(`FAIL ${bank.bookKey}`);
@@ -34,9 +64,14 @@ for (const name of readdirSync(dir).filter((n) => n.endsWith('.json')).sort()) {
     console.log(`PERLESSON MISMATCH ${bank.bookKey}`);
     for (const row of mismatch.slice(0, 10)) console.log(`   ${row.lessonId}: says ${row.count}`);
   }
+  for (const issue of imageIssues(bank)) {
+    problems += 1;
+    console.log(`IMAGE ${bank.bookKey}`);
+    console.log(`   ${issue}`);
+  }
   console.log(`ok ${bank.bookKey} ${bank.questions.length} questions `
     + `${bank.perLesson.filter((l) => l.count).length}/${bank.lessons.length} lessons`);
 }
 
-console.log(`banks ${books} questions ${total} problems ${problems}`);
+console.log(`banks ${books} questions ${total} images ${images} problems ${problems}`);
 process.exit(problems ? 1 : 0);

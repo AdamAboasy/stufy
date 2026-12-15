@@ -20,6 +20,20 @@ interface Props {
 /** جمع عربي مبسّط للعدّاد: سؤال / سؤالان / أسئلة */
 const qWord = (n: number): string => (n === 1 ? 'سؤال' : n === 2 ? 'سؤالان' : 'أسئلة');
 
+/**
+ * قصّة الشكل من صفحة الكتاب. بتاخد عرض الكارت كله بحد أقصى، وارتفاعها تلقائي
+ * فمش بتكسر الشكل على الموبايل، وبتتحمّل متأخرة عشان ما تعطّلش فتح الكويز.
+ */
+const QuestionImage: React.FC<{ src: string; isArabic: boolean }> = ({ src, isArabic }) => (
+  <img
+    src={src}
+    alt={isArabic ? 'شكل من صفحة الكتاب' : 'Figure from the book page'}
+    loading="lazy"
+    decoding="async"
+    className="w-full h-auto max-h-[60svh] object-contain rounded-xl border border-line bg-white"
+  />
+);
+
 export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTitle, onClose }) => {
   const questions = useMemo(() => questionsForLesson(bank, lessonId), [bank, lessonId]);
   const openQuestions = useMemo(() => openQuestionsForLesson(bank, lessonId), [bank, lessonId]);
@@ -64,6 +78,7 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
             const correct = result && !graded;
             return (
               <div key={q.id} className="space-y-2">
+                {q.image && <QuestionImage src={q.image} isArabic={isArabic} />}
                 <p className="text-xs font-semibold text-slate-800 leading-relaxed" {...dirProps(q.prompt)}>
                   {i + 1}. {q.prompt}
                 </p>
@@ -114,6 +129,7 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
             </p>
             {openQuestions.map((q, i) => (
               <div key={q.id} className="space-y-1.5">
+                {q.image && <QuestionImage src={q.image} isArabic={isArabic} />}
                 <p className="text-xs font-semibold text-slate-800 leading-relaxed" {...dirProps(q.prompt)}>{i + 1}. {q.prompt}</p>
                 {revealed[q.id] ? (
                   <p className="text-[11px] text-slate-700 bg-surface border border-line rounded-xl px-3 py-2 leading-relaxed" {...dirProps(q.answer)}>
