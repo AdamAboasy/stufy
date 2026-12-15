@@ -23,6 +23,8 @@ export const InstallPrompt: React.FC<{ isArabic: boolean }> = ({ isArabic }) => 
     window.addEventListener('beforeinstallprompt', onPrompt);
     window.addEventListener('appinstalled', onInstalled);
     const stop = onWizardChange(setWizardOpen);
+    // المعالج بيركّب قبلي وبيعلّم قبل ما الـlistener يتسجّل، فبنقرا الحالة الحالية هنا
+    setWizardOpen(isWizardOpen());
     return () => {
       window.removeEventListener('beforeinstallprompt', onPrompt);
       window.removeEventListener('appinstalled', onInstalled);

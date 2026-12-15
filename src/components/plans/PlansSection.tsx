@@ -11,6 +11,18 @@ import {
 } from '../../lib/plans';
 import { DURATIONS, monthLabel, priceFor, savingsPercent } from '../../lib/pricing';
 
+/**
+ * أسماء الفئات الخمسة زي ما الطالب بسميها: مجانية، Basic، Pro، VIP، Elite.
+ * الباقة في الداتا اسمها "Elite VIP"، ودي الفئة الرابعة، مش فئة سادسة.
+ */
+const TIER_LABEL: Record<string, string> = {
+  Free: 'مجانية',
+  Basic: 'Basic',
+  Pro: 'Pro',
+  'Elite VIP': 'VIP',
+  Elite: 'Elite'
+};
+
 /** مقاسات موحّدة للأزرار: ارتفاع 44px (مناسب للمس) وخط 12px */
 const BTN = 'min-h-[44px] px-3 py-2.5 rounded-xl text-xs font-bold text-center inline-flex items-center justify-center gap-1.5 w-full transition-colors';
 const CHIP = 'min-h-[44px] px-1 py-1.5 rounded-xl border text-center flex flex-col items-center justify-center leading-tight';
@@ -48,7 +60,7 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
                   onClick={() => setTier(p.id)}
                   className={`min-h-[44px] px-2 py-2 rounded-xl border text-xs font-bold ${on ? 'border-brand-blue bg-brand-blue text-white' : 'border-slate-200 bg-slate-50 text-slate-700'}`}
                 >
-                  {isArabic ? p.nameAr : p.nameEn}
+                  {TIER_LABEL[p.id] || p.nameEn}
                 </button>
               );
             })}
