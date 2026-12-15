@@ -12,8 +12,14 @@ plus optional "sourceNoteAr" (Arabic) and "sourceNoteEn" (English) strings that
 are copied onto the bank. The older spellings "sourceNote" and "note" are read as
 aliases and rewritten under the canonical names. Notes already on the bank file are preserved across
 rebuilds, because they are the only record of how the source text was obtained:
-  {"lesson": <lesson index from extract>, "format": "blank" | "mcq",
-   "prompt": "...", "options": ["...", "..."], "answer": "...", "sourcePage": <printed page>}
+  {"lesson": <lesson index from extract>, "format": "blank" | "mcq" | "open",
+   "prompt": "...", "options": ["...", "..."], "answer": "...", "sourcePage": <printed page>,
+   "source": "printed" | "authored"}
+
+"open" is a printed question kept word for word (علل لما يأتي، ماذا تعرف عن، فسر) whose
+answer is the lesson text's own sentence: no gap, no options, and the app reveals the
+answer after the student thinks about it. Every item must say whether it was printed
+in the book or authored from the lesson text; the builder refuses an unlabelled item.
 
 The builder adds ids, lessonIds, generated:true, perLesson counts and the lesson
 list, validates the result the same way src/lib/questions.ts does, and writes
@@ -90,6 +96,7 @@ def build(key, authored_path):
         question['answer'] = repair(item['answer'])
         question['generated'] = True
         question['sourcePage'] = item.get('sourcePage', ranges[n][1])
+        question['source'] = item.get('source')
         buckets[n].append(question)
 
     questions = [q for n in range(len(ranges)) for q in buckets[n]]
@@ -106,7 +113,11 @@ def build(key, authored_path):
                 problems.append('mcq answer is not one of its options: ' + q['id'])
         if q['format'] == 'blank' and '______' not in q['prompt']:
             problems.append('blank without a gap: ' + q['id'])
-        if q['format'] not in ('blank', 'mcq'):
+        if q['format'] == 'open' and q.get('options'):
+            problems.append('open question carries options: ' + q['id'])
+        if q.get('source') not in ('printed', 'authored'):
+            problems.append('question without a source label (printed|authored): ' + q['id'])
+        if q['format'] not in ('blank', 'mcq', 'open'):
             problems.append('unsupported format: ' + q['id'])
         snippet = split_blank(q)
         if snippet:

@@ -3,12 +3,23 @@
  *
  * القواعد اللي الكود ده بيحرسها:
  * - كل سؤال مولّد ومعاه `generated: true` ورقم صفحته في الكتاب.
- * - صيغ موضوعية بس (أكمل / اختر)، فالتصحيح آلي ومافيش مقال.
+ * - صيغتين للتصحيح الآلي (أكمل / اختر) وصيغة تالتة (مقال) للسؤال المطبوع اللي
+ *   إجابته إجابة نموذجية من نص الدرس: بتتعرض وبعدها تنكشف إجابتها، وما بتتصححش آليًا.
+ * - كل سؤال لازم يقول مصدره: 'printed' (منقول من الكتاب) أو 'authored' (مولّد).
  * - الإجابة بتتقارن بعد تطبيع الحروف، فالطالب ما يتعاقبش على همزة أو تاء مربوطة.
  * - مفيش سؤال من غير إجابة، ومفيش إجابة من غير سؤال: البنك بيترفض لو ناقص.
  */
 
-export type QuestionFormat = 'blank' | 'mcq';
+export type QuestionFormat = 'blank' | 'mcq' | 'open';
+
+/**
+ * السؤال ده جاي منين؟
+ * - printed: منقول من الكتاب المطبوع زي ما هو (تمارين آخر الدرس، تقويم الوحدة).
+ * - authored: مولّد من نص الدرس.
+ * الحقل اختياري في النوع عشان البنوك القديمة تفضل تقرا، والتحقق بيرفض أي سؤال
+ * من غير تصنيف.
+ */
+export type QuestionSource = 'printed' | 'authored';
 
 export interface GeneratedQuestion {
   id: string;
@@ -19,6 +30,8 @@ export interface GeneratedQuestion {
   answer: string;
   generated: true;
   sourcePage: number;
+  /** منقول من الكتاب ولا مولّد — إلزامي وقت التحقق */
+  source?: QuestionSource;
 }
 
 export interface LessonSummary {
@@ -66,6 +79,9 @@ export const normalizeAnswer = (value: string): string =>
 export const isAutoMarkable = (q: GeneratedQuestion): boolean =>
   (q.format === 'blank' || q.format === 'mcq') && q.answer.trim().length > 0;
 
+/** سؤال مقالي إجابته إجابة نموذجية: بيتعرض وبعدين تنكشف إجابته */
+export const isOpenQuestion = (q: GeneratedQuestion): boolean => q.format === 'open';
+
 export interface Grade {
   correct: boolean;
   expected: string;
@@ -103,6 +119,10 @@ export const gradeQuiz = (questions: GeneratedQuestion[], answers: Record<string
 export const questionsForLesson = (bank: QuestionBank, lessonId: string): GeneratedQuestion[] =>
   bank.questions.filter(q => q.lessonId === lessonId && isAutoMarkable(q));
 
+/** الأسئلة المقالية (إجابة نموذجية) لدرس واحد، بترتيب ثابت */
+export const openQuestionsForLesson = (bank: QuestionBank, lessonId: string): GeneratedQuestion[] =>
+  bank.questions.filter(q => q.lessonId === lessonId && isOpenQuestion(q));
+
 /** الدروس اللي عندها أسئلة فعلاً */
 export const lessonsWithQuestions = (bank: QuestionBank): LessonSummary[] =>
   bank.perLesson.filter(l => l.count > 0);
@@ -133,6 +153,12 @@ export const validateBank = (bank: QuestionBank): string[] => {
     if (q.format === 'mcq' && (!q.options || q.options.length < 2)) problems.push(`mcq without options: ${q.id}`);
     if (q.format === 'mcq' && q.options && !q.options.some(o => normalizeAnswer(o) === normalizeAnswer(q.answer)))
       problems.push(`mcq answer is not one of its options: ${q.id}`);
+    if (q.format === 'open' && q.options && q.options.length > 0)
+      problems.push(`open question carries options: ${q.id}`);
+    if (q.format !== 'blank' && q.format !== 'mcq' && q.format !== 'open')
+      problems.push(`unsupported format: ${q.id}`);
+    if (q.source !== 'printed' && q.source !== 'authored')
+      problems.push(`question without a source label: ${q.id}`);
     if (q.format === 'blank') {
       if (!q.prompt.includes('______')) problems.push(`blank without a gap: ${q.id}`);
       else if (GAP_BEFORE_LETTER.test(q.prompt) || GAP_BEFORE_PARTICLE.test(q.prompt) || SPLIT_AFTER.test(q.prompt))

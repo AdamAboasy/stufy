@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { X, Check, AlertCircle, Sparkles } from 'lucide-react';
-import { gradeQuiz, questionsForLesson, type QuestionBank } from '../../lib/questions';
+import { gradeQuiz, openQuestionsForLesson, questionsForLesson, type QuestionBank } from '../../lib/questions';
 
 interface Props {
   isArabic: boolean;
@@ -18,6 +18,10 @@ interface Props {
  */
 export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTitle, onClose }) => {
   const questions = useMemo(() => questionsForLesson(bank, lessonId), [bank, lessonId]);
+  const openQuestions = useMemo(() => openQuestionsForLesson(bank, lessonId), [bank, lessonId]);
+  const [revealed, setRevealed] = useState<Record<string, boolean>>({});
+  const anyPrinted =
+    questions.some(q => q.source === 'printed') || openQuestions.some(q => q.source === 'printed');
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [result, setResult] = useState<ReturnType<typeof gradeQuiz> | null>(null);
 
@@ -39,7 +43,11 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
 
         <div className="flex items-center gap-1.5 px-4 py-2 bg-amber-50 border-b border-amber-200 text-[11px] text-amber-800">
           <Sparkles className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-          <span>{isArabic ? 'أسئلة مولّدة من نص الدرس، مش من الوزارة' : 'Questions generated from the lesson text, not from the Ministry'}</span>
+          <span>
+            {anyPrinted
+              ? (isArabic ? 'أسئلة منقولة من كتاب الوزارة كما هي' : 'Questions taken from the Ministry book as they are')
+              : (isArabic ? 'أسئلة مولّدة من نص الدرس، مش من الوزارة' : 'Questions generated from the lesson text, not from the Ministry')}
+          </span>
         </div>
 
         <div className="px-4 py-3 space-y-4">
@@ -87,6 +95,33 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
             );
           })}
         </div>
+
+        {openQuestions.length > 0 && (
+          <div className="px-4 pb-3 space-y-3 border-t border-line pt-3">
+            <p className="text-[11px] font-bold text-slate-700">
+              {isArabic
+                ? 'أسئلة مقالية من الكتاب — فكّر ثم اعرض الإجابة النموذجية'
+                : 'Written questions from the book — think, then reveal the model answer'}
+            </p>
+            {openQuestions.map((q, i) => (
+              <div key={q.id} className="space-y-1.5">
+                <p className="text-xs font-semibold text-slate-800 leading-relaxed">{i + 1}. {q.prompt}</p>
+                {revealed[q.id] ? (
+                  <p className="text-[11px] text-slate-700 bg-surface border border-line rounded-xl px-3 py-2 leading-relaxed">
+                    {q.answer}
+                  </p>
+                ) : (
+                  <button
+                    onClick={() => setRevealed(r => ({ ...r, [q.id]: true }))}
+                    className="min-h-[44px] px-3 rounded-xl border border-line text-[11px] font-bold text-brand-blue"
+                  >
+                    {isArabic ? 'اعرض الإجابة' : 'Show the answer'}
+                  </button>
+                )}
+              </div>
+            ))}
+          </div>
+        )}
 
         <div className="sticky bottom-0 border-t border-line bg-surface-raised px-4 py-3">
           {result ? (

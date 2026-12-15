@@ -22,6 +22,7 @@ const q = (over: Partial<GeneratedQuestion> = {}): GeneratedQuestion => ({
   answer: 'الواحد',
   generated: true,
   sourcePage: 5,
+  source: 'authored',
   ...over
 });
 
@@ -69,6 +70,25 @@ test('البنك الناقص بيترفض: سؤال من غير إجابة أو
   assert.equal(problems.length, 2);
   assert.ok(problems.some(p => p.includes('l1#2')));
   assert.ok(problems.some(p => p.includes('l1#3')));
+});
+
+test('السؤال المطبوع المقالي بيتقبل: سؤال زي ما هو وإجابة نموذجية من غير خيارات', () => {
+  const open = q({
+    format: 'open',
+    prompt: 'علل لما يأتي: حدوث إجهاد للعضلة الهيكلية.',
+    answer: 'تراكم حامض اللاكتيك الذي يسبب تعب العضلة واجهادها',
+    source: 'printed'
+  });
+  assert.equal(isAutoMarkable(open), false);
+  assert.deepEqual(validateBank({ bookKey: 'b', generated: true, perLesson: [{ lessonId: 'l1', title: 'درس', count: 1 }], questions: [open] }), []);
+  const withOptions = { ...open, options: ['أ', 'ب'] };
+  assert.ok(validateBank({ bookKey: 'b', generated: true, perLesson: [], questions: [withOptions] }).some(p => p.includes('options')));
+});
+
+test('سؤال من غير تصنيف مصدر بيترفض', () => {
+  const unlabelled = { ...q({ id: 'l1#9' }), source: undefined };
+  const problems = validateBank({ bookKey: 'b', generated: true, perLesson: [], questions: [unlabelled] });
+  assert.ok(problems.some(p => p.includes('source label')));
 });
 
 test('التصحيح الجماعي بيرجّع النتيجة والأسئلة الغلط', () => {

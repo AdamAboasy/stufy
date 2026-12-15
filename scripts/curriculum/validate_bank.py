@@ -101,6 +101,9 @@ def check(path):
         if str(question.get('answer') or '').startswith('لال'):
             problems.append('answer glues ل to ال instead of لل: %s' % qid)
         fmt = question.get('format')
+        src = question.get('source')
+        if src not in ('printed', 'authored'):
+            problems.append('question without a source label (printed|authored): %s' % qid)
         if fmt == 'mcq':
             options = question.get('options') or []
             if len(options) < 2:
@@ -110,6 +113,11 @@ def check(path):
         elif fmt == 'blank':
             if '______' not in question.get('prompt', ''):
                 problems.append('blank without a gap: %s' % qid)
+        elif fmt == 'open':
+            # سؤال مطبوع مقالي: السؤال زي ما هو في الكتاب، والإجابة النموذجية من
+            # نص الدرس. مفيش فراغ ومفيش خيارات، وما بيتصححش آليًا.
+            if question.get('options'):
+                problems.append('open question carries options: %s' % qid)
         else:
             problems.append('unsupported format %r: %s' % (fmt, qid))
     counted = {}
