@@ -1,4 +1,5 @@
 import type { QuestionBank } from '../../lib/questions';
+import a_sec_3_balagha_any from './a_sec-3_balagha_any.json';
 import b_sec_2_english_any from './b_sec-2_english_any.json';
 import b_sec_2_math_ar from './b_sec-2_math_ar.json';
 import b_sec_2_math_en from './b_sec-2_math_en.json';
@@ -19,6 +20,7 @@ import g_sec_3_statistics_fr from './g_sec-3_statistics_fr.json';
  * See docs/curriculum-pipeline.md.
  */
 const BANKS: Record<string, QuestionBank> = {
+  'a|sec-3|balagha|any': a_sec_3_balagha_any as QuestionBank,
   'b|sec-2|english|any': b_sec_2_english_any as QuestionBank,
   'b|sec-2|math|ar': b_sec_2_math_ar as QuestionBank,
   'b|sec-2|math|en': b_sec_2_math_en as QuestionBank,
