@@ -7,6 +7,8 @@ import a_prep_2_fiqh_maliki_any from './a_prep-2_fiqh-maliki_any.json';
 import a_prep_2_fiqh_shafii_any from './a_prep-2_fiqh-shafii_any.json';
 import a_prep_2_usul_din_any from './a_prep-2_usul-din_any.json';
 import a_prep_3_arabic_any from './a_prep-3_arabic_any.json';
+import a_prep_3_fiqh_maliki_any from './a_prep-3_fiqh-maliki_any.json';
+import a_prep_3_fiqh_shafii_any from './a_prep-3_fiqh-shafii_any.json';
 import a_prep_3_hadith_sira_any from './a_prep-3_hadith-sira_any.json';
 import a_prep_3_islamic_culture_any from './a_prep-3_islamic-culture_any.json';
 import a_prep_3_tawhid_tafsir_any from './a_prep-3_tawhid-tafsir_any.json';
@@ -92,6 +94,7 @@ import g_prep_3_math_ar from './g_prep-3_math_ar.json';
 import g_prep_3_math_en from './g_prep-3_math_en.json';
 import g_prep_3_math_fr from './g_prep-3_math_fr.json';
 import g_prep_3_religion_christian_any from './g_prep-3_religion-christian_any.json';
+import g_prep_3_religion_islamic_any from './g_prep-3_religion-islamic_any.json';
 import g_prep_3_science_ar from './g_prep-3_science_ar.json';
 import g_prep_3_science_en from './g_prep-3_science_en.json';
 import g_prep_3_science_fr from './g_prep-3_science_fr.json';
@@ -165,6 +168,8 @@ const BANKS: Record<string, QuestionBank> = {
   'a|prep-2|fiqh-shafii|any': a_prep_2_fiqh_shafii_any as QuestionBank,
   'a|prep-2|usul-din|any': a_prep_2_usul_din_any as QuestionBank,
   'a|prep-3|arabic|any': a_prep_3_arabic_any as QuestionBank,
+  'a|prep-3|fiqh-maliki|any': a_prep_3_fiqh_maliki_any as QuestionBank,
+  'a|prep-3|fiqh-shafii|any': a_prep_3_fiqh_shafii_any as QuestionBank,
   'a|prep-3|hadith-sira|any': a_prep_3_hadith_sira_any as QuestionBank,
   'a|prep-3|islamic-culture|any': a_prep_3_islamic_culture_any as QuestionBank,
   'a|prep-3|tawhid-tafsir|any': a_prep_3_tawhid_tafsir_any as QuestionBank,
@@ -250,6 +255,7 @@ const BANKS: Record<string, QuestionBank> = {
   'g|prep-3|math|en': g_prep_3_math_en as QuestionBank,
   'g|prep-3|math|fr': g_prep_3_math_fr as QuestionBank,
   'g|prep-3|religion-christian|any': g_prep_3_religion_christian_any as QuestionBank,
+  'g|prep-3|religion-islamic|any': g_prep_3_religion_islamic_any as QuestionBank,
   'g|prep-3|science|ar': g_prep_3_science_ar as QuestionBank,
   'g|prep-3|science|en': g_prep_3_science_en as QuestionBank,
   'g|prep-3|science|fr': g_prep_3_science_fr as QuestionBank,
