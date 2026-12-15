@@ -6,7 +6,7 @@
 // - الوقت عدّى والنافذة اتقفلت → اليوم بيتخطّى، ومفيش إرسال متأخر ولا قضاء.
 // - مفيش محاولة تانية لو الإرسال فشل: اليوم بيتسجّل زي ما هو، والفرصة الجاية بكرة.
 import { createSign } from 'node:crypto';
-import { bearer, type ApiRequest, type ApiResponse } from './_lib/http.ts';
+import { bearer, type ApiRequest, type ApiResponse } from './_lib/http.js';
 
 const WINDOW_MINUTES = 180;
 const SCOPES = 'https://www.googleapis.com/auth/datastore https://www.googleapis.com/auth/firebase.messaging';

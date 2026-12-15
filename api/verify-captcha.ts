@@ -1,6 +1,6 @@
 // Vercel serverless: تحقق reCAPTCHA v3 قبل التسجيل/الدخول
-import { verifyCaptchaToken } from './_lib/captcha.ts';
-import { isPost, type ApiRequest, type ApiResponse } from './_lib/http.ts';
+import { verifyCaptchaToken } from './_lib/captcha.js';
+import { isPost, type ApiRequest, type ApiResponse } from './_lib/http.js';
 
 const ACTIONS = ['register', 'login'] as const;
 

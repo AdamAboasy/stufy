@@ -1,8 +1,8 @@
 // Vercel serverless: يبعت لـ NOTIFY_TO إيميل بتفاصيل التسجيل الجديد (عن طريق Resend).
 // الطلب لازم يكون بـ Firebase ID token صحيح للإيميل نفسه (الحساب اتعمل للتو).
-import { verifyIdToken } from './_lib/idtoken.ts';
-import { sanitizeRegistration, buildRegistrationEmail } from './_lib/notify.ts';
-import { bearer, isPost, type ApiRequest, type ApiResponse } from './_lib/http.ts';
+import { verifyIdToken } from './_lib/idtoken.js';
+import { sanitizeRegistration, buildRegistrationEmail } from './_lib/notify.js';
+import { bearer, isPost, type ApiRequest, type ApiResponse } from './_lib/http.js';
 
 export default async function handler(req: ApiRequest, res: ApiResponse): Promise<unknown> {
   if (!isPost(req)) return res.status(405).json({ ok: false, error: 'method' });

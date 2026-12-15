@@ -54,7 +54,7 @@ import { initialsAvatar } from './lib/avatar';
 import { clampDailyHours } from './lib/studyHours';
 import { currentDeviceInfo } from './lib/device';
 import { wipeAllAppData } from './lib/wipeService';
-import { codeExpiry } from './lib/plans';
+import { DAY_MS, TRIAL_DAYS, codeExpiry } from './lib/plans';
 import { verifyCaptcha, captchaFailedMessage } from './lib/recaptcha';
 import { PendingActivationPage } from './components/student/PendingActivationPage';
 import { AdminInvites } from './components/admin/AdminInvites';
@@ -710,6 +710,9 @@ export const App: React.FC = () => {
     }
     const uid = account.uid;
     const nowIso = new Date().toISOString();
+    // التجربة ٣ أيام من دلوقتي: تاريخ الانتهاء لازم يبقى في المستقبل، وإلا الباقة
+    // بتتحسب منتهية من أول لحظة والطالب بيشوف Free في الداشبورد وإعداداته Basic.
+    const trialEndIso = new Date(Date.now() + TRIAL_DAYS * DAY_MS).toISOString();
     const stageInfo = findAcademicStage(p.stage);
     const newStudentId = generateStudentCode(new Date().getFullYear());
 
@@ -738,7 +741,7 @@ export const App: React.FC = () => {
       requestedPlan: p.plan,
       requestedMonths: p.months,
       registrationDate: nowIso,
-      subscriptionExpiryDate: nowIso,
+      subscriptionExpiryDate: trialEndIso,
       lastActivity: nowIso,
       overallProgress: 0,
       notes: 'Registered with a 3-day trial on the chosen plan',
@@ -760,10 +763,10 @@ export const App: React.FC = () => {
           code: 'TRIAL',
           plan: p.plan,
           durationMonths: 0,
-          durationDays: 3,
+          durationDays: TRIAL_DAYS,
           isTrial: true,
           activatedAt: nowIso,
-          expiresAt: nowIso,
+          expiresAt: trialEndIso,
           status: 'Active',
           paymentReference: 'TRIAL',
           paymentMethod: 'Free Trial'

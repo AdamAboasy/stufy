@@ -117,3 +117,22 @@ test('a real paid subscription still expires by its own date', () => {
   assert.equal(effectivePlan(paid, now), 'Elite VIP');
   assert.equal(daysLeft(paid, now), 5);
 });
+
+test('signup trial: a fresh trial on Basic is Basic now and Free after 3 days', () => {
+  const fresh = {
+    subscriptionPlan: 'Basic',
+    trialStartedAt: new Date(now).toISOString(),
+    subscriptionExpiryDate: iso(TRIAL_DAYS),
+    activationHistory: [{ isTrial: true }]
+  };
+  assert.equal(isExpired(fresh, now), false);
+  assert.equal(effectivePlan(fresh, now), 'Basic');
+  assert.equal(subjectLimit(fresh, now), 4);
+  assert.equal(daysLeft(fresh, now), TRIAL_DAYS);
+  assert.equal(effectivePlan(fresh, now + (TRIAL_DAYS + 1) * DAY), 'Free');
+  // الشكل اللي كان بيكسر التسجيل: مستند تجربة من غير trialStartedAt وتاريخ انتهائه = لحظة
+  // التسجيل، فالباقة بتتحسب منتهية فورًا
+  const broken = { subscriptionPlan: 'Basic', subscriptionExpiryDate: new Date(now).toISOString(), activationHistory: [{ isTrial: true }] };
+  assert.equal(isExpired(broken, now), true);
+  assert.equal(effectivePlan(broken, now), 'Free');
+});

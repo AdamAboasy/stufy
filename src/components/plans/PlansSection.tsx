@@ -112,7 +112,22 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
               </ul>
 
               {free ? (
-                <p className="text-xs text-slate-500">{isArabic ? 'متاحة من غير اشتراك.' : 'Available without a subscription.'}</p>
+                onSelect ? (
+                  // الباقة المجانية بتتختار زيهم: من غيرها خطوة الباقة بتفضل فاضية والتسجيل بيقف
+                  <button
+                    type="button"
+                    aria-pressed={isChosen}
+                    onClick={() => onSelect(plan.id, 0)}
+                    className={`${BTN} ${isChosen ? 'bg-brand-blue-dark text-white' : 'bg-brand-blue text-white hover:bg-brand-blue-dark'}`}
+                  >
+                    {isChosen && <Check aria-hidden="true" className="w-4 h-4" />}
+                    {isChosen
+                      ? isArabic ? 'تم اختيار المجانية' : 'Free selected'
+                      : isArabic ? 'اختار المجانية (من غير اشتراك)' : 'Choose Free (no subscription)'}
+                  </button>
+                ) : (
+                  <p className="text-xs text-slate-500">{isArabic ? 'متاحة من غير اشتراك.' : 'Available without a subscription.'}</p>
+                )
               ) : (
                 <>
                   <div className="grid grid-cols-3 gap-1.5" role="group" aria-label={isArabic ? 'مدة الاشتراك' : 'Subscription length'}>

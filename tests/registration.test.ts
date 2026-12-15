@@ -49,3 +49,10 @@ test('phone and email validators', () => {
   assert.equal(isValidEmail('a@b.co'), true);
   assert.equal(isValidEmail('a@b'), false);
 });
+
+test('الباقة المجانية بتعدّي خطوة الباقة زي المدفوعة', () => {
+  const base = { ...emptyDraft(), stage: 'sec-2', hours: 3 };
+  assert.equal(firstStepError(3, { ...base, plan: '' }), 'plan');
+  assert.equal(firstStepError(3, { ...base, plan: 'Free' }), null);
+  assert.equal(firstStepError(3, { ...base, plan: 'Basic', months: 3 }), null);
+});
