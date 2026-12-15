@@ -8,6 +8,7 @@ import { formatHours, hoursHint, STUDY_HOUR_OPTIONS } from '../../lib/studyHours
 import { monthLabel, priceFor } from '../../lib/pricing';
 import { ERROR_TEXT, cleanPhone, emptyDraft, firstStepError, type RegStep, type RegistrationDraft } from '../../lib/registration';
 import { track } from '../../lib/analytics';
+import { setWizardOpen } from '../../lib/uiFlags';
 import { passwordIssueMessage, passwordIssue } from '../../lib/passwordPolicy';
 import { preloadCaptcha } from '../../lib/recaptcha';
 import type { AcademicPath, Gender, SubscriptionPlan } from '../../types';
@@ -36,10 +37,33 @@ const INPUT = 'w-full px-4 py-2.5 rounded-xl bg-slate-50/90 border border-slate-
 const BTN_MAIN = 'min-h-[44px] flex-1 px-3 py-2.5 rounded-xl font-bold text-xs text-white bg-brand-blue hover:bg-brand-blue-dark inline-flex items-center justify-center gap-2 disabled:opacity-60';
 const BTN_BACK = 'min-h-[44px] px-4 py-2.5 rounded-xl font-bold text-xs text-slate-700 bg-slate-50 border border-slate-300 hover:bg-slate-100 inline-flex items-center justify-center gap-2';
 
+const SAVE_KEY = 'ssp.signup.draft';
+
+/** الخطوة اللي في الرابط، لو موجودة وصالحة: عشان اللينك المباشر يفتح على خطوته */
+const stepFromUrl = (): RegStep | null => {
+  try {
+    const n = Number(new URLSearchParams(window.location.search).get('step'));
+    return n >= 1 && n <= 4 ? (n as RegStep) : null;
+  } catch {
+    return null;
+  }
+};
+
+/** المسودة المحفوظة: الخطوة والإجابات، من غير كلمة المرور */
+const savedDraft = (): { step?: RegStep; d?: Partial<RegistrationDraft>; path?: PathDraft } => {
+  try {
+    const raw = sessionStorage.getItem(SAVE_KEY);
+    return raw ? JSON.parse(raw) : {};
+  } catch {
+    return {};
+  }
+};
+
 export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
-  const [step, setStep] = useState<RegStep>(1);
-  const [d, setD] = useState<RegistrationDraft>(emptyDraft());
-  const [path, setPath] = useState<PathDraft>({});
+  const saved = React.useMemo(savedDraft, []);
+  const [step, setStep] = useState<RegStep>(() => stepFromUrl() ?? saved.step ?? 1);
+  const [d, setD] = useState<RegistrationDraft>(() => ({ ...emptyDraft(), ...(saved.d || {}), password: '' }));
+  const [path, setPath] = useState<PathDraft>(() => saved.path || {});
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [showPw, setShowPw] = useState(false);
@@ -57,9 +81,35 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
   const Next = isArabic ? ArrowLeft : ArrowRight;
   const Prev = isArabic ? ArrowRight : ArrowLeft;
 
+  // المسودة والخطوة بيفضلوا في sessionStorage، فالريفريش مش بيرجّعه لأول خطوة.
+  // كلمة المرور مش بتتخزّن، فالطالب بيكتبها تاني لو ريفريش على الخطوة الرابعة.
+  useEffect(() => {
+    try {
+      const rest: Partial<RegistrationDraft> = { ...d };
+      delete rest.password;
+      sessionStorage.setItem(SAVE_KEY, JSON.stringify({ step, d: rest, path }));
+    } catch {
+      /* التخزين مقفول في بعض المتصفحات، والشاشة بتشتغل عادي */
+    }
+  }, [step, d, path]);
+
+  // شريط «ثبّت التطبيق» بيتأجّل لحد ما الطالب يخلص التسجيل
+  useEffect(() => {
+    setWizardOpen(true);
+    return () => setWizardOpen(false);
+  }, []);
+
   const go = (to: RegStep) => {
     setError(null);
     setStep(to);
+    // الرابط بيشيل الخطوة، فاللينك يفتح على نفس المكان
+    try {
+      const url = new URL(window.location.href);
+      url.searchParams.set('step', String(to));
+      window.history.replaceState(null, '', url.toString());
+    } catch {
+      /* ignore */
+    }
     void track('signup_step', { step: to, lang: isArabic ? 'ar' : 'en' });
     window.scrollTo?.({ top: 0 });
   };
@@ -106,6 +156,14 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
         price: priceFor(d.plan as SubscriptionPlan, d.months) ?? 0
       });
       setBusy(false);
+      if (res.success) {
+        // الحساب اتعمل: المسودة خلصت، ومش عايزين خطوة قديمة تفضل معلّقة
+        try {
+          sessionStorage.removeItem(SAVE_KEY);
+        } catch {
+          /* ignore */
+        }
+      }
       if (!res.success) fail(res.error || (isArabic ? 'تعذّر إنشاء الحساب.' : 'Could not create the account.'), 'submit');
       return;
     }
