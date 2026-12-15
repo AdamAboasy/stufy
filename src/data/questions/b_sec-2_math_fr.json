@@ -1,2713 +1,2703 @@
 {
-  "bookKey": "b|sec-2|math|fr",
-  "generated": true,
-  "questions": [
-    {
-      "id": "b|sec-2|math|fr|0#1",
-      "lessonId": "b|sec-2|math|fr|0",
-      "format": "open",
-      "prompt": "Quel est le terme de rang k + 1 dans le développement de (a + b)n ?",
-      "answer": "C(n, k) × an−k × bk.",
-      "generated": true,
-      "sourcePage": 4,
-      "source": "authored"
-    },
-    {
-      "id": "b|sec-2|math|fr|0#2",
-      "lessonId": "b|sec-2|math|fr|0",
-      "format": "open",
-      "prompt": "Dans le développement de (a + b + c)n, comment s'écrit le terme contenant apbᑫcr ?",
-      "answer": "[n!/(p! q! r!)] × apbᑫcr, avec p + q + r = n.",
-      "generated": true,
-      "sourcePage": 4,
-      "source": "authored"
-    },
-    {
-      "id": "b|sec-2|math|fr|0#3",
-      "lessonId": "b|sec-2|math|fr|0",
-      "format": "open",
-      "prompt": "Si A = B × Q + R dans une division polynomiale, que peut-on dire du degré de R ?",
-      "answer": "Le degré de R est strictement inférieur au degré de B (ou R est nul).",
-      "generated": true,
-      "sourcePage": 4,
-      "source": "authored"
-    },
-    {
-      "id": "b|sec-2|math|fr|0#4",
-      "lessonId": "b|sec-2|math|fr|0",
-      "format": "open",
-      "prompt": "Pour démontrer une inégalité du type MG ≥ MD, quelle méthode suit-on ?",
-      "answer": "On calcule la différence MG − MD et on montre qu'elle est supérieure ou égale à 0.",
-      "generated": true,
-      "sourcePage": 4,
-      "source": "authored"
-    },
-    {
-      "id": "b|sec-2|math|fr|0#5",
-      "lessonId": "b|sec-2|math|fr|0",
-      "format": "open",
-      "prompt": "Comment démontre-t-on une inégalité valable pour tous les réels ?",
-      "answer": "On complète le carré pour obtenir une expression de la forme X2 ou X2 + Y2, qui est toujours positive, en précisant le cas d'égalité.",
-      "generated": true,
-      "sourcePage": 4,
-      "source": "authored"
-    },
-    {
-      "id": "b|sec-2|math|fr|1#1",
-      "lessonId": "b|sec-2|math|fr|1",
-      "format": "open",
-      "prompt": "Déterminez le coefficient du terme indiqué dans le développement de (a) (2x − y)8, terme en x4y4.",
-      "answer": "1120",
-      "generated": true,
-      "sourcePage": 6,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|1#2",
-      "lessonId": "b|sec-2|math|fr|1",
-      "format": "open",
-      "prompt": "Déterminez le coefficient du terme indiqué dans le développement de (b) (3a + b)4, terme en ab3.",
-      "answer": "12",
-      "generated": true,
-      "sourcePage": 6,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|1#3",
-      "lessonId": "b|sec-2|math|fr|1",
-      "format": "open",
-      "prompt": "Déterminez le coefficient du terme indiqué dans le développement de (c) (x − 4y)5, terme en x3y2.",
-      "answer": "160",
-      "generated": true,
-      "sourcePage": 6,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|1#4",
-      "lessonId": "b|sec-2|math|fr|1",
-      "format": "open",
-      "prompt": "Déterminez le coefficient du terme indiqué dans le développement de (d) (3x + 1)5, terme en x4.",
-      "answer": "405",
-      "generated": true,
-      "sourcePage": 6,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|1#5",
-      "lessonId": "b|sec-2|math|fr|1",
-      "format": "open",
-      "prompt": "Déterminez le coefficient du terme indiqué dans le développement de (e) (2a − 3)4, terme en a.",
-      "answer": "−216",
-      "generated": true,
-      "sourcePage": 6,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|1#6",
-      "lessonId": "b|sec-2|math|fr|1",
-      "format": "open",
-      "prompt": "Déterminez le coefficient du terme indiqué dans le développement de (f) (3x + 2)5, terme en x3.",
-      "answer": "1080",
-      "generated": true,
-      "sourcePage": 6,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|1#7",
-      "lessonId": "b|sec-2|math|fr|1",
-      "format": "open",
-      "prompt": "Déterminez le coefficient du terme indiqué dans le développement de (g) (2x2 − 1)6, terme en x6.",
-      "answer": "−160",
-      "generated": true,
-      "sourcePage": 6,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|1#8",
-      "lessonId": "b|sec-2|math|fr|1",
-      "format": "open",
-      "prompt": "Déterminez le coefficient du terme indiqué dans le développement de (h) (3x2 − 1)5, terme en x4.",
-      "answer": "−90",
-      "generated": true,
-      "sourcePage": 6,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|1#9",
-      "lessonId": "b|sec-2|math|fr|1",
-      "format": "open",
-      "prompt": "Déterminez le coefficient du terme indiqué dans le développement de (i) (3x2 + 2)6, terme en x6.",
-      "answer": "4320",
-      "generated": true,
-      "sourcePage": 6,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|1#10",
-      "lessonId": "b|sec-2|math|fr|1",
-      "format": "open",
-      "prompt": "Développez l'expression (x + 1)4.",
-      "answer": "x4 + 4x3 + 6x2 + 4x + 1",
-      "generated": true,
-      "sourcePage": 6,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|1#11",
-      "lessonId": "b|sec-2|math|fr|1",
-      "format": "open",
-      "prompt": "Développez l'expression (a + b)4.",
-      "answer": "a4 + 4a3b + 6a2b2 + 4ab3 + b4",
-      "generated": true,
-      "sourcePage": 6,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|1#12",
-      "lessonId": "b|sec-2|math|fr|1",
-      "format": "open",
-      "prompt": "Développez l'expression (a − 2b)4.",
-      "answer": "a4 − 8a3b + 24a2b2 − 32ab3 + 16b4",
-      "generated": true,
-      "sourcePage": 6,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|1#13",
-      "lessonId": "b|sec-2|math|fr|1",
-      "format": "open",
-      "prompt": "Développez l'expression (x − 2)5.",
-      "answer": "x5 − 10x4 + 40x3 − 80x2 + 80x − 32",
-      "generated": true,
-      "sourcePage": 6,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|1#14",
-      "lessonId": "b|sec-2|math|fr|1",
-      "format": "open",
-      "prompt": "Développez l'expression (3x + 2y)5.",
-      "answer": "243x5 + 810x4y + 1080x3y2 + 720x2y3 + 240xy4 + 32y5",
-      "generated": true,
-      "sourcePage": 6,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|1#15",
-      "lessonId": "b|sec-2|math|fr|1",
-      "format": "open",
-      "prompt": "Développez l'expression (2a2 − 1)5.",
-      "answer": "32a10 − 80a8 + 80a6 − 40a4 + 10a2 − 1",
-      "generated": true,
-      "sourcePage": 6,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|1#16",
-      "lessonId": "b|sec-2|math|fr|1",
-      "format": "open",
-      "prompt": "Développez l'expression (x − 3)6.",
-      "answer": "x6 − 18x5 + 135x4 − 540x3 + 1215x2 − 1458x + 729",
-      "generated": true,
-      "sourcePage": 6,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|1#17",
-      "lessonId": "b|sec-2|math|fr|1",
-      "format": "open",
-      "prompt": "Développez l'expression (2x − 3y)6.",
-      "answer": "64x6 − 576x5y + 2160x4y2 − 4320x3y3 + 4860x2y4 − 2916xy5 + 729y6",
-      "generated": true,
-      "sourcePage": 6,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|1#18",
-      "lessonId": "b|sec-2|math|fr|1",
-      "format": "open",
-      "prompt": "Si (1 + x)5 = a + bx + cx2 + dx3 + ex4 + fx5, déterminez la valeur numérique de a + b + c + d + e + f.",
-      "answer": "32 (c'est (1 + 1)5 = 25, obtenu aussi en ajoutant les coefficients 1 + 5 + 10 + 10 + 5 + 1).",
-      "generated": true,
-      "sourcePage": 7,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|2#1",
-      "lessonId": "b|sec-2|math|fr|2",
-      "format": "open",
-      "prompt": "Déterminez le quotient et le reste de la division de A = x2 − 5x + 1 par B = x − 2.",
-      "answer": "Q = x − 3, R = −5",
-      "generated": true,
-      "sourcePage": 11,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|2#2",
-      "lessonId": "b|sec-2|math|fr|2",
-      "format": "open",
-      "prompt": "Déterminez le quotient et le reste de la division de A = x3 − 4x + 1 par B = x − 3.",
-      "answer": "Q = x2 + 3x + 5, R = 16",
-      "generated": true,
-      "sourcePage": 11,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|2#3",
-      "lessonId": "b|sec-2|math|fr|2",
-      "format": "open",
-      "prompt": "Déterminez le quotient et le reste de la division de A = 2x3 − 3x2 + 3x + 4 par B = x2 − 2x + 3.",
-      "answer": "Q = 2x + 1, R = −x + 1",
-      "generated": true,
-      "sourcePage": 11,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|2#4",
-      "lessonId": "b|sec-2|math|fr|2",
-      "format": "open",
-      "prompt": "Déterminez le quotient et le reste de la division de A = 6x3 − 8x2 + 5 par B = 2x2 − 2x − 5.",
-      "answer": "Q = 3x − 1, R = 13x",
-      "generated": true,
-      "sourcePage": 11,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|2#5",
-      "lessonId": "b|sec-2|math|fr|2",
-      "format": "open",
-      "prompt": "Déterminez le quotient et le reste de la division de A = x3 − 7x + 6 par B = x2 + 2x − 3.",
-      "answer": "Q = x − 2, R = 0",
-      "generated": true,
-      "sourcePage": 11,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|2#6",
-      "lessonId": "b|sec-2|math|fr|2",
-      "format": "open",
-      "prompt": "Déterminez le quotient et le reste de la division de A = 3x4 − 5x3 + x − 1 par B = −x2 + 3x + 2.",
-      "answer": "Q = −3x2 − 4x − 18, R = 63x + 35",
-      "generated": true,
-      "sourcePage": 11,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|2#7",
-      "lessonId": "b|sec-2|math|fr|2",
-      "format": "open",
-      "prompt": "Déterminez le quotient et le reste de la division de A = 4x2 − 5ax − 6a2 par B = x − 2a.",
-      "answer": "Q = 4x + 3a, R = 0",
-      "generated": true,
-      "sourcePage": 11,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|2#8",
-      "lessonId": "b|sec-2|math|fr|2",
-      "format": "open",
-      "prompt": "Déterminez le quotient et le reste de la division de A = x3 + ax2 + a2x − a3 par B = x + 2a.",
-      "answer": "Q = x2 − ax + 3a2, R = −7a3",
-      "generated": true,
-      "sourcePage": 11,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|2#9",
-      "lessonId": "b|sec-2|math|fr|2",
-      "format": "open",
-      "prompt": "Déterminez le quotient et le reste de la division de A = x3 − 2ax2 + 3a3 par B = x + a.",
-      "answer": "Q = x2 − 3ax + 3a2, R = 0",
-      "generated": true,
-      "sourcePage": 11,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|2#10",
-      "lessonId": "b|sec-2|math|fr|2",
-      "format": "open",
-      "prompt": "Déterminez le quotient et le reste de la division de A = x3 + 3x2y − 2y3 par B = x + y.",
-      "answer": "Q = x2 + 2xy − 2y2, R = 0",
-      "generated": true,
-      "sourcePage": 11,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|2#11",
-      "lessonId": "b|sec-2|math|fr|2",
-      "format": "open",
-      "prompt": "Une boîte en forme de pavé droit a pour volume V = 4x3 + 4x2 − 9x − 9 et pour aire de base 2x2 − x − 3. Exprimez sa hauteur h en fonction de x.",
-      "answer": "h = V ÷ (aire de base) = (4x3 + 4x2 − 9x − 9) ÷ (2x2 − x − 3) = 2x + 3.",
-      "generated": true,
-      "sourcePage": 11,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|3#1",
-      "lessonId": "b|sec-2|math|fr|3",
-      "format": "open",
-      "prompt": "Simplifiez l'expression rationnelle 6a2bc2 / (8ab4c2), en précisant les valeurs interdites de l'expression originale.",
-      "answer": "3a / (4b3) ; valeurs interdites a ≠ 0, b ≠ 0, c ≠ 0.",
-      "generated": true,
-      "sourcePage": 16,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|3#2",
-      "lessonId": "b|sec-2|math|fr|3",
-      "format": "open",
-      "prompt": "Simplifiez l'expression rationnelle 2a2b / (8a3b3), en précisant les valeurs interdites de l'expression originale.",
-      "answer": "1 / (4ab2) ; valeurs interdites a ≠ 0, b ≠ 0.",
-      "generated": true,
-      "sourcePage": 16,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|3#3",
-      "lessonId": "b|sec-2|math|fr|3",
-      "format": "open",
-      "prompt": "Simplifiez l'expression rationnelle (x2 + 3x) / (x2 − 9), en précisant les valeurs interdites de l'expression originale.",
-      "answer": "x / (x − 3) ; valeurs interdites x ≠ 3 et x ≠ −3.",
-      "generated": true,
-      "sourcePage": 16,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|3#4",
-      "lessonId": "b|sec-2|math|fr|3",
-      "format": "open",
-      "prompt": "Simplifiez l'expression rationnelle (x2 + x − 2) / (x2 − 5x + 4), en précisant les valeurs interdites de l'expression originale.",
-      "answer": "(x + 2) / (x − 4) ; valeurs interdites x ≠ 1 et x ≠ 4.",
-      "generated": true,
-      "sourcePage": 16,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|3#5",
-      "lessonId": "b|sec-2|math|fr|3",
-      "format": "open",
-      "prompt": "Simplifiez l'expression rationnelle (2x2 − 4xy + 2y2) / (x3 + 3x2y − 4xy2), en précisant les valeurs interdites de l'expression originale.",
-      "answer": "2(x − y) / [x(x + 4y)] ; valeurs interdites x ≠ 0, x ≠ y, x ≠ −4y.",
-      "generated": true,
-      "sourcePage": 16,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|3#6",
-      "lessonId": "b|sec-2|math|fr|3",
-      "format": "open",
-      "prompt": "Simplifiez l'expression rationnelle (x3 − 1) / (x2 + 2x − 3), en précisant les valeurs interdites de l'expression originale.",
-      "answer": "(x2 + x + 1) / (x + 3) ; valeurs interdites x ≠ 1 et x ≠ −3.",
-      "generated": true,
-      "sourcePage": 16,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|3#7",
-      "lessonId": "b|sec-2|math|fr|3",
-      "format": "open",
-      "prompt": "Calculez et simplifiez : [3c/(a3b2)] × [a4b2/(9c3)].",
-      "answer": "a / (3c2)",
-      "generated": true,
-      "sourcePage": 16,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|3#8",
-      "lessonId": "b|sec-2|math|fr|3",
-      "format": "open",
-      "prompt": "Calculez et simplifiez : [5a2/(6bc3)] × [3b3/(10a4)].",
-      "answer": "b2 / (4a2c3)",
-      "generated": true,
-      "sourcePage": 16,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|3#9",
-      "lessonId": "b|sec-2|math|fr|3",
-      "format": "open",
-      "prompt": "Calculez et simplifiez : [3ab/(2xy)] ÷ [9a2b3/(8x3y2)].",
-      "answer": "4x2y / (3ab2)",
-      "generated": true,
-      "sourcePage": 16,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|3#10",
-      "lessonId": "b|sec-2|math|fr|3",
-      "format": "open",
-      "prompt": "Calculez et simplifiez : [(x2 − 4)/(x + 1)] × [(x2 + x)/(x2 − 2x − 8)].",
-      "answer": "x(x − 2) / (x − 4)",
-      "generated": true,
-      "sourcePage": 16,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|3#11",
-      "lessonId": "b|sec-2|math|fr|3",
-      "format": "open",
-      "prompt": "Calculez et simplifiez : [(x2 − 2x)/(x2 − 9)] × [(x2 + x − 12)/(x2 − 7x + 10)].",
-      "answer": "x(x + 4) / [(x + 3)(x − 5)]",
-      "generated": true,
-      "sourcePage": 16,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|3#12",
-      "lessonId": "b|sec-2|math|fr|3",
-      "format": "open",
-      "prompt": "Calculez et simplifiez : [(2x2 + x − 6)/(x2 + x − 6)] × [(3x2 − 5x − 2)/(x2 + 6x + 8)].",
-      "answer": "(2x − 3)(3x + 1) / [(x + 3)(x + 4)]",
-      "generated": true,
-      "sourcePage": 16,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|3#13",
-      "lessonId": "b|sec-2|math|fr|3",
-      "format": "open",
-      "prompt": "Calculez et simplifiez : [(x2 − 2x − 3)/(2x2 − x − 10)] ÷ [(x2 − 6x + 9)/(x2 + x − 2)].",
-      "answer": "(x2 − 1) / [(2x − 5)(x − 3)]",
-      "generated": true,
-      "sourcePage": 16,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|3#14",
-      "lessonId": "b|sec-2|math|fr|3",
-      "format": "open",
-      "prompt": "Calculez et simplifiez : [(2x2 + 3x − 2)/(x2 − 3x − 10)] ÷ [(6x − 3)/(x2 − 2x − 15)].",
-      "answer": "(x + 3) / 3",
-      "generated": true,
-      "sourcePage": 16,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|3#15",
-      "lessonId": "b|sec-2|math|fr|3",
-      "format": "open",
-      "prompt": "Calculez et simplifiez : [(x2 − 2xy + y2)/(x2 − y2)] ÷ [(x − y)/(x2 + xy)].",
-      "answer": "x",
-      "generated": true,
-      "sourcePage": 16,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|3#16",
-      "lessonId": "b|sec-2|math|fr|3",
-      "format": "open",
-      "prompt": "Pour x = 123, calculez [(x2 − x − 6)/(x3 + 8)] × [(x2 − 2x + 4)/(x2 − 6x + 9)] ÷ [(x5 − 1)/(2x − 6)].",
-      "answer": "Après simplification le produit vaut 2/(x5 − 1) ; pour x = 123 cela donne 2/(1235 − 1) = 1/14 076 528 421.",
-      "generated": true,
-      "sourcePage": 16,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|4#1",
-      "lessonId": "b|sec-2|math|fr|4",
-      "format": "open",
-      "prompt": "Déterminez les constantes pour que l'égalité a(x + 1) − b(x + 5) = 8x soit une identité en x.",
-      "answer": "a = 10, b = 2",
-      "generated": true,
-      "sourcePage": 23,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|4#2",
-      "lessonId": "b|sec-2|math|fr|4",
-      "format": "open",
-      "prompt": "Déterminez les constantes pour que l'égalité (x + a)(b + 3) = 4x + 12 soit une identité en x.",
-      "answer": "a = 3, b = 1",
-      "generated": true,
-      "sourcePage": 23,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|4#3",
-      "lessonId": "b|sec-2|math|fr|4",
-      "format": "open",
-      "prompt": "Déterminez les constantes pour que l'égalité 2x2 + 5x + 4 = (x + 1)(ax + b) + c soit une identité en x.",
-      "answer": "a = 2, b = 3, c = 1",
-      "generated": true,
-      "sourcePage": 23,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|4#4",
-      "lessonId": "b|sec-2|math|fr|4",
-      "format": "open",
-      "prompt": "Déterminez les constantes pour que l'égalité (ax + b)(x + 1) = 4x2 + cx + 1 soit une identité en x.",
-      "answer": "a = 4, b = 1, c = 5",
-      "generated": true,
-      "sourcePage": 23,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|4#5",
-      "lessonId": "b|sec-2|math|fr|4",
-      "format": "open",
-      "prompt": "Déterminez les constantes pour que l'égalité 2x2 − 7x + 8 = (x − 3)(ax + b) + c soit une identité en x.",
-      "answer": "a = 2, b = −1, c = 5",
-      "generated": true,
-      "sourcePage": 23,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|4#6",
-      "lessonId": "b|sec-2|math|fr|4",
-      "format": "open",
-      "prompt": "Déterminez les constantes pour que l'égalité a/(x − 1) + b/(x − 5) = (5x − 1)/((x − 1)(x − 5)) soit une identité en x.",
-      "answer": "a = −1, b = 6",
-      "generated": true,
-      "sourcePage": 23,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|4#7",
-      "lessonId": "b|sec-2|math|fr|4",
-      "format": "open",
-      "prompt": "Déterminez les constantes pour que l'égalité (x + 8)/((x − 2)(x + 3)) = a/(x − 2) + b/(x + 3) soit une identité en x.",
-      "answer": "a = 2, b = −1",
-      "generated": true,
-      "sourcePage": 23,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|4#8",
-      "lessonId": "b|sec-2|math|fr|4",
-      "format": "open",
-      "prompt": "Déterminez les constantes pour que l'égalité (3x − 8)/(3x2 + 5x − 2) = a/(x + 2) + b/(3x − 1) soit une identité en x.",
-      "answer": "a = 2, b = −3",
-      "generated": true,
-      "sourcePage": 23,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|4#9",
-      "lessonId": "b|sec-2|math|fr|4",
-      "format": "open",
-      "prompt": "Décomposez f(t) = (22t + 15)/(8t2 + 10t + 3) sous la forme a/(2t + 1) + b/(4t + 3), puis déterminez a et b.",
-      "answer": "a = 4, b = 3 (car 4(4t + 3) + 3(2t + 1) = 22t + 15).",
-      "generated": true,
-      "sourcePage": 23,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|5#1",
-      "lessonId": "b|sec-2|math|fr|5",
-      "format": "open",
-      "prompt": "Si x > y, démontrez que 3x − 4y > 2x − 3y.",
-      "answer": "(3x − 4y) − (2x − 3y) = x − y, et x − y > 0 puisque x > y, donc 3x − 4y > 2x − 3y.",
-      "generated": true,
-      "sourcePage": 32,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|5#2",
-      "lessonId": "b|sec-2|math|fr|5",
-      "format": "open",
-      "prompt": "Si a > c et b > d, démontrez que ab + cd > ad + bc.",
-      "answer": "ab + cd − ad − bc = a(b − d) − c(b − d) = (a − c)(b − d) > 0 car a > c et b > d.",
-      "generated": true,
-      "sourcePage": 32,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|5#3",
-      "lessonId": "b|sec-2|math|fr|5",
-      "format": "open",
-      "prompt": "Si a > 1 et b > 1, démontrez que ab + 1 > a + b.",
-      "answer": "ab + 1 − a − b = (a − 1)(b − 1) > 0 car a − 1 > 0 et b − 1 > 0.",
-      "generated": true,
-      "sourcePage": 32,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|5#4",
-      "lessonId": "b|sec-2|math|fr|5",
-      "format": "open",
-      "prompt": "Si a > b > x > y, démontrez que ax + by > ay + bx.",
-      "answer": "ax + by − ay − bx = a(x − y) − b(x − y) = (a − b)(x − y) > 0 car a > b et x > y.",
-      "generated": true,
-      "sourcePage": 32,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|5#5",
-      "lessonId": "b|sec-2|math|fr|5",
-      "format": "open",
-      "prompt": "Si a > b > c > 0 et x > y > z > 0, démontrez que ax + by + cz > ay + bz + cx.",
-      "answer": "ax + by + cz − (ay + bz + cx) = a(x − y) + b(y − z) − c(x − z). Comme a > c et x − y > 0, a(x − y) > c(x − y) ; comme b > c et y − z > 0, b(y − z) > c(y − z). En additionnant : a(x − y) + b(y − z) > c(x − z), donc la différence est strictement positive.",
-      "generated": true,
-      "sourcePage": 32,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|6#1",
-      "lessonId": "b|sec-2|math|fr|6",
-      "format": "open",
-      "prompt": "Quel est le terme général d'une suite arithmétique de premier terme a et de raison r ?",
-      "answer": "an = a + (n − 1)r.",
-      "generated": true,
-      "sourcePage": 40,
-      "source": "authored"
-    },
-    {
-      "id": "b|sec-2|math|fr|6#2",
-      "lessonId": "b|sec-2|math|fr|6",
-      "format": "open",
-      "prompt": "Quel est le terme général d'une suite géométrique de premier terme a et de raison q ?",
-      "answer": "an = a × qn−1.",
-      "generated": true,
-      "sourcePage": 40,
-      "source": "authored"
-    },
-    {
-      "id": "b|sec-2|math|fr|6#3",
-      "lessonId": "b|sec-2|math|fr|6",
-      "format": "open",
-      "prompt": "Quelle est la somme des n premiers termes d'une suite arithmétique ?",
-      "answer": "S = n(a1 + an)/2.",
-      "generated": true,
-      "sourcePage": 40,
-      "source": "authored"
-    },
-    {
-      "id": "b|sec-2|math|fr|6#4",
-      "lessonId": "b|sec-2|math|fr|6",
-      "format": "open",
-      "prompt": "Quelle est la somme des n premiers termes d'une suite géométrique de raison q ≠ 1 ?",
-      "answer": "S = a1(1 − qn)/(1 − q).",
-      "generated": true,
-      "sourcePage": 40,
-      "source": "authored"
-    },
-    {
-      "id": "b|sec-2|math|fr|6#5",
-      "lessonId": "b|sec-2|math|fr|6",
-      "format": "open",
-      "prompt": "Que vaut ∑(k=1→n) k ?",
-      "answer": "n(n + 1)/2.",
-      "generated": true,
-      "sourcePage": 40,
-      "source": "authored"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#1",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déterminez les trois premiers termes de la suite de terme général an = 5n − 8.",
-      "answer": "−3 ; 2 ; 7",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#2",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déterminez les trois premiers termes de la suite de terme général an = −3n + 1.",
-      "answer": "−2 ; −5 ; −8",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#3",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déterminez les trois premiers termes de la suite de terme général an = −2n − 4.",
-      "answer": "−6 ; −8 ; −10",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#4",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déterminez les trois premiers termes de la suite de terme général an = 3n − 1.",
-      "answer": "2 ; 5 ; 8",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#5",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déterminez les trois premiers termes de la suite de terme général an = (−3)n.",
-      "answer": "−3 ; 9 ; −27",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#6",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déterminez les trois premiers termes de la suite de terme général an = 3 × (−2)n.",
-      "answer": "−6 ; 12 ; −24",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#7",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déterminez les trois premiers termes de la suite de terme général an = n2 − 1.",
-      "answer": "0 ; 3 ; 8",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#8",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déterminez les trois premiers termes de la suite de terme général an = n2 + n + 1.",
-      "answer": "3 ; 7 ; 13",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#9",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déterminez les trois premiers termes de la suite de terme général an = n2 + 2n + 4.",
-      "answer": "7 ; 12 ; 19",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#10",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déterminez les trois premiers termes de la suite de terme général an = 1/(3n − 2).",
-      "answer": "1 ; 1/4 ; 1/7",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#11",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déterminez les trois premiers termes de la suite de terme général an = 2n/(n + 3).",
-      "answer": "1/2 ; 4/5 ; 1",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#12",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déterminez les trois premiers termes de la suite de terme général an = (n + 1)/(2n − 1).",
-      "answer": "2 ; 1 ; 4/5",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#13",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déduisez le terme général de la suite : 0, 2, 4, 6, 8, ...",
-      "answer": "an = 2n − 2 (ou 2(n − 1))",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#14",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déduisez le terme général de la suite : 1, 4, 9, 16, 25, ...",
-      "answer": "an = n2",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#15",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déduisez le terme général de la suite : 0, 3, 6, 9, 12, ...",
-      "answer": "an = 3(n − 1)",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#16",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déduisez le terme général de la suite : −5, 10, −15, 20, −25, ...",
-      "answer": "an = (−1)n × 5n",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#17",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déduisez le terme général de la suite : 1, −1/3, 1/5, −1/7, 1/9, ...",
-      "answer": "an = (−1)n+1/(2n − 1)",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#18",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déduisez le terme général de la suite : −1, 4, −7, 10, −13, ...",
-      "answer": "an = (−1)n(3n − 2)",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#19",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déduisez le terme général de la suite : 72, 82, 92, 102, 112, ...",
-      "answer": "an = (n + 6)2",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#20",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déduisez le terme général de la suite : 4, 9, 14, 19, 24, ...",
-      "answer": "an = 5n − 1",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#21",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déduisez le terme général de la suite : 6, 13, 20, 27, 34, ...",
-      "answer": "an = 7n − 1",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#22",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déduisez le terme général de la suite : 1/2, 2/3, 3/4, 4/5, 5/6, ...",
-      "answer": "an = n/(n + 1)",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#23",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Déduisez le terme général de la suite : 1×3, 2×9, 3×27, 4×81, 5×243, ...",
-      "answer": "an = n × 3n",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|7#24",
-      "lessonId": "b|sec-2|math|fr|7",
-      "format": "open",
-      "prompt": "Pour la suite 1/(1×2), 1/(2×3), 1/(3×4), 1/(4×5), 1/(5×6), ... déduisez son terme général puis déterminez son 20e terme.",
-      "answer": "an = 1/[n(n + 1)] ; le 20e terme vaut 1/(20 × 21) = 1/420.",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|8#1",
-      "lessonId": "b|sec-2|math|fr|8",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite géométrique (an) dont le premier terme est 5 et la raison est 2.",
-      "answer": "an = 5 × 2n−1",
-      "generated": true,
-      "sourcePage": 59,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|8#2",
-      "lessonId": "b|sec-2|math|fr|8",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite géométrique (an) dont le premier terme est 2 et la raison est 5.",
-      "answer": "an = 2 × 5n−1",
-      "generated": true,
-      "sourcePage": 59,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|8#3",
-      "lessonId": "b|sec-2|math|fr|8",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite géométrique (an) dont le premier terme est 7 et la raison est 4.",
-      "answer": "an = 7 × 4n−1",
-      "generated": true,
-      "sourcePage": 59,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|8#4",
-      "lessonId": "b|sec-2|math|fr|8",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite géométrique (an) dont le premier terme est 2 et la raison est −3.",
-      "answer": "an = 2 × (−3)n−1",
-      "generated": true,
-      "sourcePage": 59,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|8#5",
-      "lessonId": "b|sec-2|math|fr|8",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite géométrique (an) dont le premier terme est 3 et la raison est −5.",
-      "answer": "an = 3 × (−5)n−1",
-      "generated": true,
-      "sourcePage": 59,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|8#6",
-      "lessonId": "b|sec-2|math|fr|8",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite géométrique (an) dont le premier terme est 4 et la raison est −2.",
-      "answer": "an = 4 × (−2)n−1",
-      "generated": true,
-      "sourcePage": 59,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|8#7",
-      "lessonId": "b|sec-2|math|fr|8",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite géométrique (an) dont le premier terme est 4 et la raison est 1/3.",
-      "answer": "an = 4 × (1/3)n−1",
-      "generated": true,
-      "sourcePage": 59,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|8#8",
-      "lessonId": "b|sec-2|math|fr|8",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite géométrique (an) dont le premier terme est 3 et la raison est −1/2.",
-      "answer": "an = 3 × (−1/2)n−1",
-      "generated": true,
-      "sourcePage": 59,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|8#9",
-      "lessonId": "b|sec-2|math|fr|8",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite géométrique (an) dont le premier terme est 6 et la raison est 1/2.",
-      "answer": "an = 6 × (1/2)n−1",
-      "generated": true,
-      "sourcePage": 59,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|8#10",
-      "lessonId": "b|sec-2|math|fr|8",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 3, 6, 12, 24, ....",
-      "answer": "an = 3 × 2n−1",
-      "generated": true,
-      "sourcePage": 59,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|8#11",
-      "lessonId": "b|sec-2|math|fr|8",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 2, −6, 18, −54, ....",
-      "answer": "an = 2 × (−3)n−1",
-      "generated": true,
-      "sourcePage": 59,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|8#12",
-      "lessonId": "b|sec-2|math|fr|8",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 5, −10, 20, −40, ....",
-      "answer": "an = 5 × (−2)n−1",
-      "generated": true,
-      "sourcePage": 59,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|8#13",
-      "lessonId": "b|sec-2|math|fr|8",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 48, 24, 12, 6, ....",
-      "answer": "an = 48 × (1/2)n−1",
-      "generated": true,
-      "sourcePage": 59,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|8#14",
-      "lessonId": "b|sec-2|math|fr|8",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 1/6, 1/4, 3/8, 9/16, ....",
-      "answer": "an = (1/6) × (3/2)n−1",
-      "generated": true,
-      "sourcePage": 59,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|8#15",
-      "lessonId": "b|sec-2|math|fr|8",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 8, 16√2, 64, 128√2, ....",
-      "answer": "an = 8 × (2√2)n−1",
-      "generated": true,
-      "sourcePage": 59,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|8#16",
-      "lessonId": "b|sec-2|math|fr|8",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 3, −15/2, 75/4, −375/8, ....",
-      "answer": "an = 3 × (−5/2)n−1",
-      "generated": true,
-      "sourcePage": 59,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|8#17",
-      "lessonId": "b|sec-2|math|fr|8",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 9, −3√3, 3, −√3, ....",
-      "answer": "an = 9 × (−1/√3)n−1",
-      "generated": true,
-      "sourcePage": 59,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|8#18",
-      "lessonId": "b|sec-2|math|fr|8",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 5, −10/3, 20/9, −40/27, ....",
-      "answer": "an = 5 × (−2/3)n−1",
-      "generated": true,
-      "sourcePage": 59,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|8#19",
-      "lessonId": "b|sec-2|math|fr|8",
-      "format": "open",
-      "prompt": "La suite A, −3, 9, B, ... est géométrique. Déterminez la raison, A et B.",
-      "answer": "r = −3 ; A = 1 ; B = −27.",
-      "generated": true,
-      "sourcePage": 59,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|8#20",
-      "lessonId": "b|sec-2|math|fr|8",
-      "format": "open",
-      "prompt": "La suite 1/9, A, 1, B, ... est géométrique. Déterminez la raison, A et B.",
-      "answer": "r = 3 donne A = 1/3 et B = 3 ; r = −3 donne A = −1/3 et B = −3.",
-      "generated": true,
-      "sourcePage": 59,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|8#21",
-      "lessonId": "b|sec-2|math|fr|8",
-      "format": "open",
-      "prompt": "La suite A, −1/4, 1/4, B, ... est géométrique. Déterminez la raison, A et B.",
-      "answer": "r = −1 ; A = 1/4 ; B = −1/4.",
-      "generated": true,
-      "sourcePage": 59,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#1",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Écrivez la somme ∑(k=1→5) 3k sous forme d'une somme de termes sans utiliser Σ.",
-      "answer": "3 + 6 + 9 + 12 + 15",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#2",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Écrivez la somme ∑(k=1→4) (4k − 2) sous forme d'une somme de termes sans utiliser Σ.",
-      "answer": "2 + 6 + 10 + 14",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#3",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Écrivez la somme ∑(k=1→5) (2k − 3) sous forme d'une somme de termes sans utiliser Σ.",
-      "answer": "−1 + 1 + 3 + 5 + 7",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#4",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Écrivez la somme ∑(k=1→4) k2 sous forme d'une somme de termes sans utiliser Σ.",
-      "answer": "1 + 4 + 9 + 16",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#5",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Écrivez la somme ∑(k=1→4) (k2 − 2k) sous forme d'une somme de termes sans utiliser Σ.",
-      "answer": "−1 + 0 + 3 + 8",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#6",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Écrivez la somme ∑(k=1→3) (2k2 + 3) sous forme d'une somme de termes sans utiliser Σ.",
-      "answer": "5 + 11 + 21",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#7",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Écrivez la somme ∑(k=1→3) 3^k sous forme d'une somme de termes sans utiliser Σ.",
-      "answer": "3 + 9 + 27",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#8",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Écrivez la somme ∑(k=1→4) (2k − 3) sous forme d'une somme de termes sans utiliser Σ.",
-      "answer": "−1 + 1 + 3 + 5",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#9",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Écrivez la somme ∑(k=1→3) (5k + 3) sous forme d'une somme de termes sans utiliser Σ.",
-      "answer": "8 + 13 + 18",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#10",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Écrivez la somme ∑(k=1→4) 5 sous forme d'une somme de termes sans utiliser Σ.",
-      "answer": "5 + 5 + 5 + 5",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#11",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Écrivez la somme ∑(k=1→5) 4 sous forme d'une somme de termes sans utiliser Σ.",
-      "answer": "4 + 4 + 4 + 4 + 4",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#12",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Écrivez la somme ∑(k=1→3) 3 sous forme d'une somme de termes sans utiliser Σ.",
-      "answer": "3 + 3 + 3",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#13",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Exprimez 1 + 3 + 5 + ... + (2n − 1) en utilisant la notation de sommation Σ.",
-      "answer": "∑(k=1→n) (2k − 1)",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#14",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Exprimez 1 + 2 + 4 + 8 + ... + 2n−1 en utilisant la notation de sommation Σ.",
-      "answer": "∑(k=1→n) 2k−1",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#15",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Exprimez la somme du 1er au n-ième terme de la suite an = 7n − 1 en utilisant la notation de sommation Σ.",
-      "answer": "∑(k=1→n) (7k − 1)",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#16",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Exprimez la somme du 1er au n-ième terme de la suite an = 4n + 5 en utilisant la notation de sommation Σ.",
-      "answer": "∑(k=1→n) (4k + 5)",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#17",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Exprimez la somme du 1er au n-ième terme de la suite an = 3n − 2 en utilisant la notation de sommation Σ.",
-      "answer": "∑(k=1→n) (3k − 2)",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#18",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Exprimez 72 + 82 + 92 + ... + 212 en utilisant la notation de sommation Σ.",
-      "answer": "∑(k=7→21) k2",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#19",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Exprimez 122 + 132 + 142 + ... + 182 en utilisant la notation de sommation Σ.",
-      "answer": "∑(k=12→18) k2",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#20",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Exprimez 102 + 112 + 122 + ... + 202 en utilisant la notation de sommation Σ.",
-      "answer": "∑(k=10→20) k2",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#21",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Exprimez 8 + 16 + 24 + ... + 56 en utilisant la notation de sommation Σ.",
-      "answer": "∑(k=1→7) 8k",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#22",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Exprimez 7 + 13 + 19 + ... + 73 en utilisant la notation de sommation Σ.",
-      "answer": "∑(k=1→12) (6k + 1)",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|9#23",
-      "lessonId": "b|sec-2|math|fr|9",
-      "format": "open",
-      "prompt": "Exprimez 4 + 9 + 14 + ... + 119 en utilisant la notation de sommation Σ.",
-      "answer": "∑(k=1→24) (5k − 1)",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|10#1",
-      "lessonId": "b|sec-2|math|fr|10",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite 1, 2, 5, 14, 41, 122, ...",
-      "answer": "Les différences forment la suite géométrique 1, 3, 9, 27, 81 (raison 3) ; d'où an = 1 + ∑(k=1→n−1) 3k−1 = (3n−1 + 1)/2.",
-      "generated": true,
-      "sourcePage": 87,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|10#2",
-      "lessonId": "b|sec-2|math|fr|10",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite 5, 8, 9, 8, 5, 0, ...",
-      "answer": "Les différences forment la suite arithmétique 3, 1, −1, −3, −5 (raison −2) ; d'où an = 5 + ∑(k=1→n−1) (5 − 2k) = 6n − n2.",
-      "generated": true,
-      "sourcePage": 87,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|10#3",
-      "lessonId": "b|sec-2|math|fr|10",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite 2, 3, 1, 5, −3, 13, ...",
-      "answer": "Les différences forment la suite géométrique 1, −2, 4, −8, 16 (raison −2) ; d'où an = 2 + ∑(k=1→n−1) (−2)k−1 = 2 + [1 − (−2)n−1]/3.",
-      "generated": true,
-      "sourcePage": 87,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|10#4",
-      "lessonId": "b|sec-2|math|fr|10",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite 1, 6, 15, 28, 45, 66, ...",
-      "answer": "Les différences forment la suite arithmétique 5, 9, 13, 17, 21 (raison 4) ; d'où an = 1 + ∑(k=1→n−1) (4k + 1) = 2n2 − n.",
-      "generated": true,
-      "sourcePage": 87,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|11#1",
-      "lessonId": "b|sec-2|math|fr|11",
-      "format": "open",
-      "prompt": "Trouvez du 2e au 4e terme de la suite (an) définie par a1 = 1 et an+1 = −2an + 5.",
-      "answer": "a2 = 3 ; a3 = −1 ; a4 = 7",
-      "generated": true,
-      "sourcePage": 93,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|11#2",
-      "lessonId": "b|sec-2|math|fr|11",
-      "format": "open",
-      "prompt": "Trouvez du 2e au 4e terme de la suite (an) définie par a1 = −6 et an+1 = an + n2 − 2n.",
-      "answer": "a2 = −7 ; a3 = −7 ; a4 = −4",
-      "generated": true,
-      "sourcePage": 93,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|11#3",
-      "lessonId": "b|sec-2|math|fr|11",
-      "format": "open",
-      "prompt": "Trouvez du 2e au 4e terme de la suite (an) définie par a1 = 3 et an+1 = 3an − n.",
-      "answer": "a2 = 8 ; a3 = 22 ; a4 = 63",
-      "generated": true,
-      "sourcePage": 93,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|11#4",
-      "lessonId": "b|sec-2|math|fr|11",
-      "format": "open",
-      "prompt": "Trouvez du 2e au 4e terme de la suite (an) définie par a1 = −2 et an+1 = an − n.",
-      "answer": "a2 = −3 ; a3 = −5 ; a4 = −8",
-      "generated": true,
-      "sourcePage": 93,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|11#5",
-      "lessonId": "b|sec-2|math|fr|11",
-      "format": "open",
-      "prompt": "Trouvez du 2e au 4e terme de la suite (an) définie par a1 = 2 et an+1 = an + 2n.",
-      "answer": "a2 = 4 ; a3 = 8 ; a4 = 14",
-      "generated": true,
-      "sourcePage": 93,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|11#6",
-      "lessonId": "b|sec-2|math|fr|11",
-      "format": "open",
-      "prompt": "Trouvez du 2e au 4e terme de la suite (an) définie par a1 = −2 et an+1 = an + 3n.",
-      "answer": "a2 = 1 ; a3 = 7 ; a4 = 16",
-      "generated": true,
-      "sourcePage": 93,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|11#7",
-      "lessonId": "b|sec-2|math|fr|11",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite (an) définie par a1 = 1 et an+1 = an + 6.",
-      "answer": "an = 6n − 5",
-      "generated": true,
-      "sourcePage": 93,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|11#8",
-      "lessonId": "b|sec-2|math|fr|11",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite (an) définie par a1 = 3 et an+1 = an − 5.",
-      "answer": "an = 8 − 5n",
-      "generated": true,
-      "sourcePage": 93,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|11#9",
-      "lessonId": "b|sec-2|math|fr|11",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite (an) définie par a1 = 4 et an+1 = 3an.",
-      "answer": "an = 4 × 3n−1",
-      "generated": true,
-      "sourcePage": 93,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|11#10",
-      "lessonId": "b|sec-2|math|fr|11",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite (an) définie par a1 = 2 et an+1 = −5an.",
-      "answer": "an = 2 × (−5)n−1",
-      "generated": true,
-      "sourcePage": 93,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|11#11",
-      "lessonId": "b|sec-2|math|fr|11",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite (an) définie par a1 = −2 et an+1 = an + 3.",
-      "answer": "an = 3n − 5",
-      "generated": true,
-      "sourcePage": 93,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|11#12",
-      "lessonId": "b|sec-2|math|fr|11",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite (an) définie par a1 = 4 et an+1 = an − 4.",
-      "answer": "an = 8 − 4n",
-      "generated": true,
-      "sourcePage": 93,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|11#13",
-      "lessonId": "b|sec-2|math|fr|11",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite (an) définie par a1 = 1 et an+1 = 4an.",
-      "answer": "an = 4n−1",
-      "generated": true,
-      "sourcePage": 93,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|11#14",
-      "lessonId": "b|sec-2|math|fr|11",
-      "format": "open",
-      "prompt": "Trouvez le terme général de la suite (an) définie par a1 = −2 et an+1 = −4an.",
-      "answer": "an = −2 × (−4)n−1",
-      "generated": true,
-      "sourcePage": 93,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|12#1",
-      "lessonId": "b|sec-2|math|fr|12",
-      "format": "open",
-      "prompt": "Quelle est la forme algébrique d'un nombre complexe ?",
-      "answer": "z = a + bi, où a et b sont des nombres réels.",
-      "generated": true,
-      "sourcePage": 106,
-      "source": "authored"
-    },
-    {
-      "id": "b|sec-2|math|fr|12#2",
-      "lessonId": "b|sec-2|math|fr|12",
-      "format": "open",
-      "prompt": "Que vaut i2 ?",
-      "answer": "i2 = −1.",
-      "generated": true,
-      "sourcePage": 106,
-      "source": "authored"
-    },
-    {
-      "id": "b|sec-2|math|fr|12#3",
-      "lessonId": "b|sec-2|math|fr|12",
-      "format": "open",
-      "prompt": "Quel est le module du nombre complexe z = a + bi ?",
-      "answer": "|z| = √(a2 + b2).",
-      "generated": true,
-      "sourcePage": 106,
-      "source": "authored"
-    },
-    {
-      "id": "b|sec-2|math|fr|12#4",
-      "lessonId": "b|sec-2|math|fr|12",
-      "format": "open",
-      "prompt": "Quelles sont les solutions de az2 + bz + c = 0 lorsque le discriminant est négatif ?",
-      "answer": "z = (−b ± i√(−Δ))/(2a).",
-      "generated": true,
-      "sourcePage": 106,
-      "source": "authored"
-    },
-    {
-      "id": "b|sec-2|math|fr|12#5",
-      "lessonId": "b|sec-2|math|fr|12",
-      "format": "open",
-      "prompt": "Théorème du reste : quel est le reste de la division de P(x) par x − a ?",
-      "answer": "Le reste est P(a).",
-      "generated": true,
-      "sourcePage": 106,
-      "source": "authored"
-    },
-    {
-      "id": "b|sec-2|math|fr|13#1",
-      "lessonId": "b|sec-2|math|fr|13",
-      "format": "open",
-      "prompt": "Indiquez les parties réelle et imaginaire du nombre complexe 2 + 5i.",
-      "answer": "partie réelle 2, partie imaginaire 5",
-      "generated": true,
-      "sourcePage": 108,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|13#2",
-      "lessonId": "b|sec-2|math|fr|13",
-      "format": "open",
-      "prompt": "Indiquez les parties réelle et imaginaire du nombre complexe −25 + 13i.",
-      "answer": "partie réelle −25, partie imaginaire 13",
-      "generated": true,
-      "sourcePage": 108,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|13#3",
-      "lessonId": "b|sec-2|math|fr|13",
-      "format": "open",
-      "prompt": "Indiquez les parties réelle et imaginaire du nombre complexe (2 − √5 i)/3.",
-      "answer": "partie réelle 2/3, partie imaginaire −√5/3",
-      "generated": true,
-      "sourcePage": 108,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|13#4",
-      "lessonId": "b|sec-2|math|fr|13",
-      "format": "open",
-      "prompt": "Indiquez les parties réelle et imaginaire du nombre complexe (7 − √2 i)/2.",
-      "answer": "partie réelle 7/2, partie imaginaire −√2/2",
-      "generated": true,
-      "sourcePage": 108,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|13#5",
-      "lessonId": "b|sec-2|math|fr|13",
-      "format": "open",
-      "prompt": "Indiquez les parties réelle et imaginaire du nombre complexe −1/4.",
-      "answer": "partie réelle −1/4, partie imaginaire 0",
-      "generated": true,
-      "sourcePage": 108,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|13#6",
-      "lessonId": "b|sec-2|math|fr|13",
-      "format": "open",
-      "prompt": "Indiquez les parties réelle et imaginaire du nombre complexe 4.",
-      "answer": "partie réelle 4, partie imaginaire 0",
-      "generated": true,
-      "sourcePage": 108,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|13#7",
-      "lessonId": "b|sec-2|math|fr|13",
-      "format": "open",
-      "prompt": "Indiquez les parties réelle et imaginaire du nombre complexe √3 i.",
-      "answer": "partie réelle 0, partie imaginaire √3",
-      "generated": true,
-      "sourcePage": 108,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|13#8",
-      "lessonId": "b|sec-2|math|fr|13",
-      "format": "open",
-      "prompt": "Indiquez les parties réelle et imaginaire du nombre complexe −i.",
-      "answer": "partie réelle 0, partie imaginaire −1",
-      "generated": true,
-      "sourcePage": 108,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|13#9",
-      "lessonId": "b|sec-2|math|fr|13",
-      "format": "open",
-      "prompt": "Déterminez les nombres réels x et y vérifiant (2x + y) + (3x − y)i = 8 + 7i.",
-      "answer": "x = 3, y = 2",
-      "generated": true,
-      "sourcePage": 108,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|13#10",
-      "lessonId": "b|sec-2|math|fr|13",
-      "format": "open",
-      "prompt": "Déterminez les nombres réels x et y vérifiant (x + 1) − 5i = 4 + (2y + 1)i.",
-      "answer": "x = 3, y = −3",
-      "generated": true,
-      "sourcePage": 108,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|13#11",
-      "lessonId": "b|sec-2|math|fr|13",
-      "format": "open",
-      "prompt": "Déterminez les nombres réels x et y vérifiant (x − 2) + (x + y)i = 0.",
-      "answer": "x = 2, y = −2",
-      "generated": true,
-      "sourcePage": 108,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|13#12",
-      "lessonId": "b|sec-2|math|fr|13",
-      "format": "open",
-      "prompt": "Déterminez les nombres réels x et y vérifiant (3 + 2i)x + (1 − i)y = 7 + 3i.",
-      "answer": "x = 2, y = 1",
-      "generated": true,
-      "sourcePage": 108,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|13#13",
-      "lessonId": "b|sec-2|math|fr|13",
-      "format": "open",
-      "prompt": "Déterminez les nombres réels x et y vérifiant (1 − i)(x + yi) = 2 + i.",
-      "answer": "x = 1/2, y = 3/2",
-      "generated": true,
-      "sourcePage": 108,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|13#14",
-      "lessonId": "b|sec-2|math|fr|13",
-      "format": "open",
-      "prompt": "Déterminez les nombres réels x et y vérifiant (1 + 2i)(x + i) = x(y + i).",
-      "answer": "Le premier membre vaut (x − 2) + (1 + 2x)i et le second xy + xi ; en identifiant : 1 + 2x = x donne x = −1, puis x − 2 = xy donne −3 = −y, donc y = 3.",
-      "generated": true,
-      "sourcePage": 108,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|14#1",
-      "lessonId": "b|sec-2|math|fr|14",
-      "format": "open",
-      "prompt": "Résolvez l'équation du second degré x2 + 49 = 0.",
-      "answer": "x = ±7i",
-      "generated": true,
-      "sourcePage": 117,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|14#2",
-      "lessonId": "b|sec-2|math|fr|14",
-      "format": "open",
-      "prompt": "Résolvez l'équation du second degré 9x2 − 4 = 0.",
-      "answer": "x = ±2/3",
-      "generated": true,
-      "sourcePage": 117,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|14#3",
-      "lessonId": "b|sec-2|math|fr|14",
-      "format": "open",
-      "prompt": "Résolvez l'équation du second degré (x − 2)2 = 5.",
-      "answer": "x = 2 ± √5",
-      "generated": true,
-      "sourcePage": 117,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|14#4",
-      "lessonId": "b|sec-2|math|fr|14",
-      "format": "open",
-      "prompt": "Résolvez l'équation du second degré (x + 6)2 = −6.",
-      "answer": "x = −6 ± i√6",
-      "generated": true,
-      "sourcePage": 117,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|14#5",
-      "lessonId": "b|sec-2|math|fr|14",
-      "format": "open",
-      "prompt": "Résolvez l'équation du second degré 2x2 + 7x = 0.",
-      "answer": "x = 0 ou x = −7/2",
-      "generated": true,
-      "sourcePage": 117,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|14#6",
-      "lessonId": "b|sec-2|math|fr|14",
-      "format": "open",
-      "prompt": "Résolvez l'équation du second degré 2x2 + 5x − 12 = 0.",
-      "answer": "x = 3/2 ou x = −4",
-      "generated": true,
-      "sourcePage": 117,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|14#7",
-      "lessonId": "b|sec-2|math|fr|14",
-      "format": "open",
-      "prompt": "Résolvez l'équation du second degré x2 + x + 1 = 0.",
-      "answer": "x = (−1 ± i√3)/2",
-      "generated": true,
-      "sourcePage": 117,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|14#8",
-      "lessonId": "b|sec-2|math|fr|14",
-      "format": "open",
-      "prompt": "Résolvez l'équation du second degré 3x2 − 5x + 3 = 0.",
-      "answer": "x = (5 ± i√11)/6",
-      "generated": true,
-      "sourcePage": 117,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|14#9",
-      "lessonId": "b|sec-2|math|fr|14",
-      "format": "open",
-      "prompt": "Résolvez l'équation du second degré x2 − 2√3 x + 5 = 0.",
-      "answer": "x = √3 ± i√2",
-      "generated": true,
-      "sourcePage": 117,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|14#10",
-      "lessonId": "b|sec-2|math|fr|14",
-      "format": "open",
-      "prompt": "Résolvez l'équation du second degré 3x2 + 2√2 x + 1 = 0.",
-      "answer": "x = (−√2 ± i)/3",
-      "generated": true,
-      "sourcePage": 117,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|14#11",
-      "lessonId": "b|sec-2|math|fr|14",
-      "format": "open",
-      "prompt": "Résolvez l'équation du second degré x2 − x + 2 = 0.",
-      "answer": "x = (1 ± i√7)/2",
-      "generated": true,
-      "sourcePage": 117,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|14#12",
-      "lessonId": "b|sec-2|math|fr|14",
-      "format": "open",
-      "prompt": "Résolvez l'équation du second degré (x + 4)2 = −18.",
-      "answer": "x = −4 ± 3i√2",
-      "generated": true,
-      "sourcePage": 117,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|14#13",
-      "lessonId": "b|sec-2|math|fr|14",
-      "format": "open",
-      "prompt": "Résolvez l'équation du second degré x2 − 12 = 0.",
-      "answer": "x = ±2√3",
-      "generated": true,
-      "sourcePage": 117,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|14#14",
-      "lessonId": "b|sec-2|math|fr|14",
-      "format": "open",
-      "prompt": "Résolvez l'équation du second degré 3x2 − 4x − 1 = 0.",
-      "answer": "x = (2 ± √7)/3",
-      "generated": true,
-      "sourcePage": 117,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|14#15",
-      "lessonId": "b|sec-2|math|fr|14",
-      "format": "open",
-      "prompt": "Résolvez l'équation du second degré x2 − 8x + 15 = 0.",
-      "answer": "x = 3 ou x = 5",
-      "generated": true,
-      "sourcePage": 117,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|14#16",
-      "lessonId": "b|sec-2|math|fr|14",
-      "format": "open",
-      "prompt": "Résolvez l'équation du second degré 4x2 + 3 = 0.",
-      "answer": "x = ±i√3/2",
-      "generated": true,
-      "sourcePage": 117,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|14#17",
-      "lessonId": "b|sec-2|math|fr|14",
-      "format": "open",
-      "prompt": "Résolvez l'équation du second degré 3x2 − √5 x + 1 = 0.",
-      "answer": "x = (√5 ± i√7)/6",
-      "generated": true,
-      "sourcePage": 117,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|14#18",
-      "lessonId": "b|sec-2|math|fr|14",
-      "format": "open",
-      "prompt": "Résolvez l'équation du second degré 6x2 − 12x + 15 = 0.",
-      "answer": "x = 1 ± i√6/2",
-      "generated": true,
-      "sourcePage": 117,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|14#19",
-      "lessonId": "b|sec-2|math|fr|14",
-      "format": "open",
-      "prompt": "Résolvez l'équation du second degré (2x − 3)2 = 7.",
-      "answer": "x = (3 ± √7)/2",
-      "generated": true,
-      "sourcePage": 117,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|14#20",
-      "lessonId": "b|sec-2|math|fr|14",
-      "format": "open",
-      "prompt": "On étudie les vibrations d'une membrane : R = 3x2 + 2√3 x + 2. Déterminez les valeurs de x qui annulent R, puis expliquez la signification du résultat.",
-      "answer": "Le discriminant vaut Δ = 12 − 24 = −12, donc x = (−2√3 ± 2i√3)/6 = (√3/3)(−1 ± i). Aucune solution réelle : le taux de transfert ne s'annule pour aucune amplitude réelle, l'équilibre n'est pas atteignable dans le modèle réel.",
-      "generated": true,
-      "sourcePage": 117,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|15#1",
-      "lessonId": "b|sec-2|math|fr|15",
-      "format": "open",
-      "prompt": "Déterminez le reste de la division (x3 + 2x2 − 3x − 4) ÷ (x + 2).",
-      "answer": "P(−2) = 2",
-      "generated": true,
-      "sourcePage": 133,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|15#2",
-      "lessonId": "b|sec-2|math|fr|15",
-      "format": "open",
-      "prompt": "Déterminez le reste de la division (3x3 + 2x2 − 5x + 6) ÷ (x − 1).",
-      "answer": "P(1) = 6",
-      "generated": true,
-      "sourcePage": 133,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|15#3",
-      "lessonId": "b|sec-2|math|fr|15",
-      "format": "open",
-      "prompt": "Déterminez le reste de la division (6x3 − x2 + x − 2) ÷ (3x − 2).",
-      "answer": "P(2/3) = 0 (le reste est nul, 3x − 2 est un facteur)",
-      "generated": true,
-      "sourcePage": 133,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|15#4",
-      "lessonId": "b|sec-2|math|fr|15",
-      "format": "open",
-      "prompt": "Déterminez le reste de la division (4x3 − 2x2 − 4x + 3) ÷ (2x + 1).",
-      "answer": "P(−1/2) = 4",
-      "generated": true,
-      "sourcePage": 133,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|15#5",
-      "lessonId": "b|sec-2|math|fr|15",
-      "format": "open",
-      "prompt": "Si le reste de (x3 − x2 + ax − 4) ÷ (x + 1) vaut −2, déterminez a.",
-      "answer": "P(−1) = −6 − a = −2, donc a = −4.",
-      "generated": true,
-      "sourcePage": 133,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|15#6",
-      "lessonId": "b|sec-2|math|fr|15",
-      "format": "open",
-      "prompt": "Si le reste de (x3 + 4x2 − 5x + a) ÷ (x + 3) vaut 8, déterminez a.",
-      "answer": "P(−3) = 24 + a = 8, donc a = −16.",
-      "generated": true,
-      "sourcePage": 133,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|15#7",
-      "lessonId": "b|sec-2|math|fr|15",
-      "format": "open",
-      "prompt": "Si x3 − 3x2 + 4x + a est divisible par x − 2, déterminez a.",
-      "answer": "P(2) = 4 + a = 0, donc a = −4.",
-      "generated": true,
-      "sourcePage": 133,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|15#8",
-      "lessonId": "b|sec-2|math|fr|15",
-      "format": "open",
-      "prompt": "On pose P(x) = 2x3 − 3x2 + ax + 6 et on suppose que 2x + 1 est un facteur de P(x). Déterminez a.",
-      "answer": "P(−1/2) = 5 − a/2 = 0, donc a = 10.",
-      "generated": true,
-      "sourcePage": 133,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|15#9",
-      "lessonId": "b|sec-2|math|fr|15",
-      "format": "open",
-      "prompt": "Pour le même P(x) = 2x3 − 3x2 + ax + 6, que devient a si le diviseur est x + 2 ?",
-      "answer": "P(−2) = −22 − 2a = 0, donc a = −11. Le choix du diviseur change donc la valeur de a : un polynôme ne peut être divisible par un facteur linéaire donné que pour une valeur bien précise du paramètre.",
-      "generated": true,
-      "sourcePage": 133,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|16#1",
-      "lessonId": "b|sec-2|math|fr|16",
-      "format": "open",
-      "prompt": "Résolvez l'équation x3 = 27.",
-      "answer": "x = 3",
-      "generated": true,
-      "sourcePage": 144,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|16#2",
-      "lessonId": "b|sec-2|math|fr|16",
-      "format": "open",
-      "prompt": "Résolvez l'équation x3 = −125.",
-      "answer": "x = −5",
-      "generated": true,
-      "sourcePage": 144,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|16#3",
-      "lessonId": "b|sec-2|math|fr|16",
-      "format": "open",
-      "prompt": "Résolvez l'équation 8x3 = 1.",
-      "answer": "x = 1/2",
-      "generated": true,
-      "sourcePage": 144,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|16#4",
-      "lessonId": "b|sec-2|math|fr|16",
-      "format": "open",
-      "prompt": "Résolvez l'équation x3 + 6x2 + 11x + 6 = 0.",
-      "answer": "x = −1, x = −2, x = −3 (car (x + 1)(x + 2)(x + 3))",
-      "generated": true,
-      "sourcePage": 144,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|16#5",
-      "lessonId": "b|sec-2|math|fr|16",
-      "format": "open",
-      "prompt": "Résolvez l'équation x3 + 3x2 − 4x − 12 = 0.",
-      "answer": "x = −3, x = 2, x = −2",
-      "generated": true,
-      "sourcePage": 144,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|16#6",
-      "lessonId": "b|sec-2|math|fr|16",
-      "format": "open",
-      "prompt": "Résolvez l'équation 3x3 − 2x2 − 3x + 2 = 0.",
-      "answer": "x = 2/3, x = 1, x = −1",
-      "generated": true,
-      "sourcePage": 144,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|16#7",
-      "lessonId": "b|sec-2|math|fr|16",
-      "format": "open",
-      "prompt": "Résolvez l'équation x3 − x2 − 4 = 0.",
-      "answer": "x = 2 (les autres racines de x2 + x + 2 sont complexes : (−1 ± i√7)/2)",
-      "generated": true,
-      "sourcePage": 144,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|16#8",
-      "lessonId": "b|sec-2|math|fr|16",
-      "format": "open",
-      "prompt": "Résolvez l'équation x3 + 4x2 + 2x − 4 = 0.",
-      "answer": "x = −2, x = −1 + √3, x = −1 − √3",
-      "generated": true,
-      "sourcePage": 144,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|16#9",
-      "lessonId": "b|sec-2|math|fr|16",
-      "format": "open",
-      "prompt": "Résolvez l'équation x3 − 4x2 + 9x − 10 = 0.",
-      "answer": "x = 2, x = 1 + 2i, x = 1 − 2i",
-      "generated": true,
-      "sourcePage": 144,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|16#10",
-      "lessonId": "b|sec-2|math|fr|16",
-      "format": "open",
-      "prompt": "Résolvez l'équation x3 + x2 − 8x − 12 = 0.",
-      "answer": "x = 3 et x = −2 (racine double)",
-      "generated": true,
-      "sourcePage": 144,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|16#11",
-      "lessonId": "b|sec-2|math|fr|16",
-      "format": "open",
-      "prompt": "Résolvez l'équation 2x3 + 7x2 + 8x + 3 = 0.",
-      "answer": "x = −1 (double) et x = −3/2",
-      "generated": true,
-      "sourcePage": 144,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|16#12",
-      "lessonId": "b|sec-2|math|fr|16",
-      "format": "open",
-      "prompt": "Résolvez l'équation x3 + 6x2 + 12x + 8 = 0.",
-      "answer": "x = −2 (racine triple, car (x + 2)3)",
-      "generated": true,
-      "sourcePage": 144,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|16#13",
-      "lessonId": "b|sec-2|math|fr|16",
-      "format": "open",
-      "prompt": "Résolvez l'équation x4 − 5x2 − 36 = 0.",
-      "answer": "x = 3, x = −3, x = 2i, x = −2i",
-      "generated": true,
-      "sourcePage": 144,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|16#14",
-      "lessonId": "b|sec-2|math|fr|16",
-      "format": "open",
-      "prompt": "Résolvez l'équation x4 − 6x2 − 27 = 0.",
-      "answer": "x = 3, x = −3, x = i√3, x = −i√3",
-      "generated": true,
-      "sourcePage": 144,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|16#15",
-      "lessonId": "b|sec-2|math|fr|16",
-      "format": "open",
-      "prompt": "Résolvez l'équation x4 − x2 − 2 = 0.",
-      "answer": "x = √2, x = −√2, x = i, x = −i",
-      "generated": true,
-      "sourcePage": 144,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|16#16",
-      "lessonId": "b|sec-2|math|fr|16",
-      "format": "open",
-      "prompt": "Résolvez l'équation x4 − 9x3 + 29x2 − 39x + 18 = 0.",
-      "answer": "x = 1, x = 2 et x = 3 (racine double)",
-      "generated": true,
-      "sourcePage": 144,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|16#17",
-      "lessonId": "b|sec-2|math|fr|16",
-      "format": "open",
-      "prompt": "Résolvez l'équation x4 − 4x3 + 3x2 + 2x − 6 = 0.",
-      "answer": "x = −1, x = 3, x = 1 + i, x = 1 − i",
-      "generated": true,
-      "sourcePage": 144,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|16#18",
-      "lessonId": "b|sec-2|math|fr|16",
-      "format": "open",
-      "prompt": "Dans un modèle de réservoir, le débit entrant est x4 + x2 + x et le débit sortant x3 + 2. Écrivez l'équation d'équilibre, résolvez-la, et précisez s'il existe des solutions complexes non réelles.",
-      "answer": "L'équilibre s'écrit x4 + x2 + x = x3 + 2, soit x4 − x3 + x2 + x − 2 = 0. On factorise : (x − 1)(x + 1)(x2 − x + 2) = 0, donc x = 1, x = −1, et les deux solutions complexes (1 ± i√7)/2. Seules x = 1 et x = −1 sont réelles, et seule x = 1 est compatible avec un niveau physique positif.",
-      "generated": true,
-      "sourcePage": 144,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|17#1",
-      "lessonId": "b|sec-2|math|fr|17",
-      "format": "open",
-      "prompt": "Quelle est la distance entre A(x1, y1) et B(x2, y2) ?",
-      "answer": "AB = √((x2 − x1)2 + (y2 − y1)2).",
-      "generated": true,
-      "sourcePage": 150,
-      "source": "authored"
-    },
-    {
-      "id": "b|sec-2|math|fr|17#2",
-      "lessonId": "b|sec-2|math|fr|17",
-      "format": "open",
-      "prompt": "Quelle est la coordonnée du point divisant le segment [AB] intérieurement dans le rapport m:n, avec A(x1) et B(x2) ?",
-      "answer": "(n x1 + m x2)/(m + n).",
-      "generated": true,
-      "sourcePage": 150,
-      "source": "authored"
-    },
-    {
-      "id": "b|sec-2|math|fr|17#3",
-      "lessonId": "b|sec-2|math|fr|17",
-      "format": "open",
-      "prompt": "Quelle est l'équation du cercle de centre (a, b) et de rayon r ?",
-      "answer": "(x − a)2 + (y − b)2 = r2.",
-      "generated": true,
-      "sourcePage": 150,
-      "source": "authored"
-    },
-    {
-      "id": "b|sec-2|math|fr|17#4",
-      "lessonId": "b|sec-2|math|fr|17",
-      "format": "open",
-      "prompt": "Comment déterminer la nature d'un triangle à partir des coordonnées de ses sommets ?",
-      "answer": "On calcule les carrés des trois longueurs puis on les compare : deux carrés égaux donnent un triangle isocèle, la relation de Pythagore donne un triangle rectangle.",
-      "generated": true,
-      "sourcePage": 150,
-      "source": "authored"
-    },
-    {
-      "id": "b|sec-2|math|fr|17#5",
-      "lessonId": "b|sec-2|math|fr|17",
-      "format": "open",
-      "prompt": "Quelle est l'équation de la droite passant par (x1, y1) et (x2, y2), avec x1 ≠ x2 ?",
-      "answer": "y − y1 = [(y2 − y1)/(x2 − x1)] × (x − x1).",
-      "generated": true,
-      "sourcePage": 150,
-      "source": "authored"
-    },
-    {
-      "id": "b|sec-2|math|fr|18#1",
-      "lessonId": "b|sec-2|math|fr|18",
-      "format": "open",
-      "prompt": "Pour A(−2) et B(6), trouvez la distance AB.",
-      "answer": "AB = |6 − (−2)| = 8.",
-      "generated": true,
-      "sourcePage": 151,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|18#2",
-      "lessonId": "b|sec-2|math|fr|18",
-      "format": "open",
-      "prompt": "Pour A(−2) et B(6), trouvez la coordonnée du point C divisant le segment AB intérieurement dans le rapport 3:1.",
-      "answer": "C = (1 × (−2) + 3 × 6)/(3 + 1) = 4, donc C(4).",
-      "generated": true,
-      "sourcePage": 151,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|18#3",
-      "lessonId": "b|sec-2|math|fr|18",
-      "format": "open",
-      "prompt": "Pour A(−2) et B(6), trouvez la coordonnée du point D divisant le segment AB extérieurement dans le rapport 5:3.",
-      "answer": "D = (−3 × (−2) + 5 × 6)/(5 − 3) = 18, donc D(18).",
-      "generated": true,
-      "sourcePage": 151,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|18#4",
-      "lessonId": "b|sec-2|math|fr|18",
-      "format": "open",
-      "prompt": "Pour A(−2) et B(6), trouvez la coordonnée du point médian M du segment AB.",
-      "answer": "M = (−2 + 6)/2 = 2, donc M(2).",
-      "generated": true,
-      "sourcePage": 151,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|18#5",
-      "lessonId": "b|sec-2|math|fr|18",
-      "format": "open",
-      "prompt": "Pour A(4) et B(10), trouvez la distance AB.",
-      "answer": "AB = |10 − 4| = 6.",
-      "generated": true,
-      "sourcePage": 151,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|18#6",
-      "lessonId": "b|sec-2|math|fr|18",
-      "format": "open",
-      "prompt": "Pour A(4) et B(10), trouvez la coordonnée du point C divisant le segment AB intérieurement dans le rapport 2:1.",
-      "answer": "C = (1 × 4 + 2 × 10)/(2 + 1) = 8, donc C(8).",
-      "generated": true,
-      "sourcePage": 151,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|18#7",
-      "lessonId": "b|sec-2|math|fr|18",
-      "format": "open",
-      "prompt": "Pour A(4) et B(10), trouvez la coordonnée du point D divisant le segment AB extérieurement dans le rapport 1:3.",
-      "answer": "D = (−3 × 4 + 1 × 10)/(1 − 3) = 1, donc D(1).",
-      "generated": true,
-      "sourcePage": 151,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|18#8",
-      "lessonId": "b|sec-2|math|fr|18",
-      "format": "open",
-      "prompt": "Pour A(4) et B(10), trouvez la coordonnée du point médian M du segment AB.",
-      "answer": "M = (4 + 10)/2 = 7, donc M(7).",
-      "generated": true,
-      "sourcePage": 151,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|19#1",
-      "lessonId": "b|sec-2|math|fr|19",
-      "format": "open",
-      "prompt": "Déterminez la nature du triangle ABC avec A(0, 2), B(−1, −2) et C(4, 1).",
-      "answer": "AB2 = 17, BC2 = 34, CA2 = 17 : AB2 = CA2 et AB2 + CA2 = BC2, donc le triangle est rectangle isocèle en A.",
-      "generated": true,
-      "sourcePage": 163,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|19#2",
-      "lessonId": "b|sec-2|math|fr|19",
-      "format": "open",
-      "prompt": "Déterminez la nature du triangle ABC avec A(1, 2), B(5, 8) et C(11, 4).",
-      "answer": "AB2 = 52, BC2 = 52, CA2 = 104 : AB2 + BC2 = CA2, donc le triangle est rectangle isocèle en B.",
-      "generated": true,
-      "sourcePage": 163,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|19#3",
-      "lessonId": "b|sec-2|math|fr|19",
-      "format": "open",
-      "prompt": "Déterminez la nature du triangle ABC avec A(−3, 4), B(1, 7) et C(3, −4).",
-      "answer": "AB2 = 25, CA2 = 100, BC2 = 125 : AB2 + CA2 = BC2, donc le triangle est rectangle en A (non isocèle).",
-      "generated": true,
-      "sourcePage": 163,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|19#4",
-      "lessonId": "b|sec-2|math|fr|19",
-      "format": "open",
-      "prompt": "Déterminez la nature du triangle ABC avec A(−1, 1), B(4, 2) et C(1, 4).",
-      "answer": "BC2 = 13, CA2 = 13, AB2 = 26 : BC2 + CA2 = AB2, donc le triangle est rectangle isocèle en C.",
-      "generated": true,
-      "sourcePage": 163,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|19#5",
-      "lessonId": "b|sec-2|math|fr|19",
-      "format": "open",
-      "prompt": "On donne A(1, 2), B(2k, k) et C(4, 5). Si le triangle ABC est rectangle isocèle en B, trouvez k.",
-      "answer": "L'égalité BA2 = BC2 donne 5 − 8k + 5k2 = 41 − 26k + 5k2, soit 18k = 36, donc k = 2. On vérifie alors que BA = (−3, 0) et BC = (0, 3) sont perpendiculaires et de même longueur.",
-      "generated": true,
-      "sourcePage": 163,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|20#1",
-      "lessonId": "b|sec-2|math|fr|20",
-      "format": "open",
-      "prompt": "Trouvez l'équation du cercle de centre (3, 4) et de rayon 6.",
-      "answer": "(x − 3)2 + (y − 4)2 = 36.",
-      "generated": true,
-      "sourcePage": 180,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|20#2",
-      "lessonId": "b|sec-2|math|fr|20",
-      "format": "open",
-      "prompt": "Trouvez l'équation du cercle de centre (−2, 6) et de rayon 2√3.",
-      "answer": "(x + 2)2 + (y − 6)2 = 12.",
-      "generated": true,
-      "sourcePage": 180,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|20#3",
-      "lessonId": "b|sec-2|math|fr|20",
-      "format": "open",
-      "prompt": "Trouvez l'équation du cercle dont le centre est l'origine et le rayon 5.",
-      "answer": "x2 + y2 = 25.",
-      "generated": true,
-      "sourcePage": 180,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|20#4",
-      "lessonId": "b|sec-2|math|fr|20",
-      "format": "open",
-      "prompt": "Quel type de figure représente l'équation x2 + y2 − 4x + 8y + 4 = 0 ?",
-      "answer": "Un cercle : (x − 2)2 + (y + 4)2 = 16, de centre (2, −4) et de rayon 4.",
-      "generated": true,
-      "sourcePage": 180,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|20#5",
-      "lessonId": "b|sec-2|math|fr|20",
-      "format": "open",
-      "prompt": "Quel type de figure représente l'équation x2 + y2 − 4x = 0 ?",
-      "answer": "Un cercle : (x − 2)2 + y2 = 4, de centre (2, 0) et de rayon 2.",
-      "generated": true,
-      "sourcePage": 180,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|20#6",
-      "lessonId": "b|sec-2|math|fr|20",
-      "format": "open",
-      "prompt": "Quel type de figure représente l'équation x2 + y2 + 2x − 4y − 20 = 0 ?",
-      "answer": "Un cercle : (x + 1)2 + (y − 2)2 = 25, de centre (−1, 2) et de rayon 5.",
-      "generated": true,
-      "sourcePage": 180,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|20#7",
-      "lessonId": "b|sec-2|math|fr|20",
-      "format": "open",
-      "prompt": "Quel type de figure représente l'équation x2 + y2 + 4x − 6y = 0 ?",
-      "answer": "Un cercle : (x + 2)2 + (y − 3)2 = 13, de centre (−2, 3) et de rayon √13.",
-      "generated": true,
-      "sourcePage": 180,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|math|fr|20#8",
-      "lessonId": "b|sec-2|math|fr|20",
-      "format": "open",
-      "prompt": "Trouvez l'équation du cercle passant par A(2, 5) et B(8, 1) dont le centre se trouve sur la droite x + y = 8.",
-      "answer": "Le centre est (h, 8 − h). L'égalité des distances à A et B donne (h − 2)2 + (3 − h)2 = (h − 8)2 + (7 − h)2, soit 20h = 100, donc h = 5 : centre (5, 3) et r2 = 13. L'équation est (x − 5)2 + (y − 3)2 = 13.",
-      "generated": true,
-      "sourcePage": 180,
-      "source": "printed"
-    }
-  ],
-  "perLesson": [
-    {
-      "lessonId": "b|sec-2|math|fr|0",
-      "title": "Chapitre 1 - Démonstrations algébriques",
-      "count": 0
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|1",
-      "title": "Concept 1 Théorèmes binomial et multinomial",
-      "count": 0
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|2",
-      "title": "Concept 2 Division polynomiale",
-      "count": 0
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|3",
-      "title": "Concept 3 Expressions rationnelles",
-      "count": 0
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|4",
-      "title": "Concept 4 Identités et démonstrations",
-      "count": 0
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|5",
-      "title": "Concept 5 Inégalités",
-      "count": 0
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|6",
-      "title": "Chapitre 2 - Suites",
-      "count": 0
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|7",
-      "title": "Concept 1 Suites arithmétiques",
-      "count": 0
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|8",
-      "title": "Concept 2 Suites géométriques",
-      "count": 0
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|9",
-      "title": "Concept 3 Sommation",
-      "count": 0
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|10",
-      "title": "Concept 4 Suites avancées",
-      "count": 0
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|11",
-      "title": "Concept 5 Relations de récurrence et raisonnement par récurrence",
-      "count": 0
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|12",
-      "title": "Chapitre 3 - Nombres complexes et équations",
-      "count": 0
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|13",
-      "title": "Concept 1 Forme algébrique d'un nombre complexe",
-      "count": 0
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|14",
-      "title": "Concept 2 Équations du second degré",
-      "count": 0
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|15",
-      "title": "Concept 3 Théorèmes sur les polynômes",
-      "count": 0
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|16",
-      "title": "Concept 4 Équations de degré supérieur",
-      "count": 0
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|17",
-      "title": "Chapitre 4 - Géométrie et équations",
-      "count": 0
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|18",
-      "title": "Concept 1 Bases de la géométrie analytique",
-      "count": 0
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|19",
-      "title": "Concept 2 Triangles et droites",
-      "count": 0
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|20",
-      "title": "Concept 3 Cercles",
-      "count": 0
-    }
-  ],
-  "lessons": [
-    {
-      "lessonId": "b|sec-2|math|fr|0",
-      "title": "Chapitre 1 - Démonstrations algébriques",
-      "printedPage": 4,
-      "pageTo": 4
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|1",
-      "title": "Concept 1 Théorèmes binomial et multinomial",
-      "printedPage": 4,
-      "pageTo": 9
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|2",
-      "title": "Concept 2 Division polynomiale",
-      "printedPage": 10,
-      "pageTo": 13
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|3",
-      "title": "Concept 3 Expressions rationnelles",
-      "printedPage": 14,
-      "pageTo": 20
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|4",
-      "title": "Concept 4 Identités et démonstrations",
-      "printedPage": 21,
-      "pageTo": 30
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|5",
-      "title": "Concept 5 Inégalités",
-      "printedPage": 31,
-      "pageTo": 39
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|6",
-      "title": "Chapitre 2 - Suites",
-      "printedPage": 40,
-      "pageTo": 40
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|7",
-      "title": "Concept 1 Suites arithmétiques",
-      "printedPage": 40,
-      "pageTo": 56
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|8",
-      "title": "Concept 2 Suites géométriques",
-      "printedPage": 57,
-      "pageTo": 67
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|9",
-      "title": "Concept 3 Sommation",
-      "printedPage": 68,
-      "pageTo": 84
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|10",
-      "title": "Concept 4 Suites avancées",
-      "printedPage": 85,
-      "pageTo": 90
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|11",
-      "title": "Concept 5 Relations de récurrence et raisonnement par récurrence",
-      "printedPage": 91,
-      "pageTo": 105
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|12",
-      "title": "Chapitre 3 - Nombres complexes et équations",
-      "printedPage": 106,
-      "pageTo": 106
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|13",
-      "title": "Concept 1 Forme algébrique d'un nombre complexe",
-      "printedPage": 106,
-      "pageTo": 114
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|14",
-      "title": "Concept 2 Équations du second degré",
-      "printedPage": 115,
-      "pageTo": 131
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|15",
-      "title": "Concept 3 Théorèmes sur les polynômes",
-      "printedPage": 132,
-      "pageTo": 141
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|16",
-      "title": "Concept 4 Équations de degré supérieur",
-      "printedPage": 142,
-      "pageTo": 149
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|17",
-      "title": "Chapitre 4 - Géométrie et équations",
-      "printedPage": 150,
-      "pageTo": 150
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|18",
-      "title": "Concept 1 Bases de la géométrie analytique",
-      "printedPage": 150,
-      "pageTo": 161
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|19",
-      "title": "Concept 2 Triangles et droites",
-      "printedPage": 162,
-      "pageTo": 179
-    },
-    {
-      "lessonId": "b|sec-2|math|fr|20",
-      "title": "Concept 3 Cercles",
-      "printedPage": 180,
-      "pageTo": 180
-    }
-  ],
-  "sourceNoteAr": "أسئلة منقولة من تمارين «EXERCICES» المطبوعة في نهاية كل درس من كتاب الرياضيات (الصف الثاني الثانوي، النسخة الفرنسية)؛ والكتاب لا يطبع مفتاحًا للإجابات فكل إجابة محسوبة ومُتحقَّق منها بطريقتين. أما الأسئلة المولّدة (authored) فهي مراجعة قصيرة لصفحات عنوان الفصول الأربعة التي لا تحتوي تمارين مطبوعة، مبنية على قواعد الفصل نفسه.",
-  "sourceNoteEn": "Printed end-of-lesson EXERCICES transcribed from the Egyptian grade-2 secondary mathematics book (French version); the book prints no answer key, so every answer was computed and checked two ways. Authored items are short chapter-reviews for the four chapter title pages, which carry no printed exercises; they use only that chapter's own rules."
+ "bookKey": "b|sec-2|math|fr",
+ "generated": true,
+ "questions": [
+  {
+   "id": "b|sec-2|math|fr|0#1",
+   "lessonId": "b|sec-2|math|fr|0",
+   "format": "open",
+   "prompt": "Quel est le terme de rang k + 1 dans le développement de (a + b)n ?",
+   "answer": "C(n, k) × an−k × bk.",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|0#2",
+   "lessonId": "b|sec-2|math|fr|0",
+   "format": "open",
+   "prompt": "Dans le développement de (a + b + c)n, comment s'écrit le terme contenant apbᑫcr ?",
+   "answer": "[n!/(p! q! r!)] × apbᑫcr, avec p + q + r = n.",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|0#3",
+   "lessonId": "b|sec-2|math|fr|0",
+   "format": "open",
+   "prompt": "Si A = B × Q + R dans une division polynomiale, que peut-on dire du degré de R ?",
+   "answer": "Le degré de R est strictement inférieur au degré de B (ou R est nul).",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|0#4",
+   "lessonId": "b|sec-2|math|fr|0",
+   "format": "open",
+   "prompt": "Pour démontrer une inégalité du type MG ≥ MD, quelle méthode suit-on ?",
+   "answer": "On calcule la différence MG − MD et on montre qu'elle est supérieure ou égale à 0.",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|0#5",
+   "lessonId": "b|sec-2|math|fr|0",
+   "format": "open",
+   "prompt": "Comment démontre-t-on une inégalité valable pour tous les réels ?",
+   "answer": "On complète le carré pour obtenir une expression de la forme X2 ou X2 + Y2, qui est toujours positive, en précisant le cas d'égalité.",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|1#1",
+   "lessonId": "b|sec-2|math|fr|1",
+   "format": "open",
+   "prompt": "Déterminez le coefficient du terme indiqué dans le développement de (a) (2x − y)8, terme en x4y4.",
+   "answer": "1120",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|1#2",
+   "lessonId": "b|sec-2|math|fr|1",
+   "format": "open",
+   "prompt": "Déterminez le coefficient du terme indiqué dans le développement de (b) (3a + b)4, terme en ab3.",
+   "answer": "12",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|1#3",
+   "lessonId": "b|sec-2|math|fr|1",
+   "format": "open",
+   "prompt": "Déterminez le coefficient du terme indiqué dans le développement de (c) (x − 4y)5, terme en x3y2.",
+   "answer": "160",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|1#4",
+   "lessonId": "b|sec-2|math|fr|1",
+   "format": "open",
+   "prompt": "Déterminez le coefficient du terme indiqué dans le développement de (d) (3x + 1)5, terme en x4.",
+   "answer": "405",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|1#5",
+   "lessonId": "b|sec-2|math|fr|1",
+   "format": "open",
+   "prompt": "Déterminez le coefficient du terme indiqué dans le développement de (e) (2a − 3)4, terme en a.",
+   "answer": "−216",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|1#6",
+   "lessonId": "b|sec-2|math|fr|1",
+   "format": "open",
+   "prompt": "Déterminez le coefficient du terme indiqué dans le développement de (f) (3x + 2)5, terme en x3.",
+   "answer": "1080",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|1#7",
+   "lessonId": "b|sec-2|math|fr|1",
+   "format": "open",
+   "prompt": "Déterminez le coefficient du terme indiqué dans le développement de (g) (2x2 − 1)6, terme en x6.",
+   "answer": "−160",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|1#8",
+   "lessonId": "b|sec-2|math|fr|1",
+   "format": "open",
+   "prompt": "Déterminez le coefficient du terme indiqué dans le développement de (h) (3x2 − 1)5, terme en x4.",
+   "answer": "−90",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|1#9",
+   "lessonId": "b|sec-2|math|fr|1",
+   "format": "open",
+   "prompt": "Déterminez le coefficient du terme indiqué dans le développement de (i) (3x2 + 2)6, terme en x6.",
+   "answer": "4320",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|1#10",
+   "lessonId": "b|sec-2|math|fr|1",
+   "format": "open",
+   "prompt": "Développez l'expression (x + 1)4.",
+   "answer": "x4 + 4x3 + 6x2 + 4x + 1",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|1#11",
+   "lessonId": "b|sec-2|math|fr|1",
+   "format": "open",
+   "prompt": "Développez l'expression (a + b)4.",
+   "answer": "a4 + 4a3b + 6a2b2 + 4ab3 + b4",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|1#12",
+   "lessonId": "b|sec-2|math|fr|1",
+   "format": "open",
+   "prompt": "Développez l'expression (a − 2b)4.",
+   "answer": "a4 − 8a3b + 24a2b2 − 32ab3 + 16b4",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|1#13",
+   "lessonId": "b|sec-2|math|fr|1",
+   "format": "open",
+   "prompt": "Développez l'expression (x − 2)5.",
+   "answer": "x5 − 10x4 + 40x3 − 80x2 + 80x − 32",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|1#14",
+   "lessonId": "b|sec-2|math|fr|1",
+   "format": "open",
+   "prompt": "Développez l'expression (3x + 2y)5.",
+   "answer": "243x5 + 810x4y + 1080x3y2 + 720x2y3 + 240xy4 + 32y5",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|1#15",
+   "lessonId": "b|sec-2|math|fr|1",
+   "format": "open",
+   "prompt": "Développez l'expression (2a2 − 1)5.",
+   "answer": "32a10 − 80a8 + 80a6 − 40a4 + 10a2 − 1",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|1#16",
+   "lessonId": "b|sec-2|math|fr|1",
+   "format": "open",
+   "prompt": "Développez l'expression (x − 3)6.",
+   "answer": "x6 − 18x5 + 135x4 − 540x3 + 1215x2 − 1458x + 729",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|1#17",
+   "lessonId": "b|sec-2|math|fr|1",
+   "format": "open",
+   "prompt": "Développez l'expression (2x − 3y)6.",
+   "answer": "64x6 − 576x5y + 2160x4y2 − 4320x3y3 + 4860x2y4 − 2916xy5 + 729y6",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|1#18",
+   "lessonId": "b|sec-2|math|fr|1",
+   "format": "open",
+   "prompt": "Si (1 + x)5 = a + bx + cx2 + dx3 + ex4 + fx5, déterminez la valeur numérique de a + b + c + d + e + f.",
+   "answer": "32 (c'est (1 + 1)5 = 25, obtenu aussi en ajoutant les coefficients 1 + 5 + 10 + 10 + 5 + 1).",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|2#1",
+   "lessonId": "b|sec-2|math|fr|2",
+   "format": "open",
+   "prompt": "Déterminez le quotient et le reste de la division de A = x2 − 5x + 1 par B = x − 2.",
+   "answer": "Q = x − 3, R = −5",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|2#2",
+   "lessonId": "b|sec-2|math|fr|2",
+   "format": "open",
+   "prompt": "Déterminez le quotient et le reste de la division de A = x3 − 4x + 1 par B = x − 3.",
+   "answer": "Q = x2 + 3x + 5, R = 16",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|2#3",
+   "lessonId": "b|sec-2|math|fr|2",
+   "format": "open",
+   "prompt": "Déterminez le quotient et le reste de la division de A = 2x3 − 3x2 + 3x + 4 par B = x2 − 2x + 3.",
+   "answer": "Q = 2x + 1, R = −x + 1",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|2#4",
+   "lessonId": "b|sec-2|math|fr|2",
+   "format": "open",
+   "prompt": "Déterminez le quotient et le reste de la division de A = 6x3 − 8x2 + 5 par B = 2x2 − 2x − 5.",
+   "answer": "Q = 3x − 1, R = 13x",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|2#5",
+   "lessonId": "b|sec-2|math|fr|2",
+   "format": "open",
+   "prompt": "Déterminez le quotient et le reste de la division de A = x3 − 7x + 6 par B = x2 + 2x − 3.",
+   "answer": "Q = x − 2, R = 0",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|2#6",
+   "lessonId": "b|sec-2|math|fr|2",
+   "format": "open",
+   "prompt": "Déterminez le quotient et le reste de la division de A = 3x4 − 5x3 + x − 1 par B = −x2 + 3x + 2.",
+   "answer": "Q = −3x2 − 4x − 18, R = 63x + 35",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|2#7",
+   "lessonId": "b|sec-2|math|fr|2",
+   "format": "open",
+   "prompt": "Déterminez le quotient et le reste de la division de A = 4x2 − 5ax − 6a2 par B = x − 2a.",
+   "answer": "Q = 4x + 3a, R = 0",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|2#8",
+   "lessonId": "b|sec-2|math|fr|2",
+   "format": "open",
+   "prompt": "Déterminez le quotient et le reste de la division de A = x3 + ax2 + a2x − a3 par B = x + 2a.",
+   "answer": "Q = x2 − ax + 3a2, R = −7a3",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|2#9",
+   "lessonId": "b|sec-2|math|fr|2",
+   "format": "open",
+   "prompt": "Déterminez le quotient et le reste de la division de A = x3 − 2ax2 + 3a3 par B = x + a.",
+   "answer": "Q = x2 − 3ax + 3a2, R = 0",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|2#10",
+   "lessonId": "b|sec-2|math|fr|2",
+   "format": "open",
+   "prompt": "Déterminez le quotient et le reste de la division de A = x3 + 3x2y − 2y3 par B = x + y.",
+   "answer": "Q = x2 + 2xy − 2y2, R = 0",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|2#11",
+   "lessonId": "b|sec-2|math|fr|2",
+   "format": "open",
+   "prompt": "Une boîte en forme de pavé droit a pour volume V = 4x3 + 4x2 − 9x − 9 et pour aire de base 2x2 − x − 3. Exprimez sa hauteur h en fonction de x.",
+   "answer": "h = V ÷ (aire de base) = (4x3 + 4x2 − 9x − 9) ÷ (2x2 − x − 3) = 2x + 3.",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|3#1",
+   "lessonId": "b|sec-2|math|fr|3",
+   "format": "open",
+   "prompt": "Simplifiez l'expression rationnelle 6a2bc2 / (8ab4c2), en précisant les valeurs interdites de l'expression originale.",
+   "answer": "3a / (4b3) ; valeurs interdites a ≠ 0, b ≠ 0, c ≠ 0.",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|3#2",
+   "lessonId": "b|sec-2|math|fr|3",
+   "format": "open",
+   "prompt": "Simplifiez l'expression rationnelle 2a2b / (8a3b3), en précisant les valeurs interdites de l'expression originale.",
+   "answer": "1 / (4ab2) ; valeurs interdites a ≠ 0, b ≠ 0.",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|3#3",
+   "lessonId": "b|sec-2|math|fr|3",
+   "format": "open",
+   "prompt": "Simplifiez l'expression rationnelle (x2 + 3x) / (x2 − 9), en précisant les valeurs interdites de l'expression originale.",
+   "answer": "x / (x − 3) ; valeurs interdites x ≠ 3 et x ≠ −3.",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|3#4",
+   "lessonId": "b|sec-2|math|fr|3",
+   "format": "open",
+   "prompt": "Simplifiez l'expression rationnelle (x2 + x − 2) / (x2 − 5x + 4), en précisant les valeurs interdites de l'expression originale.",
+   "answer": "(x + 2) / (x − 4) ; valeurs interdites x ≠ 1 et x ≠ 4.",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|3#5",
+   "lessonId": "b|sec-2|math|fr|3",
+   "format": "open",
+   "prompt": "Simplifiez l'expression rationnelle (2x2 − 4xy + 2y2) / (x3 + 3x2y − 4xy2), en précisant les valeurs interdites de l'expression originale.",
+   "answer": "2(x − y) / [x(x + 4y)] ; valeurs interdites x ≠ 0, x ≠ y, x ≠ −4y.",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|3#6",
+   "lessonId": "b|sec-2|math|fr|3",
+   "format": "open",
+   "prompt": "Simplifiez l'expression rationnelle (x3 − 1) / (x2 + 2x − 3), en précisant les valeurs interdites de l'expression originale.",
+   "answer": "(x2 + x + 1) / (x + 3) ; valeurs interdites x ≠ 1 et x ≠ −3.",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|3#7",
+   "lessonId": "b|sec-2|math|fr|3",
+   "format": "open",
+   "prompt": "Calculez et simplifiez : [3c/(a3b2)] × [a4b2/(9c3)].",
+   "answer": "a / (3c2)",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|3#8",
+   "lessonId": "b|sec-2|math|fr|3",
+   "format": "open",
+   "prompt": "Calculez et simplifiez : [5a2/(6bc3)] × [3b3/(10a4)].",
+   "answer": "b2 / (4a2c3)",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|3#9",
+   "lessonId": "b|sec-2|math|fr|3",
+   "format": "open",
+   "prompt": "Calculez et simplifiez : [3ab/(2xy)] ÷ [9a2b3/(8x3y2)].",
+   "answer": "4x2y / (3ab2)",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|3#10",
+   "lessonId": "b|sec-2|math|fr|3",
+   "format": "open",
+   "prompt": "Calculez et simplifiez : [(x2 − 4)/(x + 1)] × [(x2 + x)/(x2 − 2x − 8)].",
+   "answer": "x(x − 2) / (x − 4)",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|3#11",
+   "lessonId": "b|sec-2|math|fr|3",
+   "format": "open",
+   "prompt": "Calculez et simplifiez : [(x2 − 2x)/(x2 − 9)] × [(x2 + x − 12)/(x2 − 7x + 10)].",
+   "answer": "x(x + 4) / [(x + 3)(x − 5)]",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|3#12",
+   "lessonId": "b|sec-2|math|fr|3",
+   "format": "open",
+   "prompt": "Calculez et simplifiez : [(2x2 + x − 6)/(x2 + x − 6)] × [(3x2 − 5x − 2)/(x2 + 6x + 8)].",
+   "answer": "(2x − 3)(3x + 1) / [(x + 3)(x + 4)]",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|3#13",
+   "lessonId": "b|sec-2|math|fr|3",
+   "format": "open",
+   "prompt": "Calculez et simplifiez : [(x2 − 2x − 3)/(2x2 − x − 10)] ÷ [(x2 − 6x + 9)/(x2 + x − 2)].",
+   "answer": "(x2 − 1) / [(2x − 5)(x − 3)]",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|3#14",
+   "lessonId": "b|sec-2|math|fr|3",
+   "format": "open",
+   "prompt": "Calculez et simplifiez : [(2x2 + 3x − 2)/(x2 − 3x − 10)] ÷ [(6x − 3)/(x2 − 2x − 15)].",
+   "answer": "(x + 3) / 3",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|3#15",
+   "lessonId": "b|sec-2|math|fr|3",
+   "format": "open",
+   "prompt": "Calculez et simplifiez : [(x2 − 2xy + y2)/(x2 − y2)] ÷ [(x − y)/(x2 + xy)].",
+   "answer": "x",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|3#16",
+   "lessonId": "b|sec-2|math|fr|3",
+   "format": "open",
+   "prompt": "Pour x = 123, calculez [(x2 − x − 6)/(x3 + 8)] × [(x2 − 2x + 4)/(x2 − 6x + 9)] ÷ [(x5 − 1)/(2x − 6)].",
+   "answer": "Après simplification le produit vaut 2/(x5 − 1) ; pour x = 123 cela donne 2/(1235 − 1) = 1/14 076 528 421.",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|4#1",
+   "lessonId": "b|sec-2|math|fr|4",
+   "format": "open",
+   "prompt": "Déterminez les constantes pour que l'égalité a(x + 1) − b(x + 5) = 8x soit une identité en x.",
+   "answer": "a = 10, b = 2",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|4#2",
+   "lessonId": "b|sec-2|math|fr|4",
+   "format": "open",
+   "prompt": "Déterminez les constantes pour que l'égalité (x + a)(b + 3) = 4x + 12 soit une identité en x.",
+   "answer": "a = 3, b = 1",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|4#3",
+   "lessonId": "b|sec-2|math|fr|4",
+   "format": "open",
+   "prompt": "Déterminez les constantes pour que l'égalité 2x2 + 5x + 4 = (x + 1)(ax + b) + c soit une identité en x.",
+   "answer": "a = 2, b = 3, c = 1",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|4#4",
+   "lessonId": "b|sec-2|math|fr|4",
+   "format": "open",
+   "prompt": "Déterminez les constantes pour que l'égalité (ax + b)(x + 1) = 4x2 + cx + 1 soit une identité en x.",
+   "answer": "a = 4, b = 1, c = 5",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|4#5",
+   "lessonId": "b|sec-2|math|fr|4",
+   "format": "open",
+   "prompt": "Déterminez les constantes pour que l'égalité 2x2 − 7x + 8 = (x − 3)(ax + b) + c soit une identité en x.",
+   "answer": "a = 2, b = −1, c = 5",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|4#6",
+   "lessonId": "b|sec-2|math|fr|4",
+   "format": "open",
+   "prompt": "Déterminez les constantes pour que l'égalité a/(x − 1) + b/(x − 5) = (5x − 1)/((x − 1)(x − 5)) soit une identité en x.",
+   "answer": "a = −1, b = 6",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|4#7",
+   "lessonId": "b|sec-2|math|fr|4",
+   "format": "open",
+   "prompt": "Déterminez les constantes pour que l'égalité (x + 8)/((x − 2)(x + 3)) = a/(x − 2) + b/(x + 3) soit une identité en x.",
+   "answer": "a = 2, b = −1",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|4#8",
+   "lessonId": "b|sec-2|math|fr|4",
+   "format": "open",
+   "prompt": "Déterminez les constantes pour que l'égalité (3x − 8)/(3x2 + 5x − 2) = a/(x + 2) + b/(3x − 1) soit une identité en x.",
+   "answer": "a = 2, b = −3",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|4#9",
+   "lessonId": "b|sec-2|math|fr|4",
+   "format": "open",
+   "prompt": "Décomposez f(t) = (22t + 15)/(8t2 + 10t + 3) sous la forme a/(2t + 1) + b/(4t + 3), puis déterminez a et b.",
+   "answer": "a = 4, b = 3 (car 4(4t + 3) + 3(2t + 1) = 22t + 15).",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|5#1",
+   "lessonId": "b|sec-2|math|fr|5",
+   "format": "open",
+   "prompt": "Si x > y, démontrez que 3x − 4y > 2x − 3y.",
+   "answer": "(3x − 4y) − (2x − 3y) = x − y, et x − y > 0 puisque x > y, donc 3x − 4y > 2x − 3y.",
+   "generated": true,
+   "sourcePage": 32,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|5#2",
+   "lessonId": "b|sec-2|math|fr|5",
+   "format": "open",
+   "prompt": "Si a > c et b > d, démontrez que ab + cd > ad + bc.",
+   "answer": "ab + cd − ad − bc = a(b − d) − c(b − d) = (a − c)(b − d) > 0 car a > c et b > d.",
+   "generated": true,
+   "sourcePage": 32,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|5#3",
+   "lessonId": "b|sec-2|math|fr|5",
+   "format": "open",
+   "prompt": "Si a > 1 et b > 1, démontrez que ab + 1 > a + b.",
+   "answer": "ab + 1 − a − b = (a − 1)(b − 1) > 0 car a − 1 > 0 et b − 1 > 0.",
+   "generated": true,
+   "sourcePage": 32,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|5#4",
+   "lessonId": "b|sec-2|math|fr|5",
+   "format": "open",
+   "prompt": "Si a > b > x > y, démontrez que ax + by > ay + bx.",
+   "answer": "ax + by − ay − bx = a(x − y) − b(x − y) = (a − b)(x − y) > 0 car a > b et x > y.",
+   "generated": true,
+   "sourcePage": 32,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|5#5",
+   "lessonId": "b|sec-2|math|fr|5",
+   "format": "open",
+   "prompt": "Si a > b > c > 0 et x > y > z > 0, démontrez que ax + by + cz > ay + bz + cx.",
+   "answer": "ax + by + cz − (ay + bz + cx) = a(x − y) + b(y − z) − c(x − z). Comme a > c et x − y > 0, a(x − y) > c(x − y) ; comme b > c et y − z > 0, b(y − z) > c(y − z). En additionnant : a(x − y) + b(y − z) > c(x − z), donc la différence est strictement positive.",
+   "generated": true,
+   "sourcePage": 32,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|6#1",
+   "lessonId": "b|sec-2|math|fr|6",
+   "format": "open",
+   "prompt": "Quel est le terme général d'une suite arithmétique de premier terme a et de raison r ?",
+   "answer": "an = a + (n − 1)r.",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|6#2",
+   "lessonId": "b|sec-2|math|fr|6",
+   "format": "open",
+   "prompt": "Quel est le terme général d'une suite géométrique de premier terme a et de raison q ?",
+   "answer": "an = a × qn−1.",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|6#3",
+   "lessonId": "b|sec-2|math|fr|6",
+   "format": "open",
+   "prompt": "Quelle est la somme des n premiers termes d'une suite arithmétique ?",
+   "answer": "S = n(a1 + an)/2.",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|6#4",
+   "lessonId": "b|sec-2|math|fr|6",
+   "format": "open",
+   "prompt": "Quelle est la somme des n premiers termes d'une suite géométrique de raison q ≠ 1 ?",
+   "answer": "S = a1(1 − qn)/(1 − q).",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|6#5",
+   "lessonId": "b|sec-2|math|fr|6",
+   "format": "open",
+   "prompt": "Que vaut ∑(k=1→n) k ?",
+   "answer": "n(n + 1)/2.",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#1",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Déterminez les trois premiers termes de la suite de terme général an = 5n − 8.",
+   "answer": "−3 ; 2 ; 7",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#2",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Déterminez les trois premiers termes de la suite de terme général an = −3n + 1.",
+   "answer": "−2 ; −5 ; −8",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#3",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Déterminez les trois premiers termes de la suite de terme général an = −2n − 4.",
+   "answer": "−6 ; −8 ; −10",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#5",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Déterminez les trois premiers termes de la suite de terme général an = (−3)n.",
+   "answer": "−3 ; 9 ; −27",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#6",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Déterminez les trois premiers termes de la suite de terme général an = 3 × (−2)n.",
+   "answer": "−6 ; 12 ; −24",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#7",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Déterminez les trois premiers termes de la suite de terme général an = n2 − 1.",
+   "answer": "0 ; 3 ; 8",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#8",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Déterminez les trois premiers termes de la suite de terme général an = n2 + n + 1.",
+   "answer": "3 ; 7 ; 13",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#9",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Déterminez les trois premiers termes de la suite de terme général an = n2 + 2n + 4.",
+   "answer": "7 ; 12 ; 19",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#10",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Déterminez les trois premiers termes de la suite de terme général an = 1/(3n − 2).",
+   "answer": "1 ; 1/4 ; 1/7",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#11",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Déterminez les trois premiers termes de la suite de terme général an = 2n/(n + 3).",
+   "answer": "1/2 ; 4/5 ; 1",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#12",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Déterminez les trois premiers termes de la suite de terme général an = (n + 1)/(2n − 1).",
+   "answer": "2 ; 1 ; 4/5",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#13",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Déduisez le terme général de la suite : 0, 2, 4, 6, 8, ...",
+   "answer": "an = 2n − 2 (ou 2(n − 1))",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#14",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Déduisez le terme général de la suite : 1, 4, 9, 16, 25, ...",
+   "answer": "an = n2",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#15",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Déduisez le terme général de la suite : 0, 3, 6, 9, 12, ...",
+   "answer": "an = 3(n − 1)",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#16",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Déduisez le terme général de la suite : −5, 10, −15, 20, −25, ...",
+   "answer": "an = (−1)n × 5n",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#17",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Déduisez le terme général de la suite : 1, −1/3, 1/5, −1/7, 1/9, ...",
+   "answer": "an = (−1)n+1/(2n − 1)",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#18",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Déduisez le terme général de la suite : −1, 4, −7, 10, −13, ...",
+   "answer": "an = (−1)n(3n − 2)",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#19",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Déduisez le terme général de la suite : 72, 82, 92, 102, 112, ...",
+   "answer": "an = (n + 6)2",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#20",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Déduisez le terme général de la suite : 4, 9, 14, 19, 24, ...",
+   "answer": "an = 5n − 1",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#21",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Déduisez le terme général de la suite : 6, 13, 20, 27, 34, ...",
+   "answer": "an = 7n − 1",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#22",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Déduisez le terme général de la suite : 1/2, 2/3, 3/4, 4/5, 5/6, ...",
+   "answer": "an = n/(n + 1)",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#23",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Déduisez le terme général de la suite : 1×3, 2×9, 3×27, 4×81, 5×243, ...",
+   "answer": "an = n × 3n",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|7#24",
+   "lessonId": "b|sec-2|math|fr|7",
+   "format": "open",
+   "prompt": "Pour la suite 1/(1×2), 1/(2×3), 1/(3×4), 1/(4×5), 1/(5×6), ... déduisez son terme général puis déterminez son 20e terme.",
+   "answer": "an = 1/[n(n + 1)] ; le 20e terme vaut 1/(20 × 21) = 1/420.",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|8#1",
+   "lessonId": "b|sec-2|math|fr|8",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite géométrique (an) dont le premier terme est 5 et la raison est 2.",
+   "answer": "an = 5 × 2n−1",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|8#2",
+   "lessonId": "b|sec-2|math|fr|8",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite géométrique (an) dont le premier terme est 2 et la raison est 5.",
+   "answer": "an = 2 × 5n−1",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|8#3",
+   "lessonId": "b|sec-2|math|fr|8",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite géométrique (an) dont le premier terme est 7 et la raison est 4.",
+   "answer": "an = 7 × 4n−1",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|8#4",
+   "lessonId": "b|sec-2|math|fr|8",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite géométrique (an) dont le premier terme est 2 et la raison est −3.",
+   "answer": "an = 2 × (−3)n−1",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|8#5",
+   "lessonId": "b|sec-2|math|fr|8",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite géométrique (an) dont le premier terme est 3 et la raison est −5.",
+   "answer": "an = 3 × (−5)n−1",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|8#6",
+   "lessonId": "b|sec-2|math|fr|8",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite géométrique (an) dont le premier terme est 4 et la raison est −2.",
+   "answer": "an = 4 × (−2)n−1",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|8#7",
+   "lessonId": "b|sec-2|math|fr|8",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite géométrique (an) dont le premier terme est 4 et la raison est 1/3.",
+   "answer": "an = 4 × (1/3)n−1",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|8#8",
+   "lessonId": "b|sec-2|math|fr|8",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite géométrique (an) dont le premier terme est 3 et la raison est −1/2.",
+   "answer": "an = 3 × (−1/2)n−1",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|8#9",
+   "lessonId": "b|sec-2|math|fr|8",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite géométrique (an) dont le premier terme est 6 et la raison est 1/2.",
+   "answer": "an = 6 × (1/2)n−1",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|8#10",
+   "lessonId": "b|sec-2|math|fr|8",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 3, 6, 12, 24, ....",
+   "answer": "an = 3 × 2n−1",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|8#11",
+   "lessonId": "b|sec-2|math|fr|8",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 2, −6, 18, −54, ....",
+   "answer": "an = 2 × (−3)n−1",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|8#12",
+   "lessonId": "b|sec-2|math|fr|8",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 5, −10, 20, −40, ....",
+   "answer": "an = 5 × (−2)n−1",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|8#13",
+   "lessonId": "b|sec-2|math|fr|8",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 48, 24, 12, 6, ....",
+   "answer": "an = 48 × (1/2)n−1",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|8#14",
+   "lessonId": "b|sec-2|math|fr|8",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 1/6, 1/4, 3/8, 9/16, ....",
+   "answer": "an = (1/6) × (3/2)n−1",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|8#15",
+   "lessonId": "b|sec-2|math|fr|8",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 8, 16√2, 64, 128√2, ....",
+   "answer": "an = 8 × (2√2)n−1",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|8#16",
+   "lessonId": "b|sec-2|math|fr|8",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 3, −15/2, 75/4, −375/8, ....",
+   "answer": "an = 3 × (−5/2)n−1",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|8#17",
+   "lessonId": "b|sec-2|math|fr|8",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 9, −3√3, 3, −√3, ....",
+   "answer": "an = 9 × (−1/√3)n−1",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|8#18",
+   "lessonId": "b|sec-2|math|fr|8",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 5, −10/3, 20/9, −40/27, ....",
+   "answer": "an = 5 × (−2/3)n−1",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|8#19",
+   "lessonId": "b|sec-2|math|fr|8",
+   "format": "open",
+   "prompt": "La suite A, −3, 9, B, ... est géométrique. Déterminez la raison, A et B.",
+   "answer": "r = −3 ; A = 1 ; B = −27.",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|8#20",
+   "lessonId": "b|sec-2|math|fr|8",
+   "format": "open",
+   "prompt": "La suite 1/9, A, 1, B, ... est géométrique. Déterminez la raison, A et B.",
+   "answer": "r = 3 donne A = 1/3 et B = 3 ; r = −3 donne A = −1/3 et B = −3.",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|8#21",
+   "lessonId": "b|sec-2|math|fr|8",
+   "format": "open",
+   "prompt": "La suite A, −1/4, 1/4, B, ... est géométrique. Déterminez la raison, A et B.",
+   "answer": "r = −1 ; A = 1/4 ; B = −1/4.",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#1",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Écrivez la somme ∑(k=1→5) 3k sous forme d'une somme de termes sans utiliser Σ.",
+   "answer": "3 + 6 + 9 + 12 + 15",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#2",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Écrivez la somme ∑(k=1→4) (4k − 2) sous forme d'une somme de termes sans utiliser Σ.",
+   "answer": "2 + 6 + 10 + 14",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#3",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Écrivez la somme ∑(k=1→5) (2k − 3) sous forme d'une somme de termes sans utiliser Σ.",
+   "answer": "−1 + 1 + 3 + 5 + 7",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#4",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Écrivez la somme ∑(k=1→4) k2 sous forme d'une somme de termes sans utiliser Σ.",
+   "answer": "1 + 4 + 9 + 16",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#5",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Écrivez la somme ∑(k=1→4) (k2 − 2k) sous forme d'une somme de termes sans utiliser Σ.",
+   "answer": "−1 + 0 + 3 + 8",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#6",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Écrivez la somme ∑(k=1→3) (2k2 + 3) sous forme d'une somme de termes sans utiliser Σ.",
+   "answer": "5 + 11 + 21",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#7",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Écrivez la somme ∑(k=1→3) 3^k sous forme d'une somme de termes sans utiliser Σ.",
+   "answer": "3 + 9 + 27",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#8",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Écrivez la somme ∑(k=1→4) (2k − 3) sous forme d'une somme de termes sans utiliser Σ.",
+   "answer": "−1 + 1 + 3 + 5",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#9",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Écrivez la somme ∑(k=1→3) (5k + 3) sous forme d'une somme de termes sans utiliser Σ.",
+   "answer": "8 + 13 + 18",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#10",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Écrivez la somme ∑(k=1→4) 5 sous forme d'une somme de termes sans utiliser Σ.",
+   "answer": "5 + 5 + 5 + 5",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#11",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Écrivez la somme ∑(k=1→5) 4 sous forme d'une somme de termes sans utiliser Σ.",
+   "answer": "4 + 4 + 4 + 4 + 4",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#12",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Écrivez la somme ∑(k=1→3) 3 sous forme d'une somme de termes sans utiliser Σ.",
+   "answer": "3 + 3 + 3",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#13",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Exprimez 1 + 3 + 5 + ... + (2n − 1) en utilisant la notation de sommation Σ.",
+   "answer": "∑(k=1→n) (2k − 1)",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#14",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Exprimez 1 + 2 + 4 + 8 + ... + 2n−1 en utilisant la notation de sommation Σ.",
+   "answer": "∑(k=1→n) 2k−1",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#15",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Exprimez la somme du 1er au n-ième terme de la suite an = 7n − 1 en utilisant la notation de sommation Σ.",
+   "answer": "∑(k=1→n) (7k − 1)",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#16",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Exprimez la somme du 1er au n-ième terme de la suite an = 4n + 5 en utilisant la notation de sommation Σ.",
+   "answer": "∑(k=1→n) (4k + 5)",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#17",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Exprimez la somme du 1er au n-ième terme de la suite an = 3n − 2 en utilisant la notation de sommation Σ.",
+   "answer": "∑(k=1→n) (3k − 2)",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#18",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Exprimez 72 + 82 + 92 + ... + 212 en utilisant la notation de sommation Σ.",
+   "answer": "∑(k=7→21) k2",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#19",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Exprimez 122 + 132 + 142 + ... + 182 en utilisant la notation de sommation Σ.",
+   "answer": "∑(k=12→18) k2",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#20",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Exprimez 102 + 112 + 122 + ... + 202 en utilisant la notation de sommation Σ.",
+   "answer": "∑(k=10→20) k2",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#21",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Exprimez 8 + 16 + 24 + ... + 56 en utilisant la notation de sommation Σ.",
+   "answer": "∑(k=1→7) 8k",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#22",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Exprimez 7 + 13 + 19 + ... + 73 en utilisant la notation de sommation Σ.",
+   "answer": "∑(k=1→12) (6k + 1)",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|9#23",
+   "lessonId": "b|sec-2|math|fr|9",
+   "format": "open",
+   "prompt": "Exprimez 4 + 9 + 14 + ... + 119 en utilisant la notation de sommation Σ.",
+   "answer": "∑(k=1→24) (5k − 1)",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|10#1",
+   "lessonId": "b|sec-2|math|fr|10",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite 1, 2, 5, 14, 41, 122, ...",
+   "answer": "Les différences forment la suite géométrique 1, 3, 9, 27, 81 (raison 3) ; d'où an = 1 + ∑(k=1→n−1) 3k−1 = (3n−1 + 1)/2.",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|10#2",
+   "lessonId": "b|sec-2|math|fr|10",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite 5, 8, 9, 8, 5, 0, ...",
+   "answer": "Les différences forment la suite arithmétique 3, 1, −1, −3, −5 (raison −2) ; d'où an = 5 + ∑(k=1→n−1) (5 − 2k) = 6n − n2.",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|10#3",
+   "lessonId": "b|sec-2|math|fr|10",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite 2, 3, 1, 5, −3, 13, ...",
+   "answer": "Les différences forment la suite géométrique 1, −2, 4, −8, 16 (raison −2) ; d'où an = 2 + ∑(k=1→n−1) (−2)k−1 = 2 + [1 − (−2)n−1]/3.",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|10#4",
+   "lessonId": "b|sec-2|math|fr|10",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite 1, 6, 15, 28, 45, 66, ...",
+   "answer": "Les différences forment la suite arithmétique 5, 9, 13, 17, 21 (raison 4) ; d'où an = 1 + ∑(k=1→n−1) (4k + 1) = 2n2 − n.",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|11#1",
+   "lessonId": "b|sec-2|math|fr|11",
+   "format": "open",
+   "prompt": "Trouvez du 2e au 4e terme de la suite (an) définie par a1 = 1 et an+1 = −2an + 5.",
+   "answer": "a2 = 3 ; a3 = −1 ; a4 = 7",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|11#2",
+   "lessonId": "b|sec-2|math|fr|11",
+   "format": "open",
+   "prompt": "Trouvez du 2e au 4e terme de la suite (an) définie par a1 = −6 et an+1 = an + n2 − 2n.",
+   "answer": "a2 = −7 ; a3 = −7 ; a4 = −4",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|11#3",
+   "lessonId": "b|sec-2|math|fr|11",
+   "format": "open",
+   "prompt": "Trouvez du 2e au 4e terme de la suite (an) définie par a1 = 3 et an+1 = 3an − n.",
+   "answer": "a2 = 8 ; a3 = 22 ; a4 = 63",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|11#4",
+   "lessonId": "b|sec-2|math|fr|11",
+   "format": "open",
+   "prompt": "Trouvez du 2e au 4e terme de la suite (an) définie par a1 = −2 et an+1 = an − n.",
+   "answer": "a2 = −3 ; a3 = −5 ; a4 = −8",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|11#5",
+   "lessonId": "b|sec-2|math|fr|11",
+   "format": "open",
+   "prompt": "Trouvez du 2e au 4e terme de la suite (an) définie par a1 = 2 et an+1 = an + 2n.",
+   "answer": "a2 = 4 ; a3 = 8 ; a4 = 14",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|11#6",
+   "lessonId": "b|sec-2|math|fr|11",
+   "format": "open",
+   "prompt": "Trouvez du 2e au 4e terme de la suite (an) définie par a1 = −2 et an+1 = an + 3n.",
+   "answer": "a2 = 1 ; a3 = 7 ; a4 = 16",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|11#7",
+   "lessonId": "b|sec-2|math|fr|11",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite (an) définie par a1 = 1 et an+1 = an + 6.",
+   "answer": "an = 6n − 5",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|11#8",
+   "lessonId": "b|sec-2|math|fr|11",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite (an) définie par a1 = 3 et an+1 = an − 5.",
+   "answer": "an = 8 − 5n",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|11#9",
+   "lessonId": "b|sec-2|math|fr|11",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite (an) définie par a1 = 4 et an+1 = 3an.",
+   "answer": "an = 4 × 3n−1",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|11#10",
+   "lessonId": "b|sec-2|math|fr|11",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite (an) définie par a1 = 2 et an+1 = −5an.",
+   "answer": "an = 2 × (−5)n−1",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|11#11",
+   "lessonId": "b|sec-2|math|fr|11",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite (an) définie par a1 = −2 et an+1 = an + 3.",
+   "answer": "an = 3n − 5",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|11#12",
+   "lessonId": "b|sec-2|math|fr|11",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite (an) définie par a1 = 4 et an+1 = an − 4.",
+   "answer": "an = 8 − 4n",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|11#13",
+   "lessonId": "b|sec-2|math|fr|11",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite (an) définie par a1 = 1 et an+1 = 4an.",
+   "answer": "an = 4n−1",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|11#14",
+   "lessonId": "b|sec-2|math|fr|11",
+   "format": "open",
+   "prompt": "Trouvez le terme général de la suite (an) définie par a1 = −2 et an+1 = −4an.",
+   "answer": "an = −2 × (−4)n−1",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|12#1",
+   "lessonId": "b|sec-2|math|fr|12",
+   "format": "open",
+   "prompt": "Quelle est la forme algébrique d'un nombre complexe ?",
+   "answer": "z = a + bi, où a et b sont des nombres réels.",
+   "generated": true,
+   "sourcePage": 106,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|12#2",
+   "lessonId": "b|sec-2|math|fr|12",
+   "format": "open",
+   "prompt": "Que vaut i2 ?",
+   "answer": "i2 = −1.",
+   "generated": true,
+   "sourcePage": 106,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|12#3",
+   "lessonId": "b|sec-2|math|fr|12",
+   "format": "open",
+   "prompt": "Quel est le module du nombre complexe z = a + bi ?",
+   "answer": "|z| = √(a2 + b2).",
+   "generated": true,
+   "sourcePage": 106,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|12#4",
+   "lessonId": "b|sec-2|math|fr|12",
+   "format": "open",
+   "prompt": "Quelles sont les solutions de az2 + bz + c = 0 lorsque le discriminant est négatif ?",
+   "answer": "z = (−b ± i√(−Δ))/(2a).",
+   "generated": true,
+   "sourcePage": 106,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|12#5",
+   "lessonId": "b|sec-2|math|fr|12",
+   "format": "open",
+   "prompt": "Théorème du reste : quel est le reste de la division de P(x) par x − a ?",
+   "answer": "Le reste est P(a).",
+   "generated": true,
+   "sourcePage": 106,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|13#1",
+   "lessonId": "b|sec-2|math|fr|13",
+   "format": "open",
+   "prompt": "Indiquez les parties réelle et imaginaire du nombre complexe 2 + 5i.",
+   "answer": "partie réelle 2, partie imaginaire 5",
+   "generated": true,
+   "sourcePage": 108,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|13#2",
+   "lessonId": "b|sec-2|math|fr|13",
+   "format": "open",
+   "prompt": "Indiquez les parties réelle et imaginaire du nombre complexe −25 + 13i.",
+   "answer": "partie réelle −25, partie imaginaire 13",
+   "generated": true,
+   "sourcePage": 108,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|13#3",
+   "lessonId": "b|sec-2|math|fr|13",
+   "format": "open",
+   "prompt": "Indiquez les parties réelle et imaginaire du nombre complexe (2 − √5 i)/3.",
+   "answer": "partie réelle 2/3, partie imaginaire −√5/3",
+   "generated": true,
+   "sourcePage": 108,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|13#4",
+   "lessonId": "b|sec-2|math|fr|13",
+   "format": "open",
+   "prompt": "Indiquez les parties réelle et imaginaire du nombre complexe (7 − √2 i)/2.",
+   "answer": "partie réelle 7/2, partie imaginaire −√2/2",
+   "generated": true,
+   "sourcePage": 108,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|13#5",
+   "lessonId": "b|sec-2|math|fr|13",
+   "format": "open",
+   "prompt": "Indiquez les parties réelle et imaginaire du nombre complexe −1/4.",
+   "answer": "partie réelle −1/4, partie imaginaire 0",
+   "generated": true,
+   "sourcePage": 108,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|13#6",
+   "lessonId": "b|sec-2|math|fr|13",
+   "format": "open",
+   "prompt": "Indiquez les parties réelle et imaginaire du nombre complexe 4.",
+   "answer": "partie réelle 4, partie imaginaire 0",
+   "generated": true,
+   "sourcePage": 108,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|13#7",
+   "lessonId": "b|sec-2|math|fr|13",
+   "format": "open",
+   "prompt": "Indiquez les parties réelle et imaginaire du nombre complexe √3 i.",
+   "answer": "partie réelle 0, partie imaginaire √3",
+   "generated": true,
+   "sourcePage": 108,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|13#8",
+   "lessonId": "b|sec-2|math|fr|13",
+   "format": "open",
+   "prompt": "Indiquez les parties réelle et imaginaire du nombre complexe −i.",
+   "answer": "partie réelle 0, partie imaginaire −1",
+   "generated": true,
+   "sourcePage": 108,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|13#9",
+   "lessonId": "b|sec-2|math|fr|13",
+   "format": "open",
+   "prompt": "Déterminez les nombres réels x et y vérifiant (2x + y) + (3x − y)i = 8 + 7i.",
+   "answer": "x = 3, y = 2",
+   "generated": true,
+   "sourcePage": 108,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|13#10",
+   "lessonId": "b|sec-2|math|fr|13",
+   "format": "open",
+   "prompt": "Déterminez les nombres réels x et y vérifiant (x + 1) − 5i = 4 + (2y + 1)i.",
+   "answer": "x = 3, y = −3",
+   "generated": true,
+   "sourcePage": 108,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|13#11",
+   "lessonId": "b|sec-2|math|fr|13",
+   "format": "open",
+   "prompt": "Déterminez les nombres réels x et y vérifiant (x − 2) + (x + y)i = 0.",
+   "answer": "x = 2, y = −2",
+   "generated": true,
+   "sourcePage": 108,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|13#12",
+   "lessonId": "b|sec-2|math|fr|13",
+   "format": "open",
+   "prompt": "Déterminez les nombres réels x et y vérifiant (3 + 2i)x + (1 − i)y = 7 + 3i.",
+   "answer": "x = 2, y = 1",
+   "generated": true,
+   "sourcePage": 108,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|13#13",
+   "lessonId": "b|sec-2|math|fr|13",
+   "format": "open",
+   "prompt": "Déterminez les nombres réels x et y vérifiant (1 − i)(x + yi) = 2 + i.",
+   "answer": "x = 1/2, y = 3/2",
+   "generated": true,
+   "sourcePage": 108,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|13#14",
+   "lessonId": "b|sec-2|math|fr|13",
+   "format": "open",
+   "prompt": "Déterminez les nombres réels x et y vérifiant (1 + 2i)(x + i) = x(y + i).",
+   "answer": "Le premier membre vaut (x − 2) + (1 + 2x)i et le second xy + xi ; en identifiant : 1 + 2x = x donne x = −1, puis x − 2 = xy donne −3 = −y, donc y = 3.",
+   "generated": true,
+   "sourcePage": 108,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#1",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "open",
+   "prompt": "Résolvez l'équation du second degré x2 + 49 = 0.",
+   "answer": "x = ±7i",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#2",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "open",
+   "prompt": "Résolvez l'équation du second degré 9x2 − 4 = 0.",
+   "answer": "x = ±2/3",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#3",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "open",
+   "prompt": "Résolvez l'équation du second degré (x − 2)2 = 5.",
+   "answer": "x = 2 ± √5",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#4",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "open",
+   "prompt": "Résolvez l'équation du second degré (x + 6)2 = −6.",
+   "answer": "x = −6 ± i√6",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#5",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "open",
+   "prompt": "Résolvez l'équation du second degré 2x2 + 7x = 0.",
+   "answer": "x = 0 ou x = −7/2",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#6",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "open",
+   "prompt": "Résolvez l'équation du second degré 2x2 + 5x − 12 = 0.",
+   "answer": "x = 3/2 ou x = −4",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#7",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "open",
+   "prompt": "Résolvez l'équation du second degré x2 + x + 1 = 0.",
+   "answer": "x = (−1 ± i√3)/2",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#8",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "open",
+   "prompt": "Résolvez l'équation du second degré 3x2 − 5x + 3 = 0.",
+   "answer": "x = (5 ± i√11)/6",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#9",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "open",
+   "prompt": "Résolvez l'équation du second degré x2 − 2√3 x + 5 = 0.",
+   "answer": "x = √3 ± i√2",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#10",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "open",
+   "prompt": "Résolvez l'équation du second degré 3x2 + 2√2 x + 1 = 0.",
+   "answer": "x = (−√2 ± i)/3",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#11",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "open",
+   "prompt": "Résolvez l'équation du second degré x2 − x + 2 = 0.",
+   "answer": "x = (1 ± i√7)/2",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#12",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "open",
+   "prompt": "Résolvez l'équation du second degré (x + 4)2 = −18.",
+   "answer": "x = −4 ± 3i√2",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#13",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "open",
+   "prompt": "Résolvez l'équation du second degré x2 − 12 = 0.",
+   "answer": "x = ±2√3",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#14",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "open",
+   "prompt": "Résolvez l'équation du second degré 3x2 − 4x − 1 = 0.",
+   "answer": "x = (2 ± √7)/3",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#15",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "open",
+   "prompt": "Résolvez l'équation du second degré x2 − 8x + 15 = 0.",
+   "answer": "x = 3 ou x = 5",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#16",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "open",
+   "prompt": "Résolvez l'équation du second degré 4x2 + 3 = 0.",
+   "answer": "x = ±i√3/2",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#17",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "open",
+   "prompt": "Résolvez l'équation du second degré 3x2 − √5 x + 1 = 0.",
+   "answer": "x = (√5 ± i√7)/6",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#18",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "open",
+   "prompt": "Résolvez l'équation du second degré 6x2 − 12x + 15 = 0.",
+   "answer": "x = 1 ± i√6/2",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#19",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "open",
+   "prompt": "Résolvez l'équation du second degré (2x − 3)2 = 7.",
+   "answer": "x = (3 ± √7)/2",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#20",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "open",
+   "prompt": "On étudie les vibrations d'une membrane : R = 3x2 + 2√3 x + 2. Déterminez les valeurs de x qui annulent R, puis expliquez la signification du résultat.",
+   "answer": "Le discriminant vaut Δ = 12 − 24 = −12, donc x = (−2√3 ± 2i√3)/6 = (√3/3)(−1 ± i). Aucune solution réelle : le taux de transfert ne s'annule pour aucune amplitude réelle, l'équilibre n'est pas atteignable dans le modèle réel.",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#1",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "open",
+   "prompt": "Déterminez le reste de la division (x3 + 2x2 − 3x − 4) ÷ (x + 2).",
+   "answer": "P(−2) = 2",
+   "generated": true,
+   "sourcePage": 133,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#2",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "open",
+   "prompt": "Déterminez le reste de la division (3x3 + 2x2 − 5x + 6) ÷ (x − 1).",
+   "answer": "P(1) = 6",
+   "generated": true,
+   "sourcePage": 133,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#3",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "open",
+   "prompt": "Déterminez le reste de la division (6x3 − x2 + x − 2) ÷ (3x − 2).",
+   "answer": "P(2/3) = 0 (le reste est nul, 3x − 2 est un facteur)",
+   "generated": true,
+   "sourcePage": 133,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#4",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "open",
+   "prompt": "Déterminez le reste de la division (4x3 − 2x2 − 4x + 3) ÷ (2x + 1).",
+   "answer": "P(−1/2) = 4",
+   "generated": true,
+   "sourcePage": 133,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#5",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "open",
+   "prompt": "Si le reste de (x3 − x2 + ax − 4) ÷ (x + 1) vaut −2, déterminez a.",
+   "answer": "P(−1) = −6 − a = −2, donc a = −4.",
+   "generated": true,
+   "sourcePage": 133,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#6",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "open",
+   "prompt": "Si le reste de (x3 + 4x2 − 5x + a) ÷ (x + 3) vaut 8, déterminez a.",
+   "answer": "P(−3) = 24 + a = 8, donc a = −16.",
+   "generated": true,
+   "sourcePage": 133,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#7",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "open",
+   "prompt": "Si x3 − 3x2 + 4x + a est divisible par x − 2, déterminez a.",
+   "answer": "P(2) = 4 + a = 0, donc a = −4.",
+   "generated": true,
+   "sourcePage": 133,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#8",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "open",
+   "prompt": "On pose P(x) = 2x3 − 3x2 + ax + 6 et on suppose que 2x + 1 est un facteur de P(x). Déterminez a.",
+   "answer": "P(−1/2) = 5 − a/2 = 0, donc a = 10.",
+   "generated": true,
+   "sourcePage": 133,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#9",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "open",
+   "prompt": "Pour le même P(x) = 2x3 − 3x2 + ax + 6, que devient a si le diviseur est x + 2 ?",
+   "answer": "P(−2) = −22 − 2a = 0, donc a = −11. Le choix du diviseur change donc la valeur de a : un polynôme ne peut être divisible par un facteur linéaire donné que pour une valeur bien précise du paramètre.",
+   "generated": true,
+   "sourcePage": 133,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#1",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "open",
+   "prompt": "Résolvez l'équation x3 = 27.",
+   "answer": "x = 3",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#2",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "open",
+   "prompt": "Résolvez l'équation x3 = −125.",
+   "answer": "x = −5",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#3",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "open",
+   "prompt": "Résolvez l'équation 8x3 = 1.",
+   "answer": "x = 1/2",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#4",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "open",
+   "prompt": "Résolvez l'équation x3 + 6x2 + 11x + 6 = 0.",
+   "answer": "x = −1, x = −2, x = −3 (car (x + 1)(x + 2)(x + 3))",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#5",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "open",
+   "prompt": "Résolvez l'équation x3 + 3x2 − 4x − 12 = 0.",
+   "answer": "x = −3, x = 2, x = −2",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#6",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "open",
+   "prompt": "Résolvez l'équation 3x3 − 2x2 − 3x + 2 = 0.",
+   "answer": "x = 2/3, x = 1, x = −1",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#7",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "open",
+   "prompt": "Résolvez l'équation x3 − x2 − 4 = 0.",
+   "answer": "x = 2 (les autres racines de x2 + x + 2 sont complexes : (−1 ± i√7)/2)",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#8",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "open",
+   "prompt": "Résolvez l'équation x3 + 4x2 + 2x − 4 = 0.",
+   "answer": "x = −2, x = −1 + √3, x = −1 − √3",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#9",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "open",
+   "prompt": "Résolvez l'équation x3 − 4x2 + 9x − 10 = 0.",
+   "answer": "x = 2, x = 1 + 2i, x = 1 − 2i",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#10",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "open",
+   "prompt": "Résolvez l'équation x3 + x2 − 8x − 12 = 0.",
+   "answer": "x = 3 et x = −2 (racine double)",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#11",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "open",
+   "prompt": "Résolvez l'équation 2x3 + 7x2 + 8x + 3 = 0.",
+   "answer": "x = −1 (double) et x = −3/2",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#12",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "open",
+   "prompt": "Résolvez l'équation x3 + 6x2 + 12x + 8 = 0.",
+   "answer": "x = −2 (racine triple, car (x + 2)3)",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#13",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "open",
+   "prompt": "Résolvez l'équation x4 − 5x2 − 36 = 0.",
+   "answer": "x = 3, x = −3, x = 2i, x = −2i",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#14",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "open",
+   "prompt": "Résolvez l'équation x4 − 6x2 − 27 = 0.",
+   "answer": "x = 3, x = −3, x = i√3, x = −i√3",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#15",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "open",
+   "prompt": "Résolvez l'équation x4 − x2 − 2 = 0.",
+   "answer": "x = √2, x = −√2, x = i, x = −i",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#16",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "open",
+   "prompt": "Résolvez l'équation x4 − 9x3 + 29x2 − 39x + 18 = 0.",
+   "answer": "x = 1, x = 2 et x = 3 (racine double)",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#17",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "open",
+   "prompt": "Résolvez l'équation x4 − 4x3 + 3x2 + 2x − 6 = 0.",
+   "answer": "x = −1, x = 3, x = 1 + i, x = 1 − i",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#18",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "open",
+   "prompt": "Dans un modèle de réservoir, le débit entrant est x4 + x2 + x et le débit sortant x3 + 2. Écrivez l'équation d'équilibre, résolvez-la, et précisez s'il existe des solutions complexes non réelles.",
+   "answer": "L'équilibre s'écrit x4 + x2 + x = x3 + 2, soit x4 − x3 + x2 + x − 2 = 0. On factorise : (x − 1)(x + 1)(x2 − x + 2) = 0, donc x = 1, x = −1, et les deux solutions complexes (1 ± i√7)/2. Seules x = 1 et x = −1 sont réelles, et seule x = 1 est compatible avec un niveau physique positif.",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|17#1",
+   "lessonId": "b|sec-2|math|fr|17",
+   "format": "open",
+   "prompt": "Quelle est la distance entre A(x1, y1) et B(x2, y2) ?",
+   "answer": "AB = √((x2 − x1)2 + (y2 − y1)2).",
+   "generated": true,
+   "sourcePage": 150,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|17#2",
+   "lessonId": "b|sec-2|math|fr|17",
+   "format": "open",
+   "prompt": "Quelle est la coordonnée du point divisant le segment [AB] intérieurement dans le rapport m:n, avec A(x1) et B(x2) ?",
+   "answer": "(n x1 + m x2)/(m + n).",
+   "generated": true,
+   "sourcePage": 150,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|17#3",
+   "lessonId": "b|sec-2|math|fr|17",
+   "format": "open",
+   "prompt": "Quelle est l'équation du cercle de centre (a, b) et de rayon r ?",
+   "answer": "(x − a)2 + (y − b)2 = r2.",
+   "generated": true,
+   "sourcePage": 150,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|17#4",
+   "lessonId": "b|sec-2|math|fr|17",
+   "format": "open",
+   "prompt": "Comment déterminer la nature d'un triangle à partir des coordonnées de ses sommets ?",
+   "answer": "On calcule les carrés des trois longueurs puis on les compare : deux carrés égaux donnent un triangle isocèle, la relation de Pythagore donne un triangle rectangle.",
+   "generated": true,
+   "sourcePage": 150,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|17#5",
+   "lessonId": "b|sec-2|math|fr|17",
+   "format": "open",
+   "prompt": "Quelle est l'équation de la droite passant par (x1, y1) et (x2, y2), avec x1 ≠ x2 ?",
+   "answer": "y − y1 = [(y2 − y1)/(x2 − x1)] × (x − x1).",
+   "generated": true,
+   "sourcePage": 150,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|18#1",
+   "lessonId": "b|sec-2|math|fr|18",
+   "format": "open",
+   "prompt": "Pour A(−2) et B(6), trouvez la distance AB.",
+   "answer": "AB = |6 − (−2)| = 8.",
+   "generated": true,
+   "sourcePage": 151,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|18#2",
+   "lessonId": "b|sec-2|math|fr|18",
+   "format": "open",
+   "prompt": "Pour A(−2) et B(6), trouvez la coordonnée du point C divisant le segment AB intérieurement dans le rapport 3:1.",
+   "answer": "C = (1 × (−2) + 3 × 6)/(3 + 1) = 4, donc C(4).",
+   "generated": true,
+   "sourcePage": 151,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|18#3",
+   "lessonId": "b|sec-2|math|fr|18",
+   "format": "open",
+   "prompt": "Pour A(−2) et B(6), trouvez la coordonnée du point D divisant le segment AB extérieurement dans le rapport 5:3.",
+   "answer": "D = (−3 × (−2) + 5 × 6)/(5 − 3) = 18, donc D(18).",
+   "generated": true,
+   "sourcePage": 151,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|18#4",
+   "lessonId": "b|sec-2|math|fr|18",
+   "format": "open",
+   "prompt": "Pour A(−2) et B(6), trouvez la coordonnée du point médian M du segment AB.",
+   "answer": "M = (−2 + 6)/2 = 2, donc M(2).",
+   "generated": true,
+   "sourcePage": 151,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|18#5",
+   "lessonId": "b|sec-2|math|fr|18",
+   "format": "open",
+   "prompt": "Pour A(4) et B(10), trouvez la distance AB.",
+   "answer": "AB = |10 − 4| = 6.",
+   "generated": true,
+   "sourcePage": 151,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|18#6",
+   "lessonId": "b|sec-2|math|fr|18",
+   "format": "open",
+   "prompt": "Pour A(4) et B(10), trouvez la coordonnée du point C divisant le segment AB intérieurement dans le rapport 2:1.",
+   "answer": "C = (1 × 4 + 2 × 10)/(2 + 1) = 8, donc C(8).",
+   "generated": true,
+   "sourcePage": 151,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|18#7",
+   "lessonId": "b|sec-2|math|fr|18",
+   "format": "open",
+   "prompt": "Pour A(4) et B(10), trouvez la coordonnée du point D divisant le segment AB extérieurement dans le rapport 1:3.",
+   "answer": "D = (−3 × 4 + 1 × 10)/(1 − 3) = 1, donc D(1).",
+   "generated": true,
+   "sourcePage": 151,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|18#8",
+   "lessonId": "b|sec-2|math|fr|18",
+   "format": "open",
+   "prompt": "Pour A(4) et B(10), trouvez la coordonnée du point médian M du segment AB.",
+   "answer": "M = (4 + 10)/2 = 7, donc M(7).",
+   "generated": true,
+   "sourcePage": 151,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|19#1",
+   "lessonId": "b|sec-2|math|fr|19",
+   "format": "open",
+   "prompt": "Déterminez la nature du triangle ABC avec A(0, 2), B(−1, −2) et C(4, 1).",
+   "answer": "AB2 = 17, BC2 = 34, CA2 = 17 : AB2 = CA2 et AB2 + CA2 = BC2, donc le triangle est rectangle isocèle en A.",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|19#2",
+   "lessonId": "b|sec-2|math|fr|19",
+   "format": "open",
+   "prompt": "Déterminez la nature du triangle ABC avec A(1, 2), B(5, 8) et C(11, 4).",
+   "answer": "AB2 = 52, BC2 = 52, CA2 = 104 : AB2 + BC2 = CA2, donc le triangle est rectangle isocèle en B.",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|19#3",
+   "lessonId": "b|sec-2|math|fr|19",
+   "format": "open",
+   "prompt": "Déterminez la nature du triangle ABC avec A(−3, 4), B(1, 7) et C(3, −4).",
+   "answer": "AB2 = 25, CA2 = 100, BC2 = 125 : AB2 + CA2 = BC2, donc le triangle est rectangle en A (non isocèle).",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|19#4",
+   "lessonId": "b|sec-2|math|fr|19",
+   "format": "open",
+   "prompt": "Déterminez la nature du triangle ABC avec A(−1, 1), B(4, 2) et C(1, 4).",
+   "answer": "BC2 = 13, CA2 = 13, AB2 = 26 : BC2 + CA2 = AB2, donc le triangle est rectangle isocèle en C.",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|19#5",
+   "lessonId": "b|sec-2|math|fr|19",
+   "format": "open",
+   "prompt": "On donne A(1, 2), B(2k, k) et C(4, 5). Si le triangle ABC est rectangle isocèle en B, trouvez k.",
+   "answer": "L'égalité BA2 = BC2 donne 5 − 8k + 5k2 = 41 − 26k + 5k2, soit 18k = 36, donc k = 2. On vérifie alors que BA = (−3, 0) et BC = (0, 3) sont perpendiculaires et de même longueur.",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|20#1",
+   "lessonId": "b|sec-2|math|fr|20",
+   "format": "open",
+   "prompt": "Trouvez l'équation du cercle de centre (3, 4) et de rayon 6.",
+   "answer": "(x − 3)2 + (y − 4)2 = 36.",
+   "generated": true,
+   "sourcePage": 180,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|20#2",
+   "lessonId": "b|sec-2|math|fr|20",
+   "format": "open",
+   "prompt": "Trouvez l'équation du cercle de centre (−2, 6) et de rayon 2√3.",
+   "answer": "(x + 2)2 + (y − 6)2 = 12.",
+   "generated": true,
+   "sourcePage": 180,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|20#3",
+   "lessonId": "b|sec-2|math|fr|20",
+   "format": "open",
+   "prompt": "Trouvez l'équation du cercle dont le centre est l'origine et le rayon 5.",
+   "answer": "x2 + y2 = 25.",
+   "generated": true,
+   "sourcePage": 180,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|20#4",
+   "lessonId": "b|sec-2|math|fr|20",
+   "format": "open",
+   "prompt": "Quel type de figure représente l'équation x2 + y2 − 4x + 8y + 4 = 0 ?",
+   "answer": "Un cercle : (x − 2)2 + (y + 4)2 = 16, de centre (2, −4) et de rayon 4.",
+   "generated": true,
+   "sourcePage": 180,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|20#5",
+   "lessonId": "b|sec-2|math|fr|20",
+   "format": "open",
+   "prompt": "Quel type de figure représente l'équation x2 + y2 − 4x = 0 ?",
+   "answer": "Un cercle : (x − 2)2 + y2 = 4, de centre (2, 0) et de rayon 2.",
+   "generated": true,
+   "sourcePage": 180,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|20#6",
+   "lessonId": "b|sec-2|math|fr|20",
+   "format": "open",
+   "prompt": "Quel type de figure représente l'équation x2 + y2 + 2x − 4y − 20 = 0 ?",
+   "answer": "Un cercle : (x + 1)2 + (y − 2)2 = 25, de centre (−1, 2) et de rayon 5.",
+   "generated": true,
+   "sourcePage": 180,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|20#7",
+   "lessonId": "b|sec-2|math|fr|20",
+   "format": "open",
+   "prompt": "Quel type de figure représente l'équation x2 + y2 + 4x − 6y = 0 ?",
+   "answer": "Un cercle : (x + 2)2 + (y − 3)2 = 13, de centre (−2, 3) et de rayon √13.",
+   "generated": true,
+   "sourcePage": 180,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|20#8",
+   "lessonId": "b|sec-2|math|fr|20",
+   "format": "open",
+   "prompt": "Trouvez l'équation du cercle passant par A(2, 5) et B(8, 1) dont le centre se trouve sur la droite x + y = 8.",
+   "answer": "Le centre est (h, 8 − h). L'égalité des distances à A et B donne (h − 2)2 + (3 − h)2 = (h − 8)2 + (7 − h)2, soit 20h = 100, donc h = 5 : centre (5, 3) et r2 = 13. L'équation est (x − 5)2 + (y − 3)2 = 13.",
+   "generated": true,
+   "sourcePage": 180,
+   "source": "printed"
+  }
+ ],
+ "perLesson": [
+  {
+   "lessonId": "b|sec-2|math|fr|0",
+   "title": "Chapitre 1 - Démonstrations algébriques",
+   "count": 0
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|1",
+   "title": "Concept 1 Théorèmes binomial et multinomial",
+   "count": 0
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|2",
+   "title": "Concept 2 Division polynomiale",
+   "count": 0
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|3",
+   "title": "Concept 3 Expressions rationnelles",
+   "count": 0
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|4",
+   "title": "Concept 4 Identités et démonstrations",
+   "count": 0
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|5",
+   "title": "Concept 5 Inégalités",
+   "count": 0
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|6",
+   "title": "Chapitre 2 - Suites",
+   "count": 0
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|7",
+   "title": "Concept 1 Suites arithmétiques",
+   "count": 0
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|8",
+   "title": "Concept 2 Suites géométriques",
+   "count": 0
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|9",
+   "title": "Concept 3 Sommation",
+   "count": 0
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|10",
+   "title": "Concept 4 Suites avancées",
+   "count": 0
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|11",
+   "title": "Concept 5 Relations de récurrence et raisonnement par récurrence",
+   "count": 0
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|12",
+   "title": "Chapitre 3 - Nombres complexes et équations",
+   "count": 0
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|13",
+   "title": "Concept 1 Forme algébrique d'un nombre complexe",
+   "count": 0
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|14",
+   "title": "Concept 2 Équations du second degré",
+   "count": 0
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|15",
+   "title": "Concept 3 Théorèmes sur les polynômes",
+   "count": 0
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|16",
+   "title": "Concept 4 Équations de degré supérieur",
+   "count": 0
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|17",
+   "title": "Chapitre 4 - Géométrie et équations",
+   "count": 0
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|18",
+   "title": "Concept 1 Bases de la géométrie analytique",
+   "count": 0
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|19",
+   "title": "Concept 2 Triangles et droites",
+   "count": 0
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|20",
+   "title": "Concept 3 Cercles",
+   "count": 0
+  }
+ ],
+ "lessons": [
+  {
+   "lessonId": "b|sec-2|math|fr|0",
+   "title": "Chapitre 1 - Démonstrations algébriques",
+   "printedPage": 4,
+   "pageTo": 4
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|1",
+   "title": "Concept 1 Théorèmes binomial et multinomial",
+   "printedPage": 4,
+   "pageTo": 9
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|2",
+   "title": "Concept 2 Division polynomiale",
+   "printedPage": 10,
+   "pageTo": 13
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|3",
+   "title": "Concept 3 Expressions rationnelles",
+   "printedPage": 14,
+   "pageTo": 20
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|4",
+   "title": "Concept 4 Identités et démonstrations",
+   "printedPage": 21,
+   "pageTo": 30
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|5",
+   "title": "Concept 5 Inégalités",
+   "printedPage": 31,
+   "pageTo": 39
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|6",
+   "title": "Chapitre 2 - Suites",
+   "printedPage": 40,
+   "pageTo": 40
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|7",
+   "title": "Concept 1 Suites arithmétiques",
+   "printedPage": 40,
+   "pageTo": 56
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|8",
+   "title": "Concept 2 Suites géométriques",
+   "printedPage": 57,
+   "pageTo": 67
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|9",
+   "title": "Concept 3 Sommation",
+   "printedPage": 68,
+   "pageTo": 84
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|10",
+   "title": "Concept 4 Suites avancées",
+   "printedPage": 85,
+   "pageTo": 90
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|11",
+   "title": "Concept 5 Relations de récurrence et raisonnement par récurrence",
+   "printedPage": 91,
+   "pageTo": 105
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|12",
+   "title": "Chapitre 3 - Nombres complexes et équations",
+   "printedPage": 106,
+   "pageTo": 106
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|13",
+   "title": "Concept 1 Forme algébrique d'un nombre complexe",
+   "printedPage": 106,
+   "pageTo": 114
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|14",
+   "title": "Concept 2 Équations du second degré",
+   "printedPage": 115,
+   "pageTo": 131
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|15",
+   "title": "Concept 3 Théorèmes sur les polynômes",
+   "printedPage": 132,
+   "pageTo": 141
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|16",
+   "title": "Concept 4 Équations de degré supérieur",
+   "printedPage": 142,
+   "pageTo": 149
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|17",
+   "title": "Chapitre 4 - Géométrie et équations",
+   "printedPage": 150,
+   "pageTo": 150
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|18",
+   "title": "Concept 1 Bases de la géométrie analytique",
+   "printedPage": 150,
+   "pageTo": 161
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|19",
+   "title": "Concept 2 Triangles et droites",
+   "printedPage": 162,
+   "pageTo": 179
+  },
+  {
+   "lessonId": "b|sec-2|math|fr|20",
+   "title": "Concept 3 Cercles",
+   "printedPage": 180,
+   "pageTo": 180
+  }
+ ],
+ "sourceNoteAr": "أسئلة منقولة من تمارين «EXERCICES» المطبوعة في نهاية كل درس من كتاب الرياضيات (الصف الثاني الثانوي، النسخة الفرنسية)؛ والكتاب لا يطبع مفتاحًا للإجابات فكل إجابة محسوبة ومُتحقَّق منها بطريقتين. أما الأسئلة المولّدة (authored) فهي مراجعة قصيرة لصفحات عنوان الفصول الأربعة التي لا تحتوي تمارين مطبوعة، مبنية على قواعد الفصل نفسه.",
+ "sourceNoteEn": "Printed end-of-lesson EXERCICES transcribed from the Egyptian grade-2 secondary mathematics book (French version); the book prints no answer key, so every answer was computed and checked two ways. Authored items are short chapter-reviews for the four chapter title pages, which carry no printed exercises; they use only that chapter's own rules."
 }

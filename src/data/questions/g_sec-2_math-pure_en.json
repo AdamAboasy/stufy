@@ -1,1421 +1,1411 @@
 {
-  "bookKey": "g|sec-2|math-pure|en",
-  "generated": true,
-  "questions": [
-    {
-      "id": "g|sec-2|math-pure|en|0#1",
-      "lessonId": "g|sec-2|math-pure|en|0",
-      "format": "blank",
-      "prompt": "Determine the domain of the real function f(x) = (x+3)/(x2-5x+6) = ______",
-      "answer": "R - {2, 3}",
-      "generated": true,
-      "sourcePage": 12,
-      "source": "printed"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|0#2",
-      "lessonId": "g|sec-2|math-pure|en|0",
-      "format": "blank",
-      "prompt": "Determine the domain of the real function f(x) = (x+1)/(x3+1) = ______",
-      "answer": "R - {-1}",
-      "generated": true,
-      "sourcePage": 12,
-      "source": "printed"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|0#3",
-      "lessonId": "g|sec-2|math-pure|en|0",
-      "format": "blank",
-      "prompt": "Determine the domain of the real function f(x) = √(x-2) = ______",
-      "answer": "[2, ∞[",
-      "generated": true,
-      "sourcePage": 12,
-      "source": "printed"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|0#4",
-      "lessonId": "g|sec-2|math-pure|en|0",
-      "format": "blank",
-      "prompt": "Determine the domain of the real function f(x) = √(4-x2) = ______",
-      "answer": "[-2, 2]",
-      "generated": true,
-      "sourcePage": 12,
-      "source": "printed"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|0#5",
-      "lessonId": "g|sec-2|math-pure|en|0",
-      "format": "blank",
-      "prompt": "Determine the domain of the real function f(x) = 3x/√(2x-1) = ______",
-      "answer": "]1/2, ∞[",
-      "generated": true,
-      "sourcePage": 12,
-      "source": "printed"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|0#6",
-      "lessonId": "g|sec-2|math-pure|en|0",
-      "format": "blank",
-      "prompt": "Determine the domain of the real function f(x) = 1/x + 1/(x+2) = ______",
-      "answer": "R - {0, -2}",
-      "generated": true,
-      "sourcePage": 12,
-      "source": "printed"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|0#7",
-      "lessonId": "g|sec-2|math-pure|en|0",
-      "format": "blank",
-      "prompt": "If f(x) = 3x+1, g(x) = x2-5 and h(x) = x3, find (f∘g)(2) = ______",
-      "answer": "-2",
-      "generated": true,
-      "sourcePage": 12,
-      "source": "printed"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|0#8",
-      "lessonId": "g|sec-2|math-pure|en|0",
-      "format": "blank",
-      "prompt": "If f(x) = 3x+1, g(x) = x2-5 and h(x) = x3, find (g∘f)(-3) = ______",
-      "answer": "59",
-      "generated": true,
-      "sourcePage": 12,
-      "source": "printed"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|0#9",
-      "lessonId": "g|sec-2|math-pure|en|0",
-      "format": "blank",
-      "prompt": "If f(x) = 3x+1, g(x) = x2-5 and h(x) = x3, find (g∘h)(1) = ______",
-      "answer": "-4",
-      "generated": true,
-      "sourcePage": 12,
-      "source": "printed"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|0#10",
-      "lessonId": "g|sec-2|math-pure|en|0",
-      "format": "blank",
-      "prompt": "If f(x) = 3x+1, g(x) = x2-5 and h(x) = x3, find (h∘f)(-2) = ______",
-      "answer": "-125",
-      "generated": true,
-      "sourcePage": 12,
-      "source": "printed"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|0#11",
-      "lessonId": "g|sec-2|math-pure|en|0",
-      "format": "blank",
-      "prompt": "If f(x) = x2-3 and g(x) = √(x-2), find (f∘g)(x) in the simplest form = ______",
-      "answer": "x - 5",
-      "generated": true,
-      "sourcePage": 12,
-      "source": "printed"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|0#12",
-      "lessonId": "g|sec-2|math-pure|en|0",
-      "format": "blank",
-      "prompt": "If f(x) = x2-3 and g(x) = √(x-2), find (f∘g)(3) = ______",
-      "answer": "-2",
-      "generated": true,
-      "sourcePage": 12,
-      "source": "printed"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|0#13",
-      "lessonId": "g|sec-2|math-pure|en|0",
-      "format": "blank",
-      "prompt": "If f1(x) = 3x-1 with domain R and f2(x) = 2x+4 with domain [-2, 3], find the domain of (f1+f2) = ______",
-      "answer": "[-2, 3]",
-      "generated": true,
-      "sourcePage": 12,
-      "source": "printed"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|1#1",
-      "lessonId": "g|sec-2|math-pure|en|1",
-      "format": "blank",
-      "prompt": "For the function f(x) = x2 + 3, find f(-2) = ______",
-      "answer": "7",
-      "generated": true,
-      "sourcePage": 7,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|1#2",
-      "lessonId": "g|sec-2|math-pure|en|1",
-      "format": "blank",
-      "prompt": "For the function f(x) = 2x - 5, find f(4) = ______",
-      "answer": "3",
-      "generated": true,
-      "sourcePage": 5,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|1#3",
-      "lessonId": "g|sec-2|math-pure|en|1",
-      "format": "blank",
-      "prompt": "For the function f(x) = x3, find f(-3) = ______",
-      "answer": "-27",
-      "generated": true,
-      "sourcePage": 1,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|1#4",
-      "lessonId": "g|sec-2|math-pure|en|1",
-      "format": "blank",
-      "prompt": "For the function f(x) = 1/x, find f(4) = ______",
-      "answer": "0.25",
-      "generated": true,
-      "sourcePage": 0,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|1#5",
-      "lessonId": "g|sec-2|math-pure|en|1",
-      "format": "blank",
-      "prompt": "For the function f(x) = √(x+1), find f(8) = ______",
-      "answer": "3",
-      "generated": true,
-      "sourcePage": 0,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|1#6",
-      "lessonId": "g|sec-2|math-pure|en|1",
-      "format": "blank",
-      "prompt": "For the function f(x) = x2 - 2x, find f(3) = ______",
-      "answer": "3",
-      "generated": true,
-      "sourcePage": 0,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|2#1",
-      "lessonId": "g|sec-2|math-pure|en|2",
-      "format": "blank",
-      "prompt": "The function f(x) = 2x + 1 is increasing on R; find f(0) = ______",
-      "answer": "1",
-      "generated": true,
-      "sourcePage": 21,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|2#2",
-      "lessonId": "g|sec-2|math-pure|en|2",
-      "format": "blank",
-      "prompt": "The function f(x) = -3x + 4 is decreasing on R; find f(2) = ______",
-      "answer": "-2",
-      "generated": true,
-      "sourcePage": 21,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|2#3",
-      "lessonId": "g|sec-2|math-pure|en|2",
-      "format": "blank",
-      "prompt": "For f(x) = x2 on [0, ∞[, find f(5) = ______",
-      "answer": "25",
-      "generated": true,
-      "sourcePage": 22,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|2#4",
-      "lessonId": "g|sec-2|math-pure|en|2",
-      "format": "blank",
-      "prompt": "For f(x) = x2 on ]-∞, 0], find f(-4) = ______",
-      "answer": "16",
-      "generated": true,
-      "sourcePage": 22,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|2#5",
-      "lessonId": "g|sec-2|math-pure|en|2",
-      "format": "blank",
-      "prompt": "The function f(x) = 5 is constant on R; find f(100) = ______",
-      "answer": "5",
-      "generated": true,
-      "sourcePage": 23,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|2#6",
-      "lessonId": "g|sec-2|math-pure|en|2",
-      "format": "blank",
-      "prompt": "For f(x) = 1/x on ]0, ∞[, find f(0.5) = ______",
-      "answer": "2",
-      "generated": true,
-      "sourcePage": 23,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|3#1",
-      "lessonId": "g|sec-2|math-pure|en|3",
-      "format": "blank",
-      "prompt": "If f(x) = x2, then g(x) = f(x) + 3; find g(2) = ______",
-      "answer": "7",
-      "generated": true,
-      "sourcePage": 26,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|3#2",
-      "lessonId": "g|sec-2|math-pure|en|3",
-      "format": "blank",
-      "prompt": "If f(x) = x2, then g(x) = f(x - 2); find g(5) = ______",
-      "answer": "9",
-      "generated": true,
-      "sourcePage": 27,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|3#3",
-      "lessonId": "g|sec-2|math-pure|en|3",
-      "format": "blank",
-      "prompt": "If f(x) = |x|, then g(x) = |x| - 3; find g(4) = ______",
-      "answer": "1",
-      "generated": true,
-      "sourcePage": 28,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|3#4",
-      "lessonId": "g|sec-2|math-pure|en|3",
-      "format": "blank",
-      "prompt": "If f(x) = x3, then g(x) = f(x + 1); find g(2) = ______",
-      "answer": "27",
-      "generated": true,
-      "sourcePage": 30,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|3#5",
-      "lessonId": "g|sec-2|math-pure|en|3",
-      "format": "blank",
-      "prompt": "If f(x) = 1/x, then g(x) = f(x) + 2; find g(1) = ______",
-      "answer": "3",
-      "generated": true,
-      "sourcePage": 33,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|3#6",
-      "lessonId": "g|sec-2|math-pure|en|3",
-      "format": "blank",
-      "prompt": "If f(x) = x2, then g(x) = (x - 3)2; find g(5) = ______",
-      "answer": "4",
-      "generated": true,
-      "sourcePage": 29,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|4#1",
-      "lessonId": "g|sec-2|math-pure|en|4",
-      "format": "blank",
-      "prompt": "Solve the equation |x - 3| = 5; give its positive solution = ______",
-      "answer": "8",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|4#2",
-      "lessonId": "g|sec-2|math-pure|en|4",
-      "format": "blank",
-      "prompt": "Solve the equation |2x + 1| = 7; give its positive solution = ______",
-      "answer": "3",
-      "generated": true,
-      "sourcePage": 42,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|4#3",
-      "lessonId": "g|sec-2|math-pure|en|4",
-      "format": "blank",
-      "prompt": "Solve the inequality |x| < 4; give the greatest integer x that satisfies it = ______",
-      "answer": "3",
-      "generated": true,
-      "sourcePage": 44,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|4#4",
-      "lessonId": "g|sec-2|math-pure|en|4",
-      "format": "blank",
-      "prompt": "Solve the inequality |x - 2| ≤ 3; give the greatest integer x that satisfies it = ______",
-      "answer": "5",
-      "generated": true,
-      "sourcePage": 45,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|4#5",
-      "lessonId": "g|sec-2|math-pure|en|4",
-      "format": "blank",
-      "prompt": "Solve the equation |x + 4| = 0 = ______",
-      "answer": "-4",
-      "generated": true,
-      "sourcePage": 43,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|4#6",
-      "lessonId": "g|sec-2|math-pure|en|4",
-      "format": "blank",
-      "prompt": "Solve the inequality |x + 1| > 2; give the smallest positive integer x that satisfies it = ______",
-      "answer": "2",
-      "generated": true,
-      "sourcePage": 46,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|5#1",
-      "lessonId": "g|sec-2|math-pure|en|5",
-      "format": "blank",
-      "prompt": "Write 8^(1/3) as an integer = ______",
-      "answer": "2",
-      "generated": true,
-      "sourcePage": 52,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|5#2",
-      "lessonId": "g|sec-2|math-pure|en|5",
-      "format": "blank",
-      "prompt": "Write 16^(1/2) as an integer = ______",
-      "answer": "4",
-      "generated": true,
-      "sourcePage": 52,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|5#3",
-      "lessonId": "g|sec-2|math-pure|en|5",
-      "format": "blank",
-      "prompt": "Write 27^(2/3) as an integer = ______",
-      "answer": "9",
-      "generated": true,
-      "sourcePage": 53,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|5#4",
-      "lessonId": "g|sec-2|math-pure|en|5",
-      "format": "blank",
-      "prompt": "Write 32^(2/5) as an integer = ______",
-      "answer": "4",
-      "generated": true,
-      "sourcePage": 53,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|5#5",
-      "lessonId": "g|sec-2|math-pure|en|5",
-      "format": "blank",
-      "prompt": "Simplify (x^(1/2))^4 for x > 0; give the exponent of x = ______",
-      "answer": "2",
-      "generated": true,
-      "sourcePage": 54,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|5#6",
-      "lessonId": "g|sec-2|math-pure|en|5",
-      "format": "blank",
-      "prompt": "Write √(x^3) in the form x^r; give r = ______",
-      "answer": "1.5",
-      "generated": true,
-      "sourcePage": 55,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|6#1",
-      "lessonId": "g|sec-2|math-pure|en|6",
-      "format": "blank",
-      "prompt": "For f(x) = 2^x, find f(5) = ______",
-      "answer": "32",
-      "generated": true,
-      "sourcePage": 58,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|6#2",
-      "lessonId": "g|sec-2|math-pure|en|6",
-      "format": "blank",
-      "prompt": "For f(x) = 3^x, find f(2) = ______",
-      "answer": "9",
-      "generated": true,
-      "sourcePage": 58,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|6#3",
-      "lessonId": "g|sec-2|math-pure|en|6",
-      "format": "blank",
-      "prompt": "For f(x) = (1/2)^x, find f(3) = ______",
-      "answer": "0.125",
-      "generated": true,
-      "sourcePage": 59,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|6#4",
-      "lessonId": "g|sec-2|math-pure|en|6",
-      "format": "blank",
-      "prompt": "For f(x) = 2^x, find f(0) = ______",
-      "answer": "1",
-      "generated": true,
-      "sourcePage": 58,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|6#5",
-      "lessonId": "g|sec-2|math-pure|en|6",
-      "format": "blank",
-      "prompt": "For f(x) = 5^x, find f(-1) = ______",
-      "answer": "0.2",
-      "generated": true,
-      "sourcePage": 60,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|6#6",
-      "lessonId": "g|sec-2|math-pure|en|6",
-      "format": "blank",
-      "prompt": "For f(x) = 2^(x+1), find f(3) = ______",
-      "answer": "16",
-      "generated": true,
-      "sourcePage": 61,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|7#1",
-      "lessonId": "g|sec-2|math-pure|en|7",
-      "format": "blank",
-      "prompt": "Solve the equation 2^x = 32 = ______",
-      "answer": "5",
-      "generated": true,
-      "sourcePage": 63,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|7#2",
-      "lessonId": "g|sec-2|math-pure|en|7",
-      "format": "blank",
-      "prompt": "Solve the equation 3^x = 81 = ______",
-      "answer": "4",
-      "generated": true,
-      "sourcePage": 63,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|7#3",
-      "lessonId": "g|sec-2|math-pure|en|7",
-      "format": "blank",
-      "prompt": "Solve the equation 5^(x-1) = 25 = ______",
-      "answer": "3",
-      "generated": true,
-      "sourcePage": 64,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|7#4",
-      "lessonId": "g|sec-2|math-pure|en|7",
-      "format": "blank",
-      "prompt": "Solve the equation 4^x = 1/16 = ______",
-      "answer": "-2",
-      "generated": true,
-      "sourcePage": 64,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|7#5",
-      "lessonId": "g|sec-2|math-pure|en|7",
-      "format": "blank",
-      "prompt": "Solve the equation 2^(2x) = 64 = ______",
-      "answer": "3",
-      "generated": true,
-      "sourcePage": 65,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|7#6",
-      "lessonId": "g|sec-2|math-pure|en|7",
-      "format": "blank",
-      "prompt": "Solve the equation 9^x = 27 = ______",
-      "answer": "1.5",
-      "generated": true,
-      "sourcePage": 65,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|8#1",
-      "lessonId": "g|sec-2|math-pure|en|8",
-      "format": "blank",
-      "prompt": "Find the inverse of f(x) = 3x + 6; give f−1(0) = ______",
-      "answer": "-2",
-      "generated": true,
-      "sourcePage": 67,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|8#2",
-      "lessonId": "g|sec-2|math-pure|en|8",
-      "format": "blank",
-      "prompt": "Find the inverse of f(x) = x - 5; give f−1(2) = ______",
-      "answer": "7",
-      "generated": true,
-      "sourcePage": 67,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|8#3",
-      "lessonId": "g|sec-2|math-pure|en|8",
-      "format": "blank",
-      "prompt": "Find the inverse of f(x) = 2x; give f−1(8) = ______",
-      "answer": "4",
-      "generated": true,
-      "sourcePage": 68,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|8#4",
-      "lessonId": "g|sec-2|math-pure|en|8",
-      "format": "blank",
-      "prompt": "Find the inverse of f(x) = x/4; give f−1(3) = ______",
-      "answer": "12",
-      "generated": true,
-      "sourcePage": 68,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|8#5",
-      "lessonId": "g|sec-2|math-pure|en|8",
-      "format": "blank",
-      "prompt": "Find the inverse of f(x) = 5 - x; give f−1(1) = ______",
-      "answer": "4",
-      "generated": true,
-      "sourcePage": 69,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|8#6",
-      "lessonId": "g|sec-2|math-pure|en|8",
-      "format": "blank",
-      "prompt": "If f(x) = x3, find f−1(27) = ______",
-      "answer": "3",
-      "generated": true,
-      "sourcePage": 70,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|9#1",
-      "lessonId": "g|sec-2|math-pure|en|9",
-      "format": "blank",
-      "prompt": "Find log2 8 = ______",
-      "answer": "3",
-      "generated": true,
-      "sourcePage": 72,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|9#2",
-      "lessonId": "g|sec-2|math-pure|en|9",
-      "format": "blank",
-      "prompt": "Find log3 81 = ______",
-      "answer": "4",
-      "generated": true,
-      "sourcePage": 72,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|9#3",
-      "lessonId": "g|sec-2|math-pure|en|9",
-      "format": "blank",
-      "prompt": "Find log 1000 (base 10) = ______",
-      "answer": "3",
-      "generated": true,
-      "sourcePage": 73,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|9#4",
-      "lessonId": "g|sec-2|math-pure|en|9",
-      "format": "blank",
-      "prompt": "Find log5 1 = ______",
-      "answer": "0",
-      "generated": true,
-      "sourcePage": 73,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|9#5",
-      "lessonId": "g|sec-2|math-pure|en|9",
-      "format": "blank",
-      "prompt": "Find log2 (1/4) = ______",
-      "answer": "-2",
-      "generated": true,
-      "sourcePage": 74,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|9#6",
-      "lessonId": "g|sec-2|math-pure|en|9",
-      "format": "blank",
-      "prompt": "Find log4 2 = ______",
-      "answer": "0.5",
-      "generated": true,
-      "sourcePage": 75,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|10#1",
-      "lessonId": "g|sec-2|math-pure|en|10",
-      "format": "blank",
-      "prompt": "Find log2 4 + log2 8 = ______",
-      "answer": "5",
-      "generated": true,
-      "sourcePage": 78,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|10#2",
-      "lessonId": "g|sec-2|math-pure|en|10",
-      "format": "blank",
-      "prompt": "Find log3 27 - log3 3 = ______",
-      "answer": "2",
-      "generated": true,
-      "sourcePage": 78,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|10#3",
-      "lessonId": "g|sec-2|math-pure|en|10",
-      "format": "blank",
-      "prompt": "Find log 5 + log 2 (base 10) = ______",
-      "answer": "1",
-      "generated": true,
-      "sourcePage": 79,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|10#4",
-      "lessonId": "g|sec-2|math-pure|en|10",
-      "format": "blank",
-      "prompt": "Find 2 log3 3 = ______",
-      "answer": "2",
-      "generated": true,
-      "sourcePage": 80,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|10#5",
-      "lessonId": "g|sec-2|math-pure|en|10",
-      "format": "blank",
-      "prompt": "Find log2 163 = ______",
-      "answer": "12",
-      "generated": true,
-      "sourcePage": 81,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|10#6",
-      "lessonId": "g|sec-2|math-pure|en|10",
-      "format": "blank",
-      "prompt": "Find log7 75 = ______",
-      "answer": "5",
-      "generated": true,
-      "sourcePage": 82,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|11#1",
-      "lessonId": "g|sec-2|math-pure|en|11",
-      "format": "blank",
-      "prompt": "Find lim(x→2) (3x + 1) = ______",
-      "answer": "7",
-      "generated": true,
-      "sourcePage": 88,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|11#2",
-      "lessonId": "g|sec-2|math-pure|en|11",
-      "format": "blank",
-      "prompt": "Find lim(x→3) (x2 - 1) = ______",
-      "answer": "8",
-      "generated": true,
-      "sourcePage": 88,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|11#3",
-      "lessonId": "g|sec-2|math-pure|en|11",
-      "format": "blank",
-      "prompt": "Find lim(x→-1) (2x + 5) = ______",
-      "answer": "3",
-      "generated": true,
-      "sourcePage": 89,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|11#4",
-      "lessonId": "g|sec-2|math-pure|en|11",
-      "format": "blank",
-      "prompt": "Find lim(x→0) (x2 + 4) = ______",
-      "answer": "4",
-      "generated": true,
-      "sourcePage": 89,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|11#5",
-      "lessonId": "g|sec-2|math-pure|en|11",
-      "format": "blank",
-      "prompt": "Find lim(x→4) √x = ______",
-      "answer": "2",
-      "generated": true,
-      "sourcePage": 90,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|11#6",
-      "lessonId": "g|sec-2|math-pure|en|11",
-      "format": "blank",
-      "prompt": "Find lim(x→1) (5) = ______",
-      "answer": "5",
-      "generated": true,
-      "sourcePage": 90,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|12#1",
-      "lessonId": "g|sec-2|math-pure|en|12",
-      "format": "blank",
-      "prompt": "Find lim(x→3) (x2 - 9)/(x - 3) = ______",
-      "answer": "6",
-      "generated": true,
-      "sourcePage": 95,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|12#2",
-      "lessonId": "g|sec-2|math-pure|en|12",
-      "format": "blank",
-      "prompt": "Find lim(x→2) (x2 - 4)/(x - 2) = ______",
-      "answer": "4",
-      "generated": true,
-      "sourcePage": 95,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|12#3",
-      "lessonId": "g|sec-2|math-pure|en|12",
-      "format": "blank",
-      "prompt": "Find lim(x→1) (x3 - 1)/(x - 1) = ______",
-      "answer": "3",
-      "generated": true,
-      "sourcePage": 96,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|12#4",
-      "lessonId": "g|sec-2|math-pure|en|12",
-      "format": "blank",
-      "prompt": "Find lim(x→-2) (x2 - 4)/(x + 2) = ______",
-      "answer": "-4",
-      "generated": true,
-      "sourcePage": 96,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|12#5",
-      "lessonId": "g|sec-2|math-pure|en|12",
-      "format": "blank",
-      "prompt": "Find lim(x→0) (x2 + 3x)/x = ______",
-      "answer": "3",
-      "generated": true,
-      "sourcePage": 97,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|12#6",
-      "lessonId": "g|sec-2|math-pure|en|12",
-      "format": "blank",
-      "prompt": "Find lim(x→5) (x2 - 25)/(x - 5) = ______",
-      "answer": "10",
-      "generated": true,
-      "sourcePage": 98,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|13#1",
-      "lessonId": "g|sec-2|math-pure|en|13",
-      "format": "blank",
-      "prompt": "Find lim(x→∞) (1/x) = ______",
-      "answer": "0",
-      "generated": true,
-      "sourcePage": 103,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|13#2",
-      "lessonId": "g|sec-2|math-pure|en|13",
-      "format": "blank",
-      "prompt": "Find lim(x→∞) (3x2 + 1)/(x2) = ______",
-      "answer": "3",
-      "generated": true,
-      "sourcePage": 103,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|13#3",
-      "lessonId": "g|sec-2|math-pure|en|13",
-      "format": "blank",
-      "prompt": "Find lim(x→∞) (2x + 5)/x = ______",
-      "answer": "2",
-      "generated": true,
-      "sourcePage": 104,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|13#4",
-      "lessonId": "g|sec-2|math-pure|en|13",
-      "format": "blank",
-      "prompt": "Find lim(x→∞) (5/x2) = ______",
-      "answer": "0",
-      "generated": true,
-      "sourcePage": 104,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|13#5",
-      "lessonId": "g|sec-2|math-pure|en|13",
-      "format": "blank",
-      "prompt": "Find lim(x→∞) (x2 + 3x)/(2x2) = ______",
-      "answer": "0.5",
-      "generated": true,
-      "sourcePage": 105,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|13#6",
-      "lessonId": "g|sec-2|math-pure|en|13",
-      "format": "blank",
-      "prompt": "Find lim(x→∞) (4x3 - 1)/(x3) = ______",
-      "answer": "4",
-      "generated": true,
-      "sourcePage": 106,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|14#1",
-      "lessonId": "g|sec-2|math-pure|en|14",
-      "format": "blank",
-      "prompt": "Find lim(x→0) (sin x)/x = ______",
-      "answer": "1",
-      "generated": true,
-      "sourcePage": 109,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|14#2",
-      "lessonId": "g|sec-2|math-pure|en|14",
-      "format": "blank",
-      "prompt": "Find lim(x→0) (sin 3x)/x = ______",
-      "answer": "3",
-      "generated": true,
-      "sourcePage": 109,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|14#3",
-      "lessonId": "g|sec-2|math-pure|en|14",
-      "format": "blank",
-      "prompt": "Find lim(x→0) (tan x)/x = ______",
-      "answer": "1",
-      "generated": true,
-      "sourcePage": 110,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|14#4",
-      "lessonId": "g|sec-2|math-pure|en|14",
-      "format": "blank",
-      "prompt": "Find lim(x→0) (sin 2x)/(5x) = ______",
-      "answer": "0.4",
-      "generated": true,
-      "sourcePage": 110,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|14#5",
-      "lessonId": "g|sec-2|math-pure|en|14",
-      "format": "blank",
-      "prompt": "Find lim(x→0) (1 - cos x)/x2 = ______",
-      "answer": "0.5",
-      "generated": true,
-      "sourcePage": 111,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|14#6",
-      "lessonId": "g|sec-2|math-pure|en|14",
-      "format": "blank",
-      "prompt": "Find lim(x→0) (sin 4x)/(2x) = ______",
-      "answer": "2",
-      "generated": true,
-      "sourcePage": 111,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|15#1",
-      "lessonId": "g|sec-2|math-pure|en|15",
-      "format": "blank",
-      "prompt": "If f(x) = x + 1 for x < 2 and f(x) = 2x - 1 for x > 2, find lim(x→2) f(x) = ______",
-      "answer": "3",
-      "generated": true,
-      "sourcePage": 113,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|15#2",
-      "lessonId": "g|sec-2|math-pure|en|15",
-      "format": "blank",
-      "prompt": "If f(x) = x2 for x < 1 and f(x) = 2x - 1 for x > 1, find lim(x→1) f(x) = ______",
-      "answer": "1",
-      "generated": true,
-      "sourcePage": 113,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|15#3",
-      "lessonId": "g|sec-2|math-pure|en|15",
-      "format": "blank",
-      "prompt": "If f(x) = 3x for x < 0 and f(x) = x2 for x > 0, find lim(x→0) f(x) = ______",
-      "answer": "0",
-      "generated": true,
-      "sourcePage": 114,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|15#4",
-      "lessonId": "g|sec-2|math-pure|en|15",
-      "format": "blank",
-      "prompt": "If f(x) = 2x for x < 3 and f(x) = x + 3 for x > 3, find lim(x→3) f(x) = ______",
-      "answer": "6",
-      "generated": true,
-      "sourcePage": 116,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|15#5",
-      "lessonId": "g|sec-2|math-pure|en|15",
-      "format": "blank",
-      "prompt": "If f(x) = x2 - 1 for x < 2 and f(x) = 3x - 3 for x > 2, find lim(x→2) f(x) = ______",
-      "answer": "3",
-      "generated": true,
-      "sourcePage": 117,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|16#1",
-      "lessonId": "g|sec-2|math-pure|en|16",
-      "format": "blank",
-      "prompt": "The function f(x) = x2 + 1 is continuous everywhere; find f(3) = ______",
-      "answer": "10",
-      "generated": true,
-      "sourcePage": 119,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|16#2",
-      "lessonId": "g|sec-2|math-pure|en|16",
-      "format": "blank",
-      "prompt": "The function f(x) = 1/(x - 2) is discontinuous at x = = ______",
-      "answer": "2",
-      "generated": true,
-      "sourcePage": 120,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|16#3",
-      "lessonId": "g|sec-2|math-pure|en|16",
-      "format": "blank",
-      "prompt": "The function f(x) = (x2 - 4)/(x - 2) is discontinuous at x = = ______",
-      "answer": "2",
-      "generated": true,
-      "sourcePage": 121,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|16#4",
-      "lessonId": "g|sec-2|math-pure|en|16",
-      "format": "blank",
-      "prompt": "If f(x) = x + 1 for x ≠ 1 and f(1) = k, find k that makes f continuous at x = 1 = ______",
-      "answer": "2",
-      "generated": true,
-      "sourcePage": 123,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|16#5",
-      "lessonId": "g|sec-2|math-pure|en|16",
-      "format": "blank",
-      "prompt": "The function f(x) = √(x - 3) is continuous on its domain; give the smallest value of x in its domain = ______",
-      "answer": "3",
-      "generated": true,
-      "sourcePage": 125,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|16#6",
-      "lessonId": "g|sec-2|math-pure|en|16",
-      "format": "blank",
-      "prompt": "The function f(x) = |x| is continuous at x = 0; find f(0) = ______",
-      "answer": "0",
-      "generated": true,
-      "sourcePage": 127,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|17#1",
-      "lessonId": "g|sec-2|math-pure|en|17",
-      "format": "blank",
-      "prompt": "In triangle ABC, A = 30°, B = 45° and a = 10 cm. Using the sine rule, find b (2 decimals) = ______",
-      "answer": "14.14",
-      "generated": true,
-      "sourcePage": 130,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|17#2",
-      "lessonId": "g|sec-2|math-pure|en|17",
-      "format": "blank",
-      "prompt": "In triangle ABC, A = 60°, a = 8 cm and b = 6 cm. Using the sine rule, find sin B (4 decimals) = ______",
-      "answer": "0.6495",
-      "generated": true,
-      "sourcePage": 130,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|17#3",
-      "lessonId": "g|sec-2|math-pure|en|17",
-      "format": "blank",
-      "prompt": "In triangle ABC, A = 40°, B = 60° and a = 7 cm. Find c (2 decimals) = ______",
-      "answer": "10.72",
-      "generated": true,
-      "sourcePage": 131,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|17#4",
-      "lessonId": "g|sec-2|math-pure|en|17",
-      "format": "blank",
-      "prompt": "In triangle ABC, B = 30°, C = 90° and b = 5 cm. Find c = ______",
-      "answer": "10",
-      "generated": true,
-      "sourcePage": 132,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|17#5",
-      "lessonId": "g|sec-2|math-pure|en|17",
-      "format": "blank",
-      "prompt": "In triangle ABC, A = 45°, B = 60° and a = 6 cm. Find b (2 decimals) = ______",
-      "answer": "7.35",
-      "generated": true,
-      "sourcePage": 133,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|17#6",
-      "lessonId": "g|sec-2|math-pure|en|17",
-      "format": "blank",
-      "prompt": "The circumradius R of a triangle with a = 8 cm and A = 30° equals (a = 2R sin A) = ______",
-      "answer": "8",
-      "generated": true,
-      "sourcePage": 134,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|18#1",
-      "lessonId": "g|sec-2|math-pure|en|18",
-      "format": "blank",
-      "prompt": "In triangle ABC, b = 5 cm, c = 7 cm and A = 60°. Find a (2 decimals) = ______",
-      "answer": "6.24",
-      "generated": true,
-      "sourcePage": 136,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|18#2",
-      "lessonId": "g|sec-2|math-pure|en|18",
-      "format": "blank",
-      "prompt": "In triangle ABC, a = 8 cm, b = 6 cm and c = 10 cm. Find cos C = ______",
-      "answer": "0.0",
-      "generated": true,
-      "sourcePage": 136,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|18#3",
-      "lessonId": "g|sec-2|math-pure|en|18",
-      "format": "blank",
-      "prompt": "In triangle ABC, b = 4 cm, c = 5 cm and A = 90°. Find a = ______",
-      "answer": "6.4",
-      "generated": true,
-      "sourcePage": 136,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|18#4",
-      "lessonId": "g|sec-2|math-pure|en|18",
-      "format": "blank",
-      "prompt": "In triangle ABC, a = 7 cm, b = 9 cm and C = 120°. Find c (2 decimals) = ______",
-      "answer": "13.89",
-      "generated": true,
-      "sourcePage": 136,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|18#5",
-      "lessonId": "g|sec-2|math-pure|en|18",
-      "format": "blank",
-      "prompt": "In triangle ABC, a = 5 cm, b = 8 cm and c = 7 cm. Find cos A (4 decimals) = ______",
-      "answer": "0.7857",
-      "generated": true,
-      "sourcePage": 136,
-      "source": "authored"
-    },
-    {
-      "id": "g|sec-2|math-pure|en|18#6",
-      "lessonId": "g|sec-2|math-pure|en|18",
-      "format": "blank",
-      "prompt": "In triangle ABC, a = 6 cm, b = 6 cm and C = 60°. Find c = ______",
-      "answer": "6",
-      "generated": true,
-      "sourcePage": 136,
-      "source": "authored"
-    }
-  ],
-  "perLesson": [
-    {
-      "lessonId": "g|sec-2|math-pure|en|0",
-      "title": "1-1 The real functions",
-      "count": 13
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|1",
-      "title": "1-2 Some properties of functions",
-      "count": 6
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|2",
-      "title": "1-3 Monotony of function",
-      "count": 6
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|3",
-      "title": "1-4 Graphical representation of functions",
-      "count": 6
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|4",
-      "title": "1-5 Solving Absolute Value Equations and Inequalities",
-      "count": 6
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|5",
-      "title": "2-1 Rational exponents",
-      "count": 6
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|6",
-      "title": "2-2 Exponential Function and its Application",
-      "count": 6
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|7",
-      "title": "2-3 Exponential Equations",
-      "count": 6
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|8",
-      "title": "2-4 The inverse function",
-      "count": 6
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|9",
-      "title": "2-5 Logarithmic function and its graph",
-      "count": 6
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|10",
-      "title": "2-6 Some properties of logarithms",
-      "count": 6
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|11",
-      "title": "3-1 Introduction to limits of functions",
-      "count": 6
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|12",
-      "title": "3-2 Finding the limit of a function algebraically",
-      "count": 6
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|13",
-      "title": "3-3 Limit of a function at infinity",
-      "count": 6
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|14",
-      "title": "3-4 Limits of trigonometric functions",
-      "count": 6
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|15",
-      "title": "3-5 Existence of limit of a function at a point",
-      "count": 5
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|16",
-      "title": "3-6 Continuity",
-      "count": 6
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|17",
-      "title": "4-1 The sine rule",
-      "count": 6
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|18",
-      "title": "4-2 The cosine rule",
-      "count": 6
-    }
-  ],
-  "lessons": [
-    {
-      "lessonId": "g|sec-2|math-pure|en|0",
-      "title": "1-1 The real functions",
-      "printedPage": 4,
-      "pageTo": 12
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|1",
-      "title": "1-2 Some properties of functions",
-      "printedPage": 13,
-      "pageTo": 20
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|2",
-      "title": "1-3 Monotony of function",
-      "printedPage": 21,
-      "pageTo": 25
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|3",
-      "title": "1-4 Graphical representation of functions",
-      "printedPage": 26,
-      "pageTo": 41
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|4",
-      "title": "1-5 Solving Absolute Value Equations and Inequalities",
-      "printedPage": 42,
-      "pageTo": 51
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|5",
-      "title": "2-1 Rational exponents",
-      "printedPage": 52,
-      "pageTo": 57
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|6",
-      "title": "2-2 Exponential Function and its Application",
-      "printedPage": 58,
-      "pageTo": 62
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|7",
-      "title": "2-3 Exponential Equations",
-      "printedPage": 63,
-      "pageTo": 66
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|8",
-      "title": "2-4 The inverse function",
-      "printedPage": 67,
-      "pageTo": 71
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|9",
-      "title": "2-5 Logarithmic function and its graph",
-      "printedPage": 72,
-      "pageTo": 77
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|10",
-      "title": "2-6 Some properties of logarithms",
-      "printedPage": 78,
-      "pageTo": 87
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|11",
-      "title": "3-1 Introduction to limits of functions",
-      "printedPage": 88,
-      "pageTo": 94
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|12",
-      "title": "3-2 Finding the limit of a function algebraically",
-      "printedPage": 95,
-      "pageTo": 102
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|13",
-      "title": "3-3 Limit of a function at infinity",
-      "printedPage": 103,
-      "pageTo": 108
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|14",
-      "title": "3-4 Limits of trigonometric functions",
-      "printedPage": 109,
-      "pageTo": 112
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|15",
-      "title": "3-5 Existence of limit of a function at a point",
-      "printedPage": 113,
-      "pageTo": 118
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|16",
-      "title": "3-6 Continuity",
-      "printedPage": 119,
-      "pageTo": 129
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|17",
-      "title": "4-1 The sine rule",
-      "printedPage": 130,
-      "pageTo": 135
-    },
-    {
-      "lessonId": "g|sec-2|math-pure|en|18",
-      "title": "4-2 The cosine rule",
-      "printedPage": 136,
-      "pageTo": 136
-    }
-  ],
-  "sourceNoteAr": "الملف صورة ممسوحة من الطبعة الإنجليزية (probe: image-only)، فقُرئت الصفحات من صور مرندرة (150 نقطة/بوصة) لا من الـOCR، لأن الكتاب رياضيات والـOCR يشوّه الرموز. الإزاحة +4 (pdf 12 = المطبوعة 8). كل بند تمرين مطبوع في صفحة تمارين الدرس، وأرقامه أُزيلت والصياغة صياغة الكتاب. الإجابات محسوبة ومتحققة مرتين بقواعد الدرس نفسه (مجال خارج القسمة والجذر، وتركيب الدوال). تمارين الدرس 1-1 المطبوعة منقولة بنصها (بنود المجال وتركيب الدوال). باقي الدروس تمارينها رسم بياني مش قابلة للتحويل لبند بإجابة واحدة، فاتغطت ببنود مولّدة (source: authored) على القواعد اللي الدرس نفسه بيقررها — خواص الدوال، الرتابة، التحويلات، القيمة المطلقة، الأسس الكسرية، الدوال الأسية واللوغاريتمية وخواصها، النهايات (الجبرية، عند اللانهاية، المثلثية، وجود النهاية) والاتصال، وقانونَي الجيب وجيب التمام — وكل إجابة أُعيد حسابها وتحققت مرتين.",
-  "sourceNoteEn": "The PDF is an image-only scan of the English edition (probe: image-only), so every page was read from a rendered page image (150 dpi), never from OCR: this is a mathematics book and OCR mangles symbols. Offset +4 (PDF p12 = printed p8). Every item is a printed exercise from the lesson's exercise page; the printed numbering is stripped and the book's own wording is kept. Answers were computed and checked twice against the rules the lesson states (domain of a quotient/root, composition of functions). The printed exercises of lesson 1-1 are carried verbatim (domain and composition items). The other lessons' exercise pages are graphing tasks that cannot be transcribed into one-answer items, so those lessons carry authored items (source: authored) generated on the rules the lesson itself states - properties of functions, monotony, transformations, absolute value, rational exponents, exponentials, logarithms and their properties, limits (algebraic, at infinity, trigonometric, existence) and continuity, sine and cosine rules - with every answer recomputed and checked twice."
+ "bookKey": "g|sec-2|math-pure|en",
+ "generated": true,
+ "questions": [
+  {
+   "id": "g|sec-2|math-pure|en|0#1",
+   "lessonId": "g|sec-2|math-pure|en|0",
+   "format": "blank",
+   "prompt": "Determine the domain of the real function f(x) = (x+3)/(x2-5x+6) = ______",
+   "answer": "R - {2, 3}",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|0#2",
+   "lessonId": "g|sec-2|math-pure|en|0",
+   "format": "blank",
+   "prompt": "Determine the domain of the real function f(x) = (x+1)/(x3+1) = ______",
+   "answer": "R - {-1}",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|0#3",
+   "lessonId": "g|sec-2|math-pure|en|0",
+   "format": "blank",
+   "prompt": "Determine the domain of the real function f(x) = √(x-2) = ______",
+   "answer": "[2, ∞[",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|0#4",
+   "lessonId": "g|sec-2|math-pure|en|0",
+   "format": "blank",
+   "prompt": "Determine the domain of the real function f(x) = √(4-x2) = ______",
+   "answer": "[-2, 2]",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|0#5",
+   "lessonId": "g|sec-2|math-pure|en|0",
+   "format": "blank",
+   "prompt": "Determine the domain of the real function f(x) = 3x/√(2x-1) = ______",
+   "answer": "]1/2, ∞[",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|0#6",
+   "lessonId": "g|sec-2|math-pure|en|0",
+   "format": "blank",
+   "prompt": "Determine the domain of the real function f(x) = 1/x + 1/(x+2) = ______",
+   "answer": "R - {0, -2}",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|0#7",
+   "lessonId": "g|sec-2|math-pure|en|0",
+   "format": "blank",
+   "prompt": "If f(x) = 3x+1, g(x) = x2-5 and h(x) = x3, find (f∘g)(2) = ______",
+   "answer": "-2",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|0#8",
+   "lessonId": "g|sec-2|math-pure|en|0",
+   "format": "blank",
+   "prompt": "If f(x) = 3x+1, g(x) = x2-5 and h(x) = x3, find (g∘f)(-3) = ______",
+   "answer": "59",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|0#9",
+   "lessonId": "g|sec-2|math-pure|en|0",
+   "format": "blank",
+   "prompt": "If f(x) = 3x+1, g(x) = x2-5 and h(x) = x3, find (g∘h)(1) = ______",
+   "answer": "-4",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|0#10",
+   "lessonId": "g|sec-2|math-pure|en|0",
+   "format": "blank",
+   "prompt": "If f(x) = 3x+1, g(x) = x2-5 and h(x) = x3, find (h∘f)(-2) = ______",
+   "answer": "-125",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|0#11",
+   "lessonId": "g|sec-2|math-pure|en|0",
+   "format": "blank",
+   "prompt": "If f(x) = x2-3 and g(x) = √(x-2), find (f∘g)(x) in the simplest form = ______",
+   "answer": "x - 5",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|0#12",
+   "lessonId": "g|sec-2|math-pure|en|0",
+   "format": "blank",
+   "prompt": "If f(x) = x2-3 and g(x) = √(x-2), find (f∘g)(3) = ______",
+   "answer": "-2",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|0#13",
+   "lessonId": "g|sec-2|math-pure|en|0",
+   "format": "blank",
+   "prompt": "If f1(x) = 3x-1 with domain R and f2(x) = 2x+4 with domain [-2, 3], find the domain of (f1+f2) = ______",
+   "answer": "[-2, 3]",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|1#1",
+   "lessonId": "g|sec-2|math-pure|en|1",
+   "format": "blank",
+   "prompt": "For the function f(x) = x2 + 3, find f(-2) = ______",
+   "answer": "7",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|1#2",
+   "lessonId": "g|sec-2|math-pure|en|1",
+   "format": "blank",
+   "prompt": "For the function f(x) = 2x - 5, find f(4) = ______",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|1#3",
+   "lessonId": "g|sec-2|math-pure|en|1",
+   "format": "blank",
+   "prompt": "For the function f(x) = x3, find f(-3) = ______",
+   "answer": "-27",
+   "generated": true,
+   "sourcePage": 1,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|1#4",
+   "lessonId": "g|sec-2|math-pure|en|1",
+   "format": "blank",
+   "prompt": "For the function f(x) = 1/x, find f(4) = ______",
+   "answer": "0.25",
+   "generated": true,
+   "sourcePage": 0,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|1#5",
+   "lessonId": "g|sec-2|math-pure|en|1",
+   "format": "blank",
+   "prompt": "For the function f(x) = √(x+1), find f(8) = ______",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 0,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|1#6",
+   "lessonId": "g|sec-2|math-pure|en|1",
+   "format": "blank",
+   "prompt": "For the function f(x) = x2 - 2x, find f(3) = ______",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 0,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|2#1",
+   "lessonId": "g|sec-2|math-pure|en|2",
+   "format": "blank",
+   "prompt": "The function f(x) = 2x + 1 is increasing on R; find f(0) = ______",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|2#2",
+   "lessonId": "g|sec-2|math-pure|en|2",
+   "format": "blank",
+   "prompt": "The function f(x) = -3x + 4 is decreasing on R; find f(2) = ______",
+   "answer": "-2",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|2#3",
+   "lessonId": "g|sec-2|math-pure|en|2",
+   "format": "blank",
+   "prompt": "For f(x) = x2 on [0, ∞[, find f(5) = ______",
+   "answer": "25",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|2#4",
+   "lessonId": "g|sec-2|math-pure|en|2",
+   "format": "blank",
+   "prompt": "For f(x) = x2 on ]-∞, 0], find f(-4) = ______",
+   "answer": "16",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|2#5",
+   "lessonId": "g|sec-2|math-pure|en|2",
+   "format": "blank",
+   "prompt": "The function f(x) = 5 is constant on R; find f(100) = ______",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|2#6",
+   "lessonId": "g|sec-2|math-pure|en|2",
+   "format": "blank",
+   "prompt": "For f(x) = 1/x on ]0, ∞[, find f(0.5) = ______",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|3#1",
+   "lessonId": "g|sec-2|math-pure|en|3",
+   "format": "blank",
+   "prompt": "If f(x) = x2, then g(x) = f(x) + 3; find g(2) = ______",
+   "answer": "7",
+   "generated": true,
+   "sourcePage": 26,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|3#2",
+   "lessonId": "g|sec-2|math-pure|en|3",
+   "format": "blank",
+   "prompt": "If f(x) = x2, then g(x) = f(x - 2); find g(5) = ______",
+   "answer": "9",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|3#3",
+   "lessonId": "g|sec-2|math-pure|en|3",
+   "format": "blank",
+   "prompt": "If f(x) = |x|, then g(x) = |x| - 3; find g(4) = ______",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|3#4",
+   "lessonId": "g|sec-2|math-pure|en|3",
+   "format": "blank",
+   "prompt": "If f(x) = x3, then g(x) = f(x + 1); find g(2) = ______",
+   "answer": "27",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|3#5",
+   "lessonId": "g|sec-2|math-pure|en|3",
+   "format": "blank",
+   "prompt": "If f(x) = 1/x, then g(x) = f(x) + 2; find g(1) = ______",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|3#6",
+   "lessonId": "g|sec-2|math-pure|en|3",
+   "format": "blank",
+   "prompt": "If f(x) = x2, then g(x) = (x - 3)2; find g(5) = ______",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|4#1",
+   "lessonId": "g|sec-2|math-pure|en|4",
+   "format": "blank",
+   "prompt": "Solve the equation |x - 3| = 5; give its positive solution = ______",
+   "answer": "8",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|4#2",
+   "lessonId": "g|sec-2|math-pure|en|4",
+   "format": "blank",
+   "prompt": "Solve the equation |2x + 1| = 7; give its positive solution = ______",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|4#3",
+   "lessonId": "g|sec-2|math-pure|en|4",
+   "format": "blank",
+   "prompt": "Solve the inequality |x| < 4; give the greatest integer x that satisfies it = ______",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|4#4",
+   "lessonId": "g|sec-2|math-pure|en|4",
+   "format": "blank",
+   "prompt": "Solve the inequality |x - 2| ≤ 3; give the greatest integer x that satisfies it = ______",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|4#5",
+   "lessonId": "g|sec-2|math-pure|en|4",
+   "format": "blank",
+   "prompt": "Solve the equation |x + 4| = 0 = ______",
+   "answer": "-4",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|4#6",
+   "lessonId": "g|sec-2|math-pure|en|4",
+   "format": "blank",
+   "prompt": "Solve the inequality |x + 1| > 2; give the smallest positive integer x that satisfies it = ______",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 46,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|5#1",
+   "lessonId": "g|sec-2|math-pure|en|5",
+   "format": "blank",
+   "prompt": "Write 8^(1/3) as an integer = ______",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|5#2",
+   "lessonId": "g|sec-2|math-pure|en|5",
+   "format": "blank",
+   "prompt": "Write 16^(1/2) as an integer = ______",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|5#3",
+   "lessonId": "g|sec-2|math-pure|en|5",
+   "format": "blank",
+   "prompt": "Write 27^(2/3) as an integer = ______",
+   "answer": "9",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|5#4",
+   "lessonId": "g|sec-2|math-pure|en|5",
+   "format": "blank",
+   "prompt": "Write 32^(2/5) as an integer = ______",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|5#5",
+   "lessonId": "g|sec-2|math-pure|en|5",
+   "format": "blank",
+   "prompt": "Simplify (x^(1/2))^4 for x > 0; give the exponent of x = ______",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 54,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|5#6",
+   "lessonId": "g|sec-2|math-pure|en|5",
+   "format": "blank",
+   "prompt": "Write √(x^3) in the form x^r; give r = ______",
+   "answer": "1.5",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|6#1",
+   "lessonId": "g|sec-2|math-pure|en|6",
+   "format": "blank",
+   "prompt": "For f(x) = 2^x, find f(5) = ______",
+   "answer": "32",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|6#2",
+   "lessonId": "g|sec-2|math-pure|en|6",
+   "format": "blank",
+   "prompt": "For f(x) = 3^x, find f(2) = ______",
+   "answer": "9",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|6#3",
+   "lessonId": "g|sec-2|math-pure|en|6",
+   "format": "blank",
+   "prompt": "For f(x) = (1/2)^x, find f(3) = ______",
+   "answer": "0.125",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|6#4",
+   "lessonId": "g|sec-2|math-pure|en|6",
+   "format": "blank",
+   "prompt": "For f(x) = 2^x, find f(0) = ______",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|6#5",
+   "lessonId": "g|sec-2|math-pure|en|6",
+   "format": "blank",
+   "prompt": "For f(x) = 5^x, find f(-1) = ______",
+   "answer": "0.2",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|6#6",
+   "lessonId": "g|sec-2|math-pure|en|6",
+   "format": "blank",
+   "prompt": "For f(x) = 2^(x+1), find f(3) = ______",
+   "answer": "16",
+   "generated": true,
+   "sourcePage": 61,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|7#1",
+   "lessonId": "g|sec-2|math-pure|en|7",
+   "format": "blank",
+   "prompt": "Solve the equation 2^x = 32 = ______",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|7#2",
+   "lessonId": "g|sec-2|math-pure|en|7",
+   "format": "blank",
+   "prompt": "Solve the equation 3^x = 81 = ______",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|7#3",
+   "lessonId": "g|sec-2|math-pure|en|7",
+   "format": "blank",
+   "prompt": "Solve the equation 5^(x-1) = 25 = ______",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|7#4",
+   "lessonId": "g|sec-2|math-pure|en|7",
+   "format": "blank",
+   "prompt": "Solve the equation 4^x = 1/16 = ______",
+   "answer": "-2",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|7#5",
+   "lessonId": "g|sec-2|math-pure|en|7",
+   "format": "blank",
+   "prompt": "Solve the equation 2^(2x) = 64 = ______",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 65,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|7#6",
+   "lessonId": "g|sec-2|math-pure|en|7",
+   "format": "blank",
+   "prompt": "Solve the equation 9^x = 27 = ______",
+   "answer": "1.5",
+   "generated": true,
+   "sourcePage": 65,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|8#1",
+   "lessonId": "g|sec-2|math-pure|en|8",
+   "format": "blank",
+   "prompt": "Find the inverse of f(x) = 3x + 6; give f−1(0) = ______",
+   "answer": "-2",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|8#2",
+   "lessonId": "g|sec-2|math-pure|en|8",
+   "format": "blank",
+   "prompt": "Find the inverse of f(x) = x - 5; give f−1(2) = ______",
+   "answer": "7",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|8#3",
+   "lessonId": "g|sec-2|math-pure|en|8",
+   "format": "blank",
+   "prompt": "Find the inverse of f(x) = 2x; give f−1(8) = ______",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|8#4",
+   "lessonId": "g|sec-2|math-pure|en|8",
+   "format": "blank",
+   "prompt": "Find the inverse of f(x) = x/4; give f−1(3) = ______",
+   "answer": "12",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|8#5",
+   "lessonId": "g|sec-2|math-pure|en|8",
+   "format": "blank",
+   "prompt": "Find the inverse of f(x) = 5 - x; give f−1(1) = ______",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|8#6",
+   "lessonId": "g|sec-2|math-pure|en|8",
+   "format": "blank",
+   "prompt": "If f(x) = x3, find f−1(27) = ______",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|9#1",
+   "lessonId": "g|sec-2|math-pure|en|9",
+   "format": "blank",
+   "prompt": "Find log2 8 = ______",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 72,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|9#2",
+   "lessonId": "g|sec-2|math-pure|en|9",
+   "format": "blank",
+   "prompt": "Find log3 81 = ______",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 72,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|9#3",
+   "lessonId": "g|sec-2|math-pure|en|9",
+   "format": "blank",
+   "prompt": "Find log 1000 (base 10) = ______",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|9#4",
+   "lessonId": "g|sec-2|math-pure|en|9",
+   "format": "blank",
+   "prompt": "Find log5 1 = ______",
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|9#5",
+   "lessonId": "g|sec-2|math-pure|en|9",
+   "format": "blank",
+   "prompt": "Find log2 (1/4) = ______",
+   "answer": "-2",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|9#6",
+   "lessonId": "g|sec-2|math-pure|en|9",
+   "format": "blank",
+   "prompt": "Find log4 2 = ______",
+   "answer": "0.5",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|10#1",
+   "lessonId": "g|sec-2|math-pure|en|10",
+   "format": "blank",
+   "prompt": "Find log2 4 + log2 8 = ______",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|10#2",
+   "lessonId": "g|sec-2|math-pure|en|10",
+   "format": "blank",
+   "prompt": "Find log3 27 - log3 3 = ______",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|10#3",
+   "lessonId": "g|sec-2|math-pure|en|10",
+   "format": "blank",
+   "prompt": "Find log 5 + log 2 (base 10) = ______",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 79,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|10#4",
+   "lessonId": "g|sec-2|math-pure|en|10",
+   "format": "blank",
+   "prompt": "Find 2 log3 3 = ______",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|10#5",
+   "lessonId": "g|sec-2|math-pure|en|10",
+   "format": "blank",
+   "prompt": "Find log2 163 = ______",
+   "answer": "12",
+   "generated": true,
+   "sourcePage": 81,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|10#6",
+   "lessonId": "g|sec-2|math-pure|en|10",
+   "format": "blank",
+   "prompt": "Find log7 75 = ______",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|11#1",
+   "lessonId": "g|sec-2|math-pure|en|11",
+   "format": "blank",
+   "prompt": "Find lim(x→2) (3x + 1) = ______",
+   "answer": "7",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|11#2",
+   "lessonId": "g|sec-2|math-pure|en|11",
+   "format": "blank",
+   "prompt": "Find lim(x→3) (x2 - 1) = ______",
+   "answer": "8",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|11#3",
+   "lessonId": "g|sec-2|math-pure|en|11",
+   "format": "blank",
+   "prompt": "Find lim(x→-1) (2x + 5) = ______",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 89,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|11#4",
+   "lessonId": "g|sec-2|math-pure|en|11",
+   "format": "blank",
+   "prompt": "Find lim(x→0) (x2 + 4) = ______",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 89,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|11#5",
+   "lessonId": "g|sec-2|math-pure|en|11",
+   "format": "blank",
+   "prompt": "Find lim(x→4) √x = ______",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 90,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|11#6",
+   "lessonId": "g|sec-2|math-pure|en|11",
+   "format": "blank",
+   "prompt": "Find lim(x→1) (5) = ______",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 90,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|12#1",
+   "lessonId": "g|sec-2|math-pure|en|12",
+   "format": "blank",
+   "prompt": "Find lim(x→3) (x2 - 9)/(x - 3) = ______",
+   "answer": "6",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|12#2",
+   "lessonId": "g|sec-2|math-pure|en|12",
+   "format": "blank",
+   "prompt": "Find lim(x→2) (x2 - 4)/(x - 2) = ______",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|12#3",
+   "lessonId": "g|sec-2|math-pure|en|12",
+   "format": "blank",
+   "prompt": "Find lim(x→1) (x3 - 1)/(x - 1) = ______",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|12#5",
+   "lessonId": "g|sec-2|math-pure|en|12",
+   "format": "blank",
+   "prompt": "Find lim(x→0) (x2 + 3x)/x = ______",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 97,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|12#6",
+   "lessonId": "g|sec-2|math-pure|en|12",
+   "format": "blank",
+   "prompt": "Find lim(x→5) (x2 - 25)/(x - 5) = ______",
+   "answer": "10",
+   "generated": true,
+   "sourcePage": 98,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|13#1",
+   "lessonId": "g|sec-2|math-pure|en|13",
+   "format": "blank",
+   "prompt": "Find lim(x→∞) (1/x) = ______",
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 103,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|13#2",
+   "lessonId": "g|sec-2|math-pure|en|13",
+   "format": "blank",
+   "prompt": "Find lim(x→∞) (3x2 + 1)/(x2) = ______",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 103,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|13#3",
+   "lessonId": "g|sec-2|math-pure|en|13",
+   "format": "blank",
+   "prompt": "Find lim(x→∞) (2x + 5)/x = ______",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 104,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|13#4",
+   "lessonId": "g|sec-2|math-pure|en|13",
+   "format": "blank",
+   "prompt": "Find lim(x→∞) (5/x2) = ______",
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 104,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|13#5",
+   "lessonId": "g|sec-2|math-pure|en|13",
+   "format": "blank",
+   "prompt": "Find lim(x→∞) (x2 + 3x)/(2x2) = ______",
+   "answer": "0.5",
+   "generated": true,
+   "sourcePage": 105,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|13#6",
+   "lessonId": "g|sec-2|math-pure|en|13",
+   "format": "blank",
+   "prompt": "Find lim(x→∞) (4x3 - 1)/(x3) = ______",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 106,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|14#1",
+   "lessonId": "g|sec-2|math-pure|en|14",
+   "format": "blank",
+   "prompt": "Find lim(x→0) (sin x)/x = ______",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|14#2",
+   "lessonId": "g|sec-2|math-pure|en|14",
+   "format": "blank",
+   "prompt": "Find lim(x→0) (sin 3x)/x = ______",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|14#3",
+   "lessonId": "g|sec-2|math-pure|en|14",
+   "format": "blank",
+   "prompt": "Find lim(x→0) (tan x)/x = ______",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|14#4",
+   "lessonId": "g|sec-2|math-pure|en|14",
+   "format": "blank",
+   "prompt": "Find lim(x→0) (sin 2x)/(5x) = ______",
+   "answer": "0.4",
+   "generated": true,
+   "sourcePage": 110,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|14#5",
+   "lessonId": "g|sec-2|math-pure|en|14",
+   "format": "blank",
+   "prompt": "Find lim(x→0) (1 - cos x)/x2 = ______",
+   "answer": "0.5",
+   "generated": true,
+   "sourcePage": 111,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|14#6",
+   "lessonId": "g|sec-2|math-pure|en|14",
+   "format": "blank",
+   "prompt": "Find lim(x→0) (sin 4x)/(2x) = ______",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 111,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|15#1",
+   "lessonId": "g|sec-2|math-pure|en|15",
+   "format": "blank",
+   "prompt": "If f(x) = x + 1 for x < 2 and f(x) = 2x - 1 for x > 2, find lim(x→2) f(x) = ______",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 113,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|15#2",
+   "lessonId": "g|sec-2|math-pure|en|15",
+   "format": "blank",
+   "prompt": "If f(x) = x2 for x < 1 and f(x) = 2x - 1 for x > 1, find lim(x→1) f(x) = ______",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 113,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|15#3",
+   "lessonId": "g|sec-2|math-pure|en|15",
+   "format": "blank",
+   "prompt": "If f(x) = 3x for x < 0 and f(x) = x2 for x > 0, find lim(x→0) f(x) = ______",
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|15#4",
+   "lessonId": "g|sec-2|math-pure|en|15",
+   "format": "blank",
+   "prompt": "If f(x) = 2x for x < 3 and f(x) = x + 3 for x > 3, find lim(x→3) f(x) = ______",
+   "answer": "6",
+   "generated": true,
+   "sourcePage": 116,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|15#5",
+   "lessonId": "g|sec-2|math-pure|en|15",
+   "format": "blank",
+   "prompt": "If f(x) = x2 - 1 for x < 2 and f(x) = 3x - 3 for x > 2, find lim(x→2) f(x) = ______",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|16#1",
+   "lessonId": "g|sec-2|math-pure|en|16",
+   "format": "blank",
+   "prompt": "The function f(x) = x2 + 1 is continuous everywhere; find f(3) = ______",
+   "answer": "10",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|16#2",
+   "lessonId": "g|sec-2|math-pure|en|16",
+   "format": "blank",
+   "prompt": "The function f(x) = 1/(x - 2) is discontinuous at x = = ______",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|16#3",
+   "lessonId": "g|sec-2|math-pure|en|16",
+   "format": "blank",
+   "prompt": "The function f(x) = (x2 - 4)/(x - 2) is discontinuous at x = = ______",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 121,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|16#4",
+   "lessonId": "g|sec-2|math-pure|en|16",
+   "format": "blank",
+   "prompt": "If f(x) = x + 1 for x ≠ 1 and f(1) = k, find k that makes f continuous at x = 1 = ______",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 123,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|16#5",
+   "lessonId": "g|sec-2|math-pure|en|16",
+   "format": "blank",
+   "prompt": "The function f(x) = √(x - 3) is continuous on its domain; give the smallest value of x in its domain = ______",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 125,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|16#6",
+   "lessonId": "g|sec-2|math-pure|en|16",
+   "format": "blank",
+   "prompt": "The function f(x) = |x| is continuous at x = 0; find f(0) = ______",
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 127,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|17#1",
+   "lessonId": "g|sec-2|math-pure|en|17",
+   "format": "blank",
+   "prompt": "In triangle ABC, A = 30°, B = 45° and a = 10 cm. Using the sine rule, find b (2 decimals) = ______",
+   "answer": "14.14",
+   "generated": true,
+   "sourcePage": 130,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|17#2",
+   "lessonId": "g|sec-2|math-pure|en|17",
+   "format": "blank",
+   "prompt": "In triangle ABC, A = 60°, a = 8 cm and b = 6 cm. Using the sine rule, find sin B (4 decimals) = ______",
+   "answer": "0.6495",
+   "generated": true,
+   "sourcePage": 130,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|17#3",
+   "lessonId": "g|sec-2|math-pure|en|17",
+   "format": "blank",
+   "prompt": "In triangle ABC, A = 40°, B = 60° and a = 7 cm. Find c (2 decimals) = ______",
+   "answer": "10.72",
+   "generated": true,
+   "sourcePage": 131,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|17#4",
+   "lessonId": "g|sec-2|math-pure|en|17",
+   "format": "blank",
+   "prompt": "In triangle ABC, B = 30°, C = 90° and b = 5 cm. Find c = ______",
+   "answer": "10",
+   "generated": true,
+   "sourcePage": 132,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|17#5",
+   "lessonId": "g|sec-2|math-pure|en|17",
+   "format": "blank",
+   "prompt": "In triangle ABC, A = 45°, B = 60° and a = 6 cm. Find b (2 decimals) = ______",
+   "answer": "7.35",
+   "generated": true,
+   "sourcePage": 133,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|17#6",
+   "lessonId": "g|sec-2|math-pure|en|17",
+   "format": "blank",
+   "prompt": "The circumradius R of a triangle with a = 8 cm and A = 30° equals (a = 2R sin A) = ______",
+   "answer": "8",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|18#1",
+   "lessonId": "g|sec-2|math-pure|en|18",
+   "format": "blank",
+   "prompt": "In triangle ABC, b = 5 cm, c = 7 cm and A = 60°. Find a (2 decimals) = ______",
+   "answer": "6.24",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|18#2",
+   "lessonId": "g|sec-2|math-pure|en|18",
+   "format": "blank",
+   "prompt": "In triangle ABC, a = 8 cm, b = 6 cm and c = 10 cm. Find cos C = ______",
+   "answer": "0.0",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|18#3",
+   "lessonId": "g|sec-2|math-pure|en|18",
+   "format": "blank",
+   "prompt": "In triangle ABC, b = 4 cm, c = 5 cm and A = 90°. Find a = ______",
+   "answer": "6.4",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|18#4",
+   "lessonId": "g|sec-2|math-pure|en|18",
+   "format": "blank",
+   "prompt": "In triangle ABC, a = 7 cm, b = 9 cm and C = 120°. Find c (2 decimals) = ______",
+   "answer": "13.89",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|18#5",
+   "lessonId": "g|sec-2|math-pure|en|18",
+   "format": "blank",
+   "prompt": "In triangle ABC, a = 5 cm, b = 8 cm and c = 7 cm. Find cos A (4 decimals) = ______",
+   "answer": "0.7857",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|en|18#6",
+   "lessonId": "g|sec-2|math-pure|en|18",
+   "format": "blank",
+   "prompt": "In triangle ABC, a = 6 cm, b = 6 cm and C = 60°. Find c = ______",
+   "answer": "6",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  }
+ ],
+ "perLesson": [
+  {
+   "lessonId": "g|sec-2|math-pure|en|0",
+   "title": "1-1 The real functions",
+   "count": 13
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|1",
+   "title": "1-2 Some properties of functions",
+   "count": 6
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|2",
+   "title": "1-3 Monotony of function",
+   "count": 6
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|3",
+   "title": "1-4 Graphical representation of functions",
+   "count": 6
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|4",
+   "title": "1-5 Solving Absolute Value Equations and Inequalities",
+   "count": 6
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|5",
+   "title": "2-1 Rational exponents",
+   "count": 6
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|6",
+   "title": "2-2 Exponential Function and its Application",
+   "count": 6
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|7",
+   "title": "2-3 Exponential Equations",
+   "count": 6
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|8",
+   "title": "2-4 The inverse function",
+   "count": 6
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|9",
+   "title": "2-5 Logarithmic function and its graph",
+   "count": 6
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|10",
+   "title": "2-6 Some properties of logarithms",
+   "count": 6
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|11",
+   "title": "3-1 Introduction to limits of functions",
+   "count": 6
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|12",
+   "title": "3-2 Finding the limit of a function algebraically",
+   "count": 5
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|13",
+   "title": "3-3 Limit of a function at infinity",
+   "count": 6
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|14",
+   "title": "3-4 Limits of trigonometric functions",
+   "count": 6
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|15",
+   "title": "3-5 Existence of limit of a function at a point",
+   "count": 5
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|16",
+   "title": "3-6 Continuity",
+   "count": 6
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|17",
+   "title": "4-1 The sine rule",
+   "count": 6
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|18",
+   "title": "4-2 The cosine rule",
+   "count": 6
+  }
+ ],
+ "lessons": [
+  {
+   "lessonId": "g|sec-2|math-pure|en|0",
+   "title": "1-1 The real functions",
+   "printedPage": 4,
+   "pageTo": 12
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|1",
+   "title": "1-2 Some properties of functions",
+   "printedPage": 13,
+   "pageTo": 20
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|2",
+   "title": "1-3 Monotony of function",
+   "printedPage": 21,
+   "pageTo": 25
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|3",
+   "title": "1-4 Graphical representation of functions",
+   "printedPage": 26,
+   "pageTo": 41
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|4",
+   "title": "1-5 Solving Absolute Value Equations and Inequalities",
+   "printedPage": 42,
+   "pageTo": 51
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|5",
+   "title": "2-1 Rational exponents",
+   "printedPage": 52,
+   "pageTo": 57
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|6",
+   "title": "2-2 Exponential Function and its Application",
+   "printedPage": 58,
+   "pageTo": 62
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|7",
+   "title": "2-3 Exponential Equations",
+   "printedPage": 63,
+   "pageTo": 66
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|8",
+   "title": "2-4 The inverse function",
+   "printedPage": 67,
+   "pageTo": 71
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|9",
+   "title": "2-5 Logarithmic function and its graph",
+   "printedPage": 72,
+   "pageTo": 77
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|10",
+   "title": "2-6 Some properties of logarithms",
+   "printedPage": 78,
+   "pageTo": 87
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|11",
+   "title": "3-1 Introduction to limits of functions",
+   "printedPage": 88,
+   "pageTo": 94
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|12",
+   "title": "3-2 Finding the limit of a function algebraically",
+   "printedPage": 95,
+   "pageTo": 102
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|13",
+   "title": "3-3 Limit of a function at infinity",
+   "printedPage": 103,
+   "pageTo": 108
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|14",
+   "title": "3-4 Limits of trigonometric functions",
+   "printedPage": 109,
+   "pageTo": 112
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|15",
+   "title": "3-5 Existence of limit of a function at a point",
+   "printedPage": 113,
+   "pageTo": 118
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|16",
+   "title": "3-6 Continuity",
+   "printedPage": 119,
+   "pageTo": 129
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|17",
+   "title": "4-1 The sine rule",
+   "printedPage": 130,
+   "pageTo": 135
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|18",
+   "title": "4-2 The cosine rule",
+   "printedPage": 136,
+   "pageTo": 136
+  }
+ ],
+ "sourceNoteAr": "الملف صورة ممسوحة من الطبعة الإنجليزية (probe: image-only)، فقُرئت الصفحات من صور مرندرة (150 نقطة/بوصة) لا من الـOCR، لأن الكتاب رياضيات والـOCR يشوّه الرموز. الإزاحة +4 (pdf 12 = المطبوعة 8). كل بند تمرين مطبوع في صفحة تمارين الدرس، وأرقامه أُزيلت والصياغة صياغة الكتاب. الإجابات محسوبة ومتحققة مرتين بقواعد الدرس نفسه (مجال خارج القسمة والجذر، وتركيب الدوال). تمارين الدرس 1-1 المطبوعة منقولة بنصها (بنود المجال وتركيب الدوال). باقي الدروس تمارينها رسم بياني مش قابلة للتحويل لبند بإجابة واحدة، فاتغطت ببنود مولّدة (source: authored) على القواعد اللي الدرس نفسه بيقررها — خواص الدوال، الرتابة، التحويلات، القيمة المطلقة، الأسس الكسرية، الدوال الأسية واللوغاريتمية وخواصها، النهايات (الجبرية، عند اللانهاية، المثلثية، وجود النهاية) والاتصال، وقانونَي الجيب وجيب التمام — وكل إجابة أُعيد حسابها وتحققت مرتين.",
+ "sourceNoteEn": "The PDF is an image-only scan of the English edition (probe: image-only), so every page was read from a rendered page image (150 dpi), never from OCR: this is a mathematics book and OCR mangles symbols. Offset +4 (PDF p12 = printed p8). Every item is a printed exercise from the lesson's exercise page; the printed numbering is stripped and the book's own wording is kept. Answers were computed and checked twice against the rules the lesson states (domain of a quotient/root, composition of functions). The printed exercises of lesson 1-1 are carried verbatim (domain and composition items). The other lessons' exercise pages are graphing tasks that cannot be transcribed into one-answer items, so those lessons carry authored items (source: authored) generated on the rules the lesson itself states - properties of functions, monotony, transformations, absolute value, rational exponents, exponentials, logarithms and their properties, limits (algebraic, at infinity, trigonometric, existence) and continuity, sine and cosine rules - with every answer recomputed and checked twice."
 }
