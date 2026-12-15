@@ -856,6 +856,160 @@
    "generated": true,
    "sourcePage": 132,
    "source": "authored"
+  },
+  {
+   "id": "g|sec-3|statistics|fr|14#1",
+   "lessonId": "g|sec-3|statistics|fr|14",
+   "format": "mcq",
+   "prompt": "En statistique, un paramètre est :",
+   "answer": "une valeur numérique constante qui caractérise une population et qui est souvent inconnue",
+   "generated": true,
+   "sourcePage": 142,
+   "source": "authored",
+   "options": [
+    "une valeur numérique constante qui caractérise une population et qui est souvent inconnue",
+    "la moyenne arithmétique de l'échantillon",
+    "l'intervalle de confiance",
+    "l'erreur d'estimation"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|fr|14#2",
+   "lessonId": "g|sec-3|statistics|fr|14",
+   "format": "mcq",
+   "prompt": "Estimer la moyenne de la population par la moyenne arithmétique d'un échantillon aléatoire s'appelle :",
+   "answer": "une estimation ponctuelle",
+   "generated": true,
+   "sourcePage": 142,
+   "source": "authored",
+   "options": [
+    "une estimation ponctuelle",
+    "une estimation par intervalle",
+    "une erreur d'estimation",
+    "une valeur critique"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|fr|14#3",
+   "lessonId": "g|sec-3|statistics|fr|14",
+   "format": "mcq",
+   "prompt": "La valeur critique correspondant à un niveau de confiance de 95 % avec la distribution normale standard est :",
+   "answer": "1,96",
+   "generated": true,
+   "sourcePage": 143,
+   "source": "authored",
+   "options": [
+    "1,28",
+    "1,645",
+    "1,96",
+    "2,58"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|fr|14#4",
+   "lessonId": "g|sec-3|statistics|fr|14",
+   "format": "mcq",
+   "prompt": "À un niveau de confiance de 1 - a, l'erreur d'estimation E est déterminée par la relation :",
+   "answer": "E égale v multiplié par Z divisé par la racine carrée de n",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "authored",
+   "options": [
+    "E égale v multiplié par Z divisé par la racine carrée de n",
+    "E égale x divisé par n",
+    "E égale v multiplié par n",
+    "E égale Z divisé par v"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|fr|14#5",
+   "lessonId": "g|sec-3|statistics|fr|14",
+   "format": "mcq",
+   "prompt": "Si l'écart type v vaut 12,5, la taille de l'échantillon n vaut 49 et la valeur critique Z vaut 1,96, alors l'erreur d'estimation est égale à :",
+   "answer": "3,5",
+   "generated": true,
+   "sourcePage": 145,
+   "source": "authored",
+   "options": [
+    "1,75",
+    "3,5",
+    "5",
+    "12,5"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|fr|14#6",
+   "lessonId": "g|sec-3|statistics|fr|14",
+   "format": "mcq",
+   "prompt": "Si la moyenne de l'échantillon vaut 76,5 et l'erreur d'estimation vaut 3,5, alors l'intervalle de confiance est :",
+   "answer": "]73 ; 80[",
+   "generated": true,
+   "sourcePage": 145,
+   "source": "authored",
+   "options": [
+    "]73 ; 80[",
+    "]70 ; 83[",
+    "]76,5 ; 80[",
+    "]73 ; 76,5["
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|fr|14#7",
+   "lessonId": "g|sec-3|statistics|fr|14",
+   "format": "blank",
+   "prompt": "L'intervalle de confiance de la moyenne de la population s'écrit ] x - E ; ______ [.",
+   "answer": "x + E",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|statistics|fr|14#8",
+   "lessonId": "g|sec-3|statistics|fr|14",
+   "format": "mcq",
+   "prompt": "Les deux limites x - E et x + E sont appelées :",
+   "answer": "les limites inférieure et supérieure de l'intervalle de confiance",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "authored",
+   "options": [
+    "les limites inférieure et supérieure de l'intervalle de confiance",
+    "les valeurs critiques",
+    "les paramètres de la population",
+    "les variances de l'échantillon"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|fr|14#9",
+   "lessonId": "g|sec-3|statistics|fr|14",
+   "format": "mcq",
+   "prompt": "Pour trouver la valeur critique d'un niveau de confiance de 95 % dans le tableau de la loi normale standard, on recherche l'aire :",
+   "answer": "0,475",
+   "generated": true,
+   "sourcePage": 143,
+   "source": "authored",
+   "options": [
+    "0,95",
+    "0,475",
+    "0,05",
+    "0,025"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|fr|14#10",
+   "lessonId": "g|sec-3|statistics|fr|14",
+   "format": "mcq",
+   "prompt": "L'interprétation correcte d'un intervalle de confiance à 95 % est que si l'on choisit 100 échantillons aléatoires de même taille, on s'attend à ce que :",
+   "answer": "95 intervalles contiennent la vraie valeur de la moyenne de la population",
+   "generated": true,
+   "sourcePage": 146,
+   "source": "authored",
+   "options": [
+    "95 intervalles contiennent la vraie valeur de la moyenne de la population",
+    "tous les intervalles contiennent la vraie valeur de la moyenne",
+    "5 intervalles contiennent la vraie valeur de la moyenne",
+    "aucun intervalle ne contienne la vraie valeur de la moyenne"
+   ]
   }
  ],
  "perLesson": [
@@ -932,7 +1086,7 @@
   {
    "lessonId": "g|sec-3|statistics|fr|14",
    "title": "5 - 3 Estimation statistiques et les intervalles de confiance",
-   "count": 0
+   "count": 10
   }
  ],
  "lessons": [
@@ -1023,9 +1177,9 @@
   {
    "lessonId": "g|sec-3|statistics|fr|14",
    "title": "5 - 3 Estimation statistiques et les intervalles de confiance",
-   "printedPage": 138,
-   "pageTo": 138
+   "printedPage": 142,
+   "pageTo": 146
   }
  ],
- "sourceNoteEn": "Text layer, offset +4. French edition of the same statistics book; French decimal commas as the book writes them."
+ "sourceNoteEn": "Text layer, offset +4. French edition of the same statistics book; French decimal commas as the book writes them.  La leçon 14 (\"5-3 Estimation statistiques et les intervalles de confiance\") était vide ; elle contient maintenant 10 questions auto-corrigées rédigées à partir du texte de la leçon (paramètre, estimation ponctuelle, estimation par intervalle, valeur critique du niveau de confiance 95 %, relation de l'erreur d'estimation, exemple résolu avec v 12,5, n 49 et x 76,5 donnant E 3,5 et l'intervalle ]73 ; 80[, et l'interprétation de l'intervalle de confiance). Le manifeste plaçait cette leçon à la page 138, à l'intérieur de l'unité précédente ; elle commence en réalité à la page PDF 142 (ouverture de l'unité 5), donc sa plage a été corrigée à 142-146 dans ce fichier, selon la même convention de numérotation que le reste du banc."
 }
