@@ -272,5 +272,57 @@
    "pages": "printed",
    "note": "إزاحة صفر (104/113 و98/107 مطابقين)"
   }
+ ],
+ "bookIssues": [
+  {
+   "book": "g|sec-3|chemistry|en",
+   "issue": "source-mismatch",
+   "note": "Chemistry_English_Sec3.pdf محتواه عربي (ص3 «وزارة التربية والتعليم… الكيمياء») — إما مربوط بملف غلط أو مفيش نسخة إنجليزية. ميقبلش أي بنك إنجليزي مبني عليه."
+  },
+  {
+   "book": "b|sec-2|chemistry|en",
+   "issue": "no-ranges",
+   "note": "مفيش مدى دروس في المانيفست (0 دروس)"
+  },
+  {
+   "book": "b|sec-2|chemistry|fr",
+   "issue": "no-ranges",
+   "note": "مفيش مدى دروس في المانيفست (0 دروس)"
+  },
+  {
+   "book": "b|sec-2|english|any",
+   "issue": "no-ranges",
+   "note": "مفيش مدى دروس في المانيفست (0 دروس)"
+  },
+  {
+   "book": "b|sec-2|second-spanish|any",
+   "issue": "no-ranges",
+   "note": "مدى الدروس صفر في المانيفست"
+  },
+  {
+   "book": "b|sec-2|second-french|any",
+   "issue": "no-ranges",
+   "note": "مدى الدروس صفر في المانيفست"
+  },
+  {
+   "book": "b|sec-2|business-admin|en",
+   "issue": "manifest-lessons",
+   "note": "المانيفست فيه 10 دروس والبنك 63 — محتاج إعادة توليد مانيفست (xlsx مش موجود)"
+  },
+  {
+   "book": "g|prep-3|arabic|ar",
+   "issue": "lesson-count",
+   "note": "البنك 74 درس (مبني على إصدار سابق) — ميتعملوش rebuild من المانيفست قبل مطابقة الدروس"
+  },
+  {
+   "book": "g|prep-2|industry-skills|any",
+   "issue": "off-by-one",
+   "note": "الدرس 5 في المانيفست على ص22 والمحتوى على 20-21"
+  },
+  {
+   "book": "b|sec-2|psychology|any",
+   "issue": "multi-part-book",
+   "note": "96 سؤال في وحدات 4-6 مش في نسخة الكتاب — محتاج sourcePart أو أرشفة"
+  }
  ]
 }
