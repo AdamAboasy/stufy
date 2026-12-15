@@ -8,8 +8,8 @@
  * لازم تكون على نفس دومين التطبيق عشان فحص الـ Authorized Domains يكون
  * واقعي (الـ localhost مش بيمثل دومين الإنتاج).
  */
-import fs from 'fs';
-import path from 'path';
+import fs from 'node:fs';
+import path from 'node:path';
 
 // نسخة .next (متوافقة مع بيئة النشر الحالية)
 if (fs.existsSync('dist')) {
@@ -35,7 +35,7 @@ for (const [from, to] of copies) {
     fs.cpSync(from, to, { recursive: true });
     console.log(`[postbuild] copied ${from} → ${to}`);
   } catch (err) {
-    console.warn(`[postbuild] could not copy ${from} → ${to}: ${err.message}`);
+    console.warn(`[postbuild] could not copy ${from} → ${to}: ${(err as Error).message}`);
   }
 }
 
@@ -47,7 +47,7 @@ for (const dir of ['dist', '.next']) {
   try {
     fs.writeFileSync(path.join(dir, 'build.json'), JSON.stringify({ buildId, builtAt: new Date().toISOString() }));
   } catch (err) {
-    console.warn(`[postbuild] could not write build.json: ${err.message}`);
+    console.warn(`[postbuild] could not write build.json: ${(err as Error).message}`);
   }
 }
 
