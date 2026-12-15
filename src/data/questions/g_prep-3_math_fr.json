@@ -179,22 +179,6 @@
    "source": "printed"
   },
   {
-   "id": "g|prep-3|math|fr|8#3",
-   "lessonId": "g|prep-3|math|fr|8",
-   "format": "mcq",
-   "prompt": "Quel est l'ensemble des zéros réels de la fonction f , où f(X) = (X^2 - X)/(X^2 - 1) × (X^2 + X)/X^2 ?",
-   "options": [
-    "∅",
-    "R",
-    "{0 ; 1 ; -3}",
-    "{0 ; 1}"
-   ],
-   "answer": "∅",
-   "generated": true,
-   "sourcePage": 45,
-   "source": "printed"
-  },
-  {
    "id": "g|prep-3|math|fr|8#4",
    "lessonId": "g|prep-3|math|fr|8",
    "format": "open",
@@ -841,6 +825,6166 @@
    "source": "printed"
   },
   {
+   "id": "g|prep-3|math|fr|0#1",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "La règle de la puissance d'une puissance donne (x^m)^n =",
+   "answer": "x^(m×n)",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "x^(m×n)",
+    "x^(m+n)",
+    "x^(m-n)",
+    "x^(m/n)"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#2",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Dans l'expression x^5, le nombre 5 s'appelle:",
+   "answer": "l'exposant",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "l'exposant",
+    "la base",
+    "la puissance",
+    "le coefficient"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#3",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Dans l'expression x^5, le nombre x s'appelle:",
+   "answer": "la base",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "la base",
+    "l'exposant",
+    "la puissance",
+    "le produit"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#4",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "blank",
+   "prompt": "(a^2)^4 = a^______",
+   "answer": "8",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|0#5",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "En simplifiant (2^3)^2 on obtient:",
+   "answer": "2^6",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "2^6",
+    "2^5",
+    "2^9",
+    "4^6"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#6",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Le volume d'un cube dont l'arête mesure 27 cm est:",
+   "answer": "27^3 cm³",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "27^3 cm³",
+    "3×27 cm³",
+    "27^2 cm³",
+    "27/3 cm³"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#7",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "blank",
+   "prompt": "Le produit de deux puissances de même base s'écrit a^m × a^n = a^______",
+   "answer": "m+n",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|0#8",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Le quotient a^m ÷ a^n (a ≠ 0) est égal à:",
+   "answer": "a^(m-n)",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "a^(m-n)",
+    "a^(m+n)",
+    "a^(m×n)",
+    "a^(n-m)"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#9",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(5^2)^3 × 5 est égal à:",
+   "answer": "5^7",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "5^7",
+    "5^6",
+    "5^5",
+    "5^8"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#1",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "125 s'écrit sous forme exponentielle:",
+   "answer": "5^3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "5^3",
+    "5^2",
+    "3^5",
+    "25^5"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#2",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Si 1024 = 2^n, alors n =",
+   "answer": "10",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "10",
+    "9",
+    "8",
+    "12"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#3",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Une équation exponentielle est une équation où l'inconnue apparaît:",
+   "answer": "dans l'exposant",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "dans l'exposant",
+    "dans la base",
+    "au dénominateur",
+    "sous une racine"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#4",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "blank",
+   "prompt": "Si 3^x = 81, alors x = ______",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|1#5",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Pour résoudre 2^x = 32, on écrit 32 = 2^5, donc:",
+   "answer": "x = 5",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 5",
+    "x = 4",
+    "x = 6",
+    "x = 16"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#6",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Une bactérie se divise en deux chaque heure. En partant d'une seule cellule, le nombre de cellules au bout de 10 heures est:",
+   "answer": "2^10",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "2^10",
+    "2×10",
+    "10^2",
+    "2+10"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#7",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "blank",
+   "prompt": "Si 7^x = 7^3, alors x = ______",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|1#8",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Si 5^(2x) = 5^8, alors:",
+   "answer": "2x = 8",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "2x = 8",
+    "x = 8",
+    "2x = 4",
+    "x = 16"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#1",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La fonction quadratique est une fonction:",
+   "answer": "du second degré d'une variable",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "du second degré d'une variable",
+    "du premier degré",
+    "du troisième degré",
+    "constante"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#2",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La courbe représentative de la fonction quadratique s'appelle:",
+   "answer": "parabole",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "parabole",
+    "droite",
+    "hyperbole",
+    "cercle"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#3",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "blank",
+   "prompt": "La forme standard de la fonction quadratique est f(x) = a x² + b x + ______",
+   "answer": "c",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|3#4",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "L'ensemble de définition de la fonction quadratique est:",
+   "answer": "l'ensemble des nombres réels R",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "l'ensemble des nombres réels R",
+    "R*",
+    "[0 ; +∞[",
+    "]0 ; +∞["
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#5",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "L'abscisse du sommet de la parabole f(x) = a x² + b x + c est:",
+   "answer": "x = -b / (2a)",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "x = -b / (2a)",
+    "x = b / (2a)",
+    "x = -b / a",
+    "x = c / (2a)"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#6",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "blank",
+   "prompt": "L'ordonnée à l'origine de la fonction f(x) = a x² + b x + c est égale à ______",
+   "answer": "c",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|3#7",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "L'axe de symétrie de la parabole est:",
+   "answer": "la droite verticale passant par le sommet",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "la droite verticale passant par le sommet",
+    "l'axe des abscisses",
+    "l'axe des ordonnées",
+    "la droite d'équation y = x"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#8",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La trajectoire du dauphin est f(x) = -0,2 x² + 2 x. La hauteur maximale atteinte est:",
+   "answer": "5 m",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "5 m",
+    "10 m",
+    "2 m",
+    "4 m"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#9",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour la fonction f(x) = -0,2 x² + 2 x, l'abscisse du sommet est:",
+   "answer": "x = 5",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "x = 5",
+    "x = -5",
+    "x = 2",
+    "x = 10"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|4#1",
+   "lessonId": "g|prep-3|math|fr|4",
+   "format": "mcq",
+   "prompt": "Les zéros réels d'une fonction sont les valeurs de x pour lesquelles:",
+   "answer": "f(x) = 0",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored",
+   "options": [
+    "f(x) = 0",
+    "f(x) = 1",
+    "x = 0",
+    "f(x) est maximale"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|4#2",
+   "lessonId": "g|prep-3|math|fr|4",
+   "format": "mcq",
+   "prompt": "Graphiquement, les zéros réels d'une fonction correspondent aux points où la courbe:",
+   "answer": "coupe l'axe des abscisses",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored",
+   "options": [
+    "coupe l'axe des abscisses",
+    "coupe l'axe des ordonnées",
+    "atteint son sommet",
+    "est croissante"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|4#3",
+   "lessonId": "g|prep-3|math|fr|4",
+   "format": "blank",
+   "prompt": "Trouver les zéros réels d'une fonction revient à résoudre l'équation f(x) = ______",
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|4#4",
+   "lessonId": "g|prep-3|math|fr|4",
+   "format": "mcq",
+   "prompt": "Une fonction polynôme est une fonction dont l'expression est:",
+   "answer": "un polynôme",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored",
+   "options": [
+    "un polynôme",
+    "une fraction rationnelle",
+    "une racine carrée",
+    "une fonction exponentielle"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|4#5",
+   "lessonId": "g|prep-3|math|fr|4",
+   "format": "mcq",
+   "prompt": "La quantité de médicament restante est c(t) = 9 - 2t. L'effet disparaît complètement après:",
+   "answer": "4,5 heures",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored",
+   "options": [
+    "4,5 heures",
+    "9 heures",
+    "2 heures",
+    "18 heures"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|4#6",
+   "lessonId": "g|prep-3|math|fr|4",
+   "format": "mcq",
+   "prompt": "Le zéro de la fonction f(x) = 2x - 8 est:",
+   "answer": "x = 4",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored",
+   "options": [
+    "x = 4",
+    "x = -4",
+    "x = 8",
+    "x = 2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|4#7",
+   "lessonId": "g|prep-3|math|fr|4",
+   "format": "blank",
+   "prompt": "Les zéros de la fonction f(x) = x² - 9 sont x = 3 et x = ______",
+   "answer": "-3",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|4#8",
+   "lessonId": "g|prep-3|math|fr|4",
+   "format": "mcq",
+   "prompt": "Le nombre de zéros réels d'une fonction est le nombre de points d'intersection de sa courbe avec:",
+   "answer": "l'axe des abscisses",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored",
+   "options": [
+    "l'axe des abscisses",
+    "l'axe des ordonnées",
+    "la droite y = x",
+    "l'origine du repère"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|5#1",
+   "lessonId": "g|prep-3|math|fr|5",
+   "format": "mcq",
+   "prompt": "Une fraction algébrique rationnelle contient dans son numérateur et son dénominateur:",
+   "answer": "des polynômes seulement",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "authored",
+   "options": [
+    "des polynômes seulement",
+    "des radicaux",
+    "des exposants fractionnaires",
+    "des logarithmes"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|5#2",
+   "lessonId": "g|prep-3|math|fr|5",
+   "format": "mcq",
+   "prompt": "L'ensemble de définition d'une fonction rationnelle exclut les valeurs qui:",
+   "answer": "annulent le dénominateur",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "authored",
+   "options": [
+    "annulent le dénominateur",
+    "annulent le numérateur",
+    "sont négatives",
+    "sont positives"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|5#3",
+   "lessonId": "g|prep-3|math|fr|5",
+   "format": "blank",
+   "prompt": "La vitesse est égale à la distance divisée par ______",
+   "answer": "le temps",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|5#4",
+   "lessonId": "g|prep-3|math|fr|5",
+   "format": "mcq",
+   "prompt": "Une voiture parcourt (x² + 8x + 12) km en (x² - x - 6) heures. La vitesse sous sa forme la plus simple est:",
+   "answer": "(x + 6) / (x - 3)",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "authored",
+   "options": [
+    "(x + 6) / (x - 3)",
+    "(x + 2) / (x - 3)",
+    "(x + 2)(x + 6)",
+    "(x - 3) / (x + 2)"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|5#5",
+   "lessonId": "g|prep-3|math|fr|5",
+   "format": "mcq",
+   "prompt": "L'ensemble de définition de f(x) = (x + 6) / (x - 3) est:",
+   "answer": "R \\ {3}",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "authored",
+   "options": [
+    "R \\ {3}",
+    "R \\ {-6}",
+    "R",
+    "R \\ {-3}"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|5#6",
+   "lessonId": "g|prep-3|math|fr|5",
+   "format": "blank",
+   "prompt": "Les zéros d'une fonction rationnelle sont les valeurs qui annulent le ______",
+   "answer": "numérateur",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|5#7",
+   "lessonId": "g|prep-3|math|fr|5",
+   "format": "mcq",
+   "prompt": "La simplification de (x² - 4) / (x - 2) donne:",
+   "answer": "x + 2",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "authored",
+   "options": [
+    "x + 2",
+    "x - 2",
+    "x²",
+    "1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|5#8",
+   "lessonId": "g|prep-3|math|fr|5",
+   "format": "mcq",
+   "prompt": "Une fraction algébrique, en général, peut contenir:",
+   "answer": "des radicaux",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "authored",
+   "options": [
+    "des radicaux",
+    "seulement des polynômes",
+    "des logarithmes",
+    "des exponentielles"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|6#1",
+   "lessonId": "g|prep-3|math|fr|6",
+   "format": "mcq",
+   "prompt": "L'ensemble de définition commun de deux fonctions est:",
+   "answer": "l'intersection de leurs deux ensembles de définition",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored",
+   "options": [
+    "l'intersection de leurs deux ensembles de définition",
+    "leur réunion",
+    "le plus grand des deux",
+    "l'ensemble vide"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|6#2",
+   "lessonId": "g|prep-3|math|fr|6",
+   "format": "mcq",
+   "prompt": "Si Df = R - {1 ; 2} et Dg = R - {2 ; 3}, l'ensemble de définition commun est:",
+   "answer": "R - {1 ; 2 ; 3}",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored",
+   "options": [
+    "R - {1 ; 2 ; 3}",
+    "R - {2}",
+    "R - {1 ; 3}",
+    "R"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|6#3",
+   "lessonId": "g|prep-3|math|fr|6",
+   "format": "blank",
+   "prompt": "L'ensemble de définition commun de deux fonctions est l'______ de leurs deux ensembles de définition.",
+   "answer": "intersection",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|6#4",
+   "lessonId": "g|prep-3|math|fr|6",
+   "format": "mcq",
+   "prompt": "Deux fonctions algébriques rationnelles sont égales si:",
+   "answer": "leurs ensembles de définition sont égaux et f(x) = g(x) sur cet ensemble",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored",
+   "options": [
+    "leurs ensembles de définition sont égaux et f(x) = g(x) sur cet ensemble",
+    "leurs numérateurs sont égaux",
+    "leurs dénominateurs sont égaux",
+    "elles ont le même zéro"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|6#5",
+   "lessonId": "g|prep-3|math|fr|6",
+   "format": "mcq",
+   "prompt": "Soit f(x) = (x² - 4)/(x - 2) et g(x) = x + 2. A-t-on f(2) = g(2)?",
+   "answer": "Non, car 2 n'appartient pas à l'ensemble de définition de f",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored",
+   "options": [
+    "Non, car 2 n'appartient pas à l'ensemble de définition de f",
+    "Oui, les deux valent 4",
+    "Oui, car les deux expressions sont égales",
+    "Non, car g n'est pas définie en 2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|6#6",
+   "lessonId": "g|prep-3|math|fr|6",
+   "format": "blank",
+   "prompt": "L'ensemble de définition de f(x) = (x² - 4)/(x - 2) est R - ______.",
+   "answer": "{2}",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|6#7",
+   "lessonId": "g|prep-3|math|fr|6",
+   "format": "mcq",
+   "prompt": "Une fraction algébrique rationnelle n'est définie que si:",
+   "answer": "son dénominateur ne s'annule pas",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored",
+   "options": [
+    "son dénominateur ne s'annule pas",
+    "son numérateur ne s'annule pas",
+    "x est positif",
+    "x est entier"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|6#8",
+   "lessonId": "g|prep-3|math|fr|6",
+   "format": "mcq",
+   "prompt": "L'égalité de deux fonctions rationnelles exige que, pour tout x de l'ensemble commun:",
+   "answer": "f(x) = g(x)",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored",
+   "options": [
+    "f(x) = g(x)",
+    "f(x) = -g(x)",
+    "f(x) = 0",
+    "g(x) = 1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|7#1",
+   "lessonId": "g|prep-3|math|fr|7",
+   "format": "mcq",
+   "prompt": "a/b + c/d est égal à:",
+   "answer": "(a×d + b×c) / (b×d)",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored",
+   "options": [
+    "(a×d + b×c) / (b×d)",
+    "(a + c) / (b + d)",
+    "(a×c) / (b×d)",
+    "(a + d) / (b + c)"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|7#3",
+   "lessonId": "g|prep-3|math|fr|7",
+   "format": "blank",
+   "prompt": "a/b ÷ c/d = (a × d) / (b × ______)",
+   "answer": "c",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|7#4",
+   "lessonId": "g|prep-3|math|fr|7",
+   "format": "mcq",
+   "prompt": "L'inverse de la fraction a/b (a ≠ 0, b ≠ 0) est:",
+   "answer": "b/a",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored",
+   "options": [
+    "b/a",
+    "-a/b",
+    "a/b",
+    "1/(a×b)"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|7#5",
+   "lessonId": "g|prep-3|math|fr|7",
+   "format": "mcq",
+   "prompt": "L'opposé de la fraction a/b est:",
+   "answer": "-a/b",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored",
+   "options": [
+    "-a/b",
+    "b/a",
+    "1/(a/b)",
+    "a/(-b)"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|7#6",
+   "lessonId": "g|prep-3|math|fr|7",
+   "format": "blank",
+   "prompt": "Pour additionner deux fractions de même dénominateur, on additionne les ______ et on garde le dénominateur.",
+   "answer": "numérateurs",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|7#7",
+   "lessonId": "g|prep-3|math|fr|7",
+   "format": "mcq",
+   "prompt": "1/7 + 4/7 est égal à:",
+   "answer": "5/7",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored",
+   "options": [
+    "5/7",
+    "5/14",
+    "4/49",
+    "5/49"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|7#8",
+   "lessonId": "g|prep-3|math|fr|7",
+   "format": "mcq",
+   "prompt": "2/3 × 3/4 est égal à:",
+   "answer": "1/2",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored",
+   "options": [
+    "1/2",
+    "6/7",
+    "5/12",
+    "2/4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|9#1",
+   "lessonId": "g|prep-3|math|fr|9",
+   "format": "mcq",
+   "prompt": "Deux polygones sont semblables si:",
+   "answer": "leurs angles correspondants sont de même mesure et les longueurs de leurs côtés correspondants sont proportionnelles",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored",
+   "options": [
+    "leurs angles correspondants sont de même mesure et les longueurs de leurs côtés correspondants sont proportionnelles",
+    "leurs angles sont égaux seulement",
+    "leurs côtés sont égaux",
+    "leurs aires sont égales"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|9#2",
+   "lessonId": "g|prep-3|math|fr|9",
+   "format": "blank",
+   "prompt": "Deux polygones sont semblables si les longueurs de leurs côtés correspondants sont ______.",
+   "answer": "proportionnelles",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|9#3",
+   "lessonId": "g|prep-3|math|fr|9",
+   "format": "mcq",
+   "prompt": "Lorsqu'on écrit deux polygones semblables, il faut les écrire:",
+   "answer": "dans le même ordre des sommets correspondants",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored",
+   "options": [
+    "dans le même ordre des sommets correspondants",
+    "dans l'ordre alphabétique",
+    "dans un ordre quelconque",
+    "par ordre de taille"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|9#4",
+   "lessonId": "g|prep-3|math|fr|9",
+   "format": "mcq",
+   "prompt": "Le rapport de similitude est le rapport entre:",
+   "answer": "les longueurs des côtés correspondants",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored",
+   "options": [
+    "les longueurs des côtés correspondants",
+    "les aires",
+    "les angles",
+    "les diagonales"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|9#5",
+   "lessonId": "g|prep-3|math|fr|9",
+   "format": "blank",
+   "prompt": "Dans deux polygones semblables, les angles correspondants sont de même ______.",
+   "answer": "mesure",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|9#6",
+   "lessonId": "g|prep-3|math|fr|9",
+   "format": "mcq",
+   "prompt": "Deux rectangles de dimensions 2×3 et 4×6 sont:",
+   "answer": "semblables",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored",
+   "options": [
+    "semblables",
+    "non semblables",
+    "égaux",
+    "de même aire"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|9#7",
+   "lessonId": "g|prep-3|math|fr|9",
+   "format": "mcq",
+   "prompt": "La similitude conserve:",
+   "answer": "les mesures des angles",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored",
+   "options": [
+    "les mesures des angles",
+    "les longueurs",
+    "les aires",
+    "les périmètres"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|9#8",
+   "lessonId": "g|prep-3|math|fr|9",
+   "format": "mcq",
+   "prompt": "Si deux polygones sont semblables avec un rapport k, le rapport de leurs périmètres est:",
+   "answer": "k",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored",
+   "options": [
+    "k",
+    "k²",
+    "1/k",
+    "k³"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|10#1",
+   "lessonId": "g|prep-3|math|fr|10",
+   "format": "mcq",
+   "prompt": "Le premier cas de similitude de deux triangles est:",
+   "answer": "deux angles respectivement de même mesure (AA)",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "authored",
+   "options": [
+    "deux angles respectivement de même mesure (AA)",
+    "trois côtés proportionnels",
+    "deux côtés et l'angle compris",
+    "un angle et un côté"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|10#2",
+   "lessonId": "g|prep-3|math|fr|10",
+   "format": "blank",
+   "prompt": "Si deux angles d'un triangle ont respectivement la même mesure que deux angles d'un autre triangle, alors les deux triangles sont ______.",
+   "answer": "semblables",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|10#3",
+   "lessonId": "g|prep-3|math|fr|10",
+   "format": "mcq",
+   "prompt": "Dans deux triangles semblables ABC et DEF, on a:",
+   "answer": "AB/DE = BC/EF = AC/DF",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "authored",
+   "options": [
+    "AB/DE = BC/EF = AC/DF",
+    "AB/EF = BC/DE",
+    "AB = DE",
+    "les angles sont différents"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|10#4",
+   "lessonId": "g|prep-3|math|fr|10",
+   "format": "mcq",
+   "prompt": "Si deux triangles sont semblables, leurs angles correspondants sont:",
+   "answer": "de même mesure",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "authored",
+   "options": [
+    "de même mesure",
+    "complémentaires",
+    "supplémentaires",
+    "différents"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|10#5",
+   "lessonId": "g|prep-3|math|fr|10",
+   "format": "mcq",
+   "prompt": "Le rapport des périmètres de deux triangles semblables est égal:",
+   "answer": "au rapport de similitude",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "authored",
+   "options": [
+    "au rapport de similitude",
+    "au carré du rapport de similitude",
+    "à l'inverse du rapport",
+    "au cube du rapport"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|10#6",
+   "lessonId": "g|prep-3|math|fr|10",
+   "format": "blank",
+   "prompt": "Dans deux triangles semblables, le rapport des longueurs des côtés correspondants s'appelle le rapport de ______.",
+   "answer": "similitude",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|10#7",
+   "lessonId": "g|prep-3|math|fr|10",
+   "format": "mcq",
+   "prompt": "Pour trouver la hauteur d'un palmier à l'aide d'un bâton et des ombres, on utilise:",
+   "answer": "la similitude des triangles",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "authored",
+   "options": [
+    "la similitude des triangles",
+    "le théorème de Pythagore",
+    "le calcul des aires",
+    "la symétrie axiale"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|10#8",
+   "lessonId": "g|prep-3|math|fr|10",
+   "format": "mcq",
+   "prompt": "Deux triangles ayant deux angles respectivement égaux sont:",
+   "answer": "semblables",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "authored",
+   "options": [
+    "semblables",
+    "isométriques",
+    "rectangles",
+    "quelconques"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|11#1",
+   "lessonId": "g|prep-3|math|fr|11",
+   "format": "mcq",
+   "prompt": "L'homothétie est une transformation géométrique qui:",
+   "answer": "agrandit ou réduit une figure selon un rapport donné",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored",
+   "options": [
+    "agrandit ou réduit une figure selon un rapport donné",
+    "conserve les longueurs",
+    "translate la figure",
+    "fait tourner la figure"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|11#2",
+   "lessonId": "g|prep-3|math|fr|11",
+   "format": "blank",
+   "prompt": "Le rapport entre une longueur de l'image et la longueur correspondante de la figure initiale s'appelle le rapport d'______.",
+   "answer": "homothétie",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|11#3",
+   "lessonId": "g|prep-3|math|fr|11",
+   "format": "mcq",
+   "prompt": "La figure et son image par homothétie sont:",
+   "answer": "semblables",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored",
+   "options": [
+    "semblables",
+    "isométriques",
+    "de même aire",
+    "symétriques"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|11#4",
+   "lessonId": "g|prep-3|math|fr|11",
+   "format": "mcq",
+   "prompt": "Dans une homothétie, les mesures des angles correspondants:",
+   "answer": "restent inchangées",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored",
+   "options": [
+    "restent inchangées",
+    "doublent",
+    "sont divisées par le rapport",
+    "changent"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|11#5",
+   "lessonId": "g|prep-3|math|fr|11",
+   "format": "mcq",
+   "prompt": "Une maquette de 20 cm est à 24 cm de la source lumineuse, le mur est à 36 cm de la maquette. Le rapport d'homothétie est:",
+   "answer": "2,5",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored",
+   "options": [
+    "2,5",
+    "1,5",
+    "0,4",
+    "36"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|11#6",
+   "lessonId": "g|prep-3|math|fr|11",
+   "format": "mcq",
+   "prompt": "Un rapport d'homothétie supérieur à 1 donne:",
+   "answer": "un agrandissement",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored",
+   "options": [
+    "un agrandissement",
+    "une réduction",
+    "une translation",
+    "une symétrie"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|11#7",
+   "lessonId": "g|prep-3|math|fr|11",
+   "format": "blank",
+   "prompt": "Un rapport d'homothétie compris entre 0 et 1 donne une ______ de la figure.",
+   "answer": "réduction",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|11#8",
+   "lessonId": "g|prep-3|math|fr|11",
+   "format": "mcq",
+   "prompt": "Un triangle agrandi selon le rapport 2 : 1 a des côtés:",
+   "answer": "deux fois plus longs",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored",
+   "options": [
+    "deux fois plus longs",
+    "deux fois plus courts",
+    "égaux",
+    "quatre fois plus longs"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|12#1",
+   "lessonId": "g|prep-3|math|fr|12",
+   "format": "mcq",
+   "prompt": "Dans un triangle rectangle, sin θ est égal à:",
+   "answer": "côté opposé / hypoténuse",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "authored",
+   "options": [
+    "côté opposé / hypoténuse",
+    "côté adjacent / hypoténuse",
+    "côté opposé / côté adjacent",
+    "hypoténuse / côté opposé"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|12#2",
+   "lessonId": "g|prep-3|math|fr|12",
+   "format": "mcq",
+   "prompt": "Dans un triangle rectangle, cos θ est égal à:",
+   "answer": "côté adjacent / hypoténuse",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "authored",
+   "options": [
+    "côté adjacent / hypoténuse",
+    "côté opposé / hypoténuse",
+    "côté opposé / côté adjacent",
+    "hypoténuse / côté adjacent"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|12#3",
+   "lessonId": "g|prep-3|math|fr|12",
+   "format": "mcq",
+   "prompt": "Dans un triangle rectangle, tan θ est égal à:",
+   "answer": "côté opposé / côté adjacent",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "authored",
+   "options": [
+    "côté opposé / côté adjacent",
+    "côté adjacent / côté opposé",
+    "hypoténuse / côté opposé",
+    "côté opposé / hypoténuse"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|12#4",
+   "lessonId": "g|prep-3|math|fr|12",
+   "format": "blank",
+   "prompt": "tan θ = sin θ / ______",
+   "answer": "cos θ",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|12#5",
+   "lessonId": "g|prep-3|math|fr|12",
+   "format": "mcq",
+   "prompt": "Un rapport trigonométrique est le rapport entre les longueurs de:",
+   "answer": "deux côtés d'un triangle rectangle",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "authored",
+   "options": [
+    "deux côtés d'un triangle rectangle",
+    "deux angles",
+    "deux hypoténuses",
+    "deux aires"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|12#6",
+   "lessonId": "g|prep-3|math|fr|12",
+   "format": "mcq",
+   "prompt": "Dans un triangle rectangle, l'hypoténuse est le côté:",
+   "answer": "opposé à l'angle droit",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "authored",
+   "options": [
+    "opposé à l'angle droit",
+    "adjacent à l'angle droit",
+    "le plus court",
+    "opposé à l'angle aigu"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|12#7",
+   "lessonId": "g|prep-3|math|fr|12",
+   "format": "blank",
+   "prompt": "Le côté le plus long d'un triangle rectangle est l'______.",
+   "answer": "hypoténuse",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|12#8",
+   "lessonId": "g|prep-3|math|fr|12",
+   "format": "mcq",
+   "prompt": "Les rapports trigonométriques d'un angle aigu servent à:",
+   "answer": "calculer les longueurs des côtés d'un triangle rectangle",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "authored",
+   "options": [
+    "calculer les longueurs des côtés d'un triangle rectangle",
+    "calculer les aires des polygones",
+    "trouver les pentes des droites",
+    "résoudre des équations exponentielles"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|13#1",
+   "lessonId": "g|prep-3|math|fr|13",
+   "format": "mcq",
+   "prompt": "sin 30° est égal à:",
+   "answer": "1/2",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored",
+   "options": [
+    "1/2",
+    "√3/2",
+    "√2/2",
+    "1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|13#2",
+   "lessonId": "g|prep-3|math|fr|13",
+   "format": "mcq",
+   "prompt": "cos 60° est égal à:",
+   "answer": "1/2",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored",
+   "options": [
+    "1/2",
+    "√3/2",
+    "√2/2",
+    "0"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|13#3",
+   "lessonId": "g|prep-3|math|fr|13",
+   "format": "mcq",
+   "prompt": "tan 45° est égal à:",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored",
+   "options": [
+    "1",
+    "1/2",
+    "√3",
+    "√3/3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|13#4",
+   "lessonId": "g|prep-3|math|fr|13",
+   "format": "blank",
+   "prompt": "sin 45° = ______",
+   "answer": "√2/2",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|13#5",
+   "lessonId": "g|prep-3|math|fr|13",
+   "format": "mcq",
+   "prompt": "Dans un triangle rectangle dont un angle aigu mesure 45° et un côté de l'angle droit mesure 1 cm, l'hypoténuse mesure:",
+   "answer": "√2 cm",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored",
+   "options": [
+    "√2 cm",
+    "2 cm",
+    "1 cm",
+    "√3 cm"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|13#6",
+   "lessonId": "g|prep-3|math|fr|13",
+   "format": "mcq",
+   "prompt": "Un obélisque de 40 m de haut projette une ombre lorsque les rayons du soleil font un angle de 45° avec le sol. La longueur de l'ombre est:",
+   "answer": "40 m",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored",
+   "options": [
+    "40 m",
+    "20 m",
+    "80 m",
+    "40√3 m"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|13#7",
+   "lessonId": "g|prep-3|math|fr|13",
+   "format": "blank",
+   "prompt": "cos 30° = ______",
+   "answer": "√3/2",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|13#8",
+   "lessonId": "g|prep-3|math|fr|13",
+   "format": "mcq",
+   "prompt": "sin 60° est égal à:",
+   "answer": "√3/2",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored",
+   "options": [
+    "√3/2",
+    "1/2",
+    "√2/2",
+    "1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|14#1",
+   "lessonId": "g|prep-3|math|fr|14",
+   "format": "mcq",
+   "prompt": "Deux droites parallèles ont:",
+   "answer": "des pentes égales",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored",
+   "options": [
+    "des pentes égales",
+    "des pentes dont le produit est -1",
+    "des pentes opposées",
+    "pas de pente"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|14#2",
+   "lessonId": "g|prep-3|math|fr|14",
+   "format": "mcq",
+   "prompt": "Deux droites perpendiculaires ont:",
+   "answer": "le produit de leurs pentes égal à -1",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored",
+   "options": [
+    "le produit de leurs pentes égal à -1",
+    "des pentes égales",
+    "des pentes nulles",
+    "des pentes positives"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|14#3",
+   "lessonId": "g|prep-3|math|fr|14",
+   "format": "blank",
+   "prompt": "L'angle d'inclinaison d'une droite est l'angle qu'elle fait avec le sens positif de l'axe des ______.",
+   "answer": "abscisses",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|14#4",
+   "lessonId": "g|prep-3|math|fr|14",
+   "format": "mcq",
+   "prompt": "La pente d'une droite passant par les points (x1 ; y1) et (x2 ; y2) est:",
+   "answer": "(y2 - y1) / (x2 - x1)",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored",
+   "options": [
+    "(y2 - y1) / (x2 - x1)",
+    "(x2 - x1) / (y2 - y1)",
+    "(y1 + y2) / (x1 + x2)",
+    "(x2 + x1) / (y2 + y1)"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|14#5",
+   "lessonId": "g|prep-3|math|fr|14",
+   "format": "mcq",
+   "prompt": "La pente d'une droite horizontale est:",
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored",
+   "options": [
+    "0",
+    "1",
+    "-1",
+    "non définie"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|14#6",
+   "lessonId": "g|prep-3|math|fr|14",
+   "format": "mcq",
+   "prompt": "La pente d'une droite verticale est:",
+   "answer": "non définie",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored",
+   "options": [
+    "non définie",
+    "0",
+    "1",
+    "-1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|14#7",
+   "lessonId": "g|prep-3|math|fr|14",
+   "format": "mcq",
+   "prompt": "Deux droites de pentes 2 et 2 sont:",
+   "answer": "parallèles",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored",
+   "options": [
+    "parallèles",
+    "perpendiculaires",
+    "sécantes non perpendiculaires",
+    "confondues"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|14#8",
+   "lessonId": "g|prep-3|math|fr|14",
+   "format": "mcq",
+   "prompt": "Deux droites de pentes 3 et -1/3 sont:",
+   "answer": "perpendiculaires",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored",
+   "options": [
+    "perpendiculaires",
+    "parallèles",
+    "sécantes non perpendiculaires",
+    "horizontales"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|15#1",
+   "lessonId": "g|prep-3|math|fr|15",
+   "format": "mcq",
+   "prompt": "L'équation d'une droite de pente m qui coupe l'axe des ordonnées au point d'ordonnée b s'écrit:",
+   "answer": "y = m x + b",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored",
+   "options": [
+    "y = m x + b",
+    "y = x + m b",
+    "y = m / x + b",
+    "x = m y + b"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|15#2",
+   "lessonId": "g|prep-3|math|fr|15",
+   "format": "mcq",
+   "prompt": "Une boutique réalise 800 000 L.E. en 2020 et ses ventes augmentent de 40 000 L.E. chaque année. L'équation des ventes y en fonction de x est:",
+   "answer": "y = 40 000 x + 800 000",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored",
+   "options": [
+    "y = 40 000 x + 800 000",
+    "y = 800 000 x + 40 000",
+    "y = 40 000 x - 800 000",
+    "y = 800 000 - x"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|15#3",
+   "lessonId": "g|prep-3|math|fr|15",
+   "format": "blank",
+   "prompt": "La forme standard de l'équation d'une droite est a x + b y + c = ______",
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|15#4",
+   "lessonId": "g|prep-3|math|fr|15",
+   "format": "mcq",
+   "prompt": "La pente de la droite d'équation 2x - 3y - 3 = 0 est:",
+   "answer": "2/3",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored",
+   "options": [
+    "2/3",
+    "3/2",
+    "-2/3",
+    "-3/2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|15#5",
+   "lessonId": "g|prep-3|math|fr|15",
+   "format": "mcq",
+   "prompt": "Une droite qui passe par l'origine a une équation de la forme:",
+   "answer": "y = m x",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored",
+   "options": [
+    "y = m x",
+    "y = m x + b",
+    "x = a",
+    "y = b"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|15#6",
+   "lessonId": "g|prep-3|math|fr|15",
+   "format": "mcq",
+   "prompt": "La relation entre le total des ventes et l'année de vente dans le problème est:",
+   "answer": "linéaire",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored",
+   "options": [
+    "linéaire",
+    "exponentielle",
+    "quadratique",
+    "inverse"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|15#7",
+   "lessonId": "g|prep-3|math|fr|15",
+   "format": "blank",
+   "prompt": "Si x = 0 représente l'année 2020, alors x = 1 représente l'année ______.",
+   "answer": "2021",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|15#8",
+   "lessonId": "g|prep-3|math|fr|15",
+   "format": "mcq",
+   "prompt": "Un réservoir plein de 40 litres consomme 1 litre tous les 15 km. La quantité restante y en fonction de la distance x est:",
+   "answer": "y = 40 - x/15",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored",
+   "options": [
+    "y = 40 - x/15",
+    "y = 15x + 40",
+    "y = 40x + 15",
+    "y = 40 - 15x"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|16#1",
+   "lessonId": "g|prep-3|math|fr|16",
+   "format": "mcq",
+   "prompt": "La pente de la droite d'équation 2x - 3y - 3 = 0 est égale à:",
+   "answer": "2/3",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored",
+   "options": [
+    "2/3",
+    "3/2",
+    "-2/3",
+    "-3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|16#2",
+   "lessonId": "g|prep-3|math|fr|16",
+   "format": "mcq",
+   "prompt": "Si A est l'image de B(2 ; 4) par une homothétie de centre O et de rapport 2, alors A est:",
+   "answer": "(4 ; 8)",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored",
+   "options": [
+    "(4 ; 8)",
+    "(1 ; 2)",
+    "(2 ; 4)",
+    "(4 ; 2)"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|16#3",
+   "lessonId": "g|prep-3|math|fr|16",
+   "format": "blank",
+   "prompt": "ABC est isocèle en A avec AB = AC = 10 cm et BC = 12 cm. cos (Â/2) = ______",
+   "answer": "0,6",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|16#4",
+   "lessonId": "g|prep-3|math|fr|16",
+   "format": "mcq",
+   "prompt": "ABC est isocèle en A avec AB = AC = 10 cm et BC = 12 cm. cos B est égal à:",
+   "answer": "0,6",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored",
+   "options": [
+    "0,6",
+    "0,8",
+    "1,2",
+    "0,5"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|16#5",
+   "lessonId": "g|prep-3|math|fr|16",
+   "format": "mcq",
+   "prompt": "L'équation de la droite passant par A(-3 ; 5) et B(-1 ; 4) sous forme standard est:",
+   "answer": "x + 2y - 7 = 0",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored",
+   "options": [
+    "x + 2y - 7 = 0",
+    "2x + y - 1 = 0",
+    "x - 2y + 13 = 0",
+    "2x - y + 11 = 0"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|16#6",
+   "lessonId": "g|prep-3|math|fr|16",
+   "format": "mcq",
+   "prompt": "Dans un triangle rectangle en B, sin A + cos C est égal à:",
+   "answer": "2 BC / AC",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored",
+   "options": [
+    "2 BC / AC",
+    "BC / AC",
+    "1",
+    "0"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|16#7",
+   "lessonId": "g|prep-3|math|fr|16",
+   "format": "mcq",
+   "prompt": "L'image de A(1 ; 1) par une homothétie de centre O et de rapport 2 est:",
+   "answer": "(2 ; 2)",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored",
+   "options": [
+    "(2 ; 2)",
+    "(0,5 ; 0,5)",
+    "(3 ; 3)",
+    "(1 ; 2)"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|16#8",
+   "lessonId": "g|prep-3|math|fr|16",
+   "format": "mcq",
+   "prompt": "Si deux triangles ABC et DBE sont semblables, alors leurs côtés correspondants sont:",
+   "answer": "proportionnels",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored",
+   "options": [
+    "proportionnels",
+    "égaux",
+    "perpendiculaires",
+    "parallèles"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#10",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Dans l'expression a^m, le nombre m s'appelle:",
+   "answer": "l'exposant",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "l'exposant",
+    "la base",
+    "la puissance",
+    "le coefficient"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#11",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Dans l'expression a^m, le nombre a s'appelle:",
+   "answer": "la base",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "la base",
+    "l'exposant",
+    "la puissance",
+    "le produit"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#12",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "blank",
+   "prompt": "a^m × a^n = a^______",
+   "answer": "m+n",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|0#14",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "blank",
+   "prompt": "(a × b)^m = a^m × b^______",
+   "answer": "m",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|0#16",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Pour tout réel a non nul, a^0 est égal à:",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "1",
+    "0",
+    "a",
+    "-1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#17",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "blank",
+   "prompt": "a^(-m) = 1 / a^______ (a ≠ 0)",
+   "answer": "m",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|0#19",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(5^3)^2 est égal à:",
+   "answer": "5^6",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "5^6",
+    "5^5",
+    "5^9",
+    "25^6"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#20",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(7^2)^5 est égal à:",
+   "answer": "7^10",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "7^10",
+    "7^7",
+    "7^32",
+    "14^5"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#21",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(x^3)^4 est égal à:",
+   "answer": "x^12",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "x^12",
+    "x^7",
+    "x^64",
+    "x^81"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#22",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(2^3)^2 est égal à:",
+   "answer": "64",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "64",
+    "32",
+    "12",
+    "128"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#23",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(3^2)^3 est égal à:",
+   "answer": "729",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "729",
+    "243",
+    "27",
+    "216"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#24",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(-2)^3 est égal à:",
+   "answer": "-8",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "-8",
+    "8",
+    "-6",
+    "6"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#25",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(-a)^n est positif lorsque n est:",
+   "answer": "pair",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "pair",
+    "impair",
+    "nul",
+    "négatif"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#26",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "2^3 × 2^4 est égal à:",
+   "answer": "128",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "128",
+    "64",
+    "32",
+    "256"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#27",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "3^5 ÷ 3^2 est égal à:",
+   "answer": "27",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "27",
+    "9",
+    "81",
+    "243"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#29",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(x^2)^3 × x^4 est égal à:",
+   "answer": "x^10",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "x^10",
+    "x^9",
+    "x^24",
+    "x^6"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#30",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(2x^3y^2)^2 est égal à:",
+   "answer": "4x^6y^4",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "4x^6y^4",
+    "2x^6y^4",
+    "4x^5y^4",
+    "4x^9y^4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#31",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(3a^2b)^3 est égal à:",
+   "answer": "27a^6b^3",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "27a^6b^3",
+    "9a^6b^3",
+    "27a^5b^3",
+    "3a^6b^3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#32",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(x^5 ÷ x^2)^3 est égal à:",
+   "answer": "x^9",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "x^9",
+    "x^6",
+    "x^15",
+    "x^3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#34",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(1/2)^(-2) est égal à:",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "4",
+    "1/4",
+    "-4",
+    "2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#35",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "4^0 est égal à:",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "1",
+    "0",
+    "4",
+    "1/4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#36",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "5^0 × 7^0 est égal à:",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "1",
+    "0",
+    "35",
+    "12"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#37",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(2^2)^3 ÷ 2^4 est égal à:",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "4",
+    "2",
+    "8",
+    "16"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#38",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(a^3)^0 est égal à (a ≠ 0):",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "1",
+    "0",
+    "a^3",
+    "a"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#39",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(-3)^4 est égal à:",
+   "answer": "81",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "81",
+    "-81",
+    "12",
+    "-12"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#40",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Le volume d'un bassin cubique d'arête 27 cm s'écrit:",
+   "answer": "27^3 cm³",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "27^3 cm³",
+    "3 × 27 cm³",
+    "27^2 cm³",
+    "27 ÷ 3 cm³"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#41",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "27^3 est égal à:",
+   "answer": "19683",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "19683",
+    "729",
+    "531441",
+    "19683 cm"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#42",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "L'aire d'un carré de côté 2x^3y^2 est:",
+   "answer": "4x^6y^4",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "4x^6y^4",
+    "2x^6y^4",
+    "4x^5y^4",
+    "4x^9y^4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#43",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Un poulailler cubique d'arête 4x^3y a pour volume:",
+   "answer": "64x^9y^3",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "64x^9y^3",
+    "12x^9y^3",
+    "64x^6y^3",
+    "16x^9y^3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#44",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Un baril cylindrique de rayon 2kw^2 et de hauteur 4k a pour volume:",
+   "answer": "16πk^3w^4",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "16πk^3w^4",
+    "8πk^3w^4",
+    "16πk^2w^4",
+    "4πk^3w^4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#45",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Si 2^a = 5, alors 8^a est égal à:",
+   "answer": "125",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "125",
+    "15",
+    "25",
+    "32"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#46",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Si 2^a = 5, alors 2^(2a) est égal à:",
+   "answer": "25",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "25",
+    "10",
+    "125",
+    "50"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#47",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(3^a)^2 est égal à:",
+   "answer": "9^a",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "9^a",
+    "3^a",
+    "6^a",
+    "9^2a"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#48",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Si 10^x = 1000, alors x est égal à:",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "3",
+    "2",
+    "10",
+    "100"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#49",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Si (2^x)^3 = 2^12, alors x est égal à:",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "4",
+    "3",
+    "6",
+    "12"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#50",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Si 3^(2x) = 81, alors x est égal à:",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#51",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Si (5^x)^2 = 5^8, alors x est égal à:",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "4",
+    "2",
+    "8",
+    "16"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#52",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(a^2)^3 × (a^3)^2 est égal à:",
+   "answer": "a^12",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "a^12",
+    "a^6",
+    "a^18",
+    "a^5"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#53",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "((x^2)^2)^2 est égal à:",
+   "answer": "x^8",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "x^8",
+    "x^6",
+    "x^16",
+    "x^4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#54",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(2^3)^n est égal à:",
+   "answer": "2^(3n)",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "2^(3n)",
+    "2^(n+3)",
+    "6^n",
+    "2^(n/3)"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#55",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Si (3^x)^2 = 3^6, alors x est égal à:",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "3",
+    "2",
+    "6",
+    "12"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#56",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(-1)^100 est égal à:",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "1",
+    "-1",
+    "100",
+    "0"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#57",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(-1)^99 est égal à:",
+   "answer": "-1",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "-1",
+    "1",
+    "-99",
+    "99"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#58",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "L'expression (x^2)^2 est de degré:",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "4",
+    "2",
+    "8",
+    "1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#59",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "2^5 × 2^0 est égal à:",
+   "answer": "32",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "32",
+    "64",
+    "0",
+    "10"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#61",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "2^10 est égal à:",
+   "answer": "1024",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "1024",
+    "512",
+    "2048",
+    "100"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#63",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "5^3 est égal à:",
+   "answer": "125",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "125",
+    "15",
+    "25",
+    "625"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#64",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "10^4 est égal à:",
+   "answer": "10000",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "10000",
+    "1000",
+    "40",
+    "100000"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#66",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(a^4)^2 ÷ a^3 est égal à:",
+   "answer": "a^5",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "a^5",
+    "a^6",
+    "a^8",
+    "a^3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#67",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(x^2y^3)^3 est égal à:",
+   "answer": "x^6y^9",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "x^6y^9",
+    "x^5y^6",
+    "x^6y^6",
+    "x^9y^6"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#68",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(2a)^3 est égal à:",
+   "answer": "8a^3",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "8a^3",
+    "6a^3",
+    "2a^3",
+    "8a"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#69",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(a/b)^3 est égal à:",
+   "answer": "a^3/b^3",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "a^3/b^3",
+    "a/b^3",
+    "a^3/b",
+    "3a/b"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#70",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(4^2)^3 est égal à:",
+   "answer": "4096",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "4096",
+    "64",
+    "1024",
+    "256"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#71",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "9^3 est égal à:",
+   "answer": "729",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "729",
+    "243",
+    "81",
+    "27"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#72",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(0,5)^2 est égal à:",
+   "answer": "0,25",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "0,25",
+    "1",
+    "0,5",
+    "2,5"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#73",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "6^2 × 6^3 est égal à:",
+   "answer": "7776",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "7776",
+    "1296",
+    "46656",
+    "36"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#74",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "2^7 ÷ 2^5 est égal à:",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "4",
+    "2",
+    "8",
+    "16"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#75",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(10^2)^3 est égal à:",
+   "answer": "10^6",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "10^6",
+    "10^5",
+    "10^8",
+    "100^6"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#76",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "10^6 est égal à:",
+   "answer": "1 000 000",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "1 000 000",
+    "100 000",
+    "10 000",
+    "10 000 000"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#77",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(-2)^4 est égal à:",
+   "answer": "16",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "16",
+    "-16",
+    "8",
+    "-8"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#79",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "2^3 × 5^3 est égal à:",
+   "answer": "1000",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "1000",
+    "100",
+    "250",
+    "30"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#80",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "3^2 × 4^2 est égal à:",
+   "answer": "144",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "144",
+    "49",
+    "24",
+    "12"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#82",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Si 5^a = 2, alors 25^a est égal à:",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "4",
+    "2",
+    "25",
+    "10"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#83",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Si 3^a = 7, alors 9^a est égal à:",
+   "answer": "49",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "49",
+    "14",
+    "21",
+    "63"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#84",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Si 2^x = 3, alors 4^x est égal à:",
+   "answer": "9",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "9",
+    "6",
+    "12",
+    "16"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#85",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Si 10^x = 5, alors 10^(2x) est égal à:",
+   "answer": "25",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "25",
+    "10",
+    "50",
+    "100"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#86",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(x^3)^2 ÷ (x^2)^2 est égal à:",
+   "answer": "x^2",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "x^2",
+    "x^1",
+    "x^5",
+    "x^10"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#87",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(2^4)^2 ÷ 2^6 est égal à:",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "4",
+    "2",
+    "8",
+    "16"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#88",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(a^5)^2 × a^(-4) est égal à:",
+   "answer": "a^6",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "a^6",
+    "a^10",
+    "a^14",
+    "a^3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#89",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(x^2)^5 ÷ (x^3)^2 est égal à:",
+   "answer": "x^4",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "x^4",
+    "x^1",
+    "x^10",
+    "x^6"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#90",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Quelle est l'erreur dans (a^3)^2 = a^5 ?",
+   "answer": "il faut multiplier les exposants: a^6",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "il faut multiplier les exposants: a^6",
+    "il faut additionner: a^5 est juste",
+    "il faut diviser: a^1,5",
+    "l'expression n'a pas de sens"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#91",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Quelle est l'erreur dans a^2 × a^3 = a^6 ?",
+   "answer": "il faut additionner les exposants: a^5",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "il faut additionner les exposants: a^5",
+    "a^6 est juste",
+    "il faut multiplier: a^6",
+    "il faut diviser: a^(2/3)"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#92",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Quelle est l'erreur dans a^0 = 0 ?",
+   "answer": "a^0 = 1 pour a ≠ 0",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "a^0 = 1 pour a ≠ 0",
+    "a^0 = a",
+    "a^0 = 0 est juste",
+    "a^0 n'existe pas"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#93",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Quelle est l'erreur dans (2^3)^2 = 2^5 ?",
+   "answer": "il faut multiplier les exposants: 2^6",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "il faut multiplier les exposants: 2^6",
+    "2^5 est juste",
+    "il faut diviser: 2^1,5",
+    "il faut additionner les bases"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#94",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "A-t-on (x^3)^2 = x^(3²) ?",
+   "answer": "Non, car x^6 ≠ x^9",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "Non, car x^6 ≠ x^9",
+    "Oui, les deux valent x^6",
+    "Oui, les deux valent x^9",
+    "Non, car x^6 ≠ x^5"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#95",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "A-t-on 2^(3²) = (2^3)^2 ?",
+   "answer": "Non, car 512 ≠ 64",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "Non, car 512 ≠ 64",
+    "Oui, les deux valent 64",
+    "Oui, les deux valent 512",
+    "Non, car 8 ≠ 64"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#96",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Le nombre de facteurs égaux à 2^3 dans (2^3)^4 est:",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "4",
+    "3",
+    "7",
+    "12"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#98",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Le volume d'un cube d'arête 2a^2 est:",
+   "answer": "8a^6",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "8a^6",
+    "6a^6",
+    "8a^5",
+    "2a^6"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#99",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "L'aire d'un carré de côté 3x^2y est:",
+   "answer": "9x^4y^2",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "9x^4y^2",
+    "3x^4y^2",
+    "9x^2y^2",
+    "6x^4y^2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#100",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "Le rapport entre l'aire d'un sol 4x^6y^4 et l'aire d'un carreau x^2y^2 est:",
+   "answer": "4x^4y^2",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "4x^4y^2",
+    "4x^8y^6",
+    "2x^3y^2",
+    "4x^3y^2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#9",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Une équation exponentielle est une équation qui contient l'inconnue:",
+   "answer": "dans l'exposant",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "dans l'exposant",
+    "dans la base",
+    "au dénominateur",
+    "sous une racine"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#10",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Si a^x = a^y avec a > 0 et a ≠ 1, alors:",
+   "answer": "x = y",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = y",
+    "x = 0",
+    "y = 0",
+    "x + y = 0"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#11",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Si a^x = 1 avec a > 0 et a ≠ 1, alors:",
+   "answer": "x = 0",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 0",
+    "x = 1",
+    "x = a",
+    "aucune solution"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#12",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Si a^x = b^x avec a et b positifs et a ≠ b, alors:",
+   "answer": "x = 0",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 0",
+    "x = 1",
+    "x = a - b",
+    "aucune solution"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#13",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "2^x = 8 donne:",
+   "answer": "x = 3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 3",
+    "x = 2",
+    "x = 4",
+    "x = 8"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#14",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "3^x = 81 donne:",
+   "answer": "x = 4",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 4",
+    "x = 3",
+    "x = 27",
+    "x = 81"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#15",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "5^x = 125 donne:",
+   "answer": "x = 3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 3",
+    "x = 2",
+    "x = 25",
+    "x = 5"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#16",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "2^x = 32 donne:",
+   "answer": "x = 5",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 5",
+    "x = 4",
+    "x = 16",
+    "x = 6"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#17",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "4^x = 64 donne:",
+   "answer": "x = 3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 3",
+    "x = 2",
+    "x = 16",
+    "x = 4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#18",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "9^x = 81 donne:",
+   "answer": "x = 2",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 2",
+    "x = 9",
+    "x = 3",
+    "x = 4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#19",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "10^x = 1000 donne:",
+   "answer": "x = 3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 3",
+    "x = 2",
+    "x = 100",
+    "x = 4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#20",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "7^x = 1 donne:",
+   "answer": "x = 0",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 0",
+    "x = 1",
+    "x = 7",
+    "aucune solution"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#21",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "2^(x+1) = 32 donne:",
+   "answer": "x = 4",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 4",
+    "x = 5",
+    "x = 6",
+    "x = 3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#22",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "3^(x-1) = 27 donne:",
+   "answer": "x = 4",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 4",
+    "x = 3",
+    "x = 2",
+    "x = 5"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#23",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "2^(2x) = 16 donne:",
+   "answer": "x = 2",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 2",
+    "x = 4",
+    "x = 8",
+    "x = 1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#24",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "5^(2x-1) = 125 donne:",
+   "answer": "x = 2",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 2",
+    "x = 3",
+    "x = 1",
+    "x = 4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#25",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "3^(x+2) = 27 donne:",
+   "answer": "x = 1",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 1",
+    "x = 2",
+    "x = 3",
+    "x = 0"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#26",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "2^(x+1) = 4 donne:",
+   "answer": "x = 1",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 1",
+    "x = 2",
+    "x = 3",
+    "x = 0"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#29",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "2^(x-1) = 1/8 donne:",
+   "answer": "x = -2",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = -2",
+    "x = 2",
+    "x = -3",
+    "x = 4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#30",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "4^x = 1/16 donne:",
+   "answer": "x = -2",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = -2",
+    "x = 2",
+    "x = -4",
+    "x = 1/2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#31",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "8^x = 2 donne:",
+   "answer": "x = 1/3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 1/3",
+    "x = 3",
+    "x = 1/2",
+    "x = -3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#32",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "27^x = 3 donne:",
+   "answer": "x = 1/3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 1/3",
+    "x = 3",
+    "x = 1/2",
+    "x = -3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#33",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "25^x = 5 donne:",
+   "answer": "x = 1/2",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 1/2",
+    "x = 2",
+    "x = 1/5",
+    "x = 5"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#34",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "9^(x+2) = 3^x donne:",
+   "answer": "x = -4",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = -4",
+    "x = 4",
+    "x = 2",
+    "x = -2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#35",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "125^(x+1) = 625^(x-1) donne:",
+   "answer": "x = 7",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 7",
+    "x = 3",
+    "x = -7",
+    "x = 1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#36",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "3^(2x+1) = 3^(3x-2) donne:",
+   "answer": "x = 3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 3",
+    "x = -3",
+    "x = 1",
+    "x = 5"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#37",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "5^(3x-1) = 5^(x+3) donne:",
+   "answer": "x = 2",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 2",
+    "x = 1",
+    "x = 4",
+    "x = -2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#38",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "2^x × 2^3 = 2^7 donne:",
+   "answer": "x = 4",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 4",
+    "x = 10",
+    "x = 3",
+    "x = 21"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#39",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "(2^x)^3 = 2^12 donne:",
+   "answer": "x = 4",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 4",
+    "x = 3",
+    "x = 9",
+    "x = 15"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#40",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "3^(2x) = 9^3 donne:",
+   "answer": "x = 3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 3",
+    "x = 6",
+    "x = 9",
+    "x = 2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#42",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "8^(x-1) = 4^(x+1) donne:",
+   "answer": "x = 5",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 5",
+    "x = 1",
+    "x = -5",
+    "x = 2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#43",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "9^(x-1) = 27^(x+1) donne:",
+   "answer": "x = -5",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = -5",
+    "x = 5",
+    "x = -1",
+    "x = 1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#44",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "25^(2x-1) = 125^(x+1) donne:",
+   "answer": "x = 5",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 5",
+    "x = 2",
+    "x = 1",
+    "x = 3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#46",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "L'équation 2^x = -8 dans R:",
+   "answer": "n'a pas de solution",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "n'a pas de solution",
+    "a pour solution x = -3",
+    "a pour solution x = 3",
+    "a deux solutions"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#47",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "L'équation 2^x = 0 dans R:",
+   "answer": "n'a pas de solution",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "n'a pas de solution",
+    "a pour solution x = 0",
+    "a pour solution x = 1",
+    "a une infinité de solutions"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#48",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "5^x = 1/5 donne:",
+   "answer": "x = -1",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = -1",
+    "x = 1",
+    "x = -5",
+    "x = 5"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#50",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "(3/2)^x = 27/8 donne:",
+   "answer": "x = 3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 3",
+    "x = 2",
+    "x = 9",
+    "x = 27"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#52",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "2^(x+2) = 2^(3x) donne:",
+   "answer": "x = 1",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 1",
+    "x = 2",
+    "x = 0",
+    "x = -1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#54",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "7^(2x-1) = 7^(x+3) donne:",
+   "answer": "x = 4",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 4",
+    "x = 2",
+    "x = 1",
+    "x = 3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#55",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "2^x = 128 donne:",
+   "answer": "x = 7",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 7",
+    "x = 6",
+    "x = 64",
+    "x = 8"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#56",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "3^x = 243 donne:",
+   "answer": "x = 5",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 5",
+    "x = 4",
+    "x = 81",
+    "x = 6"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#57",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "6^x = 216 donne:",
+   "answer": "x = 3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 3",
+    "x = 2",
+    "x = 36",
+    "x = 4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#58",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "11^x = 121 donne:",
+   "answer": "x = 2",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 2",
+    "x = 1",
+    "x = 11",
+    "x = 3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#59",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "(1/4)^x = 2 donne:",
+   "answer": "x = -1/2",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = -1/2",
+    "x = 1/2",
+    "x = -2",
+    "x = 2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#60",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "8^x = 1/4 donne:",
+   "answer": "x = -2/3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = -2/3",
+    "x = 2/3",
+    "x = -3/2",
+    "x = 3/2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#61",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "81 s'écrit sous forme exponentielle de base 3:",
+   "answer": "3^4",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "3^4",
+    "3^3",
+    "4^3",
+    "3^5"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#62",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "32 s'écrit sous forme exponentielle de base 2:",
+   "answer": "2^5",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "2^5",
+    "2^4",
+    "5^2",
+    "2^6"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#63",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "125 s'écrit sous forme exponentielle de base 5:",
+   "answer": "5^3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "5^3",
+    "5^2",
+    "3^5",
+    "25^5"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#64",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "625 s'écrit sous forme exponentielle de base 5:",
+   "answer": "5^4",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "5^4",
+    "5^3",
+    "4^5",
+    "25^4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#65",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "16 s'écrit sous forme exponentielle de base 2:",
+   "answer": "2^4",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "2^4",
+    "2^3",
+    "4^2",
+    "2^5"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#66",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "1/8 s'écrit sous forme exponentielle de base 2:",
+   "answer": "2^(-3)",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "2^(-3)",
+    "2^3",
+    "2^(-2)",
+    "(-2)^3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#68",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "64 s'écrit sous forme exponentielle de base 4:",
+   "answer": "4^3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "4^3",
+    "4^2",
+    "3^4",
+    "4^4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#69",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "27 s'écrit sous forme exponentielle de base 3:",
+   "answer": "3^3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "3^3",
+    "3^2",
+    "2^3",
+    "3^4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#70",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Les solutions de x² + 4x - 12 = 0 sont:",
+   "answer": "-6 et 2",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "-6 et 2",
+    "6 et -2",
+    "-4 et 3",
+    "-3 et 4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#71",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Si 3^x + 3^x = 6, alors:",
+   "answer": "x = 1",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 1",
+    "x = 2",
+    "x = 0",
+    "x = 3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#72",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "2^x + 2^x est égal à:",
+   "answer": "2^(x+1)",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "2^(x+1)",
+    "2^(2x)",
+    "4^x",
+    "2x"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#73",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "5^(2x-1) = 1/125 donne:",
+   "answer": "x = -1",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = -1",
+    "x = 1",
+    "x = -2",
+    "x = 2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#75",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "9^x = 3^(x+2) donne:",
+   "answer": "x = 2",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 2",
+    "x = 1",
+    "x = 3",
+    "x = 4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#76",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "27^x = 9^(x-1) donne:",
+   "answer": "x = -2",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = -2",
+    "x = 2",
+    "x = -1",
+    "x = 1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#77",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "2^(x+3) = 4^x donne:",
+   "answer": "x = 3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 3",
+    "x = 2",
+    "x = 1",
+    "x = 4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#79",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Quelle est l'erreur dans la résolution 2^(x+1) = 32 donc x = 5 ?",
+   "answer": "il faut écrire 32 = 2^5 puis x + 1 = 5 donc x = 4",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "il faut écrire 32 = 2^5 puis x + 1 = 5 donc x = 4",
+    "x = 5 est juste",
+    "il faut écrire x + 1 = 32",
+    "l'équation n'a pas de solution"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#80",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Quelle est l'erreur dans 3^(2x) = 9 donc 2x = 9 ?",
+   "answer": "il faut écrire 9 = 3^2 puis 2x = 2 donc x = 1",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "il faut écrire 9 = 3^2 puis 2x = 2 donc x = 1",
+    "2x = 9 est juste",
+    "il faut écrire 2x = 3",
+    "l'équation n'a pas de solution"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#81",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Si 2^x = 3, alors 4^x est égal à:",
+   "answer": "9",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "9",
+    "6",
+    "8",
+    "12"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#82",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Si 3^x = 5, alors 9^x est égal à:",
+   "answer": "25",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "25",
+    "15",
+    "10",
+    "45"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#83",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Si 2^x = 7, alors 8^x est égal à:",
+   "answer": "343",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "343",
+    "21",
+    "49",
+    "128"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#84",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Si 5^x = 2, alors 25^x est égal à:",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "4",
+    "10",
+    "25",
+    "2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#85",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Une équation a^x = b (a > 0, a ≠ 1) admet une solution dans R lorsque:",
+   "answer": "b > 0",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "b > 0",
+    "b < 0",
+    "b = 0",
+    "b quelconque"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#86",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "L'équation 2^x = 16 a pour solution:",
+   "answer": "x = 4",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 4",
+    "x = 8",
+    "x = 3",
+    "x = 2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#87",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Après avoir posé 2^(3x+3) = 1, on obtient:",
+   "answer": "3x + 3 = 0",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "3x + 3 = 0",
+    "3x + 3 = 1",
+    "x = 3",
+    "3x = 3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#88",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Si 2^(3x+3) = 1, alors x est égal à:",
+   "answer": "-1",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "-1",
+    "1",
+    "0",
+    "-3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#89",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Une boîte a pour dimensions L = 2^(x+2), l = 2^(x+1) et h = 2^x, et son volume est 1 m³. La valeur de x est:",
+   "answer": "-1",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "-1",
+    "1",
+    "0",
+    "2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#90",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Avec x = -1, les dimensions de la boîte sont:",
+   "answer": "2 m ; 1 m et 1 m",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "2 m ; 1 m et 1 m",
+    "4 m ; 2 m et 1 m",
+    "1 m ; 1 m et 1 m",
+    "2 m ; 2 m et 2 m"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#91",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Pour vérifier que x = 3 est solution de 3^(x+1) = 81, on calcule:",
+   "answer": "3^(3+1) = 81",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "3^(3+1) = 81",
+    "3 × 3 = 81",
+    "3^3 = 81",
+    "3 + 3 = 81"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#92",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Si 2^x = 2^3, le nombre de solutions dans R est:",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "une infinité"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#93",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Si (x - 2)(x + 6) = 0, les solutions sont:",
+   "answer": "2 et -6",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "2 et -6",
+    "-2 et 6",
+    "2 et 6",
+    "-2 et -6"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#94",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "16^(x-1) = 2^(x+1) donne:",
+   "answer": "x = 5/3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 5/3",
+    "x = 3/5",
+    "x = 1",
+    "x = 5"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#95",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "2^x = 2^y implique x = y à condition que:",
+   "answer": "la base soit positive et différente de 1",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "la base soit positive et différente de 1",
+    "la base soit négative",
+    "l'exposant soit positif",
+    "la base soit nulle"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#96",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "(3^x)^2 = 3^6 donne:",
+   "answer": "x = 3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 3",
+    "x = 6",
+    "x = 2",
+    "x = 12"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#97",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "2^(3x) = 2^6 donne:",
+   "answer": "x = 2",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 2",
+    "x = 3",
+    "x = 6",
+    "x = 1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#98",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "3^(2x) = 3^4 donne:",
+   "answer": "x = 2",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 2",
+    "x = 4",
+    "x = 8",
+    "x = 1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#99",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Si 2^x = 5, alors 2^(x+2) est égal à:",
+   "answer": "20",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "20",
+    "7",
+    "25",
+    "10"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#100",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "Si 3^x = 2, alors 3^(x-1) est égal à:",
+   "answer": "2/3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "2/3",
+    "1",
+    "6",
+    "2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#101",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "2^4 × 2^2 est égal à:",
+   "answer": "64",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "64",
+    "32",
+    "128",
+    "16"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#102",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "3^2 × 3^3 est égal à:",
+   "answer": "243",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "243",
+    "81",
+    "729",
+    "15"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#103",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "5^2 × 5^2 est égal à:",
+   "answer": "625",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "625",
+    "125",
+    "50",
+    "250"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#106",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(y^5)^2 est égal à:",
+   "answer": "y^10",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "y^10",
+    "y^7",
+    "y^25",
+    "y^3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#107",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "2^8 ÷ 2^3 est égal à:",
+   "answer": "32",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "32",
+    "16",
+    "64",
+    "4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#108",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "7^5 ÷ 7^2 est égal à:",
+   "answer": "343",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "343",
+    "49",
+    "2401",
+    "7"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#110",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "6^0 + 6^1 est égal à:",
+   "answer": "7",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "7",
+    "6",
+    "12",
+    "1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#111",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(2^5)^2 est égal à:",
+   "answer": "1024",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "1024",
+    "512",
+    "256",
+    "2048"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#112",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "9^0 × 9^2 est égal à:",
+   "answer": "81",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "81",
+    "9",
+    "18",
+    "1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#101",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "2^x = 64 donne:",
+   "answer": "x = 6",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 6",
+    "x = 5",
+    "x = 8",
+    "x = 32"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#102",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "3^x = 729 donne:",
+   "answer": "x = 6",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 6",
+    "x = 5",
+    "x = 7",
+    "x = 243"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#103",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "5^x = 625 donne:",
+   "answer": "x = 4",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 4",
+    "x = 5",
+    "x = 3",
+    "x = 125"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#104",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "2^(x+4) = 64 donne:",
+   "answer": "x = 2",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 2",
+    "x = 6",
+    "x = 4",
+    "x = 3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#105",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "3^(x+3) = 243 donne:",
+   "answer": "x = 2",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 2",
+    "x = 5",
+    "x = 3",
+    "x = 4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#106",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "4^(2x) = 16 donne:",
+   "answer": "x = 1",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 1",
+    "x = 2",
+    "x = 4",
+    "x = 1/2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#107",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "9^(x-1) = 3 donne:",
+   "answer": "x = 1,5",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 1,5",
+    "x = 2",
+    "x = 1",
+    "x = 3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#109",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "2^x × 4 = 32 donne:",
+   "answer": "x = 3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 3",
+    "x = 5",
+    "x = 4",
+    "x = 8"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#110",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "3^x ÷ 9 = 3 donne:",
+   "answer": "x = 3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 3",
+    "x = 2",
+    "x = 4",
+    "x = 1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#111",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "5^(x+1) = 1/25 donne:",
+   "answer": "x = -3",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = -3",
+    "x = 3",
+    "x = -2",
+    "x = 2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|1#112",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "mcq",
+   "prompt": "2^(x-3) = 16 donne:",
+   "answer": "x = 7",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "options": [
+    "x = 7",
+    "x = 4",
+    "x = 5",
+    "x = 1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#113",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(a^2)^5 est égal à:",
+   "answer": "a^10",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "a^10",
+    "a^7",
+    "a^32",
+    "a^25"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#114",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "4^3 × 4^0 est égal à:",
+   "answer": "64",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "64",
+    "0",
+    "16",
+    "256"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#115",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "2^12 ÷ 2^9 est égal à:",
+   "answer": "8",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "8",
+    "4",
+    "16",
+    "2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|0#116",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "mcq",
+   "prompt": "(5^2)^3 ÷ 5^4 est égal à:",
+   "answer": "25",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "options": [
+    "25",
+    "5",
+    "125",
+    "625"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#11",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La courbe représentative d'une fonction quadratique est une:",
+   "answer": "parabole",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "parabole",
+    "droite",
+    "hyperbole",
+    "cercle"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#17",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Si a > 0, la parabole est ouverte:",
+   "answer": "vers le haut",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "vers le haut",
+    "vers le bas",
+    "vers la droite",
+    "vers la gauche"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#19",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Si a > 0, la fonction quadratique admet:",
+   "answer": "une valeur minimale au sommet",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "une valeur minimale au sommet",
+    "une valeur maximale au sommet",
+    "aucun extremum",
+    "deux extrema"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#21",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "blank",
+   "prompt": "La forme canonique de la fonction quadratique s'écrit f(x) = a (x - h)² + ______",
+   "answer": "k",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|fr|3#22",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Le sommet de la parabole d'équation f(x) = (x - 2)² + 3 est:",
+   "answer": "(2 ; 3)",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "(2 ; 3)",
+    "(-2 ; 3)",
+    "(2 ; -3)",
+    "(3 ; 2)"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#23",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Le sommet de la parabole d'équation f(x) = -(x + 1)² + 4 est:",
+   "answer": "(-1 ; 4)",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "(-1 ; 4)",
+    "(1 ; 4)",
+    "(-1 ; -4)",
+    "(4 ; -1)"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#24",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = x² - 4x + 3, l'abscisse du sommet est:",
+   "answer": "x = 2",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "x = 2",
+    "x = -2",
+    "x = 4",
+    "x = 1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#25",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = x² - 4x + 3, l'ordonnée du sommet est:",
+   "answer": "-1",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "-1",
+    "3",
+    "1",
+    "-3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#26",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = x² - 4x + 3, la valeur minimale est:",
+   "answer": "-1",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "-1",
+    "3",
+    "2",
+    "0"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#27",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = x² - 4x + 3, les zéros de la fonction sont:",
+   "answer": "1 et 3",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "1 et 3",
+    "-1 et -3",
+    "1 et -3",
+    "3 et 4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#28",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = x² - 6x + 5, l'abscisse du sommet est:",
+   "answer": "x = 3",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "x = 3",
+    "x = -3",
+    "x = 6",
+    "x = 5"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#29",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = x² - 6x + 5, la valeur minimale est:",
+   "answer": "-4",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "-4",
+    "5",
+    "4",
+    "-5"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#30",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = x² - 6x + 5, les zéros sont:",
+   "answer": "1 et 5",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "1 et 5",
+    "-1 et -5",
+    "1 et -5",
+    "5 et 6"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#31",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = 2x² + 4x + 1, l'abscisse du sommet est:",
+   "answer": "x = -1",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "x = -1",
+    "x = 1",
+    "x = -2",
+    "x = 2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#32",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = 2x² + 4x + 1, la valeur minimale est:",
+   "answer": "-1",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "-1",
+    "1",
+    "4",
+    "2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#34",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = -x² + 4x, la valeur maximale est:",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "4",
+    "-4",
+    "2",
+    "0"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#35",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = x² + 2x, la valeur minimale est:",
+   "answer": "-1",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "-1",
+    "1",
+    "2",
+    "0"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#36",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = 3x², le sommet est:",
+   "answer": "(0 ; 0)",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "(0 ; 0)",
+    "(3 ; 0)",
+    "(0 ; 3)",
+    "(1 ; 3)"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#37",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = x² - 9, les zéros sont:",
+   "answer": "3 et -3",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "3 et -3",
+    "9 et -9",
+    "0 et 9",
+    "3 et 9"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#38",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = x² - 9, l'ordonnée du sommet est:",
+   "answer": "-9",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "-9",
+    "9",
+    "0",
+    "3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#39",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La parabole de f(x) = x² - 4x + 3 est ouverte:",
+   "answer": "vers le haut",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "vers le haut",
+    "vers le bas",
+    "vers la droite",
+    "vers la gauche"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#40",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La parabole de f(x) = -x² + 4x est ouverte:",
+   "answer": "vers le bas",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "vers le bas",
+    "vers le haut",
+    "vers la droite",
+    "vers la gauche"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#41",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Le point d'intersection de la parabole avec l'axe des ordonnées pour f(x) = x² - 4x + 3 est:",
+   "answer": "(0 ; 3)",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "(0 ; 3)",
+    "(3 ; 0)",
+    "(0 ; -3)",
+    "(0 ; 4)"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#42",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Le point d'intersection de la parabole avec l'axe des ordonnées pour f(x) = 2x² - 5x + 7 est:",
+   "answer": "(0 ; 7)",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "(0 ; 7)",
+    "(7 ; 0)",
+    "(0 ; -7)",
+    "(0 ; 5)"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#43",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La trajectoire du dauphin est f(x) = -0,2x² + 2x. La hauteur maximale atteinte est:",
+   "answer": "5 m",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "5 m",
+    "10 m",
+    "2 m",
+    "4 m"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#44",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = -0,2x² + 2x, l'abscisse du sommet est:",
+   "answer": "x = 5",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "x = 5",
+    "x = -5",
+    "x = 2",
+    "x = 10"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#45",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = x², l'axe de symétrie est:",
+   "answer": "l'axe des ordonnées",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "l'axe des ordonnées",
+    "l'axe des abscisses",
+    "la droite x = 1",
+    "la droite y = 1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#46",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = (x - 3)², l'axe de symétrie est:",
+   "answer": "la droite x = 3",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "la droite x = 3",
+    "la droite x = -3",
+    "l'axe des ordonnées",
+    "la droite y = 3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#47",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Le sommet de f(x) = (x - 3)² est:",
+   "answer": "(3 ; 0)",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "(3 ; 0)",
+    "(-3 ; 0)",
+    "(0 ; 3)",
+    "(3 ; 3)"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#48",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Le sommet de f(x) = x² + 4 est:",
+   "answer": "(0 ; 4)",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "(0 ; 4)",
+    "(4 ; 0)",
+    "(0 ; -4)",
+    "(2 ; 4)"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#49",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La fonction f(x) = x² - 2x + 1 s'écrit sous forme canonique:",
+   "answer": "(x - 1)²",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "(x - 1)²",
+    "(x + 1)²",
+    "(x - 1)² + 1",
+    "x² - 1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#50",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La fonction f(x) = x² - 4x + 4 s'écrit sous forme canonique:",
+   "answer": "(x - 2)²",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "(x - 2)²",
+    "(x + 2)²",
+    "(x - 2)² + 4",
+    "(x - 4)²"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#51",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La fonction f(x) = x² - 6x + 9 s'écrit sous forme canonique:",
+   "answer": "(x - 3)²",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "(x - 3)²",
+    "(x + 3)²",
+    "(x - 3)² + 9",
+    "(x - 9)²"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#52",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La fonction f(x) = x² - 4x + 3 s'écrit sous forme canonique:",
+   "answer": "(x - 2)² - 1",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "(x - 2)² - 1",
+    "(x - 2)² + 1",
+    "(x - 4)² - 1",
+    "(x + 2)² - 1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#53",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La fonction f(x) = x² - 6x + 5 s'écrit sous forme canonique:",
+   "answer": "(x - 3)² - 4",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "(x - 3)² - 4",
+    "(x - 3)² + 4",
+    "(x - 6)² - 4",
+    "(x + 3)² - 4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#54",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La fonction f(x) = 2x² + 4x + 1 s'écrit sous forme canonique:",
+   "answer": "2(x + 1)² - 1",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "2(x + 1)² - 1",
+    "2(x - 1)² - 1",
+    "2(x + 1)² + 1",
+    "(x + 1)² - 1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#55",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La fonction f(x) = -x² + 4x s'écrit sous forme canonique:",
+   "answer": "-(x - 2)² + 4",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "-(x - 2)² + 4",
+    "-(x + 2)² + 4",
+    "(x - 2)² + 4",
+    "-(x - 2)² - 4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#56",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Si f(x) = a x² + b x + c et a = 0, la fonction est:",
+   "answer": "du premier degré",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "du premier degré",
+    "du second degré",
+    "constante",
+    "non définie"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#57",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Le nombre de zéros de f(x) = x² + 1 dans R est:",
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "une infinité"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#58",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Le nombre de zéros de f(x) = x² - 4 est:",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#59",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Le nombre de zéros de f(x) = (x - 2)² est:",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#60",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Les zéros de f(x) = (x - 2)² sont:",
+   "answer": "2 (double)",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "2 (double)",
+    "2 et -2",
+    "-2 seulement",
+    "aucun"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#61",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = x² - 4x + 3, f(0) est égal à:",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "3",
+    "-3",
+    "1",
+    "0"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#62",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = x² - 4x + 3, f(2) est égal à:",
+   "answer": "-1",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "-1",
+    "3",
+    "0",
+    "1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#63",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = x² - 4x + 3, f(1) est égal à:",
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "0",
+    "1",
+    "3",
+    "-1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#64",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Si la parabole coupe l'axe des abscisses en deux points, le nombre de zéros réels est:",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#65",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Si la parabole est tangente à l'axe des abscisses, le nombre de zéros réels est:",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "une infinité"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#66",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Si la parabole ne coupe pas l'axe des abscisses, le nombre de zéros réels est:",
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "une infinité"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#67",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La valeur de a dans f(x) = 3x² - 5x + 2 est:",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "3",
+    "-5",
+    "2",
+    "5"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#68",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La valeur de b dans f(x) = 3x² - 5x + 2 est:",
+   "answer": "-5",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "-5",
+    "3",
+    "2",
+    "5"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#69",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La valeur de c dans f(x) = 3x² - 5x + 2 est:",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "2",
+    "3",
+    "-5",
+    "5"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#70",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La valeur de a dans f(x) = -2x² + 7x - 1 est:",
+   "answer": "-2",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "-2",
+    "2",
+    "7",
+    "-1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#71",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Le signe de a dans f(x) = -3x² + x est:",
+   "answer": "négatif",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "négatif",
+    "positif",
+    "nul",
+    "indéfini"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#72",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Le signe de a dans f(x) = 4x² - x + 1 est:",
+   "answer": "positif",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "positif",
+    "négatif",
+    "nul",
+    "indéfini"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#73",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = x² - 4x + 3, la parabole coupe l'axe des abscisses en:",
+   "answer": "1 et 3",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "1 et 3",
+    "2 et 4",
+    "0 et 3",
+    "-1 et 3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#74",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = x² - 4x + 3, l'axe de symétrie est:",
+   "answer": "la droite x = 2",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "la droite x = 2",
+    "la droite x = -2",
+    "la droite x = 1",
+    "l'axe des ordonnées"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#75",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La symétrie de la parabole par rapport à son axe signifie que les points situés de part et d'autre sont:",
+   "answer": "à égale distance de l'axe",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "à égale distance de l'axe",
+    "à des distances différentes",
+    "sur l'axe",
+    "confondus"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#76",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = 2x², l'ordonnée à l'origine est:",
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "0",
+    "2",
+    "1",
+    "-2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#77",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = 2x² + 3, l'ordonnée à l'origine est:",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "3",
+    "2",
+    "0",
+    "-3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#78",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = -x² + 4x, l'ordonnée à l'origine est:",
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "0",
+    "4",
+    "-1",
+    "1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#79",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La fonction f(x) = (x - 2)² - 1 a pour valeur minimale:",
+   "answer": "-1",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "-1",
+    "1",
+    "2",
+    "-2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#80",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La fonction f(x) = -(x - 2)² + 4 a pour valeur maximale:",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "4",
+    "-4",
+    "2",
+    "0"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#81",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Si f(x) = x² - 2x, alors f(2) est égal à:",
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "0",
+    "2",
+    "-2",
+    "4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#82",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Si f(x) = x² - 2x, alors f(3) est égal à:",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "3",
+    "6",
+    "9",
+    "0"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#83",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Si f(x) = x² + x - 6, les zéros sont:",
+   "answer": "2 et -3",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "2 et -3",
+    "-2 et 3",
+    "2 et 3",
+    "-2 et -3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#85",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La fonction f(x) = x² + x - 6 a pour abscisse de sommet:",
+   "answer": "-0,5",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "-0,5",
+    "0,5",
+    "-1",
+    "1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#86",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = x² + x - 6, la valeur minimale est:",
+   "answer": "-6,25",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "-6,25",
+    "6,25",
+    "-6",
+    "0"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#87",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Une parabole ouverte vers le haut a:",
+   "answer": "un minimum",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "un minimum",
+    "un maximum",
+    "deux minima",
+    "aucun extremum"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#88",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Le sommet d'une parabole ouverte vers le bas représente:",
+   "answer": "la valeur maximale",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "la valeur maximale",
+    "la valeur minimale",
+    "un zéro",
+    "l'ordonnée à l'origine"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#89",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La fonction f(x) = 5 - x² admet un maximum égal à:",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "5",
+    "-5",
+    "0",
+    "25"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#90",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La fonction f(x) = 5 - x² a pour abscisse de sommet:",
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "0",
+    "5",
+    "-5",
+    "1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#91",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La fonction f(x) = (x + 3)² - 2 a pour sommet:",
+   "answer": "(-3 ; -2)",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "(-3 ; -2)",
+    "(3 ; -2)",
+    "(-3 ; 2)",
+    "(3 ; 2)"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#92",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La fonction f(x) = (x + 3)² - 2 a pour axe de symétrie:",
+   "answer": "la droite x = -3",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "la droite x = -3",
+    "la droite x = 3",
+    "l'axe des ordonnées",
+    "la droite y = -2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#93",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Le coefficient a dans f(x) = (x - 1)² + 2 vaut:",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "1",
+    "2",
+    "-1",
+    "0"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#94",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Le sommet de f(x) = (x - 1)² + 2 est:",
+   "answer": "(1 ; 2)",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "(1 ; 2)",
+    "(-1 ; 2)",
+    "(1 ; -2)",
+    "(2 ; 1)"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#95",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour trouver l'ordonnée à l'origine, on pose:",
+   "answer": "x = 0",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "x = 0",
+    "y = 0",
+    "x = 1",
+    "y = 1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#96",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour trouver les zéros de la fonction, on résout:",
+   "answer": "f(x) = 0",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "f(x) = 0",
+    "f(x) = 1",
+    "x = 0",
+    "f(0) = 0"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#97",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La parabole de f(x) = x² - 4x + 3 coupe l'axe des ordonnées en:",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "3",
+    "0",
+    "-3",
+    "1"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#98",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La fonction f(x) = x² - 4x + 3 a pour minimum:",
+   "answer": "-1",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "-1",
+    "3",
+    "0",
+    "2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#99",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "La fonction f(x) = x² - 4x + 3 est décroissante sur:",
+   "answer": "]-∞ ; 2]",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "]-∞ ; 2]",
+    "[2 ; +∞[",
+    "R",
+    "[0 ; +∞["
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#101",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = x² - 2x + 3, l'abscisse du sommet est:",
+   "answer": "x = 1",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "x = 1",
+    "x = -1",
+    "x = 2",
+    "x = 3"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#102",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = x² - 2x + 3, la valeur minimale est:",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "-2"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#103",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = 2x² - 8x + 5, l'abscisse du sommet est:",
+   "answer": "x = 2",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "x = 2",
+    "x = -2",
+    "x = 4",
+    "x = 8"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#104",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = 2x² - 8x + 5, la valeur minimale est:",
+   "answer": "-3",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "-3",
+    "3",
+    "5",
+    "-5"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#108",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Le sommet de f(x) = x² + 4x + 4 est:",
+   "answer": "(-2 ; 0)",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "(-2 ; 0)",
+    "(2 ; 0)",
+    "(-2 ; 4)",
+    "(0 ; 4)"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#109",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Le nombre de zéros de f(x) = x² + 4x + 4 est:",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "4"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#110",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = 3x² - 12x + 7, l'abscisse du sommet est:",
+   "answer": "x = 2",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "x = 2",
+    "x = -2",
+    "x = 4",
+    "x = 12"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#111",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = 3x² - 12x + 7, la valeur minimale est:",
+   "answer": "-5",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "-5",
+    "5",
+    "7",
+    "-7"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|3#112",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "mcq",
+   "prompt": "Pour f(x) = -2x² + 8x - 3, la valeur maximale est:",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "5",
+    "-5",
+    "3",
+    "8"
+   ]
+  },
+  {
+   "id": "g|prep-3|math|fr|8#12",
+   "lessonId": "g|prep-3|math|fr|8",
+   "format": "mcq",
+   "prompt": "Quel est l'ensemble des zéros réels de la fonction f , où f(X) = (X^2 - X)/(X^2 - 1) × (X^2 + X)/X^2 ?",
+   "options": [
+    "∅",
+    "R",
+    "{0 ; 1 ; -3}",
+    "{0 ; 1}"
+   ],
+   "answer": "∅",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "printed"
+  },
+  {
    "lessonId": "g|prep-3|math|fr|1",
    "format": "blank",
    "prompt": "Une équation exponentielle est une équation qui contient une variable dans ______ .",
@@ -848,7 +6992,7 @@
    "generated": true,
    "sourcePage": 7,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#1"
+   "id": "g|prep-3|math|fr|1#113"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -864,7 +7008,7 @@
     "x^2 = 9",
     "3x − 4 = 1"
    ],
-   "id": "g|prep-3|math|fr|1#2"
+   "id": "g|prep-3|math|fr|1#114"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -880,7 +7024,7 @@
     "x < y",
     "x × y = 1"
    ],
-   "id": "g|prep-3|math|fr|1#3"
+   "id": "g|prep-3|math|fr|1#115"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -896,7 +7040,7 @@
     "5",
     "15"
    ],
-   "id": "g|prep-3|math|fr|1#4"
+   "id": "g|prep-3|math|fr|1#116"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -906,7 +7050,7 @@
    "generated": true,
    "sourcePage": 8,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#5"
+   "id": "g|prep-3|math|fr|1#117"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -916,7 +7060,7 @@
    "generated": true,
    "sourcePage": 8,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#6"
+   "id": "g|prep-3|math|fr|1#118"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -926,7 +7070,7 @@
    "generated": true,
    "sourcePage": 9,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#7"
+   "id": "g|prep-3|math|fr|1#119"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -936,7 +7080,7 @@
    "generated": true,
    "sourcePage": 9,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#8"
+   "id": "g|prep-3|math|fr|1#120"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -946,7 +7090,7 @@
    "generated": true,
    "sourcePage": 9,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#9"
+   "id": "g|prep-3|math|fr|1#121"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -956,7 +7100,7 @@
    "generated": true,
    "sourcePage": 7,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#10"
+   "id": "g|prep-3|math|fr|1#122"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -972,7 +7116,7 @@
     "12",
     "16"
    ],
-   "id": "g|prep-3|math|fr|1#11"
+   "id": "g|prep-3|math|fr|1#123"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -982,7 +7126,7 @@
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#12"
+   "id": "g|prep-3|math|fr|1#124"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -992,7 +7136,7 @@
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#13"
+   "id": "g|prep-3|math|fr|1#125"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -1002,7 +7146,7 @@
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#14"
+   "id": "g|prep-3|math|fr|1#126"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -1012,7 +7156,7 @@
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#15"
+   "id": "g|prep-3|math|fr|1#127"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -1022,7 +7166,7 @@
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#16"
+   "id": "g|prep-3|math|fr|1#128"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -1032,7 +7176,7 @@
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#17"
+   "id": "g|prep-3|math|fr|1#129"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -1042,7 +7186,7 @@
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#18"
+   "id": "g|prep-3|math|fr|1#130"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -1052,7 +7196,7 @@
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#19"
+   "id": "g|prep-3|math|fr|1#131"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -1062,7 +7206,7 @@
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#20"
+   "id": "g|prep-3|math|fr|1#132"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -1072,7 +7216,7 @@
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#21"
+   "id": "g|prep-3|math|fr|1#133"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -1082,7 +7226,7 @@
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#22"
+   "id": "g|prep-3|math|fr|1#134"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -1092,7 +7236,7 @@
    "generated": true,
    "sourcePage": 2,
    "source": "authored",
-   "id": "g|prep-3|math|fr|0#1"
+   "id": "g|prep-3|math|fr|0#117"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -1108,7 +7252,7 @@
     "34",
     "64"
    ],
-   "id": "g|prep-3|math|fr|0#2"
+   "id": "g|prep-3|math|fr|0#118"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -1118,7 +7262,7 @@
    "generated": true,
    "sourcePage": 2,
    "source": "authored",
-   "id": "g|prep-3|math|fr|0#3"
+   "id": "g|prep-3|math|fr|0#119"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -1134,7 +7278,7 @@
     "diviser deux puissances de même base",
     "additionner deux puissances de même base"
    ],
-   "id": "g|prep-3|math|fr|0#4"
+   "id": "g|prep-3|math|fr|0#120"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -1144,7 +7288,7 @@
    "generated": true,
    "sourcePage": 2,
    "source": "authored",
-   "id": "g|prep-3|math|fr|0#5"
+   "id": "g|prep-3|math|fr|0#121"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -1154,7 +7298,7 @@
    "generated": true,
    "sourcePage": 3,
    "source": "authored",
-   "id": "g|prep-3|math|fr|0#6"
+   "id": "g|prep-3|math|fr|0#122"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -1170,7 +7314,7 @@
     "la loi de la puissance d'un quotient de deux puissances",
     "la loi de l'égalité des puissances"
    ],
-   "id": "g|prep-3|math|fr|0#7"
+   "id": "g|prep-3|math|fr|0#123"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -1180,7 +7324,7 @@
    "generated": true,
    "sourcePage": 3,
    "source": "authored",
-   "id": "g|prep-3|math|fr|0#8"
+   "id": "g|prep-3|math|fr|0#124"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -1196,7 +7340,7 @@
     "2^3 + 2^4",
     "2^3 ÷ 2^4"
    ],
-   "id": "g|prep-3|math|fr|0#9"
+   "id": "g|prep-3|math|fr|0#125"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -1206,7 +7350,7 @@
    "generated": true,
    "sourcePage": 2,
    "source": "authored",
-   "id": "g|prep-3|math|fr|0#10"
+   "id": "g|prep-3|math|fr|0#126"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -1216,7 +7360,7 @@
    "generated": true,
    "sourcePage": 6,
    "source": "authored",
-   "id": "g|prep-3|math|fr|0#11"
+   "id": "g|prep-3|math|fr|0#127"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -1226,7 +7370,7 @@
    "generated": true,
    "sourcePage": 6,
    "source": "authored",
-   "id": "g|prep-3|math|fr|0#12"
+   "id": "g|prep-3|math|fr|0#128"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -1236,7 +7380,7 @@
    "generated": true,
    "sourcePage": 6,
    "source": "authored",
-   "id": "g|prep-3|math|fr|0#13"
+   "id": "g|prep-3|math|fr|0#129"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -1246,7 +7390,7 @@
    "generated": true,
    "sourcePage": 6,
    "source": "authored",
-   "id": "g|prep-3|math|fr|0#14"
+   "id": "g|prep-3|math|fr|0#130"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -1256,7 +7400,7 @@
    "generated": true,
    "sourcePage": 6,
    "source": "authored",
-   "id": "g|prep-3|math|fr|0#15"
+   "id": "g|prep-3|math|fr|0#131"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -1266,7 +7410,7 @@
    "generated": true,
    "sourcePage": 6,
    "source": "authored",
-   "id": "g|prep-3|math|fr|0#16"
+   "id": "g|prep-3|math|fr|0#132"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -1276,7 +7420,7 @@
    "generated": true,
    "sourcePage": 6,
    "source": "authored",
-   "id": "g|prep-3|math|fr|0#17"
+   "id": "g|prep-3|math|fr|0#133"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -1286,7 +7430,7 @@
    "generated": true,
    "sourcePage": 6,
    "source": "authored",
-   "id": "g|prep-3|math|fr|0#18"
+   "id": "g|prep-3|math|fr|0#134"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -1296,7 +7440,7 @@
    "generated": true,
    "sourcePage": 6,
    "source": "authored",
-   "id": "g|prep-3|math|fr|0#19"
+   "id": "g|prep-3|math|fr|0#135"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -1306,7 +7450,7 @@
    "generated": true,
    "sourcePage": 14,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#1"
+   "id": "g|prep-3|math|fr|3#113"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -1316,7 +7460,7 @@
    "generated": true,
    "sourcePage": 14,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#2"
+   "id": "g|prep-3|math|fr|3#114"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -1326,7 +7470,7 @@
    "generated": true,
    "sourcePage": 14,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#3"
+   "id": "g|prep-3|math|fr|3#115"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -1336,7 +7480,7 @@
    "generated": true,
    "sourcePage": 14,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#4"
+   "id": "g|prep-3|math|fr|3#116"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -1352,7 +7496,7 @@
     "est ouverte vers le bas et admet une valeur minimale au sommet",
     "est ouverte vers le bas et admet une valeur maximale au sommet"
    ],
-   "id": "g|prep-3|math|fr|3#5"
+   "id": "g|prep-3|math|fr|3#117"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -1362,7 +7506,7 @@
    "generated": true,
    "sourcePage": 14,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#6"
+   "id": "g|prep-3|math|fr|3#118"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -1378,7 +7522,7 @@
     "14.7",
     "19.6"
    ],
-   "id": "g|prep-3|math|fr|3#7"
+   "id": "g|prep-3|math|fr|3#119"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -1394,7 +7538,7 @@
     "3",
     "4"
    ],
-   "id": "g|prep-3|math|fr|3#8"
+   "id": "g|prep-3|math|fr|3#120"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -1404,7 +7548,7 @@
    "generated": true,
    "sourcePage": 16,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#9"
+   "id": "g|prep-3|math|fr|3#121"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -1420,7 +7564,7 @@
     "l'origine du repère",
     "l'ordonnée à l'origine"
    ],
-   "id": "g|prep-3|math|fr|3#10"
+   "id": "g|prep-3|math|fr|3#122"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -1430,7 +7574,7 @@
    "generated": true,
    "sourcePage": 21,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#11"
+   "id": "g|prep-3|math|fr|3#123"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -1440,7 +7584,7 @@
    "generated": true,
    "sourcePage": 21,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#12"
+   "id": "g|prep-3|math|fr|3#124"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -1450,7 +7594,7 @@
    "generated": true,
    "sourcePage": 21,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#13"
+   "id": "g|prep-3|math|fr|3#125"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -1460,7 +7604,7 @@
    "generated": true,
    "sourcePage": 21,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#14"
+   "id": "g|prep-3|math|fr|3#126"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -1470,7 +7614,7 @@
    "generated": true,
    "sourcePage": 21,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#15"
+   "id": "g|prep-3|math|fr|3#127"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -1480,7 +7624,7 @@
    "generated": true,
    "sourcePage": 21,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#16"
+   "id": "g|prep-3|math|fr|3#128"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -1490,7 +7634,7 @@
    "generated": true,
    "sourcePage": 21,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#17"
+   "id": "g|prep-3|math|fr|3#129"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -1500,7 +7644,7 @@
    "generated": true,
    "sourcePage": 21,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#18"
+   "id": "g|prep-3|math|fr|3#130"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -1510,7 +7654,7 @@
    "generated": true,
    "sourcePage": 21,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#19"
+   "id": "g|prep-3|math|fr|3#131"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -1520,7 +7664,7 @@
    "generated": true,
    "sourcePage": 21,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#20"
+   "id": "g|prep-3|math|fr|3#132"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -1530,7 +7674,7 @@
    "generated": true,
    "sourcePage": 22,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#1"
+   "id": "g|prep-3|math|fr|4#9"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -1546,7 +7690,7 @@
     "f(2) = 5",
     "f(5) = 2"
    ],
-   "id": "g|prep-3|math|fr|4#2"
+   "id": "g|prep-3|math|fr|4#10"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -1556,7 +7700,7 @@
    "generated": true,
    "sourcePage": 23,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#3"
+   "id": "g|prep-3|math|fr|4#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -1566,7 +7710,7 @@
    "generated": true,
    "sourcePage": 22,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#4"
+   "id": "g|prep-3|math|fr|4#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -1582,7 +7726,7 @@
     "{5}",
     "{0}"
    ],
-   "id": "g|prep-3|math|fr|4#5"
+   "id": "g|prep-3|math|fr|4#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -1598,7 +7742,7 @@
     "{-27}",
     "{27}"
    ],
-   "id": "g|prep-3|math|fr|4#6"
+   "id": "g|prep-3|math|fr|4#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -1614,7 +7758,7 @@
     "{3}",
     "{-3}"
    ],
-   "id": "g|prep-3|math|fr|4#7"
+   "id": "g|prep-3|math|fr|4#15"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -1630,7 +7774,7 @@
     "f(x) = x - 9",
     "f(x) = 7"
    ],
-   "id": "g|prep-3|math|fr|4#8"
+   "id": "g|prep-3|math|fr|4#16"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -1640,7 +7784,7 @@
    "generated": true,
    "sourcePage": 22,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#9"
+   "id": "g|prep-3|math|fr|4#17"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -1656,7 +7800,7 @@
     "est de degré un",
     "est de degré deux"
    ],
-   "id": "g|prep-3|math|fr|4#10"
+   "id": "g|prep-3|math|fr|4#18"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -1666,7 +7810,7 @@
    "generated": true,
    "sourcePage": 26,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#11"
+   "id": "g|prep-3|math|fr|4#19"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -1676,7 +7820,7 @@
    "generated": true,
    "sourcePage": 26,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#12"
+   "id": "g|prep-3|math|fr|4#20"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -1686,7 +7830,7 @@
    "generated": true,
    "sourcePage": 26,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#13"
+   "id": "g|prep-3|math|fr|4#21"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -1696,7 +7840,7 @@
    "generated": true,
    "sourcePage": 26,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#14"
+   "id": "g|prep-3|math|fr|4#22"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -1706,7 +7850,7 @@
    "generated": true,
    "sourcePage": 26,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#15"
+   "id": "g|prep-3|math|fr|4#23"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -1716,7 +7860,7 @@
    "generated": true,
    "sourcePage": 26,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#16"
+   "id": "g|prep-3|math|fr|4#24"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -1726,7 +7870,7 @@
    "generated": true,
    "sourcePage": 27,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#1"
+   "id": "g|prep-3|math|fr|5#9"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -1736,7 +7880,7 @@
    "generated": true,
    "sourcePage": 27,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#2"
+   "id": "g|prep-3|math|fr|5#10"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -1752,23 +7896,7 @@
     "(x^(1/2)+1)/x",
     "(x+√2)/x"
    ],
-   "id": "g|prep-3|math|fr|5#3"
-  },
-  {
-   "lessonId": "g|prep-3|math|fr|5",
-   "format": "mcq",
-   "prompt": "Une fraction algébrique rationnelle contient dans son numérateur et son dénominateur :",
-   "answer": "des polynômes seulement",
-   "generated": true,
-   "sourcePage": 27,
-   "source": "authored",
-   "options": [
-    "des polynômes seulement",
-    "des racines seulement",
-    "des exposants fractionnaires seulement",
-    "des inéquations"
-   ],
-   "id": "g|prep-3|math|fr|5#4"
+   "id": "g|prep-3|math|fr|5#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -1784,7 +7912,7 @@
     "x = 0",
     "x = 4"
    ],
-   "id": "g|prep-3|math|fr|5#5"
+   "id": "g|prep-3|math|fr|5#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -1794,7 +7922,7 @@
    "generated": true,
    "sourcePage": 27,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#6"
+   "id": "g|prep-3|math|fr|5#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -1804,7 +7932,7 @@
    "generated": true,
    "sourcePage": 27,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#7"
+   "id": "g|prep-3|math|fr|5#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -1814,7 +7942,7 @@
    "generated": true,
    "sourcePage": 27,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#8"
+   "id": "g|prep-3|math|fr|5#15"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -1830,7 +7958,7 @@
     "(x^2+1)/(x-1)",
     "(2x)/(x^2+3)"
    ],
-   "id": "g|prep-3|math|fr|5#9"
+   "id": "g|prep-3|math|fr|5#16"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -1840,7 +7968,7 @@
    "generated": true,
    "sourcePage": 27,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#10"
+   "id": "g|prep-3|math|fr|5#17"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -1850,7 +7978,7 @@
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#11"
+   "id": "g|prep-3|math|fr|5#18"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -1860,7 +7988,7 @@
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#12"
+   "id": "g|prep-3|math|fr|5#19"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -1870,7 +7998,7 @@
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#13"
+   "id": "g|prep-3|math|fr|5#20"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -1880,7 +8008,7 @@
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#14"
+   "id": "g|prep-3|math|fr|5#21"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -1890,7 +8018,7 @@
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#15"
+   "id": "g|prep-3|math|fr|5#22"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -1900,7 +8028,7 @@
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#16"
+   "id": "g|prep-3|math|fr|5#23"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -1910,7 +8038,7 @@
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#17"
+   "id": "g|prep-3|math|fr|5#24"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -1920,7 +8048,7 @@
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#18"
+   "id": "g|prep-3|math|fr|5#25"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -1930,7 +8058,7 @@
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#19"
+   "id": "g|prep-3|math|fr|5#26"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -1940,7 +8068,7 @@
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#20"
+   "id": "g|prep-3|math|fr|5#27"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -1950,7 +8078,7 @@
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#21"
+   "id": "g|prep-3|math|fr|5#28"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -1960,7 +8088,7 @@
    "generated": true,
    "sourcePage": 33,
    "source": "authored",
-   "id": "g|prep-3|math|fr|6#1"
+   "id": "g|prep-3|math|fr|6#9"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -1970,7 +8098,7 @@
    "generated": true,
    "sourcePage": 33,
    "source": "authored",
-   "id": "g|prep-3|math|fr|6#2"
+   "id": "g|prep-3|math|fr|6#10"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -1986,7 +8114,7 @@
     "l'ensemble des zéros des deux dénominateurs",
     "la réunion des deux domaines"
    ],
-   "id": "g|prep-3|math|fr|6#3"
+   "id": "g|prep-3|math|fr|6#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -1996,7 +8124,7 @@
    "generated": true,
    "sourcePage": 33,
    "source": "authored",
-   "id": "g|prep-3|math|fr|6#4"
+   "id": "g|prep-3|math|fr|6#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -2006,7 +8134,7 @@
    "generated": true,
    "sourcePage": 33,
    "source": "authored",
-   "id": "g|prep-3|math|fr|6#5"
+   "id": "g|prep-3|math|fr|6#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -2022,7 +8150,7 @@
     "on ajoute aux nombres réels les zéros des deux dénominateurs",
     "on multiplie les deux dénominateurs par les numérateurs"
    ],
-   "id": "g|prep-3|math|fr|6#6"
+   "id": "g|prep-3|math|fr|6#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -2032,7 +8160,7 @@
    "generated": true,
    "sourcePage": 34,
    "source": "authored",
-   "id": "g|prep-3|math|fr|6#7"
+   "id": "g|prep-3|math|fr|6#15"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -2042,7 +8170,7 @@
    "generated": true,
    "sourcePage": 37,
    "source": "authored",
-   "id": "g|prep-3|math|fr|6#8"
+   "id": "g|prep-3|math|fr|6#16"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -2052,7 +8180,7 @@
    "generated": true,
    "sourcePage": 37,
    "source": "authored",
-   "id": "g|prep-3|math|fr|6#9"
+   "id": "g|prep-3|math|fr|6#17"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -2062,7 +8190,7 @@
    "generated": true,
    "sourcePage": 37,
    "source": "authored",
-   "id": "g|prep-3|math|fr|6#10"
+   "id": "g|prep-3|math|fr|6#18"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -2072,7 +8200,7 @@
    "generated": true,
    "sourcePage": 37,
    "source": "authored",
-   "id": "g|prep-3|math|fr|6#11"
+   "id": "g|prep-3|math|fr|6#19"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -2082,7 +8210,7 @@
    "generated": true,
    "sourcePage": 37,
    "source": "authored",
-   "id": "g|prep-3|math|fr|6#12"
+   "id": "g|prep-3|math|fr|6#20"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -2092,7 +8220,7 @@
    "generated": true,
    "sourcePage": 37,
    "source": "authored",
-   "id": "g|prep-3|math|fr|6#13"
+   "id": "g|prep-3|math|fr|6#21"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2108,7 +8236,7 @@
     "écrire le résultat sous la forme la plus simple",
     "multiplier les dénominateurs par les numérateurs"
    ],
-   "id": "g|prep-3|math|fr|7#1"
+   "id": "g|prep-3|math|fr|7#9"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2118,7 +8246,7 @@
    "generated": true,
    "sourcePage": 38,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#2"
+   "id": "g|prep-3|math|fr|7#10"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2128,7 +8256,7 @@
    "generated": true,
    "sourcePage": 38,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#3"
+   "id": "g|prep-3|math|fr|7#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2144,7 +8272,7 @@
     "l'absence d'élément neutre",
     "l'absence d'opposé"
    ],
-   "id": "g|prep-3|math|fr|7#4"
+   "id": "g|prep-3|math|fr|7#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2154,7 +8282,7 @@
    "generated": true,
    "sourcePage": 40,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#5"
+   "id": "g|prep-3|math|fr|7#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2164,7 +8292,7 @@
    "generated": true,
    "sourcePage": 40,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#6"
+   "id": "g|prep-3|math|fr|7#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2174,7 +8302,7 @@
    "generated": true,
    "sourcePage": 39,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#7"
+   "id": "g|prep-3|math|fr|7#15"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2184,7 +8312,7 @@
    "generated": true,
    "sourcePage": 38,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#8"
+   "id": "g|prep-3|math|fr|7#16"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2200,7 +8328,7 @@
     "le domaine commun",
     "zéro"
    ],
-   "id": "g|prep-3|math|fr|7#9"
+   "id": "g|prep-3|math|fr|7#17"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2210,7 +8338,7 @@
    "generated": true,
    "sourcePage": 38,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#10"
+   "id": "g|prep-3|math|fr|7#18"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2226,7 +8354,7 @@
     "multiplier , puis diviser , puis additionner",
     "écrire le résultat sous la forme la plus simple , puis factoriser , puis réduire au même dénominateur"
    ],
-   "id": "g|prep-3|math|fr|7#11"
+   "id": "g|prep-3|math|fr|7#19"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2242,7 +8370,7 @@
     "l'associativité",
     "l'existence de l'opposé additif"
    ],
-   "id": "g|prep-3|math|fr|7#12"
+   "id": "g|prep-3|math|fr|7#20"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2252,7 +8380,7 @@
    "generated": true,
    "sourcePage": 44,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#13"
+   "id": "g|prep-3|math|fr|7#21"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2262,7 +8390,7 @@
    "generated": true,
    "sourcePage": 44,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#14"
+   "id": "g|prep-3|math|fr|7#22"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2272,7 +8400,7 @@
    "generated": true,
    "sourcePage": 44,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#15"
+   "id": "g|prep-3|math|fr|7#23"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2282,7 +8410,7 @@
    "generated": true,
    "sourcePage": 44,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#16"
+   "id": "g|prep-3|math|fr|7#24"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2292,7 +8420,7 @@
    "generated": true,
    "sourcePage": 44,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#17"
+   "id": "g|prep-3|math|fr|7#25"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2302,7 +8430,7 @@
    "generated": true,
    "sourcePage": 44,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#18"
+   "id": "g|prep-3|math|fr|7#26"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2312,7 +8440,7 @@
    "generated": true,
    "sourcePage": 44,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#19"
+   "id": "g|prep-3|math|fr|7#27"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2322,7 +8450,7 @@
    "generated": true,
    "sourcePage": 44,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#20"
+   "id": "g|prep-3|math|fr|7#28"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2332,7 +8460,7 @@
    "generated": true,
    "sourcePage": 44,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#21"
+   "id": "g|prep-3|math|fr|7#29"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2342,7 +8470,7 @@
    "generated": true,
    "sourcePage": 44,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#22"
+   "id": "g|prep-3|math|fr|7#30"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -2352,7 +8480,7 @@
    "generated": true,
    "sourcePage": 44,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#23"
+   "id": "g|prep-3|math|fr|7#31"
   },
   {
    "lessonId": "g|prep-3|math|fr|9",
@@ -2368,7 +8496,7 @@
     "leurs aires sont égales",
     "ils ont seulement le même nombre de côtés"
    ],
-   "id": "g|prep-3|math|fr|9#1"
+   "id": "g|prep-3|math|fr|9#9"
   },
   {
    "lessonId": "g|prep-3|math|fr|9",
@@ -2378,7 +8506,7 @@
    "generated": true,
    "sourcePage": 48,
    "source": "authored",
-   "id": "g|prep-3|math|fr|9#2"
+   "id": "g|prep-3|math|fr|9#10"
   },
   {
    "lessonId": "g|prep-3|math|fr|9",
@@ -2388,7 +8516,7 @@
    "generated": true,
    "sourcePage": 48,
    "source": "authored",
-   "id": "g|prep-3|math|fr|9#3"
+   "id": "g|prep-3|math|fr|9#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|9",
@@ -2404,7 +8532,7 @@
     "=",
     "⊥"
    ],
-   "id": "g|prep-3|math|fr|9#4"
+   "id": "g|prep-3|math|fr|9#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|9",
@@ -2414,7 +8542,7 @@
    "generated": true,
    "sourcePage": 48,
    "source": "authored",
-   "id": "g|prep-3|math|fr|9#5"
+   "id": "g|prep-3|math|fr|9#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|9",
@@ -2430,7 +8558,7 @@
     "les périmètres des deux polygones",
     "les mesures des angles homologues"
    ],
-   "id": "g|prep-3|math|fr|9#6"
+   "id": "g|prep-3|math|fr|9#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|9",
@@ -2440,7 +8568,7 @@
    "generated": true,
    "sourcePage": 48,
    "source": "authored",
-   "id": "g|prep-3|math|fr|9#7"
+   "id": "g|prep-3|math|fr|9#15"
   },
   {
    "lessonId": "g|prep-3|math|fr|9",
@@ -2456,7 +8584,7 @@
     "la proportionnalité des longueurs de leurs côtés homologues",
     "la vérification simultanée des deux conditions de similitude"
    ],
-   "id": "g|prep-3|math|fr|9#8"
+   "id": "g|prep-3|math|fr|9#16"
   },
   {
    "lessonId": "g|prep-3|math|fr|9",
@@ -2466,7 +8594,7 @@
    "generated": true,
    "sourcePage": 54,
    "source": "authored",
-   "id": "g|prep-3|math|fr|9#9"
+   "id": "g|prep-3|math|fr|9#17"
   },
   {
    "lessonId": "g|prep-3|math|fr|10",
@@ -2476,7 +8604,7 @@
    "generated": true,
    "sourcePage": 55,
    "source": "authored",
-   "id": "g|prep-3|math|fr|10#1"
+   "id": "g|prep-3|math|fr|10#9"
   },
   {
    "lessonId": "g|prep-3|math|fr|10",
@@ -2492,7 +8620,7 @@
     "l'égalité des périmètres des deux triangles",
     "l'égalité de deux côtés seulement sans les angles"
    ],
-   "id": "g|prep-3|math|fr|10#2"
+   "id": "g|prep-3|math|fr|10#10"
   },
   {
    "lessonId": "g|prep-3|math|fr|10",
@@ -2502,7 +8630,7 @@
    "generated": true,
    "sourcePage": 56,
    "source": "authored",
-   "id": "g|prep-3|math|fr|10#3"
+   "id": "g|prep-3|math|fr|10#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|10",
@@ -2518,7 +8646,7 @@
     "toujours égal à un",
     "non déterminé"
    ],
-   "id": "g|prep-3|math|fr|10#4"
+   "id": "g|prep-3|math|fr|10#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|10",
@@ -2528,7 +8656,7 @@
    "generated": true,
    "sourcePage": 55,
    "source": "authored",
-   "id": "g|prep-3|math|fr|10#5"
+   "id": "g|prep-3|math|fr|10#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|10",
@@ -2544,7 +8672,7 @@
     "F",
     "A"
    ],
-   "id": "g|prep-3|math|fr|10#6"
+   "id": "g|prep-3|math|fr|10#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|10",
@@ -2560,7 +8688,7 @@
     "est égal à zéro",
     "n'a aucun lien avec le rapport de similitude"
    ],
-   "id": "g|prep-3|math|fr|10#7"
+   "id": "g|prep-3|math|fr|10#15"
   },
   {
    "lessonId": "g|prep-3|math|fr|11",
@@ -2570,7 +8698,7 @@
    "generated": true,
    "sourcePage": 62,
    "source": "authored",
-   "id": "g|prep-3|math|fr|11#1"
+   "id": "g|prep-3|math|fr|11#9"
   },
   {
    "lessonId": "g|prep-3|math|fr|11",
@@ -2580,7 +8708,7 @@
    "generated": true,
    "sourcePage": 62,
    "source": "authored",
-   "id": "g|prep-3|math|fr|11#2"
+   "id": "g|prep-3|math|fr|11#10"
   },
   {
    "lessonId": "g|prep-3|math|fr|11",
@@ -2596,7 +8724,7 @@
     "sans aucun rapport",
     "d'une quantité constante ajoutée à chaque côté"
    ],
-   "id": "g|prep-3|math|fr|11#3"
+   "id": "g|prep-3|math|fr|11#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|11",
@@ -2612,7 +8740,7 @@
     "égal à 1",
     "égal à zéro"
    ],
-   "id": "g|prep-3|math|fr|11#4"
+   "id": "g|prep-3|math|fr|11#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|11",
@@ -2622,7 +8750,7 @@
    "generated": true,
    "sourcePage": 63,
    "source": "authored",
-   "id": "g|prep-3|math|fr|11#5"
+   "id": "g|prep-3|math|fr|11#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|11",
@@ -2632,7 +8760,7 @@
    "generated": true,
    "sourcePage": 63,
    "source": "authored",
-   "id": "g|prep-3|math|fr|11#6"
+   "id": "g|prep-3|math|fr|11#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|11",
@@ -2648,7 +8776,7 @@
     "disparaît de la figure",
     "se déplace d'une quantité égale au rapport d'homothétie"
    ],
-   "id": "g|prep-3|math|fr|11#7"
+   "id": "g|prep-3|math|fr|11#15"
   },
   {
    "lessonId": "g|prep-3|math|fr|11",
@@ -2658,7 +8786,7 @@
    "generated": true,
    "sourcePage": 64,
    "source": "authored",
-   "id": "g|prep-3|math|fr|11#8"
+   "id": "g|prep-3|math|fr|11#16"
   },
   {
    "lessonId": "g|prep-3|math|fr|11",
@@ -2674,7 +8802,7 @@
     "nul",
     "fractionnaire négatif"
    ],
-   "id": "g|prep-3|math|fr|11#9"
+   "id": "g|prep-3|math|fr|11#17"
   },
   {
    "lessonId": "g|prep-3|math|fr|11",
@@ -2684,7 +8812,7 @@
    "generated": true,
    "sourcePage": 62,
    "source": "authored",
-   "id": "g|prep-3|math|fr|11#10"
+   "id": "g|prep-3|math|fr|11#18"
   },
   {
    "lessonId": "g|prep-3|math|fr|12",
@@ -2694,7 +8822,7 @@
    "generated": true,
    "sourcePage": 68,
    "source": "authored",
-   "id": "g|prep-3|math|fr|12#1"
+   "id": "g|prep-3|math|fr|12#9"
   },
   {
    "lessonId": "g|prep-3|math|fr|12",
@@ -2704,7 +8832,7 @@
    "generated": true,
    "sourcePage": 68,
    "source": "authored",
-   "id": "g|prep-3|math|fr|12#2"
+   "id": "g|prep-3|math|fr|12#10"
   },
   {
    "lessonId": "g|prep-3|math|fr|12",
@@ -2714,7 +8842,7 @@
    "generated": true,
    "sourcePage": 68,
    "source": "authored",
-   "id": "g|prep-3|math|fr|12#3"
+   "id": "g|prep-3|math|fr|12#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|12",
@@ -2724,7 +8852,7 @@
    "generated": true,
    "sourcePage": 68,
    "source": "authored",
-   "id": "g|prep-3|math|fr|12#4"
+   "id": "g|prep-3|math|fr|12#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|12",
@@ -2740,7 +8868,7 @@
     "4/5",
     "3/4"
    ],
-   "id": "g|prep-3|math|fr|12#5"
+   "id": "g|prep-3|math|fr|12#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|12",
@@ -2756,7 +8884,7 @@
     "3/5",
     "3/4"
    ],
-   "id": "g|prep-3|math|fr|12#6"
+   "id": "g|prep-3|math|fr|12#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|12",
@@ -2772,7 +8900,7 @@
     "3/5",
     "4/5"
    ],
-   "id": "g|prep-3|math|fr|12#7"
+   "id": "g|prep-3|math|fr|12#15"
   },
   {
    "lessonId": "g|prep-3|math|fr|12",
@@ -2782,7 +8910,7 @@
    "generated": true,
    "sourcePage": 68,
    "source": "authored",
-   "id": "g|prep-3|math|fr|12#8"
+   "id": "g|prep-3|math|fr|12#16"
   },
   {
    "lessonId": "g|prep-3|math|fr|12",
@@ -2792,7 +8920,7 @@
    "generated": true,
    "sourcePage": 68,
    "source": "authored",
-   "id": "g|prep-3|math|fr|12#9"
+   "id": "g|prep-3|math|fr|12#17"
   },
   {
    "lessonId": "g|prep-3|math|fr|13",
@@ -2808,7 +8936,7 @@
     "(60 ; 60 ; 60)",
     "(90 ; 70 ; 20)"
    ],
-   "id": "g|prep-3|math|fr|13#1"
+   "id": "g|prep-3|math|fr|13#9"
   },
   {
    "lessonId": "g|prep-3|math|fr|13",
@@ -2818,7 +8946,7 @@
    "generated": true,
    "sourcePage": 74,
    "source": "authored",
-   "id": "g|prep-3|math|fr|13#2"
+   "id": "g|prep-3|math|fr|13#10"
   },
   {
    "lessonId": "g|prep-3|math|fr|13",
@@ -2834,7 +8962,7 @@
     "√3",
     "0"
    ],
-   "id": "g|prep-3|math|fr|13#3"
+   "id": "g|prep-3|math|fr|13#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|13",
@@ -2844,7 +8972,7 @@
    "generated": true,
    "sourcePage": 74,
    "source": "authored",
-   "id": "g|prep-3|math|fr|13#4"
+   "id": "g|prep-3|math|fr|13#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|13",
@@ -2860,7 +8988,7 @@
     "le rapporteur seulement",
     "le compas"
    ],
-   "id": "g|prep-3|math|fr|13#5"
+   "id": "g|prep-3|math|fr|13#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|13",
@@ -2870,7 +8998,7 @@
    "generated": true,
    "sourcePage": 74,
    "source": "authored",
-   "id": "g|prep-3|math|fr|13#6"
+   "id": "g|prep-3|math|fr|13#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|13",
@@ -2886,7 +9014,7 @@
     "de même longueur que l'hypoténuse",
     "sans relation entre leurs longueurs"
    ],
-   "id": "g|prep-3|math|fr|13#7"
+   "id": "g|prep-3|math|fr|13#15"
   },
   {
    "lessonId": "g|prep-3|math|fr|14",
@@ -2896,7 +9024,7 @@
    "generated": true,
    "sourcePage": 80,
    "source": "authored",
-   "id": "g|prep-3|math|fr|14#1"
+   "id": "g|prep-3|math|fr|14#9"
   },
   {
    "lessonId": "g|prep-3|math|fr|14",
@@ -2906,7 +9034,7 @@
    "generated": true,
    "sourcePage": 80,
    "source": "authored",
-   "id": "g|prep-3|math|fr|14#2"
+   "id": "g|prep-3|math|fr|14#10"
   },
   {
    "lessonId": "g|prep-3|math|fr|14",
@@ -2922,7 +9050,7 @@
     "1",
     "-1"
    ],
-   "id": "g|prep-3|math|fr|14#3"
+   "id": "g|prep-3|math|fr|14#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|14",
@@ -2938,7 +9066,7 @@
     "1",
     "-1"
    ],
-   "id": "g|prep-3|math|fr|14#4"
+   "id": "g|prep-3|math|fr|14#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|14",
@@ -2948,7 +9076,7 @@
    "generated": true,
    "sourcePage": 80,
    "source": "authored",
-   "id": "g|prep-3|math|fr|14#5"
+   "id": "g|prep-3|math|fr|14#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|14",
@@ -2964,7 +9092,7 @@
     "dont l'une est toujours nulle",
     "dont l'une est toujours non définie"
    ],
-   "id": "g|prep-3|math|fr|14#6"
+   "id": "g|prep-3|math|fr|14#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|14",
@@ -2980,7 +9108,7 @@
     "0",
     "non défini"
    ],
-   "id": "g|prep-3|math|fr|14#7"
+   "id": "g|prep-3|math|fr|14#15"
   },
   {
    "lessonId": "g|prep-3|math|fr|14",
@@ -2990,7 +9118,7 @@
    "generated": true,
    "sourcePage": 81,
    "source": "authored",
-   "id": "g|prep-3|math|fr|14#8"
+   "id": "g|prep-3|math|fr|14#16"
   },
   {
    "lessonId": "g|prep-3|math|fr|14",
@@ -3006,7 +9134,7 @@
     "droit",
     "nul"
    ],
-   "id": "g|prep-3|math|fr|14#9"
+   "id": "g|prep-3|math|fr|14#17"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -3016,7 +9144,7 @@
    "generated": true,
    "sourcePage": 86,
    "source": "authored",
-   "id": "g|prep-3|math|fr|15#1"
+   "id": "g|prep-3|math|fr|15#9"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -3032,7 +9160,7 @@
     "y = 2x + 3",
     "y = 3x - 2"
    ],
-   "id": "g|prep-3|math|fr|15#2"
+   "id": "g|prep-3|math|fr|15#10"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -3042,7 +9170,7 @@
    "generated": true,
    "sourcePage": 86,
    "source": "authored",
-   "id": "g|prep-3|math|fr|15#3"
+   "id": "g|prep-3|math|fr|15#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -3058,7 +9186,7 @@
     "y = x",
     "y = 1"
    ],
-   "id": "g|prep-3|math|fr|15#4"
+   "id": "g|prep-3|math|fr|15#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -3074,7 +9202,7 @@
     "x = y",
     "x = 1"
    ],
-   "id": "g|prep-3|math|fr|15#5"
+   "id": "g|prep-3|math|fr|15#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -3084,7 +9212,7 @@
    "generated": true,
    "sourcePage": 87,
    "source": "authored",
-   "id": "g|prep-3|math|fr|15#6"
+   "id": "g|prep-3|math|fr|15#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -3094,7 +9222,7 @@
    "generated": true,
    "sourcePage": 87,
    "source": "authored",
-   "id": "g|prep-3|math|fr|15#7"
+   "id": "g|prep-3|math|fr|15#15"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -3104,7 +9232,7 @@
    "generated": true,
    "sourcePage": 86,
    "source": "authored",
-   "id": "g|prep-3|math|fr|15#8"
+   "id": "g|prep-3|math|fr|15#16"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -3120,7 +9248,7 @@
     "de deux points confondus",
     "de l'ordonnée à l'origine seulement"
    ],
-   "id": "g|prep-3|math|fr|15#9"
+   "id": "g|prep-3|math|fr|15#17"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -3130,7 +9258,7 @@
    "generated": true,
    "sourcePage": 86,
    "source": "authored",
-   "id": "g|prep-3|math|fr|15#10"
+   "id": "g|prep-3|math|fr|15#18"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -3146,7 +9274,7 @@
     "-5",
     "non définie"
    ],
-   "id": "g|prep-3|math|fr|15#11"
+   "id": "g|prep-3|math|fr|15#19"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -3156,7 +9284,7 @@
    "generated": true,
    "sourcePage": 88,
    "source": "authored",
-   "id": "g|prep-3|math|fr|15#12"
+   "id": "g|prep-3|math|fr|15#20"
   },
   {
    "lessonId": "g|prep-3|math|fr|16",
@@ -3172,7 +9300,7 @@
     "2",
     "−1/2"
    ],
-   "id": "g|prep-3|math|fr|16#1"
+   "id": "g|prep-3|math|fr|16#9"
   },
   {
    "lessonId": "g|prep-3|math|fr|16",
@@ -3188,7 +9316,7 @@
     "2/3",
     "3/2"
    ],
-   "id": "g|prep-3|math|fr|16#2"
+   "id": "g|prep-3|math|fr|16#10"
   },
   {
    "lessonId": "g|prep-3|math|fr|16",
@@ -3198,7 +9326,7 @@
    "generated": true,
    "sourcePage": 93,
    "source": "authored",
-   "id": "g|prep-3|math|fr|16#3"
+   "id": "g|prep-3|math|fr|16#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|16",
@@ -3208,7 +9336,7 @@
    "generated": true,
    "sourcePage": 93,
    "source": "authored",
-   "id": "g|prep-3|math|fr|16#4"
+   "id": "g|prep-3|math|fr|16#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|16",
@@ -3218,7 +9346,7 @@
    "generated": true,
    "sourcePage": 94,
    "source": "authored",
-   "id": "g|prep-3|math|fr|16#5"
+   "id": "g|prep-3|math|fr|16#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|16",
@@ -3228,19 +9356,19 @@
    "generated": true,
    "sourcePage": 94,
    "source": "authored",
-   "id": "g|prep-3|math|fr|16#6"
+   "id": "g|prep-3|math|fr|16#14"
   }
  ],
  "perLesson": [
   {
    "lessonId": "g|prep-3|math|fr|0",
    "title": "1-1 Powers of Powers",
-   "count": 10
+   "count": 112
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
    "title": "1-2 Exponential Equations",
-   "count": 11
+   "count": 112
   },
   {
    "lessonId": "g|prep-3|math|fr|2",
@@ -3250,27 +9378,27 @@
   {
    "lessonId": "g|prep-3|math|fr|3",
    "title": "2-1 Quadratic Function",
-   "count": 10
+   "count": 108
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
    "title": "2-2 Set of Real Zeros of Polynomial Functions",
-   "count": 10
+   "count": 18
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
    "title": "2-3 Rational Algebraic Functions",
-   "count": 10
+   "count": 17
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
    "title": "2-4 Common Domain and Equivalent Rational Algebraic Functions",
-   "count": 7
+   "count": 15
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
    "title": "2-5 Operations on Rational Algebraic Fractions",
-   "count": 12
+   "count": 19
   },
   {
    "lessonId": "g|prep-3|math|fr|8",
@@ -3280,42 +9408,42 @@
   {
    "lessonId": "g|prep-3|math|fr|9",
    "title": "3-1 Similarity of Polygons",
-   "count": 8
+   "count": 16
   },
   {
    "lessonId": "g|prep-3|math|fr|10",
    "title": "3-2 Similarity of Triangles",
-   "count": 7
+   "count": 15
   },
   {
    "lessonId": "g|prep-3|math|fr|11",
    "title": "3-3 Dilation",
-   "count": 10
+   "count": 18
   },
   {
    "lessonId": "g|prep-3|math|fr|12",
    "title": "3-4 Trigonometric Ratios of an Acute Angle",
-   "count": 9
+   "count": 17
   },
   {
    "lessonId": "g|prep-3|math|fr|13",
    "title": "3-5 Trigonometric Ratios of Some Special Angles",
-   "count": 7
+   "count": 15
   },
   {
    "lessonId": "g|prep-3|math|fr|14",
    "title": "3-6 The Relation between the Slopes of Two Parallel and Perpendicular Straight Lines",
-   "count": 9
+   "count": 17
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
    "title": "3-7 Equation of the Straight Line",
-   "count": 12
+   "count": 20
   },
   {
    "lessonId": "g|prep-3|math|fr|16",
    "title": "Unit Three Assessment",
-   "count": 4
+   "count": 12
   },
   {
    "lessonId": "g|prep-3|math|fr|17",
@@ -3455,6 +9583,6 @@
    "pageTo": 107
   }
  ],
- "sourceNoteAr": "بنك أسئلة الكتاب المطبوعة من كتاب الرياضيات للصف الثالث الإعدادي (لغات) — النسخة الفرنسية، الترم الأول. النص مقروء بالعين من صور صفحات PDF بدقة 200-300 نقطة/بوصة لأن الملف صور بلا طبقة نص. إجابات الرياضيات محسوبة عندنا ومتحقَّق منها مرتين بطريقتين مختلفتين، وليست منقولة من مفتاح إجابات. الأسئلة مأخوذة من تقييمات الوحدات والامتحان النهائي وتقييم درس الإحصاء؛ أسئلة الأشكال المرسومة تُركت بدل تسليمها ناقصة.\n\nالأسئلة المترجمة: نصوصها الفرنسية مطبوعة في الكتاب الفرنسي في نفس أرقام الصفحات (الكتابان نسخة واحدة بلغتين وترقيمهما متطابق)، ونُقلت بترجمة أمينة من نظيرها العربي لا بنسخ الصفحة.",
- "sourceNoteEn": "Bank of the book's own printed questions from the French edition of the third-preparatory mathematics book, first term. Transcribed by eye from 200-300 dpi page renders because the PDF is an image-only scan. Every mathematics answer is computed by us and checked twice by two different methods, never copied from a ministry key. The items come from the unit assessments, the final assessment and the statistics lesson assessment; printed items whose data lives only in a labelled figure were left out rather than shipped partial."
+ "sourceNoteAr": "بنك أسئلة الكتاب المطبوعة من كتاب الرياضيات للصف الثالث الإعدادي (لغات) — النسخة الفرنسية، الترم الأول. النص مقروء بالعين من صور صفحات PDF بدقة 200-300 نقطة/بوصة لأن الملف صور بلا طبقة نص. إجابات الرياضيات محسوبة عندنا ومتحقَّق منها مرتين بطريقتين مختلفتين، وليست منقولة من مفتاح إجابات. الأسئلة مأخوذة من تقييمات الوحدات والامتحان النهائي وتقييم درس الإحصاء؛ أسئلة الأشكال المرسومة تُركت بدل تسليمها ناقصة. أُضيف إلى هذا البنك سؤالًا مولّدًا لكل درس من دروس الكتاب التي لم يكن لها أسئلة: الأسئلة محسوبة من نص الدرس نفسه (تعريفاته وأحكامه وأمثلته وما ورد فيه من حديث) لا من تمرين مطبوع، ومسجّلة source=authored.",
+ "sourceNoteEn": "Bank of the book's own printed questions from the French edition of the third-preparatory mathematics book, first term. Transcribed by eye from 200-300 dpi page renders because the PDF is an image-only scan. Every mathematics answer is computed by us and checked twice by two different methods, never copied from a ministry key. The items come from the unit assessments, the final assessment and the statistics lesson assessment; printed items whose data lives only in a labelled figure were left out rather than shipped partial. Added to this bank: authored questions for every lesson that had none. Each is computed from the lesson's own text (its definitions, rulings, examples and quoted hadith), not transcribed from a printed exercise, and is labelled source=authored."
 }
