@@ -9,6 +9,7 @@ const ActivationCodeGenerator = lazy(() => import('./components/admin/Activation
 const StudentProfileModal = lazy(() => import('./components/admin/StudentProfileModal').then(m => ({ default: m.StudentProfileModal })));
 const AdminEditModal = lazy(() => import('./components/admin/AdminEditModal').then(m => ({ default: m.AdminEditModal })));
 const PasswordResetModal = lazy(() => import('./components/admin/PasswordResetModal').then(m => ({ default: m.PasswordResetModal })));
+const QuestionsReview = lazy(() => import('./components/admin/QuestionsReview').then(m => ({ default: m.QuestionsReview })));
 const MeasurementDashboard = lazy(() => import('./components/admin/MeasurementDashboard').then(m => ({ default: m.MeasurementDashboard })));
 const AuditLogViewer = lazy(() => import('./components/admin/AuditLogViewer').then(m => ({ default: m.AuditLogViewer })));
 const StudentSupportMode = lazy(() => import('./components/admin/StudentSupportMode').then(m => ({ default: m.StudentSupportMode })));
@@ -47,6 +48,7 @@ import {
 import { subscribeAuditLogs, pushAuditLog } from './lib/auditService';
 import { initAnalytics } from './lib/firebase';
 import { track } from './lib/analytics';
+import { subscribeHidden } from './lib/questionOverrides';
 import { generateStudentCode } from './lib/ids';
 import { initialsAvatar } from './lib/avatar';
 import { clampDailyHours } from './lib/studyHours';
@@ -76,6 +78,7 @@ import {
 import { 
   Users, 
   BarChart3,
+  ListChecks,
   FileCheck2, 
   KeyRound, 
   Globe, 
@@ -1337,6 +1340,8 @@ export const App: React.FC = () => {
   // عدد hooks مختلف بين رسمة ورسمة، وده اللي بيطلع React #310 عند الريفريش
   // لطالب عنده جلسة محفوظة (سبينر الأول، وبعدها الشاشة الكاملة).
   const [updateReady, setUpdateReady] = useState(false);
+  // الأسئلة المولّدة اللي الإدارة شالتها — الطالب مش بيشوفها
+  const [hiddenQuestions, setHiddenQuestions] = useState<Set<string>>(new Set());
 
   // أول فتح في يوم تاني — أهم رقم في التطبيق
   useEffect(() => {
@@ -1358,6 +1363,11 @@ export const App: React.FC = () => {
       /* نتجاهل */
     }
   }, []);
+
+  useEffect(() => {
+    if (!isAdminRole(session?.role)) return;
+    return subscribeHidden(setHiddenQuestions);
+  }, [session?.role]);
 
   useEffect(() => {
     const onUpdate = () => setUpdateReady(true);
@@ -1405,6 +1415,7 @@ export const App: React.FC = () => {
     activeTab === 'code_generator' ||
     activeTab === 'audit_logs' ||
     activeTab === 'measurement' ||
+    activeTab === 'questions' ||
     activeTab === 'delete_students';
 
   if (isProtectedAdminTab && !canSeeAdminPanel) {
@@ -1559,6 +1570,11 @@ export const App: React.FC = () => {
       key: 'measurement',
       label: isArabic ? 'القياس' : 'Measurement',
       icon: <BarChart3 aria-hidden="true" className="w-5 h-5" />
+    },
+    {
+      key: 'questions',
+      label: isArabic ? 'الأسئلة' : 'Questions',
+      icon: <ListChecks aria-hidden="true" className="w-5 h-5" />
     },
     ...(isSuperAdmin
       ? [
@@ -1812,6 +1828,10 @@ export const App: React.FC = () => {
             onGenerateCode={handleGenerateCode}
             onRevokeCode={handleRevokeCode}
           />
+        )}
+
+        {activeTab === 'questions' && (
+          <QuestionsReview isArabic={isArabic} hidden={hiddenQuestions} />
         )}
 
         {activeTab === 'measurement' && (

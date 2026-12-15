@@ -6,7 +6,13 @@
  */
 const WIZARD_EVENT = 'ssp:wizard';
 
+// الحالة محفوظة هنا كمان، لأن شريط التثبيت بيتركّب بعد المعالج فممكن يفوّت الحدث
+let wizardOpen = false;
+
+export const isWizardOpen = (): boolean => wizardOpen;
+
 export const setWizardOpen = (open: boolean) => {
+  wizardOpen = open;
   window.dispatchEvent(new CustomEvent(WIZARD_EVENT, { detail: { open } }));
 };
 

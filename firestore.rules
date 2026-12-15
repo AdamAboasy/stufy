@@ -211,6 +211,13 @@ service cloud.firestore {
     // قمة الفانل (فتح الشاشة وبداية التسجيل) بتحصل قبل الدخول، فالسجل بيتكتب
     // من غير تسجيل دخول. الشكل مقفول: الحقول دي بس، ومعرّف مجهول قصير، ومفيش
     // أي بيانات شخصية. القراءة للأدمن بس.
+    // الأسئلة المولّدة بتتعرض من ملفات الريبو، والمستند هنا معناه «السؤال ده مشال».
+    // القراءة لأي طالب مسجّل (عشان الاختبار يستبعد المشال)، والكتابة للإدارة بس.
+    match /question_hidden/{questionId} {
+      allow read: if request.auth != null;
+      allow write: if isAdmin();
+    }
+
     match /events/{eventId} {
       allow read: if isAdmin();
       allow create: if request.resource.data.keys().hasOnly(['event', 'anonId', 'day', 'params', 'at'])

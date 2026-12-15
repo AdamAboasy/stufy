@@ -12,42 +12,12 @@ import { PlanScreen } from './PlanScreen';
 import { CurriculumScreen } from './CurriculumScreen';
 import { buildTodayNote } from '../../lib/todayNote';
 import { track } from '../../lib/analytics';
+import { subscribeHidden } from '../../lib/questionOverrides';
+import { StudentQuestions } from './StudentQuestions';
 import { WeekRhythm } from './WeekRhythm';
 import { overdueSessions, rescheduleOverdue } from '../../lib/reschedule';
 import { formatDateAr, planProgressPercent } from '../../lib/planEngine';
-import {
-  AlertTriangle,
-  Award,
-  BookOpen,
-  Calendar,
-  CheckCircle,
-  CheckCircle2,
-  Clock,
-  FileText,
-  Flame,
-  Globe,
-  GraduationCap,
-  Home,
-  KeyRound,
-  Laptop,
-  Library,
-  ListTodo,
-  LogOut,
-  MoreHorizontal,
-  Package,
-  Play,
-  PlusCircle,
-  RefreshCw,
-  Settings,
-  Shield,
-  ShieldCheck,
-  Smartphone,
-  Tablet,
-  Target,
-  Trash2,
-  TrendingUp,
-  X,
-} from 'lucide-react';
+import { AlertTriangle, Award, BookOpen, Calendar, CheckCircle, CheckCircle2, Clock, FileText, Flame, Globe, GraduationCap, Home, KeyRound, Laptop, Library, ListChecks, ListTodo, LogOut, MoreHorizontal, Package, Play, PlusCircle, RefreshCw, Settings, Shield, ShieldCheck, Smartphone, Tablet, Target, Trash2, TrendingUp, X } from 'lucide-react';
 
 interface StudentDashboardViewProps {
   student: Student;
@@ -64,7 +34,7 @@ interface StudentDashboardViewProps {
   onSaveSetup?: (profile: StudyProfile, plan: GeneratedPlan) => void;
 }
 
-type SubTab = 'home' | 'plan' | 'curriculum' | 'exam' | 'settings' | 'devices';
+type SubTab = 'home' | 'plan' | 'curriculum' | 'questions' | 'exam' | 'settings' | 'devices';
 
 const todayIso = (): string => {
   const d = new Date();
@@ -84,6 +54,9 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
   onSaveSetup,
 }) => {
   const [activeSubTab, setActiveSubTab] = useState<SubTab>('home');
+  // الأسئلة اللي الإدارة شالتها — الطالب مش بيشوفها
+  const [hiddenQuestions, setHiddenQuestions] = useState<Set<string>>(new Set());
+  useEffect(() => subscribeHidden(setHiddenQuestions), []);
   const [showBuilder, setShowBuilder] = useState(false);
   const [showPlans, setShowPlans] = useState(false);
   const openPlans = () => {
@@ -207,6 +180,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
     { key: 'home', labelAr: 'الرئيسية', labelEn: 'Home', icon: <Home aria-hidden="true" className="w-5 h-5" /> },
     { key: 'plan', labelAr: 'خطتي', labelEn: 'My plan', icon: <Calendar aria-hidden="true" className="w-5 h-5" /> },
     { key: 'curriculum', labelAr: 'منهجي', labelEn: 'Curriculum', icon: <Library aria-hidden="true" className="w-5 h-5" /> },
+    { key: 'questions', labelAr: 'أسئلتي', labelEn: 'Questions', icon: <ListChecks aria-hidden="true" className="w-5 h-5" /> },
     { key: 'exam', labelAr: 'الامتحان', labelEn: 'Exam', icon: <Target aria-hidden="true" className="w-5 h-5" /> },
     { key: 'settings', labelAr: 'إعداداتي', labelEn: 'Settings', icon: <Settings aria-hidden="true" className="w-5 h-5" /> }
   ];
@@ -383,6 +357,15 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
         )}
 
         {/* ---------- CURRICULUM (منهج سنتي) ---------- */}
+        {activeSubTab === 'questions' && (
+          <StudentQuestions
+            isArabic={isArabic}
+            stageId={student.curriculumStageId}
+            hidden={hiddenQuestions}
+            todaySessions={todaySessions}
+          />
+        )}
+
         {activeSubTab === 'curriculum' && (
           <CurriculumScreen
             curriculum={curriculum}

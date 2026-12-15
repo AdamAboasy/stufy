@@ -349,6 +349,7 @@ export type ViewTab =
   | 'code_generator'
   | 'audit_logs'
   | 'measurement'
+  | 'questions'
   | 'activation_page'
   | 'student_dashboard'
   | 'login';

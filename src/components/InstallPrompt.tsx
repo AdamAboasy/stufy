@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Download, X } from 'lucide-react';
-import { onWizardChange } from '../lib/uiFlags';
+import { isWizardOpen, onWizardChange } from '../lib/uiFlags';
 
 interface BeforeInstallPromptEvent extends Event {
   prompt: () => Promise<void>;
@@ -12,7 +12,7 @@ export const InstallPrompt: React.FC<{ isArabic: boolean }> = ({ isArabic }) => 
   const [deferred, setDeferred] = useState<BeforeInstallPromptEvent | null>(null);
   const [hidden, setHidden] = useState(false);
   // شريط التثبيت بيقعد في آخر الشاشة، وزرار «استكمال» في المعالج بيقع تحته بالظبط
-  const [wizardOpen, setWizardOpen] = useState(false);
+  const [wizardOpen, setWizardOpen] = useState(isWizardOpen());
 
   useEffect(() => {
     const onPrompt = (e: Event) => {
@@ -23,6 +23,8 @@ export const InstallPrompt: React.FC<{ isArabic: boolean }> = ({ isArabic }) => 
     window.addEventListener('beforeinstallprompt', onPrompt);
     window.addEventListener('appinstalled', onInstalled);
     const stop = onWizardChange(setWizardOpen);
+    // المعالج بيركّب قبلي وبيعلّم قبل ما الـlistener يتسجّل، فبنقرا الحالة الحالية هنا
+    setWizardOpen(isWizardOpen());
     return () => {
       window.removeEventListener('beforeinstallprompt', onPrompt);
       window.removeEventListener('appinstalled', onInstalled);
