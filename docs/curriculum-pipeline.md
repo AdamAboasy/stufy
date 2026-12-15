@@ -530,3 +530,57 @@ gates' results, and anything you had to decide. Then take the next book.
 | `g|sec-3|ict|ar` | 7 | 30 | text layer, offset +1 |
 | `g|sec-3|math-applied|en` | 14 | 69 | text layer, offset +4, two prerequisite pages empty |
 | `g|sec-3|statistics|en` | 15 | 66 | English variant of the Arabic statistics book |
+
+## 14. Merging another worker's bank file
+
+Every file that arrives is one of three things, and the count decides which:
+
+| their file vs the branch | what it is | what to do |
+| --- | --- | --- |
+| bigger, and every prompt on the branch is in it | a real replacement | take it |
+| smaller, and prompts on the branch are missing from it | a file built on an older base | **union**, then tell the owner how many they are missing |
+| same count | a replacement | take it |
+
+**Never replace a bank with a smaller file.** A worker who is on an older base is
+not wrong, they just cannot see what the branch has. Compare by `prompt` and
+`answer` after normalising (diacritics, hamza/ya/ta-marbuta, punctuation), never
+by `id`: ids are renumbered between files. A merge script must refuse to write
+when a single prompt on the branch has no counterpart in the incoming file; that
+guard is what stops a 395-question loss from looking like a clean import.
+
+**Duplicates.** Strip literal duplicates (same prompt *and* same answer) inside a
+lesson. Cross-lesson repeats of the same vocabulary item are legitimate and stay.
+A file whose builder keeps regenerating drill copies is a builder bug, not a
+merge problem: report it to the owner and keep stripping.
+
+**`perLesson.count` is `blank + mcq` only**, by design: the app's
+`questionsForLesson` returns only auto-markable questions and `check_banks`
+compares the two. An open-only lesson is not empty, and the UI shows it through
+`lessonQuestionCounts` (`graded` + `reviewed`). When reporting coverage, give
+both counters and keep "open only" separate from "no questions at all".
+
+## 15. Manifest defects and `overrides.json`
+
+`src/data/ministry/term1-2026-27.ts` is generated; every correction lives in
+`src/data/ministry/overrides.json` and is applied by
+`scripts/apply-ministry-overrides.py`. Rule keys, in the order they run:
+
+- `dropLessons` / `dropTitles` / `dropIndices` / `dropTitlesAll` — remove entries.
+  `dropIndices` works by position, so **the apply script must not run twice on the
+  same file**: a second run deletes different rows. A stamp file in
+  `.cache/ministry/` blocks the second run unless `--force` is passed on a freshly
+  built file.
+- `renameLessons`, `pageFixes` — retitle or re-page one entry.
+- `lessonRanges` — replace the pages of several lessons in one book from the
+  bank's verified ranges. This is the right tool when a book's manifest ranges
+  are wrong as a set, not one at a time.
+- `pageConvention` — whether a book's numbers are printed or PDF numbers.
+- `bookIssues` — the audit trail of defects found in the book itself.
+
+**The defect that keeps coming back:** an exercise block ("المناقشة والتدريبات")
+sits *between* lessons and the manifest attributes it to the wrong one. It can
+land at the end of the previous lesson's range (prep-3 fiqh-hanafi) or be the
+first page of the next lesson's range (sec-2 fiqh-maliki), so the direction is
+not fixed. For every lesson, open the first and last page of its range and
+confirm both belong to it. Also watch for books whose manifest simply stops:
+`a|sec-1|fiqh-hanafi` leaves 109 printed pages out of the manifest entirely.
