@@ -111,8 +111,16 @@ def probe(key):
     toks = re.findall(r'\S+', sample) or ['']
     latin_words = re.findall(r'[A-Za-z\u00C0-\u024F]{3,}', sample)
     ar_ratio, ar_word = arabic / total, len(words) / len(toks)
+    # Some books have a text layer whose Arabic is scrambled: kashida runs
+    # (المصطططلحات for المصطلحات) and alef-with-hamza used as a space
+    # (الربامجإاجملانيةإ for البرامج المجانية). Count both. A book like that has
+    # a text layer but the words in it are not the book's words, so it needs OCR
+    # just as much as a scan does.
+    runs = len(re.findall(r'([\u0600-\u06FF])\1{2,}', sample))
+    hamza_as_space = sample.count('\u0625')
+    scrambled = runs > len(toks) * 0.005 or hamza_as_space > arabic * 0.012
     lat_ratio, lat_word = latin / total, len(latin_words) / len(toks)
-    if ar_ratio >= 0.15 and ar_word >= 0.35:
+    if ar_ratio >= 0.15 and ar_word >= 0.35 and not scrambled:
         cat = 'text'
     elif lat_ratio >= 0.25 and lat_word >= 0.35:
         cat = 'text-latin'
@@ -120,7 +128,8 @@ def probe(key):
         cat = 'glyph-mangled'      # has a text layer, but it decodes to junk -> OCR
     else:
         cat = 'image-only'         # scanned pages, no text layer -> OCR
-    return {'cat': cat, 'pages': pages, 'chars': chars, 'offset': find_offset(key, path)}
+    return {'cat': cat, 'pages': pages, 'chars': chars, 'scrambled': scrambled,
+            'offset': find_offset(key, path)}
 
 
 def find_offset(key, path=None):

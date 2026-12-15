@@ -105,7 +105,15 @@ The exact test, so you can check it by hand if you doubt the verdict:
 3. Otherwise compute, over the sampled text: the share of characters that are
    Arabic, the share of whitespace-separated tokens that are Arabic words of 3+
    letters, and the same two numbers for Latin.
-4. Arabic share ≥ 0.15 and Arabic word share ≥ 0.35 → `text`.
+4. Arabic share ≥ 0.15 and Arabic word share ≥ 0.35, **and the Arabic is not
+   scrambled** → `text`. Scrambled means the text layer has the right letters in
+   the wrong words: kashida runs (`المصطططلحات` for `المصطلحات`) and alef with
+   hamza standing in for a space (`الربامجإاجملانيةإ` for `البرامج المجانية`).
+   `probe` flags it when more than 0.5% of tokens carry a run of three identical
+   letters, or more than 1.2% of Arabic letters are `إ`. A scrambled book needs
+   OCR exactly like a scan: the words in its text layer are not the book's words,
+   and questions written from them are nonsense. `g|sec-2|ict|ar` is the example
+   to test this against.
    Latin share ≥ 0.25 and Latin word share ≥ 0.35 → `text-latin`.
    Either script share ≥ 0.15 but the word share fails → `glyph-mangled`.
    Neither script reaches its share → `image-only`.
@@ -301,10 +309,18 @@ Run all of these and paste the output into your report:
 
 ```bash
 python3 scripts/curriculum/build_bank.py "<bookKey>" .cache/authored/<bookKey>.json
+python3 scripts/curriculum/validate_bank.py src/data/questions/*.json
 python3 scripts/curriculum/register_banks.py
 npx tsc --noEmit
 npm test
 ```
+
+`validate_bank.py` is the same rule set as `build_bank.py`, applied to finished
+files. Use it on any bank you did not build yourself: a bank that arrives from
+another worker, a bank you inherited, a bank you edited by hand. It also checks
+that the file name matches its `bookKey`, that every question points at a lesson
+in `lessons[]`, that every question has a numeric `sourcePage`, and that the
+`perLesson` counts match the questions.
 
 - `build_bank.py` refuses to write a bank that breaks any schema rule above.
 - `tsc --noEmit` must print nothing.
@@ -335,7 +351,19 @@ npm test
 - Do not touch another worker's book, and do not reformat a bank you did not
   build.
 
-## 12. Report back
+## 12. Taking a bank from another worker
+
+If you are the one integrating other workers' banks:
+
+1. Put each file at `src/data/questions/<bookKey with | replaced by _>.json`.
+2. `python3 scripts/curriculum/validate_bank.py` the new files. A file that fails
+   goes back to its author with the problem list; do not patch it silently.
+3. If a book key is already on the branch, keep the version that is there and say
+   which ones you skipped. Two banks for one key is a merge, not an import.
+4. `register_banks.py`, `npx tsc --noEmit`, `npm test`, then one commit for the
+   whole batch with the book keys and question counts in the message.
+
+## 13. Report back
 
 One message per book, with: book key and its title in English, lessons in the
 book, lessons carrying questions (and the empty ones named), question count, the
