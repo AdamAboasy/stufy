@@ -16,6 +16,7 @@ import {
   type PathDraft
 } from '../../data/academicPath';
 import { PathQuestions } from './PathQuestions';
+import { ReminderSettings } from './ReminderSettings';
 import { ACADEMIC_STAGES } from '../../data/academicStages';
 import {
   User,
@@ -349,6 +350,8 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
         </form>
 
       </div>
+
+      <ReminderSettings student={student} isArabic={isArabic} onSave={onSave} />
 
       {/* Account meta */}
       <div className="panel rounded-2xl border border-slate-200 p-4 text-[11px] text-slate-500 space-y-1.5">

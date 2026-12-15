@@ -145,6 +145,12 @@ service cloud.firestore {
       allow update: if isAdmin()
                     || (isSelf(studentId)
                         && ownerUnchangedOrMine()
+                        && (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['reminder'])
+                            || (request.resource.data.reminder.keys().hasOnly(['enabled', 'time', 'restDays', 'timeZone', 'lastSentOn'])
+                                && request.resource.data.reminder.enabled is bool
+                                && request.resource.data.reminder.time is string
+                                && request.resource.data.reminder.time.matches('^([01][0-9]|2[0-3]):[0-5][0-9]$')
+                                && request.resource.data.reminder.restDays.size() <= 7))
                         && (!request.resource.data.diff(resource.data).affectedKeys().hasAny(lockedStudentKeys())
                             // تجديد/ترقية بكود حقيقي (batch فيه تحديث الكود)
                             || (request.resource.data.isAdmin == resource.data.isAdmin
@@ -155,6 +161,12 @@ service cloud.firestore {
                                                        usedCodeId(request.resource.data)))));
 
       allow delete: if isSuperAdmin();
+
+      // أجهزة التذكير: اشتراك الجهاز بيخص صاحبه بس، ومفيش تعديل عليه بعد ما يتكتب
+      match /devices/{deviceId} {
+        allow read, create, delete: if isSelf(studentId);
+        allow update: if false;
+      }
     }
 
     // ---- Audit trail ----

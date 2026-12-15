@@ -4,6 +4,7 @@ import { FocusCard } from './FocusCard';
 import { WeekRhythm } from './WeekRhythm';
 import { AlertTriangle, ArrowLeft, CheckCircle, Clock, GraduationCap, Play, SlidersHorizontal } from 'lucide-react';
 import type { TodayNote } from '../../lib/todayNote';
+import { ReminderPrompt } from './ReminderPrompt';
 
 interface TodayScreenProps {
   student: Student;
@@ -22,6 +23,7 @@ interface TodayScreenProps {
   onToggleLegacyTask: (taskId: string) => void;
   onReschedule: () => void;
   onViewPlan: () => void;
+  onSaveStudent?: (updated: Student) => void;
 }
 
 const kindLabel = (kind: StudySession['kind'], ar: boolean): string =>
@@ -50,7 +52,8 @@ export const TodayScreen: React.FC<TodayScreenProps> = ({
   onToggleSession,
   onToggleLegacyTask,
   onReschedule,
-  onViewPlan
+  onViewPlan,
+  onSaveStudent
 }) => {
   const openToday = todaySessions.filter(s => !s.isCompleted);
   const shownTasks = todaySessions.slice(0, 4);
@@ -236,6 +239,10 @@ export const TodayScreen: React.FC<TodayScreenProps> = ({
               <ArrowLeft aria-hidden="true" className="w-3.5 h-3.5 rtl:rotate-180" />
             </button>
           </section>
+
+          {onSaveStudent && completedSessions > 0 && (
+            <ReminderPrompt student={student} isArabic={isArabic} onSave={onSaveStudent} />
+          )}
 
           <WeekRhythm sessions={plan.sessions} today={today} isArabic={isArabic} />
 

@@ -277,6 +277,14 @@ export interface Student {
   studyPlans: StudyPlan[];
   subjects: Subject[];
   dailyTasks: DailyTask[];
+  /** التذكير اليومي: مفعّل/مقفول، الساعة، أيام الراحة، وآخر يوم اتبعت فيه */
+  reminder?: {
+    enabled: boolean;
+    time: string;
+    restDays: number[];
+    timeZone?: string;
+    lastSentOn?: string;
+  };
   revisionPlanner: ExamRevisionPlanner;
   performanceReport: PerformanceReport;
   activationHistory: ActivationHistoryItem[];

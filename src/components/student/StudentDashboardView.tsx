@@ -351,6 +351,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
             onToggleLegacyTask={handleToggleLegacyTask}
             onReschedule={handleReschedule}
             onViewPlan={() => setActiveSubTab('plan')}
+            onSaveStudent={onUpdateStudent}
           />
         )}
 
