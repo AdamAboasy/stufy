@@ -1,156 +1,172 @@
 {
-  "_note": "أي تصحيح على المانيفست يتكتب هنا، مش في الملف المولَّد (term1-2026-27.ts). الملف ده ثابت، وبيتطبّق بعد التوليد عن طريق scripts/ministry_overrides.py — من build-ministry-curriculum.py ومن scripts/apply-ministry-overrides.py.",
-  "dropLessons": [
-    {
-      "book": "g|prep-1|library|any",
-      "title": "المقدمة",
-      "why": "مدخل ناقص البيانات: صفحات 0-0 وصفر أسئلة"
-    },
-    {
-      "book": "a|prep-2|arabic|any",
-      "title": "المقدمة",
-      "why": "مقدمة دليل معلم، مش كتاب طالب"
-    },
-    {
-      "book": "a|sec-1|mutalaa|any",
-      "title": "المقدمة",
-      "why": "مقدمة دليل معلم"
-    },
-    {
-      "book": "a|sec-2|firaq|any",
-      "title": "المقدمة",
-      "why": "مقدمة دليل معلم"
-    },
-    {
-      "book": "a|sec-2|mutalaa|any",
-      "title": "المقدمة",
-      "why": "مقدمة دليل معلم"
-    },
-    {
-      "book": "a|sec-3|fiqh-shafii|any",
-      "title": "المقدمة والأهداف العامة",
-      "why": "مقدمة دليل معلم"
-    },
-    {
-      "book": "a|sec-3|mutalaa|any",
-      "title": "المقدمة والأهداف العامة",
-      "why": "مقدمة دليل معلم"
-    },
-    {
-      "book": "a|prep-3|hadith-sira|any",
-      "title": "المقدمة",
-      "why": "مقدمة دليل معلم (فلسفة الدليل ونواتج التعلم واستراتيجيات التدريس)"
-    },
-    {
-      "book": "g|prep-1|library|any",
-      "title": "المصطلحات",
-      "why": "ملحق مصطلحات مش درس"
-    }
-  ],
-  "dropTitles": [
-    {
-      "book": "b|sec-2|accounting|ar",
-      "regex": "^الوحدة (السادسة|السابعة|الثامنة|التاسعة|العاشرة)",
-      "why": "وحدات وهمية: الكتاب 5 وحدات، ودي بترقيم صفحات بيبدأ من 1 بعد آخر صفحة"
-    },
-    {
-      "book": "g|sec-3|second-italian|any",
-      "regex": "^(Glossario|Soluzioni|Indice)",
-      "why": "ملاحق مرجعية مش دروس"
-    }
-  ],
-  "renameLessons": [
-    {
-      "book": "g|prep-1|library|any",
-      "from": "الموضوع التاسع: سر الحياة",
-      "to": "الموضوع التاسع: مفتاح الحياة",
-      "why": "العنوان المطبوع في الكتاب"
-    }
-  ],
-  "pageFixes": [],
-  "dropIndices": [
-    {
-      "book": "b|sec-2|physics|ar",
-      "indices": [
-        0,
-        13,
-        25,
-        32,
-        39,
-        42,
-        48
-      ],
-      "why": "صفحات عنوان فصول بلا نص ولا أسئلة مطبوع (الخمسة الأخيرة فصولها في الجزء الثاني اللي مش في ملف الوزارة)"
-    },
-    {
-      "book": "g|sec-3|physics|ar",
-      "indices": [
-        7
-      ],
-      "why": "الفصل الثامن: صفحة عنوان بلا محتوى"
-    },
-    {
-      "book": "a|prep-3|islamic-culture|any",
-      "indices": [
-        0,
-        11
-      ],
-      "why": "درس 0 الفهرس ودرس 11 ثبت المصادر — ملاحق مش دروس"
-    },
-    {
-      "book": "b|sec-2|math|ar",
-      "indices": [
-        0,
-        6,
-        11,
-        17
-      ],
-      "why": "عناوين فصول مش دروس (المطبوعة = PDF ناقص 2 في العربي وناقص 5 في الإنجليزي — كل كتاب له فرقه)"
-    },
-    {
-      "book": "b|sec-2|math|en",
-      "indices": [
-        0,
-        6,
-        11,
-        17
-      ],
-      "why": "عناوين فصول مش دروس (المطبوعة = PDF ناقص 2 في العربي وناقص 5 في الإنجليزي — كل كتاب له فرقه)"
-    },
-    {
-      "book": "b|sec-2|chemistry|ar",
-      "indices": [
-        0,
-        14,
-        28,
-        40
-      ],
-      "why": "عناوين فصول. ملاحظة: src بيشاور على part1 بس، والفصلين 3 و4 في part2 بترقيم صفحات مستقل"
-    },
-    {
-      "book": "b|sec-2|chemistry|en",
-      "indices": [
-        0,
-        14,
-        28,
-        40
-      ],
-      "why": "عناوين فصول. src بيشاور على part1 بس، والفصلين 3 و4 في part2 بترقيم مستقل"
-    },
-    {
-      "book": "b|sec-2|programming|en",
-      "indices": [],
-      "why": "مدخلات فاضية: عناوين وحدات + Answers + Glossary. src على part1 والوحدات 5-7 في part2 بترقيم من 4"
-    }
-  ],
-  "dropTitlesAll": [
-    {
-      "regex": "^(Glossaire|Lexique|Index|فهرس|الفهرس|مراجع|المراجع|المصطلحات|قائمة المصطلحات|جدول متابعة الطالب|مسرد)",
-      "why": "ملحق مرجعي مش درس تعليمي — قاعدة عامة على كل البنوك"
-    },
-    {
-      "regex": "^(Quaderno|Glossario|Soluzioni|Indice|Test di progresso|Schede|Eserciziario|Appendice|Lessico)",
-      "why": "ملاحق ودفاتر تمارين في كتب اللغات — مش دروس"
-    }
-  ]
+ "_note": "أي تصحيح على المانيفست يتكتب هنا، مش في الملف المولَّد (term1-2026-27.ts). الملف ده ثابت، وبيتطبّق بعد التوليد عن طريق scripts/ministry_overrides.py — من build-ministry-curriculum.py ومن scripts/apply-ministry-overrides.py.",
+ "dropLessons": [
+  {
+   "book": "g|prep-1|library|any",
+   "title": "المقدمة",
+   "why": "مدخل ناقص البيانات: صفحات 0-0 وصفر أسئلة"
+  },
+  {
+   "book": "a|prep-2|arabic|any",
+   "title": "المقدمة",
+   "why": "مقدمة دليل معلم، مش كتاب طالب"
+  },
+  {
+   "book": "a|sec-1|mutalaa|any",
+   "title": "المقدمة",
+   "why": "مقدمة دليل معلم"
+  },
+  {
+   "book": "a|sec-2|firaq|any",
+   "title": "المقدمة",
+   "why": "مقدمة دليل معلم"
+  },
+  {
+   "book": "a|sec-2|mutalaa|any",
+   "title": "المقدمة",
+   "why": "مقدمة دليل معلم"
+  },
+  {
+   "book": "a|sec-3|fiqh-shafii|any",
+   "title": "المقدمة والأهداف العامة",
+   "why": "مقدمة دليل معلم"
+  },
+  {
+   "book": "a|sec-3|mutalaa|any",
+   "title": "المقدمة والأهداف العامة",
+   "why": "مقدمة دليل معلم"
+  },
+  {
+   "book": "a|prep-3|hadith-sira|any",
+   "title": "المقدمة",
+   "why": "مقدمة دليل معلم (فلسفة الدليل ونواتج التعلم واستراتيجيات التدريس)"
+  },
+  {
+   "book": "g|prep-1|library|any",
+   "title": "المصطلحات",
+   "why": "ملحق مصطلحات مش درس"
+  }
+ ],
+ "dropTitles": [
+  {
+   "book": "b|sec-2|accounting|ar",
+   "regex": "^الوحدة (السادسة|السابعة|الثامنة|التاسعة|العاشرة)",
+   "why": "وحدات وهمية: الكتاب 5 وحدات، ودي بترقيم صفحات بيبدأ من 1 بعد آخر صفحة"
+  },
+  {
+   "book": "g|sec-3|second-italian|any",
+   "regex": "^(Glossario|Soluzioni|Indice)",
+   "why": "ملاحق مرجعية مش دروس"
+  }
+ ],
+ "renameLessons": [
+  {
+   "book": "g|prep-1|library|any",
+   "from": "الموضوع التاسع: سر الحياة",
+   "to": "الموضوع التاسع: مفتاح الحياة",
+   "why": "العنوان المطبوع في الكتاب"
+  }
+ ],
+ "pageFixes": [],
+ "dropIndices": [
+  {
+   "book": "b|sec-2|physics|ar",
+   "indices": [
+    0,
+    13,
+    25,
+    32,
+    39,
+    42,
+    48
+   ],
+   "why": "صفحات عنوان فصول بلا نص ولا أسئلة مطبوع (الخمسة الأخيرة فصولها في الجزء الثاني اللي مش في ملف الوزارة)"
+  },
+  {
+   "book": "g|sec-3|physics|ar",
+   "indices": [
+    7
+   ],
+   "why": "الفصل الثامن: صفحة عنوان بلا محتوى"
+  },
+  {
+   "book": "a|prep-3|islamic-culture|any",
+   "indices": [
+    0,
+    11
+   ],
+   "why": "درس 0 الفهرس ودرس 11 ثبت المصادر — ملاحق مش دروس"
+  },
+  {
+   "book": "b|sec-2|math|ar",
+   "indices": [
+    0,
+    6,
+    11,
+    17
+   ],
+   "why": "عناوين فصول مش دروس (المطبوعة = PDF ناقص 2 في العربي وناقص 5 في الإنجليزي — كل كتاب له فرقه)"
+  },
+  {
+   "book": "b|sec-2|math|en",
+   "indices": [
+    0,
+    6,
+    11,
+    17
+   ],
+   "why": "عناوين فصول مش دروس (المطبوعة = PDF ناقص 2 في العربي وناقص 5 في الإنجليزي — كل كتاب له فرقه)"
+  },
+  {
+   "book": "b|sec-2|chemistry|ar",
+   "indices": [
+    0,
+    14,
+    28,
+    40
+   ],
+   "why": "عناوين فصول. ملاحظة: src بيشاور على part1 بس، والفصلين 3 و4 في part2 بترقيم صفحات مستقل"
+  },
+  {
+   "book": "b|sec-2|chemistry|en",
+   "indices": [
+    0,
+    14,
+    28,
+    40
+   ],
+   "why": "عناوين فصول. src بيشاور على part1 بس، والفصلين 3 و4 في part2 بترقيم مستقل"
+  },
+  {
+   "book": "b|sec-2|programming|en",
+   "indices": [],
+   "why": "مدخلات فاضية: عناوين وحدات + Answers + Glossary. src على part1 والوحدات 5-7 في part2 بترقيم من 4"
+  },
+  {
+   "book": "a|sec-3|balagha|any",
+   "indices": [
+    15,
+    16
+   ],
+   "why": "إجابات تدريبات الكتاب (ص205-223) وقائمة المراجع (ص224-230) — ملاحق مش دروس (صفر أسئلة في البنك)"
+  },
+  {
+   "book": "a|sec-3|fiqh-hanafi|any",
+   "indices": [
+    42,
+    43
+   ],
+   "why": "أنشطة إثرائية ختامية (ص285-287) وجدول متابعة الطالب وصفحة QR (ص288-295) — ملاحق مش دروس"
+  }
+ ],
+ "dropTitlesAll": [
+  {
+   "regex": "^(Glossaire|Lexique|Index|فهرس|الفهرس|مراجع|المراجع|المصطلحات|قائمة المصطلحات|جدول متابعة الطالب|مسرد)",
+   "why": "ملحق مرجعي مش درس تعليمي — قاعدة عامة على كل البنوك"
+  },
+  {
+   "regex": "^(Quaderno|Glossario|Soluzioni|Indice|Test di progresso|Schede|Eserciziario|Appendice|Lessico)",
+   "why": "ملاحق ودفاتر تمارين في كتب اللغات — مش دروس"
+  }
+ ]
 }
