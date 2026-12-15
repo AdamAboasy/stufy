@@ -71,7 +71,6 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   onAdminPasswordReset,
   onRegisterStudent,
   onRegisterPending,
-  onGoToActivation,
   onToggleLanguage
 }) => {
   // دخول الإدارة مش معلن على الشاشة العامة: نفس الشاشة ونفس الصلاحيات،
@@ -286,9 +285,9 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   };
 
   return (
-    <div className="min-h-screen bg-surface text-slate-800 relative overflow-hidden font-sans">
+    <div className="min-h-screen bg-surface text-slate-800 relative overflow-x-clip font-sans">
 
-      <div className="wrap relative mx-auto flex min-h-[100svh] flex-col justify-between px-4 py-4 sm:px-6 sm:py-6 lg:flex lg:h-[100svh] lg:flex-col lg:px-8 lg:py-6">
+      <div className="wrap relative mx-auto flex min-h-[100svh] flex-col justify-between px-4 py-4 sm:px-6 sm:py-6 lg:flex lg:min-h-[100svh] lg:flex-col lg:px-8 lg:py-6">
       
       {/* Background Decorative Auras */}
       <div className="hidden sm:block absolute -top-32 -right-32 w-[550px] h-[550px] bg-brand-blue/15 rounded-full blur-[110px] pointer-events-none" />
@@ -674,7 +673,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                   <h2 className="text-lg font-black text-slate-900">{isArabic ? 'الباقات' : 'Plans'}</h2>
                   <p className="text-xs text-slate-500 mt-1">
                     {isArabic
-                      ? 'معندكش كود؟ اختار باقتك ومدتها وابعت طلبك على واتساب، وبعدها اكتب الكود اللي هيوصلك تحت.'
+                      ? 'معندكش كود؟ اختار باقتك ومدتها وابعت على smartstudyplanner641@gmail.com، وهو هيبعتلك الكود، وبعدها اكتبه تحت.'
                       : 'No code yet? Pick a plan and length, send your request on WhatsApp, then enter the code you receive below.'}
                   </p>
                 </div>
@@ -755,23 +754,13 @@ export const LoginPage: React.FC<LoginPageProps> = ({
               <div>
                 <h2 className="text-lg font-black text-slate-900">{isArabic ? 'الباقات' : 'Plans'}</h2>
                 <p className="text-xs text-slate-500 mt-1">
-                  {isArabic ? 'اختار باقتك ومدتها وابعت طلبك على واتساب.' : 'Pick your plan and length, then send your request on WhatsApp.'}
+                  {isArabic ? 'اختار باقتك ومدتها، وابعت على smartstudyplanner641@gmail.com.' : 'Pick your plan and length, then email smartstudyplanner641@gmail.com.'}
                 </p>
               </div>
               <PlansSection isArabic={isArabic} />
             </div>
           )}
 
-        
-          <div className="mt-4 pt-3 border-t border-slate-200/70 flex justify-center">
-            <button
-              onClick={onGoToActivation}
-              className="inline-flex items-center gap-1.5 min-h-[44px] px-3 text-xs font-bold text-slate-600 hover:text-brand-blue-dark"
-            >
-              <KeyRound aria-hidden="true" className="w-3.5 h-3.5" />
-              <span>{isArabic ? 'صفحة التفعيل' : 'Code Activation'}</span>
-            </button>
-          </div>
 </div>
       </div>
 

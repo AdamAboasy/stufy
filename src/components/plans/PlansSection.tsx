@@ -28,12 +28,36 @@ interface PlansSectionProps {
 /** الباقات مباشرة: الطالب يختار الباقة والمدة ويبعت طلبه على واتساب */
 export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, current = null, onSelect, selected = null }) => {
   const [months, setMonths] = useState<Record<string, number>>({});
+  // في وضع التسجيل: الطالب بيختار الفئة الأول، وبعدها تظهر باقاتها لوحدها
+  const [tier, setTier] = useState<string>(selected?.plan && selected.plan !== 'Free' ? selected.plan : 'Basic');
   const monthsFor = (id: string) => months[id] ?? 3;
 
   return (
     <div className="space-y-3">
+      {onSelect && (
+        <div className="space-y-2">
+          <p className="text-xs font-bold text-slate-700">{isArabic ? '١. اختار الفئة' : '1. Pick a tier'}</p>
+          <div className="grid grid-cols-2 sm:grid-cols-5 gap-1.5" role="group" aria-label={isArabic ? 'الفئة' : 'Tier'}>
+            {PLAN_CATALOG.map(p => {
+              const on = tier === p.id;
+              return (
+                <button
+                  key={p.id}
+                  type="button"
+                  aria-pressed={on}
+                  onClick={() => setTier(p.id)}
+                  className={`min-h-[44px] px-2 py-2 rounded-xl border text-xs font-bold ${on ? 'border-brand-blue bg-brand-blue text-white' : 'border-slate-200 bg-slate-50 text-slate-700'}`}
+                >
+                  {isArabic ? p.nameAr : p.nameEn}
+                </button>
+              );
+            })}
+          </div>
+          <p className="text-xs font-bold text-slate-700 pt-1">{isArabic ? '٢. اختار المدة' : '2. Pick a length'}</p>
+        </div>
+      )}
       <div className="grid grid-cols-1 gap-3">
-        {PLAN_CATALOG.filter(p => !onSelect || p.id !== 'Free').map(plan => {
+        {PLAN_CATALOG.filter(p => !onSelect || p.id === tier).map(plan => {
           const free = plan.id === 'Free';
           const isCurrent = current === plan.id;
           const isChosen = !!onSelect && selected?.plan === plan.id;

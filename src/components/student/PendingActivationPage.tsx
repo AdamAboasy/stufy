@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { KeyRound, LogOut, MessageCircle, CheckCircle2 } from 'lucide-react';
+import { KeyRound, LogOut, Mail, CheckCircle2 } from 'lucide-react';
 import { Logo } from '../brand/Logo';
 import type { Student } from '../../types';
 import { planRequestUrl } from '../../lib/plans';
@@ -111,21 +111,17 @@ export const PendingActivationPage: React.FC<Props> = ({ student, isArabic, onAc
         </form>
 
         <div className="grid grid-cols-1 gap-2">
-          {plan && (
+          <div className="rounded-xl border border-slate-300 bg-slate-50 p-3 text-center space-y-1">
+            <p className="text-[11px] text-slate-600">
+              {isArabic ? 'الكود بيتبعت من الإدارة على الإيميل ده:' : 'The code comes from the admin at this address:'}
+            </p>
             <a
-              href={planRequestUrl('subscribe', plan, { name: student.fullNameAr || student.fullName, email: student.email, studentId: student.studentId }, isArabic, {
-                months,
-                price: price ?? undefined,
-                monthsLabel: monthLabel(months, isArabic)
-              })}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="min-h-[44px] w-full px-3 py-2.5 rounded-xl font-bold text-xs bg-brand-whatsapp text-emerald-950 inline-flex items-center justify-center gap-2"
+              href={`mailto:smartstudyplanner641@gmail.com?subject=${encodeURIComponent(isArabic ? 'طلب كود تفعيل SSP' : 'SSP activation code request')}&body=${encodeURIComponent((isArabic ? 'الإيميل: ' : 'Email: ') + (student.email || ''))}`}
+              className="inline-block text-xs font-black text-brand-blue-dark underline break-all select-all"
             >
-              <MessageCircle aria-hidden="true" className="w-4 h-4" />
-              {isArabic ? 'اطلب الكود على واتساب' : 'Request the code on WhatsApp'}
+              smartstudyplanner641@gmail.com
             </a>
-          )}
+          </div>
           <button
             type="button"
             onClick={onLogout}
