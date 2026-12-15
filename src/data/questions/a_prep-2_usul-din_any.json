@@ -1789,6 +1789,48 @@
     "ترك المدن بلا حماية",
     "الاستعانة بالأعداء"
    ]
+  },
+  {
+   "id": "a|prep-2|usul-din|any|1#5",
+   "lessonId": "a|prep-2|usul-din|any|1",
+   "format": "mcq",
+   "prompt": "ضع علامة صح أو خطأ: الصدق معناه مطابقة الخبر للواقع في دعوى الرسالة والتبليغ.",
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
+  },
+  {
+   "id": "a|prep-2|usul-din|any|1#6",
+   "lessonId": "a|prep-2|usul-din|any|1",
+   "format": "mcq",
+   "prompt": "ضع علامة صح أو خطأ: لا يجب إثبات التبليغ للرسل عليهم السلام.",
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
+  },
+  {
+   "id": "a|prep-2|usul-din|any|1#7",
+   "lessonId": "a|prep-2|usul-din|any|1",
+   "format": "mcq",
+   "prompt": "ضع علامة صح أو خطأ: يجوز أن يكون النبي فَطِنًا.",
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   }
  ],
  "perLesson": [
@@ -1800,7 +1842,7 @@
   {
    "lessonId": "a|prep-2|usul-din|any|1",
    "title": "أهداف دراسة البُعثات",
-   "count": 4
+   "count": 7
   },
   {
    "lessonId": "a|prep-2|usul-din|any|2",
@@ -2026,5 +2068,5 @@
    "pageTo": 182
   }
  ],
- "sourceNoteEn": "Lesson page ranges were corrected: in this book every lesson ends with a \"المناقشة والتدريبات\" block that the manifest left inside the NEXT lesson's range. Each such start page was moved to the page where the lesson's own topic heading appears and the previous lesson's range was extended to include its exercise block (e.g. lesson 6 starts on printed p62, not p61, because p61 holds lesson 5's exercises and p65 holds lesson 6's own). Questions that had been cited to the page now belonging to the previous lesson's exercise block were re-cited to their own lesson's opening page."
+ "sourceNoteEn": "Lesson page ranges were corrected: every lesson ends with a \"المناقشة والتدريبات\" block that the manifest had left inside the NEXT lesson's range, so each affected lesson now starts on the page carrying its own topic heading and the previous lesson's range covers its exercise block. Questions cited to a page that now belongs to the previous lesson were re-cited to their own lesson's opening page. The true/false items printed in the exercise block of lesson 1 (printed p22, question 4) were carried into the bank as two-option questions."
 }
