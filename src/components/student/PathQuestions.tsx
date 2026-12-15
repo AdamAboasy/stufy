@@ -32,7 +32,7 @@ const ChoiceGrid: React.FC<{
         className={`py-3 rounded-xl text-xs sm:text-sm font-bold border transition-colors ${
           value === o.v
             ? 'bg-brand-blue/20 text-brand-blue-dark border-brand-blue/50'
-            : 'bg-white text-slate-500 border-slate-200 hover:border-slate-300'
+            : 'bg-surface text-slate-500 border-slate-200 hover:border-slate-300'
         }`}
       >
         {isArabic ? o.ar : o.en}
@@ -169,7 +169,7 @@ export const PathQuestions: React.FC<PathQuestionsProps> = ({
             <p className="mt-1.5 text-[10px] text-slate-500">
               {isArabic
                 ? 'تخصصك لغة تانية، فاللغة اللي هتختارها هنا هي مادة تخصصك.'
-                : 'Your specialization is the second language — this choice is that subject.'}
+                : 'Your specialization is the second language, this choice is that subject.'}
             </p>
           )}
         </div>

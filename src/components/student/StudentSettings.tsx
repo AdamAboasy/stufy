@@ -162,7 +162,7 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
         </div>
 
         {/* Avatar */}
-        <div className="flex flex-col sm:flex-row items-center gap-4 p-4 rounded-2xl bg-white border border-slate-200">
+        <div className="flex flex-col sm:flex-row items-center gap-4 p-4 rounded-2xl bg-surface border border-slate-200">
           <div className="relative">
             <img
               src={avatarUrl}
@@ -172,7 +172,7 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
             <button
               type="button"
               onClick={() => fileRef.current?.click()}
-              className="absolute -bottom-2 -left-2 rtl:-left-auto rtl:-right-2 p-2 rounded-xl bg-brand-blue text-white shadow-lg active:scale-95"
+              className="absolute -bottom-2 -left-2 rtl:-left-auto rtl:-right-2 p-2 rounded-xl bg-brand-blue text-white shadow-md active:scale-95"
               title={isArabic ? 'تغيير الصورة' : 'Change photo'}
             >
               <Camera aria-hidden="true" className="w-4 h-4" />
@@ -238,7 +238,7 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
                 type="text"
                 value={fullName}
                 onChange={(e) => setFullName(e.target.value)}
-                className="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-sm pl-10 rtl:pl-4 rtl:pr-10"
+                className="w-full px-4 py-3 rounded-xl bg-surface border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-sm pl-10 rtl:pl-4 rtl:pr-10"
               />
             </div>
           </div>
@@ -254,7 +254,7 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
                   type="email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  className="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-sm pl-10 rtl:pl-4 rtl:pr-10"
+                  className="w-full px-4 py-3 rounded-xl bg-surface border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-sm pl-10 rtl:pl-4 rtl:pr-10"
                   dir="ltr"
                 />
               </div>
@@ -271,7 +271,7 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
                   value={phoneNumber}
                   onChange={(e) => setPhoneNumber(e.target.value)}
                   placeholder="01xxxxxxxxx"
-                  className="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-sm pl-10 rtl:pl-4 rtl:pr-10 font-mono"
+                  className="w-full px-4 py-3 rounded-xl bg-surface border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-sm pl-10 rtl:pl-4 rtl:pr-10 font-mono"
                   dir="ltr"
                 />
               </div>
@@ -294,7 +294,7 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
                   className={`py-3 rounded-xl text-sm font-bold border transition-colors ${
                     gender === g.v
                       ? 'bg-brand-blue/20 text-brand-blue-dark border-brand-blue/50'
-                      : 'bg-white text-slate-500 border-slate-200'
+                      : 'bg-surface text-slate-500 border-slate-200'
                   }`}
                 >
                   {isArabic ? g.ar : g.en}
@@ -312,7 +312,7 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
               <select
                 value={stageId}
                 onChange={(e) => handleStageChange(e.target.value)}
-                className="w-full appearance-none px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm pl-10 rtl:pl-4 rtl:pr-10"
+                className="w-full appearance-none px-4 py-3 rounded-xl bg-surface border border-slate-300 text-slate-900 text-sm pl-10 rtl:pl-4 rtl:pr-10"
               >
                 {ACADEMIC_STAGES.map(s => (
                   <option key={s.id} value={s.id}>

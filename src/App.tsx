@@ -104,7 +104,7 @@ export const App: React.FC = () => {
   // Global App & Language State
   const [isArabic, setIsArabic] = useState<boolean>(true);
 
-  /* ---------- Authentication (Firebase Auth — no passwords in code) ---------- */
+  /* ---------- Authentication (Firebase Auth, no passwords in code) ---------- */
   const [session, setSession] = useState<AppSession | null>(null);
   // هوية الأدمن الفعلي (من جلسة Firebase) تتسجّل في سجل التدقيق
   const adminId = session?.uid || 'UNKNOWN-ADMIN';
@@ -131,7 +131,7 @@ export const App: React.FC = () => {
   }, [activeTab]);
 
   /* ============================================================
-     DATA LAYER — Firestore is the ONLY source of truth.
+     DATA LAYER, Firestore is the ONLY source of truth.
      مفيش أي نسخة محلية بتتخلط مع السيرفر: كل الأجهزة تشوف نفس البيانات.
      ============================================================ */
   const [students, setStudents] = useState<Student[]>([]);
@@ -171,7 +171,7 @@ export const App: React.FC = () => {
       }
     );
 
-    // Audit trail (best effort — needs rules to allow reads)
+    // Audit trail (best effort, needs rules to allow reads)
     const unsubscribeAudit = subscribeAuditLogs(
       logs => setAuditLogs(logs),
       error => console.warn('[firebase] audit listener', error)
@@ -611,7 +611,7 @@ export const App: React.FC = () => {
           : redeem.error === 'code-missing'
           ? isArabic
             ? '❌ الكود مش موجود في قاعدة البيانات، تأكد منه أو اطلب كود جديد.'
-            : '❌ The code is not in the database — check it or request a new one.'
+            : '❌ The code is not in the database, check it or request a new one.'
           : describeDataError(redeem.error || 'unknown', isArabic);
 
       // تنظيف: لو الحساب اتعمل للتو وفشلت أي خطوة بعده نمسحه فوراً
@@ -633,7 +633,7 @@ export const App: React.FC = () => {
       showToast(
         isArabic
           ? '⚠️ الحساب اتسجل بس تعذّر ربط الدور، جرّب تسجيل الدخول تاني.'
-          : '⚠️ Account created but the role link failed — try signing in again.'
+          : '⚠️ Account created but the role link failed, try signing in again.'
       );
     }
 
@@ -819,7 +819,7 @@ export const App: React.FC = () => {
       showToast(
         isArabic
           ? `❌ لم يتم حفظ الكود في قاعدة البيانات (${describeDataError(saved.error || 'unknown', isArabic)})، مفيش كود اتعمل.`
-          : `❌ The code was not saved (${describeDataError(saved.error || 'unknown', false)}) — nothing was created.`
+          : `❌ The code was not saved (${describeDataError(saved.error || 'unknown', false)}), nothing was created.`
       );
       return;
     }
@@ -936,7 +936,7 @@ export const App: React.FC = () => {
       showToast(
         isArabic
           ? `❌ لم يتم حفظ التعديلات (${saved.error})، مفيش أي حاجة اتغيرت.`
-          : `❌ Changes were not saved (${saved.error}) — nothing was modified.`
+          : `❌ Changes were not saved (${saved.error}), nothing was modified.`
       );
       return { success: false, error: saved.error };
     }
@@ -1044,7 +1044,7 @@ export const App: React.FC = () => {
       setDataError(
         isArabic
           ? 'السيرفر لسه بيرجّع الطالب بعد الحذف، راجع قواعد Firestore.'
-          : 'The server still returns this student after deletion — check Firestore rules.'
+          : 'The server still returns this student after deletion, check Firestore rules.'
       );
       return;
     }
@@ -1113,10 +1113,10 @@ export const App: React.FC = () => {
       report.ok
         ? isArabic
           ? '✅ تم حذف كل البيانات، حسابك لسه شغّال ومحدش غيرك يقدر يدخل.'
-          : '✅ All data deleted — your account still works and nobody else can sign in.'
+          : '✅ All data deleted, your account still works and nobody else can sign in.'
         : isArabic
         ? '⚠️ تم الحذف لكن فيه عناصر فشلت، شوف التفاصيل.'
-        : '⚠️ Deletion finished but some items failed — see details.'
+        : '⚠️ Deletion finished but some items failed, see details.'
     );
 
     return { ok: report.ok, summary, errors: report.errors };
@@ -1138,7 +1138,7 @@ export const App: React.FC = () => {
       showToast(
         isArabic
           ? '⚠️ تم تحديث الملف لكن تعذّر تحديث دور الحساب في staff، سجّل دخول تاني للطالب.'
-          : '⚠️ Profile updated but the account role in staff was not updated — the student must sign in again.'
+          : '⚠️ Profile updated but the account role in staff was not updated, the student must sign in again.'
       );
     }
 
@@ -1258,7 +1258,7 @@ export const App: React.FC = () => {
       showToast(
         isArabic
           ? '⚠️ السيرفر مارجّعش الجدول بعد الحفظ، جرّب تحديث الصفحة.'
-          : '⚠️ The server did not return the schedule after saving — try refreshing.'
+          : '⚠️ The server did not return the schedule after saving, try refreshing.'
       );
     }
 
@@ -1272,7 +1272,7 @@ export const App: React.FC = () => {
     showToast(
       isArabic
         ? 'تم توزيع منهج سنتك على أيامك وبناء الجدول الكامل!'
-        : 'Your year’s curriculum was distributed across your days — schedule ready!'
+        : 'Your year’s curriculum was distributed across your days, schedule ready!'
     );
   };
 
@@ -1340,7 +1340,7 @@ export const App: React.FC = () => {
 
   if (!authReady && hasStoredSession) {
     return (
-      <div className="min-h-screen bg-white text-slate-700 flex flex-col items-center justify-center gap-4">
+      <div className="min-h-screen bg-surface text-slate-700 flex flex-col items-center justify-center gap-4">
         <Logo variant="main" size="md" isArabic={isArabic} />
         <div className="flex items-center gap-2 text-sm text-slate-500">
           <span className="w-4 h-4 border-2 border-brand-blue border-t-transparent rounded-full animate-spin" />
@@ -1434,7 +1434,7 @@ export const App: React.FC = () => {
       // الجلسة رجعت بس ملف الطالب لسه بيتحمّل — مبنعرضش صفحة دخول كأنه خرج
       if (authReady && session && !isAdminRole(session?.role) && !studentDocLoaded) {
         return (
-          <div className="min-h-screen bg-white flex flex-col items-center justify-center gap-3 text-slate-500">
+          <div className="min-h-screen bg-surface flex flex-col items-center justify-center gap-3 text-slate-500">
             <div className="w-10 h-10 rounded-full border-2 border-brand-blue-dark border-t-transparent animate-spin" />
             <p className="text-xs font-semibold">{isArabic ? 'جاري فتح صفحتك…' : 'Opening your page…'}</p>
           </div>
@@ -1455,7 +1455,7 @@ export const App: React.FC = () => {
       );
     }
     return (
-      <Suspense fallback={<div className="min-h-screen bg-white" aria-busy="true" />}>
+      <Suspense fallback={<div className="min-h-screen bg-surface" aria-busy="true" />}>
       <StudentDashboardView
         student={activeStudentObj}
         isArabic={isArabic}
@@ -1524,13 +1524,13 @@ export const App: React.FC = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-white text-slate-800 flex flex-col font-sans selection:bg-brand-blue selection:text-white">
+    <div className="min-h-screen bg-surface text-slate-800 flex flex-col font-sans selection:bg-brand-blue selection:text-white">
       {updateReady && (
         <div className="sticky top-0 z-50 flex items-center justify-center gap-3 bg-slate-900 px-3 py-2 text-white" role="status">
           <span className="text-xs font-bold">{isArabic ? 'فيه نسخة جديدة من التطبيق' : 'A new version is ready'}</span>
           <button
             onClick={() => void applyUpdate()}
-            className="min-h-[36px] rounded-lg bg-white px-3 text-xs font-black text-slate-900"
+            className="min-h-[36px] rounded-lg bg-surface px-3 text-xs font-black text-slate-900"
           >
             {isArabic ? 'حدّث دلوقتي' : 'Update now'}
           </button>
@@ -1606,7 +1606,7 @@ export const App: React.FC = () => {
                 onClick={() => setActiveTab('delete_students')}
                 className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
                   activeTab === 'delete_students'
-                    ? 'bg-red-600 text-slate-900 shadow-lg'
+                    ? 'bg-red-600 text-slate-900 shadow-md'
                     : 'text-slate-500 hover:text-red-700 hover:bg-red-100/40'
                 }`}
               >
@@ -1713,7 +1713,7 @@ export const App: React.FC = () => {
               <p className="text-[11px] text-slate-500">
                 {isArabic
                   ? 'التطبيق مش بيعرض بيانات تجريبية، كل الطلاب اللي هتشوفهم جايين من قاعدة البيانات بس.'
-                  : 'No demo data is shown — every student you see comes from the database only.'}
+                  : 'No demo data is shown, every student you see comes from the database only.'}
               </p>
             )}
           </div>

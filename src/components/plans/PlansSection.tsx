@@ -43,7 +43,7 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
             <div
               key={plan.id}
               className={`p-4 rounded-2xl border space-y-3 ${
-                isCurrent || isChosen ? 'border-brand-blue/60 bg-brand-blue/10' : 'border-slate-200 bg-white'
+                isCurrent || isChosen ? 'border-brand-blue/60 bg-brand-blue/10' : 'border-slate-200 bg-surface'
               }`}
             >
               <div className="flex items-center justify-between gap-2">

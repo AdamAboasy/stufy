@@ -1,3 +1,14 @@
+:root {
+  /* أسطح بأسماء ومعاني — الهيكس بيتكتب هنا مرة واحدة بس */
+  --surface: #F7F8FB;         /* خلفية الصفحة، اللي اتوافق عليها */
+  --surface-raised: #FFFFFF;  /* كارت بيقف فوق الخلفية */
+  --surface-muted: #F1F5F9;   /* سطح هادي جوه كارت */
+  --line: #E2E8F0;            /* الحدود */
+  --ink: #0F172A;             /* النص الأساسي */
+  --accent: #2563EB;          /* لون التفاعل الوحيد */
+  --accent-strong: #1D4ED8;   /* أسطح ملوّنة */
+}
+
 /* Cairo، مستضافة عندنا بدل Google Fonts: ملفين woff2 بس (عربي + لاتيني)،
    والملف نفسه variable من 400 لـ 700، وfont-display: swap عشان النص يبان فوراً. */
 @font-face {
@@ -65,8 +76,8 @@
 
 /* أسطح صلبة على الخلفية البيضاء — بلا blur (R-10: blur للنوافذ المنبثقة فقط) */
 .panel {
-  background-color: #F7F8FB;
-  border: 1px solid #E2E8F0;
+  background-color: var(--surface);
+  border: 1px solid var(--line);
 }
 
 .panel-light {
@@ -124,61 +135,37 @@ body { line-height: 1.7; }
 }
 
 /* كارت «ابدأ دلوقتي»: أخضر هادي = إشارة «ابدأ» وظيفية (نجاح/بداية) */
+/* كارت «ابدأ دلوقتي»: تلات أشكال بتحكمها متغيرات، مش ألوان مكتوبة في الكومبوننت.
+   الافتراضي أزرق واحد زي DESIGN.md؛ والكحلي القديم بقى variant لسه موجود للمقارنة. */
 .focus-card {
-  background:
-    radial-gradient(120% 140% at 0% 0%, rgba(45, 212, 191, 0.20) 0%, transparent 55%),
-    linear-gradient(135deg, #0E2A3B 0%, #12303F 45%, #17324A 100%);
-  border: 1px solid rgba(110, 231, 183, 0.22);
+  --fc-bg: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%);
+  --fc-ink: #FFFFFF;
+  --fc-muted: rgba(255, 255, 255, 0.82);
+  --fc-border: rgba(255, 255, 255, 0.24);
+  --fc-ring: #FFFFFF;
+  --fc-track: rgba(255, 255, 255, 0.22);
+  --fc-primary-bg: #FFFFFF;
+  --fc-primary-ink: #1D4ED8;
+  --fc-soft-bg: rgba(255, 255, 255, 0.14);
+  --fc-soft-ink: #FFFFFF;
+  --fc-soft-border: rgba(255, 255, 255, 0.30);
+  background: var(--fc-bg);
+  border: 1px solid var(--fc-border);
 }
-
-/* على الموبايل التوهج الكبير بيتشال: التدرّج الثابت لوحده كفاية،
-   والتوهج كان أغلى طبقة رسم على الشاشات الصغيرة */
-@media (max-width: 639.98px) {
-  .focus-card {
-    background: linear-gradient(135deg, #0E2A3B 0%, #12303F 45%, #17324A 100%);
-  }
-}
-/* ============================================================
-   سلّم الطبقات الواحد (المرحلة ١)
-   بانر ٣٠ · شيت ٤٠ · مودال ٥٠ · توست ٦٠
-   أي عنصر عائم بياخد طبقة من دول، مش رقم من دمّه.
-   ============================================================ */
-.layer-banner { z-index: 30; }
-.layer-sheet  { z-index: 40; }
-.layer-modal  { z-index: 50; }
-.layer-toast  { z-index: 60; }
-
-/* على الموبايل الهيكل القديم زي ما هو: الحاوية والتقسيم بيتلاشوا من الشجرة
-   البصرية (display: contents)، فالترتيب والمسافات ما بتتغيرش ولا بكسل. */
-@media (max-width: 1023.98px) {
-  .band-main, .band { display: contents; }
-}
-
-/* الحاوية الواحدة للصفحة: كل الأقسام بتقف على نفس الخط (المرحلة ١) */
-.wrap {
-  width: 100%;
-  max-width: 1280px;
-  margin-inline: auto;
-}
-
-/* مساحة آمنة تحت بانر التثبيت وعلى حواف الشاشة */
-:root { --safe-bottom: max(0.5rem, env(safe-area-inset-bottom)); }
-
 .focus-start {
-  background: linear-gradient(135deg, #34D399 0%, #2DD4BF 100%);
-  color: #052E2B;
-  box-shadow: 0 10px 24px -12px rgba(45, 212, 191, 0.65);
+  background: var(--fc-primary-bg);
+  color: var(--fc-primary-ink);
   transition: transform 0.15s ease, filter 0.15s ease;
 }
-.focus-start:hover { filter: brightness(1.05); }
+.focus-start:hover { filter: brightness(1.04); }
 .focus-start:active { transform: scale(0.98); }
 .focus-soft {
-  background: rgba(255, 255, 255, 0.08);
-  color: #D1FAE5;
-  border: 1px solid rgba(110, 231, 183, 0.28);
+  background: var(--fc-soft-bg);
+  color: var(--fc-soft-ink);
+  border: 1px solid var(--fc-soft-border);
   transition: background 0.15s ease, transform 0.15s ease;
 }
-.focus-soft:hover { background: rgba(255, 255, 255, 0.14); }
+.focus-soft:hover { filter: brightness(1.05); }
 .focus-soft:active { transform: scale(0.98); }
 
 @media (prefers-reduced-motion: reduce) {

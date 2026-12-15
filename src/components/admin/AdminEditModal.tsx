@@ -155,7 +155,7 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-50/50 backdrop-blur-md flex items-center justify-center p-3 sm:p-6 animate-in fade-in duration-200">
-      <div className="panel w-full max-w-3xl rounded-3xl border border-slate-200 shadow-lg overflow-hidden bg-white">
+      <div className="panel w-full max-w-3xl rounded-3xl border border-slate-200 shadow-md overflow-hidden bg-surface">
         
         {/* Header */}
         <div className="p-5 border-b border-slate-200 bg-slate-50/60 flex items-center justify-between">
@@ -327,7 +327,7 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
               value={adminReason}
               onChange={(e) => setAdminReason(e.target.value)}
               placeholder={isArabic ? 'مثال: تمديد الاشتراك لشهر إضافي بناءً على سداد إيصال فودافون كاش' : 'e.g. Extended subscription 1 month upon payment confirmation'}
-              className="w-full px-4 py-2 rounded-xl bg-white border border-amber-300/40 focus:border-amber-400 text-slate-900 text-xs"
+              className="w-full px-4 py-2 rounded-xl bg-surface border border-amber-300/40 focus:border-amber-400 text-slate-900 text-xs"
             />
           </div>
 
@@ -353,7 +353,7 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
         {/* CONFIRMATION MODAL OVERLAY */}
         {showConfirmation && (
           <div className="fixed inset-0 z-60 bg-slate-50/50 backdrop-blur-md flex items-center justify-center p-4">
-            <div className="panel max-w-lg w-full rounded-3xl p-6 border-2 border-amber-300/50 shadow-lg space-y-4 bg-slate-50">
+            <div className="panel max-w-lg w-full rounded-3xl p-6 border-2 border-amber-300/50 shadow-md space-y-4 bg-slate-50">
               <div className="flex items-center gap-3 text-amber-700">
                 <AlertTriangle aria-hidden="true" className="w-8 h-8 shrink-0" />
                 <div>
@@ -366,7 +366,7 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
                 </div>
               </div>
 
-              <div className="p-4 rounded-xl bg-white border border-slate-200 space-y-2.5 max-h-56 overflow-y-auto">
+              <div className="p-4 rounded-xl bg-surface border border-slate-200 space-y-2.5 max-h-56 overflow-y-auto">
                 <div className="text-xs font-bold text-slate-500 uppercase tracking-wider">{isArabic ? 'ملخص التغييرات المطلوبة:' : 'Summary of Changes:'}</div>
                 {changesList.map((ch, idx) => (
                   <div key={idx} className="text-xs p-2 rounded-lg bg-slate-50 border border-slate-200 flex items-center justify-between">

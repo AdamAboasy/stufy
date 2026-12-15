@@ -109,7 +109,7 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
   };
 
   return (
-    <div className="min-h-screen bg-white text-slate-800 flex flex-col justify-between p-4 sm:p-6 lg:p-8 relative overflow-hidden font-sans">
+    <div className="min-h-screen bg-surface text-slate-800 flex flex-col justify-between p-4 sm:p-6 lg:p-8 relative overflow-hidden font-sans">
       {/* Top Bar */}
       <header className="max-w-5xl mx-auto w-full flex items-center justify-between py-4 border-b border-slate-200/80">
         <Logo variant="main" size="md" isArabic={isArabic} />
@@ -126,7 +126,7 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
 
       {/* Main Activation Container */}
       <main className="max-w-3xl mx-auto w-full my-8">
-        <div className="panel rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-lg relative">
+        <div className="panel rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-md relative">
           
           {/* Card Header */}
           <div className="text-center max-w-lg mx-auto mb-8">

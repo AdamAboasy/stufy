@@ -208,7 +208,7 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
           </div>
           {d.hours > 0 && (
             <p className="text-xs text-emerald-700 mt-3">
-              <b>{formatHours(d.hours, isArabic)}</b> — {hoursHint(d.hours, isArabic)}
+              <b>{formatHours(d.hours, isArabic)}</b>, {hoursHint(d.hours, isArabic)}
             </p>
           )}
         </div>
@@ -219,7 +219,7 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
           <p className="text-xs text-slate-500 leading-relaxed">
             {isArabic
               ? 'اختار الباقة والمدة بس، مفيش دفع هنا. تجربتك ٣ أيام تبدأ على طول، والكود بيبقى للتجديد بعد كده.'
-              : 'Just pick a plan and length — nothing is charged here. We send your activation code after payment and you enter it on the page after sign-up.'}
+              : 'Just pick a plan and length, nothing is charged here. We send your activation code after payment and you enter it on the page after sign-up.'}
           </p>
           <PlansSection
             isArabic={isArabic}
@@ -230,7 +230,7 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
             <p className="text-xs font-bold text-brand-blue-dark">
               {isArabic
                 ? `اخترت: ${d.plan}، ${monthLabel(d.months, true)}، ${priceFor(d.plan as SubscriptionPlan, d.months)} جنيه`
-                : `Selected: ${d.plan} — ${monthLabel(d.months, false)} — ${priceFor(d.plan as SubscriptionPlan, d.months)} EGP`}
+                : `Selected: ${d.plan}, ${monthLabel(d.months, false)}, ${priceFor(d.plan as SubscriptionPlan, d.months)} EGP`}
             </p>
           )}
         </div>

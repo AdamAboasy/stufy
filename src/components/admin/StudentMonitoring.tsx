@@ -368,7 +368,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
       </div>
 
       {/* Main Student Records Interactive Table */}
-      <div className="panel rounded-3xl border border-slate-200 overflow-hidden shadow-lg hidden md:block">
+      <div className="panel rounded-3xl border border-slate-200 overflow-hidden shadow-md hidden md:block">
         <div className="overflow-x-auto">
           <table className="w-full text-right rtl:text-right ltr:text-left text-xs">
             
@@ -815,7 +815,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
               </button>
             </div>
 
-            <div className="p-3 rounded-xl bg-white border border-slate-200 text-[11px] font-mono text-slate-500 flex justify-between">
+            <div className="p-3 rounded-xl bg-surface border border-slate-200 text-[11px] font-mono text-slate-500 flex justify-between">
               <span>{studentToDelete.studentId}</span>
               <span dir="ltr">{studentToDelete.email}</span>
             </div>
@@ -832,7 +832,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                   onDeleteStudent(studentToDelete);
                   setStudentToDelete(null);
                 }}
-                className="flex-1 py-3 rounded-xl bg-red-600 hover:bg-red-500 text-slate-900 text-sm font-bold flex items-center justify-center gap-2 shadow-lg"
+                className="flex-1 py-3 rounded-xl bg-red-600 hover:bg-red-500 text-slate-900 text-sm font-bold flex items-center justify-center gap-2 shadow-md"
               >
                 <Trash2 aria-hidden="true" className="w-4 h-4" />
                 {isArabic ? 'حذف نهائي' : 'Delete permanently'}

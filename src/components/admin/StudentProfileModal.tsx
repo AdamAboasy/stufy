@@ -105,7 +105,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-50/50 backdrop-blur-md flex items-center justify-center p-2 sm:p-4 md:p-6 animate-in fade-in duration-200">
-      <div className="panel relative w-full max-w-6xl max-h-[92vh] rounded-3xl border border-slate-200 shadow-lg flex flex-col overflow-hidden bg-white">
+      <div className="panel relative w-full max-w-6xl max-h-[92vh] rounded-3xl border border-slate-200 shadow-md flex flex-col overflow-hidden bg-surface">
         
         {/* Top Header */}
         <div className="p-4 sm:p-6 border-b border-slate-200 bg-slate-50/60 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
@@ -393,7 +393,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                         {student.generatedPlan.sessions.slice(0, 60).map(session => (
                           <div
                             key={session.id}
-                            className="p-2.5 rounded-xl bg-white border border-slate-200/80 flex items-center justify-between gap-2 text-[11px]"
+                            className="p-2.5 rounded-xl bg-surface border border-slate-200/80 flex items-center justify-between gap-2 text-[11px]"
                           >
                             <div className="min-w-0 flex items-center gap-2">
                               <span className={`w-2 h-2 rounded-full shrink-0 ${session.isCompleted ? 'bg-emerald-400' : 'bg-slate-600'}`} />
@@ -443,7 +443,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
 
                           <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5">
                             {ch.lessons.map(les => (
-                              <div key={les.id} className="p-3 rounded-xl bg-white border border-slate-200/80 flex items-center justify-between text-xs">
+                              <div key={les.id} className="p-3 rounded-xl bg-surface border border-slate-200/80 flex items-center justify-between text-xs">
                                 <div className="flex items-center gap-2">
                                   <span className={`w-2 h-2 rounded-full ${les.isCompleted ? 'bg-emerald-400' : 'bg-slate-600'}`} />
                                   <span className={les.isCompleted ? 'text-slate-700' : 'text-slate-500'}>
@@ -485,11 +485,11 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                       </div>
                       <h4 className="text-base font-bold text-slate-900">{sp.title}</h4>
                       <div className="grid grid-cols-2 gap-2 mt-4 text-xs">
-                        <div className="p-2.5 rounded-xl bg-white border border-slate-200">
+                        <div className="p-2.5 rounded-xl bg-surface border border-slate-200">
                           <span className="text-slate-500">{isArabic ? 'الهدف الأسبوعي' : 'Weekly Target'}</span>
                           <div className="text-sm font-bold text-slate-900 mt-0.5">{sp.weeklyTargetHours} {isArabic ? 'ساعة' : 'hours'}</div>
                         </div>
-                        <div className="p-2.5 rounded-xl bg-white border border-slate-200">
+                        <div className="p-2.5 rounded-xl bg-surface border border-slate-200">
                           <span className="text-slate-500">{isArabic ? 'المنجز فعلياً' : 'Completed'}</span>
                           <div className="text-sm font-bold text-emerald-700 mt-0.5">{sp.hoursCompleted} {isArabic ? 'ساعة' : 'hours'}</div>
                         </div>
