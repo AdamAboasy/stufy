@@ -80,7 +80,10 @@ const savedDraft = (): { step?: RegStep; d?: Partial<RegistrationDraft>; path?: 
 
 export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
   const saved = React.useMemo(savedDraft, []);
-  const [step, setStep] = useState<RegStep>(() => restoreStep(saved.step, saved.d, saved.path));
+  // أول رسم دايمًا من الخطوة الأولى، والاسترجاع بيحصل بعد كده قبل الرسم نفسه.
+  // السبب: رسم خطوة متأخرة من أول مرة بيخلي شجرة المكوّنات تتغيّر تحت React
+  // في نفس اللحظة، وده اللي بيطلع React #310 (hooks أكتر من الرسم اللي فات).
+  const [step, setStep] = useState<RegStep>(1);
   const [d, setD] = useState<RegistrationDraft>(() => ({ ...emptyDraft(), ...(saved.d || {}), password: '' }));
   const [path, setPath] = useState<PathDraft>(() => saved.path || {});
   const [error, setError] = useState<string | null>(null);
@@ -95,6 +98,16 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
   };
 
   useEffect(() => preloadCaptcha(), []);
+
+  // استرجاع الخطوة بعد أول تركيب: نفس عدد الـhooks في كل رسم، ومفيش وميض
+  // لأن useLayoutEffect بيشتغل قبل ما المتصفح يرسم.
+  const restored = React.useRef(false);
+  React.useLayoutEffect(() => {
+    if (restored.current) return;
+    restored.current = true;
+    const target = restoreStep(saved.step, saved.d, saved.path);
+    if (target !== 1) setStep(target);
+  }, [saved]);
 
   const set = (patch: Partial<RegistrationDraft>) => setD(prev => ({ ...prev, ...patch }));
   const Next = isArabic ? ArrowLeft : ArrowRight;
