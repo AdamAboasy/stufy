@@ -720,6 +720,13 @@
   {
    "book": "a|sec-3|balagha|any",
    "issue": "page 86 question 2 (فلان طويل النجاد) prints options al-karam / al-bukhl / al-shajaa while the answer key on page 210 gives tall stature, so the options and the key disagree. Recorded, not corrected by us.",
+   "severity": "medium",
+   "kind": "questionKeyMismatch"
+  },
+  {
+   "book": "*",
+   "kind": "questionKeyMismatch",
+   "issue": "a printed question whose printed options do not include the answer given in the book answer key. Different from a wrong answer: the question, its options and the key disagree with each other. Record it and leave it; the book is the authority and we do not invent a fourth option.",
    "severity": "medium"
   }
  ],
