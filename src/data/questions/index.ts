@@ -45,6 +45,7 @@ import b_sec_2_physics_ar from './b_sec-2_physics_ar.json';
 import b_sec_2_physics_en from './b_sec-2_physics_en.json';
 import b_sec_2_programming_ar from './b_sec-2_programming_ar.json';
 import b_sec_2_programming_en from './b_sec-2_programming_en.json';
+import b_sec_2_second_chinese_any from './b_sec-2_second-chinese_any.json';
 import b_sec_2_second_french_any from './b_sec-2_second-french_any.json';
 import g_prep_1_ict_ar from './g_prep-1_ict_ar.json';
 import g_prep_1_library_any from './g_prep-1_library_any.json';
@@ -87,11 +88,13 @@ import g_sec_2_physics_en from './g_sec-2_physics_en.json';
 import g_sec_2_psychology_ar from './g_sec-2_psychology_ar.json';
 import g_sec_3_arabic_ar from './g_sec-3_arabic_ar.json';
 import g_sec_3_biology_en from './g_sec-3_biology_en.json';
+import g_sec_3_biology_fr from './g_sec-3_biology_fr.json';
 import g_sec_3_chemistry_ar from './g_sec-3_chemistry_ar.json';
 import g_sec_3_ict_ar from './g_sec-3_ict_ar.json';
 import g_sec_3_ict_en from './g_sec-3_ict_en.json';
 import g_sec_3_math_applied_en from './g_sec-3_math-applied_en.json';
 import g_sec_3_math_applied_fr from './g_sec-3_math-applied_fr.json';
+import g_sec_3_national_ed_ar from './g_sec-3_national-ed_ar.json';
 import g_sec_3_physics_ar from './g_sec-3_physics_ar.json';
 import g_sec_3_psychology_ar from './g_sec-3_psychology_ar.json';
 import g_sec_3_second_english_any from './g_sec-3_second-english_any.json';
@@ -150,6 +153,7 @@ const BANKS: Record<string, QuestionBank> = {
   'b|sec-2|physics|en': b_sec_2_physics_en as QuestionBank,
   'b|sec-2|programming|ar': b_sec_2_programming_ar as QuestionBank,
   'b|sec-2|programming|en': b_sec_2_programming_en as QuestionBank,
+  'b|sec-2|second-chinese|any': b_sec_2_second_chinese_any as QuestionBank,
   'b|sec-2|second-french|any': b_sec_2_second_french_any as QuestionBank,
   'g|prep-1|ict|ar': g_prep_1_ict_ar as QuestionBank,
   'g|prep-1|library|any': g_prep_1_library_any as QuestionBank,
@@ -192,11 +196,13 @@ const BANKS: Record<string, QuestionBank> = {
   'g|sec-2|psychology|ar': g_sec_2_psychology_ar as QuestionBank,
   'g|sec-3|arabic|ar': g_sec_3_arabic_ar as QuestionBank,
   'g|sec-3|biology|en': g_sec_3_biology_en as QuestionBank,
+  'g|sec-3|biology|fr': g_sec_3_biology_fr as QuestionBank,
   'g|sec-3|chemistry|ar': g_sec_3_chemistry_ar as QuestionBank,
   'g|sec-3|ict|ar': g_sec_3_ict_ar as QuestionBank,
   'g|sec-3|ict|en': g_sec_3_ict_en as QuestionBank,
   'g|sec-3|math-applied|en': g_sec_3_math_applied_en as QuestionBank,
   'g|sec-3|math-applied|fr': g_sec_3_math_applied_fr as QuestionBank,
+  'g|sec-3|national-ed|ar': g_sec_3_national_ed_ar as QuestionBank,
   'g|sec-3|physics|ar': g_sec_3_physics_ar as QuestionBank,
   'g|sec-3|psychology|ar': g_sec_3_psychology_ar as QuestionBank,
   'g|sec-3|second-english|any': g_sec_3_second_english_any as QuestionBank,
