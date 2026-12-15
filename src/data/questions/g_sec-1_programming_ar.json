@@ -1270,6 +1270,90 @@
    "generated": true,
    "sourcePage": 84,
    "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|22#1",
+   "lessonId": "g|sec-1|programming|ar|22",
+   "format": "open",
+   "prompt": "ما هو حجم البيانات بالميغابايت لفيديو غير مضغوط مدته 10 ثوانٍ بمعدل 30 إطارًا في الثانية، حيث كل إطار صورة ثابتة ملونة كاملة 24 bit بدقة 500 × 200 بكسل؟ (1 KB = 1,000 B، 1 MB = 1,000 KB)",
+   "answer": "90 ميجابايت؛ 500 × 200 × 24 = 2,400,000 bit لكل إطار، × 30 × 10 = 720,000,000 bit، ÷ 8 = 90,000,000 Byte = 90,000 KB = 90 MB.",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|22#2",
+   "lessonId": "g|sec-1|programming|ar|22",
+   "format": "open",
+   "prompt": "تم تحويل الفيديو السابق إلى ملف مضغوط حجمه 30 MB. ما نسبة الضغط؟",
+   "answer": "3 : 1؛ 90 ÷ 30 = 3.",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|23#1",
+   "lessonId": "g|sec-1|programming|ar|23",
+   "format": "mcq",
+   "prompt": "اختر المثال الأكثر ملاءمة للتصور (visualization) كطريقة تستخدم في تصميم البيانات:",
+   "options": [
+    "تم إنشاء صور توضيحية لكل فصل دراسي لتوجيه الناس حول مبنى المدرسة",
+    "تم إنشاء صفحة ويب لتقديم المدرسة منظمة بقوائم لكل تسلسل هرمي",
+    "تم تجميع نتائج الاستبيان في جداول ورسوم بيانية",
+    "تم تقديم النص الذي يلخص مسائل متعددة في نقاط"
+   ],
+   "answer": "تم تجميع نتائج الاستبيان في جداول ورسوم بيانية",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|23#2",
+   "lessonId": "g|sec-1|programming|ar|23",
+   "format": "mcq",
+   "prompt": "أجهزة الكمبيوتر الحالية تستخدم على نطاق واسع ______ التي تسمح للمستخدمين بمعالجة معلومات معروضة بيانيًّا مثل الرموز باستخدام فأرة أو إصبعهم.",
+   "options": [
+    "واجهة سطر الأوامر (CUI)",
+    "واجهة المستخدم الرسومية (GUI)",
+    "واجهة المستخدم الصوتية (VUI)",
+    "واجهة المستخدم الطبيعية (NUI)"
+   ],
+   "answer": "واجهة المستخدم الرسومية (GUI)",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|23#3",
+   "lessonId": "g|sec-1|programming|ar|23",
+   "format": "mcq",
+   "prompt": "أجهزة الكمبيوتر المبكرة كانت تستخدم ______ التي كانت طريقة لنقل الأوامر بإدخال أحرف من لوحة مفاتيح.",
+   "options": [
+    "واجهة سطر الأوامر (CUI)",
+    "واجهة المستخدم الرسومية (GUI)",
+    "واجهة المستخدم الصوتية (VUI)",
+    "واجهة المستخدم الطبيعية (NUI)"
+   ],
+   "answer": "واجهة سطر الأوامر (CUI)",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-1|programming|ar|23#4",
+   "lessonId": "g|sec-1|programming|ar|23",
+   "format": "mcq",
+   "prompt": "ما المصطلح الذي يُطلق على تصميم يُنشأ بشكل مدروس مسبقًا للسماح لجميع الأفراد بغض النظر عن الجنسية أو الجنس أو العمر أو القدرة الجسدية باستخدامه بدون صعوبة؟",
+   "options": [
+    "قابلية الاستخدام",
+    "التصميم الشامل",
+    "واجهة المستخدم",
+    "المشير"
+   ],
+   "answer": "التصميم الشامل",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "printed"
   }
  ],
  "perLesson": [
@@ -1391,7 +1475,7 @@
   {
    "lessonId": "g|sec-1|programming|ar|23",
    "title": "شبكات الكمبيوتر",
-   "count": 0
+   "count": 4
   },
   {
    "lessonId": "g|sec-1|programming|ar|24",
