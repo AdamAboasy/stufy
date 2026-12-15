@@ -136,8 +136,12 @@ def build(key, authored_path):
     if not notes and os.path.exists(path):
         notes = pick_notes(json.load(open(path, encoding='utf-8')))
     bank = {'bookKey': key, 'generated': True, 'questions': questions,
+            # perLesson counts only the auto-markable questions (blank and mcq):
+            # the app's questionsForLesson filters out 'open' questions, so a count
+            # that included them would disagree with the bank it describes.
             'perLesson': [{'lessonId': lessons[n]['lessonId'], 'title': lessons[n]['title'],
-                           'count': len(buckets[n])} for n in range(len(ranges))],
+                           'count': sum(1 for q in buckets[n] if q['format'] in ('blank', 'mcq'))}
+                          for n in range(len(ranges))],
             'lessons': lessons}
     bank.update(notes)
     json.dump(bank, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

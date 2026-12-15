@@ -122,6 +122,10 @@ def check(path):
             problems.append('unsupported format %r: %s' % (fmt, qid))
     counted = {}
     for question in bank['questions']:
+        # نفس قاعدة التطبيق: questionsForLesson بيرجّع الأسئلة اللي بتتصحح آليًا
+        # بس، فالسؤال المقالي (open) ما بيتحسبش في perLesson.
+        if question.get('format') not in ('blank', 'mcq'):
+            continue
         counted[question['lessonId']] = counted.get(question['lessonId'], 0) + 1
     for row in bank['perLesson']:
         if row['count'] != counted.get(row['lessonId'], 0):
