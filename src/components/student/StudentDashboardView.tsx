@@ -417,7 +417,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                       <div key={`exam-${r.id}`} className="p-3 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-2">
                         <div className="min-w-0">
                           <div className="text-[11px] font-bold text-slate-900 truncate">{isArabic ? r.titleAr : r.title}</div>
-                          <div className="text-[10px] text-slate-500 font-mono">{r.startDate} → {r.targetDate}</div>
+                          <div className="text-[10px] text-slate-500 font-mono">{r.startDate} {isArabic ? '←' : '→'} {r.targetDate}</div>
                         </div>
                         <span className="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 shrink-0">{r.status}</span>
                       </div>
