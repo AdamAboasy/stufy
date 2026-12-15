@@ -404,6 +404,11 @@
    "book": "a|prep-3|fiqh-hanafi|any",
    "issue": "manifest lesson ranges stop before each lesson's exercise block, so exercise questions were attributed to the next lesson (13 of 20 lessons). Ranges corrected from the book pages.",
    "severity": "high"
+  },
+  {
+   "book": "a|sec-3|tawhid|any",
+   "issue": "manifest lesson ranges stop before the exercise block (1-2 pages short) on 7 lessons; bank ranges recorded. Three lessons run shorter than the manifest by 3-6 pages and still need the owner to confirm the pages.",
+   "severity": "medium"
   }
  ],
  "partFiles": {
@@ -548,6 +553,42 @@
      "title": "نماذج على الحجب",
      "from": 168,
      "to": 177
+    }
+   ]
+  },
+  {
+   "book": "a|sec-3|tawhid|any",
+   "reason": "نفس نمط prep-3 fiqh-hanafi: مدى المانيفست بيقف قبل بلوك التدريبات، والبنك شايله. سجلت بس الدروس اللي الفرق فيها 1-2 صفحة (بلوك تدريبات). الدروس اللي البنك فيها أقصر من المانيفست بفرق كبير (النفخ في الصور -3 · الآثار المترتبة -5 · الحوض -6) لسه محتاجة تأكيد صاحب البنك.",
+   "ranges": [
+    {
+     "title": "(١) الملائكة",
+     "from": 12,
+     "to": 20
+    },
+    {
+     "title": "(٦) سؤال القبر ونعيمه وعذابه",
+     "from": 44,
+     "to": 51
+    },
+    {
+     "title": "(٧) البعث والحساب",
+     "from": 52,
+     "to": 61
+    },
+    {
+     "title": "(٨) اليوم الآخر",
+     "from": 62,
+     "to": 72
+    },
+    {
+     "title": "(١٠) الحسنات والسيئات",
+     "from": 73,
+     "to": 81
+    },
+    {
+     "title": "(١٢) الذنوب كبائر وصغائر",
+     "from": 83,
+     "to": 89
     }
    ]
   }
