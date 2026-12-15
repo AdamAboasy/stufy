@@ -1,0 +1,114 @@
+import React, { useMemo, useState } from 'react';
+import { X, Check, AlertCircle, Sparkles } from 'lucide-react';
+import { gradeQuiz, questionsForLesson, type QuestionBank } from '../../lib/questions';
+
+interface Props {
+  isArabic: boolean;
+  bank: QuestionBank;
+  lessonId: string;
+  lessonTitle: string;
+  onClose: () => void;
+}
+
+/**
+ * اختبار قصير بعد ما الطالب يعلّم الدرس كمذاكرة.
+ *
+ * كل الأسئلة مولّدة من نص الدرس، وده مكتوب فوقها بالعربي الصريح،
+ * عشان الطالب ما يفتكرش إنها أسئلة الوزارة.
+ */
+export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTitle, onClose }) => {
+  const questions = useMemo(() => questionsForLesson(bank, lessonId), [bank, lessonId]);
+  const [answers, setAnswers] = useState<Record<string, string>>({});
+  const [result, setResult] = useState<ReturnType<typeof gradeQuiz> | null>(null);
+
+  const submit = () => setResult(gradeQuiz(questions, answers));
+  const answeredAll = questions.every(q => (answers[q.id] || '').trim().length > 0);
+
+  return (
+    <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-900/40 p-3" role="dialog" aria-modal="true">
+      <div className="w-full max-w-lg max-h-[92svh] overflow-y-auto rounded-2xl bg-surface-raised border border-line shadow-lg">
+        <div className="flex items-start justify-between gap-3 border-b border-line px-4 py-3">
+          <div>
+            <h2 className="text-sm font-black text-slate-900">{isArabic ? 'اختبر نفسك' : 'Check yourself'}</h2>
+            <p className="text-[11px] text-slate-500 mt-0.5">{lessonTitle}</p>
+          </div>
+          <button onClick={onClose} aria-label={isArabic ? 'إغلاق' : 'Close'} className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-lg text-slate-500 hover:text-slate-900">
+            <X className="w-4 h-4" aria-hidden="true" />
+          </button>
+        </div>
+
+        <div className="flex items-center gap-1.5 px-4 py-2 bg-amber-50 border-b border-amber-200 text-[11px] text-amber-800">
+          <Sparkles className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+          <span>{isArabic ? 'أسئلة مولّدة من نص الدرس، مش من الوزارة' : 'Questions generated from the lesson text, not from the Ministry'}</span>
+        </div>
+
+        <div className="px-4 py-3 space-y-4">
+          {questions.map((q, i) => {
+            const graded = result?.wrong.find(w => w.question.id === q.id);
+            const correct = result && !graded;
+            return (
+              <div key={q.id} className="space-y-2">
+                <p className="text-xs font-semibold text-slate-800 leading-relaxed">
+                  {i + 1}. {q.prompt}
+                </p>
+                {q.format === 'mcq' && q.options ? (
+                  <div className="grid grid-cols-1 gap-1.5">
+                    {q.options.map(opt => {
+                      const picked = answers[q.id] === opt;
+                      return (
+                        <button
+                          key={opt}
+                          onClick={() => !result && setAnswers(a => ({ ...a, [q.id]: opt }))}
+                          className={`text-start min-h-[44px] px-3 py-2 rounded-xl border text-xs ${picked ? 'border-brand-blue bg-blue-50 text-slate-900 font-bold' : 'border-line bg-surface text-slate-700'}`}
+                        >
+                          {opt}
+                        </button>
+                      );
+                    })}
+                  </div>
+                ) : (
+                  <input
+                    value={answers[q.id] || ''}
+                    onChange={e => setAnswers(a => ({ ...a, [q.id]: e.target.value }))}
+                    disabled={!!result}
+                    placeholder={isArabic ? 'اكتب الكلمة الناقصة' : 'Type the missing word'}
+                    className="w-full min-h-[44px] px-3 py-2 rounded-xl border border-line bg-surface text-xs text-slate-900"
+                  />
+                )}
+                {result && (
+                  <p className={`text-[11px] flex items-center gap-1.5 ${correct ? 'text-emerald-700' : 'text-rose-700'}`}>
+                    {correct ? <Check className="w-3.5 h-3.5" aria-hidden="true" /> : <AlertCircle className="w-3.5 h-3.5" aria-hidden="true" />}
+                    {correct
+                      ? (isArabic ? 'صح' : 'Correct')
+                      : (isArabic ? `الصح: ${q.answer}` : `Answer: ${q.answer}`)}
+                  </p>
+                )}
+              </div>
+            );
+          })}
+        </div>
+
+        <div className="sticky bottom-0 border-t border-line bg-surface-raised px-4 py-3">
+          {result ? (
+            <div className="flex items-center justify-between gap-3">
+              <span className="text-xs font-bold text-slate-800">
+                {isArabic ? `نتيجتك: ${result.correct} من ${result.total}` : `Score: ${result.correct} of ${result.total}`}
+              </span>
+              <button onClick={onClose} className="min-h-[44px] px-4 rounded-xl bg-brand-blue text-white text-xs font-bold">
+                {isArabic ? 'تمام' : 'Done'}
+              </button>
+            </div>
+          ) : (
+            <button
+              onClick={submit}
+              disabled={!answeredAll}
+              className="w-full min-h-[44px] rounded-xl bg-brand-blue text-white text-xs font-bold disabled:opacity-50"
+            >
+              {isArabic ? 'صحّح إجاباتي' : 'Check my answers'}
+            </button>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+};
