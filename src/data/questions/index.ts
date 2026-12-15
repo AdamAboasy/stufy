@@ -117,6 +117,7 @@ import g_sec_1_religion_islamic_any from './g_sec-1_religion-islamic_any.json';
 import g_sec_1_second_english_any from './g_sec-1_second-english_any.json';
 import g_sec_1_second_german_any from './g_sec-1_second-german_any.json';
 import g_sec_1_second_italian_any from './g_sec-1_second-italian_any.json';
+import g_sec_1_second_spanish_any from './g_sec-1_second-spanish_any.json';
 import g_sec_2_arabic_grammar_ar from './g_sec-2_arabic-grammar_ar.json';
 import g_sec_2_arabic_ar from './g_sec-2_arabic_ar.json';
 import g_sec_2_chemistry_ar from './g_sec-2_chemistry_ar.json';
@@ -284,6 +285,7 @@ const BANKS: Record<string, QuestionBank> = {
   'g|sec-1|second-english|any': g_sec_1_second_english_any as QuestionBank,
   'g|sec-1|second-german|any': g_sec_1_second_german_any as QuestionBank,
   'g|sec-1|second-italian|any': g_sec_1_second_italian_any as QuestionBank,
+  'g|sec-1|second-spanish|any': g_sec_1_second_spanish_any as QuestionBank,
   'g|sec-2|arabic-grammar|ar': g_sec_2_arabic_grammar_ar as QuestionBank,
   'g|sec-2|arabic|ar': g_sec_2_arabic_ar as QuestionBank,
   'g|sec-2|chemistry|ar': g_sec_2_chemistry_ar as QuestionBank,
