@@ -1,49 +1,341 @@
-# Curriculum → questions pipeline
+# Curriculum runbook: one book to one question bank
 
-State as of 15 Dec, on branch `feat/curriculum-questions`.
+This is written for an agent that has never seen this repository. Follow it in
+order and you will produce a bank file the app can load, without asking anyone
+anything. Every path is relative to the repository root.
 
-## What runs today
+Read this whole page before you start. It takes one book at a time; you take one
+book, and another worker takes another.
+
+## 0. What you are producing
+
+One JSON file in `src/data/questions/` holding objective questions generated
+from the text of one Ministry textbook, plus the registration of that file in
+`src/data/questions/index.ts`. Nothing else. No app code changes, no styling, no
+new dependencies.
+
+Four rules, non-negotiable, from the product owner:
+
+1. Every question is marked as generated, in the data (`"generated": true`) and
+   in the UI (the app reads that flag; you never write UI).
+2. Objective formats only: `blank` (fill in the blank) and `mcq` (multiple
+   choice). Never an essay or an open answer.
+3. A question must be answerable from the lesson's own text and nothing else. No
+   outside knowledge, no invented dates or numbers, no facts from a later lesson.
+4. Every question carries the printed page it came from, so an admin can find it.
+
+## 1. The book manifest
+
+`src/data/ministry/term1-2026-27.ts` exports `MINISTRY_TERM1`, an object keyed by
+book key. The key format is `<system>|<stage>|<subject>|<variant>`, for example:
+
+- `g|sec-3|statistics|ar` — general secondary, third year, statistics, Arabic
+- `g|sec-3|math-applied|en` — same book in the English-language stream
+- `a|sec-3|fiqh-hanafi|any` — Azhar secondary, third year, Hanafi fiqh
+
+Each value has exactly two fields:
+
+```json
+"g|sec-3|statistics|ar": {
+  "src": "https://.../Statistics_Arabic_Sec3.pdf",
+  "chapters": [
+    { "t": "الوحدة الأولى", "l": [["1-1 الارتباط", 4], ["2-1 الانحدار", 16, 27]] }
+  ]
+}
+```
+
+- `src` is the PDF URL. It may contain raw Arabic characters (every Azhar book
+  does).
+- `chapters[].t` is the chapter title, unused by the pipeline.
+- `chapters[].l` is the lesson list. Each entry is `[title, firstPrintedPage]`
+  or `[title, firstPrintedPage, lastPrintedPage]`. The third element is often
+  missing, and a few entries have `null` pages (a prerequisite or objectives
+  page); those produce no questions.
+- `firstPrintedPage` is the page number printed in the book, not the PDF page
+  index. See step 5.
+
+Never edit this file. Read it.
+
+## 2. Download a book
+
+```bash
+python3 scripts/curriculum/booklib.py probe "g|sec-3|statistics|ar"
+```
+
+That downloads to `.cache/pdfs/<bookKey>.pdf` if the file is not there and valid,
+then prints one JSON line with the book's category (step 3). The download rules
+are already in `booklib.fetch` and you should not re-implement them:
+
+- percent-encode the URL before the request:
+  `quote(url, safe=':/?&=#%+~')`. Without this, every Azhar book fails with
+  `'ascii' codec can't encode characters`.
+- 120 second timeout per attempt, 3 attempts, 3 second backoff.
+- validate the result: the file must start with `%PDF` and `pdfinfo` must report
+  a page count above zero. An empty body or an HTML error page is a failed
+  attempt, not a book. This is what makes an "image-only" verdict trustworthy.
+- if all three attempts fail, the book is `unmeasured`: name it in your report and
+  move on. Do not loop.
+
+One core, one download at a time: two workers sharing this machine should not run
+downloads simultaneously, they will just take turns.
+
+## 3. Does this book need OCR?
+
+```bash
+python3 scripts/curriculum/booklib.py probe "<bookKey>"
+```
+
+The verdict is one of:
+
+| category | meaning | what you do |
+| --- | --- | --- |
+| `text` | Arabic text layer, real words | go straight to step 6 |
+| `text-latin` | Latin-script text layer | go straight to step 6 |
+| `glyph-mangled` | a text layer exists but decodes to junk (no real words) | OCR (step 4) |
+| `image-only` | no text layer at all, the pages are scans | OCR (step 4) |
+| `unmeasured` | the download failed 3 times | report and skip |
+
+The exact test, so you can check it by hand if you doubt the verdict:
+
+1. `pdftotext -f 4 -l 12 book.pdf -` (nine pages, past the cover).
+2. If that returns fewer than 400 non-space characters, run `pdftotext book.pdf -`
+   over the whole file. Fewer than 400 characters again means `image-only`. The
+   400 floor exists because scans often carry page numbers and a heading in the
+   text layer, which is not text a student can learn from.
+3. Otherwise compute, over the sampled text: the share of characters that are
+   Arabic, the share of whitespace-separated tokens that are Arabic words of 3+
+   letters, and the same two numbers for Latin.
+4. Arabic share ≥ 0.15 and Arabic word share ≥ 0.35 → `text`.
+   Latin share ≥ 0.25 and Latin word share ≥ 0.35 → `text-latin`.
+   Either script share ≥ 0.15 but the word share fails → `glyph-mangled`.
+   Neither script reaches its share → `image-only`.
+
+`booklib.probe` implements exactly this. Trust it over a glance at the PDF.
+
+## 4. OCR a book (only for `glyph-mangled` and `image-only`)
+
+```bash
+python3 scripts/curriculum/booklib.py ocr "<bookKey>"            # whole book
+python3 scripts/curriculum/booklib.py ocr "<bookKey>" --pages 40-60
+```
+
+Settings, fixed, do not tune them:
+
+- `pdftoppm -r 300` — 300 dpi. 200 dpi is 2.25 s a page instead of 4.2 s and
+  visibly corrupts Arabic letter shapes. It is not an acceptable trade.
+- `tesseract -l ara` — the Arabic model. It must exist at `$TESSDATA_PREFIX/ara.traineddata`;
+  if the box does not have it, fetch it before you start OCR.
+- output: one text file per PDF page, `.cache/ocr/<bookKey>/pNNN.txt`, already
+  passed through the repair map. Pages are cached individually, so an interrupted
+  run resumes where it stopped and re-running is free.
+- budget about 4.2 seconds a page on one core. A 150-page book is roughly 11
+  minutes. Say so in your report rather than sitting silent for an hour.
+
+OCR is only for reading the book. When the book is OCR'd you build lesson text
+from the per-page files instead of `pdftotext` (step 6, option B).
+
+## 5. Printed page → PDF page offset
+
+The manifest gives printed page numbers; `pdftotext` and `pdftoppm` take PDF page
+indices. The difference is the front matter: covers, a contents page, sometimes a
+unit opener. It is +2 for the Arabic statistics book, +4 for applied mathematics
+in English, and it differs per book.
+
+`booklib.find_offset` finds it: take the first lesson's title from the manifest,
+keep its longest word of more than three letters, scan PDF pages 1 to 40, skip any
+page that contains the contents heading (`المحتويات`) and is short, and the first
+page after that which contains the word and has more than 500 characters gives
+`offset = pdfPage - printedPage`.
+
+It is reported by `probe` and by `extract`. If it comes back as `+0` for a book
+with front matter, check it by hand: print PDF page `printed + guess` and read the
+heading. Getting this wrong shifts every lesson by a page or two, which produces
+questions from the wrong text, so it is worth one look.
+
+## 6. Slice the book into lessons
+
+```bash
+python3 scripts/curriculum/booklib.py extract "<bookKey>"
+```
+
+This writes `.cache/lessons/<bookKey>/NN.txt`, one file per manifest lesson, where
+`NN` is the lesson's index in manifest order (00, 01, 02 …). Each file is the
+lesson's own text, repaired, with the printed page range printed in the summary:
 
 ```
-node scripts/build-lesson-content.mjs "g|sec-3|psychology|ar" /path/book.pdf --ocr
-node scripts/generate-questions.mjs src/data/lessons/g_sec-3_psychology_ar.json
+offset +2, 15 lessons, 203546 chars
+  00 p4-15  20816ch 1 - 1 Correlation
+  01 p16-27 17025ch 1 - 2 Regression
 ```
 
-1. `build-lesson-content` reads the Ministry index for the book from
-   `src/data/ministry/term1-2026-27.ts`, works out the printed-page → PDF-page
-   offset by matching lesson titles (it found +5 for the psychology book), and
-   writes each lesson's text to `src/data/lessons/<book>.json`.
-   `--ocr` renders each page and reads it with tesseract (`ara`), which fixes the
-   lam-alef damage pdftotext leaves (`العلاقة` → `العالقة`). It is ~4 s a page.
-2. `generate-questions` turns each lesson's own sentences into objective items:
-   the sentence with one word removed, that word as the answer. Two formats,
-   fill-in-the-blank and multiple choice, both auto-markable, both marked
-   `generated: true` with the source page.
+Rules it applies, and the reasons:
 
-## What exists in the app
+- A lesson runs from its printed page to the page before the next lesson starts.
+  The manifest usually lists only the first page, so without this every lesson
+  would be one page long.
+- The range is capped at 14 pages so one bad manifest entry cannot swallow a
+  chapter.
+- Entries with `null` pages get an empty file. Those are objectives and
+  prerequisite pages; they get no questions and you say so in your report.
+- Lesson text is passed through the repair map (step 7) before it is written.
 
-- `src/lib/questions.ts` — grading, validation, per-lesson selection (tested).
-- `src/components/student/LessonQuiz.tsx` — the student quiz.
-- `src/components/admin/QuestionsReview.tsx` — admin review, two-tap bulk delete.
-- `firestore.rules` — `question_hidden/{id}`: read for signed-in, write for admin.
+For an OCR'd book, build the lesson text from `.cache/ocr/<bookKey>/pNNN.txt`
+using the same printed ranges shifted by the offset. Concatenate the pages of the
+range in order; do not re-run tesseract per lesson.
 
-## What is missing
+Read each lesson file before you write questions for it. Do not write questions
+from a summary of the book or from what you know about the subject.
 
-1. **Wiring.** No screen opens the quiz yet and no admin tab renders the review.
-2. **Session → lesson mapping.** `StudySession` carries `titleAr`, `pageFrom`,
-   `pageTo`, `chapterTitleAr`, but no lesson id and no book key. To open a quiz
-   from a session we need to resolve (student's book, page range) → lesson id.
-   The cheapest honest fix: write the lesson metadata (id, title, printed page
-   range) into the bank file, then match a session by page overlap.
-3. **Scale.** 216 books, 3,556 lessons. Most general and Azhar books are
-   image-only scans, so they need the OCR path: ~100 hours of machine time for
-   the whole set. The psychology bank (166 questions) is a build target, not
-   student-ready, because it was generated before the OCR pass.
+## 7. The text repair map
 
-## Order of work
+`scripts/curriculum/ar_text.py`. Two functions:
 
-1. Wire the quiz to a session (needs item 2 above).
-2. Wire the admin review behind the admin role.
-3. Re-generate psychology with `--ocr`, spot-check 30 questions by eye.
-4. Then the stage order the user asked for: third secondary across systems,
-   second secondary, third prep, then the rest.
+- `clean(text)` — NFKC, drops presentation-form codepoints, tatweel, bidi marks
+  and unmapped glyph runs, collapses runs of spaces.
+- `fix(text)` — repairs the words the extraction reverses. Both `pdftotext` and
+  tesseract turn `لا` into `ال` inside a word, so `العلاقة` comes back as
+  `العالقة`, `الذى` for `الذي`, `خالل` for `خلال`, `مالحظاتك` for `ملاحظاتك`.
+  The list of repaired words is `WORDS` in that file.
+- `repair(text)` — `fix(clean(text))`, which is what the pipeline calls.
+
+Applied already by `extract`, `ocr` and `build_bank`. Apply it to anything you
+write by hand into a question too, and if you meet a damaged word that is not in
+`WORDS`, add it there (word in, corrected word out) rather than fixing one
+question by hand.
+
+This is not cosmetic: a question that says `العالقة` where the book says
+`العلاقة` reads as broken Arabic to a student, and a machine-written question with
+a spelling defect loses the student's trust in the whole feature.
+
+## 8. The question bank schema
+
+Written by `scripts/curriculum/build_bank.py`. Shape:
+
+```json
+{
+ "bookKey": "g|sec-3|statistics|ar",
+ "generated": true,
+ "questions": [
+  {
+   "id": "g|sec-3|statistics|ar|0#1",
+   "lessonId": "g|sec-3|statistics|ar|0",
+   "format": "blank",
+   "prompt": "الارتباط طريقة إحصائية يمكن من خلالها تحديد ______ ونوع العلاقة بين متغيرين.",
+   "answer": "درجة",
+   "generated": true,
+   "sourcePage": 4
+  },
+  {
+   "id": "g|sec-3|statistics|ar|0#2",
+   "lessonId": "g|sec-3|statistics|ar|0",
+   "format": "mcq",
+   "prompt": "ينعدم الارتباط عندما يكون معامل الارتباط يساوي:",
+   "options": ["صفر", "1", "-1", "0.5"],
+   "answer": "صفر",
+   "generated": true,
+   "sourcePage": 6
+  }
+ ],
+ "perLesson": [
+  {"lessonId": "g|sec-3|statistics|ar|0", "title": "1-1 الارتباط", "count": 12}
+ ],
+ "lessons": [
+  {"lessonId": "g|sec-3|statistics|ar|0", "title": "1-1 الارتباط", "printedPage": 4, "pageTo": 15}
+ ]
+}
+```
+
+You do not write this file by hand. You write the authored list (step 9) and the
+builder produces this.
+
+Hard requirements the app enforces (`src/lib/questions.ts`, `validateBank`):
+
+- `generated` is `true` on the bank and on every question.
+- every question has a non-empty `answer`.
+- `mcq` has at least two `options` and the answer is one of them (compared after
+  stripping punctuation, so `-0.8` and `0.8-` are the same; do not rely on that).
+- `blank` prompts contain the gap as six underscores: `______`.
+- `format` is `blank` or `mcq`. Nothing else is auto-marked.
+
+## 9. Author the questions
+
+Write one JSON list to a path of your choosing, for example
+`.cache/authored/<bookKey>.json`:
+
+```json
+[
+ {"lesson": 0, "format": "blank", "prompt": "...______...", "answer": "...", "sourcePage": 4},
+ {"lesson": 0, "format": "mcq", "prompt": "...", "options": ["a","b","c"], "answer": "a", "sourcePage": 6}
+]
+```
+
+- `lesson` is the index from the extract summary, not the page.
+- `sourcePage` is the printed page the fact is on. If you are unsure, use the
+  lesson's first printed page rather than inventing a number.
+- Aim for 5 to 9 questions per lesson that has real content. One per fact, not one
+  per sentence.
+- A question must be answerable from the lesson text alone. If a fact needs
+  knowledge from another lesson or from general knowledge, drop it.
+- Numbers in worked examples are good questions when the lesson states the answer
+  in its own solution ("in the example, the reaction at A equals …"). Do not ask
+  the student to compute something the book never computes.
+- Write the question in the book's own language: Arabic book, Arabic questions;
+  English book, English questions.
+- Do not duplicate the same fact in both formats to inflate the count. A `blank`
+  and an `mcq` asking the same sentence is padding; the app shows both.
+
+## 10. Gates: what a book must pass before it counts
+
+Run all of these and paste the output into your report:
+
+```bash
+python3 scripts/curriculum/build_bank.py "<bookKey>" .cache/authored/<bookKey>.json
+python3 scripts/curriculum/register_banks.py
+npx tsc --noEmit
+npm test
+```
+
+- `build_bank.py` refuses to write a bank that breaks any schema rule above.
+- `tsc --noEmit` must print nothing.
+- `npm test` must end with `# fail 0` (it is `node --test tests/*.test.ts`; the
+  suite is green on `main`, so a failure is yours).
+- No empty lesson you cannot explain: a lesson with no questions is allowed only
+  when it is an objectives, prerequisite or exercise-only page, and you must name
+  it in your report.
+- No thin lessons: a lesson whose extracted text is under about 80 characters has
+  nothing to ask about. If a real content lesson comes back thin, your offset or
+  your OCR is wrong. Fix it, do not generate around it.
+- Read your own questions once, after the builder has written the bank, looking
+  only at the prompts and answers. A question that is not a question, or an answer
+  that is a fragment of a sentence, means stop on that book and say so. Twenty
+  books that are genuinely right beat forty with junk in them.
+
+## 11. Naming, so two workers never collide
+
+- The bank file is `src/data/questions/` + the book key with `|` replaced by `_` +
+  `.json`. `g|sec-3|statistics|ar` becomes `g_sec-3_statistics_ar.json`. The
+  builder does this for you and refuses nothing else, so one worker per book key
+  means one file per worker.
+- `src/data/questions/index.ts` is shared. Never edit it by hand: run
+  `python3 scripts/curriculum/register_banks.py`, which rebuilds it from the files
+  on disk in sorted order. Two workers who both run it end up with the same file,
+  so the only conflict is a trivial one you resolve by running it again.
+- `.cache/` is per book and git-ignored. Never commit it.
+- Do not touch another worker's book, and do not reformat a bank you did not
+  build.
+
+## 12. Report back
+
+One message per book, with: book key and its title in English, lessons in the
+book, lessons carrying questions (and the empty ones named), question count, the
+gates' results, and anything you had to decide. Then take the next book.
+
+## Appendix: where the first four banks came from
+
+| book | lessons | questions | notes |
+| --- | --- | --- | --- |
+| `g|sec-3|psychology|ar` | 30 | 166 | first book, text layer |
+| `g|sec-3|statistics|ar` | 15 | 101 | text layer, offset +2 |
+| `g|sec-3|ict|ar` | 7 | 30 | text layer, offset +1 |
+| `g|sec-3|math-applied|en` | 14 | 69 | text layer, offset +4, two prerequisite pages empty |
+| `g|sec-3|statistics|en` | 15 | 66 | English variant of the Arabic statistics book |

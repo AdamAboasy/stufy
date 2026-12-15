@@ -1,0 +1,232 @@
+"""Fetch, probe, slice and OCR one Ministry book. See docs/curriculum-pipeline.md.
+
+Usage:
+  python3 scripts/curriculum/booklib.py probe   "<bookKey>"
+  python3 scripts/curriculum/booklib.py extract "<bookKey>"
+  python3 scripts/curriculum/booklib.py ocr     "<bookKey>" [--pages 1-40]
+
+Cache layout (git-ignored):
+  .cache/pdfs/<bookKey>.pdf        the downloaded book
+  .cache/lessons/<bookKey>/NN.txt  one text file per lesson, repaired
+  .cache/ocr/<bookKey>/pNNN.txt    one file per OCR'd PDF page
+"""
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+import urllib.request
+from urllib.parse import quote
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+MANIFEST = os.path.join(ROOT, 'src', 'data', 'ministry', 'term1-2026-27.ts')
+CACHE = os.path.join(ROOT, '.cache')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from ar_text import repair  # noqa: E402
+
+TIMEOUT = 120      # seconds per download attempt
+ATTEMPTS = 3
+BACKOFF = 3        # seconds between attempts
+OCR_DPI = 300
+OCR_LANG = 'ara'
+MIN_TEXT_CHARS = 400   # below this a "text layer" is really just headings
+
+
+def manifest():
+    src = open(MANIFEST, encoding='utf-8').read()
+    start = src.index('{', src.index('MINISTRY_TERM1'))
+    depth = 0
+    for i in range(start, len(src)):
+        if src[i] == '{':
+            depth += 1
+        elif src[i] == '}':
+            depth -= 1
+            if depth == 0:
+                return json.loads(src[start:i + 1])
+    raise RuntimeError('could not parse MINISTRY_TERM1')
+
+
+def book(key):
+    books = manifest()
+    if key not in books:
+        raise SystemExit('unknown book key: %s' % key)
+    return books[key]
+
+
+def pdf_path(key):
+    safe = re.sub(r'[^A-Za-z0-9._-]', '_', key)
+    return os.path.join(CACHE, 'pdfs', safe + '.pdf')
+
+
+def fetch(key):
+    """Download the book once. Azhar URLs contain raw Arabic: percent-encode."""
+    path = pdf_path(key)
+    if os.path.exists(path) and open(path, 'rb').read(4) == b'%PDF':
+        return path
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    url = quote(book(key)['src'], safe=':/?&=#%+~')
+    last = None
+    for attempt in range(ATTEMPTS):
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as r, open(path, 'wb') as f:
+                f.write(r.read())
+            if open(path, 'rb').read(4) != b'%PDF':
+                raise RuntimeError('not a pdf (%d bytes)' % os.path.getsize(path))
+            return path
+        except Exception as exc:                      # noqa: BLE001
+            last = exc
+            time.sleep(BACKOFF)
+    raise SystemExit('download failed after %d attempts: %s (%s)' % (ATTEMPTS, key, last))
+
+
+def pdf_pages(path):
+    info = subprocess.run(['pdfinfo', path], capture_output=True, text=True).stdout
+    m = re.search(r'^Pages:\s+(\d+)', info, re.M)
+    return int(m.group(1)) if m else 0
+
+
+def page_text(path, first, last):
+    return subprocess.run(['pdftotext', '-f', str(first), '-l', str(last), path, '-'],
+                          capture_output=True, text=True).stdout
+
+
+def probe(key):
+    """Classify the book. Returns dict with cat, pages, chars, offset."""
+    path = fetch(key)
+    pages = pdf_pages(path)
+    sample = page_text(path, 4, min(12, pages or 12))
+    chars = len(sample.strip())
+    if chars < MIN_TEXT_CHARS:
+        whole = page_text(path, 1, pages or 1)
+        chars = len(whole.strip())
+        if chars < MIN_TEXT_CHARS:
+            return {'cat': 'image-only', 'pages': pages, 'chars': chars, 'offset': 0}
+        sample = whole
+    arabic = len(re.findall(r'[\u0600-\u06FF]', sample))
+    latin = len(re.findall(r'[A-Za-z\u00C0-\u024F]', sample))
+    total = len([c for c in sample if not c.isspace()]) or 1
+    words = re.findall(r'[\u0600-\u06FF]{3,}', sample)
+    toks = re.findall(r'\S+', sample) or ['']
+    latin_words = re.findall(r'[A-Za-z\u00C0-\u024F]{3,}', sample)
+    ar_ratio, ar_word = arabic / total, len(words) / len(toks)
+    lat_ratio, lat_word = latin / total, len(latin_words) / len(toks)
+    if ar_ratio >= 0.15 and ar_word >= 0.35:
+        cat = 'text'
+    elif lat_ratio >= 0.25 and lat_word >= 0.35:
+        cat = 'text-latin'
+    elif ar_ratio >= 0.15 or lat_ratio >= 0.25:
+        cat = 'glyph-mangled'      # has a text layer, but it decodes to junk -> OCR
+    else:
+        cat = 'image-only'         # scanned pages, no text layer -> OCR
+    return {'cat': cat, 'pages': pages, 'chars': chars, 'offset': find_offset(key, path)}
+
+
+def find_offset(key, path=None):
+    """printed page -> PDF page offset, found by locating the first lesson title."""
+    path = path or fetch(key)
+    lessons = lesson_ranges(key)
+    if not lessons or not lessons[0][1]:
+        return 0
+    title, printed = lessons[0][0], lessons[0][1]
+    words = [w for w in re.findall(r'[^\W\d_]+', title) if len(w) > 3]
+    if not words:
+        return 0
+    core = max(words, key=len)
+    for page in range(1, 41):
+        text = repair(page_text(path, page, page))
+        if 'المحتويات' in text and len(text) < 2500:
+            continue                      # skip the table of contents
+        if core in text and len(text) > 500:
+            return page - printed
+    return 0
+
+
+def lesson_ranges(key):
+    """[[title, firstPrintedPage, lastPrintedPage], ...] from the manifest.
+
+    A lesson runs from its own page to the page before the next lesson starts,
+    capped at 14 pages so one bad manifest entry cannot swallow a chapter.
+    """
+    out = []
+    for chapter in book(key)['chapters']:
+        for entry in chapter['l']:
+            first = entry[1] if isinstance(entry[1], int) else 0
+            last = entry[2] if len(entry) > 2 and isinstance(entry[2], int) else first
+            out.append([entry[0], first, last])
+    for n in range(len(out)):
+        nxt = out[n + 1][1] if n + 1 < len(out) else 0
+        if out[n][1] and nxt:
+            out[n][2] = max(out[n][2] or out[n][1], nxt - 1)
+    return out
+
+
+def extract(key):
+    """Write one repaired text file per lesson, plus a summary. Returns the summary."""
+    path = fetch(key)
+    offset = find_offset(key, path)
+    outdir = os.path.join(CACHE, 'lessons', re.sub(r'[^A-Za-z0-9._-]', '_', key))
+    os.makedirs(outdir, exist_ok=True)
+    rows = []
+    for n, (title, first, last) in enumerate(lesson_ranges(key)):
+        if not first:
+            open(os.path.join(outdir, '%02d.txt' % n), 'w', encoding='utf-8').write('')
+            rows.append({'n': n, 'title': title, 'from': 0, 'to': 0, 'chars': 0})
+            continue
+        raw = page_text(path, first + offset, last + offset)
+        text = repair(raw)
+        open(os.path.join(outdir, '%02d.txt' % n), 'w', encoding='utf-8').write(text)
+        rows.append({'n': n, 'title': title, 'from': first, 'to': last, 'chars': len(text)})
+    return {'bookKey': key, 'offset': offset, 'pdf': path, 'dir': outdir, 'lessons': rows}
+
+
+def ocr(key, pages=None):
+    """OCR pages into .cache/ocr/<bookKey>/pNNN.txt. One page at a time, cached."""
+    path = fetch(key)
+    outdir = os.path.join(CACHE, 'ocr', re.sub(r'[^A-Za-z0-9._-]', '_', key))
+    os.makedirs(outdir, exist_ok=True)
+    total = pdf_pages(path)
+    wanted = range(1, total + 1) if not pages else pages
+    done = 0
+    for page in wanted:
+        target = os.path.join(outdir, 'p%03d.txt' % page)
+        if os.path.exists(target):
+            continue
+        png = os.path.join(outdir, 'p%03d.png' % page)
+        subprocess.run(['pdftoppm', '-r', str(OCR_DPI), '-f', str(page), '-l', str(page),
+                        '-png', '-singlefile', path, png[:-4]], check=True)
+        text = subprocess.run(['tesseract', png, '-', '-l', OCR_LANG],
+                              capture_output=True, text=True).stdout
+        open(target, 'w', encoding='utf-8').write(repair(text))
+        os.remove(png)
+        done += 1
+    return {'ocr_dir': outdir, 'pages': total, 'newly_done': done}
+
+
+def main(argv):
+    if len(argv) < 3:
+        raise SystemExit(__doc__)
+    command, key = argv[1], argv[2]
+    if command == 'probe':
+        print(json.dumps(probe(key), ensure_ascii=False))
+    elif command == 'extract':
+        summary = extract(key)
+        print('offset %+d, %d lessons, %d chars' %
+              (summary['offset'], len(summary['lessons']),
+               sum(r['chars'] for r in summary['lessons'])))
+        for row in summary['lessons']:
+            print('  %02d p%s-%s %6dch %s' % (row['n'], row['from'], row['to'], row['chars'], row['title'][:60]))
+    elif command == 'ocr':
+        pages = None
+        if '--pages' in argv:
+            span = argv[argv.index('--pages') + 1]
+            lo, _, hi = span.partition('-')
+            pages = range(int(lo), int(hi or lo) + 1)
+        print(json.dumps(ocr(key, pages), ensure_ascii=False))
+    else:
+        raise SystemExit(__doc__)
+
+
+if __name__ == '__main__':
+    main(sys.argv)
