@@ -148,7 +148,7 @@ export const Logo: React.FC<LogoProps> = ({
                 dir="ltr"
                 className="font-black text-lg tracking-tight text-slate-900"
               >
-                Smart Study Planner
+                SSP
               </span>
             </div>
             <div className="flex items-center gap-1.5 mt-0.5">
@@ -179,7 +179,7 @@ export const Logo: React.FC<LogoProps> = ({
                 dir="ltr"
                 className="font-black text-lg tracking-tight text-slate-900"
               >
-                Smart Study Planner
+                SSP
               </span>
             </div>
             <div className="flex items-center gap-1.5 mt-0.5">
@@ -204,9 +204,8 @@ export const Logo: React.FC<LogoProps> = ({
         {showText && (
           <>
             <h1 className="text-2xl font-black tracking-tight text-slate-900 flex items-center justify-center gap-2">
-              {/* اسم لاتيني جوّه صفحة عربية: لازم عنصر واحد باتجاه ltr،
-                  وإلا الكلمتين بيتقلبوا (Planner Smart Study) */}
-              <span dir="ltr">Smart Study Planner</span>
+              {/* اسم المنتج عنصر واحد باتجاه ltr، عشان مايتقلبش لو رجع كلمتين */}
+              <span dir="ltr">SSP</span>
             </h1>
             <p className="text-sm font-semibold text-slate-600 mt-1">
               {isArabic ? 'مخطط الدراسة والامتحانات الذكي' : 'Intelligent Academic Study & Revision System'}
@@ -231,7 +230,7 @@ export const Logo: React.FC<LogoProps> = ({
             dir="ltr"
             className="font-black text-[13px] sm:text-lg tracking-tight text-slate-900 leading-none whitespace-nowrap"
           >
-            Smart Study Planner
+            SSP
           </span>
           <p className="text-[10px] sm:text-[11px] font-semibold text-slate-600 mt-1 leading-none whitespace-nowrap">
             {isArabic ? 'مخطط الدراسة الذكي' : 'AI Academic Planner'}
