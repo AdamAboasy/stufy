@@ -10,6 +10,7 @@ import a_sec_3_hadith_any from './a_sec-3_hadith_any.json';
 import a_sec_3_tarikh_adab_any from './a_sec-3_tarikh-adab_any.json';
 import a_sec_3_tawhid_any from './a_sec-3_tawhid_any.json';
 import b_sec_2_arabic_any from './b_sec-2_arabic_any.json';
+import b_sec_2_chemistry_ar from './b_sec-2_chemistry_ar.json';
 import b_sec_2_english_any from './b_sec-2_english_any.json';
 import b_sec_2_math_ar from './b_sec-2_math_ar.json';
 import b_sec_2_math_en from './b_sec-2_math_en.json';
@@ -46,6 +47,7 @@ const BANKS: Record<string, QuestionBank> = {
   'a|sec-3|tarikh-adab|any': a_sec_3_tarikh_adab_any as QuestionBank,
   'a|sec-3|tawhid|any': a_sec_3_tawhid_any as QuestionBank,
   'b|sec-2|arabic|any': b_sec_2_arabic_any as QuestionBank,
+  'b|sec-2|chemistry|ar': b_sec_2_chemistry_ar as QuestionBank,
   'b|sec-2|english|any': b_sec_2_english_any as QuestionBank,
   'b|sec-2|math|ar': b_sec_2_math_ar as QuestionBank,
   'b|sec-2|math|en': b_sec_2_math_en as QuestionBank,
