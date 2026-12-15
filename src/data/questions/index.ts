@@ -1,5 +1,6 @@
 import type { QuestionBank } from '../../lib/questions';
 import a_sec_3_balagha_any from './a_sec-3_balagha_any.json';
+import a_sec_3_hadith_any from './a_sec-3_hadith_any.json';
 import a_sec_3_tarikh_adab_any from './a_sec-3_tarikh-adab_any.json';
 import b_sec_2_arabic_any from './b_sec-2_arabic_any.json';
 import b_sec_2_english_any from './b_sec-2_english_any.json';
@@ -23,6 +24,7 @@ import g_sec_3_statistics_fr from './g_sec-3_statistics_fr.json';
  */
 const BANKS: Record<string, QuestionBank> = {
   'a|sec-3|balagha|any': a_sec_3_balagha_any as QuestionBank,
+  'a|sec-3|hadith|any': a_sec_3_hadith_any as QuestionBank,
   'a|sec-3|tarikh-adab|any': a_sec_3_tarikh_adab_any as QuestionBank,
   'b|sec-2|arabic|any': b_sec_2_arabic_any as QuestionBank,
   'b|sec-2|english|any': b_sec_2_english_any as QuestionBank,
