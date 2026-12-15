@@ -16,7 +16,22 @@
     <meta name="description" content="SSP (Smart Study Planner) - Intelligent Academic Management & Student Monitoring System" />
   </head>
   <body class="bg-white text-slate-900 antialiased font-sans selection:bg-brand-blue selection:text-white transition-colors duration-200">
-    <div id="root"></div>
+    <!-- شاشة البداية بترسم من غير ما تستنى حزمة الجافاسكريبت: الشل والعنوان
+         وكارت الانتظار. React بيستبدلها أول ما يشتغل، فالطالب بيشوف حاجة
+         مفيدة في أول ٤٠٠ مللي بدل شاشة بيضا. -->
+    <div id="root">
+      <div id="boot" style="min-height:100vh;background:#fff;color:#0f172a;font-family:Cairo,system-ui,-apple-system,'Segoe UI',sans-serif;display:flex;flex-direction:column">
+        <div style="border-bottom:1px solid #e2e8f0;background:#f8fafc;padding:10px 14px;display:flex;align-items:center;gap:10px">
+          <span style="display:inline-flex;width:32px;height:32px;border-radius:10px;background:#2563eb"></span>
+          <span style="font-weight:800;font-size:15px">Smart Study Planner</span>
+        </div>
+        <div style="flex:1;display:flex;align-items:center;justify-content:center;padding:24px">
+          <div style="text-align:center">
+            <p style="font-size:14px;color:#475569;margin:0">جاري التحقق من الجلسة…</p>
+          </div>
+        </div>
+      </div>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

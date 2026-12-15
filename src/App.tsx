@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef, lazy } from 'react';
+import React, { useState, useEffect, useRef, lazy, Suspense } from 'react';
 import { Student, AuditLog, ViewTab, UserRole, GeneratedActivationCode, SubscriptionPlan, Gender, GeneratedPlan, StudyProfile, AcademicPath } from './types';
 import { findAcademicStage } from './data/academicStages';
 import { Logo } from './components/brand/Logo';
@@ -12,7 +12,11 @@ const PasswordResetModal = lazy(() => import('./components/admin/PasswordResetMo
 const AuditLogViewer = lazy(() => import('./components/admin/AuditLogViewer').then(m => ({ default: m.AuditLogViewer })));
 const StudentSupportMode = lazy(() => import('./components/admin/StudentSupportMode').then(m => ({ default: m.StudentSupportMode })));
 import { ActivationCodePage } from './components/student/ActivationCodePage';
-import { StudentDashboardView } from './components/student/StudentDashboardView';
+// لوحة الطالب بتحمّل محرك الخطة و٢١٦ كتاب منهج، فمش من حقها تكون في نفس
+// الملف اللي بيرسم شاشة الدخول. بتتحمّل بعد ما الطالب يدخل بس.
+const StudentDashboardView = lazy(() =>
+  import('./components/student/StudentDashboardView').then(m => ({ default: m.StudentDashboardView }))
+);
 import { LoginPage } from './components/auth/LoginPage';
 import {
   subscribeStudents,
@@ -1324,7 +1328,17 @@ export const App: React.FC = () => {
 
   // BOOTSTRAP GATE: بنستنى Firebase Auth يرجّع الجلسة قبل ما نقرر نعرض الدخول
   // (من غير كده الأدمن المسجّل كان هيشوف شاشة الدخول لكل تحميل)
-  if (!authReady) {
+  // شاشة الدخول مش مستنية التحقق من الجلسة: الزائر الجديد بيشوف الفورم فوراً،
+  // والتحقق بيكمّل في الخلفية. اللي داخل قبل كده بيفضل على السبينر لحد ما جلسته تتأكد.
+  const hasStoredSession = (() => {
+    try {
+      return !!localStorage.getItem('ssp_student_id');
+    } catch {
+      return false;
+    }
+  })();
+
+  if (!authReady && hasStoredSession) {
     return (
       <div className="min-h-screen bg-white text-slate-700 flex flex-col items-center justify-center gap-4">
         <Logo variant="main" size="md" isArabic={isArabic} />
@@ -1441,6 +1455,7 @@ export const App: React.FC = () => {
       );
     }
     return (
+      <Suspense fallback={<div className="min-h-screen bg-white" aria-busy="true" />}>
       <StudentDashboardView
         student={activeStudentObj}
         isArabic={isArabic}
@@ -1467,6 +1482,7 @@ export const App: React.FC = () => {
         onSaveSetup={handleSaveSetup}
         onSavePlan={handleSaveGeneratedPlan}
       />
+      </Suspense>
     );
   }
 
