@@ -691,6 +691,11 @@
    "book": "*",
    "issue": "structural manifest entries (unit dividers, Review, Assessment, Glossario, Soluzioni, Quaderno, audio index) were being counted as empty lessons. Dropped by title via dropLessons; none of them carried a question.",
    "severity": "medium"
+  },
+  {
+   "book": "*",
+   "issue": "builderInventedLessons: bank files carry lesson entries that are not in the official book manifest (Review, Assessment, Glossario, Soluzioni, Quaderno, Unit, Module). Removed the zero-question ones from the bank files; ones that carry questions were left untouched. Books: b|sec-2|accounting|en(10); b|sec-2|business-admin|fr(1); b|sec-2|physics|en(5); b|sec-2|second-english|any(13); g|prep-3|math|en(1); g|sec-1|second-italian|any(3)",
+   "severity": "medium"
   }
  ],
  "partFiles": {
