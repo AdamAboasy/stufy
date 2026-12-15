@@ -1,0 +1,72 @@
+#!/usr/bin/env python3
+"""تطبيق تصحيحات المانيفست على بيانات MINISTRY_TERM1.
+
+البيانات دي ملف مولَّد، فأي تصحيح يدوي بيتمسح مع أول build. التصحيحات كلها
+بتتكتب في src/data/ministry/overrides.json وبتتطبّق هنا بعد التوليد.
+
+الاستخدام المستقل (بيصلّح الملف المولَّد الموجود):
+    python3 scripts/apply-ministry-overrides.py
+"""
+import json, re, os
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OVERRIDES = os.path.join(ROOT, 'src', 'data', 'ministry', 'overrides.json')
+
+
+def load(path=OVERRIDES):
+    with open(path, encoding='utf-8') as f:
+        return json.load(f)
+
+
+def apply(out, rules=None):
+    """بيعدّل `out` في مكانه. بيرجّع إحصائية بالتعديلات اللي اتعملت."""
+    rules = rules if rules is not None else load()
+    stats = {'dropped': 0, 'renamed': 0, 'paged': 0, 'emptyChapters': 0}
+
+    def lessons(book):
+        rec = out.get(book)
+        if not rec:
+            return
+        for ch in rec['chapters']:
+            for row in ch['l']:
+                yield ch, row
+
+    for rule in rules.get('dropLessons', []):
+        rec = out.get(rule['book'])
+        if not rec:
+            continue
+        for ch in rec['chapters']:
+            keep = [row for row in ch['l'] if (row[0] or '').strip() != rule['title'].strip()]
+            stats['dropped'] += len(ch['l']) - len(keep)
+            ch['l'] = keep
+
+    for rule in rules.get('dropTitles', []):
+        rec = out.get(rule['book'])
+        if not rec:
+            continue
+        rx = re.compile(rule['regex'], re.I)
+        for ch in rec['chapters']:
+            keep = [row for row in ch['l'] if not rx.search((row[0] or '').strip())]
+            stats['dropped'] += len(ch['l']) - len(keep)
+            ch['l'] = keep
+
+    for rule in rules.get('renameLessons', []):
+        for ch, row in lessons(rule['book']):
+            if (row[0] or '').strip() == rule['from'].strip():
+                row[0] = rule['to']
+                stats['renamed'] += 1
+
+    for rule in rules.get('pageFixes', []):
+        for ch, row in lessons(rule['book']):
+            if (row[0] or '').strip() == rule.get('title', '').strip():
+                if 'pageFrom' in rule:
+                    row[1] = rule['pageFrom']
+                if 'pageTo' in rule and len(row) > 2:
+                    row[2] = rule['pageTo']
+                stats['paged'] += 1
+
+    for book, rec in out.items():
+        before = len(rec['chapters'])
+        rec['chapters'] = [ch for ch in rec['chapters'] if ch['l']]
+        stats['emptyChapters'] += before - len(rec['chapters'])
+    return stats
