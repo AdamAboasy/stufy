@@ -30,7 +30,7 @@ export const WeekRhythm: React.FC<{ sessions: StudySession[]; today: string; isA
       <div className="flex items-center justify-between mb-3">
         <h2 className="text-sm font-bold text-slate-900">{isArabic ? 'أسبوعك' : 'Your week'}</h2>
         <span className="text-xs text-slate-500">
-          {isArabic ? `${doneDays} أيام مكتملة` : `${doneDays} complete day(s)`}
+          {isArabic ? `${doneDays} من ٧ أيام` : `${doneDays} of 7 days`}
         </span>
       </div>
       <ul className="flex items-center justify-between gap-1.5">
