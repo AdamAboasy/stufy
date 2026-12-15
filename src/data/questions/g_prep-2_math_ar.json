@@ -503,6 +503,24 @@
    "source": "authored"
   },
   {
+   "id": "g|prep-2|math|ar|1#19",
+   "lessonId": "g|prep-2|math|ar|1",
+   "format": "mcq",
+   "prompt": "في الشكل المقابل: أي مما يلي يمثل X ∩ Y ؟",
+   "options": [
+    "∅",
+    "{5}",
+    "[3, 7[",
+    "[3, 5["
+   ],
+   "answer": "{5}",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p012-x-intersect-y-numberlines.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
    "id": "g|prep-2|math|ar|2#1",
    "lessonId": "g|prep-2|math|ar|2",
    "format": "mcq",
@@ -2230,6 +2248,114 @@
    "source": "authored"
   },
   {
+   "id": "g|prep-2|math|ar|9#18",
+   "lessonId": "g|prep-2|math|ar|9",
+   "format": "mcq",
+   "prompt": "في الشكل المقابل: المضلع EFGD صورة المضلع ABCD بالانعكاس في محور y. ما قيمة k؟",
+   "options": [
+    "90",
+    "60",
+    "120",
+    "70"
+   ],
+   "answer": "90",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p067-reflection-y-axis.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|9#19",
+   "lessonId": "g|prep-2|math|ar|9",
+   "format": "mcq",
+   "prompt": "في الشكل التالي: ما طول EF؟",
+   "options": [
+    "6 سم",
+    "8 سم",
+    "10 سم",
+    "12 سم"
+   ],
+   "answer": "8 سم",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p068-congruent-triangles-ef.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|9#20",
+   "lessonId": "g|prep-2|math|ar|9",
+   "format": "mcq",
+   "prompt": "في الشكل التالي: ما قيمة X؟",
+   "options": [
+    "5",
+    "10",
+    "20",
+    "25"
+   ],
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p068-two-triangles-x.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|9#21",
+   "lessonId": "g|prep-2|math|ar|9",
+   "format": "mcq",
+   "prompt": "في الشكل المقابل: إذا كان المضلع EFGH صورة المضلع ABCD بالانتقال، فما قيمة X + y؟",
+   "options": [
+    "9",
+    "12",
+    "21",
+    "22"
+   ],
+   "answer": "21",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p068-translation-trapezoids.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|9#22",
+   "lessonId": "g|prep-2|math|ar|9",
+   "format": "open",
+   "prompt": "في الشكل المقابل: AD ≅ CB، AD // BC. برهن أن: ∆ABD ≅ ∆CDB",
+   "answer": "AD ≅ CB (معطى)، و∠ADB = ∠CBD (بالتبادل لأن AD // BC والقاطع DB)، وDB ضلع مشترك، إذن ∆ABD ≅ ∆CDB بحالة ضلعان والزاوية المحصورة (SAS).",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p068-triangle-proof-cdb.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|9#23",
+   "lessonId": "g|prep-2|math|ar|9",
+   "format": "open",
+   "prompt": "في الشكل المقابل: برهن أن: ∆ABC ≅ ∆ADE",
+   "answer": "AB = AD = 3 سم (معطى)، وAC = AD + DC = 3 + 1 = 4 سم = AE، و∠BAC = ∠DAE، إذن ∆ABC ≅ ∆ADE بحالة ضلعان والزاوية المحصورة (SAS).",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p068-triangle-proof-ade.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|9#24",
+   "lessonId": "g|prep-2|math|ar|9",
+   "format": "open",
+   "prompt": "في الشكل المقابل: BA // ED، CA // FD، BE ≅ FC. برهن أن: ∆ABC ≅ ∆DEF",
+   "answer": "∠ABC = ∠DEF (زاويتان متناظرتان لأن BA // ED)، و∠ACB = ∠DFE (متناظرتان لأن CA // FD)، وبما أن BE = FC فإن BC = EF، إذن ∆ABC ≅ ∆DEF بحالة زاويتان والضلع المرسوم بين رأسيهما (ASA).",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p068-triangle-proof-def.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
    "id": "g|prep-2|math|ar|10#1",
    "lessonId": "g|prep-2|math|ar|10",
    "format": "mcq",
@@ -2464,6 +2590,42 @@
    "source": "authored"
   },
   {
+   "id": "g|prep-2|math|ar|10#19",
+   "lessonId": "g|prep-2|math|ar|10",
+   "format": "mcq",
+   "prompt": "في الشكل المقابل: ما مساحة المربع المنشأ على AC؟",
+   "options": [
+    "4 سم2",
+    "2 سم2",
+    "8 سم2",
+    "10 سم2"
+   ],
+   "answer": "10 سم2",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p075-square-on-ac.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|10#20",
+   "lessonId": "g|prep-2|math|ar|10",
+   "format": "mcq",
+   "prompt": "في الشكل المقابل: ما قيمة X؟",
+   "options": [
+    "1",
+    "3",
+    "√3",
+    "√5"
+   ],
+   "answer": "√5",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p075-right-triangle-x-root5.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
    "id": "g|prep-2|math|ar|11#1",
    "lessonId": "g|prep-2|math|ar|11",
    "format": "mcq",
@@ -2685,6 +2847,132 @@
    "source": "authored"
   },
   {
+   "id": "g|prep-2|math|ar|11#18",
+   "lessonId": "g|prep-2|math|ar|11",
+   "format": "mcq",
+   "prompt": "في الشكل المقابل: إذا كان طول DF = 15 سم، فما طول EF؟",
+   "options": [
+    "10 سم",
+    "7.5 سم",
+    "5 سم",
+    "2.5 سم"
+   ],
+   "answer": "7.5 سم",
+   "generated": true,
+   "sourcePage": 81,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p081-parallel-transversals-ef.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|11#19",
+   "lessonId": "g|prep-2|math|ar|11",
+   "format": "mcq",
+   "prompt": "في الشكل المقابل: إذا كان AC = 12 سم، فما طول AE؟",
+   "options": [
+    "3 سم",
+    "4 سم",
+    "6 سم",
+    "8 سم"
+   ],
+   "answer": "8 سم",
+   "generated": true,
+   "sourcePage": 81,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p081-triangle-parallel-thirds-ae.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|11#20",
+   "lessonId": "g|prep-2|math|ar|11",
+   "format": "mcq",
+   "prompt": "في الشكل المقابل: إذا كان طول EB = 10 سم، فما طول AB؟",
+   "options": [
+    "20 سم",
+    "10 سم",
+    "7.5 سم",
+    "5 سم"
+   ],
+   "answer": "20 سم",
+   "generated": true,
+   "sourcePage": 81,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p081-triangle-midpoint-ab.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|11#21",
+   "lessonId": "g|prep-2|math|ar|11",
+   "format": "mcq",
+   "prompt": "في الشكل المقابل: ما قيمة X؟",
+   "options": [
+    "16",
+    "8",
+    "4",
+    "2"
+   ],
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 81,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p081-midsegment-x-bc8.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|11#22",
+   "lessonId": "g|prep-2|math|ar|11",
+   "format": "open",
+   "prompt": "في الشكل المقابل: أوجد قيمة X و y.",
+   "answer": "X = 4، y = 8",
+   "generated": true,
+   "sourcePage": 81,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p081-x-y-four-parts.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|11#23",
+   "lessonId": "g|prep-2|math|ar|11",
+   "format": "open",
+   "prompt": "في الشكل المقابل: أوجد KE إذا كان FD // GE، GK = 8 سم، AG = GF = FB.",
+   "answer": "KE = 24 سم",
+   "generated": true,
+   "sourcePage": 81,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p081-triangle-ke-fd-ge.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|11#24",
+   "lessonId": "g|prep-2|math|ar|11",
+   "format": "open",
+   "prompt": "في الشكل المقابل: أوجد مع البرهان طول BK.",
+   "answer": "BK = 4 سم",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p082-triangle-bk.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|11#25",
+   "lessonId": "g|prep-2|math|ar|11",
+   "format": "mcq",
+   "prompt": "في الشكل المقابل: ABCD شكل رباعي فيه E، F منتصفا AB، BC على الترتيب. أوجد مساحة ∆BEF.",
+   "options": [
+    "9 سم2",
+    "4 سم2",
+    "12 سم2",
+    "6 سم2"
+   ],
+   "answer": "9 سم2",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p082-area-bef.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
    "id": "g|prep-2|math|ar|12#1",
    "lessonId": "g|prep-2|math|ar|12",
    "format": "mcq",
@@ -2885,6 +3173,144 @@
    "source": "authored"
   },
   {
+   "id": "g|prep-2|math|ar|12#16",
+   "lessonId": "g|prep-2|math|ar|12",
+   "format": "mcq",
+   "prompt": "في الشكل المقابل: إذا كانت G نقطة تلاقي متوسطات المثلث ABC، GE = 3 سم، GD = 4 سم. فأي مما يلي صحيح؟",
+   "options": [
+    "AG = 6 سم",
+    "CG = 8 سم",
+    "CE = 9 سم",
+    "AG = 12 سم"
+   ],
+   "answer": "CE = 9 سم",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p087-medians-ge3-gd4.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|12#17",
+   "lessonId": "g|prep-2|math|ar|12",
+   "format": "mcq",
+   "prompt": "في الشكل المقابل: AD متوسط في المثلث ABC. ما طول BC؟",
+   "options": [
+    "3 سم",
+    "6 سم",
+    "14 سم",
+    "28 سم"
+   ],
+   "answer": "28 سم",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p087-median-7x-3x8.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|12#18",
+   "lessonId": "g|prep-2|math|ar|12",
+   "format": "mcq",
+   "prompt": "في الشكل المقابل: إذا كانت G نقطة تقاطع متوسطات المثلث ABC القائم الزاوية في B، GD = 2 سم، فما طول AC؟",
+   "options": [
+    "8 سم",
+    "12 سم",
+    "18 سم",
+    "24 سم"
+   ],
+   "answer": "12 سم",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p087-right-triangle-gd2.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|12#19",
+   "lessonId": "g|prep-2|math|ar|12",
+   "format": "mcq",
+   "prompt": "في الشكل المقابل: CF، AE متوسطان في المثلث ABC، AE ∩ CF = {G}، CG = 12 سم، AE = 15 سم، AC = 20 سم، فما محيط المثلث GEF؟",
+   "options": [
+    "18 سم",
+    "21 سم",
+    "24 سم",
+    "27 سم"
+   ],
+   "answer": "21 سم",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p087-medians-cg12.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|12#20",
+   "lessonId": "g|prep-2|math|ar|12",
+   "format": "mcq",
+   "prompt": "في الشكل المقابل: إذا كانت G نقطة تلاقي متوسطات المثلث ABC، K نقطة تلاقي متوسطات المثلث AEF، فما طول GD؟",
+   "options": [
+    "2 سم",
+    "4 سم",
+    "6 سم",
+    "8 سم"
+   ],
+   "answer": "4 سم",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p087-centroid-aef-k.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|12#21",
+   "lessonId": "g|prep-2|math|ar|12",
+   "format": "open",
+   "prompt": "اكتشف الخطأ: قام كل من باسم وسامح بحل المسألة التالية: في الشكل المقابل إذا كان طول AE = 48 سم، فما طول DE؟ أي منهما اتبع الطريقة الصحيحة في الحل؟",
+   "answer": "سامح: DE = 1/3 × 48 = 16 سم",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p087-error-check-de.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|12#22",
+   "lessonId": "g|prep-2|math|ar|12",
+   "format": "open",
+   "prompt": "في الشكل المقابل: إذا كانت E منتصف AC، D منتصف BC، AD ⊥ BE، CE = 15 سم، BG = 18 سم. أوجد بالبرهان طول AD.",
+   "answer": "AD = 18 سم",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p088-medians-perp-ad.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|12#23",
+   "lessonId": "g|prep-2|math|ar|12",
+   "format": "open",
+   "prompt": "في الشكل المقابل: إذا كان CF، AD متوسطان في المثلث ABC، أوجد طول FB.",
+   "answer": "FB = 4 سم",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p088-medians-fb.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|12#24",
+   "lessonId": "g|prep-2|math|ar|12",
+   "format": "open",
+   "prompt": "في الشكل المقابل: إذا كان BE = 15 سم، CD = 9 سم. أوجد الفترة التي ينتمي إليها طول BC.",
+   "answer": "4 سم < BC < 16 سم",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p088-medians-be15-cd9.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
    "id": "g|prep-2|math|ar|13#1",
    "lessonId": "g|prep-2|math|ar|13",
    "format": "mcq",
@@ -3002,6 +3428,102 @@
    "generated": true,
    "sourcePage": 92,
    "source": "authored"
+  },
+  {
+   "id": "g|prep-2|math|ar|13#10",
+   "lessonId": "g|prep-2|math|ar|13",
+   "format": "mcq",
+   "prompt": "في الشكل المقابل: ما قيمة X؟",
+   "options": [
+    "42",
+    "21",
+    "69",
+    "84"
+   ],
+   "answer": "69",
+   "generated": true,
+   "sourcePage": 94,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p094-isosceles-apex42.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|13#11",
+   "lessonId": "g|prep-2|math|ar|13",
+   "format": "mcq",
+   "prompt": "في الشكل المقابل: ما طول PN؟",
+   "options": [
+    "8 سم",
+    "3 سم",
+    "6 سم",
+    "4 سم"
+   ],
+   "answer": "4 سم",
+   "generated": true,
+   "sourcePage": 94,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p094-triangle-pmn-pn2x.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|13#12",
+   "lessonId": "g|prep-2|math|ar|13",
+   "format": "open",
+   "prompt": "في الشكل المقابل: المثلث ADE متساوي الأضلاع، أوجد قيمة X.",
+   "answer": "X = 18 سم",
+   "generated": true,
+   "sourcePage": 94,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p094-self-ade-equilateral.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|13#13",
+   "lessonId": "g|prep-2|math|ar|13",
+   "format": "mcq",
+   "prompt": "في الشكل المقابل: ما قيمة n؟",
+   "options": [
+    "3",
+    "6",
+    "9",
+    "12"
+   ],
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p095-right-triangle-30-12.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|13#14",
+   "lessonId": "g|prep-2|math|ar|13",
+   "format": "mcq",
+   "prompt": "في الشكل المقابل: ما قياس ∠C؟",
+   "options": [
+    "23°",
+    "46°",
+    "67°",
+    "60°"
+   ],
+   "answer": "67°",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p095-isosceles-bd-perp-ac.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|13#15",
+   "lessonId": "g|prep-2|math|ar|13",
+   "format": "open",
+   "prompt": "في الشكل المقابل: أوجد قيمة X.",
+   "answer": "X = 110°",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p095-parallels-ce-de.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
   },
   {
    "id": "g|prep-2|math|ar|14#1",
@@ -3483,546 +4005,6 @@
    "generated": true,
    "sourcePage": 113,
    "source": "authored"
-  },
-  {
-   "id": "g|prep-2|math|ar|9#18",
-   "lessonId": "g|prep-2|math|ar|9",
-   "format": "mcq",
-   "prompt": "في الشكل المقابل: المضلع EFGD صورة المضلع ABCD بالانعكاس في محور y. ما قيمة k؟",
-   "options": [
-    "90",
-    "60",
-    "120",
-    "70"
-   ],
-   "answer": "90",
-   "generated": true,
-   "sourcePage": 67,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p067-reflection-y-axis.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|9#19",
-   "lessonId": "g|prep-2|math|ar|9",
-   "format": "mcq",
-   "prompt": "في الشكل التالي: ما طول EF؟",
-   "options": [
-    "6 سم",
-    "8 سم",
-    "10 سم",
-    "12 سم"
-   ],
-   "answer": "8 سم",
-   "generated": true,
-   "sourcePage": 68,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p068-congruent-triangles-ef.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|9#20",
-   "lessonId": "g|prep-2|math|ar|9",
-   "format": "mcq",
-   "prompt": "في الشكل التالي: ما قيمة X؟",
-   "options": [
-    "5",
-    "10",
-    "20",
-    "25"
-   ],
-   "answer": "5",
-   "generated": true,
-   "sourcePage": 68,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p068-two-triangles-x.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|9#21",
-   "lessonId": "g|prep-2|math|ar|9",
-   "format": "mcq",
-   "prompt": "في الشكل المقابل: إذا كان المضلع EFGH صورة المضلع ABCD بالانتقال، فما قيمة X + y؟",
-   "options": [
-    "9",
-    "12",
-    "21",
-    "22"
-   ],
-   "answer": "21",
-   "generated": true,
-   "sourcePage": 68,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p068-translation-trapezoids.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|9#22",
-   "lessonId": "g|prep-2|math|ar|9",
-   "format": "open",
-   "prompt": "في الشكل المقابل: AD ≅ CB، AD // BC. برهن أن: ∆ABD ≅ ∆CDB",
-   "answer": "AD ≅ CB (معطى)، و∠ADB = ∠CBD (بالتبادل لأن AD // BC والقاطع DB)، وDB ضلع مشترك، إذن ∆ABD ≅ ∆CDB بحالة ضلعان والزاوية المحصورة (SAS).",
-   "generated": true,
-   "sourcePage": 68,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p068-triangle-proof-cdb.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|9#23",
-   "lessonId": "g|prep-2|math|ar|9",
-   "format": "open",
-   "prompt": "في الشكل المقابل: برهن أن: ∆ABC ≅ ∆ADE",
-   "answer": "AB = AD = 3 سم (معطى)، وAC = AD + DC = 3 + 1 = 4 سم = AE، و∠BAC = ∠DAE، إذن ∆ABC ≅ ∆ADE بحالة ضلعان والزاوية المحصورة (SAS).",
-   "generated": true,
-   "sourcePage": 68,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p068-triangle-proof-ade.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|9#24",
-   "lessonId": "g|prep-2|math|ar|9",
-   "format": "open",
-   "prompt": "في الشكل المقابل: BA // ED، CA // FD، BE ≅ FC. برهن أن: ∆ABC ≅ ∆DEF",
-   "answer": "∠ABC = ∠DEF (زاويتان متناظرتان لأن BA // ED)، و∠ACB = ∠DFE (متناظرتان لأن CA // FD)، وبما أن BE = FC فإن BC = EF، إذن ∆ABC ≅ ∆DEF بحالة زاويتان والضلع المرسوم بين رأسيهما (ASA).",
-   "generated": true,
-   "sourcePage": 68,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p068-triangle-proof-def.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|10#19",
-   "lessonId": "g|prep-2|math|ar|10",
-   "format": "mcq",
-   "prompt": "في الشكل المقابل: ما مساحة المربع المنشأ على AC؟",
-   "options": [
-    "4 سم2",
-    "2 سم2",
-    "8 سم2",
-    "10 سم2"
-   ],
-   "answer": "10 سم2",
-   "generated": true,
-   "sourcePage": 75,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p075-square-on-ac.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|10#20",
-   "lessonId": "g|prep-2|math|ar|10",
-   "format": "mcq",
-   "prompt": "في الشكل المقابل: ما قيمة X؟",
-   "options": [
-    "1",
-    "3",
-    "√3",
-    "√5"
-   ],
-   "answer": "√5",
-   "generated": true,
-   "sourcePage": 75,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p075-right-triangle-x-root5.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|10#21",
-   "lessonId": "g|prep-2|math|ar|10",
-   "format": "mcq",
-   "prompt": "في الشكل المقابل: ما قيمة X؟",
-   "options": [
-    "41",
-    "29",
-    "√41",
-    "√29"
-   ],
-   "answer": "29",
-   "generated": true,
-   "sourcePage": 75,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p075-hypotenuse-20-21.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|11#18",
-   "lessonId": "g|prep-2|math|ar|11",
-   "format": "mcq",
-   "prompt": "في الشكل المقابل: إذا كان طول DF = 15 سم، فما طول EF؟",
-   "options": [
-    "10 سم",
-    "7.5 سم",
-    "5 سم",
-    "2.5 سم"
-   ],
-   "answer": "7.5 سم",
-   "generated": true,
-   "sourcePage": 81,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p081-parallel-transversals-ef.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|11#19",
-   "lessonId": "g|prep-2|math|ar|11",
-   "format": "mcq",
-   "prompt": "في الشكل المقابل: إذا كان AC = 12 سم، فما طول AE؟",
-   "options": [
-    "3 سم",
-    "4 سم",
-    "6 سم",
-    "8 سم"
-   ],
-   "answer": "8 سم",
-   "generated": true,
-   "sourcePage": 81,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p081-triangle-parallel-thirds-ae.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|11#20",
-   "lessonId": "g|prep-2|math|ar|11",
-   "format": "mcq",
-   "prompt": "في الشكل المقابل: إذا كان طول EB = 10 سم، فما طول AB؟",
-   "options": [
-    "20 سم",
-    "10 سم",
-    "7.5 سم",
-    "5 سم"
-   ],
-   "answer": "20 سم",
-   "generated": true,
-   "sourcePage": 81,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p081-triangle-midpoint-ab.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|11#21",
-   "lessonId": "g|prep-2|math|ar|11",
-   "format": "mcq",
-   "prompt": "في الشكل المقابل: ما قيمة X؟",
-   "options": [
-    "16",
-    "8",
-    "4",
-    "2"
-   ],
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 81,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p081-midsegment-x-bc8.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|11#22",
-   "lessonId": "g|prep-2|math|ar|11",
-   "format": "mcq",
-   "prompt": "في الشكل المقابل: ما قيمة X؟",
-   "options": [
-    "9",
-    "4.5",
-    "13.5",
-    "2.25"
-   ],
-   "answer": "9",
-   "generated": true,
-   "sourcePage": 81,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p081-midsegment-4-5-x.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|11#23",
-   "lessonId": "g|prep-2|math|ar|11",
-   "format": "open",
-   "prompt": "في الشكل المقابل: أوجد قيمة X و y.",
-   "answer": "X = 4، y = 8",
-   "generated": true,
-   "sourcePage": 81,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p081-x-y-four-parts.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|11#24",
-   "lessonId": "g|prep-2|math|ar|11",
-   "format": "open",
-   "prompt": "في الشكل المقابل: أوجد قيمة X و y.",
-   "answer": "X = 10 سم، y = 30°",
-   "generated": true,
-   "sourcePage": 81,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p081-x-y-parallel-60.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|11#25",
-   "lessonId": "g|prep-2|math|ar|11",
-   "format": "open",
-   "prompt": "في الشكل المقابل: أوجد مع البرهان طول BK.",
-   "answer": "BK = 4 سم",
-   "generated": true,
-   "sourcePage": 82,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p082-triangle-bk.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|11#26",
-   "lessonId": "g|prep-2|math|ar|11",
-   "format": "mcq",
-   "prompt": "في الشكل المقابل: ABCD شكل رباعي فيه E، F منتصفا AB، BC على الترتيب. أوجد مساحة ∆BEF.",
-   "options": [
-    "9 سم2",
-    "4 سم2",
-    "12 سم2",
-    "6 سم2"
-   ],
-   "answer": "9 سم2",
-   "generated": true,
-   "sourcePage": 82,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p082-area-bef.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|12#16",
-   "lessonId": "g|prep-2|math|ar|12",
-   "format": "mcq",
-   "prompt": "في الشكل المقابل: AD متوسط في المثلث ABC. ما طول BC؟",
-   "options": [
-    "3 سم",
-    "6 سم",
-    "14 سم",
-    "28 سم"
-   ],
-   "answer": "28 سم",
-   "generated": true,
-   "sourcePage": 87,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p087-median-7x-3x8.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|12#17",
-   "lessonId": "g|prep-2|math|ar|12",
-   "format": "mcq",
-   "prompt": "في الشكل المقابل: إذا كانت G نقطة تلاقي متوسطات المثلث ABC، K نقطة تلاقي متوسطات المثلث AEF، فما طول GD؟",
-   "options": [
-    "2 سم",
-    "4 سم",
-    "6 سم",
-    "8 سم"
-   ],
-   "answer": "4 سم",
-   "generated": true,
-   "sourcePage": 87,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p087-centroid-aef-k.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|12#18",
-   "lessonId": "g|prep-2|math|ar|12",
-   "format": "open",
-   "prompt": "اكتشف الخطأ: قام كل من باسم وسامح بحل المسألة التالية: في الشكل المقابل إذا كان طول AE = 48 سم، فما طول DE؟ أي منهما اتبع الطريقة الصحيحة في الحل؟",
-   "answer": "سامح: DE = 1/3 × 48 = 16 سم",
-   "generated": true,
-   "sourcePage": 87,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p087-error-check-de.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|12#19",
-   "lessonId": "g|prep-2|math|ar|12",
-   "format": "open",
-   "prompt": "في الشكل المقابل: إذا كان CF، AD متوسطان في المثلث ABC، أوجد طول FB.",
-   "answer": "FB = 4 سم",
-   "generated": true,
-   "sourcePage": 88,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p088-medians-fb.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|13#10",
-   "lessonId": "g|prep-2|math|ar|13",
-   "format": "mcq",
-   "prompt": "في الشكل المقابل: ما قيمة X؟",
-   "options": [
-    "42",
-    "21",
-    "69",
-    "84"
-   ],
-   "answer": "69",
-   "generated": true,
-   "sourcePage": 94,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p094-isosceles-apex42.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|13#11",
-   "lessonId": "g|prep-2|math|ar|13",
-   "format": "mcq",
-   "prompt": "في الشكل المقابل: ما قيمة X؟",
-   "options": [
-    "26",
-    "52",
-    "76",
-    "38"
-   ],
-   "answer": "38",
-   "generated": true,
-   "sourcePage": 94,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p094-rs-st-angle52.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|13#12",
-   "lessonId": "g|prep-2|math|ar|13",
-   "format": "mcq",
-   "prompt": "في الشكل المقابل: ما طول PN؟",
-   "options": [
-    "8 سم",
-    "3 سم",
-    "6 سم",
-    "4 سم"
-   ],
-   "answer": "4 سم",
-   "generated": true,
-   "sourcePage": 94,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p094-triangle-pmn-pn2x.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|13#13",
-   "lessonId": "g|prep-2|math|ar|13",
-   "format": "mcq",
-   "prompt": "في الشكل المقابل: ما قيمة X؟",
-   "options": [
-    "10",
-    "20",
-    "30",
-    "60"
-   ],
-   "answer": "20",
-   "generated": true,
-   "sourcePage": 94,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p094-equilateral-3x.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|13#14",
-   "lessonId": "g|prep-2|math|ar|13",
-   "format": "open",
-   "prompt": "في الشكل المقابل: المثلث ADE متساوي الأضلاع، أوجد قيمة X.",
-   "answer": "X = 18 سم",
-   "generated": true,
-   "sourcePage": 94,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p094-self-ade-equilateral.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|13#15",
-   "lessonId": "g|prep-2|math|ar|13",
-   "format": "mcq",
-   "prompt": "في الشكل المقابل: ما قيمة n؟",
-   "options": [
-    "3",
-    "6",
-    "9",
-    "12"
-   ],
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 95,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p095-right-triangle-30-12.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|13#16",
-   "lessonId": "g|prep-2|math|ar|13",
-   "format": "mcq",
-   "prompt": "في الشكل المقابل: ما قياس ∠C؟",
-   "options": [
-    "23°",
-    "46°",
-    "67°",
-    "60°"
-   ],
-   "answer": "67°",
-   "generated": true,
-   "sourcePage": 95,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p095-isosceles-bd-perp-ac.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|13#17",
-   "lessonId": "g|prep-2|math|ar|13",
-   "format": "mcq",
-   "prompt": "في الشكل المقابل: ما قيمة X؟",
-   "options": [
-    "10",
-    "7",
-    "5",
-    "3"
-   ],
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 95,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p095-perp-bisector-rs.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|13#18",
-   "lessonId": "g|prep-2|math|ar|13",
-   "format": "open",
-   "prompt": "في الشكل المقابل: أوجد قيمة X.",
-   "answer": "X = 110°",
-   "generated": true,
-   "sourcePage": 95,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p095-parallels-ce-de.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|13#19",
-   "lessonId": "g|prep-2|math|ar|13",
-   "format": "open",
-   "prompt": "في الشكل المقابل: أوجد قيمة X.",
-   "answer": "X = 25°",
-   "generated": true,
-   "sourcePage": 95,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p095-right-angle-cd-db.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
-  },
-  {
-   "id": "g|prep-2|math|ar|13#20",
-   "lessonId": "g|prep-2|math|ar|13",
-   "format": "open",
-   "prompt": "في الشكل المقابل: أوجد قيمة X.",
-   "answer": "X = 40°",
-   "generated": true,
-   "sourcePage": 95,
-   "source": "printed",
-   "image": "/questions/g_prep-2_math_ar/p095-isosceles-ad-bd.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
   }
  ],
  "perLesson": [
@@ -4034,7 +4016,7 @@
   {
    "lessonId": "g|prep-2|math|ar|1",
    "title": "1-2 الفترات والعمليات عليها",
-   "count": 12
+   "count": 13
   },
   {
    "lessonId": "g|prep-2|math|ar|2",
@@ -4079,22 +4061,22 @@
   {
    "lessonId": "g|prep-2|math|ar|10",
    "title": "3-2 نظرية فيثاغورس وعكسها",
-   "count": 14
+   "count": 13
   },
   {
    "lessonId": "g|prep-2|math|ar|11",
    "title": "3-3 تطبيقات التوازي",
-   "count": 18
+   "count": 17
   },
   {
    "lessonId": "g|prep-2|math|ar|12",
    "title": "3-4 متوسطات المثلث",
-   "count": 13
+   "count": 16
   },
   {
    "lessonId": "g|prep-2|math|ar|13",
    "title": "3-5 المثلث المتساوي الساقين",
-   "count": 16
+   "count": 13
   },
   {
    "lessonId": "g|prep-2|math|ar|14",
