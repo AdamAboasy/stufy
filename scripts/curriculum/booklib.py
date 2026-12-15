@@ -124,23 +124,41 @@ def probe(key):
 
 
 def find_offset(key, path=None):
-    """printed page -> PDF page offset, found by locating the first lesson title."""
+    """printed page -> PDF page offset.
+
+    The offset is chosen by scoring, not by the first page that happens to
+    contain a word from the first lesson's title: try every plausible offset
+    (-2 to +8) and keep the one where the most lesson pages start with their
+    own title. A heading sits at the top of its page, so the right offset makes
+    every lesson's first page open with the lesson's first content word; a
+    wrong one makes the pages open with the previous lesson's text.
+    """
     path = path or fetch(key)
-    lessons = lesson_ranges(key)
-    if not lessons or not lessons[0][1]:
+    lessons = [row for row in lesson_ranges(key) if row[1]]
+    if not lessons:
         return 0
-    title, printed = lessons[0][0], lessons[0][1]
-    words = [w for w in re.findall(r'[^\W\d_]+', title) if len(w) > 3]
-    if not words:
+    sample = lessons[:8]
+    needles = []
+    for title, printed, _last in sample:
+        words = [w for w in re.findall(r'[^\W\d_]+', title) if len(w) > 3]
+        if words:
+            needles.append((printed, words[0]))
+    if not needles:
         return 0
-    core = max(words, key=len)
-    for page in range(1, 41):
-        text = repair(page_text(path, page, page))
-        if 'المحتويات' in text and len(text) < 2500:
-            continue                      # skip the table of contents
-        if core in text and len(text) > 500:
-            return page - printed
-    return 0
+    best, best_score = 0, -1
+    for offset in range(-2, 9):
+        score = 0
+        for printed, needle in needles:
+            text = repair(page_text(path, printed + offset, printed + offset))
+            head = text[:200]
+            if any(word in head for word in ('المحتويات', 'Contents', 'Table des',
+                                             'Sommaire', 'Índice', 'Indice', 'Index')):
+                continue
+            if re.search(r'(?<!\w)' + re.escape(needle) + r'(?!\w)', head):
+                score += 1
+        if score > best_score or (score == best_score and abs(offset) < abs(best)):
+            best, best_score = offset, score
+    return best
 
 
 def lesson_ranges(key):

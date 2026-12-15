@@ -141,16 +141,27 @@ indices. The difference is the front matter: covers, a contents page, sometimes 
 unit opener. It is +2 for the Arabic statistics book, +4 for applied mathematics
 in English, and it differs per book.
 
-`booklib.find_offset` finds it: take the first lesson's title from the manifest,
-keep its longest word of more than three letters, scan PDF pages 1 to 40, skip any
-page that contains the contents heading (`المحتويات`) and is short, and the first
-page after that which contains the word and has more than 500 characters gives
-`offset = pdfPage - printedPage`.
+`booklib.find_offset` finds it by scoring, not by a single lucky page. It tries
+every plausible offset from -2 to +8, and for each one checks whether the first
+page of each of the first eight lessons opens with that lesson's first content
+word (a heading sits at the top of its page). The offset with the most hits wins;
+ties go to the smallest absolute offset. Pages that are a table of contents
+(`المحتويات`, `Sommaire`, `Contents`, `Table des`, `Index`) are skipped.
 
-It is reported by `probe` and by `extract`. If it comes back as `+0` for a book
-with front matter, check it by hand: print PDF page `printed + guess` and read the
-heading. Getting this wrong shifts every lesson by a page or two, which produces
-questions from the wrong text, so it is worth one look.
+Two failure modes this replaced, both of which produce silently wrong lesson
+text: matching a word anywhere on the page (a word from the lesson title often
+appears in the prerequisite pages that come before it), and using only the first
+manifest entry (some books start with a prerequisite entry that has no page
+number, so there is nothing to match).
+
+Verified offsets, for reference: statistics ar and fr +4, applied mathematics en
+and fr +4, ICT ar +1. They differ per book, including between the Arabic and the
+English edition of the same book.
+
+It is reported by `probe` and by `extract`. Still check it: print the first 100
+characters of two or three lesson files. Each should open with its own heading,
+not with the previous lesson's text. If it does not, the offset is wrong and every
+question you write will be grounded in the wrong page.
 
 ## 6. Slice the book into lessons
 
