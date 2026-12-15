@@ -101,6 +101,9 @@ def build(key, authored_path):
         # بصمت وقت البناء، والطالب بيشوف سؤال مالوش معنى.
         if item.get('image'):
             question['image'] = item['image']
+        # ووصف الشكل كمان: من غيره السؤال بيتبني من غير ما نعرف هو بيشاور على إيه
+        if item.get('figure'):
+            question['figure'] = repair(item['figure'])
         if item.get('answerNote'):
             question['answerNote'] = repair(item['answerNote'])
         buckets[n].append(question)
