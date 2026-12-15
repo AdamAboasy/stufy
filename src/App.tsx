@@ -1333,6 +1333,38 @@ export const App: React.FC = () => {
 
   // BOOTSTRAP GATE: بنستنى Firebase Auth يرجّع الجلسة قبل ما نقرر نعرض الدخول
   // (من غير كده الأدمن المسجّل كان هيشوف شاشة الدخول لكل تحميل)
+  // الهوكس دي فوق أي return مبكر: أي return قبلها بيخلي React يشوف
+  // عدد hooks مختلف بين رسمة ورسمة، وده اللي بيطلع React #310 عند الريفريش
+  // لطالب عنده جلسة محفوظة (سبينر الأول، وبعدها الشاشة الكاملة).
+  const [updateReady, setUpdateReady] = useState(false);
+
+  // أول فتح في يوم تاني — أهم رقم في التطبيق
+  useEffect(() => {
+    try {
+      const FIRST = 'ssp_first_seen_day';
+      const today = new Date();
+      const key = `${today.getFullYear()}-${`${today.getMonth() + 1}`.padStart(2, '0')}-${`${today.getDate()}`.padStart(2, '0')}`;
+      const first = localStorage.getItem(FIRST);
+      if (!first) {
+        localStorage.setItem(FIRST, key);
+        return;
+      }
+      if (first !== key && localStorage.getItem('ssp_return_d1_sent') !== key) {
+        const days = Math.round((new Date(`${key}T00:00:00`).getTime() - new Date(`${first}T00:00:00`).getTime()) / 86400000);
+        localStorage.setItem('ssp_return_d1_sent', key);
+        void track('return_d1', { days_since: days });
+      }
+    } catch {
+      /* نتجاهل */
+    }
+  }, []);
+
+  useEffect(() => {
+    const onUpdate = () => setUpdateReady(true);
+    window.addEventListener(UPDATE_EVENT, onUpdate);
+    return () => window.removeEventListener(UPDATE_EVENT, onUpdate);
+  }, []);
+
   // شاشة الدخول مش مستنية التحقق من الجلسة: الزائر الجديد بيشوف الفورم فوراً،
   // والتحقق بيكمّل في الخلفية. اللي داخل قبل كده بيفضل على السبينر لحد ما جلسته تتأكد.
   const hasStoredSession = (() => {
@@ -1543,35 +1575,6 @@ export const App: React.FC = () => {
         ]
       : [])
   ];
-
-  const [updateReady, setUpdateReady] = useState(false);
-
-  // أول فتح في يوم تاني — أهم رقم في التطبيق
-  useEffect(() => {
-    try {
-      const FIRST = 'ssp_first_seen_day';
-      const today = new Date();
-      const key = `${today.getFullYear()}-${`${today.getMonth() + 1}`.padStart(2, '0')}-${`${today.getDate()}`.padStart(2, '0')}`;
-      const first = localStorage.getItem(FIRST);
-      if (!first) {
-        localStorage.setItem(FIRST, key);
-        return;
-      }
-      if (first !== key && localStorage.getItem('ssp_return_d1_sent') !== key) {
-        const days = Math.round((new Date(`${key}T00:00:00`).getTime() - new Date(`${first}T00:00:00`).getTime()) / 86400000);
-        localStorage.setItem('ssp_return_d1_sent', key);
-        void track('return_d1', { days_since: days });
-      }
-    } catch {
-      /* نتجاهل */
-    }
-  }, []);
-
-  useEffect(() => {
-    const onUpdate = () => setUpdateReady(true);
-    window.addEventListener(UPDATE_EVENT, onUpdate);
-    return () => window.removeEventListener(UPDATE_EVENT, onUpdate);
-  }, []);
 
   return (
     <div className="min-h-screen bg-surface text-slate-800 flex flex-col font-sans selection:bg-brand-blue selection:text-white">
