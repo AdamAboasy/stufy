@@ -606,8 +606,8 @@
    "id": "g|prep-3|math|fr|18#6",
    "lessonId": "g|prep-3|math|fr|18",
    "format": "open",
-   "prompt": "Complète : D'après la boîte à moustaches ci-contre , si l'écart interquartile est 22 , alors le quartile inférieur est ............ ( la boîte va de k à 40 sur un axe marqué 10 ; k ; 24 ; 40 ; 55 )",
-   "answer": "40 - k = 22 , donc le quartile inférieur k = 18",
+   "prompt": "Une série statistique a pour troisième quartile 40 et pour écart interquartile 22. Son premier quartile est ............",
+   "answer": "40 - 22 = 18 , donc le quartile inférieur est 18",
    "generated": true,
    "sourcePage": 105,
    "source": "printed"
@@ -6969,30 +6969,619 @@
    ]
   },
   {
-   "id": "g|prep-3|math|fr|8#12",
-   "lessonId": "g|prep-3|math|fr|8",
-   "format": "mcq",
-   "prompt": "Quel est l'ensemble des zéros réels de la fonction f , où f(X) = (X^2 - X)/(X^2 - 1) × (X^2 + X)/X^2 ?",
-   "options": [
-    "∅",
-    "R",
-    "{0 ; 1 ; -3}",
-    "{0 ; 1}"
-   ],
-   "answer": "∅",
+   "id": "g|prep-3|math|fr|0#103",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "open",
+   "prompt": "Relie la définition de l’exposant (dans x^5, le nombre 5 s’appelle l’exposant) à la règle de la puissance d’une puissance (x^m)^n = x^{mn} : pourquoi les exposants se multiplient-ils ?",
+   "answer": "Parce que (x^m)^n est le produit de n facteurs égaux à x^m, et la règle du produit de puissances de même base additionne les exposants : m + m + ... (n fois) = mn.",
    "generated": true,
-   "sourcePage": 45,
-   "source": "printed"
+   "sourcePage": 2,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une leçon précédente."
   },
   {
+   "id": "g|prep-3|math|fr|1#102",
    "lessonId": "g|prep-3|math|fr|1",
-   "format": "blank",
-   "prompt": "Une équation exponentielle est une équation qui contient une variable dans ______ .",
-   "answer": "l'exposant",
+   "format": "open",
+   "prompt": "La leçon 1-1 donne (x^m)^n = x^{mn}. Relie : comment cette règle permet-elle de résoudre 1024 = 2^n (leçon 1-2) ?",
+   "answer": "On écrit 1024 comme une puissance de 2 (1024 = 2^10), puis on identifie les exposants des deux membres, d’où n = 10.",
    "generated": true,
    "sourcePage": 7,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#113"
+   "answerNote": "Question de liaison entre la leçon et une leçon précédente."
+  },
+  {
+   "id": "g|prep-3|math|fr|2#13",
+   "lessonId": "g|prep-3|math|fr|2",
+   "format": "open",
+   "prompt": "Relie : quelles règles des leçons 1-1 et 1-2 utilise-t-on pour simplifier (a^2)^4 × a^5 ?",
+   "answer": "La puissance d’une puissance de la leçon 1-1 : (a^2)^4 = a^8 ; puis le produit de puissances de même base : a^8 × a^5 = a^13.",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une leçon précédente."
+  },
+  {
+   "id": "g|prep-3|math|fr|3#99",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "open",
+   "prompt": "La courbe de la fonction quadratique est une parabole (leçon 2-1). Relie avec la leçon 2-2 : où lit-on les zéros réels sur cette courbe ?",
+   "answer": "Aux points où la parabole coupe l’axe des abscisses.",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une leçon précédente."
+  },
+  {
+   "id": "g|prep-3|math|fr|4#9",
+   "lessonId": "g|prep-3|math|fr|4",
+   "format": "open",
+   "prompt": "Relie les zéros réels (leçon 2-2) à la leçon 2-3 : pourquoi les valeurs qui annulent le dénominateur d’une fraction rationnelle sont-elles exclues de l’ensemble de définition ?",
+   "answer": "Parce qu’elles annulent le dénominateur, et la division par zéro n’est pas définie.",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une leçon précédente."
+  },
+  {
+   "id": "g|prep-3|math|fr|5#9",
+   "lessonId": "g|prep-3|math|fr|5",
+   "format": "open",
+   "prompt": "Relie l’ensemble de définition d’une fonction rationnelle (leçon 2-3) à l’ensemble de définition commun (leçon 2-4).",
+   "answer": "L’ensemble commun est l’intersection des ensembles de définition : on exclut toutes les valeurs interdites dans l’une ou dans l’autre.",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une leçon précédente."
+  },
+  {
+   "id": "g|prep-3|math|fr|6#9",
+   "lessonId": "g|prep-3|math|fr|6",
+   "format": "open",
+   "prompt": "Si Df = R - {1 ; 2} et Dg = R - {2 ; 3} (leçon 2-4), relie avec la leçon 2-3 : pourquoi 2 est-il exclu dans les deux fonctions ?",
+   "answer": "Parce que 2 annule un dénominateur dans chacune des deux fonctions ; l’ensemble commun exclut donc 1, 2 et 3.",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une leçon précédente."
+  },
+  {
+   "id": "g|prep-3|math|fr|7#8",
+   "lessonId": "g|prep-3|math|fr|7",
+   "format": "open",
+   "prompt": "Relie les opérations sur les fractions algébriques (leçon 2-5) à l’ensemble de définition commun (leçon 2-4) : que faut-il préciser avant d’additionner a/b + c/d ?",
+   "answer": "Il faut préciser l’ensemble de définition commun, car l’addition n’est valable que pour les valeurs où les deux dénominateurs ne s’annulent pas.",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une leçon précédente."
+  },
+  {
+   "id": "g|prep-3|math|fr|8#11",
+   "lessonId": "g|prep-3|math|fr|8",
+   "format": "open",
+   "prompt": "Pour trouver les zéros réels de f(X) = X^2 + 4 dans l’évaluation de l’unité 2, quelle leçon de l’unité utilise-t-on et que cherche-t-on ?",
+   "answer": "La leçon 2-2 : on cherche les valeurs de x pour lesquelles f(x) = 0, ici X^2 + 4 = 0, qui n’a pas de solution réelle.",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une leçon précédente."
+  },
+  {
+   "id": "g|prep-3|math|fr|9#9",
+   "lessonId": "g|prep-3|math|fr|9",
+   "format": "open",
+   "prompt": "Relie la similitude des polygones (leçon 3-1) à la leçon 3-2 : pourquoi suffit-il que deux angles soient égaux pour que deux triangles soient semblables ?",
+   "answer": "Parce que dans un triangle l’égalité de deux angles entraîne l’égalité du troisième ; les côtés correspondants sont alors proportionnels, ce qui réalise la similitude.",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une leçon précédente."
+  },
+  {
+   "id": "g|prep-3|math|fr|10#9",
+   "lessonId": "g|prep-3|math|fr|10",
+   "format": "open",
+   "prompt": "Relie le premier cas de similitude des triangles (leçon 3-2) au rapport de similitude de la leçon 3-1 : que devient le rapport des longueurs ?",
+   "answer": "Le rapport des longueurs des côtés correspondants est constant ; c’est le rapport de similitude.",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une leçon précédente."
+  },
+  {
+   "id": "g|prep-3|math|fr|11#9",
+   "lessonId": "g|prep-3|math|fr|11",
+   "format": "open",
+   "prompt": "Relie l’homothétie (leçon 3-3) à la similitude des polygones (leçon 3-1) : pourquoi l’image d’une figure par une homothétie lui est-elle semblable ?",
+   "answer": "Parce que l’homothétie multiplie toutes les longueurs par le même rapport : les côtés restent proportionnels et les angles sont conservés.",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une leçon précédente."
+  },
+  {
+   "id": "g|prep-3|math|fr|12#9",
+   "lessonId": "g|prep-3|math|fr|12",
+   "format": "open",
+   "prompt": "Relie les rapports trigonométriques (leçon 3-4) à la similitude des triangles (leçon 3-2) : pourquoi sin θ ne dépend-il pas de la taille du triangle rectangle ?",
+   "answer": "Parce que deux triangles rectangles ayant le même angle aigu sont semblables ; le rapport des côtés correspondants est donc constant.",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une leçon précédente."
+  },
+  {
+   "id": "g|prep-3|math|fr|13#9",
+   "lessonId": "g|prep-3|math|fr|13",
+   "format": "open",
+   "prompt": "Relie les valeurs de sin 30° et cos 60° (leçon 3-5) aux rapports trigonométriques (leçon 3-4) : que remarque-t-on ?",
+   "answer": "sin 30° = cos 60° = 1/2 : le sinus d’un angle est égal au cosinus de son complémentaire.",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une leçon précédente."
+  },
+  {
+   "id": "g|prep-3|math|fr|14#9",
+   "lessonId": "g|prep-3|math|fr|14",
+   "format": "open",
+   "prompt": "Relie la notion de pente (leçon 3-6) à l’équation de la droite (leçon 3-7) : où lit-on la pente dans y = mx + b ?",
+   "answer": "Dans le coefficient m de x ; b est l’ordonnée à l’origine.",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une leçon précédente."
+  },
+  {
+   "id": "g|prep-3|math|fr|15#9",
+   "lessonId": "g|prep-3|math|fr|15",
+   "format": "open",
+   "prompt": "Relie l’équation de la droite (leçon 3-7) aux pentes des droites parallèles et perpendiculaires (leçon 3-6) : comment reconnaître deux droites parallèles à partir de leurs équations ?",
+   "answer": "On isole y pour lire la pente : deux droites sont parallèles si elles ont la même pente, et perpendiculaires si le produit de leurs pentes vaut -1.",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une leçon précédente."
+  },
+  {
+   "id": "g|prep-3|math|fr|16#9",
+   "lessonId": "g|prep-3|math|fr|16",
+   "format": "open",
+   "prompt": "Pour trouver la pente de la droite d’équation 2x - 3y - 3 = 0 dans l’évaluation de l’unité 3, quelles leçons utilise-t-on ?",
+   "answer": "La leçon 3-7 (forme de l’équation de la droite) et la leçon 3-6 (notion de pente) : on isole y, y = (2/3)x - 1, donc m = 2/3.",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une leçon précédente."
+  },
+  {
+   "id": "g|prep-3|math|fr|17#22",
+   "lessonId": "g|prep-3|math|fr|17",
+   "format": "open",
+   "prompt": "Relie les mesures de dispersion (leçon 4-1) à la moyenne : que mesure l’écart-type par rapport à la moyenne ?",
+   "answer": "L’écart-type mesure la dispersion des valeurs autour de la moyenne : plus il est grand, plus les valeurs sont éloignées de la moyenne.",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une leçon précédente."
+  },
+  {
+   "id": "g|prep-3|math|fr|18#12",
+   "lessonId": "g|prep-3|math|fr|18",
+   "format": "open",
+   "prompt": "Relie l’étendue et l’écart-type de la leçon 4-1 : quelle différence y a-t-il entre ces deux mesures de dispersion ?",
+   "answer": "L’étendue ne dépend que de la plus grande et de la plus petite valeur, alors que l’écart-type tient compte de toutes les valeurs et de leur écart à la moyenne.",
+   "generated": true,
+   "sourcePage": 105,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une leçon précédente."
+  },
+  {
+   "id": "g|prep-3|math|fr|19#13",
+   "lessonId": "g|prep-3|math|fr|19",
+   "format": "open",
+   "prompt": "Relie l’axe de symétrie d’une fonction quadratique (leçon 2-1) aux zéros réels (leçon 2-2) : quel est le lien entre eux ?",
+   "answer": "L’axe de symétrie passe par le milieu du segment joignant les deux zéros réels, lorsqu’ils existent.",
+   "generated": true,
+   "sourcePage": 107,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une leçon précédente."
+  },
+  {
+   "id": "g|prep-3|math|fr|0#104",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "open",
+   "prompt": "Dans la leçon 1-1, (x^m)^n = x^{mn}. Relie avec la leçon 1-2 : que devient une équation comme 8^x = 2^{x+3} quand on écrit 8 comme une puissance de 2 ?",
+   "answer": "On écrit 8 = 2^3, donc 2^{3x} = 2^{x+3}, et l’identification des exposants donne 3x = x + 3, soit x = 3/2.",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|1#103",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "open",
+   "prompt": "La leçon 1-2 résout 1024 = 2^n. Relie avec la leçon 1-1 : pourquoi peut-on écrire 1024 sous forme de puissance d’un produit de puissances ?",
+   "answer": "Parce que 1024 = 2^10, et la règle du produit de puissances de même base de la leçon 1-1 permet d’écrire 2^10 = 2^4 × 2^6 = (2^2)^5.",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|2#14",
+   "lessonId": "g|prep-3|math|fr|2",
+   "format": "open",
+   "prompt": "Dans l’évaluation de l’unité 1, on simplifie (3^x × 27^x) ÷ 81^x. Relie : quelles règles des leçons 1-1 et 1-2 faut-il combiner ?",
+   "answer": "On écrit 27 = 3^3 et 81 = 3^4, puis on applique le produit de puissances (3^x × 3^{3x} = 3^{4x}) et la puissance d’une puissance (3^{4x} ÷ 3^{4x}) pour simplifier.",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|3#100",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "open",
+   "prompt": "La leçon 2-1 donne la forme de la courbe (parabole). Relie avec la leçon 4-1 : quel rôle joue l’axe de symétrie dans la lecture d’une série de valeurs ?",
+   "answer": "L’axe de symétrie partage la parabole en deux parties symétriques ; de même, la moyenne d’une série sert de centre autour duquel on mesure la dispersion.",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|4#10",
+   "lessonId": "g|prep-3|math|fr|4",
+   "format": "open",
+   "prompt": "La leçon 2-2 définit les zéros réels. Relie avec la leçon 2-5 : pourquoi doit-on factoriser avant d’additionner deux fractions rationnelles dont les dénominateurs contiennent des polynômes ?",
+   "answer": "Parce que la factorisation fait apparaître les valeurs interdites (les zéros des dénominateurs) et permet de trouver le dénominateur commun.",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|5#10",
+   "lessonId": "g|prep-3|math|fr|5",
+   "format": "open",
+   "prompt": "La leçon 2-3 exclut les valeurs qui annulent le dénominateur. Relie avec la leçon 2-2 : ces valeurs sont-elles des zéros de la fonction rationnelle ?",
+   "answer": "Non : ce sont les zéros du dénominateur, donc des valeurs exclues du domaine, et non des zéros de la fonction.",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|6#10",
+   "lessonId": "g|prep-3|math|fr|6",
+   "format": "open",
+   "prompt": "La leçon 2-4 définit l’ensemble de définition commun. Relie avec la leçon 2-5 : dans quel ordre fait-on le calcul du domaine et les opérations sur les fractions ?",
+   "answer": "On détermine d’abord l’ensemble de définition commun, puis on effectue les opérations pour les valeurs de cet ensemble seulement.",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|7#9",
+   "lessonId": "g|prep-3|math|fr|7",
+   "format": "open",
+   "prompt": "La leçon 2-5 donne a/b ÷ c/d = (a × d) / (b × c). Relie avec la leçon 2-4 : quelles valeurs faut-il exclure dans ce quotient ?",
+   "answer": "Toutes les valeurs qui annulent b ou c, car c devient un dénominateur après l’inversion.",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|8#12",
+   "lessonId": "g|prep-3|math|fr|8",
+   "format": "open",
+   "prompt": "Dans l’évaluation de l’unité 2, on demande l’ensemble de définition de f(X) = (X^2 - 3X) ÷ (X^2 - 4). Relie : quelles leçons faut-il utiliser ?",
+   "answer": "Les leçons 2-3 (valeurs interdites) et 2-2 (zéros du dénominateur) : X^2 - 4 = 0 donne X = 2 ou X = -2, donc Df = R - {-2 ; 2}.",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|9#10",
+   "lessonId": "g|prep-3|math|fr|9",
+   "format": "open",
+   "prompt": "La leçon 3-1 définit deux polygones semblables. Relie avec la leçon 3-3 : l’homothétie conserve-t-elle les angles ?",
+   "answer": "Oui : l’homothétie conserve les angles et multiplie les longueurs par un même rapport, donc l’image est semblable à la figure de départ.",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|10#10",
+   "lessonId": "g|prep-3|math|fr|10",
+   "format": "open",
+   "prompt": "La leçon 3-2 donne le premier cas de similitude des triangles. Relie avec la leçon 3-4 : comment ce cas justifie-t-il la constance des rapports trigonométriques ?",
+   "answer": "Deux triangles rectangles ayant le même angle aigu sont semblables (cas des deux angles), donc les rapports des côtés correspondants sont égaux quelle que soit la taille du triangle.",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|11#10",
+   "lessonId": "g|prep-3|math|fr|11",
+   "format": "open",
+   "prompt": "La leçon 3-3 définit le rapport d’une homothétie. Relie avec la leçon 3-1 : que devient le rapport des aires quand le rapport de l’homothétie est k ?",
+   "answer": "Les longueurs sont multipliées par k, donc les aires sont multipliées par k^2.",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|12#10",
+   "lessonId": "g|prep-3|math|fr|12",
+   "format": "open",
+   "prompt": "La leçon 3-4 définit sin, cos et tan dans un triangle rectangle. Relie avec la leçon 3-6 : que représente tan θ par rapport à la pente d’une droite ?",
+   "answer": "tan θ est le rapport entre le côté opposé et le côté adjacent, c’est-à-dire la pente de la droite qui fait l’angle θ avec l’horizontale.",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|13#10",
+   "lessonId": "g|prep-3|math|fr|13",
+   "format": "open",
+   "prompt": "La leçon 3-5 donne sin 30° = 1/2 et cos 30° = √3/2. Relie avec la leçon 3-4 : comment retrouve-t-on ces valeurs à partir d’un triangle équilatéral coupé en deux ?",
+   "answer": "En coupant un triangle équilatéral de côté 1 en deux, on obtient un triangle rectangle d’hypoténuse 1 et de côtés 1/2 et √3/2 ; les rapports donnent sin 30° et cos 30°.",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|14#10",
+   "lessonId": "g|prep-3|math|fr|14",
+   "format": "open",
+   "prompt": "La leçon 3-6 dit que deux droites perpendiculaires ont des pentes dont le produit vaut -1. Relie avec la leçon 3-7 : comment écrire l’équation d’une droite perpendiculaire à une droite donnée passant par un point ?",
+   "answer": "On prend l’opposé de l’inverse de la pente donnée, puis on écrit l’équation avec cette pente et le point donné.",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|15#10",
+   "lessonId": "g|prep-3|math|fr|15",
+   "format": "open",
+   "prompt": "La leçon 3-7 donne y = mx + b. Relie avec la leçon 3-6 : comment lire le parallélisme et la perpendicularité directement sur deux équations ?",
+   "answer": "On isole y dans les deux équations : les pentes égales donnent des droites parallèles, et le produit des pentes égal à -1 donne des droites perpendiculaires.",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|16#10",
+   "lessonId": "g|prep-3|math|fr|16",
+   "format": "open",
+   "prompt": "Dans l’évaluation de l’unité 3, on demande l’image de B(2 ; 4) par une homothétie de centre O et de rapport 2. Relie : quelle leçon fournit la règle utilisée ?",
+   "answer": "La leçon 3-3 sur l’homothétie : l’image de B par l’homothétie de centre O et de rapport 2 est B’(4 ; 8).",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|17#23",
+   "lessonId": "g|prep-3|math|fr|17",
+   "format": "open",
+   "prompt": "La leçon 4-1 définit l’écart-type. Relie avec la leçon 3-7 : à quoi sert la moyenne dans le calcul de l’écart-type ?",
+   "answer": "La moyenne est le centre de référence : on calcule les écarts de chaque valeur à la moyenne, puis on en fait la moyenne des carrés avant de prendre la racine carrée.",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|18#13",
+   "lessonId": "g|prep-3|math|fr|18",
+   "format": "open",
+   "prompt": "Dans l’évaluation de l’unité 4, on donne l’étendue des valeurs 7 - 3k ; 7 + 6k ; 7 - k ; 7 + k égale à 18. Relie avec la leçon 4-1 : quelle mesure de dispersion utilise-t-on ici ?",
+   "answer": "L’étendue, c’est-à-dire la différence entre la plus grande et la plus petite valeur : (7 + 6k) - (7 - 3k) = 9k = 18, donc k = 2.",
+   "generated": true,
+   "sourcePage": 105,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|19#14",
+   "lessonId": "g|prep-3|math|fr|19",
+   "format": "open",
+   "prompt": "Dans l’évaluation finale, on demande l’axe de symétrie de f(X) = X^2 - 4X + 3. Relie avec les leçons 2-1 et 2-2 : comment les zéros réels donnent-ils cet axe ?",
+   "answer": "Les zéros réels sont X = 1 et X = 3 ; l’axe de symétrie passe par leur milieu, donc X = 2.",
+   "generated": true,
+   "sourcePage": 107,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|0#105",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "open",
+   "prompt": "Relie la règle de la puissance d’une puissance (x^m)^n = x^{mn} à la règle du produit de puissances de même base x^m × x^n = x^{m+n} : donne un exemple où les deux s’appliquent ensemble.",
+   "answer": "Par exemple (x^2)^3 × x^4 = x^6 × x^4 = x^{10} : on multiplie d’abord les exposants, puis on les additionne.",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|0#106",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "open",
+   "prompt": "Relie x^0 = 1 à la règle de la puissance d’une puissance : que vaut (x^3)^0 et pourquoi ?",
+   "answer": "(x^3)^0 = x^{3×0} = x^0 = 1, car tout nombre non nul à la puissance 0 vaut 1.",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|0#107",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "open",
+   "prompt": "Relie la règle (x^m)^n = x^{mn} à l’écriture scientifique : que vaut (10^3)^2 ?",
+   "answer": "(10^3)^2 = 10^6 = 1 000 000.",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|0#108",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "open",
+   "prompt": "Relie x^{-n} = 1/x^n à la règle de la puissance d’une puissance : que vaut (x^{-2})^3 ?",
+   "answer": "(x^{-2})^3 = x^{-6} = 1/x^6.",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|0#109",
+   "lessonId": "g|prep-3|math|fr|0",
+   "format": "open",
+   "prompt": "Relie la règle de la puissance d’une puissance au calcul du volume d’un cube dont l’arête mesure 2^2 : quel est le volume ?",
+   "answer": "Le volume est (2^2)^3 = 2^6 = 64.",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|1#104",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "open",
+   "prompt": "Relie la résolution de 2^x = 32 à la leçon 1-1 : quelle règle permet d’écrire 32 comme une puissance de 2 ?",
+   "answer": "On écrit 32 = 2^5 (produit de puissances de même base), puis on identifie les exposants : x = 5.",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|1#105",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "open",
+   "prompt": "Relie l’équation 2^{x^2} = 16 à la leçon 2-1 : pourquoi obtient-on deux solutions ?",
+   "answer": "Parce que 16 = 2^4 donne x^2 = 4, équation du second degré dont les solutions sont x = 2 et x = -2.",
+   "generated": true,
+   "sourcePage": 8,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|1#106",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "open",
+   "prompt": "Relie 9^x = 27 à la leçon 1-1 : comment compare-t-on les exposants en écrivant les deux membres en base 3 ?",
+   "answer": "9^x = (3^2)^x = 3^{2x} et 27 = 3^3, donc 2x = 3 et x = 3/2.",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|1#107",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "open",
+   "prompt": "Relie (1/2)^x = 8 à la règle des exposants négatifs de la leçon 1-1 : quelle est la valeur de x ?",
+   "answer": "(1/2)^x = 2^{-x} et 8 = 2^3, donc -x = 3 et x = -3.",
+   "generated": true,
+   "sourcePage": 10,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|1#108",
+   "lessonId": "g|prep-3|math|fr|1",
+   "format": "open",
+   "prompt": "Relie la suite des puissances de 2 (2, 4, 8, 16, ...) à une équation exponentielle : quel rapport constant relie deux termes consécutifs ?",
+   "answer": "Le rapport est constant et vaut 2 : chaque terme s’obtient en multipliant le précédent par 2.",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|3#101",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "open",
+   "prompt": "Relie la parabole de la leçon 2-1 aux zéros réels de la leçon 2-2 : combien de zéros réels a une parabole qui ne coupe pas l’axe des abscisses ?",
+   "answer": "Aucun zéro réel : l’équation f(X) = 0 n’a pas de solution réelle.",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|3#102",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "open",
+   "prompt": "Relie le sommet de la parabole à son axe de symétrie : quel est le lien entre les deux ?",
+   "answer": "L’axe de symétrie est la droite verticale passant par le sommet ; le sommet est donc le point de la parabole situé sur cet axe.",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|3#103",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "open",
+   "prompt": "Relie la fonction quadratique (leçon 2-1) à l’équation de la droite (leçon 3-7) : combien de points d’intersection une parabole et une droite peuvent-elles avoir au maximum ?",
+   "answer": "Deux au maximum, car l’égalité des deux expressions conduit à une équation du second degré.",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|3#104",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "open",
+   "prompt": "Relie le signe du coefficient a dans f(X) = aX^2 + bX + c au sens d’ouverture de la parabole : que dire du sommet ?",
+   "answer": "Si a > 0 la parabole s’ouvre vers le haut et le sommet est un minimum ; si a < 0 elle s’ouvre vers le bas et le sommet est un maximum.",
+   "generated": true,
+   "sourcePage": 19,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|3#105",
+   "lessonId": "g|prep-3|math|fr|3",
+   "format": "open",
+   "prompt": "Relie f(X) = X^2 - 4X + 3 aux zéros réels 1 et 3 (leçon 2-2) : comment en déduit-on l’équation de l’axe de symétrie ?",
+   "answer": "L’axe de symétrie passe par le milieu de [1 ; 3], donc son équation est X = 2.",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored",
+   "answerNote": "Question de liaison entre la leçon et une autre leçon."
+  },
+  {
+   "id": "g|prep-3|math|fr|18#14",
+   "lessonId": "g|prep-3|math|fr|18",
+   "format": "open",
+   "prompt": "Complète : D'après la boîte à moustaches ci-contre , si l'écart interquartile est 22 , alors le quartile inférieur est ............ ( la boîte va de k à 40 sur un axe marqué 10 ; k ; 24 ; 40 ; 55 )",
+   "answer": "40 - k = 22 , donc le quartile inférieur k = 18",
+   "generated": true,
+   "sourcePage": 105,
+   "source": "printed"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -7008,7 +7597,7 @@
     "x^2 = 9",
     "3x − 4 = 1"
    ],
-   "id": "g|prep-3|math|fr|1#114"
+   "id": "g|prep-3|math|fr|1#113"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -7024,7 +7613,7 @@
     "x < y",
     "x × y = 1"
    ],
-   "id": "g|prep-3|math|fr|1#115"
+   "id": "g|prep-3|math|fr|1#114"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -7040,7 +7629,7 @@
     "5",
     "15"
    ],
-   "id": "g|prep-3|math|fr|1#116"
+   "id": "g|prep-3|math|fr|1#115"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -7050,7 +7639,7 @@
    "generated": true,
    "sourcePage": 8,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#117"
+   "id": "g|prep-3|math|fr|1#116"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -7060,7 +7649,7 @@
    "generated": true,
    "sourcePage": 8,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#118"
+   "id": "g|prep-3|math|fr|1#117"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -7070,7 +7659,7 @@
    "generated": true,
    "sourcePage": 9,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#119"
+   "id": "g|prep-3|math|fr|1#118"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -7080,7 +7669,7 @@
    "generated": true,
    "sourcePage": 9,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#120"
+   "id": "g|prep-3|math|fr|1#119"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -7090,7 +7679,7 @@
    "generated": true,
    "sourcePage": 9,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#121"
+   "id": "g|prep-3|math|fr|1#120"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -7100,7 +7689,7 @@
    "generated": true,
    "sourcePage": 7,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#122"
+   "id": "g|prep-3|math|fr|1#121"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -7116,7 +7705,7 @@
     "12",
     "16"
    ],
-   "id": "g|prep-3|math|fr|1#123"
+   "id": "g|prep-3|math|fr|1#122"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -7126,7 +7715,7 @@
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#124"
+   "id": "g|prep-3|math|fr|1#123"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -7136,7 +7725,7 @@
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#125"
+   "id": "g|prep-3|math|fr|1#124"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -7146,7 +7735,7 @@
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#126"
+   "id": "g|prep-3|math|fr|1#125"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -7156,7 +7745,7 @@
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#127"
+   "id": "g|prep-3|math|fr|1#126"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -7166,7 +7755,7 @@
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#128"
+   "id": "g|prep-3|math|fr|1#127"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -7176,7 +7765,7 @@
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#129"
+   "id": "g|prep-3|math|fr|1#128"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -7186,7 +7775,7 @@
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#130"
+   "id": "g|prep-3|math|fr|1#129"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -7196,7 +7785,7 @@
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#131"
+   "id": "g|prep-3|math|fr|1#130"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -7206,7 +7795,7 @@
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#132"
+   "id": "g|prep-3|math|fr|1#131"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -7216,7 +7805,7 @@
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#133"
+   "id": "g|prep-3|math|fr|1#132"
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
@@ -7226,7 +7815,7 @@
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "g|prep-3|math|fr|1#134"
+   "id": "g|prep-3|math|fr|1#133"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -7375,22 +7964,12 @@
   {
    "lessonId": "g|prep-3|math|fr|0",
    "format": "open",
-   "prompt": "Si : 2 = 3^a , trouve la valeur de : 9^a + (27)^a .",
-   "answer": "12",
-   "generated": true,
-   "sourcePage": 6,
-   "source": "authored",
-   "id": "g|prep-3|math|fr|0#129"
-  },
-  {
-   "lessonId": "g|prep-3|math|fr|0",
-   "format": "open",
    "prompt": "Trouve l'aire d'un carré dont la diagonale mesure 2X^2 cm , sous la forme la plus simple .",
    "answer": "2X^4 cm²",
    "generated": true,
    "sourcePage": 6,
    "source": "authored",
-   "id": "g|prep-3|math|fr|0#130"
+   "id": "g|prep-3|math|fr|0#129"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -7400,7 +7979,7 @@
    "generated": true,
    "sourcePage": 6,
    "source": "authored",
-   "id": "g|prep-3|math|fr|0#131"
+   "id": "g|prep-3|math|fr|0#130"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -7410,7 +7989,7 @@
    "generated": true,
    "sourcePage": 6,
    "source": "authored",
-   "id": "g|prep-3|math|fr|0#132"
+   "id": "g|prep-3|math|fr|0#131"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -7420,7 +7999,7 @@
    "generated": true,
    "sourcePage": 6,
    "source": "authored",
-   "id": "g|prep-3|math|fr|0#133"
+   "id": "g|prep-3|math|fr|0#132"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -7430,7 +8009,7 @@
    "generated": true,
    "sourcePage": 6,
    "source": "authored",
-   "id": "g|prep-3|math|fr|0#134"
+   "id": "g|prep-3|math|fr|0#133"
   },
   {
    "lessonId": "g|prep-3|math|fr|0",
@@ -7440,7 +8019,7 @@
    "generated": true,
    "sourcePage": 6,
    "source": "authored",
-   "id": "g|prep-3|math|fr|0#135"
+   "id": "g|prep-3|math|fr|0#134"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -7455,22 +8034,12 @@
   {
    "lessonId": "g|prep-3|math|fr|3",
    "format": "blank",
-   "prompt": "La courbe de la fonction quadratique s'appelle ______ .",
-   "answer": "une parabole",
-   "generated": true,
-   "sourcePage": 14,
-   "source": "authored",
-   "id": "g|prep-3|math|fr|3#114"
-  },
-  {
-   "lessonId": "g|prep-3|math|fr|3",
-   "format": "blank",
    "prompt": "La parabole est une courbe symétrique par rapport à une droite verticale appelée ______ qui passe par le sommet de la parabole .",
    "answer": "axe de symétrie",
    "generated": true,
    "sourcePage": 14,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#115"
+   "id": "g|prep-3|math|fr|3#114"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -7480,7 +8049,7 @@
    "generated": true,
    "sourcePage": 14,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#116"
+   "id": "g|prep-3|math|fr|3#115"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -7496,7 +8065,7 @@
     "est ouverte vers le bas et admet une valeur minimale au sommet",
     "est ouverte vers le bas et admet une valeur maximale au sommet"
    ],
-   "id": "g|prep-3|math|fr|3#117"
+   "id": "g|prep-3|math|fr|3#116"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -7506,7 +8075,7 @@
    "generated": true,
    "sourcePage": 14,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#118"
+   "id": "g|prep-3|math|fr|3#117"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -7522,7 +8091,7 @@
     "14.7",
     "19.6"
    ],
-   "id": "g|prep-3|math|fr|3#119"
+   "id": "g|prep-3|math|fr|3#118"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -7538,7 +8107,7 @@
     "3",
     "4"
    ],
-   "id": "g|prep-3|math|fr|3#120"
+   "id": "g|prep-3|math|fr|3#119"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -7548,7 +8117,7 @@
    "generated": true,
    "sourcePage": 16,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#121"
+   "id": "g|prep-3|math|fr|3#120"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -7564,67 +8133,7 @@
     "l'origine du repère",
     "l'ordonnée à l'origine"
    ],
-   "id": "g|prep-3|math|fr|3#122"
-  },
-  {
-   "lessonId": "g|prep-3|math|fr|3",
-   "format": "open",
-   "prompt": "Représente graphiquement la fonction f telle que f(X) = X^2 − 4X + 7 , en indiquant sur le graphique son axe de symétrie , et trouve la valeur maximale ou minimale de la fonction .",
-   "answer": "Axe de symétrie X = 2 , sommet de la parabole (2 ; 3) , valeur minimale = 3",
-   "generated": true,
-   "sourcePage": 21,
-   "source": "authored",
-   "id": "g|prep-3|math|fr|3#123"
-  },
-  {
-   "lessonId": "g|prep-3|math|fr|3",
-   "format": "open",
-   "prompt": "Représente graphiquement la fonction f telle que f(X) = X^2 − 3 , en indiquant sur le graphique son axe de symétrie , et trouve la valeur maximale ou minimale de la fonction .",
-   "answer": "Axe de symétrie X = 0 , sommet de la parabole (0 ; −3) , valeur minimale = −3",
-   "generated": true,
-   "sourcePage": 21,
-   "source": "authored",
-   "id": "g|prep-3|math|fr|3#124"
-  },
-  {
-   "lessonId": "g|prep-3|math|fr|3",
-   "format": "open",
-   "prompt": "Représente graphiquement la fonction f telle que f(X) = 2X − X^2 , en indiquant sur le graphique son axe de symétrie , et trouve la valeur maximale ou minimale de la fonction .",
-   "answer": "Axe de symétrie X = 1 , sommet de la parabole (1 ; 1) , valeur maximale = 1",
-   "generated": true,
-   "sourcePage": 21,
-   "source": "authored",
-   "id": "g|prep-3|math|fr|3#125"
-  },
-  {
-   "lessonId": "g|prep-3|math|fr|3",
-   "format": "open",
-   "prompt": "Représente graphiquement la fonction f telle que f(X) = 6 + 2X − X^2 , en indiquant sur le graphique son axe de symétrie , et trouve la valeur maximale ou minimale de la fonction .",
-   "answer": "Axe de symétrie X = 1 , sommet de la parabole (1 ; 7) , valeur maximale = 7",
-   "generated": true,
-   "sourcePage": 21,
-   "source": "authored",
-   "id": "g|prep-3|math|fr|3#126"
-  },
-  {
-   "lessonId": "g|prep-3|math|fr|3",
-   "format": "open",
-   "prompt": "Représente graphiquement la fonction f telle que f(X) = (X − 1)^2 + 2 , en indiquant sur le graphique son axe de symétrie , et trouve la valeur maximale ou minimale de la fonction .",
-   "answer": "Axe de symétrie X = 1 , sommet de la parabole (1 ; 2) , valeur minimale = 2",
-   "generated": true,
-   "sourcePage": 21,
-   "source": "authored",
-   "id": "g|prep-3|math|fr|3#127"
-  },
-  {
-   "lessonId": "g|prep-3|math|fr|3",
-   "format": "open",
-   "prompt": "Représente graphiquement la fonction f telle que f(X) = (X + 3)^2 − 1 , en indiquant sur le graphique son axe de symétrie , et trouve la valeur maximale ou minimale de la fonction .",
-   "answer": "Axe de symétrie X = −3 , sommet de la parabole (−3 ; −1) , valeur minimale = −1",
-   "generated": true,
-   "sourcePage": 21,
-   "source": "authored",
-   "id": "g|prep-3|math|fr|3#128"
+   "id": "g|prep-3|math|fr|3#121"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -7634,7 +8143,7 @@
    "generated": true,
    "sourcePage": 21,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#129"
+   "id": "g|prep-3|math|fr|3#122"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -7644,7 +8153,7 @@
    "generated": true,
    "sourcePage": 21,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#130"
+   "id": "g|prep-3|math|fr|3#123"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -7654,7 +8163,7 @@
    "generated": true,
    "sourcePage": 21,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#131"
+   "id": "g|prep-3|math|fr|3#124"
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -7664,7 +8173,7 @@
    "generated": true,
    "sourcePage": 21,
    "source": "authored",
-   "id": "g|prep-3|math|fr|3#132"
+   "id": "g|prep-3|math|fr|3#125"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -7674,7 +8183,7 @@
    "generated": true,
    "sourcePage": 22,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#9"
+   "id": "g|prep-3|math|fr|4#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -7690,7 +8199,7 @@
     "f(2) = 5",
     "f(5) = 2"
    ],
-   "id": "g|prep-3|math|fr|4#10"
+   "id": "g|prep-3|math|fr|4#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -7700,17 +8209,7 @@
    "generated": true,
    "sourcePage": 23,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#11"
-  },
-  {
-   "lessonId": "g|prep-3|math|fr|4",
-   "format": "blank",
-   "prompt": "Pour trouver les zéros réels de la fonction f , on résout l'équation f(x) = ______ .",
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 22,
-   "source": "authored",
-   "id": "g|prep-3|math|fr|4#12"
+   "id": "g|prep-3|math|fr|4#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -7726,7 +8225,7 @@
     "{5}",
     "{0}"
    ],
-   "id": "g|prep-3|math|fr|4#13"
+   "id": "g|prep-3|math|fr|4#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -7742,7 +8241,7 @@
     "{-27}",
     "{27}"
    ],
-   "id": "g|prep-3|math|fr|4#14"
+   "id": "g|prep-3|math|fr|4#15"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -7758,7 +8257,7 @@
     "{3}",
     "{-3}"
    ],
-   "id": "g|prep-3|math|fr|4#15"
+   "id": "g|prep-3|math|fr|4#16"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -7774,7 +8273,7 @@
     "f(x) = x - 9",
     "f(x) = 7"
    ],
-   "id": "g|prep-3|math|fr|4#16"
+   "id": "g|prep-3|math|fr|4#17"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -7784,7 +8283,7 @@
    "generated": true,
    "sourcePage": 22,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#17"
+   "id": "g|prep-3|math|fr|4#18"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -7800,7 +8299,7 @@
     "est de degré un",
     "est de degré deux"
    ],
-   "id": "g|prep-3|math|fr|4#18"
+   "id": "g|prep-3|math|fr|4#19"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -7810,7 +8309,7 @@
    "generated": true,
    "sourcePage": 26,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#19"
+   "id": "g|prep-3|math|fr|4#20"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -7820,7 +8319,7 @@
    "generated": true,
    "sourcePage": 26,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#20"
+   "id": "g|prep-3|math|fr|4#21"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -7830,7 +8329,7 @@
    "generated": true,
    "sourcePage": 26,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#21"
+   "id": "g|prep-3|math|fr|4#22"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -7840,7 +8339,7 @@
    "generated": true,
    "sourcePage": 26,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#22"
+   "id": "g|prep-3|math|fr|4#23"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -7850,7 +8349,7 @@
    "generated": true,
    "sourcePage": 26,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#23"
+   "id": "g|prep-3|math|fr|4#24"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -7860,7 +8359,7 @@
    "generated": true,
    "sourcePage": 26,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#24"
+   "id": "g|prep-3|math|fr|4#25"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -7870,7 +8369,7 @@
    "generated": true,
    "sourcePage": 27,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#9"
+   "id": "g|prep-3|math|fr|5#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -7880,7 +8379,7 @@
    "generated": true,
    "sourcePage": 27,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#10"
+   "id": "g|prep-3|math|fr|5#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -7896,23 +8395,7 @@
     "(x^(1/2)+1)/x",
     "(x+√2)/x"
    ],
-   "id": "g|prep-3|math|fr|5#11"
-  },
-  {
-   "lessonId": "g|prep-3|math|fr|5",
-   "format": "mcq",
-   "prompt": "La fraction algébrique rationnelle (x+2)/(x^2-4) n'est pas définie pour :",
-   "answer": "x = -2",
-   "generated": true,
-   "sourcePage": 27,
-   "source": "authored",
-   "options": [
-    "x = -2",
-    "x = 2",
-    "x = 0",
-    "x = 4"
-   ],
-   "id": "g|prep-3|math|fr|5#12"
+   "id": "g|prep-3|math|fr|5#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -7922,7 +8405,7 @@
    "generated": true,
    "sourcePage": 27,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#13"
+   "id": "g|prep-3|math|fr|5#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -7932,7 +8415,7 @@
    "generated": true,
    "sourcePage": 27,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#14"
+   "id": "g|prep-3|math|fr|5#15"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -7942,7 +8425,7 @@
    "generated": true,
    "sourcePage": 27,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#15"
+   "id": "g|prep-3|math|fr|5#16"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -7958,7 +8441,7 @@
     "(x^2+1)/(x-1)",
     "(2x)/(x^2+3)"
    ],
-   "id": "g|prep-3|math|fr|5#16"
+   "id": "g|prep-3|math|fr|5#17"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -7968,7 +8451,7 @@
    "generated": true,
    "sourcePage": 27,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#17"
+   "id": "g|prep-3|math|fr|5#18"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -7978,7 +8461,7 @@
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#18"
+   "id": "g|prep-3|math|fr|5#19"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -7988,7 +8471,7 @@
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#19"
+   "id": "g|prep-3|math|fr|5#20"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -7998,7 +8481,7 @@
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#20"
+   "id": "g|prep-3|math|fr|5#21"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -8008,7 +8491,7 @@
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#21"
+   "id": "g|prep-3|math|fr|5#22"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -8018,7 +8501,7 @@
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#22"
+   "id": "g|prep-3|math|fr|5#23"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -8028,7 +8511,7 @@
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#23"
+   "id": "g|prep-3|math|fr|5#24"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -8038,7 +8521,7 @@
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#24"
+   "id": "g|prep-3|math|fr|5#25"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -8048,7 +8531,7 @@
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#25"
+   "id": "g|prep-3|math|fr|5#26"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -8058,7 +8541,7 @@
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#26"
+   "id": "g|prep-3|math|fr|5#27"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -8068,7 +8551,7 @@
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#27"
+   "id": "g|prep-3|math|fr|5#28"
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -8078,7 +8561,7 @@
    "generated": true,
    "sourcePage": 32,
    "source": "authored",
-   "id": "g|prep-3|math|fr|5#28"
+   "id": "g|prep-3|math|fr|5#29"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -8088,7 +8571,7 @@
    "generated": true,
    "sourcePage": 33,
    "source": "authored",
-   "id": "g|prep-3|math|fr|6#9"
+   "id": "g|prep-3|math|fr|6#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -8098,7 +8581,7 @@
    "generated": true,
    "sourcePage": 33,
    "source": "authored",
-   "id": "g|prep-3|math|fr|6#10"
+   "id": "g|prep-3|math|fr|6#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -8114,7 +8597,7 @@
     "l'ensemble des zéros des deux dénominateurs",
     "la réunion des deux domaines"
    ],
-   "id": "g|prep-3|math|fr|6#11"
+   "id": "g|prep-3|math|fr|6#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -8124,7 +8607,7 @@
    "generated": true,
    "sourcePage": 33,
    "source": "authored",
-   "id": "g|prep-3|math|fr|6#12"
+   "id": "g|prep-3|math|fr|6#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -8134,7 +8617,7 @@
    "generated": true,
    "sourcePage": 33,
    "source": "authored",
-   "id": "g|prep-3|math|fr|6#13"
+   "id": "g|prep-3|math|fr|6#15"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -8150,7 +8633,7 @@
     "on ajoute aux nombres réels les zéros des deux dénominateurs",
     "on multiplie les deux dénominateurs par les numérateurs"
    ],
-   "id": "g|prep-3|math|fr|6#14"
+   "id": "g|prep-3|math|fr|6#16"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -8160,7 +8643,7 @@
    "generated": true,
    "sourcePage": 34,
    "source": "authored",
-   "id": "g|prep-3|math|fr|6#15"
+   "id": "g|prep-3|math|fr|6#17"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -8170,7 +8653,7 @@
    "generated": true,
    "sourcePage": 37,
    "source": "authored",
-   "id": "g|prep-3|math|fr|6#16"
+   "id": "g|prep-3|math|fr|6#18"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -8180,7 +8663,7 @@
    "generated": true,
    "sourcePage": 37,
    "source": "authored",
-   "id": "g|prep-3|math|fr|6#17"
+   "id": "g|prep-3|math|fr|6#19"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -8190,7 +8673,7 @@
    "generated": true,
    "sourcePage": 37,
    "source": "authored",
-   "id": "g|prep-3|math|fr|6#18"
+   "id": "g|prep-3|math|fr|6#20"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -8200,7 +8683,7 @@
    "generated": true,
    "sourcePage": 37,
    "source": "authored",
-   "id": "g|prep-3|math|fr|6#19"
+   "id": "g|prep-3|math|fr|6#21"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -8210,7 +8693,7 @@
    "generated": true,
    "sourcePage": 37,
    "source": "authored",
-   "id": "g|prep-3|math|fr|6#20"
+   "id": "g|prep-3|math|fr|6#22"
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -8220,7 +8703,7 @@
    "generated": true,
    "sourcePage": 37,
    "source": "authored",
-   "id": "g|prep-3|math|fr|6#21"
+   "id": "g|prep-3|math|fr|6#23"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8236,7 +8719,7 @@
     "écrire le résultat sous la forme la plus simple",
     "multiplier les dénominateurs par les numérateurs"
    ],
-   "id": "g|prep-3|math|fr|7#9"
+   "id": "g|prep-3|math|fr|7#10"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8246,7 +8729,7 @@
    "generated": true,
    "sourcePage": 38,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#10"
+   "id": "g|prep-3|math|fr|7#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8256,7 +8739,7 @@
    "generated": true,
    "sourcePage": 38,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#11"
+   "id": "g|prep-3|math|fr|7#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8272,7 +8755,7 @@
     "l'absence d'élément neutre",
     "l'absence d'opposé"
    ],
-   "id": "g|prep-3|math|fr|7#12"
+   "id": "g|prep-3|math|fr|7#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8282,7 +8765,7 @@
    "generated": true,
    "sourcePage": 40,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#13"
+   "id": "g|prep-3|math|fr|7#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8292,7 +8775,7 @@
    "generated": true,
    "sourcePage": 40,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#14"
+   "id": "g|prep-3|math|fr|7#15"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8302,7 +8785,7 @@
    "generated": true,
    "sourcePage": 39,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#15"
+   "id": "g|prep-3|math|fr|7#16"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8312,7 +8795,7 @@
    "generated": true,
    "sourcePage": 38,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#16"
+   "id": "g|prep-3|math|fr|7#17"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8328,7 +8811,7 @@
     "le domaine commun",
     "zéro"
    ],
-   "id": "g|prep-3|math|fr|7#17"
+   "id": "g|prep-3|math|fr|7#18"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8338,7 +8821,7 @@
    "generated": true,
    "sourcePage": 38,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#18"
+   "id": "g|prep-3|math|fr|7#19"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8354,7 +8837,7 @@
     "multiplier , puis diviser , puis additionner",
     "écrire le résultat sous la forme la plus simple , puis factoriser , puis réduire au même dénominateur"
    ],
-   "id": "g|prep-3|math|fr|7#19"
+   "id": "g|prep-3|math|fr|7#20"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8370,7 +8853,7 @@
     "l'associativité",
     "l'existence de l'opposé additif"
    ],
-   "id": "g|prep-3|math|fr|7#20"
+   "id": "g|prep-3|math|fr|7#21"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8380,7 +8863,7 @@
    "generated": true,
    "sourcePage": 44,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#21"
+   "id": "g|prep-3|math|fr|7#22"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8390,7 +8873,7 @@
    "generated": true,
    "sourcePage": 44,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#22"
+   "id": "g|prep-3|math|fr|7#23"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8400,7 +8883,7 @@
    "generated": true,
    "sourcePage": 44,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#23"
+   "id": "g|prep-3|math|fr|7#24"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8410,7 +8893,7 @@
    "generated": true,
    "sourcePage": 44,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#24"
+   "id": "g|prep-3|math|fr|7#25"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8420,7 +8903,7 @@
    "generated": true,
    "sourcePage": 44,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#25"
+   "id": "g|prep-3|math|fr|7#26"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8430,7 +8913,7 @@
    "generated": true,
    "sourcePage": 44,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#26"
+   "id": "g|prep-3|math|fr|7#27"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8440,7 +8923,7 @@
    "generated": true,
    "sourcePage": 44,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#27"
+   "id": "g|prep-3|math|fr|7#28"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8450,7 +8933,7 @@
    "generated": true,
    "sourcePage": 44,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#28"
+   "id": "g|prep-3|math|fr|7#29"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8460,7 +8943,7 @@
    "generated": true,
    "sourcePage": 44,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#29"
+   "id": "g|prep-3|math|fr|7#30"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8470,7 +8953,7 @@
    "generated": true,
    "sourcePage": 44,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#30"
+   "id": "g|prep-3|math|fr|7#31"
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
@@ -8480,7 +8963,7 @@
    "generated": true,
    "sourcePage": 44,
    "source": "authored",
-   "id": "g|prep-3|math|fr|7#31"
+   "id": "g|prep-3|math|fr|7#32"
   },
   {
    "lessonId": "g|prep-3|math|fr|9",
@@ -8496,7 +8979,7 @@
     "leurs aires sont égales",
     "ils ont seulement le même nombre de côtés"
    ],
-   "id": "g|prep-3|math|fr|9#9"
+   "id": "g|prep-3|math|fr|9#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|9",
@@ -8506,7 +8989,7 @@
    "generated": true,
    "sourcePage": 48,
    "source": "authored",
-   "id": "g|prep-3|math|fr|9#10"
+   "id": "g|prep-3|math|fr|9#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|9",
@@ -8516,7 +8999,7 @@
    "generated": true,
    "sourcePage": 48,
    "source": "authored",
-   "id": "g|prep-3|math|fr|9#11"
+   "id": "g|prep-3|math|fr|9#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|9",
@@ -8532,7 +9015,7 @@
     "=",
     "⊥"
    ],
-   "id": "g|prep-3|math|fr|9#12"
+   "id": "g|prep-3|math|fr|9#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|9",
@@ -8542,23 +9025,7 @@
    "generated": true,
    "sourcePage": 48,
    "source": "authored",
-   "id": "g|prep-3|math|fr|9#13"
-  },
-  {
-   "lessonId": "g|prep-3|math|fr|9",
-   "format": "mcq",
-   "prompt": "Le rapport de similitude entre deux polygones est le rapport entre :",
-   "answer": "les longueurs des côtés homologues",
-   "generated": true,
-   "sourcePage": 48,
-   "source": "authored",
-   "options": [
-    "les longueurs des côtés homologues",
-    "les aires des deux polygones",
-    "les périmètres des deux polygones",
-    "les mesures des angles homologues"
-   ],
-   "id": "g|prep-3|math|fr|9#14"
+   "id": "g|prep-3|math|fr|9#15"
   },
   {
    "lessonId": "g|prep-3|math|fr|9",
@@ -8568,7 +9035,7 @@
    "generated": true,
    "sourcePage": 48,
    "source": "authored",
-   "id": "g|prep-3|math|fr|9#15"
+   "id": "g|prep-3|math|fr|9#16"
   },
   {
    "lessonId": "g|prep-3|math|fr|9",
@@ -8584,7 +9051,7 @@
     "la proportionnalité des longueurs de leurs côtés homologues",
     "la vérification simultanée des deux conditions de similitude"
    ],
-   "id": "g|prep-3|math|fr|9#16"
+   "id": "g|prep-3|math|fr|9#17"
   },
   {
    "lessonId": "g|prep-3|math|fr|9",
@@ -8594,33 +9061,7 @@
    "generated": true,
    "sourcePage": 54,
    "source": "authored",
-   "id": "g|prep-3|math|fr|9#17"
-  },
-  {
-   "lessonId": "g|prep-3|math|fr|10",
-   "format": "blank",
-   "prompt": "Si deux angles d'un triangle sont respectivement égaux à deux angles d'un autre triangle , alors les deux triangles sont ______ .",
-   "answer": "semblables",
-   "generated": true,
-   "sourcePage": 55,
-   "source": "authored",
-   "id": "g|prep-3|math|fr|10#9"
-  },
-  {
-   "lessonId": "g|prep-3|math|fr|10",
-   "format": "mcq",
-   "prompt": "Parmi les cas de similitude de deux triangles :",
-   "answer": "l'égalité de deux angles du premier triangle avec deux angles du second triangle",
-   "generated": true,
-   "sourcePage": 55,
-   "source": "authored",
-   "options": [
-    "l'égalité de deux angles du premier triangle avec deux angles du second triangle",
-    "l'égalité des aires des deux triangles",
-    "l'égalité des périmètres des deux triangles",
-    "l'égalité de deux côtés seulement sans les angles"
-   ],
-   "id": "g|prep-3|math|fr|10#10"
+   "id": "g|prep-3|math|fr|9#18"
   },
   {
    "lessonId": "g|prep-3|math|fr|10",
@@ -8698,17 +9139,7 @@
    "generated": true,
    "sourcePage": 62,
    "source": "authored",
-   "id": "g|prep-3|math|fr|11#9"
-  },
-  {
-   "lessonId": "g|prep-3|math|fr|11",
-   "format": "blank",
-   "prompt": "Une figure et son image par homothétie sont ______ .",
-   "answer": "semblables",
-   "generated": true,
-   "sourcePage": 62,
-   "source": "authored",
-   "id": "g|prep-3|math|fr|11#10"
+   "id": "g|prep-3|math|fr|11#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|11",
@@ -8724,7 +9155,7 @@
     "sans aucun rapport",
     "d'une quantité constante ajoutée à chaque côté"
    ],
-   "id": "g|prep-3|math|fr|11#11"
+   "id": "g|prep-3|math|fr|11#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|11",
@@ -8740,7 +9171,7 @@
     "égal à 1",
     "égal à zéro"
    ],
-   "id": "g|prep-3|math|fr|11#12"
+   "id": "g|prep-3|math|fr|11#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|11",
@@ -8750,7 +9181,7 @@
    "generated": true,
    "sourcePage": 63,
    "source": "authored",
-   "id": "g|prep-3|math|fr|11#13"
+   "id": "g|prep-3|math|fr|11#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|11",
@@ -8760,7 +9191,7 @@
    "generated": true,
    "sourcePage": 63,
    "source": "authored",
-   "id": "g|prep-3|math|fr|11#14"
+   "id": "g|prep-3|math|fr|11#15"
   },
   {
    "lessonId": "g|prep-3|math|fr|11",
@@ -8776,7 +9207,7 @@
     "disparaît de la figure",
     "se déplace d'une quantité égale au rapport d'homothétie"
    ],
-   "id": "g|prep-3|math|fr|11#15"
+   "id": "g|prep-3|math|fr|11#16"
   },
   {
    "lessonId": "g|prep-3|math|fr|11",
@@ -8786,7 +9217,7 @@
    "generated": true,
    "sourcePage": 64,
    "source": "authored",
-   "id": "g|prep-3|math|fr|11#16"
+   "id": "g|prep-3|math|fr|11#17"
   },
   {
    "lessonId": "g|prep-3|math|fr|11",
@@ -8802,7 +9233,7 @@
     "nul",
     "fractionnaire négatif"
    ],
-   "id": "g|prep-3|math|fr|11#17"
+   "id": "g|prep-3|math|fr|11#18"
   },
   {
    "lessonId": "g|prep-3|math|fr|11",
@@ -8812,7 +9243,7 @@
    "generated": true,
    "sourcePage": 62,
    "source": "authored",
-   "id": "g|prep-3|math|fr|11#18"
+   "id": "g|prep-3|math|fr|11#19"
   },
   {
    "lessonId": "g|prep-3|math|fr|12",
@@ -8822,7 +9253,7 @@
    "generated": true,
    "sourcePage": 68,
    "source": "authored",
-   "id": "g|prep-3|math|fr|12#9"
+   "id": "g|prep-3|math|fr|12#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|12",
@@ -8832,7 +9263,7 @@
    "generated": true,
    "sourcePage": 68,
    "source": "authored",
-   "id": "g|prep-3|math|fr|12#10"
+   "id": "g|prep-3|math|fr|12#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|12",
@@ -8842,7 +9273,7 @@
    "generated": true,
    "sourcePage": 68,
    "source": "authored",
-   "id": "g|prep-3|math|fr|12#11"
+   "id": "g|prep-3|math|fr|12#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|12",
@@ -8852,7 +9283,7 @@
    "generated": true,
    "sourcePage": 68,
    "source": "authored",
-   "id": "g|prep-3|math|fr|12#12"
+   "id": "g|prep-3|math|fr|12#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|12",
@@ -8868,7 +9299,7 @@
     "4/5",
     "3/4"
    ],
-   "id": "g|prep-3|math|fr|12#13"
+   "id": "g|prep-3|math|fr|12#15"
   },
   {
    "lessonId": "g|prep-3|math|fr|12",
@@ -8884,7 +9315,7 @@
     "3/5",
     "3/4"
    ],
-   "id": "g|prep-3|math|fr|12#14"
+   "id": "g|prep-3|math|fr|12#16"
   },
   {
    "lessonId": "g|prep-3|math|fr|12",
@@ -8900,7 +9331,7 @@
     "3/5",
     "4/5"
    ],
-   "id": "g|prep-3|math|fr|12#15"
+   "id": "g|prep-3|math|fr|12#17"
   },
   {
    "lessonId": "g|prep-3|math|fr|12",
@@ -8910,7 +9341,7 @@
    "generated": true,
    "sourcePage": 68,
    "source": "authored",
-   "id": "g|prep-3|math|fr|12#16"
+   "id": "g|prep-3|math|fr|12#18"
   },
   {
    "lessonId": "g|prep-3|math|fr|12",
@@ -8920,7 +9351,7 @@
    "generated": true,
    "sourcePage": 68,
    "source": "authored",
-   "id": "g|prep-3|math|fr|12#17"
+   "id": "g|prep-3|math|fr|12#19"
   },
   {
    "lessonId": "g|prep-3|math|fr|13",
@@ -8936,7 +9367,7 @@
     "(60 ; 60 ; 60)",
     "(90 ; 70 ; 20)"
    ],
-   "id": "g|prep-3|math|fr|13#9"
+   "id": "g|prep-3|math|fr|13#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|13",
@@ -8946,7 +9377,7 @@
    "generated": true,
    "sourcePage": 74,
    "source": "authored",
-   "id": "g|prep-3|math|fr|13#10"
+   "id": "g|prep-3|math|fr|13#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|13",
@@ -8962,7 +9393,7 @@
     "√3",
     "0"
    ],
-   "id": "g|prep-3|math|fr|13#11"
+   "id": "g|prep-3|math|fr|13#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|13",
@@ -8972,7 +9403,7 @@
    "generated": true,
    "sourcePage": 74,
    "source": "authored",
-   "id": "g|prep-3|math|fr|13#12"
+   "id": "g|prep-3|math|fr|13#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|13",
@@ -8988,7 +9419,7 @@
     "le rapporteur seulement",
     "le compas"
    ],
-   "id": "g|prep-3|math|fr|13#13"
+   "id": "g|prep-3|math|fr|13#15"
   },
   {
    "lessonId": "g|prep-3|math|fr|13",
@@ -8998,7 +9429,7 @@
    "generated": true,
    "sourcePage": 74,
    "source": "authored",
-   "id": "g|prep-3|math|fr|13#14"
+   "id": "g|prep-3|math|fr|13#16"
   },
   {
    "lessonId": "g|prep-3|math|fr|13",
@@ -9014,7 +9445,7 @@
     "de même longueur que l'hypoténuse",
     "sans relation entre leurs longueurs"
    ],
-   "id": "g|prep-3|math|fr|13#15"
+   "id": "g|prep-3|math|fr|13#17"
   },
   {
    "lessonId": "g|prep-3|math|fr|14",
@@ -9024,7 +9455,7 @@
    "generated": true,
    "sourcePage": 80,
    "source": "authored",
-   "id": "g|prep-3|math|fr|14#9"
+   "id": "g|prep-3|math|fr|14#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|14",
@@ -9034,7 +9465,7 @@
    "generated": true,
    "sourcePage": 80,
    "source": "authored",
-   "id": "g|prep-3|math|fr|14#10"
+   "id": "g|prep-3|math|fr|14#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|14",
@@ -9050,7 +9481,7 @@
     "1",
     "-1"
    ],
-   "id": "g|prep-3|math|fr|14#11"
+   "id": "g|prep-3|math|fr|14#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|14",
@@ -9066,7 +9497,7 @@
     "1",
     "-1"
    ],
-   "id": "g|prep-3|math|fr|14#12"
+   "id": "g|prep-3|math|fr|14#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|14",
@@ -9076,23 +9507,7 @@
    "generated": true,
    "sourcePage": 80,
    "source": "authored",
-   "id": "g|prep-3|math|fr|14#13"
-  },
-  {
-   "lessonId": "g|prep-3|math|fr|14",
-   "format": "mcq",
-   "prompt": "Deux droites parallèles ont leurs pentes :",
-   "answer": "égales",
-   "generated": true,
-   "sourcePage": 82,
-   "source": "authored",
-   "options": [
-    "égales",
-    "dont le produit vaut -1",
-    "dont l'une est toujours nulle",
-    "dont l'une est toujours non définie"
-   ],
-   "id": "g|prep-3|math|fr|14#14"
+   "id": "g|prep-3|math|fr|14#15"
   },
   {
    "lessonId": "g|prep-3|math|fr|14",
@@ -9108,7 +9523,7 @@
     "0",
     "non défini"
    ],
-   "id": "g|prep-3|math|fr|14#15"
+   "id": "g|prep-3|math|fr|14#16"
   },
   {
    "lessonId": "g|prep-3|math|fr|14",
@@ -9118,7 +9533,7 @@
    "generated": true,
    "sourcePage": 81,
    "source": "authored",
-   "id": "g|prep-3|math|fr|14#16"
+   "id": "g|prep-3|math|fr|14#17"
   },
   {
    "lessonId": "g|prep-3|math|fr|14",
@@ -9134,7 +9549,7 @@
     "droit",
     "nul"
    ],
-   "id": "g|prep-3|math|fr|14#17"
+   "id": "g|prep-3|math|fr|14#18"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -9144,7 +9559,7 @@
    "generated": true,
    "sourcePage": 86,
    "source": "authored",
-   "id": "g|prep-3|math|fr|15#9"
+   "id": "g|prep-3|math|fr|15#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -9160,7 +9575,7 @@
     "y = 2x + 3",
     "y = 3x - 2"
    ],
-   "id": "g|prep-3|math|fr|15#10"
+   "id": "g|prep-3|math|fr|15#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -9170,7 +9585,7 @@
    "generated": true,
    "sourcePage": 86,
    "source": "authored",
-   "id": "g|prep-3|math|fr|15#11"
+   "id": "g|prep-3|math|fr|15#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -9186,7 +9601,7 @@
     "y = x",
     "y = 1"
    ],
-   "id": "g|prep-3|math|fr|15#12"
+   "id": "g|prep-3|math|fr|15#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -9202,7 +9617,7 @@
     "x = y",
     "x = 1"
    ],
-   "id": "g|prep-3|math|fr|15#13"
+   "id": "g|prep-3|math|fr|15#15"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -9212,7 +9627,7 @@
    "generated": true,
    "sourcePage": 87,
    "source": "authored",
-   "id": "g|prep-3|math|fr|15#14"
+   "id": "g|prep-3|math|fr|15#16"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -9222,7 +9637,7 @@
    "generated": true,
    "sourcePage": 87,
    "source": "authored",
-   "id": "g|prep-3|math|fr|15#15"
+   "id": "g|prep-3|math|fr|15#17"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -9232,7 +9647,7 @@
    "generated": true,
    "sourcePage": 86,
    "source": "authored",
-   "id": "g|prep-3|math|fr|15#16"
+   "id": "g|prep-3|math|fr|15#18"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -9248,7 +9663,7 @@
     "de deux points confondus",
     "de l'ordonnée à l'origine seulement"
    ],
-   "id": "g|prep-3|math|fr|15#17"
+   "id": "g|prep-3|math|fr|15#19"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -9258,7 +9673,7 @@
    "generated": true,
    "sourcePage": 86,
    "source": "authored",
-   "id": "g|prep-3|math|fr|15#18"
+   "id": "g|prep-3|math|fr|15#20"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -9274,7 +9689,7 @@
     "-5",
     "non définie"
    ],
-   "id": "g|prep-3|math|fr|15#19"
+   "id": "g|prep-3|math|fr|15#21"
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -9284,7 +9699,7 @@
    "generated": true,
    "sourcePage": 88,
    "source": "authored",
-   "id": "g|prep-3|math|fr|15#20"
+   "id": "g|prep-3|math|fr|15#22"
   },
   {
    "lessonId": "g|prep-3|math|fr|16",
@@ -9300,7 +9715,7 @@
     "2",
     "−1/2"
    ],
-   "id": "g|prep-3|math|fr|16#9"
+   "id": "g|prep-3|math|fr|16#11"
   },
   {
    "lessonId": "g|prep-3|math|fr|16",
@@ -9316,17 +9731,7 @@
     "2/3",
     "3/2"
    ],
-   "id": "g|prep-3|math|fr|16#10"
-  },
-  {
-   "lessonId": "g|prep-3|math|fr|16",
-   "format": "blank",
-   "prompt": "La pente de la droite d'équation 3X − 3y + 2 = 0 est égale à ______ .",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 93,
-   "source": "authored",
-   "id": "g|prep-3|math|fr|16#11"
+   "id": "g|prep-3|math|fr|16#12"
   },
   {
    "lessonId": "g|prep-3|math|fr|16",
@@ -9336,7 +9741,7 @@
    "generated": true,
    "sourcePage": 93,
    "source": "authored",
-   "id": "g|prep-3|math|fr|16#12"
+   "id": "g|prep-3|math|fr|16#13"
   },
   {
    "lessonId": "g|prep-3|math|fr|16",
@@ -9346,7 +9751,7 @@
    "generated": true,
    "sourcePage": 94,
    "source": "authored",
-   "id": "g|prep-3|math|fr|16#13"
+   "id": "g|prep-3|math|fr|16#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|16",
@@ -9356,7 +9761,7 @@
    "generated": true,
    "sourcePage": 94,
    "source": "authored",
-   "id": "g|prep-3|math|fr|16#14"
+   "id": "g|prep-3|math|fr|16#15"
   }
  ],
  "perLesson": [
@@ -9368,7 +9773,7 @@
   {
    "lessonId": "g|prep-3|math|fr|1",
    "title": "1-2 Exponential Equations",
-   "count": 112
+   "count": 111
   },
   {
    "lessonId": "g|prep-3|math|fr|2",
@@ -9378,17 +9783,17 @@
   {
    "lessonId": "g|prep-3|math|fr|3",
    "title": "2-1 Quadratic Function",
-   "count": 108
+   "count": 107
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
    "title": "2-2 Set of Real Zeros of Polynomial Functions",
-   "count": 18
+   "count": 17
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
    "title": "2-3 Rational Algebraic Functions",
-   "count": 17
+   "count": 16
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
@@ -9403,22 +9808,22 @@
   {
    "lessonId": "g|prep-3|math|fr|8",
    "title": "Unit Two Assessment",
-   "count": 3
+   "count": 2
   },
   {
    "lessonId": "g|prep-3|math|fr|9",
    "title": "3-1 Similarity of Polygons",
-   "count": 16
+   "count": 15
   },
   {
    "lessonId": "g|prep-3|math|fr|10",
    "title": "3-2 Similarity of Triangles",
-   "count": 15
+   "count": 13
   },
   {
    "lessonId": "g|prep-3|math|fr|11",
    "title": "3-3 Dilation",
-   "count": 18
+   "count": 17
   },
   {
    "lessonId": "g|prep-3|math|fr|12",
@@ -9433,7 +9838,7 @@
   {
    "lessonId": "g|prep-3|math|fr|14",
    "title": "3-6 The Relation between the Slopes of Two Parallel and Perpendicular Straight Lines",
-   "count": 17
+   "count": 16
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
@@ -9443,7 +9848,7 @@
   {
    "lessonId": "g|prep-3|math|fr|16",
    "title": "Unit Three Assessment",
-   "count": 12
+   "count": 11
   },
   {
    "lessonId": "g|prep-3|math|fr|17",
