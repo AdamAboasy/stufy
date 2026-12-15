@@ -818,6 +818,11 @@
    "book": "g|sec-3|psychology|ar",
    "issue": "pua-glyph-one-question",
    "note": "22#11 لسه فيه U+F0B7 (نقطة Wingdings). المالك قال شال ٦، ده السابع. مستثنى بالـid لحد ما يتبعت ملف نضيف."
+  },
+  {
+   "book": "g|sec-3|psychology|ar",
+   "issue": "pua-resolved",
+   "note": "22#11 كان من نسخة المركز القديمة وفيه U+F0B7. اتشال. ملف المالك درس ٢٢ فيه ١٠ أسئلة وصفر PUA. البوابة بلا استثناءات دلوقتي."
   }
  ],
  "partFiles": {
@@ -1451,7 +1456,5 @@
  "optionsCollapseAllowedQuestions": [
   "b|sec-2|arabic|any|7#13"
  ],
- "puaGlyphAllowedQuestions": [
-  "g|sec-3|psychology|ar|22#11"
- ]
+ "puaGlyphAllowedQuestions": []
 }
