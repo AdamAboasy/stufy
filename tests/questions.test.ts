@@ -15,6 +15,7 @@ import {
   type GeneratedQuestion,
   type QuestionBank
 } from '../src/lib/questions.ts';
+import { dirProps, textDir } from '../src/lib/bidi.ts';
 
 const q = (over: Partial<GeneratedQuestion> = {}): GeneratedQuestion => ({
   id: 'l1#1',
@@ -208,4 +209,16 @@ test('الدرس اللي فيه مقالي بس مش درس فاضي، والع
   assert.deepEqual(lessonQuestionCounts(bank, 'l2', new Set(['l2#1'])), { graded: 0, reviewed: 1 });
   assert.deepEqual(lessonQuestionCounts(bank, 'l2', new Set(['l2#1', 'l2#2'])), { graded: 0, reviewed: 0 });
   assert.deepEqual(lessonsWithAnyQuestions(bank, new Set(['l1#1', 'l2#1', 'l2#2'])), []);
+});
+
+test('اتجاه النص: اللاتيني ltr والعربي rtl والمخلوط عربي', () => {
+  assert.equal(textDir('Why are Mariam\'s customers choosing her?'), 'ltr');
+  assert.equal(textDir('Pourquoi les clients choisissent-ils?'), 'ltr');
+  assert.equal(textDir('الزوايا الخاصة التي تُستنتج نسبها المثلثية'), 'rtl');
+  // مخلوط: مصطلح إنجليزي جوّه جملة عربية يفضل عربي
+  assert.equal(textDir('اشرح معنى Business Model في الدرس'), 'rtl');
+  // أرقام ورموز بس: مفيش حروف، يفضل rtl زي الكارت
+  assert.equal(textDir('12 + 45 = ?'), 'rtl');
+  assert.deepEqual(dirProps('Hello there'), { dir: 'ltr', style: { textAlign: 'left' } });
+  assert.deepEqual(dirProps('مرحبا'), { dir: 'rtl', style: { textAlign: 'right' } });
 });

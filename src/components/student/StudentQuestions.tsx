@@ -3,6 +3,7 @@ import { ListChecks, Sparkles } from 'lucide-react';
 import { allBanks } from '../../data/questions';
 import { lessonForPages, lessonQuestionCounts, lessonsWithAnyQuestions, type LessonRange } from '../../lib/questions';
 import type { StudySession } from '../../types';
+import { dirProps } from '../../lib/bidi';
 import { LessonQuiz } from './LessonQuiz';
 
 interface Props {
@@ -92,7 +93,7 @@ export const StudentQuestions: React.FC<Props> = ({ isArabic, stageId, hidden, t
                       onClick={() => setOpen({ lesson, bookKey: bank.bookKey })}
                       className="w-full min-h-[44px] flex items-center justify-between gap-2 px-3 py-2 text-start"
                     >
-                      <span className="text-xs text-slate-700">{lesson.title}</span>
+                      <span className="text-xs text-slate-700" {...dirProps(lesson.title)}>{lesson.title}</span>
                       <span className="text-[11px] text-slate-500 text-end leading-tight whitespace-nowrap">
                         {counts.graded > 0 && (isArabic ? `${counts.graded} ${qWord(counts.graded)}` : `${counts.graded} q`)}
                         {counts.graded > 0 && counts.reviewed > 0 && ' · '}

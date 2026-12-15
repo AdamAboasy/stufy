@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { X, Check, AlertCircle, Sparkles } from 'lucide-react';
 import { gradeQuiz, openQuestionsForLesson, questionsForLesson, type QuestionBank } from '../../lib/questions';
+import { dirProps } from '../../lib/bidi';
 
 interface Props {
   isArabic: boolean;
@@ -63,7 +64,7 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
             const correct = result && !graded;
             return (
               <div key={q.id} className="space-y-2">
-                <p className="text-xs font-semibold text-slate-800 leading-relaxed">
+                <p className="text-xs font-semibold text-slate-800 leading-relaxed" {...dirProps(q.prompt)}>
                   {i + 1}. {q.prompt}
                 </p>
                 {q.format === 'mcq' && q.options ? (
@@ -75,6 +76,7 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
                           key={opt}
                           onClick={() => !result && setAnswers(a => ({ ...a, [q.id]: opt }))}
                           className={`text-start min-h-[44px] px-3 py-2 rounded-xl border text-xs ${picked ? 'border-brand-blue bg-blue-50 text-slate-900 font-bold' : 'border-line bg-surface text-slate-700'}`}
+                          {...dirProps(opt)}
                         >
                           {opt}
                         </button>
@@ -112,9 +114,9 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
             </p>
             {openQuestions.map((q, i) => (
               <div key={q.id} className="space-y-1.5">
-                <p className="text-xs font-semibold text-slate-800 leading-relaxed">{i + 1}. {q.prompt}</p>
+                <p className="text-xs font-semibold text-slate-800 leading-relaxed" {...dirProps(q.prompt)}>{i + 1}. {q.prompt}</p>
                 {revealed[q.id] ? (
-                  <p className="text-[11px] text-slate-700 bg-surface border border-line rounded-xl px-3 py-2 leading-relaxed">
+                  <p className="text-[11px] text-slate-700 bg-surface border border-line rounded-xl px-3 py-2 leading-relaxed" {...dirProps(q.answer)}>
                     {q.answer}
                   </p>
                 ) : (

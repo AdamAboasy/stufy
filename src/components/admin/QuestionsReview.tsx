@@ -3,6 +3,7 @@ import { ChevronDown, Trash2, Sparkles, Undo2 } from 'lucide-react';
 import { allBanks } from '../../data/questions';
 import { isAutoMarkable, validateBank } from '../../lib/questions';
 import { hideQuestions, unhideQuestion } from '../../lib/questionOverrides';
+import { dirProps } from '../../lib/bidi';
 
 interface Props {
   isArabic: boolean;
@@ -98,10 +99,10 @@ export const QuestionsReview: React.FC<Props> = ({ isArabic, hidden }) => {
                       <ul className="mt-2 space-y-2 ps-6">
                         {qs.map(q => (
                           <li key={q.id} className={`text-[11px] rounded-lg border p-2 ${hidden.has(q.id) ? 'border-line bg-surface text-slate-400 line-through' : 'border-line bg-surface text-slate-700'}`}>
-                            <p className="leading-relaxed">{q.prompt}</p>
+                            <p className="leading-relaxed" {...dirProps(q.prompt)}>{q.prompt}</p>
                             <p className="mt-1 text-slate-500">
                               {isArabic ? 'الإجابة: ' : 'Answer: '}
-                              <span className="font-bold text-slate-700">{q.answer}</span>
+                              <span className="font-bold text-slate-700" {...dirProps(q.answer)}>{q.answer}</span>
                               {' · '}
                               {isAutoMarkable(q) ? (isArabic ? 'تصحيح آلي' : 'auto-marked') : (isArabic ? 'محتاج مراجعة' : 'needs review')}
                               {' · '}
