@@ -87,8 +87,10 @@ import g_prep_3_math_fr from './g_prep-3_math_fr.json';
 import g_prep_3_science_ar from './g_prep-3_science_ar.json';
 import g_prep_3_social_ar from './g_prep-3_social_ar.json';
 import g_sec_1_arabic_ar from './g_sec-1_arabic_ar.json';
+import g_sec_1_history_ar from './g_sec-1_history_ar.json';
 import g_sec_1_integrated_science_ar from './g_sec-1_integrated-science_ar.json';
 import g_sec_1_integrated_science_en from './g_sec-1_integrated-science_en.json';
+import g_sec_1_math_ar from './g_sec-1_math_ar.json';
 import g_sec_1_math_fr from './g_sec-1_math_fr.json';
 import g_sec_1_philosophy_ar from './g_sec-1_philosophy_ar.json';
 import g_sec_1_programming_ar from './g_sec-1_programming_ar.json';
@@ -220,8 +222,10 @@ const BANKS: Record<string, QuestionBank> = {
   'g|prep-3|science|ar': g_prep_3_science_ar as QuestionBank,
   'g|prep-3|social|ar': g_prep_3_social_ar as QuestionBank,
   'g|sec-1|arabic|ar': g_sec_1_arabic_ar as QuestionBank,
+  'g|sec-1|history|ar': g_sec_1_history_ar as QuestionBank,
   'g|sec-1|integrated-science|ar': g_sec_1_integrated_science_ar as QuestionBank,
   'g|sec-1|integrated-science|en': g_sec_1_integrated_science_en as QuestionBank,
+  'g|sec-1|math|ar': g_sec_1_math_ar as QuestionBank,
   'g|sec-1|math|fr': g_sec_1_math_fr as QuestionBank,
   'g|sec-1|philosophy|ar': g_sec_1_philosophy_ar as QuestionBank,
   'g|sec-1|programming|ar': g_sec_1_programming_ar as QuestionBank,
