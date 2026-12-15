@@ -367,10 +367,16 @@ Run all of these and paste the output into your report:
 ```bash
 python3 scripts/curriculum/build_bank.py "<bookKey>" .cache/authored/<bookKey>.json
 python3 scripts/curriculum/validate_bank.py src/data/questions/*.json
+node --experimental-strip-types scripts/curriculum/check_banks.mts
 python3 scripts/curriculum/register_banks.py
 npx tsc --noEmit
 npm test
 ```
+
+`check_banks.mts` runs the app's own `validateBank` and `questionsForLesson` over
+every bank on disk. `validate_bank.py` mirrors those rules for one file; this runs
+the real ones over all of them and fails if any bank is rejected or if a lesson's
+question count disagrees with what `perLesson` claims.
 
 `validate_bank.py` is the same rule set as `build_bank.py`, applied to finished
 files. Use it on any bank you did not build yourself: a bank that arrives from
