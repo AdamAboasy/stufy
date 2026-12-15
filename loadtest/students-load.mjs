@@ -4,7 +4,7 @@
  * بيشتغل جوه Firestore emulator (نفس بروتوكول وقواعد السيرفر الحقيقي):
  *
  *   npx firebase-tools emulators:exec --only firestore --project demo-loadtest \
- *     "node loadtest/students-load.ts"
+ *     "node loadtest/students-load.mjs"
  *
  * بيقيس عند 5 محطات (100 → 500 → 1000 → 1500 → 2000 طالب) نفس عمليات
  * التطبيق الحقيقية **من خلال القواعد** (evaluated rules + get()/exists()
