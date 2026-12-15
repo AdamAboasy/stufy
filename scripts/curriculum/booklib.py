@@ -29,6 +29,8 @@ TIMEOUT = 120      # seconds per download attempt
 ATTEMPTS = 3
 BACKOFF = 3        # seconds between attempts
 OCR_DPI = 300
+MODELS_DIR = os.path.join(CACHE, 'tessdata')
+MODEL_BASE = 'https://raw.githubusercontent.com/tesseract-ocr/tessdata_best/main/%s.traineddata'
 OCR_LANG = None        # chosen per book: 'ara' or 'eng', see ocr_language()
 MIN_TEXT_CHARS = 400   # below this a "text layer" is really just headings
 
@@ -236,13 +238,39 @@ def ocr_language(key):
     return 'ara' if arabic >= latin else 'eng'
 
 
+def ensure_model(lang):
+    """Make sure the best-quality model for this language is on disk.
+
+    tessdata_best, not tessdata_fast: on the same page at the same 300 dpi, fast
+    returned "فهذا العلم يمتاج للين" where best returned "فهذا العلم يحتاج للتبين،
+    إلا أنه لا ينبغي المبالغة معه في تطويل العبارة". Fast is not good enough to
+    author questions from. The models are 100-400 MB each, so they are downloaded
+    once into .cache/tessdata and reused.
+    """
+    os.makedirs(MODELS_DIR, exist_ok=True)
+    path = os.path.join(MODELS_DIR, '%s.traineddata' % lang)
+    if os.path.exists(path) and os.path.getsize(path) > 1024:
+        return path
+    url = MODEL_BASE % lang
+    print('fetching %s model from %s' % (lang, url), file=sys.stderr)
+    try:
+        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+        with urllib.request.urlopen(req, timeout=300) as response, open(path, 'wb') as handle:
+            handle.write(response.read())
+    except Exception as exc:                                  # noqa: BLE001
+        raise SystemExit('could not fetch the %s model: %s. Put a tessdata_best '
+                         '%s.traineddata in %s by hand.' % (lang, exc, lang, MODELS_DIR))
+    return path
+
+
 def ocr(key, pages=None):
     """OCR pages into .cache/ocr/<bookKey>/pNNN.txt. One page at a time, cached."""
     path = fetch(key)
     outdir = os.path.join(CACHE, 'ocr', re.sub(r'[^A-Za-z0-9._-]', '_', key))
     os.makedirs(outdir, exist_ok=True)
     lang = ocr_language(key)
-    print('ocr language: %s' % lang, file=sys.stderr)
+    model = ensure_model(lang)
+    print('ocr language: %s, model: %s (tessdata_best)' % (lang, model), file=sys.stderr)
     total = pdf_pages(path)
     wanted = range(1, total + 1) if not pages else pages
     done = 0
@@ -253,7 +281,7 @@ def ocr(key, pages=None):
         png = os.path.join(outdir, 'p%03d.png' % page)
         subprocess.run(['pdftoppm', '-r', str(OCR_DPI), '-f', str(page), '-l', str(page),
                         '-png', '-singlefile', path, png[:-4]], check=True)
-        text = subprocess.run(['tesseract', png, '-', '-l', lang],
+        text = subprocess.run(['tesseract', png, '-', '-l', lang, '--tessdata-dir', MODELS_DIR],
                               capture_output=True, text=True).stdout
         open(target, 'w', encoding='utf-8').write(repair(text))
         os.remove(png)

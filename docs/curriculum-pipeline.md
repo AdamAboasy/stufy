@@ -135,8 +135,13 @@ Settings, fixed, do not tune them:
   page sample is mostly Arabic, `eng` when it is mostly Latin. An English book read
   with `ara` comes back as junk; this is not a tuning knob. Override with
   `CURRICULUM_OCR_LANG=eng` only if the guess is wrong, and say so in your report.
-  The model must exist at `$TESSDATA_PREFIX/<lang>.traineddata`; if the box does
-  not have it, fetch it before you start OCR.
+  The model must be **tessdata_best**, not tessdata_fast. On the same page at the
+  same 300 dpi, fast returned "فهذا العلم يمتاج للين" where best returned
+  "فهذا العلم يحتاج للتبين، إلا أنه لا ينبغي المبالغة معه في تطويل العبارة"; for
+  Arabic, fast is not good enough to author questions from. `ensure_model()`
+  downloads the best model into `.cache/tessdata` on first use and every
+  tesseract call passes `--tessdata-dir` at it, so nothing depends on the box's
+  own install. Each model is 100-400 MB, downloaded once.
 - output: one text file per PDF page, `.cache/ocr/<bookKey>/pNNN.txt`, already
   passed through the repair map. Pages are cached individually, so an interrupted
   run resumes where it stopped and re-running is free.
