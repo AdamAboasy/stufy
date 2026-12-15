@@ -3,6 +3,7 @@ import a_prep_1_arabic_any from './a_prep-1_arabic_any.json';
 import a_prep_1_usul_din_any from './a_prep-1_usul-din_any.json';
 import a_prep_2_arabic_any from './a_prep-2_arabic_any.json';
 import a_prep_2_usul_din_any from './a_prep-2_usul-din_any.json';
+import a_prep_3_arabic_any from './a_prep-3_arabic_any.json';
 import a_sec_1_fiqh_shafii_any from './a_sec-1_fiqh-shafii_any.json';
 import a_sec_1_mantiq_any from './a_sec-1_mantiq_any.json';
 import a_sec_1_sarf_any from './a_sec-1_sarf_any.json';
@@ -55,6 +56,7 @@ const BANKS: Record<string, QuestionBank> = {
   'a|prep-1|usul-din|any': a_prep_1_usul_din_any as QuestionBank,
   'a|prep-2|arabic|any': a_prep_2_arabic_any as QuestionBank,
   'a|prep-2|usul-din|any': a_prep_2_usul_din_any as QuestionBank,
+  'a|prep-3|arabic|any': a_prep_3_arabic_any as QuestionBank,
   'a|sec-1|fiqh-shafii|any': a_sec_1_fiqh_shafii_any as QuestionBank,
   'a|sec-1|mantiq|any': a_sec_1_mantiq_any as QuestionBank,
   'a|sec-1|sarf|any': a_sec_1_sarf_any as QuestionBank,
