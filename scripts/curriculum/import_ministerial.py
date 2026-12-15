@@ -41,7 +41,7 @@ AR_DIGITS = {'1': 'الأول', '2': 'الثاني', '3': 'الثالث', '4': '
 def item_format(item):
     """(format, options) للعنصر، أو (None, None) لو شكله مش قابل للبناء من غير اختراع."""
     raw_options = item.get('options') or []
-    options = [strip_tatweel(o) for o in raw_options if str(o).strip()]
+    options = [option_text(o) for o in raw_options if str(o).strip()]
     kind = (item.get('kind') or '').strip()
     if len(options) >= 2:
         return 'mcq', options
@@ -65,9 +65,31 @@ def topic_key(topic):
     return slug or 'topic'
 
 
+def option_text(raw):
+    """الخيار زي ما هو مطبوع من غير علامة الحرف "أ) "."""
+    return re.sub(r'^\s*[أ-د]\s*[)\-.–]\s*', '', strip_tatweel(raw))
+
+
 def answer_text(raw):
     """الإجابة زي ما هي مطبوعة، من غير بادئة الحرف "ب - "."""
     return re.sub(r'^\s*[أ-د]\s*[-–]\s*', '', strip_tatweel(raw))
+
+
+def truefalse_answer(raw):
+    """التسمية المطبوعة صواب/خطأ وحدها؛ الشرح اللي بعدها مكانه ملف التدقيق."""
+    text = strip_tatweel(raw)
+    for label in ('صواب', 'خطأ'):
+        if text.startswith(label):
+            return label
+    return text
+
+
+def same_text(a, b):
+    def norm(v):
+        v = re.sub(r'[\u064B-\u0652\u0670\u06D6-\u06ED]', '', v)
+        v = re.sub(r'[أإآٱ]', 'ا', v).replace('ى', 'ي').replace('ة', 'ه')
+        return re.sub(r'[^\w\u0621-\u064A]', '', v)
+    return norm(a) == norm(b)
 
 
 def build(source_path, book_key, title_ar, title_en, bank_file):
@@ -94,7 +116,7 @@ def build(source_path, book_key, title_ar, title_en, bank_file):
         if g not in groups:
             groups.append(g)
 
-    lessons, questions, skipped = [], [], []
+    lessons, questions, skipped, unverified = [], [], [], []
     for group in groups:
         members = [i for i in kept if group_of(i) == group]
         lesson_id = '%s|%s' % (book_key, topic_key(group))
@@ -106,6 +128,8 @@ def build(source_path, book_key, title_ar, title_en, bank_file):
         })
         for idx, item in enumerate(members, start=1):
             fmt, options = item_format(item)
+            if fmt == 'mcq' and (item.get('kind') or '') == 'truefalse':
+                item = dict(item, a=truefalse_answer(item['a']))
             if fmt is None:
                 skipped.append(item)
                 continue
@@ -120,7 +144,12 @@ def build(source_path, book_key, title_ar, title_en, bank_file):
                 'source': 'printed',
             }
             if options:
-                question['options'] = [strip_tatweel(o) for o in options]
+                question['options'] = options
+                if fmt == 'mcq' and not any(same_text(o, question['answer']) for o in options):
+                    # الإجابة مش واحدة من البدائل المطبوعة: مفيش طريقة نعرف بيها
+                    # الصح من غير الورقة، فالعنصر ميدخلش البنك
+                    unverified.append(item)
+                    continue
             questions.append(question)
 
     # perLesson counts only what the app auto-marks (blank and mcq), the same rule
@@ -151,13 +180,15 @@ def build(source_path, book_key, title_ar, title_en, bank_file):
     json.dump(bank, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     open(path, 'a', encoding='utf-8').write('\n')
 
-    print('items %d, kept %d, rejected %d, skipped for missing options %d'
-          % (len(items), len(kept), len(rejected), len(skipped)))
+    print('items %d, kept %d, rejected %d, no options %d, answer not in options %d'
+          % (len(items), len(kept), len(rejected), len(skipped), len(unverified)))
     print('lessons %d, questions %d' % (len(lessons), len(questions)))
     print('sidecar', os.path.relpath(sidecar, ROOT))
     print('bank   ', os.path.relpath(path, ROOT))
     for item in rejected:
         print('  REJECTED %s status=%s %s' % (item.get('n'), item.get('status'), item.get('q', '')[:60]))
+    for item in unverified:
+        print('  ANSWER NOT IN OPTIONS %s paper=%s %s' % (item.get('n'), item.get('paper'), item.get('q', '')[:60]))
     for item in skipped:
         print('  NO OPTIONS %s paper=%s %s' % (item.get('n'), item.get('paper'), item.get('q', '')[:60]))
     return 0
