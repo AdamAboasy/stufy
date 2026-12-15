@@ -1,4 +1,5 @@
 import type { QuestionBank } from '../../lib/questions';
+import a_prep_1_arabic_any from './a_prep-1_arabic_any.json';
 import a_prep_1_usul_din_any from './a_prep-1_usul-din_any.json';
 import a_sec_3_balagha_any from './a_sec-3_balagha_any.json';
 import a_sec_3_tarikh_adab_any from './a_sec-3_tarikh-adab_any.json';
@@ -24,6 +25,7 @@ import g_sec_3_statistics_fr from './g_sec-3_statistics_fr.json';
  * See docs/curriculum-pipeline.md.
  */
 const BANKS: Record<string, QuestionBank> = {
+  'a|prep-1|arabic|any': a_prep_1_arabic_any as QuestionBank,
   'a|prep-1|usul-din|any': a_prep_1_usul_din_any as QuestionBank,
   'a|sec-3|balagha|any': a_sec_3_balagha_any as QuestionBank,
   'a|sec-3|tarikh-adab|any': a_sec_3_tarikh_adab_any as QuestionBank,
