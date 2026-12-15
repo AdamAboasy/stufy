@@ -18,8 +18,19 @@ Four rules, non-negotiable, from the product owner:
 
 1. Every question is marked as generated, in the data (`"generated": true`) and
    in the UI (the app reads that flag; you never write UI).
-2. Objective formats only: `blank` (fill in the blank) and `mcq` (multiple
-   choice). Never an essay or an open answer.
+2. Formats: `blank` (fill in the blank), `mcq` (multiple choice), and `open`
+   (a printed question shown with an "اعرض الإجابة" button that reveals the
+   book's own answer). Every question also carries `source`: `printed` when the
+   question is copied from the book, `authored` when someone wrote it. The
+   builder and both validators reject a question with no source label.
+
+   Two things about `open` that are easy to get wrong:
+   - `perLesson[].count` counts only `blank` and `mcq`. The app's
+     `questionsForLesson` skips `open` questions, so a count that included them
+     makes the bank disagree with its own summary and `check_banks.mts` fails
+     with PERLESSON MISMATCH. `build_bank.py` does this correctly; a hand-edited
+     or older bank does not.
+   - An `open` question takes no `options`; both validators reject options on it.
 3. A question must be answerable from the lesson's own text and nothing else. No
    outside knowledge, no invented dates or numbers, no facts from a later lesson.
 4. Every question carries the printed page it came from, so an admin can find it.
