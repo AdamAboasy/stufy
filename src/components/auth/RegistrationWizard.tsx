@@ -173,20 +173,28 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
         return;
       }
       setBusy(true);
-      const res = await onSubmit({
-        nameAr: d.nameAr.trim(),
-        nameEn: d.nameEn.trim(),
-        gender: d.gender as Gender,
-        phone: cleanPhone(d.phone),
-        email: d.email.trim().toLowerCase(),
-        password: d.password,
-        stage: d.stage,
-        academicPath,
-        hours: d.hours,
-        plan: d.plan as SubscriptionPlan,
-        months: d.months,
-        price: priceFor(d.plan as SubscriptionPlan, d.months) ?? 0
-      });
+      let res: { success: boolean; error?: string };
+      try {
+        res = await onSubmit({
+          nameAr: d.nameAr.trim(),
+          nameEn: d.nameEn.trim(),
+          gender: d.gender as Gender,
+          phone: cleanPhone(d.phone),
+          email: d.email.trim().toLowerCase(),
+          password: d.password,
+          stage: d.stage,
+          academicPath,
+          hours: d.hours,
+          plan: d.plan as SubscriptionPlan,
+          months: d.months,
+          price: priceFor(d.plan as SubscriptionPlan, d.months) ?? 0
+        });
+      } catch {
+        // الشبكة وقعت أو الخادم مش بيرد: الطالب لازم يشوف ده ويقدر يعيد، مش يقعد مستني
+        setBusy(false);
+        fail(isArabic ? 'الاتصال اتقطع قبل ما نكمّل التسجيل. جرّب تاني.' : 'The connection dropped before signup finished. Try again.', 'network');
+        return;
+      }
       setBusy(false);
       if (res.success) {
         // الحساب اتعمل: المسودة خلصت، ومش عايزين خطوة قديمة تفضل معلّقة
