@@ -1221,6 +1221,94 @@
    "generated": true,
    "sourcePage": 143,
    "source": "authored"
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|9",
+   "format": "open",
+   "prompt": "كيف ترتبط الدالة اللوغاريتمية بالدالة الأسية التي درستها في الدرس 2-2؟",
+   "answer": "اللوغاريتم هو الدالة العكسية للدالة الأسية؛ فمن y = a^x نحصل على x = log_a y، ولذلك تُستخدم اللوغاريتمات في حل المعادلات الأسية.",
+   "generated": true,
+   "sourcePage": 72,
+   "source": "authored",
+   "sourceNote": "سؤال ربط بدرس سابق",
+   "id": "g|sec-2|math-pure|en|9#7"
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|10",
+   "format": "open",
+   "prompt": "كيف تعتمد خواص اللوغاريتمات التي درستها هنا على الأسس الكسرية في الدرس 2-1؟",
+   "answer": "لأن اللوغاريتم يعكس عملية رفع الأساس إلى أس، فخاصية log(a^m) = m·log a هي ترجمة مباشرة لقواعد ضرب الأسس والأسس الكسرية.",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored",
+   "sourceNote": "سؤال ربط بدرس سابق",
+   "id": "g|sec-2|math-pure|en|10#7"
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|7",
+   "format": "open",
+   "prompt": "أي درس سابق تحتاجه لحل المعادلات الأسية؟ ولماذا؟",
+   "answer": "تحتاج خواص اللوغاريتمات (الدرس 2-6) لأن أخذ لوغاريتم الطرفين يحوّل الأس المجهول إلى معامل قابل للحل.",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored",
+   "sourceNote": "سؤال ربط بدرس سابق",
+   "id": "g|sec-2|math-pure|en|7#7"
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|16",
+   "format": "open",
+   "prompt": "كيف يرتبط تعريف الاتصال بدرس وجود النهاية عند نقطة (3-5)؟",
+   "answer": "الاتصال يشترط وجود النهاية عند النقطة وأن تساوي قيمة الدالة عندها؛ فوجود النهاية شرط لازم للاتصال وليس كافيًا وحده.",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "authored",
+   "sourceNote": "سؤال ربط بدرس سابق",
+   "id": "g|sec-2|math-pure|en|16#7"
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|12",
+   "format": "open",
+   "prompt": "كيف يساعدك التمثيل البياني في الدرس 1-4 على فهم إيجاد النهاية جبريًّا؟",
+   "answer": "التمثيل البياني يوضح سلوك الدالة قرب النقطة (اقتراب القيم من عدد معين)، والحساب الجبري يثبت ذلك الحدّ بدقة.",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored",
+   "sourceNote": "سؤال ربط بدرس سابق",
+   "id": "g|sec-2|math-pure|en|12#6"
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|18",
+   "format": "open",
+   "prompt": "كيف يرتبط قانون جيب التمام بقانون الجيب الذي درسته قبله؟",
+   "answer": "كلاهما يحل المثلث: قانون الجيب يُستخدم عند معرفة زاوية وضلع مقابلها، وقانون جيب التمام عند معرفة ضلعين والزاوية بينهما أو الأضلاع الثلاثة.",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored",
+   "sourceNote": "سؤال ربط بدرس سابق",
+   "id": "g|sec-2|math-pure|en|18#10"
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|4",
+   "format": "open",
+   "prompt": "كيف يعتمد حل معادلات القيمة المطلقة على خصائص الدوال التي درستها في 1-1 و1-2؟",
+   "answer": "لأن القيمة المطلقة دالة معرّفة على فترتين، فيُحلّ كل فرع على حدة وفق مجال الدالة وخصائصها.",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored",
+   "sourceNote": "سؤال ربط بدرس سابق",
+   "id": "g|sec-2|math-pure|en|4#7"
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|8",
+   "format": "open",
+   "prompt": "ما العلاقة بين الدرس 2-4 (الدالة العكسية) والدرس 2-5 (الدالة اللوغاريتمية)؟",
+   "answer": "الدالة اللوغاريتمية هي التطبيق المباشر لمفهوم الدالة العكسية على الدالة الأسية.",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored",
+   "sourceNote": "سؤال ربط بدرس سابق",
+   "id": "g|sec-2|math-pure|en|8#7"
   }
  ],
  "perLesson": [
