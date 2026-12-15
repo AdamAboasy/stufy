@@ -97,6 +97,12 @@ def build(key, authored_path):
         question['generated'] = True
         question['sourcePage'] = item.get('sourcePage', ranges[n][1])
         question['source'] = item.get('source')
+        # الصورة بتتمرر زي ما هي: من غير السطرين دول أي سؤال بصورة كان بيتشال
+        # بصمت وقت البناء، والطالب بيشوف سؤال مالوش معنى.
+        if item.get('image'):
+            question['image'] = item['image']
+        if item.get('answerNote'):
+            question['answerNote'] = repair(item['answerNote'])
         buckets[n].append(question)
 
     questions = [q for n in range(len(ranges)) for q in buckets[n]]
