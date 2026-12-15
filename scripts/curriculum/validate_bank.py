@@ -7,7 +7,7 @@ Exit code 0 means every bank passed. Anything printed under PROBLEMS is a reason
 not to ship that bank: the app refuses a bank that breaks these rules, so a
 worker's file that fails here must go back to them rather than be patched here.
 """
-import json
+import json, re
 import os
 import re
 import sys
@@ -188,6 +188,24 @@ def check(path):
         else:
             problems.append('lesson with no questions and the book is not in emptyLessonsAllowed: %s' % lid)
 
+    def _n(a):
+        a = (a or '').strip().lower()
+        a = re.sub(r'[\u064B-\u0652\u0670\u0640]', '', a)
+        a = re.sub(r'[\u0623\u0625\u0622\u0671]', '\u0627', a)
+        a = a.replace('\u0649', '\u064a').replace('\u0629', '\u0647')
+        return re.sub(r'[^\w]', '', a, flags=re.UNICODE)
+    for question in bank['questions']:
+        opts = question.get('options') or []
+        if len(opts) < 2:
+            continue
+        seen = {}
+        for opt in opts:
+            seen.setdefault(_n(opt), []).append(opt)
+        for group in seen.values():
+            if len(group) > 1 and bank['bookKey'] not in ALLOWED_OPTION_COLLAPSE:
+                problems.append('two options collapse to the same text after normalisation: %s (%s)'
+                                % (question.get('id'), ' / '.join(map(str, group))))
+
     ids = {}
     for question in bank['questions']:
         qid = question.get('id', '?')
@@ -222,6 +240,18 @@ def _allowed_empty():
 
 
 ALLOWED_EMPTY = _allowed_empty()
+
+def _allowed_option_collapse():
+    path = os.path.join(ROOT, 'src', 'data', 'ministry', 'overrides.json')
+    try:
+        rules = json.load(open(path, encoding='utf-8'))
+    except Exception:
+        return set()
+    return set(rules.get('optionsCollapseAllowed', []))
+
+
+ALLOWED_OPTION_COLLAPSE = _allowed_option_collapse()
+
 
 IMAGE_PATH = re.compile(r'^/questions/[A-Za-z0-9_-]+(/[A-Za-z0-9_-]+)*/[A-Za-z0-9._-]+\.(webp|jpe?g|png)$')
 MAX_IMAGE_BYTES = 300 * 1024
