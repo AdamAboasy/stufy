@@ -65,8 +65,6 @@ def apply(out, rules=None):
                     row[2] = rule['pageTo']
                 stats['paged'] += 1
 
-    for book, rec in out.items():
-        before = len(rec['chapters'])
-        rec['chapters'] = [ch for ch in rec['chapters'] if ch['l']]
-        stats['emptyChapters'] += before - len(rec['chapters'])
+    # ملاحظة: الفصول اللي مالهاش دروس بتفضل زي ما هي — هي علامة «الفهرس مقدرش
+    # يجيب دروس الفصل ده، فالخطة مقدّرة». مسحها بيكسر tests/pathCurriculum.
     return stats
