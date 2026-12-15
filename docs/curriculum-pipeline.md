@@ -584,3 +584,14 @@ first page of the next lesson's range (sec-2 fiqh-maliki), so the direction is
 not fixed. For every lesson, open the first and last page of its range and
 confirm both belong to it. Also watch for books whose manifest simply stops:
 `a|sec-1|fiqh-hanafi` leaves 109 printed pages out of the manifest entirely.
+
+### Open item: counting linking questions
+
+The schema has three question formats — `mcq`, `blank`, `open` — and `validate_bank.py`
+rejects anything else, so a "linking question" (a question that compares two rulings
+from different lessons) is stored as an ordinary `mcq` and carries no machine-readable
+mark. Any percentage of linking questions is therefore a builder's estimate, not a
+count. If it ever needs to be measured, the cheapest change is a fixed token such as
+`link:` at the start of `answerNote` on those questions, which needs no schema or
+validator change. Not applied: adding a fourth format or touching the validator while
+44k questions are in flight is a risk with no upside.
