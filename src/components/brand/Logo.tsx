@@ -223,21 +223,20 @@ export const Logo: React.FC<LogoProps> = ({
   return (
     <div 
       onClick={onClick}
-      className={`inline-flex items-center gap-3 select-none ${onClick ? 'cursor-pointer hover:opacity-95' : ''} ${className}`}
-      style={{ height: currentHeight }}
+      className={`inline-flex items-center gap-2 sm:gap-3 select-none ${onClick ? 'cursor-pointer hover:opacity-95' : ''} ${className}`}
     >
       {renderSymbol(currentHeight)}
       {showText && (
-        <div className="flex flex-col justify-center">
-          <div className="flex items-center gap-1.5 leading-none">
-            <span className={`font-black text-lg tracking-tight ${theme === 'light' ? 'text-slate-900' : 'text-slate-900'}`}>
+        <div className="flex flex-col justify-center min-w-0">
+          <div className="flex items-center gap-1 sm:gap-1.5 leading-none whitespace-nowrap">
+            <span className={`font-black text-[13px] sm:text-lg tracking-tight ${theme === 'light' ? 'text-slate-900' : 'text-slate-900'}`}>
               Smart Study
             </span>
-            <span className="font-black text-lg text-slate-900">
+            <span className="font-black text-[13px] sm:text-lg text-slate-900">
               Planner
             </span>
           </div>
-          <p className="text-[11px] font-semibold text-slate-500 mt-1 leading-none">
+          <p className="text-[10px] sm:text-[11px] font-semibold text-slate-500 mt-1 leading-none whitespace-nowrap">
             {isArabic ? 'مخطط الدراسة الذكي' : 'AI Academic Planner'}
           </p>
         </div>
