@@ -3,6 +3,7 @@ import b_sec_2_english_any from './b_sec-2_english_any.json';
 import b_sec_2_math_ar from './b_sec-2_math_ar.json';
 import b_sec_2_math_en from './b_sec-2_math_en.json';
 import b_sec_2_physics_en from './b_sec-2_physics_en.json';
+import g_sec_2_ict_en from './g_sec-2_ict_en.json';
 import g_sec_2_psychology_ar from './g_sec-2_psychology_ar.json';
 import g_sec_3_ict_ar from './g_sec-3_ict_ar.json';
 import g_sec_3_math_applied_en from './g_sec-3_math-applied_en.json';
@@ -21,6 +22,7 @@ const BANKS: Record<string, QuestionBank> = {
   'b|sec-2|math|ar': b_sec_2_math_ar as QuestionBank,
   'b|sec-2|math|en': b_sec_2_math_en as QuestionBank,
   'b|sec-2|physics|en': b_sec_2_physics_en as QuestionBank,
+  'g|sec-2|ict|en': g_sec_2_ict_en as QuestionBank,
   'g|sec-2|psychology|ar': g_sec_2_psychology_ar as QuestionBank,
   'g|sec-3|ict|ar': g_sec_3_ict_ar as QuestionBank,
   'g|sec-3|math-applied|en': g_sec_3_math_applied_en as QuestionBank,
