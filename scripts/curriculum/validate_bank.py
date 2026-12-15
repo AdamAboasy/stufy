@@ -197,6 +197,12 @@ def check(path):
         a = a.replace('\u0649', '\u064a').replace('\u0629', '\u0647')
         return re.sub(r'[^\w]', '', a, flags=re.UNICODE)
     for question in bank['questions']:
+        blob = ' '.join(str(question.get(k) or '') for k in ('prompt', 'answer'))
+        blob += ' '.join(str(o) for o in (question.get('options') or []))
+        bad = sorted({ch for ch in blob if '\ue000' <= ch <= '\uf8ff'})
+        if bad and question.get('id') not in ALLOWED_PUA_Q:
+            problems.append('private-use / Wingdings glyph in question text: %s %r'
+                            % (question.get('id'), bad))
         if question.get('format') == 'blank':
             a = re.sub(r'[\u064B-\u0652\u0670\u06D6-\u06ED]', '', question.get('answer') or '')
             a = re.sub(r'[\u0623\u0625\u0622\u0671]', '\u0627', a).replace('\u0649', '\u064a').replace('\u0629', '\u0647')
@@ -282,6 +288,18 @@ def _allowed_collapse_questions():
 
 
 ALLOWED_COLLAPSE_Q = _allowed_collapse_questions()
+
+def _allowed_pua_questions():
+    path = os.path.join(ROOT, 'src', 'data', 'ministry', 'overrides.json')
+    try:
+        rules = json.load(open(path, encoding='utf-8'))
+    except Exception:
+        return set()
+    return set(rules.get('puaGlyphAllowedQuestions', []))
+
+
+ALLOWED_PUA_Q = _allowed_pua_questions()
+
 
 
 

@@ -813,6 +813,11 @@
    "book": "b|sec-2|arabic|any",
    "issue": "optionsCollapse-one-question",
    "note": "7#13: «لم أشاهد بلدًا أجملَ من بلدي» / «... أجملٌ ...» — الفرق تشكيل بس، فبيتطابقوا بعد التطبيع. مستثنى بالـid في optionsCollapseAllowedQuestions لحد ما المالك يغيّر التشتيت."
+  },
+  {
+   "book": "g|sec-3|psychology|ar",
+   "issue": "pua-glyph-one-question",
+   "note": "22#11 لسه فيه U+F0B7 (نقطة Wingdings). المالك قال شال ٦، ده السابع. مستثنى بالـid لحد ما يتبعت ملف نضيف."
   }
  ],
  "partFiles": {
@@ -1445,5 +1450,8 @@
  ],
  "optionsCollapseAllowedQuestions": [
   "b|sec-2|arabic|any|7#13"
+ ],
+ "puaGlyphAllowedQuestions": [
+  "g|sec-3|psychology|ar|22#11"
  ]
 }
