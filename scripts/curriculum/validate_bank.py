@@ -27,7 +27,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 # answer carries it. The letter belongs inside the answer ("بحالة", "والجزم"),
 # so the gap replaces one whole word. Second, letters running straight on after
 # the gap with no space, which means the gap ate the front of a word.
-GLUED_LETTER = re.compile(r"(?<![\u0621-\u064A\u064B-\u0652\u0670\u0640])([بلكوف])[\u0640\u200c\u200d]*\s*(_{3,})")
+GLUED_LETTER = re.compile(
+    r"([\u0621-\u064A])[\u0640\u200c\u200d]*(_{3,})"
+    r"|([بلكوف])[\u0640](_{3,})"
+)
 SPLIT_AFTER = re.compile(r'_{3,}[\u0621-\u064A]')
 
 

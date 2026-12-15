@@ -71,6 +71,49 @@ const occurrences = (sentence, term) => {
   return [...sentence.matchAll(re)];
 };
 
+/**
+ * قاعدة الفراغ: الفراغ بيستبدل كلمة كاملة، مش جزء من كلمة.
+ * لو الكلمة في الكتاب ملزوقة بحرف جر أو واو أو فاء (بحالة، وللتنبؤ)، الحرف
+ * بيدخل جوه الفراغ وبيبقى جزء من الإجابة: «للتنبؤ ______ المادة» / «بحالة».
+ * ول + ال بتدوب لل: للكتاب، مش لالكتاب.
+ */
+const AR_LETTER = /[\u0621-\u064A]/;
+const PROCLITIC = new Set(['و', 'ف', 'ب', 'ك', 'ل']);
+const GLUED_GAP = /[\u0621-\u064A]_{3,}|_{3,}[\u0621-\u064A]/;
+
+/** يوسّع الفراغ شمال عشان يشمل أي حرف ملزوق بالكلمة */
+const absorbProclitics = (sentence, at) => {
+  let start = at;
+  let prefix = '';
+  while (start > 0) {
+    const prev = sentence[start - 1];
+    if (!PROCLITIC.has(prev)) break;
+    const beforePrev = sentence[start - 2];
+    // لو اللي قبل الحرف ده حرف من كلمة تانية، يبقى ده مش حرف ملزوق بالكلمة
+    if (beforePrev && AR_LETTER.test(beforePrev) && !PROCLITIC.has(beforePrev)) break;
+    start -= 1;
+    prefix = prev + prefix;
+  }
+  return { start, prefix };
+};
+
+/** ل + ال = لل */
+const mergeLamAlef = (word) => word.replace(/^لال/, 'لل');
+
+/** الفراغ الجاهز، أو null لو الجملة ما تصلحش لسؤال فراغ */
+const makeBlank = (sentence, term) => {
+  const at = sentence.indexOf(term);
+  if (at < 0) return null;
+  const { start, prefix } = absorbProclitics(sentence, at);
+  const end = at + term.length;
+  // الكلمة جزء من كلمة أكبر: الفراغ كان هيقطعها
+  if (sentence[end] && AR_LETTER.test(sentence[end])) return null;
+  const blanked = sentence.slice(0, start) + '______' + sentence.slice(end);
+  // نفس بوابة المشروع، نتأكد إن مفيش حرف لازق في الفراغ من أي ناحية
+  if (GLUED_GAP.test(blanked)) return null;
+  return { blanked, answer: mergeLamAlef(prefix + term), at: start };
+};
+
 const buildForLesson = (lesson, maxQuestions = 8) => {
   const sents = sentences(lesson.text);
   const terms = candidateTerms(lesson.text);
@@ -83,9 +126,10 @@ const buildForLesson = (lesson, maxQuestions = 8) => {
       if (usedSentences.has(sentence)) continue;
       const hits = occurrences(sentence, term);
       if (hits.length !== 1) continue;
-      const at = sentence.indexOf(term);
-      if (at < 10) continue; // الكلمة في أول الجملة مش سؤال كويس
-      const blanked = sentence.slice(0, at) + '______' + sentence.slice(at + term.length);
+      const blank = makeBlank(sentence, term);
+      if (!blank) continue;
+      if (blank.at < 10) continue; // الكلمة في أول الجملة مش سؤال كويس
+      const { blanked, answer } = blank;
       usedSentences.add(sentence);
 
       // مشتتات: مصطلحات تانية من نفس الدرس مش موجودة في الجملة
@@ -95,7 +139,7 @@ const buildForLesson = (lesson, maxQuestions = 8) => {
         .map((t) => t.term);
       if (distractors.length < 3) break;
 
-      const options = [term, ...distractors.slice(0, 3)];
+      const options = [answer, ...distractors.slice(0, 3)];
       // ترتيب ثابت مش عشوائي: الترتيب بيتحسب من السؤال نفسه، عشان الملف يبقى قابل للتكرار
       const seed = [...blanked].reduce((a, c) => a + c.charCodeAt(0), 0);
       const shuffled = options
@@ -108,7 +152,7 @@ const buildForLesson = (lesson, maxQuestions = 8) => {
         lessonId: lesson.id,
         format: 'blank',
         prompt: `أكمل: ${blanked}`,
-        answer: term,
+        answer,
         generated: true,
         sourcePage: lesson.printedPage
       });
@@ -118,7 +162,7 @@ const buildForLesson = (lesson, maxQuestions = 8) => {
         format: 'mcq',
         prompt: `اختر الإجابة الصحيحة: ${blanked}`,
         options: shuffled,
-        answer: term,
+        answer,
         generated: true,
         sourcePage: lesson.printedPage
       });
@@ -128,8 +172,34 @@ const buildForLesson = (lesson, maxQuestions = 8) => {
   return out;
 };
 
+const checkBanks = (files) => {
+  let flagged = 0;
+  for (const file of files) {
+    const bank = JSON.parse(readFileSync(file, 'utf8'));
+    const problems = [];
+    for (const q of bank.questions || []) {
+      const prompt = q.prompt || '';
+      const answer = String(q.answer || '');
+      const gap = prompt.match(GLUED_GAP);
+      if (gap) problems.push(`${q.id}: حرف ملزوق في الفراغ -> ${prompt.slice(Math.max(0, gap.index - 20), gap.index + 25)}`);
+      if (prompt.includes('\u0640') || answer.includes('\u0640')) problems.push(`${q.id}: تطويل في السؤال أو الإجابة`);
+      if (answer.startsWith('لال')) problems.push(`${q.id}: ل + ال لازم تدوب لل -> ${answer}`);
+    }
+    console.log(`${file}: ${problems.length ? problems.length + ' مشكلة' : 'سليم'}`);
+    for (const p of problems) console.log('  ' + p);
+    flagged += problems.length;
+  }
+  console.log(flagged ? `\n${flagged} مشكلة` : '\nمفيش فراغ مقطوع ولا حرف ملزوق في أي بنك');
+  if (flagged) process.exitCode = 1;
+};
+
 const main = () => {
-  const file = process.argv[2];
+  const args = process.argv.slice(2);
+  if (args[0] === '--check') {
+    checkBanks(args.slice(1));
+    return;
+  }
+  const file = args[0];
   const book = JSON.parse(readFileSync(file, 'utf8'));
   const questions = [];
   const perLesson = [];
