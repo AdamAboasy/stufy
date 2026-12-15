@@ -390,6 +390,11 @@
    "book": "_pattern|lesson-overlap",
    "issue": "intentional",
    "note": "تداخل ≤2 صفحة بين مديات الدروس مقصود — مدى الدرس بيشمل صفحة تمارينه فبيمس بداية الدرس اللي بعده. التداخل >2 صفحة يستاهل مراجعة (metric في تقرير الصبح)."
+  },
+  {
+   "book": "_pattern|range-checks-must-split-parts",
+   "issue": "rule",
+   "note": "أي metric أو بوابة بتقارن أرقام صفحات لازم تفصل الأجزاء الأول (الجزء التاني بيرجع ترقيم من 1). بدون الفصل: accounting|ar طلع 27 صفحة تداخل وهو 3، وarabic|any 18 وهو 0، وchinese 14 وهو 1، وpsychology 12 وهو 0."
   }
  ],
  "partFiles": {
