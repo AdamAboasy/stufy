@@ -1244,6 +1244,96 @@
    "source": "authored"
   },
   {
+   "id": "g|sec-2|math-pure|ar|4#20",
+   "lessonId": "g|sec-2|math-pure|ar|4",
+   "format": "mcq",
+   "prompt": "أوجد مجموعة حل المعادلة |س + 2| - 2 = 0.",
+   "options": [
+    "{0، -4}",
+    "{0، 4}",
+    "{-4، 4}"
+   ],
+   "answer": "{0، -4}",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar|4#21",
+   "lessonId": "g|sec-2|math-pure|ar|4",
+   "format": "mcq",
+   "prompt": "أوجد مجموعة حل المعادلة |س + 1| = 2.",
+   "options": [
+    "{1، -3}",
+    "{1، 3}",
+    "{-1، 3}"
+   ],
+   "answer": "{1، -3}",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar|4#22",
+   "lessonId": "g|sec-2|math-pure|ar|4",
+   "format": "mcq",
+   "prompt": "أوجد مجموعة حل المعادلة |2س - 3| = 4.",
+   "options": [
+    "{3.5، -0.5}",
+    "{3.5، 0.5}",
+    "{-3.5، 0.5}"
+   ],
+   "answer": "{3.5، -0.5}",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar|4#23",
+   "lessonId": "g|sec-2|math-pure|ar|4",
+   "format": "mcq",
+   "prompt": "أوجد مجموعة حل المتباينة |س - 1| < 2.",
+   "options": [
+    "-1 < س < 3",
+    "-3 < س < 1",
+    "1 < س < 3"
+   ],
+   "answer": "-1 < س < 3",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar|4#24",
+   "lessonId": "g|sec-2|math-pure|ar|4",
+   "format": "mcq",
+   "prompt": "أوجد مجموعة حل المتباينة |5 - س| < 3.",
+   "options": [
+    "2 < س < 8",
+    "-2 < س < 8",
+    "2 < س < 3"
+   ],
+   "answer": "2 < س < 8",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar|4#25",
+   "lessonId": "g|sec-2|math-pure|ar|4",
+   "format": "mcq",
+   "prompt": "أوجد مجموعة حل المتباينة |2س - 3| ≤ 7.",
+   "options": [
+    "-2 ≤ س ≤ 5",
+    "-5 ≤ س ≤ 2",
+    "2 ≤ س ≤ 5"
+   ],
+   "answer": "-2 ≤ س ≤ 5",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "printed"
+  },
+  {
    "id": "g|sec-2|math-pure|ar|5#1",
    "lessonId": "g|sec-2|math-pure|ar|5",
    "format": "blank",
@@ -4072,6 +4162,51 @@
    "source": "authored"
   },
   {
+   "id": "g|sec-2|math-pure|ar|16#19",
+   "lessonId": "g|sec-2|math-pure|ar|16",
+   "format": "mcq",
+   "prompt": "أوجد قيمة ج التي تجعل الدالة متصلة عند س = 2: د(س) = (س2 - 4)/(س - 2) عندما س ≠ 2، د(س) = ج عندما س = 2.",
+   "options": [
+    "4",
+    "2",
+    "0"
+   ],
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar|16#20",
+   "lessonId": "g|sec-2|math-pure|ar|16",
+   "format": "mcq",
+   "prompt": "أوجد قيمة ج التي تجعل الدالة متصلة عند س = 3: د(س) = (س2 - س - 6)/(س - 3) عندما س ≠ 3، د(س) = ج عندما س = 3.",
+   "options": [
+    "5",
+    "3",
+    "6"
+   ],
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar|16#21",
+   "lessonId": "g|sec-2|math-pure|ar|16",
+   "format": "mcq",
+   "prompt": "الدالة د(س) = (س2 - 9)/(س - 3) عند س = 3:",
+   "options": [
+    "عدم اتصال قابل للإزالة",
+    "عدم اتصال لا قابل للإزالة",
+    "متصلة"
+   ],
+   "answer": "عدم اتصال قابل للإزالة",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "printed"
+  },
+  {
    "id": "g|sec-2|math-pure|ar|17#1",
    "lessonId": "g|sec-2|math-pure|ar|17",
    "format": "mcq",
@@ -4546,7 +4681,7 @@
   {
    "lessonId": "g|sec-2|math-pure|ar|4",
    "title": "5-1 حل معادلات ومتباينات القيمة المطلقة",
-   "count": 19
+   "count": 25
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|5",
@@ -4606,7 +4741,7 @@
   {
    "lessonId": "g|sec-2|math-pure|ar|16",
    "title": "6-3 الاتصال",
-   "count": 18
+   "count": 21
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|17",
@@ -4735,6 +4870,6 @@
    "pageTo": 136
   }
  ],
- "sourceNoteAr": "بنك أسئلة كتاب الرياضيات البحتة (علمي) — الصف الثاني الثانوي، الفصل الدراسي الأول. الكتاب بلا طبقة نصية، فاستُخرج نصه بالتعرف الضوئي بدقة 300 بنموذج tessdata_best لجميع صفحاته (148 صفحة). الكتاب فيه بند «تمارين» مطبوع آخر كل درس على الصفحات 14-16 (تمارين 1-1)، 28 (تمارين 1-3)، 53 (تمارين 1-5)، 66 (تمارين 2-2)، 89-90 (تمارين 3-1)، 96 (تمارين 3-2)، 131-132 (تمارين 4-1). الأسئلة الموسومة printed منقولة من هذه البنود: ما كان منها بلا شكل بياني وبإجابة محددة أو محسوبة (مثل تمارين 1-1 و1-5 و2-2). تمارين الأشكال البيانية (1-3 ص28 وبعض بنود 4-1) تُركت لأن الطالب لا يرى الشكل. باقي البنك مؤلَّف من قواعد كل درس وموسوم authored. صفحة كل سؤال printed هي صفحة الدرس التي تُقرَّر فيها القاعدة (لأن بند التمارين قد يقع بعد نهاية مدى الدرس في المانيفست).",
- "sourceNoteEn": "Pure mathematics (science stream), second secondary, term 1. The PDF has no text layer, so all 148 pages were OCRed at 300 dpi with tessdata_best. The book prints a 'تمارين' block at the end of every lesson on pages 14-16 (drills 1-1), 28 (1-3), 53 (1-5), 66 (2-2), 89-90 (3-1), 96 (3-2) and 131-132 (4-1). Items labelled printed are transcribed from those blocks: the ones with no figure and a determinate or computable answer (drills 1-1, 1-5, 2-2 so far). Figure-based drills (1-3 on p.28 and part of 4-1) were left out because the student does not see the figure. The rest of the bank is authored from each lesson's rules and labelled authored. The sourcePage of a printed item is the lesson page that states its rule, because a drill block can sit after the lesson range the manifest gives."
+ "sourceNoteAr": "بنك أسئلة كتاب الرياضيات البحتة (علمي) — الصف الثاني الثانوي، الفصل الدراسي الأول. الكتاب بلا طبقة نصية، فاستُخرج نصه بالتعرف الضوئي بدقة 300 بنموذج tessdata_best لجميع صفحاته (148 صفحة). إزاحة الترقيم: صفحة PDF = الصفحة المطبوعة + 4 (تحققت بالعين من فوتر الصفحات 14، 15، 16، 28، 53، 64، 66: مطبوع 10، 11، 12، 24، 49، 60، 62). كل sourcePage في هذا الملف رقم مطبوع. بنود «تمارين» المطبوعة في الكتاب ومواضعها المطبوعة: تمارين 1-1 ص10-12، تمارين 1-3 ص24 (كلها أشكال بيانية)، تمارين 1-5 ص49، تمارين 2-2 ص62، تمارين 3-1 ص85-86 (كلها أشكال بيانية)، تمارين 3-2 ص92 (كلها أشكال بيانية)، تمارين 3-3 ص127-128. الأسئلة الموسومة printed منقولة من بنود 1-1 و1-5 و2-2 (24 سؤالًا)؛ إجاباتها محسوبة رياضيًا لأن الكتاب لا يطبع إجابات التمارين، وصفحتها المذكورة هي صفحة الدرس التي تُقرَّر فيها القاعدة لأن بند التمارين يقع بعد نهاية مدى الدرس. باقي البنك مؤلَّف من قواعد كل درس وموسوم authored.",
+ "sourceNoteEn": "Pure mathematics (science stream), second secondary, term 1. The PDF has no text layer, so all 148 pages were OCRed at 300 dpi with tessdata_best. Page offset: PDF page = printed page + 4, checked by eye on the printed folios of PDF pages 14, 15, 16, 28, 53, 64 and 66 (printed 10, 11, 12, 24, 49, 60, 62). Every sourcePage in this file is a printed page number. The book's printed 'تمارين' blocks and their printed pages: drills 1-1 pp.10-12, 1-3 p.24 (all figure-based), 1-5 p.49, 2-2 p.62, 3-1 pp.85-86 (all figure-based), 3-2 p.92 (all figure-based), 4-1 pp.127-128. Items labelled printed are transcribed from drills 1-1, 1-5 and 2-2 (24 items); their answers are computed because the book prints no answers for drills, and the page recorded is the lesson page that states the rule, since a drill block sits after the lesson range ends. The rest of the bank is authored from each lesson's rules and labelled authored."
 }
