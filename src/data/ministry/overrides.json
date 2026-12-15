@@ -843,6 +843,11 @@
    "book": "g|sec-2|second-german|any",
    "issue": "manifest-duplicate-lesson",
    "note": "المانيفست فيه ٢ دروس اسمهم «Zwischenspiel» (ص٣٦-٥٦) والـ٥ Lektionen الحقيقية مش موجودة خالص. الوكيل ثبّتهم في derived-ranges/. صنف جديد: المانيفست بيسمّي درس مرتين ويسيب الدروس الحقيقية."
+  },
+  {
+   "book": "g|sec-1|math|ar",
+   "issue": "optionsCollapse-arrived-with-file",
+   "note": "4#11 (اتحاد فترات: إشارة ∞/−1/−2 بس) · 4#13 (س2 − س − 2 مقابل س2 + س + 2) · 4#15 (6 و−1 مقابل −6 و1). مستثنيين بالـid؛ المالك لازم يغيّر التشتيت."
   }
  ],
  "partFiles": {
@@ -1474,7 +1479,10 @@
   "g|sec-2|ict|en"
  ],
  "optionsCollapseAllowedQuestions": [
-  "b|sec-2|arabic|any|7#13"
+  "b|sec-2|arabic|any|7#13",
+  "g|sec-1|math|ar|4#11",
+  "g|sec-1|math|ar|4#13",
+  "g|sec-1|math|ar|4#15"
  ],
  "puaGlyphAllowedQuestions": []
 }
