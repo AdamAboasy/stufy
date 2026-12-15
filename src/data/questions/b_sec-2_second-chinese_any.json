@@ -5,9 +5,15 @@
     {
       "id": "b|sec-2|second-chinese|any|1#1",
       "lessonId": "b|sec-2|second-chinese|any|1",
-      "format": "open",
+      "format": "mcq",
       "prompt": "快速说出图中的三名家庭成员分别是谁。",
-      "answer": "爸爸、妈妈、爷爷(照片前面那个女孩是姆娜)。",
+      "options": [
+        "爸爸、妈妈、爷爷",
+        "爸爸、妈妈、奶奶",
+        "哥哥、妈妈、爷爷",
+        "爸爸、姐姐、爷爷"
+      ],
+      "answer": "爸爸、妈妈、爷爷",
       "generated": true,
       "sourcePage": 7,
       "source": "printed",
@@ -17,8 +23,13 @@
     {
       "id": "b|sec-2|second-chinese|any|1#2",
       "lessonId": "b|sec-2|second-chinese|any|1",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,根据提示词用比较句说句子。(第一幅图,提示词:高)",
+      "options": [
+        "左边的高楼比右边的楼高。",
+        "五百埃镑的衬衫比三百埃镑的衬衫贵。",
+        "六千六百七十公里的河比五千四百六十四公里的河长。"
+      ],
       "answer": "左边的高楼比右边的楼高。",
       "generated": true,
       "sourcePage": 11,
@@ -29,8 +40,13 @@
     {
       "id": "b|sec-2|second-chinese|any|1#3",
       "lessonId": "b|sec-2|second-chinese|any|1",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,根据提示词用比较句说句子。(第二幅图,提示词:贵)",
+      "options": [
+        "左边的高楼比右边的楼高。",
+        "五百埃镑的衬衫比三百埃镑的衬衫贵。",
+        "六千六百七十公里的河比五千四百六十四公里的河长。"
+      ],
       "answer": "五百埃镑的衬衫比三百埃镑的衬衫贵。",
       "generated": true,
       "sourcePage": 11,
@@ -41,8 +57,13 @@
     {
       "id": "b|sec-2|second-chinese|any|1#4",
       "lessonId": "b|sec-2|second-chinese|any|1",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,根据提示词用比较句说句子。(第三幅图,提示词:长)",
+      "options": [
+        "左边的高楼比右边的楼高。",
+        "五百埃镑的衬衫比三百埃镑的衬衫贵。",
+        "六千六百七十公里的河比五千四百六十四公里的河长。"
+      ],
       "answer": "六千六百七十公里的河比五千四百六十四公里的河长。",
       "generated": true,
       "sourcePage": 11,
@@ -53,9 +74,15 @@
     {
       "id": "b|sec-2|second-chinese|any|1#5",
       "lessonId": "b|sec-2|second-chinese|any|1",
-      "format": "open",
+      "format": "mcq",
       "prompt": "请在中间写出下列汉字中相同的部件:她、妈、姐、妹、好、姨。",
-      "answer": "女(“女字旁”)",
+      "options": [
+        "女(女字旁)",
+        "单人旁(亻)",
+        "提手旁(扌)",
+        "走之底(辶)"
+      ],
+      "answer": "女(女字旁)",
       "generated": true,
       "sourcePage": 12,
       "source": "printed"
@@ -63,8 +90,13 @@
     {
       "id": "b|sec-2|second-chinese|any|1#6",
       "lessonId": "b|sec-2|second-chinese|any|1",
-      "format": "open",
+      "format": "mcq",
       "prompt": "给下列汉字找到对应的图片并连线,在方框里写出该汉字的组成部件:好、姐、姨、妈。",
+      "options": [
+        "好=女+子,姐=女+且,姨=女+夷,妈=女+马。",
+        "好=女+马,姐=女+子,姨=女+且,妈=女+夷。",
+        "好=女+且,姐=女+夷,姨=女+子,妈=女+马。"
+      ],
       "answer": "好=女+子,姐=女+且,姨=女+夷,妈=女+马。",
       "generated": true,
       "sourcePage": 12,
@@ -75,8 +107,14 @@
     {
       "id": "b|sec-2|second-chinese|any|1#7",
       "lessonId": "b|sec-2|second-chinese|any|1",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答。(第1幅图)他/她/他们是谁?",
+      "options": [
+        "他是我的叔叔。",
+        "她是我的阿姨。",
+        "他们是我的兄弟姐妹。",
+        "他们是我的中国朋友。"
+      ],
       "answer": "他是我的叔叔。",
       "generated": true,
       "sourcePage": 14,
@@ -87,8 +125,14 @@
     {
       "id": "b|sec-2|second-chinese|any|1#8",
       "lessonId": "b|sec-2|second-chinese|any|1",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答。(第2幅图)他/她/他们是谁?",
+      "options": [
+        "他是我的叔叔。",
+        "她是我的阿姨。",
+        "他们是我的兄弟姐妹。",
+        "他们是我的中国朋友。"
+      ],
       "answer": "她是我的阿姨。",
       "generated": true,
       "sourcePage": 14,
@@ -99,8 +143,14 @@
     {
       "id": "b|sec-2|second-chinese|any|1#9",
       "lessonId": "b|sec-2|second-chinese|any|1",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答。(第3幅图)他/她/他们是谁?",
+      "options": [
+        "他是我的叔叔。",
+        "她是我的阿姨。",
+        "他们是我的兄弟姐妹。",
+        "他们是我的中国朋友。"
+      ],
       "answer": "他们是我的兄弟姐妹。",
       "generated": true,
       "sourcePage": 14,
@@ -111,8 +161,14 @@
     {
       "id": "b|sec-2|second-chinese|any|1#10",
       "lessonId": "b|sec-2|second-chinese|any|1",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答。(第4幅图)他/她/他们是谁?",
+      "options": [
+        "他是我的叔叔。",
+        "她是我的阿姨。",
+        "他们是我的兄弟姐妹。",
+        "他们是我的中国朋友。"
+      ],
       "answer": "他们是我的中国朋友。",
       "generated": true,
       "sourcePage": 14,
@@ -123,8 +179,13 @@
     {
       "id": "b|sec-2|second-chinese|any|1#11",
       "lessonId": "b|sec-2|second-chinese|any|1",
-      "format": "open",
+      "format": "mcq",
       "prompt": "连词成句:朋友 / 我的 / 这 / 王月 / 中国 / 是",
+      "options": [
+        "这是我的中国朋友王月。",
+        "这王月是我的中国朋友。",
+        "我的朋友这是中国王月。"
+      ],
       "answer": "这是我的中国朋友王月。",
       "generated": true,
       "sourcePage": 16,
@@ -133,8 +194,13 @@
     {
       "id": "b|sec-2|second-chinese|any|1#12",
       "lessonId": "b|sec-2|second-chinese|any|1",
-      "format": "open",
+      "format": "mcq",
       "prompt": "连词成句:大 / 哥哥 / 岁 / 三 / 我 / 比",
+      "options": [
+        "我哥哥比我大三岁。",
+        "我哥哥大比我三岁。",
+        "我哥哥大三岁比。"
+      ],
       "answer": "我哥哥比我大三岁。",
       "generated": true,
       "sourcePage": 16,
@@ -143,8 +209,13 @@
     {
       "id": "b|sec-2|second-chinese|any|1#13",
       "lessonId": "b|sec-2|second-chinese|any|1",
-      "format": "open",
+      "format": "mcq",
       "prompt": "连词成句:比 / 我 / 妹妹 / 大 / 三 / 岁",
+      "options": [
+        "我妹妹比我大三岁。",
+        "我妹妹大比我三岁。",
+        "比我妹妹大三岁。"
+      ],
       "answer": "我妹妹比我大三岁。",
       "generated": true,
       "sourcePage": 16,
@@ -153,8 +224,13 @@
     {
       "id": "b|sec-2|second-chinese|any|1#14",
       "lessonId": "b|sec-2|second-chinese|any|1",
-      "format": "open",
+      "format": "mcq",
       "prompt": "连词成句:学校 / 了 / 她 / 去",
+      "options": [
+        "她去学校了。",
+        "她学校去了。",
+        "去了她学校。"
+      ],
       "answer": "她去学校了。",
       "generated": true,
       "sourcePage": 16,
@@ -165,10 +241,11 @@
       "lessonId": "b|sec-2|second-chinese|any|1",
       "format": "open",
       "prompt": "在方框处打出对应的回答:你有兄弟姐妹吗?",
-      "answer": "我有一个哥哥。(课文:王月有一个哥哥,今年十八岁;姆娜有一个妹妹。)",
+      "answer": "我有一个哥哥。",
       "generated": true,
       "sourcePage": 16,
-      "source": "printed"
+      "source": "authored",
+      "sourceNote": "السؤال مطبوع في الكتاب، والإجابة نموذجية من عندنا (الكتاب لا يطبع مفتاحًا لهذا التمرين)."
     },
     {
       "id": "b|sec-2|second-chinese|any|1#16",
@@ -178,7 +255,8 @@
       "answer": "我妹妹今年十二岁。",
       "generated": true,
       "sourcePage": 16,
-      "source": "printed"
+      "source": "authored",
+      "sourceNote": "السؤال مطبوع في الكتاب، والإجابة نموذجية من عندنا (الكتاب لا يطبع مفتاحًا لهذا التمرين)."
     },
     {
       "id": "b|sec-2|second-chinese|any|1#17",
@@ -188,7 +266,8 @@
       "answer": "我哥哥比我大三岁。",
       "generated": true,
       "sourcePage": 16,
-      "source": "printed"
+      "source": "authored",
+      "sourceNote": "السؤال مطبوع في الكتاب، والإجابة نموذجية من عندنا (الكتاب لا يطبع مفتاحًا لهذا التمرين)."
     },
     {
       "id": "b|sec-2|second-chinese|any|1#18",
@@ -250,8 +329,14 @@
     {
       "id": "b|sec-2|second-chinese|any|2#3",
       "lessonId": "b|sec-2|second-chinese|any|2",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,写出这是哪个国家的国旗:第1题",
+      "options": [
+        "埃及",
+        "中国",
+        "美国",
+        "法国"
+      ],
       "answer": "埃及",
       "generated": true,
       "sourcePage": 20,
@@ -262,8 +347,14 @@
     {
       "id": "b|sec-2|second-chinese|any|2#4",
       "lessonId": "b|sec-2|second-chinese|any|2",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,写出这是哪个国家的国旗:第2题",
+      "options": [
+        "埃及",
+        "中国",
+        "美国",
+        "法国"
+      ],
       "answer": "中国",
       "generated": true,
       "sourcePage": 20,
@@ -364,8 +455,14 @@
     {
       "id": "b|sec-2|second-chinese|any|2#14",
       "lessonId": "b|sec-2|second-chinese|any|2",
-      "format": "open",
+      "format": "mcq",
       "prompt": "请在中间写出下列汉字中相同的部件:这、过、进、道、边、还。",
+      "options": [
+        "走之底(辶)",
+        "女字旁(女)",
+        "单人旁(亻)",
+        "提手旁(扌)"
+      ],
       "answer": "走之底(辶)",
       "generated": true,
       "sourcePage": 26,
@@ -376,8 +473,13 @@
     {
       "id": "b|sec-2|second-chinese|any|2#15",
       "lessonId": "b|sec-2|second-chinese|any|2",
-      "format": "open",
+      "format": "mcq",
       "prompt": "给下列汉字找到对应的图片并连线:zhè、dào、guò、jìn。",
+      "options": [
+        "zhè=这,dào=道,guò=过,jìn=进。",
+        "zhè=道,dào=这,guò=进,jìn=过。",
+        "zhè=进,dào=过,guò=这,jìn=道。"
+      ],
       "answer": "zhè=这,dào=道,guò=过,jìn=进。",
       "generated": true,
       "sourcePage": 26,
@@ -388,8 +490,14 @@
     {
       "id": "b|sec-2|second-chinese|any|2#16",
       "lessonId": "b|sec-2|second-chinese|any|2",
-      "format": "open",
+      "format": "mcq",
       "prompt": "在方框里写出该汉字的组成部件(书上已经填好的那个):进",
+      "options": [
+        "辶+井",
+        "辶+道",
+        "辶+这",
+        "井+过"
+      ],
       "answer": "辶+井",
       "generated": true,
       "sourcePage": 26,
@@ -400,8 +508,14 @@
     {
       "id": "b|sec-2|second-chinese|any|2#17",
       "lessonId": "b|sec-2|second-chinese|any|2",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答。(第1幅图)他是哪国人?",
+      "options": [
+        "他是埃及人。",
+        "他是中国人。",
+        "他是美国人。",
+        "他是法国人。"
+      ],
       "answer": "他是埃及人。",
       "generated": true,
       "sourcePage": 28,
@@ -412,8 +526,14 @@
     {
       "id": "b|sec-2|second-chinese|any|2#18",
       "lessonId": "b|sec-2|second-chinese|any|2",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答。(第2幅图)他是哪国人?",
+      "options": [
+        "他是埃及人。",
+        "他是中国人。",
+        "他是美国人。",
+        "他是法国人。"
+      ],
       "answer": "他是中国人。",
       "generated": true,
       "sourcePage": 28,
@@ -424,8 +544,14 @@
     {
       "id": "b|sec-2|second-chinese|any|2#19",
       "lessonId": "b|sec-2|second-chinese|any|2",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答。(第3幅图)他是哪国人?",
+      "options": [
+        "他是埃及人。",
+        "他是中国人。",
+        "他是美国人。",
+        "他是法国人。"
+      ],
       "answer": "他是美国人。",
       "generated": true,
       "sourcePage": 28,
@@ -436,8 +562,14 @@
     {
       "id": "b|sec-2|second-chinese|any|2#20",
       "lessonId": "b|sec-2|second-chinese|any|2",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答。(第4幅图)他是哪国人?",
+      "options": [
+        "他是埃及人。",
+        "他是中国人。",
+        "他是美国人。",
+        "他是法国人。"
+      ],
       "answer": "他是法国人。",
       "generated": true,
       "sourcePage": 28,
@@ -448,9 +580,15 @@
     {
       "id": "b|sec-2|second-chinese|any|2#21",
       "lessonId": "b|sec-2|second-chinese|any|2",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答。(第1幅图)她是______人吗?",
-      "answer": "是,他是埃及人。",
+      "options": [
+        "是,她是埃及人。",
+        "是,她是中国人。",
+        "是,她是美国人。",
+        "是,她是法国人。"
+      ],
+      "answer": "是,她是埃及人。",
       "generated": true,
       "sourcePage": 28,
       "source": "printed",
@@ -460,9 +598,15 @@
     {
       "id": "b|sec-2|second-chinese|any|2#22",
       "lessonId": "b|sec-2|second-chinese|any|2",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答。(第2幅图)她是______人吗?",
-      "answer": "是,他是中国人。",
+      "options": [
+        "是,她是埃及人。",
+        "是,她是中国人。",
+        "是,她是美国人。",
+        "是,她是法国人。"
+      ],
+      "answer": "是,她是中国人。",
       "generated": true,
       "sourcePage": 28,
       "source": "printed",
@@ -472,9 +616,15 @@
     {
       "id": "b|sec-2|second-chinese|any|2#23",
       "lessonId": "b|sec-2|second-chinese|any|2",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答。(第3幅图)她是______人吗?",
-      "answer": "是,他是美国人。",
+      "options": [
+        "是,她是埃及人。",
+        "是,她是中国人。",
+        "是,她是美国人。",
+        "是,她是法国人。"
+      ],
+      "answer": "是,她是美国人。",
       "generated": true,
       "sourcePage": 28,
       "source": "printed",
@@ -484,9 +634,15 @@
     {
       "id": "b|sec-2|second-chinese|any|2#24",
       "lessonId": "b|sec-2|second-chinese|any|2",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答。(第4幅图)她是______人吗?",
-      "answer": "是,他是法国人。",
+      "options": [
+        "是,她是埃及人。",
+        "是,她是中国人。",
+        "是,她是美国人。",
+        "是,她是法国人。"
+      ],
+      "answer": "是,她是法国人。",
       "generated": true,
       "sourcePage": 28,
       "source": "printed",
@@ -496,9 +652,14 @@
     {
       "id": "b|sec-2|second-chinese|any|2#25",
       "lessonId": "b|sec-2|second-chinese|any|2",
-      "format": "open",
-      "prompt": "在方框处打出对应的回答:请问你是哪国人?",
-      "answer": "我是法国人。(课文:我是法国人,是开罗大学的留学生。)",
+      "format": "mcq",
+      "prompt": "连词成句:哪 / 是 / 国 / 你 / 人",
+      "options": [
+        "你是哪国人?",
+        "你哪国是人?",
+        "哪你是国人?"
+      ],
+      "answer": "你是哪国人?",
       "generated": true,
       "sourcePage": 30,
       "source": "printed"
@@ -506,9 +667,14 @@
     {
       "id": "b|sec-2|second-chinese|any|2#26",
       "lessonId": "b|sec-2|second-chinese|any|2",
-      "format": "open",
-      "prompt": "在方框处打出对应的回答:你学过多长时间中文?",
-      "answer": "我学过一年。",
+      "format": "mcq",
+      "prompt": "连词成句:时间 / 学 / 过 / 你 / 中文 / 长 / 多",
+      "options": [
+        "你学过多长时间中文?",
+        "你学长时间过多中文?",
+        "你多长时间学过中文?"
+      ],
+      "answer": "你学过多长时间中文?",
       "generated": true,
       "sourcePage": 30,
       "source": "printed"
@@ -516,9 +682,14 @@
     {
       "id": "b|sec-2|second-chinese|any|2#27",
       "lessonId": "b|sec-2|second-chinese|any|2",
-      "format": "open",
-      "prompt": "在方框处打出对应的回答:你们都是埃及人吧?",
-      "answer": "我们是埃及人,在中学学过三年中文。",
+      "format": "mcq",
+      "prompt": "连词成句:的 / 老师 / 你们 / 我 / 是 / 中 / 李梦 / 国",
+      "options": [
+        "我是你们的中文老师李梦。",
+        "我是李梦你们的中文老师。",
+        "你们是我的老师中文李梦。"
+      ],
+      "answer": "我是你们的中文老师李梦。",
       "generated": true,
       "sourcePage": 30,
       "source": "printed"
@@ -526,9 +697,14 @@
     {
       "id": "b|sec-2|second-chinese|any|2#28",
       "lessonId": "b|sec-2|second-chinese|any|2",
-      "format": "open",
-      "prompt": "连词成句:哪 / 是 / 国 / 你 / 人",
-      "answer": "你是哪国人?",
+      "format": "mcq",
+      "prompt": "连词成句:中学 / 三年 / 学过 / 在 / 中文",
+      "options": [
+        "在中学学过三年中文。",
+        "中学在学过三年中文。",
+        "学过在中学三年中文。"
+      ],
+      "answer": "在中学学过三年中文。",
       "generated": true,
       "sourcePage": 30,
       "source": "printed"
@@ -537,37 +713,46 @@
       "id": "b|sec-2|second-chinese|any|2#29",
       "lessonId": "b|sec-2|second-chinese|any|2",
       "format": "open",
-      "prompt": "连词成句:时间 / 学 / 过 / 你 / 中文 / 长 / 多",
-      "answer": "你学过多长时间中文?",
+      "prompt": "在方框处打出对应的回答:请问你是哪国人?",
+      "answer": "我是埃及人。",
       "generated": true,
       "sourcePage": 30,
-      "source": "printed"
+      "source": "authored",
+      "sourceNote": "السؤال مطبوع في الكتاب، والإجابة نموذجية من عندنا (الكتاب لا يطبع مفتاحًا لهذا التمرين)."
     },
     {
       "id": "b|sec-2|second-chinese|any|2#30",
       "lessonId": "b|sec-2|second-chinese|any|2",
       "format": "open",
-      "prompt": "连词成句:的 / 老师 / 你们 / 我 / 是 / 中 / 李梦 / 国",
-      "answer": "我是你们的中文老师李梦。",
+      "prompt": "在方框处打出对应的回答:你学过多长时间中文?",
+      "answer": "我学过一年中文。",
       "generated": true,
       "sourcePage": 30,
-      "source": "printed"
+      "source": "authored",
+      "sourceNote": "السؤال مطبوع في الكتاب، والإجابة نموذجية من عندنا (الكتاب لا يطبع مفتاحًا لهذا التمرين)."
     },
     {
       "id": "b|sec-2|second-chinese|any|2#31",
       "lessonId": "b|sec-2|second-chinese|any|2",
       "format": "open",
-      "prompt": "连词成句:中学 / 三年 / 学过 / 在 / 中文",
-      "answer": "在中学学过三年中文。",
+      "prompt": "在方框处打出对应的回答:你们都是埃及人吧?",
+      "answer": "是的,我们都是埃及人。",
       "generated": true,
       "sourcePage": 30,
-      "source": "printed"
+      "source": "authored",
+      "sourceNote": "السؤال مطبوع في الكتاب، والإجابة نموذجية من عندنا (الكتاب لا يطبع مفتاحًا لهذا التمرين)."
     },
     {
       "id": "b|sec-2|second-chinese|any|3#1",
       "lessonId": "b|sec-2|second-chinese|any|3",
-      "format": "open",
+      "format": "mcq",
       "prompt": "根据图片在横线处填上适当的时间。(第2题)上午",
+      "options": [
+        "十点十五分",
+        "十二点半",
+        "三点四十五分",
+        "九点五十五分"
+      ],
       "answer": "十点十五分",
       "generated": true,
       "sourcePage": 34,
@@ -578,8 +763,14 @@
     {
       "id": "b|sec-2|second-chinese|any|3#2",
       "lessonId": "b|sec-2|second-chinese|any|3",
-      "format": "open",
+      "format": "mcq",
       "prompt": "根据图片在横线处填上适当的时间。(第3题)中午",
+      "options": [
+        "十点十五分",
+        "十二点半",
+        "三点四十五分",
+        "九点五十五分"
+      ],
       "answer": "十二点半",
       "generated": true,
       "sourcePage": 34,
@@ -590,8 +781,14 @@
     {
       "id": "b|sec-2|second-chinese|any|3#3",
       "lessonId": "b|sec-2|second-chinese|any|3",
-      "format": "open",
+      "format": "mcq",
       "prompt": "根据图片在横线处填上适当的时间。(第4题)下午",
+      "options": [
+        "十点十五分",
+        "十二点半",
+        "三点四十五分",
+        "九点五十五分"
+      ],
       "answer": "三点四十五分",
       "generated": true,
       "sourcePage": 34,
@@ -602,8 +799,14 @@
     {
       "id": "b|sec-2|second-chinese|any|3#4",
       "lessonId": "b|sec-2|second-chinese|any|3",
-      "format": "open",
+      "format": "mcq",
       "prompt": "根据图片在横线处填上适当的时间。(第5题)晚上",
+      "options": [
+        "十点十五分",
+        "十二点半",
+        "三点四十五分",
+        "九点五十五分"
+      ],
       "answer": "九点五十五分",
       "generated": true,
       "sourcePage": 34,
@@ -674,8 +877,14 @@
     {
       "id": "b|sec-2|second-chinese|any|3#11",
       "lessonId": "b|sec-2|second-chinese|any|3",
-      "format": "open",
+      "format": "mcq",
       "prompt": "请在中间写出下列汉字中相同的部件:假、他、你、做、件、们。",
+      "options": [
+        "单人旁(亻)",
+        "女字旁(女)",
+        "走之底(辶)",
+        "提手旁(扌)"
+      ],
       "answer": "单人旁(亻)",
       "generated": true,
       "sourcePage": 40,
@@ -684,8 +893,13 @@
     {
       "id": "b|sec-2|second-chinese|any|3#12",
       "lessonId": "b|sec-2|second-chinese|any|3",
-      "format": "open",
+      "format": "mcq",
       "prompt": "给下列汉字找到对应的图片并连线:jiàn、xiū、tā、zuò。",
+      "options": [
+        "jiàn=件,xiū=休,tā=他,zuò=做。",
+        "jiàn=休,xiū=件,tā=做,zuò=他。",
+        "jiàn=做,xiū=他,tā=件,zuò=休。"
+      ],
       "answer": "jiàn=件,xiū=休,tā=他,zuò=做。",
       "generated": true,
       "sourcePage": 40,
@@ -696,8 +910,14 @@
     {
       "id": "b|sec-2|second-chinese|any|3#13",
       "lessonId": "b|sec-2|second-chinese|any|3",
-      "format": "open",
+      "format": "mcq",
       "prompt": "在方框里写出该汉字的组成部件(书上已经填好的那个):他",
+      "options": [
+        "亻+也",
+        "亻+他",
+        "也+他",
+        "亻+地"
+      ],
       "answer": "亻+也",
       "generated": true,
       "sourcePage": 40,
@@ -708,8 +928,14 @@
     {
       "id": "b|sec-2|second-chinese|any|3#14",
       "lessonId": "b|sec-2|second-chinese|any|3",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答。1 ______你想做什么?(明天上午)",
+      "options": [
+        "我要去奶奶家。",
+        "我要去金字塔。",
+        "我要去看电影。",
+        "我要去图书馆。"
+      ],
       "answer": "我要去奶奶家。",
       "generated": true,
       "sourcePage": 42,
@@ -720,8 +946,14 @@
     {
       "id": "b|sec-2|second-chinese|any|3#15",
       "lessonId": "b|sec-2|second-chinese|any|3",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答。1 ______你想做什么?(明天下午)",
+      "options": [
+        "我要去奶奶家。",
+        "我要去金字塔。",
+        "我要去看电影。",
+        "我要去图书馆。"
+      ],
       "answer": "我要去金字塔。",
       "generated": true,
       "sourcePage": 42,
@@ -732,8 +964,14 @@
     {
       "id": "b|sec-2|second-chinese|any|3#16",
       "lessonId": "b|sec-2|second-chinese|any|3",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答。1 ______你想做什么?(明天晚上)",
+      "options": [
+        "我要去奶奶家。",
+        "我要去金字塔。",
+        "我要去看电影。",
+        "我要去图书馆。"
+      ],
       "answer": "我要去看电影。",
       "generated": true,
       "sourcePage": 42,
@@ -744,8 +982,14 @@
     {
       "id": "b|sec-2|second-chinese|any|3#17",
       "lessonId": "b|sec-2|second-chinese|any|3",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答。1 ______你想做什么?(星期天)",
+      "options": [
+        "我要去奶奶家。",
+        "我要去金字塔。",
+        "我要去看电影。",
+        "我要去图书馆。"
+      ],
       "answer": "我要去图书馆。",
       "generated": true,
       "sourcePage": 42,
@@ -756,9 +1000,14 @@
     {
       "id": "b|sec-2|second-chinese|any|3#18",
       "lessonId": "b|sec-2|second-chinese|any|3",
-      "format": "open",
-      "prompt": "在方框处打出对应的回答:明天你想做什么?",
-      "answer": "明天上午我要去奶奶家,下午和妹妹去看电影。",
+      "format": "mcq",
+      "prompt": "连词成句:的 / 你 / 也 / 朋友 / 是 / 吧 / 人 / 中国",
+      "options": [
+        "你的朋友也是中国人吧?",
+        "你的朋友是中国人也吧?",
+        "你的也是朋友中国人吧?"
+      ],
+      "answer": "你的朋友也是中国人吧?",
       "generated": true,
       "sourcePage": 44,
       "source": "printed"
@@ -766,9 +1015,14 @@
     {
       "id": "b|sec-2|second-chinese|any|3#19",
       "lessonId": "b|sec-2|second-chinese|any|3",
-      "format": "open",
-      "prompt": "在方框处打出对应的回答:你朋友是中国人吧?",
-      "answer": "是的,她是中国人。(课文:是的,这是她第一次来埃及。)",
+      "format": "mcq",
+      "prompt": "连词成句:上午 / 明天 / 我 / 去 / 奶奶 / 家",
+      "options": [
+        "明天上午我去奶奶家。",
+        "我明天上午去家奶奶。",
+        "上午明天我去奶奶家。"
+      ],
+      "answer": "明天上午我去奶奶家。",
       "generated": true,
       "sourcePage": 44,
       "source": "printed"
@@ -776,9 +1030,14 @@
     {
       "id": "b|sec-2|second-chinese|any|3#20",
       "lessonId": "b|sec-2|second-chinese|any|3",
-      "format": "open",
-      "prompt": "在方框处打出对应的回答:你朋友来过埃及吗?",
-      "answer": "没有,这是她第一次来埃及。",
+      "format": "mcq",
+      "prompt": "连词成句:明天 / 上午 / 我 / 的 / 朋友 / 9:00 / 要 / 来 / 我家",
+      "options": [
+        "明天上午我的朋友9:00要来我家。",
+        "明天上午9:00我的朋友要家来我。",
+        "明天我的朋友上午9:00要来我家我。"
+      ],
+      "answer": "明天上午我的朋友9:00要来我家。",
       "generated": true,
       "sourcePage": 44,
       "source": "printed"
@@ -786,9 +1045,14 @@
     {
       "id": "b|sec-2|second-chinese|any|3#21",
       "lessonId": "b|sec-2|second-chinese|any|3",
-      "format": "open",
-      "prompt": "连词成句:的 / 你 / 也 / 朋友 / 是 / 吧 / 人 / 中国",
-      "answer": "你的朋友也是中国人吧?",
+      "format": "mcq",
+      "prompt": "连词成句:她 / 金字塔 / 带 / 去 / 我 / 看看 / 想",
+      "options": [
+        "我想带她去金字塔看看。",
+        "她我想带去金字塔看看。",
+        "我想她带去看金字塔。"
+      ],
+      "answer": "我想带她去金字塔看看。",
       "generated": true,
       "sourcePage": 44,
       "source": "printed"
@@ -797,31 +1061,34 @@
       "id": "b|sec-2|second-chinese|any|3#22",
       "lessonId": "b|sec-2|second-chinese|any|3",
       "format": "open",
-      "prompt": "连词成句:上午 / 明天 / 我 / 去 / 奶奶 / 家",
-      "answer": "明天上午我去奶奶家。",
+      "prompt": "在方框处打出对应的回答:明天你想做什么?",
+      "answer": "明天上午我要去奶奶家,下午和妹妹去看电影。",
       "generated": true,
       "sourcePage": 44,
-      "source": "printed"
+      "source": "authored",
+      "sourceNote": "السؤال مطبوع في الكتاب، والإجابة نموذجية من عندنا (الكتاب لا يطبع مفتاحًا لهذا التمرين)."
     },
     {
       "id": "b|sec-2|second-chinese|any|3#23",
       "lessonId": "b|sec-2|second-chinese|any|3",
       "format": "open",
-      "prompt": "连词成句:明天 / 上午 / 我 / 的 / 朋友 / 9:00 / 要 / 来 / 我家",
-      "answer": "明天上午我的朋友9:00要来我家。",
+      "prompt": "在方框处打出对应的回答:你朋友是中国人吧?",
+      "answer": "是的,她是中国人。",
       "generated": true,
       "sourcePage": 44,
-      "source": "printed"
+      "source": "authored",
+      "sourceNote": "السؤال مطبوع في الكتاب، والإجابة نموذجية من عندنا (الكتاب لا يطبع مفتاحًا لهذا التمرين)."
     },
     {
       "id": "b|sec-2|second-chinese|any|3#24",
       "lessonId": "b|sec-2|second-chinese|any|3",
       "format": "open",
-      "prompt": "连词成句:她 / 金字塔 / 带 / 去 / 我 / 看看 / 想",
-      "answer": "我想带她去金字塔看看。",
+      "prompt": "在方框处打出对应的回答:你朋友来过埃及吗?",
+      "answer": "没有,这是她第一次来埃及。",
       "generated": true,
       "sourcePage": 44,
-      "source": "printed"
+      "source": "authored",
+      "sourceNote": "السؤال مطبوع في الكتاب، والإجابة نموذجية من عندنا (الكتاب لا يطبع مفتاحًا لهذا التمرين)."
     },
     {
       "id": "b|sec-2|second-chinese|any|3#25",
@@ -1006,66 +1273,6 @@
     {
       "id": "b|sec-2|second-chinese|any|4#18",
       "lessonId": "b|sec-2|second-chinese|any|4",
-      "format": "open",
-      "prompt": "看汉字写拼音:妹妹",
-      "answer": "mèimei",
-      "generated": true,
-      "sourcePage": 49,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|4#19",
-      "lessonId": "b|sec-2|second-chinese|any|4",
-      "format": "open",
-      "prompt": "看汉字写拼音:留学生",
-      "answer": "liúxuéshēng",
-      "generated": true,
-      "sourcePage": 49,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|4#20",
-      "lessonId": "b|sec-2|second-chinese|any|4",
-      "format": "open",
-      "prompt": "看汉字写拼音:中学",
-      "answer": "zhōngxué",
-      "generated": true,
-      "sourcePage": 49,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|4#21",
-      "lessonId": "b|sec-2|second-chinese|any|4",
-      "format": "open",
-      "prompt": "看汉字写拼音:家人",
-      "answer": "jiārén",
-      "generated": true,
-      "sourcePage": 49,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|4#22",
-      "lessonId": "b|sec-2|second-chinese|any|4",
-      "format": "open",
-      "prompt": "看汉字写拼音:欢迎",
-      "answer": "huānyíng",
-      "generated": true,
-      "sourcePage": 49,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|4#23",
-      "lessonId": "b|sec-2|second-chinese|any|4",
-      "format": "open",
-      "prompt": "看汉字写拼音:一起",
-      "answer": "yìqǐ",
-      "generated": true,
-      "sourcePage": 49,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|4#24",
-      "lessonId": "b|sec-2|second-chinese|any|4",
       "format": "blank",
       "prompt": "填空:我有一个哥哥,他今年十八岁,______我大三岁。",
       "answer": "比",
@@ -1074,7 +1281,7 @@
       "source": "printed"
     },
     {
-      "id": "b|sec-2|second-chinese|any|4#25",
+      "id": "b|sec-2|second-chinese|any|4#19",
       "lessonId": "b|sec-2|second-chinese|any|4",
       "format": "blank",
       "prompt": "填空:我是你们的中文老师李梦,______北京。",
@@ -1084,7 +1291,7 @@
       "source": "printed"
     },
     {
-      "id": "b|sec-2|second-chinese|any|4#26",
+      "id": "b|sec-2|second-chinese|any|4#20",
       "lessonId": "b|sec-2|second-chinese|any|4",
       "format": "blank",
       "prompt": "填空:你是______国人?",
@@ -1094,7 +1301,7 @@
       "source": "printed"
     },
     {
-      "id": "b|sec-2|second-chinese|any|4#27",
+      "id": "b|sec-2|second-chinese|any|4#21",
       "lessonId": "b|sec-2|second-chinese|any|4",
       "format": "blank",
       "prompt": "填空:我在中学______三年中文。",
@@ -1104,40 +1311,45 @@
       "source": "printed"
     },
     {
-      "id": "b|sec-2|second-chinese|any|4#28",
+      "id": "b|sec-2|second-chinese|any|4#22",
       "lessonId": "b|sec-2|second-chinese|any|4",
-      "format": "blank",
-      "prompt": "填空:今天下午我和家人______去看电影。",
-      "answer": "一起",
-      "generated": true,
-      "sourcePage": 49,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|4#29",
-      "lessonId": "b|sec-2|second-chinese|any|4",
-      "format": "open",
+      "format": "mcq",
       "prompt": "连词成句:她 / 比 / 我 / 一 / 岁 / 大",
+      "options": [
+        "她比我大一岁。",
+        "她一岁比我大。",
+        "她大比我大一岁。"
+      ],
       "answer": "她比我大一岁。",
       "generated": true,
       "sourcePage": 49,
       "source": "printed"
     },
     {
-      "id": "b|sec-2|second-chinese|any|4#30",
+      "id": "b|sec-2|second-chinese|any|4#23",
       "lessonId": "b|sec-2|second-chinese|any|4",
-      "format": "open",
+      "format": "mcq",
       "prompt": "连词成句:你 / 吃 / 过 / 中国 / 菜 / 吗",
+      "options": [
+        "你吃过中国菜吗?",
+        "你吃中国过菜吗?",
+        "你过吃过中国菜吗?"
+      ],
       "answer": "你吃过中国菜吗?",
       "generated": true,
       "sourcePage": 49,
       "source": "printed"
     },
     {
-      "id": "b|sec-2|second-chinese|any|4#31",
+      "id": "b|sec-2|second-chinese|any|4#24",
       "lessonId": "b|sec-2|second-chinese|any|4",
-      "format": "open",
+      "format": "mcq",
       "prompt": "连词成句:我 / 明天 / 看 / 了 / 看 / 书",
+      "options": [
+        "我明天看了看书。",
+        "我明天看看了看书。",
+        "明天我看了看书。"
+      ],
       "answer": "我明天看了看书。",
       "generated": true,
       "sourcePage": 49,
@@ -1288,8 +1500,13 @@
     {
       "id": "b|sec-2|second-chinese|any|6#1",
       "lessonId": "b|sec-2|second-chinese|any|6",
-      "format": "open",
+      "format": "mcq",
       "prompt": "语法练习:根据图片用“主语+最+形容词”说句子。1) 冬天/冷",
+      "options": [
+        "冬天最冷。",
+        "哥哥最高。",
+        "他最喜欢(那只狗)。"
+      ],
       "answer": "冬天最冷。",
       "generated": true,
       "sourcePage": 56,
@@ -1300,8 +1517,13 @@
     {
       "id": "b|sec-2|second-chinese|any|6#2",
       "lessonId": "b|sec-2|second-chinese|any|6",
-      "format": "open",
+      "format": "mcq",
       "prompt": "语法练习:根据图片用“主语+最+形容词”说句子。2) 哥哥/高",
+      "options": [
+        "冬天最冷。",
+        "哥哥最高。",
+        "他最喜欢(那只狗)。"
+      ],
       "answer": "哥哥最高。",
       "generated": true,
       "sourcePage": 56,
@@ -1312,8 +1534,13 @@
     {
       "id": "b|sec-2|second-chinese|any|6#3",
       "lessonId": "b|sec-2|second-chinese|any|6",
-      "format": "open",
+      "format": "mcq",
       "prompt": "语法练习:根据图片用“主语+最+形容词”说句子。3) 他/喜欢",
+      "options": [
+        "冬天最冷。",
+        "哥哥最高。",
+        "他最喜欢(那只狗)。"
+      ],
       "answer": "他最喜欢(那只狗)。",
       "generated": true,
       "sourcePage": 56,
@@ -1324,8 +1551,13 @@
     {
       "id": "b|sec-2|second-chinese|any|6#4",
       "lessonId": "b|sec-2|second-chinese|any|6",
-      "format": "open",
+      "format": "mcq",
       "prompt": "语法练习:根据图片用“......是......,不过......”说句子。1) 衣服(漂亮/大)",
+      "options": [
+        "衣服是(很)漂亮,不过(有点儿)大。",
+        "书包是(很)旧,不过(我)喜欢。",
+        "衣服是(很)旧,不过(有点儿)大。"
+      ],
       "answer": "衣服是(很)漂亮,不过(有点儿)大。",
       "generated": true,
       "sourcePage": 57,
@@ -1336,8 +1568,14 @@
     {
       "id": "b|sec-2|second-chinese|any|6#5",
       "lessonId": "b|sec-2|second-chinese|any|6",
-      "format": "open",
+      "format": "mcq",
       "prompt": "请在中间写出下列汉字中相同的部件:明、最、昨、星、晚、早。",
+      "options": [
+        "日字旁(日)",
+        "女字旁(女)",
+        "单人旁(亻)",
+        "提手旁(扌)"
+      ],
       "answer": "日字旁(日)",
       "generated": true,
       "sourcePage": 58,
@@ -1348,8 +1586,13 @@
     {
       "id": "b|sec-2|second-chinese|any|6#6",
       "lessonId": "b|sec-2|second-chinese|any|6",
-      "format": "open",
+      "format": "mcq",
       "prompt": "语法练习:根据图片用“......是......,不过......”说句子。2) 书包(旧/喜欢)",
+      "options": [
+        "衣服是(很)漂亮,不过(有点儿)大。",
+        "书包是(很)旧,不过(我)喜欢。",
+        "衣服是(很)旧,不过(有点儿)大。"
+      ],
       "answer": "书包是(很)旧,不过(我)喜欢。",
       "generated": true,
       "sourcePage": 58,
@@ -1360,8 +1603,13 @@
     {
       "id": "b|sec-2|second-chinese|any|6#7",
       "lessonId": "b|sec-2|second-chinese|any|6",
-      "format": "open",
+      "format": "mcq",
       "prompt": "给下列汉字找到对应的图片并连线:wǎn、xīng、míng、zǎo。",
+      "options": [
+        "wǎn=晚,xīng=星,míng=明,zǎo=早。",
+        "wǎn=星,xīng=晚,míng=早,zǎo=明。",
+        "wǎn=早,xīng=明,míng=晚,zǎo=星。"
+      ],
       "answer": "wǎn=晚,xīng=星,míng=明,zǎo=早。",
       "generated": true,
       "sourcePage": 58,
@@ -1372,8 +1620,14 @@
     {
       "id": "b|sec-2|second-chinese|any|6#8",
       "lessonId": "b|sec-2|second-chinese|any|6",
-      "format": "open",
+      "format": "mcq",
       "prompt": "在方框里写出该汉字的组成部件(书上已经填好的那个):早",
+      "options": [
+        "日+十",
+        "日+早",
+        "十+早",
+        "日+星"
+      ],
       "answer": "日+十",
       "generated": true,
       "sourcePage": 58,
@@ -1384,8 +1638,15 @@
     {
       "id": "b|sec-2|second-chinese|any|6#9",
       "lessonId": "b|sec-2|second-chinese|any|6",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看课程表回答:星期天有什么课?",
+      "options": [
+        "星期天有汉语课、阿语课和体育课。",
+        "星期一有阿语课、数学课和英语课。",
+        "星期二有阿语课、英语课和科学课。",
+        "星期三有阅读课、汉语课和美术课。",
+        "星期四有口语课、听力课和数学课。"
+      ],
       "answer": "星期天有汉语课、阿语课和体育课。",
       "generated": true,
       "sourcePage": 60,
@@ -1396,8 +1657,15 @@
     {
       "id": "b|sec-2|second-chinese|any|6#10",
       "lessonId": "b|sec-2|second-chinese|any|6",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看课程表回答:星期一有什么课?",
+      "options": [
+        "星期天有汉语课、阿语课和体育课。",
+        "星期一有阿语课、数学课和英语课。",
+        "星期二有阿语课、英语课和科学课。",
+        "星期三有阅读课、汉语课和美术课。",
+        "星期四有口语课、听力课和数学课。"
+      ],
       "answer": "星期一有阿语课、数学课和英语课。",
       "generated": true,
       "sourcePage": 60,
@@ -1408,8 +1676,15 @@
     {
       "id": "b|sec-2|second-chinese|any|6#11",
       "lessonId": "b|sec-2|second-chinese|any|6",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看课程表回答:星期二有什么课?",
+      "options": [
+        "星期天有汉语课、阿语课和体育课。",
+        "星期一有阿语课、数学课和英语课。",
+        "星期二有阿语课、英语课和科学课。",
+        "星期三有阅读课、汉语课和美术课。",
+        "星期四有口语课、听力课和数学课。"
+      ],
       "answer": "星期二有阿语课、英语课和科学课。",
       "generated": true,
       "sourcePage": 60,
@@ -1420,8 +1695,15 @@
     {
       "id": "b|sec-2|second-chinese|any|6#12",
       "lessonId": "b|sec-2|second-chinese|any|6",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看课程表回答:星期三有什么课?",
+      "options": [
+        "星期天有汉语课、阿语课和体育课。",
+        "星期一有阿语课、数学课和英语课。",
+        "星期二有阿语课、英语课和科学课。",
+        "星期三有阅读课、汉语课和美术课。",
+        "星期四有口语课、听力课和数学课。"
+      ],
       "answer": "星期三有阅读课、汉语课和美术课。",
       "generated": true,
       "sourcePage": 60,
@@ -1432,8 +1714,15 @@
     {
       "id": "b|sec-2|second-chinese|any|6#13",
       "lessonId": "b|sec-2|second-chinese|any|6",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看课程表回答:星期四有什么课?",
+      "options": [
+        "星期天有汉语课、阿语课和体育课。",
+        "星期一有阿语课、数学课和英语课。",
+        "星期二有阿语课、英语课和科学课。",
+        "星期三有阅读课、汉语课和美术课。",
+        "星期四有口语课、听力课和数学课。"
+      ],
       "answer": "星期四有口语课、听力课和数学课。",
       "generated": true,
       "sourcePage": 60,
@@ -1444,9 +1733,14 @@
     {
       "id": "b|sec-2|second-chinese|any|6#14",
       "lessonId": "b|sec-2|second-chinese|any|6",
-      "format": "open",
-      "prompt": "在方框处打出对应的回答:你最喜欢什么课?",
-      "answer": "我最喜欢口语课。",
+      "format": "mcq",
+      "prompt": "连词成句:课表 / 这 / 我们 / 是 / 新 / 的",
+      "options": [
+        "这是我们的新课表。",
+        "这我们的是新课程表。",
+        "我们的这是新课程表。"
+      ],
+      "answer": "这是我们的新课表。",
       "generated": true,
       "sourcePage": 62,
       "source": "printed"
@@ -1454,9 +1748,14 @@
     {
       "id": "b|sec-2|second-chinese|any|6#15",
       "lessonId": "b|sec-2|second-chinese|any|6",
-      "format": "open",
-      "prompt": "连词成句:课表 / 这 / 我们 / 是 / 新 / 的",
-      "answer": "这是我们的新课表。",
+      "format": "mcq",
+      "prompt": "连词成句:你 / 课 / 觉得 / 听力 / 怎么样",
+      "options": [
+        "你觉得听力课怎么样?",
+        "你听力课觉得怎么样?",
+        "觉得你听力课怎么样?"
+      ],
+      "answer": "你觉得听力课怎么样?",
       "generated": true,
       "sourcePage": 62,
       "source": "printed"
@@ -1464,9 +1763,14 @@
     {
       "id": "b|sec-2|second-chinese|any|6#16",
       "lessonId": "b|sec-2|second-chinese|any|6",
-      "format": "open",
-      "prompt": "连词成句:你 / 课 / 觉得 / 听力 / 怎么样",
-      "answer": "你觉得听力课怎么样?",
+      "format": "mcq",
+      "prompt": "连词成句:最 / 口语 / 我 / 喜欢 / 课",
+      "options": [
+        "我最喜欢口语课。",
+        "我口语最喜欢课。",
+        "最喜欢我口语课。"
+      ],
+      "answer": "我最喜欢口语课。",
       "generated": true,
       "sourcePage": 62,
       "source": "printed"
@@ -1474,9 +1778,14 @@
     {
       "id": "b|sec-2|second-chinese|any|6#17",
       "lessonId": "b|sec-2|second-chinese|any|6",
-      "format": "open",
-      "prompt": "连词成句:最 / 口语 / 我 / 喜欢 / 课",
-      "answer": "我最喜欢口语课。",
+      "format": "mcq",
+      "prompt": "连词成句:汉字 / 写 / 有点儿 / 难",
+      "options": [
+        "写汉字有点儿难。",
+        "汉字有点儿写难。",
+        "有点儿写汉字难。"
+      ],
+      "answer": "写汉字有点儿难。",
       "generated": true,
       "sourcePage": 62,
       "source": "printed"
@@ -1485,17 +1794,23 @@
       "id": "b|sec-2|second-chinese|any|6#18",
       "lessonId": "b|sec-2|second-chinese|any|6",
       "format": "open",
-      "prompt": "连词成句:汉字 / 写 / 有点儿 / 难",
-      "answer": "写汉字有点儿难。",
+      "prompt": "在方框处打出对应的回答:你最喜欢什么课?",
+      "answer": "我最喜欢口语课。",
       "generated": true,
       "sourcePage": 62,
-      "source": "printed"
+      "source": "authored",
+      "sourceNote": "السؤال مطبوع في الكتاب، والإجابة نموذجية من عندنا (الكتاب لا يطبع مفتاحًا لهذا التمرين)."
     },
     {
       "id": "b|sec-2|second-chinese|any|7#1",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
+      "format": "mcq",
       "prompt": "把A、B两组短语连成正确的句子。A组:妈妈叫 B组:我们写作业/我去学校/他吃饭",
+      "options": [
+        "妈妈叫我去学校。",
+        "老师让我们写作业。",
+        "我请他吃饭。"
+      ],
       "answer": "妈妈叫我去学校。",
       "generated": true,
       "sourcePage": 69,
@@ -1504,8 +1819,13 @@
     {
       "id": "b|sec-2|second-chinese|any|7#2",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
+      "format": "mcq",
       "prompt": "把A、B两组短语连成正确的句子。A组:老师让 B组:我们写作业/我去学校/他吃饭",
+      "options": [
+        "妈妈叫我去学校。",
+        "老师让我们写作业。",
+        "我请他吃饭。"
+      ],
       "answer": "老师让我们写作业。",
       "generated": true,
       "sourcePage": 69,
@@ -1514,8 +1834,13 @@
     {
       "id": "b|sec-2|second-chinese|any|7#3",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
+      "format": "mcq",
       "prompt": "把A、B两组短语连成正确的句子。A组:我请 B组:我们写作业/我去学校/他吃饭",
+      "options": [
+        "妈妈叫我去学校。",
+        "老师让我们写作业。",
+        "我请他吃饭。"
+      ],
       "answer": "我请他吃饭。",
       "generated": true,
       "sourcePage": 69,
@@ -1524,9 +1849,9 @@
     {
       "id": "b|sec-2|second-chinese|any|7#4",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
-      "prompt": "用合适的动词填空(请/让/叫):(1)老师__我说汉语。",
-      "answer": "让(老师让我说汉语。)",
+      "format": "blank",
+      "prompt": "用合适的动词填空(请/让/叫):(1)老师______我说汉语。",
+      "answer": "让",
       "generated": true,
       "sourcePage": 69,
       "source": "printed"
@@ -1534,9 +1859,9 @@
     {
       "id": "b|sec-2|second-chinese|any|7#5",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
-      "prompt": "用合适的动词填空(请/让/叫):(2)我__她喝咖啡。",
-      "answer": "请(我请她喝咖啡。)",
+      "format": "blank",
+      "prompt": "用合适的动词填空(请/让/叫):(2)我______她喝咖啡。",
+      "answer": "请",
       "generated": true,
       "sourcePage": 69,
       "source": "printed"
@@ -1544,9 +1869,9 @@
     {
       "id": "b|sec-2|second-chinese|any|7#6",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
-      "prompt": "用合适的动词填空(请/让/叫):(3)姐姐__我去学校。",
-      "answer": "叫(姐姐叫我去学校。)",
+      "format": "blank",
+      "prompt": "用合适的动词填空(请/让/叫):(3)姐姐______我去学校。",
+      "answer": "叫",
       "generated": true,
       "sourcePage": 69,
       "source": "printed"
@@ -1554,8 +1879,13 @@
     {
       "id": "b|sec-2|second-chinese|any|7#7",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
+      "format": "mcq",
       "prompt": "请在句中适当的位置加上“一下”:1. 我想问这个问题。",
+      "options": [
+        "我想问一下这个问题。",
+        "我一下想问这个问题。",
+        "我想问这个问题一下。"
+      ],
       "answer": "我想问一下这个问题。",
       "generated": true,
       "sourcePage": 70,
@@ -1564,8 +1894,13 @@
     {
       "id": "b|sec-2|second-chinese|any|7#8",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
+      "format": "mcq",
       "prompt": "请在句中适当的位置加上“一下”:2. 请你介绍你的妈妈。",
+      "options": [
+        "请你介绍一下你的妈妈。",
+        "请你介绍你的妈妈一下。",
+        "请你一下介绍你的妈妈。"
+      ],
       "answer": "请你介绍一下你的妈妈。",
       "generated": true,
       "sourcePage": 70,
@@ -1574,8 +1909,14 @@
     {
       "id": "b|sec-2|second-chinese|any|7#9",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
+      "format": "mcq",
       "prompt": "请在中间写出下列汉字中相同的部件:认、识、读、谁、课、讲。",
+      "options": [
+        "言字旁(讠)",
+        "口字旁(口)",
+        "日字旁(日)",
+        "单人旁(亻)"
+      ],
       "answer": "言字旁(讠)",
       "generated": true,
       "sourcePage": 71,
@@ -1584,8 +1925,13 @@
     {
       "id": "b|sec-2|second-chinese|any|7#10",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
+      "format": "mcq",
       "prompt": "给下列汉字找到对应的图片并连线:shuí、shí、huà、dú。",
+      "options": [
+        "shuí=谁,shí=识,huà=话,dú=读。",
+        "shuí=识,shí=谁,huà=读,dú=话。",
+        "shuí=话,shí=读,huà=谁,dú=识。"
+      ],
       "answer": "shuí=谁,shí=识,huà=话,dú=读。",
       "generated": true,
       "sourcePage": 71,
@@ -1596,8 +1942,14 @@
     {
       "id": "b|sec-2|second-chinese|any|7#11",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
+      "format": "mcq",
       "prompt": "在方框里写出该汉字的组成部件(书上已经填好的那个):话",
+      "options": [
+        "讠+舌",
+        "讠+话",
+        "舌+话",
+        "讠+古"
+      ],
       "answer": "讠+舌",
       "generated": true,
       "sourcePage": 71,
@@ -1606,8 +1958,18 @@
     {
       "id": "b|sec-2|second-chinese|any|7#12",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,用“V+一下”说句子:1. zhǎo",
+      "options": [
+        "找一下。",
+        "说一下。",
+        "写一下。",
+        "读一下。",
+        "听一下。",
+        "唱一下。",
+        "吃一下。",
+        "等一下。"
+      ],
       "answer": "找一下。",
       "generated": true,
       "sourcePage": 73,
@@ -1618,8 +1980,18 @@
     {
       "id": "b|sec-2|second-chinese|any|7#13",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,用“V+一下”说句子:2. shuō",
+      "options": [
+        "找一下。",
+        "说一下。",
+        "写一下。",
+        "读一下。",
+        "听一下。",
+        "唱一下。",
+        "吃一下。",
+        "等一下。"
+      ],
       "answer": "说一下。",
       "generated": true,
       "sourcePage": 73,
@@ -1630,8 +2002,18 @@
     {
       "id": "b|sec-2|second-chinese|any|7#14",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,用“V+一下”说句子:3. xiě",
+      "options": [
+        "找一下。",
+        "说一下。",
+        "写一下。",
+        "读一下。",
+        "听一下。",
+        "唱一下。",
+        "吃一下。",
+        "等一下。"
+      ],
       "answer": "写一下。",
       "generated": true,
       "sourcePage": 73,
@@ -1642,8 +2024,18 @@
     {
       "id": "b|sec-2|second-chinese|any|7#15",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,用“V+一下”说句子:4. dú",
+      "options": [
+        "找一下。",
+        "说一下。",
+        "写一下。",
+        "读一下。",
+        "听一下。",
+        "唱一下。",
+        "吃一下。",
+        "等一下。"
+      ],
       "answer": "读一下。",
       "generated": true,
       "sourcePage": 73,
@@ -1654,8 +2046,18 @@
     {
       "id": "b|sec-2|second-chinese|any|7#16",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,用“V+一下”说句子:5. tīng",
+      "options": [
+        "找一下。",
+        "说一下。",
+        "写一下。",
+        "读一下。",
+        "听一下。",
+        "唱一下。",
+        "吃一下。",
+        "等一下。"
+      ],
       "answer": "听一下。",
       "generated": true,
       "sourcePage": 73,
@@ -1666,8 +2068,18 @@
     {
       "id": "b|sec-2|second-chinese|any|7#17",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,用“V+一下”说句子:6. chàng",
+      "options": [
+        "找一下。",
+        "说一下。",
+        "写一下。",
+        "读一下。",
+        "听一下。",
+        "唱一下。",
+        "吃一下。",
+        "等一下。"
+      ],
       "answer": "唱一下。",
       "generated": true,
       "sourcePage": 73,
@@ -1678,8 +2090,18 @@
     {
       "id": "b|sec-2|second-chinese|any|7#18",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,用“V+一下”说句子:7. chī",
+      "options": [
+        "找一下。",
+        "说一下。",
+        "写一下。",
+        "读一下。",
+        "听一下。",
+        "唱一下。",
+        "吃一下。",
+        "等一下。"
+      ],
       "answer": "吃一下。",
       "generated": true,
       "sourcePage": 73,
@@ -1690,8 +2112,18 @@
     {
       "id": "b|sec-2|second-chinese|any|7#19",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,用“V+一下”说句子:8. děng",
+      "options": [
+        "找一下。",
+        "说一下。",
+        "写一下。",
+        "读一下。",
+        "听一下。",
+        "唱一下。",
+        "吃一下。",
+        "等一下。"
+      ],
       "answer": "等一下。",
       "generated": true,
       "sourcePage": 73,
@@ -1702,9 +2134,14 @@
     {
       "id": "b|sec-2|second-chinese|any|7#20",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
-      "prompt": "在方框处打出对应的回答:照片上左边这个人是谁?",
-      "answer": "她是我的中文老师,姓王。",
+      "format": "mcq",
+      "prompt": "连词成句:老师 / 中文 / 我 / 这 / 的 / 是",
+      "options": [
+        "这是我的中文老师。",
+        "这我的中文是老师。",
+        "我的这是中文老师。"
+      ],
+      "answer": "这是我的中文老师。",
       "generated": true,
       "sourcePage": 75,
       "source": "printed"
@@ -1712,9 +2149,14 @@
     {
       "id": "b|sec-2|second-chinese|any|7#21",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
-      "prompt": "在方框处打出对应的回答:你们的中文老师姓什么?",
-      "answer": "她姓王。",
+      "format": "mcq",
+      "prompt": "连词成句:上课 / 认真 / 她 / 很",
+      "options": [
+        "她上课很认真。",
+        "她认真很上课。",
+        "上课她很认真。"
+      ],
+      "answer": "她上课很认真。",
       "generated": true,
       "sourcePage": 75,
       "source": "printed"
@@ -1722,9 +2164,14 @@
     {
       "id": "b|sec-2|second-chinese|any|7#22",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
-      "prompt": "在方框处打出对应的回答:你们喜欢你的中文老师吗?",
-      "answer": "我们都喜欢她,她上课很认真。",
+      "format": "mcq",
+      "prompt": "连词成句:喝茶 / 来 / 她 / 请 / 我家",
+      "options": [
+        "请她来我家喝茶。",
+        "她请来我家喝茶。",
+        "请她喝茶来我家。"
+      ],
+      "answer": "请她来我家喝茶。",
       "generated": true,
       "sourcePage": 75,
       "source": "printed"
@@ -1732,9 +2179,14 @@
     {
       "id": "b|sec-2|second-chinese|any|7#23",
       "lessonId": "b|sec-2|second-chinese|any|7",
-      "format": "open",
-      "prompt": "连词成句:老师 / 中文 / 我 / 这 / 的 / 是",
-      "answer": "这是我的中文老师。",
+      "format": "mcq",
+      "prompt": "连词成句:姓 / 她 / 王",
+      "options": [
+        "她姓王。",
+        "姓她王。",
+        "王姓她。"
+      ],
+      "answer": "她姓王。",
       "generated": true,
       "sourcePage": 75,
       "source": "printed"
@@ -1743,37 +2195,45 @@
       "id": "b|sec-2|second-chinese|any|7#24",
       "lessonId": "b|sec-2|second-chinese|any|7",
       "format": "open",
-      "prompt": "连词成句:上课 / 认真 / 她 / 很",
-      "answer": "她上课很认真。",
+      "prompt": "在方框处打出对应的回答:照片上左边这个人是谁?",
+      "answer": "她是我的中文老师,姓王。",
       "generated": true,
       "sourcePage": 75,
-      "source": "printed"
+      "source": "authored",
+      "sourceNote": "السؤال مطبوع في الكتاب، والإجابة نموذجية من عندنا (الكتاب لا يطبع مفتاحًا لهذا التمرين)."
     },
     {
       "id": "b|sec-2|second-chinese|any|7#25",
       "lessonId": "b|sec-2|second-chinese|any|7",
       "format": "open",
-      "prompt": "连词成句:喝茶 / 来 / 她 / 请 / 我家",
-      "answer": "请她来我家喝茶。",
+      "prompt": "在方框处打出对应的回答:你们的中文老师姓什么?",
+      "answer": "她姓王。",
       "generated": true,
       "sourcePage": 75,
-      "source": "printed"
+      "source": "authored",
+      "sourceNote": "السؤال مطبوع في الكتاب، والإجابة نموذجية من عندنا (الكتاب لا يطبع مفتاحًا لهذا التمرين)."
     },
     {
       "id": "b|sec-2|second-chinese|any|7#26",
       "lessonId": "b|sec-2|second-chinese|any|7",
       "format": "open",
-      "prompt": "连词成句:姓 / 她 / 王",
-      "answer": "她姓王。",
+      "prompt": "在方框处打出对应的回答:你们喜欢你的中文老师吗?",
+      "answer": "我们都喜欢她,她上课很认真。",
       "generated": true,
       "sourcePage": 75,
-      "source": "printed"
+      "source": "authored",
+      "sourceNote": "السؤال مطبوع في الكتاب، والإجابة نموذجية من عندنا (الكتاب لا يطبع مفتاحًا لهذا التمرين)."
     },
     {
       "id": "b|sec-2|second-chinese|any|8#1",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "根据括号里的词语用“A还是B”说句子:1.(还是 - 看电影/去购物)",
+      "options": [
+        "看电影还是去购物?",
+        "英语难还是汉语难?",
+        "中餐还是库沙里?"
+      ],
       "answer": "看电影还是去购物?",
       "generated": true,
       "sourcePage": 82,
@@ -1782,8 +2242,13 @@
     {
       "id": "b|sec-2|second-chinese|any|8#2",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "根据括号里的词语用“A还是B”说句子:2.(还是 - 英语难/汉语难)",
+      "options": [
+        "看电影还是去购物?",
+        "英语难还是汉语难?",
+        "中餐还是库沙里?"
+      ],
       "answer": "英语难还是汉语难?",
       "generated": true,
       "sourcePage": 82,
@@ -1792,8 +2257,13 @@
     {
       "id": "b|sec-2|second-chinese|any|8#3",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "根据括号里的词语用“A还是B”说句子:3.(还是 - 中餐/库沙里)",
+      "options": [
+        "看电影还是去购物?",
+        "英语难还是汉语难?",
+        "中餐还是库沙里?"
+      ],
       "answer": "中餐还是库沙里?",
       "generated": true,
       "sourcePage": 82,
@@ -1802,8 +2272,13 @@
     {
       "id": "b|sec-2|second-chinese|any|8#4",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "用“也”把两个分句连起来:1. 我会唱歌,我会跳舞。",
+      "options": [
+        "我会唱歌,我也会跳舞。",
+        "他想吃苹果,他也想喝果汁。",
+        "我爱妈妈,我也爱爸爸。"
+      ],
       "answer": "我会唱歌,我也会跳舞。",
       "generated": true,
       "sourcePage": 83,
@@ -1812,8 +2287,13 @@
     {
       "id": "b|sec-2|second-chinese|any|8#5",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "用“也”把两个分句连起来:2. 他想吃苹果,他想喝果汁。",
+      "options": [
+        "我会唱歌,我也会跳舞。",
+        "他想吃苹果,他也想喝果汁。",
+        "我爱妈妈,我也爱爸爸。"
+      ],
       "answer": "他想吃苹果,他也想喝果汁。",
       "generated": true,
       "sourcePage": 83,
@@ -1822,8 +2302,13 @@
     {
       "id": "b|sec-2|second-chinese|any|8#6",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "用“也”把两个分句连起来:3. 我爱妈妈,我爱爸爸。",
+      "options": [
+        "我会唱歌,我也会跳舞。",
+        "他想吃苹果,他也想喝果汁。",
+        "我爱妈妈,我也爱爸爸。"
+      ],
       "answer": "我爱妈妈,我也爱爸爸。",
       "generated": true,
       "sourcePage": 83,
@@ -1832,8 +2317,14 @@
     {
       "id": "b|sec-2|second-chinese|any|8#7",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "请在中间写出下列汉字中相同的部件:呢、吃、吗、听、吧、唱。",
+      "options": [
+        "口字旁(口)",
+        "言字旁(讠)",
+        "日字旁(日)",
+        "女字旁(女)"
+      ],
       "answer": "口字旁(口)",
       "generated": true,
       "sourcePage": 83,
@@ -1842,8 +2333,13 @@
     {
       "id": "b|sec-2|second-chinese|any|8#8",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "给下列汉字找到相应的图片并连线:chàng、hòu、tīng、ne。",
+      "options": [
+        "chàng=唱,hòu=后,tīng=听,ne=呢。",
+        "chàng=听,hòu=呢,tīng=唱,ne=后。",
+        "chàng=后,hòu=唱,tīng=呢,ne=听。"
+      ],
       "answer": "chàng=唱,hòu=后,tīng=听,ne=呢。",
       "generated": true,
       "sourcePage": 84,
@@ -1854,8 +2350,14 @@
     {
       "id": "b|sec-2|second-chinese|any|8#9",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "在方框里写出该汉字的组成部件(书上已经填好的那个):听",
+      "options": [
+        "口+斤",
+        "口+听",
+        "斤+听",
+        "口+斥"
+      ],
       "answer": "口+斤",
       "generated": true,
       "sourcePage": 84,
@@ -1864,8 +2366,18 @@
     {
       "id": "b|sec-2|second-chinese|any|8#10",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答1“你__做什么工作?→ 他/她是__”:1. 医生",
+      "options": [
+        "他/她是医生。",
+        "他/她是老师。",
+        "他/她是警察。",
+        "他/她是厨师。",
+        "他/她是运动员。",
+        "他/她是消防员。",
+        "他/她是快递员。",
+        "他/她是工程师。"
+      ],
       "answer": "他/她是医生。",
       "generated": true,
       "sourcePage": 85,
@@ -1876,8 +2388,18 @@
     {
       "id": "b|sec-2|second-chinese|any|8#11",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答1“你__做什么工作?→ 他/她是__”:2. 老师",
+      "options": [
+        "他/她是医生。",
+        "他/她是老师。",
+        "他/她是警察。",
+        "他/她是厨师。",
+        "他/她是运动员。",
+        "他/她是消防员。",
+        "他/她是快递员。",
+        "他/她是工程师。"
+      ],
       "answer": "他/她是老师。",
       "generated": true,
       "sourcePage": 85,
@@ -1888,8 +2410,18 @@
     {
       "id": "b|sec-2|second-chinese|any|8#12",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答1“你__做什么工作?→ 他/她是__”:3. 警察",
+      "options": [
+        "他/她是医生。",
+        "他/她是老师。",
+        "他/她是警察。",
+        "他/她是厨师。",
+        "他/她是运动员。",
+        "他/她是消防员。",
+        "他/她是快递员。",
+        "他/她是工程师。"
+      ],
       "answer": "他/她是警察。",
       "generated": true,
       "sourcePage": 85,
@@ -1900,8 +2432,18 @@
     {
       "id": "b|sec-2|second-chinese|any|8#13",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答1“你__做什么工作?→ 他/她是__”:4. 厨师",
+      "options": [
+        "他/她是医生。",
+        "他/她是老师。",
+        "他/她是警察。",
+        "他/她是厨师。",
+        "他/她是运动员。",
+        "他/她是消防员。",
+        "他/她是快递员。",
+        "他/她是工程师。"
+      ],
       "answer": "他/她是厨师。",
       "generated": true,
       "sourcePage": 85,
@@ -1912,8 +2454,18 @@
     {
       "id": "b|sec-2|second-chinese|any|8#14",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答1“你__做什么工作?→ 他/她是__”:5. 运动员",
+      "options": [
+        "他/她是医生。",
+        "他/她是老师。",
+        "他/她是警察。",
+        "他/她是厨师。",
+        "他/她是运动员。",
+        "他/她是消防员。",
+        "他/她是快递员。",
+        "他/她是工程师。"
+      ],
       "answer": "他/她是运动员。",
       "generated": true,
       "sourcePage": 85,
@@ -1924,8 +2476,18 @@
     {
       "id": "b|sec-2|second-chinese|any|8#15",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答1“你__做什么工作?→ 他/她是__”:6. 消防员",
+      "options": [
+        "他/她是医生。",
+        "他/她是老师。",
+        "他/她是警察。",
+        "他/她是厨师。",
+        "他/她是运动员。",
+        "他/她是消防员。",
+        "他/她是快递员。",
+        "他/她是工程师。"
+      ],
       "answer": "他/她是消防员。",
       "generated": true,
       "sourcePage": 85,
@@ -1936,8 +2498,18 @@
     {
       "id": "b|sec-2|second-chinese|any|8#16",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答1“你__做什么工作?→ 他/她是__”:7. 快递员",
+      "options": [
+        "他/她是医生。",
+        "他/她是老师。",
+        "他/她是警察。",
+        "他/她是厨师。",
+        "他/她是运动员。",
+        "他/她是消防员。",
+        "他/她是快递员。",
+        "他/她是工程师。"
+      ],
       "answer": "他/她是快递员。",
       "generated": true,
       "sourcePage": 85,
@@ -1948,8 +2520,18 @@
     {
       "id": "b|sec-2|second-chinese|any|8#17",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看图片,练习回答1“你__做什么工作?→ 他/她是__”:8. 工程师",
+      "options": [
+        "他/她是医生。",
+        "他/她是老师。",
+        "他/她是警察。",
+        "他/她是厨师。",
+        "他/她是运动员。",
+        "他/她是消防员。",
+        "他/她是快递员。",
+        "他/她是工程师。"
+      ],
       "answer": "他/她是工程师。",
       "generated": true,
       "sourcePage": 85,
@@ -1960,8 +2542,15 @@
     {
       "id": "b|sec-2|second-chinese|any|8#18",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看表格回答:他爸爸做什么工作?",
+      "options": [
+        "他爸爸是警察。",
+        "他妈妈是医生。",
+        "他姐姐是运动员。",
+        "他哥哥是工程师。",
+        "他以后想当医生。"
+      ],
       "answer": "他爸爸是警察。",
       "generated": true,
       "sourcePage": 86,
@@ -1972,8 +2561,15 @@
     {
       "id": "b|sec-2|second-chinese|any|8#19",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看表格回答:他妈妈做什么工作?",
+      "options": [
+        "他爸爸是警察。",
+        "他妈妈是医生。",
+        "他姐姐是运动员。",
+        "他哥哥是工程师。",
+        "他以后想当医生。"
+      ],
       "answer": "他妈妈是医生。",
       "generated": true,
       "sourcePage": 86,
@@ -1984,8 +2580,15 @@
     {
       "id": "b|sec-2|second-chinese|any|8#20",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看表格回答:他姐姐做什么工作?",
+      "options": [
+        "他爸爸是警察。",
+        "他妈妈是医生。",
+        "他姐姐是运动员。",
+        "他哥哥是工程师。",
+        "他以后想当医生。"
+      ],
       "answer": "他姐姐是运动员。",
       "generated": true,
       "sourcePage": 86,
@@ -1996,8 +2599,15 @@
     {
       "id": "b|sec-2|second-chinese|any|8#21",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看表格回答:他哥哥做什么工作?",
+      "options": [
+        "他爸爸是警察。",
+        "他妈妈是医生。",
+        "他姐姐是运动员。",
+        "他哥哥是工程师。",
+        "他以后想当医生。"
+      ],
       "answer": "他哥哥是工程师。",
       "generated": true,
       "sourcePage": 86,
@@ -2008,8 +2618,15 @@
     {
       "id": "b|sec-2|second-chinese|any|8#22",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "看表格回答:他以后想当什么?",
+      "options": [
+        "他爸爸是警察。",
+        "他妈妈是医生。",
+        "他姐姐是运动员。",
+        "他哥哥是工程师。",
+        "他以后想当医生。"
+      ],
       "answer": "他以后想当医生。",
       "generated": true,
       "sourcePage": 86,
@@ -2025,7 +2642,8 @@
       "answer": "我妈妈是老师。",
       "generated": true,
       "sourcePage": 87,
-      "source": "printed"
+      "source": "authored",
+      "sourceNote": "السؤال مطبوع في الكتاب، والإجابة نموذجية من عندنا (الكتاب لا يطبع مفتاحًا لهذا التمرين)."
     },
     {
       "id": "b|sec-2|second-chinese|any|8#24",
@@ -2035,13 +2653,19 @@
       "answer": "我想当医生。",
       "generated": true,
       "sourcePage": 87,
-      "source": "printed"
+      "source": "authored",
+      "sourceNote": "السؤال مطبوع في الكتاب، والإجابة نموذجية من عندنا (الكتاب لا يطبع مفتاحًا لهذا التمرين)."
     },
     {
       "id": "b|sec-2|second-chinese|any|8#25",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "连词成句:想 / 警察 / 我 / 当",
+      "options": [
+        "我想当警察。",
+        "警察我想当。",
+        "我当想警察。"
+      ],
       "answer": "我想当警察。",
       "generated": true,
       "sourcePage": 88,
@@ -2050,8 +2674,13 @@
     {
       "id": "b|sec-2|second-chinese|any|8#26",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "连词成句:妈妈 / 做 / 什么 / 工作 / 你",
+      "options": [
+        "你妈妈做什么工作?",
+        "你做什么妈妈工作?",
+        "做什么你妈妈工作?"
+      ],
       "answer": "你妈妈做什么工作?",
       "generated": true,
       "sourcePage": 88,
@@ -2060,8 +2689,13 @@
     {
       "id": "b|sec-2|second-chinese|any|8#27",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "连词成句:当 / 你 / 医生 / 还是 / 工程师 / 想",
+      "options": [
+        "你想当医生还是工程师?",
+        "你想当医生工程师还是?",
+        "你当想医生还是工程师?"
+      ],
       "answer": "你想当医生还是工程师?",
       "generated": true,
       "sourcePage": 88,
@@ -2070,8 +2704,13 @@
     {
       "id": "b|sec-2|second-chinese|any|8#28",
       "lessonId": "b|sec-2|second-chinese|any|8",
-      "format": "open",
+      "format": "mcq",
       "prompt": "连词成句:喜欢 / 也 / 喝茶 / 我 / 喜欢 / 喝咖啡",
+      "options": [
+        "我喜欢喝茶,也喜欢喝咖啡。",
+        "我喜欢也喝茶,喜欢喝咖啡。",
+        "我也喜欢喝茶,喜欢喝咖啡。"
+      ],
       "answer": "我喜欢喝茶,也喜欢喝咖啡。",
       "generated": true,
       "sourcePage": 88,
@@ -2080,8 +2719,8 @@
     {
       "id": "b|sec-2|second-chinese|any|9#1",
       "lessonId": "b|sec-2|second-chinese|any|9",
-      "format": "open",
-      "prompt": "看汉字写拼音:最",
+      "format": "blank",
+      "prompt": "看汉字写拼音:最 ______",
       "answer": "zuì",
       "generated": true,
       "sourcePage": 91,
@@ -2090,8 +2729,8 @@
     {
       "id": "b|sec-2|second-chinese|any|9#2",
       "lessonId": "b|sec-2|second-chinese|any|9",
-      "format": "open",
-      "prompt": "看汉字写拼音:认识",
+      "format": "blank",
+      "prompt": "看汉字写拼音:认识 ______",
       "answer": "rènshi",
       "generated": true,
       "sourcePage": 91,
@@ -2100,8 +2739,8 @@
     {
       "id": "b|sec-2|second-chinese|any|9#3",
       "lessonId": "b|sec-2|second-chinese|any|9",
-      "format": "open",
-      "prompt": "看汉字写拼音:口语",
+      "format": "blank",
+      "prompt": "看汉字写拼音:口语 ______",
       "answer": "kǒuyǔ",
       "generated": true,
       "sourcePage": 91,
@@ -2110,8 +2749,8 @@
     {
       "id": "b|sec-2|second-chinese|any|9#4",
       "lessonId": "b|sec-2|second-chinese|any|9",
-      "format": "open",
-      "prompt": "看汉字写拼音:到",
+      "format": "blank",
+      "prompt": "看汉字写拼音:到 ______",
       "answer": "dào",
       "generated": true,
       "sourcePage": 91,
@@ -2120,8 +2759,8 @@
     {
       "id": "b|sec-2|second-chinese|any|9#5",
       "lessonId": "b|sec-2|second-chinese|any|9",
-      "format": "open",
-      "prompt": "看汉字写拼音:一定",
+      "format": "blank",
+      "prompt": "看汉字写拼音:一定 ______",
       "answer": "yídìng",
       "generated": true,
       "sourcePage": 91,
@@ -2130,8 +2769,8 @@
     {
       "id": "b|sec-2|second-chinese|any|9#6",
       "lessonId": "b|sec-2|second-chinese|any|9",
-      "format": "open",
-      "prompt": "看汉字写拼音:认真",
+      "format": "blank",
+      "prompt": "看汉字写拼音:认真 ______",
       "answer": "rènzhēn",
       "generated": true,
       "sourcePage": 91,
@@ -2200,8 +2839,13 @@
     {
       "id": "b|sec-2|second-chinese|any|9#13",
       "lessonId": "b|sec-2|second-chinese|any|9",
-      "format": "open",
+      "format": "mcq",
       "prompt": "连词成句:最 / 苹果 / 这 / 大 / 个",
+      "options": [
+        "这个苹果最大。",
+        "这个最大苹果。",
+        "苹果这个最大。"
+      ],
       "answer": "这个苹果最大。",
       "generated": true,
       "sourcePage": 92,
@@ -2210,8 +2854,13 @@
     {
       "id": "b|sec-2|second-chinese|any|9#14",
       "lessonId": "b|sec-2|second-chinese|any|9",
-      "format": "open",
+      "format": "mcq",
       "prompt": "连词成句:王老师 / 认真 / 吧 / 一定 / 很 / 上课",
+      "options": [
+        "王老师上课一定很认真吧。",
+        "王老师一定很上课认真吧。",
+        "王老师一定上课很认真吧。"
+      ],
       "answer": "王老师上课一定很认真吧。",
       "generated": true,
       "sourcePage": 92,
@@ -2220,8 +2869,13 @@
     {
       "id": "b|sec-2|second-chinese|any|9#15",
       "lessonId": "b|sec-2|second-chinese|any|9",
-      "format": "open",
+      "format": "mcq",
       "prompt": "连词成句:请 / 她 / 我 / 来 / 我家 / 喝茶",
+      "options": [
+        "我请她来我家喝茶。",
+        "我请来她我家喝茶。",
+        "请我她来我家喝茶。"
+      ],
       "answer": "我请她来我家喝茶。",
       "generated": true,
       "sourcePage": 92,
@@ -2230,8 +2884,13 @@
     {
       "id": "b|sec-2|second-chinese|any|9#16",
       "lessonId": "b|sec-2|second-chinese|any|9",
-      "format": "open",
+      "format": "mcq",
       "prompt": "连词成句:一下 / 看 / 我 / 课表 / 新",
+      "options": [
+        "我看一下新课程表。",
+        "我一下看新课程表。",
+        "我看新一下课程表。"
+      ],
       "answer": "我看一下新课程表。",
       "generated": true,
       "sourcePage": 92,
@@ -2385,8 +3044,13 @@
     {
       "id": "b|sec-2|second-chinese|any|11#1",
       "lessonId": "b|sec-2|second-chinese|any|11",
-      "format": "open",
+      "format": "mcq",
       "prompt": "把“了”放在句中合适的位置上,并写出完整的句子:1. 早上,爸爸 喝 一杯 红茶。",
+      "options": [
+        "早上,爸爸喝了一杯红茶。",
+        "哥哥帮我买了三本中文书。",
+        "我们昨天去孔子学院学习了。"
+      ],
       "answer": "早上,爸爸喝了一杯红茶。",
       "generated": true,
       "sourcePage": 99,
@@ -2395,8 +3059,13 @@
     {
       "id": "b|sec-2|second-chinese|any|11#2",
       "lessonId": "b|sec-2|second-chinese|any|11",
-      "format": "open",
+      "format": "mcq",
       "prompt": "把“了”放在句中合适的位置上,并写出完整的句子:2. 哥哥 帮 我买 三本 中文书。",
+      "options": [
+        "早上,爸爸喝了一杯红茶。",
+        "哥哥帮我买了三本中文书。",
+        "我们昨天去孔子学院学习了。"
+      ],
       "answer": "哥哥帮我买了三本中文书。",
       "generated": true,
       "sourcePage": 99,
@@ -2405,8 +3074,13 @@
     {
       "id": "b|sec-2|second-chinese|any|11#3",
       "lessonId": "b|sec-2|second-chinese|any|11",
-      "format": "open",
+      "format": "mcq",
       "prompt": "把“了”放在句中合适的位置上,并写出完整的句子:3. 我们 昨天 去 孔子学院 学习。",
+      "options": [
+        "早上,爸爸喝了一杯红茶。",
+        "哥哥帮我买了三本中文书。",
+        "我们昨天去孔子学院学习了。"
+      ],
       "answer": "我们昨天去孔子学院学习了。",
       "generated": true,
       "sourcePage": 99,
@@ -2415,8 +3089,14 @@
     {
       "id": "b|sec-2|second-chinese|any|11#4",
       "lessonId": "b|sec-2|second-chinese|any|11",
-      "format": "open",
+      "format": "mcq",
       "prompt": "请在中间写出下列汉字中相同的部件:饺、饭、馆、饮、饿、饱。",
+      "options": [
+        "食字旁(饣)",
+        "口字旁(口)",
+        "言字旁(讠)",
+        "日字旁(日)"
+      ],
       "answer": "食字旁(饣)",
       "generated": true,
       "sourcePage": 100,
@@ -2425,280 +3105,13 @@
     {
       "id": "b|sec-2|second-chinese|any|11#5",
       "lessonId": "b|sec-2|second-chinese|any|11",
-      "format": "open",
-      "prompt": "在方框处打出对应的回答:午饭你吃了什么?",
-      "answer": "我吃了面包。",
-      "generated": true,
-      "sourcePage": 104,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|11#6",
-      "lessonId": "b|sec-2|second-chinese|any|11",
-      "format": "open",
-      "prompt": "在方框处打出对应的回答:我们吃一点儿水果吧?",
-      "answer": "好。",
-      "generated": true,
-      "sourcePage": 104,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|11#7",
-      "lessonId": "b|sec-2|second-chinese|any|11",
-      "format": "open",
-      "prompt": "在方框处打出对应的回答:苹果怎么样?",
-      "answer": "苹果很甜,我也爱吃。",
-      "generated": true,
-      "sourcePage": 104,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|11#8",
-      "lessonId": "b|sec-2|second-chinese|any|11",
-      "format": "open",
-      "prompt": "连词成句:我 / 午饭 / 了 / 面包 / 吃",
-      "answer": "我午饭吃了面包。",
-      "generated": true,
-      "sourcePage": 104,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|11#9",
-      "lessonId": "b|sec-2|second-chinese|any|11",
-      "format": "open",
-      "prompt": "连词成句:我们 / 晚饭 / 吃 / 米饭 / 和 / 鱼 / 吧",
-      "answer": "我们晚饭吃米饭和鱼吧。",
-      "generated": true,
-      "sourcePage": 104,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|11#10",
-      "lessonId": "b|sec-2|second-chinese|any|11",
-      "format": "open",
-      "prompt": "连词成句:甜 / 苹果 / 很 / 爱 / 吃 / 我 / 也",
-      "answer": "苹果很甜,我也爱吃。",
-      "generated": true,
-      "sourcePage": 104,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|11#11",
-      "lessonId": "b|sec-2|second-chinese|any|11",
-      "format": "open",
-      "prompt": "连词成句:也 / 吃 / 一点儿 / 水果 / 我们 / 吧",
-      "answer": "我们也吃一点儿水果吧。",
-      "generated": true,
-      "sourcePage": 104,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|12#1",
-      "lessonId": "b|sec-2|second-chinese|any|12",
-      "format": "open",
-      "prompt": "请在中间写出下列汉字中相同的部件:块、场、去、地、在、坐。",
-      "answer": "提土旁(土)",
-      "generated": true,
-      "sourcePage": 111,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|12#2",
-      "lessonId": "b|sec-2|second-chinese|any|12",
-      "format": "open",
-      "prompt": "在方框处打出对应的回答:你昨晚去哪儿了?",
-      "answer": "我和朋友去商场了。",
-      "generated": true,
-      "sourcePage": 115,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|12#3",
-      "lessonId": "b|sec-2|second-chinese|any|12",
-      "format": "open",
-      "prompt": "在方框处打出对应的回答:你晚上都去图书馆吗?",
-      "answer": "不是。有时候我在家上网。",
-      "generated": true,
-      "sourcePage": 115,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|12#4",
-      "lessonId": "b|sec-2|second-chinese|any|12",
-      "format": "open",
-      "prompt": "在方框处打出对应的回答:你现在有时间吗?",
-      "answer": "今天我很忙。",
-      "generated": true,
-      "sourcePage": 115,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|12#5",
-      "lessonId": "b|sec-2|second-chinese|any|12",
-      "format": "open",
-      "prompt": "连词成句:看 / 我 / 昨天 / 书 / 晚上 家 / 在",
-      "answer": "昨天晚上我在家看书。",
-      "generated": true,
-      "sourcePage": 116,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|12#6",
-      "lessonId": "b|sec-2|second-chinese|any|12",
-      "format": "open",
-      "prompt": "连词成句:妹妹 / 我 / 在 / 学习 / 中文 / 孔子学院",
-      "answer": "我妹妹在孔子学院学习中文。",
-      "generated": true,
-      "sourcePage": 116,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|12#7",
-      "lessonId": "b|sec-2|second-chinese|any|12",
-      "format": "open",
-      "prompt": "连词成句:今天 / 在 / 学校 / 王老师 / 晚上 / 吗",
-      "answer": "王老师今天晚上在学校吗?",
-      "generated": true,
-      "sourcePage": 116,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|12#8",
-      "lessonId": "b|sec-2|second-chinese|any|12",
-      "format": "open",
-      "prompt": "连词成句:现在 / 有 / 你 / 时间 / 吗",
-      "answer": "你现在有时间吗?",
-      "generated": true,
-      "sourcePage": 116,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|12#9",
-      "lessonId": "b|sec-2|second-chinese|any|12",
-      "format": "open",
-      "prompt": "根据右边的表格说一说阿里昨天去哪儿了:昨天上午?",
-      "answer": "昨天上午阿里去图书馆看书。",
-      "generated": true,
-      "sourcePage": 107,
-      "source": "printed",
-      "image": "/questions/b_sec-2_second-chinese_any/p107-ali-table.webp",
-      "figure": "جدول علي المطبوع: 昨天上午 图书馆 看书 / 昨天下午 球场 踢球 / 昨天晚上 家 上网."
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|12#10",
-      "lessonId": "b|sec-2|second-chinese|any|12",
-      "format": "open",
-      "prompt": "根据右边的表格说一说阿里昨天去哪儿了:昨天下午?",
-      "answer": "昨天下午阿里去球场踢球。",
-      "generated": true,
-      "sourcePage": 107,
-      "source": "printed",
-      "image": "/questions/b_sec-2_second-chinese_any/p107-ali-table.webp",
-      "figure": "جدول علي المطبوع: 昨天上午 图书馆 看书 / 昨天下午 球场 踢球 / 昨天晚上 家 上网."
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|12#11",
-      "lessonId": "b|sec-2|second-chinese|any|12",
-      "format": "open",
-      "prompt": "根据右边的表格说一说阿里昨天去哪儿了:昨天晚上?",
-      "answer": "昨天晚上阿里在家上网。",
-      "generated": true,
-      "sourcePage": 107,
-      "source": "printed",
-      "image": "/questions/b_sec-2_second-chinese_any/p107-ali-table.webp",
-      "figure": "جدول علي المطبوع: 昨天上午 图书馆 看书 / 昨天下午 球场 踢球 / 昨天晚上 家 上网."
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|12#12",
-      "lessonId": "b|sec-2|second-chinese|any|12",
-      "format": "open",
-      "prompt": "根据图片和提示词用“主语+在......+动词”说句子:1.(妈妈/买衣服)",
-      "answer": "妈妈在商场买衣服。",
-      "generated": true,
-      "sourcePage": 111,
-      "source": "printed",
-      "image": "/questions/b_sec-2_second-chinese_any/p111-pic1.webp",
-      "figure": "ست بتشتري هدوم في مول (商场)."
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|12#13",
-      "lessonId": "b|sec-2|second-chinese|any|12",
-      "format": "open",
-      "prompt": "根据图片和提示词用“主语+在......+动词”说句子:2.(我们/吃饭)",
-      "answer": "我们在饭馆吃饭。",
-      "generated": true,
-      "sourcePage": 111,
-      "source": "printed",
-      "image": "/questions/b_sec-2_second-chinese_any/p111-pic2.webp",
-      "figure": "ناس بتاكل على طربيزة في مطعم (饭馆)."
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|12#14",
-      "lessonId": "b|sec-2|second-chinese|any|12",
-      "format": "open",
-      "prompt": "根据图片和提示词用“主语+在......+动词”说句子:3.(妹妹/学习汉语)",
-      "answer": "妹妹在学校学习汉语。",
-      "generated": true,
-      "sourcePage": 111,
-      "source": "printed",
-      "image": "/questions/b_sec-2_second-chinese_any/p111-pic3.webp",
-      "figure": "بنت واقفة قدام سبورة صيني (学校/教室)."
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|13#1",
-      "lessonId": "b|sec-2|second-chinese|any|13",
-      "format": "open",
-      "prompt": "请在中间写出下列汉字中相同的部件:接、打、插、提、挂、捉。",
-      "answer": "提手旁(扌)",
-      "generated": true,
-      "sourcePage": 123,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|13#2",
-      "lessonId": "b|sec-2|second-chinese|any|13",
-      "format": "open",
-      "prompt": "连词成句:上 / 两 / 有 / 桌子 / 球 / 个",
-      "answer": "桌子上有两个球。",
-      "generated": true,
-      "sourcePage": 128,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|13#3",
-      "lessonId": "b|sec-2|second-chinese|any|13",
-      "format": "open",
-      "prompt": "连词成句:这儿 / 地铁站 / 有 / 吗",
-      "answer": "这儿有地铁站吗?",
-      "generated": true,
-      "sourcePage": 128,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|13#4",
-      "lessonId": "b|sec-2|second-chinese|any|13",
-      "format": "open",
-      "prompt": "连词成句:大埃及博物馆 / 请问 / 怎么 / 走",
-      "answer": "请问大埃及博物馆怎么走?",
-      "generated": true,
-      "sourcePage": 128,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|13#5",
-      "lessonId": "b|sec-2|second-chinese|any|13",
-      "format": "open",
-      "prompt": "连词成句:我家 / 离 / 学校 / 远 / 有点儿",
-      "answer": "我家离学校有点儿远。",
-      "generated": true,
-      "sourcePage": 128,
-      "source": "printed"
-    },
-    {
-      "id": "b|sec-2|second-chinese|any|11#12",
-      "lessonId": "b|sec-2|second-chinese|any|11",
-      "format": "open",
+      "format": "mcq",
       "prompt": "给下列汉字找到对应的图片并连线:fàn、è、guǎn、bǎo。",
+      "options": [
+        "fàn=饭,è=饿,guǎn=馆,bǎo=饱。",
+        "fàn=饿,è=饭,guǎn=饱,bǎo=馆。",
+        "fàn=馆,è=饱,guǎn=饭,bǎo=饿。"
+      ],
       "answer": "fàn=饭,è=饿,guǎn=馆,bǎo=饱。",
       "generated": true,
       "sourcePage": 100,
@@ -2707,10 +3120,16 @@
       "figure": "أربع صور بمقاطع fàn/è/guǎn/bǎo وتحتها الحروف 饿 馆 饱 饭 وخانات الأجزاء (饿 محلول: 饣 + 我)."
     },
     {
-      "id": "b|sec-2|second-chinese|any|11#13",
+      "id": "b|sec-2|second-chinese|any|11#6",
       "lessonId": "b|sec-2|second-chinese|any|11",
-      "format": "open",
+      "format": "mcq",
       "prompt": "在方框里写出该汉字的组成部件(书上已经填好的那个):饿",
+      "options": [
+        "饣+我",
+        "饣+饿",
+        "我+饿",
+        "饣+找"
+      ],
       "answer": "饣+我",
       "generated": true,
       "sourcePage": 100,
@@ -2719,10 +3138,226 @@
       "figure": "أربع صور بمقاطع fàn/è/guǎn/bǎo وتحتها الحروف 饿 馆 饱 饭 وخانات الأجزاء (饿 محلول: 饣 + 我)."
     },
     {
-      "id": "b|sec-2|second-chinese|any|12#15",
-      "lessonId": "b|sec-2|second-chinese|any|12",
+      "id": "b|sec-2|second-chinese|any|11#7",
+      "lessonId": "b|sec-2|second-chinese|any|11",
+      "format": "mcq",
+      "prompt": "连词成句:我 / 午饭 / 了 / 面包 / 吃",
+      "options": [
+        "我午饭吃了面包。",
+        "我午饭面包吃了。",
+        "午饭我吃了面包了。"
+      ],
+      "answer": "我午饭吃了面包。",
+      "generated": true,
+      "sourcePage": 104,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|11#8",
+      "lessonId": "b|sec-2|second-chinese|any|11",
+      "format": "mcq",
+      "prompt": "连词成句:我们 / 晚饭 / 吃 / 米饭 / 和 / 鱼 / 吧",
+      "options": [
+        "我们晚饭吃米饭和鱼吧。",
+        "我们吃晚饭米饭和鱼吧。",
+        "晚饭我们吃米饭和鱼吧。"
+      ],
+      "answer": "我们晚饭吃米饭和鱼吧。",
+      "generated": true,
+      "sourcePage": 104,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|11#9",
+      "lessonId": "b|sec-2|second-chinese|any|11",
+      "format": "mcq",
+      "prompt": "连词成句:甜 / 苹果 / 很 / 爱 / 吃 / 我 / 也",
+      "options": [
+        "苹果很甜,我也爱吃。",
+        "苹果很甜,也我爱吃。",
+        "苹果甜很,我也爱吃。"
+      ],
+      "answer": "苹果很甜,我也爱吃。",
+      "generated": true,
+      "sourcePage": 104,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|11#10",
+      "lessonId": "b|sec-2|second-chinese|any|11",
+      "format": "mcq",
+      "prompt": "连词成句:也 / 吃 / 一点儿 / 水果 / 我们 / 吧",
+      "options": [
+        "我们也吃一点儿水果吧。",
+        "我们也吃水果一点儿吧。",
+        "我们一点儿也吃水果吧。"
+      ],
+      "answer": "我们也吃一点儿水果吧。",
+      "generated": true,
+      "sourcePage": 104,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|11#11",
+      "lessonId": "b|sec-2|second-chinese|any|11",
       "format": "open",
+      "prompt": "在方框处打出对应的回答:午饭你吃了什么?",
+      "answer": "我吃了面包。",
+      "generated": true,
+      "sourcePage": 104,
+      "source": "authored",
+      "sourceNote": "السؤال مطبوع في الكتاب، والإجابة نموذجية من عندنا (الكتاب لا يطبع مفتاحًا لهذا التمرين)."
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|11#12",
+      "lessonId": "b|sec-2|second-chinese|any|11",
+      "format": "open",
+      "prompt": "在方框处打出对应的回答:我们吃一点儿水果吧?",
+      "answer": "好。",
+      "generated": true,
+      "sourcePage": 104,
+      "source": "authored",
+      "sourceNote": "السؤال مطبوع في الكتاب، والإجابة نموذجية من عندنا (الكتاب لا يطبع مفتاحًا لهذا التمرين)."
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|11#13",
+      "lessonId": "b|sec-2|second-chinese|any|11",
+      "format": "open",
+      "prompt": "在方框处打出对应的回答:苹果怎么样?",
+      "answer": "苹果很甜,我也爱吃。",
+      "generated": true,
+      "sourcePage": 104,
+      "source": "authored",
+      "sourceNote": "السؤال مطبوع في الكتاب، والإجابة نموذجية من عندنا (الكتاب لا يطبع مفتاحًا لهذا التمرين)."
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|12#1",
+      "lessonId": "b|sec-2|second-chinese|any|12",
+      "format": "mcq",
+      "prompt": "根据右边的表格说一说阿里昨天去哪儿了:昨天上午?",
+      "options": [
+        "昨天上午阿里去图书馆看书。",
+        "昨天下午阿里去球场踢球。",
+        "昨天晚上阿里在家上网。"
+      ],
+      "answer": "昨天上午阿里去图书馆看书。",
+      "generated": true,
+      "sourcePage": 107,
+      "source": "printed",
+      "image": "/questions/b_sec-2_second-chinese_any/p107-ali-table.webp",
+      "figure": "جدول علي المطبوع: 昨天上午 图书馆 看书 / 昨天下午 球场 踢球 / 昨天晚上 家 上网."
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|12#2",
+      "lessonId": "b|sec-2|second-chinese|any|12",
+      "format": "mcq",
+      "prompt": "根据右边的表格说一说阿里昨天去哪儿了:昨天下午?",
+      "options": [
+        "昨天上午阿里去图书馆看书。",
+        "昨天下午阿里去球场踢球。",
+        "昨天晚上阿里在家上网。"
+      ],
+      "answer": "昨天下午阿里去球场踢球。",
+      "generated": true,
+      "sourcePage": 107,
+      "source": "printed",
+      "image": "/questions/b_sec-2_second-chinese_any/p107-ali-table.webp",
+      "figure": "جدول علي المطبوع: 昨天上午 图书馆 看书 / 昨天下午 球场 踢球 / 昨天晚上 家 上网."
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|12#3",
+      "lessonId": "b|sec-2|second-chinese|any|12",
+      "format": "mcq",
+      "prompt": "根据右边的表格说一说阿里昨天去哪儿了:昨天晚上?",
+      "options": [
+        "昨天上午阿里去图书馆看书。",
+        "昨天下午阿里去球场踢球。",
+        "昨天晚上阿里在家上网。"
+      ],
+      "answer": "昨天晚上阿里在家上网。",
+      "generated": true,
+      "sourcePage": 107,
+      "source": "printed",
+      "image": "/questions/b_sec-2_second-chinese_any/p107-ali-table.webp",
+      "figure": "جدول علي المطبوع: 昨天上午 图书馆 看书 / 昨天下午 球场 踢球 / 昨天晚上 家 上网."
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|12#4",
+      "lessonId": "b|sec-2|second-chinese|any|12",
+      "format": "mcq",
+      "prompt": "根据图片和提示词用“主语+在......+动词”说句子:1.(妈妈/买衣服)",
+      "options": [
+        "妈妈在商场买衣服。",
+        "我们在饭馆吃饭。",
+        "妹妹在学校学习汉语。"
+      ],
+      "answer": "妈妈在商场买衣服。",
+      "generated": true,
+      "sourcePage": 111,
+      "source": "printed",
+      "image": "/questions/b_sec-2_second-chinese_any/p111-pic1.webp",
+      "figure": "ست بتشتري هدوم في مول (商场)."
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|12#5",
+      "lessonId": "b|sec-2|second-chinese|any|12",
+      "format": "mcq",
+      "prompt": "根据图片和提示词用“主语+在......+动词”说句子:2.(我们/吃饭)",
+      "options": [
+        "妈妈在商场买衣服。",
+        "我们在饭馆吃饭。",
+        "妹妹在学校学习汉语。"
+      ],
+      "answer": "我们在饭馆吃饭。",
+      "generated": true,
+      "sourcePage": 111,
+      "source": "printed",
+      "image": "/questions/b_sec-2_second-chinese_any/p111-pic2.webp",
+      "figure": "ناس بتاكل على طربيزة في مطعم (饭馆)."
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|12#6",
+      "lessonId": "b|sec-2|second-chinese|any|12",
+      "format": "mcq",
+      "prompt": "根据图片和提示词用“主语+在......+动词”说句子:3.(妹妹/学习汉语)",
+      "options": [
+        "妈妈在商场买衣服。",
+        "我们在饭馆吃饭。",
+        "妹妹在学校学习汉语。"
+      ],
+      "answer": "妹妹在学校学习汉语。",
+      "generated": true,
+      "sourcePage": 111,
+      "source": "printed",
+      "image": "/questions/b_sec-2_second-chinese_any/p111-pic3.webp",
+      "figure": "بنت واقفة قدام سبورة صيني (学校/教室)."
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|12#7",
+      "lessonId": "b|sec-2|second-chinese|any|12",
+      "format": "mcq",
+      "prompt": "请在中间写出下列汉字中相同的部件:块、场、去、地、在、坐。",
+      "options": [
+        "提土旁(土)",
+        "女字旁(女)",
+        "口字旁(口)",
+        "提手旁(扌)"
+      ],
+      "answer": "提土旁(土)",
+      "generated": true,
+      "sourcePage": 111,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|12#8",
+      "lessonId": "b|sec-2|second-chinese|any|12",
+      "format": "mcq",
       "prompt": "给下列汉字找到对应的图片并连线:zài、chǎng、zuò、dì。",
+      "options": [
+        "zài=在,chǎng=场,zuò=坐,dì=地。",
+        "zài=场,chǎng=在,zuò=地,dì=坐。",
+        "zài=坐,chǎng=地,zuò=在,dì=场。"
+      ],
       "answer": "zài=在,chǎng=场,zuò=坐,dì=地。",
       "generated": true,
       "sourcePage": 112,
@@ -2731,10 +3366,16 @@
       "figure": "أربع صور بمقاطع zài/chǎng/zuò/dì وتحتها الحروف 地 场 在 坐 وخانات الأجزاء (地 محلول: 土 + 也)."
     },
     {
-      "id": "b|sec-2|second-chinese|any|12#16",
+      "id": "b|sec-2|second-chinese|any|12#9",
       "lessonId": "b|sec-2|second-chinese|any|12",
-      "format": "open",
+      "format": "mcq",
       "prompt": "在方框里写出该汉字的组成部件(书上已经填好的那个):地",
+      "options": [
+        "土+也",
+        "土+地",
+        "也+地",
+        "土+他"
+      ],
       "answer": "土+也",
       "generated": true,
       "sourcePage": 112,
@@ -2743,11 +3384,143 @@
       "figure": "أربع صور بمقاطع zài/chǎng/zuò/dì وتحتها الحروف 地 场 在 坐 وخانات الأجزاء (地 محلول: 土 + 也)."
     },
     {
+      "id": "b|sec-2|second-chinese|any|12#10",
+      "lessonId": "b|sec-2|second-chinese|any|12",
+      "format": "mcq",
+      "prompt": "看图片回答1(昨天上午/下午/晚上)去哪儿了?——哥哥",
+      "options": [
+        "哥哥去图书馆了。",
+        "姐姐去商场了。",
+        "弟弟去饭馆了。",
+        "我去电影院了。"
+      ],
+      "answer": "哥哥去图书馆了。",
+      "generated": true,
+      "sourcePage": 113,
+      "source": "printed",
+      "image": "/questions/b_sec-2_second-chinese_any/p113-where-pictures.webp",
+      "figure": "أربع صور: 哥哥 看书 (مكتبة) / 姐姐 购物 (مول) / 弟弟 吃饭 (مطعم) / 我 看电影 (سينما)."
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|12#11",
+      "lessonId": "b|sec-2|second-chinese|any|12",
+      "format": "mcq",
+      "prompt": "看图片回答1(昨天上午/下午/晚上)去哪儿了?——姐姐",
+      "options": [
+        "哥哥去图书馆了。",
+        "姐姐去商场了。",
+        "弟弟去饭馆了。",
+        "我去电影院了。"
+      ],
+      "answer": "姐姐去商场了。",
+      "generated": true,
+      "sourcePage": 113,
+      "source": "printed",
+      "image": "/questions/b_sec-2_second-chinese_any/p113-where-pictures.webp",
+      "figure": "أربع صور: 哥哥 看书 (مكتبة) / 姐姐 购物 (مول) / 弟弟 吃饭 (مطعم) / 我 看电影 (سينما)."
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|12#12",
+      "lessonId": "b|sec-2|second-chinese|any|12",
+      "format": "mcq",
+      "prompt": "看图片回答1(昨天上午/下午/晚上)去哪儿了?——弟弟",
+      "options": [
+        "哥哥去图书馆了。",
+        "姐姐去商场了。",
+        "弟弟去饭馆了。",
+        "我去电影院了。"
+      ],
+      "answer": "弟弟去饭馆了。",
+      "generated": true,
+      "sourcePage": 113,
+      "source": "printed",
+      "image": "/questions/b_sec-2_second-chinese_any/p113-where-pictures.webp",
+      "figure": "أربع صور: 哥哥 看书 (مكتبة) / 姐姐 购物 (مول) / 弟弟 吃饭 (مطعم) / 我 看电影 (سينما)."
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|12#13",
+      "lessonId": "b|sec-2|second-chinese|any|12",
+      "format": "mcq",
+      "prompt": "看图片回答1(昨天上午/下午/晚上)去哪儿了?——我",
+      "options": [
+        "哥哥去图书馆了。",
+        "姐姐去商场了。",
+        "弟弟去饭馆了。",
+        "我去电影院了。"
+      ],
+      "answer": "我去电影院了。",
+      "generated": true,
+      "sourcePage": 113,
+      "source": "printed",
+      "image": "/questions/b_sec-2_second-chinese_any/p113-where-pictures.webp",
+      "figure": "أربع صور: 哥哥 看书 (مكتبة) / 姐姐 购物 (مول) / 弟弟 吃饭 (مطعم) / 我 看电影 (سينما)."
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|12#14",
+      "lessonId": "b|sec-2|second-chinese|any|12",
+      "format": "mcq",
+      "prompt": "看图片回答2__在__做什么?——哥哥",
+      "options": [
+        "哥哥在图书馆看书。",
+        "姐姐在商场购物。",
+        "弟弟在饭馆吃饭。",
+        "我在电影院看电影。"
+      ],
+      "answer": "哥哥在图书馆看书。",
+      "generated": true,
+      "sourcePage": 113,
+      "source": "printed",
+      "image": "/questions/b_sec-2_second-chinese_any/p113-where-pictures.webp",
+      "figure": "أربع صور: 哥哥 看书 (مكتبة) / 姐姐 购物 (مول) / 弟弟 吃饭 (مطعم) / 我 看电影 (سينما)."
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|12#15",
+      "lessonId": "b|sec-2|second-chinese|any|12",
+      "format": "mcq",
+      "prompt": "看图片回答2__在__做什么?——姐姐",
+      "options": [
+        "哥哥在图书馆看书。",
+        "姐姐在商场购物。",
+        "弟弟在饭馆吃饭。",
+        "我在电影院看电影。"
+      ],
+      "answer": "姐姐在商场购物。",
+      "generated": true,
+      "sourcePage": 113,
+      "source": "printed",
+      "image": "/questions/b_sec-2_second-chinese_any/p113-where-pictures.webp",
+      "figure": "أربع صور: 哥哥 看书 (مكتبة) / 姐姐 购物 (مول) / 弟弟 吃饭 (مطعم) / 我 看电影 (سينما)."
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|12#16",
+      "lessonId": "b|sec-2|second-chinese|any|12",
+      "format": "mcq",
+      "prompt": "看图片回答2__在__做什么?——弟弟",
+      "options": [
+        "哥哥在图书馆看书。",
+        "姐姐在商场购物。",
+        "弟弟在饭馆吃饭。",
+        "我在电影院看电影。"
+      ],
+      "answer": "弟弟在饭馆吃饭。",
+      "generated": true,
+      "sourcePage": 113,
+      "source": "printed",
+      "image": "/questions/b_sec-2_second-chinese_any/p113-where-pictures.webp",
+      "figure": "أربع صور: 哥哥 看书 (مكتبة) / 姐姐 购物 (مول) / 弟弟 吃饭 (مطعم) / 我 看电影 (سينما)."
+    },
+    {
       "id": "b|sec-2|second-chinese|any|12#17",
       "lessonId": "b|sec-2|second-chinese|any|12",
-      "format": "open",
-      "prompt": "看图片回答1(昨天上午/下午/晚上)去哪儿了?——哥哥",
-      "answer": "哥哥去图书馆了。",
+      "format": "mcq",
+      "prompt": "看图片回答2__在__做什么?——我",
+      "options": [
+        "哥哥在图书馆看书。",
+        "姐姐在商场购物。",
+        "弟弟在饭馆吃饭。",
+        "我在电影院看电影。"
+      ],
+      "answer": "我在电影院看电影。",
       "generated": true,
       "sourcePage": 113,
       "source": "printed",
@@ -2758,91 +3531,106 @@
       "id": "b|sec-2|second-chinese|any|12#18",
       "lessonId": "b|sec-2|second-chinese|any|12",
       "format": "open",
-      "prompt": "看图片回答1(昨天上午/下午/晚上)去哪儿了?——姐姐",
-      "answer": "姐姐去商场了。",
+      "prompt": "在方框处打出对应的回答:你昨晚去哪儿了?",
+      "answer": "我和朋友去商场了。",
       "generated": true,
-      "sourcePage": 113,
-      "source": "printed",
-      "image": "/questions/b_sec-2_second-chinese_any/p113-where-pictures.webp",
-      "figure": "أربع صور: 哥哥 看书 (مكتبة) / 姐姐 购物 (مول) / 弟弟 吃饭 (مطعم) / 我 看电影 (سينما)."
+      "sourcePage": 115,
+      "source": "authored",
+      "sourceNote": "السؤال مطبوع في الكتاب، والإجابة نموذجية من عندنا (الكتاب لا يطبع مفتاحًا لهذا التمرين)."
     },
     {
       "id": "b|sec-2|second-chinese|any|12#19",
       "lessonId": "b|sec-2|second-chinese|any|12",
       "format": "open",
-      "prompt": "看图片回答1(昨天上午/下午/晚上)去哪儿了?——弟弟",
-      "answer": "弟弟去饭馆了。",
+      "prompt": "在方框处打出对应的回答:你晚上都去图书馆吗?",
+      "answer": "不是。有时候我在家上网。",
       "generated": true,
-      "sourcePage": 113,
-      "source": "printed",
-      "image": "/questions/b_sec-2_second-chinese_any/p113-where-pictures.webp",
-      "figure": "أربع صور: 哥哥 看书 (مكتبة) / 姐姐 购物 (مول) / 弟弟 吃饭 (مطعم) / 我 看电影 (سينما)."
+      "sourcePage": 115,
+      "source": "authored",
+      "sourceNote": "السؤال مطبوع في الكتاب، والإجابة نموذجية من عندنا (الكتاب لا يطبع مفتاحًا لهذا التمرين)."
     },
     {
       "id": "b|sec-2|second-chinese|any|12#20",
       "lessonId": "b|sec-2|second-chinese|any|12",
       "format": "open",
-      "prompt": "看图片回答1(昨天上午/下午/晚上)去哪儿了?——我",
-      "answer": "我去电影院了。",
+      "prompt": "在方框处打出对应的回答:你现在有时间吗?",
+      "answer": "今天我很忙。",
       "generated": true,
-      "sourcePage": 113,
-      "source": "printed",
-      "image": "/questions/b_sec-2_second-chinese_any/p113-where-pictures.webp",
-      "figure": "أربع صور: 哥哥 看书 (مكتبة) / 姐姐 购物 (مول) / 弟弟 吃饭 (مطعم) / 我 看电影 (سينما)."
+      "sourcePage": 115,
+      "source": "authored",
+      "sourceNote": "السؤال مطبوع في الكتاب، والإجابة نموذجية من عندنا (الكتاب لا يطبع مفتاحًا لهذا التمرين)."
     },
     {
       "id": "b|sec-2|second-chinese|any|12#21",
       "lessonId": "b|sec-2|second-chinese|any|12",
-      "format": "open",
-      "prompt": "看图片回答2__在__做什么?——哥哥",
-      "answer": "哥哥在图书馆看书。",
+      "format": "mcq",
+      "prompt": "连词成句:看 / 我 / 昨天 / 书 / 晚上 家 / 在",
+      "options": [
+        "昨天晚上我在家看书。",
+        "昨天我在家晚上看书。",
+        "我在家昨天晚上看书。"
+      ],
+      "answer": "昨天晚上我在家看书。",
       "generated": true,
-      "sourcePage": 113,
-      "source": "printed",
-      "image": "/questions/b_sec-2_second-chinese_any/p113-where-pictures.webp",
-      "figure": "أربع صور: 哥哥 看书 (مكتبة) / 姐姐 购物 (مول) / 弟弟 吃饭 (مطعم) / 我 看电影 (سينما)."
+      "sourcePage": 116,
+      "source": "printed"
     },
     {
       "id": "b|sec-2|second-chinese|any|12#22",
       "lessonId": "b|sec-2|second-chinese|any|12",
-      "format": "open",
-      "prompt": "看图片回答2__在__做什么?——姐姐",
-      "answer": "姐姐在商场购物。",
+      "format": "mcq",
+      "prompt": "连词成句:妹妹 / 我 / 在 / 学习 / 中文 / 孔子学院",
+      "options": [
+        "我妹妹在孔子学院学习中文。",
+        "我妹妹学习在孔子学院中文。",
+        "妹妹我在孔子学院学习中文。"
+      ],
+      "answer": "我妹妹在孔子学院学习中文。",
       "generated": true,
-      "sourcePage": 113,
-      "source": "printed",
-      "image": "/questions/b_sec-2_second-chinese_any/p113-where-pictures.webp",
-      "figure": "أربع صور: 哥哥 看书 (مكتبة) / 姐姐 购物 (مول) / 弟弟 吃饭 (مطعم) / 我 看电影 (سينما)."
+      "sourcePage": 116,
+      "source": "printed"
     },
     {
       "id": "b|sec-2|second-chinese|any|12#23",
       "lessonId": "b|sec-2|second-chinese|any|12",
-      "format": "open",
-      "prompt": "看图片回答2__在__做什么?——弟弟",
-      "answer": "弟弟在饭馆吃饭。",
+      "format": "mcq",
+      "prompt": "连词成句:今天 / 在 / 学校 / 王老师 / 晚上 / 吗",
+      "options": [
+        "王老师今天晚上在学校吗?",
+        "王老师在学校今天晚上吗?",
+        "今天王老师在晚上学校吗?"
+      ],
+      "answer": "王老师今天晚上在学校吗?",
       "generated": true,
-      "sourcePage": 113,
-      "source": "printed",
-      "image": "/questions/b_sec-2_second-chinese_any/p113-where-pictures.webp",
-      "figure": "أربع صور: 哥哥 看书 (مكتبة) / 姐姐 购物 (مول) / 弟弟 吃饭 (مطعم) / 我 看电影 (سينما)."
+      "sourcePage": 116,
+      "source": "printed"
     },
     {
       "id": "b|sec-2|second-chinese|any|12#24",
       "lessonId": "b|sec-2|second-chinese|any|12",
-      "format": "open",
-      "prompt": "看图片回答2__在__做什么?——我",
-      "answer": "我在电影院看电影。",
+      "format": "mcq",
+      "prompt": "连词成句:现在 / 有 / 你 / 时间 / 吗",
+      "options": [
+        "你现在有时间吗?",
+        "你时间现在有吗?",
+        "现在你时间有吗?"
+      ],
+      "answer": "你现在有时间吗?",
       "generated": true,
-      "sourcePage": 113,
-      "source": "printed",
-      "image": "/questions/b_sec-2_second-chinese_any/p113-where-pictures.webp",
-      "figure": "أربع صور: 哥哥 看书 (مكتبة) / 姐姐 购物 (مول) / 弟弟 吃饭 (مطعم) / 我 看电影 (سينما)."
+      "sourcePage": 116,
+      "source": "printed"
     },
     {
-      "id": "b|sec-2|second-chinese|any|13#6",
+      "id": "b|sec-2|second-chinese|any|13#1",
       "lessonId": "b|sec-2|second-chinese|any|13",
-      "format": "open",
+      "format": "mcq",
       "prompt": "根据图片和括号提示词用“有”字句说句子:1.(桌子/书)",
+      "options": [
+        "桌子上有书。",
+        "杯子里有水。",
+        "学校旁边有一个电影院。",
+        "图书馆里有很多书。"
+      ],
       "answer": "桌子上有书。",
       "generated": true,
       "sourcePage": 123,
@@ -2851,10 +3639,16 @@
       "figure": "أربع صور مرقّمة: 1. كتب على طرابيزة (桌子/书) — 2. كوباية ميّة (杯子/水) — 3. سينما (学校/电影院) — 4. رفوف كتب في مكتبة (图书馆里/书)."
     },
     {
-      "id": "b|sec-2|second-chinese|any|13#7",
+      "id": "b|sec-2|second-chinese|any|13#2",
       "lessonId": "b|sec-2|second-chinese|any|13",
-      "format": "open",
+      "format": "mcq",
       "prompt": "根据图片和括号提示词用“有”字句说句子:2.(杯子/水)",
+      "options": [
+        "桌子上有书。",
+        "杯子里有水。",
+        "学校旁边有一个电影院。",
+        "图书馆里有很多书。"
+      ],
       "answer": "杯子里有水。",
       "generated": true,
       "sourcePage": 123,
@@ -2863,10 +3657,16 @@
       "figure": "أربع صور مرقّمة: 1. كتب على طرابيزة (桌子/书) — 2. كوباية ميّة (杯子/水) — 3. سينما (学校/电影院) — 4. رفوف كتب في مكتبة (图书馆里/书)."
     },
     {
-      "id": "b|sec-2|second-chinese|any|13#8",
+      "id": "b|sec-2|second-chinese|any|13#3",
       "lessonId": "b|sec-2|second-chinese|any|13",
-      "format": "open",
+      "format": "mcq",
       "prompt": "根据图片和括号提示词用“有”字句说句子:3.(学校/电影院)",
+      "options": [
+        "桌子上有书。",
+        "杯子里有水。",
+        "学校旁边有一个电影院。",
+        "图书馆里有很多书。"
+      ],
       "answer": "学校旁边有一个电影院。",
       "generated": true,
       "sourcePage": 123,
@@ -2875,10 +3675,16 @@
       "figure": "أربع صور مرقّمة: 1. كتب على طرابيزة (桌子/书) — 2. كوباية ميّة (杯子/水) — 3. سينما (学校/电影院) — 4. رفوف كتب في مكتبة (图书馆里/书)."
     },
     {
-      "id": "b|sec-2|second-chinese|any|13#9",
+      "id": "b|sec-2|second-chinese|any|13#4",
       "lessonId": "b|sec-2|second-chinese|any|13",
-      "format": "open",
+      "format": "mcq",
       "prompt": "根据图片和括号提示词用“有”字句说句子:4.(图书馆里/书)",
+      "options": [
+        "桌子上有书。",
+        "杯子里有水。",
+        "学校旁边有一个电影院。",
+        "图书馆里有很多书。"
+      ],
       "answer": "图书馆里有很多书。",
       "generated": true,
       "sourcePage": 123,
@@ -2887,10 +3693,31 @@
       "figure": "أربع صور مرقّمة: 1. كتب على طرابيزة (桌子/书) — 2. كوباية ميّة (杯子/水) — 3. سينما (学校/电影院) — 4. رفوف كتب في مكتبة (图书馆里/书)."
     },
     {
-      "id": "b|sec-2|second-chinese|any|13#10",
+      "id": "b|sec-2|second-chinese|any|13#5",
       "lessonId": "b|sec-2|second-chinese|any|13",
-      "format": "open",
+      "format": "mcq",
+      "prompt": "请在中间写出下列汉字中相同的部件:接、打、插、提、挂、捉。",
+      "options": [
+        "提手旁(扌)",
+        "口字旁(口)",
+        "言字旁(讠)",
+        "单人旁(亻)"
+      ],
+      "answer": "提手旁(扌)",
+      "generated": true,
+      "sourcePage": 123,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|13#6",
+      "lessonId": "b|sec-2|second-chinese|any|13",
+      "format": "mcq",
       "prompt": "给下列汉字找到对应的图片并连线:guà、tí、zhuō、dǎ。",
+      "options": [
+        "guà=挂,tí=提,zhuō=捉,dǎ=打。",
+        "guà=提,tí=挂,zhuō=打,dǎ=捉。",
+        "guà=捉,tí=打,zhuō=挂,dǎ=提。"
+      ],
       "answer": "guà=挂,tí=提,zhuō=捉,dǎ=打。",
       "generated": true,
       "sourcePage": 124,
@@ -2899,16 +3726,597 @@
       "figure": "أربع صور بمقاطع guà/tí/zhuō/dǎ وتحتها الحروف 捉 打 挂 提 وخانات الأجزاء (捉 محلول: 扌 + 足)."
     },
     {
-      "id": "b|sec-2|second-chinese|any|13#11",
+      "id": "b|sec-2|second-chinese|any|13#7",
       "lessonId": "b|sec-2|second-chinese|any|13",
-      "format": "open",
+      "format": "mcq",
       "prompt": "在方框里写出该汉字的组成部件(书上已经填好的那个):捉",
+      "options": [
+        "扌+足",
+        "扌+捉",
+        "足+捉",
+        "扌+走"
+      ],
       "answer": "扌+足",
       "generated": true,
       "sourcePage": 124,
       "source": "printed",
       "image": "/questions/b_sec-2_second-chinese_any/p124-ren-yi-ren-2.webp",
       "figure": "أربع صور بمقاطع guà/tí/zhuō/dǎ وتحتها الحروف 捉 打 挂 提 وخانات الأجزاء (捉 محلول: 扌 + 足)."
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|13#8",
+      "lessonId": "b|sec-2|second-chinese|any|13",
+      "format": "mcq",
+      "prompt": "连词成句:上 / 两 / 有 / 桌子 / 球 / 个",
+      "options": [
+        "桌子上有两个球。",
+        "桌子两个上有球。",
+        "两个桌子上有球。"
+      ],
+      "answer": "桌子上有两个球。",
+      "generated": true,
+      "sourcePage": 128,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|13#9",
+      "lessonId": "b|sec-2|second-chinese|any|13",
+      "format": "mcq",
+      "prompt": "连词成句:这儿 / 地铁站 / 有 / 吗",
+      "options": [
+        "这儿有地铁站吗?",
+        "这儿地铁站有吗?",
+        "有这儿地铁站吗?"
+      ],
+      "answer": "这儿有地铁站吗?",
+      "generated": true,
+      "sourcePage": 128,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|13#10",
+      "lessonId": "b|sec-2|second-chinese|any|13",
+      "format": "open",
+      "prompt": "连词成句:大埃及博物馆 / 请问 / 怎么 / 走",
+      "answer": "请问大埃及博物馆怎么走?",
+      "generated": true,
+      "sourcePage": 128,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|13#11",
+      "lessonId": "b|sec-2|second-chinese|any|13",
+      "format": "open",
+      "prompt": "连词成句:我家 / 离 / 学校 / 远 / 有点儿",
+      "answer": "我家离学校有点儿远。",
+      "generated": true,
+      "sourcePage": 128,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#1",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "blank",
+      "prompt": "词汇表里“饭”(例句:你吃午饭了吗?)的词性是______词。",
+      "answer": "名",
+      "generated": true,
+      "sourcePage": 130,
+      "source": "authored"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#2",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "blank",
+      "prompt": "词汇表里“商场”(例句:我去商场买了一个手机。)的词性是______词。",
+      "answer": "名",
+      "generated": true,
+      "sourcePage": 130,
+      "source": "authored"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#3",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "blank",
+      "prompt": "词汇表里“上网”(例句:有时候我在家上网。)的词性是______词。",
+      "answer": "动",
+      "generated": true,
+      "sourcePage": 130,
+      "source": "authored"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#4",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "blank",
+      "prompt": "词汇表里“走”(例句:请问,去图书馆怎么走?)的词性是______词。",
+      "answer": "动",
+      "generated": true,
+      "sourcePage": 130,
+      "source": "authored"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#5",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "blank",
+      "prompt": "词汇表里“甜”(例句:苹果很甜,很好吃。)的词性是______词。",
+      "answer": "形容",
+      "generated": true,
+      "sourcePage": 130,
+      "source": "authored"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#6",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "blank",
+      "prompt": "词汇表里“忙”(例句:我爸爸是医生,工作很忙。)的词性是______词。",
+      "answer": "形容",
+      "generated": true,
+      "sourcePage": 130,
+      "source": "authored"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#7",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "blank",
+      "prompt": "词汇表里“远”(例句:前边有一个电影院,不远。)的词性是______词。",
+      "answer": "形容",
+      "generated": true,
+      "sourcePage": 130,
+      "source": "authored"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#8",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "blank",
+      "prompt": "词汇表里“一起”(例句:我们一起去吃晚饭吧。)的词性是______词。",
+      "answer": "副",
+      "generated": true,
+      "sourcePage": 130,
+      "source": "authored"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#9",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "open",
+      "prompt": "请把相关词汇填写到下面表格里:一日三餐名称",
+      "answer": "早饭、午饭、晚饭。",
+      "generated": true,
+      "sourcePage": 131,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#10",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "open",
+      "prompt": "请把相关词汇填写到下面表格里:主要食物",
+      "answer": "面包、面条、鱼、米饭、饺子(第三单元词汇里的食物)。",
+      "generated": true,
+      "sourcePage": 131,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#11",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "blank",
+      "prompt": "看汉字写拼音:打车 ______",
+      "answer": "dǎchē",
+      "generated": true,
+      "sourcePage": 131,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#12",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "blank",
+      "prompt": "看汉字写拼音:水果 ______",
+      "answer": "shuǐguǒ",
+      "generated": true,
+      "sourcePage": 131,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#13",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "blank",
+      "prompt": "看汉字写拼音:远 ______",
+      "answer": "yuǎn",
+      "generated": true,
+      "sourcePage": 131,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#14",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "blank",
+      "prompt": "看汉字写拼音:上网 ______",
+      "answer": "shàngwǎng",
+      "generated": true,
+      "sourcePage": 131,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#15",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "blank",
+      "prompt": "看汉字写拼音:面条 ______",
+      "answer": "miàntiáo",
+      "generated": true,
+      "sourcePage": 131,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#16",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "blank",
+      "prompt": "看汉字写拼音:忙 ______",
+      "answer": "máng",
+      "generated": true,
+      "sourcePage": 131,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#17",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "blank",
+      "prompt": "填空:昨天晚上,我喝(______)一杯牛奶。",
+      "answer": "了",
+      "generated": true,
+      "sourcePage": 131,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#18",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "blank",
+      "prompt": "填空:我们一起去吃晚饭(______)?",
+      "answer": "吧",
+      "generated": true,
+      "sourcePage": 131,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#19",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "blank",
+      "prompt": "填空:有时候,我(______)家上网。",
+      "answer": "在",
+      "generated": true,
+      "sourcePage": 131,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#20",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "blank",
+      "prompt": "填空:我们一起(______)电影院看电影吧。",
+      "answer": "去",
+      "generated": true,
+      "sourcePage": 132,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#21",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "blank",
+      "prompt": "填空:请问这儿(______)水果店吗?",
+      "answer": "有",
+      "generated": true,
+      "sourcePage": 132,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#22",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "blank",
+      "prompt": "填空:打车去大埃及博物馆(______)一个小时。",
+      "answer": "要",
+      "generated": true,
+      "sourcePage": 132,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#23",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "mcq",
+      "prompt": "连词成句:我 / 吃 / 和 / 了 / 午饭 / 面包 / 水果",
+      "options": [
+        "我午饭吃了面包和水果。",
+        "我午饭吃和了面包水果。",
+        "我吃了午饭和面包水果了。"
+      ],
+      "answer": "我午饭吃了面包和水果。",
+      "generated": true,
+      "sourcePage": 132,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#24",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "mcq",
+      "prompt": "连词成句:图书馆 / 昨天 / 看 / 书 / 下午 / 在 / 阿里",
+      "options": [
+        "昨天下午阿里在图书馆看书。",
+        "昨天下午阿里看书在图书馆。",
+        "阿里昨天下午看书在图书馆。"
+      ],
+      "answer": "昨天下午阿里在图书馆看书。",
+      "generated": true,
+      "sourcePage": 132,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#25",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "mcq",
+      "prompt": "连词成句:电影院 / 的 / 有 / 前边 / 一个",
+      "options": [
+        "前边有一个电影院。",
+        "一个前边有电影院。",
+        "有前边一个的电影院。"
+      ],
+      "answer": "前边有一个电影院。",
+      "generated": true,
+      "sourcePage": 132,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#26",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "mcq",
+      "prompt": "连词成句:手机 / 有 / 一 / 上 / 个 / 桌子",
+      "options": [
+        "桌子上有一个手机。",
+        "一个桌子上有手机。",
+        "桌子一个有上手机。"
+      ],
+      "answer": "桌子上有一个手机。",
+      "generated": true,
+      "sourcePage": 132,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|14#27",
+      "lessonId": "b|sec-2|second-chinese|any|14",
+      "format": "mcq",
+      "prompt": "连线:喝、一点儿、上、要、去 × 商场、一个小时、茶、网、水果。",
+      "options": [
+        "喝=茶,一点儿=水果,上=网,要=一个小时,去=商场。",
+        "喝=水果,一点儿=茶,上=商场,要=网,去=一个小时。",
+        "喝=茶,一点儿=一个小时,上=水果,要=商场,去=网。"
+      ],
+      "answer": "喝=茶,一点儿=水果,上=网,要=一个小时,去=商场。",
+      "generated": true,
+      "sourcePage": 133,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|16#1",
+      "lessonId": "b|sec-2|second-chinese|any|16",
+      "format": "open",
+      "prompt": "看图片,说出这六种语言的中文名字。",
+      "answer": "中文、阿拉伯语、英语、法语、德语、西班牙语。",
+      "generated": true,
+      "sourcePage": 136,
+      "source": "printed",
+      "image": "/questions/b_sec-2_second-chinese_any/p136-languages.webp",
+      "figure": "ست صور لسبورات مكتوب عليها: 你好 / مرحبا / Hello / Bonjour / Hallo / Hola وتحتها أسماء اللغات بالصينية."
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|16#2",
+      "lessonId": "b|sec-2|second-chinese|any|16",
+      "format": "mcq",
+      "prompt": "看图片,完成句子:1. 小明 ______ 游泳。",
+      "options": [
+        "会",
+        "不会"
+      ],
+      "answer": "会",
+      "generated": true,
+      "sourcePage": 140,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|16#3",
+      "lessonId": "b|sec-2|second-chinese|any|16",
+      "format": "mcq",
+      "prompt": "看图片,完成句子:2. 我 ______ 做饺子。",
+      "options": [
+        "会",
+        "不会"
+      ],
+      "answer": "不会",
+      "generated": true,
+      "sourcePage": 140,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|16#4",
+      "lessonId": "b|sec-2|second-chinese|any|16",
+      "format": "mcq",
+      "prompt": "看图片,完成句子:3. 萨拉赫 ______ 说阿拉伯语。",
+      "options": [
+        "会",
+        "不会"
+      ],
+      "answer": "会",
+      "generated": true,
+      "sourcePage": 140,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|16#5",
+      "lessonId": "b|sec-2|second-chinese|any|16",
+      "format": "mcq",
+      "prompt": "看图片,完成句子:4. 小猫 ______ 叫“汪汪”。",
+      "options": [
+        "会",
+        "不会"
+      ],
+      "answer": "不会",
+      "generated": true,
+      "sourcePage": 140,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|16#6",
+      "lessonId": "b|sec-2|second-chinese|any|16",
+      "format": "blank",
+      "prompt": "用“会”和“不会”完成以下对话:1. A: 你会说中文吗? B: 我______说一点儿。",
+      "answer": "会",
+      "generated": true,
+      "sourcePage": 140,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|16#7",
+      "lessonId": "b|sec-2|second-chinese|any|16",
+      "format": "blank",
+      "prompt": "用“会”和“不会”完成以下对话:2. A: 你爸爸会说阿拉伯语吗? B: 他是埃及人,他______说阿拉伯语。",
+      "answer": "会",
+      "generated": true,
+      "sourcePage": 140,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|16#8",
+      "lessonId": "b|sec-2|second-chinese|any|16",
+      "format": "blank",
+      "prompt": "用“会”和“不会”完成以下对话:3. A: 你妹妹会写汉字吗? B: 我妹妹三岁,她______写汉字。",
+      "answer": "不会",
+      "generated": true,
+      "sourcePage": 140,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|16#9",
+      "lessonId": "b|sec-2|second-chinese|any|16",
+      "format": "blank",
+      "prompt": "用“会”和“不会”完成以下对话:4. A: 你弟弟会做埃及菜吗? B: 他是小学生,他______做埃及菜。",
+      "answer": "不会",
+      "generated": true,
+      "sourcePage": 140,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|16#10",
+      "lessonId": "b|sec-2|second-chinese|any|16",
+      "format": "mcq",
+      "prompt": "请在中间写出下列汉字中相同的部件:桌、棒、林、树、相、机。",
+      "options": [
+        "木字旁(木)",
+        "口字旁(口)",
+        "日字旁(日)",
+        "提手旁(扌)"
+      ],
+      "answer": "木字旁(木)",
+      "generated": true,
+      "sourcePage": 141,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|16#11",
+      "lessonId": "b|sec-2|second-chinese|any|16",
+      "format": "mcq",
+      "prompt": "给下列汉字找到对应的图片并连线:shù、zhuō、xiào、jī。",
+      "options": [
+        "shù=树,zhuō=桌,xiào=校,jī=机。",
+        "shù=桌,zhuō=树,xiào=机,jī=校。",
+        "shù=校,zhuō=机,xiào=树,jī=桌。"
+      ],
+      "answer": "shù=树,zhuō=桌,xiào=校,jī=机。",
+      "generated": true,
+      "sourcePage": 141,
+      "source": "printed",
+      "image": "/questions/b_sec-2_second-chinese_any/p141-ren-yi-ren-2.webp",
+      "figure": "أربع صور بمقاطع shù/zhūo/xiào/jī وتحتها الحروف 机 校 树 桌 وخانات الأجزاء (机 محلول: 木＋几)."
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|16#12",
+      "lessonId": "b|sec-2|second-chinese|any|16",
+      "format": "mcq",
+      "prompt": "在方框里写出该汉字的组成部件(书上已经填好的那个):机",
+      "options": [
+        "木+几",
+        "木+机",
+        "几+机",
+        "木+凡"
+      ],
+      "answer": "木+几",
+      "generated": true,
+      "sourcePage": 141,
+      "source": "printed",
+      "image": "/questions/b_sec-2_second-chinese_any/p141-ren-yi-ren-2.webp",
+      "figure": "أربع صور بمقاطع shù/zhūo/xiào/jī وتحتها الحروف 机 校 树 桌 وخانات الأجزاء (机 محلول: 木＋几)."
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|16#13",
+      "lessonId": "b|sec-2|second-chinese|any|16",
+      "format": "mcq",
+      "prompt": "连词成句:说 / 会 / 中文 / 我",
+      "options": [
+        "我会说中文。",
+        "我中文会说。",
+        "中文我会说。"
+      ],
+      "answer": "我会说中文。",
+      "generated": true,
+      "sourcePage": 144,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|16#14",
+      "lessonId": "b|sec-2|second-chinese|any|16",
+      "format": "mcq",
+      "prompt": "连词成句:母语 / 是 / 我 / 的 / 阿拉伯语",
+      "options": [
+        "我的母语是阿拉伯语。",
+        "我母语的阿拉伯语是。",
+        "母语我的是阿拉伯语。"
+      ],
+      "answer": "我的母语是阿拉伯语。",
+      "generated": true,
+      "sourcePage": 144,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|16#15",
+      "lessonId": "b|sec-2|second-chinese|any|16",
+      "format": "mcq",
+      "prompt": "连词成句:会 / 不 / 妹妹 / 我 / 写 / 汉字",
+      "options": [
+        "我妹妹不会写汉字。",
+        "我妹妹不会汉字写。",
+        "不会我妹妹写汉字。"
+      ],
+      "answer": "我妹妹不会写汉字。",
+      "generated": true,
+      "sourcePage": 144,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|16#16",
+      "lessonId": "b|sec-2|second-chinese|any|16",
+      "format": "mcq",
+      "prompt": "连词成句:可以 / 王老师 / 教 / 我 / 中文",
+      "options": [
+        "王老师可以教我中文。",
+        "王老师教我中文可以。",
+        "可以王老师中文教我。"
+      ],
+      "answer": "王老师可以教我中文。",
+      "generated": true,
+      "sourcePage": 144,
+      "source": "printed"
+    },
+    {
+      "id": "b|sec-2|second-chinese|any|16#17",
+      "lessonId": "b|sec-2|second-chinese|any|16",
+      "format": "open",
+      "prompt": "你能说一说中国有哪七大方言吗?",
+      "answer": "北方方言、吴方言、湘方言、赣方言、客家方言、闽方言、粤方言。",
+      "generated": true,
+      "sourcePage": 145,
+      "source": "authored",
+      "sourceNote": "السؤال مطبوع في الكتاب (文化拓展)، والإجابة نموذجية من عندنا لأن الكتاب لا يسرد الأسماء السبعة."
     }
   ],
   "perLesson": [
@@ -2920,22 +4328,22 @@
     {
       "lessonId": "b|sec-2|second-chinese|any|1",
       "title": "第一课:我的家人",
-      "count": 0
+      "count": 14
     },
     {
       "lessonId": "b|sec-2|second-chinese|any|2",
       "title": "第二课:你是哪国人",
-      "count": 10
+      "count": 27
     },
     {
       "lessonId": "b|sec-2|second-chinese|any|3",
       "title": "第三课:明天你想做什么",
-      "count": 6
+      "count": 21
     },
     {
       "lessonId": "b|sec-2|second-chinese|any|4",
       "title": "第一单元 复习",
-      "count": 20
+      "count": 22
     },
     {
       "lessonId": "b|sec-2|second-chinese|any|5",
@@ -2945,22 +4353,22 @@
     {
       "lessonId": "b|sec-2|second-chinese|any|6",
       "title": "第一课:我们的课程表",
-      "count": 0
+      "count": 17
     },
     {
       "lessonId": "b|sec-2|second-chinese|any|7",
       "title": "第二课:她是我的中文老师",
-      "count": 0
+      "count": 23
     },
     {
       "lessonId": "b|sec-2|second-chinese|any|8",
       "title": "第三课:你想当老师还是医生",
-      "count": 0
+      "count": 26
     },
     {
       "lessonId": "b|sec-2|second-chinese|any|9",
       "title": "第二单元 复习",
-      "count": 6
+      "count": 16
     },
     {
       "lessonId": "b|sec-2|second-chinese|any|10",
@@ -2970,22 +4378,22 @@
     {
       "lessonId": "b|sec-2|second-chinese|any|11",
       "title": "第一课:午饭你吃了什么?",
-      "count": 0
+      "count": 10
     },
     {
       "lessonId": "b|sec-2|second-chinese|any|12",
       "title": "第二课:你昨天晚上去哪儿了?",
-      "count": 0
+      "count": 21
     },
     {
       "lessonId": "b|sec-2|second-chinese|any|13",
       "title": "第三课:请问大埃及博物馆怎么走",
-      "count": 0
+      "count": 9
     },
     {
       "lessonId": "b|sec-2|second-chinese|any|14",
       "title": "第三单元 复习",
-      "count": 0
+      "count": 25
     },
     {
       "lessonId": "b|sec-2|second-chinese|any|15",
@@ -2995,7 +4403,7 @@
     {
       "lessonId": "b|sec-2|second-chinese|any|16",
       "title": "第一课:我的母语是阿拉伯语",
-      "count": 0
+      "count": 15
     },
     {
       "lessonId": "b|sec-2|second-chinese|any|17",
@@ -3410,6 +4818,6 @@
       "pageTo": 144
     }
   ],
-  "sourceNoteAr": "الكتاب في ملفين: Chinese-L2-EB-part1.pdf (265 صفحة، الوحدات 1-6) وChinese-L2-EB-part2.pdf (146 صفحة، الوحدات 1-3). في الملفين رقم الصفحة المطبوعة يساوي ترتيب صفحة PDF زائد واحد، وقد تحققت من ذلك في أول كل درس ووسطه وآخره. المانيفست يسرد 45 مدخلا: 30 مدخلا للجزء الأول تطابق الكتاب، و15 مدخلا للجزء الثاني مأخوذة من صفحة المحتويات المطبوعة فيه. لكن صفحة محتويات الجزء الثاني لا تطابق متنه: المحتويات تذكر 我的母语是阿拉伯语 و我住在开罗 و中国的火锅真好吃 و今天太热了 وغيرها، بينما دروس المتن الفعلية هي 现在几点، 你有什么爱好، 这个穿着牛仔裤的男孩儿是谁، 清真寺东边是图书馆، 我走路回家، 你爸爸在哪儿工作، 有没有小一点儿的، 我来一份烤鱼吧، 寒假你有什么计划. ألّفت دروس المتن الفعلية كما هي في الكتاب، وسجلت هذا الاختلاف هنا ولم أخترع أسئلة لعناوين المحتويات غير الموجودة في المتن. المانيفست قطع آخر مراجعة في كل جزء: مراجعة الوحدة 6 في الجزء الأول مسجلة 257-257 وهي في الكتاب 259-264، ومراجعة الوحدة 3 في الجزء الثاني مسجلة 128-128 وهي في الكتاب 140-144. في الجزء الأول تعيد الوحدات 4-6 ترقيمها الداخلي في الكتاب (الأولى مصر والصين، الثانية الطبيعة والتكنولوجيا، الثالثة الصين والعالم)، وصفحات الوحدة 5 تحمل ترويسة مطبوعة خاطئة «第二单元学习与工作»؛ اعتمدت ترقيم المانيفست المتسلسل في العناوين وسجلت تسميات الكتاب. طبقة النص سليمة في الملفين ولم تحتج إلى OCR، والأسئلة بالصينية كما في الكتاب مع ترجمة إنجليزية للمصطلحات في أسئلة الاختيار من متعدد.",
-  "sourceNoteEn": "The book comes in two files: Chinese-L2-EB-part1.pdf (265 pages, units 1-6) and Chinese-L2-EB-part2.pdf (146 pages, units 1-3). In both files the printed page number equals the PDF page index plus one, checked at the first, middle and last page of every lesson. The manifest lists 45 entries: 30 for part 1, which match the book, and 15 for part 2, which were taken from part 2's own printed contents page. That contents page does not match part 2's body: it lists 我的母语是阿拉伯语, 我住在开罗, 中国的火锅真好吃, 今天太热了 and others, while the lessons actually printed in part 2 are 现在几点, 你有什么爱好, 这个穿着牛仔裤的男孩儿是谁, 清真寺东边是图书馆, 我走路回家, 你爸爸在哪儿工作, 有没有小一点儿的, 我来一份烤鱼吧 and 寒假你有什么计划. I authored the lessons the book actually contains and recorded the mismatch here rather than inventing questions for contents-page titles that are not in the body. The manifest also truncates the last review section of each part: part 1's unit 6 review is listed as 257-257 but runs 259-264, and part 2's unit 3 review is listed as 128-128 but runs 140-144. In part 1 the book restarts its internal unit numbering for units 4-6 (第一单元埃及与中国, 第二单元：自然与科技, 第三单元中国与世界) and the unit 5 pages carry a misprinted running header reading 第二单元学习与工作; the manifest's sequential unit numbers are kept in the lesson titles and the book's own labels are noted here. Both PDFs have a clean text layer, so no OCR was needed. Questions are in Chinese as the book is, with English glosses only inside multiple-choice options."
+  "sourceNoteAr": "الكتاب في ملفين: Chinese-L2-EB-part1.pdf (265 صفحة، الوحدات 1-6) وChinese-L2-EB-part2.pdf (146 صفحة، الوحدات 1-3). في الملفين رقم الصفحة المطبوعة يساوي ترتيب صفحة PDF زائد واحد، وقد تحققت من ذلك في أول كل درس ووسطه وآخره. المانيفست يسرد 45 مدخلا: 30 مدخلا للجزء الأول تطابق الكتاب، و15 مدخلا للجزء الثاني مأخوذة من صفحة المحتويات المطبوعة فيه. لكن صفحة محتويات الجزء الثاني لا تطابق متنه: المحتويات تذكر 我的母语是阿拉伯语 و我住在开罗 و中国的火锅真好吃 و今天太热了 وغيرها، بينما دروس المتن الفعلية هي 现在几点، 你有什么爱好، 这个穿着牛仔裤的男孩儿是谁، 清真寺东边是图书馆، 我走路回家، 你爸爸在哪儿工作، 有没有小一点儿的، 我来一份烤鱼吧، 寒假你有什么计划. ألّفت دروس المتن الفعلية كما هي في الكتاب، وسجلت هذا الاختلاف هنا ولم أخترع أسئلة لعناوين المحتويات غير الموجودة في المتن. المانيفست قطع آخر مراجعة في كل جزء: مراجعة الوحدة 6 في الجزء الأول مسجلة 257-257 وهي في الكتاب 259-264، ومراجعة الوحدة 3 في الجزء الثاني مسجلة 128-128 وهي في الكتاب 140-144. في الجزء الأول تعيد الوحدات 4-6 ترقيمها الداخلي في الكتاب (الأولى مصر والصين، الثانية الطبيعة والتكنولوجيا، الثالثة الصين والعالم)، وصفحات الوحدة 5 تحمل ترويسة مطبوعة خاطئة «第二单元学习与工作»؛ اعتمدت ترقيم المانيفست المتسلسل في العناوين وسجلت تسميات الكتاب. طبقة النص سليمة في الملفين ولم تحتج إلى OCR، والأسئلة بالصينية كما في الكتاب مع ترجمة إنجليزية للمصطلحات في أسئلة الاختيار من متعدد. 21 سؤالًا من تمرين «打字练习 2 / 在方框处打出对应的回答» السؤال فيها مطبوع في الكتاب والإجابة غير مطبوعة، فالإجابة فيها نموذجية من عندنا ومسجلة source: authored مع sourceNote على كل سؤال.",
+  "sourceNoteEn": "The book comes in two files: Chinese-L2-EB-part1.pdf (265 pages, units 1-6) and Chinese-L2-EB-part2.pdf (146 pages, units 1-3). In both files the printed page number equals the PDF page index plus one, checked at the first, middle and last page of every lesson. The manifest lists 45 entries: 30 for part 1, which match the book, and 15 for part 2, which were taken from part 2's own printed contents page. That contents page does not match part 2's body: it lists 我的母语是阿拉伯语, 我住在开罗, 中国的火锅真好吃, 今天太热了 and others, while the lessons actually printed in part 2 are 现在几点, 你有什么爱好, 这个穿着牛仔裤的男孩儿是谁, 清真寺东边是图书馆, 我走路回家, 你爸爸在哪儿工作, 有没有小一点儿的, 我来一份烤鱼吧 and 寒假你有什么计划. I authored the lessons the book actually contains and recorded the mismatch here rather than inventing questions for contents-page titles that are not in the body. The manifest also truncates the last review section of each part: part 1's unit 6 review is listed as 257-257 but runs 259-264, and part 2's unit 3 review is listed as 128-128 but runs 140-144. In part 1 the book restarts its internal unit numbering for units 4-6 (第一单元埃及与中国, 第二单元：自然与科技, 第三单元中国与世界) and the unit 5 pages carry a misprinted running header reading 第二单元学习与工作; the manifest's sequential unit numbers are kept in the lesson titles and the book's own labels are noted here. Both PDFs have a clean text layer, so no OCR was needed. Questions are in Chinese as the book is, with English glosses only inside multiple-choice options. 21 questions come from the printed exercise 打字练习 2 / 在方框处打出对应的回答: the question is printed but the book prints no answer key, so their answers are model answers written by us and each is marked source: authored with its own sourceNote."
 }
