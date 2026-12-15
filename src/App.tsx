@@ -9,6 +9,7 @@ const ActivationCodeGenerator = lazy(() => import('./components/admin/Activation
 const StudentProfileModal = lazy(() => import('./components/admin/StudentProfileModal').then(m => ({ default: m.StudentProfileModal })));
 const AdminEditModal = lazy(() => import('./components/admin/AdminEditModal').then(m => ({ default: m.AdminEditModal })));
 const PasswordResetModal = lazy(() => import('./components/admin/PasswordResetModal').then(m => ({ default: m.PasswordResetModal })));
+const MeasurementDashboard = lazy(() => import('./components/admin/MeasurementDashboard').then(m => ({ default: m.MeasurementDashboard })));
 const AuditLogViewer = lazy(() => import('./components/admin/AuditLogViewer').then(m => ({ default: m.AuditLogViewer })));
 const StudentSupportMode = lazy(() => import('./components/admin/StudentSupportMode').then(m => ({ default: m.StudentSupportMode })));
 import { ActivationCodePage } from './components/student/ActivationCodePage';
@@ -71,6 +72,7 @@ import {
 } from './lib/authService';
 import { 
   Users, 
+  BarChart3,
   FileCheck2, 
   KeyRound, 
   Globe, 
@@ -1355,6 +1357,7 @@ export const App: React.FC = () => {
     activeTab === 'students' ||
     activeTab === 'code_generator' ||
     activeTab === 'audit_logs' ||
+    activeTab === 'measurement' ||
     activeTab === 'delete_students';
 
   if (isProtectedAdminTab && !canSeeAdminPanel) {
@@ -1505,6 +1508,11 @@ export const App: React.FC = () => {
       label: isArabic ? 'سجلات التدقيق' : 'Audit Logs',
       icon: <FileCheck2 aria-hidden="true" className="w-5 h-5" />
     },
+    {
+      key: 'measurement',
+      label: isArabic ? 'القياس' : 'Measurement',
+      icon: <BarChart3 aria-hidden="true" className="w-5 h-5" />
+    },
     ...(isSuperAdmin
       ? [
           {
@@ -1517,6 +1525,28 @@ export const App: React.FC = () => {
   ];
 
   const [updateReady, setUpdateReady] = useState(false);
+
+  // أول فتح في يوم تاني — أهم رقم في التطبيق
+  useEffect(() => {
+    try {
+      const FIRST = 'ssp_first_seen_day';
+      const today = new Date();
+      const key = `${today.getFullYear()}-${`${today.getMonth() + 1}`.padStart(2, '0')}-${`${today.getDate()}`.padStart(2, '0')}`;
+      const first = localStorage.getItem(FIRST);
+      if (!first) {
+        localStorage.setItem(FIRST, key);
+        return;
+      }
+      if (first !== key && localStorage.getItem('ssp_return_d1_sent') !== key) {
+        const days = Math.round((new Date(`${key}T00:00:00`).getTime() - new Date(`${first}T00:00:00`).getTime()) / 86400000);
+        localStorage.setItem('ssp_return_d1_sent', key);
+        void track('return_d1', { days_since: days });
+      }
+    } catch {
+      /* نتجاهل */
+    }
+  }, []);
+
   useEffect(() => {
     const onUpdate = () => setUpdateReady(true);
     window.addEventListener(UPDATE_EVENT, onUpdate);
@@ -1583,6 +1613,18 @@ export const App: React.FC = () => {
               <span className="px-1.5 py-0.2 rounded-full text-[10px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-300/40">
                 {activeCodesCount}
               </span>
+            </button>
+
+            <button
+              onClick={() => setActiveTab('measurement')}
+              className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
+                activeTab === 'measurement'
+                  ? 'bg-brand-blue text-white'
+                  : 'text-slate-500 hover:text-slate-900 hover:bg-slate-100'
+              }`}
+            >
+              <BarChart3 aria-hidden="true" className="w-4 h-4" />
+              <span>{isArabic ? 'القياس' : 'Measurement'}</span>
             </button>
 
             <button
@@ -1743,6 +1785,12 @@ export const App: React.FC = () => {
             onGenerateCode={handleGenerateCode}
             onRevokeCode={handleRevokeCode}
           />
+        )}
+
+        {activeTab === 'measurement' && (
+          <Suspense fallback={<div className="min-h-[40vh]" aria-busy="true" />}>
+            <MeasurementDashboard isArabic={isArabic} />
+          </Suspense>
         )}
 
         {activeTab === 'audit_logs' && (

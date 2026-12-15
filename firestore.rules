@@ -169,6 +169,27 @@ service cloud.firestore {
       }
     }
 
+    // ---- Measurement events ----
+    // قمة الفانل (فتح الشاشة وبداية التسجيل) بتحصل قبل الدخول، فالسجل بيتكتب
+    // من غير تسجيل دخول. الشكل مقفول: الحقول دي بس، ومعرّف مجهول قصير، ومفيش
+    // أي بيانات شخصية. القراءة للأدمن بس.
+    match /events/{eventId} {
+      allow read: if isAdmin();
+      allow create: if request.resource.data.keys().hasOnly(['event', 'anonId', 'day', 'params', 'at'])
+                    && request.resource.data.event in [
+                         'entry_view', 'signup_start', 'signup_step', 'signup_error',
+                         'account_created', 'trial_started', 'plan_created', 'plan_infeasible',
+                         'session_started', 'session_done', 'return_d1', 'plans_opened'
+                       ]
+                    && request.resource.data.anonId is string
+                    && request.resource.data.anonId.size() <= 40
+                    && request.resource.data.day is string
+                    && request.resource.data.day.size() == 10
+                    && request.resource.data.at == request.time;
+      allow update: if false;
+      allow delete: if isSuperAdmin();
+    }
+
     // ---- Audit trail ----
     match /auditLogs/{logId} {
       allow read: if isAdmin();

@@ -6,6 +6,7 @@
 import { logEvent, setUserId } from 'firebase/analytics';
 import { initAnalytics } from './firebase';
 import { AnalyticsEvent, cleanParams } from './analyticsEvents';
+import { recordEvent } from './eventsStore';
 
 export { EVENT_PARAMS } from './analyticsEvents';
 export type { AnalyticsEvent } from './analyticsEvents';
@@ -43,10 +44,14 @@ export const track = async (
   event: AnalyticsEvent,
   params?: Record<string, unknown>
 ): Promise<void> => {
+  const clean = cleanParams(event, params);
+  // نفس الحدث بيتكتب في Firestore كمان، عشان لوحة القياس تقراه.
+  // الـ doc id حتمي (معرّف + حدث + يوم)، فالتكرار ما بيزوّدش العدد.
+  void recordEvent(event, anonymousId(), clean);
   try {
     const analytics = await initAnalytics();
     if (!analytics) return;
-    logEvent(analytics, event, cleanParams(event, params));
+    logEvent(analytics, event, clean);
   } catch {
     /* القياس ما بيكسرش التطبيق */
   }

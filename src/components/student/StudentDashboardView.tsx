@@ -11,6 +11,7 @@ import { TodayScreen } from './TodayScreen';
 import { PlanScreen } from './PlanScreen';
 import { CurriculumScreen } from './CurriculumScreen';
 import { buildTodayNote } from '../../lib/todayNote';
+import { track } from '../../lib/analytics';
 import { WeekRhythm } from './WeekRhythm';
 import { overdueSessions, rescheduleOverdue } from '../../lib/reschedule';
 import { formatDateAr, planProgressPercent } from '../../lib/planEngine';
@@ -85,6 +86,10 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
   const [activeSubTab, setActiveSubTab] = useState<SubTab>('home');
   const [showBuilder, setShowBuilder] = useState(false);
   const [showPlans, setShowPlans] = useState(false);
+  const openPlans = () => {
+    setShowPlans(true);
+    void track('plans_opened', { from: 'student_dashboard' });
+  };
   const curriculum = buildPathCurriculum({
     stageId: student.curriculumStageId,
     path: student.academicPath
@@ -149,6 +154,13 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
       sessions: plan.sessions.map(s => (s.id === session.id ? { ...s, isCompleted: !s.isCompleted } : s))
     };
     onUpdateStudent({ ...activeStudent, generatedPlan: updatedPlan });
+    if (!session.isCompleted) {
+      void track('session_done', {
+        chapter: (isArabic ? session.titleAr : session.title).slice(0, 60),
+        minutes: session.durationMinutes,
+        completed: true
+      });
+    }
   };
 
   const handleReschedule = () => {
@@ -492,7 +504,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                 {isArabic ? 'تفعيل كود تجديد' : 'Redeem renewal code'}
               </button>
               <button
-                onClick={() => setShowPlans(true)}
+                onClick={openPlans}
                 className="w-full py-2.5 rounded-xl bg-brand-blue/20 text-slate-900 border border-brand-blue/40 text-[11px] font-bold flex items-center justify-center gap-1.5"
               >
                 <Package aria-hidden="true" className="w-3.5 h-3.5" />
