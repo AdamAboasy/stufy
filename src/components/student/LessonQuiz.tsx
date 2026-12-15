@@ -25,8 +25,8 @@ interface Props {
  * - «تدريب إضافي»: مولّدة من نص الدرس، ومكتوب عليها إنها مش من الوزارة.
  * الدرس اللي فيه مصدر واحد بس بيظهر بقسم واحد، من غير أي قسم فاضي.
  */
-/** جمع عربي مبسّط للعدّاد: سؤال / سؤالان / أسئلة */
-const qWord = (n: number): string => (n === 1 ? 'سؤال' : n === 2 ? 'سؤالان' : 'أسئلة');
+/** عدّاد عربي سليم: «سؤال واحد» / «سؤالان» / «٣ أسئلة» بدل «1 سؤال» و«2 سؤالان» */
+const countLabel = (n: number): string => (n === 1 ? 'سؤال واحد' : n === 2 ? 'سؤالان' : `${n} أسئلة`);
 
 /**
  * قصّة الشكل من صفحة الكتاب. بتاخد عرض الكارت كله بحد أقصى، وارتفاعها تلقائي
@@ -211,10 +211,10 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
                 {section.graded.length > 0 && (
                   <span className="block text-[10px] opacity-80">
                     {isArabic
-                      ? `${section.graded.length} ${qWord(section.graded.length)} بتتصحح آليًا`
+                      ? `${countLabel(section.graded.length)} بتتصحح آليًا`
                       : `${section.graded.length} auto-marked`}
                     {section.open.length > 0 && (isArabic
-                      ? ` · ${section.open.length} ${qWord(section.open.length)} للمراجعة`
+                      ? ` · ${countLabel(section.open.length)} للمراجعة`
                       : ` · ${section.open.length} to review`)}
                   </span>
                 )}
@@ -263,7 +263,7 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
             <div className="space-y-2">
               <span className="block text-xs font-bold text-slate-800 leading-relaxed">
                 {isArabic
-                  ? `${openQuestions.length === 1 ? 'سؤال واحد' : openQuestions.length + ' ' + qWord(openQuestions.length)} للمراجعة، مفيش أسئلة بتتصحح آليًا في الدرس ده`
+                  ? `${countLabel(openQuestions.length)} للمراجعة، مفيش أسئلة بتتصحح آليًا في الدرس ده`
                   : `${openQuestions.length} questions to review, nothing auto-marked in this lesson`}
               </span>
               <button onClick={onClose} className="w-full min-h-[44px] rounded-xl bg-brand-blue text-white text-xs font-bold">
@@ -282,7 +282,7 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
                 {openQuestions.length > 0 && (
                   <span className="block text-[11px] font-normal text-slate-500">
                     {isArabic
-                      ? `و${openQuestions.length === 1 ? 'سؤال واحد' : openQuestions.length + ' ' + qWord(openQuestions.length)} للمراجعة من غير تصحيح`
+                      ? `و${countLabel(openQuestions.length)} للمراجعة من غير تصحيح`
                       : `plus ${openQuestions.length} to review, not marked`}
                   </span>
                 )}
