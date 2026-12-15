@@ -20,6 +20,7 @@ import a_sec_3_mutalaa_any from './a_sec-3_mutalaa_any.json';
 import a_sec_3_tarikh_adab_any from './a_sec-3_tarikh-adab_any.json';
 import a_sec_3_tawhid_any from './a_sec-3_tawhid_any.json';
 import b_sec_2_arabic_any from './b_sec-2_arabic_any.json';
+import b_sec_2_business_admin_en from './b_sec-2_business-admin_en.json';
 import b_sec_2_chemistry_ar from './b_sec-2_chemistry_ar.json';
 import b_sec_2_chemistry_en from './b_sec-2_chemistry_en.json';
 import b_sec_2_chemistry_fr from './b_sec-2_chemistry_fr.json';
@@ -43,6 +44,9 @@ import g_sec_2_arabic_ar from './g_sec-2_arabic_ar.json';
 import g_sec_2_chemistry_ar from './g_sec-2_chemistry_ar.json';
 import g_sec_2_chemistry_en from './g_sec-2_chemistry_en.json';
 import g_sec_2_chemistry_fr from './g_sec-2_chemistry_fr.json';
+import g_sec_2_citizenship_ar from './g_sec-2_citizenship_ar.json';
+import g_sec_2_geography_ar from './g_sec-2_geography_ar.json';
+import g_sec_2_history_ar from './g_sec-2_history_ar.json';
 import g_sec_2_ict_en from './g_sec-2_ict_en.json';
 import g_sec_2_psychology_ar from './g_sec-2_psychology_ar.json';
 import g_sec_3_arabic_ar from './g_sec-3_arabic_ar.json';
@@ -82,6 +86,7 @@ const BANKS: Record<string, QuestionBank> = {
   'a|sec-3|tarikh-adab|any': a_sec_3_tarikh_adab_any as QuestionBank,
   'a|sec-3|tawhid|any': a_sec_3_tawhid_any as QuestionBank,
   'b|sec-2|arabic|any': b_sec_2_arabic_any as QuestionBank,
+  'b|sec-2|business-admin|en': b_sec_2_business_admin_en as QuestionBank,
   'b|sec-2|chemistry|ar': b_sec_2_chemistry_ar as QuestionBank,
   'b|sec-2|chemistry|en': b_sec_2_chemistry_en as QuestionBank,
   'b|sec-2|chemistry|fr': b_sec_2_chemistry_fr as QuestionBank,
@@ -105,6 +110,9 @@ const BANKS: Record<string, QuestionBank> = {
   'g|sec-2|chemistry|ar': g_sec_2_chemistry_ar as QuestionBank,
   'g|sec-2|chemistry|en': g_sec_2_chemistry_en as QuestionBank,
   'g|sec-2|chemistry|fr': g_sec_2_chemistry_fr as QuestionBank,
+  'g|sec-2|citizenship|ar': g_sec_2_citizenship_ar as QuestionBank,
+  'g|sec-2|geography|ar': g_sec_2_geography_ar as QuestionBank,
+  'g|sec-2|history|ar': g_sec_2_history_ar as QuestionBank,
   'g|sec-2|ict|en': g_sec_2_ict_en as QuestionBank,
   'g|sec-2|psychology|ar': g_sec_2_psychology_ar as QuestionBank,
   'g|sec-3|arabic|ar': g_sec_3_arabic_ar as QuestionBank,
