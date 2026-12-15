@@ -90,6 +90,14 @@ def main(source_path, book_key, bank_file):
             continue
         prompt = imp.strip_tatweel(item['q'])
         answer = imp.answer_text(item['a'])
+        # ورقة بتحط علامة (√) أو (×) بدل كلمة صواب/خطأ: العلامة المطبوعة نفسها
+        # هي الإجابة، بنقراها ونحوّلها لاسم الخيار المطبوع.
+        if options == ['صواب', 'خطأ']:
+            mark = (item.get('a') or '').strip()[:1]
+            if mark in ('√', '✓', 'صح'):
+                answer = 'صواب'
+            elif mark in ('×', 'x', 'X', 'خطأ'):
+                answer = 'خطأ'
         if options and not any(imp.same_text(o, answer) for o in options):
             unverified.append(item)
             continue
