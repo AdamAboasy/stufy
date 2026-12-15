@@ -3,7 +3,7 @@
   بيتشغّل على محاكي Firestore، مش على المشروع الحقيقي:
     1) npm i --no-save @firebase/rules-unit-testing firebase firebase-tools@13
     2) npx firebase emulators:start --only firestore --project demo-ssp
-    3) node tests/rules/trial.rules.test.mjs
+    3) node tests/rules/trial.rules.test.ts
   (firebase-tools 14+ عايز Java 21، واللي متاح هنا Java 11، عشان كده 13).
   الحالات: تجربة بـserverTimestamp تتعمل، بداية مكتوبة من العميل تترفض، تجربة على
   المجانية تترفض، من غير سجل تجربة تترفض، حد تاني يكتب ملفي يترفض، وتغيير
