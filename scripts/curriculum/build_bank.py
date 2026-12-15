@@ -7,7 +7,10 @@ While a book is half done, build it into .cache/inprogress so a partial bank is
 never in src/data/questions, where register_banks.py would ship it:
   python3 scripts/curriculum/build_bank.py "<bookKey>" .cache/authored/<bookKey>.json .cache/inprogress
 
-The authored file is a JSON list of objects:
+The authored file is a JSON list of objects, or an object with a "questions" list
+plus optional "sourceNote" (Arabic) and "sourceNoteEn" (English) strings that are
+copied onto the bank. Notes already on the bank file are preserved across
+rebuilds, because they are the only record of how the source text was obtained:
   {"lesson": <lesson index from extract>, "format": "blank" | "mcq",
    "prompt": "...", "options": ["...", "..."], "answer": "...", "sourcePage": <printed page>}
 
@@ -40,6 +43,13 @@ def normalise(value):
 def build(key, authored_path):
     ranges = booklib.lesson_ranges(key)
     authored = json.load(open(authored_path, encoding='utf-8'))
+    # The authored file may be a plain list of questions, or an object carrying
+    # the list plus the source notes that describe how the text was obtained.
+    notes = {}
+    if isinstance(authored, dict):
+        notes = {name: authored[name] for name in ('sourceNote', 'sourceNoteEn')
+                 if isinstance(authored.get(name), str) and authored[name].strip()}
+        authored = authored['questions']
     lessons = [{'lessonId': '%s|%d' % (key, n), 'title': repair(title),
                 'printedPage': first, 'pageTo': last}
                for n, (title, first, last) in enumerate(ranges)]
@@ -81,11 +91,20 @@ def build(key, authored_path):
             print('  ' + p)
         raise SystemExit(1)
 
+    path = os.path.join(OUT_DIR, bank_name(key))
+    # A note already on the bank file survives a rebuild. It is the only record
+    # of how the text behind these questions was obtained (a scrambled text
+    # layer, OCR at 300 dpi, a translation of another edition), and a rebuild
+    # must not quietly erase it.
+    if not notes and os.path.exists(path):
+        previous = json.load(open(path, encoding='utf-8'))
+        notes = {name: previous[name] for name in ('sourceNote', 'sourceNoteEn')
+                 if isinstance(previous.get(name), str) and previous[name].strip()}
     bank = {'bookKey': key, 'generated': True, 'questions': questions,
             'perLesson': [{'lessonId': lessons[n]['lessonId'], 'title': lessons[n]['title'],
                            'count': len(buckets[n])} for n in range(len(ranges))],
             'lessons': lessons}
-    path = os.path.join(OUT_DIR, bank_name(key))
+    bank.update(notes)
     json.dump(bank, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     return path, bank
 
@@ -100,6 +119,8 @@ def main(argv):
     path, bank = build(argv[1], argv[2])
     empty = [p['lessonId'] for p in bank['perLesson'] if p['count'] == 0]
     print('wrote %s' % path)
+    if 'sourceNote' in bank or 'sourceNoteEn' in bank:
+        print('source note kept: %s' % (bank.get('sourceNoteEn') or bank.get('sourceNote'))[:120])
     print('lessons %d, questions %d, lessons with questions %d'
           % (len(bank['lessons']), len(bank['questions']),
              sum(1 for p in bank['perLesson'] if p['count'])))

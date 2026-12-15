@@ -38,6 +38,10 @@ export interface LessonRange {
 
 export interface QuestionBank {
   bookKey: string;
+  /** كيف اتكتب محتوى الكتاب: نص مستخرج، OCR، أو ترجمة طبعة تانية. اختياري. */
+  sourceNote?: string;
+  /** نفس الملاحظة بالإنجليزي، للأدمن اللي بيقرا بالإنجليزي. اختياري. */
+  sourceNoteEn?: string;
   generated: true;
   questions: GeneratedQuestion[];
   perLesson: LessonSummary[];

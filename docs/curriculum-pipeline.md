@@ -321,6 +321,12 @@ Hard requirements the app enforces (`src/lib/questions.ts`, `validateBank`):
   stripping punctuation, so `-0.8` and `0.8-` are the same; do not rely on that).
 - `blank` prompts contain the gap as six underscores: `______`.
 - `format` is `blank` or `mcq`. Nothing else is auto-marked.
+- `sourceNote` (Arabic) and `sourceNoteEn` (English) are optional and free text.
+  Set them whenever the way the text was obtained could matter to a reviewer
+  later: a text layer that was scrambled and needed OCR, a book that was OCR'd at
+  300 dpi with tessdata_best, a translation of another edition, a chapter the
+  manifest splits badly. They survive a rebuild of the bank, and they are the only
+  record of that judgement once the session is over.
 
 ## 9. Author the questions
 
