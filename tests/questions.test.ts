@@ -10,6 +10,8 @@ import {
   lessonForPages,
   visibleQuestionsForLesson,
   lessonQuestionCounts,
+  lessonSourceCounts,
+  questionsBySourceForLesson,
   startsWithNumber,
   lessonsWithAnyQuestions,
   validateBank,
@@ -210,6 +212,60 @@ test('الدرس اللي فيه مقالي بس مش درس فاضي، والع
   assert.deepEqual(lessonQuestionCounts(bank, 'l2', new Set(['l2#1'])), { graded: 0, reviewed: 1 });
   assert.deepEqual(lessonQuestionCounts(bank, 'l2', new Set(['l2#1', 'l2#2'])), { graded: 0, reviewed: 0 });
   assert.deepEqual(lessonsWithAnyQuestions(bank, new Set(['l1#1', 'l2#1', 'l2#2'])), []);
+});
+
+test('المطبوع والمؤلَّف بيتقسموا قسمين: الكتاب لوحده والتدريب الإضافي لوحده', () => {
+  const bank: QuestionBank = {
+    bookKey: 'b',
+    generated: true,
+    questions: [
+      q({ id: 'l1#1', lessonId: 'l1', source: 'printed' }),
+      q({ id: 'l1#2', lessonId: 'l1', source: 'authored' }),
+      q({ id: 'l1#3', lessonId: 'l1', format: 'open', prompt: 'علل: لماذا؟', answer: 'لأن كذا', source: 'printed' }),
+      q({ id: 'l1#4', lessonId: 'l1', format: 'open', prompt: 'فسر: كيف؟', answer: 'بكذا', source: 'authored' }),
+      q({ id: 'l2#1', lessonId: 'l2', source: 'printed' }),
+      q({ id: 'l3#1', lessonId: 'l3', source: 'authored' })
+    ],
+    perLesson: [
+      { lessonId: 'l1', title: 'مختلط', count: 2 },
+      { lessonId: 'l2', title: 'مطبوع بس', count: 1 },
+      { lessonId: 'l3', title: 'مؤلَّف بس', count: 1 }
+    ],
+    lessons: []
+  };
+  const mixed = questionsBySourceForLesson(bank, 'l1');
+  assert.deepEqual(mixed.printed.graded.map(x => x.id), ['l1#1']);
+  assert.deepEqual(mixed.printed.reviewed.map(x => x.id), ['l1#3']);
+  assert.deepEqual(mixed.authored.graded.map(x => x.id), ['l1#2']);
+  assert.deepEqual(mixed.authored.reviewed.map(x => x.id), ['l1#4']);
+  // درس مطبوع بس: مفيش تدريب إضافي خالص، فالشاشة ما تعرضش قسم فاضي
+  const printedOnly = questionsBySourceForLesson(bank, 'l2');
+  assert.deepEqual(printedOnly.printed.graded.map(x => x.id), ['l2#1']);
+  assert.equal(printedOnly.authored.graded.length + printedOnly.authored.reviewed.length, 0);
+  // درس مؤلَّف بس: مفيش أسئلة كتاب
+  const authoredOnly = questionsBySourceForLesson(bank, 'l3');
+  assert.equal(authoredOnly.printed.graded.length + authoredOnly.printed.reviewed.length, 0);
+  assert.deepEqual(authoredOnly.authored.graded.map(x => x.id), ['l3#1']);
+  // العدّاد لكل مصدر، والمخفي بيتشال منه زي الأسئلة
+  assert.deepEqual(lessonSourceCounts(bank, 'l1'), {
+    printed: { graded: 1, reviewed: 1 },
+    authored: { graded: 1, reviewed: 1 }
+  });
+  assert.deepEqual(lessonSourceCounts(bank, 'l1', new Set(['l1#2'])), {
+    printed: { graded: 1, reviewed: 1 },
+    authored: { graded: 0, reviewed: 1 }
+  });
+  // سؤال من غير تصنيف مصدره مش معروف: ما ينفعش يظهر كسؤال وزارة
+  const unlabelled: QuestionBank = {
+    bookKey: 'b',
+    generated: true,
+    questions: [q({ id: 'x#1', lessonId: 'x', source: undefined })],
+    perLesson: [{ lessonId: 'x', title: 'بلا تصنيف', count: 1 }],
+    lessons: []
+  };
+  const split = questionsBySourceForLesson(unlabelled, 'x');
+  assert.equal(split.printed.graded.length, 0);
+  assert.deepEqual(split.authored.graded.map(x => x.id), ['x#1']);
 });
 
 test('اتجاه النص: اللاتيني ltr والعربي rtl والمخلوط عربي', () => {

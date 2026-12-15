@@ -163,6 +163,49 @@ export const lessonQuestionCounts = (
   };
 };
 
+/**
+ * السؤال جاي من الكتاب المطبوع ولا مولّد من نص الدرس؟
+ *
+ * الحقل `source` إلزامي في البنوك الحالية (التحقق بيرفض اللي من غير تصنيف).
+ * لو وصل سؤال من غير تصنيف، بنعامله **مؤلَّف** مش مطبوع: مينفعش يظهر للطالب
+ * كسؤال وزارة لمجرد إن التصنيف ضاع.
+ */
+export const isPrintedQuestion = (q: GeneratedQuestion): boolean => q.source === 'printed';
+export const isAuthoredQuestion = (q: GeneratedQuestion): boolean => q.source !== 'printed';
+
+/** أسئلة الدرس مقسومة: المطبوع لوحده، والمؤلَّف لوحده، وكل واحد مصحح/مراجعة */
+export interface LessonSourceSplit {
+  printed: { graded: GeneratedQuestion[]; reviewed: GeneratedQuestion[] };
+  authored: { graded: GeneratedQuestion[]; reviewed: GeneratedQuestion[] };
+}
+
+export const questionsBySourceForLesson = (
+  bank: QuestionBank,
+  lessonId: string,
+  hidden?: Set<string>
+): LessonSourceSplit => {
+  const visible = (q: GeneratedQuestion) => !hidden || !hidden.has(q.id);
+  const inLesson = bank.questions.filter(q => q.lessonId === lessonId && visible(q));
+  const pick = (printed: boolean) => ({
+    graded: inLesson.filter(q => isPrintedQuestion(q) === printed && isAutoMarkable(q)),
+    reviewed: inLesson.filter(q => isPrintedQuestion(q) === printed && isOpenQuestion(q))
+  });
+  return { printed: pick(true), authored: pick(false) };
+};
+
+/** عدّاد الدرس لكل مصدر على حدة — الشاشة بتعرض الاتنين منفصلين */
+export const lessonSourceCounts = (
+  bank: QuestionBank,
+  lessonId: string,
+  hidden?: Set<string>
+): { printed: LessonCounts; authored: LessonCounts } => {
+  const split = questionsBySourceForLesson(bank, lessonId, hidden);
+  return {
+    printed: { graded: split.printed.graded.length, reviewed: split.printed.reviewed.length },
+    authored: { graded: split.authored.graded.length, reviewed: split.authored.reviewed.length }
+  };
+};
+
 /** الدروس اللي عندها أي سؤال، مصحح أو للمراجعة، بترتيب الكتاب */
 export const lessonsWithAnyQuestions = (bank: QuestionBank, hidden?: Set<string>): LessonRange[] =>
   (bank.lessons || []).filter(l => {
