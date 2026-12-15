@@ -1244,7 +1244,7 @@
    "format": "mcq",
    "prompt": "Pour démontrer que MG > MD, on calcule MG − MD puis on montre que cette différence est :",
    "options": [
-    "supérieure ou égale à 0",
+    "inférieure ou égale à 0",
     "strictement négative",
     "strictement positive",
     "nulle"
@@ -1966,22 +1966,6 @@
    "id": "b|sec-2|math|fr|8#11",
    "lessonId": "b|sec-2|math|fr|8",
    "format": "mcq",
-   "prompt": "Quel est le terme général de la suite géométrique 2, −6, 18, −54, ... ?",
-   "options": [
-    "a_n = 2 × (−3)^(n−1)",
-    "a_n = 4 × (−3)^(n−1)",
-    "a_n = 3 × (−3)^(n−1)",
-    "a_n = 2 × (−3)^n"
-   ],
-   "answer": "a_n = 2 × (−3)^(n−1)",
-   "generated": true,
-   "sourcePage": 59,
-   "source": "printed"
-  },
-  {
-   "id": "b|sec-2|math|fr|8#12",
-   "lessonId": "b|sec-2|math|fr|8",
-   "format": "mcq",
    "prompt": "Quel est le terme général de la suite géométrique 5, −10, 20, −40, ... ?",
    "options": [
     "a_n = 5 × (−2)^(n−1)",
@@ -1995,7 +1979,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|8#13",
+   "id": "b|sec-2|math|fr|8#12",
    "lessonId": "b|sec-2|math|fr|8",
    "format": "mcq",
    "prompt": "Quel est le terme général de la suite géométrique 48, 24, 12, 6, ... ?",
@@ -2011,7 +1995,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|8#14",
+   "id": "b|sec-2|math|fr|8#13",
    "lessonId": "b|sec-2|math|fr|8",
    "format": "mcq",
    "prompt": "Quel est le terme général de la suite géométrique 1/6, 1/4, 3/8, 9/16, ... ?",
@@ -2027,7 +2011,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|8#15",
+   "id": "b|sec-2|math|fr|8#14",
    "lessonId": "b|sec-2|math|fr|8",
    "format": "mcq",
    "prompt": "Quel est le terme général de la suite géométrique 8, 16√2, 64, 128√2, ... ?",
@@ -2043,7 +2027,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|8#16",
+   "id": "b|sec-2|math|fr|8#15",
    "lessonId": "b|sec-2|math|fr|8",
    "format": "mcq",
    "prompt": "Quel est le terme général de la suite géométrique 3, −15/2, 75/4, −375/8, ... ?",
@@ -2059,7 +2043,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|8#17",
+   "id": "b|sec-2|math|fr|8#16",
    "lessonId": "b|sec-2|math|fr|8",
    "format": "mcq",
    "prompt": "Quel est le terme général de la suite géométrique 9, −3√3, 3, −√3, ... ?",
@@ -2075,7 +2059,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|8#18",
+   "id": "b|sec-2|math|fr|8#17",
    "lessonId": "b|sec-2|math|fr|8",
    "format": "mcq",
    "prompt": "Quel est le terme général de la suite géométrique 5, −10/3, 20/9, −40/27, ... ?",
@@ -2091,7 +2075,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|8#19",
+   "id": "b|sec-2|math|fr|8#18",
    "lessonId": "b|sec-2|math|fr|8",
    "format": "mcq",
    "prompt": "La suite A, −3, 9, B, ... est géométrique. Quelles sont la raison, A et B ?",
@@ -2107,7 +2091,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|8#20",
+   "id": "b|sec-2|math|fr|8#19",
    "lessonId": "b|sec-2|math|fr|8",
    "format": "mcq",
    "prompt": "La suite 1/9, A, 1, B, ... est géométrique. Quelles sont les valeurs possibles de la raison, de A et de B ?",
@@ -2123,7 +2107,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|8#21",
+   "id": "b|sec-2|math|fr|8#20",
    "lessonId": "b|sec-2|math|fr|8",
    "format": "mcq",
    "prompt": "La suite A, −1/4, 1/4, B, ... est géométrique. Quelles sont la raison, A et B ?",
@@ -3944,7 +3928,7 @@
    "id": "b|sec-2|math|fr|16#1",
    "lessonId": "b|sec-2|math|fr|16",
    "format": "mcq",
-   "prompt": "Quelles sont les solutions dans C de l'équation x^3 = 27 ?",
+   "prompt": "Quelle est la solution réelle de l'équation x^3 = 27 ?",
    "options": [
     "x = 9",
     "x = 3i",
@@ -3954,13 +3938,13 @@
    "answer": "x = 3",
    "generated": true,
    "sourcePage": 144,
-   "source": "printed"
+   "source": "authored"
   },
   {
    "id": "b|sec-2|math|fr|16#2",
    "lessonId": "b|sec-2|math|fr|16",
    "format": "mcq",
-   "prompt": "Quelles sont les solutions dans C de l'équation x^3 = −125 ?",
+   "prompt": "Quelle est la solution réelle de l'équation x^3 = −125 ?",
    "options": [
     "x = −5",
     "x = −5i",
@@ -3970,13 +3954,13 @@
    "answer": "x = −5",
    "generated": true,
    "sourcePage": 144,
-   "source": "printed"
+   "source": "authored"
   },
   {
    "id": "b|sec-2|math|fr|16#3",
    "lessonId": "b|sec-2|math|fr|16",
    "format": "mcq",
-   "prompt": "Quelles sont les solutions dans C de l'équation 8x^3 = 1 ?",
+   "prompt": "Quelle est la solution réelle de l'équation 8x^3 = 1 ?",
    "options": [
     "x = 2",
     "x = 1/2 ou x = −1/4",
@@ -3986,7 +3970,7 @@
    "answer": "x = 1/2",
    "generated": true,
    "sourcePage": 144,
-   "source": "printed"
+   "source": "authored"
   },
   {
    "id": "b|sec-2|math|fr|16#4",
@@ -5419,7 +5403,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|8#22",
+   "id": "b|sec-2|math|fr|8#21",
    "lessonId": "b|sec-2|math|fr|8",
    "format": "open",
    "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 3, 6, 12, 24, ....",
@@ -5429,7 +5413,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|8#23",
+   "id": "b|sec-2|math|fr|8#22",
    "lessonId": "b|sec-2|math|fr|8",
    "format": "open",
    "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 2, −6, 18, −54, ....",
@@ -5439,7 +5423,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|8#24",
+   "id": "b|sec-2|math|fr|8#23",
    "lessonId": "b|sec-2|math|fr|8",
    "format": "open",
    "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 5, −10, 20, −40, ....",
@@ -5449,7 +5433,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|8#25",
+   "id": "b|sec-2|math|fr|8#24",
    "lessonId": "b|sec-2|math|fr|8",
    "format": "open",
    "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 48, 24, 12, 6, ....",
@@ -5459,7 +5443,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|8#26",
+   "id": "b|sec-2|math|fr|8#25",
    "lessonId": "b|sec-2|math|fr|8",
    "format": "open",
    "prompt": "Trouvez le terme général de la suite géométrique (an) dont la suite 9, −3√3, 3, −√3, ....",
@@ -6063,7 +6047,7 @@
   {
    "lessonId": "b|sec-2|math|fr|8",
    "title": "Concept 2 Suites géométriques",
-   "count": 21
+   "count": 20
   },
   {
    "lessonId": "b|sec-2|math|fr|9",
