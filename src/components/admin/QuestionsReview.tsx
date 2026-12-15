@@ -35,7 +35,11 @@ export const QuestionsReview: React.FC<Props> = ({ isArabic, hidden }) => {
     <div className="space-y-4">
       {banks.map(bank => {
         const problems = validateBank(bank);
-        const lessons = bank.perLesson.filter(l => l.count > 0);
+        // الدرس اللي فيه أسئلة مقالية بس مش درس فاضي: لازم يظهر للمراجعة برضه،
+        // وperLesson.count بيعدّ الأسئلة اللي بتتصحح آليًا بس.
+        const lessons = bank.perLesson.filter(
+          l => bank.questions.some(q => q.lessonId === l.lessonId)
+        );
         return (
           <div key={bank.bookKey} className="rounded-2xl border border-line bg-surface-raised p-4">
             <div className="flex items-center gap-2 flex-wrap">
