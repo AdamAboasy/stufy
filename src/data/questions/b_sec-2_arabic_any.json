@@ -2243,5 +2243,6 @@
       "pageTo": 157
     }
   ],
-  "sourceNoteAr": "هذا البنك يغطي الوحدات 1-3 فقط (الدروس 0-11). ملف المصدر الذي يعطيه الفهرس لهذا الكتاب هو Arabic-EB-part1.pdf، وهو يحتوي الوحدات 1-3 فقط: عنوان الوحدة الرابعة لا يظهر في أي من صفحاته الـ164. الدروس 12-23 (الوحدات 4-6) تخص ملف الجزء الثاني الذي لا يشير إليه الفهرس، وأرقام صفحاتها المطبوعة تبدأ من 4 من جديد، فلم يمكن استخراج نصها. لم تُؤلَّف أسئلة بدلًا منها. النص استُخرج بالتعرف الضوئي (tesseract، نموذج ara من tessdata_best، بدقة 300dpi) لأن طبقة النص في الملف مشوشة، وصيغت الأسئلة بعربية سليمة."
+  "sourceNoteAr": "الأسئلة المعلّمة authored في البنك ده مولّدة من نص الدرس (صياغة داخلية على محتوى الكتاب)، مش منقولة من تمارين مطبوعة. اتصنّفت آليًا من نص السؤال لأن الملف الأصلي وصل من غير source — تستاهل مراجعة بشرية قبل الاعتماد عليها كأسئلة كتاب.",
+  "sourceNoteEn": "Questions marked authored in this bank are generated from the lesson text, not transcribed from printed exercises. They were classified automatically from the question text because the source file arrived without source labels; they deserve a human review before being treated as book exercises."
 }
