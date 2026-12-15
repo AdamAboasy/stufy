@@ -9,6 +9,8 @@ import {
   questionsForLesson,
   lessonForPages,
   visibleQuestionsForLesson,
+  lessonQuestionCounts,
+  lessonsWithAnyQuestions,
   validateBank,
   type GeneratedQuestion,
   type QuestionBank
@@ -179,4 +181,31 @@ test('قاعدة الفراغ واحدة: نفس الحالات في التطب�
     const defect = validateBank(bank).some(p => p.startsWith('blank splits a word'));
     assert.equal(defect, c.defect, `${c.why}: ${c.prompt}`);
   }
+});
+
+test('الدرس اللي فيه مقالي بس مش درس فاضي، والعدّاد بيفرّق مصحح عن للمراجعة', () => {
+  const bank: QuestionBank = {
+    bookKey: 'b',
+    generated: true,
+    questions: [
+      q({ id: 'l1#1', lessonId: 'l1', prompt: 'أكمل ______ هنا.', answer: 'الكلمة' }),
+      q({ id: 'l2#1', lessonId: 'l2', format: 'open', prompt: 'علل: لماذا؟', answer: 'لأن كذا' }),
+      q({ id: 'l2#2', lessonId: 'l2', format: 'open', prompt: 'فسر: كيف؟', answer: 'بكذا' })
+    ],
+    perLesson: [
+      { lessonId: 'l1', title: 'درس فيه فراغ', count: 1 },
+      { lessonId: 'l2', title: 'درس مقالي', count: 0 }
+    ],
+    lessons: [
+      { lessonId: 'l1', title: 'درس فيه فراغ', printedPage: 1, pageTo: 4 },
+      { lessonId: 'l2', title: 'درس مقالي', printedPage: 5, pageTo: 8 }
+    ]
+  };
+  assert.deepEqual(lessonQuestionCounts(bank, 'l1'), { graded: 1, reviewed: 0 });
+  assert.deepEqual(lessonQuestionCounts(bank, 'l2'), { graded: 0, reviewed: 2 });
+  assert.deepEqual(lessonsWithAnyQuestions(bank).map(l => l.lessonId), ['l1', 'l2']);
+  // المخفي بيتشال من العدّاد زي ما بيتشال من الأسئلة
+  assert.deepEqual(lessonQuestionCounts(bank, 'l2', new Set(['l2#1'])), { graded: 0, reviewed: 1 });
+  assert.deepEqual(lessonQuestionCounts(bank, 'l2', new Set(['l2#1', 'l2#2'])), { graded: 0, reviewed: 0 });
+  assert.deepEqual(lessonsWithAnyQuestions(bank, new Set(['l1#1', 'l2#1', 'l2#2'])), []);
 });

@@ -128,6 +128,34 @@ export const lessonsWithQuestions = (bank: QuestionBank): LessonSummary[] =>
   bank.perLesson.filter(l => l.count > 0);
 
 /**
+ * عدّاد الدرس مقسوم نصين: اللي بيتصحح آليًا، واللي بيتعرض وتنكشف إجابته.
+ * الدرس اللي فيه مقالي بس مش درس فاضي، والطالب لازم يشوفه.
+ */
+export interface LessonCounts {
+  graded: number;
+  reviewed: number;
+}
+
+export const lessonQuestionCounts = (
+  bank: QuestionBank,
+  lessonId: string,
+  hidden?: Set<string>
+): LessonCounts => {
+  const visible = (q: GeneratedQuestion) => !hidden || !hidden.has(q.id);
+  return {
+    graded: bank.questions.filter(q => q.lessonId === lessonId && isAutoMarkable(q) && visible(q)).length,
+    reviewed: bank.questions.filter(q => q.lessonId === lessonId && isOpenQuestion(q) && visible(q)).length
+  };
+};
+
+/** الدروس اللي عندها أي سؤال، مصحح أو للمراجعة، بترتيب الكتاب */
+export const lessonsWithAnyQuestions = (bank: QuestionBank, hidden?: Set<string>): LessonRange[] =>
+  (bank.lessons || []).filter(l => {
+    const c = lessonQuestionCounts(bank, l.lessonId, hidden);
+    return c.graded + c.reviewed > 0;
+  });
+
+/**
  * فراغ بيقطع كلمة.
  *
  * الفراغ لازم يستبدل كلمة كاملة. لو حرف واحد ملزوق بالفراغ — ب ل ك (جر) أو

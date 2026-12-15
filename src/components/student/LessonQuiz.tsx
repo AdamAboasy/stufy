@@ -16,6 +16,9 @@ interface Props {
  * كل الأسئلة مولّدة من نص الدرس، وده مكتوب فوقها بالعربي الصريح،
  * عشان الطالب ما يفتكرش إنها أسئلة الوزارة.
  */
+/** جمع عربي مبسّط للعدّاد: سؤال / سؤالان / أسئلة */
+const qWord = (n: number): string => (n === 1 ? 'سؤال' : n === 2 ? 'سؤالان' : 'أسئلة');
+
 export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTitle, onClose }) => {
   const questions = useMemo(() => questionsForLesson(bank, lessonId), [bank, lessonId]);
   const openQuestions = useMemo(() => openQuestionsForLesson(bank, lessonId), [bank, lessonId]);
@@ -33,7 +36,11 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
       <div className="w-full max-w-lg max-h-[92svh] overflow-y-auto rounded-2xl bg-surface-raised border border-line shadow-lg">
         <div className="flex items-start justify-between gap-3 border-b border-line px-4 py-3">
           <div>
-            <h2 className="text-sm font-black text-slate-900">{isArabic ? 'اختبر نفسك' : 'Check yourself'}</h2>
+            <h2 className="text-sm font-black text-slate-900">
+              {questions.length === 0
+                ? (isArabic ? 'راجع نفسك' : 'Review yourself')
+                : (isArabic ? 'اختبر نفسك' : 'Check yourself')}
+            </h2>
             <p className="text-[11px] text-slate-500 mt-0.5">{lessonTitle}</p>
           </div>
           <button onClick={onClose} aria-label={isArabic ? 'إغلاق' : 'Close'} className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-lg text-slate-500 hover:text-slate-900">
@@ -124,10 +131,28 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
         )}
 
         <div className="sticky bottom-0 border-t border-line bg-surface-raised px-4 py-3">
-          {result ? (
+          {questions.length === 0 ? (
+            <div className="space-y-2">
+              <span className="block text-xs font-bold text-slate-800 leading-relaxed">
+                {isArabic
+                  ? `${openQuestions.length === 1 ? 'سؤال واحد' : openQuestions.length + ' ' + qWord(openQuestions.length)} للمراجعة، مفيش أسئلة بتتصحح آليًا في الدرس ده`
+                  : `${openQuestions.length} questions to review, nothing auto-marked in this lesson`}
+              </span>
+              <button onClick={onClose} className="w-full min-h-[44px] rounded-xl bg-brand-blue text-white text-xs font-bold">
+                {isArabic ? 'تمام' : 'Done'}
+              </button>
+            </div>
+          ) : result ? (
             <div className="flex items-center justify-between gap-3">
               <span className="text-xs font-bold text-slate-800">
                 {isArabic ? `نتيجتك: ${result.correct} من ${result.total}` : `Score: ${result.correct} of ${result.total}`}
+                {openQuestions.length > 0 && (
+                  <span className="block text-[11px] font-normal text-slate-500">
+                    {isArabic
+                      ? `و${openQuestions.length === 1 ? 'سؤال واحد' : openQuestions.length + ' ' + qWord(openQuestions.length)} للمراجعة من غير تصحيح`
+                      : `plus ${openQuestions.length} to review, not marked`}
+                  </span>
+                )}
               </span>
               <button onClick={onClose} className="min-h-[44px] px-4 rounded-xl bg-brand-blue text-white text-xs font-bold">
                 {isArabic ? 'تمام' : 'Done'}
