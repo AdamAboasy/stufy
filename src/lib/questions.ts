@@ -5,7 +5,8 @@
  * - كل سؤال مولّد ومعاه `generated: true` ورقم صفحته في الكتاب.
  * - صيغتين للتصحيح الآلي (أكمل / اختر) وصيغة تالتة (مقال) للسؤال المطبوع اللي
  *   إجابته إجابة نموذجية من نص الدرس: بتتعرض وبعدها تنكشف إجابتها، وما بتتصححش آليًا.
- * - كل سؤال لازم يقول مصدره: 'printed' (منقول من الكتاب) أو 'authored' (مولّد).
+ * - كل سؤال لازم يقول مصدره: 'printed' (منقول من الكتاب) أو 'authored' (مولّد)
+ *   أو 'ocr-generated' (مولّد من نص الكتاب بعد استخراجه بالـOCR).
  * - الإجابة بتتقارن بعد تطبيع الحروف، فالطالب ما يتعاقبش على همزة أو تاء مربوطة.
  * - مفيش سؤال من غير إجابة، ومفيش إجابة من غير سؤال: البنك بيترفض لو ناقص.
  */
@@ -15,11 +16,12 @@ export type QuestionFormat = 'blank' | 'mcq' | 'open';
 /**
  * السؤال ده جاي منين؟
  * - printed: منقول من الكتاب المطبوع زي ما هو (تمارين آخر الدرس، تقويم الوحدة).
- * - authored: مولّد من نص الدرس.
+ * - authored: مولّد من نص الدرس اللي كتبناه أو نقلناه بإيدينا.
+ * - ocr-generated: مولّد من نص الكتاب اللي اتاستخرج بالـOCR، مش منقول من المطبوع.
  * الحقل اختياري في النوع عشان البنوك القديمة تفضل تقرا، والتحقق بيرفض أي سؤال
  * من غير تصنيف.
  */
-export type QuestionSource = 'printed' | 'authored';
+export type QuestionSource = 'printed' | 'authored' | 'ocr-generated';
 
 export interface GeneratedQuestion {
   id: string;
@@ -251,7 +253,7 @@ export const validateBank = (bank: QuestionBank): string[] => {
       problems.push(`open question carries options: ${q.id}`);
     if (q.format !== 'blank' && q.format !== 'mcq' && q.format !== 'open')
       problems.push(`unsupported format: ${q.id}`);
-    if (q.source !== 'printed' && q.source !== 'authored')
+    if (q.source !== 'printed' && q.source !== 'authored' && q.source !== 'ocr-generated')
       problems.push(`question without a source label: ${q.id}`);
     if (q.image !== undefined) {
       // المسار لازم يكون تحت مجلد الأصول وبامتداد صورة معروفة، عشان مفيش صورة

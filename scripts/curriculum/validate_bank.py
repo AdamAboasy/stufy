@@ -113,8 +113,8 @@ def check(path):
                                     % (MAX_IMAGE_BYTES // 1024, qid, img))
         fmt = question.get('format')
         src = question.get('source')
-        if src not in ('printed', 'authored'):
-            problems.append('question without a source label (printed|authored): %s' % qid)
+        if src not in ('printed', 'authored', 'ocr-generated'):
+            problems.append('question without a source label (printed|authored|ocr-generated): %s' % qid)
         if fmt == 'mcq':
             options = question.get('options') or []
             if len(options) < 2:
