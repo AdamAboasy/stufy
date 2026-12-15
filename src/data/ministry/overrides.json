@@ -102,6 +102,10 @@
     {
       "regex": "^(Glossaire|Lexique|Index|فهرس|الفهرس|مراجع|المراجع|المصطلحات|قائمة المصطلحات|جدول متابعة الطالب|مسرد)",
       "why": "ملحق مرجعي مش درس تعليمي — قاعدة عامة على كل البنوك"
+    },
+    {
+      "regex": "^(Quaderno|Glossario|Soluzioni|Indice|Test di progresso|Schede|Eserciziario|Appendice|Lessico)",
+      "why": "ملاحق ودفاتر تمارين في كتب اللغات — مش دروس"
     }
   ]
 }
