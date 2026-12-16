@@ -8,11 +8,15 @@
  *   البادئة هي النظام — g = عام، a = أزهر، b = بكالوريا.
  * فالفصل ممكن من غير أي حقل جديد.
  *
+ * القاعدة المتفق عليها: **البادئة هي الحقيقة**. بنك نظامه مختلف عن نظام الطالب
+ * بيتشال، مهما كان عدد نسخ المادة. مادة ليها نسخة في نظامين (زي عربي:
+ * `g|arabic` و`a|arabic`) كل نظام بيشوف نسخته. وبنك بادئته مش معروفة بيتساب
+ * ظاهر بدل ما يختفي بالغلط.
+ *
  * القواعد:
  * 1. المرحلة تفضل زي ما هي.
- * 2. مادة ليها نسخة في أكتر من نظام → بتظهر لصاحب نظامها بس.
- * 3. مادة ليها نسخة واحدة → بتظهر للكل (قاعدة آدم: «عربي أو دراسات
- *    يتسابوا» — مادة موجودة في نسخة واحدة ما تختفيش عن حد).
+ * 2. بنك من نظام تاني → بيتشال.
+ * 3. بنك بادئته مش معروفة → بيفضل ظاهر (ما نضيّعش محتوى).
  * 4. المسار اللغوي (عربي/لغات) **مش مفلتر هنا**: التطبيق مفيهوش حقل «اللغة
  *    الأولى»، و`languageTrack` بيقول لغات/عربي بس. الفلترة عليه محتاجة قرار.
  */
@@ -50,20 +54,8 @@ export const filterBanksForPath = (banks: BankMeta[], { stageId, system }: PathF
   const inStage = stageId ? banks.filter(bank => partsOf(bank.bookKey).stage === stageId) : banks;
   if (!system) return inStage;
 
-  const systemsBySubject = new Map<string, Set<EducationSystemKey>>();
-  for (const bank of inStage) {
-    const { subject } = partsOf(bank.bookKey);
-    const bankSystem = systemOfBank(bank.bookKey);
-    if (!bankSystem) continue;
-    const seen = systemsBySubject.get(subject) ?? new Set<EducationSystemKey>();
-    seen.add(bankSystem);
-    systemsBySubject.set(subject, seen);
-  }
-
   return inStage.filter(bank => {
-    const { subject } = partsOf(bank.bookKey);
-    const available = systemsBySubject.get(subject);
-    if (!available || available.size <= 1) return true;
-    return systemOfBank(bank.bookKey) === system;
+    const bankSystem = systemOfBank(bank.bookKey);
+    return bankSystem === null || bankSystem === system;
   });
 };
