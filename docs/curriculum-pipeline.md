@@ -650,3 +650,10 @@ this step runs: `g|sec-2|math-pure|ar`, `g|sec-2|math-general|en`,
 `g|sec-2|math-applied|fr`, `g|sec-2|physics|fr`. Add `g|sec-1|math|ar`,
 `g|sec-2|math|en` and `g|sec-2|math|fr` as their remaining losses are
 confirmed.
+
+**Worse than a folded power:** NFKC also drops the sign of a negative exponent.
+`10⁻⁵` becomes `105` — not a formatting problem but a different number
+(0.00001 vs 105). Any physics or maths bank built through `repair` with negative
+exponents in the source is wrong in a way a reader cannot spot from the built
+text alone. Until the restore step above exists, treat any bank rebuilt with the
+old `repair` as `needsRebuild` even when its file looks clean.
