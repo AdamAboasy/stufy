@@ -7,20 +7,23 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Logo } from '../../src/components/brand/Logo';
+import { useRole } from './role';
 
 const NAV = [
-  { href: '/student_dashboard', label: 'لوحة الطالب' },
-  { href: '/questions', label: 'أسئلتي' },
-  { href: '/students', label: 'الطلاب' },
-  { href: '/admins', label: 'الإدارة' },
-  { href: '/code_generator', label: 'أكواد التفعيل' },
-  { href: '/measurement', label: 'القياس' },
-  { href: '/audit_logs', label: 'سجل التدقيق' },
-  { href: '/delete_students', label: 'حذف الطلاب' }
+  { href: '/student_dashboard', label: 'لوحة الطالب', adminOnly: false },
+  { href: '/questions', label: 'أسئلتي', adminOnly: false },
+  { href: '/students', label: 'الطلاب', adminOnly: true },
+  { href: '/admins', label: 'الإدارة', adminOnly: true },
+  { href: '/code_generator', label: 'أكواد التفعيل', adminOnly: true },
+  { href: '/measurement', label: 'القياس', adminOnly: true },
+  { href: '/audit_logs', label: 'سجل التدقيق', adminOnly: true },
+  { href: '/delete_students', label: 'حذف الطلاب', adminOnly: true }
 ];
 
 export function Shell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
+  const role = useRole();
+  const items = NAV.filter(item => !item.adminOnly || role === 'admin');
   return (
     <div className="min-h-screen bg-white">
       <header className="border-b border-line bg-surface-raised">
@@ -28,7 +31,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
           <Logo />
           <span className="text-sm font-black text-slate-900">SSP</span>
           <nav className="ms-auto flex items-center gap-1 overflow-x-auto">
-            {NAV.map(item => {
+            {items.map(item => {
               const active = pathname === item.href;
               return (
                 <Link
