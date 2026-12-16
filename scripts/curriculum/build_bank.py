@@ -14,7 +14,7 @@ aliases and rewritten under the canonical names. Notes already on the bank file 
 rebuilds, because they are the only record of how the source text was obtained:
   {"lesson": <lesson index from extract>, "format": "blank" | "mcq" | "open",
    "prompt": "...", "options": ["...", "..."], "answer": "...", "sourcePage": <printed page>,
-   "source": "printed" | "authored"}
+   "source": "printed" | "authored" | "ocr-generated"}
 
 "open" is a printed question kept word for word (علل لما يأتي، ماذا تعرف عن، فسر) whose
 answer is the lesson text's own sentence: no gap, no options, and the app reveals the
@@ -97,6 +97,15 @@ def build(key, authored_path):
         question['generated'] = True
         question['sourcePage'] = item.get('sourcePage', ranges[n][1])
         question['source'] = item.get('source')
+        # الصورة بتتمرر زي ما هي: من غير السطرين دول أي سؤال بصورة كان بيتشال
+        # بصمت وقت البناء، والطالب بيشوف سؤال مالوش معنى.
+        if item.get('image'):
+            question['image'] = item['image']
+        # ووصف الشكل كمان: من غيره السؤال بيتبني من غير ما نعرف هو بيشاور على إيه
+        if item.get('figure'):
+            question['figure'] = repair(item['figure'])
+        if item.get('answerNote'):
+            question['answerNote'] = repair(item['answerNote'])
         buckets[n].append(question)
 
     questions = [q for n in range(len(ranges)) for q in buckets[n]]
@@ -115,8 +124,8 @@ def build(key, authored_path):
             problems.append('blank without a gap: ' + q['id'])
         if q['format'] == 'open' and q.get('options'):
             problems.append('open question carries options: ' + q['id'])
-        if q.get('source') not in ('printed', 'authored'):
-            problems.append('question without a source label (printed|authored): ' + q['id'])
+        if q.get('source') not in ('printed', 'authored', 'ocr-generated'):
+            problems.append('question without a source label (printed|authored|ocr-generated): ' + q['id'])
         if q['format'] not in ('blank', 'mcq', 'open'):
             problems.append('unsupported format: ' + q['id'])
         snippet = split_blank(q)

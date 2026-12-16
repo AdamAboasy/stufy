@@ -58,11 +58,11 @@
    "format": "mcq",
    "prompt": "In the lesson example of ten students' marks in history and geography, Pearson's correlation coefficient is approximately:",
    "options": [
-    "0.8606",
-    "-0.8606",
+    "plus 0.8606",
+    "minus 0.8606",
     "0.0861"
    ],
-   "answer": "0.8606",
+   "answer": "plus 0.8606",
    "generated": true,
    "sourcePage": 7,
    "source": "authored"
@@ -468,11 +468,11 @@
    "format": "mcq",
    "prompt": "P(A') the probability that the event A does not occur equals:",
    "options": [
-    "1 - P(A)",
-    "P(A) - 1",
-    "P(A) + 1"
+    "1 - P(A) (one minus the probability)",
+    "P(A) - 1 (probability minus one)",
+    "P(A) + 1 (probability plus one)"
    ],
-   "answer": "1 - P(A)",
+   "answer": "1 - P(A) (one minus the probability)",
    "generated": true,
    "sourcePage": 68,
    "source": "authored"
@@ -483,11 +483,11 @@
    "format": "mcq",
    "prompt": "The conditional probability P(A|B) equals:",
    "options": [
-    "P(A ∩ B) ÷ P(B)",
-    "P(A) × P(B)",
-    "P(A) ÷ P(B)"
+    "P(A ∩ B) / P(B) (intersection over B)",
+    "P(A) x P(B) (product of the probabilities)",
+    "P(A) / P(B) (A over B)"
    ],
-   "answer": "P(A ∩ B) ÷ P(B)",
+   "answer": "P(A ∩ B) / P(B) (intersection over B)",
    "generated": true,
    "sourcePage": 69,
    "source": "authored"
@@ -498,11 +498,11 @@
    "format": "mcq",
    "prompt": "Two events A and B are independent if and only if:",
    "options": [
-    "P(A ∩ B) = P(A) × P(B)",
-    "P(A ∩ B) = P(A) + P(B)",
+    "P(A ∩ B) = P(A) x P(B) (product)",
+    "P(A ∩ B) = P(A) + P(B) (sum)",
     "P(A ∩ B) = zero"
    ],
-   "answer": "P(A ∩ B) = P(A) × P(B)",
+   "answer": "P(A ∩ B) = P(A) x P(B) (product)",
    "generated": true,
    "sourcePage": 77,
    "source": "authored"
@@ -851,11 +851,175 @@
    "id": "g|sec-3|statistics|en|13#3",
    "lessonId": "g|sec-3|statistics|en|13",
    "format": "blank",
+   "prompt": "In the same example, the standardised value N at M = 51 equals negative ______ .",
+   "answer": "2.5",
+   "generated": true,
+   "sourcePage": 132,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|statistics|en|13#4",
+   "lessonId": "g|sec-3|statistics|en|13",
+   "format": "blank",
    "prompt": "In the same example, the standardised value N at M = 51 equals ______ .",
    "answer": "-2.5",
    "generated": true,
    "sourcePage": 132,
    "source": "authored"
+  },
+  {
+   "id": "g|sec-3|statistics|en|14#1",
+   "lessonId": "g|sec-3|statistics|en|14",
+   "format": "mcq",
+   "prompt": "In statistics, a parameter is:",
+   "answer": "a constant numerical value that characterises a population and is often unknown",
+   "generated": true,
+   "sourcePage": 140,
+   "source": "authored",
+   "options": [
+    "a constant numerical value that characterises a population and is often unknown",
+    "the arithmetic mean of the sample",
+    "the confidence interval",
+    "the estimation error"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|en|14#2",
+   "lessonId": "g|sec-3|statistics|en|14",
+   "format": "mcq",
+   "prompt": "Estimating the population mean by the arithmetic mean of a random sample is called:",
+   "answer": "a point estimate",
+   "generated": true,
+   "sourcePage": 140,
+   "source": "authored",
+   "options": [
+    "a point estimate",
+    "interval estimation",
+    "an estimation error",
+    "a critical value"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|en|14#3",
+   "lessonId": "g|sec-3|statistics|en|14",
+   "format": "mcq",
+   "prompt": "The critical value corresponding to a 95% confidence level using the standard normal distribution is:",
+   "answer": "1.96",
+   "generated": true,
+   "sourcePage": 141,
+   "source": "authored",
+   "options": [
+    "1.28",
+    "1.645",
+    "1.96",
+    "2.58"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|en|14#4",
+   "lessonId": "g|sec-3|statistics|en|14",
+   "format": "mcq",
+   "prompt": "At a confidence level of 1 - a, the estimation error E is determined by the relationship:",
+   "answer": "E = v multiplied by Z divided by the square root of n",
+   "generated": true,
+   "sourcePage": 142,
+   "source": "authored",
+   "options": [
+    "E = v multiplied by Z divided by the square root of n",
+    "E = X divided by n",
+    "E = v multiplied by n",
+    "E = Z divided by v"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|en|14#5",
+   "lessonId": "g|sec-3|statistics|en|14",
+   "format": "mcq",
+   "prompt": "If the standard deviation v = 12.5, the sample size n = 49 and the critical value Z = 1.96, then the estimation error equals:",
+   "answer": "3.5",
+   "generated": true,
+   "sourcePage": 143,
+   "source": "authored",
+   "options": [
+    "1.75",
+    "3.5",
+    "5",
+    "12.5"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|en|14#6",
+   "lessonId": "g|sec-3|statistics|en|14",
+   "format": "mcq",
+   "prompt": "If the sample mean X = 76.5 and the estimation error E = 3.5, then the confidence interval is:",
+   "answer": "]73 , 80[",
+   "generated": true,
+   "sourcePage": 143,
+   "source": "authored",
+   "options": [
+    "]73 , 80[",
+    "]70 , 83[",
+    "]76.5 , 80[",
+    "]73 , 76.5["
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|en|14#7",
+   "lessonId": "g|sec-3|statistics|en|14",
+   "format": "blank",
+   "prompt": "The confidence interval for the population mean is written as ] X - E , ______ [.",
+   "answer": "X + E",
+   "generated": true,
+   "sourcePage": 142,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|statistics|en|14#8",
+   "lessonId": "g|sec-3|statistics|en|14",
+   "format": "mcq",
+   "prompt": "The two limits X - E and X + E are called:",
+   "answer": "the lower and upper bounds of the confidence interval",
+   "generated": true,
+   "sourcePage": 142,
+   "source": "authored",
+   "options": [
+    "the lower and upper bounds of the confidence interval",
+    "the critical values",
+    "the parameters of the population",
+    "the variances of the sample"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|en|14#9",
+   "lessonId": "g|sec-3|statistics|en|14",
+   "format": "mcq",
+   "prompt": "To find the critical value for a 95% confidence level from the standard normal table we look for the area:",
+   "answer": "0.475",
+   "generated": true,
+   "sourcePage": 141,
+   "source": "authored",
+   "options": [
+    "0.95",
+    "0.475",
+    "0.05",
+    "0.025"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|en|14#10",
+   "lessonId": "g|sec-3|statistics|en|14",
+   "format": "mcq",
+   "prompt": "The correct interpretation of a 95% confidence interval is that if 100 random samples of the same size are chosen, we expect that:",
+   "answer": "95 intervals contain the true value of the population mean",
+   "generated": true,
+   "sourcePage": 143,
+   "source": "authored",
+   "options": [
+    "95 intervals contain the true value of the population mean",
+    "all intervals contain the true value of the population mean",
+    "5 intervals contain the true value of the population mean",
+    "no interval contains the true value of the population mean"
+   ]
   }
  ],
  "perLesson": [
@@ -927,12 +1091,12 @@
   {
    "lessonId": "g|sec-3|statistics|en|13",
    "title": "5 - 2 Some practical applications of the normal distribution",
-   "count": 3
+   "count": 4
   },
   {
    "lessonId": "g|sec-3|statistics|en|14",
    "title": "5 - 3 Estimation and Confidence Intervals",
-   "count": 0
+   "count": 10
   }
  ],
  "lessons": [

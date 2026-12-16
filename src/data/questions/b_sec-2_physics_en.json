@@ -3,7 +3,7 @@
  "generated": true,
  "questions": [
   {
-   "id": "b|sec-2|physics|en|1#1",
+   "id": "b|sec-2|physics|en|0#1",
    "lessonId": "b|sec-2|physics|en|1",
    "format": "blank",
    "prompt": "Pressure is the force per unit area, written p = ______.",
@@ -13,7 +13,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|1#2",
+   "id": "b|sec-2|physics|en|0#2",
    "lessonId": "b|sec-2|physics|en|1",
    "format": "mcq",
    "prompt": "The SI unit of pressure used in this lesson is the:",
@@ -29,7 +29,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|1#3",
+   "id": "b|sec-2|physics|en|0#3",
    "lessonId": "b|sec-2|physics|en|1",
    "format": "blank",
    "prompt": "For a fixed mass of ideal gas, Boyle-Charles's law states that pV/T = ______.",
@@ -39,7 +39,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|1#4",
+   "id": "b|sec-2|physics|en|0#4",
    "lessonId": "b|sec-2|physics|en|1",
    "format": "mcq",
    "prompt": "To find the pressure of gas enclosed by a piston you apply:",
@@ -55,7 +55,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|1#5",
+   "id": "b|sec-2|physics|en|0#5",
    "lessonId": "b|sec-2|physics|en|1",
    "format": "mcq",
    "prompt": "A sealed bag of chips swells at cruising altitude because:",
@@ -71,7 +71,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|1#6",
+   "id": "b|sec-2|physics|en|0#6",
    "lessonId": "b|sec-2|physics|en|1",
    "format": "blank",
    "prompt": "Boyle-Charles's law relates the states of a fixed mass of ideal gas before and after a ______.",
@@ -81,7 +81,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|1#7",
+   "id": "b|sec-2|physics|en|0#7",
    "lessonId": "b|sec-2|physics|en|1",
    "format": "mcq",
    "prompt": "In pV/T = constant, the temperature T must be:",
@@ -97,7 +97,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|1#8",
+   "id": "b|sec-2|physics|en|0#8",
    "lessonId": "b|sec-2|physics|en|1",
    "format": "blank",
    "prompt": "If the volume of a fixed mass of gas is halved at constant temperature, its pressure must ______.",
@@ -107,7 +107,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|2#1",
+   "id": "b|sec-2|physics|en|1#1",
    "lessonId": "b|sec-2|physics|en|2",
    "format": "blank",
    "prompt": "A collection of 6.02×10^23 particles is one ______.",
@@ -117,23 +117,23 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|2#2",
+   "id": "b|sec-2|physics|en|1#2",
    "lessonId": "b|sec-2|physics|en|2",
    "format": "mcq",
    "prompt": "The equation of state for an ideal gas is:",
    "options": [
-    "pV = nRT",
-    "pV = nT",
-    "p/V = nRT",
-    "pV = RT/n"
+    "pV = nRT (product p x V)",
+    "pV = nT (missing R)",
+    "p/V = nRT (quotient p / V)",
+    "pV = RT/n (quotient R / n)"
    ],
-   "answer": "pV = nRT",
+   "answer": "pV = nRT (product p x V)",
    "generated": true,
    "sourcePage": 14,
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|2#3",
+   "id": "b|sec-2|physics|en|1#3",
    "lessonId": "b|sec-2|physics|en|2",
    "format": "mcq",
    "prompt": "The value of the gas constant R used in this lesson is about:",
@@ -149,7 +149,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|2#4",
+   "id": "b|sec-2|physics|en|1#4",
    "lessonId": "b|sec-2|physics|en|2",
    "format": "blank",
    "prompt": "In pV = nRT the pressure must be substituted in ______.",
@@ -159,7 +159,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|2#5",
+   "id": "b|sec-2|physics|en|1#5",
    "lessonId": "b|sec-2|physics|en|2",
    "format": "mcq",
    "prompt": "In pV = nRT the volume must be substituted in:",
@@ -175,7 +175,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|2#6",
+   "id": "b|sec-2|physics|en|1#6",
    "lessonId": "b|sec-2|physics|en|2",
    "format": "blank",
    "prompt": "The Avogadro constant relates the number of moles to the number of ______.",
@@ -185,7 +185,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|2#7",
+   "id": "b|sec-2|physics|en|1#7",
    "lessonId": "b|sec-2|physics|en|2",
    "format": "mcq",
    "prompt": "Absolute temperature is measured in:",
@@ -201,7 +201,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|2#8",
+   "id": "b|sec-2|physics|en|1#8",
    "lessonId": "b|sec-2|physics|en|2",
    "format": "blank",
    "prompt": "Knowing a tank's volume, pressure and temperature lets you work out the ______ of gas it holds.",
@@ -211,7 +211,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|3#1",
+   "id": "b|sec-2|physics|en|2#1",
    "lessonId": "b|sec-2|physics|en|3",
    "format": "blank",
    "prompt": "The impulse one molecule delivers to a wall in a single elastic collision is ______.",
@@ -221,7 +221,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|3#2",
+   "id": "b|sec-2|physics|en|2#2",
    "lessonId": "b|sec-2|physics|en|3",
    "format": "mcq",
    "prompt": "Building up from one molecule to N molecules gives the pressure relation:",
@@ -237,7 +237,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|3#3",
+   "id": "b|sec-2|physics|en|2#3",
    "lessonId": "b|sec-2|physics|en|3",
    "format": "mcq",
    "prompt": "The random jittering of bright specks seen under a microscope is caused by:",
@@ -253,7 +253,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|3#4",
+   "id": "b|sec-2|physics|en|2#4",
    "lessonId": "b|sec-2|physics|en|3",
    "format": "blank",
    "prompt": "The relation p = Nmv^2/3V gives the microscopic origin of ______.",
@@ -263,7 +263,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|3#5",
+   "id": "b|sec-2|physics|en|2#5",
    "lessonId": "b|sec-2|physics|en|3",
    "format": "mcq",
    "prompt": "In the derivation of gas pressure, the collisions of molecules with the wall are treated as:",
@@ -279,7 +279,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|3#6",
+   "id": "b|sec-2|physics|en|2#6",
    "lessonId": "b|sec-2|physics|en|3",
    "format": "blank",
    "prompt": "To obtain the average force F on a wall we count how often a molecule strikes the same ______.",
@@ -289,7 +289,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|3#7",
+   "id": "b|sec-2|physics|en|2#7",
    "lessonId": "b|sec-2|physics|en|3",
    "format": "mcq",
    "prompt": "The average force on a wall grows when the number of molecules N:",
@@ -305,7 +305,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|3#8",
+   "id": "b|sec-2|physics|en|2#8",
    "lessonId": "b|sec-2|physics|en|3",
    "format": "blank",
    "prompt": "In p = Nmv^2/3V the letter m stands for the mass of one ______.",
@@ -315,7 +315,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|4#1",
+   "id": "b|sec-2|physics|en|3#1",
    "lessonId": "b|sec-2|physics|en|4",
    "format": "blank",
    "prompt": "The internal energy of a monatomic gas is fixed by its amount and its absolute ______.",
@@ -325,7 +325,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|4#2",
+   "id": "b|sec-2|physics|en|3#2",
    "lessonId": "b|sec-2|physics|en|4",
    "format": "mcq",
    "prompt": "The internal energy of a gas is measured in:",
@@ -341,7 +341,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|4#3",
+   "id": "b|sec-2|physics|en|3#3",
    "lessonId": "b|sec-2|physics|en|4",
    "format": "mcq",
    "prompt": "When the same sample of monatomic gas is warmed through a stated number of kelvin, its internal energy:",
@@ -357,7 +357,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|4#4",
+   "id": "b|sec-2|physics|en|3#4",
    "lessonId": "b|sec-2|physics|en|4",
    "format": "blank",
    "prompt": "When two insulated vessels of the same gas are opened to each other, the gases mix and reach a settled ______.",
@@ -367,7 +367,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|4#5",
+   "id": "b|sec-2|physics|en|3#5",
    "lessonId": "b|sec-2|physics|en|4",
    "format": "mcq",
    "prompt": "For a monatomic ideal gas the internal energy depends on:",
@@ -383,7 +383,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|4#6",
+   "id": "b|sec-2|physics|en|3#6",
    "lessonId": "b|sec-2|physics|en|4",
    "format": "blank",
    "prompt": "A rigid, well-insulated flask is joined to another by a closed ______.",
@@ -393,7 +393,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|4#7",
+   "id": "b|sec-2|physics|en|3#7",
    "lessonId": "b|sec-2|physics|en|4",
    "format": "mcq",
    "prompt": "After mixing in insulated vessels, the settled pressure of the mixture lies:",
@@ -409,7 +409,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|4#8",
+   "id": "b|sec-2|physics|en|3#8",
    "lessonId": "b|sec-2|physics|en|4",
    "format": "blank",
    "prompt": "Because the flasks are insulated, no ______ escapes during the mixing.",
@@ -419,7 +419,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|5#1",
+   "id": "b|sec-2|physics|en|4#1",
    "lessonId": "b|sec-2|physics|en|5",
    "format": "blank",
    "prompt": "The work done by a gas is obtained from the volume a ______ sweeps out.",
@@ -429,7 +429,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|5#2",
+   "id": "b|sec-2|physics|en|4#2",
    "lessonId": "b|sec-2|physics|en|5",
    "format": "mcq",
    "prompt": "When a gas is compressed quickly with no heat crossing its walls, its temperature:",
@@ -445,7 +445,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|5#3",
+   "id": "b|sec-2|physics|en|4#3",
    "lessonId": "b|sec-2|physics|en|5",
    "format": "blank",
    "prompt": "In the energy account for a trapped gas, the change in internal energy equals heat added minus ______ done.",
@@ -455,7 +455,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|5#4",
+   "id": "b|sec-2|physics|en|4#4",
    "lessonId": "b|sec-2|physics|en|5",
    "format": "mcq",
    "prompt": "In a process where the volume is held fixed, which entry of the energy account falls away?",
@@ -471,7 +471,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|5#5",
+   "id": "b|sec-2|physics|en|4#5",
    "lessonId": "b|sec-2|physics|en|5",
    "format": "mcq",
    "prompt": "Pushing the plunger of a capped bicycle pump warms the barrel because:",
@@ -487,7 +487,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|5#6",
+   "id": "b|sec-2|physics|en|4#6",
    "lessonId": "b|sec-2|physics|en|5",
    "format": "blank",
    "prompt": "When a gas is released and expands with no heat crossing its walls, its temperature ______.",
@@ -497,7 +497,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|5#7",
+   "id": "b|sec-2|physics|en|4#7",
    "lessonId": "b|sec-2|physics|en|5",
    "format": "mcq",
    "prompt": "Signs in the energy account must be kept consistent between the gas and:",
@@ -513,7 +513,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|5#8",
+   "id": "b|sec-2|physics|en|4#8",
    "lessonId": "b|sec-2|physics|en|5",
    "format": "blank",
    "prompt": "In the energy account, heat supplied to the gas is written as Q and work done by the gas as ______.",
@@ -523,23 +523,23 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|6#1",
+   "id": "b|sec-2|physics|en|5#1",
    "lessonId": "b|sec-2|physics|en|6",
    "format": "mcq",
    "prompt": "Mayer's relation connects the two molar heat capacities as:",
    "options": [
-    "Cp − Cv = R",
-    "Cp + Cv = R",
-    "Cp × Cv = R",
-    "Cp / Cv = R"
+    "Cp - Cv = R (difference)",
+    "Cp + Cv = R (sum)",
+    "Cp x Cv = R (product)",
+    "Cp / Cv = R (quotient)"
    ],
-   "answer": "Cp − Cv = R",
+   "answer": "Cp - Cv = R (difference)",
    "generated": true,
    "sourcePage": 39,
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|6#2",
+   "id": "b|sec-2|physics|en|5#2",
    "lessonId": "b|sec-2|physics|en|6",
    "format": "blank",
    "prompt": "For a single-atom gas the molar heat capacity at constant volume equals ______ R.",
@@ -549,7 +549,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|6#3",
+   "id": "b|sec-2|physics|en|5#3",
    "lessonId": "b|sec-2|physics|en|6",
    "format": "blank",
    "prompt": "For a single-atom gas the molar heat capacity at constant pressure equals ______ R.",
@@ -559,7 +559,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|6#4",
+   "id": "b|sec-2|physics|en|5#4",
    "lessonId": "b|sec-2|physics|en|6",
    "format": "mcq",
    "prompt": "The two capacities differ by exactly one gas constant because at constant pressure the gas also:",
@@ -575,7 +575,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|6#5",
+   "id": "b|sec-2|physics|en|5#5",
    "lessonId": "b|sec-2|physics|en|6",
    "format": "mcq",
    "prompt": "Before substituting any number you must first read from the problem:",
@@ -591,7 +591,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|6#6",
+   "id": "b|sec-2|physics|en|5#6",
    "lessonId": "b|sec-2|physics|en|6",
    "format": "blank",
    "prompt": "The molar heat capacity tells how much heat warms one mole of gas by one ______.",
@@ -601,7 +601,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|6#7",
+   "id": "b|sec-2|physics|en|5#7",
    "lessonId": "b|sec-2|physics|en|6",
    "format": "mcq",
    "prompt": "Once the molecules are no longer single atoms, the molar heat capacities:",
@@ -617,7 +617,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|6#8",
+   "id": "b|sec-2|physics|en|5#8",
    "lessonId": "b|sec-2|physics|en|6",
    "format": "blank",
    "prompt": "A pressure cooker raises the boiling point because it traps its steam so the ______ climbs.",
@@ -627,7 +627,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|8#1",
+   "id": "b|sec-2|physics|en|6#1",
    "lessonId": "b|sec-2|physics|en|8",
    "format": "blank",
    "prompt": "The unit of electric charge is the ______ (C).",
@@ -637,23 +637,23 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|8#2",
+   "id": "b|sec-2|physics|en|6#2",
    "lessonId": "b|sec-2|physics|en|8",
    "format": "mcq",
    "prompt": "Coulomb's law states that the force between two point charges is:",
    "options": [
-    "F = k|q1||q2|/r^2",
-    "F = k|q1||q2|r^2",
-    "F = k(q1+q2)/r^2",
-    "F = k|q1||q2|/r"
+    "F = k|q1||q2|/r^2 (quotient by r^2)",
+    "F = k|q1||q2|r^2 (product by r^2)",
+    "F = k(q1+q2)/r^2 (sum of charges)",
+    "F = k|q1||q2|/r (quotient by r)"
    ],
-   "answer": "F = k|q1||q2|/r^2",
+   "answer": "F = k|q1||q2|/r^2 (quotient by r^2)",
    "generated": true,
    "sourcePage": 46,
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|8#3",
+   "id": "b|sec-2|physics|en|6#3",
    "lessonId": "b|sec-2|physics|en|8",
    "format": "mcq",
    "prompt": "Like charges:",
@@ -669,7 +669,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|8#4",
+   "id": "b|sec-2|physics|en|6#4",
    "lessonId": "b|sec-2|physics|en|8",
    "format": "mcq",
    "prompt": "Unlike charges:",
@@ -685,7 +685,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|8#5",
+   "id": "b|sec-2|physics|en|6#5",
    "lessonId": "b|sec-2|physics|en|8",
    "format": "blank",
    "prompt": "In Coulomb's law r stands for the ______ between the two charges.",
@@ -695,7 +695,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|8#6",
+   "id": "b|sec-2|physics|en|6#6",
    "lessonId": "b|sec-2|physics|en|8",
    "format": "mcq",
    "prompt": "If the separation between two point charges is doubled, the electrostatic force becomes:",
@@ -711,7 +711,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|8#7",
+   "id": "b|sec-2|physics|en|6#7",
    "lessonId": "b|sec-2|physics|en|8",
    "format": "blank",
    "prompt": "A suspended charged ball is solved by applying Coulomb's law together with the balance of ______.",
@@ -721,7 +721,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|8#8",
+   "id": "b|sec-2|physics|en|6#8",
    "lessonId": "b|sec-2|physics|en|8",
    "format": "mcq",
    "prompt": "A balloon rubbed on hair attracts paper scraps because:",
@@ -737,7 +737,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|9#1",
+   "id": "b|sec-2|physics|en|7#1",
    "lessonId": "b|sec-2|physics|en|9",
    "format": "blank",
    "prompt": "The electric field E is defined as the force per unit ______ charge.",
@@ -747,39 +747,39 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|9#2",
+   "id": "b|sec-2|physics|en|7#2",
    "lessonId": "b|sec-2|physics|en|9",
    "format": "mcq",
    "prompt": "The force on a charge q placed in an electric field E is:",
    "options": [
-    "F = qE",
-    "F = q/E",
-    "F = E/q",
-    "F = qE^2"
+    "F = qE (product q x E)",
+    "F = q/E (quotient q / E)",
+    "F = E/q (quotient E / q)",
+    "F = qE^2 (product with E squared)"
    ],
-   "answer": "F = qE",
+   "answer": "F = qE (product q x E)",
    "generated": true,
    "sourcePage": 53,
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|9#3",
+   "id": "b|sec-2|physics|en|7#3",
    "lessonId": "b|sec-2|physics|en|9",
    "format": "mcq",
    "prompt": "The field of a point charge Q at distance r is:",
    "options": [
-    "E = k|Q|/r^2",
-    "E = k|Q|/r",
-    "E = k|Q|r^2",
-    "E = k/|Q|r^2"
+    "E = k|Q|/r^2 (quotient by r^2)",
+    "E = k|Q|/r (quotient by r)",
+    "E = k|Q|r^2 (product by r^2)",
+    "E = k/|Q|r^2 (quotient by |Q| r^2)"
    ],
-   "answer": "E = k|Q|/r^2",
+   "answer": "E = k|Q|/r^2 (quotient by r^2)",
    "generated": true,
    "sourcePage": 53,
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|9#4",
+   "id": "b|sec-2|physics|en|7#4",
    "lessonId": "b|sec-2|physics|en|9",
    "format": "mcq",
    "prompt": "The field of a positive point charge points:",
@@ -795,7 +795,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|9#5",
+   "id": "b|sec-2|physics|en|7#5",
    "lessonId": "b|sec-2|physics|en|9",
    "format": "mcq",
    "prompt": "The resultant field of several point charges is found by:",
@@ -811,7 +811,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|9#6",
+   "id": "b|sec-2|physics|en|7#6",
    "lessonId": "b|sec-2|physics|en|9",
    "format": "blank",
    "prompt": "The principle used to add the fields of several charges is the ______ principle.",
@@ -821,7 +821,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|9#7",
+   "id": "b|sec-2|physics|en|7#7",
    "lessonId": "b|sec-2|physics|en|9",
    "format": "mcq",
    "prompt": "The field of a negative point charge points:",
@@ -837,7 +837,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|9#8",
+   "id": "b|sec-2|physics|en|7#8",
    "lessonId": "b|sec-2|physics|en|9",
    "format": "blank",
    "prompt": "A child's hair streams outward near a plastic slide because the slide has left her body ______.",
@@ -847,7 +847,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|10#1",
+   "id": "b|sec-2|physics|en|8#1",
    "lessonId": "b|sec-2|physics|en|10",
    "format": "blank",
    "prompt": "The electric potential at a point is the potential energy of a unit positive charge placed there, measured in ______ (V).",
@@ -857,39 +857,39 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|10#2",
+   "id": "b|sec-2|physics|en|8#2",
    "lessonId": "b|sec-2|physics|en|10",
    "format": "mcq",
    "prompt": "The potential energy of a charge q at potential V is:",
    "options": [
-    "U = qV",
-    "U = q/V",
-    "U = V/q",
-    "U = qV^2"
+    "U = qV (product q x V)",
+    "U = q/V (quotient q / V)",
+    "U = V/q (quotient V / q)",
+    "U = qV^2 (product with V squared)"
    ],
-   "answer": "U = qV",
+   "answer": "U = qV (product q x V)",
    "generated": true,
    "sourcePage": 61,
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|10#3",
+   "id": "b|sec-2|physics|en|8#3",
    "lessonId": "b|sec-2|physics|en|10",
    "format": "mcq",
    "prompt": "The work done by the electrostatic force when a charge moves between two points is:",
    "options": [
-    "W = qVA − qVB",
-    "W = qVA + qVB",
-    "W = q(VA − VB)^2",
-    "W = VA − qVB"
+    "W = qVA - qVB (difference)",
+    "W = qVA + qVB (sum)",
+    "W = q(VA - VB)^2 (square of the difference)",
+    "W = VA - qVB (no factor q on the first term)"
    ],
-   "answer": "W = qVA − qVB",
+   "answer": "W = qVA - qVB (difference)",
    "generated": true,
    "sourcePage": 61,
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|10#4",
+   "id": "b|sec-2|physics|en|8#4",
    "lessonId": "b|sec-2|physics|en|10",
    "format": "blank",
    "prompt": "Potential energy is measured in ______ (J).",
@@ -899,7 +899,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|10#5",
+   "id": "b|sec-2|physics|en|8#5",
    "lessonId": "b|sec-2|physics|en|10",
    "format": "mcq",
    "prompt": "A spark jumps to a fingertip at a door handle because the hand is at a:",
@@ -915,7 +915,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|10#6",
+   "id": "b|sec-2|physics|en|8#6",
    "lessonId": "b|sec-2|physics|en|10",
    "format": "blank",
    "prompt": "The unit of electric potential is the volt, equal to one joule per ______.",
@@ -925,7 +925,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|10#7",
+   "id": "b|sec-2|physics|en|8#7",
    "lessonId": "b|sec-2|physics|en|10",
    "format": "mcq",
    "prompt": "Electric potential is a property of:",
@@ -941,7 +941,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|10#8",
+   "id": "b|sec-2|physics|en|8#8",
    "lessonId": "b|sec-2|physics|en|10",
    "format": "blank",
    "prompt": "Scuffing your feet on a carpet does ______ to pile charge onto you.",
@@ -951,23 +951,23 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|11#1",
+   "id": "b|sec-2|physics|en|9#1",
    "lessonId": "b|sec-2|physics|en|11",
    "format": "mcq",
    "prompt": "In a uniform electric field the potential difference is given by:",
    "options": [
-    "V = Ed",
-    "V = E/d",
-    "V = E + d",
-    "V = Ed^2"
+    "V = Ed (product E x d)",
+    "V = E/d (quotient E / d)",
+    "V = E + d (sum)",
+    "V = Ed^2 (product with d squared)"
    ],
-   "answer": "V = Ed",
+   "answer": "V = Ed (product E x d)",
    "generated": true,
    "sourcePage": 68,
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|11#2",
+   "id": "b|sec-2|physics|en|9#2",
    "lessonId": "b|sec-2|physics|en|11",
    "format": "blank",
    "prompt": "The electric field strength equals the magnitude of the ______ of a position–potential graph.",
@@ -977,39 +977,39 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|11#3",
+   "id": "b|sec-2|physics|en|9#3",
    "lessonId": "b|sec-2|physics|en|11",
    "format": "mcq",
    "prompt": "The unit of electric field strength read from an x–V graph is:",
    "options": [
-    "V/m",
-    "V·m",
-    "m/V",
-    "J/m"
+    "V/m (volt per metre)",
+    "V m (volt times metre)",
+    "m/V (metre per volt)",
+    "J/m (joule per metre)"
    ],
-   "answer": "V/m",
+   "answer": "V/m (volt per metre)",
    "generated": true,
    "sourcePage": 68,
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|11#4",
+   "id": "b|sec-2|physics|en|9#4",
    "lessonId": "b|sec-2|physics|en|11",
    "format": "mcq",
    "prompt": "The electrostatic force on a charge placed in a field is:",
    "options": [
-    "F = qE",
-    "F = q/E",
-    "F = E/q",
-    "F = q + E"
+    "F = qE (product q x E)",
+    "F = q/E (quotient q / E)",
+    "F = E/q (quotient E / q)",
+    "F = q + E (sum)"
    ],
-   "answer": "F = qE",
+   "answer": "F = qE (product q x E)",
    "generated": true,
    "sourcePage": 68,
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|11#5",
+   "id": "b|sec-2|physics|en|9#5",
    "lessonId": "b|sec-2|physics|en|11",
    "format": "blank",
    "prompt": "Two large parallel metal plates connected to a battery produce a ______ electric field between them.",
@@ -1019,7 +1019,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|11#6",
+   "id": "b|sec-2|physics|en|9#6",
    "lessonId": "b|sec-2|physics|en|11",
    "format": "mcq",
    "prompt": "A positively charged bead released between the plates drifts toward:",
@@ -1035,7 +1035,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|11#7",
+   "id": "b|sec-2|physics|en|9#7",
    "lessonId": "b|sec-2|physics|en|11",
    "format": "blank",
    "prompt": "In V = Ed the distance d is measured between the two ______.",
@@ -1045,7 +1045,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|11#8",
+   "id": "b|sec-2|physics|en|9#8",
    "lessonId": "b|sec-2|physics|en|11",
    "format": "mcq",
    "prompt": "If the distance between two points in a uniform field increases while E stays the same, the potential difference:",
@@ -1061,7 +1061,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|12#1",
+   "id": "b|sec-2|physics|en|10#1",
    "lessonId": "b|sec-2|physics|en|12",
    "format": "blank",
    "prompt": "In an electric field the potential energy of a charge is U = ______.",
@@ -1071,7 +1071,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|12#2",
+   "id": "b|sec-2|physics|en|10#2",
    "lessonId": "b|sec-2|physics|en|12",
    "format": "mcq",
    "prompt": "For a charge acted on by the electrostatic force alone, conservation of mechanical energy is written:",
@@ -1087,7 +1087,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|12#3",
+   "id": "b|sec-2|physics|en|10#3",
    "lessonId": "b|sec-2|physics|en|12",
    "format": "mcq",
    "prompt": "A positive ion drifting toward a region of lower potential:",
@@ -1103,7 +1103,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|12#4",
+   "id": "b|sec-2|physics|en|10#4",
    "lessonId": "b|sec-2|physics|en|12",
    "format": "blank",
    "prompt": "When applying energy conservation to a charge you must keep the signs of q and ______.",
@@ -1113,7 +1113,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|12#5",
+   "id": "b|sec-2|physics|en|10#5",
    "lessonId": "b|sec-2|physics|en|12",
    "format": "mcq",
    "prompt": "The speed of a charged particle at one point can be found from its speed at another point and:",
@@ -1129,7 +1129,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|12#6",
+   "id": "b|sec-2|physics|en|10#6",
    "lessonId": "b|sec-2|physics|en|12",
    "format": "blank",
    "prompt": "The kinetic energy of a moving particle is written ______ mv^2.",
@@ -1139,7 +1139,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|12#7",
+   "id": "b|sec-2|physics|en|10#7",
    "lessonId": "b|sec-2|physics|en|12",
    "format": "mcq",
    "prompt": "The electrostatic force alone can change a particle's:",
@@ -1155,7 +1155,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|12#8",
+   "id": "b|sec-2|physics|en|10#8",
    "lessonId": "b|sec-2|physics|en|12",
    "format": "blank",
    "prompt": "A particle pushed only by the electrostatic force moves from high potential to lower potential if its charge is ______.",
@@ -1165,23 +1165,23 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|13#1",
+   "id": "b|sec-2|physics|en|11#1",
    "lessonId": "b|sec-2|physics|en|13",
    "format": "mcq",
    "prompt": "The charge stored by a capacitor is related to the potential difference by:",
    "options": [
-    "Q = CV",
-    "Q = C/V",
-    "Q = V/C",
-    "Q = CV^2"
+    "Q = CV (product C x V)",
+    "Q = C/V (quotient C / V)",
+    "Q = V/C (quotient V / C)",
+    "Q = CV^2 (product with V squared)"
    ],
-   "answer": "Q = CV",
+   "answer": "Q = CV (product C x V)",
    "generated": true,
    "sourcePage": 80,
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|13#2",
+   "id": "b|sec-2|physics|en|11#2",
    "lessonId": "b|sec-2|physics|en|13",
    "format": "blank",
    "prompt": "Capacitance is measured in ______ (F).",
@@ -1191,23 +1191,23 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|13#3",
+   "id": "b|sec-2|physics|en|11#3",
    "lessonId": "b|sec-2|physics|en|13",
    "format": "mcq",
    "prompt": "One microfarad equals:",
    "options": [
-    "10^-6 F",
-    "10^-3 F",
-    "10^-9 F",
-    "10^6 F"
+    "10^-6 F (micro)",
+    "10^-3 F (milli)",
+    "10^-9 F (nano)",
+    "10^6 F (mega)"
    ],
-   "answer": "10^-6 F",
+   "answer": "10^-6 F (micro)",
    "generated": true,
    "sourcePage": 80,
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|13#4",
+   "id": "b|sec-2|physics|en|11#4",
    "lessonId": "b|sec-2|physics|en|13",
    "format": "mcq",
    "prompt": "One picofarad equals:",
@@ -1223,7 +1223,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|13#5",
+   "id": "b|sec-2|physics|en|11#5",
    "lessonId": "b|sec-2|physics|en|13",
    "format": "blank",
    "prompt": "A defibrillator charges a capacitor up to a high ______ before firing.",
@@ -1233,7 +1233,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|13#6",
+   "id": "b|sec-2|physics|en|11#6",
    "lessonId": "b|sec-2|physics|en|13",
    "format": "mcq",
    "prompt": "If the battery stays connected while the plate spacing is halved, the potential difference:",
@@ -1249,7 +1249,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|13#7",
+   "id": "b|sec-2|physics|en|11#7",
    "lessonId": "b|sec-2|physics|en|13",
    "format": "mcq",
    "prompt": "If the battery is disconnected before the plate spacing is changed, the stored charge:",
@@ -1265,7 +1265,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|13#8",
+   "id": "b|sec-2|physics|en|11#8",
    "lessonId": "b|sec-2|physics|en|13",
    "format": "blank",
    "prompt": "The mechanism that temporarily stores electricity and releases it as a current is the ______.",
@@ -1275,7 +1275,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|15#1",
+   "id": "b|sec-2|physics|en|12#1",
    "lessonId": "b|sec-2|physics|en|15",
    "format": "mcq",
    "prompt": "An ammeter is connected:",
@@ -1291,7 +1291,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|15#2",
+   "id": "b|sec-2|physics|en|12#2",
    "lessonId": "b|sec-2|physics|en|15",
    "format": "mcq",
    "prompt": "A voltmeter is connected:",
@@ -1307,7 +1307,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|15#3",
+   "id": "b|sec-2|physics|en|12#3",
    "lessonId": "b|sec-2|physics|en|15",
    "format": "mcq",
    "prompt": "An ammeter needs an internal resistance that is:",
@@ -1323,7 +1323,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|15#4",
+   "id": "b|sec-2|physics|en|12#4",
    "lessonId": "b|sec-2|physics|en|15",
    "format": "mcq",
    "prompt": "A voltmeter needs an internal resistance that is:",
@@ -1339,7 +1339,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|15#5",
+   "id": "b|sec-2|physics|en|12#5",
    "lessonId": "b|sec-2|physics|en|15",
    "format": "blank",
    "prompt": "To extend a galvanometer's range as an ammeter a ______ is connected in parallel.",
@@ -1349,7 +1349,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|15#6",
+   "id": "b|sec-2|physics|en|12#6",
    "lessonId": "b|sec-2|physics|en|15",
    "format": "blank",
    "prompt": "To extend a galvanometer's range as a voltmeter a ______ is connected in series.",
@@ -1359,7 +1359,39 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|15#7",
+   "id": "b|sec-2|physics|en|12#7",
+   "lessonId": "b|sec-2|physics|en|15",
+   "format": "mcq",
+   "prompt": "The shunt resistance is found from the condition of equal ______ and Ohm's law.",
+   "options": [
+    "voltage",
+    "current",
+    "charge",
+    "power"
+   ],
+   "answer": "voltage",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|physics|en|12#8",
+   "lessonId": "b|sec-2|physics|en|15",
+   "format": "mcq",
+   "prompt": "The multiplier resistance is found from the condition of equal ______ and Ohm's law.",
+   "options": [
+    "current",
+    "voltage",
+    "charge",
+    "power"
+   ],
+   "answer": "current",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|physics|en|12#9",
    "lessonId": "b|sec-2|physics|en|15",
    "format": "mcq",
    "prompt": "The shunt resistance is found from the equal-______ condition and Ohm's law.",
@@ -1375,7 +1407,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|15#8",
+   "id": "b|sec-2|physics|en|12#10",
    "lessonId": "b|sec-2|physics|en|15",
    "format": "mcq",
    "prompt": "The multiplier resistance is found from the equal-______ condition and Ohm's law.",
@@ -1391,7 +1423,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|16#1",
+   "id": "b|sec-2|physics|en|13#1",
    "lessonId": "b|sec-2|physics|en|16",
    "format": "mcq",
    "prompt": "Kirchhoff's first law is applied to:",
@@ -1407,7 +1439,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|16#2",
+   "id": "b|sec-2|physics|en|13#2",
    "lessonId": "b|sec-2|physics|en|16",
    "format": "mcq",
    "prompt": "Kirchhoff's second law is applied to:",
@@ -1423,7 +1455,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|16#3",
+   "id": "b|sec-2|physics|en|13#3",
    "lessonId": "b|sec-2|physics|en|16",
    "format": "blank",
    "prompt": "Kirchhoff's first law gives the ______ equation for any meeting point of branches.",
@@ -1433,7 +1465,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|16#4",
+   "id": "b|sec-2|physics|en|13#4",
    "lessonId": "b|sec-2|physics|en|16",
    "format": "blank",
    "prompt": "Kirchhoff's second law gives the ______ equation for any closed path.",
@@ -1443,7 +1475,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|16#5",
+   "id": "b|sec-2|physics|en|13#5",
    "lessonId": "b|sec-2|physics|en|16",
    "format": "mcq",
    "prompt": "A negative answer for a branch current means:",
@@ -1459,7 +1491,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|16#6",
+   "id": "b|sec-2|physics|en|13#6",
    "lessonId": "b|sec-2|physics|en|16",
    "format": "mcq",
    "prompt": "Passing through a resistor in the direction of the current gives a:",
@@ -1475,7 +1507,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|16#7",
+   "id": "b|sec-2|physics|en|13#7",
    "lessonId": "b|sec-2|physics|en|16",
    "format": "mcq",
    "prompt": "Passing through a source from its negative to its positive terminal gives a:",
@@ -1491,7 +1523,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|16#8",
+   "id": "b|sec-2|physics|en|13#8",
    "lessonId": "b|sec-2|physics|en|16",
    "format": "blank",
    "prompt": "Kirchhoff's laws are used to solve for every branch ______ in a circuit.",
@@ -1501,7 +1533,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|18#1",
+   "id": "b|sec-2|physics|en|14#1",
    "lessonId": "b|sec-2|physics|en|18",
    "format": "mcq",
    "prompt": "The magnetic field strength at distance r from a long straight current is:",
@@ -1517,7 +1549,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|18#2",
+   "id": "b|sec-2|physics|en|14#2",
    "lessonId": "b|sec-2|physics|en|18",
    "format": "mcq",
    "prompt": "The magnetic field strength at the centre of a circular current of radius r is:",
@@ -1533,23 +1565,23 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|18#3",
+   "id": "b|sec-2|physics|en|14#3",
    "lessonId": "b|sec-2|physics|en|18",
    "format": "mcq",
    "prompt": "Inside a solenoid the magnetic field strength is:",
    "options": [
-    "H = nI",
-    "H = I/(2πr)",
-    "H = I/(2r)",
-    "H = n/I"
+    "H = nI (product n x I)",
+    "H = I/(2 pi r) (long straight wire)",
+    "H = I/(2r) (quotient I / 2r)",
+    "H = n/I (quotient n / I)"
    ],
-   "answer": "H = nI",
+   "answer": "H = nI (product n x I)",
    "generated": true,
    "sourcePage": 103,
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|18#4",
+   "id": "b|sec-2|physics|en|14#4",
    "lessonId": "b|sec-2|physics|en|18",
    "format": "blank",
    "prompt": "The unit of magnetic field strength H is the ampere per ______ (A/m).",
@@ -1559,7 +1591,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|18#5",
+   "id": "b|sec-2|physics|en|14#5",
    "lessonId": "b|sec-2|physics|en|18",
    "format": "mcq",
    "prompt": "For a coil of N turns the field at the centre is found by multiplying the single-turn value by:",
@@ -1575,7 +1607,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|18#6",
+   "id": "b|sec-2|physics|en|14#6",
    "lessonId": "b|sec-2|physics|en|18",
    "format": "blank",
    "prompt": "In H = nI the symbol n stands for the turns per ______.",
@@ -1585,7 +1617,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|18#7",
+   "id": "b|sec-2|physics|en|14#7",
    "lessonId": "b|sec-2|physics|en|18",
    "format": "mcq",
    "prompt": "A compass needle near a current-carrying wire deflects because:",
@@ -1601,7 +1633,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|18#8",
+   "id": "b|sec-2|physics|en|14#8",
    "lessonId": "b|sec-2|physics|en|18",
    "format": "blank",
    "prompt": "The magnetic field strength is measured in amperes per metre, written ______.",
@@ -1611,39 +1643,39 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|19#1",
+   "id": "b|sec-2|physics|en|15#1",
    "lessonId": "b|sec-2|physics|en|19",
    "format": "mcq",
    "prompt": "The force on a current perpendicular to a magnetic field is:",
    "options": [
-    "FB = μIHL",
-    "FB = IHL/μ",
-    "FB = μIH/L",
-    "FB = μHL/I"
+    "FB = mu IHL (product of all four)",
+    "FB = IHL/mu (quotient by mu)",
+    "FB = mu IH/L (quotient by L)",
+    "FB = mu HL/I (quotient by I)"
    ],
-   "answer": "FB = μIHL",
+   "answer": "FB = mu IHL (product of all four)",
    "generated": true,
    "sourcePage": 109,
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|19#2",
+   "id": "b|sec-2|physics|en|15#2",
    "lessonId": "b|sec-2|physics|en|19",
    "format": "mcq",
    "prompt": "The magnetic flux density is related to field strength by:",
    "options": [
-    "B = μH",
-    "B = H/μ",
-    "B = μ/H",
-    "B = μH^2"
+    "B = mu H (product mu x H)",
+    "B = H/mu (quotient H / mu)",
+    "B = mu/H (quotient mu / H)",
+    "B = mu H^2 (product with H squared)"
    ],
-   "answer": "B = μH",
+   "answer": "B = mu H (product mu x H)",
    "generated": true,
    "sourcePage": 109,
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|19#3",
+   "id": "b|sec-2|physics|en|15#3",
    "lessonId": "b|sec-2|physics|en|19",
    "format": "mcq",
    "prompt": "When the current meets the field at an angle θ the force is:",
@@ -1659,7 +1691,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|19#4",
+   "id": "b|sec-2|physics|en|15#4",
    "lessonId": "b|sec-2|physics|en|19",
    "format": "blank",
    "prompt": "The unit of magnetic flux density B is the ______ (T).",
@@ -1669,7 +1701,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|19#5",
+   "id": "b|sec-2|physics|en|15#5",
    "lessonId": "b|sec-2|physics|en|19",
    "format": "blank",
    "prompt": "The direction of the force on a current in a magnetic field is found with Fleming's ______-hand rule.",
@@ -1679,7 +1711,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|19#6",
+   "id": "b|sec-2|physics|en|15#6",
    "lessonId": "b|sec-2|physics|en|19",
    "format": "mcq",
    "prompt": "The magnetic permeability μ is measured in:",
@@ -1695,7 +1727,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|19#7",
+   "id": "b|sec-2|physics|en|15#7",
    "lessonId": "b|sec-2|physics|en|19",
    "format": "mcq",
    "prompt": "If the current is parallel to the magnetic field, the force on it is:",
@@ -1711,7 +1743,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|19#8",
+   "id": "b|sec-2|physics|en|15#8",
    "lessonId": "b|sec-2|physics|en|19",
    "format": "blank",
    "prompt": "In FB = IBL the length L is the length of the ______ inside the field.",
@@ -1721,23 +1753,23 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|20#1",
+   "id": "b|sec-2|physics|en|16#1",
    "lessonId": "b|sec-2|physics|en|20",
    "format": "mcq",
    "prompt": "The magnitude of the Lorentz force on a charge moving perpendicular to a field is:",
    "options": [
-    "f = qvB",
-    "f = qv/B",
-    "f = qB/v",
-    "f = qvB^2"
+    "f = qvB (product of all three)",
+    "f = qv/B (quotient by B)",
+    "f = qB/v (quotient by v)",
+    "f = qvB^2 (product with B squared)"
    ],
-   "answer": "f = qvB",
+   "answer": "f = qvB (product of all three)",
    "generated": true,
    "sourcePage": 116,
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|20#2",
+   "id": "b|sec-2|physics|en|16#2",
    "lessonId": "b|sec-2|physics|en|20",
    "format": "mcq",
    "prompt": "Setting the Lorentz force equal to the centripetal force gives the radius:",
@@ -1753,7 +1785,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|20#3",
+   "id": "b|sec-2|physics|en|16#3",
    "lessonId": "b|sec-2|physics|en|20",
    "format": "mcq",
    "prompt": "The period of the circular path of a charged particle in a magnetic field is:",
@@ -1769,7 +1801,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|20#4",
+   "id": "b|sec-2|physics|en|16#4",
    "lessonId": "b|sec-2|physics|en|20",
    "format": "blank",
    "prompt": "For a negative charge the equivalent current is taken ______ to the motion.",
@@ -1779,7 +1811,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|20#5",
+   "id": "b|sec-2|physics|en|16#5",
    "lessonId": "b|sec-2|physics|en|20",
    "format": "mcq",
    "prompt": "A charged particle moving perpendicular to a uniform magnetic field follows:",
@@ -1795,7 +1827,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|20#6",
+   "id": "b|sec-2|physics|en|16#6",
    "lessonId": "b|sec-2|physics|en|20",
    "format": "blank",
    "prompt": "The direction of the Lorentz force is found with Fleming's ______-hand rule.",
@@ -1805,7 +1837,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|20#7",
+   "id": "b|sec-2|physics|en|16#7",
    "lessonId": "b|sec-2|physics|en|20",
    "format": "mcq",
    "prompt": "For a positive charge the equivalent current is taken:",
@@ -1821,7 +1853,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|20#8",
+   "id": "b|sec-2|physics|en|16#8",
    "lessonId": "b|sec-2|physics|en|20",
    "format": "blank",
    "prompt": "The Lorentz force on a charge moving perpendicular to a field is f = ______.",
@@ -1831,7 +1863,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|21#1",
+   "id": "b|sec-2|physics|en|17#1",
    "lessonId": "b|sec-2|physics|en|21",
    "format": "blank",
    "prompt": "Magnetic flux is defined as ΦB = ______, the flux density times the perpendicular area.",
@@ -1841,7 +1873,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|21#2",
+   "id": "b|sec-2|physics|en|17#2",
    "lessonId": "b|sec-2|physics|en|21",
    "format": "mcq",
    "prompt": "The unit of magnetic flux is the:",
@@ -1857,7 +1889,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|21#3",
+   "id": "b|sec-2|physics|en|17#3",
    "lessonId": "b|sec-2|physics|en|21",
    "format": "mcq",
    "prompt": "Faraday's law of induction states that the induced emf is:",
@@ -1873,7 +1905,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|21#4",
+   "id": "b|sec-2|physics|en|17#4",
    "lessonId": "b|sec-2|physics|en|21",
    "format": "mcq",
    "prompt": "Lenz's law says the induced current flows so that its magnetic flux:",
@@ -1889,7 +1921,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|21#5",
+   "id": "b|sec-2|physics|en|17#5",
    "lessonId": "b|sec-2|physics|en|21",
    "format": "blank",
    "prompt": "A current flows in a coil when a magnet is moved near it even with no ______ connected.",
@@ -1899,7 +1931,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|21#6",
+   "id": "b|sec-2|physics|en|17#6",
    "lessonId": "b|sec-2|physics|en|21",
    "format": "mcq",
    "prompt": "In ε = −N ΔΦB/Δt the symbol N stands for:",
@@ -1915,7 +1947,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|21#7",
+   "id": "b|sec-2|physics|en|17#7",
    "lessonId": "b|sec-2|physics|en|21",
    "format": "blank",
    "prompt": "Magnetic flux is measured in ______.",
@@ -1925,7 +1957,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|21#8",
+   "id": "b|sec-2|physics|en|17#8",
    "lessonId": "b|sec-2|physics|en|21",
    "format": "mcq",
    "prompt": "The induced emf grows when the flux changes:",
@@ -1941,7 +1973,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|22#1",
+   "id": "b|sec-2|physics|en|18#1",
    "lessonId": "b|sec-2|physics|en|22",
    "format": "mcq",
    "prompt": "A coil opposes any attempt to change the current through it by producing:",
@@ -1957,7 +1989,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|22#2",
+   "id": "b|sec-2|physics|en|18#2",
    "lessonId": "b|sec-2|physics|en|22",
    "format": "blank",
    "prompt": "The emf produced by a coil against a change in its own current is called the back ______.",
@@ -1967,7 +1999,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|22#3",
+   "id": "b|sec-2|physics|en|18#3",
    "lessonId": "b|sec-2|physics|en|22",
    "format": "mcq",
    "prompt": "At the instant the switch is closed, the current in a coil:",
@@ -1983,7 +2015,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|22#4",
+   "id": "b|sec-2|physics|en|18#4",
    "lessonId": "b|sec-2|physics|en|22",
    "format": "mcq",
    "prompt": "Long after the switch is closed, the current in the coil:",
@@ -1999,7 +2031,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|22#5",
+   "id": "b|sec-2|physics|en|18#5",
    "lessonId": "b|sec-2|physics|en|22",
    "format": "blank",
    "prompt": "A current-carrying coil stores ______, which is released when the circuit is broken.",
@@ -2009,7 +2041,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|22#6",
+   "id": "b|sec-2|physics|en|18#6",
    "lessonId": "b|sec-2|physics|en|22",
    "format": "mcq",
    "prompt": "The size of the back emf depends on:",
@@ -2025,7 +2057,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|22#7",
+   "id": "b|sec-2|physics|en|18#7",
    "lessonId": "b|sec-2|physics|en|22",
    "format": "blank",
    "prompt": "When a fan is switched off at the wall, the coil's stored energy appears as a spark because the current cannot stop ______.",
@@ -2035,7 +2067,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|22#8",
+   "id": "b|sec-2|physics|en|18#8",
    "lessonId": "b|sec-2|physics|en|22",
    "format": "mcq",
    "prompt": "The two easy instants for reading a switching problem are:",
@@ -2051,7 +2083,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|24#1",
+   "id": "b|sec-2|physics|en|19#1",
    "lessonId": "b|sec-2|physics|en|24",
    "format": "mcq",
    "prompt": "The energy of one packet of light is found from its:",
@@ -2067,7 +2099,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|24#2",
+   "id": "b|sec-2|physics|en|19#2",
    "lessonId": "b|sec-2|physics|en|24",
    "format": "blank",
    "prompt": "One packet of light is called a ______.",
@@ -2077,7 +2109,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|24#3",
+   "id": "b|sec-2|physics|en|19#3",
    "lessonId": "b|sec-2|physics|en|24",
    "format": "mcq",
    "prompt": "Making the lamp brighter rather than bluer changes:",
@@ -2093,7 +2125,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|24#4",
+   "id": "b|sec-2|physics|en|19#4",
    "lessonId": "b|sec-2|physics|en|24",
    "format": "mcq",
    "prompt": "Two constants are measured off one experimental line: a universal one from its gradient and a metal-specific one from:",
@@ -2109,7 +2141,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|24#5",
+   "id": "b|sec-2|physics|en|19#5",
    "lessonId": "b|sec-2|physics|en|24",
    "format": "blank",
    "prompt": "The universal constant obtained from the gradient of the experimental line is ______ constant.",
@@ -2119,7 +2151,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|24#6",
+   "id": "b|sec-2|physics|en|19#6",
    "lessonId": "b|sec-2|physics|en|24",
    "format": "blank",
    "prompt": "The metal-specific constant obtained from where the line cuts the axis is the work ______.",
@@ -2129,7 +2161,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|24#7",
+   "id": "b|sec-2|physics|en|19#7",
    "lessonId": "b|sec-2|physics|en|24",
    "format": "mcq",
    "prompt": "Light is treated in this lesson as:",
@@ -2145,7 +2177,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|24#8",
+   "id": "b|sec-2|physics|en|19#8",
    "lessonId": "b|sec-2|physics|en|24",
    "format": "mcq",
    "prompt": "If the frequency of the light is below a metal's threshold, the metal emits:",
@@ -2161,7 +2193,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|25#1",
+   "id": "b|sec-2|physics|en|20#1",
    "lessonId": "b|sec-2|physics|en|25",
    "format": "mcq",
    "prompt": "The two parts of an X-ray spectrum are:",
@@ -2177,7 +2209,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|25#2",
+   "id": "b|sec-2|physics|en|20#2",
    "lessonId": "b|sec-2|physics|en|25",
    "format": "mcq",
    "prompt": "Changing the tube voltage moves:",
@@ -2193,7 +2225,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|25#3",
+   "id": "b|sec-2|physics|en|20#3",
    "lessonId": "b|sec-2|physics|en|25",
    "format": "mcq",
    "prompt": "Changing the target metal moves:",
@@ -2209,7 +2241,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|25#4",
+   "id": "b|sec-2|physics|en|20#4",
    "lessonId": "b|sec-2|physics|en|25",
    "format": "blank",
    "prompt": "The short-wavelength cut-off of a tube is set by its accelerating ______.",
@@ -2219,7 +2251,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|25#5",
+   "id": "b|sec-2|physics|en|20#5",
    "lessonId": "b|sec-2|physics|en|25",
    "format": "mcq",
    "prompt": "The momentum of an X-ray photon is obtained from its:",
@@ -2235,7 +2267,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|25#6",
+   "id": "b|sec-2|physics|en|20#6",
    "lessonId": "b|sec-2|physics|en|25",
    "format": "blank",
    "prompt": "Energy is converted between joules and ______ volts.",
@@ -2245,7 +2277,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|25#7",
+   "id": "b|sec-2|physics|en|20#7",
    "lessonId": "b|sec-2|physics|en|25",
    "format": "mcq",
    "prompt": "An airport bag scanner uses X-rays because they:",
@@ -2261,7 +2293,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|25#8",
+   "id": "b|sec-2|physics|en|20#8",
    "lessonId": "b|sec-2|physics|en|25",
    "format": "blank",
    "prompt": "The sharp lines in an X-ray spectrum come from the ______ metal.",
@@ -2271,7 +2303,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|26#1",
+   "id": "b|sec-2|physics|en|21#1",
    "lessonId": "b|sec-2|physics|en|26",
    "format": "mcq",
    "prompt": "The wave associated with a moving particle is called:",
@@ -2287,7 +2319,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|26#2",
+   "id": "b|sec-2|physics|en|21#2",
    "lessonId": "b|sec-2|physics|en|26",
    "format": "mcq",
    "prompt": "The wavelength of a particle is obtained from its:",
@@ -2303,7 +2335,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|26#3",
+   "id": "b|sec-2|physics|en|21#3",
    "lessonId": "b|sec-2|physics|en|26",
    "format": "blank",
    "prompt": "The matter wave of an electron is named after de ______.",
@@ -2313,7 +2345,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|26#4",
+   "id": "b|sec-2|physics|en|21#4",
    "lessonId": "b|sec-2|physics|en|26",
    "format": "mcq",
    "prompt": "The electron microscope resolves detail no light microscope can reach because its wavelength is:",
@@ -2329,7 +2361,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|26#5",
+   "id": "b|sec-2|physics|en|21#5",
    "lessonId": "b|sec-2|physics|en|26",
    "format": "mcq",
    "prompt": "A beam of fast electrons through thin graphite lands on a screen forming:",
@@ -2345,7 +2377,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|26#6",
+   "id": "b|sec-2|physics|en|21#6",
    "lessonId": "b|sec-2|physics|en|26",
    "format": "blank",
    "prompt": "Whether a particle's wavelength is measurable is judged against the size of an ______.",
@@ -2355,7 +2387,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|26#7",
+   "id": "b|sec-2|physics|en|21#7",
    "lessonId": "b|sec-2|physics|en|26",
    "format": "mcq",
    "prompt": "A particle with larger mass and the same speed has a wavelength that is:",
@@ -2371,7 +2403,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|physics|en|26#8",
+   "id": "b|sec-2|physics|en|21#8",
    "lessonId": "b|sec-2|physics|en|26",
    "format": "blank",
    "prompt": "Just as light behaves as both a particle and a wave, an electron can behave as a ______.",
@@ -2382,11 +2414,6 @@
   }
  ],
  "perLesson": [
-  {
-   "lessonId": "b|sec-2|physics|en|0",
-   "title": "Chapter 1: Gases and Heat (Unit 1)",
-   "count": 0
-  },
   {
    "lessonId": "b|sec-2|physics|en|1",
    "title": "1-1 Boyle-Charles's Law",
@@ -2416,11 +2443,6 @@
    "lessonId": "b|sec-2|physics|en|6",
    "title": "1-6 Molar Heat Capacity",
    "count": 8
-  },
-  {
-   "lessonId": "b|sec-2|physics|en|7",
-   "title": "Chapter 2: Static Electricity (Unit 2)",
-   "count": 0
   },
   {
    "lessonId": "b|sec-2|physics|en|8",
@@ -2453,24 +2475,14 @@
    "count": 8
   },
   {
-   "lessonId": "b|sec-2|physics|en|14",
-   "title": "Chapter 3: Electric Current and Circuits (Unit 3)",
-   "count": 0
-  },
-  {
    "lessonId": "b|sec-2|physics|en|15",
    "title": "3-1 Ammeter and Voltmeter",
-   "count": 8
+   "count": 10
   },
   {
    "lessonId": "b|sec-2|physics|en|16",
    "title": "3-2 Kirchhoff's Laws",
    "count": 8
-  },
-  {
-   "lessonId": "b|sec-2|physics|en|17",
-   "title": "Chapter 4: Magnetism and Electromagnetic Induction (Unit 4)",
-   "count": 0
   },
   {
    "lessonId": "b|sec-2|physics|en|18",
@@ -2498,11 +2510,6 @@
    "count": 8
   },
   {
-   "lessonId": "b|sec-2|physics|en|23",
-   "title": "Chapter 5: The Quantum Nature of Light and Matter (Unit 5)",
-   "count": 0
-  },
-  {
    "lessonId": "b|sec-2|physics|en|24",
    "title": "5-1 Particle Nature of Light",
    "count": 8
@@ -2519,12 +2526,6 @@
   }
  ],
  "lessons": [
-  {
-   "lessonId": "b|sec-2|physics|en|0",
-   "title": "Chapter 1: Gases and Heat (Unit 1)",
-   "printedPage": 6,
-   "pageTo": 7
-  },
   {
    "lessonId": "b|sec-2|physics|en|1",
    "title": "1-1 Boyle-Charles's Law",
@@ -2560,12 +2561,6 @@
    "title": "1-6 Molar Heat Capacity",
    "printedPage": 39,
    "pageTo": 45
-  },
-  {
-   "lessonId": "b|sec-2|physics|en|7",
-   "title": "Chapter 2: Static Electricity (Unit 2)",
-   "printedPage": 46,
-   "pageTo": 46
   },
   {
    "lessonId": "b|sec-2|physics|en|8",
@@ -2604,12 +2599,6 @@
    "pageTo": 87
   },
   {
-   "lessonId": "b|sec-2|physics|en|14",
-   "title": "Chapter 3: Electric Current and Circuits (Unit 3)",
-   "printedPage": 88,
-   "pageTo": 88
-  },
-  {
    "lessonId": "b|sec-2|physics|en|15",
    "title": "3-1 Ammeter and Voltmeter",
    "printedPage": 88,
@@ -2620,12 +2609,6 @@
    "title": "3-2 Kirchhoff's Laws",
    "printedPage": 95,
    "pageTo": 102
-  },
-  {
-   "lessonId": "b|sec-2|physics|en|17",
-   "title": "Chapter 4: Magnetism and Electromagnetic Induction (Unit 4)",
-   "printedPage": 103,
-   "pageTo": 103
   },
   {
    "lessonId": "b|sec-2|physics|en|18",
@@ -2656,12 +2639,6 @@
    "title": "4-5 Self-Induction",
    "printedPage": 130,
    "pageTo": 137
-  },
-  {
-   "lessonId": "b|sec-2|physics|en|23",
-   "title": "Chapter 5: The Quantum Nature of Light and Matter (Unit 5)",
-   "printedPage": 138,
-   "pageTo": 138
   },
   {
    "lessonId": "b|sec-2|physics|en|24",

@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { ChevronDown, Trash2, Sparkles, Undo2 } from 'lucide-react';
 import { allBanks } from '../../data/questions';
-import { isAutoMarkable, validateBank } from '../../lib/questions';
+import { isAutoMarkable, isPrintedQuestion, validateBank } from '../../lib/questions';
 import { hideQuestions, unhideQuestion } from '../../lib/questionOverrides';
 import { dirProps } from '../../lib/bidi';
 
@@ -35,7 +35,11 @@ export const QuestionsReview: React.FC<Props> = ({ isArabic, hidden }) => {
     <div className="space-y-4">
       {banks.map(bank => {
         const problems = validateBank(bank);
-        const lessons = bank.perLesson.filter(l => l.count > 0);
+        // الدرس اللي فيه أسئلة مقالية بس مش درس فاضي: لازم يظهر للمراجعة برضه،
+        // وperLesson.count بيعدّ الأسئلة اللي بتتصحح آليًا بس.
+        const lessons = bank.perLesson.filter(
+          l => bank.questions.some(q => q.lessonId === l.lessonId)
+        );
         return (
           <div key={bank.bookKey} className="rounded-2xl border border-line bg-surface-raised p-4">
             <div className="flex items-center gap-2 flex-wrap">
@@ -56,6 +60,8 @@ export const QuestionsReview: React.FC<Props> = ({ isArabic, hidden }) => {
               {lessons.map(lesson => {
                 const qs = bank.questions.filter(q => q.lessonId === lesson.lessonId);
                 const visible = qs.filter(q => !hidden.has(q.id));
+                // التدريب الإضافي (المؤلَّف) بيتحذف لوحده من غير ما يمس أسئلة الكتاب
+                const authoredIds = visible.filter(q => !isPrintedQuestion(q)).map(q => q.id);
                 const isOpen = openLesson === lesson.lessonId;
                 return (
                   <li key={lesson.lessonId} className="py-2">
@@ -93,16 +99,36 @@ export const QuestionsReview: React.FC<Props> = ({ isArabic, hidden }) => {
                           {isArabic ? 'حذف أسئلة الدرس' : 'Delete lesson questions'}
                         </button>
                       )}
+                      {authoredIds.length > 0 && confirming !== lesson.lessonId && (
+                        <button
+                          onClick={() => void deleteLesson(bank.bookKey, lesson.lessonId, authoredIds)}
+                          className="min-h-[44px] px-3 rounded-xl border border-amber-300 bg-amber-50 text-[11px] font-bold text-amber-900 inline-flex items-center gap-1"
+                        >
+                          <Trash2 className="w-3.5 h-3.5" aria-hidden="true" />
+                          {isArabic ? `حذف التدريب الإضافي (${authoredIds.length})` : `Delete extra practice (${authoredIds.length})`}
+                        </button>
+                      )}
                     </div>
 
                     {isOpen && (
                       <ul className="mt-2 space-y-2 ps-6">
                         {qs.map(q => (
                           <li key={q.id} className={`text-[11px] rounded-lg border p-2 ${hidden.has(q.id) ? 'border-line bg-surface text-slate-400 line-through' : 'border-line bg-surface text-slate-700'}`}>
-                            <p className="leading-relaxed" {...dirProps(q.prompt)}>{q.prompt}</p>
+                            {q.image && (
+                              <img src={q.image} alt="" loading="lazy" className="mb-1 max-h-40 w-auto rounded border border-line bg-white" />
+                            )}
+                            <p className="leading-relaxed" {...dirProps(q.prompt)}>
+                              <span className={`me-1 inline-block rounded-full border px-1.5 py-0.5 text-[10px] font-bold ${isPrintedQuestion(q) ? 'border-emerald-200 bg-emerald-50 text-emerald-800' : 'border-amber-200 bg-amber-50 text-amber-900'}`}>
+                                {isPrintedQuestion(q) ? (isArabic ? 'أسئلة الكتاب' : 'book') : (isArabic ? 'تدريب إضافي' : 'extra')}
+                              </span>
+                              {q.prompt}
+                            </p>
                             <p className="mt-1 text-slate-500">
                               {isArabic ? 'الإجابة: ' : 'Answer: '}
                               <span className="font-bold text-slate-700" {...dirProps(q.answer)}>{q.answer}</span>
+                              {q.answerNote && (
+                                <span className="block text-[10px] text-amber-700 mt-0.5" {...dirProps(q.answerNote)}>{q.answerNote}</span>
+                              )}
                               {' · '}
                               {isAutoMarkable(q) ? (isArabic ? 'تصحيح آلي' : 'auto-marked') : (isArabic ? 'محتاج مراجعة' : 'needs review')}
                               {' · '}

@@ -170,6 +170,10 @@ def main(path):
             rec['chapters'] += chapters
         elif key not in out:
             out[key] = {'src': url, 'chapters': chapters}
+    # تصحيحات المانيفست: من src/data/ministry/overrides.json، بعد التوليد وقبل الكتابة.
+    from ministry_overrides import apply as apply_overrides
+    stats = apply_overrides(out)
+    print('overrides:', stats)
     body = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
     with open('src/data/ministry/term1-2026-27.ts', 'w', encoding='utf8') as f:
         f.write('// ملف مولَّد — لا تعدّله يدويًا. المصدر: scripts/build-ministry-curriculum.py + ملف فهارس كتب الوزارة (xlsx)\n')

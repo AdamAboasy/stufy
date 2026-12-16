@@ -647,7 +647,7 @@
   {
    "id": "g|sec-2|arabic-grammar|ar|7#5",
    "lessonId": "g|sec-2|arabic-grammar|ar|7",
-   "format": "blank",
+   "format": "open",
    "prompt": "همزة الممدود في (ابتداء) و(إنشاء) ______ .",
    "answer": "أصلية",
    "generated": true,
@@ -1125,16 +1125,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|arabic-grammar|ar|12#1",
-   "lessonId": "g|sec-2|arabic-grammar|ar|12",
-   "format": "blank",
-   "prompt": "ينقسم الفعل من حيث تركيبه إلى مجرد ______ .",
-   "answer": "ومزيد",
-   "generated": true,
-   "sourcePage": 29,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|arabic-grammar|ar|12#2",
    "lessonId": "g|sec-2|arabic-grammar|ar|12",
    "format": "blank",
@@ -1157,12 +1147,17 @@
   {
    "id": "g|sec-2|arabic-grammar|ar|12#4",
    "lessonId": "g|sec-2|arabic-grammar|ar|12",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "الفعل (دحرج - زلزل - وسوس) على وزن ( ______).",
-   "answer": "فَعْلَلَ",
+   "answer": "فعْلَلَ (بسكون العين)",
    "generated": true,
    "sourcePage": 29,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "فعْلَلَ (بسكون العين)",
+    "فعَلَلَ (بفتح العين)",
+    "فعِلَلَ (بكسر العين)"
+   ]
   },
   {
    "id": "g|sec-2|arabic-grammar|ar|12#5",
@@ -4640,12 +4635,12 @@
    "format": "mcq",
    "prompt": "كلمة (كتب) على وزن:",
    "options": [
-    "فَعَلَ",
-    "فَعِلَ",
-    "فَعْل",
+    "فَعَلَ (عين مفتوحة)",
+    "فَعِلَ (عين مكسورة)",
+    "فَعْل (عين ساكنة)",
     "فاعل"
    ],
-   "answer": "فَعَلَ",
+   "answer": "فَعَلَ (عين مفتوحة)",
    "generated": true,
    "sourcePage": 145,
    "source": "authored"
@@ -4653,22 +4648,32 @@
   {
    "id": "g|sec-2|arabic-grammar|ar|52#7",
    "lessonId": "g|sec-2|arabic-grammar|ar|52",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "كلمة (عَلِم) على وزن ______ .",
-   "answer": "فَعِلَ",
+   "answer": "فعِلَ (بكسر العين)",
    "generated": true,
    "sourcePage": 145,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "فعِلَ (بكسر العين)",
+    "فعَلَ (بفتح العين)",
+    "فعُلَ (بضم العين)"
+   ]
   },
   {
    "id": "g|sec-2|arabic-grammar|ar|52#8",
    "lessonId": "g|sec-2|arabic-grammar|ar|52",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "كلمة (عَظْم) على وزن ______ .",
-   "answer": "فَعْل",
+   "answer": "فعْل (بسكون العين)",
    "generated": true,
    "sourcePage": 145,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "فعْل (بسكون العين)",
+    "فعَل (بفتح العين)",
+    "فعِل (بكسر العين)"
+   ]
   },
   {
    "id": "g|sec-2|arabic-grammar|ar|52#9",
@@ -4845,22 +4850,32 @@
   {
    "id": "g|sec-2|arabic-grammar|ar|53#16",
    "lessonId": "g|sec-2|arabic-grammar|ar|53",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "يصاغ المصدر الميمي من الثلاثي على وزن ( ______) مثل مدخل ومخرج وملعب.",
-   "answer": "مَفْعَل",
+   "answer": "مفعَل (بفتح العين)",
    "generated": true,
    "sourcePage": 161,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "مفعَل (بفتح العين)",
+    "مفعِل (بكسر العين)",
+    "مفعُل (بضم العين)"
+   ]
   },
   {
    "id": "g|sec-2|arabic-grammar|ar|53#17",
    "lessonId": "g|sec-2|arabic-grammar|ar|53",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "إذا كان الثلاثي مثالًا صحيح الآخر محذوف الفاء في المضارع صيغ المصدر الميمي على وزن ( ______) مثل موعد.",
-   "answer": "مَفْعِل",
+   "answer": "مفعِل (بكسر العين)",
    "generated": true,
    "sourcePage": 161,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "مفعِل (بكسر العين)",
+    "مفعَل (بفتح العين)",
+    "مفعُل (بضم العين)"
+   ]
   },
   {
    "id": "g|sec-2|arabic-grammar|ar|53#18",
@@ -4885,12 +4900,17 @@
   {
    "id": "g|sec-2|arabic-grammar|ar|53#20",
    "lessonId": "g|sec-2|arabic-grammar|ar|53",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "اسم المرة من الثلاثي يكون على وزن ( ______) مثل شربة وطعنة.",
-   "answer": "فَعْلَة",
+   "answer": "فعْلَة (بسكون العين)",
    "generated": true,
    "sourcePage": 165,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "فعْلَة (بسكون العين)",
+    "فعَلَة (بفتح العين)",
+    "فعِلَة (بكسر العين)"
+   ]
   },
   {
    "id": "g|sec-2|arabic-grammar|ar|53#21",
@@ -4931,7 +4951,7 @@
   {
    "id": "g|sec-2|arabic-grammar|ar|54#3",
    "lessonId": "g|sec-2|arabic-grammar|ar|54",
-   "format": "blank",
+   "format": "open",
    "prompt": "تظهر همزة الوصل في النطق إذا جاءت في ______ الكلام.",
    "answer": "أول",
    "generated": true,
@@ -5110,7 +5130,7 @@
   {
    "lessonId": "g|sec-2|arabic-grammar|ar|7",
    "title": "رابعًا: الاسم: مقصور - منقوص - ممدود",
-   "count": 10
+   "count": 9
   },
   {
    "lessonId": "g|sec-2|arabic-grammar|ar|8",
@@ -5135,7 +5155,7 @@
   {
    "lessonId": "g|sec-2|arabic-grammar|ar|12",
    "title": "خامسًا: أقسام الفعل من حيث تركيبه",
-   "count": 9
+   "count": 8
   },
   {
    "lessonId": "g|sec-2|arabic-grammar|ar|13",
@@ -5345,7 +5365,7 @@
   {
    "lessonId": "g|sec-2|arabic-grammar|ar|54",
    "title": "همزتا الوصل والقطع",
-   "count": 8
+   "count": 7
   },
   {
    "lessonId": "g|sec-2|arabic-grammar|ar|55",

@@ -58,11 +58,11 @@
    "format": "mcq",
    "prompt": "Dans l'exemple de la leçon sur les notes de dix élèves en histoire et en géographie, le coefficient de corrélation de Pearson est approximativement :",
    "options": [
-    "0,8606",
-    "-0,8606",
+    "plus 0,8606",
+    "moins 0,8606",
     "0,0861"
    ],
-   "answer": "0,8606",
+   "answer": "plus 0,8606",
    "generated": true,
    "sourcePage": 7,
    "source": "authored"
@@ -468,11 +468,11 @@
    "format": "mcq",
    "prompt": "P(A') la probabilité que l'événement A ne se produise pas est égale à :",
    "options": [
-    "1 - P(A)",
-    "P(A) - 1",
-    "P(A) + 1"
+    "1 - P(A) (un moins la probabilité)",
+    "P(A) - 1 (probabilité moins un)",
+    "P(A) + 1 (probabilité plus un)"
    ],
-   "answer": "1 - P(A)",
+   "answer": "1 - P(A) (un moins la probabilité)",
    "generated": true,
    "sourcePage": 68,
    "source": "authored"
@@ -483,11 +483,11 @@
    "format": "mcq",
    "prompt": "La probabilité conditionnelle P(A|B) est égale à :",
    "options": [
-    "P(A ∩ B) ÷ P(B)",
-    "P(A) × P(B)",
-    "P(A) ÷ P(B)"
+    "P(A ∩ B) / P(B) (intersection sur B)",
+    "P(A) x P(B) (produit des probabilités)",
+    "P(A) / P(B) (A sur B)"
    ],
-   "answer": "P(A ∩ B) ÷ P(B)",
+   "answer": "P(A ∩ B) / P(B) (intersection sur B)",
    "generated": true,
    "sourcePage": 69,
    "source": "authored"
@@ -498,11 +498,11 @@
    "format": "mcq",
    "prompt": "Deux événements A et B sont indépendants si et seulement si :",
    "options": [
-    "P(A ∩ B) = P(A) × P(B)",
-    "P(A ∩ B) = P(A) + P(B)",
+    "P(A ∩ B) = P(A) x P(B) (produit)",
+    "P(A ∩ B) = P(A) + P(B) (somme)",
     "P(A ∩ B) = zéro"
    ],
-   "answer": "P(A ∩ B) = P(A) × P(B)",
+   "answer": "P(A ∩ B) = P(A) x P(B) (produit)",
    "generated": true,
    "sourcePage": 77,
    "source": "authored"
@@ -851,11 +851,175 @@
    "id": "g|sec-3|statistics|fr|13#3",
    "lessonId": "g|sec-3|statistics|fr|13",
    "format": "blank",
+   "prompt": "Dans le même exemple, la valeur centrée réduite N pour M = 51 est égale à moins ______ .",
+   "answer": "2,5",
+   "generated": true,
+   "sourcePage": 132,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|statistics|fr|13#4",
+   "lessonId": "g|sec-3|statistics|fr|13",
+   "format": "blank",
    "prompt": "Dans le même exemple, la valeur centrée réduite N pour M = 51 est égale à ______ .",
    "answer": "-2,5",
    "generated": true,
    "sourcePage": 132,
    "source": "authored"
+  },
+  {
+   "id": "g|sec-3|statistics|fr|14#1",
+   "lessonId": "g|sec-3|statistics|fr|14",
+   "format": "mcq",
+   "prompt": "En statistique, un paramètre est :",
+   "answer": "une valeur numérique constante qui caractérise une population et qui est souvent inconnue",
+   "generated": true,
+   "sourcePage": 142,
+   "source": "authored",
+   "options": [
+    "une valeur numérique constante qui caractérise une population et qui est souvent inconnue",
+    "la moyenne arithmétique de l'échantillon",
+    "l'intervalle de confiance",
+    "l'erreur d'estimation"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|fr|14#2",
+   "lessonId": "g|sec-3|statistics|fr|14",
+   "format": "mcq",
+   "prompt": "Estimer la moyenne de la population par la moyenne arithmétique d'un échantillon aléatoire s'appelle :",
+   "answer": "une estimation ponctuelle",
+   "generated": true,
+   "sourcePage": 142,
+   "source": "authored",
+   "options": [
+    "une estimation ponctuelle",
+    "une estimation par intervalle",
+    "une erreur d'estimation",
+    "une valeur critique"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|fr|14#3",
+   "lessonId": "g|sec-3|statistics|fr|14",
+   "format": "mcq",
+   "prompt": "La valeur critique correspondant à un niveau de confiance de 95 % avec la distribution normale standard est :",
+   "answer": "1,96",
+   "generated": true,
+   "sourcePage": 143,
+   "source": "authored",
+   "options": [
+    "1,28",
+    "1,645",
+    "1,96",
+    "2,58"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|fr|14#4",
+   "lessonId": "g|sec-3|statistics|fr|14",
+   "format": "mcq",
+   "prompt": "À un niveau de confiance de 1 - a, l'erreur d'estimation E est déterminée par la relation :",
+   "answer": "E égale v multiplié par Z divisé par la racine carrée de n",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "authored",
+   "options": [
+    "E égale v multiplié par Z divisé par la racine carrée de n",
+    "E égale x divisé par n",
+    "E égale v multiplié par n",
+    "E égale Z divisé par v"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|fr|14#5",
+   "lessonId": "g|sec-3|statistics|fr|14",
+   "format": "mcq",
+   "prompt": "Si l'écart type v vaut 12,5, la taille de l'échantillon n vaut 49 et la valeur critique Z vaut 1,96, alors l'erreur d'estimation est égale à :",
+   "answer": "3,5",
+   "generated": true,
+   "sourcePage": 145,
+   "source": "authored",
+   "options": [
+    "1,75",
+    "3,5",
+    "5",
+    "12,5"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|fr|14#6",
+   "lessonId": "g|sec-3|statistics|fr|14",
+   "format": "mcq",
+   "prompt": "Si la moyenne de l'échantillon vaut 76,5 et l'erreur d'estimation vaut 3,5, alors l'intervalle de confiance est :",
+   "answer": "]73 ; 80[",
+   "generated": true,
+   "sourcePage": 145,
+   "source": "authored",
+   "options": [
+    "]73 ; 80[",
+    "]70 ; 83[",
+    "]76,5 ; 80[",
+    "]73 ; 76,5["
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|fr|14#7",
+   "lessonId": "g|sec-3|statistics|fr|14",
+   "format": "blank",
+   "prompt": "L'intervalle de confiance de la moyenne de la population s'écrit ] x - E ; ______ [.",
+   "answer": "x + E",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|statistics|fr|14#8",
+   "lessonId": "g|sec-3|statistics|fr|14",
+   "format": "mcq",
+   "prompt": "Les deux limites x - E et x + E sont appelées :",
+   "answer": "les limites inférieure et supérieure de l'intervalle de confiance",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "authored",
+   "options": [
+    "les limites inférieure et supérieure de l'intervalle de confiance",
+    "les valeurs critiques",
+    "les paramètres de la population",
+    "les variances de l'échantillon"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|fr|14#9",
+   "lessonId": "g|sec-3|statistics|fr|14",
+   "format": "mcq",
+   "prompt": "Pour trouver la valeur critique d'un niveau de confiance de 95 % dans le tableau de la loi normale standard, on recherche l'aire :",
+   "answer": "0,475",
+   "generated": true,
+   "sourcePage": 143,
+   "source": "authored",
+   "options": [
+    "0,95",
+    "0,475",
+    "0,05",
+    "0,025"
+   ]
+  },
+  {
+   "id": "g|sec-3|statistics|fr|14#10",
+   "lessonId": "g|sec-3|statistics|fr|14",
+   "format": "mcq",
+   "prompt": "L'interprétation correcte d'un intervalle de confiance à 95 % est que si l'on choisit 100 échantillons aléatoires de même taille, on s'attend à ce que :",
+   "answer": "95 intervalles contiennent la vraie valeur de la moyenne de la population",
+   "generated": true,
+   "sourcePage": 146,
+   "source": "authored",
+   "options": [
+    "95 intervalles contiennent la vraie valeur de la moyenne de la population",
+    "tous les intervalles contiennent la vraie valeur de la moyenne",
+    "5 intervalles contiennent la vraie valeur de la moyenne",
+    "aucun intervalle ne contienne la vraie valeur de la moyenne"
+   ]
   }
  ],
  "perLesson": [
@@ -927,12 +1091,12 @@
   {
    "lessonId": "g|sec-3|statistics|fr|13",
    "title": "5 - 2 Applications sur la distribution normale",
-   "count": 3
+   "count": 4
   },
   {
    "lessonId": "g|sec-3|statistics|fr|14",
    "title": "5 - 3 Estimation statistiques et les intervalles de confiance",
-   "count": 0
+   "count": 10
   }
  ],
  "lessons": [

@@ -18,8 +18,19 @@ Four rules, non-negotiable, from the product owner:
 
 1. Every question is marked as generated, in the data (`"generated": true`) and
    in the UI (the app reads that flag; you never write UI).
-2. Objective formats only: `blank` (fill in the blank) and `mcq` (multiple
-   choice). Never an essay or an open answer.
+2. Formats: `blank` (fill in the blank), `mcq` (multiple choice), and `open`
+   (a printed question shown with an "اعرض الإجابة" button that reveals the
+   book's own answer). Every question also carries `source`: `printed` when the
+   question is copied from the book, `authored` when someone wrote it. The
+   builder and both validators reject a question with no source label.
+
+   Two things about `open` that are easy to get wrong:
+   - `perLesson[].count` counts only `blank` and `mcq`. The app's
+     `questionsForLesson` skips `open` questions, so a count that included them
+     makes the bank disagree with its own summary and `check_banks.mts` fails
+     with PERLESSON MISMATCH. `build_bank.py` does this correctly; a hand-edited
+     or older bank does not.
+   - An `open` question takes no `options`; both validators reject options on it.
 3. A question must be answerable from the lesson's own text and nothing else. No
    outside knowledge, no invented dates or numbers, no facts from a later lesson.
 4. Every question carries the printed page it came from, so an admin can find it.
@@ -519,3 +530,130 @@ gates' results, and anything you had to decide. Then take the next book.
 | `g|sec-3|ict|ar` | 7 | 30 | text layer, offset +1 |
 | `g|sec-3|math-applied|en` | 14 | 69 | text layer, offset +4, two prerequisite pages empty |
 | `g|sec-3|statistics|en` | 15 | 66 | English variant of the Arabic statistics book |
+
+## 14. Merging another worker's bank file
+
+Every file that arrives is one of three things, and the count decides which:
+
+| their file vs the branch | what it is | what to do |
+| --- | --- | --- |
+| bigger, and every prompt on the branch is in it | a real replacement | take it |
+| smaller, and prompts on the branch are missing from it | a file built on an older base | **union**, then tell the owner how many they are missing |
+| same count | a replacement | take it |
+
+**Never replace a bank with a smaller file.** A worker who is on an older base is
+not wrong, they just cannot see what the branch has. Compare by `prompt` and
+`answer` after normalising (diacritics, hamza/ya/ta-marbuta, punctuation), never
+by `id`: ids are renumbered between files. A merge script must refuse to write
+when a single prompt on the branch has no counterpart in the incoming file; that
+guard is what stops a 395-question loss from looking like a clean import.
+
+**Duplicates.** Strip literal duplicates (same prompt *and* same answer) inside a
+lesson. Cross-lesson repeats of the same vocabulary item are legitimate and stay.
+A file whose builder keeps regenerating drill copies is a builder bug, not a
+merge problem: report it to the owner and keep stripping.
+
+**`perLesson.count` is `blank + mcq` only**, by design: the app's
+`questionsForLesson` returns only auto-markable questions and `check_banks`
+compares the two. An open-only lesson is not empty, and the UI shows it through
+`lessonQuestionCounts` (`graded` + `reviewed`). When reporting coverage, give
+both counters and keep "open only" separate from "no questions at all".
+
+## 15. Manifest defects and `overrides.json`
+
+`src/data/ministry/term1-2026-27.ts` is generated; every correction lives in
+`src/data/ministry/overrides.json` and is applied by
+`scripts/apply-ministry-overrides.py`. Rule keys, in the order they run:
+
+- `dropLessons` / `dropTitles` / `dropIndices` / `dropTitlesAll` — remove entries.
+  `dropIndices` works by position, so **the apply script must not run twice on the
+  same file**: a second run deletes different rows. A stamp file in
+  `.cache/ministry/` blocks the second run unless `--force` is passed on a freshly
+  built file.
+- `renameLessons`, `pageFixes` — retitle or re-page one entry.
+- `lessonRanges` — replace the pages of several lessons in one book from the
+  bank's verified ranges. This is the right tool when a book's manifest ranges
+  are wrong as a set, not one at a time.
+- `pageConvention` — whether a book's numbers are printed or PDF numbers.
+- `bookIssues` — the audit trail of defects found in the book itself.
+
+**The defect that keeps coming back:** an exercise block ("المناقشة والتدريبات")
+sits *between* lessons and the manifest attributes it to the wrong one. It can
+land at the end of the previous lesson's range (prep-3 fiqh-hanafi) or be the
+first page of the next lesson's range (sec-2 fiqh-maliki), so the direction is
+not fixed. For every lesson, open the first and last page of its range and
+confirm both belong to it. Also watch for books whose manifest simply stops:
+`a|sec-1|fiqh-hanafi` leaves 109 printed pages out of the manifest entirely.
+
+### Open item: counting linking questions
+
+The schema has three question formats — `mcq`, `blank`, `open` — and `validate_bank.py`
+rejects anything else, so a "linking question" (a question that compares two rulings
+from different lessons) is stored as an ordinary `mcq` and carries no machine-readable
+mark. Any percentage of linking questions is therefore a builder's estimate, not a
+count. If it ever needs to be measured, the cheapest change is a fixed token such as
+`link:` at the start of `answerNote` on those questions, which needs no schema or
+validator change. Not applied: adding a fourth format or touching the validator while
+44k questions are in flight is a risk with no upside.
+
+## 16. Getting text out of a book: what actually works
+
+| book | method that worked |
+| --- | --- |
+| fiqh-maliki, fiqh-shafii (tables, fractions, inheritance) | `pdftotext -raw` |
+| religion-islamic | default `pdftotext`, then strip the direction marks `\u202b \u202c \u200e \u200f \u200b \u2060` |
+| math\|fr, math\|ar, math-pure (scanned) | page images, read by eye |
+| Arabic books with a broken text layer | Arabic OCR at 200 dpi |
+| French/English (Latin text) | plain `pdftotext` |
+
+`-raw` is **not** a general rule: on some Arabic books it returns presentation
+forms ("اﻟﻐﻔﻮر" instead of "الغفور"). Use it only for books whose content is
+tables. Pages with heavy decoration, ornate headings or overlapping text come out
+with doubled letters even in the default mode; those pages are images, so read
+them as images.
+
+
+### 16.1 Post-build superscript restore (mandatory for maths, physics, chemistry)
+
+`ar_text.clean()` runs `unicodedata.normalize('NFKC', …)`, and NFKC folds
+superscripts and subscripts into plain digits: `x³` → `x3`, `(2a−3)⁴` →
+`(2a−3)4`, `10⁻⁵` → `10−5`, `H₂O` → `H2O`. In a maths bank that turns a power
+into a product, so the question is mathematically wrong and the marked answer
+is wrong with it.
+
+Measured on the tree: 733 questions still carry proper superscript characters
+in 8 banks, and about 775 lost theirs across the night's worker reports. The
+two sets are not known to be disjoint.
+
+**The fix is not a regex and not a change to `repair`.** The source PDFs carry
+the superscripts correctly; what is missing is a step that puts them back after
+the build:
+
+1. Build the bank as usual.
+2. Re-read each question's `sourcePage` from the source file **with NFKC
+   disabled** (`unicodedata.normalize` skipped for `U+2070–U+209F`,
+   `U+00B2/B3/B9`, `U+2080–U+209F`).
+3. For every question whose prompt or options contain a letter-or-bracket
+   followed by a digit, look for the same expression in the source text; if
+   the source has a superscript there, restore it.
+4. Never convert in the other direction, and never touch `^` (a caret is
+   already correct and is displayed literally — there is no math renderer in
+   the app).
+
+**Do not guess:** `H2O`, `Na2CO3`, `cm3`, `m3` are chemical formulas and units
+with subscripts, not powers. `R2` in statistics is a power, `R2` in a
+programming bank is not. A mechanical pass must be checked against the source
+page before it writes.
+
+**Banks flagged `needsRebuild` in `src/data/ministry/overrides.json`** until
+this step runs: `g|sec-2|math-pure|ar`, `g|sec-2|math-general|en`,
+`g|sec-2|math-applied|fr`, `g|sec-2|physics|fr`. Add `g|sec-1|math|ar`,
+`g|sec-2|math|en` and `g|sec-2|math|fr` as their remaining losses are
+confirmed.
+
+**Worse than a folded power:** NFKC also drops the sign of a negative exponent.
+`10⁻⁵` becomes `105` — not a formatting problem but a different number
+(0.00001 vs 105). Any physics or maths bank built through `repair` with negative
+exponents in the source is wrong in a way a reader cannot spot from the built
+text alone. Until the restore step above exists, treat any bank rebuilt with the
+old `repair` as `needsRebuild` even when its file looks clean.

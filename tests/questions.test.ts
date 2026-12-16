@@ -4,12 +4,16 @@ import { readFileSync } from 'node:fs';
 import {
   gradeAnswer,
   gradeQuiz,
+  canonicalAnswer,
   isAutoMarkable,
   normalizeAnswer,
   questionsForLesson,
   lessonForPages,
   visibleQuestionsForLesson,
   lessonQuestionCounts,
+  lessonSourceCounts,
+  questionsBySourceForLesson,
+  startsWithNumber,
   lessonsWithAnyQuestions,
   validateBank,
   type GeneratedQuestion,
@@ -33,6 +37,38 @@ test('تطبيع الإجابة بيتجاهل الهمزات والتاء ال�
   assert.equal(normalizeAnswer('أسئلة'), normalizeAnswer('اسئله'));
   assert.equal(normalizeAnswer('مُتَعَدِّد'), normalizeAnswer('متعدد'));
   assert.equal(normalizeAnswer(' الواحد '), normalizeAnswer('الواحد'));
+});
+
+test('التطبيع الموسّع بيوحّد صيغ الأس نفسها', () => {
+  assert.equal(canonicalAnswer('10⁻⁷'), '10-7');
+  assert.equal(canonicalAnswer('10^-7'), '10-7');
+  assert.equal(canonicalAnswer('10 - 7'), '10-7');
+  assert.notEqual(canonicalAnswer('10⁻⁷'), canonicalAnswer('10^7'));
+  assert.equal(canonicalAnswer('2⁹'), canonicalAnswer('2^9'));
+  assert.equal(canonicalAnswer('2^{9}'), canonicalAnswer('2^9'));
+  assert.equal(canonicalAnswer('2^9'), '29');
+});
+
+test('التطبيع الموسّع مش بيطلب من الطالب يكتب رموز مش لازمة', () => {
+  assert.equal(canonicalAnswer('60°'), canonicalAnswer('60'));
+  assert.equal(canonicalAnswer('42.5%'), canonicalAnswer('42.5'));
+  assert.equal(canonicalAnswer('{5}'), canonicalAnswer('5'));
+  assert.equal(canonicalAnswer('[-3, 4]'), canonicalAnswer('-34'));
+  assert.equal(canonicalAnswer('1:2'), canonicalAnswer('1/2'));
+  assert.equal(canonicalAnswer('x − 1'), canonicalAnswer('x-1'));
+  assert.equal(canonicalAnswer('P2V2/T2'), canonicalAnswer('P2V2/T2'));
+});
+
+test('التطبيع الموسّع بيسيب الإشارة فاصلة، وبيعمل الحالتين اللي كانوا شغالين', () => {
+  // الإشارة فاصلة: ده هدف التعديل
+  assert.notEqual(canonicalAnswer('-1'), canonicalAnswer('1'));
+  assert.equal(canonicalAnswer('-COOH'), canonicalAnswer('COOH'));
+  // حالات كانت متساوية قبل كده وباقية متساوية: مفيش تضييق جديد
+  assert.equal(canonicalAnswer('1/2'), canonicalAnswer('12'));
+  // الجذر إلزامي: 3 مش إجابة √3
+  assert.notEqual(canonicalAnswer('√3'), canonicalAnswer('3'));
+  assert.equal(canonicalAnswer('√(3)'), canonicalAnswer('√3'));
+  assert.equal(canonicalAnswer('√ 3'), canonicalAnswer('√3'));
 });
 
 test('الإجابة الصح بتتصحح صح حتى لو الطالب كتبها بهمزة مختلفة', () => {
@@ -142,7 +178,7 @@ test('الأسئلة المشالة مش بتبان للطالب', () => {
   assert.equal(visibleQuestionsForLesson(bank, 'l1', new Set(['x1'])).length, 1);
 });
 
-test('الفراغ لازم يستبدل كلمة كاملة: حرف ملزوق بالفراغ بيترفض', () => {
+test('الفراغ لازم يستبدل كلمة كاملة: السابقة الملزوقة مقبولة، والكلمة المقطوعة مرفوضة', () => {
   const bankWith = (prompt: string, answer: string): QuestionBank => ({
     bookKey: 'b',
     generated: true,
@@ -152,13 +188,21 @@ test('الفراغ لازم يستبدل كلمة كاملة: حرف ملزوق 
   // الحرف جوه الإجابة: مقبول
   assert.deepEqual(validateBank(bankWith('للتنبؤ ______ المادة.', 'بحالة')), []);
   assert.deepEqual(validateBank(bankWith('النصب ______ .', 'والجزم')), []);
-  // حرف عريان ملزوق بالفراغ: مرفوض (ب ل ك جر، و ف عطف)
+  // حرف جر أو عطف واحد ملزوق بالفراغ: الشكل الصحيح، مقبول
   for (const [prompt, answer] of [
-    ['للتنبؤ ب ______ المادة.', 'حالة'],
     ['للتنبؤ ب______ المادة.', 'حالة'],
     ['لا تكتحل المحدة إلا ل______ .', 'ضرورة'],
     ['النصب و______ .', 'الجزم'],
-    ['ف______ النكاح.', 'أجاز']
+    ['ف______ النكاح.', 'أجاز'],
+    ['إشباع الدافع بال______ فإذا لم تتحقق.', 'الدافع'],
+    ['وصفة لل______.', 'شفاء']
+  ]) {
+    assert.deepEqual(validateBank(bankWith(prompt, answer)), [], prompt);
+  }
+  // الحرف واقف لوحده بمسافة جانب الشرطات، أو حرفين ملزوقين: مرفوض
+  for (const [prompt, answer] of [
+    ['للتنبؤ ب ______ المادة.', 'حالة'],
+    ['قابليته للوجود ول______ .', 'الوجود']
   ]) {
     assert.deepEqual(validateBank(bankWith(prompt, answer)), ['blank splits a word: g1'], prompt);
   }
@@ -211,6 +255,60 @@ test('الدرس اللي فيه مقالي بس مش درس فاضي، والع
   assert.deepEqual(lessonsWithAnyQuestions(bank, new Set(['l1#1', 'l2#1', 'l2#2'])), []);
 });
 
+test('المطبوع والمؤلَّف بيتقسموا قسمين: الكتاب لوحده والتدريب الإضافي لوحده', () => {
+  const bank: QuestionBank = {
+    bookKey: 'b',
+    generated: true,
+    questions: [
+      q({ id: 'l1#1', lessonId: 'l1', source: 'printed' }),
+      q({ id: 'l1#2', lessonId: 'l1', source: 'authored' }),
+      q({ id: 'l1#3', lessonId: 'l1', format: 'open', prompt: 'علل: لماذا؟', answer: 'لأن كذا', source: 'printed' }),
+      q({ id: 'l1#4', lessonId: 'l1', format: 'open', prompt: 'فسر: كيف؟', answer: 'بكذا', source: 'authored' }),
+      q({ id: 'l2#1', lessonId: 'l2', source: 'printed' }),
+      q({ id: 'l3#1', lessonId: 'l3', source: 'authored' })
+    ],
+    perLesson: [
+      { lessonId: 'l1', title: 'مختلط', count: 2 },
+      { lessonId: 'l2', title: 'مطبوع بس', count: 1 },
+      { lessonId: 'l3', title: 'مؤلَّف بس', count: 1 }
+    ],
+    lessons: []
+  };
+  const mixed = questionsBySourceForLesson(bank, 'l1');
+  assert.deepEqual(mixed.printed.graded.map(x => x.id), ['l1#1']);
+  assert.deepEqual(mixed.printed.reviewed.map(x => x.id), ['l1#3']);
+  assert.deepEqual(mixed.authored.graded.map(x => x.id), ['l1#2']);
+  assert.deepEqual(mixed.authored.reviewed.map(x => x.id), ['l1#4']);
+  // درس مطبوع بس: مفيش تدريب إضافي خالص، فالشاشة ما تعرضش قسم فاضي
+  const printedOnly = questionsBySourceForLesson(bank, 'l2');
+  assert.deepEqual(printedOnly.printed.graded.map(x => x.id), ['l2#1']);
+  assert.equal(printedOnly.authored.graded.length + printedOnly.authored.reviewed.length, 0);
+  // درس مؤلَّف بس: مفيش أسئلة كتاب
+  const authoredOnly = questionsBySourceForLesson(bank, 'l3');
+  assert.equal(authoredOnly.printed.graded.length + authoredOnly.printed.reviewed.length, 0);
+  assert.deepEqual(authoredOnly.authored.graded.map(x => x.id), ['l3#1']);
+  // العدّاد لكل مصدر، والمخفي بيتشال منه زي الأسئلة
+  assert.deepEqual(lessonSourceCounts(bank, 'l1'), {
+    printed: { graded: 1, reviewed: 1 },
+    authored: { graded: 1, reviewed: 1 }
+  });
+  assert.deepEqual(lessonSourceCounts(bank, 'l1', new Set(['l1#2'])), {
+    printed: { graded: 1, reviewed: 1 },
+    authored: { graded: 0, reviewed: 1 }
+  });
+  // سؤال من غير تصنيف مصدره مش معروف: ما ينفعش يظهر كسؤال وزارة
+  const unlabelled: QuestionBank = {
+    bookKey: 'b',
+    generated: true,
+    questions: [q({ id: 'x#1', lessonId: 'x', source: undefined })],
+    perLesson: [{ lessonId: 'x', title: 'بلا تصنيف', count: 1 }],
+    lessons: []
+  };
+  const split = questionsBySourceForLesson(unlabelled, 'x');
+  assert.equal(split.printed.graded.length, 0);
+  assert.deepEqual(split.authored.graded.map(x => x.id), ['x#1']);
+});
+
 test('اتجاه النص: اللاتيني ltr والعربي rtl والمخلوط عربي', () => {
   assert.equal(textDir('Why are Mariam\'s customers choosing her?'), 'ltr');
   assert.equal(textDir('Pourquoi les clients choisissent-ils?'), 'ltr');
@@ -221,4 +319,30 @@ test('اتجاه النص: اللاتيني ltr والعربي rtl والمخل�
   assert.equal(textDir('12 + 45 = ?'), 'rtl');
   assert.deepEqual(dirProps('Hello there'), { dir: 'ltr', style: { textAlign: 'left' } });
   assert.deepEqual(dirProps('مرحبا'), { dir: 'rtl', style: { textAlign: 'right' } });
+});
+
+test('صورة السؤال: مسارها تحت /questions/ وبامتداد صورة، والسؤال من غير صورة زي ما هو', () => {
+  const bankWith = (image?: string): QuestionBank => ({
+    bookKey: 'b', generated: true, perLesson: [],
+    questions: [q({ id: 'img1', image })]
+  });
+  assert.deepEqual(validateBank(bankWith(undefined)), []);
+  assert.deepEqual(validateBank(bankWith('/questions/g_sec-1_arabic_ar/p121-geometry-triangle.webp')), []);
+  assert.deepEqual(validateBank(bankWith('/questions/b/p1-figure.jpg')), []);
+  for (const bad of ['questions/p1.webp', '/other/p1.webp', '/questions/p1.gif', '/questions/../secret.webp', '']) {
+    assert.ok(
+      validateBank(bankWith(bad)).some(p => p.startsWith('bad image path')),
+      bad
+    );
+  }
+});
+
+test('الترقيم المكرر: السؤال اللي بيبدأ برقمه المطبوع ما بياخدش رقم التطبيق', () => {
+  assert.equal(startsWithNumber('1. Cochez la bonne case'), true);
+  assert.equal(startsWithNumber('١- اذكر القولين'), true);
+  assert.equal(startsWithNumber('(2) ما نوع التفاعل؟'), true);
+  assert.equal(startsWithNumber('2) ما نوع التفاعل؟'), true);
+  assert.equal(startsWithNumber('2.5 kg من الماء'), false); // رقم حقيقي مش ترقيم
+  assert.equal(startsWithNumber('ما الفكرة التي يريد عمرو إبرازها؟'), false);
+  assert.equal(startsWithNumber('  3 – علل لما يأتي'), true);
 });
