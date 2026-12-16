@@ -134,7 +134,7 @@ export const normalizeAnswer = (value: string): string => {
  * - `°` و`%` و`=` و`±` و`{}` `[]` `()` و`،` مش إلزامية: الطالب اللي يكتب
  *   `60` في سؤال إجابته `60°` صح، واللي يكتب `5` في سؤال إجابته `{5}` صح،
  *   واللي يكتب `1/2` في سؤال إجابته `1:2` صح. مش عايزين نخلّي صح يبقى غلط.
- * - `√` و`/` بيفضلوا في الناتج: `√3` مش `3`، و`1/2` مش `12`.
+ * - `√` بيفضل في الناتج: `√3` مش `3`. الجذر مش زخرفة، هو الفرق بين ١٫٧٣٢ و٣.
  */
 const SUPERSCRIPT: Record<string, string> = {
   '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4',
@@ -172,7 +172,7 @@ export const canonicalAnswer = (value: string): string => {
   let out = '';
   for (let i = 0; i < chars.length; i++) {
     const ch = chars[i];
-    if (/\p{L}|\p{N}/u.test(ch)) { out += ch; continue; }
+    if (/\p{L}|\p{N}/u.test(ch) || ch === '√') { out += ch; continue; }
     if (ch !== '-') continue;
     const next = nextAlnum(i);
     if (!next) continue;
@@ -207,7 +207,11 @@ export const gradeAnswer = (q: GeneratedQuestion, given: string): Grade => {
     const picked = q.options.find(o => normalizeAnswer(o) === normalizeAnswer(given));
     return { correct: picked !== undefined && normalizeAnswer(picked) === normalizeAnswer(expected), expected, given };
   }
-  return { correct: normalizeAnswer(given) === normalizeAnswer(expected), expected, given };
+  // السؤال اللي الطالب بيكتب إجابته بإيده بيتقارن بالتطبيع الموسّع، عشان نفس
+  // الرقم بصيغة تانية يتحسب صح. الـmcq بيفضل على التطبيع القديم لأنه اختيار
+  // من خيارات موجودة، والاختيار نفسه هو اللي بيتحدد.
+  const norm = q.format === 'blank' ? canonicalAnswer : normalizeAnswer;
+  return { correct: norm(given) === norm(expected), expected, given };
 };
 
 export interface QuizResult {

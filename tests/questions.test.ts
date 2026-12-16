@@ -65,7 +65,10 @@ test('التطبيع الموسّع بيسيب الإشارة فاصلة، وب�
   assert.equal(canonicalAnswer('-COOH'), canonicalAnswer('COOH'));
   // حالات كانت متساوية قبل كده وباقية متساوية: مفيش تضييق جديد
   assert.equal(canonicalAnswer('1/2'), canonicalAnswer('12'));
-  assert.equal(canonicalAnswer('√3'), canonicalAnswer('3'));
+  // الجذر إلزامي: 3 مش إجابة √3
+  assert.notEqual(canonicalAnswer('√3'), canonicalAnswer('3'));
+  assert.equal(canonicalAnswer('√(3)'), canonicalAnswer('√3'));
+  assert.equal(canonicalAnswer('√ 3'), canonicalAnswer('√3'));
 });
 
 test('الإجابة الصح بتتصحح صح حتى لو الطالب كتبها بهمزة مختلفة', () => {
