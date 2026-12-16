@@ -47,9 +47,13 @@ const makeToken = (): string => {
 
 const inviteDoc = (token: string) => doc(db, ADMIN_INVITES, token);
 
-/** اللينك اللي الأدمن بيبعته للمدعو */
+/**
+ * اللينك اللي الأدمن بيبعته للمدعو.
+ * مسار ثابت `/invite` عشان نفس اللينك يشتغل في التطبيقين: نسخة Vite بتعمل
+ * rewrite لكل المسارات على index.html، ونسخة Next عندها `app/invite/page.tsx`.
+ */
 export const buildInviteLink = (token: string): string =>
-  `${window.location.origin}/?${ADMIN_INVITE_PARAM}=${token}`;
+  `${window.location.origin}/invite?${ADMIN_INVITE_PARAM}=${token}`;
 
 /** توكن الدعوة من اللينك اللي اتفتح، لو فيه */
 export const getInviteTokenFromUrl = (): string | null => {
