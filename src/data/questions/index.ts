@@ -1,341 +1,64 @@
-import type { QuestionBank } from '../../lib/questions';
-import a_prep_1_arabic_any from './a_prep-1_arabic_any.json';
-import a_prep_1_usul_din_any from './a_prep-1_usul-din_any.json';
-import a_prep_2_arabic_any from './a_prep-2_arabic_any.json';
-import a_prep_2_fiqh_hanafi_any from './a_prep-2_fiqh-hanafi_any.json';
-import a_prep_2_fiqh_maliki_any from './a_prep-2_fiqh-maliki_any.json';
-import a_prep_2_fiqh_shafii_any from './a_prep-2_fiqh-shafii_any.json';
-import a_prep_2_usul_din_any from './a_prep-2_usul-din_any.json';
-import a_prep_3_arabic_any from './a_prep-3_arabic_any.json';
-import a_prep_3_fiqh_hanafi_any from './a_prep-3_fiqh-hanafi_any.json';
-import a_prep_3_fiqh_maliki_any from './a_prep-3_fiqh-maliki_any.json';
-import a_prep_3_fiqh_shafii_any from './a_prep-3_fiqh-shafii_any.json';
-import a_prep_3_hadith_sira_any from './a_prep-3_hadith-sira_any.json';
-import a_prep_3_islamic_culture_any from './a_prep-3_islamic-culture_any.json';
-import a_prep_3_tawhid_tafsir_any from './a_prep-3_tawhid-tafsir_any.json';
-import a_prep_3_usul_din_any from './a_prep-3_usul-din_any.json';
-import a_sec_1_balagha_any from './a_sec-1_balagha_any.json';
-import a_sec_1_fiqh_hanafi_any from './a_sec-1_fiqh-hanafi_any.json';
-import a_sec_1_fiqh_maliki_any from './a_sec-1_fiqh-maliki_any.json';
-import a_sec_1_fiqh_shafii_any from './a_sec-1_fiqh-shafii_any.json';
-import a_sec_1_hadith_any from './a_sec-1_hadith_any.json';
-import a_sec_1_islamic_culture_any from './a_sec-1_islamic-culture_any.json';
-import a_sec_1_mantiq_any from './a_sec-1_mantiq_any.json';
-import a_sec_1_mutalaa_any from './a_sec-1_mutalaa_any.json';
-import a_sec_1_nahw_any from './a_sec-1_nahw_any.json';
-import a_sec_1_sarf_any from './a_sec-1_sarf_any.json';
-import a_sec_1_tafsir_any from './a_sec-1_tafsir_any.json';
-import a_sec_1_tarikh_adab_any from './a_sec-1_tarikh-adab_any.json';
-import a_sec_1_tawhid_any from './a_sec-1_tawhid_any.json';
-import a_sec_2_arud_any from './a_sec-2_arud_any.json';
-import a_sec_2_balagha_any from './a_sec-2_balagha_any.json';
-import a_sec_2_fiqh_hanafi_any from './a_sec-2_fiqh-hanafi_any.json';
-import a_sec_2_fiqh_maliki_any from './a_sec-2_fiqh-maliki_any.json';
-import a_sec_2_fiqh_shafii_any from './a_sec-2_fiqh-shafii_any.json';
-import a_sec_2_firaq_any from './a_sec-2_firaq_any.json';
-import a_sec_2_hadith_any from './a_sec-2_hadith_any.json';
-import a_sec_2_mutalaa_any from './a_sec-2_mutalaa_any.json';
-import a_sec_2_nahw_any from './a_sec-2_nahw_any.json';
-import a_sec_2_sarf_any from './a_sec-2_sarf_any.json';
-import a_sec_2_tafsir_any from './a_sec-2_tafsir_any.json';
-import a_sec_2_tawhid_any from './a_sec-2_tawhid_any.json';
-import a_sec_3_balagha_any from './a_sec-3_balagha_any.json';
-import a_sec_3_fiqh_hanafi_any from './a_sec-3_fiqh-hanafi_any.json';
-import a_sec_3_fiqh_maliki_any from './a_sec-3_fiqh-maliki_any.json';
-import a_sec_3_fiqh_shafii_any from './a_sec-3_fiqh-shafii_any.json';
-import a_sec_3_hadith_any from './a_sec-3_hadith_any.json';
-import a_sec_3_mirath_any from './a_sec-3_mirath_any.json';
-import a_sec_3_mutalaa_any from './a_sec-3_mutalaa_any.json';
-import a_sec_3_tarikh_adab_any from './a_sec-3_tarikh-adab_any.json';
-import a_sec_3_tawhid_any from './a_sec-3_tawhid_any.json';
-import b_sec_2_accounting_ar from './b_sec-2_accounting_ar.json';
-import b_sec_2_accounting_en from './b_sec-2_accounting_en.json';
-import b_sec_2_arabic_any from './b_sec-2_arabic_any.json';
-import b_sec_2_business_admin_en from './b_sec-2_business-admin_en.json';
-import b_sec_2_business_admin_fr from './b_sec-2_business-admin_fr.json';
-import b_sec_2_chemistry_ar from './b_sec-2_chemistry_ar.json';
-import b_sec_2_chemistry_en from './b_sec-2_chemistry_en.json';
-import b_sec_2_chemistry_fr from './b_sec-2_chemistry_fr.json';
-import b_sec_2_english_any from './b_sec-2_english_any.json';
-import b_sec_2_financial_literacy_ar from './b_sec-2_financial-literacy_ar.json';
-import b_sec_2_history_any from './b_sec-2_history_any.json';
-import b_sec_2_math_ar from './b_sec-2_math_ar.json';
-import b_sec_2_math_en from './b_sec-2_math_en.json';
-import b_sec_2_math_fr from './b_sec-2_math_fr.json';
-import b_sec_2_physics_ar from './b_sec-2_physics_ar.json';
-import b_sec_2_physics_en from './b_sec-2_physics_en.json';
-import b_sec_2_programming_ar from './b_sec-2_programming_ar.json';
-import b_sec_2_programming_en from './b_sec-2_programming_en.json';
-import b_sec_2_psychology_any from './b_sec-2_psychology_any.json';
-import b_sec_2_second_chinese_any from './b_sec-2_second-chinese_any.json';
-import b_sec_2_second_english_any from './b_sec-2_second-english_any.json';
-import b_sec_2_second_french_any from './b_sec-2_second-french_any.json';
-import b_sec_2_second_spanish_any from './b_sec-2_second-spanish_any.json';
-import g_prep_1_ict_ar from './g_prep-1_ict_ar.json';
-import g_prep_1_library_any from './g_prep-1_library_any.json';
-import g_prep_1_theatre_any from './g_prep-1_theatre_any.json';
-import g_prep_2_agri_skills_any from './g_prep-2_agri-skills_any.json';
-import g_prep_2_arabic_any from './g_prep-2_arabic_any.json';
-import g_prep_2_english_any from './g_prep-2_english_any.json';
-import g_prep_2_ict_ar from './g_prep-2_ict_ar.json';
-import g_prep_2_ict_en from './g_prep-2_ict_en.json';
-import g_prep_2_industry_skills_any from './g_prep-2_industry-skills_any.json';
-import g_prep_2_library_any from './g_prep-2_library_any.json';
-import g_prep_2_math_ar from './g_prep-2_math_ar.json';
-import g_prep_2_math_en from './g_prep-2_math_en.json';
-import g_prep_2_math_fr from './g_prep-2_math_fr.json';
-import g_prep_2_religion_christian_any from './g_prep-2_religion-christian_any.json';
-import g_prep_2_religion_islamic_any from './g_prep-2_religion-islamic_any.json';
-import g_prep_2_science_ar from './g_prep-2_science_ar.json';
-import g_prep_2_science_en from './g_prep-2_science_en.json';
-import g_prep_2_science_fr from './g_prep-2_science_fr.json';
-import g_prep_2_second_english_any from './g_prep-2_second-english_any.json';
-import g_prep_2_second_italian_any from './g_prep-2_second-italian_any.json';
-import g_prep_2_social_any from './g_prep-2_social_any.json';
-import g_prep_3_arabic_ar from './g_prep-3_arabic_ar.json';
-import g_prep_3_ict_ar from './g_prep-3_ict_ar.json';
-import g_prep_3_ict_en from './g_prep-3_ict_en.json';
-import g_prep_3_math_ar from './g_prep-3_math_ar.json';
-import g_prep_3_math_en from './g_prep-3_math_en.json';
-import g_prep_3_math_fr from './g_prep-3_math_fr.json';
-import g_prep_3_religion_christian_any from './g_prep-3_religion-christian_any.json';
-import g_prep_3_religion_islamic_any from './g_prep-3_religion-islamic_any.json';
-import g_prep_3_science_ar from './g_prep-3_science_ar.json';
-import g_prep_3_science_en from './g_prep-3_science_en.json';
-import g_prep_3_science_fr from './g_prep-3_science_fr.json';
-import g_prep_3_social_ar from './g_prep-3_social_ar.json';
-import g_sec_1_arabic_ar from './g_sec-1_arabic_ar.json';
-import g_sec_1_english_any from './g_sec-1_english_any.json';
-import g_sec_1_history_ar from './g_sec-1_history_ar.json';
-import g_sec_1_integrated_science_ar from './g_sec-1_integrated-science_ar.json';
-import g_sec_1_integrated_science_en from './g_sec-1_integrated-science_en.json';
-import g_sec_1_math_ar from './g_sec-1_math_ar.json';
-import g_sec_1_math_en from './g_sec-1_math_en.json';
-import g_sec_1_math_fr from './g_sec-1_math_fr.json';
-import g_sec_1_philosophy_ar from './g_sec-1_philosophy_ar.json';
-import g_sec_1_programming_ar from './g_sec-1_programming_ar.json';
-import g_sec_1_programming_en from './g_sec-1_programming_en.json';
-import g_sec_1_religion_christian_any from './g_sec-1_religion-christian_any.json';
-import g_sec_1_religion_islamic_any from './g_sec-1_religion-islamic_any.json';
-import g_sec_1_second_english_any from './g_sec-1_second-english_any.json';
-import g_sec_1_second_german_any from './g_sec-1_second-german_any.json';
-import g_sec_1_second_italian_any from './g_sec-1_second-italian_any.json';
-import g_sec_1_second_spanish_any from './g_sec-1_second-spanish_any.json';
-import g_sec_2_arabic_grammar_ar from './g_sec-2_arabic-grammar_ar.json';
-import g_sec_2_arabic_ar from './g_sec-2_arabic_ar.json';
-import g_sec_2_chemistry_ar from './g_sec-2_chemistry_ar.json';
-import g_sec_2_chemistry_en from './g_sec-2_chemistry_en.json';
-import g_sec_2_chemistry_fr from './g_sec-2_chemistry_fr.json';
-import g_sec_2_citizenship_ar from './g_sec-2_citizenship_ar.json';
-import g_sec_2_geography_ar from './g_sec-2_geography_ar.json';
-import g_sec_2_history_ar from './g_sec-2_history_ar.json';
-import g_sec_2_ict_en from './g_sec-2_ict_en.json';
-import g_sec_2_math_applied_ar from './g_sec-2_math-applied_ar.json';
-import g_sec_2_math_applied_fr from './g_sec-2_math-applied_fr.json';
-import g_sec_2_math_general_en from './g_sec-2_math-general_en.json';
-import g_sec_2_math_pure_ar from './g_sec-2_math-pure_ar.json';
-import g_sec_2_math_pure_en from './g_sec-2_math-pure_en.json';
-import g_sec_2_physics_ar from './g_sec-2_physics_ar.json';
-import g_sec_2_physics_en from './g_sec-2_physics_en.json';
-import g_sec_2_physics_fr from './g_sec-2_physics_fr.json';
-import g_sec_2_psychology_ar from './g_sec-2_psychology_ar.json';
-import g_sec_2_religion_islamic_any from './g_sec-2_religion-islamic_any.json';
-import g_sec_2_second_german_any from './g_sec-2_second-german_any.json';
-import g_sec_3_arabic_ar from './g_sec-3_arabic_ar.json';
-import g_sec_3_biology_ar from './g_sec-3_biology_ar.json';
-import g_sec_3_biology_en from './g_sec-3_biology_en.json';
-import g_sec_3_biology_fr from './g_sec-3_biology_fr.json';
-import g_sec_3_chemistry_ar from './g_sec-3_chemistry_ar.json';
-import g_sec_3_ict_ar from './g_sec-3_ict_ar.json';
-import g_sec_3_ict_en from './g_sec-3_ict_en.json';
-import g_sec_3_math_applied_ar from './g_sec-3_math-applied_ar.json';
-import g_sec_3_math_applied_en from './g_sec-3_math-applied_en.json';
-import g_sec_3_math_applied_fr from './g_sec-3_math-applied_fr.json';
-import g_sec_3_math_pure_ar from './g_sec-3_math-pure_ar.json';
-import g_sec_3_math_pure_en from './g_sec-3_math-pure_en.json';
-import g_sec_3_math_pure_fr from './g_sec-3_math-pure_fr.json';
-import g_sec_3_national_ed_ar from './g_sec-3_national-ed_ar.json';
-import g_sec_3_physics_ar from './g_sec-3_physics_ar.json';
-import g_sec_3_psychology_ar from './g_sec-3_psychology_ar.json';
-import g_sec_3_religion_christian_any from './g_sec-3_religion-christian_any.json';
-import g_sec_3_second_english_any from './g_sec-3_second-english_any.json';
-import g_sec_3_second_german_any from './g_sec-3_second-german_any.json';
-import g_sec_3_second_italian_any from './g_sec-3_second-italian_any.json';
-import g_sec_3_statistics_ar from './g_sec-3_statistics_ar.json';
-import g_sec_3_statistics_en from './g_sec-3_statistics_en.json';
-import g_sec_3_statistics_fr from './g_sec-3_statistics_fr.json';
 /**
- * Generated banks, one per book. Rebuild this file with:
- *   python3 scripts/curriculum/register_banks.py
- * See docs/curriculum-pipeline.md.
+ * بنوك الأسئلة: فهرس صغير بيتحمّل مرة، والبنك نفسه عند الطلب.
+ *
+ * المانيفست والبنوك ملفات ساكنة تحت `/data/questions/`، مش جوّه حزمة
+ * الجافاسكريبت: كده فتح لوحة الطالب ما بينزّلش أي بيانات أسئلة، وفتح درس
+ * بينزّل بنك واحد بس. الملفات دي مولّدة بـ:
+ *   npm run questions:index
+ * شوف scripts/build-question-index.ts.
  */
-const BANKS: Record<string, QuestionBank> = {
-  'a|prep-1|arabic|any': a_prep_1_arabic_any as QuestionBank,
-  'a|prep-1|usul-din|any': a_prep_1_usul_din_any as QuestionBank,
-  'a|prep-2|arabic|any': a_prep_2_arabic_any as QuestionBank,
-  'a|prep-2|fiqh-hanafi|any': a_prep_2_fiqh_hanafi_any as QuestionBank,
-  'a|prep-2|fiqh-maliki|any': a_prep_2_fiqh_maliki_any as QuestionBank,
-  'a|prep-2|fiqh-shafii|any': a_prep_2_fiqh_shafii_any as QuestionBank,
-  'a|prep-2|usul-din|any': a_prep_2_usul_din_any as QuestionBank,
-  'a|prep-3|arabic|any': a_prep_3_arabic_any as QuestionBank,
-  'a|prep-3|fiqh-hanafi|any': a_prep_3_fiqh_hanafi_any as QuestionBank,
-  'a|prep-3|fiqh-maliki|any': a_prep_3_fiqh_maliki_any as QuestionBank,
-  'a|prep-3|fiqh-shafii|any': a_prep_3_fiqh_shafii_any as QuestionBank,
-  'a|prep-3|hadith-sira|any': a_prep_3_hadith_sira_any as QuestionBank,
-  'a|prep-3|islamic-culture|any': a_prep_3_islamic_culture_any as QuestionBank,
-  'a|prep-3|tawhid-tafsir|any': a_prep_3_tawhid_tafsir_any as QuestionBank,
-  'a|prep-3|usul-din|any': a_prep_3_usul_din_any as QuestionBank,
-  'a|sec-1|balagha|any': a_sec_1_balagha_any as QuestionBank,
-  'a|sec-1|fiqh-hanafi|any': a_sec_1_fiqh_hanafi_any as QuestionBank,
-  'a|sec-1|fiqh-maliki|any': a_sec_1_fiqh_maliki_any as QuestionBank,
-  'a|sec-1|fiqh-shafii|any': a_sec_1_fiqh_shafii_any as QuestionBank,
-  'a|sec-1|hadith|any': a_sec_1_hadith_any as QuestionBank,
-  'a|sec-1|islamic-culture|any': a_sec_1_islamic_culture_any as QuestionBank,
-  'a|sec-1|mantiq|any': a_sec_1_mantiq_any as QuestionBank,
-  'a|sec-1|mutalaa|any': a_sec_1_mutalaa_any as QuestionBank,
-  'a|sec-1|nahw|any': a_sec_1_nahw_any as QuestionBank,
-  'a|sec-1|sarf|any': a_sec_1_sarf_any as QuestionBank,
-  'a|sec-1|tafsir|any': a_sec_1_tafsir_any as QuestionBank,
-  'a|sec-1|tarikh-adab|any': a_sec_1_tarikh_adab_any as QuestionBank,
-  'a|sec-1|tawhid|any': a_sec_1_tawhid_any as QuestionBank,
-  'a|sec-2|arud|any': a_sec_2_arud_any as QuestionBank,
-  'a|sec-2|balagha|any': a_sec_2_balagha_any as QuestionBank,
-  'a|sec-2|fiqh-hanafi|any': a_sec_2_fiqh_hanafi_any as QuestionBank,
-  'a|sec-2|fiqh-maliki|any': a_sec_2_fiqh_maliki_any as QuestionBank,
-  'a|sec-2|fiqh-shafii|any': a_sec_2_fiqh_shafii_any as QuestionBank,
-  'a|sec-2|firaq|any': a_sec_2_firaq_any as QuestionBank,
-  'a|sec-2|hadith|any': a_sec_2_hadith_any as QuestionBank,
-  'a|sec-2|mutalaa|any': a_sec_2_mutalaa_any as QuestionBank,
-  'a|sec-2|nahw|any': a_sec_2_nahw_any as QuestionBank,
-  'a|sec-2|sarf|any': a_sec_2_sarf_any as QuestionBank,
-  'a|sec-2|tafsir|any': a_sec_2_tafsir_any as QuestionBank,
-  'a|sec-2|tawhid|any': a_sec_2_tawhid_any as QuestionBank,
-  'a|sec-3|balagha|any': a_sec_3_balagha_any as QuestionBank,
-  'a|sec-3|fiqh-hanafi|any': a_sec_3_fiqh_hanafi_any as QuestionBank,
-  'a|sec-3|fiqh-maliki|any': a_sec_3_fiqh_maliki_any as QuestionBank,
-  'a|sec-3|fiqh-shafii|any': a_sec_3_fiqh_shafii_any as QuestionBank,
-  'a|sec-3|hadith|any': a_sec_3_hadith_any as QuestionBank,
-  'a|sec-3|mirath|any': a_sec_3_mirath_any as QuestionBank,
-  'a|sec-3|mutalaa|any': a_sec_3_mutalaa_any as QuestionBank,
-  'a|sec-3|tarikh-adab|any': a_sec_3_tarikh_adab_any as QuestionBank,
-  'a|sec-3|tawhid|any': a_sec_3_tawhid_any as QuestionBank,
-  'b|sec-2|accounting|ar': b_sec_2_accounting_ar as QuestionBank,
-  'b|sec-2|accounting|en': b_sec_2_accounting_en as QuestionBank,
-  'b|sec-2|arabic|any': b_sec_2_arabic_any as QuestionBank,
-  'b|sec-2|business-admin|en': b_sec_2_business_admin_en as QuestionBank,
-  'b|sec-2|business-admin|fr': b_sec_2_business_admin_fr as QuestionBank,
-  'b|sec-2|chemistry|ar': b_sec_2_chemistry_ar as QuestionBank,
-  'b|sec-2|chemistry|en': b_sec_2_chemistry_en as QuestionBank,
-  'b|sec-2|chemistry|fr': b_sec_2_chemistry_fr as QuestionBank,
-  'b|sec-2|english|any': b_sec_2_english_any as QuestionBank,
-  'b|sec-2|financial-literacy|ar': b_sec_2_financial_literacy_ar as QuestionBank,
-  'b|sec-2|history|any': b_sec_2_history_any as QuestionBank,
-  'b|sec-2|math|ar': b_sec_2_math_ar as QuestionBank,
-  'b|sec-2|math|en': b_sec_2_math_en as QuestionBank,
-  'b|sec-2|math|fr': b_sec_2_math_fr as QuestionBank,
-  'b|sec-2|physics|ar': b_sec_2_physics_ar as QuestionBank,
-  'b|sec-2|physics|en': b_sec_2_physics_en as QuestionBank,
-  'b|sec-2|programming|ar': b_sec_2_programming_ar as QuestionBank,
-  'b|sec-2|programming|en': b_sec_2_programming_en as QuestionBank,
-  'b|sec-2|psychology|any': b_sec_2_psychology_any as QuestionBank,
-  'b|sec-2|second-chinese|any': b_sec_2_second_chinese_any as QuestionBank,
-  'b|sec-2|second-english|any': b_sec_2_second_english_any as QuestionBank,
-  'b|sec-2|second-french|any': b_sec_2_second_french_any as QuestionBank,
-  'b|sec-2|second-spanish|any': b_sec_2_second_spanish_any as QuestionBank,
-  'g|prep-1|ict|ar': g_prep_1_ict_ar as QuestionBank,
-  'g|prep-1|library|any': g_prep_1_library_any as QuestionBank,
-  'g|prep-1|theatre|any': g_prep_1_theatre_any as QuestionBank,
-  'g|prep-2|agri-skills|any': g_prep_2_agri_skills_any as QuestionBank,
-  'g|prep-2|arabic|any': g_prep_2_arabic_any as QuestionBank,
-  'g|prep-2|english|any': g_prep_2_english_any as QuestionBank,
-  'g|prep-2|ict|ar': g_prep_2_ict_ar as QuestionBank,
-  'g|prep-2|ict|en': g_prep_2_ict_en as QuestionBank,
-  'g|prep-2|industry-skills|any': g_prep_2_industry_skills_any as QuestionBank,
-  'g|prep-2|library|any': g_prep_2_library_any as QuestionBank,
-  'g|prep-2|math|ar': g_prep_2_math_ar as QuestionBank,
-  'g|prep-2|math|en': g_prep_2_math_en as QuestionBank,
-  'g|prep-2|math|fr': g_prep_2_math_fr as QuestionBank,
-  'g|prep-2|religion-christian|any': g_prep_2_religion_christian_any as QuestionBank,
-  'g|prep-2|religion-islamic|any': g_prep_2_religion_islamic_any as QuestionBank,
-  'g|prep-2|science|ar': g_prep_2_science_ar as QuestionBank,
-  'g|prep-2|science|en': g_prep_2_science_en as QuestionBank,
-  'g|prep-2|science|fr': g_prep_2_science_fr as QuestionBank,
-  'g|prep-2|second-english|any': g_prep_2_second_english_any as QuestionBank,
-  'g|prep-2|second-italian|any': g_prep_2_second_italian_any as QuestionBank,
-  'g|prep-2|social|any': g_prep_2_social_any as QuestionBank,
-  'g|prep-3|arabic|ar': g_prep_3_arabic_ar as QuestionBank,
-  'g|prep-3|ict|ar': g_prep_3_ict_ar as QuestionBank,
-  'g|prep-3|ict|en': g_prep_3_ict_en as QuestionBank,
-  'g|prep-3|math|ar': g_prep_3_math_ar as QuestionBank,
-  'g|prep-3|math|en': g_prep_3_math_en as QuestionBank,
-  'g|prep-3|math|fr': g_prep_3_math_fr as QuestionBank,
-  'g|prep-3|religion-christian|any': g_prep_3_religion_christian_any as QuestionBank,
-  'g|prep-3|religion-islamic|any': g_prep_3_religion_islamic_any as QuestionBank,
-  'g|prep-3|science|ar': g_prep_3_science_ar as QuestionBank,
-  'g|prep-3|science|en': g_prep_3_science_en as QuestionBank,
-  'g|prep-3|science|fr': g_prep_3_science_fr as QuestionBank,
-  'g|prep-3|social|ar': g_prep_3_social_ar as QuestionBank,
-  'g|sec-1|arabic|ar': g_sec_1_arabic_ar as QuestionBank,
-  'g|sec-1|english|any': g_sec_1_english_any as QuestionBank,
-  'g|sec-1|history|ar': g_sec_1_history_ar as QuestionBank,
-  'g|sec-1|integrated-science|ar': g_sec_1_integrated_science_ar as QuestionBank,
-  'g|sec-1|integrated-science|en': g_sec_1_integrated_science_en as QuestionBank,
-  'g|sec-1|math|ar': g_sec_1_math_ar as QuestionBank,
-  'g|sec-1|math|en': g_sec_1_math_en as QuestionBank,
-  'g|sec-1|math|fr': g_sec_1_math_fr as QuestionBank,
-  'g|sec-1|philosophy|ar': g_sec_1_philosophy_ar as QuestionBank,
-  'g|sec-1|programming|ar': g_sec_1_programming_ar as QuestionBank,
-  'g|sec-1|programming|en': g_sec_1_programming_en as QuestionBank,
-  'g|sec-1|religion-christian|any': g_sec_1_religion_christian_any as QuestionBank,
-  'g|sec-1|religion-islamic|any': g_sec_1_religion_islamic_any as QuestionBank,
-  'g|sec-1|second-english|any': g_sec_1_second_english_any as QuestionBank,
-  'g|sec-1|second-german|any': g_sec_1_second_german_any as QuestionBank,
-  'g|sec-1|second-italian|any': g_sec_1_second_italian_any as QuestionBank,
-  'g|sec-1|second-spanish|any': g_sec_1_second_spanish_any as QuestionBank,
-  'g|sec-2|arabic-grammar|ar': g_sec_2_arabic_grammar_ar as QuestionBank,
-  'g|sec-2|arabic|ar': g_sec_2_arabic_ar as QuestionBank,
-  'g|sec-2|chemistry|ar': g_sec_2_chemistry_ar as QuestionBank,
-  'g|sec-2|chemistry|en': g_sec_2_chemistry_en as QuestionBank,
-  'g|sec-2|chemistry|fr': g_sec_2_chemistry_fr as QuestionBank,
-  'g|sec-2|citizenship|ar': g_sec_2_citizenship_ar as QuestionBank,
-  'g|sec-2|geography|ar': g_sec_2_geography_ar as QuestionBank,
-  'g|sec-2|history|ar': g_sec_2_history_ar as QuestionBank,
-  'g|sec-2|ict|en': g_sec_2_ict_en as QuestionBank,
-  'g|sec-2|math-applied|ar': g_sec_2_math_applied_ar as QuestionBank,
-  'g|sec-2|math-applied|fr': g_sec_2_math_applied_fr as QuestionBank,
-  'g|sec-2|math-general|en': g_sec_2_math_general_en as QuestionBank,
-  'g|sec-2|math-pure|ar': g_sec_2_math_pure_ar as QuestionBank,
-  'g|sec-2|math-pure|en': g_sec_2_math_pure_en as QuestionBank,
-  'g|sec-2|physics|ar': g_sec_2_physics_ar as QuestionBank,
-  'g|sec-2|physics|en': g_sec_2_physics_en as QuestionBank,
-  'g|sec-2|physics|fr': g_sec_2_physics_fr as QuestionBank,
-  'g|sec-2|psychology|ar': g_sec_2_psychology_ar as QuestionBank,
-  'g|sec-2|religion-islamic|any': g_sec_2_religion_islamic_any as QuestionBank,
-  'g|sec-2|second-german|any': g_sec_2_second_german_any as QuestionBank,
-  'g|sec-3|arabic|ar': g_sec_3_arabic_ar as QuestionBank,
-  'g|sec-3|biology|ar': g_sec_3_biology_ar as QuestionBank,
-  'g|sec-3|biology|en': g_sec_3_biology_en as QuestionBank,
-  'g|sec-3|biology|fr': g_sec_3_biology_fr as QuestionBank,
-  'g|sec-3|chemistry|ar': g_sec_3_chemistry_ar as QuestionBank,
-  'g|sec-3|ict|ar': g_sec_3_ict_ar as QuestionBank,
-  'g|sec-3|ict|en': g_sec_3_ict_en as QuestionBank,
-  'g|sec-3|math-applied|ar': g_sec_3_math_applied_ar as QuestionBank,
-  'g|sec-3|math-applied|en': g_sec_3_math_applied_en as QuestionBank,
-  'g|sec-3|math-applied|fr': g_sec_3_math_applied_fr as QuestionBank,
-  'g|sec-3|math-pure|ar': g_sec_3_math_pure_ar as QuestionBank,
-  'g|sec-3|math-pure|en': g_sec_3_math_pure_en as QuestionBank,
-  'g|sec-3|math-pure|fr': g_sec_3_math_pure_fr as QuestionBank,
-  'g|sec-3|national-ed|ar': g_sec_3_national_ed_ar as QuestionBank,
-  'g|sec-3|physics|ar': g_sec_3_physics_ar as QuestionBank,
-  'g|sec-3|psychology|ar': g_sec_3_psychology_ar as QuestionBank,
-  'g|sec-3|religion-christian|any': g_sec_3_religion_christian_any as QuestionBank,
-  'g|sec-3|second-english|any': g_sec_3_second_english_any as QuestionBank,
-  'g|sec-3|second-german|any': g_sec_3_second_german_any as QuestionBank,
-  'g|sec-3|second-italian|any': g_sec_3_second_italian_any as QuestionBank,
-  'g|sec-3|statistics|ar': g_sec_3_statistics_ar as QuestionBank,
-  'g|sec-3|statistics|en': g_sec_3_statistics_en as QuestionBank,
-  'g|sec-3|statistics|fr': g_sec_3_statistics_fr as QuestionBank
+import type { QuestionBank } from '../../lib/questions';
+import { metaFor, type BankMeta, type Manifest } from '../../lib/questionIndex';
+
+const BASE = '/data/questions/';
+/** كام بنك نخلّي في الذاكرة. أكبر بنك ٢.٨ ميجا نص، فستة رقم آمن على موبايل */
+const CACHE_LIMIT = 6;
+
+const getJson = async <T,>(file: string): Promise<T> => {
+  const res = await fetch(`${BASE}${file}`);
+  if (!res.ok) throw new Error(`${file}: HTTP ${res.status}`);
+  return (await res.json()) as T;
 };
 
-export const bankFor = (bookKey: string): QuestionBank | null => BANKS[bookKey] ?? null;
-export const allBanks = (): QuestionBank[] => Object.values(BANKS);
+let manifestPromise: Promise<Manifest> | null = null;
+
+/** فهرس البنوك. طلب واحد مشترك، والفشل بيتشال عشان «حاول تاني» يبقى بيعمل حاجة */
+export const loadManifest = (): Promise<Manifest> => {
+  if (!manifestPromise) {
+    manifestPromise = getJson<Manifest>('manifest.json').catch(err => {
+      manifestPromise = null;
+      throw err;
+    });
+  }
+  return manifestPromise;
+};
+
+const banks = new Map<string, Promise<QuestionBank>>();
+const recent: string[] = [];
+
+/**
+ * تحميل بنك واحد. الطلبات المتكررة بتتشارك نفس الوعد، والفشل بيتشال من الكاش
+ * عشان زرار «حاول تاني» يبقى بيعمل حاجة فعلًا.
+ */
+export const loadBank = async (bookKey: string): Promise<QuestionBank> => {
+  const cached = banks.get(bookKey);
+  if (cached) return cached;
+  const manifest = await loadManifest();
+  const meta: BankMeta | null = metaFor(manifest, bookKey);
+  if (!meta) throw new Error(`bank not in the index: ${bookKey}`);
+  const pending = getJson<QuestionBank>(meta.file)
+    .then(bank => {
+      recent.push(bookKey);
+      while (recent.length > CACHE_LIMIT) {
+        const old = recent.shift();
+        if (old && old !== bookKey) banks.delete(old);
+      }
+      return bank;
+    })
+    .catch(err => {
+      banks.delete(bookKey);
+      throw err;
+    });
+  banks.set(bookKey, pending);
+  return pending;
+};

@@ -13,7 +13,12 @@ import { CurriculumScreen } from './CurriculumScreen';
 import { buildTodayNote } from '../../lib/todayNote';
 import { track } from '../../lib/analytics';
 import { subscribeHidden } from '../../lib/questionOverrides';
-import { StudentQuestions } from './StudentQuestions';
+import type { HiddenByLesson } from '../../lib/questionIndex';
+// صفحة الأسئلة معاها فهرس البنوك (٤٤٠ كيلو)، فبتتحمّل لما الطالب يفتح التبويب
+// مش مع لوحة الطالب نفسها.
+const StudentQuestions = React.lazy(() =>
+  import('./StudentQuestions').then(m => ({ default: m.StudentQuestions }))
+);
 import { WeekRhythm } from './WeekRhythm';
 import { overdueSessions, rescheduleOverdue } from '../../lib/reschedule';
 import { formatDateAr, planProgressPercent } from '../../lib/planEngine';
@@ -55,8 +60,10 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
 }) => {
   const [activeSubTab, setActiveSubTab] = useState<SubTab>('home');
   // الأسئلة اللي الإدارة شالتها — الطالب مش بيشوفها
-  const [hiddenQuestions, setHiddenQuestions] = useState<Set<string>>(new Set());
-  useEffect(() => subscribeHidden(setHiddenQuestions), []);
+  // الأسئلة اللي الإدارة شالتها، مجمّعة لكل درس — عدّاد الدرس بيتقرا من فهرس
+  // البنوك من غير ما ينزّل بنك
+  const [hiddenByLesson, setHiddenByLesson] = useState<HiddenByLesson>(new Map());
+  useEffect(() => subscribeHidden((_ids, byLesson) => setHiddenByLesson(byLesson)), []);
   const [showBuilder, setShowBuilder] = useState(false);
   const [showPlans, setShowPlans] = useState(false);
   const openPlans = () => {
@@ -358,12 +365,20 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
 
         {/* ---------- CURRICULUM (منهج سنتي) ---------- */}
         {activeSubTab === 'questions' && (
-          <StudentQuestions
-            isArabic={isArabic}
-            stageId={student.curriculumStageId}
-            hidden={hiddenQuestions}
-            todaySessions={todaySessions}
-          />
+          <React.Suspense
+            fallback={
+              <p className="text-xs text-slate-500 px-1">
+                {isArabic ? 'بنجهّز الأسئلة…' : 'Loading the questions…'}
+              </p>
+            }
+          >
+            <StudentQuestions
+              isArabic={isArabic}
+              stageId={student.curriculumStageId}
+              hiddenByLesson={hiddenByLesson}
+              todaySessions={todaySessions}
+            />
+          </React.Suspense>
         )}
 
         {activeSubTab === 'curriculum' && (

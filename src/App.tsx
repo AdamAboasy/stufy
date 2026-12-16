@@ -49,6 +49,7 @@ import { subscribeAuditLogs, pushAuditLog } from './lib/auditService';
 import { initAnalytics } from './lib/firebase';
 import { track } from './lib/analytics';
 import { subscribeHidden } from './lib/questionOverrides';
+import type { HiddenByLesson } from './lib/questionIndex';
 import { generateStudentCode } from './lib/ids';
 import { initialsAvatar } from './lib/avatar';
 import { clampDailyHours } from './lib/studyHours';
@@ -1369,6 +1370,8 @@ export const App: React.FC = () => {
   const [updateReady, setUpdateReady] = useState(false);
   // الأسئلة المولّدة اللي الإدارة شالتها — الطالب مش بيشوفها
   const [hiddenQuestions, setHiddenQuestions] = useState<Set<string>>(new Set());
+  // نفس الأسئلة مجمّعة لكل درس — بتخلي عدّاد الدرس يتقرا من فهرس البنوك
+  const [hiddenByLesson, setHiddenByLesson] = useState<HiddenByLesson>(new Map());
 
   // أول فتح في يوم تاني — أهم رقم في التطبيق
   useEffect(() => {
@@ -1393,7 +1396,10 @@ export const App: React.FC = () => {
 
   useEffect(() => {
     if (!isAdminRole(session?.role)) return;
-    return subscribeHidden(setHiddenQuestions);
+    return subscribeHidden((ids, byLesson) => {
+      setHiddenQuestions(ids);
+      setHiddenByLesson(byLesson);
+    });
   }, [session?.role]);
 
   useEffect(() => {
@@ -1858,7 +1864,7 @@ export const App: React.FC = () => {
         )}
 
         {activeTab === 'questions' && (
-          <QuestionsReview isArabic={isArabic} hidden={hiddenQuestions} />
+          <QuestionsReview isArabic={isArabic} hidden={hiddenQuestions} hiddenByLesson={hiddenByLesson} />
         )}
 
         {activeTab === 'measurement' && (

@@ -4,12 +4,13 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build && node scripts/postbuild.ts",
-    "next": "vite build && node scripts/postbuild.ts",
+    "dev": "npm run questions:index && vite",
+    "build": "npm run questions:index && vite build && node scripts/postbuild.ts",
+    "next": "npm run questions:index && vite build && node scripts/postbuild.ts",
     "preview": "vite preview",
     "test": "node --import tsx --test tests/*.test.ts",
-    "typecheck:api": "tsc -p tsconfig.api.json"
+    "typecheck:api": "tsc -p tsconfig.api.json",
+    "questions:index": "tsx scripts/build-question-index.ts"
   },
   "dependencies": {
     "clsx": "^2.1.1",

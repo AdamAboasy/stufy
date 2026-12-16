@@ -10,9 +10,11 @@ book, and another worker takes another.
 ## 0. What you are producing
 
 One JSON file in `src/data/questions/` holding objective questions generated
-from the text of one Ministry textbook, plus the registration of that file in
-`src/data/questions/index.ts`. Nothing else. No app code changes, no styling, no
-new dependencies.
+from the text of one Ministry textbook, plus its registration in the generated
+`src/data/questions/manifest.json` (run `python3 scripts/curriculum/register_banks.py`,
+which also copies the banks to `public/data/questions/` where the app fetches
+them one at a time). Nothing else. No app code changes, no styling, no new
+dependencies.
 
 Four rules, non-negotiable, from the product owner:
 
@@ -495,10 +497,13 @@ in `lessons[]`, that every question has a numeric `sourcePage`, and that the
   `.json`. `g|sec-3|statistics|ar` becomes `g_sec-3_statistics_ar.json`. The
   builder does this for you and refuses nothing else, so one worker per book key
   means one file per worker.
-- `src/data/questions/index.ts` is shared. Never edit it by hand: run
+- `src/data/questions/manifest.json` is shared. Never edit it by hand: run
   `python3 scripts/curriculum/register_banks.py`, which rebuilds it from the files
-  on disk in sorted order. Two workers who both run it end up with the same file,
-  so the only conflict is a trivial one you resolve by running it again.
+  on disk in sorted order (and re-copies the banks to `public/data/questions/`).
+  Two workers who both run it end up with the same file, so the only conflict is a
+  trivial one you resolve by running it again. The app reads the banks and the
+  manifest from `public/data/questions/` at runtime, so the build copies them
+  first (`npm run questions:index`, wired into `dev` and `build`).
 - `.cache/` is per book and git-ignored. Never commit it.
 - Do not touch another worker's book, and do not reformat a bank you did not
   build.

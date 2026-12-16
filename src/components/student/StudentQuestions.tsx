@@ -1,15 +1,18 @@
-import React, { useMemo, useState } from 'react';
-import { ListChecks, Sparkles } from 'lucide-react';
-import { allBanks } from '../../data/questions';
-import { lessonForPages, lessonQuestionCounts, lessonsWithAnyQuestions, type LessonRange } from '../../lib/questions';
+import React, { useEffect, useMemo, useState } from 'react';
+import { ListChecks, Sparkles, X } from 'lucide-react';
+import { loadBank, loadManifest } from '../../data/questions';
+import type { QuestionBank } from '../../lib/questions';
+import { lessonForPagesIn, lessonsWithQuestions, metasForStage, visibleCounts, type BankMeta, type HiddenByLesson, type LessonView, type Manifest } from '../../lib/questionIndex';
 import type { StudySession } from '../../types';
 import { dirProps } from '../../lib/bidi';
+import { useModalEscape } from '../../lib/useModalEscape';
 import { LessonQuiz } from './LessonQuiz';
 
 interface Props {
   isArabic: boolean;
   stageId?: string;
-  hidden: Set<string>;
+  /** الأسئلة المشالة مجمّعة لكل درس — العداد بيتقرا من المانيفست من غير تحميل بنك */
+  hiddenByLesson?: HiddenByLesson;
   /** جلسات النهاردة: بنستخدمها نطلّع الدرس من نطاق الصفحات، مش بجدول ربط ثابت */
   todaySessions?: StudySession[];
 }
@@ -17,32 +20,100 @@ interface Props {
 /**
  * صفحة «أسئلتي» للطالب: الدروس اللي عندها أسئلة، والدرس اللي جاي من جلسة
  * النهاردة بيتحدد بتقاطع الصفحات مع الكتاب.
+ *
+ * القايمة والعدادات بتتقري من فهرس البنوك (٢٦٠ كيلو). البنك نفسه (ممكن يوصل
+ * ٢.٨ ميجا) بيتحمّل لما الطالب يفتح درس، وبنك واحد بس.
  */
 /** جمع عربي مبسّط للعدّاد: سؤال / سؤالان / أسئلة */
 const qWord = (n: number): string => (n === 1 ? 'سؤال' : n === 2 ? 'سؤالان' : 'أسئلة');
 
-export const StudentQuestions: React.FC<Props> = ({ isArabic, stageId, hidden, todaySessions = [] }) => {
-  const banks = useMemo(
-    () => allBanks().filter(b => !stageId || b.bookKey.split('|')[1] === stageId),
-    [stageId]
-  );
-  const [open, setOpen] = useState<{ lesson: LessonRange; bookKey: string } | null>(null);
+export const StudentQuestions: React.FC<Props> = ({ isArabic, stageId, hiddenByLesson, todaySessions = [] }) => {
+  const [manifest, setManifest] = useState<Manifest | null>(null);
+  const [manifestError, setManifestError] = useState<string | null>(null);
+  const [manifestAttempt, setManifestAttempt] = useState(0);
+
+  useEffect(() => {
+    let live = true;
+    setManifestError(null);
+    loadManifest()
+      .then(loaded => {
+        if (live) setManifest(loaded);
+      })
+      .catch(err => {
+        if (live) setManifestError(err instanceof Error ? err.message : String(err));
+      });
+    return () => {
+      live = false;
+    };
+  }, [manifestAttempt]);
+
+  const metas = useMemo(() => (manifest ? metasForStage(manifest, stageId) : []), [manifest, stageId]);
+  const [open, setOpen] = useState<{ meta: BankMeta; lesson: LessonView } | null>(null);
+  const [bank, setBank] = useState<QuestionBank | null>(null);
+  const [loadError, setLoadError] = useState<string | null>(null);
+  const [attempt, setAttempt] = useState(0);
+
+  const openKey = open?.meta.bookKey ?? null;
+  const close = React.useCallback(() => setOpen(null), []);
+  useModalEscape(open !== null, close);
+
+  useEffect(() => {
+    if (!openKey) {
+      setBank(null);
+      setLoadError(null);
+      return;
+    }
+    let live = true;
+    setBank(null);
+    setLoadError(null);
+    loadBank(openKey)
+      .then(loaded => {
+        if (live) setBank(loaded);
+      })
+      .catch(err => {
+        if (live) setLoadError(err instanceof Error ? err.message : String(err));
+      });
+    return () => {
+      live = false;
+    };
+  }, [openKey, attempt]);
 
   const fromSessions = useMemo(() => {
-    const found: Array<{ lesson: LessonRange; bookKey: string }> = [];
-    for (const bank of banks) {
-      for (const s of todaySessions) {
-        const lesson = lessonForPages(bank, s.pageFrom, s.pageTo);
-        const counts = lesson && lessonQuestionCounts(bank, lesson.lessonId, hidden);
-        if (lesson && counts && counts.graded + counts.reviewed > 0) {
-          if (!found.some(f => f.lesson.lessonId === lesson.lessonId)) found.push({ lesson, bookKey: bank.bookKey });
-        }
+    const found: Array<{ lesson: LessonView; meta: BankMeta }> = [];
+    for (const meta of metas) {
+      for (const session of todaySessions) {
+        const lesson = lessonForPagesIn(meta, session.pageFrom, session.pageTo);
+        if (!lesson) continue;
+        if (visibleCounts(lesson, hiddenByLesson).total === 0) continue;
+        if (!found.some(f => f.lesson.lessonId === lesson.lessonId)) found.push({ lesson, meta });
       }
     }
     return found;
-  }, [banks, todaySessions, hidden]);
+  }, [metas, todaySessions, hiddenByLesson]);
 
-  if (banks.length === 0) {
+  if (!manifest) {
+    return manifestError ? (
+      <div className="space-y-2 px-1">
+        <p className="text-xs text-rose-700">
+          {isArabic ? 'فهرس الأسئلة ما نزلش.' : 'The question index did not load.'}
+        </p>
+        <button
+          type="button"
+          onClick={() => setManifestAttempt(n => n + 1)}
+          className="min-h-[44px] px-3 rounded-xl bg-brand-blue text-white text-xs font-bold"
+        >
+          {isArabic ? 'حاول تاني' : 'Try again'}
+        </button>
+      </div>
+    ) : (
+      <p className="text-xs text-slate-500 px-1 flex items-center gap-2">
+        <span className="inline-block w-3.5 h-3.5 rounded-full border-2 border-slate-300 border-t-brand-blue animate-spin" aria-hidden="true" />
+        {isArabic ? 'بنجهّز الأسئلة…' : 'Loading the questions…'}
+      </p>
+    );
+  }
+
+  if (metas.length === 0) {
     return (
       <p className="text-xs text-slate-500 px-1">
         {isArabic ? 'لسه مفيش أسئلة لسنتك. بنجهّزها كتاب كتاب.' : 'No questions for your year yet.'}
@@ -62,10 +133,10 @@ export const StudentQuestions: React.FC<Props> = ({ isArabic, stageId, hidden, t
       {fromSessions.length > 0 && (
         <div className="space-y-2">
           <h3 className="text-xs font-black text-slate-800">{isArabic ? 'من جلسة النهاردة' : 'From today’s session'}</h3>
-          {fromSessions.map(({ lesson, bookKey }) => (
+          {fromSessions.map(({ lesson, meta }) => (
             <button
               key={lesson.lessonId}
-              onClick={() => setOpen({ lesson, bookKey })}
+              onClick={() => setOpen({ lesson, meta })}
               className="w-full min-h-[44px] flex items-center justify-between gap-2 rounded-xl border border-brand-blue/40 bg-brand-blue/10 px-3 py-2 text-start"
             >
               <span className="text-xs font-bold text-slate-800">{lesson.title}</span>
@@ -75,22 +146,22 @@ export const StudentQuestions: React.FC<Props> = ({ isArabic, stageId, hidden, t
         </div>
       )}
 
-      {banks.map(bank => {
-        const lessons = lessonsWithAnyQuestions(bank, hidden);
+      {metas.map(meta => {
+        const lessons = lessonsWithQuestions(meta, hiddenByLesson);
         if (lessons.length === 0) return null;
         return (
-          <div key={bank.bookKey} className="space-y-2">
+          <div key={meta.bookKey} className="space-y-2">
             <h3 className="text-xs font-black text-slate-800 flex items-center gap-1.5">
               <ListChecks className="w-4 h-4 text-slate-500" aria-hidden="true" />
-              {bank.bookKey.split('|')[2]}
+              {meta.bookKey.split('|')[2]}
             </h3>
             <ul className="divide-y divide-line rounded-xl border border-line bg-surface-raised">
               {lessons.map(lesson => {
-                const counts = lessonQuestionCounts(bank, lesson.lessonId, hidden);
+                const counts = visibleCounts(lesson, hiddenByLesson);
                 return (
                   <li key={lesson.lessonId}>
                     <button
-                      onClick={() => setOpen({ lesson, bookKey: bank.bookKey })}
+                      onClick={() => setOpen({ lesson, meta })}
                       className="w-full min-h-[44px] flex items-center justify-between gap-2 px-3 py-2 text-start"
                     >
                       <span className="text-xs text-slate-700" {...dirProps(lesson.title)}>{lesson.title}</span>
@@ -113,14 +184,56 @@ export const StudentQuestions: React.FC<Props> = ({ isArabic, stageId, hidden, t
         );
       })}
 
-      {open && (
+      {open && bank && (
         <LessonQuiz
           isArabic={isArabic}
-          bank={allBanks().find(b => b.bookKey === open.bookKey)!}
+          bank={bank}
           lessonId={open.lesson.lessonId}
           lessonTitle={open.lesson.title}
-          onClose={() => setOpen(null)}
+          onClose={close}
         />
+      )}
+
+      {open && !bank && (
+        <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-900/40 p-3" role="dialog" aria-modal="true">
+          <div className="w-full max-w-lg rounded-2xl bg-surface-raised border border-line shadow-lg">
+            <div className="flex items-start justify-between gap-3 border-b border-line px-4 py-3">
+              <div>
+                <h2 className="text-sm font-black text-slate-900">{isArabic ? 'اختبر نفسك' : 'Check yourself'}</h2>
+                <p className="text-[11px] text-slate-500 mt-0.5" {...dirProps(open.lesson.title)}>{open.lesson.title}</p>
+              </div>
+              <button
+                type="button"
+                onClick={close}
+                aria-label={isArabic ? 'اقفل' : 'Close'}
+                className="min-h-[44px] min-w-[44px] inline-flex items-center justify-center rounded-xl text-slate-500"
+              >
+                <X className="w-4 h-4" aria-hidden="true" />
+              </button>
+            </div>
+            <div className="px-4 py-6 space-y-3">
+              {loadError ? (
+                <>
+                  <p className="text-xs text-rose-700">
+                    {isArabic ? 'أسئلة الدرس ما نزلتش. جرّب تاني.' : 'The lesson questions did not load. Try again.'}
+                  </p>
+                  <button
+                    type="button"
+                    onClick={() => setAttempt(n => n + 1)}
+                    className="w-full min-h-[44px] rounded-xl bg-brand-blue text-white text-xs font-bold"
+                  >
+                    {isArabic ? 'حاول تاني' : 'Try again'}
+                  </button>
+                </>
+              ) : (
+                <p className="text-xs text-slate-600 flex items-center justify-center gap-2">
+                  <span className="inline-block w-3.5 h-3.5 rounded-full border-2 border-slate-300 border-t-brand-blue animate-spin" aria-hidden="true" />
+                  {isArabic ? 'بنجهّز أسئلة الدرس…' : 'Loading the lesson questions…'}
+                </p>
+              )}
+            </div>
+          </div>
+        </div>
       )}
     </div>
   );
