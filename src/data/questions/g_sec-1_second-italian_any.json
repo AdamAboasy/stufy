@@ -1466,12 +1466,12 @@
    "format": "mcq",
    "prompt": "L'articolo indeterminativo maschile davanti a consonante o vocale (libro, amico) è:",
    "options": [
-    "un",
-    "uno",
+    "un (بدون أبوستروف)",
+    "un' (بأبوستروف)",
     "una",
-    "un'"
+    "uno"
    ],
-   "answer": "un",
+   "answer": "un' (بأبوستروف)",
    "generated": true,
    "sourcePage": 23,
    "source": "printed"
@@ -1482,12 +1482,12 @@
    "format": "mcq",
    "prompt": "Davanti a s + consonante e a z (studente, zaino) l'articolo indeterminativo è:",
    "options": [
-    "uno",
-    "un",
+    "un (بدون أبوستروف)",
+    "un' (بأبوستروف)",
     "una",
-    "un'"
+    "uno"
    ],
-   "answer": "uno",
+   "answer": "un' (بأبوستروف)",
    "generated": true,
    "sourcePage": 23,
    "source": "printed"
@@ -1498,12 +1498,12 @@
    "format": "mcq",
    "prompt": "L'articolo indeterminativo femminile davanti a vocale (amica, aula) è:",
    "options": [
-    "un'",
+    "un' (بأبوستروف)",
     "una",
-    "un",
+    "un (بدون أبوستروف)",
     "uno"
    ],
-   "answer": "un'",
+   "answer": "un' (بأبوستروف)",
    "generated": true,
    "sourcePage": 23,
    "source": "printed"
@@ -3332,12 +3332,10 @@
    "format": "mcq",
    "prompt": "Il numero 45 è:",
    "options": [
-    "quarantacinque",
-    "quaranta cinque",
-    "quattro cinque",
-    "quarantina"
+    "quarantacinque (كلمة واحدة)",
+    "quaranta cinque (كلمتين)"
    ],
-   "answer": "quarantacinque",
+   "answer": "quarantacinque (كلمة واحدة)",
    "generated": true,
    "sourcePage": 42,
    "source": "printed"
@@ -4134,12 +4132,11 @@
    "format": "mcq",
    "prompt": "Il verbo 'mangiare' alla 1a persona plurale è:",
    "options": [
-    "mangiamo",
-    "mangiiamo",
-    "mang iamo",
-    "mangamo"
+    "mangiamo (بدون مسافة)",
+    "mang iamo (بمسافة)",
+    "mangi amo"
    ],
-   "answer": "mangiamo",
+   "answer": "mangiamo (بدون مسافة)",
    "generated": true,
    "sourcePage": 82,
    "source": "printed"

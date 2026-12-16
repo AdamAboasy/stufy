@@ -322,12 +322,12 @@
    "format": "mcq",
    "prompt": "درجة غليان كبريتيد الهيدروجين عند الضغط الجوي المعتاد تساوي:",
    "options": [
-    "-61°C",
+    "سالب 61°C",
     "0°C",
     "100°C",
     "61°C"
    ],
-   "answer": "-61°C",
+   "answer": "سالب 61°C",
    "generated": true,
    "sourcePage": 9,
    "source": "authored"
@@ -470,7 +470,7 @@
    "format": "mcq",
    "prompt": "درجة تجمد الماء النقي تساوي ........",
    "options": [
-    "-273 °C",
+    "سالب 273 °C",
     "0 k",
     "273 °C",
     "273 k"
@@ -2252,10 +2252,10 @@
    "options": [
     "0 °C",
     "1.5 °C",
-    "-1.5 °C",
-    "-8 °C"
+    "سالب 1.5 °C",
+    "سالب 8 °C"
    ],
-   "answer": "-8 °C",
+   "answer": "سالب 8 °C",
    "generated": true,
    "sourcePage": 76,
    "source": "printed"
@@ -2396,12 +2396,12 @@
    "format": "mcq",
    "prompt": "تبلغ سرعة الإفلات (الهروب) من جاذبية الأرض حوالي:",
    "options": [
-    "11.2 km/s",
-    "1.12 km/s",
-    "112 km/s",
+    "11.2 km/s (أحد عشر فاصلة اثنان)",
+    "1.12 km/s (واحد فاصلة اثنا عشر)",
+    "112 km/s (مئة واثنا عشر)",
     "21 km/s"
    ],
-   "answer": "11.2 km/s",
+   "answer": "11.2 km/s (أحد عشر فاصلة اثنان)",
    "generated": true,
    "sourcePage": 74,
    "source": "authored"
@@ -3209,16 +3209,16 @@
    "lessonId": "g|sec-1|integrated-science|ar|2",
    "format": "mcq",
    "prompt": "يوضح الشكل ثلاثة أكواب ماء مختلفة الملوحة كثافاتها (X, Y, Z) عند نفس درجة الحرارة. بكل كوب وضعت بيضة متماثلة. ما الترتيب الصحيح لكثافة عينات الماء؟",
-   "answer": "X > Y > Z",
+   "answer": "X > Y > Z (X أكبر من Y أكبر من Z)",
    "sourcePage": 26,
    "source": "printed",
    "image": "/questions/g_sec-1_integrated-science_ar/p026-cup-density-order.webp",
    "generated": true,
    "options": [
-    "X = Y = Z",
-    "X > Y > Z",
-    "Z > Y > X",
-    "Z > Y = X"
+    "X = Y = Z (الثلاثة متساوية)",
+    "X > Y > Z (X أكبر من Y أكبر من Z)",
+    "Z > Y > X (Z أكبر من Y أكبر من X)",
+    "Z > Y = X (Z أكبر من Y وتساوي X)"
    ],
    "id": "g|sec-1|integrated-science|ar|2#21"
   },

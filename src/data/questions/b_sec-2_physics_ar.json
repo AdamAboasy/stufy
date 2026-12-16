@@ -1160,12 +1160,12 @@
    "format": "mcq",
    "prompt": "كمية تحرك جسم تساوي:",
    "options": [
-    "p = mv",
-    "p = m/v",
+    "p = mv (ضرب)",
+    "p = m/v (قسمة)",
     "p = v/m",
     "p = mv^2"
    ],
-   "answer": "p = mv",
+   "answer": "p = mv (ضرب)",
    "generated": true,
    "sourcePage": 38,
    "source": "authored"
@@ -3738,12 +3738,12 @@
    "format": "mcq",
    "prompt": "الشغل الذي تبذله القوة الكهروستاتيكية عند انتقال شحنة بين نقطتين يساوي:",
    "options": [
-    "qVA - qVB",
+    "qVA سالب qVB",
     "qVA + qVB",
-    "VA - VB",
+    "VA سالب VB",
     "q/VA"
    ],
-   "answer": "qVA - qVB",
+   "answer": "qVA سالب qVB",
    "generated": true,
    "sourcePage": 59,
    "source": "authored"
@@ -4068,12 +4068,12 @@
    "format": "mcq",
    "prompt": "البيكوفاراد يساوي:",
    "options": [
-    "10 أس -12 فاراد",
-    "10 أس -6 فاراد",
+    "10 أس سالب 12 فاراد",
+    "10 أس سالب 6 فاراد",
     "10 أس 6 فاراد",
     "فاراد واحد"
    ],
-   "answer": "10 أس -12 فاراد",
+   "answer": "10 أس سالب 12 فاراد",
    "generated": true,
    "sourcePage": 78,
    "source": "authored"

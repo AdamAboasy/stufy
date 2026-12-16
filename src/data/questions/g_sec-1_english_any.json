@@ -107,10 +107,9 @@
     "\"The hieroglyphs carved into temple walls were not just beautiful art; they were a way to record history.\"",
     "\"The Library of Alexandria once gathered knowledge from all over the world.\"",
     "\"Egypt has always played an important role in the world.\"",
-    "\"Merchants traveled along the Nile and across the deserts.\"",
-    "Egypt has always played an important role in the world."
+    "\"Merchants traveled along the Nile and across the deserts.\""
    ],
-   "answer": "Egypt has always played an important role in the world.",
+   "answer": "\"Egypt has always played an important role in the world.\"",
    "generated": true,
    "sourcePage": 13,
    "source": "printed"
@@ -3944,12 +3943,12 @@
    "format": "mcq",
    "prompt": "Which of the following sentences is correctly punctuated?",
    "options": [
-    "I love cooking my family and my pets.",
-    "I love cooking, my family, and my pets.",
-    "I love cooking, my family and my pets.",
-    "I love cooking my family, and my pets."
+    "I love cooking my family and my pets. (بدون أي فواصل)",
+    "I love cooking, my family, and my pets. (فاصلة قبل my family وقبل and)",
+    "I love cooking, my family and my pets. (فاصلة قبل my family فقط)",
+    "I love cooking my family, and my pets. (فاصلة قبل and فقط)"
    ],
-   "answer": "I love cooking, my family, and my pets.",
+   "answer": "I love cooking, my family, and my pets. (فاصلة قبل my family وقبل and)",
    "generated": true,
    "sourcePage": 56,
    "source": "printed"
@@ -7949,10 +7948,9 @@
     "\"What's up? Need help with the assignment.\"",
     "\"I hope this message finds you well. I am writing to inquire about the internship position.\"",
     "\"Hey! Send me the notes ASAP!!!\"",
-    "\"Lol, that was so funny!\"",
-    "I hope this message finds you well. I am writing to inquire about the internship position."
+    "\"Lol, that was so funny!\""
    ],
-   "answer": "I hope this message finds you well. I am writing to inquire about the internship position.",
+   "answer": "\"I hope this message finds you well. I am writing to inquire about the internship position.\"",
    "generated": true,
    "sourcePage": 99,
    "source": "printed"
