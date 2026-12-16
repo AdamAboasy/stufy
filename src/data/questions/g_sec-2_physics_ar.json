@@ -6,7 +6,7 @@
    "id": "g|sec-2|physics|ar|0#1",
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
-   "prompt": "أكمل: الكمية الفيزيائية «السرعة» — وحدة القياس ....... وصيغة الأبعاد .......",
+   "prompt": "أكمل الجدول: الكمية الفيزيائية «السرعة» — وحدة القياس ....... وصيغة الأبعاد .......",
    "answer": "السرعة: وحدة القياس m/s وصيغة الأبعاد LT−1. (وهو أول صف في جدول الكتاب: الكمية / وحدة القياس / صيغة الأبعاد.)",
    "generated": true,
    "sourcePage": 22,
@@ -16,7 +16,7 @@
    "id": "g|sec-2|physics|ar|0#2",
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
-   "prompt": "أكمل: وحدة القياس m/s2 تقابل كمية فيزيائية هي ....... وصيغة أبعادها .......",
+   "prompt": "أكمل الجدول: وحدة القياس m/s2 تقابل كمية فيزيائية هي ....... وصيغة أبعادها .......",
    "answer": "العجلة، وصيغة أبعادها LT−2.",
    "generated": true,
    "sourcePage": 22,
@@ -26,7 +26,7 @@
    "id": "g|sec-2|physics|ar|0#3",
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
-   "prompt": "أكمل: صيغة الأبعاد MLT−2 تقابل كمية فيزيائية هي ....... ووحدتها .......",
+   "prompt": "أكمل الجدول: صيغة الأبعاد MLT−2 تقابل كمية فيزيائية هي ....... ووحدتها .......",
    "answer": "القوة، ووحدتها kg·m/s2 أي النيوتن (N).",
    "generated": true,
    "sourcePage": 22,
@@ -36,7 +36,7 @@
    "id": "g|sec-2|physics|ar|0#4",
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
-   "prompt": "أكمل: الكمية الفيزيائية «الكثافة» — وحدة القياس ....... وصيغة الأبعاد .......",
+   "prompt": "أكمل الجدول: الكمية الفيزيائية «الكثافة» — وحدة القياس ....... وصيغة الأبعاد .......",
    "answer": "الكثافة: وحدة القياس kg/m3 وصيغة الأبعاد ML−3.",
    "generated": true,
    "sourcePage": 22,
@@ -281,6 +281,57 @@
    "source": "printed"
   },
   {
+   "id": "g|sec-2|physics|ar|0#27",
+   "lessonId": "g|sec-2|physics|ar|0",
+   "format": "open",
+   "prompt": "أكمل: الكمية الفيزيائية «السرعة» — وحدة القياس ....... وصيغة الأبعاد .......",
+   "answer": "السرعة: وحدة القياس m/s وصيغة الأبعاد LT−1. (وهو أول صف في جدول الكتاب: الكمية / وحدة القياس / صيغة الأبعاد.)",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|physics|ar|0#28",
+   "lessonId": "g|sec-2|physics|ar|0",
+   "format": "open",
+   "prompt": "أكمل: وحدة القياس m/s2 تقابل كمية فيزيائية هي ....... وصيغة أبعادها .......",
+   "answer": "العجلة، وصيغة أبعادها LT−2.",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|physics|ar|0#29",
+   "lessonId": "g|sec-2|physics|ar|0",
+   "format": "open",
+   "prompt": "أكمل: صيغة الأبعاد MLT−2 تقابل كمية فيزيائية هي ....... ووحدتها .......",
+   "answer": "القوة، ووحدتها kg·m/s2 أي النيوتن (N).",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|physics|ar|0#30",
+   "lessonId": "g|sec-2|physics|ar|0",
+   "format": "open",
+   "prompt": "أكمل: الكمية الفيزيائية «الكثافة» — وحدة القياس ....... وصيغة الأبعاد .......",
+   "answer": "الكثافة: وحدة القياس kg/m3 وصيغة الأبعاد ML−3.",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "printed"
+  },
+  {
+   "lessonId": "g|sec-2|physics|ar|0",
+   "format": "open",
+   "prompt": "لماذا يسبق الفصل الأول (القياس الفيزيائي) بقية الفصول؟",
+   "answer": "لأن كل قياس في الفصول التالية (سرعة، قوة، ضغط) يعتمد على وحدات القياس وأدواته ومعاملات التحويل التي يقدّمها الفصل الأول.",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "authored",
+   "sourceNote": "سؤال ربط بفصل سابق",
+   "id": "g|sec-2|physics|ar|0#31"
+  },
+  {
    "id": "g|sec-2|physics|ar|1#1",
    "lessonId": "g|sec-2|physics|ar|1",
    "format": "mcq",
@@ -392,18 +443,13 @@
   },
   {
    "lessonId": "g|sec-2|physics|ar|1",
-   "format": "mcq",
-   "prompt": "عندما يكون التغير في سرعة جسم صفرًا .........",
-   "options": [
-    "تكون عجلة حركته موجبة",
-    "تكون عجلة حركته سالبة",
-    "تكون عجلة حركته صفرًا",
-    "يكون الجسم ساكنًا"
-   ],
-   "answer": "تكون عجلة حركته صفرًا",
+   "format": "open",
+   "prompt": "كيف يعتمد رسم الحركة الذي درسته في الفصل الثاني على القياسات الدقيقة في الفصل الأول؟",
+   "answer": "لأن حساب السرعة والعجلة من التمثيل البياني يتطلب قياسات مسافة وزمن صحيحة بالوحدات والتحويلات من الفصل الأول.",
    "generated": true,
-   "sourcePage": 34,
-   "source": "printed",
+   "sourcePage": 25,
+   "source": "authored",
+   "sourceNote": "سؤال ربط بفصل سابق",
    "id": "g|sec-2|physics|ar|1#9"
   },
   {
@@ -446,7 +492,7 @@
    "options": [
     "ΣF = 0",
     "F = ma",
-    "القوة المحصلة لا تساوي صفرًا",
+    "ΣF أكبر من صفر",
     "F1 = -F2"
    ],
    "answer": "F1 = -F2",
@@ -483,6 +529,17 @@
    "generated": true,
    "sourcePage": 45,
    "source": "printed"
+  },
+  {
+   "lessonId": "g|sec-2|physics|ar|2",
+   "format": "open",
+   "prompt": "كيف يرتبط قانون نيوتن الثاني بقوانين الحركة في خط مستقيم التي درستها في الفصل الثاني؟",
+   "answer": "قوانين الحركة تصف العلاقة بين السرعة والزمن والإزاحة، وقانون نيوتن الثاني يفسر سبب تغير هذه الحركة بالقوة المؤثرة.",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored",
+   "sourceNote": "سؤال ربط بفصل سابق",
+   "id": "g|sec-2|physics|ar|2#7"
   },
   {
    "id": "g|sec-2|physics|ar|3#1",
@@ -655,6 +712,17 @@
    "id": "g|sec-2|physics|ar|3#17"
   },
   {
+   "lessonId": "g|sec-2|physics|ar|3",
+   "format": "open",
+   "prompt": "كيف يفسر مبدأ برنولي في الموائع المتحركة ظواهر تعتمد على الضغط في الموائع الساكنة؟",
+   "answer": "كلاهما تطبيق على أن الضغط يتغير بتغير العمق والسرعة، فالساكنة تدرس الضغط في نقطة ساكنة والمتحركة تربط الضغط بالسرعة.",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored",
+   "sourceNote": "سؤال ربط بفصل سابق",
+   "id": "g|sec-2|physics|ar|3#18"
+  },
+  {
    "id": "g|sec-2|physics|ar|4#1",
    "lessonId": "g|sec-2|physics|ar|4",
    "format": "mcq",
@@ -777,6 +845,17 @@
    "generated": true,
    "sourcePage": 77,
    "source": "printed"
+  },
+  {
+   "lessonId": "g|sec-2|physics|ar|4",
+   "format": "open",
+   "prompt": "ما الفرق بين خواص الموائع الساكنة والمتحركة اللتين درستهما في فصلين متتاليين؟",
+   "answer": "الساكنة تتعامل مع الضغط وقاعدة أرخميدس والاتزان، والمتحركة مع معدل التدفق ومعادلة الاستمرارية وبرنولي.",
+   "generated": true,
+   "sourcePage": 61,
+   "source": "authored",
+   "sourceNote": "سؤال ربط بفصل سابق",
+   "id": "g|sec-2|physics|ar|4#11"
   },
   {
    "id": "g|sec-2|physics|ar|5#1",
@@ -1021,28 +1100,6 @@
    "id": "g|sec-2|physics|ar|5#18"
   },
   {
-   "lessonId": "g|sec-2|physics|ar|2",
-   "format": "open",
-   "prompt": "كيف يرتبط قانون نيوتن الثاني بقوانين الحركة في خط مستقيم التي درستها في الفصل الثاني؟",
-   "answer": "قوانين الحركة تصف العلاقة بين السرعة والزمن والإزاحة، وقانون نيوتن الثاني يفسر سبب تغير هذه الحركة بالقوة المؤثرة.",
-   "generated": true,
-   "sourcePage": 37,
-   "source": "authored",
-   "sourceNote": "سؤال ربط بفصل سابق",
-   "id": "g|sec-2|physics|ar|2#7"
-  },
-  {
-   "lessonId": "g|sec-2|physics|ar|4",
-   "format": "open",
-   "prompt": "ما الفرق بين خواص الموائع الساكنة والمتحركة اللتين درستهما في فصلين متتاليين؟",
-   "answer": "الساكنة تتعامل مع الضغط وقاعدة أرخميدس والاتزان، والمتحركة مع معدل التدفق ومعادلة الاستمرارية وبرنولي.",
-   "generated": true,
-   "sourcePage": 61,
-   "source": "authored",
-   "sourceNote": "سؤال ربط بفصل سابق",
-   "id": "g|sec-2|physics|ar|4#12"
-  },
-  {
    "lessonId": "g|sec-2|physics|ar|5",
    "format": "open",
    "prompt": "كيف تُستخدم خواص الموائع في تفسير قوانين الغازات؟",
@@ -1052,64 +1109,37 @@
    "source": "authored",
    "sourceNote": "سؤال ربط بفصل سابق",
    "id": "g|sec-2|physics|ar|5#19"
-  },
-  {
-   "lessonId": "g|sec-2|physics|ar|0",
-   "format": "open",
-   "prompt": "لماذا يسبق الفصل الأول (القياس الفيزيائي) بقية الفصول؟",
-   "answer": "لأن كل قياس في الفصول التالية (سرعة، قوة، ضغط) يعتمد على وحدات القياس وأدواته ومعاملات التحويل التي يقدّمها الفصل الأول.",
-   "generated": true,
-   "sourcePage": 6,
-   "source": "authored",
-   "sourceNote": "سؤال ربط بفصل سابق",
-   "id": "g|sec-2|physics|ar|0#28"
-  },
-  {
-   "lessonId": "g|sec-2|physics|ar|1",
-   "format": "open",
-   "prompt": "كيف يعتمد رسم الحركة الذي درسته في الفصل الثاني على القياسات الدقيقة في الفصل الأول؟",
-   "answer": "لأن حساب السرعة والعجلة من التمثيل البياني يتطلب قياسات مسافة وزمن صحيحة بالوحدات والتحويلات من الفصل الأول.",
-   "generated": true,
-   "sourcePage": 25,
-   "source": "authored",
-   "sourceNote": "سؤال ربط بفصل سابق",
-   "id": "g|sec-2|physics|ar|1#10"
-  },
-  {
-   "lessonId": "g|sec-2|physics|ar|3",
-   "format": "open",
-   "prompt": "كيف يفسر مبدأ برنولي في الموائع المتحركة ظواهر تعتمد على الضغط في الموائع الساكنة؟",
-   "answer": "كلاهما تطبيق على أن الضغط يتغير بتغير العمق والسرعة، فالساكنة تدرس الضغط في نقطة ساكنة والمتحركة تربط الضغط بالسرعة.",
-   "generated": true,
-   "sourcePage": 47,
-   "source": "authored",
-   "sourceNote": "سؤال ربط بفصل سابق",
-   "id": "g|sec-2|physics|ar|3#18"
   }
  ],
  "perLesson": [
   {
    "lessonId": "g|sec-2|physics|ar|0",
+   "title": "الفصل الأول: القياس الفيزيائي",
    "count": 3
   },
   {
    "lessonId": "g|sec-2|physics|ar|1",
-   "count": 6
+   "title": "الفصل الثاني: الحركة في خط مستقيم",
+   "count": 5
   },
   {
    "lessonId": "g|sec-2|physics|ar|2",
+   "title": "الفصل الثالث: القوة والحركة",
    "count": 3
   },
   {
    "lessonId": "g|sec-2|physics|ar|3",
+   "title": "الفصل الرابع: خواص الموائع المتحركة",
    "count": 5
   },
   {
    "lessonId": "g|sec-2|physics|ar|4",
+   "title": "الفصل الخامس: خواص الموائع الساكنة",
    "count": 4
   },
   {
    "lessonId": "g|sec-2|physics|ar|5",
+   "title": "الفصل السادس: قوانين الغازات",
    "count": 18
   }
  ],
