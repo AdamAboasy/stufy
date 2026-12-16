@@ -48,14 +48,31 @@ export const systemOfBank = (bookKey: string): EducationSystemKey | null =>
 export interface PathFilter {
   stageId?: string;
   system?: EducationSystemKey | null;
+  /** اللغة التانية اللي الطالب اختارها فعليًا (`AcademicPath.secondLanguage`) */
+  secondLanguage?: string | null;
 }
 
-export const filterBanksForPath = (banks: BankMeta[], { stageId, system }: PathFilter): BankMeta[] => {
-  const inStage = stageId ? banks.filter(bank => partsOf(bank.bookKey).stage === stageId) : banks;
-  if (!system) return inStage;
+export const filterBanksForPath = (
+  banks: BankMeta[],
+  { stageId, system, secondLanguage }: PathFilter
+): BankMeta[] => {
+  let picked = stageId ? banks.filter(bank => partsOf(bank.bookKey).stage === stageId) : banks;
 
-  return inStage.filter(bank => {
-    const bankSystem = systemOfBank(bank.bookKey);
-    return bankSystem === null || bankSystem === system;
-  });
+  if (system) {
+    picked = picked.filter(bank => {
+      const bankSystem = systemOfBank(bank.bookKey);
+      return bankSystem === null || bankSystem === system;
+    });
+  }
+
+  // اللغة التانية: الطالب بيدرس واحدة. المادة معرّفة `second-<اللغة>`،
+  // و`secondLanguage` موجود في AcademicPath — فبنستخدمه بدل ما نعرض التلاتة.
+  if (secondLanguage) {
+    picked = picked.filter(bank => {
+      const { subject } = partsOf(bank.bookKey);
+      return !subject.startsWith('second-') || subject === 'second-' + secondLanguage;
+    });
+  }
+
+  return picked;
 };

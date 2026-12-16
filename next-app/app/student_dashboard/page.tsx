@@ -24,7 +24,11 @@ function Dashboard() {
   const asked = params.get('system');
   const system: EducationSystemKey = SYSTEMS.includes(asked as EducationSystemKey) ? (asked as EducationSystemKey) : 'general';
 
-  if (role === 'student') return <StudentQuestionsList stageId={stageId} system={system} />;
+  // اللغة التانية بتيجي من academicPath في جلسة الطالب؛ في التطوير من العنوان.
+  const secondLanguage = params.get('lang') || undefined;
+  if (role === 'student') {
+    return <StudentQuestionsList stageId={stageId} system={system} secondLanguage={secondLanguage} />;
+  }
 
   return (
     <div className="max-w-3xl mx-auto mt-6 rounded-2xl border border-line bg-surface-raised p-8 text-center space-y-3">

@@ -43,7 +43,15 @@ const SUBJECT_AR: Record<string, string> = {
   library: 'المكتبة'
 };
 
-export function StudentQuestionsList({ stageId, system }: { stageId: string; system: EducationSystemKey }) {
+export function StudentQuestionsList({
+  stageId,
+  system,
+  secondLanguage
+}: {
+  stageId: string;
+  system: EducationSystemKey;
+  secondLanguage?: string | null;
+}) {
   const manifestQuery = useQuery({
     queryKey: ['question-manifest'],
     queryFn: loadManifest,
@@ -57,7 +65,7 @@ export function StudentQuestionsList({ stageId, system }: { stageId: string; sys
     return <p className="text-xs text-slate-500 px-1">بنجهّز الأسئلة…</p>;
   }
 
-  const banks = filterBanksForPath(manifestQuery.data.banks, { stageId, system });
+  const banks = filterBanksForPath(manifestQuery.data.banks, { stageId, system, secondLanguage });
   const bySubject = new Map<string, { lessons: number; questions: number }>();
   for (const bank of banks) {
     const { subject } = partsOf(bank.bookKey);
