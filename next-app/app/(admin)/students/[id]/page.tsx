@@ -75,7 +75,7 @@ export default function StudentDetailPage() {
           isArabic
           onClose={close}
           onEdit={(next: Student) => setEditing(next)}
-          onLaunchSupportMode={() => toast('وضع الدعم مش منقول لنسخة Next لسه.')}
+          onLaunchSupportMode={(next: Student) => router.push(`/support/${next.id}`)}
           onRevokeDevice={async (studentId: string, deviceId: string) => {
             const target = students.find(entry => entry.id === studentId);
             if (!target) return;

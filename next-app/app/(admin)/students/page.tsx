@@ -42,6 +42,7 @@ export default function StudentsPage() {
         canDelete={role === 'superadmin'}
         onOpen={(student: Student) => router.push(`/students/${student.id}`)}
         onEdit={(student: Student) => setEditing(student)}
+        onSupport={(student: Student) => router.push(`/support/${student.id}`)}
         onDelete={async (student: Student) => {
           const result = await deleteStudent(student, actor);
           toast(result.ok ? 'الطالب اتحذف من قاعدة البيانات.' : `ماقدرتش أحذف: ${result.error}`);

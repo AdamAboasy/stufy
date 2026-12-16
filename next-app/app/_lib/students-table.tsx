@@ -34,6 +34,7 @@ interface Props {
   onEdit: (student: Student) => void;
   onDelete?: (student: Student) => void;
   onToggleAdmin?: (student: Student) => void;
+  onSupport?: (student: Student) => void;
   canDelete?: boolean;
 }
 
@@ -55,7 +56,7 @@ const STATUS_TONE: Record<string, string> = {
   Pending: 'bg-primary/10 text-primary border-primary/25'
 };
 
-export function StudentsTable({ students, onOpen, onEdit, onDelete, onToggleAdmin, canDelete = false }: Props) {
+export function StudentsTable({ students, onOpen, onEdit, onDelete, onToggleAdmin, onSupport, canDelete = false }: Props) {
   const [sorting, setSorting] = useState<SortingState>([{ id: 'fullNameAr', desc: false }]);
   const [filter, setFilter] = useState('');
 
@@ -129,7 +130,7 @@ export function StudentsTable({ students, onOpen, onEdit, onDelete, onToggleAdmi
               <Button size="sm" variant="outline" onClick={() => onEdit(student)} className="text-[11px] font-bold">
                 تعديل
               </Button>
-              {(onToggleAdmin || (onDelete && canDelete)) && (
+              {(onToggleAdmin || onSupport || (onDelete && canDelete)) && (
                 <DropdownMenu>
                   <DropdownMenuTrigger asChild>
                     <Button size="icon" variant="outline" className="size-9" title="إجراءات تانية">
@@ -137,6 +138,9 @@ export function StudentsTable({ students, onOpen, onEdit, onDelete, onToggleAdmi
                     </Button>
                   </DropdownMenuTrigger>
                   <DropdownMenuContent align="start">
+                    {onSupport && (
+                      <DropdownMenuItem onClick={() => onSupport(student)}>وضع الدعم</DropdownMenuItem>
+                    )}
                     {onToggleAdmin && (
                       <DropdownMenuItem onClick={() => onToggleAdmin(student)}>
                         <ShieldCheck className={'w-4 h-4 ' + (student.isAdmin ? 'text-success' : '')} aria-hidden="true" />
@@ -156,7 +160,7 @@ export function StudentsTable({ students, onOpen, onEdit, onDelete, onToggleAdmi
         }
       }
     ];
-  }, [canDelete, onDelete, onEdit, onOpen, onToggleAdmin]);
+  }, [canDelete, onDelete, onEdit, onOpen, onSupport, onToggleAdmin]);
 
   const table = useReactTable({
     data: students,
