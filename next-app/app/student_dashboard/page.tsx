@@ -10,7 +10,7 @@ import { useRouter } from 'next/navigation';
 import { GraduationCap } from 'lucide-react';
 import { StudentDashboardView } from '../../../src/components/student/StudentDashboardView';
 import { adminSignOut } from '../../../src/lib/authService';
-import { upsertStudent } from '../../../src/lib/studentsService';
+import { upsertStudent, updateStudentPresence } from '../../../src/lib/studentsService';
 import { useSession } from '../session';
 import { useCurrentStudent } from '../_lib/use-student';
 import { useToast } from '../_lib/toast';
@@ -73,6 +73,10 @@ function Dashboard() {
       onLogout={async () => {
         await adminSignOut().catch(() => undefined);
         router.push('/');
+      }}
+      onPresence={screen => {
+        // نبضة حضور: بنسجّل القسم اللي الطالب فاتحه عشان الأدمن في وضع المعاينة يشوفه.
+        void updateStudentPresence(student.id, { screen, at: new Date().toISOString() });
       }}
       onUpdateStudent={async updated => {
         const result = await upsertStudent(updated);

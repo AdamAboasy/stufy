@@ -24,7 +24,7 @@ import {
   limit
 } from 'firebase/firestore';
 import { db, auth, COLLECTIONS } from './firebase';
-import { Student } from '../types';
+import { Student, StudentPresence } from '../types';
 import { toLocalIsoDate, withDerivedStats } from './studentStats';
 
 /** كل قراءة بتمرّ هنا: الإحصائيات بتتحسب من الخطة الفعلية (مش أصفار قديمة) */
@@ -174,6 +174,22 @@ export const upsertStudent = async (
   } catch (error) {
     const code = (error as { code?: string })?.code || String(error);
     return { ok: false, error: code };
+  }
+};
+
+/**
+ * نبضة حضور خفيفة: بيكتبها تطبيق الطالب لما يتنقل بين قسم، وبتقراها لوحة
+ * الأدمن في وضع المعاينة. merge على حقل واحد بس، فمش بتلمس أي بيانات تانية،
+ * ولو فشلت (أوفلاين مثلاً) الشاشة مش هتتأثر.
+ */
+export const updateStudentPresence = async (
+  studentId: string,
+  presence: StudentPresence
+): Promise<void> => {
+  try {
+    await setDoc(doc(db, COLLECTIONS.students, studentId), { presence }, { merge: true });
+  } catch (error) {
+    console.warn('[presence] could not write presence', error);
   }
 };
 

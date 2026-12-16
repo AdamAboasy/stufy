@@ -33,6 +33,7 @@ import {
   removeStudent,
   verifyDeleted,
   forgetLocalStudent,
+  updateStudentPresence,
   type SyncState
 } from './lib/studentsService';
 import {
@@ -1574,6 +1575,10 @@ export const App: React.FC = () => {
           showToast(isArabic ? 'تم تسجيل الخروج بنجاح والعودة لصفحة الدخول.' : 'Logged out successfully.');
         }}
         onToggleLanguage={toggleLanguage}
+        onPresence={screen => {
+          // نبضة حضور للطالب نفسه بس (الأدمن في وضع المعاينة مش بيكتب باسمه)
+          if (currentStudent?.id) void updateStudentPresence(currentStudent.id, { screen, at: new Date().toISOString() });
+        }}
         onUpdateStudent={handleUpdateStudentProfile}
         onSaveSetup={handleSaveSetup}
         onSavePlan={handleSaveGeneratedPlan}

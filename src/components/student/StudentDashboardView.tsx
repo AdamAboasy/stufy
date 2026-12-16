@@ -39,9 +39,11 @@ interface StudentDashboardViewProps {
   onSavePlan?: (plan: GeneratedPlan, baseStudent?: Student) => void;
   /** إعداد الطالب لأول مرة: السنة + عاداته اليومية + الجدول */
   onSaveSetup?: (profile: StudyProfile, plan: GeneratedPlan) => void;
+  /** نبضة حضور: بتتنادى لما الطالب يفتح قسم، ووضع المعاينة عند الأدمن بيقراها */
+  onPresence?: (screen: SubTab) => void;
 }
 
-type SubTab = 'home' | 'plan' | 'curriculum' | 'questions' | 'exam' | 'settings' | 'devices';
+export type SubTab = 'home' | 'plan' | 'curriculum' | 'questions' | 'exam' | 'settings' | 'devices';
 
 const todayIso = (): string => {
   const d = new Date();
@@ -59,8 +61,22 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
   onUpdateStudent,
   onSavePlan,
   onSaveSetup,
+  onPresence,
 }) => {
   const [activeSubTab, setActiveSubTab] = useState<SubTab>('home');
+
+  // نبضة حضور: أول ما الطالب يفتح اللوحة أو يتنقل بين قسم، بنسجّل القسم اللي
+  // فاتحه عشان الأدمن في وضع المعاينة يشوفه. مفيش كتابة لكل رندر: نفس القسم
+  // ما بيتكتبش تاني قبل ٦٠ ثانية.
+  const lastPresence = useRef<{ screen: SubTab; at: number } | null>(null);
+  useEffect(() => {
+    if (!onPresence) return;
+    const now = Date.now();
+    const prev = lastPresence.current;
+    if (prev && prev.screen === activeSubTab && now - prev.at < 60_000) return;
+    lastPresence.current = { screen: activeSubTab, at: now };
+    onPresence(activeSubTab);
+  }, [activeSubTab, onPresence]);
   // الأسئلة اللي الإدارة شالتها — الطالب مش بيشوفها
   // الأسئلة اللي الإدارة شالتها، مجمّعة لكل درس — عدّاد الدرس بيتقرا من فهرس
   // البنوك من غير ما ينزّل بنك
