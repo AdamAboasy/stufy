@@ -75,13 +75,17 @@ export const LoginPage: React.FC<LoginPageProps> = ({
 }) => {
   // دخول الإدارة مش معلن على الشاشة العامة: نفس الشاشة ونفس الصلاحيات،
   // وتتفتح من /?admin=1 بدل زرار ظاهر لكل طالب.
-  const [role, setRole] = useState<UserRole>(() => {
+  // البداية محايدة (طالب) والرابط بيتقرا بعد التركيب: في Next الصفحة بتترندر على
+  // السيرفر الأول وwindow مش موجود، فقراءة الرابط جوه الـinitializer بتضيع
+  // ?admin=1. في Vite نفس النتيجة (تحديث بعد أول رسم).
+  const [role, setRole] = useState<UserRole>('STUDENT');
+  useEffect(() => {
     try {
-      return new URLSearchParams(window.location.search).get('admin') === '1' ? 'SUPER_ADMIN' : 'STUDENT';
+      if (new URLSearchParams(window.location.search).get('admin') === '1') setRole('SUPER_ADMIN');
     } catch {
-      return 'STUDENT';
+      /* رابط غريب: نفضل على الطالب */
     }
-  });
+  }, []);
 
   useEffect(() => {
     void track('entry_view', { lang: isArabic ? 'ar' : 'en' });
