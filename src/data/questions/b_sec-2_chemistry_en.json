@@ -2220,8 +2220,8 @@
    "id": "b|sec-2|chemistry|en|16#10",
    "lessonId": "b|sec-2|chemistry|en|16",
    "format": "blank",
-   "prompt": "If the enthalpy of combustion of graphite to CO₂ is 394− kJ/mol and of CO to CO₂ is 283− kJ/mol, the enthalpy of formation of CO is ______ kJ/mol.",
-   "answer": "111−",
+   "prompt": "If the enthalpy of formation of carbon monoxide is 111− kJ/mol, the energy released when one mole is formed equals ______ kJ.",
+   "answer": "111",
    "generated": true,
    "sourcePage": 72,
    "source": "authored"
@@ -2247,6 +2247,16 @@
    "format": "blank",
    "prompt": "When two thermochemical equations are added, the total enthalpy change is the ______ of the two ΔH values.",
    "answer": "sum",
+   "generated": true,
+   "sourcePage": 72,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|chemistry|en|16#13",
+   "lessonId": "b|sec-2|chemistry|en|16",
+   "format": "blank",
+   "prompt": "If the enthalpy of combustion of graphite to CO₂ is 394− kJ/mol and of CO to CO₂ is 283− kJ/mol, the enthalpy of formation of CO is ______ kJ/mol.",
+   "answer": "111−",
    "generated": true,
    "sourcePage": 72,
    "source": "authored"
@@ -6120,8 +6130,8 @@
    "id": "b|sec-2|chemistry|en|44#8",
    "lessonId": "b|sec-2|chemistry|en|44",
    "format": "blank",
-   "prompt": "The number of hydrogen atoms in the general formula of alkanes, CnH2n+2, is ______.",
-   "answer": "2n+2",
+   "prompt": "The number of hydrogen atoms in an alkane equals twice the number of carbon atoms plus ______.",
+   "answer": "2",
    "generated": true,
    "sourcePage": 80,
    "source": "authored"
@@ -6173,6 +6183,16 @@
   },
   {
    "id": "b|sec-2|chemistry|en|44#13",
+   "lessonId": "b|sec-2|chemistry|en|44",
+   "format": "blank",
+   "prompt": "The number of hydrogen atoms in the general formula of alkanes, CnH2n+2, is ______.",
+   "answer": "2n+2",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|chemistry|en|44#14",
    "lessonId": "b|sec-2|chemistry|en|44",
    "format": "blank",
    "prompt": "The general formula of alkanes is CnH______.",
@@ -6380,8 +6400,8 @@
    "id": "b|sec-2|chemistry|en|46#5",
    "lessonId": "b|sec-2|chemistry|en|46",
    "format": "blank",
-   "prompt": "The number of hydrogen atoms in the general formula of alkynes, CnH2n-2, is ______.",
-   "answer": "2n-2",
+   "prompt": "An alkyne has ______ fewer hydrogen atoms than an alkane with the same number of carbon atoms.",
+   "answer": "4",
    "generated": true,
    "sourcePage": 91,
    "source": "authored"
@@ -6469,6 +6489,16 @@
   },
   {
    "id": "b|sec-2|chemistry|en|46#13",
+   "lessonId": "b|sec-2|chemistry|en|46",
+   "format": "blank",
+   "prompt": "The number of hydrogen atoms in the general formula of alkynes, CnH2n-2, is ______.",
+   "answer": "2n-2",
+   "generated": true,
+   "sourcePage": 91,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|chemistry|en|46#14",
    "lessonId": "b|sec-2|chemistry|en|46",
    "format": "blank",
    "prompt": "The general formula of alkynes is CnH______.",
@@ -6876,7 +6906,7 @@
    "lessonId": "b|sec-2|chemistry|en|49",
    "format": "blank",
    "prompt": "The general formula of carboxylic acids is ______.",
-   "answer": "R−COOH",
+   "answer": "RCOOH",
    "generated": true,
    "sourcePage": 108,
    "source": "authored"
@@ -7661,8 +7691,8 @@
    "id": "b|sec-2|chemistry|en|55#3",
    "lessonId": "b|sec-2|chemistry|en|55",
    "format": "blank",
-   "prompt": "Separating funnels are used to carry out ______ extraction between two immiscible liquids.",
-   "answer": "liquid-liquid",
+   "prompt": "Separating funnels are used to separate two immiscible ______.",
+   "answer": "liquids",
    "generated": true,
    "sourcePage": 137,
    "source": "authored"
@@ -7778,6 +7808,16 @@
    "id": "b|sec-2|chemistry|en|55#13",
    "lessonId": "b|sec-2|chemistry|en|55",
    "format": "blank",
+   "prompt": "Separating funnels are used to carry out ______ extraction between two immiscible liquids.",
+   "answer": "liquid-liquid",
+   "generated": true,
+   "sourcePage": 137,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|chemistry|en|55#14",
+   "lessonId": "b|sec-2|chemistry|en|55",
+   "format": "blank",
    "prompt": "Separating funnels are used in ______-liquid extraction.",
    "answer": "liquid",
    "generated": true,
@@ -7869,7 +7909,7 @@
   {
    "lessonId": "b|sec-2|chemistry|en|16",
    "title": "2-2 Hess's Law",
-   "count": 12
+   "count": 13
   },
   {
    "lessonId": "b|sec-2|chemistry|en|17",
@@ -8009,7 +8049,7 @@
   {
    "lessonId": "b|sec-2|chemistry|en|44",
    "title": "4-4 Saturated Hydrocarbons",
-   "count": 13
+   "count": 14
   },
   {
    "lessonId": "b|sec-2|chemistry|en|45",
@@ -8019,7 +8059,7 @@
   {
    "lessonId": "b|sec-2|chemistry|en|46",
    "title": "4-6 Unsaturated Hydrocarbons (2) (Alkynes)",
-   "count": 13
+   "count": 14
   },
   {
    "lessonId": "b|sec-2|chemistry|en|47",
@@ -8064,7 +8104,7 @@
   {
    "lessonId": "b|sec-2|chemistry|en|55",
    "title": "4-15 Separation of Aromatic Compounds",
-   "count": 13
+   "count": 14
   }
  ],
  "lessons": [

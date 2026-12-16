@@ -2190,8 +2190,8 @@
    "id": "b|sec-2|chemistry|ar|16#10",
    "lessonId": "b|sec-2|chemistry|ar|16",
    "format": "blank",
-   "prompt": "إذا كان إنثالبي احتراق الجرافيت إلى CO₂ يساوي 394− kJ/mol وإنثالبي احتراق CO إلى CO₂ يساوي 283− kJ/mol فإن إنثالبي تكوين CO يساوي ______ kJ/mol.",
-   "answer": "111−",
+   "prompt": "إذا كان إنثالبي تكوين أول أكسيد الكربون يساوي 111− kJ/mol فإن مقدار الطاقة المنطلقة عند تكوين مول واحد منه يساوي ______ kJ.",
+   "answer": "111",
    "generated": true,
    "sourcePage": 75,
    "source": "authored"
@@ -2217,6 +2217,16 @@
    "format": "blank",
    "prompt": "عند جمع معادلتين كيميائيتين حراريتين فإن التغير الكلي في الإنثالبي يساوي ______ قيمتي ΔH.",
    "answer": "مجموع",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|chemistry|ar|16#13",
+   "lessonId": "b|sec-2|chemistry|ar|16",
+   "format": "blank",
+   "prompt": "إذا كان إنثالبي احتراق الجرافيت إلى CO₂ يساوي 394− kJ/mol وإنثالبي احتراق CO إلى CO₂ يساوي 283− kJ/mol فإن إنثالبي تكوين CO يساوي ______ kJ/mol.",
+   "answer": "111−",
    "generated": true,
    "sourcePage": 75,
    "source": "authored"
@@ -6116,8 +6126,8 @@
    "id": "b|sec-2|chemistry|ar|44#8",
    "lessonId": "b|sec-2|chemistry|ar|44",
    "format": "blank",
-   "prompt": "عدد ذرات الهيدروجين في الصيغة العامة للألكانات CnH₂ₙ₊₂ يساوي ______.",
-   "answer": "2n+2",
+   "prompt": "عدد ذرات الهيدروجين في الألكانات يساوي ضعف عدد ذرات الكربون مضافًا إليه ______.",
+   "answer": "2",
    "generated": true,
    "sourcePage": 80,
    "source": "authored"
@@ -6169,6 +6179,16 @@
   },
   {
    "id": "b|sec-2|chemistry|ar|44#13",
+   "lessonId": "b|sec-2|chemistry|ar|44",
+   "format": "blank",
+   "prompt": "عدد ذرات الهيدروجين في الصيغة العامة للألكانات CnH₂ₙ₊₂ يساوي ______.",
+   "answer": "2n+2",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|chemistry|ar|44#14",
    "lessonId": "b|sec-2|chemistry|ar|44",
    "format": "blank",
    "prompt": "الصيغة العامة للألكانات هي CnH______.",
@@ -6376,8 +6396,8 @@
    "id": "b|sec-2|chemistry|ar|46#5",
    "lessonId": "b|sec-2|chemistry|ar|46",
    "format": "blank",
-   "prompt": "عدد ذرات الهيدروجين في الصيغة العامة للألكاينات CnH₂ₙ₋₂ يساوي ______.",
-   "answer": "2n-2",
+   "prompt": "عدد ذرات الهيدروجين في الألكاينات أقل من الألكانات بنفس عدد ذرات الكربون بمقدار ______ ذرة.",
+   "answer": "4",
    "generated": true,
    "sourcePage": 91,
    "source": "authored"
@@ -6465,6 +6485,16 @@
   },
   {
    "id": "b|sec-2|chemistry|ar|46#13",
+   "lessonId": "b|sec-2|chemistry|ar|46",
+   "format": "blank",
+   "prompt": "عدد ذرات الهيدروجين في الصيغة العامة للألكاينات CnH₂ₙ₋₂ يساوي ______.",
+   "answer": "2n-2",
+   "generated": true,
+   "sourcePage": 91,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|chemistry|ar|46#14",
    "lessonId": "b|sec-2|chemistry|ar|46",
    "format": "blank",
    "prompt": "الصيغة العامة للألكاينات هي CnH______.",
@@ -6872,7 +6902,7 @@
    "lessonId": "b|sec-2|chemistry|ar|49",
    "format": "blank",
    "prompt": "الصيغة العامة للأحماض الكربوكسيلية هي ______.",
-   "answer": "R−COOH",
+   "answer": "RCOOH",
    "generated": true,
    "sourcePage": 108,
    "source": "authored"
@@ -7855,7 +7885,7 @@
   {
    "lessonId": "b|sec-2|chemistry|ar|16",
    "title": "2-2 قانون هس",
-   "count": 12
+   "count": 13
   },
   {
    "lessonId": "b|sec-2|chemistry|ar|17",
@@ -7995,7 +8025,7 @@
   {
    "lessonId": "b|sec-2|chemistry|ar|44",
    "title": "4-4 الهيدروكربونات المشبعة",
-   "count": 13
+   "count": 14
   },
   {
    "lessonId": "b|sec-2|chemistry|ar|45",
@@ -8005,7 +8035,7 @@
   {
    "lessonId": "b|sec-2|chemistry|ar|46",
    "title": "4-6 الهيدروكربونات غير المشبعة (2) (الأكينات)",
-   "count": 13
+   "count": 14
   },
   {
    "lessonId": "b|sec-2|chemistry|ar|47",

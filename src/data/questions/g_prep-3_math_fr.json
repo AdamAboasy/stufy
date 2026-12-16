@@ -529,7 +529,7 @@
     "27^3 cm³",
     "3 × 27 cm³",
     "27^2 cm³",
-    "27 ÷ 3 cm³"
+    "27 cm³"
    ]
   },
   {
@@ -3174,7 +3174,7 @@
    "source": "authored",
    "options": [
     "3^(3+1) = 81",
-    "3 × 3 = 81",
+    "3 × 9 = 81",
     "3^3 = 81",
     "3 + 3 = 83"
    ]
@@ -3887,22 +3887,32 @@
   {
    "id": "g|prep-3|math|fr|2#5",
    "lessonId": "g|prep-3|math|fr|2",
-   "format": "blank",
-   "prompt": "Complète : si 7^(x+1) = 5^(x+1) , alors X = ______ .",
+   "format": "mcq",
+   "prompt": "Si 7^(x+1) = 5^(x+1) , alors X est égal à :",
    "answer": "-1",
    "generated": true,
    "sourcePage": 12,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "-1",
+    "0",
+    "1/7"
+   ]
   },
   {
    "id": "g|prep-3|math|fr|2#6",
    "lessonId": "g|prep-3|math|fr|2",
-   "format": "blank",
-   "prompt": "Complète : le résultat de (-2a^2)^3 ÷ 2a sous la forme la plus simple est ______ .",
+   "format": "mcq",
+   "prompt": "Le résultat de (-2a^2)^3 ÷ 2a sous la forme la plus simple est :",
    "answer": "-4a^5",
    "generated": true,
    "sourcePage": 12,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "-4a^5",
+    "4a^6",
+    "-2a^5"
+   ]
   },
   {
    "id": "g|prep-3|math|fr|2#7",
@@ -4019,9 +4029,9 @@
   {
    "id": "g|prep-3|math|fr|2#17",
    "lessonId": "g|prep-3|math|fr|2",
-   "format": "open",
-   "prompt": "Complète : Si 7^(x+1) = 5^(x+1) , alors X = ............",
-   "answer": "X = -1",
+   "format": "blank",
+   "prompt": "Complète : si 7^(x+1) = 5^(x+1) , alors X = ______ .",
+   "answer": "-1",
    "generated": true,
    "sourcePage": 12,
    "source": "printed"
@@ -4029,8 +4039,8 @@
   {
    "id": "g|prep-3|math|fr|2#18",
    "lessonId": "g|prep-3|math|fr|2",
-   "format": "open",
-   "prompt": "Complète : Le résultat de (-2a^2)^3 ÷ 2a sous la forme la plus simple est ............",
+   "format": "blank",
+   "prompt": "Complète : le résultat de (-2a^2)^3 ÷ 2a sous la forme la plus simple est ______ .",
    "answer": "-4a^5",
    "generated": true,
    "sourcePage": 12,
@@ -4040,6 +4050,26 @@
    "id": "g|prep-3|math|fr|2#19",
    "lessonId": "g|prep-3|math|fr|2",
    "format": "open",
+   "prompt": "Complète : Si 7^(x+1) = 5^(x+1) , alors X = ............",
+   "answer": "X = -1",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|math|fr|2#20",
+   "lessonId": "g|prep-3|math|fr|2",
+   "format": "open",
+   "prompt": "Complète : Le résultat de (-2a^2)^3 ÷ 2a sous la forme la plus simple est ............",
+   "answer": "-4a^5",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|math|fr|2#21",
+   "lessonId": "g|prep-3|math|fr|2",
+   "format": "open",
    "prompt": "Complète : Si 5^(x-3) = 1 , alors 2^x = ............",
    "answer": "8",
    "generated": true,
@@ -4047,7 +4077,7 @@
    "source": "printed"
   },
   {
-   "id": "g|prep-3|math|fr|2#20",
+   "id": "g|prep-3|math|fr|2#22",
    "lessonId": "g|prep-3|math|fr|2",
    "format": "open",
    "prompt": "Complète : Si 2^a + 2^a + 2^a = 24 , alors a = ............",
@@ -6000,12 +6030,17 @@
   {
    "id": "g|prep-3|math|fr|4#7",
    "lessonId": "g|prep-3|math|fr|4",
-   "format": "blank",
-   "prompt": "Les zéros de la fonction f(x) = x² - 9 sont x = 3 et x = ______",
+   "format": "mcq",
+   "prompt": "Les zéros de la fonction f(x) = x² - 9 sont x = 3 et x = :",
    "answer": "-3",
    "generated": true,
    "sourcePage": 22,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-3",
+    "9",
+    "1/3"
+   ]
   },
   {
    "id": "g|prep-3|math|fr|4#8",
@@ -6076,6 +6111,16 @@
    ]
   },
   {
+   "id": "g|prep-3|math|fr|4#13",
+   "lessonId": "g|prep-3|math|fr|4",
+   "format": "blank",
+   "prompt": "Les zéros de la fonction f(x) = x² - 9 sont x = 3 et x = ______",
+   "answer": "-3",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
    "lessonId": "g|prep-3|math|fr|4",
    "format": "blank",
    "prompt": "Les zéros réels de la fonction f sont les valeurs réelles de x pour lesquelles f(x) est égale à ______ .",
@@ -6083,7 +6128,7 @@
    "generated": true,
    "sourcePage": 22,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#13"
+   "id": "g|prep-3|math|fr|4#14"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -6099,7 +6144,7 @@
     "f(2) = 5",
     "f(5) = 2"
    ],
-   "id": "g|prep-3|math|fr|4#14"
+   "id": "g|prep-3|math|fr|4#15"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -6109,7 +6154,7 @@
    "generated": true,
    "sourcePage": 23,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#15"
+   "id": "g|prep-3|math|fr|4#16"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -6119,7 +6164,7 @@
    "generated": true,
    "sourcePage": 22,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#16"
+   "id": "g|prep-3|math|fr|4#17"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -6135,7 +6180,7 @@
     "{5}",
     "{0}"
    ],
-   "id": "g|prep-3|math|fr|4#17"
+   "id": "g|prep-3|math|fr|4#18"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -6151,7 +6196,7 @@
     "{-27} (négatif)",
     "{27} (choix 4)"
    ],
-   "id": "g|prep-3|math|fr|4#18"
+   "id": "g|prep-3|math|fr|4#19"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -6167,7 +6212,7 @@
     "{3} (choix 3)",
     "{-3} (négatif)"
    ],
-   "id": "g|prep-3|math|fr|4#19"
+   "id": "g|prep-3|math|fr|4#20"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -6183,7 +6228,7 @@
     "f(x) = x - 9",
     "f(x) = 7"
    ],
-   "id": "g|prep-3|math|fr|4#20"
+   "id": "g|prep-3|math|fr|4#21"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -6193,7 +6238,7 @@
    "generated": true,
    "sourcePage": 22,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#21"
+   "id": "g|prep-3|math|fr|4#22"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -6209,7 +6254,7 @@
     "est de degré un",
     "est de degré deux"
    ],
-   "id": "g|prep-3|math|fr|4#22"
+   "id": "g|prep-3|math|fr|4#23"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -6219,7 +6264,7 @@
    "generated": true,
    "sourcePage": 26,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#23"
+   "id": "g|prep-3|math|fr|4#24"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -6229,7 +6274,7 @@
    "generated": true,
    "sourcePage": 26,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#24"
+   "id": "g|prep-3|math|fr|4#25"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -6239,7 +6284,7 @@
    "generated": true,
    "sourcePage": 26,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#25"
+   "id": "g|prep-3|math|fr|4#26"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -6249,7 +6294,7 @@
    "generated": true,
    "sourcePage": 26,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#26"
+   "id": "g|prep-3|math|fr|4#27"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -6259,7 +6304,7 @@
    "generated": true,
    "sourcePage": 26,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#27"
+   "id": "g|prep-3|math|fr|4#28"
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
@@ -6269,7 +6314,7 @@
    "generated": true,
    "sourcePage": 26,
    "source": "authored",
-   "id": "g|prep-3|math|fr|4#28"
+   "id": "g|prep-3|math|fr|4#29"
   },
   {
    "id": "g|prep-3|math|fr|5#1",
@@ -6978,7 +7023,7 @@
    "source": "authored",
    "options": [
     "(a×d + b×c) / (b×d)",
-    "(a + c) / (b + d)",
+    "(a + b) / (c + d)",
     "(a×c) / (b×d)",
     "(a + d) / (b + c)"
    ]
@@ -7447,22 +7492,32 @@
   {
    "id": "g|prep-3|math|fr|8#5",
    "lessonId": "g|prep-3|math|fr|8",
-   "format": "blank",
-   "prompt": "Complète : l'ensemble de définition commun des deux fonctions f1 et f2 , où f1(X) = (X - 7) ÷ (X + 3) et f2(X) = (X + 1) ÷ (X(X - 7)) , est ______ .",
+   "format": "mcq",
+   "prompt": "L'ensemble de définition commun des deux fonctions f1 et f2 , où f1(X) = (X - 7) ÷ (X + 3) et f2(X) = (X + 1) ÷ (X(X - 7)) , est :",
    "answer": "R - {-1 ; 0 ; 7}",
    "generated": true,
    "sourcePage": 45,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "R - {-1 ; 0 ; 7}",
+    "R - {0 ; 7}",
+    "R - {1 ; 7}"
+   ]
   },
   {
    "id": "g|prep-3|math|fr|8#6",
    "lessonId": "g|prep-3|math|fr|8",
-   "format": "blank",
-   "prompt": "Complète : la fonction f , où f(X) = X^2 + 3X - 4 , coupe l'axe des Y au point ______ .",
+   "format": "mcq",
+   "prompt": "La fonction f , où f(X) = X^2 + 3X - 4 , coupe l'axe des Y au point :",
    "answer": "(0 ; -4)",
    "generated": true,
    "sourcePage": 45,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "(0 ; -4)",
+    "(-4 ; 0)",
+    "(-4 ; -4)"
+   ]
   },
   {
    "id": "g|prep-3|math|fr|8#7",
@@ -7604,6 +7659,26 @@
   {
    "id": "g|prep-3|math|fr|8#18",
    "lessonId": "g|prep-3|math|fr|8",
+   "format": "blank",
+   "prompt": "Complète : l'ensemble de définition commun des deux fonctions f1 et f2 , où f1(X) = (X - 7) ÷ (X + 3) et f2(X) = (X + 1) ÷ (X(X - 7)) , est ______ .",
+   "answer": "R - {-1 ; 0 ; 7}",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|math|fr|8#19",
+   "lessonId": "g|prep-3|math|fr|8",
+   "format": "blank",
+   "prompt": "Complète : la fonction f , où f(X) = X^2 + 3X - 4 , coupe l'axe des Y au point ______ .",
+   "answer": "(0 ; -4)",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|math|fr|8#20",
+   "lessonId": "g|prep-3|math|fr|8",
    "format": "mcq",
    "prompt": "Quel est l'ensemble des zéros réels de la fonction f , où f(X) = (X^2 - X)/(X^2 - 1) × (X^2 + X)/X^2 ?",
    "options": [
@@ -7618,7 +7693,7 @@
    "source": "printed"
   },
   {
-   "id": "g|prep-3|math|fr|8#19",
+   "id": "g|prep-3|math|fr|8#21",
    "lessonId": "g|prep-3|math|fr|8",
    "format": "open",
    "prompt": "Complète : Le sommet de la courbe de la fonction f , où f(X) = (X - 3)^2 + 1 , est ............",
@@ -7628,7 +7703,7 @@
    "source": "printed"
   },
   {
-   "id": "g|prep-3|math|fr|8#20",
+   "id": "g|prep-3|math|fr|8#22",
    "lessonId": "g|prep-3|math|fr|8",
    "format": "open",
    "prompt": "Complète : L'ensemble de définition commun des deux fonctions f1 et f2 , où f1(X) = (X - 7) ÷ X(X - 7) et f2(X) = (X + 3) ÷ (X + 1) , est ............",
@@ -7638,7 +7713,7 @@
    "source": "printed"
   },
   {
-   "id": "g|prep-3|math|fr|8#21",
+   "id": "g|prep-3|math|fr|8#23",
    "lessonId": "g|prep-3|math|fr|8",
    "format": "open",
    "prompt": "Complète : La fonction f , où f(X) = X^2 + 3X - 4 , coupe l'axe des Y au point ............",
@@ -9633,7 +9708,7 @@
    "options": [
     "y = m x + b",
     "y = x + m b",
-    "y = m / x + b",
+    "y = b x + m",
     "x = m y + b"
    ]
   },
@@ -9733,7 +9808,7 @@
    "options": [
     "y = 40 - x/15",
     "y = 15x + 40",
-    "y = 40x + 15",
+    "y = 15 - 40x",
     "y = 40 - 15x"
    ]
   },
@@ -11009,7 +11084,7 @@
   {
    "lessonId": "g|prep-3|math|fr|2",
    "title": "Unit One Assessment",
-   "count": 10
+   "count": 12
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
@@ -11019,7 +11094,7 @@
   {
    "lessonId": "g|prep-3|math|fr|4",
    "title": "2-2 Set of Real Zeros of Polynomial Functions",
-   "count": 20
+   "count": 21
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
@@ -11039,7 +11114,7 @@
   {
    "lessonId": "g|prep-3|math|fr|8",
    "title": "Unit Two Assessment",
-   "count": 11
+   "count": 13
   },
   {
    "lessonId": "g|prep-3|math|fr|9",
