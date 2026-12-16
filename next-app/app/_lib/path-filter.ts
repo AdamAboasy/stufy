@@ -53,16 +53,20 @@ export const systemOfBank = (bookKey: string): EducationSystemKey | null =>
 export const availableSystemsFor = (stageId?: string): EducationSystemKey[] =>
   stageId === 'sec-2' ? ['general', 'azhar', 'baccalaureate'] : ['general', 'azhar'];
 
+export type BacTrackKey = 'medicine-life' | 'engineering-computer' | 'business' | 'literature';
+
 export interface PathFilter {
   stageId?: string;
   system?: EducationSystemKey | null;
   /** اللغة التانية اللي الطالب اختارها فعليًا (`AcademicPath.secondLanguage`) */
   secondLanguage?: string | null;
+  /** مسار البكالوريا (`AcademicPath.bacTrack`) */
+  bacTrack?: BacTrackKey | null;
 }
 
 export const filterBanksForPath = (
   banks: BankMeta[],
-  { stageId, system, secondLanguage }: PathFilter
+  { stageId, system, secondLanguage, bacTrack }: PathFilter
 ): BankMeta[] => {
   let picked = stageId ? banks.filter(bank => partsOf(bank.bookKey).stage === stageId) : banks;
 
@@ -71,6 +75,12 @@ export const filterBanksForPath = (
       const bankSystem = systemOfBank(bank.bookKey);
       return bankSystem === null || bankSystem === system;
     });
+  }
+
+  // البكالوريا: مسارات طب/هندسة/أعمال مالهاش لغة تانية أصلًا، فبنشيل مواد
+  // `second-*` كلها مهما كان الحقل متسجل. مسار آداب هو الوحيد اللي بياخدها.
+  if (system === 'baccalaureate' && bacTrack && bacTrack !== 'literature') {
+    picked = picked.filter(bank => !partsOf(bank.bookKey).subject.startsWith('second-'));
   }
 
   // اللغة التانية: الطالب بيدرس واحدة. المادة معرّفة `second-<اللغة>`،

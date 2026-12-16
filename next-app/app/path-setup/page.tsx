@@ -15,7 +15,7 @@ import { useSession } from '../session';
 import { useToast } from '../_lib/toast';
 import type { Student } from '../../../src/types';
 import { StudentQuestionsList } from '../_lib/student-questions-list';
-import { availableSystemsFor, type EducationSystemKey } from '../_lib/path-filter';
+import { availableSystemsFor, type BacTrackKey, type EducationSystemKey } from '../_lib/path-filter';
 
 const STAGES: { id: string; label: string }[] = [
   { id: 'prep-1', label: 'أولى إعدادي' },
@@ -31,6 +31,24 @@ const SYSTEM_AR: Record<EducationSystemKey, string> = {
   azhar: 'أزهر',
   baccalaureate: 'بكالوريا'
 };
+
+const BAC_TRACKS: { id: BacTrackKey; label: string }[] = [
+  { id: 'medicine-life', label: 'طب وعلوم حياة' },
+  { id: 'engineering-computer', label: 'هندسة وعلوم حاسب' },
+  { id: 'business', label: 'أعمال' },
+  { id: 'literature', label: 'آداب' }
+];
+
+/** مادة التخصص في أولى ثانوي بكالوريا — نفس مفاتيح `secondarySubjectKeys` */
+const BAC_SPECIALIZATIONS: { id: string; label: string }[] = [
+  { id: 'math', label: 'رياضيات' },
+  { id: 'physics', label: 'فيزياء' },
+  { id: 'chemistry', label: 'كيمياء' },
+  { id: 'programming', label: 'برمجة' },
+  { id: 'business-admin', label: 'إدارة أعمال' },
+  { id: 'accounting', label: 'محاسبة' },
+  { id: 'psychology', label: 'علم نفس' }
+];
 
 const LANGS: { id: string; label: string }[] = [
   { id: 'english', label: 'إنجليزي' },
@@ -65,7 +83,11 @@ function Setup() {
   const systems = availableSystemsFor(stageId);
   const askedSystem = params.get('system') as EducationSystemKey | null;
   const system: EducationSystemKey = askedSystem && systems.includes(askedSystem) ? askedSystem : 'general';
-  const secondLanguage = params.get('lang') || 'english';
+  const bacTrack = (params.get('track') as BacTrackKey | null) || 'medicine-life';
+  const bacSpecialization = params.get('spec') || 'math';
+  // اللغة التانية: للبكالوريا مسار آداب بس. باقي المسارات مالهاش لغة تانية.
+  const secondLanguageAllowed = system !== 'baccalaureate' || bacTrack === 'literature';
+  const secondLanguage = secondLanguageAllowed ? params.get('lang') || 'english' : null;
 
   const update = (next: Record<string, string>) => {
     const search = new URLSearchParams(params.toString());
@@ -86,7 +108,9 @@ function Setup() {
         languageTrack: current.languageTrack || 'arabic',
         system: (patch.system as 'general' | 'azhar' | 'baccalaureate') || current.system || 'general',
         secondLanguage: patch.lang || current.secondLanguage,
-        generalStream: (patch.stream as NonNullable<Student['academicPath']>['generalStream']) || current.generalStream
+        generalStream: (patch.stream as NonNullable<Student['academicPath']>['generalStream']) || current.generalStream,
+        bacTrack: (patch.track as BacTrackKey | undefined) || current.bacTrack,
+        bacSpecialization: patch.spec || current.bacSpecialization
       }
     });
     if (result.ok) {
@@ -151,24 +175,63 @@ function Setup() {
             </label>
           )}
 
-          <label className="text-[11px] font-bold text-slate-600">
-            اللغة التانية
-            <select
-              value={secondLanguage}
-              onChange={event => {
-                update({ lang: event.target.value });
-                void save({ lang: event.target.value });
-              }}
-              className="mt-1 w-full rounded-xl border border-line bg-white px-2 py-2 text-xs font-bold text-slate-800"
-            >
-              {LANGS.map(lang => (
-                <option key={lang.id} value={lang.id}>{lang.label}</option>
-              ))}
-            </select>
-          </label>
+          {system === 'baccalaureate' && (
+            <label className="text-[11px] font-bold text-slate-600">
+              مسار البكالوريا
+              <select
+                value={bacTrack}
+                onChange={event => {
+                  update({ track: event.target.value });
+                  void save({ track: event.target.value });
+                }}
+                className="mt-1 w-full rounded-xl border border-line bg-white px-2 py-2 text-xs font-bold text-slate-800"
+              >
+                {BAC_TRACKS.map(track => (
+                  <option key={track.id} value={track.id}>{track.label}</option>
+                ))}
+              </select>
+            </label>
+          )}
+
+          {system === 'baccalaureate' && stageId !== 'sec-3' && (
+            <label className="text-[11px] font-bold text-slate-600">
+              مادة التخصص
+              <select
+                value={bacSpecialization}
+                onChange={event => {
+                  update({ spec: event.target.value });
+                  void save({ spec: event.target.value });
+                }}
+                className="mt-1 w-full rounded-xl border border-line bg-white px-2 py-2 text-xs font-bold text-slate-800"
+              >
+                {BAC_SPECIALIZATIONS.map(spec => (
+                  <option key={spec.id} value={spec.id}>{spec.label}</option>
+                ))}
+              </select>
+            </label>
+          )}
+
+          {secondLanguageAllowed && (
+            <label className="text-[11px] font-bold text-slate-600">
+              اللغة التانية
+              <select
+                value={secondLanguage || 'english'}
+                onChange={event => {
+                  update({ lang: event.target.value });
+                  void save({ lang: event.target.value });
+                }}
+                className="mt-1 w-full rounded-xl border border-line bg-white px-2 py-2 text-xs font-bold text-slate-800"
+              >
+                {LANGS.map(lang => (
+                  <option key={lang.id} value={lang.id}>{lang.label}</option>
+                ))}
+              </select>
+            </label>
+          )}
         </div>
         <p className="mt-2 text-[11px] text-slate-500">
           «بكالوريا» بتظهر في تانية ثانوي بس، لأنها مالهاش بنوك في المراحل التانية.
+          {system === 'baccalaureate' && bacTrack !== 'literature' && ' مسار البكالوريا ده مالوش لغة تانية.'}
           {!studentId && ' الاختيار هنا مش بيتحفظ — مفيش جلسة طالب.'}
           {saving === 'saving' && ' بنحفظ…'}
           {saving === 'saved' && ' اتحفظ على حسابك.'}
@@ -176,7 +239,7 @@ function Setup() {
         </p>
       </div>
 
-      <StudentQuestionsList stageId={stageId} system={system} secondLanguage={secondLanguage} />
+      <StudentQuestionsList stageId={stageId} system={system} secondLanguage={secondLanguage} bacTrack={system === 'baccalaureate' ? bacTrack : null} />
     </div>
   );
 }
