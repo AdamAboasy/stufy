@@ -93,15 +93,29 @@ export interface QuestionBank {
 export const startsWithNumber = (prompt: string): boolean =>
   /^\s*(?:\(\s*)?[0-9\u0660-\u0669]{1,3}\s*[.)\-\u2013\u066B\u066C]\s*(?=[^\d\s])/.test(prompt);
 
-/** تطبيع للمقارنة بس: الهمزات والتاء المربوطة والتشكيل والمسافات */
-export const normalizeAnswer = (value: string): string =>
-  String(value ?? '')
+/**
+ * تطبيع للمقارنة بس: الهمزات والتاء المربوطة والتشكيل والمسافات.
+ *
+ * الإشارة السالبة كانت بتتشال مع الرموز، فـ`-1` و`1` بيتساووا: سؤال إجابته
+ * `-1` كان بيتصحح صح لو الطالب كتب `1`. بنحفظ الإشارة في حالة واحدة بس:
+ * أول حرف سالب واللي بعده رقم مباشرة (`-1` · `−2.5` · `–٣`).
+ *
+ * الحالة الضيقة دي مقصودة. الشرطة في أول الإجابة مش دايمًا سالب: `-COOH`
+ * رابطة كيميائية، و`-o / -or` لاحقة إسبانية، و`-7 < x ≤ 1` مدى. في الحالات
+ * دي اللي بعد الشرطة حرف أو علامة مش رقم، فالتطبيع بيفضل زي ما هو.
+ * الشرطة اللي في النص (`20-24` · `10^-12`) مش متأثرة أصلًا.
+ */
+export const normalizeAnswer = (value: string): string => {
+  const raw = String(value ?? '').trim();
+  const sign = /^[-\u2212\u2013\u2010\u2014]\s*[0-9\u0660-\u0669\u06F0-\u06F9]/.test(raw) ? '-' : '';
+  return sign + raw
     .replace(/[\u064B-\u0652\u0670\u06D6-\u06ED]/g, '')
     .replace(/[أإآٱ]/g, 'ا')
     .replace(/ى/g, 'ي')
     .replace(/ة/g, 'ه')
     .replace(/[^\p{L}\p{N}]/gu, '')
     .trim();
+};
 
 /** السؤال ده بيتصحح لوحده ولا محتاج مراجعة بشر؟ */
 export const isAutoMarkable = (q: GeneratedQuestion): boolean =>
