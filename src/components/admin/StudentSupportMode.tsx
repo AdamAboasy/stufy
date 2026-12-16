@@ -1,20 +1,41 @@
-import React, { useState } from 'react';
+/**
+ * وضع المعاينة (Support Mode): الأدمن يشوف الطالب بيعمل إيه دلوقتي وكل إحصائياته.
+ * ============================================================
+ * الشاشة للقراءة فقط. الأرقام كلها محسوبة من بيانات الطالب الحقيقية:
+ * نبضة الحضور (`presence`)، مهام اليوم (`dailyTasks`)، الخطة (`generatedPlan`)،
+ * تقرير الأداء، الأجهزة، والاشتراك. مفيش رقم أو جملة مكتوبة بالإيد.
+ */
+import React, { useMemo, useState } from 'react';
 import { Student } from '../../types';
 import { Logo } from '../brand/Logo';
-import { 
-  Eye, 
-  ShieldAlert, 
-  LogOut, 
-  CheckCircle2, 
-  Clock, 
-  BookOpen, 
-  Zap, 
-  Calendar, 
-  FileText, 
-  Award, 
+import { Button } from '../ui/button';
+import { Tab, TabList } from '../ui/tabs';
+import { deriveStats, toLocalIsoDate } from '../../lib/studentStats';
+import {
+  currentSlot,
+  formatAgeMinutes,
+  isPresenceFresh,
+  minutesOfDay,
+  nextSlot,
+  presenceAgeMinutes,
+  presenceLabel,
+  slotProgressPercent
+} from '../../lib/studentPresence';
+import {
+  Eye,
+  ShieldAlert,
+  LogOut,
+  Clock,
+  BookOpen,
+  Calendar,
   Flame,
   CheckCircle,
-  GraduationCap
+  GraduationCap,
+  Activity,
+  BarChart3,
+  Smartphone,
+  CreditCard,
+  AlertTriangle
 } from 'lucide-react';
 
 interface StudentSupportModeProps {
@@ -23,318 +44,667 @@ interface StudentSupportModeProps {
   onExitSupportMode: () => void;
 }
 
+type SupportTab = 'now' | 'tasks' | 'curriculum' | 'revision' | 'stats';
+
+const StatTile: React.FC<{ label: string; value: string; hint?: string; tone?: 'default' | 'warning' | 'good' }> = ({
+  label,
+  value,
+  hint,
+  tone = 'default'
+}) => (
+  <div className="rounded-2xl border border-line bg-surface-raised p-3">
+    <div className="text-[11px] font-bold text-slate-500">{label}</div>
+    <div
+      className={
+        'mt-1 text-xl font-black ' +
+        (tone === 'warning' ? 'text-amber-700' : tone === 'good' ? 'text-emerald-700' : 'text-ink')
+      }
+    >
+      {value}
+    </div>
+    {hint && <div className="mt-0.5 text-[10px] text-slate-500">{hint}</div>}
+  </div>
+);
+
 export const StudentSupportMode: React.FC<StudentSupportModeProps> = ({
   student,
   isArabic,
   onExitSupportMode
 }) => {
-  const [activeTab, setActiveTab] = useState<'overview' | 'tasks' | 'subjects' | 'revision'>('overview');
+  const [activeTab, setActiveTab] = useState<SupportTab>('now');
   const [notice, setNotice] = useState<string | null>(null);
 
   const showReadOnlyNotice = () => {
     setNotice(
       isArabic
-        ? 'تنبيه: أنت في وضع المعاينة الآمنة (Support Mode). التعديلات محجوبة لحماية بيانات الطالب.'
-        : 'Notice: You are in Student Support Mode (Read-Only). Direct actions are locked to protect student data.'
+        ? 'أنت في وضع المعاينة: الشاشة دي للقراءة بس، مفيش أي تعديل بيتم على بيانات الطالب.'
+        : 'You are in preview mode: this screen is read-only, nothing is changed on the student record.'
     );
     setTimeout(() => setNotice(null), 3500);
   };
 
+  const now = new Date();
+  const today = toLocalIsoDate(now);
+  const nowMinutes = now.getHours() * 60 + now.getMinutes();
+
+  const stats = useMemo(() => deriveStats(student.generatedPlan, today), [student.generatedPlan, today]);
+  const report = student.performanceReport;
+
+  // الأرقام اللي بتتحسب من الخطة بتغلب القيم المخزّنة (نفس منطق withDerivedStats)،
+  // عشان الأدمن يشوف رقم واحد مش رقمين متضاربين.
+  const hasPlan = (student.generatedPlan?.sessions?.length ?? 0) > 0;
+  const progress = hasPlan ? stats.progressPercent : student.overallProgress;
+  const streakDays = hasPlan ? stats.studyStreakDays : report?.studyStreakDays ?? 0;
+  const hoursStudied = hasPlan ? stats.totalHoursStudied : report?.totalHoursStudied ?? 0;
+  const dailyAverage = hasPlan ? stats.averageDailyMinutes : report?.averageDailyMinutes ?? 0;
+  const weekly = hasPlan ? stats.weeklyActivity : report?.weeklyActivity ?? [];
+
+  const todaySessions = useMemo(
+    () => (student.generatedPlan?.sessions ?? []).filter(s => s.date === today),
+    [student.generatedPlan, today]
+  );
+  const doneTodaySessions = todaySessions.filter(s => s.isCompleted);
+  const upcomingSessions = (student.generatedPlan?.sessions ?? []).filter(s => s.date > today).slice(0, 6);
+
+  const tasks = student.dailyTasks ?? [];
+  const doneTasks = tasks.filter(t => t.isCompleted);
+  const running = currentSlot(tasks, nowMinutes);
+  const upcoming = nextSlot(tasks, nowMinutes);
+
+  const presence = student.presence;
+  const fresh = isPresenceFresh(presence, now.getTime());
+  const presenceAge = presenceAgeMinutes(presence, now.getTime());
+  const lastActivityAge = presenceAgeMinutes({ screen: 'home', at: student.lastActivity }, now.getTime());
+
+  const daysToExpiry = student.subscriptionExpiryDate
+    ? Math.round(
+        (new Date(`${student.subscriptionExpiryDate}T00:00:00`).getTime() - new Date().setHours(0, 0, 0, 0)) / 86400000
+      )
+    : null;
+
+  const lastDevice = [...(student.registeredDevices ?? [])].sort((a, b) => (a.lastActive < b.lastActive ? 1 : -1))[0];
+  const lastDeviceAge = lastDevice
+    ? presenceAgeMinutes({ screen: 'home', at: lastDevice.lastActive }, now.getTime())
+    : null;
+  const lastActivation = [...(student.activationHistory ?? [])].sort((a, b) =>
+    (a.activatedAt || '') < (b.activatedAt || '') ? 1 : -1
+  )[0];
+  const maxWeeklyHours = Math.max(1, ...weekly.map(w => w.hours));
+
+  const tabs: { id: SupportTab; label: string; icon: React.ReactNode }[] = [
+    { id: 'now', label: isArabic ? 'دلوقتي' : 'Now', icon: <Activity aria-hidden="true" className="w-4 h-4" /> },
+    { id: 'tasks', label: isArabic ? 'مهام اليوم' : 'Today', icon: <Clock aria-hidden="true" className="w-4 h-4" /> },
+    { id: 'curriculum', label: isArabic ? 'المنهج' : 'Curriculum', icon: <BookOpen aria-hidden="true" className="w-4 h-4" /> },
+    { id: 'revision', label: isArabic ? 'المراجعة' : 'Revision', icon: <Calendar aria-hidden="true" className="w-4 h-4" /> },
+    { id: 'stats', label: isArabic ? 'الإحصائيات' : 'Stats', icon: <BarChart3 aria-hidden="true" className="w-4 h-4" /> }
+  ];
+
   return (
-    <div className="min-h-screen bg-surface text-slate-800 flex flex-col font-sans">
-      {/* Top Prominent Support Mode Security Banner */}
-      <div className="bg-gradient-to-r from-amber-50 via-slate-50 to-amber-50 border-b border-amber-300/40 px-4 py-3 sticky top-0 z-50 shadow-md">
+    <div className="min-h-screen bg-surface text-ink flex flex-col font-sans">
+      {/* شريط الوضع: تحذير ثابت إن الشاشة للقراءة فقط */}
+      <div className="bg-amber-50 border-b border-amber-300/60 px-4 py-3 sticky top-0 z-50">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
           <div className="flex items-center gap-3">
-            <div className="p-2 rounded-lg bg-amber-500/20 text-amber-700 border border-amber-300/30">
+            <div className="p-2 rounded-xl bg-amber-100 text-amber-700 border border-amber-300/60">
               <ShieldAlert aria-hidden="true" className="w-5 h-5" />
             </div>
             <div>
-              <div className="flex items-center gap-2">
-                <span className="font-extrabold text-amber-700 text-sm tracking-wide">
-                  {isArabic ? 'وضع الدعم الفني الآمن (معاينة تجربة الطالب)' : 'SECURE STUDENT SUPPORT MODE (INSPECTION)'}
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="font-extrabold text-amber-800 text-sm">
+                  {isArabic ? 'وضع المعاينة: بتشوف الطالب من جوه' : 'Preview mode: viewing as the student'}
                 </span>
-                <span className="px-2 py-0.5 rounded text-[11px] font-bold bg-amber-500/20 text-amber-800 border border-amber-300/40">
-                  {isArabic ? 'للقراءة فقط - عزل أمني كامل' : 'Read-Only • Zero Data Mutation'}
+                <span className="px-2 py-0.5 rounded-full text-[11px] font-bold bg-surface-raised text-amber-800 border border-amber-300/60">
+                  {isArabic ? 'قراءة فقط' : 'Read only'}
                 </span>
               </div>
               <p className="text-xs text-slate-600">
                 {isArabic
-                  ? `أنت تشاهد حالياً ما يراه الطالب (${isArabic ? student.fullNameAr : student.fullName}) - كود: ${student.studentId}`
-                  : `Viewing live interface as seen by student (${student.fullName}) - ID: ${student.studentId}`}
+                  ? `${student.fullNameAr || student.fullName} · ${student.studentId}`
+                  : `${student.fullName} · ${student.studentId}`}
               </p>
             </div>
           </div>
 
-          <button
+          <Button
+            variant="secondary"
+            className="border-amber-300 bg-surface-raised text-amber-900 hover:bg-amber-100"
             onClick={onExitSupportMode}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold bg-amber-500 hover:bg-amber-400 text-slate-900 transition-colors shadow-md"
           >
             <LogOut aria-hidden="true" className="w-4 h-4" />
-            <span>{isArabic ? 'إنهاء المعاينة والعودة للوحة الإدارة' : 'Exit Support Mode'}</span>
-          </button>
+            <span>{isArabic ? 'خروج والعودة للوحة الإدارة' : 'Exit preview'}</span>
+          </Button>
         </div>
       </div>
 
-      {notice && (
-        <div className="bg-amber-500/90 text-slate-900 font-bold text-center py-2 px-4 text-xs transition-all">
-          {notice}
-        </div>
-      )}
-
-      {/* Simulated Student Portal Header */}
-      <header className="bg-slate-50/90 border-b border-slate-200 px-4 sm:px-8 py-3">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
-          <div className="flex items-center gap-6">
-            <Logo variant="student-dash" size="sm" isArabic={isArabic} />
-            <nav className="hidden md:flex items-center gap-1">
-              {[
-                { id: 'overview', labelAr: 'نظرة عامة', labelEn: 'Overview' },
-                { id: 'tasks', labelAr: 'المهام اليومية', labelEn: 'Daily Tasks' },
-                { id: 'subjects', labelAr: 'المواد والمناهج', labelEn: 'Subjects' },
-                { id: 'revision', labelAr: 'مخطط المراجعة', labelEn: 'Revision Planner' },
-              ].map((tab) => (
-                <button
-                  key={tab.id}
-                  onClick={() => setActiveTab(tab.id as any)}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-colors ${
-                    activeTab === tab.id
-                      ? 'bg-brand-blue/20 text-brand-blue-dark border border-brand-blue/30'
-                      : 'text-slate-500 hover:text-slate-900'
-                  }`}
-                >
-                  {isArabic ? tab.labelAr : tab.labelEn}
-                </button>
-              ))}
-            </nav>
-          </div>
-
+      <header className="bg-surface-raised border-b border-line">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-3">
-            <div className="flex items-center gap-2 bg-slate-100/80 px-3 py-1.5 rounded-xl border border-slate-300/60 text-xs">
+            <Logo variant="student-dash" size="sm" isArabic={isArabic} />
+            <div className="flex items-center gap-2 rounded-xl border border-line bg-surface px-3 py-1.5 text-xs">
               <Flame aria-hidden="true" className="w-4 h-4 text-amber-700" />
-              <span className="font-bold text-amber-700">{student.performanceReport.studyStreakDays} {isArabic ? 'أيام متتالية' : 'Day Streak'}</span>
+              <span className="font-bold text-ink">
+                {streakDays} {isArabic ? 'أيام متتالية' : 'day streak'}
+              </span>
             </div>
-            <img
-              src={student.avatarUrl}
-              alt={student.fullName}
-              className="w-8 h-8 rounded-full border border-brand-blue/40 object-cover"
-            />
           </div>
+          <TabList label={isArabic ? 'أقسام معاينة الطالب' : 'Student preview sections'}>
+            {tabs.map(tab => (
+              <Tab key={tab.id} active={activeTab === tab.id} onClick={() => setActiveTab(tab.id)}>
+                {tab.icon}
+                <span>{tab.label}</span>
+              </Tab>
+            ))}
+          </TabList>
         </div>
       </header>
 
-      {/* Simulated Student Content Body */}
-      <main className="max-w-7xl mx-auto w-full p-4 sm:p-6 lg:p-8 flex-1">
-        
-        {/* Welcome Hero Widget */}
-        <div className="panel rounded-3xl p-6 mb-8 border border-slate-200 relative overflow-hidden">
-          <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-            <div className="space-y-2">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-brand-blue/15 text-brand-blue-dark border border-brand-blue/30">
-                <GraduationCap aria-hidden="true" className="w-3.5 h-3.5" />
-                <span>{isArabic ? student.academicYearAr : student.academicYear}</span>
-              </div>
-              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
-                {isArabic ? `أهلاً بك يا ${student.fullNameAr}` : `Welcome Back, ${student.fullName}`}
-              </h2>
-              <p className="text-sm text-slate-600 max-w-xl">
-                {isArabic
-                  ? 'جدول مذاكرتك اليوم مجهز وفقاً لمعدل استيعابك الذكي، ومتبقي لك مهمتين لإكمال هدف اليوم.'
-                  : 'Your daily study schedule is dynamically calibrated. 2 focus tasks remain to hit today’s milestone.'}
-              </p>
-            </div>
-
-            <div className="flex items-center gap-4 bg-slate-50/80 p-4 rounded-2xl border border-slate-200 shrink-0">
-              <div className="text-center">
-                <div className="text-xs text-slate-500 font-medium">{isArabic ? 'نسبة الإنجاز الكلي' : 'Overall Progress'}</div>
-                <div className="text-3xl font-black bg-gradient-to-r from-brand-blue-dark to-brand-blue-dark bg-clip-text text-transparent mt-1">
-                  {student.overallProgress}%
-                </div>
-              </div>
-              <div className="w-16 h-16 relative flex items-center justify-center">
-                <svg className="w-full h-full transform -rotate-90" viewBox="0 0 36 36">
-                  <path
-                    className="text-slate-800"
-                    strokeWidth="3.5"
-                    stroke="currentColor"
-                    fill="none"
-                    d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"
-                  />
-                  <path
-                    className="text-brand-blue-dark"
-                    strokeDasharray={`${student.overallProgress}, 100`}
-                    strokeWidth="3.5"
-                    strokeLinecap="round"
-                    stroke="currentColor"
-                    fill="none"
-                    d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"
-                  />
-                </svg>
-                <Award aria-hidden="true" className="w-6 h-6 text-brand-blue-dark absolute" />
-              </div>
-            </div>
+      {notice && (
+        <div className="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-4">
+          <div className="rounded-2xl border border-amber-300/60 bg-amber-50 px-4 py-2.5 text-xs font-bold text-amber-900 flex items-center gap-2">
+            <Eye aria-hidden="true" className="w-4 h-4" />
+            {notice}
           </div>
         </div>
+      )}
 
-        {/* Grid: Tasks & Subjects */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-          
-          {/* Today's Tasks */}
-          <div className="lg:col-span-2 panel rounded-2xl p-6 border border-slate-200">
-            <div className="flex items-center justify-between mb-4">
-              <h3 className="text-lg font-bold text-slate-900 flex items-center gap-2">
-                <Clock aria-hidden="true" className="w-5 h-5 text-brand-blue-dark" />
-                <span>{isArabic ? 'مهام اليوم المجدولة' : "Today's Study Schedule"}</span>
-              </h3>
-              <span className="text-xs text-slate-500">
-                {student.dailyTasks.length} {isArabic ? 'مهام' : 'Tasks'}
+      <main className="max-w-7xl mx-auto w-full p-4 sm:p-6 lg:p-8 flex-1 space-y-5">
+        {/* ---------- دلوقتي ---------- */}
+        {activeTab === 'now' && (
+          <div className="space-y-5">
+            <section className="rounded-3xl border border-line bg-surface-raised p-5 space-y-4">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <h2 className="text-sm font-black text-ink flex items-center gap-2">
+                  <Activity aria-hidden="true" className="w-4 h-4 text-brand-blue-dark" />
+                  {isArabic ? 'الطالب بيعمل إيه دلوقتي' : 'What the student is doing now'}
+                </h2>
+                <span className="text-[11px] text-slate-500">
+                  {isArabic ? 'آخر تحديث من جهازه' : 'Last ping from their device'}:{' '}
+                  {presenceAge === null ? (isArabic ? 'مفيش' : 'none') : formatAgeMinutes(presenceAge, isArabic)}
+                </span>
+              </div>
+
+              <div className="grid gap-3 sm:grid-cols-2">
+                <div className="rounded-2xl border border-line bg-surface p-4">
+                  <div className="text-[11px] font-bold text-slate-500">
+                    {isArabic ? 'الشاشة المفتوحة' : 'Open screen'}
+                  </div>
+                  <div className="mt-1 text-base font-black text-ink">
+                    {fresh ? presenceLabel(presence, isArabic) : isArabic ? 'مش فاتح التطبيق دلوقتي' : 'Not in the app right now'}
+                  </div>
+                  <div className="mt-1 text-[11px] text-slate-500">
+                    {fresh
+                      ? isArabic
+                        ? 'النبضة حديثة، يعني دي الشاشة اللي قدامه فعلاً.'
+                        : 'The ping is recent, so this is the screen in front of them.'
+                      : isArabic
+                        ? `آخر نبضة كانت ${presenceAge === null ? 'مش مسجّلة' : formatAgeMinutes(presenceAge, isArabic)}، فمش بنخمّن.`
+                        : `Last ping was ${presenceAge === null ? 'never recorded' : formatAgeMinutes(presenceAge, isArabic)}, so nothing is assumed.`}
+                  </div>
+                </div>
+
+                <div className="rounded-2xl border border-line bg-surface p-4">
+                  <div className="text-[11px] font-bold text-slate-500">
+                    {isArabic ? 'الفتحة المجدولة دلوقتي' : 'Scheduled slot now'}
+                  </div>
+                  {running ? (
+                    <>
+                      <div className="mt-1 text-base font-black text-ink">
+                        {isArabic ? running.titleAr || running.title : running.title}
+                      </div>
+                      <div className="mt-1 text-[11px] text-slate-500">
+                        {running.subject} · {running.scheduledTime} · {running.durationMinutes}{' '}
+                        {isArabic ? 'دقيقة' : 'min'}
+                      </div>
+                      <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-slate-100">
+                        <div className="h-full bg-brand-blue" style={{ width: `${slotProgressPercent(running, nowMinutes)}%` }} />
+                      </div>
+                      <div className="mt-1 text-[10px] text-slate-500">
+                        {isArabic ? 'مضى من الفتحة' : 'Elapsed'} {slotProgressPercent(running, nowMinutes)}%
+                      </div>
+                    </>
+                  ) : upcoming ? (
+                    <>
+                      <div className="mt-1 text-base font-black text-ink">
+                        {isArabic ? upcoming.titleAr || upcoming.title : upcoming.title}
+                      </div>
+                      <div className="mt-1 text-[11px] text-slate-500">
+                        {isArabic
+                          ? `الجاية ${upcoming.scheduledTime} · ${upcoming.durationMinutes} دقيقة`
+                          : `Next at ${upcoming.scheduledTime} · ${upcoming.durationMinutes} min`}
+                      </div>
+                    </>
+                  ) : (
+                    <div className="mt-1 text-sm font-bold text-slate-600">
+                      {isArabic ? 'مفيش فتحة مجدولة باقية النهاردة.' : 'No scheduled slot left today.'}
+                    </div>
+                  )}
+                </div>
+              </div>
+
+              <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+                <StatTile
+                  label={isArabic ? 'مهام النهاردة' : "Today's tasks"}
+                  value={`${doneTasks.length}/${tasks.length}`}
+                  hint={isArabic ? 'مكتمل / الكل' : 'done / total'}
+                  tone={tasks.length > 0 && doneTasks.length === tasks.length ? 'good' : 'default'}
+                />
+                <StatTile
+                  label={isArabic ? 'حصص النهاردة' : "Today's sessions"}
+                  value={`${doneTodaySessions.length}/${todaySessions.length}`}
+                  hint={isArabic ? 'مكتمل / الكل' : 'done / total'}
+                  tone={todaySessions.length > 0 && doneTodaySessions.length === todaySessions.length ? 'good' : 'default'}
+                />
+                <StatTile
+                  label={isArabic ? 'التقدّم الكلي' : 'Overall progress'}
+                  value={`${progress}%`}
+                  hint={isArabic ? `${stats.completedSessions} من ${stats.totalSessions} حصة` : `${stats.completedSessions} of ${stats.totalSessions} sessions`}
+                />
+                <StatTile
+                  label={isArabic ? 'حصص متأخرة' : 'Delayed sessions'}
+                  value={`${stats.delayedSessions}`}
+                  hint={isArabic ? 'فات معادها' : 'past their date'}
+                  tone={stats.delayedSessions > 0 ? 'warning' : 'good'}
+                />
+              </div>
+            </section>
+
+            <section className="rounded-2xl border border-line bg-surface-raised p-4 space-y-2">
+              <h3 className="text-xs font-black text-ink">{isArabic ? 'آخر نشاط' : 'Last activity'}</h3>
+              <div className="grid gap-2 sm:grid-cols-3">
+                <div className="rounded-xl border border-line bg-surface px-3 py-2">
+                  <div className="text-[10px] font-bold text-slate-500">
+                    {isArabic ? 'آخر نشاط على الملف' : 'Last activity on record'}
+                  </div>
+                  <div className="text-[11px] font-bold text-ink">
+                    {lastActivityAge === null ? (isArabic ? 'مفيش' : 'none') : formatAgeMinutes(lastActivityAge, isArabic)}
+                  </div>
+                </div>
+                <div className="rounded-xl border border-line bg-surface px-3 py-2">
+                  <div className="text-[10px] font-bold text-slate-500">{isArabic ? 'آخر جهاز نشط' : 'Last active device'}</div>
+                  <div className="text-[11px] font-bold text-ink">
+                    {lastDevice
+                      ? `${lastDevice.deviceName} · ${lastDeviceAge === null ? (isArabic ? 'وقت مش معروف' : 'unknown') : formatAgeMinutes(lastDeviceAge, isArabic)}`
+                      : isArabic ? 'مفيش أجهزة مسجّلة' : 'none registered'}
+                  </div>
+                </div>
+                <div className="rounded-xl border border-line bg-surface px-3 py-2">
+                  <div className="text-[10px] font-bold text-slate-500">{isArabic ? 'الدرس المفتوح' : 'Open lesson'}</div>
+                  <div className="text-[11px] font-bold text-ink">
+                    {presence?.lessonId ?? (isArabic ? 'مفيش درس مفتوح' : 'no open lesson')}
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        )}
+
+        {/* ---------- مهام اليوم ---------- */}
+        {activeTab === 'tasks' && (
+          <section className="rounded-3xl border border-line bg-surface-raised p-5 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="text-sm font-black text-ink flex items-center gap-2">
+                <Clock aria-hidden="true" className="w-4 h-4 text-brand-blue-dark" />
+                {isArabic ? 'مهام النهاردة' : "Today's tasks"}
+              </h2>
+              <span className="text-[11px] text-slate-500" dir="ltr">
+                {doneTasks.length} / {tasks.length}
               </span>
             </div>
 
-            <div className="space-y-3">
-              {student.dailyTasks.map((task) => (
-                <div
-                  key={task.id}
-                  onClick={showReadOnlyNotice}
-                  className={`p-4 rounded-xl border transition-all cursor-pointer ${
-                    task.isCompleted
-                      ? 'bg-slate-50/50 border-emerald-300/30'
-                      : 'bg-slate-50/90 border-slate-300/80 hover:border-brand-blue/50'
-                  }`}
-                >
-                  <div className="flex items-start justify-between gap-3">
-                    <div className="flex items-start gap-3">
-                      <button
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          showReadOnlyNotice();
-                        }}
-                        className={`mt-1 w-5 h-5 rounded-md flex items-center justify-center transition-colors ${
-                          task.isCompleted
-                            ? 'bg-emerald-500 text-slate-900'
-                            : 'border-2 border-slate-300 hover:border-brand-blue'
-                        }`}
-                      >
-                        {task.isCompleted && <CheckCircle aria-hidden="true" className="w-4 h-4" />}
-                      </button>
-                      <div>
-                        <h4 className={`text-sm font-bold ${task.isCompleted ? 'text-slate-500 line-through' : 'text-slate-900'}`}>
-                          {isArabic ? task.titleAr : task.title}
-                        </h4>
-                        <div className="flex items-center gap-3 mt-1.5 text-xs text-slate-500">
-                          <span className="text-brand-blue-dark font-medium">{task.subject}</span>
-                          <span>•</span>
-                          <span>{task.scheduledTime}</span>
-                          <span>•</span>
-                          <span>{task.durationMinutes} {isArabic ? 'دقيقة' : 'min'}</span>
+            {tasks.length === 0 ? (
+              <p className="text-xs text-slate-500">
+                {isArabic ? 'مفيش مهام مسجّلة للطالب.' : 'No tasks recorded for this student.'}
+              </p>
+            ) : (
+              <ul className="space-y-2">
+                {tasks.map(task => {
+                  const isRunning = running?.id === task.id;
+                  return (
+                    <li
+                      key={task.id}
+                      onClick={showReadOnlyNotice}
+                      className={
+                        'rounded-2xl border p-3 cursor-pointer ' +
+                        (isRunning ? 'border-brand-blue/50 bg-brand-blue/5' : 'border-line bg-surface')
+                      }
+                    >
+                      <div className="flex items-start justify-between gap-3">
+                        <div className="min-w-0">
+                          <div className="flex items-center gap-2">
+                            <CheckCircle
+                              aria-hidden="true"
+                              className={'w-4 h-4 ' + (task.isCompleted ? 'text-emerald-700' : 'text-slate-300')}
+                            />
+                            <span
+                              className={
+                                'text-xs font-bold ' + (task.isCompleted ? 'text-slate-500 line-through' : 'text-ink')
+                              }
+                            >
+                              {isArabic ? task.titleAr || task.title : task.title}
+                            </span>
+                            {isRunning && (
+                              <span className="rounded-full bg-brand-blue/10 px-2 py-0.5 text-[10px] font-bold text-brand-blue-dark">
+                                {isArabic ? 'دلوقتي' : 'now'}
+                              </span>
+                            )}
+                          </div>
+                          <div className="mt-1 text-[11px] text-slate-500">
+                            {task.subject} · {task.scheduledTime} · {task.durationMinutes} {isArabic ? 'دقيقة' : 'min'}
+                          </div>
                         </div>
+                        <span
+                          className={
+                            'shrink-0 rounded-full px-2 py-0.5 text-[10px] font-bold ' +
+                            (task.isCompleted
+                              ? 'bg-emerald-50 text-emerald-700'
+                              : task.isOverdue
+                                ? 'bg-amber-50 text-amber-700'
+                                : 'bg-slate-100 text-slate-600')
+                          }
+                        >
+                          {task.isCompleted
+                            ? isArabic ? 'خلصها' : 'done'
+                            : task.isOverdue
+                              ? isArabic ? 'متأخرة' : 'late'
+                              : isArabic ? 'لسه' : 'pending'}
+                        </span>
                       </div>
-                    </div>
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
+          </section>
+        )}
 
-                    {task.isCompleted ? (
-                      <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50/80 text-emerald-700 border border-emerald-300/30 shrink-0">
-                        {isArabic ? 'مكتمل' : 'Completed'}
-                      </span>
-                    ) : (
-                      <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-blue-50/80 text-blue-700 border border-blue-300/30 shrink-0">
-                        {isArabic ? 'قيد المذاكرة' : 'Pending'}
-                      </span>
-                    )}
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
+        {/* ---------- المنهج ---------- */}
+        {activeTab === 'curriculum' && (
+          <section className="rounded-3xl border border-line bg-surface-raised p-5 space-y-4">
+            <h2 className="text-sm font-black text-ink flex items-center gap-2">
+              <BookOpen aria-hidden="true" className="w-4 h-4 text-brand-blue-dark" />
+              {isArabic ? 'المنهج والخطة' : 'Curriculum & plan'}
+            </h2>
 
-          {/* Revision & Progress Sidebar */}
-          <div className="space-y-6">
-            
-            {/* Exam Countdown & Current Revision */}
-            <div className="panel rounded-2xl p-6 border border-slate-200">
-              <h3 className="text-base font-bold text-slate-900 flex items-center gap-2 mb-3">
-                <Calendar aria-hidden="true" className="w-5 h-5 text-brand-blue-dark" />
-                <span>{isArabic ? 'مخطط مراجعة الثانوية' : 'Exam Revision Countdown'}</span>
-              </h3>
-              
-              <div className="p-3.5 rounded-xl bg-blue-50/40 border border-blue-300/30 mb-4">
-                <div className="text-xs text-blue-700 font-semibold">{isArabic ? 'موعد امتحانات الدور الأول' : 'Target Exam Date'}</div>
-                <div className="text-xl font-black text-slate-900 mt-0.5">{student.revisionPlanner.targetExamDate}</div>
-                <div className="text-xs text-slate-500 mt-1">
-                  {isArabic ? `متبقي ${student.revisionPlanner.daysRemaining} يوماً على بدء الامتحانات` : `${student.revisionPlanner.daysRemaining} days remaining`}
-                </div>
+            {student.studyProfile ? (
+              <div className="grid gap-3 sm:grid-cols-3">
+                <StatTile
+                  label={isArabic ? 'السنة' : 'Year'}
+                  value={isArabic ? student.studyProfile.academicYearAr : student.studyProfile.academicYear}
+                  hint={`${student.studyProfile.dailyHours} ${isArabic ? 'ساعة/يوم' : 'h/day'}`}
+                />
+                <StatTile
+                  label={isArabic ? 'الأبواب' : 'Chapters'}
+                  value={`${student.generatedPlan?.chapters.length ?? 0}`}
+                  hint={`${student.generatedPlan?.sessions.length ?? 0} ${isArabic ? 'حصة' : 'sessions'}`}
+                />
+                <StatTile
+                  label={isArabic ? 'تاريخ الامتحان' : 'Exam date'}
+                  value={student.generatedPlan?.examDate ?? student.studyProfile.examDate ?? '—'}
+                  hint={
+                    student.revisionPlanner?.daysRemaining !== undefined
+                      ? isArabic
+                        ? `فاضل ${student.revisionPlanner.daysRemaining} يوم`
+                        : `${student.revisionPlanner.daysRemaining} days left`
+                      : undefined
+                  }
+                />
               </div>
+            ) : (
+              <p className="text-xs text-slate-500">
+                {isArabic ? 'الطالب لسه ما ظبطش إعداداته (السنة والجدول).' : 'The student has not set up their year yet.'}
+              </p>
+            )}
 
-              <div className="space-y-3">
-                <div className="text-xs font-bold text-slate-600 uppercase tracking-wider">
-                  {isArabic ? 'الجولة الحالية' : 'Current Round'}
-                </div>
-                {student.revisionPlanner.rounds.slice(0, 1).map((r) => (
-                  <div key={r.id} className="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs">
-                    <div className="font-bold text-slate-900">{isArabic ? r.titleAr : r.title}</div>
-                    <div className="w-full bg-slate-100 h-2 rounded-full overflow-hidden mt-2">
-                      <div className="bg-brand-blue h-full" style={{ width: `${r.progressPercent}%` }} />
+            {todaySessions.length > 0 && (
+              <div>
+                <h3 className="mb-2 text-[11px] font-black text-slate-600">
+                  {isArabic ? 'حصص النهاردة' : "Today's sessions"}
+                </h3>
+                <ul className="space-y-1.5">
+                  {todaySessions.map(session => (
+                    <li
+                      key={session.id}
+                      className="flex items-center justify-between gap-2 rounded-xl border border-line bg-surface px-3 py-2 text-[11px]"
+                    >
+                      <span className="min-w-0 truncate font-bold text-ink">
+                        {isArabic ? session.titleAr || session.title : session.title}
+                      </span>
+                      <span className="shrink-0 text-slate-500">
+                        {session.durationMinutes} {isArabic ? 'دقيقة' : 'min'} ·{' '}
+                        {session.isCompleted ? (isArabic ? 'خلصها' : 'done') : isArabic ? 'لسه' : 'pending'}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            <div>
+              <h3 className="mb-2 text-[11px] font-black text-slate-600">
+                {isArabic ? 'الجاي في الخطة' : 'Coming up in the plan'}
+              </h3>
+              {upcomingSessions.length === 0 ? (
+                <p className="text-xs text-slate-500">
+                  {isArabic ? 'مفيش حصص جاية في الخطة.' : 'No upcoming sessions in the plan.'}
+                </p>
+              ) : (
+                <ul className="space-y-1.5">
+                  {upcomingSessions.map(session => (
+                    <li
+                      key={session.id}
+                      className="flex items-center justify-between gap-2 rounded-xl border border-line bg-surface px-3 py-2 text-[11px]"
+                    >
+                      <span className="min-w-0 truncate font-bold text-ink">
+                        {isArabic ? session.titleAr || session.title : session.title}
+                      </span>
+                      <span className="shrink-0 text-slate-500">
+                        <span dir="ltr">{session.date}</span> · {session.durationMinutes} {isArabic ? 'دقيقة' : 'min'}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          </section>
+        )}
+
+        {/* ---------- المراجعة ---------- */}
+        {activeTab === 'revision' && (
+          <section className="rounded-3xl border border-line bg-surface-raised p-5 space-y-4">
+            <h2 className="text-sm font-black text-ink flex items-center gap-2">
+              <Calendar aria-hidden="true" className="w-4 h-4 text-brand-blue-dark" />
+              {isArabic ? 'مخطط المراجعة' : 'Revision planner'}
+            </h2>
+
+            <div className="grid gap-3 sm:grid-cols-2">
+              <StatTile
+                label={isArabic ? 'تاريخ الامتحان' : 'Exam date'}
+                value={student.revisionPlanner?.targetExamDate || '—'}
+                hint={
+                  student.revisionPlanner?.daysRemaining !== undefined
+                    ? isArabic
+                      ? `فاضل ${student.revisionPlanner.daysRemaining} يوم`
+                      : `${student.revisionPlanner.daysRemaining} days left`
+                    : undefined
+                }
+                tone={(student.revisionPlanner?.daysRemaining ?? 99) <= 7 ? 'warning' : 'default'}
+              />
+              <StatTile
+                label={isArabic ? 'جولات المراجعة' : 'Revision rounds'}
+                value={`${student.revisionPlanner?.rounds?.length ?? 0}`}
+                hint={isArabic ? 'عدد الجولات المسجّلة' : 'recorded rounds'}
+              />
+            </div>
+
+            {(student.revisionPlanner?.rounds?.length ?? 0) === 0 ? (
+              <p className="text-xs text-slate-500">
+                {isArabic ? 'مفيش جولات مراجعة مسجّلة.' : 'No revision rounds recorded.'}
+              </p>
+            ) : (
+              <ul className="space-y-2">
+                {student.revisionPlanner.rounds.map(round => (
+                  <li key={round.id} className="rounded-2xl border border-line bg-surface p-3">
+                    <div className="flex items-center justify-between gap-2 text-xs">
+                      <span className="font-bold text-ink">{isArabic ? round.titleAr || round.title : round.title}</span>
+                      <span className="font-bold text-brand-blue-dark">{round.progressPercent}%</span>
                     </div>
-                    <div className="flex justify-between text-[11px] text-slate-500 mt-1">
-                      <span>{isArabic ? 'إنجاز الجولة' : 'Round Progress'}</span>
-                      <span className="font-bold text-brand-blue-dark">{r.progressPercent}%</span>
+                    <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-slate-100">
+                      <div className="h-full bg-brand-blue" style={{ width: `${round.progressPercent}%` }} />
                     </div>
-                  </div>
+                  </li>
                 ))}
+              </ul>
+            )}
+          </section>
+        )}
+
+        {/* ---------- الإحصائيات ---------- */}
+        {activeTab === 'stats' && (
+          <div className="space-y-5">
+            <section className="rounded-3xl border border-line bg-surface-raised p-5 space-y-4">
+              <h2 className="text-sm font-black text-ink flex items-center gap-2">
+                <BarChart3 aria-hidden="true" className="w-4 h-4 text-brand-blue-dark" />
+                {isArabic ? 'كل الإحصائيات' : 'All statistics'}
+              </h2>
+
+              <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+                <StatTile label={isArabic ? 'التقدّم' : 'Progress'} value={`${progress}%`} hint={isArabic ? 'من الخطة' : 'of the plan'} />
+                <StatTile label={isArabic ? 'حصص مكتملة' : 'Completed'} value={`${stats.completedSessions}`} hint={isArabic ? `من ${stats.totalSessions}` : `of ${stats.totalSessions}`} />
+                <StatTile label={isArabic ? 'حصص فاضلة' : 'Remaining'} value={`${stats.remainingSessions}`} />
+                <StatTile label={isArabic ? 'حصص متأخرة' : 'Delayed'} value={`${stats.delayedSessions}`} tone={stats.delayedSessions > 0 ? 'warning' : 'good'} />
+                <StatTile label={isArabic ? 'ساعات مذاكرة' : 'Hours studied'} value={`${hoursStudied}`} hint={isArabic ? 'من الحصص المكتملة' : 'from completed sessions'} />
+                <StatTile label={isArabic ? 'متوسط يومي' : 'Daily average'} value={`${dailyAverage}`} hint={isArabic ? 'دقيقة/يوم مذاكرة' : 'min per study day'} />
+                <StatTile label={isArabic ? 'أيام متتالية' : 'Streak'} value={`${streakDays}`} tone={stats.studyStreakDays > 0 ? 'good' : 'default'} />
+                <StatTile
+                  label={isArabic ? 'دقة الأسئلة' : 'Quiz accuracy'}
+                  value={report?.quizAccuracyPercent ? `${report.quizAccuracyPercent}%` : isArabic ? 'مفيش' : 'none'}
+                  hint={isArabic ? 'من الامتحانات المسجّلة' : 'from recorded quizzes'}
+                />
               </div>
-            </div>
 
-            {/* Curriculum & schedule */}
-            <div className="panel rounded-2xl p-6 border border-slate-200">
-              <h3 className="text-base font-bold text-slate-900 flex items-center gap-2 mb-3">
-                <BookOpen aria-hidden="true" className="w-5 h-5 text-emerald-700" />
-                <span>{isArabic ? 'المنهج والجدول' : 'Curriculum & schedule'}</span>
-              </h3>
-
-              <div className="space-y-2.5">
-                {student.studyProfile ? (
-                  <>
-                    <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs flex items-center justify-between">
-                      <div className="truncate mr-2 rtl:mr-0 rtl:ml-2">
-                        <div className="font-bold text-slate-900 truncate">
-                          {isArabic ? student.studyProfile.academicYearAr : student.studyProfile.academicYear}
-                        </div>
-                        <div className="text-slate-500 text-[11px]">
-                          {student.studyProfile.dailyHours} {isArabic ? 'ساعة/يوم' : 'h/day'} •{' '}
-                          {student.studyProfile.examDate}
-                        </div>
-                      </div>
-                      <span className="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-300/30 shrink-0">
-                        {student.generatedPlan ? 'Scheduled' : 'Setup done'}
-                      </span>
-                    </div>
-
-                    {student.generatedPlan && (
-                      <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 text-[11px] space-y-1">
-                        <div className="text-slate-600 font-bold">
-                          {student.generatedPlan.chapters.length} {isArabic ? 'باب' : 'topics'} •{' '}
-                          {student.generatedPlan.sessions.length} {isArabic ? 'جلسة' : 'sessions'}
-                        </div>
-                        <div className="text-slate-500 leading-relaxed">
-                          {student.generatedPlan.sessions
-                            .slice(0, 4)
-                            .map(sess => (isArabic ? sess.titleAr : sess.title))
-                            .join(' • ')}
-                        </div>
-                      </div>
-                    )}
-                  </>
+              <div>
+                <h3 className="mb-2 text-[11px] font-black text-slate-600">
+                  {isArabic ? 'نشاط آخر ٧ أيام (ساعات)' : 'Last 7 days (hours)'}
+                </h3>
+                {weekly.length === 0 ? (
+                  <p className="text-xs text-slate-500">{isArabic ? 'مفيش نشاط مسجّل.' : 'No activity recorded.'}</p>
                 ) : (
-                  <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 text-[11px] text-slate-500">
-                    {isArabic ? 'الطالب لسه ما اختارش سنته.' : 'The student has not picked a year yet.'}
+                  <div className="flex items-end gap-2">
+                    {weekly.map(day => (
+                      <div key={day.day} className="flex flex-1 flex-col items-center gap-1">
+                        <div className="flex h-24 w-full items-end rounded-md bg-slate-100">
+                          <div
+                            className="w-full rounded-t-md bg-brand-blue"
+                            style={{ height: `${Math.max(2, Math.round((day.hours / maxWeeklyHours) * 100))}%` }}
+                            title={`${day.day}: ${day.hours}h`}
+                          />
+                        </div>
+                        <span className="text-[10px] text-slate-500">{day.day}</span>
+                        <span className="text-[10px] font-bold text-ink">{day.hours}</span>
+                      </div>
+                    ))}
                   </div>
                 )}
               </div>
-            </div>
 
+              {(report?.subjectMastery?.length ?? 0) > 0 && (
+                <div>
+                  <h3 className="mb-2 text-[11px] font-black text-slate-600">
+                    {isArabic ? 'إتقان المواد' : 'Subject mastery'}
+                  </h3>
+                  <ul className="space-y-2">
+                    {report.subjectMastery.map(subject => (
+                      <li key={subject.subject}>
+                        <div className="flex items-center justify-between text-[11px]">
+                          <span className="font-bold text-ink">{subject.subject}</span>
+                          <span className="text-slate-500">{subject.score}%</span>
+                        </div>
+                        <div className="mt-1 h-1.5 w-full overflow-hidden rounded-full bg-slate-100">
+                          <div className="h-full bg-brand-blue" style={{ width: `${subject.score}%` }} />
+                        </div>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </section>
+
+            <section className="grid gap-3 sm:grid-cols-3">
+              <div className="rounded-2xl border border-line bg-surface-raised p-4 space-y-1.5">
+                <h3 className="flex items-center gap-2 text-xs font-black text-ink">
+                  <CreditCard aria-hidden="true" className="w-4 h-4 text-brand-blue-dark" />
+                  {isArabic ? 'الاشتراك' : 'Subscription'}
+                </h3>
+                <p className="text-[11px] text-slate-600">
+                  {isArabic ? 'الباقة' : 'Plan'}: <span className="font-bold text-ink">{student.subscriptionPlan}</span>
+                </p>
+                <p className="text-[11px] text-slate-600">
+                  {isArabic ? 'ينتهي' : 'Expires'}: <span className="font-bold text-ink" dir="ltr">{student.subscriptionExpiryDate}</span>
+                </p>
+                {daysToExpiry !== null && (
+                  <p className={'text-[11px] font-bold ' + (daysToExpiry <= 7 ? 'text-amber-700' : 'text-slate-600')}>
+                    {daysToExpiry < 0
+                      ? isArabic
+                        ? `منتهي من ${Math.abs(daysToExpiry)} يوم`
+                        : `Expired ${Math.abs(daysToExpiry)} days ago`
+                      : isArabic
+                        ? `فاضل ${daysToExpiry} يوم`
+                        : `${daysToExpiry} days left`}
+                  </p>
+                )}
+                <p className="text-[11px] text-slate-600">
+                  {isArabic ? 'آخر تفعيل' : 'Last activation'}:{' '}
+                  <span className="font-bold text-ink"><span dir="ltr">{lastActivation?.activatedAt || (isArabic ? 'مفيش' : 'none')}</span></span>
+                </p>
+              </div>
+
+              <div className="rounded-2xl border border-line bg-surface-raised p-4 space-y-1.5">
+                <h3 className="flex items-center gap-2 text-xs font-black text-ink">
+                  <Smartphone aria-hidden="true" className="w-4 h-4 text-brand-blue-dark" />
+                  {isArabic ? 'الأجهزة' : 'Devices'}
+                </h3>
+                <p className="text-[11px] text-slate-600">
+                  {isArabic ? 'عدد الأجهزة' : 'Registered'}:{' '}
+                  <span className="font-bold text-ink">{student.registeredDevices?.length ?? 0}</span>
+                </p>
+                {(student.registeredDevices ?? []).slice(0, 3).map(device => (
+                  <p key={device.id} className="text-[11px] text-slate-600 truncate">
+                    {device.deviceName} · {device.os}
+                  </p>
+                ))}
+              </div>
+
+              <div className="rounded-2xl border border-line bg-surface-raised p-4 space-y-1.5">
+                <h3 className="flex items-center gap-2 text-xs font-black text-ink">
+                  <GraduationCap aria-hidden="true" className="w-4 h-4 text-brand-blue-dark" />
+                  {isArabic ? 'الحساب' : 'Account'}
+                </h3>
+                <p className="text-[11px] text-slate-600">
+                  {isArabic ? 'الحالة' : 'Status'}: <span className="font-bold text-ink">{student.status}</span>
+                </p>
+                <p className="text-[11px] text-slate-600">
+                  {isArabic ? 'اتسجّل' : 'Registered'}: <span className="font-bold text-ink" dir="ltr">{student.registrationDate}</span>
+                </p>
+                <p className="text-[11px] text-slate-600">
+                  {isArabic ? 'السنة' : 'Year'}: <span className="font-bold text-ink">{student.academicYearAr || student.academicYear}</span>
+                </p>
+                <p className="text-[11px] text-slate-600">
+                  {isArabic ? 'أدمن' : 'Admin'}:{' '}
+                  <span className="font-bold text-ink">{student.isAdmin ? (isArabic ? 'أيوه' : 'yes') : isArabic ? 'لأ' : 'no'}</span>
+                </p>
+              </div>
+            </section>
+
+            {stats.delayedSessions > 0 && (
+              <p className="flex items-center gap-2 rounded-2xl border border-amber-300/60 bg-amber-50 px-4 py-2.5 text-[11px] font-bold text-amber-900">
+                <AlertTriangle aria-hidden="true" className="w-4 h-4" />
+                {isArabic
+                  ? `عند الطالب ${stats.delayedSessions} حصة فات معادها ولسه ما اتعملتش.`
+                  : `${stats.delayedSessions} sessions are past their date and still not done.`}
+              </p>
+            )}
           </div>
-
-        </div>
-
+        )}
       </main>
     </div>
   );

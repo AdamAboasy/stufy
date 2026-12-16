@@ -3,7 +3,15 @@ import { Check, Pause, Play, RotateCcw, Sprout } from 'lucide-react';
 import { track } from '../../lib/analytics';
 import type { StudySession } from '../../types';
 import {
-  encouragement, formatClock, greeting, microMinutes, pickNextSession, secondsLeft
+  canFinishSession,
+  elapsedSeconds,
+  encouragement,
+  formatClock,
+  greeting,
+  microMinutes,
+  pickNextSession,
+  secondsLeft,
+  secondsToUnlock
 } from '../../lib/focus';
 
 interface FocusCardProps {
@@ -12,6 +20,8 @@ interface FocusCardProps {
   name: string;
   isArabic: boolean;
   onComplete: (session: StudySession) => void;
+  /** بعد ما الجلسة تتسجل مذاكرة: نفتح امتحان الدرس على طول */
+  onFinished?: (session: StudySession) => void;
 }
 
 type Phase = 'idle' | 'running' | 'paused' | 'done';
@@ -21,7 +31,7 @@ type Phase = 'idle' | 'running' | 'paused' | 'done';
  * خيار «ابدأ ٥ دقايق بس» بيقلّل مقاومة البداية — وغالباً الطالب بيكمّل.
  * المؤقت معتمد على الساعة (مش عدّاد)، فمايتأخرش لو التاب اتأجّل في الخلفية.
  */
-export const FocusCard: React.FC<FocusCardProps> = ({ sessions, today, name, isArabic, onComplete }) => {
+export const FocusCard: React.FC<FocusCardProps> = ({ sessions, today, name, isArabic, onComplete, onFinished }) => {
   const next = pickNextSession(sessions, today);
   const todays = sessions.filter(s => s.date === today);
   const doneToday = todays.filter(s => s.isCompleted).length;
@@ -32,12 +42,19 @@ export const FocusCard: React.FC<FocusCardProps> = ({ sessions, today, name, isA
   const [now, setNow] = useState(() => Date.now());
   const [micro, setMicro] = useState(false);
   const activeId = useRef<string | null>(null);
+  // وقت الجلسة المتراكم (البدء/الإيقاف/الاستكمال) — منه بنعرف وصل نص الوقت ولا لأ
+  const startedAt = useRef<number | null>(null);
+  const pauseStartedAt = useRef<number | null>(null);
+  const [pausedMs, setPausedMs] = useState(0);
 
   // لو الجلسة المعروضة اتغيّرت (خلصت/اتبدّلت) نرجع للبداية
   useEffect(() => {
     if (next && activeId.current && activeId.current !== next.session.id) {
       setPhase('idle');
       activeId.current = null;
+      startedAt.current = null;
+      pauseStartedAt.current = null;
+      setPausedMs(0);
     }
   }, [next?.session.id]);
 
@@ -58,24 +75,38 @@ export const FocusCard: React.FC<FocusCardProps> = ({ sessions, today, name, isA
     activeId.current = next.session.id;
     setMicro(isMicro);
     const t = Date.now();
+    // أول بدء بيسجّل الساعة اللي منها بيتحسب وقت الجلسة كله (حتى لو قسمها لأجزاء)
+    if (startedAt.current === null) startedAt.current = t;
     setNow(t);
     setEndsAt(t + minutes * 60_000);
     setPhase('running');
   };
   const pause = () => {
+    pauseStartedAt.current = Date.now();
     setPausedLeft(secondsLeft(endsAt, Date.now()));
     setPhase('paused');
   };
   const resume = () => {
     const t = Date.now();
+    if (pauseStartedAt.current !== null) {
+      setPausedMs(prev => prev + (t - (pauseStartedAt.current as number)));
+      pauseStartedAt.current = null;
+    }
     setNow(t);
     setEndsAt(t + pausedLeft * 1000);
     setPhase('running');
   };
+  /** خلصت: (١) الجلسة تتسجل مذاكرة أوتوماتيك، (٢) امتحان الدرس يفتح على طول. */
   const finish = () => {
-    if (next) onComplete(next.session);
+    if (!next) return;
+    if (!canFinishSession(studiedSeconds, minutes)) return;
+    onComplete(next.session);
     setPhase('idle');
     activeId.current = null;
+    startedAt.current = null;
+    pauseStartedAt.current = null;
+    setPausedMs(0);
+    onFinished?.(next.session);
   };
 
   const hour = new Date().getHours();
@@ -84,6 +115,13 @@ export const FocusCard: React.FC<FocusCardProps> = ({ sessions, today, name, isA
   const microMin = microMinutes(minutes);
   const total = micro ? microMin * 60 : minutes * 60;
   const ratio = phase === 'idle' || total === 0 ? 0 : Math.min(1, 1 - left / total);
+  // الوقت اللي قعد فيه فعلاً في الجلسة (بيتراكم عبر البدء/الإيقاف/الاستكمال)
+  const studiedSeconds =
+    startedAt.current === null
+      ? 0
+      : elapsedSeconds(startedAt.current, now, pausedMs + (pauseStartedAt.current ? now - pauseStartedAt.current : 0));
+  const canFinish = canFinishSession(studiedSeconds, minutes);
+  const unlockLeft = secondsToUnlock(studiedSeconds, minutes);
   const R = 52;
   const C = 2 * Math.PI * R;
 
@@ -185,11 +223,24 @@ export const FocusCard: React.FC<FocusCardProps> = ({ sessions, today, name, isA
                   {isArabic ? `كمّل ${minutes - microMin} د` : `Continue ${minutes - microMin} min`}
                 </button>
               )}
-              <button onClick={finish} className="focus-start inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-sm font-bold">
+              <button
+                onClick={finish}
+                disabled={!canFinish}
+                aria-describedby={canFinish ? undefined : 'finish-locked-hint'}
+                className="focus-start inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-sm font-bold disabled:cursor-not-allowed disabled:opacity-50"
+              >
                 <Check aria-hidden="true" className="w-4 h-4" />
                 {isArabic ? 'خلّصت الجلسة' : 'I finished'}
               </button>
             </div>
+
+            {!canFinish && (
+              <p id="finish-locked-hint" className="max-w-[220px] text-center text-[11px] leading-snug text-[color:var(--fc-muted)]">
+                {isArabic
+                  ? `«خلّصت» بيفتح بعد نص وقت الدرس (${Math.round(minutes / 2)} دقيقة). فاضل ${formatClock(unlockLeft)}.`
+                  : `"I finished" opens at half the lesson time (${Math.round(minutes / 2)} min). ${formatClock(unlockLeft)} to go.`}
+              </p>
+            )}
           </div>
         )}
       </div>

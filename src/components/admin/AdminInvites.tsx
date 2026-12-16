@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Copy, Mail, ShieldCheck, UserPlus, X } from 'lucide-react';
+import { Button } from '../ui/button';
 import {
   AdminInvite,
   buildInviteLink,
@@ -110,14 +111,10 @@ export const AdminInvites: React.FC<AdminInvitesProps> = ({ isArabic, adminUid, 
             placeholder="name@example.com"
             className="flex-1 min-h-[44px] rounded-xl border border-slate-200 bg-slate-50 px-3 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
           />
-          <button
-            type="submit"
-            disabled={busy || !email.trim()}
-            className="min-h-[44px] inline-flex items-center justify-center gap-2 rounded-xl bg-brand-blue px-4 text-xs font-bold text-white disabled:opacity-50"
-          >
+          <Button type="submit" disabled={busy || !email.trim()}>
             <Mail aria-hidden="true" className="w-4 h-4" />
             {isArabic ? 'اعمل دعوة' : 'Create invite'}
-          </button>
+          </Button>
         </form>
 
         {message && (
@@ -140,14 +137,15 @@ export const AdminInvites: React.FC<AdminInvitesProps> = ({ isArabic, adminUid, 
               </span>
             </div>
             <p dir="ltr" className="text-[11px] text-slate-700 break-all select-all">{lastLink}</p>
-            <button
-              type="button"
+            <Button
+              variant="secondary"
+              size="sm"
               onClick={() => void copy(lastLink)}
-              className="mt-2 inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-[11px] font-bold text-slate-700"
+              className="mt-2"
             >
               <Copy aria-hidden="true" className="w-3.5 h-3.5" />
               {copied ? (isArabic ? 'اتنسخ' : 'Copied') : isArabic ? 'انسخ اللينك' : 'Copy link'}
-            </button>
+            </Button>
           </div>
         )}
       </div>
@@ -172,22 +170,24 @@ export const AdminInvites: React.FC<AdminInvitesProps> = ({ isArabic, adminUid, 
                 <span className="flex-1" />
                 {invite.status === 'pending' && (
                   <>
-                    <button
-                      type="button"
+                    <Button
+                      variant="secondary"
+                      size="sm"
                       onClick={() => void copy(buildInviteLink(invite.token))}
-                      className="inline-flex items-center gap-1 rounded-lg border border-slate-300 bg-white px-2 py-1 text-[10px] font-bold text-slate-700"
+                      className="text-[10px]"
                     >
                       <Copy aria-hidden="true" className="w-3 h-3" />
                       {isArabic ? 'اللينك' : 'Link'}
-                    </button>
-                    <button
-                      type="button"
+                    </Button>
+                    <Button
+                      variant="dangerQuiet"
+                      size="sm"
                       onClick={async () => { await revokeAdminInvite(invite.token); await refresh(); }}
-                      className="inline-flex items-center gap-1 rounded-lg border border-rose-200 bg-white px-2 py-1 text-[10px] font-bold text-rose-700"
+                      className="text-[10px]"
                     >
                       <X aria-hidden="true" className="w-3 h-3" />
                       {isArabic ? 'إلغاء' : 'Revoke'}
-                    </button>
+                    </Button>
                   </>
                 )}
               </li>

@@ -97,3 +97,29 @@ export const weekRhythm = (sessions: StudySession[], today: string): WeekDay[] =
   }
   return days;
 };
+
+/* ------------------------------------------------------------------ */
+/*  شرط «خلصت»: ما ينفعش تسجّل درس قبل نص وقته                          */
+/* ------------------------------------------------------------------ */
+
+/**
+ * الثواني اللي لازم تعدّي على الطالب في الجلسة قبل ما زرار «خلّصت» يفتح.
+ * نص المدة المخصّصة للدرس: درس ٤٠ دقيقة → ٢٠ دقيقة.
+ */
+export const finishUnlockSeconds = (sessionMinutes: number): number => {
+  const minutes = Number(sessionMinutes);
+  if (!Number.isFinite(minutes) || minutes <= 0) return 0;
+  return Math.round(minutes * 60) / 2;
+};
+
+/** فتح الزرار ولا لأ: الوقت اللي قعد فيه فعلاً ضد نص المدة. */
+export const canFinishSession = (elapsedSeconds: number, sessionMinutes: number): boolean =>
+  Math.max(0, Math.floor(Number(elapsedSeconds) || 0)) >= finishUnlockSeconds(sessionMinutes);
+
+/** كام ثانية باقية لحد ما الزرار يفتح (صفر = فتح خلاص). */
+export const secondsToUnlock = (elapsedSeconds: number, sessionMinutes: number): number =>
+  Math.max(0, finishUnlockSeconds(sessionMinutes) - Math.max(0, Math.floor(Number(elapsedSeconds) || 0)));
+
+/** الوقت المتراكم في الجلسة عبر البدء/الإيقاف/الاستكمال. */
+export const elapsedSeconds = (startedAt: number, now: number, pausedMs: number): number =>
+  Math.max(0, Math.floor((now - startedAt - Math.max(0, pausedMs)) / 1000));

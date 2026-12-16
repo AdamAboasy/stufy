@@ -308,6 +308,29 @@ export interface Student {
   fullNameEn?: string;
   overallProgress: number; // 0-100
   notes?: string;
+  /**
+   * نبضة حضور: آخر قسم فاتحه الطالب وإمتى. تطبيق الطالب بيكتبها، ووضع
+   * المعاينة عند الأدمن بيقراها عشان يعرف الطالب بيعمل إيه دلوقتي.
+   */
+  presence?: StudentPresence | null;
+}
+
+/** الأقسام اللي بنسجّل فيها الحضور (نفس تابات لوحة الطالب). */
+export type PresenceScreen =
+  | 'home'
+  | 'plan'
+  | 'curriculum'
+  | 'questions'
+  | 'exam'
+  | 'settings'
+  | 'devices';
+
+export interface StudentPresence {
+  screen: PresenceScreen;
+  /** الدرس المفتوح، لو الطالب جوه درس بعينه */
+  lessonId?: string;
+  /** وقت النبضة ISO */
+  at: string;
 }
 
 export interface AuditLog {

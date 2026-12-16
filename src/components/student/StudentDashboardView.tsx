@@ -20,6 +20,8 @@ const StudentQuestions = React.lazy(() =>
   import('./StudentQuestions').then(m => ({ default: m.StudentQuestions }))
 );
 import { WeekRhythm } from './WeekRhythm';
+import { Button } from '../ui/button';
+import { Tab, TabList, bottomTabClass } from '../ui/tabs';
 import { overdueSessions, rescheduleOverdue } from '../../lib/reschedule';
 import { formatDateAr, planProgressPercent } from '../../lib/planEngine';
 import { AlertTriangle, Award, BookOpen, Calendar, CheckCircle, CheckCircle2, Clock, FileText, Flame, Globe, GraduationCap, Home, KeyRound, Laptop, Library, ListChecks, ListTodo, LogOut, MoreHorizontal, Package, Play, PlusCircle, RefreshCw, Settings, Shield, ShieldCheck, Smartphone, Tablet, Target, Trash2, TrendingUp, X } from 'lucide-react';
@@ -37,9 +39,11 @@ interface StudentDashboardViewProps {
   onSavePlan?: (plan: GeneratedPlan, baseStudent?: Student) => void;
   /** إعداد الطالب لأول مرة: السنة + عاداته اليومية + الجدول */
   onSaveSetup?: (profile: StudyProfile, plan: GeneratedPlan) => void;
+  /** نبضة حضور: بتتنادى لما الطالب يفتح قسم، ووضع المعاينة عند الأدمن بيقراها */
+  onPresence?: (screen: SubTab) => void;
 }
 
-type SubTab = 'home' | 'plan' | 'curriculum' | 'questions' | 'exam' | 'settings' | 'devices';
+export type SubTab = 'home' | 'plan' | 'curriculum' | 'questions' | 'exam' | 'settings' | 'devices';
 
 const todayIso = (): string => {
   const d = new Date();
@@ -57,14 +61,30 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
   onUpdateStudent,
   onSavePlan,
   onSaveSetup,
+  onPresence,
 }) => {
   const [activeSubTab, setActiveSubTab] = useState<SubTab>('home');
+
+  // نبضة حضور: أول ما الطالب يفتح اللوحة أو يتنقل بين قسم، بنسجّل القسم اللي
+  // فاتحه عشان الأدمن في وضع المعاينة يشوفه. مفيش كتابة لكل رندر: نفس القسم
+  // ما بيتكتبش تاني قبل ٦٠ ثانية.
+  const lastPresence = useRef<{ screen: SubTab; at: number } | null>(null);
+  useEffect(() => {
+    if (!onPresence) return;
+    const now = Date.now();
+    const prev = lastPresence.current;
+    if (prev && prev.screen === activeSubTab && now - prev.at < 60_000) return;
+    lastPresence.current = { screen: activeSubTab, at: now };
+    onPresence(activeSubTab);
+  }, [activeSubTab, onPresence]);
   // الأسئلة اللي الإدارة شالتها — الطالب مش بيشوفها
   // الأسئلة اللي الإدارة شالتها، مجمّعة لكل درس — عدّاد الدرس بيتقرا من فهرس
   // البنوك من غير ما ينزّل بنك
   const [hiddenByLesson, setHiddenByLesson] = useState<HiddenByLesson>(new Map());
   useEffect(() => subscribeHidden((_ids, byLesson) => setHiddenByLesson(byLesson)), []);
   const [showBuilder, setShowBuilder] = useState(false);
+  // الجلسة اللي الطالب قال عليها «خلصت»: بعد تسجيلها بنفتح امتحان درسها فورًا
+  const [examSession, setExamSession] = useState<StudySession | null>(null);
   const [showPlans, setShowPlans] = useState(false);
   const openPlans = () => {
     setShowPlans(true);
@@ -211,20 +231,22 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
           <div className="flex items-center gap-1.5 sm:gap-2">
 
             {/* Subscription badge (desktop) */}
-            <div className="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-gradient-to-r from-brand-blue/20 to-brand-blue/20 border border-brand-blue/40 text-xs font-bold text-slate-900">
+            <div className="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-surface-raised border border-brand-blue/40 text-xs font-bold text-ink">
               <Award aria-hidden="true" className="w-4 h-4 text-brand-blue-dark" />
               <span>{student.subscriptionPlan}</span>
             </div>
 
             {onToggleLanguage && (
-              <button
+              <Button
+                variant="secondary"
+                size="icon"
                 onClick={onToggleLanguage}
-                className="p-2 rounded-xl bg-slate-100 hover:bg-slate-300 text-slate-600 text-xs font-bold"
                 aria-label={isArabic ? 'Switch to English' : 'التحويل للعربية'}
                 title={isArabic ? 'Switch to English' : 'التحويل للعربية'}
+                className="text-slate-600"
               >
                 <Globe aria-hidden="true" className="w-4 h-4" />
-              </button>
+              </Button>
             )}
 
             {/* Account menu */}
@@ -296,23 +318,17 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
           </div>
         </div>
 
-        {/* Desktop sub-navigation */}
+        {/* Desktop sub-navigation: شريط تابات واحد زي لوحة الأدمن */}
         <div className="hidden md:block border-t border-slate-200/70">
-          <div className="max-w-7xl mx-auto px-6 lg:px-8 flex items-center gap-1 overflow-x-auto py-1.5">
-            {desktopTabs.map(tab => (
-              <button
-                key={tab.key}
-                onClick={() => setActiveSubTab(tab.key)}
-                className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap transition-colors ${
-                  activeSubTab === tab.key
-                    ? 'bg-brand-blue text-white'
-                    : 'text-slate-500 hover:text-slate-900 hover:bg-slate-200'
-                }`}
-              >
-                {tab.icon}
-                <span>{isArabic ? tab.labelAr : tab.labelEn}</span>
-              </button>
-            ))}
+          <div className="max-w-7xl mx-auto px-6 lg:px-8 py-1.5">
+            <TabList label={isArabic ? 'أقسام لوحة الطالب' : 'Student sections'}>
+              {desktopTabs.map(tab => (
+                <Tab key={tab.key} active={activeSubTab === tab.key} onClick={() => setActiveSubTab(tab.key)}>
+                  {tab.icon}
+                  <span>{isArabic ? tab.labelAr : tab.labelEn}</span>
+                </Tab>
+              ))}
+            </TabList>
           </div>
         </div>
       </header>
@@ -343,6 +359,10 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
             overdueCount={plan ? overdueSessions(plan, today).length : 0}
             onRebuild={() => setShowBuilder(true)}
             onToggleSession={handleToggleSession}
+            onSessionFinished={session => {
+              setExamSession(session);
+              setActiveSubTab('questions');
+            }}
             onToggleLegacyTask={handleToggleLegacyTask}
             onReschedule={handleReschedule}
             onViewPlan={() => setActiveSubTab('plan')}
@@ -377,6 +397,8 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
               stageId={student.curriculumStageId}
               hiddenByLesson={hiddenByLesson}
               todaySessions={todaySessions}
+              openSession={examSession}
+              onSessionOpened={() => setExamSession(null)}
             />
           </React.Suspense>
         )}
@@ -544,18 +566,20 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
       </main>
 
       {/* ============ Mobile bottom navigation ============ */}
-      <nav className="md:hidden fixed bottom-0 inset-x-0 z-40 bg-slate-50/95 border-t border-slate-200 px-1.5 pt-1.5 pb-[max(0.4rem,env(safe-area-inset-bottom))]">
-        <div className="grid grid-cols-5 gap-0.5">
+      <nav
+        className="md:hidden fixed bottom-0 inset-x-0 z-40 border-t border-line bg-surface-raised px-1.5 pt-1.5 pb-[max(0.4rem,env(safe-area-inset-bottom))]"
+        aria-label={isArabic ? 'أقسام لوحة الطالب' : 'Student sections'}
+      >
+        <div className="flex items-stretch gap-0.5 overflow-x-auto">
           {navItems.map(item => (
             <button
               key={item.key}
               onClick={() => setActiveSubTab(item.key)}
-              className={`flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-xl text-[10px] font-bold transition-colors ${
-                activeSubTab === item.key ? 'bg-brand-blue/15 text-brand-blue-dark' : 'text-slate-500'
-              }`}
+              aria-current={activeSubTab === item.key ? 'page' : undefined}
+              className={bottomTabClass(activeSubTab === item.key, 'flex-1 min-w-[56px]')}
             >
               {item.icon}
-              <span>{isArabic ? item.labelAr : item.labelEn}</span>
+              <span className="max-w-full">{isArabic ? item.labelAr : item.labelEn}</span>
             </button>
           ))}
         </div>

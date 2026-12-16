@@ -64,6 +64,27 @@ test('student can update ordinary fields of own doc', async () => {
   await assertSucceeds(updateDoc(doc(as('stu1'), 'students/stu1'), { fullName: 'New Name' }));
 });
 
+test('student can write own presence heartbeat, and nothing else rides along with it', async () => {
+  const db = as('stu1');
+  await assertSucceeds(
+    updateDoc(doc(db, 'students/stu1'), { presence: { screen: 'curriculum', at: '2026-12-16T20:00:00.000Z' } })
+  );
+  await assertSucceeds(
+    updateDoc(doc(db, 'students/stu1'), { presence: { screen: 'exam', at: '2026-12-16T20:05:00.000Z' } })
+  );
+  // النبضة مش باب خلفي: معاها حقل مقفول = مرفوض
+  await assertFails(
+    updateDoc(doc(db, 'students/stu1'), {
+      presence: { screen: 'home', at: '2026-12-16T20:10:00.000Z' },
+      subscriptionPlan: 'yearly'
+    })
+  );
+  // ومش بيتكتب على ملف طالب تاني
+  await assertFails(
+    updateDoc(doc(db, 'students/stu3'), { presence: { screen: 'home', at: '2026-12-16T20:15:00.000Z' } })
+  );
+});
+
 test('student cannot update another student', async () => {
   await assertFails(updateDoc(doc(as('stu1'), 'students/stu3'), { fullName: 'Hacked' }));
 });

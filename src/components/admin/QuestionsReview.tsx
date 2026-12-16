@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { ChevronDown, Trash2, Sparkles, Undo2 } from 'lucide-react';
+import { Button } from '../ui/button';
 import { loadBank, loadManifest } from '../../data/questions';
 import { isAutoMarkable, isPrintedQuestion, type GeneratedQuestion, type QuestionBank } from '../../lib/questions';
 import { hideQuestions, unhideQuestion } from '../../lib/questionOverrides';
@@ -90,13 +91,9 @@ export const QuestionsReview: React.FC<Props> = ({ isArabic, hidden, hiddenByLes
         <p className="text-xs text-rose-700">
           {isArabic ? 'فهرس الأسئلة ما نزلش.' : 'The question index did not load.'}
         </p>
-        <button
-          type="button"
-          onClick={() => setManifestAttempt(n => n + 1)}
-          className="min-h-[44px] px-3 rounded-xl bg-brand-blue text-white text-xs font-bold"
-        >
+        <Button onClick={() => setManifestAttempt(n => n + 1)}>
           {isArabic ? 'حاول تاني' : 'Try again'}
-        </button>
+        </Button>
       </div>
     ) : (
       <p className="text-xs text-slate-500 flex items-center gap-2">
@@ -149,36 +146,40 @@ export const QuestionsReview: React.FC<Props> = ({ isArabic, hidden, hiddenByLes
                       </button>
                       {confirming === lesson.lessonId ? (
                         <div className="flex items-center gap-1">
-                          <button
+                          <Button
+                            variant="danger"
+                            size="sm"
                             disabled={busy}
                             onClick={() => void hideLessonQuestions(meta.bookKey, lesson.lessonId, false)}
-                            className="min-h-[44px] px-3 rounded-xl bg-rose-600 text-white text-[11px] font-bold disabled:opacity-50"
                           >
                             {isArabic ? 'تأكيد الحذف' : 'Confirm'}
-                          </button>
-                          <button onClick={() => setConfirming(null)} className="min-h-[44px] px-2 text-[11px] text-slate-600">
+                          </Button>
+                          <Button variant="ghost" size="sm" onClick={() => setConfirming(null)}>
                             {isArabic ? 'إلغاء' : 'Cancel'}
-                          </button>
+                          </Button>
                         </div>
                       ) : (
-                        <button
+                        <Button
+                          variant="dangerQuiet"
+                          size="sm"
                           onClick={() => setConfirming(lesson.lessonId)}
                           disabled={counts.total === 0}
-                          className="min-h-[44px] px-3 rounded-xl border border-line text-[11px] font-bold text-rose-700 inline-flex items-center gap-1 disabled:opacity-40"
                         >
                           <Trash2 className="w-3.5 h-3.5" aria-hidden="true" />
                           {isArabic ? 'حذف أسئلة الدرس' : 'Delete lesson questions'}
-                        </button>
+                        </Button>
                       )}
                       {lesson.authored > 0 && confirming !== lesson.lessonId && (
-                        <button
+                        <Button
+                          variant="secondary"
+                          size="sm"
+                          className="border-amber-300 bg-amber-50 text-amber-900 hover:bg-amber-100"
                           onClick={() => void hideLessonQuestions(meta.bookKey, lesson.lessonId, true)}
                           disabled={busy}
-                          className="min-h-[44px] px-3 rounded-xl border border-amber-300 bg-amber-50 text-[11px] font-bold text-amber-900 inline-flex items-center gap-1 disabled:opacity-50"
                         >
                           <Trash2 className="w-3.5 h-3.5" aria-hidden="true" />
                           {isArabic ? `حذف التدريب الإضافي (${lesson.authored})` : `Delete extra practice (${lesson.authored})`}
-                        </button>
+                        </Button>
                       )}
                     </div>
 
@@ -187,12 +188,14 @@ export const QuestionsReview: React.FC<Props> = ({ isArabic, hidden, hiddenByLes
                         {loadError ? (
                           <>
                             {isArabic ? 'أسئلة الدرس ما نزلتش.' : 'The lesson questions did not load.'}
-                            <button
+                            <Button
+                              variant="ghost"
+                              size="sm"
+                              className="text-brand-blue-dark"
                               onClick={() => void toggleLesson(meta.bookKey, lesson.lessonId)}
-                              className="font-bold text-brand-blue-dark"
                             >
                               {isArabic ? 'حاول تاني' : 'Try again'}
-                            </button>
+                            </Button>
                           </>
                         ) : (
                           <>
@@ -229,18 +232,25 @@ export const QuestionsReview: React.FC<Props> = ({ isArabic, hidden, hiddenByLes
                             </p>
                             <div className="mt-1">
                               {hidden.has(q.id) ? (
-                                <button onClick={() => void unhideQuestion(q.id)} className="inline-flex items-center gap-1 text-[11px] font-bold text-brand-blue-dark">
+                                <Button
+                                  variant="ghost"
+                                  size="sm"
+                                  className="text-brand-blue-dark"
+                                  onClick={() => void unhideQuestion(q.id)}
+                                >
                                   <Undo2 className="w-3 h-3" aria-hidden="true" />
                                   {isArabic ? 'رجّعه' : 'Restore'}
-                                </button>
+                                </Button>
                               ) : (
-                                <button
+                                <Button
+                                  variant="ghost"
+                                  size="sm"
+                                  className="text-rose-700 hover:bg-rose-50"
                                   onClick={() => void hideQuestions([q], meta.bookKey)}
-                                  className="inline-flex items-center gap-1 text-[11px] font-bold text-rose-700"
                                 >
                                   <Trash2 className="w-3 h-3" aria-hidden="true" />
                                   {isArabic ? 'احذف السؤال' : 'Delete question'}
-                                </button>
+                                </Button>
                               )}
                             </div>
                           </li>

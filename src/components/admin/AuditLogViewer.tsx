@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Tab, TabList } from '../ui/tabs';
 import { AuditLog } from '../../types';
 import { 
   ShieldCheck, 
@@ -85,41 +86,20 @@ export const AuditLogViewer: React.FC<AuditLogViewerProps> = ({ logs, isArabic }
           />
         </div>
 
-        {/* Source Filter Buttons */}
-        <div className="flex items-center gap-1.5 w-full sm:w-auto">
-          <button
-            onClick={() => setSourceFilter('ALL')}
-            className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-colors ${
-              sourceFilter === 'ALL'
-                ? 'bg-slate-200 text-slate-900'
-                : 'bg-surface text-slate-500 hover:text-slate-900'
-            }`}
-          >
+        {/* Source Filter Tabs */}
+        <TabList label={isArabic ? 'مصدر السجل' : 'Log source'} className="w-full sm:w-auto">
+          <Tab active={sourceFilter === 'ALL'} onClick={() => setSourceFilter('ALL')}>
             {isArabic ? 'الكل' : 'All Events'}
-          </button>
-          <button
-            onClick={() => setSourceFilter('ADMIN')}
-            className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-colors flex items-center gap-1 ${
-              sourceFilter === 'ADMIN'
-                ? 'bg-brand-blue text-white '
-                : 'bg-surface text-blue-700 hover:bg-slate-200'
-            }`}
-          >
+          </Tab>
+          <Tab active={sourceFilter === 'ADMIN'} onClick={() => setSourceFilter('ADMIN')}>
             <ShieldAlert aria-hidden="true" className="w-3.5 h-3.5" />
             <span>{isArabic ? 'إجراءات الإدارة فقط' : 'Admin Actions'}</span>
-          </button>
-          <button
-            onClick={() => setSourceFilter('STUDENT')}
-            className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-colors flex items-center gap-1 ${
-              sourceFilter === 'STUDENT'
-                ? 'bg-brand-blue text-white '
-                : 'bg-surface text-blue-700 hover:bg-slate-200'
-            }`}
-          >
+          </Tab>
+          <Tab active={sourceFilter === 'STUDENT'} onClick={() => setSourceFilter('STUDENT')}>
             <User aria-hidden="true" className="w-3.5 h-3.5" />
             <span>{isArabic ? 'إجراءات الطالب فقط' : 'Student Actions'}</span>
-          </button>
-        </div>
+          </Tab>
+        </TabList>
 
       </div>
 

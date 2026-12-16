@@ -16,6 +16,10 @@ interface Props {
   hiddenByLesson?: HiddenByLesson;
   /** جلسات النهاردة: بنستخدمها نطلّع الدرس من نطاق الصفحات، مش بجدول ربط ثابت */
   todaySessions?: StudySession[];
+  /** جلسة لسه خلصت من كارت التركيز: بنفتح امتحان درسها على طول */
+  openSession?: StudySession | null;
+  /** بعد ما نفتح الامتحان مرة، بنبلّغ الأب عشان ما يتفتحش تاني لوحده */
+  onSessionOpened?: () => void;
 }
 
 /**
@@ -28,7 +32,14 @@ interface Props {
 /** جمع عربي مبسّط للعدّاد: سؤال / سؤالان / أسئلة */
 const qWord = (n: number): string => (n === 1 ? 'سؤال' : n === 2 ? 'سؤالان' : 'أسئلة');
 
-export const StudentQuestions: React.FC<Props> = ({ isArabic, stageId, hiddenByLesson, todaySessions = [] }) => {
+export const StudentQuestions: React.FC<Props> = ({
+  isArabic,
+  stageId,
+  hiddenByLesson,
+  todaySessions = [],
+  openSession = null,
+  onSessionOpened
+}) => {
   // فهرس البنوك: استعلام واحد بيتشارك، وملف ثابت فمش محتاج يتجاب تاني كل مرة
   const manifestQuery = useQuery({
     queryKey: ['question-manifest'],
@@ -64,6 +75,22 @@ export const StudentQuestions: React.FC<Props> = ({ isArabic, stageId, hiddenByL
     }
     return found;
   }, [metas, todaySessions, hiddenByLesson]);
+
+  // «خلصت» في كارت التركيز: بنفتح امتحان الدرس اللي الطالب خلّصه على طول
+  const openedFor = React.useRef<string | null>(null);
+  React.useEffect(() => {
+    if (!openSession || !manifest || metas.length === 0) return;
+    if (openedFor.current === openSession.id) return;
+    for (const meta of metas) {
+      const lesson = lessonForPagesIn(meta, openSession.pageFrom, openSession.pageTo);
+      if (!lesson) continue;
+      if (visibleCounts(lesson, hiddenByLesson).total === 0) continue;
+      openedFor.current = openSession.id;
+      setOpen({ meta, lesson });
+      onSessionOpened?.();
+      return;
+    }
+  }, [openSession, manifest, metas, hiddenByLesson, onSessionOpened]);
 
   if (!manifest) {
     return manifestQuery.isError ? (

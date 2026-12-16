@@ -1,5 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import { useModalEscape } from '../../lib/useModalEscape';
+import { Button } from '../ui/button';
 import { Student, SubscriptionPlan, AccountStatus } from '../../types';
 import { 
   Search, 
@@ -326,23 +327,21 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
               <option value="activity">{isArabic ? 'آخر ظهور ونشاط' : 'Last Activity'}</option>
             </select>
 
-            <button
+            <Button
+              variant="secondary"
+              size="sm"
               onClick={() => setSortOrder(prev => prev === 'asc' ? 'desc' : 'asc')}
-              className="p-1.5 rounded-xl bg-slate-50 border border-slate-300 text-slate-600 hover:text-slate-900 transition-colors flex items-center gap-1"
               title="Toggle sort direction"
             >
               <ArrowUpDown aria-hidden="true" className="w-3.5 h-3.5" />
               <span>{sortOrder === 'asc' ? (isArabic ? 'تصاعدي' : 'Asc') : (isArabic ? 'تنازلي' : 'Desc')}</span>
-            </button>
+            </Button>
 
             {(searchTerm || planFilter !== 'ALL' || statusFilter !== 'ALL' || expiryFilter !== 'ALL') && (
-              <button
-                onClick={resetAllFilters}
-                className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-semibold bg-red-50/50 hover:bg-red-900/50 text-red-700 border border-red-300/30 transition-colors"
-              >
-                <RotateCcw aria-hidden="true" className="w-3 h-3" />
+              <Button variant="dangerQuiet" size="sm" onClick={resetAllFilters}>
+                <RotateCcw aria-hidden="true" className="w-3.5 h-3.5" />
                 <span>{isArabic ? 'إعادة ضبط الفلاتر' : 'Reset Filters'}</span>
-              </button>
+              </Button>
             )}
           </div>
 
@@ -523,69 +522,76 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                           
                           {/* Inspect / Support Mode */}
                           {launchSupport && (
-                            <button
+                            <Button
+                              variant="secondary"
+                              size="iconSm"
                               onClick={() => launchSupport(student)}
                               title={isArabic ? 'معاينة تجربة الطالب (Support Mode)' : 'Inspect Student Experience (Support Mode)'}
-                              className="p-1.5 rounded-lg bg-amber-500/10 hover:bg-amber-500/20 text-amber-700 border border-amber-300/30 transition-colors"
+                              aria-label={isArabic ? 'معاينة تجربة الطالب' : 'Inspect student experience'}
                             >
                               <Eye aria-hidden="true" className="w-4 h-4" />
-                            </button>
+                            </Button>
                           )}
 
                           {/* Edit Student */}
-                          <button
+                          <Button
+                            variant="secondary"
+                            size="iconSm"
                             onClick={() => onEditStudent(student)}
                             title={isArabic ? 'تعديل بيانات الطالب' : 'Edit Student'}
-                            className="p-1.5 rounded-lg bg-brand-blue/15 hover:bg-brand-blue/25 text-brand-blue-dark border border-brand-blue/30 transition-colors"
+                            aria-label={isArabic ? 'تعديل بيانات الطالب' : 'Edit student'}
                           >
                             <Edit3 aria-hidden="true" className="w-4 h-4" />
-                          </button>
+                          </Button>
 
                           {/* Password Reset Workflow */}
-                          <button
+                          <Button
+                            variant="secondary"
+                            size="iconSm"
                             onClick={() => onSelectStudent(student)}
                             title={isArabic ? 'إعادة ضبط كلمة المرور' : 'Password Reset'}
-                            className="p-1.5 rounded-lg bg-blue-50/60 hover:bg-blue-900/60 text-blue-700 border border-blue-300/30 transition-colors"
+                            aria-label={isArabic ? 'إعادة ضبط كلمة المرور' : 'Password reset'}
                           >
                             <Key aria-hidden="true" className="w-4 h-4" />
-                          </button>
+                          </Button>
 
                           {/* Full Profile */}
-                          <button
-                            onClick={() => onSelectStudent(student)}
-                            className="px-2 py-1 rounded-lg text-xs font-bold bg-slate-100 hover:bg-slate-300 text-slate-900 transition-colors"
-                          >
+                          <Button variant="secondary" size="sm" onClick={() => onSelectStudent(student)}>
                             {isArabic ? 'الملف' : 'Profile'}
-                          </button>
+                          </Button>
 
                           {/* Promote / Demote to Admin */}
                           {onToggleStudentAdmin && (
-                            <button
+                            <Button
+                              variant="secondary"
+                              size="iconSm"
                               onClick={() => onToggleStudentAdmin(student)}
                               title={
                                 student.isAdmin
                                   ? (isArabic ? 'إلغاء صلاحيات الأدمن' : 'Remove admin role')
                                   : (isArabic ? 'ترقية الطالب لأدمن' : 'Promote to admin')
                               }
-                              className={`p-1.5 rounded-lg border transition-colors ${
+                              aria-label={
                                 student.isAdmin
-                                  ? 'bg-red-50/60 hover:bg-red-900/60 text-red-700 border-red-300/30'
-                                  : 'bg-blue-50/60 hover:bg-blue-900/60 text-blue-700 border-blue-300/30'
-                              }`}
+                                  ? (isArabic ? 'إلغاء صلاحيات الأدمن' : 'Remove admin role')
+                                  : (isArabic ? 'ترقية الطالب لأدمن' : 'Promote to admin')
+                              }
                             >
-                              {student.isAdmin ? <ShieldMinus aria-hidden="true" className="w-4 h-4" /> : <ShieldPlus className="w-4 h-4" />}
-                            </button>
+                              {student.isAdmin ? <ShieldMinus aria-hidden="true" className="w-4 h-4" /> : <ShieldPlus aria-hidden="true" className="w-4 h-4" />}
+                            </Button>
                           )}
 
                           {/* Delete Student */}
                           {canDelete && onDeleteStudent && (
-                            <button
+                            <Button
+                              variant="dangerQuiet"
+                              size="iconSm"
                               onClick={() => setStudentToDelete(student)}
                               title={isArabic ? 'حذف الطالب نهائياً' : 'Delete student'}
-                              className="p-1.5 rounded-lg bg-red-50/60 hover:bg-red-900/80 text-red-700 border border-red-300/40 transition-colors"
+                              aria-label={isArabic ? 'حذف الطالب نهائياً' : 'Delete student'}
                             >
                               <Trash2 aria-hidden="true" className="w-4 h-4" />
-                            </button>
+                            </Button>
                           )}
 
                         </div>
@@ -608,40 +614,43 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
           </div>
 
           <div className="flex items-center gap-1.5">
-            <button
+            <Button
+              variant="secondary"
+              size="iconSm"
               onClick={() => setCurrentPage(p => Math.max(1, p - 1))}
               disabled={currentPage === 1}
-              className="p-2 rounded-xl bg-slate-100 hover:bg-slate-300 disabled:opacity-40 disabled:pointer-events-none text-slate-600 transition-colors"
               title="Previous Page"
+              aria-label={isArabic ? 'الصفحة السابقة' : 'Previous page'}
             >
               <ChevronRight aria-hidden="true" className="w-4 h-4 rtl:rotate-0 ltr:rotate-180" />
-            </button>
+            </Button>
 
             {Array.from({ length: totalPages }).map((_, idx) => {
               const pageNum = idx + 1;
               return (
-                <button
+                <Button
                   key={pageNum}
+                  variant={currentPage === pageNum ? 'primary' : 'ghost'}
+                  size="iconSm"
                   onClick={() => setCurrentPage(pageNum)}
-                  className={`w-8 h-8 rounded-xl font-bold transition-colors ${
-                    currentPage === pageNum
-                      ? 'bg-brand-blue text-white '
-                      : 'bg-slate-50 text-slate-500 hover:text-slate-900 hover:bg-slate-200'
-                  }`}
+                  aria-current={currentPage === pageNum ? 'page' : undefined}
+                  aria-label={isArabic ? `الصفحة ${pageNum}` : `Page ${pageNum}`}
                 >
                   {pageNum}
-                </button>
+                </Button>
               );
             })}
 
-            <button
+            <Button
+              variant="secondary"
+              size="iconSm"
               onClick={() => setCurrentPage(p => Math.min(totalPages, p + 1))}
               disabled={currentPage === totalPages}
-              className="p-2 rounded-xl bg-slate-100 hover:bg-slate-300 disabled:opacity-40 disabled:pointer-events-none text-slate-600 transition-colors"
               title="Next Page"
+              aria-label={isArabic ? 'الصفحة التالية' : 'Next page'}
             >
               <ChevronLeft aria-hidden="true" className="w-4 h-4 rtl:rotate-0 ltr:rotate-180" />
-            </button>
+            </Button>
           </div>
         </div>
 
@@ -714,54 +723,55 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
 
               {/* Thumb-friendly action row */}
               <div className="grid grid-cols-5 gap-1.5 pt-1">
-                <button
+                <Button
+                  variant="secondary"
                   onClick={() => onSelectStudent(student)}
-                  className="flex flex-col items-center gap-1 py-2 rounded-xl bg-slate-100 text-slate-900 text-[10px] font-bold active:scale-95 transition-transform"
+                  className="flex-col gap-1 text-[10px]"
                 >
                   <Eye aria-hidden="true" className="w-4 h-4" />
                   {isArabic ? 'الملف' : 'Profile'}
-                </button>
+                </Button>
 
-                <button
+                <Button
+                  variant="secondary"
                   onClick={() => onEditStudent(student)}
-                  className="flex flex-col items-center gap-1 py-2 rounded-xl bg-brand-blue/15 text-brand-blue-dark border border-brand-blue/30 text-[10px] font-bold active:scale-95 transition-transform"
+                  className="flex-col gap-1 text-[10px]"
                 >
                   <Edit3 aria-hidden="true" className="w-4 h-4" />
                   {isArabic ? 'تعديل' : 'Edit'}
-                </button>
+                </Button>
 
                 {launchSupport && (
-                  <button
+                  <Button
+                    variant="secondary"
                     onClick={() => launchSupport(student)}
-                    className="flex flex-col items-center gap-1 py-2 rounded-xl bg-amber-500/10 text-amber-700 border border-amber-300/30 text-[10px] font-bold active:scale-95 transition-transform"
+                    className="flex-col gap-1 text-[10px]"
                   >
                     <Eye aria-hidden="true" className="w-4 h-4" />
                     {isArabic ? 'معاينة' : 'Inspect'}
-                  </button>
+                  </Button>
                 )}
 
                 {onToggleStudentAdmin && (
-                  <button
+                  <Button
+                    variant="secondary"
                     onClick={() => onToggleStudentAdmin(student)}
-                    className={`flex flex-col items-center gap-1 py-2 rounded-xl border text-[10px] font-bold active:scale-95 transition-transform ${
-                      student.isAdmin
-                        ? 'bg-red-50/50 text-red-700 border-red-300/30'
-                        : 'bg-blue-50/50 text-blue-700 border-blue-300/30'
-                    }`}
+                    className="flex-col gap-1 text-[10px]"
                   >
-                    {student.isAdmin ? <ShieldMinus aria-hidden="true" className="w-4 h-4" /> : <ShieldPlus className="w-4 h-4" />}
+                    {student.isAdmin ? <ShieldMinus aria-hidden="true" className="w-4 h-4" /> : <ShieldPlus aria-hidden="true" className="w-4 h-4" />}
                     {student.isAdmin ? (isArabic ? 'إلغاء أدمن' : 'Demote') : (isArabic ? 'ترقية' : 'Promote')}
-                  </button>
+                  </Button>
                 )}
 
                 {canDelete && onDeleteStudent && (
-                  <button
+                  <Button
+                    variant="dangerQuiet"
                     onClick={() => setStudentToDelete(student)}
-                    className="flex flex-col items-center gap-1 py-2 rounded-xl bg-red-50/60 text-red-700 border border-red-300/40 text-[10px] font-bold active:scale-95 transition-transform"
+                    className="flex-col gap-1 text-[10px]"
                   >
                     <Trash2 aria-hidden="true" className="w-4 h-4" />
                     {isArabic ? 'حذف' : 'Delete'}
-                  </button>
+                  </Button>
                 )}
               </div>
             </div>
@@ -770,21 +780,21 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
 
         {/* Mobile pagination */}
         <div className="flex items-center justify-between gap-2 pt-2">
-          <button
+          <Button
+            variant="secondary"
             onClick={() => setCurrentPage(p => Math.max(1, p - 1))}
             disabled={currentPage === 1}
-            className="px-3 py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold disabled:opacity-40"
           >
             {isArabic ? 'السابق' : 'Prev'}
-          </button>
+          </Button>
           <span className="text-xs text-slate-500 font-mono">{currentPage} / {totalPages}</span>
-          <button
+          <Button
+            variant="secondary"
             onClick={() => setCurrentPage(p => Math.min(totalPages, p + 1))}
             disabled={currentPage === totalPages}
-            className="px-3 py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold disabled:opacity-40"
           >
             {isArabic ? 'التالي' : 'Next'}
-          </button>
+          </Button>
         </div>
       </div>
 
@@ -807,12 +817,14 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                     : `The account (${studentToDelete.fullName}) will be permanently deleted along with all books and plans. This cannot be undone.`}
                 </p>
               </div>
-              <button
+              <Button
+                variant="ghost"
+                size="iconSm"
                 onClick={() => setStudentToDelete(null)}
-                className="p-1.5 rounded-lg bg-slate-100 text-slate-500 hover:text-slate-900"
+                aria-label={isArabic ? 'إغلاق' : 'Close'}
               >
                 <X aria-hidden="true" className="w-4 h-4" />
-              </button>
+              </Button>
             </div>
 
             <div className="p-3 rounded-xl bg-surface border border-slate-200 text-[11px] font-mono text-slate-500 flex justify-between">
@@ -821,22 +833,20 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
             </div>
 
             <div className="flex flex-col-reverse sm:flex-row gap-2 pt-1">
-              <button
-                onClick={() => setStudentToDelete(null)}
-                className="flex-1 py-3 rounded-xl bg-slate-100 hover:bg-slate-300 text-slate-700 text-sm font-bold"
-              >
+              <Button variant="secondary" onClick={() => setStudentToDelete(null)} className="flex-1">
                 {isArabic ? 'إلغاء' : 'Cancel'}
-              </button>
-              <button
+              </Button>
+              <Button
+                variant="danger"
+                className="flex-1"
                 onClick={() => {
                   onDeleteStudent(studentToDelete);
                   setStudentToDelete(null);
                 }}
-                className="flex-1 py-3 rounded-xl bg-red-600 hover:bg-red-500 text-slate-900 text-sm font-bold flex items-center justify-center gap-2 shadow-md"
               >
                 <Trash2 aria-hidden="true" className="w-4 h-4" />
                 {isArabic ? 'حذف نهائي' : 'Delete permanently'}
-              </button>
+              </Button>
             </div>
           </div>
         </div>
