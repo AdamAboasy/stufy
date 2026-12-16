@@ -1,4 +1,11 @@
 /** @type {import('tailwindcss').Config} */
+/** لون من متغيّر + شفافية.
+ * Tailwind 3 مش بيعرف يحط شفافية على لون جاي من var()، فالشفافية بتتوه وكل
+ * bg-xxx/20 وborder-xxx/40 بيطلعوا من غيرها. color-mix بتحل ده، ولما مفيش شفافية
+ * (<alpha-value> = 1) الناتج هو اللون نفسه. */
+const alpha = (name) => `color-mix(in oklab, var(${name}) calc(<alpha-value> * 100%), transparent)`;
+
+
 export default {
   content: [
     "./index.html",
@@ -14,32 +21,32 @@ export default {
       },
       colors: {
         // أبيض دافئ مريح للعين بدل #FFF/#F7F8FB البارد (2026-12-15)
-        white: 'var(--background)',
+        white: alpha('--background'),
         // سلّم ورقي دافئ للأسطح والبطاقات والحدود
         paper: {
-          50: 'var(--background)',
-          100: 'var(--muted)',
-          200: 'var(--border)',
-          300: 'var(--input)',
-          400: 'var(--ring)',
+          50: alpha('--background'),
+          100: alpha('--muted'),
+          200: alpha('--border'),
+          300: alpha('--input'),
+          400: alpha('--ring'),
         },
         // نفس المحايدات الدافئة على مفاتيح slate المستخدمة في الشاشات (الأسطح والحدود فقط)
         slate: {
           50: 'var(--muted)',
-          100: 'var(--muted)',
-          200: 'var(--border)',
-          300: 'var(--input)',
-          500: 'var(--muted-foreground)',
+          100: alpha('--muted'),
+          200: alpha('--border'),
+          300: alpha('--input'),
+          500: alpha('--muted-foreground'),
         },
         // الأسطح بأسماء ومعاني. الهيكس بيتكتب في :root في src/index.css مرة واحدة،
         // والقيم تحت هي نفس درجات الورق الدافئ فوق.
         surface: {
-          DEFAULT: 'var(--surface)',
-          raised: 'var(--surface-raised)',
-          muted: 'var(--surface-muted)'
+          DEFAULT: alpha('--surface'),
+          raised: alpha('--surface-raised'),
+          muted: alpha('--surface-muted')
         },
-        line: 'var(--line)',
-        ink: 'var(--ink)',
+        line: alpha('--line'),
+        ink: alpha('--ink'),
         brand: {
           navy: {
             950: '#070D1E',
@@ -49,9 +56,9 @@ export default {
             600: '#1E3067',
           },
           blue: {
-            DEFAULT: 'var(--primary)',
-            light: 'var(--chart-1)',
-            dark: 'var(--primary)',
+            DEFAULT: alpha('--primary'),
+            light: alpha('--chart-1'),
+            dark: alpha('--primary'),
           },
           whatsapp: {
             DEFAULT: '#25D366',
