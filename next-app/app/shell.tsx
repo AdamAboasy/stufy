@@ -36,7 +36,6 @@ export function Shell({ children }: { children: React.ReactNode }) {
       <header className="border-b border-line bg-surface-raised">
         <div className="max-w-5xl mx-auto flex items-center gap-3 px-4 py-2.5">
           <Logo />
-          <span className="text-sm font-black text-slate-900">SSP</span>
           <nav className="ms-auto flex items-center gap-1 overflow-x-auto">
             {items.map(item => {
               const active = pathname === item.href || pathname.startsWith(item.href + '/');
