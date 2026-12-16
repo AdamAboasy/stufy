@@ -16,6 +16,10 @@ import {
   type SortingState
 } from '@tanstack/react-table';
 import { ArrowUpDown, Search, ShieldCheck } from 'lucide-react';
+import { Badge } from '../../components/ui/badge';
+import { Button } from '../../components/ui/button';
+import { Input } from '../../components/ui/input';
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '../../components/ui/table';
 import type { Student } from '../../../src/types';
 
 interface Props {
@@ -34,11 +38,12 @@ const dateOf = (value?: string): string => {
   return date.toLocaleDateString('ar-EG', { day: '2-digit', month: '2-digit', year: 'numeric' });
 };
 
-const STATUS_STYLE: Record<string, string> = {
-  Active: 'bg-emerald-50 text-emerald-700 border-emerald-200',
-  Expired: 'bg-rose-50 text-rose-700 border-rose-200',
-  Suspended: 'bg-amber-50 text-amber-800 border-amber-200',
-  Pending: 'bg-slate-50 text-slate-600 border-slate-200'
+/** لون الحالة من ألوان Maia الدلالية، مش ألوان مكتوبة بإيد. */
+const STATUS_VARIANT: Record<string, 'default' | 'secondary' | 'destructive' | 'outline'> = {
+  Active: 'secondary',
+  Expired: 'destructive',
+  Suspended: 'outline',
+  Pending: 'secondary'
 };
 
 export function StudentsTable({ students, onOpen, onEdit, onDelete, onToggleAdmin, canDelete = false }: Props) {
@@ -83,9 +88,9 @@ export function StudentsTable({ students, onOpen, onEdit, onDelete, onToggleAdmi
         cell: info => {
           const status = String(info.getValue() || '—');
           return (
-            <span className={'inline-flex items-center rounded-lg border px-2 py-0.5 text-[10px] font-bold ' + (STATUS_STYLE[status] || STATUS_STYLE.Pending)}>
+            <Badge variant={STATUS_VARIANT[status] || 'secondary'} className="text-[10px] font-bold px-2">
               {status}
-            </span>
+            </Badge>
           );
         }
       },
@@ -109,38 +114,27 @@ export function StudentsTable({ students, onOpen, onEdit, onDelete, onToggleAdmi
           const student = info.row.original;
           return (
             <div className="flex items-center gap-1">
-              <button
-                type="button"
-                onClick={() => onOpen(student)}
-                className="min-h-[36px] px-2.5 rounded-lg bg-brand-blue text-white text-[11px] font-bold"
-              >
+              <Button size="sm" onClick={() => onOpen(student)} className="text-[11px] font-bold">
                 الملف
-              </button>
-              <button
-                type="button"
-                onClick={() => onEdit(student)}
-                className="min-h-[36px] px-2.5 rounded-lg border border-line text-[11px] font-bold text-slate-700"
-              >
+              </Button>
+              <Button size="sm" variant="outline" onClick={() => onEdit(student)} className="text-[11px] font-bold">
                 تعديل
-              </button>
+              </Button>
               {onToggleAdmin && (
-                <button
-                  type="button"
+                <Button
+                  size="icon"
+                  variant="outline"
                   onClick={() => onToggleAdmin(student)}
                   title={student.isAdmin ? 'إلغاء صلاحية الأدمن' : 'ترقية لأدمن'}
-                  className="min-h-[36px] px-2 rounded-lg border border-line text-slate-600"
+                  className="size-9"
                 >
                   <ShieldCheck className={'w-4 h-4 ' + (student.isAdmin ? 'text-emerald-600' : '')} aria-hidden="true" />
-                </button>
+                </Button>
               )}
               {onDelete && canDelete && (
-                <button
-                  type="button"
-                  onClick={() => onDelete(student)}
-                  className="min-h-[36px] px-2.5 rounded-lg border border-rose-200 text-rose-700 text-[11px] font-bold"
-                >
+                <Button size="sm" variant="outline" onClick={() => onDelete(student)} className="text-[11px] font-bold text-destructive">
                   حذف
-                </button>
+                </Button>
               )}
             </div>
           );
@@ -165,15 +159,15 @@ export function StudentsTable({ students, onOpen, onEdit, onDelete, onToggleAdmi
   return (
     <div className="rounded-2xl border border-line bg-surface-raised overflow-hidden">
       <div className="flex flex-wrap items-center gap-2 border-b border-line px-3 py-2.5">
-        <label className="flex items-center gap-2 rounded-xl border border-line bg-white px-2.5 py-1.5">
-          <Search className="w-4 h-4 text-slate-400" aria-hidden="true" />
-          <input
+        <div className="relative">
+          <Search className="absolute end-2.5 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" aria-hidden="true" />
+          <Input
             value={filter}
             onChange={event => setFilter(event.target.value)}
             placeholder="دوّر بالاسم أو الإيميل أو الكود"
-            className="w-56 bg-transparent text-xs outline-none placeholder:text-slate-400"
+            className="w-64 h-9 pe-8 text-xs"
           />
-        </label>
+        </div>
         <span className="text-[11px] text-slate-500">
           {table.getFilteredRowModel().rows.length} من {students.length} طالب
         </span>
@@ -189,12 +183,12 @@ export function StudentsTable({ students, onOpen, onEdit, onDelete, onToggleAdmi
       </div>
 
       <div className="overflow-x-auto">
-        <table className="w-full border-collapse">
-          <thead>
+        <Table>
+          <TableHeader>
             {table.getHeaderGroups().map(group => (
-              <tr key={group.id} className="bg-white/60">
+              <TableRow key={group.id}>
                 {group.headers.map(header => (
-                  <th key={header.id} className="px-3 py-2 text-start text-[11px] font-black text-slate-500 whitespace-nowrap">
+                  <TableHead key={header.id} className="text-[11px] font-black whitespace-nowrap">
                     {header.column.getCanSort() ? (
                       <button
                         type="button"
@@ -207,52 +201,42 @@ export function StudentsTable({ students, onOpen, onEdit, onDelete, onToggleAdmi
                     ) : (
                       flexRender(header.column.columnDef.header, header.getContext())
                     )}
-                  </th>
+                  </TableHead>
                 ))}
-              </tr>
+              </TableRow>
             ))}
-          </thead>
-          <tbody>
+          </TableHeader>
+          <TableBody>
             {table.getRowModel().rows.length === 0 && (
-              <tr>
-                <td colSpan={columns.length} className="px-3 py-8 text-center text-xs text-slate-500">
+              <TableRow>
+                <TableCell colSpan={columns.length} className="py-8 text-center text-xs text-muted-foreground">
                   مفيش نتايج مطابقة.
-                </td>
-              </tr>
+                </TableCell>
+              </TableRow>
             )}
             {table.getRowModel().rows.map(row => (
-              <tr key={row.id} className="border-t border-line hover:bg-white/70">
+              <TableRow key={row.id}>
                 {row.getVisibleCells().map(cell => (
-                  <td key={cell.id} className="px-3 py-2 align-middle">
+                  <TableCell key={cell.id} className="align-middle">
                     {flexRender(cell.column.columnDef.cell, cell.getContext())}
-                  </td>
+                  </TableCell>
                 ))}
-              </tr>
+              </TableRow>
             ))}
-          </tbody>
-        </table>
+          </TableBody>
+        </Table>
       </div>
 
       <div className="flex items-center gap-2 border-t border-line px-3 py-2">
-        <button
-          type="button"
-          onClick={() => table.previousPage()}
-          disabled={!table.getCanPreviousPage()}
-          className="min-h-[36px] px-3 rounded-lg border border-line text-[11px] font-bold text-slate-700 disabled:opacity-40"
-        >
+        <Button size="sm" variant="outline" onClick={() => table.previousPage()} disabled={!table.getCanPreviousPage()} className="text-[11px] font-bold">
           السابق
-        </button>
+        </Button>
         <span className="text-[11px] text-slate-600">
           صفحة {table.getState().pagination.pageIndex + 1} من {Math.max(table.getPageCount(), 1)}
         </span>
-        <button
-          type="button"
-          onClick={() => table.nextPage()}
-          disabled={!table.getCanNextPage()}
-          className="min-h-[36px] px-3 rounded-lg border border-line text-[11px] font-bold text-slate-700 disabled:opacity-40"
-        >
+        <Button size="sm" variant="outline" onClick={() => table.nextPage()} disabled={!table.getCanNextPage()} className="text-[11px] font-bold">
           التالي
-        </button>
+        </Button>
       </div>
     </div>
   );
