@@ -19,10 +19,10 @@ export default function StudentDashboardPage() {
         الشاشة دي بتقرا بيانات الطالب من جلسته. تطبيق Next لسه مالوش طبقة جلسة، فمفيش بيانات تتعرض هنا.
       </p>
       <Link
-        href="/questions"
+        href="/"
         className="inline-flex min-h-[44px] items-center px-4 rounded-xl bg-brand-blue text-white text-xs font-bold"
       >
-        روح لأسئلتي
+        رجوع لصفحة الدخول
       </Link>
     </div>
   );

@@ -2,28 +2,35 @@
 
 /**
  * الشل: الهيدر والناف. مكتوب في next-app/ بس، وApp.tsx ما اتلمسش.
- * الروابط هي نفس تبويبات التطبيق الحالي، كل واحد بقى مسار.
+ * كل رابط في الناف بيظهر لدور معيّن، والحراسة نفسها في `(admin)/layout.tsx`
+ * — الرابط المخفي مش الحماية.
  */
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Logo } from '../../src/components/brand/Logo';
-import { useRole } from './role';
+import { useSession, type Role } from './session';
 
-const NAV = [
-  { href: '/student_dashboard', label: 'لوحة الطالب', adminOnly: false },
-  { href: '/questions', label: 'أسئلتي', adminOnly: false },
-  { href: '/students', label: 'الطلاب', adminOnly: true },
-  { href: '/admins', label: 'الإدارة', adminOnly: true },
-  { href: '/code_generator', label: 'أكواد التفعيل', adminOnly: true },
-  { href: '/measurement', label: 'القياس', adminOnly: true },
-  { href: '/audit_logs', label: 'سجل التدقيق', adminOnly: true },
-  { href: '/delete_students', label: 'حذف الطلاب', adminOnly: true }
+type NavItem = { href: string; label: string; allow: Role[] };
+
+const ADMIN: Role[] = ['admin', 'superadmin'];
+const EVERYONE: Role[] = ['guest', 'student', 'admin', 'superadmin'];
+
+const NAV: NavItem[] = [
+  { href: '/student_dashboard', label: 'لوحة الطالب', allow: EVERYONE },
+  { href: '/questions', label: 'مراجعة الأسئلة', allow: ADMIN },
+  { href: '/students', label: 'الطلاب', allow: ADMIN },
+  { href: '/admins', label: 'الإدارة', allow: ['superadmin'] },
+  { href: '/code_generator', label: 'أكواد التفعيل', allow: ADMIN },
+  { href: '/measurement', label: 'القياس', allow: ADMIN },
+  { href: '/audit_logs', label: 'سجل التدقيق', allow: ADMIN },
+  { href: '/delete_students', label: 'حذف الطلاب', allow: ['superadmin'] }
 ];
 
 export function Shell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
-  const role = useRole();
-  const items = NAV.filter(item => !item.adminOnly || role === 'admin');
+  const { role } = useSession();
+  const items = NAV.filter(item => item.allow.includes(role));
+
   return (
     <div className="min-h-screen bg-white">
       <header className="border-b border-line bg-surface-raised">
@@ -32,12 +39,15 @@ export function Shell({ children }: { children: React.ReactNode }) {
           <span className="text-sm font-black text-slate-900">SSP</span>
           <nav className="ms-auto flex items-center gap-1 overflow-x-auto">
             {items.map(item => {
-              const active = pathname === item.href;
+              const active = pathname === item.href || pathname.startsWith(item.href + '/');
               return (
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={'min-h-[44px] inline-flex items-center px-2.5 rounded-xl text-[11px] font-bold whitespace-nowrap ' + (active ? 'bg-brand-blue/10 text-brand-blue-dark' : 'text-slate-600')}
+                  className={
+                    'min-h-[44px] inline-flex items-center px-2.5 rounded-xl text-[11px] font-bold whitespace-nowrap ' +
+                    (active ? 'bg-brand-blue/10 text-brand-blue-dark' : 'text-slate-600')
+                  }
                 >
                   {item.label}
                 </Link>

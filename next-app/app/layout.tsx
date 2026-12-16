@@ -2,7 +2,8 @@ import type { Metadata } from 'next';
 import './globals.css';
 import { Shell } from './shell';
 import { Providers } from './providers';
-import { RoleProvider } from './role';
+import { SessionProvider } from './session';
+import { ToastProvider } from './_lib/toast';
 
 export const metadata: Metadata = {
   title: 'SSP | مخطط الدراسة',
@@ -14,9 +15,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="ar" dir="rtl">
       <body className="bg-white text-slate-900 antialiased font-sans">
         <Providers>
-          <RoleProvider>
-          <Shell>{children}</Shell>
-        </RoleProvider>
+          <SessionProvider>
+            <ToastProvider>
+              <Shell>{children}</Shell>
+            </ToastProvider>
+          </SessionProvider>
         </Providers>
       </body>
     </html>
