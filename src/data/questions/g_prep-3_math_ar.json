@@ -82,10 +82,10 @@
    "options": [
     "قانون قوة القوة",
     "قانون قوة حاصل ضرب قوتين",
-    "قانون قوة خارج قسمة قوتين",
+    "قانون قسمة قوتين لهما الأساس نفسه",
     "قانون تساوي القوى"
    ],
-   "answer": "قانون قوة خارج قسمة قوتين",
+   "answer": "قانون قسمة قوتين لهما الأساس نفسه",
    "generated": true,
    "sourcePage": 3,
    "source": "ocr-generated"
@@ -1084,14 +1084,13 @@
    "id": "g|prep-3|math|ar|5#5",
    "lessonId": "g|prep-3|math|ar|5",
    "format": "mcq",
-   "prompt": "الكسر الجبري النسبي (x+2)/(x^2-4) يكون غير معرف عند:",
+   "prompt": "ما قيم X التي تجعل الدالة f غير معرفة حيث f(X) = X²/(X²−9) ؟",
    "options": [
-    "x = -2",
-    "x = 1",
-    "x = 0",
-    "x = 4"
+    "X = 9",
+    "X = ±3",
+    "f معرفة عند جميع قيم X الحقيقية"
    ],
-   "answer": "x = -2",
+   "answer": "X = ±3",
    "generated": true,
    "sourcePage": 27,
    "source": "ocr-generated"
@@ -1341,7 +1340,7 @@
    "prompt": "من نتائج التعلم في الدرس: تعرف شروط ______ دوال الكسور الجبرية النسبية .",
    "answer": "تساوي",
    "generated": true,
-   "sourcePage": 34,
+   "sourcePage": 28,
    "source": "ocr-generated"
   },
   {
@@ -2096,7 +2095,7 @@
   },
   {
    "id": "g|prep-3|math|ar|11#1",
-   "lessonId": "g|prep-3|math|ar|11",
+   "lessonId": "g|prep-3|math|ar|13",
    "format": "blank",
    "prompt": "أكبر الزوايا الخاصة التي تُستنتج نسبها المثلثية في الدرس قياسها ______ درجة .",
    "answer": "60",
@@ -3532,7 +3531,7 @@
   {
    "lessonId": "g|prep-3|math|ar|11",
    "title": "3-3 التمدد",
-   "count": 10
+   "count": 9
   },
   {
    "lessonId": "g|prep-3|math|ar|12",
@@ -3542,7 +3541,7 @@
   {
    "lessonId": "g|prep-3|math|ar|13",
    "title": "3-5 النسب المثلثية لبعض الزوايا الخاصة",
-   "count": 13
+   "count": 14
   },
   {
    "lessonId": "g|prep-3|math|ar|14",
