@@ -98,7 +98,8 @@
    "answer": "la statique",
    "generated": true,
    "sourcePage": 2,
-   "source": "authored"
+   "source": "authored",
+   "options": []
   },
   {
    "id": "g|sec-2|math-applied|fr|0#8",
@@ -349,7 +350,7 @@
    "options": [
     "F1 + F2",
     "Aucune de ces réponses",
-    "√(F12 + F22)"
+    "√(F1² + F2²)"
    ],
    "answer": "F1 + F2",
    "generated": true,
@@ -364,7 +365,7 @@
    "options": [
     "|F1 – F2|",
     "Aucune de ces réponses",
-    "√(F12 + F22)"
+    "√(F1² + F2²)"
    ],
    "answer": "|F1 – F2|",
    "generated": true,
@@ -377,11 +378,11 @@
    "format": "mcq",
    "prompt": "La résultante de deux forces perpendiculaires a pour intensité :",
    "options": [
-    "√(F12 + F22)",
+    "√(F1² + F2²)",
     "la somme des deux intensités",
     "la différence des deux intensités"
    ],
-   "answer": "√(F12 + F22)",
+   "answer": "√(F1² + F2²)",
    "generated": true,
    "sourcePage": 25,
    "source": "authored"
@@ -1050,11 +1051,11 @@
    "format": "mcq",
    "prompt": "L'aire totale d'un cône de rayon r et de génératrice g est :",
    "options": [
-    "π r2 + π r g",
+    "π r² + π r g",
     "π r g",
     "2 π r"
    ],
-   "answer": "π r2 + π r g",
+   "answer": "π r² + π r g",
    "generated": true,
    "sourcePage": 69,
    "source": "authored"
@@ -1164,11 +1165,11 @@
    "format": "mcq",
    "prompt": "Le volume d'un cône droit est :",
    "options": [
-    "V = (1/3) π r2 h",
-    "V = π r2 h",
-    "V = (1/2) π r2 h"
+    "V = (1/3) π r² h",
+    "V = π r² h",
+    "V = (1/2) π r² h"
    ],
-   "answer": "V = (1/3) π r2 h",
+   "answer": "V = (1/3) π r² h",
    "generated": true,
    "sourcePage": 73,
    "source": "authored"
@@ -1177,7 +1178,7 @@
    "id": "g|sec-2|math-applied|fr|10#3",
    "lessonId": "g|sec-2|math-applied|fr|10",
    "format": "blank",
-   "prompt": "Si B = 9 cm2 et h = 6 cm, le volume de la pyramide = ______ cm3.",
+   "prompt": "Si B = 9 cm² et h = 6 cm, le volume de la pyramide = ______ cm³.",
    "options": [
     ""
    ],
@@ -1246,13 +1247,13 @@
    "id": "g|sec-2|math-applied|fr|10#8",
    "lessonId": "g|sec-2|math-applied|fr|10",
    "format": "mcq",
-   "prompt": "Le volume d'une pyramide de base 12 cm2 et de hauteur 3 cm vaut :",
+   "prompt": "Le volume d'une pyramide de base 12 cm² et de hauteur 3 cm vaut :",
    "options": [
-    "12 cm3",
-    "36 cm3",
-    "4 cm3"
+    "12 cm³",
+    "36 cm³",
+    "4 cm³"
    ],
-   "answer": "12 cm3",
+   "answer": "12 cm³",
    "generated": true,
    "sourcePage": 73,
    "source": "authored"
@@ -1263,11 +1264,11 @@
    "format": "mcq",
    "prompt": "L'équation d'un cercle de centre (a, b) et de rayon r est :",
    "options": [
-    "(x - a)2 + (y - b)2 = r2",
+    "(x - a)² + (y - b)² = r²",
     "Aucune de ces réponses",
-    "x2 + y2 = r"
+    "x² + y² = r"
    ],
-   "answer": "(x - a)2 + (y - b)2 = r2",
+   "answer": "(x - a)² + (y - b)² = r²",
    "generated": true,
    "sourcePage": 78,
    "source": "authored"
@@ -1276,7 +1277,7 @@
    "id": "g|sec-2|math-applied|fr|11#2",
    "lessonId": "g|sec-2|math-applied|fr|11",
    "format": "mcq",
-   "prompt": "Le cercle d'équation x2 + y2 = 9 a pour rayon :",
+   "prompt": "Le cercle d'équation x² + y² = 9 a pour rayon :",
    "options": [
     "3",
     "9",
@@ -1291,7 +1292,7 @@
    "id": "g|sec-2|math-applied|fr|11#3",
    "lessonId": "g|sec-2|math-applied|fr|11",
    "format": "blank",
-   "prompt": "Le cercle d'équation (x - 2)2 + (y - 1)2 = 16 a pour centre ______.",
+   "prompt": "Le cercle d'équation (x - 2)² + (y - 1)² = 16 a pour centre ______.",
    "options": [
     ""
    ],
@@ -1304,7 +1305,7 @@
    "id": "g|sec-2|math-applied|fr|11#4",
    "lessonId": "g|sec-2|math-applied|fr|11",
    "format": "blank",
-   "prompt": "Le cercle d'équation x2 + y2 = 25 a pour rayon ______.",
+   "prompt": "Le cercle d'équation x² + y² = 25 a pour rayon ______.",
    "options": [
     ""
    ],
@@ -1317,7 +1318,7 @@
    "id": "g|sec-2|math-applied|fr|11#5",
    "lessonId": "g|sec-2|math-applied|fr|11",
    "format": "mcq",
-   "prompt": "Le centre du cercle x2 + y2 = 4 est :",
+   "prompt": "Le centre du cercle x² + y² = 4 est :",
    "options": [
     "(0, 0)",
     "(2, 2)",
@@ -1332,7 +1333,7 @@
    "id": "g|sec-2|math-applied|fr|11#6",
    "lessonId": "g|sec-2|math-applied|fr|11",
    "format": "mcq",
-   "prompt": "Le cercle (x - 1)2 + (y + 2)2 = 4 a pour rayon :",
+   "prompt": "Le cercle (x - 1)² + (y + 2)² = 4 a pour rayon :",
    "options": [
     "2",
     "4",
@@ -1347,7 +1348,7 @@
    "id": "g|sec-2|math-applied|fr|11#7",
    "lessonId": "g|sec-2|math-applied|fr|11",
    "format": "blank",
-   "prompt": "Le cercle d'équation (x - 3)2 + y2 = 1 a pour centre ______.",
+   "prompt": "Le cercle d'équation (x - 3)² + y² = 1 a pour centre ______.",
    "options": [
     ""
    ],
@@ -1360,7 +1361,7 @@
    "id": "g|sec-2|math-applied|fr|11#8",
    "lessonId": "g|sec-2|math-applied|fr|11",
    "format": "mcq",
-   "prompt": "L'équation x2 + y2 = 0 représente :",
+   "prompt": "L'équation x² + y² = 0 représente :",
    "options": [
     "un point",
     "un cercle de rayon 1",
@@ -1377,11 +1378,11 @@
    "format": "mcq",
    "prompt": "Écrivez l'équation du cercle si son centre est le point M(7 ; -5) et il passe par le point A(3 ; 2).",
    "options": [
-    "(x - 7)2 + (y + 5)2 = 65",
-    "(x + 8)2 + (y - 5)2 = 65",
-    "(x - 7)2 + (y + 5)2 = 33"
+    "(x - 7)² + (y + 5)² = 65",
+    "(x + 8)² + (y - 5)² = 65",
+    "(x - 7)² + (y + 5)² = 33"
    ],
-   "answer": "(x - 7)2 + (y + 5)2 = 65",
+   "answer": "(x - 7)² + (y + 5)² = 65",
    "generated": true,
    "sourcePage": 86,
    "source": "printed"
@@ -1392,11 +1393,11 @@
    "format": "mcq",
    "prompt": "Écrivez l'équation du cercle de diamètre [AB] où A(6 ; -4) et B(0 ; 2).",
    "options": [
-    "(x - 3)2 + (y + 1)2 = 18",
-    "(x - 4)2 + (y - 1)2 = 18",
-    "(x - 6)2 + (y + 4)2 = 36"
+    "(x - 3)² + (y + 1)² = 18",
+    "(x - 4)² + (y - 1)² = 18",
+    "(x - 6)² + (y + 4)² = 36"
    ],
-   "answer": "(x - 3)2 + (y + 1)2 = 18",
+   "answer": "(x - 3)² + (y + 1)² = 18",
    "generated": true,
    "sourcePage": 86,
    "source": "printed"
@@ -1407,11 +1408,11 @@
    "format": "mcq",
    "prompt": "Écrivez l'équation du cercle de centre (5 ; -3) tangent à l'axe des abscisses.",
    "options": [
-    "(x - 5)2 + (y + 3)2 = 9",
-    "(x - 5)2 + (y + 3)2 = 3",
-    "(x - 5)2 + (y + 3)2 = 25"
+    "(x - 5)² + (y + 3)² = 9",
+    "(x - 5)² + (y + 3)² = 3",
+    "(x - 5)² + (y + 3)² = 25"
    ],
-   "answer": "(x - 5)2 + (y + 3)2 = 9",
+   "answer": "(x - 5)² + (y + 3)² = 9",
    "generated": true,
    "sourcePage": 86,
    "source": "printed"
@@ -1420,7 +1421,7 @@
    "id": "g|sec-2|math-applied|fr|11#12",
    "lessonId": "g|sec-2|math-applied|fr|11",
    "format": "mcq",
-   "prompt": "Trouvez le centre et la longueur du rayon du cercle x2 + y2 = 27.",
+   "prompt": "Trouvez le centre et la longueur du rayon du cercle x² + y² = 27.",
    "options": [
     "centre (0 ; 0), rayon 3√3",
     "centre (0 ; 0), rayon 27",
@@ -1435,7 +1436,7 @@
    "id": "g|sec-2|math-applied|fr|11#13",
    "lessonId": "g|sec-2|math-applied|fr|11",
    "format": "mcq",
-   "prompt": "Trouvez le centre et la longueur du rayon du cercle (x + 3)2 + (y - 5)2 = 49.",
+   "prompt": "Trouvez le centre et la longueur du rayon du cercle (x + 3)² + (y - 5)² = 49.",
    "options": [
     "centre (-3 ; 5), rayon 7",
     "centre (4 ; -5), rayon 7",
@@ -1450,7 +1451,7 @@
    "id": "g|sec-2|math-applied|fr|11#14",
    "lessonId": "g|sec-2|math-applied|fr|11",
    "format": "mcq",
-   "prompt": "Trouvez le centre et la longueur du rayon du cercle x2 + (y + 7)2 = 24.",
+   "prompt": "Trouvez le centre et la longueur du rayon du cercle x² + (y + 7)² = 24.",
    "options": [
     "centre (0 ; -7), rayon 2√6",
     "centre (1 ; 7), rayon 2√6",
@@ -1467,11 +1468,11 @@
    "format": "mcq",
    "prompt": "Écrivez la forme générale de l'équation du cercle de centre M(3 ; 1) et de diamètre 8.",
    "options": [
-    "x2 + y2 - 6x - 2y - 6 = 0",
-    "x2 + y2 - 6x - 2y + 10 = 0",
-    "x2 + y2 - 3x - y - 4 = 0"
+    "x² + y² - 6x - 2y - 6 = 0",
+    "x² + y² - 6x - 2y + 10 = 0",
+    "x² + y² - 3x - y - 4 = 0"
    ],
-   "answer": "x2 + y2 - 6x - 2y - 6 = 0",
+   "answer": "x² + y² - 6x - 2y - 6 = 0",
    "generated": true,
    "sourcePage": 86,
    "source": "printed"
@@ -1482,11 +1483,11 @@
    "format": "mcq",
    "prompt": "Écrivez la forme générale de l'équation du cercle de centre M(0 ; 0) qui passe par le point (-1 ; 3).",
    "options": [
-    "x2 + y2 - 10 = 0",
-    "x2 + y2 - 4 = 0",
-    "x2 + y2 + 11 = 0"
+    "x² + y² - 10 = 0",
+    "x² + y² - 4 = 0",
+    "x² + y² + 11 = 0"
    ],
-   "answer": "x2 + y2 - 10 = 0",
+   "answer": "x² + y² - 10 = 0",
    "generated": true,
    "sourcePage": 86,
    "source": "printed"
@@ -1497,11 +1498,11 @@
    "format": "mcq",
    "prompt": "Écrivez la forme générale de l'équation du cercle de diamètre [AB] où A(3 ; -7) et B(5 ; 1).",
    "options": [
-    "x2 + y2 - 8x + 6y + 8 = 0",
-    "x2 + y2 - 9x - 6y + 8 = 0",
-    "x2 + y2 - 4x + 3y + 8 = 0"
+    "x² + y² - 8x + 6y + 8 = 0",
+    "x² + y² - 9x - 6y + 8 = 0",
+    "x² + y² - 4x + 3y + 8 = 0"
    ],
-   "answer": "x2 + y2 - 8x + 6y + 8 = 0",
+   "answer": "x² + y² - 8x + 6y + 8 = 0",
    "generated": true,
    "sourcePage": 86,
    "source": "printed"
@@ -1510,7 +1511,7 @@
    "id": "g|sec-2|math-applied|fr|11#18",
    "lessonId": "g|sec-2|math-applied|fr|11",
    "format": "mcq",
-   "prompt": "Trouvez le centre et la longueur du rayon du cercle x2 + y2 - 4x + 6y - 12 = 0.",
+   "prompt": "Trouvez le centre et la longueur du rayon du cercle x² + y² - 4x + 6y - 12 = 0.",
    "options": [
     "centre (2 ; -3), rayon 5",
     "centre (-3 ; 3), rayon 5",
@@ -1525,7 +1526,7 @@
    "id": "g|sec-2|math-applied|fr|11#19",
    "lessonId": "g|sec-2|math-applied|fr|11",
    "format": "mcq",
-   "prompt": "Trouvez le centre et la longueur du rayon du cercle x2 + y2 + 2x = 8.",
+   "prompt": "Trouvez le centre et la longueur du rayon du cercle x² + y² + 2x = 8.",
    "options": [
     "centre (-1 ; 0), rayon 3",
     "centre (2 ; 0), rayon 3",
@@ -1540,7 +1541,7 @@
    "id": "g|sec-2|math-applied|fr|11#20",
    "lessonId": "g|sec-2|math-applied|fr|11",
    "format": "mcq",
-   "prompt": "Trouvez le centre et la longueur du rayon du cercle x2 + y2 - 8x = 12.",
+   "prompt": "Trouvez le centre et la longueur du rayon du cercle x² + y² - 8x = 12.",
    "options": [
     "centre (4 ; 0), rayon 2√7",
     "centre (-5 ; 0), rayon 2√7",
@@ -1557,11 +1558,11 @@
    "format": "mcq",
    "prompt": "Parmi ces cercles, quels sont les deux cercles superposables ?",
    "options": [
-    "x2 + y2 - 14x + 37 = 0 et x2 + y2 + 10x + 13 = 0",
-    "x2 + y2 - 2x + 4y - 3 = 0 et x2 + y2 + 6x - 11 = 0",
-    "x2 + y2 - 14x + 37 = 0 et x2 + y2 + 6x - 11 = 0"
+    "x² + y² - 14x + 37 = 0 et x² + y² + 10x + 13 = 0",
+    "x² + y² - 2x + 4y - 3 = 0 et x² + y² + 6x - 11 = 0",
+    "x² + y² - 14x + 37 = 0 et x² + y² + 6x - 11 = 0"
    ],
-   "answer": "x2 + y2 - 14x + 37 = 0 et x2 + y2 + 10x + 13 = 0",
+   "answer": "x² + y² - 14x + 37 = 0 et x² + y² + 10x + 13 = 0",
    "generated": true,
    "sourcePage": 87,
    "source": "printed"
@@ -1572,11 +1573,11 @@
    "format": "mcq",
    "prompt": "Laquelle de ces équations représente un cercle de centre (-4 ; 8) et de rayon 9 ?",
    "options": [
-    "x2 + y2 + 8x - 16y - 1 = 0",
-    "x2 + y2 + 9x - 16y + 1 = 0",
-    "x2 + y2 - 7x + 16y - 1 = 0"
+    "x² + y² + 8x - 16y - 1 = 0",
+    "x² + y² + 9x - 16y + 1 = 0",
+    "x² + y² - 7x + 16y - 1 = 0"
    ],
-   "answer": "x2 + y2 + 8x - 16y - 1 = 0",
+   "answer": "x² + y² + 8x - 16y - 1 = 0",
    "generated": true,
    "sourcePage": 87,
    "source": "printed"
@@ -1587,11 +1588,11 @@
    "format": "mcq",
    "prompt": "Parmi les équations suivantes, laquelle ne représente pas un cercle ?",
    "options": [
-    "x2 + y2 + 2xy - 12 = 0",
-    "x2 + y2 - 2x + 4y + 7 = 0",
-    "2x2 + 2y2 + 3y - 8 = 0"
+    "x² + y² + 2xy - 12 = 0",
+    "x² + y² - 2x + 4y + 7 = 0",
+    "2x² + 2y² + 3y - 8 = 0"
    ],
-   "answer": "x2 + y2 + 2xy - 12 = 0",
+   "answer": "x² + y² + 2xy - 12 = 0",
    "generated": true,
    "sourcePage": 87,
    "source": "printed"
@@ -1602,11 +1603,11 @@
    "format": "mcq",
    "prompt": "Trouvez l'équation du cercle passant par les points A(1 ; 3) et B(2 ; -4) sachant que son centre est situé sur l'axe des abscisses.",
    "options": [
-    "(x - 5)2 + y2 = 25",
-    "(x - 5)2 + y2 = 16",
-    "(x - 3)2 + y2 = 25"
+    "(x - 5)² + y² = 25",
+    "(x - 5)² + y² = 16",
+    "(x - 3)² + y² = 25"
    ],
-   "answer": "(x - 5)2 + y2 = 25",
+   "answer": "(x - 5)² + y² = 25",
    "generated": true,
    "sourcePage": 87,
    "source": "printed"

@@ -10,7 +10,7 @@
    "options": [
     "m/s",
     "km/h",
-    "m/s2"
+    "m/s²"
    ],
    "answer": "m/s",
    "generated": true,
@@ -23,11 +23,11 @@
    "format": "mcq",
    "prompt": "L'unité de mesure de l'accélération est :",
    "options": [
-    "m/s2",
+    "m/s²",
     "m/s",
     "N"
    ],
-   "answer": "m/s2",
+   "answer": "m/s²",
    "generated": true,
    "sourcePage": 6,
    "source": "authored"
@@ -66,11 +66,11 @@
    "format": "mcq",
    "prompt": "300 000 000 m/s en notation scientifique s'écrit :",
    "options": [
-    "3 × 108 m/s",
-    "3 × 107 m/s",
-    "30 × 107 m/s"
+    "3 × 10⁸ m/s",
+    "3 × 10⁷ m/s",
+    "30 × 10⁷ m/s"
    ],
-   "answer": "3 × 108 m/s",
+   "answer": "3 × 10⁸ m/s",
    "generated": true,
    "sourcePage": 6,
    "source": "authored"
@@ -98,7 +98,7 @@
    "options": [
     ""
    ],
-   "answer": "5 × 103",
+   "answer": "5 × 10³",
    "generated": true,
    "sourcePage": 6,
    "source": "authored"
@@ -111,7 +111,7 @@
    "options": [
     ""
    ],
-   "answer": "kg/m3",
+   "answer": "kg/m³",
    "generated": true,
    "sourcePage": 20,
    "source": "authored"
@@ -172,11 +172,11 @@
    "format": "mcq",
    "prompt": "Le volume se mesure en :",
    "options": [
-    "m3",
-    "m2",
+    "m³",
+    "m²",
     "N"
    ],
-   "answer": "m3",
+   "answer": "m³",
    "generated": true,
    "sourcePage": 6,
    "source": "authored"
@@ -185,7 +185,7 @@
    "id": "g|sec-2|physics|fr|0#15",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "blank",
-   "prompt": "2 × 103 m = ______ m.",
+   "prompt": "2 × 10³ m = ______ m.",
    "answer": "2000",
    "generated": true,
    "sourcePage": 6,
@@ -222,11 +222,11 @@
    "format": "mcq",
    "prompt": "La formule de dimension de la vitesse est :",
    "options": [
-    "LT−1",
-    "LT−2",
-    "MLT−2"
+    "LT⁻¹",
+    "LT⁻²",
+    "MLT⁻²"
    ],
-   "answer": "LT−1",
+   "answer": "LT⁻¹",
    "generated": true,
    "sourcePage": 22,
    "source": "printed"
@@ -235,7 +235,7 @@
    "id": "g|sec-2|physics|fr|0#19",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "mcq",
-   "prompt": "La grandeur physique dont l'unité SI est m/s2 est :",
+   "prompt": "La grandeur physique dont l'unité SI est m/s² est :",
    "options": [
     "l'accélération",
     "la vitesse",
@@ -252,11 +252,11 @@
    "format": "mcq",
    "prompt": "La formule de dimension de l'accélération est :",
    "options": [
-    "LT−2",
-    "LT−1",
-    "MLT−2"
+    "LT⁻²",
+    "LT⁻¹",
+    "MLT⁻²"
    ],
-   "answer": "LT−2",
+   "answer": "LT⁻²",
    "generated": true,
    "sourcePage": 22,
    "source": "printed"
@@ -265,7 +265,7 @@
    "id": "g|sec-2|physics|fr|0#21",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "mcq",
-   "prompt": "La grandeur physique dont la formule de dimension est MLT−2 est :",
+   "prompt": "La grandeur physique dont la formule de dimension est MLT⁻² est :",
    "options": [
     "la force",
     "la pression",
@@ -283,8 +283,8 @@
    "prompt": "La densité a pour unité et dimension :",
    "options": [
     "sans unité, sans dimension",
-    "kg/m3, ML−3",
-    "sans unité, ML−3"
+    "kg/m³, ML⁻³",
+    "sans unité, ML⁻³"
    ],
    "answer": "sans unité, sans dimension",
    "generated": true,
@@ -329,12 +329,12 @@
    "format": "mcq",
    "prompt": "La formule dimensionnelle de l'accélération est :",
    "options": [
-    "LT−2",
-    "LT−1",
-    "L−1T−2",
-    "L−2T−2"
+    "LT⁻²",
+    "LT⁻¹",
+    "L⁻¹T⁻²",
+    "L⁻²T⁻²"
    ],
-   "answer": "LT−2",
+   "answer": "LT⁻²",
    "generated": true,
    "sourcePage": 22,
    "source": "printed"
@@ -373,13 +373,13 @@
    "id": "g|sec-2|physics|fr|0#29",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "mcq",
-   "prompt": "Sachant que le travail = 1⁄2mv2, la formule de dimension du travail est :",
+   "prompt": "Sachant que le travail = ½mv², la formule de dimension du travail est :",
    "options": [
-    "ML2T−2",
-    "MLT−2",
-    "MLT−1"
+    "ML²T⁻²",
+    "MLT⁻²",
+    "MLT⁻¹"
    ],
-   "answer": "ML2T−2",
+   "answer": "ML²T⁻²",
    "generated": true,
    "sourcePage": 22,
    "source": "printed"
@@ -390,11 +390,11 @@
    "format": "mcq",
    "prompt": "Les formules de dimension de la force, du travail et de la pression sont respectivement :",
    "options": [
-    "MLT−2 ; ML2T−2 ; ML−1T−2",
-    "MLT−1 ; ML2T−2 ; MLT−2",
-    "MLT−2 ; ML2T−1 ; ML−2T−2"
+    "MLT⁻² ; ML²T⁻² ; ML⁻¹T⁻²",
+    "MLT⁻¹ ; ML²T⁻² ; MLT⁻²",
+    "MLT⁻² ; ML²T⁻¹ ; ML⁻²T⁻²"
    ],
-   "answer": "MLT−2 ; ML2T−2 ; ML−1T−2",
+   "answer": "MLT⁻² ; ML²T⁻² ; ML⁻¹T⁻²",
    "generated": true,
    "sourcePage": 22,
    "source": "printed"
@@ -404,7 +404,7 @@
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "blank",
    "prompt": "La masse d'un éléphant égale à 5000 kg s'écrit en notation scientifique ______ kg.",
-   "answer": "5 × 103",
+   "answer": "5 × 10³",
    "generated": true,
    "sourcePage": 23,
    "source": "printed"
@@ -414,7 +414,7 @@
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "blank",
    "prompt": "La vitesse de la lumière dans le vide, 300 000 000 m/s, s'écrit ______ m/s.",
-   "answer": "3 × 108",
+   "answer": "3 × 10⁸",
    "generated": true,
    "sourcePage": 23,
    "source": "printed"
@@ -424,7 +424,7 @@
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "blank",
    "prompt": "Le rayon de la Terre, 6 000 000 m, s'écrit ______ m.",
-   "answer": "6 × 106",
+   "answer": "6 × 10⁶",
    "generated": true,
    "sourcePage": 23,
    "source": "printed"
@@ -434,7 +434,7 @@
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "blank",
    "prompt": "Le rayon de l'atome d'hydrogène, 0,00000000005 m, s'écrit ______ m.",
-   "answer": "5 × 10−11",
+   "answer": "5 × 10⁻¹¹",
    "generated": true,
    "sourcePage": 23,
    "source": "printed"
@@ -444,7 +444,7 @@
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "blank",
    "prompt": "1 mg = ______ kg.",
-   "answer": "1 × 10−6",
+   "answer": "1 × 10⁻⁶",
    "generated": true,
    "sourcePage": 23,
    "source": "printed"
@@ -453,8 +453,8 @@
    "id": "g|sec-2|physics|fr|0#36",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "blank",
-   "prompt": "3 × 10−9 s = ______ ms.",
-   "answer": "3 × 10−6",
+   "prompt": "3 × 10⁻⁹ s = ______ ms.",
+   "answer": "3 × 10⁻⁶",
    "generated": true,
    "sourcePage": 23,
    "source": "printed"
@@ -464,7 +464,7 @@
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "blank",
    "prompt": "88 km = ______ m.",
-   "answer": "8,8 × 104",
+   "answer": "8,8 × 10⁴",
    "generated": true,
    "sourcePage": 23,
    "source": "printed"
@@ -474,7 +474,7 @@
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "blank",
    "prompt": "Le diamètre d'un cheveu humain, 0,05 mm, vaut ______ m.",
-   "answer": "5 × 10−5",
+   "answer": "5 × 10⁻⁵",
    "generated": true,
    "sourcePage": 24,
    "source": "printed"
@@ -483,13 +483,13 @@
    "id": "g|sec-2|physics|fr|0#39",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "mcq",
-   "prompt": "Le rayon de Saturne est 5,85 × 107 m et sa masse 5,68 × 1026 kg. La densité de la matière de la planète est :",
+   "prompt": "Le rayon de Saturne est 5,85 × 10⁷ m et sa masse 5,68 × 10²⁶ kg. La densité de la matière de la planète est :",
    "options": [
-    "0,677 g/cm3",
-    "6,77 g/cm3",
-    "0,0677 g/cm3"
+    "0,677 g/cm³",
+    "6,77 g/cm³",
+    "0,0677 g/cm³"
    ],
-   "answer": "0,677 g/cm3",
+   "answer": "0,677 g/cm³",
    "generated": true,
    "sourcePage": 24,
    "source": "printed"
@@ -498,13 +498,13 @@
    "id": "g|sec-2|physics|fr|0#40",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "mcq",
-   "prompt": "La surface de la planète Saturne (rayon 5,85 × 107 m) est :",
+   "prompt": "La surface de la planète Saturne (rayon 5,85 × 10⁷ m) est :",
    "options": [
-    "4,3 × 1016 m2",
-    "4,3 × 1014 m2",
-    "1,07 × 1016 m2"
+    "4,3 × 10¹⁶ m²",
+    "4,3 × 10¹⁴ m²",
+    "1,07 × 10¹⁶ m²"
    ],
-   "answer": "4,3 × 1016 m2",
+   "answer": "4,3 × 10¹⁶ m²",
    "generated": true,
    "sourcePage": 24,
    "source": "printed"
@@ -584,7 +584,7 @@
    "id": "g|sec-2|physics|fr|1#6",
    "lessonId": "g|sec-2|physics|fr|1",
    "format": "blank",
-   "prompt": "Si la vitesse passe de 10 m/s à 20 m/s en 5 s, l'accélération a = ______ m/s2.",
+   "prompt": "Si la vitesse passe de 10 m/s à 20 m/s en 5 s, l'accélération a = ______ m/s².",
    "options": [
     ""
    ],
@@ -597,7 +597,7 @@
    "id": "g|sec-2|physics|fr|1#7",
    "lessonId": "g|sec-2|physics|fr|1",
    "format": "blank",
-   "prompt": "Si a = 5 m/s2 pendant 3 s à partir du repos, la vitesse v = ______ m/s.",
+   "prompt": "Si a = 5 m/s² pendant 3 s à partir du repos, la vitesse v = ______ m/s.",
    "options": [
     ""
    ],
@@ -628,7 +628,7 @@
    "prompt": "La vitesse s'exprime en :",
    "options": [
     "m/s",
-    "m/s2",
+    "m/s²",
     "N"
    ],
    "answer": "m/s",
@@ -677,11 +677,11 @@
    "format": "mcq",
    "prompt": "L'accélération s'exprime en :",
    "options": [
-    "m/s2",
+    "m/s²",
     "m/s",
     "m"
    ],
-   "answer": "m/s2",
+   "answer": "m/s²",
    "generated": true,
    "sourcePage": 26,
    "source": "authored"
@@ -690,7 +690,7 @@
    "id": "g|sec-2|physics|fr|1#14",
    "lessonId": "g|sec-2|physics|fr|1",
    "format": "blank",
-   "prompt": "Si la vitesse passe de 5 m/s à 15 m/s en 2 s, a = ______ m/s2.",
+   "prompt": "Si la vitesse passe de 5 m/s à 15 m/s en 2 s, a = ______ m/s².",
    "answer": "5",
    "generated": true,
    "sourcePage": 26,
@@ -743,12 +743,12 @@
    "format": "mcq",
    "prompt": "L'équation dimensionnelle de l'accélération est :",
    "options": [
-    "LT−2",
-    "LT−1",
-    "L−1T−2",
-    "L−2T−2"
+    "LT⁻²",
+    "LT⁻¹",
+    "L⁻¹T⁻²",
+    "L⁻²T⁻²"
    ],
-   "answer": "LT−2",
+   "answer": "LT⁻²",
    "generated": true,
    "sourcePage": 35,
    "source": "printed"
@@ -928,7 +928,7 @@
    "id": "g|sec-2|physics|fr|2#6",
    "lessonId": "g|sec-2|physics|fr|2",
    "format": "blank",
-   "prompt": "Si m = 2 kg et a = 3 m/s2, la force F = ______ N.",
+   "prompt": "Si m = 2 kg et a = 3 m/s², la force F = ______ N.",
    "options": [
     ""
    ],
@@ -999,7 +999,7 @@
    "id": "g|sec-2|physics|fr|2#11",
    "lessonId": "g|sec-2|physics|fr|2",
    "format": "blank",
-   "prompt": "Si m = 5 kg et a = 2 m/s2, F = ______ N.",
+   "prompt": "Si m = 5 kg et a = 2 m/s², F = ______ N.",
    "answer": "10",
    "generated": true,
    "sourcePage": 45,
@@ -1049,7 +1049,7 @@
    "id": "g|sec-2|physics|fr|2#15",
    "lessonId": "g|sec-2|physics|fr|2",
    "format": "blank",
-   "prompt": "Si F = 20 N et m = 4 kg, a = ______ m/s2.",
+   "prompt": "Si F = 20 N et m = 4 kg, a = ______ m/s².",
    "answer": "5",
    "generated": true,
    "sourcePage": 45,
@@ -1161,7 +1161,7 @@
    "id": "g|sec-2|physics|fr|3#2",
    "lessonId": "g|sec-2|physics|fr|3",
    "format": "blank",
-   "prompt": "Si Q = 0,002 m3/s et A = 1 cm2 = 10−4 m2, la vitesse v = ______ m/s.",
+   "prompt": "Si Q = 0,002 m³/s et A = 1 cm² = 10⁻⁴ m², la vitesse v = ______ m/s.",
    "options": [
     ""
    ],
@@ -1189,7 +1189,7 @@
    "id": "g|sec-2|physics|fr|3#4",
    "lessonId": "g|sec-2|physics|fr|3",
    "format": "blank",
-   "prompt": "L'aire d'une conduite en A est 10 cm2 avec v = 12 m/s ; en B l'aire est 2 cm2, la vitesse en B = ______ m/s.",
+   "prompt": "L'aire d'une conduite en A est 10 cm² avec v = 12 m/s ; en B l'aire est 2 cm², la vitesse en B = ______ m/s.",
    "options": [
     ""
    ],
@@ -1219,11 +1219,11 @@
    "format": "mcq",
    "prompt": "L'unité du débit volumique est :",
    "options": [
-    "m3/s",
+    "m³/s",
     "m/s",
-    "m2"
+    "m²"
    ],
-   "answer": "m3/s",
+   "answer": "m³/s",
    "generated": true,
    "sourcePage": 48,
    "source": "authored"
@@ -1232,11 +1232,11 @@
    "id": "g|sec-2|physics|fr|3#7",
    "lessonId": "g|sec-2|physics|fr|3",
    "format": "blank",
-   "prompt": "Si A = 4 × 10−4 m2 et v = 2 m/s, le débit Q = ______ m3/s.",
+   "prompt": "Si A = 4 × 10⁻⁴ m² et v = 2 m/s, le débit Q = ______ m³/s.",
    "options": [
     ""
    ],
-   "answer": "8 × 10−4",
+   "answer": "8 × 10⁻⁴",
    "generated": true,
    "sourcePage": 48,
    "source": "authored"
@@ -1258,7 +1258,7 @@
    "id": "g|sec-2|physics|fr|3#9",
    "lessonId": "g|sec-2|physics|fr|3",
    "format": "blank",
-   "prompt": "La masse volumique de l'eau est ______ kg/m3.",
+   "prompt": "La masse volumique de l'eau est ______ kg/m³.",
    "answer": "1000",
    "generated": true,
    "sourcePage": 48,
@@ -1270,11 +1270,11 @@
    "format": "mcq",
    "prompt": "Le débit volumique s'exprime en :",
    "options": [
-    "m3/s",
+    "m³/s",
     "m/s",
-    "m2"
+    "m²"
    ],
-   "answer": "m3/s",
+   "answer": "m³/s",
    "generated": true,
    "sourcePage": 48,
    "source": "authored"
@@ -1283,7 +1283,7 @@
    "id": "g|sec-2|physics|fr|3#11",
    "lessonId": "g|sec-2|physics|fr|3",
    "format": "blank",
-   "prompt": "Si A = 2 cm2 et v = 10 m/s, Q = ______ cm3/s.",
+   "prompt": "Si A = 2 cm² et v = 10 m/s, Q = ______ cm³/s.",
    "answer": "20",
    "generated": true,
    "sourcePage": 48,
@@ -1308,7 +1308,7 @@
    "id": "g|sec-2|physics|fr|3#13",
    "lessonId": "g|sec-2|physics|fr|3",
    "format": "blank",
-   "prompt": "Si A1 = 4 cm2, v1 = 3 m/s et A2 = 2 cm2, alors v2 = ______ m/s.",
+   "prompt": "Si A1 = 4 cm², v1 = 3 m/s et A2 = 2 cm², alors v2 = ______ m/s.",
    "answer": "6",
    "generated": true,
    "sourcePage": 61,
@@ -1358,7 +1358,7 @@
    "id": "g|sec-2|physics|fr|3#17",
    "lessonId": "g|sec-2|physics|fr|3",
    "format": "blank",
-   "prompt": "Si Q = 0,01 m3/s et A = 0,002 m2, v = ______ m/s.",
+   "prompt": "Si Q = 0,01 m³/s et A = 0,002 m², v = ______ m/s.",
    "answer": "5",
    "generated": true,
    "sourcePage": 48,
@@ -1438,7 +1438,7 @@
    "id": "g|sec-2|physics|fr|3#25",
    "lessonId": "g|sec-2|physics|fr|3",
    "format": "mcq",
-   "prompt": "De l'eau s'écoule dans un tube horizontal avec un débit constant de 0,002 m3/s. La vitesse de l'eau si l'aire de la section est 1 cm2 est :",
+   "prompt": "De l'eau s'écoule dans un tube horizontal avec un débit constant de 0,002 m³/s. La vitesse de l'eau si l'aire de la section est 1 cm² est :",
    "options": [
     "20 m/s",
     "2 m/s",
@@ -1483,7 +1483,7 @@
    "id": "g|sec-2|physics|fr|3#28",
    "lessonId": "g|sec-2|physics|fr|3",
    "format": "mcq",
-   "prompt": "L'aire d'une conduite d'eau au point A est 10 cm2 et au point B est 2 cm2. Si la vitesse en A est 12 m/s, la vitesse en B est :",
+   "prompt": "L'aire d'une conduite d'eau au point A est 10 cm² et au point B est 2 cm². Si la vitesse en A est 12 m/s, la vitesse en B est :",
    "options": [
     "60 m/s",
     "3,4 m/s",
@@ -1541,7 +1541,7 @@
    "id": "g|sec-2|physics|fr|4#4",
    "lessonId": "g|sec-2|physics|fr|4",
    "format": "blank",
-   "prompt": "Si ρ = 1000 kg/m3, g = 10 m/s2 et h = 2 m, alors ρgh = ______ Pa.",
+   "prompt": "Si ρ = 1000 kg/m³, g = 10 m/s² et h = 2 m, alors ρgh = ______ Pa.",
    "options": [
     ""
    ],
@@ -1599,11 +1599,11 @@
    "format": "mcq",
    "prompt": "1 Pa égale :",
    "options": [
-    "1 N/m2",
+    "1 N/m²",
     "1 N/m",
     "1 J/s"
    ],
-   "answer": "1 N/m2",
+   "answer": "1 N/m²",
    "generated": true,
    "sourcePage": 62,
    "source": "authored"
@@ -1652,7 +1652,7 @@
    "id": "g|sec-2|physics|fr|4#12",
    "lessonId": "g|sec-2|physics|fr|4",
    "format": "blank",
-   "prompt": "Si F = 100 N et A = 2 m2, P = ______ Pa.",
+   "prompt": "Si F = 100 N et A = 2 m², P = ______ Pa.",
    "answer": "50",
    "generated": true,
    "sourcePage": 62,
@@ -1677,7 +1677,7 @@
    "id": "g|sec-2|physics|fr|4#14",
    "lessonId": "g|sec-2|physics|fr|4",
    "format": "blank",
-   "prompt": "Si ρ = 800 kg/m3, g = 10 m/s2 et h = 3 m, ρgh = ______ Pa.",
+   "prompt": "Si ρ = 800 kg/m³, g = 10 m/s² et h = 3 m, ρgh = ______ Pa.",
    "answer": "24000",
    "generated": true,
    "sourcePage": 62,
@@ -1836,13 +1836,13 @@
    "id": "g|sec-2|physics|fr|4#27",
    "lessonId": "g|sec-2|physics|fr|4",
    "format": "mcq",
-   "prompt": "La pression exercée sur la base d'un récipient cylindrique rempli d'huile est 1,5 × 104 N/m2. La force agissant sur la base si le diamètre est 8 m est :",
+   "prompt": "La pression exercée sur la base d'un récipient cylindrique rempli d'huile est 1,5 × 10⁴ N/m². La force agissant sur la base si le diamètre est 8 m est :",
    "options": [
-    "7,54 × 105 N",
-    "1,2 × 105 N",
-    "1,88 × 106 N"
+    "7,54 × 10⁵ N",
+    "1,2 × 10⁵ N",
+    "1,88 × 10⁶ N"
    ],
-   "answer": "7,54 × 105 N",
+   "answer": "7,54 × 10⁵ N",
    "generated": true,
    "sourcePage": 79,
    "source": "printed"
@@ -1851,7 +1851,7 @@
    "id": "g|sec-2|physics|fr|4#28",
    "lessonId": "g|sec-2|physics|fr|4",
    "format": "mcq",
-   "prompt": "Pour un pneu de voiture, la différence de pression est 3,039 × 105 N/m2 et la pression atmosphérique 1,013 × 105 N/m2. La pression à l'intérieur du pneu est :",
+   "prompt": "Pour un pneu de voiture, la différence de pression est 3,039 × 10⁵ N/m² et la pression atmosphérique 1,013 × 10⁵ N/m². La pression à l'intérieur du pneu est :",
    "options": [
     "4 atm",
     "3 atm",
@@ -1866,13 +1866,13 @@
    "id": "g|sec-2|physics|fr|4#29",
    "lessonId": "g|sec-2|physics|fr|4",
    "format": "mcq",
-   "prompt": "Un aquarium a une base de surface 1000 cm2 et contient de l'eau d'un poids de 4000 N. La pression de l'eau au fond est :",
+   "prompt": "Un aquarium a une base de surface 1000 cm² et contient de l'eau d'un poids de 4000 N. La pression de l'eau au fond est :",
    "options": [
-    "4 × 104 N/m2",
-    "4 × 103 N/m2",
-    "4 × 105 N/m2"
+    "4 × 10⁴ N/m²",
+    "4 × 10³ N/m²",
+    "4 × 10⁵ N/m²"
    ],
-   "answer": "4 × 104 N/m2",
+   "answer": "4 × 10⁴ N/m²",
    "generated": true,
    "sourcePage": 79,
    "source": "printed"
@@ -1911,7 +1911,7 @@
    "id": "g|sec-2|physics|fr|4#32",
    "lessonId": "g|sec-2|physics|fr|4",
    "format": "mcq",
-   "prompt": "Si la pression atmosphérique à la surface d'un lac est 1 atm et la pression à son fond 3 atm (ρ = 1000 kg/m3, g = 9,8 m/s2), la profondeur du lac est :",
+   "prompt": "Si la pression atmosphérique à la surface d'un lac est 1 atm et la pression à son fond 3 atm (ρ = 1000 kg/m³, g = 9,8 m/s²), la profondeur du lac est :",
    "options": [
     "20,673 m",
     "10,336 m",
@@ -1928,11 +1928,11 @@
    "format": "mcq",
    "prompt": "Un baromètre à mercure indique 76 cm Hg au rez-de-chaussée et 74,15 cm Hg à l'étage supérieur d'un immeuble de 200 m. La masse volumique moyenne de l'air est :",
    "options": [
-    "1,258 kg/m3",
-    "0,629 kg/m3",
-    "13,58 kg/m3"
+    "1,258 kg/m³",
+    "0,629 kg/m³",
+    "13,58 kg/m³"
    ],
-   "answer": "1,258 kg/m3",
+   "answer": "1,258 kg/m³",
    "generated": true,
    "sourcePage": 79,
    "source": "printed"
@@ -2334,13 +2334,13 @@
    "id": "g|sec-2|physics|fr|5#31",
    "lessonId": "g|sec-2|physics|fr|5",
    "format": "mcq",
-   "prompt": "Une quantité d'oxygène occupe 760 cm3 sous une pression de 84 cm Hg à 91 °C. Son volume aux conditions normales (0 °C, 76 cm Hg) est :",
+   "prompt": "Une quantité d'oxygène occupe 760 cm³ sous une pression de 84 cm Hg à 91 °C. Son volume aux conditions normales (0 °C, 76 cm Hg) est :",
    "options": [
-    "630 cm3",
-    "760 cm3",
-    "900 cm3"
+    "630 cm³",
+    "760 cm³",
+    "900 cm³"
    ],
-   "answer": "630 cm3",
+   "answer": "630 cm³",
    "generated": true,
    "sourcePage": 99,
    "source": "printed"
