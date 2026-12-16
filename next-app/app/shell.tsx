@@ -27,10 +27,15 @@ const NAV: NavItem[] = [
   { href: '/delete_students', label: 'حذف الطلاب', allow: ['superadmin'] }
 ];
 
+/** شاشات قبل الدخول: مفيش هيدر ولا ناف — الزائر مالوش مسارات يتنقل بينها. */
+const BARE = ['/', '/register', '/activation_page'];
+
 export function Shell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const { role } = useSession();
   const items = NAV.filter(item => item.allow.includes(role));
+
+  if (BARE.includes(pathname)) return <main className="min-h-screen">{children}</main>;
 
   return (
     <div className="min-h-screen bg-white">
