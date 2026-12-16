@@ -58,11 +58,11 @@
    "format": "mcq",
    "prompt": "Dans l'exemple de la leçon sur les notes de dix élèves en histoire et en géographie, le coefficient de corrélation de Pearson est approximativement :",
    "options": [
-    "0,8606",
-    "-0,8606",
+    "plus 0,8606",
+    "moins 0,8606",
     "0,0861"
    ],
-   "answer": "0,8606",
+   "answer": "plus 0,8606",
    "generated": true,
    "sourcePage": 7,
    "source": "authored"
@@ -468,11 +468,11 @@
    "format": "mcq",
    "prompt": "P(A') la probabilité que l'événement A ne se produise pas est égale à :",
    "options": [
-    "1 - P(A)",
-    "P(A) - 1",
-    "P(A) + 1"
+    "1 - P(A) (un moins la probabilité)",
+    "P(A) - 1 (probabilité moins un)",
+    "P(A) + 1 (probabilité plus un)"
    ],
-   "answer": "1 - P(A)",
+   "answer": "1 - P(A) (un moins la probabilité)",
    "generated": true,
    "sourcePage": 68,
    "source": "authored"
@@ -483,11 +483,11 @@
    "format": "mcq",
    "prompt": "La probabilité conditionnelle P(A|B) est égale à :",
    "options": [
-    "P(A ∩ B) ÷ P(B)",
-    "P(A) × P(B)",
-    "P(A) ÷ P(B)"
+    "P(A ∩ B) / P(B) (intersection sur B)",
+    "P(A) x P(B) (produit des probabilités)",
+    "P(A) / P(B) (A sur B)"
    ],
-   "answer": "P(A ∩ B) ÷ P(B)",
+   "answer": "P(A ∩ B) / P(B) (intersection sur B)",
    "generated": true,
    "sourcePage": 69,
    "source": "authored"
@@ -498,11 +498,11 @@
    "format": "mcq",
    "prompt": "Deux événements A et B sont indépendants si et seulement si :",
    "options": [
-    "P(A ∩ B) = P(A) × P(B)",
-    "P(A ∩ B) = P(A) + P(B)",
+    "P(A ∩ B) = P(A) x P(B) (produit)",
+    "P(A ∩ B) = P(A) + P(B) (somme)",
     "P(A ∩ B) = zéro"
    ],
-   "answer": "P(A ∩ B) = P(A) × P(B)",
+   "answer": "P(A ∩ B) = P(A) x P(B) (produit)",
    "generated": true,
    "sourcePage": 77,
    "source": "authored"
@@ -851,6 +851,16 @@
    "id": "g|sec-3|statistics|fr|13#3",
    "lessonId": "g|sec-3|statistics|fr|13",
    "format": "blank",
+   "prompt": "Dans le même exemple, la valeur centrée réduite N pour M = 51 est égale à moins ______ .",
+   "answer": "2,5",
+   "generated": true,
+   "sourcePage": 132,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|statistics|fr|13#4",
+   "lessonId": "g|sec-3|statistics|fr|13",
+   "format": "blank",
    "prompt": "Dans le même exemple, la valeur centrée réduite N pour M = 51 est égale à ______ .",
    "answer": "-2,5",
    "generated": true,
@@ -1081,7 +1091,7 @@
   {
    "lessonId": "g|sec-3|statistics|fr|13",
    "title": "5 - 2 Applications sur la distribution normale",
-   "count": 3
+   "count": 4
   },
   {
    "lessonId": "g|sec-3|statistics|fr|14",
@@ -1177,9 +1187,9 @@
   {
    "lessonId": "g|sec-3|statistics|fr|14",
    "title": "5 - 3 Estimation statistiques et les intervalles de confiance",
-   "printedPage": 142,
-   "pageTo": 146
+   "printedPage": 138,
+   "pageTo": 138
   }
  ],
- "sourceNoteEn": "Text layer, offset +4. French edition of the same statistics book; French decimal commas as the book writes them.  La leçon 14 (\"5-3 Estimation statistiques et les intervalles de confiance\") était vide ; elle contient maintenant 10 questions auto-corrigées rédigées à partir du texte de la leçon (paramètre, estimation ponctuelle, estimation par intervalle, valeur critique du niveau de confiance 95 %, relation de l'erreur d'estimation, exemple résolu avec v 12,5, n 49 et x 76,5 donnant E 3,5 et l'intervalle ]73 ; 80[, et l'interprétation de l'intervalle de confiance). Le manifeste plaçait cette leçon à la page 138, à l'intérieur de l'unité précédente ; elle commence en réalité à la page PDF 142 (ouverture de l'unité 5), donc sa plage a été corrigée à 142-146 dans ce fichier, selon la même convention de numérotation que le reste du banc."
+ "sourceNoteEn": "Text layer, offset +4. French edition of the same statistics book; French decimal commas as the book writes them."
 }

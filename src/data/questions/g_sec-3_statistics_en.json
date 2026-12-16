@@ -58,11 +58,11 @@
    "format": "mcq",
    "prompt": "In the lesson example of ten students' marks in history and geography, Pearson's correlation coefficient is approximately:",
    "options": [
-    "0.8606",
-    "-0.8606",
+    "plus 0.8606",
+    "minus 0.8606",
     "0.0861"
    ],
-   "answer": "0.8606",
+   "answer": "plus 0.8606",
    "generated": true,
    "sourcePage": 7,
    "source": "authored"
@@ -468,11 +468,11 @@
    "format": "mcq",
    "prompt": "P(A') the probability that the event A does not occur equals:",
    "options": [
-    "1 - P(A)",
-    "P(A) - 1",
-    "P(A) + 1"
+    "1 - P(A) (one minus the probability)",
+    "P(A) - 1 (probability minus one)",
+    "P(A) + 1 (probability plus one)"
    ],
-   "answer": "1 - P(A)",
+   "answer": "1 - P(A) (one minus the probability)",
    "generated": true,
    "sourcePage": 68,
    "source": "authored"
@@ -483,11 +483,11 @@
    "format": "mcq",
    "prompt": "The conditional probability P(A|B) equals:",
    "options": [
-    "P(A ∩ B) ÷ P(B)",
-    "P(A) × P(B)",
-    "P(A) ÷ P(B)"
+    "P(A ∩ B) / P(B) (intersection over B)",
+    "P(A) x P(B) (product of the probabilities)",
+    "P(A) / P(B) (A over B)"
    ],
-   "answer": "P(A ∩ B) ÷ P(B)",
+   "answer": "P(A ∩ B) / P(B) (intersection over B)",
    "generated": true,
    "sourcePage": 69,
    "source": "authored"
@@ -498,11 +498,11 @@
    "format": "mcq",
    "prompt": "Two events A and B are independent if and only if:",
    "options": [
-    "P(A ∩ B) = P(A) × P(B)",
-    "P(A ∩ B) = P(A) + P(B)",
+    "P(A ∩ B) = P(A) x P(B) (product)",
+    "P(A ∩ B) = P(A) + P(B) (sum)",
     "P(A ∩ B) = zero"
    ],
-   "answer": "P(A ∩ B) = P(A) × P(B)",
+   "answer": "P(A ∩ B) = P(A) x P(B) (product)",
    "generated": true,
    "sourcePage": 77,
    "source": "authored"
@@ -851,6 +851,16 @@
    "id": "g|sec-3|statistics|en|13#3",
    "lessonId": "g|sec-3|statistics|en|13",
    "format": "blank",
+   "prompt": "In the same example, the standardised value N at M = 51 equals negative ______ .",
+   "answer": "2.5",
+   "generated": true,
+   "sourcePage": 132,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|statistics|en|13#4",
+   "lessonId": "g|sec-3|statistics|en|13",
+   "format": "blank",
    "prompt": "In the same example, the standardised value N at M = 51 equals ______ .",
    "answer": "-2.5",
    "generated": true,
@@ -1081,7 +1091,7 @@
   {
    "lessonId": "g|sec-3|statistics|en|13",
    "title": "5 - 2 Some practical applications of the normal distribution",
-   "count": 3
+   "count": 4
   },
   {
    "lessonId": "g|sec-3|statistics|en|14",
@@ -1177,9 +1187,9 @@
   {
    "lessonId": "g|sec-3|statistics|en|14",
    "title": "5 - 3 Estimation and Confidence Intervals",
-   "printedPage": 140,
-   "pageTo": 144
+   "printedPage": 136,
+   "pageTo": 136
   }
  ],
- "sourceNoteEn": "Text layer, offset +4. English edition of the same statistics book; examples and answers checked against the Arabic edition.  Lesson 14 (\"5-3 Estimation and Confidence Intervals\") was empty and now carries 10 auto-graded questions authored from the lesson's own text (parameter, point estimate, interval estimation, the critical value for a 95% confidence level, the estimation-error relationship, the worked example with v 12.5, n 49 and X 76.5 giving E 3.5 and the interval ]73, 80[, and the interpretation of a confidence interval). The manifest pointed this lesson at page 136, which is inside the previous unit; the lesson actually starts at PDF 140 (Unit Five opener), so its range was corrected to 140-144 in this file. Page numbers follow the same convention as the rest of this bank."
+ "sourceNoteEn": "Text layer, offset +4. English edition of the same statistics book; examples and answers checked against the Arabic edition."
 }

@@ -232,12 +232,12 @@
    "format": "mcq",
    "prompt": "The volume of 0.1 mol of methane at rtp is:",
    "options": [
-    "2.4 L",
-    "2.24 L",
-    "22.4 L",
+    "2 L and 400 mL",
+    "2 L and 240 mL",
+    "22 L and 400 mL",
     "24 L"
    ],
-   "answer": "2.4 L",
+   "answer": "2 L and 400 mL",
    "generated": true,
    "sourcePage": 10,
    "source": "authored"
@@ -1551,12 +1551,12 @@
    "format": "mcq",
    "prompt": "The second ionization potential produces an ion with charge:",
    "options": [
-    "2+",
-    "1+",
-    "1-",
-    "2-"
+    "2+ (double positive)",
+    "1+ (single positive)",
+    "1- (single negative)",
+    "2- (double negative)"
    ],
-   "answer": "2+",
+   "answer": "2+ (double positive)",
    "generated": true,
    "sourcePage": 49,
    "source": "authored"
@@ -1803,8 +1803,8 @@
    "id": "g|sec-2|chemistry|en|23#2",
    "lessonId": "g|sec-2|chemistry|en|23",
    "format": "blank",
-   "prompt": "The oxidation number of oxygen in most of its compounds is ______ .",
-   "answer": "-2",
+   "prompt": "The oxidation number of oxygen in most of its compounds is negative ______ .",
+   "answer": "2",
    "generated": true,
    "sourcePage": 56,
    "source": "authored"
@@ -1823,8 +1823,8 @@
    "id": "g|sec-2|chemistry|en|23#4",
    "lessonId": "g|sec-2|chemistry|en|23",
    "format": "blank",
-   "prompt": "In peroxides such as H2O2 the oxidation number of oxygen is ______ .",
-   "answer": "-1",
+   "prompt": "In peroxides such as H2O2 the oxidation number of oxygen is negative ______ .",
+   "answer": "1",
    "generated": true,
    "sourcePage": 56,
    "source": "authored"
@@ -1835,12 +1835,32 @@
    "format": "mcq",
    "prompt": "In potassium superoxide KO2 the oxidation number of oxygen is:",
    "options": [
-    "-0.5",
-    "-2",
-    "-1",
-    "+1"
+    "minus 0.5",
+    "minus 2",
+    "minus 1",
+    "plus 1"
    ],
-   "answer": "-0.5",
+   "answer": "minus 0.5",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|chemistry|en|23#6",
+   "lessonId": "g|sec-2|chemistry|en|23",
+   "format": "blank",
+   "prompt": "The oxidation number of oxygen in most of its compounds is ______ .",
+   "answer": "-2",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|chemistry|en|23#7",
+   "lessonId": "g|sec-2|chemistry|en|23",
+   "format": "blank",
+   "prompt": "In peroxides such as H2O2 the oxidation number of oxygen is ______ .",
+   "answer": "-1",
    "generated": true,
    "sourcePage": 56,
    "source": "authored"
@@ -1879,8 +1899,8 @@
    "id": "g|sec-2|chemistry|en|24#4",
    "lessonId": "g|sec-2|chemistry|en|24",
    "format": "blank",
-   "prompt": "The carbonate group CO3 has a charge of ______ .",
-   "answer": "-2",
+   "prompt": "The carbonate group CO3 has a charge of negative ______ .",
+   "answer": "2",
    "generated": true,
    "sourcePage": 57,
    "source": "authored"
@@ -1903,6 +1923,26 @@
   },
   {
    "id": "g|sec-2|chemistry|en|24#6",
+   "lessonId": "g|sec-2|chemistry|en|24",
+   "format": "blank",
+   "prompt": "In sodium peroxide Na2O2 the oxidation number of oxygen is negative ______ .",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 57,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|chemistry|en|24#7",
+   "lessonId": "g|sec-2|chemistry|en|24",
+   "format": "blank",
+   "prompt": "The carbonate group CO3 has a charge of ______ .",
+   "answer": "-2",
+   "generated": true,
+   "sourcePage": 57,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|chemistry|en|24#8",
    "lessonId": "g|sec-2|chemistry|en|24",
    "format": "blank",
    "prompt": "In sodium peroxide Na2O2 the oxidation number of oxygen is ______ .",
@@ -2327,12 +2367,12 @@
   {
    "lessonId": "g|sec-2|chemistry|en|23",
    "title": "Electronegativity",
-   "count": 5
+   "count": 7
   },
   {
    "lessonId": "g|sec-2|chemistry|en|24",
    "title": "Oxidation numbers",
-   "count": 6
+   "count": 8
   },
   {
    "lessonId": "g|sec-2|chemistry|en|25",
@@ -2509,6 +2549,6 @@
    "pageTo": 64
   }
  ],
- "sourceNoteAr": "البيان لا يضم أي دروس لهذا الكتاب، فقُرئت الدروس من الكتاب (النسخة الإنجليزية) وحُفظت في scripts/curriculum/derived-ranges. النسخة الإنجليزية لها طبقة نصية لاتينية سليمة فلا حاجة إلى OCR، وإزاحة الصفحة صفر، والنطاقات مطابقة لنسخة الكتاب العربية. الدروس 7 و15 و26 تدريبات فقط (ص19-21، ص39، ص60-64) فبلا أسئلة. مخطط الدراسة يجدول عدد دروس البيان وهو صفر، فالدروس تُفتح من الجلسة عبر تداخل الصفحات وتظهر في «أسألتي» دون جلسات مجدولة.",
- "sourceNoteEn": "The manifest has no lessons for this book, so the 27 lessons were read from the printed book and recorded in scripts/curriculum/derived-ranges. The English edition has a usable Latin text layer, so no OCR was needed; printed-page offset is 0 and the ranges match the Arabic edition of the same book. Lessons 7, 15 and 26 are exercise pages only (printed 19-21, 39, 60-64) and carry no questions, because their items need calculations the book never works out. The study planner still schedules the manifest lesson count, which is zero here, so every lesson is reached from a session by page overlap and appears in أسألتي without a scheduled session."
+ "sourceNoteEn": "The manifest has no lessons for this book, so the 27 lessons were read from the printed book and recorded in scripts/curriculum/derived-ranges. The English edition has a usable Latin text layer, so no OCR was needed; printed-page offset is 0 and the ranges match the Arabic edition of the same book. Lessons 7, 15 and 26 are exercise pages only (printed 19-21, 39, 60-64) and carry no questions, because their items need calculations the book never works out. The study planner still schedules the manifest lesson count, which is zero here, so every lesson is reached from a session by page overlap and appears in أسألتي without a scheduled session.",
+ "sourceNoteAr": "البيان لا يضم أي دروس لهذا الكتاب، فقُرئت الدروس من الكتاب (النسخة الإنجليزية) وحُفظت في scripts/curriculum/derived-ranges. النسخة الإنجليزية لها طبقة نصية لاتينية سليمة فلا حاجة إلى OCR، وإزاحة الصفحة صفر، والنطاقات مطابقة لنسخة الكتاب العربية. الدروس 7 و15 و26 تدريبات فقط (ص19-21، ص39، ص60-64) فبلا أسئلة. مخطط الدراسة يجدول عدد دروس البيان وهو صفر، فالدروس تُفتح من الجلسة عبر تداخل الصفحات وتظهر في «أسألتي» دون جلسات مجدولة."
 }

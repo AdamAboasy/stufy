@@ -1018,6 +1018,12 @@
    "book": "*",
    "issue": "authoritative-collision-audit",
    "note": "audit_portable.sh (بيستورد normalizeAnswer الحقيقي من src/lib/questions.ts) على الشجرة: 672 مشكلة في 56 بنك — 367 blank إجابته سالبة · 204 تصادم اختيارات · 101 خيار بيطلع فاضي. أكبر البنوك: sec-3 math-pure ar 78 · sec-1 math|ar 72 · sec-3 math-pure en 69 · fr 56. الرقم ده هو المرجع مش أرقام الوكلاء المحلية."
+  },
+  {
+   "book": "*",
+   "issue": "lessonsPresentInBookButEmpty",
+   "recordedAt": "2026-12-16",
+   "detail": "دروس موجودة في هيكل الكتاب لكن لسه من غير أسئلة، فمش مدرجة في lessons[] ومحتاجة تأليف: b|sec-2|math|ar 0,6,11,17 · b|sec-2|math|en 0,6,11,17 · b|sec-2|physics|ar 0,13,25,32,39,42,48 · b|sec-2|physics|en 0,7,14,17,23 · a|sec-1|tarikh-adab|any 4,7,8,9,10,11,12,13,14,15,16 (مدرجة في lessons[] بـ0 لأن البنك تحت الإنشاء)"
   }
  ],
  "partFiles": {
@@ -1532,7 +1538,8 @@
   "g|sec-3|psychology|ar",
   "g|sec-3|math-pure|fr",
   "b|sec-2|business-admin|fr",
-  "b|sec-2|second-spanish|any"
+  "b|sec-2|second-spanish|any",
+  "a|sec-1|tarikh-adab|any"
  ],
  "optionsCollapseAllowed": [
   "a|prep-2|arabic|any",

@@ -232,12 +232,12 @@
    "format": "mcq",
    "prompt": "Le volume de 0,1 mol de méthane aux conditions ambiantes est:",
    "options": [
-    "2,4 L",
-    "2,24 L",
-    "22,4 L",
+    "2 L et 400 mL",
+    "2 L et 240 mL",
+    "22 L et 400 mL",
     "24 L"
    ],
-   "answer": "2,4 L",
+   "answer": "2 L et 400 mL",
    "generated": true,
    "sourcePage": 10,
    "source": "authored"
@@ -1064,8 +1064,8 @@
    "id": "g|sec-2|chemistry|fr|12#4",
    "lessonId": "g|sec-2|chemistry|fr|12",
    "format": "blank",
-   "prompt": "La troisième modification est la théorie ondulatoire-______ de l'atome.",
-   "answer": "mécanique",
+   "prompt": "La troisième modification est la théorie ______ de l'atome.",
+   "answer": "ondulatoire-mécanique",
    "generated": true,
    "sourcePage": 29,
    "source": "authored"
@@ -1082,6 +1082,16 @@
     "n'a pas de charge"
    ],
    "answer": "a une nature particulaire et ondulatoire",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|chemistry|fr|12#6",
+   "lessonId": "g|sec-2|chemistry|fr|12",
+   "format": "blank",
+   "prompt": "La troisième modification est la théorie ondulatoire-______ de l'atome.",
+   "answer": "mécanique",
    "generated": true,
    "sourcePage": 29,
    "source": "authored"
@@ -1798,12 +1808,12 @@
    "format": "mcq",
    "prompt": "Le deuxième potentiel d'ionisation forme un ion de charge:",
    "options": [
-    "2+",
-    "1+",
-    "1-",
-    "2-"
+    "2+ (deux charges positives)",
+    "1+ (une charge positive)",
+    "1- (une charge negative)",
+    "2- (deux charges negatives)"
    ],
-   "answer": "2+",
+   "answer": "2+ (deux charges positives)",
    "generated": true,
    "sourcePage": 49,
    "source": "authored"
@@ -2010,8 +2020,8 @@
    "id": "g|sec-2|chemistry|fr|23#2",
    "lessonId": "g|sec-2|chemistry|fr|23",
    "format": "blank",
-   "prompt": "Le nombre d'oxydation de l'oxygène dans la plupart de ses composés est ______ .",
-   "answer": "-2",
+   "prompt": "Le nombre d'oxydation de l'oxygène dans la plupart de ses composés est égal à moins ______ .",
+   "answer": "2",
    "generated": true,
    "sourcePage": 56,
    "source": "authored"
@@ -2030,8 +2040,8 @@
    "id": "g|sec-2|chemistry|fr|23#4",
    "lessonId": "g|sec-2|chemistry|fr|23",
    "format": "blank",
-   "prompt": "Dans les peroxydes comme H2O2 le nombre d'oxydation de l'oxygène est ______ .",
-   "answer": "-1",
+   "prompt": "Dans les peroxydes comme H2O2 le nombre d'oxydation de l'oxygène est égal à moins ______ .",
+   "answer": "1",
    "generated": true,
    "sourcePage": 56,
    "source": "authored"
@@ -2042,12 +2052,32 @@
    "format": "mcq",
    "prompt": "Dans le superoxyde de potassium KO2 le nombre d'oxydation de l'oxygène est:",
    "options": [
-    "-0,5",
-    "-2",
-    "-1",
-    "+1"
+    "moins 0,5",
+    "moins 2",
+    "moins 1",
+    "plus 1"
    ],
-   "answer": "-0,5",
+   "answer": "moins 0,5",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|chemistry|fr|23#6",
+   "lessonId": "g|sec-2|chemistry|fr|23",
+   "format": "blank",
+   "prompt": "Le nombre d'oxydation de l'oxygène dans la plupart de ses composés est ______ .",
+   "answer": "-2",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|chemistry|fr|23#7",
+   "lessonId": "g|sec-2|chemistry|fr|23",
+   "format": "blank",
+   "prompt": "Dans les peroxydes comme H2O2 le nombre d'oxydation de l'oxygène est ______ .",
+   "answer": "-1",
    "generated": true,
    "sourcePage": 56,
    "source": "authored"
@@ -2056,8 +2086,8 @@
    "id": "g|sec-2|chemistry|fr|24#1",
    "lessonId": "g|sec-2|chemistry|fr|24",
    "format": "blank",
-   "prompt": "Le nombre d'oxydation du fluor est toujours ______ .",
-   "answer": "-1",
+   "prompt": "Le nombre d'oxydation du fluor est toujours égal à moins ______ .",
+   "answer": "1",
    "generated": true,
    "sourcePage": 57,
    "source": "authored"
@@ -2086,8 +2116,8 @@
    "id": "g|sec-2|chemistry|fr|24#4",
    "lessonId": "g|sec-2|chemistry|fr|24",
    "format": "blank",
-   "prompt": "Dans Na2O2 le nombre d'oxydation de l'oxygène est ______ .",
-   "answer": "-1",
+   "prompt": "Dans Na2O2 le nombre d'oxydation de l'oxygène est égal à moins ______ .",
+   "answer": "1",
    "generated": true,
    "sourcePage": 57,
    "source": "authored"
@@ -2098,12 +2128,32 @@
    "format": "mcq",
    "prompt": "Dans l'hydrure d'aluminium AlH3 le nombre d'oxydation de l'aluminium est:",
    "options": [
-    "+3",
-    "+1",
-    "-3",
-    "-1"
+    "plus 3",
+    "plus 1",
+    "moins 3",
+    "moins 1"
    ],
-   "answer": "+3",
+   "answer": "plus 3",
+   "generated": true,
+   "sourcePage": 57,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|chemistry|fr|24#6",
+   "lessonId": "g|sec-2|chemistry|fr|24",
+   "format": "blank",
+   "prompt": "Le nombre d'oxydation du fluor est toujours ______ .",
+   "answer": "-1",
+   "generated": true,
+   "sourcePage": 57,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|chemistry|fr|24#7",
+   "lessonId": "g|sec-2|chemistry|fr|24",
+   "format": "blank",
+   "prompt": "Dans Na2O2 le nombre d'oxydation de l'oxygène est ______ .",
+   "answer": "-1",
    "generated": true,
    "sourcePage": 57,
    "source": "authored"
@@ -2449,7 +2499,7 @@
   {
    "lessonId": "g|sec-2|chemistry|fr|12",
    "title": "Fondements de la théorie atomique moderne et nuage électronique",
-   "count": 5
+   "count": 6
   },
   {
    "lessonId": "g|sec-2|chemistry|fr|13",
@@ -2504,12 +2554,12 @@
   {
    "lessonId": "g|sec-2|chemistry|fr|23",
    "title": "Électronégativité",
-   "count": 5
+   "count": 7
   },
   {
    "lessonId": "g|sec-2|chemistry|fr|24",
    "title": "Nombres d'oxydation",
-   "count": 5
+   "count": 7
   },
   {
    "lessonId": "g|sec-2|chemistry|fr|25",
@@ -2686,6 +2736,6 @@
    "pageTo": 64
   }
  ],
- "sourceNoteAr": "البيان لا يضم أي دروس لهذا الكتاب، فقُرئت الدروس من الكتاب (النسخة الفرنسية) وحُفظت في scripts/curriculum/derived-ranges. النسخة الفرنسية لها طبقة نصية لاتينية سليمة فلا حاجة إلى OCR، وإزاحة الصفحة صفر، والنطاقات مطابقة لنسختي الكتاب العربية والإنجليزية. الدروس 7 و15 و26 تدريبات فقط فبلا أسئلة. مخطط الدراسة يجدول عدد دروس البيان وهو صفر، فالدروس تُفتح من الجلسة عبر تداخل الصفحات.",
- "sourceNoteEn": "The manifest has no lessons for this book, so the 27 lessons were read from the printed book and recorded in scripts/curriculum/derived-ranges. The French edition has a usable Latin text layer, so no OCR was needed; printed-page offset is 0 and the ranges match the Arabic and English editions of the same book. Lessons 7, 15 and 26 are exercise pages only (printed 19-21, 39, 60-64) and carry no questions. The study planner still schedules the manifest lesson count, which is zero here, so every lesson is reached from a session by page overlap."
+ "sourceNoteEn": "The manifest has no lessons for this book, so the 27 lessons were read from the printed book and recorded in scripts/curriculum/derived-ranges. The French edition has a usable Latin text layer, so no OCR was needed; printed-page offset is 0 and the ranges match the Arabic and English editions of the same book. Lessons 7, 15 and 26 are exercise pages only (printed 19-21, 39, 60-64) and carry no questions. The study planner still schedules the manifest lesson count, which is zero here, so every lesson is reached from a session by page overlap.",
+ "sourceNoteAr": "البيان لا يضم أي دروس لهذا الكتاب، فقُرئت الدروس من الكتاب (النسخة الفرنسية) وحُفظت في scripts/curriculum/derived-ranges. النسخة الفرنسية لها طبقة نصية لاتينية سليمة فلا حاجة إلى OCR، وإزاحة الصفحة صفر، والنطاقات مطابقة لنسختي الكتاب العربية والإنجليزية. الدروس 7 و15 و26 تدريبات فقط فبلا أسئلة. مخطط الدراسة يجدول عدد دروس البيان وهو صفر، فالدروس تُفتح من الجلسة عبر تداخل الصفحات."
 }

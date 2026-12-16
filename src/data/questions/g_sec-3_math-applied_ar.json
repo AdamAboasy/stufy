@@ -901,22 +901,34 @@
   {
    "id": "g|sec-3|math-applied|ar|1#37",
    "lessonId": "g|sec-3|math-applied|ar|1",
-   "format": "open",
+   "format": "mcq",
    "prompt": "قوة مؤثرة في النقطة (٢، ٣) ومركبتاها (٤، ٥) عزمها حول نقطة الأصل يساوي ______",
    "answer": "-٢",
    "generated": true,
    "sourcePage": 10,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-٣",
+    "-٤",
+    "-٥",
+    "-٢"
+   ]
   },
   {
    "id": "g|sec-3|math-applied|ar|1#38",
    "lessonId": "g|sec-3|math-applied|ar|1",
-   "format": "open",
+   "format": "mcq",
    "prompt": "قوة مؤثرة في النقطة (١، ٢) ومركبتاها (٣، ٤) عزمها حول نقطة الأصل يساوي ______",
    "answer": "-٢",
    "generated": true,
    "sourcePage": 10,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-٤",
+    "-٥",
+    "-٢",
+    "-٣"
+   ]
   },
   {
    "id": "g|sec-3|math-applied|ar|1#39",
@@ -941,12 +953,18 @@
   {
    "id": "g|sec-3|math-applied|ar|1#41",
    "lessonId": "g|sec-3|math-applied|ar|1",
-   "format": "open",
+   "format": "mcq",
    "prompt": "قوة مؤثرة في النقطة (٠، ٥) ومركبتاها (٢، ٧) عزمها حول نقطة الأصل يساوي ______",
    "answer": "-١٠",
    "generated": true,
    "sourcePage": 10,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-١١",
+    "-١٢",
+    "-١٣",
+    "-١٠"
+   ]
   },
   {
    "id": "g|sec-3|math-applied|ar|1#42",
@@ -5299,12 +5317,18 @@
   {
    "id": "g|sec-3|math-applied|ar|10#31",
    "lessonId": "g|sec-3|math-applied|ar|10",
-   "format": "open",
+   "format": "mcq",
    "prompt": "جسم كتلته ٢ كجم تغيرت سرعته من ٨ إلى ٢ م/ث فإن الدفع المؤثر عليه يساوي ______ نيوتن.ثانية",
    "answer": "-١٢",
    "generated": true,
    "sourcePage": 113,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-١٥",
+    "-١٢",
+    "-١٣",
+    "-١٤"
+   ]
   },
   {
    "id": "g|sec-3|math-applied|ar|10#32",
@@ -6982,7 +7006,7 @@
   {
    "lessonId": "g|sec-3|math-applied|ar|1",
    "title": "1-1 عزم قوة بالنسبة لنقطة في نظام إحداثي ثنائي الأبعاد",
-   "count": 43
+   "count": 46
   },
   {
    "lessonId": "g|sec-3|math-applied|ar|2",
@@ -7027,7 +7051,7 @@
   {
    "lessonId": "g|sec-3|math-applied|ar|10",
    "title": "3-2 الدفع",
-   "count": 42
+   "count": 43
   },
   {
    "lessonId": "g|sec-3|math-applied|ar|11",

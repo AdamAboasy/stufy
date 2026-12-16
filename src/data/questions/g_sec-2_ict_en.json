@@ -406,8 +406,8 @@
    "id": "g|sec-2|ict|en|5#2",
    "lessonId": "g|sec-2|ict|en|5",
    "format": "blank",
-   "prompt": "The operator ______ means the remainder of division in PHP.",
-   "answer": "%",
+   "prompt": "In PHP , the operator that gives the remainder of a division is the ______ operator .",
+   "answer": "modulus",
    "generated": true,
    "sourcePage": 87,
    "source": "authored"
@@ -418,11 +418,11 @@
    "format": "mcq",
    "prompt": "The operator $x++ means:",
    "options": [
-    "$x = $x + 1",
-    "$x = $x - 1",
-    "$x = $x * 1"
+    "$x = $x + 1 (increase by one)",
+    "$x = $x - 1 (decrease by one)",
+    "$x = $x * 1 (multiply by one)"
    ],
-   "answer": "$x = $x + 1",
+   "answer": "$x = $x + 1 (increase by one)",
    "generated": true,
    "sourcePage": 87,
    "source": "authored"
@@ -431,8 +431,8 @@
    "id": "g|sec-2|ict|en|5#4",
    "lessonId": "g|sec-2|ict|en|5",
    "format": "blank",
-   "prompt": "The compared operator that means \"Not Equal\" in PHP is ______ .",
-   "answer": "!=",
+   "prompt": "In PHP , the comparison operator that means \" Not Equal \" is an exclamation mark followed by a(n) ______ sign .",
+   "answer": "equals",
    "generated": true,
    "sourcePage": 88,
    "source": "authored"
@@ -443,11 +443,11 @@
    "format": "mcq",
    "prompt": "The logical operators in PHP are symbolized as:",
    "options": [
-    "|| , && and !",
-    "+ , - and *",
-    "== , != and >"
+    "|| , && and ! (logical)",
+    "+ , - and * (arithmetic)",
+    "== , != and > (comparison)"
    ],
-   "answer": "|| , && and !",
+   "answer": "|| , && and ! (logical)",
    "generated": true,
    "sourcePage": 88,
    "source": "authored"
@@ -475,6 +475,26 @@
    "answer": "three",
    "generated": true,
    "sourcePage": 87,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#8",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "blank",
+   "prompt": "The operator ______ means the remainder of division in PHP.",
+   "answer": "%",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#9",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "blank",
+   "prompt": "The compared operator that means \"Not Equal\" in PHP is ______ .",
+   "answer": "!=",
+   "generated": true,
+   "sourcePage": 88,
    "source": "authored"
   },
   {
@@ -532,7 +552,7 @@
   {
    "lessonId": "g|sec-2|ict|en|5",
    "title": "The second topic: Transactions and conditional sentences in the language PHP",
-   "count": 7
+   "count": 9
   },
   {
    "lessonId": "g|sec-2|ict|en|6",

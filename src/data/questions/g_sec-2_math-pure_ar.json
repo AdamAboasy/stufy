@@ -21,8 +21,13 @@
   {
    "id": "g|sec-2|math-pure|ar|0#2",
    "lessonId": "g|sec-2|math-pure|ar|0",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "إذا كان د(س) = 3س + 1، ر(س) = س2 - 5 فإن (د ∘ ر)(2) = ______.",
+   "options": [
+    "-2",
+    "1",
+    "-5"
+   ],
    "answer": "-2",
    "generated": true,
    "sourcePage": 6,
@@ -916,8 +921,13 @@
   {
    "id": "g|sec-2|math-pure|ar|1#12",
    "lessonId": "g|sec-2|math-pure|ar|1",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "إذا كانت د دالة فردية و د(2) = 6 فإن د(-2) = ______.",
+   "options": [
+    "-6",
+    "-3",
+    "-9"
+   ],
    "answer": "-6",
    "generated": true,
    "sourcePage": 13,
@@ -1341,9 +1351,14 @@
   {
    "id": "g|sec-2|math-pure|ar|2#16",
    "lessonId": "g|sec-2|math-pure|ar|2",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "الدالة د(س) = -س2 تزايدية على ______.",
-   "answer": "]-∞، 0[",
+   "options": [
+    "الأعداد الأقل من صفر",
+    "الأعداد الأكبر من صفر",
+    "كل الأعداد الحقيقية"
+   ],
+   "answer": "الأعداد الأقل من صفر",
    "generated": true,
    "sourcePage": 21,
    "source": "authored"
@@ -1686,8 +1701,13 @@
   {
    "id": "g|sec-2|math-pure|ar|3#16",
    "lessonId": "g|sec-2|math-pure|ar|3",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "منحنى د(س) + 1 يمر بنقطة الأصل إذا كان د(0) = ______.",
+   "options": [
+    "-1",
+    "2",
+    "-4"
+   ],
    "answer": "-1",
    "generated": true,
    "sourcePage": 36,
@@ -1741,8 +1761,13 @@
   {
    "id": "g|sec-2|math-pure|ar|4#2",
    "lessonId": "g|sec-2|math-pure|ar|4",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "مجموعة حل المعادلة |2س - 3| = 7 هي ______.",
+   "options": [
+    "{5، -2}",
+    "{5، 3}",
+    "{7، -2}"
+   ],
    "answer": "{5، -2}",
    "generated": true,
    "sourcePage": 45,
@@ -1766,8 +1791,13 @@
   {
    "id": "g|sec-2|math-pure|ar|4#4",
    "lessonId": "g|sec-2|math-pure|ar|4",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "مجموعة حل المتباينة |س - 2| < 3 هي ______.",
+   "options": [
+    "-1 < س < 5",
+    "-2 < س < 6",
+    "1 < س < 7"
+   ],
    "answer": "-1 < س < 5",
    "generated": true,
    "sourcePage": 45,
@@ -1816,8 +1846,13 @@
   {
    "id": "g|sec-2|math-pure|ar|4#8",
    "lessonId": "g|sec-2|math-pure|ar|4",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "مجموعة حل المعادلة |2س| = 6 هي ______.",
+   "options": [
+    "{3، -3}",
+    "{3، 4}",
+    "{5، -3}"
+   ],
    "answer": "{3، -3}",
    "generated": true,
    "sourcePage": 42,
@@ -1856,8 +1891,13 @@
   {
    "id": "g|sec-2|math-pure|ar|4#11",
    "lessonId": "g|sec-2|math-pure|ar|4",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "مجموعة حل |3س| = 12 هي ______.",
+   "options": [
+    "{4، -4}",
+    "{4، 5}",
+    "{6، -4}"
+   ],
    "answer": "{4، -4}",
    "generated": true,
    "sourcePage": 45,
@@ -1881,8 +1921,13 @@
   {
    "id": "g|sec-2|math-pure|ar|4#13",
    "lessonId": "g|sec-2|math-pure|ar|4",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "مجموعة حل |س - 1| > 4 هي ______.",
+   "options": [
+    "س > 5 أو س < -3",
+    "س > 4 أو س < -2",
+    "س > 7 أو س < 1"
+   ],
    "answer": "س > 5 أو س < -3",
    "generated": true,
    "sourcePage": 45,
@@ -1906,8 +1951,13 @@
   {
    "id": "g|sec-2|math-pure|ar|4#15",
    "lessonId": "g|sec-2|math-pure|ar|4",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "مجموعة حل |س| ≤ 7 هي ______.",
+   "options": [
+    "-7 ≤ س ≤ 7",
+    "-6 ≤ س ≤ 8",
+    "-5 ≤ س ≤ 5"
+   ],
    "answer": "-7 ≤ س ≤ 7",
    "generated": true,
    "sourcePage": 45,
@@ -1946,8 +1996,13 @@
   {
    "id": "g|sec-2|math-pure|ar|4#18",
    "lessonId": "g|sec-2|math-pure|ar|4",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "مجموعة حل |4س| = 8 هي ______.",
+   "options": [
+    "{2، -2}",
+    "{2، 3}",
+    "{4، -2}"
+   ],
    "answer": "{2، -2}",
    "generated": true,
    "sourcePage": 45,
@@ -1961,7 +2016,7 @@
    "options": [
     "ح",
     "{2}",
-    "∅"
+    "مجموعة خالية"
    ],
    "answer": "ح",
    "generated": true,
@@ -2111,7 +2166,7 @@
    "options": [
     "{0}",
     "{2}",
-    "∅"
+    "مجموعة خالية"
    ],
    "answer": "{0}",
    "generated": true,
@@ -2171,7 +2226,7 @@
    "options": [
     "{0.5}",
     "{1}",
-    "∅"
+    "مجموعة خالية"
    ],
    "answer": "{0.5}",
    "generated": true,
@@ -2259,11 +2314,11 @@
    "format": "mcq",
    "prompt": "أوجد مجموعة حل المتباينة |3س + 2| + 5 < 4.",
    "options": [
-    "∅",
+    "مجموعة خالية",
     "ح",
     "س < -1"
    ],
-   "answer": "∅",
+   "answer": "مجموعة خالية",
    "generated": true,
    "sourcePage": 45,
    "source": "printed"
@@ -3199,8 +3254,13 @@
   {
    "id": "g|sec-2|math-pure|ar|8#2",
    "lessonId": "g|sec-2|math-pure|ar|8",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "إذا كانت د(س) = س + 4 فإن د−1(س) = ______.",
+   "options": [
+    "س - 4",
+    "س + 3",
+    "4 - س"
+   ],
    "answer": "س - 4",
    "generated": true,
    "sourcePage": 67,
@@ -3289,8 +3349,13 @@
   {
    "id": "g|sec-2|math-pure|ar|8#9",
    "lessonId": "g|sec-2|math-pure|ar|8",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "إذا كانت د(س) = س + 7 فإن د−1(س) = ______.",
+   "options": [
+    "س - 7",
+    "س + 6",
+    "7 - س"
+   ],
    "answer": "س - 7",
    "generated": true,
    "sourcePage": 67,
@@ -3379,8 +3444,13 @@
   {
    "id": "g|sec-2|math-pure|ar|8#16",
    "lessonId": "g|sec-2|math-pure|ar|8",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "إذا كانت د(س) = 5 - س فإن د−1(س) = ______.",
+   "options": [
+    "5 - س",
+    "س - 5",
+    "6 - س"
+   ],
    "answer": "5 - س",
    "generated": true,
    "sourcePage": 67,
@@ -3984,8 +4054,13 @@
   {
    "id": "g|sec-2|math-pure|ar|10#2",
    "lessonId": "g|sec-2|math-pure|ar|10",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "لو (أ ÷ ب) = ______.",
+   "options": [
+    "لو أ - لو ب",
+    "لو (أ + ب)",
+    "لو ب - لو أ"
+   ],
    "answer": "لو أ - لو ب",
    "generated": true,
    "sourcePage": 78,
@@ -4084,8 +4159,13 @@
   {
    "id": "g|sec-2|math-pure|ar|10#10",
    "lessonId": "g|sec-2|math-pure|ar|10",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "لو(أ ÷ ب) = ______.",
+   "options": [
+    "لو أ - لو ب",
+    "لو (أ + ب)",
+    "لو ب - لو أ"
+   ],
    "answer": "لو أ - لو ب",
    "generated": true,
    "sourcePage": 78,
@@ -4454,8 +4534,13 @@
   {
    "id": "g|sec-2|math-pure|ar|12#2",
    "lessonId": "g|sec-2|math-pure|ar|12",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "نها(س→2) (س2 - 5س + 6)/(س - 2) = ______.",
+   "options": [
+    "-1",
+    "2",
+    "-4"
+   ],
    "answer": "-1",
    "generated": true,
    "sourcePage": 95,
@@ -4679,7 +4764,7 @@
    "options": [
     "0",
     "1",
-    "∞"
+    "لا نهاية"
    ],
    "answer": "0",
    "generated": true,
@@ -4704,7 +4789,7 @@
    "options": [
     "2",
     "1",
-    "∞"
+    "لا نهاية"
    ],
    "answer": "2",
    "generated": true,
@@ -4729,7 +4814,7 @@
    "options": [
     "0",
     "1",
-    "∞"
+    "لا نهاية"
    ],
    "answer": "0",
    "generated": true,
@@ -4889,7 +4974,7 @@
    "options": [
     "1",
     "0",
-    "∞"
+    "لا نهاية"
    ],
    "answer": "1",
    "generated": true,
@@ -4939,7 +5024,7 @@
    "options": [
     "0",
     "1",
-    "∞"
+    "لا نهاية"
    ],
    "answer": "0",
    "generated": true,

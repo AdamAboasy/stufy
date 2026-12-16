@@ -2465,22 +2465,34 @@
   {
    "id": "g|sec-3|math-pure|fr|3#44",
    "lessonId": "g|sec-3|math-pure|fr|3",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La forme algébrique du nombre complexe de module 3 et d'argument pi est ______",
    "answer": "-3",
    "generated": true,
    "sourcePage": 24,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-4",
+    "-5",
+    "-6",
+    "-3"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|3#45",
    "lessonId": "g|sec-3|math-pure|fr|3",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La forme algébrique du nombre complexe de module 2 et d'argument 3pi/4 est ______",
    "answer": "-sqrt2 + sqrt2 i",
    "generated": true,
    "sourcePage": 24,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-sqrt4 + sqrt2 i",
+    "-sqrt2 + sqrt2 i",
+    "-sqrt3 + sqrt2 i",
+    "-sqrt2 + sqrt3 i"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|3#46",
@@ -2715,12 +2727,18 @@
   {
    "id": "g|sec-3|math-pure|fr|4#17",
    "lessonId": "g|sec-3|math-pure|fr|4",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La forme algébrique de z = 3e^(iπ) est ______",
    "answer": "-3",
    "generated": true,
    "sourcePage": 36,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-4",
+    "-5",
+    "-6",
+    "-3"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|4#18",
@@ -2755,32 +2773,50 @@
   {
    "id": "g|sec-3|math-pure|fr|4#21",
    "lessonId": "g|sec-3|math-pure|fr|4",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur de (1 + 1i)^3 sous forme algébrique vaut ______",
    "answer": "-2 + 2i",
    "generated": true,
    "sourcePage": 36,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-3 + 2i",
+    "-2 + 3i",
+    "-4 + 2i",
+    "-2 + 2i"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|4#22",
    "lessonId": "g|sec-3|math-pure|fr|4",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur de (1 + 1i)^5 sous forme algébrique vaut ______",
    "answer": "-4 - 4i",
    "generated": true,
    "sourcePage": 36,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-4 - 5i",
+    "-6 - 4i",
+    "-4 - 4i",
+    "-5 - 4i"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|4#23",
    "lessonId": "g|sec-3|math-pure|fr|4",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur de (1 + 1i)^6 sous forme algébrique vaut ______",
    "answer": "-8i",
    "generated": true,
    "sourcePage": 36,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-11i",
+    "-8i",
+    "-9i",
+    "-10i"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|4#24",
@@ -2835,22 +2871,34 @@
   {
    "id": "g|sec-3|math-pure|fr|4#29",
    "lessonId": "g|sec-3|math-pure|fr|4",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur de (2 + 2i)^3 sous forme algébrique vaut ______",
    "answer": "-16 + 16i",
    "generated": true,
    "sourcePage": 36,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-17 + 16i",
+    "-16 + 17i",
+    "-18 + 16i",
+    "-16 + 16i"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|4#30",
    "lessonId": "g|sec-3|math-pure|fr|4",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur de (1 + 2i)^2 sous forme algébrique vaut ______",
    "answer": "-3 + 4i",
    "generated": true,
    "sourcePage": 36,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-3 + 5i",
+    "-5 + 4i",
+    "-3 + 4i",
+    "-4 + 4i"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|4#31",
@@ -3265,12 +3313,18 @@
   {
    "id": "g|sec-3|math-pure|fr|5#7",
    "lessonId": "g|sec-3|math-pure|fr|5",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur de ω^2 + ω^4 vaut ______",
    "answer": "-1",
    "generated": true,
    "sourcePage": 42,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-4",
+    "-1",
+    "-2",
+    "-3"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|5#8",
@@ -3365,12 +3419,18 @@
   {
    "id": "g|sec-3|math-pure|fr|5#17",
    "lessonId": "g|sec-3|math-pure|fr|5",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur de (1 + ω)^3 vaut ______",
    "answer": "-1",
    "generated": true,
    "sourcePage": 42,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-2",
+    "-3",
+    "-4",
+    "-1"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|5#18",
@@ -3655,62 +3715,98 @@
   {
    "id": "g|sec-3|math-pure|fr|5#46",
    "lessonId": "g|sec-3|math-pure|fr|5",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur de ω^1 + ω^2 vaut ______",
    "answer": "-1",
    "generated": true,
    "sourcePage": 42,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-3",
+    "-4",
+    "-1",
+    "-2"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|5#47",
    "lessonId": "g|sec-3|math-pure|fr|5",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur de ω^2 + ω^3 vaut ______",
    "answer": "-1",
    "generated": true,
    "sourcePage": 42,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-4",
+    "-1",
+    "-2",
+    "-3"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|5#48",
    "lessonId": "g|sec-3|math-pure|fr|5",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur de ω^4 + ω^5 vaut ______",
    "answer": "-1",
    "generated": true,
    "sourcePage": 42,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-1",
+    "-2",
+    "-3",
+    "-4"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|5#49",
    "lessonId": "g|sec-3|math-pure|fr|5",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur de ω^5 + ω^6 vaut ______",
    "answer": "-1",
    "generated": true,
    "sourcePage": 42,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-2",
+    "-3",
+    "-4",
+    "-1"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|5#50",
    "lessonId": "g|sec-3|math-pure|fr|5",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur de ω^7 + ω^8 vaut ______",
    "answer": "-1",
    "generated": true,
    "sourcePage": 42,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-3",
+    "-4",
+    "-1",
+    "-2"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|5#51",
    "lessonId": "g|sec-3|math-pure|fr|5",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur de ω^8 + ω^9 vaut ______",
    "answer": "-1",
    "generated": true,
    "sourcePage": 42,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-4",
+    "-1",
+    "-2",
+    "-3"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|5#52",
@@ -6499,12 +6595,18 @@
   {
    "id": "g|sec-3|math-pure|fr|11#7",
    "lessonId": "g|sec-3|math-pure|fr|11",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La dérivée de cos x vaut ______",
    "answer": "-sin x",
    "generated": true,
    "sourcePage": 104,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-3sin x",
+    "-sin x",
+    "-cos x",
+    "-2sin x"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|11#8",
@@ -6609,12 +6711,18 @@
   {
    "id": "g|sec-3|math-pure|fr|11#18",
    "lessonId": "g|sec-3|math-pure|fr|11",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si f(x) = 1/x alors f'(x) vaut ______",
    "answer": "-1/x^2",
    "generated": true,
    "sourcePage": 104,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-1/x^3",
+    "-3/x^2",
+    "-1/x^2",
+    "-2/x^2"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|11#19",
@@ -6993,22 +7101,34 @@
   {
    "id": "g|sec-3|math-pure|fr|12#5",
    "lessonId": "g|sec-3|math-pure|fr|12",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si x^2 + y^2 = 25 alors dy/dx vaut ______",
    "answer": "-x/y",
    "generated": true,
    "sourcePage": 108,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-y/x",
+    "-2x/y",
+    "-3x/y",
+    "-x/y"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|12#6",
    "lessonId": "g|sec-3|math-pure|fr|12",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si x^2 + y^2 = 25 alors la pente de la tangente en (3, 4) vaut ______",
    "answer": "-3/4",
    "generated": true,
    "sourcePage": 108,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-2/3",
+    "-4/6",
+    "-3/4",
+    "-4/5"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|12#7",
@@ -7053,12 +7173,18 @@
   {
    "id": "g|sec-3|math-pure|fr|12#11",
    "lessonId": "g|sec-3|math-pure|fr|12",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si x = sin t et y = cos t alors dy/dx vaut ______",
    "answer": "-tan t",
    "generated": true,
    "sourcePage": 108,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-tan t",
+    "-cot t",
+    "-2tan t",
+    "-3tan t"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|12#12",
@@ -7093,82 +7219,130 @@
   {
    "id": "g|sec-3|math-pure|fr|12#15",
    "lessonId": "g|sec-3|math-pure|fr|12",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si x^2 + y^2 = 9 alors dy/dx vaut ______",
    "answer": "-x/y",
    "generated": true,
    "sourcePage": 108,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-x/y",
+    "-y/x",
+    "-2x/y",
+    "-3x/y"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|12#16",
    "lessonId": "g|sec-3|math-pure|fr|12",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si x^2 + y^2 = 16 alors dy/dx vaut ______",
    "answer": "-x/y",
    "generated": true,
    "sourcePage": 108,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-y/x",
+    "-2x/y",
+    "-3x/y",
+    "-x/y"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|12#17",
    "lessonId": "g|sec-3|math-pure|fr|12",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si x^2 + y^2 = 100 alors dy/dx vaut ______",
    "answer": "-x/y",
    "generated": true,
    "sourcePage": 108,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-2x/y",
+    "-3x/y",
+    "-x/y",
+    "-y/x"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|12#18",
    "lessonId": "g|sec-3|math-pure|fr|12",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si x^2 + y^2 = 49 alors dy/dx vaut ______",
    "answer": "-x/y",
    "generated": true,
    "sourcePage": 108,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-3x/y",
+    "-x/y",
+    "-y/x",
+    "-2x/y"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|12#19",
    "lessonId": "g|sec-3|math-pure|fr|12",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si x^2 + y^2 = 25 alors la pente de la tangente en (4, 3) vaut ______",
    "answer": "-4/3",
    "generated": true,
    "sourcePage": 108,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-4/3",
+    "-7/5",
+    "-5/4",
+    "-6/5"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|12#20",
    "lessonId": "g|sec-3|math-pure|fr|12",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si x^2 + y^2 = 100 alors la pente de la tangente en (6, 8) vaut ______",
    "answer": "-6/8",
    "generated": true,
    "sourcePage": 108,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-7/9",
+    "-5/7",
+    "-7/10",
+    "-6/8"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|12#21",
    "lessonId": "g|sec-3|math-pure|fr|12",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si x^2 + y^2 = 169 alors la pente de la tangente en (5, 12) vaut ______",
    "answer": "-5/12",
    "generated": true,
    "sourcePage": 108,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-4/10",
+    "-5/13",
+    "-5/12",
+    "-6/14"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|12#22",
    "lessonId": "g|sec-3|math-pure|fr|12",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si x^2 + y^2 = 100 alors la pente de la tangente en (8, 6) vaut ______",
    "answer": "-8/6",
    "generated": true,
    "sourcePage": 108,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-7/5",
+    "-8/6",
+    "-11/8",
+    "-9/7"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|12#23",
@@ -7401,22 +7575,34 @@
   {
    "id": "g|sec-3|math-pure|fr|13#8",
    "lessonId": "g|sec-3|math-pure|fr|13",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si y = sin x alors y'' vaut ______",
    "answer": "-sin x",
    "generated": true,
    "sourcePage": 113,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-sin x",
+    "-cos x",
+    "-2sin x",
+    "-3sin x"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|13#9",
    "lessonId": "g|sec-3|math-pure|fr|13",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si y = cos x alors y'' vaut ______",
    "answer": "-cos x",
    "generated": true,
    "sourcePage": 113,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-sin x",
+    "-2cos x",
+    "-3cos x",
+    "-cos x"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|13#10",
@@ -8465,22 +8651,34 @@
   {
    "id": "g|sec-3|math-pure|fr|15#12",
    "lessonId": "g|sec-3|math-pure|fr|15",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si x^2 + y^2 = 25 et dx/dt = 3, alors dy/dt en (3, 4) vaut ______",
    "answer": "-9/4",
    "generated": true,
    "sourcePage": 128,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-9/4",
+    "-11/5",
+    "-7/3",
+    "-12/5"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|15#13",
    "lessonId": "g|sec-3|math-pure|fr|15",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si x^2 + y^2 = 25 et dx/dt = 2, alors dy/dt en (4, 3) vaut ______",
    "answer": "-8/3",
    "generated": true,
    "sourcePage": 128,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-11/4",
+    "-10/4",
+    "-5/2",
+    "-8/3"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|15#14",
@@ -8833,12 +9031,18 @@
   {
    "id": "g|sec-3|math-pure|fr|16#5",
    "lessonId": "g|sec-3|math-pure|fr|16",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si f'(x) = 3x^2 - 3 alors les zéros de la dérivée sont ______",
    "answer": "-1 et 1",
    "generated": true,
    "sourcePage": 138,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-2 et 1",
+    "-1 et 2",
+    "-3 et 1",
+    "-1 et 1"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|16#6",
@@ -8923,12 +9127,18 @@
   {
    "id": "g|sec-3|math-pure|fr|16#14",
    "lessonId": "g|sec-3|math-pure|fr|16",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si f'(x) = (x - 1)(x + 3) alors les zéros de la dérivée sont ______",
    "answer": "-3 et 1",
    "generated": true,
    "sourcePage": 138,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-3 et 2",
+    "-5 et 1",
+    "-3 et 1",
+    "-4 et 1"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|16#15",
@@ -9043,52 +9253,82 @@
   {
    "id": "g|sec-3|math-pure|fr|16#26",
    "lessonId": "g|sec-3|math-pure|fr|16",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si f'(x) = 3x^2 - 3 alors les zéros de f' sont ______",
    "answer": "-1 et 1",
    "generated": true,
    "sourcePage": 138,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-1 et 2",
+    "-3 et 1",
+    "-1 et 1",
+    "-2 et 1"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|16#27",
    "lessonId": "g|sec-3|math-pure|fr|16",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si f'(x) = 2x^2 - 8 alors les zéros de f' sont ______",
    "answer": "-2 et 2",
    "generated": true,
    "sourcePage": 138,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-4 et 2",
+    "-2 et 2",
+    "-3 et 2",
+    "-2 et 3"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|16#28",
    "lessonId": "g|sec-3|math-pure|fr|16",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si f'(x) = 5x^2 - 20 alors les zéros de f' sont ______",
    "answer": "-2 et 2",
    "generated": true,
    "sourcePage": 138,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-2 et 2",
+    "-3 et 2",
+    "-2 et 3",
+    "-4 et 2"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|16#29",
    "lessonId": "g|sec-3|math-pure|fr|16",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si f'(x) = 4x^2 - 4 alors les zéros de f' sont ______",
    "answer": "-1 et 1",
    "generated": true,
    "sourcePage": 138,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-2 et 1",
+    "-1 et 2",
+    "-3 et 1",
+    "-1 et 1"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|16#30",
    "lessonId": "g|sec-3|math-pure|fr|16",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si f'(x) = 6x^2 - 24 alors les zéros de f' sont ______",
    "answer": "-2 et 2",
    "generated": true,
    "sourcePage": 138,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-2 et 3",
+    "-4 et 2",
+    "-2 et 2",
+    "-3 et 2"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|16#31",
@@ -9287,12 +9527,18 @@
   {
    "id": "g|sec-3|math-pure|fr|17#6",
    "lessonId": "g|sec-3|math-pure|fr|17",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur minimale de f(x) = x^2 - 4x est ______",
    "answer": "-4",
    "generated": true,
    "sourcePage": 142,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-6",
+    "-7",
+    "-4",
+    "-5"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|17#7",
@@ -9337,12 +9583,18 @@
   {
    "id": "g|sec-3|math-pure|fr|17#11",
    "lessonId": "g|sec-3|math-pure|fr|17",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La fonction f(x) = x^3 - 3x admet un maximum local en x = ______",
    "answer": "-1",
    "generated": true,
    "sourcePage": 142,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-4",
+    "-1",
+    "-2",
+    "-3"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|17#12",
@@ -9367,22 +9619,34 @@
   {
    "id": "g|sec-3|math-pure|fr|17#14",
    "lessonId": "g|sec-3|math-pure|fr|17",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur du minimum local de f(x) = x^3 - 3x est ______",
    "answer": "-2",
    "generated": true,
    "sourcePage": 142,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-4",
+    "-5",
+    "-2",
+    "-3"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|17#15",
    "lessonId": "g|sec-3|math-pure|fr|17",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Pour f(x) = ax^2 + bx + c l'abscisse du sommet est ______",
    "answer": "-b/(2a)",
    "generated": true,
    "sourcePage": 142,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-b/(5a)",
+    "-b/(2a)",
+    "-b/(3a)",
+    "-b/(4a)"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|17#16",
@@ -9437,12 +9701,18 @@
   {
    "id": "g|sec-3|math-pure|fr|17#21",
    "lessonId": "g|sec-3|math-pure|fr|17",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur de l'extremum de f(x) = x^2 - 6x est ______",
    "answer": "-9",
    "generated": true,
    "sourcePage": 142,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-10",
+    "-11",
+    "-12",
+    "-9"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|17#22",
@@ -9457,12 +9727,18 @@
   {
    "id": "g|sec-3|math-pure|fr|17#23",
    "lessonId": "g|sec-3|math-pure|fr|17",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur de l'extremum de f(x) = x^2 - 8x est ______",
    "answer": "-16",
    "generated": true,
    "sourcePage": 142,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-19",
+    "-16",
+    "-17",
+    "-18"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|17#24",
@@ -9477,32 +9753,50 @@
   {
    "id": "g|sec-3|math-pure|fr|17#25",
    "lessonId": "g|sec-3|math-pure|fr|17",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur de l'extremum de f(x) = 2x^2 - 4x est ______",
    "answer": "-2",
    "generated": true,
    "sourcePage": 142,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-3",
+    "-4",
+    "-5",
+    "-2"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|17#26",
    "lessonId": "g|sec-3|math-pure|fr|17",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La fonction f(x) = x^2 + 4x admet un extremum en x = ______",
    "answer": "-2",
    "generated": true,
    "sourcePage": 142,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-4",
+    "-5",
+    "-2",
+    "-3"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|17#27",
    "lessonId": "g|sec-3|math-pure|fr|17",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur de l'extremum de f(x) = x^2 + 4x est ______",
    "answer": "-4",
    "generated": true,
    "sourcePage": 142,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-7",
+    "-4",
+    "-5",
+    "-6"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|17#28",
@@ -9517,12 +9811,18 @@
   {
    "id": "g|sec-3|math-pure|fr|17#29",
    "lessonId": "g|sec-3|math-pure|fr|17",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur de l'extremum de f(x) = 3x^2 - 12x est ______",
    "answer": "-12",
    "generated": true,
    "sourcePage": 142,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-13",
+    "-14",
+    "-15",
+    "-12"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|17#30",
@@ -9537,12 +9837,18 @@
   {
    "id": "g|sec-3|math-pure|fr|17#31",
    "lessonId": "g|sec-3|math-pure|fr|17",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur minimale de f(x) = x^2 - 4x + 1 est ______",
    "answer": "-3",
    "generated": true,
    "sourcePage": 142,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-6",
+    "-3",
+    "-4",
+    "-5"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|17#32",
@@ -9577,32 +9883,50 @@
   {
    "id": "g|sec-3|math-pure|fr|17#35",
    "lessonId": "g|sec-3|math-pure|fr|17",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur minimale de f(x) = 2x^2 - 8x + 1 est ______",
    "answer": "-7",
    "generated": true,
    "sourcePage": 142,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-10",
+    "-7",
+    "-8",
+    "-9"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|17#36",
    "lessonId": "g|sec-3|math-pure|fr|17",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La fonction f(x) = x^2 + 6x + 2 admet un minimum en x = ______",
    "answer": "-3",
    "generated": true,
    "sourcePage": 142,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-3",
+    "-4",
+    "-5",
+    "-6"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|17#37",
    "lessonId": "g|sec-3|math-pure|fr|17",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La valeur minimale de f(x) = x^2 + 6x + 2 est ______",
    "answer": "-7",
    "generated": true,
    "sourcePage": 142,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-8",
+    "-9",
+    "-10",
+    "-7"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|17#38",
@@ -10683,12 +11007,18 @@
   {
    "id": "g|sec-3|math-pure|fr|20#7",
    "lessonId": "g|sec-3|math-pure|fr|20",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Une primitive de sin x est ______",
    "answer": "-cos x + C",
    "generated": true,
    "sourcePage": 166,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-3cos x + C",
+    "-cos x + C",
+    "-sin x + C",
+    "-2cos x + C"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|20#8",
@@ -10763,12 +11093,18 @@
   {
    "id": "g|sec-3|math-pure|fr|20#15",
    "lessonId": "g|sec-3|math-pure|fr|20",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Une primitive de 1/x^2 est ______",
    "answer": "-1/x + C",
    "generated": true,
    "sourcePage": 166,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-4/x + C",
+    "-1/x + C",
+    "-2/x + C",
+    "-3/x + C"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|20#16",
@@ -10943,32 +11279,50 @@
   {
    "id": "g|sec-3|math-pure|fr|20#33",
    "lessonId": "g|sec-3|math-pure|fr|20",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Une primitive de 1/x^3 est ______",
    "answer": "-1/(2x^2) + C",
    "generated": true,
    "sourcePage": 166,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-2/(2x^2) + C",
+    "-1/(3x^2) + C",
+    "-1/(2x^3) + C",
+    "-1/(2x^2) + C"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|20#34",
    "lessonId": "g|sec-3|math-pure|fr|20",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Une primitive de 1/x^4 est ______",
    "answer": "-1/(3x^3) + C",
    "generated": true,
    "sourcePage": 166,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-1/(4x^3) + C",
+    "-1/(3x^4) + C",
+    "-1/(3x^3) + C",
+    "-2/(3x^3) + C"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|20#35",
    "lessonId": "g|sec-3|math-pure|fr|20",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Une primitive de 1/x^5 est ______",
    "answer": "-1/(4x^4) + C",
    "generated": true,
    "sourcePage": 166,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-1/(4x^5) + C",
+    "-1/(4x^4) + C",
+    "-2/(4x^4) + C",
+    "-1/(5x^4) + C"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|20#36",
@@ -11247,12 +11601,18 @@
   {
    "id": "g|sec-3|math-pure|fr|21#19",
    "lessonId": "g|sec-3|math-pure|fr|21",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La primitive de sin 3x vaut ______",
    "answer": "-cos 3x/3 + C",
    "generated": true,
    "sourcePage": 172,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-cos 5x/3 + C",
+    "-cos 3x/3 + C",
+    "-cos 4x/3 + C",
+    "-cos 3x/4 + C"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|21#20",
@@ -11387,12 +11747,18 @@
   {
    "id": "g|sec-3|math-pure|fr|21#33",
    "lessonId": "g|sec-3|math-pure|fr|21",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La primitive de sin 2x vaut ______",
    "answer": "-cos 2x/2 + C",
    "generated": true,
    "sourcePage": 172,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-cos 3x/2 + C",
+    "-cos 2x/3 + C",
+    "-cos 4x/2 + C",
+    "-cos 2x/2 + C"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|21#34",
@@ -11427,12 +11793,18 @@
   {
    "id": "g|sec-3|math-pure|fr|21#37",
    "lessonId": "g|sec-3|math-pure|fr|21",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La primitive de sin 4x vaut ______",
    "answer": "-cos 4x/4 + C",
    "generated": true,
    "sourcePage": 172,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-cos 5x/4 + C",
+    "-cos 4x/5 + C",
+    "-cos 6x/4 + C",
+    "-cos 4x/4 + C"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|21#38",
@@ -11457,12 +11829,18 @@
   {
    "id": "g|sec-3|math-pure|fr|21#40",
    "lessonId": "g|sec-3|math-pure|fr|21",
-   "format": "open",
+   "format": "mcq",
    "prompt": "La primitive de sin 5x vaut ______",
    "answer": "-cos 5x/5 + C",
    "generated": true,
    "sourcePage": 172,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-cos 5x/5 + C",
+    "-cos 6x/5 + C",
+    "-cos 5x/6 + C",
+    "-cos 7x/5 + C"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|21#41",
@@ -12125,12 +12503,18 @@
   {
    "id": "g|sec-3|math-pure|fr|23#13",
    "lessonId": "g|sec-3|math-pure|fr|23",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Si f est négative sur [a, b], l'aire entre la courbe et l'axe vaut l'intégrale de ______",
    "answer": "-f(x) dx",
    "generated": true,
    "sourcePage": 189,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "-2f(x) dx",
+    "-3f(x) dx",
+    "-4f(x) dx",
+    "-f(x) dx"
+   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|23#14",
@@ -12436,17 +12820,17 @@
   {
    "lessonId": "g|sec-3|math-pure|fr|3",
    "title": "2 - 1 Forme trigonométrique d'un nombre complexe",
-   "count": 48
+   "count": 50
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|4",
    "title": "2 - 2 Théorème de Moivre",
-   "count": 52
+   "count": 58
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|5",
    "title": "2 - 3 Racines cubiques de l'unité",
-   "count": 51
+   "count": 59
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|6",
@@ -12476,17 +12860,17 @@
   {
    "lessonId": "g|sec-3|math-pure|fr|11",
    "title": "Conditions préalables au calcul différentiel et intégral",
-   "count": 44
+   "count": 46
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|12",
    "title": "1 - 1 Dérivation d'une fonction implicite ou paramétrique",
-   "count": 22
+   "count": 33
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|13",
    "title": "1 - 2 Dérivation successive",
-   "count": 39
+   "count": 41
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|14",
@@ -12496,17 +12880,17 @@
   {
    "lessonId": "g|sec-3|math-pure|fr|15",
    "title": "1 - 4 Dérivation de fonctions liées au temps",
-   "count": 37
+   "count": 39
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|16",
    "title": "2 - 1 Croissance et décroissance des fonctions",
-   "count": 32
+   "count": 39
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|17",
    "title": "2 - 2 Valeurs maximales et minimales (Valeurs extrémales)",
-   "count": 29
+   "count": 43
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|18",
@@ -12521,12 +12905,12 @@
   {
    "lessonId": "g|sec-3|math-pure|fr|20",
    "title": "3 - 1 Intégral des fonctions exponentielles et logarithmiques",
-   "count": 34
+   "count": 39
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|21",
    "title": "3 - 2 Méthodes d'intégrations",
-   "count": 41
+   "count": 45
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|22",
@@ -12536,7 +12920,7 @@
   {
    "lessonId": "g|sec-3|math-pure|fr|23",
    "title": "3 - 4 Applications sur l'intégral fini",
-   "count": 35
+   "count": 36
   }
  ],
  "lessons": [
