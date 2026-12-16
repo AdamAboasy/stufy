@@ -134,7 +134,7 @@ export const PlanScreen: React.FC<PlanScreenProps> = ({ plan, isArabic, progress
                     </span>
                   </div>
 
-                  <div className="max-h-[26rem] overflow-y-auto pr-1 space-y-3">
+                  <div className="max-h-[26rem] overflow-y-auto pe-1 space-y-3">
                     {days.map(date => {
                       const daySessions = plan.sessions.filter(s => s.date === date);
                       const done = daySessions.filter(s => s.isCompleted).length;

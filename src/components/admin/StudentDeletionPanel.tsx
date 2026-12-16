@@ -301,7 +301,7 @@ export const StudentDeletionPanel: React.FC<StudentDeletionPanelProps> = ({
                   ? 'ابحث بالاسم أو كود الطالب أو الإيميل أو رقم التليفون...'
                   : 'Search by name, student ID, email or phone...'
               }
-              className="w-full pr-9 pl-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-red-400/60 text-slate-900 text-xs"
+              className="w-full pe-9 ps-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-red-400/60 text-slate-900 text-xs"
             />
           </div>
           {search && (
