@@ -1925,53 +1925,73 @@
   },
   {
    "lessonId": "a|prep-3|arabic|any|4",
-   "format": "open",
-   "prompt": "ضع علامة (√) أمام العبارة الصحيحة وعلامة (×) أمام العبارة الخطأ فيما يأتي: لا تكون همزة المضارع إلا همزة قطع.",
-   "answer": "صواب.",
+   "format": "mcq",
+   "prompt": "لا تكون همزة المضارع إلا همزة قطع.",
+   "answer": "صح",
    "generated": true,
    "sourcePage": 62,
    "source": "printed",
-   "id": "a|prep-3|arabic|any|4#5"
+   "id": "a|prep-3|arabic|any|4#5",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|prep-3|arabic|any|4",
-   "format": "open",
-   "prompt": "ضع علامة (√) أمام العبارة الصحيحة وعلامة (×) أمام العبارة الخطأ فيما يأتي: الحروف كلها همزتها همزة قطع.",
-   "answer": "خطأ، فمن الحروف ما همزته همزة وصل، مثل «ال» التعريف.",
+   "format": "mcq",
+   "prompt": "الحروف كلها همزتها همزة قطع.",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 62,
    "source": "printed",
-   "id": "a|prep-3|arabic|any|4#6"
+   "id": "a|prep-3|arabic|any|4#6",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|prep-3|arabic|any|4",
-   "format": "open",
-   "prompt": "ضع علامة (√) أمام العبارة الصحيحة وعلامة (×) أمام العبارة الخطأ فيما يأتي: همزة الوصل لا تكون إلا زائدة، أما همزة القطع فتكون زائدة وأصلية.",
-   "answer": "صواب.",
+   "format": "mcq",
+   "prompt": "همزة الوصل لا تكون إلا زائدة، أما همزة القطع فتكون زائدة وأصلية.",
+   "answer": "صح",
    "generated": true,
    "sourcePage": 62,
    "source": "printed",
-   "id": "a|prep-3|arabic|any|4#7"
+   "id": "a|prep-3|arabic|any|4#7",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|prep-3|arabic|any|4",
-   "format": "open",
-   "prompt": "ضع علامة (√) أمام العبارة الصحيحة وعلامة (×) أمام العبارة الخطأ فيما يأتي: يؤتى بهمزة القطع توصلًا للنطق بالساكن.",
-   "answer": "خطأ، فالتي يؤتى بها للتوصل إلى النطق بالساكن هي همزة الوصل.",
+   "format": "mcq",
+   "prompt": "يؤتى بهمزة القطع توصلًا للنطق بالساكن.",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 62,
    "source": "printed",
-   "id": "a|prep-3|arabic|any|4#8"
+   "id": "a|prep-3|arabic|any|4#8",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|prep-3|arabic|any|4",
-   "format": "open",
-   "prompt": "ضع علامة (√) أمام العبارة الصحيحة وعلامة (×) أمام العبارة الخطأ فيما يأتي: العربي لا يبدأ كلامه بساكن، ولا يقف على متحرك.",
-   "answer": "صواب.",
+   "format": "mcq",
+   "prompt": "العربي لا يبدأ كلامه بساكن، ولا يقف على متحرك.",
+   "answer": "صح",
    "generated": true,
    "sourcePage": 62,
    "source": "printed",
-   "id": "a|prep-3|arabic|any|4#9"
+   "id": "a|prep-3|arabic|any|4#9",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|prep-3|arabic|any|4",
@@ -2118,32 +2138,44 @@
   {
    "id": "a|prep-3|arabic|any|5#9",
    "lessonId": "a|prep-3|arabic|any|5",
-   "format": "open",
-   "prompt": "ضع علامة صح أو خطأ : « أوزان مصادر الرباعي لا تأتي قياسية » .",
-   "answer": "خطأ ؛ أوزان مصادر الرباعي قياسية .",
+   "format": "mcq",
+   "prompt": "« أوزان مصادر الرباعي لا تأتي قياسية » .",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "id": "a|prep-3|arabic|any|5#10",
    "lessonId": "a|prep-3|arabic|any|5",
-   "format": "open",
-   "prompt": "ضع علامة صح أو خطأ : « لا يأتي مصدر الفعل الثلاثي ( فَعَلَ ) إلا على وزن ( تفعيل ) » .",
-   "answer": "خطأ ؛ لمصادر الثلاثي أوزان كثيرة قياسية وسماعية ، و( تفعيل ) وزن لمصدر ما زاد على ثلاثة أحرف لا للثلاثي المجرد .",
+   "format": "mcq",
+   "prompt": "« لا يأتي مصدر الفعل الثلاثي ( فَعَلَ ) إلا على وزن ( تفعيل ) » .",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "id": "a|prep-3|arabic|any|5#11",
    "lessonId": "a|prep-3|arabic|any|5",
-   "format": "open",
-   "prompt": "ضع علامة صح أو خطأ : « يأتي مصدر ( فاعَلَ ) على ( مفاعلة ) و( فِعال ) » .",
-   "answer": "صح ؛ فمصدر فاعَلَ يأتي على مفاعلة مثل « قاتل مقاتلة » وعلى فعال مثل « قاتل قتالًا » .",
+   "format": "mcq",
+   "prompt": "« يأتي مصدر ( فاعَلَ ) على ( مفاعلة ) و( فِعال ) » .",
+   "answer": "صح",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "id": "a|prep-3|arabic|any|7#3",
@@ -3199,12 +3231,12 @@
   {
    "lessonId": "a|prep-3|arabic|any|4",
    "title": "القسم الثاني (الصرف)",
-   "count": 4
+   "count": 9
   },
   {
    "lessonId": "a|prep-3|arabic|any|5",
    "title": "المصادر",
-   "count": 8
+   "count": 11
   },
   {
    "lessonId": "a|prep-3|arabic|any|6",

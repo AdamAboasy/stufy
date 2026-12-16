@@ -1605,13 +1605,17 @@
   {
    "id": "g|prep-2|religion-islamic|any|10#2",
    "lessonId": "g|prep-2|religion-islamic|any|10",
-   "format": "open",
-   "prompt": "ضع علامة (✓) أو (✗) مع تصويب الخطأ: الإدغام بغنة يكون مع الراء واللام فقط.",
-   "answer": "✗ ؛ الإدغام بغنة يكون مع حروف (ينمو)، أما اللام والراء فالإدغام معهما بغير غنة.",
+   "format": "mcq",
+   "prompt": "الإدغام بغنة يكون مع الراء واللام فقط.",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 39,
    "source": "printed",
-   "answerNote": "الكتاب لا يحوي مفتاح إجابات مطبوعًا؛ الإجابة مستخرجة من نص الدرس نفسه."
+   "answerNote": "الكتاب لا يحوي مفتاح إجابات مطبوعًا؛ الإجابة مستخرجة من نص الدرس نفسه.",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "id": "g|prep-2|religion-islamic|any|10#3",
@@ -2503,35 +2507,47 @@
   {
    "id": "g|prep-2|religion-islamic|any|16#3",
    "lessonId": "g|prep-2|religion-islamic|any|16",
-   "format": "open",
-   "prompt": "ضع علامة (✓) أو (✗) مع تصويب الخطأ: كل الرسالات السماوية دعت إلى التوحيد.",
-   "answer": "✓",
+   "format": "mcq",
+   "prompt": "كل الرسالات السماوية دعت إلى التوحيد.",
+   "answer": "صح",
    "generated": true,
    "sourcePage": 59,
    "source": "printed",
-   "answerNote": "الكتاب لا يحوي مفتاح إجابات مطبوعًا؛ الإجابة مستخرجة من نص الدرس نفسه."
+   "answerNote": "الكتاب لا يحوي مفتاح إجابات مطبوعًا؛ الإجابة مستخرجة من نص الدرس نفسه.",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "id": "g|prep-2|religion-islamic|any|16#4",
    "lessonId": "g|prep-2|religion-islamic|any|16",
-   "format": "open",
-   "prompt": "ضع علامة (✓) أو (✗) مع تصويب الخطأ: الحرية تتعارض مع العبودية لله تعالى.",
-   "answer": "✗ ؛ الحرية لا تتعارض مع العبودية لله، بل العبودية لله هي التي تحرر الإنسان من عبودية العباد.",
+   "format": "mcq",
+   "prompt": "الحرية تتعارض مع العبودية لله تعالى.",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 59,
    "source": "printed",
-   "answerNote": "الكتاب لا يحوي مفتاح إجابات مطبوعًا؛ الإجابة مستخرجة من نص الدرس نفسه."
+   "answerNote": "الكتاب لا يحوي مفتاح إجابات مطبوعًا؛ الإجابة مستخرجة من نص الدرس نفسه.",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "id": "g|prep-2|religion-islamic|any|16#5",
    "lessonId": "g|prep-2|religion-islamic|any|16",
-   "format": "open",
-   "prompt": "ضع علامة (✓) أو (✗) مع تصويب الخطأ: العلاقة بين التوحيد والحرية الإنسانية.",
-   "answer": "✓ ؛ هناك علاقة وثيقة، فالتوحيد أساس حرية الإنسان لأنه يحرره من الخضوع لغير الله.",
+   "format": "mcq",
+   "prompt": "العلاقة بين التوحيد والحرية الإنسانية.",
+   "answer": "صح",
    "generated": true,
    "sourcePage": 59,
    "source": "printed",
-   "answerNote": "الكتاب لا يحوي مفتاح إجابات مطبوعًا؛ الإجابة مستخرجة من نص الدرس نفسه."
+   "answerNote": "الكتاب لا يحوي مفتاح إجابات مطبوعًا؛ الإجابة مستخرجة من نص الدرس نفسه.",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "id": "g|prep-2|religion-islamic|any|16#6",
@@ -3792,7 +3808,7 @@
   {
    "lessonId": "g|prep-2|religion-islamic|any|10",
    "title": "من أحكام التجويد: من أحكام النون الساكنة والتنوين (الإظهار والإدغام)",
-   "count": 6
+   "count": 7
   },
   {
    "lessonId": "g|prep-2|religion-islamic|any|11",
@@ -3822,7 +3838,7 @@
   {
    "lessonId": "g|prep-2|religion-islamic|any|16",
    "title": "1- العقيدة: التوحيد أساس الحُرِّيَّة",
-   "count": 5
+   "count": 8
   },
   {
    "lessonId": "g|prep-2|religion-islamic|any|17",

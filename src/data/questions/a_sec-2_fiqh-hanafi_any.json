@@ -708,23 +708,31 @@
   },
   {
    "lessonId": "a|sec-2|fiqh-hanafi|any|8",
-   "format": "open",
-   "prompt": "ضع علامة صح أو خطأ مع التعليل: «إذا تسلّم العين المستأجرة فعليه الأجرة وإن لم ينتفع بها».",
-   "answer": "صح؛ لأن الأجرة تستحق بمجرد تسليم العين المستأجرة وتمكين المستأجر منها، فتركه الانتفاع باختياره لا يسقط الأجرة.",
+   "format": "mcq",
+   "prompt": "«إذا تسلّم العين المستأجرة فعليه الأجرة وإن لم ينتفع بها».",
+   "answer": "صح",
    "generated": true,
    "sourcePage": 85,
    "source": "printed",
-   "id": "a|sec-2|fiqh-hanafi|any|7#4"
+   "id": "a|sec-2|fiqh-hanafi|any|7#4",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|sec-2|fiqh-hanafi|any|8",
-   "format": "open",
-   "prompt": "ضع علامة صح أو خطأ مع التعليل: «إذا شُرط على الصانع العمل بنفسه فله أن يستعمل غيره».",
-   "answer": "خطأ؛ لأن الشرط جعل المنفعة معينة بشخصه، فليس له أن يستعمل غيره، إذ يختلف العمل باختلاف العاملين.",
+   "format": "mcq",
+   "prompt": "«إذا شُرط على الصانع العمل بنفسه فله أن يستعمل غيره».",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 85,
    "source": "printed",
-   "id": "a|sec-2|fiqh-hanafi|any|7#5"
+   "id": "a|sec-2|fiqh-hanafi|any|7#5",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|sec-2|fiqh-hanafi|any|8",
@@ -953,43 +961,59 @@
   },
   {
    "lessonId": "a|sec-2|fiqh-hanafi|any|10",
-   "format": "open",
-   "prompt": "ضع علامة صح أو خطأ مع التصويب: «لا يقبل القاضي هدية أجنبي لم يهدِ إليه سابقًا».",
-   "answer": "صح؛ لأن هدية الأجنبي في حال القضاء مظنة التأثير في الحكم، فتُعدّ في معنى الرشوة فتمنع.",
+   "format": "mcq",
+   "prompt": "«لا يقبل القاضي هدية أجنبي لم يهدِ إليه سابقًا».",
+   "answer": "صح",
    "generated": true,
    "sourcePage": 116,
    "source": "printed",
-   "id": "a|sec-2|fiqh-hanafi|any|9#7"
+   "id": "a|sec-2|fiqh-hanafi|any|9#7",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|sec-2|fiqh-hanafi|any|10",
-   "format": "open",
-   "prompt": "ضع علامة صح أو خطأ مع التصويب: «إن مات الخصم بعد قضاء سابق لا ينفّذ حكم القاضي الجديد على الورثة».",
-   "answer": "خطأ؛ لأن الحكم السابق نافذ ولازم، فينفّذه القاضي الجديد على الورثة ولا يتوقف على موت المحكوم له أو عليه.",
+   "format": "mcq",
+   "prompt": "«إن مات الخصم بعد قضاء سابق لا ينفّذ حكم القاضي الجديد على الورثة».",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 116,
    "source": "printed",
-   "id": "a|sec-2|fiqh-hanafi|any|9#8"
+   "id": "a|sec-2|fiqh-hanafi|any|9#8",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|sec-2|fiqh-hanafi|any|10",
-   "format": "open",
-   "prompt": "ضع علامة صح أو خطأ مع التصويب: «يجوز التحكيم في الحدود والقصاص إجماعًا».",
-   "answer": "خطأ؛ لأن الحدود والقصاص من حقوق الله تعالى لا تقبل التحكيم، فلا يجوز فيها إلا حكم القاضي.",
+   "format": "mcq",
+   "prompt": "«يجوز التحكيم في الحدود والقصاص إجماعًا».",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 116,
    "source": "printed",
-   "id": "a|sec-2|fiqh-hanafi|any|9#9"
+   "id": "a|sec-2|fiqh-hanafi|any|9#9",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|sec-2|fiqh-hanafi|any|10",
-   "format": "open",
-   "prompt": "ضع علامة صح أو خطأ مع التصويب: «لا يُحبس الرجل في نفقة زوجته».",
-   "answer": "خطأ؛ لأن النفقة دين لازم على الزوج، فإذا كان قادرًا وامتنع حُبس حتى يؤديها.",
+   "format": "mcq",
+   "prompt": "«لا يُحبس الرجل في نفقة زوجته».",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 116,
    "source": "printed",
-   "id": "a|sec-2|fiqh-hanafi|any|9#10"
+   "id": "a|sec-2|fiqh-hanafi|any|9#10",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "id": "a|sec-2|fiqh-hanafi|any|10#1",
@@ -1488,23 +1512,31 @@
   },
   {
    "lessonId": "a|sec-2|fiqh-hanafi|any|17",
-   "format": "open",
-   "prompt": "ضع علامة صح أو خطأ ثم صحّح الخطأ: «لا تصح شركة العنان مع التفاضل في المال والتساوي في الربح».",
-   "answer": "خطأ؛ فشركة العنان تصح مع التفاضل في المال والتساوي في الربح، لأن العبرة في العنان برضا الشريكين لا بتساوي المالين.",
+   "format": "mcq",
+   "prompt": "«لا تصح شركة العنان مع التفاضل في المال والتساوي في الربح».",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 170,
    "source": "printed",
-   "id": "a|sec-2|fiqh-hanafi|any|16#7"
+   "id": "a|sec-2|fiqh-hanafi|any|16#7",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|sec-2|fiqh-hanafi|any|17",
-   "format": "open",
-   "prompt": "ضع علامة صح أو خطأ ثم صحّح الخطأ: «إذا مات أحد الشركاء بطلت الشركة».",
-   "answer": "صح؛ لأن الشركة عقد قائم على شخص الشريك، فبموته تبطل الشركة في نصيبه ويُقسم المال بين الورثة.",
+   "format": "mcq",
+   "prompt": "«إذا مات أحد الشركاء بطلت الشركة».",
+   "answer": "صح",
    "generated": true,
    "sourcePage": 170,
    "source": "printed",
-   "id": "a|sec-2|fiqh-hanafi|any|16#8"
+   "id": "a|sec-2|fiqh-hanafi|any|16#8",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "id": "a|sec-2|fiqh-hanafi|any|17#1",
@@ -2161,7 +2193,7 @@
   {
    "lessonId": "a|sec-2|fiqh-hanafi|any|8",
    "title": "كتاب الإجارة",
-   "count": 0
+   "count": 2
   },
   {
    "lessonId": "a|sec-2|fiqh-hanafi|any|9",
@@ -2171,7 +2203,7 @@
   {
    "lessonId": "a|sec-2|fiqh-hanafi|any|10",
    "title": "كتاب أدب القاضي",
-   "count": 0
+   "count": 4
   },
   {
    "lessonId": "a|sec-2|fiqh-hanafi|any|11",
@@ -2206,7 +2238,7 @@
   {
    "lessonId": "a|sec-2|fiqh-hanafi|any|17",
    "title": "كتاب الشركة",
-   "count": 2
+   "count": 4
   },
   {
    "lessonId": "a|sec-2|fiqh-hanafi|any|18",

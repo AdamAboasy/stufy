@@ -35,22 +35,30 @@
   {
    "id": "a|prep-3|fiqh-maliki|any|2#3",
    "lessonId": "a|prep-3|fiqh-maliki|any|2",
-   "format": "open",
-   "prompt": "ضع علامة (√) أو (×) أمام العبارة الآتية مع تصويب الخطأ: الخيار على المشورة باطل.",
-   "answer": "خطأ، والتصويب: الخيار على المشورة جائز، ويكون عند استشارة من له الخيار لغيره في البيع.",
+   "format": "mcq",
+   "prompt": "الخيار على المشورة باطل.",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 21,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "id": "a|prep-3|fiqh-maliki|any|2#4",
    "lessonId": "a|prep-3|fiqh-maliki|any|2",
-   "format": "open",
-   "prompt": "ضع علامة (√) أو (×) أمام العبارة الآتية مع تصويب الخطأ: لا يجوز اشتراط النقد في بيع الخيار.",
-   "answer": "خطأ، والتصويب: يجوز اشتراط النقد في بيع الخيار، وله حكم بيّنه الفقهاء.",
+   "format": "mcq",
+   "prompt": "لا يجوز اشتراط النقد في بيع الخيار.",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 21,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "id": "a|prep-3|fiqh-maliki|any|3#1",
@@ -135,22 +143,30 @@
   {
    "id": "a|prep-3|fiqh-maliki|any|8#2",
    "lessonId": "a|prep-3|fiqh-maliki|any|8",
-   "format": "open",
-   "prompt": "ضع علامة (√) أو (×) أمام العبارة الآتية مع تصويب الخطأ: الدية تكون في القتل العمد.",
-   "answer": "صواب.",
+   "format": "mcq",
+   "prompt": "الدية تكون في القتل العمد.",
+   "answer": "صح",
    "generated": true,
    "sourcePage": 74,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "id": "a|prep-3|fiqh-maliki|any|8#3",
    "lessonId": "a|prep-3|fiqh-maliki|any|8",
-   "format": "open",
-   "prompt": "ضع علامة (√) أو (×) أمام العبارة الآتية مع تصويب الخطأ: تجب الكفارة في القتل العمد.",
-   "answer": "خطأ، والتصويب: الكفارة إنما تجب في القتل الخطأ، لا في العمد.",
+   "format": "mcq",
+   "prompt": "تجب الكفارة في القتل العمد.",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 74,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|1",
@@ -194,43 +210,59 @@
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|1",
-   "format": "open",
-   "prompt": "ضع علامة (√) أمام العبارة الصحيحة وعلامة (×) أمام العبارة غير الصحيحة فيما يأتي: خيار النقيصة: هو بيع توقف لزومه على إمضاء من له الخيار.",
-   "answer": "خطأ، فهذا تعريف خيار التروي، وخيار النقيصة موجبه وجود عيب في المبيع.",
+   "format": "mcq",
+   "prompt": "خيار النقيصة: هو بيع توقف لزومه على إمضاء من له الخيار.",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 21,
    "source": "printed",
-   "id": "a|prep-3|fiqh-maliki|any|1#5"
+   "id": "a|prep-3|fiqh-maliki|any|1#5",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|1",
-   "format": "open",
-   "prompt": "ضع علامة (√) أمام العبارة الصحيحة وعلامة (×) أمام العبارة غير الصحيحة فيما يأتي: الخيار على المشورة باطل.",
-   "answer": "خطأ، فهو جائز على المشهور بشرط حضور المستشار أو قرب غيبته بحيث يحضر في زمن الخيار.",
+   "format": "mcq",
+   "prompt": "الخيار على المشورة باطل.",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 21,
    "source": "printed",
-   "id": "a|prep-3|fiqh-maliki|any|1#6"
+   "id": "a|prep-3|fiqh-maliki|any|1#6",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|1",
-   "format": "open",
-   "prompt": "ضع علامة (√) أمام العبارة الصحيحة وعلامة (×) أمام العبارة غير الصحيحة فيما يأتي: لا يجوز اشتراط النقد في بيع الخيار.",
-   "answer": "صواب.",
+   "format": "mcq",
+   "prompt": "لا يجوز اشتراط النقد في بيع الخيار.",
+   "answer": "صح",
    "generated": true,
    "sourcePage": 21,
    "source": "printed",
-   "id": "a|prep-3|fiqh-maliki|any|1#7"
+   "id": "a|prep-3|fiqh-maliki|any|1#7",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|1",
-   "format": "open",
-   "prompt": "ضع علامة (√) أمام العبارة الصحيحة وعلامة (×) أمام العبارة غير الصحيحة فيما يأتي: إذا كان المبيع بيد البائع فضمانه منه مطلقًا.",
-   "answer": "صواب.",
+   "format": "mcq",
+   "prompt": "إذا كان المبيع بيد البائع فضمانه منه مطلقًا.",
+   "answer": "صح",
    "generated": true,
    "sourcePage": 21,
    "source": "printed",
-   "id": "a|prep-3|fiqh-maliki|any|1#8"
+   "id": "a|prep-3|fiqh-maliki|any|1#8",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|2",
@@ -305,53 +337,73 @@
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|2",
-   "format": "open",
-   "prompt": "ضع علامة (√) أمام العبارة الصحيحة وعلامة (×) أمام العبارة غير الصحيحة فيما يأتي: يجوز رد القرض بأفضل منه صفة إذا كان بغير شرط.",
-   "answer": "صواب.",
+   "format": "mcq",
+   "prompt": "يجوز رد القرض بأفضل منه صفة إذا كان بغير شرط.",
+   "answer": "صح",
    "generated": true,
    "sourcePage": 31,
    "source": "printed",
-   "id": "a|prep-3|fiqh-maliki|any|2#11"
+   "id": "a|prep-3|fiqh-maliki|any|2#11",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|2",
-   "format": "open",
-   "prompt": "ضع علامة (√) أمام العبارة الصحيحة وعلامة (×) أمام العبارة غير الصحيحة فيما يأتي: يجوز رد القرض بأكثر منه عددًا أو وزنًا أو كيلًا مطلقًا.",
-   "answer": "خطأ، فإنه يجوز بشروط ثلاثة على سبيل البدل: ألا تكون الزيادة مشروطة، وألا يكون هناك وعد صريح بالزيادة، وألا تجري العادة بالزيادة.",
+   "format": "mcq",
+   "prompt": "يجوز رد القرض بأكثر منه عددًا أو وزنًا أو كيلًا مطلقًا.",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 31,
    "source": "printed",
-   "id": "a|prep-3|fiqh-maliki|any|2#12"
+   "id": "a|prep-3|fiqh-maliki|any|2#12",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|2",
-   "format": "open",
-   "prompt": "ضع علامة (√) أمام العبارة الصحيحة وعلامة (×) أمام العبارة غير الصحيحة فيما يأتي: لا يجوز بيع السلم؛ لأنه من أكل أموال الناس بالباطل.",
-   "answer": "خطأ، فالسلم جائز بالكتاب والسنة والإجماع.",
+   "format": "mcq",
+   "prompt": "لا يجوز بيع السلم؛ لأنه من أكل أموال الناس بالباطل.",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 31,
    "source": "printed",
-   "id": "a|prep-3|fiqh-maliki|any|2#13"
+   "id": "a|prep-3|fiqh-maliki|any|2#13",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|2",
-   "format": "open",
-   "prompt": "ضع علامة (√) أمام العبارة الصحيحة وعلامة (×) أمام العبارة غير الصحيحة فيما يأتي: الشراء من الصانع دائم العمل كالخباز والجزار سلمًا لا يجوز.",
-   "answer": "خطأ، فيجوز الشراء من الصانع دائم العمل جملة، كعشرة كيلو من اللحم بمبلغ خمسمائة جنيه مفرقة على عدد من الأيام.",
+   "format": "mcq",
+   "prompt": "الشراء من الصانع دائم العمل كالخباز والجزار سلمًا لا يجوز.",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 31,
    "source": "printed",
-   "id": "a|prep-3|fiqh-maliki|any|2#14"
+   "id": "a|prep-3|fiqh-maliki|any|2#14",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|2",
-   "format": "open",
-   "prompt": "ضع علامة (√) أمام العبارة الصحيحة وعلامة (×) أمام العبارة غير الصحيحة فيما يأتي: لا يشترط في الأجرة ما يشترط في ثمن البيع.",
-   "answer": "خطأ، فيشترط في الأجرة ما يشترط في ثمن المبيع.",
+   "format": "mcq",
+   "prompt": "لا يشترط في الأجرة ما يشترط في ثمن البيع.",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 31,
    "source": "printed",
-   "id": "a|prep-3|fiqh-maliki|any|2#15"
+   "id": "a|prep-3|fiqh-maliki|any|2#15",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|3",
@@ -570,43 +622,59 @@
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|5",
-   "format": "open",
-   "prompt": "ضع علامة (√) أمام العبارة الصحيحة وعلامة (×) أمام العبارة الخطأ مع تصحيح العبارة الخطأ: الهبة تمليك عين بعوض لوجه الله تعالى وابتغاء الثواب.",
-   "answer": "خطأ، فهذا تعريف الصدقة، والهبة تمليك ما فيه منفعة لوجه المعطى بغير عوض.",
+   "format": "mcq",
+   "prompt": "الهبة تمليك عين بعوض لوجه الله تعالى وابتغاء الثواب.",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 55,
    "source": "printed",
-   "id": "a|prep-3|fiqh-maliki|any|5#6"
+   "id": "a|prep-3|fiqh-maliki|any|5#6",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|5",
-   "format": "open",
-   "prompt": "ضع علامة (√) أمام العبارة الصحيحة وعلامة (×) أمام العبارة الخطأ مع تصحيح العبارة الخطأ: الصدقة تمليك عين لوجه المعطى له بعوض.",
-   "answer": "خطأ، فالصدقة تمليك ما فيه منفعة لوجه الله تعالى بغير عوض.",
+   "format": "mcq",
+   "prompt": "الصدقة تمليك عين لوجه المعطى له بعوض.",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 55,
    "source": "printed",
-   "id": "a|prep-3|fiqh-maliki|any|5#7"
+   "id": "a|prep-3|fiqh-maliki|any|5#7",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|5",
-   "format": "open",
-   "prompt": "ضع علامة (√) أمام العبارة الصحيحة وعلامة (×) أمام العبارة الخطأ مع تصحيح العبارة الخطأ: لا يجوز للواهب الرجوع في الهبة مطلقًا أبًا كان أو غيره.",
-   "answer": "خطأ، فيجوز الرجوع للأب فيما وهب لولده، وكذلك للأم بشرط ألا يكون الولد يتيمًا.",
+   "format": "mcq",
+   "prompt": "لا يجوز للواهب الرجوع في الهبة مطلقًا أبًا كان أو غيره.",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 55,
    "source": "printed",
-   "id": "a|prep-3|fiqh-maliki|any|5#8"
+   "id": "a|prep-3|fiqh-maliki|any|5#8",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|5",
-   "format": "open",
-   "prompt": "ضع علامة (√) أمام العبارة الصحيحة وعلامة (×) أمام العبارة الخطأ مع تصحيح العبارة الخطأ: الرهن دفع مال على سبيل التبرع.",
-   "answer": "خطأ، فالرهن دفع مال توثقًا في حق.",
+   "format": "mcq",
+   "prompt": "الرهن دفع مال على سبيل التبرع.",
+   "answer": "خطأ",
    "generated": true,
    "sourcePage": 55,
    "source": "printed",
-   "id": "a|prep-3|fiqh-maliki|any|5#9"
+   "id": "a|prep-3|fiqh-maliki|any|5#9",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|5",
@@ -1683,23 +1751,31 @@
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|16",
-   "format": "open",
-   "prompt": "ضع علامة (√) أو (×) مع تصويب الخطأ: الدية تكون في القتل العمد.",
-   "answer": "(×) خطأ، فالدية تكون في القتل الخطأ، وأما القتل العمد ففيه القصاص، إلا إذا عفا أولياء الدم على الدية.",
+   "format": "mcq",
+   "prompt": "الدية تكون في القتل العمد.",
+   "answer": "خطأ",
    "generated": true,
    "source": "printed",
    "sourcePage": 147,
-   "id": "a|prep-3|fiqh-maliki|any|16#4"
+   "id": "a|prep-3|fiqh-maliki|any|16#4",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|16",
-   "format": "open",
-   "prompt": "ضع علامة (√) أو (×) مع تصويب الخطأ: المدعي عليه هو منكر الدعوى.",
-   "answer": "(√) صحيحة، فالمدعي هو من يطلب حقًّا لنفسه، والمدعى عليه هو المنكر الذي تُطلب منه اليمين.",
+   "format": "mcq",
+   "prompt": "المدعي عليه هو منكر الدعوى.",
+   "answer": "صح",
    "generated": true,
    "source": "printed",
    "sourcePage": 147,
-   "id": "a|prep-3|fiqh-maliki|any|16#5"
+   "id": "a|prep-3|fiqh-maliki|any|16#5",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|16",
@@ -2133,23 +2209,31 @@
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|16",
-   "format": "open",
-   "prompt": "ضع علامة (√) أو (×) مع تصويب الخطأ: الوصية للوارث جائزة.",
-   "answer": "(×) خطأ، فلا تصح الوصية للوارث إلا بإجازة بقية الورثة، لأن الوارث له نصيب مقدر في الشرع.",
+   "format": "mcq",
+   "prompt": "الوصية للوارث جائزة.",
+   "answer": "خطأ",
    "generated": true,
    "source": "printed",
    "sourcePage": 145,
-   "id": "a|prep-3|fiqh-maliki|any|16#9"
+   "id": "a|prep-3|fiqh-maliki|any|16#9",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|16",
-   "format": "open",
-   "prompt": "ضع علامة (√) أو (×) مع تصويب الخطأ: المرهون هو الدين.",
-   "answer": "(×) خطأ، فالمرهون هو العين التي تُدفع توثقًا في الحق، وأما الدين فهو المرهون فيه.",
+   "format": "mcq",
+   "prompt": "المرهون هو الدين.",
+   "answer": "خطأ",
    "generated": true,
    "source": "printed",
    "sourcePage": 145,
-   "id": "a|prep-3|fiqh-maliki|any|16#10"
+   "id": "a|prep-3|fiqh-maliki|any|16#10",
+   "options": [
+    "صح",
+    "خطأ"
+   ]
   }
  ],
  "perLesson": [
@@ -2161,12 +2245,12 @@
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|1",
    "title": "الجُزَاف",
-   "count": 0
+   "count": 4
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|2",
    "title": "القرض",
-   "count": 2
+   "count": 9
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|3",
@@ -2181,7 +2265,7 @@
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|5",
    "title": "باب الهبة والصدقة",
-   "count": 0
+   "count": 4
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|6",
@@ -2196,7 +2280,7 @@
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|8",
    "title": "حد الحرابة",
-   "count": 0
+   "count": 2
   },
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|9",
@@ -2236,7 +2320,7 @@
   {
    "lessonId": "a|prep-3|fiqh-maliki|any|16",
    "title": "نماذج استرشادية",
-   "count": 1
+   "count": 5
   }
  ],
  "lessons": [
