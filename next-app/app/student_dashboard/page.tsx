@@ -12,17 +12,18 @@ import { Suspense } from 'react';
 import { GraduationCap } from 'lucide-react';
 import { useSession } from '../session';
 import { StudentQuestionsList } from '../_lib/student-questions-list';
-import type { EducationSystemKey } from '../_lib/path-filter';
+import { availableSystemsFor, type EducationSystemKey } from '../_lib/path-filter';
 
-const SYSTEMS: EducationSystemKey[] = ['general', 'azhar', 'baccalaureate'];
 
 function Dashboard() {
   const { role } = useSession();
   const params = useSearchParams();
   // المرحلة والنظام بييجوا من جلسة الطالب. في وضع التطوير ينفع يتحددوا من العنوان للمعاينة.
   const stageId = params.get('stage') || 'sec-3';
-  const asked = params.get('system');
-  const system: EducationSystemKey = SYSTEMS.includes(asked as EducationSystemKey) ? (asked as EducationSystemKey) : 'general';
+  // النظام لازم يكون متاح للمرحلة: البكالوريا في تانية ثانوي بس.
+  const systems = availableSystemsFor(stageId);
+  const asked = params.get('system') as EducationSystemKey | null;
+  const system: EducationSystemKey = asked && systems.includes(asked) ? asked : 'general';
 
   // اللغة التانية بتيجي من academicPath في جلسة الطالب؛ في التطوير من العنوان.
   const secondLanguage = params.get('lang') || undefined;

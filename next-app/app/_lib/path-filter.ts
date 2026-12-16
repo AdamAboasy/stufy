@@ -45,6 +45,14 @@ export const partsOf = (bookKey: string): Parts => {
 export const systemOfBank = (bookKey: string): EducationSystemKey | null =>
   PREFIX_SYSTEM[partsOf(bookKey).prefix] ?? null;
 
+/**
+ * الأنظمة المتاحة لكل مرحلة. البكالوريا مالهاش بنوك غير في تانية ثانوي
+ * (٢٣ بنك)، فاختيارها في مرحلة تانية مش هيوري حاجة — والاختيار نفسه ما
+ * يتعرضش برّه المرحلة دي.
+ */
+export const availableSystemsFor = (stageId?: string): EducationSystemKey[] =>
+  stageId === 'sec-2' ? ['general', 'azhar', 'baccalaureate'] : ['general', 'azhar'];
+
 export interface PathFilter {
   stageId?: string;
   system?: EducationSystemKey | null;
