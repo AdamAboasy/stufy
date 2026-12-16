@@ -1,0 +1,6 @@
+/** @type {import('next').NextConfig} */
+export default {
+  // المكوّنات بتتشارك من ../src، فNext لازم يترجم ملفات برّه مجلد التطبيق
+  experimental: { externalDir: true },
+  reactStrictMode: true
+};
