@@ -373,6 +373,17 @@
    "source": "authored"
   },
   {
+   "lessonId": "g|sec-2|math-pure|en|4",
+   "format": "open",
+   "prompt": "كيف يعتمد حل معادلات القيمة المطلقة على خصائص الدوال التي درستها في 1-1 و1-2؟",
+   "answer": "لأن القيمة المطلقة دالة معرّفة على فترتين، فيُحلّ كل فرع على حدة وفق مجال الدالة وخصائصها.",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored",
+   "sourceNote": "سؤال ربط بدرس سابق",
+   "id": "g|sec-2|math-pure|en|4#7"
+  },
+  {
    "id": "g|sec-2|math-pure|en|5#1",
    "lessonId": "g|sec-2|math-pure|en|5",
    "format": "blank",
@@ -553,6 +564,17 @@
    "source": "authored"
   },
   {
+   "lessonId": "g|sec-2|math-pure|en|7",
+   "format": "open",
+   "prompt": "أي درس سابق تحتاجه لحل المعادلات الأسية؟ ولماذا؟",
+   "answer": "تحتاج خواص اللوغاريتمات (الدرس 2-6) لأن أخذ لوغاريتم الطرفين يحوّل الأس المجهول إلى معامل قابل للحل.",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored",
+   "sourceNote": "سؤال ربط بدرس سابق",
+   "id": "g|sec-2|math-pure|en|7#7"
+  },
+  {
    "id": "g|sec-2|math-pure|en|8#1",
    "lessonId": "g|sec-2|math-pure|en|8",
    "format": "blank",
@@ -611,6 +633,17 @@
    "generated": true,
    "sourcePage": 70,
    "source": "authored"
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|8",
+   "format": "open",
+   "prompt": "ما العلاقة بين الدرس 2-4 (الدالة العكسية) والدرس 2-5 (الدالة اللوغاريتمية)؟",
+   "answer": "الدالة اللوغاريتمية هي التطبيق المباشر لمفهوم الدالة العكسية على الدالة الأسية.",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored",
+   "sourceNote": "سؤال ربط بدرس سابق",
+   "id": "g|sec-2|math-pure|en|8#7"
   },
   {
    "id": "g|sec-2|math-pure|en|9#1",
@@ -673,6 +706,17 @@
    "source": "authored"
   },
   {
+   "lessonId": "g|sec-2|math-pure|en|9",
+   "format": "open",
+   "prompt": "كيف ترتبط الدالة اللوغاريتمية بالدالة الأسية التي درستها في الدرس 2-2؟",
+   "answer": "اللوغاريتم هو الدالة العكسية للدالة الأسية؛ فمن y = a^x نحصل على x = log_a y، ولذلك تُستخدم اللوغاريتمات في حل المعادلات الأسية.",
+   "generated": true,
+   "sourcePage": 72,
+   "source": "authored",
+   "sourceNote": "سؤال ربط بدرس سابق",
+   "id": "g|sec-2|math-pure|en|9#7"
+  },
+  {
    "id": "g|sec-2|math-pure|en|10#1",
    "lessonId": "g|sec-2|math-pure|en|10",
    "format": "blank",
@@ -731,6 +775,17 @@
    "generated": true,
    "sourcePage": 82,
    "source": "authored"
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|10",
+   "format": "open",
+   "prompt": "كيف تعتمد خواص اللوغاريتمات التي درستها هنا على الأسس الكسرية في الدرس 2-1؟",
+   "answer": "لأن اللوغاريتم يعكس عملية رفع الأساس إلى أس، فخاصية log(a^m) = m·log a هي ترجمة مباشرة لقواعد ضرب الأسس والأسس الكسرية.",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored",
+   "sourceNote": "سؤال ربط بدرس سابق",
+   "id": "g|sec-2|math-pure|en|10#7"
   },
   {
    "id": "g|sec-2|math-pure|en|11#1",
@@ -841,6 +896,17 @@
    "generated": true,
    "sourcePage": 98,
    "source": "authored"
+  },
+  {
+   "lessonId": "g|sec-2|math-pure|en|12",
+   "format": "open",
+   "prompt": "كيف يساعدك التمثيل البياني في الدرس 1-4 على فهم إيجاد النهاية جبريًّا؟",
+   "answer": "التمثيل البياني يوضح سلوك الدالة قرب النقطة (اقتراب القيم من عدد معين)، والحساب الجبري يثبت ذلك الحدّ بدقة.",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored",
+   "sourceNote": "سؤال ربط بدرس سابق",
+   "id": "g|sec-2|math-pure|en|12#6"
   },
   {
    "id": "g|sec-2|math-pure|en|13#1",
@@ -1073,6 +1139,17 @@
    "source": "authored"
   },
   {
+   "lessonId": "g|sec-2|math-pure|en|16",
+   "format": "open",
+   "prompt": "كيف يرتبط تعريف الاتصال بدرس وجود النهاية عند نقطة (3-5)؟",
+   "answer": "الاتصال يشترط وجود النهاية عند النقطة وأن تساوي قيمة الدالة عندها؛ فوجود النهاية شرط لازم للاتصال وليس كافيًا وحده.",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "authored",
+   "sourceNote": "سؤال ربط بدرس سابق",
+   "id": "g|sec-2|math-pure|en|16#7"
+  },
+  {
    "id": "g|sec-2|math-pure|en|17#1",
    "lessonId": "g|sec-2|math-pure|en|17",
    "format": "blank",
@@ -1223,61 +1300,6 @@
    "source": "authored"
   },
   {
-   "lessonId": "g|sec-2|math-pure|en|9",
-   "format": "open",
-   "prompt": "كيف ترتبط الدالة اللوغاريتمية بالدالة الأسية التي درستها في الدرس 2-2؟",
-   "answer": "اللوغاريتم هو الدالة العكسية للدالة الأسية؛ فمن y = a^x نحصل على x = log_a y، ولذلك تُستخدم اللوغاريتمات في حل المعادلات الأسية.",
-   "generated": true,
-   "sourcePage": 72,
-   "source": "authored",
-   "sourceNote": "سؤال ربط بدرس سابق",
-   "id": "g|sec-2|math-pure|en|9#7"
-  },
-  {
-   "lessonId": "g|sec-2|math-pure|en|10",
-   "format": "open",
-   "prompt": "كيف تعتمد خواص اللوغاريتمات التي درستها هنا على الأسس الكسرية في الدرس 2-1؟",
-   "answer": "لأن اللوغاريتم يعكس عملية رفع الأساس إلى أس، فخاصية log(a^m) = m·log a هي ترجمة مباشرة لقواعد ضرب الأسس والأسس الكسرية.",
-   "generated": true,
-   "sourcePage": 78,
-   "source": "authored",
-   "sourceNote": "سؤال ربط بدرس سابق",
-   "id": "g|sec-2|math-pure|en|10#7"
-  },
-  {
-   "lessonId": "g|sec-2|math-pure|en|7",
-   "format": "open",
-   "prompt": "أي درس سابق تحتاجه لحل المعادلات الأسية؟ ولماذا؟",
-   "answer": "تحتاج خواص اللوغاريتمات (الدرس 2-6) لأن أخذ لوغاريتم الطرفين يحوّل الأس المجهول إلى معامل قابل للحل.",
-   "generated": true,
-   "sourcePage": 63,
-   "source": "authored",
-   "sourceNote": "سؤال ربط بدرس سابق",
-   "id": "g|sec-2|math-pure|en|7#7"
-  },
-  {
-   "lessonId": "g|sec-2|math-pure|en|16",
-   "format": "open",
-   "prompt": "كيف يرتبط تعريف الاتصال بدرس وجود النهاية عند نقطة (3-5)؟",
-   "answer": "الاتصال يشترط وجود النهاية عند النقطة وأن تساوي قيمة الدالة عندها؛ فوجود النهاية شرط لازم للاتصال وليس كافيًا وحده.",
-   "generated": true,
-   "sourcePage": 119,
-   "source": "authored",
-   "sourceNote": "سؤال ربط بدرس سابق",
-   "id": "g|sec-2|math-pure|en|16#7"
-  },
-  {
-   "lessonId": "g|sec-2|math-pure|en|12",
-   "format": "open",
-   "prompt": "كيف يساعدك التمثيل البياني في الدرس 1-4 على فهم إيجاد النهاية جبريًّا؟",
-   "answer": "التمثيل البياني يوضح سلوك الدالة قرب النقطة (اقتراب القيم من عدد معين)، والحساب الجبري يثبت ذلك الحدّ بدقة.",
-   "generated": true,
-   "sourcePage": 95,
-   "source": "authored",
-   "sourceNote": "سؤال ربط بدرس سابق",
-   "id": "g|sec-2|math-pure|en|12#6"
-  },
-  {
    "lessonId": "g|sec-2|math-pure|en|18",
    "format": "open",
    "prompt": "كيف يرتبط قانون جيب التمام بقانون الجيب الذي درسته قبله؟",
@@ -1287,105 +1309,102 @@
    "source": "authored",
    "sourceNote": "سؤال ربط بدرس سابق",
    "id": "g|sec-2|math-pure|en|18#10"
-  },
-  {
-   "lessonId": "g|sec-2|math-pure|en|4",
-   "format": "open",
-   "prompt": "كيف يعتمد حل معادلات القيمة المطلقة على خصائص الدوال التي درستها في 1-1 و1-2؟",
-   "answer": "لأن القيمة المطلقة دالة معرّفة على فترتين، فيُحلّ كل فرع على حدة وفق مجال الدالة وخصائصها.",
-   "generated": true,
-   "sourcePage": 42,
-   "source": "authored",
-   "sourceNote": "سؤال ربط بدرس سابق",
-   "id": "g|sec-2|math-pure|en|4#7"
-  },
-  {
-   "lessonId": "g|sec-2|math-pure|en|8",
-   "format": "open",
-   "prompt": "ما العلاقة بين الدرس 2-4 (الدالة العكسية) والدرس 2-5 (الدالة اللوغاريتمية)؟",
-   "answer": "الدالة اللوغاريتمية هي التطبيق المباشر لمفهوم الدالة العكسية على الدالة الأسية.",
-   "generated": true,
-   "sourcePage": 67,
-   "source": "authored",
-   "sourceNote": "سؤال ربط بدرس سابق",
-   "id": "g|sec-2|math-pure|en|8#7"
   }
  ],
  "perLesson": [
   {
    "lessonId": "g|sec-2|math-pure|en|0",
+   "title": "1-1 The real functions",
    "count": 13
   },
   {
    "lessonId": "g|sec-2|math-pure|en|1",
+   "title": "1-2 Some properties of functions",
    "count": 6
   },
   {
    "lessonId": "g|sec-2|math-pure|en|2",
+   "title": "1-3 Monotony of function",
    "count": 6
   },
   {
    "lessonId": "g|sec-2|math-pure|en|3",
+   "title": "1-4 Graphical representation of functions",
    "count": 6
   },
   {
    "lessonId": "g|sec-2|math-pure|en|4",
+   "title": "1-5 Solving Absolute Value Equations and Inequalities",
    "count": 6
   },
   {
    "lessonId": "g|sec-2|math-pure|en|5",
+   "title": "2-1 Rational exponents",
    "count": 6
   },
   {
    "lessonId": "g|sec-2|math-pure|en|6",
+   "title": "2-2 Exponential Function and its Application",
    "count": 6
   },
   {
    "lessonId": "g|sec-2|math-pure|en|7",
+   "title": "2-3 Exponential Equations",
    "count": 6
   },
   {
    "lessonId": "g|sec-2|math-pure|en|8",
+   "title": "2-4 The inverse function",
    "count": 6
   },
   {
    "lessonId": "g|sec-2|math-pure|en|9",
+   "title": "2-5 Logarithmic function and its graph",
    "count": 6
   },
   {
    "lessonId": "g|sec-2|math-pure|en|10",
+   "title": "2-6 Some properties of logarithms",
    "count": 6
   },
   {
    "lessonId": "g|sec-2|math-pure|en|11",
+   "title": "3-1 Introduction to limits of functions",
    "count": 6
   },
   {
    "lessonId": "g|sec-2|math-pure|en|12",
+   "title": "3-2 Finding the limit of a function algebraically",
    "count": 5
   },
   {
    "lessonId": "g|sec-2|math-pure|en|13",
+   "title": "3-3 Limit of a function at infinity",
    "count": 6
   },
   {
    "lessonId": "g|sec-2|math-pure|en|14",
+   "title": "3-4 Limits of trigonometric functions",
    "count": 6
   },
   {
    "lessonId": "g|sec-2|math-pure|en|15",
+   "title": "3-5 Existence of limit of a function at a point",
    "count": 5
   },
   {
    "lessonId": "g|sec-2|math-pure|en|16",
+   "title": "3-6 Continuity",
    "count": 6
   },
   {
    "lessonId": "g|sec-2|math-pure|en|17",
+   "title": "4-1 The sine rule",
    "count": 6
   },
   {
    "lessonId": "g|sec-2|math-pure|en|18",
+   "title": "4-2 The cosine rule",
    "count": 6
   }
  ],
@@ -1505,6 +1524,6 @@
    "pageTo": 144
   }
  ],
- "sourceNoteAr": "الملف صورة ممسوحة من الطبعة الإنجليزية (probe: image-only)، فقُرئت الصفحات من صور مرندرة (150 نقطة/بوصة) لا من الـOCR، لأن الكتاب رياضيات والـOCR يشوّه الرموز. الإزاحة +4 (pdf 12 = المطبوعة 8). كل بند تمرين مطبوع في صفحة تمارين الدرس، وأرقامه أُزيلت والصياغة صياغة الكتاب. الإجابات محسوبة ومتحققة مرتين بقواعد الدرس نفسه (مجال خارج القسمة والجذر، وتركيب الدوال). تمارين الدرس 1-1 المطبوعة منقولة بنصها (بنود المجال وتركيب الدوال). باقي الدروس تمارينها رسم بياني مش قابلة للتحويل لبند بإجابة واحدة، فاتغطت ببنود مولّدة (source: authored) على القواعد اللي الدرس نفسه بيقررها — خواص الدوال، الرتابة، التحويلات، القيمة المطلقة، الأسس الكسرية، الدوال الأسية واللوغاريتمية وخواصها، النهايات (الجبرية، عند اللانهاية، المثلثية، وجود النهاية) والاتصال، وقانونَي الجيب وجيب التمام — وكل إجابة أُعيد حسابها وتحققت مرتين.",
+ "sourceNoteAr": "الملف صورة ممسوحة من الطبعة الإنجليزية (probe: image-only)، فقُرئت الصفحات من صور مرندرة (150 نقطة/بوصة) لا من الOCR، لأن الكتاب رياضيات والOCR يشوّه الرموز. الإزاحة +4 (pdf 12 = المطبوعة 8). كل بند تمرين مطبوع في صفحة تمارين الدرس، وأرقامه أُزيلت والصياغة صياغة الكتاب. الإجابات محسوبة ومتحققة مرتين بقواعد الدرس نفسه (مجال خارج القسمة والجذر، وتركيب الدوال). تمارين الدرس 1-1 المطبوعة منقولة بنصها (بنود المجال وتركيب الدوال). باقي الدروس تمارينها رسم بياني مش قابلة للتحويل لبند بإجابة واحدة، فاتغطت ببنود مولّدة (source: authored) على القواعد اللي الدرس نفسه بيقررها — خواص الدوال، الرتابة، التحويلات، القيمة المطلقة، الأسس الكسرية، الدوال الأسية واللوغاريتمية وخواصها، النهايات (الجبرية، عند اللانهاية، المثلثية، وجود النهاية) والاتصال، وقانونَي الجيب وجيب التمام — وكل إجابة أُعيد حسابها وتحققت مرتين.",
  "sourceNoteEn": "The PDF is an image-only scan of the English edition (probe: image-only), so every page was read from a rendered page image (150 dpi), never from OCR: this is a mathematics book and OCR mangles symbols. Offset +4 (PDF p12 = printed p8). Every item is a printed exercise from the lesson's exercise page; the printed numbering is stripped and the book's own wording is kept. Answers were computed and checked twice against the rules the lesson states (domain of a quotient/root, composition of functions). The printed exercises of lesson 1-1 are carried verbatim (domain and composition items). The other lessons' exercise pages are graphing tasks that cannot be transcribed into one-answer items, so those lessons carry authored items (source: authored) generated on the rules the lesson itself states - properties of functions, monotony, transformations, absolute value, rational exponents, exponentials, logarithms and their properties, limits (algebraic, at infinity, trigonometric, existence) and continuity, sine and cosine rules - with every answer recomputed and checked twice."
 }

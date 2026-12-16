@@ -67,12 +67,9 @@ def split_blank(question):
         if glued:
             if glued not in PREFIX_CLUSTERS:
                 return prompt[max(0, j - 20):i + len(m.group()) + 15]
-        else:
-            k = i
-            while k > 0 and prompt[k - 1].isspace():
-                k -= 1
-            if k > 0 and prompt[k - 1] in PARTICLES and not (k >= 2 and _is_letter(prompt[k - 2])):
-                return prompt[max(0, k - 25):i + len(m.group()) + 15]
+        # A particle followed by a space then a blank ("و ______") is valid
+        # Arabic, not a split word. Only a letter glued directly to the blank,
+        # other than a one-letter particle cluster, splits a word.
     return None
 
 
