@@ -13459,6 +13459,86 @@
    "source": "authored"
   },
   {
+   "id": "b|sec-2|math|fr|14#57",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "open",
+   "prompt": "Résolvez dans ℂ l'équation x² = −8, en donnant les solutions sous forme algébrique.",
+   "answer": "x = ±√(−8) = ±i√8 = ±2i√2, donc x = 2i√2 ou x = −2i√2.",
+   "generated": true,
+   "sourcePage": 116,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#58",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "blank",
+   "prompt": "Les solutions de l'équation x² = a (avec a > 0) sont ______.",
+   "answer": "x = ±√a",
+   "generated": true,
+   "sourcePage": 116,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#59",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "blank",
+   "prompt": "Pour résoudre (x + m)² = a on écrit x + m = ±√a, d'où ______.",
+   "answer": "x = −m ± √a",
+   "generated": true,
+   "sourcePage": 116,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#60",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "blank",
+   "prompt": "Les solutions de l'équation-produit (ax − b)(cx − d) = 0 sont ______.",
+   "answer": "x = b/a ou x = d/c",
+   "generated": true,
+   "sourcePage": 117,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#61",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "blank",
+   "prompt": "Dans x² + 4x + 13 = 0, le discriminant vaut Δ = ______.",
+   "answer": "Δ = 16 − 52 = −36",
+   "generated": true,
+   "sourcePage": 118,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#62",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "blank",
+   "prompt": "Résolvez dans ℂ : x² + 4x + 13 = 0. Les solutions sont ______.",
+   "answer": "x = −2 ± 3i (car Δ = −36 et √Δ = 6i)",
+   "generated": true,
+   "sourcePage": 118,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#63",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "open",
+   "prompt": "Comment traite-t-on une racine carrée d'un radicant négatif dans la résolution d'une équation du second degré ?",
+   "answer": "On exprime d'abord la racine carrée en fonction de i : √Δ = i√(−Δ) quand Δ < 0, puis on écrit les deux solutions complexes conjuguées.",
+   "generated": true,
+   "sourcePage": 116,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|14#64",
+   "lessonId": "b|sec-2|math|fr|14",
+   "format": "blank",
+   "prompt": "Une équation du second degré ax² + bx + c = 0 dont le discriminant est nul admet ______ solution(s) réelle(s).",
+   "answer": "une solution réelle double",
+   "generated": true,
+   "sourcePage": 118,
+   "source": "authored"
+  },
+  {
    "id": "b|sec-2|math|fr|15#1",
    "lessonId": "b|sec-2|math|fr|15",
    "format": "open",
@@ -14275,6 +14355,156 @@
    "source": "authored"
   },
   {
+   "id": "b|sec-2|math|fr|15#56",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "blank",
+   "prompt": "Théorème du reste : le reste de la division d'un polynôme P(x) par x − a est ______.",
+   "answer": "P(a)",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#57",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "blank",
+   "prompt": "Le reste de la division de P(x) par ax − b est ______.",
+   "answer": "P(b/a)",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#58",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "blank",
+   "prompt": "Reste de la division de x³ + 2x² − 3x − 4 par x + 2 : ______.",
+   "answer": "P(−2) = −8 + 8 + 6 − 4 = 2",
+   "generated": true,
+   "sourcePage": 135,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#59",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "blank",
+   "prompt": "Reste de la division de 3x³ + 2x² − 5x + 6 par x − 1 : ______.",
+   "answer": "P(1) = 3 + 2 − 5 + 6 = 6",
+   "generated": true,
+   "sourcePage": 135,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#60",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "blank",
+   "prompt": "Reste de la division de 6x³ − x² + x − 2 par 3x − 2 : ______.",
+   "answer": "P(2/3) = 0 : le diviseur 3x − 2 est donc un facteur du polynôme",
+   "generated": true,
+   "sourcePage": 135,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#61",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "blank",
+   "prompt": "Reste de la division de 4x³ − 2x² − 4x + 3 par 2x + 1 : ______.",
+   "answer": "P(−1/2) = −1/2 − 1/2 + 2 + 3 = 4",
+   "generated": true,
+   "sourcePage": 135,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#62",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "blank",
+   "prompt": "Si le reste de la division de x³ − x² + ax − 4 par x + 1 vaut −2, alors a = ______.",
+   "answer": "P(−1) = −6 − a = −2, donc a = −4",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#63",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "blank",
+   "prompt": "Si le reste de la division de x³ + 4x² − 5x + a par x + 3 vaut 8, alors a = ______.",
+   "answer": "P(−3) = 24 + a = 8, donc a = −16",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#64",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "blank",
+   "prompt": "Si x³ − 3x² + 4x + a est divisible par x − 2, alors a = ______.",
+   "answer": "P(2) = 4 + a = 0, donc a = −4",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#65",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "blank",
+   "prompt": "Reste de la division de 3x⁴ − 8x³ − 5x² + 12 par 3x − 2 : ______.",
+   "answer": "P(2/3) = 8",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#66",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "blank",
+   "prompt": "Si le reste de la division de x³ + ax² + 3x + 1 par x + 3 vaut 4, alors a = ______.",
+   "answer": "P(−3) = 9a − 35 = 4, donc a = 13/3",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#67",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "blank",
+   "prompt": "Reste de la division de x³ − 5x² + 4x − 1 par 2x − 1 : ______.",
+   "answer": "P(1/2) = 1/8 − 5/4 + 2 − 1 = −1/8",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#68",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "blank",
+   "prompt": "Si le reste de la division de x³ + ax² + 3x + 1 par x − 3 vaut 1, alors a = ______.",
+   "answer": "P(3) = 37 + 9a = 1, donc a = −4",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#69",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "open",
+   "prompt": "Théorème des facteurs : à quelle condition x − a est-il un facteur du polynôme P(x) ?",
+   "answer": "x − a est un facteur de P(x) si et seulement si P(a) = 0, c'est-à-dire si a est une racine de P.",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|15#70",
+   "lessonId": "b|sec-2|math|fr|15",
+   "format": "open",
+   "prompt": "Pourquoi, pour diviser par 3x − 2, faut-il substituer x = 2/3 et non x = 2 dans P ?",
+   "answer": "Parce que le reste de la division par ax − b vaut P(b/a) ; ici a = 3 et b = 2, donc on substitue x = 2/3.",
+   "generated": true,
+   "sourcePage": 134,
+   "source": "authored"
+  },
+  {
    "id": "b|sec-2|math|fr|16#1",
    "lessonId": "b|sec-2|math|fr|16",
    "format": "open",
@@ -15004,6 +15234,116 @@
    "answer": "5 racines",
    "generated": true,
    "sourcePage": 144,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#54",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "blank",
+   "prompt": "Résolvez dans ℂ : x³ + 6x² + 11x + 6 = 0. Les solutions sont ______.",
+   "answer": "x = −1, −2, −3 (car x³ + 6x² + 11x + 6 = (x + 1)(x + 2)(x + 3))",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#55",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "blank",
+   "prompt": "Résolvez dans ℂ : x³ + 3x² − 4x − 12 = 0. Les solutions sont ______.",
+   "answer": "x = −3, 2, −2 (on factorise par groupement : (x + 3)(x² − 4))",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#56",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "blank",
+   "prompt": "Résolvez dans ℂ : 3x³ − 2x² − 3x + 2 = 0. Les solutions sont ______.",
+   "answer": "x = 2/3, 1, −1 (car (3x − 2)(x² − 1) = 0)",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#57",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "blank",
+   "prompt": "Résolvez dans ℂ : x³ + 4x² + 2x − 4 = 0. Les solutions sont ______.",
+   "answer": "x = −2 et x = −1 ± √3 (car (x + 2)(x² + 2x − 2) = 0)",
+   "generated": true,
+   "sourcePage": 145,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#58",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "blank",
+   "prompt": "Résolvez dans ℂ : x³ − 4x² + 9x − 10 = 0. Les solutions sont ______.",
+   "answer": "x = 2 et x = 1 ± 2i (car (x − 2)(x² − 2x + 5) = 0)",
+   "generated": true,
+   "sourcePage": 145,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#59",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "blank",
+   "prompt": "Résolvez dans ℂ : 3x³ + x² − 8x + 4 = 0. Les solutions sont ______.",
+   "answer": "x = 1, 2/3, −2 (car (x − 1)(3x − 2)(x + 2) = 0)",
+   "generated": true,
+   "sourcePage": 143,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#60",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "blank",
+   "prompt": "Résolvez dans ℂ : 2x³ − 3x² − x − 2 = 0. Les solutions sont ______.",
+   "answer": "x = 2 et x = (−1 ± i√7)/4 (car (x − 2)(2x² + x + 1) = 0)",
+   "generated": true,
+   "sourcePage": 143,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#61",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "blank",
+   "prompt": "Résolvez dans ℂ : x³ − x² − 16x − 20 = 0. Les solutions sont ______.",
+   "answer": "x = 5 et x = −2 (racine double), car (x + 2)²(x − 5) = 0",
+   "generated": true,
+   "sourcePage": 143,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#62",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "blank",
+   "prompt": "Résolvez dans ℂ : x⁴ − 10x³ + 35x² − 50x + 24 = 0. Les solutions sont ______.",
+   "answer": "x = 1, 2, 3, 4",
+   "generated": true,
+   "sourcePage": 143,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#63",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "open",
+   "prompt": "Combien une équation de degré n possède-t-elle de solutions dans ℂ, et comment les compte-t-on ?",
+   "answer": "Elle possède toujours n solutions dans l'ensemble des nombres complexes, en comptant les multiplicités.",
+   "generated": true,
+   "sourcePage": 142,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|16#64",
+   "lessonId": "b|sec-2|math|fr|16",
+   "format": "blank",
+   "prompt": "Une équation quartique où n'apparaissent que x⁴, x² et un terme constant se résout en posant ______.",
+   "answer": "y = x²",
+   "generated": true,
+   "sourcePage": 142,
    "source": "authored"
   },
   {
@@ -18483,17 +18823,17 @@
   {
    "lessonId": "b|sec-2|math|fr|14",
    "title": "Concept 2 Équations du second degré",
-   "count": 35
+   "count": 41
   },
   {
    "lessonId": "b|sec-2|math|fr|15",
    "title": "Concept 3 Théorèmes sur les polynômes",
-   "count": 45
+   "count": 58
   },
   {
    "lessonId": "b|sec-2|math|fr|16",
    "title": "Concept 4 Équations de degré supérieur",
-   "count": 34
+   "count": 44
   },
   {
    "lessonId": "b|sec-2|math|fr|17",
