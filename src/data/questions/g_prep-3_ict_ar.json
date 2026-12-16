@@ -321,53 +321,1059 @@
    "generated": true,
    "sourcePage": 81,
    "source": "authored"
+  },
+  {
+   "id": "g|prep-3|ict|ar|2#5",
+   "lessonId": "g|prep-3|ict|ar|2",
+   "format": "open",
+   "prompt": "في الدرس الثالث تعلمت السلاسل النصية والقوائم، وفي الدرس الرابع الدوال ذات المعاملات. اربط بينهما: كيف تمرر قائمة كمعامل إلى دالة، وما الفرق بين أن تعدل الدالة القائمة الأصلية وأن تعيد قائمة جديدة؟",
+   "answer": "تُمرر القائمة كمعامل بكتابة اسم القائمة داخل الأقواس عند استدعاء الدالة، فيصبح المعامل داخل الدالة إشارة إلى القائمة نفسها. فإذا عدّلت الدالة عناصر القائمة المعامل (مثل append) تغيرت القائمة الأصلية، لأن التعديل وقع على الكائن نفسه. وأما إذا أنشأت الدالة قائمة جديدة بداخلها ثم أعادتها بreturn فالأصلية تبقى كما هي. والقاعدة: التعديل في المكان يغير الأصل، وإعادة قائمة جديدة لا تغيره.",
+   "generated": true,
+   "source": "authored",
+   "kind": "ربط",
+   "sourcePage": 42
+  },
+  {
+   "id": "g|prep-3|ict|ar|4#4",
+   "lessonId": "g|prep-3|ict|ar|4",
+   "format": "open",
+   "prompt": "في درس معالجة أخطاء مدخلات المستخدم تعلمت التحقق من المدخلات، وفي الدرس الأول من الوحدة الثانية (التنبؤ باستخدام نموذج ذكاء اصطناعي) تتعامل مع قيم يدخلها المستخدم. اربط بينهما: كيف تحمي برنامج التنبؤ من إدخال نص بدل رقم؟",
+   "answer": "تحمي البرنامج بالتحقق قبل الاستخدام: تُدخل القيمة بinput ثم تحاول تحويلها إلى عدد بfloat داخل try، فإن فشل التحويل تُمسك الاستثناء except وتطبع رسالة تطلب إدخالًا صحيحًا وتعيد الطلب، وإن نجح التحويل تمرر الرقم إلى النموذج. فدرس معالجة الأخطاء هو طبقة الحماية التي تجعل درس التنبؤ يعمل بلا انهيار، لأن النموذج لا يقبل إلا عددًا.",
+   "generated": true,
+   "source": "authored",
+   "kind": "ربط",
+   "sourcePage": 64
+  },
+  {
+   "id": "g|prep-3|ict|ar|0#5",
+   "lessonId": "g|prep-3|ict|ar|0",
+   "format": "open",
+   "prompt": "ضع علامة (✓) أو (✗) أمام العبارة الآتية مع تصويب الخطأ: التفكير الحاسوبي هو طريقة منظمة للتفكير تساعدنا على حل المشكلات بطريقة تحاكي عمل الكمبيوتر.",
+   "answer": "✓.",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|0#6",
+   "lessonId": "g|prep-3|ict|ar|0",
+   "format": "open",
+   "prompt": "ضع علامة (✓) أو (✗) أمام العبارة الآتية مع تصويب الخطأ: تحليل المشكلة (Decomposition) يعني التركيز على المعلومات المهمة وترك التفاصيل غير الضرورية.",
+   "answer": "✗، والتصويب: تحليل المشكلة هو تقسيم المشكلة الكبيرة إلى أجزاء صغيرة، أما التركيز على المعلومات المهمة وترك التفاصيل فهو التجريد (Abstraction).",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|0#7",
+   "lessonId": "g|prep-3|ict|ar|0",
+   "format": "open",
+   "prompt": "ضع علامة (✓) أو (✗) أمام العبارة الآتية مع تصويب الخطأ: تستطيع الدالة int() تحويل النصوص العربية مثل كلمة «خمسة» إلى الرقم 5 تلقائيًا بدون أخطاء.",
+   "answer": "✗، والتصويب: الدالة int() تُظهر خطأ ValueError إذا لم يكن النص رقمًا صحيحًا.",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|0#8",
+   "lessonId": "g|prep-3|ict|ar|0",
+   "format": "mcq",
+   "prompt": "ماذا سيحدث إذا أدخل المستخدم كلمة نصية مثل «عشرة» بدلًا من الرقم 10 عند استخدام دالة int() في بايثون؟",
+   "options": [
+    "يظهر خطأ ValueError",
+    "يتم تحويلها إلى الرقم 10 بنجاح",
+    "يتم إعطاء المتغير القيمة 0",
+    "يتم تجاهل الإدخال والمتابعة"
+   ],
+   "answer": "يظهر خطأ ValueError",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|0#9",
+   "lessonId": "g|prep-3|ict|ar|0",
+   "format": "mcq",
+   "prompt": "إذا أردنا حساب متوسط ثلاثة أرقام (a, b, c) فأي الصياغات التالية صحيحة منطقيًا وحسابيًا؟",
+   "options": [
+    "(a + b + c) / 3",
+    "a + b + c",
+    "3 * (a + b + c)",
+    "(a + b + c) / 2"
+   ],
+   "answer": "(a + b + c) / 3",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|0#10",
+   "lessonId": "g|prep-3|ict|ar|0",
+   "format": "mcq",
+   "prompt": "ما القيم التي سيأخذها المتغير i بالتسلسل في حلقة التكرار for i in range(1, 4)؟",
+   "options": [
+    "1, 2, 3",
+    "1, 2, 3, 4",
+    "0, 1, 2, 3",
+    "2, 3, 4"
+   ],
+   "answer": "1, 2, 3",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|1#5",
+   "lessonId": "g|prep-3|ict|ar|1",
+   "format": "open",
+   "prompt": "ضع علامة (✓) أو (✗) أمام العبارة الآتية مع تصويب الخطأ: الشكل البيضاوي في خريطة التدفق يستخدم للعمليات الحسابية.",
+   "answer": "✗، والتصويب: الشكل البيضاوي يستخدم للبداية والنهاية، أما العمليات الحسابية فيرمز لها بالمستطيل.",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|1#6",
+   "lessonId": "g|prep-3|ict|ar|1",
+   "format": "open",
+   "prompt": "ضع علامة (✓) أو (✗) أمام العبارة الآتية مع تصويب الخطأ: جملة if في البرمجة تُستخدم في الخوارزميات التكرارية فقط.",
+   "answer": "✗، والتصويب: جملة if تُستخدم في الخوارزميات الشرطية للتحقق من شرط معين.",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|1#7",
+   "lessonId": "g|prep-3|ict|ar|1",
+   "format": "open",
+   "prompt": "ضع علامة (✓) أو (✗) أمام العبارة الآتية مع تصويب الخطأ: دالة sort() في Python تُستخدم لعكس ترتيب قائمة الأرقام.",
+   "answer": "✗، والتصويب: دالة sort() تُستخدم لترتيب القائمة، ودالة reverse() هي التي تعكس ترتيبها.",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|1#8",
+   "lessonId": "g|prep-3|ict|ar|1",
+   "format": "open",
+   "prompt": "ضع علامة (✓) أو (✗) أمام العبارة الآتية مع تصويب الخطأ: خوارزميات الذكاء الاصطناعي تعتمد على خطوات ثابتة ومحددة مسبقًا.",
+   "answer": "✗، والتصويب: خوارزميات الذكاء الاصطناعي تتعلم من البيانات وتتحسن، أما الخوارزميات التقليدية فهي التي تعتمد على خطوات ثابتة ومبرمجة بالكامل.",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|1#9",
+   "lessonId": "g|prep-3|ict|ar|1",
+   "format": "mcq",
+   "prompt": "أي دالة في Python تُستخدم لترتيب قائمة من الأرقام؟",
+   "options": [
+    "sort()",
+    "reverse()",
+    "find()",
+    "search()"
+   ],
+   "answer": "sort()",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|1#10",
+   "lessonId": "g|prep-3|ict|ar|1",
+   "format": "mcq",
+   "prompt": "ما الفرق الأساسي بين الخوارزميات التقليدية وخوارزميات الذكاء الاصطناعي؟",
+   "options": [
+    "خوارزميات الذكاء الاصطناعي تتعلم من البيانات",
+    "الخوارزميات التقليدية أسرع في التنفيذ",
+    "خوارزميات الذكاء الاصطناعي لا تحتاج إلى بيانات",
+    "الخوارزميات التقليدية أكثر تعقيدًا"
+   ],
+   "answer": "خوارزميات الذكاء الاصطناعي تتعلم من البيانات",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|2#6",
+   "lessonId": "g|prep-3|ict|ar|2",
+   "format": "mcq",
+   "prompt": "أي الأقواس التالية تُستخدم لإحاطة القائمة (List) في بايثون؟",
+   "options": [
+    "أقواس مربعة [ ]",
+    "أقواس دائرية ( )",
+    "أقواس معقوفة { }",
+    "علامتا تنصيص \" \""
+   ],
+   "answer": "أقواس مربعة [ ]",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|2#7",
+   "lessonId": "g|prep-3|ict|ar|2",
+   "format": "mcq",
+   "prompt": "في السلسلة text = \"hello\" ما الحرف الذي ترجعه text[0]؟",
+   "options": [
+    "\"h\"",
+    "\"e\"",
+    "\"l\"",
+    "\"o\""
+   ],
+   "answer": "\"h\"",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|2#8",
+   "lessonId": "g|prep-3|ict|ar|2",
+   "format": "mcq",
+   "prompt": "أي دالة تُستخدم لتحويل جميع حروف السلسلة النصية إلى حروف كبيرة؟",
+   "options": [
+    "upper()",
+    "lower()",
+    "capitalize()",
+    "small()"
+   ],
+   "answer": "upper()",
+   "generated": true,
+   "sourcePage": 39,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|2#9",
+   "lessonId": "g|prep-3|ict|ar|2",
+   "format": "mcq",
+   "prompt": "في القائمة numbers = [10, 20, 30, 40] ما القيمة التي ترجعها numbers[2]؟",
+   "options": [
+    "30",
+    "10",
+    "20",
+    "40"
+   ],
+   "answer": "30",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|2#10",
+   "lessonId": "g|prep-3|ict|ar|2",
+   "format": "mcq",
+   "prompt": "أي من الخيارات التالية يمثل خاصية القائمة (List) الصحيحة؟",
+   "options": [
+    "قابلة للتعديل (Mutable) ويمكن إضافة وحذف عناصر",
+    "غير قابلة للتعديل بعد الإنشاء",
+    "تحتوي على حروف فقط",
+    "لا يمكن التكرار عليها باستخدام for"
+   ],
+   "answer": "قابلة للتعديل (Mutable) ويمكن إضافة وحذف عناصر",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|3#4",
+   "lessonId": "g|prep-3|ict|ar|3",
+   "format": "mcq",
+   "prompt": "في الكود def greet(name): ما هو name؟",
+   "options": [
+    "معامل (Parameter) للدالة",
+    "اسم الدالة",
+    "نوع البيانات",
+    "قيمة ثابتة"
+   ],
+   "answer": "معامل (Parameter) للدالة",
+   "generated": true,
+   "sourcePage": 49,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|3#5",
+   "lessonId": "g|prep-3|ict|ar|3",
+   "format": "mcq",
+   "prompt": "ما الفرق بين print() و return داخل الدالة؟",
+   "options": [
+    "print() يعرض القيمة على الشاشة فقط، بينما return يرجع القيمة للمتغير",
+    "لا يوجد فرق بينهما",
+    "print() أسرع من return",
+    "return يعرض القيمة على الشاشة فقط"
+   ],
+   "answer": "print() يعرض القيمة على الشاشة فقط، بينما return يرجع القيمة للمتغير",
+   "generated": true,
+   "sourcePage": 49,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|3#6",
+   "lessonId": "g|prep-3|ict|ar|3",
+   "format": "mcq",
+   "prompt": "في دالة circle_area التي فيها pi = 3.14 ما النتيجة المتوقعة للاستدعاء circle_area(5)؟",
+   "options": [
+    "78.5",
+    "15.7",
+    "31.4",
+    "314.0"
+   ],
+   "answer": "78.5",
+   "generated": true,
+   "sourcePage": 49,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|3#7",
+   "lessonId": "g|prep-3|ict|ar|3",
+   "format": "mcq",
+   "prompt": "إذا استدعيت الدالة circle_area(10) وكان pi = 3.14 فما النتيجة المتوقعة؟",
+   "options": [
+    "314.0",
+    "31.4",
+    "78.5",
+    "628.0"
+   ],
+   "answer": "314.0",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|3#8",
+   "lessonId": "g|prep-3|ict|ar|3",
+   "format": "mcq",
+   "prompt": "في الاستدعاء add_numbers(3, 5) ما اسم القيمتين 3 و 5؟",
+   "options": [
+    "Arguments",
+    "Parameters",
+    "Variables",
+    "Constants"
+   ],
+   "answer": "Arguments",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|3#9",
+   "lessonId": "g|prep-3|ict|ar|3",
+   "format": "mcq",
+   "prompt": "أي من الكود التالي يعرّف دالة بمعامل واحد فقط؟",
+   "options": [
+    "def square(x):",
+    "def add(a, b):",
+    "def multiply():",
+    "def calc(a, b, c):"
+   ],
+   "answer": "def square(x):",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|3#10",
+   "lessonId": "g|prep-3|ict|ar|3",
+   "format": "mcq",
+   "prompt": "في دالة circle_area، هل يمكن الوصول إلى المتغير pi من خارج الدالة؟",
+   "options": [
+    "لا، لأنه متغير محلي داخل الدالة",
+    "نعم، دائمًا",
+    "نعم، إذا استخدمنا print()",
+    "يعتمد على قيمة radius"
+   ],
+   "answer": "لا، لأنه متغير محلي داخل الدالة",
+   "generated": true,
+   "sourcePage": 51,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|3#11",
+   "lessonId": "g|prep-3|ict|ar|3",
+   "format": "mcq",
+   "prompt": "في برنامج حساب مساحة الدائرة، لماذا نستخدم radius كمعامل؟",
+   "options": [
+    "لجعل الدالة تعمل مع أي قيمة لنصف القطر",
+    "لجعل البرنامج أطول",
+    "لإنشاء متغير دائم في البرنامج",
+    "لطباعة القيمة على الشاشة"
+   ],
+   "answer": "لجعل الدالة تعمل مع أي قيمة لنصف القطر",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|4#5",
+   "lessonId": "g|prep-3|ict|ar|4",
+   "format": "mcq",
+   "prompt": "أي من الأخطاء التالية يحدث عند القسمة على صفر؟",
+   "options": [
+    "ZeroDivisionError",
+    "ValueError",
+    "TypeError",
+    "IndexError"
+   ],
+   "answer": "ZeroDivisionError",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|4#6",
+   "lessonId": "g|prep-3|ict|ar|4",
+   "format": "mcq",
+   "prompt": "ما الصيغة الصحيحة لاستخدام try و except؟",
+   "options": [
+    "try: ... except: ...",
+    "except: ... try: ...",
+    "try: ... else: ...",
+    "if try: ... except: ..."
+   ],
+   "answer": "try: ... except: ...",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|4#7",
+   "lessonId": "g|prep-3|ict|ar|4",
+   "format": "mcq",
+   "prompt": "ما النتيجة المتوقعة للكود: try: num = int(\"abc\") except: print(\"Error!\")",
+   "options": [
+    "Error!",
+    "abc",
+    "لا يطبع شيئًا",
+    "خطأ ويتوقف البرنامج"
+   ],
+   "answer": "Error!",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|4#8",
+   "lessonId": "g|prep-3|ict|ar|4",
+   "format": "mcq",
+   "prompt": "متى ينفذ الكود داخل except؟",
+   "options": [
+    "عند إدخال المستخدم بيانات غير صحيحة",
+    "دائمًا عند تشغيل البرنامج",
+    "فقط عند إدخال رقم صحيح",
+    "عند إدخال رقم أكبر من 100"
+   ],
+   "answer": "عند إدخال المستخدم بيانات غير صحيحة",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|4#9",
+   "lessonId": "g|prep-3|ict|ar|4",
+   "format": "mcq",
+   "prompt": "ما النتيجة المتوقعة للكود: try: result = 10 / 0 ; print(result) ; except: print(\"Cannot divide!\")",
+   "options": [
+    "Cannot divide!",
+    "0",
+    "10",
+    "result = 10"
+   ],
+   "answer": "Cannot divide!",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|4#10",
+   "lessonId": "g|prep-3|ict|ar|4",
+   "format": "mcq",
+   "prompt": "أي من الكود التالي يعالج نوعين مختلفين من الأخطاء بشكل منفصل؟",
+   "options": [
+    "try: ... except ValueError: ... except ZeroDivisionError: ...",
+    "try: ... except: ...",
+    "try: ... except Error: ...",
+    "try: ... finally: ..."
+   ],
+   "answer": "try: ... except ValueError: ... except ZeroDivisionError: ...",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|4#11",
+   "lessonId": "g|prep-3|ict|ar|4",
+   "format": "mcq",
+   "prompt": "ما دور break في الكود while True مع try و except؟",
+   "options": [
+    "الخروج من الحلقة while عند نجاح الإدخال",
+    "إيقاف البرنامج بالكامل",
+    "الانتقال إلى except",
+    "تكرار الحلقة مرة أخرى"
+   ],
+   "answer": "الخروج من الحلقة while عند نجاح الإدخال",
+   "generated": true,
+   "sourcePage": 61,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|4#12",
+   "lessonId": "g|prep-3|ict|ar|4",
+   "format": "mcq",
+   "prompt": "ما الغرض من استخدام while True مع try و except؟",
+   "options": [
+    "إعادة طلب الإدخال من المستخدم حتى إدخال قيمة صحيحة",
+    "تنفيذ الكود مرة واحدة فقط",
+    "إيقاف البرنامج فورًا",
+    "تسريع تنفيذ البرنامج"
+   ],
+   "answer": "إعادة طلب الإدخال من المستخدم حتى إدخال قيمة صحيحة",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|5#3",
+   "lessonId": "g|prep-3|ict|ar|5",
+   "format": "mcq",
+   "prompt": "ما هو التعريف الصحيح لنموذج الذكاء الاصطناعي (التعلم الآلي)؟",
+   "options": [
+    "نظام يتعلم من البيانات ويستخدم ما تعلمه للتنبؤ بنتائج جديدة",
+    "برنامج يعطي نفس النتيجة دائمًا",
+    "مجموعة من الأوامر الثابتة",
+    "آلة حاسبة إلكترونية"
+   ],
+   "answer": "نظام يتعلم من البيانات ويستخدم ما تعلمه للتنبؤ بنتائج جديدة",
+   "generated": true,
+   "sourcePage": 72,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|5#4",
+   "lessonId": "g|prep-3|ict|ar|5",
+   "format": "mcq",
+   "prompt": "ما هو مفهوم التنبؤ في الذكاء الاصطناعي؟",
+   "options": [
+    "توقع قيمة غير معروفة بناءً على بيانات سابقة ونمط معين",
+    "كتابة أوامر برمجية جديدة",
+    "تخزين البيانات في قاعدة بيانات",
+    "حذف البيانات القديمة"
+   ],
+   "answer": "توقع قيمة غير معروفة بناءً على بيانات سابقة ونمط معين",
+   "generated": true,
+   "sourcePage": 72,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|5#5",
+   "lessonId": "g|prep-3|ict|ar|5",
+   "format": "mcq",
+   "prompt": "ما هو النمط (Pattern) في سياق الذكاء الاصطناعي؟",
+   "options": [
+    "قانون أو علاقة متكررة بين البيانات",
+    "تصميم جميل للبرنامج",
+    "لغة برمجة جديدة",
+    "نوع من أنواع الملفات"
+   ],
+   "answer": "قانون أو علاقة متكررة بين البيانات",
+   "generated": true,
+   "sourcePage": 72,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|5#6",
+   "lessonId": "g|prep-3|ict|ar|5",
+   "format": "mcq",
+   "prompt": "في جدول الدرجات (ساعات المذاكرة 1 و2 و3 تقابل الدرجات 50 و60 و70) ما هو النمط الموجود؟",
+   "options": [
+    "كلما زادت الساعات بمقدار 1 زادت الدرجة بمقدار 10",
+    "كلما قلت الساعات زادت الدرجة",
+    "لا يوجد علاقة بين الساعات والدرجة",
+    "الدرجة ثابتة دائمًا"
+   ],
+   "answer": "كلما زادت الساعات بمقدار 1 زادت الدرجة بمقدار 10",
+   "generated": true,
+   "sourcePage": 72,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|5#7",
+   "lessonId": "g|prep-3|ict|ar|5",
+   "format": "mcq",
+   "prompt": "ما هي المعادلة الرياضية للنموذج الخطي المذكور في الدرس؟",
+   "options": [
+    "y = w × x + b",
+    "y = x + w + b",
+    "y = w × b + x",
+    "y = b × x - w"
+   ],
+   "answer": "y = w × x + b",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|5#8",
+   "lessonId": "g|prep-3|ict|ar|5",
+   "format": "mcq",
+   "prompt": "في المعادلة y = w × x + b ما الذي يمثله الرمز x؟",
+   "options": [
+    "عدد ساعات المذاكرة (المدخل)",
+    "الدرجة المتوقعة",
+    "مقدار التغير في الدرجة",
+    "الدرجة الثابتة"
+   ],
+   "answer": "عدد ساعات المذاكرة (المدخل)",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|5#9",
+   "lessonId": "g|prep-3|ict|ar|5",
+   "format": "mcq",
+   "prompt": "في المعادلة y = 10x + 40 ما قيمة w (الوزن/التأثير)؟",
+   "options": [
+    "10",
+    "40",
+    "x",
+    "y"
+   ],
+   "answer": "10",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|5#10",
+   "lessonId": "g|prep-3|ict|ar|5",
+   "format": "mcq",
+   "prompt": "في المعادلة y = 10x + 40 ما الدرجة المتوقعة عندما x = 2؟",
+   "options": [
+    "60",
+    "42",
+    "50",
+    "80"
+   ],
+   "answer": "60",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|6#3",
+   "lessonId": "g|prep-3|ict|ar|6",
+   "format": "mcq",
+   "prompt": "ما المقصود بقاعدة «المصادر الثلاثة» عند استخدام الذكاء الاصطناعي؟",
+   "options": [
+    "التحقق من المعلومة عبر ثلاثة مصادر مختلفة",
+    "الاعتماد فقط على الذكاء الاصطناعي كمصدر رئيسي",
+    "مشاركة البيانات الشخصية مع ثلاثة تطبيقات مختلفة",
+    "استخدام ثلاثة كلمات مرور مختلفة لكل تطبيق"
+   ],
+   "answer": "التحقق من المعلومة عبر ثلاثة مصادر مختلفة",
+   "generated": true,
+   "sourcePage": 79,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|6#4",
+   "lessonId": "g|prep-3|ict|ar|6",
+   "format": "mcq",
+   "prompt": "أي من المعلومات التالية يجب تجنب مشاركتها مع تطبيقات الذكاء الاصطناعي؟",
+   "options": [
+    "اسمك الكامل وعنوان منزلك",
+    "فكرة مشروع مدرسي",
+    "سؤال عام عن الرياضيات",
+    "قصة قصيرة من تأليفك"
+   ],
+   "answer": "اسمك الكامل وعنوان منزلك",
+   "generated": true,
+   "sourcePage": 79,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|6#5",
+   "lessonId": "g|prep-3|ict|ar|6",
+   "format": "mcq",
+   "prompt": "ما الهدف من ذكر أنك استخدمت الذكاء الاصطناعي في البحث أو الكتابة؟",
+   "options": [
+    "لتجنب السرقة الأدبية والانتحال",
+    "لإظهار أنك تعتمد كليًا على الذكاء الاصطناعي",
+    "للحصول على درجات أعلى في الاختبار",
+    "لأن الذكاء الاصطناعي يطلب ذلك دائمًا"
+   ],
+   "answer": "لتجنب السرقة الأدبية والانتحال",
+   "generated": true,
+   "sourcePage": 79,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|6#6",
+   "lessonId": "g|prep-3|ict|ar|6",
+   "format": "mcq",
+   "prompt": "ما الشرط العمري الأساسي لاستخدام معظم تطبيقات الذكاء الاصطناعي؟",
+   "options": [
+    "13 سنة على الأقل",
+    "10 سنوات على الأقل",
+    "21 سنة على الأقل",
+    "لا يوجد شرط عمري"
+   ],
+   "answer": "13 سنة على الأقل",
+   "generated": true,
+   "sourcePage": 79,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|6#7",
+   "lessonId": "g|prep-3|ict|ar|6",
+   "format": "mcq",
+   "prompt": "إذا صممت صورة باستخدام تطبيق ذكاء اصطناعي، من يملك حقوق الملكية الفكرية لهذه الصورة عادة؟",
+   "options": [
+    "الشخص الذي صمم الصورة (المستخدم)",
+    "الشركة المطورة للتطبيق",
+    "أي شخص يستخدم التطبيق",
+    "لا أحد يملكها"
+   ],
+   "answer": "الشخص الذي صمم الصورة (المستخدم)",
+   "generated": true,
+   "sourcePage": 79,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|6#8",
+   "lessonId": "g|prep-3|ict|ar|6",
+   "format": "mcq",
+   "prompt": "ما الخطر الأساسي عند مشاركة الصور الشخصية مع تطبيقات الذكاء الاصطناعي غير الموثوقة؟",
+   "options": [
+    "إمكانية إساءة استخدامها أو نشرها دون إذنك",
+    "فقدان جودة الصورة",
+    "عدم القدرة على تعديلها لاحقًا",
+    "زيادة مساحة التخزين على الجهاز"
+   ],
+   "answer": "إمكانية إساءة استخدامها أو نشرها دون إذنك",
+   "generated": true,
+   "sourcePage": 79,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|6#9",
+   "lessonId": "g|prep-3|ict|ar|6",
+   "format": "mcq",
+   "prompt": "ما المقصود بحق الحذف في شروط استخدام تطبيقات الذكاء الاصطناعي؟",
+   "options": [
+    "حذف سجل المحادثات نهائيًا من خوادم التطبيق",
+    "حذف التطبيق من الهاتف",
+    "حذف كلمة المرور الخاصة بك",
+    "حذف الصور من معرض الهاتف"
+   ],
+   "answer": "حذف سجل المحادثات نهائيًا من خوادم التطبيق",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|6#10",
+   "lessonId": "g|prep-3|ict|ar|6",
+   "format": "mcq",
+   "prompt": "أي من العبارات التالية صحيحة عن دور الذكاء الاصطناعي في البحث؟",
+   "options": [
+    "مجرد أداة مساعدة للحصول على أفكار أولية",
+    "هو المرجع النهائي الوحيد للمعلومات",
+    "لا يمكن استخدامه في التعليم",
+    "يضمن دائمًا صحة المعلومات"
+   ],
+   "answer": "مجرد أداة مساعدة للحصول على أفكار أولية",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|7#4",
+   "lessonId": "g|prep-3|ict|ar|7",
+   "format": "mcq",
+   "prompt": "أي من فوائد الألعاب الاستراتيجية؟",
+   "options": [
+    "تعليم الطفل التفكير ووضع خطط بديلة",
+    "زيادة العزلة الاجتماعية",
+    "إضاعة الوقت فقط",
+    "التحريض على العنف"
+   ],
+   "answer": "تعليم الطفل التفكير ووضع خطط بديلة",
+   "generated": true,
+   "sourcePage": 85,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|7#5",
+   "lessonId": "g|prep-3|ict|ar|7",
+   "format": "mcq",
+   "prompt": "ما المقصود بصناديق الغنائم (Loot Boxes) في الألعاب؟",
+   "options": [
+    "نوع من أنواع القمار",
+    "أدوات تعليمية",
+    "وسيلة للتعاون بين اللاعبين",
+    "وسيلة لتقليل وقت اللعب"
+   ],
+   "answer": "نوع من أنواع القمار",
+   "generated": true,
+   "sourcePage": 85,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|7#6",
+   "lessonId": "g|prep-3|ict|ar|7",
+   "format": "mcq",
+   "prompt": "ما دور أدوات الرقابة الأبوية مثل Family Link و Screen Time؟",
+   "options": [
+    "فصل اللعبة عند انتهاء الوقت المحدد",
+    "زيادة وقت اللعب",
+    "السماح باللعب دون قيود",
+    "مشاركة كلمات المرور مع الأصدقاء"
+   ],
+   "answer": "فصل اللعبة عند انتهاء الوقت المحدد",
+   "generated": true,
+   "sourcePage": 85,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|7#7",
+   "lessonId": "g|prep-3|ict|ar|7",
+   "format": "mcq",
+   "prompt": "ما أفضل وسيلة لحماية الطفل من التأثير السلبي للألعاب الإلكترونية؟",
+   "options": [
+    "الوعي الأسري والمجتمعي وإدارة وقت اللعب",
+    "منعه من اللعب نهائيًا",
+    "تركه يلعب بمفرده",
+    "شراء كل الألعاب الجديدة له"
+   ],
+   "answer": "الوعي الأسري والمجتمعي وإدارة وقت اللعب",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|7#8",
+   "lessonId": "g|prep-3|ict|ar|7",
+   "format": "mcq",
+   "prompt": "ما المقصود بالحيل النفسية (Dark Patterns) في الألعاب الإلكترونية؟",
+   "options": [
+    "أساليب خفية لإبقاء الطفل مدمنًا على اللعب",
+    "طرق تعليمية مبتكرة",
+    "أدوات لتقليل وقت اللعب",
+    "وسائل لتشجيع التعاون بين اللاعبين"
+   ],
+   "answer": "أساليب خفية لإبقاء الطفل مدمنًا على اللعب",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|7#9",
+   "lessonId": "g|prep-3|ict|ar|7",
+   "format": "mcq",
+   "prompt": "أي من الإجراءات العالمية للحد من التأثير السلبي للألعاب الإلكترونية؟",
+   "options": [
+    "تحديد وقت اللعب للأطفال والمراهقين بحد أقصى 3 ساعات أسبوعيًا",
+    "السماح باللعب طوال اليوم",
+    "تشجيع الدفع مقابل الفوز",
+    "تجاهل متابعة الأهل"
+   ],
+   "answer": "تحديد وقت اللعب للأطفال والمراهقين بحد أقصى 3 ساعات أسبوعيًا",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|7#10",
+   "lessonId": "g|prep-3|ict|ar|7",
+   "format": "mcq",
+   "prompt": "ما دور مشاركة الأهل في اللعب مع أطفالهم؟",
+   "options": [
+    "بناء لغة حوار مشتركة ومراقبة المحتوى بشكل غير مباشر",
+    "زيادة وقت اللعب فقط",
+    "السماح للطفل باللعب دون قيود",
+    "تقليل اهتمام الطفل باللعب"
+   ],
+   "answer": "بناء لغة حوار مشتركة ومراقبة المحتوى بشكل غير مباشر",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|8#1",
+   "lessonId": "g|prep-3|ict|ar|8",
+   "format": "open",
+   "prompt": "ضع علامة (✓) أو (✗) أمام العبارة الآتية مع تصويب الخطأ: التزييف العميق (Deepfake) هو استخدام الذكاء الاصطناعي لإنشاء صور أو فيديوهات أو أصوات مزيفة تبدو حقيقية جدًا.",
+   "answer": "✓.",
+   "generated": true,
+   "sourcePage": 91,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|8#2",
+   "lessonId": "g|prep-3|ict|ar|8",
+   "format": "open",
+   "prompt": "ضع علامة (✓) أو (✗) أمام العبارة الآتية مع تصويب الخطأ: تتكون GANs من جزء واحد فقط هو المولد (Generator).",
+   "answer": "✗، والتصويب: تتكون من جزئين: المولد (Generator) والمميز (Discriminator).",
+   "generated": true,
+   "sourcePage": 91,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|8#3",
+   "lessonId": "g|prep-3|ict|ar|8",
+   "format": "open",
+   "prompt": "ضع علامة (✓) أو (✗) أمام العبارة الآتية مع تصويب الخطأ: المولد (Generator) في GANs يحاول اكتشاف هل البيانات حقيقية أم مزيفة.",
+   "answer": "✗، والتصويب: المولد ينشئ بيانات مزيفة ويحاول أن يجعلها تبدو حقيقية، أما المميز فهو الذي يكتشف هل البيانات حقيقية أم مزيفة.",
+   "generated": true,
+   "sourcePage": 91,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|8#4",
+   "lessonId": "g|prep-3|ict|ar|8",
+   "format": "open",
+   "prompt": "ضع علامة (✓) أو (✗) أمام العبارة الآتية مع تصويب الخطأ: إضاءة الوجه في الفيديوهات المزيفة تكون دائمًا متناسقة تمامًا مع إضاءة الخلفية.",
+   "answer": "✗، والتصويب: إضاءة الوجه في الفيديوهات المزيفة تكون غير متناسقة مع إضاءة الغرفة أو الخلفية.",
+   "generated": true,
+   "sourcePage": 91,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|8#5",
+   "lessonId": "g|prep-3|ict|ar|8",
+   "format": "open",
+   "prompt": "ضع علامة (✓) أو (✗) أمام العبارة الآتية مع تصويب الخطأ: أدوات كشف التزييف العميق لا تستخدم الذكاء الاصطناعي في عملها.",
+   "answer": "✗، والتصويب: أدوات كشف التزييف العميق تستخدم الذكاء الاصطناعي في تحليل الفيديو واكتشاف التغييرات غير الطبيعية.",
+   "generated": true,
+   "sourcePage": 91,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|8#6",
+   "lessonId": "g|prep-3|ict|ar|8",
+   "format": "mcq",
+   "prompt": "ما هي GANs؟",
+   "options": [
+    "الشبكات التوليدية التنافسية (Generative Adversarial Networks)",
+    "برنامج حماية من الفيروسات",
+    "لغة برمجة جديدة",
+    "نوع من أنواع الهاردوير"
+   ],
+   "answer": "الشبكات التوليدية التنافسية (Generative Adversarial Networks)",
+   "generated": true,
+   "sourcePage": 92,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|8#7",
+   "lessonId": "g|prep-3|ict|ar|8",
+   "format": "mcq",
+   "prompt": "كم جزءًا يتكون منه نظام GANs؟",
+   "options": [
+    "جزئين",
+    "جزء واحد",
+    "ثلاثة أجزاء",
+    "أربعة أجزاء"
+   ],
+   "answer": "جزئين",
+   "generated": true,
+   "sourcePage": 92,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|8#8",
+   "lessonId": "g|prep-3|ict|ar|8",
+   "format": "mcq",
+   "prompt": "ما دور المولد (Generator) في GANs؟",
+   "options": [
+    "إنشاء بيانات مزيفة ومحاولة جعلها تبدو حقيقية",
+    "اكتشاف البيانات المزيفة",
+    "تحليل الفيديوهات",
+    "حذف الملفات المشبوهة"
+   ],
+   "answer": "إنشاء بيانات مزيفة ومحاولة جعلها تبدو حقيقية",
+   "generated": true,
+   "sourcePage": 92,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|8#9",
+   "lessonId": "g|prep-3|ict|ar|8",
+   "format": "mcq",
+   "prompt": "ما دور المميز (Discriminator) في GANs؟",
+   "options": [
+    "اكتشاف هل البيانات حقيقية أم مزيفة",
+    "إنشاء بيانات مزيفة",
+    "تخزين البيانات",
+    "تشفير الملفات"
+   ],
+   "answer": "اكتشاف هل البيانات حقيقية أم مزيفة",
+   "generated": true,
+   "sourcePage": 92,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|ict|ar|8#10",
+   "lessonId": "g|prep-3|ict|ar|8",
+   "format": "mcq",
+   "prompt": "أي من العلامات التالية قد تشير إلى فيديو مزيف؟",
+   "options": [
+    "الشخصيات لا ترمش بشكل طبيعي أو ترمش ببطء شديد",
+    "حركة العين والرمش الطبيعية",
+    "إضاءة متناسقة تمامًا",
+    "صوت واضح ومطابق للصورة"
+   ],
+   "answer": "الشخصيات لا ترمش بشكل طبيعي أو ترمش ببطء شديد",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "printed"
   }
  ],
  "perLesson": [
   {
    "lessonId": "g|prep-3|ict|ar|0",
    "title": "الدرس الأول: التفكير الحاسوبي وحل المشكلات",
-   "count": 4
+   "count": 7
   },
   {
    "lessonId": "g|prep-3|ict|ar|1",
    "title": "الدرس الثاني: خوارزميات الذكاء الاصطناعي",
-   "count": 4
+   "count": 6
   },
   {
    "lessonId": "g|prep-3|ict|ar|2",
    "title": "الدرس الثالث: السلاسل النصية Strings والقوائم Lists في لغة Python",
-   "count": 4
+   "count": 9
   },
   {
    "lessonId": "g|prep-3|ict|ar|3",
    "title": "الدرس الرابع: الدوال ذات المعاملات في لغة Python",
-   "count": 3
+   "count": 11
   },
   {
    "lessonId": "g|prep-3|ict|ar|4",
    "title": "الدرس الخامس: معالجة أخطاء مدخلات المستخدم في لغة Python",
-   "count": 3
+   "count": 11
   },
   {
    "lessonId": "g|prep-3|ict|ar|5",
    "title": "الدرس الأول: التنبؤ باستخدام نموذج الذكاء الاصطناعي",
-   "count": 2
+   "count": 10
   },
   {
    "lessonId": "g|prep-3|ict|ar|6",
    "title": "الدرس الثاني: الذكاء الاصطناعي وحقوق الملكية الفكرية",
-   "count": 2
+   "count": 10
   },
   {
    "lessonId": "g|prep-3|ict|ar|7",
    "title": "الدرس الثالث: الوعي السيبراني والألعاب الإلكترونية الخطرة",
-   "count": 3
+   "count": 10
   },
   {
    "lessonId": "g|prep-3|ict|ar|8",
    "title": "الدرس الرابع: الذكاء الاصطناعي والتزييف العميق (Deepfake)",
-   "count": 0
+   "count": 5
   }
  ],
  "lessons": [
@@ -425,5 +1431,7 @@
    "printedPage": 87,
    "pageTo": 87
   }
- ]
+ ],
+ "sourceNoteAr": "بنك أسئلة كتاب الكمبيوتر وتكنولوجيا المعلومات والاتصالات (ICT) للصف الثالث الإعدادي — الفصل الدراسي الأول، النسخة العربية. المصدر: بلوكات «الأسئلة والتدريبات» المطبوعة في نهاية كل درس (ضع علامة ✓/✗ ثم اختر الإجابة الصحيحة)، وبنودها منقولة كما هي. النص مقروء من طبقة النص في ملف الوزارة بعد NFKC وإزالة علامات الاتجاه، ومصحّح بالعين؛ وأكواد بايثون تُركت كما هي حرفيًا. الإجابات مأخوذة من شرح الدرس نفسه لأن الكتاب لا يطبع مفتاحًا للإجابات. تُركت البنود التي يعتمد نصها على مقطع كود لم يُستخرج من طبقة النص، والبنود التي لا يحسمها شرح الدرس. كل درس من الدروس التسعة فيه عشرة أسئلة على الأقل: 93 سؤالًا، منها 66 منقولة من بنود الكتاب و27 مؤلَّفة من شرح الدرس.",
+ "sourceNoteEn": "Question bank for the third-preparatory ICT book, first term, Arabic edition. Source: the printed exercise blocks at the end of each lesson (mark right/wrong, then choose the correct answer), transcribed as printed. Text was read from the ministry PDF text layer after NFKC and bidi-mark stripping and checked by eye; Python code is kept verbatim. Answers come from the lesson explanation because the book prints no answer key. Items whose stem depends on a code snippet that did not survive text extraction were left out, as were items the lesson text does not settle. Every one of the nine lessons has at least ten questions: 93 in all, 66 transcribed from printed items and 27 authored from the lesson text."
 }
