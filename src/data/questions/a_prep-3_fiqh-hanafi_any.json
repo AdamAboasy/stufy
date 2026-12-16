@@ -1397,11 +1397,10 @@
    "lessonId": "a|prep-3|fiqh-hanafi|any|5",
    "format": "open",
    "prompt": "ضع علامة (√) أو (×) أمام العبارة الآتية مع تصويب الخطأ: إن ترك الذابح التسمية ولو ناسيًا فذبيحته ميتة.",
-   "answer": "خطأ، والتصويب: إن تركها ناسيًا فذبيحته حلل؛ وأما إن تعمّد تركها فذبيحته ميتة.",
+   "answer": "خطأ، والتصويب: إن تركها ناسيًا فذبيحته حلال؛ وأما إن تعمّد تركها فذبيحته ميتة.",
    "generated": true,
    "sourcePage": 59,
-   "source": "printed",
-   "options": []
+   "source": "printed"
   },
   {
    "id": "a|prep-3|fiqh-hanafi|any|5#3",
@@ -1624,11 +1623,11 @@
    "format": "mcq",
    "prompt": "أكل ذبيحة الكتابي:",
    "options": [
-    "حلل",
+    "حلال",
     "حرام",
     "مندوب"
    ],
-   "answer": "حلل",
+   "answer": "حلال",
    "generated": true,
    "sourcePage": 60,
    "source": "printed"
@@ -1863,11 +1862,10 @@
    "lessonId": "a|prep-3|fiqh-hanafi|any|6",
    "format": "open",
    "prompt": "بين الحكم: أخطأ رجلان فذبح كل واحد منهما أضحية الآخر.",
-   "answer": "أجزأ الذبح عنهما استحسانًا؛ لأنهما تعينتا للذبح، ولا ضمان عليهما؛ لأن كل واحد منهما وكيل عن صاحبه فيما فعل دللةً.",
+   "answer": "أجزأ الذبح عنهما استحسانًا؛ لأنهما تعينتا للذبح، ولا ضمان عليهما؛ لأن كل واحد منهما وكيل عن صاحبه فيما فعل دلالةً.",
    "generated": true,
    "sourcePage": 66,
-   "source": "printed",
-   "options": []
+   "source": "printed"
   },
   {
    "id": "a|prep-3|fiqh-hanafi|any|6#11",
@@ -2099,11 +2097,10 @@
    "lessonId": "a|prep-3|fiqh-hanafi|any|7",
    "format": "open",
    "prompt": "ما ألفاظ اليمين؟ وما حروف القسم؟ وهل يجوز فيها الإضمار؟ وضح ذلك.",
-   "answer": "ألفاظ اليمين: بالله تعالى، وباسم من أسمائه سواء تُعِفّ أم لا كالرحمن الرحيم، وبصفة من صفات ذاته كعزة الله وجلله وعظمته وكبريائه، وبالقرآن. وحروف القسم: الواو والباء والتاء. ويجوز أن تضمر هذه الحروف في القسم، مثل قوله: اللهِ لأفعلن كذا، أي والله.",
+   "answer": "ألفاظ اليمين: بالله تعالى، وباسم من أسمائه سواء تُعِفّ أم لا كالرحمن الرحيم، وبصفة من صفات ذاته كعزة الله وجلاله وعظمته وكبريائه، وبالقرآن. وحروف القسم: الواو والباء والتاء. ويجوز أن تضمر هذه الحروف في القسم، مثل قوله: اللهِ لأفعلن كذا، أي والله.",
    "generated": true,
    "sourcePage": 75,
-   "source": "printed",
-   "options": []
+   "source": "printed"
   },
   {
    "id": "a|prep-3|fiqh-hanafi|any|7#10",
@@ -4729,6 +4726,614 @@
    "generated": true,
    "sourcePage": 170,
    "source": "printed"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|15#8",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|15",
+   "format": "mcq",
+   "prompt": "الثمن فرض : ______ .",
+   "options": [
+    "الزوجة والزوجتان والزوجات",
+    "الزوج والزوجتان",
+    "البنت الواحدة",
+    "الأم"
+   ],
+   "answer": "الزوجة والزوجتان والزوجات",
+   "generated": true,
+   "sourcePage": 141,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|15#9",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|15",
+   "format": "mcq",
+   "prompt": "تختص الواحدة من الزوجات بالثمن ويشترك الأكثر فيه : ______ .",
+   "options": [
+    "بالسوية",
+    "بالتفاضل",
+    "حسب العمر",
+    "حسب النسب"
+   ],
+   "answer": "بالسوية",
+   "generated": true,
+   "sourcePage": 141,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|15#10",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|15",
+   "format": "mcq",
+   "prompt": "تستحق الزوجة فرض الثمن عند وجود : ______ .",
+   "options": [
+    "الفرع الوارث مطلقًا ذكرًا كان أو أنثى",
+    "الأب فقط",
+    "الأخ الشقيق",
+    "العم"
+   ],
+   "answer": "الفرع الوارث مطلقًا ذكرًا كان أو أنثى",
+   "generated": true,
+   "sourcePage": 141,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|15#11",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|15",
+   "format": "mcq",
+   "prompt": "في مثال : توفي رجل عن زوجة وبنت وأخ شقيق ، يكون نصيب البنت : ______ .",
+   "options": [
+    "النصف",
+    "الثمن",
+    "الباقي",
+    "السدس"
+   ],
+   "answer": "النصف",
+   "generated": true,
+   "sourcePage": 141,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|16#6",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|16",
+   "format": "mcq",
+   "prompt": "عدد أصحاب فرض السدس : ______ .",
+   "options": [
+    "سبعة",
+    "خمسة",
+    "ستة",
+    "أربعة"
+   ],
+   "answer": "سبعة",
+   "generated": true,
+   "sourcePage": 149,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|16#7",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|16",
+   "format": "mcq",
+   "prompt": "يرث الأب السدس فرضًا فقط مع : ______ .",
+   "options": [
+    "الفرع الوارث المذكر",
+    "الفرع الوارث المؤنث",
+    "عدم وجود فرع وارث",
+    "الأم"
+   ],
+   "answer": "الفرع الوارث المذكر",
+   "generated": true,
+   "sourcePage": 149,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|16#8",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|16",
+   "format": "mcq",
+   "prompt": "يرث الأب السدس فرضًا والباقي تعصيبًا مع : ______ .",
+   "options": [
+    "الفرع الوارث المؤنث",
+    "الفرع الوارث المذكر",
+    "عدم وجود فرع وارث",
+    "وجود الأم"
+   ],
+   "answer": "الفرع الوارث المؤنث",
+   "generated": true,
+   "sourcePage": 149,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|16#9",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|16",
+   "format": "mcq",
+   "prompt": "من أصحاب فرض السدس : ______ .",
+   "options": [
+    "بنت الابن مع البنت الصلبية تكملة للثلثين",
+    "الزوجة",
+    "البنت الواحدة",
+    "الأخت الشقيقة منفردة"
+   ],
+   "answer": "بنت الابن مع البنت الصلبية تكملة للثلثين",
+   "generated": true,
+   "sourcePage": 149,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|17#5",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|17",
+   "format": "mcq",
+   "prompt": "تعريف العصبة : ______ .",
+   "options": [
+    "كل شخص ليس له سهم مقدر من المَجمع على إرثهم",
+    "كل من له سهم مقدر",
+    "كل وارث من الإناث",
+    "كل من لا يرث أبدًا"
+   ],
+   "answer": "كل شخص ليس له سهم مقدر من المَجمع على إرثهم",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|17#6",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|17",
+   "format": "mcq",
+   "prompt": "إذا انفرد العصبة أخذ : ______ .",
+   "options": [
+    "جميع التركة",
+    "السدس",
+    "الثمن",
+    "لا شيء"
+   ],
+   "answer": "جميع التركة",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|17#7",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|17",
+   "format": "mcq",
+   "prompt": "أقسام العصبة : ______ .",
+   "options": [
+    "ثلاثة : بالنفس وبالغير ومع الغير",
+    "قسمان : بالنفس وبالغير",
+    "أربعة أقسام",
+    "قسم واحد"
+   ],
+   "answer": "ثلاثة : بالنفس وبالغير ومع الغير",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|17#8",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|17",
+   "format": "mcq",
+   "prompt": "العصبات بالنفس : ______ .",
+   "options": [
+    "كلهم ذكور",
+    "كلهم إناث",
+    "ذكور وإناث",
+    "خاصون بالبنين"
+   ],
+   "answer": "كلهم ذكور",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|17#9",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|17",
+   "format": "mcq",
+   "prompt": "أولى العصبات بالنفس في الترتيب : ______ .",
+   "options": [
+    "الابن وابن الابن وإن نزل",
+    "الأب والجد",
+    "الأخ الشقيق",
+    "العم الشقيق"
+   ],
+   "answer": "الابن وابن الابن وإن نزل",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|17#10",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|17",
+   "format": "mcq",
+   "prompt": "يأخذ العصبة ما بقي بعد : ______ .",
+   "options": [
+    "نصيب أصحاب الفروض",
+    "الوصية فقط",
+    "الدين فقط",
+    "لا شيء"
+   ],
+   "answer": "نصيب أصحاب الفروض",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|16#10",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|16",
+   "format": "mcq",
+   "prompt": "الجدات من أصحاب فرض : ______ .",
+   "options": [
+    "السدس",
+    "الثمن",
+    "الربع",
+    "النصف"
+   ],
+   "answer": "السدس",
+   "generated": true,
+   "sourcePage": 149,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|18#4",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|18",
+   "format": "mcq",
+   "prompt": "في مثال : توفي شخص عن ابن قاتل وأخت شقيقة وأخت لأب وبنت وأخ لأم ، يكون نصيب الابن القاتل : ______ .",
+   "options": [
+    "لا شيء له لأنه محروم بالقتل",
+    "النصف",
+    "السدس",
+    "الباقي"
+   ],
+   "answer": "لا شيء له لأنه محروم بالقتل",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|18#5",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|18",
+   "format": "mcq",
+   "prompt": "في المثال السابق يكون نصيب البنت : ______ .",
+   "options": [
+    "النصف",
+    "الثمن",
+    "السدس",
+    "الباقي"
+   ],
+   "answer": "النصف",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|18#6",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|18",
+   "format": "mcq",
+   "prompt": "في المثال السابق تأخذ الأخت الشقيقة الباقي تعصيبًا لأن : ______ .",
+   "options": [
+    "الأخت الشقيقة عصبة مع البنت",
+    "لها فرض مقدر",
+    "لا وارث غيرها",
+    "الابن قاتل"
+   ],
+   "answer": "الأخت الشقيقة عصبة مع البنت",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|18#7",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|18",
+   "format": "mcq",
+   "prompt": "في المثال السابق الأخت لأب : ______ .",
+   "options": [
+    "محجوبة لوجود الأخت الشقيقة التي صارت عصبة مع البنت",
+    "ترث السدس",
+    "ترث النصف",
+    "ترث الباقي"
+   ],
+   "answer": "محجوبة لوجود الأخت الشقيقة التي صارت عصبة مع البنت",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|18#8",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|18",
+   "format": "mcq",
+   "prompt": "في المثال السابق الأخ لأم : ______ .",
+   "options": [
+    "محجوب لوجود الفرع الوارث",
+    "يرث السدس",
+    "يرث الثلث",
+    "يرث الباقي"
+   ],
+   "answer": "محجوب لوجود الفرع الوارث",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|18#9",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|18",
+   "format": "mcq",
+   "prompt": "في مثال : مات شخص عن أم أم وأم وزوجة وأم أب أب وأخ شقيق وابن ، يكون نصيب أم الأم : ______ .",
+   "options": [
+    "السدس لعدم وجود الأم",
+    "الثمن",
+    "النصف",
+    "لا شيء"
+   ],
+   "answer": "السدس لعدم وجود الأم",
+   "generated": true,
+   "sourcePage": 169,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|18#10",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|18",
+   "format": "mcq",
+   "prompt": "في المثال السابق يكون نصيب الزوجة : ______ .",
+   "options": [
+    "الثمن لوجود الفرع الوارث",
+    "الربع",
+    "السدس",
+    "لا شيء"
+   ],
+   "answer": "الثمن لوجود الفرع الوارث",
+   "generated": true,
+   "sourcePage": 169,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|18#11",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|18",
+   "format": "mcq",
+   "prompt": "في المثال السابق أم أب أب : ______ .",
+   "options": [
+    "لا شيء لوجود أم الأم",
+    "السدس",
+    "الثمن",
+    "الباقي"
+   ],
+   "answer": "لا شيء لوجود أم الأم",
+   "generated": true,
+   "sourcePage": 169,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|18#12",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|18",
+   "format": "mcq",
+   "prompt": "في المثال السابق الأخ الشقيق : ______ .",
+   "options": [
+    "محجوب لوجود الفرع الوارث وهو الابن",
+    "يرث الباقي",
+    "يرث السدس",
+    "يرث النصف"
+   ],
+   "answer": "محجوب لوجود الفرع الوارث وهو الابن",
+   "generated": true,
+   "sourcePage": 169,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|18#13",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|18",
+   "format": "mcq",
+   "prompt": "في المثال السابق يكون نصيب الابن : ______ .",
+   "options": [
+    "الباقي لكونه أقرب عاصب",
+    "السدس",
+    "الثمن",
+    "النصف"
+   ],
+   "answer": "الباقي لكونه أقرب عاصب",
+   "generated": true,
+   "sourcePage": 169,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|14#8",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|14",
+   "format": "mcq",
+   "prompt": "عدد الفروض المقدرة في كتاب الله تعالى : ______ .",
+   "options": [
+    "ستة",
+    "خمسة",
+    "سبعة",
+    "أربعة"
+   ],
+   "answer": "ستة",
+   "generated": true,
+   "sourcePage": 132,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|14#9",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|14",
+   "format": "mcq",
+   "prompt": "الفروض المقدرة في القرآن الكريم : ______ .",
+   "options": [
+    "النصف والربع والثمن والثلث والثلثان والسدس",
+    "النصف والربع فقط",
+    "الثلث والثلثان فقط",
+    "السدس والثمن فقط"
+   ],
+   "answer": "النصف والربع والثمن والثلث والثلثان والسدس",
+   "generated": true,
+   "sourcePage": 132,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|14#10",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|14",
+   "format": "mcq",
+   "prompt": "أصحاب فرض النصف : ______ .",
+   "options": [
+    "الزوج والبنت وبنت الابن والأخت الشقيقة والأخت لأب",
+    "الزوجة والأم",
+    "الأب والجد",
+    "الأخ لأم"
+   ],
+   "answer": "الزوج والبنت وبنت الابن والأخت الشقيقة والأخت لأب",
+   "generated": true,
+   "sourcePage": 133,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|13#3",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|13",
+   "format": "mcq",
+   "prompt": "حكم تعلم علم الميراث : ______ .",
+   "options": [
+    "فرض كفاية",
+    "فرض عين",
+    "سنة",
+    "مباح"
+   ],
+   "answer": "فرض كفاية",
+   "generated": true,
+   "sourcePage": 123,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|13#4",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|13",
+   "format": "mcq",
+   "prompt": "حكم تطبيق أحكام الإرث : ______ .",
+   "options": [
+    "فرض",
+    "فرض كفاية",
+    "سنة",
+    "مباح"
+   ],
+   "answer": "فرض",
+   "generated": true,
+   "sourcePage": 123,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|13#5",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|13",
+   "format": "mcq",
+   "prompt": "أركان الإرث : ______ .",
+   "options": [
+    "ثلاثة : وارث ومورِّث وحق موروث",
+    "ركنان",
+    "أربعة أركان",
+    "خمسة أركان"
+   ],
+   "answer": "ثلاثة : وارث ومورِّث وحق موروث",
+   "generated": true,
+   "sourcePage": 123,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|13#6",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|13",
+   "format": "mcq",
+   "prompt": "المورِّث هو : ______ .",
+   "options": [
+    "الميت صاحب التركة",
+    "الوارث",
+    "التركة",
+    "القاضي"
+   ],
+   "answer": "الميت صاحب التركة",
+   "generated": true,
+   "sourcePage": 123,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|13#7",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|13",
+   "format": "mcq",
+   "prompt": "يتوقف الإرث على : ______ .",
+   "options": [
+    "وجود أسبابه وانتفاء موانعه ووجود شروطه",
+    "وجود أسبابه فقط",
+    "انتفاء موانعه فقط",
+    "وجود شروطه فقط"
+   ],
+   "answer": "وجود أسبابه وانتفاء موانعه ووجود شروطه",
+   "generated": true,
+   "sourcePage": 124,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|13#8",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|13",
+   "format": "mcq",
+   "prompt": "أسباب الإرث : ______ .",
+   "options": [
+    "قرابة ونكاح وولاء",
+    "قرابة فقط",
+    "نكاح فقط",
+    "قرابة ونكاح"
+   ],
+   "answer": "قرابة ونكاح وولاء",
+   "generated": true,
+   "sourcePage": 124,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|13#9",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|13",
+   "format": "mcq",
+   "prompt": "موانع الإرث : ______ .",
+   "options": [
+    "قتل الوارث للمورِّث واختلاف الدين والرِّق",
+    "القتل فقط",
+    "اختلاف الدين فقط",
+    "الرِّق فقط"
+   ],
+   "answer": "قتل الوارث للمورِّث واختلاف الدين والرِّق",
+   "generated": true,
+   "sourcePage": 124,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|13#10",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|13",
+   "format": "mcq",
+   "prompt": "شروط الإرث : ______ .",
+   "options": [
+    "أربعة",
+    "ثلاثة",
+    "خمسة",
+    "ستة"
+   ],
+   "answer": "أربعة",
+   "generated": true,
+   "sourcePage": 125,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|13#11",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|13",
+   "format": "mcq",
+   "prompt": "عدد الوارثين من الرجال إجمالًا : ______ .",
+   "options": [
+    "خمسة عشر",
+    "عشرة",
+    "ثلاثة عشر",
+    "سبعة عشر"
+   ],
+   "answer": "خمسة عشر",
+   "generated": true,
+   "sourcePage": 125,
+   "source": "authored"
+  },
+  {
+   "id": "a|prep-3|fiqh-hanafi|any|13#12",
+   "lessonId": "a|prep-3|fiqh-hanafi|any|13",
+   "format": "mcq",
+   "prompt": "من الوارثين من الرجال : ______ .",
+   "options": [
+    "المولى المعتق",
+    "الأخت الشقيقة",
+    "الأم",
+    "الجدة"
+   ],
+   "answer": "المولى المعتق",
+   "generated": true,
+   "sourcePage": 125,
+   "source": "authored"
   }
  ],
  "perLesson": [
@@ -4800,32 +5405,32 @@
   {
    "lessonId": "a|prep-3|fiqh-hanafi|any|13",
    "title": "كتاب أحكام الفرائض (المواريث)",
-   "count": 0
+   "count": 10
   },
   {
    "lessonId": "a|prep-3|fiqh-hanafi|any|14",
    "title": "الفروض المقدرة",
-   "count": 0
+   "count": 3
   },
   {
    "lessonId": "a|prep-3|fiqh-hanafi|any|15",
    "title": "أصحاب الثمن",
-   "count": 0
+   "count": 4
   },
   {
    "lessonId": "a|prep-3|fiqh-hanafi|any|16",
    "title": "أصحاب السدس",
-   "count": 0
+   "count": 5
   },
   {
    "lessonId": "a|prep-3|fiqh-hanafi|any|17",
    "title": "العصبات",
-   "count": 0
+   "count": 6
   },
   {
    "lessonId": "a|prep-3|fiqh-hanafi|any|18",
    "title": "نماذج على الحجب",
-   "count": 0
+   "count": 10
   }
  ],
  "lessons": [
