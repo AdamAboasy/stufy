@@ -1,14 +1,14 @@
 'use client';
 
 /**
- * الطلاب (أدمن): قائمة حقيقية من قاعدة البيانات المشتركة.
- * اختيار طالب بيفتح مساره `/students/[id]` (نفس نافذة الملف الشخصي).
+ * الطلاب (أدمن): جدول TanStack على بيانات حقيقية من قاعدة البيانات المشتركة.
+ * اختيار طالب بيفتح مساره `/students/[id]` (نافذة الملف).
  */
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { StudentMonitoring } from '../../../../src/components/admin/StudentMonitoring';
 import { AdminEditModal } from '../../../../src/components/admin/AdminEditModal';
 import { PasswordResetModal } from '../../../../src/components/admin/PasswordResetModal';
+import { StudentsTable } from '../../_lib/students-table';
 import { useStudents } from '../../_lib/live';
 import { useSession } from '../../session';
 import { useToast } from '../../_lib/toast';
@@ -37,18 +37,16 @@ export default function StudentsPage() {
         <p className="text-xs text-slate-500 px-1">مفيش طلاب مسجّلين في قاعدة البيانات لحد الآن.</p>
       )}
 
-      <StudentMonitoring
+      <StudentsTable
         students={students}
-        isArabic
         canDelete={role === 'superadmin'}
-        onSelectStudent={(student: Student) => router.push(`/students/${student.id}`)}
-        onEditStudent={(student: Student) => setEditing(student)}
-        onResetPassword={(student: Student) => setResetFor(student)}
-        onDeleteStudent={async (student: Student) => {
+        onOpen={(student: Student) => router.push(`/students/${student.id}`)}
+        onEdit={(student: Student) => setEditing(student)}
+        onDelete={async (student: Student) => {
           const result = await deleteStudent(student, actor);
           toast(result.ok ? 'الطالب اتحذف من قاعدة البيانات.' : `ماقدرتش أحذف: ${result.error}`);
         }}
-        onToggleStudentAdmin={async (student: Student) => {
+        onToggleAdmin={async (student: Student) => {
           const result = await toggleStudentAdmin(student, actor);
           if (!result.ok) {
             toast(`ماقدرتش أغيّر الصلاحية: ${result.error}`);
