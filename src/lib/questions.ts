@@ -287,6 +287,16 @@ const splitGap = (prompt: string): string | null => {
 /** مسار صورة سؤال: تحت /questions/ وبامتداد معروف، من غير أي شرطة مائلة طالعة برّه */
 export const IMAGE_PATH = /^\/questions\/[A-Za-z0-9_-]+(\/[A-Za-z0-9_-]+)*\/[A-Za-z0-9._-]+\.(webp|jpe?g|png)$/;
 
+
+const LANGUAGE_BANKS = ['second-french', 'second-spanish', 'second-chinese',
+  'second-italian', 'second-german', 'second-english', 'english', 'french'];
+
+const spellingGapAllowed = (bookKey: string, q: GeneratedQuestion): boolean => {
+  const answer = (q.answer || '').replace(/\s+/g, '');
+  return LANGUAGE_BANKS.some(tag => (bookKey || '').includes(tag))
+    && answer.length >= 1 && answer.length <= 3;
+};
+
 /** بنك ناقص (سؤال من غير إجابة، أو إجابة من غير سؤال) بيترفض قبل ما يوصل للطالب */
 export const validateBank = (bank: QuestionBank): string[] => {
   const problems: string[] = [];
@@ -311,7 +321,10 @@ export const validateBank = (bank: QuestionBank): string[] => {
     }
     if (q.format === 'blank') {
       if (!q.prompt.includes('______')) problems.push(`blank without a gap: ${q.id}`);
-      else if (splitGap(q.prompt))
+      // تمرين الرسم الكتابي/الإملاء: الفراغ جوه الكلمة هو التمرين نفسه
+      // ("ba______kets" والإجابة "s"). مسموح بقاعدة مقيّدة: الإجابة ١-٣ حروف
+      // والبنك بنك لغات. أي شرط مش متحقق، القاعدة العادية هي اللي تشتغل.
+      else if (splitGap(q.prompt) && !spellingGapAllowed(bank.bookKey, q))
         problems.push(`blank splits a word: ${q.id}`);
     }
     // التطويل (U+0640) بيخبّي الحرف الملزوق بالفراغ: "بـ ______" بيبان كأنه كلمة

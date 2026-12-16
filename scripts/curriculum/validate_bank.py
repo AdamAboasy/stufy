@@ -50,6 +50,21 @@ def _is_letter(ch):
     return bool(ch) and bool(LETTER.match(ch))
 
 
+
+# تمرين الرسم الكتابي/الإملاء: الفراغ جوه الكلمة هو التمرين نفسه ("ba______kets"
+# والإجابة "s"). مسموح بقاعدة مقيّدة بشرطين مع بعض — الإجابة ١-٣ حروف، والبنك
+# بنك لغات. أي شرط مش متحقق، القاعدة العادية هي اللي تشتغل.
+LANGUAGE_BANKS = ('second-french', 'second-spanish', 'second-chinese',
+                  'second-italian', 'second-german', 'second-english',
+                  'english', 'french')
+
+
+def spelling_gap_allowed(book_key, question):
+    if not any(tag in (book_key or '') for tag in LANGUAGE_BANKS):
+        return False
+    answer = re.sub(r'\s+', '', str(question.get('answer') or ''))
+    return 1 <= len(answer) <= 3
+
 def split_blank(question):
     """The offending snippet, or None."""
     prompt = question.get('prompt') or ''
@@ -119,7 +134,7 @@ def check(path):
         if not isinstance(question.get('sourcePage'), int):
             problems.append('question without a numeric sourcePage: %s' % qid)
         split = split_blank(question)
-        if split:
+        if split and not spelling_gap_allowed(bank['bookKey'], question):
             problems.append('blank splits a word: %s -> %r' % (qid, split))
         # التطويل (U+0640) مش ليه لازمة في سؤال بنكتبه، وهو اللي بيخبّي الحرف
         # الملزوق بالفراغ: "بـ ______" بيبان كأنه كلمة لوحده لأي فحص بيدوّر على

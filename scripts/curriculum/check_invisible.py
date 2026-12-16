@@ -24,6 +24,19 @@ LETTER = re.compile(r'[\u0621-\u064a\u064b-\u0652\u0670A-Za-z]')
 PARTICLES = set('وفبلك')
 
 
+
+# تمرين الرسم الكتابي/الإملاء: الفراغ جوه الكلمة هو التمرين نفسه. نفس الاستثناء
+# المقيّد اللي في validate_bank.py: الإجابة ١-٣ حروف + البنك بنك لغات.
+LANGUAGE_BANKS = ('second-french', 'second-spanish', 'second-chinese',
+                  'second-italian', 'second-german', 'second-english',
+                  'english', 'french')
+
+
+def spelling_gap_allowed(book_key, answer):
+    if not any(tag in (book_key or '') for tag in LANGUAGE_BANKS):
+        return False
+    return 1 <= len(re.sub(r'\s+', '', str(answer or ''))) <= 3
+
 def check_file(path):
     fails, warns = [], []
     try:
@@ -45,12 +58,14 @@ def check_file(path):
             for m in BLANK.finditer(text):
                 before = text[m.start() - 1] if m.start() else ''
                 after = text[m.end()] if m.end() < len(text) else ''
+                glued = None
                 if after and LETTER.match(after):
-                    fails.append((bank.get('bookKey'), q.get('lessonId'), q.get('id'),
-                                  '%s: blank glued to %r after it' % (name, after)))
+                    glued = 'after it'
                 if before and LETTER.match(before) and before not in PARTICLES:
+                    glued = 'before it'
+                if glued and not spelling_gap_allowed(bank.get('bookKey'), q.get('answer')):
                     fails.append((bank.get('bookKey'), q.get('lessonId'), q.get('id'),
-                                  '%s: blank glued to %r before it' % (name, before)))
+                                  '%s: blank glued to a letter %s' % (name, glued)))
     return fails, warns
 
 
