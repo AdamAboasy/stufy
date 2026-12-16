@@ -112,12 +112,12 @@
    "format": "mcq",
    "prompt": "Which is a fundamental trigonometric identity?",
    "options": [
-    "sin^2 θ + cos^2 θ = 1",
-    "sin θ + cos θ = 1",
-    "sin^2 θ − cos^2 θ = 1",
-    "tan θ = cos θ / sin θ"
+    "sin^2 θ + cos^2 θ = 1 (Pythagorean identity)",
+    "sin θ + cos θ = 1 (sum of the two functions)",
+    "sin^2 θ − cos^2 θ = 1 (difference of squares)",
+    "tan θ = cos θ / sin θ (tangent as a ratio)"
    ],
-   "answer": "sin^2 θ + cos^2 θ = 1",
+   "answer": "sin^2 θ + cos^2 θ = 1 (Pythagorean identity)",
    "generated": true,
    "sourcePage": 10,
    "source": "authored"
@@ -128,12 +128,12 @@
    "format": "mcq",
    "prompt": "tan θ can be written as:",
    "options": [
-    "sin θ / cos θ",
-    "cos θ / sin θ",
-    "sin θ · cos θ",
-    "1 / sin θ"
+    "sin θ / cos θ (sine over cosine)",
+    "cos θ / sin θ (cosine over sine)",
+    "sin θ · cos θ (product of the two)",
+    "1 / sin θ (reciprocal of sine)"
    ],
-   "answer": "sin θ / cos θ",
+   "answer": "sin θ / cos θ (sine over cosine)",
    "generated": true,
    "sourcePage": 10,
    "source": "authored"
@@ -533,7 +533,7 @@
     "3",
     "1",
     "2",
-    "−1"
+    "negative 1"
    ],
    "answer": "3",
    "generated": true,
@@ -566,12 +566,12 @@
    "format": "mcq",
    "prompt": "Which law of exponents is correct?",
    "options": [
-    "a^m × a^n = a^(m+n)",
-    "a^m × a^n = a^(mn)",
-    "a^m ÷ a^n = a^(m+n)",
-    "(a^m)^n = a^(m+n)"
+    "a^m × a^n = a^(m+n) [add the exponents when multiplying]",
+    "a^m × a^n = a^(mn) [multiply the exponents]",
+    "a^m ÷ a^n = a^(m+n) [add the exponents when dividing]",
+    "(a^m)^n = a^(m+n) [add the exponents in a power of a power]"
    ],
-   "answer": "a^m × a^n = a^(m+n)",
+   "answer": "a^m × a^n = a^(m+n) [add the exponents when multiplying]",
    "generated": true,
    "sourcePage": 60,
    "source": "authored"
@@ -582,12 +582,12 @@
    "format": "mcq",
    "prompt": "The law (ab)^n equals:",
    "options": [
-    "a^n × b^n",
-    "a^n + b^n",
-    "a × b^n",
-    "a^n ÷ b^n"
+    "a^n × b^n [distribute the exponent over the product]",
+    "a^n + b^n [distribute the exponent by addition]",
+    "a × b^n [the exponent applies to b only]",
+    "a^n ÷ b^n [distribute the exponent by division]"
    ],
-   "answer": "a^n × b^n",
+   "answer": "a^n × b^n [distribute the exponent over the product]",
    "generated": true,
    "sourcePage": 60,
    "source": "authored"
@@ -624,12 +624,12 @@
    "format": "mcq",
    "prompt": "a^m ÷ a^n equals:",
    "options": [
-    "a^(m−n)",
-    "a^(m+n)",
-    "a^(mn)",
-    "a^(n−m)"
+    "a^(m−n) [subtract the denominator exponent from the numerator]",
+    "a^(m+n) [add the two exponents]",
+    "a^(mn) [multiply the two exponents]",
+    "a^(n−m) [subtract the numerator exponent from the denominator]"
    ],
-   "answer": "a^(m−n)",
+   "answer": "a^(m−n) [subtract the denominator exponent from the numerator]",
    "generated": true,
    "sourcePage": 60,
    "source": "authored"
@@ -910,18 +910,34 @@
    "format": "mcq",
    "prompt": "The law log_a (mn) equals:",
    "options": [
-    "log_a m + log_a n",
-    "log_a m − log_a n",
-    "log_a m × log_a n",
-    "log_a m ÷ log_a n"
+    "log_a m + log_a n (sum of the two logarithms)",
+    "log_a m − log_a n (difference of the two logarithms)",
+    "log_a m × log_a n (product of the two logarithms)",
+    "log_a m ÷ log_a n (quotient of the two logarithms)"
    ],
-   "answer": "log_a m + log_a n",
+   "answer": "log_a m + log_a n (sum of the two logarithms)",
    "generated": true,
    "sourcePage": 94,
    "source": "authored"
   },
   {
    "id": "b|sec-2|math|en|8#6",
+   "lessonId": "b|sec-2|math|en|10",
+   "format": "mcq",
+   "prompt": "The law log_a (m/n) equals:",
+   "options": [
+    "log_a m − log_a n (difference of the two logarithms)",
+    "log_a m + log_a n (sum of the two logarithms)",
+    "log_a m × log_a n (product of the two logarithms)",
+    "n log_a m (n times the logarithm of m)"
+   ],
+   "answer": "log_a m − log_a n (difference of the two logarithms)",
+   "generated": true,
+   "sourcePage": 94,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|en|8#7",
    "lessonId": "b|sec-2|math|en|10",
    "format": "blank",
    "prompt": "The law log_a (m^n) equals n times ______ m.",
@@ -931,7 +947,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|en|8#7",
+   "id": "b|sec-2|math|en|8#8",
    "lessonId": "b|sec-2|math|en|10",
    "format": "mcq",
    "prompt": "Logarithmic expressions are analysed with:",
@@ -1300,8 +1316,8 @@
    "id": "b|sec-2|math|en|12#3",
    "lessonId": "b|sec-2|math|en|15",
    "format": "blank",
-   "prompt": "The mathematical operation written with the symbol ∫ is ______ .",
-   "answer": "integration",
+   "prompt": "The symbol ∫ is used to express the ______ .",
+   "answer": "integral",
    "generated": true,
    "sourcePage": 145,
    "source": "authored"
@@ -1370,16 +1386,6 @@
     "the idea of a probability distribution"
    ],
    "answer": "the essence of integration",
-   "generated": true,
-   "sourcePage": 145,
-   "source": "authored"
-  },
-  {
-   "id": "b|sec-2|math|en|12#9",
-   "lessonId": "b|sec-2|math|en|15",
-   "format": "blank",
-   "prompt": "The indefinite integral is written with the symbol ______.",
-   "answer": "∫",
    "generated": true,
    "sourcePage": 145,
    "source": "authored"
@@ -1759,7 +1765,7 @@
   {
    "lessonId": "b|sec-2|math|en|10",
    "title": "Concept 4 Applications of Logarithms",
-   "count": 7
+   "count": 8
   },
   {
    "lessonId": "b|sec-2|math|en|12",
@@ -1779,7 +1785,7 @@
   {
    "lessonId": "b|sec-2|math|en|15",
    "title": "Concept 4 Integration: Definite Integrals and Applications",
-   "count": 9
+   "count": 8
   },
   {
    "lessonId": "b|sec-2|math|en|16",

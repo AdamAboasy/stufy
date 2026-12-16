@@ -2289,7 +2289,7 @@
    "lessonId": "g|sec-3|math-pure|fr|3",
    "format": "blank",
    "prompt": "La forme trigonométrique de z = 2 + 2i est ______",
-   "answer": "2sqrt2(cos pi/4 + i sin pi/4)",
+   "answer": "2sqrt(2)(cos pi/4 + i sin pi/4)",
    "generated": true,
    "sourcePage": 24,
    "source": "authored"
@@ -2565,7 +2565,7 @@
    "lessonId": "g|sec-3|math-pure|fr|3",
    "format": "blank",
    "prompt": "La forme algébrique du nombre complexe de module 4 et d'argument pi/6 est ______",
-   "answer": "2sqrt3 + 2i",
+   "answer": "2sqrt(3) + 2i",
    "generated": true,
    "sourcePage": 24,
    "source": "authored"
@@ -2575,7 +2575,7 @@
    "lessonId": "g|sec-3|math-pure|fr|3",
    "format": "blank",
    "prompt": "La forme algébrique du nombre complexe de module 2 et d'argument pi/4 est ______",
-   "answer": "sqrt2 + sqrt2 i",
+   "answer": "sqrt(2) + sqrt(2) i",
    "generated": true,
    "sourcePage": 24,
    "source": "authored"
@@ -2585,7 +2585,7 @@
    "lessonId": "g|sec-3|math-pure|fr|3",
    "format": "blank",
    "prompt": "La forme algébrique du nombre complexe de module 6 et d'argument pi/3 est ______",
-   "answer": "3 + 3sqrt3 i",
+   "answer": "3 + 3sqrt(3) i",
    "generated": true,
    "sourcePage": 24,
    "source": "authored"
@@ -2621,7 +2621,7 @@
    "lessonId": "g|sec-3|math-pure|fr|3",
    "format": "blank",
    "prompt": "La forme algébrique du nombre complexe de module 4 et d'argument -pi/6 est ______",
-   "answer": "2sqrt3 - 2i",
+   "answer": "2sqrt(3) - 2i",
    "generated": true,
    "sourcePage": 24,
    "source": "authored"
@@ -2631,15 +2631,15 @@
    "lessonId": "g|sec-3|math-pure|fr|3",
    "format": "mcq",
    "prompt": "La forme algébrique du nombre complexe de module 2 et d'argument 3pi/4 est ______",
-   "answer": "-sqrt2 + sqrt2 i",
+   "answer": "-sqrt(2) + sqrt(2) i",
    "generated": true,
    "sourcePage": 24,
    "source": "authored",
    "options": [
-    "-sqrt4 + sqrt2 i",
-    "-sqrt2 + sqrt2 i",
-    "-sqrt3 + sqrt2 i",
-    "-sqrt2 + sqrt3 i"
+    "-sqrt(4) + sqrt(2) i",
+    "-sqrt(2) + sqrt(2) i",
+    "-sqrt(3) + sqrt(2) i",
+    "-sqrt(2) + sqrt(3) i"
    ]
   },
   {
@@ -2893,7 +2893,7 @@
    "lessonId": "g|sec-3|math-pure|fr|4",
    "format": "blank",
    "prompt": "La forme algébrique de z = e^(iπ/3) est ______",
-   "answer": "1/2 + (sqrt3/2)i",
+   "answer": "1/2 + (sqrt(3)/2)i",
    "generated": true,
    "sourcePage": 36,
    "source": "authored"
@@ -4534,12 +4534,12 @@
    "format": "mcq",
    "prompt": "La distance entre (1, 1, 1) et (3, 3, 3) vaut:",
    "options": [
-    "2sqrt3",
-    "3sqrt2",
+    "2sqrt(3)",
+    "3sqrt(2)",
     "6",
     "12"
    ],
-   "answer": "2sqrt3",
+   "answer": "2sqrt(3)",
    "generated": true,
    "sourcePage": 48,
    "source": "authored"
@@ -4757,7 +4757,7 @@
    "lessonId": "g|sec-3|math-pure|fr|7",
    "format": "blank",
    "prompt": "Si a = (1, 0, 0) et b = (0, 1, 0) alors |a + b| vaut ______",
-   "answer": "sqrt2",
+   "answer": "sqrt(2)",
    "generated": true,
    "sourcePage": 54,
    "source": "authored"
@@ -5153,7 +5153,7 @@
     "3",
     "5",
     "9",
-    "sqrt5"
+    "sqrt(5)"
    ],
    "answer": "3",
    "generated": true,
@@ -5571,7 +5571,7 @@
    "lessonId": "g|sec-3|math-pure|fr|8",
    "format": "blank",
    "prompt": "L'aire du parallélogramme construit sur (1, 1, 0) et (0, 0, 3) vaut ______",
-   "answer": "4",
+   "answer": "3*sqrt(2)",
    "generated": true,
    "sourcePage": 63,
    "source": "authored"
@@ -5581,7 +5581,7 @@
    "lessonId": "g|sec-3|math-pure|fr|8",
    "format": "blank",
    "prompt": "L'aire du triangle construit sur (1, 1, 0) et (0, 0, 3) vaut ______",
-   "answer": "2",
+   "answer": "3*sqrt(2)/2",
    "generated": true,
    "sourcePage": 63,
    "source": "authored"
@@ -5611,7 +5611,7 @@
    "lessonId": "g|sec-3|math-pure|fr|8",
    "format": "blank",
    "prompt": "L'aire du parallélogramme construit sur (1, 0, 1) et (0, 1, 0) vaut ______",
-   "answer": "1",
+   "answer": "sqrt(2)",
    "generated": true,
    "sourcePage": 63,
    "source": "authored"
@@ -5621,7 +5621,7 @@
    "lessonId": "g|sec-3|math-pure|fr|8",
    "format": "blank",
    "prompt": "L'aire du triangle construit sur (1, 0, 1) et (0, 1, 0) vaut ______",
-   "answer": "1/2",
+   "answer": "sqrt(2)/2",
    "generated": true,
    "sourcePage": 63,
    "source": "authored"
@@ -5671,7 +5671,7 @@
    "lessonId": "g|sec-3|math-pure|fr|8",
    "format": "blank",
    "prompt": "Le cosinus de l'angle entre (1, 0, 0) et (1, 1, 0) vaut ______",
-   "answer": "1/sqrt2",
+   "answer": "1/sqrt(2)",
    "generated": true,
    "sourcePage": 63,
    "source": "authored"
@@ -5691,7 +5691,7 @@
    "lessonId": "g|sec-3|math-pure|fr|8",
    "format": "blank",
    "prompt": "Le cosinus de l'angle entre (1, 1, 0) et (1, 0, 0) vaut ______",
-   "answer": "1/sqrt2",
+   "answer": "1/sqrt(2)",
    "generated": true,
    "sourcePage": 63,
    "source": "authored"
@@ -6105,7 +6105,7 @@
    "lessonId": "g|sec-3|math-pure|fr|9",
    "format": "blank",
    "prompt": "Le cosinus de l'angle entre deux droites de vecteurs directeurs (1, 0, 0) et (1, 1, 0) vaut ______",
-   "answer": "1/sqrt2",
+   "answer": "1/sqrt(2)",
    "generated": true,
    "sourcePage": 80,
    "source": "authored"
@@ -6145,7 +6145,7 @@
    "lessonId": "g|sec-3|math-pure|fr|9",
    "format": "blank",
    "prompt": "Le cosinus de l'angle entre deux droites de vecteurs directeurs (1, 1, 1) et (1, 0, 0) vaut ______",
-   "answer": "1/sqrt3",
+   "answer": "1/sqrt(3)",
    "generated": true,
    "sourcePage": 80,
    "source": "authored"

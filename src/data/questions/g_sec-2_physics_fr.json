@@ -14,7 +14,7 @@
    ],
    "answer": "m/s",
    "generated": true,
-   "sourcePage": 6,
+   "sourcePage": 15,
    "source": "authored"
   },
   {
@@ -29,7 +29,7 @@
    ],
    "answer": "m/s²",
    "generated": true,
-   "sourcePage": 6,
+   "sourcePage": 15,
    "source": "authored"
   },
   {
@@ -39,7 +39,7 @@
    "prompt": "1 km = ______ m.",
    "answer": "1000",
    "generated": true,
-   "sourcePage": 6,
+   "sourcePage": 9,
    "source": "authored"
   },
   {
@@ -54,7 +54,7 @@
    ],
    "answer": "kilogramme",
    "generated": true,
-   "sourcePage": 6,
+   "sourcePage": 9,
    "source": "authored"
   },
   {
@@ -69,7 +69,7 @@
    ],
    "answer": "3 × 10⁸ m/s",
    "generated": true,
-   "sourcePage": 6,
+   "sourcePage": 17,
    "source": "authored"
   },
   {
@@ -84,7 +84,7 @@
    ],
    "answer": "2 m + 2 kg",
    "generated": true,
-   "sourcePage": 6,
+   "sourcePage": 16,
    "source": "authored"
   },
   {
@@ -94,36 +94,11 @@
    "prompt": "5000 kg en notation scientifique s'écrit ______ kg.",
    "answer": "5 × 10³",
    "generated": true,
-   "sourcePage": 6,
+   "sourcePage": 17,
    "source": "authored"
   },
   {
    "id": "g|sec-2|physics|fr|0#8",
-   "lessonId": "g|sec-2|physics|fr|0",
-   "format": "blank",
-   "prompt": "L'unité de la masse volumique est ______.",
-   "answer": "kg/m³",
-   "generated": true,
-   "sourcePage": 20,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|physics|fr|0#9",
-   "lessonId": "g|sec-2|physics|fr|0",
-   "format": "mcq",
-   "prompt": "La masse volumique ρ est le rapport entre :",
-   "options": [
-    "la masse et le volume",
-    "le poids et la masse",
-    "la longueur et le volume"
-   ],
-   "answer": "la masse et le volume",
-   "generated": true,
-   "sourcePage": 20,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|physics|fr|0#10",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "mcq",
    "prompt": "La longueur se mesure en :",
@@ -134,31 +109,46 @@
    ],
    "answer": "mètre",
    "generated": true,
-   "sourcePage": 6,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|fr|0#9",
+   "lessonId": "g|sec-2|physics|fr|0",
+   "format": "blank",
+   "prompt": "1 m = ______ cm.",
+   "answer": "100",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|fr|0#10",
+   "lessonId": "g|sec-2|physics|fr|0",
+   "format": "mcq",
+   "prompt": "La masse s'exprime en :",
+   "options": [
+    "kilogramme",
+    "newton",
+    "mètre"
+   ],
+   "answer": "kilogramme",
+   "generated": true,
+   "sourcePage": 9,
    "source": "authored"
   },
   {
    "id": "g|sec-2|physics|fr|0#11",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "blank",
-   "prompt": "1 m = ______ cm.",
-   "answer": "100",
+   "prompt": "1 kg = ______ g.",
+   "answer": "1000",
    "generated": true,
-   "sourcePage": 6,
+   "sourcePage": 9,
    "source": "authored"
   },
   {
    "id": "g|sec-2|physics|fr|0#12",
-   "lessonId": "g|sec-2|physics|fr|0",
-   "format": "blank",
-   "prompt": "1 kg = ______ g.",
-   "answer": "1000",
-   "generated": true,
-   "sourcePage": 6,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|physics|fr|0#13",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "mcq",
    "prompt": "Le volume se mesure en :",
@@ -169,21 +159,21 @@
    ],
    "answer": "m³",
    "generated": true,
-   "sourcePage": 6,
+   "sourcePage": 15,
    "source": "authored"
   },
   {
-   "id": "g|sec-2|physics|fr|0#14",
+   "id": "g|sec-2|physics|fr|0#13",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "blank",
    "prompt": "2 × 10³ m = ______ m.",
    "answer": "2000",
    "generated": true,
-   "sourcePage": 6,
+   "sourcePage": 17,
    "source": "authored"
   },
   {
-   "id": "g|sec-2|physics|fr|0#15",
+   "id": "g|sec-2|physics|fr|0#14",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "mcq",
    "prompt": "La précision d'une mesure dépend de :",
@@ -194,11 +184,11 @@
    ],
    "answer": "l'instrument utilisé",
    "generated": true,
-   "sourcePage": 6,
+   "sourcePage": 18,
    "source": "authored"
   },
   {
-   "id": "g|sec-2|physics|fr|0#16",
+   "id": "g|sec-2|physics|fr|0#15",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "blank",
    "prompt": "Complétez le tableau des grandeurs : l'unité SI de la vitesse est ______.",
@@ -208,7 +198,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#17",
+   "id": "g|sec-2|physics|fr|0#16",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "mcq",
    "prompt": "La formule de dimension de la vitesse est :",
@@ -223,7 +213,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#18",
+   "id": "g|sec-2|physics|fr|0#17",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "mcq",
    "prompt": "La grandeur physique dont l'unité SI est m/s² est :",
@@ -238,7 +228,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#19",
+   "id": "g|sec-2|physics|fr|0#18",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "mcq",
    "prompt": "La formule de dimension de l'accélération est :",
@@ -253,7 +243,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#20",
+   "id": "g|sec-2|physics|fr|0#19",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "mcq",
    "prompt": "La grandeur physique dont la formule de dimension est MLT⁻² est :",
@@ -268,7 +258,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#21",
+   "id": "g|sec-2|physics|fr|0#20",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "mcq",
    "prompt": "La densité a pour unité et dimension :",
@@ -283,7 +273,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#22",
+   "id": "g|sec-2|physics|fr|0#21",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "mcq",
    "prompt": "La grandeur dérivée parmi les suivantes est :",
@@ -299,7 +289,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#23",
+   "id": "g|sec-2|physics|fr|0#22",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "mcq",
    "prompt": "Dans le Système international (SI), l'ampère est une unité de base pour mesurer :",
@@ -315,7 +305,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#24",
+   "id": "g|sec-2|physics|fr|0#23",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "mcq",
    "prompt": "La formule dimensionnelle de l'accélération est :",
@@ -331,7 +321,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#25",
+   "id": "g|sec-2|physics|fr|0#24",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "open",
    "prompt": "Quelle est la différence entre une grandeur physique fondamentale et une grandeur physique dérivée ?",
@@ -341,7 +331,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#26",
+   "id": "g|sec-2|physics|fr|0#25",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "open",
    "prompt": "Définissez : la longueur référentielle, la masse référentielle et le temps référentiel.",
@@ -351,7 +341,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#27",
+   "id": "g|sec-2|physics|fr|0#26",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "open",
    "prompt": "Pourquoi n'utilise-t-on pas une tige en verre de même longueur que le mètre référentiel comme unité étalon de longueur ?",
@@ -361,7 +351,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#28",
+   "id": "g|sec-2|physics|fr|0#27",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "mcq",
    "prompt": "Sachant que le travail = ½mv², la formule de dimension du travail est :",
@@ -376,7 +366,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#29",
+   "id": "g|sec-2|physics|fr|0#28",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "mcq",
    "prompt": "Les formules de dimension de la force, du travail et de la pression sont respectivement :",
@@ -391,7 +381,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#30",
+   "id": "g|sec-2|physics|fr|0#29",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "blank",
    "prompt": "La masse d'un éléphant égale à 5000 kg s'écrit en notation scientifique ______ kg.",
@@ -401,7 +391,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#31",
+   "id": "g|sec-2|physics|fr|0#30",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "blank",
    "prompt": "La vitesse de la lumière dans le vide, 300 000 000 m/s, s'écrit ______ m/s.",
@@ -411,7 +401,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#32",
+   "id": "g|sec-2|physics|fr|0#31",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "blank",
    "prompt": "Le rayon de la Terre, 6 000 000 m, s'écrit ______ m.",
@@ -421,7 +411,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#33",
+   "id": "g|sec-2|physics|fr|0#32",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "blank",
    "prompt": "Le rayon de l'atome d'hydrogène, 0,00000000005 m, s'écrit ______ m.",
@@ -431,7 +421,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#34",
+   "id": "g|sec-2|physics|fr|0#33",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "blank",
    "prompt": "1 mg = ______ kg.",
@@ -441,7 +431,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#35",
+   "id": "g|sec-2|physics|fr|0#34",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "blank",
    "prompt": "3 × 10⁻⁹ s = ______ ms.",
@@ -451,7 +441,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#36",
+   "id": "g|sec-2|physics|fr|0#35",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "blank",
    "prompt": "88 km = ______ m.",
@@ -461,7 +451,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#37",
+   "id": "g|sec-2|physics|fr|0#36",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "blank",
    "prompt": "Le diamètre d'un cheveu humain, 0,05 mm, vaut ______ m.",
@@ -471,7 +461,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#38",
+   "id": "g|sec-2|physics|fr|0#37",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "mcq",
    "prompt": "Le rayon de Saturne est 5,85 × 10⁷ m et sa masse 5,68 × 10²⁶ kg. La densité de la matière de la planète est :",
@@ -486,7 +476,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|0#39",
+   "id": "g|sec-2|physics|fr|0#38",
    "lessonId": "g|sec-2|physics|fr|0",
    "format": "mcq",
    "prompt": "La surface de la planète Saturne (rayon 5,85 × 10⁷ m) est :",
@@ -512,7 +502,7 @@
    ],
    "answer": "v = d / t",
    "generated": true,
-   "sourcePage": 26,
+   "sourcePage": 30,
    "source": "authored"
   },
   {
@@ -522,7 +512,7 @@
    "prompt": "Un coureur parcourt 4000 m en 30 min ; sa vitesse moyenne en km/h = ______.",
    "answer": "8",
    "generated": true,
-   "sourcePage": 26,
+   "sourcePage": 30,
    "source": "authored"
   },
   {
@@ -537,7 +527,7 @@
    ],
    "answer": "5 m/s",
    "generated": true,
-   "sourcePage": 26,
+   "sourcePage": 30,
    "source": "authored"
   },
   {
@@ -547,7 +537,7 @@
    "prompt": "18 m/s = ______ km/h.",
    "answer": "64,8",
    "generated": true,
-   "sourcePage": 26,
+   "sourcePage": 32,
    "source": "authored"
   },
   {
@@ -562,7 +552,7 @@
    ],
    "answer": "le taux de changement de la vitesse",
    "generated": true,
-   "sourcePage": 26,
+   "sourcePage": 31,
    "source": "authored"
   },
   {
@@ -572,7 +562,7 @@
    "prompt": "Si la vitesse passe de 10 m/s à 20 m/s en 5 s, l'accélération a = ______ m/s².",
    "answer": "2",
    "generated": true,
-   "sourcePage": 26,
+   "sourcePage": 31,
    "source": "authored"
   },
   {
@@ -582,7 +572,7 @@
    "prompt": "Si a = 5 m/s² pendant 3 s à partir du repos, la vitesse v = ______ m/s.",
    "answer": "15",
    "generated": true,
-   "sourcePage": 26,
+   "sourcePage": 31,
    "source": "authored"
   },
   {
@@ -597,7 +587,7 @@
    ],
    "answer": "nulle",
    "generated": true,
-   "sourcePage": 26,
+   "sourcePage": 33,
    "source": "authored"
   },
   {
@@ -612,7 +602,7 @@
    ],
    "answer": "m/s",
    "generated": true,
-   "sourcePage": 26,
+   "sourcePage": 30,
    "source": "authored"
   },
   {
@@ -622,7 +612,7 @@
    "prompt": "Un corps parcourt 150 m en 30 s ; sa vitesse = ______ m/s.",
    "answer": "5",
    "generated": true,
-   "sourcePage": 26,
+   "sourcePage": 30,
    "source": "authored"
   },
   {
@@ -637,7 +627,7 @@
    ],
    "answer": "uniforme",
    "generated": true,
-   "sourcePage": 26,
+   "sourcePage": 28,
    "source": "authored"
   },
   {
@@ -647,7 +637,7 @@
    "prompt": "36 km/h = ______ m/s.",
    "answer": "10",
    "generated": true,
-   "sourcePage": 26,
+   "sourcePage": 32,
    "source": "authored"
   },
   {
@@ -662,7 +652,7 @@
    ],
    "answer": "m/s²",
    "generated": true,
-   "sourcePage": 26,
+   "sourcePage": 31,
    "source": "authored"
   },
   {
@@ -672,7 +662,7 @@
    "prompt": "Si la vitesse passe de 5 m/s à 15 m/s en 2 s, a = ______ m/s².",
    "answer": "5",
    "generated": true,
-   "sourcePage": 26,
+   "sourcePage": 31,
    "source": "authored"
   },
   {
@@ -687,7 +677,7 @@
    ],
    "answer": "retardé",
    "generated": true,
-   "sourcePage": 26,
+   "sourcePage": 33,
    "source": "authored"
   },
   {
@@ -697,7 +687,7 @@
    "prompt": "Un mobile à 4 m/s pendant 10 s parcourt ______ m.",
    "answer": "40",
    "generated": true,
-   "sourcePage": 26,
+   "sourcePage": 30,
    "source": "authored"
   },
   {
@@ -1070,6 +1060,22 @@
    "id": "g|sec-2|physics|fr|2#19",
    "lessonId": "g|sec-2|physics|fr|2",
    "format": "mcq",
+   "prompt": "Lorsque la force résultante agissant sur une voiture en mouvement est nulle :",
+   "options": [
+    "la voiture se déplace à vitesse constante",
+    "la voiture accélère positivement",
+    "la voiture accélère négativement",
+    "la voiture s'arrête"
+   ],
+   "answer": "la voiture se déplace à vitesse constante",
+   "generated": true,
+   "sourcePage": 46,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|physics|fr|2#20",
+   "lessonId": "g|sec-2|physics|fr|2",
+   "format": "mcq",
    "prompt": "La troisième loi de Newton s'exprime par la relation mathématique :",
    "options": [
     "F1 = – F2",
@@ -1083,7 +1089,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|2#20",
+   "id": "g|sec-2|physics|fr|2#21",
    "lessonId": "g|sec-2|physics|fr|2",
    "format": "open",
    "prompt": "Si un train démarre soudainement vers l'avant, dans quelle direction se déplacera un petit sac placé sous un des sièges ?",
@@ -1093,7 +1099,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|2#21",
+   "id": "g|sec-2|physics|fr|2#22",
    "lessonId": "g|sec-2|physics|fr|2",
    "format": "open",
    "prompt": "On peut dire que la première loi du mouvement est un cas particulier de la deuxième loi. Expliquez.",
@@ -1103,7 +1109,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|fr|2#22",
+   "id": "g|sec-2|physics|fr|2#23",
    "lessonId": "g|sec-2|physics|fr|2",
    "format": "open",
    "prompt": "Un astronaute lance un petit objet dans une certaine direction : que se passe-t-il pour lui ? Proposez une méthode pour changer la direction d'un véhicule spatial hors de l'atmosphère.",
@@ -1124,7 +1130,7 @@
    ],
    "answer": "Q = A v",
    "generated": true,
-   "sourcePage": 48,
+   "sourcePage": 53,
    "source": "authored"
   },
   {
@@ -1189,7 +1195,7 @@
    ],
    "answer": "m³/s",
    "generated": true,
-   "sourcePage": 48,
+   "sourcePage": 54,
    "source": "authored"
   },
   {
@@ -1199,7 +1205,7 @@
    "prompt": "Si A = 4 × 10⁻⁴ m² et v = 2 m/s, le débit Q = ______ m³/s.",
    "answer": "8 × 10⁻⁴",
    "generated": true,
-   "sourcePage": 48,
+   "sourcePage": 53,
    "source": "authored"
   },
   {
@@ -1219,7 +1225,7 @@
    "prompt": "La masse volumique de l'eau est ______ kg/m³.",
    "answer": "1000",
    "generated": true,
-   "sourcePage": 48,
+   "sourcePage": 51,
    "source": "authored"
   },
   {
@@ -1234,7 +1240,7 @@
    ],
    "answer": "m³/s",
    "generated": true,
-   "sourcePage": 48,
+   "sourcePage": 54,
    "source": "authored"
   },
   {
@@ -1244,7 +1250,7 @@
    "prompt": "Si A = 2 cm² et v = 10 m/s, Q = ______ cm³/s.",
    "answer": "20",
    "generated": true,
-   "sourcePage": 48,
+   "sourcePage": 53,
    "source": "authored"
   },
   {
@@ -1319,7 +1325,7 @@
    "prompt": "Si Q = 0,01 m³/s et A = 0,002 m², v = ______ m/s.",
    "answer": "5",
    "generated": true,
-   "sourcePage": 48,
+   "sourcePage": 54,
    "source": "authored"
   },
   {
@@ -1453,6 +1459,31 @@
    "source": "printed"
   },
   {
+   "id": "g|sec-2|physics|fr|3#29",
+   "lessonId": "g|sec-2|physics|fr|3",
+   "format": "blank",
+   "prompt": "L'unité de la masse volumique est ______.",
+   "answer": "kg/m³",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|fr|3#30",
+   "lessonId": "g|sec-2|physics|fr|3",
+   "format": "mcq",
+   "prompt": "La masse volumique ρ est le rapport entre :",
+   "options": [
+    "la masse et le volume",
+    "le poids et la masse",
+    "la longueur et le volume"
+   ],
+   "answer": "la masse et le volume",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored"
+  },
+  {
    "id": "g|sec-2|physics|fr|4#1",
    "lessonId": "g|sec-2|physics|fr|4",
    "format": "mcq",
@@ -1464,7 +1495,7 @@
    ],
    "answer": "P = Pa + ρgh",
    "generated": true,
-   "sourcePage": 62,
+   "sourcePage": 65,
    "source": "authored"
   },
   {
@@ -1474,7 +1505,7 @@
    "prompt": "La pression se mesure en ______.",
    "answer": "pascal",
    "generated": true,
-   "sourcePage": 62,
+   "sourcePage": 64,
    "source": "authored"
   },
   {
@@ -1489,7 +1520,7 @@
    ],
    "answer": "la profondeur",
    "generated": true,
-   "sourcePage": 62,
+   "sourcePage": 65,
    "source": "authored"
   },
   {
@@ -1499,7 +1530,7 @@
    "prompt": "Si ρ = 1000 kg/m³, g = 10 m/s² et h = 2 m, alors ρgh = ______ Pa.",
    "answer": "20000",
    "generated": true,
-   "sourcePage": 62,
+   "sourcePage": 65,
    "source": "authored"
   },
   {
@@ -1514,7 +1545,7 @@
    ],
    "answer": "Fg = A h ρ g",
    "generated": true,
-   "sourcePage": 62,
+   "sourcePage": 65,
    "source": "authored"
   },
   {
@@ -1529,7 +1560,7 @@
    ],
    "answer": "un baromètre",
    "generated": true,
-   "sourcePage": 62,
+   "sourcePage": 67,
    "source": "authored"
   },
   {
@@ -1539,7 +1570,7 @@
    "prompt": "Si la profondeur double, la pression due au liquide ______.",
    "answer": "double",
    "generated": true,
-   "sourcePage": 62,
+   "sourcePage": 65,
    "source": "authored"
   },
   {
@@ -1554,7 +1585,7 @@
    ],
    "answer": "1 N/m²",
    "generated": true,
-   "sourcePage": 62,
+   "sourcePage": 68,
    "source": "authored"
   },
   {
@@ -1569,7 +1600,7 @@
    ],
    "answer": "pascal",
    "generated": true,
-   "sourcePage": 62,
+   "sourcePage": 64,
    "source": "authored"
   },
   {
@@ -1579,7 +1610,7 @@
    "prompt": "P = F / ______.",
    "answer": "A",
    "generated": true,
-   "sourcePage": 62,
+   "sourcePage": 64,
    "source": "authored"
   },
   {
@@ -1594,7 +1625,7 @@
    ],
    "answer": "la profondeur et la masse volumique",
    "generated": true,
-   "sourcePage": 62,
+   "sourcePage": 65,
    "source": "authored"
   },
   {
@@ -1604,7 +1635,7 @@
    "prompt": "Si F = 100 N et A = 2 m², P = ______ Pa.",
    "answer": "50",
    "generated": true,
-   "sourcePage": 62,
+   "sourcePage": 64,
    "source": "authored"
   },
   {
@@ -1619,7 +1650,7 @@
    ],
    "answer": "vers le haut",
    "generated": true,
-   "sourcePage": 62,
+   "sourcePage": 59,
    "source": "authored"
   },
   {
@@ -1629,7 +1660,7 @@
    "prompt": "Si ρ = 800 kg/m³, g = 10 m/s² et h = 3 m, ρgh = ______ Pa.",
    "answer": "24000",
    "generated": true,
-   "sourcePage": 62,
+   "sourcePage": 65,
    "source": "authored"
   },
   {
@@ -1644,7 +1675,7 @@
    ],
    "answer": "inférieure à celle du liquide",
    "generated": true,
-   "sourcePage": 62,
+   "sourcePage": 49,
    "source": "authored"
   },
   {
@@ -1654,7 +1685,7 @@
    "prompt": "La pression atmosphérique au niveau de la mer est environ ______ Pa.",
    "answer": "101300",
    "generated": true,
-   "sourcePage": 62,
+   "sourcePage": 67,
    "source": "authored"
   },
   {
@@ -1898,7 +1929,7 @@
    ],
    "answer": "P1 V1 = P2 V2",
    "generated": true,
-   "sourcePage": 80,
+   "sourcePage": 85,
    "source": "authored"
   },
   {
@@ -1908,7 +1939,7 @@
    "prompt": "À température constante, si le volume d'un gaz diminue, sa pression ______.",
    "answer": "augmente",
    "generated": true,
-   "sourcePage": 80,
+   "sourcePage": 85,
    "source": "authored"
   },
   {
@@ -1923,7 +1954,7 @@
    ],
    "answer": "V / T = constante",
    "generated": true,
-   "sourcePage": 80,
+   "sourcePage": 86,
    "source": "authored"
   },
   {
@@ -1933,7 +1964,7 @@
    "prompt": "Si P1 = 2 atm et V1 = 3 L, alors à V2 = 6 L la pression P2 = ______ atm.",
    "answer": "1",
    "generated": true,
-   "sourcePage": 80,
+   "sourcePage": 85,
    "source": "authored"
   },
   {
@@ -1948,7 +1979,7 @@
    ],
    "answer": "kelvin",
    "generated": true,
-   "sourcePage": 80,
+   "sourcePage": 91,
    "source": "authored"
   },
   {
@@ -1958,7 +1989,7 @@
    "prompt": "À pression constante, si la température absolue double, le volume ______.",
    "answer": "double",
    "generated": true,
-   "sourcePage": 80,
+   "sourcePage": 86,
    "source": "authored"
   },
   {
@@ -1973,7 +2004,7 @@
    ],
    "answer": "la pression et la température",
    "generated": true,
-   "sourcePage": 80,
+   "sourcePage": 89,
    "source": "authored"
   },
   {
@@ -1983,7 +2014,7 @@
    "prompt": "0 °C = ______ K.",
    "answer": "273",
    "generated": true,
-   "sourcePage": 80,
+   "sourcePage": 91,
    "source": "authored"
   },
   {
@@ -1998,7 +2029,7 @@
    ],
    "answer": "constante",
    "generated": true,
-   "sourcePage": 80,
+   "sourcePage": 85,
    "source": "authored"
   },
   {
@@ -2008,7 +2039,7 @@
    "prompt": "Si P1 = 1 atm, V1 = 4 L et V2 = 2 L, alors P2 = ______ atm.",
    "answer": "2",
    "generated": true,
-   "sourcePage": 80,
+   "sourcePage": 85,
    "source": "authored"
   },
   {
@@ -2023,7 +2054,7 @@
    ],
    "answer": "constante",
    "generated": true,
-   "sourcePage": 80,
+   "sourcePage": 86,
    "source": "authored"
   },
   {
@@ -2033,7 +2064,7 @@
    "prompt": "Si V1 = 2 L à T1 = 300 K, alors à T2 = 600 K, V2 = ______ L.",
    "answer": "4",
    "generated": true,
-   "sourcePage": 80,
+   "sourcePage": 86,
    "source": "authored"
   },
   {
@@ -2048,7 +2079,7 @@
    ],
    "answer": "kelvin",
    "generated": true,
-   "sourcePage": 80,
+   "sourcePage": 91,
    "source": "authored"
   },
   {
@@ -2058,7 +2089,7 @@
    "prompt": "300 K = ______ °C.",
    "answer": "27",
    "generated": true,
-   "sourcePage": 80,
+   "sourcePage": 91,
    "source": "authored"
   },
   {
@@ -2073,7 +2104,7 @@
    ],
    "answer": "augmente",
    "generated": true,
-   "sourcePage": 80,
+   "sourcePage": 89,
    "source": "authored"
   },
   {
@@ -2083,7 +2114,7 @@
    "prompt": "Si P1 = 2 atm à T1 = 300 K, alors à T2 = 450 K, P2 = ______ atm.",
    "answer": "3",
    "generated": true,
-   "sourcePage": 80,
+   "sourcePage": 89,
    "source": "authored"
   },
   {
@@ -2302,7 +2333,7 @@
   {
    "lessonId": "g|sec-2|physics|fr|0",
    "title": "Chapitre 1: La mesure physique",
-   "count": 36
+   "count": 35
   },
   {
    "lessonId": "g|sec-2|physics|fr|1",
@@ -2312,12 +2343,12 @@
   {
    "lessonId": "g|sec-2|physics|fr|2",
    "title": "Chapitre 3: La force et le mouvement",
-   "count": 19
+   "count": 20
   },
   {
    "lessonId": "g|sec-2|physics|fr|3",
    "title": "Chapitre 4: Propriétés des fluides en mouvement",
-   "count": 21
+   "count": 23
   },
   {
    "lessonId": "g|sec-2|physics|fr|4",
