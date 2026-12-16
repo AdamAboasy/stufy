@@ -271,8 +271,8 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
               </h3>
               <p className="text-sm text-slate-600 max-w-md mb-5">
                 {isArabic
-                  ? 'تقدر تتواصل مباشرة مع فريق الدعم الفني وتستلم كودك في خلال دقائق عبر واتساب للاشتراك في الباقات الشهرية أو السنوية.'
-                  : 'You can directly contact our support team on WhatsApp to get your code within minutes for monthly or annual plans.'}
+                  ? 'تقدر تتواصل مباشرة مع فريق الدعم الفني وتستلم كودك في خلال دقائق عبر الإيميل للاشتراك في الباقات الشهرية أو السنوية.'
+                  : 'You can directly contact our support team by email to get your code within minutes for monthly or annual plans.'}
               </p>
 
               {/* Required High Visibility Official WhatsApp Button */}
