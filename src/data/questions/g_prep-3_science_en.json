@@ -527,8 +527,8 @@
    "id": "g|prep-3|science|en|3#6",
    "lessonId": "g|prep-3|science|en|3",
    "format": "open",
-   "prompt": "What is meant by : (1) the electric current intensity through a wire is 2 amperes ? (2) the potential difference across a conductor is 3 volts ?",
-   "answer": "(1) The quantity of electric charge passing through a cross-section of the wire is 2 coulombs every second . (2) The work done to move a charge of one coulomb between the two ends of the conductor is 3 joules .",
+   "prompt": "What is meant by : the electric current intensity through a wire is 2 amperes ?",
+   "answer": "The quantity of electric charge passing through a cross-section of the wire is 2 coulombs every second .",
    "generated": true,
    "sourcePage": 45,
    "source": "printed"
@@ -537,8 +537,38 @@
    "id": "g|prep-3|science|en|3#7",
    "lessonId": "g|prep-3|science|en|3",
    "format": "open",
-   "prompt": "Give reasons for : (1) The potential difference between the battery terminals is usually less than its electromotive force. (2) In some electric devices , a number of electric cells are connected together in series. (3) Some power banks contain a number of electric cells connected in parallel.",
-   "answer": "(1) Because part of the electromotive force is consumed inside the battery itself due to its internal resistance . (2) To obtain a total electromotive force equal to the sum of the electromotive forces of the cells , which is greater than that of one cell . (3) To increase the total current that the power bank can supply while keeping the same potential difference .",
+   "prompt": "What is meant by : the potential difference across a conductor is 3 volts ?",
+   "answer": "The work done to move a charge of one coulomb between the two ends of the conductor is 3 joules .",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|science|en|3#8",
+   "lessonId": "g|prep-3|science|en|3",
+   "format": "open",
+   "prompt": "Give a reason for : The potential difference between the battery terminals is usually less than its electromotive force.",
+   "answer": "Because part of the electromotive force is consumed inside the battery itself due to its internal resistance .",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|science|en|3#9",
+   "lessonId": "g|prep-3|science|en|3",
+   "format": "open",
+   "prompt": "Give a reason for : In some electric devices , a number of electric cells are connected together in series.",
+   "answer": "To obtain a total electromotive force equal to the sum of the electromotive forces of the cells , which is greater than that of one cell .",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|science|en|3#10",
+   "lessonId": "g|prep-3|science|en|3",
+   "format": "open",
+   "prompt": "Give a reason for : Some power banks contain a number of electric cells connected in parallel.",
+   "answer": "To increase the total current that the power bank can supply while keeping the same potential difference .",
    "generated": true,
    "sourcePage": 45,
    "source": "printed"
@@ -810,14 +840,24 @@
    "id": "g|prep-3|science|en|5#8",
    "lessonId": "g|prep-3|science|en|5",
    "format": "open",
-   "prompt": "Compare each of the following : (1) A permanent magnet and an electromagnet (in terms of possibility to control magnetic strength and one use). (2) Electric motor and electric generator (in terms of type of input energy , type of output energy and operating principle).",
-   "answer": "(1) The magnetic strength of a permanent magnet cannot be controlled and it is used in a compass needle , whereas the magnetic strength of an electromagnet can be controlled by changing the current or the number of turns and it is used in the electric bell . (2) The electric motor takes electrical energy and gives mechanical energy , and it works on the torque produced on a current-carrying coil placed in a magnetic field ; the electric generator takes mechanical energy and gives electrical energy , and it works on the electromotive force induced in a coil when it rotates in a magnetic field .",
+   "prompt": "Compare : A permanent magnet and an electromagnet (in terms of possibility to control magnetic strength and one use).",
+   "answer": "The magnetic strength of a permanent magnet cannot be controlled and it is used in a compass needle , whereas the magnetic strength of an electromagnet can be controlled by changing the current or the number of turns and it is used in the electric bell .",
    "generated": true,
    "sourcePage": 63,
    "source": "printed"
   },
   {
    "id": "g|prep-3|science|en|5#9",
+   "lessonId": "g|prep-3|science|en|5",
+   "format": "open",
+   "prompt": "Compare : Electric motor and electric generator (in terms of type of input energy , type of output energy and operating principle).",
+   "answer": "The electric motor takes electrical energy and gives mechanical energy , and it works on the torque produced on a current-carrying coil placed in a magnetic field ; the electric generator takes mechanical energy and gives electrical energy , and it works on the electromotive force induced in a coil when it rotates in a magnetic field .",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|science|en|5#10",
    "lessonId": "g|prep-3|science|en|5",
    "format": "open",
    "prompt": "State two advantages of the type of current produced by electric generators in power stations.",
@@ -938,6 +978,56 @@
    "format": "open",
    "prompt": "In humans , curly hair is dominant over straight hair , and brown eyes are dominant over blue eyes. A curly-haired , brown-eyed man (HhBb) marries a straight-haired , blue-eyed woman (hhbb). Use a Punnett square to determine the expected phenotypic ratios of the offspring.",
    "answer": "The man forms the gametes HB , Hb , hB and hb , while the woman forms only the gamete hb , so the offspring are HhBb (curly hair and brown eyes) , Hhbb (curly hair and blue eyes) , hhBb (straight hair and brown eyes) and hhbb (straight hair and blue eyes) in equal ratio 1 : 1 : 1 : 1 , that is 25 % for each phenotype .",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|science|en|6#9",
+   "lessonId": "g|prep-3|science|en|6",
+   "format": "open",
+   "prompt": "Define each of the following : (1) Principle of complete dominance. (2) Dominant allele. (3) Genotype. (4) Phenotype.",
+   "answer": "(1) When two different alleles come together in an individual, one of them appears in the individual and hides the effect of the other. (2) The allele that appears in the individual and masks the effect of the other allele. (3) The genetic makeup of an individual for a given trait (the two alleles it carries). (4) The external appearance of the trait in the individual.",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|science|en|6#10",
+   "lessonId": "g|prep-3|science|en|6",
+   "format": "open",
+   "prompt": "Give reasons for : (1) Siblings may differ in some inherited traits. (2) A child may be affected by an inherited disease even though both parents appear healthy. (3) A Punnett square is used in genetics.",
+   "answer": "(1) Because each child receives one allele from each parent in a random combination, which produces different genotypes among siblings. (2) Because both parents may carry the recessive allele of the disease without expressing it (hybrid genotype). (3) To determine the expected genotypes and phenotypes of the offspring of a cross.",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|science|en|6#11",
+   "lessonId": "g|prep-3|science|en|6",
+   "format": "open",
+   "prompt": "State one difference between each of the following pairs : (1) Dominant allele and recessive allele.",
+   "answer": "The dominant allele appears in the hybrid individual and masks the other allele, whereas the recessive allele does not appear in the hybrid and appears only when it is present in double dose.",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|science|en|6#12",
+   "lessonId": "g|prep-3|science|en|6",
+   "format": "open",
+   "prompt": "State one difference between each of the following pairs : (2) Mendel's first law and Mendel's second law.",
+   "answer": "Mendel's first law concerns the transmission of a single trait (dominance and segregation of alleles), whereas Mendel's second law concerns the transmission of two traits at the same time (independent distribution of alleles).",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|science|en|6#13",
+   "lessonId": "g|prep-3|science|en|6",
+   "format": "open",
+   "prompt": "The probability of inherited diseases increases in marriages between close relatives. (1) Explain this statement. (2) Suggest two ways to reduce the transmission of inherited diseases to offspring.",
+   "answer": "(1) Because close relatives often carry the same recessive allele inherited from a common ancestor, which raises the probability that the child receives this allele in double dose and expresses the disease. (2) Avoid marriages between close relatives, and carry out genetic screening before marriage to know which alleles each person carries.",
    "generated": true,
    "sourcePage": 74,
    "source": "printed"
