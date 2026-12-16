@@ -275,7 +275,9 @@ const splitGap = (prompt: string): string | null => {
     } else {
       let k = i;
       while (k > 0 && /\s/.test(prompt[k - 1])) k -= 1;
-      if (k > 0 && PARTICLES.includes(prompt[k - 1]) && !(k >= 2 && isLetter(prompt[k - 2])))
+      // الواو والفاء حروف عطف بتتكتب لوحدها فالمسافة صح، والباء واللام والكاف
+      // بتتلزق باللي بعدها: "ب ______" معناه إن الفراغ أكل "ال".
+      if (k > 0 && 'بلك'.includes(prompt[k - 1]) && !(k >= 2 && isLetter(prompt[k - 2])))
         return prompt.slice(Math.max(0, k - 25), i + m[0].length + 15);
     }
   }

@@ -40,6 +40,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 GAP = re.compile(r'_{3,}')
 SPLIT_AFTER = re.compile(r'_{3,}[\u0621-\u064A]')
 PARTICLES = 'وفبلك'
+ATTACHING = 'بلك'
 # سوابق بتتكتب ملزوقة: الحرف لوحده، أو الحرف + ال (بال/كال/وال/فال)، أو ل+ل
 PREFIX_CLUSTERS = set(PARTICLES) | {'ال', 'بال', 'فال', 'كال', 'وال', 'لل'}
 LETTER = re.compile(r'[\u0621-\u064A\u064B-\u0652\u0670\u0640]')
@@ -70,9 +71,16 @@ def split_blank(question):
         if glued:
             if glued not in PREFIX_CLUSTERS:
                 return prompt[max(0, j - 20):i + len(m.group()) + 15]
-        # A particle followed by a space then a blank ("و ______") is valid
-        # Arabic, not a split word. Only a letter glued directly to the blank,
-        # other than a one-letter particle cluster, splits a word.
+        else:
+            # حرف واقف لوحده بمسافة قبل الفراغ: "ب ______" معناه إن الفراغ أكل
+            # "ال" من الكلمة (الصح "بال______"). لكن "و ______" و"ف ______"
+            # سليمين: الواو والفاء حروف عطف بتتكتب لوحدها، والباء واللام والكاف
+            # بتتلزق باللي بعدها.
+            k = i
+            while k > 0 and prompt[k - 1].isspace():
+                k -= 1
+            if k > 0 and prompt[k - 1] in ATTACHING and not (k >= 2 and _is_letter(prompt[k - 2])):
+                return prompt[max(0, k - 25):i + len(m.group()) + 15]
     return None
 
 
