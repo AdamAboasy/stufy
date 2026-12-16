@@ -9,7 +9,7 @@
  */
 import { findAcademicStage } from '../../../src/data/academicStages';
 import { describeDataError, getActivationCode, redeemCodeAndCreateStudent } from '../../../src/lib/activationService';
-import { adminSignOut, deleteCurrentAuthUser, linkStudentAccount, studentEnsureAccount } from '../../../src/lib/authService';
+import { adminSignOut, deleteCurrentAuthUser, getCurrentIdToken, linkStudentAccount, studentEnsureAccount } from '../../../src/lib/authService';
 import { pushAuditLog } from '../../../src/lib/auditService';
 import { initialsAvatar } from '../../../src/lib/avatar';
 import { currentDeviceInfo } from '../../../src/lib/device';
@@ -299,8 +299,32 @@ export const registerPending = async (p: RegistrationPayload): Promise<RegisterR
     } satisfies AuditLog);
   }
 
-  // إيميل فريق SSP: في Vite بيمر على `/api/register-notify` (دالة سيرفر).
-  // next-app لسه مالوش route handler — الحساب شغال من غيره، والفرق إن الفريق مش
-  // بيوصله إشعار تلقائي. متسجل هنا كفرق معروف مش صامت.
+  // إشعار الفريق: نفس نداء Vite، والـroute handler في `app/api/register-notify`.
+  // لو فشل، الحساب فاضل شغال — الفشل مش بيرجّع خطأ للطالب (زي Vite بالحرف).
+  void (async () => {
+    try {
+      const token = await getCurrentIdToken();
+      await fetch('/api/register-notify', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json', authorization: `Bearer ${token || ''}` },
+        body: JSON.stringify({
+          nameAr: p.nameAr,
+          nameEn: p.nameEn,
+          gender: p.gender,
+          phone: p.phone,
+          email: p.email,
+          stageLabel: stageInfo?.labelAr || p.stage,
+          pathLabel: Object.entries(p.academicPath).map(([key, value]) => `${key}=${value}`).join(' | '),
+          hours: p.hours,
+          plan: p.plan,
+          months: p.months,
+          price: p.price
+        })
+      });
+    } catch {
+      /* الإشعار مش حرج */
+    }
+  })();
+
   return { success: true };
 };
