@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useModalEscape } from '../../lib/useModalEscape';
 import { GeneratedActivationCode, SubscriptionPlan, Student } from '../../types';
+import { Button } from '../ui/button';
 import { generateActivationCodeString } from '../../lib/ids';
 import { TRIAL_DAYS, codeExpiry } from '../../lib/plans';
 import { 
@@ -17,7 +18,8 @@ import {
   Clock, 
   Smartphone, 
   Calendar,
-  AlertCircle
+  AlertCircle,
+  X
 } from 'lucide-react';
 
 interface ActivationCodeGeneratorProps {
@@ -157,13 +159,10 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
           </div>
         </div>
 
-        <button
-          onClick={() => setShowGenerateModal(true)}
-          className="inline-flex items-center gap-2 px-5 py-3 rounded-2xl font-bold text-xs text-white bg-brand-blue hover:bg-brand-blue-dark transition-all duration-300  active:scale-95 shrink-0"
-        >
+        <Button onClick={() => setShowGenerateModal(true)} className="shrink-0 gap-2">
           <Plus aria-hidden="true" className="w-4 h-4" />
           <span>{isArabic ? '+ إنشاء كود تفعيل جديد' : '+ Generate New Code'}</span>
-        </button>
+        </Button>
       </div>
 
       {/* KPI Counters */}
@@ -262,13 +261,15 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                           <span className="font-mono text-xs font-black text-brand-blue-dark tracking-wider bg-surface px-2.5 py-1 rounded-lg border border-slate-200">
                             {code.code}
                           </span>
-                          <button
+                          <Button
+                            variant="ghost"
+                            size="iconSm"
                             onClick={() => copyToClipboard(code.code, code.id)}
-                            className="p-1 rounded text-slate-500 hover:text-slate-900 transition-colors"
                             title="Copy code"
+                            aria-label={isArabic ? 'نسخ الكود' : 'Copy code'}
                           >
-                            {copiedCodeId === code.id ? <Check aria-hidden="true" className="w-3.5 h-3.5 text-emerald-700" /> : <Copy className="w-3.5 h-3.5" />}
-                          </button>
+                            {copiedCodeId === code.id ? <Check aria-hidden="true" className="w-3.5 h-3.5 text-emerald-700" /> : <Copy aria-hidden="true" className="w-3.5 h-3.5" />}
+                          </Button>
                         </div>
                         {code.notes && (
                           <div className="text-[10px] text-slate-500 mt-1 truncate max-w-xs">{code.notes}</div>
@@ -334,22 +335,26 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                       {/* Actions */}
                       <td className="py-4 px-4 text-center">
                         <div className="inline-flex items-center gap-1.5">
-                          <button
+                          <Button
+                            variant="secondary"
+                            size="iconSm"
                             onClick={() => shareViaWhatsApp(code)}
-                            className="p-1.5 rounded-lg bg-emerald-50 hover:bg-emerald-900 text-emerald-700 border border-emerald-300/30 transition-colors"
                             title={isArabic ? 'مشاركة عبر واتساب' : 'Share on WhatsApp'}
+                            aria-label={isArabic ? 'مشاركة عبر واتساب' : 'Share on WhatsApp'}
                           >
                             <Share2 aria-hidden="true" className="w-3.5 h-3.5" />
-                          </button>
+                          </Button>
 
                           {!isRevoked && !isRedeemed && (
-                            <button
+                            <Button
+                              variant="dangerQuiet"
+                              size="iconSm"
                               onClick={() => onRevokeCode(code.id)}
-                              className="p-1.5 rounded-lg bg-red-50/60 hover:bg-red-900/60 text-red-700 border border-red-300/30 transition-colors"
                               title={isArabic ? 'إلغاء تفعيل الكود' : 'Revoke Code'}
+                              aria-label={isArabic ? 'إلغاء تفعيل الكود' : 'Revoke code'}
                             >
                               <Trash2 aria-hidden="true" className="w-3.5 h-3.5" />
-                            </button>
+                            </Button>
                           )}
                         </div>
                       </td>
@@ -376,7 +381,9 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                   {isArabic ? 'توليد كود تفعيل جديد' : 'Generate New Activation Code'}
                 </h3>
               </div>
-              <button onClick={() => setShowGenerateModal(false)} className="text-slate-500 hover:text-slate-900">✕</button>
+              <Button variant="ghost" size="iconSm" onClick={() => setShowGenerateModal(false)} aria-label={isArabic ? 'إغلاق' : 'Close'}>
+                <X aria-hidden="true" className="w-4 h-4" />
+              </Button>
             </div>
 
             <form onSubmit={handleGenerate} className="space-y-4 text-xs">
@@ -477,20 +484,13 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
               </div>
 
               <div className="flex items-center justify-end gap-2 pt-3 border-t border-slate-200">
-                <button
-                  type="button"
-                  onClick={() => setShowGenerateModal(false)}
-                  className="px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-300 text-slate-600"
-                >
+                <Button variant="secondary" onClick={() => setShowGenerateModal(false)}>
                   {isArabic ? 'إلغاء' : 'Cancel'}
-                </button>
-                <button
-                  type="submit"
-                  className="px-5 py-2 rounded-xl text-xs font-bold bg-brand-blue hover:bg-brand-blue-dark text-white  flex items-center gap-1.5"
-                >
+                </Button>
+                <Button variant="primary" type="submit">
                   <KeyRound aria-hidden="true" className="w-4 h-4" />
                   <span>{isArabic ? 'توليد الكود الآن' : 'Generate Code Now'}</span>
-                </button>
+                </Button>
               </div>
 
             </form>
@@ -525,29 +525,27 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
             </div>
 
             <div className="flex items-center gap-2 pt-2">
-              <button
+              <Button
+                variant="secondary"
+                className="flex-1"
                 onClick={() => copyToClipboard(latestCode.code, 'latest')}
-                className="flex-1 py-2.5 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-300 text-slate-900 flex items-center justify-center gap-1.5 transition-colors"
               >
-                {copiedCodeId === 'latest' ? <Check aria-hidden="true" className="w-4 h-4 text-emerald-700" /> : <Copy className="w-4 h-4" />}
+                {copiedCodeId === 'latest' ? <Check aria-hidden="true" className="w-4 h-4 text-emerald-700" /> : <Copy aria-hidden="true" className="w-4 h-4" />}
                 <span>{copiedCodeId === 'latest' ? (isArabic ? 'تم النسخ!' : 'Copied!') : (isArabic ? 'نسخ الكود' : 'Copy Code')}</span>
-              </button>
+              </Button>
 
-              <button
+              <Button
+                className="flex-1 bg-brand-whatsapp text-ink hover:bg-brand-whatsapp-hover"
                 onClick={() => shareViaWhatsApp(latestCode)}
-                className="flex-1 py-2.5 rounded-xl text-xs font-bold bg-brand-whatsapp hover:bg-brand-whatsapp-hover text-slate-900 flex items-center justify-center gap-1.5 transition-colors "
               >
                 <Share2 aria-hidden="true" className="w-4 h-4" />
                 <span>{isArabic ? 'إرسال عبر واتساب' : 'WhatsApp Share'}</span>
-              </button>
+              </Button>
             </div>
 
-            <button
-              onClick={() => setLatestCode(null)}
-              className="w-full py-2 rounded-xl text-xs font-semibold text-slate-500 hover:text-slate-900"
-            >
+            <Button variant="ghost" className="w-full" onClick={() => setLatestCode(null)}>
               {isArabic ? 'إغلاق' : 'Close'}
-            </button>
+            </Button>
           </div>
         </div>
       )}

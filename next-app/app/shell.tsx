@@ -8,6 +8,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Logo } from '../../src/components/brand/Logo';
+import { TabList, tabClass } from '../../src/components/ui/tabs';
 import { useSession, type Role } from './session';
 
 type NavItem = { href: string; label: string; allow: Role[] };
@@ -42,23 +43,24 @@ export function Shell({ children }: { children: React.ReactNode }) {
       <header className="border-b border-line bg-surface-raised">
         <div className="max-w-5xl mx-auto flex items-center gap-3 px-4 py-2.5">
           <Logo />
-          <nav className="ms-auto flex items-center gap-1 overflow-x-auto">
+          <TabList label="أقسام التطبيق" className="ms-auto">
             {items.map(item => {
               const active = pathname === item.href || pathname.startsWith(item.href + '/');
               return (
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={
-                    'min-h-[44px] inline-flex items-center px-2.5 rounded-xl text-[11px] font-bold whitespace-nowrap ' +
-                    (active ? 'bg-brand-blue/10 text-brand-blue-dark' : 'text-slate-600')
-                  }
+                  role="tab"
+                  aria-selected={active}
+                  aria-current={active ? 'page' : undefined}
+                  tabIndex={active ? 0 : -1}
+                  className={tabClass(active)}
                 >
                   {item.label}
                 </Link>
               );
             })}
-          </nav>
+          </TabList>
         </div>
       </header>
       <main className="max-w-5xl mx-auto p-4">{children}</main>

@@ -7,6 +7,7 @@ import { StudentMonitoring } from '../../../../../src/components/admin/StudentMo
 import { StudentProfileModal } from '../../../../../src/components/admin/StudentProfileModal';
 import { AdminEditModal } from '../../../../../src/components/admin/AdminEditModal';
 import { PasswordResetModal } from '../../../../../src/components/admin/PasswordResetModal';
+import { Button } from '../../../../../src/components/ui/button';
 import { useStudents } from '../../../_lib/live';
 import { useSession } from '../../../session';
 import { useToast } from '../../../_lib/toast';
@@ -40,9 +41,7 @@ export default function StudentDetailPage() {
       {loaded && !student && (
         <div className="rounded-2xl border border-line bg-surface-raised p-6 text-center space-y-2">
           <p className="text-xs font-bold text-slate-800">مفيش طالب بالمعرّف ده في قاعدة البيانات.</p>
-          <button type="button" onClick={close} className="min-h-[44px] px-4 rounded-xl bg-brand-blue text-white text-xs font-bold">
-            رجوع لقائمة الطلاب
-          </button>
+          <Button onClick={close}>رجوع لقائمة الطلاب</Button>
         </div>
       )}
 

@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { useModalEscape } from '../../lib/useModalEscape';
+import { Button } from '../ui/button';
 import { Student, SubscriptionPlan, AccountStatus, AuditLog } from '../../types';
 import { 
   X, 
@@ -173,12 +174,9 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
             </div>
           </div>
 
-          <button
-            onClick={onClose}
-            className="p-2 rounded-xl bg-slate-100 hover:bg-slate-300 text-slate-500 hover:text-slate-900 transition-colors"
-          >
+          <Button variant="ghost" size="icon" onClick={onClose} aria-label={isArabic ? 'إغلاق' : 'Close'}>
             <X aria-hidden="true" className="w-5 h-5" />
-          </button>
+          </Button>
         </div>
 
         {/* Form Body */}
@@ -333,20 +331,13 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
 
           {/* Buttons */}
           <div className="flex items-center justify-end gap-3 pt-4 border-t border-slate-200">
-            <button
-              type="button"
-              onClick={onClose}
-              className="px-5 py-2.5 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-300 text-slate-600 transition-colors"
-            >
+            <Button variant="secondary" onClick={onClose}>
               {isArabic ? 'إلغاء' : 'Cancel'}
-            </button>
-            <button
-              type="submit"
-              className="px-6 py-2.5 rounded-xl text-xs font-bold bg-brand-blue hover:bg-brand-blue-dark text-white transition-colors  flex items-center gap-2"
-            >
+            </Button>
+            <Button variant="primary" type="submit">
               <Save aria-hidden="true" className="w-4 h-4" />
               <span>{isArabic ? 'حفظ التعديلات وتوثيق السجل' : 'Save & Log Changes'}</span>
-            </button>
+            </Button>
           </div>
         </form>
 
@@ -385,19 +376,13 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
               </div>
 
               <div className="flex items-center justify-end gap-3 pt-2">
-                <button
-                  onClick={() => setShowConfirmation(false)}
-                  className="px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-300 text-slate-600"
-                >
+                <Button variant="secondary" onClick={() => setShowConfirmation(false)}>
                   {isArabic ? 'مراجعة وتعديل' : 'Go Back'}
-                </button>
-                <button
-                  onClick={handleConfirmSave}
-                  className="px-5 py-2 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-500 text-slate-900  flex items-center gap-1.5"
-                >
+                </Button>
+                <Button variant="success" onClick={handleConfirmSave}>
                   <CheckCircle2 aria-hidden="true" className="w-4 h-4" />
                   <span>{isArabic ? 'تأكيد وحفظ الآن' : 'Confirm & Write to Audit'}</span>
-                </button>
+                </Button>
               </div>
             </div>
           </div>

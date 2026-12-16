@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import { Student } from '../../types';
 import { Logo } from '../brand/Logo';
+import { Button } from '../ui/button';
+import { Tab, TabList } from '../ui/tabs';
 import { 
   Eye, 
   ShieldAlert, 
@@ -66,13 +68,14 @@ export const StudentSupportMode: React.FC<StudentSupportModeProps> = ({
             </div>
           </div>
 
-          <button
+          <Button
+            variant="secondary"
+            className="border-amber-300 bg-amber-50 text-amber-900 hover:bg-amber-100"
             onClick={onExitSupportMode}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold bg-amber-500 hover:bg-amber-400 text-slate-900 transition-colors shadow-md"
           >
             <LogOut aria-hidden="true" className="w-4 h-4" />
             <span>{isArabic ? 'إنهاء المعاينة والعودة للوحة الإدارة' : 'Exit Support Mode'}</span>
-          </button>
+          </Button>
         </div>
       </div>
 
@@ -87,26 +90,22 @@ export const StudentSupportMode: React.FC<StudentSupportModeProps> = ({
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-6">
             <Logo variant="student-dash" size="sm" isArabic={isArabic} />
-            <nav className="hidden md:flex items-center gap-1">
+            <TabList label={isArabic ? 'أقسام معاينة الطالب' : 'Student preview sections'} className="hidden md:inline-flex">
               {[
                 { id: 'overview', labelAr: 'نظرة عامة', labelEn: 'Overview' },
                 { id: 'tasks', labelAr: 'المهام اليومية', labelEn: 'Daily Tasks' },
                 { id: 'subjects', labelAr: 'المواد والمناهج', labelEn: 'Subjects' },
                 { id: 'revision', labelAr: 'مخطط المراجعة', labelEn: 'Revision Planner' },
               ].map((tab) => (
-                <button
+                <Tab
                   key={tab.id}
+                  active={activeTab === tab.id}
                   onClick={() => setActiveTab(tab.id as any)}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-colors ${
-                    activeTab === tab.id
-                      ? 'bg-brand-blue/20 text-brand-blue-dark border border-brand-blue/30'
-                      : 'text-slate-500 hover:text-slate-900'
-                  }`}
                 >
                   {isArabic ? tab.labelAr : tab.labelEn}
-                </button>
+                </Tab>
               ))}
-            </nav>
+            </TabList>
           </div>
 
           <div className="flex items-center gap-3">

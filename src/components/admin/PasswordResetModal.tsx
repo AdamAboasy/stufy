@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useModalEscape } from '../../lib/useModalEscape';
 import { Student } from '../../types';
 import { X, KeyRound, ShieldCheck, Send, Check, AlertCircle } from 'lucide-react';
+import { Button } from '../ui/button';
 import { sendAdminPasswordReset } from '../../lib/authService';
 
 interface PasswordResetModalProps {
@@ -62,9 +63,9 @@ export const PasswordResetModal: React.FC<PasswordResetModalProps> = ({
               </p>
             </div>
           </div>
-          <button onClick={onClose} className="p-2 rounded-xl bg-slate-100 hover:bg-slate-300 text-slate-500">
+          <Button variant="ghost" size="icon" onClick={onClose} aria-label={isArabic ? 'إغلاق' : 'Close'}>
             <X aria-hidden="true" className="w-5 h-5" />
-          </button>
+          </Button>
         </div>
 
         <div className="p-4 rounded-2xl bg-slate-100 border border-brand-blue/30 text-xs text-slate-600 space-y-1.5">
@@ -101,10 +102,11 @@ export const PasswordResetModal: React.FC<PasswordResetModalProps> = ({
             </span>
           </div>
         ) : (
-          <button
+          <Button
+            variant="primary"
             onClick={handleSend}
             disabled={loading}
-            className="w-full py-3 rounded-xl text-xs font-bold bg-brand-blue hover:bg-brand-blue-dark disabled:opacity-60 text-white transition-colors flex items-center justify-center gap-2"
+            className="w-full"
           >
             <Send aria-hidden="true" className="w-4 h-4" />
             <span>
@@ -112,16 +114,13 @@ export const PasswordResetModal: React.FC<PasswordResetModalProps> = ({
                 ? isArabic ? 'جاري الإرسال...' : 'Sending...'
                 : isArabic ? 'إرسال رابط إعادة الضبط للبريد' : 'Send reset link by email'}
             </span>
-          </button>
+          </Button>
         )}
 
         <div className="pt-2 border-t border-slate-200 flex justify-end">
-          <button
-            onClick={onClose}
-            className="px-5 py-2 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-300 text-slate-900 transition-colors"
-          >
+          <Button variant="secondary" onClick={onClose}>
             {isArabic ? 'إغلاق' : 'Close'}
-          </button>
+          </Button>
         </div>
       </div>
     </div>

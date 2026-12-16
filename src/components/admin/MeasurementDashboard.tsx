@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { BarChart3, RefreshCw } from 'lucide-react';
+import { Button } from '../ui/button';
 import { fetchRecentEvents, type StoredEvent } from '../../lib/eventsStore';
 import { biggestDrop, compareWeeks, type FunnelRow } from '../../lib/funnel';
 
@@ -73,13 +74,10 @@ export const MeasurementDashboard: React.FC<MeasurementDashboardProps> = ({ isAr
               : 'These numbers are computed from the recorded events, last 14 days. An account counts once per step.'}
           </p>
         </div>
-        <button
-          onClick={load}
-          className="min-h-[44px] shrink-0 rounded-xl border border-line bg-surface px-3 text-xs font-bold text-ink"
-        >
+        <Button variant="secondary" onClick={load} className="shrink-0">
           <RefreshCw aria-hidden="true" className={`w-4 h-4 ${loading ? 'animate-spin' : ''}`} />
           <span className="sr-only">{isArabic ? 'تحديث' : 'Refresh'}</span>
-        </button>
+        </Button>
       </div>
 
       {error && <p className="rounded-2xl border border-red-300/50 bg-red-50/40 px-3 py-2 text-xs text-red-900">{error}</p>}

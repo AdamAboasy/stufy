@@ -2,6 +2,8 @@ import React, { useState, useEffect, useRef, lazy, Suspense } from 'react';
 import { Student, AuditLog, ViewTab, UserRole, GeneratedActivationCode, SubscriptionPlan, Gender, GeneratedPlan, StudyProfile, AcademicPath } from './types';
 import { findAcademicStage } from './data/academicStages';
 import { Logo } from './components/brand/Logo';
+import { Button } from './components/ui/button';
+import { Tab, TabList, tabBadgeClass, bottomTabClass } from './components/ui/tabs';
 import { UPDATE_EVENT, applyUpdate } from './lib/pwa';
 const StudentMonitoring = lazy(() => import('./components/admin/StudentMonitoring').then(m => ({ default: m.StudentMonitoring })));
 const StudentDeletionPanel = lazy(() => import('./components/admin/StudentDeletionPanel').then(m => ({ default: m.StudentDeletionPanel })));
@@ -1583,43 +1585,57 @@ export const App: React.FC = () => {
   // DEFAULT: ADMIN DASHBOARD (Super Admin, or student promoted to admin)
   const activeCodesCount = activationCodes.filter(c => c.status === 'Active').length;
 
-  const navItems: { key: ViewTab; label: string; icon: React.ReactNode }[] = [
+  // مصدر واحد لكل أقسام اللوحة: الديسكتوب والموبايل بيقروا نفس القايمة، فمفيش
+  // قسم موجود في التصميم وناقص من الشريط (كانت «الأسئلة» و«الإدارة» ناقصين
+  // من شريط الديسكتوب).
+  type NavItem = {
+    key: ViewTab;
+    label: string;
+    icon: React.ReactNode;
+    count?: number;
+    tone?: 'default' | 'danger';
+  };
+
+  const navItems: NavItem[] = [
     {
       key: 'students',
       label: isArabic ? 'الطلاب' : 'Students',
-      icon: <Users aria-hidden="true" className="w-5 h-5" />
+      icon: <Users aria-hidden="true" className="w-4 h-4" />
     },
     {
       key: 'code_generator',
       label: isArabic ? 'أكواد التفعيل' : 'Codes',
-      icon: <KeyRound aria-hidden="true" className="w-5 h-5" />
+      icon: <KeyRound aria-hidden="true" className="w-4 h-4" />,
+      count: activeCodesCount
     },
     {
       key: 'audit_logs',
       label: isArabic ? 'سجلات التدقيق' : 'Audit Logs',
-      icon: <FileCheck2 aria-hidden="true" className="w-5 h-5" />
+      icon: <FileCheck2 aria-hidden="true" className="w-4 h-4" />,
+      count: auditLogs.length
     },
     {
       key: 'measurement',
       label: isArabic ? 'القياس' : 'Measurement',
-      icon: <BarChart3 aria-hidden="true" className="w-5 h-5" />
+      icon: <BarChart3 aria-hidden="true" className="w-4 h-4" />
     },
     {
       key: 'questions',
       label: isArabic ? 'الأسئلة' : 'Questions',
-      icon: <ListChecks aria-hidden="true" className="w-5 h-5" />
+      icon: <ListChecks aria-hidden="true" className="w-4 h-4" />
     },
     ...(isSuperAdmin
       ? [
           {
             key: 'admins' as ViewTab,
             label: isArabic ? 'الإدارة' : 'Admins',
-            icon: <ShieldCheck aria-hidden="true" className="w-5 h-5" />
+            icon: <ShieldCheck aria-hidden="true" className="w-4 h-4" />
           },
           {
             key: 'delete_students' as ViewTab,
             label: isArabic ? 'حذف الطلاب' : 'Delete Students',
-            icon: <UserX aria-hidden="true" className="w-5 h-5" />
+            icon: <UserX aria-hidden="true" className="w-4 h-4" />,
+            tone: 'danger' as const
           }
         ]
       : [])
@@ -1630,12 +1646,9 @@ export const App: React.FC = () => {
       {updateReady && (
         <div className="sticky top-0 z-50 flex items-center justify-center gap-3 bg-slate-900 px-3 py-2 text-white" role="status">
           <span className="text-xs font-bold">{isArabic ? 'فيه نسخة جديدة من التطبيق' : 'A new version is ready'}</span>
-          <button
-            onClick={() => void applyUpdate()}
-            className="min-h-[36px] rounded-lg bg-surface px-3 text-xs font-black text-slate-900"
-          >
+          <Button variant="secondary" size="sm" onClick={() => void applyUpdate()}>
             {isArabic ? 'حدّث دلوقتي' : 'Update now'}
-          </button>
+          </Button>
         </div>
       )}
 
@@ -1659,76 +1672,25 @@ export const App: React.FC = () => {
           />
 
           {/* Desktop Navigation Tabs */}
-          <nav className="hidden md:flex items-center gap-1.5 bg-slate-50 p-1.5 rounded-2xl border border-slate-200">
-            <button
-              onClick={() => setActiveTab('students')}
-              className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
-                activeTab === 'students'
-                  ? 'bg-brand-blue text-white '
-                  : 'text-slate-500 hover:text-slate-900 hover:bg-slate-100'
-              }`}
-            >
-              <Users aria-hidden="true" className="w-4 h-4" />
-              <span>{isArabic ? 'مراقبة ومتابعة الطلاب' : 'Student Monitoring'}</span>
-            </button>
-
-            <button
-              onClick={() => setActiveTab('code_generator')}
-              className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
-                activeTab === 'code_generator'
-                  ? 'bg-brand-blue text-white '
-                  : 'text-slate-500 hover:text-slate-900 hover:bg-slate-100'
-              }`}
-            >
-              <KeyRound aria-hidden="true" className="w-4 h-4 text-brand-whatsapp" />
-              <span>{isArabic ? 'إنشاء أكواد التفعيل' : 'Code Generator'}</span>
-              <span className="px-1.5 py-0.2 rounded-full text-[10px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-300/40">
-                {activeCodesCount}
-              </span>
-            </button>
-
-            <button
-              onClick={() => setActiveTab('measurement')}
-              className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
-                activeTab === 'measurement'
-                  ? 'bg-brand-blue text-white'
-                  : 'text-slate-500 hover:text-slate-900 hover:bg-slate-100'
-              }`}
-            >
-              <BarChart3 aria-hidden="true" className="w-4 h-4" />
-              <span>{isArabic ? 'القياس' : 'Measurement'}</span>
-            </button>
-
-            <button
-              onClick={() => setActiveTab('audit_logs')}
-              className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
-                activeTab === 'audit_logs'
-                  ? 'bg-brand-blue text-white '
-                  : 'text-slate-500 hover:text-slate-900 hover:bg-slate-100'
-              }`}
-            >
-              <FileCheck2 aria-hidden="true" className="w-4 h-4" />
-              <span>{isArabic ? 'سجلات التدقيق' : 'Audit Logs'}</span>
-              <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-blue-50 text-blue-700 border border-blue-300/40">
-                {auditLogs.length}
-              </span>
-            </button>
-
-            {/* Tab 4: Delete Students (Super Admin only) */}
-            {isSuperAdmin && (
-              <button
-                onClick={() => setActiveTab('delete_students')}
-                className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
-                  activeTab === 'delete_students'
-                    ? 'bg-red-600 text-slate-900 shadow-md'
-                    : 'text-slate-500 hover:text-red-700 hover:bg-red-100/40'
-                }`}
+          <TabList
+            label={isArabic ? 'أقسام لوحة الإدارة' : 'Admin sections'}
+            className="hidden md:inline-flex"
+          >
+            {navItems.map(item => (
+              <Tab
+                key={item.key}
+                active={activeTab === item.key}
+                tone={item.tone}
+                onClick={() => setActiveTab(item.key)}
               >
-                <UserX aria-hidden="true" className="w-4 h-4" />
-                <span>{isArabic ? 'حذف الطلاب' : 'Delete Students'}</span>
-              </button>
-            )}
-          </nav>
+                {item.icon}
+                <span>{item.label}</span>
+                {typeof item.count === 'number' && item.count > 0 && (
+                  <span className={tabBadgeClass(activeTab === item.key)}>{item.count}</span>
+                )}
+              </Tab>
+            ))}
+          </TabList>
 
           {/* Header Tools: language, WhatsApp, identity & logout */}
           <div className="flex items-center gap-1.5 sm:gap-2.5">
@@ -1756,14 +1718,16 @@ export const App: React.FC = () => {
                 : (isArabic ? 'غير متصل' : 'Offline')}
             </span>
 
-            <button
+            <Button
+              variant="secondary"
+              size="sm"
               onClick={toggleLanguage}
-              className="p-2 rounded-xl bg-slate-100 hover:bg-slate-300 text-slate-600 hover:text-slate-900 transition-colors flex items-center gap-1.5 text-xs font-bold"
               title={isArabic ? 'Switch to English' : 'التحويل إلى العربية'}
+              className="text-slate-600 hover:text-ink"
             >
               <Globe aria-hidden="true" className="w-4 h-4 text-brand-blue-dark" />
               <span className="hidden sm:inline">{isArabic ? 'EN' : 'عربي'}</span>
-            </button>
+            </Button>
 
             <div className="flex items-center gap-1.5 sm:gap-2 pl-1.5 rtl:pl-0 rtl:pr-1.5 border-l rtl:border-l-0 rtl:border-r border-slate-200">
               <div className="hidden sm:flex flex-col text-right rtl:text-left text-xs">
@@ -1780,24 +1744,27 @@ export const App: React.FC = () => {
 
               {/* Back to my student home page */}
               {!isSuperAdmin && (
-                <button
+                <Button
+                  variant="secondary"
+                  size="icon"
                   onClick={() => setActiveTab('student_dashboard')}
-                  className="p-2 rounded-xl bg-slate-100 hover:bg-slate-300 text-slate-600 hover:text-slate-900 transition-colors"
                   aria-label={isArabic ? 'العودة لصفحتي' : 'Back to my page'}
                   title={isArabic ? 'العودة لصفحتي' : 'Back to my page'}
                 >
                   <Home aria-hidden="true" className="w-4 h-4" />
-                </button>
+                </Button>
               )}
 
-              <button
+              <Button
+                variant="secondary"
+                size="icon"
                 onClick={handleLogout}
-                className="p-2 rounded-xl bg-slate-100 hover:bg-red-100 text-slate-500 hover:text-red-700 transition-colors"
                 aria-label={isArabic ? 'تسجيل الخروج وقفل اللوحة' : 'Lock & Sign Out'}
                 title={isArabic ? 'تسجيل الخروج وقفل اللوحة' : 'Lock & Sign Out'}
+                className="text-slate-500 hover:bg-red-50 hover:text-red-700"
               >
                 <LogOut aria-hidden="true" className="w-4 h-4" />
-              </button>
+              </Button>
             </div>
 
           </div>
@@ -1895,20 +1862,20 @@ export const App: React.FC = () => {
       </main>
 
       {/* Mobile Bottom Navigation (app-like, thumb friendly) */}
-      <nav className="md:hidden fixed bottom-0 inset-x-0 z-40 bg-slate-50/95 border-t border-slate-200 px-2 pt-1.5 pb-[max(0.4rem,env(safe-area-inset-bottom))]">
-        <div className={`grid gap-1 ${isSuperAdmin ? 'grid-cols-4' : 'grid-cols-3'}`}>
+      <nav
+        className="md:hidden fixed bottom-0 inset-x-0 z-40 border-t border-line bg-surface-raised px-1.5 pt-1.5 pb-[max(0.4rem,env(safe-area-inset-bottom))]"
+        aria-label={isArabic ? 'أقسام لوحة الإدارة' : 'Admin sections'}
+      >
+        <div className="flex items-stretch gap-1 overflow-x-auto">
           {navItems.map(item => (
             <button
               key={item.key}
               onClick={() => setActiveTab(item.key)}
-              className={`flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-xl text-[10px] font-bold transition-colors ${
-                activeTab === item.key
-                  ? 'bg-brand-blue/15 text-brand-blue-dark'
-                  : 'text-slate-500 active:bg-slate-100'
-              }`}
+              aria-current={activeTab === item.key ? 'page' : undefined}
+              className={bottomTabClass(activeTab === item.key, 'flex-1 min-w-[68px]')}
             >
               {item.icon}
-              <span>{item.label}</span>
+              <span className="max-w-full">{item.label}</span>
             </button>
           ))}
         </div>
