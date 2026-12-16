@@ -495,8 +495,8 @@ export const App: React.FC = () => {
       return {
         success: false,
         error: isArabic
-          ? '❌ كود التفعيل غير موجود. تأكد من الكود أو تواصل معنا عبر واتساب.'
-          : '❌ This activation code was not found. Check it or contact WhatsApp support.'
+          ? '❌ كود التفعيل غير موجود. تأكد من الكود أو تواصل معنا عبر الإيميل.'
+          : '❌ This activation code was not found. Check it or contact support by email.'
       };
     }
 
@@ -528,8 +528,8 @@ export const App: React.FC = () => {
       return {
         success: false,
         error: isArabic 
-          ? '❌ كود التفعيل غير صالح. تأكد من إدخال كود صحيح أو تواصل معنا عبر واتساب للحصول على كود جديد.' 
-          : 'Invalid activation code. Please check or contact WhatsApp support.'
+          ? '❌ كود التفعيل غير صالح. تأكد من إدخال كود صحيح أو تواصل معنا عبر الإيميل للحصول على كود جديد.' 
+          : 'Invalid activation code. Please check or contact support by email.'
       };
     }
 
