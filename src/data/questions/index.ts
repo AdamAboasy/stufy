@@ -25,6 +25,7 @@ import a_sec_1_mutalaa_any from './a_sec-1_mutalaa_any.json';
 import a_sec_1_nahw_any from './a_sec-1_nahw_any.json';
 import a_sec_1_sarf_any from './a_sec-1_sarf_any.json';
 import a_sec_1_tafsir_any from './a_sec-1_tafsir_any.json';
+import a_sec_1_tarikh_adab_any from './a_sec-1_tarikh-adab_any.json';
 import a_sec_1_tawhid_any from './a_sec-1_tawhid_any.json';
 import a_sec_2_arud_any from './a_sec-2_arud_any.json';
 import a_sec_2_balagha_any from './a_sec-2_balagha_any.json';
@@ -81,6 +82,7 @@ import g_prep_2_ict_en from './g_prep-2_ict_en.json';
 import g_prep_2_industry_skills_any from './g_prep-2_industry-skills_any.json';
 import g_prep_2_library_any from './g_prep-2_library_any.json';
 import g_prep_2_math_ar from './g_prep-2_math_ar.json';
+import g_prep_2_math_en from './g_prep-2_math_en.json';
 import g_prep_2_religion_christian_any from './g_prep-2_religion-christian_any.json';
 import g_prep_2_religion_islamic_any from './g_prep-2_religion-islamic_any.json';
 import g_prep_2_science_ar from './g_prep-2_science_ar.json';
@@ -193,6 +195,7 @@ const BANKS: Record<string, QuestionBank> = {
   'a|sec-1|nahw|any': a_sec_1_nahw_any as QuestionBank,
   'a|sec-1|sarf|any': a_sec_1_sarf_any as QuestionBank,
   'a|sec-1|tafsir|any': a_sec_1_tafsir_any as QuestionBank,
+  'a|sec-1|tarikh-adab|any': a_sec_1_tarikh_adab_any as QuestionBank,
   'a|sec-1|tawhid|any': a_sec_1_tawhid_any as QuestionBank,
   'a|sec-2|arud|any': a_sec_2_arud_any as QuestionBank,
   'a|sec-2|balagha|any': a_sec_2_balagha_any as QuestionBank,
@@ -249,6 +252,7 @@ const BANKS: Record<string, QuestionBank> = {
   'g|prep-2|industry-skills|any': g_prep_2_industry_skills_any as QuestionBank,
   'g|prep-2|library|any': g_prep_2_library_any as QuestionBank,
   'g|prep-2|math|ar': g_prep_2_math_ar as QuestionBank,
+  'g|prep-2|math|en': g_prep_2_math_en as QuestionBank,
   'g|prep-2|religion-christian|any': g_prep_2_religion_christian_any as QuestionBank,
   'g|prep-2|religion-islamic|any': g_prep_2_religion_islamic_any as QuestionBank,
   'g|prep-2|science|ar': g_prep_2_science_ar as QuestionBank,
