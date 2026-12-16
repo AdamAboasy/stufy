@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Check, Play, MessageCircle } from 'lucide-react';
+import { Check, Play, Mail } from 'lucide-react';
 import type { SubscriptionPlan } from '../../types';
 import {
   PLAN_CATALOG,
@@ -175,10 +175,10 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
                     })}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className={`${BTN} bg-brand-whatsapp text-emerald-950`}
+                    className={`${BTN} bg-brand-blue text-white hover:bg-brand-blue-dark`}
                   >
-                    <MessageCircle aria-hidden="true" className="w-4 h-4" />
-                    {isArabic ? `اطلب الاشتراك (${price} جنيه) على واتساب` : `Request on WhatsApp (${price} EGP)`}
+                    <Mail aria-hidden="true" className="w-4 h-4" />
+                    {isArabic ? `اطلب الاشتراك (${price} جنيه)` : `Request (${price} EGP)`}
                   </a>
                   <a
                     href={planRequestUrl('trial', plan.id, who, isArabic)}
@@ -200,8 +200,8 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
       {!onSelect && (
       <p className="text-xs text-slate-500 leading-relaxed">
         {isArabic
-          ? 'اختار الباقة والمدة واضغط «اطلب الاشتراك»: هتفتح لك رسالة واتساب جاهزة بالباقة والسعر. بعد التحويل بنبعتلك كود التفعيل. كود التجربة مدته ٣ أيام من لحظة تفعيله.'
-          : 'Pick a plan and a length, then tap “Request”: a ready WhatsApp message opens with the plan and price. After you pay we send your activation code. A trial code lasts 3 days from activation.'}
+          ? 'اختار الباقة والمدة واضغط «اطلب الاشتراك»: هتفتح لك رسالة إيميل جاهزة بالباقة والسعر. بعد التحويل بنبعتلك كود التفعيل. كود التجربة مدته ٣ أيام من لحظة تفعيله.'
+          : 'Pick a plan and a length, then tap “Request”: a ready email message opens with the plan and price. After you pay we send your activation code. A trial code lasts 3 days from activation.'}
       </p>
       )}
     </div>

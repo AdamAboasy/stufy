@@ -154,9 +154,6 @@ export const planRequestUrl = (
     : kind === 'trial'
     ? `Hello, I would like a ${TRIAL_DAYS}-day free trial code for the ${p.nameEn} plan (${isUnlimited(p.maxSubjects) ? 'all subjects' : `up to ${p.maxSubjects} subjects`}) in SSP.${dur}${who(w, false)}`
     : `Hello, I would like to subscribe to the ${p.nameEn} plan (${isUnlimited(p.maxSubjects) ? 'all subjects' : `up to ${p.maxSubjects} subjects`}) in SSP.${dur}${who(w, false)}`;
-  // مفيش رقم دعم مضبوط → التواصل على الإيميل
-  if (!SUPPORT_WHATSAPP) {
-    return `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent(isArabic ? 'طلب باقة SSP' : 'SSP plan request')}&body=${encodeURIComponent(text)}`;
-  }
-  return `https://wa.me/${SUPPORT_WHATSAPP}?text=${encodeURIComponent(text)}`;
+  // التواصل على الإيميل
+  return `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent(isArabic ? 'طلب باقة SSP' : 'SSP plan request')}&body=${encodeURIComponent(text)}`;
 };

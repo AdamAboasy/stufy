@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  PLAN_CATALOG, TRIAL_DAYS, clampSubjects, codeExpiry, daysLeft, effectivePlan, isExpired, isTrial, planRequestUrl, subjectLimit
+  PLAN_CATALOG, SUPPORT_EMAIL, TRIAL_DAYS, clampSubjects, codeExpiry, daysLeft, effectivePlan, isExpired, isTrial, planRequestUrl, subjectLimit
 } from '../src/lib/plans.ts';
 
 const DAY = 24 * 3600 * 1000;
@@ -47,7 +47,8 @@ test('clampSubjects keeps order and respects the limit', () => {
 test('WhatsApp requests carry the plan, trial days and who is asking', () => {
   const url = planRequestUrl('trial', 'Pro', { name: 'Ali', email: 'a@b.com' }, true);
   // قناة الطلب بقت الإيميل لو مفيش رقم دعم مضبوط — المهم نص الرسالة
-  assert.ok(url.startsWith('https://wa.me/') || url.startsWith('mailto:'));
+  assert.ok(url.startsWith('mailto:'), url.slice(0, 40));
+  assert.ok(url.includes(SUPPORT_EMAIL), 'support link goes to the support email');
   const text = decodeURIComponent(url.split(/[?&](?:text|body)=/)[1]);
   assert.match(text, /تجربة مجانية 3 أيام/);
   assert.match(text, /Pro/);
@@ -136,4 +137,11 @@ test('signup trial: a fresh trial on Basic is Basic now and Free after 3 days', 
   const broken = { subscriptionPlan: 'Basic', subscriptionExpiryDate: new Date(now).toISOString(), activationHistory: [{ isTrial: true }] };
   assert.equal(isExpired(broken, now), true);
   assert.equal(effectivePlan(broken, now), 'Free');
+});
+
+test('support contact is the full email address, not an abbreviation', () => {
+  assert.equal(SUPPORT_EMAIL, 'smartstudyplanner641@gmail.com');
+  const url = planRequestUrl('subscribe', 'Basic', {}, true);
+  assert.ok(url.includes('smartstudyplanner641@gmail.com'), url.slice(0, 60));
+  assert.ok(!/\d{9,}/.test(url), 'no phone number in the support link');
 });
