@@ -1555,6 +1555,54 @@
    "source": "authored"
   },
   {
+   "id": "b|sec-2|math|fr|2#30",
+   "lessonId": "b|sec-2|math|fr|2",
+   "format": "mcq",
+   "prompt": "Que vaut le reste de la division de x³ + 1 par x + 1 ?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "−1"
+   ],
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|2#31",
+   "lessonId": "b|sec-2|math|fr|2",
+   "format": "mcq",
+   "prompt": "Que vaut le quotient de la division de x⁴ − 1 par x − 1 ?",
+   "options": [
+    "x³ + x² + x + 1",
+    "x³ − x² + x − 1",
+    "x³ + x² − x − 1",
+    "x⁴ + 1"
+   ],
+   "answer": "x³ + x² + x + 1",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|2#32",
+   "lessonId": "b|sec-2|math|fr|2",
+   "format": "mcq",
+   "prompt": "La division euclidienne de A par B s'arrête lorsque :",
+   "options": [
+    "le degré du reste devient inférieur à celui du diviseur",
+    "le reste devient nul seulement",
+    "le quotient devient constant",
+    "le degré du quotient est nul"
+   ],
+   "answer": "le degré du reste devient inférieur à celui du diviseur",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
    "id": "b|sec-2|math|fr|3#1",
    "lessonId": "b|sec-2|math|fr|3",
    "format": "open",
@@ -1964,6 +2012,54 @@
    "id": "b|sec-2|math|fr|3#30",
    "lessonId": "b|sec-2|math|fr|3",
    "format": "mcq",
+   "prompt": "Simplifiez (x² − 9)/(x + 3).",
+   "options": [
+    "x − 3",
+    "x + 3",
+    "x² − 3",
+    "x − 9"
+   ],
+   "answer": "x − 3",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|3#31",
+   "lessonId": "b|sec-2|math|fr|3",
+   "format": "mcq",
+   "prompt": "Simplifiez (x² + 5x)/(x).",
+   "options": [
+    "x + 5",
+    "x + 5x",
+    "5",
+    "x² + 5"
+   ],
+   "answer": "x + 5",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|3#32",
+   "lessonId": "b|sec-2|math|fr|3",
+   "format": "mcq",
+   "prompt": "Les valeurs interdites de 1/(x² − 4) sont :",
+   "options": [
+    "x = 2 et x = −2",
+    "x = 4",
+    "x = 0",
+    "x = 2 seulement"
+   ],
+   "answer": "x = 2 et x = −2",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|3#33",
+   "lessonId": "b|sec-2|math|fr|3",
+   "format": "mcq",
    "prompt": "Simplifiez l'expression rationnelle (x^2 + 3x)/(x^2 − 9).",
    "options": [
     "x/(x − 6)",
@@ -1977,7 +2073,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|3#31",
+   "id": "b|sec-2|math|fr|3#34",
    "lessonId": "b|sec-2|math|fr|3",
    "format": "mcq",
    "prompt": "Simplifiez l'expression rationnelle (x^2 + x − 2)/(x^2 − 5x + 4).",
@@ -1993,7 +2089,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|3#32",
+   "id": "b|sec-2|math|fr|3#35",
    "lessonId": "b|sec-2|math|fr|3",
    "format": "mcq",
    "prompt": "Simplifiez l'expression rationnelle (2x^2 − 4xy + 2y^2)/(x^3 + 3x^2y − 4xy^2).",
@@ -2009,7 +2105,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|3#33",
+   "id": "b|sec-2|math|fr|3#36",
    "lessonId": "b|sec-2|math|fr|3",
    "format": "mcq",
    "prompt": "Simplifiez l'expression rationnelle (x^3 − 1)/(x^2 + 2x − 3).",
@@ -2025,7 +2121,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|3#34",
+   "id": "b|sec-2|math|fr|3#37",
    "lessonId": "b|sec-2|math|fr|3",
    "format": "mcq",
    "prompt": "Simplifiez l'expression rationnelle 6a^2bc^2/(8ab^4c^2).",
@@ -2041,7 +2137,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|3#35",
+   "id": "b|sec-2|math|fr|3#38",
    "lessonId": "b|sec-2|math|fr|3",
    "format": "mcq",
    "prompt": "Simplifiez l'expression rationnelle 2a^2b/(8a^3b^3).",
@@ -2057,7 +2153,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|3#36",
+   "id": "b|sec-2|math|fr|3#39",
    "lessonId": "b|sec-2|math|fr|3",
    "format": "mcq",
    "prompt": "Simplifiez l'expression rationnelle [3c/(a^3b^2)] × [a^4b^2/(9c^3)].",
@@ -2073,7 +2169,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|3#37",
+   "id": "b|sec-2|math|fr|3#40",
    "lessonId": "b|sec-2|math|fr|3",
    "format": "mcq",
    "prompt": "Simplifiez l'expression rationnelle [5a^2/(6bc^3)] × [3b^3/(10a^4)].",
@@ -2089,7 +2185,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|3#38",
+   "id": "b|sec-2|math|fr|3#41",
    "lessonId": "b|sec-2|math|fr|3",
    "format": "mcq",
    "prompt": "Simplifiez l'expression rationnelle [3ab/(2xy)] ÷ [9a^2b^3/(8x^3y^2)].",
@@ -2105,7 +2201,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|3#39",
+   "id": "b|sec-2|math|fr|3#42",
    "lessonId": "b|sec-2|math|fr|3",
    "format": "mcq",
    "prompt": "Simplifiez l'expression rationnelle [(x^2 − 4)/(x + 1)] × [(x^2 + x)/(x^2 − 2x − 8)].",
@@ -2121,7 +2217,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|3#40",
+   "id": "b|sec-2|math|fr|3#43",
    "lessonId": "b|sec-2|math|fr|3",
    "format": "mcq",
    "prompt": "Simplifiez l'expression rationnelle [(x^2 − 2x)/(x^2 − 9)] × [(x^2 + x − 12)/(x^2 − 7x + 10)].",
@@ -2137,7 +2233,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|3#41",
+   "id": "b|sec-2|math|fr|3#44",
    "lessonId": "b|sec-2|math|fr|3",
    "format": "mcq",
    "prompt": "Simplifiez l'expression rationnelle [(2x^2 + x − 6)/(x^2 + x − 6)] × [(3x^2 − 5x − 2)/(x^2 + 6x + 8)].",
@@ -2153,7 +2249,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|3#42",
+   "id": "b|sec-2|math|fr|3#45",
    "lessonId": "b|sec-2|math|fr|3",
    "format": "mcq",
    "prompt": "Simplifiez l'expression rationnelle [(x^2 − 2x − 3)/(2x^2 − x − 10)] ÷ [(x^2 − 6x + 9)/(x^2 + x − 2)].",
@@ -2169,7 +2265,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|3#43",
+   "id": "b|sec-2|math|fr|3#46",
    "lessonId": "b|sec-2|math|fr|3",
    "format": "mcq",
    "prompt": "Simplifiez l'expression rationnelle [(2x^2 + 3x − 2)/(x^2 − 3x − 10)] ÷ [(6x − 3)/(x^2 − 2x − 15)].",
@@ -2185,7 +2281,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|3#44",
+   "id": "b|sec-2|math|fr|3#47",
    "lessonId": "b|sec-2|math|fr|3",
    "format": "mcq",
    "prompt": "Simplifiez l'expression rationnelle [(x^2 − 2xy + y^2)/(x^2 − y^2)] ÷ [(x − y)/(x^2 + xy)].",
@@ -2502,6 +2598,54 @@
    "id": "b|sec-2|math|fr|4#24",
    "lessonId": "b|sec-2|math|fr|4",
    "format": "mcq",
+   "prompt": "Dans (ax + b)(x + 1) = 4x² + cx + 1, a vaut :",
+   "options": [
+    "4",
+    "1",
+    "5",
+    "2"
+   ],
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|4#25",
+   "lessonId": "b|sec-2|math|fr|4",
+   "format": "mcq",
+   "prompt": "Dans a/(x − 1) + b/(x − 5) = (5x − 1)/((x − 1)(x − 5)), a + b vaut :",
+   "options": [
+    "5",
+    "−1",
+    "6",
+    "1"
+   ],
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|4#26",
+   "lessonId": "b|sec-2|math|fr|4",
+   "format": "mcq",
+   "prompt": "Pour déterminer les coefficients d'une identité, on peut :",
+   "options": [
+    "développer et identifier les coefficients de même degré",
+    "remplacer x par 0 seulement",
+    "dériver une seule fois",
+    "prendre la limite en 0"
+   ],
+   "answer": "développer et identifier les coefficients de même degré",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|4#27",
+   "lessonId": "b|sec-2|math|fr|4",
+   "format": "mcq",
    "prompt": "Quelles constantes rendent l'égalité (22t + 15)/(8t^2 + 10t + 3) = a/(2t + 1) + b/(4t + 3) une identité en x ?",
    "options": [
     "a = 3 et b = 4",
@@ -2515,7 +2659,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|4#25",
+   "id": "b|sec-2|math|fr|4#28",
    "lessonId": "b|sec-2|math|fr|4",
    "format": "mcq",
    "prompt": "Quelles constantes a, b et c rendent l'égalité x^2 + 6 = a(x + 1)^2 + b(x + 1) + c une identité en x ?",
@@ -2531,7 +2675,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|4#26",
+   "id": "b|sec-2|math|fr|4#29",
    "lessonId": "b|sec-2|math|fr|4",
    "format": "mcq",
    "prompt": "Quelles constantes a et b rendent l'égalité (3x + 1)/((x + 2)(x − 3)) = a/(x + 2) + b/(x − 3) une identité en x ?",
@@ -2547,7 +2691,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|4#27",
+   "id": "b|sec-2|math|fr|4#30",
    "lessonId": "b|sec-2|math|fr|4",
    "format": "mcq",
    "prompt": "Comment appelle-t-on une égalité vraie pour toute valeur admissible de x dans son domaine de définition ?",
@@ -2563,7 +2707,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|4#28",
+   "id": "b|sec-2|math|fr|4#31",
    "lessonId": "b|sec-2|math|fr|4",
    "format": "mcq",
    "prompt": "ax^2 + bx + c = a′x^2 + b′x + c′ est une identité en x si et seulement si :",
@@ -2900,6 +3044,54 @@
    "id": "b|sec-2|math|fr|5#24",
    "lessonId": "b|sec-2|math|fr|5",
    "format": "mcq",
+   "prompt": "Si a > b, alors a − b est :",
+   "options": [
+    "strictement positif",
+    "strictement négatif",
+    "nul",
+    "de signe quelconque"
+   ],
+   "answer": "strictement positif",
+   "generated": true,
+   "sourcePage": 32,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|5#25",
+   "lessonId": "b|sec-2|math|fr|5",
+   "format": "mcq",
+   "prompt": "Si a > b et c > 0, alors ac :",
+   "options": [
+    "est supérieur à bc",
+    "est inférieur à bc",
+    "est égal à bc",
+    "on ne peut pas conclure"
+   ],
+   "answer": "est supérieur à bc",
+   "generated": true,
+   "sourcePage": 32,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|5#26",
+   "lessonId": "b|sec-2|math|fr|5",
+   "format": "mcq",
+   "prompt": "Si a > b et c < 0, alors ac :",
+   "options": [
+    "est inférieur à bc",
+    "est supérieur à bc",
+    "est égal à bc",
+    "on ne peut pas conclure"
+   ],
+   "answer": "est inférieur à bc",
+   "generated": true,
+   "sourcePage": 32,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|5#27",
+   "lessonId": "b|sec-2|math|fr|5",
+   "format": "mcq",
    "prompt": "Si x > y, quelle différence montre que 3x − 4y > 2x − 3y ?",
    "options": [
     "x − y",
@@ -2913,7 +3105,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|5#25",
+   "id": "b|sec-2|math|fr|5#28",
    "lessonId": "b|sec-2|math|fr|5",
    "format": "mcq",
    "prompt": "Si a > c et b > d, comment se factorise ab + cd − ad − bc ?",
@@ -2929,7 +3121,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|5#26",
+   "id": "b|sec-2|math|fr|5#29",
    "lessonId": "b|sec-2|math|fr|5",
    "format": "mcq",
    "prompt": "Si a > 1 et b > 1, comment se factorise ab + 1 − a − b ?",
@@ -2945,7 +3137,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|5#27",
+   "id": "b|sec-2|math|fr|5#30",
    "lessonId": "b|sec-2|math|fr|5",
    "format": "mcq",
    "prompt": "Si a > b > x > y, comment se factorise ax + by − ay − bx ?",
@@ -2961,7 +3153,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|5#28",
+   "id": "b|sec-2|math|fr|5#31",
    "lessonId": "b|sec-2|math|fr|5",
    "format": "mcq",
    "prompt": "Si a > b > c > 0 et x > y > z > 0, comment se décompose ax + by + cz − (ay + bz + cx) ?",
@@ -2977,7 +3169,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|5#29",
+   "id": "b|sec-2|math|fr|5#32",
    "lessonId": "b|sec-2|math|fr|5",
    "format": "mcq",
    "prompt": "Si a > b et x > y, comment se factorise 2(ax + by) − (a + b)(x + y) ?",
@@ -2993,7 +3185,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|5#30",
+   "id": "b|sec-2|math|fr|5#33",
    "lessonId": "b|sec-2|math|fr|5",
    "format": "mcq",
    "prompt": "Si x > 3 et y > −5, comment se factorise xy + 5x − (3y + 15) ?",
@@ -3009,7 +3201,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|5#31",
+   "id": "b|sec-2|math|fr|5#34",
    "lessonId": "b|sec-2|math|fr|5",
    "format": "mcq",
    "prompt": "Si a > b et c > d, comment se factorise ac + bd − ad − bc ?",
@@ -3025,7 +3217,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|5#32",
+   "id": "b|sec-2|math|fr|5#35",
    "lessonId": "b|sec-2|math|fr|5",
    "format": "mcq",
    "prompt": "Si x > 2 et y > 1, comment se factorise xy + 2 − (x + 2y) ?",
@@ -3041,7 +3233,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|5#33",
+   "id": "b|sec-2|math|fr|5#36",
    "lessonId": "b|sec-2|math|fr|5",
    "format": "mcq",
    "prompt": "Pour démontrer que MG > MD, on calcule MG − MD puis on montre que cette différence est :",
@@ -3057,7 +3249,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|5#34",
+   "id": "b|sec-2|math|fr|5#37",
    "lessonId": "b|sec-2|math|fr|5",
    "format": "blank",
    "prompt": "Si la condition donnée est a > b, on la réécrit sous la forme a − b est un nombre ______.",
@@ -3067,7 +3259,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|5#35",
+   "id": "b|sec-2|math|fr|5#38",
    "lessonId": "b|sec-2|math|fr|5",
    "format": "blank",
    "prompt": "Si la condition donnée est a > b, on la réécrit sous la forme a − b est un nombre ______, afin de faire apparaître un facteur positif.",
@@ -3240,6 +3432,54 @@
    "id": "b|sec-2|math|fr|6#13",
    "lessonId": "b|sec-2|math|fr|6",
    "format": "mcq",
+   "prompt": "Le terme général d'une suite permet de calculer :",
+   "options": [
+    "n'importe quel terme à partir de son rang",
+    "seulement le premier terme",
+    "seulement les termes pairs",
+    "la somme des termes"
+   ],
+   "answer": "n'importe quel terme à partir de son rang",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|6#14",
+   "lessonId": "b|sec-2|math|fr|6",
+   "format": "mcq",
+   "prompt": "Une suite est dite arithmétique si la différence de deux termes consécutifs est :",
+   "options": [
+    "constante",
+    "croissante",
+    "positive",
+    "nulle"
+   ],
+   "answer": "constante",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|6#15",
+   "lessonId": "b|sec-2|math|fr|6",
+   "format": "mcq",
+   "prompt": "La somme des n premiers entiers est :",
+   "options": [
+    "n(n + 1)/2",
+    "n(n − 1)/2",
+    "n²/2",
+    "n(n + 1)"
+   ],
+   "answer": "n(n + 1)/2",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|6#16",
+   "lessonId": "b|sec-2|math|fr|6",
+   "format": "mcq",
    "prompt": "Que vaut la somme ∑(k = 1 → n) k ?",
    "options": [
     "n(n + 1)",
@@ -3253,7 +3493,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|6#14",
+   "id": "b|sec-2|math|fr|6#17",
    "lessonId": "b|sec-2|math|fr|6",
    "format": "mcq",
    "prompt": "Une liste de nombres disposés dans un ordre déterminé est appelée :",
@@ -3269,7 +3509,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|6#15",
+   "id": "b|sec-2|math|fr|6#18",
    "lessonId": "b|sec-2|math|fr|6",
    "format": "mcq",
    "prompt": "Dans un modèle à accroissement constant, chaque étape ajoute :",
@@ -3285,7 +3525,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|6#16",
+   "id": "b|sec-2|math|fr|6#19",
    "lessonId": "b|sec-2|math|fr|6",
    "format": "mcq",
    "prompt": "Un athlète court 10 minutes par jour la première semaine, puis 3 minutes de plus chaque semaine : 10, 13, 16, 19, ... Quelle durée court-il par jour la 5e semaine ?",
@@ -3301,7 +3541,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|6#17",
+   "id": "b|sec-2|math|fr|6#20",
    "lessonId": "b|sec-2|math|fr|6",
    "format": "mcq",
    "prompt": "Dans une suite arithmétique de raison r, on passe d'un terme au suivant en :",
@@ -3317,7 +3557,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|6#18",
+   "id": "b|sec-2|math|fr|6#21",
    "lessonId": "b|sec-2|math|fr|6",
    "format": "mcq",
    "prompt": "Dans une suite géométrique de raison q, on passe d'un terme au suivant en :",
@@ -9683,27 +9923,27 @@
   {
    "lessonId": "b|sec-2|math|fr|2",
    "title": "Concept 2 Division polynomiale",
-   "count": 26
+   "count": 29
   },
   {
    "lessonId": "b|sec-2|math|fr|3",
    "title": "Concept 3 Expressions rationnelles",
-   "count": 35
+   "count": 38
   },
   {
    "lessonId": "b|sec-2|math|fr|4",
    "title": "Concept 4 Identités et démonstrations",
-   "count": 17
+   "count": 20
   },
   {
    "lessonId": "b|sec-2|math|fr|5",
    "title": "Concept 5 Inégalités",
-   "count": 27
+   "count": 30
   },
   {
    "lessonId": "b|sec-2|math|fr|6",
    "title": "Chapitre 2 - Suites",
-   "count": 13
+   "count": 16
   },
   {
    "lessonId": "b|sec-2|math|fr|7",
