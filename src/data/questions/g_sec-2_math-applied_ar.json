@@ -1022,8 +1022,8 @@
    "id": "g|sec-2|math-applied|ar|11#5",
    "lessonId": "g|sec-2|math-applied|ar|11",
    "format": "blank",
-   "prompt": "الدائرة التي معادلتها (س + 3)2 + (ص - 2)2 = 25 مركزها هو النقطة ______",
-   "answer": "(-3، 2)",
+   "prompt": "الدائرة التي معادلتها (س + 3)2 + (ص - 2)2 = 25 مركزها هو النقطة ______ (اكتب الإشارة باللفظ: سالب/موجب قبل الرقم)",
+   "answer": "سالب ٣، ٢",
    "generated": true,
    "sourcePage": 78,
    "source": "authored"
@@ -1062,8 +1062,8 @@
    "id": "g|sec-2|math-applied|ar|11#9",
    "lessonId": "g|sec-2|math-applied|ar|11",
    "format": "blank",
-   "prompt": "الدائرة التي معادلتها (س − 2)² + (ص + 3)² = 25 مركزها النقطة ______.",
-   "answer": "(2، −3)",
+   "prompt": "الدائرة التي معادلتها (س − 2)² + (ص + 3)² = 25 مركزها النقطة ______. (اكتب الإشارة باللفظ: سالب/موجب قبل الرقم)",
+   "answer": "٢، سالب ٣",
    "generated": true,
    "sourcePage": 79,
    "source": "authored"
@@ -1088,6 +1088,26 @@
    "source": "authored",
    "sourceNote": "سؤال ربط بدرس سابق",
    "id": "g|sec-2|math-applied|ar|11#11"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar|11#12",
+   "lessonId": "g|sec-2|math-applied|ar|11",
+   "format": "blank",
+   "prompt": "الدائرة التي معادلتها (س + 3)2 + (ص - 2)2 = 25 مركزها هو النقطة ______",
+   "answer": "(-3، 2)",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar|11#13",
+   "lessonId": "g|sec-2|math-applied|ar|11",
+   "format": "blank",
+   "prompt": "الدائرة التي معادلتها (س − 2)² + (ص + 3)² = 25 مركزها النقطة ______.",
+   "answer": "(2، −3)",
+   "generated": true,
+   "sourcePage": 79,
+   "source": "authored"
   }
  ],
  "perLesson": [
@@ -1149,7 +1169,7 @@
   {
    "lessonId": "g|sec-2|math-applied|ar|11",
    "title": "5-2 معادلة الدائرة",
-   "count": 8
+   "count": 10
   }
  ],
  "lessons": [

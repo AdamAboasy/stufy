@@ -477,9 +477,9 @@
    "prompt": "Si x = 3 est une racine de l'équation x² + M x − 27 = 0, alors M =",
    "options": [
     "6",
-    "−6",
+    "−8",
     "9",
-    "−9"
+    "−11"
    ],
    "answer": "6",
    "generated": true,
@@ -492,8 +492,8 @@
    "format": "mcq",
    "prompt": "Si l'une des deux racines de l'équation x² − 3x + c = 0 est le double de l'autre, alors c =",
    "options": [
-    "−4",
-    "−2",
+    "−8",
+    "−7",
     "2",
     "4"
    ],
@@ -508,8 +508,8 @@
    "format": "mcq",
    "prompt": "Si l'une des deux racines de l'équation x² − (b − 3)x + 5 = 0 est l'opposé de l'autre, alors b =",
    "options": [
-    "−5",
-    "−3",
+    "−8",
+    "−7",
     "3",
     "5"
    ],
@@ -524,12 +524,12 @@
    "format": "mcq",
    "prompt": "La somme des racines de l'équation 2x² + 5x − 3 = 0 est :",
    "options": [
-    "5/2",
-    "−5/2",
-    "−3/2",
-    "3/2"
+    "cinq demis",
+    "moins cinq demis",
+    "moins trois demis",
+    "trois demis"
    ],
-   "answer": "−5/2",
+   "answer": "moins cinq demis",
    "generated": true,
    "sourcePage": 16,
    "source": "authored"
@@ -540,12 +540,12 @@
    "format": "mcq",
    "prompt": "Le produit des racines de l'équation 2x² + 5x − 3 = 0 est :",
    "options": [
-    "3/2",
-    "−3/2",
-    "5/2",
-    "−5/2"
+    "trois demis",
+    "moins trois demis",
+    "cinq demis",
+    "moins cinq demis"
    ],
-   "answer": "−3/2",
+   "answer": "moins trois demis",
    "generated": true,
    "sourcePage": 16,
    "source": "authored"
@@ -563,8 +563,14 @@
   {
    "id": "g|sec-1|math|fr|2#17",
    "lessonId": "g|sec-1|math|fr|2",
-   "format": "blank",
+   "format": "mcq",
    "prompt": "Si les racines de x² + a x + b = 0 sont 2 et 5, alors a = ______",
+   "options": [
+    "−7",
+    "−4",
+    "9",
+    "12"
+   ],
    "answer": "−7",
    "generated": true,
    "sourcePage": 16,
@@ -740,12 +746,12 @@
    "format": "mcq",
    "prompt": "Le signe de la fonction f(x) = x − 2 est positif sur l'intervalle :",
    "options": [
-    "]−∞, 2[",
-    "]2, ∞[",
-    "ℝ",
-    "[2, ∞["
+    "les réels x inférieurs à 2",
+    "les réels x supérieurs à 2",
+    "tous les réels",
+    "les réels x supérieurs ou égaux à 2"
    ],
-   "answer": "]2, ∞[",
+   "answer": "les réels x supérieurs à 2",
    "generated": true,
    "sourcePage": 22,
    "source": "authored"
@@ -756,12 +762,12 @@
    "format": "mcq",
    "prompt": "Le signe de la fonction f(x) = 3 − x est négatif sur l'intervalle :",
    "options": [
-    "]−∞, 3[",
-    "]3, ∞[",
-    "ℝ",
-    "]−3, ∞["
+    "les réels x inférieurs à 3",
+    "les réels x supérieurs à 3",
+    "tous les réels",
+    "les réels x supérieurs à moins 3"
    ],
-   "answer": "]3, ∞[",
+   "answer": "les réels x supérieurs à 3",
    "generated": true,
    "sourcePage": 22,
    "source": "authored"
@@ -772,12 +778,12 @@
    "format": "mcq",
    "prompt": "La fonction f(x) = (x − 3)² est positive sur :",
    "options": [
-    "ℝ",
-    "ℝ − {3}",
-    "]3, ∞[",
-    "]−∞, 3["
+    "tous les réels",
+    "tous les réels sauf 3",
+    "les réels x supérieurs à 3",
+    "les réels x inférieurs à 3"
    ],
-   "answer": "ℝ − {3}",
+   "answer": "tous les réels sauf 3",
    "generated": true,
    "sourcePage": 22,
    "source": "authored"
@@ -788,12 +794,12 @@
    "format": "mcq",
    "prompt": "La fonction f(x) = x² − 4 est négative sur l'intervalle :",
    "options": [
-    "]−2, 2[",
-    "]−∞, −2[ ∪ ]2, ∞[",
-    "ℝ",
-    "]0, 4["
+    "les réels entre moins 2 et 2, bornes exclues",
+    "les réels inférieurs à moins 2 ou supérieurs à 2",
+    "tous les réels",
+    "les réels entre 0 et 4"
    ],
-   "answer": "]−2, 2[",
+   "answer": "les réels entre moins 2 et 2, bornes exclues",
    "generated": true,
    "sourcePage": 22,
    "source": "authored"
@@ -804,12 +810,12 @@
    "format": "mcq",
    "prompt": "La fonction f(x) = x² + 4x − 5 a pour racines :",
    "options": [
-    "5 et −1",
-    "−5 et 1",
-    "−5 et −1",
-    "5 et 1"
+    "les racines sont 5 et moins 1",
+    "les racines sont moins 5 et 1",
+    "les racines sont moins 5 et moins 1",
+    "les racines sont 5 et 1"
    ],
-   "answer": "−5 et 1",
+   "answer": "les racines sont moins 5 et 1",
    "generated": true,
    "sourcePage": 22,
    "source": "authored"
@@ -840,12 +846,12 @@
    "format": "mcq",
    "prompt": "Le signe de f(x) = x² − 9 est positif sur :",
    "options": [
-    "]−3, 3[",
-    "]−∞, −3[ ∪ ]3, ∞[",
-    "ℝ",
-    "]−∞, 3["
+    "les réels entre moins 3 et 3",
+    "les réels inférieurs à moins 3 ou supérieurs à 3",
+    "tous les réels",
+    "les réels inférieurs à 3"
    ],
-   "answer": "]−∞, −3[ ∪ ]3, ∞[",
+   "answer": "les réels inférieurs à moins 3 ou supérieurs à 3",
    "generated": true,
    "sourcePage": 22,
    "source": "authored"
@@ -956,12 +962,12 @@
    "format": "mcq",
    "prompt": "L'ensemble solution de l'inéquation x² ≤ 9 est :",
    "options": [
-    "]-3, 3[",
-    "[-3, 3]",
-    "]−∞, −3] ∪ [3, ∞[",
-    "[0, 9]"
+    "les réels entre moins 3 et 3, bornes exclues",
+    "les réels entre moins 3 et 3, bornes incluses",
+    "les réels inférieurs à moins 3 ou supérieurs à 3",
+    "les réels entre 0 et 9"
    ],
-   "answer": "[-3, 3]",
+   "answer": "les réels entre moins 3 et 3, bornes incluses",
    "generated": true,
    "sourcePage": 29,
    "source": "authored"
@@ -972,12 +978,12 @@
    "format": "mcq",
    "prompt": "L'ensemble solution de l'inéquation x² − 1 ≤ 0 est :",
    "options": [
-    "]-1, 1[",
-    "[-1, 1]",
-    "]−∞, −1] ∪ [1, ∞[",
-    "[0, 1]"
+    "les réels entre moins 1 et 1, bornes exclues",
+    "les réels entre moins 1 et 1, bornes incluses",
+    "les réels inférieurs à moins 1 ou supérieurs à 1",
+    "les réels entre 0 et 1"
    ],
-   "answer": "[-1, 1]",
+   "answer": "les réels entre moins 1 et 1, bornes incluses",
    "generated": true,
    "sourcePage": 29,
    "source": "authored"
@@ -988,12 +994,12 @@
    "format": "mcq",
    "prompt": "L'ensemble solution de l'inéquation x² > 6x − 9 est :",
    "options": [
-    "ℝ",
-    "ℝ − {3}",
-    "]3, ∞[",
-    "∅"
+    "tous les réels",
+    "tous les réels sauf 3",
+    "les réels supérieurs à 3",
+    "aucune solution"
    ],
-   "answer": "ℝ − {3}",
+   "answer": "tous les réels sauf 3",
    "generated": true,
    "sourcePage": 29,
    "source": "authored"
@@ -1004,12 +1010,12 @@
    "format": "mcq",
    "prompt": "L'ensemble solution de l'inéquation x² + 5 ≤ 1 est :",
    "options": [
-    "ℝ",
-    "∅",
-    "[-2, 2]",
-    "]−∞, 2]"
+    "tous les réels",
+    "aucune solution",
+    "les réels entre moins 2 et 2",
+    "les réels inférieurs ou égaux à 2"
    ],
-   "answer": "∅",
+   "answer": "aucune solution",
    "generated": true,
    "sourcePage": 29,
    "source": "authored"
@@ -1020,12 +1026,12 @@
    "format": "mcq",
    "prompt": "L'ensemble solution de l'inéquation (x − 2)(x − 5) < 0 est :",
    "options": [
-    "]2, 5[",
-    "]−∞, 2[ ∪ ]5, ∞[",
-    "[2, 5]",
-    "ℝ"
+    "les réels entre 2 et 5, bornes exclues",
+    "les réels inférieurs à 2 ou supérieurs à 5",
+    "les réels entre 2 et 5, bornes incluses",
+    "tous les réels"
    ],
-   "answer": "]2, 5[",
+   "answer": "les réels entre 2 et 5, bornes exclues",
    "generated": true,
    "sourcePage": 29,
    "source": "authored"
@@ -1052,12 +1058,12 @@
    "format": "mcq",
    "prompt": "L'ensemble solution de l'inéquation 3x² ≤ 11x + 4 est :",
    "options": [
-    "[-1/3, 4]",
-    "]-1/3, 4[",
-    "]−∞, −1/3] ∪ [4, ∞[",
-    "[−4, 1/3]"
+    "les réels entre moins un tiers et 4, bornes incluses",
+    "les réels entre moins un tiers et 4, bornes exclues",
+    "les réels inférieurs à moins un tiers ou supérieurs à 4",
+    "les réels entre moins 4 et un tiers"
    ],
-   "answer": "[-1/3, 4]",
+   "answer": "les réels entre moins un tiers et 4, bornes incluses",
    "generated": true,
    "sourcePage": 29,
    "source": "authored"
@@ -1068,12 +1074,12 @@
    "format": "mcq",
    "prompt": "L'ensemble solution de l'inéquation x² − 4x + 4 > 0 est :",
    "options": [
-    "ℝ",
-    "ℝ − {2}",
-    "∅",
-    "]2, ∞["
+    "tous les réels",
+    "tous les réels sauf 2",
+    "aucune solution",
+    "les réels supérieurs à 2"
    ],
-   "answer": "ℝ − {2}",
+   "answer": "tous les réels sauf 2",
    "generated": true,
    "sourcePage": 29,
    "source": "authored"
@@ -1335,12 +1341,12 @@
    "format": "mcq",
    "prompt": "Si ABC est rectangle en A et AD ⊥ BC, alors :",
    "options": [
-    "AD² = BD × DC",
-    "AD = BD + DC",
-    "AD² = BD + DC",
-    "AD × BC = BD × DC"
+    "AD au carré égale BD fois DC",
+    "AD égale BD plus DC",
+    "AD au carré égale BD plus DC",
+    "AD fois BC égale BD fois DC"
    ],
-   "answer": "AD² = BD × DC",
+   "answer": "AD au carré égale BD fois DC",
    "generated": true,
    "sourcePage": 38,
    "source": "authored"
@@ -1581,12 +1587,12 @@
    "format": "mcq",
    "prompt": "La puissance d'un point M par rapport à un cercle de centre O et de rayon r est :",
    "options": [
-    "OM² − r²",
-    "OM² + r²",
-    "r² − OM²",
-    "OM × r"
+    "OM au carré moins r au carré",
+    "OM au carré plus r au carré",
+    "r au carré moins OM au carré",
+    "OM fois r"
    ],
-   "answer": "OM² − r²",
+   "answer": "OM au carré moins r au carré",
    "generated": true,
    "sourcePage": 56,
    "source": "authored"
@@ -2986,11 +2992,11 @@
    "prompt": "La valeur minimale de la fonction f(θ) = 3 cos θ est :",
    "options": [
     "3",
-    "−3",
+    "moins 3",
     "0",
-    "−1"
+    "moins 1"
    ],
-   "answer": "−3",
+   "answer": "moins 3",
    "generated": true,
    "sourcePage": 115,
    "source": "authored"
@@ -3082,11 +3088,11 @@
    "prompt": "Le minimum de la fonction f(θ) = sin θ sur [0, 2π] est :",
    "options": [
     "0",
-    "−1",
+    "moins 1",
     "1",
-    "−2"
+    "moins 2"
    ],
-   "answer": "−1",
+   "answer": "moins 1",
    "generated": true,
    "sourcePage": 115,
    "source": "authored"
@@ -3525,6 +3531,6 @@
    "pageTo": 121
   }
  ],
- "sourceNoteAr": "الكتاب سكان صورة بلا طبقة نص، اتقرأ ب OCR على 300 dpi وبالفرنسية (fra). أسئلة التمارين المطبوعة اتنقلت من صور الصفحات (Exercices، Réponds aux questions، Déceler l'erreur، Réflexion critique)، والأشكال اتقريت كصور. كل سؤال عليه علامة printed أو authored، والإجابات مكتوبة من شرح الدرس نفسه لأن الكتاب مافيهوش مفتاح إجابات.",
+ "sourceNoteAr": "الكتاب سكان صورة بلا طبقة نص، اتقرأ بـ OCR على 300 dpi وبالفرنسية (fra). أسئلة التمارين المطبوعة اتنقلت من صور الصفحات (Exercices، Réponds aux questions، Déceler l'erreur، Réflexion critique)، والأشكال اتقريت كصور. كل سؤال عليه علامة printed أو authored، والإجابات مكتوبة من شرح الدرس نفسه لأن الكتاب مافيهوش مفتاح إجابات.",
  "sourceNoteEn": "Image-only scan: OCR at 300 dpi in French (fra). Printed exercise questions were read from page images (Exercices, Réponds aux questions, Déceler l'erreur, Réflexion critique) and figures were read as images. Each item is labelled printed or authored; answers come from the lesson's own explanation because the book has no answer key."
 }

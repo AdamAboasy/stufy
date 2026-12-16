@@ -549,6 +549,16 @@
    "source": "printed"
   },
   {
+   "id": "g|sec-1|math|en|2#22",
+   "lessonId": "g|sec-1|math|en|2",
+   "format": "open",
+   "prompt": "Find the values of a and b if: (A) 2 and 5 are the two roots of x2 + a x + b = 0 (B) -3 and 7 are the two roots of a x2 - b x - 21 = 0 (C) -1 and 3/2 are the two roots of a x2 - x + b = 0 (D) √3 i and -√3 i are the two roots of x2 + a x + b = 0.",
+   "answer": "(A) a = -7 and b = 10 ; (B) the product -21/a = -21 gives a = 1, then the sum 4 = b gives b = 4 ; (C) the sum 1/2 = 1/a gives a = 2 and the product -3/2 = b/a gives b = -3 ; (D) the sum is 0 so a = 0 and the product is 3 so b = 3.",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "printed"
+  },
+  {
    "id": "g|sec-1|math|en|3#1",
    "lessonId": "g|sec-1|math|en|3",
    "format": "blank",
@@ -2740,8 +2750,8 @@
    "id": "g|sec-1|math|en|15#4",
    "lessonId": "g|sec-1|math|en|15",
    "format": "blank",
-   "prompt": "The minimum value of the function f where f(θ) = 3 cos θ is ______",
-   "answer": "-3",
+   "prompt": "The minimum value of the function f where f(θ) = 3 cos θ is ______ (write the number in words, saying \"minus\" if it is negative).",
+   "answer": "minus 3",
    "generated": true,
    "sourcePage": 115,
    "source": "printed"
@@ -2815,6 +2825,16 @@
    "generated": true,
    "sourcePage": 113,
    "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|en|15#12",
+   "lessonId": "g|sec-1|math|en|15",
+   "format": "blank",
+   "prompt": "The minimum value of the function f where f(θ) = 3 cos θ is ______",
+   "answer": "-3",
+   "generated": true,
+   "sourcePage": 115,
+   "source": "printed"
   },
   {
    "id": "g|sec-1|math|en|16#1",
@@ -2947,16 +2967,6 @@
    "generated": true,
    "sourcePage": 116,
    "source": "authored"
-  },
-  {
-   "id": "g|sec-1|math|en|2#22",
-   "lessonId": "g|sec-1|math|en|2",
-   "format": "open",
-   "prompt": "Find the values of a and b if: (A) 2 and 5 are the two roots of x2 + a x + b = 0 (B) -3 and 7 are the two roots of a x2 - b x - 21 = 0 (C) -1 and 3/2 are the two roots of a x2 - x + b = 0 (D) √3 i and -√3 i are the two roots of x2 + a x + b = 0.",
-   "answer": "(A) a = -7 and b = 10 ; (B) the product -21/a = -21 gives a = 1, then the sum 4 = b gives b = 4 ; (C) the sum 1/2 = 1/a gives a = 2 and the product -3/2 = b/a gives b = -3 ; (D) the sum is 0 so a = 0 and the product is 3 so b = 3.",
-   "generated": true,
-   "sourcePage": 18,
-   "source": "printed"
   }
  ],
  "perLesson": [
@@ -3038,7 +3048,7 @@
   {
    "lessonId": "g|sec-1|math|en|15",
    "title": "4-5 Graphing Trigonometric Functions",
-   "count": 5
+   "count": 6
   },
   {
    "lessonId": "g|sec-1|math|en|16",
@@ -3150,6 +3160,6 @@
    "pageTo": 119
   }
  ],
- "sourceNoteAr": "الكتاب سكان صورة بلا طبقة نص، اتقرأ ب OCR على 300 dpi. أسئلة التمارين المطبوعة اتنقلت من صور الصفحات (Exercises)، والأشكال اتقريت كصور. كل سؤال عليه علامة printed أو authored، والإجابات مكتوبة من شرح الدرس نفسه لأن الكتاب مافيهوش مفتاح إجابات. الإجمالي 243 سؤال: 216 printed و27 authored (نظريات وتعريفات وتمارين عددية مكمّلة مكتوبة من نص الدرس). الأسئلة المقالية مطبوعة من الكتاب؛ الأسئلة auto-graded مولّدة من نفس الدرس لأن البراهين والإنشاءات مينفعش تتصحح آليًا.",
+ "sourceNoteAr": "الكتاب سكان صورة بلا طبقة نص، اتقرأ بـ OCR على 300 dpi. أسئلة التمارين المطبوعة اتنقلت من صور الصفحات (Exercises)، والأشكال اتقريت كصور. كل سؤال عليه علامة printed أو authored، والإجابات مكتوبة من شرح الدرس نفسه لأن الكتاب مافيهوش مفتاح إجابات. الإجمالي 243 سؤال: 216 printed و27 authored (نظريات وتعريفات وتمارين عددية مكمّلة مكتوبة من نص الدرس). الأسئلة المقالية مطبوعة من الكتاب؛ الأسئلة auto-graded مولّدة من نفس الدرس لأن البراهين والإنشاءات مينفعش تتصحح آليًا.",
  "sourceNoteEn": "Image-only scan: OCR at 300 dpi. Printed exercise questions were read from page images (Exercises blocks) and figures were read as images. Each item is labelled printed or authored; answers come from the lesson's own explanation because the book has no answer key. Total 243 items: 216 printed and 27 authored (theorems, definitions and extra numeric practice written from the lesson body). The open questions are printed in the book; the auto-graded (mcq) questions are generated from the same lesson because proofs and constructions cannot be auto-marked."
 }
