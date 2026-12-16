@@ -1,0 +1,154 @@
+/**
+ * build-question-index — فهرس بنوك الأسئلة + نسخ البنوك لـpublic
+ * ============================================================
+ * ليه الملف ده موجود؟
+ *
+ * الـ١٦٥ بنك ٣٩ ميجا. قبل كده كانوا كلهم بيتحزموا مع التطبيق في ملف واحد
+ * (٣٢ ميجا)، يعني الطالب اللي بيفتح درس واحد بينزّل المنهج كله. دلوقتي:
+ *
+ *   1) كل بنك بيتنسخ زي ما هو لـ`public/data/questions/`، فبيتقدم كملف ساكن
+ *      والتطبيق بيطلبه بس لما الطالب يفتح درس منه.
+ *   2) `src/data/questions/manifest.json` بيوصف كل بنك في سطور صغيرة: دروسه،
+ *      نطاق صفحات كل درس، وعدد الأسئلة (مصححة / للمراجعة / مطبوعة / مؤلفة).
+ *      كل القوايم والعدادات بتتقري من المانيفست من غير ما تنزّل أي بنك.
+ *
+ * التشغيل: npm run questions:index  (وبيشتغل تلقائيًا قبل dev و build)
+ * الفحص:   npm run questions:index -- --check
+ *          بيفشل لو المانيفست أو النسخ مش مطابقة لملفات البنوك.
+ *
+ * المصدر الوحيد للحقيقة هو `src/data/questions/*.json` (خط إنتاج المنهج بيكتب
+ * فيهم زي ما هو). الملف ده بيقرا منهم بس، وعمره ما بيعدّل بنك.
+ */
+import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import {
+  isAutoMarkable,
+  isOpenQuestion,
+  isPrintedQuestion,
+  validateBank,
+  type QuestionBank
+} from '../src/lib/questions.ts';
+
+const SRC_DIR = 'src/data/questions';
+const PUB_DIR = 'public/data/questions';
+const MANIFEST_PATH = join(SRC_DIR, 'manifest.json');
+const MANIFEST_VERSION = 1;
+
+/** صف بنك في المانيفست. كل درس صف من ٨ خانات (شوف LessonRow في src/lib/questionIndex.ts) */
+interface BankRow {
+  bookKey: string;
+  file: string;
+  questions: number;
+  problems: number;
+  sourceNoteAr?: string;
+  sourceNoteEn?: string;
+  lessons: (string | number)[][];
+}
+
+const readBanks = (): { file: string; bank: QuestionBank }[] => {
+  const files = readdirSync(SRC_DIR).filter(name => name.endsWith('.json') && name !== 'manifest.json');
+  const banks = files.map(file => ({
+    file,
+    bank: JSON.parse(readFileSync(join(SRC_DIR, file), 'utf8')) as QuestionBank
+  }));
+  banks.sort((a, b) => a.bank.bookKey.localeCompare(b.bank.bookKey));
+  return banks;
+};
+
+/**
+ * صف واحد لكل درس: الدرس اللي له نطاق صفحات الأول (بترتيب الكتاب)، وبعده أي
+ * درس ظاهر في perLesson بس. العنوان بيرجع لاسم الدرس لو الملف مش حاطه.
+ */
+const rowsFor = (bank: QuestionBank): (string | number)[][] => {
+  const ranges = new Map((bank.lessons ?? []).map(lesson => [lesson.lessonId, lesson]));
+  const summaries = new Map(bank.perLesson.map(lesson => [lesson.lessonId, lesson]));
+  const order = [...ranges.keys()];
+  for (const lessonId of summaries.keys()) if (!ranges.has(lessonId)) order.push(lessonId);
+
+  const perLesson = new Map<string, { graded: number; reviewed: number; printed: number; total: number }>();
+  for (const q of bank.questions) {
+    const row = perLesson.get(q.lessonId) ?? { graded: 0, reviewed: 0, printed: 0, total: 0 };
+    if (isAutoMarkable(q)) row.graded += 1;
+    if (isOpenQuestion(q)) row.reviewed += 1;
+    if (isPrintedQuestion(q)) row.printed += 1;
+    row.total += 1;
+    perLesson.set(q.lessonId, row);
+  }
+
+  return order.map(lessonId => {
+    const range = ranges.get(lessonId);
+    const summary = summaries.get(lessonId);
+    const counts = perLesson.get(lessonId) ?? { graded: 0, reviewed: 0, printed: 0, total: 0 };
+    const prefix = `${bank.bookKey}|`;
+    const slug = lessonId.startsWith(prefix) ? lessonId.slice(prefix.length) : lessonId;
+    const title = range?.title || summary?.title || slug;
+    return [slug, title, range?.printedPage ?? 0, range?.pageTo ?? 0, counts.graded, counts.reviewed, counts.printed, counts.total - counts.printed];
+  });
+};
+
+const rowFor = (file: string, bank: QuestionBank): BankRow => {
+  const row: BankRow = {
+    bookKey: bank.bookKey,
+    file,
+    questions: bank.questions.length,
+    problems: validateBank(bank).length,
+    lessons: rowsFor(bank)
+  };
+  if (bank.sourceNoteAr) row.sourceNoteAr = bank.sourceNoteAr;
+  if (bank.sourceNoteEn) row.sourceNoteEn = bank.sourceNoteEn;
+  return row;
+};
+
+/** سطر لكل بنك: الفرق بين نسختين بيبان في سطر واحد، مش في ٣٥٠٠ سطر */
+const manifestText = (rows: BankRow[]): string =>
+  `{"version":${MANIFEST_VERSION},"banks":[\n${rows.map(row => JSON.stringify(row)).join(',\n')}\n]}\n`;
+
+const main = (): void => {
+  const check = process.argv.includes('--check');
+  const banks = readBanks();
+  const rows = banks.map(({ file, bank }) => rowFor(file, bank));
+  const text = manifestText(rows);
+
+  const publicManifest = join(PUB_DIR, 'manifest.json');
+  // المانيفست الملتزم بيه في الريبو هو اللي --check بيراقبه. النسخ في public
+  // مخرجات بناء، فبتتعاد كل مرة من غير ما تفشّل الفحص.
+  const manifestStale = !existsSync(MANIFEST_PATH) || readFileSync(MANIFEST_PATH, 'utf8') !== text;
+  const stale: string[] = [];
+  if (!existsSync(publicManifest) || readFileSync(publicManifest, 'utf8') !== text) {
+    stale.push(publicManifest);
+  }
+  for (const { file } of banks) {
+    const from = join(SRC_DIR, file);
+    const to = join(PUB_DIR, file);
+    const fresh =
+      existsSync(to) && statSync(to).size === statSync(from).size && readFileSync(to).equals(readFileSync(from));
+    if (!fresh) stale.push(to);
+  }
+
+  const lessons = rows.reduce((sum, row) => sum + row.lessons.length, 0);
+  const questions = rows.reduce((sum, row) => sum + row.questions, 0);
+  const problems = rows.reduce((sum, row) => sum + row.problems, 0);
+  const summary = `${rows.length} بنك · ${lessons} درس · ${questions} سؤال · المانيفست ${(Buffer.byteLength(text) / 1024).toFixed(0)} كيلو`;
+  if (problems > 0) console.warn(`[questions:index] تنبيه: ${problems} مشكلة في البنوك (شوف validateBank)`);
+
+  if (check) {
+    if (manifestStale) {
+      console.error(`[questions:index] ${MANIFEST_PATH} مش مطابق لملفات البنوك.`);
+      console.error('[questions:index] شغّل: npm run questions:index');
+      process.exit(1);
+    }
+    console.log(`[questions:index] المانيفست مطابق: ${summary}`);
+    return;
+  }
+
+  if (manifestStale) writeFileSync(MANIFEST_PATH, text);
+  if (!existsSync(PUB_DIR)) mkdirSync(PUB_DIR, { recursive: true });
+  if (stale.includes(publicManifest)) writeFileSync(publicManifest, text);
+  for (const { file } of banks) {
+    const to = join(PUB_DIR, file);
+    if (stale.includes(to)) copyFileSync(join(SRC_DIR, file), to);
+  }
+  console.log(`[questions:index] ${summary} · نسخ ${stale.length} ملف لـpublic`);
+};
+
+main();

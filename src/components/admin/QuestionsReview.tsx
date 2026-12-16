@@ -1,86 +1,157 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { ChevronDown, Trash2, Sparkles, Undo2 } from 'lucide-react';
-import { allBanks } from '../../data/questions';
-import { isAutoMarkable, isPrintedQuestion, validateBank } from '../../lib/questions';
+import { loadBank, loadManifest } from '../../data/questions';
+import { isAutoMarkable, isPrintedQuestion, type GeneratedQuestion, type QuestionBank } from '../../lib/questions';
 import { hideQuestions, unhideQuestion } from '../../lib/questionOverrides';
+import { lessonViews, visibleCounts, type HiddenByLesson, type LessonView, type Manifest } from '../../lib/questionIndex';
 import { dirProps } from '../../lib/bidi';
 
 interface Props {
   isArabic: boolean;
   hidden: Set<string>;
+  hiddenByLesson?: HiddenByLesson;
 }
 
 /**
  * مراجعة الأسئلة المولّدة: كتاب ← درس ← أسئلة.
  * الحذف على مستويين: سؤال واحد، أو الدرس كله. الاتنين مسافتين اتنين بالظبط:
  * زرار الحذف، وبعده تأكيد.
+ *
+ * الشاشة بتتقري من فهرس البنوك: الكتب والدروس والعدادات من غير تحميل أي بنك.
+ * بنك الكتاب بيتحمّل لما المدرس يفتح درس منه أو يحذف منه، وبنك واحد بس في المرة.
  */
-export const QuestionsReview: React.FC<Props> = ({ isArabic, hidden }) => {
-  const banks = useMemo(() => allBanks(), []);
+export const QuestionsReview: React.FC<Props> = ({ isArabic, hidden, hiddenByLesson }) => {
+  const [manifest, setManifest] = useState<Manifest | null>(null);
+  const [manifestError, setManifestError] = useState<string | null>(null);
+  const [manifestAttempt, setManifestAttempt] = useState(0);
+  useEffect(() => {
+    let live = true;
+    setManifestError(null);
+    loadManifest()
+      .then(loaded => {
+        if (live) setManifest(loaded);
+      })
+      .catch(err => {
+        if (live) setManifestError(err instanceof Error ? err.message : String(err));
+      });
+    return () => {
+      live = false;
+    };
+  }, [manifestAttempt]);
+
+  const banks = useMemo(() => manifest?.banks ?? [], [manifest]);
   const [openLesson, setOpenLesson] = useState<string | null>(null);
+  const [loaded, setLoaded] = useState<{ bookKey: string; bank: QuestionBank } | null>(null);
+  const [loadError, setLoadError] = useState<string | null>(null);
   const [confirming, setConfirming] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
 
-  const deleteLesson = async (bookKey: string, lessonId: string, ids: string[]) => {
+  const ensureBank = async (bookKey: string): Promise<QuestionBank> => {
+    if (loaded && loaded.bookKey === bookKey) return loaded.bank;
+    setLoadError(null);
+    const bank = await loadBank(bookKey);
+    setLoaded({ bookKey, bank });
+    return bank;
+  };
+
+  const toggleLesson = async (bookKey: string, lessonId: string) => {
+    if (openLesson === lessonId) {
+      setOpenLesson(null);
+      return;
+    }
+    setOpenLesson(lessonId);
+    try {
+      await ensureBank(bookKey);
+    } catch (err) {
+      setLoadError(err instanceof Error ? err.message : String(err));
+    }
+  };
+
+  /** الحذف بيحسب الأسئلة الظاهرة من البنك نفسه، مش من العداد */
+  const hideLessonQuestions = async (bookKey: string, lessonId: string, onlyAuthored: boolean) => {
     setBusy(true);
     try {
-      await hideQuestions(ids, { lessonId, bookKey });
+      const bank = await ensureBank(bookKey);
+      const questions = bank.questions.filter(
+        q => q.lessonId === lessonId && !hidden.has(q.id) && (!onlyAuthored || !isPrintedQuestion(q))
+      );
+      await hideQuestions(questions, bookKey);
       setConfirming(null);
+    } catch (err) {
+      setLoadError(err instanceof Error ? err.message : String(err));
     } finally {
       setBusy(false);
     }
   };
 
+  if (!manifest) {
+    return manifestError ? (
+      <div className="space-y-2">
+        <p className="text-xs text-rose-700">
+          {isArabic ? 'فهرس الأسئلة ما نزلش.' : 'The question index did not load.'}
+        </p>
+        <button
+          type="button"
+          onClick={() => setManifestAttempt(n => n + 1)}
+          className="min-h-[44px] px-3 rounded-xl bg-brand-blue text-white text-xs font-bold"
+        >
+          {isArabic ? 'حاول تاني' : 'Try again'}
+        </button>
+      </div>
+    ) : (
+      <p className="text-xs text-slate-500 flex items-center gap-2">
+        <span className="inline-block w-3.5 h-3.5 rounded-full border-2 border-slate-300 border-t-brand-blue animate-spin" aria-hidden="true" />
+        {isArabic ? 'بنجهّز فهرس الأسئلة…' : 'Loading the question index…'}
+      </p>
+    );
+  }
+
   return (
     <div className="space-y-4">
-      {banks.map(bank => {
-        const problems = validateBank(bank);
-        // الدرس اللي فيه أسئلة مقالية بس مش درس فاضي: لازم يظهر للمراجعة برضه،
-        // وperLesson.count بيعدّ الأسئلة اللي بتتصحح آليًا بس.
-        const lessons = bank.perLesson.filter(
-          l => bank.questions.some(q => q.lessonId === l.lessonId)
-        );
+      {banks.map(meta => {
+        // الدرس اللي فيه أسئلة مقالية بس مش درس فاضي: لازم يظهر للمراجعة برضه.
+        const lessons: LessonView[] = lessonViews(meta).filter(lesson => lesson.total > 0);
+        const openBank = loaded && loaded.bookKey === meta.bookKey ? loaded.bank : null;
         return (
-          <div key={bank.bookKey} className="rounded-2xl border border-line bg-surface-raised p-4">
+          <div key={meta.bookKey} className="rounded-2xl border border-line bg-surface-raised p-4">
             <div className="flex items-center gap-2 flex-wrap">
-              <h3 className="text-sm font-black text-slate-900">{bank.bookKey}</h3>
+              <h3 className="text-sm font-black text-slate-900">{meta.bookKey}</h3>
               <span className="text-[11px] px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 inline-flex items-center gap-1">
                 <Sparkles className="w-3 h-3" aria-hidden="true" />
                 {isArabic ? 'أسئلة مولّدة' : 'generated'}
               </span>
               <span className="text-[11px] text-slate-500">
-                {bank.questions.length} {isArabic ? 'سؤال' : 'questions'} · {lessons.length} {isArabic ? 'درس' : 'lessons'}
+                {meta.questions} {isArabic ? 'سؤال' : 'questions'} · {lessons.length} {isArabic ? 'درس' : 'lessons'}
               </span>
-              {problems.length > 0 && (
-                <span className="text-[11px] text-rose-700">{problems.length} {isArabic ? 'مشكلة في البنك' : 'bank problems'}</span>
+              {meta.problems > 0 && (
+                <span className="text-[11px] text-rose-700">{meta.problems} {isArabic ? 'مشكلة في البنك' : 'bank problems'}</span>
               )}
             </div>
 
             <ul className="mt-3 divide-y divide-line">
               {lessons.map(lesson => {
-                const qs = bank.questions.filter(q => q.lessonId === lesson.lessonId);
-                const visible = qs.filter(q => !hidden.has(q.id));
-                // التدريب الإضافي (المؤلَّف) بيتحذف لوحده من غير ما يمس أسئلة الكتاب
-                const authoredIds = visible.filter(q => !isPrintedQuestion(q)).map(q => q.id);
+                const counts = visibleCounts(lesson, hiddenByLesson);
                 const isOpen = openLesson === lesson.lessonId;
+                const questions: GeneratedQuestion[] | null =
+                  isOpen && openBank ? openBank.questions.filter(q => q.lessonId === lesson.lessonId) : null;
                 return (
                   <li key={lesson.lessonId} className="py-2">
                     <div className="flex items-center gap-2">
                       <button
-                        onClick={() => setOpenLesson(isOpen ? null : lesson.lessonId)}
+                        onClick={() => void toggleLesson(meta.bookKey, lesson.lessonId)}
                         className="flex-1 min-h-[44px] flex items-center gap-2 text-start"
                       >
                         <ChevronDown className={`w-4 h-4 text-slate-400 transition-transform ${isOpen ? 'rotate-180' : ''}`} aria-hidden="true" />
                         <span className="text-xs font-semibold text-slate-800">{lesson.title}</span>
                         <span className="text-[11px] text-slate-500">
-                          {visible.length}/{qs.length}
+                          {counts.total}/{lesson.total}
                         </span>
                       </button>
                       {confirming === lesson.lessonId ? (
                         <div className="flex items-center gap-1">
                           <button
                             disabled={busy}
-                            onClick={() => void deleteLesson(bank.bookKey, lesson.lessonId, visible.map(q => q.id))}
+                            onClick={() => void hideLessonQuestions(meta.bookKey, lesson.lessonId, false)}
                             className="min-h-[44px] px-3 rounded-xl bg-rose-600 text-white text-[11px] font-bold disabled:opacity-50"
                           >
                             {isArabic ? 'تأكيد الحذف' : 'Confirm'}
@@ -92,27 +163,49 @@ export const QuestionsReview: React.FC<Props> = ({ isArabic, hidden }) => {
                       ) : (
                         <button
                           onClick={() => setConfirming(lesson.lessonId)}
-                          disabled={visible.length === 0}
+                          disabled={counts.total === 0}
                           className="min-h-[44px] px-3 rounded-xl border border-line text-[11px] font-bold text-rose-700 inline-flex items-center gap-1 disabled:opacity-40"
                         >
                           <Trash2 className="w-3.5 h-3.5" aria-hidden="true" />
                           {isArabic ? 'حذف أسئلة الدرس' : 'Delete lesson questions'}
                         </button>
                       )}
-                      {authoredIds.length > 0 && confirming !== lesson.lessonId && (
+                      {lesson.authored > 0 && confirming !== lesson.lessonId && (
                         <button
-                          onClick={() => void deleteLesson(bank.bookKey, lesson.lessonId, authoredIds)}
-                          className="min-h-[44px] px-3 rounded-xl border border-amber-300 bg-amber-50 text-[11px] font-bold text-amber-900 inline-flex items-center gap-1"
+                          onClick={() => void hideLessonQuestions(meta.bookKey, lesson.lessonId, true)}
+                          disabled={busy}
+                          className="min-h-[44px] px-3 rounded-xl border border-amber-300 bg-amber-50 text-[11px] font-bold text-amber-900 inline-flex items-center gap-1 disabled:opacity-50"
                         >
                           <Trash2 className="w-3.5 h-3.5" aria-hidden="true" />
-                          {isArabic ? `حذف التدريب الإضافي (${authoredIds.length})` : `Delete extra practice (${authoredIds.length})`}
+                          {isArabic ? `حذف التدريب الإضافي (${lesson.authored})` : `Delete extra practice (${lesson.authored})`}
                         </button>
                       )}
                     </div>
 
-                    {isOpen && (
+                    {isOpen && !questions && (
+                      <p className="mt-2 ps-6 text-[11px] text-slate-500 flex items-center gap-2">
+                        {loadError ? (
+                          <>
+                            {isArabic ? 'أسئلة الدرس ما نزلتش.' : 'The lesson questions did not load.'}
+                            <button
+                              onClick={() => void toggleLesson(meta.bookKey, lesson.lessonId)}
+                              className="font-bold text-brand-blue-dark"
+                            >
+                              {isArabic ? 'حاول تاني' : 'Try again'}
+                            </button>
+                          </>
+                        ) : (
+                          <>
+                            <span className="inline-block w-3 h-3 rounded-full border-2 border-slate-300 border-t-brand-blue animate-spin" aria-hidden="true" />
+                            {isArabic ? 'بنجهّز الأسئلة…' : 'Loading the questions…'}
+                          </>
+                        )}
+                      </p>
+                    )}
+
+                    {questions && (
                       <ul className="mt-2 space-y-2 ps-6">
-                        {qs.map(q => (
+                        {questions.map(q => (
                           <li key={q.id} className={`text-[11px] rounded-lg border p-2 ${hidden.has(q.id) ? 'border-line bg-surface text-slate-400 line-through' : 'border-line bg-surface text-slate-700'}`}>
                             {q.image && (
                               <img src={q.image} alt="" loading="lazy" className="mb-1 max-h-40 w-auto rounded border border-line bg-white" />
@@ -142,7 +235,7 @@ export const QuestionsReview: React.FC<Props> = ({ isArabic, hidden }) => {
                                 </button>
                               ) : (
                                 <button
-                                  onClick={() => void hideQuestions([q.id], { lessonId: q.lessonId, bookKey: bank.bookKey })}
+                                  onClick={() => void hideQuestions([q], meta.bookKey)}
                                   className="inline-flex items-center gap-1 text-[11px] font-bold text-rose-700"
                                 >
                                   <Trash2 className="w-3 h-3" aria-hidden="true" />

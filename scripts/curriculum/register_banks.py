@@ -1,54 +1,29 @@
-"""Regenerate src/data/questions/index.ts from the bank files on disk.
+"""Regenerate the question-bank index after adding a bank.
 
-Run this after adding a bank. It rewrites the file deterministically (sorted by
-book key), so two workers who both add banks never conflict on the imports:
-whoever runs it last produces the same file as long as both banks are present.
+The app no longer imports the bank files into one JavaScript bundle: the banks
+are served as static files under `public/data/questions/` and described by
+`src/data/questions/manifest.json` (see `scripts/build-question-index.ts`). That
+is what keeps opening one lesson from downloading all 39 MB.
+
+This script stays as the entry point the curriculum pipeline calls, and it now
+runs that generator, so `python3 scripts/curriculum/register_banks.py` still
+does the right thing after a bank is added.
+
+    python3 scripts/curriculum/register_banks.py            # rebuild the index
+    python3 scripts/curriculum/register_banks.py --check    # fail if it is stale
 """
-import json
 import os
-import re
+import subprocess
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-QUESTIONS = os.path.join(ROOT, 'src', 'data', 'questions')
-TARGET = os.path.join(QUESTIONS, 'index.ts')
-
-HEADER = """import type { QuestionBank } from '../../lib/questions';
-%s
-/**
- * Generated banks, one per book. Rebuild this file with:
- *   python3 scripts/curriculum/register_banks.py
- * See docs/curriculum-pipeline.md.
- */
-const BANKS: Record<string, QuestionBank> = {
-%s
-};
-
-export const bankFor = (bookKey: string): QuestionBank | null => BANKS[bookKey] ?? null;
-export const allBanks = (): QuestionBank[] => Object.values(BANKS);
-"""
+GENERATOR = os.path.join(ROOT, 'scripts', 'build-question-index.ts')
 
 
 def main():
-    banks = []
-    for name in sorted(os.listdir(QUESTIONS)):
-        if not name.endswith('.json'):
-            continue
-        bank = json.load(open(os.path.join(QUESTIONS, name), encoding='utf-8'))
-        banks.append((bank['bookKey'], name))
-    banks.sort()
-    imports, entries, used = [], [], set()
-    for key, name in banks:
-        ident = re.sub(r'[^A-Za-z0-9]', '_', name[:-5]).replace('__', '_')
-        base, n = ident, 1
-        while ident in used:
-            n += 1
-            ident = '%s_%d' % (base, n)
-        used.add(ident)
-        imports.append("import %s from './%s';" % (ident, name))
-        entries.append("  '%s': %s as QuestionBank" % (key, ident))
-    open(TARGET, 'w', encoding='utf-8').write(
-        HEADER % ('\n'.join(imports), ',\n'.join(entries)))
-    print('registered %d banks in src/data/questions/index.ts' % len(banks))
+    command = ['npx', 'tsx', GENERATOR] + [arg for arg in sys.argv[1:] if arg in ('--check',)]
+    result = subprocess.run(command, cwd=ROOT)
+    sys.exit(result.returncode)
 
 
 if __name__ == '__main__':
