@@ -16,7 +16,11 @@ import { currentDeviceInfo } from '../../../src/lib/device';
 import { generateStudentCode } from '../../../src/lib/ids';
 import { codeExpiry } from '../../../src/lib/plans';
 import { findStudentByEmail } from '../../../src/lib/studentsService';
+import { createTrialStudent } from '../../../src/lib/activationService';
+import { DAY_MS, TRIAL_DAYS } from '../../../src/lib/plans';
+import { captchaFailedMessage, verifyCaptcha } from '../../../src/lib/recaptcha';
 import { clampDailyHours } from '../../../src/lib/studyHours';
+import type { RegistrationPayload } from '../../../src/components/auth/RegistrationWizard';
 import type { AcademicPath, AuditLog, Gender, GeneratedActivationCode, Student, SubscriptionPlan } from '../../../src/types';
 
 export interface RegisterInput {
@@ -216,5 +220,87 @@ export const registerStudent = async (data: RegisterInput): Promise<RegisterResu
   };
   void pushAuditLog(log);
 
+  return { success: true };
+};
+
+/**
+ * تسجيل بالمعالج (٤ خطوات) — منقول من `handleRegisterPending`.
+ *
+ * بيعمل حساب Auth + ملف طالب بتجربة ٣ أيام على الباقة المختارة. مفيش كود
+ * تفعيل هنا: الكود بيتدخل بعدها في `/activation_page` وبيستهلكه `registerStudent`.
+ */
+export const registerPending = async (p: RegistrationPayload): Promise<RegisterResult> => {
+  const cap = await verifyCaptcha('register');
+  if (!cap.ok) return { success: false, error: captchaFailedMessage(true) };
+
+  // false = الإيميل المسجّل بالفعل يرجّع رسالة واضحة بدل ما يسجّل الدخول في نص التسجيل
+  const account = await studentEnsureAccount(p.email, p.password, true, false);
+  if (!account.ok || !account.uid) {
+    return { success: false, error: account.error || '❌ تعذّر إنشاء حساب الدخول.' };
+  }
+  const uid = account.uid;
+  const nowIso = new Date().toISOString();
+  // التجربة ٣ أيام من دلوقتي: الانتهاء لازم يبقى في المستقبل، وإلا الباقة بتتحسب
+  // منتهية من أول لحظة والطالب بيشوف Free.
+  const trialEndIso = new Date(Date.now() + TRIAL_DAYS * DAY_MS).toISOString();
+  const stageInfo = findAcademicStage(p.stage);
+  const newStudentId = generateStudentCode(new Date().getFullYear());
+
+  const newStudent: Student = {
+    id: uid, studentId: newStudentId, ownerUid: uid,
+    fullName: p.nameEn, fullNameAr: p.nameAr, fullNameEn: p.nameEn,
+    email: p.email, phoneNumber: p.phone, guardianPhoneNumber: '', nationalId: '',
+    gender: p.gender, isAdmin: false, avatarUrl: initialsAvatar(p.nameAr),
+    academicYear: stageInfo?.labelEn || '3rd Secondary (Thanawya)',
+    academicYearAr: stageInfo?.labelAr || 'الصف الثالث الثانوي',
+    curriculumStageId: stageInfo?.id || 'sec-3',
+    academicPath: p.academicPath,
+    preferredDailyHours: clampDailyHours(p.hours),
+    studyProfile: null, status: 'Active',
+    subscriptionPlan: p.plan, requestedPlan: p.plan, requestedMonths: p.months,
+    registrationDate: nowIso, subscriptionExpiryDate: trialEndIso, lastActivity: nowIso,
+    overallProgress: 0,
+    notes: 'Registered with a 3-day trial on the chosen plan',
+    registeredDevices: [currentDeviceInfo(nowIso)],
+    uploadedPdfs: [], subjects: [], studyPreferences: null, generatedPlan: null,
+    dailyTasks: [], studyPlans: [],
+    revisionPlanner: { targetExamDate: '', daysRemaining: 0, rounds: [], weakPoints: [], nextMockExam: '' },
+    performanceReport: {
+      overallScore: 0, studyStreakDays: 0, totalHoursStudied: 0, quizAccuracyPercent: 0,
+      averageDailyMinutes: 0, subjectMastery: [], weeklyActivity: []
+    },
+    activationHistory: [{
+      id: `trial-${Date.now()}`, code: 'TRIAL', plan: p.plan, durationMonths: 0,
+      durationDays: TRIAL_DAYS, isTrial: true, activatedAt: nowIso, expiresAt: trialEndIso,
+      status: 'Active', paymentReference: 'TRIAL', paymentMethod: 'Free Trial'
+    }]
+  };
+
+  const created = await createTrialStudent(uid, newStudent as unknown as Record<string, unknown>);
+  if (!created.ok) {
+    const message = describeDataError(created.error || 'unknown', true);
+    // التراجع **بعد** إرجاع الرسالة مش قبلها: مسح حساب Auth بيرجّع حدث «مفيش
+    // جلسة» بيعيد رسم الشاشة، فلو مسحناه الأول الطالب بيشوف الفورم فاضي من غير سبب.
+    const rollback = () => (account.created ? deleteCurrentAuthUser() : adminSignOut());
+    setTimeout(() => {
+      void rollback().catch(() => undefined);
+    }, 0);
+    return { success: false, error: message };
+  }
+
+  const linked = await linkStudentAccount(uid, p.email, uid);
+  if (!linked.ok) {
+    void pushAuditLog({
+      id: `log-rolelink-${Date.now()}`, adminId: 'SYSTEM-AUTH', adminName: 'Registration System',
+      targetStudentId: newStudentId, studentName: p.nameEn, actionSource: 'STUDENT',
+      changedField: 'staffRoleLink', oldValue: 'unlinked', newValue: 'link failed',
+      reason: `Trial student created but staff/{uid} link failed: ${linked.error || 'unknown'}`,
+      timestamp: new Date().toISOString()
+    } satisfies AuditLog);
+  }
+
+  // إيميل فريق SSP: في Vite بيمر على `/api/register-notify` (دالة سيرفر).
+  // next-app لسه مالوش route handler — الحساب شغال من غيره، والفرق إن الفريق مش
+  // بيوصله إشعار تلقائي. متسجل هنا كفرق معروف مش صامت.
   return { success: true };
 };
