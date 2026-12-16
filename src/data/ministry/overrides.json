@@ -993,6 +993,16 @@
    "book": "b|sec-2|arabic|any",
    "issue": "optionsCollapse",
    "note": "خيارات بتتطابق بعد شيل التشكيل — دين على مستوى البنك."
+  },
+  {
+   "book": "b|sec-2|chemistry|ar",
+   "issue": "manifest-missing-part2",
+   "note": "مانيفست الكيمياء محتاج يضيف الجزء الثاني (الدروس ٢٩-٥٥). offset الصح +7 للجزء الأول و+5 للثاني، وprobe بيدي +0 غلط."
+  },
+  {
+   "book": "b|sec-2|chemistry|en",
+   "issue": "manifest-missing-part2",
+   "note": "مانيفست الكيمياء محتاج يضيف الجزء الثاني (الدروس ٢٩-٥٥). offset الصح +7 للجزء الأول و+5 للثاني، وprobe بيدي +0 غلط."
   }
  ],
  "partFiles": {
@@ -1629,6 +1639,18 @@
    "lessonId": "a|prep-3|islamic-culture|any|11",
    "title": "ثبت المصادر",
    "why": "قائمة مصادر — مفيش محتوى يتسأل عنه"
+  },
+  {
+   "book": "b|sec-2|chemistry|ar",
+   "lessonId": "b|sec-2|chemistry|ar|14",
+   "title": "صفحة عنوان الفصل الثاني",
+   "why": "صفحة عنوان (٤٤ حرف في الطبقة = العنوان بس) — مش درس"
+  },
+  {
+   "book": "b|sec-2|chemistry|en",
+   "lessonId": "b|sec-2|chemistry|en|14",
+   "title": "صفحة عنوان الفصل الثاني",
+   "why": "صفحة عنوان (٤٤ حرف في الطبقة = العنوان بس) — مش درس"
   }
  ],
  "_note_nonLesson": "nonLessonLessons: دروس مش محتوى (نواتج/أهداف/مراجع). البوابة بتتخطاها في فحص الدرس الفاضي، والشاشة بتحفيها أصلًا لأن lessonsWithAnyQuestions بتخفي أي درس صفر أسئلة. أي درس تاني فاضي بيفشل.",
