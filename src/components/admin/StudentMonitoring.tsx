@@ -449,7 +449,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
                         </div>
                         <div className={`text-[11px] font-mono ${isExpiringSoon ? 'text-amber-700 font-bold' : 'text-slate-500'}`}>
                           {expiryDateObj.toLocaleDateString()}
-                          {isExpiringSoon && <span className="ml-1 text-[10px] text-amber-700">⚠️</span>}
+                          {isExpiringSoon && <span className="ms-1 text-[10px] text-amber-700">⚠️</span>}
                         </div>
                       </td>
 

@@ -385,12 +385,12 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
           <div>
             <label htmlFor="reg-pw" className="block text-xs font-semibold text-slate-600 mb-1">{isArabic ? 'كلمة المرور (للدخول بيها بعدين)' : 'Password (to sign in later)'}</label>
             <div className="relative">
-              <input id="reg-pw" type={showPw ? 'text' : 'password'} autoComplete="new-password" dir="ltr" value={d.password} onChange={e => set({ password: e.target.value })} className={`${INPUT} pr-12`} />
+              <input id="reg-pw" type={showPw ? 'text' : 'password'} autoComplete="new-password" dir="ltr" value={d.password} onChange={e => set({ password: e.target.value })} className={`${INPUT} pe-12`} />
               <button
                 type="button"
                 onClick={() => setShowPw(v => !v)}
                 aria-label={showPw ? (isArabic ? 'إخفاء كلمة المرور' : 'Hide password') : isArabic ? 'إظهار كلمة المرور' : 'Show password'}
-                className="absolute top-1/2 -translate-y-1/2 right-0.5 w-11 h-11 flex items-center justify-center rounded-lg text-slate-500 hover:text-slate-900"
+                className="absolute top-1/2 -translate-y-1/2 end-0.5 w-11 h-11 flex items-center justify-center rounded-lg text-slate-500 hover:text-slate-900"
               >
                 {showPw ? <EyeOff aria-hidden="true" className="w-4 h-4" /> : <Eye aria-hidden="true" className="w-4 h-4" />}
               </button>

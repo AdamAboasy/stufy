@@ -2,6 +2,9 @@
   "name": "smart-study-planner",
   "private": true,
   "version": "1.0.0",
+  "workspaces": [
+    "next-app"
+  ],
   "type": "module",
   "scripts": {
     "dev": "npm run questions:index && vite",
@@ -13,6 +16,7 @@
     "questions:index": "tsx scripts/build-question-index.ts"
   },
   "dependencies": {
+    "@tanstack/react-query": "^5.108.7",
     "clsx": "^2.1.1",
     "firebase": "^11.10.0",
     "lucide-react": "^0.460.0",

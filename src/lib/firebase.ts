@@ -19,7 +19,32 @@ import { getAuth, type Auth, connectAuthEmulator
 import { initializeAppCheck, ReCaptchaV3Provider } from 'firebase/app-check';
 import { getAnalytics, isSupported, type Analytics } from 'firebase/analytics';
 
-const env = import.meta.env;
+/**
+ * الإعدادات بتتقرا من البيئة، والملف ده بيشتغل في مكانين:
+ *
+ *   1) التطبيق الحالي (Vite): `import.meta.env.VITE_*` هو المصدر.
+ *   2) تطبيق Next (`next-app/`): `import.meta.env` مش موجود فيه، فالمصدر
+ *      `process.env.NEXT_PUBLIC_*`.
+ *
+ * مفاتيح Next لازم تتكتب بالاسم الحرفي هنا: Next بيعمل inline لـ
+ * `process.env.NEXT_PUBLIC_X` وقت البناء، وقراءة ديناميكية (`process.env[key]`)
+ * بترجع undefined في المتصفح.
+ */
+const viteEnv = (import.meta as unknown as { env?: Record<string, string | undefined> }).env ?? {};
+const nextEnv: Record<string, string | undefined> =
+  typeof process !== 'undefined' && process.env
+    ? {
+        VITE_FIREBASE_API_KEY: process.env.NEXT_PUBLIC_FIREBASE_API_KEY,
+        VITE_FIREBASE_AUTH_DOMAIN: process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN,
+        VITE_FIREBASE_DATABASE_URL: process.env.NEXT_PUBLIC_FIREBASE_DATABASE_URL,
+        VITE_FIREBASE_PROJECT_ID: process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID,
+        VITE_FIREBASE_MESSAGING_SENDER_ID: process.env.NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID,
+        VITE_FIREBASE_APP_ID: process.env.NEXT_PUBLIC_FIREBASE_APP_ID,
+        VITE_FIREBASE_MEASUREMENT_ID: process.env.NEXT_PUBLIC_FIREBASE_MEASUREMENT_ID
+      }
+    : {};
+
+const env = { ...nextEnv, ...viteEnv } as Record<string, string | undefined>;
 
 export const firebaseConfig = {
   apiKey: env.VITE_FIREBASE_API_KEY || 'AIzaSyBTCE6LNQSjCm9-K31iR-SDguJI1ytDkK8',

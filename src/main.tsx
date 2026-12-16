@@ -7,14 +7,18 @@ import { InstallPrompt } from './components/InstallPrompt';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { PageSkeleton } from './components/PageSkeleton';
 import { recordError } from './lib/errorLog';
+import { QueryClientProvider } from '@tanstack/react-query';
+import { queryClient } from './lib/queryClient';
 
 ReactDOM.createRoot(document.getElementById('root') as HTMLElement).render(
   <React.StrictMode>
     <ErrorBoundary>
-      <Suspense fallback={<PageSkeleton />}>
-        <App />
-      </Suspense>
-      <InstallPrompt isArabic={document.documentElement.lang !== 'en'} />
+      <QueryClientProvider client={queryClient}>
+        <Suspense fallback={<PageSkeleton />}>
+          <App />
+        </Suspense>
+        <InstallPrompt isArabic={document.documentElement.lang !== 'en'} />
+      </QueryClientProvider>
     </ErrorBoundary>
   </React.StrictMode>
 );

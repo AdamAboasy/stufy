@@ -389,7 +389,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                         </span>
                       </div>
 
-                      <div className="space-y-1.5 max-h-72 overflow-y-auto pr-1">
+                      <div className="space-y-1.5 max-h-72 overflow-y-auto pe-1">
                         {student.generatedPlan.sessions.slice(0, 60).map(session => (
                           <div
                             key={session.id}
