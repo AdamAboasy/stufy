@@ -1,50 +1,92 @@
 'use client';
 
 /**
- * لوحة الطالب.
- *
- * للطالب: مواد ودروسه بعد فلترة مرحلته ونظامه (الفلترة في `_lib/path-filter.ts`).
- * لغير الطالب: حالة فاضية نظيفة — مفيش بيانات وهمية.
+ * لوحة الطالب: الشاشة الحقيقية (`StudentDashboardView`) بملف الطالب من قاعدة
+ * البيانات. لغير الطالب: حالة فاضية نظيفة — مفيش بيانات وهمية.
  */
-import Link from 'next/link';
-import { useSearchParams } from 'next/navigation';
 import { Suspense } from 'react';
+import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { GraduationCap } from 'lucide-react';
+import { StudentDashboardView } from '../../../src/components/student/StudentDashboardView';
+import { adminSignOut } from '../../../src/lib/authService';
+import { upsertStudent } from '../../../src/lib/studentsService';
 import { useSession } from '../session';
-import { StudentQuestionsList } from '../_lib/student-questions-list';
-import { availableSystemsFor, type EducationSystemKey } from '../_lib/path-filter';
-
+import { useCurrentStudent } from '../_lib/use-student';
+import { useToast } from '../_lib/toast';
 
 function Dashboard() {
-  const { role } = useSession();
-  const params = useSearchParams();
-  // المرحلة والنظام بييجوا من جلسة الطالب. في وضع التطوير ينفع يتحددوا من العنوان للمعاينة.
-  const stageId = params.get('stage') || 'sec-3';
-  // النظام لازم يكون متاح للمرحلة: البكالوريا في تانية ثانوي بس.
-  const systems = availableSystemsFor(stageId);
-  const asked = params.get('system') as EducationSystemKey | null;
-  const system: EducationSystemKey = asked && systems.includes(asked) ? asked : 'general';
+  const router = useRouter();
+  const toast = useToast();
+  const { role, session } = useSession();
+  const { student, loaded, error } = useCurrentStudent();
 
-  // اللغة التانية بتيجي من academicPath في جلسة الطالب؛ في التطوير من العنوان.
-  const secondLanguage = params.get('lang') || undefined;
-  if (role === 'student') {
-    return <StudentQuestionsList stageId={stageId} system={system} secondLanguage={secondLanguage} />;
+  if (role !== 'student' && role !== 'admin' && role !== 'superadmin') {
+    return (
+      <div className="max-w-3xl mx-auto mt-6 rounded-2xl border border-line bg-surface-raised p-8 text-center space-y-3">
+        <GraduationCap className="w-8 h-8 text-brand-blue mx-auto" aria-hidden="true" />
+        <h1 className="text-sm font-black text-slate-900">لوحة الطالب</h1>
+        <p className="text-xs text-slate-600 leading-relaxed max-w-md mx-auto">
+          الشاشة دي بتقرا بيانات الطالب من جلسته. سجّل الدخول بحساب طالب عشان تشوفها.
+        </p>
+        <Link
+          href="/"
+          className="inline-flex min-h-[44px] items-center px-4 rounded-xl bg-brand-blue text-white text-xs font-bold"
+        >
+          رجوع لصفحة الدخول
+        </Link>
+      </div>
+    );
+  }
+
+  if (!loaded) {
+    return (
+      <p className="text-xs text-slate-500 px-1">
+        {error ? `تعذّر تحميل ملفك: ${error}` : 'بنجهّز صفحتك…'}
+      </p>
+    );
+  }
+
+  if (!student) {
+    return (
+      <div className="max-w-3xl mx-auto mt-6 rounded-2xl border border-line bg-surface-raised p-8 text-center space-y-3">
+        <GraduationCap className="w-8 h-8 text-brand-blue mx-auto" aria-hidden="true" />
+        <h1 className="text-sm font-black text-slate-900">مفيش ملف طالب على الحساب ده</h1>
+        <p className="text-xs text-slate-600">لو لسه مسجّل، ابدأ بالتفعيل بكود.</p>
+        <Link
+          href="/activation_page"
+          className="inline-flex min-h-[44px] items-center px-4 rounded-xl bg-brand-blue text-white text-xs font-bold"
+        >
+          التفعيل بكود
+        </Link>
+      </div>
+    );
   }
 
   return (
-    <div className="max-w-3xl mx-auto mt-6 rounded-2xl border border-line bg-surface-raised p-8 text-center space-y-3">
-      <GraduationCap className="w-8 h-8 text-brand-blue mx-auto" aria-hidden="true" />
-      <h1 className="text-sm font-black text-slate-900">لوحة الطالب</h1>
-      <p className="text-xs text-slate-600 leading-relaxed max-w-md mx-auto">
-        الشاشة دي بتقرا بيانات الطالب من جلسته. تطبيق Next لسه مالوش طبقة جلسة، فمفيش بيانات تتعرض هنا.
-      </p>
-      <Link
-        href="/"
-        className="inline-flex min-h-[44px] items-center px-4 rounded-xl bg-brand-blue text-white text-xs font-bold"
-      >
-        رجوع لصفحة الدخول
-      </Link>
-    </div>
+    <StudentDashboardView
+      student={student}
+      isArabic
+      isAdmin={role !== 'student'}
+      onGoToActivation={() => router.push('/activation_page')}
+      onSwitchToAdmin={() => router.push('/students')}
+      onLogout={async () => {
+        await adminSignOut().catch(() => undefined);
+        router.push('/');
+      }}
+      onUpdateStudent={async updated => {
+        const result = await upsertStudent(updated);
+        if (!result.ok) toast(`ماقدرتش أحفظ التعديل: ${result.error}`);
+      }}
+      onSavePlan={async (plan, baseStudent) => {
+        const result = await upsertStudent({ ...(baseStudent || student), generatedPlan: plan });
+        toast(result.ok ? 'الخطة اتحفظت.' : `ماقدرتش أحفظ الخطة: ${result.error}`);
+      }}
+      onSaveSetup={async (profile, plan) => {
+        const result = await upsertStudent({ ...student, studyProfile: profile, generatedPlan: plan });
+        toast(result.ok ? 'الإعداد اتحفظ.' : `ماقدرتش أحفظ الإعداد: ${result.error}`);
+      }}
+    />
   );
 }
 
