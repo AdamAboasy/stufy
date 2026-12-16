@@ -85,11 +85,11 @@
    "format": "mcq",
    "prompt": "النذر لغة معناه ______.",
    "options": [
-    "اللتزام",
+    "الالتزام",
     "التحريم",
     "الاستثناء"
    ],
-   "answer": "اللتزام",
+   "answer": "الالتزام",
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
@@ -1698,12 +1698,11 @@
    "lessonId": "a|prep-2|fiqh-maliki|any|0",
    "format": "open",
    "prompt": "عرّف النذر لغة واصطلاحًا.",
-   "answer": "لغة: اللتزام. واصطلاحًا: التزام المسلم المكلف أمرًا غير واجب بنية التقرب إلى الله تعالى.",
+   "answer": "لغة: الالتزام. واصطلاحًا: التزام المسلم المكلف أمرًا غير واجب بنية التقرب إلى الله تعالى.",
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "answerNote": "إجابة نموذجية من نص الباب؛ الكتاب لا يطبع مفتاح إجابات.",
-   "options": []
+   "answerNote": "إجابة نموذجية من نص الباب؛ الكتاب لا يطبع مفتاح إجابات."
   },
   {
    "id": "a|prep-2|fiqh-maliki|any|0#110",
@@ -4619,13 +4618,29 @@
    "id": "a|prep-2|fiqh-maliki|any|2#61",
    "lessonId": "a|prep-2|fiqh-maliki|any|2",
    "format": "mcq",
-   "prompt": "أكمل: أقل المهر ........ دينار من الذهب الخالص.",
+   "prompt": "أكمل: أقل المهر........ دينار من الذهب الخالص.",
    "options": [
     "ربع",
     "نصف",
     "ثلث"
    ],
    "answer": "ربع",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored",
+   "answerNote": "مستخرجة من نص الدرس في الكتاب؛ الكتاب لا يطبع مفتاح إجابات."
+  },
+  {
+   "id": "a|prep-2|fiqh-maliki|any|2#62",
+   "lessonId": "a|prep-2|fiqh-maliki|any|2",
+   "format": "mcq",
+   "prompt": "الثيب هي التي زالت بكارتها بوطء في نكاح أو ______.",
+   "options": [
+    "بعارض",
+    "بمرض",
+    "بسفر"
+   ],
+   "answer": "بعارض",
    "generated": true,
    "sourcePage": 31,
    "source": "authored",
@@ -5508,7 +5523,7 @@
    "id": "a|prep-2|fiqh-maliki|any|3#2",
    "lessonId": "a|prep-2|fiqh-maliki|any|3",
    "format": "open",
-   "prompt": "أكمل: إذا طُلِّقت الزوجة قبل أن يدخل بها الزوج فلها نصف المهر بشرطين: .......... ، ..........",
+   "prompt": "أكمل: إذا طُلِّقت الزوجة قبل أن يدخل بها الزوج فلها نصف المهر بشرطين:.......... ،..........",
    "answer": "أن يكون النكاح صحيحًا، وأن يكون قد سمَّى لها مهرًا",
    "generated": true,
    "sourcePage": 41,
@@ -5519,7 +5534,7 @@
    "id": "a|prep-2|fiqh-maliki|any|3#3",
    "lessonId": "a|prep-2|fiqh-maliki|any|3",
    "format": "open",
-   "prompt": "أكمل: تستحق المرأة المهر كله إذا .......... ، ..........",
+   "prompt": "أكمل: تستحق المرأة المهر كله إذا.......... ،..........",
    "answer": "دخل بها الزوج، أو مات عنها بعد العقد الصحيح",
    "generated": true,
    "sourcePage": 41,
@@ -11595,7 +11610,7 @@
    "id": "a|prep-2|fiqh-maliki|any|6#54",
    "lessonId": "a|prep-2|fiqh-maliki|any|6",
    "format": "mcq",
-   "prompt": "من أقيم عليه حد لا تجوز شهادته إلا إذا ______؛ فإنها تقبل في غير ما حد فيه.",
+   "prompt": "من أقيم عليه حد لا تجوز شهادته إلا إذا ______ ؛ فإنها تقبل في غير ما حد فيه.",
    "options": [
     "تاب",
     "سافر",
@@ -12657,7 +12672,7 @@
   {
    "lessonId": "a|prep-2|fiqh-maliki|any|2",
    "title": "٤ نكاح المُحْرِم",
-   "count": 101
+   "count": 102
   },
   {
    "lessonId": "a|prep-2|fiqh-maliki|any|3",
@@ -12724,6 +12739,6 @@
    "pageTo": 69
   }
  ],
- "sourceNoteAr": "الكتاب نسخة رقمية بطبقة نصية، فاستُخرج نصه ب pdftotext وأُصلح بأداة إصلاح النص العربي مع إزالة التشكيل للقراءة. الأسئلة منقولة من كتل «المناقشة والتدريبات» المطبوعة في نهاية الدروس: الصفحات المطبوعة 12، 22، 30، 41، 50، 61، 62، 66. لا يوجد مفتاح إجابات مطبوع، فكل إجابة نموذجية مستخرجة من نص الدرس نفسه ومكتوب ذلك في answerNote لكل سؤال. ترقيم دروس ملف المنهج أعمّ من أبواب الكتاب، فروعي في الإسناد أن يقع كل سؤال في الدرس الذي يحوي نطاق صفحته. استُبعدت أسئلة «اكتب المصطلح» التي لم يمكن مطابقة نصها بمصطلح على وجه اليقين، وأسئلة صفحتي المراجعة 81-83، ولم تُدرج أسئلة المقدمة (ص 3-10) ونماذج استرشادية (ص 70-71) لعدم وجود أسئلة مطبوعة لها في هذه الجولة.",
+ "sourceNoteAr": "الكتاب نسخة رقمية بطبقة نصية، فاستُخرج نصه بـ pdftotext وأُصلح بأداة إصلاح النص العربي مع إزالة التشكيل للقراءة. الأسئلة منقولة من كتل «المناقشة والتدريبات» المطبوعة في نهاية الدروس: الصفحات المطبوعة 12، 22، 30، 41، 50، 61، 62، 66. لا يوجد مفتاح إجابات مطبوع، فكل إجابة نموذجية مستخرجة من نص الدرس نفسه ومكتوب ذلك في answerNote لكل سؤال. ترقيم دروس ملف المنهج أعمّ من أبواب الكتاب، فروعي في الإسناد أن يقع كل سؤال في الدرس الذي يحوي نطاق صفحته. استُبعدت أسئلة «اكتب المصطلح» التي لم يمكن مطابقة نصها بمصطلح على وجه اليقين، وأسئلة صفحتي المراجعة 81-83، ولم تُدرج أسئلة المقدمة (ص 3-10) ونماذج استرشادية (ص 70-71) لعدم وجود أسئلة مطبوعة لها في هذه الجولة.",
  "sourceNoteEn": "The book is a digital PDF with a text layer; its text was extracted with pdftotext, repaired with the repo's Arabic repair, and stripped of diacritics for reading. Questions are transcribed from the printed discussion-and-exercises blocks at the end of the lessons: printed pages 12, 22, 30, 41, 50, 61, 62 and 66. There is no printed answer key; every model answer is taken from the lesson text and each item says so in its answerNote. The manifest lesson ranges are coarser than the book's chapters, so each question was assigned to the lesson whose range holds its printed page. Left out: the write-the-term items whose wording could not be matched to a term with certainty, the review pages 81-83, and the introduction and model-document sections, which had no printed questions in this pass."
 }
