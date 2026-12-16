@@ -24,9 +24,11 @@
     ],
     "paths": {
       "@/*": [
-        "../src/*"
+        "./*"
       ]
-    }
+    },
+    "allowImportingTsExtensions": true,
+    "baseUrl": "."
   },
   "include": [
     "next-env.d.ts",

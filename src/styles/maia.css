@@ -48,3 +48,15 @@
   --accent: var(--primary);
   --accent-strong: var(--primary);
 }
+
+/*
+ * توكنات دلالية للحالة (نجاح/تحذير). Maia فيها destructive بس، والحالة في
+ * لوحة الطلاب محتاجة «نشط» و«موقوف» يتميزوا بالعين مش بالقراية.
+ * إضافة متغيّرات جديدة فقط — مفيش تغيير على أي متغيّر موجود.
+ */
+:root {
+  --success: oklch(0.62 0.13 155);
+  --success-foreground: oklch(0.98 0.01 155);
+  --warning: oklch(0.75 0.14 75);
+  --warning-foreground: oklch(0.28 0.05 75);
+}
