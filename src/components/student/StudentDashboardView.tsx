@@ -83,6 +83,8 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
   const [hiddenByLesson, setHiddenByLesson] = useState<HiddenByLesson>(new Map());
   useEffect(() => subscribeHidden((_ids, byLesson) => setHiddenByLesson(byLesson)), []);
   const [showBuilder, setShowBuilder] = useState(false);
+  // الجلسة اللي الطالب قال عليها «خلصت»: بعد تسجيلها بنفتح امتحان درسها فورًا
+  const [examSession, setExamSession] = useState<StudySession | null>(null);
   const [showPlans, setShowPlans] = useState(false);
   const openPlans = () => {
     setShowPlans(true);
@@ -357,6 +359,10 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
             overdueCount={plan ? overdueSessions(plan, today).length : 0}
             onRebuild={() => setShowBuilder(true)}
             onToggleSession={handleToggleSession}
+            onSessionFinished={session => {
+              setExamSession(session);
+              setActiveSubTab('questions');
+            }}
             onToggleLegacyTask={handleToggleLegacyTask}
             onReschedule={handleReschedule}
             onViewPlan={() => setActiveSubTab('plan')}
@@ -391,6 +397,8 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
               stageId={student.curriculumStageId}
               hiddenByLesson={hiddenByLesson}
               todaySessions={todaySessions}
+              openSession={examSession}
+              onSessionOpened={() => setExamSession(null)}
             />
           </React.Suspense>
         )}

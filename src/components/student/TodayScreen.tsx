@@ -20,6 +20,8 @@ interface TodayScreenProps {
   overdueCount: number;
   onRebuild: () => void;
   onToggleSession: (session: StudySession) => void;
+  /** بعد ما الطالب يعلّم الجلسة «خلصت» من كارت التركيز: نفتح امتحان الدرس */
+  onSessionFinished?: (session: StudySession) => void;
   onToggleLegacyTask: (taskId: string) => void;
   onReschedule: () => void;
   onViewPlan: () => void;
@@ -50,6 +52,7 @@ export const TodayScreen: React.FC<TodayScreenProps> = ({
   overdueCount,
   onRebuild,
   onToggleSession,
+  onSessionFinished,
   onToggleLegacyTask,
   onReschedule,
   onViewPlan,
@@ -160,6 +163,7 @@ export const TodayScreen: React.FC<TodayScreenProps> = ({
             onComplete={session => {
               if (!session.isCompleted) onToggleSession(session);
             }}
+            onFinished={session => onSessionFinished?.(session)}
           />
 
           {noteLine}
