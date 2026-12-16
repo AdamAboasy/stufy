@@ -15,11 +15,17 @@ import {
   type ColumnDef,
   type SortingState
 } from '@tanstack/react-table';
-import { ArrowUpDown, Search, ShieldCheck } from 'lucide-react';
+import { ArrowUpDown, MoreHorizontal, Search, ShieldCheck } from 'lucide-react';
 import { Badge } from '../../components/ui/badge';
 import { Button } from '../../components/ui/button';
 import { Input } from '../../components/ui/input';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '../../components/ui/table';
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger
+} from '../../components/ui/dropdown-menu';
 import type { Student } from '../../../src/types';
 
 interface Props {
@@ -38,12 +44,15 @@ const dateOf = (value?: string): string => {
   return date.toLocaleDateString('ar-EG', { day: '2-digit', month: '2-digit', year: 'numeric' });
 };
 
-/** لون الحالة من ألوان Maia الدلالية، مش ألوان مكتوبة بإيد. */
-const STATUS_VARIANT: Record<string, 'default' | 'secondary' | 'destructive' | 'outline'> = {
-  Active: 'secondary',
-  Expired: 'destructive',
-  Suspended: 'outline',
-  Pending: 'secondary'
+/**
+ * لون الحالة دلالي من توكنز Maia: أخضر = نشط، كهرماني = موقوف، أحمر = منتهي،
+ * كحلي = لسه معلّق. اللون هو اللي بيوصّل الحالة، مش الكلمة بس.
+ */
+const STATUS_TONE: Record<string, string> = {
+  Active: 'bg-success/15 text-success border-success/30',
+  Expired: 'bg-destructive/10 text-destructive border-destructive/30',
+  Suspended: 'bg-warning/20 text-warning-foreground border-warning/40',
+  Pending: 'bg-primary/10 text-primary border-primary/25'
 };
 
 export function StudentsTable({ students, onOpen, onEdit, onDelete, onToggleAdmin, canDelete = false }: Props) {
@@ -88,7 +97,7 @@ export function StudentsTable({ students, onOpen, onEdit, onDelete, onToggleAdmi
         cell: info => {
           const status = String(info.getValue() || '—');
           return (
-            <Badge variant={STATUS_VARIANT[status] || 'secondary'} className="text-[10px] font-bold px-2">
+            <Badge variant="outline" className={'text-[10px] font-bold px-2 ' + (STATUS_TONE[status] || '')}>
               {status}
             </Badge>
           );
@@ -120,21 +129,27 @@ export function StudentsTable({ students, onOpen, onEdit, onDelete, onToggleAdmi
               <Button size="sm" variant="outline" onClick={() => onEdit(student)} className="text-[11px] font-bold">
                 تعديل
               </Button>
-              {onToggleAdmin && (
-                <Button
-                  size="icon"
-                  variant="outline"
-                  onClick={() => onToggleAdmin(student)}
-                  title={student.isAdmin ? 'إلغاء صلاحية الأدمن' : 'ترقية لأدمن'}
-                  className="size-9"
-                >
-                  <ShieldCheck className={'w-4 h-4 ' + (student.isAdmin ? 'text-emerald-600' : '')} aria-hidden="true" />
-                </Button>
-              )}
-              {onDelete && canDelete && (
-                <Button size="sm" variant="outline" onClick={() => onDelete(student)} className="text-[11px] font-bold text-destructive">
-                  حذف
-                </Button>
+              {(onToggleAdmin || (onDelete && canDelete)) && (
+                <DropdownMenu>
+                  <DropdownMenuTrigger asChild>
+                    <Button size="icon" variant="outline" className="size-9" title="إجراءات تانية">
+                      <MoreHorizontal className="w-4 h-4" aria-hidden="true" />
+                    </Button>
+                  </DropdownMenuTrigger>
+                  <DropdownMenuContent align="start">
+                    {onToggleAdmin && (
+                      <DropdownMenuItem onClick={() => onToggleAdmin(student)}>
+                        <ShieldCheck className={'w-4 h-4 ' + (student.isAdmin ? 'text-success' : '')} aria-hidden="true" />
+                        {student.isAdmin ? 'إلغاء صلاحية الأدمن' : 'ترقية لأدمن'}
+                      </DropdownMenuItem>
+                    )}
+                    {onDelete && canDelete && (
+                      <DropdownMenuItem onClick={() => onDelete(student)} className="text-destructive">
+                        حذف الحساب
+                      </DropdownMenuItem>
+                    )}
+                  </DropdownMenuContent>
+                </DropdownMenu>
               )}
             </div>
           );

@@ -31,6 +31,8 @@ module.exports = {
       border: alpha('--border'),
       input: alpha('--input'),
       ring: alpha('--ring'),
+      success: { DEFAULT: alpha('--success'), foreground: alpha('--success-foreground') },
+      warning: { DEFAULT: alpha('--warning'), foreground: alpha('--warning-foreground') },
         // أبيض دافئ مريح للعين بدل #FFF/#F7F8FB البارد (2026-12-15)
         white: alpha('--background'),
         // سلّم ورقي دافئ للأسطح والبطاقات والحدود
