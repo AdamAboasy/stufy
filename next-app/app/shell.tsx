@@ -29,7 +29,7 @@ const NAV: NavItem[] = [
 ];
 
 /** شاشات قبل الدخول: مفيش هيدر ولا ناف — الزائر مالوش مسارات يتنقل بينها. */
-const BARE = ['/', '/register', '/activation_page'];
+const BARE = ['/', '/register', '/activation_page', '/invite'];
 
 export function Shell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
