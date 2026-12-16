@@ -256,10 +256,10 @@ const isLetter = (ch: string | undefined): boolean => !!ch && LETTER.test(ch);
  * الفراغ أكل أول الكلمة ("______ية").
  */
 const splitGap = (prompt: string): string | null => {
-  if (prompt.includes('\u0640')) {
-    const i = prompt.indexOf('\u0640');
-    return prompt.slice(Math.max(0, i - 20), i + 30);
-  }
+  // التطويل مش عيب في نفسه: "بـ و______" باء جر بتطويل + واو ملزوقة بالفراغ
+  // = عربي سليم. العيب لما التطويل يخبّي حرف ملزوق بالفراغ: "لـ______".
+  const hidden = /\u0640+\s*_{3,}/.exec(prompt);
+  if (hidden) return prompt.slice(Math.max(0, hidden.index - 20), hidden.index + 30);
   const after = SPLIT_AFTER.exec(prompt);
   if (after) return prompt.slice(Math.max(0, after.index - 25), after.index + after[0].length + 15);
   GAP.lastIndex = 0;

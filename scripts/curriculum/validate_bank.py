@@ -52,8 +52,11 @@ def _is_letter(ch):
 def split_blank(question):
     """The offending snippet, or None."""
     prompt = question.get('prompt') or ''
-    if '\u0640' in prompt:
-        i = prompt.index('\u0640')
+    # التطويل مش عيب في نفسه: "بـ و______" باء جر بتطويل + واو ملزوقة بالفراغ
+    # = عربي سليم. العيب لما التطويل يخبّي حرف ملزوق بالفراغ: "لـ______".
+    hidden = re.search('\u0640+\\s*_{3,}', prompt)
+    if hidden:
+        i = hidden.start()
         return prompt[max(0, i - 20):i + 30]
     m = SPLIT_AFTER.search(prompt)
     if m:
