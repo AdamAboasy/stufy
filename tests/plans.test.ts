@@ -46,12 +46,13 @@ test('clampSubjects keeps order and respects the limit', () => {
 
 test('WhatsApp requests carry the plan, trial days and who is asking', () => {
   const url = planRequestUrl('trial', 'Pro', { name: 'Ali', email: 'a@b.com' }, true);
-  assert.ok(url.startsWith('https://wa.me/'));
-  const text = decodeURIComponent(url.split('text=')[1]);
+  // قناة الطلب بقت الإيميل لو مفيش رقم دعم مضبوط — المهم نص الرسالة
+  assert.ok(url.startsWith('https://wa.me/') || url.startsWith('mailto:'));
+  const text = decodeURIComponent(url.split(/[?&](?:text|body)=/)[1]);
   assert.match(text, /تجربة مجانية 3 أيام/);
   assert.match(text, /Pro/);
   assert.match(text, /a@b\.com/);
-  const sub = decodeURIComponent(planRequestUrl('subscribe', 'Basic', {}, false).split('text=')[1]);
+  const sub = decodeURIComponent(planRequestUrl('subscribe', 'Basic', {}, false).split(/[?&](?:text|body)=/)[1]);
   assert.match(sub, /subscribe to the Basic plan/);
 });
 
@@ -66,7 +67,7 @@ test('Elite is unlimited: no clamping, all subjects allowed', async () => {
   // VIP لسه 8، وإيليت منتهية ترجع للمجانية
   assert.equal(subjectLimit({ subscriptionPlan: 'Elite VIP', subscriptionExpiryDate: iso(30) }, now), 8);
   assert.equal(subjectLimit({ subscriptionPlan: 'Elite', subscriptionExpiryDate: iso(-1) }, now), 2);
-  const wa = decodeURIComponent(planRequestUrl('subscribe', 'Elite', {}, true).split('text=')[1]);
+  const wa = decodeURIComponent(planRequestUrl('subscribe', 'Elite', {}, true).split(/[?&](?:text|body)=/)[1]);
   assert.match(wa, /كل المواد/);
 });
 

@@ -5,7 +5,10 @@
 import type { SubscriptionPlan } from '../types/index.ts';
 
 export const TRIAL_DAYS = 3;
-export const SUPPORT_WHATSAPP = '201010014590';
+// رقم الدعم اتشال من الكود بطلب من صاحب المشروع (١٦/١٢/٢٠٢٦).
+// التواصل بقى على الإيميل ده. لو رجع رقم تاني، يتحط من إعدادات البيئة (VITE_SUPPORT_WHATSAPP) مش في الكود.
+export const SUPPORT_WHATSAPP: string = (import.meta as any)?.env?.VITE_SUPPORT_WHATSAPP ?? '';
+export const SUPPORT_EMAIL = 'smartstudyplanner641@gmail.com';
 
 export interface PlanInfo {
   id: SubscriptionPlan;
@@ -151,5 +154,9 @@ export const planRequestUrl = (
     : kind === 'trial'
     ? `Hello, I would like a ${TRIAL_DAYS}-day free trial code for the ${p.nameEn} plan (${isUnlimited(p.maxSubjects) ? 'all subjects' : `up to ${p.maxSubjects} subjects`}) in SSP.${dur}${who(w, false)}`
     : `Hello, I would like to subscribe to the ${p.nameEn} plan (${isUnlimited(p.maxSubjects) ? 'all subjects' : `up to ${p.maxSubjects} subjects`}) in SSP.${dur}${who(w, false)}`;
+  // مفيش رقم دعم مضبوط → التواصل على الإيميل
+  if (!SUPPORT_WHATSAPP) {
+    return `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent(isArabic ? 'طلب باقة SSP' : 'SSP plan request')}&body=${encodeURIComponent(text)}`;
+  }
   return `https://wa.me/${SUPPORT_WHATSAPP}?text=${encodeURIComponent(text)}`;
 };

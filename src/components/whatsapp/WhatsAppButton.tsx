@@ -1,4 +1,5 @@
 import React from 'react';
+import { SUPPORT_WHATSAPP, SUPPORT_EMAIL } from '../../lib/plans.ts';
 
 interface WhatsAppButtonProps {
   isArabic?: boolean;
@@ -11,12 +12,14 @@ export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({
   variant = 'prominent',
   customClass = ''
 }) => {
-  const phoneNumber = '201010014590';
+  const phoneNumber = SUPPORT_WHATSAPP;
   const prefilledText = isArabic
     ? 'مرحباً، أود الاستفسار والحصول على كود تفعيل لتطبيق SSP'
     : 'Hello, I would like to get an activation code for SSP';
 
-  const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(prefilledText)}`;
+  const whatsappUrl = phoneNumber
+    ? `https://wa.me/${phoneNumber}?text=${encodeURIComponent(prefilledText)}`
+    : `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent(isArabic ? 'كود تفعيل SSP' : 'SSP activation code')}&body=${encodeURIComponent(prefilledText)}`;
 
   // SVG WhatsApp Icon (Official Vector)
   const WhatsAppIcon = ({ className = 'w-6 h-6' }: { className?: string }) => (
