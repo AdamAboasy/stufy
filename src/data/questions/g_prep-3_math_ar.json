@@ -1739,6 +1739,52 @@
    "source": "printed"
   },
   {
+   "id": "g|prep-3|math|ar|8#7",
+   "lessonId": "g|prep-3|math|ar|8",
+   "format": "blank",
+   "prompt": "إذا كانت f(X) = (X² − X − 2) ÷ (X² + X − 6) فإن مجموعة قيم X التي تجعل f(X) = 3/5 هي ______ .",
+   "answer": "المجموعة الخالية",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|math|ar|8#8",
+   "lessonId": "g|prep-3|math|ar|8",
+   "format": "mcq",
+   "prompt": "ما مجموعة أصفار الدالة f حيث f(X) = X² − 9 ؟",
+   "options": [
+    "{−3 ، 3}",
+    "{3}",
+    "{−3}",
+    "∅"
+   ],
+   "answer": "{−3 ، 3}",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|ar|8#9",
+   "lessonId": "g|prep-3|math|ar|8",
+   "format": "blank",
+   "prompt": "ما مجال الدالة f حيث f(X) = (X + 5) ÷ (X − 2) ؟ المجال هو ______ .",
+   "answer": "R − {2}",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|ar|8#10",
+   "lessonId": "g|prep-3|math|ar|8",
+   "format": "blank",
+   "prompt": "ما معادلة محور تماثل منحنى الدالة f حيث f(X) = (X + 4)² − 1 ؟ محور التماثل هو ______ .",
+   "answer": "X = −4",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "authored"
+  },
+  {
    "id": "g|prep-3|math|ar|9#1",
    "lessonId": "g|prep-3|math|ar|9",
    "format": "mcq",
@@ -1853,6 +1899,42 @@
    "source": "printed"
   },
   {
+   "id": "g|prep-3|math|ar|9#10",
+   "lessonId": "g|prep-3|math|ar|9",
+   "format": "mcq",
+   "prompt": "مضلعان متشابهان النسبة بين طولي ضلعين متناظرين فيهما 2 : 3 ومحيط المضلع الأصغر 34 سم ، فما محيط المضلع الأكبر ؟",
+   "options": [
+    "17 سم",
+    "34 سم",
+    "51 سم",
+    "68 سم"
+   ],
+   "answer": "51 سم",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|math|ar|9#11",
+   "lessonId": "g|prep-3|math|ar|9",
+   "format": "open",
+   "prompt": "اكتشف الخطأ : سأل المعلم تلاميذه السؤال التالي : هل كل المضلعات المنتظمة متشابهة ؟ فكانت إجابة أحمد : «نعم كل المضلعات المنتظمة متشابهة»، وإجابة نورهان : «ليس كل المضلعات المنتظمة متشابهة إلا إذا كان لهم نفس عدد الأضلاع». فأي الإجابتين صحيحة ؟ ولماذا ؟",
+   "answer": "إجابة نورهان هي الصحيحة ؛ لأن المضلعين المنتظمين لا يكونان متشابهين إلا إذا تساوت زواياهما المتناظرة وتناسبت أطوال أضلاعهما المتناظرة، وهذا لا يتحقق إلا إذا كان لهما نفس عدد الأضلاع.",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|math|ar|9#12",
+   "lessonId": "g|prep-3|math|ar|9",
+   "format": "open",
+   "prompt": "مضلعان متشابهان أطوال أضلاع أحدهما 3 سم ، 5 سم ، 6 سم ، 8 سم ، 10 سم ، والآخر محيطه 80 سم ، فأوجد أطوال أضلاع المضلع الثاني.",
+   "answer": "محيط المضلع الأول = 3 + 5 + 6 + 8 + 10 = 32 سم . معامل التشابه = 80 ÷ 32 = 2٫5 . إذن أطوال أضلاع المضلع الثاني : 3 × 2٫5 = 7٫5 سم ، 5 × 2٫5 = 12٫5 سم ، 6 × 2٫5 = 15 سم ، 8 × 2٫5 = 20 سم ، 10 × 2٫5 = 25 سم .",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "printed"
+  },
+  {
    "id": "g|prep-3|math|ar|10#1",
    "lessonId": "g|prep-3|math|ar|10",
    "format": "blank",
@@ -1945,6 +2027,48 @@
    "generated": true,
    "sourcePage": 56,
    "source": "ocr-generated"
+  },
+  {
+   "id": "g|prep-3|math|ar|10#8",
+   "lessonId": "g|prep-3|math|ar|10",
+   "format": "mcq",
+   "prompt": "أي حالات تشابه مثلثين تنص على أنه : «إذا تساوى قياس زاوية في مثلث مع قياس زاوية في مثلث آخر وتناسبت أطوال الضلعين اللذين يحصران هاتين الزاويتين فإن المثلثين متشابهان» ؟",
+   "options": [
+    "الحالة الأولى : زاويتان متساويتان في القياس",
+    "الحالة الثانية : ثلاثة أضلاع متناسبة",
+    "الحالة الثالثة : ضلعان والزاوية المحصورة بينهما",
+    "الحالة الخاصة بالمثلثات القائمة الزاوية"
+   ],
+   "answer": "الحالة الثالثة : ضلعان والزاوية المحصورة بينهما",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|ar|10#9",
+   "lessonId": "g|prep-3|math|ar|10",
+   "format": "mcq",
+   "prompt": "إذا تشابه مثلثان فإن زواياهما المتناظرة تكون :",
+   "options": [
+    "متساوية في القياس",
+    "متتامتين",
+    "متكاملتين",
+    "متناسبة"
+   ],
+   "answer": "متساوية في القياس",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "authored"
+  },
+  {
+   "id": "g|prep-3|math|ar|10#10",
+   "lessonId": "g|prep-3|math|ar|10",
+   "format": "open",
+   "prompt": "في المثلث ABC القائم الزاوية في C ، العمود الساقط من C على الوتر AB يقطعه في D . اكتب علاقة التشابه بين المثلثين الناتجين والمثلث الأصلي.",
+   "answer": "المثلثات الثلاثة متشابهة : ΔACB ∼ ΔADC ∼ ΔCDB ، لأن كل مثلث من المثلثين الصغيرين يشابه المثلث الأصلي، ومن ثم يتشابهان معًا.",
+   "generated": true,
+   "sourcePage": 57,
+   "source": "authored"
   },
   {
    "id": "g|prep-3|math|ar|11#1",
@@ -2061,6 +2185,16 @@
    "source": "ocr-generated"
   },
   {
+   "lessonId": "g|prep-3|math|ar|11",
+   "format": "blank",
+   "prompt": "التمدد هو تحويل هندسي يكبر الشكل أو يصغره بنسبة محددة تُسمى ______ .",
+   "answer": "معامل التمدد",
+   "generated": true,
+   "source": "ocr-generated",
+   "sourcePage": 62,
+   "id": "g|prep-3|math|ar|11#10"
+  },
+  {
    "id": "g|prep-3|math|ar|12#1",
    "lessonId": "g|prep-3|math|ar|12",
    "format": "blank",
@@ -2169,6 +2303,54 @@
    "source": "ocr-generated"
   },
   {
+   "id": "g|prep-3|math|ar|12#10",
+   "lessonId": "g|prep-3|math|ar|12",
+   "format": "mcq",
+   "prompt": "إذا كانت : sin θ = 1/2 ، cos θ = √3/2 ، فما قيمة tan θ ؟",
+   "options": [
+    "1",
+    "√3/2",
+    "1/√3",
+    "2/√3"
+   ],
+   "answer": "1/√3",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|math|ar|12#11",
+   "lessonId": "g|prep-3|math|ar|12",
+   "format": "mcq",
+   "prompt": "إذا كان A ، B قياسي زاويتين متتامتين وكان sin A = 12/13 ، فما قيمة cos B ؟",
+   "options": [
+    "12/13",
+    "5/13",
+    "5/12",
+    "13/12"
+   ],
+   "answer": "12/13",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|math|ar|12#12",
+   "lessonId": "g|prep-3|math|ar|12",
+   "format": "mcq",
+   "prompt": "في المثلث ABC القائم الزاوية في B إذا كان : 26 AB = 10 AC ، فما قيمة tan C ؟",
+   "options": [
+    "12/5",
+    "5/12",
+    "12/13",
+    "5/13"
+   ],
+   "answer": "5/12",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "printed"
+  },
+  {
    "id": "g|prep-3|math|ar|13#1",
    "lessonId": "g|prep-3|math|ar|13",
    "format": "mcq",
@@ -2261,6 +2443,102 @@
    "generated": true,
    "sourcePage": 74,
    "source": "ocr-generated"
+  },
+  {
+   "id": "g|prep-3|math|ar|13#8",
+   "lessonId": "g|prep-3|math|ar|13",
+   "format": "mcq",
+   "prompt": "إذا كانت sin 40° = cos y حيث y قياس زاوية حادة ، فما قيمة y ؟",
+   "options": [
+    "30",
+    "40",
+    "50",
+    "60"
+   ],
+   "answer": "50",
+   "generated": true,
+   "sourcePage": 77,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|math|ar|13#9",
+   "lessonId": "g|prep-3|math|ar|13",
+   "format": "mcq",
+   "prompt": "ما قيمة (sin 30°)² + (cos 30°)² ؟",
+   "options": [
+    "sin 60°",
+    "sin 45°",
+    "tan 45°",
+    "cos 60°"
+   ],
+   "answer": "tan 45°",
+   "generated": true,
+   "sourcePage": 77,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|math|ar|13#10",
+   "lessonId": "g|prep-3|math|ar|13",
+   "format": "mcq",
+   "prompt": "إذا كان ABC مثلثًا متساوي الساقين وقائم الزاوية في C ، فما قيمة tan B ؟",
+   "options": [
+    "1",
+    "2",
+    "1/2",
+    "1/√3"
+   ],
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 77,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|math|ar|13#11",
+   "lessonId": "g|prep-3|math|ar|13",
+   "format": "mcq",
+   "prompt": "في المثلث ABC الحاد الزوايا إذا كان : m(∠A) = 70° ، cos B = sin B ، فما قياس ∠C ؟",
+   "options": [
+    "65°",
+    "70°",
+    "40°",
+    "30°"
+   ],
+   "answer": "65°",
+   "generated": true,
+   "sourcePage": 77,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|math|ar|13#12",
+   "lessonId": "g|prep-3|math|ar|13",
+   "format": "mcq",
+   "prompt": "إذا كانت θ زاوية حادة ، وكانت sin (θ − 10°) = 1/√2 فما قيمة θ ؟",
+   "options": [
+    "65°",
+    "55°",
+    "45°",
+    "35°"
+   ],
+   "answer": "55°",
+   "generated": true,
+   "sourcePage": 77,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|math|ar|13#13",
+   "lessonId": "g|prep-3|math|ar|13",
+   "format": "mcq",
+   "prompt": "إذا كانت sin 4θ = √3/2 حيث 4θ زاوية حادة فما قيمة θ ؟",
+   "options": [
+    "15°",
+    "30°",
+    "45°",
+    "60°"
+   ],
+   "answer": "15°",
+   "generated": true,
+   "sourcePage": 77,
+   "source": "printed"
   },
   {
    "id": "g|prep-3|math|ar|14#1",
@@ -2381,6 +2659,70 @@
    "generated": true,
    "sourcePage": 80,
    "source": "ocr-generated"
+  },
+  {
+   "id": "g|prep-3|math|ar|14#10",
+   "lessonId": "g|prep-3|math|ar|14",
+   "format": "mcq",
+   "prompt": "إذا كان CD // AB وكان ميل AB = −2/3 فما ميل CD ؟",
+   "options": [
+    "2/3",
+    "3/2",
+    "−2/3",
+    "−3/2"
+   ],
+   "answer": "−2/3",
+   "generated": true,
+   "sourcePage": 83,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|math|ar|14#11",
+   "lessonId": "g|prep-3|math|ar|14",
+   "format": "mcq",
+   "prompt": "ما ميل المستقيم العمودي على المستقيم المار بالنقطتين (6 ، 3) ، (−2 ، −4) ؟",
+   "options": [
+    "−7/8",
+    "7/8",
+    "−8/7",
+    "8/7"
+   ],
+   "answer": "−8/7",
+   "generated": true,
+   "sourcePage": 83,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|math|ar|14#12",
+   "lessonId": "g|prep-3|math|ar|14",
+   "format": "mcq",
+   "prompt": "ما ميل المستقيم الذي زاوية ميله قياسها 60° ؟",
+   "options": [
+    "√3/2",
+    "1/2",
+    "√3",
+    "√3/3"
+   ],
+   "answer": "√3",
+   "generated": true,
+   "sourcePage": 83,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|math|ar|14#13",
+   "lessonId": "g|prep-3|math|ar|14",
+   "format": "mcq",
+   "prompt": "ما ميل المستقيم العمودي على محور X ؟",
+   "options": [
+    "صفر",
+    "1",
+    "−1",
+    "غير معرف"
+   ],
+   "answer": "غير معرف",
+   "generated": true,
+   "sourcePage": 83,
+   "source": "printed"
   },
   {
    "id": "g|prep-3|math|ar|15#1",
@@ -2602,6 +2944,32 @@
    "answer": "الميل = (4 − 5) ÷ (−1 + 3) = −1/2 ، فالمعادلة: X + 2y = 7",
    "generated": true,
    "sourcePage": 94,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|math|ar|16#7",
+   "lessonId": "g|prep-3|math|ar|16",
+   "format": "mcq",
+   "prompt": "إذا كانت tan X sin 30° = cos 30° فما قيمة X حيث X قياس زاوية حادة ؟",
+   "options": [
+    "30°",
+    "45°",
+    "60°",
+    "75°"
+   ],
+   "answer": "60°",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|math|ar|16#8",
+   "lessonId": "g|prep-3|math|ar|16",
+   "format": "blank",
+   "prompt": "ميل المستقيم الذي معادلته 2X − 3y − 3 = 0 يساوي ______ .",
+   "answer": "2/3",
+   "generated": true,
+   "sourcePage": 93,
    "source": "printed"
   },
   {
@@ -2925,6 +3293,26 @@
    "source": "printed"
   },
   {
+   "id": "g|prep-3|math|ar|18#9",
+   "lessonId": "g|prep-3|math|ar|18",
+   "format": "blank",
+   "prompt": "من المخطط الصندوقي المقابل : إذا كان المدى الربيعي = 22 وكان الربيع الأعلى 40 فإن الربيع الأدنى = ______ .",
+   "answer": "18",
+   "generated": true,
+   "sourcePage": 105,
+   "source": "printed"
+  },
+  {
+   "id": "g|prep-3|math|ar|18#10",
+   "lessonId": "g|prep-3|math|ar|18",
+   "format": "blank",
+   "prompt": "مدى مجموعة القيم : 12 ، 15 ، 20 ، 8 يساوي ______ .",
+   "answer": "12",
+   "generated": true,
+   "sourcePage": 105,
+   "source": "authored"
+  },
+  {
    "id": "g|prep-3|math|ar|19#1",
    "lessonId": "g|prep-3|math|ar|19",
    "format": "mcq",
@@ -3051,95 +3439,115 @@
    "source": "printed"
   },
   {
-   "lessonId": "g|prep-3|math|ar|11",
-   "format": "blank",
-   "prompt": "التمدد هو تحويل هندسي يكبر الشكل أو يصغره بنسبة محددة تُسمى ______ .",
-   "answer": "معامل التمدد",
+   "id": "g|prep-3|math|ar|19#10",
+   "lessonId": "g|prep-3|math|ar|19",
+   "format": "open",
+   "prompt": "بدون استخدام الآلة الحاسبة أثبت أن : tan 60° = 2 tan 30° ÷ (1 − tan² 30°) .",
+   "answer": "الطرف الأيمن = 2 × (1/√3) ÷ (1 − 1/3) = (2/√3) ÷ (2/3) = (2/√3) × (3/2) = 3/√3 = √3 = tan 60° ، وهو الطرف الأيسر.",
    "generated": true,
-   "source": "ocr-generated",
-   "sourcePage": 62,
-   "id": "g|prep-3|math|ar|11#10"
+   "sourcePage": 107,
+   "source": "printed"
   }
  ],
  "perLesson": [
   {
    "lessonId": "g|prep-3|math|ar|0",
+   "title": "1-1 قوى القوى",
    "count": 10
   },
   {
    "lessonId": "g|prep-3|math|ar|1",
+   "title": "1-2 المعادلات الأسية",
    "count": 11
   },
   {
    "lessonId": "g|prep-3|math|ar|2",
+   "title": "تقييم الوحدة الأولى",
    "count": 8
   },
   {
    "lessonId": "g|prep-3|math|ar|3",
+   "title": "2-1 الدالة التربيعية",
    "count": 10
   },
   {
    "lessonId": "g|prep-3|math|ar|4",
+   "title": "2-2 مجموعة الأصفار الحقيقية لدوال كثيرات الحدود",
    "count": 10
   },
   {
    "lessonId": "g|prep-3|math|ar|5",
+   "title": "2-3 الدوال الجبرية النسبية",
    "count": 10
   },
   {
    "lessonId": "g|prep-3|math|ar|6",
+   "title": "2-4 المجال المشترك والكسور الجبرية المتكافئة",
    "count": 7
   },
   {
    "lessonId": "g|prep-3|math|ar|7",
+   "title": "2-5 العمليات على الكسور الجبرية النسبية",
    "count": 12
   },
   {
    "lessonId": "g|prep-3|math|ar|8",
-   "count": 6
+   "title": "تقييم الوحدة الثانية",
+   "count": 10
   },
   {
    "lessonId": "g|prep-3|math|ar|9",
-   "count": 8
+   "title": "3-1 تشابه المضلعات",
+   "count": 9
   },
   {
    "lessonId": "g|prep-3|math|ar|10",
-   "count": 7
+   "title": "3-2 تشابه المثلثات",
+   "count": 9
   },
   {
    "lessonId": "g|prep-3|math|ar|11",
+   "title": "3-3 التمدد",
    "count": 10
   },
   {
    "lessonId": "g|prep-3|math|ar|12",
-   "count": 9
+   "title": "3-4 النسب المثلثية للزاوية الحادة",
+   "count": 12
   },
   {
    "lessonId": "g|prep-3|math|ar|13",
-   "count": 7
+   "title": "3-5 النسب المثلثية لبعض الزوايا الخاصة",
+   "count": 13
   },
   {
    "lessonId": "g|prep-3|math|ar|14",
-   "count": 9
+   "title": "3-6 العلاقة بين ميل المستقيمين المتوازيين والمتعامدين",
+   "count": 13
   },
   {
    "lessonId": "g|prep-3|math|ar|15",
+   "title": "3-7 معادلة الخط المستقيم",
    "count": 12
   },
   {
    "lessonId": "g|prep-3|math|ar|16",
-   "count": 4
+   "title": "تقييم الوحدة الثالثة",
+   "count": 6
   },
   {
    "lessonId": "g|prep-3|math|ar|17",
+   "title": "4-1 مقاييس التشتت",
    "count": 18
   },
   {
    "lessonId": "g|prep-3|math|ar|18",
-   "count": 5
+   "title": "تقييم الوحدة الرابعة",
+   "count": 7
   },
   {
    "lessonId": "g|prep-3|math|ar|19",
+   "title": "تقييم نهائي",
    "count": 6
   }
  ],
