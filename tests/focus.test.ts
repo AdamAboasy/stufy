@@ -57,3 +57,32 @@ test('weekRhythm: 7 days ending today, rest days are neutral', () => {
   assert.equal(w[0].date, '2026-12-01');
   assert.deepEqual(w.map(d => d.status), ['done', 'missed', 'rest', 'partial', 'rest', 'rest', 'today']);
 });
+
+import { canFinishSession, elapsedSeconds, finishUnlockSeconds, secondsToUnlock } from '../src/lib/focus.ts';
+
+test('finish unlocks at exactly half the session time', () => {
+  assert.equal(finishUnlockSeconds(40), 1200);
+  assert.equal(finishUnlockSeconds(0), 0);
+  assert.equal(finishUnlockSeconds(-5), 0);
+  assert.equal(finishUnlockSeconds(Number.NaN), 0);
+
+  assert.equal(canFinishSession(1199, 40), false);
+  assert.equal(canFinishSession(1200, 40), true);
+  assert.equal(canFinishSession(1199.9, 40), false);
+  assert.equal(canFinishSession(0, 0), true);
+});
+
+test('secondsToUnlock counts down and stops at zero', () => {
+  assert.equal(secondsToUnlock(0, 40), 1200);
+  assert.equal(secondsToUnlock(900, 40), 300);
+  assert.equal(secondsToUnlock(1200, 40), 0);
+  assert.equal(secondsToUnlock(5000, 40), 0);
+});
+
+test('elapsed time survives pauses and never goes negative', () => {
+  const start = 1_000_000;
+  assert.equal(elapsedSeconds(start, start + 60_000, 0), 60);
+  assert.equal(elapsedSeconds(start, start + 60_000, 20_000), 40);
+  assert.equal(elapsedSeconds(start + 60_000, start, 0), 0);
+  assert.equal(elapsedSeconds(start, start + 10_000, 99_999), 0);
+});
