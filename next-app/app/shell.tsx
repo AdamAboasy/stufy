@@ -17,6 +17,7 @@ const EVERYONE: Role[] = ['guest', 'student', 'admin', 'superadmin'];
 
 const NAV: NavItem[] = [
   { href: '/student_dashboard', label: 'لوحة الطالب', allow: EVERYONE },
+  { href: '/path-setup', label: 'مسارك', allow: EVERYONE },
   { href: '/questions', label: 'مراجعة الأسئلة', allow: ADMIN },
   { href: '/students', label: 'الطلاب', allow: ADMIN },
   { href: '/admins', label: 'الإدارة', allow: ['superadmin'] },
