@@ -809,6 +809,76 @@
    "source": "authored"
   },
   {
+   "id": "g|sec-3|math-pure|en|0#78",
+   "lessonId": "g|sec-3|math-pure|en|0",
+   "format": "open",
+   "prompt": "Write the expansion of (3x + y)^5.",
+   "answer": "(3x + y)^5 = 243x^5 + 405x^4y + 270x^3y^2 + 90x^2y^3 + 15xy^4 + y^5, applying the binomial expansion with a = 3x, b = y, n = 5. (Answer computed by us from the lesson's own method and examples; the book prints no answer key.)",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-3|math-pure|en|0#79",
+   "lessonId": "g|sec-3|math-pure|en|0",
+   "format": "open",
+   "prompt": "Write the expansion of (x^2 − 1)^6.",
+   "answer": "(x^2 − 1)^6 = x^12 − 6x^10 + 15x^8 − 20x^6 + 15x^4 − 6x^2 + 1, applying the expansion of (a − b)^n with a = x^2, b = 1, n = 6. (Answer computed by us from the lesson's own method and examples; the book prints no answer key.)",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-3|math-pure|en|0#80",
+   "lessonId": "g|sec-3|math-pure|en|0",
+   "format": "open",
+   "prompt": "In the expansion of (2x − 1/(3x^2))^11, find the fourth term from the end.",
+   "answer": "The fourth term from the end is the eighth term from the beginning, since 11 + 1 − 4 = 8. T8 = 11C7 (2x)^4 (−1/(3x^2))^7 = 330 × 16x^4 × (−1/(3^7 x^14)) = −1760/729 x^−10. (Answer computed by us from the lesson's own method and examples; the book prints no answer key.)",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-3|math-pure|en|0#81",
+   "lessonId": "g|sec-3|math-pure|en|0",
+   "format": "open",
+   "prompt": "Find in the simplest form (1 + √x)^5 − (1 − √x)^5.",
+   "answer": "Expanding both and adding like terms: (1 + √x)^5 − (1 − √x)^5 = 2[5√x + 10(√x)^3 + (√x)^5] = 10√x + 20x^(3/2) + 2x^(5/2). (Answer computed by us from the lesson's own method and examples; the book prints no answer key.)",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-3|math-pure|en|0#82",
+   "lessonId": "g|sec-3|math-pure|en|0",
+   "format": "open",
+   "prompt": "In the expansion (1 − x)^8 + 24x(1 − x)^7 + 252x^2(1 − x)^6 + ... + 6561x^8, find the numerical value of the sixth term when x = 2.",
+   "answer": "The expression is the expansion of [(1 − x) + 3x]^8 = (1 + 2x)^8, because 8C1 × 3 = 24 and 8C2 × 3^2 = 252 and 3^8 = 6561. Its sixth term is T6 = 8C5 (2x)^5 = 56 × 32x^5 = 1792x^5, and at x = 2 its value is 1792 × 32 = 57344. (Answer computed by us from the lesson's own method and examples; the book prints no answer key.)",
+   "generated": true,
+   "sourcePage": 8,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-3|math-pure|en|0#83",
+   "lessonId": "g|sec-3|math-pure|en|0",
+   "format": "open",
+   "prompt": "Find the middle term in the expansion of (x^2 + 1/(2x))^10. If the value of this term = 28/27, find the value of x.",
+   "answer": "n = 10 is even, so the middle term is of order 10/2 + 1 = 6. T6 = 10C5 (x^2)^5 (1/(2x))^5 = 252 × x^10/(32x^5) = 63/8 x^5. Setting 63/8 x^5 = 28/27 gives x^5 = 32/243 = (2/3)^5, so x = 2/3. (Answer computed by us from the lesson's own method and examples; the book prints no answer key.)",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-3|math-pure|en|0#84",
+   "lessonId": "g|sec-3|math-pure|en|0",
+   "format": "open",
+   "prompt": "If the two middle terms of the expansion of (3x + 2y)^13 are equal, prove that x/y = 2/3.",
+   "answer": "n = 13 is odd, so the two middle terms are of orders (13+1)/2 = 7 and (13+3)/2 = 8. T7 = 13C6 (3x)^7 (2y)^6 and T8 = 13C7 (3x)^6 (2y)^7, and 13C6 = 13C7. Equality gives (3x)^7 (2y)^6 = (3x)^6 (2y)^7, so 3x = 2y, that is x/y = 2/3. (Answer computed by us from the lesson's own method and examples; the book prints no answer key.)",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "printed"
+  },
+  {
    "id": "g|sec-3|math-pure|en|1#1",
    "lessonId": "g|sec-3|math-pure|en|1",
    "format": "blank",
@@ -2189,7 +2259,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#18",
+   "id": "g|sec-3|math-pure|en|3#17",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "If y = 0 and x < 0 the principal amplitude equals ______",
@@ -2199,7 +2269,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#19",
+   "id": "g|sec-3|math-pure|en|3#18",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The modulus of z = 3 + 4i equals ______",
@@ -2209,7 +2279,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#20",
+   "id": "g|sec-3|math-pure|en|3#19",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The modulus of z = 5 + 12i equals ______",
@@ -2219,7 +2289,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#21",
+   "id": "g|sec-3|math-pure|en|3#20",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The modulus of z = 8 + 15i equals ______",
@@ -2229,7 +2299,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#22",
+   "id": "g|sec-3|math-pure|en|3#21",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The modulus of z = 7 + 24i equals ______",
@@ -2239,7 +2309,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#23",
+   "id": "g|sec-3|math-pure|en|3#22",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The modulus of z = 6 + 8i equals ______",
@@ -2249,7 +2319,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#25",
+   "id": "g|sec-3|math-pure|en|3#23",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The modulus of z = 4i equals ______",
@@ -2259,7 +2329,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#26",
+   "id": "g|sec-3|math-pure|en|3#24",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The amplitude of z = 1 + i equals ______",
@@ -2269,7 +2339,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#27",
+   "id": "g|sec-3|math-pure|en|3#25",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The amplitude of z = 1 + sqrt3 i equals ______",
@@ -2279,7 +2349,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#28",
+   "id": "g|sec-3|math-pure|en|3#26",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The amplitude of z = sqrt3 + i equals ______",
@@ -2289,7 +2359,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#29",
+   "id": "g|sec-3|math-pure|en|3#27",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The amplitude of z = -1 + i equals ______",
@@ -2299,7 +2369,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#32",
+   "id": "g|sec-3|math-pure|en|3#28",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The amplitude of z = 4 equals ______",
@@ -2309,7 +2379,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#33",
+   "id": "g|sec-3|math-pure|en|3#29",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The amplitude of z = -3 equals ______",
@@ -2319,7 +2389,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#34",
+   "id": "g|sec-3|math-pure|en|3#30",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The trigonometric form of z = 2 + 2i is ______",
@@ -2329,7 +2399,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#35",
+   "id": "g|sec-3|math-pure|en|3#31",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The trigonometric form of z = 4 is ______",
@@ -2339,7 +2409,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#36",
+   "id": "g|sec-3|math-pure|en|3#32",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The trigonometric form of z = 2i is ______",
@@ -2349,7 +2419,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#37",
+   "id": "g|sec-3|math-pure|en|3#33",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The trigonometric form of z = -3 is ______",
@@ -2359,7 +2429,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#38",
+   "id": "g|sec-3|math-pure|en|3#34",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The trigonometric form of z = 1 + sqrt3 i is ______",
@@ -2369,7 +2439,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#39",
+   "id": "g|sec-3|math-pure|en|3#35",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "mcq",
    "prompt": "The modulus of z = 4 + 3i equals:",
@@ -2385,7 +2455,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#40",
+   "id": "g|sec-3|math-pure|en|3#36",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "mcq",
    "prompt": "The amplitude of z = -1 - sqrt3 i equals:",
@@ -2401,7 +2471,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#41",
+   "id": "g|sec-3|math-pure|en|3#37",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "mcq",
    "prompt": "The complex number z = -2 + 2i lies in the:",
@@ -2417,7 +2487,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#42",
+   "id": "g|sec-3|math-pure|en|3#38",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "mcq",
    "prompt": "If |z| = 3 and |w| = 5 then |z w| equals:",
@@ -2433,7 +2503,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#43",
+   "id": "g|sec-3|math-pure|en|3#39",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "mcq",
    "prompt": "If the amplitude of z is pi/4 and of w is pi/3 then the amplitude of z w is:",
@@ -2449,7 +2519,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#44",
+   "id": "g|sec-3|math-pure|en|3#40",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "mcq",
    "prompt": "If the amplitude of z is pi/2 and of w is pi/3 then the amplitude of z / w is:",
@@ -2465,7 +2535,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#45",
+   "id": "g|sec-3|math-pure|en|3#41",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "mcq",
    "prompt": "The product 2(cos pi/6 + i sin pi/6) x 3(cos pi/3 + i sin pi/3) equals:",
@@ -2481,7 +2551,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#46",
+   "id": "g|sec-3|math-pure|en|3#42",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The principal amplitude of z = sqrt3 + 1 i equals ______",
@@ -2491,7 +2561,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#47",
+   "id": "g|sec-3|math-pure|en|3#43",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The principal amplitude of z = 1 + sqrt3 i equals ______",
@@ -2501,7 +2571,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#48",
+   "id": "g|sec-3|math-pure|en|3#44",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The principal amplitude of z = 1 + 1 i equals ______",
@@ -2511,7 +2581,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#49",
+   "id": "g|sec-3|math-pure|en|3#45",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The principal amplitude of z = -1 + sqrt3 i equals ______",
@@ -2521,7 +2591,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#50",
+   "id": "g|sec-3|math-pure|en|3#46",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The principal amplitude of z = -sqrt3 + 1 i equals ______",
@@ -2531,7 +2601,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#51",
+   "id": "g|sec-3|math-pure|en|3#47",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The principal amplitude of z = -1 + 1 i equals ______",
@@ -2541,7 +2611,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#58",
+   "id": "g|sec-3|math-pure|en|3#48",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The algebraic form of the complex number with modulus 4 and amplitude pi/6 is ______",
@@ -2551,7 +2621,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#59",
+   "id": "g|sec-3|math-pure|en|3#49",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The algebraic form of the complex number with modulus 2 and amplitude pi/4 is ______",
@@ -2561,7 +2631,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#60",
+   "id": "g|sec-3|math-pure|en|3#50",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The algebraic form of the complex number with modulus 6 and amplitude pi/3 is ______",
@@ -2571,7 +2641,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#61",
+   "id": "g|sec-3|math-pure|en|3#51",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The algebraic form of the complex number with modulus 2 and amplitude pi/2 is ______",
@@ -2581,7 +2651,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#62",
+   "id": "g|sec-3|math-pure|en|3#52",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The algebraic form of the complex number with modulus 3 and amplitude pi is ______",
@@ -2591,7 +2661,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#64",
+   "id": "g|sec-3|math-pure|en|3#53",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The algebraic form of the complex number with modulus 2 and amplitude 3pi/4 is ______",
@@ -2601,7 +2671,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#65",
+   "id": "g|sec-3|math-pure|en|3#54",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The algebraic form of the complex number with modulus 8 and amplitude pi/4 is ______",
@@ -2611,7 +2681,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#66",
+   "id": "g|sec-3|math-pure|en|3#55",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The product 2(cos pi/6 + i sin pi/6) x 3(cos pi/3 + i sin pi/3) equals ______",
@@ -2621,7 +2691,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#67",
+   "id": "g|sec-3|math-pure|en|3#56",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The product 4(cos pi/4 + i sin pi/4) x 2(cos pi/4 + i sin pi/4) equals ______",
@@ -2631,7 +2701,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#68",
+   "id": "g|sec-3|math-pure|en|3#57",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The product 3(cos pi/2 + i sin pi/2) x 2(cos pi/3 + i sin pi/3) equals ______",
@@ -2641,7 +2711,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#69",
+   "id": "g|sec-3|math-pure|en|3#58",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The product 5(cos pi/6 + i sin pi/6) x 2(cos -pi/6 + i sin -pi/6) equals ______",
@@ -2651,7 +2721,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#70",
+   "id": "g|sec-3|math-pure|en|3#59",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The quotient 6(cos pi/2 + i sin pi/2) / 2(cos pi/4 + i sin pi/4) equals ______",
@@ -2661,7 +2731,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#71",
+   "id": "g|sec-3|math-pure|en|3#60",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The quotient 8(cos pi/3 + i sin pi/3) / 4(cos pi/6 + i sin pi/6) equals ______",
@@ -2671,7 +2741,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#72",
+   "id": "g|sec-3|math-pure|en|3#61",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
    "prompt": "The quotient 12(cos pi/2 + i sin pi/2) / 3(cos -pi/4 + i sin -pi/4) equals ______",
@@ -2681,7 +2751,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#73",
+   "id": "g|sec-3|math-pure|en|3#62",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "open",
    "prompt": "Link: the trigonometric form will be used in the next lesson on De Moivre theorem, so which form makes raising a complex number to a power easy?",
@@ -2691,7 +2761,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#74",
+   "id": "g|sec-3|math-pure|en|3#63",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "open",
    "prompt": "Link: the modulus you computed here is the length of the vector representing the number, the same idea as the length of a vector you will meet in Unit Three.",
@@ -2821,7 +2891,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#14",
+   "id": "g|sec-3|math-pure|en|4#13",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (1 + i)^4 equals ______",
@@ -2831,7 +2901,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#16",
+   "id": "g|sec-3|math-pure|en|4#14",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The modulus of (2 + 2i)^6 equals ______",
@@ -2841,7 +2911,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#17",
+   "id": "g|sec-3|math-pure|en|4#15",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The modulus of (1 + i)^10 equals ______",
@@ -2851,7 +2921,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#18",
+   "id": "g|sec-3|math-pure|en|4#16",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The amplitude of (1 + i)^4 equals ______",
@@ -2861,7 +2931,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#19",
+   "id": "g|sec-3|math-pure|en|4#17",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (1 + i)^3 in algebraic form equals ______",
@@ -2871,7 +2941,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#20",
+   "id": "g|sec-3|math-pure|en|4#18",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (1 + i)^5 in algebraic form equals ______",
@@ -2881,7 +2951,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#21",
+   "id": "g|sec-3|math-pure|en|4#19",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (1 + i)^6 in algebraic form equals ______",
@@ -2891,7 +2961,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#22",
+   "id": "g|sec-3|math-pure|en|4#20",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (1 + i)^7 in algebraic form equals ______",
@@ -2901,7 +2971,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#23",
+   "id": "g|sec-3|math-pure|en|4#21",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (1 + i)^8 in algebraic form equals ______",
@@ -2911,7 +2981,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#24",
+   "id": "g|sec-3|math-pure|en|4#22",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (1 + i)^9 in algebraic form equals ______",
@@ -2921,7 +2991,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#25",
+   "id": "g|sec-3|math-pure|en|4#23",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (1 + i)^10 in algebraic form equals ______",
@@ -2931,7 +3001,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#26",
+   "id": "g|sec-3|math-pure|en|4#24",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (1 + i)^11 in algebraic form equals ______",
@@ -2941,7 +3011,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#27",
+   "id": "g|sec-3|math-pure|en|4#25",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (1 + i)^12 in algebraic form equals ______",
@@ -2951,7 +3021,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#35",
+   "id": "g|sec-3|math-pure|en|4#26",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (2 + i)^2 in algebraic form equals ______",
@@ -2961,7 +3031,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#36",
+   "id": "g|sec-3|math-pure|en|4#27",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (2 + i)^3 in algebraic form equals ______",
@@ -2971,7 +3041,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#37",
+   "id": "g|sec-3|math-pure|en|4#28",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (2 + i)^4 in algebraic form equals ______",
@@ -2981,7 +3051,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#38",
+   "id": "g|sec-3|math-pure|en|4#29",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (1 + i)^2 in algebraic form equals ______",
@@ -2991,7 +3061,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#39",
+   "id": "g|sec-3|math-pure|en|4#30",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (3 + i)^2 in algebraic form equals ______",
@@ -3001,7 +3071,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#40",
+   "id": "g|sec-3|math-pure|en|4#31",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The modulus of (3 + 4i)^2 equals ______",
@@ -3011,7 +3081,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#41",
+   "id": "g|sec-3|math-pure|en|4#32",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The modulus of (3 + 4i)^3 equals ______",
@@ -3021,7 +3091,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#42",
+   "id": "g|sec-3|math-pure|en|4#33",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The modulus of (5 + 12i)^2 equals ______",
@@ -3031,7 +3101,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#43",
+   "id": "g|sec-3|math-pure|en|4#34",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The modulus of (1 + 1i)^8 equals ______",
@@ -3041,7 +3111,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#44",
+   "id": "g|sec-3|math-pure|en|4#35",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The modulus of (2 + 2i)^4 equals ______",
@@ -3051,7 +3121,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#45",
+   "id": "g|sec-3|math-pure|en|4#36",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The modulus of (1 + 2i)^2 equals ______",
@@ -3061,7 +3131,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#46",
+   "id": "g|sec-3|math-pure|en|4#37",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The modulus of (2 + 3i)^2 equals ______",
@@ -3071,7 +3141,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#47",
+   "id": "g|sec-3|math-pure|en|4#38",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (cos theta + i sin theta)^3 equals ______",
@@ -3081,7 +3151,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#48",
+   "id": "g|sec-3|math-pure|en|4#39",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (cos theta + i sin theta)^4 equals ______",
@@ -3091,7 +3161,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#49",
+   "id": "g|sec-3|math-pure|en|4#40",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (cos theta + i sin theta)^5 equals ______",
@@ -3101,7 +3171,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#50",
+   "id": "g|sec-3|math-pure|en|4#41",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (cos theta + i sin theta)^6 equals ______",
@@ -3111,7 +3181,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#51",
+   "id": "g|sec-3|math-pure|en|4#42",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (cos theta + i sin theta)^7 equals ______",
@@ -3121,7 +3191,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#52",
+   "id": "g|sec-3|math-pure|en|4#43",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (cos theta + i sin theta)^8 equals ______",
@@ -3131,7 +3201,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#53",
+   "id": "g|sec-3|math-pure|en|4#44",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (cos theta + i sin theta)^9 equals ______",
@@ -3141,7 +3211,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#54",
+   "id": "g|sec-3|math-pure|en|4#45",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (cos theta + i sin theta)^10 equals ______",
@@ -3151,7 +3221,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#55",
+   "id": "g|sec-3|math-pure|en|4#46",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "blank",
    "prompt": "The value of (cos theta + i sin theta)^12 equals ______",
@@ -3161,7 +3231,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#56",
+   "id": "g|sec-3|math-pure|en|4#47",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "mcq",
    "prompt": "The value of (1 + i)^4 equals:",
@@ -3177,7 +3247,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#57",
+   "id": "g|sec-3|math-pure|en|4#48",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "mcq",
    "prompt": "The modulus of (3 + 4i)^2 equals:",
@@ -3193,7 +3263,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#58",
+   "id": "g|sec-3|math-pure|en|4#49",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "mcq",
    "prompt": "If |z| = 2 and its amplitude is pi/6 then the modulus of z^6 is:",
@@ -3209,7 +3279,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#59",
+   "id": "g|sec-3|math-pure|en|4#50",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "mcq",
    "prompt": "If |z| = 2 and its amplitude is pi/6 then the amplitude of z^6 is:",
@@ -3225,7 +3295,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#60",
+   "id": "g|sec-3|math-pure|en|4#51",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "mcq",
    "prompt": "De Moivre theorem is used to:",
@@ -3241,7 +3311,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#61",
+   "id": "g|sec-3|math-pure|en|4#52",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "mcq",
    "prompt": "From De Moivre theorem, cos 2 theta equals:",
@@ -3257,7 +3327,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#62",
+   "id": "g|sec-3|math-pure|en|4#53",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "mcq",
    "prompt": "From De Moivre theorem, sin 2 theta equals:",
@@ -3273,7 +3343,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#63",
+   "id": "g|sec-3|math-pure|en|4#54",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "open",
    "prompt": "Link: De Moivre theorem depends on the trigonometric form from the previous lesson, so which form must the number be written in first?",
@@ -3283,7 +3353,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|4#64",
+   "id": "g|sec-3|math-pure|en|4#55",
    "lessonId": "g|sec-3|math-pure|en|4",
    "format": "open",
    "prompt": "Link: in the binomial theorem you expanded (1 + i)^n by hand; which method is faster for large n?",
@@ -3563,7 +3633,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#29",
+   "id": "g|sec-3|math-pure|en|5#28",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of omega^7 equals ______",
@@ -3573,7 +3643,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#30",
+   "id": "g|sec-3|math-pure|en|5#29",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of omega^8 equals ______",
@@ -3583,7 +3653,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#31",
+   "id": "g|sec-3|math-pure|en|5#30",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of omega^9 equals ______",
@@ -3593,7 +3663,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#32",
+   "id": "g|sec-3|math-pure|en|5#31",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of omega^10 equals ______",
@@ -3603,7 +3673,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#33",
+   "id": "g|sec-3|math-pure|en|5#32",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of omega^11 equals ______",
@@ -3613,7 +3683,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#34",
+   "id": "g|sec-3|math-pure|en|5#33",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of omega^12 equals ______",
@@ -3623,7 +3693,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#35",
+   "id": "g|sec-3|math-pure|en|5#34",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of omega^13 equals ______",
@@ -3633,7 +3703,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#36",
+   "id": "g|sec-3|math-pure|en|5#35",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of omega^14 equals ______",
@@ -3643,7 +3713,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#37",
+   "id": "g|sec-3|math-pure|en|5#36",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of omega^15 equals ______",
@@ -3653,7 +3723,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#38",
+   "id": "g|sec-3|math-pure|en|5#37",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of omega^16 equals ______",
@@ -3663,7 +3733,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#39",
+   "id": "g|sec-3|math-pure|en|5#38",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of omega^17 equals ______",
@@ -3673,7 +3743,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#40",
+   "id": "g|sec-3|math-pure|en|5#39",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of omega^18 equals ______",
@@ -3683,7 +3753,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#41",
+   "id": "g|sec-3|math-pure|en|5#40",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of omega^19 equals ______",
@@ -3693,7 +3763,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#42",
+   "id": "g|sec-3|math-pure|en|5#41",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of omega^20 equals ______",
@@ -3703,7 +3773,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#43",
+   "id": "g|sec-3|math-pure|en|5#42",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of 1 + omega^4 + omega^8 equals ______",
@@ -3713,7 +3783,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#44",
+   "id": "g|sec-3|math-pure|en|5#43",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of 1 + omega^5 + omega^10 equals ______",
@@ -3723,7 +3793,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#45",
+   "id": "g|sec-3|math-pure|en|5#44",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of 1 + omega^6 + omega^12 equals ______",
@@ -3733,7 +3803,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#46",
+   "id": "g|sec-3|math-pure|en|5#45",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of 1 + omega^7 + omega^14 equals ______",
@@ -3743,7 +3813,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#47",
+   "id": "g|sec-3|math-pure|en|5#46",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of 1 + omega^8 + omega^16 equals ______",
@@ -3753,7 +3823,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#48",
+   "id": "g|sec-3|math-pure|en|5#47",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of 1 + omega^9 + omega^18 equals ______",
@@ -3763,7 +3833,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#49",
+   "id": "g|sec-3|math-pure|en|5#48",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of 1 + omega^10 + omega^20 equals ______",
@@ -3773,7 +3843,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#50",
+   "id": "g|sec-3|math-pure|en|5#49",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of 1 + omega^11 + omega^22 equals ______",
@@ -3783,7 +3853,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#51",
+   "id": "g|sec-3|math-pure|en|5#50",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of 1 + omega^12 + omega^24 equals ______",
@@ -3793,7 +3863,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#52",
+   "id": "g|sec-3|math-pure|en|5#51",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of omega^1 + omega^2 equals ______",
@@ -3803,7 +3873,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#53",
+   "id": "g|sec-3|math-pure|en|5#52",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of omega^2 + omega^3 equals ______",
@@ -3813,7 +3883,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#54",
+   "id": "g|sec-3|math-pure|en|5#53",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of omega^4 + omega^5 equals ______",
@@ -3823,7 +3893,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#55",
+   "id": "g|sec-3|math-pure|en|5#54",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of omega^5 + omega^6 equals ______",
@@ -3833,7 +3903,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#56",
+   "id": "g|sec-3|math-pure|en|5#55",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of omega^8 + omega^9 equals ______",
@@ -3843,7 +3913,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#57",
+   "id": "g|sec-3|math-pure|en|5#56",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "mcq",
    "prompt": "The cubic roots of unity lie on a circle of radius:",
@@ -3859,7 +3929,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#58",
+   "id": "g|sec-3|math-pure|en|5#57",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "mcq",
    "prompt": "The value of 1 + omega + omega^2 equals:",
@@ -3875,7 +3945,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#59",
+   "id": "g|sec-3|math-pure|en|5#58",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "mcq",
    "prompt": "The value of omega^2 x omega^4 equals:",
@@ -3891,7 +3961,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#60",
+   "id": "g|sec-3|math-pure|en|5#59",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "mcq",
    "prompt": "The number of cubic roots of any non-zero complex number is:",
@@ -3907,7 +3977,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#61",
+   "id": "g|sec-3|math-pure|en|5#60",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "mcq",
    "prompt": "The cubic roots of 8 are:",
@@ -3923,7 +3993,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#62",
+   "id": "g|sec-3|math-pure|en|5#61",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "mcq",
    "prompt": "The value of (1 + omega)^2 equals:",
@@ -3939,7 +4009,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#63",
+   "id": "g|sec-3|math-pure|en|5#62",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "open",
    "prompt": "Link: the cubic roots of unity depend on De Moivre theorem from the previous lesson, so what is the first step to find the roots of a complex number?",
@@ -3949,7 +4019,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#64",
+   "id": "g|sec-3|math-pure|en|5#63",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "open",
    "prompt": "Link: in Unit Two you learned that every non-zero complex number has two square roots; how many cubic roots does it have?",
@@ -3959,7 +4029,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#65",
+   "id": "g|sec-3|math-pure|en|5#64",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "open",
    "prompt": "Prove that 1 + omega + omega^2 = 0 where omega is a non-real cubic root of unity.",
@@ -3969,7 +4039,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#66",
+   "id": "g|sec-3|math-pure|en|5#65",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "open",
    "prompt": "Find the cubic roots of 8 in algebraic form.",
@@ -4899,7 +4969,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|7#40",
+   "id": "g|sec-3|math-pure|en|7#39",
    "lessonId": "g|sec-3|math-pure|en|7",
    "format": "blank",
    "prompt": "If a = (3, 0, 1) and b = (2, 5, 0) then a + b = ______",
@@ -4909,7 +4979,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|7#41",
+   "id": "g|sec-3|math-pure|en|7#40",
    "lessonId": "g|sec-3|math-pure|en|7",
    "format": "blank",
    "prompt": "If a = (3, 0, 1) and b = (2, 5, 0) then a - b = ______",
@@ -4919,7 +4989,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|7#42",
+   "id": "g|sec-3|math-pure|en|7#41",
    "lessonId": "g|sec-3|math-pure|en|7",
    "format": "blank",
    "prompt": "If a = (-1, 2, 1) and b = (1, 1, 1) then a + b = ______",
@@ -4929,7 +4999,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|7#43",
+   "id": "g|sec-3|math-pure|en|7#42",
    "lessonId": "g|sec-3|math-pure|en|7",
    "format": "blank",
    "prompt": "If a = (-1, 2, 1) and b = (1, 1, 1) then a - b = ______",
@@ -4939,7 +5009,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|7#44",
+   "id": "g|sec-3|math-pure|en|7#43",
    "lessonId": "g|sec-3|math-pure|en|7",
    "format": "blank",
    "prompt": "If a = (1, 2, 3) then 3 a = ______",
@@ -4949,7 +5019,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|7#45",
+   "id": "g|sec-3|math-pure|en|7#44",
    "lessonId": "g|sec-3|math-pure|en|7",
    "format": "blank",
    "prompt": "If a = (2, -1, 4) then 2 a = ______",
@@ -4959,7 +5029,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|7#46",
+   "id": "g|sec-3|math-pure|en|7#45",
    "lessonId": "g|sec-3|math-pure|en|7",
    "format": "blank",
    "prompt": "If a = (1, 0, -2) then 5 a = ______",
@@ -4969,7 +5039,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|7#47",
+   "id": "g|sec-3|math-pure|en|7#46",
    "lessonId": "g|sec-3|math-pure|en|7",
    "format": "blank",
    "prompt": "If a = (3, 1, 1) then -2 a = ______",
@@ -4979,7 +5049,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|7#48",
+   "id": "g|sec-3|math-pure|en|7#47",
    "lessonId": "g|sec-3|math-pure|en|7",
    "format": "blank",
    "prompt": "If the point C divides AB in the ratio 1 : 1 where A = (0, 0, 0) and B = (4, 8, 12), then C = ______",
@@ -4989,7 +5059,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|7#49",
+   "id": "g|sec-3|math-pure|en|7#48",
    "lessonId": "g|sec-3|math-pure|en|7",
    "format": "blank",
    "prompt": "If the point C divides AB in the ratio 1 : 1 where A = (1, 1, 1) and B = (7, 5, 3), then C = ______",
@@ -4999,7 +5069,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|7#50",
+   "id": "g|sec-3|math-pure|en|7#49",
    "lessonId": "g|sec-3|math-pure|en|7",
    "format": "blank",
    "prompt": "If the point C divides AB in the ratio 1 : 2 where A = (0, 0, 0) and B = (3, 0, 6), then C = ______",
@@ -5009,7 +5079,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|7#51",
+   "id": "g|sec-3|math-pure|en|7#50",
    "lessonId": "g|sec-3|math-pure|en|7",
    "format": "blank",
    "prompt": "If the point C divides AB in the ratio 3 : 1 where A = (2, 2, 2) and B = (8, 8, 8), then C = ______",
@@ -5019,7 +5089,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|7#52",
+   "id": "g|sec-3|math-pure|en|7#51",
    "lessonId": "g|sec-3|math-pure|en|7",
    "format": "mcq",
    "prompt": "The vectors (1, 2, 3) and (2, 4, 6) are:",
@@ -5035,7 +5105,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|7#53",
+   "id": "g|sec-3|math-pure|en|7#52",
    "lessonId": "g|sec-3|math-pure|en|7",
    "format": "mcq",
    "prompt": "The vectors (1, 0, 0) and (0, 1, 0) are:",
@@ -5051,7 +5121,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|7#54",
+   "id": "g|sec-3|math-pure|en|7#53",
    "lessonId": "g|sec-3|math-pure|en|7",
    "format": "mcq",
    "prompt": "The magnitude of the vector (1, 2, 2) equals:",
@@ -5067,7 +5137,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|7#55",
+   "id": "g|sec-3|math-pure|en|7#54",
    "lessonId": "g|sec-3|math-pure|en|7",
    "format": "mcq",
    "prompt": "The unit vector in the direction of (1, 2, 2) is:",
@@ -5083,7 +5153,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|7#56",
+   "id": "g|sec-3|math-pure|en|7#55",
    "lessonId": "g|sec-3|math-pure|en|7",
    "format": "mcq",
    "prompt": "The points (1, 2, 3), (2, 4, 6) and (3, 6, 9) are:",
@@ -5099,7 +5169,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|7#57",
+   "id": "g|sec-3|math-pure|en|7#56",
    "lessonId": "g|sec-3|math-pure|en|7",
    "format": "mcq",
    "prompt": "If a + b = 0 then:",
@@ -5115,7 +5185,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|7#58",
+   "id": "g|sec-3|math-pure|en|7#57",
    "lessonId": "g|sec-3|math-pure|en|7",
    "format": "open",
    "prompt": "Link: the magnitude of a vector extends the distance formula from the previous lesson; what is the relation?",
@@ -5125,7 +5195,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|7#59",
+   "id": "g|sec-3|math-pure|en|7#58",
    "lessonId": "g|sec-3|math-pure|en|7",
    "format": "open",
    "prompt": "Link: the dot product in the next lesson needs the magnitudes you compute here, so which quantity is needed to find the angle between two vectors?",
@@ -5135,7 +5205,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|7#60",
+   "id": "g|sec-3|math-pure|en|7#59",
    "lessonId": "g|sec-3|math-pure|en|7",
    "format": "open",
    "prompt": "Explain when two vectors are parallel and when they are equal.",
@@ -7521,7 +7591,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#8",
+   "id": "g|sec-3|math-pure|en|12#7",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If y^2 = 4x then dy/dx equals ______",
@@ -7531,7 +7601,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#9",
+   "id": "g|sec-3|math-pure|en|12#8",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x = t^2 and y = t^3 then dy/dx equals ______",
@@ -7541,7 +7611,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#10",
+   "id": "g|sec-3|math-pure|en|12#9",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x = t^2 and y = t^3 then dy/dx at t = 2 equals ______",
@@ -7551,7 +7621,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#11",
+   "id": "g|sec-3|math-pure|en|12#10",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x = 2t and y = t^2 then dy/dx equals ______",
@@ -7561,7 +7631,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#12",
+   "id": "g|sec-3|math-pure|en|12#11",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x = sin t and y = cos t then dy/dx equals ______",
@@ -7571,7 +7641,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#13",
+   "id": "g|sec-3|math-pure|en|12#12",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x = 2 cos t and y = 2 sin t then dy/dx equals ______",
@@ -7581,7 +7651,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#14",
+   "id": "g|sec-3|math-pure|en|12#13",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "The derivative of y^2 with respect to x equals ______",
@@ -7591,7 +7661,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#15",
+   "id": "g|sec-3|math-pure|en|12#14",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "Differentiating x^3 + y^3 = 9 gives ______",
@@ -7601,7 +7671,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#16",
+   "id": "g|sec-3|math-pure|en|12#15",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x^2 + y^2 = 9 then dy/dx at (0, 3) equals ______",
@@ -7611,7 +7681,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#17",
+   "id": "g|sec-3|math-pure|en|12#16",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x = t^2 + 1 and y = t^3 then dy/dx equals ______",
@@ -7621,7 +7691,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#18",
+   "id": "g|sec-3|math-pure|en|12#17",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "To write the equation of a tangent we need the point of contact and the ______ of the tangent",
@@ -7631,7 +7701,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#19",
+   "id": "g|sec-3|math-pure|en|12#18",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x = 3t and y = t^2 then dy/dx at t = 3 equals ______",
@@ -7641,7 +7711,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#20",
+   "id": "g|sec-3|math-pure|en|12#19",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x^2 + y^2 = 9 then dy/dx equals ______",
@@ -7651,7 +7721,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#21",
+   "id": "g|sec-3|math-pure|en|12#20",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x^2 + y^2 = 16 then dy/dx equals ______",
@@ -7661,7 +7731,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#22",
+   "id": "g|sec-3|math-pure|en|12#21",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x^2 + y^2 = 100 then dy/dx equals ______",
@@ -7671,7 +7741,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#23",
+   "id": "g|sec-3|math-pure|en|12#22",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x^2 + y^2 = 49 then dy/dx equals ______",
@@ -7681,7 +7751,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#24",
+   "id": "g|sec-3|math-pure|en|12#23",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x^2 + y^2 = 25 then the slope of the tangent at (4, 3) equals ______",
@@ -7691,7 +7761,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#25",
+   "id": "g|sec-3|math-pure|en|12#24",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x^2 + y^2 = 100 then the slope of the tangent at (6, 8) equals ______",
@@ -7701,7 +7771,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#26",
+   "id": "g|sec-3|math-pure|en|12#25",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x^2 + y^2 = 169 then the slope of the tangent at (5, 12) equals ______",
@@ -7711,7 +7781,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#27",
+   "id": "g|sec-3|math-pure|en|12#26",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x^2 + y^2 = 100 then the slope of the tangent at (8, 6) equals ______",
@@ -7721,7 +7791,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#28",
+   "id": "g|sec-3|math-pure|en|12#27",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x = t^1 and y = t^2 then dy/dx equals ______",
@@ -7731,7 +7801,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#29",
+   "id": "g|sec-3|math-pure|en|12#28",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x = t^3 and y = t^2 then dy/dx equals ______",
@@ -7741,7 +7811,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#30",
+   "id": "g|sec-3|math-pure|en|12#29",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x = t^4 and y = t^5 then dy/dx equals ______",
@@ -7751,7 +7821,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#31",
+   "id": "g|sec-3|math-pure|en|12#30",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x = t^2 and y = t^5 then dy/dx equals ______",
@@ -7761,7 +7831,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#32",
+   "id": "g|sec-3|math-pure|en|12#31",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x = 1t and y = t^1 then dy/dx equals ______",
@@ -7771,7 +7841,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#33",
+   "id": "g|sec-3|math-pure|en|12#32",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x = 2t and y = t^1 then dy/dx equals ______",
@@ -7781,7 +7851,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#34",
+   "id": "g|sec-3|math-pure|en|12#33",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x = 1t and y = t^2 then dy/dx equals ______",
@@ -7791,7 +7861,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#35",
+   "id": "g|sec-3|math-pure|en|12#34",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x = 3t and y = t^2 then dy/dx equals ______",
@@ -7801,7 +7871,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#36",
+   "id": "g|sec-3|math-pure|en|12#35",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x = t^2 + 2 and y = t^3 + 3 then dy/dx equals ______",
@@ -7811,7 +7881,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#37",
+   "id": "g|sec-3|math-pure|en|12#36",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x = t^2 + 1 and y = t^3 + 4 then dy/dx equals ______",
@@ -7821,7 +7891,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#38",
+   "id": "g|sec-3|math-pure|en|12#37",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x = t^2 + 5 and y = t^3 + 1 then dy/dx equals ______",
@@ -7831,7 +7901,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#39",
+   "id": "g|sec-3|math-pure|en|12#38",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "mcq",
    "prompt": "dy/dx for the parametric curve x = t^2, y = t^4 equals:",
@@ -7847,7 +7917,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#40",
+   "id": "g|sec-3|math-pure|en|12#39",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "mcq",
    "prompt": "The slope of the tangent to x^2+y^2=25 at (4, 3) equals:",
@@ -7863,7 +7933,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#41",
+   "id": "g|sec-3|math-pure|en|12#40",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "mcq",
    "prompt": "In implicit differentiation, differentiating y^3 with respect to x gives:",
@@ -7879,7 +7949,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#42",
+   "id": "g|sec-3|math-pure|en|12#41",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "mcq",
    "prompt": "dy/dx if x = 2t, y = t^2 + 1 equals:",
@@ -7895,7 +7965,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#43",
+   "id": "g|sec-3|math-pure|en|12#42",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "open",
    "prompt": "Link: implicit differentiation uses the chain rule from the previous lesson; where does the rule appear when differentiating y^2?",
@@ -7905,7 +7975,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#44",
+   "id": "g|sec-3|math-pure|en|12#43",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "open",
    "prompt": "Link: the slope of the tangent you compute here is used to write the equation of a straight line, so what is that equation?",
@@ -7915,7 +7985,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#45",
+   "id": "g|sec-3|math-pure|en|12#44",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "open",
    "prompt": "Find dy/dx if x^2 + y^2 - 6x = 0.",
@@ -8455,7 +8525,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#6",
+   "id": "g|sec-3|math-pure|en|14#5",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of ln(x^2) equals ______",
@@ -8465,7 +8535,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#7",
+   "id": "g|sec-3|math-pure|en|14#6",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of x ln x equals ______",
@@ -8475,7 +8545,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#8",
+   "id": "g|sec-3|math-pure|en|14#7",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of e^(x^2) equals ______",
@@ -8485,7 +8555,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#9",
+   "id": "g|sec-3|math-pure|en|14#8",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of 2^x equals ______",
@@ -8495,7 +8565,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#10",
+   "id": "g|sec-3|math-pure|en|14#9",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of ln(sin x) equals ______",
@@ -8505,7 +8575,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#11",
+   "id": "g|sec-3|math-pure|en|14#10",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of e^(sin x) equals ______",
@@ -8515,7 +8585,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#12",
+   "id": "g|sec-3|math-pure|en|14#11",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of ln(x + 1) equals ______",
@@ -8525,7 +8595,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#13",
+   "id": "g|sec-3|math-pure|en|14#12",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of (ln x)^2 equals ______",
@@ -8535,7 +8605,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#14",
+   "id": "g|sec-3|math-pure|en|14#13",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of ln(2x - 1) equals ______",
@@ -8545,7 +8615,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#15",
+   "id": "g|sec-3|math-pure|en|14#14",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of x^2 e^x equals ______",
@@ -8555,7 +8625,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#16",
+   "id": "g|sec-3|math-pure|en|14#15",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of e^x / x equals ______",
@@ -8565,7 +8635,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#17",
+   "id": "g|sec-3|math-pure|en|14#16",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The limit of (e^x - 1)/x as x tends to zero equals ______",
@@ -8575,7 +8645,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#18",
+   "id": "g|sec-3|math-pure|en|14#17",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The limit of ln(1 + x)/x as x tends to zero equals ______",
@@ -8585,7 +8655,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#19",
+   "id": "g|sec-3|math-pure|en|14#18",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of ln(x^2 + 1) equals ______",
@@ -8595,7 +8665,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#20",
+   "id": "g|sec-3|math-pure|en|14#19",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of e^(2x + 3) equals ______",
@@ -8605,7 +8675,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#21",
+   "id": "g|sec-3|math-pure|en|14#20",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of e^(2x) equals ______",
@@ -8615,7 +8685,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#22",
+   "id": "g|sec-3|math-pure|en|14#21",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of e^(4x) equals ______",
@@ -8625,7 +8695,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#23",
+   "id": "g|sec-3|math-pure|en|14#22",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of e^(5x) equals ______",
@@ -8635,7 +8705,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#24",
+   "id": "g|sec-3|math-pure|en|14#23",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of e^(6x) equals ______",
@@ -8645,7 +8715,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#25",
+   "id": "g|sec-3|math-pure|en|14#24",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of e^(7x) equals ______",
@@ -8655,7 +8725,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#26",
+   "id": "g|sec-3|math-pure|en|14#25",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of e^(8x) equals ______",
@@ -8665,7 +8735,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#27",
+   "id": "g|sec-3|math-pure|en|14#26",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of e^(9x) equals ______",
@@ -8675,7 +8745,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#28",
+   "id": "g|sec-3|math-pure|en|14#27",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of e^(10x) equals ______",
@@ -8685,7 +8755,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#30",
+   "id": "g|sec-3|math-pure|en|14#28",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of ln(4x + 1) equals ______",
@@ -8695,7 +8765,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#31",
+   "id": "g|sec-3|math-pure|en|14#29",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of ln(5x + 1) equals ______",
@@ -8705,7 +8775,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#32",
+   "id": "g|sec-3|math-pure|en|14#30",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of ln(6x + 1) equals ______",
@@ -8715,7 +8785,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#33",
+   "id": "g|sec-3|math-pure|en|14#31",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of ln(8x + 1) equals ______",
@@ -8725,7 +8795,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#34",
+   "id": "g|sec-3|math-pure|en|14#32",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of ln(10x + 1) equals ______",
@@ -8735,7 +8805,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#35",
+   "id": "g|sec-3|math-pure|en|14#33",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of 2^(3x) equals ______",
@@ -8745,7 +8815,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#36",
+   "id": "g|sec-3|math-pure|en|14#34",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of 3^(2x) equals ______",
@@ -8755,7 +8825,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#37",
+   "id": "g|sec-3|math-pure|en|14#35",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of 5^(2x) equals ______",
@@ -8765,7 +8835,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#38",
+   "id": "g|sec-3|math-pure|en|14#36",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of 2^(5x) equals ______",
@@ -8775,7 +8845,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#39",
+   "id": "g|sec-3|math-pure|en|14#37",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of 4^(3x) equals ______",
@@ -8785,7 +8855,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#40",
+   "id": "g|sec-3|math-pure|en|14#38",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of 10^(2x) equals ______",
@@ -8795,7 +8865,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#41",
+   "id": "g|sec-3|math-pure|en|14#39",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of ln(x^3) equals ______",
@@ -8805,7 +8875,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#42",
+   "id": "g|sec-3|math-pure|en|14#40",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of ln(x^4) equals ______",
@@ -8815,7 +8885,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#43",
+   "id": "g|sec-3|math-pure|en|14#41",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of ln(x^5) equals ______",
@@ -8825,7 +8895,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#44",
+   "id": "g|sec-3|math-pure|en|14#42",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of ln(x^6) equals ______",
@@ -8835,7 +8905,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#45",
+   "id": "g|sec-3|math-pure|en|14#43",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of ln(x^7) equals ______",
@@ -8845,7 +8915,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#46",
+   "id": "g|sec-3|math-pure|en|14#44",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of 2 e^(x^2) equals ______",
@@ -8855,7 +8925,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#47",
+   "id": "g|sec-3|math-pure|en|14#45",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of 3 e^(x^2) equals ______",
@@ -8865,7 +8935,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#48",
+   "id": "g|sec-3|math-pure|en|14#46",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of 2 e^(x^3) equals ______",
@@ -8875,7 +8945,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#49",
+   "id": "g|sec-3|math-pure|en|14#47",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of 4 e^(x^2) equals ______",
@@ -8885,7 +8955,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#50",
+   "id": "g|sec-3|math-pure|en|14#48",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of 5 e^(x^2) equals ______",
@@ -8895,7 +8965,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#51",
+   "id": "g|sec-3|math-pure|en|14#49",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "blank",
    "prompt": "The derivative of 3 e^(x^3) equals ______",
@@ -8905,7 +8975,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#52",
+   "id": "g|sec-3|math-pure|en|14#50",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "mcq",
    "prompt": "The derivative of e^(4x) equals:",
@@ -8921,7 +8991,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#53",
+   "id": "g|sec-3|math-pure|en|14#51",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "mcq",
    "prompt": "The derivative of ln(5x) equals:",
@@ -8937,7 +9007,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#54",
+   "id": "g|sec-3|math-pure|en|14#52",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "mcq",
    "prompt": "The derivative of 2^x equals:",
@@ -8953,7 +9023,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#55",
+   "id": "g|sec-3|math-pure|en|14#53",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "mcq",
    "prompt": "The derivative of x e^x equals:",
@@ -8969,7 +9039,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#56",
+   "id": "g|sec-3|math-pure|en|14#54",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "mcq",
    "prompt": "The derivative of ln(x)/x equals:",
@@ -8985,7 +9055,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#57",
+   "id": "g|sec-3|math-pure|en|14#55",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "open",
    "prompt": "Link: the chain rule you studied earlier is the base of differentiating composite exponential functions, so what is the derivative of e^(3x+1)?",
@@ -8995,7 +9065,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#58",
+   "id": "g|sec-3|math-pure|en|14#56",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "open",
    "prompt": "Link: the natural logarithm is the inverse of the exponential function, so what is the inverse of e^x?",
@@ -9005,7 +9075,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|14#59",
+   "id": "g|sec-3|math-pure|en|14#57",
    "lessonId": "g|sec-3|math-pure|en|14",
    "format": "open",
    "prompt": "Find the derivative of y = ln(x^2 + 3x).",
@@ -10405,7 +10475,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|17#38",
+   "id": "g|sec-3|math-pure|en|17#37",
    "lessonId": "g|sec-3|math-pure|en|17",
    "format": "mcq",
    "prompt": "The minimum value of y = x^2 - 6x + 5 equals:",
@@ -10421,7 +10491,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|17#39",
+   "id": "g|sec-3|math-pure|en|17#38",
    "lessonId": "g|sec-3|math-pure|en|17",
    "format": "mcq",
    "prompt": "The function y = x^3 - 3x has:",
@@ -10437,7 +10507,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|17#40",
+   "id": "g|sec-3|math-pure|en|17#39",
    "lessonId": "g|sec-3|math-pure|en|17",
    "format": "mcq",
    "prompt": "If the second derivative at a critical point is positive then the function has there:",
@@ -10453,7 +10523,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|17#41",
+   "id": "g|sec-3|math-pure|en|17#40",
    "lessonId": "g|sec-3|math-pure|en|17",
    "format": "mcq",
    "prompt": "The maximum value of y = -x^2 + 6x equals:",
@@ -10469,7 +10539,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|17#42",
+   "id": "g|sec-3|math-pure|en|17#41",
    "lessonId": "g|sec-3|math-pure|en|17",
    "format": "mcq",
    "prompt": "A critical point at which the second derivative vanishes needs:",
@@ -10485,7 +10555,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|17#43",
+   "id": "g|sec-3|math-pure|en|17#42",
    "lessonId": "g|sec-3|math-pure|en|17",
    "format": "open",
    "prompt": "Link: maxima and minima depend on the study of increase and decrease from the previous lesson; what determines the type of a critical point?",
@@ -10495,7 +10565,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|17#44",
+   "id": "g|sec-3|math-pure|en|17#43",
    "lessonId": "g|sec-3|math-pure|en|17",
    "format": "open",
    "prompt": "Link: this method will be used in the next lesson on curve sketching; what do the critical points determine in the graph?",
@@ -10505,7 +10575,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|17#45",
+   "id": "g|sec-3|math-pure|en|17#44",
    "lessonId": "g|sec-3|math-pure|en|17",
    "format": "open",
    "prompt": "Find the maximum and the minimum values of y = x^3 - 12x.",
@@ -12509,7 +12579,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|21#40",
+   "id": "g|sec-3|math-pure|en|21#39",
    "lessonId": "g|sec-3|math-pure|en|21",
    "format": "blank",
    "prompt": "The integral of x^(4)/(x^5 + 1) dx equals ______",
@@ -12519,7 +12589,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|21#41",
+   "id": "g|sec-3|math-pure|en|21#40",
    "lessonId": "g|sec-3|math-pure|en|21",
    "format": "blank",
    "prompt": "The integral of x^(5)/(x^6 + 1) dx equals ______",
@@ -12529,7 +12599,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|21#42",
+   "id": "g|sec-3|math-pure|en|21#41",
    "lessonId": "g|sec-3|math-pure|en|21",
    "format": "blank",
    "prompt": "The integral of x e^(2x^2) dx equals ______",
@@ -12539,7 +12609,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|21#43",
+   "id": "g|sec-3|math-pure|en|21#42",
    "lessonId": "g|sec-3|math-pure|en|21",
    "format": "blank",
    "prompt": "The integral of x e^(3x^2) dx equals ______",
@@ -12549,7 +12619,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|21#44",
+   "id": "g|sec-3|math-pure|en|21#43",
    "lessonId": "g|sec-3|math-pure|en|21",
    "format": "blank",
    "prompt": "The integral of x e^(4x^2) dx equals ______",
@@ -12559,7 +12629,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|21#45",
+   "id": "g|sec-3|math-pure|en|21#44",
    "lessonId": "g|sec-3|math-pure|en|21",
    "format": "blank",
    "prompt": "The integral of x e^(5x^2) dx equals ______",
@@ -12569,7 +12639,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|21#46",
+   "id": "g|sec-3|math-pure|en|21#45",
    "lessonId": "g|sec-3|math-pure|en|21",
    "format": "mcq",
    "prompt": "The integral of x e^x dx equals:",
@@ -12585,7 +12655,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|21#47",
+   "id": "g|sec-3|math-pure|en|21#46",
    "lessonId": "g|sec-3|math-pure|en|21",
    "format": "mcq",
    "prompt": "The integral of ln x dx equals:",
@@ -12601,7 +12671,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|21#48",
+   "id": "g|sec-3|math-pure|en|21#47",
    "lessonId": "g|sec-3|math-pure|en|21",
    "format": "mcq",
    "prompt": "Integration by substitution is used when the integral has the form:",
@@ -12617,7 +12687,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|21#49",
+   "id": "g|sec-3|math-pure|en|21#48",
    "lessonId": "g|sec-3|math-pure|en|21",
    "format": "mcq",
    "prompt": "The integral of x cos x dx equals:",
@@ -12633,7 +12703,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|21#50",
+   "id": "g|sec-3|math-pure|en|21#49",
    "lessonId": "g|sec-3|math-pure|en|21",
    "format": "open",
    "prompt": "Link: integration by substitution is the reverse of the chain rule you studied; what do we usually substitute?",
@@ -12643,7 +12713,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|21#51",
+   "id": "g|sec-3|math-pure|en|21#50",
    "lessonId": "g|sec-3|math-pure|en|21",
    "format": "open",
    "prompt": "Link: integration by parts comes from the derivative of a product, so what is the derivative of x e^x?",
@@ -12653,7 +12723,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|21#52",
+   "id": "g|sec-3|math-pure|en|21#51",
    "lessonId": "g|sec-3|math-pure|en|21",
    "format": "open",
    "prompt": "Find the integral of x cos x dx using integration by parts.",
@@ -13555,76 +13625,6 @@
    "generated": true,
    "sourcePage": 188,
    "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|0#78",
-   "lessonId": "g|sec-3|math-pure|en|0",
-   "format": "open",
-   "prompt": "Write the expansion of (3x + y)^5.",
-   "answer": "(3x + y)^5 = 243x^5 + 405x^4y + 270x^3y^2 + 90x^2y^3 + 15xy^4 + y^5, applying the binomial expansion with a = 3x, b = y, n = 5. (Answer computed by us from the lesson's own method and examples; the book prints no answer key.)",
-   "generated": true,
-   "sourcePage": 6,
-   "source": "printed"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|0#79",
-   "lessonId": "g|sec-3|math-pure|en|0",
-   "format": "open",
-   "prompt": "Write the expansion of (x^2 − 1)^6.",
-   "answer": "(x^2 − 1)^6 = x^12 − 6x^10 + 15x^8 − 20x^6 + 15x^4 − 6x^2 + 1, applying the expansion of (a − b)^n with a = x^2, b = 1, n = 6. (Answer computed by us from the lesson's own method and examples; the book prints no answer key.)",
-   "generated": true,
-   "sourcePage": 6,
-   "source": "printed"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|0#80",
-   "lessonId": "g|sec-3|math-pure|en|0",
-   "format": "open",
-   "prompt": "In the expansion of (2x − 1/(3x^2))^11, find the fourth term from the end.",
-   "answer": "The fourth term from the end is the eighth term from the beginning, since 11 + 1 − 4 = 8. T8 = 11C7 (2x)^4 (−1/(3x^2))^7 = 330 × 16x^4 × (−1/(3^7 x^14)) = −1760/729 x^−10. (Answer computed by us from the lesson's own method and examples; the book prints no answer key.)",
-   "generated": true,
-   "sourcePage": 7,
-   "source": "printed"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|0#81",
-   "lessonId": "g|sec-3|math-pure|en|0",
-   "format": "open",
-   "prompt": "Find in the simplest form (1 + √x)^5 − (1 − √x)^5.",
-   "answer": "Expanding both and adding like terms: (1 + √x)^5 − (1 − √x)^5 = 2[5√x + 10(√x)^3 + (√x)^5] = 10√x + 20x^(3/2) + 2x^(5/2). (Answer computed by us from the lesson's own method and examples; the book prints no answer key.)",
-   "generated": true,
-   "sourcePage": 7,
-   "source": "printed"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|0#82",
-   "lessonId": "g|sec-3|math-pure|en|0",
-   "format": "open",
-   "prompt": "In the expansion (1 − x)^8 + 24x(1 − x)^7 + 252x^2(1 − x)^6 + ... + 6561x^8, find the numerical value of the sixth term when x = 2.",
-   "answer": "The expression is the expansion of [(1 − x) + 3x]^8 = (1 + 2x)^8, because 8C1 × 3 = 24 and 8C2 × 3^2 = 252 and 3^8 = 6561. Its sixth term is T6 = 8C5 (2x)^5 = 56 × 32x^5 = 1792x^5, and at x = 2 its value is 1792 × 32 = 57344. (Answer computed by us from the lesson's own method and examples; the book prints no answer key.)",
-   "generated": true,
-   "sourcePage": 8,
-   "source": "printed"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|0#83",
-   "lessonId": "g|sec-3|math-pure|en|0",
-   "format": "open",
-   "prompt": "Find the middle term in the expansion of (x^2 + 1/(2x))^10. If the value of this term = 28/27, find the value of x.",
-   "answer": "n = 10 is even, so the middle term is of order 10/2 + 1 = 6. T6 = 10C5 (x^2)^5 (1/(2x))^5 = 252 × x^10/(32x^5) = 63/8 x^5. Setting 63/8 x^5 = 28/27 gives x^5 = 32/243 = (2/3)^5, so x = 2/3. (Answer computed by us from the lesson's own method and examples; the book prints no answer key.)",
-   "generated": true,
-   "sourcePage": 9,
-   "source": "printed"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|0#84",
-   "lessonId": "g|sec-3|math-pure|en|0",
-   "format": "open",
-   "prompt": "If the two middle terms of the expansion of (3x + 2y)^13 are equal, prove that x/y = 2/3.",
-   "answer": "n = 13 is odd, so the two middle terms are of orders (13+1)/2 = 7 and (13+3)/2 = 8. T7 = 13C6 (3x)^7 (2y)^6 and T8 = 13C7 (3x)^6 (2y)^7, and 13C6 = 13C7. Equality gives (3x)^7 (2y)^6 = (3x)^6 (2y)^7, so 3x = 2y, that is x/y = 2/3. (Answer computed by us from the lesson's own method and examples; the book prints no answer key.)",
-   "generated": true,
-   "sourcePage": 9,
-   "source": "printed"
   }
  ],
  "perLesson": [
