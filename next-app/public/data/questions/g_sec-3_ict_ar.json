@@ -1,0 +1,478 @@
+{
+ "bookKey": "g|sec-3|ict|ar",
+ "generated": true,
+ "questions": [
+  {
+   "id": "g|sec-3|ict|ar|2#1",
+   "lessonId": "g|sec-3|ict|ar|2",
+   "format": "blank",
+   "prompt": "يتكون النظام العددي العشري من عشرة رموز أو أرقام تبدأ من 0 إلى ______ .",
+   "answer": "9",
+   "generated": true,
+   "sourcePage": 8,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|2#2",
+   "lessonId": "g|sec-3|ict|ar|2",
+   "format": "mcq",
+   "prompt": "أساس النظام العددي العشري هو:",
+   "options": [
+    "10",
+    "2",
+    "16"
+   ],
+   "answer": "10",
+   "generated": true,
+   "sourcePage": 8,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|2#3",
+   "lessonId": "g|sec-3|ict|ar|2",
+   "format": "blank",
+   "prompt": "في العدد (256)10 فإن الرقم 5 يمثل خانة ______ .",
+   "answer": "العشرات",
+   "generated": true,
+   "sourcePage": 8,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|2#4",
+   "lessonId": "g|sec-3|ict|ar|2",
+   "format": "mcq",
+   "prompt": "قيمة الرقم 2 في العدد (256)10 حسب موقعه في العدد تساوي:",
+   "options": [
+    "200",
+    "20",
+    "2"
+   ],
+   "answer": "200",
+   "generated": true,
+   "sourcePage": 8,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|2#5",
+   "lessonId": "g|sec-3|ict|ar|2",
+   "format": "blank",
+   "prompt": "أي عدد مرفوع أس صفر يساوي ______ صحيح.",
+   "answer": "واحد",
+   "generated": true,
+   "sourcePage": 8,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|3#1",
+   "lessonId": "g|sec-3|ict|ar|3",
+   "format": "mcq",
+   "prompt": "يعتمد الكمبيوتر في عمله على النظام العددي:",
+   "options": [
+    "الثنائي",
+    "العشري",
+    "السادس عشر"
+   ],
+   "answer": "الثنائي",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|3#2",
+   "lessonId": "g|sec-3|ict|ar|3",
+   "format": "blank",
+   "prompt": "يتكون النظام العددي الثنائي من رمزين أو رقمين فقط هما 0 ______ .",
+   "answer": "و1",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|3#3",
+   "lessonId": "g|sec-3|ict|ar|3",
+   "format": "mcq",
+   "prompt": "أصغر وحدة تعبر عن البيانات في الكمبيوتر وتأخذ قيمة واحدة فقط من اثنين هي:",
+   "options": [
+    "bit",
+    "Byte",
+    "Word"
+   ],
+   "answer": "bit",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|3#4",
+   "lessonId": "g|sec-3|ict|ar|3",
+   "format": "blank",
+   "prompt": "وحدة تخزين البيانات Byte تتكون من ______ بت.",
+   "answer": "8",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|3#5",
+   "lessonId": "g|sec-3|ict|ar|3",
+   "format": "mcq",
+   "prompt": "عدد الاحتمالات (التشكيلات) الممكنة لعدد ثنائي مكون من 3 خانات يساوي:",
+   "options": [
+    "8",
+    "3",
+    "6"
+   ],
+   "answer": "8",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|3#6",
+   "lessonId": "g|sec-3|ict|ar|3",
+   "format": "mcq",
+   "prompt": "المعادلة الرياضية المستخدمة لحساب عدد الاحتمالات الثنائية هي:",
+   "options": [
+    "N = 2^n (أُس)",
+    "N = 2n (ضرب)",
+    "N = n2"
+   ],
+   "answer": "N = 2^n (أُس)",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|3#7",
+   "lessonId": "g|sec-3|ict|ar|3",
+   "format": "blank",
+   "prompt": "العدد الثنائي (101)2 يساوي في النظام العشري ______ .",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|3#8",
+   "lessonId": "g|sec-3|ict|ar|3",
+   "format": "mcq",
+   "prompt": "العدد الثنائي (1100)2 مكون من:",
+   "options": [
+    "4 بتات",
+    "8 بتات",
+    "بتين"
+   ],
+   "answer": "4 بتات",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|4#1",
+   "lessonId": "g|sec-3|ict|ar|4",
+   "format": "mcq",
+   "prompt": "أساس النظام العددي السداسي عشر هو:",
+   "options": [
+    "16",
+    "10",
+    "2"
+   ],
+   "answer": "16",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|4#2",
+   "lessonId": "g|sec-3|ict|ar|4",
+   "format": "blank",
+   "prompt": "في النظام العددي السداسي عشر يمثل الحرف A القيمة ______ .",
+   "answer": "10",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|4#3",
+   "lessonId": "g|sec-3|ict|ar|4",
+   "format": "mcq",
+   "prompt": "الحرف F في النظام العددي السادس عشر يمثل القيمة:",
+   "options": [
+    "15",
+    "16",
+    "10"
+   ],
+   "answer": "15",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|4#4",
+   "lessonId": "g|sec-3|ict|ar|4",
+   "format": "blank",
+   "prompt": "العدد (156)16 يساوي في النظام العددي العشري ______ .",
+   "answer": "342",
+   "generated": true,
+   "sourcePage": 19,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|4#5",
+   "lessonId": "g|sec-3|ict|ar|4",
+   "format": "mcq",
+   "prompt": "العدد (F9B)16 يساوي في النظام العددي العشري:",
+   "options": [
+    "3995",
+    "3840",
+    "342"
+   ],
+   "answer": "3995",
+   "generated": true,
+   "sourcePage": 19,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|4#6",
+   "lessonId": "g|sec-3|ict|ar|4",
+   "format": "mcq",
+   "prompt": "للتحويل من النظام العددي العشري إلى النظام السداسي عشر نقسم العدد على:",
+   "options": [
+    "16",
+    "2",
+    "10"
+   ],
+   "answer": "16",
+   "generated": true,
+   "sourcePage": 20,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|4#7",
+   "lessonId": "g|sec-3|ict|ar|4",
+   "format": "mcq",
+   "prompt": "من استخدامات النظام العددي السداسي عشر الواردة بالدرس:",
+   "options": [
+    "التعبير عن عناوين تخزين البيانات في ذاكرة الكمبيوتر",
+    "كتابة نصوص المستخدم في محرر النصوص",
+    "حساب المتوسطات الحسابية"
+   ],
+   "answer": "التعبير عن عناوين تخزين البيانات في ذاكرة الكمبيوتر",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|4#8",
+   "lessonId": "g|sec-3|ict|ar|4",
+   "format": "blank",
+   "prompt": "في النظام السداسي عشر تكون أول خانة على اليمين رتبتها 0 وقيمتها ______ .",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 19,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|5#1",
+   "lessonId": "g|sec-3|ict|ar|5",
+   "format": "mcq",
+   "prompt": "الإجراءات العامة لتنفيذ المشروع بالترتيب هي:",
+   "options": [
+    "تصميم واجهة تعامل المستخدم ثم كتابة كود البرمجة ثم تنفيذ المشروع والتأكد من صحته",
+    "كتابة الكود ثم تصميم الواجهة ثم التنفيذ",
+    "تنفيذ المشروع ثم تصميم الواجهة ثم كتابة الكود"
+   ],
+   "answer": "تصميم واجهة تعامل المستخدم ثم كتابة كود البرمجة ثم تنفيذ المشروع والتأكد من صحته",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|5#2",
+   "lessonId": "g|sec-3|ict|ar|5",
+   "format": "mcq",
+   "prompt": "الكائن الأساسي الذي نحصل عليه جميع عناصر التحكم المستخدمة في واجهة المستخدم هو:",
+   "options": [
+    "نافذة النموذج Form1",
+    "أداة العنوان Label1",
+    "زر الأمر Button1"
+   ],
+   "answer": "نافذة النموذج Form1",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|5#3",
+   "lessonId": "g|sec-3|ict|ar|5",
+   "format": "blank",
+   "prompt": "يستخدم مربع النص TextBox في ______ العدد المراد تحويله إلى نظام عددي آخر.",
+   "answer": "إدخال",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|5#4",
+   "lessonId": "g|sec-3|ict|ar|5",
+   "format": "mcq",
+   "prompt": "أداة التحكم التي تستخدم لتنفيذ كود معين عند النقر عليها هي:",
+   "options": [
+    "زر الأمر Button1",
+    "مربع النص TextBox1",
+    "أداة العنوان Label1"
+   ],
+   "answer": "زر الأمر Button1",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|5#5",
+   "lessonId": "g|sec-3|ict|ar|5",
+   "format": "mcq",
+   "prompt": "أداة التحكم التي تسمح باختيار عنصر واحد فقط من عدة اختيارات هي:",
+   "options": [
+    "RadioButton",
+    "Label",
+    "TextBox"
+   ],
+   "answer": "RadioButton",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|5#6",
+   "lessonId": "g|sec-3|ict|ar|5",
+   "format": "blank",
+   "prompt": "لغة البرمجة المستخدمة في تنفيذ المشروع في الموضوع الثاني هي ______ .",
+   "answer": "VB.NET",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|5#7",
+   "lessonId": "g|sec-3|ict|ar|5",
+   "format": "mcq",
+   "prompt": "مربع المجموعة GroupBox يستخدم في:",
+   "options": [
+    "تجميع عدد من عناصر التحكم مثل RadioButtons أو CheckBox",
+    "إدخال العدد المراد تحويله",
+    "عرض عنوان معين للمستخدم"
+   ],
+   "answer": "تجميع عدد من عناصر التحكم مثل RadioButtons أو CheckBox",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|6#1",
+   "lessonId": "g|sec-3|ict|ar|6",
+   "format": "mcq",
+   "prompt": "لغة البرمجة المستخدمة في الموضوع الثالث لإنتاج المشروع على صفحة ويب هي:",
+   "options": [
+    "PHP",
+    "VB.NET",
+    "Python"
+   ],
+   "answer": "PHP",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|ar|6#2",
+   "lessonId": "g|sec-3|ict|ar|6",
+   "format": "blank",
+   "prompt": "في الموضوع الثالث يتم إنتاج مشروع تحويل عدد بين النظم العددية على صفحة ______ .",
+   "answer": "ويب",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  }
+ ],
+ "perLesson": [
+  {
+   "lessonId": "g|sec-3|ict|ar|0",
+   "title": "الموضوع الأول: النظم العددية Numerical Systems",
+   "count": 0
+  },
+  {
+   "lessonId": "g|sec-3|ict|ar|1",
+   "title": "المقدمة",
+   "count": 0
+  },
+  {
+   "lessonId": "g|sec-3|ict|ar|2",
+   "title": "أولاً: النظام العدي العشري Decimal Numbering System",
+   "count": 5
+  },
+  {
+   "lessonId": "g|sec-3|ict|ar|3",
+   "title": "ثانياً: النظام العددي الثنائي Binary Numbering System",
+   "count": 8
+  },
+  {
+   "lessonId": "g|sec-3|ict|ar|4",
+   "title": "ثالثاً: النظام السادس عشر Hexadecimal Numbering System",
+   "count": 8
+  },
+  {
+   "lessonId": "g|sec-3|ict|ar|5",
+   "title": "الموضوع الثاني: إجراءات تنفيذ مشروع تحويل عدد بين النظم العددية باستخدام VB.NET",
+   "count": 7
+  },
+  {
+   "lessonId": "g|sec-3|ict|ar|6",
+   "title": "الموضوع الثالث: إنتاج مشروع تحويل عدد بين النظم العددية باستخدام PHP",
+   "count": 2
+  }
+ ],
+ "lessons": [
+  {
+   "lessonId": "g|sec-3|ict|ar|0",
+   "title": "الموضوع الأول: النظم العددية Numerical Systems",
+   "printedPage": 6,
+   "pageTo": 6
+  },
+  {
+   "lessonId": "g|sec-3|ict|ar|1",
+   "title": "المقدمة",
+   "printedPage": 7,
+   "pageTo": 7
+  },
+  {
+   "lessonId": "g|sec-3|ict|ar|2",
+   "title": "أولاً: النظام العدي العشري Decimal Numbering System",
+   "printedPage": 8,
+   "pageTo": 10
+  },
+  {
+   "lessonId": "g|sec-3|ict|ar|3",
+   "title": "ثانياً: النظام العددي الثنائي Binary Numbering System",
+   "printedPage": 11,
+   "pageTo": 17
+  },
+  {
+   "lessonId": "g|sec-3|ict|ar|4",
+   "title": "ثالثاً: النظام السادس عشر Hexadecimal Numbering System",
+   "printedPage": 18,
+   "pageTo": 26
+  },
+  {
+   "lessonId": "g|sec-3|ict|ar|5",
+   "title": "الموضوع الثاني: إجراءات تنفيذ مشروع تحويل عدد بين النظم العددية باستخدام VB.NET",
+   "printedPage": 27,
+   "pageTo": 36
+  },
+  {
+   "lessonId": "g|sec-3|ict|ar|6",
+   "title": "الموضوع الثالث: إنتاج مشروع تحويل عدد بين النظم العددية باستخدام PHP",
+   "printedPage": 37,
+   "pageTo": 37
+  }
+ ],
+ "sourceNoteAr": "نص مستخرج من طبقة النص، إزاحة +1"
+}
