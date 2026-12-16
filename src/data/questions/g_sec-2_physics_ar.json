@@ -283,143 +283,242 @@
   {
    "id": "g|sec-2|physics|ar|0#27",
    "lessonId": "g|sec-2|physics|ar|0",
-   "format": "open",
-   "prompt": "أكمل الجدول: وحدة القياس m/s2 تقابل كمية فيزيائية هي ....... وصيغة أبعادها .......",
-   "answer": "العجلة، وصيغة أبعادها LT−2.",
+   "format": "mcq",
+   "prompt": "عملية مقارنة كمية مجهولة بكمية أخرى من نوعها تسمى وحدة القياس لمعرفة عدد مرات احتوائها فيها تسمى ............",
+   "options": [
+    "القياس",
+    "الأبعاد",
+    "التقدير",
+    "التحقق"
+   ],
+   "answer": "القياس",
    "generated": true,
-   "sourcePage": 22,
-   "source": "printed"
+   "sourcePage": 7,
+   "source": "authored"
   },
   {
    "id": "g|sec-2|physics|ar|0#28",
    "lessonId": "g|sec-2|physics|ar|0",
-   "format": "open",
-   "prompt": "أكمل الجدول: صيغة الأبعاد MLT−2 تقابل كمية فيزيائية هي ....... ووحدتها .......",
-   "answer": "القوة، ووحدتها kg·m/s2 أي النيوتن (N).",
+   "format": "blank",
+   "prompt": "الكمية الفيزيائية التى تُعرف بدلالة الكميات الفيزيائية الأساسية تسمى كمية ______",
+   "answer": "مشتقة",
    "generated": true,
-   "sourcePage": 22,
-   "source": "printed"
+   "sourcePage": 8,
+   "source": "authored"
   },
   {
    "id": "g|sec-2|physics|ar|0#29",
    "lessonId": "g|sec-2|physics|ar|0",
-   "format": "open",
-   "prompt": "إذا علمت أن الشغل = 1⁄2mv2، استنتج صيغة أبعاد الشغل.",
-   "answer": "أبعاد m هي M، وأبعاد v2 هي (LT−1)2 = L2T−2، والكسر 1⁄2 عدد بلا أبعاد. إذن أبعاد الشغل = M L2 T−2.",
+   "format": "mcq",
+   "prompt": "أى مما يأتى كمية فيزيائية أساسية ؟",
+   "options": [
+    "الكثافة",
+    "الزمن",
+    "السرعة",
+    "القوة"
+   ],
+   "answer": "الزمن",
    "generated": true,
-   "sourcePage": 22,
-   "source": "printed"
+   "sourcePage": 8,
+   "source": "authored"
   },
   {
    "id": "g|sec-2|physics|ar|0#30",
    "lessonId": "g|sec-2|physics|ar|0",
-   "format": "open",
-   "prompt": "في امتحان مادة الفيزياء كتب طالب المعادلة: (السرعة بوحدة m/s) = (العجلة بوحدة m/s2) × (الزمن بوحدة s). استخدم صيغة الأبعاد لإثبات صحة هذه العلاقة.",
-   "answer": "الطرف الأيمن: أبعاد العجلة × أبعاد الزمن = LT−2 × T = LT−1، وهي نفس أبعاد السرعة (الطرف الأيسر)، فالعلاقة صحيحة من حيث الأبعاد.",
+   "format": "mcq",
+   "prompt": "وحدة قياس الكتلة فى النظام الدولى للوحدات هى ............",
+   "options": [
+    "الكيلوجرام",
+    "الجرام",
+    "الطن",
+    "النيوتن"
+   ],
+   "answer": "الكيلوجرام",
    "generated": true,
-   "sourcePage": 22,
-   "source": "printed"
+   "sourcePage": 9,
+   "source": "authored"
   },
   {
    "id": "g|sec-2|physics|ar|0#31",
    "lessonId": "g|sec-2|physics|ar|0",
-   "format": "open",
-   "prompt": "وضع أينشتاين معادلته الشهيرة E = mc2 حيث (c) سرعة الضوء و(m) الكتلة. استخدم هذه المعادلة لاستنتاج وحدات النظام الدولي SI للمقدار (E).",
-   "answer": "وحدة الكتلة kg ووحدة السرعة m/s، إذن وحدة E = kg × (m/s)2 = kg·m2/s2، وهي الجول (J).",
+   "format": "blank",
+   "prompt": "الأمبير وحدة أساسية فى النظام الدولى لقياس ______",
+   "answer": "شدة التيار الكهربى",
    "generated": true,
-   "sourcePage": 23,
-   "source": "printed"
+   "sourcePage": 9,
+   "source": "authored"
   },
   {
    "id": "g|sec-2|physics|ar|0#32",
    "lessonId": "g|sec-2|physics|ar|0",
-   "format": "open",
-   "prompt": "مستعينًا بصيغة الأبعاد للكميات الفيزيائية، تحقق من إمكانية صحة العلاقة P = Pa + ρgh حيث (P) الضغط الكلي عند نقطة في باطن سائل، (Pa) الضغط الجوي، (ρ) كثافة السائل، (g) عجلة الجاذبية الأرضية، (h) عمق النقطة.",
-   "answer": "أبعاد Pa = M L−1 T−2. وأبعاد ρgh = (M L−3)(L T−2)(L) = M L−1 T−2، وهي نفس أبعاد الضغط، فلا يمكن جمع كميتين مختلفتي الأبعاد، والعلاقة صحيحة من حيث الأبعاد.",
+   "format": "blank",
+   "prompt": "صيغة أبعاد السرعة هى ______",
+   "answer": "LT⁻¹",
    "generated": true,
-   "sourcePage": 23,
-   "source": "printed"
+   "sourcePage": 12,
+   "source": "authored"
   },
   {
    "id": "g|sec-2|physics|ar|0#33",
    "lessonId": "g|sec-2|physics|ar|0",
-   "format": "open",
-   "prompt": "عبّر عن 3 × 109 s بالمللي ثانية مستخدمًا الصيغة المعيارية.",
-   "answer": "3 × 10−6 ms، لأن المللي ثانية = 10−3 s",
+   "format": "blank",
+   "prompt": "صيغة أبعاد الضغط هى ______",
+   "answer": "ML⁻¹T⁻²",
    "generated": true,
-   "sourcePage": 23,
-   "source": "printed"
+   "sourcePage": 13,
+   "source": "authored"
   },
   {
    "id": "g|sec-2|physics|ar|0#34",
    "lessonId": "g|sec-2|physics|ar|0",
-   "format": "open",
-   "prompt": "نصف قطر كوكب زحل يساوي 5.85 × 107 m وكتلته 5.68 × 1026 kg. احسب كثافة مادة الكوكب بوحدة g/cm3.",
-   "answer": "الحجم = (4/3)π r3 = (4/3)π (5.85 × 107)3 ≈ 8.39 × 1023 m3، والكثافة = 5.68 × 1026 / 8.39 × 1023 ≈ 677 kg/m3 = 0.677 g/cm3",
+   "format": "mcq",
+   "prompt": "يمكن جمع أو طرح كميتين فيزيائيتين فقط إذا كانتا ............",
+   "options": [
+    "لهما نفس صيغة الأبعاد",
+    "لهما نفس الوحدة العددية",
+    "من نفس المادة",
+    "لهما نفس القيمة العددية"
+   ],
+   "answer": "لهما نفس صيغة الأبعاد",
    "generated": true,
-   "sourcePage": 23,
-   "source": "printed"
+   "sourcePage": 13,
+   "source": "authored"
   },
   {
    "id": "g|sec-2|physics|ar|0#35",
    "lessonId": "g|sec-2|physics|ar|0",
-   "format": "open",
-   "prompt": "نصف قطر كوكب زحل يساوي 5.85 × 107 m. احسب مساحة سطح الكوكب بوحدة m2.",
-   "answer": "المساحة = 4π r2 = 4π (5.85 × 107)2 ≈ 4.3 × 1016 m2",
+   "format": "mcq",
+   "prompt": "لا يمكن استخدام صيغ الأبعاد لإثبات ............",
+   "options": [
+    "صحة القيم العددية فى العلاقة",
+    "تجانس أبعاد طرفى المعادلة",
+    "صحة العلاقة الفيزيائية",
+    "تكافؤ الوحدات"
+   ],
+   "answer": "صحة القيم العددية فى العلاقة",
    "generated": true,
-   "sourcePage": 23,
-   "source": "printed"
+   "sourcePage": 13,
+   "source": "authored"
   },
   {
    "id": "g|sec-2|physics|ar|0#36",
    "lessonId": "g|sec-2|physics|ar|0",
-   "format": "open",
-   "prompt": "أكمل: الكمية الفيزيائية «السرعة» — وحدة القياس ....... وصيغة الأبعاد .......",
-   "answer": "السرعة: وحدة القياس m/s وصيغة الأبعاد LT−1. (وهو أول صف في جدول الكتاب: الكمية / وحدة القياس / صيغة الأبعاد.)",
+   "format": "blank",
+   "prompt": "إذا اختلفت صيغة الأبعاد على طرفى معادلة فيزيائية فإن العلاقة ______",
+   "answer": "غير صحيحة",
    "generated": true,
-   "sourcePage": 22,
-   "source": "printed"
+   "sourcePage": 13,
+   "source": "authored"
   },
   {
    "id": "g|sec-2|physics|ar|0#37",
    "lessonId": "g|sec-2|physics|ar|0",
-   "format": "open",
-   "prompt": "أكمل: وحدة القياس m/s2 تقابل كمية فيزيائية هي ....... وصيغة أبعادها .......",
-   "answer": "العجلة، وصيغة أبعادها LT−2.",
+   "format": "mcq",
+   "prompt": "المتر العيارى الأول كان ساقًا من سبيكة ............",
+   "options": [
+    "البلاتين والإيريديوم",
+    "النحاس والزنك",
+    "الحديد والنيكل",
+    "الفضة والذهب"
+   ],
+   "answer": "البلاتين والإيريديوم",
    "generated": true,
-   "sourcePage": 22,
-   "source": "printed"
+   "sourcePage": 10,
+   "source": "authored"
   },
   {
    "id": "g|sec-2|physics|ar|0#38",
    "lessonId": "g|sec-2|physics|ar|0",
-   "format": "open",
-   "prompt": "أكمل: صيغة الأبعاد MLT−2 تقابل كمية فيزيائية هي ....... ووحدتها .......",
-   "answer": "القوة، ووحدتها kg·m/s2 أي النيوتن (N).",
+   "format": "blank",
+   "prompt": "المتر العيارى محفوظ فى المكتب الدولى للموازين والمقاييس بالقرب من مدينة ______",
+   "answer": "باريس",
    "generated": true,
-   "sourcePage": 22,
-   "source": "printed"
+   "sourcePage": 10,
+   "source": "authored"
   },
   {
    "id": "g|sec-2|physics|ar|0#39",
    "lessonId": "g|sec-2|physics|ar|0",
-   "format": "open",
-   "prompt": "أكمل: الكمية الفيزيائية «الكثافة» — وحدة القياس ....... وصيغة الأبعاد .......",
-   "answer": "الكثافة: وحدة القياس kg/m3 وصيغة الأبعاد ML−3.",
+   "format": "mcq",
+   "prompt": "عدد الأطوال الموجية لضوء الكربتون المكافئة للمتر العيارى يساوى ............",
+   "options": [
+    "1650763.73",
+    "1650736.73",
+    "1560763.73",
+    "1657063.73"
+   ],
+   "answer": "1650763.73",
    "generated": true,
-   "sourcePage": 22,
-   "source": "printed"
+   "sourcePage": 10,
+   "source": "authored"
   },
   {
+   "id": "g|sec-2|physics|ar|0#40",
    "lessonId": "g|sec-2|physics|ar|0",
-   "format": "open",
-   "prompt": "لماذا يسبق الفصل الأول (القياس الفيزيائي) بقية الفصول؟",
-   "answer": "لأن كل قياس في الفصول التالية (سرعة، قوة، ضغط) يعتمد على وحدات القياس وأدواته ومعاملات التحويل التي يقدّمها الفصل الأول.",
+   "format": "blank",
+   "prompt": "الثانية العيارية تُعرَّف باستخدام ساعة ______",
+   "answer": "السيزيوم",
    "generated": true,
-   "sourcePage": 6,
-   "source": "authored",
-   "sourceNote": "سؤال ربط بفصل سابق",
-   "id": "g|sec-2|physics|ar|0#40"
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|0#41",
+   "lessonId": "g|sec-2|physics|ar|0",
+   "format": "mcq",
+   "prompt": "القدمه ذات الورنيه : يُقرأ التدريج الرئيسى الذى يسبق ............",
+   "options": [
+    "صفر الورنية",
+    "آخر قسم فى الورنية",
+    "منتصف الورنية",
+    "أول قسم فى الورنية"
+   ],
+   "answer": "صفر الورنية",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|0#42",
+   "lessonId": "g|sec-2|physics|ar|0",
+   "format": "mcq",
+   "prompt": "قراءة الورنية تُحسب بضرب عدد الأقسام فى ............",
+   "options": [
+    "0.1 mm",
+    "0.2 mm",
+    "0.5 mm",
+    "1 mm"
+   ],
+   "answer": "0.1 mm",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|0#43",
+   "lessonId": "g|sec-2|physics|ar|0",
+   "format": "blank",
+   "prompt": "تيار كهربى شدته 7 mA يساوى ______ ميكروأمبير",
+   "answer": "7000",
+   "generated": true,
+   "sourcePage": 20,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|0#44",
+   "lessonId": "g|sec-2|physics|ar|0",
+   "format": "mcq",
+   "prompt": "القدمه ذات الورنية والميكرومتر من أدوات قياس ............",
+   "options": [
+    "الأطوال",
+    "الكتل",
+    "الأزمنة",
+    "درجات الحرارة"
+   ],
+   "answer": "الأطوال",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
   },
   {
    "id": "g|sec-2|physics|ar|1#1",
@@ -532,15 +631,186 @@
    "source": "printed"
   },
   {
+   "id": "g|sec-2|physics|ar|1#9",
    "lessonId": "g|sec-2|physics|ar|1",
-   "format": "open",
-   "prompt": "كيف يعتمد رسم الحركة الذي درسته في الفصل الثاني على القياسات الدقيقة في الفصل الأول؟",
-   "answer": "لأن حساب السرعة والعجلة من التمثيل البياني يتطلب قياسات مسافة وزمن صحيحة بالوحدات والتحويلات من الفصل الأول.",
+   "format": "blank",
+   "prompt": "الحركة التى تتميز بوجود نقطة بداية ونقطة نهاية تسمى حركة ______",
+   "answer": "انتقالية",
    "generated": true,
-   "sourcePage": 25,
-   "source": "authored",
-   "sourceNote": "سؤال ربط بفصل سابق",
-   "id": "g|sec-2|physics|ar|1#9"
+   "sourcePage": 26,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|1#10",
+   "lessonId": "g|sec-2|physics|ar|1",
+   "format": "mcq",
+   "prompt": "حركة بندول الساعة مثال على ............",
+   "options": [
+    "الحركة الدورية",
+    "الحركة الانتقالية",
+    "الحركة المنتظمة",
+    "الحركة المتغيرة"
+   ],
+   "answer": "الحركة الدورية",
+   "generated": true,
+   "sourcePage": 26,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|1#11",
+   "lessonId": "g|sec-2|physics|ar|1",
+   "format": "mcq",
+   "prompt": "عداد السرعة الأمامى فى السيارة يقيس ............",
+   "options": [
+    "السرعة العددية",
+    "السرعة المتجهة",
+    "العجلة",
+    "الإزاحة"
+   ],
+   "answer": "السرعة العددية",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|1#12",
+   "lessonId": "g|sec-2|physics|ar|1",
+   "format": "blank",
+   "prompt": "السرعة المتجهة كمية ______ تحدد بالمقدار والاتجاه",
+   "answer": "متجهة",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|1#13",
+   "lessonId": "g|sec-2|physics|ar|1",
+   "format": "mcq",
+   "prompt": "السرعة التى يقطع فيها الجسم إزاحات متساوية فى أزمنة متساوية تسمى السرعة ............",
+   "options": [
+    "المنتظمة",
+    "المتغيرة",
+    "اللحظية",
+    "المتوسطة"
+   ],
+   "answer": "المنتظمة",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|1#14",
+   "lessonId": "g|sec-2|physics|ar|1",
+   "format": "blank",
+   "prompt": "السرعة اللحظية تُعيَّن من ميل ______ للمنحنى عند النقطة المطلوبة",
+   "answer": "المماس",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|1#15",
+   "lessonId": "g|sec-2|physics|ar|1",
+   "format": "mcq",
+   "prompt": "السرعة المتوسطة تُعيَّن من ميل الخط الواصل بين نقطة بداية الحركة و ............",
+   "options": [
+    "نقطة نهايتها",
+    "نقطة منتصف المسار",
+    "أقرب نقطة للمحور",
+    "نقطة الصفر"
+   ],
+   "answer": "نقطة نهايتها",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|1#16",
+   "lessonId": "g|sec-2|physics|ar|1",
+   "format": "blank",
+   "prompt": "العجلة هى المعدل الزمنى للتغير فى ______",
+   "answer": "السرعة",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|1#17",
+   "lessonId": "g|sec-2|physics|ar|1",
+   "format": "mcq",
+   "prompt": "وحدة قياس العجلة فى النظام الدولى هى ............",
+   "options": [
+    "m/s²",
+    "m/s",
+    "N",
+    "m²/s"
+   ],
+   "answer": "m/s²",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|1#18",
+   "lessonId": "g|sec-2|physics|ar|1",
+   "format": "mcq",
+   "prompt": "إذا كانت السرعة والعجلة فى الاتجاه نفسه فإن سرعة الجسم ............",
+   "options": [
+    "تزداد",
+    "تتناقص",
+    "تبقى ثابتة",
+    "تصبح صفرًا"
+   ],
+   "answer": "تزداد",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|1#19",
+   "lessonId": "g|sec-2|physics|ar|1",
+   "format": "blank",
+   "prompt": "إذا تحركت كرة على مستوى أفقى أملس بسرعة ثابتة فإن عجلتها تساوى ______",
+   "answer": "صفرًا",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|1#20",
+   "lessonId": "g|sec-2|physics|ar|1",
+   "format": "blank",
+   "prompt": "فى الحركة الدورية تتكرر الحركة نفسها على فترات زمنية ______",
+   "answer": "متساوية",
+   "generated": true,
+   "sourcePage": 26,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|1#21",
+   "lessonId": "g|sec-2|physics|ar|1",
+   "format": "blank",
+   "prompt": "السرعة العددية كمية ______ تحدد بالمقدار فقط",
+   "answer": "قياسية",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|1#22",
+   "lessonId": "g|sec-2|physics|ar|1",
+   "format": "mcq",
+   "prompt": "الأداة التى تستخدم لتغيير اتجاه حركة السيارة هى ............",
+   "options": [
+    "عجلة القيادة",
+    "دواسة البنزين",
+    "دواسة الفرامل",
+    "ناقل الحركة"
+   ],
+   "answer": "عجلة القيادة",
+   "generated": true,
+   "sourcePage": 32,
+   "source": "authored"
   },
   {
    "id": "g|sec-2|physics|ar|2#1",
@@ -621,15 +891,160 @@
    "source": "printed"
   },
   {
+   "id": "g|sec-2|physics|ar|2#7",
    "lessonId": "g|sec-2|physics|ar|2",
-   "format": "open",
-   "prompt": "كيف يرتبط قانون نيوتن الثاني بقوانين الحركة في خط مستقيم التي درستها في الفصل الثاني؟",
-   "answer": "قوانين الحركة تصف العلاقة بين السرعة والزمن والإزاحة، وقانون نيوتن الثاني يفسر سبب تغير هذه الحركة بالقوة المؤثرة.",
+   "format": "blank",
+   "prompt": "القوة هى مؤثر خارجى يؤثر على الجسم فيغير أو يحاول التغيير من حالته أو ______",
+   "answer": "اتجاهه",
    "generated": true,
-   "sourcePage": 37,
-   "source": "authored",
-   "sourceNote": "سؤال ربط بفصل سابق",
-   "id": "g|sec-2|physics|ar|2#7"
+   "sourcePage": 38,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|2#8",
+   "lessonId": "g|sec-2|physics|ar|2",
+   "format": "mcq",
+   "prompt": "تُقاس القوة باستخدام ............",
+   "options": [
+    "الميزان الزنبركى",
+    "الميزان ذى الكفتين",
+    "القدمه ذات الورنية",
+    "السحاحة"
+   ],
+   "answer": "الميزان الزنبركى",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|2#9",
+   "lessonId": "g|sec-2|physics|ar|2",
+   "format": "blank",
+   "prompt": "وحدة قياس القوة فى النظام الدولى هى ______",
+   "answer": "النيوتن",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|2#10",
+   "lessonId": "g|sec-2|physics|ar|2",
+   "format": "mcq",
+   "prompt": "ميل الجسم الساكن إلى البقاء فى حالة السكون وميل المتحرك للاستمرار فى حركته يسمى ............",
+   "options": [
+    "القصور الذاتى",
+    "كمية التحرك",
+    "العجلة",
+    "الاحتكاك"
+   ],
+   "answer": "القصور الذاتى",
+   "generated": true,
+   "sourcePage": 39,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|2#11",
+   "lessonId": "g|sec-2|physics|ar|2",
+   "format": "blank",
+   "prompt": "كمية التحرك = كتلة الجسم × ______",
+   "answer": "سرعته",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|2#12",
+   "lessonId": "g|sec-2|physics|ar|2",
+   "format": "mcq",
+   "prompt": "قانون نيوتن الأول للحركة يسمى أيضًا قانون ............",
+   "options": [
+    "القصور الذاتى",
+    "الفعل ورد الفعل",
+    "الجذب العام",
+    "بقاء الطاقة"
+   ],
+   "answer": "القصور الذاتى",
+   "generated": true,
+   "sourcePage": 39,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|2#13",
+   "lessonId": "g|sec-2|physics|ar|2",
+   "format": "blank",
+   "prompt": "النيوتن هو القوة التى إذا أثرت فى جسم كتلته 1 kg أكسبته عجلة مقدارها ______",
+   "answer": "1 m/s²",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|2#14",
+   "lessonId": "g|sec-2|physics|ar|2",
+   "format": "mcq",
+   "prompt": "قوة الفعل ورد الفعل تؤثران دائمًا على ............",
+   "options": [
+    "جسمين مختلفين",
+    "الجسم نفسه",
+    "سطح مائل",
+    "نقطة واحدة"
+   ],
+   "answer": "جسمين مختلفين",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|2#15",
+   "lessonId": "g|sec-2|physics|ar|2",
+   "format": "blank",
+   "prompt": "لا يمكن القول بأن محصلة الفعل ورد الفعل تساوى صفرًا لأنهما يؤثران على ______ مختلفين",
+   "answer": "جسمين",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|2#16",
+   "lessonId": "g|sec-2|physics|ar|2",
+   "format": "mcq",
+   "prompt": "أى العبارات الآتية صحيحة عن قوتى الفعل ورد الفعل ؟",
+   "options": [
+    "ينشآن معًا ويختفيان معًا",
+    "محصلتهما تساوى صفرًا دائمًا",
+    "تختلفان فى الطبيعة",
+    "تؤثران على جسم واحد"
+   ],
+   "answer": "ينشآن معًا ويختفيان معًا",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|2#17",
+   "lessonId": "g|sec-2|physics|ar|2",
+   "format": "blank",
+   "prompt": "العجلة تتناسب طرديًا مع القوة المحصلة وعكسيًا مع ______ الجسم",
+   "answer": "كتلة",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|2#18",
+   "lessonId": "g|sec-2|physics|ar|2",
+   "format": "mcq",
+   "prompt": "تستخدم الوسائد الهوائية فى السيارات لأنها تزيد ............",
+   "options": [
+    "زمن التأثير فتقل القوة",
+    "كتلة السيارة فتقل العجلة",
+    "سرعة السيارة فتقل العجلة",
+    "مساحة الاحتكاك فتقل القوة"
+   ],
+   "answer": "زمن التأثير فتقل القوة",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
   },
   {
    "id": "g|sec-2|physics|ar|3#1",
@@ -754,93 +1169,210 @@
   {
    "id": "g|sec-2|physics|ar|3#13",
    "lessonId": "g|sec-2|physics|ar|3",
-   "format": "open",
-   "prompt": "يسري ماء في أنبوبة أفقية بمعدل ثابت 0.002 m3/s، احسب سرعة الماء خلال الأنبوبة إذا كان مساحة مقطعها 1 cm2.",
-   "answer": "A = 1 cm2 = 1 × 10−4 m2، والسرعة v = Q/A = 0.002 / 1 × 10−4 = 20 m/s.",
+   "format": "mcq",
+   "prompt": "الموائع تشمل ............",
+   "options": [
+    "السوائل والغازات",
+    "السوائل فقط",
+    "الغازات فقط",
+    "المواد الصلبة والسوائل"
+   ],
+   "answer": "السوائل والغازات",
    "generated": true,
-   "sourcePage": 60,
-   "source": "printed"
+   "sourcePage": 48,
+   "source": "authored"
   },
   {
    "id": "g|sec-2|physics|ar|3#14",
    "lessonId": "g|sec-2|physics|ar|3",
-   "format": "open",
-   "prompt": "مساحة مقطع أنبوبة عند نقطة A تساوي 10 cm2 وعند نقطة أخرى B تساوي 2 cm2، فإذا كانت سرعة الماء عند A تساوي 12 m/s، احسب سرعته عند B.",
-   "answer": "A1 = 10 cm2 = 1 × 10−3 m2، ومعدل التصريف Q = 1 × 10−3 × 12 = 0.012 m3/s، ومنها v2 = Q/A2 = 0.012 / 2 × 10−4 = 60 m/s.",
+   "format": "blank",
+   "prompt": "المواد التى تتميز بقدرتها على الانسياب تسمى ______",
+   "answer": "الموائع",
    "generated": true,
-   "sourcePage": 60,
-   "source": "printed"
+   "sourcePage": 48,
+   "source": "authored"
   },
   {
    "id": "g|sec-2|physics|ar|3#15",
    "lessonId": "g|sec-2|physics|ar|3",
-   "format": "open",
-   "prompt": "مساحة مقطع أنبوبة مياه تدخل الطابق الأرضي 4 × 10−4 m2 وكانت سرعة الماء 2 m/s، احسب سرعة انسياب الماء في الطابق العلوي عندما تضيق هذه الأنبوبة بحيث تصبح مساحة مقطعها 2 × 10−4 m2.",
-   "answer": "Q = A1v1 = 4 × 10−4 × 2 = 8 × 10−4 m3/s، ومنها v2 = Q/A2 = 8 × 10−4 / 2 × 10−4 = 4 m/s.",
+   "format": "mcq",
+   "prompt": "تتميز الغازات عن السوائل ب ............",
+   "options": [
+    "سهولة الانضغاط",
+    "عدم الانسياب",
+    "ثبات الحجم",
+    "كثافة أكبر دائمًا"
+   ],
+   "answer": "سهولة الانضغاط",
    "generated": true,
-   "sourcePage": 60,
-   "source": "printed"
+   "sourcePage": 48,
+   "source": "authored"
   },
   {
+   "id": "g|sec-2|physics|ar|3#16",
    "lessonId": "g|sec-2|physics|ar|3",
    "format": "blank",
-   "prompt": "يسري ماء في أنبوبة أفقية بمعدل ثابت 0.002 m³/s، احسب سرعة الماء خلال الأنبوبة إذا كان مساحة مقطعها 1 cm² = ______",
-   "answer": "20 m/s",
+   "prompt": "الكثافة النسبية لمادة هى نسبة كثافة المادة إلى كثافة ______ عند 4°C",
+   "answer": "الماء",
    "generated": true,
-   "sourcePage": 60,
-   "source": "printed",
-   "id": "g|sec-2|physics|ar|3#16"
+   "sourcePage": 49,
+   "source": "authored"
   },
   {
+   "id": "g|sec-2|physics|ar|3#17",
+   "lessonId": "g|sec-2|physics|ar|3",
+   "format": "mcq",
+   "prompt": "الكثافة النسبية لمادة ............",
+   "options": [
+    "ليس لها وحدات قياس",
+    "تقاس بوحدة kg/m³",
+    "تقاس بوحدة g/cm³",
+    "تقاس بالنيوتن"
+   ],
+   "answer": "ليس لها وحدات قياس",
+   "generated": true,
+   "sourcePage": 49,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|3#18",
    "lessonId": "g|sec-2|physics|ar|3",
    "format": "blank",
-   "prompt": "يمر ماء خلال أنبوبة من المطاط قطرها 1.2 cm بسرعة 3 m/s، احسب قطر فوهتها إذا كانت سرعة خروج الماء منها 27 m/s = ______",
-   "answer": "0.4 cm",
+   "prompt": "الكثافة = الكتلة ÷ ______",
+   "answer": "الحجم",
    "generated": true,
-   "sourcePage": 60,
-   "source": "printed",
-   "id": "g|sec-2|physics|ar|3#17"
+   "sourcePage": 49,
+   "source": "authored"
   },
   {
+   "id": "g|sec-2|physics|ar|3#19",
+   "lessonId": "g|sec-2|physics|ar|3",
+   "format": "mcq",
+   "prompt": "فى السريان الطبقى فإن خطوط الانسياب ............",
+   "options": [
+    "لا تتقاطع",
+    "تتقاطع دائمًا",
+    "تتلاشى",
+    "تصبح دوامات"
+   ],
+   "answer": "لا تتقاطع",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|3#20",
    "lessonId": "g|sec-2|physics|ar|3",
    "format": "blank",
-   "prompt": "شريان رئيسي يتشعب إلى 80 شعيرة نصف قطر كل منها 0.1 mm، فإذا كان نصف قطر الشريان 0.035 cm وسرعة سريان الدم به 0.044 m/s، احسب سرعة تدفق الدم في كل شعيرة دموية = ______",
-   "answer": "0.0067 m/s",
+   "prompt": "معادلة الاستمرارية لسائل غير قابل للانضغاط هى A₁v₁ = ______",
+   "answer": "A₂v₂",
    "generated": true,
-   "sourcePage": 60,
-   "source": "printed",
-   "id": "g|sec-2|physics|ar|3#18"
+   "sourcePage": 52,
+   "source": "authored"
   },
   {
+   "id": "g|sec-2|physics|ar|3#21",
+   "lessonId": "g|sec-2|physics|ar|3",
+   "format": "mcq",
+   "prompt": "سرعة سريان السائل عند أى نقطة فى الأنبوبة تتناسب ............ مع مساحة مقطع الأنبوبة عند تلك النقطة",
+   "options": [
+    "عكسيًا",
+    "طرديًا",
+    "طرديًا مع مربع",
+    "لا علاقة لها"
+   ],
+   "answer": "عكسيًا",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|3#22",
    "lessonId": "g|sec-2|physics|ar|3",
    "format": "blank",
-   "prompt": "مساحة مقطع أنبوبة عند نقطة A تساوي 10 cm² وعند نقطة أخرى B تساوي 2 cm²، فإذا كانت سرعة الماء عند A تساوي 12 m/s احسب سرعته عند B = ______",
-   "answer": "60 m/s",
+   "prompt": "وحدة معدل الانسياب الحجمى هى ______",
+   "answer": "m³/s",
    "generated": true,
-   "sourcePage": 60,
-   "source": "printed",
-   "id": "g|sec-2|physics|ar|3#19"
+   "sourcePage": 52,
+   "source": "authored"
   },
   {
+   "id": "g|sec-2|physics|ar|3#23",
+   "lessonId": "g|sec-2|physics|ar|3",
+   "format": "mcq",
+   "prompt": "تتزاحم خطوط الانسياب عند السرعات ............",
+   "options": [
+    "الكبيرة",
+    "الصغيرة",
+    "المتوسطة",
+    "المعدومة"
+   ],
+   "answer": "الكبيرة",
+   "generated": true,
+   "sourcePage": 51,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|3#24",
    "lessonId": "g|sec-2|physics|ar|3",
    "format": "blank",
-   "prompt": "مساحة مقطع أنبوبة مياه تدخل الطابق الأرضي هي 4 × 10−4 m2، وكانت سرعة الماء 2 m/s، احسب سرعة انسياب الماء في الطابق العلوي عندما تضيق هذه الأنبوبة بحيث تصبح مساحة مقطعها في الطابق العلوي 2 × 10−4 m2 = ______",
-   "answer": "4 m/s",
+   "prompt": "تنتج اللزوجة عن قوى ______ بين جزيئات المائع",
+   "answer": "التماسك",
    "generated": true,
-   "sourcePage": 60,
-   "source": "printed",
-   "id": "g|sec-2|physics|ar|3#20"
+   "sourcePage": 55,
+   "source": "authored"
   },
   {
+   "id": "g|sec-2|physics|ar|3#25",
    "lessonId": "g|sec-2|physics|ar|3",
-   "format": "open",
-   "prompt": "كيف يفسر مبدأ برنولي في الموائع المتحركة ظواهر تعتمد على الضغط في الموائع الساكنة؟",
-   "answer": "كلاهما تطبيق على أن الضغط يتغير بتغير العمق والسرعة، فالساكنة تدرس الضغط في نقطة ساكنة والمتحركة تربط الضغط بالسرعة.",
+   "format": "mcq",
+   "prompt": "أى السائلين ينساب أسرع عند صبه فى قمع : الكحول أم الجليسرين ؟",
+   "options": [
+    "الكحول",
+    "الجليسرين",
+    "كلاهما بالتساوى",
+    "لا يمكن تحديده"
+   ],
+   "answer": "الكحول",
    "generated": true,
-   "sourcePage": 47,
-   "source": "authored",
-   "sourceNote": "سؤال ربط بفصل سابق",
-   "id": "g|sec-2|physics|ar|3#21"
+   "sourcePage": 56,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|3#26",
+   "lessonId": "g|sec-2|physics|ar|3",
+   "format": "mcq",
+   "prompt": "تكون سرعة الدم فى الشعيرات الدموية بطيئة جدًا لأن مجموع مساحات مقاطعها ............",
+   "options": [
+    "كبير جدًا",
+    "صغير جدًا",
+    "يساوى مساحة الأورطى",
+    "متغير باستمرار"
+   ],
+   "answer": "كبير جدًا",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|3#27",
+   "lessonId": "g|sec-2|physics|ar|3",
+   "format": "blank",
+   "prompt": "السريان الذى تنزلق فيه طبقات السائل فى نعومة ويسر يسمى سريانًا ______",
+   "answer": "طبقيًا",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|3#28",
+   "lessonId": "g|sec-2|physics|ar|3",
+   "format": "blank",
+   "prompt": "الكثافة النسبية للزيت فى تجربة الأنبوبة ذات الشعبتين تُعين من قسمة ارتفاع عمود ______ على ارتفاع عمود الماء",
+   "answer": "الزيت",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
   },
   {
    "id": "g|sec-2|physics|ar|4#1",
@@ -969,23 +1501,180 @@
   {
    "id": "g|sec-2|physics|ar|4#11",
    "lessonId": "g|sec-2|physics|ar|4",
-   "format": "open",
-   "prompt": "أثبت أن الضغط P عند أي نقطة في باطن سائل على عمق h يتعين من العلاقة P = Pa + ρgh، حيث Pa الضغط الجوي وρ كثافة السائل وg عجلة الجاذبية الأرضية.",
-   "answer": "الضغط عند النقطة يساوي وزن عمود السائل فوقها مقسومًا على مساحة مقطعه مضافًا إليه ضغط السطح: وزن العمود = ρ A h g، والضغط الناتج عنه = ρgh، فيكون P = Pa + ρgh.",
+   "format": "mcq",
+   "prompt": "الضغط عند نقطة هو القوة المتوسطة المؤثرة عموديًا على وحدة ............",
+   "options": [
+    "المساحات المحيطة بالنقطة",
+    "الحجوم المحيطة بالنقطة",
+    "الأطوال المحيطة بالنقطة",
+    "الكتل المحيطة بالنقطة"
+   ],
+   "answer": "المساحات المحيطة بالنقطة",
    "generated": true,
-   "sourcePage": 77,
-   "source": "printed"
+   "sourcePage": 62,
+   "source": "authored"
   },
   {
+   "id": "g|sec-2|physics|ar|4#12",
    "lessonId": "g|sec-2|physics|ar|4",
-   "format": "open",
-   "prompt": "ما الفرق بين خواص الموائع الساكنة والمتحركة اللتين درستهما في فصلين متتاليين؟",
-   "answer": "الساكنة تتعامل مع الضغط وقاعدة أرخميدس والاتزان، والمتحركة مع معدل التدفق ومعادلة الاستمرارية وبرنولي.",
+   "format": "mcq",
+   "prompt": "وحدة قياس الضغط فى النظام الدولى هى ............",
+   "options": [
+    "N/m²",
+    "kg/m³",
+    "N·s",
+    "m/s²"
+   ],
+   "answer": "N/m²",
    "generated": true,
-   "sourcePage": 61,
-   "source": "authored",
-   "sourceNote": "سؤال ربط بفصل سابق",
-   "id": "g|sec-2|physics|ar|4#12"
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|4#13",
+   "lessonId": "g|sec-2|physics|ar|4",
+   "format": "blank",
+   "prompt": "الضغط الكلى عند نقطة فى باطن سائل على عمق h يتعين من العلاقة P = Pₐ + ______",
+   "answer": "ρgh",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|4#14",
+   "lessonId": "g|sec-2|physics|ar|4",
+   "format": "mcq",
+   "prompt": "جميع النقط التى تقع فى مستوى أفقى واحد فى باطن سائل متصل ............",
+   "options": [
+    "لها نفس الضغط",
+    "لها نفس الكثافة",
+    "تختلف فى الضغط بتغير الشكل",
+    "لا ضغط عليها"
+   ],
+   "answer": "لها نفس الضغط",
+   "generated": true,
+   "sourcePage": 65,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|4#15",
+   "lessonId": "g|sec-2|physics|ar|4",
+   "format": "blank",
+   "prompt": "يُصمم السد بحيث يزداد سُمكه عند ______ ليتحمل الضغط المتزايد مع زيادة العمق",
+   "answer": "قاعدته",
+   "generated": true,
+   "sourcePage": 65,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|4#16",
+   "lessonId": "g|sec-2|physics|ar|4",
+   "format": "mcq",
+   "prompt": "فى الأوانى المستطرقة يرتفع الماء إلى ............",
+   "options": [
+    "نفس المستوى",
+    "مستويات مختلفة",
+    "مستوى أقل فى الفرع الأوسع",
+    "مستوى أعلى فى الفرع الأضيق"
+   ],
+   "answer": "نفس المستوى",
+   "generated": true,
+   "sourcePage": 65,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|4#17",
+   "lessonId": "g|sec-2|physics|ar|4",
+   "format": "blank",
+   "prompt": "ارتفاع عمود الزئبق فى البارومتر البسيط عند سطح البحر يساوى حوالى ______ متر",
+   "answer": "0.76",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|4#18",
+   "lessonId": "g|sec-2|physics|ar|4",
+   "format": "mcq",
+   "prompt": "الحيز الموجود فوق سطح الزئبق فى أنبوبة تورشيلى يسمى ............",
+   "options": [
+    "فراغ تورشيلى",
+    "ضغط البخار",
+    "الفراغ الجزئى",
+    "الحيز الجوى"
+   ],
+   "answer": "فراغ تورشيلى",
+   "generated": true,
+   "sourcePage": 66,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|4#19",
+   "lessonId": "g|sec-2|physics|ar|4",
+   "format": "blank",
+   "prompt": "قاعدة ______ تنص على أن الضغط الخارجى المسلط على سائل محصور ينتقل بتمامه إلى جميع أجزاء السائل",
+   "answer": "باسكال",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|4#20",
+   "lessonId": "g|sec-2|physics|ar|4",
+   "format": "mcq",
+   "prompt": "المكبس المائى يعمل وفق قاعدة ............",
+   "options": [
+    "باسكال",
+    "أرخميدس",
+    "بويل",
+    "تورشيلى"
+   ],
+   "answer": "باسكال",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|4#21",
+   "lessonId": "g|sec-2|physics|ar|4",
+   "format": "blank",
+   "prompt": "المانومتر يقيس ______ الغاز فى المستودع",
+   "answer": "ضغط",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|4#22",
+   "lessonId": "g|sec-2|physics|ar|4",
+   "format": "mcq",
+   "prompt": "عندما يكون ضغط الغاز فى المستودع أكبر من الضغط الجوى فإن سطح السائل فى الفرع المتصل بالمستودع يكون ............ سطحه فى الفرع الخالص",
+   "options": [
+    "أعلى من",
+    "أدنى من",
+    "مساويًا ل",
+    "مستقلًا عن"
+   ],
+   "answer": "أعلى من",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|4#23",
+   "lessonId": "g|sec-2|physics|ar|4",
+   "format": "mcq",
+   "prompt": "القوة الناشئة عن ضغط السائل على أى سطح تكون ............",
+   "options": [
+    "عمودية على السطح",
+    "موازية للسطح",
+    "مائلة بزاوية 45 درجة",
+    "فى اتجاه حركة السائل"
+   ],
+   "answer": "عمودية على السطح",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
   },
   {
    "id": "g|sec-2|physics|ar|5#1",
@@ -1086,191 +1775,208 @@
    "source": "printed"
   },
   {
+   "id": "g|sec-2|physics|ar|5#7",
    "lessonId": "g|sec-2|physics|ar|5",
    "format": "blank",
-   "prompt": "إذا تضاعف ضغط كمية معينة من غاز عندما تكون درجة الحرارة ثابتة، فإن الحجم ______",
-   "answer": "ينقص إلى النصف",
+   "prompt": "قانون بويل : عند ثبوت درجة الحرارة يكون حاصل ضرب ضغط الغاز فى حجمه مقدارًا ______",
+   "answer": "ثابتًا",
    "generated": true,
-   "sourcePage": 97,
-   "source": "printed",
-   "id": "g|sec-2|physics|ar|5#7"
+   "sourcePage": 84,
+   "source": "authored"
   },
   {
-   "lessonId": "g|sec-2|physics|ar|5",
-   "format": "blank",
-   "prompt": "إذا كان ضغط الغاز ثابتًا وقلّت درجة حرارته على تدريج كلڤن إلى النصف، فإن حجمه ______",
-   "answer": "ينقص إلى النصف",
-   "generated": true,
-   "sourcePage": 97,
-   "source": "printed",
-   "id": "g|sec-2|physics|ar|5#8"
-  },
-  {
+   "id": "g|sec-2|physics|ar|5#8",
    "lessonId": "g|sec-2|physics|ar|5",
    "format": "mcq",
-   "prompt": "فيما يلي بعض العبارات التي سجلها طالب لما يحدث عند زيادة درجة حرارة إطار سيارة مملوء بالهواء: (I) زيادة ضغط الهواء داخل الإطار (II) زيادة حجم الهواء داخل الإطار (III) نقص مساحة سطح الجزء الملاصقة للطريق. أي هذه العبارات يتفق مع ما درسته؟",
+   "prompt": "الحركة العشوائية المستمرة لجزيئات الغاز يمكن إدراكها من خلال ............",
    "options": [
-    "العبارات كلها صحيحة",
-    "العبارتان (I)، (II) صحيحتان",
-    "العبارة (III) فقط صحيحة",
-    "العبارتان (I)، (III) صحيحتان"
+    "الحركة البراونية",
+    "قانون بويل",
+    "قانون شارل",
+    "التمدد الحرارى"
    ],
-   "answer": "العبارتان (I)، (II) صحيحتان",
+   "answer": "الحركة البراونية",
    "generated": true,
-   "sourcePage": 97,
-   "source": "printed",
-   "id": "g|sec-2|physics|ar|5#9"
+   "sourcePage": 81,
+   "source": "authored"
   },
   {
+   "id": "g|sec-2|physics|ar|5#9",
+   "lessonId": "g|sec-2|physics|ar|5",
+   "format": "blank",
+   "prompt": "المسافات الفاصلة بين جزيئات الغاز تُعرف بالمسافات ______",
+   "answer": "الجزيئية",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|5#10",
    "lessonId": "g|sec-2|physics|ar|5",
    "format": "mcq",
-   "prompt": "درجة حرارة جسم الإنسان على مقياس كلڤن لدرجات الحرارة تساوي تقريبًا .........",
+   "prompt": "قابلية الغازات للانضغاط تفسرها ............",
    "options": [
-    "310 K",
-    "37 K",
-    "100 K",
-    "373 K"
+    "المسافات الجزيئية الكبيرة",
+    "قوى التماسك القوية",
+    "صغر حجم الجزيئات",
+    "الحركة التذبذبية"
    ],
-   "answer": "310 K",
+   "answer": "المسافات الجزيئية الكبيرة",
    "generated": true,
-   "sourcePage": 97,
-   "source": "printed",
-   "id": "g|sec-2|physics|ar|5#10"
+   "sourcePage": 82,
+   "source": "authored"
   },
   {
+   "id": "g|sec-2|physics|ar|5#11",
+   "lessonId": "g|sec-2|physics|ar|5",
+   "format": "blank",
+   "prompt": "قانون شارل يربط بين حجم الغاز ودرجة حرارته عند ثبوت ______",
+   "answer": "الضغط",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|5#12",
    "lessonId": "g|sec-2|physics|ar|5",
    "format": "mcq",
-   "prompt": "يتضاعف ضغط كمية من الغاز عند 10°C إذا تم تسخين كمية الغاز تحت حجم ثابت إلى .........",
+   "prompt": "قانون الضغط (جاى لوساك) يربط بين ضغط الغاز ودرجة حرارته عند ثبوت ............",
    "options": [
-    "20°C",
-    "80°C",
-    "410°C",
-    "293°C"
+    "الحجم",
+    "الكتلة",
+    "الكثافة",
+    "اللزوجة"
    ],
-   "answer": "293°C",
+   "answer": "الحجم",
    "generated": true,
-   "sourcePage": 97,
-   "source": "printed",
-   "id": "g|sec-2|physics|ar|5#11"
+   "sourcePage": 82,
+   "source": "authored"
   },
   {
+   "id": "g|sec-2|physics|ar|5#13",
+   "lessonId": "g|sec-2|physics|ar|5",
+   "format": "blank",
+   "prompt": "مقياس كلفن لدرجة الحرارة يبدأ من ______ المطلق",
+   "answer": "الصفر",
+   "generated": true,
+   "sourcePage": 90,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|5#14",
    "lessonId": "g|sec-2|physics|ar|5",
    "format": "mcq",
-   "prompt": "إذا انضغط مقدار من غاز يبلغ إلى نصف حجمه الأصلي عند ثبوت درجة الحرارة فإن .........",
+   "prompt": "العالم النبات الأسكتلندى الذى كان أول من اكتشف الحركة البراونية هو ............",
    "options": [
-    "كتلة الغاز ستتضاعف",
-    "كثافة الغاز تنقص إلى نصف قيمتها",
-    "ضغط الغاز سيصل إلى النصف",
-    "ضغط الغاز سيتضاعف"
+    "براون",
+    "جولى",
+    "بويل",
+    "شارل"
    ],
-   "answer": "ضغط الغاز سيتضاعف",
+   "answer": "براون",
    "generated": true,
-   "sourcePage": 98,
-   "source": "printed",
-   "id": "g|sec-2|physics|ar|5#12"
+   "sourcePage": 81,
+   "source": "authored"
   },
   {
+   "id": "g|sec-2|physics|ar|5#15",
    "lessonId": "g|sec-2|physics|ar|5",
    "format": "blank",
-   "prompt": "لتر من غاز في 10°C رفعت درجة حرارته وهو ثابت الضغط، فأوجد حجمه عند 293°C = ______",
-   "answer": "2 Liter",
-   "generated": true,
-   "sourcePage": 98,
-   "source": "printed",
-   "id": "g|sec-2|physics|ar|5#13"
-  },
-  {
-   "lessonId": "g|sec-2|physics|ar|5",
-   "format": "blank",
-   "prompt": "إناء مغلق به هواء في درجة 0°C برد إلى (-91°C) فصار الضغط به 40 cm Hg، فكم يكون ضغط الهواء عند 0°C؟ = ______",
-   "answer": "60 cm Hg",
-   "generated": true,
-   "sourcePage": 98,
-   "source": "printed",
-   "id": "g|sec-2|physics|ar|5#14"
-  },
-  {
-   "lessonId": "g|sec-2|physics|ar|5",
-   "format": "blank",
-   "prompt": "كمية من الأكسجين تشتغل في 91°C وتحت ضغط 84 cm Hg حجمًا مقداره 760 cm³، فكم يكون حجمها في درجة 0°C وتحت ضغط 76 cm Hg (في معدل الضغط ودرجة الحرارة STP)؟ = ______",
-   "answer": "630 cm³",
-   "generated": true,
-   "sourcePage": 98,
-   "source": "printed",
-   "id": "g|sec-2|physics|ar|5#15"
-  },
-  {
-   "lessonId": "g|sec-2|physics|ar|5",
-   "format": "blank",
-   "prompt": "دورق به هواء سخن من 15°C إلى 87°C، فكم نسبة حجم ما خرج منه من الهواء إلى ما كان موجودًا به؟ = ______",
-   "answer": "25%",
-   "generated": true,
-   "sourcePage": 98,
-   "source": "printed",
-   "id": "g|sec-2|physics|ar|5#16"
-  },
-  {
-   "lessonId": "g|sec-2|physics|ar|5",
-   "format": "blank",
-   "prompt": "إطار سيارة به هواء ضغطه 1.5 atm في يوم كانت درجة حرارته (-3°C)، احسب ضغط الهواء في الإطار عندما ترتفع درجة الحرارة إلى 51°C بفرض ثبوت الحجم = ______",
-   "answer": "1.8 atm",
-   "generated": true,
-   "sourcePage": 98,
-   "source": "printed",
-   "id": "g|sec-2|physics|ar|5#17"
-  },
-  {
-   "lessonId": "g|sec-2|physics|ar|5",
-   "format": "blank",
-   "prompt": "فقاعة من الهواء على عمق 10.13 m تحت سطح ماء عذب حجمها 28 cm³، احسب حجمها قبل أن تصل إلى سطح الماء مباشرة بفرض أن درجة حرارة الماء عند العمق المشار إليه هي 7°C ودرجة الحرارة عند السطح 27°C = ______",
-   "answer": "60 cm³",
-   "generated": true,
-   "sourcePage": 98,
-   "source": "printed",
-   "id": "g|sec-2|physics|ar|5#18"
-  },
-  {
-   "lessonId": "g|sec-2|physics|ar|5",
-   "format": "open",
-   "prompt": "كيف تُستخدم خواص الموائع في تفسير قوانين الغازات؟",
-   "answer": "الغاز مائع يُطبَّق عليه سلوك الموائع، فقوانين الغازات تربط بين ضغطه وحجمه ودرجة حرارته بناءً على المفاهيم السابقة.",
+   "prompt": "تتحرك جزيئات الجسم الصلب حركة ______ فقط",
+   "answer": "تذبذبية",
    "generated": true,
    "sourcePage": 80,
-   "source": "authored",
-   "sourceNote": "سؤال ربط بفصل سابق",
-   "id": "g|sec-2|physics|ar|5#19"
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|5#16",
+   "lessonId": "g|sec-2|physics|ar|5",
+   "format": "mcq",
+   "prompt": "فى أى حالة من حالات المادة تتحرك الجزيئات حركة انتقالية عشوائية ؟",
+   "options": [
+    "الحالة الغازية",
+    "الحالة السائلة",
+    "الحالة الصلبة",
+    "فى الحالات الثلاث"
+   ],
+   "answer": "الحالة الغازية",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|5#17",
+   "lessonId": "g|sec-2|physics|ar|5",
+   "format": "blank",
+   "prompt": "الحجوم المتساوية من الغازات المختلفة تتمدد بمقادير ______ إذا ارتفعت درجة حرارتها بنفس المقدار مع ثبوت الضغط",
+   "answer": "متساوية",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|5#18",
+   "lessonId": "g|sec-2|physics|ar|5",
+   "format": "mcq",
+   "prompt": "فى تجربة أنبوبة الزئبق لدراسة قانون بويل نرسم علاقة بيانية بين حجم الغاز ومقلوب الضغط فنحصل على ............",
+   "options": [
+    "خط مستقيم",
+    "منحنى مغلق",
+    "خط متعرج",
+    "نقطة واحدة"
+   ],
+   "answer": "خط مستقيم",
+   "generated": true,
+   "sourcePage": 85,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|physics|ar|5#19",
+   "lessonId": "g|sec-2|physics|ar|5",
+   "format": "mcq",
+   "prompt": "الغازات تتمدد بالحرارة وتنكمش بالبرودة ، وهذا يعنى أن حجم الغاز يتناسب ............ مع درجة حرارته المطلقة عند ثبوت ضغطه",
+   "options": [
+    "طرديًا",
+    "عكسيًا",
+    "طرديًا مع مربع",
+    "لا يتناسب معها"
+   ],
+   "answer": "طرديًا",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "authored"
   }
  ],
  "perLesson": [
   {
    "lessonId": "g|sec-2|physics|ar|0",
    "title": "الفصل الأول: القياس الفيزيائي",
-   "count": 3
+   "count": 21
   },
   {
    "lessonId": "g|sec-2|physics|ar|1",
    "title": "الفصل الثاني: الحركة في خط مستقيم",
-   "count": 5
+   "count": 19
   },
   {
    "lessonId": "g|sec-2|physics|ar|2",
    "title": "الفصل الثالث: القوة والحركة",
-   "count": 3
+   "count": 15
   },
   {
    "lessonId": "g|sec-2|physics|ar|3",
    "title": "الفصل الرابع: خواص الموائع المتحركة",
-   "count": 5
+   "count": 16
   },
   {
    "lessonId": "g|sec-2|physics|ar|4",
    "title": "الفصل الخامس: خواص الموائع الساكنة",
-   "count": 4
+   "count": 17
   },
   {
    "lessonId": "g|sec-2|physics|ar|5",
    "title": "الفصل السادس: قوانين الغازات",
-   "count": 18
+   "count": 19
   }
  ],
  "lessons": [
