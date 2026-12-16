@@ -3695,7 +3695,7 @@
    "id": "g|sec-3|math-applied|fr|7#25",
    "lessonId": "g|sec-3|math-applied|fr|7",
    "format": "blank",
-   "prompt": "Si r = (3t^2, 1t) alors v = ______",
+   "prompt": "Si r = (3t^2, t) alors v = ______",
    "answer": "(6t, 1)",
    "generated": true,
    "sourcePage": 70,
@@ -3705,7 +3705,7 @@
    "id": "g|sec-3|math-applied|fr|7#26",
    "lessonId": "g|sec-3|math-applied|fr|7",
    "format": "blank",
-   "prompt": "Si r = (1t^2, 4t) alors v = ______",
+   "prompt": "Si r = (t^2, 4t) alors v = ______",
    "answer": "(2t, 4)",
    "generated": true,
    "sourcePage": 70,
@@ -3735,7 +3735,7 @@
    "id": "g|sec-3|math-applied|fr|7#29",
    "lessonId": "g|sec-3|math-applied|fr|7",
    "format": "blank",
-   "prompt": "Si r = (3t^2, 1t) alors a = ______",
+   "prompt": "Si r = (3t^2, t) alors a = ______",
    "answer": "(6, 0)",
    "generated": true,
    "sourcePage": 70,
@@ -3745,7 +3745,7 @@
    "id": "g|sec-3|math-applied|fr|7#30",
    "lessonId": "g|sec-3|math-applied|fr|7",
    "format": "blank",
-   "prompt": "Si r = (1t^2, 4t) alors a = ______",
+   "prompt": "Si r = (t^2, 4t) alors a = ______",
    "answer": "(2, 0)",
    "generated": true,
    "sourcePage": 70,
@@ -3796,7 +3796,7 @@
    "lessonId": "g|sec-3|math-applied|fr|7",
    "format": "blank",
    "prompt": "Si v = (1, 2t) alors r égale ______ + constante",
-   "answer": "(1t, 2t^2/2)",
+   "answer": "(t, 2t^2/2)",
    "generated": true,
    "sourcePage": 70,
    "source": "authored"
@@ -3805,8 +3805,8 @@
    "id": "g|sec-3|math-applied|fr|7#36",
    "lessonId": "g|sec-3|math-applied|fr|7",
    "format": "blank",
-   "prompt": "Si v = (2, 1t) alors r égale ______ + constante",
-   "answer": "(2t, 1t^2/2)",
+   "prompt": "Si v = (2, t) alors r égale ______ + constante",
+   "answer": "(2t, t^2/2)",
    "generated": true,
    "sourcePage": 70,
    "source": "authored"
@@ -3815,8 +3815,8 @@
    "id": "g|sec-3|math-applied|fr|7#37",
    "lessonId": "g|sec-3|math-applied|fr|7",
    "format": "blank",
-   "prompt": "Si v = (3, 1t) alors r égale ______ + constante",
-   "answer": "(3t, 1t^2/2)",
+   "prompt": "Si v = (3, t) alors r égale ______ + constante",
+   "answer": "(3t, t^2/2)",
    "generated": true,
    "sourcePage": 70,
    "source": "authored"
@@ -3826,7 +3826,7 @@
    "lessonId": "g|sec-3|math-applied|fr|7",
    "format": "blank",
    "prompt": "Si v = (1, 3t) alors r égale ______ + constante",
-   "answer": "(1t, 3t^2/2)",
+   "answer": "(t, 3t^2/2)",
    "generated": true,
    "sourcePage": 70,
    "source": "authored"
@@ -3928,6 +3928,66 @@
   {
    "id": "g|sec-3|math-applied|fr|7#46",
    "lessonId": "g|sec-3|math-applied|fr|7",
+   "format": "blank",
+   "prompt": "Si r = (3t^2, 1t) alors v = ______",
+   "answer": "(6t, 1)",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|7#47",
+   "lessonId": "g|sec-3|math-applied|fr|7",
+   "format": "blank",
+   "prompt": "Si r = (1t^2, 4t) alors v = ______",
+   "answer": "(2t, 4)",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|7#48",
+   "lessonId": "g|sec-3|math-applied|fr|7",
+   "format": "blank",
+   "prompt": "Si r = (3t^2, 1t) alors a = ______",
+   "answer": "(6, 0)",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|7#49",
+   "lessonId": "g|sec-3|math-applied|fr|7",
+   "format": "blank",
+   "prompt": "Si r = (1t^2, 4t) alors a = ______",
+   "answer": "(2, 0)",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|7#50",
+   "lessonId": "g|sec-3|math-applied|fr|7",
+   "format": "blank",
+   "prompt": "Si v = (2, 1t) alors r égale ______ + constante",
+   "answer": "(2t, 1t^2/2)",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|7#51",
+   "lessonId": "g|sec-3|math-applied|fr|7",
+   "format": "blank",
+   "prompt": "Si v = (3, 1t) alors r égale ______ + constante",
+   "answer": "(3t, 1t^2/2)",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|fr|7#52",
+   "lessonId": "g|sec-3|math-applied|fr|7",
    "format": "mcq",
    "prompt": "La vitesse d'une particule en mouvement rectiligne est donnée par :",
    "options": [
@@ -3941,7 +4001,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|7#47",
+   "id": "g|sec-3|math-applied|fr|7#53",
    "lessonId": "g|sec-3|math-applied|fr|7",
    "format": "blank",
    "prompt": "L'accélération d'une particule est a = ______ .",
@@ -3951,7 +4011,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|7#48",
+   "id": "g|sec-3|math-applied|fr|7#54",
    "lessonId": "g|sec-3|math-applied|fr|7",
    "format": "mcq",
    "prompt": "La distance parcourue par la particule pendant un intervalle de temps est égale à :",
@@ -3966,7 +4026,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|7#49",
+   "id": "g|sec-3|math-applied|fr|7#55",
    "lessonId": "g|sec-3|math-applied|fr|7",
    "format": "blank",
    "prompt": "Dans l'exemple de la leçon, avec D = 49t - 4,9t2, la pierre atteint sa hauteur maximale quand V = 0 à t = ______ secondes.",
@@ -3976,7 +4036,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|7#50",
+   "id": "g|sec-3|math-applied|fr|7#56",
    "lessonId": "g|sec-3|math-applied|fr|7",
    "format": "mcq",
    "prompt": "Dans le même exemple, la hauteur maximale atteinte par la pierre est :",
@@ -3991,7 +4051,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|fr|7#51",
+   "id": "g|sec-3|math-applied|fr|7#57",
    "lessonId": "g|sec-3|math-applied|fr|7",
    "format": "mcq",
    "prompt": "La position d'une particule en mouvement est :",
@@ -4330,7 +4390,7 @@
    "lessonId": "g|sec-3|math-applied|fr|8",
    "format": "blank",
    "prompt": "Si a = 2t et u = 10 alors v = ______",
-   "answer": "1t^2 + 10",
+   "answer": "t^2 + 10",
    "generated": true,
    "sourcePage": 86,
    "source": "authored"
@@ -6975,7 +7035,7 @@
   {
    "lessonId": "g|sec-3|math-applied|fr|7",
    "title": "1 - 1 Dérivée et intégral de fonctions vectorielles",
-   "count": 48
+   "count": 54
   },
   {
    "lessonId": "g|sec-3|math-applied|fr|8",

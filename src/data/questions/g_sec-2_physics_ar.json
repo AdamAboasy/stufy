@@ -7,7 +7,7 @@
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
    "prompt": "أكمل الجدول: الكمية الفيزيائية «السرعة» — وحدة القياس ....... وصيغة الأبعاد .......",
-   "answer": "السرعة: وحدة القياس m/s وصيغة الأبعاد LT−1. (وهو أول صف في جدول الكتاب: الكمية / وحدة القياس / صيغة الأبعاد.)",
+   "answer": "السرعة: وحدة القياس m/s وصيغة الأبعاد LT⁻¹. (وهو أول صف في جدول الكتاب: الكمية / وحدة القياس / صيغة الأبعاد.)",
    "generated": true,
    "sourcePage": 22,
    "source": "printed"
@@ -16,8 +16,8 @@
    "id": "g|sec-2|physics|ar|0#2",
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
-   "prompt": "أكمل الجدول: وحدة القياس m/s2 تقابل كمية فيزيائية هي ....... وصيغة أبعادها .......",
-   "answer": "العجلة، وصيغة أبعادها LT−2.",
+   "prompt": "أكمل الجدول: وحدة القياس m/s² تقابل كمية فيزيائية هي ....... وصيغة أبعادها .......",
+   "answer": "العجلة، وصيغة أبعادها LT⁻².",
    "generated": true,
    "sourcePage": 22,
    "source": "printed"
@@ -26,8 +26,8 @@
    "id": "g|sec-2|physics|ar|0#3",
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
-   "prompt": "أكمل الجدول: صيغة الأبعاد MLT−2 تقابل كمية فيزيائية هي ....... ووحدتها .......",
-   "answer": "القوة، ووحدتها kg·m/s2 أي النيوتن (N).",
+   "prompt": "أكمل الجدول: صيغة الأبعاد MLT⁻² تقابل كمية فيزيائية هي ....... ووحدتها .......",
+   "answer": "القوة، ووحدتها kg·m/s² أي النيوتن (N).",
    "generated": true,
    "sourcePage": 22,
    "source": "printed"
@@ -37,7 +37,7 @@
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
    "prompt": "أكمل الجدول: الكمية الفيزيائية «الكثافة» — وحدة القياس ....... وصيغة الأبعاد .......",
-   "answer": "الكثافة: وحدة القياس kg/m3 وصيغة الأبعاد ML−3.",
+   "answer": "الكثافة: وحدة القياس kg/m³ وصيغة الأبعاد ML⁻³.",
    "generated": true,
    "sourcePage": 22,
    "source": "printed"
@@ -80,12 +80,12 @@
    "format": "mcq",
    "prompt": "معادلة أبعاد العجلة هي ............",
    "options": [
-    "L2T−1",
-    "LT−2",
-    "LT−1",
+    "L²T⁻¹",
+    "LT⁻²",
+    "LT⁻¹",
     "LT"
    ],
-   "answer": "LT−2",
+   "answer": "LT⁻²",
    "generated": true,
    "sourcePage": 22,
    "source": "printed"
@@ -124,8 +124,8 @@
    "id": "g|sec-2|physics|ar|0#11",
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
-   "prompt": "إذا علمت أن الشغل = 1⁄2mv2، استنتج صيغة أبعاد الشغل.",
-   "answer": "أبعاد m هي M، وأبعاد v2 هي (LT−1)2 = L2T−2، والكسر 1⁄2 عدد بلا أبعاد. إذن أبعاد الشغل = M L2 T−2.",
+   "prompt": "إذا علمت أن الشغل = ½mv²، استنتج صيغة أبعاد الشغل.",
+   "answer": "أبعاد m هي M، وأبعاد v² هي (LT⁻¹)² = L²T⁻²، والكسر ½ عدد بلا أبعاد. إذن أبعاد الشغل = M L² T⁻².",
    "generated": true,
    "sourcePage": 22,
    "source": "printed"
@@ -135,7 +135,7 @@
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
    "prompt": "اكتب صيغة أبعاد كل من: القوة، الشغل، الضغط (يساوي القوة على المساحة).",
-   "answer": "القوة = كتلة × عجلة = M L T−2. الشغل = قوة × إزاحة = M L2 T−2. الضغط = قوة / مساحة = M L−1 T−2.",
+   "answer": "القوة = كتلة × عجلة = M L T⁻². الشغل = قوة × إزاحة = M L² T⁻². الضغط = قوة / مساحة = M L⁻¹ T⁻².",
    "generated": true,
    "sourcePage": 22,
    "source": "printed"
@@ -144,8 +144,8 @@
    "id": "g|sec-2|physics|ar|0#13",
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
-   "prompt": "في امتحان مادة الفيزياء كتب طالب المعادلة: (السرعة بوحدة m/s) = (العجلة بوحدة m/s2) × (الزمن بوحدة s). استخدم صيغة الأبعاد لإثبات صحة هذه العلاقة.",
-   "answer": "الطرف الأيمن: أبعاد العجلة × أبعاد الزمن = LT−2 × T = LT−1، وهي نفس أبعاد السرعة (الطرف الأيسر)، فالعلاقة صحيحة من حيث الأبعاد.",
+   "prompt": "في امتحان مادة الفيزياء كتب طالب المعادلة: (السرعة بوحدة m/s) = (العجلة بوحدة m/s²) × (الزمن بوحدة s). استخدم صيغة الأبعاد لإثبات صحة هذه العلاقة.",
+   "answer": "الطرف الأيمن: أبعاد العجلة × أبعاد الزمن = LT⁻² × T = LT⁻¹، وهي نفس أبعاد السرعة (الطرف الأيسر)، فالعلاقة صحيحة من حيث الأبعاد.",
    "generated": true,
    "sourcePage": 22,
    "source": "printed"
@@ -154,8 +154,8 @@
    "id": "g|sec-2|physics|ar|0#14",
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
-   "prompt": "وضع أينشتاين معادلته الشهيرة E = mc2 حيث (c) سرعة الضوء و(m) الكتلة. استخدم هذه المعادلة لاستنتاج وحدات النظام الدولي SI للمقدار (E).",
-   "answer": "وحدة الكتلة kg ووحدة السرعة m/s، إذن وحدة E = kg × (m/s)2 = kg·m2/s2، وهي الجول (J).",
+   "prompt": "وضع أينشتاين معادلته الشهيرة E = mc² حيث (c) سرعة الضوء و(m) الكتلة. استخدم هذه المعادلة لاستنتاج وحدات النظام الدولي SI للمقدار (E).",
+   "answer": "وحدة الكتلة kg ووحدة السرعة m/s، إذن وحدة E = kg × (m/s)² = kg·m²/s²، وهي الجول (J).",
    "generated": true,
    "sourcePage": 23,
    "source": "printed"
@@ -164,8 +164,8 @@
    "id": "g|sec-2|physics|ar|0#15",
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
-   "prompt": "مستعينًا بصيغة الأبعاد للكميات الفيزيائية، تحقق من إمكانية صحة العلاقة P = Pa + ρgh حيث (P) الضغط الكلي عند نقطة في باطن سائل، (Pa) الضغط الجوي، (ρ) كثافة السائل، (g) عجلة الجاذبية الأرضية، (h) عمق النقطة.",
-   "answer": "أبعاد Pa = M L−1 T−2. وأبعاد ρgh = (M L−3)(L T−2)(L) = M L−1 T−2، وهي نفس أبعاد الضغط، فلا يمكن جمع كميتين مختلفتي الأبعاد، والعلاقة صحيحة من حيث الأبعاد.",
+   "prompt": "مستعينًا بصيغة الأبعاد للكميات الفيزيائية، تحقق من إمكانية صحة العلاقة P = Pₐ + ρgh حيث (P) الضغط الكلي عند نقطة في باطن سائل، (Pₐ) الضغط الجوي، (ρ) كثافة السائل، (g) عجلة الجاذبية الأرضية، (h) عمق النقطة.",
+   "answer": "أبعاد Pₐ = M L⁻¹ T⁻². وأبعاد ρgh = (M L⁻³)(L T⁻²)(L) = M L⁻¹ T⁻²، وهي نفس أبعاد الضغط، فلا يمكن جمع كميتين مختلفتي الأبعاد، والعلاقة صحيحة من حيث الأبعاد.",
    "generated": true,
    "sourcePage": 23,
    "source": "printed"
@@ -185,7 +185,7 @@
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
    "prompt": "اكتب القراءة الآتية مستخدمًا الصيغة المعيارية في كتابة الأعداد: كتلة الفيل تعادل 5000 kg.",
-   "answer": "5 × 103 kg",
+   "answer": "5 × 10³ kg",
    "generated": true,
    "sourcePage": 23,
    "source": "printed"
@@ -195,7 +195,7 @@
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
    "prompt": "اكتب القراءة الآتية مستخدمًا الصيغة المعيارية في كتابة الأعداد: سرعة الضوء في الفراغ تساوي تقريبًا 300000000 m/s.",
-   "answer": "3 × 108 m/s",
+   "answer": "3 × 10⁸ m/s",
    "generated": true,
    "sourcePage": 23,
    "source": "printed"
@@ -205,7 +205,7 @@
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
    "prompt": "اكتب القراءة الآتية مستخدمًا الصيغة المعيارية في كتابة الأعداد: نصف قطر الكرة الأرضية 6000000 m.",
-   "answer": "6 × 106 m",
+   "answer": "6 × 10⁶ m",
    "generated": true,
    "sourcePage": 23,
    "source": "printed"
@@ -215,7 +215,7 @@
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
    "prompt": "اكتب القراءة الآتية مستخدمًا الصيغة المعيارية في كتابة الأعداد: نصف قطر ذرة الهيدروجين 0.00000000005 m.",
-   "answer": "5 × 10−11 m",
+   "answer": "5 × 10⁻¹¹ m",
    "generated": true,
    "sourcePage": 23,
    "source": "printed"
@@ -225,7 +225,7 @@
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
    "prompt": "عبّر عن 1 mg بالكيلوجرام مستخدمًا الصيغة المعيارية.",
-   "answer": "1 × 10−6 kg",
+   "answer": "1 × 10⁻⁶ kg",
    "generated": true,
    "sourcePage": 23,
    "source": "printed"
@@ -234,8 +234,8 @@
    "id": "g|sec-2|physics|ar|0#22",
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
-   "prompt": "عبّر عن 3 × 109 s بالمللي ثانية مستخدمًا الصيغة المعيارية.",
-   "answer": "3 × 10−6 ms، لأن المللي ثانية = 10−3 s",
+   "prompt": "عبّر عن 3 × 10⁹ s بالمللي ثانية مستخدمًا الصيغة المعيارية.",
+   "answer": "3 × 10⁻⁶ ms، لأن المللي ثانية = 10⁻³ s",
    "generated": true,
    "sourcePage": 23,
    "source": "printed"
@@ -245,7 +245,7 @@
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
    "prompt": "عبّر عن 88 km بالمتر مستخدمًا الصيغة المعيارية.",
-   "answer": "8.8 × 104 m",
+   "answer": "8.8 × 10⁴ m",
    "generated": true,
    "sourcePage": 23,
    "source": "printed"
@@ -255,13 +255,103 @@
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
    "prompt": "إذا كان قطر شعرة رأس الإنسان في حدود 0.05 mm، فاحسب هذا القطر بالمتر.",
-   "answer": "5 × 10−5 m",
+   "answer": "5 × 10⁻⁵ m",
    "generated": true,
    "sourcePage": 23,
    "source": "printed"
   },
   {
    "id": "g|sec-2|physics|ar|0#25",
+   "lessonId": "g|sec-2|physics|ar|0",
+   "format": "open",
+   "prompt": "نصف قطر كوكب زحل يساوي 5.85 × 10⁷ m وكتلته 5.68 × 10²⁶ kg. احسب كثافة مادة الكوكب بوحدة g/cm³.",
+   "answer": "الحجم = (4/3)π r³ = (4/3)π (5.85 × 10⁷)³ ≈ 8.39 × 10²³ m³، والكثافة = 5.68 × 10²⁶ / 8.39 × 10²³ ≈ 677 kg/m³ = 0.677 g/cm³",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|physics|ar|0#26",
+   "lessonId": "g|sec-2|physics|ar|0",
+   "format": "open",
+   "prompt": "نصف قطر كوكب زحل يساوي 5.85 × 10⁷ m. احسب مساحة سطح الكوكب بوحدة m².",
+   "answer": "المساحة = 4π r² = 4π (5.85 × 10⁷)² ≈ 4.3 × 10¹⁶ m²",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|physics|ar|0#27",
+   "lessonId": "g|sec-2|physics|ar|0",
+   "format": "open",
+   "prompt": "أكمل الجدول: وحدة القياس m/s2 تقابل كمية فيزيائية هي ....... وصيغة أبعادها .......",
+   "answer": "العجلة، وصيغة أبعادها LT−2.",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|physics|ar|0#28",
+   "lessonId": "g|sec-2|physics|ar|0",
+   "format": "open",
+   "prompt": "أكمل الجدول: صيغة الأبعاد MLT−2 تقابل كمية فيزيائية هي ....... ووحدتها .......",
+   "answer": "القوة، ووحدتها kg·m/s2 أي النيوتن (N).",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|physics|ar|0#29",
+   "lessonId": "g|sec-2|physics|ar|0",
+   "format": "open",
+   "prompt": "إذا علمت أن الشغل = 1⁄2mv2، استنتج صيغة أبعاد الشغل.",
+   "answer": "أبعاد m هي M، وأبعاد v2 هي (LT−1)2 = L2T−2، والكسر 1⁄2 عدد بلا أبعاد. إذن أبعاد الشغل = M L2 T−2.",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|physics|ar|0#30",
+   "lessonId": "g|sec-2|physics|ar|0",
+   "format": "open",
+   "prompt": "في امتحان مادة الفيزياء كتب طالب المعادلة: (السرعة بوحدة m/s) = (العجلة بوحدة m/s2) × (الزمن بوحدة s). استخدم صيغة الأبعاد لإثبات صحة هذه العلاقة.",
+   "answer": "الطرف الأيمن: أبعاد العجلة × أبعاد الزمن = LT−2 × T = LT−1، وهي نفس أبعاد السرعة (الطرف الأيسر)، فالعلاقة صحيحة من حيث الأبعاد.",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|physics|ar|0#31",
+   "lessonId": "g|sec-2|physics|ar|0",
+   "format": "open",
+   "prompt": "وضع أينشتاين معادلته الشهيرة E = mc2 حيث (c) سرعة الضوء و(m) الكتلة. استخدم هذه المعادلة لاستنتاج وحدات النظام الدولي SI للمقدار (E).",
+   "answer": "وحدة الكتلة kg ووحدة السرعة m/s، إذن وحدة E = kg × (m/s)2 = kg·m2/s2، وهي الجول (J).",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|physics|ar|0#32",
+   "lessonId": "g|sec-2|physics|ar|0",
+   "format": "open",
+   "prompt": "مستعينًا بصيغة الأبعاد للكميات الفيزيائية، تحقق من إمكانية صحة العلاقة P = Pa + ρgh حيث (P) الضغط الكلي عند نقطة في باطن سائل، (Pa) الضغط الجوي، (ρ) كثافة السائل، (g) عجلة الجاذبية الأرضية، (h) عمق النقطة.",
+   "answer": "أبعاد Pa = M L−1 T−2. وأبعاد ρgh = (M L−3)(L T−2)(L) = M L−1 T−2، وهي نفس أبعاد الضغط، فلا يمكن جمع كميتين مختلفتي الأبعاد، والعلاقة صحيحة من حيث الأبعاد.",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|physics|ar|0#33",
+   "lessonId": "g|sec-2|physics|ar|0",
+   "format": "open",
+   "prompt": "عبّر عن 3 × 109 s بالمللي ثانية مستخدمًا الصيغة المعيارية.",
+   "answer": "3 × 10−6 ms، لأن المللي ثانية = 10−3 s",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|physics|ar|0#34",
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
    "prompt": "نصف قطر كوكب زحل يساوي 5.85 × 107 m وكتلته 5.68 × 1026 kg. احسب كثافة مادة الكوكب بوحدة g/cm3.",
@@ -271,7 +361,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|ar|0#26",
+   "id": "g|sec-2|physics|ar|0#35",
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
    "prompt": "نصف قطر كوكب زحل يساوي 5.85 × 107 m. احسب مساحة سطح الكوكب بوحدة m2.",
@@ -281,7 +371,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|ar|0#27",
+   "id": "g|sec-2|physics|ar|0#36",
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
    "prompt": "أكمل: الكمية الفيزيائية «السرعة» — وحدة القياس ....... وصيغة الأبعاد .......",
@@ -291,7 +381,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|ar|0#28",
+   "id": "g|sec-2|physics|ar|0#37",
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
    "prompt": "أكمل: وحدة القياس m/s2 تقابل كمية فيزيائية هي ....... وصيغة أبعادها .......",
@@ -301,7 +391,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|ar|0#29",
+   "id": "g|sec-2|physics|ar|0#38",
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
    "prompt": "أكمل: صيغة الأبعاد MLT−2 تقابل كمية فيزيائية هي ....... ووحدتها .......",
@@ -311,7 +401,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|ar|0#30",
+   "id": "g|sec-2|physics|ar|0#39",
    "lessonId": "g|sec-2|physics|ar|0",
    "format": "open",
    "prompt": "أكمل: الكمية الفيزيائية «الكثافة» — وحدة القياس ....... وصيغة الأبعاد .......",
@@ -329,7 +419,7 @@
    "sourcePage": 6,
    "source": "authored",
    "sourceNote": "سؤال ربط بفصل سابق",
-   "id": "g|sec-2|physics|ar|0#31"
+   "id": "g|sec-2|physics|ar|0#40"
   },
   {
    "id": "g|sec-2|physics|ar|1#1",
@@ -353,12 +443,12 @@
    "format": "mcq",
    "prompt": "معادلة أبعاد العجلة .................",
    "options": [
-    "LT−1",
-    "LT−2",
-    "L−1T−2",
-    "L−2T−2"
+    "LT⁻¹",
+    "LT⁻²",
+    "L⁻¹T⁻²",
+    "L⁻²T⁻²"
    ],
-   "answer": "LT−2",
+   "answer": "LT⁻²",
    "generated": true,
    "sourcePage": 34,
    "source": "printed"
@@ -493,9 +583,9 @@
     "ΣF = 0 (جسم متزن)",
     "F = ma",
     "ΣF ≠ 0 (جسم غير متزن)",
-    "F1 = -F2"
+    "F₁ = -F₂"
    ],
-   "answer": "F1 = -F2",
+   "answer": "F₁ = -F₂",
    "generated": true,
    "sourcePage": 45,
    "source": "printed"
@@ -546,7 +636,7 @@
    "lessonId": "g|sec-2|physics|ar|3",
    "format": "open",
    "prompt": "عرّف: الكثافة.",
-   "answer": "كتلة وحدة الحجوم من المادة، ρ = m/V، ووحدتها kg/m3.",
+   "answer": "كتلة وحدة الحجوم من المادة، ρ = m/V، ووحدتها kg/m³.",
    "generated": true,
    "sourcePage": 60,
    "source": "printed"
@@ -586,7 +676,7 @@
    "lessonId": "g|sec-2|physics|ar|3",
    "format": "open",
    "prompt": "أثبت أن سرعة السائل عند أي نقطة في الأنبوبة تتناسب عكسيًا مع مساحة مقطع الأنبوبة عند تلك النقطة.",
-   "answer": "من معادلة الاستمرارية: معدل التصريف ثابت، أي A1v1 = A2v2، ومنها v1/v2 = A2/A1، أي أن السرعة تتناسب عكسيًا مع مساحة المقطع.",
+   "answer": "من معادلة الاستمرارية: معدل التصريف ثابت، أي A₁v₁ = A₂v₂، ومنها v₁/v₂ = A₂/A₁، أي أن السرعة تتناسب عكسيًا مع مساحة المقطع.",
    "generated": true,
    "sourcePage": 60,
    "source": "printed"
@@ -615,8 +705,8 @@
    "id": "g|sec-2|physics|ar|3#8",
    "lessonId": "g|sec-2|physics|ar|3",
    "format": "open",
-   "prompt": "يسري ماء في أنبوبة أفقية بمعدل ثابت 0.002 m3/s، احسب سرعة الماء خلال الأنبوبة إذا كان مساحة مقطعها 1 cm2.",
-   "answer": "A = 1 cm2 = 1 × 10−4 m2، والسرعة v = Q/A = 0.002 / 1 × 10−4 = 20 m/s.",
+   "prompt": "يسري ماء في أنبوبة أفقية بمعدل ثابت 0.002 m³/s، احسب سرعة الماء خلال الأنبوبة إذا كان مساحة مقطعها 1 cm².",
+   "answer": "A = 1 cm² = 1 × 10⁻⁴ m²، والسرعة v = Q/A = 0.002 / 1 × 10⁻⁴ = 20 m/s.",
    "generated": true,
    "sourcePage": 60,
    "source": "printed"
@@ -626,7 +716,7 @@
    "lessonId": "g|sec-2|physics|ar|3",
    "format": "open",
    "prompt": "يمر ماء خلال أنبوبة من المطاط قطرها 1.2 cm بسرعة 3 m/s، احسب قطر فوهتها إذا كانت سرعة خروج الماء منها 27 m/s.",
-   "answer": "من الاستمرارية: A2 = A1v1/v2 = (π×0.62×10−4 × 3)/27 = 1.256 × 10−5 m2، ومنها d = 2√(A/π) ≈ 0.004 m = 0.4 cm.",
+   "answer": "من الاستمرارية: A₂ = A₁v₁/v₂ = (π×0.6²×10⁻⁴ × 3)/27 = 1.256 × 10⁻⁵ m²، ومنها d = 2√(A/π) ≈ 0.004 m = 0.4 cm.",
    "generated": true,
    "sourcePage": 60,
    "source": "printed"
@@ -636,13 +726,43 @@
    "lessonId": "g|sec-2|physics|ar|3",
    "format": "open",
    "prompt": "شريان رئيسي يتشعب إلى 80 شعيرة نصف قطر كل منها 0.1 mm، فإذا كان نصف قطر الشريان 0.035 cm وسرعة سريان الدم به 0.044 m/s، احسب سرعة تدفق الدم في كل شعيرة دموية.",
-   "answer": "من الاستمرارية: A1v1 = 80 × A2v2، وبالتعويض عن مساحتي المقطعين تُحسب سرعة الدم في الشعيرة ≈ 0.0067 m/s.",
+   "answer": "من الاستمرارية: A₁v₁ = 80 × A₂v₂، وبالتعويض عن مساحتي المقطعين تُحسب سرعة الدم في الشعيرة ≈ 0.0067 m/s.",
    "generated": true,
    "sourcePage": 60,
    "source": "printed"
   },
   {
    "id": "g|sec-2|physics|ar|3#11",
+   "lessonId": "g|sec-2|physics|ar|3",
+   "format": "open",
+   "prompt": "مساحة مقطع أنبوبة عند نقطة A تساوي 10 cm² وعند نقطة أخرى B تساوي 2 cm²، فإذا كانت سرعة الماء عند A تساوي 12 m/s، احسب سرعته عند B.",
+   "answer": "A₁ = 10 cm² = 1 × 10⁻³ m²، ومعدل التصريف Q = 1 × 10⁻³ × 12 = 0.012 m³/s، ومنها v₂ = Q/A₂ = 0.012 / 2 × 10⁻⁴ = 60 m/s.",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|physics|ar|3#12",
+   "lessonId": "g|sec-2|physics|ar|3",
+   "format": "open",
+   "prompt": "مساحة مقطع أنبوبة مياه تدخل الطابق الأرضي 4 × 10⁻⁴ m² وكانت سرعة الماء 2 m/s، احسب سرعة انسياب الماء في الطابق العلوي عندما تضيق هذه الأنبوبة بحيث تصبح مساحة مقطعها 2 × 10⁻⁴ m².",
+   "answer": "Q = A₁v₁ = 4 × 10⁻⁴ × 2 = 8 × 10⁻⁴ m³/s، ومنها v₂ = Q/A₂ = 8 × 10⁻⁴ / 2 × 10⁻⁴ = 4 m/s.",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|physics|ar|3#13",
+   "lessonId": "g|sec-2|physics|ar|3",
+   "format": "open",
+   "prompt": "يسري ماء في أنبوبة أفقية بمعدل ثابت 0.002 m3/s، احسب سرعة الماء خلال الأنبوبة إذا كان مساحة مقطعها 1 cm2.",
+   "answer": "A = 1 cm2 = 1 × 10−4 m2، والسرعة v = Q/A = 0.002 / 1 × 10−4 = 20 m/s.",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|physics|ar|3#14",
    "lessonId": "g|sec-2|physics|ar|3",
    "format": "open",
    "prompt": "مساحة مقطع أنبوبة عند نقطة A تساوي 10 cm2 وعند نقطة أخرى B تساوي 2 cm2، فإذا كانت سرعة الماء عند A تساوي 12 m/s، احسب سرعته عند B.",
@@ -652,7 +772,7 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|physics|ar|3#12",
+   "id": "g|sec-2|physics|ar|3#15",
    "lessonId": "g|sec-2|physics|ar|3",
    "format": "open",
    "prompt": "مساحة مقطع أنبوبة مياه تدخل الطابق الأرضي 4 × 10−4 m2 وكانت سرعة الماء 2 m/s، احسب سرعة انسياب الماء في الطابق العلوي عندما تضيق هذه الأنبوبة بحيث تصبح مساحة مقطعها 2 × 10−4 m2.",
@@ -669,7 +789,7 @@
    "generated": true,
    "sourcePage": 60,
    "source": "printed",
-   "id": "g|sec-2|physics|ar|3#13"
+   "id": "g|sec-2|physics|ar|3#16"
   },
   {
    "lessonId": "g|sec-2|physics|ar|3",
@@ -679,7 +799,7 @@
    "generated": true,
    "sourcePage": 60,
    "source": "printed",
-   "id": "g|sec-2|physics|ar|3#14"
+   "id": "g|sec-2|physics|ar|3#17"
   },
   {
    "lessonId": "g|sec-2|physics|ar|3",
@@ -689,7 +809,7 @@
    "generated": true,
    "sourcePage": 60,
    "source": "printed",
-   "id": "g|sec-2|physics|ar|3#15"
+   "id": "g|sec-2|physics|ar|3#18"
   },
   {
    "lessonId": "g|sec-2|physics|ar|3",
@@ -699,7 +819,7 @@
    "generated": true,
    "sourcePage": 60,
    "source": "printed",
-   "id": "g|sec-2|physics|ar|3#16"
+   "id": "g|sec-2|physics|ar|3#19"
   },
   {
    "lessonId": "g|sec-2|physics|ar|3",
@@ -709,7 +829,7 @@
    "generated": true,
    "sourcePage": 60,
    "source": "printed",
-   "id": "g|sec-2|physics|ar|3#17"
+   "id": "g|sec-2|physics|ar|3#20"
   },
   {
    "lessonId": "g|sec-2|physics|ar|3",
@@ -720,7 +840,7 @@
    "sourcePage": 47,
    "source": "authored",
    "sourceNote": "سؤال ربط بفصل سابق",
-   "id": "g|sec-2|physics|ar|3#18"
+   "id": "g|sec-2|physics|ar|3#21"
   },
   {
    "id": "g|sec-2|physics|ar|4#1",
@@ -791,7 +911,7 @@
    "lessonId": "g|sec-2|physics|ar|4",
    "format": "open",
    "prompt": "عرّف: الضغط عند نقطة.",
-   "answer": "القوة العمودية المؤثرة على وحدة المساحات من السطح عند تلك النقطة، P = F/A، ووحدته N/m2 أي الباسكال.",
+   "answer": "القوة العمودية المؤثرة على وحدة المساحات من السطح عند تلك النقطة، P = F/A، ووحدته N/m² أي الباسكال.",
    "generated": true,
    "sourcePage": 77,
    "source": "printed"
@@ -810,8 +930,8 @@
    "id": "g|sec-2|physics|ar|4#7",
    "lessonId": "g|sec-2|physics|ar|4",
    "format": "open",
-   "prompt": "أثبت أن الضغط P عند أي نقطة في باطن سائل على عمق h يتعين من العلاقة P = Pa + ρgh، حيث Pa الضغط الجوي وρ كثافة السائل وg عجلة الجاذبية الأرضية.",
-   "answer": "الضغط عند النقطة يساوي وزن عمود السائل فوقها مقسومًا على مساحة مقطعه مضافًا إليه ضغط السطح: وزن العمود = ρ A h g، والضغط الناتج عنه = ρgh، فيكون P = Pa + ρgh.",
+   "prompt": "أثبت أن الضغط P عند أي نقطة في باطن سائل على عمق h يتعين من العلاقة P = Pₐ + ρgh، حيث Pₐ الضغط الجوي وρ كثافة السائل وg عجلة الجاذبية الأرضية.",
+   "answer": "الضغط عند النقطة يساوي وزن عمود السائل فوقها مقسومًا على مساحة مقطعه مضافًا إليه ضغط السطح: وزن العمود = ρ A h g، والضغط الناتج عنه = ρgh، فيكون P = Pₐ + ρgh.",
    "generated": true,
    "sourcePage": 77,
    "source": "printed"
@@ -821,7 +941,7 @@
    "lessonId": "g|sec-2|physics|ar|4",
    "format": "open",
    "prompt": "صف المانومتر واشرح طريقة عمله في قياس ضغط غاز في مستودع.",
-   "answer": "المانومتر أنبوبة على شكل U بداخلها سائل، أحد طرفيها متصل بالمستودع والآخر مفتوح للضغط الجوي. فإذا كان ضغط الغاز أكبر من الضغط الجوي انخفض مستوى السائل في الفرع المتصل بالمستودع وارتفع في الفرع المفتوح، وفرق الارتفاع h يعطي فرق الضغط: P(الغاز) - Pa = ρgh.",
+   "answer": "المانومتر أنبوبة على شكل U بداخلها سائل، أحد طرفيها متصل بالمستودع والآخر مفتوح للضغط الجوي. فإذا كان ضغط الغاز أكبر من الضغط الجوي انخفض مستوى السائل في الفرع المتصل بالمستودع وارتفع في الفرع المفتوح، وفرق الارتفاع h يعطي فرق الضغط: P(الغاز) - Pₐ = ρgh.",
    "generated": true,
    "sourcePage": 77,
    "source": "printed"
@@ -841,7 +961,17 @@
    "lessonId": "g|sec-2|physics|ar|4",
    "format": "open",
    "prompt": "ما المقصود بقاعدة باسكال؟ اشرح أحد تطبيقاتها.",
-   "answer": "قاعدة باسكال: الضغط المسلط على سائل محصور ينتقل بالتساوي إلى جميع أجزائه. وتطبيقها المكبس الهيدروليكي: قوة صغيرة على مكبس صغير تنتج قوة كبيرة على مكبس كبير لأن الضغط واحد، ومنها F2 = F1 (A2/A1).",
+   "answer": "قاعدة باسكال: الضغط المسلط على سائل محصور ينتقل بالتساوي إلى جميع أجزائه. وتطبيقها المكبس الهيدروليكي: قوة صغيرة على مكبس صغير تنتج قوة كبيرة على مكبس كبير لأن الضغط واحد، ومنها F₂ = F₁ (A₂/A₁).",
+   "generated": true,
+   "sourcePage": 77,
+   "source": "printed"
+  },
+  {
+   "id": "g|sec-2|physics|ar|4#11",
+   "lessonId": "g|sec-2|physics|ar|4",
+   "format": "open",
+   "prompt": "أثبت أن الضغط P عند أي نقطة في باطن سائل على عمق h يتعين من العلاقة P = Pa + ρgh، حيث Pa الضغط الجوي وρ كثافة السائل وg عجلة الجاذبية الأرضية.",
+   "answer": "الضغط عند النقطة يساوي وزن عمود السائل فوقها مقسومًا على مساحة مقطعه مضافًا إليه ضغط السطح: وزن العمود = ρ A h g، والضغط الناتج عنه = ρgh، فيكون P = Pa + ρgh.",
    "generated": true,
    "sourcePage": 77,
    "source": "printed"
@@ -855,7 +985,7 @@
    "sourcePage": 61,
    "source": "authored",
    "sourceNote": "سؤال ربط بفصل سابق",
-   "id": "g|sec-2|physics|ar|4#11"
+   "id": "g|sec-2|physics|ar|4#12"
   },
   {
    "id": "g|sec-2|physics|ar|5#1",

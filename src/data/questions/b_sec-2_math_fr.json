@@ -664,6 +664,70 @@
    "id": "b|sec-2|math|fr|0#44",
    "lessonId": "b|sec-2|math|fr|0",
    "format": "mcq",
+   "prompt": "Le développement de (x − 5)(x + 5) est :",
+   "options": [
+    "x² − 25",
+    "x² + 16",
+    "x² − 10x + 25",
+    "x² − 5x + 25"
+   ],
+   "answer": "x² − 25",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|0#45",
+   "lessonId": "b|sec-2|math|fr|0",
+   "format": "mcq",
+   "prompt": "Si a < b et c < 0, alors ac et bc vérifient :",
+   "options": [
+    "ac est supérieur à bc",
+    "ad est inférieur à bd",
+    "ac est égal à bc",
+    "on ne peut rien dire"
+   ],
+   "answer": "ac est supérieur à bc",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|0#46",
+   "lessonId": "b|sec-2|math|fr|0",
+   "format": "mcq",
+   "prompt": "La forme factorisée de 2x² − 8 est :",
+   "options": [
+    "2(x − 2)(x + 2)",
+    "2(x − 4)(x + 4)",
+    "(x − 2)(x + 2)",
+    "2(x − 2)²"
+   ],
+   "answer": "2(x − 2)(x + 2)",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|0#47",
+   "lessonId": "b|sec-2|math|fr|0",
+   "format": "mcq",
+   "prompt": "Dans le développement de (x + 7)², le coefficient de x² vaut :",
+   "options": [
+    "1",
+    "7",
+    "14",
+    "49"
+   ],
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|0#48",
+   "lessonId": "b|sec-2|math|fr|0",
+   "format": "mcq",
    "prompt": "Dans le développement de (a + b + c)^n, le terme contenant a^pb^q c^r (avec p + q + r = n) s'écrit :",
    "options": [
     "r^c q^bp^a·])!r !q !p(/!n[",
@@ -677,7 +741,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|0#45",
+   "id": "b|sec-2|math|fr|0#49",
    "lessonId": "b|sec-2|math|fr|0",
    "format": "blank",
    "prompt": "Complétez la formule : n C r = n P r ÷ ______.",
@@ -687,7 +751,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|0#46",
+   "id": "b|sec-2|math|fr|0#50",
    "lessonId": "b|sec-2|math|fr|0",
    "format": "mcq",
    "prompt": "Que valent n C 0 et n C n ?",
@@ -703,7 +767,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|0#47",
+   "id": "b|sec-2|math|fr|0#51",
    "lessonId": "b|sec-2|math|fr|0",
    "format": "mcq",
    "prompt": "Dans le développement de (a + b)^5, le terme a^3b^2 vaut :",
@@ -719,7 +783,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|0#48",
+   "id": "b|sec-2|math|fr|0#52",
    "lessonId": "b|sec-2|math|fr|0",
    "format": "mcq",
    "prompt": "Dans le développement de (x − 2y)^6, le terme en x^4y^2 vaut :",
@@ -735,7 +799,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|0#49",
+   "id": "b|sec-2|math|fr|0#53",
    "lessonId": "b|sec-2|math|fr|0",
    "format": "blank",
    "prompt": "En poursuivant la régularité du triangle de Pascal, la dixième ligne horizontale comporte ______ termes.",
@@ -745,7 +809,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|0#50",
+   "id": "b|sec-2|math|fr|0#54",
    "lessonId": "b|sec-2|math|fr|0",
    "format": "mcq",
    "prompt": "Le développement de (a + b)^n commence par :",
@@ -761,7 +825,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|0#51",
+   "id": "b|sec-2|math|fr|0#55",
    "lessonId": "b|sec-2|math|fr|0",
    "format": "blank",
    "prompt": "Dans la formule n C r = n P r ÷ ______, on divise le nombre d'arrangements par la factorielle de r.",
@@ -1609,6 +1673,16 @@
   {
    "id": "b|sec-2|math|fr|1#57",
    "lessonId": "b|sec-2|math|fr|1",
+   "format": "open",
+   "prompt": "Développez l'expression (x + 1/3)⁶.",
+   "answer": "x⁶ + 2x⁵ + (5/3)x⁴ + (20/27)x³ + (5/27)x² + (2/81)x + 1/729",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed"
+  },
+  {
+   "id": "b|sec-2|math|fr|1#58",
+   "lessonId": "b|sec-2|math|fr|1",
    "format": "mcq",
    "prompt": "Quel est le coefficient du terme en x^4y^4 dans le développement de (2x − y)^8 ?",
    "options": [
@@ -1623,7 +1697,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|1#58",
+   "id": "b|sec-2|math|fr|1#59",
    "lessonId": "b|sec-2|math|fr|1",
    "format": "mcq",
    "prompt": "Quel est le coefficient du terme en ab^3 dans le développement de (3a + b)^4 ?",
@@ -1639,7 +1713,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|1#59",
+   "id": "b|sec-2|math|fr|1#60",
    "lessonId": "b|sec-2|math|fr|1",
    "format": "mcq",
    "prompt": "Quel est le coefficient du terme en x^3y^2 dans le développement de (x − 4y)^5 ?",
@@ -1655,7 +1729,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|1#60",
+   "id": "b|sec-2|math|fr|1#61",
    "lessonId": "b|sec-2|math|fr|1",
    "format": "mcq",
    "prompt": "Quel est le coefficient du terme en x^4 dans le développement de (3x + 1)^5 ?",
@@ -1671,7 +1745,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|1#61",
+   "id": "b|sec-2|math|fr|1#62",
    "lessonId": "b|sec-2|math|fr|1",
    "format": "mcq",
    "prompt": "Quel est le coefficient du terme en a dans le développement de (2a − 3)^4 ?",
@@ -1687,7 +1761,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|1#62",
+   "id": "b|sec-2|math|fr|1#63",
    "lessonId": "b|sec-2|math|fr|1",
    "format": "mcq",
    "prompt": "Quel est le coefficient du terme en x^3 dans le développement de (3x + 2)^5 ?",
@@ -1703,7 +1777,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|1#63",
+   "id": "b|sec-2|math|fr|1#64",
    "lessonId": "b|sec-2|math|fr|1",
    "format": "mcq",
    "prompt": "Quel est le coefficient du terme en x^6 dans le développement de (2x^2 − 1)^6 ?",
@@ -1719,7 +1793,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|1#64",
+   "id": "b|sec-2|math|fr|1#65",
    "lessonId": "b|sec-2|math|fr|1",
    "format": "mcq",
    "prompt": "Quel est le coefficient du terme en x^4 dans le développement de (3x^2 − 1)^5 ?",
@@ -1735,7 +1809,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|1#65",
+   "id": "b|sec-2|math|fr|1#66",
    "lessonId": "b|sec-2|math|fr|1",
    "format": "mcq",
    "prompt": "Quel est le coefficient du terme en x^6 dans le développement de (3x^2 + 2)^6 ?",
@@ -1751,7 +1825,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|1#66",
+   "id": "b|sec-2|math|fr|1#67",
    "lessonId": "b|sec-2|math|fr|1",
    "format": "mcq",
    "prompt": "Quel est le développement de (x + 1)^4 ?",
@@ -1767,7 +1841,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|1#67",
+   "id": "b|sec-2|math|fr|1#68",
    "lessonId": "b|sec-2|math|fr|1",
    "format": "mcq",
    "prompt": "Quel est le développement de (a + b)^4 ?",
@@ -1783,7 +1857,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|1#68",
+   "id": "b|sec-2|math|fr|1#69",
    "lessonId": "b|sec-2|math|fr|1",
    "format": "mcq",
    "prompt": "Quel est le développement de (a − 2b)^4 ?",
@@ -1799,7 +1873,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|1#69",
+   "id": "b|sec-2|math|fr|1#70",
    "lessonId": "b|sec-2|math|fr|1",
    "format": "mcq",
    "prompt": "Quel est le développement de (x − 2)^5 ?",
@@ -1815,7 +1889,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|1#70",
+   "id": "b|sec-2|math|fr|1#71",
    "lessonId": "b|sec-2|math|fr|1",
    "format": "mcq",
    "prompt": "Quel est le développement de (3x + 2y)^5 ?",
@@ -1831,7 +1905,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|1#71",
+   "id": "b|sec-2|math|fr|1#72",
    "lessonId": "b|sec-2|math|fr|1",
    "format": "mcq",
    "prompt": "Quel est le développement de (2a^2 − 1)^5 ?",
@@ -1847,7 +1921,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|1#72",
+   "id": "b|sec-2|math|fr|1#73",
    "lessonId": "b|sec-2|math|fr|1",
    "format": "mcq",
    "prompt": "Quel est le développement de (x − 3)^6 ?",
@@ -1863,7 +1937,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|1#73",
+   "id": "b|sec-2|math|fr|1#74",
    "lessonId": "b|sec-2|math|fr|1",
    "format": "mcq",
    "prompt": "Quel est le développement de (2x − 3y)^6 ?",
@@ -1879,7 +1953,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|1#74",
+   "id": "b|sec-2|math|fr|1#75",
    "lessonId": "b|sec-2|math|fr|1",
    "format": "mcq",
    "prompt": "Si (1 + x)^5 = a + bx + cx^2 + dx^3 + ex^4 + fx^5, que vaut a + b + c + d + e + f ?",
@@ -2638,6 +2712,70 @@
     "8x"
    ],
    "answer": "2x",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|2#49",
+   "lessonId": "b|sec-2|math|fr|2",
+   "format": "mcq",
+   "prompt": "Le degré du reste de la division de x⁵ par x² + 1 est au plus :",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ],
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|2#50",
+   "lessonId": "b|sec-2|math|fr|2",
+   "format": "mcq",
+   "prompt": "La division de x³ − 1 par x − 1 donne :",
+   "options": [
+    "x² + x + 1",
+    "x² − 3x + 1",
+    "x² + 7x − 1",
+    "x³ + 1"
+   ],
+   "answer": "x² + x + 1",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|2#51",
+   "lessonId": "b|sec-2|math|fr|2",
+   "format": "mcq",
+   "prompt": "Le reste de la division de x² + 3x + 1 par x est :",
+   "options": [
+    "1",
+    "3",
+    "0",
+    "4"
+   ],
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|2#52",
+   "lessonId": "b|sec-2|math|fr|2",
+   "format": "mcq",
+   "prompt": "Si A = BQ avec un reste nul, alors A est :",
+   "options": [
+    "multiple de B",
+    "premier",
+    "égal à B",
+    "de degré nul"
+   ],
+   "answer": "multiple de B",
    "generated": true,
    "sourcePage": 11,
    "source": "authored"
@@ -4278,6 +4416,134 @@
    "id": "b|sec-2|math|fr|4#47",
    "lessonId": "b|sec-2|math|fr|4",
    "format": "mcq",
+   "prompt": "Le développement de (x + 1)³ est :",
+   "options": [
+    "x³ + 3x² + 3x + 1",
+    "x³ + 3x² + x + 1",
+    "x³ + 2x² + 3x + 1",
+    "x³ + 3x + 1"
+   ],
+   "answer": "x³ + 3x² + 3x + 1",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|4#48",
+   "lessonId": "b|sec-2|math|fr|4",
+   "format": "mcq",
+   "prompt": "La factorisation de x² + 2x + 1 est :",
+   "options": [
+    "(x + 1)²",
+    "(x − 3)²",
+    "(x + 2)²",
+    "(x + 1)(x + 2)"
+   ],
+   "answer": "(x + 1)²",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|4#49",
+   "lessonId": "b|sec-2|math|fr|4",
+   "format": "mcq",
+   "prompt": "L'identité a² − b² = (a − b)(a + b) s'appelle :",
+   "options": [
+    "différence de deux carrés",
+    "carré d'une différence",
+    "somme de deux cubes",
+    "identité du binôme"
+   ],
+   "answer": "différence de deux carrés",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|4#50",
+   "lessonId": "b|sec-2|math|fr|4",
+   "format": "mcq",
+   "prompt": "Pour factoriser x² + x − 6, on cherche deux nombres de somme 1 et de produit :",
+   "options": [
+    "−6",
+    "8",
+    "5",
+    "−3"
+   ],
+   "answer": "−6",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|4#51",
+   "lessonId": "b|sec-2|math|fr|4",
+   "format": "mcq",
+   "prompt": "Le développement de (a + b)² − (a − b)² vaut :",
+   "options": [
+    "4ab",
+    "2ab",
+    "0",
+    "2a² + 2b²"
+   ],
+   "answer": "4ab",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|4#52",
+   "lessonId": "b|sec-2|math|fr|4",
+   "format": "mcq",
+   "prompt": "L'expression (x + 2)² − 9 se factorise en :",
+   "options": [
+    "(x − 1)(x + 5)",
+    "(x + 1)(x + 7)",
+    "(x − 3)(x − 5)",
+    "(x + 2)(x − 9)"
+   ],
+   "answer": "(x − 1)(x + 5)",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|4#53",
+   "lessonId": "b|sec-2|math|fr|4",
+   "format": "mcq",
+   "prompt": "Pour factoriser a³ − b³, on utilise :",
+   "options": [
+    "(a − b)(a² + ab + b²)",
+    "(a + b)(a² − 3ab + b²)",
+    "(a − b)³",
+    "(a − b)(a + b)"
+   ],
+   "answer": "(a − b)(a² + ab + b²)",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|4#54",
+   "lessonId": "b|sec-2|math|fr|4",
+   "format": "mcq",
+   "prompt": "L'identité (a + b)² = a² + 2ab + b² est vraie :",
+   "options": [
+    "pour tous réels a et b",
+    "pour a et b positifs seulement",
+    "pour a et b entiers",
+    "pour a = b seulement"
+   ],
+   "answer": "pour tous réels a et b",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|4#55",
+   "lessonId": "b|sec-2|math|fr|4",
+   "format": "mcq",
    "prompt": "Quelles constantes rendent l'égalité (22t + 15)/(8t^2 + 10t + 3) = a/(2t + 1) + b/(4t + 3) une identité en x ?",
    "options": [
     "a = 3 et b = 4",
@@ -4291,7 +4557,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|4#48",
+   "id": "b|sec-2|math|fr|4#56",
    "lessonId": "b|sec-2|math|fr|4",
    "format": "mcq",
    "prompt": "Quelles constantes a, b et c rendent l'égalité x^2 + 6 = a(x + 1)^2 + b(x + 1) + c une identité en x ?",
@@ -4307,7 +4573,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|4#49",
+   "id": "b|sec-2|math|fr|4#57",
    "lessonId": "b|sec-2|math|fr|4",
    "format": "mcq",
    "prompt": "Quelles constantes a et b rendent l'égalité (3x + 1)/((x + 2)(x − 3)) = a/(x + 2) + b/(x − 3) une identité en x ?",
@@ -4323,7 +4589,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|4#50",
+   "id": "b|sec-2|math|fr|4#58",
    "lessonId": "b|sec-2|math|fr|4",
    "format": "mcq",
    "prompt": "Comment appelle-t-on une égalité vraie pour toute valeur admissible de x dans son domaine de définition ?",
@@ -4339,7 +4605,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|4#51",
+   "id": "b|sec-2|math|fr|4#59",
    "lessonId": "b|sec-2|math|fr|4",
    "format": "mcq",
    "prompt": "ax^2 + bx + c = a′x^2 + b′x + c′ est une identité en x si et seulement si :",
@@ -5784,6 +6050,134 @@
    "id": "b|sec-2|math|fr|6#38",
    "lessonId": "b|sec-2|math|fr|6",
    "format": "mcq",
+   "prompt": "La suite 0 ; 1 ; 4 ; 9 ; ... a pour terme général :",
+   "options": [
+    "n²",
+    "2n",
+    "n³",
+    "n + 1"
+   ],
+   "answer": "n²",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|6#39",
+   "lessonId": "b|sec-2|math|fr|6",
+   "format": "mcq",
+   "prompt": "Si u_n = 3n + 2, alors u_0 vaut :",
+   "options": [
+    "2",
+    "3",
+    "5",
+    "0"
+   ],
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|6#40",
+   "lessonId": "b|sec-2|math|fr|6",
+   "format": "mcq",
+   "prompt": "La suite définie par u_n = 1/n est :",
+   "options": [
+    "décroissante",
+    "croissante",
+    "constante",
+    "alternée"
+   ],
+   "answer": "décroissante",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|6#41",
+   "lessonId": "b|sec-2|math|fr|6",
+   "format": "mcq",
+   "prompt": "Une suite peut être définie par :",
+   "options": [
+    "une formule explicite ou une relation de récurrence",
+    "une seule formule explicite",
+    "un tableau seulement",
+    "une figure"
+   ],
+   "answer": "une formule explicite ou une relation de récurrence",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|6#42",
+   "lessonId": "b|sec-2|math|fr|6",
+   "format": "mcq",
+   "prompt": "La suite définie par u_n = 5n − 3 a pour raison :",
+   "options": [
+    "5",
+    "−3",
+    "7",
+    "2"
+   ],
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|6#43",
+   "lessonId": "b|sec-2|math|fr|6",
+   "format": "mcq",
+   "prompt": "La suite définie par u_n = 4 × 3^n a pour raison :",
+   "options": [
+    "3",
+    "4",
+    "12",
+    "7"
+   ],
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|6#44",
+   "lessonId": "b|sec-2|math|fr|6",
+   "format": "mcq",
+   "prompt": "Si u_n = n² − 1, alors u_4 vaut :",
+   "options": [
+    "15",
+    "16",
+    "17",
+    "9"
+   ],
+   "answer": "15",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|6#45",
+   "lessonId": "b|sec-2|math|fr|6",
+   "format": "mcq",
+   "prompt": "Une suite définie par récurrence donne :",
+   "options": [
+    "chaque terme à partir du précédent",
+    "tous les termes d'un coup",
+    "seulement le premier terme",
+    "seulement la limite"
+   ],
+   "answer": "chaque terme à partir du précédent",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|6#46",
+   "lessonId": "b|sec-2|math|fr|6",
+   "format": "mcq",
    "prompt": "Que vaut la somme ∑(k = 1 → n) k ?",
    "options": [
     "n(n + 1)",
@@ -5797,7 +6191,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|6#39",
+   "id": "b|sec-2|math|fr|6#47",
    "lessonId": "b|sec-2|math|fr|6",
    "format": "mcq",
    "prompt": "Une liste de nombres disposés dans un ordre déterminé est appelée :",
@@ -5813,7 +6207,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|6#40",
+   "id": "b|sec-2|math|fr|6#48",
    "lessonId": "b|sec-2|math|fr|6",
    "format": "mcq",
    "prompt": "Dans un modèle à accroissement constant, chaque étape ajoute :",
@@ -5829,7 +6223,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|6#41",
+   "id": "b|sec-2|math|fr|6#49",
    "lessonId": "b|sec-2|math|fr|6",
    "format": "mcq",
    "prompt": "Un athlète court 10 minutes par jour la première semaine, puis 3 minutes de plus chaque semaine : 10, 13, 16, 19, ... Quelle durée court-il par jour la 5e semaine ?",
@@ -5845,7 +6239,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|6#42",
+   "id": "b|sec-2|math|fr|6#50",
    "lessonId": "b|sec-2|math|fr|6",
    "format": "mcq",
    "prompt": "Dans une suite arithmétique de raison r, on passe d'un terme au suivant en :",
@@ -5861,7 +6255,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|6#43",
+   "id": "b|sec-2|math|fr|6#51",
    "lessonId": "b|sec-2|math|fr|6",
    "format": "mcq",
    "prompt": "Dans une suite géométrique de raison q, on passe d'un terme au suivant en :",
@@ -8992,6 +9386,134 @@
    "id": "b|sec-2|math|fr|10#42",
    "lessonId": "b|sec-2|math|fr|10",
    "format": "mcq",
+   "prompt": "La suite définie par u_n = n/(n + 2) tend vers :",
+   "options": [
+    "1 (un)",
+    "0 (zéro)",
+    "2 (deux)",
+    "l'infini"
+   ],
+   "answer": "1 (un)",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|10#43",
+   "lessonId": "b|sec-2|math|fr|10",
+   "format": "mcq",
+   "prompt": "Si une suite est croissante et majorée par 5, sa limite est :",
+   "options": [
+    "inférieure ou égale à 5",
+    "égale à 6",
+    "supérieure à 5",
+    "infinie"
+   ],
+   "answer": "inférieure ou égale à 5",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|10#44",
+   "lessonId": "b|sec-2|math|fr|10",
+   "format": "mcq",
+   "prompt": "La suite définie par u_n = 3 + (−1)^n / n tend vers :",
+   "options": [
+    "3 (trois)",
+    "2 (deux)",
+    "4 (quatre)",
+    "l'infini"
+   ],
+   "answer": "3 (trois)",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|10#45",
+   "lessonId": "b|sec-2|math|fr|10",
+   "format": "mcq",
+   "prompt": "Une suite alternée peut :",
+   "options": [
+    "converger vers 0",
+    "être croissante",
+    "être constante",
+    "être majorée seulement"
+   ],
+   "answer": "converger vers 0",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|10#46",
+   "lessonId": "b|sec-2|math|fr|10",
+   "format": "mcq",
+   "prompt": "La suite définie par u_n = (2n + 1)/n tend vers :",
+   "options": [
+    "2 (deux)",
+    "1 (un)",
+    "3 (trois)",
+    "l'infini"
+   ],
+   "answer": "2 (deux)",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|10#47",
+   "lessonId": "b|sec-2|math|fr|10",
+   "format": "mcq",
+   "prompt": "Une suite bornée et monotone :",
+   "options": [
+    "converge",
+    "diverge",
+    "est constante",
+    "est alternée"
+   ],
+   "answer": "converge",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|10#48",
+   "lessonId": "b|sec-2|math|fr|10",
+   "format": "mcq",
+   "prompt": "La suite définie par u_n = n − n² :",
+   "options": [
+    "tend vers moins l'infini",
+    "converge vers zéro",
+    "est constante",
+    "tend vers un"
+   ],
+   "answer": "tend vers moins l'infini",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|10#49",
+   "lessonId": "b|sec-2|math|fr|10",
+   "format": "mcq",
+   "prompt": "Une suite extraite d'une suite convergente :",
+   "options": [
+    "converge vers la même limite",
+    "diverge",
+    "a une limite différente",
+    "n'a pas de limite"
+   ],
+   "answer": "converge vers la même limite",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|10#50",
+   "lessonId": "b|sec-2|math|fr|10",
+   "format": "mcq",
    "prompt": "Comment appelle-t-on une suite formée par les différences entre les termes adjacents d'une suite ?",
    "options": [
     "une suite arithmétique",
@@ -9005,7 +9527,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|10#43",
+   "id": "b|sec-2|math|fr|10#51",
    "lessonId": "b|sec-2|math|fr|10",
    "format": "mcq",
    "prompt": "Quelle est la suite des différences de la suite 10, 8, 4, −2, −10, ... ?",
@@ -9021,7 +9543,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|10#44",
+   "id": "b|sec-2|math|fr|10#52",
    "lessonId": "b|sec-2|math|fr|10",
    "format": "mcq",
    "prompt": "Lorsque n ≥ 2, comment s'exprime a_n à partir du premier terme a_1 et de la suite des différences (b_n) ?",
@@ -9037,7 +9559,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|10#45",
+   "id": "b|sec-2|math|fr|10#53",
    "lessonId": "b|sec-2|math|fr|10",
    "format": "mcq",
    "prompt": "Pour la suite 2, 5, 12, 23, 38, 57, ..., quelle est la suite des différences ?",
@@ -9053,7 +9575,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|10#46",
+   "id": "b|sec-2|math|fr|10#54",
    "lessonId": "b|sec-2|math|fr|10",
    "format": "mcq",
    "prompt": "Dans une expérience de croissance, les volumes observés sont 1, 3, 7, 13, 21 et 31 mm^3. Quel est le terme général du modèle et que vaut a_12 ?",
@@ -9069,7 +9591,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|10#47",
+   "id": "b|sec-2|math|fr|10#55",
    "lessonId": "b|sec-2|math|fr|10",
    "format": "mcq",
    "prompt": "Dans le regroupement 2 | 4, 6, 8 | 10, 12, 14, 16, 18 | 20, 22, ..., combien de termes compte le n-ième groupe ?",
@@ -9085,7 +9607,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|10#48",
+   "id": "b|sec-2|math|fr|10#56",
    "lessonId": "b|sec-2|math|fr|10",
    "format": "mcq",
    "prompt": "Dans ce même regroupement, quel est le premier terme du 10e groupe ?",
@@ -9101,7 +9623,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|10#49",
+   "id": "b|sec-2|math|fr|10#57",
    "lessonId": "b|sec-2|math|fr|10",
    "format": "mcq",
    "prompt": "Dans ce même regroupement, quel est le dernier terme du n-ième groupe ?",
@@ -9117,7 +9639,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|10#50",
+   "id": "b|sec-2|math|fr|10#58",
    "lessonId": "b|sec-2|math|fr|10",
    "format": "blank",
    "prompt": "Dans ce même regroupement, le nombre de termes contenus jusqu'au n-ième groupe inclus est ______.",
@@ -11170,6 +11692,70 @@
    "id": "b|sec-2|math|fr|13#43",
    "lessonId": "b|sec-2|math|fr|13",
    "format": "mcq",
+   "prompt": "La partie imaginaire du complexe 2 + 9i est :",
+   "options": [
+    "9",
+    "2",
+    "−7",
+    "11"
+   ],
+   "answer": "9",
+   "generated": true,
+   "sourcePage": 108,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|13#44",
+   "lessonId": "b|sec-2|math|fr|13",
+   "format": "mcq",
+   "prompt": "Le module du réel −5 vaut :",
+   "options": [
+    "5",
+    "7",
+    "25",
+    "1"
+   ],
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 108,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|13#45",
+   "lessonId": "b|sec-2|math|fr|13",
+   "format": "mcq",
+   "prompt": "Le produit 3i × 2i vaut :",
+   "options": [
+    "−6",
+    "8",
+    "6i",
+    "−9i"
+   ],
+   "answer": "−6",
+   "generated": true,
+   "sourcePage": 108,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|13#46",
+   "lessonId": "b|sec-2|math|fr|13",
+   "format": "mcq",
+   "prompt": "La partie imaginaire du conjugué de 3 + 4i est :",
+   "options": [
+    "−4",
+    "5",
+    "7",
+    "−8"
+   ],
+   "answer": "−4",
+   "generated": true,
+   "sourcePage": 108,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|13#47",
+   "lessonId": "b|sec-2|math|fr|13",
+   "format": "mcq",
    "prompt": "Quels sont les nombres réels x et y qui vérifient (x − 2) + (x + y)i = 0 ?",
    "options": [
     "x = 3 et y = −2",
@@ -11183,7 +11769,7 @@
    "source": "printed"
   },
   {
-   "id": "b|sec-2|math|fr|13#44",
+   "id": "b|sec-2|math|fr|13#48",
    "lessonId": "b|sec-2|math|fr|13",
    "format": "mcq",
    "prompt": "Quels sont les nombres réels x et y qui vérifient (1 − i)(x + yi) = 2 + i ?",
@@ -15616,6 +16202,70 @@
    "id": "b|sec-2|math|fr|19#41",
    "lessonId": "b|sec-2|math|fr|19",
    "format": "mcq",
+   "prompt": "Dans un triangle, la plus grande hauteur correspond :",
+   "options": [
+    "au plus petit côté",
+    "au plus grand côté",
+    "à l'hypoténuse",
+    "au côté moyen"
+   ],
+   "answer": "au plus petit côté",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|19#42",
+   "lessonId": "b|sec-2|math|fr|19",
+   "format": "mcq",
+   "prompt": "La médiane issue d'un sommet joint ce sommet :",
+   "options": [
+    "au milieu du côté opposé",
+    "au pied de la hauteur",
+    "au centre du cercle inscrit",
+    "à la bissectrice"
+   ],
+   "answer": "au milieu du côté opposé",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|19#43",
+   "lessonId": "b|sec-2|math|fr|19",
+   "format": "mcq",
+   "prompt": "Un triangle rectangle isocèle a deux angles de :",
+   "options": [
+    "45°",
+    "60°",
+    "30°",
+    "90°"
+   ],
+   "answer": "45°",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|19#44",
+   "lessonId": "b|sec-2|math|fr|19",
+   "format": "mcq",
+   "prompt": "Le théorème de Thalès s'applique lorsque deux droites sont :",
+   "options": [
+    "parallèles",
+    "perpendiculaires",
+    "sécantes",
+    "confondues"
+   ],
+   "answer": "parallèles",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "b|sec-2|math|fr|19#45",
+   "lessonId": "b|sec-2|math|fr|19",
+   "format": "mcq",
    "prompt": "Quelle est l'équation de la droite passant par le point (2, 6) et parallèle à l'axe des x ?",
    "options": [
     "y = 6",
@@ -15629,7 +16279,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|19#42",
+   "id": "b|sec-2|math|fr|19#46",
    "lessonId": "b|sec-2|math|fr|19",
    "format": "mcq",
    "prompt": "Quelle est l'équation de la droite passant par le point (3, 5) et perpendiculaire à l'axe des x ?",
@@ -15645,7 +16295,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|19#43",
+   "id": "b|sec-2|math|fr|19#47",
    "lessonId": "b|sec-2|math|fr|19",
    "format": "mcq",
    "prompt": "Quelle est l'équation de la droite passant par le point (−3, 4) avec une pente de 2 ?",
@@ -15661,7 +16311,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|19#44",
+   "id": "b|sec-2|math|fr|19#48",
    "lessonId": "b|sec-2|math|fr|19",
    "format": "mcq",
    "prompt": "Quelle est l'équation de la droite passant par les points (−2, −6) et (−4, 1) ?",
@@ -15677,7 +16327,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|19#45",
+   "id": "b|sec-2|math|fr|19#49",
    "lessonId": "b|sec-2|math|fr|19",
    "format": "mcq",
    "prompt": "Quelle est l'équation de la droite passant par les points (−2, −2) et (2, −2) ?",
@@ -15693,7 +16343,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|19#46",
+   "id": "b|sec-2|math|fr|19#50",
    "lessonId": "b|sec-2|math|fr|19",
    "format": "mcq",
    "prompt": "Les points A(1, −1), B(−2, −3) et C(4, a) sont alignés. Quelle est la valeur de a ?",
@@ -15709,7 +16359,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|19#47",
+   "id": "b|sec-2|math|fr|19#51",
    "lessonId": "b|sec-2|math|fr|19",
    "format": "mcq",
    "prompt": "Les points A(1, 2), B(3, 1) et C(a, −1) sont alignés. Quelle est la valeur de a ?",
@@ -15725,7 +16375,7 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|19#48",
+   "id": "b|sec-2|math|fr|19#52",
    "lessonId": "b|sec-2|math|fr|19",
    "format": "mcq",
    "prompt": "Quelle est l'équation de la droite passant par l'intersection des droites x + 2y − 10 = 0 et 2x + 3y − 7 = 0, et par le point (5, 6) ?",
@@ -16377,7 +17027,7 @@
   {
    "lessonId": "b|sec-2|math|fr|0",
    "title": "Chapitre 1 - Démonstrations algébriques",
-   "count": 46
+   "count": 50
   },
   {
    "lessonId": "b|sec-2|math|fr|1",
@@ -16387,7 +17037,7 @@
   {
    "lessonId": "b|sec-2|math|fr|2",
    "title": "Concept 2 Division polynomiale",
-   "count": 45
+   "count": 49
   },
   {
    "lessonId": "b|sec-2|math|fr|3",
@@ -16397,7 +17047,7 @@
   {
    "lessonId": "b|sec-2|math|fr|4",
    "title": "Concept 4 Identités et démonstrations",
-   "count": 40
+   "count": 48
   },
   {
    "lessonId": "b|sec-2|math|fr|5",
@@ -16407,7 +17057,7 @@
   {
    "lessonId": "b|sec-2|math|fr|6",
    "title": "Chapitre 2 - Suites",
-   "count": 38
+   "count": 46
   },
   {
    "lessonId": "b|sec-2|math|fr|7",
@@ -16427,7 +17077,7 @@
   {
    "lessonId": "b|sec-2|math|fr|10",
    "title": "Concept 4 Suites avancées",
-   "count": 43
+   "count": 51
   },
   {
    "lessonId": "b|sec-2|math|fr|11",
@@ -16442,7 +17092,7 @@
   {
    "lessonId": "b|sec-2|math|fr|13",
    "title": "Concept 1 Forme algébrique d'un nombre complexe",
-   "count": 29
+   "count": 33
   },
   {
    "lessonId": "b|sec-2|math|fr|14",
@@ -16472,7 +17122,7 @@
   {
    "lessonId": "b|sec-2|math|fr|19",
    "title": "Concept 2 Triangles et droites",
-   "count": 42
+   "count": 46
   },
   {
    "lessonId": "b|sec-2|math|fr|20",

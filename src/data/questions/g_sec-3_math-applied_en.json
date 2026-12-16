@@ -3781,7 +3781,7 @@
    "id": "g|sec-3|math-applied|en|7#25",
    "lessonId": "g|sec-3|math-applied|en|7",
    "format": "blank",
-   "prompt": "If r = (3t^2, 1t) then v = ______",
+   "prompt": "If r = (3t^2, t) then v = ______",
    "answer": "(6t, 1)",
    "generated": true,
    "sourcePage": 72,
@@ -3791,7 +3791,7 @@
    "id": "g|sec-3|math-applied|en|7#26",
    "lessonId": "g|sec-3|math-applied|en|7",
    "format": "blank",
-   "prompt": "If r = (1t^2, 4t) then v = ______",
+   "prompt": "If r = (t^2, 4t) then v = ______",
    "answer": "(2t, 4)",
    "generated": true,
    "sourcePage": 72,
@@ -3821,7 +3821,7 @@
    "id": "g|sec-3|math-applied|en|7#29",
    "lessonId": "g|sec-3|math-applied|en|7",
    "format": "blank",
-   "prompt": "If r = (3t^2, 1t) then a = ______",
+   "prompt": "If r = (3t^2, t) then a = ______",
    "answer": "(6, 0)",
    "generated": true,
    "sourcePage": 72,
@@ -3831,7 +3831,7 @@
    "id": "g|sec-3|math-applied|en|7#30",
    "lessonId": "g|sec-3|math-applied|en|7",
    "format": "blank",
-   "prompt": "If r = (1t^2, 4t) then a = ______",
+   "prompt": "If r = (t^2, 4t) then a = ______",
    "answer": "(2, 0)",
    "generated": true,
    "sourcePage": 72,
@@ -3882,7 +3882,7 @@
    "lessonId": "g|sec-3|math-applied|en|7",
    "format": "blank",
    "prompt": "If v = (1, 2t) then r equals ______ + constant",
-   "answer": "(1t, 2t^2/2)",
+   "answer": "(t, 2t^2/2)",
    "generated": true,
    "sourcePage": 72,
    "source": "authored"
@@ -3891,8 +3891,8 @@
    "id": "g|sec-3|math-applied|en|7#36",
    "lessonId": "g|sec-3|math-applied|en|7",
    "format": "blank",
-   "prompt": "If v = (2, 1t) then r equals ______ + constant",
-   "answer": "(2t, 1t^2/2)",
+   "prompt": "If v = (2, t) then r equals ______ + constant",
+   "answer": "(2t, t^2/2)",
    "generated": true,
    "sourcePage": 72,
    "source": "authored"
@@ -3901,8 +3901,8 @@
    "id": "g|sec-3|math-applied|en|7#37",
    "lessonId": "g|sec-3|math-applied|en|7",
    "format": "blank",
-   "prompt": "If v = (3, 1t) then r equals ______ + constant",
-   "answer": "(3t, 1t^2/2)",
+   "prompt": "If v = (3, t) then r equals ______ + constant",
+   "answer": "(3t, t^2/2)",
    "generated": true,
    "sourcePage": 72,
    "source": "authored"
@@ -3912,7 +3912,7 @@
    "lessonId": "g|sec-3|math-applied|en|7",
    "format": "blank",
    "prompt": "If v = (1, 3t) then r equals ______ + constant",
-   "answer": "(1t, 3t^2/2)",
+   "answer": "(t, 3t^2/2)",
    "generated": true,
    "sourcePage": 72,
    "source": "authored"
@@ -4014,6 +4014,66 @@
   {
    "id": "g|sec-3|math-applied|en|7#46",
    "lessonId": "g|sec-3|math-applied|en|7",
+   "format": "blank",
+   "prompt": "If r = (3t^2, 1t) then v = ______",
+   "answer": "(6t, 1)",
+   "generated": true,
+   "sourcePage": 72,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|en|7#47",
+   "lessonId": "g|sec-3|math-applied|en|7",
+   "format": "blank",
+   "prompt": "If r = (1t^2, 4t) then v = ______",
+   "answer": "(2t, 4)",
+   "generated": true,
+   "sourcePage": 72,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|en|7#48",
+   "lessonId": "g|sec-3|math-applied|en|7",
+   "format": "blank",
+   "prompt": "If r = (3t^2, 1t) then a = ______",
+   "answer": "(6, 0)",
+   "generated": true,
+   "sourcePage": 72,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|en|7#49",
+   "lessonId": "g|sec-3|math-applied|en|7",
+   "format": "blank",
+   "prompt": "If r = (1t^2, 4t) then a = ______",
+   "answer": "(2, 0)",
+   "generated": true,
+   "sourcePage": 72,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|en|7#50",
+   "lessonId": "g|sec-3|math-applied|en|7",
+   "format": "blank",
+   "prompt": "If v = (2, 1t) then r equals ______ + constant",
+   "answer": "(2t, 1t^2/2)",
+   "generated": true,
+   "sourcePage": 72,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|en|7#51",
+   "lessonId": "g|sec-3|math-applied|en|7",
+   "format": "blank",
+   "prompt": "If v = (3, 1t) then r equals ______ + constant",
+   "answer": "(3t, 1t^2/2)",
+   "generated": true,
+   "sourcePage": 72,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|math-applied|en|7#52",
+   "lessonId": "g|sec-3|math-applied|en|7",
    "format": "mcq",
    "prompt": "The velocity of a particle moving in a straight line is given by:",
    "options": [
@@ -4027,7 +4087,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|en|7#47",
+   "id": "g|sec-3|math-applied|en|7#53",
    "lessonId": "g|sec-3|math-applied|en|7",
    "format": "blank",
    "prompt": "The acceleration of a particle is a = ______ .",
@@ -4037,7 +4097,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|en|7#48",
+   "id": "g|sec-3|math-applied|en|7#54",
    "lessonId": "g|sec-3|math-applied|en|7",
    "format": "mcq",
    "prompt": "The covered distance by the particle during a time interval equals:",
@@ -4052,7 +4112,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|en|7#49",
+   "id": "g|sec-3|math-applied|en|7#55",
    "lessonId": "g|sec-3|math-applied|en|7",
    "format": "blank",
    "prompt": "In the lesson example r = 49t - 4.9t², the stone reaches its maximum height when v = 0 at t = ______ seconds.",
@@ -4062,7 +4122,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|en|7#50",
+   "id": "g|sec-3|math-applied|en|7#56",
    "lessonId": "g|sec-3|math-applied|en|7",
    "format": "mcq",
    "prompt": "In the same example, the maximum height reached by the stone is:",
@@ -4077,7 +4137,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-applied|en|7#51",
+   "id": "g|sec-3|math-applied|en|7#57",
    "lessonId": "g|sec-3|math-applied|en|7",
    "format": "mcq",
    "prompt": "The position of a moving particle is:",
@@ -4436,7 +4496,7 @@
    "lessonId": "g|sec-3|math-applied|en|8",
    "format": "blank",
    "prompt": "If a = 2t and u = 10 then v = ______",
-   "answer": "1t^2 + 10",
+   "answer": "t^2 + 10",
    "generated": true,
    "sourcePage": 88,
    "source": "authored"
@@ -7241,7 +7301,7 @@
   {
    "lessonId": "g|sec-3|math-applied|en|7",
    "title": "1 - 1 Differentiation and integrations of the vector functions",
-   "count": 48
+   "count": 54
   },
   {
    "lessonId": "g|sec-3|math-applied|en|8",
