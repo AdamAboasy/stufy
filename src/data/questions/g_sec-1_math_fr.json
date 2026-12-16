@@ -6,12 +6,12 @@
    "id": "g|sec-1|math|fr|0#1",
    "lessonId": "g|sec-1|math|fr|0",
    "format": "mcq",
-   "prompt": "La forme la plus simple de i24 est :",
+   "prompt": "La forme la plus simple de i²⁴ est :",
    "options": [
     "1",
     "i",
-    "-1",
-    "-i"
+    "moins 1",
+    "moins i"
    ],
    "answer": "1",
    "generated": true,
@@ -22,12 +22,12 @@
    "id": "g|sec-1|math|fr|0#2",
    "lessonId": "g|sec-1|math|fr|0",
    "format": "mcq",
-   "prompt": "La forme la plus simple de i37 est :",
+   "prompt": "La forme la plus simple de i³⁷ est :",
    "options": [
     "i",
     "1",
-    "-1",
-    "-i"
+    "moins 1",
+    "moins i"
    ],
    "answer": "i",
    "generated": true,
@@ -40,12 +40,12 @@
    "format": "mcq",
    "prompt": "La forme la plus simple de i^(4n+42) (n entier) est :",
    "options": [
-    "-1",
+    "moins 1",
     "1",
     "i",
-    "-i"
+    "moins i"
    ],
-   "answer": "-1",
+   "answer": "moins 1",
    "generated": true,
    "sourcePage": 5,
    "source": "authored"
@@ -54,8 +54,8 @@
    "id": "g|sec-1|math|fr|0#4",
    "lessonId": "g|sec-1|math|fr|0",
    "format": "open",
-   "prompt": "Résous dans C l'équation 3x2 + 27 = 0.",
-   "answer": "3x2 = -27 donc x2 = -9 = 9i2, d'où x = ±3i ; l'ensemble solution est {-3i ; 3i}.",
+   "prompt": "Résous dans ℂ l'équation 3x² + 27 = 0.",
+   "answer": "3x² = -27 donc x² = -9 = 9i², d'où x = ±3i ; l'ensemble solution est {-3i ; 3i}.",
    "generated": true,
    "sourcePage": 6,
    "source": "authored"
@@ -64,8 +64,8 @@
    "id": "g|sec-1|math|fr|0#5",
    "lessonId": "g|sec-1|math|fr|0",
    "format": "open",
-   "prompt": "Résous dans C l'équation 5x2 + 245 = 0.",
-   "answer": "5x2 = -245 donc x2 = -49 = 49i2, d'où x = ±7i ; l'ensemble solution est {-7i ; 7i}.",
+   "prompt": "Résous dans ℂ l'équation 5x² + 245 = 0.",
+   "answer": "5x² = -245 donc x² = -49 = 49i², d'où x = ±7i ; l'ensemble solution est {-7i ; 7i}.",
    "generated": true,
    "sourcePage": 6,
    "source": "authored"
@@ -74,8 +74,8 @@
    "id": "g|sec-1|math|fr|0#6",
    "lessonId": "g|sec-1|math|fr|0",
    "format": "open",
-   "prompt": "Résous dans C l'équation 4x2 + 100 = 75.",
-   "answer": "4x2 = -25 donc x2 = -25/4, d'où x = ±(5/2)i ; l'ensemble solution est {-(5/2)i ; (5/2)i}.",
+   "prompt": "Résous dans ℂ l'équation 4x² + 100 = 75.",
+   "answer": "4x² = -25 donc x² = -25/4, d'où x = ±(5/2)i ; l'ensemble solution est {-(5/2)i ; (5/2)i}.",
    "generated": true,
    "sourcePage": 6,
    "source": "authored"
@@ -95,7 +95,7 @@
    "lessonId": "g|sec-1|math|fr|0",
    "format": "open",
    "prompt": "Qu'est-ce qu'un nombre imaginaire ?",
-   "answer": "Tout nombre de la forme a i où a est un nombre réel et i est tel que i2 = -1 ; par exemple 2i, -5i et √3 i sont des nombres imaginaires.",
+   "answer": "Tout nombre de la forme a i où a est un nombre réel et i est tel que i² = -1 ; par exemple 2i, -5i et √3 i sont des nombres imaginaires.",
    "generated": true,
    "sourcePage": 4,
    "source": "authored"
@@ -105,7 +105,7 @@
    "lessonId": "g|sec-1|math|fr|0",
    "format": "open",
    "prompt": "Qu'appelle-t-on un nombre complexe ?",
-   "answer": "Un nombre qu'on peut mettre sous la forme a + bi où a et b sont deux nombres réels et i est tel que i2 = -1 ; a est la partie réelle et b la partie imaginaire.",
+   "answer": "Un nombre qu'on peut mettre sous la forme a + bi où a et b sont deux nombres réels et i est tel que i² = -1 ; a est la partie réelle et b la partie imaginaire.",
    "generated": true,
    "sourcePage": 6,
    "source": "authored"
@@ -114,14 +114,14 @@
    "id": "g|sec-1|math|fr|0#10",
    "lessonId": "g|sec-1|math|fr|0",
    "format": "mcq",
-   "prompt": "La forme la plus simple de i66 est :",
+   "prompt": "La forme la plus simple de i⁶⁶ est :",
    "options": [
-    "-1",
+    "moins 1",
     "1",
     "i",
-    "-i"
+    "moins i"
    ],
-   "answer": "-1",
+   "answer": "moins 1",
    "generated": true,
    "sourcePage": 10,
    "source": "printed"
@@ -130,14 +130,14 @@
    "id": "g|sec-1|math|fr|0#11",
    "lessonId": "g|sec-1|math|fr|0",
    "format": "mcq",
-   "prompt": "La forme la plus simple de i−45 est :",
+   "prompt": "La forme la plus simple de i⁻⁴⁵ est :",
    "options": [
-    "-i",
+    "moins i",
     "i",
     "1",
-    "-1"
+    "moins 1"
    ],
-   "answer": "-i",
+   "answer": "moins i",
    "generated": true,
    "sourcePage": 10,
    "source": "printed"
@@ -148,12 +148,12 @@
    "format": "mcq",
    "prompt": "La forme la plus simple de i^(4n+2) (n entier) est :",
    "options": [
-    "-1",
+    "moins 1",
     "1",
     "i",
-    "-i"
+    "moins i"
    ],
-   "answer": "-1",
+   "answer": "moins 1",
    "generated": true,
    "sourcePage": 10,
    "source": "printed"
@@ -163,7 +163,7 @@
    "lessonId": "g|sec-1|math|fr|0",
    "format": "open",
    "prompt": "Mets sous la forme la plus simple : √-18 × √-12.",
-   "answer": "√-18 = 3√2 i et √-12 = 2√3 i, donc le produit vaut 6√6 i2 = -6√6.",
+   "answer": "√-18 = 3√2 i et √-12 = 2√3 i, donc le produit vaut 6√6 i² = -6√6.",
    "generated": true,
    "sourcePage": 10,
    "source": "printed"
@@ -173,7 +173,7 @@
    "lessonId": "g|sec-1|math|fr|0",
    "format": "open",
    "prompt": "Mets sous la forme la plus simple : 3i × (-2i).",
-   "answer": "3i × (-2i) = -6 i2 = 6.",
+   "answer": "3i × (-2i) = -6 i² = 6.",
    "generated": true,
    "sourcePage": 10,
    "source": "printed"
@@ -213,7 +213,7 @@
    "lessonId": "g|sec-1|math|fr|0",
    "format": "open",
    "prompt": "Mets sous la forme a + bi le nombre (4 + i)/i.",
-   "answer": "(4 + i)/i = (4 + i)(-i)/(i × -i) = (-4i - i2)/1 = 1 - 4i.",
+   "answer": "(4 + i)/i = (4 + i)(-i)/(i × -i) = (-4i - i²)/1 = 1 - 4i.",
    "generated": true,
    "sourcePage": 10,
    "source": "printed"
@@ -222,8 +222,8 @@
    "id": "g|sec-1|math|fr|0#19",
    "lessonId": "g|sec-1|math|fr|0",
    "format": "open",
-   "prompt": "Résous l'équation 3x2 + 12 = 0.",
-   "answer": "3x2 = -12 donc x2 = -4 = 4i2, d'où x = ±2i.",
+   "prompt": "Résous l'équation 3x² + 12 = 0.",
+   "answer": "3x² = -12 donc x² = -4 = 4i², d'où x = ±2i.",
    "generated": true,
    "sourcePage": 10,
    "source": "printed"
@@ -232,8 +232,8 @@
    "id": "g|sec-1|math|fr|0#20",
    "lessonId": "g|sec-1|math|fr|0",
    "format": "open",
-   "prompt": "Résous l'équation (3/5)y2 + 15 = 0.",
-   "answer": "(3/5)y2 = -15 donc y2 = -25 = 25i2, d'où y = ±5i.",
+   "prompt": "Résous l'équation (3/5)y² + 15 = 0.",
+   "answer": "(3/5)y² = -15 donc y² = -25 = 25i², d'où y = ±5i.",
    "generated": true,
    "sourcePage": 10,
    "source": "printed"
@@ -242,8 +242,8 @@
    "id": "g|sec-1|math|fr|0#21",
    "lessonId": "g|sec-1|math|fr|0",
    "format": "open",
-   "prompt": "Déceler l'erreur : pour mettre (2 + 3i)2(2 - 3i) sous la forme la plus simple, laquelle des deux réponses est juste : celle de Karim (-10 + 15i) ou celle d'Ahmed (26 + 39i) ? Pourquoi ?",
-   "answer": "La réponse d'Ahmed est juste : (2 + 3i)2(2 - 3i) = (2 + 3i)(4 + 9) = 13(2 + 3i) = 26 + 39i. Karim a écrit (2 + 3i)2 = 4 + 9i2 en oubliant le double produit 2 × 2 × 3i = 12i ; le carré exact est -5 + 12i.",
+   "prompt": "Déceler l'erreur : pour mettre (2 + 3i)²(2 - 3i) sous la forme la plus simple, laquelle des deux réponses est juste : celle de Karim (-10 + 15i) ou celle d'Ahmed (26 + 39i) ? Pourquoi ?",
+   "answer": "La réponse d'Ahmed est juste : (2 + 3i)²(2 - 3i) = (2 + 3i)(4 + 9) = 13(2 + 3i) = 26 + 39i. Karim a écrit (2 + 3i)² = 4 + 9i² en oubliant le double produit 2 × 2 × 3i = 12i ; le carré exact est -5 + 12i.",
    "generated": true,
    "sourcePage": 10,
    "source": "printed"
@@ -252,7 +252,7 @@
    "id": "g|sec-1|math|fr|1#1",
    "lessonId": "g|sec-1|math|fr|1",
    "format": "mcq",
-   "prompt": "Les racines de l'équation x2 - 4x + k = 0 sont égales si :",
+   "prompt": "Les racines de l'équation x² - 4x + k = 0 sont égales si :",
    "options": [
     "k = 1",
     "k = 4",
@@ -268,14 +268,14 @@
    "id": "g|sec-1|math|fr|1#2",
    "lessonId": "g|sec-1|math|fr|1",
    "format": "mcq",
-   "prompt": "Les racines de l'équation Lx2 - 12x + 9 = 0 sont complexes si :",
+   "prompt": "Les racines de l'équation Lx² - 12x + 9 = 0 sont complexes si :",
    "options": [
-    "L < 4",
-    "L > 4",
-    "L = 4",
-    "L = 1"
+    "L inférieur à 4",
+    "L supérieur à 4",
+    "L égal à 4",
+    "L égal à 1"
    ],
-   "answer": "L > 4",
+   "answer": "L supérieur à 4",
    "generated": true,
    "sourcePage": 14,
    "source": "printed"
@@ -284,8 +284,8 @@
    "id": "g|sec-1|math|fr|1#3",
    "lessonId": "g|sec-1|math|fr|1",
    "format": "open",
-   "prompt": "Détermine le nombre de racines de l'équation x2 - 2x + 5 = 0 et leur nature.",
-   "answer": "Δ = (-2)2 - 4 × 1 × 5 = 4 - 20 = -16 ; le discriminant est négatif, donc l'équation a deux racines complexes non réelles.",
+   "prompt": "Détermine le nombre de racines de l'équation x² - 2x + 5 = 0 et leur nature.",
+   "answer": "Δ = (-2)² - 4 × 1 × 5 = 4 - 20 = -16 ; le discriminant est négatif, donc l'équation a deux racines complexes non réelles.",
    "generated": true,
    "sourcePage": 14,
    "source": "printed"
@@ -294,8 +294,8 @@
    "id": "g|sec-1|math|fr|1#4",
    "lessonId": "g|sec-1|math|fr|1",
    "format": "open",
-   "prompt": "Détermine le nombre de racines de l'équation 3x2 + 10x - 4 = 0 et leur nature.",
-   "answer": "Δ = 102 - 4 × 3 × (-4) = 100 + 48 = 148 ; le discriminant est positif, donc l'équation a deux racines réelles différentes.",
+   "prompt": "Détermine le nombre de racines de l'équation 3x² + 10x - 4 = 0 et leur nature.",
+   "answer": "Δ = 10² - 4 × 3 × (-4) = 100 + 48 = 148 ; le discriminant est positif, donc l'équation a deux racines réelles différentes.",
    "generated": true,
    "sourcePage": 14,
    "source": "printed"
@@ -304,7 +304,7 @@
    "id": "g|sec-1|math|fr|1#5",
    "lessonId": "g|sec-1|math|fr|1",
    "format": "open",
-   "prompt": "Détermine le nombre de racines de l'équation x2 - 10x + 25 = 0 et leur nature.",
+   "prompt": "Détermine le nombre de racines de l'équation x² - 10x + 25 = 0 et leur nature.",
    "answer": "Δ = 100 - 100 = 0 ; le discriminant est nul, donc l'équation a une racine réelle double (deux racines égales).",
    "generated": true,
    "sourcePage": 14,
@@ -314,8 +314,8 @@
    "id": "g|sec-1|math|fr|1#6",
    "lessonId": "g|sec-1|math|fr|1",
    "format": "open",
-   "prompt": "Résous dans C l'équation x2 - 4x + 5 = 0 en utilisant la formule générale.",
-   "answer": "Δ = 16 - 20 = -4 = (2i)2, donc x = (4 ± 2i)/2, d'où les deux racines 2 + i et 2 - i.",
+   "prompt": "Résous dans ℂ l'équation x² - 4x + 5 = 0 en utilisant la formule générale.",
+   "answer": "Δ = 16 - 20 = -4 = (2i)², donc x = (4 ± 2i)/2, d'où les deux racines 2 + i et 2 - i.",
    "generated": true,
    "sourcePage": 14,
    "source": "printed"
@@ -324,8 +324,8 @@
    "id": "g|sec-1|math|fr|1#7",
    "lessonId": "g|sec-1|math|fr|1",
    "format": "open",
-   "prompt": "Résous dans C l'équation 2x2 + 6x + 5 = 0.",
-   "answer": "Δ = 36 - 40 = -4 = (2i)2, donc x = (-6 ± 2i)/4, d'où les deux racines -3/2 + (1/2)i et -3/2 - (1/2)i.",
+   "prompt": "Résous dans ℂ l'équation 2x² + 6x + 5 = 0.",
+   "answer": "Δ = 36 - 40 = -4 = (2i)², donc x = (-6 ± 2i)/4, d'où les deux racines -3/2 + (1/2)i et -3/2 - (1/2)i.",
    "generated": true,
    "sourcePage": 14,
    "source": "printed"
@@ -334,7 +334,7 @@
    "id": "g|sec-1|math|fr|1#8",
    "lessonId": "g|sec-1|math|fr|1",
    "format": "open",
-   "prompt": "Trouve la valeur de k pour que les racines de l'équation x2 + 4x + k = 0 soient réelles différentes.",
+   "prompt": "Trouve la valeur de k pour que les racines de l'équation x² + 4x + k = 0 soient réelles différentes.",
    "answer": "Δ = 16 - 4k ; pour que les racines soient réelles différentes il faut Δ > 0, donc 16 - 4k > 0, c'est-à-dire k < 4.",
    "generated": true,
    "sourcePage": 14,
@@ -344,8 +344,8 @@
    "id": "g|sec-1|math|fr|1#9",
    "lessonId": "g|sec-1|math|fr|1",
    "format": "open",
-   "prompt": "Si les racines de l'équation x2 + 2(k - 1)x + (2k + 1) = 0 sont égales, trouve les valeurs réelles de k, puis calcule les deux racines.",
-   "answer": "Δ = 4(k - 1)2 - 4(2k + 1) = 4k2 - 16k ; Δ = 0 donne k = 0 ou k = 4. Pour k = 0 l'équation devient x2 - 2x + 1 = 0 et la racine double est 1 ; pour k = 4 elle devient x2 + 6x + 9 = 0 et la racine double est -3.",
+   "prompt": "Si les racines de l'équation x² + 2(k - 1)x + (2k + 1) = 0 sont égales, trouve les valeurs réelles de k, puis calcule les deux racines.",
+   "answer": "Δ = 4(k - 1)² - 4(2k + 1) = 4k² - 16k ; Δ = 0 donne k = 0 ou k = 4. Pour k = 0 l'équation devient x² - 2x + 1 = 0 et la racine double est 1 ; pour k = 4 elle devient x² + 6x + 9 = 0 et la racine double est -3.",
    "generated": true,
    "sourcePage": 14,
    "source": "printed"
@@ -354,8 +354,8 @@
    "id": "g|sec-1|math|fr|1#10",
    "lessonId": "g|sec-1|math|fr|1",
    "format": "open",
-   "prompt": "Déceler l'erreur : pour trouver dans R le nombre de racines de l'équation 2x2 - 6x = 5, laquelle des deux réponses est juste : celle de Karim (le discriminant vaut 76, il y a deux racines réelles différentes) ou celle d'Ahmed (le discriminant vaut -4, il n'y a pas de racines réelles) ? Pourquoi ?",
-   "answer": "La réponse de Karim est juste : l'équation s'écrit 2x2 - 6x - 5 = 0, donc c = -5 et Δ = (-6)2 - 4 × 2 × (-5) = 36 + 40 = 76 > 0 ; il y a deux racines réelles différentes. Ahmed a pris c = 5 sans transposer le second membre.",
+   "prompt": "Déceler l'erreur : pour trouver dans ℝ le nombre de racines de l'équation 2x² - 6x = 5, laquelle des deux réponses est juste : celle de Karim (le discriminant vaut 76, il y a deux racines réelles différentes) ou celle d'Ahmed (le discriminant vaut -4, il n'y a pas de racines réelles) ? Pourquoi ?",
+   "answer": "La réponse de Karim est juste : l'équation s'écrit 2x² - 6x - 5 = 0, donc c = -5 et Δ = (-6)² - 4 × 2 × (-5) = 36 + 40 = 76 > 0 ; il y a deux racines réelles différentes. Ahmed a pris c = 5 sans transposer le second membre.",
    "generated": true,
    "sourcePage": 15,
    "source": "printed"
@@ -364,8 +364,8 @@
    "id": "g|sec-1|math|fr|1#11",
    "lessonId": "g|sec-1|math|fr|1",
    "format": "open",
-   "prompt": "Résous, dans l'ensemble des nombres complexes, l'équation 36x2 - 48x + 25 = 0.",
-   "answer": "Δ = 482 - 4 × 36 × 25 = 2304 - 3600 = -1296 = (36i)2, donc x = (48 ± 36i)/72, d'où les deux racines 2/3 + (1/2)i et 2/3 - (1/2)i.",
+   "prompt": "Résous, dans l'ensemble des nombres complexes, l'équation 36x² - 48x + 25 = 0.",
+   "answer": "Δ = 48² - 4 × 36 × 25 = 2304 - 3600 = -1296 = (36i)², donc x = (48 ± 36i)/72, d'où les deux racines 2/3 + (1/2)i et 2/3 - (1/2)i.",
    "generated": true,
    "sourcePage": 15,
    "source": "printed"
@@ -374,8 +374,8 @@
    "id": "g|sec-1|math|fr|2#1",
    "lessonId": "g|sec-1|math|fr|2",
    "format": "open",
-   "prompt": "Si (2 + i) est l'une des racines de l'équation x2 - 4x + h = 0 où h ∈ R, trouve l'autre racine puis la valeur de h.",
-   "answer": "La somme des racines vaut -b/a = 4, donc l'autre racine est 4 - (2 + i) = 2 - i. Le produit des racines vaut c/a = h, donc h = (2 + i)(2 - i) = 4 - i2 = 5.",
+   "prompt": "Si (2 + i) est l'une des racines de l'équation x² - 4x + h = 0 où h ∈ ℝ, trouve l'autre racine puis la valeur de h.",
+   "answer": "La somme des racines vaut -b/a = 4, donc l'autre racine est 4 - (2 + i) = 2 - i. Le produit des racines vaut c/a = h, donc h = (2 + i)(2 - i) = 4 - i² = 5.",
    "generated": true,
    "sourcePage": 18,
    "source": "printed"
@@ -385,7 +385,7 @@
    "lessonId": "g|sec-1|math|fr|2",
    "format": "open",
    "prompt": "Forme l'équation du second degré dont les racines sont 3 et -5.",
-   "answer": "L + M = 3 + (-5) = -2 et LM = 3 × (-5) = -15 ; l'équation est x2 - (L + M)x + LM = 0, soit x2 + 2x - 15 = 0.",
+   "answer": "L + M = 3 + (-5) = -2 et LM = 3 × (-5) = -15 ; l'équation est x² - (L + M)x + LM = 0, soit x² + 2x - 15 = 0.",
    "generated": true,
    "sourcePage": 18,
    "source": "printed"
@@ -395,7 +395,7 @@
    "lessonId": "g|sec-1|math|fr|2",
    "format": "open",
    "prompt": "Forme l'équation du second degré dont les racines sont -9i et 9i.",
-   "answer": "L + M = 0 et LM = (-9i)(9i) = -81i2 = 81 ; l'équation est x2 + 81 = 0.",
+   "answer": "L + M = 0 et LM = (-9i)(9i) = -81i² = 81 ; l'équation est x² + 81 = 0.",
    "generated": true,
    "sourcePage": 18,
    "source": "printed"
@@ -405,7 +405,7 @@
    "lessonId": "g|sec-1|math|fr|2",
    "format": "open",
    "prompt": "Forme l'équation du second degré dont les racines sont 3/i et (3 + 3i)/(1 - i).",
-   "answer": "3/i = -3i et (3 + 3i)/(1 - i) = (3 + 3i)(1 + i)/2 = 3i ; la somme est 0 et le produit est (-3i)(3i) = 9 ; l'équation est x2 + 9 = 0.",
+   "answer": "3/i = -3i et (3 + 3i)/(1 - i) = (3 + 3i)(1 + i)/2 = 3i ; la somme est 0 et le produit est (-3i)(3i) = 9 ; l'équation est x² + 9 = 0.",
    "generated": true,
    "sourcePage": 18,
    "source": "printed"
@@ -414,8 +414,8 @@
    "id": "g|sec-1|math|fr|2#5",
    "lessonId": "g|sec-1|math|fr|2",
    "format": "open",
-   "prompt": "Dans l'équation 2x2 - 3x - 1 = 0, forme une équation du second degré dont les racines sont 1/L et 1/M.",
-   "answer": "L + M = 3/2 et LM = -1/2 ; donc 1/L + 1/M = (L + M)/LM = -3 et (1/L)(1/M) = 1/LM = -2 ; l'équation est x2 + 3x - 2 = 0.",
+   "prompt": "Dans l'équation 2x² - 3x - 1 = 0, forme une équation du second degré dont les racines sont 1/L et 1/M.",
+   "answer": "L + M = 3/2 et LM = -1/2 ; donc 1/L + 1/M = (L + M)/LM = -3 et (1/L)(1/M) = 1/LM = -2 ; l'équation est x² + 3x - 2 = 0.",
    "generated": true,
    "sourcePage": 19,
    "source": "printed"
@@ -424,8 +424,8 @@
    "id": "g|sec-1|math|fr|2#6",
    "lessonId": "g|sec-1|math|fr|2",
    "format": "open",
-   "prompt": "Dans l'équation 2x2 - 3x - 1 = 0, forme une équation du second degré dont les racines sont L/M et M/L.",
-   "answer": "L + M = 3/2 et LM = -1/2 ; L2 + M2 = (L + M)2 - 2LM = 9/4 + 1 = 13/4 ; donc L/M + M/L = (L2 + M2)/LM = -13/2 et (L/M)(M/L) = 1 ; l'équation est x2 + (13/2)x + 1 = 0, soit 2x2 + 13x + 2 = 0.",
+   "prompt": "Dans l'équation 2x² - 3x - 1 = 0, forme une équation du second degré dont les racines sont L/M et M/L.",
+   "answer": "L + M = 3/2 et LM = -1/2 ; L² + M² = (L + M)² - 2LM = 9/4 + 1 = 13/4 ; donc L/M + M/L = (L² + M²)/LM = -13/2 et (L/M)(M/L) = 1 ; l'équation est x² + (13/2)x + 1 = 0, soit 2x² + 13x + 2 = 0.",
    "generated": true,
    "sourcePage": 19,
    "source": "printed"
@@ -434,8 +434,8 @@
    "id": "g|sec-1|math|fr|2#7",
    "lessonId": "g|sec-1|math|fr|2",
    "format": "open",
-   "prompt": "Dans l'équation 2x2 - 3x - 1 = 0, forme une équation du second degré dont les racines sont L + M et LM.",
-   "answer": "L + M = 3/2 et LM = -1/2 ; la somme des nouvelles racines vaut 1 et leur produit vaut -3/4 ; l'équation est x2 - x - 3/4 = 0, soit 4x2 - 4x - 3 = 0.",
+   "prompt": "Dans l'équation 2x² - 3x - 1 = 0, forme une équation du second degré dont les racines sont L + M et LM.",
+   "answer": "L + M = 3/2 et LM = -1/2 ; la somme des nouvelles racines vaut 1 et leur produit vaut -3/4 ; l'équation est x² - x - 3/4 = 0, soit 4x² - 4x - 3 = 0.",
    "generated": true,
    "sourcePage": 19,
    "source": "printed"
@@ -445,7 +445,7 @@
    "lessonId": "g|sec-1|math|fr|2",
    "format": "open",
    "prompt": "Forme une équation du second degré dont les racines sont 3/4 et 4/3.",
-   "answer": "La somme vaut 3/4 + 4/3 = 25/12 et le produit vaut 1 ; l'équation est x2 - (25/12)x + 1 = 0, soit 12x2 - 25x + 12 = 0.",
+   "answer": "La somme vaut 3/4 + 4/3 = 25/12 et le produit vaut 1 ; l'équation est x² - (25/12)x + 1 = 0, soit 12x² - 25x + 12 = 0.",
    "generated": true,
    "sourcePage": 19,
    "source": "printed"
@@ -454,8 +454,8 @@
    "id": "g|sec-1|math|fr|2#9",
    "lessonId": "g|sec-1|math|fr|2",
    "format": "open",
-   "prompt": "Si L et M sont les racines de l'équation x2 + 3x - 5 = 0, forme une équation du second degré dont les racines sont L2 et M2.",
-   "answer": "L + M = -3 et LM = -5 ; L2 + M2 = (L + M)2 - 2LM = 9 + 10 = 19 et L2M2 = 25 ; l'équation est x2 - 19x + 25 = 0.",
+   "prompt": "Si L et M sont les racines de l'équation x² + 3x - 5 = 0, forme une équation du second degré dont les racines sont L² et M².",
+   "answer": "L + M = -3 et LM = -5 ; L² + M² = (L + M)² - 2LM = 9 + 10 = 19 et L²M² = 25 ; l'équation est x² - 19x + 25 = 0.",
    "generated": true,
    "sourcePage": 19,
    "source": "printed"
@@ -465,17 +465,159 @@
    "lessonId": "g|sec-1|math|fr|2",
    "format": "open",
    "prompt": "Forme une équation du second degré dont les racines sont 3 + √2 i et 3 - √2 i.",
-   "answer": "La somme vaut 6 et le produit vaut 32 + (√2)2 = 9 + 2 = 11 ; l'équation est x2 - 6x + 11 = 0.",
+   "answer": "La somme vaut 6 et le produit vaut 3² + (√2)² = 9 + 2 = 11 ; l'équation est x² - 6x + 11 = 0.",
    "generated": true,
    "sourcePage": 19,
    "source": "printed"
   },
   {
+   "id": "g|sec-1|math|fr|2#11",
+   "lessonId": "g|sec-1|math|fr|2",
+   "format": "mcq",
+   "prompt": "Si x = 3 est une racine de l'équation x² + M x − 27 = 0, alors M =",
+   "options": [
+    "6",
+    "−6",
+    "9",
+    "−9"
+   ],
+   "answer": "6",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|2#12",
+   "lessonId": "g|sec-1|math|fr|2",
+   "format": "mcq",
+   "prompt": "Si l'une des deux racines de l'équation x² − 3x + c = 0 est le double de l'autre, alors c =",
+   "options": [
+    "−4",
+    "−2",
+    "2",
+    "4"
+   ],
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|2#13",
+   "lessonId": "g|sec-1|math|fr|2",
+   "format": "mcq",
+   "prompt": "Si l'une des deux racines de l'équation x² − (b − 3)x + 5 = 0 est l'opposé de l'autre, alors b =",
+   "options": [
+    "−5",
+    "−3",
+    "3",
+    "5"
+   ],
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|2#14",
+   "lessonId": "g|sec-1|math|fr|2",
+   "format": "mcq",
+   "prompt": "La somme des racines de l'équation 2x² + 5x − 3 = 0 est :",
+   "options": [
+    "5/2",
+    "−5/2",
+    "−3/2",
+    "3/2"
+   ],
+   "answer": "−5/2",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|2#15",
+   "lessonId": "g|sec-1|math|fr|2",
+   "format": "mcq",
+   "prompt": "Le produit des racines de l'équation 2x² + 5x − 3 = 0 est :",
+   "options": [
+    "3/2",
+    "−3/2",
+    "5/2",
+    "−5/2"
+   ],
+   "answer": "−3/2",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|2#16",
+   "lessonId": "g|sec-1|math|fr|2",
+   "format": "blank",
+   "prompt": "Si l'équation x² − 3x + 2 = 0 a pour racines 1 et 2, l'équation dont les racines sont 2 et 3 s'écrit x² − 5x + ______ = 0.",
+   "answer": "6",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|2#17",
+   "lessonId": "g|sec-1|math|fr|2",
+   "format": "blank",
+   "prompt": "Si les racines de x² + a x + b = 0 sont 2 et 5, alors a = ______",
+   "answer": "−7",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|2#18",
+   "lessonId": "g|sec-1|math|fr|2",
+   "format": "blank",
+   "prompt": "Si les racines de x² + a x + b = 0 sont 2 et 5, alors b = ______",
+   "answer": "10",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|2#19",
+   "lessonId": "g|sec-1|math|fr|2",
+   "format": "mcq",
+   "prompt": "Si l'une des racines de l'équation a x² − 3x + 2 = 0 est l'inverse de l'autre, alors a =",
+   "options": [
+    "1/3",
+    "1/2",
+    "2",
+    "3"
+   ],
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|2#20",
+   "lessonId": "g|sec-1|math|fr|2",
+   "format": "mcq",
+   "prompt": "Les deux racines de l'équation x² − 4x + 4 = 0 sont :",
+   "options": [
+    "réelles et différentes",
+    "égales",
+    "non réelles",
+    "nulles"
+   ],
+   "answer": "égales",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
    "id": "g|sec-1|math|fr|3#1",
    "lessonId": "g|sec-1|math|fr|3",
    "format": "open",
-   "prompt": "Complète : le signe de la fonction f telle que f(x) = -5 est ... dans l'intervalle R.",
-   "answer": "La fonction est négative pour tout x ∈ R, car la fonction constante f(x) = c prend le même signe que c et c = -5 < 0.",
+   "prompt": "Complète : le signe de la fonction f telle que f(x) = -5 est ... dans l'intervalle ℝ.",
+   "answer": "La fonction est négative pour tout x ∈ ℝ, car la fonction constante f(x) = c prend le même signe que c et c = -5 < 0.",
    "generated": true,
    "sourcePage": 27,
    "source": "printed"
@@ -484,8 +626,8 @@
    "id": "g|sec-1|math|fr|3#2",
    "lessonId": "g|sec-1|math|fr|3",
    "format": "open",
-   "prompt": "Complète : la fonction f telle que f(x) = x2 + 1 est ... dans l'intervalle R.",
-   "answer": "La fonction est positive pour tout x ∈ R, car x2 ≥ 0 donc x2 + 1 ≥ 1 > 0.",
+   "prompt": "Complète : la fonction f telle que f(x) = x² + 1 est ... dans l'intervalle ℝ.",
+   "answer": "La fonction est positive pour tout x ∈ ℝ, car x² ≥ 0 donc x² + 1 ≥ 1 > 0.",
    "generated": true,
    "sourcePage": 27,
    "source": "printed"
@@ -494,8 +636,8 @@
    "id": "g|sec-1|math|fr|3#3",
    "lessonId": "g|sec-1|math|fr|3",
    "format": "open",
-   "prompt": "Complète : la fonction f telle que f(x) = x2 - 6x + 9 est positive dans l'intervalle ...",
-   "answer": "f(x) = (x - 3)2, donc f(x) ≥ 0 pour tout x ∈ R et f(x) = 0 seulement pour x = 3 ; la fonction est positive sur R (nulle en 3).",
+   "prompt": "Complète : la fonction f telle que f(x) = x² - 6x + 9 est positive dans l'intervalle ...",
+   "answer": "f(x) = (x - 3)², donc f(x) ≥ 0 pour tout x ∈ ℝ et f(x) = 0 seulement pour x = 3 ; la fonction est positive sur ℝ (nulle en 3).",
    "generated": true,
    "sourcePage": 27,
    "source": "printed"
@@ -525,7 +667,7 @@
    "lessonId": "g|sec-1|math|fr|3",
    "format": "open",
    "prompt": "Complète : la fonction f telle que f(x) = -(x - 1)(x + 2) est positive dans l'intervalle ...",
-   "answer": "Les racines sont -2 et 1 et le coefficient de x2 vaut -1 < 0, donc f(x) > 0 pour x ∈ ]-2 ; 1[.",
+   "answer": "Les racines sont -2 et 1 et le coefficient de x² vaut -1 < 0, donc f(x) > 0 pour x ∈ ]-2 ; 1[.",
    "generated": true,
    "sourcePage": 27,
    "source": "printed"
@@ -534,8 +676,8 @@
    "id": "g|sec-1|math|fr|3#7",
    "lessonId": "g|sec-1|math|fr|3",
    "format": "open",
-   "prompt": "Complète : la fonction f telle que f(x) = x2 + 4x - 5 est négative dans l'intervalle ...",
-   "answer": "Δ = 16 + 20 = 36, les racines sont 1 et -5 ; comme le coefficient de x2 est positif, f(x) < 0 pour x ∈ ]-5 ; 1[.",
+   "prompt": "Complète : la fonction f telle que f(x) = x² + 4x - 5 est négative dans l'intervalle ...",
+   "answer": "Δ = 16 + 20 = 36, les racines sont 1 et -5 ; comme le coefficient de x² est positif, f(x) < 0 pour x ∈ ]-5 ; 1[.",
    "generated": true,
    "sourcePage": 27,
    "source": "printed"
@@ -561,11 +703,159 @@
    "source": "authored"
   },
   {
+   "id": "g|sec-1|math|fr|3#10",
+   "lessonId": "g|sec-1|math|fr|3",
+   "format": "mcq",
+   "prompt": "Le signe de la fonction f(x) = −5 sur ℝ est :",
+   "options": [
+    "positif",
+    "négatif",
+    "positif puis négatif",
+    "nul"
+   ],
+   "answer": "négatif",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|3#11",
+   "lessonId": "g|sec-1|math|fr|3",
+   "format": "mcq",
+   "prompt": "Le signe de la fonction f(x) = x² + 1 sur ℝ est :",
+   "options": [
+    "positif",
+    "négatif",
+    "positif puis négatif",
+    "nul"
+   ],
+   "answer": "positif",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|3#12",
+   "lessonId": "g|sec-1|math|fr|3",
+   "format": "mcq",
+   "prompt": "Le signe de la fonction f(x) = x − 2 est positif sur l'intervalle :",
+   "options": [
+    "]−∞, 2[",
+    "]2, ∞[",
+    "ℝ",
+    "[2, ∞["
+   ],
+   "answer": "]2, ∞[",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|3#13",
+   "lessonId": "g|sec-1|math|fr|3",
+   "format": "mcq",
+   "prompt": "Le signe de la fonction f(x) = 3 − x est négatif sur l'intervalle :",
+   "options": [
+    "]−∞, 3[",
+    "]3, ∞[",
+    "ℝ",
+    "]−3, ∞["
+   ],
+   "answer": "]3, ∞[",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|3#14",
+   "lessonId": "g|sec-1|math|fr|3",
+   "format": "mcq",
+   "prompt": "La fonction f(x) = (x − 3)² est positive sur :",
+   "options": [
+    "ℝ",
+    "ℝ − {3}",
+    "]3, ∞[",
+    "]−∞, 3["
+   ],
+   "answer": "ℝ − {3}",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|3#15",
+   "lessonId": "g|sec-1|math|fr|3",
+   "format": "mcq",
+   "prompt": "La fonction f(x) = x² − 4 est négative sur l'intervalle :",
+   "options": [
+    "]−2, 2[",
+    "]−∞, −2[ ∪ ]2, ∞[",
+    "ℝ",
+    "]0, 4["
+   ],
+   "answer": "]−2, 2[",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|3#16",
+   "lessonId": "g|sec-1|math|fr|3",
+   "format": "mcq",
+   "prompt": "La fonction f(x) = x² + 4x − 5 a pour racines :",
+   "options": [
+    "5 et −1",
+    "−5 et 1",
+    "−5 et −1",
+    "5 et 1"
+   ],
+   "answer": "−5 et 1",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|3#17",
+   "lessonId": "g|sec-1|math|fr|3",
+   "format": "blank",
+   "prompt": "La fonction f(x) = x² − 6x + 9 s'écrit aussi f(x) = (x − ______)².",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|3#18",
+   "lessonId": "g|sec-1|math|fr|3",
+   "format": "blank",
+   "prompt": "Les racines de la fonction f(x) = x² − 9 sont −3 et ______.",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|3#19",
+   "lessonId": "g|sec-1|math|fr|3",
+   "format": "mcq",
+   "prompt": "Le signe de f(x) = x² − 9 est positif sur :",
+   "options": [
+    "]−3, 3[",
+    "]−∞, −3[ ∪ ]3, ∞[",
+    "ℝ",
+    "]−∞, 3["
+   ],
+   "answer": "]−∞, −3[ ∪ ]3, ∞[",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
    "id": "g|sec-1|math|fr|4#1",
    "lessonId": "g|sec-1|math|fr|4",
    "format": "open",
-   "prompt": "Trouve l'ensemble solution de l'inéquation x2 ≤ 9.",
-   "answer": "x2 - 9 ≤ 0 soit (x - 3)(x + 3) ≤ 0 ; l'ensemble solution est S = [-3 ; 3].",
+   "prompt": "Trouve l'ensemble solution de l'inéquation x² ≤ 9.",
+   "answer": "x² - 9 ≤ 0 soit (x - 3)(x + 3) ≤ 0 ; l'ensemble solution est S = [-3 ; 3].",
    "generated": true,
    "sourcePage": 31,
    "source": "printed"
@@ -574,7 +864,7 @@
    "id": "g|sec-1|math|fr|4#2",
    "lessonId": "g|sec-1|math|fr|4",
    "format": "open",
-   "prompt": "Trouve l'ensemble solution de l'inéquation x2 - 1 ≤ 0.",
+   "prompt": "Trouve l'ensemble solution de l'inéquation x² - 1 ≤ 0.",
    "answer": "(x - 1)(x + 1) ≤ 0 ; l'ensemble solution est S = [-1 ; 1].",
    "generated": true,
    "sourcePage": 31,
@@ -584,8 +874,8 @@
    "id": "g|sec-1|math|fr|4#3",
    "lessonId": "g|sec-1|math|fr|4",
    "format": "open",
-   "prompt": "Trouve l'ensemble solution de l'inéquation 2x - x2 < 0.",
-   "answer": "2x - x2 = x(2 - x) < 0 ; les racines sont 0 et 2 et le coefficient de x2 est négatif, donc S = ]-∞ ; 0[ ∪ ]2 ; +∞[.",
+   "prompt": "Trouve l'ensemble solution de l'inéquation 2x - x² < 0.",
+   "answer": "2x - x² = x(2 - x) < 0 ; les racines sont 0 et 2 et le coefficient de x² est négatif, donc S = ]-∞ ; 0[ ∪ ]2 ; +∞[.",
    "generated": true,
    "sourcePage": 31,
    "source": "printed"
@@ -594,8 +884,8 @@
    "id": "g|sec-1|math|fr|4#4",
    "lessonId": "g|sec-1|math|fr|4",
    "format": "open",
-   "prompt": "Trouve l'ensemble solution de l'inéquation x2 + 5 ≤ 1.",
-   "answer": "x2 ≤ -4, ce qui est impossible dans R puisque x2 ≥ 0 ; donc S = ∅.",
+   "prompt": "Trouve l'ensemble solution de l'inéquation x² + 5 ≤ 1.",
+   "answer": "x² ≤ -4, ce qui est impossible dans ℝ puisque x² ≥ 0 ; donc S = ∅.",
    "generated": true,
    "sourcePage": 31,
    "source": "printed"
@@ -605,7 +895,7 @@
    "lessonId": "g|sec-1|math|fr|4",
    "format": "open",
    "prompt": "Trouve l'ensemble solution de l'inéquation (x - 2)(x - 5) < 0.",
-   "answer": "Les racines sont 2 et 5 et le coefficient de x2 est positif, donc S = ]2 ; 5[.",
+   "answer": "Les racines sont 2 et 5 et le coefficient de x² est positif, donc S = ]2 ; 5[.",
    "generated": true,
    "sourcePage": 31,
    "source": "printed"
@@ -614,7 +904,7 @@
    "id": "g|sec-1|math|fr|4#6",
    "lessonId": "g|sec-1|math|fr|4",
    "format": "open",
-   "prompt": "Trouve l'ensemble solution de l'inéquation (x - 2)2 ≤ -5.",
+   "prompt": "Trouve l'ensemble solution de l'inéquation (x - 2)² ≤ -5.",
    "answer": "Un carré est toujours positif ou nul, il ne peut pas être inférieur ou égal à -5 ; donc S = ∅.",
    "generated": true,
    "sourcePage": 31,
@@ -624,8 +914,8 @@
    "id": "g|sec-1|math|fr|4#7",
    "lessonId": "g|sec-1|math|fr|4",
    "format": "open",
-   "prompt": "Trouve l'ensemble solution de l'inéquation x2 > 6x - 9.",
-   "answer": "x2 - 6x + 9 > 0 soit (x - 3)2 > 0 ; c'est vrai pour tout x sauf x = 3, donc S = R \\ {3}.",
+   "prompt": "Trouve l'ensemble solution de l'inéquation x² > 6x - 9.",
+   "answer": "x² - 6x + 9 > 0 soit (x - 3)² > 0 ; c'est vrai pour tout x sauf x = 3, donc S = ℝ \\ {3}.",
    "generated": true,
    "sourcePage": 31,
    "source": "printed"
@@ -634,8 +924,8 @@
    "id": "g|sec-1|math|fr|4#8",
    "lessonId": "g|sec-1|math|fr|4",
    "format": "open",
-   "prompt": "Trouve l'ensemble solution de l'inéquation 3x2 ≤ 11x + 4.",
-   "answer": "3x2 - 11x - 4 ≤ 0 ; Δ = 121 + 48 = 169, les racines sont 4 et -1/3 et le coefficient de x2 est positif, donc S = [-1/3 ; 4].",
+   "prompt": "Trouve l'ensemble solution de l'inéquation 3x² ≤ 11x + 4.",
+   "answer": "3x² - 11x - 4 ≤ 0 ; Δ = 121 + 48 = 169, les racines sont 4 et -1/3 et le coefficient de x² est positif, donc S = [-1/3 ; 4].",
    "generated": true,
    "sourcePage": 31,
    "source": "printed"
@@ -644,8 +934,8 @@
    "id": "g|sec-1|math|fr|4#9",
    "lessonId": "g|sec-1|math|fr|4",
    "format": "open",
-   "prompt": "Trouve l'ensemble solution de l'inéquation x2 - 4x + 4 > 0.",
-   "answer": "x2 - 4x + 4 = (x - 2)2 > 0 ; c'est vrai pour tout x sauf x = 2, donc S = R \\ {2}.",
+   "prompt": "Trouve l'ensemble solution de l'inéquation x² - 4x + 4 > 0.",
+   "answer": "x² - 4x + 4 = (x - 2)² > 0 ; c'est vrai pour tout x sauf x = 2, donc S = ℝ \\ {2}.",
    "generated": true,
    "sourcePage": 31,
    "source": "printed"
@@ -654,18 +944,172 @@
    "id": "g|sec-1|math|fr|4#10",
    "lessonId": "g|sec-1|math|fr|4",
    "format": "open",
-   "prompt": "Trouve l'ensemble solution de l'inéquation 7 + x2 - 4x < 0.",
-   "answer": "x2 - 4x + 7 < 0 ; Δ = 16 - 28 = -12 < 0 et le coefficient de x2 est positif, donc le trinôme est toujours positif et S = ∅.",
+   "prompt": "Trouve l'ensemble solution de l'inéquation 7 + x² - 4x < 0.",
+   "answer": "x² - 4x + 7 < 0 ; Δ = 16 - 28 = -12 < 0 et le coefficient de x² est positif, donc le trinôme est toujours positif et S = ∅.",
    "generated": true,
    "sourcePage": 31,
    "source": "printed"
+  },
+  {
+   "id": "g|sec-1|math|fr|4#11",
+   "lessonId": "g|sec-1|math|fr|4",
+   "format": "mcq",
+   "prompt": "L'ensemble solution de l'inéquation x² ≤ 9 est :",
+   "options": [
+    "]-3, 3[",
+    "[-3, 3]",
+    "]−∞, −3] ∪ [3, ∞[",
+    "[0, 9]"
+   ],
+   "answer": "[-3, 3]",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|4#12",
+   "lessonId": "g|sec-1|math|fr|4",
+   "format": "mcq",
+   "prompt": "L'ensemble solution de l'inéquation x² − 1 ≤ 0 est :",
+   "options": [
+    "]-1, 1[",
+    "[-1, 1]",
+    "]−∞, −1] ∪ [1, ∞[",
+    "[0, 1]"
+   ],
+   "answer": "[-1, 1]",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|4#13",
+   "lessonId": "g|sec-1|math|fr|4",
+   "format": "mcq",
+   "prompt": "L'ensemble solution de l'inéquation x² > 6x − 9 est :",
+   "options": [
+    "ℝ",
+    "ℝ − {3}",
+    "]3, ∞[",
+    "∅"
+   ],
+   "answer": "ℝ − {3}",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|4#14",
+   "lessonId": "g|sec-1|math|fr|4",
+   "format": "mcq",
+   "prompt": "L'ensemble solution de l'inéquation x² + 5 ≤ 1 est :",
+   "options": [
+    "ℝ",
+    "∅",
+    "[-2, 2]",
+    "]−∞, 2]"
+   ],
+   "answer": "∅",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|4#15",
+   "lessonId": "g|sec-1|math|fr|4",
+   "format": "mcq",
+   "prompt": "L'ensemble solution de l'inéquation (x − 2)(x − 5) < 0 est :",
+   "options": [
+    "]2, 5[",
+    "]−∞, 2[ ∪ ]5, ∞[",
+    "[2, 5]",
+    "ℝ"
+   ],
+   "answer": "]2, 5[",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|4#16",
+   "lessonId": "g|sec-1|math|fr|4",
+   "format": "mcq",
+   "prompt": "L'ensemble solution de l'inéquation x² − 5x − 6 > 0 est :",
+   "options": [
+    "x compris entre −1 et 6",
+    "x inférieur à −1 ou x supérieur à 6",
+    "x inférieur à −6 ou x supérieur à 1",
+    "tout réel"
+   ],
+   "answer": "x inférieur à −1 ou x supérieur à 6",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|4#17",
+   "lessonId": "g|sec-1|math|fr|4",
+   "format": "mcq",
+   "prompt": "L'ensemble solution de l'inéquation 3x² ≤ 11x + 4 est :",
+   "options": [
+    "[-1/3, 4]",
+    "]-1/3, 4[",
+    "]−∞, −1/3] ∪ [4, ∞[",
+    "[−4, 1/3]"
+   ],
+   "answer": "[-1/3, 4]",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|4#18",
+   "lessonId": "g|sec-1|math|fr|4",
+   "format": "mcq",
+   "prompt": "L'ensemble solution de l'inéquation x² − 4x + 4 > 0 est :",
+   "options": [
+    "ℝ",
+    "ℝ − {2}",
+    "∅",
+    "]2, ∞["
+   ],
+   "answer": "ℝ − {2}",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|4#19",
+   "lessonId": "g|sec-1|math|fr|4",
+   "format": "blank",
+   "prompt": "L'inéquation (x − 2)² ≤ −5 a pour ensemble solution : ______ (écrire « vide » si aucun réel ne convient).",
+   "answer": "vide",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|4#20",
+   "lessonId": "g|sec-1|math|fr|4",
+   "format": "mcq",
+   "prompt": "L'ensemble solution de l'inéquation x² + 2x − 8 > 0 est :",
+   "options": [
+    "x compris entre −4 et 2",
+    "x inférieur à −4 ou x supérieur à 2",
+    "x inférieur à −2 ou x supérieur à 4",
+    "tout réel"
+   ],
+   "answer": "x inférieur à −4 ou x supérieur à 2",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
   },
   {
    "id": "g|sec-1|math|fr|5#1",
    "lessonId": "g|sec-1|math|fr|5",
    "format": "open",
    "prompt": "Soit un rectangle de dimensions 10 cm et 6 cm. Calcule le périmètre et l'aire d'un rectangle qui lui est semblable si le rapport de similitude est 3.",
-   "answer": "Les dimensions du rectangle semblable sont 30 cm et 18 cm ; son périmètre est 2(30 + 18) = 96 cm et son aire est 30 × 18 = 540 cm2.",
+   "answer": "Les dimensions du rectangle semblable sont 30 cm et 18 cm ; son périmètre est 2(30 + 18) = 96 cm et son aire est 30 × 18 = 540 cm².",
    "generated": true,
    "sourcePage": 37,
    "source": "printed"
@@ -675,7 +1119,7 @@
    "lessonId": "g|sec-1|math|fr|5",
    "format": "open",
    "prompt": "Soit un rectangle de dimensions 10 cm et 6 cm. Calcule le périmètre et l'aire d'un rectangle qui lui est semblable si le rapport de similitude est 0,4.",
-   "answer": "Les dimensions deviennent 4 cm et 2,4 cm ; le périmètre est 2(4 + 2,4) = 12,8 cm et l'aire est 4 × 2,4 = 9,6 cm2.",
+   "answer": "Les dimensions deviennent 4 cm et 2,4 cm ; le périmètre est 2(4 + 2,4) = 12,8 cm et l'aire est 4 × 2,4 = 9,6 cm².",
    "generated": true,
    "sourcePage": 37,
    "source": "printed"
@@ -685,7 +1129,7 @@
    "lessonId": "g|sec-1|math|fr|5",
    "format": "open",
    "prompt": "Soient deux rectangles semblables dont le premier a pour dimensions 8 cm et 12 cm. Le périmètre du second rectangle est 200 cm. Calcule la longueur du second rectangle et son aire.",
-   "answer": "Le périmètre du premier est 2(8 + 12) = 40 cm ; le rapport de similitude est donc 200/40 = 5. Les dimensions du second sont 40 cm et 60 cm, sa longueur est 60 cm et son aire 40 × 60 = 2400 cm2.",
+   "answer": "Le périmètre du premier est 2(8 + 12) = 40 cm ; le rapport de similitude est donc 200/40 = 5. Les dimensions du second sont 40 cm et 60 cm, sa longueur est 60 cm et son aire 40 × 60 = 2400 cm².",
    "generated": true,
    "sourcePage": 37,
    "source": "printed"
@@ -694,13 +1138,13 @@
    "id": "g|sec-1|math|fr|5#4",
    "lessonId": "g|sec-1|math|fr|5",
    "format": "mcq",
-   "prompt": "Si le rapport de similitude k du polygone P1 au polygone P2 est tel que 0 < k < 1, alors :",
+   "prompt": "Si le rapport de similitude k du polygone P₁ au polygone P₂ est tel que 0 < k < 1, alors :",
    "options": [
-    "P1 est une réduction de P2",
-    "P1 est un agrandissement de P2",
-    "P1 se superpose à P2"
+    "P₁ est une réduction de P₂",
+    "P₁ est un agrandissement de P₂",
+    "P₁ se superpose à P₂"
    ],
-   "answer": "P1 est une réduction de P2",
+   "answer": "P₁ est une réduction de P₂",
    "generated": true,
    "sourcePage": 36,
    "source": "authored"
@@ -729,8 +1173,8 @@
    "id": "g|sec-1|math|fr|5#7",
    "lessonId": "g|sec-1|math|fr|5",
    "format": "open",
-   "prompt": "Quel rapport lie les périmètres de deux polygones semblables P1 et P2 ?",
-   "answer": "Le rapport des périmètres de P1 et P2 est égal au rapport de similitude : Périmètre de P1 / Périmètre de P2 = rapport de similitude.",
+   "prompt": "Quel rapport lie les périmètres de deux polygones semblables P₁ et P₂ ?",
+   "answer": "Le rapport des périmètres de P₁ et P₂ est égal au rapport de similitude : Périmètre de P₁ / Périmètre de P₂ = rapport de similitude.",
    "generated": true,
    "sourcePage": 36,
    "source": "authored"
@@ -750,7 +1194,7 @@
    "lessonId": "g|sec-1|math|fr|6",
    "format": "open",
    "prompt": "Dans le triangle ABC rectangle en A où AD ⊥ BC, CD = 16 cm et DB = 9 cm, trouve AC = x et AB = y.",
-   "answer": "CB = 16 + 9 = 25 cm ; AC2 = CD × CB = 16 × 25 = 400 donc x = 20 cm ; AB2 = DB × CB = 9 × 25 = 225 donc y = 15 cm.",
+   "answer": "CB = 16 + 9 = 25 cm ; AC² = CD × CB = 16 × 25 = 400 donc x = 20 cm ; AB² = DB × CB = 9 × 25 = 225 donc y = 15 cm.",
    "generated": true,
    "sourcePage": 46,
    "source": "printed"
@@ -760,7 +1204,7 @@
    "lessonId": "g|sec-1|math|fr|6",
    "format": "open",
    "prompt": "AB et DC sont deux cordes d'un cercle qui se coupent en E à l'extérieur du cercle. Si AB = 4 cm, DC = 7 cm et BE = 6 cm, trouve la longueur de CE.",
-   "answer": "Les triangles ADE et CBE sont semblables, donc EA × EB = EC × ED ; EA = AB + BE = 10 cm et ED = CE + 7. On obtient 10 × 6 = CE(CE + 7), soit CE2 + 7CE - 60 = 0, d'où CE = 5 cm (la racine positive).",
+   "answer": "Les triangles ADE et CBE sont semblables, donc EA × EB = EC × ED ; EA = AB + BE = 10 cm et ED = CE + 7. On obtient 10 × 6 = CE(CE + 7), soit CE² + 7CE - 60 = 0, d'où CE = 5 cm (la racine positive).",
    "generated": true,
    "sourcePage": 47,
    "source": "printed"
@@ -769,8 +1213,8 @@
    "id": "g|sec-1|math|fr|6#4",
    "lessonId": "g|sec-1|math|fr|6",
    "format": "open",
-   "prompt": "Soit ABC un triangle tel que AC > AB et M un point de [AC] tel que la mesure de l'angle ABM soit égale à la mesure de l'angle C. Démontre que (AB)2 = AM × AC.",
-   "answer": "Les triangles ABM et ACB ont l'angle A en commun et l'angle ABM égal à l'angle C, donc ils sont semblables (cas A-A) ; d'où AB/AC = AM/AB, et en faisant le produit en croix (AB)2 = AM × AC.",
+   "prompt": "Soit ABC un triangle tel que AC > AB et M un point de [AC] tel que la mesure de l'angle ABM soit égale à la mesure de l'angle C. Démontre que (AB)² = AM × AC.",
+   "answer": "Les triangles ABM et ACB ont l'angle A en commun et l'angle ABM égal à l'angle C, donc ils sont semblables (cas A-A) ; d'où AB/AC = AM/AB, et en faisant le produit en croix (AB)² = AM × AC.",
    "generated": true,
    "sourcePage": 47,
    "source": "printed"
@@ -780,7 +1224,7 @@
    "lessonId": "g|sec-1|math|fr|6",
    "format": "open",
    "prompt": "Soit ABC un triangle rectangle en A. On trace AD ⊥ BC qui le coupe en D. Si BD/DC = 1/2 et AD = 6√2 cm, trouve la longueur de BD, AB et AC.",
-   "answer": "On a AD2 = BD × DC, avec DC = 2BD, donc 72 = 2BD2 et BD = 6 cm ; alors DC = 12 cm et BC = 18 cm. AB2 = BD × BC = 108 donc AB = 6√3 cm ; AC2 = DC × BC = 216 donc AC = 6√6 cm.",
+   "answer": "On a AD² = BD × DC, avec DC = 2BD, donc 72 = 2BD² et BD = 6 cm ; alors DC = 12 cm et BC = 18 cm. AB² = BD × BC = 108 donc AB = 6√3 cm ; AC² = DC × BC = 216 donc AC = 6√6 cm.",
    "generated": true,
    "sourcePage": 47,
    "source": "printed"
@@ -800,9 +1244,157 @@
    "lessonId": "g|sec-1|math|fr|6",
    "format": "open",
    "prompt": "Dans un triangle rectangle, quel rapport lie la hauteur issue de l'angle droit aux segments de l'hypoténuse ?",
-   "answer": "Si ABC est rectangle en A et AD ⊥ BC, alors AD2 = BD × DC, AB2 = BD × BC et AC2 = DC × BC.",
+   "answer": "Si ABC est rectangle en A et AD ⊥ BC, alors AD² = BD × DC, AB² = BD × BC et AC² = DC × BC.",
    "generated": true,
    "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|6#8",
+   "lessonId": "g|sec-1|math|fr|6",
+   "format": "mcq",
+   "prompt": "Deux triangles sont semblables si :",
+   "options": [
+    "deux angles de l'un sont égaux à deux angles de l'autre",
+    "leurs aires sont égales",
+    "un côté de l'un est égal à un côté de l'autre",
+    "leurs périmètres sont égaux"
+   ],
+   "answer": "deux angles de l'un sont égaux à deux angles de l'autre",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|6#9",
+   "lessonId": "g|sec-1|math|fr|6",
+   "format": "mcq",
+   "prompt": "Si DE ∥ CB dans le triangle ABC avec D ∈ AB et E ∈ AC, alors :",
+   "options": [
+    "les triangles ADE et ABC sont semblables",
+    "les triangles sont égaux",
+    "les triangles sont rectangles",
+    "les droites sont perpendiculaires"
+   ],
+   "answer": "les triangles ADE et ABC sont semblables",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|6#10",
+   "lessonId": "g|sec-1|math|fr|6",
+   "format": "mcq",
+   "prompt": "Dans deux triangles semblables, les côtés correspondants sont :",
+   "options": [
+    "égaux",
+    "proportionnels",
+    "perpendiculaires",
+    "parallèles"
+   ],
+   "answer": "proportionnels",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|6#11",
+   "lessonId": "g|sec-1|math|fr|6",
+   "format": "mcq",
+   "prompt": "Si deux triangles sont semblables de rapport k, alors le rapport de leurs périmètres est :",
+   "options": [
+    "k",
+    "k²",
+    "1/k",
+    "2k"
+   ],
+   "answer": "k",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|6#12",
+   "lessonId": "g|sec-1|math|fr|6",
+   "format": "mcq",
+   "prompt": "Deux triangles rectangles sont semblables si :",
+   "options": [
+    "ils ont un angle aigu égal",
+    "leurs hypoténuses sont égales",
+    "leurs aires sont égales",
+    "ils ont le même périmètre"
+   ],
+   "answer": "ils ont un angle aigu égal",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|6#13",
+   "lessonId": "g|sec-1|math|fr|6",
+   "format": "mcq",
+   "prompt": "Si ABC est rectangle en A et AD ⊥ BC, alors :",
+   "options": [
+    "AD² = BD × DC",
+    "AD = BD + DC",
+    "AD² = BD + DC",
+    "AD × BC = BD × DC"
+   ],
+   "answer": "AD² = BD × DC",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|6#14",
+   "lessonId": "g|sec-1|math|fr|6",
+   "format": "mcq",
+   "prompt": "Dans deux triangles semblables, les angles correspondants sont :",
+   "options": [
+    "égaux",
+    "supplémentaires",
+    "complémentaires",
+    "proportionnels"
+   ],
+   "answer": "égaux",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|6#15",
+   "lessonId": "g|sec-1|math|fr|6",
+   "format": "blank",
+   "prompt": "Si le rapport de similitude de deux triangles est 3, le rapport de leurs aires est ______.",
+   "answer": "9",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|6#16",
+   "lessonId": "g|sec-1|math|fr|6",
+   "format": "blank",
+   "prompt": "Si deux triangles semblables ont des côtés correspondants 4 cm et 6 cm, le rapport de similitude est ______.",
+   "answer": "2/3",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|6#17",
+   "lessonId": "g|sec-1|math|fr|6",
+   "format": "mcq",
+   "prompt": "Deux triangles ayant leurs trois côtés proportionnels sont :",
+   "options": [
+    "égaux",
+    "semblables",
+    "rectangles",
+    "isocèles"
+   ],
+   "answer": "semblables",
+   "generated": true,
+   "sourcePage": 38,
    "source": "authored"
   },
   {
@@ -810,7 +1402,7 @@
    "lessonId": "g|sec-1|math|fr|7",
    "format": "open",
    "prompt": "Complète : si ΔABC ∼ ΔXYZ et AB = 3 XY, alors A(ΔXYZ)/A(ΔABC) = ...",
-   "answer": "Le rapport des aires de deux triangles semblables est égal au carré du rapport de similitude ; ici le rapport de XYZ à ABC vaut 1/3, donc A(ΔXYZ)/A(ΔABC) = (1/3)2 = 1/9.",
+   "answer": "Le rapport des aires de deux triangles semblables est égal au carré du rapport de similitude ; ici le rapport de XYZ à ABC vaut 1/3, donc A(ΔXYZ)/A(ΔABC) = (1/3)² = 1/9.",
    "generated": true,
    "sourcePage": 54,
    "source": "printed"
@@ -829,8 +1421,8 @@
    "id": "g|sec-1|math|fr|7#3",
    "lessonId": "g|sec-1|math|fr|7",
    "format": "open",
-   "prompt": "Soit ABC un triangle. D ∈ [AB] tel que AD = 2 BD et E ∈ [AC] tel que DE ∥ BC. Si l'aire du triangle ADE est 60 cm2, trouve l'aire du trapèze DBCE.",
-   "answer": "AD/AB = 2/3, donc A(ADE)/A(ABC) = (2/3)2 = 4/9, d'où A(ABC) = 60 × 9/4 = 135 cm2 ; l'aire du trapèze DBCE est 135 - 60 = 75 cm2.",
+   "prompt": "Soit ABC un triangle. D ∈ [AB] tel que AD = 2 BD et E ∈ [AC] tel que DE ∥ BC. Si l'aire du triangle ADE est 60 cm², trouve l'aire du trapèze DBCE.",
+   "answer": "AD/AB = 2/3, donc A(ADE)/A(ABC) = (2/3)² = 4/9, d'où A(ABC) = 60 × 9/4 = 135 cm² ; l'aire du trapèze DBCE est 135 - 60 = 75 cm².",
    "generated": true,
    "sourcePage": 54,
    "source": "printed"
@@ -840,7 +1432,7 @@
    "lessonId": "g|sec-1|math|fr|7",
    "format": "open",
    "prompt": "Soit ABC un triangle rectangle en B. On trace les triangles équilatéraux ABX, BCY et ACZ à l'extérieur du triangle ABC. Démontre que A(ΔABX) + A(ΔBCY) = A(ΔACZ).",
-   "answer": "L'aire d'un triangle équilatéral de côté c vaut (√3/4)c2 ; donc A(ABX) + A(BCY) = (√3/4)(AB2 + BC2) et, comme ABC est rectangle en B, AB2 + BC2 = AC2, d'où A(ABX) + A(BCY) = (√3/4)AC2 = A(ACZ).",
+   "answer": "L'aire d'un triangle équilatéral de côté c vaut (√3/4)c² ; donc A(ABX) + A(BCY) = (√3/4)(AB² + BC²) et, comme ABC est rectangle en B, AB² + BC² = AC², d'où A(ABX) + A(BCY) = (√3/4)AC² = A(ACZ).",
    "generated": true,
    "sourcePage": 54,
    "source": "printed"
@@ -851,12 +1443,12 @@
    "format": "mcq",
    "prompt": "Le rapport des aires de deux polygones semblables est égal à :",
    "options": [
-    "(rapport de similitude)2",
+    "(rapport de similitude) au carré",
     "rapport de similitude",
-    "2 × rapport de similitude",
-    "√(rapport de similitude)"
+    "2 fois le rapport de similitude",
+    "racine du rapport de similitude"
    ],
-   "answer": "(rapport de similitude)2",
+   "answer": "(rapport de similitude) au carré",
    "generated": true,
    "sourcePage": 48,
    "source": "authored"
@@ -896,7 +1488,7 @@
    "lessonId": "g|sec-1|math|fr|8",
    "format": "open",
    "prompt": "Soient deux cercles sécants en A et B. C est un point de la droite (AB) extérieur au segment [AB]. Du point C on trace les deux tangentes CX et CY au cercle en X et Y. Démontre que CX = CY.",
-   "answer": "La puissance de C par rapport au cercle vaut CX2 et aussi CY2, car les deux droites sont tangentes ; donc CX2 = CY2 = CA × CB et, les longueurs étant positives, CX = CY.",
+   "answer": "La puissance de C par rapport au cercle vaut CX² et aussi CY², car les deux droites sont tangentes ; donc CX² = CY² = CA × CB et, les longueurs étant positives, CX = CY.",
    "generated": true,
    "sourcePage": 62,
    "source": "printed"
@@ -916,7 +1508,7 @@
    "lessonId": "g|sec-1|math|fr|8",
    "format": "open",
    "prompt": "Soit ABC un triangle. D ∈ [BC] tel que DB = 5 cm et DC = 4 cm, avec AC = 6 cm. Démontre que (AC) est une tangente au cercle passant par A, B et D.",
-   "answer": "CB = 9 cm et AC2 = 36 = DC × CB = 4 × 9 ; d'après la réciproque, la droite (AC) est tangente au cercle passant par A, B et D au point A.",
+   "answer": "CB = 9 cm et AC² = 36 = DC × CB = 4 × 9 ; d'après la réciproque, la droite (AC) est tangente au cercle passant par A, B et D au point A.",
    "generated": true,
    "sourcePage": 63,
    "source": "printed"
@@ -936,7 +1528,7 @@
    "lessonId": "g|sec-1|math|fr|8",
    "format": "open",
    "prompt": "Soient deux cercles concentriques de centre M et de rayons 12 cm et 7 cm. On trace la corde [AD] du grand cercle qui coupe le petit cercle en B et C. Démontre que AB × BD = 95.",
-   "answer": "La puissance de A par rapport au petit cercle vaut AB × AC = AM2 - r2 = 122 - 72 = 95 ; comme M est sur la médiatrice de [AD], on a AC = BD, donc AB × BD = AB × AC = 95.",
+   "answer": "La puissance de A par rapport au petit cercle vaut AB × AC = AM² - r² = 12² - 7² = 95 ; comme M est sur la médiatrice de [AD], on a AC = BD, donc AB × BD = AB × AC = 95.",
    "generated": true,
    "sourcePage": 63,
    "source": "printed"
@@ -949,6 +1541,154 @@
    "answer": "A, B, C et D sont cocycliques si et seulement si EA × EB = EC × ED (puissance de E par rapport au cercle), ce qui revient à dire que les triangles EAC et EDB sont semblables.",
    "generated": true,
    "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|8#9",
+   "lessonId": "g|sec-1|math|fr|8",
+   "format": "mcq",
+   "prompt": "Si deux cordes AB et CD d'un cercle se coupent en E, alors :",
+   "options": [
+    "EA fois EB égale EC fois ED",
+    "EA plus EB égale EC plus ED",
+    "EA sur EB égale EC sur ED",
+    "EA fois EC égale EB fois ED"
+   ],
+   "answer": "EA fois EB égale EC fois ED",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|8#10",
+   "lessonId": "g|sec-1|math|fr|8",
+   "format": "mcq",
+   "prompt": "Si EA est une tangente au cercle en A et la sécante EC coupe le cercle en D et C, alors :",
+   "options": [
+    "EA au carré égale EC fois ED",
+    "EA égale EC plus ED",
+    "EA au carré égale EC plus ED",
+    "EA fois ED égale EC"
+   ],
+   "answer": "EA au carré égale EC fois ED",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|8#11",
+   "lessonId": "g|sec-1|math|fr|8",
+   "format": "mcq",
+   "prompt": "La puissance d'un point M par rapport à un cercle de centre O et de rayon r est :",
+   "options": [
+    "OM² − r²",
+    "OM² + r²",
+    "r² − OM²",
+    "OM × r"
+   ],
+   "answer": "OM² − r²",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|8#12",
+   "lessonId": "g|sec-1|math|fr|8",
+   "format": "mcq",
+   "prompt": "Si la puissance d'un point M par rapport à un cercle est nulle, alors :",
+   "options": [
+    "M est à l'intérieur du cercle",
+    "M appartient au cercle",
+    "M est à l'extérieur du cercle",
+    "le cercle est nul"
+   ],
+   "answer": "M appartient au cercle",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|8#13",
+   "lessonId": "g|sec-1|math|fr|8",
+   "format": "mcq",
+   "prompt": "Si deux sécantes issues d'un point extérieur coupent le cercle, le produit des distances est :",
+   "options": [
+    "constant",
+    "nul",
+    "négatif",
+    "infini"
+   ],
+   "answer": "constant",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|8#14",
+   "lessonId": "g|sec-1|math|fr|8",
+   "format": "blank",
+   "prompt": "Si une tangente de longueur 6 cm et une sécante de longueur totale 9 cm partent du même point extérieur, alors la partie extérieure de la sécante mesure ______ cm.",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|8#15",
+   "lessonId": "g|sec-1|math|fr|8",
+   "format": "blank",
+   "prompt": "Si EA = 4 cm et EB = 9 cm pour deux cordes qui se coupent en E, alors EC fois ED = ______ cm².",
+   "answer": "36",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|8#16",
+   "lessonId": "g|sec-1|math|fr|8",
+   "format": "mcq",
+   "prompt": "Une tangente à un cercle est :",
+   "options": [
+    "parallèle au rayon",
+    "perpendiculaire au rayon au point de contact",
+    "égale au diamètre",
+    "confondue avec la corde"
+   ],
+   "answer": "perpendiculaire au rayon au point de contact",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|8#17",
+   "lessonId": "g|sec-1|math|fr|8",
+   "format": "mcq",
+   "prompt": "Si la puissance d'un point par rapport à un cercle est négative, le point est :",
+   "options": [
+    "à l'extérieur du cercle",
+    "sur le cercle",
+    "à l'intérieur du cercle",
+    "au centre du cercle"
+   ],
+   "answer": "à l'intérieur du cercle",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|8#18",
+   "lessonId": "g|sec-1|math|fr|8",
+   "format": "mcq",
+   "prompt": "Deux cercles tangents ont :",
+   "options": [
+    "deux points communs",
+    "un seul point commun",
+    "aucun point commun",
+    "une infinité de points communs"
+   ],
+   "answer": "un seul point commun",
+   "generated": true,
+   "sourcePage": 56,
    "source": "authored"
   },
   {
@@ -986,7 +1726,7 @@
    "lessonId": "g|sec-1|math|fr|9",
    "format": "open",
    "prompt": "Dans un triangle ABC où E ∈ [AC], D ∈ [AB] et ED ∥ CB, on donne AE = x + 2, EC = 5, AD = 7 et DB = 2x + 1. Trouve x.",
-   "answer": "AE/EC = AD/DB, soit (x+2)/5 = 7/(2x+1) ; en multipliant en croix : (x+2)(2x+1) = 35, d'où 2x2 + 5x - 33 = 0, et la solution positive est x = 3.",
+   "answer": "AE/EC = AD/DB, soit (x+2)/5 = 7/(2x+1) ; en multipliant en croix : (x+2)(2x+1) = 35, d'où 2x² + 5x - 33 = 0, et la solution positive est x = 3.",
    "generated": true,
    "sourcePage": 74,
    "source": "printed"
@@ -1142,7 +1882,7 @@
    "lessonId": "g|sec-1|math|fr|10",
    "format": "open",
    "prompt": "Soit ABC un triangle tel que AB = 8 cm, AC = 4 cm et BC = 6 cm. La bissectrice intérieure de l'angle A coupe [BC] en D, et la bissectrice extérieure de l'angle A coupe la droite (BC) en E. Trouve DE, AD et AE.",
-   "answer": "Intérieure : BD/DC = AB/AC = 2, avec BD + DC = 6, donc BD = 4 cm et DC = 2 cm. Extérieure : BE/CE = 2 avec E au-delà de C, donc (6 + CE)/CE = 2 et CE = 6 cm ; alors DE = DC + CE = 8 cm. AD2 = AB × AC - BD × DC = 32 - 8 = 24, donc AD = 2√6 cm ; AE2 = BE × CE - AB × AC = 72 - 32 = 40, donc AE = 2√10 cm.",
+   "answer": "Intérieure : BD/DC = AB/AC = 2, avec BD + DC = 6, donc BD = 4 cm et DC = 2 cm. Extérieure : BE/CE = 2 avec E au-delà de C, donc (6 + CE)/CE = 2 et CE = 6 cm ; alors DE = DC + CE = 8 cm. AD² = AB × AC - BD × DC = 32 - 8 = 24, donc AD = 2√6 cm ; AE² = BE × CE - AB × AC = 72 - 32 = 40, donc AE = 2√10 cm.",
    "generated": true,
    "sourcePage": 82,
    "source": "printed"
@@ -1173,12 +1913,12 @@
    "format": "mcq",
    "prompt": "Dans un triangle ABC, la bissectrice extérieure de l'angle A coupe la droite (BC) en E. Alors :",
    "options": [
-    "BE/CE = AB/AC",
-    "BE/CE = AC/AB",
-    "BE × CE = AB × AC",
-    "BE + CE = AB + AC"
+    "BE sur CE égale AB sur AC",
+    "BE sur CE égale AC sur AB",
+    "BE fois CE égale AB fois AC",
+    "BE plus CE égale AB plus AC"
    ],
-   "answer": "BE/CE = AB/AC",
+   "answer": "BE sur CE égale AB sur AC",
    "generated": true,
    "sourcePage": 78,
    "source": "authored"
@@ -1188,7 +1928,7 @@
    "lessonId": "g|sec-1|math|fr|10",
    "format": "open",
    "prompt": "Énonce la formule qui donne la longueur de la bissectrice intérieure [AD] d'un triangle ABC en fonction des côtés.",
-   "answer": "AD2 = AB × AC - BD × DC, où D est le pied de la bissectrice sur [BC].",
+   "answer": "AD² = AB × AC - BD × DC, où D est le pied de la bissectrice sur [BC].",
    "generated": true,
    "sourcePage": 80,
    "source": "authored"
@@ -1513,10 +2253,10 @@
    "options": [
     "0,18 rad",
     "0,36 rad",
-    "0,18π rad",
-    "0,36π rad"
+    "0,18 pi rad",
+    "0,36 pi rad"
    ],
-   "answer": "0,36π rad",
+   "answer": "0,36 pi rad",
    "generated": true,
    "sourcePage": 97,
    "source": "printed"
@@ -1811,8 +2551,8 @@
    "id": "g|sec-1|math|fr|13#14",
    "lessonId": "g|sec-1|math|fr|13",
    "format": "open",
-   "prompt": "Trouve la valeur de : tg2 30° + 2 sin2 45° + cos2 90°.",
-   "answer": "tg230° = 1/3, sin245° = 1/2 et cos290° = 0 ; donc 1/3 + 2 × 1/2 + 0 = 4/3.",
+   "prompt": "Trouve la valeur de : tg² 30° + 2 sin² 45° + cos² 90°.",
+   "answer": "tg²30° = 1/3, sin²45° = 1/2 et cos²90° = 0 ; donc 1/3 + 2 × 1/2 + 0 = 4/3.",
    "generated": true,
    "sourcePage": 105,
    "source": "printed"
@@ -1959,12 +2699,12 @@
    "format": "mcq",
    "prompt": "Si cos 2θ = sin θ où θ ∈ ]0 ; π/2[, alors cos 2θ =",
    "options": [
-    "1/√2",
-    "1/2",
-    "√2/2",
+    "1 sur racine 2",
+    "1 sur 2",
+    "racine 2 sur 2",
     "1"
    ],
-   "answer": "1/2",
+   "answer": "1 sur 2",
    "generated": true,
    "sourcePage": 113,
    "source": "printed"
@@ -1991,10 +2731,10 @@
    "format": "mcq",
    "prompt": "Si sin 2θ = cos 4θ où θ est un angle aigu positif, alors tg(90° - 3θ) est égale à :",
    "options": [
-    "-1",
-    "1/√3",
+    "moins 1",
+    "1 sur racine 3",
     "1",
-    "√3"
+    "racine 3"
    ],
    "answer": "1",
    "generated": true,
@@ -2192,6 +2932,166 @@
    "source": "printed"
   },
   {
+   "id": "g|sec-1|math|fr|15#11",
+   "lessonId": "g|sec-1|math|fr|15",
+   "format": "mcq",
+   "prompt": "L'ensemble des valeurs de la fonction f(θ) = sin θ est :",
+   "options": [
+    "[0, 1]",
+    "[-1, 1]",
+    "ℝ",
+    "[−2, 2]"
+   ],
+   "answer": "[-1, 1]",
+   "generated": true,
+   "sourcePage": 115,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|15#12",
+   "lessonId": "g|sec-1|math|fr|15",
+   "format": "mcq",
+   "prompt": "L'ensemble des valeurs de la fonction f(θ) = 2 sin θ est :",
+   "options": [
+    "[0, 2]",
+    "[-2, 2]",
+    "[-1, 1]",
+    "ℝ"
+   ],
+   "answer": "[-2, 2]",
+   "generated": true,
+   "sourcePage": 115,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|15#13",
+   "lessonId": "g|sec-1|math|fr|15",
+   "format": "mcq",
+   "prompt": "La valeur maximale de la fonction f(θ) = 4 sin θ est :",
+   "options": [
+    "2",
+    "4",
+    "8",
+    "1"
+   ],
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 115,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|15#14",
+   "lessonId": "g|sec-1|math|fr|15",
+   "format": "mcq",
+   "prompt": "La valeur minimale de la fonction f(θ) = 3 cos θ est :",
+   "options": [
+    "3",
+    "−3",
+    "0",
+    "−1"
+   ],
+   "answer": "−3",
+   "generated": true,
+   "sourcePage": 115,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|15#15",
+   "lessonId": "g|sec-1|math|fr|15",
+   "format": "mcq",
+   "prompt": "La valeur maximale de la fonction f(θ) = cos θ est atteinte pour :",
+   "options": [
+    "θ = 0",
+    "θ = π/2",
+    "θ = π",
+    "θ = 3π/2"
+   ],
+   "answer": "θ = 0",
+   "generated": true,
+   "sourcePage": 115,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|15#16",
+   "lessonId": "g|sec-1|math|fr|15",
+   "format": "mcq",
+   "prompt": "La valeur maximale de la fonction f(θ) = sin θ est atteinte pour :",
+   "options": [
+    "θ = 0",
+    "θ = π/2",
+    "θ = π",
+    "θ = 2π"
+   ],
+   "answer": "θ = π/2",
+   "generated": true,
+   "sourcePage": 115,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|15#17",
+   "lessonId": "g|sec-1|math|fr|15",
+   "format": "mcq",
+   "prompt": "La période de la fonction f(θ) = sin θ est :",
+   "options": [
+    "π",
+    "2π",
+    "π/2",
+    "4π"
+   ],
+   "answer": "2π",
+   "generated": true,
+   "sourcePage": 115,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|15#18",
+   "lessonId": "g|sec-1|math|fr|15",
+   "format": "mcq",
+   "prompt": "La courbe de la fonction f(θ) = 2 cos θ coupe l'axe des ordonnées au point :",
+   "options": [
+    "(0, 1)",
+    "(0, 2)",
+    "(2, 0)",
+    "(0, 0)"
+   ],
+   "answer": "(0, 2)",
+   "generated": true,
+   "sourcePage": 115,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|15#19",
+   "lessonId": "g|sec-1|math|fr|15",
+   "format": "mcq",
+   "prompt": "La courbe de la fonction f(θ) = 3 sin θ coupe l'axe des abscisses en :",
+   "options": [
+    "θ = 0 seulement",
+    "θ = 0 et θ = π",
+    "θ = π/2 et θ = 3π/2",
+    "θ = π seulement"
+   ],
+   "answer": "θ = 0 et θ = π",
+   "generated": true,
+   "sourcePage": 115,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|math|fr|15#20",
+   "lessonId": "g|sec-1|math|fr|15",
+   "format": "mcq",
+   "prompt": "Le minimum de la fonction f(θ) = sin θ sur [0, 2π] est :",
+   "options": [
+    "0",
+    "−1",
+    "1",
+    "−2"
+   ],
+   "answer": "−1",
+   "generated": true,
+   "sourcePage": 115,
+   "source": "authored"
+  },
+  {
    "id": "g|sec-1|math|fr|16#1",
    "lessonId": "g|sec-1|math|fr|16",
    "format": "mcq",
@@ -2317,8 +3217,8 @@
    "id": "g|sec-1|math|fr|16#12",
    "lessonId": "g|sec-1|math|fr|16",
    "format": "open",
-   "prompt": "Trouve en degrés la mesure du plus petit angle positif qui vérifie sin−1 0,6 puis cos−1 0,436.",
-   "answer": "sin−1 0,6 ≈ 36.87° et cos−1 0,436 ≈ 64.151°.",
+   "prompt": "Trouve en degrés la mesure du plus petit angle positif qui vérifie sin⁻¹ 0,6 puis cos⁻¹ 0,436.",
+   "answer": "sin⁻¹ 0,6 ≈ 36.87° et cos⁻¹ 0,436 ≈ 64.151°.",
    "generated": true,
    "sourcePage": 121,
    "source": "printed"
@@ -2327,8 +3227,8 @@
    "id": "g|sec-1|math|fr|16#13",
    "lessonId": "g|sec-1|math|fr|16",
    "format": "open",
-   "prompt": "Trouve en degrés la mesure du plus petit angle positif qui vérifie tg−1 1,4552 puis cotg−1 3,6218.",
-   "answer": "tg−1 1,4552 ≈ 55.504° ; cotg−1 3,6218 = tg−1(1/3,6218) ≈ 15.435°.",
+   "prompt": "Trouve en degrés la mesure du plus petit angle positif qui vérifie tg⁻¹ 1,4552 puis cotg⁻¹ 3,6218.",
+   "answer": "tg⁻¹ 1,4552 ≈ 55.504° ; cotg⁻¹ 3,6218 = tg⁻¹(1/3,6218) ≈ 15.435°.",
    "generated": true,
    "sourcePage": 121,
    "source": "printed"
@@ -2337,8 +3237,8 @@
    "id": "g|sec-1|math|fr|16#14",
    "lessonId": "g|sec-1|math|fr|16",
    "format": "open",
-   "prompt": "Trouve en degrés la mesure du plus petit angle positif qui vérifie sec−1(-2,2364) puis cosec−1(-1,6004).",
-   "answer": "sec−1(-2,2364) : cos θ = 1/(-2,2364) ≈ -0,4472, donc θ ≈ 116.561° ; cosec−1(-1,6004) : sin θ ≈ -0,6248, donc le plus petit angle positif est 180° + 38,68° ≈ 218.67°.",
+   "prompt": "Trouve en degrés la mesure du plus petit angle positif qui vérifie sec⁻¹(-2,2364) puis cosec⁻¹(-1,6004).",
+   "answer": "sec⁻¹(-2,2364) : cos θ = 1/(-2,2364) ≈ -0,4472, donc θ ≈ 116.561° ; cosec⁻¹(-1,6004) : sin θ ≈ -0,6248, donc le plus petit angle positif est 180° + 38,68° ≈ 218.67°.",
    "generated": true,
    "sourcePage": 121,
    "source": "printed"
@@ -2347,7 +3247,7 @@
    "id": "g|sec-1|math|fr|16#15",
    "lessonId": "g|sec-1|math|fr|16",
    "format": "open",
-   "prompt": "Si 0° ≤ θ ≤ 360°, trouve la mesure de l'angle θ tel que sin−1(0,2356).",
+   "prompt": "Si 0° ≤ θ ≤ 360°, trouve la mesure de l'angle θ tel que sin⁻¹(0,2356).",
    "answer": "sin θ = 0,2356 donne θ ≈ 13.627° ou θ ≈ 180° - 13.627° ≈ 166.373°.",
    "generated": true,
    "sourcePage": 121,
@@ -2357,7 +3257,7 @@
    "id": "g|sec-1|math|fr|16#16",
    "lessonId": "g|sec-1|math|fr|16",
    "format": "open",
-   "prompt": "Si 0° ≤ θ ≤ 360°, trouve la mesure de l'angle θ tel que cos−1(-0,642).",
+   "prompt": "Si 0° ≤ θ ≤ 360°, trouve la mesure de l'angle θ tel que cos⁻¹(-0,642).",
    "answer": "cos θ = -0,642, donc θ ≈ 129.941° (deuxième quadrant).",
    "generated": true,
    "sourcePage": 121,
@@ -2367,7 +3267,7 @@
    "id": "g|sec-1|math|fr|16#17",
    "lessonId": "g|sec-1|math|fr|16",
    "format": "open",
-   "prompt": "Si 0° ≤ θ ≤ 360°, trouve la mesure de l'angle θ tel que tg−1(-2,1456).",
+   "prompt": "Si 0° ≤ θ ≤ 360°, trouve la mesure de l'angle θ tel que tg⁻¹(-2,1456).",
    "answer": "tg θ = -2,1456, donc θ ≈ 180° - 65,02° ≈ 114.99° (deuxième quadrant).",
    "generated": true,
    "sourcePage": 121,
@@ -2388,7 +3288,7 @@
    "lessonId": "g|sec-1|math|fr|16",
    "format": "open",
    "prompt": "Dans un parc d'attraction, un toboggan a une hauteur de 10 mètres et une longueur de 16 mètres. Écris une fonction trigonométrique permettant de trouver θ, puis calcule sa valeur en degrés à un millième près.",
-   "answer": "sin θ = 10/16 = 0,625, donc θ = sin−1 0,625 ≈ 38.682°.",
+   "answer": "sin θ = 10/16 = 0,625, donc θ = sin⁻¹ 0,625 ≈ 38.682°.",
    "generated": true,
    "sourcePage": 120,
    "source": "printed"
@@ -2398,7 +3298,7 @@
    "lessonId": "g|sec-1|math|fr|16",
    "format": "open",
    "prompt": "En voiture, Karim descend une pente de longueur 65 m et de hauteur 8 m. Calcule en degrés la mesure de l'angle θ que fait la descente avec l'horizontale.",
-   "answer": "sin θ = 8/65 ≈ 0,1231, donc θ = sin−1(8/65) ≈ 7.07°.",
+   "answer": "sin θ = 8/65 ≈ 0,1231, donc θ = sin⁻¹(8/65) ≈ 7.07°.",
    "generated": true,
    "sourcePage": 120,
    "source": "printed"
@@ -2408,7 +3308,7 @@
    "lessonId": "g|sec-1|math|fr|16",
    "format": "open",
    "prompt": "Dans un repère, A(3 ; 0) et B(7 ; 3). Trouve la mesure de l'angle formé entre (AB) et l'axe des abscisses.",
-   "answer": "tg θ = 3/4 = 0,75, donc θ = tg−1 0,75 ≈ 36.87°.",
+   "answer": "tg θ = 3/4 = 0,75, donc θ = tg⁻¹ 0,75 ≈ 36.87°.",
    "generated": true,
    "sourcePage": 120,
    "source": "printed"
@@ -2418,7 +3318,7 @@
    "lessonId": "g|sec-1|math|fr|16",
    "format": "open",
    "prompt": "Si y = sin θ, comment obtient-on θ à partir de y ?",
-   "answer": "On écrit θ = sin−1 y (arcsinus de y) ; par exemple, si θ est un angle aigu positif et sin θ = 1/2, alors θ = sin−1(1/2) = 30°.",
+   "answer": "On écrit θ = sin⁻¹ y (arcsinus de y) ; par exemple, si θ est un angle aigu positif et sin θ = 1/2, alors θ = sin⁻¹(1/2) = 30°.",
    "generated": true,
    "sourcePage": 119,
    "source": "authored"
@@ -2427,7 +3327,7 @@
    "id": "g|sec-1|math|fr|16#23",
    "lessonId": "g|sec-1|math|fr|16",
    "format": "open",
-   "prompt": "Trouve θ tel que 0° < θ < 360° qui vérifie θ = sin−1 0,6325.",
+   "prompt": "Trouve θ tel que 0° < θ < 360° qui vérifie θ = sin⁻¹ 0,6325.",
    "answer": "sin θ = 0,6325 > 0, donc l'angle est dans le premier ou le deuxième quadrant : θ ≈ 39°14'6\" ou θ = 180° - 39°14'6\" = 140°45'54\".",
    "generated": true,
    "sourcePage": 119,
@@ -2448,17 +3348,17 @@
   {
    "lessonId": "g|sec-1|math|fr|2",
    "title": "1-3 Relation entre les racines d'une équation du second degré et les coefficients de ses termes",
-   "count": 0
+   "count": 10
   },
   {
    "lessonId": "g|sec-1|math|fr|3",
    "title": "1-4 Signe d'une fonction",
-   "count": 0
+   "count": 10
   },
   {
    "lessonId": "g|sec-1|math|fr|4",
    "title": "1-5 Inéquation du second degré à une inconnue",
-   "count": 0
+   "count": 10
   },
   {
    "lessonId": "g|sec-1|math|fr|5",
@@ -2468,7 +3368,7 @@
   {
    "lessonId": "g|sec-1|math|fr|6",
    "title": "2-2 Similitude des triangles",
-   "count": 0
+   "count": 10
   },
   {
    "lessonId": "g|sec-1|math|fr|7",
@@ -2478,7 +3378,7 @@
   {
    "lessonId": "g|sec-1|math|fr|8",
    "title": "2-4 Application de la similitude dans le cercle",
-   "count": 0
+   "count": 10
   },
   {
    "lessonId": "g|sec-1|math|fr|9",
@@ -2513,7 +3413,7 @@
   {
    "lessonId": "g|sec-1|math|fr|15",
    "title": "4-5 Représentation graphique des fonctions trigonométriques",
-   "count": 0
+   "count": 10
   },
   {
    "lessonId": "g|sec-1|math|fr|16",
