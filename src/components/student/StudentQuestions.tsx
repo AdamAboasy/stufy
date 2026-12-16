@@ -1,7 +1,8 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import { ListChecks, Sparkles, X } from 'lucide-react';
+import { useQuery } from '@tanstack/react-query';
 import { loadBank, loadManifest } from '../../data/questions';
-import type { QuestionBank } from '../../lib/questions';
+import { BANK_STALE_MS, MANIFEST_STALE_MS } from '../../lib/queryClient';
 import { lessonForPagesIn, lessonsWithQuestions, metasForStage, visibleCounts, type BankMeta, type HiddenByLesson, type LessonView, type Manifest } from '../../lib/questionIndex';
 import type { StudySession } from '../../types';
 import { dirProps } from '../../lib/bidi';
@@ -28,55 +29,28 @@ interface Props {
 const qWord = (n: number): string => (n === 1 ? 'سؤال' : n === 2 ? 'سؤالان' : 'أسئلة');
 
 export const StudentQuestions: React.FC<Props> = ({ isArabic, stageId, hiddenByLesson, todaySessions = [] }) => {
-  const [manifest, setManifest] = useState<Manifest | null>(null);
-  const [manifestError, setManifestError] = useState<string | null>(null);
-  const [manifestAttempt, setManifestAttempt] = useState(0);
-
-  useEffect(() => {
-    let live = true;
-    setManifestError(null);
-    loadManifest()
-      .then(loaded => {
-        if (live) setManifest(loaded);
-      })
-      .catch(err => {
-        if (live) setManifestError(err instanceof Error ? err.message : String(err));
-      });
-    return () => {
-      live = false;
-    };
-  }, [manifestAttempt]);
+  // فهرس البنوك: استعلام واحد بيتشارك، وملف ثابت فمش محتاج يتجاب تاني كل مرة
+  const manifestQuery = useQuery({
+    queryKey: ['question-manifest'],
+    queryFn: loadManifest,
+    staleTime: MANIFEST_STALE_MS
+  });
+  const manifest: Manifest | null = manifestQuery.data ?? null;
 
   const metas = useMemo(() => (manifest ? metasForStage(manifest, stageId) : []), [manifest, stageId]);
   const [open, setOpen] = useState<{ meta: BankMeta; lesson: LessonView } | null>(null);
-  const [bank, setBank] = useState<QuestionBank | null>(null);
-  const [loadError, setLoadError] = useState<string | null>(null);
-  const [attempt, setAttempt] = useState(0);
-
   const openKey = open?.meta.bookKey ?? null;
   const close = React.useCallback(() => setOpen(null), []);
   useModalEscape(open !== null, close);
 
-  useEffect(() => {
-    if (!openKey) {
-      setBank(null);
-      setLoadError(null);
-      return;
-    }
-    let live = true;
-    setBank(null);
-    setLoadError(null);
-    loadBank(openKey)
-      .then(loaded => {
-        if (live) setBank(loaded);
-      })
-      .catch(err => {
-        if (live) setLoadError(err instanceof Error ? err.message : String(err));
-      });
-    return () => {
-      live = false;
-    };
-  }, [openKey, attempt]);
+  // بنك الدرس: مفتاحه الـbookKey، والرجوع لدرس مقروء بيرجع من الكاش على طول
+  const bankQuery = useQuery({
+    queryKey: ['question-bank', openKey],
+    queryFn: () => loadBank(openKey as string),
+    enabled: openKey !== null,
+    staleTime: BANK_STALE_MS
+  });
+  const bank = openKey ? bankQuery.data ?? null : null;
 
   const fromSessions = useMemo(() => {
     const found: Array<{ lesson: LessonView; meta: BankMeta }> = [];
@@ -92,14 +66,14 @@ export const StudentQuestions: React.FC<Props> = ({ isArabic, stageId, hiddenByL
   }, [metas, todaySessions, hiddenByLesson]);
 
   if (!manifest) {
-    return manifestError ? (
+    return manifestQuery.isError ? (
       <div className="space-y-2 px-1">
         <p className="text-xs text-rose-700">
           {isArabic ? 'فهرس الأسئلة ما نزلش.' : 'The question index did not load.'}
         </p>
         <button
           type="button"
-          onClick={() => setManifestAttempt(n => n + 1)}
+          onClick={() => void manifestQuery.refetch()}
           className="min-h-[44px] px-3 rounded-xl bg-brand-blue text-white text-xs font-bold"
         >
           {isArabic ? 'حاول تاني' : 'Try again'}
@@ -212,14 +186,14 @@ export const StudentQuestions: React.FC<Props> = ({ isArabic, stageId, hiddenByL
               </button>
             </div>
             <div className="px-4 py-6 space-y-3">
-              {loadError ? (
+              {bankQuery.isError ? (
                 <>
                   <p className="text-xs text-rose-700">
                     {isArabic ? 'أسئلة الدرس ما نزلتش. جرّب تاني.' : 'The lesson questions did not load. Try again.'}
                   </p>
                   <button
                     type="button"
-                    onClick={() => setAttempt(n => n + 1)}
+                    onClick={() => void bankQuery.refetch()}
                     className="w-full min-h-[44px] rounded-xl bg-brand-blue text-white text-xs font-bold"
                   >
                     {isArabic ? 'حاول تاني' : 'Try again'}

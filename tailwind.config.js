@@ -14,23 +14,22 @@ export default {
       },
       colors: {
         // أبيض دافئ مريح للعين بدل #FFF/#F7F8FB البارد (2026-12-15)
-        white: '#FBFAF6',
+        white: 'var(--background)',
         // سلّم ورقي دافئ للأسطح والبطاقات والحدود
         paper: {
-          50: '#FBFAF6',
-          100: '#F6F3EB',
-          200: '#EFEBE1',
-          300: '#E4DED0',
-          400: '#D6CFBE',
+          50: 'var(--background)',
+          100: 'var(--muted)',
+          200: 'var(--border)',
+          300: 'var(--input)',
+          400: 'var(--ring)',
         },
         // نفس المحايدات الدافئة على مفاتيح slate المستخدمة في الشاشات (الأسطح والحدود فقط)
         slate: {
-          50: '#F6F3EB',
-          100: '#EFEBE1',
-          200: '#E4DED0',
-          300: '#D6CFBE',
-          // النص الباهت أغمق شوية عشان يفضل AA على الأسطح الدافئة (٥.٠:١ على أغمق سطح)
-          500: '#5B6472',
+          50: 'var(--muted)',
+          100: 'var(--muted)',
+          200: 'var(--border)',
+          300: 'var(--input)',
+          500: 'var(--muted-foreground)',
         },
         // الأسطح بأسماء ومعاني. الهيكس بيتكتب في :root في src/index.css مرة واحدة،
         // والقيم تحت هي نفس درجات الورق الدافئ فوق.
@@ -50,9 +49,9 @@ export default {
             600: '#1E3067',
           },
           blue: {
-            DEFAULT: '#2563EB',
-            light: '#38BDF8',
-            dark: '#1D4ED8',
+            DEFAULT: 'var(--primary)',
+            light: 'var(--chart-1)',
+            dark: 'var(--primary)',
           },
           whatsapp: {
             DEFAULT: '#25D366',
@@ -61,6 +60,14 @@ export default {
             deep: '#075E54',
           }
         }
+      },
+      borderRadius: {
+        // Maia Large: كل الزوايا مشتقة من --radius (0.875rem)
+        md: 'calc(var(--radius) - 0.375rem)',
+        lg: 'calc(var(--radius) - 0.25rem)',
+        xl: 'var(--radius)',
+        '2xl': 'calc(var(--radius) + 0.25rem)',
+        '3xl': 'calc(var(--radius) + 0.5rem)',
       },
       boxShadow: {
         // ظلال ارتفاع هادئة على خلفية بيضاء (R-12): لا توهج ملوّن (R-13)

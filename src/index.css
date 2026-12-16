@@ -1,13 +1,5 @@
-:root {
-  /* أسطح بأسماء ومعاني — الهيكس بيتكتب هنا مرة واحدة بس */
-  --surface: #FBFAF6;         /* خلفية الصفحة، اللي اتوافق عليها */
-  --surface-raised: #FFFFFF;  /* كارت بيقف فوق الخلفية */
-  --surface-muted: #F6F3EB;   /* سطح هادي جوه كارت */
-  --line: #E4DED0;            /* الحدود */
-  --ink: #0F172A;             /* النص الأساسي */
-  --accent: #2563EB;          /* لون التفاعل الوحيد */
-  --accent-strong: #1D4ED8;   /* أسطح ملوّنة */
-}
+@import './styles/maia.css';
+/* الأسطح والألوان بقت من توكنز Maia في src/styles/maia.css */
 
 /* Cairo، مستضافة عندنا بدل Google Fonts: ملفين woff2 بس (عربي + لاتيني)،
    والملف نفسه variable من 400 لـ 700، وfont-display: swap عشان النص يبان فوراً. */
