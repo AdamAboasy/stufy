@@ -13,7 +13,8 @@
     "preview": "vite preview",
     "test": "node --import tsx --test tests/*.test.ts",
     "typecheck:api": "tsc -p tsconfig.api.json",
-    "questions:index": "tsx scripts/build-question-index.ts"
+    "questions:index": "tsx scripts/build-question-index.ts && tsx scripts/sync-next-app-banks.ts",
+    "questions:sync": "tsx scripts/sync-next-app-banks.ts"
   },
   "dependencies": {
     "@tanstack/react-query": "^5.108.7",
