@@ -94,8 +94,8 @@
    "id": "g|prep-3|math|ar|0#8",
    "lessonId": "g|prep-3|math|ar|0",
    "format": "blank",
-   "prompt": "عند ضرب قوتين لهما الأساس نفسه نستخدم قانون قوة ______ قوتين .",
-   "answer": "حاصل ضرب",
+   "prompt": "عند ضرب قوتين لهما الأساس نفسه نستخدم ______ .",
+   "answer": "قانون ضرب قوتين",
    "generated": true,
    "sourcePage": 3,
    "source": "ocr-generated"
@@ -141,7 +141,7 @@
    "lessonId": "g|prep-3|math|ar|0",
    "format": "open",
    "prompt": "اختصر لأبسط صورة، ثم أوجد قيمة الناتج عند X = 1 : (4)^X × (49)^(X − 1) ÷ (98)^X .",
-   "answer": "2^X × 7^(X − 2) ، وعند X = 1 يكون الناتج 2/7",
+   "answer": "2^X × 7^(−2) ، وعند X = 1 يكون الناتج 2/49",
    "generated": true,
    "sourcePage": 6,
    "source": "printed"
@@ -424,7 +424,7 @@
    "id": "g|prep-3|math|ar|1#19",
    "lessonId": "g|prep-3|math|ar|1",
    "format": "open",
-   "prompt": "قام كل من مروان ومريم بحل المعادلة 16^(X + 1) = 64^(X − 1) : مروان كتب 4^(2X + 2) = 4^(3X − 3) ووصل إلى X = 5 ، ومريم كتبت (4^2)^(X + 1) = (4^3)^(X − 1) ووصلت إلى X = 5. أي منهما اتبع الطريقة الصحيحة في الحل ؟",
+   "prompt": "قام كل من مروان ومريم بحل المعادلة 16^(X + 1) = 64^(X − 1) : مريم كتبت 4^(2X + 2) = 4^(3X − 3) ووصل إلى X = 5 ، ومروان كتب (4^2)^(X + 1) = (4^3)^(X − 1) ووصلت إلى X = 5. أي منهما اتبع الطريقة الصحيحة في الحل ؟",
    "answer": "كلتاهما صحيحة، فكل منهما حوّل الأساسين إلى الأساس 4 ووصل إلى X = 5",
    "generated": true,
    "sourcePage": 11,
@@ -483,9 +483,9 @@
    "prompt": "إذا كان: 3^X × 27^X ÷ 81^X = 2^(−2X) فما قيمة X ؟",
    "options": [
     "0",
-    "موجب 1",
+    "1",
     "2",
-    "سالب 1"
+    "−1"
    ],
    "answer": "0",
    "generated": true,
@@ -1405,16 +1405,6 @@
    "source": "printed"
   },
   {
-   "id": "g|prep-3|math|ar|6#14",
-   "lessonId": "g|prep-3|math|ar|6",
-   "format": "blank",
-   "prompt": "إذا كان مجال f هو R - A ومجال g هو R - B فإن المجال المشترك لهما هو R - (A ______ B) .",
-   "answer": "اتحاد",
-   "generated": true,
-   "sourcePage": 33,
-   "source": "ocr-generated"
-  },
-  {
    "id": "g|prep-3|math|ar|7#1",
    "lessonId": "g|prep-3|math|ar|7",
    "format": "mcq",
@@ -1649,7 +1639,7 @@
    "lessonId": "g|prep-3|math|ar|7",
    "format": "open",
    "prompt": "أوجد f(X) في أبسط صورة موضحًا مجال الدالة f حيث f(X) = (X^2 − 4) ÷ (X^2 − X − 2) ÷ (X^2 + 5X + 6) ÷ (X^2 + 2X − 3) ثم أوجد إن أمكن f(1) ، f(3) ، f(−4) ، وإذا كانت f(k) = 3/4 فأوجد قيمة k .",
-   "answer": "f(X) = (X − 1) ÷ (X + 1) والمجال = R − {−3, −1, 1, 2} ، و f(1) غير معرفة، و f(3) = 1/2 ، و f(−4) = 5/3 ، ومن f(k) = 3/4 نحصل على k = 7",
+   "answer": "f(X) = (X − 1) ÷ (X + 1) والمجال = R − {−3, −2, −1, 1, 2} ، و f(1) غير معرفة، و f(3) = 1/2 ، و f(−4) = 5/3 ، ومن f(k) = 3/4 نحصل على k = 7",
    "generated": true,
    "sourcePage": 44,
    "source": "printed"
@@ -2321,7 +2311,7 @@
    "lessonId": "g|prep-3|math|ar|12",
    "format": "blank",
    "prompt": "الحرف θ يُقرأ ______ .",
-   "answer": "تيتا",
+   "answer": "ثيتا",
    "generated": true,
    "sourcePage": 68,
    "source": "ocr-generated"
@@ -3432,9 +3422,9 @@
    "format": "mcq",
    "prompt": "ما ميل العمودي على المستقيم الذي معادلته y + 3X = 7 ؟",
    "options": [
-    "سالب 3",
+    "−3",
     "3",
-    "سالب 1/3",
+    "−1/3",
     "1/3"
    ],
    "answer": "1/3",
@@ -3517,7 +3507,7 @@
   {
    "lessonId": "g|prep-3|math|ar|6",
    "title": "2-4 المجال المشترك والكسور الجبرية المتكافئة",
-   "count": 8
+   "count": 7
   },
   {
    "lessonId": "g|prep-3|math|ar|7",
