@@ -851,15 +851,9 @@
   {
    "id": "g|prep-3|math|ar|4#2",
    "lessonId": "g|prep-3|math|ar|4",
-   "format": "mcq",
-   "prompt": "إذا كانت f(x) = (x - 2)^5 فإن 5 يكون صفرًا للدالة f لأن:",
-   "options": [
-    "f(5) = 0",
-    "f(0) = 5",
-    "f(2) = 5",
-    "f(5) = 2"
-   ],
-   "answer": "f(5) = 0",
+   "format": "blank",
+   "prompt": "إذا كانت f(X) = 5X³ − 20X فإن f(2) = ______ .",
+   "answer": "0",
    "generated": true,
    "sourcePage": 22,
    "source": "ocr-generated"
@@ -1093,7 +1087,7 @@
    "prompt": "الكسر الجبري النسبي (x+2)/(x^2-4) يكون غير معرف عند:",
    "options": [
     "x = -2 (سالب)",
-    "x = 2 (خيار 2)",
+    "x = 1",
     "x = 0",
     "x = 4"
    ],
