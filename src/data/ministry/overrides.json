@@ -1733,5 +1733,77 @@
   "أي تصليح بيغيّر نص السؤال لازم يتلوه فحص تكرار: التصليح نفسه ممكن يخلق سؤالين متطابقين (حصل مرتين في كيمياء ٣ث بعد تظبيط المسافات).",
   "السؤال اللي مصدره مش الكتاب يتشال، حتى لو صح رياضيًا (مثال: «كفاءة التعبئة ٧٤٪» — الرقم مش في نص الدرس).",
   "تمرين الرسم الكتابي/الإملاء: الفراغ جوه الكلمة مسموح بقاعدة مقيّدة — بنك لغات + إجابة ١-٣ حروف. القاعدة في validate_bank.py و questions.ts و check_invisible.py."
+ ],
+ "needsEyes": [
+  {
+   "bank": "a|sec-3|balagha|any",
+   "question": "a|sec-3|balagha|any|7#26",
+   "reason": "بيشاور على شكل ومفيش صورة"
+  },
+  {
+   "bank": "a|sec-3|balagha|any",
+   "question": "a|sec-3|balagha|any|7#67",
+   "reason": "بيشاور على شكل ومفيش صورة"
+  },
+  {
+   "bank": "a|sec-3|tarikh-adab|any",
+   "question": "a|sec-3|tarikh-adab|any|4#8",
+   "reason": "بيشاور على شكل ومفيش صورة"
+  },
+  {
+   "bank": "b|sec-2|chemistry|ar",
+   "question": "b|sec-2|chemistry|ar|0#2",
+   "reason": "بيشاور على شكل ومفيش صورة"
+  },
+  {
+   "bank": "g|prep-2|math|ar",
+   "question": "g|prep-2|math|ar|11#6",
+   "reason": "بيشاور على شكل ومفيش صورة"
+  },
+  {
+   "bank": "g|prep-3|math|ar",
+   "question": "g|prep-3|math|ar|11#8",
+   "reason": "بيشاور على شكل ومفيش صورة"
+  },
+  {
+   "bank": "g|sec-1|math|ar",
+   "question": "g|sec-1|math|ar|8#13",
+   "reason": "بيشاور على شكل ومفيش صورة"
+  },
+  {
+   "bank": "g|sec-1|math|ar",
+   "question": "g|sec-1|math|ar|10#14",
+   "reason": "بيشاور على شكل ومفيش صورة"
+  },
+  {
+   "bank": "g|sec-1|math|ar",
+   "question": "g|sec-1|math|ar|10#15",
+   "reason": "بيشاور على شكل ومفيش صورة"
+  },
+  {
+   "bank": "g|sec-1|math|ar",
+   "question": "g|sec-1|math|ar|10#16",
+   "reason": "بيشاور على شكل ومفيش صورة"
+  },
+  {
+   "bank": "g|sec-1|philosophy|ar",
+   "question": "g|sec-1|philosophy|ar|3#34",
+   "reason": "بيشاور على شكل ومفيش صورة"
+  },
+  {
+   "bank": "g|sec-2|chemistry|ar",
+   "question": "g|sec-2|chemistry|ar|10#6",
+   "reason": "بيشاور على شكل ومفيش صورة"
+  }
+ ],
+ "pendingFixes": [
+  {
+   "bank": "b|sec-2|chemistry|en",
+   "fix": "المسافة في «quick ______» اتعملت يدويًا وبتتمسح مع أي استبدال جديد — محتاجة تتعمل في ملف الصاحب"
+  },
+  {
+   "bank": "b|sec-2|second-spanish|any",
+   "fix": "أربع أسئلة إملاء (5#15..5#18) إجاباتها أطول من ٣ حروف فقاعدة الاستثناء مش بتغطيهم — محتاجين قرار"
+  }
  ]
 }
