@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs';
 import {
   gradeAnswer,
   gradeQuiz,
+  canonicalAnswer,
   isAutoMarkable,
   normalizeAnswer,
   questionsForLesson,
@@ -36,6 +37,35 @@ test('تطبيع الإجابة بيتجاهل الهمزات والتاء ال�
   assert.equal(normalizeAnswer('أسئلة'), normalizeAnswer('اسئله'));
   assert.equal(normalizeAnswer('مُتَعَدِّد'), normalizeAnswer('متعدد'));
   assert.equal(normalizeAnswer(' الواحد '), normalizeAnswer('الواحد'));
+});
+
+test('التطبيع الموسّع بيوحّد صيغ الأس نفسها', () => {
+  assert.equal(canonicalAnswer('10⁻⁷'), '10-7');
+  assert.equal(canonicalAnswer('10^-7'), '10-7');
+  assert.equal(canonicalAnswer('10 - 7'), '10-7');
+  assert.notEqual(canonicalAnswer('10⁻⁷'), canonicalAnswer('10^7'));
+  assert.equal(canonicalAnswer('2⁹'), canonicalAnswer('2^9'));
+  assert.equal(canonicalAnswer('2^{9}'), canonicalAnswer('2^9'));
+  assert.equal(canonicalAnswer('2^9'), '29');
+});
+
+test('التطبيع الموسّع مش بيطلب من الطالب يكتب رموز مش لازمة', () => {
+  assert.equal(canonicalAnswer('60°'), canonicalAnswer('60'));
+  assert.equal(canonicalAnswer('42.5%'), canonicalAnswer('42.5'));
+  assert.equal(canonicalAnswer('{5}'), canonicalAnswer('5'));
+  assert.equal(canonicalAnswer('[-3, 4]'), canonicalAnswer('-34'));
+  assert.equal(canonicalAnswer('1:2'), canonicalAnswer('1/2'));
+  assert.equal(canonicalAnswer('x − 1'), canonicalAnswer('x-1'));
+  assert.equal(canonicalAnswer('P2V2/T2'), canonicalAnswer('P2V2/T2'));
+});
+
+test('التطبيع الموسّع بيسيب الإشارة فاصلة، وبيعمل الحالتين اللي كانوا شغالين', () => {
+  // الإشارة فاصلة: ده هدف التعديل
+  assert.notEqual(canonicalAnswer('-1'), canonicalAnswer('1'));
+  assert.equal(canonicalAnswer('-COOH'), canonicalAnswer('COOH'));
+  // حالات كانت متساوية قبل كده وباقية متساوية: مفيش تضييق جديد
+  assert.equal(canonicalAnswer('1/2'), canonicalAnswer('12'));
+  assert.equal(canonicalAnswer('√3'), canonicalAnswer('3'));
 });
 
 test('الإجابة الصح بتتصحح صح حتى لو الطالب كتبها بهمزة مختلفة', () => {

@@ -117,6 +117,76 @@ export const normalizeAnswer = (value: string): string => {
     .trim();
 };
 
+/**
+ * تطبيع أوسع للأسئلة اللي الطالب بيكتب إجابتها بإيده (blank).
+ *
+ * الهدف: نفس الرقم مكتوب بصيغتين يتقارن متساوي. `10⁻⁷` و`10^-7` و`10 -7`
+ * كلهم بيتحولوا لـ`10-7`، و`2⁹` و`2^9` و`2^{9}` كلهم لـ`29`. يعني طالب كتب
+ * الصح بصيغة تانية ياخد حقه — التطبيع ده بيوسّع مش بيضيّق.
+ *
+ * القواعد، وكل واحدة مكتوب هي ليه:
+ * - أس مرتفع (`⁹` `²` `ⁿ`) وعلامة الأس (`⁻` `⁺`) بيتحولوا لأس عادي، والأقواس
+ *   الحولين الأس بتتشال (`2^{9}` → `29`).
+ * - `×` `·` `⋅` → `*`، و`÷` → `/`، وكل أنواع الشرطة (`−` `–` `—`) → `-`.
+ * - الإشارة السالبة في الأول بتتحفظ لو بعدها رقم، زي `normalizeAnswer`.
+ * - `^` بيتشال بعد كده، فـ`10^-7` و`10 - 7` بيتساووا، لكن `10^7` بيفضل
+ *   `107` ومش بيتساوي مع `10-7`. يعني الإشارة والكسر والجذر بيفضلوا فاصلين.
+ * - `°` و`%` و`=` و`±` و`{}` `[]` `()` و`،` مش إلزامية: الطالب اللي يكتب
+ *   `60` في سؤال إجابته `60°` صح، واللي يكتب `5` في سؤال إجابته `{5}` صح،
+ *   واللي يكتب `1/2` في سؤال إجابته `1:2` صح. مش عايزين نخلّي صح يبقى غلط.
+ * - `√` و`/` بيفضلوا في الناتج: `√3` مش `3`، و`1/2` مش `12`.
+ */
+const SUPERSCRIPT: Record<string, string> = {
+  '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4',
+  '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9', 'ⁿ': 'n',
+};
+
+export const canonicalAnswer = (value: string): string => {
+  let s = String(value ?? '')
+    .trim()
+    .replace(/[\u064B-\u0652\u0670\u06D6-\u06ED]/g, '')
+    .replace(/[أإآٱ]/g, 'ا')
+    .replace(/ى/g, 'ي')
+    .replace(/ة/g, 'ه');
+  // الأس المرتفع: ⁻⁷ → ^-7 ، ² → ^2
+  s = s.replace(/[⁻⁺]?[⁰¹²³⁴⁵⁶⁷⁸⁹ⁿ]+/g, (m) => {
+    const neg = m.includes('⁻');
+    const digits = [...m].map((c) => SUPERSCRIPT[c] ?? '').join('');
+    return '^' + (neg ? '-' : '') + digits;
+  });
+  // أقواس الأس: ^{9} و ^(9) → ^9
+  s = s.replace(/\^\s*[({]\s*([^)}]*?)\s*[)}]/g, '^$1');
+  s = s
+    .replace(/[×✕·⋅]/g, ' ')
+    .replace(/÷/g, ' ')
+    // النقطتين تبقى كسر بس لو بين رقمين: 1:2. «أي: القائمين» نقطتين كلام مش كسر.
+    .replace(/(?<=\p{N})\s*[:：]\s*(?=\p{N})/gu, '/')
+    .replace(/[\u2212\u2013\u2010\u2014]/g, '-')
+    .replace(/\^/g, '');
+
+  const chars = [...s];
+  const nextAlnum = (i: number): string => {
+    for (let j = i + 1; j < chars.length; j++) if (/[\p{L}\p{N}]/u.test(chars[j])) return chars[j];
+    return '';
+  };
+  let out = '';
+  for (let i = 0; i < chars.length; i++) {
+    const ch = chars[i];
+    if (/\p{L}|\p{N}/u.test(ch)) { out += ch; continue; }
+    if (ch !== '-') continue;
+    const next = nextAlnum(i);
+    if (!next) continue;
+    if (!out) { if (/\p{N}/u.test(next)) out += '-'; continue; }
+    const prev = out.slice(-1);
+    // الشرطة تفضل بس لو واحد من الجانبين رقم: x-1 و 10-7 و 20-24.
+    // «أبي-حنيفة» الشرطة فيها فاصل كلام، ومش عايزين نطلبها من الطالب.
+    const prevOk = /[\p{L}\p{N}]/u.test(prev);
+    const nextOk = /[\p{L}\p{N}]/u.test(next);
+    if (prevOk && nextOk && (/\p{N}/u.test(prev) || /\p{N}/u.test(next))) out += '-';
+  }
+  return out;
+};
+
 /** السؤال ده بيتصحح لوحده ولا محتاج مراجعة بشر؟ */
 export const isAutoMarkable = (q: GeneratedQuestion): boolean =>
   (q.format === 'blank' || q.format === 'mcq') && q.answer.trim().length > 0;
