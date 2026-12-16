@@ -22377,8 +22377,8 @@
   {
    "lessonId": "g|sec-3|chemistry|ar|11",
    "format": "blank",
-   "prompt": "قيمة ΔH لتفاعل تحضير غاز النشادر من عنصريه تساوي ______ كيلوجول.",
-   "answer": "-92",
+   "prompt": "قيمة ΔH لتفاعل تحضير غاز النشادر من عنصريه تساوي ______ كيلوجول، والإشارة سالبة لأن التفاعل طارد للحرارة",
+   "answer": "92",
    "explain": "الدرس يذكر ΔH = -92 كيلوجول.",
    "ref": "ص52 — أثر الضغط",
    "generated": true,
@@ -22654,6 +22654,19 @@
   {
    "lessonId": "g|sec-3|chemistry|ar|11",
    "format": "blank",
+   "prompt": "قيمة ΔH لتفاعل تحضير غاز النشادر من عنصريه تساوي ______ كيلوجول.",
+   "answer": "-92",
+   "explain": "الدرس يذكر ΔH = -92 كيلوجول.",
+   "ref": "ص52 — أثر الضغط",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored",
+   "id": "g|sec-3|chemistry|ar|10#152",
+   "sourceNote": "مولّد من نص الدرس ص52"
+  },
+  {
+   "lessonId": "g|sec-3|chemistry|ar|11",
+   "format": "blank",
    "prompt": "العالمان النرويجيان اللذان أوجدا قانون فعل الكتلة هما ______.",
    "answer": "جولدبرج وواج",
    "explain": "الدرس يذكرهما باسم جولدبرج وواج.",
@@ -22661,7 +22674,7 @@
    "generated": true,
    "sourcePage": 48,
    "source": "authored",
-   "id": "g|sec-3|chemistry|ar|10#152",
+   "id": "g|sec-3|chemistry|ar|10#153",
    "sourceNote": "مولّد من نص الدرس ص48"
   },
   {
@@ -22674,7 +22687,7 @@
    "generated": true,
    "sourcePage": 49,
    "source": "authored",
-   "id": "g|sec-3|chemistry|ar|10#153",
+   "id": "g|sec-3|chemistry|ar|10#154",
    "sourceNote": "مولّد من نص الدرس ص49"
   },
   {
@@ -22687,7 +22700,7 @@
    "generated": true,
    "sourcePage": 51,
    "source": "authored",
-   "id": "g|sec-3|chemistry|ar|10#154",
+   "id": "g|sec-3|chemistry|ar|10#155",
    "sourceNote": "مولّد من نص الدرس ص51"
   },
   {
@@ -25084,8 +25097,8 @@
    "id": "g|sec-3|chemistry|ar|12#6",
    "lessonId": "g|sec-3|chemistry|ar|13",
    "format": "blank",
-   "prompt": "الحاصل الأيوني للماء Kw يساوي ______ عند 25 درجة مئوية.",
-   "answer": "10^-14",
+   "prompt": "الحاصل الأيوني للماء Kw عند 25 درجة مئوية يساوي 10 أس ______",
+   "answer": "سالب 14",
    "generated": true,
    "sourcePage": 63,
    "source": "authored"
@@ -25882,6 +25895,16 @@
    "sourceNote": "مولّد من نص الدرس ص64"
   },
   {
+   "id": "g|sec-3|chemistry|ar|12#54",
+   "lessonId": "g|sec-3|chemistry|ar|13",
+   "format": "blank",
+   "prompt": "الحاصل الأيوني للماء Kw يساوي ______ عند 25 درجة مئوية.",
+   "answer": "10^-14",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
+  },
+  {
    "lessonId": "g|sec-3|chemistry|ar|13",
    "format": "blank",
    "prompt": "يرمز لحاصل الإذابة بالرمز ______.",
@@ -25891,7 +25914,7 @@
    "generated": true,
    "sourcePage": 64,
    "source": "authored",
-   "id": "g|sec-3|chemistry|ar|12#54",
+   "id": "g|sec-3|chemistry|ar|12#55",
    "sourceNote": "مولّد من نص الدرس ص64"
   },
   {
@@ -34692,8 +34715,8 @@
   },
   {
    "format": "blank",
-   "prompt": "جهد خلية تحليل محلول كلوريد النحاس II يساوي ______ فولت.",
-   "answer": "-1.02",
+   "prompt": "جهد خلية تحليل محلول كلوريد النحاس II يساوي ______ فولت، والإشارة سالبة لأن الخلية إلكتروليتية",
+   "answer": "1.02",
    "sourcePage": 88,
    "source": "authored",
    "generated": true,
@@ -36563,7 +36586,20 @@
    "id": "g|sec-3|chemistry|ar|15#128"
   },
   {
-   "id": "g|sec-3|chemistry|ar|15#129",
+   "format": "blank",
+   "prompt": "جهد خلية تحليل محلول كلوريد النحاس II يساوي ______ فولت.",
+   "answer": "-1.02",
+   "sourcePage": 88,
+   "source": "authored",
+   "generated": true,
+   "explain": "emf = -1.36 + 0.34.",
+   "ref": "ص88 — جهد خلية التحليل",
+   "sourceNote": "مولّد من نص الدرس ص88",
+   "lessonId": "g|sec-3|chemistry|ar|16",
+   "id": "g|sec-3|chemistry|ar|15#129"
+  },
+  {
+   "id": "g|sec-3|chemistry|ar|15#130",
    "lessonId": "g|sec-3|chemistry|ar|16",
    "format": "mcq",
    "prompt": "في الحماية الأنودية يُغطى الفلز بفلز:",
@@ -36589,7 +36625,7 @@
    "ref": "ص91 — مثال محسوب",
    "sourceNote": "مولّد من نص الدرس ص91",
    "lessonId": "g|sec-3|chemistry|ar|16",
-   "id": "g|sec-3|chemistry|ar|15#130"
+   "id": "g|sec-3|chemistry|ar|15#131"
   },
   {
    "id": "g|sec-3|chemistry|ar|16#1",
@@ -37121,7 +37157,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حضر فوهلر اليوريا من تسخين محلول مائي لكلوريد الأمونيوم و ______ الفضة.",
+   "prompt": "حضر فوهلر اليوريا من تسخين محلول مائي لكلوريد الأمونيوم و______ الفضة.",
    "answer": "سيانات",
    "sourcePage": 101,
    "lessonId": "g|sec-3|chemistry|ar|18",
@@ -37701,7 +37737,7 @@
   },
   {
    "format": "blank",
-   "prompt": "ينتج من احتراق المركبات العضوية ثاني أكسيد الكربون و ______.",
+   "prompt": "ينتج من احتراق المركبات العضوية ثاني أكسيد الكربون و______.",
    "answer": "الماء",
    "sourcePage": 103,
    "lessonId": "g|sec-3|chemistry|ar|18",
@@ -38396,7 +38432,7 @@
   },
   {
    "format": "blank",
-   "prompt": "الصيغة الجزيئية C₂H₆O تمثل الكحول الإيثيلي و ______ ثنائي الميثيل.",
+   "prompt": "الصيغة الجزيئية C₂H₆O تمثل الكحول الإيثيلي و______ ثنائي الميثيل.",
    "answer": "إثير",
    "sourcePage": 105,
    "lessonId": "g|sec-3|chemistry|ar|18",
@@ -38472,6 +38508,45 @@
    "id": "g|sec-3|chemistry|ar|16#113"
   },
   {
+   "format": "blank",
+   "prompt": "حضر فوهلر اليوريا من تسخين محلول مائي لكلوريد الأمونيوم و ______ الفضة.",
+   "answer": "سيانات",
+   "sourcePage": 101,
+   "lessonId": "g|sec-3|chemistry|ar|18",
+   "source": "authored",
+   "generated": true,
+   "explain": "المركبان المتفاعلان ص101.",
+   "ref": "ص101 — تجربة فوهلر",
+   "sourceNote": "مولّد من نص الدرس ص101",
+   "id": "g|sec-3|chemistry|ar|16#114"
+  },
+  {
+   "format": "blank",
+   "prompt": "ينتج من احتراق المركبات العضوية ثاني أكسيد الكربون و ______.",
+   "answer": "الماء",
+   "sourcePage": 103,
+   "lessonId": "g|sec-3|chemistry|ar|18",
+   "source": "authored",
+   "generated": true,
+   "explain": "الاشتعال ص103.",
+   "ref": "ص103 — المقارنة بين العضوية وغير العضوية",
+   "sourceNote": "مولّد من نص الدرس ص103",
+   "id": "g|sec-3|chemistry|ar|16#115"
+  },
+  {
+   "format": "blank",
+   "prompt": "الصيغة الجزيئية C₂H₆O تمثل الكحول الإيثيلي و ______ ثنائي الميثيل.",
+   "answer": "إثير",
+   "sourcePage": 105,
+   "lessonId": "g|sec-3|chemistry|ar|18",
+   "source": "authored",
+   "generated": true,
+   "explain": "مثال التصاوغ ص105.",
+   "ref": "ص105 — مثال التصاوغ",
+   "sourceNote": "مولّد من نص الدرس ص105",
+   "id": "g|sec-3|chemistry|ar|16#116"
+  },
+  {
    "format": "mcq",
    "prompt": "اليوريا مركب عضوي يتكون في بول:",
    "answer": "الثدييات",
@@ -38488,20 +38563,7 @@
     "الأسماك",
     "الحشرات"
    ],
-   "id": "g|sec-3|chemistry|ar|16#114"
-  },
-  {
-   "format": "blank",
-   "prompt": "حضر فوهلر اليوريا من تسخين محلول مائي لكلوريد الأمونيوم و______ الفضة.",
-   "answer": "سيانات",
-   "sourcePage": 101,
-   "lessonId": "g|sec-3|chemistry|ar|18",
-   "source": "authored",
-   "generated": true,
-   "explain": "المركبان المتفاعلان ص101.",
-   "ref": "ص101 — تجربة فوهلر",
-   "sourceNote": "مولّد من نص الدرس ص101",
-   "id": "g|sec-3|chemistry|ar|16#115"
+   "id": "g|sec-3|chemistry|ar|16#117"
   },
   {
    "format": "blank",
@@ -38514,20 +38576,7 @@
    "explain": "وجه المقارنة الأول ص103.",
    "ref": "ص103 — المقارنة بين العضوية وغير العضوية",
    "sourceNote": "مولّد من نص الدرس ص103",
-   "id": "g|sec-3|chemistry|ar|16#116"
-  },
-  {
-   "format": "blank",
-   "prompt": "ينتج من احتراق المركبات العضوية ثاني أكسيد الكربون و______.",
-   "answer": "الماء",
-   "sourcePage": 103,
-   "lessonId": "g|sec-3|chemistry|ar|18",
-   "source": "authored",
-   "generated": true,
-   "explain": "الاشتعال ص103.",
-   "ref": "ص103 — المقارنة بين العضوية وغير العضوية",
-   "sourceNote": "مولّد من نص الدرس ص103",
-   "id": "g|sec-3|chemistry|ar|16#117"
+   "id": "g|sec-3|chemistry|ar|16#118"
   },
   {
    "format": "mcq",
@@ -38546,19 +38595,6 @@
     "ثنائي",
     "ثلاثي"
    ],
-   "id": "g|sec-3|chemistry|ar|16#118"
-  },
-  {
-   "format": "blank",
-   "prompt": "الصيغة الجزيئية C₂H₆O تمثل الكحول الإيثيلي و______ ثنائي الميثيل.",
-   "answer": "إثير",
-   "sourcePage": 105,
-   "lessonId": "g|sec-3|chemistry|ar|18",
-   "source": "authored",
-   "generated": true,
-   "explain": "مثال التصاوغ ص105.",
-   "ref": "ص105 — مثال التصاوغ",
-   "sourceNote": "مولّد من نص الدرس ص105",
    "id": "g|sec-3|chemistry|ar|16#119"
   },
   {
@@ -42047,7 +42083,7 @@
   },
   {
    "format": "blank",
-   "prompt": "الجير الصودي خليط من الصودا الكاوية و ______.",
+   "prompt": "الجير الصودي خليط من الصودا الكاوية و______.",
    "answer": "الجير الحي",
    "sourcePage": 113,
    "lessonId": "g|sec-3|chemistry|ar|20",
@@ -43359,7 +43395,7 @@
   },
   {
    "format": "blank",
-   "prompt": "الغاز المائي خليط من الهيدروجين و ______.",
+   "prompt": "الغاز المائي خليط من الهيدروجين و______.",
    "answer": "أول أكسيد الكربون",
    "sourcePage": 116,
    "lessonId": "g|sec-3|chemistry|ar|20",
@@ -43480,7 +43516,7 @@
   },
   {
    "format": "blank",
-   "prompt": "الجير الصودي خليط من الصودا الكاوية و______.",
+   "prompt": "الجير الصودي خليط من الصودا الكاوية و ______.",
    "answer": "الجير الحي",
    "sourcePage": 113,
    "lessonId": "g|sec-3|chemistry|ar|20",
@@ -43493,7 +43529,7 @@
   },
   {
    "format": "blank",
-   "prompt": "الغاز المائي خليط من الهيدروجين و______.",
+   "prompt": "الغاز المائي خليط من الهيدروجين و ______.",
    "answer": "أول أكسيد الكربون",
    "sourcePage": 116,
    "lessonId": "g|sec-3|chemistry|ar|20",
@@ -44069,7 +44105,7 @@
   },
   {
    "format": "blank",
-   "prompt": "تتكون الرابطة المزدوجة من رابطتين هما سيجما و ______.",
+   "prompt": "تتكون الرابطة المزدوجة من رابطتين هما سيجما و______.",
    "answer": "باي",
    "sourcePage": 117,
    "lessonId": "g|sec-3|chemistry|ar|21",
@@ -45813,8 +45849,8 @@
   },
   {
    "format": "blank",
-   "prompt": "الاسم القديم للألكينات هو ______.",
-   "answer": "الأوليفينات",
+   "prompt": "تتكون الرابطة المزدوجة من رابطتين هما سيجما و ______.",
+   "answer": "باي",
    "sourcePage": 117,
    "lessonId": "g|sec-3|chemistry|ar|21",
    "source": "authored",
@@ -45826,8 +45862,8 @@
   },
   {
    "format": "blank",
-   "prompt": "تتكون الرابطة المزدوجة من رابطتين هما سيجما و______.",
-   "answer": "باي",
+   "prompt": "الاسم القديم للألكينات هو ______.",
+   "answer": "الأوليفينات",
    "sourcePage": 117,
    "lessonId": "g|sec-3|chemistry|ar|21",
    "source": "authored",
@@ -57032,7 +57068,7 @@
   {
    "lessonId": "g|sec-3|chemistry|ar|11",
    "title": "الباب الثالث: الاتزان الكيميائي — التفاعلات الانعكاسية والعوامل المؤثرة",
-   "count": 131
+   "count": 132
   },
   {
    "lessonId": "g|sec-3|chemistry|ar|12",
@@ -57042,7 +57078,7 @@
   {
    "lessonId": "g|sec-3|chemistry|ar|13",
    "title": "الباب الثالث: الاتزان الكيميائي — ثابت الاتزان وحاصل الإذابة",
-   "count": 50
+   "count": 51
   },
   {
    "lessonId": "g|sec-3|chemistry|ar|14",
@@ -57057,7 +57093,7 @@
   {
    "lessonId": "g|sec-3|chemistry|ar|16",
    "title": "الباب الرابع: الكيمياء الكهربية — قوانين فاراداى والتحليل الكهربى",
-   "count": 118
+   "count": 119
   },
   {
    "lessonId": "g|sec-3|chemistry|ar|18",
@@ -57334,6 +57370,6 @@
    "pageTo": 97
   }
  ],
- "sourceNoteAr": "مصدر البنك تصوير ضوئي (OCR) لكتاب الوزارة الممسوح ضوئيًّا: الكتاب لا يحتوي طبقة نص صالحة، فاستُخرج النص بنموذج tesseract tessdata_best صفحة صفحة بدقة 300 نقطة/بوصة، واسم كل ملف نصي مربوط برقم صفحة الPDF، ثم أُزيلت الإزاحة بين ترقيم الPDF والترقيم المطبوع (+6) بعد قراءة تذييل الصفحات في أول الكتاب ووسطه وآخره. قُوبلت قائمة الدروس بصفحة محتويات الكتاب نفسها (ص 4) وبمقدمة الكتاب: الكتاب خمسة أبواب فقط (العناصر الانتقالية 1-23، التحليل الكيميائي 24-43، الاتزان الكيميائي 44-72، الكيمياء الكهربية 73-102، الكيمياء العضوية 103-187) ولا باب سادس، فلم يُسقط شيء، وكل باب في المحتويات له دروس في البنك. أرقام الصفحات في المحتويات تختلف قليلًا عن أرقام التذييل المطبوعة (الباب الرابع 73 في المحتويات و69 في التذييل، والخامس 103 و98)، وقد اعتمد التذييل. الترقيم المطبوع متصل من 1 إلى آخر صفحة ولا يُعاد بدءه في أي باب. الأسئلة المطبوعة: 61 سؤالًا موسومًا printed من تقويمات نهاية الأبواب، السؤال منقول حرفيًا من صورة الصفحة، والإجابة من نص الدرس نفسه. المسائل الحسابية المطبوعة دخلت بإجابة محسوبة ومُراجعة مرتين، ومسائل المعادلات وأسئلة الرسم والصور والأسئلة التي تعتمد على شكل مرسوم لم تدخل. ال400 سؤال المولّد تبقى في البنك موسومة authored حتى تصل أسئلة الوزارة للكيمياء. لم يُخمَّن أي لفظ ولا رقم، والسؤال يُسقط إذا لم يتضح معطاه.",
+ "sourceNoteAr": "مصدر البنك تصوير ضوئي (OCR) لكتاب الوزارة الممسوح ضوئيًّا: الكتاب لا يحتوي طبقة نص صالحة، فاستُخرج النص بنموذج tesseract tessdata_best صفحة صفحة بدقة 300 نقطة/بوصة، واسم كل ملف نصي مربوط برقم صفحة الـPDF، ثم أُزيلت الإزاحة بين ترقيم الـPDF والترقيم المطبوع (+6) بعد قراءة تذييل الصفحات في أول الكتاب ووسطه وآخره. قُوبلت قائمة الدروس بصفحة محتويات الكتاب نفسها (ص 4) وبمقدمة الكتاب: الكتاب خمسة أبواب فقط (العناصر الانتقالية 1-23، التحليل الكيميائي 24-43، الاتزان الكيميائي 44-72، الكيمياء الكهربية 73-102، الكيمياء العضوية 103-187) ولا باب سادس، فلم يُسقط شيء، وكل باب في المحتويات له دروس في البنك. أرقام الصفحات في المحتويات تختلف قليلًا عن أرقام التذييل المطبوعة (الباب الرابع 73 في المحتويات و69 في التذييل، والخامس 103 و98)، وقد اعتمد التذييل. الترقيم المطبوع متصل من 1 إلى آخر صفحة ولا يُعاد بدءه في أي باب. الأسئلة المطبوعة: 61 سؤالًا موسومًا printed من تقويمات نهاية الأبواب، السؤال منقول حرفيًا من صورة الصفحة، والإجابة من نص الدرس نفسه. المسائل الحسابية المطبوعة دخلت بإجابة محسوبة ومُراجعة مرتين، ومسائل المعادلات وأسئلة الرسم والصور والأسئلة التي تعتمد على شكل مرسوم لم تدخل. الـ400 سؤال المولّد تبقى في البنك موسومة authored حتى تصل أسئلة الوزارة للكيمياء. لم يُخمَّن أي لفظ ولا رقم، والسؤال يُسقط إذا لم يتضح معطاه.",
  "sourceNoteEn": "Source: OCR of a scanned Ministry PDF (the book has no usable text layer). Text extracted with tesseract tessdata_best, page by page, 300 dpi, with each text file named by its PDF page; the +6 offset between PDF and printed numbering was removed after reading the printed footers at the start, middle and end of the book. The lesson list was checked against the book's own contents page (p. 4) and its introduction: the book has exactly five chapters (transition elements 1-23, chemical analysis 24-43, chemical equilibrium 44-72, electrochemistry 73-102, organic chemistry 103-187) and no sixth, so nothing was dropped, and every chapter on the contents page has lessons in the bank. The contents page's page numbers differ slightly from the printed footers (chapter 4 is 73 there and 69 in the footer, chapter 5 is 103 and 98); the footers were used. The printed numbering runs continuously from 1 to the last page and does not restart in any chapter. Printed questions: 61 items marked printed, taken from the end-of-chapter assessments, each question copied word for word from the page image with its answer taken from the lesson text. Printed calculation problems are included with answers computed and double-checked; equation items, drawing tasks, figure-dependent and picture-based questions are not included. The 400 authored questions stay in the bank marked authored until Ministry questions arrive for chemistry. Nothing was guessed, and a question was dropped when its givens stayed unclear."
 }
