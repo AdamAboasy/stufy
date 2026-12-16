@@ -612,3 +612,41 @@ tables. Pages with heavy decoration, ornate headings or overlapping text come ou
 with doubled letters even in the default mode; those pages are images, so read
 them as images.
 
+
+### 16.1 Post-build superscript restore (mandatory for maths, physics, chemistry)
+
+`ar_text.clean()` runs `unicodedata.normalize('NFKC', …)`, and NFKC folds
+superscripts and subscripts into plain digits: `x³` → `x3`, `(2a−3)⁴` →
+`(2a−3)4`, `10⁻⁵` → `10−5`, `H₂O` → `H2O`. In a maths bank that turns a power
+into a product, so the question is mathematically wrong and the marked answer
+is wrong with it.
+
+Measured on the tree: 733 questions still carry proper superscript characters
+in 8 banks, and about 775 lost theirs across the night's worker reports. The
+two sets are not known to be disjoint.
+
+**The fix is not a regex and not a change to `repair`.** The source PDFs carry
+the superscripts correctly; what is missing is a step that puts them back after
+the build:
+
+1. Build the bank as usual.
+2. Re-read each question's `sourcePage` from the source file **with NFKC
+   disabled** (`unicodedata.normalize` skipped for `U+2070–U+209F`,
+   `U+00B2/B3/B9`, `U+2080–U+209F`).
+3. For every question whose prompt or options contain a letter-or-bracket
+   followed by a digit, look for the same expression in the source text; if
+   the source has a superscript there, restore it.
+4. Never convert in the other direction, and never touch `^` (a caret is
+   already correct and is displayed literally — there is no math renderer in
+   the app).
+
+**Do not guess:** `H2O`, `Na2CO3`, `cm3`, `m3` are chemical formulas and units
+with subscripts, not powers. `R2` in statistics is a power, `R2` in a
+programming bank is not. A mechanical pass must be checked against the source
+page before it writes.
+
+**Banks flagged `needsRebuild` in `src/data/ministry/overrides.json`** until
+this step runs: `g|sec-2|math-pure|ar`, `g|sec-2|math-general|en`,
+`g|sec-2|math-applied|fr`, `g|sec-2|physics|fr`. Add `g|sec-1|math|ar`,
+`g|sec-2|math|en` and `g|sec-2|math|fr` as their remaining losses are
+confirmed.
