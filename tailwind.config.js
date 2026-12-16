@@ -6,6 +6,12 @@ export default {
   ],
   theme: {
     extend: {
+      // الخط الشغال بييجي من متغيّر واحد (src/index.css: --font-app).
+      // كده أي font-sans في الشاشات (وفي body في index.html) يتبع نفس الخط،
+      // بدل ما يغلب عليه ويخلي الموقع يعرض خط النظام.
+      fontFamily: {
+        sans: ['var(--font-app)', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],
+      },
       colors: {
         // أبيض دافئ مريح للعين بدل #FFF/#F7F8FB البارد (2026-12-15)
         white: '#FBFAF6',

@@ -258,7 +258,7 @@
 
 :root {
   /* الخط الشغال. غيّر السطر ده (أو حط data-font على <html>) وخلاص */
-  --font-app: 'Cairo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-app: 'IBM Plex Sans Arabic', 'Cairo', system-ui, -apple-system, 'Segoe UI', sans-serif;
 }
 
 html[data-font='plex'] {
