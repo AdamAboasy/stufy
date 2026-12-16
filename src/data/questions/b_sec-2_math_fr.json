@@ -3,16 +3,6 @@
  "generated": true,
  "questions": [
   {
-   "id": "b|sec-2|math|fr|0#1",
-   "lessonId": "b|sec-2|math|fr|0",
-   "format": "open",
-   "prompt": "Quel est le terme de rang k + 1 dans le développement de (a + b)ⁿ ?",
-   "answer": "C(n, k) × aⁿ⁻ᵏ × bᵏ.",
-   "generated": true,
-   "sourcePage": 4,
-   "source": "authored"
-  },
-  {
    "id": "b|sec-2|math|fr|0#2",
    "lessonId": "b|sec-2|math|fr|0",
    "format": "open",
@@ -5837,26 +5827,6 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|math|fr|6#1",
-   "lessonId": "b|sec-2|math|fr|6",
-   "format": "open",
-   "prompt": "Quel est le terme général d'une suite arithmétique de premier terme a et de raison r ?",
-   "answer": "aₙ = a + (n − 1)r.",
-   "generated": true,
-   "sourcePage": 40,
-   "source": "authored"
-  },
-  {
-   "id": "b|sec-2|math|fr|6#2",
-   "lessonId": "b|sec-2|math|fr|6",
-   "format": "open",
-   "prompt": "Quel est le terme général d'une suite géométrique de premier terme a et de raison q ?",
-   "answer": "aₙ = a × qⁿ⁻¹.",
-   "generated": true,
-   "sourcePage": 40,
-   "source": "authored"
-  },
-  {
    "id": "b|sec-2|math|fr|6#3",
    "lessonId": "b|sec-2|math|fr|6",
    "format": "open",
@@ -5872,16 +5842,6 @@
    "format": "open",
    "prompt": "Quelle est la somme des n premiers termes d'une suite géométrique de raison q ≠ 1 ?",
    "answer": "S = a₁(1 − qⁿ)/(1 − q).",
-   "generated": true,
-   "sourcePage": 40,
-   "source": "authored"
-  },
-  {
-   "id": "b|sec-2|math|fr|6#5",
-   "lessonId": "b|sec-2|math|fr|6",
-   "format": "open",
-   "prompt": "Que vaut ∑(k=1→n) k ?",
-   "answer": "n(n + 1)/2.",
    "generated": true,
    "sourcePage": 40,
    "source": "authored"
@@ -15318,16 +15278,6 @@
    "format": "open",
    "prompt": "Quelle est la coordonnée du point divisant le segment [AB] intérieurement dans le rapport m:n, avec A(x₁) et B(x₂) ?",
    "answer": "(n x₁ + m x₂)/(m + n).",
-   "generated": true,
-   "sourcePage": 150,
-   "source": "authored"
-  },
-  {
-   "id": "b|sec-2|math|fr|17#3",
-   "lessonId": "b|sec-2|math|fr|17",
-   "format": "open",
-   "prompt": "Quelle est l'équation du cercle de centre (a, b) et de rayon r ?",
-   "answer": "(x − a)² + (y − b)² = r².",
    "generated": true,
    "sourcePage": 150,
    "source": "authored"
