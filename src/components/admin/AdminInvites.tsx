@@ -87,17 +87,40 @@ export const AdminInvites: React.FC<AdminInvitesProps> = ({ isArabic, adminUid, 
 
   return (
     <div className="space-y-4">
-      <div className="rounded-2xl border border-slate-200 bg-white p-4 sm:p-5">
+      <div className="rounded-2xl border border-line bg-surface-raised p-4 sm:p-5">
         <div className="flex items-center gap-2 mb-1">
           <UserPlus aria-hidden="true" className="w-4 h-4 text-brand-blue-dark" />
-          <h2 className="text-sm font-black text-slate-900">
+          <h2 className="text-sm font-black text-ink">
             {isArabic ? 'دعوة للإدارة العليا' : 'Invite a super admin'}
           </h2>
         </div>
-        <p className="text-xs text-slate-600 leading-relaxed mb-4">
+        <p className="text-xs text-slate-600 leading-relaxed mb-3">
           {isArabic
             ? 'اكتب إيميل الشخص، وابعتله اللينك اللي هيطلع. لما يفتحه ويعمل كلمة مروره، حسابه يبقى أدمن بصلاحيات الإدارة العليا.'
             : 'Enter the address, then send the link that appears. When they open it and set a password, their account becomes a super admin.'}
+        </p>
+
+        {/* الخطوات صريحة: مفيش إيميل بيتّبعت لوحده، الأدمن هو اللي بيبعت اللينك */}
+        <ol className="mb-4 grid gap-1.5 sm:grid-cols-3">
+          {[
+            isArabic ? 'اكتب الإيميل' : 'Enter the email',
+            isArabic ? 'خُد اللينك وانسخه' : 'Copy the link',
+            isArabic ? 'ابعته بنفسك' : 'Send it yourself'
+          ].map((step, index) => (
+            <li
+              key={step}
+              className="flex items-center gap-2 rounded-xl border border-line bg-surface px-2.5 py-1.5 text-[11px] font-bold text-slate-600"
+            >
+              <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand-blue/10 text-[10px] font-black text-brand-blue-dark">
+                {index + 1}
+              </span>
+              {step}
+            </li>
+          ))}
+        </ol>
+
+        <p className="mb-3 text-[11px] font-bold text-slate-500">
+          {isArabic ? 'مفيش إيميل بيتّبعت أوتوماتيك — إنت اللي بتبعت اللينك.' : 'Nothing is emailed automatically. You send the link.'}
         </p>
 
         <form onSubmit={submit} className="flex flex-col sm:flex-row gap-2">
@@ -109,7 +132,7 @@ export const AdminInvites: React.FC<AdminInvitesProps> = ({ isArabic, adminUid, 
             value={email}
             onChange={e => setEmail(e.target.value)}
             placeholder="name@example.com"
-            className="flex-1 min-h-[44px] rounded-xl border border-slate-200 bg-slate-50 px-3 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
+            className="flex-1 min-h-[44px] rounded-xl border border-line bg-surface px-3 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
           />
           <Button type="submit" disabled={busy || !email.trim()}>
             <Mail aria-hidden="true" className="w-4 h-4" />
@@ -129,7 +152,7 @@ export const AdminInvites: React.FC<AdminInvitesProps> = ({ isArabic, adminUid, 
         )}
 
         {lastLink && (
-          <div className="mt-3 rounded-xl border border-slate-200 bg-slate-50 p-3">
+          <div className="mt-3 rounded-xl border border-line bg-surface p-3">
             <div className="flex items-center gap-2 mb-2">
               <ShieldCheck aria-hidden="true" className="w-3.5 h-3.5 text-emerald-600" />
               <span className="text-[11px] font-bold text-slate-700">
@@ -150,8 +173,8 @@ export const AdminInvites: React.FC<AdminInvitesProps> = ({ isArabic, adminUid, 
         )}
       </div>
 
-      <div className="rounded-2xl border border-slate-200 bg-white p-4 sm:p-5">
-        <h3 className="text-xs font-black text-slate-900 mb-3">
+      <div className="rounded-2xl border border-line bg-surface-raised p-4 sm:p-5">
+        <h3 className="text-xs font-black text-ink mb-3">
           {isArabic ? 'الدعوات' : 'Invites'}
         </h3>
         {invites.length === 0 ? (
@@ -161,8 +184,8 @@ export const AdminInvites: React.FC<AdminInvitesProps> = ({ isArabic, adminUid, 
         ) : (
           <ul className="space-y-2">
             {invites.map(invite => (
-              <li key={invite.token} className="flex flex-wrap items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-3 py-2">
-                <span dir="ltr" className="text-xs font-semibold text-slate-800 break-all">{invite.email}</span>
+              <li key={invite.token} className="flex flex-wrap items-center gap-2 rounded-xl border border-line bg-surface px-3 py-2">
+                <span dir="ltr" className="text-xs font-semibold text-ink break-all">{invite.email}</span>
                 {statusPill(invite)}
                 <span className="text-[10px] text-slate-500">
                   {isArabic ? 'لحد' : 'until'} {new Date(invite.expiresAt).toLocaleDateString(isArabic ? 'ar-EG' : 'en-GB')}
