@@ -1,7 +1,7 @@
 'use client';
 
 /**
- * تسجيل طالب جديد (٤ خطوات) → حساب + تجربة ٣ أيام → صفحة التفعيل بكود.
+ * تسجيل طالب جديد (٤ خطوات)، ثم حساب وتجربة ٣ أيام ولوحة الطالب.
  * الحساب بيتعمل فعلًا هنا — «متحقق: لا» لحد ما يتجرب بحساب حقيقي.
  */
 import { useRouter } from 'next/navigation';
@@ -16,7 +16,7 @@ export default function RegisterPage() {
       isArabic
       onSubmit={async payload => {
         const result = await registerPending(payload);
-        if (result.success) router.push('/activation_page');
+        if (result.success) router.replace('/student_dashboard');
         return result;
       }}
     />

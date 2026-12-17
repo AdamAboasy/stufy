@@ -6,6 +6,7 @@ import { LoginPage } from '../../src/components/auth/LoginPage';
 import { studentSignIn, adminSignIn } from '../../src/lib/authService';
 import { signInResult } from './_lib/sign-in-result';
 import { useToast } from './_lib/toast';
+import { registerPending, registerStudent } from './_lib/register';
 
 export default function Page() {
   const router = useRouter();
@@ -40,9 +41,17 @@ export default function Page() {
           if (result.success) router.replace(result.href);
           return result;
         }}
-        onRegisterStudent={async () => ({ success: true })}
-        onRegisterPending={async () => ({ success: true })}
-        onGoToActivation={() => undefined}
+        onRegisterStudent={async payload => {
+          const result = await registerStudent(payload);
+          if (result.success) router.replace('/student_dashboard');
+          return result;
+        }}
+        onRegisterPending={async payload => {
+          const result = await registerPending(payload);
+          if (result.success) router.replace('/student_dashboard');
+          return result;
+        }}
+        onGoToActivation={() => router.push('/activation_page')}
       />
     </div>
   );

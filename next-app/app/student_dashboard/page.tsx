@@ -4,22 +4,35 @@
  * لوحة الطالب: الشاشة الحقيقية (`StudentDashboardView`) بملف الطالب من قاعدة
  * البيانات. لغير الطالب: حالة فاضية نظيفة — مفيش بيانات وهمية.
  */
-import { Suspense } from 'react';
+import { Suspense, useCallback } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { GraduationCap } from 'lucide-react';
-import { StudentDashboardView } from '../../../src/components/student/StudentDashboardView';
+import { StudentDashboardView, type SubTab } from '../../../src/components/student/StudentDashboardView';
+import { PendingActivationPage } from '../../../src/components/student/PendingActivationPage';
 import { adminSignOut } from '../../../src/lib/authService';
 import { upsertStudent, updateStudentPresence } from '../../../src/lib/studentsService';
 import { useSession } from '../session';
 import { useCurrentStudent } from '../_lib/use-student';
+import { renewExistingStudent } from '../_lib/register';
 import { useToast } from '../_lib/toast';
 
 function Dashboard() {
   const router = useRouter();
   const toast = useToast();
-  const { role, session } = useSession();
-  const { student, loaded, error } = useCurrentStudent();
+  const { role, status } = useSession();
+  const { student, loaded, error, studentId } = useCurrentStudent();
+  const logout = async () => {
+    await adminSignOut();
+    router.replace('/');
+  };
+  const updatePresence = useCallback((screen: SubTab) => {
+    if (studentId) void updateStudentPresence(studentId, { screen, at: new Date().toISOString() });
+  }, [studentId]);
+
+  if (status === 'loading') {
+    return <p role="status" className="text-xs text-slate-500 px-1">بنجهّز صفحتك…</p>;
+  }
 
   if (role !== 'student' && role !== 'admin' && role !== 'superadmin') {
     return (
@@ -63,6 +76,17 @@ function Dashboard() {
     );
   }
 
+  if (role === 'student' && student.activationPending) {
+    return (
+      <PendingActivationPage
+        student={student}
+        isArabic
+        onActivate={code => renewExistingStudent(code, student)}
+        onLogout={logout}
+      />
+    );
+  }
+
   return (
     <StudentDashboardView
       student={student}
@@ -70,14 +94,8 @@ function Dashboard() {
       isAdmin={role !== 'student'}
       onGoToActivation={() => router.push('/activation_page')}
       onSwitchToAdmin={() => router.push('/students')}
-      onLogout={async () => {
-        await adminSignOut().catch(() => undefined);
-        router.push('/');
-      }}
-      onPresence={screen => {
-        // نبضة حضور: بنسجّل القسم اللي الطالب فاتحه عشان الأدمن في وضع المعاينة يشوفه.
-        void updateStudentPresence(student.id, { screen, at: new Date().toISOString() });
-      }}
+      onLogout={logout}
+      onPresence={updatePresence}
       onUpdateStudent={async updated => {
         const result = await upsertStudent(updated);
         if (!result.ok) toast(`ماقدرتش أحفظ التعديل: ${result.error}`);
