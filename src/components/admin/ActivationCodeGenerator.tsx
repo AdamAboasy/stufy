@@ -27,7 +27,8 @@ interface ActivationCodeGeneratorProps {
   students: Student[];
   isArabic: boolean;
   adminName: string;
-  onGenerateCode: (newCode: GeneratedActivationCode) => void;
+  onGenerateCode?: (newCode: GeneratedActivationCode) => void;
+  onSaveGeneratedCode?: (newCode: GeneratedActivationCode) => Promise<boolean>;
   onRevokeCode: (codeId: string) => void;
 }
 
@@ -37,10 +38,13 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
   isArabic,
   adminName,
   onGenerateCode,
+  onSaveGeneratedCode,
   onRevokeCode
 }) => {
   // Form State
   const [showGenerateModal, setShowGenerateModal] = useState(false);
+  const [savingCode, setSavingCode] = useState(false);
+  const canGenerate = !!(onGenerateCode || onSaveGeneratedCode);
   const [selectedPlan, setSelectedPlan] = useState<SubscriptionPlan>('Pro');
   const [durationMonths, setDurationMonths] = useState<number>(3);
   /** كود تجربة: مدته بالأيام (بتتجاهل الشهور) */
@@ -62,8 +66,9 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
   const [planFilter, setPlanFilter] = useState<string>('ALL');
 
   // Handle Generate
-  const handleGenerate = (e: React.FormEvent) => {
+  const handleGenerate = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (!canGenerate || savingCode) return;
 
     const planPrefix = selectedPlan === 'Elite VIP' || selectedPlan === 'Elite' ? 'ELITE' : selectedPlan.toUpperCase().replace(/\s+/g, '');
     const prefix = customPrefix.trim() ? customPrefix.trim().toUpperCase() : `SSP-${planPrefix}`;
@@ -92,7 +97,16 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
       createdByName: adminName,
     };
 
-    onGenerateCode(newCode);
+    if (onSaveGeneratedCode) {
+      setSavingCode(true);
+      try {
+        if (!(await onSaveGeneratedCode(newCode))) return;
+      } finally {
+        setSavingCode(false);
+      }
+    } else {
+      onGenerateCode?.(newCode);
+    }
     setLatestCode(newCode);
     setShowGenerateModal(false);
 
@@ -159,10 +173,12 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
           </div>
         </div>
 
-        <Button onClick={() => setShowGenerateModal(true)} className="shrink-0 gap-2">
-          <Plus aria-hidden="true" className="w-4 h-4" />
-          <span>{isArabic ? '+ إنشاء كود تفعيل جديد' : '+ Generate New Code'}</span>
-        </Button>
+        {canGenerate && (
+          <Button onClick={() => setShowGenerateModal(true)} className="shrink-0 gap-2">
+            <Plus aria-hidden="true" className="w-4 h-4" />
+            <span>{isArabic ? '+ إنشاء كود تفعيل جديد' : '+ Generate New Code'}</span>
+          </Button>
+        )}
       </div>
 
       {/* KPI Counters */}
@@ -487,7 +503,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                 <Button variant="secondary" onClick={() => setShowGenerateModal(false)}>
                   {isArabic ? 'إلغاء' : 'Cancel'}
                 </Button>
-                <Button variant="primary" type="submit">
+                <Button variant="primary" type="submit" disabled={savingCode}>
                   <KeyRound aria-hidden="true" className="w-4 h-4" />
                   <span>{isArabic ? 'توليد الكود الآن' : 'Generate Code Now'}</span>
                 </Button>

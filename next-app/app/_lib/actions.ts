@@ -6,7 +6,8 @@
  */
 import { pushAuditLog } from '../../../src/lib/auditService';
 import { forgetLocalStudent, removeStudent, upsertStudent, verifyDeleted } from '../../../src/lib/studentsService';
-import { setStudentAdminRole } from '../../../src/lib/authService';
+import { doc, serverTimestamp, writeBatch } from 'firebase/firestore';
+import { COLLECTIONS, db } from '../../../src/lib/firebase';
 import { revokeActivationCode, saveActivationCode } from '../../../src/lib/activationService';
 import type { AuditLog, GeneratedActivationCode, Student } from '../../../src/types';
 
@@ -56,9 +57,20 @@ export const toggleStudentAdmin = async (
   actor: Actor
 ): Promise<{ ok: boolean; promoting: boolean; roleSynced: boolean; error?: string }> => {
   const promoting = !student.isAdmin;
-  const roleSynced = await setStudentAdminRole(student.email, student.id, promoting);
-  const saved = await upsertStudent({ ...student, isAdmin: promoting });
-  if (!saved.ok) return { ok: false, promoting, roleSynced, error: saved.error };
+  if (student.ownerUid && student.ownerUid !== student.id) {
+    return { ok: false, promoting, roleSynced: false, error: 'student-account-not-linked' };
+  }
+  try {
+    const batch = writeBatch(db);
+    batch.set(doc(db, COLLECTIONS.staff, student.id), {
+      uid: student.id, email: student.email.toLowerCase(), studentId: student.id,
+      role: promoting ? 'STUDENT_ADMIN' : 'STUDENT', updatedAt: serverTimestamp()
+    }, { merge: true });
+    batch.update(doc(db, COLLECTIONS.students, student.id), { isAdmin: promoting, updatedAt: serverTimestamp() });
+    await batch.commit();
+  } catch (error) {
+    return { ok: false, promoting, roleSynced: false, error: (error as { code?: string })?.code || 'role-change-failed' };
+  }
 
   audit(actor, {
     targetStudentId: student.studentId,
@@ -70,7 +82,7 @@ export const toggleStudentAdmin = async (
       ? 'Super Admin granted admin panel access to this student'
       : 'Super Admin removed admin panel access from this student'
   });
-  return { ok: true, promoting, roleSynced };
+  return { ok: true, promoting, roleSynced: true };
 };
 
 export const saveStudentEdits = async (
