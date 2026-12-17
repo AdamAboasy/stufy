@@ -61,10 +61,10 @@ export default function StudentDetailPage() {
             toast(`ماقدرتش أحذف: ${result.error}`);
           }
         }}
-        onToggleStudentAdmin={async (target: Student) => {
+        onToggleStudentAdmin={role === 'superadmin' ? async (target: Student) => {
           const result = await toggleStudentAdmin(target, actor);
           toast(result.ok ? (result.promoting ? 'الطالب بقى أدمن.' : 'صلاحية الأدمن اتشالت.') : `فشل: ${result.error}`);
-        }}
+        } : undefined}
       />
 
       {student && (
@@ -82,7 +82,7 @@ export default function StudentDetailPage() {
             toast(result.ok ? 'الجهاز اتفصل من الحساب.' : `فشل: ${result.error}`);
           }}
           onGeneratePasswordReset={(next: Student) => setResetFor(next)}
-          onDeleteStudent={async (target: Student) => {
+          onDeleteStudent={role === 'superadmin' ? async (target: Student) => {
             const result = await deleteStudent(target, actor);
             if (result.ok) {
               toast('الطالب اتحذف من قاعدة البيانات.');
@@ -90,11 +90,11 @@ export default function StudentDetailPage() {
             } else {
               toast(`ماقدرتش أحذف: ${result.error}`);
             }
-          }}
-          onToggleStudentAdmin={async (target: Student) => {
+          } : undefined}
+          onToggleStudentAdmin={role === 'superadmin' ? async (target: Student) => {
             const result = await toggleStudentAdmin(target, actor);
             toast(result.ok ? (result.promoting ? 'الطالب بقى أدمن.' : 'صلاحية الأدمن اتشالت.') : `فشل: ${result.error}`);
-          }}
+          } : undefined}
         />
       )}
 
