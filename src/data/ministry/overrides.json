@@ -1024,6 +1024,16 @@
    "issue": "lessonsPresentInBookButEmpty",
    "recordedAt": "2026-12-16",
    "detail": "دروس موجودة في هيكل الكتاب لكن لسه من غير أسئلة، فمش مدرجة في lessons[] ومحتاجة تأليف: b|sec-2|math|ar 0,6,11,17 · b|sec-2|math|en 0,6,11,17 · b|sec-2|physics|ar 0,13,25,32,39,42,48 · b|sec-2|physics|en 0,7,14,17,23 · a|sec-1|tarikh-adab|any 4,7,8,9,10,11,12,13,14,15,16 (مدرجة في lessons[] بـ0 لأن البنك تحت الإنشاء)"
+  },
+  {
+   "book": "b|sec-2|programming|en",
+   "issue": "chapter-row-as-lesson",
+   "note": "الدروس 0 و5 و9 في الكتالوج صفوف فصول (1 Information Technology and Society ص4 · 2 Cybersecurity ص33 · 3 Web Applications ص55) بنطاق صفحة واحدة = صفحة عنوان الفصل. محتواها كله في الدروس الفرعية 1-1..1-4 و2-1..2-3 و3-1..3-3 (صفحة المحتويات: الفصل 1 ص4 و1-1 ص4). مش دروس — صفوف فصول اتسجلت دروس"
+  },
+  {
+   "book": "g|sec-2|arabic-grammar|ar",
+   "issue": "source-wrong-grade",
+   "note": "مسار src في الكتالوج بيشاور على 2026_2027/Secondry/Secondry1/Term1 (أولى ثانوي) لكتاب تانية ثانوي، والنص مش قابل للاستخراج (خط مشفر). الدرس 3 نطاقه صفحة واحدة (ص4-4) — غالبًا بسبب الملف الغلط"
   }
  ],
  "partFiles": {
