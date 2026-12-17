@@ -1024,6 +1024,16 @@
    "issue": "lessonsPresentInBookButEmpty",
    "recordedAt": "2026-12-16",
    "detail": "دروس موجودة في هيكل الكتاب لكن لسه من غير أسئلة، فمش مدرجة في lessons[] ومحتاجة تأليف: b|sec-2|math|ar 0,6,11,17 · b|sec-2|math|en 0,6,11,17 · b|sec-2|physics|ar 0,13,25,32,39,42,48 · b|sec-2|physics|en 0,7,14,17,23 · a|sec-1|tarikh-adab|any 4,7,8,9,10,11,12,13,14,15,16 (مدرجة في lessons[] بـ0 لأن البنك تحت الإنشاء)"
+  },
+  {
+   "book": "b|sec-2|programming|en",
+   "issue": "chapter-row-as-lesson",
+   "note": "الدروس 0 و5 و9 في الكتالوج صفوف فصول (1 Information Technology and Society ص4 · 2 Cybersecurity ص33 · 3 Web Applications ص55) بنطاق صفحة واحدة = صفحة عنوان الفصل. محتواها كله في الدروس الفرعية 1-1..1-4 و2-1..2-3 و3-1..3-3 (صفحة المحتويات: الفصل 1 ص4 و1-1 ص4). مش دروس — صفوف فصول اتسجلت دروس"
+  },
+  {
+   "book": "g|sec-2|arabic-grammar|ar",
+   "issue": "source-wrong-grade",
+   "note": "مسار src في الكتالوج بيشاور على 2026_2027/Secondry/Secondry1/Term1 (أولى ثانوي) لكتاب تانية ثانوي، والنص مش قابل للاستخراج (خط مشفر). الدرس 3 نطاقه صفحة واحدة (ص4-4) — غالبًا بسبب الملف الغلط"
   }
  ],
  "partFiles": {
@@ -1775,6 +1785,90 @@
    "lessonId": "g|sec-1|arabic|ar|تعبير",
    "title": "تعبير",
    "why": "مصدر ناقص: ٧ أسئلة مقالية في البنك، ومفيش للدرس ولا عنصر في أوراق الوزارة الأسبوعية اللي البنك مبني عليها، فمفيش مادة أكتب منها اختياري"
+  },
+  {
+   "book": "a|prep-1|arabic|any",
+   "lessonId": "a|prep-1|arabic|any|0",
+   "title": "الأهداف العامة للكتاب",
+   "why": "صفحة أهداف عامة — مفيش محتوى يتسأل عنه"
+  },
+  {
+   "book": "a|sec-1|balagha|any",
+   "lessonId": "a|sec-1|balagha|any|0",
+   "title": "الأهداف العامة للكتاب",
+   "why": "صفحة أهداف عامة"
+  },
+  {
+   "book": "a|sec-1|sarf|any",
+   "lessonId": "a|sec-1|sarf|any|0",
+   "title": "مقدمة الكتاب والأهداف العامة",
+   "why": "مقدمة وأهداف — مش محتوى"
+  },
+  {
+   "book": "a|sec-3|tawhid|any",
+   "lessonId": "a|sec-3|tawhid|any|27",
+   "title": "جدول متابعة الطالب",
+   "why": "جدول متابعة طالب — مش محتوى"
+  },
+  {
+   "book": "a|sec-3|fiqh-maliki|any",
+   "lessonId": "a|sec-3|fiqh-maliki|any|34",
+   "title": "جدول متابعة الطالب وصفحة رمز QR",
+   "why": "جدول متابعة + QR — مش محتوى"
+  },
+  {
+   "book": "a|sec-3|hadith|any",
+   "lessonId": "a|sec-3|hadith|any|31",
+   "title": "جدول متابعة الطالب وصفحة رمز QR",
+   "why": "جدول متابعة + QR — مش محتوى"
+  },
+  {
+   "book": "a|sec-2|tafsir|any",
+   "lessonId": "a|sec-2|tafsir|any|12",
+   "title": "QR-code",
+   "why": "صفحة رمز QR — مش محتوى"
+  },
+  {
+   "book": "g|sec-3|ict|ar",
+   "lessonId": "g|sec-3|ict|ar|1",
+   "title": "المقدمة",
+   "why": "صفحة مقدمة — مش محتوى"
+  },
+  {
+   "book": "b|sec-2|chemistry|fr",
+   "lessonId": "b|sec-2|chemistry|fr|0",
+   "title": "Chapitre 1, États de la matière",
+   "why": "غلاف فصل بصورة كاملة بلا نص ولا أسئلة مطبوعة (صفحة 1 من الكتاب)"
+  },
+  {
+   "book": "a|sec-3|fiqh-shafii|any",
+   "lessonId": "a|sec-3|fiqh-shafii|any|29",
+   "title": "جدول متابعة الطالب وصفحة رمز QR",
+   "why": "جدول متابعة طالب + صفحة رمز QR — مفيش محتوى يتسأل عنه"
+  },
+  {
+   "book": "a|sec-3|mutalaa|any",
+   "lessonId": "a|sec-3|mutalaa|any|19",
+   "title": "جدول متابعة الطالب وصفحة رمز QR",
+   "why": "جدول متابعة طالب + صفحة رمز QR — مفيش محتوى يتسأل عنه"
+  },
+  {
+   "book": "b|sec-2|second-english|any",
+   "lessonId": "b|sec-2|second-english|any|26",
+   "title": "الرابط الرسمي لهذا الكتاب يشير إلى ملف اللغة الصينية الجزء الثاني (خطأ في كتالوج الوزارة)",
+   "why": "خطأ في كتالوج الوزارة: الرابط الرسمي بيشير لملف كتاب اللغة الصينية — مفيش كتاب إنجليزي مطابق"
+  },
+  {
+   "book": "a|sec-2|tafsir|any",
+   "lessonId": "a|sec-2|tafsir|any|11",
+   "title": "نماذج استرشادية",
+   "why": "ص217-218 نموذج امتحان بلا نموذج إجابة + ص219-221 جداول متابعة الطالب + ص222 باركود + ص223-225 فهرس — مفيش محتوى للدرس"
+  },
+  {
+   "book": "a|prep-1|arabic|any",
+   "lessonId": "a|prep-1|arabic|any|20",
+   "title": "نموذج إجابة",
+   "why": "ورقة إجابات نحو (إعراب/استخراج/اختر/صح-خطأ) بلا ورقة أسئلة؛ الأسئلة اللي بتجاوب عليها في أوراق امتحان دروس تانية"
   }
  ],
  "_note_nonLesson": "nonLessonLessons: دروس مش محتوى (نواتج/أهداف/مراجع). البوابة بتتخطاها في فحص الدرس الفاضي، والشاشة بتحفيها أصلًا لأن lessonsWithAnyQuestions بتخفي أي درس صفر أسئلة. أي درس تاني فاضي بيفشل.",
