@@ -72,7 +72,12 @@ const restoreStep = (rawStep: unknown, draft?: Partial<RegistrationDraft>, path?
 const savedDraft = (): { step?: RegStep; d?: Partial<RegistrationDraft>; path?: PathDraft } => {
   try {
     const raw = sessionStorage.getItem(SAVE_KEY);
-    return raw ? JSON.parse(raw) : {};
+    const saved = raw ? JSON.parse(raw) : {};
+    if (saved?.d) {
+      delete saved.d.password;
+      delete saved.d.password2;
+    }
+    return saved || {};
   } catch {
     return {};
   }
@@ -84,7 +89,7 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
   // السبب: رسم خطوة متأخرة من أول مرة بيخلي شجرة المكوّنات تتغيّر تحت React
   // في نفس اللحظة، وده اللي بيطلع React #310 (hooks أكتر من الرسم اللي فات).
   const [step, setStep] = useState<RegStep>(1);
-  const [d, setD] = useState<RegistrationDraft>(() => ({ ...emptyDraft(), ...(saved.d || {}), password: '' }));
+  const [d, setD] = useState<RegistrationDraft>(() => ({ ...emptyDraft(), ...(saved.d || {}), password: '', password2: '' }));
   const [path, setPath] = useState<PathDraft>(() => saved.path || {});
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
@@ -119,6 +124,7 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
     try {
       const rest: Partial<RegistrationDraft> = { ...d };
       delete rest.password;
+      delete rest.password2;
       sessionStorage.setItem(SAVE_KEY, JSON.stringify({ step, d: rest, path }));
     } catch {
       /* التخزين مقفول في بعض المتصفحات، والشاشة بتشتغل عادي */
