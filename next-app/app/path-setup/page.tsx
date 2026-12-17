@@ -1,286 +1,124 @@
 'use client';
 
-/**
- * اختيار المسار: المرحلة · النظام · اللغة التانية.
- * نفس الحقول اللي الطالب بيختارها في معالج الإعداد (`academicPath`)، والقايمة
- * تحت بتتفلتر فورًا بنفس القواعد (`_lib/path-filter.ts`).
- * الاختيار هنا بيتكتب في العنوان ومش بيتحفظ على الحساب — الحفظ في معالج
- * الإعداد الحقيقي اللي لسه مش منقول.
- */
-import { Suspense, useState } from 'react';
-import { useRouter, useSearchParams } from 'next/navigation';
-import { useQuery } from '@tanstack/react-query';
-import { getStudentById, upsertStudent } from '../../../src/lib/studentsService';
-import { useSession } from '../session';
-import { useToast } from '../_lib/toast';
+import { Suspense, useId, useState, type FormEvent } from 'react';
+import { useSearchParams } from 'next/navigation';
+import { doc, serverTimestamp, updateDoc } from 'firebase/firestore';
+import { ACADEMIC_STAGES, findAcademicStage } from '../../../src/data/academicStages';
+import {
+  BAC_SPECS, BAC_TRACKS, FIQH_MADHHABS, LANG_TRACKS, RELIGIOUS_EDUCATION,
+  SECOND_LANGUAGES, STREAMS_BY_STAGE, patchPath, type ChoiceOption, type PathDraft
+} from '../../../src/data/academicPath';
+import { getCurrentAuthUser } from '../../../src/lib/authService';
+import { COLLECTIONS, db } from '../../../src/lib/firebase';
 import type { Student } from '../../../src/types';
 import { StudentQuestionsList } from '../_lib/student-questions-list';
-import {
-  availableSystemsFor,
-  RELIGIOUS_EDUCATION_OPTIONS,
-  type BacTrackKey,
-  type EducationSystemKey,
-  type ReligiousEducationKey
-} from '../_lib/path-filter';
+import { availableSystemsFor } from '../_lib/path-filter';
+import { cleanNextPath, hasSecondLanguage, missingNextPathField, previewPath, studentPathPatch } from '../_lib/student-path';
+import { useCurrentStudent } from '../_lib/use-student';
+import { useSession } from '../session';
 
-const STAGES: { id: string; label: string }[] = [
-  { id: 'prep-1', label: 'أولى إعدادي' },
-  { id: 'prep-2', label: 'تانية إعدادي' },
-  { id: 'prep-3', label: 'تالتة إعدادي' },
-  { id: 'sec-1', label: 'أولى ثانوي' },
-  { id: 'sec-2', label: 'تانية ثانوي' },
-  { id: 'sec-3', label: 'تالتة ثانوي' }
-];
+const SELECT = 'mt-1 min-h-[44px] w-full rounded-xl border border-line bg-white px-2 py-2 text-xs font-bold text-slate-800';
+const SYSTEM_AR = { general: 'عام', azhar: 'أزهر', baccalaureate: 'بكالوريا' } as const;
 
-const SYSTEM_AR: Record<EducationSystemKey, string> = {
-  general: 'عام',
-  azhar: 'أزهر',
-  baccalaureate: 'بكالوريا'
-};
+type Choice = { v: string; ar: string };
+function SelectField({ label, options, value, onChange, empty }: {
+  label: string; options: (Choice | ChoiceOption)[]; value?: string; onChange: (value: string) => void; empty?: string;
+}) {
+  const id = useId();
+  return <div className="block text-[11px] font-bold text-slate-600">
+    <label htmlFor={id}>{label}</label>
+    <select id={id} className={SELECT} value={value || ''} onChange={event => onChange(event.target.value)}>
+      <option value="">{empty || 'اختار'}</option>
+      {options.map(o => <option key={o.v} value={o.v}>{o.ar}</option>)}
+    </select>
+  </div>;
+}
 
-const BAC_TRACKS: { id: BacTrackKey; label: string }[] = [
-  { id: 'medicine-life', label: 'طب وعلوم حياة' },
-  { id: 'engineering-computer', label: 'هندسة وعلوم حاسب' },
-  { id: 'business', label: 'أعمال' },
-  { id: 'literature', label: 'آداب' }
-];
+function Editor({ initialStage, initialPath, student, uid, canSave }: {
+  initialStage: string; initialPath: PathDraft; student: Student | null; uid?: string; canSave: boolean;
+}) {
+  const [stageId, setStageId] = useState(initialStage);
+  const [path, setPath] = useState(initialPath);
+  const [saving, setSaving] = useState(false);
+  const [feedback, setFeedback] = useState<{ ok: boolean; text: string } | null>(null);
+  const system = path.system || 'general';
+  const showLanguage = hasSecondLanguage(path);
+  const systems = availableSystemsFor(stageId);
+  const keepSavedBac = stageId === initialStage && initialPath.system === 'baccalaureate';
+  if (keepSavedBac && !systems.includes('baccalaureate')) systems.push('baccalaureate');
 
-/** مادة التخصص في أولى ثانوي بكالوريا — نفس مفاتيح `secondarySubjectKeys` */
-const BAC_SPECIALIZATIONS: { id: string; label: string }[] = [
-  { id: 'math', label: 'رياضيات' },
-  { id: 'physics', label: 'فيزياء' },
-  { id: 'chemistry', label: 'كيمياء' },
-  { id: 'programming', label: 'برمجة' },
-  { id: 'business-admin', label: 'إدارة أعمال' },
-  { id: 'accounting', label: 'محاسبة' },
-  { id: 'psychology', label: 'علم نفس' }
-];
+  function update(patch: PathDraft) {
+    setFeedback(null);
+    setPath(old => cleanNextPath(stageId, patchPath(stageId, old, patch)));
+  }
 
-const LANGS: { id: string; label: string }[] = [
-  { id: 'english', label: 'إنجليزي' },
-  { id: 'french', label: 'فرنسي' },
-  { id: 'german', label: 'ألماني' },
-  { id: 'italian', label: 'إيطالي' },
-  { id: 'spanish', label: 'إسباني' },
-  { id: 'chinese', label: 'صيني' }
-];
+  async function save(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (saving || !canSave || !student || !uid || getCurrentAuthUser()?.uid !== uid) return;
+    const update = studentPathPatch(stageId, path);
+    if (!update) {
+      const missing = missingNextPathField(stageId, path);
+      setFeedback({ ok: false, text: missing ? `كمّل الاختيار ده قبل الحفظ: ${missing}.` : 'اختار المرحلة الدراسية قبل الحفظ.' });
+      return;
+    }
+    setSaving(true);
+    setFeedback(null);
+    try {
+      await updateDoc(doc(db, COLLECTIONS.students, student.id), { ...update, updatedAt: serverTimestamp() });
+      setFeedback({ ok: true, text: 'المسار اتحفظ على حسابك.' });
+    } catch {
+      setFeedback({ ok: false, text: 'ما قدرناش نحفظ المسار. جرّب تاني.' });
+    } finally {
+      setSaving(false);
+    }
+  }
 
-const STREAMS: { id: string; label: string }[] = [
-  { id: 'literary', label: 'أدبي' },
-  { id: 'science', label: 'علمي علوم' },
-  { id: 'science-math', label: 'علمي رياضة' }
-];
+  return <div className="space-y-4">
+    <form onSubmit={save} className="rounded-2xl border border-line bg-surface-raised p-3 space-y-3">
+      <h1 className="text-sm font-black text-slate-900">مسارك الدراسي</h1>
+      <fieldset disabled={saving} className="grid gap-2 sm:grid-cols-3">
+        <SelectField label="المرحلة" value={stageId} options={ACADEMIC_STAGES.map(stage => ({ v: stage.id, ar: stage.labelAr }))} onChange={value => {
+          if (!value || value === stageId) return;
+          setStageId(value);
+          setFeedback(null);
+          setPath(old => cleanNextPath(value, { ...old, system: availableSystemsFor(value).includes(system) ? system : 'general' }));
+        }} />
+        <SelectField label="لغة الدراسة" value={path.languageTrack} options={LANG_TRACKS} onChange={value => update({ languageTrack: (value || undefined) as PathDraft['languageTrack'] })} />
+        <SelectField label="النظام" value={path.system} options={systems.map(value => ({ v: value, ar: SYSTEM_AR[value] }))} onChange={value => update({ system: (value || undefined) as PathDraft['system'] })} />
+        {system === 'general' && STREAMS_BY_STAGE[stageId] && <SelectField label="الشعبة" value={path.generalStream} options={STREAMS_BY_STAGE[stageId]} onChange={value => update({ generalStream: (value || undefined) as PathDraft['generalStream'] })} />}
+        {system === 'azhar' && <SelectField label="مذهب الفقه" value={path.fiqhMadhhab} options={FIQH_MADHHABS} onChange={value => update({ fiqhMadhhab: (value || undefined) as PathDraft['fiqhMadhhab'] })} />}
+        {system === 'baccalaureate' && <SelectField label="مسار البكالوريا" value={path.bacTrack} options={BAC_TRACKS} onChange={value => update({ bacTrack: (value || undefined) as PathDraft['bacTrack'] })} />}
+        {system === 'baccalaureate' && path.bacTrack && <SelectField label="مادة التخصص" value={path.bacSpecialization} options={BAC_SPECS[path.bacTrack]} onChange={value => update({ bacSpecialization: value || undefined })} />}
+        {showLanguage && <SelectField label="اللغة التانية" value={path.secondLanguage} options={SECOND_LANGUAGES} onChange={value => update({ secondLanguage: value || undefined })} />}
+        <SelectField label="التربية الدينية" empty="مش محدد" value={path.religiousEducation} options={RELIGIOUS_EDUCATION} onChange={value => update({ religiousEducation: (value || undefined) as PathDraft['religiousEducation'] })} />
+      </fieldset>
+      {canSave ? <button type="submit" disabled={saving} className="min-h-[44px] rounded-xl bg-brand-blue px-4 py-2 text-xs font-bold text-white disabled:opacity-60">
+        {saving ? 'بنحفظ…' : 'احفظ مسارك'}
+      </button> : <p className="text-[11px] text-slate-600">تقدر تستعرض الأسئلة هنا. الحفظ متاح من حساب الطالب.</p>}
+      {feedback && <p role={feedback.ok ? 'status' : 'alert'} className={feedback.ok ? 'text-xs text-emerald-700' : 'text-xs text-rose-700'}>{feedback.text}</p>}
+      {system === 'baccalaureate' && stageId !== 'sec-2' && <p className="text-[11px] text-slate-600">مفيش بنوك للبكالوريا في المرحلة دي حاليًا.</p>}
+    </form>
+    <StudentQuestionsList stageId={stageId} system={system} secondLanguage={showLanguage ? path.secondLanguage : null}
+      bacTrack={system === 'baccalaureate' ? path.bacTrack : null} religiousEducation={path.religiousEducation} />
+  </div>;
+}
 
 function Setup() {
-  const router = useRouter();
+  const { status, session } = useSession();
+  const { student, loaded, error } = useCurrentStudent();
   const params = useSearchParams();
-  const toast = useToast();
-  const { session } = useSession();
-  const studentId = session?.studentId || session?.uid || null;
-
-  const studentQuery = useQuery<Student | null>({
-    queryKey: ['student', studentId],
-    queryFn: () => getStudentById(studentId as string),
-    enabled: !!studentId,
-    staleTime: 30_000
-  });
-  const [saving, setSaving] = useState<'idle' | 'saving' | 'saved' | 'error'>('idle');
-  const stageId = params.get('stage') || 'sec-3';
-  const systems = availableSystemsFor(stageId);
-  const askedSystem = params.get('system') as EducationSystemKey | null;
-  const system: EducationSystemKey = askedSystem && systems.includes(askedSystem) ? askedSystem : 'general';
-  const bacTrack = (params.get('track') as BacTrackKey | null) || 'medicine-life';
-  const bacSpecialization = params.get('spec') || 'math';
-  // اللغة التانية: للبكالوريا مسار آداب بس. باقي المسارات مالهاش لغة تانية.
-  const secondLanguageAllowed = system !== 'baccalaureate' || bacTrack === 'literature';
-  const secondLanguage = secondLanguageAllowed ? params.get('lang') || 'english' : null;
-  // التربية الدينية: اختيار الطالب المحفوظ، أو اللي في الرابط، أو من غير اختيار
-  const savedReligion = studentQuery.data?.academicPath?.religiousEducation ?? null;
-  const religiousEducation = (params.get('religion') as ReligiousEducationKey | null) || savedReligion;
-
-  const update = (next: Record<string, string>) => {
-    const search = new URLSearchParams(params.toString());
-    Object.entries(next).forEach(([key, value]) => search.set(key, value));
-    router.replace('/path-setup?' + search.toString());
-  };
-
-  /** الحفظ الفعلي: academicPath على مستند الطالب في قاعدة البيانات. */
-  const save = async (patch: Record<string, string | undefined>) => {
-    const student = studentQuery.data;
-    if (!student) return;
-    setSaving('saving');
-    const current = student.academicPath || ({} as NonNullable<Student['academicPath']>);
-    const result = await upsertStudent({
-      ...student,
-      academicPath: {
-        ...current,
-        languageTrack: current.languageTrack || 'arabic',
-        system: (patch.system as 'general' | 'azhar' | 'baccalaureate') || current.system || 'general',
-        secondLanguage: patch.lang || current.secondLanguage,
-        generalStream: (patch.stream as NonNullable<Student['academicPath']>['generalStream']) || current.generalStream,
-        bacTrack: (patch.track as BacTrackKey | undefined) || current.bacTrack,
-        bacSpecialization: patch.spec || current.bacSpecialization,
-        religiousEducation: (patch.religion as ReligiousEducationKey | undefined) || current.religiousEducation
-      }
-    });
-    if (result.ok) {
-      setSaving('saved');
-      toast('المسار اتحفظ على حسابك.');
-      void studentQuery.refetch();
-    } else {
-      setSaving('error');
-      toast('ماقدرتش أحفظ المسار: ' + result.error);
-    }
-  };
-
-  return (
-    <div className="space-y-4">
-      <div className="rounded-2xl border border-line bg-surface-raised p-3">
-        <h1 className="text-sm font-black text-slate-900 mb-2">مسارك الدراسي</h1>
-        <div className="grid gap-2 sm:grid-cols-3">
-          <label className="text-[11px] font-bold text-slate-600">
-            المرحلة
-            <select
-              value={stageId}
-              onChange={event => update({ stage: event.target.value, system: 'general' })}
-              className="mt-1 w-full rounded-xl border border-line bg-white px-2 py-2 text-xs font-bold text-slate-800"
-            >
-              {STAGES.map(stage => (
-                <option key={stage.id} value={stage.id}>{stage.label}</option>
-              ))}
-            </select>
-          </label>
-
-          <label className="text-[11px] font-bold text-slate-600">
-            النظام
-            <select
-              value={system}
-              onChange={event => {
-                update({ system: event.target.value });
-                void save({ system: event.target.value });
-              }}
-              className="mt-1 w-full rounded-xl border border-line bg-white px-2 py-2 text-xs font-bold text-slate-800"
-            >
-              {systems.map(key => (
-                <option key={key} value={key}>{SYSTEM_AR[key]}</option>
-              ))}
-            </select>
-          </label>
-
-          {system === 'general' && (stageId === 'sec-2' || stageId === 'sec-3') && (
-            <label className="text-[11px] font-bold text-slate-600">
-              الشعبة
-              <select
-                value={params.get('stream') || studentQuery.data?.academicPath?.generalStream || 'science'}
-                onChange={event => {
-                  update({ stream: event.target.value });
-                  void save({ stream: event.target.value });
-                }}
-                className="mt-1 w-full rounded-xl border border-line bg-white px-2 py-2 text-xs font-bold text-slate-800"
-              >
-                {STREAMS.map(stream => (
-                  <option key={stream.id} value={stream.id}>{stream.label}</option>
-                ))}
-              </select>
-            </label>
-          )}
-
-          {system === 'baccalaureate' && (
-            <label className="text-[11px] font-bold text-slate-600">
-              مسار البكالوريا
-              <select
-                value={bacTrack}
-                onChange={event => {
-                  update({ track: event.target.value });
-                  void save({ track: event.target.value });
-                }}
-                className="mt-1 w-full rounded-xl border border-line bg-white px-2 py-2 text-xs font-bold text-slate-800"
-              >
-                {BAC_TRACKS.map(track => (
-                  <option key={track.id} value={track.id}>{track.label}</option>
-                ))}
-              </select>
-            </label>
-          )}
-
-          {system === 'baccalaureate' && stageId !== 'sec-3' && (
-            <label className="text-[11px] font-bold text-slate-600">
-              مادة التخصص
-              <select
-                value={bacSpecialization}
-                onChange={event => {
-                  update({ spec: event.target.value });
-                  void save({ spec: event.target.value });
-                }}
-                className="mt-1 w-full rounded-xl border border-line bg-white px-2 py-2 text-xs font-bold text-slate-800"
-              >
-                {BAC_SPECIALIZATIONS.map(spec => (
-                  <option key={spec.id} value={spec.id}>{spec.label}</option>
-                ))}
-              </select>
-            </label>
-          )}
-
-          <label className="text-[11px] font-bold text-slate-600">
-            التربية الدينية
-            <select
-              value={religiousEducation || ''}
-              onChange={event => {
-                update({ religion: event.target.value });
-                void save({ religion: event.target.value });
-              }}
-              className="mt-1 w-full rounded-xl border border-line bg-white px-2 py-2 text-xs font-bold text-slate-800"
-            >
-              <option value="">مش محدد</option>
-              {RELIGIOUS_EDUCATION_OPTIONS.map(option => (
-                <option key={option.v} value={option.v}>{option.ar}</option>
-              ))}
-            </select>
-          </label>
-
-          {secondLanguageAllowed && (
-            <label className="text-[11px] font-bold text-slate-600">
-              اللغة التانية
-              <select
-                value={secondLanguage || 'english'}
-                onChange={event => {
-                  update({ lang: event.target.value });
-                  void save({ lang: event.target.value });
-                }}
-                className="mt-1 w-full rounded-xl border border-line bg-white px-2 py-2 text-xs font-bold text-slate-800"
-              >
-                {LANGS.map(lang => (
-                  <option key={lang.id} value={lang.id}>{lang.label}</option>
-                ))}
-              </select>
-            </label>
-          )}
-        </div>
-        <p className="mt-2 text-[11px] text-slate-500">
-          «بكالوريا» بتظهر في تانية ثانوي بس، لأنها مالهاش بنوك في المراحل التانية.
-          {system === 'baccalaureate' && bacTrack !== 'literature' && ' مسار البكالوريا ده مالوش لغة تانية.'}
-          {!studentId && ' الاختيار هنا مش بيتحفظ — مفيش جلسة طالب.'}
-          {saving === 'saving' && ' بنحفظ…'}
-          {saving === 'saved' && ' اتحفظ على حسابك.'}
-          {saving === 'error' && ' الحفظ فشل.'}
-        </p>
-      </div>
-
-      <StudentQuestionsList
-        stageId={stageId}
-        system={system}
-        secondLanguage={secondLanguage}
-        bacTrack={system === 'baccalaureate' ? bacTrack : null}
-        religiousEducation={religiousEducation}
-      />
-    </div>
-  );
+  if (status === 'loading' || (session && !loaded && !error)) {
+    return <p role="status" className="px-1 text-xs text-slate-500">بنجهّز المسار…</p>;
+  }
+  if (session && error) return <p role="alert" className="px-1 text-xs text-rose-700">ملفك ما اتحمّلش. حدّث الصفحة وحاول تاني.</p>;
+  const preview = previewPath(params);
+  const stage = student ? findAcademicStage(student.curriculumStageId) || findAcademicStage(student.academicYearAr) || findAcademicStage(student.academicYear) : undefined;
+  const stageId = stage?.id || preview.stageId;
+  const path = student ? cleanNextPath(stageId, student.academicPath || {}) : preview.draft;
+  const canSave = !!session && !!student && (student.ownerUid === session.uid || student.id === session.uid);
+  return <Editor key={session?.uid || params.toString()} initialStage={stageId} initialPath={path} canSave={canSave} student={student} uid={session?.uid} />;
 }
 
 export default function PathSetupPage() {
-  return (
-    <Suspense fallback={<p className="text-xs text-slate-500 px-1">بنجهّز المسار…</p>}>
-      <Setup />
-    </Suspense>
-  );
+  return <Suspense fallback={<p className="px-1 text-xs text-slate-500">بنجهّز المسار…</p>}><Setup /></Suspense>;
 }
