@@ -1,9 +1,11 @@
 'use client';
 
-import { useEffect, useRef, type FormEvent } from 'react';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { useRouter } from 'next/navigation';
+import { AdminInviteAccept } from '../../src/components/auth/AdminInviteAccept';
+import { ADMIN_INVITE_PARAM, getInviteTokenFromUrl } from '../../src/lib/invites';
 import { LoginPage } from '../../src/components/auth/LoginPage';
-import { studentSignIn, adminSignIn, getCurrentAuthUser, isAdminRole } from '../../src/lib/authService';
+import { studentSignIn, adminSignIn, adminSignOut, getCurrentAuthUser, isAdminRole } from '../../src/lib/authService';
 import { signInResult } from './_lib/sign-in-result';
 import { useToast } from './_lib/toast';
 import { registerPending, registerStudent } from './_lib/register';
@@ -14,6 +16,17 @@ export default function Page() {
   const toast = useToast();
   const { status, session } = useSession();
   const checkedInitialSession = useRef(false);
+  const [invite, setInvite] = useState<{ token: string | null; requireSignOut: boolean } | null>(null);
+  const [signingOut, setSigningOut] = useState(false);
+
+  useEffect(() => {
+    if (status !== 'ready') return;
+    const params = new URLSearchParams(window.location.search);
+    if (!params.has(ADMIN_INVITE_PARAM)) return;
+    // Keep the first account check for this visit. The invite form signs in
+    // during acceptance, and must stay mounted until the write completes.
+    setInvite(current => current ?? { token: getInviteTokenFromUrl(), requireSignOut: !!getCurrentAuthUser() });
+  }, [status]);
 
   useEffect(() => {
     if (status !== 'ready' || checkedInitialSession.current) return;
@@ -21,7 +34,7 @@ export default function Page() {
     if (!session || getCurrentAuthUser()?.uid !== session.uid) return;
 
     const params = new URLSearchParams(window.location.search);
-    if (params.has('step') || params.has('adminInvite')) return;
+    if (params.has('step') || params.has(ADMIN_INVITE_PARAM)) return;
     const portal = isAdminRole(session.role) ? 'admin' : 'student';
     if (params.get('admin') === '1' && portal !== 'admin') return;
     const result = signInResult(portal, { ok: true, session });
@@ -41,6 +54,31 @@ export default function Page() {
     } else if (field.id === 'auth-password' && field.validity.valueMissing) {
       toast('اكتب كلمة المرور.');
     }
+  }
+
+  if (invite) {
+    if (!invite.token || invite.requireSignOut) {
+      return (
+        <section className="mx-auto mt-8 max-w-md rounded-2xl border border-line bg-surface-raised p-5 space-y-3">
+          <h1 className="text-sm font-bold">دعوة الإدارة العليا</h1>
+          <p className="text-xs text-slate-600" role="status">
+            {invite.token ? 'أنت داخل بحساب. سجّل خروجك قبل ما تفتح الدعوة بالإيميل المرسل إليه.' : 'رابط الدعوة مش صحيح. اطلب رابط جديد من الإدارة.'}
+          </p>
+          {invite.token && (
+            <button type="button" disabled={signingOut} className="min-h-[44px] rounded-xl bg-brand-blue px-4 py-2 text-xs font-bold text-white disabled:opacity-60" onClick={async () => {
+              setSigningOut(true);
+              await adminSignOut();
+              setSigningOut(false);
+              if (getCurrentAuthUser()) { toast('ما قدرناش نسجّل خروجك. جرّب تاني.'); return; }
+              setInvite(current => current && { ...current, requireSignOut: false });
+            }}>
+              تسجيل الخروج وفتح الدعوة
+            </button>
+          )}
+        </section>
+      );
+    }
+    return <AdminInviteAccept token={invite.token} isArabic onAccepted={() => window.location.replace('/?admin=1')} />;
   }
 
   return (
