@@ -5,8 +5,13 @@
  * كل رابط في الناف بيظهر لدور معيّن، والحراسة نفسها في `(admin)/layout.tsx`
  * — الرابط المخفي مش الحماية.
  */
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
+import { LogOut } from 'lucide-react';
+import { adminSignOut, getCurrentAuthUser } from '../../src/lib/authService';
+import { Button } from '../../src/components/ui/button';
+import { useToast } from './_lib/toast';
 import { Logo } from '../../src/components/brand/Logo';
 import { TabList, tabClass } from '../../src/components/ui/tabs';
 import { useSession, type Role } from './session';
@@ -33,7 +38,29 @@ const BARE = ['/', '/register', '/activation_page'];
 
 export function Shell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
-  const { role } = useSession();
+  const router = useRouter();
+  const toast = useToast();
+  const { role, session } = useSession();
+  const [signingOut, setSigningOut] = useState(false);
+
+  useEffect(() => {
+    document.querySelector('[data-ssp-shell-tabs] [aria-current=page]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  }, [pathname, role]);
+
+  async function signOut() {
+    if (signingOut) return;
+    setSigningOut(true);
+    try {
+      await adminSignOut();
+      if (getCurrentAuthUser()) {
+        toast('ما قدرناش نسجّل خروجك. جرّب تاني.');
+        return;
+      }
+      router.replace('/?admin=1');
+    } finally {
+      setSigningOut(false);
+    }
+  }
   const items = NAV.filter(item => item.allow.includes(role));
 
   if (BARE.includes(pathname)) return <main className="min-h-screen">{children}</main>;
@@ -41,9 +68,9 @@ export function Shell({ children }: { children: React.ReactNode }) {
   return (
     <div className="min-h-screen bg-white">
       <header className="border-b border-line bg-surface-raised">
-        <div className="max-w-5xl mx-auto flex items-center gap-3 px-4 py-2.5">
-          <Logo />
-          <TabList label="أقسام التطبيق" className="ms-auto">
+        <div className="max-w-5xl mx-auto grid grid-cols-[1fr_auto] items-center gap-x-3 gap-y-2 px-4 py-2.5 md:grid-cols-[auto_minmax(0,1fr)_auto]">
+          <Logo isArabic size="sm" />
+          <TabList data-ssp-shell-tabs label="أقسام التطبيق" className="col-span-2 row-start-2 min-w-0 md:col-span-1 md:col-start-2 md:row-start-1">
             {items.map(item => {
               const active = pathname === item.href || pathname.startsWith(item.href + '/');
               return (
@@ -61,6 +88,19 @@ export function Shell({ children }: { children: React.ReactNode }) {
               );
             })}
           </TabList>
+          {session && (role === 'admin' || role === 'superadmin') && (
+            <Button
+              variant="secondary"
+              size="icon"
+              className="col-start-2 row-start-1 justify-self-end md:col-start-3"
+              aria-label="تسجيل الخروج"
+              title="تسجيل الخروج"
+              disabled={signingOut}
+              onClick={signOut}
+            >
+              <LogOut aria-hidden="true" className="h-4 w-4" />
+            </Button>
+          )}
         </div>
       </header>
       <main className="max-w-5xl mx-auto p-4">{children}</main>

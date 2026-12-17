@@ -1,16 +1,32 @@
 'use client';
 
-import type { FormEvent } from 'react';
+import { useEffect, useRef, type FormEvent } from 'react';
 import { useRouter } from 'next/navigation';
 import { LoginPage } from '../../src/components/auth/LoginPage';
-import { studentSignIn, adminSignIn } from '../../src/lib/authService';
+import { studentSignIn, adminSignIn, getCurrentAuthUser, isAdminRole } from '../../src/lib/authService';
 import { signInResult } from './_lib/sign-in-result';
 import { useToast } from './_lib/toast';
 import { registerPending, registerStudent } from './_lib/register';
+import { useSession } from './session';
 
 export default function Page() {
   const router = useRouter();
   const toast = useToast();
+  const { status, session } = useSession();
+  const checkedInitialSession = useRef(false);
+
+  useEffect(() => {
+    if (status !== 'ready' || checkedInitialSession.current) return;
+    checkedInitialSession.current = true;
+    if (!session || getCurrentAuthUser()?.uid !== session.uid) return;
+
+    const params = new URLSearchParams(window.location.search);
+    if (params.has('step') || params.has('adminInvite')) return;
+    const portal = isAdminRole(session.role) ? 'admin' : 'student';
+    if (params.get('admin') === '1' && portal !== 'admin') return;
+    const result = signInResult(portal, { ok: true, session });
+    if (result.success) router.replace(result.href);
+  }, [router, session, status]);
 
   function showValidationError(event: FormEvent<HTMLDivElement>) {
     const field = event.target;
