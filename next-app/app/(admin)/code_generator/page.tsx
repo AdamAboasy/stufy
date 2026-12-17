@@ -10,7 +10,7 @@ import type { GeneratedActivationCode } from '../../../../src/types';
 
 export default function CodeGeneratorPage() {
   const toast = useToast();
-  const { session } = useSession();
+  const { session, role } = useSession();
   const { codes, loaded, error } = useActivationCodes();
   const { students } = useStudents();
 
@@ -31,10 +31,11 @@ export default function CodeGeneratorPage() {
         adminName={actor.name}
         codes={codes}
         students={students}
-        onGenerateCode={async (code: GeneratedActivationCode) => {
+        onSaveGeneratedCode={role === 'superadmin' ? async (code: GeneratedActivationCode) => {
           const result = await generateCode(code, actor);
-          toast(result.ok ? `الكود ${code.code} اتعمل واتسجل في سجل التدقيق.` : `مااتعملش: ${result.error}`);
-        }}
+          if (!result.ok) toast('ما قدرناش نحفظ الكود. جرّب تاني.');
+          return result.ok;
+        } : undefined}
         onRevokeCode={async (codeId: string) => {
           const target = codes.find(entry => entry.id === codeId);
           const result = await revokeCode(target?.code || codeId, actor, target?.assignedStudentName);

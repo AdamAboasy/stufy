@@ -47,14 +47,14 @@ export default function StudentsPage() {
           const result = await deleteStudent(student, actor);
           toast(result.ok ? 'الطالب اتحذف من قاعدة البيانات.' : `ماقدرتش أحذف: ${result.error}`);
         }}
-        onToggleAdmin={async (student: Student) => {
+        onToggleAdmin={role === 'superadmin' ? async (student: Student) => {
           const result = await toggleStudentAdmin(student, actor);
           if (!result.ok) {
             toast(`ماقدرتش أغيّر الصلاحية: ${result.error}`);
             return;
           }
           toast(result.promoting ? 'الطالب بقى أدمن.' : 'صلاحية الأدمن اتشالت.');
-        }}
+        } : undefined}
       />
 
       {editing && (

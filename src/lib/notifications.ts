@@ -20,7 +20,9 @@ const isInstalled = (): boolean =>
   (window.matchMedia?.('(display-mode: standalone)').matches ||
     (navigator as Navigator & { standalone?: boolean }).standalone === true);
 
-export const vapidKey = (): string => (import.meta.env.VITE_FIREBASE_VAPID_KEY as string) || '';
+export const vapidKey = (): string =>
+  (import.meta.env?.VITE_FIREBASE_VAPID_KEY as string | undefined) ||
+  (typeof process !== 'undefined' ? process.env.NEXT_PUBLIC_FIREBASE_VAPID_KEY : '') || '';
 
 /** حالة الدعم الحقيقية دلوقتي — بترجع سبب واضح، مش بوليَن */
 export const reminderSupport = (): ReminderSupport => {
