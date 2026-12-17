@@ -9,9 +9,10 @@
  */
 import { findAcademicStage } from '../../../src/data/academicStages';
 import { pathLabelForReport } from '../../../src/data/academicPath';
-import { describeDataError, getActivationCode, redeemCodeAndCreateStudent } from '../../../src/lib/activationService';
+import { describeDataError, getActivationCode, redeemCodeAndCreateStudent, renewStudentWithCode } from '../../../src/lib/activationService';
 import { adminSignOut, deleteCurrentAuthUser, getCurrentIdToken, linkStudentAccount, studentEnsureAccount } from '../../../src/lib/authService';
 import { pushAuditLog } from '../../../src/lib/auditService';
+import { track } from '../../../src/lib/analytics';
 import { initialsAvatar } from '../../../src/lib/avatar';
 import { currentDeviceInfo } from '../../../src/lib/device';
 import { generateStudentCode } from '../../../src/lib/ids';
@@ -228,7 +229,7 @@ export const registerStudent = async (data: RegisterInput): Promise<RegisterResu
  * تسجيل بالمعالج (٤ خطوات) — منقول من `handleRegisterPending`.
  *
  * بيعمل حساب Auth + ملف طالب بتجربة ٣ أيام على الباقة المختارة. مفيش كود
- * تفعيل هنا: الكود بيتدخل بعدها في `/activation_page` وبيستهلكه `registerStudent`.
+ * تفعيل هنا: الطالب يقدر يجدد بعدين من `/activation_page`.
  */
 export const registerPending = async (p: RegistrationPayload): Promise<RegisterResult> => {
   const cap = await verifyCaptcha('register');
@@ -289,6 +290,8 @@ export const registerPending = async (p: RegistrationPayload): Promise<RegisterR
     return { success: false, error: message };
   }
 
+  void track('account_created', { plan: p.plan, months: p.months, stage: p.stage });
+  void track('trial_started', { plan: p.plan });
   const linked = await linkStudentAccount(uid, p.email, uid);
   if (!linked.ok) {
     void pushAuditLog({
@@ -328,4 +331,16 @@ export const registerPending = async (p: RegistrationPayload): Promise<RegisterR
   })();
 
   return { success: true };
+};
+
+export const renewExistingStudent = async (code: string, student: Student): Promise<RegisterResult> => {
+  const result = await renewStudentWithCode({ code: code.trim().toUpperCase(), student });
+  if (result.ok) return { success: true };
+
+  switch (result.error) {
+    case 'code-redeemed': return { success: false, error: 'الكود مستخدم بالفعل.' };
+    case 'code-revoked': return { success: false, error: 'الكود ملغي.' };
+    case 'code-missing': return { success: false, error: 'الكود غير موجود.' };
+    default: return { success: false, error: describeDataError(result.error || 'unknown', true) };
+  }
 };
