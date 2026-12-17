@@ -6,5 +6,8 @@ export default {
   devIndicators: false,
   // سيرفر التطوير بيتفتح على localhost أو 127.0.0.1 حسب الحالة
   allowedDevOrigins: ['localhost', '127.0.0.1'],
-  reactStrictMode: true
+  reactStrictMode: true,
+  async headers() {
+    return [{ source: '/sw.js', headers: [{ key: 'Cache-Control', value: 'no-cache, no-store, must-revalidate' }] }];
+  }
 };
