@@ -219,7 +219,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
             <option value="Free">Free Trial</option>
             <option value="Basic">Basic</option>
             <option value="Pro">Pro</option>
-            <option value="Elite VIP">Elite VIP (8 مواد)</option>
+            <option value="Elite VIP">VIP (8 مواد)</option>
             <option value="Elite">Elite (كل المواد)</option>
           </select>
         </div>
@@ -398,7 +398,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                   <option value="Free">Free Trial</option>
                   <option value="Basic">Basic Plan</option>
                   <option value="Pro">Pro Plan (موصى به)</option>
-                  <option value="Elite VIP">Elite VIP (8 مواد)</option>
+                  <option value="Elite VIP">VIP (8 مواد)</option>
                   <option value="Elite">Elite (كل المواد)</option>
                 </select>
               </div>

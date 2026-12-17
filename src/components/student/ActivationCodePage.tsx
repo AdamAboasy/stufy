@@ -295,7 +295,7 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
               <p className="text-xs text-slate-600 mt-1">{isArabic ? 'جميع المواد + تحليل PDF ذكي' : 'All Subjects + Smart PDF AI'}</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50/40 border border-blue-300/30 text-center ">
-              <span className="text-xs font-bold text-blue-700 uppercase tracking-wider">{isArabic ? 'باقة النخبة VIP' : 'Elite VIP'}</span>
+              <span className="text-xs font-bold text-blue-700 uppercase tracking-wider">{isArabic ? 'باقة VIP' : 'VIP'}</span>
               <div className="text-lg font-bold text-slate-900 mt-1">1800 EGP / {isArabic ? 'سنوياً' : 'yr'}</div>
               <p className="text-xs text-slate-600 mt-1">{isArabic ? 'معسكر المراجعة الشامل + دعم مباشر' : 'Full Exam Blitz + Mentorship'}</p>
             </div>

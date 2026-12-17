@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef, lazy, Suspense } from 'react';
+import { pathLabelForReport } from './data/academicPath';
 import { Student, AuditLog, ViewTab, UserRole, GeneratedActivationCode, SubscriptionPlan, Gender, GeneratedPlan, StudyProfile, AcademicPath } from './types';
 import { findAcademicStage } from './data/academicStages';
 import { Logo } from './components/brand/Logo';
@@ -819,7 +820,7 @@ export const App: React.FC = () => {
           body: JSON.stringify({
             nameAr: p.nameAr, nameEn: p.nameEn, gender: p.gender, phone: p.phone, email: p.email,
             stageLabel: stageInfo?.labelAr || p.stage,
-            pathLabel: Object.entries(p.academicPath).map(([k, v]) => `${k}=${v}`).join(' | '),
+            pathLabel: pathLabelForReport(p.academicPath),
             hours: p.hours, plan: p.plan, months: p.months, price: p.price
           })
         });

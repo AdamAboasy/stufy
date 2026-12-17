@@ -15,7 +15,13 @@ import { useSession } from '../session';
 import { useToast } from '../_lib/toast';
 import type { Student } from '../../../src/types';
 import { StudentQuestionsList } from '../_lib/student-questions-list';
-import { availableSystemsFor, type BacTrackKey, type EducationSystemKey } from '../_lib/path-filter';
+import {
+  availableSystemsFor,
+  RELIGIOUS_EDUCATION_OPTIONS,
+  type BacTrackKey,
+  type EducationSystemKey,
+  type ReligiousEducationKey
+} from '../_lib/path-filter';
 
 const STAGES: { id: string; label: string }[] = [
   { id: 'prep-1', label: 'أولى إعدادي' },
@@ -88,6 +94,9 @@ function Setup() {
   // اللغة التانية: للبكالوريا مسار آداب بس. باقي المسارات مالهاش لغة تانية.
   const secondLanguageAllowed = system !== 'baccalaureate' || bacTrack === 'literature';
   const secondLanguage = secondLanguageAllowed ? params.get('lang') || 'english' : null;
+  // التربية الدينية: اختيار الطالب المحفوظ، أو اللي في الرابط، أو من غير اختيار
+  const savedReligion = studentQuery.data?.academicPath?.religiousEducation ?? null;
+  const religiousEducation = (params.get('religion') as ReligiousEducationKey | null) || savedReligion;
 
   const update = (next: Record<string, string>) => {
     const search = new URLSearchParams(params.toString());
@@ -110,7 +119,8 @@ function Setup() {
         secondLanguage: patch.lang || current.secondLanguage,
         generalStream: (patch.stream as NonNullable<Student['academicPath']>['generalStream']) || current.generalStream,
         bacTrack: (patch.track as BacTrackKey | undefined) || current.bacTrack,
-        bacSpecialization: patch.spec || current.bacSpecialization
+        bacSpecialization: patch.spec || current.bacSpecialization,
+        religiousEducation: (patch.religion as ReligiousEducationKey | undefined) || current.religiousEducation
       }
     });
     if (result.ok) {
@@ -211,6 +221,23 @@ function Setup() {
             </label>
           )}
 
+          <label className="text-[11px] font-bold text-slate-600">
+            التربية الدينية
+            <select
+              value={religiousEducation || ''}
+              onChange={event => {
+                update({ religion: event.target.value });
+                void save({ religion: event.target.value });
+              }}
+              className="mt-1 w-full rounded-xl border border-line bg-white px-2 py-2 text-xs font-bold text-slate-800"
+            >
+              <option value="">مش محدد</option>
+              {RELIGIOUS_EDUCATION_OPTIONS.map(option => (
+                <option key={option.v} value={option.v}>{option.ar}</option>
+              ))}
+            </select>
+          </label>
+
           {secondLanguageAllowed && (
             <label className="text-[11px] font-bold text-slate-600">
               اللغة التانية
@@ -239,7 +266,13 @@ function Setup() {
         </p>
       </div>
 
-      <StudentQuestionsList stageId={stageId} system={system} secondLanguage={secondLanguage} bacTrack={system === 'baccalaureate' ? bacTrack : null} />
+      <StudentQuestionsList
+        stageId={stageId}
+        system={system}
+        secondLanguage={secondLanguage}
+        bacTrack={system === 'baccalaureate' ? bacTrack : null}
+        religiousEducation={religiousEducation}
+      />
     </div>
   );
 }

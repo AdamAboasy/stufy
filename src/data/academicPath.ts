@@ -8,8 +8,16 @@
  *  3) تانية ثانوي عام: أدبي أو علمي — تالتة ثانوي عام: علم علوم / علم رياضة / أدبي
  *  4) بكالوريا: المسار (طب وعلوم حياة / هندسة وعلوم حاسب / أعمال / آداب) ثم مادة التخصص
  *  5) اللغة التانية — بتتسأل لكل الطلبة في آخر الأسئلة
+ *  6) التربية الدينية (إسلامية/مسيحية) — اختيارية، بتحدد بنك الدين اللي بيظهر
  */
-import type { AcademicPath, BacTrack, EducationSystem, GeneralStream, LanguageTrack } from '../types/index.ts';
+import type {
+  AcademicPath,
+  BacTrack,
+  EducationSystem,
+  GeneralStream,
+  LanguageTrack,
+  ReligiousEducation
+} from '../types/index.ts';
 
 export interface ChoiceOption {
   v: string;
@@ -89,6 +97,51 @@ export const isSecondaryTrackStage = (stageId?: string): boolean =>
 /** مراحل المدرسة (اللغة التانية بتتسأل فيها) — الجامعة لأ */
 export const asksSecondLanguage = (stageId?: string): boolean => !!stageId && stageId !== 'university';
 
+export const RELIGIOUS_EDUCATION: ChoiceOption[] = [
+  { v: 'islamic', ar: 'إسلامية', en: 'Islamic' },
+  { v: 'christian', ar: 'مسيحية', en: 'Christian' }
+];
+
+/**
+ * التربية الدينية بتتسأل في مراحل المدرسة بس (الجامعة مالهاش بنوك دين).
+ * **اختيارية مش إلزامية**: مش بنمنع التسجيل لو مااختارهاش.
+ */
+export const asksReligiousEducation = (stageId?: string): boolean => !!stageId && stageId !== 'university';
+
+/** مادة التربية الدينية اللي بتظهر لكل اختيار */
+export const RELIGIOUS_EDUCATION_SUBJECT: Record<ReligiousEducation, string> = {
+  islamic: 'religion-islamic',
+  christian: 'religion-christian'
+};
+
+/**
+ * فلترة بنوك/مواد التربية الدينية على اختيار الطالب: اللي اختار إسلامية بيشوف
+ * الإسلامية بس، واللي اختار مسيحية المسيحية بس. طالب مااختارش (حساب قديم أو
+ * لسه) بيفضل شايف الاتنين زي الأول لحد ما يختار.
+ */
+export const filterBanksByReligion = <T extends { bookKey: string }>(
+  banks: T[],
+  religiousEducation?: string | null
+): T[] => {
+  const other =
+    religiousEducation === 'islamic'
+      ? RELIGIOUS_EDUCATION_SUBJECT.christian
+      : religiousEducation === 'christian'
+        ? RELIGIOUS_EDUCATION_SUBJECT.islamic
+        : null;
+  return other ? banks.filter(bank => bank.bookKey.split('|')[2] !== other) : banks;
+};
+
+/**
+ * نص المسار للإشعارات والتقارير: التربية الدينية مش بتطلع برّه التطبيق
+ * (مش في إيميل الفريق ولا أي تصدير).
+ */
+export const pathLabelForReport = (path: Partial<AcademicPath>): string =>
+  Object.entries(path)
+    .filter(([key]) => key !== 'religiousEducation')
+    .map(([key, value]) => `${key}=${value}`)
+    .join(' | ');
+
 export const systemOptions = (stageId?: string): ChoiceOption[] =>
   isSecondaryTrackStage(stageId) ? [SYSTEM_GENERAL, SYSTEM_AZHAR, SYSTEM_BAC] : [SYSTEM_GENERAL, SYSTEM_AZHAR];
 
@@ -117,6 +170,9 @@ export const sanitizePath = (stageId: string | undefined, draft: PathDraft): Pat
   }
   if (next.system !== 'azhar' || !FIQH_MADHHABS.some(o => o.v === next.fiqhMadhhab)) delete next.fiqhMadhhab;
   if (!asksSecondLanguage(stageId)) delete next.secondLanguage;
+  if (!asksReligiousEducation(stageId) || !RELIGIOUS_EDUCATION.some(o => o.v === next.religiousEducation)) {
+    delete next.religiousEducation;
+  }
   return next;
 };
 
@@ -132,7 +188,14 @@ export const patchPath = (stageId: string | undefined, prev: PathDraft, patch: P
   return sanitizePath(stageId, next);
 };
 
-export type PathQuestion = 'languageTrack' | 'system' | 'fiqhMadhhab' | 'generalStream' | 'bacTrack' | 'bacSpecialization' | 'secondLanguage';
+export type PathQuestion =
+  | 'languageTrack'
+  | 'system'
+  | 'fiqhMadhhab'
+  | 'generalStream'
+  | 'bacTrack'
+  | 'bacSpecialization'
+  | 'secondLanguage';
 
 /** الأسئلة المطلوبة حالياً (بالترتيب) — اللي لسه ما اتجاوبش بيتحدد في validatePath */
 export const requiredQuestions = (stageId: string | undefined, path: PathDraft): PathQuestion[] => {
@@ -167,6 +230,7 @@ export const finalizePath = (stageId: string | undefined, path: PathDraft): Acad
   if (clean.bacSpecialization) out.bacSpecialization = clean.bacSpecialization;
   if (clean.secondLanguage) out.secondLanguage = clean.secondLanguage;
   if (clean.fiqhMadhhab) out.fiqhMadhhab = clean.fiqhMadhhab;
+  if (clean.religiousEducation) out.religiousEducation = clean.religiousEducation as ReligiousEducation;
   return out;
 };
 

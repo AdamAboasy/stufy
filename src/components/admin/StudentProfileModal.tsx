@@ -95,7 +95,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
       case 'Elite':
         return <span className="px-3 py-1 rounded-full text-xs font-black bg-amber-50/80 text-amber-700 border border-amber-300/40">💎 Elite</span>;
       case 'Elite VIP':
-        return <span className="px-3 py-1 rounded-full text-xs font-black bg-blue-50/80 text-blue-700 border border-blue-300/40 ">👑 Elite VIP</span>;
+        return <span className="px-3 py-1 rounded-full text-xs font-black bg-blue-50/80 text-blue-700 border border-blue-300/40 ">👑 VIP</span>;
       case 'Pro':
         return <span className="px-3 py-1 rounded-full text-xs font-black bg-blue-50/80 text-brand-blue-dark border border-brand-blue/40 ">⚡ Pro</span>;
       case 'Basic':

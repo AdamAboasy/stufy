@@ -8,7 +8,13 @@ import { useQuery } from '@tanstack/react-query';
 import { ListChecks } from 'lucide-react';
 import { loadManifest } from '../../../src/data/questions';
 import { lessonViews } from '../../../src/lib/questionIndex';
-import { filterBanksForPath, partsOf, type BacTrackKey, type EducationSystemKey } from './path-filter';
+import {
+  filterBanksForPath,
+  partsOf,
+  type BacTrackKey,
+  type EducationSystemKey,
+  type ReligiousEducationKey
+} from './path-filter';
 
 const SUBJECT_AR: Record<string, string> = {
   arabic: 'اللغة العربية', english: 'اللغة الإنجليزية', math: 'الرياضيات',
@@ -47,12 +53,14 @@ export function StudentQuestionsList({
   stageId,
   system,
   secondLanguage,
-  bacTrack
+  bacTrack,
+  religiousEducation
 }: {
   stageId: string;
   system: EducationSystemKey;
   secondLanguage?: string | null;
   bacTrack?: BacTrackKey | null;
+  religiousEducation?: ReligiousEducationKey | null;
 }) {
   const manifestQuery = useQuery({
     queryKey: ['question-manifest'],
@@ -67,7 +75,7 @@ export function StudentQuestionsList({
     return <p className="text-xs text-slate-500 px-1">بنجهّز الأسئلة…</p>;
   }
 
-  const banks = filterBanksForPath(manifestQuery.data.banks, { stageId, system, secondLanguage, bacTrack });
+  const banks = filterBanksForPath(manifestQuery.data.banks, { stageId, system, secondLanguage, bacTrack, religiousEducation });
   const bySubject = new Map<string, { lessons: number; questions: number }>();
   for (const bank of banks) {
     const { subject } = partsOf(bank.bookKey);

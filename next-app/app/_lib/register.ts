@@ -8,6 +8,7 @@
  * (الطالب + استهلاك الكود) ← ربط staff ← سجل تدقيق.
  */
 import { findAcademicStage } from '../../../src/data/academicStages';
+import { pathLabelForReport } from '../../../src/data/academicPath';
 import { describeDataError, getActivationCode, redeemCodeAndCreateStudent } from '../../../src/lib/activationService';
 import { adminSignOut, deleteCurrentAuthUser, getCurrentIdToken, linkStudentAccount, studentEnsureAccount } from '../../../src/lib/authService';
 import { pushAuditLog } from '../../../src/lib/auditService';
@@ -314,7 +315,7 @@ export const registerPending = async (p: RegistrationPayload): Promise<RegisterR
           phone: p.phone,
           email: p.email,
           stageLabel: stageInfo?.labelAr || p.stage,
-          pathLabel: Object.entries(p.academicPath).map(([key, value]) => `${key}=${value}`).join(' | '),
+          pathLabel: pathLabelForReport(p.academicPath),
           hours: p.hours,
           plan: p.plan,
           months: p.months,

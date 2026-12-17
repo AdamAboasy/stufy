@@ -4,7 +4,8 @@ import { useQuery } from '@tanstack/react-query';
 import { loadBank, loadManifest } from '../../data/questions';
 import { BANK_STALE_MS, MANIFEST_STALE_MS } from '../../lib/queryClient';
 import { lessonForPagesIn, lessonsWithQuestions, metasForStage, visibleCounts, type BankMeta, type HiddenByLesson, type LessonView, type Manifest } from '../../lib/questionIndex';
-import type { StudySession } from '../../types';
+import { filterBanksByReligion, RELIGIOUS_EDUCATION_SUBJECT } from '../../data/academicPath';
+import type { ReligiousEducation, StudySession } from '../../types';
 import { dirProps } from '../../lib/bidi';
 import { useModalEscape } from '../../lib/useModalEscape';
 import { LessonQuiz } from './LessonQuiz';
@@ -20,6 +21,10 @@ interface Props {
   openSession?: StudySession | null;
   /** بعد ما نفتح الامتحان مرة، بنبلّغ الأب عشان ما يتفتحش تاني لوحده */
   onSessionOpened?: () => void;
+  /** مادة التربية الدينية اللي الطالب اختارها — بنوك الدين بتتفلتر عليها */
+  religiousEducation?: ReligiousEducation | null;
+  /** الحفظ لما الطالب يختار التربية الدينية أول مرة (من غير ما يروح للإعدادات) */
+  onChooseReligiousEducation?: (choice: ReligiousEducation) => void;
 }
 
 /**
@@ -38,7 +43,9 @@ export const StudentQuestions: React.FC<Props> = ({
   hiddenByLesson,
   todaySessions = [],
   openSession = null,
-  onSessionOpened
+  onSessionOpened,
+  religiousEducation = null,
+  onChooseReligiousEducation
 }) => {
   // فهرس البنوك: استعلام واحد بيتشارك، وملف ثابت فمش محتاج يتجاب تاني كل مرة
   const manifestQuery = useQuery({
@@ -48,11 +55,28 @@ export const StudentQuestions: React.FC<Props> = ({
   });
   const manifest: Manifest | null = manifestQuery.data ?? null;
 
-  const metas = useMemo(() => (manifest ? metasForStage(manifest, stageId) : []), [manifest, stageId]);
+  const metas = useMemo(
+    () => (manifest ? filterBanksByReligion(metasForStage(manifest, stageId), religiousEducation) : []),
+    [manifest, stageId, religiousEducation]
+  );
   const [open, setOpen] = useState<{ meta: BankMeta; lesson: LessonView } | null>(null);
   const openKey = open?.meta.bookKey ?? null;
   const close = React.useCallback(() => setOpen(null), []);
   useModalEscape(open !== null, close);
+
+  // التربية الدينية: لو الطالب مااختارش، أول ما يفتح درس دين بنسأله يختار
+  // (من غير ما نستنتج حاجة من الاسم، ومن غير ما نخزّن افتراضي).
+  const [askReligion, setAskReligion] = useState<{ meta: BankMeta; lesson: LessonView } | null>(null);
+  const closeAsk = React.useCallback(() => setAskReligion(null), []);
+  useModalEscape(askReligion !== null, closeAsk);
+  const openLesson = (meta: BankMeta, lesson: LessonView) => {
+    const subject = meta.bookKey.split('|')[2] || '';
+    if (!religiousEducation && subject.startsWith('religion-') && onChooseReligiousEducation) {
+      setAskReligion({ meta, lesson });
+      return;
+    }
+    setOpen({ meta, lesson });
+  };
 
   // بنك الدرس: مفتاحه الـbookKey، والرجوع لدرس مقروء بيرجع من الكاش على طول
   const bankQuery = useQuery({
@@ -137,7 +161,7 @@ export const StudentQuestions: React.FC<Props> = ({
           {fromSessions.map(({ lesson, meta }) => (
             <button
               key={lesson.lessonId}
-              onClick={() => setOpen({ lesson, meta })}
+              onClick={() => openLesson(meta, lesson)}
               className="w-full min-h-[44px] flex items-center justify-between gap-2 rounded-xl border border-brand-blue/40 bg-brand-blue/10 px-3 py-2 text-start"
             >
               <span className="text-xs font-bold text-slate-800">{lesson.title}</span>
@@ -162,7 +186,7 @@ export const StudentQuestions: React.FC<Props> = ({
                 return (
                   <li key={lesson.lessonId}>
                     <button
-                      onClick={() => setOpen({ lesson, meta })}
+                      onClick={() => openLesson(meta, lesson)}
                       className="w-full min-h-[44px] flex items-center justify-between gap-2 px-3 py-2 text-start"
                     >
                       <span className="text-xs text-slate-700" {...dirProps(lesson.title)}>{lesson.title}</span>
@@ -193,6 +217,46 @@ export const StudentQuestions: React.FC<Props> = ({
           lessonTitle={open.lesson.title}
           onClose={close}
         />
+      )}
+
+      {askReligion && (
+        <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-900/40 p-3" role="dialog" aria-modal="true">
+          <div className="w-full max-w-lg rounded-2xl bg-surface-raised border border-line shadow-lg">
+            <div className="flex items-start justify-between gap-3 border-b border-line px-4 py-3">
+              <div>
+                <h2 className="text-sm font-black text-slate-900">{isArabic ? 'التربية الدينية' : 'Religious education'}</h2>
+                <p className="text-[11px] text-slate-500 mt-0.5">
+                  {isArabic ? 'بتدرس إيه؟ عشان يظهرلك بنك أسئلته بس.' : 'Which one do you study? Only its questions will show.'}
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={closeAsk}
+                aria-label={isArabic ? 'اقفل' : 'Close'}
+                className="min-h-[44px] min-w-[44px] inline-flex items-center justify-center rounded-xl text-slate-500"
+              >
+                <X className="w-4 h-4" aria-hidden="true" />
+              </button>
+            </div>
+            <div className="px-4 py-4 grid grid-cols-2 gap-2">
+              {(['islamic', 'christian'] as ReligiousEducation[]).map(choice => (
+                <button
+                  key={choice}
+                  type="button"
+                  onClick={() => {
+                    const tapped = askReligion;
+                    setAskReligion(null);
+                    onChooseReligiousEducation?.(choice);
+                    if (tapped.meta.bookKey.split('|')[2] === RELIGIOUS_EDUCATION_SUBJECT[choice]) setOpen(tapped);
+                  }}
+                  className="min-h-[44px] rounded-xl border border-slate-200 bg-slate-50 text-xs font-bold text-slate-700"
+                >
+                  {choice === 'islamic' ? (isArabic ? 'إسلامية' : 'Islamic') : isArabic ? 'مسيحية' : 'Christian'}
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
       )}
 
       {open && !bank && (

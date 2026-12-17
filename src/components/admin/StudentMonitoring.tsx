@@ -170,7 +170,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
       case 'Elite':
         return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-black bg-amber-50 text-amber-700 border border-amber-300/40">💎 Elite</span>;
       case 'Elite VIP':
-        return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-black bg-brand-blue text-white border border-transparent">👑 Elite VIP</span>;
+        return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-black bg-brand-blue text-white border border-transparent">👑 VIP</span>;
       case 'Pro':
         return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-black bg-blue-50 text-brand-blue-dark border border-brand-blue/40">⚡ Pro</span>;
       case 'Basic':
@@ -264,7 +264,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
               className="w-full px-3 py-2.5 rounded-2xl bg-slate-50 border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-xs"
             >
               <option value="ALL">{isArabic ? 'جميع الباقات (All Plans)' : 'All Subscription Plans'}</option>
-              <option value="Elite VIP">👑 Elite VIP</option>
+              <option value="Elite VIP">👑 VIP</option>
               <option value="Elite">💎 Elite</option>
               <option value="Pro">⚡ Pro</option>
               <option value="Basic">Basic</option>

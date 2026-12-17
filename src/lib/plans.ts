@@ -24,7 +24,7 @@ export const PLAN_CATALOG: PlanInfo[] = [
   { id: 'Free', nameAr: 'مجانية', nameEn: 'Free', maxSubjects: 2, taglineAr: 'جرّب التطبيق بمادتين', taglineEn: 'Try the app with two subjects' },
   { id: 'Basic', nameAr: 'Basic', nameEn: 'Basic', maxSubjects: 4, taglineAr: 'لحد ٤ مواد', taglineEn: 'Up to 4 subjects' },
   { id: 'Pro', nameAr: 'Pro', nameEn: 'Pro', maxSubjects: 6, taglineAr: 'لحد ٦ مواد', taglineEn: 'Up to 6 subjects' },
-  { id: 'Elite VIP', nameAr: 'Elite VIP', nameEn: 'Elite VIP', maxSubjects: 8, taglineAr: 'لحد ٨ مواد', taglineEn: 'Up to 8 subjects' },
+  { id: 'Elite VIP', nameAr: 'VIP', nameEn: 'VIP', maxSubjects: 8, taglineAr: 'لحد ٨ مواد', taglineEn: 'Up to 8 subjects' },
   { id: 'Elite', nameAr: 'Elite', nameEn: 'Elite', maxSubjects: Infinity, taglineAr: 'كل المواد من غير حد', taglineEn: 'Every subject, no limit' }
 ];
 
