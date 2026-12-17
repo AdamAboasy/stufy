@@ -10,8 +10,9 @@
  * عشان الشاشات تترندر في الساندبوكس اللي مش واصل لـFirebase. في build
  * الإنتاج المفتاح ده مش موجود: الدور من الجلسة الحقيقية وحده.
  */
-import { createContext, useContext, useEffect, useState } from 'react';
-import { watchSession, isAdminRole, type AppSession } from '../../src/lib/authService';
+import { createContext, useContext, useEffect, useRef, useState } from 'react';
+import { useQueryClient } from '@tanstack/react-query';
+import { watchSession, getCurrentAuthUser, isAdminRole, type AppSession } from '../../src/lib/authService';
 
 export type Role = 'guest' | 'student' | 'admin' | 'superadmin';
 
@@ -42,6 +43,8 @@ const SessionContext = createContext<SessionState>({
 });
 
 export function SessionProvider({ children }: { children: React.ReactNode }) {
+  const queryClient = useQueryClient();
+  const lastScope = useRef<string | null>(null);
   const [state, setState] = useState<SessionState>({
     status: 'loading',
     role: 'guest',
@@ -64,13 +67,19 @@ export function SessionProvider({ children }: { children: React.ReactNode }) {
     }
 
     return watchSession(session => {
+      if ((session?.uid ?? null) !== (getCurrentAuthUser()?.uid ?? null)) return;
+      const scope = session ? `${session.uid}:${session.role}` : null;
+      if (lastScope.current !== scope) {
+        queryClient.clear();
+        lastScope.current = scope;
+      }
       setState(prev => {
         if (session) return { status: 'ready', role: roleOf(session), session, preview: false };
         // مفيش جلسة حقيقية: لو بنعرض دور للمعاينة ما نلغيهوش
         return prev.preview ? prev : { status: 'ready', role: 'guest', session: null, preview: false };
       });
     });
-  }, []);
+  }, [queryClient]);
 
   return <SessionContext.Provider value={state}>{children}</SessionContext.Provider>;
 }
