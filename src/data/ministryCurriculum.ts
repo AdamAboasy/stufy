@@ -4,6 +4,7 @@
  * Pure module — unit-tested with node --test.
  */
 import type { AcademicPath } from '../types/index.ts';
+import { RELIGIOUS_EDUCATION_SUBJECT } from './academicPath.ts';
 import type { CurriculumChapter, CurriculumSubject } from './curriculum.ts';
 import { estimateLessons } from './curriculum.ts';
 import { MINISTRY_TERM1, type MinistryBookData } from './ministry/term1-2026-27.ts';
@@ -212,7 +213,10 @@ export const addExtraSubjects = (
   if (path.system === 'azhar') return subjects;
   const sys = path.system === 'baccalaureate' ? 'b' : 'g';
   const out = subjects.slice();
+  // التربية الدينية: الطالب بيشوف مادة اختياره بس (ولو مااختارش، الاتنين زي الأول)
+  const pickedReligion = path.religiousEducation ? RELIGIOUS_EDUCATION_SUBJECT[path.religiousEducation] : null;
   for (const x of EXTRA_SUBJECTS) {
+    if (pickedReligion && (x.id === 'religion-islamic' || x.id === 'religion-christian') && x.id !== pickedReligion) continue;
     if (out.some(s => s.id === x.id)) continue;
     const book =
       findMinistryBook(sys, stageId, x.id, path) ||

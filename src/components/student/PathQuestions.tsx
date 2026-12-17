@@ -5,8 +5,10 @@ import {
   BAC_TRACKS,
   FIQH_MADHHABS,
   LANG_TRACKS,
+  RELIGIOUS_EDUCATION,
   SECOND_LANGUAGES,
   STREAMS_BY_STAGE,
+  asksReligiousEducation,
   asksSecondLanguage,
   isSecondaryTrackStage,
   patchPath,
@@ -172,6 +174,23 @@ export const PathQuestions: React.FC<PathQuestionsProps> = ({
                 : 'Your specialization is the second language, this choice is that subject.'}
             </p>
           )}
+        </div>
+      )}
+
+      {asksReligiousEducation(stageId) && (
+        <div>
+          <Label>{isArabic ? 'التربية الدينية' : 'Religious education'}</Label>
+          <ChoiceGrid
+            options={RELIGIOUS_EDUCATION}
+            value={value.religiousEducation}
+            onChange={v => patch({ religiousEducation: v as PathDraft['religiousEducation'] })}
+            isArabic={isArabic}
+          />
+          <p className="mt-1.5 text-[10px] text-slate-500">
+            {isArabic
+              ? 'اختار المادة اللي بتدرسها عشان يظهرلك بنك أسئلتها بس.'
+              : 'Pick the subject you study, so only its question bank shows up.'}
+          </p>
         </div>
       )}
     </div>

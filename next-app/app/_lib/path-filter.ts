@@ -17,10 +17,18 @@
  * 1. المرحلة تفضل زي ما هي.
  * 2. بنك من نظام تاني → بيتشال.
  * 3. بنك بادئته مش معروفة → بيفضل ظاهر (ما نضيّعش محتوى).
- * 4. المسار اللغوي (عربي/لغات) **مش مفلتر هنا**: التطبيق مفيهوش حقل «اللغة
+ * 4. التربية الدينية: اللي اختار إسلامية بيشوف بنك الإسلامية بس، واللي اختار
+ *    مسيحية المسيحية بس (`filterBanksByReligion`). من غير اختيار → الاتنين.
+ * 5. المسار اللغوي (عربي/لغات) **مش مفلتر هنا**: التطبيق مفيهوش حقل «اللغة
  *    الأولى»، و`languageTrack` بيقول لغات/عربي بس. الفلترة عليه محتاجة قرار.
  */
 import type { BankMeta } from '../../../src/lib/questionIndex';
+import {
+  filterBanksByReligion,
+  RELIGIOUS_EDUCATION,
+  RELIGIOUS_EDUCATION_SUBJECT,
+  type ChoiceOption
+} from '../../../src/data/academicPath';
 
 export type EducationSystemKey = 'general' | 'azhar' | 'baccalaureate';
 
@@ -55,6 +63,8 @@ export const availableSystemsFor = (stageId?: string): EducationSystemKey[] =>
 
 export type BacTrackKey = 'medicine-life' | 'engineering-computer' | 'business' | 'literature';
 
+export type ReligiousEducationKey = keyof typeof RELIGIOUS_EDUCATION_SUBJECT;
+
 export interface PathFilter {
   stageId?: string;
   system?: EducationSystemKey | null;
@@ -62,11 +72,15 @@ export interface PathFilter {
   secondLanguage?: string | null;
   /** مسار البكالوريا (`AcademicPath.bacTrack`) */
   bacTrack?: BacTrackKey | null;
+  /** مادة التربية الدينية اللي الطالب اختارها (`AcademicPath.religiousEducation`) */
+  religiousEducation?: ReligiousEducationKey | null;
 }
+
+export const RELIGIOUS_EDUCATION_OPTIONS: ChoiceOption[] = RELIGIOUS_EDUCATION;
 
 export const filterBanksForPath = (
   banks: BankMeta[],
-  { stageId, system, secondLanguage, bacTrack }: PathFilter
+  { stageId, system, secondLanguage, bacTrack, religiousEducation }: PathFilter
 ): BankMeta[] => {
   let picked = stageId ? banks.filter(bank => partsOf(bank.bookKey).stage === stageId) : banks;
 
@@ -91,6 +105,9 @@ export const filterBanksForPath = (
       return !subject.startsWith('second-') || subject === 'second-' + secondLanguage;
     });
   }
+
+  // التربية الدينية: بنك واحد بس بيتعرض حسب اختيار الطالب.
+  picked = filterBanksByReligion(picked, religiousEducation);
 
   return picked;
 };

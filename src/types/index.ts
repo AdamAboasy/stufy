@@ -233,6 +233,8 @@ export type EducationSystem = 'general' | 'azhar' | 'baccalaureate';
 /** شعبة العام: تانية ثانوي = أدبي/علمي — تالتة = علوم/رياضة/أدبي */
 export type GeneralStream = 'literary' | 'science' | 'science-math';
 export type BacTrack = 'medicine-life' | 'engineering-computer' | 'business' | 'literature';
+/** مادة التربية الدينية اللي الطالب بيدرسها — بتحدد البنك اللي بيظهرله (اختيارية، مش إقرار بدين) */
+export type ReligiousEducation = 'islamic' | 'christian';
 
 export interface AcademicPath {
   /** لغات ولا عربي */
@@ -249,6 +251,8 @@ export interface AcademicPath {
   secondLanguage?: string;
   /** مذهب الفقه (الأزهر) */
   fiqhMadhhab?: 'hanafi' | 'shafii' | 'maliki';
+  /** مادة التربية الدينية (اختيارية) — بنك التربية الدينية بيتفلتر عليها */
+  religiousEducation?: ReligiousEducation;
 }
 
 export interface Student {

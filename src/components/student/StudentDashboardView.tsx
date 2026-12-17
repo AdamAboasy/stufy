@@ -399,6 +399,12 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
               todaySessions={todaySessions}
               openSession={examSession}
               onSessionOpened={() => setExamSession(null)}
+              religiousEducation={activeStudent.academicPath?.religiousEducation ?? null}
+              onChooseReligiousEducation={choice => {
+                if (!onUpdateStudent) return;
+                const base = activeStudent.academicPath || { languageTrack: 'arabic' as const, system: 'general' as const };
+                onUpdateStudent({ ...activeStudent, academicPath: { ...base, religiousEducation: choice } });
+              }}
             />
           </React.Suspense>
         )}
