@@ -206,3 +206,53 @@ test('pending student activates by redeeming a real code (flag cleared in the sa
   b.update(doc(db, 'activationCodes/CODE1'), { status: 'Redeemed', redeemedByUid: 'pend' });
   await assertSucceeds(b.commit());
 });
+
+// ---- انتهاء صلاحية دعوة الأدمن ----
+// التوكن عند التطبيق ٣٢ حرف بالظبط (inviteForMe بيتحقق من الطول)، فالاختبارات بتستخدم نفس الشكل.
+const iso = ms => new Date(ms).toISOString();
+const tok = seed => seed.padEnd(32, 'x');
+const invite = (email, expiresAt) => ({
+  email, role: 'SUPER_ADMIN', status: 'pending', createdAt: iso(Date.now() - 60_000), expiresAt
+});
+const redeem = uid => ({ status: 'redeemed', redeemedBy: uid, redeemedAt: iso(Date.now()) });
+
+test('دعوة منتهية: المدعو ما يقدرش يعلّمها redeemed', async () => {
+  const t = tok('expired1');
+  await env.withSecurityRulesDisabled(async ctx =>
+    setDoc(doc(ctx.firestore(), `adminInvites/${t}`), invite('inv@x.com', iso(Date.now() - 86_400_000)))
+  );
+  await assertFails(updateDoc(doc(as('inv'), `adminInvites/${t}`), redeem('inv')));
+});
+
+test('دعوة سارية: المدعو بيعلّمها redeemed عادي', async () => {
+  const t = tok('live1');
+  await env.withSecurityRulesDisabled(async ctx =>
+    setDoc(doc(ctx.firestore(), `adminInvites/${t}`), invite('inv@x.com', iso(Date.now() + 86_400_000)))
+  );
+  await assertSucceeds(updateDoc(doc(as('inv'), `adminInvites/${t}`), redeem('inv')));
+});
+
+test('دعوة منتهية ما بتعملش سوبر أدمن: نفس الـbatch بتاع التطبيق مرفوض، والسارية مقبولة', async () => {
+  const expired = tok('expired2');
+  const live = tok('live2');
+  await env.withSecurityRulesDisabled(async ctx => {
+    const db = ctx.firestore();
+    await setDoc(doc(db, `adminInvites/${expired}`), invite('inv@x.com', iso(Date.now() - 86_400_000)));
+    await setDoc(doc(db, `adminInvites/${live}`), invite('inv@x.com', iso(Date.now() + 86_400_000)));
+  });
+
+  // نفس شكل `redeemAdminInvite` في src/lib/invites.ts: ملف الموظف + تعليم الدعوة في batch واحد
+  const staff = token => ({ uid: 'inv', email: 'inv@x.com', role: 'SUPER_ADMIN', inviteToken: token });
+
+  const dbExpired = as('inv');
+  const bExpired = writeBatch(dbExpired);
+  bExpired.set(doc(dbExpired, 'staff/inv'), staff(expired));
+  bExpired.update(doc(dbExpired, `adminInvites/${expired}`), redeem('inv'));
+  await assertFails(bExpired.commit());
+
+  const dbLive = as('inv');
+  const bLive = writeBatch(dbLive);
+  bLive.set(doc(dbLive, 'staff/inv'), staff(live));
+  bLive.update(doc(dbLive, `adminInvites/${live}`), redeem('inv'));
+  await assertSucceeds(bLive.commit());
+});

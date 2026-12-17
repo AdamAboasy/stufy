@@ -38,6 +38,20 @@ service cloud.firestore {
       return signedIn() && staffRole() == 'SUPER_ADMIN';
     }
 
+    function inviteExpiryMillis(iso) {
+      let parts = iso.split('[-T:.Z]');
+      return timestamp.date(int(parts[0]), int(parts[1]), int(parts[2])).toMillis()
+        + int(parts[3]) * 3600000 + int(parts[4]) * 60000
+        + int(parts[5]) * 1000 + int(parts[6]);
+    }
+
+    function inviteNotExpired(data) {
+      let expiry = data.get('expiresAt', null);
+      return expiry is string
+        && expiry.matches('[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9][.][0-9]{3}Z')
+        && request.time.toMillis() < inviteExpiryMillis(expiry);
+    }
+
     // دعوة إدارة عليا سارية للإيميل ده؟ (التوكن هو مستند الدعوة نفسه)
     function inviteForMe(token) {
       return token is string
@@ -45,7 +59,8 @@ service cloud.firestore {
         && exists(/databases/$(database)/documents/adminInvites/$(token))
         && get(/databases/$(database)/documents/adminInvites/$(token)).data.email == request.auth.token.email
         && get(/databases/$(database)/documents/adminInvites/$(token)).data.role == 'SUPER_ADMIN'
-        && get(/databases/$(database)/documents/adminInvites/$(token)).data.status == 'pending';
+        && get(/databases/$(database)/documents/adminInvites/$(token)).data.status == 'pending'
+        && inviteNotExpired(get(/databases/$(database)/documents/adminInvites/$(token)).data);
     }
 
     function isAdmin() {
@@ -153,6 +168,7 @@ service cloud.firestore {
                     || (signedIn()
                         && resource.data.email == request.auth.token.email
                         && resource.data.status == 'pending'
+                        && inviteNotExpired(resource.data)
                         && request.resource.data.status == 'redeemed'
                         && request.resource.data.redeemedBy == request.auth.uid
                         && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'redeemedBy', 'redeemedAt']));
