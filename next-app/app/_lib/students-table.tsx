@@ -1,5 +1,6 @@
-import { planDisplayName } from '../../../src/lib/plans';
 'use client';
+
+import { planDisplayName } from '../../../src/lib/plans';
 
 /**
  * جدول الطلاب بـTanStack Table: ترتيب، بحث، صفحات، وإجراءات لكل صف.
