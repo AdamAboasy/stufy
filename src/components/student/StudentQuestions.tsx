@@ -3,9 +3,10 @@ import { ListChecks, Sparkles, X } from 'lucide-react';
 import { useQuery } from '@tanstack/react-query';
 import { loadBank, loadManifest } from '../../data/questions';
 import { BANK_STALE_MS, MANIFEST_STALE_MS } from '../../lib/queryClient';
-import { lessonForPagesIn, lessonsWithQuestions, metasForStage, visibleCounts, type BankMeta, type HiddenByLesson, type LessonView, type Manifest } from '../../lib/questionIndex';
-import { filterBanksByReligion, RELIGIOUS_EDUCATION_SUBJECT } from '../../data/academicPath';
-import type { ReligiousEducation, StudySession } from '../../types';
+import { lessonForPagesIn, lessonsWithQuestions, visibleCounts, type BankMeta, type HiddenByLesson, type LessonView, type Manifest } from '../../lib/questionIndex';
+import { banksForStudent } from '../../lib/studentBanks';
+import { RELIGIOUS_EDUCATION_SUBJECT } from '../../data/academicPath';
+import type { AcademicPath, ReligiousEducation, StudySession } from '../../types';
 import { dirProps } from '../../lib/bidi';
 import { useModalEscape } from '../../lib/useModalEscape';
 import { LessonQuiz } from './LessonQuiz';
@@ -23,6 +24,10 @@ interface Props {
   onSessionOpened?: () => void;
   /** مادة التربية الدينية اللي الطالب اختارها — بنوك الدين بتتفلتر عليها */
   religiousEducation?: ReligiousEducation | null;
+  /** مسار الطالب (نظام/لغة تانية/بكالوريا/دين) — بيتفلتر بيه مع المواد */
+  academicPath?: AcademicPath | null;
+  /** المواد اللي الطالب اختار يذاكرها (`studyProfile.subjectIds`). فاضية = كل مواد المرحلة */
+  subjectIds?: string[];
   /** الحفظ لما الطالب يختار التربية الدينية أول مرة (من غير ما يروح للإعدادات) */
   onChooseReligiousEducation?: (choice: ReligiousEducation) => void;
 }
@@ -45,7 +50,9 @@ export const StudentQuestions: React.FC<Props> = ({
   openSession = null,
   onSessionOpened,
   religiousEducation = null,
-  onChooseReligiousEducation
+  onChooseReligiousEducation,
+  academicPath = null,
+  subjectIds = []
 }) => {
   // فهرس البنوك: استعلام واحد بيتشارك، وملف ثابت فمش محتاج يتجاب تاني كل مرة
   const manifestQuery = useQuery({
@@ -55,9 +62,21 @@ export const StudentQuestions: React.FC<Props> = ({
   });
   const manifest: Manifest | null = manifestQuery.data ?? null;
 
+  // الفلترة كلها في مكان واحد (`banksForStudent`): المرحلة + المسار + المواد اللي
+  // الطالب اختارها. الشاشة ما بتفلترش لوحدها عشان الريأكت والنيكست ما يختلفوش.
   const metas = useMemo(
-    () => (manifest ? filterBanksByReligion(metasForStage(manifest, stageId), religiousEducation) : []),
-    [manifest, stageId, religiousEducation]
+    () =>
+      manifest
+        ? banksForStudent(manifest.banks, {
+            stageId,
+            system: academicPath?.system ?? null,
+            secondLanguage: academicPath?.secondLanguage ?? null,
+            bacTrack: academicPath?.bacTrack ?? null,
+            religiousEducation: academicPath?.religiousEducation ?? religiousEducation,
+            subjectIds
+          })
+        : [],
+    [manifest, stageId, academicPath, religiousEducation, subjectIds]
   );
   const [open, setOpen] = useState<{ meta: BankMeta; lesson: LessonView } | null>(null);
   const openKey = open?.meta.bookKey ?? null;
@@ -139,9 +158,16 @@ export const StudentQuestions: React.FC<Props> = ({
   }
 
   if (metas.length === 0) {
+    const chosen = subjectIds.length > 0;
     return (
       <p className="text-xs text-slate-500 px-1">
-        {isArabic ? 'لسه مفيش أسئلة لسنتك. بنجهّزها كتاب كتاب.' : 'No questions for your year yet.'}
+        {chosen
+          ? isArabic
+            ? 'مفيش أسئلة للمواد اللي اخترتها لسه. بنجهّزها كتاب كتاب.'
+            : 'No questions for the subjects you picked yet.'
+          : isArabic
+            ? 'لسه مفيش أسئلة لسنتك. بنجهّزها كتاب كتاب.'
+            : 'No questions for your year yet.'}
       </p>
     );
   }

@@ -99,7 +99,8 @@ function Editor({ initialStage, initialPath, student, uid, canSave }: {
       {system === 'baccalaureate' && stageId !== 'sec-2' && <p className="text-[11px] text-slate-600">مفيش بنوك للبكالوريا في المرحلة دي حاليًا.</p>}
     </form>
     <StudentQuestionsList stageId={stageId} system={system} secondLanguage={showLanguage ? path.secondLanguage : null}
-      bacTrack={system === 'baccalaureate' ? path.bacTrack : null} religiousEducation={path.religiousEducation} />
+      bacTrack={system === 'baccalaureate' ? path.bacTrack : null} religiousEducation={path.religiousEducation}
+      subjectIds={student?.studyProfile?.subjectIds ?? []} />
   </div>;
 }
 
