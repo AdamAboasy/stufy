@@ -9,6 +9,7 @@ import {
   SECOND_LANGUAGES, STREAMS_BY_STAGE, patchPath, type ChoiceOption, type PathDraft
 } from '../../../src/data/academicPath';
 import { getCurrentAuthUser } from '../../../src/lib/authService';
+import { effectivePlan } from '../../../src/lib/plans';
 import { COLLECTIONS, db } from '../../../src/lib/firebase';
 import type { Student } from '../../../src/types';
 import { StudentQuestionsList } from '../_lib/student-questions-list';
@@ -100,7 +101,7 @@ function Editor({ initialStage, initialPath, student, uid, canSave }: {
     </form>
     <StudentQuestionsList stageId={stageId} system={system} secondLanguage={showLanguage ? path.secondLanguage : null}
       bacTrack={system === 'baccalaureate' ? path.bacTrack : null} religiousEducation={path.religiousEducation}
-      subjectIds={student?.studyProfile?.subjectIds ?? []} />
+      subjectIds={student?.studyProfile?.subjectIds ?? []} plan={student ? effectivePlan(student) : 'Free'} />
   </div>;
 }
 

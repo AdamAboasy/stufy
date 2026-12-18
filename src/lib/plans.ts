@@ -28,7 +28,7 @@ export interface PlanInfo {
  * دي، فتغييرها محتاج migration ونشر قواعد.
  *
  * `Pro` و`Elite VIP` بيتعرضوا الاتنين **«دحيح»**، والفرق بينهم في الحد بس
- * (٦ مواد مقابل ٨) — عشان كده الحد بيتكتب جنب الاسم في كل شاشة.
+ * (كل المواد مقابل ٨) — عشان كده الحد بيتكتب جنب الاسم في كل شاشة.
  */
 export const PLAN_DISPLAY: Record<SubscriptionPlan, { ar: string; en: string }> = {
   Free: { ar: 'مجاني', en: 'Free' },
@@ -45,13 +45,72 @@ export const planDisplayName = (plan: string | undefined, isArabic: boolean): st
   return isArabic ? found.ar : found.en;
 };
 
-export const PLAN_CATALOG: PlanInfo[] = [
-  { id: 'Free', nameAr: PLAN_DISPLAY.Free.ar, nameEn: PLAN_DISPLAY.Free.en, maxSubjects: 2, taglineAr: 'جرّب التطبيق بمادتين', taglineEn: 'Try the app with two subjects' },
-  { id: 'Basic', nameAr: PLAN_DISPLAY.Basic.ar, nameEn: PLAN_DISPLAY.Basic.en, maxSubjects: 4, taglineAr: 'لحد ٤ مواد', taglineEn: 'Up to 4 subjects' },
-  { id: 'Pro', nameAr: PLAN_DISPLAY.Pro.ar, nameEn: PLAN_DISPLAY.Pro.en, maxSubjects: 6, taglineAr: 'لحد ٦ مواد', taglineEn: 'Up to 6 subjects' },
-  { id: 'Elite VIP', nameAr: PLAN_DISPLAY['Elite VIP'].ar, nameEn: PLAN_DISPLAY['Elite VIP'].en, maxSubjects: 8, taglineAr: 'لحد ٨ مواد', taglineEn: 'Up to 8 subjects' },
-  { id: 'Elite', nameAr: PLAN_DISPLAY.Elite.ar, nameEn: PLAN_DISPLAY.Elite.en, maxSubjects: Infinity, taglineAr: 'كل المواد من غير حد', taglineEn: 'Every subject, no limit' }
+/**
+ * حدود كل باقة — المصدر الوحيد للأرقام دي في المشروع.
+ *
+ * كل رقم بيتكتب هنا مرة واحدة: حد المواد (اللي `clampSubjects` في معالج الإعداد
+ * بيقص عليه)، حد الأسئلة (لِكل درس ولليوم)، وحد الامتحانات (للشهر وللأسبوع).
+ * الريأكت والنيكست بيقروا من نفس الملف، فمستحيل يختلفوا على حد.
+ *
+ * Infinity = من غير حد. الصفر معناها «ممنوع في الباقة دي» مش «من غير حد».
+ */
+export interface PlanLimits {
+  /** أقصى عدد مواد في الخطة؛ Infinity = من غير حد */
+  maxSubjects: number;
+  /** أقصى عدد أسئلة تتقدّم للطالب من الدرس الواحد؛ Infinity = كل أسئلة الدرس */
+  maxQuestionsPerLesson: number;
+  /** أقصى عدد أسئلة في اليوم؛ Infinity = من غير حد يومي */
+  maxQuestionsPerDay: number;
+  /** أقصى عدد امتحانات في الشهر؛ Infinity = من غير حد شهري */
+  maxExamsPerMonth: number;
+  /** أقصى عدد امتحانات في الأسبوع (الأسبوع يبدأ السبت)؛ Infinity = من غير حد أسبوعي */
+  maxExamsPerWeek: number;
+  /** حساب ولي الأمر والتقارير */
+  parentReports: boolean;
+}
+
+export const PLAN_LIMITS: Record<SubscriptionPlan, PlanLimits> = {
+  // مجاني: مادتين، أول 10 أسئلة من كل درس، ومن غير امتحانات خالص
+  Free: { maxSubjects: 2, maxQuestionsPerLesson: 10, maxQuestionsPerDay: Infinity, maxExamsPerMonth: 0, maxExamsPerWeek: 0, parentReports: false },
+  // شاطر: 4 مواد، 60 سؤال في اليوم، امتحانين في الشهر
+  Basic: { maxSubjects: 4, maxQuestionsPerLesson: Infinity, maxQuestionsPerDay: 60, maxExamsPerMonth: 2, maxExamsPerWeek: Infinity, parentReports: false },
+  // دحيح: من غير حد للمواد ولا للأسئلة، امتحان كل أسبوع
+  Pro: { maxSubjects: Infinity, maxQuestionsPerLesson: Infinity, maxQuestionsPerDay: Infinity, maxExamsPerMonth: Infinity, maxExamsPerWeek: 1, parentReports: false },
+  // VIP: باقة قديمة اتوقفت عن البيع. حد الـ8 مواد زي ما هو، والباقي زي بطل
+  // (أسئلة من غير حد + 3 امتحانات في الأسبوع + حساب ولي الأمر) عشان اللي دفعوا ما يخسروش حاجة.
+  'Elite VIP': { maxSubjects: 8, maxQuestionsPerLesson: Infinity, maxQuestionsPerDay: Infinity, maxExamsPerMonth: Infinity, maxExamsPerWeek: 3, parentReports: true },
+  // بطل: من غير أي حد، 3 امتحانات في الأسبوع، ومعاها حساب ولي الأمر والتقارير
+  Elite: { maxSubjects: Infinity, maxQuestionsPerLesson: Infinity, maxQuestionsPerDay: Infinity, maxExamsPerMonth: Infinity, maxExamsPerWeek: 3, parentReports: true }
+};
+
+/**
+ * الوصف القصير لكل باقة. **مش** مصدر الاسم: الاسم من `PLAN_DISPLAY` فوق،
+ * والأرقام من `PLAN_LIMITS` — كل حاجة ليها مصدر واحد.
+ */
+const PLAN_META: { id: SubscriptionPlan; taglineAr: string; taglineEn: string }[] = [
+  { id: 'Free', taglineAr: 'مادتين وأول 10 أسئلة من كل درس، ومن غير امتحانات', taglineEn: 'Two subjects, the first 10 questions of each lesson, no exams' },
+  { id: 'Basic', taglineAr: '4 مواد، 60 سؤال في اليوم، وامتحانين في الشهر', taglineEn: '4 subjects, 60 questions a day, 2 exams a month' },
+  { id: 'Pro', taglineAr: 'كل المواد وكل الأسئلة، وامتحان كل أسبوع', taglineEn: 'Every subject, every question, an exam a week' },
+  { id: 'Elite VIP', taglineAr: '8 مواد وكل الأسئلة، و3 امتحانات في الأسبوع', taglineEn: '8 subjects, every question, 3 exams a week' },
+  { id: 'Elite', taglineAr: 'كل المواد من غير حد، 3 امتحانات في الأسبوع، وحساب ولي الأمر', taglineEn: 'Every subject, no limit, 3 exams a week, plus the parent account' }
 ];
+
+/** الكتالوج: الاسم من PLAN_DISPLAY، والحد من PLAN_LIMITS، والوصف من PLAN_META */
+export const PLAN_CATALOG: PlanInfo[] = PLAN_META.map(meta => ({
+  ...meta,
+  nameAr: PLAN_DISPLAY[meta.id].ar,
+  nameEn: PLAN_DISPLAY[meta.id].en,
+  maxSubjects: PLAN_LIMITS[meta.id].maxSubjects
+}));
+
+/** الباقة اللي بعدها في السلّم (VIP قديمة فبتودّي على بطل) */
+export const NEXT_PLAN: Record<SubscriptionPlan, SubscriptionPlan | null> = {
+  Free: 'Basic',
+  Basic: 'Pro',
+  Pro: 'Elite',
+  'Elite VIP': 'Elite',
+  Elite: null
+};
 
 export const PAID_PLANS = PLAN_CATALOG.filter(p => p.id !== 'Free');
 
@@ -111,6 +170,10 @@ export const effectivePlan = (s: PlanHolder, now = Date.now()): SubscriptionPlan
   isExpired(s, now) ? 'Free' : planInfo(s.subscriptionPlan).id;
 
 export const subjectLimit = (s: PlanHolder, now = Date.now()): number => planInfo(effectivePlan(s, now)).maxSubjects;
+
+/** كل حدود الباقة الفعلية (المنتهية بترجع لمجاني زي subjectLimit بالظبط) */
+export const planLimits = (s: PlanHolder, now = Date.now()): PlanLimits =>
+  PLAN_LIMITS[effectivePlan(s, now)];
 
 /** آخر تفعيل كان كود تجربة؟ */
 export const isTrial = (s: PlanHolder): boolean => !!s.activationHistory?.[0]?.isTrial;

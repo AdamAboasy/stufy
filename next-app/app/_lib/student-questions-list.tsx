@@ -8,6 +8,8 @@ import { useQuery } from '@tanstack/react-query';
 import { ListChecks } from 'lucide-react';
 import { loadManifest } from '../../../src/data/questions';
 import { lessonViews } from '../../../src/lib/questionIndex';
+import { PLAN_LIMITS, isUnlimited } from '../../../src/lib/plans';
+import type { SubscriptionPlan } from '../../../src/types';
 import {
   banksForStudent,
   partsOf,
@@ -55,7 +57,8 @@ export function StudentQuestionsList({
   secondLanguage,
   bacTrack,
   religiousEducation,
-  subjectIds
+  subjectIds,
+  plan = 'Free'
 }: {
   stageId: string;
   system: EducationSystemKey;
@@ -64,6 +67,8 @@ export function StudentQuestionsList({
   religiousEducation?: ReligiousEducationKey | null;
   /** المواد اللي الطالب اختار يذاكرها. فاضية = كل مواد المرحلة */
   subjectIds?: string[] | null;
+  /** الباقة الفعلية: منها حد الأسئلة اللي بيتحسب في العدّاد اللي تحت */
+  plan?: SubscriptionPlan;
 }) {
   const manifestQuery = useQuery({
     queryKey: ['question-manifest'],
@@ -87,10 +92,13 @@ export function StudentQuestionsList({
     subjectIds
   });
   const bySubject = new Map<string, { lessons: number; questions: number }>();
+  // نفس حد `PLAN_LIMITS` اللي البوابة بتقصّ بيه وقت العرض، فالعدّاد هنا ما يوعدش
+  // الطالب بأسئلة مش هتوصله (مثال: مجاني = أول 10 أسئلة من كل درس).
+  const perLesson = PLAN_LIMITS[plan].maxQuestionsPerLesson;
   for (const bank of banks) {
     const { subject } = partsOf(bank.bookKey);
     const lessons = lessonViews(bank);
-    const questions = lessons.reduce((sum, lesson) => sum + lesson.total, 0);
+    const questions = lessons.reduce((sum, lesson) => sum + Math.min(lesson.total, perLesson), 0);
     const current = bySubject.get(subject) ?? { lessons: 0, questions: 0 };
     bySubject.set(subject, { lessons: current.lessons + lessons.length, questions: current.questions + questions });
   }
@@ -108,6 +116,12 @@ export function StudentQuestionsList({
 
       {bySubject.size === 0 && (
         <p className="text-xs text-slate-500 px-1">مفيش مواد لمرحلتك في النظام ده.</p>
+      )}
+
+      {!isUnlimited(perLesson) && (
+        <p className="text-[11px] text-slate-500 px-1">
+          العدّاد بيحسب أول {perLesson} أسئلة من كل درس حسب باقتك.
+        </p>
       )}
 
       <ul className="divide-y divide-line rounded-2xl border border-line bg-surface-raised overflow-hidden">
