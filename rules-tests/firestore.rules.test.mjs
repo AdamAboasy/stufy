@@ -85,6 +85,32 @@ test('student can write own presence heartbeat, and nothing else rides along wit
   );
 });
 
+test('student can write own usage counters, and nothing else rides along with it', async () => {
+  const db = as('stu1');
+  // عدّادات الباقة (أسئلة اليوم + امتحانات الشهر والأسبوع) بيكتبها التطبيق
+  // بحقل `usage` لوحده، والقواعد الحالية بتسمح بكده من غير أي تعديل.
+  await assertSucceeds(
+    updateDoc(doc(db, 'students/stu1'), {
+      usage: {
+        qDay: '2026-12-18', qCount: 12,
+        examMonth: '2026-12', examMonthCount: 1,
+        examWeek: '2026-12-12', examWeekCount: 1
+      }
+    })
+  );
+  // العدّاد مش باب خلفي: معاه حقل مقفول = مرفوض
+  await assertFails(
+    updateDoc(doc(db, 'students/stu1'), {
+      usage: { qDay: '2026-12-18', qCount: 0 },
+      subscriptionPlan: 'Elite'
+    })
+  );
+  // ومش بيتكتب على ملف طالب تاني
+  await assertFails(
+    updateDoc(doc(db, 'students/stu3'), { usage: { qDay: '2026-12-18', qCount: 1 } })
+  );
+});
+
 test('student cannot update another student', async () => {
   await assertFails(updateDoc(doc(as('stu1'), 'students/stu3'), { fullName: 'Hacked' }));
 });

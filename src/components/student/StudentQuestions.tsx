@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { ListChecks, Sparkles, X } from 'lucide-react';
 import { useQuery } from '@tanstack/react-query';
 import { loadBank, loadManifest } from '../../data/questions';
@@ -6,10 +6,14 @@ import { BANK_STALE_MS, MANIFEST_STALE_MS } from '../../lib/queryClient';
 import { lessonForPagesIn, lessonsWithQuestions, visibleCounts, type BankMeta, type HiddenByLesson, type LessonView, type Manifest } from '../../lib/questionIndex';
 import { banksForStudent } from '../../lib/studentBanks';
 import { RELIGIOUS_EDUCATION_SUBJECT } from '../../data/academicPath';
-import type { AcademicPath, ReligiousEducation, StudySession } from '../../types';
+import type { AcademicPath, ReligiousEducation, Student, StudySession } from '../../types';
 import { dirProps } from '../../lib/bidi';
 import { useModalEscape } from '../../lib/useModalEscape';
-import { LessonQuiz } from './LessonQuiz';
+import { effectivePlan, planLimits } from '../../lib/plans';
+import { examAllowance, limitNotice, questionAllowance, questionsAr, withExam, withQuestions, type UsageCounters } from '../../lib/tierGates';
+import { commitUsage, readUsage } from '../../lib/studentUsage';
+import { LessonQuiz, type QuizMode } from './LessonQuiz';
+import { LimitNotice } from './LimitNotice';
 
 interface Props {
   isArabic: boolean;
@@ -32,6 +36,19 @@ interface Props {
   onChooseReligiousEducation?: (choice: ReligiousEducation) => void;
   /** نتيجة اختبار درس بعد التصحيح — بتترفع لملف الطالب وتتقري منها تقارير ولي الأمر */
   onQuizResult?: (result: { lessonId: string; lessonTitle: string; correct: number; total: number }) => void;
+  /** الطالب نفسه: منه بتتجاب الباقة وعدّاداتها (حد الأسئلة وحد الامتحانات) */
+  student?: Student | null;
+  /** فتح قائمة الباقات من رسالة الحد. لو مش موجود مفيش زرار */
+  onSeePlans?: () => void;
+}
+
+/** محاولة مفتوحة: الدرس + وضعها + حد الأسئلة اللي اتحدد وقت الفتح */
+interface OpenAttempt {
+  meta: BankMeta;
+  lesson: LessonView;
+  mode: QuizMode;
+  maxQuestions: number;
+  notice: string | null;
 }
 
 /**
@@ -55,7 +72,9 @@ export const StudentQuestions: React.FC<Props> = ({
   onChooseReligiousEducation,
   academicPath = null,
   subjectIds = [],
-  onQuizResult
+  onQuizResult,
+  student = null,
+  onSeePlans
 }) => {
   // فهرس البنوك: استعلام واحد بيتشارك، وملف ثابت فمش محتاج يتجاب تاني كل مرة
   const manifestQuery = useQuery({
@@ -81,10 +100,96 @@ export const StudentQuestions: React.FC<Props> = ({
         : [],
     [manifest, stageId, academicPath, religiousEducation, subjectIds]
   );
-  const [open, setOpen] = useState<{ meta: BankMeta; lesson: LessonView } | null>(null);
+  const [open, setOpen] = useState<OpenAttempt | null>(null);
   const openKey = open?.meta.bookKey ?? null;
   const close = React.useCallback(() => setOpen(null), []);
   useModalEscape(open !== null, close);
+
+  // عدّادات الباقة: اللي على السيرفر + اللي على الجهاز، بعد تصفير اللي فاتح فترته.
+  // الحالة محلية عشان السطر يتحدّث على طول بعد ما الأسئلة تتقدّم، والسيرفر بيفضل المصدر.
+  const [usage, setUsage] = useState<UsageCounters>(() => readUsage(student?.id, student?.usage, new Date()));
+  useEffect(() => {
+    setUsage(readUsage(student?.id, student?.usage, new Date()));
+  }, [student?.id, student?.usage]);
+  /** رسالة الحد اللي منعت فتح الدرس (بدل ما الدرس يتفتح من غير أي تفسير) */
+  const [blocked, setBlocked] = useState<string | null>(null);
+
+  const plan = effectivePlan(student ?? {}, Date.now());
+  const limits = planLimits(student ?? {}, Date.now());
+
+  /**
+   * سطر صغير بيقول للطالب الباقي من حدوده قبل ما يخبط فيها. بيظهر بس للباقة اللي
+   * عندها حد فعلاً، وأرقامه من نفس العدّادات اللي البوابة بتقرا منها.
+   */
+  const allowanceLine = useMemo(() => {
+    const parts: string[] = [];
+    if (Number.isFinite(limits.maxQuestionsPerDay)) {
+      const left = Math.max(0, limits.maxQuestionsPerDay - usage.qCount);
+      parts.push(
+        left === 0
+          ? (isArabic ? 'مفيش أسئلة فاضلة النهاردة' : 'no questions left today')
+          : (isArabic ? `باقي ${questionsAr(left)} النهاردة` : `${left} questions left today`)
+      );
+    }
+    const noExams = limits.maxExamsPerMonth === 0 && limits.maxExamsPerWeek === 0;
+    const perWeek = Number.isFinite(limits.maxExamsPerWeek);
+    if (!noExams && perWeek) {
+      const left = Math.max(0, limits.maxExamsPerWeek - usage.examWeekCount);
+      parts.push(
+        left === 0
+          ? (isArabic ? 'مفيش امتحانات فاضلة الأسبوع ده' : 'no exams left this week')
+          : (isArabic ? `باقي ${left} امتحان الأسبوع ده` : `${left} exams left this week`)
+      );
+    } else if (!noExams && Number.isFinite(limits.maxExamsPerMonth)) {
+      const left = Math.max(0, limits.maxExamsPerMonth - usage.examMonthCount);
+      parts.push(
+        left === 0
+          ? (isArabic ? 'مفيش امتحانات فاضلة الشهر ده' : 'no exams left this month')
+          : (isArabic ? `باقي ${left} امتحان الشهر ده` : `${left} exams left this month`)
+      );
+    }
+    return parts.join(' · ');
+  }, [limits, usage, isArabic]);
+
+  /**
+   * فتح درس: بوابة الأسئلة الأول (كام سؤال ينفع يتقدّم)، وبعدها بوابة الامتحان.
+   * البوابتين بيتفحصوا هنا مرة واحدة وقت الفتح، ومفيش أي فحص بعد كده جوه الكويز:
+   * المحاولة اللي بدأت في الحدود بتخلص مهما حصل.
+   */
+  const requestOpen = (meta: BankMeta, lesson: LessonView) => {
+    const now = new Date();
+    const current = readUsage(student?.id, student?.usage, now);
+    const counts = visibleCounts(lesson, hiddenByLesson);
+    const total = counts.graded + counts.reviewed;
+    const questions = questionAllowance(limits, current, total, now);
+    if (questions.allowed === 0) {
+      setOpen(null);
+      setBlocked(limitNotice(plan, questions.reason, isArabic, now));
+      return;
+    }
+    const exams = examAllowance(limits, current, now);
+    setBlocked(null);
+    setOpen({
+      meta,
+      lesson,
+      mode: exams.allowed ? 'exam' : 'review',
+      maxQuestions: questions.allowed,
+      notice: exams.allowed ? null : limitNotice(plan, exams.reason, isArabic, now)
+    });
+  };
+
+  /**
+   * الأسئلة اتقدّمت فعلاً: العدّاد بيزيد مرة واحدة للمحاولة (مش مع كل سؤال)،
+   * والامتحان بيتحسب مرة واحدة وقت البدء. الكتابة فاشلة ما بتوقفش الكويز.
+   */
+  const handleServed = (count: number) => {
+    if (!open || !student?.id) return;
+    const now = new Date();
+    const base = readUsage(student.id, student.usage, now);
+    const next = open.mode === 'exam' ? withExam(withQuestions(base, count, now), now) : withQuestions(base, count, now);
+    setUsage(next);
+    void commitUsage(student.id, next, now);
+  };
 
   // التربية الدينية: لو الطالب مااختارش، أول ما يفتح درس دين بنسأله يختار
   // (من غير ما نستنتج حاجة من الاسم، ومن غير ما نخزّن افتراضي).
@@ -97,7 +202,7 @@ export const StudentQuestions: React.FC<Props> = ({
       setAskReligion({ meta, lesson });
       return;
     }
-    setOpen({ meta, lesson });
+    requestOpen(meta, lesson);
   };
 
   // بنك الدرس: مفتاحه الـbookKey، والرجوع لدرس مقروء بيرجع من الكاش على طول
@@ -132,7 +237,7 @@ export const StudentQuestions: React.FC<Props> = ({
       if (!lesson) continue;
       if (visibleCounts(lesson, hiddenByLesson).total === 0) continue;
       openedFor.current = openSession.id;
-      setOpen({ meta, lesson });
+      requestOpen(meta, lesson);
       onSessionOpened?.();
       return;
     }
@@ -177,6 +282,14 @@ export const StudentQuestions: React.FC<Props> = ({
 
   return (
     <div className="space-y-4">
+      {blocked && <LimitNotice text={blocked} isArabic={isArabic} onSeePlans={onSeePlans} />}
+
+      {allowanceLine && (
+        <p className="text-[11px] text-slate-500 px-1">
+          {allowanceLine}
+        </p>
+      )}
+
       <div className="flex items-center gap-1.5 text-[11px] text-amber-800 bg-amber-50 border border-amber-200 rounded-xl px-3 py-2">
         <Sparkles className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
         <span>{isArabic
@@ -246,6 +359,11 @@ export const StudentQuestions: React.FC<Props> = ({
           lessonTitle={open.lesson.title}
           onClose={close}
           onResult={onQuizResult}
+          mode={open.mode}
+          maxQuestions={open.maxQuestions}
+          notice={open.notice}
+          plan={plan}
+          onServed={handleServed}
         />
       )}
 
@@ -277,7 +395,7 @@ export const StudentQuestions: React.FC<Props> = ({
                     const tapped = askReligion;
                     setAskReligion(null);
                     onChooseReligiousEducation?.(choice);
-                    if (tapped.meta.bookKey.split('|')[2] === RELIGIOUS_EDUCATION_SUBJECT[choice]) setOpen(tapped);
+                    if (tapped.meta.bookKey.split('|')[2] === RELIGIOUS_EDUCATION_SUBJECT[choice]) requestOpen(tapped.meta, tapped.lesson);
                   }}
                   className="min-h-[44px] rounded-xl border border-slate-200 bg-slate-50 text-xs font-bold text-slate-700"
                 >

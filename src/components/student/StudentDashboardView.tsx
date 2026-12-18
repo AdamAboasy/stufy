@@ -418,6 +418,8 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
               religiousEducation={activeStudent.academicPath?.religiousEducation ?? null}
               academicPath={activeStudent.academicPath ?? null}
               subjectIds={activeStudent.studyProfile?.subjectIds ?? []}
+              student={activeStudent}
+              onSeePlans={openPlans}
               onChooseReligiousEducation={choice => {
                 if (!onUpdateStudent) return;
                 const base = activeStudent.academicPath || { languageTrack: 'arabic' as const, system: 'general' as const };

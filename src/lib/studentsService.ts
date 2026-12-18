@@ -24,7 +24,7 @@ import {
   limit
 } from 'firebase/firestore';
 import { db, auth, COLLECTIONS } from './firebase';
-import { Student, StudentPresence } from '../types';
+import { PlanUsage, Student, StudentPresence } from '../types';
 import { toLocalIsoDate, withDerivedStats } from './studentStats';
 
 /** كل قراءة بتمرّ هنا: الإحصائيات بتتحسب من الخطة الفعلية (مش أصفار قديمة) */
@@ -156,7 +156,7 @@ export const upsertStudent = async (
     // تنظيف أي حقل قيمته undefined قبل الكتابة (Firestore بيرفضها بـ invalid-argument)
     const withStats = withDerivedStats(student, toLocalIsoDate(new Date()));
     const clean = Object.fromEntries(
-      Object.entries(withStats).filter(([, value]) => value !== undefined)
+      Object.entries(withStats).filter(([key, value]) => key !== 'usage' && value !== undefined)
     ) as Student;
 
     await setDoc(
@@ -190,6 +190,35 @@ export const updateStudentPresence = async (
     await setDoc(doc(db, COLLECTIONS.students, studentId), { presence }, { merge: true });
   } catch (error) {
     console.warn('[presence] could not write presence', error);
+  }
+};
+
+/**
+ * عدّادات الباقة (أسئلة اليوم وامتحانات الشهر/الأسبوع).
+ *
+ * ليه كتابة منفصلة بحقل واحد بس:
+ * - `upsertStudent` بيكتب المستند كله، فلو العدّادات كانت جوّاه كانت أي عملية
+ *   حفظ خطة هتكتب نسخة قديمة من العدّاد وتضيّع اللي اتسجل في المحاولة.
+ *   عشان كده `upsertStudent` بيشيل `usage` من اللي بيكتبه، والعدّاد بيتكتب هنا.
+ * - merge على حقل واحد = مفيش لمس لأي بيانات تانية، ومفيش تحديث لـ`updatedAt`.
+ *
+ * الكتابة فاشلة (أوفلاين، قواعد، إلخ) **مش** خطأ بيتعامل معاه الطالب: بترجع
+ * { ok: false } والكويز بيكمّل عادي (شوف studentUsage.commitUsage).
+ */
+export const saveStudentUsage = async (
+  studentId: string,
+  usage: PlanUsage
+): Promise<{ ok: boolean; error?: string }> => {
+  if (!studentId) return { ok: false, error: 'missing-student-id' };
+  try {
+    const clean = Object.fromEntries(
+      Object.entries(usage).filter(([, value]) => value !== undefined && value !== null)
+    ) as PlanUsage;
+    await setDoc(doc(db, COLLECTIONS.students, studentId), { usage: clean }, { merge: true });
+    return { ok: true };
+  } catch (error) {
+    const code = (error as { code?: string })?.code || String(error);
+    return { ok: false, error: code };
   }
 };
 

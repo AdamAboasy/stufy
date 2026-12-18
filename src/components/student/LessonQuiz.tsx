@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { X, Check, AlertCircle, Sparkles, BookOpen, GraduationCap } from 'lucide-react';
 import {
   gradeQuiz,
@@ -8,6 +8,12 @@ import {
   type QuestionBank
 } from '../../lib/questions';
 import { dirProps } from '../../lib/bidi';
+import { cappedNotice } from '../../lib/tierGates';
+import type { SubscriptionPlan } from '../../types';
+import { LimitNotice } from './LimitNotice';
+
+/** امتحان = محاولة بتتحسب على الباقة. مراجعة = الأسئلة بتتعرض وتنكشف إجاباتها من غير تصحيح */
+export type QuizMode = 'exam' | 'review';
 
 interface Props {
   isArabic: boolean;
@@ -20,6 +26,16 @@ interface Props {
    * بتتنادى مرة واحدة لكل تصحيح، ومفيش أي بيانات تانية بتطلع منها.
    */
   onResult?: (result: { lessonId: string; lessonTitle: string; correct: number; total: number }) => void;
+  /** أقصى عدد أسئلة تتقدّم في المحاولة دي (حد الباقة). Infinity = كل أسئلة الدرس */
+  maxQuestions?: number;
+  /** المحاولة دي امتحان ولا مراجعة (باقة المجاني من غير امتحانات، وحد الامتحانات لما يخلص) */
+  mode?: QuizMode;
+  /** سطر بيشرح للطالب إيه اللي وقف أو إيه اللي قصّر الأسئلة */
+  notice?: string | null;
+  /** باقة الطالب: بيتبني منها سطر «بتشوف أول N سؤال من M» لما الأسئلة تتقصّ */
+  plan?: SubscriptionPlan;
+  /** عدد الأسئلة اللي اتقدّمت فعلاً. بيتنادى مرة واحدة عند فتح المحاولة */
+  onServed?: (count: number) => void;
 }
 
 /**
@@ -29,6 +45,10 @@ interface Props {
  * - «أسئلة الكتاب»: منقولة من كتاب الوزارة كما هي.
  * - «تدريب إضافي»: مولّدة من نص الدرس، ومكتوب عليها إنها مش من الوزارة.
  * الدرس اللي فيه مصدر واحد بس بيظهر بقسم واحد، من غير أي قسم فاضي.
+ *
+ * حدود الباقة بتتطبّق هنا عند نقطة العرض نفسها: `maxQuestions` بتقصّ الأسئلة
+ * اللي بتتقدّم للطالب (الأولوية للأسئلة المطبوعة وترتيب الدرس)، و`mode: 'review'`
+ * بيعرض الأسئلة للمراجعة من غير تصحيح لما الباقة تمنع امتحان.
  */
 /** عدّاد عربي سليم: «سؤال واحد» / «سؤالان» / «٣ أسئلة» بدل «1 سؤال» و«2 سؤالان» */
 const countLabel = (n: number): string => (n === 1 ? 'سؤال واحد' : n === 2 ? 'سؤالان' : `${n} أسئلة`);
@@ -67,10 +87,37 @@ interface QuizSection {
   open: GeneratedQuestion[];
 }
 
-export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTitle, onClose, onResult }) => {
+/**
+ * توزيع حد الباقة على الأقسام بترتيب الدرس: المطبوعة الأول بعدين التدريب،
+ * والمصحّح قبل المراجعة جوه كل قسم. اللي فاضل من الحد بينزل للقسم اللي بعده.
+ */
+const capSections = (sections: QuizSection[], maxQuestions: number): QuizSection[] => {
+  let left = Number.isFinite(maxQuestions) ? Math.max(0, Math.floor(maxQuestions)) : Infinity;
+  return sections.map(section => {
+    const graded = section.graded.slice(0, Math.max(0, left));
+    left -= graded.length;
+    const open = section.open.slice(0, Math.max(0, left));
+    left -= open.length;
+    return { ...section, graded, open };
+  });
+};
+
+export const LessonQuiz: React.FC<Props> = ({
+  isArabic,
+  bank,
+  lessonId,
+  lessonTitle,
+  onClose,
+  onResult,
+  maxQuestions = Infinity,
+  mode = 'exam',
+  notice = null,
+  plan,
+  onServed
+}) => {
   const split = useMemo(() => questionsBySourceForLesson(bank, lessonId), [bank, lessonId]);
 
-  const sections = useMemo<QuizSection[]>(() => {
+  const allSections = useMemo<QuizSection[]>(() => {
     const out: QuizSection[] = [];
     const printedTotal = split.printed.graded.length + split.printed.reviewed.length;
     const authoredTotal = split.authored.graded.length + split.authored.reviewed.length;
@@ -97,16 +144,42 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
     return out;
   }, [split, isArabic]);
 
+  const sections = useMemo(() => capSections(allSections, maxQuestions), [allSections, maxQuestions]);
   const questions = useMemo(() => sections.flatMap(s => s.graded), [sections]);
   const openQuestions = useMemo(() => sections.flatMap(s => s.open), [sections]);
+  /** كل اللي اتقدّم للطالب في المحاولة دي: المصحّح والمراجعة */
+  const served = useMemo(
+    () => sections.reduce((n, s) => n + s.graded.length + s.open.length, 0),
+    [sections]
+  );
+  /** إجمالي الدرس قبل حد الباقة، عشان السطر يقول «N من M» */
+  const lessonTotal = useMemo(
+    () => allSections.reduce((n, s) => n + s.graded.length + s.open.length, 0),
+    [allSections]
+  );
+  const capNote = plan ? cappedNotice(plan, served, lessonTotal, isArabic) : '';
+  const noticeText = [notice, capNote].filter(Boolean).join(' ');
+
+  // الأسئلة اتقدّمت فعلاً دلوقتي: بنبلّغ الأب مرة واحدة عشان العدّاد يتكتب مرة واحدة
+  const reported = useRef(false);
+  const servedRef = useRef(onServed);
+  servedRef.current = onServed;
+  useEffect(() => {
+    if (reported.current) return;
+    reported.current = true;
+    servedRef.current?.(served);
+  }, [served]);
+
   const [revealed, setRevealed] = useState<Record<string, boolean>>({});
   const [zoomed, setZoomed] = useState<string | null>(null);
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [result, setResult] = useState<ReturnType<typeof gradeQuiz> | null>(null);
 
+  const review = mode === 'review';
   const submit = () => {
     const graded = gradeQuiz(questions, answers);
     setResult(graded);
+    // تقارير ولي الأمر بتتبني على نفس التصحيح ده (من #105)، وبتتنادى مرة واحدة لكل محاولة
     if (graded.total > 0) {
       onResult?.({ lessonId, lessonTitle, correct: graded.correct, total: graded.total });
     }
@@ -168,7 +241,8 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
     });
   };
 
-  const renderOpen = (list: GeneratedQuestion[]) => {
+  /** سؤال بيتعرض وتنكشف إجابته: للمقالي في الامتحان، ولكل الأسئلة في وضع المراجعة */
+  const renderReveal = (list: GeneratedQuestion[], showOptions: boolean) => {
     const first = firstUse(list);
     return list.map((q, i) => (
       <div key={q.id} className="space-y-1.5">
@@ -176,6 +250,15 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
           <QuestionImage src={q.image} isArabic={isArabic} onZoom={setZoomed} />
         )}
         <p className="text-xs font-semibold text-slate-800 leading-relaxed" {...dirProps(q.prompt)}>{i + 1}. {q.prompt}</p>
+        {showOptions && q.options && q.options.length > 0 && (
+          <ul className="grid grid-cols-1 gap-1">
+            {q.options.map(opt => (
+              <li key={opt} className="min-h-[36px] px-3 py-1.5 rounded-xl border border-line bg-surface text-xs text-slate-700" {...dirProps(opt)}>
+                {opt}
+              </li>
+            ))}
+          </ul>
+        )}
         {revealed[q.id] ? (
           <div className="bg-surface border border-line rounded-xl px-3 py-2 space-y-1">
             <p className="text-[11px] text-slate-700 leading-relaxed" {...dirProps(q.answer)}>
@@ -205,9 +288,11 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
         <div className="flex items-start justify-between gap-3 border-b border-line px-4 py-3">
           <div>
             <h2 className="text-sm font-black text-slate-900">
-              {questions.length === 0
-                ? (isArabic ? 'راجع نفسك' : 'Review yourself')
-                : (isArabic ? 'اختبر نفسك' : 'Check yourself')}
+              {review
+                ? (isArabic ? 'مراجعة الدرس' : 'Lesson review')
+                : questions.length === 0
+                  ? (isArabic ? 'راجع نفسك' : 'Review yourself')
+                  : (isArabic ? 'اختبر نفسك' : 'Check yourself')}
             </h2>
             <p className="text-[11px] text-slate-500 mt-0.5">{lessonTitle}</p>
           </div>
@@ -215,6 +300,12 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
             <X className="w-4 h-4" aria-hidden="true" />
           </button>
         </div>
+
+        {noticeText && (
+          <div className="px-4 pt-3">
+            <LimitNotice text={noticeText} isArabic={isArabic} />
+          </div>
+        )}
 
         {sections.map(section => (
           <div key={section.key}>
@@ -224,14 +315,18 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
                 : <Sparkles className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />}
               <span>
                 <strong className="font-black">{section.title}</strong>
-                {' — '}
+                {' · '}
                 {section.note}
-                {section.graded.length > 0 && (
+                {section.graded.length + section.open.length > 0 && (
                   <span className="block text-[10px] opacity-80">
-                    {isArabic
-                      ? `${countLabel(section.graded.length)} بتتصحح آليًا`
-                      : `${section.graded.length} auto-marked`}
-                    {section.open.length > 0 && (isArabic
+                    {review
+                      ? (isArabic
+                          ? `${countLabel(section.graded.length + section.open.length)} للمراجعة`
+                          : `${section.graded.length + section.open.length} to review`)
+                      : (isArabic
+                          ? `${countLabel(section.graded.length)} بتتصحح آليًا`
+                          : `${section.graded.length} auto-marked`)}
+                    {!review && section.open.length > 0 && (isArabic
                       ? ` · ${countLabel(section.open.length)} للمراجعة`
                       : ` · ${section.open.length} to review`)}
                   </span>
@@ -239,20 +334,28 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
               </span>
             </div>
 
-            {section.graded.length > 0 && (
-              <div className="px-4 py-3 space-y-4">{renderGraded(section.graded)}</div>
-            )}
-
-            {section.open.length > 0 && (
-              <div className="px-4 pb-3 space-y-3 border-t border-line pt-3">
-                <p className="text-[11px] font-bold text-slate-700 inline-flex items-center gap-1">
-                  <GraduationCap className="w-3.5 h-3.5" aria-hidden="true" />
-                  {isArabic
-                    ? 'أسئلة مقالية — فكّر ثم اعرض الإجابة النموذجية'
-                    : 'Written questions — think, then reveal the model answer'}
-                </p>
-                {renderOpen(section.open)}
+            {review ? (
+              <div className="px-4 py-3 space-y-3">
+                {renderReveal([...section.graded, ...section.open], true)}
               </div>
+            ) : (
+              <>
+                {section.graded.length > 0 && (
+                  <div className="px-4 py-3 space-y-4">{renderGraded(section.graded)}</div>
+                )}
+
+                {section.open.length > 0 && (
+                  <div className="px-4 pb-3 space-y-3 border-t border-line pt-3">
+                    <p className="text-[11px] font-bold text-slate-700 inline-flex items-center gap-1">
+                      <GraduationCap className="w-3.5 h-3.5" aria-hidden="true" />
+                      {isArabic
+                        ? 'أسئلة مقالية — فكّر ثم اعرض الإجابة النموذجية'
+                        : 'Written questions — think, then reveal the model answer'}
+                    </p>
+                    {renderReveal(section.open, false)}
+                  </div>
+                )}
+              </>
             )}
           </div>
         ))}
@@ -277,7 +380,18 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
         )}
 
         <div className="sticky bottom-0 border-t border-line bg-surface-raised px-4 py-3">
-          {questions.length === 0 ? (
+          {review ? (
+            <div className="space-y-2">
+              <span className="block text-xs font-bold text-slate-800 leading-relaxed">
+                {isArabic
+                  ? `${countLabel(served)} للمراجعة. الإجابة بتظهر لما تضغط عليها.`
+                  : `${served} question${served === 1 ? '' : 's'} to review. Tap to reveal each answer.`}
+              </span>
+              <button onClick={onClose} className="w-full min-h-[44px] rounded-xl bg-brand-blue text-white text-xs font-bold">
+                {isArabic ? 'تمام' : 'Done'}
+              </button>
+            </div>
+          ) : questions.length === 0 ? (
             <div className="space-y-2">
               <span className="block text-xs font-bold text-slate-800 leading-relaxed">
                 {isArabic

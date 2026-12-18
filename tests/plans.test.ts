@@ -8,9 +8,10 @@ const DAY = 24 * 3600 * 1000;
 const now = new Date('2026-12-14T10:00:00Z').getTime();
 const iso = (offsetDays: number) => new Date(now + offsetDays * DAY).toISOString();
 
-test('plan limits: free 2, basic 4, pro 6, elite vip 8, elite unlimited', () => {
-  assert.deepEqual(PLAN_CATALOG.map(p => [p.id, p.maxSubjects]), [['Free', 2], ['Basic', 4], ['Pro', 6], ['Elite VIP', 8], ['Elite', Infinity]]);
-  assert.equal(subjectLimit({ subscriptionPlan: 'Pro', subscriptionExpiryDate: iso(10) }, now), 6);
+test('plan limits: free 2, basic 4, pro unlimited, elite vip 8, elite unlimited', () => {
+  // دحيح بقى من غير حد للمواد (قرار ١٧/١٢)، وVIP سايبة حد الـ8 لأنها باقة قديمة.
+  assert.deepEqual(PLAN_CATALOG.map(p => [p.id, p.maxSubjects]), [['Free', 2], ['Basic', 4], ['Pro', Infinity], ['Elite VIP', 8], ['Elite', Infinity]]);
+  assert.equal(subjectLimit({ subscriptionPlan: 'Pro', subscriptionExpiryDate: iso(10) }, now), Infinity);
 });
 
 test('expired paid plan or trial falls back to Free; Free never expires', () => {
@@ -85,7 +86,7 @@ test('trial runs on the chosen plan for three days, then falls back to Free', ()
   assert.equal(isTrial(trial(0)), true);
   assert.equal(isExpired(trial(0), now), false);
   assert.equal(effectivePlan(trial(0), now), 'Pro');
-  assert.equal(subjectLimit(trial(0), now), 6);
+  assert.equal(subjectLimit(trial(0), now), Infinity);
   assert.equal(daysLeft(trial(0), now), TRIAL_DAYS);
 
   // بعد يومين و١٢ ساعة: باقي يوم
@@ -154,9 +155,9 @@ test('display names: four tiers, Elite VIP shows as دحيح, stored values unto
   assert.equal(planDisplayName('Elite', true), 'بطل');
   // القيم المخزّنة زي ما هي — القواعد وأكواد التفعيل بتعتمد عليها
   assert.deepEqual(PLAN_CATALOG.map(p => p.id), ['Free', 'Basic', 'Pro', 'Elite VIP', 'Elite']);
-  // الاسم المعروض واحد لكن الحد مختلف: دحيح (Pro) ٦، دحيح (Elite VIP) ٨، بطل بلا حد
+  // الاسم المعروض واحد لكن الحد مختلف: دحيح (Pro) بلا حد من ١٨/١٢، دحيح (Elite VIP) ٨، بطل بلا حد
   assert.deepEqual(PLAN_CATALOG.map(p => [planDisplayName(p.id, true), p.maxSubjects]), [
-    ['مجاني', 2], ['شاطر', 4], ['دحيح', 6], ['دحيح', 8], ['بطل', Infinity]
+    ['مجاني', 2], ['شاطر', 4], ['دحيح', Infinity], ['دحيح', 8], ['بطل', Infinity]
   ]);
   // إنجليزي: الأسماء القديمة زي ما هي
   assert.equal(planDisplayName('Elite VIP', false), 'VIP');
@@ -165,7 +166,7 @@ test('display names: four tiers, Elite VIP shows as دحيح, stored values unto
 test('Elite VIP مش بتتباع، لكن اللي معاه كود قديم لسه بياخد ٨ مواد', () => {
   assert.deepEqual(SELLABLE_PLANS.map(p => p.id), ['Free', 'Basic', 'Pro', 'Elite']);
   assert.deepEqual(SELLABLE_PLANS.map(p => [planDisplayName(p.id, true), p.maxSubjects]), [
-    ['مجاني', 2], ['شاطر', 4], ['دحيح', 6], ['بطل', Infinity]
+    ['مجاني', 2], ['شاطر', 4], ['دحيح', Infinity], ['بطل', Infinity]
   ]);
   // القيمة المخزّنة فضلت موجودة في الكتالوج، فالحد بتاعها لسه ٨
   const holder = { subscriptionPlan: 'Elite VIP', subscriptionExpiryDate: '2027-06-01T00:00:00.000Z' };
