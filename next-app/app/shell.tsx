@@ -20,8 +20,11 @@ type NavItem = { href: string; label: string; allow: Role[] };
 
 const ADMIN: Role[] = ['admin', 'superadmin'];
 const EVERYONE: Role[] = ['guest', 'student', 'admin', 'superadmin'];
+/** ولي الأمر مالوش في شاشات الطالب: هو بيشوف صفحته هو بس */
+const PARENT_ONLY: Role[] = ['parent'];
 
 const NAV: NavItem[] = [
+  { href: '/parent_dashboard', label: 'متابعة ولي الأمر', allow: PARENT_ONLY },
   { href: '/student_dashboard', label: 'لوحة الطالب', allow: EVERYONE },
   { href: '/path-setup', label: 'مسارك', allow: EVERYONE },
   { href: '/questions', label: 'مراجعة الأسئلة', allow: ADMIN },
@@ -34,7 +37,7 @@ const NAV: NavItem[] = [
 ];
 
 /** شاشات قبل الدخول: مفيش هيدر ولا ناف — الزائر مالوش مسارات يتنقل بينها. */
-const BARE = ['/', '/register', '/activation_page'];
+const BARE = ['/', '/register', '/activation_page', '/parent_invite'];
 
 export function Shell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
@@ -88,7 +91,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
               );
             })}
           </TabList>
-          {session && (role === 'admin' || role === 'superadmin') && (
+          {session && (role === 'admin' || role === 'superadmin' || role === 'parent') && (
             <Button
               variant="secondary"
               size="icon"

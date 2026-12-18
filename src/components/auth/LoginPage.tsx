@@ -60,6 +60,8 @@ export interface LoginPageProps {
   /** تسجيل بالمعالج: ينشئ الحساب «مستني كود التفعيل» ويبعت الإيميل */
   onRegisterPending?: (p: RegistrationPayload) => Promise<{ success: boolean; error?: string }>;
   onGoToActivation: () => void;
+  /** ولي الأمر: صفحة استخدام كود الدعوة */
+  onGoToParent?: () => void;
   onToggleLanguage?: () => void;
 }
 
@@ -71,6 +73,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   onAdminPasswordReset,
   onRegisterStudent,
   onRegisterPending,
+  onGoToParent,
   onToggleLanguage
 }) => {
   // دخول الإدارة مش معلن على الشاشة العامة: نفس الشاشة ونفس الصلاحيات،
@@ -749,6 +752,20 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                 </>
               )}
             </button>
+
+            {/* ولي الأمر: بيدخل بكود الدعوة اللي وصله من ابنه، ويحدد كلمة مروره بنفسه */}
+            {role === 'STUDENT' && studentAuthMode === 'signin' && onGoToParent && (
+              <button
+                type="button"
+                onClick={onGoToParent}
+                className="w-full min-h-[44px] rounded-xl border border-brand-blue/40 bg-brand-blue/5 hover:bg-brand-blue/10 text-brand-blue-dark text-xs font-bold flex items-center justify-center gap-1.5"
+              >
+                <Users aria-hidden="true" className="w-3.5 h-3.5" />
+                <span>
+                  {isArabic ? 'ولي أمر؟ عندك كود دعوة — ادخل من هنا' : 'A parent? Enter your invite code here'}
+                </span>
+              </button>
+            )}
           </form>
           )}
 

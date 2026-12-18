@@ -14,7 +14,7 @@ import { createContext, useContext, useEffect, useRef, useState } from 'react';
 import { useQueryClient } from '@tanstack/react-query';
 import { watchSession, getCurrentAuthUser, isAdminRole, type AppSession } from '../../src/lib/authService';
 
-export type Role = 'guest' | 'student' | 'admin' | 'superadmin';
+export type Role = 'guest' | 'student' | 'parent' | 'admin' | 'superadmin';
 
 export interface SessionState {
   status: 'loading' | 'ready';
@@ -29,6 +29,8 @@ const PREVIEW_KEY = 'ssp.next.role';
 const roleOf = (session: AppSession | null): Role => {
   if (!session) return 'guest';
   if (session.role === 'SUPER_ADMIN') return 'superadmin';
+  // ولي الأمر مش أدمن ومش طالب: بيقرا ملف طالبه هو بس
+  if (session.role === 'PARENT') return 'parent';
   return isAdminRole(session.role) ? 'admin' : 'student';
 };
 

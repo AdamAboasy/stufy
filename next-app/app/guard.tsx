@@ -12,8 +12,17 @@ import { useSession, type Role } from './session';
 const ROLE_AR: Record<Role, string> = {
   guest: 'مش داخل',
   student: 'طالب',
+  parent: 'ولي أمر',
   admin: 'أدمن',
   superadmin: 'أدمن أعلى'
+};
+
+const HOME_OF: Record<Role, string> = {
+  guest: '/',
+  student: '/student_dashboard',
+  parent: '/parent_dashboard',
+  admin: '/students',
+  superadmin: '/students'
 };
 
 export function RequireRole({
@@ -45,10 +54,10 @@ export function RequireRole({
           {note || 'الشاشة دي محتاجة صلاحية أدمن.'} دورك الحالي: <b>{ROLE_AR[role]}</b>.
         </p>
         <Link
-          href={role === 'student' ? '/student_dashboard' : '/'}
+          href={HOME_OF[role]}
           className="inline-flex min-h-[44px] items-center px-4 rounded-xl bg-brand-blue text-white text-xs font-bold"
         >
-          {role === 'student' ? 'روح لصفحتك' : 'روح لصفحة الدخول'}
+          {role === 'student' || role === 'parent' ? 'روح لصفحتك' : 'روح لصفحة الدخول'}
         </Link>
       </div>
     );

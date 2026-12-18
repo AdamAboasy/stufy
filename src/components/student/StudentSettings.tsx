@@ -32,6 +32,8 @@ import {
   X
 } from 'lucide-react';
 
+import { ParentInviteCard } from '../parent/ParentInviteCard';
+
 interface StudentSettingsProps {
   student: Student;
   isArabic: boolean;
@@ -352,6 +354,16 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
       </div>
 
       <ReminderSettings student={student} isArabic={isArabic} onSave={onSave} />
+
+      {/* دعوة ولي الأمر — بتظهر لباقة «بطل» بعد ما الطالب يعملها، عشان الكود
+          ما يضيعش ويقدر يبعته تاني أو يعمل كود جديد */}
+      {student.parentInvite?.code && (
+        <ParentInviteCard
+          student={student}
+          isArabic={isArabic}
+          onUpdated={invite => onSave({ ...student, parentInvite: invite })}
+        />
+      )}
 
       {/* Account meta */}
       <div className="panel rounded-2xl border border-slate-200 p-4 text-[11px] text-slate-500 space-y-1.5">

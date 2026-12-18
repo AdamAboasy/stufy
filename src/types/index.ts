@@ -1,6 +1,7 @@
 export type Language = 'ar' | 'en';
 export type ThemeMode = 'dark' | 'light';
-export type UserRole = 'SUPER_ADMIN' | 'STUDENT' | 'STUDENT_ADMIN';
+/** PARENT = حساب ولي أمر مربوط بطالب واحد أو أكتر (بياخد قراءة بس) */
+export type UserRole = 'SUPER_ADMIN' | 'STUDENT' | 'STUDENT_ADMIN' | 'PARENT';
 
 export type Gender = 'male' | 'female';
 
@@ -129,6 +130,9 @@ export interface PerformanceReport {
    ============================================================ */
 
 export interface StudySession {
+  /** المادة اللي الجلسة بتخصها — بيحطها المُخطِّط؛ خطط قديمة ممكن ما يكونش فيها */
+  subjectId?: string;
+  subjectNameAr?: string;
   id: string;
   dayIndex: number;          // 0-based day offset from plan start
   date: string;              // YYYY-MM-DD
@@ -301,6 +305,14 @@ export interface Student {
   studyProfile?: StudyProfile | null;
   /** المسار الدراسي من صفحة الإعدادات (لغات/عربي، النظام، الشعبة والمسار) */
   academicPath?: AcademicPath;
+  /**
+   * دعوة ولي الأمر: البيانات اللي الطالب كتبها + كود الدعوة اللي بيبعته لولي
+   * أمره. وجود الكود = الطالب خلّص خطوته الإلزامية (مش لازم ولي الأمر يقبل
+   * عشان الطالب يكمّل — الباقة مستقلة عن ده).
+   */
+  parentInvite?: StudentParentInvite | null;
+  /** نتائج اختبارات الدروس — أساس تقارير ولي الأمر */
+  quizResults?: QuizResult[];
   /** عدد ساعات المذاكرة اليومية اللي اختارها وقت التسجيل (يبدأ منها معالج الخطة) */
   preferredDailyHours?: number;
   /** الحساب اتعمل بس لسه مستني كود التفعيل — التطبيق مقفول لحد ما يدخل الكود */
@@ -334,6 +346,72 @@ export interface StudentPresence {
   /** الدرس المفتوح، لو الطالب جوه درس بعينه */
   lessonId?: string;
   /** وقت النبضة ISO */
+  at: string;
+}
+
+export type ParentInviteStatus = 'pending' | 'redeemed' | 'revoked';
+
+/**
+ * دعوة ولي الأمر — مستندها في `parentInvites/{code}`. الكود هو التصريح:
+ * مين معاه الكود يقدر يفتح حساب ولي أمر مربوط بالطالب ده.
+ */
+export interface ParentInvite {
+  code: string;
+  studentId: string;
+  /** الإيميل اللي الحساب لازم يتعمل بيه — مفيش هوية تانية مقبولة */
+  email: string;
+  nameAr: string;
+  nameEn: string;
+  phone: string;
+  status: ParentInviteStatus;
+  /** الطالب اللي عمل الدعوة — هو اللي يقدر يلغيها */
+  createdByUid: string;
+  createdAt?: unknown;
+  expiresAt: string;
+  redeemedByUid?: string;
+  redeemedAt?: string;
+}
+
+/**
+ * حساب ولي الأمر: مستنده في `parents/{uid}` وده نفس الـ uid بتاع Firebase Auth.
+ * كلمة المرور مش هنا ولا في أي مكان عندنا — بتتخزن عند Firebase Auth بس.
+ */
+export interface ParentAccount {
+  uid: string;
+  email: string;
+  nameAr: string;
+  nameEn: string;
+  phone: string;
+  /** الطلبة اللي ولي الأمر ده يقدر يقرا ملفاتهم (الأخوات بيشتركوا في نفس الحساب) */
+  studentIds: string[];
+  /** الطالب اللي عمل الدعوة — هو اللي يقدر يلغي الوصول */
+  createdByUid: string;
+  /** كود الدعوة اللي الحساب اتفتح بيه */
+  inviteCode: string;
+  /** active = الوصول شغال؛ revoked = الطالب لغى الوصول */
+  status: 'active' | 'revoked';
+  createdAt?: unknown;
+}
+
+/** نسخة الدعوة اللي بتتخزن على ملف الطالب — من غير أي كلمة مرور */
+export interface StudentParentInvite {
+  code: string;
+  email: string;
+  nameAr: string;
+  nameEn: string;
+  phone: string;
+  status: ParentInviteStatus;
+  /** وقت إنشاء الدعوة ISO */
+  createdAt: string;
+}
+
+/** نتيجة اختبار درس — بتتسجل لما الطالب يخلص كويز، وأساس تقارير الامتحانات */
+export interface QuizResult {
+  lessonId: string;
+  lessonTitle: string;
+  correct: number;
+  total: number;
+  /** وقت الإنهاء ISO */
   at: string;
 }
 
@@ -379,6 +457,8 @@ export type ViewTab =
   | 'questions'
   | 'activation_page'
   | 'student_dashboard'
+  | 'parent_dashboard'
+  | 'parent_redeem'
   | 'login';
 
 export interface AcademicStageOption {

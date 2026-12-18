@@ -106,6 +106,7 @@ export default function Page() {
           return result;
         }}
         onGoToActivation={() => router.push('/activation_page')}
+        onGoToParent={() => router.push('/parent_invite')}
       />
     </div>
   );

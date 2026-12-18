@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef, lazy, Suspense } from 'react';
 import { pathLabelForReport } from './data/academicPath';
-import { Student, AuditLog, ViewTab, UserRole, GeneratedActivationCode, SubscriptionPlan, Gender, GeneratedPlan, StudyProfile, AcademicPath } from './types';
+import { Student, AuditLog, ViewTab, UserRole, GeneratedActivationCode, SubscriptionPlan, Gender, GeneratedPlan, StudyProfile, AcademicPath, ParentAccount } from './types';
 import { findAcademicStage } from './data/academicStages';
 import { Logo } from './components/brand/Logo';
 import { Button } from './components/ui/button';
@@ -62,6 +62,12 @@ import { wipeAllAppData } from './lib/wipeService';
 import { DAY_MS, TRIAL_DAYS, codeExpiry } from './lib/plans';
 import { verifyCaptcha, captchaFailedMessage } from './lib/recaptcha';
 import { PendingActivationPage } from './components/student/PendingActivationPage';
+import { ParentSetupPage } from './components/parent/ParentSetupPage';
+import { ParentDashboardView } from './components/parent/ParentDashboardView';
+import { ParentInviteRedeemPage } from './components/parent/ParentInviteRedeemPage';
+import { ParentVerifyEmailPage } from './components/parent/ParentVerifyEmailPage';
+import { createParentInvite, subscribeParentAccount } from './lib/parentsService';
+import { needsParentSetup, type ParentDraft } from './lib/parentAccount';
 import { AdminInvites } from './components/admin/AdminInvites';
 import { AdminInviteAccept } from './components/auth/AdminInviteAccept';
 import { getInviteTokenFromUrl } from './lib/invites';
@@ -69,6 +75,8 @@ import { isWizardOpen } from './lib/uiFlags';
 import type { RegistrationPayload } from './components/auth/RegistrationWizard';
 import {
   watchSession,
+  refreshOwnVerification,
+  resendOwnVerification,
   adminSignIn,
   adminSignOut,
   sendAdminPasswordReset,
@@ -155,6 +163,11 @@ export const App: React.FC = () => {
 
   // Currently logged-in student session (resolved from the shared DB)
   const [currentStudent, setCurrentStudent] = useState<Student | null>(null);
+  /** حساب ولي الأمر لما الجلسة تكون دور PARENT */
+  const [parentProfile, setParentProfile] = useState<ParentAccount | null>(null);
+  // بعد ما ولي الأمر يتسجل، شاشة «تم التسجيل بنجاح» لازم تفضل معروضة لحد ما
+  // الطالب يدوس «تمام» — فالبوابة بتقفل بالعلم ده، مش بتحديث الملف وحده.
+  const [parentSetupComplete, setParentSetupComplete] = useState(false);
   const [pendingEmailSent, setPendingEmailSent] = useState<boolean | null>(null);
 
   const [auditLogs, setAuditLogs] = useState<AuditLog[]>([]);
@@ -234,12 +247,13 @@ export const App: React.FC = () => {
       if (isWizardOpen()) return;
 
       const isAdmin = isAdminRole(next.role);
+      const isParent = next.role === 'PARENT';
       setActiveTab(prev => {
         if (prev !== 'login') return prev; // المستخدم فتح حاجة بنفسه قبل ما الجلسة ترجع
         const saved = savedUiRef.current?.tab;
         let restored: ViewTab | null = null;
         if (saved && saved !== 'login') {
-          if (saved === 'activation_page' || saved === 'student_dashboard') {
+          if (saved === 'activation_page' || saved === 'student_dashboard' || saved === 'parent_dashboard') {
             restored = saved;
           } else if (saved === 'delete_students') {
             restored = next.role === 'SUPER_ADMIN' ? 'delete_students' : isAdmin ? 'students' : null;
@@ -247,6 +261,7 @@ export const App: React.FC = () => {
             restored = saved; // students / code_generator / audit_logs
           }
         }
+        if (isParent) return 'parent_dashboard';
         return restored || (isAdmin ? 'students' : 'student_dashboard');
       });
     });
@@ -281,6 +296,19 @@ export const App: React.FC = () => {
     );
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [authReady, session?.uid]);
+
+  // حساب ولي الأمر: بنقرا مستنده عشان نعرف اسمه (والطلبة المرتبطين بيه)
+  useEffect(() => {
+    if (session?.role !== 'PARENT') {
+      setParentProfile(null);
+      return;
+    }
+    return subscribeParentAccount(
+      session.uid,
+      parent => setParentProfile(parent),
+      error => console.warn('[parents] profile listener', error)
+    );
+  }, [session?.uid, session?.role]);
 
   // مزامنة ملف الطالب مع القائمة الحيّة — للأدمن بس (الطالب عنده اشتراك مباشر)
   useEffect(() => {
@@ -409,6 +437,14 @@ export const App: React.FC = () => {
     const authResult = await studentSignIn(clean, password, isArabic);
     if (!authResult.ok) {
       return { success: false, error: authResult.error };
+    }
+
+    // ولي الأمر بيدخل من نفس الفورم، ودوره بييجي من مستند `parents/{uid}`
+    if (authResult.session?.role === 'PARENT') {
+      setCurrentRole('PARENT');
+      setActiveTab('parent_dashboard');
+      showToast(isArabic ? 'أهلاً بك، دي صفحة متابعة ابنك.' : "Welcome, this is your child's follow-up page.");
+      return { success: true };
     }
 
     // ملف الطالب معرّفه = uid بتاعه، فبنقرأه مباشرة (قواعد الأمان بتسمح له بذلك)
@@ -844,6 +880,7 @@ export const App: React.FC = () => {
     localStorage.removeItem('ssp_student_id');
     localStorage.removeItem('ssp_student_email');
     setCurrentStudent(null);
+    setParentProfile(null);
     setActiveTab('login');
     showToast(
       isArabic
@@ -906,6 +943,37 @@ export const App: React.FC = () => {
   };
 
   // Student Redeemed Code Handler: Immediately transitions to Student Home Page
+  /**
+   * صفحة ولي الأمر: بيعمل حساب Firebase Auth لولي الأمر ويربطه بملف الطالب.
+   * لو الطالب قفل الصفحة في النص، باقته «بطل» زي ما هي والصفحة ترجع له.
+   */
+  const handleParentSubmit = async (
+    draft: ParentDraft
+  ): Promise<{ ok: boolean; error?: string; code?: string }> => {
+    if (!currentStudent) return { ok: false, error: 'parent-not-elite' };
+    const result = await createParentInvite(currentStudent.id, draft);
+    if (!result.ok || !result.code) return { ok: false, error: result.error || 'unknown' };
+    const code = result.code;
+    setCurrentStudent(prev =>
+      prev
+        ? {
+            ...prev,
+            parentInvite: {
+              code,
+              email: draft.email.trim().toLowerCase(),
+              nameAr: draft.nameAr.trim(),
+              nameEn: draft.nameEn.trim(),
+              phone: draft.phone.replace(/[\s-]/g, ''),
+              status: 'pending',
+              createdAt: new Date().toISOString()
+            }
+          }
+        : prev
+    );
+    setParentSetupComplete(true);
+    return { ok: true, code };
+  };
+
   const handleStudentRedeemCode = async (
     redeemedCodeString: string,
     matchedPlan?: string,
@@ -1466,6 +1534,7 @@ export const App: React.FC = () => {
         onRegisterStudent={handleRegisterStudent}
         onRegisterPending={handleRegisterPending}
         onGoToActivation={() => setActiveTab('activation_page')}
+        onGoToParent={() => setActiveTab('parent_redeem')}
         onToggleLanguage={toggleLanguage}
       />
     );
@@ -1484,6 +1553,64 @@ export const App: React.FC = () => {
     );
   }
 
+  // ولي الأمر بيستخدم كود الدعوة من هنا (قبل أي دخول)
+  if (activeTab === 'parent_redeem') {
+    return (
+      <ParentInviteRedeemPage
+        isArabic={isArabic}
+        onBack={() => setActiveTab('login')}
+        onDone={() => setActiveTab('login')}
+      />
+    );
+  }
+
+  // ولي الأمر اللي لسه ما أكدش بريده: مفيش وصول لملف الطالب قبل كده
+  if (session?.role === 'PARENT' && session.emailVerified === false) {
+    return (
+      <ParentVerifyEmailPage
+        email={session.email}
+        isArabic={isArabic}
+        onVerified={() => setSession(prev => (prev ? { ...prev, emailVerified: true } : prev))}
+        onLogout={handleLogout}
+      />
+    );
+  }
+
+  // متابعة ولي الأمر لباقة «بطل» بس: الصفحة إلزامية وبتفضل ترجع لحد ما تتم.
+  // الباقة نفسها مش مربوطة بيها: لو الطالب قفلها، باقته زي ما هي.
+  if (
+    !canSeeAdminPanel &&
+    session?.role !== 'PARENT' &&
+    currentStudent &&
+    !parentSetupComplete &&
+    needsParentSetup(currentStudent)
+  ) {
+    return (
+      <ParentSetupPage
+        student={currentStudent}
+        isArabic={isArabic}
+        onSubmit={handleParentSubmit}
+        onLogout={handleLogout}
+        onDone={() => {
+          setParentSetupComplete(false);
+          setActiveTab('student_dashboard');
+        }}
+      />
+    );
+  }
+
+  // لوحة ولي الأمر: قراءة فقط لملف الطالب المرتبط بالحساب (قواعد Firestore هي الحارس)
+  if (activeTab === 'parent_dashboard' && session?.role === 'PARENT') {
+    return (
+      <ParentDashboardView
+        parent={parentProfile}
+        student={currentStudent}
+        isArabic={isArabic}
+        onLogout={handleLogout}
+      />
+    );
+  }
+
   // IF ON LOGIN PAGE:
   if (activeTab === 'login') {
     return (
@@ -1496,6 +1623,7 @@ export const App: React.FC = () => {
         onRegisterStudent={handleRegisterStudent}
         onRegisterPending={handleRegisterPending}
         onGoToActivation={() => setActiveTab('activation_page')}
+        onGoToParent={() => setActiveTab('parent_redeem')}
         onToggleLanguage={toggleLanguage}
       />
     );
@@ -1548,6 +1676,7 @@ export const App: React.FC = () => {
           onRegisterStudent={handleRegisterStudent}
           onRegisterPending={handleRegisterPending}
           onGoToActivation={() => setActiveTab('activation_page')}
+          onGoToParent={() => setActiveTab('parent_redeem')}
           onToggleLanguage={toggleLanguage}
         />
       );

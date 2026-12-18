@@ -11,6 +11,7 @@ import { TodayScreen } from './TodayScreen';
 import { PlanScreen } from './PlanScreen';
 import { CurriculumScreen } from './CurriculumScreen';
 import { buildTodayNote } from '../../lib/todayNote';
+import { appendQuizResult } from '../../lib/quizHistory';
 import { track } from '../../lib/analytics';
 import { subscribeHidden } from '../../lib/questionOverrides';
 import type { HiddenByLesson } from '../../lib/questionIndex';
@@ -160,6 +161,21 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
         minutes: session.durationMinutes,
         completed: true
       });
+    }
+  };
+
+  /**
+   * نتيجة اختبار درس: بتتضاف لملف الطالب (آخر ٢٠٠ نتيجة بس — الملف مش سجل دائم).
+   * دي البيانات الوحيدة اللي بتخلي «نتائج الاختبارات» في تقرير ولي الأمر حقيقية.
+   */
+  const handleQuizResult = (result: { lessonId: string; lessonTitle: string; correct: number; total: number }) => {
+    if (!onUpdateStudent) return;
+    // الاختبار نفسه خلص وعرض نتيجته قبل السطر ده. الحفظ هنا مش شرط لعرض
+    // النتيجة، ولو فشل (شبكة/قواعد) مابنكسرش حاجة في وش الطالب.
+    try {
+      onUpdateStudent({ ...activeStudent, quizResults: appendQuizResult(activeStudent.quizResults, result) });
+    } catch (error) {
+      console.warn('[quiz] could not record result', error);
     }
   };
 
@@ -407,6 +423,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                 const base = activeStudent.academicPath || { languageTrack: 'arabic' as const, system: 'general' as const };
                 onUpdateStudent({ ...activeStudent, academicPath: { ...base, religiousEducation: choice } });
               }}
+              onQuizResult={handleQuizResult}
             />
           </React.Suspense>
         )}
