@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  PLAN_CATALOG, SELLABLE_PLANS, SUPPORT_EMAIL, TRIAL_DAYS, clampSubjects, codeExpiry, daysLeft, effectivePlan, isExpired, isTrial, planDisplayName, planRequestUrl, subjectLimit
+  PLAN_CATALOG, PLAN_LADDER, PLAN_LIMITS, SELLABLE_PLANS, SUPPORT_EMAIL, TRIAL_DAYS, clampSubjects, codeExpiry, daysLeft, effectivePlan, isExpired, isTrial, planDisplayName, planFeatures, planRequestUrl, subjectLimit
 } from '../src/lib/plans.ts';
 
 const DAY = 24 * 3600 * 1000;
@@ -172,4 +172,63 @@ test('Elite VIP مش بتتباع، لكن اللي معاه كود قديم ل�
   const holder = { subscriptionPlan: 'Elite VIP', subscriptionExpiryDate: '2027-06-01T00:00:00.000Z' };
   assert.equal(subjectLimit(holder, now), 8);
   assert.equal(planDisplayName('Elite VIP', true), 'دحيح');
+});
+
+
+test('the plan card shows four lines, same order on every card', () => {
+  const keys = planFeatures('Free').map(line => line.key);
+  assert.deepEqual(keys, ['subjects', 'questions', 'exams', 'parent']);
+  for (const plan of PLAN_LADDER) {
+    const lines = planFeatures(plan);
+    assert.equal(lines.length, 4, plan);
+    assert.deepEqual(lines.map(line => line.key), keys, `${plan}: ترتيب مختلف`);
+    for (const line of lines) {
+      assert.ok(line.labelAr && line.labelEn, `${plan}/${line.key}: لابل ناقص`);
+      assert.ok(line.valueAr && line.valueEn, `${plan}/${line.key}: قيمة ناقصة`);
+    }
+  }
+});
+
+test('every line on the card is built from PLAN_LIMITS, not from copy', () => {
+  const free = planFeatures('Free');
+  assert.equal(free[0].valueAr, 'مادتين');
+  assert.equal(free[0].valueEn, '2 subjects');
+  assert.match(free[1].valueAr, /10/);
+  assert.equal(free[2].included, false); // مجاني من غير امتحانات فعلًا
+  assert.match(free[2].valueAr, /بدون امتحانات/);
+  assert.equal(free[3].included, false);
+
+  const basic = planFeatures('Basic');
+  assert.match(basic[0].valueAr, /4/);
+  assert.match(basic[1].valueAr, /60/);
+  assert.equal(basic[2].included, true);
+  assert.match(basic[2].valueAr, /امتحانان في الشهر/);
+  assert.equal(basic[3].included, false);
+
+  const pro = planFeatures('Pro');
+  assert.match(pro[0].valueAr, /كل موادك/);
+  assert.match(pro[1].valueAr, /كل أسئلة الدرس/);
+  assert.match(pro[2].valueAr, /امتحان كل أسبوع/);
+
+  const elite = planFeatures('Elite');
+  assert.match(elite[2].valueAr, /3 امتحانات في الأسبوع/);
+  assert.equal(elite[3].included, true);
+
+  // العلم اللي في السطر هو نفس اللي البوابة بتقراه — مفيش سطر بيدّعي حاجة مش مفعّلة
+  for (const plan of PLAN_LADDER) {
+    assert.equal(planFeatures(plan)[3].included, PLAN_LIMITS[plan].parentReports, plan);
+    const noExams = PLAN_LIMITS[plan].maxExamsPerMonth === 0 && PLAN_LIMITS[plan].maxExamsPerWeek === 0;
+    assert.equal(planFeatures(plan)[2].included, !noExams, plan);
+  }
+});
+
+test('the line a tier adds over the one below it is the one marked as more', () => {
+  // مجاني أول السلّم: مفيش حاجة «زيادة»
+  assert.deepEqual(planFeatures('Free').map(l => l.highlighted), [false, false, false, false]);
+  // شاطر: مواد أكتر وأسئلة أكتر وامتحانات — ولي الأمر لسه لأ
+  assert.deepEqual(planFeatures('Basic').map(l => l.highlighted), [true, true, true, false]);
+  // دحيح: كل المواد وكل الأسئلة
+  assert.deepEqual(planFeatures('Pro').map(l => l.highlighted), [true, true, true, false]);
+  // بطل: المواد والأسئلة خلاص بلا حد عند دحيح، فالزيادة في الامتحانات وولي الأمر
+  assert.deepEqual(planFeatures('Elite').map(l => l.highlighted), [false, false, true, true]);
 });

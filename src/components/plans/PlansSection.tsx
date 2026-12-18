@@ -1,12 +1,11 @@
 import React, { useState } from 'react';
-import { Check, Play, Mail } from 'lucide-react';
+import { Check, Play, Mail, X } from 'lucide-react';
 import type { SubscriptionPlan } from '../../types';
 import {
   SELLABLE_PLANS,
   planDisplayName,
+  planFeatures,
   TRIAL_DAYS,
-  isUnlimited,
-  limitLabel,
   planRequestUrl,
   type WhatsAppWho
 } from '../../lib/plans';
@@ -15,7 +14,7 @@ import { DURATIONS, monthLabel, priceFor, savingsPercent } from '../../lib/prici
 /**
  * الأسماء المعروضة أربع فئات: مجاني · شاطر · دحيح · بطل.
  * القيم المخزّنة خمسة (Free/Basic/Pro/Elite VIP/Elite) — `Pro` و`Elite VIP`
- * الاتنين بيتعرضوا «دحيح» ويفرقوا في الحد (٦ مواد / ٨ مواد).
+ * الاتنين بيتعرضوا «دحيح» ويفرقوا في الحد (كل المواد / ٨ مواد).
  * المصدر الواحد للأسماء: `planDisplayName` في `lib/plans`.
  */
 const TIER_LABEL = (id: string): string => planDisplayName(id, true);
@@ -88,24 +87,39 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
                 )}
               </div>
 
-              <div className="text-lg font-black text-slate-900">
-                {limitLabel(plan.maxSubjects, isArabic)}
-                {!isUnlimited(plan.maxSubjects) && (
-                  <span className="text-xs font-bold text-slate-500 mx-1">{isArabic ? 'مواد كحد أقصى' : 'subjects max'}</span>
-                )}
-              </div>
-
-              <ul className="text-xs text-slate-600 space-y-1">
-                <li className="flex items-center gap-1.5">
-                  <Check aria-hidden="true" className="w-3.5 h-3.5 text-emerald-700 shrink-0" />
-                  {isArabic ? 'خطة من كتاب الوزارة بدروسه وصفحاته' : 'Plan built from the ministry book'}
-                </li>
-                <li className="flex items-center gap-1.5">
-                  <Check aria-hidden="true" className="w-3.5 h-3.5 text-emerald-700 shrink-0" />
-                  {isUnlimited(plan.maxSubjects)
-                    ? isArabic ? 'كل مواد سنتك، حتى الاختيارية، من غير حد' : 'Every subject, optional ones too, no limit'
-                    : isArabic ? 'تقدر تختار أقل من الحد' : 'Pick fewer if you like'}
-                </li>
+              {/* أربع سطور بنفس الترتيب على كل كارت: اللي بيزيد عن الباقة اللي قبلها بيتعلّم */}
+              <ul className="text-xs space-y-1.5">
+                {planFeatures(plan.id).map(feature => {
+                  const label = isArabic ? feature.labelAr : feature.labelEn;
+                  const value = isArabic ? feature.valueAr : feature.valueEn;
+                  const tone = feature.highlighted
+                    ? 'bg-emerald-50 border-emerald-200'
+                    : feature.included
+                    ? 'bg-surface border-line'
+                    : 'bg-surface border-line opacity-70';
+                  return (
+                    <li key={feature.key} className={`flex items-start gap-2 rounded-xl border px-2 py-1.5 ${tone}`}>
+                      {feature.included ? (
+                        <Check aria-hidden="true" className={`w-3.5 h-3.5 shrink-0 mt-0.5 ${feature.highlighted ? 'text-emerald-700' : 'text-slate-500'}`} />
+                      ) : (
+                        <X aria-hidden="true" className="w-3.5 h-3.5 shrink-0 mt-0.5 text-slate-400" />
+                      )}
+                      <span className="flex-1 leading-tight">
+                        <span className="flex items-center gap-1.5">
+                          <span className="text-[10px] font-bold text-slate-500">{label}</span>
+                          {feature.highlighted && (
+                            <span className="rounded-full bg-emerald-600 px-1.5 py-px text-[10px] font-black text-white">
+                              {isArabic ? 'أكثر' : 'more'}
+                            </span>
+                          )}
+                        </span>
+                        <span className={`block font-bold ${feature.highlighted ? 'text-emerald-900' : feature.included ? 'text-slate-800' : 'text-slate-400'}`}>
+                          {value}
+                        </span>
+                      </span>
+                    </li>
+                  );
+                })}
               </ul>
 
               {free ? (
@@ -144,7 +158,7 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
                         >
                           <span className="text-xs font-bold text-slate-700 leading-tight">{monthLabel(d, isArabic)}</span>
                           <span className="text-xs font-black text-slate-900">{priceFor(plan.id, d)}</span>
-                          {save > 0 && <span className="text-[10px] text-emerald-700">-{save}%</span>}
+                          {save > 0 && <span dir="ltr" className="text-[10px] text-emerald-700">-{save}%</span>}
                         </button>
                       );
                     })}
