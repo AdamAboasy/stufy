@@ -98,13 +98,36 @@ test('subjectIds فاضية = نفس سلوك المسار القديم بالظ
   assert.equal(total(islamic), 12900);
 });
 
-test('النظام والمرحلة لسه بيفلتروا: أزهر تانية ١٢ بنك / ٣,٨٦٠ مش ٥٥ / ٢٦,٧٤٣', () => {
+test('النظام والمرحلة لسه بيفلتروا: أزهر تانية ١٢ بنك / ٣,٨٦٠', () => {
   const azhar = banksForStudent(banks, { stageId: 'sec-2', system: 'azhar' });
   assert.equal(azhar.length, 12);
   assert.equal(total(azhar), 3860);
-  const stageOnly = banksForStudent(banks, { stageId: 'sec-2' });
-  assert.equal(stageOnly.length, 55);
-  assert.equal(total(stageOnly), 26743);
+});
+
+test('طالب من غير مسار: بنوك عام بس — نفس صف «عام»، مش اتحاد النظامين', () => {
+  for (const stageId of ['prep-2', 'prep-3', 'sec-1', 'sec-2', 'sec-3']) {
+    const noSystem = banksForStudent(banks, { stageId });
+    const general = banksForStudent(banks, { stageId, system: 'general' });
+    assert.deepEqual(
+      noSystem.map(bank => bank.bookKey),
+      general.map(bank => bank.bookKey),
+      `${stageId}: من غير مسار مش نفس صف «عام»`
+    );
+    assert.ok(
+      noSystem.every(bank => partsOf(bank.bookKey).prefix !== 'a'),
+      `${stageId}: بنك أزهري ظهر لطالب من غير مسار`
+    );
+    assert.ok(
+      noSystem.every(bank => partsOf(bank.bookKey).prefix !== 'b'),
+      `${stageId}: بنك بكالوريا ظهر لطالب من غير مسار`
+    );
+  }
+
+  // نفس الحاجة لما النظام يتبعت null صريح (الحساب القديم من غير academicPath)
+  const sec2 = banksForStudent(banks, { stageId: 'sec-2', system: null });
+  assert.equal(sec2.length, 20);
+  assert.equal(total(sec2), 4843);
+  assert.notEqual(total(sec2), 26743); // الاتحاد اللي كان بيحصل قبل الإصلاح
 });
 
 test('الدين بيتفلتر حتى لو المادة نفسها في قايمة اختياره', () => {

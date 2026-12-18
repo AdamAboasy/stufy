@@ -12,7 +12,9 @@
  * القواعد، وكل واحدة ليها سبب:
  * 1. المرحلة: بنك مرحلة تانية بيتشال.
  * 2. النظام: البادئة هي الحقيقة — `g` عام · `a` أزهر · `b` بكالوريا. بنك بادئته
- *    مش معروفة بيفضل ظاهر بدل ما يختفي بالغلط.
+ *    مش معروفة بيفضل ظاهر بدل ما يختفي بالغلط. **النظام الغائب = عام**، مش «مفيش
+ *    فلتر»: الحساب اللي اتفتح قبل ما أسئلة المسار تتضاف ماعندهوش `academicPath`،
+ *    وكان بيشوف بنوك النظامين مع بعض (أزهر + عام) في نفس القايمة.
  * 3. البكالوريا: المسارات غير «آداب» مالهاش لغة تانية، فبنوك `second-*` بتتشال.
  * 4. اللغة التانية: مادة واحدة بس اللي بتظهر.
  * 5. التربية الدينية: اختيار الطالب (`filterBanksByReligion`).
@@ -106,16 +108,19 @@ export interface StudentBankFilter {
 }
 
 export const banksForStudent = (banks: BankMeta[], filter: StudentBankFilter): BankMeta[] => {
-  const { stageId, system, secondLanguage, bacTrack, religiousEducation, subjectIds } = filter;
+  const { stageId, secondLanguage, bacTrack, religiousEducation, subjectIds } = filter;
+
+  // النظام الغائب بيتعامل كـ«عام» مش كـ«مفيش فلتر». «عام» هي الافتراضي اللي
+  // التطبيق بيعتمده في نفس الحالة في مكانين تانيين (صفحة المسار واختيار الدين)،
+  // و«مفيش فلتر» كانت بتخلّي الطالب يشوف بنوك النظامين مع بعض.
+  const system = filter.system ?? 'general';
 
   let picked = stageId ? banks.filter(bank => partsOf(bank.bookKey).stage === stageId) : banks;
 
-  if (system) {
-    picked = picked.filter(bank => {
-      const bankSystem = systemOfBank(bank.bookKey);
-      return bankSystem === null || bankSystem === system;
-    });
-  }
+  picked = picked.filter(bank => {
+    const bankSystem = systemOfBank(bank.bookKey);
+    return bankSystem === null || bankSystem === system;
+  });
 
   // البكالوريا: مسارات طب/هندسة/أعمال مالهاش لغة تانية أصلًا، فبنشيل مواد
   // `second-*` كلها مهما كان الحقل متسجل. مسار آداب هو الوحيد اللي بياخدها.
