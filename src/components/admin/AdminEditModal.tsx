@@ -265,11 +265,11 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
                 onChange={(e) => setSubscriptionPlan(e.target.value as SubscriptionPlan)}
                 className="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-sm"
               >
-                <option value="Free">Free Trial</option>
-                <option value="Basic">Basic Plan</option>
-                <option value="Pro">Pro Plan</option>
-                <option value="Elite VIP">VIP</option>
-                <option value="Elite">Elite</option>
+                <option value="Free">مجاني</option>
+                <option value="Basic">شاطر</option>
+                <option value="Pro">دحيح (٦ مواد)</option>
+                <option value="Elite VIP">دحيح (٨ مواد)</option>
+                <option value="Elite">بطل (كل المواد)</option>
               </select>
             </div>
 

@@ -168,15 +168,15 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
   const getPlanBadge = (plan: SubscriptionPlan) => {
     switch (plan) {
       case 'Elite':
-        return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-black bg-amber-50 text-amber-700 border border-amber-300/40">💎 Elite</span>;
+        return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-black bg-amber-50 text-amber-700 border border-amber-300/40">💎 بطل</span>;
       case 'Elite VIP':
-        return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-black bg-brand-blue text-white border border-transparent">👑 VIP</span>;
+        return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-black bg-brand-blue text-white border border-transparent">👑 دحيح</span>;
       case 'Pro':
-        return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-black bg-blue-50 text-brand-blue-dark border border-brand-blue/40">⚡ Pro</span>;
+        return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-black bg-blue-50 text-brand-blue-dark border border-brand-blue/40">⚡ دحيح</span>;
       case 'Basic':
-        return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 text-blue-700 border border-slate-300">Basic</span>;
+        return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 text-blue-700 border border-slate-300">شاطر</span>;
       default:
-        return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 text-slate-500 border border-slate-300">Free Trial</span>;
+        return <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 text-slate-500 border border-slate-300">مجاني</span>;
     }
   };
 
@@ -264,11 +264,11 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
               className="w-full px-3 py-2.5 rounded-2xl bg-slate-50 border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-xs"
             >
               <option value="ALL">{isArabic ? 'جميع الباقات (All Plans)' : 'All Subscription Plans'}</option>
-              <option value="Elite VIP">👑 VIP</option>
-              <option value="Elite">💎 Elite</option>
-              <option value="Pro">⚡ Pro</option>
-              <option value="Basic">Basic</option>
-              <option value="Free">Free Trial</option>
+              <option value="Elite VIP">👑 دحيح (٨ مواد)</option>
+              <option value="Elite">💎 بطل (كل المواد)</option>
+              <option value="Pro">⚡ دحيح (٦ مواد)</option>
+              <option value="Basic">شاطر</option>
+              <option value="Free">مجاني</option>
             </select>
           </div>
 

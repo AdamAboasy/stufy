@@ -1,3 +1,4 @@
+import { planDisplayName } from '../../../src/lib/plans';
 'use client';
 
 /**
@@ -89,7 +90,7 @@ export function StudentsTable({ students, onOpen, onEdit, onDelete, onToggleAdmi
         id: 'subscriptionPlan',
         accessorKey: 'subscriptionPlan',
         header: 'الباقة',
-        cell: info => <span className="text-[11px] font-bold text-brand-blue-dark">{String(info.getValue() ?? '')}</span>
+        cell: info => <span className="text-[11px] font-bold text-brand-blue-dark">{planDisplayName(String(info.getValue() ?? ''), true)}</span>
       },
       {
         id: 'status',

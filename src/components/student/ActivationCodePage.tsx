@@ -1,4 +1,5 @@
 import { passwordIssue, passwordIssueMessage } from '../../lib/passwordPolicy';
+import { priceFor } from '../../lib/pricing';
 import React, { useState } from 'react';
 import { Logo } from '../brand/Logo';
 import { WhatsAppButton } from '../whatsapp/WhatsAppButton';
@@ -283,21 +284,22 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
           </div>
 
           {/* Plans Summary Cards */}
+          {/* الأسعار بتتقري من `lib/pricing` (نفس مصدر شاشة الباقات) بدل أرقام ثابتة بتقدم */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-8">
             <div className="p-4 rounded-2xl bg-slate-50/40 border border-slate-200 text-center">
-              <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">{isArabic ? 'الباقة الأساسية' : 'Basic Plan'}</span>
-              <div className="text-lg font-bold text-slate-900 mt-1">100 EGP / {isArabic ? 'شهرياً' : 'mo'}</div>
-              <p className="text-xs text-slate-500 mt-1">{isArabic ? 'مادتين دراسيتين + خطة أسبوعية' : '2 Subjects + Weekly Plan'}</p>
+              <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">{isArabic ? 'شاطر' : 'Basic'}</span>
+              <div className="text-lg font-bold text-slate-900 mt-1">{priceFor('Basic', 1)} EGP / {isArabic ? 'شهرياً' : 'mo'}</div>
+              <p className="text-xs text-slate-500 mt-1">{isArabic ? 'لحد ٤ مواد + خطة أسبوعية' : 'Up to 4 subjects + weekly plan'}</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-100 border border-brand-blue/30 text-center ">
-              <span className="text-xs font-bold text-brand-blue-dark uppercase tracking-wider">{isArabic ? 'باقة برو (الأكثر طلباً)' : 'Pro Plan (Popular)'}</span>
-              <div className="text-lg font-bold text-slate-900 mt-1">250 EGP / {isArabic ? 'شهرياً' : 'mo'}</div>
-              <p className="text-xs text-slate-600 mt-1">{isArabic ? 'جميع المواد + تحليل PDF ذكي' : 'All Subjects + Smart PDF AI'}</p>
+              <span className="text-xs font-bold text-brand-blue-dark uppercase tracking-wider">{isArabic ? 'دحيح (الأكثر طلباً)' : 'Pro (Popular)'}</span>
+              <div className="text-lg font-bold text-slate-900 mt-1">{priceFor('Pro', 1)} EGP / {isArabic ? 'شهرياً' : 'mo'}</div>
+              <p className="text-xs text-slate-600 mt-1">{isArabic ? 'لحد ٦ مواد + خطة من كتاب الوزارة' : 'Up to 6 subjects + ministry-book plan'}</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50/40 border border-blue-300/30 text-center ">
-              <span className="text-xs font-bold text-blue-700 uppercase tracking-wider">{isArabic ? 'باقة VIP' : 'VIP'}</span>
-              <div className="text-lg font-bold text-slate-900 mt-1">1800 EGP / {isArabic ? 'سنوياً' : 'yr'}</div>
-              <p className="text-xs text-slate-600 mt-1">{isArabic ? 'معسكر المراجعة الشامل + دعم مباشر' : 'Full Exam Blitz + Mentorship'}</p>
+              <span className="text-xs font-bold text-blue-700 uppercase tracking-wider">{isArabic ? 'دحيح' : 'VIP'}</span>
+              <div className="text-lg font-bold text-slate-900 mt-1">{priceFor('Elite VIP', 12)} EGP / {isArabic ? 'سنوياً' : 'yr'}</div>
+              <p className="text-xs text-slate-600 mt-1">{isArabic ? 'لحد ٨ مواد' : 'Up to 8 subjects'}</p>
             </div>
           </div>
 

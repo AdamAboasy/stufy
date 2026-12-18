@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  PLAN_CATALOG, SUPPORT_EMAIL, TRIAL_DAYS, clampSubjects, codeExpiry, daysLeft, effectivePlan, isExpired, isTrial, planRequestUrl, subjectLimit
+  PLAN_CATALOG, SELLABLE_PLANS, SUPPORT_EMAIL, TRIAL_DAYS, clampSubjects, codeExpiry, daysLeft, effectivePlan, isExpired, isTrial, planDisplayName, planRequestUrl, subjectLimit
 } from '../src/lib/plans.ts';
 
 const DAY = 24 * 3600 * 1000;
@@ -51,7 +51,7 @@ test('WhatsApp requests carry the plan, trial days and who is asking', () => {
   assert.ok(url.includes(SUPPORT_EMAIL), 'support link goes to the support email');
   const text = decodeURIComponent(url.split(/[?&](?:text|body)=/)[1]);
   assert.match(text, /تجربة مجانية 3 أيام/);
-  assert.match(text, /Pro/);
+  assert.match(text, /دحيح/); // الاسم المعروض لباقة Pro
   assert.match(text, /a@b\.com/);
   const sub = decodeURIComponent(planRequestUrl('subscribe', 'Basic', {}, false).split(/[?&](?:text|body)=/)[1]);
   assert.match(sub, /subscribe to the Basic plan/);
@@ -144,4 +144,31 @@ test('support contact is the full email address, not an abbreviation', () => {
   const url = planRequestUrl('subscribe', 'Basic', {}, true);
   assert.ok(url.includes('smartstudyplanner641@gmail.com'), url.slice(0, 60));
   assert.ok(!/\d{9,}/.test(url), 'no phone number in the support link');
+});
+
+test('display names: four tiers, Elite VIP shows as دحيح, stored values untouched', () => {
+  assert.equal(planDisplayName('Free', true), 'مجاني');
+  assert.equal(planDisplayName('Basic', true), 'شاطر');
+  assert.equal(planDisplayName('Pro', true), 'دحيح');
+  assert.equal(planDisplayName('Elite VIP', true), 'دحيح');
+  assert.equal(planDisplayName('Elite', true), 'بطل');
+  // القيم المخزّنة زي ما هي — القواعد وأكواد التفعيل بتعتمد عليها
+  assert.deepEqual(PLAN_CATALOG.map(p => p.id), ['Free', 'Basic', 'Pro', 'Elite VIP', 'Elite']);
+  // الاسم المعروض واحد لكن الحد مختلف: دحيح (Pro) ٦، دحيح (Elite VIP) ٨، بطل بلا حد
+  assert.deepEqual(PLAN_CATALOG.map(p => [planDisplayName(p.id, true), p.maxSubjects]), [
+    ['مجاني', 2], ['شاطر', 4], ['دحيح', 6], ['دحيح', 8], ['بطل', Infinity]
+  ]);
+  // إنجليزي: الأسماء القديمة زي ما هي
+  assert.equal(planDisplayName('Elite VIP', false), 'VIP');
+});
+
+test('Elite VIP مش بتتباع، لكن اللي معاه كود قديم لسه بياخد ٨ مواد', () => {
+  assert.deepEqual(SELLABLE_PLANS.map(p => p.id), ['Free', 'Basic', 'Pro', 'Elite']);
+  assert.deepEqual(SELLABLE_PLANS.map(p => [planDisplayName(p.id, true), p.maxSubjects]), [
+    ['مجاني', 2], ['شاطر', 4], ['دحيح', 6], ['بطل', Infinity]
+  ]);
+  // القيمة المخزّنة فضلت موجودة في الكتالوج، فالحد بتاعها لسه ٨
+  const holder = { subscriptionPlan: 'Elite VIP', subscriptionExpiryDate: '2027-06-01T00:00:00.000Z' };
+  assert.equal(subjectLimit(holder, now), 8);
+  assert.equal(planDisplayName('Elite VIP', true), 'دحيح');
 });
