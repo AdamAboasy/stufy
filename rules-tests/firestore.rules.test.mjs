@@ -256,3 +256,179 @@ test('دعوة منتهية ما بتعملش سوبر أدمن: نفس الـba
   bLive.update(doc(dbLive, `adminInvites/${live}`), redeem('inv'));
   await assertSucceeds(bLive.commit());
 });
+
+/* ============================================================
+   Parents (دعوة ولي الأمر وحسابه)
+   ------------------------------------------------------------
+   المطلوب إثباته: الكود هو التصريح، ولي الأمر بيشوف ملف ابنه هو بس،
+   والوصول بيتأكد مع كل قراءة (تأكيد الإيميل + الربط + الباقة).
+   ============================================================ */
+
+const elite = (uid, extra = {}) => student(uid, { subscriptionPlan: 'Elite', ...extra });
+const FUTURE = new Date(Date.now() + 5 * 86_400_000).toISOString();
+const PAST = new Date(Date.now() - 86_400_000).toISOString();
+
+const inviteDoc = (code, extra = {}) => ({
+  code,
+  studentId: 'elite1',
+  email: 'parent1@x.com',
+  nameAr: 'محمد أحمد',
+  nameEn: 'Mohamed Ahmed',
+  phone: '01012345678',
+  status: 'pending',
+  createdByUid: 'elite1',
+  expiresAt: FUTURE,
+  ...extra
+});
+
+const parentRecord = (uid, extra = {}) => ({
+  uid,
+  email: `${uid}@x.com`,
+  nameAr: 'محمد أحمد',
+  nameEn: 'Mohamed Ahmed',
+  phone: '01012345678',
+  studentIds: ['elite1'],
+  createdByUid: 'elite1',
+  inviteCode: 'CODE1',
+  status: 'active',
+  ...extra
+});
+
+const seedParents = async () => {
+  await env.withSecurityRulesDisabled(async ctx => {
+    const db = ctx.firestore();
+    await setDoc(doc(db, 'students/elite1'), elite('elite1'));
+    await setDoc(doc(db, 'students/elite2'), elite('elite2'));
+    await setDoc(doc(db, 'students/pro1'), student('pro1', { subscriptionPlan: 'Pro' }));
+    await setDoc(doc(db, 'parentInvites/CODE1'), inviteDoc('CODE1'));
+  });
+};
+
+/** حساب ولي أمر موجود بالفعل (بعد ما استخدم الكود) — للقراءة والإلغاء */
+const seedLinkedParent = async () => {
+  await env.withSecurityRulesDisabled(async ctx => {
+    await setDoc(doc(ctx.firestore(), 'parents/parent1'), parentRecord('parent1'));
+  });
+};
+
+test('ولي الأمر بيقرا ملف ابنه (بطل) لما إيميله متأكد', async () => {
+  await seedParents();
+  await seedLinkedParent();
+  await assertSucceeds(getDoc(doc(as('parent1', { email_verified: true }), 'students/elite1')));
+});
+
+test('من غير تأكيد الإيميل مفيش وصول خالص', async () => {
+  await seedParents();
+  await seedLinkedParent();
+  await assertFails(getDoc(doc(as('parent1', { email_verified: false }), 'students/elite1')));
+  await assertFails(getDoc(doc(as('parent1'), 'students/elite1')));
+});
+
+test('الوصول بيتأكد مع كل قراءة: ربط ملغي أو باقة مش بطل = مفيش وصول', async () => {
+  await seedParents();
+  await seedLinkedParent();
+
+  // طالب على باقة Pro: حتى لو فيه ربط قديم، مفيش وصول
+  await env.withSecurityRulesDisabled(async ctx => {
+    await setDoc(doc(ctx.firestore(), 'parents/parent1'), parentRecord('parent1', { studentIds: ['elite1', 'pro1'] }));
+  });
+  await assertFails(getDoc(doc(as('parent1', { email_verified: true }), 'students/pro1')));
+
+  // الربط اتلغى
+  await env.withSecurityRulesDisabled(async ctx => {
+    await setDoc(doc(ctx.firestore(), 'parents/parent1'), parentRecord('parent1', { status: 'revoked' }));
+  });
+  await assertFails(getDoc(doc(as('parent1', { email_verified: true }), 'students/elite1')));
+});
+
+test('ولي الأمر مابيشوفش طالب تاني ولا القايمة كلها، ومابيكتبش على ملف ابنه', async () => {
+  await seedParents();
+  await seedLinkedParent();
+  const db = () => as('parent1', { email_verified: true });
+
+  await assertFails(getDoc(doc(db(), 'students/elite2')));
+  await assertFails(getDocs(collection(db(), 'students')));
+  await assertFails(updateDoc(doc(db(), 'students/elite1'), { fullNameAr: 'اسم تاني' }));
+  await assertFails(updateDoc(doc(db(), 'students/elite1'), { generatedPlan: null }));
+});
+
+test('مستند ولي الأمر: صاحبه بس + الأدمن، ومفيش قايمة', async () => {
+  await seedParents();
+  await seedLinkedParent();
+  await assertSucceeds(getDoc(doc(as('parent1', { email_verified: true }), 'parents/parent1')));
+  await assertFails(getDoc(doc(as('elite2'), 'parents/parent1')));
+  await assertFails(getDocs(collection(as('parent1', { email_verified: true }), 'parents')));
+  await assertFails(getDoc(doc(anon(), 'parents/parent1')));
+});
+
+test('طالب بطل بيعمل دعوة لنفسه، ومابيعملهاش لطالب تاني ولا وهو مش بطل', async () => {
+  await seedParents();
+
+  await assertSucceeds(setDoc(doc(as('elite1'), 'parentInvites/MINE1'), inviteDoc('MINE1')));
+  await assertFails(setDoc(doc(as('elite1'), 'parentInvites/MINE2'), inviteDoc('MINE2', { studentId: 'elite2' })));
+  await assertFails(setDoc(doc(as('pro1'), 'parentInvites/MINE3'), inviteDoc('MINE3', { studentId: 'pro1', createdByUid: 'pro1' })));
+  await assertFails(setDoc(doc(as('elite1'), 'parentInvites/MINE4'), inviteDoc('MINE4', { status: 'redeemed' })));
+});
+
+test('ولي الأمر بيفتح حسابه بكوده: نفس الإيميل + تعليم الدعوة في نفس العملية', async () => {
+  await seedParents();
+  // الكود متسجل على parent1@x.com، والحساب parent1 إيميله parent1@x.com
+  const db = as('parent1', { email_verified: false });
+  const b = writeBatch(db);
+  b.set(doc(db, 'parents/parent1'), parentRecord('parent1'));
+  b.update(doc(db, 'parentInvites/CODE1'), { status: 'redeemed', redeemedByUid: 'parent1' });
+  await assertSucceeds(b.commit());
+});
+
+test('الكود مايفتحش حساب بإيميل تاني، ولا بيربط طالب غير اللي في الدعوة', async () => {
+  await seedParents();
+
+  // حساب مختلف عن إيميل الدعوة
+  const other = as('elite2', { email_verified: false });
+  const bOther = writeBatch(other);
+  bOther.set(doc(other, 'parents/elite2'), parentRecord('elite2', { email: 'elite2@x.com' }));
+  bOther.update(doc(other, 'parentInvites/CODE1'), { status: 'redeemed', redeemedByUid: 'elite2' });
+  await assertFails(bOther.commit());
+
+  // نفس الإيميل بس مربوط بطالب تاني
+  const wrongStudent = as('parent1', { email_verified: false });
+  const bWrong = writeBatch(wrongStudent);
+  bWrong.set(doc(wrongStudent, 'parents/parent1'), parentRecord('parent1', { studentIds: ['elite2'] }));
+  bWrong.update(doc(wrongStudent, 'parentInvites/CODE1'), { status: 'redeemed', redeemedByUid: 'parent1' });
+  await assertFails(bWrong.commit());
+});
+
+test('دعوة منتهية مايفتحش بيها حساب', async () => {
+  await env.withSecurityRulesDisabled(async ctx => {
+    await setDoc(doc(ctx.firestore(), 'students/elite1'), elite('elite1'));
+    await setDoc(doc(ctx.firestore(), 'parentInvites/OLD1'), inviteDoc('OLD1', { expiresAt: PAST }));
+  });
+
+  const db = as('parent1', { email_verified: false });
+  const b = writeBatch(db);
+  b.set(doc(db, 'parents/parent1'), parentRecord('parent1', { inviteCode: 'OLD1' }));
+  b.update(doc(db, 'parentInvites/OLD1'), { status: 'redeemed', redeemedByUid: 'parent1' });
+  await assertFails(b.commit());
+});
+
+test('الطالب بيلغي الدعوة، وغير الطالب مايقدرش', async () => {
+  await seedParents();
+  await assertFails(updateDoc(doc(as('elite2'), 'parentInvites/CODE1'), { status: 'revoked' }));
+  await assertSucceeds(updateDoc(doc(as('elite1'), 'parentInvites/CODE1'), { status: 'revoked' }));
+});
+
+test('الطالب بيلغي وصول ولي الأمر فيقفل فورًا', async () => {
+  await seedParents();
+  await seedLinkedParent();
+  await assertFails(updateDoc(doc(as('elite2'), 'parents/parent1'), { status: 'revoked' }));
+  await assertSucceeds(updateDoc(doc(as('elite1'), 'parents/parent1'), { status: 'revoked' }));
+  await assertFails(getDoc(doc(as('parent1', { email_verified: true }), 'students/elite1')));
+});
+
+test('مفيش حد غير السوبر أدمن بيمسح مستند ولي أمر أو دعوة', async () => {
+  await seedParents();
+  await seedLinkedParent();
+  await assertFails(deleteDoc(doc(as('parent1', { email_verified: true }), 'parents/parent1')));
+  await assertSucceeds(deleteDoc(doc(as('root'), 'parents/parent1')));
+  await assertFails(deleteDoc(doc(as('elite1'), 'parentInvites/CODE1')));
+});

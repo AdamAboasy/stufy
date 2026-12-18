@@ -12,6 +12,7 @@
  */
 import {
   createUserWithEmailAndPassword,
+  sendEmailVerification,
   signInWithEmailAndPassword,
   signOut as fbSignOut,
   onAuthStateChanged,
@@ -26,6 +27,7 @@ import {
   serverTimestamp
 } from 'firebase/firestore';
 import { auth, db, COLLECTIONS } from './firebase';
+import { getParentAccount } from './parentsService';
 import { UserRole } from '../types';
 
 export interface AppSession {
@@ -35,6 +37,8 @@ export interface AppSession {
   displayName?: string;
   /** معرّف طالب لو الدور طالب/أدمن طالب */
   studentId?: string;
+  /** الإيميل متأكد منه Firebase — شرط لوصول ولي الأمر (وقواعد Firestore بتتحقق منه كمان) */
+  emailVerified?: boolean;
 }
 
 const ADMIN_ROLES: UserRole[] = ['SUPER_ADMIN', 'STUDENT_ADMIN'];
@@ -148,13 +152,39 @@ export const setStaffRole = async (
 const resolveSession = async (user: FirebaseUser): Promise<AppSession> => {
   const staff = await getStaffRole(user.uid);
   const email = (user.email || '').toLowerCase();
+  if (staff?.role) {
+    return {
+      uid: user.uid,
+      email,
+      role: staff.role,
+      displayName: user.displayName || undefined,
+      studentId: staff.studentId,
+      emailVerified: user.emailVerified
+    };
+  }
+
+  // مفيش دور في `staff` ⇒ يمكن يكون ولي أمر. حساب ولي الأمر مش في `staff`
+  // خالص عن قصد: ماينفعش يظهر في قوايم الإدارة ولا في صلاحياتها.
+  const parent = await getParentAccount(user.uid);
+  const parentStudentId = parent?.studentIds?.[0];
+  if (parentStudentId) {
+    return {
+      uid: user.uid,
+      email,
+      role: 'PARENT',
+      displayName: parent.nameAr || parent.nameEn || user.displayName || undefined,
+      studentId: parentStudentId,
+      emailVerified: user.emailVerified
+    };
+  }
+
   return {
     uid: user.uid,
     email,
     // مفيش دور مسجّل ⇒ أقل صلاحية ممكنة (طالب)، مش أدمن
-    role: staff?.role || 'STUDENT',
+    role: 'STUDENT',
     displayName: user.displayName || undefined,
-    studentId: staff?.studentId
+    emailVerified: user.emailVerified
   };
 };
 
@@ -352,6 +382,39 @@ export const studentSignIn = async (
     return { ok: true, session };
   } catch (error) {
     return { ok: false, error: mapAuthError(errCode(error), isArabic) };
+  }
+};
+
+/* ------------------------------------------------------------------ */
+/*  تأكيد إيميل ولي الأمر                                             */
+/* ------------------------------------------------------------------ */
+
+/** إعادة إرسال رسالة تأكيد البريد للحساب الحالي */
+export const resendOwnVerification = async (): Promise<{ ok: boolean; error?: string }> => {
+  try {
+    const user = auth.currentUser;
+    if (!user) return { ok: false, error: 'no-user' };
+    await sendEmailVerification(user);
+    return { ok: true };
+  } catch (error) {
+    return { ok: false, error: errCode(error) };
+  }
+};
+
+/**
+ * بعد ما ولي الأمر يدوس الرابط: بنقرا الحساب من جديد وبناخد توكن جديد.
+ * القواعد بتقرا `email_verified` من التوكن، فمن غير التوكن الجديد تفضل مرفوضة.
+ */
+export const refreshOwnVerification = async (): Promise<boolean> => {
+  try {
+    const user = auth.currentUser;
+    if (!user) return false;
+    await user.reload();
+    if (!user.emailVerified) return false;
+    await user.getIdToken(true);
+    return true;
+  } catch {
+    return false;
   }
 };
 

@@ -30,6 +30,8 @@ interface Props {
   subjectIds?: string[];
   /** الحفظ لما الطالب يختار التربية الدينية أول مرة (من غير ما يروح للإعدادات) */
   onChooseReligiousEducation?: (choice: ReligiousEducation) => void;
+  /** نتيجة اختبار درس بعد التصحيح — بتترفع لملف الطالب وتتقري منها تقارير ولي الأمر */
+  onQuizResult?: (result: { lessonId: string; lessonTitle: string; correct: number; total: number }) => void;
 }
 
 /**
@@ -52,7 +54,8 @@ export const StudentQuestions: React.FC<Props> = ({
   religiousEducation = null,
   onChooseReligiousEducation,
   academicPath = null,
-  subjectIds = []
+  subjectIds = [],
+  onQuizResult
 }) => {
   // فهرس البنوك: استعلام واحد بيتشارك، وملف ثابت فمش محتاج يتجاب تاني كل مرة
   const manifestQuery = useQuery({
@@ -242,6 +245,7 @@ export const StudentQuestions: React.FC<Props> = ({
           lessonId={open.lesson.lessonId}
           lessonTitle={open.lesson.title}
           onClose={close}
+          onResult={onQuizResult}
         />
       )}
 

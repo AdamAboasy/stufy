@@ -141,7 +141,11 @@ export const COLLECTIONS = {
   /** بقايا قديمة من زمن رفع الملفات — بتتمسح في «حذف كل البيانات» بس */
   bookFiles: 'bookFiles',
   staff: 'staff',
-  meta: 'appMeta'
+  meta: 'appMeta',
+  /** حسابات أولياء الأمور — المفتاح = uid حساب ولي الأمر في Firebase Auth */
+  parents: 'parents',
+  /** دعوات ولي الأمر — المفتاح = كود الدعوة نفسه */
+  parentInvites: 'parentInvites'
 } as const;
 /*
  * ملاحظة: Firebase Storage **مش مستخدم خالص** (بفلوس وبدون Blaze).

@@ -15,6 +15,11 @@ interface Props {
   lessonId: string;
   lessonTitle: string;
   onClose: () => void;
+  /**
+   * نتيجة الاختبار بعد التصحيح — أساس تقارير ولي الأمر.
+   * بتتنادى مرة واحدة لكل تصحيح، ومفيش أي بيانات تانية بتطلع منها.
+   */
+  onResult?: (result: { lessonId: string; lessonTitle: string; correct: number; total: number }) => void;
 }
 
 /**
@@ -62,7 +67,7 @@ interface QuizSection {
   open: GeneratedQuestion[];
 }
 
-export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTitle, onClose }) => {
+export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTitle, onClose, onResult }) => {
   const split = useMemo(() => questionsBySourceForLesson(bank, lessonId), [bank, lessonId]);
 
   const sections = useMemo<QuizSection[]>(() => {
@@ -99,7 +104,13 @@ export const LessonQuiz: React.FC<Props> = ({ isArabic, bank, lessonId, lessonTi
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [result, setResult] = useState<ReturnType<typeof gradeQuiz> | null>(null);
 
-  const submit = () => setResult(gradeQuiz(questions, answers));
+  const submit = () => {
+    const graded = gradeQuiz(questions, answers);
+    setResult(graded);
+    if (graded.total > 0) {
+      onResult?.({ lessonId, lessonTitle, correct: graded.correct, total: graded.total });
+    }
+  };
   const answeredAll = questions.every(q => (answers[q.id] || '').trim().length > 0);
 
   /** نتيجة كل قسم على حدة، عشان الطالب يعرف هو غلط في الكتاب ولا في التدريب */
