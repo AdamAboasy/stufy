@@ -2,7 +2,8 @@ import React, { useState } from 'react';
 import { Check, Play, Mail } from 'lucide-react';
 import type { SubscriptionPlan } from '../../types';
 import {
-  PLAN_CATALOG,
+  SELLABLE_PLANS,
+  planDisplayName,
   TRIAL_DAYS,
   isUnlimited,
   limitLabel,
@@ -12,16 +13,12 @@ import {
 import { DURATIONS, monthLabel, priceFor, savingsPercent } from '../../lib/pricing';
 
 /**
- * أسماء الفئات الخمسة زي ما الطالب بسميها: مجانية، Basic، Pro، VIP، Elite.
- * الباقة في الداتا اسمها "Elite VIP"، ودي الفئة الرابعة، مش فئة سادسة.
+ * الأسماء المعروضة أربع فئات: مجاني · شاطر · دحيح · بطل.
+ * القيم المخزّنة خمسة (Free/Basic/Pro/Elite VIP/Elite) — `Pro` و`Elite VIP`
+ * الاتنين بيتعرضوا «دحيح» ويفرقوا في الحد (٦ مواد / ٨ مواد).
+ * المصدر الواحد للأسماء: `planDisplayName` في `lib/plans`.
  */
-const TIER_LABEL: Record<string, string> = {
-  Free: 'مجانية',
-  Basic: 'Basic',
-  Pro: 'Pro',
-  'Elite VIP': 'VIP',
-  Elite: 'Elite'
-};
+const TIER_LABEL = (id: string): string => planDisplayName(id, true);
 
 /** مقاسات موحّدة للأزرار: ارتفاع 44px (مناسب للمس) وخط 12px */
 const BTN = 'min-h-[44px] px-3 py-2.5 rounded-xl text-xs font-bold text-center inline-flex items-center justify-center gap-1.5 w-full transition-colors';
@@ -50,7 +47,7 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
         <div className="space-y-2">
           <p className="text-xs font-bold text-slate-700">{isArabic ? '١. اختار الفئة' : '1. Pick a tier'}</p>
           <div className="grid grid-cols-2 sm:grid-cols-5 gap-1.5" role="group" aria-label={isArabic ? 'الفئة' : 'Tier'}>
-            {PLAN_CATALOG.map(p => {
+            {SELLABLE_PLANS.map(p => {
               const on = tier === p.id;
               return (
                 <button
@@ -60,7 +57,7 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
                   onClick={() => setTier(p.id)}
                   className={`min-h-[44px] px-2 py-2 rounded-xl border text-xs font-bold ${on ? 'border-brand-blue bg-brand-blue text-white' : 'border-slate-200 bg-slate-50 text-slate-700'}`}
                 >
-                  {TIER_LABEL[p.id] || p.nameEn}
+                  {isArabic ? TIER_LABEL(p.id) : p.nameEn}
                 </button>
               );
             })}
@@ -69,7 +66,7 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
         </div>
       )}
       <div className="grid grid-cols-1 gap-3">
-        {PLAN_CATALOG.filter(p => !onSelect || p.id === tier).map(plan => {
+        {SELLABLE_PLANS.filter(p => !onSelect || p.id === tier).map(plan => {
           const free = plan.id === 'Free';
           const isCurrent = current === plan.id;
           const isChosen = !!onSelect && selected?.plan === plan.id;

@@ -20,15 +20,50 @@ export interface PlanInfo {
   taglineEn: string;
 }
 
+/**
+ * الأسماء المعروضة — أربع فئات بس: مجاني · شاطر · دحيح · بطل.
+ *
+ * **القيم المخزّنة ما اتغيرتش**: `Free` · `Basic` · `Pro` · `Elite VIP` · `Elite`.
+ * `firestore.rules` و`api/_lib/notify.ts` وأكواد التفعيل القديمة كلها بتقرا القيم
+ * دي، فتغييرها محتاج migration ونشر قواعد.
+ *
+ * `Pro` و`Elite VIP` بيتعرضوا الاتنين **«دحيح»**، والفرق بينهم في الحد بس
+ * (٦ مواد مقابل ٨) — عشان كده الحد بيتكتب جنب الاسم في كل شاشة.
+ */
+export const PLAN_DISPLAY: Record<SubscriptionPlan, { ar: string; en: string }> = {
+  Free: { ar: 'مجاني', en: 'Free' },
+  Basic: { ar: 'شاطر', en: 'Basic' },
+  Pro: { ar: 'دحيح', en: 'Pro' },
+  'Elite VIP': { ar: 'دحيح', en: 'VIP' },
+  Elite: { ar: 'بطل', en: 'Elite' }
+};
+
+/** اسم الباقة المعروض لأي قيمة مخزّنة (وأي قيمة غريبة بترجع زي ما هي) */
+export const planDisplayName = (plan: string | undefined, isArabic: boolean): string => {
+  const found = plan ? PLAN_DISPLAY[plan as SubscriptionPlan] : undefined;
+  if (!found) return plan || (isArabic ? 'مجاني' : 'Free');
+  return isArabic ? found.ar : found.en;
+};
+
 export const PLAN_CATALOG: PlanInfo[] = [
-  { id: 'Free', nameAr: 'مجانية', nameEn: 'Free', maxSubjects: 2, taglineAr: 'جرّب التطبيق بمادتين', taglineEn: 'Try the app with two subjects' },
-  { id: 'Basic', nameAr: 'Basic', nameEn: 'Basic', maxSubjects: 4, taglineAr: 'لحد ٤ مواد', taglineEn: 'Up to 4 subjects' },
-  { id: 'Pro', nameAr: 'Pro', nameEn: 'Pro', maxSubjects: 6, taglineAr: 'لحد ٦ مواد', taglineEn: 'Up to 6 subjects' },
-  { id: 'Elite VIP', nameAr: 'VIP', nameEn: 'VIP', maxSubjects: 8, taglineAr: 'لحد ٨ مواد', taglineEn: 'Up to 8 subjects' },
-  { id: 'Elite', nameAr: 'Elite', nameEn: 'Elite', maxSubjects: Infinity, taglineAr: 'كل المواد من غير حد', taglineEn: 'Every subject, no limit' }
+  { id: 'Free', nameAr: PLAN_DISPLAY.Free.ar, nameEn: PLAN_DISPLAY.Free.en, maxSubjects: 2, taglineAr: 'جرّب التطبيق بمادتين', taglineEn: 'Try the app with two subjects' },
+  { id: 'Basic', nameAr: PLAN_DISPLAY.Basic.ar, nameEn: PLAN_DISPLAY.Basic.en, maxSubjects: 4, taglineAr: 'لحد ٤ مواد', taglineEn: 'Up to 4 subjects' },
+  { id: 'Pro', nameAr: PLAN_DISPLAY.Pro.ar, nameEn: PLAN_DISPLAY.Pro.en, maxSubjects: 6, taglineAr: 'لحد ٦ مواد', taglineEn: 'Up to 6 subjects' },
+  { id: 'Elite VIP', nameAr: PLAN_DISPLAY['Elite VIP'].ar, nameEn: PLAN_DISPLAY['Elite VIP'].en, maxSubjects: 8, taglineAr: 'لحد ٨ مواد', taglineEn: 'Up to 8 subjects' },
+  { id: 'Elite', nameAr: PLAN_DISPLAY.Elite.ar, nameEn: PLAN_DISPLAY.Elite.en, maxSubjects: Infinity, taglineAr: 'كل المواد من غير حد', taglineEn: 'Every subject, no limit' }
 ];
 
 export const PAID_PLANS = PLAN_CATALOG.filter(p => p.id !== 'Free');
+
+/**
+ * الباقات اللي بتتباع دلوقتي — أربع فئات بس.
+ *
+ * `Elite VIP` **مش بتتباع من ١٨/١٢/٢٠٢٦**: شيلناها من شاشة الباقات ومولّد
+ * الأكواد، لكن القيمة المخزّنة والحد بتاعها (٨ مواد) فضلوا زي ما هم عشان
+ * الطلبة اللي معاهم كود قديم ما ينزلوش لـ٦ مواد من غير ما حد يطلب.
+ * العرض بتاعها بقى «دحيح» زي `Pro`، والفرق بينهم في الحد بس.
+ */
+export const SELLABLE_PLANS = PLAN_CATALOG.filter(p => p.id !== 'Elite VIP');
 
 export const planInfo = (plan: string | undefined): PlanInfo =>
   PLAN_CATALOG.find(p => p.id === plan) || PLAN_CATALOG[0];

@@ -31,7 +31,7 @@ test('subscribe request carries plan, duration and price', () => {
   const text = decodeURIComponent(
     planRequestUrl('subscribe', 'Pro', { name: 'Ali' }, true, { months: 6, price: 150, monthsLabel: '6 شهور' }).split(/[?&](?:text|body)=/)[1]
   );
-  assert.match(text, /Pro/);
+  assert.match(text, /دحيح/); // الاسم المعروض لباقة Pro
   assert.match(text, /المدة: 6 شهور/);
   assert.match(text, /السعر: 150 جنيه/);
   const en = decodeURIComponent(planRequestUrl('subscribe', 'Basic', {}, false, { months: 1, price: 20 }).split(/[?&](?:text|body)=/)[1]);

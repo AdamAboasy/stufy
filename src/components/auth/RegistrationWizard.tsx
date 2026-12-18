@@ -6,6 +6,7 @@ import { PathQuestions } from '../student/PathQuestions';
 import { PlansSection } from '../plans/PlansSection';
 import { formatHours, hoursHint, STUDY_HOUR_OPTIONS } from '../../lib/studyHours';
 import { monthLabel, priceFor } from '../../lib/pricing';
+import { planDisplayName } from '../../lib/plans';
 import { ERROR_TEXT, cleanPhone, emptyDraft, firstStepError, type RegStep, type RegistrationDraft } from '../../lib/registration';
 import { track } from '../../lib/analytics';
 import { setWizardOpen } from '../../lib/uiFlags';
@@ -333,8 +334,8 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
           {d.plan && (
             <p className="text-xs font-bold text-brand-blue-dark">
               {isArabic
-                ? `اخترت: ${d.plan}، ${monthLabel(d.months, true)}، ${priceFor(d.plan as SubscriptionPlan, d.months)} جنيه`
-                : `Selected: ${d.plan}, ${monthLabel(d.months, false)}, ${priceFor(d.plan as SubscriptionPlan, d.months)} EGP`}
+                ? `اخترت: ${planDisplayName(d.plan, true)}، ${monthLabel(d.months, true)}، ${priceFor(d.plan as SubscriptionPlan, d.months)} جنيه`
+                : `Selected: ${planDisplayName(d.plan, false)}, ${monthLabel(d.months, false)}, ${priceFor(d.plan as SubscriptionPlan, d.months)} EGP`}
             </p>
           )}
         </div>

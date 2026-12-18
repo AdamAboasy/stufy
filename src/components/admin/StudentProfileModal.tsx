@@ -1,3 +1,4 @@
+import { planDisplayName } from '../../lib/plans';
 import React, { useState } from 'react';
 import { useModalEscape } from '../../lib/useModalEscape';
 import { Student, RegisteredDevice, Subject, StudyPlan, DailyTask, RevisionRound, ActivationHistoryItem } from '../../types';
@@ -93,13 +94,13 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
   const getPlanBadge = (plan: string) => {
     switch (plan) {
       case 'Elite':
-        return <span className="px-3 py-1 rounded-full text-xs font-black bg-amber-50/80 text-amber-700 border border-amber-300/40">💎 Elite</span>;
+        return <span className="px-3 py-1 rounded-full text-xs font-black bg-amber-50/80 text-amber-700 border border-amber-300/40">💎 بطل</span>;
       case 'Elite VIP':
-        return <span className="px-3 py-1 rounded-full text-xs font-black bg-blue-50/80 text-blue-700 border border-blue-300/40 ">👑 VIP</span>;
+        return <span className="px-3 py-1 rounded-full text-xs font-black bg-blue-50/80 text-blue-700 border border-blue-300/40 ">👑 دحيح</span>;
       case 'Pro':
-        return <span className="px-3 py-1 rounded-full text-xs font-black bg-blue-50/80 text-brand-blue-dark border border-brand-blue/40 ">⚡ Pro</span>;
+        return <span className="px-3 py-1 rounded-full text-xs font-black bg-blue-50/80 text-brand-blue-dark border border-brand-blue/40 ">⚡ دحيح</span>;
       case 'Basic':
-        return <span className="px-3 py-1 rounded-full text-xs font-bold bg-slate-100 text-blue-700 border border-slate-300">Basic</span>;
+        return <span className="px-3 py-1 rounded-full text-xs font-bold bg-slate-100 text-blue-700 border border-slate-300">شاطر</span>;
       default:
         return <span className="px-3 py-1 rounded-full text-xs font-bold bg-slate-100 text-slate-500 border border-slate-300">Free Trial</span>;
     }
@@ -634,7 +635,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
                       <div>
                         <div className="flex items-center gap-2">
                           <span className="font-mono text-sm font-bold text-brand-blue-dark">{act.code}</span>
-                          <span className="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-600">{act.plan}</span>
+                          <span className="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-600">{planDisplayName(act.plan, isArabic)}</span>
                         </div>
                         <div className="text-xs text-slate-500 mt-1">
                           {isArabic ? `طريقة الدفع: ${act.paymentMethod}` : `Payment: ${act.paymentMethod}`} • Ref: {act.paymentReference}

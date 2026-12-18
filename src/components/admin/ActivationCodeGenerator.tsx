@@ -3,7 +3,7 @@ import { useModalEscape } from '../../lib/useModalEscape';
 import { GeneratedActivationCode, SubscriptionPlan, Student } from '../../types';
 import { Button } from '../ui/button';
 import { generateActivationCodeString } from '../../lib/ids';
-import { TRIAL_DAYS, codeExpiry } from '../../lib/plans';
+import { TRIAL_DAYS, codeExpiry, planDisplayName } from '../../lib/plans';
 import { 
   KeyRound, 
   Plus, 
@@ -125,8 +125,8 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
   const shareViaWhatsApp = (codeObj: GeneratedActivationCode) => {
     const studentName = codeObj.assignedStudentName ? ` للطالب (${codeObj.assignedStudentName})` : '';
     const message = isArabic
-      ? `🎉 أهلاً بك في SSP!\n\nكود تفعيل باقة (${codeObj.plan})${studentName}:\n🔑 *${codeObj.code}*\n\n⏱️ الصلاحية: ${codeObj.durationDays ? `${codeObj.durationDays} أيام (تجربة مجانية)` : `${codeObj.durationMonths} شهر`}\n📱 الأجهزة المسموحة: ${codeObj.maxDevices}\n\nلتفعيل حسابك مباشرة تفضل بزيارة صفحة التفعيل:\nhttps://study-psi-ashen.vercel.app`
-      : `🎉 Welcome to SSP!\n\nYour activation code for (${codeObj.plan})${studentName}:\n🔑 *${codeObj.code}*\n\n⏱️ Duration: ${codeObj.durationDays ? `${codeObj.durationDays} days (free trial)` : `${codeObj.durationMonths} months`}\n📱 Devices: ${codeObj.maxDevices}\n\nActivate your account directly at:\nhttps://study-psi-ashen.vercel.app`;
+      ? `🎉 أهلاً بك في SSP!\n\nكود تفعيل باقة (${planDisplayName(codeObj.plan, true)})${studentName}:\n🔑 *${codeObj.code}*\n\n⏱️ الصلاحية: ${codeObj.durationDays ? `${codeObj.durationDays} أيام (تجربة مجانية)` : `${codeObj.durationMonths} شهر`}\n📱 الأجهزة المسموحة: ${codeObj.maxDevices}\n\nلتفعيل حسابك مباشرة تفضل بزيارة صفحة التفعيل:\nhttps://study-psi-ashen.vercel.app`
+      : `🎉 Welcome to SSP!\n\nYour activation code for (${planDisplayName(codeObj.plan, false)})${studentName}:\n🔑 *${codeObj.code}*\n\n⏱️ Duration: ${codeObj.durationDays ? `${codeObj.durationDays} days (free trial)` : `${codeObj.durationMonths} months`}\n📱 Devices: ${codeObj.maxDevices}\n\nActivate your account directly at:\nhttps://study-psi-ashen.vercel.app`;
 
     const url = `https://wa.me/?text=${encodeURIComponent(message)}`;
     window.open(url, '_blank');
@@ -232,11 +232,11 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
             className="px-3 py-2 rounded-xl bg-surface border border-slate-300 text-slate-900 text-xs"
           >
             <option value="ALL">{isArabic ? 'جميع الباقات' : 'All Plans'}</option>
-            <option value="Free">Free Trial</option>
-            <option value="Basic">Basic</option>
-            <option value="Pro">Pro</option>
-            <option value="Elite VIP">VIP (8 مواد)</option>
-            <option value="Elite">Elite (كل المواد)</option>
+            <option value="Free">مجاني</option>
+            <option value="Basic">شاطر</option>
+            <option value="Pro">دحيح (٦ مواد)</option>
+            <option value="Elite VIP">دحيح (٨ مواد)</option>
+            <option value="Elite">بطل (كل المواد)</option>
           </select>
         </div>
       </div>
@@ -300,7 +300,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                           code.plan === 'Pro' ? 'bg-blue-50 text-brand-blue-dark border border-brand-blue/40' :
                           'bg-slate-100 text-slate-600'
                         }`}>
-                          {code.plan}
+                          {planDisplayName(code.plan, isArabic)}
                         </span>
                         <div className="text-[11px] text-slate-500 mt-1">
                           {code.durationDays ? `${code.durationDays} ${isArabic ? 'أيام (تجربة)' : 'days (trial)'}` : `${code.durationMonths} ${isArabic ? 'أشهر' : 'months'}`}
@@ -411,11 +411,10 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                   onChange={(e) => setSelectedPlan(e.target.value as SubscriptionPlan)}
                   className="w-full px-3 py-2 rounded-xl bg-surface border border-slate-300 text-slate-900"
                 >
-                  <option value="Free">Free Trial</option>
-                  <option value="Basic">Basic Plan</option>
-                  <option value="Pro">Pro Plan (موصى به)</option>
-                  <option value="Elite VIP">VIP (8 مواد)</option>
-                  <option value="Elite">Elite (كل المواد)</option>
+                  <option value="Free">مجاني</option>
+                  <option value="Basic">شاطر</option>
+                  <option value="Pro">دحيح (٦ مواد) — موصى به</option>
+                  <option value="Elite">بطل (كل المواد)</option>
                 </select>
               </div>
 
@@ -536,7 +535,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                 {latestCode.code}
               </div>
               <div className="text-xs text-slate-500">
-                {latestCode.plan} • {latestCode.durationDays ? `${latestCode.durationDays} ${isArabic ? 'أيام (تجربة)' : 'days (trial)'}` : `${latestCode.durationMonths} ${isArabic ? 'أشهر' : 'months'}`} • {latestCode.maxDevices} {isArabic ? 'أجهزة' : 'devices'}
+                {planDisplayName(latestCode.plan, isArabic)} • {latestCode.durationDays ? `${latestCode.durationDays} ${isArabic ? 'أيام (تجربة)' : 'days (trial)'}` : `${latestCode.durationMonths} ${isArabic ? 'أشهر' : 'months'}`} • {latestCode.maxDevices} {isArabic ? 'أجهزة' : 'devices'}
               </div>
             </div>
 
