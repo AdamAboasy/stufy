@@ -9,12 +9,12 @@ import { ListChecks } from 'lucide-react';
 import { loadManifest } from '../../../src/data/questions';
 import { lessonViews } from '../../../src/lib/questionIndex';
 import {
-  filterBanksForPath,
+  banksForStudent,
   partsOf,
   type BacTrackKey,
   type EducationSystemKey,
   type ReligiousEducationKey
-} from './path-filter';
+} from '../../../src/lib/studentBanks';
 
 const SUBJECT_AR: Record<string, string> = {
   arabic: 'اللغة العربية', english: 'اللغة الإنجليزية', math: 'الرياضيات',
@@ -54,13 +54,16 @@ export function StudentQuestionsList({
   system,
   secondLanguage,
   bacTrack,
-  religiousEducation
+  religiousEducation,
+  subjectIds
 }: {
   stageId: string;
   system: EducationSystemKey;
   secondLanguage?: string | null;
   bacTrack?: BacTrackKey | null;
   religiousEducation?: ReligiousEducationKey | null;
+  /** المواد اللي الطالب اختار يذاكرها. فاضية = كل مواد المرحلة */
+  subjectIds?: string[] | null;
 }) {
   const manifestQuery = useQuery({
     queryKey: ['question-manifest'],
@@ -75,7 +78,14 @@ export function StudentQuestionsList({
     return <p className="text-xs text-slate-500 px-1">بنجهّز الأسئلة…</p>;
   }
 
-  const banks = filterBanksForPath(manifestQuery.data.banks, { stageId, system, secondLanguage, bacTrack, religiousEducation });
+  const banks = banksForStudent(manifestQuery.data.banks, {
+    stageId,
+    system,
+    secondLanguage,
+    bacTrack,
+    religiousEducation,
+    subjectIds
+  });
   const bySubject = new Map<string, { lessons: number; questions: number }>();
   for (const bank of banks) {
     const { subject } = partsOf(bank.bookKey);
