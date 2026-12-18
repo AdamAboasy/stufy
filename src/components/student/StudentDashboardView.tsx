@@ -418,6 +418,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
               religiousEducation={activeStudent.academicPath?.religiousEducation ?? null}
               academicPath={activeStudent.academicPath ?? null}
               subjectIds={activeStudent.studyProfile?.subjectIds ?? []}
+              onCompletePath={() => setActiveSubTab('settings')}
               student={activeStudent}
               onSeePlans={openPlans}
               onChooseReligiousEducation={choice => {

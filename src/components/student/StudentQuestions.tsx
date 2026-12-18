@@ -1,11 +1,11 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { ListChecks, Sparkles, X } from 'lucide-react';
+import { GraduationCap, ListChecks, Sparkles, X } from 'lucide-react';
 import { useQuery } from '@tanstack/react-query';
 import { loadBank, loadManifest } from '../../data/questions';
 import { BANK_STALE_MS, MANIFEST_STALE_MS } from '../../lib/queryClient';
 import { lessonForPagesIn, lessonsWithQuestions, visibleCounts, type BankMeta, type HiddenByLesson, type LessonView, type Manifest } from '../../lib/questionIndex';
 import { banksForStudent } from '../../lib/studentBanks';
-import { RELIGIOUS_EDUCATION_SUBJECT } from '../../data/academicPath';
+import { firstMissingQuestion, QUESTION_ERRORS, RELIGIOUS_EDUCATION_SUBJECT } from '../../data/academicPath';
 import type { AcademicPath, ReligiousEducation, Student, StudySession } from '../../types';
 import { dirProps } from '../../lib/bidi';
 import { useModalEscape } from '../../lib/useModalEscape';
@@ -32,6 +32,8 @@ interface Props {
   academicPath?: AcademicPath | null;
   /** المواد اللي الطالب اختار يذاكرها (`studyProfile.subjectIds`). فاضية = كل مواد المرحلة */
   subjectIds?: string[];
+  /** يفتح صفحة المسار لما الطالب يكمّله (الحساب القديم اللي من غير مسار) */
+  onCompletePath?: () => void;
   /** الحفظ لما الطالب يختار التربية الدينية أول مرة (من غير ما يروح للإعدادات) */
   onChooseReligiousEducation?: (choice: ReligiousEducation) => void;
   /** نتيجة اختبار درس بعد التصحيح — بتترفع لملف الطالب وتتقري منها تقارير ولي الأمر */
@@ -72,6 +74,7 @@ export const StudentQuestions: React.FC<Props> = ({
   onChooseReligiousEducation,
   academicPath = null,
   subjectIds = [],
+  onCompletePath,
   onQuizResult,
   student = null,
   onSeePlans
@@ -100,6 +103,10 @@ export const StudentQuestions: React.FC<Props> = ({
         : [],
     [manifest, stageId, academicPath, religiousEducation, subjectIds]
   );
+  // المسار الناقص: من غيره الفلتر بيقع على «عام» (شوف banksForStudent)، فالطالب
+  // لازم يعرف إنه بيشوف مواد النظام العام لحد ما يكمّل مساره.
+  const missingPath = useMemo(() => firstMissingQuestion(stageId, academicPath ?? {}), [stageId, academicPath]);
+
   const [open, setOpen] = useState<OpenAttempt | null>(null);
   const openKey = open?.meta.bookKey ?? null;
   const close = React.useCallback(() => setOpen(null), []);
@@ -288,6 +295,26 @@ export const StudentQuestions: React.FC<Props> = ({
         <p className="text-[11px] text-slate-500 px-1">
           {allowanceLine}
         </p>
+      )}
+
+      {missingPath && (
+        <div className="flex items-start gap-2 rounded-xl border border-brand-blue/30 bg-brand-blue/10 px-3 py-2 text-[11px] text-brand-blue-dark">
+          <GraduationCap className="w-3.5 h-3.5 shrink-0 mt-0.5" aria-hidden="true" />
+          <span className="flex-1 leading-relaxed">
+            {isArabic
+              ? `مسارك ناقص: ${QUESTION_ERRORS[missingPath].ar} لحد ما تكمّله بنعرض لك مواد النظام العام بس.`
+              : `Your path is incomplete: ${QUESTION_ERRORS[missingPath].en} Until you complete it you see general subjects only.`}
+          </span>
+          {onCompletePath && (
+            <button
+              type="button"
+              onClick={onCompletePath}
+              className="min-h-[32px] shrink-0 rounded-lg bg-brand-blue px-2.5 text-[11px] font-bold text-white"
+            >
+              {isArabic ? 'كمّل مسارك' : 'Complete it'}
+            </button>
+          )}
+        </div>
       )}
 
       <div className="flex items-center gap-1.5 text-[11px] text-amber-800 bg-amber-50 border border-amber-200 rounded-xl px-3 py-2">
