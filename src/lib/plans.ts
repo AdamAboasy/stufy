@@ -103,6 +103,127 @@ export const PLAN_CATALOG: PlanInfo[] = PLAN_META.map(meta => ({
   maxSubjects: PLAN_LIMITS[meta.id].maxSubjects
 }));
 
+/* ------------------------------------------------------------------ */
+/*  سطور الباقة اللي بتتعرض على الكارت                                 */
+/* ------------------------------------------------------------------ */
+
+export type PlanFeatureKey = 'subjects' | 'questions' | 'exams' | 'parent';
+
+export interface PlanFeatureLine {
+  key: PlanFeatureKey;
+  labelAr: string;
+  labelEn: string;
+  valueAr: string;
+  valueEn: string;
+  /** الباقة فيها الحاجة دي فعلًا (مش نص تسويقي) */
+  included: boolean;
+  /** زيادة عن الباقة اللي قبلها في السلّم */
+  highlighted: boolean;
+}
+
+/** السلّم اللي الطالب بيترقّى فيه — الترتيب هو اللي بيحدد «الزيادة» */
+export const PLAN_LADDER: SubscriptionPlan[] = ['Free', 'Basic', 'Pro', 'Elite'];
+
+const subjectsText = (n: number, isArabic: boolean): string => {
+  if (!Number.isFinite(n)) return isArabic ? 'كل موادك' : 'every subject';
+  return isArabic ? (n === 2 ? 'مادتين' : `${n} مواد`) : `${n} subjects`;
+};
+
+const questionsText = (l: PlanLimits, isArabic: boolean): string => {
+  if (Number.isFinite(l.maxQuestionsPerLesson)) {
+    return isArabic
+      ? `أول ${l.maxQuestionsPerLesson} أسئلة في كل درس`
+      : `the first ${l.maxQuestionsPerLesson} questions of each lesson`;
+  }
+  if (Number.isFinite(l.maxQuestionsPerDay)) {
+    return isArabic ? `${l.maxQuestionsPerDay} سؤال في اليوم` : `${l.maxQuestionsPerDay} questions a day`;
+  }
+  return isArabic ? 'كل أسئلة الدرس' : 'every question in the lesson';
+};
+
+const examsText = (l: PlanLimits, isArabic: boolean): string => {
+  const week = l.maxExamsPerWeek;
+  const month = l.maxExamsPerMonth;
+  const unit = (n: number, per: 'month' | 'week'): string => {
+    if (isArabic) {
+      const u = per === 'month' ? 'الشهر' : 'الأسبوع';
+      if (n === 1) return `امتحان كل ${u === 'الشهر' ? 'شهر' : 'أسبوع'}`;
+      if (n === 2) return `امتحانان في ${u}`;
+      return `${n} امتحانات في ${u}`;
+    }
+    return `${n} exam${n === 1 ? '' : 's'} a ${per}`;
+  };
+  // صفر في الاتنين = الباقة مفيهاش امتحانات، مش «باقي صفر»
+  if (month === 0 && week === 0) return isArabic ? 'بدون امتحانات' : 'no exams';
+  if (!Number.isFinite(week) && !Number.isFinite(month)) return isArabic ? 'بدون حد' : 'no limit';
+  if (Number.isFinite(week)) return unit(week, 'week');
+  return unit(month, 'month');
+};
+
+/** رقم بيقارن بيه السطر بين باقة واللي قبلها (الأكبر أحسن) */
+const featureScore = (key: PlanFeatureKey, l: PlanLimits): number => {
+  switch (key) {
+    case 'subjects':
+      return l.maxSubjects;
+    case 'questions':
+      return Number.isFinite(l.maxQuestionsPerLesson)
+        ? l.maxQuestionsPerLesson
+        : Number.isFinite(l.maxQuestionsPerDay)
+        ? l.maxQuestionsPerDay
+        : Infinity;
+    case 'exams': {
+      // الحد الفعلي = الأقل بين الشهري والأسبوعي (الأسبوع × 4 تقريب لعدد الشهور)
+      const perMonth = Number.isFinite(l.maxExamsPerMonth) ? l.maxExamsPerMonth : Infinity;
+      const perWeek = Number.isFinite(l.maxExamsPerWeek) ? l.maxExamsPerWeek * 4 : Infinity;
+      return Math.min(perMonth, perWeek);
+    }
+    case 'parent':
+      return l.parentReports ? 1 : 0;
+  }
+};
+
+/**
+ * أربع سطور بنفس الترتيب على كل كارت، وأرقامها من `PLAN_LIMITS` نفسها اللي
+ * البوابات بتقصّ بيها. السطر اللي بيزيد عن الباقة اللي قبله بيتعلّم `highlighted`
+ * عشان الطالب يشوف فلوسه راحت فين.
+ */
+export const planFeatures = (plan: SubscriptionPlan): PlanFeatureLine[] => {
+  const limits = PLAN_LIMITS[plan];
+  const prevIndex = PLAN_LADDER.indexOf(plan) - 1;
+  const prev = prevIndex >= 0 ? PLAN_LIMITS[PLAN_LADDER[prevIndex]] : null;
+  const line = (
+    key: PlanFeatureKey,
+    labelAr: string,
+    labelEn: string,
+    valueAr: string,
+    valueEn: string,
+    included: boolean
+  ): PlanFeatureLine => ({
+    key,
+    labelAr,
+    labelEn,
+    valueAr,
+    valueEn,
+    included,
+    highlighted: prev ? featureScore(key, limits) > featureScore(key, prev) : false
+  });
+
+  const noExams = limits.maxExamsPerMonth === 0 && limits.maxExamsPerWeek === 0;
+  return [
+    line('subjects', 'المواد', 'Subjects', subjectsText(limits.maxSubjects, true), subjectsText(limits.maxSubjects, false), true),
+    line('questions', 'الأسئلة', 'Questions', questionsText(limits, true), questionsText(limits, false), true),
+    line('exams', 'الامتحانات', 'Exams', examsText(limits, true), examsText(limits, false), !noExams),
+    line(
+      'parent',
+      'ولي الأمر',
+      'Parent account',
+      limits.parentReports ? 'حساب ولي الأمر والتقارير' : 'غير مشمولة',
+      limits.parentReports ? 'Parent account and reports' : 'not included',
+      limits.parentReports
+    )
+  ];
+};
+
 /** الباقة اللي بعدها في السلّم (VIP قديمة فبتودّي على بطل) */
 export const NEXT_PLAN: Record<SubscriptionPlan, SubscriptionPlan | null> = {
   Free: 'Basic',
