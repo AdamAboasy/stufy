@@ -283,7 +283,10 @@ export const isExpired = (s: PlanHolder, now = Date.now()): boolean => {
     if (Number.isFinite(trialEnd)) return trialEnd <= now;
   }
   const t = s.subscriptionExpiryDate ? new Date(s.subscriptionExpiryDate).getTime() : NaN;
-  return Number.isFinite(t) && t <= now;
+  // مستند مدفوع من غير تاريخ انتهاء = منتهي، مش مدى الحياة.
+  // (كان `&&` فالحقل الناقص كان معناه اشتراك مفتوح، وده كان بيدي وصول دائم
+  // لأي مستند قديم أو أي مستند اتكتب من غير الحقل.)
+  return !Number.isFinite(t) || t <= now;
 };
 
 /** الباقة اللي بتتطبّق فعلاً دلوقتي: لو الاشتراك/التجربة خلصت بيرجع للمجانية */

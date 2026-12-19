@@ -72,6 +72,35 @@ test('كود شهر واحد بيدي شهر، وكود سنة بيدي سنة',
   await assertSucceeds(b2.commit());
 });
 
+// ---- ١ب) مستند قديم من غير تاريخ انتهاء: منتهي، بس يقدر يجدد عادي ----
+test('مستند مدفوع من غير subscriptionExpiryDate بيتعامل كمنتهي ويقدر يجدد', async () => {
+  await env.withSecurityRulesDisabled(async (ctx) => {
+    const db = ctx.firestore();
+    await setDoc(doc(db, 'students/legacy'), {
+      ownerUid: 'legacy', email: 'legacy@x.com', studentId: 'legacy', fullName: 'L', isAdmin: false,
+      status: 'Active', subscriptionPlan: 'Elite', registrationDate: '2026-01-01',
+      activationHistory: [{ code: 'OLD' }]
+    });
+    await setDoc(doc(db, 'parents/parL'), {
+      uid: 'parL', email: 'parL@x.com', status: 'active', studentIds: ['legacy'],
+      createdByUid: 'legacy', inviteCode: 'PAR-L', nameAr: 'ولي', nameEn: 'P', phone: '01012345678'
+    });
+  });
+  // ولي الأمر مايشوفش طالب اشتراكه مالوش تاريخ (يعني منتهي)
+  await assertFails((await import('firebase/firestore')).getDoc(
+    doc(env.authenticatedContext('parL', { email: 'parL@x.com', email_verified: true }).firestore(), 'students/legacy')
+  ));
+  // بس الطالب نفسه يقدر يجدد بكود عادي من غير ما يتقفل
+  const db = as('legacy');
+  const b = writeBatch(db);
+  b.update(doc(db, 'students/legacy'), {
+    subscriptionPlan: 'Pro', subscriptionExpiryDate: iso(Date.now() + 30 * DAY),
+    activationHistory: [{ code: 'M1' }, { code: 'OLD' }]
+  });
+  b.update(doc(db, 'activationCodes/M1'), { status: 'Redeemed', redeemedByUid: 'legacy' });
+  await assertSucceeds(b.commit());
+});
+
 // ---- ٢) التجديد مايفكّش الإيقاف ----
 test('طالب موقوف مايفكّش الإيقاف بكود تجديد', async () => {
   const db = as('susp');

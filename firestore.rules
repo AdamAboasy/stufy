@@ -160,8 +160,14 @@ service cloud.firestore {
     }
 
     // اشتراك الطالب لسه ساري؟
+    // الاشتراك ساري؟ المستند القديم اللي مالوش تاريخ انتهاء بيتعامل كمنتهي
+    // (نفس سلوك التطبيق في `isExpired`) — الحقل مقفول على الطالب، فمفيش حد
+    // يقدر يمسحه عشان ياخد وصول دائم.
     function studentCurrent(studentId) {
-      return inviteExpiryMillis(get(/databases/$(database)/documents/students/$(studentId)).data.subscriptionExpiryDate) > request.time.toMillis();
+      let expiry = get(/databases/$(database)/documents/students/$(studentId)).data.get('subscriptionExpiryDate', null);
+      return expiry is string
+        && expiry.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}\\.[0-9]{3}Z$')
+        && inviteExpiryMillis(expiry) > request.time.toMillis();
     }
 
     function codePath(code) {
