@@ -8,7 +8,7 @@ import { AppShellExtras } from './_lib/pwa';
 
 export const metadata: Metadata = {
   title: 'SSP | مخطط الدراسة',
-  description: 'SSP - Intelligent Academic Management & Student Monitoring System',
+  description: 'SSP - Smart Study Planner',
   manifest: '/manifest.webmanifest',
   icons: { icon: '/icon.svg', apple: '/icon.svg' }
 };
