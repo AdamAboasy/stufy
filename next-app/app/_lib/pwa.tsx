@@ -2,7 +2,6 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { InstallPrompt } from '../../../src/components/InstallPrompt';
-import { WhatsAppButton } from '../../../src/components/whatsapp/WhatsAppButton';
 import { track } from '../../../src/lib/analytics';
 
 export function AppShellExtras() {
@@ -56,6 +55,5 @@ export function AppShellExtras() {
         setUpdate(null);
       }}>حدّث دلوقتي</button>
     </div>}
-    <WhatsAppButton isArabic variant="floating" />
   </>;
 }
