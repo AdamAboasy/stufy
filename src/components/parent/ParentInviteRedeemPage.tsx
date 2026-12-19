@@ -10,6 +10,7 @@ import {
   type ParentDraft
 } from '../../lib/parentAccount';
 import { getParentInvite, redeemParentInvite } from '../../lib/parentsService';
+import { adminSignOut } from '../../lib/authService';
 import type { ParentInvite } from '../../types';
 
 interface Props {
@@ -37,6 +38,9 @@ export const ParentInviteRedeemPage: React.FC<Props> = ({ isArabic, onDone, onBa
   });
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  // كود الخطأ محفوظ لوحده: بعض الحالات (زي وجود جلسة لحساب تاني) محتاجة زرار
+  // مش رسالة بس، والنص لوحده مش كفاية نعرف منه الحالة
+  const [errorCode, setErrorCode] = useState<string | null>(null);
   const [done, setDone] = useState<string | null>(null);
 
   const lookup = async (e: React.FormEvent) => {
@@ -85,6 +89,7 @@ export const ParentInviteRedeemPage: React.FC<Props> = ({ isArabic, onDone, onBa
     }
     setBusy(true);
     setError(null);
+    setErrorCode(null);
     const result = await redeemParentInvite({
       code: invite.code,
       password: draft.password,
@@ -94,6 +99,7 @@ export const ParentInviteRedeemPage: React.FC<Props> = ({ isArabic, onDone, onBa
     });
     setBusy(false);
     if (!result.ok) {
+      setErrorCode(result.error || 'unknown');
       setError(parentAuthErrorText(result.error || 'unknown', isArabic));
       return;
     }
@@ -316,6 +322,23 @@ export const ParentInviteRedeemPage: React.FC<Props> = ({ isArabic, onDone, onBa
                   <AlertCircle aria-hidden="true" className="w-4 h-4 shrink-0 mt-0.5" />
                   <span className="leading-relaxed">{error}</span>
                 </div>
+              )}
+
+              {errorCode === 'parent-session-active' && (
+                <button
+                  type="button"
+                  disabled={busy}
+                  onClick={async () => {
+                    setBusy(true);
+                    await adminSignOut();
+                    setBusy(false);
+                    setErrorCode(null);
+                    setError(null);
+                  }}
+                  className="min-h-[44px] w-full rounded-xl border border-slate-300 bg-surface text-slate-700 text-xs font-bold disabled:opacity-60"
+                >
+                  {isArabic ? 'تسجيل الخروج من الحساب الحالي' : 'Sign out of the current account'}
+                </button>
               )}
 
               <button
