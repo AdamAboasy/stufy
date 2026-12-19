@@ -1,7 +1,7 @@
 export type Language = 'ar' | 'en';
 export type ThemeMode = 'dark' | 'light';
 /** PARENT = حساب ولي أمر مربوط بطالب واحد أو أكتر (بياخد قراءة بس) */
-export type UserRole = 'SUPER_ADMIN' | 'STUDENT' | 'STUDENT_ADMIN' | 'PARENT';
+export type UserRole = 'SUPER_ADMIN' | 'STUDENT' | 'STUDENT_ADMIN' | 'PARENT' | 'TEACHER';
 
 export type Gender = 'male' | 'female';
 
@@ -367,6 +367,8 @@ export type PresenceScreen =
   | 'plan'
   | 'curriculum'
   | 'questions'
+  | 'teachers'
+  | 'changes'
   | 'exam'
   | 'settings'
   | 'devices';
@@ -485,6 +487,8 @@ export type ViewTab =
   | 'audit_logs'
   | 'measurement'
   | 'questions'
+  | 'teachers'
+  | 'changes'
   | 'activation_page'
   | 'student_dashboard'
   | 'parent_dashboard'

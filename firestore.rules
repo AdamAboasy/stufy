@@ -67,6 +67,37 @@ service cloud.firestore {
       return signedIn() && staffRole() in ['SUPER_ADMIN', 'STUDENT_ADMIN'];
     }
 
+    // ---- Teachers (دور المدرس) ----
+    // المدرس مش في `staff`: ملفه في `teachers/{uid}`، وما بياخدش أي صلاحية
+    // إدارية. المواد المسموحة بتتقرا من ملفه هو، مش من قيمة في الطلب.
+    function teacherDoc() {
+      return get(/databases/$(database)/documents/teachers/$(request.auth.uid));
+    }
+
+    function isTeacher() {
+      return signedIn()
+        && exists(/databases/$(database)/documents/teachers/$(request.auth.uid))
+        && teacherDoc().data.status == 'active';
+    }
+
+    function teachesSubject(subject) {
+      return isTeacher() && subject is string && subject in teacherDoc().data.subjects;
+    }
+
+    function teacherInvitePath(token) {
+      return /databases/$(database)/documents/teacherInvites/$(token);
+    }
+
+    // دعوة مدرس سارية لإيميل الحساب اللي بيسجّل دلوقتي
+    function teacherInviteForMe(token) {
+      return token is string
+        && token.size() == 32
+        && exists(teacherInvitePath(token))
+        && get(teacherInvitePath(token)).data.email == request.auth.token.email
+        && get(teacherInvitePath(token)).data.status == 'pending'
+        && inviteNotExpired(get(teacherInvitePath(token)).data);
+    }
+
     function isSelf(studentId) {
       return signedIn() && request.auth.uid == studentId;
     }
@@ -407,6 +438,94 @@ service cloud.firestore {
                         && request.resource.data.uid == resource.data.uid
                         && request.resource.data.studentIds == resource.data.studentIds);
       allow delete: if isSuperAdmin();
+    }
+
+
+    // ---- Teachers (ملفات المدرسين) ----
+    // المدرس بيكتب ملفه بنفسه مرة واحدة، بشرط دعوة سارية على إيميله، وبيعلّم
+    // الدعوة إنها اتستخدمت في نفس العملية. بعد كده يقدر يغيّر اسمه بس،
+    // والمواد والحالة للإدارة.
+    match /teachers/{uid} {
+      allow read: if isAdmin() || request.auth.uid == uid;
+      allow create: if signedIn()
+                    && request.auth.uid == uid
+                    && request.resource.data.keys().hasOnly(['uid', 'email', 'name', 'subjects', 'status', 'inviteToken', 'createdAt', 'updatedAt'])
+                    && request.resource.data.uid == uid
+                    && request.resource.data.email == request.auth.token.email
+                    && request.resource.data.status == 'active'
+                    && request.resource.data.subjects is list
+                    && request.resource.data.subjects.size() > 0
+                    && request.resource.data.subjects.size() <= 6
+                    && teacherInviteForMe(request.resource.data.inviteToken)
+                    && getAfter(teacherInvitePath(request.resource.data.inviteToken)).data.status == 'redeemed'
+                    && getAfter(teacherInvitePath(request.resource.data.inviteToken)).data.redeemedBy == request.auth.uid;
+      allow update: if isSuperAdmin()
+                    || (signedIn()
+                        && request.auth.uid == uid
+                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name', 'updatedAt']));
+      allow delete: if isSuperAdmin();
+    }
+
+    // ---- Teacher invites ----
+    // نفس نموذج دعوة الإدارة العليا: التوكن هو مستند الدعوة، وبيتقرا من
+    // صاحب الإيميل بس، والمدعو بيعلّمه redeemed على حسابه هو.
+    match /teacherInvites/{token} {
+      allow read: if isSuperAdmin()
+                  || (signedIn()
+                      && resource.data.email == request.auth.token.email
+                      && resource.data.status == 'pending');
+      allow create, delete: if isSuperAdmin();
+      allow update: if isSuperAdmin()
+                    || (signedIn()
+                        && resource.data.email == request.auth.token.email
+                        && resource.data.status == 'pending'
+                        && inviteNotExpired(resource.data)
+                        && request.resource.data.status == 'redeemed'
+                        && request.resource.data.redeemedBy == request.auth.uid
+                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'redeemedBy', 'redeemedAt']));
+    }
+
+    // ---- Question reviews (مراجعة المدرسين) ----
+    // المسار: questionReviews/{المادة}/books/{bookKey}/items/{questionId}
+    // المادة جزء من المسار عشان الصلاحية تتقرا من المسار مش من حقل في الطلب.
+    // القراءة لأي حساب مسجّل: كل تعديل بينشر على الطلبة على طول، والسؤال
+    // المشال بيتحكم فيه question_hidden اللي ليه قواعده لوحده.
+    // المدرس بيكتب في كتب موادّه بس، وما بيمسحش حاجة، وكل كتابة لازم تكون
+    // نسخة جديدة فوق اللي موجودة (version + 1) عشان تعارض مدرسين يتلقط.
+    match /questionReviews/{subject}/books/{bookKey}/items/{questionId} {
+      allow read: if request.auth != null;
+      allow create: if isSuperAdmin()
+                    || (teachesSubject(subject)
+                        && request.resource.data.keys().hasOnly(['questionId', 'bookKey', 'subject', 'lessonId', 'status', 'version', 'teacherUid', 'teacherName', 'reviewedAt', 'updatedAt', 'patch', 'note', 'custom', 'question'])
+                        && request.resource.data.questionId == questionId
+                        && request.resource.data.bookKey == bookKey
+                        && request.resource.data.subject == subject
+                        && request.resource.data.teacherUid == request.auth.uid
+                        && request.resource.data.version == 1
+                        && request.resource.data.status in ['approved', 'edited', 'flagged', 'delete_requested']);
+      allow update: if isSuperAdmin()
+                    || (teachesSubject(subject)
+                        && request.resource.data.keys().hasOnly(['questionId', 'bookKey', 'subject', 'lessonId', 'status', 'version', 'teacherUid', 'teacherName', 'reviewedAt', 'updatedAt', 'patch', 'note', 'custom', 'question'])
+                        && request.resource.data.questionId == resource.data.questionId
+                        && request.resource.data.bookKey == resource.data.bookKey
+                        && request.resource.data.subject == resource.data.subject
+                        && request.resource.data.teacherUid == request.auth.uid
+                        && request.resource.data.version == resource.data.version + 1
+                        && request.resource.data.status in ['approved', 'edited', 'flagged', 'delete_requested']);
+      allow delete: if isSuperAdmin();
+    }
+
+    // ---- Question changes (سجل التعديلات) ----
+    // صف لكل تعديل: قبل وبعد ومين وامتى. ده أساس زرار الرجوع وشاشة
+    // «اللي اتغير» في لوحة الإدارة. مفيش تعديل ولا مسح لصف في السجل.
+    match /questionChanges/{changeId} {
+      allow read: if isAdmin();
+      allow create: if isSuperAdmin()
+                    || (isTeacher()
+                        && request.resource.data.teacherUid == request.auth.uid
+                        && teachesSubject(request.resource.data.subject)
+                        && request.resource.data.keys().hasOnly(['questionId', 'bookKey', 'subject', 'lessonId', 'action', 'before', 'after', 'teacherUid', 'teacherName', 'at']));
+      allow update, delete: if isSuperAdmin();
     }
 
     match /bookFiles/{fileId} {

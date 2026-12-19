@@ -70,6 +70,9 @@ import { createParentInvite, subscribeParentAccount } from './lib/parentsService
 import { needsParentSetup, type ParentDraft } from './lib/parentAccount';
 import { AdminInvites } from './components/admin/AdminInvites';
 import { AdminInviteAccept } from './components/auth/AdminInviteAccept';
+import { TeacherWorkspace } from './components/teacher/TeacherWorkspace';
+import { TeacherInviteAccept } from './components/teacher/TeacherInviteAccept';
+import { getTeacherInviteTokenFromUrl } from './lib/teacherInvites';
 import { getInviteTokenFromUrl } from './lib/invites';
 import { isWizardOpen } from './lib/uiFlags';
 import type { RegistrationPayload } from './components/auth/RegistrationWizard';
@@ -101,7 +104,7 @@ import {
   Home,
   UserX,
   Cloud,
-  CloudOff
+  CloudOff,
 } from 'lucide-react';
 
 /* ============================================================
@@ -1500,6 +1503,23 @@ export const App: React.FC = () => {
         </div>
       </div>
     );
+  }
+
+  // INVITE GATE: لينك دعوة مدرس — المدرس بيعمل حسابه ويختار مادته هنا
+  const teacherInviteToken = getTeacherInviteTokenFromUrl();
+  if (teacherInviteToken && !session) {
+    return (
+      <TeacherInviteAccept
+        token={teacherInviteToken}
+        isArabic={isArabic}
+        onAccepted={() => window.location.replace('/?teacher=1')}
+      />
+    );
+  }
+
+  // المدرس ليه شاشته هو بس: مفيش لوحة إدارة ومفيش شاشة طالب
+  if (session?.role === 'TEACHER') {
+    return <TeacherWorkspace isArabic={isArabic} uid={session.uid} onLogout={handleLogout} />;
   }
 
   // INVITE GATE: لينك دعوة أدمن — المدعو بيعمل كلمة مروره هنا وحسابه يبقى إدارة عليا

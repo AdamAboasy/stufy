@@ -28,6 +28,7 @@ import {
 } from 'firebase/firestore';
 import { auth, db, COLLECTIONS } from './firebase';
 import { getParentAccount } from './parentsService';
+import { getTeacherProfile } from './teachersService';
 import { UserRole } from '../types';
 
 export interface AppSession {
@@ -174,6 +175,18 @@ const resolveSession = async (user: FirebaseUser): Promise<AppSession> => {
       role: 'PARENT',
       displayName: parent.nameAr || parent.nameEn || user.displayName || undefined,
       studentId: parentStudentId,
+      emailVerified: user.emailVerified
+    };
+  }
+
+  // مدرس: ملفه في `teachers` مش في `staff`، عشان ما ياخدش أي صلاحية إدارية.
+  const teacher = await getTeacherProfile(user.uid);
+  if (teacher) {
+    return {
+      uid: user.uid,
+      email,
+      role: 'TEACHER',
+      displayName: teacher.name || user.displayName || undefined,
       emailVerified: user.emailVerified
     };
   }
