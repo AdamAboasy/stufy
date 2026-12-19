@@ -30,6 +30,14 @@ beforeEach(async () => {
     await setDoc(doc(db, 'staff/adm'), { uid: 'adm', email: 'adm@x.com', role: 'STUDENT_ADMIN' });
     await setDoc(doc(db, 'students/stu1'), student('stu1'));
     await setDoc(doc(db, 'students/stu3'), student('stu3'));
+    await setDoc(doc(db, 'teachers/t1'), {
+      uid: 't1', email: 't1@x.com', name: 'Teacher One', subjects: ['ict'], status: 'active',
+      createdAt: '2026-12-20T00:00:00.000Z', updatedAt: '2026-12-20T00:00:00.000Z'
+    });
+    await setDoc(doc(db, 'teachers/t2'), {
+      uid: 't2', email: 't2@x.com', name: 'Teacher Two', subjects: ['math'], status: 'stopped',
+      createdAt: '2026-12-20T00:00:00.000Z', updatedAt: '2026-12-20T00:00:00.000Z'
+    });
     await setDoc(doc(db, 'activationCodes/CODE1'), {
       code: 'CODE1', status: 'Active', plan: 'monthly', durationMonths: 1, maxDevices: 2
     });
@@ -476,4 +484,125 @@ test('trial signup cannot set a far-future expiry (free forever)', async () => {
   await assertFails(setDoc(doc(as('t2'), 'students/t2'), trial('t2', 3650 * 86400000)));
   await assertFails(setDoc(doc(as('t2'), 'students/t2'), trial('t2', 30 * 86400000)));
   await assertFails(setDoc(doc(as('t2'), 'students/t2'), trial('t2', 86400000, { subscriptionExpiryDate: '2099-01-01' })));
+});
+
+/* ------------------------------------------------------------------ */
+/*  Teachers: invites, profiles, question reviews, change log          */
+/* ------------------------------------------------------------------ */
+
+const reviewDoc = (over = {}) => ({
+  questionId: 'q1',
+  bookKey: 'g|sec-3|ict|ar',
+  subject: 'ict',
+  lessonId: 'g|sec-3|ict|ar|2',
+  status: 'approved',
+  version: 1,
+  teacherUid: 't1',
+  teacherName: 'Teacher One',
+  reviewedAt: '2026-12-20T00:00:00.000Z',
+  updatedAt: '2026-12-20T00:00:00.000Z',
+  ...over
+});
+
+const reviewPath = 'questionReviews/ict/books/g|sec-3|ict|ar/items/q1';
+
+test('teacher writes a review in their own subject', async () => {
+  await assertSucceeds(setDoc(doc(as('t1'), reviewPath), reviewDoc()));
+});
+
+test('teacher cannot write a review in a subject they do not teach', async () => {
+  await assertFails(setDoc(doc(as('t1'), 'questionReviews/math/books/g|sec-3|ict|ar/items/q1'), reviewDoc({ subject: 'math' })));
+});
+
+test('teacher cannot delete a review', async () => {
+  await env.withSecurityRulesDisabled(async ctx => {
+    await setDoc(doc(ctx.firestore(), reviewPath), reviewDoc());
+  });
+  await assertFails(deleteDoc(doc(as('t1'), reviewPath)));
+  await assertSucceeds(deleteDoc(doc(as('root'), reviewPath)));
+});
+
+test('review update needs the next version, not a rewrite', async () => {
+  await env.withSecurityRulesDisabled(async ctx => {
+    await setDoc(doc(ctx.firestore(), reviewPath), reviewDoc());
+  });
+  await assertFails(updateDoc(doc(as('t1'), reviewPath), { version: 1, status: 'edited' }));
+  await assertSucceeds(updateDoc(doc(as('t1'), reviewPath), { version: 2, status: 'edited' }));
+});
+
+test('students read reviews but cannot write them', async () => {
+  await env.withSecurityRulesDisabled(async ctx => {
+    await setDoc(doc(ctx.firestore(), reviewPath), reviewDoc());
+  });
+  await assertSucceeds(getDoc(doc(as('stu1'), reviewPath)));
+  await assertFails(setDoc(doc(as('stu1'), reviewPath), reviewDoc({ teacherUid: 'stu1' })));
+});
+
+const TOKEN32 = 'a'.repeat(32);
+
+const teacherDoc = (over = {}) => ({
+  uid: 't3',
+  email: 't3@x.com',
+  name: 'Teacher Three',
+  subjects: ['ict'],
+  status: 'active',
+  inviteToken: TOKEN32,
+  createdAt: '2026-12-20T00:00:00.000Z',
+  updatedAt: '2026-12-20T00:00:00.000Z',
+  ...over
+});
+
+test('a teacher profile needs a live invite on the same email, redeemed in the same write', async () => {
+  await env.withSecurityRulesDisabled(async ctx => {
+    await setDoc(doc(ctx.firestore(), `teacherInvites/${TOKEN32}`), {
+      email: 't3@x.com',
+      status: 'pending',
+      createdBy: 'root',
+      createdByName: 'Root',
+      createdAt: '2026-12-20T00:00:00.000Z',
+      expiresAt: '2099-01-01T00:00:00.000Z'
+    });
+  });
+
+  // من غير تعليم الدعوة redeemed في نفس العملية
+  await assertFails(setDoc(doc(as('t3'), 'teachers/t3'), teacherDoc()));
+
+  const db = as('t3');
+  const batch = writeBatch(db);
+  batch.set(doc(db, 'teachers/t3'), teacherDoc());
+  batch.update(doc(db, `teacherInvites/${TOKEN32}`), {
+    status: 'redeemed',
+    redeemedBy: 't3',
+    redeemedAt: '2026-12-20T00:00:00.000Z'
+  });
+  await assertSucceeds(batch.commit());
+});
+
+test('a stopped teacher cannot write reviews', async () => {
+  await assertFails(setDoc(doc(as('t2'), 'questionReviews/math/books/g|sec-3|math|ar/items/q9'), reviewDoc({
+    questionId: 'q9', bookKey: 'g|sec-3|math|ar', subject: 'math', teacherUid: 't2'
+  })));
+});
+
+test('admin writes and reverts in any subject', async () => {
+  await assertSucceeds(setDoc(doc(as('root'), reviewPath), reviewDoc({ teacherUid: 'root' })));
+});
+
+test('change log rows are admin-only to read, teacher writes own subject only', async () => {
+  const change = {
+    questionId: 'q1',
+    bookKey: 'g|sec-3|ict|ar',
+    subject: 'ict',
+    lessonId: 'g|sec-3|ict|ar|2',
+    action: 'edited',
+    before: null,
+    after: { answer: '16' },
+    teacherUid: 't1',
+    teacherName: 'Teacher One',
+    at: '2026-12-20T00:00:00.000Z'
+  };
+  await assertSucceeds(setDoc(doc(as('t1'), 'questionChanges/c1'), change));
+  await assertFails(setDoc(doc(as('t1'), 'questionChanges/c2'), { ...change, subject: 'math' }));
+  await assertFails(getDoc(doc(as('stu1'), 'questionChanges/c1')));
+  await assertSucceeds(getDoc(doc(as('root'), 'questionChanges/c1')));
 });

@@ -13,6 +13,8 @@ import { effectivePlan, planLimits } from '../../lib/plans';
 import { examAllowance, limitNotice, questionAllowance, questionsAr, withExam, withQuestions, type UsageCounters } from '../../lib/tierGates';
 import { commitUsage, readUsage } from '../../lib/studentUsage';
 import { LessonQuiz, type QuizMode } from './LessonQuiz';
+import { fetchBookReviews } from '../../lib/questionReviews';
+import { applyReviews } from '../../lib/reviewMerge';
 import { LimitNotice } from './LimitNotice';
 
 interface Props {
@@ -219,7 +221,18 @@ export const StudentQuestions: React.FC<Props> = ({
     enabled: openKey !== null,
     staleTime: BANK_STALE_MS
   });
-  const bank = openKey ? bankQuery.data ?? null : null;
+  // تعديلات المدرسين على نفس الكتاب: بتتقرا مع البنك وبتتطبّق عليه قبل العرض
+  const reviewsQuery = useQuery({
+    queryKey: ['book-reviews', openKey],
+    queryFn: () => fetchBookReviews(openKey as string),
+    enabled: openKey !== null,
+    staleTime: BANK_STALE_MS
+  });
+  const rawBank = openKey ? bankQuery.data ?? null : null;
+  const bank = useMemo(
+    () => (rawBank ? applyReviews(rawBank, reviewsQuery.data ?? []) : null),
+    [rawBank, reviewsQuery.data]
+  );
 
   const fromSessions = useMemo(() => {
     const found: Array<{ lesson: LessonView; meta: BankMeta }> = [];
