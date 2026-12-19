@@ -71,6 +71,8 @@ import { createParentInvite, subscribeParentAccount } from './lib/parentsService
 import { needsParentSetup, type ParentDraft } from './lib/parentAccount';
 import { AdminInvites } from './components/admin/AdminInvites';
 import { AdminInviteAccept } from './components/auth/AdminInviteAccept';
+import { TeacherInvites } from './components/admin/TeacherInvites';
+import { QuestionChanges } from './components/admin/QuestionChanges';
 import { TeacherWorkspace } from './components/teacher/TeacherWorkspace';
 import { TeacherInviteAccept } from './components/teacher/TeacherInviteAccept';
 import { getTeacherInviteTokenFromUrl } from './lib/teacherInvites';
@@ -106,6 +108,8 @@ import {
   UserX,
   Cloud,
   CloudOff,
+  GraduationCap,
+  History
 } from 'lucide-react';
 
 /* ============================================================
@@ -1677,6 +1681,8 @@ export const App: React.FC = () => {
     activeTab === 'audit_logs' ||
     activeTab === 'measurement' ||
     activeTab === 'questions' ||
+    activeTab === 'teachers' ||
+    activeTab === 'changes' ||
     activeTab === 'delete_students';
 
   if (isProtectedAdminTab && !canSeeAdminPanel) {
@@ -1915,8 +1921,18 @@ export const App: React.FC = () => {
       label: isArabic ? 'الأسئلة' : 'Questions',
       icon: <ListChecks aria-hidden="true" className="w-4 h-4" />
     },
+    {
+      key: 'changes',
+      label: isArabic ? 'اللي اتغير' : 'Changes',
+      icon: <History aria-hidden="true" className="w-4 h-4" />
+    },
     ...(isSuperAdmin
       ? [
+          {
+            key: 'teachers' as ViewTab,
+            label: isArabic ? 'المدرسين' : 'Teachers',
+            icon: <GraduationCap aria-hidden="true" className="w-4 h-4" />
+          },
           {
             key: 'admins' as ViewTab,
             label: isArabic ? 'الإدارة' : 'Admins',
@@ -2123,6 +2139,14 @@ export const App: React.FC = () => {
 
         {activeTab === 'questions' && (
           <QuestionsReview isArabic={isArabic} hidden={hiddenQuestions} hiddenByLesson={hiddenByLesson} />
+        )}
+
+        {activeTab === 'teachers' && isSuperAdmin && (
+          <TeacherInvites isArabic={isArabic} adminUid={adminId} adminName={adminName} />
+        )}
+
+        {activeTab === 'changes' && (
+          <QuestionChanges isArabic={isArabic} adminUid={adminId} adminName={adminName} />
         )}
 
         {activeTab === 'measurement' && (
