@@ -2,23 +2,23 @@
 // التشغيل المحلي:  cd rules-tests && npm i && cd .. &&
 //   npx firebase-tools emulators:exec --only firestore --project demo-study "node --test rules-tests/*.test.mjs"
 import { test, before, after, beforeEach } from 'node:test';
-import { readFileSync } from 'node:fs';
-import { initializeTestEnvironment, assertFails, assertSucceeds } from '@firebase/rules-unit-testing';
+import { assertFails, assertSucceeds } from '@firebase/rules-unit-testing';
+import { createRulesEnv } from './harness/env.mjs';
 import { doc, getDoc, setDoc, updateDoc, deleteDoc, getDocs, collection, writeBatch, serverTimestamp } from 'firebase/firestore';
 
 let env;
 
 before(async () => {
-  env = await initializeTestEnvironment({
-    projectId: 'demo-study',
-    firestore: { rules: readFileSync(new URL('../firestore.rules', import.meta.url), 'utf8') }
-  });
+  // projectId فريد للملف: الملفات بتشتغل بالتوازي على نفس الـemulator
+  env = await createRulesEnv(import.meta.url);
 });
 after(async () => env.cleanup());
 
 const student = (uid, extra = {}) => ({
   ownerUid: uid, email: `${uid}@x.com`, studentId: uid, fullName: 'Name', isAdmin: false,
   status: 'Active', subscriptionPlan: 'monthly', activationHistory: [{ code: 'OLD' }],
+  // تاريخ الانتهاء بقى إلزامي بعد ربط الاشتراك بمدة الكود
+  subscriptionExpiryDate: new Date(Date.now() + 30 * 86400000).toISOString(),
   registrationDate: '2026-01-01', ...extra
 });
 
@@ -235,7 +235,8 @@ test('pending student activates by redeeming a real code (flag cleared in the sa
   const db = as('pend');
   const b = writeBatch(db);
   b.update(doc(db, 'students/pend'), {
-    subscriptionPlan: 'monthly', activationPending: false, activationHistory: [{ code: 'CODE1' }]
+    subscriptionPlan: 'monthly', activationPending: false, activationHistory: [{ code: 'CODE1' }],
+    subscriptionExpiryDate: new Date(Date.now() + 30 * 86400000).toISOString()
   });
   b.update(doc(db, 'activationCodes/CODE1'), { status: 'Redeemed', redeemedByUid: 'pend' });
   await assertSucceeds(b.commit());

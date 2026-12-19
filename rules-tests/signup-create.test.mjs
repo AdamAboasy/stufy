@@ -2,16 +2,14 @@
 // الشكل ده منسوخ من `handleRegisterPending` في src/App.tsx و`registerStudent`
 // في next-app/app/_lib/register.ts (الاتنين بيستخدموا createTrialStudent).
 import { test, before, after, beforeEach } from 'node:test';
-import { readFileSync } from 'node:fs';
-import { initializeTestEnvironment, assertFails, assertSucceeds } from '@firebase/rules-unit-testing';
+import { assertFails, assertSucceeds } from '@firebase/rules-unit-testing';
+import { createRulesEnv } from './harness/env.mjs';
 import { doc, setDoc, serverTimestamp } from 'firebase/firestore';
 
 let env;
 before(async () => {
-  env = await initializeTestEnvironment({
-    projectId: 'demo-study',
-    firestore: { rules: readFileSync(new URL('../firestore.rules', import.meta.url), 'utf8') }
-  });
+  // projectId فريد للملف: الملفات بتشتغل بالتوازي على نفس الـemulator
+  env = await createRulesEnv(import.meta.url);
 });
 after(async () => env.cleanup());
 beforeEach(async () => {
@@ -115,6 +113,8 @@ test('signup with an activation code creates the student and redeems the code', 
     }]
   };
   delete payload.trialStartedAt;
+  // كود ٣ شهور ⇒ تاريخ الانتهاء لازم يطابق مدة الكود
+  payload.subscriptionExpiryDate = new Date(Date.now() + 90 * 86400000).toISOString();
   const db = as(uid);
   const { writeBatch } = await import('firebase/firestore');
   const batch = writeBatch(db);
