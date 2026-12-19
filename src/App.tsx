@@ -59,7 +59,8 @@ import { initialsAvatar } from './lib/avatar';
 import { clampDailyHours } from './lib/studyHours';
 import { currentDeviceInfo } from './lib/device';
 import { wipeAllAppData } from './lib/wipeService';
-import { DAY_MS, TRIAL_DAYS, codeExpiry } from './lib/plans';
+import { DAY_MS, TRIAL_DAYS, codeExpiry, planDisplayName } from './lib/plans';
+import { cleanActivationCode } from './lib/registration';
 import { verifyCaptcha, captchaFailedMessage } from './lib/recaptcha';
 import { PendingActivationPage } from './components/student/PendingActivationPage';
 import { ParentSetupPage } from './components/parent/ParentSetupPage';
@@ -740,9 +741,67 @@ export const App: React.FC = () => {
    * تسجيل بالمعالج (٤ خطوات): بينشئ حساب Firebase + ملف طالب «مستني كود التفعيل»
    * (باقة Free + activationPending)، ويبعت الإيميل لفريق SSP، وبعدها تظهر صفحة إدخال الكود.
    */
-  const handleRegisterPending = async (p: RegistrationPayload): Promise<{ success: boolean; error?: string }> => {
+  /**
+   * تسجيل بالمعالج (٤ خطوات): بينشئ حساب Firebase + ملف طالب.
+   *
+   * آخر خطوة بقت الباقة وفيها خانة كود اختيارية (بطلب آدم، ٢٠/١٢/٢٠٢٦):
+   *  - معاه كود صالح ⇒ الحساب بيتعمل **مفعّل** على باقة الكود، في نفس المعاملة
+   *    اللي بتعلّم الكود Redeemed (القواعد بتتحقق من الاتنين بـgetAfter).
+   *  - من غير كود ⇒ تجربة ٣ أيام على الباقة اللي اختارها.
+   *  - كود غلط/مستخدم ⇒ مفيش حساب خالص، ورسالة واضحة، والتجربة تفضل متاحة.
+   */
+  const handleRegisterPending = async (
+    p: RegistrationPayload
+  ): Promise<{ success: boolean; error?: string; codeRejected?: boolean }> => {
     const cap = await verifyCaptcha('register');
     if (!cap.ok) return { success: false, error: captchaFailedMessage(isArabic) };
+
+    // ١) الكود (لو اتكتب) بيتحقق منه **قبل** أي حساب: كود غلط ما يسيبش حساب يتيم.
+    //    قراءة كود واحد مسموحة من غير تسجيل دخول (القواعد: allow get: if true).
+    const cleanCode = cleanActivationCode(p.activationCode || '');
+    let codePlan: { plan: SubscriptionPlan; months: number; days?: number; maxDevices: number; expiryIso: string } | null = null;
+    if (cleanCode) {
+      const codeResult = await getActivationCode(cleanCode);
+      if (!codeResult.ok) {
+        if (codeResult.error === 'permission-denied' || codeResult.error === 'unavailable') {
+          return { success: false, error: describeDataError(codeResult.error, isArabic) };
+        }
+        return {
+          success: false,
+          codeRejected: true,
+          error: isArabic
+            ? '❌ الكود ده مش موجود. راجع الكود، أو كمّل من غير كود بتجربة ٣ أيام.'
+            : '❌ This activation code was not found. Check it, or continue on the 3-day trial without a code.'
+        };
+      }
+      const matched = codeResult.data as GeneratedActivationCode;
+      if (matched.status === 'Redeemed') {
+        return {
+          success: false,
+          codeRejected: true,
+          error: isArabic
+            ? '❌ الكود ده اتستخدم قبل كده. تقدر تكمّل بتجربة ٣ أيام، أو تطلب كود جديد على الإيميل.'
+            : '❌ This code was already used. You can continue on the 3-day trial, or ask for a new code by email.'
+        };
+      }
+      if (matched.status === 'Revoked') {
+        return {
+          success: false,
+          codeRejected: true,
+          error: isArabic
+            ? '❌ الكود ده ملغي من الإدارة. تقدر تكمّل بتجربة ٣ أيام، أو تطلب كود جديد على الإيميل.'
+            : '❌ This code was revoked by admin. You can continue on the 3-day trial, or ask for a new code by email.'
+        };
+      }
+      const codeMonths = Number(matched.durationMonths) || 0;
+      codePlan = {
+        plan: matched.plan,
+        months: codeMonths,
+        days: matched.durationDays,
+        maxDevices: Number(matched.maxDevices) || 1,
+        expiryIso: codeExpiry(new Date(), codeMonths, matched.durationDays).toISOString()
+      };
+    }
 
     // false: الإيميل المسجّل بالفعل يرجّع رسالة واضحة بدل ما يسجّل الدخول في نص التسجيل
     const account = await studentEnsureAccount(p.email, p.password, isArabic, false);
@@ -754,6 +813,11 @@ export const App: React.FC = () => {
     // التجربة ٣ أيام من دلوقتي: تاريخ الانتهاء لازم يبقى في المستقبل، وإلا الباقة
     // بتتحسب منتهية من أول لحظة والطالب بيشوف Free في الداشبورد وإعداداته Basic.
     const trialEndIso = new Date(Date.now() + TRIAL_DAYS * DAY_MS).toISOString();
+    // باقة الكود هي اللي بتتطبّق لو الطالب كتب كود: القواعد بتشترط إن
+    // subscriptionPlan يساوي باقة الكود اللي بيتعلّم Redeemed في نفس العملية.
+    const plan: SubscriptionPlan = codePlan ? codePlan.plan : p.plan;
+    const months = codePlan ? codePlan.months : p.months;
+    const expiryIso = codePlan ? codePlan.expiryIso : trialEndIso;
     const stageInfo = findAcademicStage(p.stage);
     const newStudentId = generateStudentCode(new Date().getFullYear());
 
@@ -778,14 +842,14 @@ export const App: React.FC = () => {
       preferredDailyHours: clampDailyHours(p.hours),
       studyProfile: null,
       status: 'Active',
-      subscriptionPlan: p.plan,
-      requestedPlan: p.plan,
-      requestedMonths: p.months,
+      subscriptionPlan: plan,
+      requestedPlan: plan,
+      requestedMonths: months,
       registrationDate: nowIso,
-      subscriptionExpiryDate: trialEndIso,
+      subscriptionExpiryDate: expiryIso,
       lastActivity: nowIso,
       overallProgress: 0,
-      notes: 'Registered with a 3-day trial on the chosen plan',
+      notes: codePlan ? `Activated with code ${cleanCode}` : 'Registered with a 3-day trial on the chosen plan',
       registeredDevices: [currentDeviceInfo(nowIso)],
       uploadedPdfs: [],
       subjects: [],
@@ -799,38 +863,79 @@ export const App: React.FC = () => {
         averageDailyMinutes: 0, subjectMastery: [], weeklyActivity: []
       },
       activationHistory: [
-        {
-          id: `trial-${Date.now()}`,
-          code: 'TRIAL',
-          plan: p.plan,
-          durationMonths: 0,
-          durationDays: TRIAL_DAYS,
-          isTrial: true,
-          activatedAt: nowIso,
-          expiresAt: trialEndIso,
-          status: 'Active',
-          paymentReference: 'TRIAL',
-          paymentMethod: 'Free Trial'
-        }
+        codePlan
+          ? {
+              id: `act-${Date.now()}`,
+              code: cleanCode,
+              plan,
+              durationMonths: codePlan.months,
+              isTrial: !!codePlan.days,
+              activatedAt: nowIso,
+              expiresAt: expiryIso,
+              status: 'Active',
+              paymentReference: `VOUCHER-${cleanCode}`,
+              paymentMethod: 'Activation Code'
+            }
+          : {
+              id: `trial-${Date.now()}`,
+              code: 'TRIAL',
+              plan,
+              durationMonths: 0,
+              durationDays: TRIAL_DAYS,
+              isTrial: true,
+              activatedAt: nowIso,
+              expiresAt: trialEndIso,
+              status: 'Active',
+              paymentReference: 'TRIAL',
+              paymentMethod: 'Free Trial'
+            }
       ]
     };
 
-    const created = await createTrialStudent(uid, newStudent as unknown as Record<string, unknown>);
+    // ٢) الكتابة: بكود ⇒ ملف الطالب + تعليم الكود Redeemed في معاملة واحدة.
+    //    من غير كود ⇒ ملف تجربة ٣ أيام (نفس الشكل اللي القواعد بتقبله).
+    const created = codePlan
+      ? await redeemCodeAndCreateStudent({
+          code: cleanCode,
+          studentId: uid,
+          studentData: { ...newStudent, ownerUid: uid } as unknown as Record<string, unknown>,
+          assignedStudentId: newStudentId,
+          assignedStudentName: p.nameEn
+        })
+      : await createTrialStudent(uid, newStudent as unknown as Record<string, unknown>);
     if (created.ok) {
-      void track('account_created', { plan: p.plan, months: p.months, stage: p.stage });
-      void track('trial_started', { plan: p.plan });
+      void track('account_created', { plan, months, stage: p.stage, viaCode: !!codePlan });
+      if (codePlan) void track('plan_created', { plan, months, stage: p.stage });
+      else void track('trial_started', { plan });
     }
     if (!created.ok) {
       // الرسالة الأول، والتراجع بعدها: مسح حساب Auth بيرجّع حدث «مفيش جلسة»
       // بيعيد رسم الشاشة، فلو مسحناه قبل ما الطالب يقرأ السبب بيشوف الفورم
       // رجع فاضي من غير أي تفسير (وده اللي كان بيحصل في الإنتاج).
-      const message = describeDataError(created.error || 'unknown', isArabic);
+      const message =
+        created.error === 'code-redeemed'
+          ? isArabic
+            ? '❌ الكود ده اتستخدم للتوّ على جهاز تاني. تقدر تكمّل بتجربة ٣ أيام.'
+            : '❌ This code was just redeemed on another device. You can continue on the 3-day trial.'
+          : created.error === 'code-revoked'
+          ? isArabic
+            ? '❌ الكود ده ملغي من الإدارة. تقدر تكمّل بتجربة ٣ أيام.'
+            : '❌ This activation code was revoked. You can continue on the 3-day trial.'
+          : created.error === 'code-missing'
+          ? isArabic
+            ? '❌ الكود مش موجود في قاعدة البيانات، تأكد منه أو كمّل بتجربة ٣ أيام.'
+            : '❌ The code is not in the database. Check it or continue on the 3-day trial.'
+          : created.error === 'student-exists'
+          ? isArabic
+            ? '❌ فيه ملف طالب بالإيميل ده بالفعل. جرّب تسجيل الدخول.'
+            : '❌ A student profile already exists for this email. Try signing in.'
+          : describeDataError(created.error || 'unknown', isArabic);
       const rollback = () =>
         account.created ? deleteCurrentAuthUser() : adminSignOut();
       setTimeout(() => {
         void rollback().catch(() => undefined);
       }, 0);
-      return { success: false, error: message };
+      return { success: false, error: message, codeRejected: !!codePlan };
     }
 
     const linked = await linkStudentAccount(uid, p.email, uid);
@@ -845,9 +950,40 @@ export const App: React.FC = () => {
     localStorage.setItem('ssp_student_email', p.email);
     setActiveTab('student_dashboard');
 
-    // إيميل لفريق SSP — لو فشل، الحساب فضل شغال وصفحة الانتظار فيها زر واتساب بنفس البيانات
+    if (codePlan) {
+      // الكود اتفعّل: الطالب دخل على باقته على طول، والسجل بيثبت الكود اللي استخدمه
+      showToast(
+        isArabic
+          ? `🎉 أهلاً يا ${p.nameAr}! الكود اتفعّل وباقتك بقت ${planDisplayName(plan, true)}.`
+          : `🎉 Welcome ${p.nameAr}! Your code is activated and your plan is now ${planDisplayName(plan, false)}.`
+      );
+      const activationLog: AuditLog = {
+        id: `log-reg-${Date.now()}`,
+        adminId: 'SYSTEM-AUTH',
+        adminName: 'Registration System',
+        targetStudentId: newStudentId,
+        studentName: p.nameAr || p.nameEn,
+        actionSource: 'STUDENT',
+        changedField: 'accountRegistrationAndCodeActivation',
+        oldValue: 'Unregistered',
+        newValue: `Registered as ${plan} Student with Code ${cleanCode}`,
+        reason: `Student registered from the signup wizard and activated code ${cleanCode}`,
+        timestamp: nowIso
+      };
+      setAuditLogs(prev => [activationLog, ...prev]);
+      void pushAuditLog(activationLog).catch(() => undefined);
+    } else {
+      showToast(
+        isArabic
+          ? `أهلاً يا ${p.nameAr}! تجربتك ٣ أيام بدأت على باقة ${planDisplayName(plan, true)}.`
+          : `Welcome ${p.nameAr}! Your 3-day trial started on ${planDisplayName(plan, false)}.`
+      );
+    }
+
+    // إيميل لفريق SSP — للتجربة بس: الطالب اللي دخل بكود متفعّل خلاص، والكود
+    // نفسه اتعلّم Redeemed في مكانه. لو الإيميل فشل، الحساب فضل شغال.
     setPendingEmailSent(null);
-    void (async () => {
+    if (!codePlan) void (async () => {
       try {
         const token = await getCurrentIdToken();
         const r = await fetch('/api/register-notify', {
@@ -857,7 +993,7 @@ export const App: React.FC = () => {
             nameAr: p.nameAr, nameEn: p.nameEn, gender: p.gender, phone: p.phone, email: p.email,
             stageLabel: stageInfo?.labelAr || p.stage,
             pathLabel: pathLabelForReport(p.academicPath),
-            hours: p.hours, plan: p.plan, months: p.months, price: p.price
+            hours: p.hours, plan, months, price: p.price
           })
         });
         setPendingEmailSent(r.ok);

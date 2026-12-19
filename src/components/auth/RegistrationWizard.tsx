@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { ArrowLeft, ArrowRight, Check, Eye, EyeOff, GraduationCap, Mail, Phone, User } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Check, Eye, EyeOff, GraduationCap, KeyRound, Mail, Phone, User } from 'lucide-react';
 import { ACADEMIC_STAGES } from '../../data/academicStages';
 import { QUESTION_ERRORS, finalizePath, firstMissingQuestion, sanitizePath, type PathDraft } from '../../data/academicPath';
 import { PathQuestions } from '../student/PathQuestions';
@@ -7,10 +7,10 @@ import { PlansSection } from '../plans/PlansSection';
 import { formatHours, hoursHint, STUDY_HOUR_OPTIONS } from '../../lib/studyHours';
 import { monthLabel, priceFor } from '../../lib/pricing';
 import { planDisplayName } from '../../lib/plans';
-import { ERROR_TEXT, cleanPhone, emptyDraft, firstStepError, type RegStep, type RegistrationDraft } from '../../lib/registration';
+import { ERROR_TEXT, cleanActivationCode, cleanPhone, emptyDraft, firstStepError, type RegStep, type RegistrationDraft } from '../../lib/registration';
 import { track } from '../../lib/analytics';
 import { setWizardOpen } from '../../lib/uiFlags';
-import { passwordIssueMessage, passwordIssue } from '../../lib/passwordPolicy';
+import { passwordIssue } from '../../lib/passwordPolicy';
 import { preloadCaptcha } from '../../lib/recaptcha';
 import type { AcademicPath, Gender, SubscriptionPlan } from '../../types';
 
@@ -27,11 +27,14 @@ export interface RegistrationPayload {
   plan: SubscriptionPlan;
   months: number;
   price: number;
+  /** كود التفعيل لو الطالب كتبه في آخر خطوة — فاضي = تجربة ٣ أيام */
+  activationCode?: string;
 }
 
 interface Props {
   isArabic: boolean;
-  onSubmit: (p: RegistrationPayload) => Promise<{ success: boolean; error?: string }>;
+  /** codeRejected: الكود اللي الطالب كتبه مش صالح ⇒ نعرض له «كمّل من غير كود» */
+  onSubmit: (p: RegistrationPayload) => Promise<{ success: boolean; error?: string; codeRejected?: boolean }>;
 }
 
 const INPUT = 'w-full px-4 py-2.5 rounded-xl bg-slate-50/90 border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-xs';
@@ -59,13 +62,14 @@ const KNOWN_STAGE = (id?: string) => !!id && ACADEMIC_STAGES.some(s => s.id === 
  * فمش بنرجع لخطوة محتاجة بيانات مش موجودة: بننزل لأقرب خطوة ليها معنى.
  */
 const restoreStep = (rawStep: unknown, draft?: Partial<RegistrationDraft>, path?: PathDraft): RegStep => {
-  // لينك مباشر فيه الخطوة: الطالب طلبها بنفسه، فبنحترمها زي ما هي
+  // لينك مباشر فيه الخطوة: بنحترمها، بس بعد نفس شروط الاسترجاع تحت
   const url = stepFromUrl();
-  if (url) return url;
-  const n = Number(rawStep);
+  const n = Number(url ?? rawStep);
   const asked: RegStep = n >= 1 && n <= 4 ? (n as RegStep) : 1;
   if (asked >= 2 && !KNOWN_STAGE(draft?.stage)) return 1;
   if (asked >= 3 && !finalizePath(draft?.stage, path || {})) return 2;
+  // الباقة آخر خطوة: مفيش باقة في المسودة ⇒ الخطوة اللي قبلها
+  if (asked >= 4 && !draft?.plan) return 3;
   return asked;
 };
 
@@ -95,6 +99,8 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [showPw, setShowPw] = useState(false);
+  /** الكود اللي الطالب كتبه اترفض ⇒ نعرض له زر «كمّل من غير كود» */
+  const [codeRejected, setCodeRejected] = useState(false);
   const started = React.useRef(false);
 
   /** كل رسالة خطأ بقت تمر من هنا، فالقياس ما بيفوتش حالة */
@@ -120,7 +126,7 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
   const Prev = isArabic ? ArrowRight : ArrowLeft;
 
   // المسودة والخطوة بيفضلوا في sessionStorage، فالريفريش مش بيرجّعه لأول خطوة.
-  // كلمة المرور مش بتتخزّن، فالطالب بيكتبها تاني لو ريفريش على الخطوة الرابعة.
+  // كلمة المرور مش بتتخزّن، فالطالب بيكتبها تاني لو ريفريش على خطوة الباقة.
   useEffect(() => {
     try {
       const rest: Partial<RegistrationDraft> = { ...d };
@@ -153,10 +159,60 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
     window.scrollTo?.({ top: 0 });
   };
 
+  /**
+   * إرسال الطلب فعلاً. الكود بيتبعت زي ما هو (أو فاضي = تجربة)، والتحقق الحقيقي
+   * من الكود بيحصل في `handleRegisterPending` **قبل** إنشاء الحساب.
+   */
+  const submit = async (activationCode: string) => {
+    setError(null);
+    const academicPath = finalizePath(d.stage, path);
+    if (!academicPath) {
+      setStep(1);
+      return;
+    }
+    setBusy(true);
+    let res: { success: boolean; error?: string; codeRejected?: boolean };
+    try {
+      res = await onSubmit({
+        nameAr: d.nameAr.trim(),
+        nameEn: d.nameEn.trim(),
+        gender: d.gender as Gender,
+        phone: cleanPhone(d.phone),
+        email: d.email.trim().toLowerCase(),
+        password: d.password,
+        stage: d.stage,
+        academicPath,
+        hours: d.hours,
+        plan: d.plan as SubscriptionPlan,
+        months: d.months,
+        price: priceFor(d.plan as SubscriptionPlan, d.months) ?? 0,
+        activationCode
+      });
+    } catch {
+      // الشبكة وقعت أو الخادم مش بيرد: الطالب لازم يشوف ده ويقدر يعيد، مش يقعد مستني
+      setBusy(false);
+      fail(isArabic ? 'الاتصال اتقطع قبل ما نكمّل التسجيل. جرّب تاني.' : 'The connection dropped before signup finished. Try again.', 'network');
+      return;
+    }
+    setBusy(false);
+    if (res.success) {
+      // الحساب اتعمل: المسودة خلصت، ومش عايزين خطوة قديمة تفضل معلّقة
+      try {
+        sessionStorage.removeItem(SAVE_KEY);
+      } catch {
+        /* ignore */
+      }
+      return;
+    }
+    // الكود اترفض ⇒ الكود مش بيمنع التجربة: بنعرض زر «كمّل من غير كود»
+    setCodeRejected(!!res.codeRejected);
+    fail(res.error || (isArabic ? 'تعذّر إنشاء الحساب.' : 'Could not create the account.'), res.codeRejected ? 'code' : 'submit');
+  };
+
   const next = async () => {
     setError(null);
     const e = firstStepError(step, d);
-    if (e && !(step === 4 && e === 'password')) {
+    if (e) {
       fail(isArabic ? ERROR_TEXT[e].ar : ERROR_TEXT[e].en, e);
       return;
     }
@@ -169,57 +225,23 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
       }
     }
     if (step === 4) {
+      // كلمة المرور مش بتتخزّن في المسودة: بعد ريفريش على خطوة الباقة بنرجّعه
+      // لخطوة البيانات بدل ما نبعت طلب من غير كلمة مرور
       const issue = passwordIssue(d.password);
       if (issue) {
-        fail(passwordIssueMessage(issue, isArabic), issue);
+        go(3);
+        fail(isArabic ? 'اكتب كلمة المرور تاني بعد تحديث الصفحة، وبعدها اختار الباقة.' : 'Enter your password again after the page refresh, then pick your plan.', issue);
         return;
       }
-      const academicPath = finalizePath(d.stage, path);
-      if (!academicPath) {
-        setStep(1);
-        return;
-      }
-      setBusy(true);
-      let res: { success: boolean; error?: string };
-      try {
-        res = await onSubmit({
-          nameAr: d.nameAr.trim(),
-          nameEn: d.nameEn.trim(),
-          gender: d.gender as Gender,
-          phone: cleanPhone(d.phone),
-          email: d.email.trim().toLowerCase(),
-          password: d.password,
-          stage: d.stage,
-          academicPath,
-          hours: d.hours,
-          plan: d.plan as SubscriptionPlan,
-          months: d.months,
-          price: priceFor(d.plan as SubscriptionPlan, d.months) ?? 0
-        });
-      } catch {
-        // الشبكة وقعت أو الخادم مش بيرد: الطالب لازم يشوف ده ويقدر يعيد، مش يقعد مستني
-        setBusy(false);
-        fail(isArabic ? 'الاتصال اتقطع قبل ما نكمّل التسجيل. جرّب تاني.' : 'The connection dropped before signup finished. Try again.', 'network');
-        return;
-      }
-      setBusy(false);
-      if (res.success) {
-        // الحساب اتعمل: المسودة خلصت، ومش عايزين خطوة قديمة تفضل معلّقة
-        try {
-          sessionStorage.removeItem(SAVE_KEY);
-        } catch {
-          /* ignore */
-        }
-      }
-      if (!res.success) fail(res.error || (isArabic ? 'تعذّر إنشاء الحساب.' : 'Could not create the account.'), 'submit');
+      await submit(cleanActivationCode(d.activationCode));
       return;
     }
     go((step + 1) as RegStep);
   };
 
   const titles = isArabic
-    ? ['المرحلة والمسار', 'ساعات المذاكرة', 'الباقة', 'بياناتك']
-    : ['Stage & path', 'Study hours', 'Plan', 'Your details'];
+    ? ['المرحلة والمسار', 'ساعات المذاكرة', 'بياناتك', 'الباقة والكود']
+    : ['Stage & path', 'Study hours', 'Your details', 'Plan & code'];
 
   const markStarted = () => {
     if (started.current) return;
@@ -320,28 +342,6 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
       )}
 
       {step === 3 && (
-        <div className="space-y-3">
-          <p className="text-xs text-slate-500 leading-relaxed">
-            {isArabic
-              ? 'اختار الباقة والمدة بس، مفيش دفع هنا. تجربتك ٣ أيام تبدأ على طول، والكود بيبقى للتجديد بعد كده.'
-              : 'Just pick a plan and length, nothing is charged here. We send your activation code after payment and you enter it on the page after sign-up.'}
-          </p>
-          <PlansSection
-            isArabic={isArabic}
-            selected={d.plan ? { plan: d.plan, months: d.months } : null}
-            onSelect={(plan, months) => set({ plan, months })}
-          />
-          {d.plan && (
-            <p className="text-xs font-bold text-brand-blue-dark">
-              {isArabic
-                ? `اخترت: ${planDisplayName(d.plan, true)}، ${monthLabel(d.months, true)}، ${priceFor(d.plan as SubscriptionPlan, d.months)} جنيه`
-                : `Selected: ${planDisplayName(d.plan, false)}, ${monthLabel(d.months, false)}, ${priceFor(d.plan as SubscriptionPlan, d.months)} EGP`}
-            </p>
-          )}
-        </div>
-      )}
-
-      {step === 4 && (
         <div className="space-y-3.5">
           <div>
             <label htmlFor="reg-name-ar" className="block text-xs font-semibold text-slate-600 mb-1">{isArabic ? 'الاسم بالعربي' : 'Name in Arabic'}</label>
@@ -409,9 +409,61 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
           </div>
           <p className="text-[11px] text-slate-500 leading-relaxed">
             {isArabic
-              ? 'بعد الإنهاء تجربتك ٣ أيام تبدأ على طول على الباقة اللي اخترتها، ومش محتاج كود. محمي بـ Google reCAPTCHA.'
-              : 'When you finish we send your details to the SSP team and open the activation-code page. Protected by Google reCAPTCHA.'}
+              ? 'بعد ما تكمّل هتختار الباقة في الخطوة الأخيرة، وهناك تقدر تكتب كود التفعيل لو معاك. من غير كود تجربتك ٣ أيام تبدأ على طول. محمي بـ Google reCAPTCHA.'
+              : 'Next you pick your plan on the last step, where you can also enter an activation code if you have one. Without a code your 3-day trial starts right away. Protected by Google reCAPTCHA.'}
           </p>
+        </div>
+      )}
+
+      {step === 4 && (
+        <div className="space-y-3">
+          <p className="text-xs text-slate-500 leading-relaxed">
+            {isArabic
+              ? 'آخر خطوة: اختار الباقة والمدة، مفيش دفع هنا. معاك كود تفعيل؟ اكتبه تحت وهيتفعّل على طول. مش معاك؟ سيب الخانة فاضية وهتبدأ تجربة ٣ أيام على الباقة اللي اخترتها.'
+              : 'Last step: pick a plan and a length, nothing is charged here. Have an activation code? Enter it below and it activates right away. No code? Leave it empty and your 3-day trial starts on the plan you picked.'}
+          </p>
+          <PlansSection
+            isArabic={isArabic}
+            selected={d.plan ? { plan: d.plan, months: d.months } : null}
+            onSelect={(plan, months) => set({ plan, months })}
+          />
+          {d.plan && (
+            <p className="text-xs font-bold text-brand-blue-dark">
+              {isArabic
+                ? `اخترت: ${planDisplayName(d.plan, true)}، ${monthLabel(d.months, true)}، ${priceFor(d.plan as SubscriptionPlan, d.months)} جنيه`
+                : `Selected: ${planDisplayName(d.plan, false)}, ${monthLabel(d.months, false)}, ${priceFor(d.plan as SubscriptionPlan, d.months)} EGP`}
+            </p>
+          )}
+
+          {/* كود التفعيل في نفس صفحة الباقة: اختياري، ومش شرط للتسجيل */}
+          <div className="p-3 rounded-2xl bg-slate-50/60 border border-slate-200 space-y-2">
+            <label htmlFor="reg-code" className="block text-xs font-semibold text-slate-600">
+              {isArabic ? 'كود التفعيل (اختياري)' : 'Activation code (optional)'}
+            </label>
+            <div className="relative">
+              <input
+                id="reg-code"
+                type="text"
+                dir="ltr"
+                autoComplete="off"
+                autoCapitalize="characters"
+                spellCheck={false}
+                value={d.activationCode}
+                onChange={e => {
+                  set({ activationCode: e.target.value.toUpperCase() });
+                  setCodeRejected(false);
+                }}
+                placeholder="SSP-XXXX-XXXX"
+                className={`${INPUT} font-mono tracking-wider pl-10 rtl:pl-4 rtl:pr-10`}
+              />
+              <KeyRound aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />
+            </div>
+            <p className="text-[11px] text-slate-500 leading-relaxed">
+              {isArabic
+                ? 'الكود بيفعّل الباقة المكتوبة عليه هو، مش اللي اخترتها فوق. لو الكود مش صح، الحساب مش هيتعمل وتقدر تكمّل بتجربة ٣ أيام من غير كود.'
+                : 'A code activates the plan written on it, not the one you picked above. If the code is not valid, no account is created and you can still continue on the 3-day trial without a code.'}
+            </p>
+          </div>
         </div>
       )}
 
@@ -428,7 +480,13 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
           ) : step === 4 ? (
             <>
               <Check aria-hidden="true" className="w-4 h-4" />
-              {isArabic ? 'إنهاء وإنشاء الحساب' : 'Finish & create account'}
+              {cleanActivationCode(d.activationCode)
+                ? isArabic
+                  ? 'فعّل الكود وابدأ'
+                  : 'Activate code & start'
+                : isArabic
+                ? 'ابدأ تجربة ٣ أيام'
+                : 'Start 3-day trial'}
             </>
           ) : (
             <>
@@ -438,6 +496,21 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
           )}
         </button>
       </div>
+
+      {/* الكود اترفض: التجربة مش مربوطة بالكود، فالطريق ده مفتوح على طول */}
+      {step === 4 && codeRejected && !busy && (
+        <button
+          type="button"
+          onClick={() => {
+            set({ activationCode: '' });
+            setCodeRejected(false);
+            void submit('');
+          }}
+          className={`${BTN_BACK} w-full`}
+        >
+          {isArabic ? 'كمّل بتجربة ٣ أيام من غير الكود' : 'Continue on the 3-day trial without the code'}
+        </button>
+      )}
     </div>
   );
 };
