@@ -174,25 +174,49 @@ export const redeemParentInvite = async (input: RedeemInput): Promise<{ ok: bool
   const code = invite.code;
 
   const email = invite.email.trim().toLowerCase();
-  let uid: string | null = null;
-  let created = false;
+  const currentUser = auth.currentUser;
+  const currentEmail = (currentUser?.email || '').trim().toLowerCase();
 
-  try {
-    uid = await withProvisioner(async provisionerAuth => {
-      const credential = await createUserWithEmailAndPassword(provisionerAuth, email, input.password);
-      // تأكيد الإيميل من Firebase نفسه — مش محتاج أي خدمة بريد عندنا.
-      // الوصول بيتطلب تأكيد، فاللي معاه الكود بس مش كفاية لو مش صاحب الإيميل.
-      await sendEmailVerification(credential.user).catch(() => {});
-      return credential.user.uid;
-    });
-    created = true;
-  } catch (error) {
-    const code2 = errCode(error);
-    if (code2 === 'auth/email-already-in-use') return { ok: false, error: 'parent-email-taken' };
-    return { ok: false, error: code2 };
+  // حد داخل بحساب تاني (طالب على جهازه، أو ولي أمر تاني): منعملش الحساب أصلاً
+  // ومنلمسش جلسته — الخروج قراره هو، والرسالة بتقوله يعمل إيه.
+  if (currentUser && currentEmail !== email) {
+    return { ok: false, error: 'parent-session-active' };
   }
 
-  if (!uid) return { ok: false, error: 'parent-email-taken' };
+  // نفس الحساب داخل بالفعل (محاولة سابقة وقفت بعد إنشاء الحساب): منعيدش إنشاءه
+  let uid: string | null = currentUser ? currentUser.uid : null;
+  let created = false;
+
+  if (!uid) {
+    try {
+      uid = await withProvisioner(async provisionerAuth => {
+        const credential = await createUserWithEmailAndPassword(provisionerAuth, email, input.password);
+        // تأكيد الإيميل من Firebase نفسه — مش محتاج أي خدمة بريد عندنا.
+        // الوصول بيتطلب تأكيد، فاللي معاه الكود بس مش كفاية لو مش صاحب الإيميل.
+        await sendEmailVerification(credential.user).catch(() => {});
+        return credential.user.uid;
+      });
+      created = true;
+    } catch (error) {
+      const code2 = errCode(error);
+      if (code2 === 'auth/email-already-in-use') return { ok: false, error: 'parent-email-taken' };
+      return { ok: false, error: code2 };
+    }
+
+    if (!uid) return { ok: false, error: 'parent-email-taken' };
+
+    // القواعد بتسمح لصاحب المستند نفسه بس بقراءة وكتابة `parents/{uid}`، والمعاملة
+    // بتشتغل بجلسة المتصفح الحالية. قبل كده كنا بنعمل الحساب على نسخة منفصلة
+    // وبنكتب المعاملة بجلسة الزائر، فـ`tx.get(parentRef)` بترجع permission-denied
+    // والدعوة بتفضل معلّقة من غير أي سبب ظاهر. الحل: نفتح جلسة ولي الأمر هنا.
+    try {
+      await signInWithEmailAndPassword(auth, email, input.password);
+    } catch (error) {
+      // الحساب اتعمل بس الجلسة مشتغلتش: بنشيله عشان المحاولة الجاية تبقى نضيفة
+      if (created) await discardProvisionedAccount(email, input.password);
+      return { ok: false, error: 'parent-signin-failed' };
+    }
+  }
 
   try {
     await runTransaction(db, async tx => {
@@ -229,7 +253,11 @@ export const redeemParentInvite = async (input: RedeemInput): Promise<{ ok: bool
     });
   } catch (error) {
     const message = (error as Error)?.message || errCode(error);
-    if (created) await discardProvisionedAccount(email, input.password);
+    if (created) {
+      await discardProvisionedAccount(email, input.password);
+      // الحساب اتشال، فالجلسة اللي فتحناها فوق بقت لحساب مش موجود
+      await fbSignOut(auth).catch(() => {});
+    }
     return { ok: false, error: message };
   }
 
