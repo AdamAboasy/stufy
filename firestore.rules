@@ -168,7 +168,13 @@ service cloud.firestore {
         && request.resource.data.subscriptionPlan in ['Free', 'Basic', 'Pro', 'Elite VIP', 'Elite']
         && request.resource.data.activationHistory.size() == 1
         && request.resource.data.activationHistory[0].isTrial == true
-        && request.resource.data.trialStartedAt == request.time;
+        && request.resource.data.trialStartedAt == request.time
+        // الانتهاء بيتكتب من الواجهة، فلازم يتقيّد: من غير السطرين دول أي طالب كان
+        // يقدر يسجّل بباقة «بطل» وتاريخ انتهاء سنة ٢٠٩٩ (اشتراك مجاني للأبد).
+        && request.resource.data.subscriptionExpiryDate is string
+        && request.resource.data.subscriptionExpiryDate.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}\\.[0-9]{3}Z$')
+        && inviteExpiryMillis(request.resource.data.subscriptionExpiryDate)
+           <= request.time.toMillis() + 259200000 + 86400000;
     }
 
     function ownerUnchangedOrMine() {

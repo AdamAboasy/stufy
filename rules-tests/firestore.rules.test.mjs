@@ -4,7 +4,7 @@
 import { test, before, after, beforeEach } from 'node:test';
 import { readFileSync } from 'node:fs';
 import { initializeTestEnvironment, assertFails, assertSucceeds } from '@firebase/rules-unit-testing';
-import { doc, getDoc, setDoc, updateDoc, deleteDoc, getDocs, collection, writeBatch } from 'firebase/firestore';
+import { doc, getDoc, setDoc, updateDoc, deleteDoc, getDocs, collection, writeBatch, serverTimestamp } from 'firebase/firestore';
 
 let env;
 
@@ -457,4 +457,23 @@ test('مفيش حد غير السوبر أدمن بيمسح مستند ولي أ
   await assertFails(deleteDoc(doc(as('parent1', { email_verified: true }), 'parents/parent1')));
   await assertSucceeds(deleteDoc(doc(as('root'), 'parents/parent1')));
   await assertFails(deleteDoc(doc(as('elite1'), 'parentInvites/CODE1')));
+});
+
+// ---- تجربة ٣ أيام: تاريخ الانتهاء لازم يتقيّد ----
+const trial = (uid, expiresInMs, extra = {}) => ({
+  ownerUid: uid, email: `${uid}@x.com`, studentId: 'STU-T', fullName: 'T', isAdmin: false,
+  status: 'Active', subscriptionPlan: 'Elite',
+  subscriptionExpiryDate: new Date(Date.now() + expiresInMs).toISOString(),
+  activationHistory: [{ code: 'TRIAL', isTrial: true }],
+  trialStartedAt: serverTimestamp(), registrationDate: '2026-01-01', ...extra
+});
+
+test('trial signup with a 3-day expiry is allowed', async () => {
+  await assertSucceeds(setDoc(doc(as('t1'), 'students/t1'), trial('t1', 3 * 86400000)));
+});
+
+test('trial signup cannot set a far-future expiry (free forever)', async () => {
+  await assertFails(setDoc(doc(as('t2'), 'students/t2'), trial('t2', 3650 * 86400000)));
+  await assertFails(setDoc(doc(as('t2'), 'students/t2'), trial('t2', 30 * 86400000)));
+  await assertFails(setDoc(doc(as('t2'), 'students/t2'), trial('t2', 86400000, { subscriptionExpiryDate: '2099-01-01' })));
 });
