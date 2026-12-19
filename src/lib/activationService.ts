@@ -249,7 +249,7 @@ export const renewStudentWithCode = async (params: {
           code: docId(params.code),
           plan,
           durationMonths: code.durationMonths,
-          ...(durationDays ? { durationDays, isTrial: true } : {}),
+          isTrial: !!durationDays,
           activatedAt: now.toISOString(),
           expiresAt: expiry.toISOString(),
           status: 'Active' as const,

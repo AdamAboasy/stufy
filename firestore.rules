@@ -167,7 +167,7 @@ service cloud.firestore {
         && request.resource.data.status == 'Active'
         && request.resource.data.subscriptionPlan in ['Free', 'Basic', 'Pro', 'Elite VIP', 'Elite']
         && request.resource.data.activationHistory.size() == 1
-        && request.resource.data.activationHistory[0].isTrial == true
+        && request.resource.data.activationHistory[0].get('isTrial', false) == true
         && request.resource.data.trialStartedAt == request.time
         // الانتهاء بيتكتب من الواجهة، فلازم يتقيّد: من غير السطرين دول أي طالب كان
         // يقدر يسجّل بباقة «بطل» وتاريخ انتهاء سنة ٢٠٩٩ (اشتراك مجاني للأبد).
