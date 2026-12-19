@@ -645,7 +645,7 @@ export const App: React.FC = () => {
           code: cleanCode,
           plan: plan,
           durationMonths: durationMonths,
-          ...(durationDays ? { durationDays, isTrial: true } : {}),
+          isTrial: !!durationDays,
           activatedAt: nowIso,
           expiresAt: expiryDate,
           status: 'Active',
