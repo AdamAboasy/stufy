@@ -154,6 +154,9 @@ service cloud.firestore {
 
     // تجربة ٣ أيام من غير كود: الطالب بيكتب ملفه مرة واحدة، بس بشرط إن بداية التجربة
     // تكون ساعة السيرفر بالظبط (serverTimestamp)، وإن الباقة تكون واحدة من الباقات.
+    // **«مجاني» باقة من الباقات دي**: الفورم بيسمح للطالب يختار «مجاني» من غير اشتراك،
+    // وبيكتبها بنفس شكل التجربة (سجل واحد isTrial + trialStartedAt). من غير «Free» هنا
+    // كان اختيار «مجاني» بيترفض بـpermission-denied ويفشل التسجيل كله.
     // يعني ما يقدرش يكتب تاريخ بداية في المستقبل ولا يمدد التجربة، وبعد ما الملف
     // اتعمل الحقل ده مقفول في lockedStudentKeys.
     function trialStudentCreate(studentId) {
@@ -162,7 +165,7 @@ service cloud.firestore {
         && request.resource.data.email == request.auth.token.email
         && request.resource.data.isAdmin == false
         && request.resource.data.status == 'Active'
-        && request.resource.data.subscriptionPlan in ['Basic', 'Pro', 'Elite VIP', 'Elite']
+        && request.resource.data.subscriptionPlan in ['Free', 'Basic', 'Pro', 'Elite VIP', 'Elite']
         && request.resource.data.activationHistory.size() == 1
         && request.resource.data.activationHistory[0].isTrial == true
         && request.resource.data.trialStartedAt == request.time;
