@@ -44,4 +44,10 @@ jobs:
         working-directory: rules-tests
         run: npm install --no-audit --no-fund --legacy-peer-deps
       - name: Run rules tests against the emulator
-        run: npx --yes firebase-tools@13 emulators:exec --only firestore --project demo-study "node --test rules-tests/*.test.mjs"
+        run: npx --yes firebase-tools@13 emulators:exec --only firestore --project demo-study "node --test rules-tests/*.test.mjs" 2>&1 | tee rules-out.txt; exit ${PIPESTATUS[0]}
+      - name: Upload rules output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rules-out
+          path: rules-out.txt
