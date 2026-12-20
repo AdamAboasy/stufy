@@ -486,6 +486,7 @@ export type ViewTab =
   | 'delete_students'
   | 'code_generator'
   | 'audit_logs'
+  | 'payment_requests'
   | 'measurement'
   | 'questions'
   | 'teachers'

@@ -37,7 +37,7 @@ interface StudySetupWizardProps {
   /** حذف الخطة وإعادة الإعداد من الأول */
   onRestart?: () => void;
   onFinish: (profile: StudyProfile, plan: GeneratedPlan) => void;
-  onGoToActivation?: () => void;
+  onGoToActivation?: (code?: string) => void;
 }
 
 const DAY_NAMES_AR = ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];

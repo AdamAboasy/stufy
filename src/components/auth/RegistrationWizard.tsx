@@ -38,7 +38,7 @@ interface Props {
 }
 
 const INPUT = 'w-full px-4 py-2.5 rounded-xl bg-slate-50/90 border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-xs';
-const BTN_MAIN = 'min-h-[44px] flex-1 px-3 py-2.5 rounded-xl font-bold text-xs text-white bg-brand-blue hover:bg-brand-blue-dark inline-flex items-center justify-center gap-2 disabled:opacity-60';
+const BTN_MAIN = 'min-h-[44px] flex-1 px-3 py-2.5 rounded-lg font-bold text-xs text-white bg-brand-blue hover:bg-brand-blue-dark inline-flex items-center justify-center gap-2 disabled:opacity-60';
 const BTN_BACK = 'min-h-[44px] px-4 py-2.5 rounded-xl font-bold text-xs text-slate-700 bg-slate-50 border border-slate-300 hover:bg-slate-100 inline-flex items-center justify-center gap-2';
 
 const SAVE_KEY = 'ssp.signup.draft';

@@ -578,6 +578,65 @@ service cloud.firestore {
       allow update, delete: if isSuperAdmin();
     }
 
+    // ---- طلبات الاشتراك «حوّل وارفع الإثبات» (الفجوة 3) ----
+    // الطالب يقرأ طلبه هو وينشئ طلب واحد هو بس؛ الإدارة تقرأ كلها وتحدد.
+    // السعر موقوف في القواعد على نفس جدول الأسعار (Basic/Pro/Elite × 1/6/12)
+    // عشان ما ينفعش يتسجّل طلب بسعر مكتوب بإيد.
+    match /paymentRequests/{requestId} {
+      allow get: if isAdmin() || (signedIn() && resource.data.studentId == request.auth.uid);
+      allow list: if isAdmin();
+      allow create: if signedIn()
+                    && request.resource.data.id == requestId
+                    && request.resource.data.studentId == request.auth.uid
+                    && request.resource.data.email == request.auth.token.email
+                    && request.resource.data.keys().hasOnly(['id', 'studentId', 'studentName', 'email', 'plan', 'months', 'priceEgp', 'wallet', 'screenshot', 'note', 'status', 'createdAt'])
+                    && request.resource.data.studentId is string
+                    && request.resource.data.studentId.size() > 0
+                    && request.resource.data.studentId.size() <= 64
+                    && request.resource.data.studentName is string
+                    && request.resource.data.studentName.size() > 0
+                    && request.resource.data.studentName.size() <= 160
+                    && request.resource.data.email is string
+                    && request.resource.data.email.size() > 3
+                    && request.resource.data.email.size() <= 254
+                    && request.resource.data.plan in ['Basic', 'Pro', 'Elite']
+                    && request.resource.data.months is int
+                    && request.resource.data.months in [1, 6, 12]
+                    && request.resource.data.priceEgp is int
+                    && request.resource.data.priceEgp > 0
+                    && request.resource.data.priceEgp <= 1000000
+                    && request.resource.data.wallet is string
+                    && request.resource.data.wallet.size() > 0
+                    && request.resource.data.wallet.size() <= 32
+                    && request.resource.data.screenshot is string
+                    && request.resource.data.screenshot.size() <= 700000
+                    && request.resource.data.screenshot.matches('data:image/.*')
+                    && (!('note' in request.resource.data.keys())
+                        || (request.resource.data.note is string && request.resource.data.note.size() <= 500))
+                    && request.resource.data.status == 'pending'
+                    && request.resource.data.createdAt is string
+                    && request.resource.data.createdAt.size() <= 40;
+      allow update: if isAdmin()
+                    && resource.data.status == 'pending'
+                    && request.resource.data.status in ['approved', 'rejected']
+                    && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'decidedAt', 'decidedBy', 'decisionNote', 'code'])
+                    && request.resource.data.decidedBy is string
+                    && request.resource.data.decidedBy.size() > 0
+                    && request.resource.data.decidedBy.size() <= 120
+                    && request.resource.data.decidedAt is string
+                    && request.resource.data.decidedAt.size() <= 40
+                    && (!('decisionNote' in request.resource.data.keys())
+                        || (request.resource.data.decisionNote is string && request.resource.data.decisionNote.size() <= 500))
+                    && (!('code' in request.resource.data.keys())
+                        || (request.resource.data.code is string
+                            && request.resource.data.code.size() >= 8
+                            && request.resource.data.code.size() <= 64))
+                    // الموافقة لازم معاها كود — الرفض بيجي بس بسبب
+                    && (request.resource.data.status == 'rejected'
+                        || 'code' in request.resource.data.keys());
+      allow delete: if isSuperAdmin();
+    }
+
     match /bookFiles/{fileId} {
       allow read, write: if false;
       match /chunks/{chunkId} {

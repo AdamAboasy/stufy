@@ -294,34 +294,37 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   return (
     <div className="min-h-screen bg-surface text-slate-800 relative overflow-x-clip font-sans">
 
-      <div className="wrap relative mx-auto flex min-h-[100svh] flex-col justify-between px-4 py-4 sm:px-6 sm:py-6 lg:flex lg:min-h-[100svh] lg:flex-col lg:px-8 lg:py-6">
+      <div className="wrap relative mx-auto flex min-h-[100svh] flex-col px-4 py-0 sm:px-6 lg:flex lg:min-h-[100svh] lg:flex-col lg:px-8">
       
       {/* Background Decorative Auras */}
       <div className="hidden sm:block absolute -top-32 -right-32 w-[550px] h-[550px] bg-brand-blue/15 rounded-full blur-[110px] pointer-events-none" />
       <div className="hidden sm:block absolute -bottom-32 -left-32 w-[550px] h-[550px] bg-brand-blue/15 rounded-full blur-[110px] pointer-events-none" />
 
       {/* Top Bar */}
-      <header className="flex items-center justify-between py-2 pb-4 border-b border-slate-200/60 lg:border-none lg:py-6">
+      <header className="absolute inset-x-0 top-0 z-10 py-2 pb-4 border-b border-slate-200/60 px-4 sm:px-6 lg:border-none lg:px-0 lg:py-6">
+        <div className="wrap flex items-center justify-between w-full max-w-7xl mx-auto">
         <Logo variant="main" size="md" isArabic={isArabic} />
         
         <div className="flex items-center gap-2">
           {onToggleLanguage && (
             <button
               onClick={onToggleLanguage}
-              className="min-h-[44px] px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-50 hover:bg-slate-200 text-slate-600 border border-slate-200 transition-colors"
+              className="min-h-[44px] px-3 py-2 rounded-lg text-xs font-bold bg-surface text-slate-900 shadow-sm border border-slate-200 transition-colors"
             >
               {isArabic ? 'English' : 'عربي'}
             </button>
           )}
 
         </div>
+        </div>
       </header>
 
       {/* Main Login / Registration Card */}
-      <main className="band-main lg:flex lg:flex-1 lg:flex-col">
-      <section className="band lg:flex lg:flex-1 lg:flex-col lg:justify-center">
+      <main className="band-main flex flex-1 flex-col">
+      <section className="band flex flex-1 flex-col lg:justify-center">
+      <div className="wrap w-full max-w-7xl mx-auto flex flex-col flex-1 min-h-full pt-24 lg:pt-0">
 
-      <div className="order-2 mx-auto my-4 w-full max-w-md lg:my-0 lg:max-w-none">
+      <div className="order-2 hero-text flex-1 flex flex-col justify-center mx-auto my-4 w-full max-w-md lg:my-0 lg:max-w-none">
         <div className="panel rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-md relative lg:w-full lg:[&>*]:mx-auto lg:[&>*]:max-w-md">
           
           {/* Official Brand Identity Hero on Login Page */}
@@ -830,12 +833,13 @@ export const LoginPage: React.FC<LoginPageProps> = ({
       )}
 
       {/* Footer */}
-      <footer className="order-3 flex w-full max-w-[944px] mx-auto flex-col items-center gap-1 pt-1 pb-2 lg:mt-6 lg:flex-row lg:justify-between lg:pb-0">
+      <footer className="order-3 flex w-full flex-col items-center gap-1 pt-1 pb-2 lg:mt-6 lg:flex-row lg:justify-between lg:pb-0">
         <span className="text-xs text-slate-600">SSP</span>
         <span className="hidden lg:inline text-xs text-slate-600">
           {isArabic ? 'مخطط الدراسة' : 'SSP'}
         </span>
       </footer>
+      </div>
       </section>
     </main>
       </div>

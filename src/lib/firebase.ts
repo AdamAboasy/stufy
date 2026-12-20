@@ -145,7 +145,9 @@ export const COLLECTIONS = {
   /** حسابات أولياء الأمور — المفتاح = uid حساب ولي الأمر في Firebase Auth */
   parents: 'parents',
   /** دعوات ولي الأمر — المفتاح = كود الدعوة نفسه */
-  parentInvites: 'parentInvites'
+  parentInvites: 'parentInvites',
+  /** طلبات الاشتراك «حوّل وارفع الإثبات» (الفجوة 3) */
+  paymentRequests: 'paymentRequests'
 } as const;
 /*
  * ملاحظة: Firebase Storage **مش مستخدم خالص** (بفلوس وبدون Blaze).

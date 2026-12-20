@@ -48,5 +48,15 @@
         }
       ]
     }
+  ],
+  "crons": [
+    {
+      "path": "/api/send-reminders",
+      "schedule": "0 12 * * *"
+    },
+    {
+      "path": "/api/parent-report",
+      "schedule": "0 18 * * 0"
+    }
   ]
 }

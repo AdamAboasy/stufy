@@ -5,6 +5,7 @@ import { fetchChangesSince, revertChange } from '../../lib/questionReviews';
 import type { ActorRole, QuestionChange } from '../../lib/reviewMerge';
 import { bookParts, subjectLabel, systemLabel } from '../../lib/subjects';
 import { ACADEMIC_STAGES } from '../../data/academicStages';
+import { ReviewProgress } from './ReviewProgress';
 
 interface QuestionChangesProps {
   isArabic: boolean;
@@ -108,6 +109,8 @@ export const QuestionChanges: React.FC<QuestionChangesProps> = ({
 
   return (
     <div className="space-y-3">
+      <ReviewProgress isArabic={isArabic} />
+
       <div className="rounded-2xl border border-line bg-surface-raised p-4 sm:p-5 space-y-3">
         <div>
           <h2 className="text-sm font-black text-ink">{isArabic ? 'اللي اتغير النهاردة' : 'Changed today'}</h2>
