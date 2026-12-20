@@ -208,7 +208,7 @@ export const Logo: React.FC<LogoProps> = ({
               <span dir="ltr">SSP</span>
             </h1>
             <p className="text-sm font-semibold text-slate-600 mt-1">
-              {isArabic ? 'مخطط الدراسة والامتحانات الذكي' : 'Intelligent Academic Study & Revision System'}
+              {isArabic ? 'مخطط الدراسة والامتحانات الذكي' : 'Smart Study & Exam Planner'}
             </p>
           </>
         )}
@@ -233,7 +233,7 @@ export const Logo: React.FC<LogoProps> = ({
             SSP
           </span>
           <p className="text-[10px] sm:text-[11px] font-semibold text-slate-600 mt-1 leading-none whitespace-nowrap">
-            {isArabic ? 'مخطط الدراسة الذكي' : 'AI Academic Planner'}
+            {isArabic ? 'مخطط الدراسة الذكي' : 'Smart Study Planner'}
           </p>
         </div>
       )}
