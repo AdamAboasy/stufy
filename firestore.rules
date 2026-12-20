@@ -630,7 +630,10 @@ service cloud.firestore {
                     && (!('code' in request.resource.data.keys())
                         || (request.resource.data.code is string
                             && request.resource.data.code.size() >= 8
-                            && request.resource.data.code.size() <= 64));
+                            && request.resource.data.code.size() <= 64))
+                    // الموافقة لازم معاها كود — الرفض بيجي بس بسبب
+                    && (request.resource.data.status == 'rejected'
+                        || 'code' in request.resource.data.keys());
       allow delete: if isSuperAdmin();
     }
 
