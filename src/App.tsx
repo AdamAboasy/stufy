@@ -1647,7 +1647,7 @@ export const App: React.FC = () => {
 
   // INVITE GATE: لينك دعوة مدرس — المدرس بيعمل حسابه ويختار مادته هنا
   const teacherInviteToken = getTeacherInviteTokenFromUrl();
-  if (teacherInviteToken && !session) {
+  if (teacherInviteToken) {
     return (
       <TeacherInviteAccept
         token={teacherInviteToken}
