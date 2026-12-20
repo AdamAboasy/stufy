@@ -124,12 +124,15 @@ export const getTeacherInvite = async (token: string): Promise<TeacherInvite | n
 export const redeemTeacherInvite = async (
   token: string,
   subjects: string[],
+  stages: string[],
   name: string
 ): Promise<{ ok: boolean; error?: string }> => {
   const user = auth.currentUser;
   if (!user || !user.email) return { ok: false, error: 'not-signed-in' };
   const cleanSubjects = subjects.map(subject => subject.trim()).filter(Boolean).slice(0, 6);
+  const cleanStages = stages.map(stage => stage.trim()).filter(Boolean).slice(0, 6);
   if (cleanSubjects.length === 0) return { ok: false, error: 'no-subjects' };
+  if (cleanStages.length === 0) return { ok: false, error: 'no-stages' };
   const email = user.email.toLowerCase();
   const now = new Date().toISOString();
   try {
@@ -139,6 +142,7 @@ export const redeemTeacherInvite = async (
       email,
       name: name.trim() || email,
       subjects: cleanSubjects,
+      stages: cleanStages,
       status: 'active',
       inviteToken: token,
       createdAt: now,

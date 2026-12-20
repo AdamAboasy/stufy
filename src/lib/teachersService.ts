@@ -16,6 +16,8 @@ export interface TeacherProfile {
   email: string;
   name: string;
   subjects: string[];
+  /** المراحل اللي بيدرّسها. الفاضي معناه كل المراحل (للمدرسين القدام) */
+  stages?: string[];
   status: TeacherStatus;
   inviteToken?: string;
   createdAt: string;
@@ -46,6 +48,27 @@ export const listTeachers = async (): Promise<TeacherProfile[]> => {
 export const setTeacherStatus = async (uid: string, status: TeacherStatus): Promise<boolean> => {
   try {
     await updateDoc(doc(db, TEACHERS, uid), { status, updatedAt: new Date().toISOString() });
+    return true;
+  } catch {
+    return false;
+  }
+};
+
+/** المادة والمراحل مع بعض: التعديل من لوحة الإدارة بيغيّر الاتنين في كتابة واحدة */
+export const setTeacherScope = async (
+  uid: string,
+  subjects: string[],
+  stages: string[]
+): Promise<boolean> => {
+  const cleanSubjects = subjects.map(subject => subject.trim()).filter(Boolean).slice(0, 6);
+  const cleanStages = stages.map(stage => stage.trim()).filter(Boolean).slice(0, 6);
+  if (cleanSubjects.length === 0 || cleanStages.length === 0) return false;
+  try {
+    await updateDoc(doc(db, TEACHERS, uid), {
+      subjects: cleanSubjects,
+      stages: cleanStages,
+      updatedAt: new Date().toISOString()
+    });
     return true;
   } catch {
     return false;

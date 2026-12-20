@@ -546,6 +546,7 @@ const teacherDoc = (over = {}) => ({
   email: 't3@x.com',
   name: 'Teacher Three',
   subjects: ['ict'],
+  stages: ['sec-3'],
   status: 'active',
   inviteToken: TOKEN32,
   createdAt: '2026-12-20T00:00:00.000Z',
@@ -577,6 +578,33 @@ test('a teacher profile needs a live invite on the same email, redeemed in the s
     redeemedAt: '2026-12-20T00:00:00.000Z'
   });
   await assertSucceeds(batch.commit());
+});
+
+
+test('a teacher profile needs the stages it teaches', async () => {
+  await env.withSecurityRulesDisabled(async ctx => {
+    await setDoc(doc(ctx.firestore(), `teacherInvites/${TOKEN32}`), {
+      email: 't3@x.com',
+      status: 'pending',
+      createdBy: 'root',
+      createdByName: 'Root',
+      createdAt: '2026-12-20T00:00:00.000Z',
+      expiresAt: '2099-01-01T00:00:00.000Z'
+    });
+  });
+
+  // من غير مراحل
+  const withoutStages = teacherDoc();
+  delete withoutStages.stages;
+  await assertFails(setDoc(doc(as('t3'), 'teachers/t3'), withoutStages));
+
+  // مراحل فاضية
+  await assertFails(setDoc(doc(as('t3'), 'teachers/t3'), teacherDoc({ stages: [] })));
+
+  // مراحل زيادة عن الحد
+  await assertFails(setDoc(doc(as('t3'), 'teachers/t3'), teacherDoc({
+    stages: ['prep-1', 'prep-2', 'prep-3', 'sec-1', 'sec-2', 'sec-3', 'sec-3']
+  })));
 });
 
 test('a stopped teacher cannot write reviews', async () => {

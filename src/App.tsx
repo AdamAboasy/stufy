@@ -1806,6 +1806,28 @@ export const App: React.FC = () => {
     );
   }
 
+  // المدرس اللي خلّص دعوته بيرجع على /?teacher=1 بجلسة لسه بتترجع. من غير
+  // الحالة دي كان بيشوف صفحة إنشاء حساب الطالب في النص لحد ما الجلسة توصل.
+  const teacherHome = (() => {
+    try {
+      return new URLSearchParams(window.location.search).get('teacher') === '1';
+    } catch {
+      return false;
+    }
+  })();
+
+  if (teacherHome && !authReady) {
+    return (
+      <div className="min-h-screen bg-surface text-slate-700 flex flex-col items-center justify-center gap-4">
+        <Logo variant="main" size="md" isArabic={isArabic} />
+        <div className="flex items-center gap-2 text-sm text-slate-500">
+          <span className="w-4 h-4 border-2 border-brand-blue border-t-transparent rounded-full animate-spin" />
+          <span>{isArabic ? 'بنجهّز شاشتك...' : 'Opening your screen...'}</span>
+        </div>
+      </div>
+    );
+  }
+
   // INVITE GATE: لينك دعوة مدرس — المدرس بيعمل حسابه ويختار مادته هنا
   const teacherInviteToken = getTeacherInviteTokenFromUrl();
   if (teacherInviteToken) {

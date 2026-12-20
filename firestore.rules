@@ -510,13 +510,17 @@ service cloud.firestore {
       allow read: if isAdmin() || request.auth.uid == uid;
       allow create: if signedIn()
                     && request.auth.uid == uid
-                    && request.resource.data.keys().hasOnly(['uid', 'email', 'name', 'subjects', 'status', 'inviteToken', 'createdAt', 'updatedAt'])
+                    && request.resource.data.keys().hasOnly(['uid', 'email', 'name', 'subjects', 'stages', 'status', 'inviteToken', 'createdAt', 'updatedAt'])
                     && request.resource.data.uid == uid
                     && request.resource.data.email == request.auth.token.email
                     && request.resource.data.status == 'active'
                     && request.resource.data.subjects is list
                     && request.resource.data.subjects.size() > 0
                     && request.resource.data.subjects.size() <= 6
+                    // المراحل اللي المدرس بيدرّسها: واحدة على الأقل، والستة بحد أقصى
+                    && request.resource.data.stages is list
+                    && request.resource.data.stages.size() > 0
+                    && request.resource.data.stages.size() <= 6
                     && teacherInviteForMe(request.resource.data.inviteToken)
                     && getAfter(teacherInvitePath(request.resource.data.inviteToken)).data.status == 'redeemed'
                     && getAfter(teacherInvitePath(request.resource.data.inviteToken)).data.redeemedBy == request.auth.uid;
