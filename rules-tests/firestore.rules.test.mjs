@@ -689,3 +689,102 @@ test('a change row without a role is rejected', async () => {
     at: '2026-12-20T00:00:00.000Z'
   }));
 });
+
+// ---------- طلبات الاشتراك «حوّل وارفع الإثبات» (الفجوة 3) ----------
+const payReq = (extra = {}) => ({
+  id: 'req1',
+  studentId: 'stu1',
+  studentName: 'Student One',
+  email: 'stu1@x.com',
+  plan: 'Pro',
+  months: 6,
+  priceEgp: 150,
+  wallet: '01000000000',
+  screenshot: 'data:image/jpeg;base64,AAAA',
+  status: 'pending',
+  createdAt: '2026-12-20T12:00:00.000Z',
+  ...extra
+});
+
+test('الطالب بينشئ طلب دفع لنفسه بس — بالإيميل بتاعه وبسعر باقة معروض', async () => {
+  await assertSucceeds(setDoc(doc(as('stu1'), 'paymentRequests/req1'), payReq()));
+});
+
+test('طلب بالإيميل الغلط أو لطالب تاني أو بحالة جاهزة مرفوض', async () => {
+  await assertFails(setDoc(doc(as('stu1'), 'paymentRequests/r2'), payReq({ id: 'r2', email: 'other@x.com' })));
+  await assertFails(setDoc(doc(as('stu1'), 'paymentRequests/r3'), payReq({ id: 'r3', studentId: 'stu3' })));
+  await assertFails(setDoc(doc(as('stu1'), 'paymentRequests/r4'), payReq({ id: 'r4', status: 'approved' })));
+});
+
+test('طلب بباقة غير قابلة للبيع أو مدة أو صورة مش مظبوطة مرفوض', async () => {
+  await assertFails(setDoc(doc(as('stu1'), 'paymentRequests/r5'), payReq({ id: 'r5', plan: 'Free', priceEgp: 0 })));
+  await assertFails(setDoc(doc(as('stu1'), 'paymentRequests/r6'), payReq({ id: 'r6', months: 7 })));
+  await assertFails(setDoc(doc(as('stu1'), 'paymentRequests/r7'), payReq({ id: 'r7', screenshot: 'https://evil.test/x.png' })));
+  await assertFails(setDoc(doc(as('stu1'), 'paymentRequests/r8'), payReq({ id: 'r8', isAdmin: true })));
+});
+
+test('الطالب يقرأ طلبه ويقرا غيره بيفشل، و«الكل» للأدمن بس', async () => {
+  await env.withSecurityRulesDisabled(async ctx => {
+    await setDoc(doc(ctx.firestore(), 'paymentRequests/req1'), payReq());
+    await setDoc(doc(ctx.firestore(), 'paymentRequests/reqOther'), payReq({ id: 'reqOther', studentId: 'stu3', email: 'stu3@x.com' }));
+  });
+  await assertSucceeds(getDoc(doc(as('stu1'), 'paymentRequests/req1')));
+  await assertFails(getDoc(doc(as('stu1'), 'paymentRequests/reqOther')));
+  await assertFails(getDocs(collection(as('stu1'), 'paymentRequests')));
+  await assertSucceeds(getDocs(collection(as('adm'), 'paymentRequests')));
+  await assertSucceeds(getDoc(doc(as('adm'), 'paymentRequests/reqOther')));
+});
+
+test('الإدارة بتعمل قرار واحد على الطلب: موافقة بكود أو رفض بسبب', async () => {
+  await env.withSecurityRulesDisabled(async ctx => {
+    await setDoc(doc(ctx.firestore(), 'paymentRequests/req1'), payReq());
+  });
+  // موافقة: الكود إلزامي + الحقول المسموحة بس
+  await assertSucceeds(updateDoc(doc(as('adm'), 'paymentRequests/req1'), {
+    status: 'approved',
+    decidedAt: '2026-12-20T12:30:00.000Z',
+    decidedBy: 'Admin Name',
+    code: 'SSP-PRO-2026-AAAA-BBBB-CCCC'
+  }));
+  // القرار النهائي مايتعدّلش تاني
+  await assertFails(updateDoc(doc(as('adm'), 'paymentRequests/req1'), { status: 'rejected' }));
+  // رفض على طلب تاني: بدون كود وبسبب
+  await env.withSecurityRulesDisabled(async ctx => {
+    await setDoc(doc(ctx.firestore(), 'paymentRequests/req2'), payReq({ id: 'req2' }));
+  });
+  await assertSucceeds(updateDoc(doc(as('root'), 'paymentRequests/req2'), {
+    status: 'rejected',
+    decidedAt: '2026-12-20T12:31:00.000Z',
+    decidedBy: 'Root Admin',
+    decisionNote: 'صورة الإثبات مش واضحة'
+  }));
+});
+
+test('موافقة بدون كود أو بحول زيادة على الطلب مرفوضة، والطالب مايحدّدش', async () => {
+  await env.withSecurityRulesDisabled(async ctx => {
+    await setDoc(doc(ctx.firestore(), 'paymentRequests/req1'), payReq());
+    await setDoc(doc(ctx.firestore(), 'paymentRequests/req2'), payReq({ id: 'req2' }));
+  });
+  await assertFails(updateDoc(doc(as('adm'), 'paymentRequests/req1'), {
+    status: 'approved',
+    decidedAt: '2026-12-20T12:30:00.000Z',
+    decidedBy: 'Admin Name'
+  }));
+  await assertFails(updateDoc(doc(as('adm'), 'paymentRequests/req2'), {
+    status: 'approved',
+    decidedAt: '2026-12-20T12:30:00.000Z',
+    decidedBy: 'Admin Name',
+    code: 'SSP-PRO-2026-AAAA-BBBB-CCCC',
+    studentName: 'Hacked'
+  }));
+  await assertFails(updateDoc(doc(as('stu1'), 'paymentRequests/req1'), { status: 'rejected' }));
+});
+
+test('الحذف للأدمن العلوي بس (مسار «حذف كل البيانات»)', async () => {
+  await env.withSecurityRulesDisabled(async ctx => {
+    await setDoc(doc(ctx.firestore(), 'paymentRequests/req1'), payReq());
+  });
+  await assertFails(deleteDoc(doc(as('adm'), 'paymentRequests/req1')));
+  await assertFails(deleteDoc(doc(as('stu1'), 'paymentRequests/req1')));
+  await assertSucceeds(deleteDoc(doc(as('root'), 'paymentRequests/req1')));
+});

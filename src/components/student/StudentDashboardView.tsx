@@ -31,7 +31,7 @@ interface StudentDashboardViewProps {
   student: Student;
   isArabic: boolean;
   isAdmin?: boolean;
-  onGoToActivation: () => void;
+  onGoToActivation: (code?: string) => void;
   onSwitchToAdmin: () => void;
   onLogout: () => void;
   onToggleLanguage?: () => void;
@@ -545,7 +545,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                 </div>
               </div>
               <button
-                onClick={onGoToActivation}
+                onClick={() => onGoToActivation()}
                 className="w-full py-2.5 rounded-xl bg-slate-50 hover:bg-slate-200 text-brand-blue-dark border border-brand-blue/40 text-[11px] font-bold flex items-center justify-center gap-1.5"
               >
                 <KeyRound aria-hidden="true" className="w-3.5 h-3.5" />

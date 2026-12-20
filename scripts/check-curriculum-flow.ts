@@ -39,7 +39,8 @@ ok('wipe skips own staff role', wipe.includes('d.id !== meUid'));
 ok('no admin-registration UI', !login.includes('setupMode') && !auth.includes('createFirstSuperAdmin'));
 ok('wipe clears localStorage keys', wipe.includes("startsWith('ssp_')"));
 ok('delete-all button label', panel.includes('حذف كل البيانات'));
-ok('rules allow auditLogs delete by super admin', /match \/auditLogs[\s\S]{0,1500}allow delete: if isSuperAdmin\(\)/.test(rules));
+// النافذة 2000 حرف: بلوك auditLogs كبر مع تقوية قواعد الإنشاء (PR #122) وتجاوز 1500
+ok('rules allow auditLogs delete by super admin', /match \/auditLogs[\s\S]{0,2000}allow delete: if isSuperAdmin\(\)/.test(rules));
 ok('academic path questions asked', pathQuestions.includes('هل أنت لغات ولا عربي') && pathData.includes('بكالوريا') && pathData.includes('طب وعلوم حياة') && pathData.includes('second-language') && settings.includes('PathQuestions') && login.includes('PathQuestions'));
 ok('path cascades by stage', pathData.includes('STREAMS_BY_STAGE') && pathData.includes('patchPath') && pathData.includes('sanitizePath') && pathQuestions.includes('STREAMS_BY_STAGE'));
 ok('self-registration rules open', /allow create: if isAdmin\(\)[\s\S]{0,200}isSelf\(studentId\)/.test(rules) && rules.includes('allow get: if true') && !rules.includes('freshApp'));

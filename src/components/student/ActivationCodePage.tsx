@@ -31,6 +31,8 @@ interface ActivationCodePageProps {
   ) => Promise<{ success: boolean; error?: string }>;
   onBackToDashboard?: () => void;
   isLoggedIn?: boolean;
+  /** كود جاهز من شاشة متابعة طلب الدفع */
+  initialCode?: string;
 }
 
 export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
@@ -38,9 +40,10 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
   activeCodes = [],
   onActivateSuccess,
   onBackToDashboard,
-  isLoggedIn = false
+  isLoggedIn = false,
+  initialCode = ''
 }) => {
-  const [code, setCode] = useState('');
+  const [code, setCode] = useState(initialCode);
   const [studentName, setStudentName] = useState('');
   const [studentEmail, setStudentEmail] = useState('');
   const [studentPassword, setStudentPassword] = useState('');

@@ -37,7 +37,9 @@ const WIPE_COLLECTIONS: { key: string; name: string }[] = [
   { key: 'activationCodes', name: COLLECTIONS.activationCodes },
   { key: 'auditLogs', name: COLLECTIONS.auditLogs },
   { key: 'bookFiles', name: COLLECTIONS.bookFiles },
-  { key: 'staff', name: COLLECTIONS.staff }
+  { key: 'staff', name: COLLECTIONS.staff },
+  // طلبات الاشتراك (إثبات التحويل) — بتتمسح مع الحذف الكامل زي باقي الطلبات
+  { key: 'paymentRequests', name: COLLECTIONS.paymentRequests }
 ];
 
 /** بيمسح كل مستندات مجموعة على دفعات (400 لكل batch) */

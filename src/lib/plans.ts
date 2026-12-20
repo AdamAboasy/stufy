@@ -10,6 +10,18 @@ export const TRIAL_DAYS = 3;
 export const SUPPORT_WHATSAPP: string = (import.meta as any)?.env?.VITE_SUPPORT_WHATSAPP ?? '';
 export const SUPPORT_EMAIL = 'smartstudyplanner641@gmail.com';
 
+/**
+ * أرقام المحافظ للتحويل — سطر لكل محفظة بالشكل «الاسم: الرقم»، من البيئة
+ * (`VITE_PAYMENT_WALLETS`) مش من الكود (نفس قرار رقم الدعم: الأرقام في البيئة).
+ * طالما الفاضي، شاشة «حوّل وارفع الإثبات» مقفولة والطلب بيفضل بالإيميل زي ما هو.
+ */
+// نفس أسلوب SUPPORT_WHATSAPP: وصول اختياري عشان الاختبارات تشتغل من Node من غير Vite
+const rawWallets: string = ((import.meta as any)?.env?.VITE_PAYMENT_WALLETS as string) ?? '';
+export const PAYMENT_WALLETS: string[] = rawWallets
+  .split('\n')
+  .map((line: string) => line.trim())
+  .filter(Boolean);
+
 export interface PlanInfo {
   id: SubscriptionPlan;
   nameAr: string;

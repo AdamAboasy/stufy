@@ -15,6 +15,7 @@ const PasswordResetModal = lazy(() => import('./components/admin/PasswordResetMo
 const QuestionsReview = lazy(() => import('./components/admin/QuestionsReview').then(m => ({ default: m.QuestionsReview })));
 const MeasurementDashboard = lazy(() => import('./components/admin/MeasurementDashboard').then(m => ({ default: m.MeasurementDashboard })));
 const AuditLogViewer = lazy(() => import('./components/admin/AuditLogViewer').then(m => ({ default: m.AuditLogViewer })));
+const PaymentRequests = lazy(() => import('./components/admin/PaymentRequests').then(m => ({ default: m.PaymentRequests })));
 const StudentSupportMode = lazy(() => import('./components/admin/StudentSupportMode').then(m => ({ default: m.StudentSupportMode })));
 import { ActivationCodePage } from './components/student/ActivationCodePage';
 // لوحة الطالب بتحمّل محرك الخطة و٢١٦ كتاب منهج، فمش من حقها تكون في نفس
@@ -50,11 +51,14 @@ import {
 } from './lib/activationService';
 
 import { subscribeAuditLogs, pushAuditLog } from './lib/auditService';
+import type { PaymentRequest } from './lib/paymentRequests';
+import { subscribeRecentPaymentRequests, decidePaymentRequest } from './lib/paymentRequestsStore';
+import { sendActivationCodeEmail } from './lib/adminActivationApi';
 import { initAnalytics } from './lib/firebase';
 import { track } from './lib/analytics';
 import { subscribeHidden } from './lib/questionOverrides';
 import type { HiddenByLesson } from './lib/questionIndex';
-import { generateStudentCode } from './lib/ids';
+import { generateStudentCode, generateActivationCodeString } from './lib/ids';
 import { initialsAvatar } from './lib/avatar';
 import { clampDailyHours } from './lib/studyHours';
 import { currentDeviceInfo } from './lib/device';
@@ -97,6 +101,7 @@ import {
 } from './lib/authService';
 import { 
   Users, 
+  CreditCard,
   BarChart3,
   ListChecks,
   FileCheck2, 
@@ -178,8 +183,23 @@ export const App: React.FC = () => {
   // الطالب يدوس «تمام» — فالبوابة بتقفل بالعلم ده، مش بتحديث الملف وحده.
   const [parentSetupComplete, setParentSetupComplete] = useState(false);
   const [pendingEmailSent, setPendingEmailSent] = useState<boolean | null>(null);
+  /** كود جاهز لشاشة التفعيل (من متابعة طلب الدفع) */
+  const [activationPrefill, setActivationPrefill] = useState('');
+  const goToActivation = (code?: string) => {
+    setActivationPrefill(code || '');
+    setActiveTab('activation_page');
+  };
+
+  // رابط إيميل الكود (?tab=activation_page) بيفتح شاشة التفعيل على طول —
+  // الطالب مش محتاج يدوّر عليها بعد ما يفتح الموقع من الرسالة.
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get('tab') === 'activation_page') {
+      setActiveTab('activation_page');
+    }
+  }, []);
 
   const [auditLogs, setAuditLogs] = useState<AuditLog[]>([]);
+  const [paymentRequests, setPaymentRequests] = useState<PaymentRequest[]>([]);
   const [activationCodes, setActivationCodes] = useState<GeneratedActivationCode[]>([]);
   const [dataError, setDataError] = useState<string | null>(null);
 
@@ -219,10 +239,18 @@ export const App: React.FC = () => {
       error => console.warn('[firebase] codes listener', error)
     );
 
+    // طلبات الاشتراك (إثبات التحويل) — للأدمن، حيّة زي سجل التدقيق
+    const unsubscribePaymentRequests = subscribeRecentPaymentRequests(
+      60,
+      rows => setPaymentRequests(rows),
+      error => console.warn('[firebase] payment requests listener', error)
+    );
+
     return () => {
       unsubscribeStudents();
       unsubscribeAudit();
       unsubscribeCodes();
+      unsubscribePaymentRequests();
     };
   }, [session?.uid, session?.role]);
 
@@ -1071,6 +1099,138 @@ export const App: React.FC = () => {
     );
   };
 
+  // ---------- طلبات الاشتراك (إثبات التحويل) — الفجوة 3 ----------
+  const handleApprovePaymentRequest = async (req: PaymentRequest): Promise<boolean> => {
+    try {
+      // 1) كود جديد بنفس قواعد مولّد الأكواد (نفس البادئة والسنة والصلاحية)
+      const planPrefix = req.plan === 'Elite VIP' || req.plan === 'Elite'
+        ? 'ELITE'
+        : req.plan.toUpperCase().replace(/\s+/g, '');
+      const codeString = generateActivationCodeString(`SSP-${planPrefix}`, new Date().getFullYear());
+      const now = new Date();
+      const newCode: GeneratedActivationCode = {
+        id: codeString,
+        code: codeString,
+        plan: req.plan as SubscriptionPlan,
+        durationMonths: req.months,
+        maxDevices: 2,
+        status: 'Active',
+        createdAt: now.toISOString(),
+        expiresAt: codeExpiry(now, req.months).toISOString(),
+        assignedStudentId: req.studentId,
+        assignedStudentName: req.studentName,
+        notes: `Payment request #${req.id.slice(0, 6).toUpperCase()} (${req.priceEgp} EGP)`,
+        createdByName: adminName
+      };
+
+      const saved = await saveActivationCode(newCode);
+      if (!saved.ok) {
+        showToast(
+          isArabic
+            ? `❌ الكود ما اتسجلش (${describeDataError(saved.error || 'unknown', isArabic)}) — الطلب فضل قيد المراجعة.`
+            : `❌ Code was not saved (${describeDataError(saved.error || 'unknown', false)}) — the request stays pending.`
+        );
+        return false;
+      }
+      setActivationCodes(prev => [newCode, ...prev.filter(c => c.id !== newCode.id)]);
+
+      // 2) إيميل الكود لطالب — السيرفر بيقرأ الكود نفسه من قاعدة البيانات
+      let emailed = false;
+      const idToken = await getCurrentIdToken();
+      if (idToken) {
+        const res = await sendActivationCodeEmail(idToken, {
+          code: codeString,
+          recipientEmail: req.email,
+          studentName: req.studentName
+        });
+        emailed = res.ok;
+      }
+
+      // 3) تسجيل القرار على الطلب (pending ← approved + الكود)
+      const decided = await decidePaymentRequest(req.id, {
+        status: 'approved',
+        decidedBy: adminName,
+        code: codeString
+      });
+      if (!decided.ok) {
+        showToast(
+          isArabic
+            ? `⚠️ الكود ${codeString} اتعمل لكن علامة الموافقة على الطلب فشلت (${decided.error}) — حدّث الطلب بإيدك.`
+            : `⚠️ Code ${codeString} was created but marking the request failed (${decided.error}) — update it manually.`
+        );
+        return false;
+      }
+
+      // 4) سجل تدقيق زي باقي العمليات
+      const log: AuditLog = {
+        id: `log-pay-${Date.now()}`,
+        adminId,
+        adminName,
+        targetStudentId: req.studentId,
+        studentName: req.studentName,
+        actionSource: 'ADMIN',
+        changedField: 'paymentRequestApproved',
+        oldValue: 'pending',
+        newValue: `approved → ${codeString} (${req.plan} ${req.months} mo, ${req.priceEgp} EGP)`,
+        reason: 'Transfer proof approved',
+        timestamp: new Date().toISOString()
+      };
+      setAuditLogs(prev => [log, ...prev]);
+      pushAuditLog(log);
+
+      showToast(
+        emailed
+          ? isArabic
+            ? `✅ تمت الموافقة — الكود ${codeString} وصل لإيميل ${req.email}.`
+            : `✅ Approved — code ${codeString} was emailed to ${req.email}.`
+          : isArabic
+          ? `✅ تمت الموافقة والكود ${codeString} جاهز، لكن الإيميل ما اتبعتش — ابعته بإيدك.`
+          : `✅ Approved, code ${codeString} is ready, but the email did not go out — send it manually.`
+      );
+      return true;
+    } catch (error) {
+      showToast(
+        isArabic
+          ? `❌ حصل خطأ أثناء الموافقة (${String(error)}) — الطلب فضل قيد المراجعة.`
+          : `❌ Approval failed (${String(error)}) — the request stays pending.`
+      );
+      return false;
+    }
+  };
+
+  const handleRejectPaymentRequest = async (req: PaymentRequest, note: string): Promise<boolean> => {
+    const decided = await decidePaymentRequest(req.id, {
+      status: 'rejected',
+      decidedBy: adminName,
+      decisionNote: note
+    });
+    if (!decided.ok) {
+      showToast(
+        isArabic
+          ? `❌ الرفض ما تسجلش (${decided.error}).`
+          : `❌ Rejection was not saved (${decided.error}).`
+      );
+      return false;
+    }
+    const log: AuditLog = {
+      id: `log-payrej-${Date.now()}`,
+      adminId,
+      adminName,
+      targetStudentId: req.studentId,
+      studentName: req.studentName,
+      actionSource: 'ADMIN',
+      changedField: 'paymentRequestRejected',
+      oldValue: 'pending',
+      newValue: 'rejected',
+      reason: note,
+      timestamp: new Date().toISOString()
+    };
+    setAuditLogs(prev => [log, ...prev]);
+    pushAuditLog(log);
+    showToast(isArabic ? 'تم رفض الطلب وتحديث حالته.' : 'Request rejected and updated.');
+    return true;
+  };
+
   // Revoke Activation Code Handler
   const handleRevokeCode = async (codeId: string) => {
     const result = await revokeActivationCode(codeId);
@@ -1680,6 +1840,7 @@ export const App: React.FC = () => {
     activeTab === 'students' ||
     activeTab === 'code_generator' ||
     activeTab === 'audit_logs' ||
+    activeTab === 'payment_requests' ||
     activeTab === 'measurement' ||
     activeTab === 'questions' ||
     activeTab === 'teachers' ||
@@ -1697,7 +1858,7 @@ export const App: React.FC = () => {
         onAdminPasswordReset={handleAdminPasswordReset}
         onRegisterStudent={handleRegisterStudent}
         onRegisterPending={handleRegisterPending}
-        onGoToActivation={() => setActiveTab('activation_page')}
+        onGoToActivation={goToActivation}
         onGoToParent={() => setActiveTab('parent_redeem')}
         onToggleLanguage={toggleLanguage}
       />
@@ -1786,7 +1947,7 @@ export const App: React.FC = () => {
         onAdminPasswordReset={handleAdminPasswordReset}
         onRegisterStudent={handleRegisterStudent}
         onRegisterPending={handleRegisterPending}
-        onGoToActivation={() => setActiveTab('activation_page')}
+        onGoToActivation={goToActivation}
         onGoToParent={() => setActiveTab('parent_redeem')}
         onToggleLanguage={toggleLanguage}
       />
@@ -1811,6 +1972,7 @@ export const App: React.FC = () => {
         isArabic={isArabic}
         activeCodes={activationCodes}
         isLoggedIn={!!currentStudent}
+        initialCode={activationPrefill}
         onBackToDashboard={() => setActiveTab(currentStudent ? 'student_dashboard' : canSeeAdminPanel ? 'students' : 'login')}
         onActivateSuccess={handleStudentRedeemCode}
       />
@@ -1839,7 +2001,7 @@ export const App: React.FC = () => {
           onAdminPasswordReset={handleAdminPasswordReset}
           onRegisterStudent={handleRegisterStudent}
           onRegisterPending={handleRegisterPending}
-          onGoToActivation={() => setActiveTab('activation_page')}
+          onGoToActivation={goToActivation}
           onGoToParent={() => setActiveTab('parent_redeem')}
           onToggleLanguage={toggleLanguage}
         />
@@ -1851,7 +2013,7 @@ export const App: React.FC = () => {
         student={activeStudentObj}
         isArabic={isArabic}
         isAdmin={canSeeAdminPanel}
-        onGoToActivation={() => setActiveTab('activation_page')}
+        onGoToActivation={goToActivation}
         onSwitchToAdmin={() => {
           if (canSeeAdminPanel) {
             setActiveTab('students');
@@ -1900,6 +2062,12 @@ export const App: React.FC = () => {
       key: 'students',
       label: isArabic ? 'الطلاب' : 'Students',
       icon: <Users aria-hidden="true" className="w-4 h-4" />
+    },
+    {
+      key: 'payment_requests',
+      label: isArabic ? 'طلبات الاشتراك' : 'Requests',
+      icon: <CreditCard aria-hidden="true" className="w-4 h-4" />,
+      count: paymentRequests.filter(r => r.status === 'pending').length
     },
     {
       key: 'code_generator',
@@ -2182,6 +2350,17 @@ export const App: React.FC = () => {
             logs={auditLogs}
             isArabic={isArabic}
           />
+        )}
+
+        {activeTab === 'payment_requests' && (
+          <Suspense fallback={<div className="p-8 text-center text-sm text-slate-500">{isArabic ? 'جاري التحميل…' : 'Loading…'}</div>}>
+            <PaymentRequests
+              isArabic={isArabic}
+              requests={paymentRequests}
+              onApprove={handleApprovePaymentRequest}
+              onReject={handleRejectPaymentRequest}
+            />
+          </Suspense>
         )}
 
         {/* View 4: Delete Students (Super Admin only) */}

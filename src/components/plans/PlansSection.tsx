@@ -31,10 +31,15 @@ interface PlansSectionProps {
   /** وضع الاختيار (التسجيل): الطالب يحدد باقة ومدة بس — من غير شراء ولا واتساب */
   onSelect?: (plan: SubscriptionPlan, months: number) => void;
   selected?: { plan: string; months: number } | null;
+  /**
+   * «اطلب الاشتراك» جوّه التطبيق بيفتح شاشة رفع إثبات التحويل بدل رسالة
+   * الإيميل (خطة الفجوة 3). لو مش موجود، الزرار بيفضل إيميل زي ما هو.
+   */
+  onRequestSubscribe?: (plan: SubscriptionPlan, months: number, price: number) => void;
 }
 
 /** الباقات مباشرة: الطالب يختار الباقة والمدة ويبعت طلبه على واتساب */
-export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, current = null, onSelect, selected = null }) => {
+export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, current = null, onSelect, selected = null, onRequestSubscribe }) => {
   const [months, setMonths] = useState<Record<string, number>>({});
   // في وضع التسجيل: الطالب بيختار الفئة الأول، وبعدها تظهر باقاتها لوحدها
   const [tier, setTier] = useState<string>(selected?.plan && selected.plan !== 'Free' ? selected.plan : 'Basic');
@@ -178,6 +183,16 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
                     </button>
                   ) : (
                     <>
+                  {onRequestSubscribe ? (
+                    <button
+                      type="button"
+                      onClick={() => onRequestSubscribe(plan.id, m, price ?? 0)}
+                      className={`${BTN} bg-brand-blue text-white hover:bg-brand-blue-dark`}
+                    >
+                      <Mail aria-hidden="true" className="w-4 h-4" />
+                      {isArabic ? `اطلب الاشتراك (${price} جنيه)` : `Request (${price} EGP)`}
+                    </button>
+                  ) : (
                   <a
                     href={planRequestUrl('subscribe', plan.id, who, isArabic, {
                       months: m,
@@ -191,6 +206,7 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
                     <Mail aria-hidden="true" className="w-4 h-4" />
                     {isArabic ? `اطلب الاشتراك (${price} جنيه)` : `Request (${price} EGP)`}
                   </a>
+                  )}
                   <a
                     href={planRequestUrl('trial', plan.id, who, isArabic)}
                     target="_blank"
@@ -210,9 +226,13 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
       </div>
       {!onSelect && (
       <p className="text-xs text-slate-500 leading-relaxed">
-        {isArabic
-          ? 'اختار الباقة والمدة واضغط «اطلب الاشتراك»: هتفتح لك رسالة إيميل جاهزة بالباقة والسعر. بعد التحويل بنبعتلك كود التفعيل. كود التجربة مدته ٣ أيام من لحظة تفعيله.'
-          : 'Pick a plan and a length, then tap “Request”: a ready email message opens with the plan and price. After you pay we send your activation code. A trial code lasts 3 days from activation.'}
+        {onRequestSubscribe
+          ? isArabic
+            ? 'اختار الباقة والمدة واضغط «اطلب الاشتراك»: هتفتح لك شاشة التحويل ورفع الإثبات. بعد الموافقة الكود بيوصلك على إيميلك. كود التجربة مدته ٣ أيام من لحظة تفعيله.'
+            : 'Pick a plan and a length, then tap “Request”: the transfer and proof-upload screen opens. After approval the code reaches your email. A trial code lasts 3 days from activation.'
+          : isArabic
+            ? 'اختار الباقة والمدة واضغط «اطلب الاشتراك»: هتفتح لك رسالة إيميل جاهزة بالباقة والسعر. بعد التحويل بنبعتلك كود التفعيل. كود التجربة مدته ٣ أيام من لحظة تفعيله.'
+            : 'Pick a plan and a length, then tap “Request”: a ready email message opens with the plan and price. After you pay we send your activation code. A trial code lasts 3 days from activation.'}
       </p>
       )}
     </div>
