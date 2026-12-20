@@ -611,7 +611,7 @@ service cloud.firestore {
                     && request.resource.data.screenshot is string
                     && request.resource.data.screenshot.size() <= 700000
                     && request.resource.data.screenshot.startsWith('data:image/')
-                    && ('note' !in request.resource.data.keys()
+                    && (!('note' in request.resource.data.keys())
                         || (request.resource.data.note is string && request.resource.data.note.size() <= 500))
                     && request.resource.data.status == 'pending'
                     && request.resource.data.createdAt is string
@@ -625,9 +625,9 @@ service cloud.firestore {
                     && request.resource.data.decidedBy.size() <= 120
                     && request.resource.data.decidedAt is string
                     && request.resource.data.decidedAt.size() <= 40
-                    && ('decisionNote' !in request.resource.data.keys()
+                    && (!('decisionNote' in request.resource.data.keys())
                         || (request.resource.data.decisionNote is string && request.resource.data.decisionNote.size() <= 500))
-                    && ('code' !in request.resource.data.keys()
+                    && (!('code' in request.resource.data.keys())
                         || (request.resource.data.code is string
                             && request.resource.data.code.size() >= 8
                             && request.resource.data.code.size() <= 64));
