@@ -8,6 +8,7 @@ import { getTeacherInvite, redeemTeacherInvite } from '../../lib/teacherInvites'
 import { getTeacherProfile } from '../../lib/teachersService';
 import { loadManifest } from '../../data/questions';
 import { subjectLabel, subjectOptions } from '../../lib/subjects';
+import { ACADEMIC_STAGES } from '../../data/academicStages';
 
 interface TeacherInviteAcceptProps {
   token: string;
@@ -18,20 +19,26 @@ interface TeacherInviteAcceptProps {
 const errCode = (error: unknown): string => (error as { code?: string } | null)?.code || '';
 
 /**
- * شاشة قبول دعوة المدرس.
+ * صفحة دعوة المدرس: كل حاجة في شاشة واحدة.
  *
- * خطوتين: حساب بكلمة مروره هو، وبعدين مادته. المواد بتتقرا من فهرس البنوك
- * الحقيقي، فالمدرس ما يقدرش يختار مادة مالهاش أسئلة.
+ * الاسم والإيميل وكلمة المرور، وبعدين «مدرس مادة إيه؟» (مادة واحدة) و
+ * «لأنهي مراحل؟» (أكتر من مرحلة)، وزرار واحد بيعمل الحساب وملف المدرس
+ * وتعليم الدعوة مع بعض، وبعدها على شاشته على طول.
+ *
+ * المواد بتتقرا من فهرس البنوك الحقيقي، فالمدرس ما يقدرش يختار مادة مالهاش
+ * أسئلة. والمراحل من لستة المراحل اللي التطبيق نفسه بيعرفها.
  */
 export const TeacherInviteAccept: React.FC<TeacherInviteAcceptProps> = ({ token, isArabic, onAccepted }) => {
-  const [step, setStep] = useState<'account' | 'subject'>('account');
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [confirm, setConfirm] = useState('');
-  const [subjects, setSubjects] = useState<string[]>([]);
+  const [subject, setSubject] = useState('');
+  const [subjectQuery, setSubjectQuery] = useState('');
+  const [stages, setStages] = useState<string[]>([]);
   const [options, setOptions] = useState<string[]>([]);
   const [optionsError, setOptionsError] = useState(false);
+  const [alreadySignedIn, setAlreadySignedIn] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [mismatch, setMismatch] = useState<string | null>(null);
@@ -52,10 +59,11 @@ export const TeacherInviteAccept: React.FC<TeacherInviteAcceptProps> = ({ token,
    * اللينك هو مدخل المدرس، حتى لو فيه جلسة مفتوحة على نفس المتصفح.
    * - مدرس مسجل بالفعل: على شاشته على طول.
    * - حساب تاني (طالب أو أدمن): رسالة واضحة بدل ما نعمل حساب تاني.
-   * - حساب لسه اتعمل في الخطوة الأولى: نكمّل على اختيار المادة، من غير
-   *   ما الشاشة تتقفل لما الجلسة تفتح (ده اللي كان بيقطع التسجيل في النص).
+   * - حساب جديد بنفس إيميل الدعوة: بنكمّل بنفس الفورم، والفورم بيسجّل دخول
+   *   بدل ما يعمل حساب تاني.
    */
   useEffect(() => {
+    void loadOptions();
     const user = auth.currentUser;
     if (!user) return;
     let live = true;
@@ -68,33 +76,43 @@ export const TeacherInviteAccept: React.FC<TeacherInviteAcceptProps> = ({ token,
       }
       const invite = await getTeacherInvite(token);
       if (!live) return;
-      const email = (user.email || '').toLowerCase();
-      if (invite && invite.email !== email) {
+      const signedInEmail = (user.email || '').toLowerCase();
+      if (invite && invite.email !== signedInEmail) {
         setMismatch(invite.email);
         return;
       }
-      setStep('subject');
-      void loadOptions();
+      setEmail(signedInEmail);
+      setAlreadySignedIn(true);
     })();
     return () => {
       live = false;
     };
   }, [token]);
 
-  const submitAccount = async (event: React.FormEvent) => {
+  const toggleStage = (stageId: string) => {
+    setStages(prev => (prev.includes(stageId) ? prev.filter(item => item !== stageId) : [...prev, stageId]));
+  };
+
+  const submit = async (event: React.FormEvent) => {
     event.preventDefault();
     setError(null);
     const clean = email.trim().toLowerCase();
     if (password.length < 6) return fail('كلمة المرور لازم ٦ حروف على الأقل.', 'The password needs at least 6 characters.');
-    if (password !== confirm) return fail('كلمة المرور مش زي تأكيدها.', 'The two passwords do not match.');
+    if (!alreadySignedIn && password !== confirm) return fail('كلمة المرور مش زي تأكيدها.', 'The two passwords do not match.');
+    if (!subject) return fail('اختار المادة اللي بتدرّسها.', 'Pick the subject you teach.');
+    if (stages.length === 0) return fail('اختار مرحلة واحدة على الأقل.', 'Pick at least one stage.');
 
     setBusy(true);
     try {
-      try {
-        await createUserWithEmailAndPassword(auth, clean, password);
-      } catch (error) {
-        if (errCode(error) !== 'auth/email-already-in-use') throw error;
+      if (alreadySignedIn) {
         await signInWithEmailAndPassword(auth, clean, password);
+      } else {
+        try {
+          await createUserWithEmailAndPassword(auth, clean, password);
+        } catch (error) {
+          if (errCode(error) !== 'auth/email-already-in-use') throw error;
+          await signInWithEmailAndPassword(auth, clean, password);
+        }
       }
 
       const invite = await getTeacherInvite(token);
@@ -106,8 +124,17 @@ export const TeacherInviteAccept: React.FC<TeacherInviteAcceptProps> = ({ token,
         await signOut(auth);
         return fail('الدعوة انتهت. اطلب دعوة جديدة.', 'This invite has expired. Ask for a new one.');
       }
-      setStep('subject');
-      void loadOptions();
+
+      const result = await redeemTeacherInvite(token, [subject], stages, name);
+      if (!result.ok) {
+        return fail(
+          result.error === 'no-subjects'
+            ? 'اختار المادة والمراحل تاني.'
+            : 'ماقدرناش نفعّل الدعوة. جرّب تاني أو اطلب دعوة جديدة.',
+          'The invite could not be activated. Try again or ask for a new invite.'
+        );
+      }
+      onAccepted();
     } catch (error) {
       const code = errCode(error);
       if (code === 'auth/invalid-credential' || code === 'auth/wrong-password') {
@@ -122,26 +149,6 @@ export const TeacherInviteAccept: React.FC<TeacherInviteAcceptProps> = ({ token,
     } finally {
       setBusy(false);
     }
-  };
-
-  const toggleSubject = (subject: string) => {
-    setSubjects(prev => (prev.includes(subject) ? prev.filter(item => item !== subject) : [...prev, subject]));
-  };
-
-  const submitSubjects = async (event: React.FormEvent) => {
-    event.preventDefault();
-    setError(null);
-    if (subjects.length === 0) return fail('اختار مادة واحدة على الأقل.', 'Pick at least one subject.');
-    setBusy(true);
-    const result = await redeemTeacherInvite(token, subjects, name);
-    setBusy(false);
-    if (!result.ok) {
-      return fail(
-        result.error === 'no-subjects' ? 'اختار مادة واحدة على الأقل.' : 'ماقدرناش نفعّل الدعوة. جرّب تاني أو اطلب دعوة جديدة.',
-        'The invite could not be activated. Try again or ask for a new invite.'
-      );
-    }
-    onAccepted();
   };
 
   if (mismatch) {
@@ -171,6 +178,11 @@ export const TeacherInviteAccept: React.FC<TeacherInviteAcceptProps> = ({ token,
     );
   }
 
+  const chipClass = (active: boolean) =>
+    `min-h-[44px] rounded-xl border px-3 text-xs font-bold transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue/40 ${
+      active ? 'border-brand-blue bg-brand-blue text-white' : 'border-line bg-surface-raised text-ink hover:bg-slate-100'
+    }`;
+
   return (
     <div className="min-h-screen bg-surface text-ink flex flex-col items-center justify-center p-4 font-sans" dir={isArabic ? 'rtl' : 'ltr'}>
       <div className="w-full max-w-md rounded-2xl border border-line bg-surface-raised p-5 sm:p-7 shadow-sm">
@@ -178,58 +190,58 @@ export const TeacherInviteAccept: React.FC<TeacherInviteAcceptProps> = ({ token,
           <Logo variant="login" size={56} isArabic={isArabic} showText={false} />
           <h1 className="text-lg font-black text-ink mt-2">{isArabic ? 'دعوة مدرس' : 'Teacher invite'}</h1>
           <p className="text-xs text-slate-600 mt-1 leading-relaxed">
-            {step === 'account'
-              ? isArabic
-                ? 'اكتب الإيميل اللي وصلتك عليه الدعوة، واختار كلمة مرور. بعدها بتحدد المادة اللي بتدرّسها.'
-                : 'Enter the address the invite went to and choose a password. Then pick the subject you teach.'
-              : isArabic
-                ? 'اختار المادة اللي بتدرّسها. الشاشة اللي بعدها بتفتح أسئلة كل المراحل في المادة دي.'
-                : 'Pick the subject you teach. The next screen opens every stage for that subject.'}
+            {isArabic
+              ? 'اكتب بياناتك، وحدد المادة والمراحل اللي بتدرّسها. أول ما تخلص، بتدخل على شاشتك على طول.'
+              : 'Fill in your details and pick the subject and stages you teach. You go straight to your screen when you are done.'}
           </p>
         </div>
 
-        {step === 'account' ? (
-          <form onSubmit={submitAccount} className="space-y-3">
-            <div>
-              <label htmlFor="teacher-name" className="block text-[11px] font-bold text-slate-700 mb-1">
-                {isArabic ? 'الاسم' : 'Name'}
-              </label>
-              <input
-                id="teacher-name"
-                value={name}
-                onChange={event => setName(event.target.value)}
-                className="w-full min-h-[44px] rounded-xl border border-line bg-slate-50 px-3 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
-                placeholder={isArabic ? 'اسمك زي ما يظهر للطلبة' : 'Your name as students see it'}
-              />
-            </div>
-            <div>
-              <label htmlFor="teacher-email" className="block text-[11px] font-bold text-slate-700 mb-1">
-                {isArabic ? 'الإيميل' : 'Email'}
-              </label>
-              <input
-                id="teacher-email"
-                type="email"
-                dir="ltr"
-                required
-                value={email}
-                onChange={event => setEmail(event.target.value)}
-                className="w-full min-h-[44px] rounded-xl border border-line bg-slate-50 px-3 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
-                placeholder="name@example.com"
-              />
-            </div>
-            <div>
-              <label htmlFor="teacher-password" className="block text-[11px] font-bold text-slate-700 mb-1">
-                {isArabic ? 'كلمة المرور' : 'Password'}
-              </label>
-              <input
-                id="teacher-password"
-                type="password"
-                required
-                value={password}
-                onChange={event => setPassword(event.target.value)}
-                className="w-full min-h-[44px] rounded-xl border border-line bg-slate-50 px-3 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
-              />
-            </div>
+        <form onSubmit={submit} className="space-y-3">
+          <div>
+            <label htmlFor="teacher-name" className="block text-[11px] font-bold text-slate-700 mb-1">
+              {isArabic ? 'الاسم' : 'Name'}
+            </label>
+            <input
+              id="teacher-name"
+              value={name}
+              onChange={event => setName(event.target.value)}
+              className="w-full min-h-[44px] rounded-xl border border-line bg-slate-50 px-3 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
+              placeholder={isArabic ? 'اسمك زي ما يظهر للطلبة' : 'Your name as students see it'}
+            />
+          </div>
+
+          <div>
+            <label htmlFor="teacher-email" className="block text-[11px] font-bold text-slate-700 mb-1">
+              {isArabic ? 'الإيميل' : 'Email'}
+            </label>
+            <input
+              id="teacher-email"
+              type="email"
+              dir="ltr"
+              required
+              readOnly={alreadySignedIn}
+              value={email}
+              onChange={event => setEmail(event.target.value)}
+              className="w-full min-h-[44px] rounded-xl border border-line bg-slate-50 px-3 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
+              placeholder="name@example.com"
+            />
+          </div>
+
+          <div>
+            <label htmlFor="teacher-password" className="block text-[11px] font-bold text-slate-700 mb-1">
+              {isArabic ? 'كلمة المرور' : 'Password'}
+            </label>
+            <input
+              id="teacher-password"
+              type="password"
+              required
+              value={password}
+              onChange={event => setPassword(event.target.value)}
+              className="w-full min-h-[44px] rounded-xl border border-line bg-slate-50 px-3 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
+            />
+          </div>
+
+          {!alreadySignedIn && (
             <div>
               <label htmlFor="teacher-password-2" className="block text-[11px] font-bold text-slate-700 mb-1">
                 {isArabic ? 'تأكيد كلمة المرور' : 'Confirm password'}
@@ -243,44 +255,79 @@ export const TeacherInviteAccept: React.FC<TeacherInviteAcceptProps> = ({ token,
                 className="w-full min-h-[44px] rounded-xl border border-line bg-slate-50 px-3 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
               />
             </div>
-            <Button type="submit" disabled={busy} className="w-full">
-              <GraduationCap aria-hidden="true" className="w-4 h-4" />
-              {busy ? (isArabic ? 'جاري التحقق...' : 'Checking...') : isArabic ? 'كمّل' : 'Continue'}
-            </Button>
-          </form>
-        ) : (
-          <form onSubmit={submitSubjects} className="space-y-3">
+          )}
+
+          <div>
+            <span className="block text-[11px] font-bold text-slate-700 mb-1">
+              {isArabic ? 'مدرس مادة إيه؟' : 'Which subject do you teach?'}
+            </span>
             {optionsError && (
-              <p className="text-xs text-rose-700" role="alert">
-                {isArabic ? 'ماقدرناش نحمّل قايمة المواد. جرّب تحديث الصفحة.' : 'The subject list did not load. Reload the page.'}
+              <p className="text-xs text-rose-700 mb-1" role="alert">
+                {isArabic ? 'قايمة المواد ماجاتش. حدّث الصفحة.' : 'The subject list did not load. Reload the page.'}
               </p>
             )}
-            <div className="flex flex-wrap gap-2">
-              {options.map(subject => {
-                const active = subjects.includes(subject);
-                return (
-                  <button
-                    key={subject}
-                    type="button"
-                    onClick={() => toggleSubject(subject)}
-                    aria-pressed={active}
-                    className={`min-h-[44px] rounded-xl border px-3 text-xs font-bold transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue/40 ${
-                      active ? 'border-brand-blue bg-brand-blue text-white' : 'border-line bg-surface-raised text-ink hover:bg-slate-100'
-                    }`}
-                  >
-                    {subjectLabel(subject, isArabic)}
-                  </button>
-                );
-              })}
-            </div>
-            {options.length === 0 && !optionsError && (
+            {options.length === 0 && !optionsError ? (
               <p className="text-xs text-slate-500">{isArabic ? 'جاري تحميل المواد...' : 'Loading subjects...'}</p>
+            ) : (
+              <>
+              {options.length > 12 && (
+                <input
+                  value={subjectQuery}
+                  onChange={event => setSubjectQuery(event.target.value)}
+                  placeholder={isArabic ? 'دوّر على المادة' : 'Search subjects'}
+                  aria-label={isArabic ? 'بحث في المواد' : 'Search subjects'}
+                  className="w-full min-h-[44px] rounded-xl border border-line bg-slate-50 px-3 text-sm text-ink mb-2 focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
+                />
+              )}
+              <div className="flex flex-wrap gap-2 max-h-52 overflow-y-auto">
+                {options
+                  .filter(option =>
+                    subjectQuery.trim()
+                      ? subjectLabel(option, isArabic).includes(subjectQuery.trim())
+                      : true
+                  )
+                  .map(option => (
+                  <button
+                    key={option}
+                    type="button"
+                    aria-pressed={subject === option}
+                    onClick={() => setSubject(option)}
+                    className={chipClass(subject === option)}
+                  >
+                    {subjectLabel(option, isArabic)}
+                  </button>
+                ))}
+              </div>
+              </>
             )}
-            <Button type="submit" disabled={busy || subjects.length === 0} className="w-full">
-              {busy ? (isArabic ? 'جاري التفعيل...' : 'Activating...') : isArabic ? 'ابدأ المراجعة' : 'Start reviewing'}
-            </Button>
-          </form>
-        )}
+          </div>
+
+          <div>
+            <span className="block text-[11px] font-bold text-slate-700 mb-1">
+              {isArabic ? 'لأنهي مراحل؟ (تقدر تختار أكتر من مرحلة)' : 'Which stages? (pick as many as you need)'}
+            </span>
+            <div className="flex flex-wrap gap-2">
+              {ACADEMIC_STAGES.map(stage => (
+                <button
+                  key={stage.id}
+                  type="button"
+                  aria-pressed={stages.includes(stage.id)}
+                  onClick={() => toggleStage(stage.id)}
+                  className={chipClass(stages.includes(stage.id))}
+                >
+                  {isArabic ? stage.labelAr : stage.labelEn}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <Button type="submit" disabled={busy} className="w-full">
+            <GraduationCap aria-hidden="true" className="w-4 h-4" />
+            {busy
+              ? isArabic ? 'جاري التفعيل...' : 'Activating...'
+              : isArabic ? 'ابدأ المراجعة' : 'Start reviewing'}
+          </Button>
+        </form>
 
         {error && (
           <p className="mt-3 text-xs font-semibold text-rose-700" role="alert">

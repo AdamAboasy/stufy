@@ -101,6 +101,8 @@ export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({
   }, [openBank]);
 
   const mySubjects = adminMode ? [] : profile?.subjects ?? [];
+  // المدرس القديم اللي ملهوش مراحل متسجلة بيفضل شايف كل المراحل
+  const myStages = adminMode ? [] : profile?.stages ?? [];
 
   const banks = useMemo(() => {
     if (!manifest) return [] as BankMeta[];
@@ -108,6 +110,7 @@ export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({
     return manifest.banks.filter(bank => {
       const parts = bookParts(bank.bookKey);
       if (!adminMode && !mySubjects.includes(parts.subject)) return false;
+      if (!adminMode && myStages.length > 0 && !myStages.includes(parts.stage)) return false;
       if (stage !== 'all' && parts.stage !== stage) return false;
       if (system !== 'all' && parts.system !== system) return false;
       if (!term) return true;
@@ -121,7 +124,7 @@ export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({
       if (stageA !== stageB) return stageA - stageB;
       return subjectLabel(partsA.subject, isArabic).localeCompare(subjectLabel(partsB.subject, isArabic), 'ar');
     });
-  }, [manifest, mySubjects, adminMode, stage, system, search, isArabic]);
+  }, [manifest, mySubjects, myStages, adminMode, stage, system, search, isArabic]);
 
   const reviewedByLesson = useMemo(() => {
     const map = new Map<string, number>();
@@ -148,6 +151,16 @@ export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({
             <span>
               {' · '}
               {mySubjects.map(subject => subjectLabel(subject, isArabic)).join(' · ')}
+            </span>
+          )}
+          {myStages.length > 0 && (
+            <span>
+              {' · '}
+              {myStages
+                .map(stageId => ACADEMIC_STAGES.find(item => item.id === stageId))
+                .filter(Boolean)
+                .map(item => (isArabic ? item?.labelAr : item?.labelEn))
+                .join(' · ')}
             </span>
           )}
         </p>
@@ -287,7 +300,10 @@ export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({
                   className="w-full min-h-[44px] rounded-xl border border-line bg-surface-raised px-3 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
                 >
                   <option value="all">{isArabic ? 'كل المراحل' : 'All stages'}</option>
-                  {ACADEMIC_STAGES.map(item => (
+                  {(myStages.length > 0
+                    ? ACADEMIC_STAGES.filter(item => myStages.includes(item.id))
+                    : ACADEMIC_STAGES
+                  ).map(item => (
                     <option key={item.id} value={item.id}>
                       {isArabic ? item.labelAr : item.labelEn}
                     </option>

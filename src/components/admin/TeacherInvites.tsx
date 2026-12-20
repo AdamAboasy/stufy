@@ -8,7 +8,8 @@ import {
   revokeTeacherInvite,
   type TeacherInvite
 } from '../../lib/teacherInvites';
-import { listTeachers, setTeacherStatus, setTeacherSubjects, type TeacherProfile } from '../../lib/teachersService';
+import { listTeachers, setTeacherScope, setTeacherStatus, type TeacherProfile } from '../../lib/teachersService';
+import { ACADEMIC_STAGES } from '../../data/academicStages';
 import { loadManifest } from '../../data/questions';
 import { subjectLabel, subjectOptions } from '../../lib/subjects';
 
@@ -30,7 +31,7 @@ export const TeacherInvites: React.FC<TeacherInvitesProps> = ({ isArabic, adminU
   const [invites, setInvites] = useState<TeacherInvite[]>([]);
   const [teachers, setTeachers] = useState<TeacherProfile[]>([]);
   const [options, setOptions] = useState<string[]>([]);
-  const [editing, setEditing] = useState<{ uid: string; subjects: string[] } | null>(null);
+  const [editing, setEditing] = useState<{ uid: string; subjects: string[]; stages: string[] } | null>(null);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState<{ kind: 'ok' | 'error'; text: string } | null>(null);
   const [lastLink, setLastLink] = useState<string | null>(null);
@@ -110,7 +111,11 @@ export const TeacherInvites: React.FC<TeacherInvitesProps> = ({ isArabic, adminU
       setMessage({ kind: 'error', text: isArabic ? 'اختار مادة واحدة على الأقل.' : 'Pick at least one subject.' });
       return;
     }
-    const saved = await setTeacherSubjects(editing.uid, editing.subjects);
+    if (editing.stages.length === 0) {
+      setMessage({ kind: 'error', text: isArabic ? 'اختار مرحلة واحدة على الأقل.' : 'Pick at least one stage.' });
+      return;
+    }
+    const saved = await setTeacherScope(editing.uid, editing.subjects, editing.stages);
     if (saved) {
       setEditing(null);
       setMessage({ kind: 'ok', text: isArabic ? 'المواد اتحدّثت.' : 'Subjects updated.' });
@@ -199,7 +204,9 @@ export const TeacherInvites: React.FC<TeacherInvitesProps> = ({ isArabic, adminU
                   <Button
                     variant="secondary"
                     size="sm"
-                    onClick={() => setEditing({ uid: teacher.uid, subjects: teacher.subjects })}
+                    onClick={() =>
+                      setEditing({ uid: teacher.uid, subjects: teacher.subjects, stages: teacher.stages ?? [] })
+                    }
                   >
                     <Pencil aria-hidden="true" className="w-3 h-3" />
                     {isArabic ? 'المواد' : 'Subjects'}
@@ -218,6 +225,15 @@ export const TeacherInvites: React.FC<TeacherInvitesProps> = ({ isArabic, adminU
                 </div>
                 <p className="text-[11px] text-slate-600">
                   {teacher.subjects.map(subject => subjectLabel(subject, isArabic)).join(' · ')}
+                </p>
+                <p className="text-[11px] text-slate-500">
+                  {(teacher.stages ?? []).length > 0
+                    ? (teacher.stages ?? [])
+                        .map(stageId => ACADEMIC_STAGES.find(item => item.id === stageId))
+                        .filter(Boolean)
+                        .map(item => (isArabic ? item?.labelAr : item?.labelEn))
+                        .join(' · ')
+                    : isArabic ? 'كل المراحل' : 'All stages'}
                 </p>
 
                 {editing?.uid === teacher.uid && (
@@ -249,9 +265,36 @@ export const TeacherInvites: React.FC<TeacherInvitesProps> = ({ isArabic, adminU
                         );
                       })}
                     </div>
+                    <div className="flex flex-wrap gap-1.5">
+                      {ACADEMIC_STAGES.map(stage => {
+                        const active = editing.stages.includes(stage.id);
+                        return (
+                          <button
+                            key={stage.id}
+                            type="button"
+                            aria-pressed={active}
+                            onClick={() =>
+                              setEditing({
+                                ...editing,
+                                stages: active
+                                  ? editing.stages.filter(item => item !== stage.id)
+                                  : [...editing.stages, stage.id]
+                              })
+                            }
+                            className={`min-h-[44px] rounded-xl border px-3 text-[11px] font-bold transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue/40 ${
+                              active
+                                ? 'border-brand-blue bg-brand-blue text-white'
+                                : 'border-line bg-surface-raised text-ink hover:bg-slate-100'
+                            }`}
+                          >
+                            {isArabic ? stage.labelAr : stage.labelEn}
+                          </button>
+                        );
+                      })}
+                    </div>
                     <div className="flex gap-2">
                       <Button size="sm" onClick={() => void saveSubjects()}>
-                        {isArabic ? 'حفظ المواد' : 'Save subjects'}
+                        {isArabic ? 'حفظ المواد والمراحل' : 'Save subject and stages'}
                       </Button>
                       <Button size="sm" variant="ghost" onClick={() => setEditing(null)}>
                         {isArabic ? 'إلغاء' : 'Cancel'}
