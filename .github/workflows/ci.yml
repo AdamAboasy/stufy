@@ -44,13 +44,4 @@ jobs:
         working-directory: rules-tests
         run: npm install --no-audit --no-fund --legacy-peer-deps
       - name: Run rules tests against the emulator
-        run: |
-          set +e
-          npx --yes firebase-tools@13 emulators:exec --only firestore --project demo-study "node --test rules-tests/*.test.mjs" 2>&1 | tee rules-out.txt
-          code=${PIPESTATUS[0]}
-          if [ "$code" -ne 0 ]; then
-            grep -E "not ok|✖|error:|AssertionError|Missing expected" rules-out.txt | head -60 | while IFS= read -r line; do
-              echo "::error::${line}"
-            done
-          fi
-          exit "$code"
+        run: npx --yes firebase-tools@13 emulators:exec --only firestore --project demo-study "node --test rules-tests/*.test.mjs"
