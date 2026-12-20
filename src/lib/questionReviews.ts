@@ -21,7 +21,7 @@ import {
   where
 } from 'firebase/firestore';
 import { db } from './firebase';
-import { type QuestionChange, type QuestionPatch, type QuestionReview, type ReviewStatus } from './reviewMerge';
+import { type ActorRole, type QuestionChange, type QuestionPatch, type QuestionReview, type ReviewStatus } from './reviewMerge';
 import { subjectOfBook } from './subjects';
 import type { GeneratedQuestion } from './questions';
 
@@ -69,6 +69,8 @@ export interface CommitInput {
   customQuestion?: GeneratedQuestion;
   teacherUid: string;
   teacherName: string;
+  /** دور اللي بيكتب: مدرس ولا إدارة. بيتسجل في صف السجل */
+  actorRole?: ActorRole;
   /** النسخة اللي المدرس شافها على الشاشة */
   expectedVersion: number;
 }
@@ -126,6 +128,7 @@ export const commitReview = async (input: CommitInput): Promise<CommitResult> =>
         after: nextPatch,
         teacherUid: input.teacherUid,
         teacherName: input.teacherName,
+        actorRole: input.actorRole ?? 'TEACHER',
         at: now
       });
       return currentVersion + 1;
@@ -144,7 +147,8 @@ export const commitReview = async (input: CommitInput): Promise<CommitResult> =>
 export const revertChange = async (
   change: QuestionChange,
   adminUid: string,
-  adminName: string
+  adminName: string,
+  adminRole: ActorRole = 'SUPER_ADMIN'
 ): Promise<CommitResult> => {
   const reviewRef = doc(db, REVIEWS_COLLECTION, change.subject, 'books', change.bookKey, 'items', change.questionId);
   const changeRef = doc(collection(db, CHANGES_COLLECTION));
@@ -178,6 +182,7 @@ export const revertChange = async (
         after: restored,
         teacherUid: adminUid,
         teacherName: adminName,
+        actorRole: adminRole,
         at: now
       });
     });

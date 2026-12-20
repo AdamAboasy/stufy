@@ -369,6 +369,7 @@ export type PresenceScreen =
   | 'questions'
   | 'teachers'
   | 'changes'
+  | 'question_edit'
   | 'exam'
   | 'settings'
   | 'devices';
@@ -489,6 +490,7 @@ export type ViewTab =
   | 'questions'
   | 'teachers'
   | 'changes'
+  | 'question_edit'
   | 'activation_page'
   | 'student_dashboard'
   | 'parent_dashboard'

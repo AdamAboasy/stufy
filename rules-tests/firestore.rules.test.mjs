@@ -600,10 +600,92 @@ test('change log rows are admin-only to read, teacher writes own subject only', 
     after: { answer: '16' },
     teacherUid: 't1',
     teacherName: 'Teacher One',
+    actorRole: 'TEACHER',
     at: '2026-12-20T00:00:00.000Z'
   };
   await assertSucceeds(setDoc(doc(as('t1'), 'questionChanges/c1'), change));
   await assertFails(setDoc(doc(as('t1'), 'questionChanges/c2'), { ...change, subject: 'math' }));
+  await assertFails(setDoc(doc(as('adm'), 'questionChanges/c3'), { ...change, teacherUid: 'adm', teacherName: 'Admin', actorRole: 'STUDENT_ADMIN' }));
   await assertFails(getDoc(doc(as('stu1'), 'questionChanges/c1')));
   await assertSucceeds(getDoc(doc(as('root'), 'questionChanges/c1')));
+});
+
+/* ------------------------------------------------------------------ */
+/*  Super admin edits questions through the same path as a teacher      */
+/* ------------------------------------------------------------------ */
+
+test('super admin writes a review in any subject, with the same shape', async () => {
+  const path = 'questionReviews/math/books/g|sec-3|math|ar/items/q7';
+  await assertSucceeds(setDoc(doc(as('root'), path), reviewDoc({
+    questionId: 'q7',
+    bookKey: 'g|sec-3|math|ar',
+    subject: 'math',
+    lessonId: 'g|sec-3|math|ar|1',
+    teacherUid: 'root',
+    teacherName: 'Root Admin'
+  })));
+  // والنسخة اللي بعدها لازم تكون +1، زي المدرس بالظبط
+  await assertFails(updateDoc(doc(as('root'), path), { version: 1, status: 'edited' }));
+  await assertSucceeds(updateDoc(doc(as('root'), path), { version: 2, status: 'edited' }));
+});
+
+test('super admin cannot skip the review shape (no teacherUid spoofing)', async () => {
+  const path = 'questionReviews/ict/books/g|sec-3|ict|ar/items/q8';
+  await assertFails(setDoc(doc(as('root'), path), reviewDoc({
+    questionId: 'q8',
+    teacherUid: 't1'
+  })));
+});
+
+test('the plain admin (STUDENT_ADMIN) cannot edit questions yet', async () => {
+  const path = 'questionReviews/ict/books/g|sec-3|ict|ar/items/q9';
+  await assertFails(setDoc(doc(as('adm'), path), reviewDoc({
+    questionId: 'q9',
+    teacherUid: 'adm',
+    teacherName: 'Admin'
+  })));
+  await assertFails(setDoc(doc(as('adm'), 'questionChanges/c9'), {
+    questionId: 'q9',
+    bookKey: 'g|sec-3|ict|ar',
+    subject: 'ict',
+    lessonId: 'g|sec-3|ict|ar|2',
+    action: 'approved',
+    before: null,
+    after: null,
+    teacherUid: 'adm',
+    teacherName: 'Admin',
+    actorRole: 'STUDENT_ADMIN',
+    at: '2026-12-20T00:00:00.000Z'
+  }));
+});
+
+test('super admin logs an edit in the same change feed as teachers', async () => {
+  await assertSucceeds(setDoc(doc(as('root'), 'questionChanges/c10'), {
+    questionId: 'q7',
+    bookKey: 'g|sec-3|math|ar',
+    subject: 'math',
+    lessonId: 'g|sec-3|math|ar|1',
+    action: 'edited',
+    before: { answer: '10' },
+    after: { answer: '16' },
+    teacherUid: 'root',
+    teacherName: 'Root Admin',
+    actorRole: 'SUPER_ADMIN',
+    at: '2026-12-20T00:00:00.000Z'
+  }));
+});
+
+test('a change row without a role is rejected', async () => {
+  await assertFails(setDoc(doc(as('t1'), 'questionChanges/c11'), {
+    questionId: 'q1',
+    bookKey: 'g|sec-3|ict|ar',
+    subject: 'ict',
+    lessonId: 'g|sec-3|ict|ar|2',
+    action: 'approved',
+    before: null,
+    after: null,
+    teacherUid: 't1',
+    teacherName: 'Teacher One',
+    at: '2026-12-20T00:00:00.000Z'
+  }));
 });
