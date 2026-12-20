@@ -20,6 +20,9 @@ test('expired paid plan or trial falls back to Free; Free never expires', () => 
   assert.equal(effectivePlan(expired, now), 'Free');
   assert.equal(subjectLimit(expired, now), 2);
   assert.equal(isExpired({ subscriptionPlan: 'Free', subscriptionExpiryDate: iso(-100) }, now), false);
+  // مستند مدفوع من غير تاريخ انتهاء = منتهي (مش مدى الحياة)
+  assert.equal(isExpired({ subscriptionPlan: 'Pro' }, now), true);
+  assert.equal(isExpired({ subscriptionPlan: 'Elite', subscriptionExpiryDate: '' }, now), true);
   assert.equal(subjectLimit({ subscriptionPlan: 'Free' }, now), 2);
   assert.equal(subjectLimit({}, now), 2);
   assert.equal(subjectLimit({ subscriptionPlan: 'nonsense' }, now), 2);
