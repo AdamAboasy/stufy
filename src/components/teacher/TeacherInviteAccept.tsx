@@ -1,10 +1,11 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut } from 'firebase/auth';
 import { GraduationCap } from 'lucide-react';
 import { auth } from '../../lib/firebase';
 import { Logo } from '../brand/Logo';
 import { Button } from '../ui/button';
 import { getTeacherInvite, redeemTeacherInvite } from '../../lib/teacherInvites';
+import { getTeacherProfile } from '../../lib/teachersService';
 import { loadManifest } from '../../data/questions';
 import { subjectLabel, subjectOptions } from '../../lib/subjects';
 
@@ -33,6 +34,7 @@ export const TeacherInviteAccept: React.FC<TeacherInviteAcceptProps> = ({ token,
   const [optionsError, setOptionsError] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [mismatch, setMismatch] = useState<string | null>(null);
 
   const fail = (ar: string, en: string) => setError(isArabic ? ar : en);
 
@@ -45,6 +47,39 @@ export const TeacherInviteAccept: React.FC<TeacherInviteAcceptProps> = ({ token,
       setOptionsError(true);
     }
   };
+
+  /**
+   * اللينك هو مدخل المدرس، حتى لو فيه جلسة مفتوحة على نفس المتصفح.
+   * - مدرس مسجل بالفعل: على شاشته على طول.
+   * - حساب تاني (طالب أو أدمن): رسالة واضحة بدل ما نعمل حساب تاني.
+   * - حساب لسه اتعمل في الخطوة الأولى: نكمّل على اختيار المادة، من غير
+   *   ما الشاشة تتقفل لما الجلسة تفتح (ده اللي كان بيقطع التسجيل في النص).
+   */
+  useEffect(() => {
+    const user = auth.currentUser;
+    if (!user) return;
+    let live = true;
+    void (async () => {
+      const existing = await getTeacherProfile(user.uid);
+      if (!live) return;
+      if (existing) {
+        onAccepted();
+        return;
+      }
+      const invite = await getTeacherInvite(token);
+      if (!live) return;
+      const email = (user.email || '').toLowerCase();
+      if (invite && invite.email !== email) {
+        setMismatch(invite.email);
+        return;
+      }
+      setStep('subject');
+      void loadOptions();
+    })();
+    return () => {
+      live = false;
+    };
+  }, [token]);
 
   const submitAccount = async (event: React.FormEvent) => {
     event.preventDefault();
@@ -108,6 +143,33 @@ export const TeacherInviteAccept: React.FC<TeacherInviteAcceptProps> = ({ token,
     }
     onAccepted();
   };
+
+  if (mismatch) {
+    return (
+      <div className="min-h-screen bg-surface text-ink flex flex-col items-center justify-center p-4 font-sans" dir={isArabic ? 'rtl' : 'ltr'}>
+        <div className="w-full max-w-md rounded-2xl border border-line bg-surface-raised p-5 shadow-sm space-y-3">
+          <h1 className="text-base font-black text-ink">
+            {isArabic ? 'اللينك ده لإيميل تاني' : 'This link is for another address'}
+          </h1>
+          <p className="text-xs text-slate-600 leading-relaxed">
+            {isArabic
+              ? `الدعوة دي اتعملت للإيميل ${mismatch}، وانت داخل بحساب تاني. سجّل خروج وافتح اللينك تاني.`
+              : `This invite was created for ${mismatch}, and you are signed in with another account. Sign out and open the link again.`}
+          </p>
+          <Button
+            variant="secondary"
+            size="sm"
+            onClick={async () => {
+              await signOut(auth);
+              window.location.reload();
+            }}
+          >
+            {isArabic ? 'تسجيل الخروج' : 'Sign out'}
+          </Button>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-screen bg-surface text-ink flex flex-col items-center justify-center p-4 font-sans" dir={isArabic ? 'rtl' : 'ltr'}>
