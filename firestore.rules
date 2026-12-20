@@ -84,6 +84,19 @@ service cloud.firestore {
       return isTeacher() && subject is string && subject in teacherDoc().data.subjects;
     }
 
+    // شكل مستند المراجعة: واحد للمدرس والسوبر أدمن، عشان السجل يفضل متساوي
+    // والاتنين يكتبوا نفس الحقول. اللي بيفرق بينهم هو المادة بس.
+    function reviewShapeOk(subject, bookKey, questionId, data) {
+      return data.keys().hasOnly(['questionId', 'bookKey', 'subject', 'lessonId', 'status', 'version', 'teacherUid', 'teacherName', 'reviewedAt', 'updatedAt', 'patch', 'note', 'custom', 'question'])
+        && data.questionId == questionId
+        && data.bookKey == bookKey
+        && data.subject == subject
+        && data.teacherUid == request.auth.uid
+        && data.status in ['approved', 'edited', 'flagged', 'delete_requested']
+        && data.reviewedAt is string
+        && data.updatedAt is string;
+    }
+
     function teacherInvitePath(token) {
       return /databases/$(database)/documents/teacherInvites/$(token);
     }
@@ -533,33 +546,22 @@ service cloud.firestore {
                         && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'redeemedBy', 'redeemedAt']));
     }
 
-    // ---- Question reviews (مراجعة المدرسين) ----
+    // ---- Question reviews (مراجعة المدرسين والإدارة) ----
     // المسار: questionReviews/{المادة}/books/{bookKey}/items/{questionId}
     // المادة جزء من المسار عشان الصلاحية تتقرا من المسار مش من حقل في الطلب.
+    // مسار واحد للاتنين: المدرس بيكتب في موادّه، والسوبر أدمن في أي مادة،
+    // والشكل واحد (reviewShapeOk) عشان «اللي اتغير» تفضل قايمة واحدة.
     // القراءة لأي حساب مسجّل: كل تعديل بينشر على الطلبة على طول، والسؤال
     // المشال بيتحكم فيه question_hidden اللي ليه قواعده لوحده.
-    // المدرس بيكتب في كتب موادّه بس، وما بيمسحش حاجة، وكل كتابة لازم تكون
-    // نسخة جديدة فوق اللي موجودة (version + 1) عشان تعارض مدرسين يتلقط.
+    // المدرس ما بيمسحش حاجة، وكل كتابة لازم تكون نسخة جديدة (version + 1).
     match /questionReviews/{subject}/books/{bookKey}/items/{questionId} {
       allow read: if request.auth != null;
-      allow create: if isSuperAdmin()
-                    || (teachesSubject(subject)
-                        && request.resource.data.keys().hasOnly(['questionId', 'bookKey', 'subject', 'lessonId', 'status', 'version', 'teacherUid', 'teacherName', 'reviewedAt', 'updatedAt', 'patch', 'note', 'custom', 'question'])
-                        && request.resource.data.questionId == questionId
-                        && request.resource.data.bookKey == bookKey
-                        && request.resource.data.subject == subject
-                        && request.resource.data.teacherUid == request.auth.uid
-                        && request.resource.data.version == 1
-                        && request.resource.data.status in ['approved', 'edited', 'flagged', 'delete_requested']);
-      allow update: if isSuperAdmin()
-                    || (teachesSubject(subject)
-                        && request.resource.data.keys().hasOnly(['questionId', 'bookKey', 'subject', 'lessonId', 'status', 'version', 'teacherUid', 'teacherName', 'reviewedAt', 'updatedAt', 'patch', 'note', 'custom', 'question'])
-                        && request.resource.data.questionId == resource.data.questionId
-                        && request.resource.data.bookKey == resource.data.bookKey
-                        && request.resource.data.subject == resource.data.subject
-                        && request.resource.data.teacherUid == request.auth.uid
-                        && request.resource.data.version == resource.data.version + 1
-                        && request.resource.data.status in ['approved', 'edited', 'flagged', 'delete_requested']);
+      allow create: if (isSuperAdmin() || teachesSubject(subject))
+                    && reviewShapeOk(subject, bookKey, questionId, request.resource.data)
+                    && request.resource.data.version == 1;
+      allow update: if (isSuperAdmin() || teachesSubject(subject))
+                    && reviewShapeOk(subject, bookKey, questionId, request.resource.data)
+                    && request.resource.data.version == resource.data.version + 1;
       allow delete: if isSuperAdmin();
     }
 
@@ -568,11 +570,11 @@ service cloud.firestore {
     // «اللي اتغير» في لوحة الإدارة. مفيش تعديل ولا مسح لصف في السجل.
     match /questionChanges/{changeId} {
       allow read: if isAdmin();
-      allow create: if isSuperAdmin()
-                    || (isTeacher()
-                        && request.resource.data.teacherUid == request.auth.uid
-                        && teachesSubject(request.resource.data.subject)
-                        && request.resource.data.keys().hasOnly(['questionId', 'bookKey', 'subject', 'lessonId', 'action', 'before', 'after', 'teacherUid', 'teacherName', 'at']));
+      allow create: if (isSuperAdmin() || (isTeacher() && teachesSubject(request.resource.data.subject)))
+                    && request.resource.data.teacherUid == request.auth.uid
+                    && request.resource.data.keys().hasOnly(['questionId', 'bookKey', 'subject', 'lessonId', 'action', 'before', 'after', 'teacherUid', 'teacherName', 'actorRole', 'at'])
+                    && request.resource.data.actorRole in ['TEACHER', 'SUPER_ADMIN', 'STUDENT_ADMIN']
+                    && request.resource.data.action in ['approved', 'edited', 'flagged', 'delete_requested', 'reverted'];
       allow update, delete: if isSuperAdmin();
     }
 

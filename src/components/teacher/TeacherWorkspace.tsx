@@ -14,6 +14,14 @@ interface TeacherWorkspaceProps {
   isArabic: boolean;
   uid: string;
   onLogout: () => void;
+  /** اسم صاحب الحساب لما يفتح الشاشة كإدارة (مفيش ملف مدرس) */
+  displayName?: string;
+  /**
+   * وضع الإدارة: نفس الشاشة بالحرف، بس من غير ملف مدرس وكل المواد متاحة.
+   * المسار واحد عن قصد: نفس questionReviews ونفس questionChanges، فاللي
+   * بيعمله السوبر أدمن بيتسجل ويتنشر ويتعمله رجوع زي المدرس بالظبط.
+   */
+  adminMode?: boolean;
 }
 
 /**
@@ -22,7 +30,13 @@ interface TeacherWorkspaceProps {
  *
  * المدرس بيشوف كل المراحل في مادته: الفلتر مش محدود بمرحلة واحدة.
  */
-export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({ isArabic, uid, onLogout }) => {
+export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({
+  isArabic,
+  uid,
+  onLogout,
+  displayName,
+  adminMode = false
+}) => {
   const [profile, setProfile] = useState<TeacherProfile | null>(null);
   const [profileLoaded, setProfileLoaded] = useState(false);
   const [manifest, setManifest] = useState<Manifest | null>(null);
@@ -36,6 +50,11 @@ export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({ isArabic, ui
   const [bankReviews, setBankReviews] = useState<QuestionReview[]>([]);
 
   useEffect(() => {
+    if (adminMode) {
+      setProfile(null);
+      setProfileLoaded(true);
+      return;
+    }
     let live = true;
     getTeacherProfile(uid).then(found => {
       if (live) {
@@ -46,7 +65,7 @@ export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({ isArabic, ui
     return () => {
       live = false;
     };
-  }, [uid]);
+  }, [uid, adminMode]);
 
   useEffect(() => {
     let live = true;
@@ -81,21 +100,28 @@ export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({ isArabic, ui
     };
   }, [openBank]);
 
-  const mySubjects = profile?.subjects ?? [];
+  const mySubjects = adminMode ? [] : profile?.subjects ?? [];
 
   const banks = useMemo(() => {
     if (!manifest) return [] as BankMeta[];
     const term = search.trim();
     return manifest.banks.filter(bank => {
       const parts = bookParts(bank.bookKey);
-      if (!mySubjects.includes(parts.subject)) return false;
+      if (!adminMode && !mySubjects.includes(parts.subject)) return false;
       if (stage !== 'all' && parts.stage !== stage) return false;
       if (system !== 'all' && parts.system !== system) return false;
       if (!term) return true;
       const haystack = `${subjectLabel(parts.subject, isArabic)} ${parts.subject} ${bank.bookKey}`.toLowerCase();
       return haystack.includes(term.toLowerCase());
+    }).sort((a, b) => {
+      const partsA = bookParts(a.bookKey);
+      const partsB = bookParts(b.bookKey);
+      const stageA = ACADEMIC_STAGES.findIndex(item => item.id === partsA.stage);
+      const stageB = ACADEMIC_STAGES.findIndex(item => item.id === partsB.stage);
+      if (stageA !== stageB) return stageA - stageB;
+      return subjectLabel(partsA.subject, isArabic).localeCompare(subjectLabel(partsB.subject, isArabic), 'ar');
     });
-  }, [manifest, mySubjects, stage, system, search, isArabic]);
+  }, [manifest, mySubjects, adminMode, stage, system, search, isArabic]);
 
   const reviewedByLesson = useMemo(() => {
     const map = new Map<string, number>();
@@ -111,11 +137,13 @@ export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({ isArabic, ui
         <div className="flex items-center gap-2">
           <GraduationCap aria-hidden="true" className="w-5 h-5 text-brand-blue-dark" />
           <h1 className="text-base font-black text-ink">
-            {isArabic ? 'مراجعة الأسئلة' : 'Question review'}
+            {adminMode
+              ? isArabic ? 'تعديل الأسئلة (إدارة)' : 'Question editing (admin)'
+              : isArabic ? 'مراجعة الأسئلة' : 'Question review'}
           </h1>
         </div>
         <p className="text-[11px] text-slate-500 mt-0.5 truncate">
-          {profile?.name || profile?.email || ''}
+          {adminMode ? displayName || (isArabic ? 'الإدارة' : 'Admin') : profile?.name || profile?.email || ''}
           {mySubjects.length > 0 && (
             <span>
               {' · '}
@@ -123,11 +151,20 @@ export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({ isArabic, ui
             </span>
           )}
         </p>
+        {adminMode && (
+          <p className="text-[11px] text-slate-500 mt-0.5">
+            {isArabic
+              ? 'نفس مسار المدرس: كل تعديل بيتسجل في «اللي اتغير» باسمك، وينزل على الطلبة على طول.'
+              : 'Same path as teachers: every edit is logged under your name and goes live immediately.'}
+          </p>
+        )}
       </div>
-      <Button variant="ghost" size="sm" onClick={onLogout}>
-        <LogOut aria-hidden="true" className="w-4 h-4" />
-        {isArabic ? 'خروج' : 'Sign out'}
-      </Button>
+      {!adminMode && (
+        <Button variant="ghost" size="sm" onClick={onLogout}>
+          <LogOut aria-hidden="true" className="w-4 h-4" />
+          {isArabic ? 'خروج' : 'Sign out'}
+        </Button>
+      )}
     </div>
   );
 
@@ -140,7 +177,7 @@ export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({ isArabic, ui
     );
   }
 
-  if (!profile) {
+  if (!adminMode && !profile) {
     return (
       <div className="min-h-screen bg-surface p-4">
         <div className="max-w-2xl mx-auto rounded-2xl border border-line bg-surface-raised p-4 space-y-2">
@@ -158,7 +195,7 @@ export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({ isArabic, ui
     );
   }
 
-  if (profile.status !== 'active') {
+  if (!adminMode && profile && profile.status !== 'active') {
     return (
       <div className="min-h-screen bg-surface p-4">
         <div className="max-w-2xl mx-auto rounded-2xl border border-amber-200 bg-amber-50 p-4 space-y-2">
@@ -183,8 +220,13 @@ export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({ isArabic, ui
           {header}
           <TeacherLessonReview
             isArabic={isArabic}
-            teacherUid={profile.uid}
-            teacherName={profile.name || profile.email}
+            teacherUid={uid}
+            teacherName={
+              adminMode
+                ? displayName || (isArabic ? 'الإدارة' : 'Admin')
+                : profile?.name || profile?.email || ''
+            }
+            actorRole={adminMode ? 'SUPER_ADMIN' : 'TEACHER'}
             bookKey={openBank.bookKey}
             lesson={openLesson}
             onBack={() => setOpenLesson(null)}

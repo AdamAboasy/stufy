@@ -109,7 +109,8 @@ import {
   Cloud,
   CloudOff,
   GraduationCap,
-  History
+  History,
+  Pencil
 } from 'lucide-react';
 
 /* ============================================================
@@ -1683,6 +1684,7 @@ export const App: React.FC = () => {
     activeTab === 'questions' ||
     activeTab === 'teachers' ||
     activeTab === 'changes' ||
+    activeTab === 'question_edit' ||
     activeTab === 'delete_students';
 
   if (isProtectedAdminTab && !canSeeAdminPanel) {
@@ -1929,6 +1931,11 @@ export const App: React.FC = () => {
     ...(isSuperAdmin
       ? [
           {
+            key: 'question_edit' as ViewTab,
+            label: isArabic ? 'تعديل الأسئلة' : 'Edit questions',
+            icon: <Pencil aria-hidden="true" className="w-4 h-4" />
+          },
+          {
             key: 'teachers' as ViewTab,
             label: isArabic ? 'المدرسين' : 'Teachers',
             icon: <GraduationCap aria-hidden="true" className="w-4 h-4" />
@@ -2146,7 +2153,22 @@ export const App: React.FC = () => {
         )}
 
         {activeTab === 'changes' && (
-          <QuestionChanges isArabic={isArabic} adminUid={adminId} adminName={adminName} />
+          <QuestionChanges
+            isArabic={isArabic}
+            adminUid={adminId}
+            adminName={adminName}
+            adminRole={session?.role === 'SUPER_ADMIN' ? 'SUPER_ADMIN' : 'STUDENT_ADMIN'}
+          />
+        )}
+
+        {activeTab === 'question_edit' && isSuperAdmin && (
+          <TeacherWorkspace
+            isArabic={isArabic}
+            uid={adminId}
+            displayName={adminName}
+            adminMode
+            onLogout={() => setActiveTab('students')}
+          />
         )}
 
         {activeTab === 'measurement' && (

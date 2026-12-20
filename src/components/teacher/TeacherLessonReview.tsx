@@ -5,13 +5,15 @@ import { loadBank } from '../../data/questions';
 import { isPrintedQuestion, type GeneratedQuestion, type QuestionBank } from '../../lib/questions';
 import type { LessonView } from '../../lib/questionIndex';
 import { textDir } from '../../lib/bidi';
-import { hasPatch, patchFromQuestion, type QuestionPatch, type QuestionReview, type ReviewStatus } from '../../lib/reviewMerge';
+import { hasPatch, patchFromQuestion, type ActorRole, type QuestionPatch, type QuestionReview, type ReviewStatus } from '../../lib/reviewMerge';
 import { commitReview, subscribeBookReviews } from '../../lib/questionReviews';
 
 interface Props {
   isArabic: boolean;
   teacherUid: string;
   teacherName: string;
+  /** مدرس ولا إدارة: بيتسجل مع كل تعديل في السجل */
+  actorRole?: ActorRole;
   bookKey: string;
   lesson: LessonView;
   onBack: () => void;
@@ -36,7 +38,7 @@ const SOURCE_LABEL = {
  *
  * كل قرار بينشر على الطلبة على طول، والسجل بيتكتب في نفس العملية.
  */
-export const TeacherLessonReview: React.FC<Props> = ({ isArabic, teacherUid, teacherName, bookKey, lesson, onBack }) => {
+export const TeacherLessonReview: React.FC<Props> = ({ isArabic, teacherUid, teacherName, actorRole = 'TEACHER', bookKey, lesson, onBack }) => {
   const [bank, setBank] = useState<QuestionBank | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
   const [reviews, setReviews] = useState<QuestionReview[]>([]);
@@ -97,6 +99,7 @@ export const TeacherLessonReview: React.FC<Props> = ({ isArabic, teacherUid, tea
       customQuestion: custom,
       teacherUid,
       teacherName,
+      actorRole,
       expectedVersion: current?.version ?? 0
     });
     setBusyId(null);

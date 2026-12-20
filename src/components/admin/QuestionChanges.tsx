@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { RotateCcw } from 'lucide-react';
 import { Button } from '../ui/button';
 import { fetchChangesSince, revertChange } from '../../lib/questionReviews';
-import type { QuestionChange } from '../../lib/reviewMerge';
+import type { ActorRole, QuestionChange } from '../../lib/reviewMerge';
 import { bookParts, subjectLabel, systemLabel } from '../../lib/subjects';
 import { ACADEMIC_STAGES } from '../../data/academicStages';
 
@@ -10,6 +10,8 @@ interface QuestionChangesProps {
   isArabic: boolean;
   adminUid: string;
   adminName: string;
+  /** دور اللي فاتح الشاشة: الرجوع للسوبر أدمن بس، زي القواعد */
+  adminRole?: ActorRole;
 }
 
 type ChangeFilter = 'all' | 'delete_requested' | 'edited';
@@ -35,7 +37,12 @@ const ACTION_LABEL: Record<QuestionChange['action'], { ar: string; en: string; c
  * الحذف مش بيتنفذ من هنا: طلبات الحذف بتظهر في الفلتر، والتنفيذ من شاشة
  * «الأسئلة» الموجودة، عشان الحذف قرار الإدارة مش قرار المدرس.
  */
-export const QuestionChanges: React.FC<QuestionChangesProps> = ({ isArabic, adminUid, adminName }) => {
+export const QuestionChanges: React.FC<QuestionChangesProps> = ({
+  isArabic,
+  adminUid,
+  adminName,
+  adminRole = 'SUPER_ADMIN'
+}) => {
   const [changes, setChanges] = useState<QuestionChange[]>([]);
   const [loading, setLoading] = useState(true);
   const [failed, setFailed] = useState(false);
@@ -74,7 +81,7 @@ export const QuestionChanges: React.FC<QuestionChangesProps> = ({ isArabic, admi
   const revert = async (change: QuestionChange) => {
     setBusyId(change.id);
     setMessage(null);
-    const result = await revertChange(change, adminUid, adminName);
+    const result = await revertChange(change, adminUid, adminName, adminRole);
     setBusyId(null);
     if (result.ok) {
       setMessage({ kind: 'ok', text: isArabic ? 'رجعت الحالة اللي قبل التعديل.' : 'The previous state is restored.' });
@@ -166,6 +173,15 @@ export const QuestionChanges: React.FC<QuestionChangesProps> = ({ isArabic, admi
                     {isArabic ? action.ar : action.en}
                   </span>
                   <span className="text-[11px] font-bold text-ink">{change.teacherName}</span>
+                  {change.actorRole && (
+                    <span className="inline-flex items-center rounded-full border border-slate-200 bg-slate-50 px-2 py-0.5 text-[10px] font-bold text-slate-600">
+                      {change.actorRole === 'TEACHER'
+                        ? isArabic ? 'مدرس' : 'Teacher'
+                        : change.actorRole === 'SUPER_ADMIN'
+                          ? isArabic ? 'سوبر أدمن' : 'Super admin'
+                          : isArabic ? 'أدمن' : 'Admin'}
+                    </span>
+                  )}
                   <span className="text-[10px] text-slate-500">
                     {new Date(change.at).toLocaleTimeString(isArabic ? 'ar-EG' : 'en-GB', {
                       hour: '2-digit',
@@ -173,7 +189,7 @@ export const QuestionChanges: React.FC<QuestionChangesProps> = ({ isArabic, admi
                     })}
                   </span>
                   <span className="flex-1" />
-                  {change.action !== 'reverted' && (
+                  {change.action !== 'reverted' && adminRole === 'SUPER_ADMIN' && (
                     <Button
                       variant="secondary"
                       size="sm"

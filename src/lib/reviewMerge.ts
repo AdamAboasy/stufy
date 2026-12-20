@@ -41,6 +41,9 @@ export interface QuestionReview {
   updatedAt: string;
 }
 
+/** مين اللي عمل التعديل: مدرس، سوبر أدمن، أو أدمن عادي. */
+export type ActorRole = 'TEACHER' | 'SUPER_ADMIN' | 'STUDENT_ADMIN';
+
 /** صف في سجل التغييرات: قبل وبعد ومين وامتى. ده اللي بيدعم الرجوع. */
 export interface QuestionChange {
   id: string;
@@ -53,6 +56,8 @@ export interface QuestionChange {
   after: QuestionPatch | null;
   teacherUid: string;
   teacherName: string;
+  /** دور اللي عمل التعديل، عشان «اللي اتغير» تفرّق المدرس عن الإدارة */
+  actorRole?: ActorRole;
   at: string;
 }
 
