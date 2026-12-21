@@ -11,6 +11,7 @@ import { dirProps } from '../../lib/bidi';
 import { cappedNotice } from '../../lib/tierGates';
 import type { SubscriptionPlan } from '../../types';
 import { LimitNotice } from './LimitNotice';
+import { useDialogFocus } from '../../lib/useDialogFocus';
 
 /** امتحان = محاولة بتتحسب على الباقة. مراجعة = الأسئلة بتتعرض وتنكشف إجاباتها من غير تصحيح */
 export type QuizMode = 'exam' | 'review';
@@ -22,10 +23,25 @@ interface Props {
   lessonTitle: string;
   onClose: () => void;
   /**
-   * نتيجة الاختبار بعد التصحيح — أساس تقارير ولي الأمر.
-   * بتتنادى مرة واحدة لكل تصحيح، ومفيش أي بيانات تانية بتطلع منها.
+   * نتيجة الاختبار بعد التصحيح: أساس تقارير ولي الأمر ودفتر الأخطاء.
+   * بتتنادى مرة واحدة لكل تصحيح. `outcomes` نتيجة كل سؤال اتصحح
+   * (صح/غلط) عشان الغلط يتسجل في دفتر الأخطاء، ومفيش إجابة الطالب
+   * نفسها بتطلع منها.
    */
-  onResult?: (result: { lessonId: string; lessonTitle: string; correct: number; total: number }) => void;
+  onResult?: (result: {
+    lessonId: string;
+    lessonTitle: string;
+    correct: number;
+    total: number;
+    outcomes: Array<{
+      questionId: string;
+      prompt: string;
+      format: 'mcq' | 'blank';
+      options?: string[];
+      answer: string;
+      correct: boolean;
+    }>;
+  }) => void;
   /** أقصى عدد أسئلة تتقدّم في المحاولة دي (حد الباقة). Infinity = كل أسئلة الدرس */
   maxQuestions?: number;
   /** المحاولة دي امتحان ولا مراجعة (باقة المجاني من غير امتحانات، وحد الامتحانات لما يخلص) */
@@ -172,6 +188,20 @@ export const LessonQuiz: React.FC<Props> = ({
 
   const [revealed, setRevealed] = useState<Record<string, boolean>>({});
   const [zoomed, setZoomed] = useState<string | null>(null);
+  const dialogRef = useDialogFocus<HTMLDivElement>(true);
+  const zoomRef = useDialogFocus<HTMLDivElement>(zoomed !== null);
+  // Escape وانت مكبّر الشكل يقفل التكبير بس، مش الاختبار كله:
+  // capture + stopPropagation عشان مستمع الأب ما يلحقش يقفل المحاولة
+  useEffect(() => {
+    if (!zoomed) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return;
+      e.stopPropagation();
+      setZoomed(null);
+    };
+    document.addEventListener('keydown', onKey, true);
+    return () => document.removeEventListener('keydown', onKey, true);
+  }, [zoomed]);
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [result, setResult] = useState<ReturnType<typeof gradeQuiz> | null>(null);
 
@@ -179,9 +209,23 @@ export const LessonQuiz: React.FC<Props> = ({
   const submit = () => {
     const graded = gradeQuiz(questions, answers);
     setResult(graded);
-    // تقارير ولي الأمر بتتبني على نفس التصحيح ده (من #105)، وبتتنادى مرة واحدة لكل محاولة
+    // تقارير ولي الأمر ودفتر الأخطاء بيتبنوا على نفس التصحيح ده، وبتتنادى مرة واحدة لكل محاولة
     if (graded.total > 0) {
-      onResult?.({ lessonId, lessonTitle, correct: graded.correct, total: graded.total });
+      const wrongIds = new Set(graded.wrong.map(w => w.question.id));
+      onResult?.({
+        lessonId,
+        lessonTitle,
+        correct: graded.correct,
+        total: graded.total,
+        outcomes: questions.map(q => ({
+          questionId: q.id,
+          prompt: q.prompt,
+          format: q.format === 'mcq' ? 'mcq' : 'blank',
+          ...(q.format === 'mcq' && q.options ? { options: q.options } : {}),
+          answer: q.answer,
+          correct: !wrongIds.has(q.id)
+        }))
+      });
     }
   };
   const answeredAll = questions.every(q => (answers[q.id] || '').trim().length > 0);
@@ -204,12 +248,14 @@ export const LessonQuiz: React.FC<Props> = ({
             {startsWithNumber(q.prompt) ? q.prompt : `${i + 1}. ${q.prompt}`}
           </p>
           {q.format === 'mcq' && q.options ? (
-            <div className="grid grid-cols-1 gap-1.5">
+            <div className="grid grid-cols-1 gap-1.5" role="radiogroup" aria-label={q.prompt}>
               {q.options.map(opt => {
                 const picked = answers[q.id] === opt;
                 return (
                   <button
                     key={opt}
+                    role="radio"
+                    aria-checked={picked}
                     onClick={() => !result && setAnswers(a => ({ ...a, [q.id]: opt }))}
                     className={`text-start min-h-[44px] px-3 py-2 rounded-xl border text-xs ${picked ? 'border-brand-blue bg-blue-50 text-slate-900 font-bold' : 'border-line bg-surface text-slate-700'}`}
                     {...dirProps(opt)}
@@ -221,6 +267,7 @@ export const LessonQuiz: React.FC<Props> = ({
             </div>
           ) : (
             <input
+              aria-label={q.prompt}
               value={answers[q.id] || ''}
               onChange={e => setAnswers(a => ({ ...a, [q.id]: e.target.value }))}
               disabled={!!result}
@@ -253,7 +300,7 @@ export const LessonQuiz: React.FC<Props> = ({
         {showOptions && q.options && q.options.length > 0 && (
           <ul className="grid grid-cols-1 gap-1">
             {q.options.map(opt => (
-              <li key={opt} className="min-h-[36px] px-3 py-1.5 rounded-xl border border-line bg-surface text-xs text-slate-700" {...dirProps(opt)}>
+              <li key={opt} className="min-h-[44px] flex items-center px-3 py-1.5 rounded-xl border border-line bg-surface text-xs text-slate-700" {...dirProps(opt)}>
                 {opt}
               </li>
             ))}
@@ -283,11 +330,18 @@ export const LessonQuiz: React.FC<Props> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-900/40 p-3" role="dialog" aria-modal="true">
-      <div className="w-full max-w-lg max-h-[92svh] overflow-y-auto rounded-2xl bg-surface-raised border border-line shadow-lg">
+    <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-900/40 p-3">
+      <div
+        ref={dialogRef}
+        tabIndex={-1}
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="lesson-quiz-title"
+        className="w-full max-w-lg max-h-[92svh] overflow-y-auto rounded-2xl bg-surface-raised border border-line shadow-lg"
+      >
         <div className="flex items-start justify-between gap-3 border-b border-line px-4 py-3">
-          <div>
-            <h2 className="text-sm font-black text-slate-900">
+          <div className="min-w-0">
+            <h2 id="lesson-quiz-title" className="text-sm font-black text-slate-900">
               {review
                 ? (isArabic ? 'مراجعة الدرس' : 'Lesson review')
                 : questions.length === 0
@@ -362,9 +416,12 @@ export const LessonQuiz: React.FC<Props> = ({
 
         {zoomed && (
           <div
+            ref={zoomRef}
+            tabIndex={-1}
             className="fixed inset-0 z-[60] flex items-center justify-center bg-slate-900/90 p-2"
             role="dialog"
             aria-modal="true"
+            aria-label={isArabic ? 'شكل من صفحة الكتاب مكبّر' : 'Enlarged figure from the book page'}
             onClick={() => setZoomed(null)}
           >
             <img src={zoomed} alt={isArabic ? 'شكل من صفحة الكتاب' : 'Figure from the book page'} className="max-h-full max-w-full object-contain" />
@@ -404,7 +461,7 @@ export const LessonQuiz: React.FC<Props> = ({
             </div>
           ) : result ? (
             <div className="flex items-center justify-between gap-3">
-              <span className="text-xs font-bold text-slate-800">
+              <span role="status" className="text-xs font-bold text-slate-800">
                 {isArabic ? `نتيجتك: ${result.correct} من ${result.total}` : `Score: ${result.correct} of ${result.total}`}
                 {sections.length > 1 && (
                   <span className="block text-[11px] font-normal text-slate-500">

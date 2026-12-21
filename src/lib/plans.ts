@@ -44,10 +44,10 @@ export interface PlanInfo {
  */
 export const PLAN_DISPLAY: Record<SubscriptionPlan, { ar: string; en: string }> = {
   Free: { ar: 'مجاني', en: 'Free' },
-  Basic: { ar: 'شاطر', en: 'Basic' },
-  Pro: { ar: 'دحيح', en: 'Pro' },
-  'Elite VIP': { ar: 'دحيح', en: 'VIP' },
-  Elite: { ar: 'بطل', en: 'Elite' }
+  Basic: { ar: 'شاطر', en: 'Shater' },
+  Pro: { ar: 'دحيح', en: 'Daheeh' },
+  'Elite VIP': { ar: 'دحيح', en: 'Daheeh' },
+  Elite: { ar: 'بطل', en: 'Batal' }
 };
 
 /** اسم الباقة المعروض لأي قيمة مخزّنة (وأي قيمة غريبة بترجع زي ما هي) */
@@ -265,7 +265,7 @@ export const DAY_MS = 24 * 3600 * 1000;
 interface PlanHolder {
   subscriptionPlan?: string;
   subscriptionExpiryDate?: string;
-  activationHistory?: { isTrial?: boolean }[];
+  activationHistory?: { isTrial?: boolean; code?: string }[];
   /** وقت بداية التجربة — بيكتبه السيرفر نفسه وقت إنشاء الحساب */
   trialStartedAt?: unknown;
 }
@@ -286,12 +286,26 @@ export const trialEndsAt = (s: PlanHolder): number => {
   return Number.isFinite(start) ? start + TRIAL_DAYS * DAY_MS : NaN;
 };
 
+/**
+ * نهاية «تجربة التسجيل» اللي بيحكمها `trialStartedAt` بتاع السيرفر.
+ * دي التجربة اللي من غير كود بس (سجلها `code: 'TRIAL'`، أو سجل قديم
+ * من غير كود). كود تجربة حقيقي اتفعّل بعدها (تجديد) مدته محكومة
+ * بقواعد Firestore على تاريخ الانتهاء نفسه، فلو حكمناه ببداية
+ * التجربة الأصلية هيبقى منتهي فورًا والكود يضيع على الطالب.
+ */
+const signupTrialEndsAt = (s: PlanHolder): number => {
+  const latest = s.activationHistory?.[0];
+  if (!latest?.isTrial) return NaN;
+  if (latest.code && latest.code !== 'TRIAL') return NaN;
+  return trialEndsAt(s);
+};
+
 /** الاشتراك انتهى؟ (الباقة المجانية مبتنتهيش) */
 export const isExpired = (s: PlanHolder, now = Date.now()): boolean => {
   if (!s.subscriptionPlan || s.subscriptionPlan === 'Free') return false;
   // التجربة بتخلص من وقت بدايتها المحفوظ على السيرفر، مش من تاريخ بيكتبه العميل
   if (isTrial(s)) {
-    const trialEnd = trialEndsAt(s);
+    const trialEnd = signupTrialEndsAt(s);
     if (Number.isFinite(trialEnd)) return trialEnd <= now;
   }
   const t = s.subscriptionExpiryDate ? new Date(s.subscriptionExpiryDate).getTime() : NaN;
@@ -317,7 +331,7 @@ export const isTrial = (s: PlanHolder): boolean => !!s.activationHistory?.[0]?.i
 /** الأيام الباقية (تقريب لفوق). null لو الباقة مجانية أو مفيش تاريخ */
 export const daysLeft = (s: PlanHolder, now = Date.now()): number | null => {
   if (!s.subscriptionPlan || s.subscriptionPlan === 'Free') return null;
-  const trialEnd = isTrial(s) ? trialEndsAt(s) : NaN;
+  const trialEnd = isTrial(s) ? signupTrialEndsAt(s) : NaN;
   const t = Number.isFinite(trialEnd)
     ? trialEnd
     : s.subscriptionExpiryDate
@@ -330,12 +344,33 @@ export const daysLeft = (s: PlanHolder, now = Date.now()): number | null => {
 /** تاريخ انتهاء الكود: أيام (تجربة) لو durationDays موجودة، وإلا شهور */
 export const codeExpiry = (base: Date, durationMonths: number, durationDays?: number): Date => {
   const out = new Date(base);
-  if (durationDays && durationDays > 0) {
-    out.setTime(out.getTime() + durationDays * DAY_MS);
-  } else {
-    out.setMonth(out.getMonth() + Number(durationMonths || 0));
+  const days = Math.floor(Number(durationDays) || 0);
+  if (days > 0) {
+    out.setTime(out.getTime() + days * DAY_MS);
+    return out;
   }
+  // شهور كاملة ومش سالبة، وآخر الشهر بيتلزق في آخر الشهر اللي بعده:
+  // كود شهر من ٣١ يناير بينتهي ٢٨ فبراير، مش ٣ مارس.
+  const months = Math.max(0, Math.floor(Number(durationMonths) || 0));
+  const day = out.getDate();
+  out.setDate(1);
+  out.setMonth(out.getMonth() + months);
+  const lastDay = new Date(out.getFullYear(), out.getMonth() + 1, 0).getDate();
+  out.setDate(Math.min(day, lastDay));
   return out;
+};
+
+/**
+ * حالة كود التفعيل تسمح بالاستهلاك؟ قاعدة واحدة لكل المسارات
+ * (تسجيل جديد وتجديد): Active بس. المنتهي والمجهول مرفوضين زي الملغي.
+ */
+export const codeStatusIssue = (
+  status: string | undefined
+): 'code-redeemed' | 'code-revoked' | 'code-expired' | null => {
+  if (status === 'Active') return null;
+  if (status === 'Redeemed') return 'code-redeemed';
+  if (status === 'Revoked') return 'code-revoked';
+  return 'code-expired';
 };
 
 export const isUnlimited = (limit: number): boolean => !Number.isFinite(limit);

@@ -120,7 +120,7 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
         {onBackToDashboard && (
           <button
             onClick={onBackToDashboard}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-slate-50 hover:bg-slate-200 text-slate-600 border border-slate-300/60 transition-colors"
+            className="inline-flex min-h-[44px] items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-slate-50 hover:bg-slate-200 text-slate-600 border border-slate-300/60 transition-colors"
           >
             {isArabic ? <ArrowRight aria-hidden="true" className="w-4 h-4" /> : <ArrowLeft className="w-4 h-4" />}
             <span>{isArabic ? 'العودة للرئيسية' : 'Back to Dashboard'}</span>
@@ -137,9 +137,9 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
             <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-brand-blue text-white mb-4 ">
               <KeyRound aria-hidden="true" className="w-8 h-8" />
             </div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+            <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
               {isArabic ? 'تفعيل حساب الطالب والدخول للصفحة الرئيسية' : 'Activate Account & Enter Home Page'}
-            </h2>
+            </h1>
             <p className="text-sm sm:text-base text-slate-500 mt-2">
               {isArabic 
                 ? 'أدخل كود التفعيل المخصص لك لفتح جدول المذاكرة الذكي، وتحليل الكتب بصيغة PDF، وخطة المراجعة النهائية.'
@@ -154,12 +154,14 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
             {!isLoggedIn && (
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pb-2">
                 <div>
-                  <label className="block text-xs font-semibold text-slate-600 mb-1">
+                  <label htmlFor="activation-name" className="block text-xs font-semibold text-slate-600 mb-1">
                     {isArabic ? 'اسمك بالكامل' : 'Full Name'}
                   </label>
                   <div className="relative">
                     <input
+                      id="activation-name"
                       type="text"
+                      autoComplete="name"
                       value={studentName}
                       onChange={(e) => setStudentName(e.target.value)}
                       placeholder={isArabic ? 'مثال: يوسف منصور' : 'e.g. Youssef'}
@@ -170,12 +172,15 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-slate-600 mb-1">
+                  <label htmlFor="activation-email" className="block text-xs font-semibold text-slate-600 mb-1">
                     {isArabic ? 'البريد الإلكتروني' : 'Email'}
                   </label>
                   <div className="relative">
                     <input
+                      id="activation-email"
                       type="email"
+                      autoComplete="email"
+                      inputMode="email"
                       value={studentEmail}
                       onChange={(e) => setStudentEmail(e.target.value)}
                       placeholder="student@example.com"
@@ -186,12 +191,14 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
                 </div>
 
                 <div className="sm:col-span-2">
-                  <label className="block text-xs font-semibold text-slate-600 mb-1">
+                  <label htmlFor="activation-password" className="block text-xs font-semibold text-slate-600 mb-1">
                     {isArabic ? 'كلمة مرور الحساب (٦ أحرف على الأقل)' : 'Account password (6+ characters)'}
                   </label>
                   <div className="relative">
                     <input
+                      id="activation-password"
                       type="password"
+                      autoComplete="new-password"
                       required
                       value={studentPassword}
                       onChange={(e) => setStudentPassword(e.target.value)}
@@ -205,13 +212,19 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
             )}
 
             <div>
-              <label className="block text-sm font-semibold text-slate-600 mb-2">
+              <label htmlFor="activation-code" className="block text-sm font-semibold text-slate-600 mb-2">
                 {isArabic ? 'رمز / كود التفعيل المعتمد' : 'Activation Code'}
               </label>
               <div className="relative">
                 <input
+                  id="activation-code"
                   type="text"
+                  autoComplete="off"
+                  autoCapitalize="characters"
+                  spellCheck={false}
                   required
+                  aria-invalid={error ? true : undefined}
+                  aria-describedby={error ? 'activation-error' : undefined}
                   value={code}
                   onChange={(e) => setCode(e.target.value.toUpperCase())}
                   placeholder={isArabic ? 'مثال: SSP-PRO-2026-XXXX' : 'e.g. SSP-PRO-2026-XXXX'}
@@ -225,14 +238,14 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
             </div>
 
             {error && (
-              <div className="p-4 rounded-xl bg-red-50/60 border border-red-300/40 text-red-800 text-sm flex items-start gap-3 animate-in fade-in">
+              <div id="activation-error" role="alert" className="p-4 rounded-xl bg-red-50/60 border border-red-300/40 text-red-800 text-sm flex items-start gap-3">
                 <AlertCircle aria-hidden="true" className="w-5 h-5 text-red-700 shrink-0 mt-0.5" />
                 <span>{error}</span>
               </div>
             )}
 
             {success && (
-              <div className="p-4 rounded-xl bg-emerald-50/70 border border-emerald-300/50 text-emerald-800 text-sm flex items-start gap-3 animate-in fade-in">
+              <div role="status" className="p-4 rounded-xl bg-emerald-50/70 border border-emerald-300/50 text-emerald-800 text-sm flex items-start gap-3">
                 <CheckCircle2 aria-hidden="true" className="w-5 h-5 text-emerald-700 shrink-0 mt-0.5" />
                 <div>
                   <div className="font-bold">{success}</div>
@@ -290,19 +303,19 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
           {/* الأسعار بتتقري من `lib/pricing` (نفس مصدر شاشة الباقات) بدل أرقام ثابتة بتقدم */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-8">
             <div className="p-4 rounded-2xl bg-slate-50/40 border border-slate-200 text-center">
-              <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">{isArabic ? 'شاطر' : 'Basic'}</span>
+              <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">{isArabic ? 'شاطر' : 'Shater'}</span>
               <div className="text-lg font-bold text-slate-900 mt-1">{priceFor('Basic', 1)} EGP / {isArabic ? 'شهرياً' : 'mo'}</div>
               <p className="text-xs text-slate-500 mt-1">{isArabic ? 'لحد ٤ مواد + خطة أسبوعية' : 'Up to 4 subjects + weekly plan'}</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-100 border border-brand-blue/30 text-center ">
-              <span className="text-xs font-bold text-brand-blue-dark uppercase tracking-wider">{isArabic ? 'دحيح (الأكثر طلباً)' : 'Pro (Popular)'}</span>
+              <span className="text-xs font-bold text-brand-blue-dark uppercase tracking-wider">{isArabic ? 'دحيح (الأكثر طلباً)' : 'Daheeh (Popular)'}</span>
               <div className="text-lg font-bold text-slate-900 mt-1">{priceFor('Pro', 1)} EGP / {isArabic ? 'شهرياً' : 'mo'}</div>
-              <p className="text-xs text-slate-600 mt-1">{isArabic ? 'لحد ٦ مواد + خطة من كتاب الوزارة' : 'Up to 6 subjects + ministry-book plan'}</p>
+              <p className="text-xs text-slate-600 mt-1">{isArabic ? 'كل المواد + خطة من كتاب الوزارة' : 'All subjects + ministry-book plan'}</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50/40 border border-blue-300/30 text-center ">
-              <span className="text-xs font-bold text-blue-700 uppercase tracking-wider">{isArabic ? 'دحيح' : 'VIP'}</span>
-              <div className="text-lg font-bold text-slate-900 mt-1">{priceFor('Elite VIP', 12)} EGP / {isArabic ? 'سنوياً' : 'yr'}</div>
-              <p className="text-xs text-slate-600 mt-1">{isArabic ? 'لحد ٨ مواد' : 'Up to 8 subjects'}</p>
+              <span className="text-xs font-bold text-blue-700 uppercase tracking-wider">{isArabic ? 'بطل' : 'Batal'}</span>
+              <div className="text-lg font-bold text-slate-900 mt-1">{priceFor('Elite', 1)} EGP / {isArabic ? 'شهرياً' : 'mo'}</div>
+              <p className="text-xs text-slate-600 mt-1">{isArabic ? 'كل المواد + حساب ولي الأمر والتقارير' : 'All subjects + parent account and reports'}</p>
             </div>
           </div>
 

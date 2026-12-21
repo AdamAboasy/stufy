@@ -15,7 +15,7 @@ export type ButtonVariant =
   | 'dangerQuiet'
   | 'success';
 
-/** md وsm بنفس الارتفاع (44px) عشان مساحة اللمس؛ اللي بيتغيّر الحشو وحجم الخط. */
+/** كل المقاسات 44px على الأقل عشان مساحة اللمس؛ اللي بيتغيّر الحشو وحجم الخط. */
 export type ButtonSize = 'md' | 'sm' | 'icon' | 'iconSm';
 
 const VARIANTS: Record<ButtonVariant, string> = {
@@ -24,19 +24,19 @@ const VARIANTS: Record<ButtonVariant, string> = {
   ghost: 'border border-transparent text-slate-600 hover:bg-slate-100 hover:text-ink',
   danger: 'bg-red-600 text-white hover:bg-red-700',
   dangerQuiet: 'border border-red-200 bg-surface-raised text-red-700 hover:bg-red-50',
-  success: 'bg-emerald-600 text-white hover:bg-emerald-700'
+  success: 'bg-emerald-700 text-white hover:bg-emerald-800'
 };
 
 const SIZES: Record<ButtonSize, string> = {
   md: 'min-h-[44px] px-4 text-xs',
   sm: 'min-h-[44px] px-3 text-[11px]',
   icon: 'h-11 w-11 p-0',
-  iconSm: 'h-9 w-9 p-0'
+  iconSm: 'h-11 w-11 p-0'
 };
 
 export const buttonBaseClass =
   'inline-flex items-center justify-center gap-2 rounded-xl font-bold transition-colors cursor-pointer ' +
-  'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue/40 focus-visible:ring-offset-1 ' +
+  'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue focus-visible:ring-offset-1 ' +
   'disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:bg-inherit';
 
 export function buttonClass(

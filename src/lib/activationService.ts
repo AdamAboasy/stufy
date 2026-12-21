@@ -28,12 +28,13 @@ import {
 } from 'firebase/firestore';
 import { db, auth, COLLECTIONS } from './firebase';
 import { GeneratedActivationCode, Student, SubscriptionPlan } from '../types';
-import { codeExpiry } from './plans';
+import { codeExpiry, codeStatusIssue } from './plans';
+import { cleanActivationCode } from './registration';
 
 const codesCol = () => collection(db, COLLECTIONS.activationCodes);
 
 /** معرّف المستند = الكود (uppercase) */
-const docId = (code: string) => code.trim().toUpperCase();
+const docId = (code: string) => cleanActivationCode(code);
 
 const errCode = (error: unknown) => (error as { code?: string })?.code || String(error);
 
@@ -100,7 +101,7 @@ export const getActivationCode = async (
       const all = await getDocs(codesCol());
       const hit = all.docs
         .map(d => ({ ...(d.data() as GeneratedActivationCode), id: d.id }))
-        .find(c => (c.code || '').trim().toUpperCase() === id);
+        .find(c => cleanActivationCode(c.code || '') === id);
       if (hit) return { ok: true, data: hit };
     } catch {
       /* القراءة بالقائمة للأدمن فقط — نتجاهل ونرجّع not-found */
@@ -151,8 +152,8 @@ export const redeemCodeAndCreateStudent = async (params: {
       const codeSnap = await transaction.get(codeRef);
       if (!codeSnap.exists()) throw new Error('code-missing');
       const data = codeSnap.data() as GeneratedActivationCode;
-      if (data.status === 'Redeemed') throw new Error('code-redeemed');
-      if (data.status === 'Revoked') throw new Error('code-revoked');
+      const issue = codeStatusIssue(data.status);
+      if (issue) throw new Error(issue);
 
       // الحماية من الكتابة فوق ملف طالب موجود (نفس الإيميل بعد حساب Auth قديم)
       const studentSnap = await transaction.get(studentRef);
@@ -173,6 +174,7 @@ export const redeemCodeAndCreateStudent = async (params: {
     if (message === 'code-missing') return { ok: false, error: 'code-missing' };
     if (message === 'code-redeemed') return { ok: false, error: 'code-redeemed' };
     if (message === 'code-revoked') return { ok: false, error: 'code-revoked' };
+    if (message === 'code-expired') return { ok: false, error: 'code-expired' };
     if (message === 'student-exists') return { ok: false, error: 'student-exists' };
     return { ok: false, error: errCode(error) };
   }
@@ -230,8 +232,8 @@ export const renewStudentWithCode = async (params: {
       const codeSnap = await transaction.get(codeRef);
       if (!codeSnap.exists()) throw new Error('code-missing');
       const code = codeSnap.data() as GeneratedActivationCode;
-      if (code.status === 'Redeemed') throw new Error('code-redeemed');
-      if (code.status !== 'Active') throw new Error('code-revoked');
+      const issue = codeStatusIssue(code.status);
+      if (issue) throw new Error(issue);
 
       const now = new Date();
       const base =
@@ -287,7 +289,7 @@ export const renewStudentWithCode = async (params: {
     return { ok: true, student: updated };
   } catch (error) {
     const message = (error as Error)?.message;
-    if (['code-missing', 'code-redeemed', 'code-revoked'].includes(message)) {
+    if (['code-missing', 'code-redeemed', 'code-revoked', 'code-expired'].includes(message)) {
       return { ok: false, error: message };
     }
     return { ok: false, error: errCode(error) };

@@ -84,13 +84,15 @@ export const PendingActivationPage: React.FC<Props> = ({ student, isArabic, onAc
             autoCapitalize="characters"
             spellCheck={false}
             dir="ltr"
+            aria-invalid={error ? true : undefined}
+            aria-describedby={error ? 'pending-code-error' : undefined}
             value={code}
             onChange={e => setCode(e.target.value.toUpperCase())}
             placeholder="SSP-PRO-2026-XXXX"
             className="w-full px-4 py-2.5 rounded-xl bg-surface border border-brand-blue/40 focus:border-brand-blue-dark text-slate-900 font-mono text-xs uppercase tracking-wider"
           />
           {error && (
-            <div role="alert" className="p-3 rounded-xl bg-red-50 border border-red-300/60 text-red-800 text-xs">
+            <div id="pending-code-error" role="alert" className="p-3 rounded-xl bg-red-50 border border-red-300/60 text-red-800 text-xs">
               {error}
             </div>
           )}
@@ -117,7 +119,7 @@ export const PendingActivationPage: React.FC<Props> = ({ student, isArabic, onAc
             </p>
             <a
               href={`mailto:smartstudyplanner641@gmail.com?subject=${encodeURIComponent(isArabic ? 'طلب كود تفعيل SSP' : 'SSP activation code request')}&body=${encodeURIComponent((isArabic ? 'الإيميل: ' : 'Email: ') + (student.email || ''))}`}
-              className="inline-block text-xs font-black text-brand-blue-dark underline break-all select-all"
+              className="inline-flex min-h-[44px] items-center text-xs font-black text-brand-blue-dark underline break-all select-all"
             >
               smartstudyplanner641@gmail.com
             </a>

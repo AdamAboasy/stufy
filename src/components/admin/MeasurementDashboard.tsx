@@ -3,9 +3,13 @@ import { BarChart3, RefreshCw } from 'lucide-react';
 import { Button } from '../ui/button';
 import { fetchRecentEvents, type StoredEvent } from '../../lib/eventsStore';
 import { biggestDrop, compareWeeks, type FunnelRow } from '../../lib/funnel';
+import { AdminInsightsPanel } from './AdminInsightsPanel';
+import type { Student } from '../../types';
 
 interface MeasurementDashboardProps {
   isArabic: boolean;
+  /** قائمة الطلاب المحملة في اللوحة أصلًا، للرؤى المجمعة تحت الفانل */
+  students?: Student[];
 }
 
 const LABELS: Record<string, { ar: string; en: string }> = {
@@ -21,7 +25,7 @@ const LABELS: Record<string, { ar: string; en: string }> = {
 const label = (step: string, isArabic: boolean) => (isArabic ? LABELS[step]?.ar : LABELS[step]?.en) || step;
 
 /** لوحة القياس: كل رقم هنا محسوب من الأحداث، مفيش رقم مكتوب بإيد */
-export const MeasurementDashboard: React.FC<MeasurementDashboardProps> = ({ isArabic }) => {
+export const MeasurementDashboard: React.FC<MeasurementDashboardProps> = ({ isArabic, students = [] }) => {
   const [events, setEvents] = useState<StoredEvent[] | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
@@ -124,6 +128,8 @@ export const MeasurementDashboard: React.FC<MeasurementDashboardProps> = ({ isAr
           </p>
         </>
       )}
+
+      <AdminInsightsPanel isArabic={isArabic} students={students} />
     </section>
   );
 };

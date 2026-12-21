@@ -86,3 +86,55 @@ test('elapsed time survives pauses and never goes negative', () => {
   assert.equal(elapsedSeconds(start + 60_000, start, 0), 0);
   assert.equal(elapsedSeconds(start, start + 10_000, 99_999), 0);
 });
+
+import {
+  FOCUS_PRESETS, breakMinutesFor, parseTimerSnapshot, restoreTimer, type TimerSnapshot
+} from '../src/lib/focus.ts';
+
+test('focus presets and break sizing', () => {
+  assert.deepEqual(FOCUS_PRESETS.map(p => [p.focusMinutes, p.breakMinutes]), [[25, 5], [50, 10]]);
+  assert.equal(breakMinutesFor(25), 5);
+  assert.equal(breakMinutesFor(50), 10);
+  assert.equal(breakMinutesFor(5), 3);
+  assert.equal(breakMinutesFor(500), 15);
+  assert.equal(breakMinutesFor(0), 5);
+});
+
+const snap = (over: Partial<TimerSnapshot> = {}): TimerSnapshot => ({
+  v: 1, sessionId: 'a', phase: 'running', mode: 'focus',
+  endsAt: 1_600_000, pausedLeft: 0, totalSeconds: 1500,
+  studiedMs: 60_000, segmentStartedAt: 100_000,
+  breakMinutes: 5, micro: false, savedAt: 200_000, ...over
+});
+
+test('timer snapshot parsing rejects garbage', () => {
+  assert.equal(parseTimerSnapshot(null), null);
+  assert.equal(parseTimerSnapshot('not json'), null);
+  assert.equal(parseTimerSnapshot(JSON.stringify({ v: 2 })), null);
+  assert.equal(parseTimerSnapshot(JSON.stringify(snap({ totalSeconds: -1 }))), null);
+  assert.equal(parseTimerSnapshot(JSON.stringify(snap()))!.sessionId, 'a');
+});
+
+test('restore: running timer survives refresh, expired becomes done with capped study time', () => {
+  const alive = restoreTimer(snap(), 'a', 300_000)!;
+  assert.equal(alive.phase, 'running');
+  assert.equal(alive.endsAt, 1_600_000);
+
+  const expired = restoreTimer(snap(), 'a', 2_000_000)!;
+  assert.equal(expired.phase, 'done');
+  // 60s قبل الشريحة + الشريحة لحد موعد انتهائها (1500s) بس، مش لحد دلوقتي
+  assert.equal(expired.studiedMs, 60_000 + 1_500_000);
+
+  const breakExpired = restoreTimer(snap({ mode: 'break', segmentStartedAt: null }), 'a', 2_000_000)!;
+  assert.equal(breakExpired.phase, 'done');
+  assert.equal(breakExpired.studiedMs, 60_000);
+});
+
+test('restore: other session or stale snapshot is discarded', () => {
+  assert.equal(restoreTimer(snap(), 'b', 300_000), null);
+  assert.equal(restoreTimer(snap(), null, 300_000), null);
+  assert.equal(restoreTimer(snap(), 'a', 200_000 + 13 * 3600 * 1000), null);
+  const paused = restoreTimer(snap({ phase: 'paused', pausedLeft: 900, segmentStartedAt: null }), 'a', 300_000)!;
+  assert.equal(paused.phase, 'paused');
+  assert.equal(paused.pausedLeft, 900);
+});

@@ -76,7 +76,7 @@ export class ErrorBoundary extends React.Component<{ children: React.ReactNode }
               <pre className="text-[10px] text-slate-600 bg-slate-50 border border-slate-300 rounded-lg p-2 max-h-40 overflow-auto whitespace-pre-wrap break-words">
 {`${record.message}\nbuild ${record.build} · sw ${record.controlled ? 'on' : 'off'}\n${record.at}`}
               </pre>
-              <button onClick={() => { void this.copy(); }} className="text-[11px] font-bold text-brand-blue-dark underline">
+              <button onClick={() => { void this.copy(); }} className="inline-flex min-h-[44px] items-center px-2 text-[11px] font-bold text-brand-blue-dark underline">
                 {ar ? 'انسخ التفاصيل' : 'Copy details'}
               </button>
             </div>

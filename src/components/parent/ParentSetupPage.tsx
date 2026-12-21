@@ -205,7 +205,7 @@ export const ParentSetupPage: React.FC<Props> = ({ student, isArabic, onSubmit, 
           <div className="space-y-1.5">
             <span className="inline-flex items-center gap-1.5 text-[11px] font-bold text-brand-blue-dark bg-brand-blue/10 border border-brand-blue/30 rounded-full px-2.5 py-1">
               <ShieldCheck aria-hidden="true" className="w-3.5 h-3.5" />
-              {isArabic ? 'باقة بطل' : 'Elite plan'}
+              {isArabic ? 'باقة بطل' : 'Batal plan'}
             </span>
             <h1 className="text-lg font-black text-slate-900">
               {isArabic ? 'بيانات ولي الأمر' : 'Parent details'}
@@ -213,7 +213,7 @@ export const ParentSetupPage: React.FC<Props> = ({ student, isArabic, onSubmit, 
             <p className="text-xs text-slate-600 leading-relaxed">
               {isArabic
                 ? `مبروك ${studentName}، باقة «بطل» فيها متابعة ولي الأمر. اكتب بيانات ولي أمرك، وهيوصلك كود دعوة تبعتهوله — وهو يحدد كلمة مروره بنفسه ويشوف تقدّمك والتقارير اليومية والأسبوعية والشهرية.`
-                : `Congrats ${studentName}. The Elite plan includes parent follow-up. Enter your parent's details to get an invite code — they set their own password and see your progress plus the daily, weekly and monthly reports.`}
+                : `Congrats ${studentName}. The Batal plan includes parent follow-up. Enter your parent's details to get an invite code — they set their own password and see your progress plus the daily, weekly and monthly reports.`}
             </p>
           </div>
 
@@ -325,13 +325,13 @@ export const ParentSetupPage: React.FC<Props> = ({ student, isArabic, onSubmit, 
             <p className="text-[11px] text-slate-500 text-center leading-relaxed">
               {isArabic
                 ? 'الخطوة دي مطلوبة عشان متابعة ولي الأمر. باقتك «بطل» شغالة سواء ولي أمرك فتح حسابه أو لأ، والصفحة دي هترجعلك لحد ما تكمّلها.'
-                : 'This step is required for parent follow-up. Your Elite plan stays active whether or not your parent opens their account, and this page keeps coming back until it is done.'}
+                : 'This step is required for parent follow-up. Your Batal plan stays active whether or not your parent opens their account, and this page keeps coming back until it is done.'}
             </p>
           </form>
         </div>
       </main>
 
-      <footer className="max-w-2xl mx-auto w-full text-center text-[10px] text-slate-400 py-3">
+      <footer className="max-w-2xl mx-auto w-full text-center text-[10px] text-slate-500 py-3">
         {isArabic ? 'SSP — متابعة ولي الأمر' : 'SSP — Parent follow-up'}
       </footer>
     </div>

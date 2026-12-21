@@ -89,7 +89,9 @@ export const clearLocalAppData = (): void => {
     const keys: string[] = [];
     for (let i = 0; i < localStorage.length; i++) {
       const key = localStorage.key(i);
-      if (key && key.startsWith('ssp_')) keys.push(key);
+      // مفاتيح التطبيق: ssp_ ومفاتيح قديمة بنقطة ssp. (تثبيت/خطأ)
+      // أو بشرطة ssp- (تنبيه التذكير القديم)، فمفيش أثر بيفضل
+      if (key && (key.startsWith('ssp_') || key.startsWith('ssp.') || key.startsWith('ssp-'))) keys.push(key);
     }
     keys.forEach(key => localStorage.removeItem(key));
   } catch {

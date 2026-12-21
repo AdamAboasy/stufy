@@ -139,13 +139,15 @@ export const PaymentProofForm: React.FC<FormProps> = ({ isArabic, student, plan,
           ref={fileRef}
           type="file"
           accept="image/*"
+          aria-label={isArabic ? 'صورة إثبات التحويل' : 'Transfer proof image'}
+          tabIndex={-1}
           className="sr-only"
           onChange={e => void pickFile(e.target.files?.[0])}
         />
         {shot ? (
           <div className="space-y-2">
             <img src={shot} alt={isArabic ? 'إثبات التحويل' : 'Transfer proof'} className="w-full max-h-56 object-contain rounded-xl border border-slate-200 bg-white" />
-            <button type="button" onClick={() => { setShot(null); if (fileRef.current) fileRef.current.value = ''; }} className="text-xs font-bold text-brand-blue-dark">
+            <button type="button" onClick={() => { setShot(null); if (fileRef.current) fileRef.current.value = ''; }} className="min-h-[44px] px-2 text-xs font-bold text-brand-blue-dark">
               {isArabic ? 'غيّر الصورة' : 'Change image'}
             </button>
           </div>
@@ -168,12 +170,12 @@ export const PaymentProofForm: React.FC<FormProps> = ({ isArabic, student, plan,
           value={note}
           onChange={e => setNote(e.target.value)}
           placeholder={isArabic ? 'رقم عملية التحويل أو أي تفاصيل' : 'Transfer reference or any details'}
-          className="w-full min-h-[44px] px-3 py-2.5 rounded-xl border border-slate-200 bg-white text-sm text-slate-900 placeholder:text-slate-400"
+          className="w-full min-h-[44px] px-3 py-2.5 rounded-xl border border-slate-200 bg-white text-sm text-slate-900 placeholder:text-slate-500"
         />
       </div>
 
       {error && (
-        <p role="alert" className="text-xs font-bold text-red-600 bg-red-50 border border-red-200 rounded-xl px-3 py-2">{error}</p>
+        <p role="alert" className="text-xs font-bold text-red-700 bg-red-50 border border-red-200 rounded-xl px-3 py-2">{error}</p>
       )}
 
       <p className="text-[11px] text-slate-500 leading-relaxed">
@@ -244,7 +246,7 @@ export const PaymentTracking: React.FC<TrackingProps> = ({ isArabic, requestId, 
   }
 
   if (!request) {
-    return <p className="text-xs text-slate-500 py-4" aria-busy="true">{isArabic ? 'بنحمّل طلبك…' : 'Loading your request…'}</p>;
+    return <p role="status" className="text-xs text-slate-500 py-4">{isArabic ? 'بنحمّل طلبك…' : 'Loading your request…'}</p>;
   }
 
   const status = request.status;
@@ -310,7 +312,7 @@ export const PaymentTracking: React.FC<TrackingProps> = ({ isArabic, requestId, 
       {status === 'rejected' && (
         <div className="p-3 rounded-2xl border border-red-200 bg-red-50 space-y-2">
           <p className="text-xs font-black text-red-700">{isArabic ? 'الطلب اترفض' : 'Request rejected'}</p>
-          {request.decisionNote && <p className="text-[11px] text-red-600">{request.decisionNote}</p>}
+          {request.decisionNote && <p className="text-[11px] text-red-700">{request.decisionNote}</p>}
           <button type="button" onClick={onNewRequest} className="min-h-[44px] w-full rounded-xl bg-brand-blue text-white text-xs font-bold">
             {isArabic ? 'ابعت طلب جديد' : 'Send a new request'}
           </button>

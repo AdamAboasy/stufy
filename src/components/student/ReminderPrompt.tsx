@@ -4,7 +4,12 @@ import type { Student } from '../../types';
 import { DEFAULT_REMINDER } from '../../lib/reminders';
 import { enableReminders, permissionState, reminderSupport, requestReminderPermission } from '../../lib/notifications';
 
-const DISMISS_KEY = 'ssp-reminder-prompt-dismissed';
+// مفتاح لكل طالب لوحده بصيغة ssp_ عشان طلبة على نفس الجهاز ما
+// يخفوش التنبيه عن بعض، ومسح بيانات الجهاز يشيله مع باقي المفاتيح
+const dismissKey = (studentId: string): string | null =>
+  studentId.trim()
+    ? `ssp_reminder_prompt_dismissed:${encodeURIComponent(studentId.trim())}`
+    : null;
 
 interface ReminderPromptProps {
   student: Student;
@@ -17,9 +22,10 @@ interface ReminderPromptProps {
  * الطالب اللي لسه مذاكرش حاجة ملوش لازمة يتطلب منه إذن إشعارات.
  */
 export const ReminderPrompt: React.FC<ReminderPromptProps> = ({ student, isArabic, onSave }) => {
+  const key = dismissKey(student.id || student.ownerUid || '');
   const [hidden, setHidden] = useState(() => {
     try {
-      return localStorage.getItem(DISMISS_KEY) === '1';
+      return key !== null && localStorage.getItem(key) === '1';
     } catch {
       return false;
     }
@@ -32,7 +38,7 @@ export const ReminderPrompt: React.FC<ReminderPromptProps> = ({ student, isArabi
 
   const dismiss = () => {
     try {
-      localStorage.setItem(DISMISS_KEY, '1');
+      if (key) localStorage.setItem(key, '1');
     } catch {
       /* ignore */
     }
@@ -105,7 +111,7 @@ export const ReminderPrompt: React.FC<ReminderPromptProps> = ({ student, isArabi
           </div>
         )}
       </div>
-      <button type="button" onClick={dismiss} aria-label={isArabic ? 'إغلاق' : 'Dismiss'} className="shrink-0 p-1 text-slate-500">
+      <button type="button" onClick={dismiss} aria-label={isArabic ? 'إغلاق' : 'Dismiss'} className="shrink-0 min-h-[44px] min-w-[44px] inline-flex items-center justify-center rounded-xl text-slate-500">
         <X aria-hidden="true" className="w-4 h-4" />
       </button>
     </div>

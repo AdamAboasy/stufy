@@ -17,7 +17,7 @@ import {
 import { getAuth, type Auth, connectAuthEmulator
 } from 'firebase/auth';
 import { initializeAppCheck, ReCaptchaV3Provider } from 'firebase/app-check';
-import { getAnalytics, isSupported, type Analytics } from 'firebase/analytics';
+import type { Analytics } from 'firebase/analytics';
 
 /**
  * الإعدادات بتتقرا من البيئة، والملف ده بيشتغل في مكانين:
@@ -124,6 +124,9 @@ let analyticsInstance: Analytics | null = null;
 export const initAnalytics = async (): Promise<Analytics | null> => {
   if (analyticsInstance) return analyticsInstance;
   try {
+    // Analytics بيتحمّل ديناميكيًا: القياس مش لازم يوزن على أول رسم للشاشة،
+    // وكل اللي بينادي initAnalytics أصلًا async وبيتحمّل غيابه.
+    const { getAnalytics, isSupported } = await import('firebase/analytics');
     if (await isSupported()) {
       analyticsInstance = getAnalytics(app);
     }

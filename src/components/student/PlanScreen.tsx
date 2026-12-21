@@ -3,11 +3,25 @@ import type { GeneratedPlan, StudySession } from '../../types';
 import { Calendar, CheckCircle, RefreshCw, Trash2 } from 'lucide-react';
 import { kindStyles } from '../../lib/sessionKind';
 import { formatDateAr } from '../../lib/planEngine';
+import { LazyCardBoundary, LazyCardFallback } from '../LazyCardFallback';
+// ورقة الأسبوع المطبوعة بتتحمّل لوحدها بعد ما شاشة الخطة ترسم
+const PrintableWeek = React.lazy(() =>
+  import('./PrintableWeek').then(m => ({ default: m.PrintableWeek }))
+);
+// تصدير التقويم كسول زي ورقة الأسبوع: مش بيتنزّل إلا لما شاشة الخطة تفتح
+const CalendarExportCard = React.lazy(() =>
+  import('./CalendarExportCard').then(m => ({ default: m.CalendarExportCard }))
+);
 
 interface PlanScreenProps {
   plan: GeneratedPlan | null;
   isArabic: boolean;
   progress: number;
+  /** لورقة الأسبوع المطبوعة: الاسم والسنة وأيام الراحة والنهارده */
+  today: string;
+  studentName?: string;
+  stageLabel?: string;
+  daysOff?: number[];
   /** مواد أبوابها تقديرية لأن فهرس كتاب الوزارة مش منشور */
   estimatedSubjects: number;
   onDelete: () => void;
@@ -16,7 +30,7 @@ interface PlanScreenProps {
 }
 
 /** جدول المذاكرة كامل: قائمة يوم بيوم على الموبايل، مش جدول بيتسحب أفقي */
-export const PlanScreen: React.FC<PlanScreenProps> = ({ plan, isArabic, progress, estimatedSubjects, onDelete, onToggleSession, onRebuild }) => {
+export const PlanScreen: React.FC<PlanScreenProps> = ({ plan, isArabic, progress, today, studentName, stageLabel, daysOff, estimatedSubjects, onDelete, onToggleSession, onRebuild }) => {
   const days = plan
     ? Array.from(new Set(plan.sessions.map(s => s.date))).sort()
     : [];
@@ -41,7 +55,7 @@ export const PlanScreen: React.FC<PlanScreenProps> = ({ plan, isArabic, progress
                 <p className="text-sm text-slate-600 font-bold">{isArabic ? 'لسه ما اتظبطش جدولك' : 'No schedule yet'}</p>
                 <button
                   onClick={() => onRebuild()}
-                  className="px-5 py-2.5 rounded-xl bg-brand-blue text-white text-xs font-bold"
+                  className="min-h-[44px] px-5 py-2.5 rounded-xl bg-brand-blue text-white text-xs font-bold"
                 >
                   {isArabic ? 'اختار سنتك وابدأ' : 'Pick your year & start'}
                 </button>
@@ -52,7 +66,7 @@ export const PlanScreen: React.FC<PlanScreenProps> = ({ plan, isArabic, progress
                 <div className="panel rounded-3xl border border-slate-200 p-5 space-y-4">
                   <div className="flex items-start justify-between gap-3">
                     <div className="min-w-0">
-                      <h2 className="text-sm sm:text-base font-bold text-slate-900 truncate">{plan.bookTitle}</h2>
+                      <h2 className="text-sm sm:text-base font-bold text-slate-900 break-words">{plan.bookTitle}</h2>
                       <p className="text-[11px] text-slate-500 mt-0.5">
                         {plan.subject} • {plan.chapters.length} {isArabic ? 'باب' : 'topics'} •{' '}
                         {plan.dailyMinutes / 60} {isArabic ? 'ساعة/يوم' : 'h/day'}
@@ -60,7 +74,7 @@ export const PlanScreen: React.FC<PlanScreenProps> = ({ plan, isArabic, progress
                     </div>
                     <button
                       onClick={onDelete}
-                      className="p-2 rounded-xl bg-red-50/60 text-red-700 border border-red-300/30 shrink-0"
+                      className="min-h-[44px] min-w-[44px] inline-flex items-center justify-center rounded-xl bg-red-50/60 text-red-700 border border-red-300/30 shrink-0"
                       aria-label={isArabic ? 'حذف الخطة' : 'Delete plan'}
                       title={isArabic ? 'حذف الخطة' : 'Delete plan'}
                     >
@@ -73,7 +87,14 @@ export const PlanScreen: React.FC<PlanScreenProps> = ({ plan, isArabic, progress
                       <span className="text-slate-500">{isArabic ? 'تقدم الخطة' : 'Plan progress'}</span>
                       <span className="font-bold text-brand-blue-dark">{progress}%</span>
                     </div>
-                    <div className="w-full bg-slate-100 h-2.5 rounded-full overflow-hidden">
+                    <div
+                      className="w-full bg-slate-100 h-2.5 rounded-full overflow-hidden"
+                      role="progressbar"
+                      aria-label={isArabic ? 'تقدم الخطة' : 'Plan progress'}
+                      aria-valuemin={0}
+                      aria-valuemax={100}
+                      aria-valuenow={Math.round(progress)}
+                    >
                       <div
                         className="bg-gradient-to-r from-brand-blue to-emerald-400 h-full transition-all duration-500"
                         style={{ width: `${progress}%` }}
@@ -125,6 +146,33 @@ export const PlanScreen: React.FC<PlanScreenProps> = ({ plan, isArabic, progress
                   </div>
                 )}
 
+                {/* أسبوعك على ورقة: طباعة A4 + مشاركة نصية */}
+                <React.Suspense
+                  fallback={
+                    <LazyCardFallback isArabic={isArabic} labelAr="ورقة أسبوعك" labelEn="your printable week" />
+                  }
+                >
+                <PrintableWeek
+                  plan={plan}
+                  today={today}
+                  isArabic={isArabic}
+                  studentName={studentName}
+                  stageLabel={stageLabel}
+                  daysOff={daysOff}
+                />
+                </React.Suspense>
+
+                {/* الخطة في تقويم الموبايل: ملف .ics بتنبيهات */}
+                <LazyCardBoundary isArabic={isArabic} labelAr="تصدير التقويم" labelEn="Calendar export">
+                <React.Suspense
+                  fallback={
+                    <LazyCardFallback isArabic={isArabic} labelAr="تصدير التقويم" labelEn="calendar export" />
+                  }
+                >
+                <CalendarExportCard plan={plan} today={today} isArabic={isArabic} />
+                </React.Suspense>
+                </LazyCardBoundary>
+
                 {/* Full schedule grouped by date */}
                 <div className="panel rounded-3xl border border-slate-200 p-5 space-y-3">
                   <div className="flex items-center justify-between gap-2">
@@ -142,7 +190,7 @@ export const PlanScreen: React.FC<PlanScreenProps> = ({ plan, isArabic, progress
                       return (
                         <section key={date} aria-label={date}>
                           <div className="sticky top-0 z-10 flex items-baseline justify-between gap-2 bg-surface/95 py-1">
-                            <span className="text-[11px] font-black text-slate-700">{formatDateAr(date)}</span>
+                            <h4 className="text-[11px] font-black text-slate-700">{formatDateAr(date)}</h4>
                             <span className="text-[10px] text-slate-500">
                               {done}/{daySessions.length} · {minutes} {isArabic ? 'دقيقة' : 'min'}
                             </span>
@@ -154,7 +202,8 @@ export const PlanScreen: React.FC<PlanScreenProps> = ({ plan, isArabic, progress
                                 <li key={session.id}>
                                   <button
                                     onClick={() => onToggleSession(session)}
-                                    className={`w-full p-2.5 rounded-xl border text-start flex items-center gap-2.5 ${
+                                    aria-pressed={session.isCompleted}
+                                    className={`w-full min-h-[44px] p-2.5 rounded-xl border text-start flex items-center gap-2.5 ${
                                       session.isCompleted ? 'bg-slate-50/40 border-emerald-300/25' : 'bg-slate-50 border-slate-200'
                                     }`}
                                   >

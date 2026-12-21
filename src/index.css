@@ -248,6 +248,14 @@
 @tailwind components;
 @tailwind utilities;
 
+/* تباين النص الخافت: قيمة Maia الأصلية (0.56) بتدي 4.6:1 على الأبيض
+   بس 4.1:1 على سطح slate-50 المطفأ، وهو مكان أغلب النصوص الصغيرة.
+   0.52 بتعدّي 4.5:1 على السطحين من غير ما تغيّر هوية اللون.
+   بره أي @layer عشان يغلب تعريف maia.css غير المطبّق. */
+:root {
+  --muted-foreground: oklch(0.52 0.021 213.5);
+}
+
 :root {
   /* الخط الشغال. غيّر السطر ده (أو حط data-font على <html>) وخلاص */
   --font-app: 'IBM Plex Sans Arabic', 'Cairo', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -327,6 +335,19 @@ button, a {
   touch-action: manipulation;
 }
 
+/* مساحة لمس الحقول ٤٤px على الأقل مهما كان الحشو المكتوب في الشاشة:
+   خانات py-2.5 بخط صغير كانت بتطلع ٣٦px. الملف المخفي والتشيك بوكس بره. */
+input:not([type='checkbox']):not([type='radio']):not([type='file']):not([type='hidden']),
+select,
+textarea {
+  min-height: 44px;
+}
+
+/* كلمة عربية طويلة أو رابط طويل ما يزقّش الشاشة أفقياً على ٣٦٠px */
+body {
+  overflow-wrap: break-word;
+}
+
 /* Hide scrollbars on horizontal tab strips */
 .scrollbar-none {
   scrollbar-width: none;
@@ -369,7 +390,8 @@ body { line-height: 1.7; }
 .focus-card {
   --fc-bg: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%);
   --fc-ink: #FFFFFF;
-  --fc-muted: rgba(255, 255, 255, 0.82);
+  /* 0.92 مش 0.82: النص الصغير على أزرق #2563EB محتاجها عشان يعدّي 4.5:1 */
+  --fc-muted: rgba(255, 255, 255, 0.92);
   --fc-border: rgba(255, 255, 255, 0.24);
   --fc-ring: #FFFFFF;
   --fc-track: rgba(255, 255, 255, 0.22);
@@ -403,5 +425,91 @@ body { line-height: 1.7; }
     animation-iteration-count: 1 !important;
     transition-duration: 0.1ms !important;
     scroll-behavior: auto !important;
+  }
+}
+
+/* ------------------------------------------------------------------
+   خطة الأسبوع على ورقة (PrintableWeek): الورقة بتترسم بره #root
+   ومش بتظهر على الشاشة أبداً. في الطباعة، لو الورقة موجودة (تبويب
+   «خطتي» مفتوح) بنخفي واجهة التطبيق كلها ونطبع الجدول بس على A4.
+   ------------------------------------------------------------------ */
+.pw-sheet { display: none; }
+
+@media print {
+  @page { size: A4 portrait; margin: 12mm; }
+  body:has(.pw-sheet) #root,
+  body:has(.pw-sheet) #boot { display: none !important; }
+  body:has(.pw-sheet) { background: #fff !important; }
+
+  .pw-sheet {
+    display: block;
+    font-family: 'Cairo', system-ui, sans-serif;
+    color: #0F172A;
+    font-size: 11pt;
+    line-height: 1.5;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .pw-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    border-bottom: 2.5px solid #1D4ED8;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+  }
+  .pw-head h1 { font-size: 20pt; font-weight: 700; margin: 0; }
+  .pw-who { margin: 2px 0 0; font-size: 11pt; color: #334155; }
+  .pw-range { margin: 4px 0 0; text-align: end; font-size: 10.5pt; color: #334155; }
+
+  .pw-table { width: 100%; border-collapse: collapse; }
+  .pw-table th, .pw-table td {
+    border: 1px solid #CBD5E1;
+    padding: 6px 8px;
+    vertical-align: top;
+    text-align: start;
+  }
+  .pw-table thead th { background: #EFF6FF; font-size: 10.5pt; }
+  .pw-table tbody tr { page-break-inside: avoid; }
+  .pw-day-col { width: 22%; }
+  .pw-min-col { width: 12%; }
+  .pw-day strong { display: block; font-size: 11.5pt; }
+  .pw-day span { display: block; font-size: 9.5pt; color: #64748B; }
+  .pw-today { background: #EFF6FF; }
+  .pw-today-tag {
+    display: inline-block !important;
+    margin-top: 3px;
+    padding: 0 7px;
+    border: 1px solid #2563EB;
+    border-radius: 999px;
+    color: #1D4ED8 !important;
+    font-weight: 700;
+  }
+  .pw-rest { color: #64748B; }
+  .pw-sessions { list-style: none; margin: 0; padding: 0; }
+  .pw-sessions li { display: flex; align-items: flex-start; gap: 7px; padding: 2px 0; }
+  .pw-box {
+    flex: none;
+    width: 13px; height: 13px;
+    margin-top: 4px;
+    border: 1.5px solid #334155;
+    border-radius: 3px;
+    font-size: 11px;
+    line-height: 12px;
+    text-align: center;
+    color: #047857;
+    font-weight: 700;
+  }
+  .pw-done .pw-session-text { color: #64748B; text-decoration: line-through; }
+  .pw-kind { color: #64748B; font-size: 9.5pt; }
+  .pw-late { color: #B45309; font-weight: 700; font-size: 9.5pt; }
+  .pw-min { text-align: center; font-weight: 700; }
+  .pw-foot {
+    margin-top: 10px;
+    padding-top: 6px;
+    border-top: 1px solid #CBD5E1;
+    font-size: 9.5pt;
+    color: #64748B;
   }
 }

@@ -1,5 +1,5 @@
 {
-  "name": "SSP",
+  "name": "SSP مخطط الدراسة",
   "short_name": "SSP",
   "description": "SSP — مخطط الدراسة ومتابعة الطلاب",
   "lang": "ar",
@@ -8,11 +8,84 @@
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#F6F3EB",
+  "background_color": "#F7F8FB",
   "theme_color": "#FFFFFF",
   "icons": [
-    { "src": "/brand/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "/brand/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "/brand/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "/brand/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/brand/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/brand/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "/",
+  "categories": [
+    "education"
+  ],
+  "shortcuts": [
+    {
+      "name": "النهاردة",
+      "short_name": "النهاردة",
+      "description": "افتح جلسات النهاردة على طول",
+      "url": "/?tab=today",
+      "icons": [
+        {
+          "src": "/brand/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "تركيز",
+      "short_name": "تركيز",
+      "description": "افتح كارت التركيز وابدأ جلستك",
+      "url": "/?tab=focus",
+      "icons": [
+        {
+          "src": "/brand/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "خطتي",
+      "short_name": "خطتي",
+      "description": "افتح خطة المذاكرة كلها",
+      "url": "/?tab=plan",
+      "icons": [
+        {
+          "src": "/brand/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "أسئلتي",
+      "short_name": "أسئلتي",
+      "description": "افتح الأسئلة والاختبار السريع",
+      "url": "/?tab=questions",
+      "icons": [
+        {
+          "src": "/brand/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
   ]
 }

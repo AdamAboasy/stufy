@@ -134,3 +134,17 @@ export const patchFromQuestion = (original: GeneratedQuestion, edited: Generated
 
 export const hasPatch = (patch?: QuestionPatch | null): boolean =>
   !!patch && Object.keys(patch).length > 0;
+
+/**
+ * حقول السؤال اللي المدرس ضافه، عشان أي كتابة فوق مستنده (قرار جديد أو
+ * تراجع إدارة) تحافظ عليه: الكتابة بتبدّل المستند كله، فمن غير الحقول دي
+ * علامة custom والسؤال نفسه بيتمسحوا والسؤال بيختفي من الدرس في صمت.
+ * مستند مش custom (أو custom من غير سؤال) بيرجع فاضي، من غير مفاتيح
+ * undefined.
+ */
+export const customQuestionFields = (
+  existing: { custom?: unknown; question?: GeneratedQuestion } | null | undefined
+): { custom: true; question: GeneratedQuestion } | Record<string, never> =>
+  existing?.custom && existing.question
+    ? { custom: true, question: existing.question }
+    : {};

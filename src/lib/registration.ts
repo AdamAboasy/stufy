@@ -29,14 +29,33 @@ export const emptyDraft = (): RegistrationDraft => ({
   stage: '', hours: 0, plan: '', months: 3, nameAr: '', nameEn: '', gender: '', phone: '', email: '', password: '', password2: '', activationCode: ''
 });
 
-/** توحيد شكل الكود: مسافات برّا، وحروف كابيتال (معرّف مستند الكود كابيتال) */
-export const cleanActivationCode = (v: string): string => (v || '').trim().toUpperCase();
+/** أرقام عربية مشرقية (٠١٢٣) وفارسية (۰۱۲۳) بتتكتب كتير على موبايلات مصر */
+export const toLatinDigits = (v: string): string =>
+  v.replace(/[٠-٩۰-۹]/g, ch => String('٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹'.indexOf(ch) % 10));
 
-export const cleanPhone = (v: string): string => v.replace(/[\s-]/g, '');
+/**
+ * توحيد شكل الكود: حروف كابيتال (معرّف مستند الكود كابيتال)، وأرقام عربية
+ * بتتحول لاتينية، ومسافات/حروف تحكم اتنسخت من واتساب بتتشال من أي مكان.
+ */
+export const cleanActivationCode = (v: string): string =>
+  toLatinDigits(v || '')
+    .replace(/[\s\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]/g, '')
+    .toUpperCase();
+
+export const cleanPhone = (v: string): string => toLatinDigits(v).replace(/[\s-]/g, '');
 export const isValidPhone = (v: string): boolean => /^\+?\d{10,15}$/.test(cleanPhone(v));
 export const isValidEmail = (v: string): boolean => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim());
 const hasArabic = (v: string) => /[؀-ۿ]/.test(v);
 const hasLatin = (v: string) => /[A-Za-z]/.test(v);
+
+const KNOWN_PLANS = ['Free', 'Basic', 'Pro', 'Elite'];
+const KNOWN_MONTHS = [1, 3, 6, 10, 12];
+
+/** خطوة من رابط أو مسودة: عدد صحيح ١-٤ بس، غير كده مفيش خطوة */
+export const parseRegStep = (raw: unknown): RegStep | null => {
+  const n = typeof raw === 'number' ? raw : typeof raw === 'string' && raw.trim() ? Number(raw) : NaN;
+  return Number.isInteger(n) && n >= 1 && n <= 4 ? (n as RegStep) : null;
+};
 
 export type RegError = 'stage' | 'hours' | 'plan' | 'nameAr' | 'nameEn' | 'gender' | 'phone' | 'email' | 'password' | 'password2' | null;
 
@@ -44,10 +63,15 @@ export type RegError = 'stage' | 'hours' | 'plan' | 'nameAr' | 'nameEn' | 'gende
 export const firstStepError = (step: RegStep, d: RegistrationDraft): RegError => {
   if (step === 1) return d.stage ? null : 'stage';
   if (step === 2) return d.hours >= 1 && d.hours <= 10 && Number.isInteger(d.hours) ? null : 'hours';
-  // الباقة آخر خطوة، والكود اختياري: اختيار الباقة مطلوب، الكود مش شرط
-  if (step === 4) return d.plan ? null : 'plan';
-  if (!d.nameAr.trim() || !hasArabic(d.nameAr)) return 'nameAr';
-  if (!d.nameEn.trim() || !hasLatin(d.nameEn)) return 'nameEn';
+  // الباقة آخر خطوة، والكود اختياري: اختيار الباقة مطلوب، الكود مش شرط.
+  // والباقة والمدة لازم يكونوا من اللي بيتباع فعلاً، مش أي نص في المسودة.
+  if (step === 4) {
+    if (!KNOWN_PLANS.includes(d.plan)) return 'plan';
+    if (d.plan !== 'Free' && !KNOWN_MONTHS.includes(d.months)) return 'plan';
+    return null;
+  }
+  if (!d.nameAr.trim() || !hasArabic(d.nameAr) || hasLatin(d.nameAr)) return 'nameAr';
+  if (!d.nameEn.trim() || !hasLatin(d.nameEn) || hasArabic(d.nameEn)) return 'nameEn';
   if (!d.gender) return 'gender';
   if (!isValidPhone(d.phone)) return 'phone';
   if (!isValidEmail(d.email)) return 'email';

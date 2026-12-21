@@ -12,7 +12,7 @@ before(async () => {
   // projectId فريد للملف: الملفات بتشتغل بالتوازي على نفس الـemulator
   env = await createRulesEnv(import.meta.url);
 });
-after(async () => env.cleanup());
+after(async () => env?.cleanup());
 
 const student = (uid, extra = {}) => ({
   ownerUid: uid, email: `${uid}@x.com`, studentId: uid, fullName: 'Name', isAdmin: false,

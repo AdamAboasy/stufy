@@ -26,6 +26,7 @@ import {
 import { db, auth, COLLECTIONS } from './firebase';
 import { PlanUsage, Student, StudentPresence } from '../types';
 import { toLocalIsoDate, withDerivedStats } from './studentStats';
+import { setPendingWrites } from './offline';
 
 /** كل قراءة بتمرّ هنا: الإحصائيات بتتحسب من الخطة الفعلية (مش أصفار قديمة) */
 const hydrate = (data: unknown, id: string): Student =>
@@ -85,14 +86,28 @@ export const subscribeStudentById = (
   id: string,
   onData: (student: Student | null) => void,
   onError?: (error: unknown) => void
-): (() => void) =>
-  onSnapshot(
+): (() => void) => {
+  const unsubscribe = onSnapshot(
     doc(db, COLLECTIONS.students, id),
+    { includeMetadataChanges: true },
     snapshot => {
+      // صدق المزامنة: البانر بيقول «لسه بتتزامن» لحد ما Firestore نفسه
+      // يؤكد إن الطابور فضي، ومش بيقول «اتزامنت» قبلها أبداً.
+      setPendingWrites(snapshot.metadata.hasPendingWrites);
       onData(snapshot.exists() ? hydrate(snapshot.data(), snapshot.id) : null);
     },
-    error => onError?.(error)
+    error => {
+      // مفيش اشتراك شغال يعني مفيش دليل على كتابات معلّقة: من غير التصفير
+      // ده البانر يفضل يقول «بتتزامن» للأبد بعد خطأ أو خروج
+      setPendingWrites(false);
+      onError?.(error);
+    }
   );
+  return () => {
+    setPendingWrites(false);
+    unsubscribe();
+  };
+};
 
 /* ------------------------------------------------------------------ */
 /*  Reads (always from the server for auth-critical lookups)           */

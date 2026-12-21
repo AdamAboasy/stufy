@@ -1,7 +1,7 @@
 <div align="center">
   <img src="public/brand/main-logo.svg" alt="SSP" width="380" />
   <h1>SSP — Smart Study Planner</h1>
-  <p><strong>A study planner for Egyptian secondary-school students: the ministry curriculum, split into daily sessions, with a teacher-facing view of who is falling behind.</strong></p>
+  <p><strong>A study planner for Egyptian secondary-school students: the ministry curriculum, split into daily sessions, with early warnings and quiz results going to the guardian when guardian reporting is in the student's plan, and to the student otherwise.</strong></p>
   <p><a href="https://study-psi-ashen.vercel.app/">Live app</a> · <a href="#run-it-locally">Run it locally</a> · <a href="#deploy">Deploy</a></p>
 </div>
 
@@ -9,7 +9,7 @@
 
 ## What it is
 
-SSP turns an official school year into a plan a student can actually follow. It ships the Ministry of Education book indexes for **216 textbooks** across three systems (general, Al-Azhar, baccalaureate) and six grades, maps every lesson to the pages it occupies, and spreads the year over the days the student actually has. The student sees one session a day, not a syllabus. The teacher sees who stopped.
+SSP turns an official school year into a plan a student can actually follow. It ships the Ministry of Education book indexes for **216 textbooks** across three systems (general, Al-Azhar, baccalaureate) and six grades, maps every lesson to the pages it occupies, and spreads the year over the days the student actually has. The student sees one session a day, not a syllabus. Teachers only review and add questions; they are not linked to students.
 
 It is built for Arabic first, RTL by default, and it works on a phone as an installable app.
 
@@ -22,9 +22,15 @@ It is built for Arabic first, RTL by default, and it works on a phone as an inst
 
 **For the student**
 - A four-step sign-up that asks the questions that decide the curriculum: stage, language track, education system, stream or baccalaureate track, and second language.
-- The year's curriculum from the ministry book indexes, split into daily sessions by study hours and rest days.
+- The year's curriculum from the ministry book indexes, split into daily sessions by study hours and rest days, with automatic replanning and spaced review (3/7/21 days) from real completions.
+- A focus timer, study streak, end-of-session quiz, lesson weakness signals, early warning, and a 7-day rescue plan.
+- A mistake notebook with review flashcards, mixed exam simulation, placement diagnostic, lesson search, mastery map, and offline question packs for the week.
+- Daily quest, weekly challenge and review, shareable progress card, printable week, calendar export, lesson notes, and a study buddy check-in with a local streak and no backend.
 - Reminders at the student's own time, one a day, with a window rather than a nag.
 - A three-day trial that starts without an activation code.
+
+**For the guardian**
+- Quiz results, early warnings, and a weekly digest when guardian reporting is in the student's plan; otherwise they belong to the student.
 
 **For the teacher and the admin**
 - Student monitoring: KPIs, search by name, phone or student ID, and filters by plan and account state.
@@ -75,6 +81,8 @@ All of these are documented with their purpose in [`.env.example`](.env.example)
 ## Deploy
 
 The app deploys to **Vercel** from `main`; every push builds and publishes `study-psi-ashen.vercel.app`. Firestore rules deploy with `firebase deploy --only firestore:rules`.
+
+The overnight work of 2026-12-21 is summarized, with its data fields, rules to deploy, emulator/CI checks, manual device checks, and open decisions, in [docs/OVERNIGHT-2026-12-21.md](docs/OVERNIGHT-2026-12-21.md) (Arabic). It is local work until it is pushed, reviewed, and deployed.
 
 Two things worth knowing:
 

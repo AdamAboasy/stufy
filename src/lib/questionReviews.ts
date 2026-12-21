@@ -21,7 +21,7 @@ import {
   where
 } from 'firebase/firestore';
 import { db } from './firebase';
-import { type ActorRole, type QuestionChange, type QuestionPatch, type QuestionReview, type ReviewStatus } from './reviewMerge';
+import { customQuestionFields, type ActorRole, type QuestionChange, type QuestionPatch, type QuestionReview, type ReviewStatus } from './reviewMerge';
 import { subjectOfBook } from './subjects';
 import type { GeneratedQuestion } from './questions';
 
@@ -115,6 +115,10 @@ export const commitReview = async (input: CommitInput): Promise<CommitResult> =>
       if (input.customQuestion) {
         data.custom = true;
         data.question = input.customQuestion;
+      } else if (snap.exists()) {
+        // قرار على سؤال مدرس ضافه من غير ما اللي بيكتب يبعت السؤال نفسه:
+        // بنحافظ على اللي في المستند بدل ما نمسحه
+        Object.assign(data, customQuestionFields(snap.data()));
       }
 
       transaction.set(reviewRef, data);
@@ -123,7 +127,9 @@ export const commitReview = async (input: CommitInput): Promise<CommitResult> =>
         bookKey: input.bookKey,
         subject,
         lessonId: input.lessonId,
-        action: input.customQuestion ? 'edited' : input.status,
+        // الإضافة بتيجي بحالة edited أصلًا، فالحالة هي الفعل دايمًا:
+        // تأكيد سؤال مضاف ما يتسجلش تعديل
+        action: input.status,
         before: existingPatch,
         after: nextPatch,
         teacherUid: input.teacherUid,
@@ -171,6 +177,8 @@ export const revertChange = async (
         updatedAt: now
       };
       if (restored) data.patch = restored;
+      // التراجع بيرجّع التعديل، مش بيمسح سؤال المدرس المضاف نفسه
+      if (snap.exists()) Object.assign(data, customQuestionFields(snap.data()));
       transaction.set(reviewRef, data);
       transaction.set(changeRef, {
         questionId: change.questionId,

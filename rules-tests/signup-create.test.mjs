@@ -11,7 +11,7 @@ before(async () => {
   // projectId فريد للملف: الملفات بتشتغل بالتوازي على نفس الـemulator
   env = await createRulesEnv(import.meta.url);
 });
-after(async () => env.cleanup());
+after(async () => env?.cleanup());
 beforeEach(async () => {
   await env.clearFirestore();
   await env.withSecurityRulesDisabled(async ctx => {

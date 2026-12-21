@@ -234,7 +234,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
             <option value="ALL">{isArabic ? 'جميع الباقات' : 'All Plans'}</option>
             <option value="Free">مجاني</option>
             <option value="Basic">شاطر</option>
-            <option value="Pro">دحيح (٦ مواد)</option>
+            <option value="Pro">دحيح (كل المواد)</option>
             <option value="Elite VIP">دحيح (٨ مواد)</option>
             <option value="Elite">بطل (كل المواد)</option>
           </select>
@@ -413,7 +413,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                 >
                   <option value="Free">مجاني</option>
                   <option value="Basic">شاطر</option>
-                  <option value="Pro">دحيح (٦ مواد) — موصى به</option>
+                  <option value="Pro">دحيح (كل المواد) — موصى به</option>
                   <option value="Elite">بطل (كل المواد)</option>
                 </select>
               </div>
