@@ -123,3 +123,142 @@ export const secondsToUnlock = (elapsedSeconds: number, sessionMinutes: number):
 /** الوقت المتراكم في الجلسة عبر البدء/الإيقاف/الاستكمال. */
 export const elapsedSeconds = (startedAt: number, now: number, pausedMs: number): number =>
   Math.max(0, Math.floor((now - startedAt - Math.max(0, pausedMs)) / 1000));
+
+/* ------------------------------------------------------------------ */
+/*  بريسيتس التركيز والراحة + حفظ المؤقت عبر الريفريش                    */
+/* ------------------------------------------------------------------ */
+
+export interface FocusPreset {
+  id: 'pomodoro' | 'deep';
+  focusMinutes: number;
+  breakMinutes: number;
+}
+
+/** بومودورو كلاسيكي، وتركيز عميق للجلسات الطويلة */
+export const FOCUS_PRESETS: FocusPreset[] = [
+  { id: 'pomodoro', focusMinutes: 25, breakMinutes: 5 },
+  { id: 'deep', focusMinutes: 50, breakMinutes: 10 }
+];
+
+/** راحة متناسبة مع طول التركيز: ٥ دقايق لكل ٢٥، بحد أدنى ٣ وأقصى ١٥ */
+export const breakMinutesFor = (focusMinutes: number): number => {
+  const m = Number(focusMinutes);
+  if (!Number.isFinite(m) || m <= 0) return 5;
+  return Math.min(15, Math.max(3, Math.round(m / 5)));
+};
+
+export type TimerPhase = 'idle' | 'running' | 'paused' | 'done';
+export type TimerMode = 'focus' | 'break';
+
+/**
+ * لقطة المؤقت اللي بتتحفظ على الجهاز (localStorage) عشان الريفريش
+ * أو قفل التاب ما يضيّعش الجلسة. كلها أرقام وسلاسل بسيطة.
+ */
+export interface TimerSnapshot {
+  v: 1;
+  sessionId: string;
+  phase: Exclude<TimerPhase, 'idle'>;
+  mode: TimerMode;
+  /** موعد انتهاء الشريحة الحالية (ms) لو شغالة */
+  endsAt: number;
+  /** الثواني الباقية لو متوقفة */
+  pausedLeft: number;
+  /** طول الشريحة الحالية بالثواني (لشريط التقدم) */
+  totalSeconds: number;
+  /** وقت المذاكرة المتراكم قبل الشريحة الحالية (ms)، الراحة مش بتتحسب */
+  studiedMs: number;
+  /** بداية شريحة التركيز الشغالة (ms) أو null */
+  segmentStartedAt: number | null;
+  breakMinutes: number;
+  micro: boolean;
+  savedAt: number;
+}
+
+const SNAPSHOT_MAX_AGE_MS = 12 * 60 * 60 * 1000;
+
+/** تحقق صارم من لقطة مقروءة من التخزين: أي حاجة مش مظبوطة ترجع null */
+export const parseTimerSnapshot = (raw: string | null): TimerSnapshot | null => {
+  if (!raw) return null;
+  try {
+    const o = JSON.parse(raw) as Partial<TimerSnapshot>;
+    if (o.v !== 1 || typeof o.sessionId !== 'string' || !o.sessionId) return null;
+    if (!['running', 'paused', 'done'].includes(o.phase as string)) return null;
+    if (!['focus', 'break'].includes(o.mode as string)) return null;
+    const nums = [o.endsAt, o.pausedLeft, o.totalSeconds, o.studiedMs, o.breakMinutes, o.savedAt];
+    if (!nums.every(n => typeof n === 'number' && Number.isFinite(n) && n >= 0)) return null;
+    if ((o.totalSeconds as number) <= 0 || (o.totalSeconds as number) > 4 * 3600) return null;
+    if ((o.pausedLeft as number) > (o.totalSeconds as number)) return null;
+    if ((o.breakMinutes as number) > 60) return null;
+    // وقت مذاكرة متراكم أكتر من يوم مش لقطة حقيقية
+    if ((o.studiedMs as number) > 24 * 3600 * 1000) return null;
+    if (
+      o.segmentStartedAt !== null &&
+      (typeof o.segmentStartedAt !== 'number' ||
+        !Number.isFinite(o.segmentStartedAt) ||
+        o.segmentStartedAt < 0)
+    ) return null;
+    return {
+      v: 1,
+      sessionId: o.sessionId,
+      phase: o.phase as TimerSnapshot['phase'],
+      mode: o.mode as TimerMode,
+      endsAt: o.endsAt as number,
+      pausedLeft: o.pausedLeft as number,
+      totalSeconds: o.totalSeconds as number,
+      studiedMs: o.studiedMs as number,
+      segmentStartedAt: o.segmentStartedAt ?? null,
+      breakMinutes: o.breakMinutes as number,
+      micro: o.micro === true,
+      savedAt: o.savedAt as number
+    };
+  } catch {
+    return null;
+  }
+};
+
+export interface RestoredTimer {
+  phase: Exclude<TimerPhase, 'idle'>;
+  mode: TimerMode;
+  endsAt: number;
+  pausedLeft: number;
+  totalSeconds: number;
+  studiedMs: number;
+  segmentStartedAt: number | null;
+  breakMinutes: number;
+  micro: boolean;
+}
+
+/**
+ * استرجاع اللقطة عند فتح اللوحة:
+ * - جلسة مختلفة أو لقطة قديمة (أكتر من ١٢ ساعة) بتترمي.
+ * - شريحة خلصت وانت قافل بترجع «done» ووقت مذاكرتها بيتحسب لحد موعد انتهائها بس.
+ */
+export const restoreTimer = (
+  snapshot: TimerSnapshot | null,
+  sessionId: string | null,
+  now: number
+): RestoredTimer | null => {
+  if (!snapshot || !sessionId || snapshot.sessionId !== sessionId) return null;
+  if (now - snapshot.savedAt > SNAPSHOT_MAX_AGE_MS) return null;
+  // لقطة محفوظة في المستقبل (ساعة جهاز اتلخبطت) ما تترجعش
+  if (snapshot.savedAt - now > 5 * 60 * 1000) return null;
+  const base: RestoredTimer = {
+    phase: snapshot.phase,
+    mode: snapshot.mode,
+    endsAt: snapshot.endsAt,
+    pausedLeft: snapshot.pausedLeft,
+    totalSeconds: snapshot.totalSeconds,
+    studiedMs: snapshot.studiedMs,
+    segmentStartedAt: snapshot.segmentStartedAt,
+    breakMinutes: snapshot.breakMinutes,
+    micro: snapshot.micro
+  };
+  if (snapshot.phase === 'running' && snapshot.endsAt <= now) {
+    const segmentMs =
+      snapshot.mode === 'focus' && snapshot.segmentStartedAt !== null
+        ? Math.max(0, snapshot.endsAt - snapshot.segmentStartedAt)
+        : 0;
+    return { ...base, phase: 'done', pausedLeft: 0, studiedMs: snapshot.studiedMs + segmentMs, segmentStartedAt: null };
+  }
+  return base;
+};

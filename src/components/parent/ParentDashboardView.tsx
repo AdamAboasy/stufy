@@ -21,6 +21,12 @@ import {
   type ReportPeriod
 } from '../../lib/parentReport';
 import { planInfo, effectivePlan } from '../../lib/plans';
+import { weaknessAudience } from '../../lib/lessonWeakness';
+import { LessonWeaknessCard } from '../LessonWeaknessCard';
+import { computeEarlyWarning, earlyWarningAudience } from '../../lib/earlyWarning';
+import { EarlyWarningCard } from '../EarlyWarningCard';
+import { ProgressCardPanel } from '../ProgressCardPanel';
+import { GuardianDigestCard } from '../GuardianDigestCard';
 
 interface Props {
   parent: ParentAccount | null;
@@ -51,6 +57,17 @@ export const ParentDashboardView: React.FC<Props> = ({ parent, student, isArabic
     [student, period, today, isArabic]
   );
   const snapshot = useMemo(() => planSnapshot(student, today), [student, today]);
+  const earlyWarning = useMemo(
+    () =>
+      computeEarlyWarning({
+        sessions: student?.generatedPlan?.sessions,
+        today,
+        daysOff: student?.studyProfile?.daysOff ?? student?.reminder?.restDays,
+        planStartDate: student?.generatedPlan?.startDate,
+        activityDates: (student?.quizResults || []).map(q => q.at)
+      }),
+    [student, today]
+  );
 
   const parentName = parent ? parentDisplayName(parent.nameAr, parent.nameEn, isArabic) : '';
   const studentName = student
@@ -87,7 +104,7 @@ export const ParentDashboardView: React.FC<Props> = ({ parent, student, isArabic
             <button
               type="button"
               onClick={onLogout}
-              className="inline-flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-50 hover:bg-slate-200 text-slate-600 border border-slate-300/60"
+              className="inline-flex min-h-[44px] items-center gap-2 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-50 hover:bg-slate-200 text-slate-600 border border-slate-300/60"
             >
               <LogOut aria-hidden="true" className="w-3.5 h-3.5" />
               <span>{isArabic ? 'خروج' : 'Sign out'}</span>
@@ -125,7 +142,7 @@ export const ParentDashboardView: React.FC<Props> = ({ parent, student, isArabic
                     <span>
                       {isArabic ? 'الامتحان' : 'Exam'}: {snapshot.examDate}
                       {snapshot.daysToExam !== null && (
-                        <span className="text-slate-400">
+                        <span className="text-slate-500">
                           {' '}
                           ({isArabic ? `فاضل ${snapshot.daysToExam} يوم` : `${snapshot.daysToExam} days left`})
                         </span>
@@ -188,6 +205,38 @@ export const ParentDashboardView: React.FC<Props> = ({ parent, student, isArabic
               )}
             </section>
 
+            {/* إنذار مبكر لولي الأمر بس، وطالما متابعته مشمولة في باقة الطالب.
+                لو مش مشمولة، الكارت بيظهر للطالب نفسه في شاشة النهاردة بدل هنا.
+                مش بيروح للمدرس: المدرس بيراجع وبيضيف أسئلة بس. */}
+            {earlyWarningAudience(student) === 'guardian' && (
+              <EarlyWarningCard
+                warning={earlyWarning}
+                isArabic={isArabic}
+                audience="guardian"
+                studentName={studentName}
+                showWhenOk
+              />
+            )}
+
+            {/* ملخص الأسبوع لولي الأمر بس، وطالما تقاريره مشمولة في
+                باقة الطالب. لو مش مشمولة، الملخص بيظهر للطالب نفسه
+                في شاشة النهاردة بدل هنا. المشاركة بيد ولي الأمر. */}
+            {weaknessAudience(student) === 'guardian' && (
+              <GuardianDigestCard
+                sessions={student.generatedPlan?.sessions ?? null}
+                quizResults={student.quizResults}
+                mistakeNotebook={student.mistakeNotebook}
+                today={today}
+                isArabic={isArabic}
+                daysOff={student.studyProfile?.daysOff ?? student.reminder?.restDays ?? []}
+                planStartDate={student.generatedPlan?.startDate}
+                audience="guardian"
+                guardianReportingInPlan={weaknessAudience(student) === 'guardian'}
+                studentName={studentName}
+                stageLabel={stageLabel}
+              />
+            )}
+
             {/* التقارير */}
             <section className="panel rounded-3xl p-5 border border-slate-200 shadow-sm space-y-4">
               <div className="flex items-center justify-between gap-2 flex-wrap">
@@ -195,13 +244,14 @@ export const ParentDashboardView: React.FC<Props> = ({ parent, student, isArabic
                   <ClipboardList aria-hidden="true" className="w-4 h-4 text-brand-blue" />
                   {isArabic ? 'التقارير' : 'Reports'}
                 </h2>
-                <div className="p-1 rounded-xl bg-slate-100 border border-slate-200 flex gap-1">
+                <div className="p-1 rounded-xl bg-slate-100 border border-slate-200 flex flex-wrap gap-1" role="group" aria-label={isArabic ? 'فترة التقرير' : 'Report period'}>
                   {PERIODS.map(p => (
                     <button
                       key={p}
                       type="button"
+                      aria-pressed={period === p}
                       onClick={() => setPeriod(p)}
-                      className={`min-h-[36px] px-3 rounded-lg text-[11px] font-bold transition-colors ${
+                      className={`min-h-[44px] px-3 rounded-lg text-[11px] font-bold transition-colors ${
                         period === p ? 'bg-surface text-slate-900 shadow-sm border border-slate-200' : 'text-slate-600'
                       }`}
                     >
@@ -220,14 +270,14 @@ export const ParentDashboardView: React.FC<Props> = ({ parent, student, isArabic
                   <div className="text-[10px] text-slate-500">{isArabic ? 'جلسات خلصها' : 'Sessions done'}</div>
                   <div className="text-base font-black text-slate-900">
                     {report.done}
-                    <span className="text-xs font-semibold text-slate-400"> / {report.sessions}</span>
+                    <span className="text-xs font-semibold text-slate-500"> / {report.sessions}</span>
                   </div>
                 </div>
                 <div className="rounded-2xl bg-slate-50 border border-slate-200 p-3">
                   <div className="text-[10px] text-slate-500">{isArabic ? 'أيام فيها مذاكرة' : 'Active days'}</div>
                   <div className="text-base font-black text-slate-900">
                     {report.activeDays}
-                    <span className="text-xs font-semibold text-slate-400"> / {report.byDay.length}</span>
+                    <span className="text-xs font-semibold text-slate-500"> / {report.byDay.length}</span>
                   </div>
                 </div>
                 <div className="rounded-2xl bg-slate-50 border border-slate-200 p-3">
@@ -259,14 +309,21 @@ export const ParentDashboardView: React.FC<Props> = ({ parent, student, isArabic
                   <h3 className="text-[11px] font-bold text-slate-600">
                     {isArabic ? 'المذاكرة يوم بيوم' : 'Day by day'}
                   </h3>
-                  <div className="flex items-end gap-1 h-20" dir="ltr">
+                  <div
+                    className="flex items-end gap-1 h-20"
+                    dir="ltr"
+                    role="img"
+                    aria-label={report.byDay
+                      .map(d => (isArabic ? `${d.date}: ${d.minutes} دقيقة` : `${d.date}: ${d.minutes} min`))
+                      .join(isArabic ? '، ' : ', ')}
+                  >
                     {report.byDay.map(d => (
                       <div key={d.date} className="flex-1 flex flex-col items-center justify-end gap-1" title={`${d.date} — ${d.minutes} min`}>
                         <div
                           className={`w-full rounded-t ${d.minutes > 0 ? 'bg-brand-blue' : 'bg-slate-200'}`}
                           style={{ height: `${Math.max(3, Math.round((d.minutes / maxDayMinutes) * 64))}px` }}
                         />
-                        <span className="text-[8px] text-slate-400">{d.date.slice(8)}</span>
+                        <span className="text-[10px] text-slate-500">{d.date.slice(8)}</span>
                       </div>
                     ))}
                   </div>
@@ -283,7 +340,7 @@ export const ParentDashboardView: React.FC<Props> = ({ parent, student, isArabic
                   <ul className="divide-y divide-slate-200 rounded-2xl border border-slate-200 overflow-hidden">
                     {report.bySubject.map(s => (
                       <li key={s.key} className="flex items-center justify-between gap-2 px-3 py-2 text-xs bg-surface-raised">
-                        <span className="font-semibold text-slate-800 truncate">{s.name}</span>
+                        <span className="font-semibold text-slate-800 min-w-0 break-words">{s.name}</span>
                         <span className="text-slate-500 shrink-0">
                           {formatMinutes(s.minutes, isArabic)} · {s.done}/{s.sessions}
                         </span>
@@ -293,12 +350,38 @@ export const ParentDashboardView: React.FC<Props> = ({ parent, student, isArabic
                 </div>
               )}
 
-              <p className="text-[10px] text-slate-400 leading-relaxed">
+              <p className="text-[10px] text-slate-500 leading-relaxed">
                 {isArabic
                   ? 'الأرقام دي من جدول الطالب نفسه: وقت المذاكرة = دقايق الجلسات اللي علّم عليها إنها خلصت. التطبيق مش بيسجّل وقت مذاكرة بالثانية ولا إجابة سؤال بسؤال، فمفيش أرقام من النوع ده هنا.'
                   : "These numbers come from the student's own schedule: study time = minutes of sessions they marked as done. The app does not record per-second study time or per-question answers, so no such figures appear here."}
               </p>
             </section>
+
+            {/* نقاط ضعف الدروس لولي الأمر بس، وطالما باقته مشمولة في الباقة.
+                لو الباقة ما بقتش تشمله، الكارت بيظهر للطالب نفسه بدل هنا. */}
+            {weaknessAudience(student) === 'guardian' && (
+              <LessonWeaknessCard
+                quizResults={student.quizResults}
+                isArabic={isArabic}
+                audience="guardian"
+                showWhenEmpty
+              />
+            )}
+
+            {/* بطاقة تقدم الأسبوع: ولي الأمر يشارك اللي شايفه في لوحته،
+                وهو اللي يختار يبعتها لمين */}
+            <ProgressCardPanel
+              sessions={student.generatedPlan?.sessions ?? null}
+              quizResults={student.quizResults}
+              today={today}
+              isArabic={isArabic}
+              daysOff={student.studyProfile?.daysOff ?? student.reminder?.restDays ?? []}
+              examDate={snapshot.examDate}
+              audience="guardian"
+              guardianReportingInPlan={weaknessAudience(student) === 'guardian'}
+              studentName={studentName}
+              stageLabel={stageLabel}
+            />
           </>
         )}
       </main>

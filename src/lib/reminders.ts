@@ -62,9 +62,12 @@ export const decideReminder = (params: {
   hasSession: boolean;
 }): ReminderDecision => {
   const { settings, now, hasSession } = params;
-  if (!settings.enabled) return { send: false, reason: 'off' };
+  // ساعة بايظة أو إعدادات قديمة ناقصة: مفيش إرسال على تخمين
+  if (!settings || !settings.enabled) return { send: false, reason: 'off' };
+  if (!(now instanceof Date) || Number.isNaN(now.getTime())) return { send: false, reason: 'off' };
   if (!isValidReminderTime(settings.time)) return { send: false, reason: 'off' };
-  if (settings.restDays.includes(now.getDay())) return { send: false, reason: 'rest-day' };
+  const restDays = Array.isArray(settings.restDays) ? settings.restDays : [];
+  if (restDays.includes(now.getDay())) return { send: false, reason: 'rest-day' };
   if (settings.lastSentOn === isoDate(now)) return { send: false, reason: 'already-sent' };
   if (!hasSession) return { send: false, reason: 'no-session' };
 
@@ -76,21 +79,29 @@ export const decideReminder = (params: {
 };
 
 /** جملة واحدة في الإشعار: كلام جلسة النهاردة */
-export const reminderBody = (sessionTitle: string, isArabic: boolean): string =>
-  isArabic ? `النهاردة: ${sessionTitle}` : `Today: ${sessionTitle}`;
+export const reminderBody = (sessionTitle: string, isArabic: boolean): string => {
+  const title = typeof sessionTitle === 'string' ? sessionTitle.trim().slice(0, 120) : '';
+  if (!title) return isArabic ? 'جلسة النهاردة مستنياك' : "Today's session is waiting";
+  return isArabic ? `النهاردة: ${title}` : `Today: ${title}`;
+};
 
 export const reminderTitle = (isArabic: boolean): string =>
   isArabic ? 'وقت المذاكرة' : 'Study time';
 
 /** أقرب تذكير جاي — بيتعرض في الإعدادات عشان الطالب يشوف النتيجة قبل ما يحصل */
 export const nextReminderAt = (settings: ReminderSettings, now: Date): Date | null => {
-  if (!settings.enabled || !isValidReminderTime(settings.time)) return null;
+  if (!settings || !settings.enabled || !isValidReminderTime(settings.time)) return null;
+  if (!(now instanceof Date) || Number.isNaN(now.getTime())) return null;
+  const restDays = Array.isArray(settings.restDays) ? settings.restDays : [];
   const target = minutesOf(settings.time);
   for (let add = 0; add < 8; add++) {
     const day = new Date(now.getFullYear(), now.getMonth(), now.getDate() + add);
-    if (settings.restDays.includes(day.getDay())) continue;
+    if (restDays.includes(day.getDay())) continue;
+    // تذكير النهاردة اتبعت خلاص: المعاينة ما توعدش بواحد تاني النهاردة
+    if (settings.lastSentOn === isoDate(day)) continue;
     const candidate = new Date(day.getFullYear(), day.getMonth(), day.getDate(), Math.floor(target / 60), target % 60);
-    if (candidate.getTime() > now.getTime()) return candidate;
+    // لحظة التذكير بالظبط لسه «النهاردة»: القرار بيبعت فيها، فالمعاينة ما توعدش ببكرة
+    if (candidate.getTime() >= now.getTime()) return candidate;
   }
   return null;
 };

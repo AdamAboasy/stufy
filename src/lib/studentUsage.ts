@@ -16,7 +16,7 @@ import type { PlanUsage } from '../types';
 import { mergeUsage, type UsageCounters } from './tierGates';
 import { saveStudentUsage } from './studentsService';
 
-const mirrorKey = (studentId: string): string => `ssp_usage_${studentId}`;
+const mirrorKey = (studentId: string): string => `ssp_usage_${encodeURIComponent(studentId)}`;
 
 const hasStorage = (): boolean => {
   try {

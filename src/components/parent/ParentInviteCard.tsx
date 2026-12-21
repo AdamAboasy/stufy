@@ -100,14 +100,14 @@ export const ParentInviteCard: React.FC<Props> = ({ student, isArabic, onUpdated
       </div>
 
       <div className="flex items-center gap-2">
-        <code className="flex-1 min-w-0 truncate rounded-xl bg-slate-50 border border-slate-200 px-3 py-2 text-[11px] font-mono text-slate-800" dir="ltr">
+        <code className="flex-1 min-w-0 break-all rounded-xl bg-slate-50 border border-slate-200 px-3 py-2 text-[11px] font-mono text-slate-800" dir="ltr">
           {invite.code}
         </code>
         <button
           type="button"
           onClick={copy}
           aria-label={isArabic ? 'انسخ الكود' : 'Copy code'}
-          className="min-h-[40px] min-w-[40px] rounded-xl border border-slate-300 bg-surface hover:bg-slate-100 flex items-center justify-center text-slate-600"
+          className="min-h-[44px] min-w-[44px] rounded-xl border border-slate-300 bg-surface hover:bg-slate-100 flex items-center justify-center text-slate-600"
         >
           {copied ? <Check aria-hidden="true" className="w-4 h-4 text-emerald-600" /> : <Copy aria-hidden="true" className="w-4 h-4" />}
         </button>
@@ -116,19 +116,19 @@ export const ParentInviteCard: React.FC<Props> = ({ student, isArabic, onUpdated
           target="_blank"
           rel="noreferrer"
           aria-label={isArabic ? 'ابعت على واتساب' : 'Send on WhatsApp'}
-          className="min-h-[40px] min-w-[40px] rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white flex items-center justify-center"
+          className="min-h-[44px] min-w-[44px] rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white flex items-center justify-center"
         >
           <Share2 aria-hidden="true" className="w-4 h-4" />
         </a>
       </div>
 
-      {error && <p className="text-[11px] text-rose-700">{error}</p>}
+      {error && <p role="alert" className="text-[11px] text-rose-700">{error}</p>}
 
       <button
         type="button"
         onClick={reissue}
         disabled={busy}
-        className="inline-flex items-center gap-1.5 text-[11px] font-bold text-brand-blue-dark hover:underline disabled:opacity-60"
+        className="inline-flex min-h-[44px] items-center gap-1.5 px-1 text-[11px] font-bold text-brand-blue-dark hover:underline disabled:opacity-60"
       >
         <RefreshCw aria-hidden="true" className={`w-3.5 h-3.5 ${busy ? 'animate-spin' : ''}`} />
         {isArabic ? 'عمل كود جديد (لو الإيميل غلط أو الكود ضاع)' : 'New code (wrong email or lost code)'}

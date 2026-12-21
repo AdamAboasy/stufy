@@ -7,7 +7,7 @@ import { createRulesEnv } from './harness/env.mjs';
 
 let env;
 before(async () => { env = await createRulesEnv(import.meta.url); });
-after(async () => env.cleanup());
+after(async () => env?.cleanup());
 
 const DAY = 86_400_000;
 const iso = (ms) => new Date(ms).toISOString();
@@ -70,6 +70,31 @@ test('كود شهر واحد بيدي شهر، وكود سنة بيدي سنة',
   }));
   b2.update(doc(year, 'activationCodes/Y1'), { status: 'Redeemed', redeemedByUid: 'stu2' });
   await assertSucceeds(b2.commit());
+});
+
+// ---- ١أ) تجديد مبكر: المدة بتتراكم فوق اللي فاضل (pass 4) ----
+test('تجديد قبل الانتهاء بشهر: كود شهر بيضيف شهر فوق اللي فاضل، ومش أكتر', async () => {
+  // stu1 اشتراكه بينتهي بعد ٣٠ يوم. العميل بيحسب الانتهاء الجديد =
+  // الانتهاء الحالي + مدة الكود، والقواعد لازم تقبل التراكم ده بالظبط.
+  const db = as('stu1');
+  const b = writeBatch(db);
+  b.update(doc(db, 'students/stu1'), {
+    subscriptionPlan: 'Pro', subscriptionExpiryDate: iso(Date.now() + 60 * DAY),
+    activationHistory: [{ code: 'M1' }, { code: 'OLD' }]
+  });
+  b.update(doc(db, 'activationCodes/M1'), { status: 'Redeemed', redeemedByUid: 'stu1' });
+  await assertSucceeds(b.commit());
+});
+
+test('تجديد مبكر مايفتحش باب الزيادة: شهر فوق التراكم بيترفض', async () => {
+  const db = as('stu1');
+  const b = writeBatch(db);
+  b.update(doc(db, 'students/stu1'), {
+    subscriptionPlan: 'Pro', subscriptionExpiryDate: iso(Date.now() + 120 * DAY),
+    activationHistory: [{ code: 'M1' }, { code: 'OLD' }]
+  });
+  b.update(doc(db, 'activationCodes/M1'), { status: 'Redeemed', redeemedByUid: 'stu1' });
+  await assertFails(b.commit());
 });
 
 // ---- ١ب) مستند قديم من غير تاريخ انتهاء: منتهي، بس يقدر يجدد عادي ----
@@ -164,4 +189,50 @@ test('الكود مايتحرقش لوحده ومايقبلش حقول زياد�
     assignedStudentName: 'S', redeemedAt: iso(Date.now())
   });
   await assertSucceeds(b2.commit());
+});
+
+
+// ---- ٥) حقول الليلة الأخيرة: دفتر الأخطاء وحالة تحديد المستوى (pass 6) ----
+test('دفتر الأخطاء بسقف ٢٠٠ وحالة تحديد المستوى بمفاتيح وتواريخ محدودة بس', async () => {
+  const db = as('stu1');
+  const entry = { questionId: 'q1', lessonId: 'L1', prompt: 'p', answer: 'a' };
+  await assertSucceeds(updateDoc(doc(db, 'students/stu1'), {
+    mistakeNotebook: [entry],
+    placementDiagnostic: { lastAttemptAt: iso(Date.now()) }
+  }));
+  await assertFails(updateDoc(doc(db, 'students/stu1'), {
+    mistakeNotebook: Array.from({ length: 201 }, () => entry)
+  }));
+  await assertFails(updateDoc(doc(db, 'students/stu1'), {
+    placementDiagnostic: { lastAttemptAt: iso(Date.now()), score: 90 }
+  }));
+  await assertFails(updateDoc(doc(db, 'students/stu1'), {
+    placementDiagnostic: { skippedAt: 'x'.repeat(5000) }
+  }));
+  // طالب تاني ما يلمسش دفتر أخطاء غيره
+  const other = as('stu2');
+  await assertFails(updateDoc(doc(other, 'students/stu1'), { mistakeNotebook: [] }));
+});
+
+// ---- ٦) حدود حقول الطالب الجديدة: خطة وتذكير وعدّادات ونبضة (pass 10) ----
+test('جلسات الخطة والتذكير والعدّادات والنبضة بشكل وحجم محدودين', async () => {
+  const db = as('stu1');
+  await assertSucceeds(updateDoc(doc(db, 'students/stu1'), {
+    generatedPlan: { id: 'p1', sessions: [{ id: 's1', date: '2026-12-21' }] },
+    reminder: { enabled: true, time: '19:00', restDays: [5], timeZone: 'Africa/Cairo' },
+    usage: { qDay: '2026-12-21', qCount: 3, examMonth: '2026-12', examMonthCount: 1, updatedAt: iso(Date.now()) },
+    presence: { screen: 'home', at: iso(Date.now()) }
+  }));
+  await assertFails(updateDoc(doc(db, 'students/stu1'), {
+    generatedPlan: { id: 'p1', sessions: Array.from({ length: 5001 }, (_, i) => ({ id: `s${i}` })) }
+  }));
+  await assertFails(updateDoc(doc(db, 'students/stu1'), {
+    reminder: { enabled: true, time: '19:00', restDays: 'Friday' }
+  }));
+  await assertFails(updateDoc(doc(db, 'students/stu1'), {
+    usage: { qDay: '2026-12-21', qCount: 3, note: 'x'.repeat(5000) }
+  }));
+  await assertFails(updateDoc(doc(db, 'students/stu1'), {
+    presence: { screen: 'home', at: iso(Date.now()), score: 90 }
+  }));
 });

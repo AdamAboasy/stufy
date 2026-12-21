@@ -58,7 +58,7 @@ test('WhatsApp requests carry the plan, trial days and who is asking', () => {
   assert.match(text, /دحيح/); // الاسم المعروض لباقة Pro
   assert.match(text, /a@b\.com/);
   const sub = decodeURIComponent(planRequestUrl('subscribe', 'Basic', {}, false).split(/[?&](?:text|body)=/)[1]);
-  assert.match(sub, /subscribe to the Basic plan/);
+  assert.match(sub, /subscribe to the Shater plan/);
 });
 
 test('Elite is unlimited: no clamping, all subjects allowed', async () => {
@@ -162,8 +162,11 @@ test('display names: four tiers, Elite VIP shows as دحيح, stored values unto
   assert.deepEqual(PLAN_CATALOG.map(p => [planDisplayName(p.id, true), p.maxSubjects]), [
     ['مجاني', 2], ['شاطر', 4], ['دحيح', Infinity], ['دحيح', 8], ['بطل', Infinity]
   ]);
-  // إنجليزي: الأسماء القديمة زي ما هي
-  assert.equal(planDisplayName('Elite VIP', false), 'VIP');
+  // إنجليزي: نفس أسماء الباقات الجديدة مكتوبة بحروف لاتينية
+  assert.equal(planDisplayName('Basic', false), 'Shater');
+  assert.equal(planDisplayName('Pro', false), 'Daheeh');
+  assert.equal(planDisplayName('Elite VIP', false), 'Daheeh');
+  assert.equal(planDisplayName('Elite', false), 'Batal');
 });
 
 test('Elite VIP مش بتتباع، لكن اللي معاه كود قديم لسه بياخد ٨ مواد', () => {

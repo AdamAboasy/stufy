@@ -7,7 +7,7 @@ import { PlansSection } from '../plans/PlansSection';
 import { formatHours, hoursHint, STUDY_HOUR_OPTIONS } from '../../lib/studyHours';
 import { monthLabel, priceFor } from '../../lib/pricing';
 import { planDisplayName } from '../../lib/plans';
-import { ERROR_TEXT, cleanActivationCode, cleanPhone, emptyDraft, firstStepError, type RegStep, type RegistrationDraft } from '../../lib/registration';
+import { ERROR_TEXT, cleanActivationCode, cleanPhone, emptyDraft, firstStepError, parseRegStep, type RegStep, type RegistrationDraft } from '../../lib/registration';
 import { track } from '../../lib/analytics';
 import { setWizardOpen } from '../../lib/uiFlags';
 import { passwordIssue } from '../../lib/passwordPolicy';
@@ -46,8 +46,7 @@ const SAVE_KEY = 'ssp.signup.draft';
 /** الخطوة اللي في الرابط، لو موجودة وصالحة: عشان اللينك المباشر يفتح على خطوته */
 const stepFromUrl = (): RegStep | null => {
   try {
-    const n = Number(new URLSearchParams(window.location.search).get('step'));
-    return n >= 1 && n <= 4 ? (n as RegStep) : null;
+    return parseRegStep(new URLSearchParams(window.location.search).get('step'));
   } catch {
     return null;
   }
@@ -64,8 +63,7 @@ const KNOWN_STAGE = (id?: string) => !!id && ACADEMIC_STAGES.some(s => s.id === 
 const restoreStep = (rawStep: unknown, draft?: Partial<RegistrationDraft>, path?: PathDraft): RegStep => {
   // لينك مباشر فيه الخطوة: بنحترمها، بس بعد نفس شروط الاسترجاع تحت
   const url = stepFromUrl();
-  const n = Number(url ?? rawStep);
-  const asked: RegStep = n >= 1 && n <= 4 ? (n as RegStep) : 1;
+  const asked: RegStep = url ?? parseRegStep(rawStep) ?? 1;
   if (asked >= 2 && !KNOWN_STAGE(draft?.stage)) return 1;
   if (asked >= 3 && !finalizePath(draft?.stage, path || {})) return 2;
   // الباقة آخر خطوة: مفيش باقة في المسودة ⇒ الخطوة اللي قبلها
@@ -254,8 +252,7 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
       {/* progress */}
       <div>
         <div className="flex items-center justify-between text-[11px] font-bold text-slate-600 mb-1.5">
-          <span>{isArabic ? `الخطوة ${step} من 4` : `Step ${step} of 4`}</span>
-          <span>{titles[step - 1]}</span>
+          <span role="status">{isArabic ? `الخطوة ${step} من 4: ${titles[step - 1]}` : `Step ${step} of 4: ${titles[step - 1]}`}</span>
         </div>
         <div className="grid grid-cols-4 gap-1.5" aria-hidden="true">
           {[1, 2, 3, 4].map(n => (
@@ -358,8 +355,8 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
             </div>
           </div>
           <div>
-            <span className="block text-xs font-semibold text-slate-600 mb-1">{isArabic ? 'الجنس' : 'Gender'}</span>
-            <div className="grid grid-cols-2 gap-2">
+            <span id="reg-gender-label" className="block text-xs font-semibold text-slate-600 mb-1">{isArabic ? 'الجنس' : 'Gender'}</span>
+            <div className="grid grid-cols-2 gap-2" role="group" aria-labelledby="reg-gender-label">
               {(['male', 'female'] as const).map(g => (
                 <button
                   key={g}

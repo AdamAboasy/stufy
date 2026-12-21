@@ -23,9 +23,9 @@ export function tabClass(
 ): string {
   const base =
     'inline-flex shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-xl border font-bold transition-colors cursor-pointer ' +
-    'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue/40 focus-visible:ring-offset-1 ' +
+    'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue focus-visible:ring-offset-1 ' +
     'disabled:cursor-not-allowed disabled:opacity-50';
-  const sizing = size === 'lg' ? 'min-h-[44px] px-4 text-xs' : 'min-h-[40px] px-3.5 text-[11px]';
+  const sizing = size === 'lg' ? 'min-h-[44px] px-4 text-xs' : 'min-h-[44px] px-3.5 text-[11px]';
   const skin = active
     ? tone === 'danger'
       ? 'border-red-200 bg-surface-raised text-red-700 shadow-panel'
@@ -47,7 +47,7 @@ export function tabBadgeClass(active: boolean): string {
 export function bottomTabClass(active: boolean, className?: string): string {
   return cn(
     'flex min-h-[52px] flex-col items-center justify-center gap-0.5 rounded-xl px-1 text-center text-[10px] font-bold leading-tight transition-colors cursor-pointer',
-    'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue/40',
+    'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue',
     active ? 'bg-brand-blue/10 text-brand-blue-dark' : 'text-slate-500 hover:bg-slate-100 hover:text-ink',
     className
   );

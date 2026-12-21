@@ -4,6 +4,7 @@ import { App } from './App';
 import './index.css';
 import { registerServiceWorker } from './lib/pwa';
 import { InstallPrompt } from './components/InstallPrompt';
+import { OfflineBanner } from './components/OfflineBanner';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { PageSkeleton } from './components/PageSkeleton';
 import { recordError } from './lib/errorLog';
@@ -17,6 +18,7 @@ ReactDOM.createRoot(document.getElementById('root') as HTMLElement).render(
         <Suspense fallback={<PageSkeleton />}>
           <App />
         </Suspense>
+        <OfflineBanner />
         <InstallPrompt isArabic={document.documentElement.lang !== 'en'} />
       </QueryClientProvider>
     </ErrorBoundary>

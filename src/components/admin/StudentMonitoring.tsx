@@ -266,7 +266,7 @@ export const StudentMonitoring: React.FC<StudentMonitoringProps> = ({
               <option value="ALL">{isArabic ? 'جميع الباقات (All Plans)' : 'All Subscription Plans'}</option>
               <option value="Elite VIP">👑 دحيح (٨ مواد)</option>
               <option value="Elite">💎 بطل (كل المواد)</option>
-              <option value="Pro">⚡ دحيح (٦ مواد)</option>
+              <option value="Pro">⚡ دحيح (كل المواد)</option>
               <option value="Basic">شاطر</option>
               <option value="Free">مجاني</option>
             </select>

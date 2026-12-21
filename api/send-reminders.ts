@@ -13,8 +13,16 @@ const SCOPES = 'https://www.googleapis.com/auth/datastore https://www.googleapis
 
 /** أجزاء الوقت المحلي للطالب حسب المنطقة الزمنية المسجّلة مع إعداداته */
 export const localParts = (now: Date, timeZone?: string): LocalParts => {
+  // منطقة زمنية بايظة متخزنة عند طالب واحد ما توقّعش الكرون على الكل:
+  // بنرجع لتوقيت القاهرة (جمهور التطبيق) وبنكمّل.
+  let zone = timeZone || 'Africa/Cairo';
+  try {
+    new Intl.DateTimeFormat('en-CA', { timeZone: zone });
+  } catch {
+    zone = 'Africa/Cairo';
+  }
   const fmt = new Intl.DateTimeFormat('en-CA', {
-    timeZone: timeZone || 'UTC',
+    timeZone: zone,
     year: 'numeric', month: '2-digit', day: '2-digit',
     hour: '2-digit', minute: '2-digit', hour12: false, weekday: 'short'
   });
@@ -49,6 +57,11 @@ export const decideSend = ({
   hasSession: boolean;
 }): SendDecision => {
   if (!enabled) return { send: false, reason: 'off' };
+  // أرقام بايظة (NaN من منطقة زمنية/تاريخ غلط) ما تبعتش على تخمين:
+  // المقارنات مع NaN كلها false وكانت بتعدّي لحد الإرسال
+  if (!Number.isFinite(minutes) || !Number.isInteger(weekday) || weekday < 0 || weekday > 6) {
+    return { send: false, reason: 'off' };
+  }
   if (!/^([01]\d|2[0-3]):[0-5]\d$/.test(String(time || ''))) return { send: false, reason: 'off' };
   if (Array.isArray(restDays) && restDays.includes(weekday)) return { send: false, reason: 'rest-day' };
   if (lastSentOn === iso) return { send: false, reason: 'already-sent' };
@@ -107,16 +120,23 @@ const accessToken = async (serviceAccount: ServiceAccount): Promise<string> => {
   return String(data.access_token || '');
 };
 
-const fieldValue = (fields: FsFields | undefined, key: string): FsValue | null => fields?.[key] ?? null;
+const fieldValue = (fields: FsFields | undefined, key: string): FsValue | null =>
+  fields && typeof fields === 'object' ? fields[key] ?? null : null;
 const str = (v?: FsValue): string => v?.stringValue ?? '';
 const bool = (v?: FsValue): boolean => v?.booleanValue === true;
 const arr = (v?: FsValue): number[] =>
   (v?.arrayValue?.values || []).map(x => Number(x.integerValue ?? x.doubleValue ?? 0));
 
-const hasSessionToday = (studentFields: FsFields, iso: string): boolean => {
+/** جلسة النهاردة لسه مفتوحة؟ اللي خلص يومه ما يتزنّش عليه بتذكير */
+export const hasOpenSessionToday = (studentFields: FsFields, iso: string): boolean => {
   const plan = fieldValue(studentFields, 'generatedPlan');
   const sessions = plan?.mapValue?.fields?.sessions?.arrayValue?.values || [];
-  return sessions.some(s => str(s.mapValue?.fields?.date) === iso);
+  return sessions.some(
+    s =>
+      !!s &&
+      str(s.mapValue?.fields?.date) === iso &&
+      s.mapValue?.fields?.isCompleted?.booleanValue !== true
+  );
 };
 
 export default async function handler(req: ApiRequest, res: ApiResponse): Promise<unknown> {
@@ -178,7 +198,7 @@ export default async function handler(req: ApiRequest, res: ApiResponse): Promis
       iso: local.iso,
       minutes: local.minutes,
       weekday: local.weekday,
-      hasSession: hasSessionToday(fields, local.iso)
+      hasSession: hasOpenSessionToday(fields, local.iso)
     });
 
     if (!decision.send) {
@@ -191,9 +211,11 @@ export default async function handler(req: ApiRequest, res: ApiResponse): Promis
     const todays = sessions.filter(s => str(s.mapValue?.fields?.date) === local.iso);
     const first = todays.find(s => s.mapValue?.fields?.isCompleted?.booleanValue !== true) || todays[0];
     const isArabic = str(fields.preferredLanguage) !== 'en';
-    const sessionTitle = isArabic
+    // عنوان طويل زيادة ممكن يوقع payload الـFCM كله واليوم يضيع
+    const sessionTitle = (isArabic
       ? str(first?.mapValue?.fields?.titleAr)
-      : str(first?.mapValue?.fields?.title);
+      : str(first?.mapValue?.fields?.title)
+    ).trim().slice(0, 120);
     const title = isArabic ? 'وقت المذاكرة' : 'Study time';
     const body = sessionTitle ? (isArabic ? `النهاردة: ${sessionTitle}` : `Today: ${sessionTitle}`) : (isArabic ? 'جلسة النهاردة مستنياك' : 'Today\'s session is waiting');
 
@@ -215,7 +237,12 @@ export default async function handler(req: ApiRequest, res: ApiResponse): Promis
             data: { url: '/?tab=home' },
             webpush: {
               fcm_options: { link: '/?tab=home' },
-              notification: { icon: '/brand/mobile-icon.png', tag: 'daily-reminder', dir: 'rtl', lang: 'ar' }
+              notification: {
+                icon: '/brand/mobile-icon.png',
+                tag: 'daily-reminder',
+                dir: isArabic ? 'rtl' : 'ltr',
+                lang: isArabic ? 'ar' : 'en'
+              }
             }
           }
         })
@@ -228,17 +255,18 @@ export default async function handler(req: ApiRequest, res: ApiResponse): Promis
       }
     }
 
+    // اليوم بيتعلّم في كل الحالات: مفيش إعادة محاولة النهاردة حتى لو مفيش
+    // جهاز اتسلّم، وإلا الكرون الجاي جوّه النافذة هيعيد الإرسال من الأول.
+    await fetch(`${base}/students/${uid}?updateMask.fieldPaths=reminder.lastSentOn`, {
+      method: 'PATCH',
+      headers,
+      body: JSON.stringify({
+        fields: { reminder: { mapValue: { fields: { ...reminder, lastSentOn: { stringValue: local.iso } } } } }
+      })
+    }).catch(() => undefined);
     if (delivered > 0) {
-      await fetch(`${base}/students/${uid}?updateMask.fieldPaths=reminder.lastSentOn`, {
-        method: 'PATCH',
-        headers,
-        body: JSON.stringify({
-          fields: { reminder: { mapValue: { fields: { ...reminder, lastSentOn: { stringValue: local.iso } } } } }
-        })
-      });
       sent.push({ uid, devices: delivered });
     } else {
-      // مفيش جهاز اتسلّم: مفيش إعادة محاولة النهاردة، وبكرة فرصة جديدة
       skipped.push({ uid, reason: 'no-device' });
     }
   }

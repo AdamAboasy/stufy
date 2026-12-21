@@ -13,6 +13,7 @@
  * درجات «إتقان» لكل درس. الحقول دي موجودة في النوع من زمان ومحدش بيكتبها.
  */
 import type { GeneratedPlan, QuizResult, Student, StudySession } from '../types/index.ts';
+import { countQuizAttempts } from './quizHistory.ts';
 
 export type ReportPeriod = 'day' | 'week' | 'month';
 
@@ -112,6 +113,18 @@ export const subjectOf = (
 
 const inRange = (date: string, from: string, to: string): boolean => !!date && date >= from && date <= to;
 
+/**
+ * يوم نتيجة الاختبار بتوقيت الطالب المحلي. النتيجة بتتسجل ISO بـUTC،
+ * فقصّ أول ١٠ حروف كان بيحسب اختبار ١٢:٣٠ بعد نص الليل في القاهرة
+ * على امبارح في تقرير ولي الأمر (نفس قاعدة earlyWarning).
+ */
+const quizLocalDay = (at: string | undefined): string => {
+  if (!at) return '';
+  if (!at.includes('T')) return at.slice(0, 10);
+  const d = new Date(at);
+  return Number.isNaN(d.getTime()) ? at.slice(0, 10) : toIso(d);
+};
+
 export const buildPeriodReport = (
   student: Student | null | undefined,
   period: ReportPeriod,
@@ -123,7 +136,8 @@ export const buildPeriodReport = (
   const all = plan?.sessions || [];
   const sessions = all.filter(s => inRange(s.date, from, to));
   const done = sessions.filter(s => s.isCompleted);
-  const minutes = done.reduce((sum, s) => sum + (s.durationMinutes || 0), 0);
+  const safeMinutes = (v: number): number => (Number.isFinite(v) && v > 0 ? v : 0);
+  const minutes = done.reduce((sum, s) => sum + safeMinutes(s.durationMinutes), 0);
 
   const byDayMap = new Map<string, DaySlice>();
   for (const date of daysIn(from, to)) byDayMap.set(date, { date, sessions: 0, done: 0, minutes: 0 });
@@ -135,7 +149,7 @@ export const buildPeriodReport = (
       day.sessions += 1;
       if (s.isCompleted) {
         day.done += 1;
-        day.minutes += s.durationMinutes || 0;
+        day.minutes += safeMinutes(s.durationMinutes);
       }
     }
     const subject = subjectOf(s, isArabic);
@@ -143,7 +157,7 @@ export const buildPeriodReport = (
     slice.sessions += 1;
     if (s.isCompleted) {
       slice.done += 1;
-      slice.minutes += s.durationMinutes || 0;
+      slice.minutes += safeMinutes(s.durationMinutes);
     }
     bySubjectMap.set(subject.key, slice);
   }
@@ -152,13 +166,17 @@ export const buildPeriodReport = (
   const bySubject = [...bySubjectMap.values()].sort((a, b) => b.minutes - a.minutes || b.sessions - a.sessions);
 
   const quizResults: QuizResult[] = (student?.quizResults || []).filter(q =>
-    inRange((q.at || '').slice(0, 10), from, to)
+    inRange(quizLocalDay(q.at), from, to)
   );
   const quizzes = quizResults.length
     ? (() => {
-        const correct = quizResults.reduce((n, q) => n + (q.correct || 0), 0);
-        const total = quizResults.reduce((n, q) => n + (q.total || 0), 0);
-        return { count: quizResults.length, correct, total, percent: total ? Math.round((correct / total) * 100) : 0 };
+        const total = quizResults.reduce((n, q) => n + Math.max(0, q.total || 0), 0);
+        // الصح ما يعدّيش الإجمالي أبداً، حتى لو البيانات القديمة بايظة
+        const correct = Math.min(
+          total,
+          quizResults.reduce((n, q) => n + Math.max(0, q.correct || 0), 0)
+        );
+        return { count: countQuizAttempts(quizResults), correct, total, percent: total ? Math.round((correct / total) * 100) : 0 };
       })()
     : null;
 
@@ -195,7 +213,11 @@ export const planSnapshot = (student: Student | null | undefined, today: string)
   const done = sessions.filter(s => s.isCompleted);
   const progressPercent = sessions.length ? Math.round((done.length / sessions.length) * 100) : 0;
 
-  const minutesByDay = new Set(done.map(s => s.date));
+  // السلسلة على يوم الإتمام الفعلي (وللقديم تاريخ الجلسة) — نفس قاعدة
+  // streak.ts بتاعة الطالب، عشان رقم ولي الأمر ما يختلفش عن رقم ابنه.
+  const minutesByDay = new Set(
+    done.map(s => (/^\d{4}-\d{2}-\d{2}$/.test(s.completedAt || '') ? (s.completedAt as string) : s.date))
+  );
   let cursor = minutesByDay.has(today) ? today : addDays(today, -1);
   let streakDays = 0;
   while (minutesByDay.has(cursor) && streakDays < 400) {
@@ -229,7 +251,7 @@ const arabicCount = (n: number, one: string, two: string, few: string, many: str
 
 /** «ساعة و٢٠ دقيقة» — عرض عربي مقروء بدل ٨٠ دقيقة */
 export const formatMinutes = (minutes: number, isArabic: boolean): string => {
-  const total = Math.max(0, Math.round(minutes));
+  const total = Number.isFinite(minutes) ? Math.max(0, Math.round(minutes)) : 0;
   const hours = Math.floor(total / 60);
   const rest = total % 60;
   if (isArabic) {

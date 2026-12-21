@@ -41,10 +41,10 @@ test('الباقة المجانية وVIP الموقوفة مش للبيع', () 
   }
 });
 
-test('مدة مش في جدول الأسعار مرفوضة', () => {
+test('مدة مش في جدول الأسعار مرفوضة كمشكلة مدة، مش باقة', () => {
   const r = validatePaymentRequest(base({ months: 7, priceEgp: 120 }));
   assert.equal(r.ok, false);
-  if (!r.ok) assert.equal(r.error, 'plan-not-sellable');
+  if (!r.ok) assert.equal(r.error, 'months-invalid');
 });
 
 test('إيميل غلط أو فاضي مرفوض', () => {

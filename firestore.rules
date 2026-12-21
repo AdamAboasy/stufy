@@ -161,15 +161,29 @@ service cloud.firestore {
     // قبل كده كان أي كود Active بيقبل أي تاريخ انتهاء، فكود شهر واحد كان
     // بيدي اشتراك لحد ٢٠٩٩. الشهر = متوسط ٣٠.٤٤ يوم، بسماحية ٣ أيام
     // (فرق الشهور الميلادية ٢٨/٣١ + فرق ساعة العميل)، والأيام بالظبط + ساعة.
-    function codeDurationOk(code, expiry) {
+    // baseMillis = بداية حساب المدة: دلوقتي، أو نهاية الاشتراك الحالي لو
+    // لسه ساري (تجديد مبكر بيتراكم فوق اللي فاضل زي ما العميل بيحسبه في
+    // renewStudentWithCode — من غير ده أي تجديد قبل الانتهاء بأكتر من
+    // سماحية ٣ أيام كان بيترفض permission-denied والكود ما يشتغلش).
+    // تاريخ الانتهاء القديم مقفول على الطالب، فمفيش حد يقدر يزوّده بنفسه.
+    function codeDurationOk(code, expiry, baseMillis) {
       let days = code.get('durationDays', 0);
       let byDays = days is int && days > 0;
       let target = byDays ? days * 86400000 : int(code.get('durationMonths', 0)) * 2630016000;
       let slack = byDays ? 3600000 : 259200000;
       return expiry is string
         && expiry.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}[.][0-9]{3}Z$')
-        && inviteExpiryMillis(expiry) >= request.time.toMillis() + target - slack
-        && inviteExpiryMillis(expiry) <= request.time.toMillis() + target + slack;
+        && inviteExpiryMillis(expiry) >= baseMillis + target - slack
+        && inviteExpiryMillis(expiry) <= baseMillis + target + slack;
+    }
+
+    function renewalBaseMillis(data) {
+      let old = data.get('subscriptionExpiryDate', null);
+      return old is string
+        && old.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}[.][0-9]{3}Z$')
+        && inviteExpiryMillis(old) > request.time.toMillis()
+        ? inviteExpiryMillis(old)
+        : request.time.toMillis();
     }
 
     // اشتراك الطالب لسه ساري؟
@@ -196,13 +210,13 @@ service cloud.firestore {
 
     // الكود كان Active قبل العملية، واتعلّم Redeemed بنفس المستخدم بعدها،
     // وباقة الطالب = باقة الكود.
-    function codeRedeemedByMeFor(plan, codeId, expiry) {
+    function codeRedeemedByMeFor(plan, codeId, expiry, baseMillis) {
       return exists(codePath(codeId))
         && get(codePath(codeId)).data.status == 'Active'
         && getAfter(codePath(codeId)).data.status == 'Redeemed'
         && getAfter(codePath(codeId)).data.redeemedByUid == request.auth.uid
         && getAfter(codePath(codeId)).data.plan == plan
-        && codeDurationOk(get(codePath(codeId)).data, expiry);
+        && codeDurationOk(get(codePath(codeId)).data, expiry, baseMillis);
     }
 
     // الحقول اللي الطالب مينفعش يغيّرها بنفسه
@@ -317,17 +331,88 @@ service cloud.firestore {
                         && request.resource.data.activationHistory.size() == 1
                         && codeRedeemedByMeFor(request.resource.data.subscriptionPlan,
                                                usedCodeId(request.resource.data),
-                                               request.resource.data.subscriptionExpiryDate));
+                                               request.resource.data.subscriptionExpiryDate,
+                                               request.time.toMillis()));
 
       allow update: if isAdmin()
                     || (isSelf(studentId)
                         && ownerUnchangedOrMine()
+                        // نتائج الاختبارات سقفها 200 زي ما التطبيق بيكتبها
+                        // (MAX_QUIZ_RESULTS)، فالمستند ما يكبرش من برّه التطبيق
+                        && (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['quizResults'])
+                            || (request.resource.data.get('quizResults', []) is list
+                                && request.resource.data.get('quizResults', []).size() <= 200))
+                        // دفتر الأخطاء سقفه ٢٠٠ سؤال زي ما التطبيق بيكتبه،
+                        // عشان المستند ما يكبرش بلا حد من برّه التطبيق
+                        && (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['mistakeNotebook'])
+                            || (request.resource.data.get('mistakeNotebook', []) is list
+                                && request.resource.data.get('mistakeNotebook', []).size() <= 200))
+                        // ملاحظات الطالب على الدروس سقفها ٢٠٠ ملاحظة زي ما
+                        // التطبيق بيكتبها (lessonNotes.ts). القواعد ما تقدرش
+                        // تلف على عناصر القائمة، فالتحقق هنا نوع وحجم بس،
+                        // وسقف الحروف والتنضيف في التطبيق قبل الكتابة
+                        && (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['lessonNotes'])
+                            || (request.resource.data.get('lessonNotes', []) is list
+                                && request.resource.data.get('lessonNotes', []).size() <= 200))
+                        // حالة اختبار تحديد المستوى: تاريخ محاولة وتاريخ تأجيل بس،
+                        // من غير أي درجة أو بيانات زيادة على ملف الطالب
+                        && (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['placementDiagnostic'])
+                            || (request.resource.data.get('placementDiagnostic', {}) is map
+                                && request.resource.data.get('placementDiagnostic', {}).keys().hasOnly(['lastAttemptAt', 'skippedAt'])
+                                && request.resource.data.get('placementDiagnostic', {}).get('lastAttemptAt', '') is string
+                                && request.resource.data.get('placementDiagnostic', {}).get('lastAttemptAt', '').size() <= 40
+                                && request.resource.data.get('placementDiagnostic', {}).get('skippedAt', '') is string
+                                && request.resource.data.get('placementDiagnostic', {}).get('skippedAt', '').size() <= 40))
+                        // الخطة شكلها خريطة وجلساتها قائمة أو غايبة. القواعد
+                        // ما تقدرش تلف على عناصر قائمة الجلسات، فلحظة إتمام
+                        // كل جلسة (completedAtTime) بتتأكد في التطبيق قبل
+                        // الكتابة (normalizeCompletedAtTime) وغيابها على
+                        // الجلسات القديمة مقبول زي ما هو
+                        && (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['generatedPlan'])
+                            || request.resource.data.get('generatedPlan', null) == null
+                            || (request.resource.data.get('generatedPlan', {}) is map
+                                && (!request.resource.data.get('generatedPlan', {}).keys().hasAny(['sessions'])
+                                    || (request.resource.data.get('generatedPlan', {}).get('sessions', []) is list
+                                        && request.resource.data.get('generatedPlan', {}).get('sessions', []).size() <= 5000))))
                         && (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['reminder'])
                             || (request.resource.data.reminder.keys().hasOnly(['enabled', 'time', 'restDays', 'timeZone', 'lastSentOn'])
                                 && request.resource.data.reminder.enabled is bool
                                 && request.resource.data.reminder.time is string
                                 && request.resource.data.reminder.time.matches('^([01][0-9]|2[0-3]):[0-5][0-9]$')
-                                && request.resource.data.reminder.restDays.size() <= 7))
+                                && request.resource.data.reminder.restDays is list
+                                && request.resource.data.reminder.restDays.size() <= 7
+                                && request.resource.data.reminder.get('timeZone', '') is string
+                                && request.resource.data.reminder.get('timeZone', '').size() <= 64
+                                && request.resource.data.reminder.get('lastSentOn', '') is string
+                                && request.resource.data.reminder.get('lastSentOn', '').size() <= 10))
+                        // عدّادات الباقة: مفاتيح معروفة بس، والعدّادات أرقام
+                        // والفترات نصوص قصيرة، فالحقل ما يبقاش مخزن عام
+                        && (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['usage'])
+                            || request.resource.data.get('usage', null) == null
+                            || (request.resource.data.get('usage', {}) is map
+                                && request.resource.data.get('usage', {}).keys().hasOnly(['qDay', 'qCount', 'examMonth', 'examMonthCount', 'examWeek', 'examWeekCount', 'updatedAt'])
+                                && request.resource.data.get('usage', {}).get('qDay', '') is string
+                                && request.resource.data.get('usage', {}).get('qDay', '').size() <= 10
+                                && request.resource.data.get('usage', {}).get('qCount', 0) is number
+                                && request.resource.data.get('usage', {}).get('examMonth', '') is string
+                                && request.resource.data.get('usage', {}).get('examMonth', '').size() <= 7
+                                && request.resource.data.get('usage', {}).get('examMonthCount', 0) is number
+                                && request.resource.data.get('usage', {}).get('examWeek', '') is string
+                                && request.resource.data.get('usage', {}).get('examWeek', '').size() <= 10
+                                && request.resource.data.get('usage', {}).get('examWeekCount', 0) is number
+                                && request.resource.data.get('usage', {}).get('updatedAt', '') is string
+                                && request.resource.data.get('usage', {}).get('updatedAt', '').size() <= 40))
+                        // نبضة الحضور: قسم ودرس ولحظة بس، من غير بيانات زيادة
+                        && (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['presence'])
+                            || request.resource.data.get('presence', null) == null
+                            || (request.resource.data.get('presence', {}) is map
+                                && request.resource.data.get('presence', {}).keys().hasOnly(['screen', 'lessonId', 'at'])
+                                && request.resource.data.get('presence', {}).get('screen', '') is string
+                                && request.resource.data.get('presence', {}).get('screen', '').size() <= 32
+                                && request.resource.data.get('presence', {}).get('lessonId', '') is string
+                                && request.resource.data.get('presence', {}).get('lessonId', '').size() <= 200
+                                && request.resource.data.get('presence', {}).get('at', '') is string
+                                && request.resource.data.get('presence', {}).get('at', '').size() <= 40))
                         && (!request.resource.data.diff(resource.data).affectedKeys().hasAny(lockedStudentKeys())
                             // تجديد/ترقية بكود حقيقي (batch فيه تحديث الكود)
                             || (request.resource.data.isAdmin == resource.data.isAdmin
@@ -338,7 +423,8 @@ service cloud.firestore {
                                 && request.resource.data.activationHistory.size() == resource.data.activationHistory.size() + 1
                                 && codeRedeemedByMeFor(request.resource.data.subscriptionPlan,
                                                        usedCodeId(request.resource.data),
-                                                       request.resource.data.subscriptionExpiryDate))));
+                                                       request.resource.data.subscriptionExpiryDate,
+                                                       renewalBaseMillis(resource.data)))));
 
       allow delete: if isSuperAdmin();
 

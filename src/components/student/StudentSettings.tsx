@@ -33,6 +33,24 @@ import {
 } from 'lucide-react';
 
 import { ParentInviteCard } from '../parent/ParentInviteCard';
+import {
+  buildArabicSummary,
+  buildStudentDataExport,
+  exportFilenames
+} from '../../lib/dataExport';
+import { Download, FileJson, FileText } from 'lucide-react';
+
+/** تنزيل ملف من المتصفح مباشرة — مفيش سيرفر ومفيش إرسال لأي حد */
+const downloadTextFile = (filename: string, content: string, type: string) => {
+  const url = URL.createObjectURL(new Blob([content], { type }));
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+};
 
 interface StudentSettingsProps {
   student: Student;
@@ -174,7 +192,8 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
             <button
               type="button"
               onClick={() => fileRef.current?.click()}
-              className="absolute -bottom-2 -left-2 rtl:-left-auto rtl:-right-2 p-2 rounded-xl bg-brand-blue text-white shadow-md active:scale-95"
+              aria-label={isArabic ? 'تغيير الصورة' : 'Change photo'}
+              className="absolute -bottom-2 -left-2 rtl:-left-auto rtl:-right-2 min-h-[44px] min-w-[44px] inline-flex items-center justify-center rounded-xl bg-brand-blue text-white shadow-md active:scale-95"
               title={isArabic ? 'تغيير الصورة' : 'Change photo'}
             >
               <Camera aria-hidden="true" className="w-4 h-4" />
@@ -186,13 +205,15 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
               ref={fileRef}
               type="file"
               accept="image/*"
+              aria-label={isArabic ? 'ارفع صورة من جهازك' : 'Upload a photo'}
+              tabIndex={-1}
               className="hidden"
               onChange={(e) => handleImageFile(e.target.files?.[0] || null)}
             />
             <button
               type="button"
               onClick={() => fileRef.current?.click()}
-              className="w-full py-2.5 rounded-xl bg-slate-100 hover:bg-slate-300 text-slate-700 text-xs font-bold flex items-center justify-center gap-2"
+              className="w-full min-h-[44px] py-2.5 rounded-xl bg-slate-100 hover:bg-slate-300 text-slate-700 text-xs font-bold flex items-center justify-center gap-2"
             >
               <ImageIcon aria-hidden="true" className="w-4 h-4" />
               {isArabic ? 'ارفع صورة من جهازك' : 'Upload a photo'}
@@ -204,11 +225,13 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
                   key={i}
                   type="button"
                   onClick={() => setAvatarUrl(p)}
-                  className={`w-9 h-9 rounded-xl overflow-hidden border-2 transition-all ${
+                  aria-pressed={avatarUrl === p}
+                  aria-label={isArabic ? `اختيار صورة جاهزة ${i + 1}` : `Choose preset photo ${i + 1}`}
+                  className={`w-11 h-11 rounded-xl overflow-hidden border-2 transition-all ${
                     avatarUrl === p ? 'border-brand-blue-dark scale-105' : 'border-transparent opacity-70'
                   }`}
                 >
-                  <img src={p} alt={`avatar-${i}`} width={200} height={200} className="w-full h-full object-cover" />
+                  <img src={p} alt="" width={200} height={200} className="w-full h-full object-cover" />
                 </button>
               ))}
             </div>
@@ -216,14 +239,14 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
         </div>
 
         {error && (
-          <div className="p-3 rounded-xl bg-red-50/60 border border-red-300/40 text-red-800 text-xs flex items-start gap-2">
+          <div role="alert" className="p-3 rounded-xl bg-red-50/60 border border-red-300/40 text-red-800 text-xs flex items-start gap-2">
             <AlertTriangle aria-hidden="true" className="w-4 h-4 shrink-0 mt-0.5" />
             <span>{error}</span>
           </div>
         )}
 
         {saved && (
-          <div className="p-3 rounded-xl bg-emerald-50/60 border border-emerald-300/40 text-emerald-800 text-xs flex items-center gap-2">
+          <div role="status" className="p-3 rounded-xl bg-emerald-50/60 border border-emerald-300/40 text-emerald-800 text-xs flex items-center gap-2">
             <CheckCircle2 aria-hidden="true" className="w-4 h-4" />
             <span>{isArabic ? 'تم حفظ بياناتك بنجاح!' : 'Your details were saved successfully!'}</span>
           </div>
@@ -231,13 +254,15 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
 
         <form onSubmit={handleSubmit} className="space-y-4">
           <div>
-            <label className="block text-xs font-semibold text-slate-600 mb-1.5">
+            <label htmlFor="settings-name" className="block text-xs font-semibold text-slate-600 mb-1.5">
               {isArabic ? 'الاسم بالكامل' : 'Full name'}
             </label>
             <div className="relative">
               <User aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3.5 left-3.5 rtl:left-auto rtl:right-3.5" />
               <input
+                id="settings-name"
                 type="text"
+                autoComplete="name"
                 value={fullName}
                 onChange={(e) => setFullName(e.target.value)}
                 className="w-full px-4 py-3 rounded-xl bg-surface border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-sm pl-10 rtl:pl-4 rtl:pr-10"
@@ -247,13 +272,16 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
-              <label className="block text-xs font-semibold text-slate-600 mb-1.5">
+              <label htmlFor="settings-email" className="block text-xs font-semibold text-slate-600 mb-1.5">
                 {isArabic ? 'البريد الإلكتروني' : 'Email'}
               </label>
               <div className="relative">
                 <Mail aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3.5 left-3.5 rtl:left-auto rtl:right-3.5" />
                 <input
+                  id="settings-email"
                   type="email"
+                  autoComplete="email"
+                  inputMode="email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   className="w-full px-4 py-3 rounded-xl bg-surface border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-sm pl-10 rtl:pl-4 rtl:pr-10"
@@ -263,13 +291,16 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-slate-600 mb-1.5">
+              <label htmlFor="settings-phone" className="block text-xs font-semibold text-slate-600 mb-1.5">
                 {isArabic ? 'رقم التليفون' : 'Phone number'}
               </label>
               <div className="relative">
                 <Phone aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3.5 left-3.5 rtl:left-auto rtl:right-3.5" />
                 <input
+                  id="settings-phone"
                   type="tel"
+                  autoComplete="tel"
+                  inputMode="tel"
                   value={phoneNumber}
                   onChange={(e) => setPhoneNumber(e.target.value)}
                   placeholder="01xxxxxxxxx"
@@ -281,10 +312,10 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-600 mb-1.5">
+            <p id="settings-gender-label" className="block text-xs font-semibold text-slate-600 mb-1.5">
               {isArabic ? 'الجنس' : 'Gender'}
-            </label>
-            <div className="grid grid-cols-2 gap-2">
+            </p>
+            <div className="grid grid-cols-2 gap-2" role="group" aria-labelledby="settings-gender-label">
               {([
                 { v: 'male', ar: 'ذكر', en: 'Male' },
                 { v: 'female', ar: 'أنثى', en: 'Female' }
@@ -292,8 +323,9 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
                 <button
                   key={g.v}
                   type="button"
+                  aria-pressed={gender === g.v}
                   onClick={() => setGender(g.v)}
-                  className={`py-3 rounded-xl text-sm font-bold border transition-colors ${
+                  className={`min-h-[44px] py-3 rounded-xl text-sm font-bold border transition-colors ${
                     gender === g.v
                       ? 'bg-brand-blue/20 text-brand-blue-dark border-brand-blue/50'
                       : 'bg-surface text-slate-500 border-slate-200'
@@ -306,12 +338,13 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-600 mb-1.5">
+            <label htmlFor="settings-stage" className="block text-xs font-semibold text-slate-600 mb-1.5">
               {isArabic ? 'المرحلة الدراسية' : 'Academic stage'}
             </label>
             <div className="relative">
               <GraduationCap aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3.5 left-3.5 rtl:left-auto rtl:right-3.5 pointer-events-none" />
               <select
+                id="settings-stage"
                 value={stageId}
                 onChange={(e) => handleStageChange(e.target.value)}
                 className="w-full appearance-none px-4 py-3 rounded-xl bg-surface border border-slate-300 text-slate-900 text-sm pl-10 rtl:pl-4 rtl:pr-10"
@@ -355,6 +388,60 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
 
       <ReminderSettings student={student} isArabic={isArabic} onSave={onSave} />
 
+      {/* بياناتي: نسخة تنزّل على جهاز الطالب بس — ثقة وشفافية */}
+      <div className="panel rounded-3xl border border-slate-200 p-5 sm:p-7 space-y-4">
+        <div className="flex items-center gap-3">
+          <div className="p-2.5 rounded-2xl bg-brand-blue/20 text-brand-blue-dark border border-brand-blue/30">
+            <Download aria-hidden="true" className="w-5 h-5" />
+          </div>
+          <div>
+            <h2 className="text-lg font-bold text-slate-900">{isArabic ? 'بياناتي' : 'My data'}</h2>
+            <p className="text-[11px] text-slate-500">
+              {isArabic
+                ? 'نزّل نسخة من بياناتك المحفوظة: ملفك وخطتك وجلساتك ونتائج اختباراتك وملاحظاتك على الدروس'
+                : 'Download a copy of your saved data: profile, plan, sessions, quiz results and your lesson notes'}
+            </p>
+          </div>
+        </div>
+        <p className="text-xs text-slate-600 leading-relaxed">
+          {isArabic
+            ? 'الملف بيتبني وينزّل على جهازك بس، مش بيتبعت لأي حد. ومش شامل الرقم القومي ولا كلمة المرور ولا أكواد التفعيل ولا بيانات الأجهزة ولا رقم تليفون ولي الأمر.'
+            : 'The file is built and downloaded on your device only: it is not sent anywhere. It excludes your national ID, password, activation codes, device data and your guardian’s phone.'}
+        </p>
+        <div className="flex flex-col sm:flex-row gap-2">
+          <button
+            type="button"
+            onClick={() => {
+              const now = new Date();
+              downloadTextFile(
+                exportFilenames(now).json,
+                JSON.stringify(buildStudentDataExport(student, now), null, 2),
+                'application/json'
+              );
+            }}
+            className="sm:flex-1 py-3 rounded-xl bg-brand-blue hover:bg-brand-blue-dark text-white text-sm font-bold flex items-center justify-center gap-2 active:scale-[0.98] transition-colors"
+          >
+            <FileJson aria-hidden="true" className="w-4 h-4" />
+            {isArabic ? 'نزّل بياناتي (JSON)' : 'Download my data (JSON)'}
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              const now = new Date();
+              downloadTextFile(
+                exportFilenames(now).summary,
+                buildArabicSummary(buildStudentDataExport(student, now)),
+                'text/plain;charset=utf-8'
+              );
+            }}
+            className="sm:flex-1 py-3 rounded-xl bg-slate-100 hover:bg-slate-300 text-slate-700 text-sm font-bold flex items-center justify-center gap-2 active:scale-[0.98] transition-colors"
+          >
+            <FileText aria-hidden="true" className="w-4 h-4" />
+            {isArabic ? 'نزّل ملخص عربي' : 'Download Arabic summary'}
+          </button>
+        </div>
+      </div>
+
       {/* دعوة ولي الأمر — بتظهر لباقة «بطل» بعد ما الطالب يعملها، عشان الكود
           ما يضيعش ويقدر يبعته تاني أو يعمل كود جديد */}
       {student.parentInvite?.code && (
@@ -367,15 +454,15 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
 
       {/* Account meta */}
       <div className="panel rounded-2xl border border-slate-200 p-4 text-[11px] text-slate-500 space-y-1.5">
-        <div className="flex justify-between">
+        <div className="flex justify-between gap-3">
           <span>{isArabic ? 'كود الطالب' : 'Student ID'}</span>
-          <span className="font-mono text-slate-600">{student.studentId}</span>
+          <span className="font-mono text-slate-600 min-w-0 break-all text-end">{student.studentId}</span>
         </div>
-        <div className="flex justify-between">
+        <div className="flex justify-between gap-3">
           <span>{isArabic ? 'الباقة' : 'Plan'}</span>
           <span className="font-bold text-brand-blue-dark">{student.subscriptionPlan}</span>
         </div>
-        <div className="flex justify-between">
+        <div className="flex justify-between gap-3">
           <span>{isArabic ? 'تاريخ الانتهاء' : 'Expires'}</span>
           <span className="font-mono text-slate-600">
             {student.subscriptionExpiryDate ? new Date(student.subscriptionExpiryDate).toLocaleDateString() : '—'}

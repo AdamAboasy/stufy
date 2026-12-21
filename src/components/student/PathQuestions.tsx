@@ -30,8 +30,9 @@ const ChoiceGrid: React.FC<{
       <button
         key={o.v}
         type="button"
+        aria-pressed={value === o.v}
         onClick={() => onChange(o.v)}
-        className={`py-3 rounded-xl text-xs sm:text-sm font-bold border transition-colors ${
+        className={`min-h-[44px] px-2 py-3 rounded-xl text-xs sm:text-sm font-bold border transition-colors break-words ${
           value === o.v
             ? 'bg-brand-blue/20 text-brand-blue-dark border-brand-blue/50'
             : 'bg-surface text-slate-500 border-slate-200 hover:border-slate-300'
@@ -44,7 +45,7 @@ const ChoiceGrid: React.FC<{
 );
 
 const Label: React.FC<{ children: React.ReactNode }> = ({ children }) => (
-  <label className="block text-xs font-semibold text-slate-600 mb-1.5">{children}</label>
+  <legend className="block text-xs font-semibold text-slate-600 mb-1.5">{children}</legend>
 );
 
 interface PathQuestionsProps {
@@ -86,7 +87,7 @@ export const PathQuestions: React.FC<PathQuestionsProps> = ({
         </div>
       )}
 
-      <div>
+      <fieldset>
         <Label>{isArabic ? 'هل أنت لغات ولا عربي؟' : 'Languages or Arabic?'}</Label>
         <ChoiceGrid
           options={LANG_TRACKS}
@@ -94,9 +95,9 @@ export const PathQuestions: React.FC<PathQuestionsProps> = ({
           onChange={v => patch({ languageTrack: v as PathDraft['languageTrack'] })}
           isArabic={isArabic}
         />
-      </div>
+      </fieldset>
 
-      <div>
+      <fieldset>
         <Label>{isArabic ? 'النظام الدراسي' : 'Education system'}</Label>
         <ChoiceGrid
           options={systemOptions(stageId)}
@@ -105,10 +106,10 @@ export const PathQuestions: React.FC<PathQuestionsProps> = ({
           isArabic={isArabic}
           cols={secondary ? 'grid-cols-3' : 'grid-cols-2'}
         />
-      </div>
+      </fieldset>
 
       {shown.includes('fiqhMadhhab') && (
-        <div>
+        <fieldset>
           <Label>{isArabic ? 'مذهب الفقه' : 'Fiqh school'}</Label>
           <ChoiceGrid
             options={FIQH_MADHHABS}
@@ -117,11 +118,11 @@ export const PathQuestions: React.FC<PathQuestionsProps> = ({
             isArabic={isArabic}
             cols="grid-cols-3"
           />
-        </div>
+        </fieldset>
       )}
 
       {shown.includes('generalStream') && (
-        <div>
+        <fieldset>
           <Label>{isArabic ? 'الشعبة (عام)' : 'Stream (General)'}</Label>
           <ChoiceGrid
             options={STREAMS_BY_STAGE[stageId] || []}
@@ -130,11 +131,11 @@ export const PathQuestions: React.FC<PathQuestionsProps> = ({
             isArabic={isArabic}
             cols={stageId === 'sec-3' ? 'grid-cols-3' : 'grid-cols-2'}
           />
-        </div>
+        </fieldset>
       )}
 
       {shown.includes('bacTrack') && (
-        <div>
+        <fieldset>
           <Label>{isArabic ? 'مسار البكالوريا' : 'Baccalaureate track'}</Label>
           <ChoiceGrid
             options={BAC_TRACKS}
@@ -142,11 +143,11 @@ export const PathQuestions: React.FC<PathQuestionsProps> = ({
             onChange={v => patch({ bacTrack: v as PathDraft['bacTrack'] })}
             isArabic={isArabic}
           />
-        </div>
+        </fieldset>
       )}
 
       {shown.includes('bacSpecialization') && value.bacTrack && (
-        <div>
+        <fieldset>
           <Label>{isArabic ? 'مادة التخصص' : 'Specialization subject'}</Label>
           <ChoiceGrid
             options={BAC_SPECS[value.bacTrack] || []}
@@ -154,11 +155,11 @@ export const PathQuestions: React.FC<PathQuestionsProps> = ({
             onChange={v => patch({ bacSpecialization: v })}
             isArabic={isArabic}
           />
-        </div>
+        </fieldset>
       )}
 
       {asksSecondLanguage(stageId) && (
-        <div>
+        <fieldset>
           <Label>{isArabic ? 'لغتك التانية' : 'Your second language'}</Label>
           <ChoiceGrid
             options={SECOND_LANGUAGES}
@@ -174,11 +175,11 @@ export const PathQuestions: React.FC<PathQuestionsProps> = ({
                 : 'Your specialization is the second language, this choice is that subject.'}
             </p>
           )}
-        </div>
+        </fieldset>
       )}
 
       {asksReligiousEducation(stageId) && (
-        <div>
+        <fieldset>
           <Label>{isArabic ? 'التربية الدينية' : 'Religious education'}</Label>
           <ChoiceGrid
             options={RELIGIOUS_EDUCATION}
@@ -191,7 +192,7 @@ export const PathQuestions: React.FC<PathQuestionsProps> = ({
               ? 'اختار المادة اللي بتدرسها عشان يظهرلك بنك أسئلتها بس.'
               : 'Pick the subject you study, so only its question bank shows up.'}
           </p>
-        </div>
+        </fieldset>
       )}
     </div>
   );

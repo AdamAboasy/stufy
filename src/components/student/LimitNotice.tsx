@@ -19,12 +19,9 @@ interface Props {
 export const LimitNotice: React.FC<Props> = ({ text, isArabic, onSeePlans }) => {
   if (!text) return null;
   return (
-    <div
-      role="status"
-      className="flex flex-wrap items-start gap-2 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2"
-    >
+    <div className="flex flex-wrap items-start gap-2 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2">
       <Info aria-hidden="true" className="w-3.5 h-3.5 shrink-0 mt-0.5 text-amber-700" />
-      <p className="flex-1 min-w-[12rem] text-[11px] leading-relaxed text-amber-900">{text}</p>
+      <p role="status" className="flex-1 min-w-[12rem] text-[11px] leading-relaxed text-amber-900">{text}</p>
       {onSeePlans && (
         <button
           type="button"

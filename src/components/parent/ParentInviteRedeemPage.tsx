@@ -364,7 +364,7 @@ export const ParentInviteRedeemPage: React.FC<Props> = ({ isArabic, onDone, onBa
         </div>
       </main>
 
-      <footer className="max-w-xl mx-auto w-full text-center text-[10px] text-slate-400 py-3">
+      <footer className="max-w-xl mx-auto w-full text-center text-[10px] text-slate-500 py-3">
         {isArabic ? 'SSP — متابعة ولي الأمر' : 'SSP — Parent follow-up'}
       </footer>
     </div>

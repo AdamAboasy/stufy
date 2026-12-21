@@ -267,7 +267,7 @@ export const AdminEditModal: React.FC<AdminEditModalProps> = ({
               >
                 <option value="Free">مجاني</option>
                 <option value="Basic">شاطر</option>
-                <option value="Pro">دحيح (٦ مواد)</option>
+                <option value="Pro">دحيح (كل المواد)</option>
                 <option value="Elite VIP">دحيح (٨ مواد)</option>
                 <option value="Elite">بطل (كل المواد)</option>
               </select>

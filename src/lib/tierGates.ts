@@ -148,7 +148,7 @@ export const questionAllowance = (
     ? Infinity
     : Math.max(0, limits.maxQuestionsPerDay - fresh.qCount);
   const perLesson = isUnlimited(limits.maxQuestionsPerLesson) ? Infinity : Math.max(0, limits.maxQuestionsPerLesson);
-  const total = Math.max(0, Math.floor(lessonTotal));
+  const total = Number.isFinite(lessonTotal) ? Math.max(0, Math.floor(lessonTotal)) : 0;
   const allowed = Math.max(0, Math.min(total, perLesson, dailyLeft));
   const reason: LimitReason = allowed > 0 ? 'ok' : dailyLeft <= 0 ? 'daily-cap' : 'lesson-cap';
   return { allowed, reason, dailyLeft, perLesson };
@@ -277,36 +277,42 @@ export const limitNotice = (
   const nextPhrase = next ? planPhrase(next, isArabic) : '';
   const nextGives = next ? tierSummary(next, isArabic) : '';
   const current = planPhrase(plan, isArabic);
+  // آخر باقة في السلّم مفيش بعدها: الرسالة بتقف عند الحقيقة من غير جملة فاضية
+  const upsell = next
+    ? isArabic
+      ? ` ${nextPhrase} بتديك ${nextGives}.`
+      : ` ${nextPhrase.charAt(0).toUpperCase()}${nextPhrase.slice(1)} gives you ${nextGives}.`
+    : '';
 
   switch (reason) {
     case 'daily-cap':
       return isArabic
-        ? `خلصت ${limits.maxQuestionsPerDay} سؤال النهاردة. ${nextPhrase} بتشيل الحد اليومي: ${nextGives}.`
-        : `You have used today's ${limits.maxQuestionsPerDay} questions. ${nextPhrase} removes the daily cap: ${nextGives}.`;
+        ? `خلصت ${limits.maxQuestionsPerDay} سؤال النهاردة.${next ? ` ${nextPhrase} بتشيل الحد اليومي: ${nextGives}.` : ''}`
+        : `You have used today's ${limits.maxQuestionsPerDay} questions.${next ? ` ${nextPhrase.charAt(0).toUpperCase()}${nextPhrase.slice(1)} removes the daily cap: ${nextGives}.` : ''}`;
     case 'lesson-cap':
       return isArabic
-        ? `${current} بتديك أول ${limits.maxQuestionsPerLesson} أسئلة من كل درس. ${nextPhrase} بتديك ${nextGives}.`
-        : `${current} gives you the first ${limits.maxQuestionsPerLesson} questions of each lesson. ${nextPhrase} gives you ${nextGives}.`;
+        ? `${current} بتديك أول ${limits.maxQuestionsPerLesson} أسئلة من كل درس.${upsell}`
+        : `${current} gives you the first ${limits.maxQuestionsPerLesson} questions of each lesson.${upsell}`;
     case 'none-in-plan':
       return isArabic
-        ? `${current} من غير امتحانات، وفيها أول ${limits.maxQuestionsPerLesson} أسئلة من كل درس للمراجعة. ${nextPhrase} بتديك ${nextGives}.`
-        : `${current} has no exams. It gives you the first ${limits.maxQuestionsPerLesson} questions of each lesson to review. ${nextPhrase} gives you ${nextGives}.`;
+        ? `${current} من غير امتحانات، وفيها أول ${limits.maxQuestionsPerLesson} أسئلة من كل درس للمراجعة.${upsell}`
+        : `${current} has no exams. It gives you the first ${limits.maxQuestionsPerLesson} questions of each lesson to review.${upsell}`;
     case 'monthly': {
       // الحد بيتكتب بين قوسين لو له رقم فعلاً؛ باقة من غير حد شهري مش بتطلع رقم وهمي
       const cap = Number.isFinite(limits.maxExamsPerMonth)
         ? (isArabic ? ` (${examsAr(limits.maxExamsPerMonth, 'month')})` : ` (${examsEn(limits.maxExamsPerMonth, 'month')})`)
         : '';
       return isArabic
-        ? `امتحانات الشهر ده خلصت${cap}. لسه تقدر تراجع أسئلة الدروس. ${nextPhrase} بتديك ${nextGives}.`
-        : `You have used this month's exams${cap}. You can still review the lesson questions. ${nextPhrase} gives you ${nextGives}.`;
+        ? `امتحانات الشهر ده خلصت${cap}. لسه تقدر تراجع أسئلة الدروس.${upsell}`
+        : `You have used this month's exams${cap}. You can still review the lesson questions.${upsell}`;
     }
     case 'weekly': {
       const cap = Number.isFinite(limits.maxExamsPerWeek)
         ? (isArabic ? ` (${examsAr(limits.maxExamsPerWeek, 'week')})` : ` (${examsEn(limits.maxExamsPerWeek, 'week')})`)
         : '';
       return isArabic
-        ? `امتحانات الأسبوع ده خلصت${cap}. لسه تقدر تراجع أسئلة الدروس. ${nextPhrase} بتديك ${nextGives}.`
-        : `You have used this week's exams${cap}. You can still review the lesson questions. ${nextPhrase} gives you ${nextGives}.`;
+        ? `امتحانات الأسبوع ده خلصت${cap}. لسه تقدر تراجع أسئلة الدروس.${upsell}`
+        : `You have used this week's exams${cap}. You can still review the lesson questions.${upsell}`;
     }
     default:
       return '';

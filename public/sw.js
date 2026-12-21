@@ -4,13 +4,26 @@
  * - Firebase/Firestore/Auth وأي طلب خارجي: مبنلمسوش أبداً (البيانات دايماً من السيرفر).
  */
 const VERSION = 'ssp-__BUILD__';
+// كاش حزمة أسئلة الأسبوع للأوفلاين: الطالب بينزّلها بنفسه، فما بتتمسحش
+// مع تحديث التطبيق. الاسم والهيدر لازم يطابقوا src/lib/offlinePacks.ts
+const PACK_CACHE = 'ssp-question-packs-v1';
+const PACK_DOWNLOAD_HEADER = 'x-ssp-pack-download';
 const SHELL = ['/', '/manifest.webmanifest', '/brand/mobile-icon.png', '/brand/app-icon.png', '/brand/favicon.svg'];
+// ملفات البناء نفسها (JS/CSS/الخط) — postbuild بيحقنها هنا من index.html،
+// عشان أول زيارة وبعدها قطع نت ما يسيبش الطالب قدام شاشة بداية واقفة.
+const ASSETS = [/*__SHELL_ASSETS__*/];
 
 self.addEventListener('install', event => {
   // مش بنعمل skipWaiting هنا: لو النسخة الجديدة خدت مكان القديمة والصفحة لسه مفتوحة،
   // الصفحة القديمة بتطلب ملفات باسم قديم مش موجودة على السيرفر، والصفحة بتقع.
   // التبديل بيحصل بس لما التطبيق يقول للطالب «فيه نسخة جديدة» ويوافق.
-  event.waitUntil(caches.open(VERSION).then(cache => cache.addAll(SHELL)));
+  event.waitUntil(
+    caches.open(VERSION).then(async cache => {
+      await cache.addAll(SHELL);
+      // الأصول بأفضل جهد: ملف واحد بايظ ما يوقعش تثبيت الـworker كله
+      await Promise.allSettled(ASSETS.map(asset => cache.add(asset)));
+    })
+  );
 });
 
 // النسخة الجديدة بتاخد مكان القديمة فوراً لما التطبيق يقول للطالب «فيه نسخة جديدة»
@@ -21,7 +34,7 @@ self.addEventListener('message', event => {
 self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys()
-      .then(keys => Promise.all(keys.filter(k => k !== VERSION).map(k => caches.delete(k))))
+      .then(keys => Promise.all(keys.filter(k => k !== VERSION && k !== PACK_CACHE).map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -31,13 +44,22 @@ self.addEventListener('fetch', event => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return; // Firebase وغيره: مفيش كاش
+  // ردود الخادم الحية عمرها ما تتكاش: /api وملف رقم البناء دايماً من الشبكة
+  if (url.pathname.startsWith('/api/') || url.pathname === '/build.json') return;
+  // تنزيل حزمة الأوفلاين أو تحديثها: الطلب يروح للشبكة على طول والصفحة
+  // بتخزّن الرد في كاش الحزمة بنفسها. من غير كده قاعدة cache-first اللي
+  // تحت كانت هترجّع النسخة القديمة والتحديث يبقى شكلي.
+  if (req.headers.get(PACK_DOWNLOAD_HEADER) === '1') return;
 
   if (req.mode === 'navigate') {
     event.respondWith(
       fetch(req)
         .then(res => {
-          const copy = res.clone();
-          caches.open(VERSION).then(c => c.put('/', copy));
+          // صفحة خطأ (404/500) ما تتخزنش مكان الشل، وإلا الأوفلاين يفتح على الخطأ
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(VERSION).then(c => c.put('/', copy));
+          }
           return res;
         })
         .catch(() => caches.match('/'))
@@ -69,6 +91,18 @@ self.addEventListener('fetch', event => {
 const REMINDER_TAG = 'daily-reminder';
 const DEFAULT_URL = '/?tab=home';
 
+// رابط الإشعار يفضل على نفس الدومين دايماً: رابط خارجي أو javascript:
+// في payload بايظ/مخترق ما يفتحش حاجة بره التطبيق
+const safeNotificationUrl = raw => {
+  if (typeof raw !== 'string' || !raw) return DEFAULT_URL;
+  try {
+    const url = new URL(raw, self.location.origin);
+    return url.origin === self.location.origin ? url.pathname + url.search + url.hash : DEFAULT_URL;
+  } catch {
+    return DEFAULT_URL;
+  }
+};
+
 self.addEventListener('push', event => {
   let payload = {};
   try {
@@ -76,11 +110,15 @@ self.addEventListener('push', event => {
   } catch {
     payload = { body: event.data ? event.data.text() : '' };
   }
-  const note = payload.notification || payload;
-  const extra = payload.data || {};
-  const title = note.title || 'وقت المذاكرة';
-  const body = note.body || '';
-  const url = extra.url || DEFAULT_URL;
+  // payload ممكن يبقى null أو نص أو رقم لو الإرسال بايظ: ما نوقعش المعالج
+  if (!payload || typeof payload !== 'object') payload = {};
+  const note = payload.notification && typeof payload.notification === 'object'
+    ? payload.notification
+    : payload;
+  const extra = payload.data && typeof payload.data === 'object' ? payload.data : {};
+  const title = typeof note.title === 'string' && note.title ? note.title : 'وقت المذاكرة';
+  const body = typeof note.body === 'string' ? note.body : '';
+  const url = safeNotificationUrl(extra.url);
 
   event.waitUntil(
     self.registration.showNotification(title, {
@@ -98,12 +136,19 @@ self.addEventListener('push', event => {
 
 self.addEventListener('notificationclick', event => {
   event.notification.close();
-  const url = (event.notification.data && event.notification.data.url) || DEFAULT_URL;
+  const url = safeNotificationUrl(event.notification.data && event.notification.data.url);
   event.waitUntil(
     (async () => {
       const windows = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
       for (const client of windows) {
-        if (client.url.startsWith(self.location.origin)) {
+        // مقارنة origin دقيقة: startsWith كانت بتعدّي example.com.evil.com
+        let sameOrigin = false;
+        try {
+          sameOrigin = new URL(client.url).origin === self.location.origin;
+        } catch {
+          sameOrigin = false;
+        }
+        if (sameOrigin) {
           await client.focus();
           if ('navigate' in client) await client.navigate(url);
           return;

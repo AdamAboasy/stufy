@@ -13,6 +13,8 @@ export type LessonRow = [string, string, number, number, number, number, number,
 export interface BankMeta {
   bookKey: string;
   file: string;
+  /** حجم ملف البنك بالبايت وقت بناء المانيفست، لحزمة الأوفلاين. غايب في مانيفست قديم */
+  bytes?: number;
   /** كل أسئلة البنك */
   questions: number;
   /** عدد مشاكل validateBank وقت بناء المانيفست */

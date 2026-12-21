@@ -56,7 +56,7 @@ export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({
 
         <a
           href={supportUrl}
-          className="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-xl font-bold text-sm text-white bg-brand-blue hover:bg-brand-blue-dark transition-all duration-200 shadow-md active:scale-95 shrink-0"
+          className="inline-flex min-h-[44px] items-center gap-2.5 px-5 py-2.5 rounded-xl font-bold text-sm text-white bg-brand-blue hover:bg-brand-blue-dark transition-all duration-200 shadow-md active:scale-95 shrink-0"
         >
           <MailIcon className="w-5 h-5" />
           <span>{isArabic ? 'راسلنا على الإيميل' : 'Email us'}</span>

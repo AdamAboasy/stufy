@@ -28,13 +28,15 @@ const toIsoDate = (d: Date): string => {
   return `${y}-${m}-${day}`;
 };
 
+// حساب بـUTC على سلاسل YYYY-MM-DD: الحساب المحلي بـ24 ساعة بيكرّر يوم
+// انتهاء التوقيت الصيفي في مصر وبيضيّع اليوم اللي بعده من الجدول.
 const addDays = (iso: string, days: number): string =>
-  toIsoDate(new Date(new Date(`${iso}T00:00:00`).getTime() + days * DAY_MS));
+  new Date(Date.parse(`${iso}T00:00:00Z`) + days * DAY_MS).toISOString().slice(0, 10);
 
 export const daysBetween = (fromIso: string, toIso: string): number =>
   Math.max(
     0,
-    Math.round((new Date(`${toIso}T00:00:00`).getTime() - new Date(`${fromIso}T00:00:00`).getTime()) / DAY_MS)
+    Math.round((Date.parse(`${toIso}T00:00:00Z`) - Date.parse(`${fromIso}T00:00:00Z`)) / DAY_MS)
   );
 
 export interface CurriculumPlanInput {
@@ -67,7 +69,7 @@ export const usableDayOffsets = (startDate: string, examDate: string, daysOff: n
   const total = daysBetween(startDate, examDate);
   const out: number[] = [];
   for (let offset = 0; offset < total; offset++) {
-    const weekday = new Date(`${addDays(startDate, offset)}T00:00:00`).getDay();
+    const weekday = new Date(`${addDays(startDate, offset)}T00:00:00Z`).getUTCDay();
     if (!daysOff.includes(weekday)) out.push(offset);
   }
   return out;
@@ -238,7 +240,24 @@ export const recommendDailyHours = (
   };
 };
 
+/**
+ * هوية درس المنهج الثابتة اللي بتتختم على جلسة الدراسة
+ * (`StudySession.lessonId`): مرحلة + مادة + باب + رقم الدرس جوه الباب.
+ * ثابتة عبر إعادة توليد الخطة لنفس المنهج، وبتفرّق درسين بنفس العنوان
+ * في بابين/مادتين. مش lessonId بنك الأسئلة — ترقيم البنك مختلف عن
+ * ترتيب دروس المنهج في أغلب الكتب (اتقاس على المانيفست)، فالمساواة
+ * بينهم كانت هتربط جلسات بدروس غلط.
+ */
+export const curriculumLessonId = (
+  stageId: string,
+  subjectId: string,
+  chapterId: string,
+  lessonNo: number
+): string => `${stageId}|${subjectId}|${chapterId}|${lessonNo}`;
+
 type Lesson = {
+  /** هوية درس المنهج — بتتنقل لجلسة الدراسة زي ما هي */
+  lessonId: string;
   subject: CurriculumSubject;
   chapterIndex: number;
   chapterTitleAr: string;
@@ -252,13 +271,18 @@ type Lesson = {
 };
 
 /** ترتيب الدروس: داخل كل مادة بترتيب الأبواب، وبين المواد بالتناوب حسب نسبة الإنجاز */
-const orderLessons = (subjects: CurriculumSubject[], done: Record<string, number> = {}): Lesson[] => {
+const orderLessons = (
+  stageId: string,
+  subjects: CurriculumSubject[],
+  done: Record<string, number> = {}
+): Lesson[] => {
   const queues = subjects.map(subject => {
     const items: Lesson[] = [];
     subject.chapters.forEach((chapter, chapterIndex) => {
       for (let n = 1; n <= chapter.lessons; n++) {
         const real = chapter.lessonList?.[n - 1];
         items.push({
+          lessonId: curriculumLessonId(stageId, subject.id, chapter.id, n),
           lessonTitle: real?.title,
           page: real?.page,
           pageTo: real?.pageTo,
@@ -301,12 +325,14 @@ export const buildCurriculumPlan = (input: CurriculumPlanInput): GeneratedPlan =
   const capacity = dailyCapacityMinutes(input.dailyHours);
   const dailyMinutes = Math.max(30, Math.round(input.dailyHours * 60));
 
-  let usable = usableDayOffsets(startDate, examDate, input.daysOff || []);
-  if (usable.length === 0) usable = [0];
+  // مفيش يوم مذاكرة صالح (امتحان النهارده/فات، أو كل الأيام راحة):
+  // الخطة بتطلع فاضية وكل الدروس unscheduled مع تحذير صريح، مش جلسات
+  // مخترعة على يوم راحة أو يوم الامتحان نفسه.
+  const usable = usableDayOffsets(startDate, examDate, input.daysOff || []);
 
-  const lessons = orderLessons(subjects, input.doneLessons);
+  const lessons = orderLessons(input.curriculum.stageId, subjects, input.doneLessons);
   // المراجعة بتغطي كل الأبواب حتى اللي الطالب خلّص دروسها قبل كده
-  const allLessons = input.doneLessons ? orderLessons(subjects) : lessons;
+  const allLessons = input.doneLessons ? orderLessons(input.curriculum.stageId, subjects) : lessons;
   const studyMinutesTotal = lessons.reduce((sum, l) => sum + l.minutes, 0);
 
   // مراجعة جولة واحدة = 35% من زمن الدراسة
@@ -348,6 +374,7 @@ export const buildCurriculumPlan = (input: CurriculumPlanInput): GeneratedPlan =
       if (!isLastDay && dayMinutes > 0 && cumulative >= target * (dayIdx + 1)) break;
       sessions.push({
         id: `cs-${input.curriculum.stageId}-${offset}-${cursor}`,
+        lessonId: lesson.lessonId,
         dayIndex: offset,
         date,
         subjectId: lesson.subject.id,
@@ -374,7 +401,8 @@ export const buildCurriculumPlan = (input: CurriculumPlanInput): GeneratedPlan =
   });
   const unscheduledLessons = lessons.length - cursor;
 
-  /* ---------- 2) جولات المراجعة (بتغطي كل الأبواب، بزمن مخفّض) ---------- */
+  /* ---------- 2) جولات المراجعة (بتغطي كل الأبواب، بزمن مخفّض) ----------
+     جلسة الجولة باب كامل مش درس واحد، فمافيهاش lessonId عن قصد. */
   const roundList: RevisionRound[] = [];
   type RevItem = { subject: CurriculumSubject; titleAr: string; titleEn: string; minutes: number };
   const revItems: RevItem[] = [];
@@ -465,7 +493,9 @@ export const buildCurriculumPlan = (input: CurriculumPlanInput): GeneratedPlan =
       chapterTitleAr: 'امتحان تجريبي',
       pageFrom: 0,
       pageTo: 0,
-      durationMinutes: Math.min(180, Math.max(90, capacity)),
+      // التجريبي ٩٠–١٨٠ دقيقة، بس عمره ما يعدّي وقت الطالب اليومي نفسه
+      // (طالب ساعة/يوم كان بياخد تجريبي ٩٠ دقيقة فوق سقفه).
+      durationMinutes: Math.min(180, Math.max(capacity, Math.min(90, dailyMinutes))),
       kind: 'mock',
       roundNumber: rounds + 1,
       title: 'Full mock exam — all subjects',

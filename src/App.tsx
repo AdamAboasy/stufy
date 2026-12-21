@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef, lazy, Suspense } from 'react';
+import React, { useState, useEffect, useRef, useCallback, lazy, Suspense } from 'react';
 import { pathLabelForReport } from './data/academicPath';
 import { Student, AuditLog, ViewTab, UserRole, GeneratedActivationCode, SubscriptionPlan, Gender, GeneratedPlan, StudyProfile, AcademicPath, ParentAccount } from './types';
 import { findAcademicStage } from './data/academicStages';
@@ -17,7 +17,6 @@ const MeasurementDashboard = lazy(() => import('./components/admin/MeasurementDa
 const AuditLogViewer = lazy(() => import('./components/admin/AuditLogViewer').then(m => ({ default: m.AuditLogViewer })));
 const PaymentRequests = lazy(() => import('./components/admin/PaymentRequests').then(m => ({ default: m.PaymentRequests })));
 const StudentSupportMode = lazy(() => import('./components/admin/StudentSupportMode').then(m => ({ default: m.StudentSupportMode })));
-import { ActivationCodePage } from './components/student/ActivationCodePage';
 // لوحة الطالب بتحمّل محرك الخطة و٢١٦ كتاب منهج، فمش من حقها تكون في نفس
 // الملف اللي بيرسم شاشة الدخول. بتتحمّل بعد ما الطالب يدخل بس.
 const StudentDashboardView = lazy(() =>
@@ -63,22 +62,31 @@ import { initialsAvatar } from './lib/avatar';
 import { clampDailyHours } from './lib/studyHours';
 import { currentDeviceInfo } from './lib/device';
 import { wipeAllAppData } from './lib/wipeService';
-import { DAY_MS, TRIAL_DAYS, codeExpiry, planDisplayName } from './lib/plans';
+import { DAY_MS, TRIAL_DAYS, codeExpiry, codeStatusIssue, planDisplayName } from './lib/plans';
 import { cleanActivationCode } from './lib/registration';
+import { parseStudentDeepLink, stripStudentDeepLinkParam, type StudentDeepLink } from './lib/deepLinks';
 import { verifyCaptcha, captchaFailedMessage } from './lib/recaptcha';
-import { PendingActivationPage } from './components/student/PendingActivationPage';
-import { ParentSetupPage } from './components/parent/ParentSetupPage';
-import { ParentDashboardView } from './components/parent/ParentDashboardView';
-import { ParentInviteRedeemPage } from './components/parent/ParentInviteRedeemPage';
-import { ParentVerifyEmailPage } from './components/parent/ParentVerifyEmailPage';
 import { createParentInvite, subscribeParentAccount } from './lib/parentsService';
 import { needsParentSetup, type ParentDraft } from './lib/parentAccount';
-import { AdminInvites } from './components/admin/AdminInvites';
-import { AdminInviteAccept } from './components/auth/AdminInviteAccept';
-import { TeacherInvites } from './components/admin/TeacherInvites';
-import { QuestionChanges } from './components/admin/QuestionChanges';
-import { TeacherWorkspace } from './components/teacher/TeacherWorkspace';
-import { TeacherInviteAccept } from './components/teacher/TeacherInviteAccept';
+// شاشات مش كل زائر بيحتاجها (ولي أمر/مدرس/دعوات/تفعيل/أقسام أدمن):
+// بتتحمّل عند فتحها بس، مش مع شاشة الدخول. كل استخدام ملفوف بـSuspense
+// محلي عشان التحميل ما يعلّقش التطبيق كله على هيكل الصفحة.
+const ActivationCodePage = lazy(() => import('./components/student/ActivationCodePage').then(m => ({ default: m.ActivationCodePage })));
+const PendingActivationPage = lazy(() => import('./components/student/PendingActivationPage').then(m => ({ default: m.PendingActivationPage })));
+const ParentSetupPage = lazy(() => import('./components/parent/ParentSetupPage').then(m => ({ default: m.ParentSetupPage })));
+const ParentDashboardView = lazy(() => import('./components/parent/ParentDashboardView').then(m => ({ default: m.ParentDashboardView })));
+const ParentInviteRedeemPage = lazy(() => import('./components/parent/ParentInviteRedeemPage').then(m => ({ default: m.ParentInviteRedeemPage })));
+const ParentVerifyEmailPage = lazy(() => import('./components/parent/ParentVerifyEmailPage').then(m => ({ default: m.ParentVerifyEmailPage })));
+const AdminInvites = lazy(() => import('./components/admin/AdminInvites').then(m => ({ default: m.AdminInvites })));
+const AdminInviteAccept = lazy(() => import('./components/auth/AdminInviteAccept').then(m => ({ default: m.AdminInviteAccept })));
+const TeacherInvites = lazy(() => import('./components/admin/TeacherInvites').then(m => ({ default: m.TeacherInvites })));
+const QuestionChanges = lazy(() => import('./components/admin/QuestionChanges').then(m => ({ default: m.QuestionChanges })));
+const TeacherWorkspace = lazy(() => import('./components/teacher/TeacherWorkspace').then(m => ({ default: m.TeacherWorkspace })));
+const TeacherInviteAccept = lazy(() => import('./components/teacher/TeacherInviteAccept').then(m => ({ default: m.TeacherInviteAccept })));
+/** هيكل تحميل شاشة كاملة (نفس نمط لوحة الطالب) */
+const PageFallback = <div className="min-h-screen bg-surface" aria-busy="true" />;
+/** هيكل تحميل قسم جوّه لوحة الأدمن (نفس نمط قسم القياس) */
+const TabFallback = <div className="min-h-[40vh]" aria-busy="true" />;
 import { getTeacherInviteTokenFromUrl } from './lib/teacherInvites';
 import { getInviteTokenFromUrl } from './lib/invites';
 import { isWizardOpen } from './lib/uiFlags';
@@ -197,6 +205,43 @@ export const App: React.FC = () => {
       setActiveTab('activation_page');
     }
   }, []);
+
+  // رابط عميق/اختصار تطبيق (?tab=today|focus|plan|questions): النية
+  // بتفضل في ذاكرة الصفحة بس لحد ما لوحة الطالب تفتح، فاللي برّه
+  // بيدخل ويلاقي نفسه في القسم اللي اختاره. الرابط نفسه ما بيتمسحش
+  // قبل التنفيذ (ريفريش على شاشة الدخول ما يضيّعش الاختيار)، وبعده
+  // بيتمسح منه tab بس وباقي الباراميترات زي ما هي. قيمة برّه قائمة
+  // السماح بتتجاهل، ورابط التفعيل فوق مش منها فمش بيتأثر.
+  const [pendingDeepLink, setPendingDeepLink] = useState<StudentDeepLink | null>(() => {
+    try {
+      return parseStudentDeepLink(window.location.search)?.tab ?? null;
+    } catch {
+      return null;
+    }
+  });
+  const consumeDeepLink = useCallback(() => {
+    setPendingDeepLink(null);
+    try {
+      const cleaned = stripStudentDeepLinkParam(window.location.search);
+      if (cleaned !== window.location.search) {
+        window.history.replaceState(
+          window.history.state,
+          '',
+          `${window.location.pathname}${cleaned}${window.location.hash}`
+        );
+      }
+    } catch {
+      /* الرابط ما اتنضّفش: القيمة صالحة أصلًا فمفيش ضرر */
+    }
+  }, []);
+  // الاختصارات للطالب بس: جلسة ولي أمر/مدرس/إدارة بتقفل النية
+  // وبتنضّف الرابط بدل ما تفضل معلّقة للي يدخل بعدها على نفس الجهاز.
+  useEffect(() => {
+    if (!pendingDeepLink || !session) return;
+    if (session.role === 'PARENT' || session.role === 'TEACHER' || isAdminRole(session.role)) {
+      consumeDeepLink();
+    }
+  }, [pendingDeepLink, session, consumeDeepLink]);
 
   const [auditLogs, setAuditLogs] = useState<AuditLog[]>([]);
   const [paymentRequests, setPaymentRequests] = useState<PaymentRequest[]>([]);
@@ -535,7 +580,7 @@ export const App: React.FC = () => {
     gender?: Gender;
     phoneNumber?: string;
   }): Promise<{ success: boolean; error?: string }> => {
-    const cleanCode = data.activationCode.trim().toUpperCase();
+    const cleanCode = cleanActivationCode(data.activationCode);
 
     // 1) فحص تفرّد الإيميل على ملفات الطلاب — القراءة دي للأدمن فقط.
     //    الزائر (طالب بيسجّل من جهازه) مش بيقدر يقرأ القائمة، فالتحقق بيتأجل
@@ -596,6 +641,14 @@ export const App: React.FC = () => {
         return {
           success: false,
           error: isArabic ? '❌ هذا الكود تم إلغاؤه من قبل الإدارة.' : 'This activation code has been revoked by admin.'
+        };
+      }
+      if (codeStatusIssue(matchedCode.status)) {
+        return {
+          success: false,
+          error: isArabic
+            ? '❌ هذا الكود منتهي الصلاحية. اطلب كود جديد على الإيميل.'
+            : 'This activation code has expired. Ask for a new code by email.'
         };
       }
       plan = matchedCode.plan;
@@ -711,6 +764,10 @@ export const App: React.FC = () => {
           ? isArabic
             ? '❌ هذا الكود تم إلغاؤه من قبل الإدارة.'
             : '❌ This activation code has been revoked.'
+          : redeem.error === 'code-expired'
+          ? isArabic
+            ? '❌ هذا الكود منتهي الصلاحية. اطلب كود جديد على الإيميل.'
+            : '❌ This activation code has expired. Ask for a new code by email.'
           : redeem.error === 'code-missing'
           ? isArabic
             ? '❌ الكود مش موجود في قاعدة البيانات، تأكد منه أو اطلب كود جديد.'
@@ -827,6 +884,15 @@ export const App: React.FC = () => {
           error: isArabic
             ? '❌ الكود ده ملغي من الإدارة. تقدر تكمّل بتجربة ٣ أيام، أو تطلب كود جديد على الإيميل.'
             : '❌ This code was revoked by admin. You can continue on the 3-day trial, or ask for a new code by email.'
+        };
+      }
+      if (codeStatusIssue(matched.status)) {
+        return {
+          success: false,
+          codeRejected: true,
+          error: isArabic
+            ? '❌ الكود ده منتهي الصلاحية. تقدر تكمّل بتجربة ٣ أيام، أو تطلب كود جديد على الإيميل.'
+            : '❌ This code has expired. You can continue on the 3-day trial, or ask for a new code by email.'
         };
       }
       const codeMonths = Number(matched.durationMonths) || 0;
@@ -957,6 +1023,10 @@ export const App: React.FC = () => {
           ? isArabic
             ? '❌ الكود ده ملغي من الإدارة. تقدر تكمّل بتجربة ٣ أيام.'
             : '❌ This activation code was revoked. You can continue on the 3-day trial.'
+          : created.error === 'code-expired'
+          ? isArabic
+            ? '❌ الكود ده منتهي الصلاحية. تقدر تكمّل بتجربة ٣ أيام.'
+            : '❌ This code has expired. You can continue on the 3-day trial.'
           : created.error === 'code-missing'
           ? isArabic
             ? '❌ الكود مش موجود في قاعدة البيانات، تأكد منه أو كمّل بتجربة ٣ أيام.'
@@ -1285,7 +1355,7 @@ export const App: React.FC = () => {
     studentEmail?: string,
     studentPassword?: string
   ): Promise<{ success: boolean; error?: string }> => {
-    const cleanCode = redeemedCodeString.trim().toUpperCase();
+    const cleanCode = cleanActivationCode(redeemedCodeString);
     const nowIso = new Date().toISOString();
 
     // 1) طالب مسجّل بالفعل: بيرقّي باقته الحالية
@@ -1298,6 +1368,8 @@ export const App: React.FC = () => {
             ? isArabic ? 'الكود مستخدم بالفعل.' : 'This code was already redeemed.'
             : renewed.error === 'code-revoked'
             ? isArabic ? 'الكود ملغي.' : 'This code was revoked.'
+            : renewed.error === 'code-expired'
+            ? isArabic ? 'الكود منتهي الصلاحية.' : 'This code has expired.'
             : renewed.error === 'code-missing'
             ? isArabic ? 'الكود غير موجود.' : 'Code not found.'
             : describeDataError(renewed.error || 'unknown', isArabic);
@@ -1832,28 +1904,36 @@ export const App: React.FC = () => {
   const teacherInviteToken = getTeacherInviteTokenFromUrl();
   if (teacherInviteToken) {
     return (
+      <Suspense fallback={PageFallback}>
       <TeacherInviteAccept
         token={teacherInviteToken}
         isArabic={isArabic}
         onAccepted={() => window.location.replace('/?teacher=1')}
       />
+      </Suspense>
     );
   }
 
   // المدرس ليه شاشته هو بس: مفيش لوحة إدارة ومفيش شاشة طالب
   if (session?.role === 'TEACHER') {
-    return <TeacherWorkspace isArabic={isArabic} uid={session.uid} onLogout={handleLogout} />;
+    return (
+      <Suspense fallback={PageFallback}>
+        <TeacherWorkspace isArabic={isArabic} uid={session.uid} onLogout={handleLogout} />
+      </Suspense>
+    );
   }
 
   // INVITE GATE: لينك دعوة أدمن — المدعو بيعمل كلمة مروره هنا وحسابه يبقى إدارة عليا
   const inviteToken = getInviteTokenFromUrl();
   if (inviteToken && !session) {
     return (
+      <Suspense fallback={PageFallback}>
       <AdminInviteAccept
         token={inviteToken}
         isArabic={isArabic}
         onAccepted={() => window.location.replace('/?admin=1')}
       />
+      </Suspense>
     );
   }
 
@@ -1890,6 +1970,7 @@ export const App: React.FC = () => {
   // حساب اتعمل وبيستنى كود التفعيل: التطبيق مقفول لحد ما يدخل كود صحيح
   if (currentStudent?.activationPending && !canSeeAdminPanel) {
     return (
+      <Suspense fallback={PageFallback}>
       <PendingActivationPage
         student={currentStudent}
         isArabic={isArabic}
@@ -1897,29 +1978,34 @@ export const App: React.FC = () => {
         onActivate={code => handleStudentRedeemCode(code)}
         onLogout={handleLogout}
       />
+      </Suspense>
     );
   }
 
   // ولي الأمر بيستخدم كود الدعوة من هنا (قبل أي دخول)
   if (activeTab === 'parent_redeem') {
     return (
+      <Suspense fallback={PageFallback}>
       <ParentInviteRedeemPage
         isArabic={isArabic}
         onBack={() => setActiveTab('login')}
         onDone={() => setActiveTab('login')}
       />
+      </Suspense>
     );
   }
 
   // ولي الأمر اللي لسه ما أكدش بريده: مفيش وصول لملف الطالب قبل كده
   if (session?.role === 'PARENT' && session.emailVerified === false) {
     return (
+      <Suspense fallback={PageFallback}>
       <ParentVerifyEmailPage
         email={session.email}
         isArabic={isArabic}
         onVerified={() => setSession(prev => (prev ? { ...prev, emailVerified: true } : prev))}
         onLogout={handleLogout}
       />
+      </Suspense>
     );
   }
 
@@ -1933,6 +2019,7 @@ export const App: React.FC = () => {
     needsParentSetup(currentStudent)
   ) {
     return (
+      <Suspense fallback={PageFallback}>
       <ParentSetupPage
         student={currentStudent}
         isArabic={isArabic}
@@ -1943,18 +2030,21 @@ export const App: React.FC = () => {
           setActiveTab('student_dashboard');
         }}
       />
+      </Suspense>
     );
   }
 
   // لوحة ولي الأمر: قراءة فقط لملف الطالب المرتبط بالحساب (قواعد Firestore هي الحارس)
   if (activeTab === 'parent_dashboard' && session?.role === 'PARENT') {
     return (
+      <Suspense fallback={PageFallback}>
       <ParentDashboardView
         parent={parentProfile}
         student={currentStudent}
         isArabic={isArabic}
         onLogout={handleLogout}
       />
+      </Suspense>
     );
   }
 
@@ -1979,17 +2069,20 @@ export const App: React.FC = () => {
   // IF IN STUDENT SUPPORT MODE: Render the dedicated isolated support experience
   if (supportModeStudent) {
     return (
+      <Suspense fallback={PageFallback}>
       <StudentSupportMode
         student={supportModeStudent}
         isArabic={isArabic}
         onExitSupportMode={() => setSupportModeStudent(null)}
       />
+      </Suspense>
     );
   }
 
   // IF ON ACTIVATION PAGE:
   if (activeTab === 'activation_page') {
     return (
+      <Suspense fallback={PageFallback}>
       <ActivationCodePage
         isArabic={isArabic}
         activeCodes={activationCodes}
@@ -1998,6 +2091,7 @@ export const App: React.FC = () => {
         onBackToDashboard={() => setActiveTab(currentStudent ? 'student_dashboard' : canSeeAdminPanel ? 'students' : 'login')}
         onActivateSuccess={handleStudentRedeemCode}
       />
+      </Suspense>
     );
   }
 
@@ -2032,6 +2126,9 @@ export const App: React.FC = () => {
     return (
       <Suspense fallback={<div className="min-h-screen bg-surface" aria-busy="true" />}>
       <StudentDashboardView
+        key={activeStudentObj.id}
+        initialDeepLink={pendingDeepLink}
+        onDeepLinkConsumed={consumeDeepLink}
         student={activeStudentObj}
         isArabic={isArabic}
         isAdmin={canSeeAdminPanel}
@@ -2148,8 +2245,8 @@ export const App: React.FC = () => {
   return (
     <div className="min-h-screen bg-surface text-slate-800 flex flex-col font-sans selection:bg-brand-blue selection:text-white">
       {updateReady && (
-        <div className="sticky top-0 z-50 flex items-center justify-center gap-3 bg-slate-900 px-3 py-2 text-white" role="status">
-          <span className="text-xs font-bold">{isArabic ? 'فيه نسخة جديدة من التطبيق' : 'A new version is ready'}</span>
+        <div className="sticky top-0 z-50 flex flex-wrap items-center justify-center gap-3 bg-slate-900 px-3 py-2 text-white">
+          <span role="status" className="text-xs font-bold">{isArabic ? 'فيه نسخة جديدة من التطبيق' : 'A new version is ready'}</span>
           <Button variant="secondary" size="sm" onClick={() => void applyUpdate()}>
             {isArabic ? 'حدّث دلوقتي' : 'Update now'}
           </Button>
@@ -2158,9 +2255,9 @@ export const App: React.FC = () => {
 
       {/* Toast Notification Banner */}
       {toastMessage && (
-        <div className="fixed top-3 sm:top-5 left-1/2 -translate-x-1/2 layer-toast w-[calc(100%-1.5rem)] sm:w-auto sm:max-w-lg bg-emerald-900/95 border border-emerald-400/50 text-emerald-800 px-4 sm:px-6 py-3 rounded-2xl  text-[11px] sm:text-xs font-bold flex items-center gap-2 text-center">
-          <ShieldCheck aria-hidden="true" className="w-4 h-4 text-emerald-700 shrink-0" />
-          <span>{toastMessage}</span>
+        <div className="fixed top-3 sm:top-5 left-1/2 -translate-x-1/2 layer-toast w-[calc(100%-1.5rem)] sm:w-auto sm:max-w-lg bg-emerald-900/95 border border-emerald-400/50 text-emerald-50 px-4 sm:px-6 py-3 rounded-2xl  text-[11px] sm:text-xs font-bold flex items-center gap-2 text-center">
+          <ShieldCheck aria-hidden="true" className="w-4 h-4 text-emerald-300 shrink-0" />
+          <span role="status" className="min-w-0 break-words">{toastMessage}</span>
         </div>
       )}
 
@@ -2306,6 +2403,7 @@ export const App: React.FC = () => {
 
         {activeTab === 'students' && (
           <div className="space-y-3">
+          <Suspense fallback={TabFallback}>
           <StudentMonitoring
             students={students}
             isArabic={isArabic}
@@ -2316,14 +2414,18 @@ export const App: React.FC = () => {
             onDeleteStudent={handleDeleteStudent}
             onToggleStudentAdmin={handleToggleStudentAdmin}
           />
+          </Suspense>
           </div>
         )}
 
         {activeTab === 'admins' && isSuperAdmin && (
-          <AdminInvites isArabic={isArabic} adminUid={adminId} adminName={adminName} />
+          <Suspense fallback={TabFallback}>
+            <AdminInvites isArabic={isArabic} adminUid={adminId} adminName={adminName} />
+          </Suspense>
         )}
 
         {activeTab === 'code_generator' && (
+          <Suspense fallback={TabFallback}>
           <ActivationCodeGenerator
             isArabic={isArabic}
             adminName={adminName}
@@ -2332,26 +2434,34 @@ export const App: React.FC = () => {
             onGenerateCode={handleGenerateCode}
             onRevokeCode={handleRevokeCode}
           />
+          </Suspense>
         )}
 
         {activeTab === 'questions' && (
-          <QuestionsReview isArabic={isArabic} hidden={hiddenQuestions} hiddenByLesson={hiddenByLesson} />
+          <Suspense fallback={TabFallback}>
+            <QuestionsReview isArabic={isArabic} hidden={hiddenQuestions} hiddenByLesson={hiddenByLesson} />
+          </Suspense>
         )}
 
         {activeTab === 'teachers' && isSuperAdmin && (
-          <TeacherInvites isArabic={isArabic} adminUid={adminId} adminName={adminName} />
+          <Suspense fallback={TabFallback}>
+            <TeacherInvites isArabic={isArabic} adminUid={adminId} adminName={adminName} />
+          </Suspense>
         )}
 
         {activeTab === 'changes' && (
+          <Suspense fallback={TabFallback}>
           <QuestionChanges
             isArabic={isArabic}
             adminUid={adminId}
             adminName={adminName}
             adminRole={session?.role === 'SUPER_ADMIN' ? 'SUPER_ADMIN' : 'STUDENT_ADMIN'}
           />
+          </Suspense>
         )}
 
         {activeTab === 'question_edit' && isSuperAdmin && (
+          <Suspense fallback={TabFallback}>
           <TeacherWorkspace
             isArabic={isArabic}
             uid={adminId}
@@ -2359,19 +2469,22 @@ export const App: React.FC = () => {
             adminMode
             onLogout={() => setActiveTab('students')}
           />
+          </Suspense>
         )}
 
         {activeTab === 'measurement' && (
           <Suspense fallback={<div className="min-h-[40vh]" aria-busy="true" />}>
-            <MeasurementDashboard isArabic={isArabic} />
+            <MeasurementDashboard isArabic={isArabic} students={students} />
           </Suspense>
         )}
 
         {activeTab === 'audit_logs' && (
+          <Suspense fallback={TabFallback}>
           <AuditLogViewer
             logs={auditLogs}
             isArabic={isArabic}
           />
+          </Suspense>
         )}
 
         {activeTab === 'payment_requests' && (
@@ -2387,6 +2500,7 @@ export const App: React.FC = () => {
 
         {/* View 4: Delete Students (Super Admin only) */}
         {activeTab === 'delete_students' && isSuperAdmin && (
+          <Suspense fallback={TabFallback}>
           <StudentDeletionPanel
             students={students}
             isArabic={isArabic}
@@ -2395,6 +2509,7 @@ export const App: React.FC = () => {
             onDeleteStudent={handleDeleteStudent}
             onResetAllData={handleResetAllData}
           />
+          </Suspense>
         )}
 
       </main>

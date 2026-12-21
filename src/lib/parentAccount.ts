@@ -12,6 +12,7 @@
  * الأمر تبقى تمثيل. الكود هو التصريح، وكلمة المرور ملك ولي الأمر وحده.
  */
 import { effectivePlan } from './plans.ts';
+import { toLatinDigits } from './registration.ts';
 import type { Student, StudentParentInvite, SubscriptionPlan } from '../types/index.ts';
 
 /** الباقة اللي فيها متابعة ولي الأمر */
@@ -46,7 +47,10 @@ export type ParentError = ParentField | null;
 const ARABIC = /[\u0600-\u06FF]/;
 const LATIN = /[A-Za-z]/;
 
-export const cleanPhone = (v: string): string => v.replace(/[\s-]/g, '');
+export const cleanPhone = (v: string): string =>
+  v
+    .replace(/[٠-٩۰-۹]/g, ch => String('٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹'.indexOf(ch) % 10))
+    .replace(/[\s-]/g, '');
 /** نفس قاعدة التسجيل: ١٠ لـ ١٥ رقم، بعلامة + اختيارية */
 export const isValidPhone = (v: string): boolean => /^\+?\d{10,15}$/.test(cleanPhone(v));
 export const isValidEmail = (v: string): boolean => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim());
@@ -97,7 +101,7 @@ export const formatInviteCode = (body: string): string => {
 
 /** بيقبل الكود اللي اتكتب بإيد، أو اتنسخ من واتساب بمسافات وشرطات */
 export const normalizeInviteCode = (input: string): string | null => {
-  const raw = input.trim().toUpperCase().replace(/[^A-Z0-9]/g, '');
+  const raw = toLatinDigits(input).trim().toUpperCase().replace(/[^A-Z0-9]/g, '');
   const prefix = INVITE_PREFIX.slice(0, -1); // "PAR"
   const body = raw.length === prefix.length + GROUPS * GROUP_LEN && raw.startsWith(prefix)
     ? raw.slice(prefix.length)
@@ -203,7 +207,7 @@ export const parentAuthErrorText = (code: string, isArabic: boolean): string => 
     'auth/too-many-requests': 'Too many attempts, try again shortly.',
     'auth/operation-not-allowed': 'Email/password sign-in is not enabled in Firebase.',
     'permission-denied': 'Security rules blocked the action. Check that firestore.rules is deployed.',
-    'parent-not-elite': 'Parent follow-up is only available on the Elite (بطل) plan.'
+    'parent-not-elite': 'Parent follow-up is only available on the Batal (بطل) plan.'
   };
   return (isArabic ? ar : en)[code] || code;
 };

@@ -1,21 +1,52 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { GraduationCap, ListChecks, Sparkles, X } from 'lucide-react';
+import { GraduationCap, ListChecks, Search, Sparkles, X } from 'lucide-react';
 import { useQuery } from '@tanstack/react-query';
 import { loadBank, loadManifest } from '../../data/questions';
 import { BANK_STALE_MS, MANIFEST_STALE_MS } from '../../lib/queryClient';
-import { lessonForPagesIn, lessonsWithQuestions, visibleCounts, type BankMeta, type HiddenByLesson, type LessonView, type Manifest } from '../../lib/questionIndex';
+import { lessonForPagesIn, lessonsWithQuestions, lessonViews, visibleCounts, type BankMeta, type HiddenByLesson, type LessonView, type Manifest } from '../../lib/questionIndex';
 import { banksForStudent } from '../../lib/studentBanks';
 import { firstMissingQuestion, QUESTION_ERRORS, RELIGIOUS_EDUCATION_SUBJECT } from '../../data/academicPath';
 import type { AcademicPath, ReligiousEducation, Student, StudySession } from '../../types';
 import { dirProps } from '../../lib/bidi';
 import { useModalEscape } from '../../lib/useModalEscape';
+import { useDialogFocus } from '../../lib/useDialogFocus';
 import { effectivePlan, planLimits } from '../../lib/plans';
 import { examAllowance, limitNotice, questionAllowance, questionsAr, withExam, withQuestions, type UsageCounters } from '../../lib/tierGates';
 import { commitUsage, readUsage } from '../../lib/studentUsage';
 import { LessonQuiz, type QuizMode } from './LessonQuiz';
+import { LazyCardBoundary, LazyCardFallback } from '../LazyCardFallback';
+// كروت تقيلة في شاشة الأسئلة: chunks لوحدها بعد ما الشاشة ترسم،
+// مش جوّه chunk الأسئلة نفسه. البحث وقائمة الدروس فضلوا ثابتين.
+const MistakeNotebookCard = React.lazy(() =>
+  import('./MistakeNotebookCard').then(m => ({ default: m.MistakeNotebookCard }))
+);
+const FlashcardsCard = React.lazy(() =>
+  import('./FlashcardsCard').then(m => ({ default: m.FlashcardsCard }))
+);
+const OfflinePackCard = React.lazy(() =>
+  import('./OfflinePackCard').then(m => ({ default: m.OfflinePackCard }))
+);
+const ExamSimulationCard = React.lazy(() =>
+  import('./ExamSimulationCard').then(m => ({ default: m.ExamSimulationCard }))
+);
+import type { SimulationLessonResult } from '../../lib/examSimulation';
+import { END_OF_SESSION_QUIZ_QUESTIONS, weakLessons, weaknessAudience } from '../../lib/lessonWeakness';
+import type { FlashcardVerdict } from '../../lib/flashcards';
+import { cairoTodayIso } from '../../lib/examCountdown';
 import { fetchBookReviews } from '../../lib/questionReviews';
 import { applyReviews } from '../../lib/reviewMerge';
 import { LimitNotice } from './LimitNotice';
+import type { StageCurriculum } from '../../data/curriculum';
+import {
+  buildLessonSearchIndex,
+  searchLessonIndex,
+  MIN_LESSON_SEARCH_LENGTH,
+  type LessonSearchResult
+} from '../../lib/lessonSearch';
+import { formatDateAr } from '../../lib/planEngine';
+const BookAssistantPanel = React.lazy(() =>
+  import('./BookAssistantPanel').then(m => ({ default: m.BookAssistantPanel }))
+);
 
 interface Props {
   isArabic: boolean;
@@ -24,7 +55,7 @@ interface Props {
   hiddenByLesson?: HiddenByLesson;
   /** جلسات النهاردة: بنستخدمها نطلّع الدرس من نطاق الصفحات، مش بجدول ربط ثابت */
   todaySessions?: StudySession[];
-  /** جلسة لسه خلصت من كارت التركيز: بنفتح امتحان درسها على طول */
+  /** جلسة الطالب قال عليها «فهمت»: بنفتح اختبار سريع لدرسها (٥ أسئلة) على طول */
   openSession?: StudySession | null;
   /** بعد ما نفتح الامتحان مرة، بنبلّغ الأب عشان ما يتفتحش تاني لوحده */
   onSessionOpened?: () => void;
@@ -38,21 +69,69 @@ interface Props {
   onCompletePath?: () => void;
   /** الحفظ لما الطالب يختار التربية الدينية أول مرة (من غير ما يروح للإعدادات) */
   onChooseReligiousEducation?: (choice: ReligiousEducation) => void;
-  /** نتيجة اختبار درس بعد التصحيح — بتترفع لملف الطالب وتتقري منها تقارير ولي الأمر */
-  onQuizResult?: (result: { lessonId: string; lessonTitle: string; correct: number; total: number }) => void;
+  /** نتيجة اختبار درس بعد التصحيح: بتترفع لملف الطالب وتتقري منها تقارير ولي الأمر ودفتر الأخطاء */
+  onQuizResult?: (result: {
+    lessonId: string;
+    /** هوية درس المنهج لو الاختبار اتفتح من جلسة في الخطة */
+    curriculumLessonId?: string;
+    lessonTitle: string;
+    correct: number;
+    total: number;
+    /** مفتاح مادة الكتاب اللي جه منه الاختبار، لدفتر الأخطاء */
+    subject?: string;
+    /** نتيجة كل سؤال اتصحح، عشان الغلط يدخل دفتر الأخطاء */
+    outcomes?: Array<{
+      questionId: string;
+      prompt: string;
+      format: 'mcq' | 'blank';
+      options?: string[];
+      answer: string;
+      correct: boolean;
+    }>;
+  }) => void;
+  /**
+   * نتائج محاكاة الامتحان: نتيجة لكل درس في تحديث واحد، عشان الضعف
+   * ودفتر الأخطاء ياخدوا كل درس بحقه من غير ما نتيجة تمسح التانية.
+   */
+  onQuizResults?: (results: SimulationLessonResult[]) => void;
+  /** نتيجة إعادة محاولة سؤال من دفتر الأخطاء */
+  onMistakeOutcome?: (questionId: string, correct: boolean) => void;
+  /** حكم بطاقة مراجعة بعد قلبها: «لسه بتعلّمها» بتقرّب معاد السؤال في الدفتر */
+  onFlashcardVerdict?: (questionId: string, verdict: FlashcardVerdict) => void;
   /** الطالب نفسه: منه بتتجاب الباقة وعدّاداتها (حد الأسئلة وحد الامتحانات) */
   student?: Student | null;
   /** فتح قائمة الباقات من رسالة الحد. لو مش موجود مفيش زرار */
   onSeePlans?: () => void;
+  /** منهج مرحلة الطالب لبحث الدروس؛ غيابه بيخلي البحث في البنك بس */
+  curriculum?: StageCurriculum | null;
+  /** جلسات الخطة كلها لحالة كل نتيجة بحث (خلص/النهاردة/جاي/فات) */
+  planSessions?: StudySession[];
+  /** النهاردة YYYY-MM-DD بتوقيت الطالب لحالة نتائج البحث */
+  today?: string;
+  /** معاينة أدمن: الشاشة للعرض بس، عدّادات الباقة ما بتتحسبش على الطالب */
+  readOnly?: boolean;
+}
+
+/** اختيارات فتح درس: اختبار سريع بعد جلسة، وهوية درس منهج الجلسة لو معروفة */
+interface OpenOpts {
+  sessionQuiz?: boolean;
+  curriculumLessonId?: string;
 }
 
 /** محاولة مفتوحة: الدرس + وضعها + حد الأسئلة اللي اتحدد وقت الفتح */
 interface OpenAttempt {
   meta: BankMeta;
   lesson: LessonView;
+  /** هوية درس المنهج للجلسة اللي جه منها الاختبار — بترجع مع النتيجة */
+  curriculumLessonId?: string;
   mode: QuizMode;
   maxQuestions: number;
   notice: string | null;
+  /**
+   * سطر «بتشوف أول N من M عشان حد الباقة» بيظهر بس لما حد الباقة هو اللي قصّ
+   * فعلًا. في الاختبار السريع القصّ من عندنا (٥ أسئلة)، فالسطر ده بيبقى كذب.
+   */
+  showPlanCapNote: boolean;
 }
 
 /**
@@ -78,8 +157,15 @@ export const StudentQuestions: React.FC<Props> = ({
   subjectIds = [],
   onCompletePath,
   onQuizResult,
+  onQuizResults,
+  onMistakeOutcome,
+  onFlashcardVerdict,
   student = null,
-  onSeePlans
+  onSeePlans,
+  curriculum = null,
+  planSessions = [],
+  today,
+  readOnly = false
 }) => {
   // فهرس البنوك: استعلام واحد بيتشارك، وملف ثابت فمش محتاج يتجاب تاني كل مرة
   const manifestQuery = useQuery({
@@ -109,6 +195,54 @@ export const StudentQuestions: React.FC<Props> = ({
   // لازم يعرف إنه بيشوف مواد النظام العام لحد ما يكمّل مساره.
   const missingPath = useMemo(() => firstMissingQuestion(stageId, academicPath ?? {}), [stageId, academicPath]);
 
+  // بحث الدرس: الفهرس بيتبني بس لما الطالب يكتب حرفين فعلًا، وبيفضل
+  // متخزن طول ما المنهج والبنوك ما اتغيروش، فكل حرف بعد كده بحث في
+  // الذاكرة بس. مصدره المنهج ومانيفست البنوك، مش البنوك نفسها.
+  const [searchQuery, setSearchQuery] = useState('');
+  const searchActive = searchQuery.trim().length >= MIN_LESSON_SEARCH_LENGTH;
+  // مساعد الكتاب بيشارك نفس فهرس بحث الدروس، وبيتبني بس لما الطالب
+  // يلمس المساعد أو يكتب في البحث، مش مع فتح الشاشة
+  const [assistantActive, setAssistantActive] = useState(false);
+  const subjectIdsKey = subjectIds.join('|');
+  const searchIndex = useMemo(
+    () =>
+      searchActive || assistantActive
+        ? buildLessonSearchIndex({
+            curriculum,
+            metas,
+            hiddenByLesson,
+            filter: {
+              stageId,
+              system: academicPath?.system ?? null,
+              secondLanguage: academicPath?.secondLanguage ?? null,
+              bacTrack: academicPath?.bacTrack ?? null,
+              religiousEducation: academicPath?.religiousEducation ?? religiousEducation,
+              subjectIds
+            }
+          })
+        : null,
+    // subjectIdsKey بدل المصفوفة: هويتها بتتغير كل رندر لو فاضية
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [searchActive, assistantActive, curriculum, metas, hiddenByLesson, stageId, academicPath, religiousEducation, subjectIdsKey]
+  );
+  const searchResults = useMemo(
+    () =>
+      searchIndex
+        ? searchLessonIndex(searchIndex, searchQuery, { sessions: planSessions, today })
+        : [],
+    [searchIndex, searchQuery, planSessions, today]
+  );
+  // نتيجة البحث شايلة هوية درس البنك بس؛ الدرس نفسه بيتجاب من المانيفست
+  // وقت العرض عشان الفتح يمشي بنفس بوابات الكويز الموجودة
+  const bankLessonById = useMemo(() => {
+    const map = new Map<string, { meta: BankMeta; lesson: LessonView }>();
+    if (!searchResults.some(result => result.bankLessonId)) return map;
+    for (const meta of metas) {
+      for (const lesson of lessonViews(meta)) map.set(lesson.lessonId, { meta, lesson });
+    }
+    return map;
+  }, [metas, searchResults]);
+
   const [open, setOpen] = useState<OpenAttempt | null>(null);
   const openKey = open?.meta.bookKey ?? null;
   const close = React.useCallback(() => setOpen(null), []);
@@ -122,6 +256,11 @@ export const StudentQuestions: React.FC<Props> = ({
   }, [student?.id, student?.usage]);
   /** رسالة الحد اللي منعت فتح الدرس (بدل ما الدرس يتفتح من غير أي تفسير) */
   const [blocked, setBlocked] = useState<string | null>(null);
+  /**
+   * الطالب قال «فهمت» بس درس جلسته مالوش أسئلة جاهزة: بنقوله صراحة بدل ما
+   * نسيبه في صفحة الأسئلة من غير تفسير، ومش بنخترع أسئلة من عندنا.
+   */
+  const [sessionQuizMiss, setSessionQuizMiss] = useState<string | null>(null);
 
   const plan = effectivePlan(student ?? {}, Date.now());
   const limits = planLimits(student ?? {}, Date.now());
@@ -165,7 +304,7 @@ export const StudentQuestions: React.FC<Props> = ({
    * البوابتين بيتفحصوا هنا مرة واحدة وقت الفتح، ومفيش أي فحص بعد كده جوه الكويز:
    * المحاولة اللي بدأت في الحدود بتخلص مهما حصل.
    */
-  const requestOpen = (meta: BankMeta, lesson: LessonView) => {
+  const requestOpen = (meta: BankMeta, lesson: LessonView, opts?: OpenOpts) => {
     const now = new Date();
     const current = readUsage(student?.id, student?.usage, now);
     const counts = visibleCounts(lesson, hiddenByLesson);
@@ -177,13 +316,26 @@ export const StudentQuestions: React.FC<Props> = ({
       return;
     }
     const exams = examAllowance(limits, current, now);
+    // الاختبار السريع بعد الجلسة: نفس بوابات الباقة بالظبط، وفوقها سقف ٥ أسئلة
+    const sessionCap = opts?.sessionQuiz ? END_OF_SESSION_QUIZ_QUESTIONS : Infinity;
+    const sessionNote = opts?.sessionQuiz
+      ? isArabic
+        ? `اختبار سريع بعد الجلسة: لحد ${END_OF_SESSION_QUIZ_QUESTIONS} أسئلة بس، عشان نعرف فهمت الدرس ولا لسه محتاج شغل.`
+        : `Quick end-of-session quiz: up to ${END_OF_SESSION_QUIZ_QUESTIONS} questions, to see whether the lesson landed.`
+      : null;
     setBlocked(null);
+    setSessionQuizMiss(null);
     setOpen({
       meta,
       lesson,
+      ...(opts?.curriculumLessonId ? { curriculumLessonId: opts.curriculumLessonId } : {}),
       mode: exams.allowed ? 'exam' : 'review',
-      maxQuestions: questions.allowed,
-      notice: exams.allowed ? null : limitNotice(plan, exams.reason, isArabic, now)
+      maxQuestions: Math.min(questions.allowed, sessionCap),
+      notice:
+        [sessionNote, exams.allowed ? null : limitNotice(plan, exams.reason, isArabic, now)]
+          .filter(Boolean)
+          .join(' ') || null,
+      showPlanCapNote: questions.allowed <= sessionCap
     });
   };
 
@@ -197,21 +349,35 @@ export const StudentQuestions: React.FC<Props> = ({
     const base = readUsage(student.id, student.usage, now);
     const next = open.mode === 'exam' ? withExam(withQuestions(base, count, now), now) : withQuestions(base, count, now);
     setUsage(next);
-    void commitUsage(student.id, next, now);
+    if (!readOnly) void commitUsage(student.id, next, now);
+  };
+
+  /**
+   * محاكاة الامتحان بدأت والأسئلة اتعرضت: امتحان واحد وأسئلتها
+   * بيتحسبوا على الباقة مرة واحدة، نفس حساب امتحان الدرس بالظبط.
+   */
+  const handleSimulationBegin = (count: number) => {
+    if (!student?.id) return;
+    const now = new Date();
+    const base = readUsage(student.id, student.usage, now);
+    const next = withExam(withQuestions(base, count, now), now);
+    setUsage(next);
+    if (!readOnly) void commitUsage(student.id, next, now);
   };
 
   // التربية الدينية: لو الطالب مااختارش، أول ما يفتح درس دين بنسأله يختار
   // (من غير ما نستنتج حاجة من الاسم، ومن غير ما نخزّن افتراضي).
-  const [askReligion, setAskReligion] = useState<{ meta: BankMeta; lesson: LessonView } | null>(null);
+  const [askReligion, setAskReligion] = useState<{ meta: BankMeta; lesson: LessonView; sessionQuiz?: boolean; curriculumLessonId?: string } | null>(null);
+  const askRef = useDialogFocus<HTMLDivElement>(askReligion !== null);
   const closeAsk = React.useCallback(() => setAskReligion(null), []);
   useModalEscape(askReligion !== null, closeAsk);
-  const openLesson = (meta: BankMeta, lesson: LessonView) => {
+  const openLesson = (meta: BankMeta, lesson: LessonView, opts?: OpenOpts) => {
     const subject = meta.bookKey.split('|')[2] || '';
     if (!religiousEducation && subject.startsWith('religion-') && onChooseReligiousEducation) {
-      setAskReligion({ meta, lesson });
+      setAskReligion({ meta, lesson, sessionQuiz: opts?.sessionQuiz, curriculumLessonId: opts?.curriculumLessonId });
       return;
     }
-    requestOpen(meta, lesson);
+    requestOpen(meta, lesson, opts);
   };
 
   // بنك الدرس: مفتاحه الـbookKey، والرجوع لدرس مقروء بيرجع من الكاش على طول
@@ -233,41 +399,313 @@ export const StudentQuestions: React.FC<Props> = ({
     () => (rawBank ? applyReviews(rawBank, reviewsQuery.data ?? []) : null),
     [rawBank, reviewsQuery.data]
   );
+  const loadingRef = useDialogFocus<HTMLDivElement>(open !== null && !bank);
 
   const fromSessions = useMemo(() => {
-    const found: Array<{ lesson: LessonView; meta: BankMeta }> = [];
+    const found: Array<{ lesson: LessonView; meta: BankMeta; curriculumLessonId?: string }> = [];
     for (const meta of metas) {
       for (const session of todaySessions) {
         const lesson = lessonForPagesIn(meta, session.pageFrom, session.pageTo);
         if (!lesson) continue;
         if (visibleCounts(lesson, hiddenByLesson).total === 0) continue;
-        if (!found.some(f => f.lesson.lessonId === lesson.lessonId)) found.push({ lesson, meta });
+        if (!found.some(f => f.lesson.lessonId === lesson.lessonId)) {
+          found.push({ lesson, meta, curriculumLessonId: session.lessonId });
+        }
       }
     }
     return found;
   }, [metas, todaySessions, hiddenByLesson]);
 
-  // «خلصت» في كارت التركيز: بنفتح امتحان الدرس اللي الطالب خلّصه على طول
+  // «فهمت» في كارت التركيز أو من مهام النهاردة: بنفتح اختبار سريع لدرس الجلسة
+  // على طول. لو الدرس مالوش أسئلة جاهزة بنقول كده صراحة، مش بنسكت.
   const openedFor = React.useRef<string | null>(null);
   React.useEffect(() => {
-    if (!openSession || !manifest || metas.length === 0) return;
+    if (!openSession || !manifest) return;
     if (openedFor.current === openSession.id) return;
     for (const meta of metas) {
       const lesson = lessonForPagesIn(meta, openSession.pageFrom, openSession.pageTo);
       if (!lesson) continue;
       if (visibleCounts(lesson, hiddenByLesson).total === 0) continue;
       openedFor.current = openSession.id;
-      requestOpen(meta, lesson);
+      openLesson(meta, lesson, { sessionQuiz: true, curriculumLessonId: openSession.lessonId });
       onSessionOpened?.();
       return;
     }
-  }, [openSession, manifest, metas, hiddenByLesson, onSessionOpened]);
+    openedFor.current = openSession.id;
+    setSessionQuizMiss(isArabic ? openSession.titleAr : openSession.title);
+    onSessionOpened?.();
+    // openLesson بتتغيّر كل رندر، والحارس اللي فوق بيمنع التكرار
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [openSession, manifest, metas, hiddenByLesson, onSessionOpened, isArabic]);
+
+  const sessionQuizMissBanner = sessionQuizMiss ? (
+    <div className="flex items-start gap-2 rounded-xl border border-amber-300/60 bg-amber-50 px-3 py-2.5 text-xs leading-relaxed text-amber-900">
+      <span role="status" className="flex-1 min-w-0 break-words">
+        {isArabic
+          ? `جلستك اتسجلت. بس لسه مفيش أسئلة جاهزة لدرس «${sessionQuizMiss}»، فمش هنعمل اختبار من عندنا. أول ما أسئلته تجهز هتظهر هنا.`
+          : `Your session is recorded. There are no ready questions for “${sessionQuizMiss}” yet, so we will not invent a quiz. They will show here once ready.`}
+      </span>
+      <button
+        type="button"
+        onClick={() => setSessionQuizMiss(null)}
+        aria-label={isArabic ? 'اقفل' : 'Close'}
+        className="min-h-[44px] min-w-[44px] -my-1 inline-flex items-center justify-center rounded-xl text-amber-800"
+      >
+        <X className="w-4 h-4" aria-hidden="true" />
+      </button>
+    </div>
+  ) : null;
+
+  // دفتر الأخطاء ما بيحتاجش فهرس الأسئلة: بيبان حتى لو الفهرس ما نزلش
+  const mistakeNotebook = (
+    <React.Suspense
+      fallback={
+        <LazyCardFallback isArabic={isArabic} labelAr="دفتر أخطائك" labelEn="your mistake notebook" />
+      }
+    >
+    <MistakeNotebookCard
+      mistakes={student?.mistakeNotebook}
+      isArabic={isArabic}
+      today={cairoTodayIso()}
+      guardianReportingInPlan={weaknessAudience(student) === 'guardian'}
+      hasPastQuizzes={(student?.quizResults?.length ?? 0) > 0}
+      onOutcome={onMistakeOutcome}
+    />
+    </React.Suspense>
+  );
+
+  // بطاقات المراجعة من نفس دفتر الأخطاء، فبتظهر معاه في كل الحالات.
+  // دروس الضعف بتتبعت بس لما تفاصيلها من حق الطالب نفسه (نفس بوابة
+  // حزمة الأوفلاين)، والمكتبة بتحجبها تاني لو وصلت في حالة ولي الأمر.
+  const flashcards = (
+    <LazyCardBoundary isArabic={isArabic} labelAr="بطاقات مراجعتك" labelEn="Your review flashcards">
+    <React.Suspense
+      fallback={
+        <LazyCardFallback isArabic={isArabic} labelAr="بطاقات مراجعتك" labelEn="your review flashcards" />
+      }
+    >
+    <FlashcardsCard
+      mistakes={student?.mistakeNotebook}
+      isArabic={isArabic}
+      today={cairoTodayIso()}
+      guardianReportingInPlan={weaknessAudience(student) === 'guardian'}
+      weakLessonIds={
+        weaknessAudience(student) === 'student'
+          ? weakLessons(student?.quizResults).map(lesson => lesson.lessonId)
+          : undefined
+      }
+      onVerdict={onFlashcardVerdict}
+    />
+    </React.Suspense>
+    </LazyCardBoundary>
+  );
+
+  // بحث الدرس بيظهر في كل حالات الشاشة: حتى لو فهرس الأسئلة لسه
+  // بيتحمّل أو ما نزلش، دروس المنهج وحالتها في الخطة قابلة للبحث،
+  // وعدّادات الأسئلة بتظهر لما المانيفست يوصل. مفيش درجات في النتائج.
+  const planStatusLabel = (result: LessonSearchResult): string => {
+    const date = result.planDate
+      ? isArabic
+        ? formatDateAr(result.planDate)
+        : result.planDate
+      : '';
+    switch (result.planStatus) {
+      case 'done':
+        return isArabic ? `خلصته${date ? ` · ${date}` : ''}` : `Done${date ? ` · ${date}` : ''}`;
+      case 'today':
+        return isArabic ? 'النهاردة في خطتك' : 'In your plan today';
+      case 'overdue':
+        return isArabic ? `فات معاده في الخطة${date ? ` · ${date}` : ''}` : `Overdue in your plan${date ? ` · ${date}` : ''}`;
+      case 'upcoming':
+        return isArabic ? `جاي في خطتك${date ? ` · ${date}` : ''}` : `Coming in your plan${date ? ` · ${date}` : ''}`;
+      default:
+        return isArabic ? 'مش في خطتك' : 'Not in your plan';
+    }
+  };
+  const planStatusClass = (result: LessonSearchResult): string =>
+    result.planStatus === 'done'
+      ? 'border-emerald-300/50 bg-emerald-50 text-emerald-800'
+      : result.planStatus === 'today'
+        ? 'border-brand-blue/40 bg-brand-blue/10 text-brand-blue-dark'
+        : result.planStatus === 'overdue'
+          ? 'border-amber-300/60 bg-amber-50 text-amber-900'
+          : 'border-slate-200 bg-slate-50 text-slate-600';
+  const searchStatusText = !searchQuery.trim()
+    ? isArabic
+      ? 'دوّر باسم الدرس أو الباب، وهنقولك مكانه في خطتك وعنده أسئلة ولا لسه.'
+      : 'Search by lesson or topic name to see its place in your plan and whether it has questions yet.'
+    : !searchActive
+      ? isArabic
+        ? 'اكتب حرفين على الأقل عشان ندوّر.'
+        : 'Type at least two characters to search.'
+      : searchResults.length > 0
+        ? isArabic
+          ? `لقينا ${searchResults.length} ${searchResults.length === 1 ? 'نتيجة' : searchResults.length === 2 ? 'نتيجتين' : 'نتائج'}${searchResults.length >= 20 ? '، ودي أول 20 بس، ضيّق البحث لو درسك مش فيهم' : ''}.`
+          : `Found ${searchResults.length} ${searchResults.length === 1 ? 'result' : 'results'}${searchResults.length >= 20 ? ', showing the first 20 only, narrow the search if your lesson is not here' : ''}.`
+        : isArabic
+          ? 'مفيش درس مطابق في منهجك وبنك أسئلتك. جرّب كلمة من اسم الدرس أو الباب.'
+          : 'No matching lesson in your curriculum or question bank. Try a word from the lesson or topic name.';
+  const lessonSearch = (
+    <section aria-label={isArabic ? 'بحث عن درس' : 'Lesson search'} className="space-y-2">
+      <div className="relative">
+        <Search
+          aria-hidden="true"
+          className="w-4 h-4 text-slate-500 absolute top-1/2 -translate-y-1/2 start-3"
+        />
+        <input
+          id="lesson-search"
+          type="search"
+          value={searchQuery}
+          onChange={event => setSearchQuery(event.target.value)}
+          onKeyDown={event => {
+            if (event.key === 'Escape' && searchQuery) setSearchQuery('');
+          }}
+          placeholder={isArabic ? 'دوّر على درس' : 'Find a lesson'}
+          aria-label={isArabic ? 'بحث عن درس في منهجك وبنك الأسئلة' : 'Search your curriculum and question bank for a lesson'}
+          aria-describedby="lesson-search-status"
+          className="w-full min-h-[44px] rounded-xl border border-line bg-surface-raised ps-9 pe-11 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
+        />
+        {searchQuery && (
+          <button
+            type="button"
+            onClick={() => setSearchQuery('')}
+            aria-label={isArabic ? 'امسح البحث' : 'Clear search'}
+            className="absolute end-0 top-0 min-h-[44px] min-w-[44px] inline-flex items-center justify-center rounded-xl text-slate-500"
+          >
+            <X className="w-4 h-4" aria-hidden="true" />
+          </button>
+        )}
+      </div>
+      <p id="lesson-search-status" role="status" aria-live="polite" className="text-[11px] text-slate-500 px-1">
+        {searchStatusText}
+      </p>
+      {searchActive && searchResults.length > 0 && (
+        <ul
+          aria-label={isArabic ? 'نتائج بحث الدروس' : 'Lesson search results'}
+          className="divide-y divide-line rounded-xl border border-line bg-surface-raised"
+        >
+          {searchResults.map(result => {
+            const bankHit = result.bankLessonId ? bankLessonById.get(result.bankLessonId) : undefined;
+            const canOpen = Boolean(bankHit) && (result.questionCount ?? 0) > 0;
+            const chapter = isArabic
+              ? result.chapterTitleAr || result.chapterTitleEn
+              : result.chapterTitleEn || result.chapterTitleAr;
+            const metaParts = [
+              isArabic ? result.subjectNameAr : result.subjectNameEn,
+              ...(chapter && chapter !== result.title ? [chapter] : []),
+              ...(result.pageFrom
+                ? [
+                    isArabic
+                      ? `ص ${result.pageFrom}${result.pageTo ? `–${result.pageTo}` : ''} من كتاب الوزارة`
+                      : `p. ${result.pageFrom}${result.pageTo ? `–${result.pageTo}` : ''} in the ministry book`
+                  ]
+                : []),
+              result.questionCount === undefined
+                ? isArabic
+                  ? 'لسه مش في بنك الأسئلة'
+                  : 'Not in the question bank yet'
+                : result.questionCount === 0
+                  ? isArabic
+                    ? 'لسه مفيش أسئلة للدرس ده'
+                    : 'No questions for this lesson yet'
+                  : isArabic
+                    ? `${result.questionCount} ${qWord(result.questionCount)}${result.reviewCount ? `، منهم ${result.reviewCount} للمراجعة` : ''}`
+                    : `${result.questionCount} questions${result.reviewCount ? `, ${result.reviewCount} to review` : ''}`
+            ];
+            const row = (
+              <>
+                <span className="min-w-0 flex-1">
+                  <span className="block text-xs font-bold text-slate-800 break-words" {...dirProps(result.title)}>
+                    {result.title}
+                  </span>
+                  <span className="block text-[11px] text-slate-500 break-words">
+                    {metaParts.join(' · ')}
+                  </span>
+                </span>
+                <span
+                  className={`shrink-0 rounded-full border px-2 py-0.5 text-[10px] font-bold ${planStatusClass(result)}`}
+                >
+                  {planStatusLabel(result)}
+                </span>
+              </>
+            );
+            return (
+              <li key={result.id}>
+                {canOpen && bankHit ? (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      openLesson(bankHit.meta, bankHit.lesson, {
+                        curriculumLessonId: result.curriculumLessonId
+                      })
+                    }
+                    aria-label={
+                      isArabic
+                        ? `افتح أسئلة درس ${result.title}`
+                        : `Open questions for ${result.title}`
+                    }
+                    className="w-full min-h-[44px] flex items-center justify-between gap-2 px-3 py-2 text-start"
+                  >
+                    {row}
+                  </button>
+                ) : (
+                  <div className="w-full min-h-[44px] flex items-center justify-between gap-2 px-3 py-2">
+                    {row}
+                  </div>
+                )}
+              </li>
+            );
+          })}
+        </ul>
+      )}
+    </section>
+  );
+
+  // مساعد الكتاب: نفس الفهرس، وفتح الدرس من إجابته بيعدي على openLesson
+  // ببواباته زي نتيجة البحث بالظبط. الدرس بيتجاب من المانيفست وقت الضغط.
+  const openAssistantLesson = (result: LessonSearchResult) => {
+    if (!result.bankLessonId) return;
+    for (const meta of metas) {
+      const lesson = lessonViews(meta).find(view => view.lessonId === result.bankLessonId);
+      if (lesson) {
+        openLesson(meta, lesson, { curriculumLessonId: result.curriculumLessonId });
+        return;
+      }
+    }
+  };
+  const bookAssistant = (
+    <React.Suspense
+      fallback={
+        <LazyCardFallback isArabic={isArabic} labelAr="مساعد الكتاب" labelEn="the book assistant" />
+      }
+    >
+    <BookAssistantPanel
+      isArabic={isArabic}
+      index={searchIndex}
+      onActivate={() => setAssistantActive(true)}
+      onOpenLesson={openAssistantLesson}
+      sessions={planSessions}
+      today={today}
+    />
+    </React.Suspense>
+  );
 
   if (!manifest) {
     return manifestQuery.isError ? (
-      <div className="space-y-2 px-1">
-        <p className="text-xs text-rose-700">
-          {isArabic ? 'فهرس الأسئلة ما نزلش.' : 'The question index did not load.'}
+      <div className="space-y-4">
+        {mistakeNotebook}
+        {flashcards}
+        {bookAssistant}
+        {lessonSearch}
+        <div className="space-y-2 px-1">
+        <p role="alert" className="text-xs text-rose-700">
+          {typeof navigator !== 'undefined' && !navigator.onLine
+            ? isArabic
+              ? 'إنت أوفلاين وفهرس الأسئلة مش على جهازك. أول ما النت يرجع، نزّل «أسئلة الأسبوع من غير نت» من الشاشة دي وهنفتح معاك بعدها من غير نت.'
+              : 'You are offline and the question index is not on your device. When you are back online, download “This week’s questions, offline” from this screen and it will open offline after that.'
+            : isArabic
+              ? 'فهرس الأسئلة ما نزلش.'
+              : 'The question index did not load.'}
         </p>
         <button
           type="button"
@@ -276,32 +714,70 @@ export const StudentQuestions: React.FC<Props> = ({
         >
           {isArabic ? 'حاول تاني' : 'Try again'}
         </button>
+        </div>
       </div>
     ) : (
-      <p className="text-xs text-slate-500 px-1 flex items-center gap-2">
-        <span className="inline-block w-3.5 h-3.5 rounded-full border-2 border-slate-300 border-t-brand-blue animate-spin" aria-hidden="true" />
-        {isArabic ? 'بنجهّز الأسئلة…' : 'Loading the questions…'}
-      </p>
+      <div className="space-y-4">
+        {mistakeNotebook}
+        {flashcards}
+        {bookAssistant}
+        {lessonSearch}
+        <p role="status" className="text-xs text-slate-500 px-1 flex items-center gap-2">
+          <span className="inline-block w-3.5 h-3.5 rounded-full border-2 border-slate-300 border-t-brand-blue animate-spin" aria-hidden="true" />
+          {isArabic ? 'بنجهّز الأسئلة…' : 'Loading the questions…'}
+        </p>
+      </div>
     );
   }
 
   if (metas.length === 0) {
     const chosen = subjectIds.length > 0;
     return (
-      <p className="text-xs text-slate-500 px-1">
-        {chosen
-          ? isArabic
-            ? 'مفيش أسئلة للمواد اللي اخترتها لسه. بنجهّزها كتاب كتاب.'
-            : 'No questions for the subjects you picked yet.'
-          : isArabic
-            ? 'لسه مفيش أسئلة لسنتك. بنجهّزها كتاب كتاب.'
-            : 'No questions for your year yet.'}
-      </p>
+      <div className="space-y-3">
+        {mistakeNotebook}
+        {flashcards}
+        {bookAssistant}
+        {lessonSearch}
+        {sessionQuizMissBanner}
+        <p className="text-xs text-slate-500 px-1">
+          {chosen
+            ? isArabic
+              ? 'مفيش أسئلة للمواد اللي اخترتها لسه. بنجهّزها كتاب كتاب.'
+              : 'No questions for the subjects you picked yet.'
+            : isArabic
+              ? 'لسه مفيش أسئلة لسنتك. بنجهّزها كتاب كتاب.'
+              : 'No questions for your year yet.'}
+        </p>
+      </div>
     );
   }
 
   return (
     <div className="space-y-4">
+      {mistakeNotebook}
+      {flashcards}
+      <React.Suspense
+        fallback={
+          <LazyCardFallback isArabic={isArabic} labelAr="محاكاة الامتحان" labelEn="the exam simulation" />
+        }
+      >
+      <ExamSimulationCard
+        isArabic={isArabic}
+        metas={metas}
+        hiddenByLesson={hiddenByLesson}
+        sessions={planSessions}
+        quizResults={student?.quizResults}
+        studentId={student?.id}
+        plan={plan}
+        limits={limits}
+        usage={usage}
+        guardianReportingInPlan={weaknessAudience(student) === 'guardian'}
+        onBegin={handleSimulationBegin}
+        onFinish={perLesson => onQuizResults?.(perLesson)}
+        onSeePlans={onSeePlans}
+      />
+      </React.Suspense>
+      {sessionQuizMissBanner}
       {blocked && <LimitNotice text={blocked} isArabic={isArabic} onSeePlans={onSeePlans} />}
 
       {allowanceLine && (
@@ -309,6 +785,29 @@ export const StudentQuestions: React.FC<Props> = ({
           {allowanceLine}
         </p>
       )}
+
+      <React.Suspense
+        fallback={
+          <LazyCardFallback isArabic={isArabic} labelAr="حزمة أسئلة الأسبوع" labelEn="the offline pack" />
+        }
+      >
+      <OfflinePackCard
+        isArabic={isArabic}
+        metas={metas}
+        sessions={planSessions}
+        today={today ?? cairoTodayIso()}
+        stageId={stageId}
+        hiddenByLesson={hiddenByLesson}
+        studentId={student?.id}
+        mistakes={student?.mistakeNotebook}
+        quizResults={student?.quizResults}
+        includeWeakLessons={weaknessAudience(student) === 'student'}
+      />
+      </React.Suspense>
+
+      {bookAssistant}
+
+      {lessonSearch}
 
       {missingPath && (
         <div className="flex items-start gap-2 rounded-xl border border-brand-blue/30 bg-brand-blue/10 px-3 py-2 text-[11px] text-brand-blue-dark">
@@ -322,7 +821,7 @@ export const StudentQuestions: React.FC<Props> = ({
             <button
               type="button"
               onClick={onCompletePath}
-              className="min-h-[32px] shrink-0 rounded-lg bg-brand-blue px-2.5 text-[11px] font-bold text-white"
+              className="min-h-[44px] shrink-0 rounded-lg bg-brand-blue px-2.5 text-[11px] font-bold text-white"
             >
               {isArabic ? 'كمّل مسارك' : 'Complete it'}
             </button>
@@ -339,15 +838,17 @@ export const StudentQuestions: React.FC<Props> = ({
 
       {fromSessions.length > 0 && (
         <div className="space-y-2">
-          <h3 className="text-xs font-black text-slate-800">{isArabic ? 'من جلسة النهاردة' : 'From today’s session'}</h3>
-          {fromSessions.map(({ lesson, meta }) => (
+          <h2 className="text-xs font-black text-slate-800">{isArabic ? 'من جلسة النهاردة' : 'From today’s session'}</h2>
+          {fromSessions.map(({ lesson, meta, curriculumLessonId }) => (
             <button
               key={lesson.lessonId}
-              onClick={() => openLesson(meta, lesson)}
+              onClick={() => openLesson(meta, lesson, { sessionQuiz: true, curriculumLessonId })}
               className="w-full min-h-[44px] flex items-center justify-between gap-2 rounded-xl border border-brand-blue/40 bg-brand-blue/10 px-3 py-2 text-start"
             >
-              <span className="text-xs font-bold text-slate-800">{lesson.title}</span>
-              <span className="text-[11px] text-brand-blue-dark font-bold">{isArabic ? 'اختبر نفسك' : 'Quiz me'}</span>
+              <span className="text-xs font-bold text-slate-800 min-w-0 break-words">{lesson.title}</span>
+              <span className="text-[11px] text-brand-blue-dark font-bold shrink-0 text-end">
+                {isArabic ? `اختبار سريع · ${END_OF_SESSION_QUIZ_QUESTIONS} أسئلة` : `Quick quiz · ${END_OF_SESSION_QUIZ_QUESTIONS} questions`}
+              </span>
             </button>
           ))}
         </div>
@@ -358,10 +859,10 @@ export const StudentQuestions: React.FC<Props> = ({
         if (lessons.length === 0) return null;
         return (
           <div key={meta.bookKey} className="space-y-2">
-            <h3 className="text-xs font-black text-slate-800 flex items-center gap-1.5">
-              <ListChecks className="w-4 h-4 text-slate-500" aria-hidden="true" />
+            <h2 className="text-xs font-black text-slate-800 flex items-center gap-1.5 break-words">
+              <ListChecks className="w-4 h-4 text-slate-500 shrink-0" aria-hidden="true" />
               {meta.bookKey.split('|')[2]}
-            </h3>
+            </h2>
             <ul className="divide-y divide-line rounded-xl border border-line bg-surface-raised">
               {lessons.map(lesson => {
                 const counts = visibleCounts(lesson, hiddenByLesson);
@@ -371,8 +872,8 @@ export const StudentQuestions: React.FC<Props> = ({
                       onClick={() => openLesson(meta, lesson)}
                       className="w-full min-h-[44px] flex items-center justify-between gap-2 px-3 py-2 text-start"
                     >
-                      <span className="text-xs text-slate-700" {...dirProps(lesson.title)}>{lesson.title}</span>
-                      <span className="text-[11px] text-slate-500 text-end leading-tight whitespace-nowrap">
+                      <span className="text-xs text-slate-700 min-w-0 break-words" {...dirProps(lesson.title)}>{lesson.title}</span>
+                      <span className="text-[11px] text-slate-500 text-end leading-tight whitespace-nowrap shrink-0">
                         {counts.graded > 0 && (isArabic ? `${counts.graded} ${qWord(counts.graded)}` : `${counts.graded} q`)}
                         {counts.graded > 0 && counts.reviewed > 0 && ' · '}
                         {counts.reviewed > 0 &&
@@ -398,21 +899,32 @@ export const StudentQuestions: React.FC<Props> = ({
           lessonId={open.lesson.lessonId}
           lessonTitle={open.lesson.title}
           onClose={close}
-          onResult={onQuizResult}
+          onResult={
+            onQuizResult
+              ? result =>
+                  onQuizResult({
+                    ...result,
+                    subject: open.meta.bookKey.split('|')[2] || '',
+                    ...(open.curriculumLessonId
+                      ? { curriculumLessonId: open.curriculumLessonId }
+                      : {})
+                  })
+              : undefined
+          }
           mode={open.mode}
           maxQuestions={open.maxQuestions}
           notice={open.notice}
-          plan={plan}
+          plan={open.showPlanCapNote ? plan : undefined}
           onServed={handleServed}
         />
       )}
 
       {askReligion && (
-        <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-900/40 p-3" role="dialog" aria-modal="true">
-          <div className="w-full max-w-lg rounded-2xl bg-surface-raised border border-line shadow-lg">
+        <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-900/40 p-3">
+          <div ref={askRef} tabIndex={-1} role="dialog" aria-modal="true" aria-labelledby="ask-religion-title" className="w-full max-w-lg rounded-2xl bg-surface-raised border border-line shadow-lg">
             <div className="flex items-start justify-between gap-3 border-b border-line px-4 py-3">
-              <div>
-                <h2 className="text-sm font-black text-slate-900">{isArabic ? 'التربية الدينية' : 'Religious education'}</h2>
+              <div className="min-w-0">
+                <h2 id="ask-religion-title" className="text-sm font-black text-slate-900">{isArabic ? 'التربية الدينية' : 'Religious education'}</h2>
                 <p className="text-[11px] text-slate-500 mt-0.5">
                   {isArabic ? 'بتدرس إيه؟ عشان يظهرلك بنك أسئلته بس.' : 'Which one do you study? Only its questions will show.'}
                 </p>
@@ -435,7 +947,9 @@ export const StudentQuestions: React.FC<Props> = ({
                     const tapped = askReligion;
                     setAskReligion(null);
                     onChooseReligiousEducation?.(choice);
-                    if (tapped.meta.bookKey.split('|')[2] === RELIGIOUS_EDUCATION_SUBJECT[choice]) requestOpen(tapped.meta, tapped.lesson);
+                    if (tapped.meta.bookKey.split('|')[2] === RELIGIOUS_EDUCATION_SUBJECT[choice]) {
+                      requestOpen(tapped.meta, tapped.lesson, { sessionQuiz: tapped.sessionQuiz, curriculumLessonId: tapped.curriculumLessonId });
+                    }
                   }}
                   className="min-h-[44px] rounded-xl border border-slate-200 bg-slate-50 text-xs font-bold text-slate-700"
                 >
@@ -448,11 +962,11 @@ export const StudentQuestions: React.FC<Props> = ({
       )}
 
       {open && !bank && (
-        <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-900/40 p-3" role="dialog" aria-modal="true">
-          <div className="w-full max-w-lg rounded-2xl bg-surface-raised border border-line shadow-lg">
+        <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-900/40 p-3">
+          <div ref={loadingRef} tabIndex={-1} role="dialog" aria-modal="true" aria-labelledby="quiz-loading-title" className="w-full max-w-lg rounded-2xl bg-surface-raised border border-line shadow-lg">
             <div className="flex items-start justify-between gap-3 border-b border-line px-4 py-3">
-              <div>
-                <h2 className="text-sm font-black text-slate-900">{isArabic ? 'اختبر نفسك' : 'Check yourself'}</h2>
+              <div className="min-w-0">
+                <h2 id="quiz-loading-title" className="text-sm font-black text-slate-900">{isArabic ? 'اختبر نفسك' : 'Check yourself'}</h2>
                 <p className="text-[11px] text-slate-500 mt-0.5" {...dirProps(open.lesson.title)}>{open.lesson.title}</p>
               </div>
               <button
@@ -468,7 +982,13 @@ export const StudentQuestions: React.FC<Props> = ({
               {bankQuery.isError ? (
                 <>
                   <p className="text-xs text-rose-700">
-                    {isArabic ? 'أسئلة الدرس ما نزلتش. جرّب تاني.' : 'The lesson questions did not load. Try again.'}
+                    {typeof navigator !== 'undefined' && !navigator.onLine
+                      ? isArabic
+                        ? 'إنت أوفلاين والدرس ده مش في حزمة «أسئلة الأسبوع من غير نت» اللي على جهازك. اقفل وافتح درس من الحزمة، أو نزّل الحزمة أول ما النت يرجع.'
+                        : 'You are offline and this lesson is not in the offline pack on your device. Close this and open a lesson from the pack, or download the pack when you are back online.'
+                      : isArabic
+                        ? 'أسئلة الدرس ما نزلتش. جرّب تاني.'
+                        : 'The lesson questions did not load. Try again.'}
                   </p>
                   <button
                     type="button"
@@ -479,7 +999,7 @@ export const StudentQuestions: React.FC<Props> = ({
                   </button>
                 </>
               ) : (
-                <p className="text-xs text-slate-600 flex items-center justify-center gap-2">
+                <p role="status" className="text-xs text-slate-600 flex items-center justify-center gap-2">
                   <span className="inline-block w-3.5 h-3.5 rounded-full border-2 border-slate-300 border-t-brand-blue animate-spin" aria-hidden="true" />
                   {isArabic ? 'بنجهّز أسئلة الدرس…' : 'Loading the lesson questions…'}
                 </p>

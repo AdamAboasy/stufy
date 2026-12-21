@@ -3,7 +3,6 @@
  * العقد (أسماء الأحداث والمعاملات المسموحة) في analyticsEvents.ts،
  * عشان يتختبر من غير Firebase.
  */
-import { logEvent, setUserId } from 'firebase/analytics';
 import { initAnalytics } from './firebase';
 import { AnalyticsEvent, cleanParams } from './analyticsEvents';
 import { recordEvent } from './eventsStore';
@@ -33,6 +32,7 @@ export const identifyAccount = async (): Promise<void> => {
   try {
     const analytics = await initAnalytics();
     if (!analytics) return;
+    const { setUserId } = await import('firebase/analytics');
     setUserId(analytics, anonymousId());
   } catch {
     /* القياس ما بيكسرش التطبيق */
@@ -51,6 +51,7 @@ export const track = async (
   try {
     const analytics = await initAnalytics();
     if (!analytics) return;
+    const { logEvent } = await import('firebase/analytics');
     logEvent(analytics, event, clean);
   } catch {
     /* القياس ما بيكسرش التطبيق */

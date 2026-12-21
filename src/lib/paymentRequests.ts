@@ -82,18 +82,29 @@ const JPEG_PREFIX = 'data:image/jpeg;base64,';
  * تحقق نقي من الطلب قبل الكتابة (بيتختبر من غير Firebase).
  * السعر بيتحسب من نفس الجدول اللي بيعرضه الواجهة — أي فرق = رفض.
  */
+export const MAX_NOTE_CHARS = 500;
+
 export const validatePaymentRequest = (input: PaymentRequestInput): ValidationResult => {
-  if (!input.studentId.trim()) return { ok: false, error: 'student-missing' };
+  if (!input.studentId.trim() || !input.studentName.trim()) return { ok: false, error: 'student-missing' };
   if (!EMAIL_RE.test(input.email.trim())) return { ok: false, error: 'email-missing' };
   if (!sellablePlan(input.plan)) return { ok: false, error: 'plan-not-sellable' };
-  const expected = priceFor(input.plan, input.months);
-  if (expected === null) return { ok: false, error: 'plan-not-sellable' };
+  // المدة الأول: مدة مش بتتباع هي مشكلة مدة، مش مشكلة باقة
   if (!Number.isInteger(input.months) || input.months <= 0) return { ok: false, error: 'months-invalid' };
+  const expected = priceFor(input.plan, input.months);
+  // Free في كتالوج البيع شكلياً بس مالهاش سعر: دي مشكلة باقة، والمدة
+  // اللي مش في الجدول مشكلة مدة.
+  if (expected === null) return { ok: false, error: input.plan === 'Free' ? 'plan-not-sellable' : 'months-invalid' };
   if (input.priceEgp !== expected) return { ok: false, error: 'price-mismatch' };
   if (!input.wallet.trim()) return { ok: false, error: 'wallet-missing' };
   if (!input.screenshot.startsWith(JPEG_PREFIX)) return { ok: false, error: 'screenshot-format' };
   if (input.screenshot.length > MAX_SCREENSHOT_CHARS) return { ok: false, error: 'screenshot-size' };
-  return { ok: true, data: { ...input, note: input.note?.trim() || undefined } };
+  // البادئة لوحدها مش صورة: لازم حمولة base64 حقيقية بعدها
+  const payload = input.screenshot.slice(JPEG_PREFIX.length);
+  if (!payload || !/^[A-Za-z0-9+/]+={0,2}$/.test(payload)) return { ok: false, error: 'screenshot-format' };
+  return {
+    ok: true,
+    data: { ...input, note: input.note?.trim().slice(0, MAX_NOTE_CHARS) || undefined }
+  };
 };
 
 /** رقم الطلب اللي بيشوفه الطالب والأدمن — أحرف أولى من معرف المستند */

@@ -38,6 +38,8 @@ const MANIFEST_VERSION = 1;
 interface BankRow {
   bookKey: string;
   file: string;
+  /** حجم ملف البنك بالبايت: الطالب يعرف حجم حزمة الأوفلاين قبل ما ينزّلها */
+  bytes: number;
   questions: number;
   problems: number;
   sourceNoteAr?: string;
@@ -90,6 +92,7 @@ const rowFor = (file: string, bank: QuestionBank): BankRow => {
   const row: BankRow = {
     bookKey: bank.bookKey,
     file,
+    bytes: statSync(join(SRC_DIR, file)).size,
     questions: bank.questions.length,
     problems: validateBank(bank).length,
     lessons: rowsFor(bank)

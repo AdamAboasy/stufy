@@ -11,12 +11,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-// نسخة .next (متوافقة مع بيئة النشر الحالية)
+// نسخة .next (متوافقة مع بيئة النشر الحالية): بتتزامن مع كل بناء،
+// وإلا تفضل شايلة index وأصول بناء قديم بينما sw.js وbuild.json جداد
 if (fs.existsSync('dist')) {
   try {
-    if (!fs.existsSync('.next')) {
-      fs.cpSync('dist', '.next', { recursive: true });
-    }
+    fs.cpSync('dist', '.next', { recursive: true, force: true });
   } catch (err) {
     // Ignore any non-critical copy error
   }
@@ -54,7 +53,17 @@ for (const dir of ['dist', '.next']) {
 for (const dir of ['dist', '.next']) {
   const swPath = path.join(dir, 'sw.js');
   if (fs.existsSync(swPath)) {
-    const stamped = fs.readFileSync(swPath, 'utf8').replace(/__BUILD__/g, buildId);
+    let stamped = fs.readFileSync(swPath, 'utf8').replace(/__BUILD__/g, buildId);
+    // أصول الشل من index.html نفسه (JS/CSS/الخط العربي): الـservice worker
+    // بيخزّنها وقت التثبيت، فأول زيارة بتكفي عشان التطبيق يفتح أوفلاين بعدها.
+    const indexPath = path.join(dir, 'index.html');
+    if (fs.existsSync(indexPath)) {
+      const html = fs.readFileSync(indexPath, 'utf8');
+      const assets = [...html.matchAll(/(?:src|href)="(\/(?:assets|fonts)\/[^"]+)"/g)].map(m => m[1]);
+      const unique = [...new Set(assets)];
+      stamped = stamped.replace('/*__SHELL_ASSETS__*/', unique.map(a => JSON.stringify(a)).join(', '));
+      console.log(`[postbuild] shell assets precached: ${unique.length}`);
+    }
     fs.writeFileSync(swPath, stamped);
   }
 }

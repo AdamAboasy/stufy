@@ -204,7 +204,7 @@ test('the limit message names the next tier and what it opens, in both languages
 
   const english = limitNotice('Basic', 'monthly', false, now);
   assert.match(english, /2 exams a month/);
-  assert.match(english, /Pro/);
+  assert.match(english, /Daheeh/);
 
   for (const text of [free, basicDaily, basicMonthly, proWeekly, english]) {
     assert.ok(!text.includes('\u2014'), 'no em dash in copy');

@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { useModalEscape } from '../../lib/useModalEscape';
+import { useDialogFocus } from '../../lib/useDialogFocus';
 import { ClipboardCheck, X, KeyRound } from 'lucide-react';
 import { PlansSection } from './PlansSection';
 import { PaymentProofForm, PaymentTracking } from './PaymentProof';
@@ -36,6 +37,7 @@ type Step =
 
 export const PlansModal: React.FC<PlansModalProps> = ({ isArabic, onClose, student, reason, onGoToActivation }) => {
   useModalEscape(true, onClose);
+  const dialogRef = useDialogFocus<HTMLDivElement>(true);
   const current = student ? effectivePlan(student) : null;
   const left = student ? daysLeft(student) : null;
   const expired = student ? isExpired(student) : false;
@@ -76,12 +78,19 @@ export const PlansModal: React.FC<PlansModalProps> = ({ isArabic, onClose, stude
       : 'border-amber-200 bg-amber-50 text-amber-800';
 
   return (
-    <div className="fixed inset-0 layer-sheet bg-slate-900/25 flex items-end sm:items-center justify-center" role="dialog" aria-modal="true">
+    <div className="fixed inset-0 layer-sheet bg-slate-900/25 flex items-end sm:items-center justify-center">
       {/* شيت بحد أقصى ٩٢٪ من طول الشاشة: رأس ثابت فيه زرار الإغلاق، والجسم هو اللي بيسكرول */}
-      <div className="w-full sm:max-w-3xl max-h-[92vh] flex flex-col rounded-t-3xl sm:rounded-3xl bg-slate-50 border border-slate-200 shadow-md overflow-hidden">
+      <div
+        ref={dialogRef}
+        tabIndex={-1}
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="plans-modal-title"
+        className="w-full sm:max-w-3xl max-h-[92vh] flex flex-col rounded-t-3xl sm:rounded-3xl bg-slate-50 border border-slate-200 shadow-md overflow-hidden"
+      >
         <div className="shrink-0 flex items-start justify-between gap-3 p-4 sm:p-6 border-b border-slate-200">
             <div>
-              <h2 className="text-base font-black text-slate-900">
+              <h2 id="plans-modal-title" className="text-base font-black text-slate-900">
                 {step.k === 'proof'
                   ? isArabic ? 'إثبات التحويل' : 'Payment proof'
                   : step.k === 'tracking'

@@ -101,24 +101,24 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
                     ? 'bg-emerald-50 border-emerald-200'
                     : feature.included
                     ? 'bg-surface border-line'
-                    : 'bg-surface border-line opacity-70';
+                    : 'bg-surface border-line';
                   return (
                     <li key={feature.key} className={`flex items-start gap-2 rounded-xl border px-2 py-1.5 ${tone}`}>
                       {feature.included ? (
                         <Check aria-hidden="true" className={`w-3.5 h-3.5 shrink-0 mt-0.5 ${feature.highlighted ? 'text-emerald-700' : 'text-slate-500'}`} />
                       ) : (
-                        <X aria-hidden="true" className="w-3.5 h-3.5 shrink-0 mt-0.5 text-slate-400" />
+                        <X aria-hidden="true" className="w-3.5 h-3.5 shrink-0 mt-0.5 text-slate-500" />
                       )}
-                      <span className="flex-1 leading-tight">
+                      <span className="flex-1 min-w-0 leading-tight">
                         <span className="flex items-center gap-1.5">
                           <span className="text-[10px] font-bold text-slate-500">{label}</span>
                           {feature.highlighted && (
-                            <span className="rounded-full bg-emerald-600 px-1.5 py-px text-[10px] font-black text-white">
+                            <span className="rounded-full bg-emerald-700 px-1.5 py-px text-[10px] font-black text-white">
                               {isArabic ? 'أكثر' : 'more'}
                             </span>
                           )}
                         </span>
-                        <span className={`block font-bold ${feature.highlighted ? 'text-emerald-900' : feature.included ? 'text-slate-800' : 'text-slate-400'}`}>
+                        <span className={`block font-bold ${feature.highlighted ? 'text-emerald-900' : feature.included ? 'text-slate-800' : 'text-slate-500'}`}>
                           {value}
                         </span>
                       </span>

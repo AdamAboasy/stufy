@@ -1,5 +1,6 @@
 import { passwordIssue, passwordIssueMessage } from '../../lib/passwordPolicy';
 import { useModalEscape } from '../../lib/useModalEscape';
+import { useDialogFocus } from '../../lib/useDialogFocus';
 import { clampDailyHours, DEFAULT_DAILY_HOURS, formatHours, hoursHint, STUDY_HOUR_OPTIONS } from '../../lib/studyHours';
 import React, { useEffect, useState } from 'react';
 import { Logo } from '../brand/Logo';
@@ -15,7 +16,12 @@ import {
 } from '../../data/academicPath';
 import { PathQuestions } from '../student/PathQuestions';
 import { PlansSection } from '../plans/PlansSection';
-import { RegistrationWizard, type RegistrationPayload } from './RegistrationWizard';
+import type { RegistrationPayload } from './RegistrationWizard';
+// معالج التسجيل (٤ خطوات) بيتحمّل لما الطالب يختار «حساب جديد» بس،
+// مش مع شاشة الدخول اللي أغلب الزوار بيقفوا عندها.
+const RegistrationWizard = React.lazy(() =>
+  import('./RegistrationWizard').then(m => ({ default: m.RegistrationWizard }))
+);
 import { verifyCaptcha, captchaFailedMessage, preloadCaptcha } from '../../lib/recaptcha';
 import { 
   Lock, 
@@ -114,6 +120,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   // Forgot Password Modal
   const [showForgotModal, setShowForgotModal] = useState(false);
   useModalEscape(showForgotModal, () => setShowForgotModal(false));
+  const forgotRef = useDialogFocus<HTMLDivElement>(showForgotModal);
   const [forgotEmail, setForgotEmail] = useState('');
   const [forgotSent, setForgotSent] = useState(false);
 
@@ -464,7 +471,15 @@ export const LoginPage: React.FC<LoginPageProps> = ({
 
           {/* معالج التسجيل (٤ خطوات) */}
           {role === 'STUDENT' && studentAuthMode === 'register' && onRegisterPending ? (
-            <RegistrationWizard isArabic={isArabic} onSubmit={onRegisterPending} />
+            <React.Suspense
+              fallback={
+                <p className="text-xs text-slate-500 px-1 py-4" aria-busy="true">
+                  {isArabic ? 'بنجهّز إنشاء الحساب…' : 'Loading sign-up…'}
+                </p>
+              }
+            >
+              <RegistrationWizard isArabic={isArabic} onSubmit={onRegisterPending} />
+            </React.Suspense>
           ) : (
           <form onSubmit={handleSubmit} className="space-y-3.5">
             
@@ -560,12 +575,13 @@ export const LoginPage: React.FC<LoginPageProps> = ({
             {/* Field: Gender (Register Mode Only) */}
             {role === 'STUDENT' && studentAuthMode === 'register' && (
               <div>
-                <label className="block text-xs font-semibold text-slate-600 mb-1">
+                <p id="login-gender-label" className="block text-xs font-semibold text-slate-600 mb-1">
                   {isArabic ? 'الجنس' : 'Gender'}
-                </label>
-                <div className="grid grid-cols-2 gap-2">
+                </p>
+                <div className="grid grid-cols-2 gap-2" role="group" aria-labelledby="login-gender-label">
                   <button
                     type="button"
+                    aria-pressed={gender === 'male'}
                     onClick={() => setGender('male')}
                     className={`min-h-[44px] py-2.5 rounded-xl text-xs font-bold border transition-colors ${
                       gender === 'male'
@@ -577,6 +593,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                   </button>
                   <button
                     type="button"
+                    aria-pressed={gender === 'female'}
                     onClick={() => setGender('female')}
                     className={`min-h-[44px] py-2.5 rounded-xl text-xs font-bold border transition-colors ${
                       gender === 'female'
@@ -647,7 +664,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                   <button
                     type="button"
                     onClick={() => setShowForgotModal(true)}
-                    className="text-xs text-brand-blue-dark hover:underline font-medium"
+                    className="inline-flex min-h-[44px] items-center px-1 text-xs text-brand-blue-dark hover:underline font-medium"
                   >
                     {isArabic ? 'نسيت كلمة المرور؟' : 'Forgot Password?'}
                   </button>
@@ -791,12 +808,25 @@ export const LoginPage: React.FC<LoginPageProps> = ({
       {/* Forgot Password Workflow Modal */}
       {showForgotModal && (
         <div className="fixed inset-0 layer-modal bg-slate-50/50 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="panel max-w-md w-full rounded-3xl p-6 border border-slate-200 bg-slate-50 space-y-4">
-            <div className="flex items-center justify-between">
-              <h3 className="font-bold text-slate-900 text-base">
+          <div
+            ref={forgotRef}
+            tabIndex={-1}
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="forgot-password-title"
+            className="panel max-w-md w-full rounded-3xl p-6 border border-slate-200 bg-slate-50 space-y-4"
+          >
+            <div className="flex items-center justify-between gap-2">
+              <h2 id="forgot-password-title" className="font-bold text-slate-900 text-base">
                 {isArabic ? 'استعادة كلمة المرور المشفرة' : 'Secure Password Recovery'}
-              </h3>
-              <button onClick={() => setShowForgotModal(false)} className="text-slate-500 hover:text-slate-900">✕</button>
+              </h2>
+              <button
+                onClick={() => setShowForgotModal(false)}
+                aria-label={isArabic ? 'إغلاق' : 'Close'}
+                className="min-h-[44px] min-w-[44px] inline-flex items-center justify-center rounded-xl text-slate-500 hover:text-slate-900"
+              >
+                ✕
+              </button>
             </div>
             
             <p className="text-xs text-slate-500">
@@ -806,8 +836,14 @@ export const LoginPage: React.FC<LoginPageProps> = ({
             </p>
 
             <form onSubmit={handleForgotSubmit} className="space-y-3">
+              <label htmlFor="forgot-email" className="block text-xs font-semibold text-slate-600">
+                {isArabic ? 'البريد الإلكتروني' : 'Email'}
+              </label>
               <input
+                id="forgot-email"
                 type="email"
+                autoComplete="email"
+                inputMode="email"
                 required
                 value={forgotEmail}
                 onChange={(e) => setForgotEmail(e.target.value)}
@@ -815,7 +851,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                 className="w-full px-4 py-2.5 rounded-xl bg-surface border border-slate-300 text-slate-900 text-xs"
               />
               {forgotSent ? (
-                <div className="p-3 rounded-xl bg-emerald-50 text-emerald-700 text-xs flex items-center gap-2">
+                <div role="status" className="p-3 rounded-xl bg-emerald-50 text-emerald-700 text-xs flex items-center gap-2">
                   <CheckCircle2 aria-hidden="true" className="w-4 h-4" />
                   <span>{isArabic ? 'تم إرسال رابط إعادة الضبط لبريدك الإلكتروني بنجاح!' : 'Encrypted reset token dispatched to your email!'}</span>
                 </div>

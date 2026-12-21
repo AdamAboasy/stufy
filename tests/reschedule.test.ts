@@ -33,7 +33,39 @@ test('reports sessions that cannot fit instead of dropping them', () => {
   const r = rescheduleOverdue(p, '2026-12-07');
   assert.equal(r.unplaced, 1);
   assert.equal(r.plan.sessions.length, 2);
-  assert.equal(r.plan.sessions.find(x => x.id === 'a')!.date, '2026-12-01');
+  // المتأجل بياخد الأولوية في إعادة الترتيب، واللي ملوش مكان بيتحسب ويفضل ظاهر
+  assert.equal(r.plan.sessions.find(x => x.id === 'a')!.date, '2026-12-09');
+  assert.equal(r.plan.sessions.find(x => x.id === 'b')!.date, '2026-12-09');
+});
+
+test('packed plan: overdue lesson goes first and future sessions shift later', () => {
+  // كل يوم مليان 60 من سقف 100، فالمتأجل (60) ملوش مساحة فاضية
+  const p = plan([s('a', '2026-12-01', 60), s('b', '2026-12-07', 60), s('c', '2026-12-08', 60)], 100);
+  const r = rescheduleOverdue(p, '2026-12-07', { daysOff: [] });
+  assert.equal(r.unplaced, 0);
+  assert.equal(r.plan.sessions.find(x => x.id === 'a')!.date, '2026-12-07');
+  assert.equal(r.plan.sessions.find(x => x.id === 'b')!.date, '2026-12-08');
+  assert.equal(r.plan.sessions.find(x => x.id === 'c')!.date, '2026-12-09');
+  const per = new Map<string, number>();
+  for (const x of r.plan.sessions) per.set(x.date, (per.get(x.date) || 0) + x.durationMinutes);
+  for (const v of per.values()) assert.ok(v <= 100);
+});
+
+test('repacking respects rest days and never crosses the exam date', () => {
+  // 2026-12-09 أربعاء (3) يوم راحة، فالجلسة المتزحزحة بتروح الخميس
+  const p = plan([s('a', '2026-12-01', 60), s('b', '2026-12-07', 60), s('c', '2026-12-08', 60)], 100);
+  const r = rescheduleOverdue(p, '2026-12-07', { daysOff: [3] });
+  assert.equal(r.unplaced, 0);
+  assert.equal(r.plan.sessions.find(x => x.id === 'c')!.date, '2026-12-10');
+  for (const x of r.plan.sessions) assert.ok(x.date < '2026-12-20');
+});
+
+test('without known rest days, repacking stays on original plan days', () => {
+  const p = plan([s('a', '2026-12-01', 60), s('b', '2026-12-07', 60), s('c', '2026-12-08', 60)], 100);
+  const r = rescheduleOverdue(p, '2026-12-07');
+  // مفيش يوم جديد يتخترع: جلسة واحدة هتفضل من غير مكان ومتحسوبة
+  assert.equal(r.unplaced, 1);
+  assert.equal(r.plan.sessions.length, 3);
 });
 
 test('no-op when nothing is overdue; completed sessions untouched', () => {
