@@ -3,6 +3,7 @@ import React, { useState } from 'react';
 import { useModalEscape } from '../../lib/useModalEscape';
 import { Student, RegisteredDevice, Subject, StudyPlan, DailyTask, RevisionRound, ActivationHistoryItem } from '../../types';
 import { Button } from '../ui/button';
+import { SendMessageModal } from './SendMessageModal';
 import { Tab, TabList } from '../ui/tabs';
 import { 
   X, 
@@ -30,7 +31,8 @@ import {
   TrendingUp, 
   Mail, 
   Phone, 
-  Lock
+  Lock,
+  MessageCircle
 } from 'lucide-react';
 
 interface StudentProfileModalProps {
@@ -62,6 +64,8 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
   const [activeTab, setActiveTab] = useState<number>(1);
   const [copiedToken, setCopiedToken] = useState(false);
   const [confirmDelete, setConfirmDelete] = useState(false);
+  // زرار «إرسال رسالة» — مودال منفصل فوق ملف الطالب
+  const [messageOpen, setMessageOpen] = useState(false);
 
   if (!isOpen) return null;
 
@@ -107,6 +111,7 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
   };
 
   return (
+    <>
     <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-50/50 backdrop-blur-md flex items-center justify-center p-2 sm:p-4 md:p-6 animate-in fade-in duration-200">
       <div className="panel relative w-full max-w-6xl max-h-[92vh] rounded-3xl border border-slate-200 shadow-md flex flex-col overflow-hidden bg-surface">
         
@@ -166,6 +171,11 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
             <Button variant="secondary" onClick={() => onGeneratePasswordReset(student)}>
               <Key aria-hidden="true" className="w-4 h-4" />
               <span>{isArabic ? 'إعادة ضبط كلمة المرور' : 'Reset Password'}</span>
+            </Button>
+
+            <Button variant="primary" onClick={() => setMessageOpen(true)}>
+              <MessageCircle aria-hidden="true" className="w-4 h-4" />
+              <span>{isArabic ? 'إرسال رسالة' : 'Send Message'}</span>
             </Button>
 
             {onToggleStudentAdmin && (
@@ -755,5 +765,16 @@ export const StudentProfileModal: React.FC<StudentProfileModalProps> = ({
 
       </div>
     </div>
+
+    {/* مودال الرسالة — sibling مش ابن، عشان fixed مايتوهش داخل animate/backdrop */}
+    {messageOpen && (
+      <SendMessageModal
+        student={student}
+        isOpen
+        isArabic={isArabic}
+        onClose={() => setMessageOpen(false)}
+      />
+    )}
+    </>
   );
 };
