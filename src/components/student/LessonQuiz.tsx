@@ -11,6 +11,7 @@ import { dirProps } from '../../lib/bidi';
 import { cappedNotice } from '../../lib/tierGates';
 import type { SubscriptionPlan } from '../../types';
 import { LimitNotice } from './LimitNotice';
+import { SourceBookNote } from './SourceBookNote';
 import { useDialogFocus } from '../../lib/useDialogFocus';
 
 /** امتحان = محاولة بتتحسب على الباقة. مراجعة = الأسئلة بتتعرض وتنكشف إجاباتها من غير تصحيح */
@@ -247,6 +248,7 @@ export const LessonQuiz: React.FC<Props> = ({
           <p className="text-xs font-semibold text-slate-800 leading-relaxed" {...dirProps(q.prompt)}>
             {startsWithNumber(q.prompt) ? q.prompt : `${i + 1}. ${q.prompt}`}
           </p>
+          <SourceBookNote question={q} isArabic={isArabic} />
           {q.format === 'mcq' && q.options ? (
             <div className="grid grid-cols-1 gap-1.5" role="radiogroup" aria-label={q.prompt}>
               {q.options.map(opt => {
@@ -297,6 +299,7 @@ export const LessonQuiz: React.FC<Props> = ({
           <QuestionImage src={q.image} isArabic={isArabic} onZoom={setZoomed} />
         )}
         <p className="text-xs font-semibold text-slate-800 leading-relaxed" {...dirProps(q.prompt)}>{i + 1}. {q.prompt}</p>
+        <SourceBookNote question={q} isArabic={isArabic} />
         {showOptions && q.options && q.options.length > 0 && (
           <ul className="grid grid-cols-1 gap-1">
             {q.options.map(opt => (
