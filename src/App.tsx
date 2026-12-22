@@ -1857,29 +1857,7 @@ export const App: React.FC = () => {
   }, []);
 
   // شاشة الدخول مش مستنية التحقق من الجلسة: الزائر الجديد بيشوف الفورم فوراً،
-  // والتحقق بيكمّل في الخلفية. اللي داخل قبل كده بيفضل على السبينر لحد ما جلسته تتأكد.
-  const hasStoredSession = (() => {
-    try {
-      return !!localStorage.getItem('ssp_student_id');
-    } catch {
-      return false;
-    }
-  })();
-
-  if (!authReady && hasStoredSession) {
-    return (
-      <div className="min-h-screen bg-surface text-slate-700 flex flex-col items-center justify-center gap-4">
-        <Logo variant="main" size="md" isArabic={isArabic} />
-        <div className="flex items-center gap-2 text-sm text-slate-500">
-          <span className="w-4 h-4 border-2 border-brand-blue border-t-transparent rounded-full animate-spin" />
-          <span>{isArabic ? 'جاري التحقق من الجلسة...' : 'Verifying your session...'}</span>
-        </div>
-      </div>
-    );
-  }
-
-  // المدرس اللي خلّص دعوته بيرجع على /?teacher=1 بجلسة لسه بتترجع. من غير
-  // الحالة دي كان بيشوف صفحة إنشاء حساب الطالب في النص لحد ما الجلسة توصل.
+  // المدرس اللي خلّص دعوته بيرجع على /?teacher=1 بجلسة لسه بتترجع.
   const teacherHome = (() => {
     try {
       return new URLSearchParams(window.location.search).get('teacher') === '1';
@@ -1888,13 +1866,23 @@ export const App: React.FC = () => {
     }
   })();
 
-  if (teacherHome && !authReady) {
+  // السبينر بيغطي **كل** الحالات لحد ما أول قراءة جلسة تخلص — مش أصحاب
+  // `ssp_student_id` بس (الطالب). الأدمن ماعندوش العلامة دي، فكان بيشوف
+  // صفحة الدخول نفسها في كل ريفريش لحد ما دوره يتقرا من `staff`، ومع
+  // ريفريشات سريعة متتالية القراءة بتقطع فيرجع كطالب فيفضل واقف على الدخول.
+  // قراءة الجلسة نفسها محدودة بمهلة في authService، فلو النت مقطوع بيرجع
+  // لصفحة الدخول بعد شوية — مش سبينر للأبد.
+  if (!authReady) {
     return (
       <div className="min-h-screen bg-surface text-slate-700 flex flex-col items-center justify-center gap-4">
         <Logo variant="main" size="md" isArabic={isArabic} />
         <div className="flex items-center gap-2 text-sm text-slate-500">
           <span className="w-4 h-4 border-2 border-brand-blue border-t-transparent rounded-full animate-spin" />
-          <span>{isArabic ? 'بنجهّز شاشتك...' : 'Opening your screen...'}</span>
+          <span>
+            {isArabic
+              ? (teacherHome ? 'بنجهّز شاشتك...' : 'جاري التحقق من الجلسة...')
+              : (teacherHome ? 'Opening your screen...' : 'Verifying your session...')}
+          </span>
         </div>
       </div>
     );
