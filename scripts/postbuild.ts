@@ -67,3 +67,19 @@ for (const dir of ['dist', '.next']) {
     fs.writeFileSync(swPath, stamped);
   }
 }
+
+// صورة المشاركة (OG): الملف الثنائي public/brand/og-image.png ما قدرش يترفع
+// مع الفرع، فالبناء بيولّدها من نسخة base64 نصية. لو الصورة الحقيقية بقت
+// موجودة في public/brand، vite بينسخها لـ dist والخطوة دي بتتخطى لوحدها.
+for (const dir of ['dist', '.next']) {
+  const ogPath = path.join(dir, 'brand', 'og-image.png');
+  if (fs.existsSync(ogPath)) continue;
+  try {
+    const b64 = fs.readFileSync('scripts/og-image.base64.txt', 'utf8').replace(/\s+/g, '');
+    fs.mkdirSync(path.dirname(ogPath), { recursive: true });
+    fs.writeFileSync(ogPath, Buffer.from(b64, 'base64'));
+    console.log(`[postbuild] generated ${ogPath} from scripts/og-image.base64.txt`);
+  } catch (err) {
+    console.warn(`[postbuild] could not generate og-image: ${(err as Error).message}`);
+  }
+}
