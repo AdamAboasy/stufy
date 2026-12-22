@@ -201,28 +201,80 @@ const resolveSession = async (user: FirebaseUser): Promise<AppSession> => {
   };
 };
 
+/** مهلة لقراءة الجلسة الواحدة — من غيرها getDoc بيعتّر على النت المقطوع */
+const SESSION_ATTEMPT_MS = 4_000;
+const SESSION_RETRIES = 2;
+
+const withTimeout = <T,>(promise: Promise<T>, ms: number): Promise<T> =>
+  new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error('session-timeout')), ms);
+    promise.then(
+      value => {
+        clearTimeout(timer);
+        resolve(value);
+      },
+      error => {
+        clearTimeout(timer);
+        reject(error);
+      }
+    );
+  });
+
+/** قراءة الدور مع مهلة وإعادة محاولة — الريفريش المتقطع بيقطع تجديد التوكن */
+const resolveWithRetry = async (user: FirebaseUser): Promise<AppSession | null> => {
+  for (let attempt = 0; attempt < SESSION_RETRIES; attempt++) {
+    try {
+      return await withTimeout(resolveSession(user), SESSION_ATTEMPT_MS);
+    } catch (error) {
+      console.warn('[auth] session resolve attempt failed', error);
+      if (attempt < SESSION_RETRIES - 1) await new Promise(resolve => setTimeout(resolve, 1_000));
+    }
+  }
+  return null;
+};
+
 export const watchSession = (
   onSession: (session: AppSession | null) => void
 ): (() => void) => {
   let last: AppSession | null = null;
+
+  // لو كل المحاولات فشلت، بنرجّع حالة مؤقتة + نعيد المحاولة بعد شوية:
+  // من غير الإعادة كان المستخدم — وهو مسجّل دخوله — بيفضل واقف على صفحة
+  // الدخول («طالب من غير ملف») لحد ما يدخل بنفسه. الإعادة بتصلح لوحدها.
+  const scheduleSelfHeal = (user: FirebaseUser): void => {
+    for (const delay of [4_000, 12_000, 25_000]) {
+      setTimeout(() => {
+        if (auth.currentUser?.uid !== user.uid) return;
+        void resolveWithRetry(user).then(recovered => {
+          if (recovered && auth.currentUser?.uid === user.uid) {
+            last = recovered;
+            onSession(recovered);
+          }
+        });
+      }, delay);
+    }
+  };
+
   return onAuthStateChanged(auth, async user => {
     if (!user) {
       last = null;
       onSession(null);
       return;
     }
-    try {
-      last = await resolveSession(user);
-      onSession(last);
-    } catch (error) {
-      console.warn('[auth] could not read role', error);
-      // فشل القراءة ≠ «مش أدمن»: لو عندنا جلسة سابقة لنفس المستخدم نسيبها
-      onSession(
-        last && last.uid === user.uid
-          ? last
-          : { uid: user.uid, email: (user.email || '').toLowerCase(), role: 'STUDENT' }
-      );
+    const resolved = await resolveWithRetry(user);
+    if (resolved) {
+      last = resolved;
+      onSession(resolved);
+      return;
     }
+    // فشل القراءة ≠ «مش أدمن»: لو عندنا جلسة سابقة لنفس المستخدم نسيبها
+    if (last && last.uid === user.uid) {
+      onSession(last);
+      return;
+    }
+    console.warn('[auth] could not read role — temporary student view until retry');
+    onSession({ uid: user.uid, email: (user.email || '').toLowerCase(), role: 'STUDENT' });
+    scheduleSelfHeal(user);
   });
 };
 
