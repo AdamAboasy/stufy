@@ -1,10 +1,13 @@
-import { CalendarCheck, CheckCircle2, ChevronDown } from 'lucide-react';
+import { CalendarCheck, CheckCircle2, ChevronDown, Mail } from 'lucide-react';
+import { SUPPORT_EMAIL, supportMailtoUrl } from '../../lib/plans';
 import totals from '../../data/siteTotals.json';
 
 interface LandingHeroProps {
   isArabic: boolean;
   /** يبدّل لتبويب «تسجيل دخول مسجل» (اللي فيه الباقات) وينزّل لقسم الأسعار */
   onShowPlans: () => void;
+  /** يفتح إنشاء الحساب الحالي (بدء التجربة) */
+  onStart?: () => void;
 }
 
 /** أرقام المحتوى الحية — من totals.json اللي بيولّده build-question-index مع كل بناء */
@@ -22,17 +25,17 @@ const mockRows: { dayAr: string; dayEn: string; subjectAr: string; subjectEn: st
  * بيدي أول انطباع عن المنتج: العنوان، أرقام المحتوى الحية، معاينة للجدول
  * الأسبوعي، و٣ خطوات إزاي يشتغل — والنموذج التسجيلي فاضل جنبه على الديسكتوب.
  */
-export const LandingHero = ({ isArabic, onShowPlans }: LandingHeroProps): React.ReactElement => {
+export const LandingHero = ({ isArabic, onShowPlans, onStart }: LandingHeroProps): React.ReactElement => {
   const steps: string[] = isArabic
     ? [
         'سجّل واختار مرحلتك وساعات مذاكرتك اليومية',
         'استلم خطتك الأسبوعية وذاكر على جدول واضح',
-        'علّم «اتأكد» على كل درس — وولي الأمر يتلقى تقريره أسبوعيًا'
+        'راجع في الوقت الصح: بعد 3 أيام، وبعد أسبوع، وبعد 3 أسابيع'
       ]
     : [
         'Sign up, pick your stage and daily study hours',
         'Get your weekly plan and study on a clear schedule',
-        'Tick “confirmed” on each lesson — guardians get a weekly report'
+        'Review at the right time: after 3 days, a week, and 3 weeks'
       ];
 
   const stats: { value: string; labelAr: string; labelEn: string }[] = [
@@ -50,13 +53,13 @@ export const LandingHero = ({ isArabic, onShowPlans }: LandingHeroProps): React.
       </span>
 
       <h1 className="text-3xl sm:text-4xl font-black leading-[1.4] text-slate-900">
-        {isArabic ? 'ذاكر بخطة تمشي معاك كل أسبوع' : 'A study plan that moves with you every week'}
+        {isArabic ? 'منهجك متقسم على قد وقتك، ولو فاتك يوم الخطة بتتظبط لوحدها' : 'Your curriculum, split to fit your time. Miss a day and the plan adjusts itself'}
       </h1>
 
       <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-xl">
         {isArabic
-          ? 'خطتك الأسبوعية على مقاس مرحلتك وساعاتك، بنك أسئلة لكل درس، ومتابعة تتأكد إنت فين — مع تقرير أسبوعي لولي الأمر.'
-          : 'A weekly plan sized to your stage and hours, a question bank for every lesson, progress check-ins, and a weekly report for your guardian.'}
+          ? 'اختار صفك ونظامك، عام أو أزهري أو بكالوريا، وقول بتذاكر كام ساعة، وخد جلسات يومية من منهجك وبنك أسئلة لكل درس. وحساب ولي الأمر والتقارير في باقة البطل.'
+          : 'Pick your grade and system, general, Azhar or baccalaureate, say how many hours you study, and get daily sessions from your curriculum with a question bank for every lesson. The guardian account and reports are in the Batal plan.'}
       </p>
 
       {/* أرقام المحتوى — حية من مانيفست المناهج */}
@@ -110,6 +113,71 @@ export const LandingHero = ({ isArabic, onShowPlans }: LandingHeroProps): React.
           </li>
         ))}
       </ol>
+
+
+      {onStart && (
+        <button
+          type="button"
+          onClick={onStart}
+          className="w-fit min-h-[48px] px-6 rounded-xl bg-brand-blue hover:bg-brand-blue-dark text-white text-sm font-black transition-colors"
+        >
+          {isArabic ? 'جرّب 3 أيام مجاناً' : 'Try 3 days free'}
+        </button>
+      )}
+
+      {/* أسئلة شائعة */}
+      <div className="max-w-xl space-y-2">
+        {[
+          {
+            q: isArabic ? 'المنهج اللي عندكم بتاع أنهي نظام؟' : 'Which systems do you cover?',
+            a: isArabic ? 'عام وأزهري وبكالوريا، والخطة بتتبني على صفك ونظامك وساعات مذاكرتك.' : 'General, Azhar and baccalaureate, built around your grade, system and study hours.'
+          },
+          {
+            q: isArabic ? 'لو فاتني يوم مذاكرة، الخطة بتبوظ؟' : 'What if I miss a study day?',
+            a: isArabic ? 'لا، اللي اتأجل بيتوزّع على الأيام الجاية ومهام النهاردة بتفضل لوحدها.' : 'No. What slipped is spread over the coming days, and today stays today.'
+          },
+          {
+            q: isArabic ? 'ولي الأمر بيشوف إيه؟' : 'What does the guardian see?',
+            a: isArabic ? 'حساب ولي الأمر والتقارير في باقة البطل بس. نتائج الكويز والتنبيهات بتروح لولي الأمر لو الباقة فيها تقارير، أو للطالب نفسه لو مش فيها.' : 'The guardian account and reports are in the Batal plan only. Quiz results and alerts go to the guardian when the plan includes reports, or to the student when it does not.'
+          },
+          {
+            q: isArabic ? 'أبدأ إزاي؟' : 'How do I start?',
+            a: isArabic ? 'اعمل حساب وجرّب 3 أيام مجاناً، ولو عايز باقة معينة كلّمنا على الإيميل من زرار الباقة نفسها.' : 'Create an account and try 3 days free. For a specific plan, email us from that plan card.'
+          }
+        ].map(item => (
+          <details key={item.q} className="rounded-2xl border border-slate-200 bg-white px-4 py-3">
+            <summary className="cursor-pointer text-sm font-black text-slate-900 min-h-[44px] flex items-center">{item.q}</summary>
+            <p className="text-sm text-slate-600 leading-relaxed pb-1">{item.a}</p>
+          </details>
+        ))}
+      </div>
+
+      {/* الدعم بالإيميل */}
+      <div className="max-w-xl rounded-2xl border border-slate-200 bg-white p-4 space-y-2">
+        <p className="text-sm font-black text-slate-900">{isArabic ? 'محتاج مساعدة؟ كلّم تيم الدعم' : 'Need help? Talk to the support team'}</p>
+        <p className="text-sm text-slate-600 leading-relaxed">
+          {isArabic ? 'ابعت لنا على الإيميل واكتب اسمك وصفك والمشكلة، وهنراجع رسالتك ونرد عليك.' : 'Email us with your name, grade and the issue, and we will review it and reply.'}
+        </p>
+        <a
+          href={supportMailtoUrl(isArabic)}
+          className="inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-brand-blue px-4 text-sm font-bold text-white hover:bg-brand-blue-dark transition-colors"
+        >
+          <Mail aria-hidden="true" className="w-4 h-4" />
+          {isArabic ? 'ابعت إيميل للدعم' : 'Email support'}
+        </a>
+        <p className="text-sm text-slate-600">
+          {isArabic ? 'أو انسخ الإيميل: ' : 'Or copy the email: '}
+          <a href={`mailto:${SUPPORT_EMAIL}`} dir="ltr" className="font-bold text-brand-blue-dark underline select-all">{SUPPORT_EMAIL}</a>
+        </p>
+        <p className="text-xs text-slate-500">
+          {isArabic ? 'تابعنا كمان: ' : 'Follow us: '}
+          <a className="underline" target="_blank" rel="noopener noreferrer" href="https://whatsapp.com/channel/0029Vb9QZii0G0Xe61T83G1r">{isArabic ? 'قناة واتساب' : 'WhatsApp channel'}</a>
+          {' · '}
+          <a className="underline" target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@smartstudyplanner-p5x">{isArabic ? 'يوتيوب' : 'YouTube'}</a>
+          {' · '}
+          <a className="underline" target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/profile.php?id=61597503031436">{isArabic ? 'فيسبوك' : 'Facebook'}</a>
+        </p>
+      </div>
 
       {/* رابط الأسعار — الباقات موجودة في تبويب «تسجيل دخول مسجل» */}
       <button

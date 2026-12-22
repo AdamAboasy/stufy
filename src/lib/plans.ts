@@ -423,6 +423,26 @@ export const planRequestUrl = (
     : kind === 'trial'
     ? `Hello, I would like a ${TRIAL_DAYS}-day free trial code for the ${p.nameEn} plan (${isUnlimited(p.maxSubjects) ? 'all subjects' : `up to ${p.maxSubjects} subjects`}) in SSP.${dur}${who(w, false)}`
     : `Hello, I would like to subscribe to the ${p.nameEn} plan (${isUnlimited(p.maxSubjects) ? 'all subjects' : `up to ${p.maxSubjects} subjects`}) in SSP.${dur}${who(w, false)}`;
-  // التواصل على الإيميل
-  return `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent(isArabic ? 'طلب باقة SSP' : 'SSP plan request')}&body=${encodeURIComponent(text)}`;
+  // التواصل على الإيميل: العنوان فيه اسم الباقة، والنص بيطلب بيانات
+  // المتابعة الأساسية عشان الرد يبقى سريع من غير رايح جاي.
+  const fields = isArabic
+    ? '\n\nالاسم:\nالصف:\nالنظام (عام/أزهري/بكالوريا):\nرقم الموبايل:'
+    : '\n\nName:\nGrade:\nSystem (General/Azhar/Baccalaureate):\nMobile:';
+  const subject = isArabic
+    ? kind === 'trial'
+      ? `عايز أجرّب باقة ${p.nameAr} مجاناً - SSP`
+      : `عايز أشترك في باقة ${p.nameAr} - SSP`
+    : kind === 'trial'
+    ? `Free trial request: ${p.nameEn} plan - SSP`
+    : `Subscription request: ${p.nameEn} plan - SSP`;
+  return `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text + fields)}`;
+};
+
+/** رابط دعم بالإيميل بعنوان ونص جاهزين */
+export const supportMailtoUrl = (isArabic: boolean): string => {
+  const subject = isArabic ? 'طلب مساعدة - SSP' : 'Support request - SSP';
+  const body = isArabic
+    ? 'مرحباً تيم دعم SSP،\n\nالاسم:\nالصف:\nالمشكلة:\n'
+    : 'Hello SSP support team,\n\nName:\nGrade:\nIssue:\n';
+  return `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 };
