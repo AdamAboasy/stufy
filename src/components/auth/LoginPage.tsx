@@ -17,6 +17,7 @@ import {
 import { PathQuestions } from '../student/PathQuestions';
 import { PlansSection } from '../plans/PlansSection';
 import type { RegistrationPayload } from './RegistrationWizard';
+import { LandingHero } from './LandingHero';
 // معالج التسجيل (٤ خطوات) بيتحمّل لما الطالب يختار «حساب جديد» بس،
 // مش مع شاشة الدخول اللي أغلب الزوار بيقفوا عندها.
 const RegistrationWizard = React.lazy(() =>
@@ -330,6 +331,23 @@ export const LoginPage: React.FC<LoginPageProps> = ({
       <main className="band-main flex flex-1 flex-col">
       <section className="band flex flex-1 flex-col lg:justify-center">
       <div className="wrap w-full max-w-7xl mx-auto flex flex-col flex-1 min-h-full pt-24 lg:pt-0">
+
+      {/* صف عمودين على الديسكتوب: قسم التعريفية (يمين في RTL) + نموذج الدخول */}
+      <div className="flex flex-1 flex-col justify-center lg:flex-row lg:items-center lg:justify-center lg:gap-10 xl:gap-16">
+
+      {/* قسم التعريفية — للزائر الطالب بس؛ مخفي لدخول الإدارة ولي الأمر */}
+      {role === 'STUDENT' && (
+        <aside className="order-1 w-full max-w-xl mx-auto mt-4 lg:my-0 shrink-0">
+          <LandingHero
+            isArabic={isArabic}
+            onShowPlans={() => {
+              setStudentAuthMode('signin');
+              setErrorMessage(null);
+              window.setTimeout(() => document.getElementById('plans')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 150);
+            }}
+          />
+        </aside>
+      )}
 
       <div className="order-2 hero-text flex-1 flex flex-col justify-center mx-auto my-4 w-full max-w-md lg:my-0 lg:max-w-none">
         <div className="panel rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-md relative lg:w-full lg:[&>*]:mx-auto lg:[&>*]:max-w-md">
@@ -867,6 +885,8 @@ export const LoginPage: React.FC<LoginPageProps> = ({
           </div>
         </div>
       )}
+
+      </div>
 
       {/* Footer */}
       <footer className="order-3 flex w-full flex-col items-center gap-1 pt-1 pb-2 lg:mt-6 lg:flex-row lg:justify-between lg:pb-0">
