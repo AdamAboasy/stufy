@@ -20,9 +20,15 @@ const readDismissedAt = (): number | null => {
   }
 };
 
-const isStandalone = (): boolean =>
-  window.matchMedia?.('(display-mode: standalone)').matches ||
-  (navigator as Navigator & { standalone?: boolean }).standalone === true;
+const isStandalone = (): boolean => {
+  // Next بيعمل prerender للمكوّن ده على السيرفر (next-app بيستورد من ../src)،
+  // ومفيش window هناك. القيمة على السيرفر false، والمتصفح بيقراها عادي.
+  if (typeof window === 'undefined') return false;
+  return (
+    window.matchMedia?.('(display-mode: standalone)').matches ||
+    (navigator as Navigator & { standalone?: boolean }).standalone === true
+  );
+};
 
 /**
  * زر «ثبّت التطبيق» — بيظهر بس لما المتصفح يسمح بالتثبيت فعلاً،
