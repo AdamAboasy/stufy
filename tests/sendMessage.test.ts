@@ -89,9 +89,13 @@ test('whatsappIntlPhone: صيغة wa.me من أرقام مصرية ودولية'
   assert.equal(whatsappIntlPhone('+2011234567890'), '2011234567890');
   // رقم أجنبي محفوظ بـ+ → أرقامه زي ما هي
   assert.equal(whatsappIntlPhone('+447911123456'), '447911123456');
-  // فاضي/غريب → فاضي (ماينكسرش)
+  // أرقام عربية (٠١٢…) ومسافات/شرطات — تنظيف زي حفظ التسجيل
+  assert.equal(whatsappIntlPhone('٠١٠١٢٣٤٥٦٧٨'), '201012345678');
+  assert.equal(whatsappIntlPhone('010 123-4567'), '20101234567');
+  // فاضي/غريب → فاضي (ماينكسرش) — ورقم قصير مايتفتحش (canChat بيرفضه)
   assert.equal(whatsappIntlPhone(''), '');
   assert.equal(whatsappIntlPhone('abc'), '');
+  assert.equal(whatsappCanChat('٠١٢'), false);
 });
 
 test('whatsappChatUrl وwhatsappCanChat', () => {
