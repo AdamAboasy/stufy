@@ -7,6 +7,7 @@ import {
   planFeatures,
   TRIAL_DAYS,
   planRequestUrl,
+  SUPPORT_EMAIL,
   type WhatsAppWho
 } from '../../lib/plans';
 import { DURATIONS, monthLabel, priceFor, savingsPercent } from '../../lib/pricing';
@@ -142,7 +143,19 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
                       : isArabic ? 'اختار المجانية (من غير اشتراك)' : 'Choose Free (no subscription)'}
                   </button>
                 ) : (
-                  <p className="text-xs text-slate-500">{isArabic ? 'متاحة من غير اشتراك.' : 'Available without a subscription.'}</p>
+                  <>
+                    <p className="text-xs text-slate-500">{isArabic ? 'متاحة من غير اشتراك.' : 'Available without a subscription.'}</p>
+                    <a
+                      href={planRequestUrl('trial', plan.id, who, isArabic)}
+                      className={`${BTN} border border-brand-blue/40 bg-brand-blue/5 text-brand-blue-dark hover:bg-brand-blue/10`}
+                    >
+                      <Mail aria-hidden="true" className="w-4 h-4" />
+                      {isArabic ? 'كلّمنا على الإيميل عن الباقة المجانية' : 'Email us about the Free plan'}
+                    </a>
+                    <p className="text-xs text-slate-500">
+                      <a href={`mailto:${SUPPORT_EMAIL}`} dir="ltr" className="underline select-all">{SUPPORT_EMAIL}</a>
+                    </p>
+                  </>
                 )
               ) : (
                 <>
@@ -216,6 +229,10 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
                     <Play aria-hidden="true" className="w-4 h-4" />
                     {isArabic ? `جرّب ${TRIAL_DAYS} أيام مجاناً` : `${TRIAL_DAYS}-day free trial`}
                   </a>
+                  <p className="text-xs text-slate-500 text-center">
+                    {isArabic ? 'أو انسخ إيميلنا: ' : 'Or copy our email: '}
+                    <a href={`mailto:${SUPPORT_EMAIL}`} dir="ltr" className="underline select-all">{SUPPORT_EMAIL}</a>
+                  </p>
                     </>
                   )}
                 </>

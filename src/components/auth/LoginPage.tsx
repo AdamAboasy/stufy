@@ -340,6 +340,11 @@ export const LoginPage: React.FC<LoginPageProps> = ({
         <aside className="order-1 w-full max-w-xl mx-auto mt-4 lg:my-0 shrink-0">
           <LandingHero
             isArabic={isArabic}
+            onStart={() => {
+              setStudentAuthMode('register');
+              setErrorMessage(null);
+              window.setTimeout(() => document.getElementById('auth-card')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 150);
+            }}
             onShowPlans={() => {
               setStudentAuthMode('signin');
               setErrorMessage(null);
@@ -350,7 +355,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
       )}
 
       <div className="order-2 hero-text flex-1 flex flex-col justify-center mx-auto my-4 w-full max-w-md lg:my-0 lg:max-w-none">
-        <div className="panel rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-md relative lg:w-full lg:[&>*]:mx-auto lg:[&>*]:max-w-md">
+        <div id="auth-card" className="panel rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-md relative lg:w-full lg:[&>*]:mx-auto lg:[&>*]:max-w-md">
           
           {/* Official Brand Identity Hero on Login Page */}
           <div className="mb-6">
