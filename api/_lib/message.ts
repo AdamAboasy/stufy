@@ -48,15 +48,35 @@ export interface OutgoingMessage {
   html: string;
 }
 
+/** نوع الرسالة (بيختاره الأدمن في الواجهة) — العنوان في صندوق الوارد منه */
+export type MessageKind = 'welcome' | 'follow_up' | 'not_started';
+
+const KIND_SUBJECTS: Record<MessageKind, string> = {
+  welcome: 'رسالة ترحيب من SSP',
+  follow_up: 'متابعة من SSP',
+  not_started: 'ابدأ خطتك في SSP'
+};
+
+/** قيم مغلقة — أي حاجة تانية بتترجع لعنوان عام */
+export const isMessageKind = (raw: unknown): raw is MessageKind =>
+  raw === 'welcome' || raw === 'follow_up' || raw === 'not_started';
+
+export const messageSubject = (kind: unknown): string =>
+  isMessageKind(kind) ? KIND_SUBJECTS[kind] : 'رسالة من فريق SSP';
+
 const FOOTER_AR = '— فريق SSP';
 const FOOTER_EN = '— The SSP Team';
 
 /** رسالة الأدمن للطالب نفسه */
-export const buildStudentMessage = (studentName: string, message: string): OutgoingMessage => {
+export const buildStudentMessage = (
+  studentName: string,
+  message: string,
+  kind?: unknown
+): OutgoingMessage => {
   const name = studentName.trim().slice(0, 120);
   const greeting = name ? `أهلاً ${name}،` : 'أهلاً بك،';
   return {
-    subject: 'رسالة من فريق SSP',
+    subject: messageSubject(kind),
     text: [greeting, '', message, '', `${FOOTER_AR} | ${FOOTER_EN}`].join('\n'),
     html: [
       '<div dir="rtl" style="font-family:Arial,sans-serif;line-height:1.8">',
@@ -69,8 +89,8 @@ export const buildStudentMessage = (studentName: string, message: string): Outgo
 };
 
 /** رسالة الأدمن لولي الأمر (لمشتركي باقة «بطل» بس — الشرط بيتطبق قبل هنا) */
-export const buildParentMessage = (message: string): OutgoingMessage => ({
-  subject: 'رسالة من فريق SSP',
+export const buildParentMessage = (message: string, kind?: unknown): OutgoingMessage => ({
+  subject: messageSubject(kind),
   text: ['عزيزي ولي الأمر،', '', message, '', `${FOOTER_AR} | ${FOOTER_EN}`].join('\n'),
   html: [
     '<div dir="rtl" style="font-family:Arial,sans-serif;line-height:1.8">',

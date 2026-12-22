@@ -9,6 +9,8 @@ export interface SendMessagePayload {
   studentId: string;
   to: 'student' | 'parent';
   message: string;
+  /** نوع الرسالة: ترحيب / متابعة / لسه مبدأتش — بيأثر على العنوان */
+  kind?: 'welcome' | 'follow_up' | 'not_started';
 }
 
 export const sendStudentMessage = async (

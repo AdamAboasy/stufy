@@ -18,6 +18,7 @@ import {
   sanitizeMessage,
   sanitizeTo,
   isEmail,
+  isMessageKind,
   buildStudentMessage,
   buildParentMessage,
   type OutgoingMessage
@@ -27,6 +28,8 @@ interface Payload {
   studentId?: unknown;
   to?: unknown;
   message?: unknown;
+  /** نوع الرسالة (ترحيب/متابعة/…) — بيختاره الأدمن، وبيأثر في العنوان بس */
+  kind?: unknown;
 }
 
 const fail = (res: ApiResponse, status: number, error: string): unknown =>
@@ -59,6 +62,8 @@ export default async function handler(req: ApiRequest, res: ApiResponse): Promis
   if (!/^[A-Za-z0-9_-]{1,128}$/.test(studentId)) return fail(res, 400, 'bad-request');
   if (!to) return fail(res, 400, 'bad-request');
   if (!message) return fail(res, 400, 'bad-message');
+  if (body.kind !== undefined && !isMessageKind(body.kind)) return fail(res, 400, 'bad-request');
+  const kind = body.kind;
 
   // ملف الطالب هو مصدر المستلم الوحيد
   let student: Record<string, unknown>;
@@ -78,13 +83,13 @@ export default async function handler(req: ApiRequest, res: ApiResponse): Promis
   if (to === 'student') {
     recipient = String(student.email ?? '').trim().toLowerCase();
     const name = String(student.fullNameAr || student.fullName || '').trim();
-    outgoing = buildStudentMessage(name, message);
+    outgoing = buildStudentMessage(name, message, kind);
   } else {
     // «البطل»: الرسالة لولي الأمر لمشتركي Elite بس — والدعوة لازم تكون سارية
     if (String(student.subscriptionPlan ?? '') !== 'Elite') return fail(res, 403, 'not-elite');
     if (!invite || String(invite.status ?? '') === 'revoked') return fail(res, 409, 'no-parent');
     recipient = String(invite.email ?? '').trim().toLowerCase();
-    outgoing = buildParentMessage(message);
+    outgoing = buildParentMessage(message, kind);
   }
   if (!isEmail(recipient)) return fail(res, 404, 'no-email');
 
