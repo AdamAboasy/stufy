@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync, readFileSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { planRequestUrl, supportMailtoUrl, SUPPORT_EMAIL } from '../src/lib/plans.ts';
 
 const read = (path: string): string => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
@@ -12,7 +12,19 @@ test('share metadata is Arabic and present in the static HTML', () => {
   assert.match(html, /property="og:image" content="https:\/\/study-psi-ashen\.vercel\.app\/brand\/og-image\.png"/);
   assert.match(html, /name="twitter:card" content="summary_large_image"/);
   assert.equal((html.match(/name="description"/g) || []).length, 1);
-  assert.ok(existsSync(new URL('../public/brand/og-image.png', import.meta.url)));
+});
+
+test('share image is generated at build time from the embedded copy', () => {
+  // الصورة الثنائية مش في الريبو، فالبناء بيولّدها من نسخة base64 نصية.
+  // الاختبار بيتحقق من النسخة وخطوة التوليد بدل وجود الملف نفسه،
+  // عشان يعدي على CI في نسخة نضيفة قبل البناء.
+  const b64 = read('scripts/og-image.base64.txt').replace(/\s+/g, '');
+  const png = Buffer.from(b64, 'base64');
+  assert.ok(png.length > 10000, 'embedded share image should decode to a real file');
+  assert.deepEqual([...png.subarray(0, 8)], [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a], 'embedded share image should be a PNG');
+  const postbuild = read('scripts/postbuild.ts');
+  assert.match(postbuild, /og-image\.base64\.txt/);
+  assert.match(postbuild, /brand', 'og-image\.png'/);
 });
 
 test('landing hero explains value, guardian gating, FAQ and support email', () => {
