@@ -104,6 +104,25 @@ def apply(out, rules=None):
                 chs[idx]['l'].append(list(row))
                 stats['paged'] += 1
 
+    for rule in rules.get('lessonPages', []):
+        # تصحيح صفحات بالمكان (فصل/درس) بدل العنوان، لأن العنوان ممكن يتكرر
+        # جوه الكتاب فيتصحح الصف الغلط.
+        rec = out.get(rule['book'])
+        if not rec:
+            continue
+        chs = rec['chapters']
+        for fix in rule.get('pages', []):
+            ci, li = fix['chapter'], fix['lesson']
+            if ci >= len(chs) or li >= len(chs[ci]['l']):
+                continue
+            row = chs[ci]['l'][li]
+            row[1] = fix['from']
+            if len(row) > 2:
+                row[2] = fix['to']
+            else:
+                row.append(fix['to'])
+            stats['paged'] += 1
+
     for rule in rules.get('pageFixes', []):
         for ch, row in lessons(rule['book']):
             if (row[0] or '').strip() == rule.get('title', '').strip():
