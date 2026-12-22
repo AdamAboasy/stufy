@@ -2,15 +2,20 @@ import React, { useState } from 'react';
 import { useModalEscape } from '../../lib/useModalEscape';
 import { Student } from '../../types';
 import { Button, buttonClass } from '../ui/button';
-import { X, Mail, MessageCircle, Send, Users } from 'lucide-react';
+import { X, Mail, MessageCircle, Send, Users, Dices } from 'lucide-react';
 import { getCurrentIdToken } from '../../lib/authService';
 import { sendStudentMessage } from '../../lib/adminMessageApi';
 import { whatsappChatUrl, whatsappCanChat, whatsappIntlPhone } from '../../lib/whatsapp';
 import {
-  MESSAGE_TEMPLATES,
-  templateFor,
+  MESSAGE_TYPE_OPTIONS,
+  typeLabel,
   suggestMessageType,
-  type MessageTemplateType
+  messageContextFrom,
+  buildMessage,
+  pickVariantId,
+  isGeneratedMessage,
+  type MessageTemplateType,
+  type MessageGender
 } from '../../lib/messageTemplates';
 
 interface SendMessageModalProps {
@@ -144,12 +149,17 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
   onClose
 }) => {
   useModalEscape(isOpen, onClose);
-  const studentName = student.fullNameAr || student.fullName;
   // اقتراح من حالة الطالب (تسجيل حديث/لم يبدأ/نشاط وقف/اشتراك قرب يخلص)
-  // + نص القالب جاهز من أول فتح — الأدمن بيعدّله قبل الإرسال زي ما هو عايز
+  // + نص عامية مصرية جاهز من أول فتح — بيتعاد توليده لو الأدمن عايز
   const suggestion = suggestMessageType(student);
+  const [gender, setGender] = useState<MessageGender>(
+    student.gender === 'female' ? 'female' : 'male'
+  );
+  const [variantId, setVariantId] = useState<number>(() => pickVariantId(suggestion.type));
   const [kind, setKind] = useState<MessageTemplateType>(suggestion.type);
-  const [message, setMessage] = useState(() => templateFor(suggestion.type).build(studentName));
+  // سياق الرسالة: الاسم + الجنس + مستوى الطالب (مرحلة/نسبة خطة/أقوى مادة)
+  const ctx = messageContextFrom(student, gender);
+  const [message, setMessage] = useState(() => buildMessage(suggestion.type, variantId, ctx));
   const [state, setState] = useState<SendState>('idle');
   const [error, setError] = useState<string | null>(null);
 
@@ -167,13 +177,32 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
     setError(null);
   };
 
-  // النص لسه زي ما هو من القوالب (أو فاضي)؟ ⇒ نبدّله بنص النوع الجديد.
-  // الأدمن عدّله بإيده ⇒ نسيبه ويختار النوع (العنوان) بس — مانمسحش كلامه.
+  // النص لسه منقول من القوالب (أو فاضي)؟ ⇒ نبدّله. الأدمن عدّله بإيده ⇒
+  // نسيبه ويختار النوع (العنوان) بس — مانمسحش كلامه أبدًا.
   const pickType = (type: MessageTemplateType): void => {
     setKind(type);
-    const current = message.trim();
-    const untouched = !current || MESSAGE_TEMPLATES.some(t => t.build(studentName) === current);
-    if (untouched) setMessage(templateFor(type).build(studentName));
+    const id = pickVariantId(type);
+    setVariantId(id);
+    if (isGeneratedMessage(message, ctx)) setMessage(buildMessage(type, id, ctx));
+    resetStatus();
+  };
+
+  // «رسالة تانية 🔄»: نص مختلف لنوعه الحالي — إرادة صريحة فبيبدّل حتى لو
+  // الأدمن عدّل النص (الزرار بعيد عن الصندوق وفيه توضيح في الـtitle)
+  const regenerate = (): void => {
+    const id = pickVariantId(kind, variantId);
+    setVariantId(id);
+    setMessage(buildMessage(kind, id, ctx));
+    resetStatus();
+  };
+
+  // مذكر/مؤنث: مأخوذ من ملف الطالب وقابل للتبديل — النص بيتعاد بالجنس
+  // الجديد لو لسه منقول من القوالب
+  const pickGender = (next: MessageGender): void => {
+    if (next === gender) return;
+    const untouched = isGeneratedMessage(message, ctx);
+    setGender(next);
+    if (untouched) setMessage(buildMessage(kind, variantId, messageContextFrom(student, next)));
     resetStatus();
   };
 
@@ -246,13 +275,55 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
 
         {/* Body */}
         <div className="p-4 space-y-4">
-          {/* نوع الرسالة + الاقتراح الذكي */}
+          {/* نوع الرسالة + المذكر/المؤنث + إعادة التوليد + الاقتراح الذكي */}
           <div>
-            <span className="block text-sm font-bold text-slate-700 mb-1.5">
-              {isArabic ? 'نوع الرسالة' : 'Message type'}
-            </span>
+            <div className="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+              <span className="text-sm font-bold text-slate-700">
+                {isArabic ? 'نوع الرسالة' : 'Message type'}
+              </span>
+              <div className="flex items-center gap-1.5">
+                {/* مذكر/مؤنث — مأخوذ من ملف الطالب وقابل للتبديل */}
+                <div className="flex rounded-xl border border-slate-200 overflow-hidden">
+                  <button
+                    type="button"
+                    onClick={() => pickGender('male')}
+                    aria-pressed={gender === 'male'}
+                    className={`px-2.5 py-1.5 text-[11px] font-bold transition-colors ${
+                      gender === 'male'
+                        ? 'bg-brand-blue text-white'
+                        : 'bg-white text-slate-600 hover:bg-slate-50'
+                    }`}
+                  >
+                    {isArabic ? 'ذكر' : 'Male'}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => pickGender('female')}
+                    aria-pressed={gender === 'female'}
+                    className={`px-2.5 py-1.5 text-[11px] font-bold transition-colors ${
+                      gender === 'female'
+                        ? 'bg-brand-blue text-white'
+                        : 'bg-white text-slate-600 hover:bg-slate-50'
+                    }`}
+                  >
+                    {isArabic ? 'أنثى' : 'Female'}
+                  </button>
+                </div>
+                <Button
+                  size="sm"
+                  variant="secondary"
+                  onClick={regenerate}
+                  title={isArabic
+                    ? 'يكتب نص تاني لنوع ده (لو عدّلته بإيدك هيتبدّل)'
+                    : 'Write another draft for this type'}
+                >
+                  <Dices aria-hidden="true" className="w-3.5 h-3.5" />
+                  <span>{isArabic ? 'رسالة تانية' : 'Another draft'}</span>
+                </Button>
+              </div>
+            </div>
             <div className="flex flex-wrap gap-2">
-              {MESSAGE_TEMPLATES.map(t => (
+              {MESSAGE_TYPE_OPTIONS.map(t => (
                 <Button
                   key={t.type}
                   size="sm"
@@ -266,8 +337,8 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
             </div>
             <p className="text-[11px] text-slate-600 bg-blue-50 border border-blue-100 rounded-xl px-2.5 py-1.5 mt-2 leading-relaxed">
               💡 {isArabic
-                ? `مقترح لهذا الطالب: «${templateFor(suggestion.type).labelAr}» — ${suggestion.reasonAr}`
-                : `Suggested for this student: “${templateFor(suggestion.type).labelEn}” — ${suggestion.reasonEn}`}
+                ? `مقترح لهذا الطالب: «${typeLabel(suggestion.type, true)}» — ${suggestion.reasonAr}`
+                : `Suggested for this student: “${typeLabel(suggestion.type, false)}” — ${suggestion.reasonEn}`}
             </p>
           </div>
 
