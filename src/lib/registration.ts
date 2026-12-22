@@ -48,8 +48,9 @@ export const isValidEmail = (v: string): boolean => /^[^\s@]+@[^\s@]+\.[^\s@]{2,
 const hasArabic = (v: string) => /[؀-ۿ]/.test(v);
 const hasLatin = (v: string) => /[A-Za-z]/.test(v);
 
-const KNOWN_PLANS = ['Free', 'Basic', 'Pro', 'Elite'];
-const KNOWN_MONTHS = [1, 3, 6, 10, 12];
+// مصدّرة عشان tests/rulesContract.test.ts يقارنها بـfirestore.rules ويمنع الانزلاق
+export const KNOWN_PLANS = ['Free', 'Basic', 'Pro', 'Elite'];
+export const KNOWN_MONTHS = [1, 3, 6, 10, 12];
 
 /** خطوة من رابط أو مسودة: عدد صحيح ١-٤ بس، غير كده مفيش خطوة */
 export const parseRegStep = (raw: unknown): RegStep | null => {
