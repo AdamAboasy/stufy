@@ -738,6 +738,15 @@ test('الطالب بينشئ طلب دفع لنفسه بس — بالإيميل
   await assertSucceeds(setDoc(doc(as('stu1'), 'paymentRequests/req1'), payReq()));
 });
 
+test('كل المدد اللي التطبيق بيعرضها مقبولة: ١ و٣ و٦ و١٠ و١٢ شهر', async () => {
+  // التطبيق (src/lib/plans.ts) بيعرض 1/3/6/10/12، فالقواعد لازم تقبلها كلها —
+  // قبل كده كانت [1,6,12] بس، وأي طالب يختار ٣ أو ١٠ كان بياخد 403 ومش يقدر يدفع.
+  for (const months of [1, 3, 6, 10, 12]) {
+    await assertSucceeds(setDoc(doc(as('stu1'), `paymentRequests/req-m${months}`),
+      payReq({ id: `req-m${months}`, months })));
+  }
+});
+
 test('طلب بالإيميل الغلط أو لطالب تاني أو بحالة جاهزة مرفوض', async () => {
   await assertFails(setDoc(doc(as('stu1'), 'paymentRequests/r2'), payReq({ id: 'r2', email: 'other@x.com' })));
   await assertFails(setDoc(doc(as('stu1'), 'paymentRequests/r3'), payReq({ id: 'r3', studentId: 'stu3' })));
