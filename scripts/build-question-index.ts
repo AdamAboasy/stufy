@@ -134,9 +134,16 @@ const main = (): void => {
   const summary = `${rows.length} بنك · ${lessons} درس · ${questions} سؤال · المانيفست ${(Buffer.byteLength(text) / 1024).toFixed(0)} كيلو`;
   if (problems > 0) console.warn(`[questions:index] تنبيه: ${problems} مشكلة في البنوك (شوف validateBank)`);
 
+  // أرقام الموقع لقسم التعريفية: ملف صغير (٣ أرقام) يتقري من الواجهة مباشرة
+  // من غير ما تنزّل المانيفست ٥٧٥ كيلو في أول تحميل. بيتحدّث مع كل بناء.
+  // برّا مجلد البنوك عشان readBanks وفحوصات المانيفست ما يتعاملوش معاه كبنك.
+  const totalsPath = join('src/data', 'siteTotals.json');
+  const totalsText = `${JSON.stringify({ banks: rows.length, lessons, questions })}\n`;
+  const totalsStale = !existsSync(totalsPath) || readFileSync(totalsPath, 'utf8') !== totalsText;
+
   if (check) {
-    if (manifestStale) {
-      console.error(`[questions:index] ${MANIFEST_PATH} مش مطابق لملفات البنوك.`);
+    if (manifestStale || totalsStale) {
+      console.error(`[questions:index] ${manifestStale ? MANIFEST_PATH : totalsPath} مش مطابق لملفات البنوك.`);
       console.error('[questions:index] شغّل: npm run questions:index');
       process.exit(1);
     }
@@ -145,6 +152,7 @@ const main = (): void => {
   }
 
   if (manifestStale) writeFileSync(MANIFEST_PATH, text);
+  if (totalsStale) writeFileSync(totalsPath, totalsText);
   if (!existsSync(PUB_DIR)) mkdirSync(PUB_DIR, { recursive: true });
   if (stale.includes(publicManifest)) writeFileSync(publicManifest, text);
   for (const { file } of banks) {
