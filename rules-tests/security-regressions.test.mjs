@@ -55,8 +55,10 @@ test('كود شهر واحد مايفتحش اشتراك لحد ٢٠٩٩', async
 test('كود شهر واحد بيدي شهر، وكود سنة بيدي سنة', async () => {
   const month = as('stu1');
   const b1 = writeBatch(month);
+  // stu1 عنده اشتراك ساري بينتهي بعد ٣٠ يوم، والعميل (activationService) بيحسب
+  // من تاريخ الانتهاء الحالي لما يكون لسه ساري، فشهر = +٦٠ يوم من دلوقتي.
   b1.update(doc(month, 'students/stu1'), {
-    subscriptionPlan: 'Pro', subscriptionExpiryDate: iso(Date.now() + 30 * DAY),
+    subscriptionPlan: 'Pro', subscriptionExpiryDate: iso(Date.now() + 60 * DAY),
     activationHistory: [{ code: 'M1' }, { code: 'OLD' }]
   });
   b1.update(doc(month, 'activationCodes/M1'), { status: 'Redeemed', redeemedByUid: 'stu1' });
@@ -180,8 +182,9 @@ test('الكود مايتحرقش لوحده ومايقبلش حقول زياد�
   // والشكل الحقيقي للتطبيق (assignedStudentId/Name + redeemedAt) بيعدي
   const ok = as('stu1');
   const b2 = writeBatch(ok);
+  // نفس حساب العميل: الاشتراك الساري بيتراكم عليه الشهر (+٦٠ يوم)
   b2.update(doc(ok, 'students/stu1'), {
-    subscriptionPlan: 'Pro', subscriptionExpiryDate: iso(Date.now() + 30 * DAY),
+    subscriptionPlan: 'Pro', subscriptionExpiryDate: iso(Date.now() + 60 * DAY),
     activationHistory: [{ code: 'M1' }, { code: 'OLD' }]
   });
   b2.update(doc(ok, 'activationCodes/M1'), {
