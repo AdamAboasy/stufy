@@ -6,6 +6,12 @@ import { X, Mail, MessageCircle, Send, Users } from 'lucide-react';
 import { getCurrentIdToken } from '../../lib/authService';
 import { sendStudentMessage } from '../../lib/adminMessageApi';
 import { whatsappChatUrl, whatsappCanChat, whatsappIntlPhone } from '../../lib/whatsapp';
+import {
+  MESSAGE_TEMPLATES,
+  templateFor,
+  suggestMessageType,
+  type MessageTemplateType
+} from '../../lib/messageTemplates';
 
 interface SendMessageModalProps {
   student: Student;
@@ -138,7 +144,12 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
   onClose
 }) => {
   useModalEscape(isOpen, onClose);
-  const [message, setMessage] = useState('');
+  const studentName = student.fullNameAr || student.fullName;
+  // اقتراح من حالة الطالب (تسجيل حديث/لم يبدأ/نشاط وقف/اشتراك قرب يخلص)
+  // + نص القالب جاهز من أول فتح — الأدمن بيعدّله قبل الإرسال زي ما هو عايز
+  const suggestion = suggestMessageType(student);
+  const [kind, setKind] = useState<MessageTemplateType>(suggestion.type);
+  const [message, setMessage] = useState(() => templateFor(suggestion.type).build(studentName));
   const [state, setState] = useState<SendState>('idle');
   const [error, setError] = useState<string | null>(null);
 
@@ -156,6 +167,16 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
     setError(null);
   };
 
+  // النص لسه زي ما هو من القوالب (أو فاضي)؟ ⇒ نبدّله بنص النوع الجديد.
+  // الأدمن عدّله بإيده ⇒ نسيبه ويختار النوع (العنوان) بس — مانمسحش كلامه.
+  const pickType = (type: MessageTemplateType): void => {
+    setKind(type);
+    const current = message.trim();
+    const untouched = !current || MESSAGE_TEMPLATES.some(t => t.build(studentName) === current);
+    if (untouched) setMessage(templateFor(type).build(studentName));
+    resetStatus();
+  };
+
   const sendEmail = async (to: 'student' | 'parent') => {
     if (!text) {
       setError('empty');
@@ -170,7 +191,7 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
         setState('idle');
         return;
       }
-      const result = await sendStudentMessage(token, { studentId: student.id, to, message: text });
+      const result = await sendStudentMessage(token, { studentId: student.id, to, message: text, kind });
       if (result.ok) {
         setState('sent');
       } else {
@@ -225,6 +246,31 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
 
         {/* Body */}
         <div className="p-4 space-y-4">
+          {/* نوع الرسالة + الاقتراح الذكي */}
+          <div>
+            <span className="block text-sm font-bold text-slate-700 mb-1.5">
+              {isArabic ? 'نوع الرسالة' : 'Message type'}
+            </span>
+            <div className="flex flex-wrap gap-2">
+              {MESSAGE_TEMPLATES.map(t => (
+                <Button
+                  key={t.type}
+                  size="sm"
+                  variant={kind === t.type ? 'primary' : 'secondary'}
+                  onClick={() => pickType(t.type)}
+                  className={kind === t.type ? 'ring-2 ring-brand-blue/40' : ''}
+                >
+                  {isArabic ? t.labelAr : t.labelEn}
+                </Button>
+              ))}
+            </div>
+            <p className="text-[11px] text-slate-600 bg-blue-50 border border-blue-100 rounded-xl px-2.5 py-1.5 mt-2 leading-relaxed">
+              💡 {isArabic
+                ? `مقترح لهذا الطالب: «${templateFor(suggestion.type).labelAr}» — ${suggestion.reasonAr}`
+                : `Suggested for this student: “${templateFor(suggestion.type).labelEn}” — ${suggestion.reasonEn}`}
+            </p>
+          </div>
+
           <div>
             <label className="block text-sm font-bold text-slate-700 mb-1.5" htmlFor="admin-message-body">
               {isArabic ? 'نص الرسالة' : 'Message'}
