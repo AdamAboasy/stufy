@@ -193,6 +193,8 @@ test('audit logs: students may only write STUDENT-sourced entries; nobody edits'
   await assertSucceeds(setDoc(doc(as('stu1'), 'auditLogs/l1'), log));
   await assertFails(setDoc(doc(as('stu1'), 'auditLogs/l3'), { ...log, extra: 'x' }));
   await assertFails(setDoc(doc(as('stu1'), 'auditLogs/l4'), { ...log, reason: 'x'.repeat(500) }));
+  await assertFails(setDoc(doc(as('stu1'), 'auditLogs/l5'), { ...log, oldValue: 'x'.repeat(500) }));
+  await assertFails(setDoc(doc(as('stu1'), 'auditLogs/l6'), { ...log, studentName: 'x'.repeat(300) }));
   await assertFails(setDoc(doc(as('stu1'), 'auditLogs/l2'), { actionSource: 'ADMIN' }));
   await assertFails(getDoc(doc(as('stu1'), 'auditLogs/l1')));
   await assertFails(updateDoc(doc(as('root'), 'auditLogs/l1'), { x: 1 }));
@@ -824,4 +826,44 @@ test('الحذف للأدمن العلوي بس (مسار «حذف كل البي
   await assertFails(deleteDoc(doc(as('adm'), 'paymentRequests/req1')));
   await assertFails(deleteDoc(doc(as('stu1'), 'paymentRequests/req1')));
   await assertSucceeds(deleteDoc(doc(as('root'), 'paymentRequests/req1')));
+});
+
+test('قياس الأحداث: الشكل الشائع بيتسجّل للزوار والقيم المكبّرة أو الغريبة مرفوضة', async () => {
+  const base = { event: 'entry_view', anonId: 'anon1', day: '2026-12-22', at: serverTimestamp() };
+  await assertSucceeds(setDoc(doc(anon(), 'events/e1'), { ...base, params: { lang: 'ar' } }));
+  await assertSucceeds(setDoc(doc(anon(), 'events/e2'), { ...base, params: {} }));
+  await assertSucceeds(
+    setDoc(doc(as('stu1'), 'events/e3'), {
+      ...base, event: 'session_done', params: { chapter: 'أجزاء الكلام', minutes: 45, completed: true }
+    })
+  );
+  // نص أطول من السقف64 حرف
+  await assertFails(setDoc(doc(anon(), 'events/e4'), { ...base, params: { lang: 'x'.repeat(500) } }));
+  // مفتاح خارج القائمة البيضاء
+  await assertFails(setDoc(doc(anon(), 'events/e5'), { ...base, params: { evil: 'x' } }));
+  // قيمة مركّبة (قائمة) مرفوضة
+  await assertFails(setDoc(doc(anon(), 'events/e6'), { ...base, params: { lang: ['a'] } }));
+  // حدث خارج القائمة البيضاء
+  await assertFails(setDoc(doc(anon(), 'events/e7'), { ...base, event: 'not_a_real_event' }));
+});
+
+test('اشتراك الجهاز: الشكل المعروف بس — توكن ومنصة ووقت ومن غير حقول زيادة', async () => {
+  const token = 'f'.repeat(160);
+  await assertSucceeds(
+    setDoc(doc(as('stu1'), 'students/stu1/devices/d1'), { token, platform: 'web', createdAt: serverTimestamp() })
+  );
+  await assertFails(
+    setDoc(doc(as('stu1'), 'students/stu1/devices/d2'), { token, platform: 'web', createdAt: serverTimestamp(), extra: 1 })
+  );
+  await assertFails(
+    setDoc(doc(as('stu1'), 'students/stu1/devices/d3'), { token, platform: 'windows', createdAt: serverTimestamp() })
+  );
+  await assertFails(
+    setDoc(doc(as('stu1'), 'students/stu1/devices/d4'), { token: 'x'.repeat(600), platform: 'web', createdAt: serverTimestamp() })
+  );
+  // حد تاني مايكتبش على جهاز الطالب ده
+  await assertFails(
+    setDoc(doc(as('stu3'), 'students/stu1/devices/d5'), { token, platform: 'web', createdAt: serverTimestamp() })
+  );
+  await assertSucceeds(deleteDoc(doc(as('stu1'), 'students/stu1/devices/d1')));
 });

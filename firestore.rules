@@ -428,9 +428,18 @@ service cloud.firestore {
 
       allow delete: if isSuperAdmin();
 
-      // أجهزة التذكير: اشتراك الجهاز بيخص صاحبه بس، ومفيش تعديل عليه بعد ما يتكتب
+      // أجهزة التذكير: اشتراك الجهاز بيخص صاحبه بس، ومفيش تعديل عليه بعد ما يتكتب.
+      // الشكل المعروف من notifications.ts: توكن FCM + منصة + لحظة الكتابة —
+      // من غير السقف ده الطالب كان يقدر يكتب مستندات ميجابايت بلا حد في مساره.
       match /devices/{deviceId} {
-        allow read, create, delete: if isSelf(studentId);
+        allow read, delete: if isSelf(studentId);
+        allow create: if isSelf(studentId)
+                      && request.resource.data.keys().hasOnly(['token', 'platform', 'createdAt'])
+                      && request.resource.data.token is string
+                      && request.resource.data.token.size() > 0
+                      && request.resource.data.token.size() <= 400
+                      && request.resource.data.platform in ['ios', 'web']
+                      && request.resource.data.createdAt == request.time;
         allow update: if false;
       }
     }
@@ -446,6 +455,40 @@ service cloud.firestore {
       allow write: if isAdmin();
     }
 
+    // معاملات القياس مقفولة: مفاتيح القائمة البيضاء بس (اتحاد EVENT_PARAMS في
+    // src/lib/analyticsEvents.ts — والتايزت في tests/rulesContract.test.ts)، وكل
+    // قيمة عدد/منطقي/نص ≤64 حرف (cleanParams بيقصّ على 60 — سقف هنا بهامش).
+    // المسار مفتوح للزوار (قمة الفانل قبل الدخول)، فمن غير السقف ده أي زائر
+    // كان يقدر يكتب مستندات ميجابايت ويحرق مساحة وكتباة Firestore بتاعة المشروع.
+    function paramOk(value, maxChars) {
+      return value == null
+        || value is number
+        || value is bool
+        || (value is string && value.size() <= maxChars);
+    }
+
+    function paramsOk(params) {
+      return params is map
+        && params.keys().hasOnly(['lang', 'step', 'kind', 'plan', 'months', 'stage',
+                                  'subject', 'subjects', 'hours', 'needed_hours', 'chapter',
+                                  'minutes', 'completed', 'days_since', 'from'])
+        && paramOk(params.get('lang', null), 64)
+        && paramOk(params.get('step', null), 64)
+        && paramOk(params.get('kind', null), 64)
+        && paramOk(params.get('plan', null), 64)
+        && paramOk(params.get('months', null), 64)
+        && paramOk(params.get('stage', null), 64)
+        && paramOk(params.get('subject', null), 64)
+        && paramOk(params.get('subjects', null), 64)
+        && paramOk(params.get('hours', null), 64)
+        && paramOk(params.get('needed_hours', null), 64)
+        && paramOk(params.get('chapter', null), 64)
+        && paramOk(params.get('minutes', null), 64)
+        && paramOk(params.get('completed', null), 64)
+        && paramOk(params.get('days_since', null), 64)
+        && paramOk(params.get('from', null), 64);
+    }
+
     match /events/{eventId} {
       allow read: if isAdmin();
       allow create: if request.resource.data.keys().hasOnly(['event', 'anonId', 'day', 'params', 'at'])
@@ -458,6 +501,7 @@ service cloud.firestore {
                     && request.resource.data.anonId.size() <= 40
                     && request.resource.data.day is string
                     && request.resource.data.day.size() == 10
+                    && paramsOk(request.resource.data.params)
                     && request.resource.data.at == request.time;
       allow update: if false;
       allow delete: if isSuperAdmin();
@@ -475,6 +519,10 @@ service cloud.firestore {
                              'studentName', 'actionSource', 'changedField', 'oldValue', 'newValue', 'reason', 'timestamp'])
                         && request.resource.data.get('reason', '').size() < 400
                         && request.resource.data.get('newValue', '').size() < 400
+                        && request.resource.data.get('oldValue', '').size() < 400
+                        && request.resource.data.get('studentName', '').size() < 160
+                        && request.resource.data.get('adminName', '').size() < 160
+                        && request.resource.data.get('changedField', '').size() < 64
                         // السجل مربوط بصاحبه: adminId لازم يكون هو أو SYSTEM-AUTH،
                         // والهدف لازم يكون ملفه هو (studentId) أو uid بتاعه
                         && (request.resource.data.get('adminId', '') == 'SYSTEM-AUTH'
@@ -670,8 +718,11 @@ service cloud.firestore {
 
     // ---- طلبات الاشتراك «حوّل وارفع الإثبات» (الفجوة 3) ----
     // الطالب يقرأ طلبه هو وينشئ طلب واحد هو بس؛ الإدارة تقرأ كلها وتحدد.
-    // السعر موقوف في القواعد على نفس جدول الأسعار (Basic/Pro/Elite × 1/6/12)
-    // عشان ما ينفعش يتسجّل طلب بسعر مكتوب بإيد.
+    // الباقة والمدة مقفولين على قيم التطبيق (SELLABLE_PLANS × DURATIONS)
+    // والتايزت في tests/rulesContract.test.ts بيمنع أي انزلاق بين القائمتين
+    // (كانت [1,6,12] وبقت [1,3,6,10,12] في PR #131). السعر رقم موجب فقط —
+    // مش جدول مكرر هنا عشان التسعير يتغيّر من مكان واحد — ومطابقة المبلغ
+    // الفعلي للتحويل بتحققها الإدارة نفسها قبل الموافقة.
     match /paymentRequests/{requestId} {
       allow get: if isAdmin() || (signedIn() && resource.data.studentId == request.auth.uid);
       allow list: if isAdmin();
