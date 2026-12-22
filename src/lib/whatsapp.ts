@@ -1,12 +1,17 @@
 /**
  * روابط واتساب مباشرة لرقم معيّن — الواتساب بيفتح المحادثة بنص جاهز
- * (من غير ما حد يكتبه). الرقم بيتطاهر للصيغة الدولية بمصر افتراضيًا:
+ * (من غير ما حد يكتبه). الرقم بيتطهر للصيغة الدولية بمصر افتراضيًا:
  * 010… → 2010…، و+20/0020 زي ما هي.
+ *
+ * `cleanPhone` من registration بيعمل نفس تنظيف حفظ التسجيل: أرقام عربية
+ * (٠١٢…) بتصبح لاتينية والمسافات/الشرطات بتشال — عشان رقم اتكتب بإيد
+ * (أو اتعمله edit من الأدمن) مايقفلش زرار الواتساب بصمت.
  */
+import { cleanPhone } from './registration';
 
 /** أرقام مصرية بادئة بصفر (01012345678) أو بصيغة دولية → صيغة wa.me */
 export const whatsappIntlPhone = (phone: string): string => {
-  const digits = String(phone).replace(/[^\d]/g, '');
+  const digits = cleanPhone(String(phone ?? '')).replace(/[^\d]/g, '');
   if (digits.startsWith('00')) return digits.slice(2);
   if (digits.startsWith('20')) return digits;
   if (digits.startsWith('0')) return `20${digits.slice(1)}`;

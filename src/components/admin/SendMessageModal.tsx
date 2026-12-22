@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
 import { useModalEscape } from '../../lib/useModalEscape';
 import { Student } from '../../types';
-import { Button } from '../ui/button';
+import { Button, buttonClass } from '../ui/button';
 import { X, Mail, MessageCircle, Send, Users } from 'lucide-react';
 import { getCurrentIdToken } from '../../lib/authService';
 import { sendStudentMessage } from '../../lib/adminMessageApi';
-import { whatsappChatUrl, whatsappCanChat } from '../../lib/whatsapp';
+import { whatsappChatUrl, whatsappCanChat, whatsappIntlPhone } from '../../lib/whatsapp';
 
 interface SendMessageModalProps {
   student: Student;
@@ -52,23 +52,39 @@ const ChannelButton: React.FC<{
   disabled?: boolean;
   busy?: boolean;
   disabledTitle?: string;
+  /** للواتساب: لينك <a> حقيقي — المتصفح مايمنعهوش أبدًا (window.open كان ممكن يتسد بصمت) */
+  href?: string;
   onClick: () => void;
-}> = ({ channel, label, disabled, busy, disabledTitle, onClick }) => (
-  <Button
-    variant={channel === 'email' ? 'primary' : 'secondary'}
-    disabled={disabled || busy}
-    onClick={onClick}
-    className="flex-1"
-    title={disabled ? disabledTitle : undefined}
-  >
-    {channel === 'email' ? (
-      <Mail aria-hidden="true" className="w-4 h-4" />
-    ) : (
-      <MessageCircle aria-hidden="true" className="w-4 h-4" />
-    )}
-    <span>{label}</span>
-  </Button>
-);
+}> = ({ channel, label, disabled, busy, disabledTitle, href, onClick }) => {
+  const icon = channel === 'email'
+    ? <Mail aria-hidden="true" className="w-4 h-4" />
+    : <MessageCircle aria-hidden="true" className="w-4 h-4" />;
+  if (channel === 'whatsapp' && href && !disabled && !busy) {
+    return (
+      <a
+        href={href}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={buttonClass('secondary', 'md', 'flex-1')}
+      >
+        {icon}
+        <span>{label}</span>
+      </a>
+    );
+  }
+  return (
+    <Button
+      variant={channel === 'email' ? 'primary' : 'secondary'}
+      disabled={disabled || busy}
+      onClick={onClick}
+      className="flex-1"
+      title={disabled ? disabledTitle : undefined}
+    >
+      {icon}
+      <span>{label}</span>
+    </Button>
+  );
+};
 
 /** بطاقة مستلم (اسم + بيانات تواصل + أزرار القنوات) — مستوى ملف */
 const RecipientCard: React.FC<{
@@ -76,7 +92,11 @@ const RecipientCard: React.FC<{
   lines: Array<{ value: string; ltr?: boolean }>;
   children: React.ReactNode;
   missing?: string;
-}> = ({ title, lines, children, missing }) => (
+  /** تنبيه تحت البيانات (رقم ناقص مثلًا) */
+  note?: string;
+  /** سطر صغير wa.me/… لإظهار الرقم النهائي اللي هيفتح بيه */
+  waLine?: string;
+}> = ({ title, lines, children, missing, note, waLine }) => (
   <div className="rounded-2xl border border-slate-200 bg-slate-50/60 p-3 sm:p-4">
     <div className="flex items-center gap-2 mb-2">
       <Users aria-hidden="true" className="w-4 h-4 text-slate-500" />
@@ -85,13 +105,21 @@ const RecipientCard: React.FC<{
     {missing ? (
       <p className="text-xs text-slate-500 mb-1">{missing}</p>
     ) : (
-      <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-600 mb-3">
+      <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-600 mb-1">
         {lines.map((line, i) => (
           <span key={`${i}-${line.value}`} dir={line.ltr ? 'ltr' : undefined} className="font-mono">
             {line.value || '—'}
           </span>
         ))}
       </div>
+    )}
+    {waLine && (
+      <div className="text-[11px] text-slate-400 font-mono mb-2" dir="ltr">{waLine}</div>
+    )}
+    {note && (
+      <p className="text-[11px] text-amber-700 bg-amber-50 border border-amber-200 rounded-lg px-2 py-1 mb-2">
+        {note}
+      </p>
     )}
     <div className="flex gap-2">{children}</div>
   </div>
@@ -170,6 +198,12 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
   };
 
   const disabledTitle = isArabic ? 'مافيش بيانات تواصل كافية' : 'Missing contact info';
+  // لينك الواتساب بيتحدّث مع كل حرف في النص — ولما النص فاضي الزرار بيرجّع
+  // رسالة «اكتب النص الأول» بدل ما يفتح محادثة فاضية
+  const waHref = (phone: string): string | undefined =>
+    text && whatsappCanChat(phone) ? whatsappChatUrl(phone, text) : undefined;
+  const waLineOf = (phone: string): string | undefined =>
+    whatsappCanChat(phone) ? `wa.me/${whatsappIntlPhone(phone)}` : undefined;
 
   return (
     <div className="fixed inset-0 z-[60] overflow-y-auto bg-slate-900/30 backdrop-blur-sm flex items-start justify-center p-2 sm:p-4 md:p-6 animate-in fade-in duration-150">
@@ -219,6 +253,12 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
               { value: student.email },
               { value: studentPhone, ltr: true }
             ]}
+            waLine={waLineOf(studentPhone)}
+            note={!studentPhone
+              ? (isArabic
+                ? 'مافيش رقم موبايل مسجّل للطالب — افتح «تعديل البيانات» وأضفه عشان الواتساب يشتغل.'
+                : 'No mobile number on file — add it via “Edit Student” to enable WhatsApp.')
+              : undefined}
           >
             <ChannelButton
               channel="email"
@@ -233,6 +273,7 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
               disabled={!whatsappCanChat(studentPhone)}
               busy={state === 'sending'}
               disabledTitle={disabledTitle}
+              href={waHref(studentPhone)}
               onClick={() => openWhatsApp(studentPhone)}
               label={isArabic ? 'واتساب للطالب' : 'WhatsApp student'}
             />
@@ -247,6 +288,12 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
                   { value: invite.email },
                   { value: parentPhone, ltr: true }
                 ]}
+                waLine={waLineOf(parentPhone)}
+                note={!parentPhone
+                  ? (isArabic
+                    ? 'مافيش رقم واتساب في دعوة ولي الأمر — الطالب يقدر يضيفه من دعوة ولي الأمر.'
+                    : 'No WhatsApp number in the guardian invite — the student can add it there.')
+                  : undefined}
               >
                 <ChannelButton
                   channel="email"
@@ -261,6 +308,7 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
                   disabled={!whatsappCanChat(parentPhone)}
                   busy={state === 'sending'}
                   disabledTitle={disabledTitle}
+                  href={waHref(parentPhone)}
                   onClick={() => openWhatsApp(parentPhone)}
                   label={isArabic ? 'واتساب لولي الأمر' : 'WhatsApp guardian'}
                 />
