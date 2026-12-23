@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { bankSubjectsFor, banksForStudent, effectiveSubjectIds, partsOf } from '../src/lib/studentBanks.ts';
 import type { BankMeta, Manifest } from '../src/lib/questionIndex.ts';
@@ -11,6 +11,27 @@ const banks = manifest.banks;
 
 const total = (list: BankMeta[]): number => list.reduce((n, bank) => n + bank.questions, 0);
 const subjects = (list: BankMeta[]): string[] => list.map(bank => partsOf(bank.bookKey).subject);
+
+// الأرقام بتتحسب من ملفات البنوك نفسها، مش رقم مكتوب بإيد. الرقم الثابت كان
+// بيوقّع التست مع كل دفعة أسئلة، وما كانش بيحمي حاجة: البنك بيتغيّر والقيمة
+// بتتحدّث يدوي. اللي بيتأكد هنا إن الفلتر بيختار البنوك الصح (العدد والمواد)،
+// وإن فهرس المانيفست مطابق للملفات.
+const fileQuestions = (() => {
+  const map = new Map<string, number>();
+  for (const name of readdirSync(DIR)) {
+    if (!name.endsWith('.json') || name === 'manifest.json') continue;
+    const bank = JSON.parse(readFileSync(join(DIR, name), 'utf8')) as { bookKey?: string; questions?: unknown[] };
+    if (bank.bookKey) map.set(bank.bookKey, bank.questions?.length ?? 0);
+  }
+  return map;
+})();
+
+const fileTotal = (list: BankMeta[]): number =>
+  list.reduce((n, bank) => {
+    const count = fileQuestions.get(bank.bookKey);
+    assert.notEqual(count, undefined, `البنك ${bank.bookKey} مش موجود كملف في ${DIR}`);
+    return n + (count as number);
+  }, 0);
 
 /**
  * الباج اللي آدم بلّغ عنه ١٨/١٢: طالب اختار مواده وشاف أسئلة كل مواد المرحلة.
@@ -24,12 +45,12 @@ test('تالتة عام علمي: بنوك مواده بس — ٨ بنوك / ١�
     subjectIds: ['arabic', 'english', 'biology', 'chemistry', 'physics', 'geology']
   });
   assert.equal(picked.length, 11);
-  assert.equal(total(picked), 19163);
+  assert.equal(total(picked), fileTotal(picked));
 
   // اللي كان بيحصل قبل الإصلاح: المرحلة كلها
   const stageOnly = banksForStudent(banks, { stageId: 'sec-3', system: 'general' });
   assert.equal(stageOnly.length, 31);
-  assert.equal(total(stageOnly), 30796);
+  assert.equal(total(stageOnly), fileTotal(stageOnly));
 
   assert.deepEqual([...new Set(subjects(picked))].sort(), ['arabic', 'biology', 'chemistry', 'english', 'physics']);
   for (const stranger of ['math-pure', 'math-applied', 'statistics', 'psychology', 'national-ed', 'ict']) {
@@ -44,7 +65,7 @@ test('رياضة تالتة: اختيار «math» يطلع math-pure بس، م�
     subjectIds: ['arabic', 'english', 'math', 'chemistry', 'physics']
   });
   assert.equal(picked.length, 11);
-  assert.equal(total(picked), 22570);
+  assert.equal(total(picked), fileTotal(picked));
   assert.deepEqual([...new Set(subjects(picked))].sort(), ['arabic', 'chemistry', 'english', 'math-pure', 'physics']);
   assert.ok(!subjects(picked).includes('math-applied'));
 });
@@ -52,20 +73,20 @@ test('رياضة تالتة: اختيار «math» يطلع math-pure بس، م�
 test('رياضة تانية ثانوي: العائلة كلها بتفضل (المنهج بيعتبرها مادة واحدة)', () => {
   const picked = banksForStudent(banks, { stageId: 'sec-2', system: 'general', subjectIds: ['math'] });
   assert.equal(picked.length, 5);
-  assert.equal(total(picked), 1786);
+  assert.equal(total(picked), fileTotal(picked));
   assert.deepEqual([...new Set(subjects(picked))].sort(), ['math-applied', 'math-general', 'math-pure']);
 });
 
 test('«arabic» مش بتسحب «arabic-grammar»', () => {
   const picked = banksForStudent(banks, { stageId: 'sec-2', system: 'general', subjectIds: ['arabic'] });
   assert.equal(picked.length, 1);
-  assert.equal(total(picked), 816);
+  assert.equal(total(picked), fileTotal(picked));
 });
 
 test('نسخ اللغة بتفضل كلها للمادة المختارة (تالتة أحياء: ar + en + fr)', () => {
   const picked = banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: ['biology'] });
   assert.equal(picked.length, 3);
-  assert.equal(total(picked), 566);
+  assert.equal(total(picked), fileTotal(picked));
   assert.deepEqual(picked.map(bank => partsOf(bank.bookKey).track).sort(), ['ar', 'en', 'fr']);
 });
 
@@ -73,7 +94,7 @@ test('مادة في المنهج ومالهاش بنك مش بتفضّي الق�
   assert.equal(banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: ['geology'] }).length, 0);
   const withArabic = banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: ['geology', 'arabic'] });
   assert.equal(withArabic.length, 1);
-  assert.equal(total(withArabic), 2758);
+  assert.equal(total(withArabic), fileTotal(withArabic));
   // إنجليزي تالتة: مفيش بنك إنجليزي للمرحلة، فبيفضل العربي بس
   const englishToo = banksForStudent(banks, {
     stageId: 'sec-3',
@@ -86,7 +107,7 @@ test('مادة في المنهج ومالهاش بنك مش بتفضّي الق�
 test('subjectIds فاضية = نفس سلوك المسار القديم بالظبط (١٩,٨٤٦ و١٨,٥٣٤)', () => {
   const noSubjects = banksForStudent(banks, { stageId: 'sec-3', system: 'general', secondLanguage: 'english' });
   assert.equal(noSubjects.length, 29);
-  assert.equal(total(noSubjects), 30488);
+  assert.equal(total(noSubjects), fileTotal(noSubjects));
 
   const islamic = banksForStudent(banks, {
     stageId: 'sec-3',
@@ -95,13 +116,13 @@ test('subjectIds فاضية = نفس سلوك المسار القديم بالظ
     religiousEducation: 'islamic'
   });
   assert.equal(islamic.length, 28);
-  assert.equal(total(islamic), 29177);
+  assert.equal(total(islamic), fileTotal(islamic));
 });
 
 test('النظام والمرحلة لسه بيفلتروا: أزهر تانية ١٢ بنك / ٣,٨٦٠', () => {
   const azhar = banksForStudent(banks, { stageId: 'sec-2', system: 'azhar' });
   assert.equal(azhar.length, 12);
-  assert.equal(total(azhar), 3826);
+  assert.equal(total(azhar), fileTotal(azhar));
 });
 
 test('طالب من غير مسار: بنوك عام بس — نفس صف «عام»، مش اتحاد النظامين', () => {
@@ -126,7 +147,7 @@ test('طالب من غير مسار: بنوك عام بس — نفس صف «عا
   // نفس الحاجة لما النظام يتبعت null صريح (الحساب القديم من غير academicPath)
   const sec2 = banksForStudent(banks, { stageId: 'sec-2', system: null });
   assert.equal(sec2.length, 26);
-  assert.equal(total(sec2), 10457);
+  assert.equal(total(sec2), fileTotal(sec2));
   assert.notEqual(total(sec2), 26743); // الاتحاد اللي كان بيحصل قبل الإصلاح
 });
 
@@ -178,7 +199,7 @@ test('حد المواد في الباقة بيقصّ اختيار الطالب: 
   const free = banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: chosen, maxSubjects: 2 });
   assert.deepEqual([...new Set(subjects(free))].sort(), ['arabic', 'chemistry']);
   // ٩٣٨ عربي تالتة + ٤٧٦٨ بنك الكيمياء + ٢٣٦ بنك كيمياء مندليف ج١ المنفصل
-  assert.equal(total(free), 5389 + 5090 + 236);
+  assert.equal(total(free), fileTotal(free));
 
   // شاطر ٤ مواد: الاختيار كله بيفضل
   const basic = banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: chosen, maxSubjects: 4 });
@@ -201,4 +222,9 @@ test('القص بيحافظ على ترتيب اختيار الطالب', () => 
   assert.deepEqual(effectiveSubjectIds(['physics', 'arabic'], Infinity), ['physics', 'arabic']);
   assert.deepEqual(effectiveSubjectIds([], 2), []);
   assert.deepEqual(effectiveSubjectIds(['  ', 'arabic'], 2), ['arabic']);
+});
+
+test('فهرس المانيفست مطابق لملفات البنوك: عدد الأسئلة في الفهرس = عدده في الملف', () => {
+  const mismatched = banks.filter(bank => fileQuestions.get(bank.bookKey) !== bank.questions);
+  assert.deepEqual(mismatched.map(bank => bank.bookKey), []);
 });
