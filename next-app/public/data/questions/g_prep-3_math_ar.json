@@ -1869,13 +1869,17 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|1#52",
+   "id": "g|prep-3|math|ar|1#65",
    "lessonId": "g|prep-3|math|ar|1",
-   "format": "open",
-   "prompt": "إذا كان 2^x = 2^y فإن:",
-   "answer": "x = y",
+   "format": "mcq",
+   "prompt": "إذا كان 2^x = 2^y فإن x = y.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
    "generated": true,
-   "sourcePage": 11,
+   "sourcePage": 10,
    "source": "authored"
   },
   {
@@ -1975,132 +1979,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|1#59",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "mcq",
-   "prompt": "حل المعادلة 2^x = 32 هو x = 5.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 7,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#60",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "mcq",
-   "prompt": "حل المعادلة 3^x = 27 هو x = 4.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 7,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#61",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "mcq",
-   "prompt": "حل المعادلة 4^x = 8 هو x = 3/2.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 8,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#62",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "mcq",
-   "prompt": "لحل معادلة أسية نوحّد الأساس في الطرفين.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 8,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#63",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "mcq",
-   "prompt": "حل المعادلة (1/2)^x = 8 هو x = -3.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 9,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#64",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "mcq",
-   "prompt": "حل المعادلة 2^x = 1/8 هو x = 3.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 9,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#65",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "mcq",
-   "prompt": "إذا كان 2^x = 2^y فإن x = y.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 10,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#66",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "mcq",
-   "prompt": "حل المعادلة 5^(2x) = 25 هو x = 2.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 10,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#67",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "mcq",
-   "prompt": "حل المعادلة 9^x = 27 هو x = 3/2.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 11,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|1#68",
    "lessonId": "g|prep-3|math|ar|1",
    "format": "mcq",
@@ -2115,16 +1993,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|1#69",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 2^x = 32 هو x = ______ .",
-   "answer": "5",
-   "generated": true,
-   "sourcePage": 7,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|1#70",
    "lessonId": "g|prep-3|math|ar|1",
    "format": "blank",
@@ -2132,256 +2000,6 @@
    "answer": "4",
    "generated": true,
    "sourcePage": 7,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#71",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 5^x = 125 هو x = ______ .",
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 7,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#72",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 7^x = 1 هو x = ______ .",
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 7,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#73",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "لحل معادلة أسية نوحّد ______ في الطرفين.",
-   "answer": "الأساس",
-   "generated": true,
-   "sourcePage": 7,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#74",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 4^x = 8 هو x = ______ .",
-   "answer": "3/2",
-   "generated": true,
-   "sourcePage": 8,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#75",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 9^x = 27 هو x = ______ .",
-   "answer": "3/2",
-   "generated": true,
-   "sourcePage": 8,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#76",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 8^x = 4 هو x = ______ .",
-   "answer": "2/3",
-   "generated": true,
-   "sourcePage": 8,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#77",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 16^x = 2 هو x = ______ .",
-   "answer": "1/4",
-   "generated": true,
-   "sourcePage": 8,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#78",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 4^x = 2 هو x = ______ .",
-   "answer": "1/2",
-   "generated": true,
-   "sourcePage": 8,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#79",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة (1/2)^x = 8 هو x = ______ .",
-   "answer": "-3",
-   "generated": true,
-   "sourcePage": 9,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#80",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة (1/3)^x = 9 هو x = ______ .",
-   "answer": "-2",
-   "generated": true,
-   "sourcePage": 9,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#81",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 2^x = 1/8 هو x = ______ .",
-   "answer": "-3",
-   "generated": true,
-   "sourcePage": 9,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#82",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 10^x = 0.01 هو x = ______ .",
-   "answer": "-2",
-   "generated": true,
-   "sourcePage": 9,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#83",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 5^(2x) = 25 هو x = ______ .",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 9,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#84",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 3^(2x) = 81 هو x = ______ .",
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 10,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#85",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 2^(2x+1) = 32 هو x = ______ .",
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 10,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#86",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 6^(x+2) = 36 هو x = ______ .",
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 10,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#87",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 4^(x+1) = 64 هو x = ______ .",
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 10,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#88",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 2^x × 2^3 = 2^7 هو x = ______ .",
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 10,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#89",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 2^x = √2 هو x = ______ .",
-   "answer": "1/2",
-   "generated": true,
-   "sourcePage": 10,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#90",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 3^x = 1/√3 هو x = ______ .",
-   "answer": "-1/2",
-   "generated": true,
-   "sourcePage": 11,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#91",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 25^x = 5 هو x = ______ .",
-   "answer": "1/2",
-   "generated": true,
-   "sourcePage": 11,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#92",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 2^(3x) = 8 هو x = ______ .",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 11,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#93",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 3^(x+2) = 1 هو x = ______ .",
-   "answer": "-2",
-   "generated": true,
-   "sourcePage": 11,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#94",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 5^(x-1) = 1/5 هو x = ______ .",
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 11,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|1#95",
-   "lessonId": "g|prep-3|math|ar|1",
-   "format": "blank",
-   "prompt": "حل المعادلة 9^x = 1/3 هو x = ______ .",
-   "answer": "-1/2",
-   "generated": true,
-   "sourcePage": 11,
    "source": "authored"
   },
   {
@@ -2693,22 +2311,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|2#20",
-   "lessonId": "g|prep-3|math|ar|2",
-   "format": "mcq",
-   "prompt": "حل المعادلة 5^x = 1/25 هو:",
-   "options": [
-    "2",
-    "سالب 1",
-    "1",
-    "سالب 2"
-   ],
-   "answer": "سالب 2",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|2#21",
    "lessonId": "g|prep-3|math|ar|2",
    "format": "mcq",
@@ -2737,7 +2339,7 @@
    ],
    "answer": "x^2/16",
    "generated": true,
-   "sourcePage": 13,
+   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -2753,7 +2355,7 @@
    ],
    "answer": "1",
    "generated": true,
-   "sourcePage": 13,
+   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -2769,7 +2371,7 @@
    ],
    "answer": "2",
    "generated": true,
-   "sourcePage": 13,
+   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -2785,7 +2387,7 @@
    ],
    "answer": "512",
    "generated": true,
-   "sourcePage": 13,
+   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -2801,7 +2403,7 @@
    ],
    "answer": "25x^4y^2",
    "generated": true,
-   "sourcePage": 13,
+   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -2817,7 +2419,7 @@
    ],
    "answer": "5",
    "generated": true,
-   "sourcePage": 13,
+   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -2833,7 +2435,7 @@
    ],
    "answer": "1/3",
    "generated": true,
-   "sourcePage": 13,
+   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -2849,7 +2451,7 @@
    ],
    "answer": "1",
    "generated": true,
-   "sourcePage": 13,
+   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -2865,7 +2467,7 @@
    ],
    "answer": "3",
    "generated": true,
-   "sourcePage": 13,
+   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -2881,7 +2483,7 @@
    ],
    "answer": "1/16",
    "generated": true,
-   "sourcePage": 13,
+   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -2901,20 +2503,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|2#34",
-   "lessonId": "g|prep-3|math|ar|2",
-   "format": "mcq",
-   "prompt": "حل المعادلة 2^x = 64 هو x = 5.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|2#35",
    "lessonId": "g|prep-3|math|ar|2",
    "format": "mcq",
@@ -2925,21 +2513,7 @@
    ],
    "answer": "صح",
    "generated": true,
-   "sourcePage": 13,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|2#36",
-   "lessonId": "g|prep-3|math|ar|2",
-   "format": "mcq",
-   "prompt": "حل المعادلة 5^x = 1/25 هو x = 2.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 13,
+   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -2963,53 +2537,13 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|2#40",
-   "lessonId": "g|prep-3|math|ar|2",
-   "format": "blank",
-   "prompt": "حل المعادلة 2^x = 64 هو x = ______ .",
-   "answer": "6",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|2#41",
-   "lessonId": "g|prep-3|math|ar|2",
-   "format": "blank",
-   "prompt": "حل المعادلة 5^x = 1/25 هو x = ______ .",
-   "answer": "-2",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|2#42",
-   "lessonId": "g|prep-3|math|ar|2",
-   "format": "blank",
-   "prompt": "حل المعادلة 3^(2x-1) = 27 هو x = ______ .",
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 13,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|2#43",
-   "lessonId": "g|prep-3|math|ar|2",
-   "format": "blank",
-   "prompt": "حل المعادلة 10^x = 1000 هو x = ______ .",
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 13,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|2#44",
    "lessonId": "g|prep-3|math|ar|2",
    "format": "blank",
    "prompt": "(5x^2y)^2 = ______ x^4 y^2 .",
    "answer": "25",
    "generated": true,
-   "sourcePage": 13,
+   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -3023,33 +2557,13 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|2#47",
-   "lessonId": "g|prep-3|math|ar|2",
-   "format": "blank",
-   "prompt": "حل المعادلة 4^(x+1) = 16 هو x = ______ .",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 13,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|2#48",
-   "lessonId": "g|prep-3|math|ar|2",
-   "format": "blank",
-   "prompt": "حل المعادلة 8^x = 2 هو x = ______ .",
-   "answer": "1/3",
-   "generated": true,
-   "sourcePage": 13,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|2#49",
    "lessonId": "g|prep-3|math|ar|2",
    "format": "blank",
    "prompt": "(x/4)^2 = x^2/______ .",
    "answer": "16",
    "generated": true,
-   "sourcePage": 13,
+   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -3177,7 +2691,7 @@
    ],
    "answer": "1",
    "generated": true,
-   "sourcePage": 13,
+   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -3193,7 +2707,7 @@
    ],
    "answer": "x^8y^4",
    "generated": true,
-   "sourcePage": 13,
+   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -3209,7 +2723,7 @@
    ],
    "answer": "سالب 2",
    "generated": true,
-   "sourcePage": 13,
+   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -3225,7 +2739,7 @@
    ],
    "answer": "4/25",
    "generated": true,
-   "sourcePage": 13,
+   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -3241,7 +2755,7 @@
    ],
    "answer": "729",
    "generated": true,
-   "sourcePage": 13,
+   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -3259,20 +2773,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|2#64",
-   "lessonId": "g|prep-3|math|ar|2",
-   "format": "mcq",
-   "prompt": "حل 4^x = 64 هو x = 4.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|2#65",
    "lessonId": "g|prep-3|math|ar|2",
    "format": "mcq",
@@ -3283,7 +2783,7 @@
    ],
    "answer": "صح",
    "generated": true,
-   "sourcePage": 13,
+   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -3297,33 +2797,13 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|2#67",
-   "lessonId": "g|prep-3|math|ar|2",
-   "format": "blank",
-   "prompt": "حل 4^x = 64 هو x = ______ .",
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|2#68",
-   "lessonId": "g|prep-3|math|ar|2",
-   "format": "blank",
-   "prompt": "حل 2^x = 1/16 هو x = ______ .",
-   "answer": "-4",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|2#69",
    "lessonId": "g|prep-3|math|ar|2",
    "format": "blank",
    "prompt": "(x^2y)^4 = x^8 y^______ .",
    "answer": "4",
    "generated": true,
-   "sourcePage": 13,
+   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -3371,7 +2851,7 @@
    ],
    "answer": "سالب 5",
    "generated": true,
-   "sourcePage": 13,
+   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -3387,7 +2867,7 @@
    ],
    "answer": "625",
    "generated": true,
-   "sourcePage": 13,
+   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -3402,20 +2882,6 @@
    "answer": "صح",
    "generated": true,
    "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|2#76",
-   "lessonId": "g|prep-3|math|ar|2",
-   "format": "mcq",
-   "prompt": "حل 2^x = 1/32 هو x = 5.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 13,
    "source": "authored"
   },
   {
@@ -3583,16 +3049,6 @@
    "source": "printed"
   },
   {
-   "id": "g|prep-3|math|ar|3#14",
-   "lessonId": "g|prep-3|math|ar|3",
-   "format": "open",
-   "prompt": "مثل بيانيًا الدالة f حيث f(X) = 6 + 2X − X^2 موضحًا على الرسم محور تماثلها، وأوجد القيمة العظمى أو الصغرى للدالة .",
-   "answer": "محور التماثل X = 1 ، ورأس المنحنى (1, 7) ، والقيمة العظمى = 7",
-   "generated": true,
-   "sourcePage": 21,
-   "source": "printed"
-  },
-  {
    "id": "g|prep-3|math|ar|3#15",
    "lessonId": "g|prep-3|math|ar|3",
    "format": "open",
@@ -3690,22 +3146,6 @@
     "لا يوجد له رأس"
    ],
    "answer": "يفتح لأعلى وله قيمة صغرى",
-   "generated": true,
-   "sourcePage": 14,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|3#24",
-   "lessonId": "g|prep-3|math|ar|3",
-   "format": "mcq",
-   "prompt": "إذا كان a < 0 في الدالة y = ax^2 فإن القطع المكافئ:",
-   "options": [
-    "يفتح لأعلى وله قيمة صغرى",
-    "يفتح لأعلى وله قيمة عظمى",
-    "يفتح لأسفل وله قيمة عظمى",
-    "لا رأس له"
-   ],
-   "answer": "يفتح لأسفل وله قيمة عظمى",
    "generated": true,
    "sourcePage": 14,
    "source": "authored"
@@ -4207,20 +3647,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|3#57",
-   "lessonId": "g|prep-3|math|ar|3",
-   "format": "mcq",
-   "prompt": "مدى الدالة y = x^2 هو جميع الأعداد الحقيقية.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|3#58",
    "lessonId": "g|prep-3|math|ar|3",
    "format": "mcq",
@@ -4260,20 +3686,6 @@
    "answer": "خطأ",
    "generated": true,
    "sourcePage": 20,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|3#61",
-   "lessonId": "g|prep-3|math|ar|3",
-   "format": "mcq",
-   "prompt": "الدالة y = -x^2 لها قيمة عظمى.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 21,
    "source": "authored"
   },
   {
@@ -4417,16 +3829,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|3#76",
-   "lessonId": "g|prep-3|math|ar|3",
-   "format": "blank",
-   "prompt": "الدالة y = x^2 - 9 تقطع محور السينات في 3 و______ .",
-   "answer": "-3",
-   "generated": true,
-   "sourcePage": 20,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|3#78",
    "lessonId": "g|prep-3|math|ar|3",
    "format": "blank",
@@ -4499,11 +3901,11 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|3#84",
+   "id": "g|prep-3|math|ar|3#98",
    "lessonId": "g|prep-3|math|ar|3",
-   "format": "open",
-   "prompt": "جذور y = x^2 - 5x هي:",
-   "answer": "0 و5",
+   "format": "blank",
+   "prompt": "جذور y = x^2 - 5x هي 0 و______ .",
+   "answer": "5",
    "generated": true,
    "sourcePage": 16,
    "source": "authored"
@@ -4653,20 +4055,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|3#94",
-   "lessonId": "g|prep-3|math|ar|3",
-   "format": "mcq",
-   "prompt": "رأس y = x^2 - 4x هو (2، -4).",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 15,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|3#95",
    "lessonId": "g|prep-3|math|ar|3",
    "format": "mcq",
@@ -4692,26 +4080,6 @@
    "answer": "خطأ",
    "generated": true,
    "sourcePage": 20,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|3#97",
-   "lessonId": "g|prep-3|math|ar|3",
-   "format": "blank",
-   "prompt": "محور تماثل y = x^2 - 4x هو x = ______ .",
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 15,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|3#98",
-   "lessonId": "g|prep-3|math|ar|3",
-   "format": "blank",
-   "prompt": "جذور y = x^2 - 5x هي 0 و______ .",
-   "answer": "5",
-   "generated": true,
-   "sourcePage": 16,
    "source": "authored"
   },
   {
@@ -5149,11 +4517,11 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|4#31",
+   "id": "g|prep-3|math|ar|4#60",
    "lessonId": "g|prep-3|math|ar|4",
-   "format": "open",
-   "prompt": "أصفار f(x) = (x + 1)(x - 2) هي:",
-   "answer": "سالب 1 و2",
+   "format": "blank",
+   "prompt": "أصفار f(x) = (x + 1)(x - 2) هي -1 و______ .",
+   "answer": "2",
    "generated": true,
    "sourcePage": 25,
    "source": "authored"
@@ -5313,34 +4681,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|4#42",
-   "lessonId": "g|prep-3|math|ar|4",
-   "format": "mcq",
-   "prompt": "صفر الدالة هو القيمة التي تجعل قيمة الدالة صفرًا.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 22,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|4#43",
-   "lessonId": "g|prep-3|math|ar|4",
-   "format": "mcq",
-   "prompt": "أصفار الدالة f(x) = x^2 - 9 هي 3 و9.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 22,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|4#44",
    "lessonId": "g|prep-3|math|ar|4",
    "format": "mcq",
@@ -5408,20 +4748,6 @@
    "answer": "خطأ",
    "generated": true,
    "sourcePage": 26,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|4#49",
-   "lessonId": "g|prep-3|math|ar|4",
-   "format": "mcq",
-   "prompt": "درجة كثيرة الحدود f(x) = 2x^3 - x + 1 هي 2.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 23,
    "source": "authored"
   },
   {
@@ -5515,26 +4841,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|4#59",
-   "lessonId": "g|prep-3|math|ar|4",
-   "format": "blank",
-   "prompt": "أصفار f(x) = x(x - 4) هي 0 و______ .",
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 25,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|4#60",
-   "lessonId": "g|prep-3|math|ar|4",
-   "format": "blank",
-   "prompt": "أصفار f(x) = (x + 1)(x - 2) هي -1 و______ .",
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 25,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|4#61",
    "lessonId": "g|prep-3|math|ar|4",
    "format": "blank",
@@ -5565,16 +4871,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|4#64",
-   "lessonId": "g|prep-3|math|ar|4",
-   "format": "blank",
-   "prompt": "أصفار f(x) = x^2 - 2x - 3 هي 3 و______ .",
-   "answer": "-1",
-   "generated": true,
-   "sourcePage": 26,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|4#65",
    "lessonId": "g|prep-3|math|ar|4",
    "format": "blank",
@@ -5582,16 +4878,6 @@
    "answer": "3",
    "generated": true,
    "sourcePage": 22,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|4#66",
-   "lessonId": "g|prep-3|math|ar|4",
-   "format": "blank",
-   "prompt": "أصفار f(x) = x^2 - 4x هي 0 و______ .",
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 23,
    "source": "authored"
   },
   {
@@ -5612,16 +4898,6 @@
    "answer": "0",
    "generated": true,
    "sourcePage": 24,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|4#69",
-   "lessonId": "g|prep-3|math|ar|4",
-   "format": "blank",
-   "prompt": "كثيرة الحدود من الدرجة الثالثة لها على الأكثر ______ أصفار.",
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 25,
    "source": "authored"
   },
   {
@@ -5725,11 +5001,11 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|4#77",
+   "id": "g|prep-3|math|ar|4#86",
    "lessonId": "g|prep-3|math|ar|4",
-   "format": "open",
-   "prompt": "أصفار f(x) = (x - 5)(x + 2) هي:",
-   "answer": "5 و-2",
+   "format": "blank",
+   "prompt": "أصفار f(x) = (x - 5)(x + 2) هي 5 و______ .",
+   "answer": "-2",
    "generated": true,
    "sourcePage": 25,
    "source": "authored"
@@ -5767,34 +5043,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|4#80",
-   "lessonId": "g|prep-3|math|ar|4",
-   "format": "mcq",
-   "prompt": "أصفار f(x) = x^2 - 16 هي 4 و-4.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 22,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|4#81",
-   "lessonId": "g|prep-3|math|ar|4",
-   "format": "mcq",
-   "prompt": "باقي قسمة x^2 - 4 على (x - 1) يساوي صفرًا.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 24,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|4#82",
    "lessonId": "g|prep-3|math|ar|4",
    "format": "mcq",
@@ -5806,16 +5054,6 @@
    "answer": "صح",
    "generated": true,
    "sourcePage": 26,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|4#83",
-   "lessonId": "g|prep-3|math|ar|4",
-   "format": "blank",
-   "prompt": "أصفار f(x) = x^2 - 16 هي 4 و______ .",
-   "answer": "-4",
-   "generated": true,
-   "sourcePage": 22,
    "source": "authored"
   },
   {
@@ -5836,16 +5074,6 @@
    "answer": "-3",
    "generated": true,
    "sourcePage": 24,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|4#86",
-   "lessonId": "g|prep-3|math|ar|4",
-   "format": "blank",
-   "prompt": "أصفار f(x) = (x - 5)(x + 2) هي 5 و______ .",
-   "answer": "-2",
-   "generated": true,
-   "sourcePage": 25,
    "source": "authored"
   },
   {
@@ -6462,20 +5690,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|5#47",
-   "lessonId": "g|prep-3|math|ar|5",
-   "format": "mcq",
-   "prompt": "مجال الدالة f(x) = 1/x هو جميع الأعداد الحقيقية.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 27,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|5#48",
    "lessonId": "g|prep-3|math|ar|5",
    "format": "mcq",
@@ -6515,20 +5729,6 @@
    "answer": "خطأ",
    "generated": true,
    "sourcePage": 29,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|5#51",
-   "lessonId": "g|prep-3|math|ar|5",
-   "format": "mcq",
-   "prompt": "قيم x التي تجعل المقام صفرًا تُستبعد من مجال الدالة.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 30,
    "source": "authored"
   },
   {
@@ -6610,16 +5810,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|5#59",
-   "lessonId": "g|prep-3|math|ar|5",
-   "format": "blank",
-   "prompt": "مجال f(x) = 3/(x + 4) هو جميع الأعداد ما عدا ______ .",
-   "answer": "-4",
-   "generated": true,
-   "sourcePage": 29,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|5#60",
    "lessonId": "g|prep-3|math|ar|5",
    "format": "blank",
@@ -6635,16 +5825,6 @@
    "format": "blank",
    "prompt": "(x + 2)/(x^2 - 4) = 1/(______) .",
    "answer": "x - 2",
-   "generated": true,
-   "sourcePage": 30,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|5#62",
-   "lessonId": "g|prep-3|math|ar|5",
-   "format": "blank",
-   "prompt": "مجال (x + 2)/(x^2 - 4) هو جميع الأعداد ما عدا 2 و______ .",
-   "answer": "-2",
    "generated": true,
    "sourcePage": 30,
    "source": "authored"
@@ -6677,16 +5857,6 @@
    "answer": "2",
    "generated": true,
    "sourcePage": 31,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|5#66",
-   "lessonId": "g|prep-3|math|ar|5",
-   "format": "blank",
-   "prompt": "مجال f(x) = x^2/(x + 7) هو جميع الأعداد ما عدا ______ .",
-   "answer": "-7",
-   "generated": true,
-   "sourcePage": 32,
    "source": "authored"
   },
   {
@@ -6820,20 +5990,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|5#77",
-   "lessonId": "g|prep-3|math|ar|5",
-   "format": "mcq",
-   "prompt": "مجال f(x) = 7/(x - 3) هو كل الأعداد ما عدا 3.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 27,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|5#78",
    "lessonId": "g|prep-3|math|ar|5",
    "format": "mcq",
@@ -6859,16 +6015,6 @@
    "answer": "خطأ",
    "generated": true,
    "sourcePage": 31,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|5#80",
-   "lessonId": "g|prep-3|math|ar|5",
-   "format": "blank",
-   "prompt": "مجال f(x) = 7/(x - 3) هو كل الأعداد ما عدا ______ .",
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 27,
    "source": "authored"
   },
   {
@@ -6960,7 +6106,7 @@
    "prompt": "من نتائج التعلم في الدرس: تعرف شروط ______ دوال الكسور الجبرية النسبية .",
    "answer": "تساوي",
    "generated": true,
-   "sourcePage": 28,
+   "sourcePage": 33,
    "source": "ocr-generated"
   },
   {
@@ -7022,22 +6168,6 @@
    "generated": true,
    "sourcePage": 37,
    "source": "printed"
-  },
-  {
-   "id": "g|prep-3|math|ar|6#14",
-   "lessonId": "g|prep-3|math|ar|6",
-   "format": "mcq",
-   "prompt": "المجال المشترك لدالتين هو:",
-   "options": [
-    "اتحاد مجالي الدالتين",
-    "مجال الدالة الأولى فقط",
-    "تقاطع مجالي الدالتين",
-    "مجال الدالة الثانية فقط"
-   ],
-   "answer": "تقاطع مجالي الدالتين",
-   "generated": true,
-   "sourcePage": 33,
-   "source": "authored"
   },
   {
    "id": "g|prep-3|math|ar|6#15",
@@ -7354,20 +6484,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|6#36",
-   "lessonId": "g|prep-3|math|ar|6",
-   "format": "mcq",
-   "prompt": "(x^2 - 1)/(x + 1) = x - 1 بشرط x ≠ 1.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 34,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|6#37",
    "lessonId": "g|prep-3|math|ar|6",
    "format": "mcq",
@@ -7480,31 +6596,11 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|6#48",
-   "lessonId": "g|prep-3|math|ar|6",
-   "format": "blank",
-   "prompt": "المجال المشترك ل x/(x-3) و (x+1)/(x+2) هو كل الأعداد ما عدا 3 و______ .",
-   "answer": "-2",
-   "generated": true,
-   "sourcePage": 36,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|6#49",
    "lessonId": "g|prep-3|math|ar|6",
    "format": "blank",
    "prompt": "تبسيط x/x^2 = ______ .",
    "answer": "1/x",
-   "generated": true,
-   "sourcePage": 37,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|6#50",
-   "lessonId": "g|prep-3|math|ar|6",
-   "format": "blank",
-   "prompt": "المجال المشترك ل 1/x و 1/x^2 هو كل الأعداد ما عدا ______ .",
-   "answer": "صفرًا",
    "generated": true,
    "sourcePage": 37,
    "source": "authored"
@@ -7724,26 +6820,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|6#67",
-   "lessonId": "g|prep-3|math|ar|6",
-   "format": "blank",
-   "prompt": "المجال المشترك ل 1/(x-4) و 1/(x+5) هو كل الأعداد ما عدا 4 و______ .",
-   "answer": "-5",
-   "generated": true,
-   "sourcePage": 33,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|6#70",
-   "lessonId": "g|prep-3|math|ar|6",
-   "format": "blank",
-   "prompt": "(x + 4)/(x + 4) = 1 بشرط x ≠ ______ .",
-   "answer": "-4",
-   "generated": true,
-   "sourcePage": 36,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|6#71",
    "lessonId": "g|prep-3|math|ar|6",
    "format": "mcq",
@@ -7776,22 +6852,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|6#73",
-   "lessonId": "g|prep-3|math|ar|6",
-   "format": "mcq",
-   "prompt": "(x^2 - 4)/(x + 2) = x - 2 بشرط:",
-   "options": [
-    "x لا يساوي  سالب 2",
-    "x لا يساوي  2",
-    "x لا يساوي  0",
-    "x > 2"
-   ],
-   "answer": "x لا يساوي  سالب 2",
-   "generated": true,
-   "sourcePage": 35,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|6#74",
    "lessonId": "g|prep-3|math|ar|6",
    "format": "mcq",
@@ -7803,30 +6863,6 @@
    "answer": "صح",
    "generated": true,
    "sourcePage": 34,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|6#75",
-   "lessonId": "g|prep-3|math|ar|6",
-   "format": "mcq",
-   "prompt": "المجال المشترك ل 1/(x-6) و 1/(x-1) هو كل الأعداد ما عدا 6 و1.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 33,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|6#77",
-   "lessonId": "g|prep-3|math|ar|6",
-   "format": "blank",
-   "prompt": "(x^2 - 4)/(x + 2) = x - 2 بشرط x ≠ ______ .",
-   "answer": "-2",
-   "generated": true,
-   "sourcePage": 35,
    "source": "authored"
   },
   {
@@ -8424,22 +7460,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|7#46",
-   "lessonId": "g|prep-3|math|ar|7",
-   "format": "mcq",
-   "prompt": "(x - 1)/(x + 1) - (x - 1)/(x + 1) =",
-   "options": [
-    "1",
-    "0",
-    "2",
-    "x"
-   ],
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 44,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|7#47",
    "lessonId": "g|prep-3|math|ar|7",
    "format": "mcq",
@@ -8553,20 +7573,6 @@
    "answer": "صح",
    "generated": true,
    "sourcePage": 42,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|7#55",
-   "lessonId": "g|prep-3|math|ar|7",
-   "format": "mcq",
-   "prompt": "مقلوب الكسر 3/x هو 3/x.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 43,
    "source": "authored"
   },
   {
@@ -9278,16 +8284,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|8#35",
-   "lessonId": "g|prep-3|math|ar|8",
-   "format": "blank",
-   "prompt": "أصفار ص = س² - 4س + 3 هي ١ و______ .",
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 45,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|8#36",
    "lessonId": "g|prep-3|math|ar|8",
    "format": "blank",
@@ -9440,54 +8436,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|8#51",
-   "lessonId": "g|prep-3|math|ar|8",
-   "format": "mcq",
-   "prompt": "جذور y = x^2 - 8x + 12 هي 2 و6.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 45,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|8#52",
-   "lessonId": "g|prep-3|math|ar|8",
-   "format": "mcq",
-   "prompt": "حل 2^x = 128 هو x = 6.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 46,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|8#53",
-   "lessonId": "g|prep-3|math|ar|8",
-   "format": "blank",
-   "prompt": "محور تماثل y = x^2 - 8x + 12 هو x = ______ .",
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 45,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|8#54",
-   "lessonId": "g|prep-3|math|ar|8",
-   "format": "blank",
-   "prompt": "جذور y = x^2 - 8x + 12 هي 2 و______ .",
-   "answer": "6",
-   "generated": true,
-   "sourcePage": 45,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|8#57",
    "lessonId": "g|prep-3|math|ar|8",
    "format": "blank",
@@ -9559,44 +8507,6 @@
    "answer": "2/x",
    "generated": true,
    "sourcePage": 46,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|8#63",
-   "lessonId": "g|prep-3|math|ar|8",
-   "format": "mcq",
-   "prompt": "جذور y = x^2 - 9x + 20 هي 4 و5.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 45,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|8#64",
-   "lessonId": "g|prep-3|math|ar|8",
-   "format": "mcq",
-   "prompt": "حل 5^x = 125 هو x = 2.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 46,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|8#65",
-   "lessonId": "g|prep-3|math|ar|8",
-   "format": "blank",
-   "prompt": "جذور y = x^2 - 9x + 20 هي 4 و______ .",
-   "answer": "5",
-   "generated": true,
-   "sourcePage": 45,
    "source": "authored"
   },
   {
@@ -9680,20 +8590,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|8#72",
-   "lessonId": "g|prep-3|math|ar|8",
-   "format": "mcq",
-   "prompt": "رأس y = x^2 - 2x - 3 هو (1، -4).",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 45,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|8#73",
    "lessonId": "g|prep-3|math|ar|8",
    "format": "mcq",
@@ -9705,16 +8601,6 @@
    "answer": "صح",
    "generated": true,
    "sourcePage": 46,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|8#74",
-   "lessonId": "g|prep-3|math|ar|8",
-   "format": "blank",
-   "prompt": "جذور y = x^2 - 2x - 3 هي 3 و______ .",
-   "answer": "-1",
-   "generated": true,
-   "sourcePage": 45,
    "source": "authored"
   },
   {
@@ -10195,48 +9081,6 @@
    "answer": "متساوية القياس",
    "generated": true,
    "sourcePage": 53,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|9#33",
-   "lessonId": "g|prep-3|math|ar|9",
-   "format": "mcq",
-   "prompt": "المضلعان المتشابهان تكون زواياهما المتناظرة متساوية.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 48,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|9#34",
-   "lessonId": "g|prep-3|math|ar|9",
-   "format": "mcq",
-   "prompt": "نسبة مساحتي مضلعين متشابهين تساوي معامل التشابه.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 49,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|9#35",
-   "lessonId": "g|prep-3|math|ar|9",
-   "format": "mcq",
-   "prompt": "نسبة محيطي مضلعين متشابهين تساوي معامل التشابه.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 49,
    "source": "authored"
   },
   {
@@ -10930,22 +9774,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|10#23",
-   "lessonId": "g|prep-3|math|ar|10",
-   "format": "mcq",
-   "prompt": "إذا تشابه مثلثان فإن النسبة بين محيطيهما تساوي:",
-   "options": [
-    "مربع معامل التشابه",
-    "معامل التشابه",
-    "جذر معامل التشابه",
-    "مكعب معامل التشابه"
-   ],
-   "answer": "معامل التشابه",
-   "generated": true,
-   "sourcePage": 58,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|10#24",
    "lessonId": "g|prep-3|math|ar|10",
    "format": "mcq",
@@ -11072,20 +9900,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|10#32",
-   "lessonId": "g|prep-3|math|ar|10",
-   "format": "mcq",
-   "prompt": "التطابق حالة خاصة من التشابه معاملها 1.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 55,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|10#33",
    "lessonId": "g|prep-3|math|ar|10",
    "format": "mcq",
@@ -11153,16 +9967,6 @@
    "answer": "صح",
    "generated": true,
    "sourcePage": 61,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|10#38",
-   "lessonId": "g|prep-3|math|ar|10",
-   "format": "blank",
-   "prompt": "من حالات تشابه المثلثين تساوي ______ من الأول لزاويتين من الثاني.",
-   "answer": "زاويتين",
-   "generated": true,
-   "sourcePage": 55,
    "source": "authored"
   },
   {
@@ -11968,16 +10772,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|11#37",
-   "lessonId": "g|prep-3|math|ar|11",
-   "format": "blank",
-   "prompt": "النقطة الثابتة في التمدد تسمى ______ التمدد.",
-   "answer": "مركز",
-   "generated": true,
-   "sourcePage": 62,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|11#39",
    "lessonId": "g|prep-3|math|ar|11",
    "format": "blank",
@@ -12023,16 +10817,6 @@
    "format": "blank",
    "prompt": "مربع ضلعه ٢ تحول إلى مربع ضلعه ٦ بمعامل ______ .",
    "answer": "3",
-   "generated": true,
-   "sourcePage": 65,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|11#44",
-   "lessonId": "g|prep-3|math|ar|11",
-   "format": "blank",
-   "prompt": "التمدد يحول المستقيم إلى مستقيم ______ له.",
-   "answer": "موازٍ",
    "generated": true,
    "sourcePage": 65,
    "source": "authored"
@@ -12652,22 +11436,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|12#28",
-   "lessonId": "g|prep-3|math|ar|12",
-   "format": "mcq",
-   "prompt": "في المثلث السابق ظا الزاوية:",
-   "options": [
-    "٥/١٢",
-    "١٢/٥",
-    "٥/١٣",
-    "١٣/٥"
-   ],
-   "answer": "٥/١٢",
-   "generated": true,
-   "sourcePage": 71,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|12#29",
    "lessonId": "g|prep-3|math|ar|12",
    "format": "mcq",
@@ -12886,26 +11654,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|12#45",
-   "lessonId": "g|prep-3|math|ar|12",
-   "format": "blank",
-   "prompt": "في المثلث السابق جتا الزاوية المقابلة للضلع ٣ = ______ .",
-   "answer": "4/5",
-   "generated": true,
-   "sourcePage": 69,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|12#46",
-   "lessonId": "g|prep-3|math|ar|12",
-   "format": "blank",
-   "prompt": "في المثلث السابق ظا الزاوية المقابلة للضلع ٣ = ______ .",
-   "answer": "3/4",
-   "generated": true,
-   "sourcePage": 69,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|12#47",
    "lessonId": "g|prep-3|math|ar|12",
    "format": "blank",
@@ -12957,22 +11705,6 @@
     "17/8"
    ],
    "answer": "8/17",
-   "generated": true,
-   "sourcePage": 68,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|12#54",
-   "lessonId": "g|prep-3|math|ar|12",
-   "format": "mcq",
-   "prompt": "في المثلث السابق جتا الزاوية:",
-   "options": [
-    "8/17",
-    "8/15",
-    "17/15",
-    "15/17"
-   ],
-   "answer": "15/17",
    "generated": true,
    "sourcePage": 68,
    "source": "authored"
@@ -13074,50 +11806,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|12#61",
-   "lessonId": "g|prep-3|math|ar|12",
-   "format": "mcq",
-   "prompt": "ظا θ = جا θ ÷ جتا θ صحيحة عندما:",
-   "options": [
-    "جا θ تساوي صفرًا",
-    "θ = 90°",
-    "جتا θ لا تساوي صفرًا",
-    "θ = 0°"
-   ],
-   "answer": "جتا θ لا تساوي صفرًا",
-   "generated": true,
-   "sourcePage": 71,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|12#63",
-   "lessonId": "g|prep-3|math|ar|12",
-   "format": "mcq",
-   "prompt": "في مثلث قائم المقابل 8 والوتر 17 فجا الزاوية 8/17.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 68,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|12#64",
-   "lessonId": "g|prep-3|math|ar|12",
-   "format": "mcq",
-   "prompt": "إذا كان جا θ = 0.8 فجتا θ = 0.6.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 69,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|12#65",
    "lessonId": "g|prep-3|math|ar|12",
    "format": "mcq",
@@ -13158,7 +11846,7 @@
    "prompt": "أكبر الزوايا الخاصة التي تُستنتج نسبها المثلثية في الدرس قياسها ______ درجة .",
    "answer": "60",
    "generated": true,
-   "sourcePage": 62,
+   "sourcePage": 74,
    "source": "ocr-generated"
   },
   {
@@ -13742,54 +12430,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|13#40",
-   "lessonId": "g|prep-3|math|ar|13",
-   "format": "mcq",
-   "prompt": "جا ٤٥° = جتا ٤٥°.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 76,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|13#41",
-   "lessonId": "g|prep-3|math|ar|13",
-   "format": "mcq",
-   "prompt": "الزاوية التي جاها ١/٢ هي ٦٠°.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 77,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|13#49",
-   "lessonId": "g|prep-3|math|ar|13",
-   "format": "blank",
-   "prompt": "جا ٣٠° + جتا ٦٠° = ______ .",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 75,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|13#51",
-   "lessonId": "g|prep-3|math|ar|13",
-   "format": "blank",
-   "prompt": "الزاوية التي جتاها ١/٢ هي ______ درجة.",
-   "answer": "60",
-   "generated": true,
-   "sourcePage": 77,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|13#52",
    "lessonId": "g|prep-3|math|ar|13",
    "format": "blank",
@@ -13979,16 +12619,6 @@
    "answer": "1/2",
    "generated": true,
    "sourcePage": 75,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|13#67",
-   "lessonId": "g|prep-3|math|ar|13",
-   "format": "blank",
-   "prompt": "الزاوية التي ظاها 1/√3 هي ______ درجة.",
-   "answer": "30",
-   "generated": true,
-   "sourcePage": 77,
    "source": "authored"
   },
   {
@@ -14516,20 +13146,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|14#35",
-   "lessonId": "g|prep-3|math|ar|14",
-   "format": "mcq",
-   "prompt": "ميل المستقيم الأفقي يساوي صفرًا.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 80,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|14#36",
    "lessonId": "g|prep-3|math|ar|14",
    "format": "mcq",
@@ -14876,20 +13492,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|14#64",
-   "lessonId": "g|prep-3|math|ar|14",
-   "format": "mcq",
-   "prompt": "ميل المستقيم المار ب(1، 5) و(4، 2) يساوي -1.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 80,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|14#65",
    "lessonId": "g|prep-3|math|ar|14",
    "format": "mcq",
@@ -15098,11 +13700,15 @@
    "source": "ocr-generated"
   },
   {
-   "id": "g|prep-3|math|ar|15#13",
+   "id": "g|prep-3|math|ar|15#36",
    "lessonId": "g|prep-3|math|ar|15",
-   "format": "open",
-   "prompt": "معادلة المستقيم بصيغة الميل والمقطع هي:",
-   "answer": "ص = م س + ب",
+   "format": "mcq",
+   "prompt": "معادلة المستقيم بصيغة الميل والمقطع هي ص = م س + ب.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
    "generated": true,
    "sourcePage": 86,
    "source": "authored"
@@ -15414,27 +14020,13 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|15#35",
+   "id": "g|prep-3|math|ar|15#52",
    "lessonId": "g|prep-3|math|ar|15",
-   "format": "open",
-   "prompt": "معادلة المستقيم المار ب(١، ١) و(٣، ٥) هي:",
-   "answer": "ص = ٢س - ١",
+   "format": "blank",
+   "prompt": "معادلة المستقيم المار ب(١، ١) و(٣، ٥) هي ص = ______ .",
+   "answer": "2س - 1",
    "generated": true,
    "sourcePage": 92,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|15#36",
-   "lessonId": "g|prep-3|math|ar|15",
-   "format": "mcq",
-   "prompt": "معادلة المستقيم بصيغة الميل والمقطع هي ص = م س + ب.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 86,
    "source": "authored"
   },
   {
@@ -15449,20 +14041,6 @@
    "answer": "خطأ",
    "generated": true,
    "sourcePage": 86,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|15#38",
-   "lessonId": "g|prep-3|math|ar|15",
-   "format": "mcq",
-   "prompt": "لإيجاد مقطع محور السينات نضع س = ٠.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 88,
    "source": "authored"
   },
   {
@@ -15491,34 +14069,6 @@
    "answer": "صح",
    "generated": true,
    "sourcePage": 90,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|15#41",
-   "lessonId": "g|prep-3|math|ar|15",
-   "format": "mcq",
-   "prompt": "الصورة العامة لمعادلة المستقيم هي أ س + ب ص + ج = ٠.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 91,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|15#42",
-   "lessonId": "g|prep-3|math|ar|15",
-   "format": "mcq",
-   "prompt": "ميل المستقيم المار ب(١، ١) و(٣، ٥) يساوي ٤.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 92,
    "source": "authored"
   },
   {
@@ -15609,16 +14159,6 @@
    "answer": "-1/2",
    "generated": true,
    "sourcePage": 91,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|15#52",
-   "lessonId": "g|prep-3|math|ar|15",
-   "format": "blank",
-   "prompt": "معادلة المستقيم المار ب(١، ١) و(٣، ٥) هي ص = ______ .",
-   "answer": "2س - 1",
-   "generated": true,
-   "sourcePage": 92,
    "source": "authored"
   },
   {
@@ -15722,11 +14262,15 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|15#60",
+   "id": "g|prep-3|math|ar|15#67",
    "lessonId": "g|prep-3|math|ar|15",
-   "format": "open",
-   "prompt": "معادلة المستقيم المار ب(1، 3) و(2، 5):",
-   "answer": "y = 2x + 1",
+   "format": "mcq",
+   "prompt": "معادلة المستقيم المار ب(1، 3) و(2، 5) هي y = 2x + 1.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
    "generated": true,
    "sourcePage": 89,
    "source": "authored"
@@ -15810,49 +14354,11 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|15#66",
-   "lessonId": "g|prep-3|math|ar|15",
-   "format": "mcq",
-   "prompt": "المستقيم x = 5 مستقيم أفقي.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 88,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|15#67",
-   "lessonId": "g|prep-3|math|ar|15",
-   "format": "mcq",
-   "prompt": "معادلة المستقيم المار ب(1، 3) و(2، 5) هي y = 2x + 1.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 89,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|15#68",
    "lessonId": "g|prep-3|math|ar|15",
    "format": "blank",
    "prompt": "معادلة ميله 5 ويقطع الصادات في 2 هي y = ______ .",
    "answer": "5x + 2",
-   "generated": true,
-   "sourcePage": 86,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|15#69",
-   "lessonId": "g|prep-3|math|ar|15",
-   "format": "blank",
-   "prompt": "مقطع y = 6x - 12 من محور السينات = ______ .",
-   "answer": "2",
    "generated": true,
    "sourcePage": 86,
    "source": "authored"
@@ -15977,22 +14483,6 @@
     "الأقطار"
    ],
    "answer": "الزوايا المتناظرة",
-   "generated": true,
-   "sourcePage": 93,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|16#10",
-   "lessonId": "g|prep-3|math|ar|16",
-   "format": "mcq",
-   "prompt": "إذا كان معامل التشابه ٢ فنسبة المساحتين:",
-   "options": [
-    "٢",
-    "٨",
-    "٤",
-    "١/٢"
-   ],
-   "answer": "٤",
    "generated": true,
    "sourcePage": 93,
    "source": "authored"
@@ -16168,20 +14658,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|16#22",
-   "lessonId": "g|prep-3|math|ar|16",
-   "format": "mcq",
-   "prompt": "نسبة مساحتي مضلعين متشابهين تساوي مربع معامل التشابه.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 93,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|16#23",
    "lessonId": "g|prep-3|math|ar|16",
    "format": "mcq",
@@ -16328,11 +14804,11 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|16#38",
+   "id": "g|prep-3|math|ar|16#48",
    "lessonId": "g|prep-3|math|ar|16",
-   "format": "open",
-   "prompt": "معادلة ميله 2 ويمر ب(0، 5):",
-   "answer": "y = 2x + 5",
+   "format": "blank",
+   "prompt": "معادلة ميله 2 ويمر ب(0، 5) هي y = ______ .",
+   "answer": "2x + 5",
    "generated": true,
    "sourcePage": 94,
    "source": "authored"
@@ -16400,34 +14876,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|16#43",
-   "lessonId": "g|prep-3|math|ar|16",
-   "format": "mcq",
-   "prompt": "ميل العمودي على ميله 3 يساوي 1/3.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 94,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|16#44",
-   "lessonId": "g|prep-3|math|ar|16",
-   "format": "mcq",
-   "prompt": "صورة (2، 3) بتمدد معامله 2 هي (4، 6).",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 94,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|16#45",
    "lessonId": "g|prep-3|math|ar|16",
    "format": "blank",
@@ -16435,26 +14883,6 @@
    "answer": "15",
    "generated": true,
    "sourcePage": 93,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|16#47",
-   "lessonId": "g|prep-3|math|ar|16",
-   "format": "blank",
-   "prompt": "ميل (2، 3) و(4، 7) = ______ .",
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 94,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|16#48",
-   "lessonId": "g|prep-3|math|ar|16",
-   "format": "blank",
-   "prompt": "معادلة ميله 2 ويمر ب(0، 5) هي y = ______ .",
-   "answer": "2x + 5",
-   "generated": true,
-   "sourcePage": 94,
    "source": "authored"
   },
   {
@@ -17356,20 +15784,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|17#64",
-   "lessonId": "g|prep-3|math|ar|17",
-   "format": "mcq",
-   "prompt": "مدى 3، 6، 11، 18 يساوي 15.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 96,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|17#65",
    "lessonId": "g|prep-3|math|ar|17",
    "format": "mcq",
@@ -17395,36 +15809,6 @@
    "answer": "خطأ",
    "generated": true,
    "sourcePage": 100,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|17#67",
-   "lessonId": "g|prep-3|math|ar|17",
-   "format": "blank",
-   "prompt": "مدى 3، 6، 11، 18 = ______ .",
-   "answer": "15",
-   "generated": true,
-   "sourcePage": 96,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|17#68",
-   "lessonId": "g|prep-3|math|ar|17",
-   "format": "blank",
-   "prompt": "متوسط 5، 7، 9، 11 = ______ .",
-   "answer": "8",
-   "generated": true,
-   "sourcePage": 96,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|17#69",
-   "lessonId": "g|prep-3|math|ar|17",
-   "format": "blank",
-   "prompt": "الانحراف المعياري للتباين 100 = ______ .",
-   "answer": "10",
-   "generated": true,
-   "sourcePage": 98,
    "source": "authored"
   },
   {
@@ -17914,34 +16298,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|18#36",
-   "lessonId": "g|prep-3|math|ar|18",
-   "format": "mcq",
-   "prompt": "مدى 5، 9، 20 يساوي 15.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 105,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|18#37",
-   "lessonId": "g|prep-3|math|ar|18",
-   "format": "mcq",
-   "prompt": "التباين للانحراف المعياري 7 يساوي 14.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 105,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|18#38",
    "lessonId": "g|prep-3|math|ar|18",
    "format": "mcq",
@@ -17973,16 +16329,6 @@
    "answer": "9",
    "generated": true,
    "sourcePage": 105,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|18#41",
-   "lessonId": "g|prep-3|math|ar|18",
-   "format": "blank",
-   "prompt": "التباين للانحراف المعياري 7 = ______ .",
-   "answer": "49",
-   "generated": true,
-   "sourcePage": 106,
    "source": "authored"
   },
   {
@@ -18060,54 +16406,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|18#47",
-   "lessonId": "g|prep-3|math|ar|18",
-   "format": "mcq",
-   "prompt": "مدى 12، 15، 30 يساوي 18.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 105,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|18#48",
-   "lessonId": "g|prep-3|math|ar|18",
-   "format": "mcq",
-   "prompt": "الانحراف المعياري للتباين 81 يساوي 18.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 106,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|18#49",
-   "lessonId": "g|prep-3|math|ar|18",
-   "format": "blank",
-   "prompt": "مدى 12، 15، 30 = ______ .",
-   "answer": "18",
-   "generated": true,
-   "sourcePage": 105,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|18#50",
-   "lessonId": "g|prep-3|math|ar|18",
-   "format": "blank",
-   "prompt": "متوسط 3، 6، 9 = ______ .",
-   "answer": "6",
-   "generated": true,
-   "sourcePage": 106,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|19#1",
    "lessonId": "g|prep-3|math|ar|19",
    "format": "mcq",
@@ -18135,22 +16433,6 @@
     "(−3, 2)"
    ],
    "answer": "(−9, 18)",
-   "generated": true,
-   "sourcePage": 107,
-   "source": "printed"
-  },
-  {
-   "id": "g|prep-3|math|ar|19#3",
-   "lessonId": "g|prep-3|math|ar|19",
-   "format": "mcq",
-   "prompt": "ما مجموعة الأصفار الحقيقية للدالة f حيث f(X) = (X^2 − 4) ÷ (X^2 − 5X + 6) ؟",
-   "options": [
-    "{2, 3}",
-    "{−2, 2}",
-    "{3}",
-    "{−2}"
-   ],
-   "answer": "{−2}",
    "generated": true,
    "sourcePage": 107,
    "source": "printed"
@@ -18400,20 +16682,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|19#23",
-   "lessonId": "g|prep-3|math|ar|19",
-   "format": "mcq",
-   "prompt": "نسبة محيطي مضلعين متشابهين تساوي مربع معامل التشابه.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 107,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|19#24",
    "lessonId": "g|prep-3|math|ar|19",
    "format": "mcq",
@@ -18447,16 +16715,6 @@
    "format": "blank",
    "prompt": "(س²)³ = س^______ .",
    "answer": "6",
-   "generated": true,
-   "sourcePage": 107,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|19#28",
-   "lessonId": "g|prep-3|math|ar|19",
-   "format": "blank",
-   "prompt": "محور تماثل ص = س² - ٢س هو س = ______ .",
-   "answer": "1",
    "generated": true,
    "sourcePage": 107,
    "source": "authored"
@@ -18519,22 +16777,6 @@
     "3"
    ],
    "answer": "5",
-   "generated": true,
-   "sourcePage": 107,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|19#36",
-   "lessonId": "g|prep-3|math|ar|19",
-   "format": "mcq",
-   "prompt": "رأس y = x^2 - 6x هو:",
-   "options": [
-    "(سالب 3، 9)",
-    "(3، سالب 9)",
-    "(6، 0)",
-    "(3، 9)"
-   ],
-   "answer": "(3، سالب 9)",
    "generated": true,
    "sourcePage": 107,
    "source": "authored"
@@ -18654,68 +16896,10 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|19#46",
-   "lessonId": "g|prep-3|math|ar|19",
-   "format": "mcq",
-   "prompt": "حل 3^x = 243 هو x = 4.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "خطأ",
-   "generated": true,
-   "sourcePage": 107,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|19#47",
-   "lessonId": "g|prep-3|math|ar|19",
-   "format": "mcq",
-   "prompt": "الانحراف المعياري للتباين 64 يساوي 8.",
-   "options": [
-    "صح",
-    "خطأ"
-   ],
-   "answer": "صح",
-   "generated": true,
-   "sourcePage": 107,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|19#48",
    "lessonId": "g|prep-3|math|ar|19",
    "format": "blank",
    "prompt": "(2x^2)^3 = ______ x^6 .",
-   "answer": "8",
-   "generated": true,
-   "sourcePage": 107,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|19#50",
-   "lessonId": "g|prep-3|math|ar|19",
-   "format": "blank",
-   "prompt": "رأس y = x^2 - 6x هو (3، ______).",
-   "answer": "-9",
-   "generated": true,
-   "sourcePage": 107,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|19#51",
-   "lessonId": "g|prep-3|math|ar|19",
-   "format": "blank",
-   "prompt": "مدى 4، 10، 25 = ______ .",
-   "answer": "21",
-   "generated": true,
-   "sourcePage": 107,
-   "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|19#52",
-   "lessonId": "g|prep-3|math|ar|19",
-   "format": "blank",
-   "prompt": "الانحراف المعياري للتباين 64 = ______ .",
    "answer": "8",
    "generated": true,
    "sourcePage": 107,
@@ -18770,22 +16954,6 @@
    "source": "authored"
   },
   {
-   "id": "g|prep-3|math|ar|19#57",
-   "lessonId": "g|prep-3|math|ar|19",
-   "format": "mcq",
-   "prompt": "ميل العمودي على ميله 5:",
-   "options": [
-    "سالب 1/5",
-    "5",
-    "1/5",
-    "سالب 5"
-   ],
-   "answer": "سالب 1/5",
-   "generated": true,
-   "sourcePage": 107,
-   "source": "authored"
-  },
-  {
    "id": "g|prep-3|math|ar|19#58",
    "lessonId": "g|prep-3|math|ar|19",
    "format": "mcq",
@@ -18808,16 +16976,6 @@
    "generated": true,
    "sourcePage": 107,
    "source": "authored"
-  },
-  {
-   "id": "g|prep-3|math|ar|19#60",
-   "lessonId": "g|prep-3|math|ar|19",
-   "format": "blank",
-   "prompt": "جذور y = x^2 - x - 6 هي 3 و______ .",
-   "answer": "-2",
-   "generated": true,
-   "sourcePage": 107,
-   "source": "authored"
   }
  ],
  "perLesson": [
@@ -18829,97 +16987,97 @@
   {
    "lessonId": "g|prep-3|math|ar|1",
    "title": "1-2 المعادلات الأسية",
-   "count": 102
+   "count": 67
   },
   {
    "lessonId": "g|prep-3|math|ar|2",
    "title": "تقييم الوحدة الأولى",
-   "count": 72
+   "count": 59
   },
   {
    "lessonId": "g|prep-3|math|ar|3",
    "title": "2-1 الدالة التربيعية",
-   "count": 99
+   "count": 91
   },
   {
    "lessonId": "g|prep-3|math|ar|4",
    "title": "2-2 مجموعة الأصفار الحقيقية لدوال كثيرات الحدود",
-   "count": 86
+   "count": 74
   },
   {
    "lessonId": "g|prep-3|math|ar|5",
    "title": "2-3 الدوال الجبرية النسبية",
-   "count": 81
+   "count": 74
   },
   {
    "lessonId": "g|prep-3|math|ar|6",
    "title": "2-4 المجال المشترك والكسور الجبرية المتكافئة",
-   "count": 73
+   "count": 64
   },
   {
    "lessonId": "g|prep-3|math|ar|7",
    "title": "2-5 العمليات على الكسور الجبرية النسبية",
-   "count": 74
+   "count": 72
   },
   {
    "lessonId": "g|prep-3|math|ar|8",
    "title": "تقييم الوحدة الثانية",
-   "count": 67
+   "count": 57
   },
   {
    "lessonId": "g|prep-3|math|ar|9",
    "title": "3-1 تشابه المضلعات",
-   "count": 64
+   "count": 61
   },
   {
    "lessonId": "g|prep-3|math|ar|10",
    "title": "3-2 تشابه المثلثات",
-   "count": 61
+   "count": 58
   },
   {
    "lessonId": "g|prep-3|math|ar|11",
    "title": "3-3 التمدد",
-   "count": 59
+   "count": 57
   },
   {
    "lessonId": "g|prep-3|math|ar|12",
    "title": "3-4 النسب المثلثية للزاوية الحادة",
-   "count": 64
+   "count": 57
   },
   {
    "lessonId": "g|prep-3|math|ar|13",
    "title": "3-5 النسب المثلثية لبعض الزوايا الخاصة",
-   "count": 60
+   "count": 55
   },
   {
    "lessonId": "g|prep-3|math|ar|14",
    "title": "3-6 العلاقة بين ميل المستقيمين المتوازيين والمتعامدين",
-   "count": 67
+   "count": 65
   },
   {
    "lessonId": "g|prep-3|math|ar|15",
    "title": "3-7 معادلة الخط المستقيم",
-   "count": 69
+   "count": 61
   },
   {
    "lessonId": "g|prep-3|math|ar|16",
    "title": "تقييم الوحدة الثالثة",
-   "count": 47
+   "count": 41
   },
   {
    "lessonId": "g|prep-3|math|ar|17",
    "title": "4-1 مقاييس التشتت",
-   "count": 67
+   "count": 63
   },
   {
    "lessonId": "g|prep-3|math|ar|18",
    "title": "تقييم الوحدة الرابعة",
-   "count": 50
+   "count": 43
   },
   {
    "lessonId": "g|prep-3|math|ar|19",
    "title": "تقييم نهائي",
-   "count": 53
+   "count": 42
   }
  ],
  "lessons": [
