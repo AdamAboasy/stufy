@@ -22,14 +22,19 @@
  *    حد الباقة** (`maxSubjects`): مجاني مادتين، شاطر ٤، دحيح وبطل من غير حد.
  *    فاضية = كل مواد المرحلة على مستوى الدالة دي؛ شاشة «أسئلتي» مش بتناديها
  *    فاضية، لأنها بتسأل الطالب يختار مواده الأول (آدم ٢٣/١٢).
- * 7. نسخ اللغة (`ar`/`en`/`fr`): بنسيب كل نسخ المادة المختارة. الفلترة على لغة
- *    الدراسة محتاجة حقل «لغة كتاب الطالب» وده مش موجود في التطبيق لسه.
+ * 7. لغة الكتاب: المادة الواحدة ليها أكتر من نسخة على قد لغات الكتاب
+ *    (`ar`/`en`/`fr`)، والطالب بيذاكر بواحدة. بنسيب نسخة واحدة حسب
+ *    `languageTrack` بنفس ترتيب `ministryCurriculum`: «لغات» → en ثم fr ثم ar،
+ *    و«عربي» → ar ثم en ثم fr. النسخة اللي لغتها مش لغة كتاب (`any`/`ext`) مش
+ *    نسخة لغوية، فبتفضل زي ما هي. `languageTrack` الغايب (حساب قديم قبل سؤال
+ *    اللغة) = من غير فلتر: مفيش نسخة بتختفي من حد.
  *
  * مادة في المنهج ومالهاش بنك (زي `geology` في تالتة علمي، و`english` في تالتة،
  * و`religion-islamic` في تالتة) مش بتزوّد حاجة ومش بتخفي حد: بتتشال من النتيجة
  * لوحدها والباقي بيفضل ظاهر.
  */
 import type { BankMeta } from './questionIndex.ts';
+import type { LanguageTrack } from '../types/index.ts';
 import { filterBanksByReligion } from '../data/academicPath.ts';
 
 export type EducationSystemKey = 'general' | 'azhar' | 'baccalaureate';
@@ -98,6 +103,8 @@ export interface StudentBankFilter {
   stageId?: string | null;
   /** `AcademicPath.system` */
   system?: EducationSystemKey | null;
+  /** `AcademicPath.languageTrack` — لغة دراسة الطالب (لغات / عربي) */
+  languageTrack?: LanguageTrack | null;
   /** `AcademicPath.secondLanguage` */
   secondLanguage?: string | null;
   /** `AcademicPath.bacTrack` */
@@ -125,6 +132,62 @@ export const effectiveSubjectIds = (
   const chosen = (subjectIds ?? []).filter(id => typeof id === 'string' && id.trim().length > 0);
   if (!Number.isFinite(maxSubjects as number)) return chosen;
   return chosen.slice(0, Math.max(0, Math.floor(maxSubjects as number)));
+};
+
+/**
+ * ترتيب نسخ المادة حسب لغة الدراسة — نفس ترتيب `ministryCurriculum`.
+ * كل قايمة فيها كل لغات الكتاب، فالنسخة المختارة دايمًا موجودة لو المادة ليها
+ * نسخة واحدة على الأقل: مفيش مادة بتختفي، الزيادة اللغوية بس هي اللي بتتشال.
+ */
+const BOOK_LANGUAGE_ORDER: Record<LanguageTrack, string[]> = {
+  languages: ['en', 'fr', 'ar'],
+  arabic: ['ar', 'en', 'fr']
+};
+
+/** لغات الكتاب اللي بتتكرر بيها نسخ المادة (`any`/`ext` مش نسخة لغوية) */
+const BOOK_LANGUAGES: string[] = ['ar', 'en', 'fr'];
+
+/**
+ * نسخة واحدة من كل مادة بلغة دراسة الطالب.
+ *
+ * الباج اللي آدم بلّغ عنه (٢٣/١٢): طالب عربي في تالتة ثانوي كان بيشوف الأحياء
+ * تلات مرات (عربي/إنجليزي/فرنسي)، وكل نسخة ليها نفس الدروس. البادئة والمرحلة
+ * والمادة هي هوية المادة، واللغة هي اللي بتختار النسخة.
+ *
+ * لغة غايبة = مفيش فلتر (زي `system` الغايب = عام بالظبط: الغياب مش فلتر).
+ */
+export const filterBanksByLanguage = (
+  banks: BankMeta[],
+  languageTrack?: LanguageTrack | null
+): BankMeta[] => {
+  const order = languageTrack ? BOOK_LANGUAGE_ORDER[languageTrack] : null;
+  if (!order) return banks;
+
+  const groups = new Map<string, BankMeta[]>();
+  for (const bank of banks) {
+    const { prefix, stage, subject, track } = partsOf(bank.bookKey);
+    if (!BOOK_LANGUAGES.includes(track)) continue;
+    const key = `${prefix}|${stage}|${subject}`;
+    const list = groups.get(key);
+    if (list) list.push(bank);
+    else groups.set(key, [bank]);
+  }
+
+  const drop = new Set<string>();
+  for (const group of groups.values()) {
+    if (group.length < 2) continue;
+    let best = Number.POSITIVE_INFINITY;
+    for (const bank of group) {
+      const rank = order.indexOf(partsOf(bank.bookKey).track);
+      if (rank >= 0 && rank < best) best = rank;
+    }
+    if (!Number.isFinite(best)) continue;
+    for (const bank of group) {
+      if (order.indexOf(partsOf(bank.bookKey).track) !== best) drop.add(bank.bookKey);
+    }
+  }
+
+  return drop.size > 0 ? banks.filter(bank => !drop.has(bank.bookKey)) : banks;
 };
 
 export const banksForStudent = (banks: BankMeta[], filter: StudentBankFilter): BankMeta[] => {
@@ -169,5 +232,7 @@ export const banksForStudent = (banks: BankMeta[], filter: StudentBankFilter): B
     picked = picked.filter(bank => wanted.has(partsOf(bank.bookKey).subject));
   }
 
-  return picked;
+  // لغة الكتاب: نسخة واحدة لكل مادة، وآخر خطوة بعد كل الفلاتر عشان ما توسّعش
+  // اللي قبلها وما تختارش نسخة لمادة اتشالت أصلًا.
+  return filterBanksByLanguage(picked, filter.languageTrack);
 };
