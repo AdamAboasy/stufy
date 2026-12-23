@@ -25,8 +25,8 @@
    "prompt": "Complète : Je parle ______ professeurs.",
    "options": [
     "au",
-    "aux",
     "à les",
+    "aux",
     "des"
    ],
    "answer": "aux",
@@ -40,9 +40,9 @@
    "format": "mcq",
    "prompt": "Complète : Il revient ______ lycée.",
    "options": [
+    "du",
     "de le",
     "de la",
-    "du",
     "des"
    ],
    "answer": "du",
@@ -57,9 +57,9 @@
    "prompt": "Complète : Elle sort ______ bibliothèques.",
    "options": [
     "de les",
-    "des",
     "du",
-    "de la"
+    "de la",
+    "des"
    ],
    "answer": "des",
    "generated": true,
@@ -72,10 +72,10 @@
    "format": "mcq",
    "prompt": "Le premier jour de la semaine est :",
    "options": [
-    "le premier",
     "le deuxième",
     "le troisième",
-    "le dernier"
+    "le dernier",
+    "le premier"
    ],
    "answer": "le premier",
    "generated": true,
@@ -88,10 +88,10 @@
    "format": "mcq",
    "prompt": "Le féminin de acteur est :",
    "options": [
-    "actrice",
     "acteure",
     "acteuse",
-    "acteurette"
+    "acteurette",
+    "actrice"
    ],
    "answer": "actrice",
    "generated": true,
@@ -104,9 +104,9 @@
    "format": "mcq",
    "prompt": "Le féminin de professeur est :",
    "options": [
+    "professeure",
     "professoresse",
     "professrice",
-    "professeure",
     "professeuse"
    ],
    "answer": "professeure",
@@ -120,10 +120,10 @@
    "format": "mcq",
    "prompt": "Complète : Nous ______ nos devoirs.",
    "options": [
+    "faisons",
     "faites",
     "font",
-    "fais",
-    "faisons"
+    "fais"
    ],
    "answer": "faisons",
    "generated": true,
@@ -137,9 +137,9 @@
    "prompt": "Complète : Ils ______ le bus.",
    "options": [
     "prend",
+    "prennent",
     "prenons",
-    "prenez",
-    "prennent"
+    "prenez"
    ],
    "answer": "prennent",
    "generated": true,
@@ -152,10 +152,10 @@
    "format": "mcq",
    "prompt": "La forme négative de l'impératif est :",
    "options": [
+    "Ne prends pas ton vélo.",
     "Prends pas ton vélo.",
     "Tu ne prends pas ton vélo.",
-    "Prends ne pas ton vélo.",
-    "Ne prends pas ton vélo."
+    "Prends ne pas ton vélo."
    ],
    "answer": "Ne prends pas ton vélo.",
    "generated": true,
@@ -233,6 +233,56 @@
    "source": "authored"
   },
   {
+   "id": "g|sec-2|second-french|any|0#16",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "blank",
+   "prompt": "Complète : Je vais ______ cinéma.",
+   "answer": "au",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#17",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "blank",
+   "prompt": "Complète : Il revient ______ lycée.",
+   "answer": "du",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#18",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "blank",
+   "prompt": "Complète : Nous ______ nos devoirs.",
+   "answer": "faisons",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#19",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "blank",
+   "prompt": "Complète : Ils ______ le bus.",
+   "answer": "prennent",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#20",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "blank",
+   "prompt": "Le féminin de acteur est ______ .",
+   "answer": "actrice",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
    "id": "g|sec-2|second-french|any|0#21",
    "lessonId": "g|sec-2|second-french|any|0",
    "format": "blank",
@@ -249,8 +299,8 @@
    "prompt": "Quand il y a du soleil et il fait chaud, c'est :",
    "options": [
     "l'hiver",
-    "l'été",
     "l'automne",
+    "l'été",
     "le printemps"
    ],
    "answer": "l'été",
@@ -280,10 +330,10 @@
    "format": "mcq",
    "prompt": "On dit : j'habite ______ Maroc.",
    "options": [
-    "au",
     "en",
     "aux",
-    "à"
+    "à",
+    "au"
    ],
    "answer": "au",
    "generated": true,
@@ -296,9 +346,9 @@
    "format": "mcq",
    "prompt": "On dit : j'habite ______ États-Unis.",
    "options": [
-    "aux",
     "au",
     "en",
+    "aux",
     "à"
    ],
    "answer": "aux",
@@ -313,9 +363,9 @@
    "prompt": "On dit : j'habite ______ Alexandrie.",
    "options": [
     "en",
+    "à",
     "au",
-    "aux",
-    "à"
+    "aux"
    ],
    "answer": "à",
    "generated": true,
@@ -328,9 +378,9 @@
    "format": "mcq",
    "prompt": "Complète : Je ______ de Paris.",
    "options": [
-    "viens",
     "vient",
     "venons",
+    "viens",
     "venez"
    ],
    "answer": "viens",
@@ -344,8 +394,8 @@
    "format": "mcq",
    "prompt": "Le futur proche se forme avec le verbe aller et :",
    "options": [
-    "l'infinitif",
     "le participe passé",
+    "l'infinitif",
     "le présent",
     "l'impératif"
    ],
@@ -378,8 +428,8 @@
    "options": [
     "il neige",
     "il fait chaud",
-    "il y a du soleil",
-    "il pleut"
+    "il pleut",
+    "il y a du soleil"
    ],
    "answer": "il pleut",
    "generated": true,
@@ -468,6 +518,36 @@
     "Faux"
    ],
    "answer": "Faux",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#16",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "blank",
+   "prompt": "On dit : j'habite ______ France.",
+   "answer": "en",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#17",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "blank",
+   "prompt": "On dit : j'habite ______ Maroc.",
+   "answer": "au",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#18",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "blank",
+   "prompt": "Complète : Je ______ de Paris.",
+   "answer": "viens",
    "generated": true,
    "sourcePage": 5,
    "source": "authored"
@@ -602,9 +682,9 @@
    "format": "mcq",
    "prompt": "L'impératif affirmatif de prendre avec tu est :",
    "options": [
+    "Prends !",
     "Tu prends !",
     "Prenons !",
-    "Prends !",
     "Prenez !"
    ],
    "answer": "Prends !",
@@ -620,8 +700,8 @@
    "options": [
     "Faites-vous !",
     "Vous faites !",
-    "Faites !",
-    "Fais !"
+    "Fais !",
+    "Faites !"
    ],
    "answer": "Faites !",
    "generated": true,
@@ -636,8 +716,8 @@
    "options": [
     "vient",
     "venons",
-    "venez",
-    "viennent"
+    "viennent",
+    "venez"
    ],
    "answer": "viennent",
    "generated": true,
@@ -656,6 +736,26 @@
     "vais"
    ],
    "answer": "aller",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#27",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "blank",
+   "prompt": "L'impératif affirmatif de faire avec vous est ______ !",
+   "answer": "Faites",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#28",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "blank",
+   "prompt": "Complète : Ils ______ de Tunisie.",
+   "answer": "viennent",
    "generated": true,
    "sourcePage": 5,
    "source": "authored"
@@ -739,8 +839,8 @@
    "options": [
     "bleux",
     "bleues",
-    "bleu",
-    "bleus"
+    "bleus",
+    "bleu"
    ],
    "answer": "bleus",
    "generated": true,
@@ -754,9 +854,9 @@
    "prompt": "Complète : Il est ______ gentil.",
    "options": [
     "beaucoup",
-    "très",
     "trop de",
-    "plus"
+    "plus",
+    "très"
    ],
    "answer": "très",
    "generated": true,
@@ -769,8 +869,8 @@
    "format": "mcq",
    "prompt": "Complète : J'aime ______ le cinéma.",
    "options": [
-    "beaucoup",
     "très",
+    "beaucoup",
     "plus",
     "aussi"
    ],
@@ -785,10 +885,10 @@
    "format": "mcq",
    "prompt": "Complète : ______ robe est jolie.",
    "options": [
+    "Cette",
     "Ce",
     "Ces",
-    "Cet",
-    "Cette"
+    "Cet"
    ],
    "answer": "Cette",
    "generated": true,
@@ -802,8 +902,8 @@
    "prompt": "Complète : Je prends ce livre et je ______ lis.",
    "options": [
     "la",
-    "les",
     "le",
+    "les",
     "lui"
    ],
    "answer": "le",
@@ -817,8 +917,8 @@
    "format": "mcq",
    "prompt": "Complète : Elle achète ces chaussures et elle ______ aime.",
    "options": [
-    "le",
     "les",
+    "le",
     "la",
     "lui"
    ],
@@ -833,8 +933,8 @@
    "format": "mcq",
    "prompt": "Complète : J'______ ce manteau.",
    "options": [
-    "essaye seulement",
     "essaie",
+    "essaye seulement",
     "essaies",
     "essayons"
    ],
@@ -849,10 +949,10 @@
    "format": "mcq",
    "prompt": "Complète : Nous ______ une robe.",
    "options": [
-    "achetons",
     "achetez",
     "achètent",
-    "achète"
+    "achète",
+    "achetons"
    ],
    "answer": "achetons",
    "generated": true,
@@ -867,8 +967,8 @@
    "options": [
     "veux",
     "veut",
-    "voudrais",
-    "voulons"
+    "voulons",
+    "voudrais"
    ],
    "answer": "voudrais",
    "generated": true,
@@ -942,6 +1042,36 @@
    "source": "authored"
   },
   {
+   "id": "g|sec-2|second-french|any|2#16",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "blank",
+   "prompt": "Complète : Il est ______ gentil.",
+   "answer": "très",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#17",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "blank",
+   "prompt": "Complète : ______ robe est jolie.",
+   "answer": "Cette",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#18",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "blank",
+   "prompt": "Complète : Je prends ce livre et je ______ lis.",
+   "answer": "le",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
    "id": "g|sec-2|second-french|any|2#19",
    "lessonId": "g|sec-2|second-french|any|2",
    "format": "blank",
@@ -959,8 +1089,8 @@
    "options": [
     "te",
     "se",
-    "me suis",
-    "me"
+    "me",
+    "me suis"
    ],
    "answer": "me",
    "generated": true,
@@ -973,9 +1103,9 @@
    "format": "mcq",
    "prompt": "Complète : Ils ______ habillent vite.",
    "options": [
+    "s'",
     "se sont",
     "me",
-    "s'",
     "te"
    ],
    "answer": "s'",
@@ -991,8 +1121,8 @@
    "options": [
     "grand que",
     "le plus grand",
-    "plus grand que",
-    "aussi grand"
+    "aussi grand",
+    "plus grand que"
    ],
    "answer": "plus grand que",
    "generated": true,
@@ -1005,9 +1135,9 @@
    "format": "mcq",
    "prompt": "Complète : Elle est ______ que sa sœur.",
    "options": [
-    "plus grande",
     "plus grand",
     "la plus grande",
+    "plus grande",
     "grande plus"
    ],
    "answer": "plus grande",
@@ -1021,10 +1151,10 @@
    "format": "mcq",
    "prompt": "Le passé récent se forme avec le verbe venir de et :",
    "options": [
+    "l'infinitif",
     "le participe passé",
     "le présent",
-    "l'impératif",
-    "l'infinitif"
+    "l'impératif"
    ],
    "answer": "l'infinitif",
    "generated": true,
@@ -1038,9 +1168,9 @@
    "prompt": "Complète : Je viens ______ finir mon travail.",
    "options": [
     "à",
-    "de",
     "d'",
-    "en"
+    "en",
+    "de"
    ],
    "answer": "de",
    "generated": true,
@@ -1054,8 +1184,8 @@
    "prompt": "Complète : Elle ______ le thé.",
    "options": [
     "préfére",
-    "préfère",
     "préfèr",
+    "préfère",
     "préférer"
    ],
    "answer": "préfère",
@@ -1069,8 +1199,8 @@
    "format": "mcq",
    "prompt": "Complète : Nous ______ à la maison.",
    "options": [
-    "nous reposons",
     "se reposons",
+    "nous reposons",
     "nous repose",
     "reposons nous"
    ],
@@ -1136,11 +1266,51 @@
    "source": "authored"
   },
   {
+   "id": "g|sec-2|second-french|any|3#13",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "blank",
+   "prompt": "Complète : Je ______ lève à sept heures.",
+   "answer": "me",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
    "id": "g|sec-2|second-french|any|3#14",
    "lessonId": "g|sec-2|second-french|any|3",
    "format": "blank",
    "prompt": "Le comparatif de grand est plus ______ que.",
    "answer": "grand",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#15",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "blank",
+   "prompt": "Complète : Je viens ______ finir mon travail.",
+   "answer": "de",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#16",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "blank",
+   "prompt": "Complète : Elle ______ le thé.",
+   "answer": "préfère",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#17",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "blank",
+   "prompt": "Complète : Nous ______ à la maison.",
+   "answer": "nous reposons",
    "generated": true,
    "sourcePage": 5,
    "source": "authored"
@@ -1154,28 +1324,1251 @@
    "generated": true,
    "sourcePage": 5,
    "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#31",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "Complète : Bruno et Noémie sont sur le ______ devant le centre commercial.",
+   "options": [
+    "feu tricolore",
+    "trottoir",
+    "autobus",
+    "rue"
+   ],
+   "answer": "trottoir",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#32",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "Le camion est dans la ______ à droite du feu.",
+   "options": [
+    "place",
+    "rue",
+    "trottoir",
+    "voiture"
+   ],
+   "answer": "rue",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#33",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "Pour indiquer la direction on dit : Tournez à ______ au troisième feu.",
+   "options": [
+    "gauchement",
+    "gauches",
+    "gauche",
+    "gauchir"
+   ],
+   "answer": "gauche",
+   "generated": true,
+   "sourcePage": 79,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#34",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "On dit : Prends la première rue à ______ .",
+   "options": [
+    "droit",
+    "droites",
+    "droitiser",
+    "droite"
+   ],
+   "answer": "droite",
+   "generated": true,
+   "sourcePage": 79,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#35",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "Le feu qui règle la circulation s'appelle le feu :",
+   "options": [
+    "tricolore rouge",
+    "tricolore",
+    "tricycle",
+    "tricot"
+   ],
+   "answer": "tricolore",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#36",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "Complète : Les enfants ______ sur le trottoir.",
+   "options": [
+    "marche",
+    "marchent",
+    "marchez",
+    "marchons"
+   ],
+   "answer": "marchent",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#37",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "Complète : La voiture ______ à gauche.",
+   "options": [
+    "tourne",
+    "tournent",
+    "tournez",
+    "tournons"
+   ],
+   "answer": "tourne",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#38",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "Complète : Les piétons ______ la rue.",
+   "options": [
+    "traversent",
+    "traverse",
+    "traversez",
+    "traversons"
+   ],
+   "answer": "traversent",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#39",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "Complète : La moto ______ à droite.",
+   "options": [
+    "avancent",
+    "avancez",
+    "avance",
+    "avançons"
+   ],
+   "answer": "avance",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#40",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "Le trottoir est la partie de la rue où marchent les piétons.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#41",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "Un autobus est un lieu de la ville.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#42",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "On dit : Prends la première rue à droite.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 79,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#43",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "On dit : les enfants marchent sur le trottoir.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#44",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "blank",
+   "prompt": "Complète : Bruno est sur le ______ devant le centre commercial.",
+   "answer": "trottoir",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#45",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "blank",
+   "prompt": "Complète : Les enfants ______ sur le trottoir.",
+   "answer": "marchent",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#46",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "blank",
+   "prompt": "Complète : Les piétons ______ la rue.",
+   "answer": "traversent",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#47",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "blank",
+   "prompt": "Le ______ tricolore règle la circulation.",
+   "answer": "feu",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#48",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "blank",
+   "prompt": "Un grand magasin de la ville s'appelle le centre ______ .",
+   "answer": "commercial",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#30",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "Complète : Le chat est ______ la table.",
+   "options": [
+    "dans",
+    "sur",
+    "devant",
+    "entre"
+   ],
+   "answer": "sur",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#31",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "Complète : Le sac est ______ la chambre.",
+   "options": [
+    "dans",
+    "sur",
+    "devant",
+    "sous"
+   ],
+   "answer": "dans",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#32",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "Complète : La voiture est ______ la maison.",
+   "options": [
+    "devant",
+    "dans",
+    "sur",
+    "entre"
+   ],
+   "answer": "devant",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#33",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "Complète : L'école est ______ la banque et la poste.",
+   "options": [
+    "sur",
+    "dans",
+    "sous",
+    "entre"
+   ],
+   "answer": "entre",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#34",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "Complète : Le stylo est ______ le cahier.",
+   "options": [
+    "sous",
+    "sur",
+    "entre",
+    "devant"
+   ],
+   "answer": "sous",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#35",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "Le gymnase est à côté ______ cinéma.",
+   "options": [
+    "de le",
+    "de la",
+    "des",
+    "du"
+   ],
+   "answer": "du",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#36",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "Je vais ______ piscine.",
+   "options": [
+    "au",
+    "à la",
+    "aux",
+    "à le"
+   ],
+   "answer": "à la",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#37",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "On dit : je vais à la piscine.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#38",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "On dit : le gymnase est à côté de le cinéma.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#39",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "L'impératif de aller avec nous est : allons.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#40",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "L'impératif négatif de écouter avec tu est : n'écoute pas.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#41",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "blank",
+   "prompt": "Complète : Le chat est ______ la table.",
+   "answer": "sur",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#42",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "blank",
+   "prompt": "Complète : L'école est ______ la banque et la poste.",
+   "answer": "entre",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#43",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "blank",
+   "prompt": "Le gymnase est à côté ______ cinéma.",
+   "answer": "du",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#44",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "blank",
+   "prompt": "Je vais ______ piscine.",
+   "answer": "à la",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#45",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "blank",
+   "prompt": "L'impératif de aller avec nous est ______ .",
+   "answer": "allons",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#19",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "mcq",
+   "prompt": "Complète : Je viens ______ arriver.",
+   "options": [
+    "de",
+    "à",
+    "du",
+    "d'"
+   ],
+   "answer": "d'",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#20",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "mcq",
+   "prompt": "Complète : Nous venons ______ déjeuner.",
+   "options": [
+    "de",
+    "d'",
+    "du",
+    "à"
+   ],
+   "answer": "de",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#21",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "mcq",
+   "prompt": "Complète : Amélie est aussi élégante ______ Noémie.",
+   "options": [
+    "qu'",
+    "comme",
+    "que",
+    "de"
+   ],
+   "answer": "que",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#22",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "mcq",
+   "prompt": "Complète : Louis est ______ bavard que Maxime.",
+   "options": [
+    "moin",
+    "plus moins",
+    "aussi peu",
+    "moins"
+   ],
+   "answer": "moins",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#23",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "mcq",
+   "prompt": "Complète : Tu ______ à sept heures.",
+   "options": [
+    "se lèves",
+    "te lèves",
+    "te lève",
+    "me lèves"
+   ],
+   "answer": "te lèves",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#24",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "mcq",
+   "prompt": "On dit : je viens d'arriver.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#25",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "mcq",
+   "prompt": "On dit : nous venons d'déjeuner.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#26",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "mcq",
+   "prompt": "Le comparatif d'égalité se forme avec aussi et que.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#27",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "mcq",
+   "prompt": "On dit : tu se lèves à sept heures.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#28",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "blank",
+   "prompt": "Complète : Je viens ______ arriver.",
+   "answer": "d'",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#29",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "blank",
+   "prompt": "Complète : Nous venons ______ déjeuner.",
+   "answer": "de",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#30",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "blank",
+   "prompt": "Le comparatif d'égalité se forme avec ______ et que.",
+   "answer": "aussi",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#31",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "blank",
+   "prompt": "Complète : Tu ______ lèves à sept heures.",
+   "answer": "te",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#20",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "Complète : Je ______ cette chemise, elle est jolie.",
+   "options": [
+    "préfére",
+    "préférer",
+    "préfère",
+    "préfères-tu"
+   ],
+   "answer": "préfère",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#21",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "Le féminin de l'adjectif vert est :",
+   "options": [
+    "verde",
+    "verts",
+    "verte"
+   ],
+   "answer": "verte",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#22",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "Le pluriel de l'adjectif blanc est :",
+   "options": [
+    "blanc",
+    "blanches",
+    "blanx",
+    "blancs"
+   ],
+   "answer": "blancs",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#23",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "Complète : ______ chaussures sont belles.",
+   "options": [
+    "Ces",
+    "Cette",
+    "Ce",
+    "Cet"
+   ],
+   "answer": "Ces",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#24",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "Complète : Je ______ cette veste.",
+   "options": [
+    "met",
+    "mettons",
+    "mettent",
+    "mets"
+   ],
+   "answer": "mets",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#25",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "Complète : Nous ______ essayer ce pantalon.",
+   "options": [
+    "pouvez",
+    "peuvent",
+    "pouvons",
+    "peux"
+   ],
+   "answer": "pouvons",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#26",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "Pour demander la permission on dit : Est-ce que je ______ essayer ?",
+   "options": [
+    "peux",
+    "peut",
+    "pouvons",
+    "pouvez"
+   ],
+   "answer": "peux",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#27",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "Complète : Elle ______ acheter une robe.",
+   "options": [
+    "veux",
+    "veut",
+    "voulons",
+    "voulez"
+   ],
+   "answer": "veut",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#28",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "On dit : je préfère cette chemise.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#29",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "Le féminin de vert est verde.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#30",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "Le pluriel de blanc est blanches pour un nom masculin.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#31",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "On dit : ces chaussures sont belles.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#32",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "blank",
+   "prompt": "Complète : Je ______ cette veste.",
+   "answer": "mets",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#33",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "blank",
+   "prompt": "Complète : Nous ______ essayer ce pantalon.",
+   "answer": "pouvons",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#34",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "blank",
+   "prompt": "Complète : ______ chaussures sont belles.",
+   "answer": "Ces",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#35",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "blank",
+   "prompt": "Le féminin de vert est ______ .",
+   "answer": "verte",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#36",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "Complète : Je prends ces chaussures et je ______ mets.",
+   "options": [
+    "le",
+    "la",
+    "les",
+    "lui"
+   ],
+   "answer": "les",
+   "generated": true,
+   "sourcePage": 98,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#37",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "Complète : Tu aimes ce pull ? Oui, je ______ aime.",
+   "options": [
+    "le",
+    "la",
+    "l'",
+    "les"
+   ],
+   "answer": "l'",
+   "generated": true,
+   "sourcePage": 98,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#38",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "On dit : je prends ces chaussures et je les mets.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 98,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#39",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "Le pronom COD de ce pull est la.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 98,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#40",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "blank",
+   "prompt": "Complète : Je prends ces chaussures et je ______ mets.",
+   "answer": "les",
+   "generated": true,
+   "sourcePage": 98,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#41",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "blank",
+   "prompt": "Complète : Tu aimes ce pull ? Oui, je ______ aime.",
+   "answer": "l'",
+   "generated": true,
+   "sourcePage": 98,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#32",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "mcq",
+   "prompt": "Complète : Nous allons ______ nos devoirs.",
+   "options": [
+    "faisons",
+    "fait",
+    "faites",
+    "faire"
+   ],
+   "answer": "faire",
+   "generated": true,
+   "sourcePage": 100,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#33",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "mcq",
+   "prompt": "Complète : Je vais ______ au cinéma.",
+   "options": [
+    "vais",
+    "aller",
+    "allé",
+    "aille"
+   ],
+   "answer": "aller",
+   "generated": true,
+   "sourcePage": 100,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#34",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "mcq",
+   "prompt": "On dit : nous allons faire nos devoirs.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 100,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#35",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "mcq",
+   "prompt": "On dit : je vais allé au cinéma.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 100,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#36",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "blank",
+   "prompt": "Complète : Nous allons ______ nos devoirs.",
+   "answer": "faire",
+   "generated": true,
+   "sourcePage": 100,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#37",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "blank",
+   "prompt": "Complète : Je vais ______ au cinéma.",
+   "answer": "aller",
+   "generated": true,
+   "sourcePage": 100,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#46",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "On dit : nous nous levons à sept heures.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#49",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "On dit : les voitures traversent la place.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#47",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "On dit : je me lève à six heures du matin.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#50",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "On dit : le livre est sur la table et la lampe est dessous la table.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#42",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "On dit : cette chaussures sont belles.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#43",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "On dit : je préfère cette chemise et je la mets.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#44",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "On dit : nous pouvons essayé ce pantalon.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#38",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "mcq",
+   "prompt": "On dit : elle veut achète une robe.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#39",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "mcq",
+   "prompt": "On dit : je vais faire mes devoirs.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 100,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#40",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "mcq",
+   "prompt": "On dit : tu prends ces chaussures et tu les met.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 98,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#51",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "On dit : il y a une banque près de la poste.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#48",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "On dit : je me laves les mains.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#49",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "On dit : elle s'appelle Nadia.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#52",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "On dit : le chat est derrière le canapé.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
   }
  ],
  "perLesson": [
   {
    "lessonId": "g|sec-2|second-french|any|0",
    "title": "Unité 0 : Révisions (prépositions de lieu, articles contractés, ordinaux, professions, prendre/faire, impératif)",
-   "count": 23
+   "count": 49
   },
   {
    "lessonId": "g|sec-2|second-french|any|1",
    "title": "Unité 1 : Le Club des citadins (la ville, les itinéraires, les professions, la météo, habiter à/en/au, venir, futur proche)",
-   "count": 26
+   "count": 52
   },
   {
    "lessonId": "g|sec-2|second-french|any|2",
    "title": "Unité 3 : Le Club des lookés (vêtements, couleurs, très/beaucoup, adjectifs démonstratifs, pronoms COD, essayer/acheter/mettre, vouloir/pouvoir)",
-   "count": 16
+   "count": 44
   },
   {
    "lessonId": "g|sec-2|second-french|any|3",
    "title": "Unité 4 : Le Club des décorateurs (la maison, verbes pronominaux, comparatif, impératif, passé récent, préférer)",
-   "count": 14
+   "count": 40
   }
  ],
  "lessons": [
