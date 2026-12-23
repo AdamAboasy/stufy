@@ -8,10 +8,10 @@
    "format": "mcq",
    "prompt": "La forme la plus simple de i²⁴ est :",
    "options": [
-    "1",
-    "i",
     "moins 1",
-    "moins i"
+    "moins i",
+    "1",
+    "i"
    ],
    "answer": "1",
    "generated": true,
@@ -25,9 +25,9 @@
    "prompt": "La forme la plus simple de i³⁷ est :",
    "options": [
     "i",
-    "1",
     "moins 1",
-    "moins i"
+    "moins i",
+    "1"
    ],
    "answer": "i",
    "generated": true,
@@ -40,10 +40,10 @@
    "format": "mcq",
    "prompt": "La forme la plus simple de i^(4n+42) (n entier) est :",
    "options": [
+    "moins i",
     "moins 1",
     "1",
-    "i",
-    "moins i"
+    "i"
    ],
    "answer": "moins 1",
    "generated": true,
@@ -116,9 +116,9 @@
    "format": "mcq",
    "prompt": "La forme la plus simple de i⁶⁶ est :",
    "options": [
+    "i",
     "moins 1",
     "1",
-    "i",
     "moins i"
    ],
    "answer": "moins 1",
@@ -132,10 +132,10 @@
    "format": "mcq",
    "prompt": "La forme la plus simple de i⁻⁴⁵ est :",
    "options": [
-    "moins i",
     "i",
-    "1",
-    "moins 1"
+    "moins i",
+    "moins 1",
+    "1"
    ],
    "answer": "moins i",
    "generated": true,
@@ -148,10 +148,10 @@
    "format": "mcq",
    "prompt": "La forme la plus simple de i^(4n+2) (n entier) est :",
    "options": [
-    "moins 1",
-    "1",
+    "moins i",
     "i",
-    "moins i"
+    "moins 1",
+    "1"
    ],
    "answer": "moins 1",
    "generated": true,
@@ -254,9 +254,9 @@
    "format": "mcq",
    "prompt": "Les racines de l'équation x² - 4x + k = 0 sont égales si :",
    "options": [
+    "k = 8",
     "k = 1",
     "k = 4",
-    "k = 8",
     "k = 16"
    ],
    "answer": "k = 4",
@@ -270,10 +270,10 @@
    "format": "mcq",
    "prompt": "Les racines de l'équation Lx² - 12x + 9 = 0 sont complexes si :",
    "options": [
-    "L inférieur à 4",
     "L supérieur à 4",
-    "L égal à 4",
-    "L égal à 1"
+    "L égal à 1",
+    "L inférieur à 4",
+    "L égal à 4"
    ],
    "answer": "L supérieur à 4",
    "generated": true,
@@ -476,10 +476,10 @@
    "format": "mcq",
    "prompt": "Si x = 3 est une racine de l'équation x² + M x − 27 = 0, alors M =",
    "options": [
-    "6",
     "−8",
     "9",
-    "−11"
+    "−11",
+    "6"
    ],
    "answer": "6",
    "generated": true,
@@ -492,10 +492,10 @@
    "format": "mcq",
    "prompt": "Si l'une des deux racines de l'équation x² − 3x + c = 0 est le double de l'autre, alors c =",
    "options": [
-    "−8",
     "−7",
+    "4",
     "2",
-    "4"
+    "−8"
    ],
    "answer": "2",
    "generated": true,
@@ -508,10 +508,10 @@
    "format": "mcq",
    "prompt": "Si l'une des deux racines de l'équation x² − (b − 3)x + 5 = 0 est l'opposé de l'autre, alors b =",
    "options": [
-    "−8",
-    "−7",
     "3",
-    "5"
+    "5",
+    "−7",
+    "−8"
    ],
    "answer": "3",
    "generated": true,
@@ -524,10 +524,10 @@
    "format": "mcq",
    "prompt": "La somme des racines de l'équation 2x² + 5x − 3 = 0 est :",
    "options": [
+    "trois demis",
     "cinq demis",
-    "moins cinq demis",
     "moins trois demis",
-    "trois demis"
+    "moins cinq demis"
    ],
    "answer": "moins cinq demis",
    "generated": true,
@@ -542,8 +542,8 @@
    "options": [
     "trois demis",
     "moins trois demis",
-    "cinq demis",
-    "moins cinq demis"
+    "moins cinq demis",
+    "cinq demis"
    ],
    "answer": "moins trois demis",
    "generated": true,
@@ -567,8 +567,8 @@
    "prompt": "Si les racines de x² + a x + b = 0 sont 2 et 5, alors a = ______",
    "options": [
     "−7",
-    "−4",
     "9",
+    "−4",
     "12"
    ],
    "answer": "−7",
@@ -592,9 +592,9 @@
    "format": "mcq",
    "prompt": "Si l'une des racines de l'équation a x² − 3x + 2 = 0 est l'inverse de l'autre, alors a =",
    "options": [
-    "1/3",
-    "1/2",
     "2",
+    "1/2",
+    "1/3",
     "3"
    ],
    "answer": "2",
@@ -608,10 +608,10 @@
    "format": "mcq",
    "prompt": "Les deux racines de l'équation x² − 4x + 4 = 0 sont :",
    "options": [
-    "réelles et différentes",
+    "nulles",
     "égales",
-    "non réelles",
-    "nulles"
+    "réelles et différentes",
+    "non réelles"
    ],
    "answer": "égales",
    "generated": true,
@@ -715,9 +715,9 @@
    "prompt": "Le signe de la fonction f(x) = −5 sur ℝ est :",
    "options": [
     "positif",
-    "négatif",
+    "nul",
     "positif puis négatif",
-    "nul"
+    "négatif"
    ],
    "answer": "négatif",
    "generated": true,
@@ -730,9 +730,9 @@
    "format": "mcq",
    "prompt": "Le signe de la fonction f(x) = x² + 1 sur ℝ est :",
    "options": [
-    "positif",
     "négatif",
     "positif puis négatif",
+    "positif",
     "nul"
    ],
    "answer": "positif",
@@ -746,10 +746,10 @@
    "format": "mcq",
    "prompt": "Le signe de la fonction f(x) = x − 2 est positif sur l'intervalle :",
    "options": [
+    "les réels x supérieurs ou égaux à 2",
     "les réels x inférieurs à 2",
     "les réels x supérieurs à 2",
-    "tous les réels",
-    "les réels x supérieurs ou égaux à 2"
+    "tous les réels"
    ],
    "answer": "les réels x supérieurs à 2",
    "generated": true,
@@ -762,10 +762,10 @@
    "format": "mcq",
    "prompt": "Le signe de la fonction f(x) = 3 − x est négatif sur l'intervalle :",
    "options": [
-    "les réels x inférieurs à 3",
     "les réels x supérieurs à 3",
-    "tous les réels",
-    "les réels x supérieurs à moins 3"
+    "les réels x supérieurs à moins 3",
+    "les réels x inférieurs à 3",
+    "tous les réels"
    ],
    "answer": "les réels x supérieurs à 3",
    "generated": true,
@@ -794,9 +794,9 @@
    "format": "mcq",
    "prompt": "La fonction f(x) = x² − 4 est négative sur l'intervalle :",
    "options": [
+    "tous les réels",
     "les réels entre moins 2 et 2, bornes exclues",
     "les réels inférieurs à moins 2 ou supérieurs à 2",
-    "tous les réels",
     "les réels entre 0 et 4"
    ],
    "answer": "les réels entre moins 2 et 2, bornes exclues",
@@ -811,9 +811,9 @@
    "prompt": "La fonction f(x) = x² + 4x − 5 a pour racines :",
    "options": [
     "les racines sont 5 et moins 1",
+    "les racines sont 5 et 1",
     "les racines sont moins 5 et 1",
-    "les racines sont moins 5 et moins 1",
-    "les racines sont 5 et 1"
+    "les racines sont moins 5 et moins 1"
    ],
    "answer": "les racines sont moins 5 et 1",
    "generated": true,
@@ -846,10 +846,10 @@
    "format": "mcq",
    "prompt": "Le signe de f(x) = x² − 9 est positif sur :",
    "options": [
-    "les réels entre moins 3 et 3",
-    "les réels inférieurs à moins 3 ou supérieurs à 3",
     "tous les réels",
-    "les réels inférieurs à 3"
+    "les réels inférieurs à moins 3 ou supérieurs à 3",
+    "les réels inférieurs à 3",
+    "les réels entre moins 3 et 3"
    ],
    "answer": "les réels inférieurs à moins 3 ou supérieurs à 3",
    "generated": true,
@@ -963,8 +963,8 @@
    "prompt": "L'ensemble solution de l'inéquation x² ≤ 9 est :",
    "options": [
     "les réels entre moins 3 et 3, bornes exclues",
-    "les réels entre moins 3 et 3, bornes incluses",
     "les réels inférieurs à moins 3 ou supérieurs à 3",
+    "les réels entre moins 3 et 3, bornes incluses",
     "les réels entre 0 et 9"
    ],
    "answer": "les réels entre moins 3 et 3, bornes incluses",
@@ -978,10 +978,10 @@
    "format": "mcq",
    "prompt": "L'ensemble solution de l'inéquation x² − 1 ≤ 0 est :",
    "options": [
-    "les réels entre moins 1 et 1, bornes exclues",
     "les réels entre moins 1 et 1, bornes incluses",
     "les réels inférieurs à moins 1 ou supérieurs à 1",
-    "les réels entre 0 et 1"
+    "les réels entre 0 et 1",
+    "les réels entre moins 1 et 1, bornes exclues"
    ],
    "answer": "les réels entre moins 1 et 1, bornes incluses",
    "generated": true,
@@ -994,9 +994,9 @@
    "format": "mcq",
    "prompt": "L'ensemble solution de l'inéquation x² > 6x − 9 est :",
    "options": [
-    "tous les réels",
-    "tous les réels sauf 3",
     "les réels supérieurs à 3",
+    "tous les réels sauf 3",
+    "tous les réels",
     "aucune solution"
    ],
    "answer": "tous les réels sauf 3",
@@ -1011,9 +1011,9 @@
    "prompt": "L'ensemble solution de l'inéquation x² + 5 ≤ 1 est :",
    "options": [
     "tous les réels",
+    "les réels inférieurs ou égaux à 2",
     "aucune solution",
-    "les réels entre moins 2 et 2",
-    "les réels inférieurs ou égaux à 2"
+    "les réels entre moins 2 et 2"
    ],
    "answer": "aucune solution",
    "generated": true,
@@ -1026,10 +1026,10 @@
    "format": "mcq",
    "prompt": "L'ensemble solution de l'inéquation (x − 2)(x − 5) < 0 est :",
    "options": [
-    "les réels entre 2 et 5, bornes exclues",
-    "les réels inférieurs à 2 ou supérieurs à 5",
     "les réels entre 2 et 5, bornes incluses",
-    "tous les réels"
+    "tous les réels",
+    "les réels inférieurs à 2 ou supérieurs à 5",
+    "les réels entre 2 et 5, bornes exclues"
    ],
    "answer": "les réels entre 2 et 5, bornes exclues",
    "generated": true,
@@ -1042,10 +1042,10 @@
    "format": "mcq",
    "prompt": "L'ensemble solution de l'inéquation x² − 5x − 6 > 0 est :",
    "options": [
-    "x compris entre −1 et 6",
     "x inférieur à −1 ou x supérieur à 6",
+    "tout réel",
     "x inférieur à −6 ou x supérieur à 1",
-    "tout réel"
+    "x compris entre −1 et 6"
    ],
    "answer": "x inférieur à −1 ou x supérieur à 6",
    "generated": true,
@@ -1058,10 +1058,10 @@
    "format": "mcq",
    "prompt": "L'ensemble solution de l'inéquation 3x² ≤ 11x + 4 est :",
    "options": [
-    "les réels entre moins un tiers et 4, bornes incluses",
     "les réels entre moins un tiers et 4, bornes exclues",
     "les réels inférieurs à moins un tiers ou supérieurs à 4",
-    "les réels entre moins 4 et un tiers"
+    "les réels entre moins 4 et un tiers",
+    "les réels entre moins un tiers et 4, bornes incluses"
    ],
    "answer": "les réels entre moins un tiers et 4, bornes incluses",
    "generated": true,
@@ -1076,8 +1076,8 @@
    "options": [
     "tous les réels",
     "tous les réels sauf 2",
-    "aucune solution",
-    "les réels supérieurs à 2"
+    "les réels supérieurs à 2",
+    "aucune solution"
    ],
    "answer": "tous les réels sauf 2",
    "generated": true,
@@ -1100,10 +1100,10 @@
    "format": "mcq",
    "prompt": "L'ensemble solution de l'inéquation x² + 2x − 8 > 0 est :",
    "options": [
-    "x compris entre −4 et 2",
     "x inférieur à −4 ou x supérieur à 2",
     "x inférieur à −2 ou x supérieur à 4",
-    "tout réel"
+    "tout réel",
+    "x compris entre −4 et 2"
    ],
    "answer": "x inférieur à −4 ou x supérieur à 2",
    "generated": true,
@@ -1147,8 +1147,8 @@
    "prompt": "Si le rapport de similitude k du polygone P₁ au polygone P₂ est tel que 0 < k < 1, alors :",
    "options": [
     "P₁ est une réduction de P₂",
-    "P₁ est un agrandissement de P₂",
-    "P₁ se superpose à P₂"
+    "P₁ se superpose à P₂",
+    "P₁ est un agrandissement de P₂"
    ],
    "answer": "P₁ est une réduction de P₂",
    "generated": true,
@@ -1261,10 +1261,10 @@
    "format": "mcq",
    "prompt": "Deux triangles sont semblables si :",
    "options": [
-    "deux angles de l'un sont égaux à deux angles de l'autre",
-    "leurs aires sont égales",
     "un côté de l'un est égal à un côté de l'autre",
-    "leurs périmètres sont égaux"
+    "deux angles de l'un sont égaux à deux angles de l'autre",
+    "leurs périmètres sont égaux",
+    "leurs aires sont égales"
    ],
    "answer": "deux angles de l'un sont égaux à deux angles de l'autre",
    "generated": true,
@@ -1277,9 +1277,9 @@
    "format": "mcq",
    "prompt": "Si DE ∥ CB dans le triangle ABC avec D ∈ AB et E ∈ AC, alors :",
    "options": [
-    "les triangles ADE et ABC sont semblables",
     "les triangles sont égaux",
     "les triangles sont rectangles",
+    "les triangles ADE et ABC sont semblables",
     "les droites sont perpendiculaires"
    ],
    "answer": "les triangles ADE et ABC sont semblables",
@@ -1309,10 +1309,10 @@
    "format": "mcq",
    "prompt": "Si deux triangles sont semblables de rapport k, alors le rapport de leurs périmètres est :",
    "options": [
-    "k",
     "k²",
-    "1/k",
-    "2k"
+    "k",
+    "2k",
+    "1/k"
    ],
    "answer": "k",
    "generated": true,
@@ -1325,9 +1325,9 @@
    "format": "mcq",
    "prompt": "Deux triangles rectangles sont semblables si :",
    "options": [
-    "ils ont un angle aigu égal",
-    "leurs hypoténuses sont égales",
     "leurs aires sont égales",
+    "leurs hypoténuses sont égales",
+    "ils ont un angle aigu égal",
     "ils ont le même périmètre"
    ],
    "answer": "ils ont un angle aigu égal",
@@ -1341,10 +1341,10 @@
    "format": "mcq",
    "prompt": "Si ABC est rectangle en A et AD ⊥ BC, alors :",
    "options": [
-    "AD au carré égale BD fois DC",
-    "AD égale BD plus DC",
+    "AD fois BC égale BD fois DC",
     "AD au carré égale BD plus DC",
-    "AD fois BC égale BD fois DC"
+    "AD égale BD plus DC",
+    "AD au carré égale BD fois DC"
    ],
    "answer": "AD au carré égale BD fois DC",
    "generated": true,
@@ -1357,10 +1357,10 @@
    "format": "mcq",
    "prompt": "Dans deux triangles semblables, les angles correspondants sont :",
    "options": [
-    "égaux",
     "supplémentaires",
-    "complémentaires",
-    "proportionnels"
+    "proportionnels",
+    "égaux",
+    "complémentaires"
    ],
    "answer": "égaux",
    "generated": true,
@@ -1393,10 +1393,10 @@
    "format": "mcq",
    "prompt": "Deux triangles ayant leurs trois côtés proportionnels sont :",
    "options": [
-    "égaux",
-    "semblables",
     "rectangles",
-    "isocèles"
+    "isocèles",
+    "semblables",
+    "égaux"
    ],
    "answer": "semblables",
    "generated": true,
@@ -1449,9 +1449,9 @@
    "format": "mcq",
    "prompt": "Le rapport des aires de deux polygones semblables est égal à :",
    "options": [
-    "(rapport de similitude) au carré",
-    "rapport de similitude",
     "2 fois le rapport de similitude",
+    "rapport de similitude",
+    "(rapport de similitude) au carré",
     "racine du rapport de similitude"
    ],
    "answer": "(rapport de similitude) au carré",
@@ -1556,9 +1556,9 @@
    "prompt": "Si deux cordes AB et CD d'un cercle se coupent en E, alors :",
    "options": [
     "EA fois EB égale EC fois ED",
+    "EA fois EC égale EB fois ED",
     "EA plus EB égale EC plus ED",
-    "EA sur EB égale EC sur ED",
-    "EA fois EC égale EB fois ED"
+    "EA sur EB égale EC sur ED"
    ],
    "answer": "EA fois EB égale EC fois ED",
    "generated": true,
@@ -1571,10 +1571,10 @@
    "format": "mcq",
    "prompt": "Si EA est une tangente au cercle en A et la sécante EC coupe le cercle en D et C, alors :",
    "options": [
+    "EA fois ED égale EC",
     "EA au carré égale EC fois ED",
     "EA égale EC plus ED",
-    "EA au carré égale EC plus ED",
-    "EA fois ED égale EC"
+    "EA au carré égale EC plus ED"
    ],
    "answer": "EA au carré égale EC fois ED",
    "generated": true,
@@ -1589,8 +1589,8 @@
    "options": [
     "OM au carré moins r au carré",
     "OM au carré plus r au carré",
-    "r au carré moins OM au carré",
-    "OM fois r"
+    "OM fois r",
+    "r au carré moins OM au carré"
    ],
    "answer": "OM au carré moins r au carré",
    "generated": true,
@@ -1603,10 +1603,10 @@
    "format": "mcq",
    "prompt": "Si la puissance d'un point M par rapport à un cercle est nulle, alors :",
    "options": [
-    "M est à l'intérieur du cercle",
     "M appartient au cercle",
+    "le cercle est nul",
     "M est à l'extérieur du cercle",
-    "le cercle est nul"
+    "M est à l'intérieur du cercle"
    ],
    "answer": "M appartient au cercle",
    "generated": true,
@@ -1619,10 +1619,10 @@
    "format": "mcq",
    "prompt": "Si deux sécantes issues d'un point extérieur coupent le cercle, le produit des distances est :",
    "options": [
-    "constant",
-    "nul",
     "négatif",
-    "infini"
+    "infini",
+    "constant",
+    "nul"
    ],
    "answer": "constant",
    "generated": true,
@@ -1655,10 +1655,10 @@
    "format": "mcq",
    "prompt": "Une tangente à un cercle est :",
    "options": [
-    "parallèle au rayon",
     "perpendiculaire au rayon au point de contact",
     "égale au diamètre",
-    "confondue avec la corde"
+    "confondue avec la corde",
+    "parallèle au rayon"
    ],
    "answer": "perpendiculaire au rayon au point de contact",
    "generated": true,
@@ -1671,9 +1671,9 @@
    "format": "mcq",
    "prompt": "Si la puissance d'un point par rapport à un cercle est négative, le point est :",
    "options": [
-    "à l'extérieur du cercle",
     "sur le cercle",
     "à l'intérieur du cercle",
+    "à l'extérieur du cercle",
     "au centre du cercle"
    ],
    "answer": "à l'intérieur du cercle",
@@ -1687,10 +1687,10 @@
    "format": "mcq",
    "prompt": "Deux cercles tangents ont :",
    "options": [
-    "deux points communs",
-    "un seul point commun",
     "aucun point commun",
-    "une infinité de points communs"
+    "une infinité de points communs",
+    "un seul point commun",
+    "deux points communs"
    ],
    "answer": "un seul point commun",
    "generated": true,
@@ -1824,9 +1824,9 @@
    "prompt": "Si une droite parallèle à un côté d'un triangle coupe les deux autres côtés, alors elle découpe sur ces côtés des segments :",
    "options": [
     "de longueurs proportionnelles",
-    "de même longueur",
+    "dont le produit est constant",
     "dont la somme est constante",
-    "dont le produit est constant"
+    "de même longueur"
    ],
    "answer": "de longueurs proportionnelles",
    "generated": true,
@@ -1920,8 +1920,8 @@
    "prompt": "Dans un triangle ABC, la bissectrice extérieure de l'angle A coupe la droite (BC) en E. Alors :",
    "options": [
     "BE sur CE égale AB sur AC",
-    "BE sur CE égale AC sur AB",
     "BE fois CE égale AB fois AC",
+    "BE sur CE égale AC sur AB",
     "BE plus CE égale AB plus AC"
    ],
    "answer": "BE sur CE égale AB sur AC",
@@ -2037,8 +2037,8 @@
    "options": [
     "le même côté final",
     "la même mesure",
-    "le même côté initial seulement",
-    "une somme égale à 360°"
+    "une somme égale à 360°",
+    "le même côté initial seulement"
    ],
    "answer": "le même côté final",
    "generated": true,
@@ -2177,10 +2177,10 @@
    "format": "mcq",
    "prompt": "L'angle en position standard qui a pour mesure 60° est équivalent à l'angle qui a pour mesure :",
    "options": [
+    "420°",
     "120°",
-    "240°",
     "300°",
-    "420°"
+    "240°"
    ],
    "answer": "420°",
    "generated": true,
@@ -2193,10 +2193,10 @@
    "format": "mcq",
    "prompt": "L'angle qui a pour mesure 31π/6 se trouve dans le :",
    "options": [
-    "premier quadrant",
-    "deuxième quadrant",
+    "quatrième quadrant",
     "troisième quadrant",
-    "quatrième quadrant"
+    "deuxième quadrant",
+    "premier quadrant"
    ],
    "answer": "troisième quadrant",
    "generated": true,
@@ -2209,10 +2209,10 @@
    "format": "mcq",
    "prompt": "L'angle qui a pour mesure -9π/4 se trouve dans le :",
    "options": [
-    "premier quadrant",
+    "quatrième quadrant",
     "deuxième quadrant",
-    "troisième quadrant",
-    "quatrième quadrant"
+    "premier quadrant",
+    "troisième quadrant"
    ],
    "answer": "quatrième quadrant",
    "generated": true,
@@ -2225,10 +2225,10 @@
    "format": "mcq",
    "prompt": "Sachant que la somme des mesures des angles d'un polygone est 180°(n-2) où n est le nombre de côtés, la mesure en radians d'un angle d'un pentagone régulier est :",
    "options": [
-    "π/3",
     "7π/2",
     "3π/5",
-    "2π/3"
+    "2π/3",
+    "π/3"
    ],
    "answer": "3π/5",
    "generated": true,
@@ -2241,10 +2241,10 @@
    "format": "mcq",
    "prompt": "L'angle ayant pour mesure en radians 7π/3 a pour mesure en degrés :",
    "options": [
-    "105°",
     "210°",
-    "420°",
-    "840°"
+    "840°",
+    "105°",
+    "420°"
    ],
    "answer": "420°",
    "generated": true,
@@ -2257,10 +2257,10 @@
    "format": "mcq",
    "prompt": "Si la mesure d'un angle en degrés est 64° 48', alors sa mesure en radians est :",
    "options": [
-    "0,18 rad",
     "0,36 rad",
+    "0,36 pi rad",
     "0,18 pi rad",
-    "0,36 pi rad"
+    "0,18 rad"
    ],
    "answer": "0,36 pi rad",
    "generated": true,
@@ -2273,10 +2273,10 @@
    "format": "mcq",
    "prompt": "Dans un cercle de rayon 24 cm, la longueur de l'arc intercepté par un angle au centre de mesure 30° est égale à :",
    "options": [
-    "2π cm",
-    "3π cm",
+    "5π cm",
     "4π cm",
-    "5π cm"
+    "2π cm",
+    "3π cm"
    ],
    "answer": "4π cm",
    "generated": true,
@@ -2289,10 +2289,10 @@
    "format": "mcq",
    "prompt": "Dans un cercle de rayon 15 cm, la mesure de l'angle au centre qui intercepte un arc de longueur 5π cm est égale à :",
    "options": [
-    "30°",
-    "60°",
     "90°",
-    "180°"
+    "180°",
+    "60°",
+    "30°"
    ],
    "answer": "60°",
    "generated": true,
@@ -2305,10 +2305,10 @@
    "format": "mcq",
    "prompt": "Si la mesure d'un angle d'un triangle est 75° et la mesure d'un autre angle du triangle est π/4, alors la mesure en radians du troisième angle est :",
    "options": [
-    "π/6",
-    "π/4",
+    "5π/12",
     "π/3",
-    "5π/12"
+    "π/6",
+    "π/4"
    ],
    "answer": "π/3",
    "generated": true,
@@ -2361,10 +2361,10 @@
    "format": "mcq",
    "prompt": "Un radian est la mesure de l'angle au centre qui intercepte un arc de longueur :",
    "options": [
-    "égale au rayon du cercle",
+    "égale à la moitié du rayon",
     "égale au diamètre",
     "égale à 2π fois le rayon",
-    "égale à la moitié du rayon"
+    "égale au rayon du cercle"
    ],
    "answer": "égale au rayon du cercle",
    "generated": true,
@@ -2387,9 +2387,9 @@
    "format": "mcq",
    "prompt": "Soit un angle de mesure θ en position standard dont le côté final coupe le cercle trigonométrique au point (1/2 ; √3/2). Alors sin θ est égal à :",
    "options": [
-    "1/2",
-    "1/√3",
     "√3/2",
+    "1/√3",
+    "1/2",
     "2/√3"
    ],
    "answer": "√3/2",
@@ -2405,8 +2405,8 @@
    "options": [
     "30°",
     "45°",
-    "60°",
-    "90°"
+    "90°",
+    "60°"
    ],
    "answer": "30°",
    "generated": true,
@@ -2419,10 +2419,10 @@
    "format": "mcq",
    "prompt": "Si cosec θ = 2 où θ est un angle aigu, alors θ est égal à :",
    "options": [
-    "15°",
+    "60°",
     "30°",
-    "45°",
-    "60°"
+    "15°",
+    "45°"
    ],
    "answer": "30°",
    "generated": true,
@@ -2467,10 +2467,10 @@
    "format": "mcq",
    "prompt": "L'expression tg 45° + cotg 45° - sec 60° est égale à :",
    "options": [
-    "zéro",
     "1/2",
+    "1",
     "√3/2",
-    "1"
+    "zéro"
    ],
    "answer": "zéro",
    "generated": true,
@@ -2483,10 +2483,10 @@
    "format": "mcq",
    "prompt": "Si cos θ = √3/2 où θ est un angle aigu, alors sin θ est égal à :",
    "options": [
-    "1/2",
-    "1/√3",
     "2/√3",
-    "√3/2"
+    "√3/2",
+    "1/√3",
+    "1/2"
    ],
    "answer": "1/2",
    "generated": true,
@@ -2689,9 +2689,9 @@
    "format": "mcq",
    "prompt": "Si tg(180° + θ) = 1 où θ est la plus petite mesure d'un angle aigu positif, alors θ est égal à :",
    "options": [
+    "60°",
     "45°",
     "30°",
-    "60°",
     "135°"
    ],
    "answer": "45°",
@@ -2705,10 +2705,10 @@
    "format": "mcq",
    "prompt": "Si cos 2θ = sin θ où θ ∈ ]0 ; π/2[, alors cos 2θ =",
    "options": [
+    "1",
     "1 sur racine 2",
     "1 sur 2",
-    "racine 2 sur 2",
-    "1"
+    "racine 2 sur 2"
    ],
    "answer": "1 sur 2",
    "generated": true,
@@ -2721,10 +2721,10 @@
    "format": "mcq",
    "prompt": "Si sin α = cos β où α et β sont les mesures de deux angles aigus, alors tg(β + α) est égale à :",
    "options": [
+    "indéfinie",
     "1/√3",
-    "1",
     "√3",
-    "indéfinie"
+    "1"
    ],
    "answer": "indéfinie",
    "generated": true,
@@ -2737,10 +2737,10 @@
    "format": "mcq",
    "prompt": "Si sin 2θ = cos 4θ où θ est un angle aigu positif, alors tg(90° - 3θ) est égale à :",
    "options": [
-    "moins 1",
+    "racine 3",
     "1 sur racine 3",
     "1",
-    "racine 3"
+    "moins 1"
    ],
    "answer": "1",
    "generated": true,
@@ -2943,10 +2943,10 @@
    "format": "mcq",
    "prompt": "L'ensemble des valeurs de la fonction f(θ) = sin θ est :",
    "options": [
-    "[0, 1]",
+    "[−2, 2]",
     "[-1, 1]",
-    "ℝ",
-    "[−2, 2]"
+    "[0, 1]",
+    "ℝ"
    ],
    "answer": "[-1, 1]",
    "generated": true,
@@ -2959,10 +2959,10 @@
    "format": "mcq",
    "prompt": "L'ensemble des valeurs de la fonction f(θ) = 2 sin θ est :",
    "options": [
-    "[0, 2]",
-    "[-2, 2]",
     "[-1, 1]",
-    "ℝ"
+    "ℝ",
+    "[-2, 2]",
+    "[0, 2]"
    ],
    "answer": "[-2, 2]",
    "generated": true,
@@ -2975,10 +2975,10 @@
    "format": "mcq",
    "prompt": "La valeur maximale de la fonction f(θ) = 4 sin θ est :",
    "options": [
-    "2",
     "4",
-    "8",
-    "1"
+    "2",
+    "1",
+    "8"
    ],
    "answer": "4",
    "generated": true,
@@ -2991,10 +2991,10 @@
    "format": "mcq",
    "prompt": "La valeur minimale de la fonction f(θ) = 3 cos θ est :",
    "options": [
-    "3",
-    "moins 3",
     "0",
-    "moins 1"
+    "moins 3",
+    "moins 1",
+    "3"
    ],
    "answer": "moins 3",
    "generated": true,
@@ -3007,9 +3007,9 @@
    "format": "mcq",
    "prompt": "La valeur maximale de la fonction f(θ) = cos θ est atteinte pour :",
    "options": [
+    "θ = π",
     "θ = 0",
     "θ = π/2",
-    "θ = π",
     "θ = 3π/2"
    ],
    "answer": "θ = 0",
@@ -3024,9 +3024,9 @@
    "prompt": "La valeur maximale de la fonction f(θ) = sin θ est atteinte pour :",
    "options": [
     "θ = 0",
-    "θ = π/2",
+    "θ = 2π",
     "θ = π",
-    "θ = 2π"
+    "θ = π/2"
    ],
    "answer": "θ = π/2",
    "generated": true,
@@ -3039,10 +3039,10 @@
    "format": "mcq",
    "prompt": "La période de la fonction f(θ) = sin θ est :",
    "options": [
+    "4π",
     "π",
     "2π",
-    "π/2",
-    "4π"
+    "π/2"
    ],
    "answer": "2π",
    "generated": true,
@@ -3055,10 +3055,10 @@
    "format": "mcq",
    "prompt": "La courbe de la fonction f(θ) = 2 cos θ coupe l'axe des ordonnées au point :",
    "options": [
-    "(0, 1)",
     "(0, 2)",
-    "(2, 0)",
-    "(0, 0)"
+    "(0, 0)",
+    "(0, 1)",
+    "(2, 0)"
    ],
    "answer": "(0, 2)",
    "generated": true,
@@ -3071,10 +3071,10 @@
    "format": "mcq",
    "prompt": "La courbe de la fonction f(θ) = 3 sin θ coupe l'axe des abscisses en :",
    "options": [
-    "θ = 0 seulement",
-    "θ = 0 et θ = π",
+    "θ = π seulement",
     "θ = π/2 et θ = 3π/2",
-    "θ = π seulement"
+    "θ = 0 seulement",
+    "θ = 0 et θ = π"
    ],
    "answer": "θ = 0 et θ = π",
    "generated": true,
@@ -3087,10 +3087,10 @@
    "format": "mcq",
    "prompt": "Le minimum de la fonction f(θ) = sin θ sur [0, 2π] est :",
    "options": [
-    "0",
     "moins 1",
+    "moins 2",
     "1",
-    "moins 2"
+    "0"
    ],
    "answer": "moins 1",
    "generated": true,
@@ -3103,10 +3103,10 @@
    "format": "mcq",
    "prompt": "Si sin θ = 0,4325 où θ est la mesure positive d'un angle aigu, alors θ =",
    "options": [
-    "25,626°",
-    "64,347°",
+    "46,316°",
     "32,388°",
-    "46,316°"
+    "64,347°",
+    "25,626°"
    ],
    "answer": "25,626°",
    "generated": true,
@@ -3119,10 +3119,10 @@
    "format": "mcq",
    "prompt": "Si tg θ = 1,8 où 90° ≤ θ ≤ 360°, alors θ =",
    "options": [
+    "299,055°",
     "60,945°",
     "119,055°",
-    "240,945°",
-    "299,055°"
+    "240,945°"
    ],
    "answer": "240,945°",
    "generated": true,

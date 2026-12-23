@@ -228,9 +228,9 @@
    "format": "mcq",
    "prompt": "The ranks of the two middle terms in the expansion of (x + y)^9 are:",
    "options": [
+    "5 and 7",
     "4 and 5",
     "5 and 6",
-    "5 and 7",
     "4 and 6"
    ],
    "answer": "5 and 6",
@@ -244,10 +244,10 @@
    "format": "mcq",
    "prompt": "The number of middle terms in the expansion of (x + y)^14 is:",
    "options": [
-    "one",
     "two",
+    "none",
     "three",
-    "none"
+    "one"
    ],
    "answer": "one",
    "generated": true,
@@ -260,10 +260,10 @@
    "format": "mcq",
    "prompt": "In the expansion of (x - y)^7 the terms are:",
    "options": [
-    "all positive",
-    "all negative",
+    "positive except the first",
     "alternating in sign",
-    "positive except the first"
+    "all negative",
+    "all positive"
    ],
    "answer": "alternating in sign",
    "generated": true,
@@ -278,8 +278,8 @@
    "options": [
     "8",
     "28",
-    "56",
-    "1"
+    "1",
+    "56"
    ],
    "answer": "28",
    "generated": true,
@@ -292,8 +292,8 @@
    "format": "mcq",
    "prompt": "The number of terms in the expansion of (1 + x)^9 equals:",
    "options": [
-    "9",
     "10",
+    "9",
     "11",
     "8"
    ],
@@ -308,9 +308,9 @@
    "format": "mcq",
    "prompt": "The general term is used to find:",
    "options": [
+    "the number of terms only",
     "any term given its rank",
     "the sum of terms",
-    "the number of terms only",
     "the last term only"
    ],
    "answer": "any term given its rank",
@@ -1424,10 +1424,10 @@
    "format": "mcq",
    "prompt": "The term free of x in the expansion of (x^3 + 1/x)^4:",
    "options": [
+    "exists and its rank is 1",
     "exists and its rank is 2",
-    "exists and its rank is 4",
     "does not exist",
-    "exists and its rank is 1"
+    "exists and its rank is 4"
    ],
    "answer": "does not exist",
    "generated": true,
@@ -1456,8 +1456,8 @@
    "format": "mcq",
    "prompt": "If the power of x in the general term of (x + 1/x)^10 is zero, then r equals:",
    "options": [
-    "3",
     "4",
+    "3",
     "5",
     "6"
    ],
@@ -1838,10 +1838,10 @@
    "format": "mcq",
    "prompt": "If the ratio between a term and the next is greater than one then:",
    "options": [
-    "the next term is greater",
-    "the first is greater",
     "they are equal",
-    "nothing"
+    "the next term is greater",
+    "nothing",
+    "the first is greater"
    ],
    "answer": "the next term is greater",
    "generated": true,
@@ -1854,10 +1854,10 @@
    "format": "mcq",
    "prompt": "The ratio between the coefficients of the last term and the term before it in (x + y)^n equals:",
    "options": [
-    "1/n",
+    "1",
     "n",
-    "n - 1",
-    "1"
+    "1/n",
+    "n - 1"
    ],
    "answer": "1/n",
    "generated": true,
@@ -2210,10 +2210,10 @@
    "format": "mcq",
    "prompt": "The ratio between the coefficients of the fifth and the fourth terms of (x + y)^9 equals:",
    "options": [
+    "4/6",
     "6/4",
     "5/4",
-    "6/5",
-    "4/6"
+    "6/5"
    ],
    "answer": "6/4",
    "generated": true,
@@ -2226,9 +2226,9 @@
    "format": "mcq",
    "prompt": "In the expansion of (x + 2y)^6 the ratio between the second and the first terms equals:",
    "options": [
+    "2y/x",
     "12y/x",
     "6y/x",
-    "2y/x",
     "3y/x"
    ],
    "answer": "12y/x",
@@ -2242,9 +2242,9 @@
    "format": "mcq",
    "prompt": "When the ratio between two consecutive terms equals one, the two terms are:",
    "options": [
-    "equal",
-    "the first is greater",
     "the second is greater",
+    "the first is greater",
+    "equal",
     "one of them is zero"
    ],
    "answer": "equal",
@@ -2258,10 +2258,10 @@
    "format": "mcq",
    "prompt": "The greatest term in the expansion of (1 + x)^8 when x = 1 is:",
    "options": [
-    "the fourth",
+    "the third",
     "the fifth",
-    "the sixth",
-    "the third"
+    "the fourth",
+    "the sixth"
    ],
    "answer": "the fifth",
    "generated": true,
@@ -2844,10 +2844,10 @@
    "format": "mcq",
    "prompt": "The modulus of z = 4 + 3i equals:",
    "options": [
-    "7",
-    "5",
     "25",
-    "1"
+    "1",
+    "5",
+    "7"
    ],
    "answer": "5",
    "generated": true,
@@ -2862,8 +2862,8 @@
    "options": [
     "3 / pi",
     "-2pi/3",
-    "3 / 2pi",
-    "-pi/3"
+    "-pi/3",
+    "3 / 2pi"
    ],
    "answer": "-2pi/3",
    "generated": true,
@@ -2878,8 +2878,8 @@
    "options": [
     "first quadrant",
     "second quadrant",
-    "third quadrant",
-    "fourth quadrant"
+    "fourth quadrant",
+    "third quadrant"
    ],
    "answer": "second quadrant",
    "generated": true,
@@ -2894,8 +2894,8 @@
    "options": [
     "8",
     "15",
-    "2",
-    "5/3"
+    "5/3",
+    "2"
    ],
    "answer": "15",
    "generated": true,
@@ -2908,9 +2908,9 @@
    "format": "mcq",
    "prompt": "If the amplitude of z is pi/4 and of w is pi/3 then the amplitude of z w is:",
    "options": [
-    "7pi/12",
     "12 / pi",
     "pi/7",
+    "7pi/12",
     "-pi/12"
    ],
    "answer": "7pi/12",
@@ -2924,10 +2924,10 @@
    "format": "mcq",
    "prompt": "If the amplitude of z is pi/2 and of w is pi/3 then the amplitude of z / w is:",
    "options": [
-    "pi/6",
-    "5pi/6",
     "-pi/7",
-    "pi/5"
+    "pi/5",
+    "pi/6",
+    "5pi/6"
    ],
    "answer": "pi/6",
    "generated": true,
@@ -2940,10 +2940,10 @@
    "format": "mcq",
    "prompt": "The product 2(cos pi/6 + i sin pi/6) x 3(cos pi/3 + i sin pi/3) equals:",
    "options": [
+    "1(cos pi/2 + i sin pi/2)",
     "6(cos pi/2 + i sin pi/2)",
-    "5(cos pi/2 + i sin pi/2)",
     "6(cos pi/9 + i sin pi/9)",
-    "1(cos pi/2 + i sin pi/2)"
+    "5(cos pi/2 + i sin pi/2)"
    ],
    "answer": "6(cos pi/2 + i sin pi/2)",
    "generated": true,
@@ -3061,8 +3061,8 @@
    "source": "authored",
    "options": [
     "-5",
-    "-6",
     "-3",
+    "-6",
     "-4"
    ]
   },
@@ -3302,10 +3302,10 @@
    "sourcePage": 36,
    "source": "authored",
    "options": [
-    "-6",
-    "-7",
     "-4",
-    "-5"
+    "-5",
+    "-6",
+    "-7"
    ]
   },
   {
@@ -3348,10 +3348,10 @@
    "sourcePage": 36,
    "source": "authored",
    "options": [
+    "-2 + 3i",
     "-4 + 2i",
     "-2 + 2i",
-    "-3 + 2i",
-    "-2 + 3i"
+    "-3 + 2i"
    ]
   },
   {
@@ -3364,10 +3364,10 @@
    "sourcePage": 36,
    "source": "authored",
    "options": [
+    "-6 - 4i",
     "-4 - 4i",
-    "-5 - 4i",
     "-4 - 5i",
-    "-6 - 4i"
+    "-5 - 4i"
    ]
   },
   {
@@ -3380,10 +3380,10 @@
    "sourcePage": 36,
    "source": "authored",
    "options": [
-    "-9i",
-    "-10i",
     "-11i",
-    "-8i"
+    "-8i",
+    "-9i",
+    "-10i"
    ]
   },
   {
@@ -3436,10 +3436,10 @@
    "sourcePage": 36,
    "source": "authored",
    "options": [
+    "-33 + 32i",
     "-32 + 33i",
     "-34 + 32i",
-    "-32 + 32i",
-    "-33 + 32i"
+    "-32 + 32i"
    ]
   },
   {
@@ -3452,8 +3452,8 @@
    "sourcePage": 36,
    "source": "authored",
    "options": [
-    "-67",
     "-64",
+    "-67",
     "-65",
     "-66"
    ]
@@ -3479,9 +3479,9 @@
    "source": "authored",
    "options": [
     "-16 + 16i",
-    "-17 + 16i",
+    "-18 + 16i",
     "-16 + 17i",
-    "-18 + 16i"
+    "-17 + 16i"
    ]
   },
   {
@@ -3494,9 +3494,9 @@
    "sourcePage": 36,
    "source": "authored",
    "options": [
-    "-65",
     "-66",
     "-67",
+    "-65",
     "-64"
    ]
   },
@@ -3510,8 +3510,8 @@
    "sourcePage": 36,
    "source": "authored",
    "options": [
-    "-3 + 5i",
     "-5 + 4i",
+    "-3 + 5i",
     "-3 + 4i",
     "-4 + 4i"
    ]
@@ -3683,9 +3683,9 @@
    "prompt": "The modulus of (3 + 4i)^2 equals:",
    "options": [
     "25",
-    "5",
     "7",
-    "50"
+    "50",
+    "5"
    ],
    "answer": "25",
    "generated": true,
@@ -3698,10 +3698,10 @@
    "format": "mcq",
    "prompt": "If |z| = 2 and its amplitude is pi/6 then the modulus of z^6 is:",
    "options": [
-    "64",
     "12",
+    "32",
     "2",
-    "32"
+    "64"
    ],
    "answer": "64",
    "generated": true,
@@ -3714,10 +3714,10 @@
    "format": "mcq",
    "prompt": "If |z| = 2 and its amplitude is pi/6 then the amplitude of z^6 is:",
    "options": [
-    "pi",
-    "pi/6",
+    "0",
     "6pi",
-    "0"
+    "pi",
+    "pi/6"
    ],
    "answer": "pi",
    "generated": true,
@@ -3730,10 +3730,10 @@
    "format": "mcq",
    "prompt": "De Moivre theorem is used to:",
    "options": [
-    "raise a complex number to a power",
-    "add two complex numbers",
     "find the conjugate",
-    "find the real part only"
+    "add two complex numbers",
+    "find the real part only",
+    "raise a complex number to a power"
    ],
    "answer": "raise a complex number to a power",
    "generated": true,
@@ -3747,9 +3747,9 @@
    "prompt": "From De Moivre theorem, cos 2 theta equals:",
    "options": [
     "cos^2 theta - sin^2 theta",
+    "sin^2 theta - cos^2 theta",
     "2 sin theta cos theta",
-    "1 - 2 cos^2 theta",
-    "sin^2 theta - cos^2 theta"
+    "1 - 2 cos^2 theta"
    ],
    "answer": "cos^2 theta - sin^2 theta",
    "generated": true,
@@ -3764,8 +3764,8 @@
    "options": [
     "2 sin theta cos theta",
     "sin^2 theta - cos^2 theta",
-    "cos^2 theta - sin^2 theta",
-    "2 cos theta"
+    "2 cos theta",
+    "cos^2 theta - sin^2 theta"
    ],
    "answer": "2 sin theta cos theta",
    "generated": true,
@@ -3863,9 +3863,9 @@
    "source": "authored",
    "options": [
     "-4",
-    "-1",
     "-2",
-    "-3"
+    "-3",
+    "-1"
    ]
   },
   {
@@ -3978,10 +3978,10 @@
    "sourcePage": 41,
    "source": "authored",
    "options": [
+    "-3pi/4",
     "-5pi/6",
-    "-pi/2",
     "-2pi/3",
-    "-3pi/4"
+    "-pi/2"
    ]
   },
   {
@@ -4020,10 +4020,10 @@
    "sourcePage": 41,
    "source": "authored",
    "options": [
-    "-2",
-    "-3",
     "-4",
-    "-1"
+    "-1",
+    "-3",
+    "-2"
    ]
   },
   {
@@ -4036,9 +4036,9 @@
    "sourcePage": 41,
    "source": "authored",
    "options": [
-    "-3",
-    "-4",
     "-1",
+    "-4",
+    "-3",
     "-2"
    ]
   },
@@ -4322,10 +4322,10 @@
    "sourcePage": 41,
    "source": "authored",
    "options": [
-    "-1",
-    "-2",
     "-3",
-    "-4"
+    "-2",
+    "-4",
+    "-1"
    ]
   },
   {
@@ -4338,10 +4338,10 @@
    "sourcePage": 41,
    "source": "authored",
    "options": [
-    "-2",
-    "-3",
+    "-1",
     "-4",
-    "-1"
+    "-2",
+    "-3"
    ]
   },
   {
@@ -4355,9 +4355,9 @@
    "source": "authored",
    "options": [
     "-3",
-    "-4",
+    "-2",
     "-1",
-    "-2"
+    "-4"
    ]
   },
   {
@@ -4370,10 +4370,10 @@
    "sourcePage": 41,
    "source": "authored",
    "options": [
-    "-4",
     "-1",
-    "-2",
-    "-3"
+    "-4",
+    "-3",
+    "-2"
    ]
   },
   {
@@ -4386,10 +4386,10 @@
    "sourcePage": 41,
    "source": "authored",
    "options": [
-    "-1",
-    "-2",
     "-3",
-    "-4"
+    "-1",
+    "-4",
+    "-2"
    ]
   },
   {
@@ -4400,8 +4400,8 @@
    "options": [
     "1",
     "3",
-    "0",
-    "2"
+    "2",
+    "0"
    ],
    "answer": "1",
    "generated": true,
@@ -4414,9 +4414,9 @@
    "format": "mcq",
    "prompt": "The value of 1 + omega + omega^2 equals:",
    "options": [
-    "0",
     "2",
     "3",
+    "0",
     "-1"
    ],
    "answer": "0",
@@ -4430,10 +4430,10 @@
    "format": "mcq",
    "prompt": "The value of omega^2 x omega^4 equals:",
    "options": [
-    "1",
-    "omega",
     "omega^2",
-    "-2"
+    "omega",
+    "-2",
+    "1"
    ],
    "answer": "1",
    "generated": true,
@@ -4446,10 +4446,10 @@
    "format": "mcq",
    "prompt": "The number of cubic roots of any non-zero complex number is:",
    "options": [
-    "3",
-    "1",
     "2",
-    "6"
+    "3",
+    "6",
+    "1"
    ],
    "answer": "3",
    "generated": true,
@@ -4462,10 +4462,10 @@
    "format": "mcq",
    "prompt": "The cubic roots of 8 are:",
    "options": [
-    "2, 2omega, 2omega^2",
+    "2 only",
     "2, -2, 2i",
-    "8, 8omega, 8omega^2",
-    "2 only"
+    "2, 2omega, 2omega^2",
+    "8, 8omega, 8omega^2"
    ],
    "answer": "2, 2omega, 2omega^2",
    "generated": true,
@@ -4478,10 +4478,10 @@
    "format": "mcq",
    "prompt": "The value of (1 + omega)^2 equals:",
    "options": [
-    "omega",
     "omega^2",
-    "1",
-    "2omega"
+    "omega",
+    "2omega",
+    "1"
    ],
    "answer": "omega",
    "generated": true,
@@ -4964,10 +4964,10 @@
    "format": "mcq",
    "prompt": "The distance between (1, 1, 1) and (3, 3, 3) equals:",
    "options": [
-    "2sqrt3",
-    "3sqrt2",
     "6",
-    "12"
+    "3sqrt2",
+    "12",
+    "2sqrt3"
    ],
    "answer": "2sqrt3",
    "generated": true,
@@ -4980,9 +4980,9 @@
    "format": "mcq",
    "prompt": "The point (0, 5, 0) lies on the:",
    "options": [
+    "z-axis",
     "x-axis",
     "y-axis",
-    "z-axis",
     "origin"
    ],
    "answer": "y-axis",
@@ -4996,10 +4996,10 @@
    "format": "mcq",
    "prompt": "The plane whose equation is z = 0 is the:",
    "options": [
+    "no plane",
     "xy-plane",
     "yz-plane",
-    "xz-plane",
-    "no plane"
+    "xz-plane"
    ],
    "answer": "xy-plane",
    "generated": true,
@@ -5028,10 +5028,10 @@
    "format": "mcq",
    "prompt": "The unit vector in the direction of (2, 2, 1) is:",
    "options": [
-    "(2/3, 2/3, 1/3)",
-    "(2, 2, 1)",
     "(1/3, 1/3, 1/3)",
-    "(4, 4, 1)"
+    "(2, 2, 1)",
+    "(4, 4, 1)",
+    "(2/3, 2/3, 1/3)"
    ],
    "answer": "(2/3, 2/3, 1/3)",
    "generated": true,
@@ -5574,10 +5574,10 @@
    "format": "mcq",
    "prompt": "The vectors (1, 2, 3) and (2, 4, 6) are:",
    "options": [
+    "none of these",
     "parallel",
     "perpendicular",
-    "equal in magnitude",
-    "none of these"
+    "equal in magnitude"
    ],
    "answer": "parallel",
    "generated": true,
@@ -5606,10 +5606,10 @@
    "format": "mcq",
    "prompt": "The magnitude of the vector (1, 2, 2) equals:",
    "options": [
-    "3",
-    "5",
     "9",
-    "sqrt5"
+    "sqrt5",
+    "5",
+    "3"
    ],
    "answer": "3",
    "generated": true,
@@ -5623,9 +5623,9 @@
    "prompt": "The unit vector in the direction of (1, 2, 2) is:",
    "options": [
     "(1/3, 2/3, 2/3)",
-    "(1, 2, 2)",
+    "(1/2, 1, 1)",
     "(3, 6, 6)",
-    "(1/2, 1, 1)"
+    "(1, 2, 2)"
    ],
    "answer": "(1/3, 2/3, 2/3)",
    "generated": true,
@@ -5638,10 +5638,10 @@
    "format": "mcq",
    "prompt": "The points (1, 2, 3), (2, 4, 6) and (3, 6, 9) are:",
    "options": [
-    "collinear",
-    "forming a triangle",
     "identical",
-    "undetermined"
+    "collinear",
+    "undetermined",
+    "forming a triangle"
    ],
    "answer": "collinear",
    "generated": true,
@@ -5654,9 +5654,9 @@
    "format": "mcq",
    "prompt": "If a + b = 0 then:",
    "options": [
-    "a = -b",
-    "b = a",
     "a = 2b",
+    "b = a",
+    "a = -b",
     "a perpendicular to b"
    ],
    "answer": "a = -b",
@@ -6310,10 +6310,10 @@
    "format": "mcq",
    "prompt": "The angle between (1, 1, 0) and (1, 0, 0) equals:",
    "options": [
-    "45 degrees",
     "60 degrees",
     "90 degrees",
-    "30 degrees"
+    "30 degrees",
+    "45 degrees"
    ],
    "answer": "45 degrees",
    "generated": true,
@@ -6326,9 +6326,9 @@
    "format": "mcq",
    "prompt": "If a.b = |a||b| then the angle between them is:",
    "options": [
-    "0 degrees",
     "90 degrees",
     "180 degrees",
+    "0 degrees",
     "45 degrees"
    ],
    "answer": "0 degrees",
@@ -6344,8 +6344,8 @@
    "options": [
     "180 degrees",
     "0 degrees",
-    "90 degrees",
-    "270 degrees"
+    "270 degrees",
+    "90 degrees"
    ],
    "answer": "180 degrees",
    "generated": true,
@@ -6359,9 +6359,9 @@
    "prompt": "The cross product (1, 0, 0) x (0, 1, 0) equals:",
    "options": [
     "(0, 0, 1)",
-    "(1, 0, -1)",
+    "(0, 0, 0)",
     "(1, 1, 0)",
-    "(0, 0, 0)"
+    "(1, 0, -1)"
    ],
    "answer": "(0, 0, 1)",
    "generated": true,
@@ -6374,10 +6374,10 @@
    "format": "mcq",
    "prompt": "The cross product (0, 1, 0) x (1, 0, 0) equals:",
    "options": [
-    "(0, 0, -1)",
+    "(0, 0, 0)",
     "(1, 0, 1)",
     "(1, 1, 0)",
-    "(0, 0, 0)"
+    "(0, 0, -1)"
    ],
    "answer": "(0, 0, -1)",
    "generated": true,
@@ -6390,8 +6390,8 @@
    "format": "mcq",
    "prompt": "The area of the triangle built on (1, 0, 0) and (0, 1, 0) equals:",
    "options": [
-    "1/2",
     "1",
+    "1/2",
     "2",
     "0"
    ],
@@ -6837,9 +6837,9 @@
    "prompt": "The line (x-1)/2 = (y-2)/3 = (z-3)/4 passes through the point:",
    "options": [
     "(1, 2, 3)",
-    "(2, 3, 4)",
     "(1, 3, 4)",
-    "(0, 0, 0)"
+    "(0, 0, 0)",
+    "(2, 3, 4)"
    ],
    "answer": "(1, 2, 3)",
    "generated": true,
@@ -6853,9 +6853,9 @@
    "prompt": "The direction vector of the line x = 2, y = 3 is:",
    "options": [
     "(0, 0, 1)",
+    "(0, 1, 0)",
     "(2, 3, 0)",
-    "(1, 0, 0)",
-    "(0, 1, 0)"
+    "(1, 0, 0)"
    ],
    "answer": "(0, 0, 1)",
    "generated": true,
@@ -6869,9 +6869,9 @@
    "prompt": "Two lines are parallel if:",
    "options": [
     "their direction vectors are parallel",
-    "their direction vectors are perpendicular",
+    "they have the same length",
     "they meet at one point",
-    "they have the same length"
+    "their direction vectors are perpendicular"
    ],
    "answer": "their direction vectors are parallel",
    "generated": true,
@@ -6884,10 +6884,10 @@
    "format": "mcq",
    "prompt": "The angle between the line x/1 = y/1 = z/1 and the x-axis equals:",
    "options": [
-    "45 degrees",
     "60 degrees",
     "90 degrees",
-    "30 degrees"
+    "30 degrees",
+    "45 degrees"
    ],
    "answer": "45 degrees",
    "generated": true,
@@ -7312,8 +7312,8 @@
    "options": [
     "(1, 1, 0)",
     "(1, 1, 4)",
-    "(4, 4, 0)",
-    "(0, 0, 1)"
+    "(0, 0, 1)",
+    "(4, 4, 0)"
    ],
    "answer": "(1, 1, 0)",
    "generated": true,
@@ -7326,10 +7326,10 @@
    "format": "mcq",
    "prompt": "The planes x + y + z = 1 and 2x + 2y + 2z = 5 are:",
    "options": [
-    "parallel",
+    "identical",
     "perpendicular",
-    "intersecting at 45 degrees",
-    "identical"
+    "parallel",
+    "intersecting at 45 degrees"
    ],
    "answer": "parallel",
    "generated": true,
@@ -7342,10 +7342,10 @@
    "format": "mcq",
    "prompt": "The planes x = 1 and y = 2 are:",
    "options": [
-    "perpendicular",
-    "parallel",
     "identical",
-    "none"
+    "none",
+    "perpendicular",
+    "parallel"
    ],
    "answer": "perpendicular",
    "generated": true,
@@ -7358,10 +7358,10 @@
    "format": "mcq",
    "prompt": "The plane z = 3 is parallel to the:",
    "options": [
-    "xy-plane",
+    "no plane",
     "yz-plane",
     "xz-plane",
-    "no plane"
+    "xy-plane"
    ],
    "answer": "xy-plane",
    "generated": true,
@@ -7374,10 +7374,10 @@
    "format": "mcq",
    "prompt": "A line perpendicular to the plane x + y + z = 1 has direction vector:",
    "options": [
-    "(1, 1, 1)",
-    "(1, 1, 0)",
     "(0, 0, 1)",
-    "(1, 0, 0)"
+    "(1, 0, 0)",
+    "(1, 1, 0)",
+    "(1, 1, 1)"
    ],
    "answer": "(1, 1, 1)",
    "generated": true,
@@ -7545,9 +7545,9 @@
    "source": "authored",
    "options": [
     "-3sin x",
-    "-sin x",
     "-cos x",
-    "-2sin x"
+    "-2sin x",
+    "-sin x"
    ]
   },
   {
@@ -7660,10 +7660,10 @@
    "sourcePage": 102,
    "source": "authored",
    "options": [
-    "-1/x^3",
     "-3/x^2",
     "-1/x^2",
-    "-2/x^2"
+    "-2/x^2",
+    "-1/x^3"
    ]
   },
   {
@@ -7933,9 +7933,9 @@
    "prompt": "The derivative of x^5 equals:",
    "options": [
     "5x^4",
+    "x^4",
     "4x^5",
-    "5x^6",
-    "x^4"
+    "5x^6"
    ],
    "answer": "5x^4",
    "generated": true,
@@ -7948,10 +7948,10 @@
    "format": "mcq",
    "prompt": "The derivative of sin x + cos x equals:",
    "options": [
-    "cos x - sin x",
-    "2cos x",
     "-sin x - cos x",
-    "sec^2 x"
+    "2cos x",
+    "sec^2 x",
+    "cos x - sin x"
    ],
    "answer": "cos x - sin x",
    "generated": true,
@@ -7964,10 +7964,10 @@
    "format": "mcq",
    "prompt": "If f(x) = x^2 + 2x then f-prime(x) equals:",
    "options": [
-    "2x + 2",
     "2x",
+    "2x^2 + 2",
     "x + 2",
-    "2x^2 + 2"
+    "2x + 2"
    ],
    "answer": "2x + 2",
    "generated": true,
@@ -7980,10 +7980,10 @@
    "format": "mcq",
    "prompt": "The limit of (x^2 - 1)/(x - 1) as x tends to 1 equals:",
    "options": [
-    "2",
-    "1",
+    "does not exist",
     "0",
-    "does not exist"
+    "2",
+    "1"
    ],
    "answer": "2",
    "generated": true,
@@ -7996,10 +7996,10 @@
    "format": "mcq",
    "prompt": "The slope of the tangent to y = x^2 at x = 3 equals:",
    "options": [
-    "6",
     "9",
     "3",
-    "12"
+    "12",
+    "6"
    ],
    "answer": "6",
    "generated": true,
@@ -8013,9 +8013,9 @@
    "prompt": "The derivative of (x+1)^2 equals:",
    "options": [
     "2(x+1)",
-    "(x+1)",
+    "3x+1",
     "2x",
-    "3x+1"
+    "(x+1)"
    ],
    "answer": "2(x+1)",
    "generated": true,
@@ -8142,10 +8142,10 @@
    "sourcePage": 106,
    "source": "authored",
    "options": [
-    "-y/x",
-    "-2x/y",
+    "-x/y",
     "-3x/y",
-    "-x/y"
+    "-2x/y",
+    "-y/x"
    ]
   },
   {
@@ -8158,8 +8158,8 @@
    "sourcePage": 106,
    "source": "authored",
    "options": [
-    "-2/3",
     "-4/7",
+    "-2/3",
     "-3/4",
     "-4/5"
    ]
@@ -8214,10 +8214,10 @@
    "sourcePage": 106,
    "source": "authored",
    "options": [
-    "-tan t",
+    "-3tan t",
     "-cot t",
     "-2tan t",
-    "-3tan t"
+    "-tan t"
    ]
   },
   {
@@ -8230,10 +8230,10 @@
    "sourcePage": 106,
    "source": "authored",
    "options": [
-    "-tan t",
     "-2cot t",
-    "-3cot t",
-    "-cot t"
+    "-cot t",
+    "-tan t",
+    "-3cot t"
    ]
   },
   {
@@ -8306,8 +8306,8 @@
    "sourcePage": 106,
    "source": "authored",
    "options": [
-    "-x/y",
     "-y/x",
+    "-x/y",
     "-2x/y",
     "-3x/y"
    ]
@@ -8322,10 +8322,10 @@
    "sourcePage": 106,
    "source": "authored",
    "options": [
-    "-y/x",
-    "-2x/y",
     "-3x/y",
-    "-x/y"
+    "-x/y",
+    "-2x/y",
+    "-y/x"
    ]
   },
   {
@@ -8338,8 +8338,8 @@
    "sourcePage": 106,
    "source": "authored",
    "options": [
-    "-2x/y",
     "-3x/y",
+    "-2x/y",
     "-x/y",
     "-y/x"
    ]
@@ -8354,10 +8354,10 @@
    "sourcePage": 106,
    "source": "authored",
    "options": [
-    "-3x/y",
+    "-2x/y",
     "-x/y",
-    "-y/x",
-    "-2x/y"
+    "-3x/y",
+    "-y/x"
    ]
   },
   {
@@ -8370,10 +8370,10 @@
    "sourcePage": 106,
    "source": "authored",
    "options": [
-    "-4/3",
-    "-7/5",
     "-5/4",
-    "-6/5"
+    "-4/3",
+    "-6/5",
+    "-7/5"
    ]
   },
   {
@@ -8386,10 +8386,10 @@
    "sourcePage": 106,
    "source": "authored",
    "options": [
-    "-7/9",
-    "-5/7",
     "-7/10",
-    "-6/8"
+    "-6/8",
+    "-7/9",
+    "-5/7"
    ]
   },
   {
@@ -8402,9 +8402,9 @@
    "sourcePage": 106,
    "source": "authored",
    "options": [
+    "-5/12",
     "-4/10",
     "-5/13",
-    "-5/12",
     "-6/14"
    ]
   },
@@ -8418,8 +8418,8 @@
    "sourcePage": 106,
    "source": "authored",
    "options": [
-    "-7/5",
     "-8/6",
+    "-7/5",
     "-11/8",
     "-9/7"
    ]
@@ -8541,9 +8541,9 @@
    "prompt": "dy/dx for the parametric curve x = t^2, y = t^4 equals:",
    "options": [
     "2t^2",
+    "4t^3",
     "2t",
-    "t^2",
-    "4t^3"
+    "t^2"
    ],
    "answer": "2t^2",
    "generated": true,
@@ -8556,10 +8556,10 @@
    "format": "mcq",
    "prompt": "The slope of the tangent to x^2+y^2=25 at (4, 3) equals:",
    "options": [
-    "-4/3",
-    "4/5",
+    "3/5",
     "-3/4",
-    "3/5"
+    "4/5",
+    "-4/3"
    ],
    "answer": "-4/3",
    "generated": true,
@@ -8572,10 +8572,10 @@
    "format": "mcq",
    "prompt": "In implicit differentiation, differentiating y^3 with respect to x gives:",
    "options": [
-    "3y^2 dy/dx",
     "3y^2",
-    "y^2 dy/dx",
-    "3y dy/dx"
+    "3y dy/dx",
+    "3y^2 dy/dx",
+    "y^2 dy/dx"
    ],
    "answer": "3y^2 dy/dx",
    "generated": true,
@@ -8588,10 +8588,10 @@
    "format": "mcq",
    "prompt": "dy/dx if x = 2t, y = t^2 + 1 equals:",
    "options": [
-    "t",
-    "2t",
     "1",
-    "2"
+    "2",
+    "t",
+    "2t"
    ],
    "answer": "t",
    "generated": true,
@@ -8748,10 +8748,10 @@
    "sourcePage": 112,
    "source": "authored",
    "options": [
-    "-2sin x",
     "-3sin x",
+    "-cos x",
     "-sin x",
-    "-cos x"
+    "-2sin x"
    ]
   },
   {
@@ -8764,10 +8764,10 @@
    "sourcePage": 112,
    "source": "authored",
    "options": [
-    "-3cos x",
+    "-2cos x",
     "-cos x",
     "-sin x",
-    "-2cos x"
+    "-3cos x"
    ]
   },
   {
@@ -9046,9 +9046,9 @@
    "format": "mcq",
    "prompt": "The second derivative of y = x^2 + 3x equals:",
    "options": [
-    "2",
-    "2x + 3",
     "2x",
+    "2x + 3",
+    "2",
     "0"
    ],
    "answer": "2",
@@ -9078,10 +9078,10 @@
    "format": "mcq",
    "prompt": "If y = x^4 then the fourth derivative equals:",
    "options": [
+    "0",
     "24",
     "12x^2",
-    "4x^3",
-    "0"
+    "4x^3"
    ],
    "answer": "24",
    "generated": true,
@@ -9094,8 +9094,8 @@
    "format": "mcq",
    "prompt": "The second derivative of y = e^x equals:",
    "options": [
-    "e^x",
     "x e^x",
+    "e^x",
     "1",
     "0"
    ],
@@ -9110,10 +9110,10 @@
    "format": "mcq",
    "prompt": "If the first derivative is positive and the second is negative then the function is:",
    "options": [
-    "increasing and concave down",
     "decreasing and concave up",
     "increasing and concave up",
-    "constant"
+    "constant",
+    "increasing and concave down"
    ],
    "answer": "increasing and concave down",
    "generated": true,
@@ -9626,10 +9626,10 @@
    "format": "mcq",
    "prompt": "The derivative of e^(4x) equals:",
    "options": [
-    "4e^(4x)",
     "e^(4x)",
     "4x e^(4x)",
-    "e^4"
+    "e^4",
+    "4e^(4x)"
    ],
    "answer": "4e^(4x)",
    "generated": true,
@@ -9642,9 +9642,9 @@
    "format": "mcq",
    "prompt": "The derivative of ln(5x) equals:",
    "options": [
-    "1/x",
     "5/x",
     "1/(5x)",
+    "1/x",
     "ln 5"
    ],
    "answer": "1/x",
@@ -9658,10 +9658,10 @@
    "format": "mcq",
    "prompt": "The derivative of 2^x equals:",
    "options": [
-    "2^x ln 2",
-    "2^x",
+    "2 ln x",
     "x 2^(x-1)",
-    "2 ln x"
+    "2^x",
+    "2^x ln 2"
    ],
    "answer": "2^x ln 2",
    "generated": true,
@@ -9674,10 +9674,10 @@
    "format": "mcq",
    "prompt": "The derivative of x e^x equals:",
    "options": [
-    "e^x(1 + x)",
-    "e^x",
     "x e^x",
-    "e^x(x - 1)"
+    "e^x(1 + x)",
+    "e^x(x - 1)",
+    "e^x"
    ],
    "answer": "e^x(1 + x)",
    "generated": true,
@@ -9690,9 +9690,9 @@
    "format": "mcq",
    "prompt": "The derivative of ln(x)/x equals:",
    "options": [
-    "(1 - ln x)/x^2",
-    "1/x^2",
     "(ln x - 1)/x^2",
+    "1/x^2",
+    "(1 - ln x)/x^2",
     "1/x"
    ],
    "answer": "(1 - ln x)/x^2",
@@ -9820,10 +9820,10 @@
    "sourcePage": 126,
    "source": "authored",
    "options": [
-    "-12",
-    "-13",
     "-10",
-    "-11"
+    "-13",
+    "-11",
+    "-12"
    ]
   },
   {
@@ -9866,10 +9866,10 @@
    "sourcePage": 126,
    "source": "authored",
    "options": [
-    "-7/3",
     "-12/5",
-    "-9/4",
-    "-11/5"
+    "-7/3",
+    "-11/5",
+    "-9/4"
    ]
   },
   {
@@ -9882,10 +9882,10 @@
    "sourcePage": 126,
    "source": "authored",
    "options": [
-    "-5/2",
-    "-8/3",
     "-11/4",
-    "-10/3"
+    "-10/3",
+    "-5/2",
+    "-8/3"
    ]
   },
   {
@@ -10110,8 +10110,8 @@
    "options": [
     "-7/5",
     "-8/5",
-    "-4/3",
-    "-6/4"
+    "-6/4",
+    "-4/3"
    ]
   },
   {
@@ -10126,8 +10126,8 @@
    "options": [
     "-11/3",
     "-13/3",
-    "-12/3",
-    "-15/4"
+    "-15/4",
+    "-12/3"
    ]
   },
   {
@@ -10140,10 +10140,10 @@
    "sourcePage": 126,
    "source": "authored",
    "options": [
-    "-18/11",
-    "-20/12",
     "-23/14",
-    "-22/13"
+    "-18/11",
+    "-22/13",
+    "-20/12"
    ]
   },
   {
@@ -10156,10 +10156,10 @@
    "sourcePage": 126,
    "source": "authored",
    "options": [
-    "-30/8",
     "-33/9",
     "-27/7",
-    "-29/8"
+    "-29/8",
+    "-30/8"
    ]
   },
   {
@@ -10168,10 +10168,10 @@
    "format": "mcq",
    "prompt": "The rate of change of the volume of a sphere with respect to its radius equals:",
    "options": [
+    "pi r^2",
     "4 pi r^2",
     "2 pi r",
-    "4/3 pi r^3",
-    "pi r^2"
+    "4/3 pi r^3"
    ],
    "answer": "4 pi r^2",
    "generated": true,
@@ -10186,8 +10186,8 @@
    "options": [
     "10",
     "7",
-    "2.5",
-    "3"
+    "3",
+    "2.5"
    ],
    "answer": "10",
    "generated": true,
@@ -10200,10 +10200,10 @@
    "format": "mcq",
    "prompt": "The rate of change of the area of a square with respect to its side when l = 3 equals:",
    "options": [
-    "6",
-    "9",
     "3",
-    "12"
+    "12",
+    "9",
+    "6"
    ],
    "answer": "6",
    "generated": true,
@@ -10217,8 +10217,8 @@
    "prompt": "Related time rates depend on:",
    "options": [
     "the chain rule",
-    "the product rule only",
     "integration",
+    "the product rule only",
     "limits only"
    ],
    "answer": "the chain rule",
@@ -10672,10 +10672,10 @@
    "format": "mcq",
    "prompt": "The function y = x^2 is increasing on:",
    "options": [
+    "(1, infinity)",
     "(0, infinity)",
-    "(-infinity, 0)",
     "R",
-    "(1, infinity)"
+    "(-infinity, 0)"
    ],
    "answer": "(0, infinity)",
    "generated": true,
@@ -10688,10 +10688,10 @@
    "format": "mcq",
    "prompt": "The function y = x^3 is increasing on:",
    "options": [
-    "R",
     "(0, infinity)",
-    "(-infinity, 0)",
-    "(1, infinity)"
+    "R",
+    "(1, infinity)",
+    "(-infinity, 0)"
    ],
    "answer": "R",
    "generated": true,
@@ -10704,9 +10704,9 @@
    "format": "mcq",
    "prompt": "The number of critical points of y = x^2 - 6x is:",
    "options": [
-    "one",
-    "two",
     "three",
+    "two",
+    "one",
     "none"
    ],
    "answer": "one",
@@ -10721,8 +10721,8 @@
    "prompt": "If the first derivative is negative on an interval then the function is:",
    "options": [
     "decreasing",
-    "increasing",
     "constant",
+    "increasing",
     "none"
    ],
    "answer": "decreasing",
@@ -10736,9 +10736,9 @@
    "format": "mcq",
    "prompt": "The critical point of y = x^2 + 4x is:",
    "options": [
+    "x = 4",
     "x = -2",
     "2 = x",
-    "x = 4",
     "x = 0"
    ],
    "answer": "x = -2",
@@ -10752,9 +10752,9 @@
    "format": "mcq",
    "prompt": "The function y = -x^2 is increasing on:",
    "options": [
+    "R",
     "(-infinity, 0)",
     "(0, infinity)",
-    "R",
     "(1, infinity)"
    ],
    "answer": "(-infinity, 0)",
@@ -10862,10 +10862,10 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
-    "-6",
-    "-3",
     "-4",
-    "-5"
+    "-3",
+    "-5",
+    "-6"
    ]
   },
   {
@@ -10878,10 +10878,10 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
-    "-1",
     "-2",
     "-3",
-    "-4"
+    "-4",
+    "-1"
    ]
   },
   {
@@ -10904,10 +10904,10 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
+    "-3",
     "-4",
     "-5",
-    "-2",
-    "-3"
+    "-2"
    ]
   },
   {
@@ -10930,10 +10930,10 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
-    "-16",
+    "-19",
     "-17",
-    "-18",
-    "-19"
+    "-16",
+    "-18"
    ]
   },
   {
@@ -10956,10 +10956,10 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
-    "-6",
     "-7",
+    "-5",
     "-4",
-    "-5"
+    "-6"
    ]
   },
   {
@@ -11068,10 +11068,10 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
-    "-16",
     "-17",
-    "-18",
-    "-19"
+    "-16",
+    "-19",
+    "-18"
    ]
   },
   {
@@ -11094,10 +11094,10 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
-    "-56",
-    "-57",
     "-54",
-    "-55"
+    "-55",
+    "-57",
+    "-56"
    ]
   },
   {
@@ -11120,10 +11120,10 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
-    "-4",
-    "-5",
     "-6",
-    "-7"
+    "-7",
+    "-5",
+    "-4"
    ]
   },
   {
@@ -11136,10 +11136,10 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
-    "-5",
-    "-6",
     "-7",
-    "-4"
+    "-4",
+    "-6",
+    "-5"
    ]
   },
   {
@@ -11153,8 +11153,8 @@
    "source": "authored",
    "options": [
     "-18",
-    "-19",
     "-16",
+    "-19",
     "-17"
    ]
   },
@@ -11178,10 +11178,10 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
-    "-4",
+    "-7",
     "-5",
     "-6",
-    "-7"
+    "-4"
    ]
   },
   {
@@ -11194,10 +11194,10 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
-    "-26",
+    "-25",
     "-27",
     "-28",
-    "-25"
+    "-26"
    ]
   },
   {
@@ -11226,10 +11226,10 @@
    "format": "mcq",
    "prompt": "The function y = x^3 - 3x has:",
    "options": [
-    "a local maximum and a local minimum",
-    "a local minimum only",
     "a local maximum only",
-    "no critical points"
+    "a local minimum only",
+    "no critical points",
+    "a local maximum and a local minimum"
    ],
    "answer": "a local maximum and a local minimum",
    "generated": true,
@@ -11242,10 +11242,10 @@
    "format": "mcq",
    "prompt": "If the second derivative at a critical point is positive then the function has there:",
    "options": [
-    "a minimum",
-    "a maximum",
     "an inflection point",
-    "nothing"
+    "a minimum",
+    "nothing",
+    "a maximum"
    ],
    "answer": "a minimum",
    "generated": true,
@@ -11258,10 +11258,10 @@
    "format": "mcq",
    "prompt": "The maximum value of y = -x^2 + 6x equals:",
    "options": [
-    "9",
     "3",
+    "6",
     "0",
-    "6"
+    "9"
    ],
    "answer": "9",
    "generated": true,
@@ -11274,9 +11274,9 @@
    "format": "mcq",
    "prompt": "A critical point at which the second derivative vanishes needs:",
    "options": [
+    "nothing",
     "a study of the sign of the first derivative",
     "integration",
-    "nothing",
     "the third derivative only"
    ],
    "answer": "a study of the sign of the first derivative",
@@ -11324,8 +11324,8 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
-    "-26",
     "-27",
+    "-26",
     "-28",
     "-25"
    ]
@@ -11502,8 +11502,8 @@
    "options": [
     "-2",
     "-3",
-    "-4",
-    "-1"
+    "-1",
+    "-4"
    ]
   },
   {
@@ -11526,10 +11526,10 @@
    "sourcePage": 146,
    "source": "authored",
    "options": [
-    "-4x",
-    "-x",
     "-2x",
-    "-3x"
+    "-x",
+    "-3x",
+    "-4x"
    ]
   },
   {
@@ -11622,10 +11622,10 @@
    "sourcePage": 146,
    "source": "authored",
    "options": [
+    "-4",
     "-1",
     "-2",
-    "-3",
-    "-4"
+    "-3"
    ]
   },
   {
@@ -11725,9 +11725,9 @@
    "prompt": "The point of inflection of y = x^3 is at:",
    "options": [
     "x = 0",
-    "1 = x",
     "x = -1",
-    "none"
+    "none",
+    "1 = x"
    ],
    "answer": "x = 0",
    "generated": true,
@@ -11740,10 +11740,10 @@
    "format": "mcq",
    "prompt": "The function y = x^2 - 1 is symmetric about:",
    "options": [
-    "the y-axis",
     "the origin",
-    "the x-axis",
-    "nothing"
+    "the y-axis",
+    "nothing",
+    "the x-axis"
    ],
    "answer": "the y-axis",
    "generated": true,
@@ -11756,10 +11756,10 @@
    "format": "mcq",
    "prompt": "The function y = x^3 is symmetric about:",
    "options": [
-    "the origin",
     "the y-axis",
-    "the x-axis",
-    "nothing"
+    "the origin",
+    "nothing",
+    "the x-axis"
    ],
    "answer": "the origin",
    "generated": true,
@@ -11772,10 +11772,10 @@
    "format": "mcq",
    "prompt": "The curve is concave down when the second derivative is:",
    "options": [
-    "negative",
-    "positive",
     "zero",
-    "undefined"
+    "undefined",
+    "negative",
+    "positive"
    ],
    "answer": "negative",
    "generated": true,
@@ -11788,9 +11788,9 @@
    "format": "mcq",
    "prompt": "The number of points of inflection a quadratic function can have is:",
    "options": [
-    "zero",
-    "one",
     "two",
+    "one",
+    "zero",
     "three"
    ],
    "answer": "zero",
@@ -12274,10 +12274,10 @@
    "format": "mcq",
    "prompt": "The largest area of a rectangle with perimeter 16 equals:",
    "options": [
-    "16",
-    "32",
     "64",
-    "8"
+    "16",
+    "8",
+    "32"
    ],
    "answer": "16",
    "generated": true,
@@ -12290,10 +12290,10 @@
    "format": "mcq",
    "prompt": "The shape that gives the least perimeter for a given area:",
    "options": [
-    "the square",
     "the rectangle",
-    "the triangle",
-    "the circle"
+    "the circle",
+    "the square",
+    "the triangle"
    ],
    "answer": "the square",
    "generated": true,
@@ -12306,10 +12306,10 @@
    "format": "mcq",
    "prompt": "If the sum of two numbers is 8 then their largest product is:",
    "options": [
-    "16",
-    "15",
     "12",
-    "64"
+    "16",
+    "64",
+    "15"
    ],
    "answer": "16",
    "generated": true,
@@ -12412,10 +12412,10 @@
    "sourcePage": 164,
    "source": "authored",
    "options": [
-    "-2e^(-x) + c",
     "-3e^(-x) + c",
+    "-e^(-x) + c",
     "-4e^(-x) + c",
-    "-e^(-x) + c"
+    "-2e^(-x) + c"
    ]
   },
   {
@@ -12518,10 +12518,10 @@
    "sourcePage": 164,
    "source": "authored",
    "options": [
+    "-4/x + c",
     "-1/x + c",
     "-2/x + c",
-    "-3/x + c",
-    "-4/x + c"
+    "-3/x + c"
    ]
   },
   {
@@ -12840,9 +12840,9 @@
    "format": "mcq",
    "prompt": "The integral of 1/x equals:",
    "options": [
-    "ln |x| + c",
-    "1/x^2 + c",
     "-1/x + c",
+    "1/x^2 + c",
+    "ln |x| + c",
     "x + c"
    ],
    "answer": "ln |x| + c",
@@ -12856,10 +12856,10 @@
    "format": "mcq",
    "prompt": "The integral of 2^x equals:",
    "options": [
-    "2^x/ln 2 + c",
     "2^x + c",
+    "3^x ln 2 + c",
     "x 2^x + c",
-    "3^x ln 2 + c"
+    "2^x/ln 2 + c"
    ],
    "answer": "2^x/ln 2 + c",
    "generated": true,
@@ -12872,10 +12872,10 @@
    "format": "mcq",
    "prompt": "The integral of e^(5x) equals:",
    "options": [
-    "e^(5x)/5 + c",
-    "5e^(5x) + c",
     "e^(5x) + c",
-    "e^(5x)/5x + c"
+    "e^(5x)/5x + c",
+    "5e^(5x) + c",
+    "e^(5x)/5 + c"
    ],
    "answer": "e^(5x)/5 + c",
    "generated": true,
@@ -12890,8 +12890,8 @@
    "options": [
     "x^3 + c",
     "6x + c",
-    "3x^3 + c",
-    "x^2 + c"
+    "x^2 + c",
+    "3x^3 + c"
    ],
    "answer": "x^3 + c",
    "generated": true,
@@ -13000,8 +13000,8 @@
    "options": [
     "-2x cos x + sin x + c",
     "-3x cos x + sin x + c",
-    "-x cos x + sin x + c",
-    "-x cos x + cos x + c"
+    "-x cos x + cos x + c",
+    "-x cos x + sin x + c"
    ]
   },
   {
@@ -13140,10 +13140,10 @@
    "sourcePage": 170,
    "source": "authored",
    "options": [
-    "-cos 3x/2 + c",
+    "-cos 2x/2 + c",
     "-cos 2x/3 + c",
     "-cos 4x/2 + c",
-    "-cos 2x/2 + c"
+    "-cos 3x/2 + c"
    ]
   },
   {
@@ -13157,8 +13157,8 @@
    "source": "authored",
    "options": [
     "-cos 4x/5 + c",
-    "-cos 6x/4 + c",
     "-cos 4x/4 + c",
+    "-cos 6x/4 + c",
     "-cos 5x/4 + c"
    ]
   },
@@ -13173,9 +13173,9 @@
    "source": "authored",
    "options": [
     "-cos 7x/5 + c",
-    "-cos 5x/5 + c",
     "-cos 6x/5 + c",
-    "-cos 5x/6 + c"
+    "-cos 5x/6 + c",
+    "-cos 5x/5 + c"
    ]
   },
   {
@@ -13188,10 +13188,10 @@
    "sourcePage": 170,
    "source": "authored",
    "options": [
-    "-cos 6x/6 + c",
     "-cos 7x/6 + c",
+    "-cos 8x/6 + c",
     "-cos 6x/7 + c",
-    "-cos 8x/6 + c"
+    "-cos 6x/6 + c"
    ]
   },
   {
@@ -13408,8 +13408,8 @@
    "options": [
     "(x - 1)e^x + c",
     "x e^x + c",
-    "e^x + c",
-    "(x + 2)e^x + c"
+    "(x + 2)e^x + c",
+    "e^x + c"
    ],
    "answer": "(x - 1)e^x + c",
    "generated": true,
@@ -13422,10 +13422,10 @@
    "format": "mcq",
    "prompt": "The integral of ln x dx equals:",
    "options": [
-    "x ln x - x + c",
+    "ln x + c",
     "x ln x + c",
-    "1/x + c",
-    "ln x + c"
+    "x ln x - x + c",
+    "1/x + c"
    ],
    "answer": "x ln x - x + c",
    "generated": true,
@@ -13438,10 +13438,10 @@
    "format": "mcq",
    "prompt": "Integration by substitution is used when the integral has the form:",
    "options": [
-    "f(g(x)) g-prime(x)",
-    "the product of any two functions",
     "the sum of two functions",
-    "always a fraction"
+    "always a fraction",
+    "f(g(x)) g-prime(x)",
+    "the product of any two functions"
    ],
    "answer": "f(g(x)) g-prime(x)",
    "generated": true,
@@ -13454,10 +13454,10 @@
    "format": "mcq",
    "prompt": "The integral of x cos x dx equals:",
    "options": [
-    "x sin x + cos x + c",
-    "x cos x + sin x + c",
     "-x cos x + c",
-    "sin x + c"
+    "sin x + c",
+    "x cos x + sin x + c",
+    "x sin x + cos x + c"
    ],
    "answer": "x sin x + cos x + c",
    "generated": true,
@@ -13860,10 +13860,10 @@
    "format": "mcq",
    "prompt": "The integral of x^2 from 0 to 3 equals:",
    "options": [
-    "9",
-    "3",
     "27",
-    "6"
+    "6",
+    "3",
+    "9"
    ],
    "answer": "9",
    "generated": true,
@@ -13876,10 +13876,10 @@
    "format": "mcq",
    "prompt": "The definite integral of the constant 5 from 1 to 4 equals:",
    "options": [
-    "15",
+    "3",
     "5",
-    "20",
-    "3"
+    "15",
+    "20"
    ],
    "answer": "15",
    "generated": true,
@@ -13892,10 +13892,10 @@
    "format": "mcq",
    "prompt": "The integral of x from -1 to 1 equals:",
    "options": [
-    "0",
     "1",
-    "3",
-    "-2"
+    "0",
+    "-2",
+    "3"
    ],
    "answer": "0",
    "generated": true,
@@ -13909,8 +13909,8 @@
    "prompt": "The value of the integral of 2x from 1 to 3 equals:",
    "options": [
     "8",
-    "4",
     "6",
+    "4",
     "9"
    ],
    "answer": "8",
@@ -14275,9 +14275,9 @@
    "prompt": "The area under y = x^2 from 0 to 2 equals:",
    "options": [
     "8/3",
-    "4",
+    "8",
     "2",
-    "8"
+    "4"
    ],
    "answer": "8/3",
    "generated": true,
@@ -14290,10 +14290,10 @@
    "format": "mcq",
    "prompt": "The area enclosed between y = x and y = x^2 equals:",
    "options": [
-    "1/6",
-    "1/2",
     "1/3",
-    "1"
+    "1/2",
+    "1",
+    "1/6"
    ],
    "answer": "1/6",
    "generated": true,
@@ -14306,9 +14306,9 @@
    "format": "mcq",
    "prompt": "The area under y = 2 from 0 to 3 equals:",
    "options": [
-    "6",
     "3",
     "9",
+    "6",
     "2"
    ],
    "answer": "6",
@@ -14322,10 +14322,10 @@
    "format": "mcq",
    "prompt": "If the integral is negative then the area is:",
    "options": [
+    "undefined",
     "taken as an absolute value",
-    "negative",
     "zero",
-    "undefined"
+    "negative"
    ],
    "answer": "taken as an absolute value",
    "generated": true,
@@ -14338,10 +14338,10 @@
    "format": "mcq",
    "prompt": "The area under y = x from 1 to 3 equals:",
    "options": [
-    "4",
     "2",
+    "3",
     "9",
-    "3"
+    "4"
    ],
    "answer": "4",
    "generated": true,

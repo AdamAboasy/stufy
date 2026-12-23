@@ -8,10 +8,10 @@
    "format": "mcq",
    "prompt": "L'air et l'eau se ressemblent en ce qu'ils sont tous les deux.........................",
    "options": [
-    "ont une masse",
     "peuvent être vus",
     "ont une forme définie",
-    "ont un volume fixe"
+    "ont un volume fixe",
+    "ont une masse"
    ],
    "answer": "ont une masse",
    "generated": true,
@@ -25,10 +25,10 @@
    "format": "mcq",
    "prompt": "Tu as deux groupes de substances. Le groupe (X): huile, bois et marbre. Le groupe (Y): oxygène, azote et hydrogène. Lequel de ce qui suit représente l'une des propriétés des groupes (X) et (Y)?",
    "options": [
-    "Le groupe (X) occupe un espace, le groupe (Y) n'occupe pas de l'espace",
-    "Le groupe (X) a une forme définie, le groupe (Y) n'a pas une forme définie",
+    "Le groupe (X) peut être compressé, le groupe (Y) ne peut pas être compressé",
     "Le groupe (X) a un volume fixe, le groupe (Y) n'a pas un volume fixe",
-    "Le groupe (X) peut être compressé, le groupe (Y) ne peut pas être compressé"
+    "Le groupe (X) a une forme définie, le groupe (Y) n'a pas une forme définie",
+    "Le groupe (X) occupe un espace, le groupe (Y) n'occupe pas de l'espace"
    ],
    "answer": "Le groupe (X) a un volume fixe, le groupe (Y) n'a pas un volume fixe",
    "generated": true,
@@ -42,10 +42,10 @@
    "format": "mcq",
    "prompt": "Une seringue contient de l'air au-dessus de l'eau. Que se passe-t-il au volume de l'eau et de l'air respectivement lorsqu'on appuie sur le piston de la seringue?",
    "options": [
-    "Diminue, diminue",
+    "Augmente, diminue",
     "Ne change pas, augmente",
-    "Ne change pas, diminue",
-    "Augmente, diminue"
+    "Diminue, diminue",
+    "Ne change pas, diminue"
    ],
    "answer": "Ne change pas, diminue",
    "generated": true,
@@ -60,9 +60,9 @@
    "prompt": "La matière est classée selon son état physique en...... états courants.",
    "options": [
     "deux",
-    "trois",
     "quatre",
-    "cinq"
+    "cinq",
+    "trois"
    ],
    "answer": "trois",
    "generated": true,
@@ -76,10 +76,10 @@
    "format": "mcq",
    "prompt": "Les trois états courants de la matière sont.......",
    "options": [
-    "solide, liquide et plasma",
     "solide, liquide et gazeux",
-    "gazeux et plasma seulement",
-    "liquide et gazeux seulement"
+    "solide, liquide et plasma",
+    "liquide et gazeux seulement",
+    "gazeux et plasma seulement"
    ],
    "answer": "solide, liquide et gazeux",
    "generated": true,
@@ -115,10 +115,10 @@
    "format": "mcq",
    "prompt": "Quel état a une forme fixe?",
    "options": [
-    "L'état liquide",
+    "Le plasma",
     "L'état solide",
-    "L'état gazeux",
-    "Le plasma"
+    "L'état liquide",
+    "L'état gazeux"
    ],
    "answer": "L'état solide",
    "generated": true,
@@ -132,9 +132,9 @@
    "format": "mcq",
    "prompt": "Quel état a la capacité de s'écouler?",
    "options": [
+    "Le vide",
     "L'état solide",
     "L'état liquide",
-    "Le vide",
     "Aucun"
    ],
    "answer": "L'état liquide",
@@ -161,9 +161,9 @@
    "prompt": "Quel matériau est le plus compressible dans l'activité des seringues?",
    "options": [
     "L'eau",
-    "Le sable",
+    "Aucun",
     "L'air",
-    "Aucun"
+    "Le sable"
    ],
    "answer": "L'air",
    "generated": true,
@@ -178,8 +178,8 @@
    "prompt": "Quel matériau est le moins compressible?",
    "options": [
     "L'air",
-    "L'eau",
     "Le sable",
+    "L'eau",
     "Tous sont égaux"
    ],
    "answer": "Le sable",
@@ -216,10 +216,10 @@
    "format": "mcq",
    "prompt": "La théorie des particules explique.......",
    "options": [
-    "la couleur des objets",
+    "l'âge des roches",
     "le comportement et les propriétés de la matière",
     "le prix des matériaux",
-    "l'âge des roches"
+    "la couleur des objets"
    ],
    "answer": "le comportement et les propriétés de la matière",
    "generated": true,
@@ -244,9 +244,9 @@
    "format": "mcq",
    "prompt": "Selon la théorie des particules, les particules d'une même matière sont.......",
    "options": [
-    "différentes",
     "identiques",
     "invisibles pour toujours",
+    "différentes",
     "immobiles"
    ],
    "answer": "identiques",
@@ -283,10 +283,10 @@
    "format": "mcq",
    "prompt": "Les particules possèdent une énergie cinétique car elles sont.......",
    "options": [
-    "immobiles",
     "en mouvement constant en ligne droite",
-    "toujours liées",
-    "invisibles"
+    "immobiles",
+    "invisibles",
+    "toujours liées"
    ],
    "answer": "en mouvement constant en ligne droite",
    "generated": true,
@@ -301,9 +301,9 @@
    "prompt": "Dans l'état solide, les forces d'attraction entre les particules sont.......",
    "options": [
     "très faibles",
+    "moyennes",
     "très fortes",
-    "nulles",
-    "moyennes"
+    "nulles"
    ],
    "answer": "très fortes",
    "generated": true,
@@ -328,9 +328,9 @@
    "format": "mcq",
    "prompt": "Pourquoi un solide a-t-il une forme et un volume définis?",
    "options": [
-    "Parce que les particules sont immobiles pour toujours",
     "Parce que les forces d'attraction sont très fortes et les espaces très petits",
     "Parce qu'il n'a pas de particules",
+    "Parce que les particules sont immobiles pour toujours",
     "Parce que ses particules sont grosses"
    ],
    "answer": "Parce que les forces d'attraction sont très fortes et les espaces très petits",
@@ -346,9 +346,9 @@
    "prompt": "Dans un liquide, les forces d'attraction sont.......",
    "options": [
     "très fortes",
-    "relativement faibles",
     "nulles",
-    "plus fortes que dans un solide"
+    "plus fortes que dans un solide",
+    "relativement faibles"
    ],
    "answer": "relativement faibles",
    "generated": true,
@@ -373,10 +373,10 @@
    "format": "mcq",
    "prompt": "Dans un gaz, les particules se déplacent.......",
    "options": [
-    "en ligne droite seulement",
-    "de manière aléatoire et en toute liberté",
+    "en cercle",
     "pas du tout",
-    "en cercle"
+    "de manière aléatoire et en toute liberté",
+    "en ligne droite seulement"
    ],
    "answer": "de manière aléatoire et en toute liberté",
    "generated": true,
@@ -401,10 +401,10 @@
    "format": "mcq",
    "prompt": "Qui a découvert le mouvement brownien?",
    "options": [
-    "Newton",
-    "Le scientifique Brown",
+    "Wegener",
     "Einstein",
-    "Wegener"
+    "Newton",
+    "Le scientifique Brown"
    ],
    "answer": "Le scientifique Brown",
    "generated": true,
@@ -429,10 +429,10 @@
    "format": "mcq",
    "prompt": "Pourquoi un gaz est-il compressible?",
    "options": [
-    "Parce que ses particules sont petites",
-    "Parce que les espaces entre ses particules sont grands",
     "Parce qu'il n'a pas de masse",
-    "Parce que ses particules sont fixes"
+    "Parce que ses particules sont fixes",
+    "Parce que les espaces entre ses particules sont grands",
+    "Parce que ses particules sont petites"
    ],
    "answer": "Parce que les espaces entre ses particules sont grands",
    "generated": true,
@@ -457,10 +457,10 @@
    "format": "mcq",
    "prompt": "La modélisation est une méthode qui fournit.......",
    "options": [
-    "une copie exacte de l'objet",
     "une représentation simplifiée d'objets qu'on ne peut pas voir",
-    "une photo de l'objet",
-    "une mesure de l'objet"
+    "une copie exacte de l'objet",
+    "une mesure de l'objet",
+    "une photo de l'objet"
    ],
    "answer": "une représentation simplifiée d'objets qu'on ne peut pas voir",
    "generated": true,
@@ -485,10 +485,10 @@
    "format": "mcq",
    "prompt": "Quel état de la matière peut prendre la forme du récipient et s'écouler?",
    "options": [
-    "L'état solide",
-    "L'état liquide",
+    "Le sable",
     "Aucun",
-    "Le sable"
+    "L'état liquide",
+    "L'état solide"
    ],
    "answer": "L'état liquide",
    "generated": true,
@@ -514,9 +514,9 @@
    "prompt": "Quelle est la cause de la différence des propriétés des états de la matière?",
    "options": [
     "La couleur de la matière",
+    "La forme du récipient",
     "La différence des forces d'attraction entre les particules",
-    "Le prix de la matière",
-    "La forme du récipient"
+    "Le prix de la matière"
    ],
    "answer": "La différence des forces d'attraction entre les particules",
    "generated": true,
@@ -541,10 +541,10 @@
    "format": "mcq",
    "prompt": "Une molécule polyatomique est formée par.......",
    "options": [
-    "un seul atome",
     "la liaison de deux ou plusieurs atomes",
+    "des ions seulement",
     "aucun atome",
-    "des ions seulement"
+    "un seul atome"
    ],
    "answer": "la liaison de deux ou plusieurs atomes",
    "generated": true,
@@ -558,10 +558,10 @@
    "format": "mcq",
    "prompt": "Quel est le quatrième état de la matière?",
    "options": [
-    "Le sable",
     "Le plasma",
     "La vapeur",
-    "La glace"
+    "La glace",
+    "Le sable"
    ],
    "answer": "Le plasma",
    "generated": true,
@@ -586,10 +586,10 @@
    "format": "mcq",
    "prompt": "Laquelle de ces propriétés est celle d'un solide?",
    "options": [
+    "Il prend la forme du récipient",
     "Il s'écoule",
-    "Il a une forme propre",
     "Il est très compressible",
-    "Il prend la forme du récipient"
+    "Il a une forme propre"
    ],
    "answer": "Il a une forme propre",
    "generated": true,
@@ -603,9 +603,9 @@
    "format": "mcq",
    "prompt": "Laquelle de ces propriétés est celle d'un gaz?",
    "options": [
-    "Il a une forme fixe",
     "Il est compressible",
     "Il ne se diffuse pas",
+    "Il a une forme fixe",
     "Ses particules sont immobiles"
    ],
    "answer": "Il est compressible",
@@ -631,10 +631,10 @@
    "format": "mcq",
    "prompt": "Dans la leçon un, tu as appris que les particules sont en mouvement continu. Comment cela explique-t-il le changement d'état de la leçon deux?",
    "options": [
-    "Les particules s'arrêtent",
     "En gagnant de l'énergie, les particules bougent plus vite et l'état change",
+    "Les particules changent de couleur",
     "Les particules disparaissent",
-    "Les particules changent de couleur"
+    "Les particules s'arrêtent"
    ],
    "answer": "En gagnant de l'énergie, les particules bougent plus vite et l'état change",
    "generated": true,
@@ -649,8 +649,8 @@
    "prompt": "La leçon un décrit les espaces interparticulaires. Quelle propriété de la leçon deux en dépend?",
    "options": [
     "La couleur de la substance",
-    "Le changement d'état lors du chauffage ou du refroidissement",
     "Le prix de la substance",
+    "Le changement d'état lors du chauffage ou du refroidissement",
     "Le nom de la substance"
    ],
    "answer": "Le changement d'état lors du chauffage ou du refroidissement",
@@ -676,10 +676,10 @@
    "format": "mcq",
    "prompt": "Le même changement d'état physique se produit dans les deux processus de.........................",
    "options": [
-    "l'ébullition et la condensation",
+    "la congélation et l'évaporation",
     "l'ébullition et l'évaporation",
     "la congélation et la condensation",
-    "la congélation et l'évaporation"
+    "l'ébullition et la condensation"
    ],
    "answer": "l'ébullition et l'évaporation",
    "generated": true,
@@ -715,10 +715,10 @@
    "format": "mcq",
    "prompt": "Le passage de l'état solide à l'état liquide s'appelle.......",
    "options": [
-    "la solidification",
+    "la sublimation",
     "la fusion",
-    "la condensation",
-    "la sublimation"
+    "la solidification",
+    "la condensation"
    ],
    "answer": "la fusion",
    "generated": true,
@@ -732,10 +732,10 @@
    "format": "mcq",
    "prompt": "Le passage de l'état liquide à l'état solide s'appelle.......",
    "options": [
-    "la fusion",
     "la solidification",
+    "la sublimation",
     "la vaporisation",
-    "la sublimation"
+    "la fusion"
    ],
    "answer": "la solidification",
    "generated": true,
@@ -749,9 +749,9 @@
    "format": "mcq",
    "prompt": "Le passage de l'état liquide à l'état gazeux s'appelle.......",
    "options": [
+    "la vaporisation",
     "la fusion",
     "la condensation",
-    "la vaporisation",
     "la solidification"
    ],
    "answer": "la vaporisation",
@@ -767,9 +767,9 @@
    "prompt": "Le passage de l'état gazeux à l'état liquide s'appelle.......",
    "options": [
     "la fusion",
-    "la condensation",
     "la sublimation",
-    "la vaporisation"
+    "la vaporisation",
+    "la condensation"
    ],
    "answer": "la condensation",
    "generated": true,
@@ -816,9 +816,9 @@
    "format": "mcq",
    "prompt": "Pendant la fusion, la température de la substance.......",
    "options": [
+    "diminue",
     "augmente",
     "reste constante",
-    "diminue",
     "double"
    ],
    "answer": "reste constante",
@@ -834,8 +834,8 @@
    "prompt": "Pendant l'ébullition, la température de l'eau et de sa vapeur.......",
    "options": [
     "augmente sans arrêt",
-    "reste constante jusqu'à la fin de l'ébullition",
     "diminue",
+    "reste constante jusqu'à la fin de l'ébullition",
     "devient nulle"
    ],
    "answer": "reste constante jusqu'à la fin de l'ébullition",
@@ -850,10 +850,10 @@
    "format": "mcq",
    "prompt": "Quand une substance acquiert de l'énergie thermique, l'énergie cinétique de ses particules.......",
    "options": [
-    "diminue",
-    "augmente",
     "reste constante",
-    "devient nulle"
+    "augmente",
+    "devient nulle",
+    "diminue"
    ],
    "answer": "augmente",
    "generated": true,
@@ -878,8 +878,8 @@
    "format": "mcq",
    "prompt": "Pendant la fusion et l'ébullition, l'énergie thermique acquise.......",
    "options": [
-    "renforce les forces d'attraction",
     "affaiblit les forces d'attraction entre les particules",
+    "renforce les forces d'attraction",
     "ne change rien",
     "détruit les particules"
    ],
@@ -908,8 +908,8 @@
    "options": [
     "L'ébullition de l'eau",
     "La fusion de la glace",
-    "La condensation",
-    "La sublimation"
+    "La sublimation",
+    "La condensation"
    ],
    "answer": "La fusion de la glace",
    "generated": true,
@@ -923,10 +923,10 @@
    "format": "mcq",
    "prompt": "Sur la courbe de chauffage, que représente le palier à 100 °C?",
    "options": [
-    "La fusion de la glace",
-    "L'ébullition de l'eau",
     "La solidification",
-    "La sublimation"
+    "La fusion de la glace",
+    "La sublimation",
+    "L'ébullition de l'eau"
    ],
    "answer": "L'ébullition de l'eau",
    "generated": true,
@@ -951,10 +951,10 @@
    "format": "mcq",
    "prompt": "Pourquoi la température reste-t-elle constante pendant la fusion?",
    "options": [
+    "Parce que la masse change",
     "Parce qu'il n'y a plus d'énergie",
     "Parce que l'énergie sert à affaiblir les forces d'attraction entre les particules",
-    "Parce que la substance disparaît",
-    "Parce que la masse change"
+    "Parce que la substance disparaît"
    ],
    "answer": "Parce que l'énergie sert à affaiblir les forces d'attraction entre les particules",
    "generated": true,
@@ -979,9 +979,9 @@
    "format": "mcq",
    "prompt": "Quel changement d'état libère de l'énergie thermique?",
    "options": [
+    "La sublimation",
     "La fusion",
     "La condensation",
-    "La sublimation",
     "L'ébullition"
    ],
    "answer": "La condensation",
@@ -1009,8 +1009,8 @@
    "options": [
     "La baisse du niveau de la mer",
     "La submersion des villes côtières",
-    "La disparition de l'eau",
-    "La baisse de la température"
+    "La baisse de la température",
+    "La disparition de l'eau"
    ],
    "answer": "La submersion des villes côtières",
    "generated": true,
@@ -1035,9 +1035,9 @@
    "format": "mcq",
    "prompt": "Quelle est la différence entre ébullition et évaporation?",
    "options": [
-    "Il n'y a aucune différence",
     "L'ébullition se produit dans tout le liquide, l'évaporation à sa surface",
     "L'évaporation est plus rapide",
+    "Il n'y a aucune différence",
     "L'ébullition se produit à froid"
    ],
    "answer": "L'ébullition se produit dans tout le liquide, l'évaporation à sa surface",
@@ -1063,10 +1063,10 @@
    "format": "mcq",
    "prompt": "Pourquoi l'eau bout-elle plus vite en altitude?",
    "options": [
+    "Parce que l'eau est plus pure",
     "Parce que l'eau est plus froide",
     "Parce que la pression atmosphérique est plus faible",
-    "Parce que l'air est plus chaud",
-    "Parce que l'eau est plus pure"
+    "Parce que l'air est plus chaud"
    ],
    "answer": "Parce que la pression atmosphérique est plus faible",
    "generated": true,
@@ -1092,8 +1092,8 @@
    "prompt": "Une autoclave (marmite à pression) cuit plus vite parce que.......",
    "options": [
     "la pression diminue",
-    "la pression augmente et le point d'ébullition s'élève",
     "l'eau est plus froide",
+    "la pression augmente et le point d'ébullition s'élève",
     "le feu est plus fort seulement"
    ],
    "answer": "la pression augmente et le point d'ébullition s'élève",
@@ -1119,10 +1119,10 @@
    "format": "mcq",
    "prompt": "Lors d'un changement d'état physique, les molécules d'eau.......",
    "options": [
+    "deviennent une nouvelle substance",
     "se décomposent en hydrogène et oxygène",
     "ne se décomposent pas en hydrogène et oxygène",
-    "disparaissent",
-    "deviennent une nouvelle substance"
+    "disparaissent"
    ],
    "answer": "ne se décomposent pas en hydrogène et oxygène",
    "generated": true,
@@ -1148,8 +1148,8 @@
    "prompt": "Quel changement d'état est le contraire de la fusion?",
    "options": [
     "La vaporisation",
-    "La solidification",
     "La sublimation",
+    "La solidification",
     "La condensation"
    ],
    "answer": "La solidification",
@@ -1177,8 +1177,8 @@
    "options": [
     "liquide à l'état gazeux",
     "solide à l'état gazeux",
-    "gazeux à l'état liquide",
-    "liquide à l'état solide"
+    "liquide à l'état solide",
+    "gazeux à l'état liquide"
    ],
    "answer": "solide à l'état gazeux",
    "generated": true,
@@ -1204,9 +1204,9 @@
    "prompt": "Sur la courbe de chauffage, la température augmente.......",
    "options": [
     "pendant les paliers",
-    "avant et après les paliers de changement d'état",
+    "seulement au début",
     "jamais",
-    "seulement au début"
+    "avant et après les paliers de changement d'état"
    ],
    "answer": "avant et après les paliers de changement d'état",
    "generated": true,
@@ -1221,9 +1221,9 @@
    "prompt": "La leçon un a montré que les particules ont une énergie cinétique. Comment cela explique-t-il la courbe de chauffage de la leçon deux?",
    "options": [
     "Les particules perdent de l'énergie",
+    "La température ne change jamais",
     "Quand l'énergie cinétique augmente, la température monte jusqu'au changement d'état",
-    "Les particules s'arrêtent",
-    "La température ne change jamais"
+    "Les particules s'arrêtent"
    ],
    "answer": "Quand l'énergie cinétique augmente, la température monte jusqu'au changement d'état",
    "generated": true,
@@ -1237,10 +1237,10 @@
    "format": "mcq",
    "prompt": "La leçon trois parle de la chaleur massique. Quelle observation de la leçon deux explique-t-elle?",
    "options": [
-    "Le fait que la glace flotte",
     "Le fait que l'huile se réchauffe plus vite que la même masse d'eau",
-    "Le fait que l'eau mouille",
-    "Le fait que les métaux brillent"
+    "Le fait que la glace flotte",
+    "Le fait que les métaux brillent",
+    "Le fait que l'eau mouille"
    ],
    "answer": "Le fait que l'huile se réchauffe plus vite que la même masse d'eau",
    "generated": true,
@@ -1254,10 +1254,10 @@
    "format": "mcq",
    "prompt": "La leçon deux distingue changement physique et changement chimique. Lequel appartient à la leçon cinq?",
    "options": [
-    "La fonte de la glace",
-    "La combustion du sucre",
+    "La dissolution du sucre",
     "L'ébullition de l'eau",
-    "La dissolution du sucre"
+    "La fonte de la glace",
+    "La combustion du sucre"
    ],
    "answer": "La combustion du sucre",
    "generated": true,
@@ -1271,10 +1271,10 @@
    "format": "mcq",
    "prompt": "L'énergie interne de l'eau augmente lorsque.................................................",
    "options": [
-    "la température de l'eau change de 70°C à 60°C",
-    "la vapeur d'eau se condense sur une feuille d'arbre",
+    "elle est placée dans un réfrigérateur",
     "une quantité d'eau est chauffée de 20°C à 30°C",
-    "elle est placée dans un réfrigérateur"
+    "la vapeur d'eau se condense sur une feuille d'arbre",
+    "la température de l'eau change de 70°C à 60°C"
    ],
    "answer": "une quantité d'eau est chauffée de 20°C à 30°C",
    "generated": true,
@@ -1299,10 +1299,10 @@
    "format": "mcq",
    "prompt": "Quels sont les outils utilisés pour trouver la chaleur spécifique d'une matière?",
    "options": [
-    "Une balance et un chronomètre",
-    "Une balance et un thermomètre",
+    "Une balance, un chronomètre et un thermomètre",
     "Un chronomètre et un thermomètre",
-    "Une balance, un chronomètre et un thermomètre"
+    "Une balance et un thermomètre",
+    "Une balance et un chronomètre"
    ],
    "answer": "Une balance, un chronomètre et un thermomètre",
    "generated": true,
@@ -1349,9 +1349,9 @@
    "format": "mcq",
    "prompt": "Un système est.......",
    "options": [
-    "seulement une machine",
-    "n'importe quelle partie de l'univers qui fait l'objet d'une étude",
     "seulement un liquide",
+    "n'importe quelle partie de l'univers qui fait l'objet d'une étude",
+    "seulement une machine",
     "seulement un récipient fermé"
    ],
    "answer": "n'importe quelle partie de l'univers qui fait l'objet d'une étude",
@@ -1379,8 +1379,8 @@
    "options": [
     "seule l'énergie est échangée",
     "l'énergie et la matière sont échangées avec le milieu",
-    "aucun échange n'a lieu",
-    "seule la matière est échangée"
+    "seule la matière est échangée",
+    "aucun échange n'a lieu"
    ],
    "answer": "l'énergie et la matière sont échangées avec le milieu",
    "generated": true,
@@ -1395,8 +1395,8 @@
    "prompt": "Dans un système fermé,.......",
    "options": [
     "l'énergie et la matière sont échangées",
-    "l'énergie est échangée sans la matière",
     "aucun échange n'a lieu",
+    "l'énergie est échangée sans la matière",
     "seule la matière est échangée"
    ],
    "answer": "l'énergie est échangée sans la matière",
@@ -1412,9 +1412,9 @@
    "prompt": "Dans un système isolé,.......",
    "options": [
     "l'énergie et la matière sont échangées",
-    "seule l'énergie est échangée",
     "aucun échange d'énergie ou de matière ne se produit",
-    "seule la matière est échangée"
+    "seule la matière est échangée",
+    "seule l'énergie est échangée"
    ],
    "answer": "aucun échange d'énergie ou de matière ne se produit",
    "generated": true,
@@ -1428,10 +1428,10 @@
    "format": "mcq",
    "prompt": "Un thermos contenant une boisson chaude est un exemple de.......",
    "options": [
-    "système ouvert",
     "système fermé",
-    "système isolé",
-    "système vide"
+    "système vide",
+    "système ouvert",
+    "système isolé"
    ],
    "answer": "système isolé",
    "generated": true,
@@ -1445,10 +1445,10 @@
    "format": "mcq",
    "prompt": "Un récipient ouvert contenant de l'eau bouillante est un exemple de.......",
    "options": [
-    "système ouvert",
-    "système fermé",
+    "système adiabatique",
     "système isolé",
-    "système adiabatique"
+    "système ouvert",
+    "système fermé"
    ],
    "answer": "système ouvert",
    "generated": true,
@@ -1462,10 +1462,10 @@
    "format": "mcq",
    "prompt": "Une canette de boisson placée dans la glace est un exemple de.......",
    "options": [
-    "système ouvert",
-    "système fermé",
+    "système vide",
     "système isolé",
-    "système vide"
+    "système ouvert",
+    "système fermé"
    ],
    "answer": "système fermé",
    "generated": true,
@@ -1490,10 +1490,10 @@
    "format": "mcq",
    "prompt": "La température d'un système est une mesure de.......",
    "options": [
-    "la somme des masses",
-    "l'énergie cinétique moyenne de ses particules",
     "le nombre de particules",
-    "le volume du système"
+    "le volume du système",
+    "la somme des masses",
+    "l'énergie cinétique moyenne de ses particules"
    ],
    "answer": "l'énergie cinétique moyenne de ses particules",
    "generated": true,
@@ -1508,9 +1508,9 @@
    "prompt": "Quand l'énergie cinétique moyenne des particules augmente,.......",
    "options": [
     "la température baisse",
-    "la température du système s'élève",
     "la masse augmente",
-    "le volume diminue"
+    "le volume diminue",
+    "la température du système s'élève"
    ],
    "answer": "la température du système s'élève",
    "generated": true,
@@ -1535,10 +1535,10 @@
    "format": "mcq",
    "prompt": "Quand un solide acquiert de l'énergie thermique, son énergie interne.......",
    "options": [
-    "diminue",
     "augmente",
+    "devient nulle",
     "reste constante",
-    "devient nulle"
+    "diminue"
    ],
    "answer": "augmente",
    "generated": true,
@@ -1565,8 +1565,8 @@
    "options": [
     "la plus élevée",
     "presque nulle",
-    "égale à celle des solides",
-    "infinie"
+    "infinie",
+    "égale à celle des solides"
    ],
    "answer": "presque nulle",
    "generated": true,
@@ -1580,10 +1580,10 @@
    "format": "mcq",
    "prompt": "Deux récipients contiennent des masses d'eau différentes à la même température. Qu'ont-ils en commun?",
    "options": [
+    "Le volume",
     "Le nombre de particules",
-    "L'énergie cinétique moyenne des particules",
     "La masse",
-    "Le volume"
+    "L'énergie cinétique moyenne des particules"
    ],
    "answer": "L'énergie cinétique moyenne des particules",
    "generated": true,
@@ -1597,9 +1597,9 @@
    "format": "mcq",
    "prompt": "Deux récipients contiennent des masses d'eau différentes à la même température. Qu'est-ce qui diffère?",
    "options": [
-    "L'énergie cinétique moyenne",
     "Le nombre de particules",
     "La température",
+    "L'énergie cinétique moyenne",
     "L'état physique"
    ],
    "answer": "Le nombre de particules",
@@ -1625,10 +1625,10 @@
    "format": "mcq",
    "prompt": "La température indique simplement à quel point le système est.......",
    "options": [
-    "lourd ou léger",
     "chaud ou froid",
     "grand ou petit",
-    "rapide ou lent"
+    "rapide ou lent",
+    "lourd ou léger"
    ],
    "answer": "chaud ou froid",
    "generated": true,
@@ -1653,10 +1653,10 @@
    "format": "mcq",
    "prompt": "Quel type de système ne permet aucun échange avec le milieu?",
    "options": [
-    "Le système ouvert",
     "Le système fermé",
     "Le système isolé",
-    "Le système variable"
+    "Le système variable",
+    "Le système ouvert"
    ],
    "answer": "Le système isolé",
    "generated": true,
@@ -1681,10 +1681,10 @@
    "format": "mcq",
    "prompt": "La variation de l'énergie interne de la matière affecte.......",
    "options": [
+    "son nom",
     "sa couleur",
-    "sa température",
     "son prix",
-    "son nom"
+    "sa température"
    ],
    "answer": "sa température",
    "generated": true,
@@ -1709,10 +1709,10 @@
    "format": "mcq",
    "prompt": "Quand un système perd de l'énergie thermique, son énergie interne.......",
    "options": [
-    "augmente",
+    "double",
     "diminue",
     "reste constante",
-    "double"
+    "augmente"
    ],
    "answer": "diminue",
    "generated": true,
@@ -1738,9 +1738,9 @@
    "prompt": "Lequel de ces systèmes est ouvert?",
    "options": [
     "Un thermos fermé",
+    "Une boîte isolée",
     "Une casserole sans couvercle sur le feu",
-    "Une canette fermée dans la glace",
-    "Une boîte isolée"
+    "Une canette fermée dans la glace"
    ],
    "answer": "Une casserole sans couvercle sur le feu",
    "generated": true,
@@ -1765,10 +1765,10 @@
    "format": "mcq",
    "prompt": "Pourquoi les particules d'un gaz ont-elles une énergie potentielle presque nulle?",
    "options": [
-    "Parce qu'elles sont immobiles",
     "Parce que les forces d'attraction entre elles sont très faibles",
     "Parce qu'elles sont lourdes",
-    "Parce qu'elles n'existent pas"
+    "Parce qu'elles n'existent pas",
+    "Parce qu'elles sont immobiles"
    ],
    "answer": "Parce que les forces d'attraction entre elles sont très faibles",
    "generated": true,
@@ -1793,9 +1793,9 @@
    "format": "mcq",
    "prompt": "Lequel des facteurs suivants influe sur la variation de température d'un corps?",
    "options": [
-    "La couleur du récipient",
     "La quantité de chaleur acquise",
     "La forme du récipient",
+    "La couleur du récipient",
     "Le nom du corps"
    ],
    "answer": "La quantité de chaleur acquise",
@@ -1821,10 +1821,10 @@
    "format": "mcq",
    "prompt": "Quelle grandeur mesure l'énergie cinétique moyenne des particules?",
    "options": [
-    "La masse",
     "La température",
-    "Le volume",
-    "La densité"
+    "La densité",
+    "La masse",
+    "Le volume"
    ],
    "answer": "La température",
    "generated": true,
@@ -1849,10 +1849,10 @@
    "format": "mcq",
    "prompt": "Un système fermé échange...... avec le milieu.",
    "options": [
-    "de la matière seulement",
     "de l'énergie mais pas de matière",
+    "rien du tout",
     "de l'énergie et de la matière",
-    "rien du tout"
+    "de la matière seulement"
    ],
    "answer": "de l'énergie mais pas de matière",
    "generated": true,
@@ -1866,10 +1866,10 @@
    "format": "mcq",
    "prompt": "La leçon deux a montré que les substances ont besoin de quantités de chaleur différentes. Quelle grandeur de la leçon trois mesure cela?",
    "options": [
-    "La masse",
-    "La chaleur massique",
     "Le volume",
-    "La densité"
+    "La chaleur massique",
+    "La densité",
+    "La masse"
    ],
    "answer": "La chaleur massique",
    "generated": true,
@@ -1884,8 +1884,8 @@
    "prompt": "La leçon deux a montré que la chaleur va du chaud vers le froid. Quelle leçon explique les trois modes de transfert?",
    "options": [
     "La leçon un : les états de la matière",
-    "La leçon quatre : les modes de transfert de la chaleur",
     "La leçon cinq : les réactions chimiques",
+    "La leçon quatre : les modes de transfert de la chaleur",
     "La leçon six : l'équation chimique"
    ],
    "answer": "La leçon quatre : les modes de transfert de la chaleur",
@@ -1911,10 +1911,10 @@
    "format": "mcq",
    "prompt": "Quels sont les trois modes de transfert de la chaleur?",
    "options": [
-    "La fusion, la solidification et la condensation",
+    "La conduction et la diffusion seulement",
     "La conduction, la convection et le rayonnement",
-    "La diffusion, la compression et la sublimation",
-    "La conduction et la diffusion seulement"
+    "La fusion, la solidification et la condensation",
+    "La diffusion, la compression et la sublimation"
    ],
    "answer": "La conduction, la convection et le rayonnement",
    "generated": true,
@@ -1928,10 +1928,10 @@
    "format": "mcq",
    "prompt": "Quand deux systèmes de températures différentes entrent en contact, l'énergie est transférée.......",
    "options": [
-    "du plus froid vers le plus chaud",
     "du système le plus chaud vers le plus froid",
+    "nulle part",
     "dans les deux sens sans changer",
-    "nulle part"
+    "du plus froid vers le plus chaud"
    ],
    "answer": "du système le plus chaud vers le plus froid",
    "generated": true,
@@ -1956,10 +1956,10 @@
    "format": "mcq",
    "prompt": "Le transfert de chaleur s'arrête quand les deux systèmes atteignent.......",
    "options": [
-    "la même masse",
     "l'équilibre thermique",
+    "le zéro absolu",
     "le même volume",
-    "le zéro absolu"
+    "la même masse"
    ],
    "answer": "l'équilibre thermique",
    "generated": true,
@@ -1984,9 +1984,9 @@
    "format": "mcq",
    "prompt": "Le transfert de chaleur par conduction se fait.......",
    "options": [
-    "par le déplacement d'un fluide",
     "par contact direct entre les particules",
     "sans aucun milieu",
+    "par le déplacement d'un fluide",
     "par la lumière seulement"
    ],
    "answer": "par contact direct entre les particules",
@@ -2001,9 +2001,9 @@
    "format": "mcq",
    "prompt": "Le transfert de chaleur par convection se fait.......",
    "options": [
+    "sans milieu",
     "par contact direct",
     "par le déplacement d'un liquide ou d'un gaz",
-    "sans milieu",
     "par les solides seulement"
    ],
    "answer": "par le déplacement d'un liquide ou d'un gaz",
@@ -2019,9 +2019,9 @@
    "prompt": "Le transfert de chaleur par rayonnement.......",
    "options": [
     "nécessite un solide",
-    "nécessite un liquide",
+    "se fait seulement dans l'eau",
     "ne nécessite pas de milieu matériel",
-    "se fait seulement dans l'eau"
+    "nécessite un liquide"
    ],
    "answer": "ne nécessite pas de milieu matériel",
    "generated": true,
@@ -2057,10 +2057,10 @@
    "format": "mcq",
    "prompt": "Pourquoi les casseroles sont-elles en métal?",
    "options": [
-    "Parce que les métaux sont légers",
-    "Parce que les métaux conduisent bien la chaleur",
+    "Parce que les métaux sont transparents",
     "Parce que les métaux sont isolants",
-    "Parce que les métaux sont transparents"
+    "Parce que les métaux sont légers",
+    "Parce que les métaux conduisent bien la chaleur"
    ],
    "answer": "Parce que les métaux conduisent bien la chaleur",
    "generated": true,
@@ -2074,10 +2074,10 @@
    "format": "mcq",
    "prompt": "Pourquoi les poignées des casseroles sont-elles en plastique?",
    "options": [
-    "Parce que le plastique est lourd",
     "Parce que le plastique conduit mal la chaleur",
     "Parce que le plastique fond vite",
-    "Parce que le plastique est cher"
+    "Parce que le plastique est cher",
+    "Parce que le plastique est lourd"
    ],
    "answer": "Parce que le plastique conduit mal la chaleur",
    "generated": true,
@@ -2091,10 +2091,10 @@
    "format": "mcq",
    "prompt": "Quel est le meilleur conducteur thermique parmi les éléments naturels?",
    "options": [
-    "L'argent",
-    "Le cuivre",
     "Le diamant",
-    "Le fer"
+    "L'argent",
+    "Le fer",
+    "Le cuivre"
    ],
    "answer": "Le diamant",
    "generated": true,
@@ -2110,8 +2110,8 @@
    "options": [
     "Le cuivre puis l'argent",
     "L'argent puis le cuivre",
-    "Le fer puis l'argent",
-    "L'aluminium puis le cuivre"
+    "L'aluminium puis le cuivre",
+    "Le fer puis l'argent"
    ],
    "answer": "L'argent puis le cuivre",
    "generated": true,
@@ -2136,10 +2136,10 @@
    "format": "mcq",
    "prompt": "La brise de mer se produit parce que.......",
    "options": [
-    "l'eau se réchauffe plus vite que la terre",
     "la terre se réchauffe plus vite que l'eau pendant la journée",
+    "le vent s'arrête",
     "la mer est toujours plus chaude",
-    "le vent s'arrête"
+    "l'eau se réchauffe plus vite que la terre"
    ],
    "answer": "la terre se réchauffe plus vite que l'eau pendant la journée",
    "generated": true,
@@ -2164,9 +2164,9 @@
    "format": "mcq",
    "prompt": "Pendant la journée, l'air au-dessus de la terre.......",
    "options": [
-    "se refroidit et descend",
     "se réchauffe, devient plus léger et monte",
     "reste immobile",
+    "se refroidit et descend",
     "devient plus lourd"
    ],
    "answer": "se réchauffe, devient plus léger et monte",
@@ -2192,10 +2192,10 @@
    "format": "mcq",
    "prompt": "Le mouvement de l'air de la mer vers la terre s'appelle.......",
    "options": [
-    "la brise de terre",
     "la brise de mer",
-    "le vent polaire",
-    "l'ouragan"
+    "l'ouragan",
+    "la brise de terre",
+    "le vent polaire"
    ],
    "answer": "la brise de mer",
    "generated": true,
@@ -2220,10 +2220,10 @@
    "format": "mcq",
    "prompt": "Quel est un exemple de rayonnement?",
    "options": [
+    "L'air qui monte au-dessus d'un radiateur",
     "Une cuillère en métal dans une soupe chaude",
-    "La chaleur du Soleil qui atteint la Terre",
     "L'eau qui bout dans une casserole",
-    "L'air qui monte au-dessus d'un radiateur"
+    "La chaleur du Soleil qui atteint la Terre"
    ],
    "answer": "La chaleur du Soleil qui atteint la Terre",
    "generated": true,
@@ -2237,10 +2237,10 @@
    "format": "mcq",
    "prompt": "Quel est un exemple de convection?",
    "options": [
-    "Une cuillère chaude dans une soupe",
-    "L'air chaud qui monte au-dessus d'un radiateur",
     "La chaleur du Soleil",
-    "Le fer chauffé par une flamme"
+    "Le fer chauffé par une flamme",
+    "Une cuillère chaude dans une soupe",
+    "L'air chaud qui monte au-dessus d'un radiateur"
    ],
    "answer": "L'air chaud qui monte au-dessus d'un radiateur",
    "generated": true,
@@ -2282,10 +2282,10 @@
    "format": "mcq",
    "prompt": "Pourquoi l'air chaud monte-t-il?",
    "options": [
-    "Parce qu'il devient plus dense",
-    "Parce qu'il devient moins dense",
     "Parce qu'il est plus lourd",
-    "Parce qu'il est plus humide"
+    "Parce qu'il est plus humide",
+    "Parce qu'il devient plus dense",
+    "Parce qu'il devient moins dense"
    ],
    "answer": "Parce qu'il devient moins dense",
    "generated": true,
@@ -2310,10 +2310,10 @@
    "format": "mcq",
    "prompt": "Trois tasses d'eau à des températures différentes: dans laquelle l'énergie cinétique moyenne est-elle la plus élevée?",
    "options": [
-    "Dans celle à 30 °C",
     "Dans celle à 80 °C",
+    "Dans celle qui contient le plus d'eau",
     "Dans toutes également",
-    "Dans celle qui contient le plus d'eau"
+    "Dans celle à 30 °C"
    ],
    "answer": "Dans celle à 80 °C",
    "generated": true,
@@ -2338,10 +2338,10 @@
    "format": "mcq",
    "prompt": "Quel matériau est un isolant thermique?",
    "options": [
-    "Le cuivre",
-    "Le fer",
     "Le bois",
-    "L'argent"
+    "L'argent",
+    "Le cuivre",
+    "Le fer"
    ],
    "answer": "Le bois",
    "generated": true,
@@ -2366,10 +2366,10 @@
    "format": "mcq",
    "prompt": "Lequel de ces phénomènes est dû au rayonnement?",
    "options": [
-    "La brise de mer",
-    "Le réchauffement de la Terre par le Soleil",
     "L'eau qui bout",
-    "La conduction dans une cuillère"
+    "La conduction dans une cuillère",
+    "Le réchauffement de la Terre par le Soleil",
+    "La brise de mer"
    ],
    "answer": "Le réchauffement de la Terre par le Soleil",
    "generated": true,
@@ -2395,9 +2395,9 @@
    "prompt": "Pourquoi le transfert de chaleur s'arrête-t-il après un certain temps?",
    "options": [
     "Parce que la chaleur disparaît",
-    "Parce que les deux corps atteignent la même température",
     "Parce que le métal fond",
-    "Parce que l'air manque"
+    "Parce que l'air manque",
+    "Parce que les deux corps atteignent la même température"
    ],
    "answer": "Parce que les deux corps atteignent la même température",
    "generated": true,
@@ -2411,10 +2411,10 @@
    "format": "mcq",
    "prompt": "La leçon trois dit que les métaux sont de bons conducteurs. Quelle propriété de la leçon un l'explique?",
    "options": [
-    "Leurs particules sont éloignées",
-    "Leurs particules sont proches et transmettent vite l'énergie",
     "Ils n'ont pas de particules",
-    "Ils sont liquides"
+    "Leurs particules sont proches et transmettent vite l'énergie",
+    "Ils sont liquides",
+    "Leurs particules sont éloignées"
    ],
    "answer": "Leurs particules sont proches et transmettent vite l'énergie",
    "generated": true,
@@ -2428,9 +2428,9 @@
    "format": "mcq",
    "prompt": "La brise de mer dépend de la chaleur massique de la terre et de l'eau. Quelle leçon a enseigné la chaleur massique?",
    "options": [
-    "La leçon un : les états de la matière",
     "La leçon trois : l'énergie interne et la température",
     "La leçon cinq : les réactions chimiques",
+    "La leçon un : les états de la matière",
     "La leçon deux : les changements d'état"
    ],
    "answer": "La leçon trois : l'énergie interne et la température",
@@ -2456,10 +2456,10 @@
    "format": "mcq",
    "prompt": "Un changement physique est un changement.......",
    "options": [
-    "qui produit de nouvelles substances",
     "de l'état ou de la forme sans modifier la composition chimique",
-    "qui détruit la matière",
-    "qui change la masse"
+    "qui produit de nouvelles substances",
+    "qui change la masse",
+    "qui détruit la matière"
    ],
    "answer": "de l'état ou de la forme sans modifier la composition chimique",
    "generated": true,
@@ -2474,9 +2474,9 @@
    "prompt": "Un changement chimique produit.......",
    "options": [
     "seulement un changement de forme",
+    "seulement un changement de couleur sans nouvelle substance",
     "de nouvelles substances aux propriétés différentes",
-    "aucun changement",
-    "seulement un changement de couleur sans nouvelle substance"
+    "aucun changement"
    ],
    "answer": "de nouvelles substances aux propriétés différentes",
    "generated": true,
@@ -2490,10 +2490,10 @@
    "format": "mcq",
    "prompt": "La fonte de la glace est un exemple de.......",
    "options": [
-    "changement chimique",
-    "changement physique",
     "réaction chimique",
-    "combustion"
+    "changement physique",
+    "combustion",
+    "changement chimique"
    ],
    "answer": "changement physique",
    "generated": true,
@@ -2507,10 +2507,10 @@
    "format": "mcq",
    "prompt": "La combustion du bois est un exemple de.......",
    "options": [
-    "changement physique",
     "changement chimique",
+    "dissolution",
     "changement d'état",
-    "dissolution"
+    "changement physique"
    ],
    "answer": "changement chimique",
    "generated": true,
@@ -2546,10 +2546,10 @@
    "format": "mcq",
    "prompt": "Quels matériaux sont utilisés dans l'activité de la réaction chimique?",
    "options": [
-    "L'eau et le sel",
-    "Le bicarbonate de soude et le vinaigre",
+    "Le sable et l'eau",
     "Le sucre et l'huile",
-    "Le sable et l'eau"
+    "Le bicarbonate de soude et le vinaigre",
+    "L'eau et le sel"
    ],
    "answer": "Le bicarbonate de soude et le vinaigre",
    "generated": true,
@@ -2585,10 +2585,10 @@
    "format": "mcq",
    "prompt": "Que se passe-t-il quand on mélange le bicarbonate de soude et le vinaigre?",
    "options": [
-    "Rien ne se passe",
     "Une effervescence avec dégagement de gaz",
     "La mixture gèle",
-    "La couleur change seulement"
+    "La couleur change seulement",
+    "Rien ne se passe"
    ],
    "answer": "Une effervescence avec dégagement de gaz",
    "generated": true,
@@ -2613,8 +2613,8 @@
    "format": "mcq",
    "prompt": "Une réaction chimique est le processus de.......",
    "options": [
-    "mélange de deux substances",
     "rupture des liaisons dans les réactifs et formation de nouvelles liaisons",
+    "mélange de deux substances",
     "changement de température seulement",
     "changement de forme seulement"
    ],
@@ -2642,9 +2642,9 @@
    "prompt": "Quel signe montre qu'une réaction chimique a eu lieu?",
    "options": [
     "La substance devient plus froide seulement",
+    "Le liquide est remué",
     "Un dégagement de gaz",
-    "Le récipient est déplacé",
-    "Le liquide est remué"
+    "Le récipient est déplacé"
    ],
    "answer": "Un dégagement de gaz",
    "generated": true,
@@ -2658,10 +2658,10 @@
    "format": "mcq",
    "prompt": "Le magnésium avec l'acide chlorhydrique dilué donne.......",
    "options": [
-    "un changement de couleur seulement",
-    "un dégagement de gaz",
     "un gel",
-    "aucun changement"
+    "un changement de couleur seulement",
+    "aucun changement",
+    "un dégagement de gaz"
    ],
    "answer": "un dégagement de gaz",
    "generated": true,
@@ -2697,10 +2697,10 @@
    "format": "mcq",
    "prompt": "Les propriétés des produits d'une réaction chimique sont.......",
    "options": [
-    "identiques à celles des réactifs",
+    "toujours solides",
     "différentes de celles des réactifs",
     "toujours invisibles",
-    "toujours solides"
+    "identiques à celles des réactifs"
    ],
    "answer": "différentes de celles des réactifs",
    "generated": true,
@@ -2715,9 +2715,9 @@
    "prompt": "La combustion du sucre est un exemple de.......",
    "options": [
     "changement physique",
+    "dissolution",
     "changement chimique",
-    "changement d'état",
-    "dissolution"
+    "changement d'état"
    ],
    "answer": "changement chimique",
    "generated": true,
@@ -2731,10 +2731,10 @@
    "format": "mcq",
    "prompt": "Lequel de ces phénomènes est une réaction chimique?",
    "options": [
-    "La fonte de la glace",
+    "La dissolution du sucre",
     "La rouille du fer",
     "L'ébullition de l'eau",
-    "La dissolution du sucre"
+    "La fonte de la glace"
    ],
    "answer": "La rouille du fer",
    "generated": true,
@@ -2770,8 +2770,8 @@
    "format": "mcq",
    "prompt": "Pourquoi la couleur et la texture de la viande changent-elles après la cuisson?",
    "options": [
-    "Parce que la viande fond",
     "Parce que la cuisson provoque des réactions chimiques",
+    "Parce que la viande fond",
     "Parce que la viande gèle",
     "Parce que la viande perd de l'eau seulement"
    ],
@@ -2809,10 +2809,10 @@
    "format": "mcq",
    "prompt": "Quelle est la différence entre un changement physique et un changement chimique?",
    "options": [
+    "Le changement physique est irréversible",
     "Il n'y a aucune différence",
-    "Le changement chimique produit de nouvelles substances",
     "Le changement physique produit de nouvelles substances",
-    "Le changement physique est irréversible"
+    "Le changement chimique produit de nouvelles substances"
    ],
    "answer": "Le changement chimique produit de nouvelles substances",
    "generated": true,
@@ -2837,10 +2837,10 @@
    "format": "mcq",
    "prompt": "Dans une réaction chimique, la masse totale des produits est.......",
    "options": [
-    "plus grande que celle des réactifs",
-    "égale à la masse totale des réactifs",
     "plus petite que celle des réactifs",
-    "impossible à mesurer"
+    "égale à la masse totale des réactifs",
+    "impossible à mesurer",
+    "plus grande que celle des réactifs"
    ],
    "answer": "égale à la masse totale des réactifs",
    "generated": true,
@@ -2866,9 +2866,9 @@
    "prompt": "Lequel de ces changements est physique?",
    "options": [
     "La combustion du bois",
-    "L'évaporation de l'eau",
+    "La cuisson de la viande",
     "La rouille du fer",
-    "La cuisson de la viande"
+    "L'évaporation de l'eau"
    ],
    "answer": "L'évaporation de l'eau",
    "generated": true,
@@ -2883,9 +2883,9 @@
    "prompt": "La leçon un a dit que la matière est faite de particules liées. Quelle leçon explique ce qui arrive à ces liaisons dans une réaction?",
    "options": [
     "La leçon deux : les changements d'état",
-    "La leçon cinq : les réactions chimiques",
     "La leçon trois : l'énergie interne",
-    "La leçon quatre : le transfert de chaleur"
+    "La leçon quatre : le transfert de chaleur",
+    "La leçon cinq : les réactions chimiques"
    ],
    "answer": "La leçon cinq : les réactions chimiques",
    "generated": true,
@@ -2899,10 +2899,10 @@
    "format": "mcq",
    "prompt": "La leçon quatre distingue changement physique et chimique. Lequel est physique?",
    "options": [
-    "La rouille du fer",
-    "La fonte de la glace",
     "La combustion du bois",
-    "Le bicarbonate avec le vinaigre"
+    "Le bicarbonate avec le vinaigre",
+    "La fonte de la glace",
+    "La rouille du fer"
    ],
    "answer": "La fonte de la glace",
    "generated": true,
@@ -2928,9 +2928,9 @@
    "prompt": "Dans l'équation équilibrée PCl5 + 4H2O → H3PO4 + 5HCl, quelle est la somme des coefficients des molécules des réactifs et la somme des indices des produits, respectivement?",
    "options": [
     "5, 7",
+    "6, 5",
     "5, 10",
-    "9, 5",
-    "6, 5"
+    "9, 5"
    ],
    "answer": "5, 7",
    "generated": true,
@@ -2945,9 +2945,9 @@
    "prompt": "Lequel de ce qui suit exprime l'état physique des substances dans la réaction entre le métal de magnésium et l'acide chlorhydrique pour former une solution de chlorure de magnésium et du gaz hydrogène?",
    "options": [
     "Mg(s) + HCl(l) → MgCl2(aq) + H2(g)",
-    "Mg(s) + HCl(aq) → MgCl2(l) + H2(g)",
     "Mg(s) + HCl(l) → MgCl2(l) + H2(l)",
-    "Mg(s) + 2HCl(aq) → MgCl2(aq) + H2(g)"
+    "Mg(s) + 2HCl(aq) → MgCl2(aq) + H2(g)",
+    "Mg(s) + HCl(aq) → MgCl2(l) + H2(g)"
    ],
    "answer": "Mg(s) + 2HCl(aq) → MgCl2(aq) + H2(g)",
    "generated": true,
@@ -2961,10 +2961,10 @@
    "format": "mcq",
    "prompt": "Lequel de ce qui suit réalise la loi de conservation de la masse lors de la réaction du magnésium avec l'oxygène pour former l'oxyde de magnésium?",
    "options": [
-    "MgO : 15,36 g, O2 : 3,2 g, Mg : 4,8 g",
+    "MgO : 7,4 g, O2 : 4,8 g, Mg : 3,2 g",
     "MgO : 1,6 g, O2 : 4,8 g, Mg : 3,2 g",
-    "MgO : 8 g, O2 : 3,2 g, Mg : 4,8 g",
-    "MgO : 7,4 g, O2 : 4,8 g, Mg : 3,2 g"
+    "MgO : 15,36 g, O2 : 3,2 g, Mg : 4,8 g",
+    "MgO : 8 g, O2 : 3,2 g, Mg : 4,8 g"
    ],
    "answer": "MgO : 8 g, O2 : 3,2 g, Mg : 4,8 g",
    "generated": true,
@@ -3023,9 +3023,9 @@
    "prompt": "Une équation chimique est.......",
    "options": [
     "un dessin de la réaction",
-    "une façon symbolique d'écrire une réaction chimique",
     "une liste de substances",
-    "un type de liaison"
+    "un type de liaison",
+    "une façon symbolique d'écrire une réaction chimique"
    ],
    "answer": "une façon symbolique d'écrire une réaction chimique",
    "generated": true,
@@ -3083,10 +3083,10 @@
    "format": "mcq",
    "prompt": "Une équation chimique doit être équilibrée pour montrer que.......",
    "options": [
-    "la réaction est rapide",
-    "le nombre d'atomes de chaque élément est le même des deux côtés",
+    "les réactifs disparaissent",
     "les produits sont plus lourds",
-    "les réactifs disparaissent"
+    "le nombre d'atomes de chaque élément est le même des deux côtés",
+    "la réaction est rapide"
    ],
    "answer": "le nombre d'atomes de chaque élément est le même des deux côtés",
    "generated": true,
@@ -3100,10 +3100,10 @@
    "format": "mcq",
    "prompt": "Quelle est la première étape pour écrire une équation symbolique équilibrée?",
    "options": [
-    "Compter les atomes",
     "Écrire les formules chimiques correctes",
     "Ajouter des coefficients",
-    "Supprimer les produits"
+    "Supprimer les produits",
+    "Compter les atomes"
    ],
    "answer": "Écrire les formules chimiques correctes",
    "generated": true,
@@ -3117,9 +3117,9 @@
    "format": "mcq",
    "prompt": "Quelle est la deuxième étape de l'équilibrage?",
    "options": [
+    "Dessiner la réaction",
     "Écrire les formules",
     "Compter les atomes de chaque élément dans les réactifs et les produits",
-    "Dessiner la réaction",
     "Chauffer le mélange"
    ],
    "answer": "Compter les atomes de chaque élément dans les réactifs et les produits",
@@ -3212,9 +3212,9 @@
    "prompt": "Dans l'équation CH4 + 2O2 → CO2 + 2H2O, combien de molécules d'O2 réagissent?",
    "options": [
     "1",
+    "4",
     "2",
-    "3",
-    "4"
+    "3"
    ],
    "answer": "2",
    "generated": true,
@@ -3228,10 +3228,10 @@
    "format": "mcq",
    "prompt": "Dans l'équation CH4 + 2O2 → CO2 + 2H2O, combien de molécules d'eau sont produites?",
    "options": [
-    "1",
-    "2",
+    "4",
     "3",
-    "4"
+    "1",
+    "2"
    ],
    "answer": "2",
    "generated": true,
@@ -3245,10 +3245,10 @@
    "format": "mcq",
    "prompt": "Pourquoi faut-il écrire des formules correctes avant d'équilibrer?",
    "options": [
-    "Parce que les formules ne sont pas importantes",
-    "Parce que l'équilibrage ne change que les coefficients",
     "Parce que les coefficients changent la substance",
-    "Parce qu'il faut supprimer les produits"
+    "Parce que les formules ne sont pas importantes",
+    "Parce qu'il faut supprimer les produits",
+    "Parce que l'équilibrage ne change que les coefficients"
    ],
    "answer": "Parce que l'équilibrage ne change que les coefficients",
    "generated": true,
@@ -3274,9 +3274,9 @@
    "prompt": "Une équation est équilibrée quand.......",
    "options": [
     "les coefficients sont tous égaux à 1",
-    "le nombre d'atomes de chaque élément est conservé",
+    "les formules sont supprimées",
     "il n'y a pas de produits",
-    "les formules sont supprimées"
+    "le nombre d'atomes de chaque élément est conservé"
    ],
    "answer": "le nombre d'atomes de chaque élément est conservé",
    "generated": true,
@@ -3290,10 +3290,10 @@
    "format": "mcq",
    "prompt": "Dans l'équation PCl3 + 4H2O → H3PO4 + 5HCl, combien de molécules de HCl sont produites?",
    "options": [
-    "3",
-    "4",
+    "6",
     "5",
-    "6"
+    "3",
+    "4"
    ],
    "answer": "5",
    "generated": true,
@@ -3318,10 +3318,10 @@
    "format": "mcq",
    "prompt": "La formule du glucose est.......",
    "options": [
-    "CH4",
+    "H2O",
     "C6H12O6",
-    "CO2",
-    "H2O"
+    "CH4",
+    "CO2"
    ],
    "answer": "C6H12O6",
    "generated": true,
@@ -3346,10 +3346,10 @@
    "format": "mcq",
    "prompt": "Quel symbole indique un gaz dans une équation?",
    "options": [
+    "(aq)",
     "(s)",
     "(l)",
-    "(g)",
-    "(aq)"
+    "(g)"
    ],
    "answer": "(g)",
    "generated": true,
@@ -3363,10 +3363,10 @@
    "format": "mcq",
    "prompt": "Quel symbole indique un solide dans une équation?",
    "options": [
-    "(s)",
     "(l)",
-    "(g)",
-    "(aq)"
+    "(s)",
+    "(aq)",
+    "(g)"
    ],
    "answer": "(s)",
    "generated": true,
@@ -3380,10 +3380,10 @@
    "format": "mcq",
    "prompt": "La leçon cinq a défini la réaction chimique. Quelle leçon montre comment l'écrire sous forme d'équation équilibrée?",
    "options": [
+    "La leçon huit : la respiration cellulaire",
     "La leçon cinq : les réactions chimiques",
     "La leçon six : l'équation chimique",
-    "La leçon sept : la chimie nutritionnelle",
-    "La leçon huit : la respiration cellulaire"
+    "La leçon sept : la chimie nutritionnelle"
    ],
    "answer": "La leçon six : l'équation chimique",
    "generated": true,
@@ -3408,10 +3408,10 @@
    "format": "mcq",
    "prompt": "La leçon cinq a dit que la masse est conservée. Comment la leçon six le montre-t-elle?",
    "options": [
+    "Par une carte",
     "Par un dessin",
     "Par une équation équilibrée",
-    "Par un thermomètre",
-    "Par une carte"
+    "Par un thermomètre"
    ],
    "answer": "Par une équation équilibrée",
    "generated": true,
@@ -3425,10 +3425,10 @@
    "format": "mcq",
    "prompt": "La chimie nutritionnelle étudie.......",
    "options": [
+    "l'électricité",
     "les étoiles",
     "les types de nutriments dans les aliments",
-    "les roches",
-    "l'électricité"
+    "les roches"
    ],
    "answer": "les types de nutriments dans les aliments",
    "generated": true,
@@ -3442,10 +3442,10 @@
    "format": "mcq",
    "prompt": "Quels sont les nutriments étudiés en chimie nutritionnelle?",
    "options": [
-    "Les métaux et les sels",
-    "Les glucides, les lipides et les protéines",
     "Les gaz seulement",
-    "L'eau seulement"
+    "Les métaux et les sels",
+    "L'eau seulement",
+    "Les glucides, les lipides et les protéines"
    ],
    "answer": "Les glucides, les lipides et les protéines",
    "generated": true,
@@ -3470,10 +3470,10 @@
    "format": "mcq",
    "prompt": "Quel aliment est une source de glucides?",
    "options": [
-    "La viande",
     "Le pain",
-    "Le beurre",
-    "Les œufs"
+    "La viande",
+    "Les œufs",
+    "Le beurre"
    ],
    "answer": "Le pain",
    "generated": true,
@@ -3499,9 +3499,9 @@
    "prompt": "Les glucides sont une source de...... pour le corps.",
    "options": [
     "protéines",
-    "énergie",
     "vitamines",
-    "minéraux"
+    "minéraux",
+    "énergie"
    ],
    "answer": "énergie",
    "generated": true,
@@ -3526,10 +3526,10 @@
    "format": "mcq",
    "prompt": "Les parois des cellules végétales sont faites de.......",
    "options": [
-    "protéines",
+    "sucre",
     "cellulose",
-    "lipides",
-    "sucre"
+    "protéines",
+    "lipides"
    ],
    "answer": "cellulose",
    "generated": true,
@@ -3554,10 +3554,10 @@
    "format": "mcq",
    "prompt": "Que recommande la sensibilisation nutritionnelle?",
    "options": [
-    "Manger plus de sucre blanc",
-    "Réduire le sucre blanc et la farine blanche et utiliser les céréales complètes",
     "Éviter tous les légumes",
-    "Manger seulement de la viande"
+    "Réduire le sucre blanc et la farine blanche et utiliser les céréales complètes",
+    "Manger seulement de la viande",
+    "Manger plus de sucre blanc"
    ],
    "answer": "Réduire le sucre blanc et la farine blanche et utiliser les céréales complètes",
    "generated": true,
@@ -3582,10 +3582,10 @@
    "format": "mcq",
    "prompt": "L'usage excessif de compléments d'acides aminés peut nuire.......",
    "options": [
-    "aux cheveux",
-    "aux reins et au foie",
     "aux dents",
-    "aux yeux"
+    "aux yeux",
+    "aux cheveux",
+    "aux reins et au foie"
    ],
    "answer": "aux reins et au foie",
    "generated": true,
@@ -3610,10 +3610,10 @@
    "format": "mcq",
    "prompt": "Quelle solution sert à mettre en évidence les protéines?",
    "options": [
-    "L'eau de chaux",
-    "La solution de Biuret",
+    "L'eau salée",
     "L'iode",
-    "L'eau salée"
+    "L'eau de chaux",
+    "La solution de Biuret"
    ],
    "answer": "La solution de Biuret",
    "generated": true,
@@ -3638,10 +3638,10 @@
    "format": "mcq",
    "prompt": "Que se passe-t-il quand on ajoute la solution de Biuret aux blancs d'œufs?",
    "options": [
-    "Rien ne se passe",
-    "La couleur change",
     "Le mélange gèle",
-    "Le mélange s'évapore"
+    "Rien ne se passe",
+    "Le mélange s'évapore",
+    "La couleur change"
    ],
    "answer": "La couleur change",
    "generated": true,
@@ -3656,9 +3656,9 @@
    "prompt": "Quel aliment est riche en protéines?",
    "options": [
     "Le riz",
+    "L'huile",
     "Les blancs d'œufs",
-    "Le sucre",
-    "L'huile"
+    "Le sucre"
    ],
    "answer": "Les blancs d'œufs",
    "generated": true,
@@ -3683,10 +3683,10 @@
    "format": "mcq",
    "prompt": "Quel groupe de nutriments donne de l'énergie au corps?",
    "options": [
-    "L'eau",
-    "Les glucides",
     "Les minéraux",
-    "Les sels"
+    "Les sels",
+    "Les glucides",
+    "L'eau"
    ],
    "answer": "Les glucides",
    "generated": true,
@@ -3712,9 +3712,9 @@
    "prompt": "Quel est le bon choix selon la leçon?",
    "options": [
     "Plus de sucre blanc",
+    "Aucun légume",
     "Les céréales complètes",
-    "Plus de compléments",
-    "Aucun légume"
+    "Plus de compléments"
    ],
    "answer": "Les céréales complètes",
    "generated": true,
@@ -3740,9 +3740,9 @@
    "prompt": "Pourquoi la chimie nutritionnelle est-elle importante?",
    "options": [
     "Parce qu'elle explique la météo",
-    "Parce qu'elle nous aide à comprendre ce que contiennent nos aliments",
+    "Parce qu'elle mesure la température",
     "Parce qu'elle étudie les roches",
-    "Parce qu'elle mesure la température"
+    "Parce qu'elle nous aide à comprendre ce que contiennent nos aliments"
    ],
    "answer": "Parce qu'elle nous aide à comprendre ce que contiennent nos aliments",
    "generated": true,
@@ -3756,10 +3756,10 @@
    "format": "mcq",
    "prompt": "Quelle est la relation entre les glucides et les lipides?",
    "options": [
-    "Ils sont identiques",
     "L'excès de glucides peut être transformé en lipides",
+    "Il n'y a aucune relation",
     "Les lipides se transforment en eau",
-    "Il n'y a aucune relation"
+    "Ils sont identiques"
    ],
    "answer": "L'excès de glucides peut être transformé en lipides",
    "generated": true,
@@ -3784,10 +3784,10 @@
    "format": "mcq",
    "prompt": "La leçon sept dit que les glucides sont une source d'énergie. Quelle leçon explique comment cette énergie est libérée dans les cellules?",
    "options": [
-    "La leçon cinq : les réactions chimiques",
     "La leçon huit : la respiration cellulaire",
+    "La leçon dix : les minéraux",
     "La leçon neuf : la surface de la Terre",
-    "La leçon dix : les minéraux"
+    "La leçon cinq : les réactions chimiques"
    ],
    "answer": "La leçon huit : la respiration cellulaire",
    "generated": true,
@@ -3812,10 +3812,10 @@
    "format": "mcq",
    "prompt": "L'expérience de Van Helmont a montré l'importance du facteur (X) dans la croissance de la plante. Quel est le facteur (X)?",
    "options": [
-    "Le sol",
     "L'eau",
     "Le dioxyde de carbone",
-    "La lumière du soleil"
+    "La lumière du soleil",
+    "Le sol"
    ],
    "answer": "L'eau",
    "generated": true,
@@ -3829,10 +3829,10 @@
    "format": "mcq",
    "prompt": "Lequel de ce qui suit indique les facteurs qui influent sur le taux de la photosynthèse?",
    "options": [
+    "Intensité de la lumière, température et concentration de CO2, mais pas la concentration d'O2",
     "Intensité de la lumière, température, concentration de CO2 et concentration d'O2",
     "Intensité de la lumière, température seulement",
-    "Température et concentration de CO2 seulement",
-    "Intensité de la lumière, température et concentration de CO2, mais pas la concentration d'O2"
+    "Température et concentration de CO2 seulement"
    ],
    "answer": "Intensité de la lumière, température et concentration de CO2, mais pas la concentration d'O2",
    "generated": true,
@@ -3846,10 +3846,10 @@
    "format": "mcq",
    "prompt": "La photosynthèse est représentée par l'équation équilibrée suivante: X + 6CO2 → Y + 6O2. Lequel de ce qui suit représente (X) et (Y)?",
    "options": [
-    "(X) : eau, (Y) : glucose",
-    "(X) : glucose, (Y) : eau",
     "(X) : eau, (Y) : maltose",
-    "(X) : maltose, (Y) : eau"
+    "(X) : glucose, (Y) : eau",
+    "(X) : maltose, (Y) : eau",
+    "(X) : eau, (Y) : glucose"
    ],
    "answer": "(X) : eau, (Y) : glucose",
    "generated": true,
@@ -3863,10 +3863,10 @@
    "format": "mcq",
    "prompt": "Les enzymes sont...........................................",
    "options": [
-    "des protéines et des lipides uniquement",
+    "des lipides qui agissent comme des catalyseurs",
     "des protéines qui agissent comme des catalyseurs",
-    "des lipides uniquement",
-    "des lipides qui agissent comme des catalyseurs"
+    "des protéines et des lipides uniquement",
+    "des lipides uniquement"
    ],
    "answer": "des protéines qui agissent comme des catalyseurs",
    "generated": true,
@@ -3880,10 +3880,10 @@
    "format": "mcq",
    "prompt": "(X) est composé des unités structurales (Y) qui, sur leurs membranes, se déroulent les réactions (Z). Lequel de ce qui suit est correct?",
    "options": [
-    "(X) les grana, (Y) les thylakoïdes, (Z) lumineuse",
+    "(X) le stroma, (Y) le stroma, (Z) obscure",
     "(X) les grana, (Y) les thylakoïdes, (Z) obscure",
     "(X) le stroma, (Y) le stroma, (Z) lumineuse",
-    "(X) le stroma, (Y) le stroma, (Z) obscure"
+    "(X) les grana, (Y) les thylakoïdes, (Z) lumineuse"
    ],
    "answer": "(X) les grana, (Y) les thylakoïdes, (Z) lumineuse",
    "generated": true,
@@ -3908,10 +3908,10 @@
    "format": "mcq",
    "prompt": "Quel matériel a servi à extraire la chlorophylle?",
    "options": [
-    "L'eau",
-    "L'alcool éthylique",
     "L'huile",
-    "Le vinaigre"
+    "Le vinaigre",
+    "L'eau",
+    "L'alcool éthylique"
    ],
    "answer": "L'alcool éthylique",
    "generated": true,
@@ -3925,9 +3925,9 @@
    "format": "mcq",
    "prompt": "Quelle plante a été utilisée dans l'activité sur la chlorophylle?",
    "options": [
+    "Les pommes de terre",
     "Les racines de carotte",
     "Les feuilles d'épinard",
-    "Les pommes de terre",
     "Les oignons"
    ],
    "answer": "Les feuilles d'épinard",
@@ -3953,8 +3953,8 @@
    "format": "mcq",
    "prompt": "Les réactions indépendantes de la lumière.......",
    "options": [
-    "ont besoin de lumière directement",
     "ne dépendent pas de la présence de la lumière",
+    "ont besoin de lumière directement",
     "se font seulement la nuit",
     "se font dans les racines"
    ],
@@ -3982,9 +3982,9 @@
    "prompt": "Où se trouvent les réactions dépendantes de la lumière?",
    "options": [
     "Dans le stroma",
+    "Dans les mitochondries",
     "Sur les membranes des thylakoïdes",
-    "Dans le noyau",
-    "Dans les mitochondries"
+    "Dans le noyau"
    ],
    "answer": "Sur les membranes des thylakoïdes",
    "generated": true,
@@ -4037,10 +4037,10 @@
    "format": "mcq",
    "prompt": "Quelle preuve montre que la chlorophylle est nécessaire à la formation de l'amidon?",
    "options": [
-    "L'iode devient bleu partout",
+    "La feuille devient rouge",
     "L'iode devient bleu foncé seulement dans les zones vertes d'une feuille panachée",
-    "L'iode ne change jamais de couleur",
-    "La feuille devient rouge"
+    "L'iode devient bleu partout",
+    "L'iode ne change jamais de couleur"
    ],
    "answer": "L'iode devient bleu foncé seulement dans les zones vertes d'une feuille panachée",
    "generated": true,
@@ -4054,10 +4054,10 @@
    "format": "mcq",
    "prompt": "Quelle preuve montre que la lumière est nécessaire à la formation de l'amidon?",
    "options": [
-    "La feuille pousse plus vite",
     "L'iode ne change pas de couleur dans la zone couverte par le ruban",
-    "La feuille jaunit",
-    "La feuille tombe"
+    "La feuille tombe",
+    "La feuille pousse plus vite",
+    "La feuille jaunit"
    ],
    "answer": "L'iode ne change pas de couleur dans la zone couverte par le ruban",
    "generated": true,
@@ -4082,10 +4082,10 @@
    "format": "mcq",
    "prompt": "Quelle feuille a servi à montrer que la chlorophylle est nécessaire?",
    "options": [
-    "Une feuille sèche",
     "Une feuille panachée",
-    "Une feuille en plastique",
-    "Une feuille bouillie"
+    "Une feuille sèche",
+    "Une feuille bouillie",
+    "Une feuille en plastique"
    ],
    "answer": "Une feuille panachée",
    "generated": true,
@@ -4111,9 +4111,9 @@
    "prompt": "L'expérience de Van Helmont a démontré l'importance de quel facteur?",
    "options": [
     "Le sol",
-    "L'eau",
     "La lumière",
-    "L'air"
+    "L'air",
+    "L'eau"
    ],
    "answer": "L'eau",
    "generated": true,
@@ -4138,9 +4138,9 @@
    "format": "mcq",
    "prompt": "Quel gaz est libéré pendant la photosynthèse?",
    "options": [
-    "Le dioxyde de carbone",
     "L'oxygène",
     "L'azote",
+    "Le dioxyde de carbone",
     "L'hydrogène"
    ],
    "answer": "L'oxygène",
@@ -4166,10 +4166,10 @@
    "format": "mcq",
    "prompt": "La photosynthèse se déroule dans.......",
    "options": [
+    "la vacuole",
     "la mitochondrie",
     "le chloroplaste",
-    "le noyau",
-    "la vacuole"
+    "le noyau"
    ],
    "answer": "le chloroplaste",
    "generated": true,
@@ -4195,9 +4195,9 @@
    "prompt": "Les réactions dépendantes de la lumière ont besoin de.......",
    "options": [
     "obscurité seulement",
-    "lumière",
+    "dioxyde de carbone seulement",
     "eau seulement",
-    "dioxyde de carbone seulement"
+    "lumière"
    ],
    "answer": "lumière",
    "generated": true,
@@ -4222,10 +4222,10 @@
    "format": "mcq",
    "prompt": "Quelle affirmation sur le stroma est vraie?",
    "options": [
-    "Il contient seulement de la chlorophylle",
     "C'est là que se font les réactions indépendantes de la lumière",
     "Il est à l'extérieur du chloroplaste",
-    "Il ne contient pas d'enzymes"
+    "Il ne contient pas d'enzymes",
+    "Il contient seulement de la chlorophylle"
    ],
    "answer": "C'est là que se font les réactions indépendantes de la lumière",
    "generated": true,
@@ -4250,10 +4250,10 @@
    "format": "mcq",
    "prompt": "Pourquoi la partie couverte de la feuille ne devient-elle pas bleue avec l'iode?",
    "options": [
-    "Parce qu'elle était mouillée",
-    "Parce que la lumière ne l'a pas atteinte, donc pas d'amidon",
     "Parce qu'elle était vieille",
-    "Parce qu'elle n'avait pas d'eau"
+    "Parce qu'elle n'avait pas d'eau",
+    "Parce que la lumière ne l'a pas atteinte, donc pas d'amidon",
+    "Parce qu'elle était mouillée"
    ],
    "answer": "Parce que la lumière ne l'a pas atteinte, donc pas d'amidon",
    "generated": true,
@@ -4278,10 +4278,10 @@
    "format": "mcq",
    "prompt": "Quel facteur influe sur le taux de photosynthèse?",
    "options": [
-    "La couleur du sol",
+    "La forme de la feuille",
     "L'intensité lumineuse",
     "La taille du pot",
-    "La forme de la feuille"
+    "La couleur du sol"
    ],
    "answer": "L'intensité lumineuse",
    "generated": true,
@@ -4307,9 +4307,9 @@
    "prompt": "La leçon huit explique la respiration cellulaire. Quel gaz produit par la photosynthèse de la leçon sept utilise-t-elle?",
    "options": [
     "Le dioxyde de carbone",
-    "L'oxygène",
     "L'azote",
-    "L'hydrogène"
+    "L'hydrogène",
+    "L'oxygène"
    ],
    "answer": "L'oxygène",
    "generated": true,
@@ -4323,10 +4323,10 @@
    "format": "mcq",
    "prompt": "La leçon sept enseigne la photosynthèse et la leçon huit la respiration. Laquelle se produit seulement le jour?",
    "options": [
-    "La respiration",
     "La photosynthèse",
-    "Les deux",
-    "Aucune"
+    "Aucune",
+    "La respiration",
+    "Les deux"
    ],
    "answer": "La photosynthèse",
    "generated": true,
@@ -4353,8 +4353,8 @@
    "options": [
     "le noyau",
     "les mitochondries",
-    "la paroi cellulaire",
-    "la vacuole"
+    "la vacuole",
+    "la paroi cellulaire"
    ],
    "answer": "les mitochondries",
    "generated": true,
@@ -4379,9 +4379,9 @@
    "format": "mcq",
    "prompt": "La matrice contient.......",
    "options": [
-    "seulement de l'eau",
     "des enzymes qui catalysent les réactions",
     "seulement de l'ADN",
+    "seulement de l'eau",
     "seulement du sucre"
    ],
    "answer": "des enzymes qui catalysent les réactions",
@@ -4407,10 +4407,10 @@
    "format": "mcq",
    "prompt": "Les replis de la membrane interne de la mitochondrie augmentent.......",
    "options": [
-    "son volume",
-    "sa surface",
     "sa masse",
-    "sa couleur"
+    "sa couleur",
+    "sa surface",
+    "son volume"
    ],
    "answer": "sa surface",
    "generated": true,
@@ -4424,8 +4424,8 @@
    "format": "mcq",
    "prompt": "Pourquoi les replis augmentent-ils la production d'énergie?",
    "options": [
-    "Parce qu'ils stockent l'eau",
     "Parce qu'ils augmentent la surface des réactions",
+    "Parce qu'ils stockent l'eau",
     "Parce qu'ils bloquent l'oxygène",
     "Parce qu'ils refroidissent la cellule"
    ],
@@ -4452,10 +4452,10 @@
    "format": "mcq",
    "prompt": "Pendant la respiration, les plantes.......",
    "options": [
-    "absorbent du dioxyde de carbone et libèrent de l'oxygène",
+    "ne libèrent rien",
     "absorbent l'oxygène et libèrent du dioxyde de carbone",
     "absorbent de l'azote",
-    "ne libèrent rien"
+    "absorbent du dioxyde de carbone et libèrent de l'oxygène"
    ],
    "answer": "absorbent l'oxygène et libèrent du dioxyde de carbone",
    "generated": true,
@@ -4469,10 +4469,10 @@
    "format": "mcq",
    "prompt": "La photosynthèse chez les plantes se produit.......",
    "options": [
+    "seulement en hiver",
     "jour et nuit",
     "seulement pendant la journée",
-    "seulement la nuit",
-    "seulement en hiver"
+    "seulement la nuit"
    ],
    "answer": "seulement pendant la journée",
    "generated": true,
@@ -4487,8 +4487,8 @@
    "prompt": "La respiration chez les plantes se produit.......",
    "options": [
     "seulement le jour",
-    "jour et nuit",
     "seulement la nuit",
+    "jour et nuit",
     "seulement quand il pleut"
    ],
    "answer": "jour et nuit",
@@ -4525,10 +4525,10 @@
    "format": "mcq",
    "prompt": "Le métabolisme comprend.......",
    "options": [
-    "seulement l'anabolisme",
-    "l'anabolisme et le catabolisme",
     "seulement le catabolisme",
-    "la photosynthèse seulement"
+    "la photosynthèse seulement",
+    "seulement l'anabolisme",
+    "l'anabolisme et le catabolisme"
    ],
    "answer": "l'anabolisme et le catabolisme",
    "generated": true,
@@ -4564,10 +4564,10 @@
    "format": "mcq",
    "prompt": "L'anabolisme est le processus où.......",
    "options": [
+    "l'eau est décomposée",
     "l'énergie est libérée en dégradant les molécules",
     "l'énergie est consommée pour construire de grosses molécules",
-    "l'oxygène est produit",
-    "l'eau est décomposée"
+    "l'oxygène est produit"
    ],
    "answer": "l'énergie est consommée pour construire de grosses molécules",
    "generated": true,
@@ -4581,10 +4581,10 @@
    "format": "mcq",
    "prompt": "Le catabolisme est le processus où.......",
    "options": [
-    "les grosses molécules sont construites",
     "les grosses molécules sont dégradées et l'énergie est libérée",
-    "la lumière est absorbée",
-    "le glucose est stocké"
+    "le glucose est stocké",
+    "les grosses molécules sont construites",
+    "la lumière est absorbée"
    ],
    "answer": "les grosses molécules sont dégradées et l'énergie est libérée",
    "generated": true,
@@ -4598,9 +4598,9 @@
    "format": "mcq",
    "prompt": "La cicatrisation d'une blessure est un exemple de.......",
    "options": [
-    "catabolisme",
     "anabolisme",
     "respiration",
+    "catabolisme",
     "photosynthèse"
    ],
    "answer": "anabolisme",
@@ -4615,8 +4615,8 @@
    "format": "mcq",
    "prompt": "La conversion des acides aminés en protéines est.......",
    "options": [
-    "catabolisme",
     "anabolisme",
+    "catabolisme",
     "échange gazeux",
     "excrétion"
    ],
@@ -4633,9 +4633,9 @@
    "prompt": "La dégradation du glucose pour libérer de l'énergie est.......",
    "options": [
     "anabolisme",
-    "catabolisme",
     "photosynthèse",
-    "osmose"
+    "osmose",
+    "catabolisme"
    ],
    "answer": "catabolisme",
    "generated": true,
@@ -4660,10 +4660,10 @@
    "format": "mcq",
    "prompt": "Quel organite est le siège de la respiration cellulaire?",
    "options": [
-    "Le noyau",
     "La mitochondrie",
-    "Le ribosome",
-    "Le chloroplaste"
+    "Le chloroplaste",
+    "Le noyau",
+    "Le ribosome"
    ],
    "answer": "La mitochondrie",
    "generated": true,
@@ -4688,10 +4688,10 @@
    "format": "mcq",
    "prompt": "Quelle est la différence entre l'échange gazeux et la respiration cellulaire?",
    "options": [
-    "Ils sont identiques",
+    "La respiration cellulaire déplace les gaz",
     "L'échange gazeux déplace les gaz ; la respiration cellulaire produit de l'énergie",
-    "L'échange gazeux produit de l'énergie",
-    "La respiration cellulaire déplace les gaz"
+    "Ils sont identiques",
+    "L'échange gazeux produit de l'énergie"
    ],
    "answer": "L'échange gazeux déplace les gaz ; la respiration cellulaire produit de l'énergie",
    "generated": true,
@@ -4716,9 +4716,9 @@
    "format": "mcq",
    "prompt": "Quel processus libère de l'énergie dans la cellule?",
    "options": [
-    "La photosynthèse",
     "La respiration cellulaire",
     "L'échange gazeux",
+    "La photosynthèse",
     "L'anabolisme seulement"
    ],
    "answer": "La respiration cellulaire",
@@ -4733,10 +4733,10 @@
    "format": "mcq",
    "prompt": "Lequel de ces processus est anabolique?",
    "options": [
-    "Digérer la nourriture en glucose",
     "Construire des protéines à partir d'acides aminés",
+    "Dégrader les lipides",
     "Brûler du glucose pour l'énergie",
-    "Dégrader les lipides"
+    "Digérer la nourriture en glucose"
    ],
    "answer": "Construire des protéines à partir d'acides aminés",
    "generated": true,
@@ -4761,10 +4761,10 @@
    "format": "mcq",
    "prompt": "La leçon sept a décrit le glucose comme produit de la photosynthèse. Quel processus de la leçon huit dégrade ce glucose?",
    "options": [
-    "La photosynthèse",
-    "La respiration cellulaire",
     "L'échange gazeux",
-    "L'anabolisme"
+    "L'anabolisme",
+    "La respiration cellulaire",
+    "La photosynthèse"
    ],
    "answer": "La respiration cellulaire",
    "generated": true,
@@ -4789,9 +4789,9 @@
    "format": "mcq",
    "prompt": "Parmi les mouvements géologiques lents à l'intérieur de la Terre, on trouve:.................................................",
    "options": [
-    "les secousses de séismes",
-    "les éruptions des volcans",
     "la convergence des plaques tectoniques",
+    "les éruptions des volcans",
+    "les secousses de séismes",
     "l'altération des roches"
    ],
    "answer": "la convergence des plaques tectoniques",
@@ -4806,9 +4806,9 @@
    "format": "mcq",
    "prompt": "Toutes les affirmations suivantes concernant la mer Rouge sont correctes, sauf.................................................",
    "options": [
-    "elle a été formée par la convergence de deux plaques océaniques",
     "elle a été formée par la divergence de deux plaques continentales",
     "elle contient une grande quantité d'algues rouges",
+    "elle a été formée par la convergence de deux plaques océaniques",
     "elle pourrait se transformer en océan à l'avenir"
    ],
    "answer": "elle a été formée par la convergence de deux plaques océaniques",
@@ -4824,9 +4824,9 @@
    "prompt": "Certaines roches de la côte ouest de l'Afrique et de la côte est de l'Amérique du Sud contiennent des restes similaires d'organismes très anciens, on en déduit que les deux régions étaient.................................................",
    "options": [
     "une partie d'un ancien océan",
-    "une seule masse dans les temps anciens",
     "situées près du pôle Nord",
-    "une région forestière dans les temps anciens"
+    "une région forestière dans les temps anciens",
+    "une seule masse dans les temps anciens"
    ],
    "answer": "une seule masse dans les temps anciens",
    "generated": true,
@@ -4851,9 +4851,9 @@
    "format": "mcq",
    "prompt": "Qui a proposé l'hypothèse de la dérive des continents?",
    "options": [
-    "Isaac Newton",
-    "Alfred Wegener",
     "Charles Darwin",
+    "Alfred Wegener",
+    "Isaac Newton",
     "Ahmed Zewail"
    ],
    "answer": "Alfred Wegener",
@@ -4880,9 +4880,9 @@
    "prompt": "L'hypothèse de la dérive des continents explique.......",
    "options": [
     "comment on mesure les séismes",
-    "comment la forme de la carte du monde a changé",
+    "comment on nomme les montagnes",
     "pourquoi la mer est salée",
-    "comment on nomme les montagnes"
+    "comment la forme de la carte du monde a changé"
    ],
    "answer": "comment la forme de la carte du monde a changé",
    "generated": true,
@@ -4896,10 +4896,10 @@
    "format": "mcq",
    "prompt": "La mer Rouge doit son nom.......",
    "options": [
-    "à ses poissons rouges",
-    "à l'abondance d'algues rouges et aux montagnes rouges de ses côtes",
+    "au sable rouge seulement",
     "à son eau chaude",
-    "au sable rouge seulement"
+    "à ses poissons rouges",
+    "à l'abondance d'algues rouges et aux montagnes rouges de ses côtes"
    ],
    "answer": "à l'abondance d'algues rouges et aux montagnes rouges de ses côtes",
    "generated": true,
@@ -4942,8 +4942,8 @@
    "prompt": "Le mouvement convergent se produit à cause de.......",
    "options": [
     "du vent",
-    "un courant de convection descendant",
     "de la pluie",
+    "un courant de convection descendant",
     "de la Lune"
    ],
    "answer": "un courant de convection descendant",
@@ -4971,8 +4971,8 @@
    "options": [
     "des mouvements lents de la mer",
     "des secousses rapides et successives de la croûte terrestre",
-    "des changements de météo",
-    "des éruptions volcaniques seulement"
+    "des éruptions volcaniques seulement",
+    "des changements de météo"
    ],
    "answer": "des secousses rapides et successives de la croûte terrestre",
    "generated": true,
@@ -4997,10 +4997,10 @@
    "format": "mcq",
    "prompt": "Qu'est-ce qui provoque l'énergie stockée dans les roches avant un séisme?",
    "options": [
-    "La pluie",
-    "Le mouvement des plaques tectoniques",
+    "La lumière du Soleil",
     "Le vent",
-    "La lumière du Soleil"
+    "Le mouvement des plaques tectoniques",
+    "La pluie"
    ],
    "answer": "Le mouvement des plaques tectoniques",
    "generated": true,
@@ -5015,9 +5015,9 @@
    "prompt": "Quand les roches se cassent, l'énergie est libérée.......",
    "options": [
     "au milieu de l'océan",
+    "dans les rivières",
     "aux limites des plaques",
-    "dans l'atmosphère",
-    "dans les rivières"
+    "dans l'atmosphère"
    ],
    "answer": "aux limites des plaques",
    "generated": true,
@@ -5042,10 +5042,10 @@
    "format": "mcq",
    "prompt": "Lequel de ces phénomènes est un effet des séismes violents?",
    "options": [
-    "Les arcs-en-ciel",
+    "Le brouillard",
     "Les tsunamis",
     "La neige",
-    "Le brouillard"
+    "Les arcs-en-ciel"
    ],
    "answer": "Les tsunamis",
    "generated": true,
@@ -5070,10 +5070,10 @@
    "format": "mcq",
    "prompt": "Lequel de ces phénomènes les séismes peuvent-ils provoquer sur terre?",
    "options": [
-    "La pluie",
     "Les glissements de terrain",
     "Le vent",
-    "Les nuages"
+    "Les nuages",
+    "La pluie"
    ],
    "answer": "Les glissements de terrain",
    "generated": true,
@@ -5098,10 +5098,10 @@
    "format": "mcq",
    "prompt": "Pourquoi certains séismes ne sont-ils pas ressentis par les humains?",
    "options": [
+    "Parce qu'ils durent une seconde",
     "Parce qu'ils arrivent la nuit",
     "Parce qu'ils sont faibles",
-    "Parce qu'ils arrivent en mer",
-    "Parce qu'ils durent une seconde"
+    "Parce qu'ils arrivent en mer"
    ],
    "answer": "Parce qu'ils sont faibles",
    "generated": true,
@@ -5115,10 +5115,10 @@
    "format": "mcq",
    "prompt": "Lequel de ces dommages est une perte matérielle causée par un séisme?",
    "options": [
-    "La croissance des plantes",
-    "L'effondrement des bâtiments",
     "La hausse de la température",
-    "La formation des nuages"
+    "L'effondrement des bâtiments",
+    "La formation des nuages",
+    "La croissance des plantes"
    ],
    "answer": "L'effondrement des bâtiments",
    "generated": true,
@@ -5143,9 +5143,9 @@
    "format": "mcq",
    "prompt": "La mer Rouge se trouve entre.......",
    "options": [
+    "l'Asie et l'Amérique",
     "l'Europe et l'Afrique",
     "l'Afrique et l'Asie",
-    "l'Asie et l'Amérique",
     "l'Afrique et l'Amérique"
    ],
    "answer": "l'Afrique et l'Asie",
@@ -5160,9 +5160,9 @@
    "format": "mcq",
    "prompt": "Quel processus explique le changement de la carte du monde?",
    "options": [
+    "La respiration",
     "La photosynthèse",
     "La dérive des continents",
-    "La respiration",
     "La condensation"
    ],
    "answer": "La dérive des continents",
@@ -5189,8 +5189,8 @@
    "prompt": "Lequel de ces phénomènes n'est PAS un effet des séismes?",
    "options": [
     "Les tsunamis",
-    "Les glissements de terrain",
     "La formation de la pluie",
+    "Les glissements de terrain",
     "Les fissures dans la Terre"
    ],
    "answer": "La formation de la pluie",
@@ -5216,10 +5216,10 @@
    "format": "mcq",
    "prompt": "Que fait une plaque quand elle plonge?",
    "options": [
-    "Elle monte au-dessus d'une autre plaque",
     "Elle passe sous une autre plaque",
+    "Elle fond complètement",
     "Elle s'arrête",
-    "Elle fond complètement"
+    "Elle monte au-dessus d'une autre plaque"
    ],
    "answer": "Elle passe sous une autre plaque",
    "generated": true,
@@ -5244,9 +5244,9 @@
    "format": "mcq",
    "prompt": "La leçon neuf décrit l'altération et l'érosion. Quelle leçon explique comment ces processus forment le sol?",
    "options": [
+    "La leçon cinq : les réactions chimiques",
     "La leçon huit : la respiration cellulaire",
     "La leçon dix : la formation des minéraux et du sol",
-    "La leçon cinq : les réactions chimiques",
     "La leçon trois : le transfert de chaleur"
    ],
    "answer": "La leçon dix : la formation des minéraux et du sol",
@@ -5262,8 +5262,8 @@
    "prompt": "La leçon cinq a enseigné les changements chimiques. Lequel des processus de la leçon neuf est chimique?",
    "options": [
     "Les glissements de terrain",
-    "La rouille des roches",
     "Les fissures des séismes",
+    "La rouille des roches",
     "Les tsunamis"
    ],
    "answer": "La rouille des roches",
@@ -5289,10 +5289,10 @@
    "format": "mcq",
    "prompt": "Le groupe de minéraux le plus répandu dans la croûte terrestre est les.................................................",
    "options": [
-    "carbonates",
-    "oxydes",
     "phosphates",
-    "silicates"
+    "carbonates",
+    "silicates",
+    "oxydes"
    ],
    "answer": "silicates",
    "generated": true,
@@ -5307,9 +5307,9 @@
    "prompt": "Le minéral de pyroxène contient une proportion relativement élevée des deux éléments.................................................",
    "options": [
     "le magnésium et le fer",
-    "le magnésium et le cuivre",
     "le cuivre et le fer",
-    "le potassium et le sodium"
+    "le potassium et le sodium",
+    "le magnésium et le cuivre"
    ],
    "answer": "le magnésium et le fer",
    "generated": true,
@@ -5323,10 +5323,10 @@
    "format": "mcq",
    "prompt": "Quelle est la propriété qui décrit un minéral comme opaque?",
    "options": [
-    "la couleur",
-    "l'éclat",
+    "la rayure",
     "la transparence",
-    "la rayure"
+    "la couleur",
+    "l'éclat"
    ],
    "answer": "la transparence",
    "generated": true,
@@ -5386,8 +5386,8 @@
    "options": [
     "aucune structure",
     "une structure cristalline et une composition chimique précise",
-    "seulement de l'eau",
-    "aucune composition fixe"
+    "aucune composition fixe",
+    "seulement de l'eau"
    ],
    "answer": "une structure cristalline et une composition chimique précise",
    "generated": true,
@@ -5412,10 +5412,10 @@
    "format": "mcq",
    "prompt": "Qu'est-ce qui conduit à la formation du sol?",
    "options": [
-    "Les éruptions volcaniques seulement",
-    "L'altération et l'érosion des roches",
     "La pluie seulement",
-    "Le vent seulement"
+    "Les éruptions volcaniques seulement",
+    "Le vent seulement",
+    "L'altération et l'érosion des roches"
    ],
    "answer": "L'altération et l'érosion des roches",
    "generated": true,
@@ -5430,9 +5430,9 @@
    "prompt": "Le soufre est un exemple de minéral qui existe sous forme.......",
    "options": [
     "de composé",
+    "de solution",
     "d'élément",
-    "de mélange",
-    "de solution"
+    "de mélange"
    ],
    "answer": "d'élément",
    "generated": true,
@@ -5446,10 +5446,10 @@
    "format": "mcq",
    "prompt": "L'hématite est un exemple de minéral qui existe sous forme.......",
    "options": [
-    "d'élément",
-    "de composé",
     "de gaz",
-    "de liquide"
+    "de composé",
+    "de liquide",
+    "d'élément"
    ],
    "answer": "de composé",
    "generated": true,
@@ -5474,8 +5474,8 @@
    "format": "mcq",
    "prompt": "Où l'hématite est-elle répandue en Égypte?",
    "options": [
-    "Dans le désert Occidental",
     "Dans le désert Oriental",
+    "Dans le désert Occidental",
     "Dans le Sinaï seulement",
     "Dans le delta du Nil"
    ],
@@ -5491,10 +5491,10 @@
    "format": "mcq",
    "prompt": "Les minéraux peuvent se former par.......",
    "options": [
-    "la pluie seulement",
-    "la cristallisation de solutions des sources hydrothermales",
     "le vent seulement",
-    "la fonte de la glace"
+    "la fonte de la glace",
+    "la cristallisation de solutions des sources hydrothermales",
+    "la pluie seulement"
    ],
    "answer": "la cristallisation de solutions des sources hydrothermales",
    "generated": true,
@@ -5519,9 +5519,9 @@
    "format": "mcq",
    "prompt": "Le solvant le plus courant et le plus important est.......",
    "options": [
-    "l'huile",
-    "l'eau",
     "l'alcool",
+    "l'eau",
+    "l'huile",
     "l'air"
    ],
    "answer": "l'eau",
@@ -5547,10 +5547,10 @@
    "format": "mcq",
    "prompt": "Quel sel a été utilisé dans l'activité de cristallisation?",
    "options": [
-    "Le chlorure de sodium",
-    "L'acétate de sodium",
     "Le nitrate de potassium",
-    "Le carbonate de calcium"
+    "Le chlorure de sodium",
+    "Le carbonate de calcium",
+    "L'acétate de sodium"
    ],
    "answer": "L'acétate de sodium",
    "generated": true,
@@ -5575,9 +5575,9 @@
    "format": "mcq",
    "prompt": "Lequel de ces éléments est un minéral?",
    "options": [
+    "L'air",
     "L'eau",
     "Le soufre",
-    "L'air",
     "Le bois"
    ],
    "answer": "Le soufre",
@@ -5603,10 +5603,10 @@
    "format": "mcq",
    "prompt": "Quelle affirmation sur les minéraux est vraie?",
    "options": [
-    "Ils n'ont pas de composition fixe",
-    "Ils ont une composition chimique précise",
     "Ils sont toujours liquides",
-    "Ils sont fabriqués par l'homme"
+    "Ils n'ont pas de composition fixe",
+    "Ils sont fabriqués par l'homme",
+    "Ils ont une composition chimique précise"
    ],
    "answer": "Ils ont une composition chimique précise",
    "generated": true,
@@ -5631,10 +5631,10 @@
    "format": "mcq",
    "prompt": "La structure cristalline d'un minéral signifie.......",
    "options": [
-    "qu'il est toujours transparent",
     "que ses atomes sont disposés selon un ordre régulier",
-    "qu'il est toujours mou",
-    "qu'il n'a pas de forme"
+    "qu'il n'a pas de forme",
+    "qu'il est toujours transparent",
+    "qu'il est toujours mou"
    ],
    "answer": "que ses atomes sont disposés selon un ordre régulier",
    "generated": true,
@@ -5649,9 +5649,9 @@
    "prompt": "Pourquoi l'eau est-elle importante dans la formation des minéraux?",
    "options": [
     "Parce que c'est un minéral",
-    "Parce que c'est le solvant le plus courant",
+    "Parce que c'est un gaz",
     "Parce que c'est une roche",
-    "Parce que c'est un gaz"
+    "Parce que c'est le solvant le plus courant"
    ],
    "answer": "Parce que c'est le solvant le plus courant",
    "generated": true,
@@ -5665,10 +5665,10 @@
    "format": "mcq",
    "prompt": "La production de pétrole au fil du temps montre.......",
    "options": [
-    "un niveau constant",
     "une augmentation suivie d'une baisse à mesure que le pétrole s'épuise",
+    "une baisse dès le début",
     "aucun changement",
-    "une baisse dès le début"
+    "un niveau constant"
    ],
    "answer": "une augmentation suivie d'une baisse à mesure que le pétrole s'épuise",
    "generated": true,
@@ -5704,10 +5704,10 @@
    "format": "mcq",
    "prompt": "Lequel de ces minéraux est un composé?",
    "options": [
-    "Le soufre",
+    "Le cuivre",
     "L'hématite",
-    "L'or",
-    "Le cuivre"
+    "Le soufre",
+    "L'or"
    ],
    "answer": "L'hématite",
    "generated": true,
@@ -5733,8 +5733,8 @@
    "prompt": "Quel processus forme le sol à partir des roches?",
    "options": [
     "La cristallisation",
-    "L'altération et l'érosion",
     "La fusion",
+    "L'altération et l'érosion",
     "La condensation"
    ],
    "answer": "L'altération et l'érosion",
@@ -5761,9 +5761,9 @@
    "prompt": "Lequel de ces éléments n'est PAS une propriété des minéraux?",
    "options": [
     "Être naturel",
-    "Être inorganique",
     "Avoir une structure cristalline",
-    "Être fabriqué par l'homme"
+    "Être fabriqué par l'homme",
+    "Être inorganique"
    ],
    "answer": "Être fabriqué par l'homme",
    "generated": true,
@@ -5777,10 +5777,10 @@
    "format": "mcq",
    "prompt": "La leçon dix dit que les roches sont faites de minéraux. Quelle leçon explique comment les roches se dégradent en surface?",
    "options": [
-    "La leçon neuf : la modification de la surface de la Terre",
+    "La leçon un : les états de la matière",
     "La leçon huit : la respiration cellulaire",
     "La leçon cinq : les réactions chimiques",
-    "La leçon un : les états de la matière"
+    "La leçon neuf : la modification de la surface de la Terre"
    ],
    "answer": "La leçon neuf : la modification de la surface de la Terre",
    "generated": true,
@@ -5807,8 +5807,8 @@
    "options": [
     "La leçon huit : la respiration",
     "La leçon sept : la photosynthèse",
-    "La leçon neuf : la surface de la Terre",
-    "La leçon quatre : le transfert de chaleur"
+    "La leçon quatre : le transfert de chaleur",
+    "La leçon neuf : la surface de la Terre"
    ],
    "answer": "La leçon sept : la photosynthèse",
    "generated": true,

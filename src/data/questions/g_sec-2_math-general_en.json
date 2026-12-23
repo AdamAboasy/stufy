@@ -8,8 +8,8 @@
    "format": "mcq",
    "prompt": "The domain of the function f(x) = 1 / (x - 3) is:",
    "options": [
-    "R - {3}",
     "R - {-4}",
+    "R - {3}",
     "R"
    ],
    "answer": "R - {3}",
@@ -23,8 +23,8 @@
    "format": "mcq",
    "prompt": "The range of the function f(x) = x2 is:",
    "options": [
-    "[0, ∞)",
     "(1, ∞)",
+    "[0, ∞)",
     "R"
    ],
    "answer": "[0, ∞)",
@@ -39,8 +39,8 @@
    "prompt": "If f(x) = x2 + 1, then f(-2) =",
    "options": [
     "5",
-    "4",
-    "-2"
+    "-2",
+    "4"
    ],
    "answer": "5",
    "generated": true,
@@ -53,10 +53,10 @@
    "format": "mcq",
    "prompt": "Which of the following relations is NOT a function of x?",
    "options": [
-    "y = 3x + 1",
     "y = x2 - 4",
+    "y = sin x",
     "x = y2 - 2",
-    "y = sin x"
+    "y = 3x + 1"
    ],
    "answer": "x = y2 - 2",
    "generated": true,
@@ -69,9 +69,9 @@
    "format": "mcq",
    "prompt": "If f(x) = 3x + 1 and g(x) = x2 - 5, then (f ∘ g)(2) = ______.",
    "options": [
-    "-2",
     "1",
-    "-5"
+    "-5",
+    "-2"
    ],
    "answer": "-2",
    "generated": true,
@@ -94,9 +94,9 @@
    "format": "mcq",
    "prompt": "The domain of f(x) = (x + 3) / (x2 - 5x + 6) is:",
    "options": [
-    "R - {2, 3}",
+    "R - {2}",
     "R - {-3, -3}",
-    "R - {2}"
+    "R - {2, 3}"
    ],
    "answer": "R - {2, 3}",
    "generated": true,
@@ -134,9 +134,9 @@
    "format": "mcq",
    "prompt": "The domain of f(x) = √(x + 5) is:",
    "options": [
-    "x ≥ -5",
     "x ≥ 6",
-    "x ≤ -4"
+    "x ≤ -4",
+    "x ≥ -5"
    ],
    "answer": "x ≥ -5",
    "generated": true,
@@ -159,8 +159,8 @@
    "format": "mcq",
    "prompt": "The range of f(x) = x2 + 2 is:",
    "options": [
-    "[2, ∞)",
     "[0, ∞)",
+    "[2, ∞)",
     "R"
    ],
    "answer": "[2, ∞)",
@@ -199,9 +199,9 @@
    "format": "mcq",
    "prompt": "The domain of f(x) = 1/x is:",
    "options": [
-    "R - {0}",
     "R",
-    "(0, ∞)"
+    "(0, ∞)",
+    "R - {0}"
    ],
    "answer": "R - {0}",
    "generated": true,
@@ -224,9 +224,9 @@
    "format": "mcq",
    "prompt": "If f(x) = x2 - 1, then f(-3) =",
    "options": [
-    "8",
     "10",
-    "-9"
+    "-9",
+    "8"
    ],
    "answer": "8",
    "generated": true,
@@ -239,9 +239,9 @@
    "format": "mcq",
    "prompt": "The range of the function f(x) = x² is:",
    "options": [
+    "R",
     "[0, ∞)",
-    "(1, ∞)",
-    "R"
+    "(1, ∞)"
    ],
    "answer": "[0, ∞)",
    "generated": true,
@@ -255,8 +255,8 @@
    "prompt": "If f(x) = x² + 1, then f(-2) =",
    "options": [
     "5",
-    "4",
-    "-2"
+    "-2",
+    "4"
    ],
    "answer": "5",
    "generated": true,
@@ -289,9 +289,9 @@
    "format": "mcq",
    "prompt": "The domain of f(x) = (x + 3) / (x² - 5x + 6) is:",
    "options": [
-    "R - {2, 3}",
     "R - {-3, -3}",
-    "R - {2}"
+    "R - {2}",
+    "R - {2, 3}"
    ],
    "answer": "R - {2, 3}",
    "generated": true,
@@ -304,9 +304,9 @@
    "format": "mcq",
    "prompt": "The domain of f(x) = √(x² - 4) is:",
    "options": [
-    "R - (-2, 2)",
     "x ≤ -2 or x ≥ 2",
-    "x ≥ 2"
+    "x ≥ 2",
+    "R - (-2, 2)"
    ],
    "answer": "x ≤ -2 or x ≥ 2",
    "generated": true,
@@ -330,8 +330,8 @@
    "prompt": "The range of f(x) = x² + 2 is:",
    "options": [
     "[2, ∞)",
-    "[0, ∞)",
-    "R"
+    "R",
+    "[0, ∞)"
    ],
    "answer": "[2, ∞)",
    "generated": true,
@@ -364,9 +364,9 @@
    "format": "mcq",
    "prompt": "If f(x) = x² - 1, then f(-3) =",
    "options": [
-    "8",
     "10",
-    "-9"
+    "-9",
+    "8"
    ],
    "answer": "8",
    "generated": true,
@@ -379,9 +379,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = x2 is, on the interval (0, ∞):",
    "options": [
-    "increasing",
     "decreasing",
-    "constant"
+    "constant",
+    "increasing"
    ],
    "answer": "increasing",
    "generated": true,
@@ -394,8 +394,8 @@
    "format": "mcq",
    "prompt": "The function f(x) = -x2 is increasing on the interval:",
    "options": [
-    "(-∞, 0)",
     "(1, ∞)",
+    "(-∞, 0)",
     "R"
    ],
    "answer": "(-∞, 0)",
@@ -435,8 +435,8 @@
    "prompt": "The function f(x) = x2 - 4x is decreasing on the interval:",
    "options": [
     "(-∞, 2)",
-    "(3, ∞)",
-    "R"
+    "R",
+    "(3, ∞)"
    ],
    "answer": "(-∞, 2)",
    "generated": true,
@@ -459,8 +459,8 @@
    "format": "mcq",
    "prompt": "The function f(x) = x3 is increasing on the interval:",
    "options": [
-    "all real numbers",
     "x < 0",
+    "all real numbers",
     "0 < x < 3"
    ],
    "answer": "all real numbers",
@@ -475,8 +475,8 @@
    "prompt": "The function f(x) = |x - 2| is decreasing on:",
    "options": [
     "(-∞, 2)",
-    "(3, ∞)",
-    "R"
+    "R",
+    "(3, ∞)"
    ],
    "answer": "(-∞, 2)",
    "generated": true,
@@ -489,8 +489,8 @@
    "format": "mcq",
    "prompt": "The function f(x) = -x3 is decreasing on the interval:",
    "options": [
-    "all real numbers",
     "x < 0",
+    "all real numbers",
     "0 < x < 3"
    ],
    "answer": "all real numbers",
@@ -505,8 +505,8 @@
    "prompt": "The function f(x) = x2 - 6x is decreasing on:",
    "options": [
     "(-∞, 3)",
-    "(4, ∞)",
-    "R"
+    "R",
+    "(4, ∞)"
    ],
    "answer": "(-∞, 3)",
    "generated": true,
@@ -529,9 +529,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = -3x + 1 is:",
    "options": [
-    "decreasing on R",
     "increasing on R",
-    "constant"
+    "constant",
+    "decreasing on R"
    ],
    "answer": "decreasing on R",
    "generated": true,
@@ -544,9 +544,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = x2 + 2x is increasing on:",
    "options": [
-    "(-1, ∞)",
+    "R",
     "(-∞, -2)",
-    "R"
+    "(-1, ∞)"
    ],
    "answer": "(-1, ∞)",
    "generated": true,
@@ -570,8 +570,8 @@
    "prompt": "If f is decreasing on R, then f(3) is ______ f(5):",
    "options": [
     "greater than",
-    "less than",
-    "equal to"
+    "equal to",
+    "less than"
    ],
    "answer": "greater than",
    "generated": true,
@@ -584,9 +584,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = x3 + x on R is:",
    "options": [
-    "increasing",
+    "constant",
     "decreasing",
-    "constant"
+    "increasing"
    ],
    "answer": "increasing",
    "generated": true,
@@ -615,8 +615,8 @@
    "prompt": "The function f(x) = -x² is increasing on the interval:",
    "options": [
     "(-∞, 0)",
-    "(1, ∞)",
-    "R"
+    "R",
+    "(1, ∞)"
    ],
    "answer": "(-∞, 0)",
    "generated": true,
@@ -630,8 +630,8 @@
    "prompt": "The function f(x) = x² - 4x is decreasing on the interval:",
    "options": [
     "(-∞, 2)",
-    "(3, ∞)",
-    "R"
+    "R",
+    "(3, ∞)"
    ],
    "answer": "(-∞, 2)",
    "generated": true,
@@ -644,9 +644,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = x³ is increasing on the interval:",
    "options": [
+    "]0, 3[",
     "all real numbers",
-    "]-∞, 0[",
-    "]0, 3["
+    "]-∞, 0["
    ],
    "answer": "all real numbers",
    "generated": true,
@@ -674,9 +674,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = x² - 6x is decreasing on:",
    "options": [
+    "R",
     "(-∞, 3)",
-    "(4, ∞)",
-    "R"
+    "(4, ∞)"
    ],
    "answer": "(-∞, 3)",
    "generated": true,
@@ -689,9 +689,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = x² + 2x is increasing on:",
    "options": [
+    "R",
     "(-1, ∞)",
-    "(-∞, -2)",
-    "R"
+    "(-∞, -2)"
    ],
    "answer": "(-1, ∞)",
    "generated": true,
@@ -705,8 +705,8 @@
    "prompt": "The function f(x) = x³ + x on R is:",
    "options": [
     "increasing",
-    "decreasing",
-    "constant"
+    "constant",
+    "decreasing"
    ],
    "answer": "increasing",
    "generated": true,
@@ -719,9 +719,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = x2 is even because f(-x) =",
    "options": [
+    "1/f(x)",
     "f(x)",
-    "None of the above",
-    "1/f(x)"
+    "None of the above"
    ],
    "answer": "f(x)",
    "generated": true,
@@ -734,9 +734,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = x3 is:",
    "options": [
-    "odd",
     "even",
-    "neither even nor odd"
+    "neither even nor odd",
+    "odd"
    ],
    "answer": "odd",
    "generated": true,
@@ -774,9 +774,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = x2 + x is:",
    "options": [
-    "neither even nor odd",
+    "odd",
     "even",
-    "odd"
+    "neither even nor odd"
    ],
    "answer": "neither even nor odd",
    "generated": true,
@@ -799,9 +799,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = x4 + 2 is:",
    "options": [
-    "even",
     "odd",
-    "neither even nor odd"
+    "neither even nor odd",
+    "even"
    ],
    "answer": "even",
    "generated": true,
@@ -815,8 +815,8 @@
    "prompt": "If f is an odd function and f(2) = 5, then f(-2) = ______.",
    "options": [
     "-5",
-    "-4",
-    "-6"
+    "-6",
+    "-4"
    ],
    "answer": "-5",
    "generated": true,
@@ -839,9 +839,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = x2 + 3x4 is:",
    "options": [
-    "even",
     "odd",
-    "neither"
+    "neither",
+    "even"
    ],
    "answer": "even",
    "generated": true,
@@ -869,8 +869,8 @@
    "format": "mcq",
    "prompt": "If f is odd and f(2) = 6, then f(-2) = ______.",
    "options": [
-    "-6",
     "-7",
+    "-6",
     "-5"
    ],
    "answer": "-6",
@@ -914,8 +914,8 @@
    "format": "mcq",
    "prompt": "The graph of an odd function is symmetric about:",
    "options": [
-    "the origin",
     "the x-axis",
+    "the origin",
     "the y-axis"
    ],
    "answer": "the origin",
@@ -929,9 +929,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = x² is even because f(-x) =",
    "options": [
+    "1/f(x)",
     "f(x)",
-    "None of the above",
-    "1/f(x)"
+    "None of the above"
    ],
    "answer": "f(x)",
    "generated": true,
@@ -944,9 +944,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = x³ is:",
    "options": [
+    "neither even nor odd",
     "odd",
-    "even",
-    "neither even nor odd"
+    "even"
    ],
    "answer": "odd",
    "generated": true,
@@ -960,8 +960,8 @@
    "prompt": "The function f(x) = x² + x is:",
    "options": [
     "neither even nor odd",
-    "even",
-    "odd"
+    "odd",
+    "even"
    ],
    "answer": "neither even nor odd",
    "generated": true,
@@ -974,9 +974,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = x⁴ + 2 is:",
    "options": [
-    "even",
     "odd",
-    "neither even nor odd"
+    "neither even nor odd",
+    "even"
    ],
    "answer": "even",
    "generated": true,
@@ -999,9 +999,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = x² + 3x⁴ is:",
    "options": [
+    "neither",
     "even",
-    "odd",
-    "neither"
+    "odd"
    ],
    "answer": "even",
    "generated": true,
@@ -1014,8 +1014,8 @@
    "format": "mcq",
    "prompt": "The function f(x) = x³ + x is:",
    "options": [
-    "odd",
     "even",
+    "odd",
     "neither"
    ],
    "answer": "odd",
@@ -1044,9 +1044,9 @@
    "format": "mcq",
    "prompt": "The image of the graph of f(x) after shifting it 2 units to the left is:",
    "options": [
+    "f(x) + 1",
     "f(x + 2)",
-    "f(x - 3)",
-    "f(x) + 1"
+    "f(x - 3)"
    ],
    "answer": "f(x + 2)",
    "generated": true,
@@ -1074,9 +1074,9 @@
    "format": "mcq",
    "prompt": "The graph of -f(x) is the reflection of the graph of f(x) about:",
    "options": [
+    "the line x = 1",
     "the x-axis",
-    "the y-axis",
-    "the line x = 1"
+    "the y-axis"
    ],
    "answer": "the x-axis",
    "generated": true,
@@ -1109,9 +1109,9 @@
    "format": "mcq",
    "prompt": "Changing f(x) to f(x) - 2 is a shift:",
    "options": [
-    "2 units down",
+    "2 units right",
     "2 units up",
-    "2 units right"
+    "2 units down"
    ],
    "answer": "2 units down",
    "generated": true,
@@ -1139,9 +1139,9 @@
    "format": "mcq",
    "prompt": "The graph of f(x + 4) is a shift of the graph of f(x):",
    "options": [
-    "4 units left",
+    "4 units up",
     "4 units right",
-    "4 units up"
+    "4 units left"
    ],
    "answer": "4 units left",
    "generated": true,
@@ -1179,8 +1179,8 @@
    "format": "mcq",
    "prompt": "If the graph of f passes through (1, 2), then the graph of f(x - 2) passes through:",
    "options": [
-    "(3, 2)",
     "(-1, 2)",
+    "(3, 2)",
     "(1, 0)"
    ],
    "answer": "(3, 2)",
@@ -1204,9 +1204,9 @@
    "format": "mcq",
    "prompt": "The graph of 2f(x) is:",
    "options": [
-    "a vertical stretch by a factor 2",
+    "a reflection",
     "a shift up 2 units",
-    "a reflection"
+    "a vertical stretch by a factor 2"
    ],
    "answer": "a vertical stretch by a factor 2",
    "generated": true,
@@ -1234,8 +1234,8 @@
    "format": "mcq",
    "prompt": "The transformation from f(x) to f(-x) is:",
    "options": [
-    "a reflection about the y-axis",
     "a reflection about the x-axis",
+    "a reflection about the y-axis",
     "a shift"
    ],
    "answer": "a reflection about the y-axis",
@@ -1249,8 +1249,8 @@
    "format": "mcq",
    "prompt": "The solution set of |x - 2| = 3 is:",
    "options": [
-    "{5, -1}",
     "{6, 1}",
+    "{5, -1}",
     "{-4, 1}"
    ],
    "answer": "{5, -1}",
@@ -1294,8 +1294,8 @@
    "format": "mcq",
    "prompt": "The solution set of |x - 2| < 3 is ______.",
    "options": [
-    "-1 < x < 5",
     "-2 < x < 6",
+    "-1 < x < 5",
     "1 < x < 7"
    ],
    "answer": "-1 < x < 5",
@@ -1309,8 +1309,8 @@
    "format": "mcq",
    "prompt": "The solution set of |x| = 5 is:",
    "options": [
-    "{5, -5}",
     "{6}",
+    "{5, -5}",
     "{-4}"
    ],
    "answer": "{5, -5}",
@@ -1334,9 +1334,9 @@
    "format": "mcq",
    "prompt": "The solution set of |x + 1| > 2 is:",
    "options": [
+    "x > 1",
     "x > 1 or x < -3",
-    "-3 < x < 1",
-    "x > 1"
+    "-3 < x < 1"
    ],
    "answer": "x > 1 or x < -3",
    "generated": true,
@@ -1349,9 +1349,9 @@
    "format": "mcq",
    "prompt": "The solution set of |2x| = 6 is ______.",
    "options": [
+    "{5, -3}",
     "{3, -3}",
-    "{3, 4}",
-    "{5, -3}"
+    "{3, 4}"
    ],
    "answer": "{3, -3}",
    "generated": true,
@@ -1364,8 +1364,8 @@
    "format": "mcq",
    "prompt": "The solution set of |x| < 4 is:",
    "options": [
-    "-4 < x < 4",
     "x < 5",
+    "-4 < x < 4",
     "x > -3"
    ],
    "answer": "-4 < x < 4",
@@ -1379,9 +1379,9 @@
    "format": "mcq",
    "prompt": "The solution set of |x - 4| = 1 is:",
    "options": [
-    "{5, 3}",
+    "{-4, 3}",
     "{6, -3}",
-    "{-4, 3}"
+    "{5, 3}"
    ],
    "answer": "{5, 3}",
    "generated": true,
@@ -1395,8 +1395,8 @@
    "prompt": "The solution set of |3x| = 12 is ______.",
    "options": [
     "{4, -4}",
-    "{4, 5}",
-    "{6, -4}"
+    "{6, -4}",
+    "{4, 5}"
    ],
    "answer": "{4, -4}",
    "generated": true,
@@ -1409,9 +1409,9 @@
    "format": "mcq",
    "prompt": "The solution set of |x + 2| ≥ 3 is:",
    "options": [
-    "x ≥ 1 or x ≤ -5",
+    "x ≥ 1",
     "-5 ≤ x ≤ 1",
-    "x ≥ 1"
+    "x ≥ 1 or x ≤ -5"
    ],
    "answer": "x ≥ 1 or x ≤ -5",
    "generated": true,
@@ -1425,8 +1425,8 @@
    "prompt": "The solution set of |x - 1| > 4 is ______.",
    "options": [
     "x > 5 or x < -3",
-    "x > 4 or x < -2",
-    "x > 7 or x < 1"
+    "x > 7 or x < 1",
+    "x > 4 or x < -2"
    ],
    "answer": "x > 5 or x < -3",
    "generated": true,
@@ -1454,9 +1454,9 @@
    "format": "mcq",
    "prompt": "The solution set of |x| ≤ 7 is ______.",
    "options": [
-    "-7 ≤ x ≤ 7",
     "-6 ≤ x ≤ 8",
-    "-5 ≤ x ≤ 5"
+    "-5 ≤ x ≤ 5",
+    "-7 ≤ x ≤ 7"
    ],
    "answer": "-7 ≤ x ≤ 7",
    "generated": true,
@@ -1470,8 +1470,8 @@
    "prompt": "The solution set of |x + 3| < 1 is:",
    "options": [
     "-4 < x < -2",
-    "-2 < x < 4",
-    "x < -4"
+    "x < -4",
+    "-2 < x < 4"
    ],
    "answer": "-4 < x < -2",
    "generated": true,
@@ -1509,9 +1509,9 @@
    "format": "mcq",
    "prompt": "16^(1/2) =",
    "options": [
+    "2",
     "4",
-    "8",
-    "2"
+    "8"
    ],
    "answer": "4",
    "generated": true,
@@ -1549,8 +1549,8 @@
    "format": "mcq",
    "prompt": "x^(1/2) equals:",
    "options": [
-    "√x",
     "x2",
+    "√x",
     "1/x"
    ],
    "answer": "√x",
@@ -1575,8 +1575,8 @@
    "prompt": "(a^m)^(1/n) =",
    "options": [
     "a^(m/n)",
-    "a^m × a^n",
-    "a^n"
+    "a^n",
+    "a^m × a^n"
    ],
    "answer": "a^(m/n)",
    "generated": true,
@@ -1599,8 +1599,8 @@
    "format": "mcq",
    "prompt": "64^(1/3) =",
    "options": [
-    "4",
     "8",
+    "4",
     "16"
    ],
    "answer": "4",
@@ -1624,9 +1624,9 @@
    "format": "mcq",
    "prompt": "125^(2/3) =",
    "options": [
-    "25",
     "10",
-    "5"
+    "5",
+    "25"
    ],
    "answer": "25",
    "generated": true,
@@ -1649,8 +1649,8 @@
    "format": "mcq",
    "prompt": "x^(2/3) equals:",
    "options": [
-    "(cube root of x)2",
     "x3",
+    "(cube root of x)2",
     "x^(3/2)"
    ],
    "answer": "(cube root of x)2",
@@ -1674,9 +1674,9 @@
    "format": "mcq",
    "prompt": "8^(-1/3) =",
    "options": [
+    "1",
     "1/2",
-    "-3",
-    "1"
+    "-3"
    ],
    "answer": "1/2",
    "generated": true,
@@ -1699,8 +1699,8 @@
    "format": "mcq",
    "prompt": "The function f(x) = 2^x is:",
    "options": [
-    "an exponential function",
     "a logarithmic function",
+    "an exponential function",
     "a polynomial"
    ],
    "answer": "an exponential function",
@@ -1714,9 +1714,9 @@
    "format": "mcq",
    "prompt": "The range of f(x) = 2^x is:",
    "options": [
-    "(0, ∞)",
     "[1, ∞)",
-    "R"
+    "R",
+    "(0, ∞)"
    ],
    "answer": "(0, ∞)",
    "generated": true,
@@ -1754,9 +1754,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = (1/2)^x on R is:",
    "options": [
-    "decreasing",
+    "constant",
     "increasing",
-    "constant"
+    "decreasing"
    ],
    "answer": "decreasing",
    "generated": true,
@@ -1780,8 +1780,8 @@
    "prompt": "The graph of f(x) = 2^x cuts the y-axis at:",
    "options": [
     "(0, 1)",
-    "(1, 0)",
-    "(0, 0)"
+    "(0, 0)",
+    "(1, 0)"
    ],
    "answer": "(0, 1)",
    "generated": true,
@@ -1804,9 +1804,9 @@
    "format": "mcq",
    "prompt": "2^3 =",
    "options": [
-    "8",
     "6",
-    "9"
+    "9",
+    "8"
    ],
    "answer": "8",
    "generated": true,
@@ -1899,9 +1899,9 @@
    "format": "mcq",
    "prompt": "The exponential function a^x is increasing when:",
    "options": [
-    "a > 1",
+    "a = 0",
     "a < 2",
-    "a = 0"
+    "a > 1"
    ],
    "answer": "a > 1",
    "generated": true,
@@ -1914,9 +1914,9 @@
    "format": "mcq",
    "prompt": "The solution of 2^x = 8 is:",
    "options": [
+    "4",
     "3",
-    "2",
-    "4"
+    "2"
    ],
    "answer": "3",
    "generated": true,
@@ -1939,8 +1939,8 @@
    "format": "mcq",
    "prompt": "The solution of 4^x = 2 is:",
    "options": [
-    "1/2",
     "2",
+    "1/2",
     "1"
    ],
    "answer": "1/2",
@@ -1989,9 +1989,9 @@
    "format": "mcq",
    "prompt": "If 2^x = 2^3 then x =",
    "options": [
+    "6",
     "3",
-    "8",
-    "6"
+    "8"
    ],
    "answer": "3",
    "generated": true,
@@ -2014,9 +2014,9 @@
    "format": "mcq",
    "prompt": "The solution of 2^x = 32 is:",
    "options": [
+    "4",
     "5",
-    "6",
-    "4"
+    "6"
    ],
    "answer": "5",
    "generated": true,
@@ -2039,9 +2039,9 @@
    "format": "mcq",
    "prompt": "The solution of 4^x = 1/2 is:",
    "options": [
-    "-1/2",
     "2/2",
-    "-2"
+    "-2",
+    "-1/2"
    ],
    "answer": "-1/2",
    "generated": true,
@@ -2064,9 +2064,9 @@
    "format": "mcq",
    "prompt": "The solution of 5^x = 125 is:",
    "options": [
-    "3",
+    "4",
     "2",
-    "4"
+    "3"
    ],
    "answer": "3",
    "generated": true,
@@ -2089,9 +2089,9 @@
    "format": "mcq",
    "prompt": "The solution of 10^x = 1000 is:",
    "options": [
+    "4",
     "3",
-    "2",
-    "4"
+    "2"
    ],
    "answer": "3",
    "generated": true,
@@ -2114,8 +2114,8 @@
    "format": "mcq",
    "prompt": "log2 8 =",
    "options": [
-    "3",
     "2",
+    "3",
     "4"
    ],
    "answer": "3",
@@ -2139,8 +2139,8 @@
    "format": "mcq",
    "prompt": "log5 1 =",
    "options": [
-    "0",
     "1",
+    "0",
     "5"
    ],
    "answer": "0",
@@ -2165,8 +2165,8 @@
    "prompt": "The domain of f(x) = log x is:",
    "options": [
     "(0, ∞)",
-    "[1, ∞)",
-    "R"
+    "R",
+    "[1, ∞)"
    ],
    "answer": "(0, ∞)",
    "generated": true,
@@ -2179,9 +2179,9 @@
    "format": "mcq",
    "prompt": "The logarithmic function is the inverse of:",
    "options": [
-    "the exponential function",
+    "the sine function",
     "the quadratic function",
-    "the sine function"
+    "the exponential function"
    ],
    "answer": "the exponential function",
    "generated": true,
@@ -2204,9 +2204,9 @@
    "format": "mcq",
    "prompt": "log4 16 =",
    "options": [
-    "2",
+    "8",
     "4",
-    "8"
+    "2"
    ],
    "answer": "2",
    "generated": true,
@@ -2219,9 +2219,9 @@
    "format": "mcq",
    "prompt": "log2 16 =",
    "options": [
+    "2",
     "4",
-    "8",
-    "2"
+    "8"
    ],
    "answer": "4",
    "generated": true,
@@ -2295,8 +2295,8 @@
    "prompt": "log2 1 =",
    "options": [
     "0",
-    "1",
-    "2"
+    "2",
+    "1"
    ],
    "answer": "0",
    "generated": true,
@@ -2319,9 +2319,9 @@
    "format": "mcq",
    "prompt": "log₂ 8 =",
    "options": [
+    "4",
     "3",
-    "2",
-    "4"
+    "2"
    ],
    "answer": "3",
    "generated": true,
@@ -2344,9 +2344,9 @@
    "format": "mcq",
    "prompt": "log₅ 1 =",
    "options": [
+    "5",
     "0",
-    "1",
-    "5"
+    "1"
    ],
    "answer": "0",
    "generated": true,
@@ -2379,9 +2379,9 @@
    "format": "mcq",
    "prompt": "log₄ 16 =",
    "options": [
-    "2",
     "4",
-    "8"
+    "8",
+    "2"
    ],
    "answer": "2",
    "generated": true,
@@ -2394,9 +2394,9 @@
    "format": "mcq",
    "prompt": "log₂ 16 =",
    "options": [
+    "2",
     "4",
-    "8",
-    "2"
+    "8"
    ],
    "answer": "4",
    "generated": true,
@@ -2419,9 +2419,9 @@
    "format": "mcq",
    "prompt": "log₅ 25 =",
    "options": [
-    "2",
     "5",
-    "1"
+    "1",
+    "2"
    ],
    "answer": "2",
    "generated": true,
@@ -2455,8 +2455,8 @@
    "prompt": "log₂ 1 =",
    "options": [
     "0",
-    "1",
-    "2"
+    "2",
+    "1"
    ],
    "answer": "0",
    "generated": true,
@@ -2479,9 +2479,9 @@
    "format": "mcq",
    "prompt": "log (a × b) =",
    "options": [
+    "log a",
     "log a + log b",
-    "log(a + b)",
-    "log a"
+    "log(a + b)"
    ],
    "answer": "log a + log b",
    "generated": true,
@@ -2494,9 +2494,9 @@
    "format": "mcq",
    "prompt": "log a^n =",
    "options": [
-    "n log a",
     "log (n a)",
-    "(log a)^n"
+    "(log a)^n",
+    "n log a"
    ],
    "answer": "n log a",
    "generated": true,
@@ -2519,9 +2519,9 @@
    "format": "mcq",
    "prompt": "log3 9 - log3 3 =",
    "options": [
-    "1",
+    "6",
     "3",
-    "6"
+    "1"
    ],
    "answer": "1",
    "generated": true,
@@ -2545,8 +2545,8 @@
    "prompt": "log2 42 =",
    "options": [
     "4",
-    "2",
-    "8"
+    "8",
+    "2"
    ],
    "answer": "4",
    "generated": true,
@@ -2570,8 +2570,8 @@
    "prompt": "log2 (8 × 4) =",
    "options": [
     "5",
-    "7",
-    "12"
+    "12",
+    "7"
    ],
    "answer": "5",
    "generated": true,
@@ -2604,9 +2604,9 @@
    "format": "mcq",
    "prompt": "log₃ 9 - log₃ 3 =",
    "options": [
-    "1",
+    "6",
     "3",
-    "6"
+    "1"
    ],
    "answer": "1",
    "generated": true,
@@ -2629,9 +2629,9 @@
    "format": "mcq",
    "prompt": "log₂ 4² =",
    "options": [
-    "4",
+    "8",
     "2",
-    "8"
+    "4"
    ],
    "answer": "4",
    "generated": true,
@@ -2654,9 +2654,9 @@
    "format": "mcq",
    "prompt": "log₂ (8 × 4) =",
    "options": [
-    "5",
+    "12",
     "7",
-    "12"
+    "5"
    ],
    "answer": "5",
    "generated": true,
@@ -2679,8 +2679,8 @@
    "format": "mcq",
    "prompt": "lim(x→2) (3x + 1) =",
    "options": [
-    "7",
     "6",
+    "7",
     "5"
    ],
    "answer": "7",
@@ -2704,9 +2704,9 @@
    "format": "mcq",
    "prompt": "lim(x→0) 5 =",
    "options": [
-    "5",
+    "does not exist",
     "0",
-    "does not exist"
+    "5"
    ],
    "answer": "5",
    "generated": true,
@@ -2729,9 +2729,9 @@
    "format": "mcq",
    "prompt": "lim(x→2) (x2 - 4)/(x - 2) =",
    "options": [
-    "4",
+    "does not exist",
     "0",
-    "does not exist"
+    "4"
    ],
    "answer": "4",
    "generated": true,
@@ -2754,9 +2754,9 @@
    "format": "mcq",
    "prompt": "If f(x) = x + 2, then lim(x→2) f(x) =",
    "options": [
-    "4",
     "2",
-    "0"
+    "0",
+    "4"
    ],
    "answer": "4",
    "generated": true,
@@ -2789,9 +2789,9 @@
    "format": "mcq",
    "prompt": "lim(x→2) (x² - 4)/(x - 2) =",
    "options": [
+    "does not exist",
     "4",
-    "0",
-    "does not exist"
+    "0"
    ],
    "answer": "4",
    "generated": true,
@@ -2824,9 +2824,9 @@
    "format": "mcq",
    "prompt": "lim(x→3) (x2 - 9)/(x - 3) =",
    "options": [
+    "0",
     "6",
-    "3",
-    "0"
+    "3"
    ],
    "answer": "6",
    "generated": true,
@@ -2839,9 +2839,9 @@
    "format": "mcq",
    "prompt": "lim(x→2) (x2 - 5x + 6)/(x - 2) = ______.",
    "options": [
-    "-1",
     "-3",
-    "-4"
+    "-4",
+    "-1"
    ],
    "answer": "-1",
    "generated": true,
@@ -2854,8 +2854,8 @@
    "format": "mcq",
    "prompt": "lim(x→0) (√(x + 4) - 2)/x =",
    "options": [
-    "1/4",
     "4",
+    "1/4",
     "0"
    ],
    "answer": "1/4",
@@ -2880,8 +2880,8 @@
    "prompt": "lim(x→-2) (x2 - 4)/(x + 2) =",
    "options": [
     "-4",
-    "5",
-    "0"
+    "0",
+    "5"
    ],
    "answer": "-4",
    "generated": true,
@@ -2904,8 +2904,8 @@
    "format": "mcq",
    "prompt": "lim(x→2) (x2 - 2x)/(x - 2) =",
    "options": [
-    "2",
     "0",
+    "2",
     "1"
    ],
    "answer": "2",
@@ -2964,9 +2964,9 @@
    "format": "mcq",
    "prompt": "lim(x→-2) (x² - 4)/(x + 2) =",
    "options": [
-    "-4",
     "5",
-    "0"
+    "0",
+    "-4"
    ],
    "answer": "-4",
    "generated": true,
@@ -2989,9 +2989,9 @@
    "format": "mcq",
    "prompt": "lim(x→2) (x² - 2x)/(x - 2) =",
    "options": [
+    "1",
     "2",
-    "0",
-    "1"
+    "0"
    ],
    "answer": "2",
    "generated": true,
@@ -3014,9 +3014,9 @@
    "format": "mcq",
    "prompt": "lim(x→∞) 1/x =",
    "options": [
-    "0",
     "1",
-    "infinity"
+    "infinity",
+    "0"
    ],
    "answer": "0",
    "generated": true,
@@ -3039,9 +3039,9 @@
    "format": "mcq",
    "prompt": "lim(x→∞) (2x + 1)/x =",
    "options": [
+    "infinity",
     "2",
-    "1",
-    "infinity"
+    "1"
    ],
    "answer": "2",
    "generated": true,
@@ -3064,9 +3064,9 @@
    "format": "mcq",
    "prompt": "lim(x→∞) (x + 1)/x2 =",
    "options": [
-    "0",
     "1",
-    "infinity"
+    "infinity",
+    "0"
    ],
    "answer": "0",
    "generated": true,
@@ -3089,9 +3089,9 @@
    "format": "mcq",
    "prompt": "lim(x→∞) (4x2 - 1)/(2x2 + 3) =",
    "options": [
-    "2",
     "1/2",
-    "4"
+    "4",
+    "2"
    ],
    "answer": "2",
    "generated": true,
@@ -3124,9 +3124,9 @@
    "format": "mcq",
    "prompt": "lim(x→∞) (x + 1)/x² =",
    "options": [
+    "∞",
     "0",
-    "1",
-    "∞"
+    "1"
    ],
    "answer": "0",
    "generated": true,
@@ -3150,8 +3150,8 @@
    "prompt": "lim(x→∞) (4x² - 1)/(2x² + 3) =",
    "options": [
     "2",
-    "1/2",
-    "4"
+    "4",
+    "1/2"
    ],
    "answer": "2",
    "generated": true,
@@ -3174,8 +3174,8 @@
    "format": "mcq",
    "prompt": "In triangle ABC: a/sin A =",
    "options": [
-    "b/sin B",
     "b/cos B",
+    "b/sin B",
     "None of the above"
    ],
    "answer": "b/sin B",
@@ -3199,9 +3199,9 @@
    "format": "mcq",
    "prompt": "In a triangle, A = 30°, B = 60° and side a = 5, then side b =",
    "options": [
-    "5√3",
+    "10",
     "5",
-    "10"
+    "5√3"
    ],
    "answer": "5√3",
    "generated": true,
@@ -3225,8 +3225,8 @@
    "prompt": "The sine rule is used when we know:",
    "options": [
     "two angles and a side",
-    "three sides",
-    "two sides and the included angle"
+    "two sides and the included angle",
+    "three sides"
    ],
    "answer": "two angles and a side",
    "generated": true,
@@ -3249,8 +3249,8 @@
    "format": "mcq",
    "prompt": "In a triangle with angles 30°, 60°, 90° whose side opposite 90° is 10, the side opposite 30° is:",
    "options": [
-    "5",
     "10",
+    "5",
     "5√3"
    ],
    "answer": "5",
@@ -3299,9 +3299,9 @@
    "format": "mcq",
    "prompt": "In a triangle whose sides are 3, 4, 5, the angle opposite the side 5 is:",
    "options": [
-    "90°",
     "60°",
-    "45°"
+    "45°",
+    "90°"
    ],
    "answer": "90°",
    "generated": true,
@@ -3324,9 +3324,9 @@
    "format": "mcq",
    "prompt": "The cosine rule is used when we know:",
    "options": [
-    "two sides and the included angle",
     "two angles and a side",
-    "three angles"
+    "three angles",
+    "two sides and the included angle"
    ],
    "answer": "two sides and the included angle",
    "generated": true,
@@ -3349,8 +3349,8 @@
    "format": "mcq",
    "prompt": "In a triangle, a = 2, b = 3 and cos C = 1/3, then c2 =",
    "options": [
-    "9",
     "11",
+    "9",
     "13"
    ],
    "answer": "9",
@@ -3389,9 +3389,9 @@
    "format": "mcq",
    "prompt": "In triangle ABC: a = 3, b = 5 and c = 7. Prove that m(∠C) = 120°.",
    "options": [
+    "cos C = -√3/2, so m(∠C) = 150°",
     "cos C = -1/2, so m(∠C) = 120°",
-    "cos C = 1/2, so m(∠C) = 60°",
-    "cos C = -√3/2, so m(∠C) = 150°"
+    "cos C = 1/2, so m(∠C) = 60°"
    ],
    "answer": "cos C = -1/2, so m(∠C) = 120°",
    "generated": true,
@@ -3404,9 +3404,9 @@
    "format": "mcq",
    "prompt": "In triangle ABC: a = 13, b = 7 and c = 13, find m(∠C).",
    "options": [
+    "≈ 105.6°",
     "≈ 74.4°",
-    "≈ 60°",
-    "≈ 105.6°"
+    "≈ 60°"
    ],
    "answer": "≈ 74.4°",
    "generated": true,
@@ -3419,9 +3419,9 @@
    "format": "mcq",
    "prompt": "In triangle ABC: a = 13, b = 8 and c = 7, find m(∠A).",
    "options": [
+    "90°",
     "120°",
-    "60°",
-    "90°"
+    "60°"
    ],
    "answer": "120°",
    "generated": true,
@@ -3435,8 +3435,8 @@
    "prompt": "In triangle ABC: a = 10, b = 17 and c = 21, find the measurement of the smallest angle.",
    "options": [
     "≈ 28.0°",
-    "≈ 14.5°",
-    "≈ 52.6°"
+    "≈ 52.6°",
+    "≈ 14.5°"
    ],
    "answer": "≈ 28.0°",
    "generated": true,
@@ -3449,9 +3449,9 @@
    "format": "mcq",
    "prompt": "In triangle ABC: a = 5, b = 6 and c = 7, find the measurement of the largest angle.",
    "options": [
-    "≈ 78.5°",
     "≈ 57.1°",
-    "≈ 101.5°"
+    "≈ 101.5°",
+    "≈ 78.5°"
    ],
    "answer": "≈ 78.5°",
    "generated": true,
@@ -3464,9 +3464,9 @@
    "format": "mcq",
    "prompt": "In triangle ABC: a = 17, b = 11 and m(∠C) = 42°, find c to the nearest two decimals.",
    "options": [
-    "11.49 cm",
     "13.24 cm",
-    "9.87 cm"
+    "9.87 cm",
+    "11.49 cm"
    ],
    "answer": "11.49 cm",
    "generated": true,
@@ -3479,8 +3479,8 @@
    "format": "mcq",
    "prompt": "In triangle ABC: b = 16 cm, c = 14 cm and m(∠A) = 72°, find a to the nearest two decimals.",
    "options": [
-    "17.71 cm",
     "15.02 cm",
+    "17.71 cm",
     "19.34 cm"
    ],
    "answer": "17.71 cm",
@@ -3494,9 +3494,9 @@
    "format": "mcq",
    "prompt": "The triangle ABC in which a = 3 cm, b = 5 cm and c = √19 cm: find m(∠C).",
    "options": [
-    "60°",
+    "120°",
     "30°",
-    "120°"
+    "60°"
    ],
    "answer": "60°",
    "generated": true,
@@ -3509,9 +3509,9 @@
    "format": "mcq",
    "prompt": "The triangle ABC in which a = 3 cm, b = 5 cm and c = √19 cm: find the area of triangle ABC.",
    "options": [
+    "13 cm2",
     "6.5 cm2",
-    "7.5 cm2",
-    "13 cm2"
+    "7.5 cm2"
    ],
    "answer": "6.5 cm2",
    "generated": true,
@@ -3525,8 +3525,8 @@
    "prompt": "ABC is a triangle in which a = 9 cm, b = 15 cm and c = 21 cm. The largest angle of the triangle is:",
    "options": [
     "120°",
-    "150°",
-    "100°"
+    "100°",
+    "150°"
    ],
    "answer": "120°",
    "generated": true,
@@ -3539,9 +3539,9 @@
    "format": "mcq",
    "prompt": "ABCD is a parallelogram in which AB = 12 cm, BC = 10 cm and the diagonal BD = 14 cm. The diagonal AC to the nearest centimeter is:",
    "options": [
-    "17 cm",
+    "22 cm",
     "14 cm",
-    "22 cm"
+    "17 cm"
    ],
    "answer": "17 cm",
    "generated": true,
@@ -3554,8 +3554,8 @@
    "format": "mcq",
    "prompt": "ABCD is a quadrilateral in which BD = 78 cm, CD = 96 cm, m(∠BCD) = 97°, m(∠ABD) = 72° and m(∠ADB) = 43°. The length AB is:",
    "options": [
-    "58.7 cm",
     "47.2 cm",
+    "58.7 cm",
     "72.0 cm"
    ],
    "answer": "58.7 cm",
@@ -3579,9 +3579,9 @@
    "format": "mcq",
    "prompt": "The cosine rule: c² =",
    "options": [
-    "a² + b² - 2ab cos C",
     "a² + b² + 3ab cos C",
-    "a² - b²"
+    "a² - b²",
+    "a² + b² - 2ab cos C"
    ],
    "answer": "a² + b² - 2ab cos C",
    "generated": true,
@@ -3594,9 +3594,9 @@
    "format": "mcq",
    "prompt": "In a triangle, a = 2, b = 3 and cos C = 1/3, then c² =",
    "options": [
+    "13",
     "9",
-    "11",
-    "13"
+    "11"
    ],
    "answer": "9",
    "generated": true,

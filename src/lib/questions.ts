@@ -131,14 +131,23 @@ export const startsWithNumber = (prompt: string): boolean =>
  * الشرطة اللي في النص (`20-24` · `10^-12`) مش متأثرة أصلًا.
  */
 export const normalizeAnswer = (value: string): string => {
-  const raw = String(value ?? '').trim();
-  const sign = /^[-\u2212\u2013\u2010\u2014]\s*[0-9\u0660-\u0669\u06F0-\u06F9]/.test(raw) ? '-' : '';
+  const raw = String(value ?? '')
+    // الأرقام الهندية والعربية تبقى لاتينية عشان «م٣» = «م3»
+    .replace(/[\u0660-\u0669]/g, d => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)))
+    .replace(/[\u06F0-\u06F9]/g, d => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d)))
+    .trim();
+  const sign = /^[-\u2212\u2013\u2010\u2014]\s*[0-9]/.test(raw) ? '-' : '';
   return sign + raw
     .replace(/[\u064B-\u0652\u0670\u06D6-\u06ED]/g, '')
     .replace(/[أإآٱ]/g, 'ا')
     .replace(/ى/g, 'ي')
     .replace(/ة/g, 'ه')
-    .replace(/[^\p{L}\p{N}]/gu, '')
+    .replace(/[×✕·⋅]/g, '*')
+    .replace(/÷/g, '/')
+    .replace(/[\u2212\u2013\u2010\u2014]/g, '-')
+    // بنشيل المسافات والترقيم بس — **مش** العمليات الحسابية:
+    // «Q = m × c × ΔT» و«Q = m / c × ΔT» مش نفس الإجابة.
+    .replace(/[^\p{L}\p{N}+\-*/=<>^√±]/gu, '')
     .trim();
 };
 
@@ -168,6 +177,8 @@ const SUPERSCRIPT: Record<string, string> = {
 
 export const canonicalAnswer = (value: string): string => {
   let s = String(value ?? '')
+    .replace(/[\u0660-\u0669]/g, d => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)))
+    .replace(/[\u06F0-\u06F9]/g, d => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d)))
     .trim()
     .replace(/[\u064B-\u0652\u0670\u06D6-\u06ED]/g, '')
     .replace(/[أإآٱ]/g, 'ا')
@@ -433,6 +444,15 @@ export const validateBank = (bank: QuestionBank): string[] => {
     if (q.format === 'mcq' && (!q.options || q.options.length < 2)) problems.push(`mcq without options: ${q.id}`);
     if (q.format === 'mcq' && q.options && !q.options.some(o => normalizeAnswer(o) === normalizeAnswer(q.answer)))
       problems.push(`mcq answer is not one of its options: ${q.id}`);
+    // خيارين بيتساووا بعد التطبيع = الطالب مش هيقدر يفرّق بينهم، والتصحيح بيبقى عشوائي
+    if (q.format === 'mcq' && q.options) {
+      const seen = new Set<string>();
+      for (const o of q.options) {
+        const k = normalizeAnswer(o);
+        if (seen.has(k)) { problems.push(`two options are the same: ${q.id}`); break; }
+        seen.add(k);
+      }
+    }
     if (q.format === 'open' && q.options && q.options.length > 0)
       problems.push(`open question carries options: ${q.id}`);
     if (q.format !== 'blank' && q.format !== 'mcq' && q.format !== 'open')

@@ -9,8 +9,8 @@
    "prompt": "Air and water are similar in that they both....",
    "options": [
     "have mass",
-    "can be seen",
     "have a fixed shape",
+    "can be seen",
     "have a fixed volume"
    ],
    "answer": "have mass",
@@ -25,10 +25,10 @@
    "format": "mcq",
    "prompt": "You have two groups of substances. Group (X): oil, wood and marble. Group (Y): oxygen, nitrogen and hydrogen. Which of the following represents one of the properties of groups (X) and (Y)?",
    "options": [
-    "Group (X) occupy space, Group (Y) do not occupy space",
-    "Group (X) have fixed shape, Group (Y) do not have fixed shape",
+    "Group (X) can be compressed, Group (Y) cannot be compressed",
     "Group (X) have fixed volume, Group (Y) do not have fixed volume",
-    "Group (X) can be compressed, Group (Y) cannot be compressed"
+    "Group (X) occupy space, Group (Y) do not occupy space",
+    "Group (X) have fixed shape, Group (Y) do not have fixed shape"
    ],
    "answer": "Group (X) have fixed volume, Group (Y) do not have fixed volume",
    "generated": true,
@@ -42,10 +42,10 @@
    "format": "mcq",
    "prompt": "A syringe contains air above water. When the piston of the syringe is pressed, what happens to the volume of each of water and air respectively?",
    "options": [
-    "Decreases, decreases",
-    "Remains unchanged, increases",
+    "Increases, decreases",
     "Remains unchanged, decreases",
-    "Increases, decreases"
+    "Remains unchanged, increases",
+    "Decreases, decreases"
    ],
    "answer": "Remains unchanged, decreases",
    "generated": true,
@@ -59,10 +59,10 @@
    "format": "mcq",
    "prompt": "Matter is classified according to its physical state into...... common states.",
    "options": [
-    "two",
     "three",
-    "four",
-    "five"
+    "two",
+    "five",
+    "four"
    ],
    "answer": "three",
    "generated": true,
@@ -77,9 +77,9 @@
    "prompt": "Which of these is NOT one of the three common states of matter?",
    "options": [
     "Solid",
-    "Liquid",
     "Gaseous",
-    "Plasma"
+    "Plasma",
+    "Liquid"
    ],
    "answer": "Plasma",
    "generated": true,
@@ -105,8 +105,8 @@
    "prompt": "The properties of matter differ according to.......",
    "options": [
     "its colour only",
-    "its physical state",
     "its price",
+    "its physical state",
     "its name"
    ],
    "answer": "its physical state",
@@ -144,9 +144,9 @@
    "prompt": "The particle theory of matter explains.......",
    "options": [
     "only the colour of matter",
-    "the behaviour and properties of matter",
     "the price of materials",
-    "the age of materials"
+    "the age of materials",
+    "the behaviour and properties of matter"
    ],
    "answer": "the behaviour and properties of matter",
    "generated": true,
@@ -199,10 +199,10 @@
    "format": "mcq",
    "prompt": "Particles store...... energy because of the attraction forces between them.",
    "options": [
-    "kinetic",
     "potential",
-    "electrical",
-    "light"
+    "kinetic",
+    "light",
+    "electrical"
    ],
    "answer": "potential",
    "generated": true,
@@ -227,9 +227,9 @@
    "format": "mcq",
    "prompt": "The interparticle spaces vary depending on.......",
    "options": [
+    "the temperature of the room only",
     "the colour",
     "the physical state of the substance",
-    "the temperature of the room only",
     "the mass"
    ],
    "answer": "the physical state of the substance",
@@ -255,10 +255,10 @@
    "format": "mcq",
    "prompt": "When gases are ionized they turn into.......",
    "options": [
+    "solid particles",
     "only neutral atoms",
     "positively charged ions and free electrons",
-    "only free electrons",
-    "solid particles"
+    "only free electrons"
    ],
    "answer": "positively charged ions and free electrons",
    "generated": true,
@@ -283,10 +283,10 @@
    "format": "mcq",
    "prompt": "Plasma is characterized by.......",
    "options": [
-    "low temperature",
     "high electrical conductivity",
-    "a fixed shape",
-    "no particles"
+    "no particles",
+    "low temperature",
+    "a fixed shape"
    ],
    "answer": "high electrical conductivity",
    "generated": true,
@@ -300,10 +300,10 @@
    "format": "mcq",
    "prompt": "Most matter in outer space exists in the...... state.",
    "options": [
-    "solid",
+    "plasma",
     "liquid",
     "gaseous",
-    "plasma"
+    "solid"
    ],
    "answer": "plasma",
    "generated": true,
@@ -329,9 +329,9 @@
    "prompt": "Which natural phenomenon is an example of plasma?",
    "options": [
     "Rain",
-    "Lightning",
+    "Sand",
     "Snow",
-    "Sand"
+    "Lightning"
    ],
    "answer": "Lightning",
    "generated": true,
@@ -356,10 +356,10 @@
    "format": "mcq",
    "prompt": "In the diffusion activity, which material was added to water?",
    "options": [
-    "Salt",
     "Potassium permanganate",
-    "Sugar",
-    "Oil"
+    "Salt",
+    "Oil",
+    "Sugar"
    ],
    "answer": "Potassium permanganate",
    "generated": true,
@@ -384,9 +384,9 @@
    "format": "mcq",
    "prompt": "Brownian motion describes.......",
    "options": [
+    "the weight of particles",
     "the colour of particles",
     "the random movement of particles",
-    "the weight of particles",
     "the shape of particles"
    ],
    "answer": "the random movement of particles",
@@ -412,10 +412,10 @@
    "format": "mcq",
    "prompt": "Which state of matter has a definite shape?",
    "options": [
-    "Liquid",
-    "Gas",
     "Solid",
-    "Plasma"
+    "Plasma",
+    "Liquid",
+    "Gas"
    ],
    "answer": "Solid",
    "generated": true,
@@ -430,9 +430,9 @@
    "prompt": "Which state of matter takes the shape of its container and has a definite volume?",
    "options": [
     "Solid",
-    "Liquid",
+    "Plasma",
     "Gas",
-    "Plasma"
+    "Liquid"
    ],
    "answer": "Liquid",
    "generated": true,
@@ -457,10 +457,10 @@
    "format": "mcq",
    "prompt": "Scientists try to observe patterns and common properties of materials to.......",
    "options": [
-    "sell them",
-    "classify and study them",
+    "hide them",
     "colour them",
-    "hide them"
+    "classify and study them",
+    "sell them"
    ],
    "answer": "classify and study them",
    "generated": true,
@@ -485,9 +485,9 @@
    "format": "mcq",
    "prompt": "According to the particle theory, the particles of different substances.......",
    "options": [
-    "are always identical",
     "differ from one another",
     "do not move",
+    "are always identical",
     "have no energy"
    ],
    "answer": "differ from one another",
@@ -513,10 +513,10 @@
    "format": "mcq",
    "prompt": "Which property of gases explains why they can be compressed easily?",
    "options": [
+    "High density",
     "Strong attraction forces",
     "Large interparticle spaces",
-    "Fixed shape",
-    "High density"
+    "Fixed shape"
    ],
    "answer": "Large interparticle spaces",
    "generated": true,
@@ -542,9 +542,9 @@
    "prompt": "Which is an example of a fluid?",
    "options": [
     "Stone",
-    "Water",
     "Iron",
-    "Wood"
+    "Wood",
+    "Water"
    ],
    "answer": "Water",
    "generated": true,
@@ -558,9 +558,9 @@
    "format": "mcq",
    "prompt": "In lesson one you learned that particles are in continuous motion. How does that explain the change of state studied in lesson two?",
    "options": [
+    "Particles disappear",
     "Particles stop moving",
     "When particles gain energy they move faster and the state changes",
-    "Particles disappear",
     "Particles change colour"
    ],
    "answer": "When particles gain energy they move faster and the state changes",
@@ -576,9 +576,9 @@
    "prompt": "Lesson one describes interparticle spaces. Which property from lesson two depends on them?",
    "options": [
     "The colour of the substance",
-    "The change of state when heated or cooled",
     "The price of the substance",
-    "The name of the substance"
+    "The name of the substance",
+    "The change of state when heated or cooled"
    ],
    "answer": "The change of state when heated or cooled",
    "generated": true,
@@ -592,9 +592,9 @@
    "format": "mcq",
    "prompt": "The particle theory from lesson one explains why a gas can be compressed. Which property of gases from lesson one is responsible?",
    "options": [
-    "Strong attraction forces",
-    "Large interparticle spaces",
     "Fixed shape",
+    "Large interparticle spaces",
+    "Strong attraction forces",
     "High density"
    ],
    "answer": "Large interparticle spaces",
@@ -620,9 +620,9 @@
    "format": "mcq",
    "prompt": "The same change in physical state occurs in the processes of...............",
    "options": [
-    "boiling and condensation",
     "boiling and evaporation",
     "freezing and condensation",
+    "boiling and condensation",
     "freezing and evaporation"
    ],
    "answer": "boiling and evaporation",
@@ -682,9 +682,9 @@
    "prompt": "On the heating curve of water, the temperature stays constant while water.......",
    "options": [
     "is heated as a liquid",
-    "changes state",
+    "evaporates completely",
     "cools down",
-    "evaporates completely"
+    "changes state"
    ],
    "answer": "changes state",
    "generated": true,
@@ -698,10 +698,10 @@
    "format": "mcq",
    "prompt": "What does a heating curve show?",
    "options": [
-    "The mass of a substance",
-    "The change in temperature of a substance as it is heated",
     "The colour of a substance",
-    "The price of a substance"
+    "The price of a substance",
+    "The mass of a substance",
+    "The change in temperature of a substance as it is heated"
    ],
    "answer": "The change in temperature of a substance as it is heated",
    "generated": true,
@@ -715,10 +715,10 @@
    "format": "mcq",
    "prompt": "A pressure cooker works by.......",
    "options": [
-    "letting steam escape",
-    "trapping steam inside and increasing the pressure",
     "cooling the food",
-    "adding water"
+    "trapping steam inside and increasing the pressure",
+    "adding water",
+    "letting steam escape"
    ],
    "answer": "trapping steam inside and increasing the pressure",
    "generated": true,
@@ -743,9 +743,9 @@
    "format": "mcq",
    "prompt": "Why does a pressure cooker save fuel?",
    "options": [
-    "Because it uses no heat",
     "Because it reduces the cooking time",
     "Because it cools the food",
+    "Because it uses no heat",
     "Because it adds pressure to the fuel"
    ],
    "answer": "Because it reduces the cooking time",
@@ -772,8 +772,8 @@
    "prompt": "Impurities in a substance change its.......",
    "options": [
     "colour only",
-    "melting and boiling points",
     "mass",
+    "melting and boiling points",
     "volume only"
    ],
    "answer": "melting and boiling points",
@@ -788,10 +788,10 @@
    "format": "mcq",
    "prompt": "The conversion of a substance from one state to another is a...... change.",
    "options": [
-    "chemical",
-    "physical",
     "nuclear",
-    "permanent"
+    "permanent",
+    "physical",
+    "chemical"
    ],
    "answer": "physical",
    "generated": true,
@@ -816,10 +816,10 @@
    "format": "mcq",
    "prompt": "In a chemical change,.......",
    "options": [
+    "nothing changes",
     "only the state changes",
-    "new substances are formed",
     "the mass disappears",
-    "nothing changes"
+    "new substances are formed"
    ],
    "answer": "new substances are formed",
    "generated": true,
@@ -833,10 +833,10 @@
    "format": "mcq",
    "prompt": "When water changes state, its molecules.......",
    "options": [
-    "break into hydrogen and oxygen",
+    "change into a new substance",
     "do not break down into hydrogen and oxygen",
     "disappear",
-    "change into a new substance"
+    "break into hydrogen and oxygen"
    ],
    "answer": "do not break down into hydrogen and oxygen",
    "generated": true,
@@ -861,10 +861,10 @@
    "format": "mcq",
    "prompt": "Which of these is a physical change?",
    "options": [
-    "Iron rusting",
-    "Ice melting",
     "Wood burning",
-    "Food digesting"
+    "Ice melting",
+    "Food digesting",
+    "Iron rusting"
    ],
    "answer": "Ice melting",
    "generated": true,
@@ -879,9 +879,9 @@
    "prompt": "Which of these is a chemical change?",
    "options": [
     "Ice melting",
-    "Iron rusting",
     "Water boiling",
-    "Sugar dissolving"
+    "Sugar dissolving",
+    "Iron rusting"
    ],
    "answer": "Iron rusting",
    "generated": true,
@@ -939,10 +939,10 @@
    "format": "mcq",
    "prompt": "Which factor increases the rate of evaporation?",
    "options": [
-    "A lower temperature",
     "A higher temperature",
     "A closed lid",
-    "More humidity"
+    "More humidity",
+    "A lower temperature"
    ],
    "answer": "A higher temperature",
    "generated": true,
@@ -956,10 +956,10 @@
    "format": "mcq",
    "prompt": "Which factor decreases the rate of evaporation?",
    "options": [
-    "A higher temperature",
-    "High humidity in the air",
+    "Wind",
     "A larger surface area",
-    "Wind"
+    "A higher temperature",
+    "High humidity in the air"
    ],
    "answer": "High humidity in the air",
    "generated": true,
@@ -1006,10 +1006,10 @@
    "format": "mcq",
    "prompt": "In an experiment about evaporation, the temperature of the water is the.......",
    "options": [
-    "dependent variable",
-    "independent variable",
     "controlled variable",
-    "constant"
+    "independent variable",
+    "constant",
+    "dependent variable"
    ],
    "answer": "independent variable",
    "generated": true,
@@ -1023,10 +1023,10 @@
    "format": "mcq",
    "prompt": "In an experiment about evaporation, the amount of water left is the.......",
    "options": [
-    "independent variable",
+    "constant",
     "dependent variable",
-    "controlled variable",
-    "constant"
+    "independent variable",
+    "controlled variable"
    ],
    "answer": "dependent variable",
    "generated": true,
@@ -1062,10 +1062,10 @@
    "format": "mcq",
    "prompt": "During boiling, the temperature of the liquid.......",
    "options": [
-    "increases steadily",
-    "stays constant",
     "decreases",
-    "doubles"
+    "stays constant",
+    "doubles",
+    "increases steadily"
    ],
    "answer": "stays constant",
    "generated": true,
@@ -1079,10 +1079,10 @@
    "format": "mcq",
    "prompt": "Which statement about states of matter is TRUE?",
    "options": [
+    "Solids flow easily.",
     "A substance has only one state.",
-    "The same substance can exist in more than one state.",
     "Gases have a fixed shape.",
-    "Solids flow easily."
+    "The same substance can exist in more than one state."
    ],
    "answer": "The same substance can exist in more than one state.",
    "generated": true,
@@ -1107,10 +1107,10 @@
    "format": "mcq",
    "prompt": "The pressure inside a pressure cooker is...... than in a normal pot.",
    "options": [
-    "lower",
     "higher",
-    "the same",
-    "zero"
+    "lower",
+    "zero",
+    "the same"
    ],
    "answer": "higher",
    "generated": true,
@@ -1135,10 +1135,10 @@
    "format": "mcq",
    "prompt": "Which change of state needs the substance to lose heat energy?",
    "options": [
+    "Boiling",
     "Melting",
-    "Freezing",
     "Evaporation",
-    "Boiling"
+    "Freezing"
    ],
    "answer": "Freezing",
    "generated": true,
@@ -1152,8 +1152,8 @@
    "format": "mcq",
    "prompt": "Which change of state needs the substance to gain heat energy?",
    "options": [
-    "Condensation",
     "Freezing",
+    "Condensation",
     "Boiling",
     "Deposition"
    ],
@@ -1208,10 +1208,10 @@
    "format": "mcq",
    "prompt": "Why is melting ice a physical change?",
    "options": [
-    "Because the ice disappears",
     "Because the water molecules do not change into a new substance",
-    "Because heat is lost",
-    "Because the mass changes"
+    "Because the mass changes",
+    "Because the ice disappears",
+    "Because heat is lost"
    ],
    "answer": "Because the water molecules do not change into a new substance",
    "generated": true,
@@ -1225,10 +1225,10 @@
    "format": "mcq",
    "prompt": "Lesson one said particles have kinetic energy. How does this explain the heating curve in lesson two?",
    "options": [
-    "Particles lose energy",
+    "Temperature never changes",
     "As particles gain kinetic energy the temperature rises until a change of state",
-    "Particles stop moving",
-    "Temperature never changes"
+    "Particles lose energy",
+    "Particles stop moving"
    ],
    "answer": "As particles gain kinetic energy the temperature rises until a change of state",
    "generated": true,
@@ -1242,10 +1242,10 @@
    "format": "mcq",
    "prompt": "Lesson three will discuss specific heat. Which observation from lesson two does it explain?",
    "options": [
-    "That ice floats",
     "That oil heats faster than the same mass of water",
     "That water is wet",
-    "That metals shine"
+    "That metals shine",
+    "That ice floats"
    ],
    "answer": "That oil heats faster than the same mass of water",
    "generated": true,
@@ -1270,10 +1270,10 @@
    "format": "mcq",
    "prompt": "Lesson two distinguishes physical from chemical change. Which change from lesson four is chemical?",
    "options": [
-    "Ice melting",
     "Burning sugar",
+    "Sugar dissolving",
     "Water boiling",
-    "Sugar dissolving"
+    "Ice melting"
    ],
    "answer": "Burning sugar",
    "generated": true,
@@ -1288,9 +1288,9 @@
    "prompt": "The internal energy of water increases when...............",
    "options": [
     "the temperature of water changes from 70°C to 60°C",
-    "water vapour condenses on a plant leaf",
     "a quantity of water is heated from 20°C to 30°C",
-    "it is placed in a refrigerator"
+    "it is placed in a refrigerator",
+    "water vapour condenses on a plant leaf"
    ],
    "answer": "a quantity of water is heated from 20°C to 30°C",
    "generated": true,
@@ -1315,10 +1315,10 @@
    "format": "mcq",
    "prompt": "What are the tools used to find the specific heat of a substance?",
    "options": [
+    "Balance, stopwatch and thermometer",
     "Balance and stopwatch",
-    "Balance and thermometer",
     "Stopwatch and thermometer",
-    "Balance, stopwatch and thermometer"
+    "Balance and thermometer"
    ],
    "answer": "Balance, stopwatch and thermometer",
    "generated": true,
@@ -1367,8 +1367,8 @@
    "options": [
     "only a machine",
     "any part of the universe that is under study",
-    "only a liquid",
-    "only a closed box"
+    "only a closed box",
+    "only a liquid"
    ],
    "answer": "any part of the universe that is under study",
    "generated": true,
@@ -1394,9 +1394,9 @@
    "prompt": "The matter in a system may be.......",
    "options": [
     "only solid",
-    "solid, liquid, gas or a mixture of them",
+    "only liquid",
     "only gas",
-    "only liquid"
+    "solid, liquid, gas or a mixture of them"
    ],
    "answer": "solid, liquid, gas or a mixture of them",
    "generated": true,
@@ -1438,8 +1438,8 @@
    "format": "mcq",
    "prompt": "When the kinetic energy of the particles of water increases,.......",
    "options": [
-    "its mass increases",
     "its temperature increases",
+    "its mass increases",
     "its colour changes",
     "its volume decreases"
    ],
@@ -1466,10 +1466,10 @@
    "format": "mcq",
    "prompt": "Two containers hold different masses of water at the same temperature. What do they share?",
    "options": [
-    "The number of particles",
-    "The average kinetic energy of the particles",
     "The volume",
-    "The mass"
+    "The average kinetic energy of the particles",
+    "The mass",
+    "The number of particles"
    ],
    "answer": "The average kinetic energy of the particles",
    "generated": true,
@@ -1483,10 +1483,10 @@
    "format": "mcq",
    "prompt": "Two containers hold different masses of water at the same temperature. What differs?",
    "options": [
-    "The average kinetic energy",
-    "The number of particles",
     "The temperature",
-    "The state"
+    "The number of particles",
+    "The state",
+    "The average kinetic energy"
    ],
    "answer": "The number of particles",
    "generated": true,
@@ -1511,10 +1511,10 @@
    "format": "mcq",
    "prompt": "Which factor affects the amount of heat needed to raise the temperature of a substance?",
    "options": [
-    "The colour of the beaker",
+    "The time of day",
     "The type of the substance",
-    "The shape of the flame",
-    "The time of day"
+    "The colour of the beaker",
+    "The shape of the flame"
    ],
    "answer": "The type of the substance",
    "generated": true,
@@ -1539,9 +1539,9 @@
    "format": "mcq",
    "prompt": "The unit of specific heat is.......",
    "options": [
-    "J",
-    "J/kg°C",
     "kg/°C",
+    "J/kg°C",
+    "J",
     "°C"
    ],
    "answer": "J/kg°C",
@@ -1556,10 +1556,10 @@
    "format": "mcq",
    "prompt": "From Table (2) of specific heat values (J/kg°C): Mercury 140, Copper 385, Iron 450, Aluminum 900, Corn oil 2000, Ice 2090, Water 4180. which substance has the highest specific heat?",
    "options": [
-    "Mercury",
     "Copper",
-    "Iron",
-    "Water"
+    "Mercury",
+    "Water",
+    "Iron"
    ],
    "answer": "Water",
    "generated": true,
@@ -1645,10 +1645,10 @@
    "format": "mcq",
    "prompt": "Why does water heat up more slowly than mercury?",
    "options": [
-    "Because water is heavier",
-    "Because water has a higher specific heat",
     "Because water is colder",
-    "Because water is a liquid"
+    "Because water is a liquid",
+    "Because water has a higher specific heat",
+    "Because water is heavier"
    ],
    "answer": "Because water has a higher specific heat",
    "generated": true,
@@ -1662,10 +1662,10 @@
    "format": "mcq",
    "prompt": "Which statement about internal energy is TRUE?",
    "options": [
-    "It is the same as temperature",
-    "It is the total energy of the particles of a substance",
     "It depends only on mass",
-    "It is measured in °C"
+    "It is measured in °C",
+    "It is the total energy of the particles of a substance",
+    "It is the same as temperature"
    ],
    "answer": "It is the total energy of the particles of a substance",
    "generated": true,
@@ -1691,9 +1691,9 @@
    "prompt": "What happens to the particles of a substance when it is heated?",
    "options": [
     "They stop moving",
-    "They move faster",
+    "They get bigger",
     "They disappear",
-    "They get bigger"
+    "They move faster"
    ],
    "answer": "They move faster",
    "generated": true,
@@ -1718,8 +1718,8 @@
    "format": "mcq",
    "prompt": "Which is NOT part of the definition of a system?",
    "options": [
-    "A part of the universe under study",
     "A boundary with the surroundings",
+    "A part of the universe under study",
     "Its colour",
     "Matter that may be solid, liquid or gas"
    ],
@@ -1746,10 +1746,10 @@
    "format": "mcq",
    "prompt": "Two beakers with equal masses of water and oil are heated equally. Which heats faster?",
    "options": [
-    "The water",
-    "The oil",
     "Both equally",
-    "Neither"
+    "The oil",
+    "Neither",
+    "The water"
    ],
    "answer": "The oil",
    "generated": true,
@@ -1764,9 +1764,9 @@
    "prompt": "Why does the oil heat faster than the same mass of water?",
    "options": [
     "Because it is lighter",
-    "Because its specific heat is lower",
+    "Because it boils faster",
     "Because it is darker",
-    "Because it boils faster"
+    "Because its specific heat is lower"
    ],
    "answer": "Because its specific heat is lower",
    "generated": true,
@@ -1792,9 +1792,9 @@
    "prompt": "Which substance needs the most heat to raise 1 kg by 1°C?",
    "options": [
     "Mercury",
-    "Copper",
+    "Water",
     "Iron",
-    "Water"
+    "Copper"
    ],
    "answer": "Water",
    "generated": true,
@@ -1809,9 +1809,9 @@
    "prompt": "Which substance needs the least heat to raise 1 kg by 1°C?",
    "options": [
     "Mercury",
-    "Copper",
     "Iron",
-    "Water"
+    "Water",
+    "Copper"
    ],
    "answer": "Mercury",
    "generated": true,
@@ -1837,9 +1837,9 @@
    "prompt": "If the temperature of a substance rises, its internal energy.......",
    "options": [
     "decreases",
-    "increases",
+    "becomes zero",
     "stays the same",
-    "becomes zero"
+    "increases"
    ],
    "answer": "increases",
    "generated": true,
@@ -1864,10 +1864,10 @@
    "format": "mcq",
    "prompt": "From Table (2) of specific heat values (J/kg°C): Mercury 140, Copper 385, Iron 450, Aluminum 900, Corn oil 2000, Ice 2090, Water 4180. Which pair of the listed substances has the same specific heat value?",
    "options": [
-    "Water and ice",
-    "Copper and iron",
     "None of them",
-    "Mercury and aluminium"
+    "Mercury and aluminium",
+    "Copper and iron",
+    "Water and ice"
    ],
    "answer": "None of them",
    "generated": true,
@@ -1881,9 +1881,9 @@
    "format": "mcq",
    "prompt": "Lesson two showed that substances need different amounts of heat. Which quantity from lesson three measures this?",
    "options": [
-    "Mass",
     "Specific heat",
     "Volume",
+    "Mass",
     "Density"
    ],
    "answer": "Specific heat",
@@ -1898,10 +1898,10 @@
    "format": "mcq",
    "prompt": "Lesson two taught that heat moves from hot to cold. Which lesson explains the three ways heat moves?",
    "options": [
-    "Lesson one: states of matter",
     "Lesson four: methods of heat transfer",
     "Lesson five: chemical reactions",
-    "Lesson six: chemical equations"
+    "Lesson six: chemical equations",
+    "Lesson one: states of matter"
    ],
    "answer": "Lesson four: methods of heat transfer",
    "generated": true,
@@ -1926,10 +1926,10 @@
    "format": "mcq",
    "prompt": "Which is the best thermal conductor among natural elements?",
    "options": [
-    "Silver",
+    "Iron",
     "Copper",
     "Diamond",
-    "Iron"
+    "Silver"
    ],
    "answer": "Diamond",
    "generated": true,
@@ -1943,8 +1943,8 @@
    "format": "mcq",
    "prompt": "After diamond, the best thermal conductors are.......",
    "options": [
-    "copper then silver",
     "silver then copper",
+    "copper then silver",
     "iron then silver",
     "aluminium then copper"
    ],
@@ -1971,10 +1971,10 @@
    "format": "mcq",
    "prompt": "Why are cooking utensils made of metals?",
    "options": [
-    "Because metals are cheap",
-    "Because metals have high thermal conductivity",
     "Because metals are light",
-    "Because metals are shiny"
+    "Because metals are shiny",
+    "Because metals have high thermal conductivity",
+    "Because metals are cheap"
    ],
    "answer": "Because metals have high thermal conductivity",
    "generated": true,
@@ -2027,10 +2027,10 @@
    "format": "mcq",
    "prompt": "Which of these is a thermal insulator?",
    "options": [
-    "Copper",
+    "Silver",
     "Iron",
     "Wood",
-    "Silver"
+    "Copper"
    ],
    "answer": "Wood",
    "generated": true,
@@ -2044,10 +2044,10 @@
    "format": "mcq",
    "prompt": "Which of these is a thermal conductor?",
    "options": [
-    "Wood",
     "Plastic",
+    "Air",
     "Copper",
-    "Air"
+    "Wood"
    ],
    "answer": "Copper",
    "generated": true,
@@ -2061,10 +2061,10 @@
    "format": "mcq",
    "prompt": "Sea breeze happens because.......",
    "options": [
+    "the wind stops",
     "water heats faster than land",
-    "land heats faster than water during the day",
     "the sea is always colder",
-    "the wind stops"
+    "land heats faster than water during the day"
    ],
    "answer": "land heats faster than water during the day",
    "generated": true,
@@ -2089,10 +2089,10 @@
    "format": "mcq",
    "prompt": "During the day, the air above the land.......",
    "options": [
-    "cools down and sinks",
+    "becomes heavier",
     "heats up, becomes lighter and rises",
     "stays still",
-    "becomes heavier"
+    "cools down and sinks"
    ],
    "answer": "heats up, becomes lighter and rises",
    "generated": true,
@@ -2117,9 +2117,9 @@
    "format": "mcq",
    "prompt": "The movement of air from the sea to the land is called.......",
    "options": [
-    "land breeze",
-    "sea breeze",
     "wind storm",
+    "sea breeze",
+    "land breeze",
     "air pressure"
    ],
    "answer": "sea breeze",
@@ -2145,10 +2145,10 @@
    "format": "mcq",
    "prompt": "What is heat transfer by conduction?",
    "options": [
-    "Heat moving with a moving fluid",
-    "Heat moving through a material by direct contact",
+    "Heat stored in particles",
     "Heat moving without any medium",
-    "Heat stored in particles"
+    "Heat moving through a material by direct contact",
+    "Heat moving with a moving fluid"
    ],
    "answer": "Heat moving through a material by direct contact",
    "generated": true,
@@ -2162,10 +2162,10 @@
    "format": "mcq",
    "prompt": "Which method of heat transfer moves heat through a liquid or gas by the movement of the fluid itself?",
    "options": [
-    "Conduction",
-    "Convection",
+    "Reflection",
     "Radiation",
-    "Reflection"
+    "Conduction",
+    "Convection"
    ],
    "answer": "Convection",
    "generated": true,
@@ -2179,10 +2179,10 @@
    "format": "mcq",
    "prompt": "Which method of heat transfer does not need a medium?",
    "options": [
-    "Conduction",
-    "Convection",
     "Radiation",
-    "Insulation"
+    "Convection",
+    "Insulation",
+    "Conduction"
    ],
    "answer": "Radiation",
    "generated": true,
@@ -2229,8 +2229,8 @@
    "format": "mcq",
    "prompt": "Which of these is an example of radiation?",
    "options": [
-    "A metal spoon getting hot in soup",
     "Heat from the Sun reaching Earth",
+    "A metal spoon getting hot in soup",
     "Water boiling in a pot",
     "Air rising above a heater"
    ],
@@ -2246,10 +2246,10 @@
    "format": "mcq",
    "prompt": "Which of these is an example of convection?",
    "options": [
+    "Iron heated by a flame",
     "A metal spoon getting hot in soup",
     "Warm air rising above a heater",
-    "Heat from the Sun reaching Earth",
-    "Iron heated by a flame"
+    "Heat from the Sun reaching Earth"
    ],
    "answer": "Warm air rising above a heater",
    "generated": true,
@@ -2263,9 +2263,9 @@
    "format": "mcq",
    "prompt": "Which of these is an example of conduction?",
    "options": [
-    "A metal spoon getting hot in hot soup",
-    "Warm air rising",
     "Heat from the Sun reaching Earth",
+    "Warm air rising",
+    "A metal spoon getting hot in hot soup",
     "Sea breeze"
    ],
    "answer": "A metal spoon getting hot in hot soup",
@@ -2291,10 +2291,10 @@
    "format": "mcq",
    "prompt": "Why is a plastic handle safer than a metal handle on a pot?",
    "options": [
-    "Because plastic is heavier",
     "Because plastic conducts heat slowly",
-    "Because plastic melts at once",
-    "Because plastic is expensive"
+    "Because plastic is heavier",
+    "Because plastic is expensive",
+    "Because plastic melts at once"
    ],
    "answer": "Because plastic conducts heat slowly",
    "generated": true,
@@ -2308,10 +2308,10 @@
    "format": "mcq",
    "prompt": "In the three-cup activity, the cup with the hottest water has.......",
    "options": [
-    "the largest volume",
     "the highest average kinetic energy",
     "the most water",
-    "the largest cup"
+    "the largest cup",
+    "the largest volume"
    ],
    "answer": "the highest average kinetic energy",
    "generated": true,
@@ -2337,9 +2337,9 @@
    "prompt": "Which temperature is possible for water in a cup shown at about 30°C?",
    "options": [
     "−10°C",
-    "30°C",
     "110°C",
-    "200°C"
+    "200°C",
+    "30°C"
    ],
    "answer": "30°C",
    "generated": true,
@@ -2365,9 +2365,9 @@
    "prompt": "Which statement about thermal conductivity is TRUE?",
    "options": [
     "Wood has higher thermal conductivity than metals",
+    "Plastic is the best conductor",
     "Metals have higher thermal conductivity than wood",
-    "All materials conduct heat equally",
-    "Plastic is the best conductor"
+    "All materials conduct heat equally"
    ],
    "answer": "Metals have higher thermal conductivity than wood",
    "generated": true,
@@ -2393,8 +2393,8 @@
    "prompt": "Why does the warm air rise?",
    "options": [
     "Because it becomes denser",
-    "Because it becomes less dense",
     "Because it is heavier",
+    "Because it becomes less dense",
     "Because it is wetter"
    ],
    "answer": "Because it becomes less dense",
@@ -2420,9 +2420,9 @@
    "format": "mcq",
    "prompt": "Which of these is NOT a method of heat transfer?",
    "options": [
-    "Conduction",
-    "Convection",
     "Radiation",
+    "Convection",
+    "Conduction",
     "Insulation"
    ],
    "answer": "Insulation",
@@ -2438,8 +2438,8 @@
    "prompt": "Silver and copper are used in cooking pots because they.......",
    "options": [
     "conduct heat poorly",
-    "conduct heat well",
     "are insulators",
+    "conduct heat well",
     "are light"
    ],
    "answer": "conduct heat well",
@@ -2454,10 +2454,10 @@
    "format": "mcq",
    "prompt": "Lesson three says metals are good conductors. Which property from lesson one explains this?",
    "options": [
-    "Their particles are far apart",
     "Their particles are close together and pass energy quickly",
+    "They are liquids",
     "They have no particles",
-    "They are liquids"
+    "Their particles are far apart"
    ],
    "answer": "Their particles are close together and pass energy quickly",
    "generated": true,
@@ -2471,10 +2471,10 @@
    "format": "mcq",
    "prompt": "Sea breeze depends on the specific heat of land and water. Which lesson taught specific heat?",
    "options": [
-    "Lesson one: states of matter",
+    "Lesson two: changes of state",
     "Lesson three: internal energy and temperature",
     "Lesson five: chemical reactions",
-    "Lesson two: changes of state"
+    "Lesson one: states of matter"
    ],
    "answer": "Lesson three: internal energy and temperature",
    "generated": true,
@@ -2500,9 +2500,9 @@
    "prompt": "A chemical reaction is.......",
    "options": [
     "only mixing two substances",
+    "only dissolving a solid",
     "breaking bonds in reactants and forming new bonds to make products",
-    "only heating a substance",
-    "only dissolving a solid"
+    "only heating a substance"
    ],
    "answer": "breaking bonds in reactants and forming new bonds to make products",
    "generated": true,
@@ -2538,9 +2538,9 @@
    "format": "mcq",
    "prompt": "A chemical reaction happens when reactants.......",
    "options": [
-    "only change shape",
-    "combine, decompose or are replaced to form new products",
     "only change state",
+    "combine, decompose or are replaced to form new products",
+    "only change shape",
     "only get wet"
    ],
    "answer": "combine, decompose or are replaced to form new products",
@@ -2566,10 +2566,10 @@
    "format": "mcq",
    "prompt": "What is observed when baking soda reacts with vinegar?",
    "options": [
-    "A change of colour only",
-    "Effervescence and evolution of carbon dioxide gas",
+    "The mixture freezes",
     "Nothing happens",
-    "The mixture freezes"
+    "Effervescence and evolution of carbon dioxide gas",
+    "A change of colour only"
    ],
    "answer": "Effervescence and evolution of carbon dioxide gas",
    "generated": true,
@@ -2594,10 +2594,10 @@
    "format": "mcq",
    "prompt": "Which is the scientific name of baking soda?",
    "options": [
-    "Sodium chloride",
-    "Sodium bicarbonate",
+    "Hydrochloric acid",
     "Acetic acid",
-    "Hydrochloric acid"
+    "Sodium chloride",
+    "Sodium bicarbonate"
    ],
    "answer": "Sodium bicarbonate",
    "generated": true,
@@ -2622,9 +2622,9 @@
    "format": "mcq",
    "prompt": "When magnesium is added to dilute hydrochloric acid, the reaction is accompanied by.......",
    "options": [
-    "a change of colour only",
-    "evolution of a gas",
     "freezing",
+    "evolution of a gas",
+    "a change of colour only",
     "no change"
    ],
    "answer": "evolution of a gas",
@@ -2650,10 +2650,10 @@
    "format": "mcq",
    "prompt": "Which sign shows that a chemical reaction has happened?",
    "options": [
-    "The substance gets colder only",
     "Evolution of a gas",
-    "The container is moved",
-    "The liquid is stirred"
+    "The substance gets colder only",
+    "The liquid is stirred",
+    "The container is moved"
    ],
    "answer": "Evolution of a gas",
    "generated": true,
@@ -2667,10 +2667,10 @@
    "format": "mcq",
    "prompt": "In a chemical reaction, the properties of the products are.......",
    "options": [
-    "exactly the same as the reactants",
-    "different from the reactants",
+    "always solid",
     "always invisible",
-    "always solid"
+    "exactly the same as the reactants",
+    "different from the reactants"
    ],
    "answer": "different from the reactants",
    "generated": true,
@@ -2695,10 +2695,10 @@
    "format": "mcq",
    "prompt": "Which of these is a chemical reaction?",
    "options": [
-    "Ice melting",
-    "Burning sugar",
     "Water boiling",
-    "Glass breaking"
+    "Glass breaking",
+    "Burning sugar",
+    "Ice melting"
    ],
    "answer": "Burning sugar",
    "generated": true,
@@ -2714,8 +2714,8 @@
    "options": [
     "Rusting iron",
     "Burning wood",
-    "Ice melting",
-    "Baking soda with vinegar"
+    "Baking soda with vinegar",
+    "Ice melting"
    ],
    "answer": "Ice melting",
    "generated": true,
@@ -2740,10 +2740,10 @@
    "format": "mcq",
    "prompt": "A reaction where a compound breaks into simpler substances is called.......",
    "options": [
-    "combination",
+    "dissolving",
     "decomposition",
-    "replacement",
-    "dissolving"
+    "combination",
+    "replacement"
    ],
    "answer": "decomposition",
    "generated": true,
@@ -2769,9 +2769,9 @@
    "prompt": "Which observation shows that magnesium reacted with the acid?",
    "options": [
     "The acid turned solid",
+    "Nothing changed",
     "Bubbles of gas appeared",
-    "The test tube broke",
-    "Nothing changed"
+    "The test tube broke"
    ],
    "answer": "Bubbles of gas appeared",
    "generated": true,
@@ -2807,10 +2807,10 @@
    "format": "mcq",
    "prompt": "In a chemical reaction, the total mass of the products.......",
    "options": [
-    "is more than the reactants",
     "equals the total mass of the reactants",
-    "is less than the reactants",
-    "cannot be measured"
+    "cannot be measured",
+    "is more than the reactants",
+    "is less than the reactants"
    ],
    "answer": "equals the total mass of the reactants",
    "generated": true,
@@ -2825,8 +2825,8 @@
    "prompt": "Which is an example of a chemical change in daily life?",
    "options": [
     "Butter melting",
-    "Food being cooked",
     "Water freezing",
+    "Food being cooked",
     "Sugar dissolving"
    ],
    "answer": "Food being cooked",
@@ -2853,9 +2853,9 @@
    "prompt": "Which statement about reactants is TRUE?",
    "options": [
     "They are the substances formed",
-    "They are the substances that take part in the reaction",
     "They are always gases",
-    "They never change"
+    "They never change",
+    "They are the substances that take part in the reaction"
    ],
    "answer": "They are the substances that take part in the reaction",
    "generated": true,
@@ -2880,9 +2880,9 @@
    "format": "mcq",
    "prompt": "Which of these shows a change in properties after a reaction?",
    "options": [
+    "The reactants stay unchanged",
     "The product looks the same",
     "The product has different properties from the reactants",
-    "The reactants stay unchanged",
     "Nothing can be observed"
    ],
    "answer": "The product has different properties from the reactants",
@@ -2908,10 +2908,10 @@
    "format": "mcq",
    "prompt": "What happens to the bonds between atoms during a chemical reaction?",
    "options": [
+    "Bonds do not change",
     "Only old bonds break",
     "Old bonds break and new bonds form",
-    "Only new bonds form",
-    "Bonds do not change"
+    "Only new bonds form"
    ],
    "answer": "Old bonds break and new bonds form",
    "generated": true,
@@ -2925,9 +2925,9 @@
    "format": "mcq",
    "prompt": "Lesson one said matter is made of particles with bonds. Which lesson explains what happens to these bonds in a chemical reaction?",
    "options": [
-    "Lesson two: changes of state",
     "Lesson five: chemical reactions",
     "Lesson three: internal energy",
+    "Lesson two: changes of state",
     "Lesson four: heat transfer"
    ],
    "answer": "Lesson five: chemical reactions",
@@ -2942,10 +2942,10 @@
    "format": "mcq",
    "prompt": "Lesson four distinguishes physical from chemical changes. Which of these is a physical change?",
    "options": [
-    "Rusting iron",
-    "Melting ice",
     "Burning wood",
-    "Baking soda with vinegar"
+    "Baking soda with vinegar",
+    "Rusting iron",
+    "Melting ice"
    ],
    "answer": "Melting ice",
    "generated": true,
@@ -2970,10 +2970,10 @@
    "format": "mcq",
    "prompt": "In the balanced equation PCl5 + 4H2O → H3PO4 + 5HCl, what is the total number of coefficients of reactant molecules and the total number of subscripts of the products respectively?",
    "options": [
-    "5, 7",
+    "6, 5",
     "5, 10",
     "9, 5",
-    "6, 5"
+    "5, 7"
    ],
    "answer": "5, 7",
    "generated": true,
@@ -3031,9 +3031,9 @@
    "format": "mcq",
    "prompt": "Burning methane in oxygen produces.......",
    "options": [
+    "only water",
     "carbon and hydrogen",
     "carbon dioxide and water vapour",
-    "only water",
     "only oxygen"
    ],
    "answer": "carbon dioxide and water vapour",
@@ -3081,10 +3081,10 @@
    "format": "mcq",
    "prompt": "What is a chemical equation?",
    "options": [
-    "A drawing of a reaction",
-    "A symbolic way of writing a chemical reaction",
     "A list of substances",
-    "A type of bond"
+    "A type of bond",
+    "A drawing of a reaction",
+    "A symbolic way of writing a chemical reaction"
    ],
    "answer": "A symbolic way of writing a chemical reaction",
    "generated": true,
@@ -3120,9 +3120,9 @@
    "format": "mcq",
    "prompt": "What is the first step in writing a balanced symbolic equation?",
    "options": [
+    "Adding coefficients",
     "Counting the atoms",
     "Writing the correct molecular formulas",
-    "Adding coefficients",
     "Deleting products"
    ],
    "answer": "Writing the correct molecular formulas",
@@ -3137,10 +3137,10 @@
    "format": "mcq",
    "prompt": "What is the second step in balancing an equation?",
    "options": [
-    "Writing the formulas",
-    "Counting the atoms of each element in reactants and products",
+    "Heating the mixture",
     "Drawing the reaction",
-    "Heating the mixture"
+    "Counting the atoms of each element in reactants and products",
+    "Writing the formulas"
    ],
    "answer": "Counting the atoms of each element in reactants and products",
    "generated": true,
@@ -3176,9 +3176,9 @@
    "format": "mcq",
    "prompt": "A chemical equation must be balanced to show that.......",
    "options": [
+    "the products are heavier",
     "the reaction is fast",
     "the number of atoms of each element is the same on both sides",
-    "the products are heavier",
     "the reactants disappear"
    ],
    "answer": "the number of atoms of each element is the same on both sides",
@@ -3238,9 +3238,9 @@
    "prompt": "In the equation PCl3 + 4H2O → H3PO4 + 5HCl, how many H2O molecules react?",
    "options": [
     "1",
-    "3",
+    "5",
     "4",
-    "5"
+    "3"
    ],
    "answer": "4",
    "generated": true,
@@ -3254,10 +3254,10 @@
    "format": "mcq",
    "prompt": "In the equation PCl3 + 4H2O → H3PO4 + 5HCl, how many HCl molecules are produced?",
    "options": [
-    "3",
+    "6",
     "4",
-    "5",
-    "6"
+    "3",
+    "5"
    ],
    "answer": "5",
    "generated": true,
@@ -3282,10 +3282,10 @@
    "format": "mcq",
    "prompt": "Why must the formulas in an equation be correct before balancing?",
    "options": [
-    "Because formulas are not important",
     "Because balancing only adjusts coefficients, not formulas",
-    "Because coefficients change the substance",
-    "Because products must be deleted"
+    "Because formulas are not important",
+    "Because products must be deleted",
+    "Because coefficients change the substance"
    ],
    "answer": "Because balancing only adjusts coefficients, not formulas",
    "generated": true,
@@ -3312,8 +3312,8 @@
    "options": [
     "CH4 + O2 → CO2 + H2O",
     "CH4 + 2O2 → CO2 + 2H2O",
-    "CH4 + 3O2 → CO2 + 3H2O",
-    "CH4 → CO2 + H2O"
+    "CH4 → CO2 + H2O",
+    "CH4 + 3O2 → CO2 + 3H2O"
    ],
    "answer": "CH4 + 2O2 → CO2 + 2H2O",
    "generated": true,
@@ -3327,10 +3327,10 @@
    "format": "mcq",
    "prompt": "Lesson four defined a chemical reaction. Which lesson shows how to write it as a balanced symbolic equation?",
    "options": [
-    "Lesson five: chemical reactions",
     "Lesson six: chemical equations",
     "Lesson seven: nutritional chemistry",
-    "Lesson eight: cellular respiration"
+    "Lesson eight: cellular respiration",
+    "Lesson five: chemical reactions"
    ],
    "answer": "Lesson six: chemical equations",
    "generated": true,
@@ -3355,10 +3355,10 @@
    "format": "mcq",
    "prompt": "Lesson four said mass is conserved in reactions. What does lesson six use to show this?",
    "options": [
+    "A map",
     "A drawing",
     "A balanced equation",
-    "A thermometer",
-    "A map"
+    "A thermometer"
    ],
    "answer": "A balanced equation",
    "generated": true,
@@ -3372,9 +3372,9 @@
    "format": "mcq",
    "prompt": "Nutritional chemistry studies.......",
    "options": [
+    "rocks",
     "the stars",
     "the types of nutrients in food",
-    "rocks",
     "electricity"
    ],
    "answer": "the types of nutrients in food",
@@ -3389,9 +3389,9 @@
    "format": "mcq",
    "prompt": "Which of these are nutrients studied in nutritional chemistry?",
    "options": [
+    "Gases only",
     "Metals and salts",
     "Carbohydrates, fats and proteins",
-    "Gases only",
     "Water only"
    ],
    "answer": "Carbohydrates, fats and proteins",
@@ -3417,10 +3417,10 @@
    "format": "mcq",
    "prompt": "Which is a source of carbohydrates?",
    "options": [
-    "Meat",
     "Bread",
     "Butter",
-    "Eggs"
+    "Eggs",
+    "Meat"
    ],
    "answer": "Bread",
    "generated": true,
@@ -3434,10 +3434,10 @@
    "format": "mcq",
    "prompt": "Which of these is NOT a main source of carbohydrates?",
    "options": [
-    "Rice",
     "Potatoes",
     "Meat",
-    "Grapes"
+    "Grapes",
+    "Rice"
    ],
    "answer": "Meat",
    "generated": true,
@@ -3462,10 +3462,10 @@
    "format": "mcq",
    "prompt": "Carbohydrates form a source of...... for the body.",
    "options": [
-    "protein",
+    "minerals",
     "energy",
-    "vitamins",
-    "minerals"
+    "protein",
+    "vitamins"
    ],
    "answer": "energy",
    "generated": true,
@@ -3490,10 +3490,10 @@
    "format": "mcq",
    "prompt": "Plant cell walls are made of.......",
    "options": [
-    "protein",
-    "cellulose",
+    "sugar",
     "fat",
-    "sugar"
+    "protein",
+    "cellulose"
    ],
    "answer": "cellulose",
    "generated": true,
@@ -3546,10 +3546,10 @@
    "format": "mcq",
    "prompt": "Excessive use of amino acid supplements can harm.......",
    "options": [
-    "the hair",
-    "the kidneys and the liver",
     "the teeth",
-    "the eyes"
+    "the eyes",
+    "the kidneys and the liver",
+    "the hair"
    ],
    "answer": "the kidneys and the liver",
    "generated": true,
@@ -3574,10 +3574,10 @@
    "format": "mcq",
    "prompt": "Which solution is used to detect protein?",
    "options": [
-    "Iodine solution",
     "Biuret solution",
+    "Salt solution",
     "Lime water",
-    "Salt solution"
+    "Iodine solution"
    ],
    "answer": "Biuret solution",
    "generated": true,
@@ -3602,10 +3602,10 @@
    "format": "mcq",
    "prompt": "What happens when Biuret solution is added to egg whites?",
    "options": [
-    "Nothing happens",
     "It changes colour",
+    "It evaporates",
     "It freezes",
-    "It evaporates"
+    "Nothing happens"
    ],
    "answer": "It changes colour",
    "generated": true,
@@ -3619,10 +3619,10 @@
    "format": "mcq",
    "prompt": "Which food is rich in protein?",
    "options": [
-    "Rice",
-    "Egg whites",
+    "Oil",
     "Sugar",
-    "Oil"
+    "Rice",
+    "Egg whites"
    ],
    "answer": "Egg whites",
    "generated": true,
@@ -3647,10 +3647,10 @@
    "format": "mcq",
    "prompt": "Which nutrient group gives the body energy?",
    "options": [
-    "Water",
     "Carbohydrates",
     "Minerals",
-    "Salts"
+    "Salts",
+    "Water"
    ],
    "answer": "Carbohydrates",
    "generated": true,
@@ -3703,10 +3703,10 @@
    "format": "mcq",
    "prompt": "Why is nutritional chemistry important?",
    "options": [
-    "Because it explains the weather",
-    "Because it helps us understand what our food contains",
     "Because it studies rocks",
-    "Because it measures temperature"
+    "Because it measures temperature",
+    "Because it helps us understand what our food contains",
+    "Because it explains the weather"
    ],
    "answer": "Because it helps us understand what our food contains",
    "generated": true,
@@ -3721,9 +3721,9 @@
    "prompt": "Lesson seven says carbohydrates are a source of energy. Which lesson explains how that energy is released in cells?",
    "options": [
     "Lesson five: chemical reactions",
-    "Lesson eight: cellular respiration",
     "Lesson nine: Earth's surface",
-    "Lesson ten: minerals"
+    "Lesson ten: minerals",
+    "Lesson eight: cellular respiration"
    ],
    "answer": "Lesson eight: cellular respiration",
    "generated": true,
@@ -3737,9 +3737,9 @@
    "format": "mcq",
    "prompt": "Lesson five taught that chemical reactions break and form bonds. Which process in lesson seven is a chemical reaction in the body?",
    "options": [
+    "Boiling water",
     "Melting ice",
     "Digesting carbohydrates to release energy",
-    "Boiling water",
     "Freezing water"
    ],
    "answer": "Digesting carbohydrates to release energy",
@@ -3766,9 +3766,9 @@
    "prompt": "Van Helmont's experiment demonstrated the importance of factor (X) in plant growth. What is factor (X)?",
    "options": [
     "Soil",
-    "Water",
     "Carbon dioxide",
-    "Sunlight"
+    "Sunlight",
+    "Water"
    ],
    "answer": "Water",
    "generated": true,
@@ -3782,10 +3782,10 @@
    "format": "mcq",
    "prompt": "Photosynthesis is represented by the following balanced equation: X + 6CO2 → Y + 6O2. Which of the following identifies (X) and (Y)?",
    "options": [
-    "(X): 6CO2, (Y): 6CH4O",
     "(X): 6C6H12O6, (Y): 6H2O",
-    "(X): 6H2O, (Y): C6H12O6",
-    "(X): C6H12O6, (Y): 6H2O"
+    "(X): C6H12O6, (Y): 6H2O",
+    "(X): 6CO2, (Y): 6CH4O",
+    "(X): 6H2O, (Y): C6H12O6"
    ],
    "answer": "(X): 6H2O, (Y): C6H12O6",
    "generated": true,
@@ -3801,8 +3801,8 @@
    "options": [
     "proteins and fats only",
     "proteins that act as catalysts",
-    "fats only",
-    "fats that act as catalysts"
+    "fats that act as catalysts",
+    "fats only"
    ],
    "answer": "proteins that act as catalysts",
    "generated": true,
@@ -3816,10 +3816,10 @@
    "format": "mcq",
    "prompt": "(X) is composed of the structural units (Y) which on their membranes the reactions (Z) take place. Which of the following is correct?",
    "options": [
-    "(X) Granum, (Y) Thylakoids, (Z) Light dependent",
-    "(X) Granum, (Y) Thylakoids, (Z) Light independent",
     "(X) Stroma, (Y) Stroma, (Z) Light dependent",
-    "(X) Stroma, (Y) Stroma, (Z) Light independent"
+    "(X) Stroma, (Y) Stroma, (Z) Light independent",
+    "(X) Granum, (Y) Thylakoids, (Z) Light independent",
+    "(X) Granum, (Y) Thylakoids, (Z) Light dependent"
    ],
    "answer": "(X) Granum, (Y) Thylakoids, (Z) Light dependent",
    "generated": true,
@@ -3834,9 +3834,9 @@
    "prompt": "Lesson eight explains cellular respiration. Which gas does photosynthesis in lesson seven produce that respiration uses?",
    "options": [
     "Carbon dioxide",
+    "Hydrogen",
     "Oxygen",
-    "Nitrogen",
-    "Hydrogen"
+    "Nitrogen"
    ],
    "answer": "Oxygen",
    "generated": true,
@@ -3851,9 +3851,9 @@
    "prompt": "Lesson seven teaches photosynthesis and lesson eight teaches respiration. Which happens only in the daytime?",
    "options": [
     "Respiration",
+    "Neither",
     "Photosynthesis",
-    "Both",
-    "Neither"
+    "Both"
    ],
    "answer": "Photosynthesis",
    "generated": true,
@@ -3890,9 +3890,9 @@
    "prompt": "In the practical activity, which material was used to extract chlorophyll?",
    "options": [
     "Water",
+    "Vinegar",
     "Ethyl alcohol",
-    "Oil",
-    "Vinegar"
+    "Oil"
    ],
    "answer": "Ethyl alcohol",
    "generated": true,
@@ -3906,10 +3906,10 @@
    "format": "mcq",
    "prompt": "Which plant material was used in the chlorophyll activity?",
    "options": [
+    "Onion bulbs",
     "Carrot roots",
     "Spinach leaves",
-    "Potato tubers",
-    "Onion bulbs"
+    "Potato tubers"
    ],
    "answer": "Spinach leaves",
    "generated": true,
@@ -3934,10 +3934,10 @@
    "format": "mcq",
    "prompt": "Light independent reactions.......",
    "options": [
-    "need light directly",
     "do not depend on the presence of light",
+    "happen in the roots",
     "happen only at night",
-    "happen in the roots"
+    "need light directly"
    ],
    "answer": "do not depend on the presence of light",
    "generated": true,
@@ -3963,8 +3963,8 @@
    "prompt": "Where are the light dependent reactions located?",
    "options": [
     "In the stroma",
-    "On the thylakoid membranes",
     "In the nucleus",
+    "On the thylakoid membranes",
     "In the mitochondria"
    ],
    "answer": "On the thylakoid membranes",
@@ -3990,10 +3990,10 @@
    "format": "mcq",
    "prompt": "Enzymes in the stroma work as.......",
    "options": [
-    "sources of light",
-    "catalysts that increase the rate of reactions",
+    "pigments",
     "sugars",
-    "pigments"
+    "sources of light",
+    "catalysts that increase the rate of reactions"
    ],
    "answer": "catalysts that increase the rate of reactions",
    "generated": true,
@@ -4019,9 +4019,9 @@
    "prompt": "Chlorophyll is needed for starch formation. What evidence supports this?",
    "options": [
     "Iodine turns blue everywhere",
-    "Iodine turns dark blue only in the green areas of a variegated leaf",
     "Iodine never changes colour",
-    "The leaf becomes red"
+    "The leaf becomes red",
+    "Iodine turns dark blue only in the green areas of a variegated leaf"
    ],
    "answer": "Iodine turns dark blue only in the green areas of a variegated leaf",
    "generated": true,
@@ -4035,10 +4035,10 @@
    "format": "mcq",
    "prompt": "What evidence shows that light is needed for starch formation?",
    "options": [
-    "The leaf grows faster",
-    "Iodine does not change colour in the area covered by tape",
     "The leaf turns yellow",
-    "The leaf falls off"
+    "The leaf falls off",
+    "Iodine does not change colour in the area covered by tape",
+    "The leaf grows faster"
    ],
    "answer": "Iodine does not change colour in the area covered by tape",
    "generated": true,
@@ -4063,10 +4063,10 @@
    "format": "mcq",
    "prompt": "Which leaf was used to show that chlorophyll is needed for starch formation?",
    "options": [
-    "A dry leaf",
     "A variegated leaf",
-    "A plastic leaf",
-    "A boiled leaf"
+    "A dry leaf",
+    "A boiled leaf",
+    "A plastic leaf"
    ],
    "answer": "A variegated leaf",
    "generated": true,
@@ -4092,9 +4092,9 @@
    "prompt": "Van Helmont's experiment demonstrated the importance of which factor in plant growth?",
    "options": [
     "Soil",
+    "Air",
     "Water",
-    "Sunlight",
-    "Air"
+    "Sunlight"
    ],
    "answer": "Water",
    "generated": true,
@@ -4119,10 +4119,10 @@
    "format": "mcq",
    "prompt": "Which gas is released during photosynthesis?",
    "options": [
-    "Carbon dioxide",
+    "Hydrogen",
     "Oxygen",
     "Nitrogen",
-    "Hydrogen"
+    "Carbon dioxide"
    ],
    "answer": "Oxygen",
    "generated": true,
@@ -4148,9 +4148,9 @@
    "prompt": "Photosynthesis takes place in the.......",
    "options": [
     "mitochondrion",
-    "chloroplast",
     "nucleus",
-    "vacuole"
+    "vacuole",
+    "chloroplast"
    ],
    "answer": "chloroplast",
    "generated": true,
@@ -4175,10 +4175,10 @@
    "format": "mcq",
    "prompt": "Light dependent reactions need.......",
    "options": [
-    "only darkness",
     "light",
-    "only water",
-    "only carbon dioxide"
+    "only darkness",
+    "only carbon dioxide",
+    "only water"
    ],
    "answer": "light",
    "generated": true,
@@ -4204,9 +4204,9 @@
    "prompt": "Which statement about the stroma is TRUE?",
    "options": [
     "It contains chlorophyll only",
+    "It has no enzymes",
     "It is where light independent reactions happen",
-    "It is outside the chloroplast",
-    "It has no enzymes"
+    "It is outside the chloroplast"
    ],
    "answer": "It is where light independent reactions happen",
    "generated": true,
@@ -4231,8 +4231,8 @@
    "format": "mcq",
    "prompt": "Why does the covered part of a leaf not turn blue with iodine?",
    "options": [
-    "Because it was wet",
     "Because light could not reach it, so no starch formed",
+    "Because it was wet",
     "Because it was old",
     "Because it had no water"
    ],
@@ -4259,10 +4259,10 @@
    "format": "mcq",
    "prompt": "Which is a factor affecting the rate of photosynthesis?",
    "options": [
-    "Soil colour",
+    "Leaf shape",
     "Light intensity",
-    "Pot size",
-    "Leaf shape"
+    "Soil colour",
+    "Pot size"
    ],
    "answer": "Light intensity",
    "generated": true,
@@ -4287,10 +4287,10 @@
    "format": "mcq",
    "prompt": "Which sequence is correct?",
    "options": [
-    "Glucose is absorbed by chlorophyll",
-    "Light is absorbed by chlorophyll, then reactions produce glucose and oxygen",
     "Oxygen is absorbed by chlorophyll",
-    "Carbon dioxide is produced by chlorophyll"
+    "Glucose is absorbed by chlorophyll",
+    "Carbon dioxide is produced by chlorophyll",
+    "Light is absorbed by chlorophyll, then reactions produce glucose and oxygen"
    ],
    "answer": "Light is absorbed by chlorophyll, then reactions produce glucose and oxygen",
    "generated": true,
@@ -4304,8 +4304,8 @@
    "format": "mcq",
    "prompt": "Cellular respiration takes place mainly in the.......",
    "options": [
-    "nucleus",
     "mitochondria",
+    "nucleus",
     "cell wall",
     "vacuole"
    ],
@@ -4333,9 +4333,9 @@
    "prompt": "The matrix contains.......",
    "options": [
     "only water",
-    "enzymes that catalyse the reactions inside the mitochondrion",
+    "sugar only",
     "DNA only",
-    "sugar only"
+    "enzymes that catalyse the reactions inside the mitochondrion"
    ],
    "answer": "enzymes that catalyse the reactions inside the mitochondrion",
    "generated": true,
@@ -4360,10 +4360,10 @@
    "format": "mcq",
    "prompt": "The folds of the inner membrane of the mitochondrion increase its.......",
    "options": [
-    "volume",
-    "surface area",
     "mass",
-    "colour"
+    "colour",
+    "volume",
+    "surface area"
    ],
    "answer": "surface area",
    "generated": true,
@@ -4377,10 +4377,10 @@
    "format": "mcq",
    "prompt": "Why do the folds of the inner membrane increase energy production?",
    "options": [
-    "Because they store water",
-    "Because they increase the surface area for the reactions",
     "Because they block oxygen",
-    "Because they cool the cell"
+    "Because they cool the cell",
+    "Because they store water",
+    "Because they increase the surface area for the reactions"
    ],
    "answer": "Because they increase the surface area for the reactions",
    "generated": true,
@@ -4405,10 +4405,10 @@
    "format": "mcq",
    "prompt": "During respiration, plants.......",
    "options": [
-    "take in carbon dioxide and release oxygen",
     "take in oxygen and release carbon dioxide",
     "take in nitrogen",
-    "release nothing"
+    "release nothing",
+    "take in carbon dioxide and release oxygen"
    ],
    "answer": "take in oxygen and release carbon dioxide",
    "generated": true,
@@ -4422,10 +4422,10 @@
    "format": "mcq",
    "prompt": "Photosynthesis in plants happens.......",
    "options": [
+    "only in winter",
     "day and night",
-    "during the daytime only",
     "at night only",
-    "only in winter"
+    "during the daytime only"
    ],
    "answer": "during the daytime only",
    "generated": true,
@@ -4439,9 +4439,9 @@
    "format": "mcq",
    "prompt": "Respiration in plants happens.......",
    "options": [
-    "daytime only",
-    "day and night",
     "at night only",
+    "day and night",
+    "daytime only",
     "only when it rains"
    ],
    "answer": "day and night",
@@ -4469,8 +4469,8 @@
    "options": [
     "Respiration",
     "Photosynthesis",
-    "Digestion",
-    "Excretion"
+    "Excretion",
+    "Digestion"
    ],
    "answer": "Photosynthesis",
    "generated": true,
@@ -4507,9 +4507,9 @@
    "prompt": "Metabolism includes.......",
    "options": [
     "only anabolism",
+    "photosynthesis only",
     "anabolism and catabolism",
-    "only catabolism",
-    "photosynthesis only"
+    "only catabolism"
    ],
    "answer": "anabolism and catabolism",
    "generated": true,
@@ -4545,10 +4545,10 @@
    "format": "mcq",
    "prompt": "Anabolism is the process in which.......",
    "options": [
-    "energy is released by breaking molecules",
     "energy is consumed to build large complex molecules",
     "oxygen is produced",
-    "water is split"
+    "water is split",
+    "energy is released by breaking molecules"
    ],
    "answer": "energy is consumed to build large complex molecules",
    "generated": true,
@@ -4563,9 +4563,9 @@
    "prompt": "Catabolism is the process in which.......",
    "options": [
     "large molecules are built",
-    "large molecules are broken down and energy is released",
+    "glucose is stored",
     "light is absorbed",
-    "glucose is stored"
+    "large molecules are broken down and energy is released"
    ],
    "answer": "large molecules are broken down and energy is released",
    "generated": true,
@@ -4581,8 +4581,8 @@
    "options": [
     "catabolism",
     "anabolism",
-    "respiration",
-    "photosynthesis"
+    "photosynthesis",
+    "respiration"
    ],
    "answer": "anabolism",
    "generated": true,
@@ -4598,8 +4598,8 @@
    "options": [
     "catabolism",
     "anabolism",
-    "gas exchange",
-    "excretion"
+    "excretion",
+    "gas exchange"
    ],
    "answer": "anabolism",
    "generated": true,
@@ -4614,9 +4614,9 @@
    "prompt": "Breaking down glucose to release energy is.......",
    "options": [
     "anabolism",
+    "osmosis",
     "catabolism",
-    "photosynthesis",
-    "osmosis"
+    "photosynthesis"
    ],
    "answer": "catabolism",
    "generated": true,
@@ -4642,9 +4642,9 @@
    "prompt": "Which cell organelle is the site of cellular respiration?",
    "options": [
     "Nucleus",
-    "Mitochondrion",
     "Ribosome",
-    "Chloroplast"
+    "Chloroplast",
+    "Mitochondrion"
    ],
    "answer": "Mitochondrion",
    "generated": true,
@@ -4669,10 +4669,10 @@
    "format": "mcq",
    "prompt": "What is the difference between gas exchange and cellular respiration?",
    "options": [
-    "They are the same thing",
     "Gas exchange moves gases; cellular respiration produces energy",
-    "Gas exchange produces energy",
-    "Cellular respiration moves gases"
+    "Cellular respiration moves gases",
+    "They are the same thing",
+    "Gas exchange produces energy"
    ],
    "answer": "Gas exchange moves gases; cellular respiration produces energy",
    "generated": true,
@@ -4697,10 +4697,10 @@
    "format": "mcq",
    "prompt": "Which statement about mitochondria is TRUE?",
    "options": [
-    "All cells have the same number of mitochondria",
-    "Muscle cells contain many mitochondria",
     "Mitochondria have no membrane",
-    "Mitochondria are found in the nucleus"
+    "All cells have the same number of mitochondria",
+    "Mitochondria are found in the nucleus",
+    "Muscle cells contain many mitochondria"
    ],
    "answer": "Muscle cells contain many mitochondria",
    "generated": true,
@@ -4725,9 +4725,9 @@
    "format": "mcq",
    "prompt": "Breaking bonds in glucose and forming new bonds is accompanied by.......",
    "options": [
-    "the absorption of light",
     "the release of energy",
     "the loss of oxygen",
+    "the absorption of light",
     "the formation of water only"
    ],
    "answer": "the release of energy",
@@ -4742,10 +4742,10 @@
    "format": "mcq",
    "prompt": "Which process releases energy in the cell?",
    "options": [
-    "Photosynthesis",
-    "Cellular respiration",
+    "Anabolism only",
     "Gas exchange",
-    "Anabolism only"
+    "Cellular respiration",
+    "Photosynthesis"
    ],
    "answer": "Cellular respiration",
    "generated": true,
@@ -4759,10 +4759,10 @@
    "format": "mcq",
    "prompt": "Which of these is an anabolic process?",
    "options": [
-    "Digesting food into glucose",
-    "Building proteins from amino acids",
     "Burning glucose for energy",
-    "Breaking down fats"
+    "Building proteins from amino acids",
+    "Breaking down fats",
+    "Digesting food into glucose"
    ],
    "answer": "Building proteins from amino acids",
    "generated": true,
@@ -4787,10 +4787,10 @@
    "format": "mcq",
    "prompt": "Lesson seven described glucose as a product of photosynthesis. Which process in lesson eight breaks down that glucose?",
    "options": [
+    "Anabolism",
     "Photosynthesis",
-    "Cellular respiration",
     "Gas exchange",
-    "Anabolism"
+    "Cellular respiration"
    ],
    "answer": "Cellular respiration",
    "generated": true,
@@ -4804,10 +4804,10 @@
    "format": "mcq",
    "prompt": "Lesson six taught chemical equations. Which equation belongs to lesson eight?",
    "options": [
-    "PCl3 + 4H2O → H3PO4 + 5HCl",
     "Glucose + oxygen → carbon dioxide + water + energy",
     "CH4 + 2O2 → CO2 + 2H2O",
-    "H2 + N2 → NH3"
+    "H2 + N2 → NH3",
+    "PCl3 + 4H2O → H3PO4 + 5HCl"
    ],
    "answer": "Glucose + oxygen → carbon dioxide + water + energy",
    "generated": true,
@@ -4832,10 +4832,10 @@
    "format": "mcq",
    "prompt": "Among the slow geological movements inside Earth are...............",
    "options": [
-    "earthquakes",
-    "volcanic eruptions",
     "convergence of tectonic plates",
-    "weathering of rocks"
+    "volcanic eruptions",
+    "weathering of rocks",
+    "earthquakes"
    ],
    "answer": "convergence of tectonic plates",
    "generated": true,
@@ -4850,8 +4850,8 @@
    "prompt": "All the following are correct statements about the Red Sea, except...............",
    "options": [
     "it was formed by the convergence of two oceanic plates",
-    "it was formed by the divergence of two continental plates",
     "it contains an abundance of red algae",
+    "it was formed by the divergence of two continental plates",
     "it may turn into an ocean in the future"
    ],
    "answer": "it was formed by the convergence of two oceanic plates",
@@ -4867,9 +4867,9 @@
    "prompt": "Some rocks on the west coast of Africa and the east coast of South America contain similar remains of ancient organisms, suggesting that they both were...............",
    "options": [
     "part of an ancient ocean",
+    "a forest area in ancient times",
     "a single mass in ancient times",
-    "located near the North Pole",
-    "a forest area in ancient times"
+    "located near the North Pole"
    ],
    "answer": "a single mass in ancient times",
    "generated": true,
@@ -4884,9 +4884,9 @@
    "prompt": "All the following are natural phenomena that cause changes in Earth's surface, except...............",
    "options": [
     "volcanic eruptions",
-    "the aurora borealis",
     "meteorites",
-    "earthquakes"
+    "earthquakes",
+    "the aurora borealis"
    ],
    "answer": "the aurora borealis",
    "generated": true,
@@ -4912,8 +4912,8 @@
    "prompt": "Who proposed the continental drift hypothesis?",
    "options": [
     "Isaac Newton",
-    "Alfred Wegener",
     "Charles Darwin",
+    "Alfred Wegener",
     "Ahmed Zewail"
    ],
    "answer": "Alfred Wegener",
@@ -4939,9 +4939,9 @@
    "format": "mcq",
    "prompt": "The continental drift hypothesis explains.......",
    "options": [
+    "why the sea is salty",
     "how earthquakes are measured",
     "how the shape of the world map changed over time",
-    "why the sea is salty",
     "how mountains are named"
    ],
    "answer": "how the shape of the world map changed over time",
@@ -4957,8 +4957,8 @@
    "prompt": "The Red Sea was named for.......",
    "options": [
     "its red fish",
-    "the abundance of red algae and the red mountains on its shores",
     "its hot water",
+    "the abundance of red algae and the red mountains on its shores",
     "the red sand only"
    ],
    "answer": "the abundance of red algae and the red mountains on its shores",
@@ -4973,10 +4973,10 @@
    "format": "mcq",
    "prompt": "Convergent movement means the plates move.......",
    "options": [
-    "away from each other",
-    "towards each other",
+    "upwards",
     "sideways past each other",
-    "upwards"
+    "towards each other",
+    "away from each other"
    ],
    "answer": "towards each other",
    "generated": true,
@@ -5001,10 +5001,10 @@
    "format": "mcq",
    "prompt": "Convergent movement happens because of.......",
    "options": [
-    "wind",
     "a downward convection current",
-    "rain",
-    "the moon"
+    "the moon",
+    "wind",
+    "rain"
    ],
    "answer": "a downward convection current",
    "generated": true,
@@ -5029,10 +5029,10 @@
    "format": "mcq",
    "prompt": "Earthquakes are.......",
    "options": [
+    "volcanic eruptions only",
     "slow movements of the sea",
-    "rapid, successive natural tremors in Earth's crust",
     "changes in the weather",
-    "volcanic eruptions only"
+    "rapid, successive natural tremors in Earth's crust"
    ],
    "answer": "rapid, successive natural tremors in Earth's crust",
    "generated": true,
@@ -5058,8 +5058,8 @@
    "prompt": "What causes the energy stored in rocks before an earthquake?",
    "options": [
     "Rain",
-    "The movement of tectonic plates",
     "Wind",
+    "The movement of tectonic plates",
     "Sunlight"
    ],
    "answer": "The movement of tectonic plates",
@@ -5074,10 +5074,10 @@
    "format": "mcq",
    "prompt": "When rocks break, the stored energy is released.......",
    "options": [
-    "in the middle of the ocean",
     "at the boundaries of the plates",
-    "in the atmosphere",
-    "in rivers"
+    "in the middle of the ocean",
+    "in rivers",
+    "in the atmosphere"
    ],
    "answer": "at the boundaries of the plates",
    "generated": true,
@@ -5102,10 +5102,10 @@
    "format": "mcq",
    "prompt": "Which of these is an effect of strong earthquakes?",
    "options": [
-    "Rainbows",
-    "Tsunamis",
     "Snow",
-    "Fog"
+    "Fog",
+    "Rainbows",
+    "Tsunamis"
    ],
    "answer": "Tsunamis",
    "generated": true,
@@ -5130,10 +5130,10 @@
    "format": "mcq",
    "prompt": "Which of these can earthquakes cause on land?",
    "options": [
-    "Rain",
-    "Landslides",
     "Wind",
-    "Clouds"
+    "Landslides",
+    "Clouds",
+    "Rain"
    ],
    "answer": "Landslides",
    "generated": true,
@@ -5158,10 +5158,10 @@
    "format": "mcq",
    "prompt": "Why are some earthquakes not felt by humans?",
    "options": [
-    "Because they happen at night",
+    "Because they last a second",
     "Because they are weak",
     "Because they happen in the sea",
-    "Because they last a second"
+    "Because they happen at night"
    ],
    "answer": "Because they are weak",
    "generated": true,
@@ -5175,10 +5175,10 @@
    "format": "mcq",
    "prompt": "Which is a material loss caused by strong earthquakes?",
    "options": [
-    "Growth of plants",
     "Collapse of buildings",
-    "Rise of temperature",
-    "Formation of clouds"
+    "Growth of plants",
+    "Formation of clouds",
+    "Rise of temperature"
    ],
    "answer": "Collapse of buildings",
    "generated": true,
@@ -5203,9 +5203,9 @@
    "format": "mcq",
    "prompt": "The Red Sea is between.......",
    "options": [
+    "Asia and America",
     "Europe and Africa",
     "Africa and Asia",
-    "Asia and America",
     "Africa and America"
    ],
    "answer": "Africa and Asia",
@@ -5220,10 +5220,10 @@
    "format": "mcq",
    "prompt": "Which process explains how the world map changed over millions of years?",
    "options": [
+    "Condensation",
     "Photosynthesis",
     "Continental drift",
-    "Respiration",
-    "Condensation"
+    "Respiration"
    ],
    "answer": "Continental drift",
    "generated": true,
@@ -5248,10 +5248,10 @@
    "format": "mcq",
    "prompt": "Which is NOT an effect of strong earthquakes?",
    "options": [
-    "Tsunamis",
-    "Landslides",
+    "Cracks in the Earth",
     "Formation of rain",
-    "Cracks in the Earth"
+    "Landslides",
+    "Tsunamis"
    ],
    "answer": "Formation of rain",
    "generated": true,
@@ -5276,10 +5276,10 @@
    "format": "mcq",
    "prompt": "What does a plate do when it subducts?",
    "options": [
-    "It rises above another plate",
+    "It melts completely",
     "It slides under another plate",
-    "It stops moving",
-    "It melts completely"
+    "It rises above another plate",
+    "It stops moving"
    ],
    "answer": "It slides under another plate",
    "generated": true,
@@ -5304,10 +5304,10 @@
    "format": "mcq",
    "prompt": "Which statement about tectonic earthquakes is TRUE?",
    "options": [
-    "They form only in the sea",
     "They form at plate boundaries when rocks break",
+    "They happen only at night",
     "They are caused by wind",
-    "They happen only at night"
+    "They form only in the sea"
    ],
    "answer": "They form at plate boundaries when rocks break",
    "generated": true,
@@ -5333,9 +5333,9 @@
    "prompt": "Lesson nine describes weathering and erosion. Which lesson explains how these processes form soil?",
    "options": [
     "Lesson eight: cellular respiration",
+    "Lesson three: heat transfer",
     "Lesson ten: formation of minerals and soil",
-    "Lesson five: chemical reactions",
-    "Lesson three: heat transfer"
+    "Lesson five: chemical reactions"
    ],
    "answer": "Lesson ten: formation of minerals and soil",
    "generated": true,
@@ -5351,8 +5351,8 @@
    "options": [
     "Landslides",
     "Rusting of rocks",
-    "Earthquake cracks",
-    "Tsunamis"
+    "Tsunamis",
+    "Earthquake cracks"
    ],
    "answer": "Rusting of rocks",
    "generated": true,
@@ -5377,10 +5377,10 @@
    "format": "mcq",
    "prompt": "The most widespread group of minerals in Earth's crust is...............",
    "options": [
+    "silicates",
     "carbonates",
-    "oxides",
     "phosphates",
-    "silicates"
+    "oxides"
    ],
    "answer": "silicates",
    "generated": true,
@@ -5394,10 +5394,10 @@
    "format": "mcq",
    "prompt": "The mineral pyroxene contains relatively high proportions of the two elements...............",
    "options": [
+    "potassium and sodium",
     "magnesium and iron",
-    "magnesium and copper",
     "copper and iron",
-    "potassium and sodium"
+    "magnesium and copper"
    ],
    "answer": "magnesium and iron",
    "generated": true,
@@ -5412,9 +5412,9 @@
    "prompt": "What is the property which describes a mineral as opaque?",
    "options": [
     "Colour",
+    "Scratch",
     "Luster",
-    "Transparency",
-    "Scratch"
+    "Transparency"
    ],
    "answer": "Transparency",
    "generated": true,
@@ -5428,9 +5428,9 @@
    "format": "mcq",
    "prompt": "When silica-rich magma solidifies, it forms...............",
    "options": [
-    "olivine",
     "quartz",
     "pyroxene",
+    "olivine",
     "hematite"
    ],
    "answer": "quartz",
@@ -5479,8 +5479,8 @@
    "prompt": "A mineral has.......",
    "options": [
     "no structure",
-    "a crystalline structure and a specific chemical composition",
     "only water",
+    "a crystalline structure and a specific chemical composition",
     "no fixed composition"
    ],
    "answer": "a crystalline structure and a specific chemical composition",
@@ -5506,9 +5506,9 @@
    "format": "mcq",
    "prompt": "What leads to the formation of soil?",
    "options": [
+    "Rain only",
     "Volcanic eruptions only",
     "Weathering and erosion of rocks",
-    "Rain only",
     "Wind only"
    ],
    "answer": "Weathering and erosion of rocks",
@@ -5523,10 +5523,10 @@
    "format": "mcq",
    "prompt": "Sulphur is an example of a mineral that exists as.......",
    "options": [
-    "a compound",
-    "an element",
     "a mixture",
-    "a solution"
+    "an element",
+    "a solution",
+    "a compound"
    ],
    "answer": "an element",
    "generated": true,
@@ -5540,10 +5540,10 @@
    "format": "mcq",
    "prompt": "Hematite is an example of a mineral that exists as.......",
    "options": [
-    "an element",
     "a compound",
-    "a gas",
-    "a liquid"
+    "a liquid",
+    "an element",
+    "a gas"
    ],
    "answer": "a compound",
    "generated": true,
@@ -5568,10 +5568,10 @@
    "format": "mcq",
    "prompt": "Where is hematite widespread in Egypt?",
    "options": [
-    "The Western Desert",
-    "The Eastern Desert",
     "Sinai only",
-    "The Nile Delta"
+    "The Nile Delta",
+    "The Western Desert",
+    "The Eastern Desert"
    ],
    "answer": "The Eastern Desert",
    "generated": true,
@@ -5585,10 +5585,10 @@
    "format": "mcq",
    "prompt": "Minerals can form from.......",
    "options": [
-    "rain only",
-    "the crystallization of solutions from hydrothermal vents",
     "wind only",
-    "melting ice"
+    "melting ice",
+    "rain only",
+    "the crystallization of solutions from hydrothermal vents"
    ],
    "answer": "the crystallization of solutions from hydrothermal vents",
    "generated": true,
@@ -5614,9 +5614,9 @@
    "prompt": "The most common and important solvent is.......",
    "options": [
     "oil",
-    "water",
     "alcohol",
-    "air"
+    "air",
+    "water"
    ],
    "answer": "water",
    "generated": true,
@@ -5642,8 +5642,8 @@
    "prompt": "Which salt was used in the crystallization activity?",
    "options": [
     "Sodium chloride",
-    "Sodium acetate",
     "Potassium nitrate",
+    "Sodium acetate",
     "Calcium carbonate"
    ],
    "answer": "Sodium acetate",
@@ -5669,10 +5669,10 @@
    "format": "mcq",
    "prompt": "Which of these is a mineral?",
    "options": [
-    "Water",
+    "Wood",
     "Sulphur",
-    "Air",
-    "Wood"
+    "Water",
+    "Air"
    ],
    "answer": "Sulphur",
    "generated": true,
@@ -5698,9 +5698,9 @@
    "prompt": "Which statement about minerals is TRUE?",
    "options": [
     "They have no fixed composition",
-    "They have a specific chemical composition",
+    "They are made by humans",
     "They are always liquids",
-    "They are made by humans"
+    "They have a specific chemical composition"
    ],
    "answer": "They have a specific chemical composition",
    "generated": true,
@@ -5725,10 +5725,10 @@
    "format": "mcq",
    "prompt": "The crystalline structure of a mineral means.......",
    "options": [
-    "it is always transparent",
-    "its atoms are arranged in an ordered pattern",
     "it is always soft",
-    "it has no shape"
+    "it has no shape",
+    "it is always transparent",
+    "its atoms are arranged in an ordered pattern"
    ],
    "answer": "its atoms are arranged in an ordered pattern",
    "generated": true,
@@ -5770,10 +5770,10 @@
    "format": "mcq",
    "prompt": "Oil production over time shows.......",
    "options": [
-    "a constant level",
+    "a decrease from the start",
     "an increase followed by a decline as oil is depleted",
-    "no change",
-    "a decrease from the start"
+    "a constant level",
+    "no change"
    ],
    "answer": "an increase followed by a decline as oil is depleted",
    "generated": true,
@@ -5799,9 +5799,9 @@
    "prompt": "What happens to the price of oil when production falls?",
    "options": [
     "It falls",
-    "It tends to rise",
+    "It becomes zero",
     "It stays the same",
-    "It becomes zero"
+    "It tends to rise"
    ],
    "answer": "It tends to rise",
    "generated": true,
@@ -5826,10 +5826,10 @@
    "format": "mcq",
    "prompt": "Which is a compound mineral?",
    "options": [
-    "Sulphur",
+    "Copper",
     "Hematite",
     "Gold",
-    "Copper"
+    "Sulphur"
    ],
    "answer": "Hematite",
    "generated": true,
@@ -5854,10 +5854,10 @@
    "format": "mcq",
    "prompt": "Which process forms soil from rocks?",
    "options": [
-    "Crystallization",
+    "Condensation",
     "Weathering and erosion",
     "Melting",
-    "Condensation"
+    "Crystallization"
    ],
    "answer": "Weathering and erosion",
    "generated": true,
@@ -5882,10 +5882,10 @@
    "format": "mcq",
    "prompt": "Which of these is NOT a property of minerals?",
    "options": [
-    "Naturally occurring",
     "Inorganic",
-    "Crystalline structure",
-    "Being made by humans"
+    "Being made by humans",
+    "Naturally occurring",
+    "Crystalline structure"
    ],
    "answer": "Being made by humans",
    "generated": true,
@@ -5899,10 +5899,10 @@
    "format": "mcq",
    "prompt": "Lesson ten says rocks are made of minerals. Which lesson explains how rocks on Earth's surface break down?",
    "options": [
+    "Lesson one: states of matter",
     "Lesson nine: changes in Earth's surface",
     "Lesson eight: cellular respiration",
-    "Lesson five: chemical reactions",
-    "Lesson one: states of matter"
+    "Lesson five: chemical reactions"
    ],
    "answer": "Lesson nine: changes in Earth's surface",
    "generated": true,
@@ -5916,10 +5916,10 @@
    "format": "mcq",
    "prompt": "Lesson ten explains crystallization from solutions. Which lesson taught that water is the most common solvent?",
    "options": [
-    "Lesson one on fluids",
-    "Lesson ten itself, and lesson one on fluids",
+    "Lesson nine on earthquakes",
     "Lesson six on equations",
-    "Lesson nine on earthquakes"
+    "Lesson ten itself, and lesson one on fluids",
+    "Lesson one on fluids"
    ],
    "answer": "Lesson ten itself, and lesson one on fluids",
    "generated": true,

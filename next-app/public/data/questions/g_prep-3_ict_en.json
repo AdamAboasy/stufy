@@ -8,10 +8,10 @@
    "format": "mcq",
    "prompt": "Computational thinking is best described as:",
    "options": [
+    "A social media application",
     "A systematic way of thinking that helps solve problems like a computer",
-    "A programming language used to build apps",
     "A type of computer hardware",
-    "A social media application"
+    "A programming language used to build apps"
    ],
    "answer": "A systematic way of thinking that helps solve problems like a computer",
    "generated": true,
@@ -34,10 +34,10 @@
    "format": "mcq",
    "prompt": "Which computational thinking step means breaking a large problem into smaller parts?",
    "options": [
-    "Problem decomposition",
+    "Algorithm design",
     "Pattern recognition",
-    "Abstraction",
-    "Algorithm design"
+    "Problem decomposition",
+    "Abstraction"
    ],
    "answer": "Problem decomposition",
    "generated": true,
@@ -52,8 +52,8 @@
    "options": [
     "A set of ordered and logical steps for solving a specific problem",
     "A computer screen shape",
-    "A file format for images",
-    "A type of network cable"
+    "A type of network cable",
+    "A file format for images"
    ],
    "answer": "A set of ordered and logical steps for solving a specific problem",
    "generated": true,
@@ -76,10 +76,10 @@
    "format": "mcq",
    "prompt": "Which shape in a flowchart is used for input and output?",
    "options": [
-    "Parallelogram",
-    "Oval",
+    "Diamond",
     "Rectangle",
-    "Diamond"
+    "Parallelogram",
+    "Oval"
    ],
    "answer": "Parallelogram",
    "generated": true,
@@ -92,10 +92,10 @@
    "format": "mcq",
    "prompt": "A string in Python is:",
    "options": [
-    "A sequence of characters enclosed in double or single quotes",
-    "A number used for arithmetic",
     "A type of loop",
-    "A function that adds two numbers"
+    "A number used for arithmetic",
+    "A function that adds two numbers",
+    "A sequence of characters enclosed in double or single quotes"
    ],
    "answer": "A sequence of characters enclosed in double or single quotes",
    "generated": true,
@@ -118,10 +118,10 @@
    "format": "mcq",
    "prompt": "What does text[-1] return for text = \"hello\"?",
    "options": [
-    "o",
     "h",
     "e",
-    "An error"
+    "An error",
+    "o"
    ],
    "answer": "o",
    "generated": true,
@@ -134,10 +134,10 @@
    "format": "mcq",
    "prompt": "A function is:",
    "options": [
-    "A set of instructions written once and used many times in a program",
-    "A variable that stores one value",
+    "A list of strings",
     "A kind of error message",
-    "A list of strings"
+    "A variable that stores one value",
+    "A set of instructions written once and used many times in a program"
    ],
    "answer": "A set of instructions written once and used many times in a program",
    "generated": true,
@@ -160,9 +160,9 @@
    "format": "mcq",
    "prompt": "In the Python definition def add_numbers(a, b):, what are a and b?",
    "options": [
-    "Parameters of the function",
     "Names of two variables outside the function",
     "Loops inside the function",
+    "Parameters of the function",
     "Strings printed by the function"
    ],
    "answer": "Parameters of the function",
@@ -177,9 +177,9 @@
    "prompt": "Which error appears when the program tries to convert a word into a number with int()?",
    "options": [
     "ValueError",
-    "NameError",
+    "SyntaxError",
     "IndexError",
-    "SyntaxError"
+    "NameError"
    ],
    "answer": "ValueError",
    "generated": true,
@@ -202,10 +202,10 @@
    "format": "mcq",
    "prompt": "What does the except block do in a Python program?",
    "options": [
-    "Runs when an error happens inside try",
-    "Repeats the try block forever",
     "Stops the whole program",
-    "Deletes the user input"
+    "Repeats the try block forever",
+    "Deletes the user input",
+    "Runs when an error happens inside try"
    ],
    "answer": "Runs when an error happens inside try",
    "generated": true,
@@ -218,10 +218,10 @@
    "format": "mcq",
    "prompt": "An artificial intelligence model differs from a traditional program because it:",
    "options": [
-    "Learns from data instead of relying on fixed written commands",
+    "Works only without a computer",
     "Needs no data at all",
-    "Cannot predict anything",
-    "Works only without a computer"
+    "Learns from data instead of relying on fixed written commands",
+    "Cannot predict anything"
    ],
    "answer": "Learns from data instead of relying on fixed written commands",
    "generated": true,
@@ -244,8 +244,8 @@
    "format": "mcq",
    "prompt": "Prediction means estimating an unknown value based on:",
    "options": [
-    "Previous data that contains a pattern",
     "Random guessing without data",
+    "Previous data that contains a pattern",
     "The size of the program file",
     "The colour of the screen"
    ],
@@ -260,10 +260,10 @@
    "format": "mcq",
    "prompt": "The three sources rule for verifying information produced with artificial intelligence puts which source first?",
    "options": [
+    "A scientific journal",
     "The artificial intelligence, used only for an initial idea",
     "A search engine or encyclopedia",
-    "A government website",
-    "A scientific journal"
+    "A government website"
    ],
    "answer": "The artificial intelligence, used only for an initial idea",
    "generated": true,
@@ -286,10 +286,10 @@
    "format": "mcq",
    "prompt": "Why should you check the output of an artificial intelligence application?",
    "options": [
-    "It may quote passages from other works without citing their source",
-    "It never gives any information",
     "It always refuses to answer",
-    "It cannot produce text"
+    "It cannot produce text",
+    "It may quote passages from other works without citing their source",
+    "It never gives any information"
    ],
    "answer": "It may quote passages from other works without citing their source",
    "generated": true,
@@ -304,8 +304,8 @@
    "options": [
     "Legalized gambling",
     "A school exam",
-    "A programming language",
-    "A kind of antivirus software"
+    "A kind of antivirus software",
+    "A programming language"
    ],
    "answer": "Legalized gambling",
    "generated": true,
@@ -328,8 +328,8 @@
    "format": "mcq",
    "prompt": "Which measure is used worldwide to limit the harm of games rated dangerous for children under 18?",
    "options": [
-    "Limiting children's playing time to weekends with a weekly maximum",
     "Giving every child a free copy",
+    "Limiting children's playing time to weekends with a weekly maximum",
     "Removing all games from shops",
     "Allowing unlimited play at school"
    ],
@@ -344,10 +344,10 @@
    "format": "mcq",
    "prompt": "A deepfake is:",
    "options": [
-    "The use of artificial intelligence to make fake images, videos or voices that look real",
-    "A very large computer file",
+    "A programming language for robots",
     "A type of network cable",
-    "A programming language for robots"
+    "A very large computer file",
+    "The use of artificial intelligence to make fake images, videos or voices that look real"
    ],
    "answer": "The use of artificial intelligence to make fake images, videos or voices that look real",
    "generated": true,
@@ -370,10 +370,10 @@
    "format": "mcq",
    "prompt": "What is the job of the Discriminator in GANs technology?",
    "options": [
-    "Detecting whether the data is real or fake",
-    "Creating the fake data",
     "Storing the data in a database",
-    "Printing the data on paper"
+    "Creating the fake data",
+    "Printing the data on paper",
+    "Detecting whether the data is real or fake"
    ],
    "answer": "Detecting whether the data is real or fake",
    "generated": true,
@@ -478,8 +478,8 @@
    "format": "mcq",
    "prompt": "Which of the following represents the first and basic step in computational thinking skills when facing a new problem?",
    "options": [
-    "Pattern Recognition",
     "Problem Decomposition",
+    "Pattern Recognition",
     "Abstraction",
     "Algorithm Design"
    ],
@@ -495,9 +495,9 @@
    "prompt": "What will happen if the user enters a text word such as \"ten\" instead of the number 10 when using the int() function in Python?",
    "options": [
     "It will be successfully converted to the number 10.",
+    "The input will be ignored and the program will continue",
     "The variable will be assigned the value 0.",
-    "A ValueError will occur.",
-    "The input will be ignored and the program will continue"
+    "A ValueError will occur."
    ],
    "answer": "A ValueError will occur.",
    "sourcePage": 16,
@@ -566,10 +566,10 @@
    "format": "mcq",
    "prompt": "Which shape is used to make a decision (condition) in a flowchart?",
    "options": [
-    "Oval",
-    "Rectangle",
+    "Parallelogram",
     "Diamond",
-    "Parallelogram"
+    "Rectangle",
+    "Oval"
    ],
    "answer": "Diamond",
    "sourcePage": 32,
@@ -582,9 +582,9 @@
    "format": "mcq",
    "prompt": "Which Python function is used to sort a list of numbers?",
    "options": [
-    "reverse()",
-    "find()",
     "sort()",
+    "find()",
+    "reverse()",
     "search()"
    ],
    "answer": "sort()",
@@ -656,9 +656,9 @@
    "format": "mcq",
    "prompt": "What is the expected output of the following code?\n\ntext = \"Python\"\nprint(len(text))",
    "options": [
-    "5",
-    "6",
     "7",
+    "6",
+    "5",
     "Program error"
    ],
    "answer": "6",
@@ -672,9 +672,9 @@
    "format": "mcq",
    "prompt": "What is the expected output of the following code?\n\ntext = \"hello\"\nprint(text[-1])",
    "options": [
+    "\"l\"",
     "\"h\"",
     "\"e\"",
-    "\"l\"",
     "\"o\""
    ],
    "answer": "\"o\"",
@@ -689,9 +689,9 @@
    "prompt": "In the list numbers = [10, 20, 30, 40], what value does numbers[2] return?",
    "options": [
     "10",
-    "20",
+    "40",
     "30",
-    "40"
+    "20"
    ],
    "answer": "30",
    "sourcePage": 43,
@@ -774,9 +774,9 @@
    "format": "mcq",
    "prompt": "In the code def greet(name):, what is name?",
    "options": [
-    "The function name",
     "A parameter of the function",
     "A data type",
+    "The function name",
     "A constant value"
    ],
    "answer": "A parameter of the function",
@@ -790,8 +790,8 @@
    "format": "mcq",
    "prompt": "If the function circle_area(10) is called, what is the expected result?",
    "options": [
-    "31.4",
     "78.5",
+    "31.4",
     "314.0",
     "628.0"
    ],
@@ -877,9 +877,9 @@
    "prompt": "Which error appears when the user enters a word instead of a number in int(input())?",
    "options": [
     "TypeError",
-    "NameError",
     "ValueError",
-    "SyntaxError"
+    "SyntaxError",
+    "NameError"
    ],
    "answer": "ValueError",
    "sourcePage": 58,
@@ -892,10 +892,10 @@
    "format": "mcq",
    "prompt": "What is the expected result of the following code?\n\ntry:\n    num = int(\"50\")\n    print(num * 2)\nexcept ValueError:\n    print(\"Wrong input!\")",
    "options": [
-    "Wrong input!",
+    "An error occurs and the program stops",
     "50",
     "100",
-    "An error occurs and the program stops"
+    "Wrong input!"
    ],
    "answer": "100",
    "sourcePage": 60,
@@ -964,10 +964,10 @@
    "format": "mcq",
    "prompt": "In the equation y = 10x + 40, what is the predicted grade when x = 0?",
    "options": [
-    "0",
+    "50",
     "10",
     "40",
-    "50"
+    "0"
    ],
    "answer": "40",
    "sourcePage": 72,
@@ -981,9 +981,9 @@
    "prompt": "In the following code, what is the expected result?\n\ndef predict_grade(x):\n    w = 5\n    b = 10\n    y = w * x + b\n    return y\n\nhours = 3\ngrade = predict_grade(hours)\nprint(grade)",
    "options": [
     "15",
-    "25",
+    "40",
     "35",
-    "40"
+    "25"
    ],
    "answer": "25",
    "sourcePage": 73,
@@ -996,10 +996,10 @@
    "format": "mcq",
    "prompt": "What is meant by the three sources rule when using artificial intelligence?",
    "options": [
-    "Relying only on artificial intelligence as the main source",
-    "Verifying the information through three different sources (AI, a search engine, a book/expert)",
+    "Using three different passwords for each application",
     "Sharing personal data with three different applications",
-    "Using three different passwords for each application"
+    "Verifying the information through three different sources (AI, a search engine, a book/expert)",
+    "Relying only on artificial intelligence as the main source"
    ],
    "answer": "Verifying the information through three different sources (AI, a search engine, a book/expert)",
    "sourcePage": 77,
@@ -1012,9 +1012,9 @@
    "format": "mcq",
    "prompt": "What is the purpose of stating that you used artificial intelligence in your research or writing?",
    "options": [
+    "To obtain higher marks in the examination",
     "To avoid plagiarism and academic theft",
     "To show that you rely entirely on artificial intelligence",
-    "To obtain higher marks in the examination",
     "Because the artificial intelligence always demands it"
    ],
    "answer": "To avoid plagiarism and academic theft",
@@ -1028,9 +1028,9 @@
    "format": "mcq",
    "prompt": "What is the minimum age requirement for using most artificial intelligence applications?",
    "options": [
-    "At least 10 years old",
     "At least 13 years old",
     "At least 21 years old",
+    "At least 10 years old",
     "There is no age requirement"
    ],
    "answer": "At least 13 years old",
@@ -1044,10 +1044,10 @@
    "format": "mcq",
    "prompt": "If you design an image using an artificial intelligence application, who usually owns the intellectual property rights to that image?",
    "options": [
-    "The company that developed the application",
     "The person who designed the image (the user)",
     "Anyone who uses the application",
-    "Nobody owns it"
+    "Nobody owns it",
+    "The company that developed the application"
    ],
    "answer": "The person who designed the image (the user)",
    "sourcePage": 77,
@@ -1060,10 +1060,10 @@
    "format": "mcq",
    "prompt": "What is meant by the right to deletion in the terms of service of artificial intelligence applications?",
    "options": [
-    "Deleting the application from the phone",
+    "Deleting the photographs from the phone's gallery",
     "Deleting the chat history permanently from the application's servers",
     "Deleting your password",
-    "Deleting the photographs from the phone's gallery"
+    "Deleting the application from the phone"
    ],
    "answer": "Deleting the chat history permanently from the application's servers",
    "sourcePage": 78,
@@ -1076,10 +1076,10 @@
    "format": "mcq",
    "prompt": "What helps you avoid «plagiarism» when using artificial intelligence?",
    "options": [
+    "Sharing your password with the application",
     "Copying texts as they are",
     "Not mentioning the sources",
-    "Citation — stating that you used artificial intelligence",
-    "Sharing your password with the application"
+    "Citation — stating that you used artificial intelligence"
    ],
    "answer": "Citation — stating that you used artificial intelligence",
    "sourcePage": 78,
@@ -1092,10 +1092,10 @@
    "format": "mcq",
    "prompt": "Which of the following statements about the role of artificial intelligence in research is correct?",
    "options": [
-    "It is the sole, final authority for information",
-    "It is merely an assisting tool for obtaining initial ideas",
     "It cannot be used in education",
-    "It always guarantees the accuracy of the information"
+    "It is merely an assisting tool for obtaining initial ideas",
+    "It always guarantees the accuracy of the information",
+    "It is the sole, final authority for information"
    ],
    "answer": "It is merely an assisting tool for obtaining initial ideas",
    "sourcePage": 78,
@@ -1108,10 +1108,10 @@
    "format": "mcq",
    "prompt": "Which of the following is a benefit of strategy games?",
    "options": [
-    "Increasing social isolation",
     "Teaching the child to think and to devise alternative plans",
+    "Inciting violence",
     "Merely wasting time",
-    "Inciting violence"
+    "Increasing social isolation"
    ],
    "answer": "Teaching the child to think and to devise alternative plans",
    "sourcePage": 81,
@@ -1124,10 +1124,10 @@
    "format": "mcq",
    "prompt": "What is the role of parental-control tools such as Family Link and Screen Time?",
    "options": [
-    "Increasing playing time",
     "Switching the game off when the set time runs out",
     "Allowing play without restrictions",
-    "Sharing passwords with friends"
+    "Sharing passwords with friends",
+    "Increasing playing time"
    ],
    "answer": "Switching the game off when the set time runs out",
    "sourcePage": 81,
@@ -1140,10 +1140,10 @@
    "format": "mcq",
    "prompt": "What is the best way to protect a child from the negative impact of video games?",
    "options": [
-    "Banning them from playing altogether",
+    "Buying them every new game",
     "Family and community awareness, and managing playing time",
     "Leaving them to play alone",
-    "Buying them every new game"
+    "Banning them from playing altogether"
    ],
    "answer": "Family and community awareness, and managing playing time",
    "sourcePage": 81,
@@ -1172,10 +1172,10 @@
    "format": "mcq",
    "prompt": "Which of the following is one of the global measures to limit the negative impact of video games?",
    "options": [
-    "Allowing play all day long",
-    "Limiting playing time for children and adolescents to a maximum of three hours per week",
+    "Ignoring parental supervision",
     "Encouraging pay-to-win",
-    "Ignoring parental supervision"
+    "Limiting playing time for children and adolescents to a maximum of three hours per week",
+    "Allowing play all day long"
    ],
    "answer": "Limiting playing time for children and adolescents to a maximum of three hours per week",
    "sourcePage": 82,
@@ -1188,10 +1188,10 @@
    "format": "mcq",
    "prompt": "What is the role of parents playing together with their children?",
    "options": [
-    "Only increasing playing time",
     "Building a shared language of dialogue and monitoring the content indirectly",
+    "Reducing the child's interest in playing",
     "Allowing the child to play without restrictions",
-    "Reducing the child's interest in playing"
+    "Only increasing playing time"
    ],
    "answer": "Building a shared language of dialogue and monitoring the content indirectly",
    "sourcePage": 82,
@@ -1204,10 +1204,10 @@
    "format": "mcq",
    "prompt": "What is the purpose of making the child aware that games companies use loot boxes and FOMO tricks?",
    "options": [
+    "Increasing their addiction to games",
     "Encouraging them to buy more games",
     "Helping them understand the commercial tricks and avoid falling into exploitation",
-    "Banning them from playing altogether",
-    "Increasing their addiction to games"
+    "Banning them from playing altogether"
    ],
    "answer": "Helping them understand the commercial tricks and avoid falling into exploitation",
    "sourcePage": 82,
@@ -1290,10 +1290,10 @@
    "format": "mcq",
    "prompt": "How many parts does a GAN system consist of?",
    "options": [
-    "One part",
-    "Two parts",
+    "Four parts",
     "Three parts",
-    "Four parts"
+    "Two parts",
+    "One part"
    ],
    "answer": "Two parts",
    "sourcePage": 87,
@@ -1307,9 +1307,9 @@
    "prompt": "What is the role of the Generator in GANs?",
    "options": [
     "Detecting fake data",
-    "Creating fake data and trying to make it look real",
+    "Deleting suspicious files",
     "Analyzing videos",
-    "Deleting suspicious files"
+    "Creating fake data and trying to make it look real"
    ],
    "answer": "Creating fake data and trying to make it look real",
    "sourcePage": 87,

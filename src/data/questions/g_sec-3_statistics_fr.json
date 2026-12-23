@@ -18,9 +18,9 @@
    "format": "mcq",
    "prompt": "Si une variable augmente et que l'autre variable augmente aussi, la corrélation entre elles est :",
    "options": [
-    "directe (positive)",
+    "nulle",
     "inverse (négative)",
-    "nulle"
+    "directe (positive)"
    ],
    "answer": "directe (positive)",
    "generated": true,
@@ -33,9 +33,9 @@
    "format": "mcq",
    "prompt": "Le coefficient de corrélation S vérifie :",
    "options": [
-    "-1 ≤ S ≤ 1",
+    "S ≥ 1",
     "0 ≤ S ≤ 1",
-    "S ≥ 1"
+    "-1 ≤ S ≤ 1"
    ],
    "answer": "-1 ≤ S ≤ 1",
    "generated": true,
@@ -73,9 +73,9 @@
    "format": "mcq",
    "prompt": "Le diagramme de dispersion est :",
    "options": [
+    "un diagramme en boîte des quartiles",
     "une représentation graphique d'un ensemble de couples ordonnés (x, y) pour décrire la relation entre deux variables",
-    "un tableau de fréquences cumulées",
-    "un diagramme en boîte des quartiles"
+    "un tableau de fréquences cumulées"
    ],
    "answer": "une représentation graphique d'un ensemble de couples ordonnés (x, y) pour décrire la relation entre deux variables",
    "generated": true,
@@ -99,8 +99,8 @@
    "prompt": "La méthode la plus courante pour trouver les meilleures valeurs de la droite de régression s'appelle :",
    "options": [
     "la méthode des moindres carrés",
-    "la méthode des rangs de Spearman",
-    "la méthode du diagramme de dispersion"
+    "la méthode du diagramme de dispersion",
+    "la méthode des rangs de Spearman"
    ],
    "answer": "la méthode des moindres carrés",
    "generated": true,
@@ -113,9 +113,9 @@
    "format": "mcq",
    "prompt": "La régression où la variable dépendante dépend de plus d'une variable indépendante s'appelle :",
    "options": [
+    "la régression non linéaire",
     "la régression multiple",
-    "la régression linéaire simple",
-    "la régression non linéaire"
+    "la régression linéaire simple"
    ],
    "answer": "la régression multiple",
    "generated": true,
@@ -138,8 +138,8 @@
    "format": "mcq",
    "prompt": "Lorsque tous les points se trouvent sur la droite de régression, la valeur du coefficient de corrélation est :",
    "options": [
-    "+1 ou -1",
     "zéro",
+    "+1 ou -1",
     "0,5"
    ],
    "answer": "+1 ou -1",
@@ -163,9 +163,9 @@
    "format": "mcq",
    "prompt": "Dans la représentation tige et feuilles, les feuilles sont rangées :",
    "options": [
-    "par ordre croissant",
     "au hasard",
-    "seulement par ordre décroissant"
+    "seulement par ordre décroissant",
+    "par ordre croissant"
    ],
    "answer": "par ordre croissant",
    "generated": true,
@@ -188,9 +188,9 @@
    "format": "mcq",
    "prompt": "La médiane est :",
    "options": [
-    "la valeur qui se trouve au milieu d'une série de valeurs rangées par ordre croissant ou décroissant",
     "la valeur la plus fréquente de la série",
-    "la différence entre la plus grande et la plus petite valeur"
+    "la différence entre la plus grande et la plus petite valeur",
+    "la valeur qui se trouve au milieu d'une série de valeurs rangées par ordre croissant ou décroissant"
    ],
    "answer": "la valeur qui se trouve au milieu d'une série de valeurs rangées par ordre croissant ou décroissant",
    "generated": true,
@@ -203,8 +203,8 @@
    "format": "mcq",
    "prompt": "Le mode est :",
    "options": [
-    "la valeur la plus fréquente ou la plus commune",
     "la valeur du milieu de la série",
+    "la valeur la plus fréquente ou la plus commune",
     "la différence entre la plus grande et la plus petite valeur"
    ],
    "answer": "la valeur la plus fréquente ou la plus commune",
@@ -238,9 +238,9 @@
    "format": "mcq",
    "prompt": "Le nombre de quartiles qui partagent les données en quatre parties égales est :",
    "options": [
-    "trois",
     "quatre",
-    "deux"
+    "deux",
+    "trois"
    ],
    "answer": "trois",
    "generated": true,
@@ -253,8 +253,8 @@
    "format": "mcq",
    "prompt": "Le deuxième quartile est :",
    "options": [
-    "la médiane",
     "la plus petite valeur des données",
+    "la médiane",
     "la plus grande valeur des données"
    ],
    "answer": "la médiane",
@@ -278,9 +278,9 @@
    "format": "mcq",
    "prompt": "Si le nombre de données K est impair et que (K+1) est divisible par 4, le rang du premier quartile est :",
    "options": [
-    "(K+1) ÷ 4",
+    "3(K+1) ÷ 4",
     "(K+1) ÷ 2",
-    "3(K+1) ÷ 4"
+    "(K+1) ÷ 4"
    ],
    "answer": "(K+1) ÷ 4",
    "generated": true,
@@ -304,8 +304,8 @@
    "prompt": "Un avantage de la demi-étendue interquartile est :",
    "options": [
     "elle est préférée lorsqu'il y a des valeurs extrêmes et elle est simple et facile à calculer",
-    "elle tient compte de toutes les valeurs",
-    "elle est toujours égale à l'étendue"
+    "elle est toujours égale à l'étendue",
+    "elle tient compte de toutes les valeurs"
    ],
    "answer": "elle est préférée lorsqu'il y a des valeurs extrêmes et elle est simple et facile à calculer",
    "generated": true,
@@ -318,9 +318,9 @@
    "format": "mcq",
    "prompt": "Un inconvénient de la demi-étendue interquartile est :",
    "options": [
-    "elle ne tient pas compte de toutes les valeurs",
+    "elle est influencée par les valeurs extrêmes",
     "elle est difficile à calculer",
-    "elle est influencée par les valeurs extrêmes"
+    "elle ne tient pas compte de toutes les valeurs"
    ],
    "answer": "elle ne tient pas compte de toutes les valeurs",
    "generated": true,
@@ -334,8 +334,8 @@
    "prompt": "Dans l'exemple de la leçon sur les notes de 15 élèves, le premier quartile est égal à :",
    "options": [
     "32",
-    "40",
-    "49"
+    "49",
+    "40"
    ],
    "answer": "32",
    "generated": true,
@@ -359,8 +359,8 @@
    "prompt": "Une expérience aléatoire est une expérience pour laquelle :",
    "options": [
     "on peut connaître tous les résultats possibles avant de la réaliser mais on ne peut pas déterminer lequel se produira",
-    "le résultat est connu avant de la réaliser",
-    "aucun résultat ne peut être connu"
+    "aucun résultat ne peut être connu",
+    "le résultat est connu avant de la réaliser"
    ],
    "answer": "on peut connaître tous les résultats possibles avant de la réaliser mais on ne peut pas déterminer lequel se produira",
    "generated": true,
@@ -418,9 +418,9 @@
    "format": "mcq",
    "prompt": "La probabilité d'un événement est égale à :",
    "options": [
-    "le nombre d'éléments de l'événement ÷ le nombre d'éléments de l'univers des possibles",
+    "un moins le nombre d'éléments de l'événement",
     "le nombre d'éléments de l'univers des possibles ÷ le nombre d'éléments de l'événement",
-    "un moins le nombre d'éléments de l'événement"
+    "le nombre d'éléments de l'événement ÷ le nombre d'éléments de l'univers des possibles"
    ],
    "answer": "le nombre d'éléments de l'événement ÷ le nombre d'éléments de l'univers des possibles",
    "generated": true,
@@ -468,8 +468,8 @@
    "format": "mcq",
    "prompt": "P(A') la probabilité que l'événement A ne se produise pas est égale à :",
    "options": [
-    "1 - P(A) (un moins la probabilité)",
     "P(A) - 1 (probabilité moins un)",
+    "1 - P(A) (un moins la probabilité)",
     "P(A) + 1 (probabilité plus un)"
    ],
    "answer": "1 - P(A) (un moins la probabilité)",
@@ -483,8 +483,8 @@
    "format": "mcq",
    "prompt": "La probabilité conditionnelle P(A|B) est égale à :",
    "options": [
-    "P(A ∩ B) / P(B) (intersection sur B)",
     "P(A) x P(B) (produit des probabilités)",
+    "P(A ∩ B) / P(B) (intersection sur B)",
     "P(A) / P(B) (A sur B)"
    ],
    "answer": "P(A ∩ B) / P(B) (intersection sur B)",
@@ -498,9 +498,9 @@
    "format": "mcq",
    "prompt": "Deux événements A et B sont indépendants si et seulement si :",
    "options": [
-    "P(A ∩ B) = P(A) x P(B) (produit)",
+    "P(A ∩ B) = zéro",
     "P(A ∩ B) = P(A) + P(B) (somme)",
-    "P(A ∩ B) = zéro"
+    "P(A ∩ B) = P(A) x P(B) (produit)"
    ],
    "answer": "P(A ∩ B) = P(A) x P(B) (produit)",
    "generated": true,
@@ -513,9 +513,9 @@
    "format": "mcq",
    "prompt": "Tirer une boule d'un sac, la remettre dans le sac, puis tirer une deuxième boule représente deux événements :",
    "options": [
+    "incompatibles",
     "indépendants",
-    "dépendants",
-    "incompatibles"
+    "dépendants"
    ],
    "answer": "indépendants",
    "generated": true,
@@ -529,8 +529,8 @@
    "prompt": "Tirer deux boules d'un sac sans remettre la première boule représente deux événements :",
    "options": [
     "dépendants",
-    "indépendants",
-    "certains"
+    "certains",
+    "indépendants"
    ],
    "answer": "dépendants",
    "generated": true,
@@ -553,9 +553,9 @@
    "format": "mcq",
    "prompt": "Dans l'exemple d'une boîte contenant 5 boules blanches et 7 boules noires, on tire deux boules sans remise ; si la première boule est blanche, la probabilité que la deuxième boule soit blanche est égale à :",
    "options": [
+    "5/11",
     "4/11",
-    "5/12",
-    "5/11"
+    "5/12"
    ],
    "answer": "4/11",
    "generated": true,
@@ -568,9 +568,9 @@
    "format": "mcq",
    "prompt": "La variable aléatoire est une fonction dont l'ensemble de départ est :",
    "options": [
+    "l'ensemble des événements incompatibles seulement",
     "l'ensemble des éléments de l'univers des possibles et dont l'ensemble d'arrivée est l'ensemble des nombres réels",
-    "l'ensemble des nombres réels et dont l'ensemble d'arrivée est l'univers des possibles",
-    "l'ensemble des événements incompatibles seulement"
+    "l'ensemble des nombres réels et dont l'ensemble d'arrivée est l'univers des possibles"
    ],
    "answer": "l'ensemble des éléments de l'univers des possibles et dont l'ensemble d'arrivée est l'ensemble des nombres réels",
    "generated": true,
@@ -583,9 +583,9 @@
    "format": "mcq",
    "prompt": "L'ensemble des valeurs d'une variable aléatoire discrète est :",
    "options": [
+    "toujours un ensemble infini",
     "un ensemble fini de nombres réels que l'on peut compter",
-    "un intervalle de nombres réels",
-    "toujours un ensemble infini"
+    "un intervalle de nombres réels"
    ],
    "answer": "un ensemble fini de nombres réels que l'on peut compter",
    "generated": true,
@@ -598,9 +598,9 @@
    "format": "mcq",
    "prompt": "Dans l'expérience de trois lancers d'une pièce de monnaie, l'ensemble des valeurs de la variable aléatoire qui exprime le nombre de faces obtenues est :",
    "options": [
+    "{0, 1}",
     "{0, 1, 2, 3}",
-    "{1, 2, 3}",
-    "{0, 1}"
+    "{1, 2, 3}"
    ],
    "answer": "{0, 1, 2, 3}",
    "generated": true,
@@ -633,8 +633,8 @@
    "format": "mcq",
    "prompt": "La variance mesure :",
    "options": [
-    "la dispersion des valeurs de la variable aléatoire autour de la moyenne",
     "la plus grande valeur de la variable aléatoire",
+    "la dispersion des valeurs de la variable aléatoire autour de la moyenne",
     "le nombre d'éléments de l'univers des possibles"
    ],
    "answer": "la dispersion des valeurs de la variable aléatoire autour de la moyenne",
@@ -658,9 +658,9 @@
    "format": "mcq",
    "prompt": "Le coefficient de variation est l'une des mesures traitées dans cette leçon avec :",
    "options": [
+    "les quartiles",
     "l'espérance et la variance",
-    "le coefficient de corrélation",
-    "les quartiles"
+    "le coefficient de corrélation"
    ],
    "answer": "l'espérance et la variance",
    "generated": true,
@@ -699,8 +699,8 @@
    "prompt": "L'une des conditions de l'expérience de probabilité géométrique est :",
    "options": [
     "la probabilité du succès est constante à chaque essai",
-    "la probabilité du succès change d'un essai à l'autre",
-    "il n'y a pas d'échec dans aucun essai"
+    "il n'y a pas d'échec dans aucun essai",
+    "la probabilité du succès change d'un essai à l'autre"
    ],
    "answer": "la probabilité du succès est constante à chaque essai",
    "generated": true,
@@ -723,9 +723,9 @@
    "format": "mcq",
    "prompt": "L'ensemble des valeurs d'une variable aléatoire continue est :",
    "options": [
-    "un intervalle de nombres réels, fermé ou ouvert",
+    "un ensemble de deux éléments seulement",
     "un ensemble fini de nombres",
-    "un ensemble de deux éléments seulement"
+    "un intervalle de nombres réels, fermé ou ouvert"
    ],
    "answer": "un intervalle de nombres réels, fermé ou ouvert",
    "generated": true,
@@ -788,9 +788,9 @@
    "format": "mcq",
    "prompt": "La forme de la courbe normale est déterminée par :",
    "options": [
-    "la moyenne et l'écart type",
     "la médiane et le mode",
-    "l'étendue et la variance"
+    "l'étendue et la variance",
+    "la moyenne et l'écart type"
    ],
    "answer": "la moyenne et l'écart type",
    "generated": true,
@@ -813,9 +813,9 @@
    "format": "mcq",
    "prompt": "La courbe normale possède :",
    "options": [
-    "un seul sommet et ses deux extrémités s'étendent vers ∞ et -∞",
     "deux sommets égaux",
-    "deux extrémités qui se rejoignent à zéro"
+    "deux extrémités qui se rejoignent à zéro",
+    "un seul sommet et ses deux extrémités s'étendent vers ∞ et -∞"
    ],
    "answer": "un seul sommet et ses deux extrémités s'étendent vers ∞ et -∞",
    "generated": true,
@@ -828,9 +828,9 @@
    "format": "mcq",
    "prompt": "Dans l'exemple des cylindres, les longueurs suivent une distribution normale de moyenne 56 cm et d'écart type 2 cm ; la probabilité qu'un cylindre soit accepté, sa longueur étant comprise entre 51 cm et 60 cm, est égale à :",
    "options": [
-    "0,9710",
     "0,4772",
-    "0,4938"
+    "0,4938",
+    "0,9710"
    ],
    "answer": "0,9710",
    "generated": true,
@@ -877,8 +877,8 @@
    "sourcePage": 142,
    "source": "authored",
    "options": [
-    "une valeur numérique constante qui caractérise une population et qui est souvent inconnue",
     "la moyenne arithmétique de l'échantillon",
+    "une valeur numérique constante qui caractérise une population et qui est souvent inconnue",
     "l'intervalle de confiance",
     "l'erreur d'estimation"
    ]
@@ -893,9 +893,9 @@
    "sourcePage": 142,
    "source": "authored",
    "options": [
-    "une estimation ponctuelle",
     "une estimation par intervalle",
     "une erreur d'estimation",
+    "une estimation ponctuelle",
     "une valeur critique"
    ]
   },
@@ -910,9 +910,9 @@
    "source": "authored",
    "options": [
     "1,28",
-    "1,645",
     "1,96",
-    "2,58"
+    "2,58",
+    "1,645"
    ]
   },
   {
@@ -925,10 +925,10 @@
    "sourcePage": 144,
    "source": "authored",
    "options": [
-    "E égale v multiplié par Z divisé par la racine carrée de n",
+    "E égale Z divisé par v",
     "E égale x divisé par n",
-    "E égale v multiplié par n",
-    "E égale Z divisé par v"
+    "E égale v multiplié par Z divisé par la racine carrée de n",
+    "E égale v multiplié par n"
    ]
   },
   {
@@ -942,9 +942,9 @@
    "source": "authored",
    "options": [
     "1,75",
-    "3,5",
+    "12,5",
     "5",
-    "12,5"
+    "3,5"
    ]
   },
   {
@@ -957,10 +957,10 @@
    "sourcePage": 145,
    "source": "authored",
    "options": [
+    "]73 ; 76,5[",
     "]73 ; 80[",
     "]70 ; 83[",
-    "]76,5 ; 80[",
-    "]73 ; 76,5["
+    "]76,5 ; 80["
    ]
   },
   {
@@ -983,9 +983,9 @@
    "sourcePage": 144,
    "source": "authored",
    "options": [
-    "les limites inférieure et supérieure de l'intervalle de confiance",
-    "les valeurs critiques",
     "les paramètres de la population",
+    "les valeurs critiques",
+    "les limites inférieure et supérieure de l'intervalle de confiance",
     "les variances de l'échantillon"
    ]
   },
@@ -1000,8 +1000,8 @@
    "source": "authored",
    "options": [
     "0,95",
-    "0,475",
     "0,05",
+    "0,475",
     "0,025"
    ]
   },
@@ -1015,10 +1015,10 @@
    "sourcePage": 146,
    "source": "authored",
    "options": [
+    "aucun intervalle ne contienne la vraie valeur de la moyenne",
     "95 intervalles contiennent la vraie valeur de la moyenne de la population",
     "tous les intervalles contiennent la vraie valeur de la moyenne",
-    "5 intervalles contiennent la vraie valeur de la moyenne",
-    "aucun intervalle ne contienne la vraie valeur de la moyenne"
+    "5 intervalles contiennent la vraie valeur de la moyenne"
    ]
   }
  ],

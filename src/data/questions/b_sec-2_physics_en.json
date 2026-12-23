@@ -18,10 +18,10 @@
    "format": "mcq",
    "prompt": "The SI unit of pressure used in this lesson is the:",
    "options": [
-    "pascal (Pa)",
-    "newton (N)",
     "joule (J)",
-    "kelvin (K)"
+    "pascal (Pa)",
+    "kelvin (K)",
+    "newton (N)"
    ],
    "answer": "pascal (Pa)",
    "generated": true,
@@ -44,10 +44,10 @@
    "format": "mcq",
    "prompt": "To find the pressure of gas enclosed by a piston you apply:",
    "options": [
-    "the balance of forces on the piston",
+    "Lenz's law",
     "the conservation of momentum of the gas",
-    "Kirchhoff's second law",
-    "Lenz's law"
+    "the balance of forces on the piston",
+    "Kirchhoff's second law"
    ],
    "answer": "the balance of forces on the piston",
    "generated": true,
@@ -60,10 +60,10 @@
    "format": "mcq",
    "prompt": "A sealed bag of chips swells at cruising altitude because:",
    "options": [
-    "the trapped gas expands until a new mechanical equilibrium is reached",
     "the bag material becomes porous",
     "the chips release gas",
-    "gravity decreases with height"
+    "gravity decreases with height",
+    "the trapped gas expands until a new mechanical equilibrium is reached"
    ],
    "answer": "the trapped gas expands until a new mechanical equilibrium is reached",
    "generated": true,
@@ -88,8 +88,8 @@
    "options": [
     "absolute temperature",
     "temperature in degrees Celsius",
-    "room temperature",
-    "temperature difference"
+    "temperature difference",
+    "room temperature"
    ],
    "answer": "absolute temperature",
    "generated": true,
@@ -122,10 +122,10 @@
    "format": "mcq",
    "prompt": "The equation of state for an ideal gas is:",
    "options": [
-    "pV = nRT (product p x V)",
+    "pV = RT/n (quotient R / n)",
     "pV = nT (missing R)",
-    "p/V = nRT (quotient p / V)",
-    "pV = RT/n (quotient R / n)"
+    "pV = nRT (product p x V)",
+    "p/V = nRT (quotient p / V)"
    ],
    "answer": "pV = nRT (product p x V)",
    "generated": true,
@@ -138,10 +138,10 @@
    "format": "mcq",
    "prompt": "The value of the gas constant R used in this lesson is about:",
    "options": [
-    "8.31 J/(mol·K)",
-    "6.02 J/(mol·K)",
     "1.38 J/(mol·K)",
-    "3.00 J/(mol·K)"
+    "8.31 J/(mol·K)",
+    "3.00 J/(mol·K)",
+    "6.02 J/(mol·K)"
    ],
    "answer": "8.31 J/(mol·K)",
    "generated": true,
@@ -165,9 +165,9 @@
    "prompt": "In pV = nRT the volume must be substituted in:",
    "options": [
     "m^3",
-    "cm^3",
+    "dm^3",
     "litres",
-    "dm^3"
+    "cm^3"
    ],
    "answer": "m^3",
    "generated": true,
@@ -190,9 +190,9 @@
    "format": "mcq",
    "prompt": "Absolute temperature is measured in:",
    "options": [
-    "kelvin (K)",
-    "degrees Celsius",
     "joules",
+    "degrees Celsius",
+    "kelvin (K)",
     "pascals"
    ],
    "answer": "kelvin (K)",
@@ -226,10 +226,10 @@
    "format": "mcq",
    "prompt": "Building up from one molecule to N molecules gives the pressure relation:",
    "options": [
-    "p = Nmv^2/3V",
     "p = 3Nmv^2/V",
+    "p = Nmv/3V",
     "p = Nmv^2/V",
-    "p = Nmv/3V"
+    "p = Nmv^2/3V"
    ],
    "answer": "p = Nmv^2/3V",
    "generated": true,
@@ -243,9 +243,9 @@
    "prompt": "The random jittering of bright specks seen under a microscope is caused by:",
    "options": [
     "molecules striking the specks from every side",
+    "static electricity",
     "light pressure",
-    "the glass cell expanding",
-    "static electricity"
+    "the glass cell expanding"
    ],
    "answer": "molecules striking the specks from every side",
    "generated": true,
@@ -268,10 +268,10 @@
    "format": "mcq",
    "prompt": "In the derivation of gas pressure, the collisions of molecules with the wall are treated as:",
    "options": [
+    "chemical reactions",
     "elastic collisions",
     "perfectly inelastic collisions",
-    "explosions",
-    "chemical reactions"
+    "explosions"
    ],
    "answer": "elastic collisions",
    "generated": true,
@@ -295,9 +295,9 @@
    "prompt": "The average force on a wall grows when the number of molecules N:",
    "options": [
     "increases",
-    "decreases",
     "stays fixed",
-    "becomes zero"
+    "becomes zero",
+    "decreases"
    ],
    "answer": "increases",
    "generated": true,
@@ -331,9 +331,9 @@
    "prompt": "The internal energy of a gas is measured in:",
    "options": [
     "joules (J)",
-    "pascals (Pa)",
+    "moles",
     "kelvin (K)",
-    "moles"
+    "pascals (Pa)"
    ],
    "answer": "joules (J)",
    "generated": true,
@@ -348,8 +348,8 @@
    "options": [
     "rises",
     "falls",
-    "stays the same",
-    "becomes zero"
+    "becomes zero",
+    "stays the same"
    ],
    "answer": "rises",
    "generated": true,
@@ -373,9 +373,9 @@
    "prompt": "For a monatomic ideal gas the internal energy depends on:",
    "options": [
     "amount and absolute temperature only",
-    "pressure and volume only",
+    "the speed of the container",
     "the shape of the container",
-    "the speed of the container"
+    "pressure and volume only"
    ],
    "answer": "amount and absolute temperature only",
    "generated": true,
@@ -398,10 +398,10 @@
    "format": "mcq",
    "prompt": "After mixing in insulated vessels, the settled pressure of the mixture lies:",
    "options": [
-    "between the two starting pressures",
-    "above both starting pressures",
     "below both starting pressures",
-    "exactly at zero"
+    "above both starting pressures",
+    "exactly at zero",
+    "between the two starting pressures"
    ],
    "answer": "between the two starting pressures",
    "generated": true,
@@ -434,9 +434,9 @@
    "format": "mcq",
    "prompt": "When a gas is compressed quickly with no heat crossing its walls, its temperature:",
    "options": [
-    "rises",
-    "falls",
     "stays the same",
+    "falls",
+    "rises",
     "drops to zero"
    ],
    "answer": "rises",
@@ -461,9 +461,9 @@
    "prompt": "In a process where the volume is held fixed, which entry of the energy account falls away?",
    "options": [
     "the mechanical (work) entry",
-    "the heat entry",
+    "the temperature entry",
     "the internal energy entry",
-    "the temperature entry"
+    "the heat entry"
    ],
    "answer": "the mechanical (work) entry",
    "generated": true,
@@ -476,10 +476,10 @@
    "format": "mcq",
    "prompt": "Pushing the plunger of a capped bicycle pump warms the barrel because:",
    "options": [
-    "work is done on the gas and no heat can escape",
-    "the plastic conducts heat inwards",
     "the air is compressed into a smaller number of molecules",
-    "friction with the air creates a flame"
+    "the plastic conducts heat inwards",
+    "friction with the air creates a flame",
+    "work is done on the gas and no heat can escape"
    ],
    "answer": "work is done on the gas and no heat can escape",
    "generated": true,
@@ -502,9 +502,9 @@
    "format": "mcq",
    "prompt": "Signs in the energy account must be kept consistent between the gas and:",
    "options": [
+    "the thermometer",
     "its surroundings",
     "the observer",
-    "the thermometer",
     "the piston material"
    ],
    "answer": "its surroundings",
@@ -529,9 +529,9 @@
    "prompt": "Mayer's relation connects the two molar heat capacities as:",
    "options": [
     "Cp - Cv = R (difference)",
-    "Cp + Cv = R (sum)",
+    "Cp / Cv = R (quotient)",
     "Cp x Cv = R (product)",
-    "Cp / Cv = R (quotient)"
+    "Cp + Cv = R (sum)"
    ],
    "answer": "Cp - Cv = R (difference)",
    "generated": true,
@@ -564,10 +564,10 @@
    "format": "mcq",
    "prompt": "The two capacities differ by exactly one gas constant because at constant pressure the gas also:",
    "options": [
-    "does work as it expands",
-    "absorbs less heat",
+    "loses mass",
     "changes its number of moles",
-    "loses mass"
+    "does work as it expands",
+    "absorbs less heat"
    ],
    "answer": "does work as it expands",
    "generated": true,
@@ -581,9 +581,9 @@
    "prompt": "Before substituting any number you must first read from the problem:",
    "options": [
     "which condition is held constant",
-    "the colour of the gas",
+    "the age of the sample",
     "the shape of the container",
-    "the age of the sample"
+    "the colour of the gas"
    ],
    "answer": "which condition is held constant",
    "generated": true,
@@ -606,9 +606,9 @@
    "format": "mcq",
    "prompt": "Once the molecules are no longer single atoms, the molar heat capacities:",
    "options": [
-    "change from the monatomic values",
     "stay exactly the same",
     "become zero",
+    "change from the monatomic values",
     "become negative"
    ],
    "answer": "change from the monatomic values",
@@ -643,8 +643,8 @@
    "prompt": "Coulomb's law states that the force between two point charges is:",
    "options": [
     "F = k|q1||q2|/r^2 (quotient by r^2)",
-    "F = k|q1||q2|r^2 (product by r^2)",
     "F = k(q1+q2)/r^2 (sum of charges)",
+    "F = k|q1||q2|r^2 (product by r^2)",
     "F = k|q1||q2|/r (quotient by r)"
    ],
    "answer": "F = k|q1||q2|/r^2 (quotient by r^2)",
@@ -658,10 +658,10 @@
    "format": "mcq",
    "prompt": "Like charges:",
    "options": [
-    "repel each other",
-    "attract each other",
     "exert no force",
-    "neutralise each other"
+    "repel each other",
+    "neutralise each other",
+    "attract each other"
    ],
    "answer": "repel each other",
    "generated": true,
@@ -674,10 +674,10 @@
    "format": "mcq",
    "prompt": "Unlike charges:",
    "options": [
-    "attract each other",
     "repel each other",
-    "exert no force",
-    "gain mass"
+    "attract each other",
+    "gain mass",
+    "exert no force"
    ],
    "answer": "attract each other",
    "generated": true,
@@ -700,10 +700,10 @@
    "format": "mcq",
    "prompt": "If the separation between two point charges is doubled, the electrostatic force becomes:",
    "options": [
-    "one quarter",
     "one half",
     "double",
-    "four times"
+    "four times",
+    "one quarter"
    ],
    "answer": "one quarter",
    "generated": true,
@@ -726,10 +726,10 @@
    "format": "mcq",
    "prompt": "A balloon rubbed on hair attracts paper scraps because:",
    "options": [
-    "the balloon carries charge and exerts an electrostatic force",
+    "the air pressure drops",
     "the balloon becomes magnetic",
-    "the paper loses all its electrons",
-    "the air pressure drops"
+    "the balloon carries charge and exerts an electrostatic force",
+    "the paper loses all its electrons"
    ],
    "answer": "the balloon carries charge and exerts an electrostatic force",
    "generated": true,
@@ -752,9 +752,9 @@
    "format": "mcq",
    "prompt": "The force on a charge q placed in an electric field E is:",
    "options": [
+    "F = E/q (quotient E / q)",
     "F = qE (product q x E)",
     "F = q/E (quotient q / E)",
-    "F = E/q (quotient E / q)",
     "F = qE^2 (product with E squared)"
    ],
    "answer": "F = qE (product q x E)",
@@ -768,10 +768,10 @@
    "format": "mcq",
    "prompt": "The field of a point charge Q at distance r is:",
    "options": [
-    "E = k|Q|/r^2 (quotient by r^2)",
-    "E = k|Q|/r (quotient by r)",
     "E = k|Q|r^2 (product by r^2)",
-    "E = k/|Q|r^2 (quotient by |Q| r^2)"
+    "E = k|Q|/r^2 (quotient by r^2)",
+    "E = k/|Q|r^2 (quotient by |Q| r^2)",
+    "E = k|Q|/r (quotient by r)"
    ],
    "answer": "E = k|Q|/r^2 (quotient by r^2)",
    "generated": true,
@@ -784,10 +784,10 @@
    "format": "mcq",
    "prompt": "The field of a positive point charge points:",
    "options": [
-    "radially outward",
-    "radially inward",
     "along a circle",
-    "nowhere"
+    "nowhere",
+    "radially outward",
+    "radially inward"
    ],
    "answer": "radially outward",
    "generated": true,
@@ -800,10 +800,10 @@
    "format": "mcq",
    "prompt": "The resultant field of several point charges is found by:",
    "options": [
+    "taking the average of their charges",
     "adding their fields as vectors",
     "adding their charges as scalars",
-    "multiplying their fields",
-    "taking the average of their charges"
+    "multiplying their fields"
    ],
    "answer": "adding their fields as vectors",
    "generated": true,
@@ -828,8 +828,8 @@
    "options": [
     "radially inward",
     "radially outward",
-    "along the field lines of a positive charge",
-    "in no direction"
+    "in no direction",
+    "along the field lines of a positive charge"
    ],
    "answer": "radially inward",
    "generated": true,
@@ -862,10 +862,10 @@
    "format": "mcq",
    "prompt": "The potential energy of a charge q at potential V is:",
    "options": [
-    "U = qV (product q x V)",
-    "U = q/V (quotient q / V)",
     "U = V/q (quotient V / q)",
-    "U = qV^2 (product with V squared)"
+    "U = qV^2 (product with V squared)",
+    "U = qV (product q x V)",
+    "U = q/V (quotient q / V)"
    ],
    "answer": "U = qV (product q x V)",
    "generated": true,
@@ -878,10 +878,10 @@
    "format": "mcq",
    "prompt": "The work done by the electrostatic force when a charge moves between two points is:",
    "options": [
+    "W = VA - qVB (no factor q on the first term)",
     "W = qVA - qVB (difference)",
     "W = qVA + qVB (sum)",
-    "W = q(VA - VB)^2 (square of the difference)",
-    "W = VA - qVB (no factor q on the first term)"
+    "W = q(VA - VB)^2 (square of the difference)"
    ],
    "answer": "W = qVA - qVB (difference)",
    "generated": true,
@@ -904,10 +904,10 @@
    "format": "mcq",
    "prompt": "A spark jumps to a fingertip at a door handle because the hand is at a:",
    "options": [
-    "high electric potential",
+    "zero charge",
     "low temperature",
-    "high magnetic field",
-    "zero charge"
+    "high electric potential",
+    "high magnetic field"
    ],
    "answer": "high electric potential",
    "generated": true,
@@ -931,9 +931,9 @@
    "prompt": "Electric potential is a property of:",
    "options": [
     "the point in space",
-    "the test charge only",
     "the wire material",
-    "the observer"
+    "the observer",
+    "the test charge only"
    ],
    "answer": "the point in space",
    "generated": true,
@@ -956,10 +956,10 @@
    "format": "mcq",
    "prompt": "In a uniform electric field the potential difference is given by:",
    "options": [
-    "V = Ed (product E x d)",
     "V = E/d (quotient E / d)",
+    "V = Ed^2 (product with d squared)",
     "V = E + d (sum)",
-    "V = Ed^2 (product with d squared)"
+    "V = Ed (product E x d)"
    ],
    "answer": "V = Ed (product E x d)",
    "generated": true,
@@ -984,8 +984,8 @@
    "options": [
     "V/m (volt per metre)",
     "V m (volt times metre)",
-    "m/V (metre per volt)",
-    "J/m (joule per metre)"
+    "J/m (joule per metre)",
+    "m/V (metre per volt)"
    ],
    "answer": "V/m (volt per metre)",
    "generated": true,
@@ -998,10 +998,10 @@
    "format": "mcq",
    "prompt": "The electrostatic force on a charge placed in a field is:",
    "options": [
+    "F = q + E (sum)",
     "F = qE (product q x E)",
     "F = q/E (quotient q / E)",
-    "F = E/q (quotient E / q)",
-    "F = q + E (sum)"
+    "F = E/q (quotient E / q)"
    ],
    "answer": "F = qE (product q x E)",
    "generated": true,
@@ -1025,9 +1025,9 @@
    "prompt": "A positively charged bead released between the plates drifts toward:",
    "options": [
     "the negative plate",
-    "the positive plate",
     "the midpoint",
-    "the battery"
+    "the battery",
+    "the positive plate"
    ],
    "answer": "the negative plate",
    "generated": true,
@@ -1050,8 +1050,8 @@
    "format": "mcq",
    "prompt": "If the distance between two points in a uniform field increases while E stays the same, the potential difference:",
    "options": [
-    "increases",
     "decreases",
+    "increases",
     "stays the same",
     "becomes zero"
    ],
@@ -1076,10 +1076,10 @@
    "format": "mcq",
    "prompt": "For a charge acted on by the electrostatic force alone, conservation of mechanical energy is written:",
    "options": [
-    "1/2 mv^2 + qV = constant",
-    "1/2 mv^2 − qV = 0",
+    "1/2 mv^2 = qV^2",
     "mv^2 + qV = constant",
-    "1/2 mv^2 = qV^2"
+    "1/2 mv^2 − qV = 0",
+    "1/2 mv^2 + qV = constant"
    ],
    "answer": "1/2 mv^2 + qV = constant",
    "generated": true,
@@ -1118,10 +1118,10 @@
    "format": "mcq",
    "prompt": "The speed of a charged particle at one point can be found from its speed at another point and:",
    "options": [
-    "the electric potentials at the two points",
     "the mass of the plates",
     "the colour of the light",
-    "the resistance of the wire"
+    "the resistance of the wire",
+    "the electric potentials at the two points"
    ],
    "answer": "the electric potentials at the two points",
    "generated": true,
@@ -1144,10 +1144,10 @@
    "format": "mcq",
    "prompt": "The electrostatic force alone can change a particle's:",
    "options": [
-    "speed and kinetic energy",
-    "charge",
     "mass",
-    "colour"
+    "charge",
+    "colour",
+    "speed and kinetic energy"
    ],
    "answer": "speed and kinetic energy",
    "generated": true,
@@ -1196,10 +1196,10 @@
    "format": "mcq",
    "prompt": "One microfarad equals:",
    "options": [
-    "10^-6 F (micro)",
     "10^-3 F (milli)",
     "10^-9 F (nano)",
-    "10^6 F (mega)"
+    "10^6 F (mega)",
+    "10^-6 F (micro)"
    ],
    "answer": "10^-6 F (micro)",
    "generated": true,
@@ -1212,10 +1212,10 @@
    "format": "mcq",
    "prompt": "One picofarad equals:",
    "options": [
-    "10^-12 F",
-    "10^-6 F",
+    "10^-3 F",
     "10^-9 F",
-    "10^-3 F"
+    "10^-12 F",
+    "10^-6 F"
    ],
    "answer": "10^-12 F",
    "generated": true,
@@ -1238,10 +1238,10 @@
    "format": "mcq",
    "prompt": "If the battery stays connected while the plate spacing is halved, the potential difference:",
    "options": [
-    "stays the same",
-    "doubles",
     "halves",
-    "becomes zero"
+    "becomes zero",
+    "stays the same",
+    "doubles"
    ],
    "answer": "stays the same",
    "generated": true,
@@ -1254,10 +1254,10 @@
    "format": "mcq",
    "prompt": "If the battery is disconnected before the plate spacing is changed, the stored charge:",
    "options": [
-    "stays the same",
+    "becomes zero",
     "doubles",
-    "halves",
-    "becomes zero"
+    "stays the same",
+    "halves"
    ],
    "answer": "stays the same",
    "generated": true,
@@ -1280,9 +1280,9 @@
    "format": "mcq",
    "prompt": "An ammeter is connected:",
    "options": [
+    "across the battery only",
     "in series with the component",
     "in parallel with the component",
-    "across the battery only",
     "outside the circuit"
    ],
    "answer": "in series with the component",
@@ -1297,9 +1297,9 @@
    "prompt": "A voltmeter is connected:",
    "options": [
     "in parallel with the component",
-    "in series with the component",
+    "in series with the ammeter only",
     "in place of the battery",
-    "in series with the ammeter only"
+    "in series with the component"
    ],
    "answer": "in parallel with the component",
    "generated": true,
@@ -1312,10 +1312,10 @@
    "format": "mcq",
    "prompt": "An ammeter needs an internal resistance that is:",
    "options": [
-    "small",
     "large",
-    "infinite",
-    "equal to the load"
+    "small",
+    "equal to the load",
+    "infinite"
    ],
    "answer": "small",
    "generated": true,
@@ -1328,10 +1328,10 @@
    "format": "mcq",
    "prompt": "A voltmeter needs an internal resistance that is:",
    "options": [
-    "large",
     "small",
     "zero",
-    "equal to the load"
+    "equal to the load",
+    "large"
    ],
    "answer": "large",
    "generated": true,
@@ -1364,10 +1364,10 @@
    "format": "mcq",
    "prompt": "The shunt resistance is found from the condition of equal ______ and Ohm's law.",
    "options": [
+    "power",
     "voltage",
     "current",
-    "charge",
-    "power"
+    "charge"
    ],
    "answer": "voltage",
    "generated": true,
@@ -1380,10 +1380,10 @@
    "format": "mcq",
    "prompt": "The multiplier resistance is found from the condition of equal ______ and Ohm's law.",
    "options": [
-    "current",
+    "power",
     "voltage",
     "charge",
-    "power"
+    "current"
    ],
    "answer": "current",
    "generated": true,
@@ -1396,10 +1396,10 @@
    "format": "mcq",
    "prompt": "The shunt resistance is found from the equal-______ condition and Ohm's law.",
    "options": [
-    "voltage",
     "current",
+    "power",
     "charge",
-    "power"
+    "voltage"
    ],
    "answer": "voltage",
    "generated": true,
@@ -1412,10 +1412,10 @@
    "format": "mcq",
    "prompt": "The multiplier resistance is found from the equal-______ condition and Ohm's law.",
    "options": [
-    "current",
-    "voltage",
     "charge",
-    "power"
+    "voltage",
+    "power",
+    "current"
    ],
    "answer": "current",
    "generated": true,
@@ -1428,10 +1428,10 @@
    "format": "mcq",
    "prompt": "Kirchhoff's first law is applied to:",
    "options": [
-    "a junction where branches meet",
-    "a closed loop",
     "a single resistor",
-    "a capacitor"
+    "a closed loop",
+    "a capacitor",
+    "a junction where branches meet"
    ],
    "answer": "a junction where branches meet",
    "generated": true,
@@ -1444,10 +1444,10 @@
    "format": "mcq",
    "prompt": "Kirchhoff's second law is applied to:",
    "options": [
-    "a closed loop",
     "a junction where branches meet",
-    "a single charge",
-    "a magnetic field line"
+    "a magnetic field line",
+    "a closed loop",
+    "a single charge"
    ],
    "answer": "a closed loop",
    "generated": true,
@@ -1480,10 +1480,10 @@
    "format": "mcq",
    "prompt": "A negative answer for a branch current means:",
    "options": [
-    "the real current flows opposite to the assumed arrow",
+    "the resistance is negative",
     "the branch has no current",
     "the battery is dead",
-    "the resistance is negative"
+    "the real current flows opposite to the assumed arrow"
    ],
    "answer": "the real current flows opposite to the assumed arrow",
    "generated": true,
@@ -1496,10 +1496,10 @@
    "format": "mcq",
    "prompt": "Passing through a resistor in the direction of the current gives a:",
    "options": [
-    "descent in potential",
-    "lift in potential",
     "zero change in potential",
-    "change in charge"
+    "descent in potential",
+    "change in charge",
+    "lift in potential"
    ],
    "answer": "descent in potential",
    "generated": true,
@@ -1513,9 +1513,9 @@
    "prompt": "Passing through a source from its negative to its positive terminal gives a:",
    "options": [
     "lift in potential",
-    "descent in potential",
     "zero change in potential",
-    "change in resistance"
+    "change in resistance",
+    "descent in potential"
    ],
    "answer": "lift in potential",
    "generated": true,
@@ -1538,10 +1538,10 @@
    "format": "mcq",
    "prompt": "The magnetic field strength at distance r from a long straight current is:",
    "options": [
-    "H = I/(2πr)",
-    "H = I/(2r)",
     "H = 2πr/I",
-    "H = nI"
+    "H = nI",
+    "H = I/(2πr)",
+    "H = I/(2r)"
    ],
    "answer": "H = I/(2πr)",
    "generated": true,
@@ -1554,10 +1554,10 @@
    "format": "mcq",
    "prompt": "The magnetic field strength at the centre of a circular current of radius r is:",
    "options": [
-    "H = I/(2r)",
-    "H = I/(2πr)",
     "H = 2I/r",
-    "H = nI"
+    "H = I/(2r)",
+    "H = nI",
+    "H = I/(2πr)"
    ],
    "answer": "H = I/(2r)",
    "generated": true,
@@ -1570,10 +1570,10 @@
    "format": "mcq",
    "prompt": "Inside a solenoid the magnetic field strength is:",
    "options": [
-    "H = nI (product n x I)",
-    "H = I/(2 pi r) (long straight wire)",
+    "H = n/I (quotient n / I)",
     "H = I/(2r) (quotient I / 2r)",
-    "H = n/I (quotient n / I)"
+    "H = I/(2 pi r) (long straight wire)",
+    "H = nI (product n x I)"
    ],
    "answer": "H = nI (product n x I)",
    "generated": true,
@@ -1622,10 +1622,10 @@
    "format": "mcq",
    "prompt": "A compass needle near a current-carrying wire deflects because:",
    "options": [
-    "the current creates a magnetic field",
-    "the wire is magnetised permanently",
     "the needle loses its magnetism",
-    "the current heats the needle"
+    "the current creates a magnetic field",
+    "the current heats the needle",
+    "the wire is magnetised permanently"
    ],
    "answer": "the current creates a magnetic field",
    "generated": true,
@@ -1665,9 +1665,9 @@
    "prompt": "The magnetic flux density is related to field strength by:",
    "options": [
     "B = mu H (product mu x H)",
-    "B = H/mu (quotient H / mu)",
+    "B = mu H^2 (product with H squared)",
     "B = mu/H (quotient mu / H)",
-    "B = mu H^2 (product with H squared)"
+    "B = H/mu (quotient H / mu)"
    ],
    "answer": "B = mu H (product mu x H)",
    "generated": true,
@@ -1681,8 +1681,8 @@
    "prompt": "When the current meets the field at an angle θ the force is:",
    "options": [
     "FB = IBL sin θ",
-    "FB = IBL cos θ",
     "FB = IBL tan θ",
+    "FB = IBL cos θ",
     "FB = IBL/θ"
    ],
    "answer": "FB = IBL sin θ",
@@ -1716,10 +1716,10 @@
    "format": "mcq",
    "prompt": "The magnetic permeability μ is measured in:",
    "options": [
-    "N/A^2",
-    "T",
     "A/m",
-    "Wb"
+    "T",
+    "Wb",
+    "N/A^2"
    ],
    "answer": "N/A^2",
    "generated": true,
@@ -1733,9 +1733,9 @@
    "prompt": "If the current is parallel to the magnetic field, the force on it is:",
    "options": [
     "zero",
-    "maximum",
+    "equal to μIHL",
     "equal to IBL",
-    "equal to μIHL"
+    "maximum"
    ],
    "answer": "zero",
    "generated": true,
@@ -1758,10 +1758,10 @@
    "format": "mcq",
    "prompt": "The magnitude of the Lorentz force on a charge moving perpendicular to a field is:",
    "options": [
-    "f = qvB (product of all three)",
-    "f = qv/B (quotient by B)",
     "f = qB/v (quotient by v)",
-    "f = qvB^2 (product with B squared)"
+    "f = qvB^2 (product with B squared)",
+    "f = qvB (product of all three)",
+    "f = qv/B (quotient by B)"
    ],
    "answer": "f = qvB (product of all three)",
    "generated": true,
@@ -1774,9 +1774,9 @@
    "format": "mcq",
    "prompt": "Setting the Lorentz force equal to the centripetal force gives the radius:",
    "options": [
-    "r = mv/(qB)",
     "r = qB/(mv)",
     "r = mvB/q",
+    "r = mv/(qB)",
     "r = qv/(mB)"
    ],
    "answer": "r = mv/(qB)",
@@ -1792,8 +1792,8 @@
    "options": [
     "T = 2πm/(qB)",
     "T = 2πqB/m",
-    "T = qB/(2πm)",
-    "T = 2πmv/(qB)"
+    "T = 2πmv/(qB)",
+    "T = qB/(2πm)"
    ],
    "answer": "T = 2πm/(qB)",
    "generated": true,
@@ -1842,9 +1842,9 @@
    "format": "mcq",
    "prompt": "For a positive charge the equivalent current is taken:",
    "options": [
-    "along the motion",
-    "opposite to the motion",
     "perpendicular to the motion",
+    "opposite to the motion",
+    "along the motion",
     "at 45° to the motion"
    ],
    "answer": "along the motion",
@@ -1878,10 +1878,10 @@
    "format": "mcq",
    "prompt": "The unit of magnetic flux is the:",
    "options": [
+    "volt (V)",
     "weber (Wb)",
     "tesla (T)",
-    "ampere per metre",
-    "volt (V)"
+    "ampere per metre"
    ],
    "answer": "weber (Wb)",
    "generated": true,
@@ -1895,9 +1895,9 @@
    "prompt": "Faraday's law of induction states that the induced emf is:",
    "options": [
     "ε = −N ΔΦB/Δt",
-    "ε = −N ΦB Δt",
+    "ε = −ΔΦB/(NΔt)",
     "ε = N Δt/ΔΦB",
-    "ε = −ΔΦB/(NΔt)"
+    "ε = −N ΦB Δt"
    ],
    "answer": "ε = −N ΔΦB/Δt",
    "generated": true,
@@ -1937,9 +1937,9 @@
    "prompt": "In ε = −N ΔΦB/Δt the symbol N stands for:",
    "options": [
     "the number of turns in the coil",
-    "the number of poles",
     "the flux density",
-    "the area"
+    "the area",
+    "the number of poles"
    ],
    "answer": "the number of turns in the coil",
    "generated": true,
@@ -1963,9 +1963,9 @@
    "prompt": "The induced emf grows when the flux changes:",
    "options": [
     "faster",
+    "in a constant field",
     "slower",
-    "not at all",
-    "in a constant field"
+    "not at all"
    ],
    "answer": "faster",
    "generated": true,
@@ -1978,8 +1978,8 @@
    "format": "mcq",
    "prompt": "A coil opposes any attempt to change the current through it by producing:",
    "options": [
-    "a back emf",
     "a larger current",
+    "a back emf",
     "a constant voltage",
     "no effect at all"
    ],
@@ -2004,10 +2004,10 @@
    "format": "mcq",
    "prompt": "At the instant the switch is closed, the current in a coil:",
    "options": [
-    "starts at zero and rises gradually",
+    "is negative",
     "jumps instantly to its final value",
-    "is at its final value",
-    "is negative"
+    "starts at zero and rises gradually",
+    "is at its final value"
    ],
    "answer": "starts at zero and rises gradually",
    "generated": true,
@@ -2020,9 +2020,9 @@
    "format": "mcq",
    "prompt": "Long after the switch is closed, the current in the coil:",
    "options": [
-    "reaches a steady final value",
     "keeps rising for ever",
     "falls to zero",
+    "reaches a steady final value",
     "oscillates"
    ],
    "answer": "reaches a steady final value",
@@ -2046,10 +2046,10 @@
    "format": "mcq",
    "prompt": "The size of the back emf depends on:",
    "options": [
-    "the rate of change of the current",
-    "the colour of the wire",
+    "the resistance of the switch",
     "the length of the leads only",
-    "the resistance of the switch"
+    "the colour of the wire",
+    "the rate of change of the current"
    ],
    "answer": "the rate of change of the current",
    "generated": true,
@@ -2072,10 +2072,10 @@
    "format": "mcq",
    "prompt": "The two easy instants for reading a switching problem are:",
    "options": [
-    "the moment the switch moves and long afterwards",
-    "one second and two seconds after closing",
+    "at maximum and minimum current only",
     "before and after the battery is removed",
-    "at maximum and minimum current only"
+    "one second and two seconds after closing",
+    "the moment the switch moves and long afterwards"
    ],
    "answer": "the moment the switch moves and long afterwards",
    "generated": true,
@@ -2088,10 +2088,10 @@
    "format": "mcq",
    "prompt": "The energy of one packet of light is found from its:",
    "options": [
-    "frequency or wavelength",
-    "amplitude only",
     "polarisation",
-    "speed in glass only"
+    "speed in glass only",
+    "frequency or wavelength",
+    "amplitude only"
    ],
    "answer": "frequency or wavelength",
    "generated": true,
@@ -2114,10 +2114,10 @@
    "format": "mcq",
    "prompt": "Making the lamp brighter rather than bluer changes:",
    "options": [
-    "the number of electrons emitted, not their maximum speed",
+    "the work function of the metal",
     "the maximum speed of the electrons only",
     "neither the number nor the speed",
-    "the work function of the metal"
+    "the number of electrons emitted, not their maximum speed"
    ],
    "answer": "the number of electrons emitted, not their maximum speed",
    "generated": true,
@@ -2130,10 +2130,10 @@
    "format": "mcq",
    "prompt": "Two constants are measured off one experimental line: a universal one from its gradient and a metal-specific one from:",
    "options": [
-    "where it cuts the axes",
     "its slope again",
+    "its length",
     "the area under it",
-    "its length"
+    "where it cuts the axes"
    ],
    "answer": "where it cuts the axes",
    "generated": true,
@@ -2166,10 +2166,10 @@
    "format": "mcq",
    "prompt": "Light is treated in this lesson as:",
    "options": [
+    "a magnetic field",
     "a collection of particles",
-    "a continuous wave only",
     "a fluid",
-    "a magnetic field"
+    "a continuous wave only"
    ],
    "answer": "a collection of particles",
    "generated": true,
@@ -2182,10 +2182,10 @@
    "format": "mcq",
    "prompt": "If the frequency of the light is below a metal's threshold, the metal emits:",
    "options": [
-    "no electrons at all",
     "electrons at low speed",
-    "electrons at high speed",
-    "more electrons"
+    "no electrons at all",
+    "more electrons",
+    "electrons at high speed"
    ],
    "answer": "no electrons at all",
    "generated": true,
@@ -2198,10 +2198,10 @@
    "format": "mcq",
    "prompt": "The two parts of an X-ray spectrum are:",
    "options": [
-    "a broad hump and sharp lines",
     "two sharp lines",
     "a single hump",
-    "a straight line"
+    "a straight line",
+    "a broad hump and sharp lines"
    ],
    "answer": "a broad hump and sharp lines",
    "generated": true,
@@ -2214,10 +2214,10 @@
    "format": "mcq",
    "prompt": "Changing the tube voltage moves:",
    "options": [
-    "the short-wavelength cut-off and the hump",
-    "the sharp lines only",
     "nothing at all",
-    "only the intensity of the lines"
+    "only the intensity of the lines",
+    "the short-wavelength cut-off and the hump",
+    "the sharp lines only"
    ],
    "answer": "the short-wavelength cut-off and the hump",
    "generated": true,
@@ -2230,10 +2230,10 @@
    "format": "mcq",
    "prompt": "Changing the target metal moves:",
    "options": [
-    "the sharp lines",
-    "the cut-off wavelength",
     "the tube voltage",
-    "the filament current"
+    "the filament current",
+    "the sharp lines",
+    "the cut-off wavelength"
    ],
    "answer": "the sharp lines",
    "generated": true,
@@ -2256,10 +2256,10 @@
    "format": "mcq",
    "prompt": "The momentum of an X-ray photon is obtained from its:",
    "options": [
-    "wavelength",
     "charge",
-    "mass",
-    "temperature"
+    "temperature",
+    "wavelength",
+    "mass"
    ],
    "answer": "wavelength",
    "generated": true,
@@ -2282,9 +2282,9 @@
    "format": "mcq",
    "prompt": "An airport bag scanner uses X-rays because they:",
    "options": [
-    "penetrate materials",
-    "are visible",
     "carry no energy",
+    "are visible",
+    "penetrate materials",
     "are magnetic"
    ],
    "answer": "penetrate materials",
@@ -2308,10 +2308,10 @@
    "format": "mcq",
    "prompt": "The wave associated with a moving particle is called:",
    "options": [
-    "the matter wave",
-    "the sound wave",
     "the electromagnetic wave",
-    "the shock wave"
+    "the shock wave",
+    "the matter wave",
+    "the sound wave"
    ],
    "answer": "the matter wave",
    "generated": true,
@@ -2324,10 +2324,10 @@
    "format": "mcq",
    "prompt": "The wavelength of a particle is obtained from its:",
    "options": [
-    "mass and speed",
     "charge and voltage",
     "colour and temperature",
-    "volume and pressure"
+    "volume and pressure",
+    "mass and speed"
    ],
    "answer": "mass and speed",
    "generated": true,
@@ -2350,10 +2350,10 @@
    "format": "mcq",
    "prompt": "The electron microscope resolves detail no light microscope can reach because its wavelength is:",
    "options": [
-    "much shorter",
+    "zero",
     "much longer",
-    "exactly the same",
-    "zero"
+    "much shorter",
+    "exactly the same"
    ],
    "answer": "much shorter",
    "generated": true,
@@ -2366,10 +2366,10 @@
    "format": "mcq",
    "prompt": "A beam of fast electrons through thin graphite lands on a screen forming:",
    "options": [
-    "a diffraction pattern",
     "a single bright dot",
-    "nothing at all",
-    "a continuous glow"
+    "a diffraction pattern",
+    "a continuous glow",
+    "nothing at all"
    ],
    "answer": "a diffraction pattern",
    "generated": true,
@@ -2392,9 +2392,9 @@
    "format": "mcq",
    "prompt": "A particle with larger mass and the same speed has a wavelength that is:",
    "options": [
-    "shorter",
     "longer",
     "unchanged",
+    "shorter",
     "zero"
    ],
    "answer": "shorter",

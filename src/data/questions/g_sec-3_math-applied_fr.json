@@ -384,9 +384,9 @@
    "format": "mcq",
    "prompt": "Si la résultante des forces sur un corps est nulle, le corps est:",
    "options": [
+    "accéléré",
     "en équilibre",
     "en mouvement uniforme",
-    "accéléré",
     "aucun"
    ],
    "answer": "en équilibre",
@@ -400,10 +400,10 @@
    "format": "mcq",
    "prompt": "La composante horizontale d'une force de 20 faisant 60 degrés vaut:",
    "options": [
-    "10",
+    "5",
     "17,3",
     "20",
-    "5"
+    "10"
    ],
    "answer": "10",
    "generated": true,
@@ -416,10 +416,10 @@
    "format": "mcq",
    "prompt": "L'équilibre d'un solide exige:",
    "options": [
-    "résultante nulle et somme des moments nulle",
-    "résultante nulle seulement",
     "somme des moments nulle seulement",
-    "aucun"
+    "aucun",
+    "résultante nulle et somme des moments nulle",
+    "résultante nulle seulement"
    ],
    "answer": "résultante nulle et somme des moments nulle",
    "generated": true,
@@ -792,10 +792,10 @@
    "format": "mcq",
    "prompt": "Le moment d'une force de 10 N à une distance perpendiculaire de 3 m vaut:",
    "options": [
+    "3",
     "30",
-    "13",
     "7",
-    "3"
+    "13"
    ],
    "answer": "30",
    "generated": true,
@@ -808,10 +808,10 @@
    "format": "mcq",
    "prompt": "Si la droite d'action de la force passe par le point, le moment est:",
    "options": [
-    "nul",
+    "infini",
     "maximal",
-    "égal à la force",
-    "infini"
+    "nul",
+    "égal à la force"
    ],
    "answer": "nul",
    "generated": true,
@@ -824,10 +824,10 @@
    "format": "mcq",
    "prompt": "L'unité du moment:",
    "options": [
-    "newton.mètre",
-    "newton",
+    "joule",
     "mètre",
-    "joule"
+    "newton",
+    "newton.mètre"
    ],
    "answer": "newton.mètre",
    "generated": true,
@@ -840,9 +840,9 @@
    "format": "mcq",
    "prompt": "Le moment est négatif quand la rotation est:",
    "options": [
-    "horaire",
     "antihoraire",
     "nulle",
+    "horaire",
     "aucune"
    ],
    "answer": "horaire",
@@ -896,9 +896,9 @@
    "format": "mcq",
    "prompt": "Le moment d'une force F par rapport à un point O se calcule par la relation :",
    "options": [
-    "MO = r x F (produit vectoriel)",
+    "MO = F / r (quotient)",
     "MO = r + F (somme)",
-    "MO = F / r (quotient)"
+    "MO = r x F (produit vectoriel)"
    ],
    "answer": "MO = r x F (produit vectoriel)",
    "generated": true,
@@ -921,9 +921,9 @@
    "format": "mcq",
    "prompt": "Si la force fait tourner le corps autour de O dans le sens contraire des aiguilles d'une montre, la mesure algébrique du vecteur moment est :",
    "options": [
-    "positive",
+    "nulle",
     "négative",
-    "nulle"
+    "positive"
    ],
    "answer": "positive",
    "generated": true,
@@ -946,9 +946,9 @@
    "format": "mcq",
    "prompt": "Dans l'exemple de la leçon, le moment de la force F = 3i + 4j appliquée au point A(-1, 3) par rapport à l'origine est :",
    "options": [
-    "moins 13 k",
     "13 k",
-    "moins 7 k"
+    "moins 7 k",
+    "moins 13 k"
    ],
    "answer": "moins 13 k",
    "generated": true,
@@ -986,9 +986,9 @@
    "format": "mcq",
    "prompt": "Le principe des moments est aussi appelé :",
    "options": [
-    "théorème de Varignon",
     "théorème de Pythagore",
-    "troisième loi de Newton"
+    "troisième loi de Newton",
+    "théorème de Varignon"
    ],
    "answer": "théorème de Varignon",
    "generated": true,
@@ -1351,10 +1351,10 @@
    "format": "mcq",
    "prompt": "La résultante de deux forces parallèles 6 et 9 N de même sens:",
    "options": [
-    "15",
-    "3",
     "54",
-    "7,5"
+    "3",
+    "7,5",
+    "15"
    ],
    "answer": "15",
    "generated": true,
@@ -1367,10 +1367,10 @@
    "format": "mcq",
    "prompt": "La résultante de deux forces parallèles 6 et 9 N de sens contraires:",
    "options": [
-    "3",
     "15",
     "54",
-    "7,5"
+    "7,5",
+    "3"
    ],
    "answer": "3",
    "generated": true,
@@ -1384,8 +1384,8 @@
    "prompt": "La résultante agit toujours plus près de:",
    "options": [
     "la force la plus grande",
-    "la force la plus petite",
     "du milieu",
+    "la force la plus petite",
     "aucune"
    ],
    "answer": "la force la plus grande",
@@ -1399,10 +1399,10 @@
    "format": "mcq",
    "prompt": "Deux forces parallèles égales et opposées forment:",
    "options": [
+    "aucun",
     "un couple",
-    "une résultante nulle",
     "une force unique",
-    "aucun"
+    "une résultante nulle"
    ],
    "answer": "un couple",
    "generated": true,
@@ -1445,9 +1445,9 @@
    "format": "mcq",
    "prompt": "La norme de la résultante de deux forces parallèles de même sens est égale à :",
    "options": [
-    "la somme de leurs normes",
     "la différence de leurs normes",
-    "le produit de leurs normes"
+    "le produit de leurs normes",
+    "la somme de leurs normes"
    ],
    "answer": "la somme de leurs normes",
    "generated": true,
@@ -1470,9 +1470,9 @@
    "format": "mcq",
    "prompt": "Dans l'exemple de la leçon, deux forces de même sens de normes 5 et 7 Newtons agissent en A et B avec AB = 36 cm ; la norme de la résultante est :",
    "options": [
+    "35 Newton",
     "12 Newton",
-    "2 Newton",
-    "35 Newton"
+    "2 Newton"
    ],
    "answer": "12 Newton",
    "generated": true,
@@ -1495,8 +1495,8 @@
    "format": "mcq",
    "prompt": "La résultante de deux forces parallèles de sens contraires et d'inégales normes agit :",
    "options": [
-    "dans le sens de la force de plus grande norme",
     "dans le sens de la force de plus petite norme",
+    "dans le sens de la force de plus grande norme",
     "perpendiculairement aux deux forces"
    ],
    "answer": "dans le sens de la force de plus grande norme",
@@ -1831,9 +1831,9 @@
    "prompt": "Le nombre de conditions d'équilibre d'un corps sous des forces coplanaires est:",
    "options": [
     "trois",
+    "quatre",
     "deux",
-    "une",
-    "quatre"
+    "une"
    ],
    "answer": "trois",
    "generated": true,
@@ -1846,10 +1846,10 @@
    "format": "mcq",
    "prompt": "Un corps en équilibre sous deux forces : ces forces sont:",
    "options": [
-    "égales et opposées",
-    "de même sens",
     "perpendiculaires",
-    "parallèles"
+    "de même sens",
+    "parallèles",
+    "égales et opposées"
    ],
    "answer": "égales et opposées",
    "generated": true,
@@ -1862,10 +1862,10 @@
    "format": "mcq",
    "prompt": "La réaction normale d'un corps de masse 5 kg sur un plan horizontal vaut:",
    "options": [
-    "49 N",
-    "5 N",
     "9,8 N",
-    "50 N"
+    "50 N",
+    "5 N",
+    "49 N"
    ],
    "answer": "49 N",
    "generated": true,
@@ -1878,10 +1878,10 @@
    "format": "mcq",
    "prompt": "Si les forces sur un corps sont en équilibre, la somme des moments par rapport à un point quelconque est:",
    "options": [
-    "nulle",
-    "maximale",
     "égale à la force",
-    "infinie"
+    "infinie",
+    "maximale",
+    "nulle"
    ],
    "answer": "nulle",
    "generated": true,
@@ -1925,8 +1925,8 @@
    "prompt": "Un corps soumis à un système de forces coplanaires est en équilibre statique si :",
    "options": [
     "le vecteur résultante est nul et la somme des moments par rapport à un point est nulle",
-    "seul le vecteur résultante est nul",
-    "seule la somme des moments est nulle"
+    "seule la somme des moments est nulle",
+    "seul le vecteur résultante est nul"
    ],
    "answer": "le vecteur résultante est nul et la somme des moments par rapport à un point est nulle",
    "generated": true,
@@ -1974,9 +1974,9 @@
    "format": "mcq",
    "prompt": "Dans l'exemple 2, une tige uniforme est suspendue par deux fils, la tension en A étant le double de la tension en B, et un poids de 150 Newtons y est suspendu ; la tension en B est :",
    "options": [
-    "70 Newton",
+    "60 Newton",
     "150 Newton",
-    "60 Newton"
+    "70 Newton"
    ],
    "answer": "70 Newton",
    "generated": true,
@@ -2349,9 +2349,9 @@
    "format": "mcq",
    "prompt": "Le moment d'un couple de forces de 10 N avec une distance de 4 m vaut:",
    "options": [
-    "40",
     "14",
     "2,5",
+    "40",
     "4"
    ],
    "answer": "40",
@@ -2365,9 +2365,9 @@
    "format": "mcq",
    "prompt": "La résultante des forces d'un couple vaut:",
    "options": [
-    "zéro",
     "le double de la force",
     "la force",
+    "zéro",
     "aucune"
    ],
    "answer": "zéro",
@@ -2381,8 +2381,8 @@
    "format": "mcq",
    "prompt": "Le moment d'un couple dépend de:",
    "options": [
-    "l'intensité de la force et la distance entre leurs droites d'action",
     "la position du point",
+    "l'intensité de la force et la distance entre leurs droites d'action",
     "l'axe seulement",
     "la masse"
    ],
@@ -2398,9 +2398,9 @@
    "prompt": "Le moment d'un couple par rapport à tout point du plan est:",
    "options": [
     "constant",
-    "variable",
     "toujours nul",
-    "infini"
+    "infini",
+    "variable"
    ],
    "answer": "constant",
    "generated": true,
@@ -2415,8 +2415,8 @@
    "options": [
     "une rotation seulement",
     "une translation seulement",
-    "les deux",
-    "rien"
+    "rien",
+    "les deux"
    ],
    "answer": "une rotation seulement",
    "generated": true,
@@ -2459,9 +2459,9 @@
    "format": "mcq",
    "prompt": "Un couple est un système de deux forces :",
    "options": [
+    "de normes différentes et de sens contraires",
     "de même norme, de sens contraires et de lignes d'action différentes",
-    "de même norme, de même sens et de même ligne d'action",
-    "de normes différentes et de sens contraires"
+    "de même norme, de même sens et de même ligne d'action"
    ],
    "answer": "de même norme, de sens contraires et de lignes d'action différentes",
    "generated": true,
@@ -2484,9 +2484,9 @@
    "format": "mcq",
    "prompt": "Le moment d'un couple est :",
    "options": [
-    "un vecteur constant indépendant du point par rapport auquel on calcule les moments",
     "un vecteur qui dépend du point choisi",
-    "toujours égal à zéro"
+    "toujours égal à zéro",
+    "un vecteur constant indépendant du point par rapport auquel on calcule les moments"
    ],
    "answer": "un vecteur constant indépendant du point par rapport auquel on calcule les moments",
    "generated": true,
@@ -2509,8 +2509,8 @@
    "format": "mcq",
    "prompt": "Si F1 = 2i + bj et F2 = ai - 5j forment un couple, la valeur de a est :",
    "options": [
-    "moins 2",
     "2",
+    "moins 2",
     "5"
    ],
    "answer": "moins 2",
@@ -2849,8 +2849,8 @@
    "format": "mcq",
    "prompt": "Le moment résultant de deux couples de 20 et 30 N.m de même sens:",
    "options": [
-    "50",
     "10",
+    "50",
     "600",
     "25"
    ],
@@ -2866,9 +2866,9 @@
    "prompt": "Le moment résultant de deux couples de 20 et 30 N.m de sens contraires:",
    "options": [
     "10",
+    "25",
     "50",
-    "600",
-    "25"
+    "600"
    ],
    "answer": "10",
    "generated": true,
@@ -2881,10 +2881,10 @@
    "format": "mcq",
    "prompt": "Deux couples équivalents ont le même:",
    "options": [
-    "moment",
+    "sens",
     "force",
     "bras",
-    "sens"
+    "moment"
    ],
    "answer": "moment",
    "generated": true,
@@ -2897,10 +2897,10 @@
    "format": "mcq",
    "prompt": "Si le moment du couple résultant est nul, le corps est:",
    "options": [
-    "en équilibre",
     "en rotation",
     "en mouvement",
-    "aucun"
+    "aucun",
+    "en équilibre"
    ],
    "answer": "en équilibre",
    "generated": true,
@@ -2943,9 +2943,9 @@
    "format": "mcq",
    "prompt": "Un système de forces coplanaires est équivalent à un couple si :",
    "options": [
-    "la résultante des forces est nulle et la somme de leurs moments par rapport à un point n'est pas nulle",
     "la résultante des forces est nulle et la somme de leurs moments aussi",
-    "seule la somme des moments est nulle"
+    "seule la somme des moments est nulle",
+    "la résultante des forces est nulle et la somme de leurs moments par rapport à un point n'est pas nulle"
    ],
    "answer": "la résultante des forces est nulle et la somme de leurs moments par rapport à un point n'est pas nulle",
    "generated": true,
@@ -2968,9 +2968,9 @@
    "format": "mcq",
    "prompt": "Si la résultante d'un système de forces coplanaires concourantes est nulle, alors le système est :",
    "options": [
-    "en équilibre mais n'est pas équivalent à un couple",
+    "ni en équilibre ni un couple",
     "équivalent à un couple",
-    "ni en équilibre ni un couple"
+    "en équilibre mais n'est pas équivalent à un couple"
    ],
    "answer": "en équilibre mais n'est pas équivalent à un couple",
    "generated": true,
@@ -3353,10 +3353,10 @@
    "format": "mcq",
    "prompt": "Un corps partant du repos avec une accélération de 5 m/s^2 a une vitesse après 4 s de:",
    "options": [
-    "20 m/s",
     "9 m/s",
-    "5 m/s",
-    "25 m/s"
+    "20 m/s",
+    "25 m/s",
+    "5 m/s"
    ],
    "answer": "20 m/s",
    "generated": true,
@@ -3369,10 +3369,10 @@
    "format": "mcq",
    "prompt": "La deuxième loi de Newton est:",
    "options": [
-    "F = m a",
     "a / F = m",
-    "F = a/m",
-    "F = m a^2"
+    "F = m a",
+    "F = m a^2",
+    "F = a/m"
    ],
    "answer": "F = m a",
    "generated": true,
@@ -3386,9 +3386,9 @@
    "prompt": "Si un corps se déplace à vitesse uniforme, son accélération est:",
    "options": [
     "nulle",
+    "infinie",
     "constante positive",
-    "croissante",
-    "infinie"
+    "croissante"
    ],
    "answer": "nulle",
    "generated": true,
@@ -3401,9 +3401,9 @@
    "format": "mcq",
    "prompt": "La quantité de mouvement d'un corps de masse 4 kg à 5 m/s:",
    "options": [
-    "20",
     "9",
     "1,25",
+    "20",
     "45"
    ],
    "answer": "20",
@@ -3827,10 +3827,10 @@
    "format": "mcq",
    "prompt": "Si r = (t^2, 2t) la vitesse à t = 2 vaut:",
    "options": [
-    "(4, 2)",
-    "(2, 2)",
     "(4, 4)",
-    "(2, 4)"
+    "(4, 2)",
+    "(2, 4)",
+    "(2, 2)"
    ],
    "answer": "(4, 2)",
    "generated": true,
@@ -3843,9 +3843,9 @@
    "format": "mcq",
    "prompt": "La dérivée du vecteur position par rapport au temps donne:",
    "options": [
-    "la vitesse",
-    "l'accélération",
     "le déplacement",
+    "l'accélération",
+    "la vitesse",
     "la force"
    ],
    "answer": "la vitesse",
@@ -3859,8 +3859,8 @@
    "format": "mcq",
    "prompt": "Si v = (3, 4) l'intensité de la vitesse est:",
    "options": [
-    "5",
     "7",
+    "5",
     "12",
     "25"
    ],
@@ -3875,10 +3875,10 @@
    "format": "mcq",
    "prompt": "Un corps est instantanément au repos quand:",
    "options": [
-    "v = 0",
-    "a = 0",
     "r = 0",
-    "aucun"
+    "v = 0",
+    "aucun",
+    "a = 0"
    ],
    "answer": "v = 0",
    "generated": true,
@@ -3982,8 +3982,8 @@
    "prompt": "La vitesse d'une particule en mouvement rectiligne est donnée par :",
    "options": [
     "v = ds/dt",
-    "v = s/t2",
-    "v = d2s/dt2"
+    "v = d2s/dt2",
+    "v = s/t2"
    ],
    "answer": "v = ds/dt",
    "generated": true,
@@ -4006,8 +4006,8 @@
    "format": "mcq",
    "prompt": "La distance parcourue par la particule pendant un intervalle de temps est égale à :",
    "options": [
-    "l'intégrale de la norme de la vitesse sur cet intervalle",
     "la variation de la vitesse sur cet intervalle",
+    "l'intégrale de la norme de la vitesse sur cet intervalle",
     "l'accélération multipliée par le temps"
    ],
    "answer": "l'intégrale de la norme de la vitesse sur cet intervalle",
@@ -4031,9 +4031,9 @@
    "format": "mcq",
    "prompt": "Dans le même exemple, la hauteur maximale atteinte par la pierre est :",
    "options": [
-    "122,5 mètres",
     "78,4 mètres",
-    "49 mètres"
+    "49 mètres",
+    "122,5 mètres"
    ],
    "answer": "122,5 mètres",
    "generated": true,
@@ -4046,9 +4046,9 @@
    "format": "mcq",
    "prompt": "La position d'une particule en mouvement est :",
    "options": [
-    "une grandeur vectorielle qui peut s'exprimer en fonction du temps",
+    "toujours égale à zéro",
     "une grandeur scalaire seulement",
-    "toujours égale à zéro"
+    "une grandeur vectorielle qui peut s'exprimer en fonction du temps"
    ],
    "answer": "une grandeur vectorielle qui peut s'exprimer en fonction du temps",
    "generated": true,
@@ -4422,9 +4422,9 @@
    "prompt": "Si a = 6t et le corps part du repos alors v vaut:",
    "options": [
     "3t^2",
-    "6t^2",
+    "6t",
     "3t",
-    "6t"
+    "6t^2"
    ],
    "answer": "3t^2",
    "generated": true,
@@ -4437,9 +4437,9 @@
    "format": "mcq",
    "prompt": "Si l'accélération est fonction du temps, la vitesse vaut:",
    "options": [
-    "l'intégrale de l'accélération",
     "la dérivée de l'accélération",
     "la dérivée seconde du déplacement",
+    "l'intégrale de l'accélération",
     "aucune"
    ],
    "answer": "l'intégrale de l'accélération",
@@ -4469,10 +4469,10 @@
    "format": "mcq",
    "prompt": "Une fusée est un corps à:",
    "options": [
-    "masse variable",
+    "aucun",
     "masse constante",
-    "repos",
-    "aucun"
+    "masse variable",
+    "repos"
    ],
    "answer": "masse variable",
    "generated": true,
@@ -4515,9 +4515,9 @@
    "format": "mcq",
    "prompt": "La deuxième loi de Newton énonce que la variation de la quantité de mouvement par rapport au temps est :",
    "options": [
-    "proportionnelle à la force appliquée et se produit dans le sens de cette force",
     "toujours nulle",
-    "égale à la masse du corps"
+    "égale à la masse du corps",
+    "proportionnelle à la force appliquée et se produit dans le sens de cette force"
    ],
    "answer": "proportionnelle à la force appliquée et se produit dans le sens de cette force",
    "generated": true,
@@ -4540,9 +4540,9 @@
    "format": "mcq",
    "prompt": "Un kilogramme-poids (1 kg.p) est égal à :",
    "options": [
-    "9,8 Newton",
+    "1 Newton",
     "980 Newton",
-    "1 Newton"
+    "9,8 Newton"
    ],
    "answer": "9,8 Newton",
    "generated": true,
@@ -4565,8 +4565,8 @@
    "format": "mcq",
    "prompt": "Pour un corps de masse variable l'équation du mouvement s'écrit sous la forme :",
    "options": [
-    "F = d/dt (m v)",
     "F = m a seulement",
+    "F = d/dt (m v)",
     "F = m ÷ v"
    ],
    "answer": "F = d/dt (m v)",
@@ -4910,10 +4910,10 @@
    "format": "mcq",
    "prompt": "Deux masses égales suspendues à une poulie : le système est:",
    "options": [
-    "en équilibre",
-    "accéléré",
     "en rotation",
-    "aucun"
+    "aucun",
+    "accéléré",
+    "en équilibre"
    ],
    "answer": "en équilibre",
    "generated": true,
@@ -4926,9 +4926,9 @@
    "format": "mcq",
    "prompt": "La tension du fil dans un système de poulies est:",
    "options": [
-    "la même le long du fil",
     "différente à chaque corps",
     "nulle",
+    "la même le long du fil",
     "plus grande au corps léger"
    ],
    "answer": "la même le long du fil",
@@ -4942,10 +4942,10 @@
    "format": "mcq",
    "prompt": "L'accélération d'un système de masses 2 et 4 kg vaut:",
    "options": [
+    "g",
     "g/3",
     "g/2",
-    "2g",
-    "g"
+    "2g"
    ],
    "answer": "g/3",
    "generated": true,
@@ -4958,9 +4958,9 @@
    "format": "mcq",
    "prompt": "L'accélération dans un système de poulies est dirigée vers:",
    "options": [
+    "aucune direction",
     "le corps le plus lourd",
     "le corps le plus léger",
-    "aucune direction",
     "toujours vers le bas"
    ],
    "answer": "le corps le plus lourd",
@@ -5004,9 +5004,9 @@
    "format": "mcq",
    "prompt": "La troisième loi de Newton énonce que :",
    "options": [
+    "la force est égale à la masse multipliée par l'accélération",
     "à toute action correspond une réaction de même norme et de sens opposé",
-    "un corps reste au repos tant qu'aucune force n'agit sur lui",
-    "la force est égale à la masse multipliée par l'accélération"
+    "un corps reste au repos tant qu'aucune force n'agit sur lui"
    ],
    "answer": "à toute action correspond une réaction de même norme et de sens opposé",
    "generated": true,
@@ -5029,8 +5029,8 @@
    "format": "mcq",
    "prompt": "Lorsque l'ascenseur monte avec une accélération de norme a, l'équation du mouvement de la personne est :",
    "options": [
-    "m a = N - mg (N moins mg)",
     "m a = mg - N (mg moins N)",
+    "m a = N - mg (N moins mg)",
     "m a = N + mg (somme)"
    ],
    "answer": "m a = N - mg (N moins mg)",
@@ -5333,9 +5333,9 @@
    "sourcePage": 110,
    "source": "authored",
    "options": [
-    "-12",
     "-13",
     "-14",
+    "-12",
     "-15"
    ]
   },
@@ -5425,10 +5425,10 @@
    "format": "mcq",
    "prompt": "L'impulsion vaut:",
    "options": [
-    "F x t",
     "F x s",
-    "m x v",
-    "m x a"
+    "m x a",
+    "F x t",
+    "m x v"
    ],
    "answer": "F x t",
    "generated": true,
@@ -5457,9 +5457,9 @@
    "format": "mcq",
    "prompt": "Une force de 5 N pendant 4 s donne une impulsion de:",
    "options": [
-    "20 N.s",
     "9 N.s",
     "1,25 N.s",
+    "20 N.s",
     "4 N.s"
    ],
    "answer": "20 N.s",
@@ -5473,9 +5473,9 @@
    "format": "mcq",
    "prompt": "L'unité de l'impulsion:",
    "options": [
-    "newton.seconde",
     "newton",
     "joule",
+    "newton.seconde",
     "watt"
    ],
    "answer": "newton.seconde",
@@ -5529,8 +5529,8 @@
    "format": "mcq",
    "prompt": "L'impulsion I est un vecteur de :",
    "options": [
-    "même sens que le vecteur force F",
     "sens opposé au vecteur force F",
+    "même sens que le vecteur force F",
     "direction perpendiculaire au vecteur force F"
    ],
    "answer": "même sens que le vecteur force F",
@@ -5554,9 +5554,9 @@
    "format": "mcq",
    "prompt": "L'unité kg.m/s de la norme de l'impulsion est la même que :",
    "options": [
+    "joule",
     "N.s",
-    "dyne.s",
-    "joule"
+    "dyne.s"
    ],
    "answer": "N.s",
    "generated": true,
@@ -5869,9 +5869,9 @@
    "format": "mcq",
    "prompt": "Le travail vaut:",
    "options": [
-    "F x d x cos theta",
     "F x d",
     "F x t",
+    "F x d x cos theta",
     "m x a"
    ],
    "answer": "F x d x cos theta",
@@ -5885,9 +5885,9 @@
    "format": "mcq",
    "prompt": "L'unité du travail:",
    "options": [
-    "joule",
-    "newton",
     "watt",
+    "newton",
+    "joule",
     "newton.seconde"
    ],
    "answer": "joule",
@@ -5901,10 +5901,10 @@
    "format": "mcq",
    "prompt": "Le travail est nul quand l'angle entre la force et le déplacement est:",
    "options": [
+    "60 degrés",
     "90 degrés",
     "0",
-    "30 degrés",
-    "60 degrés"
+    "30 degrés"
    ],
    "answer": "90 degrés",
    "generated": true,
@@ -5918,9 +5918,9 @@
    "prompt": "Une force de 10 N déplace un corps de 3 m sous 60 degrés, le travail vaut:",
    "options": [
     "15 J",
-    "30 J",
     "26 J",
-    "5 J"
+    "5 J",
+    "30 J"
    ],
    "answer": "15 J",
    "generated": true,
@@ -5963,9 +5963,9 @@
    "format": "mcq",
    "prompt": "Le travail d'une force constante est défini comme :",
    "options": [
-    "le produit scalaire du vecteur force par le vecteur déplacement",
+    "le quotient de la force par le déplacement",
     "le produit vectoriel du vecteur force par le vecteur déplacement",
-    "le quotient de la force par le déplacement"
+    "le produit scalaire du vecteur force par le vecteur déplacement"
    ],
    "answer": "le produit scalaire du vecteur force par le vecteur déplacement",
    "generated": true,
@@ -5988,9 +5988,9 @@
    "format": "mcq",
    "prompt": "Si la direction de la force constante est perpendiculaire à la direction du déplacement, le travail est :",
    "options": [
+    "négatif",
     "nul",
-    "maximal",
-    "négatif"
+    "maximal"
    ],
    "answer": "nul",
    "generated": true,
@@ -6328,10 +6328,10 @@
    "format": "mcq",
    "prompt": "L'énergie cinétique d'un corps de masse 2 kg à 6 m/s:",
    "options": [
+    "6 J",
     "36 J",
-    "12 J",
     "72 J",
-    "6 J"
+    "12 J"
    ],
    "answer": "36 J",
    "generated": true,
@@ -6344,10 +6344,10 @@
    "format": "mcq",
    "prompt": "L'énergie potentielle d'un corps de masse 5 kg à 4 m (g = 9,8):",
    "options": [
+    "98 J",
     "196 J",
     "20 J",
-    "10,8 J",
-    "98 J"
+    "10,8 J"
    ],
    "answer": "196 J",
    "generated": true,
@@ -6360,10 +6360,10 @@
    "format": "mcq",
    "prompt": "Quand la vitesse double, l'énergie cinétique:",
    "options": [
-    "devient quatre fois plus grande",
+    "diminue",
     "double",
     "ne change pas",
-    "diminue"
+    "devient quatre fois plus grande"
    ],
    "answer": "devient quatre fois plus grande",
    "generated": true,
@@ -6376,8 +6376,8 @@
    "format": "mcq",
    "prompt": "La somme de l'énergie cinétique et potentielle dans un système isolé:",
    "options": [
-    "est constante",
     "augmente",
+    "est constante",
     "diminue",
     "est nulle"
    ],
@@ -6447,9 +6447,9 @@
    "format": "mcq",
    "prompt": "Si la masse est mesurée en g et la vitesse en cm/s, l'unité de l'énergie cinétique est :",
    "options": [
-    "l'erg",
     "le joule",
-    "le newton"
+    "le newton",
+    "l'erg"
    ],
    "answer": "l'erg",
    "generated": true,
@@ -6462,9 +6462,9 @@
    "format": "mcq",
    "prompt": "Dans l'exemple 1, un corps de masse 100 g animé de la vitesse v = 5i + 12j cm/s a une énergie cinétique, en erg, égale à :",
    "options": [
+    "8,45",
     "8450",
-    "169",
-    "8,45"
+    "169"
    ],
    "answer": "8450",
    "generated": true,
@@ -6827,10 +6827,10 @@
    "format": "mcq",
    "prompt": "La puissance vaut:",
    "options": [
-    "travail / durée",
-    "travail x durée",
     "force x durée",
-    "masse x accélération"
+    "masse x accélération",
+    "travail / durée",
+    "travail x durée"
    ],
    "answer": "travail / durée",
    "generated": true,
@@ -6843,9 +6843,9 @@
    "format": "mcq",
    "prompt": "L'unité de la puissance:",
    "options": [
-    "watt",
-    "joule",
     "newton",
+    "joule",
+    "watt",
     "newton.seconde"
    ],
    "answer": "watt",
@@ -6859,10 +6859,10 @@
    "format": "mcq",
    "prompt": "Une force de 10 N déplace un corps à 3 m/s, la puissance est:",
    "options": [
-    "30 W",
     "13 W",
-    "3,3 W",
-    "10 W"
+    "10 W",
+    "30 W",
+    "3,3 W"
    ],
    "answer": "30 W",
    "generated": true,
@@ -6875,10 +6875,10 @@
    "format": "mcq",
    "prompt": "Si 500 J de travail sont faits en 10 s, la puissance est:",
    "options": [
-    "50 W",
-    "5000 W",
+    "50 J",
     "10 W",
-    "50 J"
+    "5000 W",
+    "50 W"
    ],
    "answer": "50 W",
    "generated": true,
@@ -6922,8 +6922,8 @@
    "prompt": "La puissance est définie comme :",
    "options": [
     "le travail effectué par unité de temps",
-    "le travail fourni par une force quelle que soit la durée",
-    "la variation de la quantité de mouvement du corps"
+    "la variation de la quantité de mouvement du corps",
+    "le travail fourni par une force quelle que soit la durée"
    ],
    "answer": "le travail effectué par unité de temps",
    "generated": true,
@@ -6947,8 +6947,8 @@
    "prompt": "La puissance est :",
    "options": [
     "une grandeur scalaire définie à un instant donné en fonction de F et V",
-    "une grandeur vectorielle",
-    "toujours une grandeur constante"
+    "toujours une grandeur constante",
+    "une grandeur vectorielle"
    ],
    "answer": "une grandeur scalaire définie à un instant donné en fonction de F et V",
    "generated": true,

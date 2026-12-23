@@ -108,10 +108,10 @@
    "format": "mcq",
    "prompt": "Match: \"Good\" goes with .............",
    "options": [
-    "morning, teacher!",
     "My name is Sara.",
-    "meet you!",
-    "Goodbye! See you."
+    "Goodbye! See you.",
+    "morning, teacher!",
+    "meet you!"
    ],
    "answer": "morning, teacher!",
    "generated": true,
@@ -125,9 +125,9 @@
    "prompt": "Match: \"Hello!\" goes with .............",
    "options": [
     "morning, teacher!",
-    "My name is Sara.",
     "meet you!",
-    "Goodbye! See you."
+    "Goodbye! See you.",
+    "My name is Sara."
    ],
    "answer": "My name is Sara.",
    "generated": true,
@@ -140,9 +140,9 @@
    "format": "mcq",
    "prompt": "Match: \"Goodbye!\" goes with .............",
    "options": [
+    "meet you!",
     "morning, teacher!",
     "My name is Sara.",
-    "meet you!",
     "Goodbye! See you."
    ],
    "answer": "Goodbye! See you.",
@@ -156,10 +156,10 @@
    "format": "mcq",
    "prompt": "At 8 a.m. you say: \"Good ______, class!\"",
    "options": [
-    "night",
-    "morning",
     "bye",
-    "afternoon"
+    "morning",
+    "afternoon",
+    "night"
    ],
    "answer": "morning",
    "generated": true,
@@ -182,10 +182,10 @@
    "format": "mcq",
    "prompt": "What does Sara answer when Ali asks \"How old are you?\"",
    "options": [
+    "Nice to meet you.",
     "I am 15 years old.",
-    "I am 16 years old.",
     "My name is Sara.",
-    "Nice to meet you."
+    "I am 16 years old."
    ],
    "answer": "I am 15 years old.",
    "generated": true,
@@ -198,9 +198,9 @@
    "format": "mcq",
    "prompt": "What does Ali say at the end of the dialog?",
    "options": [
+    "Nice to meet you.",
     "Good morning!",
     "Goodbye!",
-    "Nice to meet you.",
     "How old are you?"
    ],
    "answer": "Goodbye!",
@@ -216,8 +216,8 @@
    "options": [
     "a word you say when you leave a place",
     "a polite way to say you are happy to meet someone",
-    "a friendly greeting used when you meet someone",
-    "students in the same class"
+    "students in the same class",
+    "a friendly greeting used when you meet someone"
    ],
    "answer": "students in the same class",
    "generated": true,
@@ -230,10 +230,10 @@
    "format": "mcq",
    "prompt": "\"Goodbye!\" is:",
    "options": [
-    "students in the same class",
     "a friendly greeting used when you meet someone",
+    "a polite way to say you are happy to meet someone",
     "a word you say when you leave a place",
-    "a polite way to say you are happy to meet someone"
+    "students in the same class"
    ],
    "answer": "a word you say when you leave a place",
    "generated": true,
@@ -246,10 +246,10 @@
    "format": "mcq",
    "prompt": "\"Nice to meet you!\" is:",
    "options": [
-    "students in the same class",
-    "a polite way to say you are happy to meet someone for the first time",
+    "a friendly greeting used when you meet someone",
     "a word you say when you leave a place",
-    "a friendly greeting used when you meet someone"
+    "a polite way to say you are happy to meet someone for the first time",
+    "students in the same class"
    ],
    "answer": "a polite way to say you are happy to meet someone for the first time",
    "generated": true,
@@ -303,8 +303,8 @@
    "prompt": "Choose the correct answer: (Am / Is / Are) you from Egypt?",
    "options": [
     "Am",
-    "Is",
     "Are",
+    "Is",
     "Be"
    ],
    "answer": "Are",
@@ -319,9 +319,9 @@
    "prompt": "Choose the correct answer: My name (am / is / are) Tarek.",
    "options": [
     "am",
-    "is",
+    "be",
     "are",
-    "be"
+    "is"
    ],
    "answer": "is",
    "generated": true,
@@ -334,10 +334,10 @@
    "format": "mcq",
    "prompt": "Choose the correct answer: (Am / Is / Are) I in the right classroom?",
    "options": [
-    "Am",
-    "Is",
     "Are",
-    "Be"
+    "Be",
+    "Is",
+    "Am"
    ],
    "answer": "Am",
    "generated": true,
@@ -350,10 +350,10 @@
    "format": "mcq",
    "prompt": "Choose the correct answer: They (am / is / are) sixteen years old.",
    "options": [
+    "be",
     "am",
-    "is",
     "are",
-    "be"
+    "is"
    ],
    "answer": "are",
    "generated": true,
@@ -367,9 +367,9 @@
    "prompt": "Choose the correct answer: (Am / Is / Are) it 8:00 a.m?",
    "options": [
     "Am",
-    "Is",
+    "Be",
     "Are",
-    "Be"
+    "Is"
    ],
    "answer": "Is",
    "generated": true,
@@ -442,10 +442,10 @@
    "format": "mcq",
    "prompt": "Mona is a new ............. here.",
    "options": [
-    "teacher",
-    "friend",
+    "parent",
     "student",
-    "parent"
+    "teacher",
+    "friend"
    ],
    "answer": "student",
    "generated": true,
@@ -459,9 +459,9 @@
    "prompt": "I sit at the first ............. .",
    "options": [
     "chair",
-    "door",
+    "board",
     "desk",
-    "board"
+    "door"
    ],
    "answer": "desk",
    "generated": true,
@@ -474,10 +474,10 @@
    "format": "mcq",
    "prompt": "The teacher says, \"Please, ............. down.\"",
    "options": [
-    "stand",
     "go",
+    "run",
     "sit",
-    "run"
+    "stand"
    ],
    "answer": "sit",
    "generated": true,
@@ -560,9 +560,9 @@
    "format": "mcq",
    "prompt": "Which word has a long \"a\" sound?",
    "options": [
-    "bag",
     "hand",
     "name",
+    "bag",
     "stand"
    ],
    "answer": "name",
@@ -576,10 +576,10 @@
    "format": "mcq",
    "prompt": "Which word begins with the blend \"cl\"?",
    "options": [
+    "pen",
     "please",
     "class",
-    "play",
-    "pen"
+    "play"
    ],
    "answer": "class",
    "generated": true,
@@ -742,10 +742,10 @@
    "format": "mcq",
    "prompt": "The word \"language\" means:",
    "options": [
-    "the way people live, eat, and celebrate",
-    "words people use to speak and communicate",
     "things that happened in the past",
-    "websites or apps to talk and share with people"
+    "the way people live, eat, and celebrate",
+    "websites or apps to talk and share with people",
+    "words people use to speak and communicate"
    ],
    "answer": "words people use to speak and communicate",
    "generated": true,
@@ -760,8 +760,8 @@
    "options": [
     "the way people live, eat, and celebrate",
     "things that happened in the past",
-    "places where people live",
-    "words people use to speak"
+    "words people use to speak",
+    "places where people live"
    ],
    "answer": "the way people live, eat, and celebrate",
    "generated": true,
@@ -774,10 +774,10 @@
    "format": "mcq",
    "prompt": "The word \"history\" means:",
    "options": [
-    "the way people live and eat",
-    "things that happened in the past",
     "words people use to speak",
-    "websites or apps to share with people"
+    "the way people live and eat",
+    "websites or apps to share with people",
+    "things that happened in the past"
    ],
    "answer": "things that happened in the past",
    "generated": true,
@@ -790,10 +790,10 @@
    "format": "mcq",
    "prompt": "The word \"social media\" means:",
    "options": [
+    "words people use to speak",
     "places where people live",
     "things that happened in the past",
-    "websites or apps to talk and share with people",
-    "words people use to speak"
+    "websites or apps to talk and share with people"
    ],
    "answer": "websites or apps to talk and share with people",
    "generated": true,
@@ -806,10 +806,10 @@
    "format": "mcq",
    "prompt": "When you meet a new friend at school, you say \".............\"",
    "options": [
-    "Goodbye",
+    "Name",
     "Hello",
     "Sit down",
-    "Name"
+    "Goodbye"
    ],
    "answer": "Hello",
    "generated": true,
@@ -823,8 +823,8 @@
    "prompt": "A ............. is someone who teaches students at school.",
    "options": [
     "desk",
-    "student",
     "teacher",
+    "student",
     "book"
    ],
    "answer": "teacher",
@@ -838,10 +838,10 @@
    "format": "mcq",
    "prompt": "Before you speak in class, you should ............. .",
    "options": [
-    "open your book",
-    "close your bag",
+    "raise your hand",
     "sit down",
-    "raise your hand"
+    "open your book",
+    "close your bag"
    ],
    "answer": "raise your hand",
    "generated": true,
@@ -854,10 +854,10 @@
    "format": "mcq",
    "prompt": "I am from Egypt. I love my Egyptian ............. .",
    "options": [
-    "age",
-    "culture",
     "pencil",
-    "desk"
+    "culture",
+    "desk",
+    "age"
    ],
    "answer": "culture",
    "generated": true,
@@ -870,10 +870,10 @@
    "format": "mcq",
    "prompt": "\"Sixteen\" is my ............. .",
    "options": [
-    "name",
+    "age",
     "country",
-    "language",
-    "age"
+    "name",
+    "language"
    ],
    "answer": "age",
    "generated": true,
@@ -966,10 +966,10 @@
    "format": "mcq",
    "prompt": "Farida wakes up in the ............. .",
    "options": [
-    "night",
-    "morning",
     "afternoon",
-    "break"
+    "morning",
+    "break",
+    "night"
    ],
    "answer": "morning",
    "generated": true,
@@ -982,10 +982,10 @@
    "format": "mcq",
    "prompt": "In the afternoon, Farida ............. her lessons.",
    "options": [
-    "studies",
+    "watches",
     "plays",
-    "brushes",
-    "watches"
+    "studies",
+    "brushes"
    ],
    "answer": "studies",
    "generated": true,
@@ -999,9 +999,9 @@
    "prompt": "Farida plays with her ............. .",
    "options": [
     "sisters",
+    "family",
     "cousins",
-    "friends",
-    "family"
+    "friends"
    ],
    "answer": "friends",
    "generated": true,
@@ -1064,10 +1064,10 @@
    "format": "mcq",
    "prompt": "The word \"night\" means:",
    "options": [
-    "things we do every day",
     "the time of day when it is dark",
     "food in the morning",
-    "to clean my teeth"
+    "to clean my teeth",
+    "things we do every day"
    ],
    "answer": "the time of day when it is dark",
    "generated": true,
@@ -1080,10 +1080,10 @@
    "format": "mcq",
    "prompt": "The word \"routine\" means:",
    "options": [
-    "things we do every day",
-    "the time of day when it is dark",
+    "to clean my teeth",
     "the early part of the day",
-    "to clean my teeth"
+    "things we do every day",
+    "the time of day when it is dark"
    ],
    "answer": "things we do every day",
    "generated": true,
@@ -1096,8 +1096,8 @@
    "format": "mcq",
    "prompt": "The word \"breakfast\" means:",
    "options": [
-    "things we do every day",
     "the early part of the day",
+    "things we do every day",
     "food in the morning",
     "to clean my teeth"
    ],
@@ -1122,10 +1122,10 @@
    "format": "mcq",
    "prompt": "The word \"phone\" means:",
    "options": [
-    "a device to call and use apps",
-    "to talk with friends online",
+    "a worldwide network that connects people",
     "time you spend looking at a screen",
-    "a worldwide network that connects people"
+    "to talk with friends online",
+    "a device to call and use apps"
    ],
    "answer": "a device to call and use apps",
    "generated": true,
@@ -1139,9 +1139,9 @@
    "prompt": "The word \"chat\" means:",
    "options": [
     "a device to call and use apps",
-    "to talk with friends online",
+    "time you spend looking at a screen",
     "to look for information",
-    "time you spend looking at a screen"
+    "to talk with friends online"
    ],
    "answer": "to talk with friends online",
    "generated": true,
@@ -1154,9 +1154,9 @@
    "format": "mcq",
    "prompt": "The phrase \"screen time\" means:",
    "options": [
-    "a device to call and use apps",
-    "to look for information",
     "time you spend looking at a screen",
+    "to look for information",
+    "a device to call and use apps",
     "a worldwide network"
    ],
    "answer": "time you spend looking at a screen",
@@ -1170,10 +1170,10 @@
    "format": "mcq",
    "prompt": "The word \"search\" means:",
    "options": [
-    "to talk with friends online",
-    "to look for information",
     "time you spend looking at a screen",
-    "a device to call and use apps"
+    "a device to call and use apps",
+    "to look for information",
+    "to talk with friends online"
    ],
    "answer": "to look for information",
    "generated": true,
@@ -1186,10 +1186,10 @@
    "format": "mcq",
    "prompt": "The word \"internet\" means:",
    "options": [
-    "a device to call and use apps",
     "to talk with friends online",
     "to look for information",
-    "a worldwide network that connects people and computers"
+    "a worldwide network that connects people and computers",
+    "a device to call and use apps"
    ],
    "answer": "a worldwide network that connects people and computers",
    "generated": true,
@@ -1203,9 +1203,9 @@
    "prompt": "I (do / does) ............. my homework every day.",
    "options": [
     "do",
-    "does",
     "doing",
-    "did"
+    "did",
+    "does"
    ],
    "answer": "do",
    "generated": true,
@@ -1218,10 +1218,10 @@
    "format": "mcq",
    "prompt": "He (watches / watch) ............. TV all day.",
    "options": [
+    "watched",
     "watch",
     "watches",
-    "watching",
-    "watched"
+    "watching"
    ],
    "answer": "watches",
    "generated": true,
@@ -1234,9 +1234,9 @@
    "format": "mcq",
    "prompt": "She (don't / doesn't) ............. use the phone at school.",
    "options": [
+    "not",
     "don't",
     "doesn't",
-    "not",
     "isn't"
    ],
    "answer": "doesn't",
@@ -1251,9 +1251,9 @@
    "prompt": "They (play / plays) ............. in the morning.",
    "options": [
     "play",
+    "played",
     "plays",
-    "playing",
-    "played"
+    "playing"
    ],
    "answer": "play",
    "generated": true,
@@ -1266,9 +1266,9 @@
    "format": "mcq",
    "prompt": "We (wakes / wake) ............. up at 6 o'clock.",
    "options": [
-    "wakes",
-    "wake",
     "waking",
+    "wake",
+    "wakes",
     "woke"
    ],
    "answer": "wake",
@@ -1392,8 +1392,8 @@
    "format": "mcq",
    "prompt": "The family ............. in the club.",
    "options": [
-    "sleeps",
     "runs",
+    "sleeps",
     "eats",
     "cooks"
    ],
@@ -1408,10 +1408,10 @@
    "format": "mcq",
    "prompt": "I drink ............. every day.",
    "options": [
-    "juice",
-    "milk",
     "soda",
-    "water"
+    "water",
+    "milk",
+    "juice"
    ],
    "answer": "water",
    "generated": true,
@@ -1424,10 +1424,10 @@
    "format": "mcq",
    "prompt": "At night, I sleep ............. to stay healthy.",
    "options": [
-    "late",
     "early",
+    "outside",
     "slowly",
-    "outside"
+    "late"
    ],
    "answer": "early",
    "generated": true,
@@ -1520,10 +1520,10 @@
    "format": "mcq",
    "prompt": "The text says I use my phone for ______ a day.",
    "options": [
-    "one hour",
     "three hours",
     "all day",
-    "ten minutes"
+    "ten minutes",
+    "one hour"
    ],
    "answer": "one hour",
    "generated": true,
@@ -1538,8 +1538,8 @@
    "options": [
     "club",
     "school",
-    "park",
-    "library"
+    "library",
+    "park"
    ],
    "answer": "club",
    "generated": true,
@@ -1653,8 +1653,8 @@
    "prompt": "The word \"balance\" means:",
    "options": [
     "a small computer you can carry",
-    "to keep things equal or in a good way",
     "a website where people write and share ideas",
+    "to keep things equal or in a good way",
     "something you must follow"
    ],
    "answer": "to keep things equal or in a good way",
@@ -1684,9 +1684,9 @@
    "format": "mcq",
    "prompt": "The word \"laptop\" means:",
    "options": [
+    "a website where people share ideas",
     "a small computer you can carry",
     "a phone that can use apps and the internet",
-    "a website where people share ideas",
     "something you must follow"
    ],
    "answer": "a small computer you can carry",
@@ -1700,10 +1700,10 @@
    "format": "mcq",
    "prompt": "The word \"blog\" means:",
    "options": [
-    "a small computer you can carry",
-    "a phone that can use apps",
     "a website where people write and share ideas",
-    "something you must follow"
+    "a small computer you can carry",
+    "something you must follow",
+    "a phone that can use apps"
    ],
    "answer": "a website where people write and share ideas",
    "generated": true,
@@ -1716,10 +1716,10 @@
    "format": "mcq",
    "prompt": "I ............. my teeth every morning.",
    "options": [
+    "eat",
     "check",
     "brush",
-    "watch",
-    "eat"
+    "watch"
    ],
    "answer": "brush",
    "generated": true,
@@ -1733,9 +1733,9 @@
    "prompt": "Drinking water and eating fruit is very ............. .",
    "options": [
     "healthy",
-    "internet",
     "laptop",
-    "rule"
+    "rule",
+    "internet"
    ],
    "answer": "healthy",
    "generated": true,
@@ -1749,9 +1749,9 @@
    "prompt": "I need the ............. to use social media.",
    "options": [
     "brush",
-    "balance",
+    "check",
     "internet",
-    "check"
+    "balance"
    ],
    "answer": "internet",
    "generated": true,
@@ -1764,10 +1764,10 @@
    "format": "mcq",
    "prompt": "My daily ............. is to wake up, eat, and then study.",
    "options": [
-    "screen",
-    "routine",
     "smartphone",
-    "healthy"
+    "routine",
+    "healthy",
+    "screen"
    ],
    "answer": "routine",
    "generated": true,
@@ -1876,10 +1876,10 @@
    "format": "mcq",
    "prompt": "Ahmed goes to ............. every day.",
    "options": [
+    "lab",
     "park",
     "home",
-    "school",
-    "lab"
+    "school"
    ],
    "answer": "school",
    "generated": true,
@@ -1894,8 +1894,8 @@
    "options": [
     "art",
     "math",
-    "music",
-    "ICT"
+    "ICT",
+    "music"
    ],
    "answer": "math",
    "generated": true,
@@ -1908,10 +1908,10 @@
    "format": "mcq",
    "prompt": "After school, he plays in the ............. .",
    "options": [
-    "lab",
-    "playground",
     "class",
-    "library"
+    "library",
+    "playground",
+    "lab"
    ],
    "answer": "playground",
    "generated": true,
@@ -1964,8 +1964,8 @@
    "format": "mcq",
    "prompt": "The word \"lab\" means:",
    "options": [
-    "learning about nature",
     "a place to do experiments",
+    "learning about nature",
     "learning about numbers and calculations",
     "a room with computers for learning"
    ],
@@ -1980,10 +1980,10 @@
    "format": "mcq",
    "prompt": "The word \"science\" means:",
    "options": [
-    "learning about nature",
-    "using computers and technology",
     "a place to do experiments",
-    "learning about numbers"
+    "using computers and technology",
+    "learning about numbers",
+    "learning about nature"
    ],
    "answer": "learning about nature",
    "generated": true,
@@ -1996,10 +1996,10 @@
    "format": "mcq",
    "prompt": "The word \"ICT\" means:",
    "options": [
-    "learning about nature",
-    "using computers and technology to share information",
     "a test to discover something",
-    "a place where people read or borrow books"
+    "a place where people read or borrow books",
+    "using computers and technology to share information",
+    "learning about nature"
    ],
    "answer": "using computers and technology to share information",
    "generated": true,
@@ -2013,9 +2013,9 @@
    "prompt": "The word \"library\" means:",
    "options": [
     "a room with computers for learning",
+    "learning about numbers and calculations",
     "a place where people read or borrow books",
-    "a test to discover something",
-    "learning about numbers and calculations"
+    "a test to discover something"
    ],
    "answer": "a place where people read or borrow books",
    "generated": true,
@@ -2038,10 +2038,10 @@
    "format": "mcq",
    "prompt": "The word \"project\" means:",
    "options": [
-    "a piece of work you do to learn about something",
-    "working together",
     "finding information",
-    "writing computer instructions"
+    "writing computer instructions",
+    "a piece of work you do to learn about something",
+    "working together"
    ],
    "answer": "a piece of work you do to learn about something",
    "generated": true,
@@ -2054,10 +2054,10 @@
    "format": "mcq",
    "prompt": "The word \"research\" means:",
    "options": [
-    "a piece of work you do to learn about something",
     "working together",
-    "finding information",
-    "learning with computers"
+    "a piece of work you do to learn about something",
+    "learning with computers",
+    "finding information"
    ],
    "answer": "finding information",
    "generated": true,
@@ -2070,10 +2070,10 @@
    "format": "mcq",
    "prompt": "The word \"coding\" means:",
    "options": [
-    "finding information",
-    "learning with computers",
     "writing computer instructions",
-    "working together"
+    "working together",
+    "learning with computers",
+    "finding information"
    ],
    "answer": "writing computer instructions",
    "generated": true,
@@ -2087,8 +2087,8 @@
    "prompt": "(Do / Does) ............. you like art?",
    "options": [
     "Do",
-    "Does",
     "Is",
+    "Does",
     "Are"
    ],
    "answer": "Do",
@@ -2102,10 +2102,10 @@
    "format": "mcq",
    "prompt": "(Do / Does) ............. she read books?",
    "options": [
-    "Do",
+    "Are",
     "Does",
     "Is",
-    "Are"
+    "Do"
    ],
    "answer": "Does",
    "generated": true,
@@ -2118,10 +2118,10 @@
    "format": "mcq",
    "prompt": "(Do / Does) ............. they play football?",
    "options": [
-    "Do",
     "Does",
     "Is",
-    "Are"
+    "Are",
+    "Do"
    ],
    "answer": "Do",
    "generated": true,
@@ -2134,10 +2134,10 @@
    "format": "mcq",
    "prompt": "Does (he / you) ............. use a computer?",
    "options": [
-    "he",
-    "you",
+    "we",
     "they",
-    "we"
+    "he",
+    "you"
    ],
    "answer": "he",
    "generated": true,
@@ -2150,10 +2150,10 @@
    "format": "mcq",
    "prompt": "Do (we / she) ............. study science?",
    "options": [
-    "we",
     "she",
     "he",
-    "it"
+    "it",
+    "we"
    ],
    "answer": "we",
    "generated": true,
@@ -2256,10 +2256,10 @@
    "format": "mcq",
    "prompt": "The word \"group\" means:",
    "options": [
-    "finding information",
-    "working together",
     "writing computer instructions",
-    "learning with computers"
+    "finding information",
+    "learning with computers",
+    "working together"
    ],
    "answer": "working together",
    "generated": true,
@@ -2273,9 +2273,9 @@
    "prompt": "The word \"digital learning\" means:",
    "options": [
     "finding information",
-    "working together",
     "learning with computers",
-    "writing computer instructions"
+    "writing computer instructions",
+    "working together"
    ],
    "answer": "learning with computers",
    "generated": true,
@@ -2290,8 +2290,8 @@
    "options": [
     "teacher",
     "student",
-    "doctor",
-    "driver"
+    "driver",
+    "doctor"
    ],
    "answer": "student",
    "generated": true,
@@ -2320,10 +2320,10 @@
    "format": "mcq",
    "prompt": "They work on a ............. .",
    "options": [
-    "game",
-    "project",
+    "book",
     "test",
-    "book"
+    "project",
+    "game"
    ],
    "answer": "project",
    "generated": true,
@@ -2378,8 +2378,8 @@
    "options": [
     "try",
     "draw",
-    "student",
-    "drink"
+    "drink",
+    "student"
    ],
    "answer": "student",
    "generated": true,
@@ -2392,10 +2392,10 @@
    "format": "mcq",
    "prompt": "Which word begins with the consonant cluster \"tr\"?",
    "options": [
+    "star",
     "stop",
-    "tree",
     "dress",
-    "star"
+    "tree"
    ],
    "answer": "tree",
    "generated": true,
@@ -2538,10 +2538,10 @@
    "format": "mcq",
    "prompt": "The word \"different\" means:",
    "options": [
+    "to bend your body to show respect",
     "to give someone food",
     "not the same",
-    "to be part of a group",
-    "to bend your body to show respect"
+    "to be part of a group"
    ],
    "answer": "not the same",
    "generated": true,
@@ -2554,10 +2554,10 @@
    "format": "mcq",
    "prompt": "The phrase \"serve lunch\" means:",
    "options": [
-    "to give someone food",
-    "not the same",
     "to be part of a group",
-    "to bend your body to show respect"
+    "not the same",
+    "to bend your body to show respect",
+    "to give someone food"
    ],
    "answer": "to give someone food",
    "generated": true,
@@ -2571,9 +2571,9 @@
    "prompt": "The word \"bow\" means:",
    "options": [
     "to give someone food",
-    "not the same",
+    "to bend your body to show respect",
     "to be part of a group",
-    "to bend your body to show respect"
+    "not the same"
    ],
    "answer": "to bend your body to show respect",
    "generated": true,
@@ -2586,8 +2586,8 @@
    "format": "mcq",
    "prompt": "The word \"join\" means:",
    "options": [
-    "to give someone food",
     "not the same",
+    "to give someone food",
     "to be part of a group",
     "to bend your body to show respect"
    ],
@@ -2602,10 +2602,10 @@
    "format": "mcq",
    "prompt": "............. is learning about nature.",
    "options": [
-    "Math",
     "Science",
     "ICT",
-    "Music"
+    "Music",
+    "Math"
    ],
    "answer": "Science",
    "generated": true,
@@ -2618,10 +2618,10 @@
    "format": "mcq",
    "prompt": "Students do experiments in the ............. .",
    "options": [
-    "library",
     "classroom",
     "lab",
-    "playground"
+    "playground",
+    "library"
    ],
    "answer": "lab",
    "generated": true,
@@ -2634,10 +2634,10 @@
    "format": "mcq",
    "prompt": "He reads books in the ............. .",
    "options": [
-    "lab",
     "classroom",
+    "library",
     "playground",
-    "library"
+    "lab"
    ],
    "answer": "library",
    "generated": true,
@@ -2651,9 +2651,9 @@
    "prompt": "I learn coding on the ............. .",
    "options": [
     "board",
-    "paper",
+    "desk",
     "computer",
-    "desk"
+    "paper"
    ],
    "answer": "computer",
    "generated": true,
@@ -2668,8 +2668,8 @@
    "options": [
     "Science",
     "English",
-    "ICT",
-    "Art"
+    "Art",
+    "ICT"
    ],
    "answer": "ICT",
    "generated": true,
@@ -2742,10 +2742,10 @@
    "format": "mcq",
    "prompt": "I say \".............\" when I meet someone.",
    "options": [
-    "Goodbye",
-    "Hello",
+    "Open",
     "Sit",
-    "Open"
+    "Hello",
+    "Goodbye"
    ],
    "answer": "Hello",
    "generated": true,
@@ -2758,10 +2758,10 @@
    "format": "mcq",
    "prompt": "My name is Ali. I am a ............. .",
    "options": [
-    "teacher",
-    "student",
     "desk",
-    "book"
+    "student",
+    "book",
+    "teacher"
    ],
    "answer": "student",
    "generated": true,
@@ -2776,8 +2776,8 @@
    "options": [
     "night",
     "morning",
-    "bye",
-    "afternoon"
+    "afternoon",
+    "bye"
    ],
    "answer": "morning",
    "generated": true,
@@ -2790,10 +2790,10 @@
    "format": "mcq",
    "prompt": "I raise my ............. before I speak.",
    "options": [
-    "book",
     "hand",
     "bag",
-    "chair"
+    "chair",
+    "book"
    ],
    "answer": "hand",
    "generated": true,
@@ -2807,9 +2807,9 @@
    "prompt": "\"Nice to ............. you\" is a friendly expression.",
    "options": [
     "go",
-    "meet",
+    "tell",
     "say",
-    "tell"
+    "meet"
    ],
    "answer": "meet",
    "generated": true,
@@ -2823,9 +2823,9 @@
    "prompt": "I ............. up at 6 o'clock every day.",
    "options": [
     "sleep",
-    "wake",
     "eat",
-    "play"
+    "play",
+    "wake"
    ],
    "answer": "wake",
    "generated": true,
@@ -2838,10 +2838,10 @@
    "format": "mcq",
    "prompt": "I brush my ............. in the morning.",
    "options": [
-    "hair",
-    "hands",
     "teeth",
-    "face"
+    "hands",
+    "face",
+    "hair"
    ],
    "answer": "teeth",
    "generated": true,
@@ -2854,10 +2854,10 @@
    "format": "mcq",
    "prompt": "In the afternoon, I ............. my lessons.",
    "options": [
-    "study",
-    "sleep",
     "run",
-    "watch"
+    "watch",
+    "study",
+    "sleep"
    ],
    "answer": "study",
    "generated": true,
@@ -2870,10 +2870,10 @@
    "format": "mcq",
    "prompt": "At night, I ............. TV with my family.",
    "options": [
-    "read",
-    "play",
     "watch",
-    "eat"
+    "eat",
+    "play",
+    "read"
    ],
    "answer": "watch",
    "generated": true,
@@ -2887,9 +2887,9 @@
    "prompt": "My daily ............. includes going to school and doing homework.",
    "options": [
     "game",
+    "food",
     "routine",
-    "phone",
-    "food"
+    "phone"
    ],
    "answer": "routine",
    "generated": true,
@@ -2903,9 +2903,9 @@
    "prompt": "I use my ............. to call my friends.",
    "options": [
     "book",
-    "phone",
+    "bag",
     "desk",
-    "bag"
+    "phone"
    ],
    "answer": "phone",
    "generated": true,
@@ -2918,9 +2918,9 @@
    "format": "mcq",
    "prompt": "I ............. with my friends online.",
    "options": [
-    "sleep",
     "chat",
     "eat",
+    "sleep",
     "run"
    ],
    "answer": "chat",
@@ -2934,10 +2934,10 @@
    "format": "mcq",
    "prompt": "The ............. helps me find information.",
    "options": [
+    "board",
     "chair",
     "internet",
-    "pencil",
-    "board"
+    "pencil"
    ],
    "answer": "internet",
    "generated": true,
@@ -2950,10 +2950,10 @@
    "format": "mcq",
    "prompt": "I use apps on my ............. every day.",
    "options": [
-    "phone",
     "bag",
-    "desk",
-    "book"
+    "book",
+    "phone",
+    "desk"
    ],
    "answer": "phone",
    "generated": true,
@@ -2968,8 +2968,8 @@
    "options": [
     "play",
     "search",
-    "sleep",
-    "eat"
+    "eat",
+    "sleep"
    ],
    "answer": "search",
    "generated": true,
@@ -2982,10 +2982,10 @@
    "format": "mcq",
    "prompt": "Ali is a new ............. at school.",
    "options": [
-    "teacher",
+    "driver",
     "student",
     "doctor",
-    "driver"
+    "teacher"
    ],
    "answer": "student",
    "generated": true,
@@ -2998,9 +2998,9 @@
    "format": "mcq",
    "prompt": "Miss Sara is Ali's ............. .",
    "options": [
+    "teacher",
     "sister",
     "friend",
-    "teacher",
     "mother"
    ],
    "answer": "teacher",
@@ -3014,10 +3014,10 @@
    "format": "mcq",
    "prompt": "Ali uses the ............. to learn new things.",
    "options": [
-    "phone",
     "television",
-    "laptop",
-    "computer"
+    "phone",
+    "computer",
+    "laptop"
    ],
    "answer": "computer",
    "generated": true,
@@ -3030,8 +3030,8 @@
    "format": "mcq",
    "prompt": "Ali's favorite place is the computer ............. .",
    "options": [
-    "class",
     "room",
+    "class",
     "lab",
     "school"
    ],
@@ -3047,9 +3047,9 @@
    "prompt": "Farida drinks ............. for breakfast.",
    "options": [
     "water",
-    "milk",
     "juice",
-    "tea"
+    "tea",
+    "milk"
    ],
    "answer": "milk",
    "generated": true,
@@ -3063,9 +3063,9 @@
    "prompt": "Farida plays with her ............. in the afternoon.",
    "options": [
     "teachers",
-    "friends",
+    "classmates",
     "family",
-    "classmates"
+    "friends"
    ],
    "answer": "friends",
    "generated": true,
@@ -3078,9 +3078,9 @@
    "format": "mcq",
    "prompt": "To stay active, Farida ............. early at night.",
    "options": [
-    "studies",
     "sleeps",
     "eats",
+    "studies",
     "watches TV"
    ],
    "answer": "sleeps",
@@ -3094,10 +3094,10 @@
    "format": "mcq",
    "prompt": "Farida has a ............. routine.",
    "options": [
-    "bad",
-    "healthy",
+    "long",
     "busy",
-    "long"
+    "bad",
+    "healthy"
    ],
    "answer": "healthy",
    "generated": true,
@@ -3110,10 +3110,10 @@
    "format": "mcq",
    "prompt": "Students wake up ............. .",
    "options": [
-    "late",
-    "early",
     "at night",
-    "slowly"
+    "slowly",
+    "early",
+    "late"
    ],
    "answer": "early",
    "generated": true,
@@ -3128,8 +3128,8 @@
    "options": [
     "forget",
     "study",
-    "cook",
-    "draw"
+    "draw",
+    "cook"
    ],
    "answer": "study",
    "generated": true,
@@ -3142,10 +3142,10 @@
    "format": "mcq",
    "prompt": "After school, students use technology to ............. and do homework.",
    "options": [
-    "sleep",
-    "play only",
     "learn",
-    "run"
+    "play only",
+    "run",
+    "sleep"
    ],
    "answer": "learn",
    "generated": true,
@@ -3158,10 +3158,10 @@
    "format": "mcq",
    "prompt": "It is important to use technology ............. .",
    "options": [
-    "all day",
     "slowly",
-    "safely",
-    "loudly"
+    "all day",
+    "loudly",
+    "safely"
    ],
    "answer": "safely",
    "generated": true,
@@ -3174,9 +3174,9 @@
    "format": "mcq",
    "prompt": "You meet a new student at school. What should you do?",
    "options": [
-    "Say \"Goodbye\"",
     "Say \"Hello\" and ask about their name",
     "Ignore them",
+    "Say \"Goodbye\"",
     "Be rude"
    ],
    "answer": "Say \"Hello\" and ask about their name",
@@ -3190,10 +3190,10 @@
    "format": "mcq",
    "prompt": "You want to be a good student in class. What should you do?",
    "options": [
-    "Shout loudly",
     "Raise your hand before speaking and listen to the teacher",
-    "Sleep in class",
-    "Throw your book"
+    "Throw your book",
+    "Shout loudly",
+    "Sleep in class"
    ],
    "answer": "Raise your hand before speaking and listen to the teacher",
    "generated": true,
@@ -3206,10 +3206,10 @@
    "format": "mcq",
    "prompt": "You want to have a good daily routine. What should you do?",
    "options": [
-    "Sleep very late every day",
-    "Wake up early and study your lessons",
     "Use your phone all day",
-    "Skip school"
+    "Wake up early and study your lessons",
+    "Skip school",
+    "Sleep very late every day"
    ],
    "answer": "Wake up early and study your lessons",
    "generated": true,
@@ -3222,10 +3222,10 @@
    "format": "mcq",
    "prompt": "You are using technology. What is safe to do?",
    "options": [
-    "Share personal information",
-    "Use the internet for learning and take breaks from your phone",
+    "Use your phone all day",
     "Talk to strangers",
-    "Use your phone all day"
+    "Use the internet for learning and take breaks from your phone",
+    "Share personal information"
    ],
    "answer": "Use the internet for learning and take breaks from your phone",
    "generated": true,
@@ -3240,8 +3240,8 @@
    "options": [
     "Use your phone all day",
     "Do your homework and play with friends",
-    "Never study",
-    "Sleep all afternoon"
+    "Sleep all afternoon",
+    "Never study"
    ],
    "answer": "Do your homework and play with friends",
    "generated": true,
@@ -3254,10 +3254,10 @@
    "format": "mcq",
    "prompt": "I ............. a student in a secondary school.",
    "options": [
-    "am",
     "is",
     "are",
-    "be"
+    "be",
+    "am"
    ],
    "answer": "am",
    "generated": true,
@@ -3271,9 +3271,9 @@
    "prompt": "She ............. from Egypt.",
    "options": [
     "am",
+    "be",
     "is",
-    "are",
-    "be"
+    "are"
    ],
    "answer": "is",
    "generated": true,
@@ -3286,10 +3286,10 @@
    "format": "mcq",
    "prompt": "They ............. in the classroom now.",
    "options": [
-    "am",
-    "is",
     "are",
-    "be"
+    "be",
+    "am",
+    "is"
    ],
    "answer": "are",
    "generated": true,
@@ -3302,10 +3302,10 @@
    "format": "mcq",
    "prompt": "............. you happy at school?",
    "options": [
-    "Am",
     "Is",
-    "Are",
-    "Be"
+    "Be",
+    "Am",
+    "Are"
    ],
    "answer": "Are",
    "generated": true,
@@ -3318,9 +3318,9 @@
    "format": "mcq",
    "prompt": "He ............. his homework every day.",
    "options": [
-    "do",
     "does",
     "doing",
+    "do",
     "did"
    ],
    "answer": "does",
@@ -3334,10 +3334,10 @@
    "format": "mcq",
    "prompt": "We ............. up at 6 o'clock every day.",
    "options": [
-    "wakes",
-    "waking",
     "wake",
-    "woke"
+    "woke",
+    "wakes",
+    "waking"
    ],
    "answer": "wake",
    "generated": true,
@@ -3350,10 +3350,10 @@
    "format": "mcq",
    "prompt": "She ............. use her phone at school.",
    "options": [
-    "don't",
+    "isn't",
     "doesn't",
     "not",
-    "isn't"
+    "don't"
    ],
    "answer": "doesn't",
    "generated": true,
@@ -3366,10 +3366,10 @@
    "format": "mcq",
    "prompt": "............. they play football after school?",
    "options": [
-    "Do",
     "Does",
-    "Is",
-    "Are"
+    "Do",
+    "Are",
+    "Is"
    ],
    "answer": "Do",
    "generated": true,
@@ -3554,10 +3554,10 @@
    "source": "printed",
    "sourceBook": "English as a Second Foreign Language — Secondary 1, Term 1",
    "options": [
-    "teacher",
     "friend",
     "student",
-    "parent"
+    "parent",
+    "teacher"
    ]
   },
   {
@@ -3571,10 +3571,10 @@
    "source": "printed",
    "sourceBook": "English as a Second Foreign Language — Secondary 1, Term 1",
    "options": [
-    "chair",
-    "door",
     "desk",
-    "board"
+    "chair",
+    "board",
+    "door"
    ]
   },
   {
@@ -3588,10 +3588,10 @@
    "source": "printed",
    "sourceBook": "English as a Second Foreign Language — Secondary 1, Term 1",
    "options": [
-    "stand",
     "go",
-    "sit",
-    "run B.Answer the questions"
+    "run B.Answer the questions",
+    "stand",
+    "sit"
    ]
   },
   {
@@ -3606,9 +3606,9 @@
    "sourceBook": "English as a Second Foreign Language — Secondary 1, Term 1",
    "options": [
     "Goodbye",
-    "Hello",
     "Sit down",
-    "Name"
+    "Name",
+    "Hello"
    ]
   },
   {
@@ -3623,9 +3623,9 @@
    "sourceBook": "English as a Second Foreign Language — Secondary 1, Term 1",
    "options": [
     "desk",
+    "book",
     "student",
-    "teacher",
-    "book"
+    "teacher"
    ]
   },
   {
@@ -3639,10 +3639,10 @@
    "source": "printed",
    "sourceBook": "English as a Second Foreign Language — Secondary 1, Term 1",
    "options": [
-    "age",
     "culture",
+    "desk",
     "pencil",
-    "desk"
+    "age"
    ]
   },
   {
@@ -3656,9 +3656,9 @@
    "source": "printed",
    "sourceBook": "English as a Second Foreign Language — Secondary 1, Term 1",
    "options": [
-    "name",
     "country",
     "language",
+    "name",
     "age Language B- Complete the sentences using (am, is, are)"
    ]
   },
@@ -3717,10 +3717,10 @@
    "source": "printed",
    "sourceBook": "English as a Second Foreign Language — Secondary 1, Term 1",
    "options": [
-    "check",
-    "brush",
+    "eat",
     "watch",
-    "eat"
+    "check",
+    "brush"
    ]
   },
   {
@@ -3734,10 +3734,10 @@
    "source": "printed",
    "sourceBook": "English as a Second Foreign Language — Secondary 1, Term 1",
    "options": [
-    "healthy",
-    "internet",
     "laptop",
-    "rule"
+    "healthy",
+    "rule",
+    "internet"
    ]
   },
   {
@@ -3751,10 +3751,10 @@
    "source": "printed",
    "sourceBook": "English as a Second Foreign Language — Secondary 1, Term 1",
    "options": [
-    "brush",
+    "check",
     "balance",
-    "internet",
-    "check"
+    "brush",
+    "internet"
    ]
   },
   {
@@ -3768,10 +3768,10 @@
    "source": "printed",
    "sourceBook": "English as a Second Foreign Language — Secondary 1, Term 1",
    "options": [
-    "screen",
-    "routine",
     "smartphone",
-    "healthy"
+    "healthy",
+    "screen",
+    "routine"
    ]
   },
   {
@@ -3785,9 +3785,9 @@
    "source": "printed",
    "sourceBook": "English as a Second Foreign Language — Secondary 1, Term 1",
    "options": [
-    "art",
-    "math",
     "music",
+    "math",
+    "art",
     "ICT"
    ]
   },
@@ -3802,10 +3802,10 @@
    "source": "printed",
    "sourceBook": "English as a Second Foreign Language — Secondary 1, Term 1",
    "options": [
+    "library 3 Fill in the blanks with the words in the box English - science – lab – classroom – library",
     "lab",
     "playground",
-    "class",
-    "library 3 Fill in the blanks with the words in the box English - science – lab – classroom – library"
+    "class"
    ]
   },
   {
@@ -3819,10 +3819,10 @@
    "source": "printed",
    "sourceBook": "English as a Second Foreign Language — Secondary 1, Term 1",
    "options": [
-    "teacher",
+    "driver",
     "student",
-    "doctor",
-    "driver"
+    "teacher",
+    "doctor"
    ]
   },
   {
@@ -3836,10 +3836,10 @@
    "source": "printed",
    "sourceBook": "English as a Second Foreign Language — Secondary 1, Term 1",
    "options": [
-    "family",
-    "friends",
+    "brother",
     "teacher",
-    "brother"
+    "family",
+    "friends"
    ]
   },
   {
@@ -3854,9 +3854,9 @@
    "sourceBook": "English as a Second Foreign Language — Secondary 1, Term 1",
    "options": [
     "game",
-    "project",
+    "book B. Answer the following questions",
     "test",
-    "book B. Answer the following questions"
+    "project"
    ]
   },
   {
@@ -3870,10 +3870,10 @@
    "source": "printed",
    "sourceBook": "English as a Second Foreign Language — Secondary 1, Term 1",
    "options": [
-    "Math",
     "Science",
+    "Music",
     "ICT",
-    "Music"
+    "Math"
    ]
   },
   {
@@ -3906,8 +3906,8 @@
    "options": [
     "lab",
     "classroom",
-    "playground",
-    "library"
+    "library",
+    "playground"
    ]
   },
   {
@@ -3923,8 +3923,8 @@
    "options": [
     "board",
     "paper",
-    "computer",
-    "desk"
+    "desk",
+    "computer"
    ]
   },
   {
@@ -3938,10 +3938,10 @@
    "source": "printed",
    "sourceBook": "English as a Second Foreign Language — Secondary 1, Term 1",
    "options": [
-    "Science",
     "English",
+    "Art Language B- Complete the sentences using (Do / Does)",
     "ICT",
-    "Art Language B- Complete the sentences using (Do / Does)"
+    "Science"
    ]
   },
   {

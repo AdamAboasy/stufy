@@ -188,8 +188,8 @@
    "format": "mcq",
    "prompt": "Parmi les phrases suivantes, laquelle définit le mieux une partie prenante ?",
    "options": [
-    "Toute personne qui possède des actions dans une entreprise.",
     "Tout individu ou groupe affecté par une organisation d'entreprise.",
+    "Toute personne qui possède des actions dans une entreprise.",
     "Les employés de l'organisation seulement.",
     "Les clients de l'organisation seulement."
    ],
@@ -204,10 +204,10 @@
    "format": "mcq",
    "prompt": "À quel secteur appartient une ferme cultivant du blé ?",
    "options": [
-    "Le secteur primaire",
     "Le secteur secondaire",
-    "Le secteur tertiaire",
-    "Le secteur quaternaire"
+    "Le secteur primaire",
+    "Le secteur quaternaire",
+    "Le secteur tertiaire"
    ],
    "answer": "Le secteur primaire",
    "generated": true,
@@ -220,10 +220,10 @@
    "format": "mcq",
    "prompt": "Lequel des éléments suivants est un exemple de désir plutôt que de besoin ?",
    "options": [
-    "L'eau potable",
+    "L'abri / Le logement",
     "Une paire de baskets de marque",
     "Les vêtements de base",
-    "L'abri / Le logement"
+    "L'eau potable"
    ],
    "answer": "Une paire de baskets de marque",
    "generated": true,
@@ -486,10 +486,10 @@
    "format": "mcq",
    "prompt": "Quelle structure expose le propriétaire à une responsabilité personnelle illimitée ?",
    "options": [
-    "La société de capitaux.",
     "L'entreprise individuelle.",
-    "L'actionnaire général.",
-    "La coopérative seulement."
+    "La coopérative seulement.",
+    "La société de capitaux.",
+    "L'actionnaire général."
    ],
    "answer": "L'entreprise individuelle.",
    "generated": true,
@@ -502,8 +502,8 @@
    "format": "mcq",
    "prompt": "Quel est le principal avantage de constituer une société plutôt que de rester une entreprise individuelle ?",
    "options": [
-    "L'absence d'obligation de tenir des registres.",
     "La responsabilité limitée et la possibilité d'accéder au capital.",
+    "L'absence d'obligation de tenir des registres.",
     "L'absence d'obligation de payer des impôts.",
     "Une prise de décision quotidienne plus rapide."
    ],
@@ -518,9 +518,9 @@
    "format": "mcq",
    "prompt": "Dans une société de personnes, les bénéfices et les pertes sont généralement :",
    "options": [
-    "conservés entièrement à un seul associé.",
-    "répartis entre les associés.",
     "versés à l'État.",
+    "répartis entre les associés.",
+    "conservés entièrement à un seul associé.",
     "interdits de partage."
    ],
    "answer": "répartis entre les associés.",
@@ -644,10 +644,10 @@
    "format": "mcq",
    "prompt": "Quel objectif est le plus associé à une organisation dans sa toute première année ?",
    "options": [
-    "L'augmentation de la part de marché",
-    "La survie",
     "Le profit maximum",
-    "La responsabilité sociale seulement"
+    "La responsabilité sociale seulement",
+    "La survie",
+    "L'augmentation de la part de marché"
    ],
    "answer": "La survie",
    "generated": true,
@@ -660,8 +660,8 @@
    "format": "mcq",
    "prompt": "Que signifie l'abréviation RSE ?",
    "options": [
-    "Rapport des ventes de l'entreprise",
     "Responsabilité sociale des entreprises",
+    "Rapport des ventes de l'entreprise",
     "Registre du service client",
     "Itinéraire d'approvisionnement central"
    ],
@@ -787,9 +787,9 @@
    "prompt": "Lequel des éléments suivants est une variable interne ?",
    "options": [
     "L'inflation.",
-    "Une nouvelle réglementation gouvernementale.",
+    "Le changement de taux de change.",
     "Les liquidités disponibles et les compétences des employés.",
-    "Le changement de taux de change."
+    "Une nouvelle réglementation gouvernementale."
    ],
    "answer": "Les liquidités disponibles et les compétences des employés.",
    "generated": true,
@@ -802,8 +802,8 @@
    "format": "mcq",
    "prompt": "Sous quelle variable se classe l'augmentation du salaire minimum ?",
    "options": [
-    "Politique.",
     "Sociale.",
+    "Politique.",
     "Technologique.",
     "Interne."
    ],
@@ -818,10 +818,10 @@
    "format": "mcq",
    "prompt": "Quelle est la meilleure description d'une opportunité de marché ?",
    "options": [
-    "Une condition qui nuit toujours à chaque organisation.",
     "Une condition qu'une organisation peut utiliser à son avantage.",
-    "Une nouvelle loi seulement.",
-    "Une faiblesse interne."
+    "Une condition qui nuit toujours à chaque organisation.",
+    "Une faiblesse interne.",
+    "Une nouvelle loi seulement."
    ],
    "answer": "Une condition qu'une organisation peut utiliser à son avantage.",
    "generated": true,
@@ -835,8 +835,8 @@
    "prompt": "L'environnement interne ______ être contrôlé et maîtrisé ?",
    "options": [
     "peut",
-    "ne peut pas",
     "est difficile à",
+    "ne peut pas",
     "rien de ce qui précède"
    ],
    "answer": "peut",
@@ -961,9 +961,9 @@
    "prompt": "L'inspection des pâtisseries avant la livraison est un exemple de quelle fonction ?",
    "options": [
     "La Planification.",
-    "L'Organisation.",
+    "Le Contrôle.",
     "Le Leadership.",
-    "Le Contrôle."
+    "L'Organisation."
    ],
    "answer": "Le Contrôle.",
    "generated": true,
@@ -976,10 +976,10 @@
    "format": "mcq",
    "prompt": "Quel style donne aux employés la plus grande autonomie ?",
    "options": [
-    "Autocratique.",
-    "Démocratique.",
+    "Situationnel.",
     "Délégatif (Laissez-faire).",
-    "Situationnel."
+    "Autocratique.",
+    "Démocratique."
    ],
    "answer": "Délégatif (Laissez-faire).",
    "generated": true,
@@ -992,10 +992,10 @@
    "format": "mcq",
    "prompt": "Une panne soudaine d'équipements nécessitant une décision immédiate est décrite comme :",
    "options": [
-    "Une décision routinière.",
+    "Une décision programmée.",
     "Une décision non routinière.",
     "N'est pas une décision du tout.",
-    "Une décision programmée."
+    "Une décision routinière."
    ],
    "answer": "Une décision non routinière.",
    "generated": true,
@@ -1063,9 +1063,9 @@
    "format": "mcq",
    "prompt": "Selon l'idée majeure de l'unité 1, les organisations d'entreprise existent pour :",
    "options": [
-    "créer de la valeur en répondant aux besoins et en satisfaisant les désirs",
     "produire uniquement des biens matériels",
     "supprimer la concurrence",
+    "créer de la valeur en répondant aux besoins et en satisfaisant les désirs",
     "remplacer les décisions individuelles"
    ],
    "answer": "créer de la valeur en répondant aux besoins et en satisfaisant les désirs",
@@ -1080,10 +1080,10 @@
    "format": "mcq",
    "prompt": "Quelle question essentielle l'unité 1 pose-t-elle ?",
    "options": [
-    "Pourquoi les organisations d'entreprise existent-elles et qu'entend-on par création de la valeur ?",
     "Comment calculer un bénéfice net ?",
-    "Quelles taxes payer ?",
-    "Comment recruter un comptable ?"
+    "Comment recruter un comptable ?",
+    "Pourquoi les organisations d'entreprise existent-elles et qu'entend-on par création de la valeur ?",
+    "Quelles taxes payer ?"
    ],
    "answer": "Pourquoi les organisations d'entreprise existent-elles et qu'entend-on par création de la valeur ?",
    "generated": true,
@@ -1098,8 +1098,8 @@
    "prompt": "Selon l'axe de réflexion, une organisation d'entreprise commence par :",
    "options": [
     "une décision structurée",
-    "un produit déjà fabriqué",
     "un local loué",
+    "un produit déjà fabriqué",
     "un emprunt bancaire"
    ],
    "answer": "une décision structurée",
@@ -1114,10 +1114,10 @@
    "format": "mcq",
    "prompt": "Comment l'activité de Mariam a-t-elle commencé, selon le cas d'ouverture ?",
    "options": [
-    "Comme un passe-temps",
-    "Comme une société de capitaux",
+    "Comme une association",
     "Comme une franchise",
-    "Comme une association"
+    "Comme une société de capitaux",
+    "Comme un passe-temps"
    ],
    "answer": "Comme un passe-temps",
    "generated": true,
@@ -1133,8 +1133,8 @@
    "options": [
     "Les professeurs",
     "Les cafés locaux",
-    "Ses voisins",
-    "Sa mère"
+    "Sa mère",
+    "Ses voisins"
    ],
    "answer": "Les professeurs",
    "generated": true,
@@ -1149,9 +1149,9 @@
    "prompt": "Quelle question le père de Mariam lui pose-t-il un soir ?",
    "options": [
     "Pourquoi ne transformerais-tu pas cette activité en un véritable projet ?",
-    "Combien gagnes-tu chaque mois ?",
     "As-tu pensé à vendre la boutique ?",
-    "Veux-tu arrêter la pâtisserie ?"
+    "Veux-tu arrêter la pâtisserie ?",
+    "Combien gagnes-tu chaque mois ?"
    ],
    "answer": "Pourquoi ne transformerais-tu pas cette activité en un véritable projet ?",
    "generated": true,
@@ -1165,10 +1165,10 @@
    "format": "mcq",
    "prompt": "Combien de commandes Mariam note-t-elle d'abord pour le week-end ?",
    "options": [
-    "Dix",
-    "Cinq",
     "Quinze",
-    "Vingt"
+    "Vingt",
+    "Dix",
+    "Cinq"
    ],
    "answer": "Dix",
    "generated": true,
@@ -1182,10 +1182,10 @@
    "format": "mcq",
    "prompt": "Que devient le passe-temps de Mariam selon la section 1 ?",
    "options": [
-    "Il nécessite du temps, de la planification, des ingrédients et de l'engagement",
     "Il reste identique",
-    "Il devient une association",
-    "Il disparaît"
+    "Il nécessite du temps, de la planification, des ingrédients et de l'engagement",
+    "Il disparaît",
+    "Il devient une association"
    ],
    "answer": "Il nécessite du temps, de la planification, des ingrédients et de l'engagement",
    "generated": true,
@@ -1199,10 +1199,10 @@
    "format": "mcq",
    "prompt": "Dans le tableau « Passe-temps vs organisation d'entreprise », l'objectif d'un passe-temps est :",
    "options": [
-    "le plaisir personnel",
-    "fournir de la valeur aux autres",
     "réaliser un profit maximal",
-    "augmenter la part de marché"
+    "le plaisir personnel",
+    "augmenter la part de marché",
+    "fournir de la valeur aux autres"
    ],
    "answer": "le plaisir personnel",
    "generated": true,
@@ -1216,10 +1216,10 @@
    "format": "mcq",
    "prompt": "Dans le même tableau, la continuité d'une organisation d'entreprise est :",
    "options": [
-    "régulière et planifiée",
-    "occasionnelle",
+    "imprévisible",
     "saisonnière",
-    "imprévisible"
+    "régulière et planifiée",
+    "occasionnelle"
    ],
    "answer": "régulière et planifiée",
    "generated": true,
@@ -1233,8 +1233,8 @@
    "format": "mcq",
    "prompt": "Dans le même tableau, la responsabilité d'un passe-temps est :",
    "options": [
-    "limitée",
     "continue",
+    "limitée",
     "illimitée",
     "partagée"
    ],
@@ -1250,10 +1250,10 @@
    "format": "mcq",
    "prompt": "Dans le même tableau, le risque d'une organisation d'entreprise est :",
    "options": [
-    "plus élevé",
-    "faible",
     "nul",
-    "identique"
+    "identique",
+    "plus élevé",
+    "faible"
    ],
    "answer": "plus élevé",
    "generated": true,
@@ -1267,10 +1267,10 @@
    "format": "mcq",
    "prompt": "Selon la note « Rappelez-vous », réaliser un profit :",
    "options": [
+    "n'a aucun rapport avec l'activité",
     "n'est pas la seule condition requise pour définir une activité en tant qu'organisation d'entreprise",
     "est la seule condition requise",
-    "est interdit",
-    "n'a aucun rapport avec l'activité"
+    "est interdit"
    ],
    "answer": "n'est pas la seule condition requise pour définir une activité en tant qu'organisation d'entreprise",
    "generated": true,
@@ -1284,10 +1284,10 @@
    "format": "mcq",
    "prompt": "Que dit la synthèse essentielle de la section 1 sur l'activité commerciale ?",
    "options": [
-    "Elle est définie par sa finalité et sa structure, et non par sa taille",
-    "Elle est définie par son chiffre d'affaires",
     "Elle est définie par le nombre d'employés",
-    "Elle est définie par son local"
+    "Elle est définie par sa finalité et sa structure, et non par sa taille",
+    "Elle est définie par son local",
+    "Elle est définie par son chiffre d'affaires"
    ],
    "answer": "Elle est définie par sa finalité et sa structure, et non par sa taille",
    "generated": true,
@@ -1301,10 +1301,10 @@
    "format": "mcq",
    "prompt": "Que remarque Mariam au sujet de ses clients dans la section 2 ?",
    "options": [
-    "Ils n'achètent pas toujours ce dont ils ont besoin, mais ce qu'ils désirent",
-    "Ils n'ont pas d'argent",
     "Ils veulent tous des prix plus élevés",
-    "Ils sont tous des cafés"
+    "Ils sont tous des cafés",
+    "Ils n'achètent pas toujours ce dont ils ont besoin, mais ce qu'ils désirent",
+    "Ils n'ont pas d'argent"
    ],
    "answer": "Ils n'achètent pas toujours ce dont ils ont besoin, mais ce qu'ils désirent",
    "generated": true,
@@ -1318,10 +1318,10 @@
    "format": "mcq",
    "prompt": "Selon la synthèse de la section 2, la valeur est créée lorsque :",
    "options": [
-    "le client préfère l'offre aux alternatives",
-    "le prix est le plus bas",
+    "le vendeur choisit la marge",
     "le produit est le plus volumineux",
-    "le vendeur choisit la marge"
+    "le prix est le plus bas",
+    "le client préfère l'offre aux alternatives"
    ],
    "answer": "le client préfère l'offre aux alternatives",
    "generated": true,
@@ -1335,9 +1335,9 @@
    "format": "mcq",
    "prompt": "Les besoins sont définis comme :",
    "options": [
-    "ce qui est essentiel à la survie",
-    "ce qui améliore le confort",
     "ce qui est luxueux",
+    "ce qui améliore le confort",
+    "ce qui est essentiel à la survie",
     "ce qui est importé"
    ],
    "answer": "ce qui est essentiel à la survie",
@@ -1352,9 +1352,9 @@
    "format": "mcq",
    "prompt": "Les désirs sont définis comme :",
    "options": [
-    "ce qui améliore la qualité de vie",
     "ce qui est indispensable à la survie",
     "ce qui est gratuit",
+    "ce qui améliore la qualité de vie",
     "ce qui est produit localement"
    ],
    "answer": "ce qui améliore la qualité de vie",
@@ -1369,10 +1369,10 @@
    "format": "mcq",
    "prompt": "Les pâtisseries de Mariam sont :",
    "options": [
-    "un bien",
-    "un service",
+    "une matière première",
     "un besoin essentiel",
-    "une matière première"
+    "un bien",
+    "un service"
    ],
    "answer": "un bien",
    "generated": true,
@@ -1387,9 +1387,9 @@
    "prompt": "La livraison et la personnalisation des commandes sont :",
    "options": [
     "un service",
-    "un bien",
     "un besoin",
-    "une ressource naturelle"
+    "une ressource naturelle",
+    "un bien"
    ],
    "answer": "un service",
    "generated": true,
@@ -1403,9 +1403,9 @@
    "format": "mcq",
    "prompt": "Qui demande à Mariam de réduire ses heures de travail pour se concentrer sur ses études ?",
    "options": [
-    "Sa mère",
     "Son père",
     "Le café voisin",
+    "Sa mère",
     "Une amie"
    ],
    "answer": "Sa mère",
@@ -1420,10 +1420,10 @@
    "format": "mcq",
    "prompt": "Que veulent les clients, selon le tableau des intérêts ?",
    "options": [
-    "Des produits de qualité, des prix bas et un service rapide",
-    "Une rémunération équitable",
     "Un approvisionnement régulier",
-    "Des pratiques commerciales équitables"
+    "Une rémunération équitable",
+    "Des pratiques commerciales équitables",
+    "Des produits de qualité, des prix bas et un service rapide"
    ],
    "answer": "Des produits de qualité, des prix bas et un service rapide",
    "generated": true,
@@ -1437,9 +1437,9 @@
    "format": "mcq",
    "prompt": "Que veulent les employés, selon le tableau ?",
    "options": [
-    "Une rémunération équitable et une charge de travail supportable",
-    "Des prix bas",
     "Une stabilité académique",
+    "Des prix bas",
+    "Une rémunération équitable et une charge de travail supportable",
     "Un coût réduit"
    ],
    "answer": "Une rémunération équitable et une charge de travail supportable",
@@ -1454,9 +1454,9 @@
    "format": "mcq",
    "prompt": "Que veut le partenaire (le café), selon le tableau ?",
    "options": [
-    "Fiabilité, constance et coût réduit",
     "Un équilibre familial",
     "Des pratiques équitables",
+    "Fiabilité, constance et coût réduit",
     "Une charge de travail supportable"
    ],
    "answer": "Fiabilité, constance et coût réduit",
@@ -1471,8 +1471,8 @@
    "format": "mcq",
    "prompt": "Que veut la famille, selon le tableau ?",
    "options": [
-    "Équilibre, stabilité et concentration académique",
     "Fiabilité et constance",
+    "Équilibre, stabilité et concentration académique",
     "Des prix bas",
     "Des pratiques équitables"
    ],
@@ -1489,8 +1489,8 @@
    "prompt": "Que veut la communauté locale, selon le tableau ?",
    "options": [
     "Des pratiques commerciales équitables",
-    "Des prix bas",
     "Un service rapide",
+    "Des prix bas",
     "Une rémunération équitable"
    ],
    "answer": "Des pratiques commerciales équitables",
@@ -1506,9 +1506,9 @@
    "prompt": "Selon la vision fondamentale, la décision d'une organisation d'entreprise consiste à :",
    "options": [
     "choisir entre des priorités concurrentes",
-    "choisir entre le bien et le mal",
     "suivre la majorité",
-    "éviter tout conflit"
+    "éviter tout conflit",
+    "choisir entre le bien et le mal"
    ],
    "answer": "choisir entre des priorités concurrentes",
    "generated": true,
@@ -1523,9 +1523,9 @@
    "prompt": "Pourquoi des conflits apparaissent-ils entre parties prenantes ?",
    "options": [
     "Parce qu'elles ne recherchent pas le même résultat",
+    "Parce que les prix changent",
     "Parce qu'elles sont mal informées",
-    "Parce que la direction est absente",
-    "Parce que les prix changent"
+    "Parce que la direction est absente"
    ],
    "answer": "Parce qu'elles ne recherchent pas le même résultat",
    "generated": true,
@@ -1539,10 +1539,10 @@
    "format": "mcq",
    "prompt": "D'où venait la farine utilisée par Mariam ?",
    "options": [
+    "D'un port",
     "Du blé cultivé dans des fermes",
-    "D'un supermarché importateur",
     "D'une usine chimique",
-    "D'un port"
+    "D'un supermarché importateur"
    ],
    "answer": "Du blé cultivé dans des fermes",
    "generated": true,
@@ -1556,10 +1556,10 @@
    "format": "mcq",
    "prompt": "Quel secteur extrait directement les ressources naturelles ?",
    "options": [
+    "Le secteur financier",
     "Le secteur primaire",
-    "Le secteur secondaire",
     "Le secteur tertiaire",
-    "Le secteur financier"
+    "Le secteur secondaire"
    ],
    "answer": "Le secteur primaire",
    "generated": true,
@@ -1573,10 +1573,10 @@
    "format": "mcq",
    "prompt": "Quel secteur transforme les matières premières en produits finis ou semi-finis ?",
    "options": [
-    "Le secteur secondaire",
-    "Le secteur primaire",
     "Le secteur tertiaire",
-    "Le secteur public"
+    "Le secteur public",
+    "Le secteur secondaire",
+    "Le secteur primaire"
    ],
    "answer": "Le secteur secondaire",
    "generated": true,
@@ -1590,10 +1590,10 @@
    "format": "mcq",
    "prompt": "Selon la vision fondamentale de la section 4, la valeur est créée :",
    "options": [
-    "à chaque étape de la chaîne, pas seulement au moment de la vente finale",
-    "uniquement à la vente finale",
+    "uniquement chez le transporteur",
     "uniquement chez le producteur",
-    "uniquement chez le transporteur"
+    "uniquement à la vente finale",
+    "à chaque étape de la chaîne, pas seulement au moment de la vente finale"
    ],
    "answer": "à chaque étape de la chaîne, pas seulement au moment de la vente finale",
    "generated": true,
@@ -1913,8 +1913,8 @@
    "prompt": "Classez dans un secteur : « Boulangerie au Caire » relève du secteur :",
    "options": [
     "Primaire",
-    "Secondaire",
-    "Tertiaire"
+    "Tertiaire",
+    "Secondaire"
    ],
    "answer": "Secondaire",
    "generated": true,
@@ -1928,8 +1928,8 @@
    "format": "mcq",
    "prompt": "Classez dans un secteur : « Service de livraison de commandes » relève du secteur :",
    "options": [
-    "Primaire",
     "Secondaire",
+    "Primaire",
     "Tertiaire"
    ],
    "answer": "Tertiaire",
@@ -1945,8 +1945,8 @@
    "prompt": "Classez dans un secteur : « Usine alimentaire produisant des biscuits » relève du secteur :",
    "options": [
     "Primaire",
-    "Secondaire",
-    "Tertiaire"
+    "Tertiaire",
+    "Secondaire"
    ],
    "answer": "Secondaire",
    "generated": true,
@@ -2086,9 +2086,9 @@
    "format": "mcq",
    "prompt": "Étude de cas 1 : par quel canal Salma vend-elle ses repas à domicile ?",
    "options": [
-    "Instagram",
     "Une boutique",
     "Un marché",
+    "Instagram",
     "Un site web"
    ],
    "answer": "Instagram",
@@ -2103,10 +2103,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 1 : quand Salma cuisine-t-elle au début ?",
    "options": [
-    "Le week-end",
-    "Chaque jour",
+    "Les vacances",
     "Le lundi",
-    "Les vacances"
+    "Chaque jour",
+    "Le week-end"
    ],
    "answer": "Le week-end",
    "generated": true,
@@ -2120,10 +2120,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 1 : que se passe-t-il quand la demande augmente ?",
    "options": [
-    "Les clients commencent à passer des commandes quotidiennes",
-    "Salma arrête la cuisine",
+    "Elle ferme son compte",
     "Les prix baissent",
-    "Elle ferme son compte"
+    "Les clients commencent à passer des commandes quotidiennes",
+    "Salma arrête la cuisine"
    ],
    "answer": "Les clients commencent à passer des commandes quotidiennes",
    "generated": true,
@@ -2137,10 +2137,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 2 : où se trouve la boutique de Mahmoud ?",
    "options": [
-    "À Gizeh",
+    "À Assouan",
     "Au Caire",
     "À Alexandrie",
-    "À Assouan"
+    "À Gizeh"
    ],
    "answer": "À Gizeh",
    "generated": true,
@@ -2154,10 +2154,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 2 : que propose le concurrent installé à proximité ?",
    "options": [
-    "Des prix plus bas",
+    "Des accessoires gratuits",
     "De meilleurs horaires",
-    "Une livraison gratuite",
-    "Des accessoires gratuits"
+    "Des prix plus bas",
+    "Une livraison gratuite"
    ],
    "answer": "Des prix plus bas",
    "generated": true,
@@ -2171,10 +2171,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 3 : de quoi les livreurs de Hassan se plaignent-ils ?",
    "options": [
+    "Des prix trop élevés",
     "De leur faible rémunération",
-    "Des horaires trop courts",
     "Du manque de clients",
-    "Des prix trop élevés"
+    "Des horaires trop courts"
    ],
    "answer": "De leur faible rémunération",
    "generated": true,
@@ -2188,10 +2188,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 3 : de quoi les clients de Hassan se plaignent-ils ?",
    "options": [
-    "Des retards",
     "Des prix trop bas",
+    "De la qualité des emballages",
     "Du manque de choix",
-    "De la qualité des emballages"
+    "Des retards"
    ],
    "answer": "Des retards",
    "generated": true,
@@ -2205,10 +2205,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 3 : que veut augmenter Hassan ?",
    "options": [
-    "Ses bénéfices",
-    "Le nombre de livreurs",
     "Le prix du carburant",
-    "Ses horaires"
+    "Le nombre de livreurs",
+    "Ses horaires",
+    "Ses bénéfices"
    ],
    "answer": "Ses bénéfices",
    "generated": true,
@@ -2277,10 +2277,10 @@
    "format": "mcq",
    "prompt": "Banque d'entraînement : laquelle de ces phrases définit le mieux une partie prenante ?",
    "options": [
+    "Les clients de l'organisation seulement",
     "Tout individu ou groupe affecté par une organisation d'entreprise",
     "Toute personne qui possède des actions dans une entreprise",
-    "Les employés de l'organisation seulement",
-    "Les clients de l'organisation seulement"
+    "Les employés de l'organisation seulement"
    ],
    "answer": "Tout individu ou groupe affecté par une organisation d'entreprise",
    "generated": true,
@@ -2294,10 +2294,10 @@
    "format": "mcq",
    "prompt": "Banque d'entraînement : lequel de ces éléments est un désir plutôt qu'un besoin ?",
    "options": [
-    "Une paire de baskets de marque",
     "L'eau potable",
-    "Les vêtements de base",
-    "L'abri et le logement"
+    "Une paire de baskets de marque",
+    "L'abri et le logement",
+    "Les vêtements de base"
    ],
    "answer": "Une paire de baskets de marque",
    "generated": true,
@@ -2335,8 +2335,8 @@
    "options": [
     "Les organisations d'entreprise existent-elles principalement pour réaliser des bénéfices, ou pour créer de la valeur pour la société ?",
     "Faut-il augmenter les prix ou baisser les coûts ?",
-    "Quel secteur est le plus rentable ?",
-    "Comment devenir une partie prenante ?"
+    "Comment devenir une partie prenante ?",
+    "Quel secteur est le plus rentable ?"
    ],
    "answer": "Les organisations d'entreprise existent-elles principalement pour réaliser des bénéfices, ou pour créer de la valeur pour la société ?",
    "generated": true,
@@ -2350,10 +2350,10 @@
    "format": "mcq",
    "prompt": "Que demande exactement la question JRE, selon la section « Compréhension de la question » ?",
    "options": [
+    "Le calcul de leur bénéfice",
     "Ce que les organisations devraient prioriser",
     "Une description de ce que font les organisations",
-    "Une liste de leurs concurrents",
-    "Le calcul de leur bénéfice"
+    "Une liste de leurs concurrents"
    ],
    "answer": "Ce que les organisations devraient prioriser",
    "generated": true,
@@ -2368,9 +2368,9 @@
    "prompt": "Selon l'axe de jugement, il ne suffit pas de présenter les deux points de vue ; il faut :",
    "options": [
     "équilibrer les preuves et parvenir à un jugement justifié",
-    "choisir le point de vue le plus populaire",
+    "répéter la question",
     "éviter de conclure",
-    "répéter la question"
+    "choisir le point de vue le plus populaire"
    ],
    "answer": "équilibrer les preuves et parvenir à un jugement justifié",
    "generated": true,
@@ -2384,10 +2384,10 @@
    "format": "mcq",
    "prompt": "Quel est le total des points de la grille d'évaluation ?",
    "options": [
-    "20",
     "10",
     "50",
-    "100"
+    "100",
+    "20"
    ],
    "answer": "20",
    "generated": true,
@@ -2401,9 +2401,9 @@
    "format": "mcq",
    "prompt": "Selon la grille, une note de 18 à 20 correspond à :",
    "options": [
+    "une compréhension élémentaire",
     "une maturité analytique exceptionnelle et une vision de niveau professionnel",
     "un raisonnement limité",
-    "une compréhension élémentaire",
     "une structure insuffisante"
    ],
    "answer": "une maturité analytique exceptionnelle et une vision de niveau professionnel",
@@ -2418,10 +2418,10 @@
    "format": "mcq",
    "prompt": "Selon la grille, une note de 0 à 5 correspond à :",
    "options": [
-    "un raisonnement limité et une structure insuffisante",
+    "une compréhension adéquate",
     "une maturité exceptionnelle",
-    "un raisonnement solide",
-    "une compréhension adéquate"
+    "un raisonnement limité et une structure insuffisante",
+    "un raisonnement solide"
    ],
    "answer": "un raisonnement limité et une structure insuffisante",
    "generated": true,
@@ -2435,9 +2435,9 @@
    "format": "mcq",
    "prompt": "Dans le cadre d'écriture JRE, que doit faire l'introduction ?",
    "options": [
-    "Définir la finalité de l'organisation d'entreprise",
     "Comparer les deux points de vue",
     "Prendre une décision justifiée",
+    "Définir la finalité de l'organisation d'entreprise",
     "Lister les parties prenantes"
    ],
    "answer": "Définir la finalité de l'organisation d'entreprise",
@@ -2452,10 +2452,10 @@
    "format": "mcq",
    "prompt": "Dans le cadre d'écriture, que doit faire l'évaluation ?",
    "options": [
-    "Comparer les deux points de vue et se demander si on peut les combiner",
+    "Répéter l'argument 1",
     "Définir la finalité",
-    "Prendre la décision finale",
-    "Répéter l'argument 1"
+    "Comparer les deux points de vue et se demander si on peut les combiner",
+    "Prendre la décision finale"
    ],
    "answer": "Comparer les deux points de vue et se demander si on peut les combiner",
    "generated": true,
@@ -2535,9 +2535,9 @@
    "format": "mcq",
    "prompt": "Selon l'idée majeure de l'unité 2, la structure d'une organisation détermine :",
    "options": [
+    "le nombre de clients seulement",
     "la manière dont les décisions sont prises, les risques répartis et le succès atteint",
     "le prix des matières premières",
-    "le nombre de clients seulement",
     "la langue de travail"
    ],
    "answer": "la manière dont les décisions sont prises, les risques répartis et le succès atteint",
@@ -2552,8 +2552,8 @@
    "format": "mcq",
    "prompt": "Dans le cas d'ouverture, qu'est-ce que Lina propose à Mariam ?",
    "options": [
-    "De la rejoindre",
     "D'acheter son projet",
+    "De la rejoindre",
     "De fermer la boutique",
     "De vendre au café"
    ],
@@ -2569,9 +2569,9 @@
    "format": "mcq",
    "prompt": "Dans le cas d'ouverture, que suggère l'oncle de Mariam ?",
    "options": [
+    "D'arrêter la pâtisserie",
     "D'enregistrer officiellement l'entreprise",
     "De refuser le café",
-    "D'arrêter la pâtisserie",
     "D'embaucher dix personnes"
    ],
    "answer": "D'enregistrer officiellement l'entreprise",
@@ -2587,9 +2587,9 @@
    "prompt": "Dans le cas d'ouverture, que propose le propriétaire du café ?",
    "options": [
     "D'investir de l'argent pour permettre l'expansion",
+    "De devenir employé",
     "D'acheter la recette",
-    "De fournir gratuitement des desserts",
-    "De devenir employé"
+    "De fournir gratuitement des desserts"
    ],
    "answer": "D'investir de l'argent pour permettre l'expansion",
    "generated": true,
@@ -2603,9 +2603,9 @@
    "format": "mcq",
    "prompt": "Quelle est la nouvelle question de Mariam dans le cas d'ouverture ?",
    "options": [
+    "Quel ingrédient acheter",
     "Comment organiser la structure de son organisation",
     "Quel prix fixer",
-    "Quel ingrédient acheter",
     "Comment vendre sur Instagram"
    ],
    "answer": "Comment organiser la structure de son organisation",
@@ -2620,10 +2620,10 @@
    "format": "mcq",
    "prompt": "Qu'est-ce qu'une entreprise individuelle ?",
    "options": [
-    "Une activité détenue et gérée par une seule personne",
     "Une activité détenue par des actionnaires",
     "Une activité gérée par l'État",
-    "Une activité détenue par deux associés"
+    "Une activité détenue par deux associés",
+    "Une activité détenue et gérée par une seule personne"
    ],
    "answer": "Une activité détenue et gérée par une seule personne",
    "generated": true,
@@ -2637,10 +2637,10 @@
    "format": "mcq",
    "prompt": "Quelle est la caractéristique la plus importante de l'entreprise individuelle ?",
    "options": [
+    "La formalité élevée",
     "La responsabilité illimitée",
-    "La responsabilité limitée",
     "Le capital élevé",
-    "La formalité élevée"
+    "La responsabilité limitée"
    ],
    "answer": "La responsabilité illimitée",
    "generated": true,
@@ -2654,10 +2654,10 @@
    "format": "mcq",
    "prompt": "Que signifie la responsabilité illimitée ?",
    "options": [
-    "Les pertes financières affectent personnellement le propriétaire",
-    "Le propriétaire ne perd que son investissement",
     "L'État couvre les pertes",
-    "Les clients paient les dettes"
+    "Les pertes financières affectent personnellement le propriétaire",
+    "Les clients paient les dettes",
+    "Le propriétaire ne perd que son investissement"
    ],
    "answer": "Les pertes financières affectent personnellement le propriétaire",
    "generated": true,
@@ -2672,9 +2672,9 @@
    "prompt": "Quels avantages Mariam recherche-t-elle en restant seule ?",
    "options": [
     "Contrôle total, indépendance complète et bénéfices intégralement conservés",
-    "Partage des risques",
+    "Responsabilité limitée",
     "Capital élevé",
-    "Responsabilité limitée"
+    "Partage des risques"
    ],
    "answer": "Contrôle total, indépendance complète et bénéfices intégralement conservés",
    "generated": true,
@@ -2688,10 +2688,10 @@
    "format": "mcq",
    "prompt": "Que ressent Mariam pour la première fois quand les commandes augmentent ?",
    "options": [
-    "Une véritable pression",
-    "Une perte de clients",
     "Un refus de Lina",
-    "Une baisse des prix"
+    "Une véritable pression",
+    "Une baisse des prix",
+    "Une perte de clients"
    ],
    "answer": "Une véritable pression",
    "generated": true,
@@ -2705,10 +2705,10 @@
    "format": "mcq",
    "prompt": "Qu'est-ce qu'une société de personnes ?",
    "options": [
-    "Une organisation détenue et gérée par deux ou plusieurs personnes",
+    "Une organisation à but non lucratif",
     "Une organisation détenue par des actionnaires",
-    "Une organisation publique",
-    "Une organisation à but non lucratif"
+    "Une organisation détenue et gérée par deux ou plusieurs personnes",
+    "Une organisation publique"
    ],
    "answer": "Une organisation détenue et gérée par deux ou plusieurs personnes",
    "generated": true,
@@ -2722,10 +2722,10 @@
    "format": "mcq",
    "prompt": "Que partagent les associés d'une société de personnes ?",
    "options": [
-    "La propriété, les responsabilités, les bénéfices et les pertes",
     "Uniquement les bénéfices",
+    "Rien",
     "Uniquement les pertes",
-    "Rien"
+    "La propriété, les responsabilités, les bénéfices et les pertes"
    ],
    "answer": "La propriété, les responsabilités, les bénéfices et les pertes",
    "generated": true,
@@ -2739,10 +2739,10 @@
    "format": "mcq",
    "prompt": "Selon la vision fondamentale de la section 2, l'erreur de l'un des associés :",
    "options": [
-    "affecte les deux",
+    "annule le partenariat automatiquement",
     "n'affecte personne",
     "est supportée par l'État",
-    "annule le partenariat automatiquement"
+    "affecte les deux"
    ],
    "answer": "affecte les deux",
    "generated": true,
@@ -2756,10 +2756,10 @@
    "format": "mcq",
    "prompt": "Quelles décisions deviennent collectives après l'arrivée de Lina ?",
    "options": [
+    "Le choix du local",
     "Quel prix fixer, accepter le contrat du café, comment répartir les bénéfices",
     "Le choix des ingrédients seulement",
-    "La décision de fermer",
-    "Le choix du local"
+    "La décision de fermer"
    ],
    "answer": "Quel prix fixer, accepter le contrat du café, comment répartir les bénéfices",
    "generated": true,
@@ -2773,10 +2773,10 @@
    "format": "mcq",
    "prompt": "Qu'est-ce qu'une société de capitaux ?",
    "options": [
-    "Une organisation juridiquement distincte de ses propriétaires",
+    "Une organisation réservée à l'agriculture",
     "Une organisation détenue par une seule personne",
-    "Une organisation sans personnalité juridique",
-    "Une organisation réservée à l'agriculture"
+    "Une organisation juridiquement distincte de ses propriétaires",
+    "Une organisation sans personnalité juridique"
    ],
    "answer": "Une organisation juridiquement distincte de ses propriétaires",
    "generated": true,
@@ -2807,10 +2807,10 @@
    "format": "mcq",
    "prompt": "En cas d'échec d'une société de capitaux, que perdent les actionnaires ?",
    "options": [
-    "Seulement le montant qu'ils ont investi",
     "Leurs économies personnelles",
-    "Leur maison",
-    "Rien du tout"
+    "Rien du tout",
+    "Seulement le montant qu'ils ont investi",
+    "Leur maison"
    ],
    "answer": "Seulement le montant qu'ils ont investi",
    "generated": true,
@@ -2825,9 +2825,9 @@
    "prompt": "Comment une société peut-elle lever des fonds, selon la section 3 ?",
    "options": [
     "Auprès d'actionnaires",
-    "Uniquement par un prêt bancaire",
+    "En vendant ses stocks",
     "Uniquement par des subventions",
-    "En vendant ses stocks"
+    "Uniquement par un prêt bancaire"
    ],
    "answer": "Auprès d'actionnaires",
    "generated": true,
@@ -2842,8 +2842,8 @@
    "prompt": "Selon le tableau de comparaison, combien de propriétaires une société de capitaux peut-elle avoir ?",
    "options": [
     "Un ou plusieurs actionnaires",
-    "Une seule personne",
     "Deux personnes exactement",
+    "Une seule personne",
     "Aucun"
    ],
    "answer": "Un ou plusieurs actionnaires",
@@ -2858,10 +2858,10 @@
    "format": "mcq",
    "prompt": "Selon le tableau, la responsabilité dans une entreprise individuelle est :",
    "options": [
+    "nulle",
     "illimitée",
     "limitée",
-    "partagée",
-    "nulle"
+    "partagée"
    ],
    "answer": "illimitée",
    "generated": true,
@@ -2875,10 +2875,10 @@
    "format": "mcq",
    "prompt": "Selon le tableau, la responsabilité dans une société de capitaux est :",
    "options": [
-    "limitée",
     "illimitée",
     "partagée",
-    "variable"
+    "variable",
+    "limitée"
    ],
    "answer": "limitée",
    "generated": true,
@@ -2893,9 +2893,9 @@
    "prompt": "Selon le tableau, le contrôle dans une société de personnes est :",
    "options": [
     "partagé entre les associés",
-    "entièrement exercé par une personne",
+    "inexistant",
     "assuré par les dirigeants",
-    "inexistant"
+    "entièrement exercé par une personne"
    ],
    "answer": "partagé entre les associés",
    "generated": true,
@@ -2909,9 +2909,9 @@
    "format": "mcq",
    "prompt": "Selon le tableau, le capital d'une entreprise individuelle est :",
    "options": [
-    "limité aux fonds personnels",
     "le plus élevé",
     "relativement plus élevé",
+    "limité aux fonds personnels",
     "illimité"
    ],
    "answer": "limité aux fonds personnels",
@@ -2926,10 +2926,10 @@
    "format": "mcq",
    "prompt": "Selon le tableau, les formalités d'une société de capitaux sont :",
    "options": [
-    "élevées",
+    "inexistantes",
     "inférieures",
     "moyennes",
-    "inexistantes"
+    "élevées"
    ],
    "answer": "élevées",
    "generated": true,
@@ -2943,10 +2943,10 @@
    "format": "mcq",
    "prompt": "Selon la conclusion essentielle, en grandissant le propriétaire échange souvent :",
    "options": [
-    "une part de contrôle et de confidentialité contre un risque personnel réduit et un accès accru au capital",
-    "du capital contre du contrôle",
     "des clients contre des fournisseurs",
-    "des bénéfices contre des pertes"
+    "du capital contre du contrôle",
+    "des bénéfices contre des pertes",
+    "une part de contrôle et de confidentialité contre un risque personnel réduit et un accès accru au capital"
    ],
    "answer": "une part de contrôle et de confidentialité contre un risque personnel réduit et un accès accru au capital",
    "generated": true,
@@ -3103,10 +3103,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 2 : dans quel domaine Chérif et Tarek ont-ils créé leur société de personnes ?",
    "options": [
+    "La livraison de repas",
     "Les fournitures de matériaux de construction",
     "La pâtisserie",
-    "Le design",
-    "La livraison de repas"
+    "Le design"
    ],
    "answer": "Les fournitures de matériaux de construction",
    "generated": true,
@@ -3120,10 +3120,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 2 : où se trouve leur société ?",
    "options": [
-    "À Assouan",
-    "Au Caire",
+    "À Gizeh",
     "À Alexandrie",
-    "À Gizeh"
+    "Au Caire",
+    "À Assouan"
    ],
    "answer": "À Assouan",
    "generated": true,
@@ -3139,8 +3139,8 @@
    "options": [
     "Financer une nouvelle identité visuelle et un studio plus grand en échange d'actions",
     "Acheter son entreprise",
-    "Fermer son studio",
-    "Devenir ses employés"
+    "Devenir ses employés",
+    "Fermer son studio"
    ],
    "answer": "Financer une nouvelle identité visuelle et un studio plus grand en échange d'actions",
    "generated": true,
@@ -3154,10 +3154,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 3 : où se trouve l'activité de Leïla ?",
    "options": [
-    "À Alexandrie",
+    "À Gizeh",
     "À Assouan",
     "Au Caire",
-    "À Gizeh"
+    "À Alexandrie"
    ],
    "answer": "À Alexandrie",
    "generated": true,
@@ -3172,8 +3172,8 @@
    "prompt": "Étude de cas 4 : sous quelle forme la famille d'Adel dirige-t-elle sa boulangerie ?",
    "options": [
     "Une entreprise individuelle",
-    "Une société de capitaux",
     "Une société de personnes",
+    "Une société de capitaux",
     "Une coopérative"
    ],
    "answer": "Une entreprise individuelle",
@@ -3188,10 +3188,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 4 : combien de succursales la famille d'Adel envisage-t-elle d'ouvrir ?",
    "options": [
+    "Dix",
     "Trois",
-    "Une",
     "Cinq",
-    "Dix"
+    "Une"
    ],
    "answer": "Trois",
    "generated": true,
@@ -3205,10 +3205,10 @@
    "format": "mcq",
    "prompt": "Quelle est la question JRE de l'unité 2 ?",
    "options": [
-    "Une entreprise en croissance a-t-elle intérêt à rester sous le contrôle total d'un seul propriétaire, ou vaut-il mieux partager la propriété ?",
+    "Comment réduire les coûts ?",
     "Faut-il augmenter les prix ?",
     "Quel secteur est le plus rentable ?",
-    "Comment réduire les coûts ?"
+    "Une entreprise en croissance a-t-elle intérêt à rester sous le contrôle total d'un seul propriétaire, ou vaut-il mieux partager la propriété ?"
    ],
    "answer": "Une entreprise en croissance a-t-elle intérêt à rester sous le contrôle total d'un seul propriétaire, ou vaut-il mieux partager la propriété ?",
    "generated": true,
@@ -3222,10 +3222,10 @@
    "format": "mcq",
    "prompt": "Selon la compréhension de la question JRE, il ne vous est pas demandé de :",
    "options": [
-    "déterminer quelle structure est la meilleure en général",
-    "expliquer l'équilibre entre contrôle et soutien",
     "parler de l'indépendance et du risque",
-    "comparer les structures"
+    "comparer les structures",
+    "expliquer l'équilibre entre contrôle et soutien",
+    "déterminer quelle structure est la meilleure en général"
    ],
    "answer": "déterminer quelle structure est la meilleure en général",
    "generated": true,
@@ -3239,10 +3239,10 @@
    "format": "mcq",
    "prompt": "Selon la section JRE, l'entreprise individuelle permet au propriétaire de conserver :",
    "options": [
-    "l'intégralité du contrôle et des bénéfices, mais il assume tous les risques",
     "seulement les bénéfices",
-    "seulement le contrôle",
-    "aucun des deux"
+    "l'intégralité du contrôle et des bénéfices, mais il assume tous les risques",
+    "aucun des deux",
+    "seulement le contrôle"
    ],
    "answer": "l'intégralité du contrôle et des bénéfices, mais il assume tous les risques",
    "generated": true,
@@ -3257,8 +3257,8 @@
    "prompt": "Selon la section JRE, la société de personnes permet de répartir la charge de travail et les risques, mais elle exige :",
    "options": [
     "un accord entre les associés",
-    "l'accord de l'État",
     "la vente d'actions",
+    "l'accord de l'État",
     "la fermeture de l'entreprise"
    ],
    "answer": "un accord entre les associés",
@@ -3273,10 +3273,10 @@
    "format": "mcq",
    "prompt": "Selon la section JRE, la société de capitaux permet d'accéder à davantage de capital et de limiter les risques personnels, mais implique :",
    "options": [
-    "de renoncer à une partie du contrôle et de la confidentialité",
     "de renoncer aux bénéfices",
-    "de payer plus d'impôts",
-    "de fermer l'entreprise"
+    "de fermer l'entreprise",
+    "de renoncer à une partie du contrôle et de la confidentialité",
+    "de payer plus d'impôts"
    ],
    "answer": "de renoncer à une partie du contrôle et de la confidentialité",
    "generated": true,
@@ -3290,10 +3290,10 @@
    "format": "mcq",
    "prompt": "Selon les exigences d'une réponse forte, il faut utiliser des exemples tels que :",
    "options": [
-    "Mariam, Ahmed et Leïla",
     "Salma, Nour et Hassan",
-    "Giulia et Youssef",
-    "Amina et Tarek"
+    "Amina et Tarek",
+    "Mariam, Ahmed et Leïla",
+    "Giulia et Youssef"
    ],
    "answer": "Mariam, Ahmed et Leïla",
    "generated": true,
@@ -3308,8 +3308,8 @@
    "prompt": "Dans le cadre d'écriture JRE de l'unité 2, la question directrice de l'évaluation est :",
    "options": [
     "La réponse dépend-elle du stade de croissance ?",
-    "Quel est le prix du capital ?",
     "Qui dirige l'entreprise ?",
+    "Quel est le prix du capital ?",
     "Combien d'employés faut-il ?"
    ],
    "answer": "La réponse dépend-elle du stade de croissance ?",
@@ -3324,10 +3324,10 @@
    "format": "mcq",
    "prompt": "Quel est le total des points de la grille de l'unité 2 ?",
    "options": [
-    "20",
+    "100",
     "10",
     "50",
-    "100"
+    "20"
    ],
    "answer": "20",
    "generated": true,
@@ -3343,8 +3343,8 @@
    "options": [
     "encore petite et facile à gérer, où des décisions rapides et indépendantes sont précieuses",
     "grande et complexe",
-    "qui vend des actions",
-    "qui a plusieurs succursales"
+    "qui a plusieurs succursales",
+    "qui vend des actions"
    ],
    "answer": "encore petite et facile à gérer, où des décisions rapides et indépendantes sont précieuses",
    "generated": true,
@@ -3512,10 +3512,10 @@
    "format": "mcq",
    "prompt": "Selon le tableau, le capital d'une société de personnes est :",
    "options": [
+    "nul",
     "relativement plus élevé en raison de la multiplicité des propriétaires",
     "limité aux fonds personnels",
-    "le plus élevé",
-    "nul"
+    "le plus élevé"
    ],
    "answer": "relativement plus élevé en raison de la multiplicité des propriétaires",
    "generated": true,
@@ -3529,9 +3529,9 @@
    "format": "mcq",
    "prompt": "Selon le tableau, les formalités d'une entreprise individuelle sont :",
    "options": [
+    "élevées",
     "inférieures",
     "moyennes",
-    "élevées",
     "inexistantes"
    ],
    "answer": "inférieures",
@@ -3546,9 +3546,9 @@
    "format": "mcq",
    "prompt": "Selon le tableau, les formalités d'une société de personnes sont :",
    "options": [
-    "moyennes",
-    "inférieures",
     "élevées",
+    "inférieures",
+    "moyennes",
     "nulles"
    ],
    "answer": "moyennes",
@@ -3580,10 +3580,10 @@
    "format": "mcq",
    "prompt": "Selon le tableau, combien de propriétaires une entreprise individuelle a-t-elle ?",
    "options": [
-    "Une seule personne",
+    "Aucun propriétaire",
     "Deux ou plusieurs personnes",
-    "Un ou plusieurs actionnaires",
-    "Aucun propriétaire"
+    "Une seule personne",
+    "Un ou plusieurs actionnaires"
    ],
    "answer": "Une seule personne",
    "generated": true,
@@ -3598,9 +3598,9 @@
    "prompt": "Selon le tableau, la responsabilité dans une société de personnes est :",
    "options": [
     "souvent illimitée",
+    "assurée par l'État",
     "toujours limitée",
-    "nulle",
-    "assurée par l'État"
+    "nulle"
    ],
    "answer": "souvent illimitée",
    "generated": true,
@@ -3614,10 +3614,10 @@
    "format": "mcq",
    "prompt": "Quelle structure permet de lever des fonds auprès d'actionnaires ?",
    "options": [
-    "La société de capitaux",
-    "L'entreprise individuelle",
     "La société de personnes",
-    "Aucune des trois"
+    "Aucune des trois",
+    "La société de capitaux",
+    "L'entreprise individuelle"
    ],
    "answer": "La société de capitaux",
    "generated": true,
@@ -3631,9 +3631,9 @@
    "format": "mcq",
    "prompt": "Pourquoi la société de capitaux a-t-elle une personnalité juridique indépendante ?",
    "options": [
+    "Parce qu'elle n'a pas de salariés",
     "Parce qu'elle est juridiquement distincte de ses propriétaires",
     "Parce qu'elle appartient à l'État",
-    "Parce qu'elle n'a pas de salariés",
     "Parce qu'elle ne paie pas d'impôts"
    ],
    "answer": "Parce qu'elle est juridiquement distincte de ses propriétaires",
@@ -3648,8 +3648,8 @@
    "format": "mcq",
    "prompt": "Que se passe-t-il pour le propriétaire d'une entreprise individuelle qui réalise une perte ?",
    "options": [
-    "La perte affecte personnellement ses biens",
     "La perte est supportée par les clients",
+    "La perte affecte personnellement ses biens",
     "La perte est couverte par l'État",
     "La perte est partagée avec les associés"
    ],
@@ -3666,9 +3666,9 @@
    "prompt": "Quel est le capital initial dans l'application pratique de la section 1 ?",
    "options": [
     "15 000 livres égyptiennes",
-    "5 000 livres égyptiennes",
     "50 000 livres égyptiennes",
-    "1 500 livres égyptiennes"
+    "1 500 livres égyptiennes",
+    "5 000 livres égyptiennes"
    ],
    "answer": "15 000 livres égyptiennes",
    "generated": true,
@@ -3684,8 +3684,8 @@
    "options": [
     "Un bénéfice de 5 000 livres égyptiennes et une perte de 5 000 livres égyptiennes",
     "Un bénéfice de 15 000 livres égyptiennes",
-    "Une perte de 15 000 livres égyptiennes",
-    "Aucun résultat"
+    "Aucun résultat",
+    "Une perte de 15 000 livres égyptiennes"
    ],
    "answer": "Un bénéfice de 5 000 livres égyptiennes et une perte de 5 000 livres égyptiennes",
    "generated": true,
@@ -3822,8 +3822,8 @@
    "options": [
     "les différentes parties prenantes jugent la réussite de différentes manières, ce qui engendre des conflits à gérer",
     "toutes les parties prenantes jugent la réussite de la même manière",
-    "les objectifs ne changent jamais",
-    "les conflits disparaissent avec la croissance"
+    "les conflits disparaissent avec la croissance",
+    "les objectifs ne changent jamais"
    ],
    "answer": "les différentes parties prenantes jugent la réussite de différentes manières, ce qui engendre des conflits à gérer",
    "generated": true,
@@ -3837,10 +3837,10 @@
    "format": "mcq",
    "prompt": "Que veut Youssef dans le cas d'ouverture ?",
    "options": [
-    "Une croissance rapide avec plus de succursales, plus de produits et des rendements plus élevés en un an",
     "Une croissance lente et prudente",
-    "La fermeture de la cuisine",
-    "La vente de l'entreprise"
+    "Une croissance rapide avec plus de succursales, plus de produits et des rendements plus élevés en un an",
+    "La vente de l'entreprise",
+    "La fermeture de la cuisine"
    ],
    "answer": "Une croissance rapide avec plus de succursales, plus de produits et des rendements plus élevés en un an",
    "generated": true,
@@ -3854,10 +3854,10 @@
    "format": "mcq",
    "prompt": "Pourquoi Lina est-elle hésitante dans le cas d'ouverture ?",
    "options": [
-    "Elle craint qu'une croissance trop rapide nuise à la qualité et impose une charge excessive à Dina",
-    "Elle veut vendre l'entreprise",
     "Elle ne veut pas travailler avec Mariam",
-    "Elle préfère les prix bas"
+    "Elle préfère les prix bas",
+    "Elle craint qu'une croissance trop rapide nuise à la qualité et impose une charge excessive à Dina",
+    "Elle veut vendre l'entreprise"
    ],
    "answer": "Elle craint qu'une croissance trop rapide nuise à la qualité et impose une charge excessive à Dina",
    "generated": true,
@@ -3888,10 +3888,10 @@
    "format": "mcq",
    "prompt": "Quels objectifs Mariam et Lina énumèrent-elles ?",
    "options": [
-    "Survivre, croître sans perdre la qualité, maximiser le profit, bâtir une marque locale respectée",
+    "Ouvrir des succursales, importer, exporter, fusionner",
     "Embaucher, exporter, vendre, fermer",
-    "Baisser les prix, changer de produit, déménager, licencier",
-    "Ouvrir des succursales, importer, exporter, fusionner"
+    "Survivre, croître sans perdre la qualité, maximiser le profit, bâtir une marque locale respectée",
+    "Baisser les prix, changer de produit, déménager, licencier"
    ],
    "answer": "Survivre, croître sans perdre la qualité, maximiser le profit, bâtir une marque locale respectée",
    "generated": true,
@@ -3922,10 +3922,10 @@
    "format": "mcq",
    "prompt": "Selon le tableau, quel est l'objectif principal d'une organisation établie et stable ?",
    "options": [
-    "Le profit ou la croissance régulière",
-    "La survie",
     "La réputation de la marque",
-    "La responsabilité sociale"
+    "Le profit ou la croissance régulière",
+    "La responsabilité sociale",
+    "La survie"
    ],
    "answer": "Le profit ou la croissance régulière",
    "generated": true,
@@ -3939,10 +3939,10 @@
    "format": "mcq",
    "prompt": "Selon le tableau, quel est l'objectif d'une organisation avec un fort investissement ?",
    "options": [
-    "La croissance ou l'augmentation de la part de marché",
-    "La survie",
     "La réputation de la marque",
-    "La responsabilité sociale"
+    "La responsabilité sociale",
+    "La croissance ou l'augmentation de la part de marché",
+    "La survie"
    ],
    "answer": "La croissance ou l'augmentation de la part de marché",
    "generated": true,
@@ -3956,10 +3956,10 @@
    "format": "mcq",
    "prompt": "Selon le tableau, quel est l'objectif d'une organisation mature et bien connue ?",
    "options": [
-    "La réputation de la marque ou la responsabilité sociale",
+    "La part de marché",
     "La survie",
-    "Le profit maximal",
-    "La part de marché"
+    "La réputation de la marque ou la responsabilité sociale",
+    "Le profit maximal"
    ],
    "answer": "La réputation de la marque ou la responsabilité sociale",
    "generated": true,
@@ -3974,9 +3974,9 @@
    "prompt": "Que dit la note Rappelez-vous sur l'objectif principal ?",
    "options": [
     "Il change souvent avec le stade de croissance et les circonstances",
-    "Il reste figé pour toujours",
     "Il dépend uniquement du prix",
-    "Il est fixé par l'État"
+    "Il est fixé par l'État",
+    "Il reste figé pour toujours"
    ],
    "answer": "Il change souvent avec le stade de croissance et les circonstances",
    "generated": true,
@@ -3990,10 +3990,10 @@
    "format": "mcq",
    "prompt": "Qui Lina propose-t-elle d'inclure dans la liste des parties prenantes ?",
    "options": [
-    "Toutes les personnes affectées, pas seulement elles-mêmes",
-    "Uniquement les clients",
     "Uniquement les investisseurs",
-    "Uniquement la famille"
+    "Uniquement les clients",
+    "Uniquement la famille",
+    "Toutes les personnes affectées, pas seulement elles-mêmes"
    ],
    "answer": "Toutes les personnes affectées, pas seulement elles-mêmes",
    "generated": true,
@@ -4007,9 +4007,9 @@
    "format": "mcq",
    "prompt": "Quelles parties prenantes sont affectées directement et immédiatement ?",
    "options": [
-    "Les heures de travail de Dina et l'investissement de Youssef",
     "La vision de la communauté",
     "La réputation de la marque",
+    "Les heures de travail de Dina et l'investissement de Youssef",
     "Les tendances du marché"
    ],
    "answer": "Les heures de travail de Dina et l'investissement de Youssef",
@@ -4025,9 +4025,9 @@
    "prompt": "Quel est l'intérêt principal des clients, selon le tableau ?",
    "options": [
     "Qualité, prix et fiabilité",
-    "Commandes régulières et paiement à temps",
     "Emplois locaux et pratiques équitables",
-    "Obligations fiscales"
+    "Obligations fiscales",
+    "Commandes régulières et paiement à temps"
    ],
    "answer": "Qualité, prix et fiabilité",
    "generated": true,
@@ -4041,10 +4041,10 @@
    "format": "mcq",
    "prompt": "Quel est l'intérêt principal des fournisseurs ?",
    "options": [
+    "Respect des lois",
     "Commandes régulières et paiement à temps",
-    "Qualité et prix",
     "Emplois locaux",
-    "Respect des lois"
+    "Qualité et prix"
    ],
    "answer": "Commandes régulières et paiement à temps",
    "generated": true,
@@ -4058,10 +4058,10 @@
    "format": "mcq",
    "prompt": "Quel est l'intérêt principal de la communauté locale ?",
    "options": [
-    "Emplois locaux et pratiques équitables",
     "Qualité et fiabilité",
+    "Obligations fiscales",
     "Commandes régulières",
-    "Obligations fiscales"
+    "Emplois locaux et pratiques équitables"
    ],
    "answer": "Emplois locaux et pratiques équitables",
    "generated": true,
@@ -4075,10 +4075,10 @@
    "format": "mcq",
    "prompt": "Quel est l'intérêt principal du gouvernement ?",
    "options": [
-    "Obligations fiscales et respect des lois et des règlements",
-    "Qualité et prix",
     "Emplois locaux",
-    "Commandes régulières"
+    "Obligations fiscales et respect des lois et des règlements",
+    "Commandes régulières",
+    "Qualité et prix"
    ],
    "answer": "Obligations fiscales et respect des lois et des règlements",
    "generated": true,
@@ -4092,10 +4092,10 @@
    "format": "mcq",
    "prompt": "Comment la communauté locale est-elle classée dans le tableau ?",
    "options": [
-    "Secondaire",
-    "Primaire",
+    "Interne",
     "Tertiaire",
-    "Interne"
+    "Primaire",
+    "Secondaire"
    ],
    "answer": "Secondaire",
    "generated": true,
@@ -4109,10 +4109,10 @@
    "format": "mcq",
    "prompt": "Comment le gouvernement est-il classé dans le tableau ?",
    "options": [
-    "Secondaire",
-    "Primaire",
     "Tertiaire",
-    "Interne"
+    "Interne",
+    "Primaire",
+    "Secondaire"
    ],
    "answer": "Secondaire",
    "generated": true,
@@ -4126,10 +4126,10 @@
    "format": "mcq",
    "prompt": "Selon la vision fondamentale, le conflit entre parties prenantes est :",
    "options": [
-    "un résultat naturel de priorités légitimes mais différentes",
-    "le signe que quelque chose a mal tourné",
     "une erreur de gestion",
-    "inévitable seulement dans les grandes entreprises"
+    "inévitable seulement dans les grandes entreprises",
+    "un résultat naturel de priorités légitimes mais différentes",
+    "le signe que quelque chose a mal tourné"
    ],
    "answer": "un résultat naturel de priorités légitimes mais différentes",
    "generated": true,
@@ -4143,9 +4143,9 @@
    "format": "mcq",
    "prompt": "Quel nouveau type de question Mariam et Lina se posent-elles ?",
    "options": [
+    "Qui paie les impôts ?",
     "Non pas « pouvons-nous faire cela ? » mais « devrions-nous faire cela ? »",
     "Combien coûte le local ?",
-    "Qui paie les impôts ?",
     "Comment vendre plus ?"
    ],
    "answer": "Non pas « pouvons-nous faire cela ? » mais « devrions-nous faire cela ? »",
@@ -4162,8 +4162,8 @@
    "options": [
     "Acheter des ingrédients moins chers, réduire les heures de Dina, précipiter les commandes et affecter la qualité",
     "Perdre des clients par des prix trop bas",
-    "Devoir fermer l'entreprise",
-    "Changer de produit"
+    "Changer de produit",
+    "Devoir fermer l'entreprise"
    ],
    "answer": "Acheter des ingrédients moins chers, réduire les heures de Dina, précipiter les commandes et affecter la qualité",
    "generated": true,
@@ -4366,8 +4366,8 @@
    "options": [
     "Primaire",
     "Secondaire",
-    "Aucun des deux",
-    "Le gouvernement"
+    "Le gouvernement",
+    "Aucun des deux"
    ],
    "answer": "Primaire",
    "generated": true,
@@ -4381,9 +4381,9 @@
    "format": "mcq",
    "prompt": "Banque d'entraînement : que signifie l'abréviation RSE ?",
    "options": [
-    "Responsabilité sociale des entreprises",
-    "Rapport des ventes de l'entreprise",
     "Registre du service client",
+    "Rapport des ventes de l'entreprise",
+    "Responsabilité sociale des entreprises",
     "Itinéraire d'approvisionnement central"
    ],
    "answer": "Responsabilité sociale des entreprises",
@@ -4415,9 +4415,9 @@
    "format": "mcq",
    "prompt": "Selon la section JRE, donner la priorité aux rendements des actionnaires peut :",
    "options": [
-    "stimuler l'efficacité et la croissance, mais au détriment des employés, des clients ou de la communauté",
     "ralentir la prise de décision",
     "réduire les rendements à court terme",
+    "stimuler l'efficacité et la croissance, mais au détriment des employés, des clients ou de la communauté",
     "supprimer la concurrence"
    ],
    "answer": "stimuler l'efficacité et la croissance, mais au détriment des employés, des clients ou de la communauté",
@@ -4449,10 +4449,10 @@
    "format": "mcq",
    "prompt": "Quels exemples les exigences d'une réponse forte demandent-elles d'utiliser ?",
    "options": [
-    "La cuisine de Mariam, Omar et Rania",
-    "Mariam, Ahmed et Leïla",
     "Salma et Hassan",
-    "Giulia et Dimitri"
+    "Mariam, Ahmed et Leïla",
+    "Giulia et Dimitri",
+    "La cuisine de Mariam, Omar et Rania"
    ],
    "answer": "La cuisine de Mariam, Omar et Rania",
    "generated": true,
@@ -4466,8 +4466,8 @@
    "format": "mcq",
    "prompt": "Dans le cadre JRE de l'unité 3, la question directrice de l'évaluation est :",
    "options": [
-    "La réponse dépend-elle du type ou de la taille ?",
     "Quel est le prix du capital ?",
+    "La réponse dépend-elle du type ou de la taille ?",
     "Qui paie les impôts ?",
     "Combien d'employés faut-il ?"
    ],
@@ -4484,8 +4484,8 @@
    "prompt": "Quel est le total des points de la grille de l'unité 3 ?",
    "options": [
     "20",
-    "10",
     "50",
+    "10",
     "100"
    ],
    "answer": "20",
@@ -4500,10 +4500,10 @@
    "format": "mcq",
    "prompt": "Selon la grille, une note de 14 à 17 correspond à :",
    "options": [
+    "un raisonnement limité",
     "un raisonnement solide avec quelques faiblesses limitées",
     "une maturité analytique exceptionnelle",
-    "une compréhension élémentaire",
-    "un raisonnement limité"
+    "une compréhension élémentaire"
    ],
    "answer": "un raisonnement solide avec quelques faiblesses limitées",
    "generated": true,
@@ -4517,10 +4517,10 @@
    "format": "mcq",
    "prompt": "Selon la réponse modèle, pourquoi certains soutiennent-ils que les rendements des actionnaires devraient être prioritaires ?",
    "options": [
-    "Parce que l'investissement permet à l'organisation d'exister",
     "Parce que les clients le demandent",
-    "Parce que la loi l'exige",
-    "Parce que les employés le préfèrent"
+    "Parce que l'investissement permet à l'organisation d'exister",
+    "Parce que les employés le préfèrent",
+    "Parce que la loi l'exige"
    ],
    "answer": "Parce que l'investissement permet à l'organisation d'exister",
    "generated": true,
@@ -4534,10 +4534,10 @@
    "format": "mcq",
    "prompt": "Selon la réponse modèle, que risque une entreprise qui ignore les autres parties prenantes ?",
    "options": [
+    "D'augmenter sa part de marché",
     "De perdre la confiance qui a bâti sa réputation",
     "De payer moins d'impôts",
-    "D'embaucher trop de personnel",
-    "D'augmenter sa part de marché"
+    "D'embaucher trop de personnel"
    ],
    "answer": "De perdre la confiance qui a bâti sa réputation",
    "generated": true,
@@ -4640,8 +4640,8 @@
    "prompt": "Selon la section 1, qu'est-ce qu'un objectif de l'organisation d'entreprise ?",
    "options": [
     "Le but spécifique qu'elle fixe pour orienter ses décisions",
-    "Le montant de ses impôts",
     "Le nombre de ses clients",
+    "Le montant de ses impôts",
     "La liste de ses concurrents"
    ],
    "answer": "Le but spécifique qu'elle fixe pour orienter ses décisions",
@@ -4656,10 +4656,10 @@
    "format": "mcq",
    "prompt": "Quel objectif consiste à rester opérationnel, surtout pour une organisation nouvelle ou en difficulté ?",
    "options": [
-    "La survie",
     "Le profit",
-    "La croissance",
-    "La part de marché"
+    "La part de marché",
+    "La survie",
+    "La croissance"
    ],
    "answer": "La survie",
    "generated": true,
@@ -4673,10 +4673,10 @@
    "format": "mcq",
    "prompt": "Quel objectif consiste à augmenter les ventes, la part de marché, le personnel ou les points de vente ?",
    "options": [
-    "La croissance",
-    "La survie",
     "La responsabilité sociale",
-    "La réputation"
+    "La réputation",
+    "La survie",
+    "La croissance"
    ],
    "answer": "La croissance",
    "generated": true,
@@ -4692,8 +4692,8 @@
    "options": [
     "L'augmentation de la part de marché",
     "La survie",
-    "La maximisation du profit",
-    "La réputation de la marque"
+    "La réputation de la marque",
+    "La maximisation du profit"
    ],
    "answer": "L'augmentation de la part de marché",
    "generated": true,
@@ -4707,10 +4707,10 @@
    "format": "mcq",
    "prompt": "Quel objectif consiste à agir de manière responsable envers les personnes et l'environnement ?",
    "options": [
+    "La part de marché",
     "La responsabilité sociale",
-    "La survie",
     "Le profit maximal",
-    "La part de marché"
+    "La survie"
    ],
    "answer": "La responsabilité sociale",
    "generated": true,
@@ -4724,10 +4724,10 @@
    "format": "mcq",
    "prompt": "Selon le cas d'ouverture, qui aide Mariam à temps partiel ?",
    "options": [
-    "Dina",
-    "Lina",
     "Youssef",
-    "Rania"
+    "Rania",
+    "Lina",
+    "Dina"
    ],
    "answer": "Dina",
    "generated": true,
@@ -4741,10 +4741,10 @@
    "format": "mcq",
    "prompt": "Quelle partie prenante est classée comme primaire dans le tableau ?",
    "options": [
-    "Les clients",
     "La communauté locale",
-    "Le gouvernement",
-    "Le public"
+    "Le public",
+    "Les clients",
+    "Le gouvernement"
    ],
    "answer": "Les clients",
    "generated": true,
@@ -4759,8 +4759,8 @@
    "prompt": "Quelle partie prenante est classée comme secondaire dans le tableau ?",
    "options": [
     "Le gouvernement",
-    "Les clients",
     "Les fournisseurs",
+    "Les clients",
     "Les partenaires commerciaux"
    ],
    "answer": "Le gouvernement",
@@ -4775,10 +4775,10 @@
    "format": "mcq",
    "prompt": "Selon la section 3, quelle question nouvelle Mariam et Lina se posent-elles ?",
    "options": [
-    "Devrions-nous faire cela ?",
+    "Qui paie ?",
     "Pouvons-nous faire cela ?",
-    "Combien cela coûte-t-il ?",
-    "Qui paie ?"
+    "Devrions-nous faire cela ?",
+    "Combien cela coûte-t-il ?"
    ],
    "answer": "Devrions-nous faire cela ?",
    "generated": true,
@@ -4793,9 +4793,9 @@
    "prompt": "L'éthique des affaires inclut notamment :",
    "options": [
     "l'honnêteté, l'équité et le traitement des personnes",
-    "la maximisation du profit seulement",
     "la réduction des salaires",
-    "la publicité agressive"
+    "la publicité agressive",
+    "la maximisation du profit seulement"
    ],
    "answer": "l'honnêteté, l'équité et le traitement des personnes",
    "generated": true,
@@ -4809,10 +4809,10 @@
    "format": "mcq",
    "prompt": "La RSE désigne :",
    "options": [
-    "la responsabilité sociale des entreprises",
-    "le rapport des salaires et des effectifs",
+    "la répartition des salaires et des excédents",
     "le registre des sociétés étrangères",
-    "la répartition des salaires et des excédents"
+    "la responsabilité sociale des entreprises",
+    "le rapport des salaires et des effectifs"
    ],
    "answer": "la responsabilité sociale des entreprises",
    "generated": true,
@@ -4826,9 +4826,9 @@
    "format": "mcq",
    "prompt": "Étude de cas 1 : où se trouve le projet de recyclage de Dina ?",
    "options": [
-    "À Port-Saïd",
     "Au Caire",
     "À Assouan",
+    "À Port-Saïd",
     "À Alexandrie"
    ],
    "answer": "À Port-Saïd",
@@ -4843,9 +4843,9 @@
    "format": "mcq",
    "prompt": "Étude de cas 1 : que propose un concurrent au projet de Dina ?",
    "options": [
+    "De lui fournir des clients",
     "De la racheter à bas prix",
     "De la financer entièrement",
-    "De lui fournir des clients",
     "De fusionner à parts égales"
    ],
    "answer": "De la racheter à bas prix",
@@ -4862,8 +4862,8 @@
    "options": [
     "À Mahalla",
     "Au Caire",
-    "À Port-Saïd",
-    "À Assouan"
+    "À Assouan",
+    "À Port-Saïd"
    ],
    "answer": "À Mahalla",
    "generated": true,
@@ -4877,10 +4877,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 2 : comment Omar peut-il augmenter ses bénéfices ?",
    "options": [
-    "En payant moins d'heures supplémentaires à ses ouvriers",
-    "En augmentant les salaires",
     "En embauchant plus",
-    "En achetant plus de machines"
+    "En payant moins d'heures supplémentaires à ses ouvriers",
+    "En achetant plus de machines",
+    "En augmentant les salaires"
    ],
    "answer": "En payant moins d'heures supplémentaires à ses ouvriers",
    "generated": true,
@@ -4894,10 +4894,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 2 : quel effet secondaire est craint ?",
    "options": [
-    "La baisse du moral et l'augmentation de la rotation du personnel",
     "La hausse de la qualité",
-    "La baisse des prix",
-    "La fermeture de l'atelier"
+    "La baisse du moral et l'augmentation de la rotation du personnel",
+    "La fermeture de l'atelier",
+    "La baisse des prix"
    ],
    "answer": "La baisse du moral et l'augmentation de la rotation du personnel",
    "generated": true,
@@ -4912,9 +4912,9 @@
    "prompt": "Étude de cas 4 : combien de temps Youssef donne-t-il à Mariam et Lina pour décider ?",
    "options": [
     "Une semaine",
-    "Un mois",
     "Un jour",
-    "Un an"
+    "Un an",
+    "Un mois"
    ],
    "answer": "Une semaine",
    "generated": true,
@@ -5049,10 +5049,10 @@
    "format": "mcq",
    "prompt": "Selon l'unité 3, quelles parties prenantes sont « primaires » ?",
    "options": [
-    "Celles directement impliquées ou dépendantes de l'activité quotidienne",
-    "Celles seulement affectées de manière indirecte",
+    "Celles qui fixent les lois",
     "Celles qui possèdent des actions",
-    "Celles qui fixent les lois"
+    "Celles directement impliquées ou dépendantes de l'activité quotidienne",
+    "Celles seulement affectées de manière indirecte"
    ],
    "answer": "Celles directement impliquées ou dépendantes de l'activité quotidienne",
    "generated": true,
@@ -5067,9 +5067,9 @@
    "prompt": "Selon l'unité 3, quelles parties prenantes sont « secondaires » ?",
    "options": [
     "Celles affectées sans être directement impliquées dans l'activité",
-    "Celles qui travaillent dans l'entreprise",
     "Celles qui investissent",
-    "Celles qui achètent chaque jour"
+    "Celles qui achètent chaque jour",
+    "Celles qui travaillent dans l'entreprise"
    ],
    "answer": "Celles affectées sans être directement impliquées dans l'activité",
    "generated": true,
@@ -5084,9 +5084,9 @@
    "prompt": "Quelle question essentielle l'unité 3 pose-t-elle ?",
    "options": [
     "À quoi une organisation d'entreprise devrait-elle aspirer, et le profit et la responsabilité peuvent-ils coexister ?",
+    "Comment réduire les coûts ?",
     "Quel prix fixer ?",
-    "Quelle structure juridique choisir ?",
-    "Comment réduire les coûts ?"
+    "Quelle structure juridique choisir ?"
    ],
    "answer": "À quoi une organisation d'entreprise devrait-elle aspirer, et le profit et la responsabilité peuvent-ils coexister ?",
    "generated": true,
@@ -5100,10 +5100,10 @@
    "format": "mcq",
    "prompt": "Quel conflit apparaît dans l'atelier d'Omar entre objectifs ?",
    "options": [
-    "Le profit à court terme contre le bien-être des employés",
     "La croissance contre l'exportation",
+    "La qualité contre les prix",
     "La survie contre le profit",
-    "La qualité contre les prix"
+    "Le profit à court terme contre le bien-être des employés"
    ],
    "answer": "Le profit à court terme contre le bien-être des employés",
    "generated": true,
@@ -5117,10 +5117,10 @@
    "format": "mcq",
    "prompt": "Dans le cas d'ouverture, quelle partie prenante interne est directement affectée par la croissance rapide ?",
    "options": [
-    "Dina, qui aide à temps partiel",
     "Le gouvernement",
-    "La communauté locale",
-    "Les fournisseurs d'emballage"
+    "Dina, qui aide à temps partiel",
+    "Les fournisseurs d'emballage",
+    "La communauté locale"
    ],
    "answer": "Dina, qui aide à temps partiel",
    "generated": true,
@@ -5145,10 +5145,10 @@
    "format": "mcq",
    "prompt": "Selon l'idée majeure de l'unité 4, les organisations opèrent au sein de :",
    "options": [
-    "conditions internes qu'elles peuvent contrôler et de forces externes qu'elles ne peuvent pas contrôler",
     "conditions entièrement contrôlables",
+    "conditions sans influence sur elles",
     "forces externes entièrement contrôlables",
-    "conditions sans influence sur elles"
+    "conditions internes qu'elles peuvent contrôler et de forces externes qu'elles ne peuvent pas contrôler"
    ],
    "answer": "conditions internes qu'elles peuvent contrôler et de forces externes qu'elles ne peuvent pas contrôler",
    "generated": true,
@@ -5162,10 +5162,10 @@
    "format": "mcq",
    "prompt": "Que doit faire une organisation pour survivre, selon l'idée majeure ?",
    "options": [
-    "S'adapter",
     "Augmenter ses prix",
-    "Réduire son personnel",
-    "Changer de secteur"
+    "S'adapter",
+    "Changer de secteur",
+    "Réduire son personnel"
    ],
    "answer": "S'adapter",
    "generated": true,
@@ -5180,9 +5180,9 @@
    "prompt": "Que signifie le E de PESTEL ?",
    "options": [
     "Environnemental",
+    "Emploi",
     "Économique",
-    "Européen",
-    "Emploi"
+    "Européen"
    ],
    "answer": "Environnemental",
    "generated": true,
@@ -5196,10 +5196,10 @@
    "format": "mcq",
    "prompt": "Quels changements le cas d'ouverture décrit-il ?",
    "options": [
+    "L'ouverture d'une nouvelle succursale",
     "La hausse du prix de la farine et du sucre, de nouvelles réglementations alimentaires, la mise à jour des emballages, la demande d'options saines et de nouvelles applications de livraison",
-    "Une baisse des impôts et une hausse des salaires",
     "Une fusion avec un concurrent",
-    "L'ouverture d'une nouvelle succursale"
+    "Une baisse des impôts et une hausse des salaires"
    ],
    "answer": "La hausse du prix de la farine et du sucre, de nouvelles réglementations alimentaires, la mise à jour des emballages, la demande d'options saines et de nouvelles applications de livraison",
    "generated": true,
@@ -5213,10 +5213,10 @@
    "format": "mcq",
    "prompt": "Qui est à l'origine des changements du cas d'ouverture ?",
    "options": [
-    "Ni Mariam ni Lina : ils sont externes et affectent l'organisation",
     "Mariam seulement",
+    "Dina",
     "Lina seulement",
-    "Dina"
+    "Ni Mariam ni Lina : ils sont externes et affectent l'organisation"
    ],
    "answer": "Ni Mariam ni Lina : ils sont externes et affectent l'organisation",
    "generated": true,
@@ -5230,9 +5230,9 @@
    "format": "mcq",
    "prompt": "Que sont les facteurs internes ?",
    "options": [
-    "Des conditions au sein de l'entreprise qu'elle peut généralement influencer ou contrôler",
     "Des forces extérieures incontrôlables",
     "Des lois votées par l'État",
+    "Des conditions au sein de l'entreprise qu'elle peut généralement influencer ou contrôler",
     "Des tendances mondiales"
    ],
    "answer": "Des conditions au sein de l'entreprise qu'elle peut généralement influencer ou contrôler",
@@ -5264,9 +5264,9 @@
    "format": "mcq",
    "prompt": "Quel équipement la cuisine de Mariam possède-t-elle ?",
    "options": [
-    "Un seul vieux four domestique",
-    "Trois fours professionnels",
     "Deux robots pâtissiers",
+    "Trois fours professionnels",
+    "Un seul vieux four domestique",
     "Aucun four"
    ],
    "answer": "Un seul vieux four domestique",
@@ -5281,10 +5281,10 @@
    "format": "mcq",
    "prompt": "Quelle est la situation financière de la cuisine de Mariam ?",
    "options": [
-    "Des économies limitées et aucun prêt",
     "Un prêt bancaire important",
-    "Des investisseurs multiples",
-    "Un capital illimité"
+    "Un capital illimité",
+    "Des économies limitées et aucun prêt",
+    "Des investisseurs multiples"
    ],
    "answer": "Des économies limitées et aucun prêt",
    "generated": true,
@@ -5298,10 +5298,10 @@
    "format": "mcq",
    "prompt": "Qui organise les forces externes avec l'analyse PESTEL dans l'unité ?",
    "options": [
-    "L'oncle de Mariam, qui est comptable",
+    "Dina",
     "Lina",
     "Youssef",
-    "Dina"
+    "L'oncle de Mariam, qui est comptable"
    ],
    "answer": "L'oncle de Mariam, qui est comptable",
    "generated": true,
@@ -5315,10 +5315,10 @@
    "format": "mcq",
    "prompt": "Selon le tableau PESTEL, le facteur politique concerne :",
    "options": [
-    "la stabilité politique et le système de gouvernement du pays",
-    "les prix et l'inflation",
     "la culture et les tendances",
-    "les innovations technologiques"
+    "les innovations technologiques",
+    "la stabilité politique et le système de gouvernement du pays",
+    "les prix et l'inflation"
    ],
    "answer": "la stabilité politique et le système de gouvernement du pays",
    "generated": true,
@@ -5333,9 +5333,9 @@
    "prompt": "Selon le tableau PESTEL, le facteur économique concerne :",
    "options": [
     "les prix, l'inflation, les revenus et les taux de change",
-    "les lois et règlements",
     "la population et le mode de vie",
-    "l'environnement naturel"
+    "l'environnement naturel",
+    "les lois et règlements"
    ],
    "answer": "les prix, l'inflation, les revenus et les taux de change",
    "generated": true,
@@ -5349,10 +5349,10 @@
    "format": "mcq",
    "prompt": "Quel exemple du tableau illustre le facteur économique ?",
    "options": [
+    "Une nouvelle application de livraison",
     "La forte augmentation des prix de la farine et du sucre",
-    "Une nouvelle loi sur la sécurité alimentaire",
     "La demande d'options saines",
-    "Une nouvelle application de livraison"
+    "Une nouvelle loi sur la sécurité alimentaire"
    ],
    "answer": "La forte augmentation des prix de la farine et du sucre",
    "generated": true,
@@ -5366,9 +5366,9 @@
    "format": "mcq",
    "prompt": "Quel exemple du tableau illustre le facteur social ?",
    "options": [
-    "La demande croissante pour des options saines",
-    "La hausse des prix de la farine",
     "Une nouvelle réglementation",
+    "La hausse des prix de la farine",
+    "La demande croissante pour des options saines",
     "Un changement de gouvernement"
    ],
    "answer": "La demande croissante pour des options saines",
@@ -5383,10 +5383,10 @@
    "format": "mcq",
    "prompt": "Selon la vision fondamentale de la section 2, les facteurs externes :",
    "options": [
+    "ne concernent que les grandes entreprises",
     "ne peuvent pas être contrôlés, mais peuvent être anticipés et préparés",
-    "peuvent être contrôlés par l'entreprise",
     "n'ont aucune influence",
-    "ne concernent que les grandes entreprises"
+    "peuvent être contrôlés par l'entreprise"
    ],
    "answer": "ne peuvent pas être contrôlés, mais peuvent être anticipés et préparés",
    "generated": true,
@@ -5400,10 +5400,10 @@
    "format": "mcq",
    "prompt": "Que se passe-t-il pour une organisation qui surveille régulièrement les facteurs PESTEL ?",
    "options": [
-    "Elle a moins de chances d'être surprise par les changements",
+    "Elle n'a plus de coûts",
     "Elle n'a plus besoin de planifier",
-    "Elle supprime la concurrence",
-    "Elle n'a plus de coûts"
+    "Elle a moins de chances d'être surprise par les changements",
+    "Elle supprime la concurrence"
    ],
    "answer": "Elle a moins de chances d'être surprise par les changements",
    "generated": true,
@@ -5418,8 +5418,8 @@
    "prompt": "Qu'est-ce qu'une opportunité ?",
    "options": [
     "Une condition externe qu'une organisation peut utiliser à son avantage",
-    "Une condition interne qu'elle contrôle",
     "Une menace inévitable",
+    "Une condition interne qu'elle contrôle",
     "Une loi obligatoire"
    ],
    "answer": "Une condition externe qu'une organisation peut utiliser à son avantage",
@@ -5434,9 +5434,9 @@
    "format": "mcq",
    "prompt": "Qu'est-ce qu'une menace ?",
    "options": [
+    "Une opportunité future",
     "Une condition externe qui pourrait nuire à l'entreprise si elle n'est pas gérée",
     "Une condition interne mal gérée",
-    "Une opportunité future",
     "Un objectif de croissance"
    ],
    "answer": "Une condition externe qui pourrait nuire à l'entreprise si elle n'est pas gérée",
@@ -5452,9 +5452,9 @@
    "prompt": "Quels changements Mariam considère-t-elle comme des menaces ?",
    "options": [
     "L'augmentation des coûts et l'apparition de nouvelles réglementations",
-    "La tendance vers une alimentation saine",
     "L'application de livraison rapide",
-    "La demande de produits sucrés"
+    "La demande de produits sucrés",
+    "La tendance vers une alimentation saine"
    ],
    "answer": "L'augmentation des coûts et l'apparition de nouvelles réglementations",
    "generated": true,
@@ -5468,10 +5468,10 @@
    "format": "mcq",
    "prompt": "Quels changements Mariam considère-t-elle comme des opportunités ?",
    "options": [
-    "La tendance des clients vers une alimentation saine et l'application de livraison rapide",
+    "La baisse de la demande",
     "La hausse des prix et les nouvelles lois",
-    "La mise à jour des emballages",
-    "La baisse de la demande"
+    "La tendance des clients vers une alimentation saine et l'application de livraison rapide",
+    "La mise à jour des emballages"
    ],
    "answer": "La tendance des clients vers une alimentation saine et l'application de livraison rapide",
    "generated": true,
@@ -5485,12 +5485,12 @@
    "format": "mcq",
    "prompt": "Application pratique : classez « Annonce d'une nouvelle loi sur le salaire minimum » dans la catégorie :",
    "options": [
-    "Politique",
     "Économique",
-    "Social",
     "Technologique",
-    "Environnemental",
-    "Légal"
+    "Politique",
+    "Légal",
+    "Social",
+    "Environnemental"
    ],
    "answer": "Politique",
    "generated": true,
@@ -5504,12 +5504,12 @@
    "format": "mcq",
    "prompt": "Application pratique : classez « Tendance populaire de l'alimentation saine sur les réseaux sociaux » dans la catégorie :",
    "options": [
-    "Politique",
+    "Environnemental",
     "Économique",
     "Social",
-    "Technologique",
-    "Environnemental",
-    "Légal"
+    "Politique",
+    "Légal",
+    "Technologique"
    ],
    "answer": "Social",
    "generated": true,
@@ -5524,11 +5524,11 @@
    "prompt": "Application pratique : classez « Lancement d'une nouvelle application de paiement mobile » dans la catégorie :",
    "options": [
     "Politique",
-    "Économique",
+    "Légal",
+    "Environnemental",
     "Social",
     "Technologique",
-    "Environnemental",
-    "Légal"
+    "Économique"
    ],
    "answer": "Technologique",
    "generated": true,
@@ -5543,11 +5543,11 @@
    "prompt": "Application pratique : classez « Baisse de la livre égyptienne face au dollar » dans la catégorie :",
    "options": [
     "Politique",
-    "Économique",
     "Social",
-    "Technologique",
     "Environnemental",
-    "Légal"
+    "Économique",
+    "Légal",
+    "Technologique"
    ],
    "answer": "Économique",
    "generated": true,
@@ -5561,11 +5561,11 @@
    "format": "mcq",
    "prompt": "Application pratique : classez « Changement du système de gouvernement de l'État » dans la catégorie :",
    "options": [
+    "Environnemental",
+    "Social",
     "Politique",
     "Économique",
-    "Social",
     "Technologique",
-    "Environnemental",
     "Légal"
    ],
    "answer": "Politique",
@@ -5580,12 +5580,12 @@
    "format": "mcq",
    "prompt": "Application pratique : classez « Propagation de tremblements de terre et de volcans » dans la catégorie :",
    "options": [
-    "Politique",
-    "Économique",
-    "Social",
     "Technologique",
+    "Politique",
+    "Social",
     "Environnemental",
-    "Légal"
+    "Légal",
+    "Économique"
    ],
    "answer": "Environnemental",
    "generated": true,
@@ -5742,10 +5742,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 1 : quelle activité Amina dirige-t-elle ?",
    "options": [
-    "Une boutique de vêtements",
-    "Un magasin d'électronique",
     "Un studio de fitness",
-    "Une entreprise de logistique"
+    "Un magasin d'électronique",
+    "Une entreprise de logistique",
+    "Une boutique de vêtements"
    ],
    "answer": "Une boutique de vêtements",
    "generated": true,
@@ -5759,10 +5759,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 1 : où se trouve la boutique d'Amina ?",
    "options": [
-    "Au Caire",
+    "À Mansourah",
     "À Alexandrie",
-    "À Gizeh",
-    "À Mansourah"
+    "Au Caire",
+    "À Gizeh"
    ],
    "answer": "Au Caire",
    "generated": true,
@@ -5776,10 +5776,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 1 : quel événement affecte Amina ?",
    "options": [
-    "Une nouvelle taxe d'importation sur les tissus",
     "Une hausse du salaire minimum",
     "Une nouvelle application de fitness",
-    "Une dévaluation du dollar"
+    "Une dévaluation du dollar",
+    "Une nouvelle taxe d'importation sur les tissus"
    ],
    "answer": "Une nouvelle taxe d'importation sur les tissus",
    "generated": true,
@@ -5793,10 +5793,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 2 : quelle activité Tarek dirige-t-il ?",
    "options": [
+    "Une entreprise de logistique",
     "Un magasin d'électronique",
     "Une boutique de vêtements",
-    "Un studio de fitness",
-    "Une entreprise de logistique"
+    "Un studio de fitness"
    ],
    "answer": "Un magasin d'électronique",
    "generated": true,
@@ -5810,10 +5810,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 2 : où se trouve le magasin de Tarek ?",
    "options": [
-    "À Alexandrie",
+    "À Mansourah",
     "Au Caire",
-    "À Gizeh",
-    "À Mansourah"
+    "À Alexandrie",
+    "À Gizeh"
    ],
    "answer": "À Alexandrie",
    "generated": true,
@@ -5827,10 +5827,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 3 : quel secteur d'activité Yara dirige-t-elle ?",
    "options": [
-    "Un studio de fitness",
-    "Une boutique de vêtements",
     "Un magasin d'électronique",
-    "Une entreprise de logistique"
+    "Une boutique de vêtements",
+    "Une entreprise de logistique",
+    "Un studio de fitness"
    ],
    "answer": "Un studio de fitness",
    "generated": true,
@@ -5844,10 +5844,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 3 : où se trouve le studio de Yara ?",
    "options": [
-    "À Gizeh",
     "Au Caire",
     "À Alexandrie",
-    "À Mansourah"
+    "À Mansourah",
+    "À Gizeh"
    ],
    "answer": "À Gizeh",
    "generated": true,
@@ -5861,10 +5861,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 4 : quelle activité Khaled dirige-t-il ?",
    "options": [
-    "Une entreprise de logistique",
-    "Un studio de fitness",
     "Une boutique de vêtements",
-    "Un magasin d'électronique"
+    "Une entreprise de logistique",
+    "Un magasin d'électronique",
+    "Un studio de fitness"
    ],
    "answer": "Une entreprise de logistique",
    "generated": true,
@@ -5878,10 +5878,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 4 : où se trouve l'entreprise de Khaled ?",
    "options": [
+    "Au Caire",
     "À Mansourah",
-    "À Gizeh",
     "À Alexandrie",
-    "Au Caire"
+    "À Gizeh"
    ],
    "answer": "À Mansourah",
    "generated": true,
@@ -5895,10 +5895,10 @@
    "format": "mcq",
    "prompt": "Quelle est la question JRE de l'unité 4 ?",
    "options": [
-    "Dans quelle mesure l'organisation d'entreprise peut-elle contrôler l'environnement dans lequel elle opère ?",
-    "Faut-il augmenter les prix ?",
     "Quelle structure juridique choisir ?",
-    "Comment réduire les coûts ?"
+    "Dans quelle mesure l'organisation d'entreprise peut-elle contrôler l'environnement dans lequel elle opère ?",
+    "Comment réduire les coûts ?",
+    "Faut-il augmenter les prix ?"
    ],
    "answer": "Dans quelle mesure l'organisation d'entreprise peut-elle contrôler l'environnement dans lequel elle opère ?",
    "generated": true,
@@ -5912,9 +5912,9 @@
    "format": "mcq",
    "prompt": "Selon la section JRE, une organisation disposant d'un financement solide, d'employés qualifiés et d'une gestion adaptable :",
    "options": [
+    "n'a plus besoin de planifier",
     "peut être mieux placée pour faire face à un choc externe qu'une organisation plus faible",
     "contrôle totalement l'environnement",
-    "n'a plus besoin de planifier",
     "ignore les facteurs externes"
    ],
    "answer": "peut être mieux placée pour faire face à un choc externe qu'une organisation plus faible",
@@ -5930,9 +5930,9 @@
    "prompt": "Quels exemples les exigences d'une réponse forte demandent-elles d'utiliser ?",
    "options": [
     "La cuisine de Mariam, Tarek et Khaled",
-    "Amina, Yara et Leïla",
     "Salma et Hassan",
-    "Giulia et Dimitri"
+    "Giulia et Dimitri",
+    "Amina, Yara et Leïla"
    ],
    "answer": "La cuisine de Mariam, Tarek et Khaled",
    "generated": true,
@@ -5946,10 +5946,10 @@
    "format": "mcq",
    "prompt": "Quel est le total des points de la grille de l'unité 4 ?",
    "options": [
-    "20",
-    "10",
     "50",
-    "100"
+    "10",
+    "100",
+    "20"
    ],
    "answer": "20",
    "generated": true,
@@ -5963,10 +5963,10 @@
    "format": "mcq",
    "prompt": "Selon la réponse modèle, que peuvent contrôler les organisations ?",
    "options": [
+    "Les tendances sociales",
     "La façon dont elles se préparent et réagissent aux forces externes",
-    "Les réglementations gouvernementales",
     "L'inflation",
-    "Les tendances sociales"
+    "Les réglementations gouvernementales"
    ],
    "answer": "La façon dont elles se préparent et réagissent aux forces externes",
    "generated": true,
@@ -5980,10 +5980,10 @@
    "format": "mcq",
    "prompt": "Selon la réponse modèle, quel exemple de choc externe dépassant la capacité de réaction est donné ?",
    "options": [
-    "Une dévaluation soudaine et forte de la monnaie",
     "Une nouvelle recette",
+    "Une campagne publicitaire",
     "Un changement d'emballage",
-    "Une campagne publicitaire"
+    "Une dévaluation soudaine et forte de la monnaie"
    ],
    "answer": "Une dévaluation soudaine et forte de la monnaie",
    "generated": true,
@@ -6130,9 +6130,9 @@
    "prompt": "Selon la section 1, que comprend le facteur interne « personnel » ?",
    "options": [
     "Les compétences, la motivation, la disponibilité et l'expérience",
+    "Les tendances sociales",
     "Les prix du marché",
-    "Les taux d'imposition",
-    "Les tendances sociales"
+    "Les taux d'imposition"
    ],
    "answer": "Les compétences, la motivation, la disponibilité et l'expérience",
    "generated": true,
@@ -6146,10 +6146,10 @@
    "format": "mcq",
    "prompt": "Quel outil l'unité propose-t-elle pour organiser les forces externes ?",
    "options": [
-    "L'analyse PESTEL",
-    "Le compte de résultat",
+    "Le plan marketing",
     "Le tableau de trésorerie",
-    "Le plan marketing"
+    "Le compte de résultat",
+    "L'analyse PESTEL"
    ],
    "answer": "L'analyse PESTEL",
    "generated": true,
@@ -6165,8 +6165,8 @@
    "options": [
     "Six",
     "Quatre",
-    "Cinq",
-    "Huit"
+    "Huit",
+    "Cinq"
    ],
    "answer": "Six",
    "generated": true,
@@ -6180,10 +6180,10 @@
    "format": "mcq",
    "prompt": "Quel changement du cas d'ouverture relève du facteur légal ?",
    "options": [
-    "De nouvelles réglementations sur la sécurité alimentaire",
     "La hausse du prix du sucre",
+    "Les applications de livraison",
     "La demande d'options saines",
-    "Les applications de livraison"
+    "De nouvelles réglementations sur la sécurité alimentaire"
    ],
    "answer": "De nouvelles réglementations sur la sécurité alimentaire",
    "generated": true,
@@ -6197,10 +6197,10 @@
    "format": "mcq",
    "prompt": "Quel changement du cas d'ouverture relève du facteur technologique ?",
    "options": [
-    "L'apparition de nouvelles applications de livraison avec commission",
+    "La demande d'options saines",
     "La hausse du prix de la farine",
-    "Les nouvelles réglementations",
-    "La demande d'options saines"
+    "L'apparition de nouvelles applications de livraison avec commission",
+    "Les nouvelles réglementations"
    ],
    "answer": "L'apparition de nouvelles applications de livraison avec commission",
    "generated": true,
@@ -6214,10 +6214,10 @@
    "format": "mcq",
    "prompt": "Quelle est la première étape de la méthode proposée dans le cas d'ouverture ?",
    "options": [
-    "Observer et classer les changements avant de décider",
+    "Changer de produit",
     "Augmenter immédiatement les prix",
-    "Embaucher du personnel",
-    "Changer de produit"
+    "Observer et classer les changements avant de décider",
+    "Embaucher du personnel"
    ],
    "answer": "Observer et classer les changements avant de décider",
    "generated": true,
@@ -6231,10 +6231,10 @@
    "format": "mcq",
    "prompt": "Que signifie « opportunité » dans le tableau d'application pratique ?",
    "options": [
-    "Une condition externe utilisable à l'avantage de l'organisation",
-    "Une faiblesse interne",
+    "Un objectif de croissance",
     "Une loi obligatoire",
-    "Un objectif de croissance"
+    "Une condition externe utilisable à l'avantage de l'organisation",
+    "Une faiblesse interne"
    ],
    "answer": "Une condition externe utilisable à l'avantage de l'organisation",
    "generated": true,
@@ -6248,10 +6248,10 @@
    "format": "mcq",
    "prompt": "Le lancement d'une nouvelle application de paiement mobile représente pour une petite organisation :",
    "options": [
-    "une opportunité technologique",
     "une menace politique",
+    "un facteur environnemental",
     "un facteur interne",
-    "un facteur environnemental"
+    "une opportunité technologique"
    ],
    "answer": "une opportunité technologique",
    "generated": true,
@@ -6265,10 +6265,10 @@
    "format": "mcq",
    "prompt": "Une baisse de la livre égyptienne face au dollar est un facteur :",
    "options": [
-    "économique",
-    "politique",
+    "légal",
     "social",
-    "légal"
+    "économique",
+    "politique"
    ],
    "answer": "économique",
    "generated": true,
@@ -6283,9 +6283,9 @@
    "prompt": "Un changement du système de gouvernement est un facteur :",
    "options": [
     "politique",
-    "économique",
+    "environnemental",
     "technologique",
-    "environnemental"
+    "économique"
    ],
    "answer": "politique",
    "generated": true,
@@ -6300,9 +6300,9 @@
    "prompt": "La propagation de tremblements de terre et de volcans est un facteur :",
    "options": [
     "environnemental",
-    "légal",
     "social",
-    "interne"
+    "interne",
+    "légal"
    ],
    "answer": "environnemental",
    "generated": true,
@@ -6426,9 +6426,9 @@
    "format": "mcq",
    "prompt": "Quelle question essentielle l'unité 4 pose-t-elle sur les facteurs internes ?",
    "options": [
-    "Quels sont les facteurs internes qui façonnent les décisions d'une organisation ?",
     "Quel prix fixer ?",
     "Quelle structure choisir ?",
+    "Quels sont les facteurs internes qui façonnent les décisions d'une organisation ?",
     "Comment exporter ?"
    ],
    "answer": "Quels sont les facteurs internes qui façonnent les décisions d'une organisation ?",
@@ -6443,10 +6443,10 @@
    "format": "mcq",
    "prompt": "Selon la section 1, la relation de travail entre Mariam et Lina est un facteur :",
    "options": [
-    "interne, qui s'adapte encore à la prise de décision partagée",
     "externe, lié à la loi",
-    "externe, lié au marché",
-    "environnemental"
+    "interne, qui s'adapte encore à la prise de décision partagée",
+    "environnemental",
+    "externe, lié au marché"
    ],
    "answer": "interne, qui s'adapte encore à la prise de décision partagée",
    "generated": true,
@@ -6460,10 +6460,10 @@
    "format": "mcq",
    "prompt": "Dans l'application pratique, une nouvelle loi sur le salaire minimum est classée :",
    "options": [
-    "politique",
-    "sociale",
     "technologique",
-    "interne"
+    "interne",
+    "politique",
+    "sociale"
    ],
    "answer": "politique",
    "generated": true,
@@ -6477,9 +6477,9 @@
    "format": "mcq",
    "prompt": "Dans l'application pratique, une tendance populaire de l'alimentation saine sur les réseaux sociaux est classée :",
    "options": [
-    "sociale",
-    "politique",
     "légale",
+    "politique",
+    "sociale",
     "environnementale"
    ],
    "answer": "sociale",
@@ -6517,8 +6517,8 @@
    "prompt": "Selon l'idée majeure de l'unité 5, les fonctions de gestion efficaces et le style de leadership influencent :",
    "options": [
     "la qualité de la performance de l'équipe et le sentiment des individus vis-à-vis de leur travail",
-    "uniquement le chiffre d'affaires",
     "seulement les coûts de production",
+    "uniquement le chiffre d'affaires",
     "la structure juridique de l'entreprise"
    ],
    "answer": "la qualité de la performance de l'équipe et le sentiment des individus vis-à-vis de leur travail",
@@ -6534,9 +6534,9 @@
    "prompt": "Quelles sont les quatre fonctions de la gestion ?",
    "options": [
     "La planification, l'organisation, le leadership et le contrôle",
+    "L'achat, la vente, la livraison et le paiement",
     "Le prix, le produit, la place et la promotion",
-    "La survie, le profit, la croissance et la part de marché",
-    "L'achat, la vente, la livraison et le paiement"
+    "La survie, le profit, la croissance et la part de marché"
    ],
    "answer": "La planification, l'organisation, le leadership et le contrôle",
    "generated": true,
@@ -6550,10 +6550,10 @@
    "format": "mcq",
    "prompt": "Qui Mariam et Lina embauchent-elles comme première employée à temps plein ?",
    "options": [
-    "Dina",
-    "Youssef",
+    "Hanaa",
     "Rania",
-    "Hanaa"
+    "Youssef",
+    "Dina"
    ],
    "answer": "Dina",
    "generated": true,
@@ -6567,10 +6567,10 @@
    "format": "mcq",
    "prompt": "Que se demande Mariam le premier jour de Dina ?",
    "options": [
-    "Si elle doit diriger chaque étape avec précision ou faire confiance à Dina pour trouver sa propre méthode",
-    "Quel prix facturer",
+    "Comment licencier",
     "Où ouvrir une succursale",
-    "Comment licencier"
+    "Si elle doit diriger chaque étape avec précision ou faire confiance à Dina pour trouver sa propre méthode",
+    "Quel prix facturer"
    ],
    "answer": "Si elle doit diriger chaque étape avec précision ou faire confiance à Dina pour trouver sa propre méthode",
    "generated": true,
@@ -6585,9 +6585,9 @@
    "prompt": "Que signifie la planification ?",
    "options": [
     "Fixer des objectifs et déterminer comment les atteindre",
-    "Disposer les ressources et les tâches",
+    "Vérifier la qualité",
     "Guider et motiver les individus",
-    "Vérifier la qualité"
+    "Disposer les ressources et les tâches"
    ],
    "answer": "Fixer des objectifs et déterminer comment les atteindre",
    "generated": true,
@@ -6601,10 +6601,10 @@
    "format": "mcq",
    "prompt": "Que signifie l'organisation ?",
    "options": [
-    "Disposer les ressources, les tâches et les personnes de manière efficace",
+    "Contrôler les résultats",
     "Fixer des objectifs",
-    "Motiver les employés",
-    "Contrôler les résultats"
+    "Disposer les ressources, les tâches et les personnes de manière efficace",
+    "Motiver les employés"
    ],
    "answer": "Disposer les ressources, les tâches et les personnes de manière efficace",
    "generated": true,
@@ -6618,10 +6618,10 @@
    "format": "mcq",
    "prompt": "Que signifie le leadership (la direction) ?",
    "options": [
-    "Guider et motiver les individus et communiquer efficacement avec eux",
-    "Établir des normes de qualité",
     "Planifier l'emploi du temps",
-    "Répartir les bénéfices"
+    "Répartir les bénéfices",
+    "Guider et motiver les individus et communiquer efficacement avec eux",
+    "Établir des normes de qualité"
    ],
    "answer": "Guider et motiver les individus et communiquer efficacement avec eux",
    "generated": true,
@@ -6635,10 +6635,10 @@
    "format": "mcq",
    "prompt": "Quelle fonction correspond à vérifier les commandes avant la livraison ?",
    "options": [
-    "Le contrôle",
-    "La planification",
+    "Le leadership",
     "L'organisation",
-    "Le leadership"
+    "Le contrôle",
+    "La planification"
    ],
    "answer": "Le contrôle",
    "generated": true,
@@ -6652,10 +6652,10 @@
    "format": "mcq",
    "prompt": "Quel exemple de planification est donné pour la cuisine de Mariam ?",
    "options": [
-    "Planifier son emploi du temps en fonction du volume des commandes",
+    "Disposer les tâches dans la cuisine",
     "Vérifier la qualité des commandes",
-    "Expliquer ses normes à Dina",
-    "Disposer les tâches dans la cuisine"
+    "Planifier son emploi du temps en fonction du volume des commandes",
+    "Expliquer ses normes à Dina"
    ],
    "answer": "Planifier son emploi du temps en fonction du volume des commandes",
    "generated": true,
@@ -6670,8 +6670,8 @@
    "prompt": "Selon la synthèse essentielle, les quatre fonctions de gestion :",
    "options": [
     "travaillent ensemble de manière interdépendante et séquentielle",
-    "sont indépendantes les unes des autres",
     "sont toutes facultatives",
+    "sont indépendantes les unes des autres",
     "ne concernent que les grandes entreprises"
    ],
    "answer": "travaillent ensemble de manière interdépendante et séquentielle",
@@ -6686,8 +6686,8 @@
    "format": "mcq",
    "prompt": "Quel est le style de leadership où le leader prend ses décisions unilatéralement avec une participation limitée ?",
    "options": [
-    "Autocratique",
     "Démocratique",
+    "Autocratique",
     "Délégatif",
     "Situationnel"
    ],
@@ -6704,8 +6704,8 @@
    "prompt": "Quand le style autocratique peut-il être utilisé ?",
    "options": [
     "Quand le temps presse, que le coût des erreurs est élevé ou que les employés sont peu expérimentés",
-    "Quand l'équipe est très expérimentée",
     "Quand il n'y a aucune urgence",
+    "Quand l'équipe est très expérimentée",
     "Quand les employés décident seuls"
    ],
    "answer": "Quand le temps presse, que le coût des erreurs est élevé ou que les employés sont peu expérimentés",
@@ -6720,10 +6720,10 @@
    "format": "mcq",
    "prompt": "Quel style Mariam utilise-t-elle les jours de forte affluence ?",
    "options": [
-    "Un style autocratique avec des instructions précises pour chaque tâche",
-    "Un style délégatif",
     "Un style démocratique",
-    "Aucun style"
+    "Aucun style",
+    "Un style autocratique avec des instructions précises pour chaque tâche",
+    "Un style délégatif"
    ],
    "answer": "Un style autocratique avec des instructions précises pour chaque tâche",
    "generated": true,
@@ -6738,8 +6738,8 @@
    "prompt": "Selon la vision fondamentale, il n'existe pas :",
    "options": [
     "un style unique de leadership toujours le meilleur dans toutes les situations",
-    "de style démocratique",
     "de fonction de contrôle",
+    "de style démocratique",
     "de leadership situationnel"
    ],
    "answer": "un style unique de leadership toujours le meilleur dans toutes les situations",
@@ -6754,10 +6754,10 @@
    "format": "mcq",
    "prompt": "À quoi les dirigeants efficaces adaptent-ils leur style ?",
    "options": [
-    "À la tâche, aux individus et à la pression du moment",
-    "À leur humeur seulement",
     "Au prix du marché",
-    "À la taille du local"
+    "À leur humeur seulement",
+    "À la taille du local",
+    "À la tâche, aux individus et à la pression du moment"
    ],
    "answer": "À la tâche, aux individus et à la pression du moment",
    "generated": true,
@@ -6771,10 +6771,10 @@
    "format": "mcq",
    "prompt": "Qu'est-ce qu'une décision, selon la section 3 ?",
    "options": [
-    "Le choix d'une alternative parmi les alternatives disponibles",
+    "Un style de leadership",
     "Une discussion collective",
     "Un objectif de croissance",
-    "Un style de leadership"
+    "Le choix d'une alternative parmi les alternatives disponibles"
    ],
    "answer": "Le choix d'une alternative parmi les alternatives disponibles",
    "generated": true,
@@ -6788,10 +6788,10 @@
    "format": "mcq",
    "prompt": "Qu'est-ce qu'une décision routinière ?",
    "options": [
-    "Un choix récurrent, à faible risque, qui peut suivre des normes établies",
     "Un choix nouveau et risqué",
+    "Un choix imposé par la loi",
     "Un choix collectif",
-    "Un choix imposé par la loi"
+    "Un choix récurrent, à faible risque, qui peut suivre des normes établies"
    ],
    "answer": "Un choix récurrent, à faible risque, qui peut suivre des normes établies",
    "generated": true,
@@ -6805,10 +6805,10 @@
    "format": "mcq",
    "prompt": "Qu'est-ce qu'une décision non routinière ?",
    "options": [
-    "Un nouveau choix, à risque plus élevé",
-    "Un choix récurrent",
     "Un choix sans conséquence",
-    "Un choix automatique"
+    "Un choix automatique",
+    "Un choix récurrent",
+    "Un nouveau choix, à risque plus élevé"
    ],
    "answer": "Un nouveau choix, à risque plus élevé",
    "generated": true,
@@ -6822,10 +6822,10 @@
    "format": "mcq",
    "prompt": "Quel problème Mariam affronte-t-elle dans la section 3 ?",
    "options": [
-    "La livraison des ingrédients est en retard et une grosse commande est due dans deux heures",
     "Un client a annulé une commande",
-    "Dina est absente",
-    "Le four est cassé"
+    "Le four est cassé",
+    "La livraison des ingrédients est en retard et une grosse commande est due dans deux heures",
+    "Dina est absente"
    ],
    "answer": "La livraison des ingrédients est en retard et une grosse commande est due dans deux heures",
    "generated": true,
@@ -7004,9 +7004,9 @@
    "format": "mcq",
    "prompt": "Étude de cas 4 : que se passe-t-il dans l'usine d'Adel ?",
    "options": [
-    "Une machine tombe en panne au milieu de la journée",
     "Un client annule une commande",
     "Un employé démissionne",
+    "Une machine tombe en panne au milieu de la journée",
     "Le four est remplacé"
    ],
    "answer": "Une machine tombe en panne au milieu de la journée",
@@ -7021,10 +7021,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 4 : combien de temps Adel a-t-il pour décider ?",
    "options": [
-    "Quelques minutes",
     "Une semaine",
-    "Un mois",
-    "Deux heures"
+    "Deux heures",
+    "Quelques minutes",
+    "Un mois"
    ],
    "answer": "Quelques minutes",
    "generated": true,
@@ -7038,10 +7038,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 4 : quelle est l'alternative évoquée ?",
    "options": [
-    "Arrêter la production ou la poursuivre avec une solution alternative",
-    "Embaucher un technicien",
+    "Changer de produit",
     "Vendre l'usine",
-    "Changer de produit"
+    "Embaucher un technicien",
+    "Arrêter la production ou la poursuivre avec une solution alternative"
    ],
    "answer": "Arrêter la production ou la poursuivre avec une solution alternative",
    "generated": true,
@@ -7055,10 +7055,10 @@
    "format": "mcq",
    "prompt": "Quelle est la question JRE de l'unité 5 ?",
    "options": [
-    "Qu'est-ce qui est le plus important pour le succès d'une petite organisation : des systèmes de gestion solides ou un leadership fort des personnes ?",
-    "Faut-il augmenter les prix ?",
     "Quelle structure juridique choisir ?",
-    "Comment réduire les coûts ?"
+    "Comment réduire les coûts ?",
+    "Faut-il augmenter les prix ?",
+    "Qu'est-ce qui est le plus important pour le succès d'une petite organisation : des systèmes de gestion solides ou un leadership fort des personnes ?"
    ],
    "answer": "Qu'est-ce qui est le plus important pour le succès d'une petite organisation : des systèmes de gestion solides ou un leadership fort des personnes ?",
    "generated": true,
@@ -7072,10 +7072,10 @@
    "format": "mcq",
    "prompt": "Selon la section JRE, la gestion concerne :",
    "options": [
+    "les prix du marché",
     "la planification, l'organisation et le contrôle des ressources et des processus",
     "la motivation et la direction des personnes",
-    "la structure juridique",
-    "les prix du marché"
+    "la structure juridique"
    ],
    "answer": "la planification, l'organisation et le contrôle des ressources et des processus",
    "generated": true,
@@ -7107,9 +7107,9 @@
    "prompt": "Quel risque la section JRE identifie-t-elle dans l'extrême « excellents systèmes mais équipe démotivée » ?",
    "options": [
     "L'organisation fonctionne mais les personnes n'y adhèrent pas",
-    "L'organisation n'a aucune structure",
     "L'organisation ne paie pas ses impôts",
-    "L'organisation perd sa structure juridique"
+    "L'organisation perd sa structure juridique",
+    "L'organisation n'a aucune structure"
    ],
    "answer": "L'organisation fonctionne mais les personnes n'y adhèrent pas",
    "generated": true,
@@ -7123,10 +7123,10 @@
    "format": "mcq",
    "prompt": "Quels exemples les exigences d'une réponse forte demandent-elles d'utiliser ?",
    "options": [
-    "La cuisine de Mariam, Hanaa et Chérif",
     "Amina, Yara et Leïla",
     "Salma et Hassan",
-    "Giulia et Dimitri"
+    "Giulia et Dimitri",
+    "La cuisine de Mariam, Hanaa et Chérif"
    ],
    "answer": "La cuisine de Mariam, Hanaa et Chérif",
    "generated": true,
@@ -7140,10 +7140,10 @@
    "format": "mcq",
    "prompt": "Selon la réponse modèle, que permettent des systèmes de gestion solides ?",
    "options": [
-    "De fonctionner de manière cohérente : des horaires clairs et des normes de qualité réduisent les erreurs coûteuses",
-    "De motiver l'équipe",
+    "D'augmenter les prix",
     "D'attirer des investisseurs",
-    "D'augmenter les prix"
+    "De motiver l'équipe",
+    "De fonctionner de manière cohérente : des horaires clairs et des normes de qualité réduisent les erreurs coûteuses"
    ],
    "answer": "De fonctionner de manière cohérente : des horaires clairs et des normes de qualité réduisent les erreurs coûteuses",
    "generated": true,
@@ -7158,9 +7158,9 @@
    "prompt": "Quel est le total des points de la grille de l'unité 5 ?",
    "options": [
     "20",
+    "100",
     "10",
-    "50",
-    "100"
+    "50"
    ],
    "answer": "20",
    "generated": true,
@@ -7286,8 +7286,8 @@
    "options": [
     "Un style de direction dans lequel le manager prend des décisions seul avec peu de participation des employés.",
     "Un style de direction dans lequel le manager donne un minimum de directives et permet au personnel de s'autogérer.",
-    "Un individu ou une entité qui possède des actions (une partie de la propriété) dans une organisation.",
-    "Une théorie de la motivation distinguant les facteurs d'hygiène (qui préviennent l'insatisfaction) des facteurs de motivation (qui créent la véritable motivation)."
+    "Une théorie de la motivation distinguant les facteurs d'hygiène (qui préviennent l'insatisfaction) des facteurs de motivation (qui créent la véritable motivation).",
+    "Un individu ou une entité qui possède des actions (une partie de la propriété) dans une organisation."
    ],
    "answer": "Un style de direction dans lequel le manager prend des décisions seul avec peu de participation des employés.",
    "generated": true,
@@ -7302,8 +7302,8 @@
    "prompt": "Dans le glossaire, comment se définit « Production par lots » ?",
    "options": [
     "Une méthode de production dans laquelle des articles identiques sont fabriqués ensemble en groupes.",
-    "Une méthode de production continue, souvent automatisée, utilisée pour une production standardisée à grande échelle.",
     "Un style de direction dans lequel le manager donne un minimum de directives et permet au personnel de s'autogérer.",
+    "Une méthode de production continue, souvent automatisée, utilisée pour une production standardisée à grande échelle.",
     "Un style de direction dans lequel le manager adapte son approche à la situation spécifique et aux personnes impliquées."
    ],
    "answer": "Une méthode de production dans laquelle des articles identiques sont fabriqués ensemble en groupes.",
@@ -7319,9 +7319,9 @@
    "prompt": "Dans le glossaire, comment se définit « Seuil de rentabilité » ?",
    "options": [
     "Le niveau de ventes auquel les revenus totaux égalent les coûts totaux, de sorte que l'entreprise ne réalise ni bénéfice ni perte.",
-    "Une situation ou condition externe susceptible de causer un préjudice à l'organisation si elle n'est pas gérée.",
+    "Une méthode de production dans laquelle des articles identiques sont fabriqués ensemble en groupes.",
     "Un des éléments du mix marketing concernant la manière dont une organisation communique avec ses clients et les persuade des produits.",
-    "Une méthode de production dans laquelle des articles identiques sont fabriqués ensemble en groupes."
+    "Une situation ou condition externe susceptible de causer un préjudice à l'organisation si elle n'est pas gérée."
    ],
    "answer": "Le niveau de ventes auquel les revenus totaux égalent les coûts totaux, de sorte que l'entreprise ne réalise ni bénéfice ni perte.",
    "generated": true,
@@ -7335,10 +7335,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Budget » ?",
    "options": [
-    "Un plan financier estimant les revenus et les dépenses futures.",
-    "Le processus continu consistant à définir des attentes, à suivre les progrès et à fournir un retour.",
     "Dans la théorie de Herzberg, un facteur sur le lieu de travail (tel que la reconnaissance ou la responsabilité) qui crée une véritable motivation.",
-    "Un outil d'évaluation des points forts, des points faibles, des opportunités et des menaces d'une organisation."
+    "Le processus continu consistant à définir des attentes, à suivre les progrès et à fournir un retour.",
+    "Un outil d'évaluation des points forts, des points faibles, des opportunités et des menaces d'une organisation.",
+    "Un plan financier estimant les revenus et les dépenses futures."
    ],
    "answer": "Un plan financier estimant les revenus et les dépenses futures.",
    "generated": true,
@@ -7352,8 +7352,8 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Objectif du travail » ?",
    "options": [
-    "Un but spécifique qui guide les décisions d'une organisation, tel que la survie, le profit ou la croissance.",
     "L'approche utilisée par une organisation pour fabriquer ses produits : production individuelle, par lots ou en continu.",
+    "Un but spécifique qui guide les décisions d'une organisation, tel que la survie, le profit ou la croissance.",
     "Un outil d'évaluation des points forts, des points faibles, des opportunités et des menaces d'une organisation.",
     "Un style de direction dans lequel le manager adapte son approche à la situation spécifique et aux personnes impliquées."
    ],
@@ -7370,8 +7370,8 @@
    "prompt": "Dans le glossaire, comment se définit « Flux de trésorerie » ?",
    "options": [
     "Le mouvement de l'argent entrant et sortant d'une entreprise sur une période donnée.",
-    "Un plan financier estimant les revenus et les dépenses futures.",
     "Un style de direction dans lequel le manager donne un minimum de directives et permet au personnel de s'autogérer.",
+    "Un plan financier estimant les revenus et les dépenses futures.",
     "Les quatre tâches principales de la gestion d'une entreprise : la planification, l'organisation, la direction et le contrôle."
    ],
    "answer": "Le mouvement de l'argent entrant et sortant d'une entreprise sur une période donnée.",
@@ -7386,10 +7386,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Société » ?",
    "options": [
-    "Une entreprise juridiquement dotée de la personnalité morale, distincte de ses propriétaires (actionnaires) et caractérisée par une responsabilité limitée.",
-    "Un des éléments du mix marketing concernant l'endroit et la manière dont les clients accèdent à un produit.",
     "Un des éléments du mix marketing concernant le montant payé par les clients pour un produit.",
-    "Nouvelles données collectées directement par une organisation, comme la réalisation d'un sondage."
+    "Nouvelles données collectées directement par une organisation, comme la réalisation d'un sondage.",
+    "Une entreprise juridiquement dotée de la personnalité morale, distincte de ses propriétaires (actionnaires) et caractérisée par une responsabilité limitée.",
+    "Un des éléments du mix marketing concernant l'endroit et la manière dont les clients accèdent à un produit."
    ],
    "answer": "Une entreprise juridiquement dotée de la personnalité morale, distincte de ses propriétaires (actionnaires) et caractérisée par une responsabilité limitée.",
    "generated": true,
@@ -7403,9 +7403,9 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Responsabilité sociale des entreprises » ?",
    "options": [
-    "Un engagement volontaire d'une organisation à agir de manière à bénéficier à la société et à l'environnement au-delà des exigences légales.",
     "Un plan financier estimant les revenus et les dépenses futures.",
     "Une entreprise détenue et gérée par deux personnes ou plus qui partagent la propriété, les responsabilités et les bénéfices.",
+    "Un engagement volontaire d'une organisation à agir de manière à bénéficier à la société et à l'environnement au-delà des exigences légales.",
     "Une situation ou condition externe susceptible de causer un préjudice à l'organisation si elle n'est pas gérée."
    ],
    "answer": "Un engagement volontaire d'une organisation à agir de manière à bénéficier à la société et à l'environnement au-delà des exigences légales.",
@@ -7421,9 +7421,9 @@
    "prompt": "Dans le glossaire, comment se définit « Coûts fixes » ?",
    "options": [
     "Les coûts qui restent les mêmes, sans changement, quel que soit le volume de production ou de vente d'une entreprise.",
+    "Une entreprise juridiquement dotée de la personnalité morale, distincte de ses propriétaires (actionnaires) et caractérisée par une responsabilité limitée.",
     "Un outil d'évaluation des points forts, des points faibles, des opportunités et des menaces d'une organisation.",
-    "Une décision répétitive, à faible risque, qui peut suivre un processus standard fixe.",
-    "Une entreprise juridiquement dotée de la personnalité morale, distincte de ses propriétaires (actionnaires) et caractérisée par une responsabilité limitée."
+    "Une décision répétitive, à faible risque, qui peut suivre un processus standard fixe."
    ],
    "answer": "Les coûts qui restent les mêmes, sans changement, quel que soit le volume de production ou de vente d'une entreprise.",
    "generated": true,
@@ -7437,10 +7437,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Production continue » ?",
    "options": [
-    "Une méthode de production continue, souvent automatisée, utilisée pour une production standardisée à grande échelle.",
-    "Les lois, les règlements et les politiques gouvernementales qui affectent le fonctionnement et la gestion d'une organisation.",
+    "Situation juridique dans laquelle le propriétaire de l'entreprise est personnellement responsable de l'ensemble des dettes de l'entreprise, y compris sur ses biens personnels.",
     "La capacité de peser les capacités internes d'une organisation face aux conditions externes pour guider sa trajectoire future.",
-    "Situation juridique dans laquelle le propriétaire de l'entreprise est personnellement responsable de l'ensemble des dettes de l'entreprise, y compris sur ses biens personnels."
+    "Les lois, les règlements et les politiques gouvernementales qui affectent le fonctionnement et la gestion d'une organisation.",
+    "Une méthode de production continue, souvent automatisée, utilisée pour une production standardisée à grande échelle."
    ],
    "answer": "Une méthode de production continue, souvent automatisée, utilisée pour une production standardisée à grande échelle.",
    "generated": true,
@@ -7454,10 +7454,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Biens » ?",
    "options": [
-    "Produits physiques et tangibles que les clients peuvent toucher, posséder, transporter et stocker.",
+    "La séquence des entreprises et processus impliqués dans la production et la livraison d'un produit au client final.",
     "Un plan financier estimant les revenus et les dépenses futures.",
     "Un style de direction dans lequel le manager adapte son approche à la situation spécifique et aux personnes impliquées.",
-    "La séquence des entreprises et processus impliqués dans la production et la livraison d'un produit au client final."
+    "Produits physiques et tangibles que les clients peuvent toucher, posséder, transporter et stocker."
    ],
    "answer": "Produits physiques et tangibles que les clients peuvent toucher, posséder, transporter et stocker.",
    "generated": true,
@@ -7471,10 +7471,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Théorie des deux facteurs de Herzberg » ?",
    "options": [
-    "Une théorie de la motivation distinguant les facteurs d'hygiène (qui préviennent l'insatisfaction) des facteurs de motivation (qui créent la véritable motivation).",
-    "Un style de direction dans lequel le manager donne un minimum de directives et permet au personnel de s'autogérer.",
+    "La séquence des entreprises et processus impliqués dans la production et la livraison d'un produit au client final.",
     "Produits physiques et tangibles que les clients peuvent toucher, posséder, transporter et stocker.",
-    "La séquence des entreprises et processus impliqués dans la production et la livraison d'un produit au client final."
+    "Une théorie de la motivation distinguant les facteurs d'hygiène (qui préviennent l'insatisfaction) des facteurs de motivation (qui créent la véritable motivation).",
+    "Un style de direction dans lequel le manager donne un minimum de directives et permet au personnel de s'autogérer."
    ],
    "answer": "Une théorie de la motivation distinguant les facteurs d'hygiène (qui préviennent l'insatisfaction) des facteurs de motivation (qui créent la véritable motivation).",
    "generated": true,
@@ -7490,8 +7490,8 @@
    "options": [
     "Dans la théorie de Herzberg, un facteur sur le lieu de travail (tel que le salaire ou la sécurité) qui prévient l'insatisfaction mais ne motive pas en soi.",
     "Tout individu ou groupe affecté par, ou ayant un intérêt dans, les décisions et actions d'une organisation.",
-    "Une personne ou un groupe directement impliqué dans les opérations quotidiennes d'une organisation.",
-    "Les lois, les règlements et les politiques gouvernementales qui affectent le fonctionnement et la gestion d'une organisation."
+    "Les lois, les règlements et les politiques gouvernementales qui affectent le fonctionnement et la gestion d'une organisation.",
+    "Une personne ou un groupe directement impliqué dans les opérations quotidiennes d'une organisation."
    ],
    "answer": "Dans la théorie de Herzberg, un facteur sur le lieu de travail (tel que le salaire ou la sécurité) qui prévient l'insatisfaction mais ne motive pas en soi.",
    "generated": true,
@@ -7506,9 +7506,9 @@
    "prompt": "Dans le glossaire, comment se définit « Leadership délégatif » ?",
    "options": [
     "Un style de direction dans lequel le manager donne un minimum de directives et permet au personnel de s'autogérer.",
+    "Biens ou services qui ne sont pas essentiels à la survie mais qui améliorent la qualité de vie.",
     "Le niveau de ventes auquel les revenus totaux égalent les coûts totaux, de sorte que l'entreprise ne réalise ni bénéfice ni perte.",
-    "Situation juridique dans laquelle le propriétaire de l'entreprise est personnellement responsable de l'ensemble des dettes de l'entreprise, y compris sur ses biens personnels.",
-    "Biens ou services qui ne sont pas essentiels à la survie mais qui améliorent la qualité de vie."
+    "Situation juridique dans laquelle le propriétaire de l'entreprise est personnellement responsable de l'ensemble des dettes de l'entreprise, y compris sur ses biens personnels."
    ],
    "answer": "Un style de direction dans lequel le manager donne un minimum de directives et permet au personnel de s'autogérer.",
    "generated": true,
@@ -7522,10 +7522,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Responsabilité limitée » ?",
    "options": [
-    "Protection juridique signifiant que les pertes d'un propriétaire se limitent seulement au montant qu'il a investi dans l'entreprise.",
-    "Une décision répétitive, à faible risque, qui peut suivre un processus standard fixe.",
     "Tout individu ou groupe affecté par, ou ayant un intérêt dans, les décisions et actions d'une organisation.",
-    "Dans la théorie de Herzberg, un facteur sur le lieu de travail (tel que le salaire ou la sécurité) qui prévient l'insatisfaction mais ne motive pas en soi."
+    "Dans la théorie de Herzberg, un facteur sur le lieu de travail (tel que le salaire ou la sécurité) qui prévient l'insatisfaction mais ne motive pas en soi.",
+    "Protection juridique signifiant que les pertes d'un propriétaire se limitent seulement au montant qu'il a investi dans l'entreprise.",
+    "Une décision répétitive, à faible risque, qui peut suivre un processus standard fixe."
    ],
    "answer": "Protection juridique signifiant que les pertes d'un propriétaire se limitent seulement au montant qu'il a investi dans l'entreprise.",
    "generated": true,
@@ -7539,10 +7539,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Fonctions de gestion » ?",
    "options": [
-    "Les quatre tâches principales de la gestion d'une entreprise : la planification, l'organisation, la direction et le contrôle.",
+    "Nouvelles données collectées directement par une organisation, comme la réalisation d'un sondage.",
     "Une décision répétitive, à faible risque, qui peut suivre un processus standard fixe.",
     "Le processus consistant à choisir le meilleur candidat pour un emploi, souvent à travers des entretiens ou des tests.",
-    "Nouvelles données collectées directement par une organisation, comme la réalisation d'un sondage."
+    "Les quatre tâches principales de la gestion d'une entreprise : la planification, l'organisation, la direction et le contrôle."
    ],
    "answer": "Les quatre tâches principales de la gestion d'une entreprise : la planification, l'organisation, la direction et le contrôle.",
    "generated": true,
@@ -7556,10 +7556,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Étude de marché » ?",
    "options": [
-    "Le processus de collecte d'informations sur les clients et les marchés pour soutenir les décisions commerciales.",
+    "Biens ou services essentiels à la survie, tels que la nourriture, l'eau et un abri de base.",
     "Une entreprise détenue et gérée par deux personnes ou plus qui partagent la propriété, les responsabilités et les bénéfices.",
-    "Le processus consistant à choisir le ou les segments de clientèle sur lesquels une organisation concentrera ses efforts marketing.",
-    "Biens ou services essentiels à la survie, tels que la nourriture, l'eau et un abri de base."
+    "Le processus de collecte d'informations sur les clients et les marchés pour soutenir les décisions commerciales.",
+    "Le processus consistant à choisir le ou les segments de clientèle sur lesquels une organisation concentrera ses efforts marketing."
    ],
    "answer": "Le processus de collecte d'informations sur les clients et les marchés pour soutenir les décisions commerciales.",
    "generated": true,
@@ -7573,10 +7573,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Segmentation du marché » ?",
    "options": [
+    "Une recherche qui recueille des opinions, des sentiments et les raisons sous-jacentes derrière les comportements plutôt que des données numériques.",
     "La division d'un vaste marché en groupes plus petits de clients ayant des besoins similaires.",
     "Un des éléments du mix marketing concernant l'endroit et la manière dont les clients accèdent à un produit.",
-    "Une décision répétitive, à faible risque, qui peut suivre un processus standard fixe.",
-    "Une recherche qui recueille des opinions, des sentiments et les raisons sous-jacentes derrière les comportements plutôt que des données numériques."
+    "Une décision répétitive, à faible risque, qui peut suivre un processus standard fixe."
    ],
    "answer": "La division d'un vaste marché en groupes plus petits de clients ayant des besoins similaires.",
    "generated": true,
@@ -7590,10 +7590,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Facteur de motivation » ?",
    "options": [
-    "Dans la théorie de Herzberg, un facteur sur le lieu de travail (tel que la reconnaissance ou la responsabilité) qui crée une véritable motivation.",
+    "Des actions ou avantages intangibles dont les clients bénéficient plutôt que de les posséder physiquement.",
     "Une entreprise détenue et gérée par deux personnes ou plus qui partagent la propriété, les responsabilités et les bénéfices.",
-    "Biens ou services essentiels à la survie, tels que la nourriture, l'eau et un abri de base.",
-    "Des actions ou avantages intangibles dont les clients bénéficient plutôt que de les posséder physiquement."
+    "Dans la théorie de Herzberg, un facteur sur le lieu de travail (tel que la reconnaissance ou la responsabilité) qui crée une véritable motivation.",
+    "Biens ou services essentiels à la survie, tels que la nourriture, l'eau et un abri de base."
    ],
    "answer": "Dans la théorie de Herzberg, un facteur sur le lieu de travail (tel que la reconnaissance ou la responsabilité) qui crée une véritable motivation.",
    "generated": true,
@@ -7607,8 +7607,8 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Besoins » ?",
    "options": [
-    "Biens ou services essentiels à la survie, tels que la nourriture, l'eau et un abri de base.",
     "Le processus de vérification que les produits respectent des normes définies.",
+    "Biens ou services essentiels à la survie, tels que la nourriture, l'eau et un abri de base.",
     "Dans la théorie de Herzberg, un facteur sur le lieu de travail (tel que la reconnaissance ou la responsabilité) qui crée une véritable motivation.",
     "Le processus continu consistant à définir des attentes, à suivre les progrès et à fournir un retour."
    ],
@@ -7624,10 +7624,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Décision non routinière » ?",
    "options": [
-    "Une décision nouvelle, sous haute pression ou à haut risque, qui nécessite un jugement personnel plutôt que de suivre un processus standard.",
-    "Un outil d'évaluation des points forts, des points faibles, des opportunités et des menaces d'une organisation.",
     "Une personne ou un groupe affecté par une organisation sans être directement impliqué dans ses opérations.",
-    "Données déjà existantes recueillies par d'autres, telles que les rapports et les études disponibles."
+    "Données déjà existantes recueillies par d'autres, telles que les rapports et les études disponibles.",
+    "Un outil d'évaluation des points forts, des points faibles, des opportunités et des menaces d'une organisation.",
+    "Une décision nouvelle, sous haute pression ou à haut risque, qui nécessite un jugement personnel plutôt que de suivre un processus standard."
    ],
    "answer": "Une décision nouvelle, sous haute pression ou à haut risque, qui nécessite un jugement personnel plutôt que de suivre un processus standard.",
    "generated": true,
@@ -7641,9 +7641,9 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Opportunité » ?",
    "options": [
+    "Les quatre tâches principales de la gestion d'une entreprise : la planification, l'organisation, la direction et le contrôle.",
     "Une condition externe qu'une organisation peut utiliser à son avantage.",
     "Un engagement volontaire d'une organisation à agir de manière à bénéficier à la société et à l'environnement au-delà des exigences légales.",
-    "Les quatre tâches principales de la gestion d'une entreprise : la planification, l'organisation, la direction et le contrôle.",
     "Produits physiques et tangibles que les clients peuvent toucher, posséder, transporter et stocker."
    ],
    "answer": "Une condition externe qu'une organisation peut utiliser à son avantage.",
@@ -7658,10 +7658,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Société de personnes » ?",
    "options": [
+    "Un individu ou une entité qui possède des actions (une partie de la propriété) dans une organisation.",
     "Une entreprise détenue et gérée par deux personnes ou plus qui partagent la propriété, les responsabilités et les bénéfices.",
     "Une décision répétitive, à faible risque, qui peut suivre un processus standard fixe.",
-    "Tout individu ou groupe affecté par, ou ayant un intérêt dans, les décisions et actions d'une organisation.",
-    "Un individu ou une entité qui possède des actions (une partie de la propriété) dans une organisation."
+    "Tout individu ou groupe affecté par, ou ayant un intérêt dans, les décisions et actions d'une organisation."
    ],
    "answer": "Une entreprise détenue et gérée par deux personnes ou plus qui partagent la propriété, les responsabilités et les bénéfices.",
    "generated": true,
@@ -7675,10 +7675,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Gestion de la performance » ?",
    "options": [
-    "Le processus continu consistant à définir des attentes, à suivre les progrès et à fournir un retour.",
-    "La division d'un vaste marché en groupes plus petits de clients ayant des besoins similaires.",
+    "Un style de direction dans lequel le manager donne un minimum de directives et permet au personnel de s'autogérer.",
     "Un but spécifique qui guide les décisions d'une organisation, tel que la survie, le profit ou la croissance.",
-    "Un style de direction dans lequel le manager donne un minimum de directives et permet au personnel de s'autogérer."
+    "La division d'un vaste marché en groupes plus petits de clients ayant des besoins similaires.",
+    "Le processus continu consistant à définir des attentes, à suivre les progrès et à fournir un retour."
    ],
    "answer": "Le processus continu consistant à définir des attentes, à suivre les progrès et à fournir un retour.",
    "generated": true,
@@ -7694,8 +7694,8 @@
    "options": [
     "Un des éléments du mix marketing concernant l'endroit et la manière dont les clients accèdent à un produit.",
     "Situation juridique dans laquelle le propriétaire de l'entreprise est personnellement responsable de l'ensemble des dettes de l'entreprise, y compris sur ses biens personnels.",
-    "Le processus continu consistant à définir des attentes, à suivre les progrès et à fournir un retour.",
-    "Un des éléments du mix marketing concernant le montant payé par les clients pour un produit."
+    "Un des éléments du mix marketing concernant le montant payé par les clients pour un produit.",
+    "Le processus continu consistant à définir des attentes, à suivre les progrès et à fournir un retour."
    ],
    "answer": "Un des éléments du mix marketing concernant l'endroit et la manière dont les clients accèdent à un produit.",
    "generated": true,
@@ -7709,9 +7709,9 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Facteurs politiques » ?",
    "options": [
-    "Les lois, les règlements et les politiques gouvernementales qui affectent le fonctionnement et la gestion d'une organisation.",
-    "La séquence des entreprises et processus impliqués dans la production et la livraison d'un produit au client final.",
     "Une entreprise juridiquement dotée de la personnalité morale, distincte de ses propriétaires (actionnaires) et caractérisée par une responsabilité limitée.",
+    "La séquence des entreprises et processus impliqués dans la production et la livraison d'un produit au client final.",
+    "Les lois, les règlements et les politiques gouvernementales qui affectent le fonctionnement et la gestion d'une organisation.",
     "Une personne ou un groupe affecté par une organisation sans être directement impliqué dans ses opérations."
    ],
    "answer": "Les lois, les règlements et les politiques gouvernementales qui affectent le fonctionnement et la gestion d'une organisation.",
@@ -7727,9 +7727,9 @@
    "prompt": "Dans le glossaire, comment se définit « Prix » ?",
    "options": [
     "Un des éléments du mix marketing concernant le montant payé par les clients pour un produit.",
-    "Une décision nouvelle, sous haute pression ou à haut risque, qui nécessite un jugement personnel plutôt que de suivre un processus standard.",
+    "Un style de direction dans lequel le manager donne un minimum de directives et permet au personnel de s'autogérer.",
     "Une théorie de la motivation distinguant les facteurs d'hygiène (qui préviennent l'insatisfaction) des facteurs de motivation (qui créent la véritable motivation).",
-    "Un style de direction dans lequel le manager donne un minimum de directives et permet au personnel de s'autogérer."
+    "Une décision nouvelle, sous haute pression ou à haut risque, qui nécessite un jugement personnel plutôt que de suivre un processus standard."
    ],
    "answer": "Un des éléments du mix marketing concernant le montant payé par les clients pour un produit.",
    "generated": true,
@@ -7743,10 +7743,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Recherche primaire » ?",
    "options": [
-    "Nouvelles données collectées directement par une organisation, comme la réalisation d'un sondage.",
     "Un des éléments du mix marketing concernant le montant payé par les clients pour un produit.",
     "Un style de direction dans lequel le manager donne un minimum de directives et permet au personnel de s'autogérer.",
-    "Une méthode de production dans laquelle des articles identiques sont fabriqués ensemble en groupes."
+    "Une méthode de production dans laquelle des articles identiques sont fabriqués ensemble en groupes.",
+    "Nouvelles données collectées directement par une organisation, comme la réalisation d'un sondage."
    ],
    "answer": "Nouvelles données collectées directement par une organisation, comme la réalisation d'un sondage.",
    "generated": true,
@@ -7760,9 +7760,9 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Secteur primaire » ?",
    "options": [
+    "Le processus de collecte d'informations sur les clients et les marchés pour soutenir les décisions commerciales.",
     "Une partie de l'économie qui extrait les ressources naturelles directement de la Terre, comme l'agriculture ou la pêche.",
     "Le mouvement de l'argent entrant et sortant d'une entreprise sur une période donnée.",
-    "Le processus de collecte d'informations sur les clients et les marchés pour soutenir les décisions commerciales.",
     "Le processus consistant à choisir le meilleur candidat pour un emploi, souvent à travers des entretiens ou des tests."
    ],
    "answer": "Une partie de l'économie qui extrait les ressources naturelles directement de la Terre, comme l'agriculture ou la pêche.",
@@ -7777,10 +7777,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Partie prenante primaire » ?",
    "options": [
+    "La division d'un vaste marché en groupes plus petits de clients ayant des besoins similaires.",
     "Une personne ou un groupe directement impliqué dans les opérations quotidiennes d'une organisation.",
-    "Produits physiques et tangibles que les clients peuvent toucher, posséder, transporter et stocker.",
     "Une personne ou un groupe affecté par une organisation sans être directement impliqué dans ses opérations.",
-    "La division d'un vaste marché en groupes plus petits de clients ayant des besoins similaires."
+    "Produits physiques et tangibles que les clients peuvent toucher, posséder, transporter et stocker."
    ],
    "answer": "Une personne ou un groupe directement impliqué dans les opérations quotidiennes d'une organisation.",
    "generated": true,
@@ -7794,10 +7794,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Méthode de production » ?",
    "options": [
-    "L'approche utilisée par une organisation pour fabriquer ses produits : production individuelle, par lots ou en continu.",
     "Un style de direction dans lequel le manager prend des décisions seul avec peu de participation des employés.",
-    "Une entreprise détenue et gérée par une seule personne, qui assume une responsabilité illimitée.",
-    "Les quatre tâches principales de la gestion d'une entreprise : la planification, l'organisation, la direction et le contrôle."
+    "L'approche utilisée par une organisation pour fabriquer ses produits : production individuelle, par lots ou en continu.",
+    "Les quatre tâches principales de la gestion d'une entreprise : la planification, l'organisation, la direction et le contrôle.",
+    "Une entreprise détenue et gérée par une seule personne, qui assume une responsabilité illimitée."
    ],
    "answer": "L'approche utilisée par une organisation pour fabriquer ses produits : production individuelle, par lots ou en continu.",
    "generated": true,
@@ -7811,10 +7811,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Productivité » ?",
    "options": [
-    "Une mesure de la production par unité d'intrant, comme le nombre d'articles produits par travailleur et par heure.",
     "Le processus d'attraction de candidats appropriés pour postuler à un emploi.",
     "Une recherche qui recueille des opinions, des sentiments et les raisons sous-jacentes derrière les comportements plutôt que des données numériques.",
-    "Dans la théorie de Herzberg, un facteur sur le lieu de travail (tel que la reconnaissance ou la responsabilité) qui crée une véritable motivation."
+    "Dans la théorie de Herzberg, un facteur sur le lieu de travail (tel que la reconnaissance ou la responsabilité) qui crée une véritable motivation.",
+    "Une mesure de la production par unité d'intrant, comme le nombre d'articles produits par travailleur et par heure."
    ],
    "answer": "Une mesure de la production par unité d'intrant, comme le nombre d'articles produits par travailleur et par heure.",
    "generated": true,
@@ -7828,10 +7828,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Bénéfice » ?",
    "options": [
-    "Le montant restant après qu'une organisation a soustrait ses coûts totaux de ses revenus.",
-    "Un but spécifique qui guide les décisions d'une organisation, tel que la survie, le profit ou la croissance.",
     "Une méthode de production continue, souvent automatisée, utilisée pour une production standardisée à grande échelle.",
-    "Un des éléments du mix marketing concernant la manière dont une organisation communique avec ses clients et les persuade des produits."
+    "Le montant restant après qu'une organisation a soustrait ses coûts totaux de ses revenus.",
+    "Un des éléments du mix marketing concernant la manière dont une organisation communique avec ses clients et les persuade des produits.",
+    "Un but spécifique qui guide les décisions d'une organisation, tel que la survie, le profit ou la croissance."
    ],
    "answer": "Le montant restant après qu'une organisation a soustrait ses coûts totaux de ses revenus.",
    "generated": true,
@@ -7845,10 +7845,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Promotion » ?",
    "options": [
-    "Un des éléments du mix marketing concernant la manière dont une organisation communique avec ses clients et les persuade des produits.",
-    "Une méthode de production dans laquelle des articles identiques sont fabriqués ensemble en groupes.",
     "Le processus consistant à choisir le ou les segments de clientèle sur lesquels une organisation concentrera ses efforts marketing.",
-    "Le processus consistant à choisir le meilleur candidat pour un emploi, souvent à travers des entretiens ou des tests."
+    "Le processus consistant à choisir le meilleur candidat pour un emploi, souvent à travers des entretiens ou des tests.",
+    "Un des éléments du mix marketing concernant la manière dont une organisation communique avec ses clients et les persuade des produits.",
+    "Une méthode de production dans laquelle des articles identiques sont fabriqués ensemble en groupes."
    ],
    "answer": "Un des éléments du mix marketing concernant la manière dont une organisation communique avec ses clients et les persuade des produits.",
    "generated": true,
@@ -7864,8 +7864,8 @@
    "options": [
     "Une recherche qui recueille des opinions, des sentiments et les raisons sous-jacentes derrière les comportements plutôt que des données numériques.",
     "Tout individu ou groupe affecté par, ou ayant un intérêt dans, les décisions et actions d'une organisation.",
-    "Un outil d'évaluation des points forts, des points faibles, des opportunités et des menaces d'une organisation.",
-    "Produits physiques et tangibles que les clients peuvent toucher, posséder, transporter et stocker."
+    "Produits physiques et tangibles que les clients peuvent toucher, posséder, transporter et stocker.",
+    "Un outil d'évaluation des points forts, des points faibles, des opportunités et des menaces d'une organisation."
    ],
    "answer": "Une recherche qui recueille des opinions, des sentiments et les raisons sous-jacentes derrière les comportements plutôt que des données numériques.",
    "generated": true,
@@ -7879,9 +7879,9 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Contrôle de la qualité » ?",
    "options": [
-    "Le processus de vérification que les produits respectent des normes définies.",
     "La division d'un vaste marché en groupes plus petits de clients ayant des besoins similaires.",
     "Des actions ou avantages intangibles dont les clients bénéficient plutôt que de les posséder physiquement.",
+    "Le processus de vérification que les produits respectent des normes définies.",
     "Le montant restant après qu'une organisation a soustrait ses coûts totaux de ses revenus."
    ],
    "answer": "Le processus de vérification que les produits respectent des normes définies.",
@@ -7896,10 +7896,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Recrutement » ?",
    "options": [
-    "Le processus d'attraction de candidats appropriés pour postuler à un emploi.",
-    "Un but spécifique qui guide les décisions d'une organisation, tel que la survie, le profit ou la croissance.",
+    "Données déjà existantes recueillies par d'autres, telles que les rapports et les études disponibles.",
     "Une personne ou un groupe affecté par une organisation sans être directement impliqué dans ses opérations.",
-    "Données déjà existantes recueillies par d'autres, telles que les rapports et les études disponibles."
+    "Le processus d'attraction de candidats appropriés pour postuler à un emploi.",
+    "Un but spécifique qui guide les décisions d'une organisation, tel que la survie, le profit ou la croissance."
    ],
    "answer": "Le processus d'attraction de candidats appropriés pour postuler à un emploi.",
    "generated": true,
@@ -7913,10 +7913,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Revenus » ?",
    "options": [
-    "Le revenu total généré par les ventes d'une organisation (prix multiplié par la quantité vendue).",
     "Une partie de l'économie qui transforme les matières premières en produits finis ou semi-finis.",
-    "Un individu ou une entité qui possède des actions (une partie de la propriété) dans une organisation.",
-    "Le processus consistant à choisir le ou les segments de clientèle sur lesquels une organisation concentrera ses efforts marketing."
+    "Le revenu total généré par les ventes d'une organisation (prix multiplié par la quantité vendue).",
+    "Le processus consistant à choisir le ou les segments de clientèle sur lesquels une organisation concentrera ses efforts marketing.",
+    "Un individu ou une entité qui possède des actions (une partie de la propriété) dans une organisation."
    ],
    "answer": "Le revenu total généré par les ventes d'une organisation (prix multiplié par la quantité vendue).",
    "generated": true,
@@ -7930,9 +7930,9 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Risque commercial » ?",
    "options": [
-    "La probabilité qu'une décision ou un événement entraîne un résultat financier ou opérationnel négatif.",
-    "Une décision répétitive, à faible risque, qui peut suivre un processus standard fixe.",
     "Un style de direction dans lequel le manager donne un minimum de directives et permet au personnel de s'autogérer.",
+    "Une décision répétitive, à faible risque, qui peut suivre un processus standard fixe.",
+    "La probabilité qu'une décision ou un événement entraîne un résultat financier ou opérationnel négatif.",
     "Un but spécifique qui guide les décisions d'une organisation, tel que la survie, le profit ou la croissance."
    ],
    "answer": "La probabilité qu'une décision ou un événement entraîne un résultat financier ou opérationnel négatif.",
@@ -7947,10 +7947,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Décision routinière » ?",
    "options": [
-    "Une décision répétitive, à faible risque, qui peut suivre un processus standard fixe.",
+    "L'approche utilisée par une organisation pour fabriquer ses produits : production individuelle, par lots ou en continu.",
     "Un outil d'évaluation des points forts, des points faibles, des opportunités et des menaces d'une organisation.",
-    "Dans la théorie de Herzberg, un facteur sur le lieu de travail (tel que le salaire ou la sécurité) qui prévient l'insatisfaction mais ne motive pas en soi.",
-    "L'approche utilisée par une organisation pour fabriquer ses produits : production individuelle, par lots ou en continu."
+    "Une décision répétitive, à faible risque, qui peut suivre un processus standard fixe.",
+    "Dans la théorie de Herzberg, un facteur sur le lieu de travail (tel que le salaire ou la sécurité) qui prévient l'insatisfaction mais ne motive pas en soi."
    ],
    "answer": "Une décision répétitive, à faible risque, qui peut suivre un processus standard fixe.",
    "generated": true,
@@ -7964,10 +7964,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Recherche secondaire » ?",
    "options": [
-    "Données déjà existantes recueillies par d'autres, telles que les rapports et les études disponibles.",
+    "Tout individu ou groupe affecté par, ou ayant un intérêt dans, les décisions et actions d'une organisation.",
     "La séquence d'étapes, de la matière première à la vente finale, par laquelle un produit acquiert une valeur ajoutée.",
-    "Une entreprise juridiquement dotée de la personnalité morale, distincte de ses propriétaires (actionnaires) et caractérisée par une responsabilité limitée.",
-    "Tout individu ou groupe affecté par, ou ayant un intérêt dans, les décisions et actions d'une organisation."
+    "Données déjà existantes recueillies par d'autres, telles que les rapports et les études disponibles.",
+    "Une entreprise juridiquement dotée de la personnalité morale, distincte de ses propriétaires (actionnaires) et caractérisée par une responsabilité limitée."
    ],
    "answer": "Données déjà existantes recueillies par d'autres, telles que les rapports et les études disponibles.",
    "generated": true,
@@ -7982,9 +7982,9 @@
    "prompt": "Dans le glossaire, comment se définit « Secteur secondaire » ?",
    "options": [
     "Une partie de l'économie qui transforme les matières premières en produits finis ou semi-finis.",
+    "Une entreprise détenue et gérée par deux personnes ou plus qui partagent la propriété, les responsabilités et les bénéfices.",
     "Une personne ou un groupe affecté par une organisation sans être directement impliqué dans ses opérations.",
-    "Un des éléments du mix marketing concernant la manière dont une organisation communique avec ses clients et les persuade des produits.",
-    "Une entreprise détenue et gérée par deux personnes ou plus qui partagent la propriété, les responsabilités et les bénéfices."
+    "Un des éléments du mix marketing concernant la manière dont une organisation communique avec ses clients et les persuade des produits."
    ],
    "answer": "Une partie de l'économie qui transforme les matières premières en produits finis ou semi-finis.",
    "generated": true,
@@ -7998,9 +7998,9 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Partie prenante secondaire » ?",
    "options": [
-    "Une personne ou un groupe affecté par une organisation sans être directement impliqué dans ses opérations.",
     "Un individu ou une entité qui possède des actions (une partie de la propriété) dans une organisation.",
     "Une condition externe qu'une organisation peut utiliser à son avantage.",
+    "Une personne ou un groupe affecté par une organisation sans être directement impliqué dans ses opérations.",
     "Le processus de vérification que les produits respectent des normes définies."
    ],
    "answer": "Une personne ou un groupe affecté par une organisation sans être directement impliqué dans ses opérations.",
@@ -8016,9 +8016,9 @@
    "prompt": "Dans le glossaire, comment se définit « Sélection » ?",
    "options": [
     "Le processus consistant à choisir le meilleur candidat pour un emploi, souvent à travers des entretiens ou des tests.",
-    "Les lois, les règlements et les politiques gouvernementales qui affectent le fonctionnement et la gestion d'une organisation.",
+    "Des actions ou avantages intangibles dont les clients bénéficient plutôt que de les posséder physiquement.",
     "Une entreprise détenue et gérée par deux personnes ou plus qui partagent la propriété, les responsabilités et les bénéfices.",
-    "Des actions ou avantages intangibles dont les clients bénéficient plutôt que de les posséder physiquement."
+    "Les lois, les règlements et les politiques gouvernementales qui affectent le fonctionnement et la gestion d'une organisation."
    ],
    "answer": "Le processus consistant à choisir le meilleur candidat pour un emploi, souvent à travers des entretiens ou des tests.",
    "generated": true,
@@ -8034,8 +8034,8 @@
    "options": [
     "Des actions ou avantages intangibles dont les clients bénéficient plutôt que de les posséder physiquement.",
     "Une entreprise juridiquement dotée de la personnalité morale, distincte de ses propriétaires (actionnaires) et caractérisée par une responsabilité limitée.",
-    "Une recherche qui recueille des opinions, des sentiments et les raisons sous-jacentes derrière les comportements plutôt que des données numériques.",
-    "Données déjà existantes recueillies par d'autres, telles que les rapports et les études disponibles."
+    "Données déjà existantes recueillies par d'autres, telles que les rapports et les études disponibles.",
+    "Une recherche qui recueille des opinions, des sentiments et les raisons sous-jacentes derrière les comportements plutôt que des données numériques."
    ],
    "answer": "Des actions ou avantages intangibles dont les clients bénéficient plutôt que de les posséder physiquement.",
    "generated": true,
@@ -8049,10 +8049,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Actionnaire » ?",
    "options": [
-    "Un individu ou une entité qui possède des actions (une partie de la propriété) dans une organisation.",
-    "Les lois, les règlements et les politiques gouvernementales qui affectent le fonctionnement et la gestion d'une organisation.",
     "Une théorie de la motivation distinguant les facteurs d'hygiène (qui préviennent l'insatisfaction) des facteurs de motivation (qui créent la véritable motivation).",
-    "Un outil d'évaluation des points forts, des points faibles, des opportunités et des menaces d'une organisation."
+    "Les lois, les règlements et les politiques gouvernementales qui affectent le fonctionnement et la gestion d'une organisation.",
+    "Un outil d'évaluation des points forts, des points faibles, des opportunités et des menaces d'une organisation.",
+    "Un individu ou une entité qui possède des actions (une partie de la propriété) dans une organisation."
    ],
    "answer": "Un individu ou une entité qui possède des actions (une partie de la propriété) dans une organisation.",
    "generated": true,
@@ -8067,9 +8067,9 @@
    "prompt": "Dans le glossaire, comment se définit « Leadership situationnel » ?",
    "options": [
     "Un style de direction dans lequel le manager adapte son approche à la situation spécifique et aux personnes impliquées.",
+    "Tout individu ou groupe affecté par, ou ayant un intérêt dans, les décisions et actions d'une organisation.",
     "Une décision nouvelle, sous haute pression ou à haut risque, qui nécessite un jugement personnel plutôt que de suivre un processus standard.",
-    "Données déjà existantes recueillies par d'autres, telles que les rapports et les études disponibles.",
-    "Tout individu ou groupe affecté par, ou ayant un intérêt dans, les décisions et actions d'une organisation."
+    "Données déjà existantes recueillies par d'autres, telles que les rapports et les études disponibles."
    ],
    "answer": "Un style de direction dans lequel le manager adapte son approche à la situation spécifique et aux personnes impliquées.",
    "generated": true,
@@ -8083,10 +8083,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Entreprise individuelle » ?",
    "options": [
-    "Une entreprise détenue et gérée par une seule personne, qui assume une responsabilité illimitée.",
     "Une entreprise détenue et gérée par deux personnes ou plus qui partagent la propriété, les responsabilités et les bénéfices.",
-    "Un des éléments du mix marketing concernant l'endroit et la manière dont les clients accèdent à un produit.",
-    "Une situation ou condition externe susceptible de causer un préjudice à l'organisation si elle n'est pas gérée."
+    "Une entreprise détenue et gérée par une seule personne, qui assume une responsabilité illimitée.",
+    "Une situation ou condition externe susceptible de causer un préjudice à l'organisation si elle n'est pas gérée.",
+    "Un des éléments du mix marketing concernant l'endroit et la manière dont les clients accèdent à un produit."
    ],
    "answer": "Une entreprise détenue et gérée par une seule personne, qui assume une responsabilité illimitée.",
    "generated": true,
@@ -8100,10 +8100,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Parties prenantes » ?",
    "options": [
-    "Tout individu ou groupe affecté par, ou ayant un intérêt dans, les décisions et actions d'une organisation.",
+    "Un but spécifique qui guide les décisions d'une organisation, tel que la survie, le profit ou la croissance.",
     "Le processus d'attraction de candidats appropriés pour postuler à un emploi.",
     "La séquence des entreprises et processus impliqués dans la production et la livraison d'un produit au client final.",
-    "Un but spécifique qui guide les décisions d'une organisation, tel que la survie, le profit ou la croissance."
+    "Tout individu ou groupe affecté par, ou ayant un intérêt dans, les décisions et actions d'une organisation."
    ],
    "answer": "Tout individu ou groupe affecté par, ou ayant un intérêt dans, les décisions et actions d'une organisation.",
    "generated": true,
@@ -8117,10 +8117,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Pensée stratégique » ?",
    "options": [
-    "La capacité de peser les capacités internes d'une organisation face aux conditions externes pour guider sa trajectoire future.",
     "Le processus continu consistant à définir des attentes, à suivre les progrès et à fournir un retour.",
-    "Les quatre tâches principales de la gestion d'une entreprise : la planification, l'organisation, la direction et le contrôle.",
-    "Le mouvement de l'argent entrant et sortant d'une entreprise sur une période donnée."
+    "Le mouvement de l'argent entrant et sortant d'une entreprise sur une période donnée.",
+    "La capacité de peser les capacités internes d'une organisation face aux conditions externes pour guider sa trajectoire future.",
+    "Les quatre tâches principales de la gestion d'une entreprise : la planification, l'organisation, la direction et le contrôle."
    ],
    "answer": "La capacité de peser les capacités internes d'une organisation face aux conditions externes pour guider sa trajectoire future.",
    "generated": true,
@@ -8134,10 +8134,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Chaîne d'approvisionnement » ?",
    "options": [
-    "La séquence des entreprises et processus impliqués dans la production et la livraison d'un produit au client final.",
-    "Le montant restant après qu'une organisation a soustrait ses coûts totaux de ses revenus.",
     "Produits physiques et tangibles que les clients peuvent toucher, posséder, transporter et stocker.",
-    "Les lois, les règlements et les politiques gouvernementales qui affectent le fonctionnement et la gestion d'une organisation."
+    "Le montant restant après qu'une organisation a soustrait ses coûts totaux de ses revenus.",
+    "Les lois, les règlements et les politiques gouvernementales qui affectent le fonctionnement et la gestion d'une organisation.",
+    "La séquence des entreprises et processus impliqués dans la production et la livraison d'un produit au client final."
    ],
    "answer": "La séquence des entreprises et processus impliqués dans la production et la livraison d'un produit au client final.",
    "generated": true,
@@ -8151,10 +8151,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Analyse SWOT » ?",
    "options": [
+    "Le processus de collecte d'informations sur les clients et les marchés pour soutenir les décisions commerciales.",
     "Un outil d'évaluation des points forts, des points faibles, des opportunités et des menaces d'une organisation.",
-    "Une partie de l'économie qui extrait les ressources naturelles directement de la Terre, comme l'agriculture ou la pêche.",
     "Une situation ou condition externe susceptible de causer un préjudice à l'organisation si elle n'est pas gérée.",
-    "Le processus de collecte d'informations sur les clients et les marchés pour soutenir les décisions commerciales."
+    "Une partie de l'économie qui extrait les ressources naturelles directement de la Terre, comme l'agriculture ou la pêche."
    ],
    "answer": "Un outil d'évaluation des points forts, des points faibles, des opportunités et des menaces d'une organisation.",
    "generated": true,
@@ -8168,10 +8168,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Ciblage » ?",
    "options": [
-    "Le processus consistant à choisir le ou les segments de clientèle sur lesquels une organisation concentrera ses efforts marketing.",
-    "Une situation ou condition externe susceptible de causer un préjudice à l'organisation si elle n'est pas gérée.",
     "Données déjà existantes recueillies par d'autres, telles que les rapports et les études disponibles.",
-    "Les coûts qui restent les mêmes, sans changement, quel que soit le volume de production ou de vente d'une entreprise."
+    "Les coûts qui restent les mêmes, sans changement, quel que soit le volume de production ou de vente d'une entreprise.",
+    "Le processus consistant à choisir le ou les segments de clientèle sur lesquels une organisation concentrera ses efforts marketing.",
+    "Une situation ou condition externe susceptible de causer un préjudice à l'organisation si elle n'est pas gérée."
    ],
    "answer": "Le processus consistant à choisir le ou les segments de clientèle sur lesquels une organisation concentrera ses efforts marketing.",
    "generated": true,
@@ -8186,9 +8186,9 @@
    "prompt": "Dans le glossaire, comment se définit « Secteur tertiaire » ?",
    "options": [
     "Une partie de l'économie qui fournit des services plutôt que des biens physiques tangibles.",
-    "L'avantage qu'un client perçoit d'un produit ou d'un service, qui peut provenir de la qualité, de la confiance ou de la commodité, et non seulement du prix.",
+    "Une partie de l'économie qui extrait les ressources naturelles directement de la Terre, comme l'agriculture ou la pêche.",
     "Biens ou services essentiels à la survie, tels que la nourriture, l'eau et un abri de base.",
-    "Une partie de l'économie qui extrait les ressources naturelles directement de la Terre, comme l'agriculture ou la pêche."
+    "L'avantage qu'un client perçoit d'un produit ou d'un service, qui peut provenir de la qualité, de la confiance ou de la commodité, et non seulement du prix."
    ],
    "answer": "Une partie de l'économie qui fournit des services plutôt que des biens physiques tangibles.",
    "generated": true,
@@ -8202,8 +8202,8 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Menace » ?",
    "options": [
-    "Une situation ou condition externe susceptible de causer un préjudice à l'organisation si elle n'est pas gérée.",
     "Un des éléments du mix marketing concernant la manière dont une organisation communique avec ses clients et les persuade des produits.",
+    "Une situation ou condition externe susceptible de causer un préjudice à l'organisation si elle n'est pas gérée.",
     "Produits physiques et tangibles que les clients peuvent toucher, posséder, transporter et stocker.",
     "Une entreprise détenue et gérée par deux personnes ou plus qui partagent la propriété, les responsabilités et les bénéfices."
    ],
@@ -8219,10 +8219,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Responsabilité illimitée » ?",
    "options": [
+    "Les coûts qui changent directement en fonction du volume de production d'une entreprise.",
     "Situation juridique dans laquelle le propriétaire de l'entreprise est personnellement responsable de l'ensemble des dettes de l'entreprise, y compris sur ses biens personnels.",
     "Le processus de vérification que les produits respectent des normes définies.",
-    "Un des éléments du mix marketing concernant l'endroit et la manière dont les clients accèdent à un produit.",
-    "Les coûts qui changent directement en fonction du volume de production d'une entreprise."
+    "Un des éléments du mix marketing concernant l'endroit et la manière dont les clients accèdent à un produit."
    ],
    "answer": "Situation juridique dans laquelle le propriétaire de l'entreprise est personnellement responsable de l'ensemble des dettes de l'entreprise, y compris sur ses biens personnels.",
    "generated": true,
@@ -8236,10 +8236,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Valeur » ?",
    "options": [
-    "L'avantage qu'un client perçoit d'un produit ou d'un service, qui peut provenir de la qualité, de la confiance ou de la commodité, et non seulement du prix.",
     "Une méthode de production continue, souvent automatisée, utilisée pour une production standardisée à grande échelle.",
-    "Le processus de vérification que les produits respectent des normes définies.",
-    "Une théorie de la motivation distinguant les facteurs d'hygiène (qui préviennent l'insatisfaction) des facteurs de motivation (qui créent la véritable motivation)."
+    "L'avantage qu'un client perçoit d'un produit ou d'un service, qui peut provenir de la qualité, de la confiance ou de la commodité, et non seulement du prix.",
+    "Une théorie de la motivation distinguant les facteurs d'hygiène (qui préviennent l'insatisfaction) des facteurs de motivation (qui créent la véritable motivation).",
+    "Le processus de vérification que les produits respectent des normes définies."
    ],
    "answer": "L'avantage qu'un client perçoit d'un produit ou d'un service, qui peut provenir de la qualité, de la confiance ou de la commodité, et non seulement du prix.",
    "generated": true,
@@ -8253,10 +8253,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Chaîne de valeur » ?",
    "options": [
-    "La séquence d'étapes, de la matière première à la vente finale, par laquelle un produit acquiert une valeur ajoutée.",
     "Nouvelles données collectées directement par une organisation, comme la réalisation d'un sondage.",
+    "Un style de direction dans lequel le manager adapte son approche à la situation spécifique et aux personnes impliquées.",
     "Une décision nouvelle, sous haute pression ou à haut risque, qui nécessite un jugement personnel plutôt que de suivre un processus standard.",
-    "Un style de direction dans lequel le manager adapte son approche à la situation spécifique et aux personnes impliquées."
+    "La séquence d'étapes, de la matière première à la vente finale, par laquelle un produit acquiert une valeur ajoutée."
    ],
    "answer": "La séquence d'étapes, de la matière première à la vente finale, par laquelle un produit acquiert une valeur ajoutée.",
    "generated": true,
@@ -8270,10 +8270,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Coûts variables » ?",
    "options": [
-    "Les coûts qui changent directement en fonction du volume de production d'une entreprise.",
-    "Une personne ou un groupe affecté par une organisation sans être directement impliqué dans ses opérations.",
     "Une partie de l'économie qui extrait les ressources naturelles directement de la Terre, comme l'agriculture ou la pêche.",
-    "La séquence des entreprises et processus impliqués dans la production et la livraison d'un produit au client final."
+    "La séquence des entreprises et processus impliqués dans la production et la livraison d'un produit au client final.",
+    "Les coûts qui changent directement en fonction du volume de production d'une entreprise.",
+    "Une personne ou un groupe affecté par une organisation sans être directement impliqué dans ses opérations."
    ],
    "answer": "Les coûts qui changent directement en fonction du volume de production d'une entreprise.",
    "generated": true,
@@ -8287,10 +8287,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, comment se définit « Désirs » ?",
    "options": [
-    "Biens ou services qui ne sont pas essentiels à la survie mais qui améliorent la qualité de vie.",
-    "La division d'un vaste marché en groupes plus petits de clients ayant des besoins similaires.",
     "Une entreprise détenue et gérée par une seule personne, qui assume une responsabilité illimitée.",
-    "Des actions ou avantages intangibles dont les clients bénéficient plutôt que de les posséder physiquement."
+    "Des actions ou avantages intangibles dont les clients bénéficient plutôt que de les posséder physiquement.",
+    "Biens ou services qui ne sont pas essentiels à la survie mais qui améliorent la qualité de vie.",
+    "La division d'un vaste marché en groupes plus petits de clients ayant des besoins similaires."
    ],
    "answer": "Biens ou services qui ne sont pas essentiels à la survie mais qui améliorent la qualité de vie.",
    "generated": true,
@@ -8469,9 +8469,9 @@
    "format": "mcq",
    "prompt": "Que se passe-t-il les jours calmes dans la cuisine de Mariam ?",
    "options": [
-    "Elle laisse Dina organiser son propre travail",
     "Elle donne des instructions précises pour chaque tâche",
     "Elle ferme la cuisine",
+    "Elle laisse Dina organiser son propre travail",
     "Elle change les recettes"
    ],
    "answer": "Elle laisse Dina organiser son propre travail",
@@ -8486,9 +8486,9 @@
    "format": "mcq",
    "prompt": "Que remarque Mariam sur ses deux approches de direction ?",
    "options": [
-    "Qu'aucune des deux ne fonctionne tout le temps",
-    "Que l'autoritaire fonctionne toujours",
     "Que la liberté totale fonctionne toujours",
+    "Que l'autoritaire fonctionne toujours",
+    "Qu'aucune des deux ne fonctionne tout le temps",
     "Qu'aucune approche ne change rien"
    ],
    "answer": "Qu'aucune des deux ne fonctionne tout le temps",
@@ -8503,9 +8503,9 @@
    "format": "mcq",
    "prompt": "Quel style adapte l'approche du manager à la situation et aux personnes ?",
    "options": [
+    "Le leadership délégatif",
     "Le leadership situationnel",
     "Le leadership autocratique",
-    "Le leadership délégatif",
     "Aucun style"
    ],
    "answer": "Le leadership situationnel",
@@ -8520,8 +8520,8 @@
    "format": "mcq",
    "prompt": "Combien de styles de leadership l'unité compare-t-elle ?",
    "options": [
-    "Quatre",
     "Deux",
+    "Quatre",
     "Trois",
     "Six"
    ],
@@ -8537,9 +8537,9 @@
    "format": "mcq",
    "prompt": "Quel style laisse le personnel s'autogérer avec un minimum de directives ?",
    "options": [
-    "Le leadership délégatif",
     "Le leadership autocratique",
     "Le leadership situationnel",
+    "Le leadership délégatif",
     "La planification"
    ],
    "answer": "Le leadership délégatif",
@@ -8554,10 +8554,10 @@
    "format": "mcq",
    "prompt": "Quelle fonction consiste à établir des normes et à vérifier les résultats ?",
    "options": [
-    "Le contrôle",
     "La planification",
+    "Le leadership",
     "L'organisation",
-    "Le leadership"
+    "Le contrôle"
    ],
    "answer": "Le contrôle",
    "generated": true,
@@ -8571,10 +8571,10 @@
    "format": "mcq",
    "prompt": "Dans l'exemple de Mariam, organiser la cuisine pour que les tâches ne se chevauchent pas illustre :",
    "options": [
-    "l'organisation",
-    "la planification",
     "le leadership",
-    "le contrôle"
+    "le contrôle",
+    "la planification",
+    "l'organisation"
    ],
    "answer": "l'organisation",
    "generated": true,
@@ -8588,10 +8588,10 @@
    "format": "mcq",
    "prompt": "Dans l'exemple de Mariam, diriger en expliquant ses normes illustre :",
    "options": [
+    "l'organisation",
     "le leadership",
-    "le contrôle",
     "la planification",
-    "l'organisation"
+    "le contrôle"
    ],
    "answer": "le leadership",
    "generated": true,
@@ -8606,8 +8606,8 @@
    "prompt": "Quelle est la conséquence d'une faiblesse dans une fonction de gestion ?",
    "options": [
     "Elle crée des problèmes dans les autres fonctions",
-    "Elle n'a aucun effet",
     "Elle améliore les autres fonctions",
+    "Elle n'a aucun effet",
     "Elle remplace les autres fonctions"
    ],
    "answer": "Elle crée des problèmes dans les autres fonctions",
@@ -8622,10 +8622,10 @@
    "format": "mcq",
    "prompt": "Pourquoi les décisions routinières sont-elles plus faciles à prendre ?",
    "options": [
-    "Parce qu'elles sont récurrentes et suivent des normes établies",
-    "Parce qu'elles sont nouvelles",
     "Parce qu'elles sont risquées",
-    "Parce qu'elles n'ont pas de conséquence"
+    "Parce qu'elles n'ont pas de conséquence",
+    "Parce qu'elles sont nouvelles",
+    "Parce qu'elles sont récurrentes et suivent des normes établies"
    ],
    "answer": "Parce qu'elles sont récurrentes et suivent des normes établies",
    "generated": true,
@@ -8639,10 +8639,10 @@
    "format": "mcq",
    "prompt": "Quelles informations favorisent une bonne décision managériale ?",
    "options": [
-    "Des informations fiables et des objectifs clairs",
-    "Des rumeurs",
+    "Les seules opinions",
     "L'improvisation totale",
-    "Les seules opinions"
+    "Des informations fiables et des objectifs clairs",
+    "Des rumeurs"
    ],
    "answer": "Des informations fiables et des objectifs clairs",
    "generated": true,
@@ -8657,8 +8657,8 @@
    "prompt": "Étude de cas 1 : où se trouve le restaurant de Hanaa ?",
    "options": [
     "Au Caire",
-    "À Assouan",
     "À Alexandrie",
+    "À Assouan",
     "À Mansourah"
    ],
    "answer": "Au Caire",
@@ -8673,10 +8673,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 1 : pourquoi Hanaa a-t-elle des difficultés ?",
    "options": [
-    "Elle doit préparer les plannings du personnel sur deux sites simultanément",
     "Elle n'a pas de clients",
+    "Elle a trop de personnel",
     "Elle n'a pas de local",
-    "Elle a trop de personnel"
+    "Elle doit préparer les plannings du personnel sur deux sites simultanément"
    ],
    "answer": "Elle doit préparer les plannings du personnel sur deux sites simultanément",
    "generated": true,
@@ -8690,10 +8690,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 2 : où se trouve le chantier de Chérif ?",
    "options": [
-    "À Assouan",
+    "À Mansourah",
     "Au Caire",
     "À Gizeh",
-    "À Mansourah"
+    "À Assouan"
    ],
    "answer": "À Assouan",
    "generated": true,
@@ -8707,10 +8707,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 2 : que fait Chérif pour les décisions de sécurité ?",
    "options": [
-    "Il les prend seul sans consulter les superviseurs expérimentés",
-    "Il consulte tous les superviseurs",
+    "Il les ignore",
     "Il les délègue à l'extérieur",
-    "Il les ignore"
+    "Il les prend seul sans consulter les superviseurs expérimentés",
+    "Il consulte tous les superviseurs"
    ],
    "answer": "Il les prend seul sans consulter les superviseurs expérimentés",
    "generated": true,
@@ -8724,10 +8724,10 @@
    "format": "mcq",
    "prompt": "Étude de cas 3 : que fait Laila avec ses concepteurs seniors ?",
    "options": [
-    "Elle leur accorde une grande autonomie",
-    "Elle décide tout à leur place",
     "Elle les renvoie",
-    "Elle les ignore"
+    "Elle les ignore",
+    "Elle décide tout à leur place",
+    "Elle leur accorde une grande autonomie"
    ],
    "answer": "Elle leur accorde une grande autonomie",
    "generated": true,
@@ -8741,9 +8741,9 @@
    "format": "mcq",
    "prompt": "Étude de cas 4 : où se trouve l'usine d'Adel ?",
    "options": [
+    "À Alexandrie",
     "À la ville du 6 Octobre",
     "Au Caire",
-    "À Alexandrie",
     "À Assouan"
    ],
    "answer": "À la ville du 6 Octobre",
@@ -9121,10 +9121,10 @@
    "format": "mcq",
    "prompt": "Quelle fonction de gestion prépare le terrain pour toutes les autres ?",
    "options": [
-    "La planification",
-    "Le contrôle",
     "Le leadership",
-    "Aucune"
+    "Aucune",
+    "Le contrôle",
+    "La planification"
    ],
    "answer": "La planification",
    "generated": true,
@@ -9138,9 +9138,9 @@
    "format": "mcq",
    "prompt": "Pourquoi le contrôle dépend-il de la planification ?",
    "options": [
+    "Parce qu'il fixe les objectifs",
     "Parce qu'il compare les résultats aux normes et objectifs fixés au départ",
     "Parce qu'il remplace la planification",
-    "Parce qu'il fixe les objectifs",
     "Parce qu'il motive les employés"
    ],
    "answer": "Parce qu'il compare les résultats aux normes et objectifs fixés au départ",
@@ -9156,8 +9156,8 @@
    "prompt": "Quel style de leadership un manager doit-il choisir quand les employés sont expérimentés ?",
    "options": [
     "Un style plus délégatif",
-    "Un style autocratique strict",
     "Aucun style",
+    "Un style autocratique strict",
     "Un style de contrôle permanent"
    ],
    "answer": "Un style plus délégatif",
@@ -9172,10 +9172,10 @@
    "format": "mcq",
    "prompt": "Quel style un manager doit-il choisir quand le coût des erreurs est élevé ?",
    "options": [
-    "Un style autocratique",
-    "Un style délégatif",
     "Aucun style",
-    "Un style démocratique uniquement"
+    "Un style autocratique",
+    "Un style démocratique uniquement",
+    "Un style délégatif"
    ],
    "answer": "Un style autocratique",
    "generated": true,
@@ -9189,10 +9189,10 @@
    "format": "mcq",
    "prompt": "Que doit faire un manager avant de prendre une décision non routinière ?",
    "options": [
-    "Rassembler des informations fiables et clarifier les objectifs",
-    "Attendre sans agir",
     "Décider au hasard",
-    "Éviter la décision"
+    "Rassembler des informations fiables et clarifier les objectifs",
+    "Éviter la décision",
+    "Attendre sans agir"
    ],
    "answer": "Rassembler des informations fiables et clarifier les objectifs",
    "generated": true,

@@ -24,8 +24,8 @@
    "prompt": "L'unité de mesure de l'accélération est :",
    "options": [
     "m/s²",
-    "m/s",
-    "N"
+    "N",
+    "m/s"
    ],
    "answer": "m/s²",
    "generated": true,
@@ -49,8 +49,8 @@
    "prompt": "La masse s'exprime en :",
    "options": [
     "kilogramme",
-    "newton",
-    "mètre"
+    "mètre",
+    "newton"
    ],
    "answer": "kilogramme",
    "generated": true,
@@ -63,9 +63,9 @@
    "format": "mcq",
    "prompt": "300 000 000 m/s en notation scientifique s'écrit :",
    "options": [
-    "3 × 10⁸ m/s",
     "3 × 10⁷ m/s",
-    "30 × 10⁷ m/s"
+    "30 × 10⁷ m/s",
+    "3 × 10⁸ m/s"
    ],
    "answer": "3 × 10⁸ m/s",
    "generated": true,
@@ -78,8 +78,8 @@
    "format": "mcq",
    "prompt": "On ne peut pas additionner :",
    "options": [
-    "2 m + 2 kg",
     "2 m + 3 m",
+    "2 m + 2 kg",
     "2 kg + 3 kg"
    ],
    "answer": "2 m + 2 kg",
@@ -103,9 +103,9 @@
    "format": "mcq",
    "prompt": "La longueur se mesure en :",
    "options": [
+    "seconde",
     "mètre",
-    "kilogramme",
-    "seconde"
+    "kilogramme"
    ],
    "answer": "mètre",
    "generated": true,
@@ -138,8 +138,8 @@
    "format": "mcq",
    "prompt": "Le volume se mesure en :",
    "options": [
-    "m³",
     "m²",
+    "m³",
     "N"
    ],
    "answer": "m³",
@@ -163,9 +163,9 @@
    "format": "mcq",
    "prompt": "La précision d'une mesure dépend de :",
    "options": [
+    "la température de la pièce",
     "l'instrument utilisé",
-    "la couleur de l'objet",
-    "la température de la pièce"
+    "la couleur de l'objet"
    ],
    "answer": "l'instrument utilisé",
    "generated": true,
@@ -188,9 +188,9 @@
    "format": "mcq",
    "prompt": "La formule de dimension de la vitesse est :",
    "options": [
-    "LT⁻¹",
     "LT⁻²",
-    "MLT⁻²"
+    "MLT⁻²",
+    "LT⁻¹"
    ],
    "answer": "LT⁻¹",
    "generated": true,
@@ -203,8 +203,8 @@
    "format": "mcq",
    "prompt": "La grandeur physique dont l'unité SI est m/s² est :",
    "options": [
-    "l'accélération",
     "la vitesse",
+    "l'accélération",
     "la force"
    ],
    "answer": "l'accélération",
@@ -219,8 +219,8 @@
    "prompt": "La formule de dimension de l'accélération est :",
    "options": [
     "LT⁻²",
-    "LT⁻¹",
-    "MLT⁻²"
+    "MLT⁻²",
+    "LT⁻¹"
    ],
    "answer": "LT⁻²",
    "generated": true,
@@ -233,9 +233,9 @@
    "format": "mcq",
    "prompt": "La grandeur physique dont la formule de dimension est MLT⁻² est :",
    "options": [
-    "la force",
     "la pression",
-    "le travail"
+    "le travail",
+    "la force"
    ],
    "answer": "la force",
    "generated": true,
@@ -263,10 +263,10 @@
    "format": "mcq",
    "prompt": "La grandeur dérivée parmi les suivantes est :",
    "options": [
-    "la vitesse",
     "la longueur",
-    "la masse",
-    "le temps"
+    "le temps",
+    "la vitesse",
+    "la masse"
    ],
    "answer": "la vitesse",
    "generated": true,
@@ -280,9 +280,9 @@
    "prompt": "Dans le Système international (SI), l'ampère est une unité de base pour mesurer :",
    "options": [
     "le courant électrique",
+    "l'intensité lumineuse",
     "la charge électrique",
-    "la longueur",
-    "l'intensité lumineuse"
+    "la longueur"
    ],
    "answer": "le courant électrique",
    "generated": true,
@@ -295,10 +295,10 @@
    "format": "mcq",
    "prompt": "La formule dimensionnelle de l'accélération est :",
    "options": [
-    "LT⁻²",
-    "LT⁻¹",
+    "L⁻²T⁻²",
     "L⁻¹T⁻²",
-    "L⁻²T⁻²"
+    "LT⁻¹",
+    "LT⁻²"
    ],
    "answer": "LT⁻²",
    "generated": true,
@@ -341,9 +341,9 @@
    "format": "mcq",
    "prompt": "Sachant que le travail = ½mv², la formule de dimension du travail est :",
    "options": [
+    "MLT⁻¹",
     "ML²T⁻²",
-    "MLT⁻²",
-    "MLT⁻¹"
+    "MLT⁻²"
    ],
    "answer": "ML²T⁻²",
    "generated": true,
@@ -357,8 +357,8 @@
    "prompt": "Les formules de dimension de la force, du travail et de la pression sont respectivement :",
    "options": [
     "MLT⁻² ; ML²T⁻² ; ML⁻¹T⁻²",
-    "MLT⁻¹ ; ML²T⁻² ; MLT⁻²",
-    "MLT⁻² ; ML²T⁻¹ ; ML⁻²T⁻²"
+    "MLT⁻² ; ML²T⁻¹ ; ML⁻²T⁻²",
+    "MLT⁻¹ ; ML²T⁻² ; MLT⁻²"
    ],
    "answer": "MLT⁻² ; ML²T⁻² ; ML⁻¹T⁻²",
    "generated": true,
@@ -451,9 +451,9 @@
    "format": "mcq",
    "prompt": "Le rayon de Saturne est 5,85 × 10⁷ m et sa masse 5,68 × 10²⁶ kg. La densité de la matière de la planète est :",
    "options": [
-    "0,677 g/cm³",
     "6,77 g/cm³",
-    "0,0677 g/cm³"
+    "0,0677 g/cm³",
+    "0,677 g/cm³"
    ],
    "answer": "0,677 g/cm³",
    "generated": true,
@@ -467,8 +467,8 @@
    "prompt": "La surface de la planète Saturne (rayon 5,85 × 10⁷ m) est :",
    "options": [
     "4,3 × 10¹⁶ m²",
-    "4,3 × 10¹⁴ m²",
-    "1,07 × 10¹⁶ m²"
+    "1,07 × 10¹⁶ m²",
+    "4,3 × 10¹⁴ m²"
    ],
    "answer": "4,3 × 10¹⁶ m²",
    "generated": true,
@@ -481,9 +481,9 @@
    "format": "mcq",
    "prompt": "La vitesse moyenne d'un corps est :",
    "options": [
-    "v = d / t",
     "v = t / d",
-    "Aucune de ces réponses"
+    "Aucune de ces réponses",
+    "v = d / t"
    ],
    "answer": "v = d / t",
    "generated": true,
@@ -506,9 +506,9 @@
    "format": "mcq",
    "prompt": "Un corps parcourt 100 m en 20 s ; sa vitesse est :",
    "options": [
+    "20 m/s",
     "5 m/s",
-    "2 m/s",
-    "20 m/s"
+    "2 m/s"
    ],
    "answer": "5 m/s",
    "generated": true,
@@ -531,9 +531,9 @@
    "format": "mcq",
    "prompt": "L'accélération est :",
    "options": [
-    "le taux de changement de la vitesse",
+    "la masse du corps",
     "la distance parcourue",
-    "la masse du corps"
+    "le taux de changement de la vitesse"
    ],
    "answer": "le taux de changement de la vitesse",
    "generated": true,
@@ -566,8 +566,8 @@
    "format": "mcq",
    "prompt": "Un mouvement à vitesse constante a une accélération :",
    "options": [
-    "nulle",
     "positive",
+    "nulle",
     "négative"
    ],
    "answer": "nulle",
@@ -581,9 +581,9 @@
    "format": "mcq",
    "prompt": "La vitesse s'exprime en :",
    "options": [
-    "m/s",
+    "N",
     "m/s²",
-    "N"
+    "m/s"
    ],
    "answer": "m/s",
    "generated": true,
@@ -606,9 +606,9 @@
    "format": "mcq",
    "prompt": "Si la vitesse est constante, le mouvement est :",
    "options": [
-    "uniforme",
+    "retardé",
     "accéléré",
-    "retardé"
+    "uniforme"
    ],
    "answer": "uniforme",
    "generated": true,
@@ -632,8 +632,8 @@
    "prompt": "L'accélération s'exprime en :",
    "options": [
     "m/s²",
-    "m/s",
-    "m"
+    "m",
+    "m/s"
    ],
    "answer": "m/s²",
    "generated": true,
@@ -656,9 +656,9 @@
    "format": "mcq",
    "prompt": "Un mouvement dont la vitesse diminue est :",
    "options": [
+    "accéléré",
     "retardé",
-    "uniforme",
-    "accéléré"
+    "uniforme"
    ],
    "answer": "retardé",
    "generated": true,
@@ -681,10 +681,10 @@
    "format": "mcq",
    "prompt": "Un corps se déplace avec une accélération constante lorsque :",
    "options": [
-    "sa vitesse diminue par des quantités égales en des temps égaux",
-    "il parcourt des distances égales en des temps égaux",
     "sa vitesse augmente par des quantités égales en des temps inégaux",
-    "la force résultante exercée sur le corps est nulle"
+    "la force résultante exercée sur le corps est nulle",
+    "il parcourt des distances égales en des temps égaux",
+    "sa vitesse diminue par des quantités égales en des temps égaux"
    ],
    "answer": "sa vitesse diminue par des quantités égales en des temps égaux",
    "generated": true,
@@ -697,10 +697,10 @@
    "format": "mcq",
    "prompt": "L'équation dimensionnelle de l'accélération est :",
    "options": [
+    "L⁻²T⁻²",
     "LT⁻²",
     "LT⁻¹",
-    "L⁻¹T⁻²",
-    "L⁻²T⁻²"
+    "L⁻¹T⁻²"
    ],
    "answer": "LT⁻²",
    "generated": true,
@@ -714,9 +714,9 @@
    "prompt": "Lorsque le changement de vitesse d'un corps glissant est nul :",
    "options": [
     "son accélération est nulle",
-    "son accélération est positive",
+    "le corps est forcément immobile",
     "son accélération est négative",
-    "le corps est forcément immobile"
+    "son accélération est positive"
    ],
    "answer": "son accélération est nulle",
    "generated": true,
@@ -729,10 +729,10 @@
    "format": "mcq",
    "prompt": "Si la direction de la vitesse et celle de l'accélération sont négatives :",
    "options": [
+    "le corps s'arrête de bouger",
     "la vitesse du corps augmente",
     "la vitesse du corps diminue",
-    "le corps se déplace à vitesse constante",
-    "le corps s'arrête de bouger"
+    "le corps se déplace à vitesse constante"
    ],
    "answer": "la vitesse du corps augmente",
    "generated": true,
@@ -745,10 +745,10 @@
    "format": "mcq",
    "prompt": "Lorsque la direction de l'accélération est opposée à celle de la vitesse :",
    "options": [
-    "la vitesse du corps diminue",
-    "la vitesse du corps augmente avec un taux constant",
     "la vitesse du corps reste constante",
-    "la vitesse augmente avec un taux non constant"
+    "la vitesse du corps diminue",
+    "la vitesse augmente avec un taux non constant",
+    "la vitesse du corps augmente avec un taux constant"
    ],
    "answer": "la vitesse du corps diminue",
    "generated": true,
@@ -781,9 +781,9 @@
    "format": "mcq",
    "prompt": "Un coureur parcourt 4000 m en 30 min. Sa vitesse moyenne est :",
    "options": [
-    "8 km/h",
+    "6 km/h",
     "12 km/h",
-    "6 km/h"
+    "8 km/h"
    ],
    "answer": "8 km/h",
    "generated": true,
@@ -796,8 +796,8 @@
    "format": "mcq",
    "prompt": "Le même coureur, à la même vitesse moyenne, parcourt en 45 min depuis le départ :",
    "options": [
-    "6000 m",
     "5000 m",
+    "6000 m",
     "7000 m"
    ],
    "answer": "6000 m",
@@ -851,9 +851,9 @@
    "format": "mcq",
    "prompt": "Un vélo se déplace à vitesse constante en ligne droite ; la force résultante agissant sur lui est :",
    "options": [
-    "nulle",
     "positive",
-    "négative"
+    "négative",
+    "nulle"
    ],
    "answer": "nulle",
    "generated": true,
@@ -867,8 +867,8 @@
    "prompt": "Lorsque la force résultante agissant sur une voiture en mouvement est nulle :",
    "options": [
     "la voiture se déplace à vitesse constante",
-    "la voiture accélère positivement",
-    "la voiture s'arrête"
+    "la voiture s'arrête",
+    "la voiture accélère positivement"
    ],
    "answer": "la voiture se déplace à vitesse constante",
    "generated": true,
@@ -891,9 +891,9 @@
    "format": "mcq",
    "prompt": "La première loi de Newton est appelée :",
    "options": [
-    "loi d'inertie",
+    "loi de la gravitation",
     "loi d'action-réaction",
-    "loi de la gravitation"
+    "loi d'inertie"
    ],
    "answer": "loi d'inertie",
    "generated": true,
@@ -917,8 +917,8 @@
    "prompt": "L'unité de la force est :",
    "options": [
     "le newton",
-    "le joule",
-    "le watt"
+    "le watt",
+    "le joule"
    ],
    "answer": "le newton",
    "generated": true,
@@ -931,9 +931,9 @@
    "format": "mcq",
    "prompt": "La première loi de Newton s'appelle :",
    "options": [
-    "loi d'inertie",
+    "loi de gravitation",
     "loi d'action-réaction",
-    "loi de gravitation"
+    "loi d'inertie"
    ],
    "answer": "loi d'inertie",
    "generated": true,
@@ -957,8 +957,8 @@
    "prompt": "Le poids d'un corps de masse 3 kg (g = 10 N/kg) est :",
    "options": [
     "30 N",
-    "3 N",
-    "13 N"
+    "13 N",
+    "3 N"
    ],
    "answer": "30 N",
    "generated": true,
@@ -981,9 +981,9 @@
    "format": "mcq",
    "prompt": "Deux forces opposées de même intensité ont une résultante :",
    "options": [
-    "nulle",
     "double",
-    "égale à l'une d'elles"
+    "égale à l'une d'elles",
+    "nulle"
    ],
    "answer": "nulle",
    "generated": true,
@@ -1031,10 +1031,10 @@
    "format": "mcq",
    "prompt": "Un vélo se déplace à vitesse constante en ligne droite vers l'est ; la force résultante agissant sur le vélo est :",
    "options": [
-    "nulle",
-    "négative",
     "positive",
-    "dirigée vers l'est"
+    "négative",
+    "dirigée vers l'est",
+    "nulle"
    ],
    "answer": "nulle",
    "generated": true,
@@ -1049,8 +1049,8 @@
    "options": [
     "F1 = – F2",
     "ΣF = 1",
-    "ΣF ≠ 2",
-    "F = ma"
+    "F = ma",
+    "ΣF ≠ 2"
    ],
    "answer": "F1 = – F2",
    "generated": true,
@@ -1118,9 +1118,9 @@
    "format": "mcq",
    "prompt": "La vitesse d'écoulement d'un fluide dans une conduite est :",
    "options": [
-    "inversement proportionnelle à l'aire de la section",
+    "indépendante de l'aire de la section",
     "proportionnelle à l'aire de la section",
-    "indépendante de l'aire de la section"
+    "inversement proportionnelle à l'aire de la section"
    ],
    "answer": "inversement proportionnelle à l'aire de la section",
    "generated": true,
@@ -1144,8 +1144,8 @@
    "prompt": "La viscosité est :",
    "options": [
     "la résistance d'un fluide à l'écoulement",
-    "la densité du fluide",
-    "la pression du fluide"
+    "la pression du fluide",
+    "la densité du fluide"
    ],
    "answer": "la résistance d'un fluide à l'écoulement",
    "generated": true,
@@ -1158,8 +1158,8 @@
    "format": "mcq",
    "prompt": "L'unité du débit volumique est :",
    "options": [
-    "m³/s",
     "m/s",
+    "m³/s",
     "m²"
    ],
    "answer": "m³/s",
@@ -1203,9 +1203,9 @@
    "format": "mcq",
    "prompt": "Le débit volumique s'exprime en :",
    "options": [
-    "m³/s",
+    "m²",
     "m/s",
-    "m²"
+    "m³/s"
    ],
    "answer": "m³/s",
    "generated": true,
@@ -1254,8 +1254,8 @@
    "prompt": "La viscosité d'un liquide caractérise :",
    "options": [
     "sa résistance à l'écoulement",
-    "sa masse",
-    "sa température"
+    "sa température",
+    "sa masse"
    ],
    "answer": "sa résistance à l'écoulement",
    "generated": true,
@@ -1279,8 +1279,8 @@
    "prompt": "Un fluide parfait est :",
    "options": [
     "incompressible et sans viscosité",
-    "compressible",
-    "visqueux"
+    "visqueux",
+    "compressible"
    ],
    "answer": "incompressible et sans viscosité",
    "generated": true,
@@ -1373,9 +1373,9 @@
    "format": "mcq",
    "prompt": "De l'eau s'écoule dans un tube horizontal avec un débit constant de 0,002 m³/s. La vitesse de l'eau si l'aire de la section est 1 cm² est :",
    "options": [
-    "20 m/s",
     "2 m/s",
-    "200 m/s"
+    "200 m/s",
+    "20 m/s"
    ],
    "answer": "20 m/s",
    "generated": true,
@@ -1403,9 +1403,9 @@
    "format": "mcq",
    "prompt": "Une artère de rayon 0,035 cm se ramifie en 80 capillaires de rayon 0,1 mm. Si la vitesse du sang dans l'artère est 0,044 m/s, la vitesse dans chaque capillaire est :",
    "options": [
-    "0,0067 m/s",
     "0,00067 m/s",
-    "0,067 m/s"
+    "0,067 m/s",
+    "0,0067 m/s"
    ],
    "answer": "0,0067 m/s",
    "generated": true,
@@ -1418,9 +1418,9 @@
    "format": "mcq",
    "prompt": "L'aire d'une conduite d'eau au point A est 10 cm² et au point B est 2 cm². Si la vitesse en A est 12 m/s, la vitesse en B est :",
    "options": [
+    "25 m/s",
     "60 m/s",
-    "3,4 m/s",
-    "25 m/s"
+    "3,4 m/s"
    ],
    "answer": "60 m/s",
    "generated": true,
@@ -1458,9 +1458,9 @@
    "format": "mcq",
    "prompt": "La pression totale dans un liquide au repos s'écrit :",
    "options": [
+    "Aucune de ces réponses",
     "P = Pa + ρgh",
-    "P = ρgh",
-    "Aucune de ces réponses"
+    "P = ρgh"
    ],
    "answer": "P = Pa + ρgh",
    "generated": true,
@@ -1483,9 +1483,9 @@
    "format": "mcq",
    "prompt": "La pression dans un liquide augmente avec :",
    "options": [
-    "la profondeur",
     "la largeur du récipient",
-    "la couleur du liquide"
+    "la couleur du liquide",
+    "la profondeur"
    ],
    "answer": "la profondeur",
    "generated": true,
@@ -1509,8 +1509,8 @@
    "prompt": "Le poids d'une colonne de liquide s'écrit :",
    "options": [
     "Fg = A h ρ g",
-    "Fg = A h ρ",
-    "Fg = ρ g"
+    "Fg = ρ g",
+    "Fg = A h ρ"
    ],
    "answer": "Fg = A h ρ g",
    "generated": true,
@@ -1523,8 +1523,8 @@
    "format": "mcq",
    "prompt": "La pression atmosphérique se mesure avec :",
    "options": [
-    "un baromètre",
     "un thermomètre",
+    "un baromètre",
     "une balance"
    ],
    "answer": "un baromètre",
@@ -1563,9 +1563,9 @@
    "format": "mcq",
    "prompt": "La pression s'exprime en :",
    "options": [
-    "pascal",
+    "joule",
     "newton",
-    "joule"
+    "pascal"
    ],
    "answer": "pascal",
    "generated": true,
@@ -1588,9 +1588,9 @@
    "format": "mcq",
    "prompt": "La pression hydrostatique dépend de :",
    "options": [
-    "la profondeur et la masse volumique",
+    "la forme du récipient",
     "la couleur du liquide",
-    "la forme du récipient"
+    "la profondeur et la masse volumique"
    ],
    "answer": "la profondeur et la masse volumique",
    "generated": true,
@@ -1613,8 +1613,8 @@
    "format": "mcq",
    "prompt": "La poussée d'Archimède est dirigée :",
    "options": [
-    "vers le haut",
     "vers le bas",
+    "vers le haut",
     "horizontalement"
    ],
    "answer": "vers le haut",
@@ -1663,10 +1663,10 @@
    "format": "mcq",
    "prompt": "Le facteur qui n'influence pas la pression exercée au fond d'un récipient contenant un liquide est :",
    "options": [
-    "la surface de la base du récipient",
+    "la pression atmosphérique",
     "la hauteur du liquide dans le récipient",
     "la densité du liquide",
-    "la pression atmosphérique"
+    "la surface de la base du récipient"
    ],
    "answer": "la surface de la base du récipient",
    "generated": true,
@@ -1680,8 +1680,8 @@
    "prompt": "Lequel des facteurs suivants n'affecte pas la hauteur de la colonne de mercure dans le baromètre ?",
    "options": [
     "la section transversale du tube",
-    "la densité du mercure",
     "la pression atmosphérique",
+    "la densité du mercure",
     "la température du mercure"
    ],
    "answer": "la section transversale du tube",
@@ -1695,10 +1695,10 @@
    "format": "mcq",
    "prompt": "La pression de l'eau au fond du lac du Haut Barrage, qui agit sur le corps du barrage, dépend de :",
    "options": [
-    "la profondeur de l'eau",
-    "la surface du lac",
     "la longueur du barrage",
-    "l'épaisseur du mur du barrage"
+    "la profondeur de l'eau",
+    "l'épaisseur du mur du barrage",
+    "la surface du lac"
    ],
    "answer": "la profondeur de l'eau",
    "generated": true,
@@ -1711,10 +1711,10 @@
    "format": "mcq",
    "prompt": "Dans une presse hydraulique, le rapport entre les rayons des deux pistons est 2/9 ; le rapport entre les forces exercées sur les deux pistons est :",
    "options": [
-    "4/81",
-    "2/9",
     "81/4",
-    "9/2"
+    "2/9",
+    "9/2",
+    "4/81"
    ],
    "answer": "4/81",
    "generated": true,
@@ -1787,9 +1787,9 @@
    "format": "mcq",
    "prompt": "La pression exercée sur la base d'un récipient cylindrique rempli d'huile est 1,5 × 10⁴ N/m². La force agissant sur la base si le diamètre est 8 m est :",
    "options": [
+    "1,88 × 10⁶ N",
     "7,54 × 10⁵ N",
-    "1,2 × 10⁵ N",
-    "1,88 × 10⁶ N"
+    "1,2 × 10⁵ N"
    ],
    "answer": "7,54 × 10⁵ N",
    "generated": true,
@@ -1802,9 +1802,9 @@
    "format": "mcq",
    "prompt": "Pour un pneu de voiture, la différence de pression est 3,039 × 10⁵ N/m² et la pression atmosphérique 1,013 × 10⁵ N/m². La pression à l'intérieur du pneu est :",
    "options": [
-    "4 atm",
     "3 atm",
-    "2 atm"
+    "2 atm",
+    "4 atm"
    ],
    "answer": "4 atm",
    "generated": true,
@@ -1833,8 +1833,8 @@
    "prompt": "Dans une presse hydraulique, les diamètres des petits et grands pistons sont 2 cm et 24 cm. Si une force de 2000 N est exercée sur le grand piston, la force appliquée sur le petit piston est :",
    "options": [
     "13,9 N",
-    "144 N",
-    "278 N"
+    "278 N",
+    "144 N"
    ],
    "answer": "13,9 N",
    "generated": true,
@@ -1847,9 +1847,9 @@
    "format": "mcq",
    "prompt": "Pour la même presse hydraulique (diamètres 2 cm et 24 cm), l'avantage mécanique de la presse est :",
    "options": [
+    "24",
     "144",
-    "12",
-    "24"
+    "12"
    ],
    "answer": "144",
    "generated": true,
@@ -1878,8 +1878,8 @@
    "prompt": "Un baromètre à mercure indique 76 cm Hg au rez-de-chaussée et 74,15 cm Hg à l'étage supérieur d'un immeuble de 200 m. La masse volumique moyenne de l'air est :",
    "options": [
     "1,258 kg/m³",
-    "0,629 kg/m³",
-    "13,58 kg/m³"
+    "13,58 kg/m³",
+    "0,629 kg/m³"
    ],
    "answer": "1,258 kg/m³",
    "generated": true,
@@ -1917,9 +1917,9 @@
    "format": "mcq",
    "prompt": "La loi de Charles s'écrit à pression constante :",
    "options": [
-    "V / T = constante",
+    "P / T = constante",
     "P V = constante",
-    "P / T = constante"
+    "V / T = constante"
    ],
    "answer": "V / T = constante",
    "generated": true,
@@ -1943,8 +1943,8 @@
    "prompt": "La température dans les lois des gaz se mesure en :",
    "options": [
     "kelvin",
-    "degré Celsius",
-    "degré Fahrenheit"
+    "degré Fahrenheit",
+    "degré Celsius"
    ],
    "answer": "kelvin",
    "generated": true,
@@ -1992,9 +1992,9 @@
    "format": "mcq",
    "prompt": "La loi de Boyle-Mariotte s'applique à température :",
    "options": [
-    "constante",
+    "nulle",
     "variable",
-    "nulle"
+    "constante"
    ],
    "answer": "constante",
    "generated": true,
@@ -2042,9 +2042,9 @@
    "format": "mcq",
    "prompt": "La température absolue se mesure en :",
    "options": [
-    "kelvin",
     "degré Celsius",
-    "degré Fahrenheit"
+    "degré Fahrenheit",
+    "kelvin"
    ],
    "answer": "kelvin",
    "generated": true,
@@ -2067,8 +2067,8 @@
    "format": "mcq",
    "prompt": "À volume constant, si la température augmente, la pression :",
    "options": [
-    "augmente",
     "diminue",
+    "augmente",
     "ne change pas"
    ],
    "answer": "augmente",
@@ -2092,10 +2092,10 @@
    "format": "mcq",
    "prompt": "Si la pression d'une certaine quantité de gaz se double alors que la température reste constante, le volume :",
    "options": [
-    "diminue de moitié",
     "augmente légèrement",
     "reste constant",
-    "se double"
+    "se double",
+    "diminue de moitié"
    ],
    "answer": "diminue de moitié",
    "generated": true,
@@ -2108,10 +2108,10 @@
    "format": "mcq",
    "prompt": "Si la pression du gaz est constante et que sa température en kelvin est réduite de moitié, son volume :",
    "options": [
-    "diminue de moitié",
     "se double",
     "reste constant",
-    "augmente légèrement"
+    "augmente légèrement",
+    "diminue de moitié"
    ],
    "answer": "diminue de moitié",
    "generated": true,
@@ -2125,8 +2125,8 @@
    "prompt": "Lorsque la température d'un pneu rempli d'air augmente, quelles affirmations sont conformes à l'étude ? (I) la pression de l'air augmente (II) le volume de l'air augmente (III) la surface de contact de la roue avec la route diminue",
    "options": [
     "Les affirmations I et II sont justes",
-    "Toutes les affirmations sont justes",
     "Les affirmations I et III sont justes",
+    "Toutes les affirmations sont justes",
     "Seule l'affirmation III est juste"
    ],
    "answer": "Les affirmations I et II sont justes",
@@ -2140,9 +2140,9 @@
    "format": "mcq",
    "prompt": "La température du corps humain sur l'échelle Kelvin est approximativement :",
    "options": [
-    "310 K",
-    "37 K",
     "373 K",
+    "37 K",
+    "310 K",
     "100 K"
    ],
    "answer": "310 K",
@@ -2157,8 +2157,8 @@
    "prompt": "Le volume d'une quantité déterminée de gaz est :",
    "options": [
     "inversement proportionnel à sa pression à température constante",
-    "inversement proportionnel à sa température à pression constante",
     "directement proportionnel à sa pression à température constante",
+    "inversement proportionnel à sa température à pression constante",
     "directement proportionnel à sa température lorsque la pression varie"
    ],
    "answer": "inversement proportionnel à sa pression à température constante",
@@ -2172,10 +2172,10 @@
    "format": "mcq",
    "prompt": "Si une quantité de gaz est comprimée lentement jusqu'à la moitié de son volume initial à température constante, alors :",
    "options": [
-    "la pression du gaz va doubler",
     "la masse du gaz va doubler",
     "la densité du gaz diminue de moitié",
-    "la pression du gaz sera réduite de moitié"
+    "la pression du gaz sera réduite de moitié",
+    "la pression du gaz va doubler"
    ],
    "answer": "la pression du gaz va doubler",
    "generated": true,
@@ -2258,9 +2258,9 @@
    "format": "mcq",
    "prompt": "Un litre de gaz à 10 °C est chauffé à 293 °C à pression constante. Son volume devient :",
    "options": [
-    "2 L",
+    "3 L",
     "1,5 L",
-    "3 L"
+    "2 L"
    ],
    "answer": "2 L",
    "generated": true,
@@ -2273,8 +2273,8 @@
    "format": "mcq",
    "prompt": "Une quantité d'oxygène occupe 760 cm³ sous une pression de 84 cm Hg à 91 °C. Son volume aux conditions normales (0 °C, 76 cm Hg) est :",
    "options": [
-    "630 cm³",
     "760 cm³",
+    "630 cm³",
     "900 cm³"
    ],
    "answer": "630 cm³",
