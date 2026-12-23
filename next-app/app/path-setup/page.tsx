@@ -6,7 +6,7 @@ import { doc, serverTimestamp, updateDoc } from 'firebase/firestore';
 import { ACADEMIC_STAGES, findAcademicStage } from '../../../src/data/academicStages';
 import {
   BAC_SPECS, BAC_TRACKS, FIQH_MADHHABS, LANG_TRACKS, RELIGIOUS_EDUCATION,
-  SECOND_LANGUAGES, STREAMS_BY_STAGE, patchPath, type ChoiceOption, type PathDraft
+  SECOND_LANGUAGES, STREAMS_BY_STAGE, STUDY_LANGUAGES, patchPath, type ChoiceOption, type PathDraft
 } from '../../../src/data/academicPath';
 import { getCurrentAuthUser } from '../../../src/lib/authService';
 import { effectivePlan } from '../../../src/lib/plans';
@@ -90,6 +90,7 @@ function Editor({ initialStage, initialPath, student, uid, canSave }: {
         {system === 'azhar' && <SelectField label="مذهب الفقه" value={path.fiqhMadhhab} options={FIQH_MADHHABS} onChange={value => update({ fiqhMadhhab: (value || undefined) as PathDraft['fiqhMadhhab'] })} />}
         {system === 'baccalaureate' && <SelectField label="مسار البكالوريا" value={path.bacTrack} options={BAC_TRACKS} onChange={value => update({ bacTrack: (value || undefined) as PathDraft['bacTrack'] })} />}
         {system === 'baccalaureate' && path.bacTrack && <SelectField label="مادة التخصص" value={path.bacSpecialization} options={BAC_SPECS[path.bacTrack]} onChange={value => update({ bacSpecialization: value || undefined })} />}
+        {path.languageTrack === 'languages' && <SelectField label="لغة الدراسة" empty="مش محددة" value={path.studyLanguage} options={STUDY_LANGUAGES} onChange={value => update({ studyLanguage: (value || undefined) as PathDraft['studyLanguage'] })} />}
         {showLanguage && <SelectField label="اللغة التانية" value={path.secondLanguage} options={SECOND_LANGUAGES} onChange={value => update({ secondLanguage: value || undefined })} />}
         <SelectField label="التربية الدينية" empty="مش محدد" value={path.religiousEducation} options={RELIGIOUS_EDUCATION} onChange={value => update({ religiousEducation: (value || undefined) as PathDraft['religiousEducation'] })} />
       </fieldset>
@@ -99,7 +100,7 @@ function Editor({ initialStage, initialPath, student, uid, canSave }: {
       {feedback && <p role={feedback.ok ? 'status' : 'alert'} className={feedback.ok ? 'text-xs text-emerald-700' : 'text-xs text-rose-700'}>{feedback.text}</p>}
       {system === 'baccalaureate' && stageId !== 'sec-2' && <p className="text-[11px] text-slate-600">مفيش بنوك للبكالوريا في المرحلة دي حاليًا.</p>}
     </form>
-    <StudentQuestionsList stageId={stageId} system={system} languageTrack={path.languageTrack ?? null} secondLanguage={showLanguage ? path.secondLanguage : null}
+    <StudentQuestionsList stageId={stageId} system={system} languageTrack={path.languageTrack ?? null} studyLanguage={path.studyLanguage ?? null} secondLanguage={showLanguage ? path.secondLanguage : null}
       bacTrack={system === 'baccalaureate' ? path.bacTrack : null} religiousEducation={path.religiousEducation}
       subjectIds={student?.studyProfile?.subjectIds ?? []} plan={student ? effectivePlan(student) : 'Free'} />
   </div>;

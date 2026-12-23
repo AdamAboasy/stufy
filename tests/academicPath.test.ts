@@ -40,9 +40,12 @@ test('changing system clears dependent answers', () => {
 test('second language is required for every school stage, not for university', () => {
   assert.equal(firstMissingQuestion('prep-1', { languageTrack: 'arabic', system: 'general' }), 'secondLanguage');
   assert.equal(firstMissingQuestion('university', { languageTrack: 'arabic', system: 'general' }), null);
-  assert.deepEqual(finalizePath('prep-2', { languageTrack: 'languages', system: 'general', secondLanguage: 'french' }), {
-    languageTrack: 'languages', system: 'general', secondLanguage: 'french'
-  });
+  assert.deepEqual(
+    finalizePath('prep-2', { languageTrack: 'languages', studyLanguage: 'french', system: 'general', secondLanguage: 'french' }),
+    { languageTrack: 'languages', studyLanguage: 'french', system: 'general', secondLanguage: 'french' }
+  );
+  // طالب «لغات» لازم يحدد لغة دراسته (آدم ١٦/١٢) — من غيرها المسار ناقص
+  assert.equal(finalizePath('prep-2', { languageTrack: 'languages', system: 'general', secondLanguage: 'french' }), null);
   assert.equal(finalizePath('prep-2', { languageTrack: 'languages', system: 'general' }), null);
 });
 
@@ -54,4 +57,29 @@ test('azhar asks for the fiqh madhhab, others drop it', () => {
   assert.equal(ok?.fiqhMadhhab, 'maliki');
   assert.equal(sanitizePath('prep-1', { system: 'general', fiqhMadhhab: 'maliki' }).fiqhMadhhab, undefined);
   assert.equal(patchPath('prep-1', { system: 'azhar', fiqhMadhhab: 'maliki' }, { system: 'general' }).fiqhMadhhab, undefined);
+});
+
+test('لغة الدراسة: بتتسأل لطالب «لغات» بس وبتتشال لو لغته عربي', () => {
+  assert.deepEqual(
+    requiredQuestions('sec-3', { languageTrack: 'languages', system: 'general' }),
+    ['languageTrack', 'studyLanguage', 'system', 'generalStream', 'secondLanguage']
+  );
+  assert.deepEqual(
+    requiredQuestions('sec-3', { languageTrack: 'arabic', system: 'general' }),
+    ['languageTrack', 'system', 'generalStream', 'secondLanguage']
+  );
+
+  const kept = sanitizePath('sec-3', { languageTrack: 'languages', studyLanguage: 'french', system: 'general', generalStream: 'science' });
+  assert.equal(kept.studyLanguage, 'french');
+
+  const dropped = sanitizePath('sec-3', { languageTrack: 'arabic', studyLanguage: 'french', system: 'general', generalStream: 'science' });
+  assert.equal(dropped.studyLanguage, undefined);
+
+  const bogus = sanitizePath('sec-3', { languageTrack: 'languages', studyLanguage: 'german' as never, system: 'general' });
+  assert.equal(bogus.studyLanguage, undefined);
+
+  const out = finalizePath('sec-3', {
+    languageTrack: 'languages', studyLanguage: 'english', system: 'general', generalStream: 'science', secondLanguage: 'french'
+  });
+  assert.equal(out?.studyLanguage, 'english');
 });

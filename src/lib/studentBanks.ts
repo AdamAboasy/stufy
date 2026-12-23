@@ -29,14 +29,14 @@
  *    حقل للغة الأولى في التطبيق، وتخمين «إنجليزي» بيدّي طالب فرنساوي كتب
  *    إنجليزي — نفس العيب اللي بنصلحه. النسخة اللي لغتها مش لغة كتاب
  *    (`any`/`ext`) مش نسخة لغوية، فبتفضل زي ما هي. `languageTrack` الغايب
- *    (حساب قديم قبل سؤال اللغة) = من غير فلتر: مفيش نسخة بتختفي من حد.
+ *    (حساب قديم قبل سؤال اللغة) = **عربي**، زي `system` الغايب = عام.
  *
  * مادة في المنهج ومالهاش بنك (زي `geology` في تالتة علمي، و`english` في تالتة،
  * و`religion-islamic` في تالتة) مش بتزوّد حاجة ومش بتخفي حد: بتتشال من النتيجة
  * لوحدها والباقي بيفضل ظاهر.
  */
 import type { BankMeta } from './questionIndex.ts';
-import type { LanguageTrack } from '../types/index.ts';
+import type { LanguageTrack, StudyLanguage } from '../types/index.ts';
 import { filterBanksByReligion } from '../data/academicPath.ts';
 
 export type EducationSystemKey = 'general' | 'azhar' | 'baccalaureate';
@@ -105,8 +105,10 @@ export interface StudentBankFilter {
   stageId?: string | null;
   /** `AcademicPath.system` */
   system?: EducationSystemKey | null;
-  /** `AcademicPath.languageTrack` — لغة دراسة الطالب (لغات / عربي) */
+  /** `AcademicPath.languageTrack` — لغات ولا عربي */
   languageTrack?: LanguageTrack | null;
+  /** `AcademicPath.studyLanguage` — لغة دراسة طالب «لغات» (إنجليزي/فرنساوي) */
+  studyLanguage?: StudyLanguage | null;
   /** `AcademicPath.secondLanguage` */
   secondLanguage?: string | null;
   /** `AcademicPath.bacTrack` */
@@ -152,6 +154,16 @@ const BOOK_LANGUAGE_ORDER: Partial<Record<LanguageTrack, string[]>> = {
   arabic: ['ar', 'en', 'fr']
 };
 
+/**
+ * ترتيب نسخ المادة حسب لغة الدراسة المسجّلة لطالب «لغات»: الإنجليزي بياخد
+ * الإنجليزي، والفرنساوي بياخد الفرنساوي، وبعد كده نسخة اللغة التانية (مادة
+ * مالهاش نسخة بلغته)، وأخيرًا العربي — عشان مفيش مادة تختفي.
+ */
+const STUDY_LANGUAGE_ORDER: Record<StudyLanguage, string[]> = {
+  english: ['en', 'fr', 'ar'],
+  french: ['fr', 'en', 'ar']
+};
+
 /** لغات الكتاب اللي بتتكرر بيها نسخ المادة (`any`/`ext` مش نسخة لغوية) */
 const BOOK_LANGUAGES: string[] = ['ar', 'en', 'fr'];
 
@@ -162,14 +174,22 @@ const BOOK_LANGUAGES: string[] = ['ar', 'en', 'fr'];
  * تلات مرات (عربي/إنجليزي/فرنسي)، وكل نسخة ليها نفس الدروس. البادئة والمرحلة
  * والمادة هي هوية المادة، واللغة هي اللي بتختار النسخة.
  *
- * لغة غايبة أو من غير ترتيب («لغات» حاليًا) = مفيش فلتر (زي `system` الغايب =
- * عام بالظبط: الغياب مش فلتر).
+ * لغة غايبة = عربي (زي `system` الغايب = عام). «لغات» من غير لغة دراسة مسجّلة =
+ * مفيش فلتر لحد ما الطالب يختارها.
  */
 export const filterBanksByLanguage = (
   banks: BankMeta[],
-  languageTrack?: LanguageTrack | null
+  languageTrack?: LanguageTrack | null,
+  studyLanguage?: StudyLanguage | null
 ): BankMeta[] => {
-  const order = languageTrack ? BOOK_LANGUAGE_ORDER[languageTrack] : null;
+  // لغة الدراسة المسجّلة أولًا (طالب «لغات»)، وبعدها ترتيب لغة المسار.
+  // `languageTrack` الفاضي = عربي، زي `system` الفاضي = عام بالظبط: أغلب
+  // الحسابات القديمة اتفتحت قبل سؤال اللغة، ولو سيبناها من غير فلتر بتشوف
+  // نفس المادة تلات مرات — وده اللي آدم بلّغ عنه ٢٣/١٢ مساءً.
+  const order =
+    (studyLanguage ? STUDY_LANGUAGE_ORDER[studyLanguage] : null) ??
+    BOOK_LANGUAGE_ORDER[languageTrack ?? 'arabic'] ??
+    null;
   if (!order) return banks;
 
   const groups = new Map<string, BankMeta[]>();
@@ -243,5 +263,5 @@ export const banksForStudent = (banks: BankMeta[], filter: StudentBankFilter): B
 
   // لغة الكتاب: نسخة واحدة لكل مادة، وآخر خطوة بعد كل الفلاتر عشان ما توسّعش
   // اللي قبلها وما تختارش نسخة لمادة اتشالت أصلًا.
-  return filterBanksByLanguage(picked, filter.languageTrack);
+  return filterBanksByLanguage(picked, filter.languageTrack, filter.studyLanguage);
 };

@@ -267,6 +267,8 @@ export interface ActivationHistoryItem {
  * (لغات/عربي • عام/أزهر/بكالوريا • الشعبة • مسار وتخصص البكالوريا)
  * ============================================================ */
 export type LanguageTrack = 'languages' | 'arabic';
+/** لغة دراسة طالب «لغات» — بتحدد نسخة كتاب المادة (إنجليزي/فرنساوي) */
+export type StudyLanguage = 'english' | 'french';
 export type EducationSystem = 'general' | 'azhar' | 'baccalaureate';
 /** شعبة العام: تانية ثانوي = أدبي/علمي — تالتة = علوم/رياضة/أدبي */
 export type GeneralStream = 'literary' | 'science' | 'science-math';
@@ -277,6 +279,8 @@ export type ReligiousEducation = 'islamic' | 'christian';
 export interface AcademicPath {
   /** لغات ولا عربي */
   languageTrack: LanguageTrack;
+  /** لغة الدراسة لطالب «لغات» بس (إنجليزي/فرنساوي). «عربي» لغته ar تلقائي */
+  studyLanguage?: StudyLanguage;
   /** عام / أزهر (+ بكالوريا في تانية وتالتة ثانوي) */
   system: EducationSystem;
   /** شعبة العام (تانية/تالتة ثانوي + عام) */

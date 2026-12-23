@@ -1,7 +1,7 @@
 import { findAcademicStage } from '../../../src/data/academicStages';
 import {
   BAC_SPECS, BAC_TRACKS, FIQH_MADHHABS, LANG_TRACKS, RELIGIOUS_EDUCATION,
-  SECOND_LANGUAGES, STREAMS_BY_STAGE, sanitizePath, type ChoiceOption, type PathDraft
+  SECOND_LANGUAGES, STREAMS_BY_STAGE, STUDY_LANGUAGES, sanitizePath, type ChoiceOption, type PathDraft
 } from '../../../src/data/academicPath';
 import type { AcademicPath } from '../../../src/types';
 import { availableSystemsFor } from './path-filter';
@@ -13,6 +13,7 @@ export function cleanNextPath(stageId: string, draft: PathDraft): PathDraft {
   const clean = sanitizePath(stageId, draft);
   if (!hasSecondLanguage(clean) || !allowed(SECOND_LANGUAGES, clean.secondLanguage)) delete clean.secondLanguage;
   if (!allowed(LANG_TRACKS, clean.languageTrack)) delete clean.languageTrack;
+  if (clean.languageTrack !== 'languages' || !allowed(STUDY_LANGUAGES, clean.studyLanguage)) delete clean.studyLanguage;
   for (const key of Object.keys(clean) as Array<keyof PathDraft>) {
     if (clean[key] === undefined) delete clean[key];
   }
@@ -22,6 +23,7 @@ export function cleanNextPath(stageId: string, draft: PathDraft): PathDraft {
 export function missingNextPathField(stageId: string, draft: PathDraft) {
   const path = cleanNextPath(stageId, draft);
   if (!path.languageTrack) return 'لغة الدراسة';
+  if (path.languageTrack === 'languages' && !allowed(STUDY_LANGUAGES, path.studyLanguage)) return 'لغة الدراسة (إنجليزي/فرنساوي)';
   if (!path.system) return 'النظام';
   if (path.system === 'general' && STREAMS_BY_STAGE[stageId] && !path.generalStream) return 'الشعبة';
   if (path.system === 'azhar' && !allowed(FIQH_MADHHABS, path.fiqhMadhhab)) return 'مذهب الفقه';
@@ -47,7 +49,9 @@ export function previewPath(params: Pick<URLSearchParams, 'get'>) {
   const system = availableSystemsFor(stageId).find(candidate => candidate === params.get('system')) || 'general';
   const religion = RELIGIOUS_EDUCATION.find(option => option.v === params.get('religion'))?.v;
   const draft: PathDraft = {
-    languageTrack: 'arabic', system,
+    languageTrack: params.get('lt') === 'languages' ? 'languages' : 'arabic',
+    studyLanguage: (params.get('study') === 'french' ? 'french' : params.get('study') === 'english' ? 'english' : undefined) as PathDraft['studyLanguage'],
+    system,
     generalStream: (params.get('stream') || 'science') as PathDraft['generalStream'],
     bacTrack: (params.get('track') || 'medicine-life') as PathDraft['bacTrack'],
     bacSpecialization: params.get('spec') || 'math',
