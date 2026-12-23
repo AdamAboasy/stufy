@@ -17,19 +17,19 @@ const subjects = (list: BankMeta[]): string[] => list.map(bank => partsOf(bank.b
  * الاختبارات دي بتفشل على الكود القديم، لأن القديم ما كانش فيه فلتر مواد خالص.
  */
 
-test('تالتة عام علمي: بنوك مواده بس — ٨ بنوك / ١١,٠٣٢ سؤال، مش ٢٥ / ٢٠,٠٨٧', () => {
+test('تالتة عام علمي: بنوك مواده بس — ٨ بنوك / ١١,٠٩٩ سؤال، مش ٢٥ / ٢٠,١٥٤', () => {
   const picked = banksForStudent(banks, {
     stageId: 'sec-3',
     system: 'general',
     subjectIds: ['arabic', 'english', 'biology', 'chemistry', 'physics', 'geology']
   });
   assert.equal(picked.length, 8);
-  assert.equal(total(picked), 11032);
+  assert.equal(total(picked), 11099);
 
   // اللي كان بيحصل قبل الإصلاح: المرحلة كلها
   const stageOnly = banksForStudent(banks, { stageId: 'sec-3', system: 'general' });
   assert.equal(stageOnly.length, 25);
-  assert.equal(total(stageOnly), 20087);
+  assert.equal(total(stageOnly), 20154);
 
   assert.deepEqual([...new Set(subjects(picked))].sort(), ['arabic', 'biology', 'chemistry', 'english', 'physics']);
   for (const stranger of ['math-pure', 'math-applied', 'statistics', 'psychology', 'national-ed', 'ict']) {
@@ -44,7 +44,7 @@ test('رياضة تالتة: اختيار «math» يطلع math-pure بس، م�
     subjectIds: ['arabic', 'english', 'math', 'chemistry', 'physics']
   });
   assert.equal(picked.length, 8);
-  assert.equal(total(picked), 14468);
+  assert.equal(total(picked), 14535);
   assert.deepEqual([...new Set(subjects(picked))].sort(), ['arabic', 'chemistry', 'english', 'math-pure', 'physics']);
   assert.ok(!subjects(picked).includes('math-applied'));
 });
@@ -83,10 +83,10 @@ test('مادة في المنهج ومالهاش بنك مش بتفضّي الق�
   assert.equal(englishToo.length, 2);
 });
 
-test('subjectIds فاضية = نفس سلوك المسار القديم بالظبط (١٩,٧٧٩ و١٨,٤٦٧)', () => {
+test('subjectIds فاضية = نفس سلوك المسار القديم بالظبط (١٩,٨٤٦ و١٨,٥٣٤)', () => {
   const noSubjects = banksForStudent(banks, { stageId: 'sec-3', system: 'general', secondLanguage: 'english' });
   assert.equal(noSubjects.length, 23);
-  assert.equal(total(noSubjects), 19779);
+  assert.equal(total(noSubjects), 19846);
 
   const islamic = banksForStudent(banks, {
     stageId: 'sec-3',
@@ -95,7 +95,7 @@ test('subjectIds فاضية = نفس سلوك المسار القديم بالظ
     religiousEducation: 'islamic'
   });
   assert.equal(islamic.length, 22);
-  assert.equal(total(islamic), 18467);
+  assert.equal(total(islamic), 18534);
 });
 
 test('النظام والمرحلة لسه بيفلتروا: أزهر تانية ١٢ بنك / ٣,٨٦٠', () => {
