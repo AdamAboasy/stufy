@@ -8,10 +8,10 @@
    "format": "mcq",
    "prompt": "جميع العلاقات الآتية تكون فيها ص دالة في س ما عدا العلاقة:",
    "options": [
-    "ص = 3س + 1",
-    "ص = س2 - 4",
     "س = ص2 - 2",
-    "ص = حا س"
+    "ص = حا س",
+    "ص = س2 - 4",
+    "ص = 3س + 1"
    ],
    "answer": "س = ص2 - 2",
    "generated": true,
@@ -44,36 +44,6 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|math-pure|ar|0#4",
-   "lessonId": "g|sec-2|math-pure|ar|0",
-   "format": "mcq",
-   "prompt": "مجال الدالة د(س) = (س + 3) / (س2 - 5س + 6) هو:",
-   "options": [
-    "ح - {2، 3}",
-    "ح - {-3، -3}",
-    "ح - {2}"
-   ],
-   "answer": "ح - {2، 3}",
-   "generated": true,
-   "sourcePage": 6,
-   "source": "printed"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|0#5",
-   "lessonId": "g|sec-2|math-pure|ar|0",
-   "format": "mcq",
-   "prompt": "مجال الدالة د(س) = جذر(س2 - 4) هو:",
-   "options": [
-    "س ≥ 2",
-    "س ≤ -2 أو س ≥ 2",
-    "ح - ]-2، 2["
-   ],
-   "answer": "س ≤ -2 أو س ≥ 2",
-   "generated": true,
-   "sourcePage": 6,
-   "source": "printed"
-  },
-  {
    "id": "g|sec-2|math-pure|ar|0#6",
    "lessonId": "g|sec-2|math-pure|ar|0",
    "format": "blank",
@@ -90,25 +60,10 @@
    "prompt": "مجال الدالة د(س) = 1 / (س - 3) هو:",
    "options": [
     "ح - {3}",
-    "ح - {-4}",
-    "ح"
+    "ح",
+    "ح - {-4}"
    ],
    "answer": "ح - {3}",
-   "generated": true,
-   "sourcePage": 6,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|0#8",
-   "lessonId": "g|sec-2|math-pure|ar|0",
-   "format": "mcq",
-   "prompt": "مدى الدالة د(س) = س2 هو:",
-   "options": [
-    "[0، ∞[",
-    "]1، ∞[",
-    "ح"
-   ],
-   "answer": "[0، ∞[",
    "generated": true,
    "sourcePage": 6,
    "source": "authored"
@@ -119,8 +74,8 @@
    "format": "mcq",
    "prompt": "إذا كانت د(س) = س2 + 1 فإن د(-2) =",
    "options": [
-    "-2",
     "4",
+    "-2",
     "5"
    ],
    "answer": "5",
@@ -134,9 +89,9 @@
    "format": "mcq",
    "prompt": "مجال الدالة د(س) = جذر(س + 5) هو:",
    "options": [
-    "س ≤ -4",
+    "س ≥ 6",
     "س ≥ -5",
-    "س ≥ 6"
+    "س ≤ -4"
    ],
    "answer": "س ≥ -5",
    "generated": true,
@@ -160,8 +115,8 @@
    "prompt": "مدى الدالة د(س) = س2 + 2 هو:",
    "options": [
     "ح",
-    "[2، ∞[",
-    "[0، ∞["
+    "[0، ∞[",
+    "[2، ∞["
    ],
    "answer": "[2، ∞[",
    "generated": true,
@@ -174,9 +129,9 @@
    "format": "mcq",
    "prompt": "إذا كانت د(س) = 2س + 1، ر(س) = س - 3 فإن (د ∘ ر)(س) =",
    "options": [
-    "2س + 4",
     "2س - 2",
-    "2س - 5"
+    "2س - 5",
+    "2س + 4"
    ],
    "answer": "2س - 5",
    "generated": true,
@@ -199,8 +154,8 @@
    "format": "mcq",
    "prompt": "مجال الدالة د(س) = 1/س هو:",
    "options": [
-    "ح",
     "]0، ∞[",
+    "ح",
     "ح - {0}"
    ],
    "answer": "ح - {0}",
@@ -224,9 +179,9 @@
    "format": "mcq",
    "prompt": "إذا كانت د(س) = س2 - 1 فإن د(-3) =",
    "options": [
-    "8",
     "10",
-    "-9"
+    "-9",
+    "8"
    ],
    "answer": "8",
    "generated": true,
@@ -264,9 +219,9 @@
    "format": "mcq",
    "prompt": "عين مجال الدالة د(س) = (س + 3)/(س2 - 5س + 6).",
    "options": [
-    "ح - {-3، -3}",
     "ح - {2، 3}",
-    "ح - {3}"
+    "ح - {3}",
+    "ح - {-3، -3}"
    ],
    "answer": "ح - {2، 3}",
    "generated": true,
@@ -280,8 +235,8 @@
    "prompt": "عين مجال الدالة د(س) = (س + 1)/(س + 1).",
    "options": [
     "ح",
-    "ح - {-1}",
-    "ح - {2}"
+    "ح - {2}",
+    "ح - {-1}"
    ],
    "answer": "ح - {-1}",
    "generated": true,
@@ -295,8 +250,8 @@
    "prompt": "عين مجال الدالة د(س) = جذر(س - 2).",
    "options": [
     "]3، ∞[",
-    "[2، ∞[",
-    "]-∞، 1]"
+    "]-∞، 1]",
+    "[2، ∞["
    ],
    "answer": "[2، ∞[",
    "generated": true,
@@ -309,8 +264,8 @@
    "format": "mcq",
    "prompt": "عين مجال الدالة د(س) = جذر(4 - س2).",
    "options": [
-    "[-2، 2]",
     "]-3، 2[",
+    "[-2، 2]",
     "[0، 2]"
    ],
    "answer": "[-2، 2]",
@@ -324,9 +279,9 @@
    "format": "mcq",
    "prompt": "عين مجال الدالة د(س) = 2س/(2س - 1).",
    "options": [
-    "ح - {2}",
+    "ح",
     "ح - {1/2}",
-    "ح"
+    "ح - {2}"
    ],
    "answer": "ح - {1/2}",
    "generated": true,
@@ -354,9 +309,9 @@
    "format": "mcq",
    "prompt": "إذا كان د1(س) = 3س - 1 ومجالها ح، د2(س) = 2س + 4 ومجالها [-2، 3]، فأوجد (د1 + د2)(س) ومجالها.",
    "options": [
-    "س - 5، مجالها [-2، 3]",
     "5س + 3، مجالها ح",
-    "5س + 3، مجالها [-2، 3]"
+    "5س + 3، مجالها [-2، 3]",
+    "س - 5، مجالها [-2، 3]"
    ],
    "answer": "5س + 3، مجالها [-2، 3]",
    "generated": true,
@@ -369,9 +324,9 @@
    "format": "mcq",
    "prompt": "إذا كان د1(س) = 3س - 1 ومجالها ح، د2(س) = 2س + 4 ومجالها [-2، 3]، فأوجد (د1 - د2)(س).",
    "options": [
+    "5س + 3",
     "-س + 6",
-    "س - 5",
-    "5س + 3"
+    "س - 5"
    ],
    "answer": "س - 5",
    "generated": true,
@@ -384,8 +339,8 @@
    "format": "mcq",
    "prompt": "إذا كان د1(س) = س + 2 ومجالها [3، 4]، د2(س) = س2 + 2س ومجالها [-1، 3]، فما مجال (د1 + د2)؟",
    "options": [
-    "{3}",
     "[3، 4]",
+    "{3}",
     "[-1، 4]"
    ],
    "answer": "{3}",
@@ -399,9 +354,9 @@
    "format": "mcq",
    "prompt": "إذا كان د(س) = 3س + 1، ر(س) = س2 - 5، ق(س) = س2، فأوجد (د ∘ ر)(2).",
    "options": [
+    "-2",
     "-8",
-    "3",
-    "-2"
+    "3"
    ],
    "answer": "-2",
    "generated": true,
@@ -414,9 +369,9 @@
    "format": "mcq",
    "prompt": "إذا كان د(س) = 3س + 1، ر(س) = س2 - 5، فأوجد (ر ∘ د)(-3).",
    "options": [
-    "49",
     "-60",
-    "59"
+    "59",
+    "49"
    ],
    "answer": "59",
    "generated": true,
@@ -429,9 +384,9 @@
    "format": "mcq",
    "prompt": "إذا كان د(س) = 3س + 1، ر(س) = س2 - 5، ق(س) = س2، فأوجد (ر ∘ ق)(1).",
    "options": [
-    "-4",
+    "-5",
     "3",
-    "-5"
+    "-4"
    ],
    "answer": "-4",
    "generated": true,
@@ -444,8 +399,8 @@
    "format": "mcq",
    "prompt": "إذا كان د(س) = 3س + 1، ق(س) = س2، فأوجد (ق ∘ د)(-2).",
    "options": [
-    "16",
     "25",
+    "16",
     "-26"
    ],
    "answer": "25",
@@ -459,9 +414,9 @@
    "format": "mcq",
    "prompt": "إذا كان د(س) = 1/س، ر(س) = س + 3، فأوجد (د ∘ ر)(س) ومجالها.",
    "options": [
-    "1/س + 3، ح - {0}",
     "(س + 3)/س، ح - {0}",
-    "1/(س + 3)، ح - {-3}"
+    "1/(س + 3)، ح - {-3}",
+    "1/س + 3، ح - {0}"
    ],
    "answer": "1/(س + 3)، ح - {-3}",
    "generated": true,
@@ -474,8 +429,8 @@
    "format": "mcq",
    "prompt": "إذا كان د(س) = 1/س، ر(س) = س + 3، فأوجد (ر ∘ د)(س) ومجالها.",
    "options": [
-    "3/س، ح - {0}",
     "1/(س + 3)، ح - {-3}",
+    "3/س، ح - {0}",
     "1/س + 3، ح - {0}"
    ],
    "answer": "1/س + 3، ح - {0}",
@@ -484,34 +439,14 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|math-pure|ar|0#36",
-   "lessonId": "g|sec-2|math-pure|ar|0",
-   "format": "blank",
-   "prompt": "إذا كان د(س) = 3س + 1، ر(س) = س² - 5 فإن (د ∘ ر)(2) = ______.",
-   "answer": "-2",
-   "generated": true,
-   "sourcePage": 6,
-   "source": "printed"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|0#37",
-   "lessonId": "g|sec-2|math-pure|ar|0",
-   "format": "blank",
-   "prompt": "إذا كان د(س) = 3س + 1، ر(س) = س² - 5 فإن (ر ∘ د)(-3) = ______.",
-   "answer": "59",
-   "generated": true,
-   "sourcePage": 6,
-   "source": "printed"
-  },
-  {
    "id": "g|sec-2|math-pure|ar|0#38",
    "lessonId": "g|sec-2|math-pure|ar|0",
    "format": "mcq",
    "prompt": "مجال الدالة د(س) = (س + 3) / (س² - 5س + 6) هو:",
    "options": [
+    "ح - {2}",
     "ح - {-3، -3}",
-    "ح - {2، 3}",
-    "ح - {2}"
+    "ح - {2، 3}"
    ],
    "answer": "ح - {2، 3}",
    "generated": true,
@@ -540,223 +475,13 @@
    "prompt": "مدى الدالة د(س) = س² هو:",
    "options": [
     "]1، ∞[",
-    "[0، ∞[",
-    "ح"
+    "ح",
+    "[0، ∞["
    ],
    "answer": "[0، ∞[",
    "generated": true,
    "sourcePage": 6,
    "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|0#41",
-   "lessonId": "g|sec-2|math-pure|ar|0",
-   "format": "mcq",
-   "prompt": "إذا كانت د(س) = س² + 1 فإن د(-2) =",
-   "options": [
-    "4",
-    "5",
-    "-2"
-   ],
-   "answer": "5",
-   "generated": true,
-   "sourcePage": 6,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|0#42",
-   "lessonId": "g|sec-2|math-pure|ar|0",
-   "format": "blank",
-   "prompt": "إذا كانت د(س) = س² - 3 فإن د(4) = ______.",
-   "answer": "13",
-   "generated": true,
-   "sourcePage": 6,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|0#43",
-   "lessonId": "g|sec-2|math-pure|ar|0",
-   "format": "mcq",
-   "prompt": "مدى الدالة د(س) = س² + 2 هو:",
-   "options": [
-    "[2، ∞[",
-    "ح",
-    "[0، ∞["
-   ],
-   "answer": "[2، ∞[",
-   "generated": true,
-   "sourcePage": 6,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|0#44",
-   "lessonId": "g|sec-2|math-pure|ar|0",
-   "format": "blank",
-   "prompt": "إذا كانت د(س) = س² و ر(س) = س + 1 فإن (د ∘ ر)(2) = ______.",
-   "answer": "9",
-   "generated": true,
-   "sourcePage": 6,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|0#45",
-   "lessonId": "g|sec-2|math-pure|ar|0",
-   "format": "blank",
-   "prompt": "إذا كانت د(س) = 3س فإن د⁻¹(س) = ______.",
-   "answer": "س/3",
-   "generated": true,
-   "sourcePage": 6,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|0#46",
-   "lessonId": "g|sec-2|math-pure|ar|0",
-   "format": "mcq",
-   "prompt": "إذا كانت د(س) = س² - 1 فإن د(-3) =",
-   "options": [
-    "10",
-    "8",
-    "-9"
-   ],
-   "answer": "8",
-   "generated": true,
-   "sourcePage": 6,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|0#47",
-   "lessonId": "g|sec-2|math-pure|ar|0",
-   "format": "mcq",
-   "prompt": "عين مجال الدالة د(س) = (س + 3)/(س² - 5س + 6).",
-   "options": [
-    "ح - {3}",
-    "ح - {2، 3}",
-    "ح - {-3، -3}"
-   ],
-   "answer": "ح - {2، 3}",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "printed"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|0#48",
-   "lessonId": "g|sec-2|math-pure|ar|0",
-   "format": "mcq",
-   "prompt": "عين مجال الدالة د(س) = جذر(4 - س²).",
-   "options": [
-    "]-3، 2[",
-    "[0، 2]",
-    "[-2، 2]"
-   ],
-   "answer": "[-2، 2]",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "printed"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|0#49",
-   "lessonId": "g|sec-2|math-pure|ar|0",
-   "format": "mcq",
-   "prompt": "إذا كان د₁(س) = 3س - 1 ومجالها ح، د₂(س) = 2س + 4 ومجالها [-2، 3]، فأوجد (د₁ + د₂)(س) ومجالها.",
-   "options": [
-    "5س + 3، مجالها [-2، 3]",
-    "س - 5، مجالها [-2، 3]",
-    "5س + 3، مجالها ح"
-   ],
-   "answer": "5س + 3، مجالها [-2، 3]",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "printed"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|0#50",
-   "lessonId": "g|sec-2|math-pure|ar|0",
-   "format": "mcq",
-   "prompt": "إذا كان د₁(س) = 3س - 1 ومجالها ح، د₂(س) = 2س + 4 ومجالها [-2، 3]، فأوجد (د₁ - د₂)(س).",
-   "options": [
-    "-س + 6",
-    "س - 5",
-    "5س + 3"
-   ],
-   "answer": "س - 5",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "printed"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|0#51",
-   "lessonId": "g|sec-2|math-pure|ar|0",
-   "format": "mcq",
-   "prompt": "إذا كان د₁(س) = س + 2 ومجالها [3، 4]، د₂(س) = س² + 2س ومجالها [-1، 3]، فما مجال (د₁ + د₂)؟",
-   "options": [
-    "[-1، 4]",
-    "{3}",
-    "[3، 4]"
-   ],
-   "answer": "{3}",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "printed"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|0#52",
-   "lessonId": "g|sec-2|math-pure|ar|0",
-   "format": "mcq",
-   "prompt": "إذا كان د(س) = 3س + 1، ر(س) = س² - 5، ق(س) = س²، فأوجد (د ∘ ر)(2).",
-   "options": [
-    "3",
-    "-2",
-    "-8"
-   ],
-   "answer": "-2",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "printed"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|0#53",
-   "lessonId": "g|sec-2|math-pure|ar|0",
-   "format": "mcq",
-   "prompt": "إذا كان د(س) = 3س + 1، ر(س) = س² - 5، فأوجد (ر ∘ د)(-3).",
-   "options": [
-    "59",
-    "49",
-    "-60"
-   ],
-   "answer": "59",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "printed"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|0#54",
-   "lessonId": "g|sec-2|math-pure|ar|0",
-   "format": "mcq",
-   "prompt": "إذا كان د(س) = 3س + 1، ر(س) = س² - 5، ق(س) = س²، فأوجد (ر ∘ ق)(1).",
-   "options": [
-    "3",
-    "-4",
-    "-5"
-   ],
-   "answer": "-4",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "printed"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|0#55",
-   "lessonId": "g|sec-2|math-pure|ar|0",
-   "format": "mcq",
-   "prompt": "إذا كان د(س) = 3س + 1، ق(س) = س²، فأوجد (ق ∘ د)(-2).",
-   "options": [
-    "16",
-    "-26",
-    "25"
-   ],
-   "answer": "25",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "printed"
   },
   {
    "id": "g|sec-2|math-pure|ar|1#1",
@@ -765,40 +490,10 @@
    "prompt": "الدالة د(س) = س2 تكون على الفترة ]0، ∞[ :",
    "options": [
     "تناقصية",
-    "تزايدية",
-    "ثابتة"
+    "ثابتة",
+    "تزايدية"
    ],
    "answer": "تزايدية",
-   "generated": true,
-   "sourcePage": 13,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|1#2",
-   "lessonId": "g|sec-2|math-pure|ar|1",
-   "format": "mcq",
-   "prompt": "الدالة د(س) = س2 دالة زوجية لأن د(-س) =",
-   "options": [
-    "د(س)",
-    "1/د(س)",
-    "لا شيء مما سبق"
-   ],
-   "answer": "د(س)",
-   "generated": true,
-   "sourcePage": 13,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|1#3",
-   "lessonId": "g|sec-2|math-pure|ar|1",
-   "format": "mcq",
-   "prompt": "الدالة د(س) = س3 هي دالة:",
-   "options": [
-    "فردية",
-    "زوجية",
-    "ليست زوجية ولا فردية"
-   ],
-   "answer": "فردية",
    "generated": true,
    "sourcePage": 13,
    "source": "authored"
@@ -809,21 +504,6 @@
    "format": "blank",
    "prompt": "الدالة د(س) = |س| دالة ______.",
    "answer": "زوجية",
-   "generated": true,
-   "sourcePage": 13,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|1#5",
-   "lessonId": "g|sec-2|math-pure|ar|1",
-   "format": "mcq",
-   "prompt": "الدالة د(س) = س2 - 2س تكون متناقصة على الفترة:",
-   "options": [
-    "]-∞، 1[",
-    "ح",
-    "]2، ∞["
-   ],
-   "answer": "]-∞، 1[",
    "generated": true,
    "sourcePage": 13,
    "source": "authored"
@@ -844,35 +524,10 @@
    "format": "mcq",
    "prompt": "الدالة الثابتة د(س) = 5 هي دالة:",
    "options": [
-    "زوجية",
-    "فردية",
-    "ليست زوجية ولا فردية"
-   ],
-   "answer": "زوجية",
-   "generated": true,
-   "sourcePage": 13,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|1#8",
-   "lessonId": "g|sec-2|math-pure|ar|1",
-   "format": "mcq",
-   "prompt": "الدالة د(س) = س2 + س هي دالة:",
-   "options": [
     "ليست زوجية ولا فردية",
     "زوجية",
     "فردية"
    ],
-   "answer": "ليست زوجية ولا فردية",
-   "generated": true,
-   "sourcePage": 13,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|1#9",
-   "lessonId": "g|sec-2|math-pure|ar|1",
-   "format": "blank",
-   "prompt": "الدالة د(س) = س4 دالة ______.",
    "answer": "زوجية",
    "generated": true,
    "sourcePage": 13,
@@ -899,9 +554,9 @@
    "format": "mcq",
    "prompt": "الدالة د(س) = س3 + س هي:",
    "options": [
-    "ليست زوجية ولا فردية",
     "زوجية",
-    "فردية"
+    "فردية",
+    "ليست زوجية ولا فردية"
    ],
    "answer": "فردية",
    "generated": true,
@@ -914,9 +569,9 @@
    "format": "mcq",
    "prompt": "إذا كانت د دالة فردية و د(2) = 6 فإن د(-2) = ______.",
    "options": [
+    "-6",
     "-9",
-    "-3",
-    "-6"
+    "-3"
    ],
    "answer": "-6",
    "generated": true,
@@ -930,8 +585,8 @@
    "prompt": "الدالة د(س) = 1/س هي:",
    "options": [
     "ليست زوجية ولا فردية",
-    "فردية",
-    "زوجية"
+    "زوجية",
+    "فردية"
    ],
    "answer": "فردية",
    "generated": true,
@@ -955,8 +610,8 @@
    "prompt": "الدالة د(س) = س2 + س + 1 هي:",
    "options": [
     "فردية",
-    "زوجية",
-    "ليست زوجية ولا فردية"
+    "ليست زوجية ولا فردية",
+    "زوجية"
    ],
    "answer": "ليست زوجية ولا فردية",
    "generated": true,
@@ -969,8 +624,8 @@
    "format": "mcq",
    "prompt": "تماثل منحنى الدالة الزوجية يكون حول:",
    "options": [
-    "محور الصادات",
     "محور السينات",
+    "محور الصادات",
     "نقطة الأصل"
    ],
    "answer": "محور الصادات",
@@ -984,26 +639,11 @@
    "format": "mcq",
    "prompt": "تماثل منحنى الدالة الفردية يكون حول:",
    "options": [
+    "محور السينات",
     "محور الصادات",
-    "نقطة الأصل",
-    "محور السينات"
+    "نقطة الأصل"
    ],
    "answer": "نقطة الأصل",
-   "generated": true,
-   "sourcePage": 13,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|1#18",
-   "lessonId": "g|sec-2|math-pure|ar|1",
-   "format": "mcq",
-   "prompt": "الدالة د(س) = س² تكون على الفترة ]0، ∞[ :",
-   "options": [
-    "تزايدية",
-    "تناقصية",
-    "ثابتة"
-   ],
-   "answer": "تزايدية",
    "generated": true,
    "sourcePage": 13,
    "source": "authored"
@@ -1015,8 +655,8 @@
    "prompt": "الدالة د(س) = س² دالة زوجية لأن د(-س) =",
    "options": [
     "د(س)",
-    "1/د(س)",
-    "لا شيء مما سبق"
+    "لا شيء مما سبق",
+    "1/د(س)"
    ],
    "answer": "د(س)",
    "generated": true,
@@ -1029,8 +669,8 @@
    "format": "mcq",
    "prompt": "الدالة د(س) = س³ هي دالة:",
    "options": [
-    "ليست زوجية ولا فردية",
     "زوجية",
+    "ليست زوجية ولا فردية",
     "فردية"
    ],
    "answer": "فردية",
@@ -1044,9 +684,9 @@
    "format": "mcq",
    "prompt": "الدالة د(س) = س² - 2س تكون متناقصة على الفترة:",
    "options": [
-    "]2، ∞[",
+    "ح",
     "]-∞، 1[",
-    "ح"
+    "]2، ∞["
    ],
    "answer": "]-∞، 1[",
    "generated": true,
@@ -1059,9 +699,9 @@
    "format": "mcq",
    "prompt": "الدالة د(س) = س² + س هي دالة:",
    "options": [
+    "زوجية",
     "فردية",
-    "ليست زوجية ولا فردية",
-    "زوجية"
+    "ليست زوجية ولا فردية"
    ],
    "answer": "ليست زوجية ولا فردية",
    "generated": true,
@@ -1074,61 +714,6 @@
    "format": "blank",
    "prompt": "الدالة د(س) = س⁴ دالة ______.",
    "answer": "زوجية",
-   "generated": true,
-   "sourcePage": 13,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|1#24",
-   "lessonId": "g|sec-2|math-pure|ar|1",
-   "format": "mcq",
-   "prompt": "الدالة د(س) = س² + 3س⁴ هي:",
-   "options": [
-    "ليست زوجية ولا فردية",
-    "زوجية",
-    "فردية"
-   ],
-   "answer": "زوجية",
-   "generated": true,
-   "sourcePage": 13,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|1#25",
-   "lessonId": "g|sec-2|math-pure|ar|1",
-   "format": "mcq",
-   "prompt": "الدالة د(س) = س³ + س هي:",
-   "options": [
-    "فردية",
-    "زوجية",
-    "ليست زوجية ولا فردية"
-   ],
-   "answer": "فردية",
-   "generated": true,
-   "sourcePage": 13,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|1#26",
-   "lessonId": "g|sec-2|math-pure|ar|1",
-   "format": "blank",
-   "prompt": "الدالة د(س) = س² - 4 دالة ______.",
-   "answer": "زوجية",
-   "generated": true,
-   "sourcePage": 13,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|1#27",
-   "lessonId": "g|sec-2|math-pure|ar|1",
-   "format": "mcq",
-   "prompt": "الدالة د(س) = س² + س + 1 هي:",
-   "options": [
-    "فردية",
-    "ليست زوجية ولا فردية",
-    "زوجية"
-   ],
-   "answer": "ليست زوجية ولا فردية",
    "generated": true,
    "sourcePage": 13,
    "source": "authored"
@@ -1154,9 +739,9 @@
    "format": "mcq",
    "prompt": "الدالة د(س) = 1/س تكون متناقصة على:",
    "options": [
-    "ح - {0}",
+    "ح",
     "]0، ∞[",
-    "ح"
+    "ح - {0}"
    ],
    "answer": "]0، ∞[",
    "generated": true,
@@ -1179,26 +764,11 @@
    "format": "mcq",
    "prompt": "إذا كانت د تزايدية على [1، 4] وكان د(1) = 2، د(4) = 10 فإن مدى د على هذه الفترة هو:",
    "options": [
-    "]3، 10[",
     "[2، 10]",
-    "[1، 4]"
+    "[1، 4]",
+    "]3، 10["
    ],
    "answer": "[2، 10]",
-   "generated": true,
-   "sourcePage": 21,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|2#5",
-   "lessonId": "g|sec-2|math-pure|ar|2",
-   "format": "mcq",
-   "prompt": "الدالة د(س) = س2 - 4س تتناقص على الفترة:",
-   "options": [
-    "]3، ∞[",
-    "ح",
-    "]-∞، 2["
-   ],
-   "answer": "]-∞، 2[",
    "generated": true,
    "sourcePage": 21,
    "source": "authored"
@@ -1209,21 +779,6 @@
    "format": "blank",
    "prompt": "الدالة د(س) = -2س + 5 دالة ______ على ح.",
    "answer": "تناقصية",
-   "generated": true,
-   "sourcePage": 21,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|2#7",
-   "lessonId": "g|sec-2|math-pure|ar|2",
-   "format": "mcq",
-   "prompt": "الدالة د(س) = س3 هي:",
-   "options": [
-    "متناقصة على ح",
-    "تزايدية على ح",
-    "تزايدية على ]0، ∞[ فقط"
-   ],
-   "answer": "تزايدية على ح",
    "generated": true,
    "sourcePage": 21,
    "source": "authored"
@@ -1244,21 +799,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|math-pure|ar|2#9",
-   "lessonId": "g|sec-2|math-pure|ar|2",
-   "format": "mcq",
-   "prompt": "الدالة د(س) = س2 - 6س تكون متناقصة على:",
-   "options": [
-    "]4، ∞[",
-    "ح",
-    "]-∞، 3["
-   ],
-   "answer": "]-∞، 3[",
-   "generated": true,
-   "sourcePage": 21,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-pure|ar|2#10",
    "lessonId": "g|sec-2|math-pure|ar|2",
    "format": "blank",
@@ -1274,9 +814,9 @@
    "format": "mcq",
    "prompt": "الدالة د(س) = -3س + 1 هي:",
    "options": [
-    "ثابتة",
     "تزايدية على ح",
-    "متناقصة على ح"
+    "متناقصة على ح",
+    "ثابتة"
    ],
    "answer": "متناقصة على ح",
    "generated": true,
@@ -1289,9 +829,9 @@
    "format": "mcq",
    "prompt": "الدالة د(س) = س2 + 2س تزايدية على:",
    "options": [
-    "]-1، ∞[",
+    "]-∞، -2[",
     "ح",
-    "]-∞، -2["
+    "]-1، ∞["
    ],
    "answer": "]-1، ∞[",
    "generated": true,
@@ -1329,9 +869,9 @@
    "format": "mcq",
    "prompt": "الدالة د(س) = |س + 1| تزايدية على:",
    "options": [
-    "ح",
+    "]-∞، -2[",
     "]-1، ∞[",
-    "]-∞، -2["
+    "ح"
    ],
    "answer": "]-1، ∞[",
    "generated": true,
@@ -1344,14 +884,16 @@
    "format": "mcq",
    "prompt": "الدالة د(س) = -س2 تزايدية على ______.",
    "options": [
-    "الأعداد الأكبر من صفر",
+    "كل الأعداد الحقيقية",
     "الأعداد الأقل من صفر",
-    "كل الأعداد الحقيقية"
+    "الأعداد الأكبر من صفر"
    ],
    "answer": "الأعداد الأقل من صفر",
    "generated": true,
    "sourcePage": 21,
-   "source": "authored"
+   "source": "authored",
+   "needsHumanReview": true,
+   "reviewNote": "تكرار بنص واحد وإجابتين مختلفتين — تحتاج حسم الإجابة"
   },
   {
    "id": "g|sec-2|math-pure|ar|2#17",
@@ -1359,9 +901,9 @@
    "format": "mcq",
    "prompt": "إذا كانت د متناقصة على ح فإن د(3) ______ د(5):",
    "options": [
-    "أكبر من",
+    "تساوي",
     "أصغر من",
-    "تساوي"
+    "أكبر من"
    ],
    "answer": "أكبر من",
    "generated": true,
@@ -1384,29 +926,14 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|math-pure|ar|2#19",
-   "lessonId": "g|sec-2|math-pure|ar|2",
-   "format": "mcq",
-   "prompt": "الدالة د(س) = -س² تكون تزايدية على الفترة:",
-   "options": [
-    "]1، ∞[",
-    "]-∞، 0[",
-    "ح"
-   ],
-   "answer": "]-∞، 0[",
-   "generated": true,
-   "sourcePage": 21,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-pure|ar|2#20",
    "lessonId": "g|sec-2|math-pure|ar|2",
    "format": "mcq",
    "prompt": "الدالة د(س) = س² - 4س تتناقص على الفترة:",
    "options": [
     "]3، ∞[",
-    "ح",
-    "]-∞، 2["
+    "]-∞، 2[",
+    "ح"
    ],
    "answer": "]-∞، 2[",
    "generated": true,
@@ -1419,8 +946,8 @@
    "format": "mcq",
    "prompt": "الدالة د(س) = س³ هي:",
    "options": [
-    "تزايدية على ]0، ∞[ فقط",
     "متناقصة على ح",
+    "تزايدية على ]0، ∞[ فقط",
     "تزايدية على ح"
    ],
    "answer": "تزايدية على ح",
@@ -1444,54 +971,14 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|math-pure|ar|2#23",
-   "lessonId": "g|sec-2|math-pure|ar|2",
-   "format": "mcq",
-   "prompt": "الدالة د(س) = س² + 2س تزايدية على:",
-   "options": [
-    "]-1، ∞[",
-    "]-∞، -2[",
-    "ح"
-   ],
-   "answer": "]-1، ∞[",
-   "generated": true,
-   "sourcePage": 21,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|2#24",
-   "lessonId": "g|sec-2|math-pure|ar|2",
-   "format": "blank",
-   "prompt": "الدالة د(س) = -س² تزايدية على ______.",
-   "answer": "]-∞، 0[",
-   "generated": true,
-   "sourcePage": 21,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|2#25",
-   "lessonId": "g|sec-2|math-pure|ar|2",
-   "format": "mcq",
-   "prompt": "الدالة د(س) = س³ + س على ح:",
-   "options": [
-    "تزايدية",
-    "متناقصة",
-    "ثابتة"
-   ],
-   "answer": "تزايدية",
-   "generated": true,
-   "sourcePage": 21,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-pure|ar|3#1",
    "lessonId": "g|sec-2|math-pure|ar|3",
    "format": "mcq",
    "prompt": "صورة منحنى الدالة د(س) بعد إزاحته لأعلى 3 وحدات هي:",
    "options": [
     "د(س) - 4",
-    "د(س + 2)",
-    "د(س) + 3"
+    "د(س) + 3",
+    "د(س + 2)"
    ],
    "answer": "د(س) + 3",
    "generated": true,
@@ -1504,9 +991,9 @@
    "format": "mcq",
    "prompt": "صورة منحنى الدالة د(س) بعد إزاحته لليسار وحدتين هي:",
    "options": [
+    "د(س + 2)",
     "د(س) + 1",
-    "د(س - 3)",
-    "د(س + 2)"
+    "د(س - 3)"
    ],
    "answer": "د(س + 2)",
    "generated": true,
@@ -1519,9 +1006,9 @@
    "format": "mcq",
    "prompt": "منحنى الدالة د(-س) هو انعكاس لمنحنى د(س) حول:",
    "options": [
-    "محور السينات",
     "محور الصادات",
-    "نقطة الأصل"
+    "نقطة الأصل",
+    "محور السينات"
    ],
    "answer": "محور الصادات",
    "generated": true,
@@ -1534,9 +1021,9 @@
    "format": "mcq",
    "prompt": "منحنى الدالة -د(س) هو انعكاس لمنحنى د(س) حول:",
    "options": [
-    "محور السينات",
     "محور الصادات",
-    "المستقيم س = 1"
+    "المستقيم س = 1",
+    "محور السينات"
    ],
    "answer": "محور السينات",
    "generated": true,
@@ -1569,9 +1056,9 @@
    "format": "mcq",
    "prompt": "تحويل د(س) إلى د(س) - 2 هو إزاحة:",
    "options": [
-    "لأسفل وحدتين",
     "لليمين وحدتين",
-    "لأعلى وحدتين"
+    "لأعلى وحدتين",
+    "لأسفل وحدتين"
    ],
    "answer": "لأسفل وحدتين",
    "generated": true,
@@ -1584,9 +1071,9 @@
    "format": "mcq",
    "prompt": "تحويل د(س) إلى د(س - 1) هو إزاحة:",
    "options": [
-    "لليمين وحدة واحدة",
     "لليسار وحدة واحدة",
-    "لأسفل وحدة واحدة"
+    "لأسفل وحدة واحدة",
+    "لليمين وحدة واحدة"
    ],
    "answer": "لليمين وحدة واحدة",
    "generated": true,
@@ -1599,9 +1086,9 @@
    "format": "mcq",
    "prompt": "منحنى د(س + 4) هو إزاحة لمنحنى د(س):",
    "options": [
+    "4 وحدات لليسار",
     "4 وحدات لأعلى",
-    "4 وحدات لليمين",
-    "4 وحدات لليسار"
+    "4 وحدات لليمين"
    ],
    "answer": "4 وحدات لليسار",
    "generated": true,
@@ -1624,9 +1111,9 @@
    "format": "mcq",
    "prompt": "إذا كان منحنى د(س) يمر ب(1، 2) فإن منحنى د(س) + 3 يمر ب:",
    "options": [
+    "(4، 2)",
     "(1، -1)",
-    "(1، 5)",
-    "(4، 2)"
+    "(1، 5)"
    ],
    "answer": "(1، 5)",
    "generated": true,
@@ -1665,8 +1152,8 @@
    "prompt": "منحنى 2د(س) هو:",
    "options": [
     "انعكاس",
-    "تمدد رأسي بمعامل 2",
-    "إزاحة لأعلى 2"
+    "إزاحة لأعلى 2",
+    "تمدد رأسي بمعامل 2"
    ],
    "answer": "تمدد رأسي بمعامل 2",
    "generated": true,
@@ -1680,8 +1167,8 @@
    "prompt": "منحنى د(2س) هو:",
    "options": [
     "تمدد أفقي بمعامل 2",
-    "انضغاط أفقي بمعامل 1/2",
-    "إزاحة أفقية"
+    "إزاحة أفقية",
+    "انضغاط أفقي بمعامل 1/2"
    ],
    "answer": "انضغاط أفقي بمعامل 1/2",
    "generated": true,
@@ -1694,9 +1181,9 @@
    "format": "mcq",
    "prompt": "منحنى د(س) + 1 يمر بنقطة الأصل إذا كان د(0) = ______.",
    "options": [
-    "2",
+    "-4",
     "-1",
-    "-4"
+    "2"
    ],
    "answer": "-1",
    "generated": true,
@@ -1709,9 +1196,9 @@
    "format": "mcq",
    "prompt": "التحويل من د(س) إلى د(-س) هو:",
    "options": [
-    "إزاحة",
     "انعكاس حول محور السينات",
-    "انعكاس حول محور الصادات"
+    "انعكاس حول محور الصادات",
+    "إزاحة"
    ],
    "answer": "انعكاس حول محور الصادات",
    "generated": true,
@@ -1739,9 +1226,9 @@
    "format": "mcq",
    "prompt": "مجموعة حل المعادلة |س - 2| = 3 هي:",
    "options": [
+    "{6، 1}",
     "{-4، 1}",
-    "{5، -1}",
-    "{6، 1}"
+    "{5، -1}"
    ],
    "answer": "{5، -1}",
    "generated": true,
@@ -1754,8 +1241,8 @@
    "format": "mcq",
    "prompt": "مجموعة حل المعادلة |2س - 3| = 7 هي ______.",
    "options": [
-    "{5، 3}",
     "{7، -2}",
+    "{5، 3}",
     "{5، -2}"
    ],
    "answer": "{5، -2}",
@@ -1769,9 +1256,9 @@
    "format": "mcq",
    "prompt": "مجموعة حل المتباينة |س - 1| ≤ 2 هي:",
    "options": [
-    "-1 ≤ س ≤ 3",
     "س ≥ 3",
-    "-3 ≤ س ≤ 1"
+    "-3 ≤ س ≤ 1",
+    "-1 ≤ س ≤ 3"
    ],
    "answer": "-1 ≤ س ≤ 3",
    "generated": true,
@@ -1784,9 +1271,9 @@
    "format": "mcq",
    "prompt": "مجموعة حل المتباينة |س - 2| < 3 هي ______.",
    "options": [
+    "-2 < س < 6",
     "1 < س < 7",
-    "-1 < س < 5",
-    "-2 < س < 6"
+    "-1 < س < 5"
    ],
    "answer": "-1 < س < 5",
    "generated": true,
@@ -1799,9 +1286,9 @@
    "format": "mcq",
    "prompt": "مجموعة حل المعادلة |س| = 5 هي:",
    "options": [
+    "{6}",
     "{5، -5}",
-    "{-4}",
-    "{6}"
+    "{-4}"
    ],
    "answer": "{5، -5}",
    "generated": true,
@@ -1824,9 +1311,9 @@
    "format": "mcq",
    "prompt": "مجموعة حل المتباينة |س + 1| > 2 هي:",
    "options": [
+    "س > 1",
     "س > 1 أو س < -3",
-    "-3 < س < 1",
-    "س > 1"
+    "-3 < س < 1"
    ],
    "answer": "س > 1 أو س < -3",
    "generated": true,
@@ -1839,9 +1326,9 @@
    "format": "mcq",
    "prompt": "مجموعة حل المعادلة |2س| = 6 هي ______.",
    "options": [
-    "{3، -3}",
+    "{3، 4}",
     "{5، -3}",
-    "{3، 4}"
+    "{3، -3}"
    ],
    "answer": "{3، -3}",
    "generated": true,
@@ -1870,8 +1357,8 @@
    "prompt": "مجموعة حل |س - 4| = 1 هي:",
    "options": [
     "{-4، 3}",
-    "{5، 3}",
-    "{6، -3}"
+    "{6، -3}",
+    "{5، 3}"
    ],
    "answer": "{5، 3}",
    "generated": true,
@@ -1884,9 +1371,9 @@
    "format": "mcq",
    "prompt": "مجموعة حل |3س| = 12 هي ______.",
    "options": [
-    "{6، -4}",
+    "{4، 5}",
     "{4، -4}",
-    "{4، 5}"
+    "{6، -4}"
    ],
    "answer": "{4، -4}",
    "generated": true,
@@ -1899,9 +1386,9 @@
    "format": "mcq",
    "prompt": "مجموعة حل |س + 2| ≥ 3 هي:",
    "options": [
+    "-5 ≤ س ≤ 1",
     "س ≥ 1",
-    "س ≥ 1 أو س ≤ -5",
-    "-5 ≤ س ≤ 1"
+    "س ≥ 1 أو س ≤ -5"
    ],
    "answer": "س ≥ 1 أو س ≤ -5",
    "generated": true,
@@ -1915,8 +1402,8 @@
    "prompt": "مجموعة حل |س - 1| > 4 هي ______.",
    "options": [
     "س > 7 أو س < 1",
-    "س > 5 أو س < -3",
-    "س > 4 أو س < -2"
+    "س > 4 أو س < -2",
+    "س > 5 أو س < -3"
    ],
    "answer": "س > 5 أو س < -3",
    "generated": true,
@@ -1929,8 +1416,8 @@
    "format": "mcq",
    "prompt": "مجموعة حل |2س - 1| = 5 هي:",
    "options": [
-    "{-2، 2}",
     "{4، 2}",
+    "{-2، 2}",
     "{3، -2}"
    ],
    "answer": "{3، -2}",
@@ -1944,9 +1431,9 @@
    "format": "mcq",
    "prompt": "مجموعة حل |س| ≤ 7 هي ______.",
    "options": [
-    "-7 ≤ س ≤ 7",
+    "-6 ≤ س ≤ 8",
     "-5 ≤ س ≤ 5",
-    "-6 ≤ س ≤ 8"
+    "-7 ≤ س ≤ 7"
    ],
    "answer": "-7 ≤ س ≤ 7",
    "generated": true,
@@ -1975,8 +1462,8 @@
    "prompt": "مجموعة حل |س + 3| < 1 هي:",
    "options": [
     "-4 < س < -2",
-    "-2 < س < 4",
-    "س < -4"
+    "س < -4",
+    "-2 < س < 4"
    ],
    "answer": "-4 < س < -2",
    "generated": true,
@@ -1989,9 +1476,9 @@
    "format": "mcq",
    "prompt": "مجموعة حل |4س| = 8 هي ______.",
    "options": [
+    "{4، -2}",
     "{2، -2}",
-    "{2، 3}",
-    "{4، -2}"
+    "{2، 3}"
    ],
    "answer": "{2، -2}",
    "generated": true,
@@ -2004,9 +1491,9 @@
    "format": "mcq",
    "prompt": "مجموعة حل |س - 2| ≥ 0 هي:",
    "options": [
+    "ح",
     "مجموعة خالية",
-    "{2}",
-    "ح"
+    "{2}"
    ],
    "answer": "ح",
    "generated": true,
@@ -2019,8 +1506,8 @@
    "format": "mcq",
    "prompt": "أوجد مجموعة حل المعادلة |س + 2| - 2 = 0.",
    "options": [
-    "{-4، 4}",
     "{0، -4}",
+    "{-4، 4}",
     "{1، 4}"
    ],
    "answer": "{0، -4}",
@@ -2034,9 +1521,9 @@
    "format": "mcq",
    "prompt": "أوجد مجموعة حل المعادلة |س + 1| = 2.",
    "options": [
-    "{-0، 3}",
     "{2، 3}",
-    "{1، -3}"
+    "{1، -3}",
+    "{-0، 3}"
    ],
    "answer": "{1، -3}",
    "generated": true,
@@ -2049,9 +1536,9 @@
    "format": "mcq",
    "prompt": "أوجد مجموعة حل المعادلة |2س - 3| = 4.",
    "options": [
+    "{4.5، 0.5}",
     "{-2.5، 0.5}",
-    "{3.5، -0.5}",
-    "{4.5، 0.5}"
+    "{3.5، -0.5}"
    ],
    "answer": "{3.5، -0.5}",
    "generated": true,
@@ -2064,9 +1551,9 @@
    "format": "mcq",
    "prompt": "أوجد مجموعة حل المتباينة |س - 1| < 2.",
    "options": [
-    "-1 < س < 3",
+    "-3 < س < 1",
     "2 < س < 3",
-    "-3 < س < 1"
+    "-1 < س < 3"
    ],
    "answer": "-1 < س < 3",
    "generated": true,
@@ -2094,9 +1581,9 @@
    "format": "mcq",
    "prompt": "أوجد مجموعة حل المتباينة |2س - 3| ≤ 7.",
    "options": [
-    "-5 ≤ س ≤ 2",
+    "3 ≤ س ≤ 5",
     "-2 ≤ س ≤ 5",
-    "3 ≤ س ≤ 5"
+    "-5 ≤ س ≤ 2"
    ],
    "answer": "-2 ≤ س ≤ 5",
    "generated": true,
@@ -2110,8 +1597,8 @@
    "prompt": "أوجد مجموعة حل المعادلة |س - 2| = 10.",
    "options": [
     "{-11، 8}",
-    "{13، 8}",
-    "{12، -8}"
+    "{12، -8}",
+    "{13، 8}"
    ],
    "answer": "{12، -8}",
    "generated": true,
@@ -2124,8 +1611,8 @@
    "format": "mcq",
    "prompt": "أوجد مجموعة حل المعادلة |2س - 6| = |3 - س|.",
    "options": [
-    "{0}",
     "{3}",
+    "{0}",
     "{1}"
    ],
    "answer": "{3}",
@@ -2140,8 +1627,8 @@
    "prompt": "أوجد مجموعة حل المعادلة |س - 3| = 7.",
    "options": [
     "{11، 4}",
-    "{10، -4}",
-    "{-9، 4}"
+    "{-9، 4}",
+    "{10، -4}"
    ],
    "answer": "{10، -4}",
    "generated": true,
@@ -2154,9 +1641,9 @@
    "format": "mcq",
    "prompt": "أوجد مجموعة حل المعادلة |س + 2| + س - 2 = 0.",
    "options": [
-    "{2}",
     "{0}",
-    "مجموعة خالية"
+    "مجموعة خالية",
+    "{2}"
    ],
    "answer": "{0}",
    "generated": true,
@@ -2169,9 +1656,9 @@
    "format": "mcq",
    "prompt": "أوجد مجموعة حل المعادلة |س - 2| = 4.",
    "options": [
-    "{6، -2}",
     "{7، 2}",
-    "{-5، 2}"
+    "{-5، 2}",
+    "{6، -2}"
    ],
    "answer": "{6، -2}",
    "generated": true,
@@ -2184,8 +1671,8 @@
    "format": "mcq",
    "prompt": "أوجد مجموعة حل المعادلة |2س - 4| = |س + 1|.",
    "options": [
-    "{5، 1}",
     "{6، -1}",
+    "{5، 1}",
     "{-4، 1}"
    ],
    "answer": "{5، 1}",
@@ -2199,9 +1686,9 @@
    "format": "mcq",
    "prompt": "أوجد مجموعة حل المعادلة |س| + س = 0.",
    "options": [
-    "س ≥ 1",
     "س ≤ 0",
-    "{0}"
+    "{0}",
+    "س ≥ 1"
    ],
    "answer": "س ≤ 0",
    "generated": true,
@@ -2214,9 +1701,9 @@
    "format": "mcq",
    "prompt": "أوجد مجموعة حل المعادلة |س + 2| = |3 - س|.",
    "options": [
-    "{0.5}",
     "{1}",
-    "مجموعة خالية"
+    "مجموعة خالية",
+    "{0.5}"
    ],
    "answer": "{0.5}",
    "generated": true,
@@ -2229,9 +1716,9 @@
    "format": "mcq",
    "prompt": "أوجد مجموعة حل المتباينة |س + 2| < 1.",
    "options": [
+    "-1 < س < 3",
     "س < -3",
-    "-3 < س < -1",
-    "-1 < س < 3"
+    "-3 < س < -1"
    ],
    "answer": "-3 < س < -1",
    "generated": true,
@@ -2245,8 +1732,8 @@
    "prompt": "أوجد مجموعة حل المتباينة |2س - 5| ≤ 2.",
    "options": [
     "-3.5 ≤ س ≤ -1.5",
-    "2 ≤ س ≤ 5",
-    "1.5 ≤ س ≤ 3.5"
+    "1.5 ≤ س ≤ 3.5",
+    "2 ≤ س ≤ 5"
    ],
    "answer": "1.5 ≤ س ≤ 3.5",
    "generated": true,
@@ -2259,9 +1746,9 @@
    "format": "mcq",
    "prompt": "أوجد مجموعة حل المتباينة |3 - س| < 10.",
    "options": [
-    "-7 < س < 13",
     "-13 < س < 7",
-    "3 < س < 10"
+    "3 < س < 10",
+    "-7 < س < 13"
    ],
    "answer": "-7 < س < 13",
    "generated": true,
@@ -2275,8 +1762,8 @@
    "prompt": "أوجد مجموعة حل المتباينة |2س - 3| > 4.",
    "options": [
     "س > 3.5 أو س < -0.5",
-    "-0.5 < س < 3.5",
-    "س > 4"
+    "س > 4",
+    "-0.5 < س < 3.5"
    ],
    "answer": "س > 3.5 أو س < -0.5",
    "generated": true,
@@ -2290,8 +1777,8 @@
    "prompt": "أوجد مجموعة حل المتباينة |3س - 7| ≤ 2.",
    "options": [
     "5/3 ≤ س ≤ 3",
-    "-3 ≤ س ≤ 5/3",
-    "7/3 ≤ س ≤ 3"
+    "7/3 ≤ س ≤ 3",
+    "-3 ≤ س ≤ 5/3"
    ],
    "answer": "5/3 ≤ س ≤ 3",
    "generated": true,
@@ -2304,9 +1791,9 @@
    "format": "mcq",
    "prompt": "أوجد مجموعة حل المتباينة |3س + 2| + 5 < 4.",
    "options": [
-    "ح",
+    "مجموعة خالية",
     "س < -1",
-    "مجموعة خالية"
+    "ح"
    ],
    "answer": "مجموعة خالية",
    "generated": true,
@@ -2319,24 +1806,9 @@
    "format": "mcq",
    "prompt": "أوجد مجموعة حل المتباينة جذر(س2 - 2س + 1) ≤ 4.",
    "options": [
-    "-5 ≤ س ≤ 3",
-    "-3 ≤ س ≤ 5",
-    "س ≤ 5"
-   ],
-   "answer": "-3 ≤ س ≤ 5",
-   "generated": true,
-   "sourcePage": 45,
-   "source": "printed"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|4#41",
-   "lessonId": "g|sec-2|math-pure|ar|4",
-   "format": "mcq",
-   "prompt": "أوجد مجموعة حل المتباينة جذر(س² - 2س + 1) ≤ 4.",
-   "options": [
-    "-5 ≤ س ≤ 3",
     "س ≤ 5",
-    "-3 ≤ س ≤ 5"
+    "-3 ≤ س ≤ 5",
+    "-5 ≤ س ≤ 3"
    ],
    "answer": "-3 ≤ س ≤ 5",
    "generated": true,
@@ -2359,9 +1831,9 @@
    "format": "mcq",
    "prompt": "16^(1/2) =",
    "options": [
-    "4",
+    "8",
     "2",
-    "8"
+    "4"
    ],
    "answer": "4",
    "generated": true,
@@ -2374,9 +1846,9 @@
    "format": "mcq",
    "prompt": "27^(2/3) =",
    "options": [
-    "9",
+    "18",
     "3",
-    "18"
+    "9"
    ],
    "answer": "9",
    "generated": true,
@@ -2399,9 +1871,9 @@
    "format": "mcq",
    "prompt": "س^(1/2) تساوي:",
    "options": [
-    "جذر س",
     "1/س",
-    "س2"
+    "س2",
+    "جذر س"
    ],
    "answer": "جذر س",
    "generated": true,
@@ -2474,9 +1946,9 @@
    "format": "mcq",
    "prompt": "125^(2/3) =",
    "options": [
-    "10",
     "5",
-    "25"
+    "25",
+    "10"
    ],
    "answer": "25",
    "generated": true,
@@ -2524,8 +1996,8 @@
    "format": "mcq",
    "prompt": "س^(2/3) تساوي:",
    "options": [
-    "س^(3/2)",
     "س3",
+    "س^(3/2)",
     "(الجذر التكعيبي ل س)2"
    ],
    "answer": "(الجذر التكعيبي ل س)2",
@@ -2549,9 +2021,9 @@
    "format": "mcq",
    "prompt": "8^(-1/3) =",
    "options": [
-    "1/2",
+    "-3",
     "1",
-    "-3"
+    "1/2"
    ],
    "answer": "1/2",
    "generated": true,
@@ -2575,8 +2047,8 @@
    "prompt": "الدالة د(س) = 2^س هي دالة:",
    "options": [
     "لوغاريتمية",
-    "أسية",
-    "كثيرة الحدود"
+    "كثيرة الحدود",
+    "أسية"
    ],
    "answer": "أسية",
    "generated": true,
@@ -2589,8 +2061,8 @@
    "format": "mcq",
    "prompt": "مدى الدالة د(س) = 2^س هو:",
    "options": [
-    "[1، ∞[",
     "ح",
+    "[1، ∞[",
     "]0، ∞["
    ],
    "answer": "]0، ∞[",
@@ -2615,8 +2087,8 @@
    "prompt": "الدالة د(س) = 2^س على ح هي:",
    "options": [
     "متناقصة",
-    "ثابتة",
-    "تزايدية"
+    "تزايدية",
+    "ثابتة"
    ],
    "answer": "تزايدية",
    "generated": true,
@@ -2629,8 +2101,8 @@
    "format": "mcq",
    "prompt": "الدالة د(س) = (1/2)^س على ح هي:",
    "options": [
-    "متناقصة",
     "تزايدية",
+    "متناقصة",
     "ثابتة"
    ],
    "answer": "متناقصة",
@@ -2654,9 +2126,9 @@
    "format": "mcq",
    "prompt": "منحنى الدالة د(س) = 2^س يقطع محور الصادات في النقطة:",
    "options": [
-    "(0، 0)",
     "(1، 0)",
-    "(0، 1)"
+    "(0، 1)",
+    "(0، 0)"
    ],
    "answer": "(0، 1)",
    "generated": true,
@@ -2679,14 +2151,16 @@
    "format": "mcq",
    "prompt": "2^3 =",
    "options": [
+    "9",
     "6",
-    "8",
-    "9"
+    "8"
    ],
    "answer": "8",
    "generated": true,
    "sourcePage": 58,
-   "source": "authored"
+   "source": "authored",
+   "needsHumanReview": true,
+   "reviewNote": "نص السؤال قصير جدًا"
   },
   {
    "id": "g|sec-2|math-pure|ar|6#10",
@@ -2704,9 +2178,9 @@
    "format": "mcq",
    "prompt": "مجال الدالة د(س) = 2^س هو:",
    "options": [
-    "ح",
     "]1، ∞[",
-    "[2، ∞["
+    "[2، ∞[",
+    "ح"
    ],
    "answer": "ح",
    "generated": true,
@@ -2729,9 +2203,9 @@
    "format": "mcq",
    "prompt": "الدالة د(س) = 3^س تكون عند س = 0:",
    "options": [
+    "3",
     "0",
-    "1",
-    "3"
+    "1"
    ],
    "answer": "1",
    "generated": true,
@@ -2754,8 +2228,8 @@
    "format": "mcq",
    "prompt": "منحنى د(س) = 2^س لا يقطع محور:",
    "options": [
-    "الصادات",
     "السينات",
+    "الصادات",
     "لا شيء"
    ],
    "answer": "السينات",
@@ -2769,9 +2243,9 @@
    "format": "mcq",
    "prompt": "الدالة د(س) = (1/3)^س هي:",
    "options": [
-    "تزايدية",
     "ثابتة",
-    "متناقصة"
+    "متناقصة",
+    "تزايدية"
    ],
    "answer": "متناقصة",
    "generated": true,
@@ -2794,9 +2268,9 @@
    "format": "mcq",
    "prompt": "الدالة الأسية د(س) = أ^س تكون تزايدية عندما:",
    "options": [
-    "أ > 1",
     "أ = 0",
-    "أ < 2"
+    "أ < 2",
+    "أ > 1"
    ],
    "answer": "أ > 1",
    "generated": true,
@@ -2829,9 +2303,9 @@
    "format": "mcq",
    "prompt": "تكون الدالة الأسية التي أساسها أ تزايدية إذا كانت:",
    "options": [
-    "أ > 1",
+    "0 < أ < 1",
     "أ = 2",
-    "0 < أ < 1"
+    "أ > 1"
    ],
    "answer": "أ > 1",
    "generated": true,
@@ -2844,9 +2318,9 @@
    "format": "mcq",
    "prompt": "تكون الدالة الأسية التي أساسها أ تناقصية إذا كانت:",
    "options": [
-    "أ > 2",
+    "0 < أ < 1",
     "أ = 0",
-    "0 < أ < 1"
+    "أ > 2"
    ],
    "answer": "0 < أ < 1",
    "generated": true,
@@ -2859,10 +2333,10 @@
    "format": "mcq",
    "prompt": "الدالة الأسية د(س) = أ^س حيث 0 < أ < 1 يقترب خطها البياني من:",
    "options": [
-    "محور الصادات في الاتجاه الموجب",
-    "محور الصادات في الاتجاه السالب",
+    "محور السينات في الاتجاه السالب",
     "محور السينات في الاتجاه الموجب",
-    "محور السينات في الاتجاه السالب"
+    "محور الصادات في الاتجاه السالب",
+    "محور الصادات في الاتجاه الموجب"
    ],
    "answer": "محور السينات في الاتجاه الموجب",
    "generated": true,
@@ -2875,10 +2349,10 @@
    "format": "mcq",
    "prompt": "الدالة د(س) = أ^س حيث أ > 1 تكون د(س) > 1 عندما:",
    "options": [
-    "س > 0",
+    "س < 1",
     "س = 2",
-    "س ≠ 3",
-    "س < 1"
+    "س > 0",
+    "س ≠ 3"
    ],
    "answer": "س > 0",
    "generated": true,
@@ -2891,10 +2365,10 @@
    "format": "mcq",
    "prompt": "الدالة د(س) = أ^س حيث 0 < أ < 1 تكون 0 < د(س) < 1 عندما:",
    "options": [
+    "س < 2",
     "س = 3",
     "س = 1",
-    "س > 0",
-    "س < 2"
+    "س > 0"
    ],
    "answer": "س > 0",
    "generated": true,
@@ -2948,8 +2422,8 @@
    "prompt": "أكمل: معادلة محور التماثل لمنحنى الدالتين د(س) = 3^س، ر(س) = (1/3)^س هي ______.",
    "options": [
     "المحور السيني (ص = 0)",
-    "المحور الصادي (س = 0)",
-    "س = 1"
+    "س = 1",
+    "المحور الصادي (س = 0)"
    ],
    "answer": "المحور الصادي (س = 0)",
    "generated": true,
@@ -2963,8 +2437,8 @@
    "prompt": "الدالة الأسية د(س) = أ^س حيث أ > 1 يقترب خطها البياني من:",
    "options": [
     "محور السينات في الاتجاه السالب",
-    "محور السينات في الاتجاه الموجب",
-    "محور الصادات"
+    "محور الصادات",
+    "محور السينات في الاتجاه الموجب"
    ],
    "answer": "محور السينات في الاتجاه السالب",
    "generated": true,
@@ -2993,8 +2467,8 @@
    "prompt": "في الدالة الأسية د(س) = أ^س حيث 0 < أ < 1، تكون 1 > د(س) > 0 عندما:",
    "options": [
     "س = 2",
-    "س > 0",
-    "س < 1"
+    "س < 1",
+    "س > 0"
    ],
    "answer": "س > 0",
    "generated": true,
@@ -3008,8 +2482,8 @@
    "prompt": "حل المعادلة 2^س = 8 هو:",
    "options": [
     "2",
-    "3",
-    "4"
+    "4",
+    "3"
    ],
    "answer": "3",
    "generated": true,
@@ -3057,9 +2531,9 @@
    "format": "mcq",
    "prompt": "حل المعادلة 2^(2س) = 16 هو:",
    "options": [
+    "1",
     "4",
-    "2",
-    "1"
+    "2"
    ],
    "answer": "2",
    "generated": true,
@@ -3082,8 +2556,8 @@
    "format": "mcq",
    "prompt": "إذا كان 2^س = 2^3 فإن س =",
    "options": [
-    "8",
     "6",
+    "8",
     "3"
    ],
    "answer": "3",
@@ -3107,9 +2581,9 @@
    "format": "mcq",
    "prompt": "حل 2^س = 32 هو:",
    "options": [
-    "4",
+    "6",
     "5",
-    "6"
+    "4"
    ],
    "answer": "5",
    "generated": true,
@@ -3132,9 +2606,9 @@
    "format": "mcq",
    "prompt": "حل 4^س = 1/2 هو:",
    "options": [
+    "2/2",
     "-2",
-    "-1/2",
-    "2/2"
+    "-1/2"
    ],
    "answer": "-1/2",
    "generated": true,
@@ -3157,9 +2631,9 @@
    "format": "mcq",
    "prompt": "حل 5^س = 125 هو:",
    "options": [
+    "2",
     "4",
-    "3",
-    "2"
+    "3"
    ],
    "answer": "3",
    "generated": true,
@@ -3182,8 +2656,8 @@
    "format": "mcq",
    "prompt": "حل 10^س = 1000 هو:",
    "options": [
-    "3",
     "4",
+    "3",
     "2"
    ],
    "answer": "3",
@@ -3207,9 +2681,9 @@
    "format": "mcq",
    "prompt": "حل 3^س = 1 هو:",
    "options": [
-    "0",
+    "3",
     "1",
-    "3"
+    "0"
    ],
    "answer": "0",
    "generated": true,
@@ -3233,8 +2707,8 @@
    "prompt": "معكوس الدالة د(س) = 3س + 1 هو:",
    "options": [
     "(س + 2)/3",
-    "(س - 1)/3",
-    "3س - 1"
+    "3س - 1",
+    "(س - 1)/3"
    ],
    "answer": "(س - 1)/3",
    "generated": true,
@@ -3262,8 +2736,8 @@
    "format": "mcq",
    "prompt": "الدالة العكسية للدالة د(س) = 2س هي:",
    "options": [
-    "3س",
     "-1س",
+    "3س",
     "س/2"
    ],
    "answer": "س/2",
@@ -3277,36 +2751,11 @@
    "format": "mcq",
    "prompt": "منحنى الدالة العكسية هو انعكاس لمنحنى الدالة الأصلية حول:",
    "options": [
-    "المستقيم ص = س",
     "محور الصادات",
+    "المستقيم ص = س",
     "محور السينات"
    ],
    "answer": "المستقيم ص = س",
-   "generated": true,
-   "sourcePage": 67,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|8#5",
-   "lessonId": "g|sec-2|math-pure|ar|8",
-   "format": "blank",
-   "prompt": "إذا كانت د(2) = 5 فإن د−1(5) = ______.",
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 67,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|8#6",
-   "lessonId": "g|sec-2|math-pure|ar|8",
-   "format": "mcq",
-   "prompt": "معكوس الدالة د(س) = س2 على [0، ∞[ هو:",
-   "options": [
-    "1/س",
-    "جذر س",
-    "س2"
-   ],
-   "answer": "جذر س",
    "generated": true,
    "sourcePage": 67,
    "source": "authored"
@@ -3317,21 +2766,11 @@
    "format": "mcq",
    "prompt": "تكون للدالة دالة عكسية إذا كانت:",
    "options": [
-    "واحد لواحد",
     "زوجية",
-    "ثابتة"
+    "ثابتة",
+    "واحد لواحد"
    ],
    "answer": "واحد لواحد",
-   "generated": true,
-   "sourcePage": 67,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|8#8",
-   "lessonId": "g|sec-2|math-pure|ar|8",
-   "format": "blank",
-   "prompt": "إذا كانت د(س) = 5 - س فإن د−1(3) = ______.",
-   "answer": "2",
    "generated": true,
    "sourcePage": 67,
    "source": "authored"
@@ -3342,8 +2781,8 @@
    "format": "mcq",
    "prompt": "إذا كانت د(س) = س + 7 فإن د−1(س) = ______.",
    "options": [
-    "7 - س",
     "س + 6",
+    "7 - س",
     "س - 7"
    ],
    "answer": "س - 7",
@@ -3358,8 +2797,8 @@
    "prompt": "معكوس د(س) = 4س هو:",
    "options": [
     "س/4",
-    "5س",
-    "-3س"
+    "-3س",
+    "5س"
    ],
    "answer": "س/4",
    "generated": true,
@@ -3382,8 +2821,8 @@
    "format": "mcq",
    "prompt": "إذا كانت د(3) = 9 فإن د−1(9) =",
    "options": [
-    "9",
     "1/3",
+    "9",
     "3"
    ],
    "answer": "3",
@@ -3397,9 +2836,9 @@
    "format": "mcq",
    "prompt": "معكوس د(س) = س3 هو:",
    "options": [
-    "س^(1/2)",
     "3س",
-    "الجذر التكعيبي ل س"
+    "الجذر التكعيبي ل س",
+    "س^(1/2)"
    ],
    "answer": "الجذر التكعيبي ل س",
    "generated": true,
@@ -3422,9 +2861,9 @@
    "format": "mcq",
    "prompt": "(د ∘ د−1)(س) =",
    "options": [
-    "س",
     "1",
-    "0"
+    "0",
+    "س"
    ],
    "answer": "س",
    "generated": true,
@@ -3437,9 +2876,9 @@
    "format": "mcq",
    "prompt": "إذا كانت د(س) = 5 - س فإن د−1(س) = ______.",
    "options": [
+    "6 - س",
     "5 - س",
-    "س - 5",
-    "6 - س"
+    "س - 5"
    ],
    "answer": "5 - س",
    "generated": true,
@@ -3453,8 +2892,8 @@
    "prompt": "الدالة د(س) = س2 على [0، ∞[ هي:",
    "options": [
     "ليست واحد لواحد",
-    "واحد لواحد",
-    "ثابتة"
+    "ثابتة",
+    "واحد لواحد"
    ],
    "answer": "واحد لواحد",
    "generated": true,
@@ -3467,16 +2906,6 @@
    "format": "blank",
    "prompt": "إذا كانت د(س) = س/2 فإن د−1(س) = ______.",
    "answer": "2س",
-   "generated": true,
-   "sourcePage": 67,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|8#19",
-   "lessonId": "g|sec-2|math-pure|ar|8",
-   "format": "blank",
-   "prompt": "إذا كانت د(س) = س + 4 فإن د⁻¹(س) = ______.",
-   "answer": "س - 4",
    "generated": true,
    "sourcePage": 67,
    "source": "authored"
@@ -3497,9 +2926,9 @@
    "format": "mcq",
    "prompt": "معكوس الدالة د(س) = س² على [0، ∞[ هو:",
    "options": [
-    "جذر س",
+    "1/س",
     "س²",
-    "1/س"
+    "جذر س"
    ],
    "answer": "جذر س",
    "generated": true,
@@ -3517,124 +2946,14 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|math-pure|ar|8#23",
-   "lessonId": "g|sec-2|math-pure|ar|8",
-   "format": "blank",
-   "prompt": "إذا كانت د(س) = س + 7 فإن د⁻¹(س) = ______.",
-   "answer": "س - 7",
-   "generated": true,
-   "sourcePage": 67,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|8#24",
-   "lessonId": "g|sec-2|math-pure|ar|8",
-   "format": "blank",
-   "prompt": "إذا كانت د(س) = (س - 1)/2 فإن د⁻¹(س) = ______.",
-   "answer": "2س + 1",
-   "generated": true,
-   "sourcePage": 67,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|8#25",
-   "lessonId": "g|sec-2|math-pure|ar|8",
-   "format": "mcq",
-   "prompt": "إذا كانت د(3) = 9 فإن د⁻¹(9) =",
-   "options": [
-    "1/3",
-    "9",
-    "3"
-   ],
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 67,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|8#26",
-   "lessonId": "g|sec-2|math-pure|ar|8",
-   "format": "mcq",
-   "prompt": "معكوس د(س) = س³ هو:",
-   "options": [
-    "س^(1/2)",
-    "3س",
-    "الجذر التكعيبي ل س"
-   ],
-   "answer": "الجذر التكعيبي ل س",
-   "generated": true,
-   "sourcePage": 67,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|8#27",
-   "lessonId": "g|sec-2|math-pure|ar|8",
-   "format": "blank",
-   "prompt": "إذا كانت د(س) = 2س + 3 فإن د⁻¹(7) = ______.",
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 67,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|8#28",
-   "lessonId": "g|sec-2|math-pure|ar|8",
-   "format": "mcq",
-   "prompt": "(د ∘ د⁻¹)(س) =",
-   "options": [
-    "0",
-    "1",
-    "س"
-   ],
-   "answer": "س",
-   "generated": true,
-   "sourcePage": 67,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|8#29",
-   "lessonId": "g|sec-2|math-pure|ar|8",
-   "format": "blank",
-   "prompt": "إذا كانت د(س) = 5 - س فإن د⁻¹(س) = ______.",
-   "answer": "5 - س",
-   "generated": true,
-   "sourcePage": 67,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|8#30",
-   "lessonId": "g|sec-2|math-pure|ar|8",
-   "format": "mcq",
-   "prompt": "الدالة د(س) = س² على [0، ∞[ هي:",
-   "options": [
-    "ثابتة",
-    "ليست واحد لواحد",
-    "واحد لواحد"
-   ],
-   "answer": "واحد لواحد",
-   "generated": true,
-   "sourcePage": 67,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|8#31",
-   "lessonId": "g|sec-2|math-pure|ar|8",
-   "format": "blank",
-   "prompt": "إذا كانت د(س) = س/2 فإن د⁻¹(س) = ______.",
-   "answer": "2س",
-   "generated": true,
-   "sourcePage": 67,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-pure|ar|9#1",
    "lessonId": "g|sec-2|math-pure|ar|9",
    "format": "mcq",
    "prompt": "لو2 8 =",
    "options": [
-    "4",
     "2",
-    "3"
+    "3",
+    "4"
    ],
    "answer": "3",
    "generated": true,
@@ -3652,38 +2971,13 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|math-pure|ar|9#3",
-   "lessonId": "g|sec-2|math-pure|ar|9",
-   "format": "mcq",
-   "prompt": "لو5 1 =",
-   "options": [
-    "0",
-    "1",
-    "5"
-   ],
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 72,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|9#4",
-   "lessonId": "g|sec-2|math-pure|ar|9",
-   "format": "blank",
-   "prompt": "لو10 100 = ______.",
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 72,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-pure|ar|9#5",
    "lessonId": "g|sec-2|math-pure|ar|9",
    "format": "mcq",
    "prompt": "مجال الدالة د(س) = لو س هو:",
    "options": [
-    "ح",
     "[1، ∞[",
+    "ح",
     "]0، ∞["
    ],
    "answer": "]0، ∞[",
@@ -3697,51 +2991,11 @@
    "format": "mcq",
    "prompt": "الدالة اللوغاريتمية هي معكوس:",
    "options": [
-    "الدالة الأسية",
     "الدالة التربيعية",
+    "الدالة الأسية",
     "دالة الجيب"
    ],
    "answer": "الدالة الأسية",
-   "generated": true,
-   "sourcePage": 72,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|9#7",
-   "lessonId": "g|sec-2|math-pure|ar|9",
-   "format": "blank",
-   "prompt": "لو2 2 = ______.",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 72,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|9#8",
-   "lessonId": "g|sec-2|math-pure|ar|9",
-   "format": "mcq",
-   "prompt": "لو4 16 =",
-   "options": [
-    "2",
-    "8",
-    "4"
-   ],
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 72,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|9#9",
-   "lessonId": "g|sec-2|math-pure|ar|9",
-   "format": "mcq",
-   "prompt": "لو2 16 =",
-   "options": [
-    "8",
-    "4",
-    "2"
-   ],
-   "answer": "4",
    "generated": true,
    "sourcePage": 72,
    "source": "authored"
@@ -3762,9 +3016,9 @@
    "format": "mcq",
    "prompt": "لو5 25 =",
    "options": [
-    "5",
     "2",
-    "1"
+    "1",
+    "5"
    ],
    "answer": "2",
    "generated": true,
@@ -3788,8 +3042,8 @@
    "prompt": "مجال الدالة د(س) = لو(س - 2) هو:",
    "options": [
     "س > 2",
-    "س ≥ 3",
-    "ح"
+    "ح",
+    "س ≥ 3"
    ],
    "answer": "س > 2",
    "generated": true,
@@ -3812,9 +3066,9 @@
    "format": "mcq",
    "prompt": "لو2 1 =",
    "options": [
+    "0",
     "2",
-    "1",
-    "0"
+    "1"
    ],
    "answer": "0",
    "generated": true,
@@ -3837,9 +3091,9 @@
    "format": "mcq",
    "prompt": "الدالة د(س) = لو س تكون:",
    "options": [
-    "تزايدية",
+    "متناقصة",
     "ثابتة",
-    "متناقصة"
+    "تزايدية"
    ],
    "answer": "تزايدية",
    "generated": true,
@@ -3852,31 +3106,6 @@
    "format": "blank",
    "prompt": "لو4 1 = ______.",
    "answer": "0",
-   "generated": true,
-   "sourcePage": 72,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|9#19",
-   "lessonId": "g|sec-2|math-pure|ar|9",
-   "format": "mcq",
-   "prompt": "لو₂ 8 =",
-   "options": [
-    "2",
-    "3",
-    "4"
-   ],
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 72,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|9#20",
-   "lessonId": "g|sec-2|math-pure|ar|9",
-   "format": "blank",
-   "prompt": "لو₃ 9 = ______.",
-   "answer": "2",
    "generated": true,
    "sourcePage": 72,
    "source": "authored"
@@ -3938,90 +3167,10 @@
    "prompt": "لو₂ 16 =",
    "options": [
     "8",
-    "4",
-    "2"
-   ],
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 72,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|9#26",
-   "lessonId": "g|sec-2|math-pure|ar|9",
-   "format": "blank",
-   "prompt": "لو₃ 81 = ______.",
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 72,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|9#27",
-   "lessonId": "g|sec-2|math-pure|ar|9",
-   "format": "mcq",
-   "prompt": "لو₅ 25 =",
-   "options": [
-    "1",
     "2",
-    "5"
+    "4"
    ],
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 72,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|9#28",
-   "lessonId": "g|sec-2|math-pure|ar|9",
-   "format": "blank",
-   "prompt": "لو₁₀ 1 = ______.",
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 72,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|9#29",
-   "lessonId": "g|sec-2|math-pure|ar|9",
-   "format": "blank",
-   "prompt": "لو₇ 7 = ______.",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 72,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|9#30",
-   "lessonId": "g|sec-2|math-pure|ar|9",
-   "format": "mcq",
-   "prompt": "لو₂ 1 =",
-   "options": [
-    "2",
-    "0",
-    "1"
-   ],
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 72,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|9#31",
-   "lessonId": "g|sec-2|math-pure|ar|9",
-   "format": "blank",
-   "prompt": "لو₁₀ 10000 = ______.",
    "answer": "4",
-   "generated": true,
-   "sourcePage": 72,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|9#32",
-   "lessonId": "g|sec-2|math-pure|ar|9",
-   "format": "blank",
-   "prompt": "لو₄ 1 = ______.",
-   "answer": "0",
    "generated": true,
    "sourcePage": 72,
    "source": "authored"
@@ -4047,61 +3196,11 @@
    "format": "mcq",
    "prompt": "لو أ^ن =",
    "options": [
-    "(لو أ)^ن",
+    "لو (ن أ)",
     "ن لو أ",
-    "لو (ن أ)"
+    "(لو أ)^ن"
    ],
    "answer": "ن لو أ",
-   "generated": true,
-   "sourcePage": 78,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|10#4",
-   "lessonId": "g|sec-2|math-pure|ar|10",
-   "format": "blank",
-   "prompt": "لو2 8 + لو2 4 = ______.",
-   "answer": "5",
-   "generated": true,
-   "sourcePage": 78,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|10#5",
-   "lessonId": "g|sec-2|math-pure|ar|10",
-   "format": "mcq",
-   "prompt": "لو3 9 - لو3 3 =",
-   "options": [
-    "6",
-    "1",
-    "3"
-   ],
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 78,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|10#6",
-   "lessonId": "g|sec-2|math-pure|ar|10",
-   "format": "blank",
-   "prompt": "لو10 1000 = ______.",
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 78,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|10#7",
-   "lessonId": "g|sec-2|math-pure|ar|10",
-   "format": "mcq",
-   "prompt": "لو2 42 =",
-   "options": [
-    "4",
-    "8",
-    "2"
-   ],
-   "answer": "4",
    "generated": true,
    "sourcePage": 78,
    "source": "authored"
@@ -4113,8 +3212,8 @@
    "prompt": "لو2 (8 × 4) =",
    "options": [
     "5",
-    "7",
-    "12"
+    "12",
+    "7"
    ],
    "answer": "5",
    "generated": true,
@@ -4138,8 +3237,8 @@
    "prompt": "لو5 25 + لو5 5 =",
    "options": [
     "2",
-    "5",
-    "3"
+    "3",
+    "5"
    ],
    "answer": "3",
    "generated": true,
@@ -4163,8 +3262,8 @@
    "prompt": "لو₃ 9 - لو₃ 3 =",
    "options": [
     "6",
-    "3",
-    "1"
+    "1",
+    "3"
    ],
    "answer": "1",
    "generated": true,
@@ -4187,51 +3286,11 @@
    "format": "mcq",
    "prompt": "لو₂ 4² =",
    "options": [
-    "4",
+    "2",
     "8",
-    "2"
+    "4"
    ],
    "answer": "4",
-   "generated": true,
-   "sourcePage": 78,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|10#21",
-   "lessonId": "g|sec-2|math-pure|ar|10",
-   "format": "mcq",
-   "prompt": "لو₂ (8 × 4) =",
-   "options": [
-    "5",
-    "7",
-    "12"
-   ],
-   "answer": "5",
-   "generated": true,
-   "sourcePage": 78,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|10#22",
-   "lessonId": "g|sec-2|math-pure|ar|10",
-   "format": "blank",
-   "prompt": "لو₃ (81 ÷ 9) = ______.",
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 78,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|10#23",
-   "lessonId": "g|sec-2|math-pure|ar|10",
-   "format": "mcq",
-   "prompt": "لو₅ 25 + لو₅ 5 =",
-   "options": [
-    "5",
-    "2",
-    "3"
-   ],
-   "answer": "3",
    "generated": true,
    "sourcePage": 78,
    "source": "authored"
@@ -4242,21 +3301,11 @@
    "format": "mcq",
    "prompt": "نها(س→2) (3س + 1) =",
    "options": [
-    "7",
+    "6",
     "5",
-    "6"
+    "7"
    ],
    "answer": "7",
-   "generated": true,
-   "sourcePage": 88,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|11#2",
-   "lessonId": "g|sec-2|math-pure|ar|11",
-   "format": "blank",
-   "prompt": "نها(س→1) (س2 + 3) = ______.",
-   "answer": "4",
    "generated": true,
    "sourcePage": 88,
    "source": "authored"
@@ -4267,9 +3316,9 @@
    "format": "mcq",
    "prompt": "نها(س→0) 5 =",
    "options": [
+    "غير موجودة",
     "5",
-    "0",
-    "غير موجودة"
+    "0"
    ],
    "answer": "5",
    "generated": true,
@@ -4287,31 +3336,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|math-pure|ar|11#5",
-   "lessonId": "g|sec-2|math-pure|ar|11",
-   "format": "mcq",
-   "prompt": "نها(س→2) (س2 - 4)/(س - 2) =",
-   "options": [
-    "غير موجودة",
-    "4",
-    "0"
-   ],
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 88,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|11#6",
-   "lessonId": "g|sec-2|math-pure|ar|11",
-   "format": "blank",
-   "prompt": "نها(س→1) (س2 - 1)/(س - 1) = ______.",
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 88,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-pure|ar|11#7",
    "lessonId": "g|sec-2|math-pure|ar|11",
    "format": "mcq",
@@ -4322,31 +3346,6 @@
     "4"
    ],
    "answer": "4",
-   "generated": true,
-   "sourcePage": 88,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|11#8",
-   "lessonId": "g|sec-2|math-pure|ar|11",
-   "format": "blank",
-   "prompt": "نها(س→-1) (س2 + 2س + 1) = ______.",
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 88,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|11#9",
-   "lessonId": "g|sec-2|math-pure|ar|11",
-   "format": "mcq",
-   "prompt": "نها(س→3) (س2 - 9) =",
-   "options": [
-    "0",
-    "9",
-    "6"
-   ],
-   "answer": "0",
    "generated": true,
    "sourcePage": 88,
    "source": "authored"
@@ -4377,9 +3376,9 @@
    "format": "mcq",
    "prompt": "نها(س→2) (س² - 4)/(س - 2) =",
    "options": [
-    "4",
+    "0",
     "غير موجودة",
-    "0"
+    "4"
    ],
    "answer": "4",
    "generated": true,
@@ -4427,9 +3426,9 @@
    "format": "mcq",
    "prompt": "نها(س→3) (س2 - 9)/(س - 3) =",
    "options": [
-    "3",
+    "6",
     "0",
-    "6"
+    "3"
    ],
    "answer": "6",
    "generated": true,
@@ -4457,86 +3456,11 @@
    "format": "mcq",
    "prompt": "نها(س→0) (جذر(س + 4) - 2)/س =",
    "options": [
-    "0",
     "1/4",
+    "0",
     "4"
    ],
    "answer": "1/4",
-   "generated": true,
-   "sourcePage": 95,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|12#4",
-   "lessonId": "g|sec-2|math-pure|ar|12",
-   "format": "blank",
-   "prompt": "نها(س→1) (س3 - 1)/(س - 1) = ______.",
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 95,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|12#5",
-   "lessonId": "g|sec-2|math-pure|ar|12",
-   "format": "mcq",
-   "prompt": "نها(س→-2) (س2 - 4)/(س + 2) =",
-   "options": [
-    "5",
-    "0",
-    "-4"
-   ],
-   "answer": "-4",
-   "generated": true,
-   "sourcePage": 95,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|12#6",
-   "lessonId": "g|sec-2|math-pure|ar|12",
-   "format": "blank",
-   "prompt": "نها(س→4) (س2 - 16)/(س - 4) = ______.",
-   "answer": "8",
-   "generated": true,
-   "sourcePage": 95,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|12#7",
-   "lessonId": "g|sec-2|math-pure|ar|12",
-   "format": "mcq",
-   "prompt": "نها(س→2) (س2 - 2س)/(س - 2) =",
-   "options": [
-    "2",
-    "1",
-    "0"
-   ],
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 95,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|12#8",
-   "lessonId": "g|sec-2|math-pure|ar|12",
-   "format": "blank",
-   "prompt": "نها(س→0) (س2 + 3س)/س = ______.",
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 95,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|12#9",
-   "lessonId": "g|sec-2|math-pure|ar|12",
-   "format": "mcq",
-   "prompt": "نها(س→5) (س2 - 25)/(س - 5) =",
-   "options": [
-    "0",
-    "10",
-    "5"
-   ],
-   "answer": "10",
    "generated": true,
    "sourcePage": 95,
    "source": "authored"
@@ -4547,31 +3471,6 @@
    "format": "blank",
    "prompt": "نها(س→3) (س2 - 9)/(س2 - 3س) = ______.",
    "answer": "2",
-   "generated": true,
-   "sourcePage": 95,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|12#11",
-   "lessonId": "g|sec-2|math-pure|ar|12",
-   "format": "mcq",
-   "prompt": "نها(س→3) (س² - 9)/(س - 3) =",
-   "options": [
-    "6",
-    "0",
-    "3"
-   ],
-   "answer": "6",
-   "generated": true,
-   "sourcePage": 95,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|12#12",
-   "lessonId": "g|sec-2|math-pure|ar|12",
-   "format": "blank",
-   "prompt": "نها(س→2) (س² - 5س + 6)/(س - 2) = ______.",
-   "answer": "-1",
    "generated": true,
    "sourcePage": 95,
    "source": "authored"
@@ -4592,8 +3491,8 @@
    "format": "mcq",
    "prompt": "نها(س→-2) (س² - 4)/(س + 2) =",
    "options": [
-    "-4",
     "5",
+    "-4",
     "0"
    ],
    "answer": "-4",
@@ -4618,8 +3517,8 @@
    "prompt": "نها(س→2) (س² - 2س)/(س - 2) =",
    "options": [
     "2",
-    "0",
-    "1"
+    "1",
+    "0"
    ],
    "answer": "2",
    "generated": true,
@@ -4652,23 +3551,13 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|math-pure|ar|12#19",
-   "lessonId": "g|sec-2|math-pure|ar|12",
-   "format": "blank",
-   "prompt": "نها(س→3) (س² - 9)/(س² - 3س) = ______.",
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 95,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-pure|ar|13#1",
    "lessonId": "g|sec-2|math-pure|ar|13",
    "format": "mcq",
    "prompt": "نها(س→∞) 1/س =",
    "options": [
-    "لا نهاية",
     "1",
+    "لا نهاية",
     "0"
    ],
    "answer": "0",
@@ -4693,85 +3582,10 @@
    "prompt": "نها(س→∞) (2س + 1)/س =",
    "options": [
     "1",
-    "2",
-    "لا نهاية"
-   ],
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 103,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|13#4",
-   "lessonId": "g|sec-2|math-pure|ar|13",
-   "format": "blank",
-   "prompt": "نها(س→∞) (3س2 + 1)/س2 = ______.",
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 103,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|13#5",
-   "lessonId": "g|sec-2|math-pure|ar|13",
-   "format": "mcq",
-   "prompt": "نها(س→∞) (س + 1)/س2 =",
-   "options": [
     "لا نهاية",
-    "1",
-    "0"
-   ],
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 103,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|13#6",
-   "lessonId": "g|sec-2|math-pure|ar|13",
-   "format": "blank",
-   "prompt": "نها(س→-∞) 1/س2 = ______.",
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 103,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|13#7",
-   "lessonId": "g|sec-2|math-pure|ar|13",
-   "format": "mcq",
-   "prompt": "نها(س→∞) (4س2 - 1)/(2س2 + 3) =",
-   "options": [
-    "4",
-    "1/2",
     "2"
    ],
    "answer": "2",
-   "generated": true,
-   "sourcePage": 103,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|13#8",
-   "lessonId": "g|sec-2|math-pure|ar|13",
-   "format": "blank",
-   "prompt": "نها(س→∞) (س2 + س)/س2 = ______.",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 103,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|13#9",
-   "lessonId": "g|sec-2|math-pure|ar|13",
-   "format": "mcq",
-   "prompt": "نها(س→∞) (5س3)/(س3 + 1) =",
-   "options": [
-    "1",
-    "5",
-    "0"
-   ],
-   "answer": "5",
    "generated": true,
    "sourcePage": 103,
    "source": "authored"
@@ -4802,9 +3616,9 @@
    "format": "mcq",
    "prompt": "نها(س→∞) (س + 1)/س² =",
    "options": [
-    "0",
+    "1",
     "∞",
-    "1"
+    "0"
    ],
    "answer": "0",
    "generated": true,
@@ -4827,9 +3641,9 @@
    "format": "mcq",
    "prompt": "نها(س→∞) (4س² - 1)/(2س² + 3) =",
    "options": [
-    "2",
+    "1/2",
     "4",
-    "1/2"
+    "2"
    ],
    "answer": "2",
    "generated": true,
@@ -4852,21 +3666,11 @@
    "format": "mcq",
    "prompt": "نها(س→∞) (5س³)/(س³ + 1) =",
    "options": [
-    "5",
     "1",
-    "0"
+    "0",
+    "5"
    ],
    "answer": "5",
-   "generated": true,
-   "sourcePage": 103,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|13#17",
-   "lessonId": "g|sec-2|math-pure|ar|13",
-   "format": "blank",
-   "prompt": "نها(س→∞) (2س)/(س²) = ______.",
-   "answer": "0",
    "generated": true,
    "sourcePage": 103,
    "source": "authored"
@@ -4878,8 +3682,8 @@
    "prompt": "نها(س→0) (حا س)/س =",
    "options": [
     "لا نهاية",
-    "1",
-    "0"
+    "0",
+    "1"
    ],
    "answer": "1",
    "generated": true,
@@ -4902,9 +3706,9 @@
    "format": "mcq",
    "prompt": "نها(س→0) (حا 3س)/س =",
    "options": [
+    "1",
     "0",
-    "3",
-    "1"
+    "3"
    ],
    "answer": "3",
    "generated": true,
@@ -4927,9 +3731,9 @@
    "format": "mcq",
    "prompt": "نها(س→0) (1 - جتا س)/س =",
    "options": [
-    "1",
+    "0",
     "لا نهاية",
-    "0"
+    "1"
    ],
    "answer": "0",
    "generated": true,
@@ -4952,9 +3756,9 @@
    "format": "mcq",
    "prompt": "نها(س→0) (حا 4س)/(حا 2س) =",
    "options": [
+    "4",
     "2",
-    "1",
-    "4"
+    "1"
    ],
    "answer": "2",
    "generated": true,
@@ -4977,9 +3781,9 @@
    "format": "mcq",
    "prompt": "نها(س→0) (حا 6س)/(3س) =",
    "options": [
-    "2",
     "3",
-    "6"
+    "6",
+    "2"
    ],
    "answer": "2",
    "generated": true,
@@ -5002,8 +3806,8 @@
    "format": "mcq",
    "prompt": "لكي تكون نها(س→أ) د(س) موجودة يجب أن تكون النهاية من اليمين والنهاية من اليسار:",
    "options": [
-    "مختلفتين",
     "إحداهما صفرًا",
+    "مختلفتين",
     "متساويتين"
    ],
    "answer": "متساويتين",
@@ -5027,9 +3831,9 @@
    "format": "mcq",
    "prompt": "إذا كانت نها(س→1+) د(س) = 2 ونها(س→1−) د(س) = 5 فإن نها(س→1) د(س):",
    "options": [
+    "غير موجودة",
     "تساوي 5",
-    "تساوي 2",
-    "غير موجودة"
+    "تساوي 2"
    ],
    "answer": "غير موجودة",
    "generated": true,
@@ -5052,9 +3856,9 @@
    "format": "mcq",
    "prompt": "للدالة د(س) = |س|/س عند س → 0: نها(س→0−) د(س) =",
    "options": [
-    "-1",
     "0",
-    "2"
+    "2",
+    "-1"
    ],
    "answer": "-1",
    "generated": true,
@@ -5067,9 +3871,9 @@
    "format": "mcq",
    "prompt": "نها(س→0) |س| =",
    "options": [
+    "غير موجودة",
     "0",
-    "1",
-    "غير موجودة"
+    "1"
    ],
    "answer": "0",
    "generated": true,
@@ -5093,8 +3897,8 @@
    "prompt": "لكي تكون نها(س→أ) د(س) موجودة يجب أن تكون النهايتان من اليمين واليسار:",
    "options": [
     "متساويتين",
-    "مختلفتين",
-    "إحداهما صفرًا"
+    "إحداهما صفرًا",
+    "مختلفتين"
    ],
    "answer": "متساويتين",
    "generated": true,
@@ -5107,9 +3911,9 @@
    "format": "mcq",
    "prompt": "إذا كانت نها(س→4+) د(س) = 7 ونها(س→4−) د(س) = 7 فإن نها(س→4) د(س) =",
    "options": [
+    "0",
     "غير موجودة",
-    "7",
-    "0"
+    "7"
    ],
    "answer": "7",
    "generated": true,
@@ -5143,8 +3947,8 @@
    "prompt": "الدالة د متصلة عند س = أ إذا تحقق:",
    "options": [
     "د(أ) = 0",
-    "نها(س→أ) د(س) = د(أ)",
-    "نها(س→أ) د(س) = ∞"
+    "نها(س→أ) د(س) = ∞",
+    "نها(س→أ) د(س) = د(أ)"
    ],
    "answer": "نها(س→أ) د(س) = د(أ)",
    "generated": true,
@@ -5187,21 +3991,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|math-pure|ar|16#5",
-   "lessonId": "g|sec-2|math-pure|ar|16",
-   "format": "mcq",
-   "prompt": "الدالة د(س) = (س2 - 1)/(س - 1) غير متصلة عند س =",
-   "options": [
-    "0",
-    "-2",
-    "1"
-   ],
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 119,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-pure|ar|16#6",
    "lessonId": "g|sec-2|math-pure|ar|16",
    "format": "blank",
@@ -5217,21 +4006,11 @@
    "format": "mcq",
    "prompt": "مجموع دالتين متصلتين على فترة هو دالة:",
    "options": [
-    "متصلة على الفترة",
     "غير متصلة",
+    "متصلة على الفترة",
     "غير معرفة"
    ],
    "answer": "متصلة على الفترة",
-   "generated": true,
-   "sourcePage": 119,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|16#8",
-   "lessonId": "g|sec-2|math-pure|ar|16",
-   "format": "blank",
-   "prompt": "الدالة د(س) = س2 + 2س متصلة على ______.",
-   "answer": "ح",
    "generated": true,
    "sourcePage": 119,
    "source": "authored"
@@ -5242,9 +4021,9 @@
    "format": "mcq",
    "prompt": "الدالة د(س) = 1/(س - 3) غير متصلة عند س =",
    "options": [
-    "0",
     "-4",
-    "3"
+    "3",
+    "0"
    ],
    "answer": "3",
    "generated": true,
@@ -5267,9 +4046,9 @@
    "format": "mcq",
    "prompt": "أوجد قيمة ج التي تجعل الدالة متصلة عند س = 2: د(س) = (س2 - 4)/(س - 2) عندما س ≠ 2، د(س) = ج عندما س = 2.",
    "options": [
-    "2",
+    "4",
     "0",
-    "4"
+    "2"
    ],
    "answer": "4",
    "generated": true,
@@ -5282,8 +4061,8 @@
    "format": "mcq",
    "prompt": "أوجد قيمة ج التي تجعل الدالة متصلة عند س = 3: د(س) = (س2 - س - 6)/(س - 3) عندما س ≠ 3، د(س) = ج عندما س = 3.",
    "options": [
-    "5",
     "6",
+    "5",
     "3"
    ],
    "answer": "5",
@@ -5297,9 +4076,9 @@
    "format": "mcq",
    "prompt": "الدالة د(س) = (س2 - 9)/(س - 3) عند س = 3:",
    "options": [
+    "عدم اتصال لا قابل للإزالة",
     "عدم اتصال قابل للإزالة",
-    "متصلة",
-    "عدم اتصال لا قابل للإزالة"
+    "متصلة"
    ],
    "answer": "عدم اتصال قابل للإزالة",
    "generated": true,
@@ -5312,9 +4091,9 @@
    "format": "mcq",
    "prompt": "الدالة د(س) = (س² - 1)/(س - 1) غير متصلة عند س =",
    "options": [
-    "1",
     "-2",
-    "0"
+    "0",
+    "1"
    ],
    "answer": "1",
    "generated": true,
@@ -5330,51 +4109,6 @@
    "generated": true,
    "sourcePage": 119,
    "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|16#16",
-   "lessonId": "g|sec-2|math-pure|ar|16",
-   "format": "mcq",
-   "prompt": "أوجد قيمة ج التي تجعل الدالة متصلة عند س = 2: د(س) = (س² - 4)/(س - 2) عندما س ≠ 2، د(س) = ج عندما س = 2.",
-   "options": [
-    "2",
-    "4",
-    "0"
-   ],
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 119,
-   "source": "printed"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|16#17",
-   "lessonId": "g|sec-2|math-pure|ar|16",
-   "format": "mcq",
-   "prompt": "أوجد قيمة ج التي تجعل الدالة متصلة عند س = 3: د(س) = (س² - س - 6)/(س - 3) عندما س ≠ 3، د(س) = ج عندما س = 3.",
-   "options": [
-    "6",
-    "5",
-    "3"
-   ],
-   "answer": "5",
-   "generated": true,
-   "sourcePage": 119,
-   "source": "printed"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|16#18",
-   "lessonId": "g|sec-2|math-pure|ar|16",
-   "format": "mcq",
-   "prompt": "الدالة د(س) = (س² - 9)/(س - 3) عند س = 3:",
-   "options": [
-    "متصلة",
-    "عدم اتصال قابل للإزالة",
-    "عدم اتصال لا قابل للإزالة"
-   ],
-   "answer": "عدم اتصال قابل للإزالة",
-   "generated": true,
-   "sourcePage": 119,
-   "source": "printed"
   },
   {
    "id": "g|sec-2|math-pure|ar|17#1",
@@ -5407,8 +4141,8 @@
    "format": "mcq",
    "prompt": "في مثلث فيه أ = 30°، ب = 60°، والضلع أ = 5 فإن الضلع ب =",
    "options": [
-    "5",
     "10",
+    "5",
     "5 جذر 3"
    ],
    "answer": "5 جذر 3",
@@ -5432,8 +4166,8 @@
    "format": "mcq",
    "prompt": "يستخدم قانون الجيب عندما نعلم:",
    "options": [
-    "ضلعين والزاوية بينهما",
     "ثلاثة أضلاع",
+    "ضلعين والزاوية بينهما",
     "زاويتين وضلعًا"
    ],
    "answer": "زاويتين وضلعًا",
@@ -5457,8 +4191,8 @@
    "format": "mcq",
    "prompt": "في مثلث زواياه 30°، 60°، 90° والضلع المقابل للزاوية 90° = 10 فإن الضلع المقابل للزاوية 30° =",
    "options": [
-    "5 جذر 3",
     "5",
+    "5 جذر 3",
     "10"
    ],
    "answer": "5",
@@ -5477,29 +4211,14 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|math-pure|ar|17#9",
-   "lessonId": "g|sec-2|math-pure|ar|17",
-   "format": "mcq",
-   "prompt": "في مثلث أ = 30°، ب = 60°، والضلع أ = 5 فإن الضلع ب =",
-   "options": [
-    "10",
-    "5 جذر 3",
-    "5"
-   ],
-   "answer": "5 جذر 3",
-   "generated": true,
-   "sourcePage": 120,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-pure|ar|17#10",
    "lessonId": "g|sec-2|math-pure|ar|17",
    "format": "mcq",
    "prompt": "في مثلث أ = 45°، ب = 45°، والضلع أ = 7 فإن الضلع ب =",
    "options": [
     "14",
-    "7 جذر 2",
-    "7"
+    "7",
+    "7 جذر 2"
    ],
    "answer": "7",
    "generated": true,
@@ -5522,8 +4241,8 @@
    "format": "mcq",
    "prompt": "قانون جيب التمام: ج2 =",
    "options": [
-    "أ2 + ب2 - 2 أ ب جتا ج",
     "أ2 + ب2 + 3 أ ب جتا ج",
+    "أ2 + ب2 - 2 أ ب جتا ج",
     "أ2 - ب2"
    ],
    "answer": "أ2 + ب2 - 2 أ ب جتا ج",
@@ -5572,9 +4291,9 @@
    "format": "mcq",
    "prompt": "يستخدم قانون جيب التمام عندما نعلم:",
    "options": [
-    "ثلاث زوايا",
     "زاويتين وضلعًا",
-    "ضلعين والزاوية بينهما"
+    "ضلعين والزاوية بينهما",
+    "ثلاث زوايا"
    ],
    "answer": "ضلعين والزاوية بينهما",
    "generated": true,
@@ -5592,41 +4311,11 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|math-pure|ar|18#7",
-   "lessonId": "g|sec-2|math-pure|ar|18",
-   "format": "mcq",
-   "prompt": "في مثلث أ = 2، ب = 3، جتا ج = 1/3 فإن ج2 =",
-   "options": [
-    "11",
-    "9",
-    "13"
-   ],
-   "answer": "9",
-   "generated": true,
-   "sourcePage": 136,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-pure|ar|18#8",
    "lessonId": "g|sec-2|math-pure|ar|18",
    "format": "blank",
    "prompt": "في مثلث ضلعاه 5، 5 والقاعدة 6 فإن جتا الزاوية بين الضلعين المتساويين = ______.",
    "answer": "7/25",
-   "generated": true,
-   "sourcePage": 136,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|18#9",
-   "lessonId": "g|sec-2|math-pure|ar|18",
-   "format": "mcq",
-   "prompt": "في مثلث أ = 4، ب = 5، جتا ج = 1/2 فإن ج2 =",
-   "options": [
-    "21",
-    "41",
-    "9"
-   ],
-   "answer": "21",
    "generated": true,
    "sourcePage": 136,
    "source": "authored"
@@ -5647,8 +4336,8 @@
    "format": "mcq",
    "prompt": "البحث بالملاحة البحرية: غدير وكريم يقفان على جانبي نهر والمسافة بينهما 80 مترًا، والزاوية عند غدير 75° وعند كريم 40°. كم يبعد كريم عن القارب (لأقرب متر)؟",
    "options": [
-    "85 مترًا",
     "72 مترًا",
+    "85 مترًا",
     "64 مترًا"
    ],
    "answer": "85 مترًا",
@@ -5662,8 +4351,8 @@
    "format": "mcq",
    "prompt": "البحث بالزراعة: أرض على شكل مثلث طولا ضلعين فيها 98 م و64 م والزاوية المحصورة بينهما 50°. طول السياج المحيط بالأرض (لأقرب متر) هو:",
    "options": [
-    "210 مترًا",
     "162 مترًا",
+    "210 مترًا",
     "237 مترًا"
    ],
    "answer": "237 مترًا",
@@ -5677,29 +4366,14 @@
    "format": "mcq",
    "prompt": "البرهان النظري: أثبت أن (أب + أج)2 + (أب - أج)2 = 2[(أب)2 + (أج)2]. إذا كان أب = 5، أج = 8، بج = 12، فأوجد ق(∠أ).",
    "options": [
-    "≈ 133.4°",
+    "≈ 46.6°",
     "≈ 120°",
-    "≈ 46.6°"
+    "≈ 133.4°"
    ],
    "answer": "≈ 133.4°",
    "generated": true,
    "sourcePage": 144,
    "source": "printed"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|18#14",
-   "lessonId": "g|sec-2|math-pure|ar|18",
-   "format": "mcq",
-   "prompt": "قانون جيب التمام: ج² =",
-   "options": [
-    "أ² + ب² - 2 أ ب جتا ج",
-    "أ² - ب²",
-    "أ² + ب² + 3 أ ب جتا ج"
-   ],
-   "answer": "أ² + ب² - 2 أ ب جتا ج",
-   "generated": true,
-   "sourcePage": 136,
-   "source": "authored"
   },
   {
    "id": "g|sec-2|math-pure|ar|18#15",
@@ -5722,46 +4396,31 @@
    "format": "mcq",
    "prompt": "في مثلث أ = 4، ب = 5، جتا ج = 1/2 فإن ج² =",
    "options": [
-    "21",
     "9",
-    "41"
+    "41",
+    "21"
    ],
    "answer": "21",
    "generated": true,
    "sourcePage": 136,
    "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-pure|ar|18#17",
-   "lessonId": "g|sec-2|math-pure|ar|18",
-   "format": "mcq",
-   "prompt": "البرهان النظري: أثبت أن (أب + أج)² + (أب - أج)² = 2[(أب)² + (أج)²]. إذا كان أب = 5، أج = 8، بج = 12، فأوجد ق(∠أ).",
-   "options": [
-    "≈ 133.4°",
-    "≈ 120°",
-    "≈ 46.6°"
-   ],
-   "answer": "≈ 133.4°",
-   "generated": true,
-   "sourcePage": 144,
-   "source": "printed"
   }
  ],
  "perLesson": [
   {
    "lessonId": "g|sec-2|math-pure|ar|0",
    "title": "1-1 الدوال الحقيقية",
-   "count": 54
+   "count": 34
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|1",
    "title": "2-1 بعض خواص الدوال",
-   "count": 27
+   "count": 17
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|2",
    "title": "3-1 اطراد الدوال",
-   "count": 25
+   "count": 18
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|3",
@@ -5771,7 +4430,7 @@
   {
    "lessonId": "g|sec-2|math-pure|ar|4",
    "title": "5-1 حل معادلات ومتباينات القيمة المطلقة",
-   "count": 41
+   "count": 40
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|5",
@@ -5791,32 +4450,32 @@
   {
    "lessonId": "g|sec-2|math-pure|ar|8",
    "title": "4-2 الدالة العكسية",
-   "count": 31
+   "count": 18
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|9",
    "title": "5-2 الدالة اللوغاريتمية وتمثيلها البياني",
-   "count": 32
+   "count": 18
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|10",
    "title": "6-2 بعض خواص اللوغاريتمات",
-   "count": 16
+   "count": 9
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|11",
    "title": "1-3 مقدمة في النهايات",
-   "count": 15
+   "count": 10
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|12",
    "title": "2-3 إيجاد نهاية الدالة جبريًا",
-   "count": 19
+   "count": 10
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|13",
    "title": "3-3 نهاية الدالة عند اللانهاية",
-   "count": 17
+   "count": 10
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|14",
@@ -5831,17 +4490,17 @@
   {
    "lessonId": "g|sec-2|math-pure|ar|16",
    "title": "6-3 الاتصال",
-   "count": 18
+   "count": 13
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|17",
    "title": "1-4 قانون الجيب",
-   "count": 11
+   "count": 10
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|18",
    "title": "2-4 قانون جيب التمام",
-   "count": 17
+   "count": 13
   }
  ],
  "lessons": [
