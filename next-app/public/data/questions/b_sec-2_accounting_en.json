@@ -529,38 +529,6 @@
    "source": "authored"
   },
   {
-   "id": "b|sec-2|accounting|en|5#5",
-   "lessonId": "b|sec-2|accounting|en|5",
-   "format": "mcq",
-   "prompt": "Total assets in Omar’s Statement of Financial Position are:",
-   "options": [
-    "100,000 EGP",
-    "95,000 EGP",
-    "75,000 EGP",
-    "120,000 EGP"
-   ],
-   "answer": "100,000 EGP",
-   "generated": true,
-   "sourcePage": 26,
-   "source": "authored"
-  },
-  {
-   "id": "b|sec-2|accounting|en|5#6",
-   "lessonId": "b|sec-2|accounting|en|5",
-   "format": "mcq",
-   "prompt": "Total liabilities and equity in Omar’s Statement of Financial Position are:",
-   "options": [
-    "100,000 EGP",
-    "75,000 EGP",
-    "95,000 EGP",
-    "20,000 EGP"
-   ],
-   "answer": "95,000 EGP",
-   "generated": true,
-   "sourcePage": 26,
-   "source": "authored"
-  },
-  {
    "id": "b|sec-2|accounting|en|5#7",
    "lessonId": "b|sec-2|accounting|en|5",
    "format": "mcq",
@@ -584,38 +552,6 @@
    "answer": "one",
    "generated": true,
    "sourcePage": 24,
-   "source": "authored"
-  },
-  {
-   "id": "b|sec-2|accounting|en|5#9",
-   "lessonId": "b|sec-2|accounting|en|5",
-   "format": "mcq",
-   "prompt": "The debit side total of Omar’s trial balance was:",
-   "options": [
-    "195,000 EGP",
-    "120,000 EGP",
-    "200,000 EGP",
-    "190,000 EGP"
-   ],
-   "answer": "200,000 EGP",
-   "generated": true,
-   "sourcePage": 25,
-   "source": "authored"
-  },
-  {
-   "id": "b|sec-2|accounting|en|5#10",
-   "lessonId": "b|sec-2|accounting|en|5",
-   "format": "mcq",
-   "prompt": "The credit side total of Omar’s trial balance was:",
-   "options": [
-    "200,000 EGP",
-    "120,000 EGP",
-    "205,000 EGP",
-    "195,000 EGP"
-   ],
-   "answer": "195,000 EGP",
-   "generated": true,
-   "sourcePage": 25,
    "source": "authored"
   },
   {
@@ -12987,38 +12923,6 @@
   },
   {
    "format": "mcq",
-   "prompt": "In the Omar Trading example, total assets were:",
-   "options": [
-    "100,000 EGP",
-    "95,000 EGP",
-    "120,000 EGP",
-    "195,000 EGP"
-   ],
-   "answer": "100,000 EGP",
-   "lessonId": "b|sec-2|accounting|en|5",
-   "sourcePage": 22,
-   "source": "authored",
-   "generated": true,
-   "id": "b|sec-2|accounting|en|5#36"
-  },
-  {
-   "format": "mcq",
-   "prompt": "In the Omar Trading example, total liabilities and equity were:",
-   "options": [
-    "100,000 EGP",
-    "75,000 EGP",
-    "20,000 EGP",
-    "95,000 EGP"
-   ],
-   "answer": "95,000 EGP",
-   "lessonId": "b|sec-2|accounting|en|5",
-   "sourcePage": 22,
-   "source": "authored",
-   "generated": true,
-   "id": "b|sec-2|accounting|en|5#37"
-  },
-  {
-   "format": "mcq",
    "prompt": "The imbalance in Omar's Statement of Financial Position signals:",
    "options": [
     "an arithmetical profit",
@@ -21722,12 +21626,13 @@
     "247,000 EGP",
     "127,000 EGP"
    ],
-   "answer": "247,000 EGP",
+   "answer": "207,000 EGP",
    "lessonId": "b|sec-2|accounting|en|12",
    "sourcePage": 49,
    "source": "authored",
    "generated": true,
-   "id": "b|sec-2|accounting|en|12#33"
+   "id": "b|sec-2|accounting|en|12#33",
+   "fix_note": "الأصول = النقدية 127,000 + المعدات 60,000 + المدينون 20,000 = 207,000، وده يساوي رأس المال 182,000 + الدائنون 25,000. الـ40,000 بضاعة اتباعت خلاص (تكلفة المبيعات 40,000) فمش أصل"
   },
   {
    "format": "mcq",
@@ -40448,12 +40353,13 @@
     "5,000 on the debit side",
     "257,000 on the credit side"
    ],
-   "answer": "5,000 on the credit side",
+   "answer": "5,000 on the debit side",
    "lessonId": "b|sec-2|accounting|en|27",
    "sourcePage": 97,
    "source": "authored",
    "generated": true,
-   "id": "b|sec-2|accounting|en|27#19"
+   "id": "b|sec-2|accounting|en|27#19",
+   "fix_note": "الأرصدة 252,000 مدين و257,000 دائن، فالفرق 5,000 بيتحط في الجانب المدين لميزان المراجعة، فحساب المعلق بيتفتح بـ5,000 مدين (وده اللي تصحيح الخطأ 1 بيعمله: دائن معلق 5,000)"
   },
   {
    "format": "mcq",
@@ -55798,12 +55704,13 @@
     "2,500",
     "3,000"
    ],
-   "answer": "3,000",
+   "answer": "4,000",
    "lessonId": "b|sec-2|accounting|en|39",
    "sourcePage": 14,
    "source": "authored",
    "generated": true,
-   "id": "b|sec-2|accounting|en|39#40"
+   "id": "b|sec-2|accounting|en|39#40",
+   "fix_note": "رصيد البنك = 4,000 − إيداعات في الطريق 2,000 + شيكات معلقة 2,000 = 4,000"
   },
   {
    "format": "mcq",
@@ -57996,12 +57903,13 @@
     "1,200",
     "600"
    ],
-   "answer": "800",
+   "answer": "600",
    "lessonId": "b|sec-2|accounting|en|40",
    "sourcePage": 16,
    "source": "authored",
    "generated": true,
-   "id": "b|sec-2|accounting|en|40#98"
+   "id": "b|sec-2|accounting|en|40#98",
+   "fix_note": "فرق المطابقة = الإيداعات في الطريق 1,800 − الشيكات المعلقة 1,200 = 600 (زي حالة أشرف 5,400 − 3,600 = 1,800)"
   },
   {
    "format": "mcq",
@@ -58318,7 +58226,7 @@
   {
    "lessonId": "b|sec-2|accounting|en|5",
    "title": "Section 5: From Trial Balance to Financial Statements",
-   "count": 110
+   "count": 104
   },
   {
    "lessonId": "b|sec-2|accounting|en|6",
