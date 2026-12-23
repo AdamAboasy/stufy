@@ -189,6 +189,8 @@ export const LessonQuiz: React.FC<Props> = ({
   }, [served]);
 
   const [revealed, setRevealed] = useState<Record<string, boolean>>({});
+  // وضع المراجعة: الخيار اللي الطالب داس عليه — الضغطة بتعلّمه وبتكشف الإجابة على طول
+  const [picked, setPicked] = useState<Record<string, string>>({});
   const [zoomed, setZoomed] = useState<string | null>(null);
   const dialogRef = useDialogFocus<HTMLDivElement>(true);
   const zoomRef = useDialogFocus<HTMLDivElement>(zoomed !== null);
@@ -311,11 +313,36 @@ export const LessonQuiz: React.FC<Props> = ({
         <SourceBookNote question={q} isArabic={isArabic} />
         {showOptions && q.options && q.options.length > 0 && (
           <ul className="grid grid-cols-1 gap-1">
-            {q.options.map(opt => (
-              <li key={opt} className="min-h-[44px] flex items-center px-3 py-1.5 rounded-xl border border-line bg-surface text-xs text-slate-700" {...dirProps(opt)}>
-                {opt}
-              </li>
-            ))}
+            {q.options.map(opt => {
+              const isPicked = picked[q.id] === opt;
+              const isAnswer = !!revealed[q.id] && opt.trim() === String(q.answer || '').trim();
+              const isWrongPick = !!revealed[q.id] && isPicked && !isAnswer;
+              return (
+                <li key={opt}>
+                  <button
+                    type="button"
+                    aria-pressed={isPicked}
+                    onClick={() => {
+                      setPicked(p => ({ ...p, [q.id]: opt }));
+                      setRevealed(r => ({ ...r, [q.id]: true }));
+                    }}
+                    className={`w-full min-h-[44px] flex items-center gap-2 px-3 py-1.5 rounded-xl border text-xs text-start transition-colors ${
+                      isAnswer
+                        ? 'border-emerald-400 bg-emerald-50 text-emerald-800 font-bold'
+                        : isWrongPick
+                          ? 'border-rose-400 bg-rose-50 text-rose-800'
+                          : isPicked
+                            ? 'border-brand-blue bg-brand-blue/10 text-slate-900 font-bold'
+                            : 'border-line bg-surface text-slate-700 hover:border-brand-blue/60'
+                    }`}
+                    {...dirProps(opt)}
+                  >
+                    <span className="min-w-0 flex-1">{opt}</span>
+                    {isAnswer && <Check className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />}
+                  </button>
+                </li>
+              );
+            })}
           </ul>
         )}
         {revealed[q.id] ? (
