@@ -17,19 +17,19 @@ const subjects = (list: BankMeta[]): string[] => list.map(bank => partsOf(bank.b
  * الاختبارات دي بتفشل على الكود القديم، لأن القديم ما كانش فيه فلتر مواد خالص.
  */
 
-test('تالتة عام علمي: بنوك مواده بس — ٨ بنوك / ١١,٠٩٩ سؤال، مش ٢٥ / ٢٠,١٥٤', () => {
+test('تالتة عام علمي: بنوك مواده بس — ٦ بنوك / ١٢,٦٠٩ سؤال، مش ٢٥ / ٢٠,١٥٤', () => {
   const picked = banksForStudent(banks, {
     stageId: 'sec-3',
     system: 'general',
     subjectIds: ['arabic', 'english', 'biology', 'chemistry', 'physics', 'geology']
   });
-  assert.equal(picked.length, 11);
-  assert.equal(total(picked), 19307);
+  assert.equal(picked.length, 6);
+  assert.equal(total(picked), 12609);
 
-  // اللي كان بيحصل قبل الإصلاح: المرحلة كلها
+  // اللي كان بيحصل قبل الإصلاح: المرحلة كلها بكل نسخها اللغوية
   const stageOnly = banksForStudent(banks, { stageId: 'sec-3', system: 'general' });
-  assert.equal(stageOnly.length, 31);
-  assert.equal(total(stageOnly), 29790);
+  assert.equal(stageOnly.length, 19);
+  assert.equal(total(stageOnly), 19114);
 
   assert.deepEqual([...new Set(subjects(picked))].sort(), ['arabic', 'biology', 'chemistry', 'english', 'physics']);
   for (const stranger of ['math-pure', 'math-applied', 'statistics', 'psychology', 'national-ed', 'ict']) {
@@ -43,16 +43,16 @@ test('رياضة تالتة: اختيار «math» يطلع math-pure بس، م�
     system: 'general',
     subjectIds: ['arabic', 'english', 'math', 'chemistry', 'physics']
   });
-  assert.equal(picked.length, 11);
-  assert.equal(total(picked), 22714);
+  assert.equal(picked.length, 6);
+  assert.equal(total(picked), 13717);
   assert.deepEqual([...new Set(subjects(picked))].sort(), ['arabic', 'chemistry', 'english', 'math-pure', 'physics']);
   assert.ok(!subjects(picked).includes('math-applied'));
 });
 
 test('رياضة تانية ثانوي: العائلة كلها بتفضل (المنهج بيعتبرها مادة واحدة)', () => {
   const picked = banksForStudent(banks, { stageId: 'sec-2', system: 'general', subjectIds: ['math'] });
-  assert.equal(picked.length, 5);
-  assert.equal(total(picked), 1385);
+  assert.equal(picked.length, 3);
+  assert.equal(total(picked), 967);
   assert.deepEqual([...new Set(subjects(picked))].sort(), ['math-applied', 'math-general', 'math-pure']);
 });
 
@@ -62,11 +62,11 @@ test('«arabic» مش بتسحب «arabic-grammar»', () => {
   assert.equal(total(picked), 816);
 });
 
-test('نسخ اللغة بتفضل كلها للمادة المختارة (تالتة أحياء: ar + en + fr)', () => {
+test('المادة المختارة بتظهر بنسخة لغتها: طالب عربي أحياء = ar بس', () => {
   const picked = banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: ['biology'] });
-  assert.equal(picked.length, 3);
-  assert.equal(total(picked), 566);
-  assert.deepEqual(picked.map(bank => partsOf(bank.bookKey).track).sort(), ['ar', 'en', 'fr']);
+  assert.equal(picked.length, 1);
+  assert.equal(total(picked), 389);
+  assert.deepEqual(picked.map(bank => partsOf(bank.bookKey).track), ['ar']);
 });
 
 test('مادة في المنهج ومالهاش بنك مش بتفضّي القايمة ولا بتوسّعها', () => {
@@ -85,8 +85,8 @@ test('مادة في المنهج ومالهاش بنك مش بتفضّي الق�
 
 test('subjectIds فاضية = نفس سلوك المسار القديم بالظبط (١٩,٨٤٦ و١٨,٥٣٤)', () => {
   const noSubjects = banksForStudent(banks, { stageId: 'sec-3', system: 'general', secondLanguage: 'english' });
-  assert.equal(noSubjects.length, 29);
-  assert.equal(total(noSubjects), 29482);
+  assert.equal(noSubjects.length, 17);
+  assert.equal(total(noSubjects), 18806);
 
   const islamic = banksForStudent(banks, {
     stageId: 'sec-3',
@@ -94,8 +94,8 @@ test('subjectIds فاضية = نفس سلوك المسار القديم بالظ
     secondLanguage: 'english',
     religiousEducation: 'islamic'
   });
-  assert.equal(islamic.length, 28);
-  assert.equal(total(islamic), 28171);
+  assert.equal(islamic.length, 16);
+  assert.equal(total(islamic), 17495);
 });
 
 test('النظام والمرحلة لسه بيفلتروا: أزهر تانية ١٢ بنك / ٣,٨٦٠', () => {
@@ -125,8 +125,8 @@ test('طالب من غير مسار: بنوك عام بس — نفس صف «عا
 
   // نفس الحاجة لما النظام يتبعت null صريح (الحساب القديم من غير academicPath)
   const sec2 = banksForStudent(banks, { stageId: 'sec-2', system: null });
-  assert.equal(sec2.length, 22);
-  assert.equal(total(sec2), 7539);
+  assert.equal(sec2.length, 16);
+  assert.equal(total(sec2), 6407);
   assert.notEqual(total(sec2), 26743); // الاتحاد اللي كان بيحصل قبل الإصلاح
 });
 
@@ -177,8 +177,9 @@ test('حد المواد في الباقة بيقصّ اختيار الطالب: 
   const chosen = ['arabic', 'chemistry', 'physics', 'biology'];
   const free = banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: chosen, maxSubjects: 2 });
   assert.deepEqual([...new Set(subjects(free))].sort(), ['arabic', 'chemistry']);
-  // ٩٣٨ عربي تالتة + ٤٧٦٨ بنك الكيمياء + ٢٣٦ بنك كيمياء مندليف ج١ المنفصل
-  assert.equal(total(free), 5389 + 5209 + 236);
+  // عربي تالتة ٢,٧٥٨ + كيمياء عربي ٤,٨٣١ + كيمياء خارجي ٢٢٠ (النسخ الإنجليزية
+  // والفرنساوية بتتشال لأن الطالب عربي)
+  assert.equal(total(free), 2758 + 4831 + 220);
 
   // شاطر ٤ مواد: الاختيار كله بيفضل
   const basic = banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: chosen, maxSubjects: 4 });
@@ -236,15 +237,18 @@ test('لغة الكتاب: «لغات» لسه من غير فلتر لحد ما 
   assert.equal(languages.filter(bank => partsOf(bank.bookKey).subject === 'biology').length, 3);
 });
 
-test('لغة الكتاب: الحساب القديم اللي مالوش لغة بيفضل شايف كل النسخ (مفيش حد بيخسر حاجة)', () => {
+test('لغة الكتاب: الحساب القديم اللي مالوش لغة بيتعامل كـ«عربي» (زي system الفاضي = عام)', () => {
   const noLanguage = banksForStudent(banks, {
     stageId: 'sec-3',
     system: 'general',
     subjectIds: ['arabic', 'english', 'biology', 'chemistry', 'physics', 'geology']
   });
-  assert.equal(noLanguage.length, 11);
-  assert.equal(total(noLanguage), 19307);
-  assert.equal(noLanguage.filter(bank => partsOf(bank.bookKey).subject === 'biology').length, 3);
+  assert.equal(noLanguage.length, 6);
+  assert.equal(total(noLanguage), 12609);
+  assert.deepEqual(
+    noLanguage.filter(bank => partsOf(bank.bookKey).subject === 'biology').map(bank => bank.bookKey),
+    ['g|sec-3|biology|ar']
+  );
 });
 
 test('لغة الكتاب: مادة مالهاش نسخة بلغة الطالب بتفضل ظاهرة (مفيش مادة بتختفي)', () => {
