@@ -664,6 +664,17 @@
    "answerNote": "إجابة محسوبة بحل المسألة، فالكتاب لا يحمل مفتاحًا مطبوعًا. صُحّح ربط الصفحة/الدرس في 2026-12-16 بعد فتح الصفحة والتأكد أن التمرين مطبوع هناك."
   },
   {
+   "id": "g|sec-1|math|ar|3#9",
+   "lessonId": "g|sec-1|math|ar|3",
+   "format": "open",
+   "prompt": "من الشكل المرسوم لدالة من الدرجة الثانية جذراها −1 و2: د(س) > 0 عندما س ∈ ......",
+   "answer": "س ∈ ح − [−1، 2]، أي ]−∞، −1[ ∪ ]2، ∞[. (ص 27)",
+   "generated": true,
+   "sourcePage": 25,
+   "source": "printed",
+   "answerNote": "إجابة محسوبة بحل المسألة، فالكتاب لا يحمل مفتاحًا مطبوعًا. صُحّح ربط الصفحة/الدرس في 2026-12-16 بعد فتح الصفحة والتأكد أن التمرين مطبوع هناك."
+  },
+  {
    "id": "g|sec-1|math|ar|3#10",
    "lessonId": "g|sec-1|math|ar|3",
    "format": "open",
@@ -1495,6 +1506,23 @@
    "answerNote": "من ص34."
   },
   {
+   "id": "g|sec-1|math|ar|5#18",
+   "lessonId": "g|sec-1|math|ar|5",
+   "format": "mcq",
+   "prompt": "إذا كان معامل التشابه ك > ١ فإن المضلع الثاني:",
+   "options": [
+    "تكبير للمضلع الأول",
+    "تصغير للمضلع الأول",
+    "مطابق للمضلع الأول",
+    "مساوٍ للمضلع الأول في المساحة"
+   ],
+   "answer": "تكبير للمضلع الأول",
+   "generated": true,
+   "sourcePage": 34,
+   "source": "authored",
+   "answerNote": "من ص34."
+  },
+  {
    "id": "g|sec-1|math|ar|5#19",
    "lessonId": "g|sec-1|math|ar|5",
    "format": "mcq",
@@ -1665,6 +1693,39 @@
    "answerNote": "من تعريف المضلعين المتشابهين المطبوع بص32."
   },
   {
+   "id": "g|sec-1|math|ar|5#29",
+   "lessonId": "g|sec-1|math|ar|5",
+   "format": "blank",
+   "prompt": "في مثال 1 المطبوع بص33، قيمة س تساوي ______ سم",
+   "answer": "10",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored",
+   "answerNote": "من المثال بص33: س/١٥ = ٢/٣."
+  },
+  {
+   "id": "g|sec-1|math|ar|5#30",
+   "lessonId": "g|sec-1|math|ar|5",
+   "format": "blank",
+   "prompt": "في مثال 2 المطبوع بص34، محيط المثلث د ه و يساوي ______ سم",
+   "answer": "27",
+   "generated": true,
+   "sourcePage": 34,
+   "source": "authored",
+   "answerNote": "من المثال بص34: ٨+٩+١٠."
+  },
+  {
+   "id": "g|sec-1|math|ar|5#31",
+   "lessonId": "g|sec-1|math|ar|5",
+   "format": "blank",
+   "prompt": "في مثال 2 المطبوع بص34، طول الضلع أب يساوي ______ سم",
+   "answer": "24",
+   "generated": true,
+   "sourcePage": 34,
+   "source": "authored",
+   "answerNote": "من المثال بص34: ٨ × ٣."
+  },
+  {
    "id": "g|sec-1|math|ar|5#32",
    "lessonId": "g|sec-1|math|ar|5",
    "format": "blank",
@@ -1685,6 +1746,17 @@
    "sourcePage": 34,
    "source": "authored",
    "answerNote": "من المثال بص34: ١٠ × ٣."
+  },
+  {
+   "id": "g|sec-1|math|ar|5#34",
+   "lessonId": "g|sec-1|math|ar|5",
+   "format": "blank",
+   "prompt": "إذا كان معامل تشابه المضلع أبجد للمضلع صعلك يساوي ك، فإن معامل تشابه صعلك للمضلع أبجد يساوي ______ (اكتب 1/ك)",
+   "answer": "1/ك",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored",
+   "answerNote": "من ص33."
   },
   {
    "id": "g|sec-1|math|ar|5#35",
@@ -1966,6 +2038,23 @@
    "answer": "مربع النسبة بين طولي أي ضلعين متناظرين فيهما",
    "generated": true,
    "sourcePage": 45,
+   "source": "authored",
+   "answerNote": "مكتوب من نص الدرس 2-3 (العلاقة بين مساحتي سطحَي مضلعين متشابهين) والنظرية والأمثلة المطبوعة في ص45-48."
+  },
+  {
+   "id": "g|sec-1|math|ar|7#8",
+   "lessonId": "g|sec-1|math|ar|7",
+   "format": "mcq",
+   "prompt": "النسبة بين مساحتي سطحَي مثلثين متشابهين تساوي أيضًا:",
+   "options": [
+    "مربع النسبة بين ارتفاعيهما المتناظرين",
+    "النسبة بين ارتفاعيهما",
+    "النسبة بين قاعدتيهما",
+    "مكعب معامل التشابه"
+   ],
+   "answer": "مربع النسبة بين ارتفاعيهما المتناظرين",
+   "generated": true,
+   "sourcePage": 46,
    "source": "authored",
    "answerNote": "مكتوب من نص الدرس 2-3 (العلاقة بين مساحتي سطحَي مضلعين متشابهين) والنظرية والأمثلة المطبوعة في ص45-48."
   },
@@ -2543,9 +2632,26 @@
     "4 سم",
     "3 سم",
     "5 سم",
-    "6 سم"
+    "5 سم"
    ],
    "answer": "4 سم",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "authored",
+   "answerNote": "مراجعة ٢٣ ديسمبر: كان مكتوب «ينصف ب» والمنصّف من الرأس أ (الإجابة بد = ٤، دج = ٣ متسقة مع منصّف أ)."
+  },
+  {
+   "id": "g|sec-1|math|ar|10#10",
+   "lessonId": "g|sec-1|math|ar|10",
+   "format": "mcq",
+   "prompt": "في المثلث أب ج إذا كان أب = 8 سم، أج = 6 سم، ب ج = 7 سم، ورسم أد ينصف أ ويقطع ب ج في د، فإن د ج =",
+   "options": [
+    "3 سم",
+    "4 سم",
+    "5 سم",
+    "2 سم"
+   ],
+   "answer": "3 سم",
    "generated": true,
    "sourcePage": 73,
    "source": "authored",
@@ -5271,7 +5377,7 @@
   {
    "lessonId": "g|sec-1|math|ar|3",
    "title": "1-4 إشارة الدالة",
-   "count": 25
+   "count": 26
   },
   {
    "lessonId": "g|sec-1|math|ar|4",
@@ -5281,7 +5387,7 @@
   {
    "lessonId": "g|sec-1|math|ar|5",
    "title": "2-1 تشابه المضلعات",
-   "count": 31
+   "count": 36
   },
   {
    "lessonId": "g|sec-1|math|ar|6",
@@ -5291,7 +5397,7 @@
   {
    "lessonId": "g|sec-1|math|ar|7",
    "title": "2-3 العلاقة بين مساحتي مضلعين متشابهين",
-   "count": 13
+   "count": 14
   },
   {
    "lessonId": "g|sec-1|math|ar|8",
@@ -5306,7 +5412,7 @@
   {
    "lessonId": "g|sec-1|math|ar|10",
    "title": "3-2 منصف الزاوية والأجزاء المتناسبة",
-   "count": 15
+   "count": 16
   },
   {
    "lessonId": "g|sec-1|math|ar|11",
