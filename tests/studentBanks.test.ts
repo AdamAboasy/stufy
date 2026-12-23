@@ -220,13 +220,20 @@ test('لغة الكتاب: طالب عربي بيشوف نسخة عربي واح
   assert.equal(arabic.length, 6);
   assert.equal(total(arabic), 12609);
 
-  const languages = banksForStudent(banks, { ...base, languageTrack: 'languages' });
-  assert.deepEqual(
-    languages.filter(bank => partsOf(bank.bookKey).subject === 'biology').map(bank => bank.bookKey),
-    ['g|sec-3|biology|en']
-  );
-  assert.equal(languages.length, 6);
-  assert.equal(total(languages), 10701);
+});
+
+test('لغة الكتاب: «لغات» لسه من غير فلتر لحد ما لغة الدراسة تتسجل', () => {
+  // `languageTrack` بيقول «لغات» بس؛ إنجليزي ولا فرنساوي مش مسجّل في أي حقل،
+  // وتخمين إنجليزي بيدّي طالب فرنساوي كتب إنجليزي — نفس الباج بلغة تانية.
+  const languages = banksForStudent(banks, {
+    stageId: 'sec-3',
+    system: 'general',
+    subjectIds: ['arabic', 'english', 'biology', 'chemistry', 'physics', 'geology'],
+    languageTrack: 'languages'
+  });
+  assert.equal(languages.length, 11);
+  assert.equal(total(languages), 19307);
+  assert.equal(languages.filter(bank => partsOf(bank.bookKey).subject === 'biology').length, 3);
 });
 
 test('لغة الكتاب: الحساب القديم اللي مالوش لغة بيفضل شايف كل النسخ (مفيش حد بيخسر حاجة)', () => {
