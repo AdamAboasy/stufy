@@ -26,6 +26,7 @@ import type { QuizResult, StudySession, SubscriptionPlan } from '../../types';
 import { useDialogFocus } from '../../lib/useDialogFocus';
 import { useModalEscape } from '../../lib/useModalEscape';
 import { LimitNotice } from './LimitNotice';
+import { SourceBookNote } from './SourceBookNote';
 
 interface Props {
   isArabic: boolean;
@@ -442,6 +443,7 @@ export const ExamSimulationCard: React.FC<Props> = ({
                       <p className="text-xs font-semibold text-slate-800 leading-relaxed" {...dirProps(question.prompt)}>
                         {startsWithNumber(question.prompt) ? question.prompt : `${index + 1}. ${question.prompt}`}
                       </p>
+                      <SourceBookNote question={question} isArabic={isArabic} />
                       {question.format === 'mcq' && question.options ? (
                         <div className="grid grid-cols-1 gap-1.5" role="radiogroup" aria-label={question.prompt}>
                           {question.options.map(option => {

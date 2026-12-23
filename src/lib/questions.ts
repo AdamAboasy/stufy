@@ -51,6 +51,17 @@ export interface GeneratedQuestion {
    * الإجابة تكون نموذجًا استرشاديًا من إعدادنا مش منقولًا من كتاب الوزارة.
    */
   answerNote?: string;
+  /**
+   * اسم الكتاب اللي السؤال متاخد منه، اختياري: بيتكتب زي ما هو مطبوع على
+   * الكتاب ("المعاصر" · "الامتحان"). البنوك القديمة مفيهاش الحقل وبتتعرض
+   * عادي من غير السطر خالص — الحقل مش شرط في التحقق.
+   */
+  sourceBook?: string;
+  /**
+   * نفس الاسم بالإنجليزي لما يختلف عن العربي (كتب اللغات أو طبعة إنجليزية).
+   * اختياري: لو غاب، الواجهة الإنجليزية بتعرض العربي بدل ما تسيب السطر فاضي.
+   */
+  sourceBookEn?: string;
 }
 
 export interface LessonSummary {
@@ -273,6 +284,19 @@ export const lessonQuestionCounts = (
  */
 export const isPrintedQuestion = (q: GeneratedQuestion): boolean => q.source === 'printed';
 export const isAuthoredQuestion = (q: GeneratedQuestion): boolean => q.source !== 'printed';
+
+/**
+ * اسم الكتاب اللي بيتكتب تحت السؤال، أو '' لو السؤال من بنك قديم مفيهوش مصدر.
+ *
+ * الواجهة الإنجليزية بتاخد الاسم الإنجليزي لو موجود، وإلا العربي؛ والعربية
+ * العكس. يعني بنك فيه اسم واحد بس بيبان في الواجهتين، مش في واحدة.
+ * الفاضي والمسافات بيتعاملوا كأن الحقل غايب، فمفيش سطر «الكتاب: » عريان.
+ */
+export const questionSourceBook = (q: GeneratedQuestion, isArabic: boolean): string => {
+  const arabic = typeof q.sourceBook === 'string' ? q.sourceBook.trim() : '';
+  const english = typeof q.sourceBookEn === 'string' ? q.sourceBookEn.trim() : '';
+  return isArabic ? arabic || english : english || arabic;
+};
 
 /** أسئلة الدرس مقسومة: المطبوع لوحده، والمؤلَّف لوحده، وكل واحد مصحح/مراجعة */
 export interface LessonSourceSplit {

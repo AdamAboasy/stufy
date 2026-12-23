@@ -6,6 +6,7 @@ import { isAutoMarkable, isPrintedQuestion, type GeneratedQuestion, type Questio
 import { hideQuestions, unhideQuestion } from '../../lib/questionOverrides';
 import { lessonViews, visibleCounts, type HiddenByLesson, type LessonView, type Manifest } from '../../lib/questionIndex';
 import { dirProps } from '../../lib/bidi';
+import { SourceBookNote } from '../student/SourceBookNote';
 
 interface Props {
   isArabic: boolean;
@@ -230,6 +231,7 @@ export const QuestionsReview: React.FC<Props> = ({ isArabic, hidden, hiddenByLes
                               {' · '}
                               {isArabic ? `صفحة ${q.sourcePage}` : `page ${q.sourcePage}`}
                             </p>
+                            <SourceBookNote question={q} isArabic={isArabic} className="mt-0.5" />
                             <div className="mt-1">
                               {hidden.has(q.id) ? (
                                 <Button
