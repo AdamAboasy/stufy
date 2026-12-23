@@ -200,6 +200,7 @@ export const StudentQuestions: React.FC<Props> = ({
         ? banksForStudent(manifest.banks, {
             stageId,
             system: academicPath?.system ?? null,
+            languageTrack: academicPath?.languageTrack ?? null,
             secondLanguage: academicPath?.secondLanguage ?? null,
             bacTrack: academicPath?.bacTrack ?? null,
             religiousEducation: academicPath?.religiousEducation ?? religiousEducation,
@@ -232,6 +233,7 @@ export const StudentQuestions: React.FC<Props> = ({
             filter: {
               stageId,
               system: academicPath?.system ?? null,
+              languageTrack: academicPath?.languageTrack ?? null,
               secondLanguage: academicPath?.secondLanguage ?? null,
               bacTrack: academicPath?.bacTrack ?? null,
               religiousEducation: academicPath?.religiousEducation ?? religiousEducation,
