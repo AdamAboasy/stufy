@@ -78,9 +78,9 @@
    "format": "mcq",
    "prompt": "In the vocabulary table, «kind» means:",
    "options": [
-    "nice and good to other people",
+    "very happy about something",
     "using good manners",
-    "very happy about something"
+    "nice and good to other people"
    ],
    "answer": "nice and good to other people",
    "generated": true,
@@ -93,9 +93,9 @@
    "format": "mcq",
    "prompt": "In the vocabulary table, «polite» means:",
    "options": [
-    "using good manners",
     "a student in your class",
-    "give or use something with others"
+    "give or use something with others",
+    "using good manners"
    ],
    "answer": "using good manners",
    "generated": true,
@@ -109,8 +109,8 @@
    "prompt": "In the vocabulary table, «excited» means:",
    "options": [
     "very happy about something",
-    "nice and good to other people",
-    "a person who lives near you"
+    "a person who lives near you",
+    "nice and good to other people"
    ],
    "answer": "very happy about something",
    "generated": true,
@@ -123,9 +123,9 @@
    "format": "mcq",
    "prompt": "In the vocabulary table, «classmate» means:",
    "options": [
+    "using good manners",
     "a student in your class",
-    "a person who lives near you",
-    "using good manners"
+    "a person who lives near you"
    ],
    "answer": "a student in your class",
    "generated": true,
@@ -138,8 +138,8 @@
    "format": "mcq",
    "prompt": "In the vocabulary table, «neighbor» means:",
    "options": [
-    "a person who lives near you",
     "a student in your class",
+    "a person who lives near you",
     "very happy about something"
    ],
    "answer": "a person who lives near you",
@@ -153,9 +153,9 @@
    "format": "mcq",
    "prompt": "In the vocabulary table, «share» means:",
    "options": [
-    "give or use something with others",
+    "nice and good to other people",
     "using good manners",
-    "nice and good to other people"
+    "give or use something with others"
    ],
    "answer": "give or use something with others",
    "generated": true,
@@ -268,8 +268,8 @@
    "format": "mcq",
    "prompt": "They are studying English and sharing ______.",
    "options": [
-    "ideas",
     "books",
+    "ideas",
     "tea"
    ],
    "answer": "ideas",
@@ -293,9 +293,9 @@
    "format": "mcq",
    "prompt": "Where is Huda?",
    "options": [
-    "at school",
+    "in a shop",
     "outside her house",
-    "in a shop"
+    "at school"
    ],
    "answer": "outside her house",
    "generated": true,
@@ -308,9 +308,9 @@
    "format": "mcq",
    "prompt": "What are the neighbors doing?",
    "options": [
+    "studying",
     "talking",
-    "sleeping",
-    "studying"
+    "sleeping"
    ],
    "answer": "talking",
    "generated": true,
@@ -323,9 +323,9 @@
    "format": "mcq",
    "prompt": "Who is Huda helping?",
    "options": [
+    "a doctor",
     "a teacher",
-    "an older neighbor",
-    "a doctor"
+    "an older neighbor"
    ],
    "answer": "an older neighbor",
    "generated": true,
@@ -338,9 +338,9 @@
    "format": "mcq",
    "prompt": "How are the people feeling?",
    "options": [
+    "afraid",
     "happy",
-    "angry",
-    "afraid"
+    "angry"
    ],
    "answer": "happy",
    "generated": true,
@@ -407,8 +407,8 @@
    "prompt": "One neighbor is laughing, and another is drinking ______.",
    "options": [
     "tea",
-    "coffee",
-    "water"
+    "water",
+    "coffee"
    ],
    "answer": "tea",
    "generated": true,
@@ -422,8 +422,8 @@
    "prompt": "They are ______ stories and enjoying their time together.",
    "options": [
     "sharing",
-    "writing",
-    "reading"
+    "reading",
+    "writing"
    ],
    "answer": "sharing",
    "generated": true,
@@ -493,8 +493,8 @@
    "prompt": "Your friend is sad because a task is difficult. What should you do?",
    "options": [
     "laugh",
-    "help your friend",
-    "walk away"
+    "walk away",
+    "help your friend"
    ],
    "answer": "help your friend",
    "generated": true,
@@ -517,9 +517,9 @@
    "format": "mcq",
    "prompt": "Good friends talk calmly and try to ______ it together.",
    "options": [
-    "solve",
+    "hide",
     "ignore",
-    "hide"
+    "solve"
    ],
    "answer": "solve",
    "generated": true,
@@ -543,8 +543,8 @@
    "prompt": "We borrow books from the ______.",
    "options": [
     "library",
-    "bank",
-    "park"
+    "park",
+    "bank"
    ],
    "answer": "library",
    "generated": true,
@@ -572,9 +572,9 @@
    "format": "mcq",
    "prompt": "We wait for a bus at the ______.",
    "options": [
+    "bank",
     "bus stop",
-    "library",
-    "bank"
+    "library"
    ],
    "answer": "bus stop",
    "generated": true,
@@ -597,8 +597,8 @@
    "format": "mcq",
    "prompt": "What is next to the school?",
    "options": [
-    "a hospital",
     "a bank",
+    "a hospital",
     "a park"
    ],
    "answer": "a hospital",
@@ -612,9 +612,9 @@
    "format": "mcq",
    "prompt": "Where does Adam's mother buy food?",
    "options": [
-    "the supermarket",
     "the library",
-    "the cinema"
+    "the cinema",
+    "the supermarket"
    ],
    "answer": "the supermarket",
    "generated": true,
@@ -627,9 +627,9 @@
    "format": "mcq",
    "prompt": "Where does Adam borrow books?",
    "options": [
-    "the library",
     "the cinema",
-    "the bank"
+    "the bank",
+    "the library"
    ],
    "answer": "the library",
    "generated": true,
@@ -642,9 +642,9 @@
    "format": "mcq",
    "prompt": "What does Adam do in the park?",
    "options": [
-    "plays football",
+    "reads books",
     "watches films",
-    "reads books"
+    "plays football"
    ],
    "answer": "plays football",
    "generated": true,
@@ -672,9 +672,9 @@
    "format": "mcq",
    "prompt": "In the vocabulary table, «bus stop» means:",
    "options": [
-    "a place to wait for a bus",
     "a place where doctors help sick people",
-    "a place to buy food"
+    "a place to buy food",
+    "a place to wait for a bus"
    ],
    "answer": "a place to wait for a bus",
    "generated": true,
@@ -688,8 +688,8 @@
    "prompt": "Where does Samy want to go?",
    "options": [
     "the library",
-    "the bank",
-    "the hospital"
+    "the hospital",
+    "the bank"
    ],
    "answer": "the library",
    "generated": true,
@@ -703,8 +703,8 @@
    "prompt": "Where does he turn left?",
    "options": [
     "at the bank",
-    "at the hospital",
-    "at the park"
+    "at the park",
+    "at the hospital"
    ],
    "answer": "at the bank",
    "generated": true,
@@ -718,8 +718,8 @@
    "prompt": "What place does he walk past?",
    "options": [
     "the supermarket",
-    "the library",
-    "the park"
+    "the park",
+    "the library"
    ],
    "answer": "the supermarket",
    "generated": true,
@@ -732,9 +732,9 @@
    "format": "mcq",
    "prompt": "What is next to the park?",
    "options": [
-    "the library",
+    "the hospital",
     "the bank",
-    "the hospital"
+    "the library"
    ],
    "answer": "the library",
    "generated": true,
@@ -787,9 +787,9 @@
    "format": "mcq",
    "prompt": "The comparative form of «big» is:",
    "options": [
-    "bigger",
     "bigest",
-    "more big"
+    "more big",
+    "bigger"
    ],
    "answer": "bigger",
    "generated": true,
@@ -803,8 +803,8 @@
    "prompt": "The superlative form of «small» is:",
    "options": [
     "the smallest",
-    "the smaller",
-    "smallest than"
+    "smallest than",
+    "the smaller"
    ],
    "answer": "the smallest",
    "generated": true,
@@ -817,9 +817,9 @@
    "format": "mcq",
    "prompt": "A ______ works in a library.",
    "options": [
-    "librarian",
+    "driver",
     "dentist",
-    "driver"
+    "librarian"
    ],
    "answer": "librarian",
    "generated": true,
@@ -832,9 +832,9 @@
    "format": "mcq",
    "prompt": "A ______ helps people take care of their teeth.",
    "options": [
-    "dentist",
+    "librarian",
     "volunteer",
-    "librarian"
+    "dentist"
    ],
    "answer": "dentist",
    "generated": true,
@@ -857,9 +857,9 @@
    "format": "mcq",
    "prompt": "Who helps others for free?",
    "options": [
-    "a volunteer",
     "a dentist",
-    "a librarian"
+    "a librarian",
+    "a volunteer"
    ],
    "answer": "a volunteer",
    "generated": true,
@@ -872,9 +872,9 @@
    "format": "mcq",
    "prompt": "A shop assistant works in a store and helps people ______.",
    "options": [
-    "buy things",
+    "control traffic",
     "borrow books",
-    "control traffic"
+    "buy things"
    ],
    "answer": "buy things",
    "generated": true,
@@ -887,9 +887,9 @@
    "format": "mcq",
    "prompt": "Who controls traffic and helps keep people safe?",
    "options": [
-    "a traffic officer",
     "a volunteer",
-    "a librarian"
+    "a librarian",
+    "a traffic officer"
    ],
    "answer": "a traffic officer",
    "generated": true,
@@ -918,8 +918,8 @@
    "prompt": "Who works in a library?",
    "options": [
     "a librarian",
-    "a dentist",
-    "a volunteer"
+    "a volunteer",
+    "a dentist"
    ],
    "answer": "a librarian",
    "generated": true,
@@ -943,8 +943,8 @@
    "prompt": "A volunteer helps others for ______.",
    "options": [
     "free",
-    "money",
-    "a fee"
+    "a fee",
+    "money"
    ],
    "answer": "free",
    "generated": true,
@@ -1001,9 +1001,9 @@
    "format": "mcq",
    "prompt": "In the model email, the house is near:",
    "options": [
+    "the school",
     "the park",
-    "the bank",
-    "the school"
+    "the bank"
    ],
    "answer": "the park",
    "generated": true,
@@ -1016,9 +1016,9 @@
    "format": "mcq",
    "prompt": "In the model email, you turn left at:",
    "options": [
-    "the bank",
+    "the park",
     "the school",
-    "the park"
+    "the bank"
    ],
    "answer": "the bank",
    "generated": true,
@@ -1032,8 +1032,8 @@
    "prompt": "In the model email, the house is next to:",
    "options": [
     "the small library",
-    "the supermarket",
-    "the bank"
+    "the bank",
+    "the supermarket"
    ],
    "answer": "the small library",
    "generated": true,
@@ -1046,8 +1046,8 @@
    "format": "mcq",
    "prompt": "The email should be:",
    "options": [
-    "5-7 sentences",
     "1-2 sentences",
+    "5-7 sentences",
     "20 sentences"
    ],
    "answer": "5-7 sentences",
@@ -1062,8 +1062,8 @@
    "prompt": "Which of these gives a direction?",
    "options": [
     "Turn left at the bank",
-    "See you soon",
-    "Hi Ali"
+    "Hi Ali",
+    "See you soon"
    ],
    "answer": "Turn left at the bank",
    "generated": true,
@@ -1086,9 +1086,9 @@
    "format": "mcq",
    "prompt": "What time does Omar wake up?",
    "options": [
-    "7:00",
+    "8:00",
     "6:00",
-    "8:00"
+    "7:00"
    ],
    "answer": "7:00",
    "generated": true,
@@ -1126,9 +1126,9 @@
    "format": "mcq",
    "prompt": "Does he use his phone in bed?",
    "options": [
-    "No",
     "Yes",
-    "Sometimes"
+    "Sometimes",
+    "No"
    ],
    "answer": "No",
    "generated": true,
@@ -1170,9 +1170,9 @@
    "format": "mcq",
    "prompt": "In the vocabulary table, «teenager» means:",
    "options": [
-    "a person aged 13-19",
     "a person aged 20-30",
-    "a child under 10"
+    "a child under 10",
+    "a person aged 13-19"
    ],
    "answer": "a person aged 13-19",
    "generated": true,
@@ -1185,9 +1185,9 @@
    "format": "mcq",
    "prompt": "In the vocabulary table, «download» means:",
    "options": [
+    "websites and apps for sharing content",
     "copy or save a file from the internet to your device",
-    "look for information",
-    "websites and apps for sharing content"
+    "look for information"
    ],
    "answer": "copy or save a file from the internet to your device",
    "generated": true,
@@ -1201,8 +1201,8 @@
    "prompt": "In the vocabulary table, «social media» means:",
    "options": [
     "websites and apps for communicating and sharing content",
-    "a person aged 13-19",
-    "copy a file from the internet"
+    "copy a file from the internet",
+    "a person aged 13-19"
    ],
    "answer": "websites and apps for communicating and sharing content",
    "generated": true,
@@ -1263,9 +1263,9 @@
    "format": "mcq",
    "prompt": "Which adverb of frequency tells us something happens on all days?",
    "options": [
-    "usually",
     "every day",
-    "sometimes"
+    "sometimes",
+    "usually"
    ],
    "answer": "every day",
    "generated": true,
@@ -1278,9 +1278,9 @@
    "format": "mcq",
    "prompt": "Sara usually goes online and ______ the internet.",
    "options": [
+    "draws",
     "browses",
-    "writes",
-    "draws"
+    "writes"
    ],
    "answer": "browses",
    "generated": true,
@@ -1293,8 +1293,8 @@
    "format": "mcq",
    "prompt": "She often ______ her homework.",
    "options": [
-    "types",
     "reads",
+    "types",
     "eats"
    ],
    "answer": "types",
@@ -1318,9 +1318,9 @@
    "format": "mcq",
    "prompt": "She always uses the internet ______.",
    "options": [
-    "safely",
     "quickly",
-    "slowly"
+    "slowly",
+    "safely"
    ],
    "answer": "safely",
    "generated": true,
@@ -1372,9 +1372,9 @@
    "format": "mcq",
    "prompt": "Why should students not share personal information?",
    "options": [
-    "because it can be dangerous",
+    "because it is slow",
     "because it is boring",
-    "because it is slow"
+    "because it can be dangerous"
    ],
    "answer": "because it can be dangerous",
    "generated": true,
@@ -1387,9 +1387,9 @@
    "format": "mcq",
    "prompt": "How should we treat other people online?",
    "options": [
-    "respect them and be kind",
     "ignore them",
-    "share their secrets"
+    "share their secrets",
+    "respect them and be kind"
    ],
    "answer": "respect them and be kind",
    "generated": true,
@@ -1402,8 +1402,8 @@
    "format": "mcq",
    "prompt": "Why should we take breaks?",
    "options": [
-    "to limit screen time and rest",
     "to buy a new phone",
+    "to limit screen time and rest",
     "to talk to strangers"
    ],
    "answer": "to limit screen time and rest",
@@ -1417,8 +1417,8 @@
    "format": "mcq",
    "prompt": "Good online behavior helps us stay ______.",
    "options": [
-    "safe",
     "rich",
+    "safe",
     "famous"
    ],
    "answer": "safe",
@@ -1432,8 +1432,8 @@
    "format": "mcq",
    "prompt": "Students use phones and computers to learn, play and ______ to friends.",
    "options": [
-    "talk",
     "shout",
+    "talk",
     "write letters"
    ],
    "answer": "talk",
@@ -1483,8 +1483,8 @@
    "prompt": "In the model, the writer uses the phone:",
    "options": [
     "every day",
-    "once a month",
-    "never"
+    "never",
+    "once a month"
    ],
    "answer": "every day",
    "generated": true,
@@ -1498,8 +1498,8 @@
    "prompt": "In the model, the writer does his homework:",
    "options": [
     "first",
-    "after watching videos",
-    "at midnight"
+    "at midnight",
+    "after watching videos"
    ],
    "answer": "first",
    "generated": true,
@@ -1513,8 +1513,8 @@
    "prompt": "In the model, the writer does not share personal information because:",
    "options": [
     "he wants to stay safe",
-    "he has no internet",
-    "he forgets it"
+    "he forgets it",
+    "he has no internet"
    ],
    "answer": "he wants to stay safe",
    "generated": true,
@@ -1527,9 +1527,9 @@
    "format": "mcq",
    "prompt": "In the model, the writer stops using his phone:",
    "options": [
-    "before sleeping",
+    "at school",
     "after sleeping",
-    "at school"
+    "before sleeping"
    ],
    "answer": "before sleeping",
    "generated": true,
@@ -1567,9 +1567,9 @@
    "format": "mcq",
    "prompt": "Join with because: «I take screen breaks. They help me rest.» →",
    "options": [
+    "Because I take screen breaks they rest.",
     "I take screen breaks because they help me rest.",
-    "I take screen breaks, they help me rest because.",
-    "Because I take screen breaks they rest."
+    "I take screen breaks, they help me rest because."
    ],
    "answer": "I take screen breaks because they help me rest.",
    "generated": true,
@@ -1597,8 +1597,8 @@
    "format": "mcq",
    "prompt": "The model says: «I ______ watch short videos, but I do my homework first.»",
    "options": [
-    "sometimes",
     "never",
+    "sometimes",
     "always"
    ],
    "answer": "sometimes",
@@ -1617,8 +1617,8 @@
    "source": "authored",
    "options": [
     "People & Friends",
-    "Places & Directions in My Town",
-    "Daily Routine & Technology Use"
+    "Daily Routine & Technology Use",
+    "Places & Directions in My Town"
    ]
   },
   {
@@ -1631,9 +1631,9 @@
    "sourcePage": 6,
    "source": "authored",
    "options": [
-    "kind, polite, funny and helpful",
     "tall, short, young and old",
-    "big, small, long and wide"
+    "big, small, long and wide",
+    "kind, polite, funny and helpful"
    ]
   },
   {
@@ -1646,9 +1646,9 @@
    "sourcePage": 6,
    "source": "authored",
    "options": [
+    "Comparatives and Superlatives",
     "the Present Continuous",
-    "the Past Simple",
-    "Comparatives and Superlatives"
+    "the Past Simple"
    ]
   },
   {
@@ -1677,8 +1677,8 @@
    "source": "authored",
    "options": [
     "a short guided paragraph about a friend",
-    "a simple email to a friend",
-    "a story about a journey"
+    "a story about a journey",
+    "a simple email to a friend"
    ]
   },
   {
@@ -1701,9 +1701,9 @@
    "sourcePage": 6,
    "source": "authored",
    "options": [
+    "solve word problems in algebra",
     "identify and use vocabulary related to friends, classmates, neighbors, feelings, and good behavior",
-    "write a formal letter of complaint",
-    "solve word problems in algebra"
+    "write a formal letter of complaint"
    ]
   },
   {
@@ -1717,8 +1717,8 @@
    "source": "authored",
    "options": [
     "a reason or example",
-    "a quotation from a book",
-    "a statistic"
+    "a statistic",
+    "a quotation from a book"
    ]
   },
   {
@@ -1732,8 +1732,8 @@
    "source": "authored",
    "options": [
     "friendship and teamwork",
-    "science and technology",
-    "history and geography"
+    "history and geography",
+    "science and technology"
    ]
   },
   {
@@ -1746,9 +1746,9 @@
    "sourcePage": 6,
    "source": "authored",
    "options": [
-    "now",
     "yesterday",
-    "last week"
+    "last week",
+    "now"
    ]
   },
   {
@@ -1761,9 +1761,9 @@
    "sourcePage": 6,
    "source": "authored",
    "options": [
-    "a short pair or group task about friendship and teamwork",
+    "a school trip",
     "a long written exam",
-    "a school trip"
+    "a short pair or group task about friendship and teamwork"
    ]
   },
   {
@@ -1826,10 +1826,10 @@
    "sourcePage": 31,
    "source": "printed",
    "options": [
-    "kind",
-    "angry",
+    "slow",
     "tired",
-    "slow"
+    "kind",
+    "angry"
    ]
   },
   {
@@ -1842,10 +1842,10 @@
    "sourcePage": 31,
    "source": "printed",
    "options": [
-    "neighbor",
     "classmate",
+    "doctor",
     "driver",
-    "doctor"
+    "neighbor"
    ]
   },
   {
@@ -1858,10 +1858,10 @@
    "sourcePage": 31,
    "source": "printed",
    "options": [
-    "share",
-    "sleep",
+    "run",
     "eat",
-    "run"
+    "sleep",
+    "share"
    ]
   },
   {
@@ -1874,10 +1874,10 @@
    "sourcePage": 31,
    "source": "printed",
    "options": [
-    "neighbor",
-    "dentist",
     "teacher",
-    "pilot"
+    "neighbor",
+    "pilot",
+    "dentist"
    ]
   },
   {
@@ -1905,8 +1905,8 @@
    "sourcePage": 31,
    "source": "printed",
    "options": [
-    "are studying",
     "study",
+    "are studying",
     "studied"
    ]
   },
@@ -1920,8 +1920,8 @@
    "sourcePage": 31,
    "source": "printed",
    "options": [
-    "Is",
     "Are",
+    "Is",
     "Am"
    ]
   },
@@ -1936,8 +1936,8 @@
    "source": "printed",
    "options": [
     "play",
-    "playing",
-    "plays"
+    "plays",
+    "playing"
    ]
   },
   {
@@ -1980,9 +1980,9 @@
    "sourcePage": 33,
    "source": "printed",
    "options": [
-    "neighbor",
+    "dentist",
     "classmate",
-    "dentist"
+    "neighbor"
    ]
   },
   {
@@ -2128,8 +2128,8 @@
    "sourcePage": 5,
    "source": "authored",
    "options": [
-    "Friendship, kindness, respect, cooperation and teamwork",
     "Community, places, directions and helping others",
+    "Friendship, kindness, respect, cooperation and teamwork",
     "Daily routines, digital responsibility and balance"
    ]
   },
@@ -2158,8 +2158,8 @@
    "sourcePage": 5,
    "source": "authored",
    "options": [
-    "Explore",
     "Write",
+    "Explore",
     "Act"
    ]
   },
@@ -2174,8 +2174,8 @@
    "source": "authored",
    "options": [
     "Reflect",
-    "Explore",
-    "Notice Language"
+    "Notice Language",
+    "Explore"
    ]
   },
   {
@@ -2198,8 +2198,8 @@
    "sourcePage": 39,
    "source": "authored",
    "options": [
-    "How can we help people find places in our town?",
     "What makes a good friend?",
+    "How can we help people find places in our town?",
     "How can we use technology in a safe and balanced way?"
    ]
   },
@@ -2213,9 +2213,9 @@
    "sourcePage": 39,
    "source": "authored",
    "options": [
-    "Community, places, directions and helping others.",
+    "Daily routines, digital responsibility and balance.",
     "Friendship, kindness, respect, cooperation and teamwork",
-    "Daily routines, digital responsibility and balance."
+    "Community, places, directions and helping others."
    ]
   },
   {
@@ -2229,8 +2229,8 @@
    "source": "authored",
    "options": [
     "Comparatives & Superlatives; direction language.",
-    "Present Continuous: affirmative, negative and questions",
-    "Present Simple; adverbs of frequency"
+    "Present Simple; adverbs of frequency",
+    "Present Continuous: affirmative, negative and questions"
    ]
   },
   {
@@ -2243,9 +2243,9 @@
    "sourcePage": 39,
    "source": "authored",
    "options": [
-    "Explore",
+    "Act",
     "Write",
-    "Act"
+    "Explore"
    ]
   },
   {
@@ -2258,9 +2258,9 @@
    "sourcePage": 39,
    "source": "authored",
    "options": [
+    "Reflect",
     "Act",
-    "Explore",
-    "Reflect"
+    "Explore"
    ]
   },
   {
@@ -2298,9 +2298,9 @@
    "sourcePage": 40,
    "source": "authored",
    "options": [
-    "librarian",
     "pilot",
-    "chef"
+    "chef",
+    "librarian"
    ]
   },
   {
@@ -2328,9 +2328,9 @@
    "sourcePage": 40,
    "source": "authored",
    "options": [
-    "simple directions",
+    "medical advice",
     "long lectures",
-    "medical advice"
+    "simple directions"
    ]
   },
   {
@@ -2344,8 +2344,8 @@
    "source": "authored",
    "options": [
     "locations",
-    "prices",
-    "the weather"
+    "the weather",
+    "prices"
    ]
   },
   {
@@ -2368,8 +2368,8 @@
    "sourcePage": 41,
    "source": "authored",
    "options": [
-    "social awareness, problem solving, responsibility and community service",
     "competition, speed and winning",
+    "social awareness, problem solving, responsibility and community service",
     "silence, order and obedience"
    ]
   },
@@ -2383,9 +2383,9 @@
    "sourcePage": 41,
    "source": "authored",
    "options": [
+    "give a speech about history",
     "create a simple town guide or route card and explain how to get to a place",
-    "write a formal letter of complaint",
-    "give a speech about history"
+    "write a formal letter of complaint"
    ]
   },
   {
@@ -2408,9 +2408,9 @@
    "sourcePage": 57,
    "source": "printed",
    "options": [
-    "long",
     "longer",
-    "longest"
+    "longest",
+    "long"
    ]
   },
   {
@@ -2423,8 +2423,8 @@
    "sourcePage": 57,
    "source": "printed",
    "options": [
-    "big",
     "bigger",
+    "big",
     "biggest"
    ]
   },
@@ -2483,9 +2483,9 @@
    "sourcePage": 59,
    "source": "printed",
    "options": [
-    "library",
     "hospital",
-    "bank"
+    "bank",
+    "library"
    ]
   },
   {
@@ -2542,9 +2542,9 @@
    "sourcePage": 59,
    "source": "printed",
    "options": [
+    "driver",
     "librarian",
-    "dentist",
-    "driver"
+    "dentist"
    ]
   },
   {
@@ -2617,9 +2617,9 @@
    "sourcePage": 63,
    "source": "authored",
    "options": [
-    "How can we use technology in a safe and balanced way?",
     "What makes a good friend?",
-    "How can we help people find places in our town?"
+    "How can we help people find places in our town?",
+    "How can we use technology in a safe and balanced way?"
    ]
   },
   {
@@ -2632,9 +2632,9 @@
    "sourcePage": 63,
    "source": "authored",
    "options": [
-    "Daily routines, digital responsibility and balance.",
+    "Friendship, kindness, respect, cooperation and teamwork",
     "Community, places, directions and helping others.",
-    "Friendship, kindness, respect, cooperation and teamwork"
+    "Daily routines, digital responsibility and balance."
    ]
   },
   {
@@ -2647,9 +2647,9 @@
    "sourcePage": 63,
    "source": "authored",
    "options": [
-    "Present Simple; adverbs of frequency; and/but/because/so/then.",
+    "Present Continuous: affirmative, negative and questions",
     "Comparatives & Superlatives; direction language.",
-    "Present Continuous: affirmative, negative and questions"
+    "Present Simple; adverbs of frequency; and/but/because/so/then."
    ]
   },
   {
@@ -2662,8 +2662,8 @@
    "sourcePage": 63,
    "source": "authored",
    "options": [
-    "Explore",
     "Write",
+    "Explore",
     "Act"
    ]
   },
@@ -2677,9 +2677,9 @@
    "sourcePage": 63,
    "source": "authored",
    "options": [
-    "Act",
+    "Reflect",
     "Explore",
-    "Reflect"
+    "Act"
    ]
   },
   {
@@ -2702,9 +2702,9 @@
    "sourcePage": 64,
    "source": "authored",
    "options": [
-    "Daily Routine & Technology Use",
+    "Places & Directions in My Town",
     "People & Friends",
-    "Places & Directions in My Town"
+    "Daily Routine & Technology Use"
    ]
   },
   {
@@ -2717,9 +2717,9 @@
    "sourcePage": 64,
    "source": "authored",
    "options": [
-    "habits and routines",
+    "plans for the future",
     "events in the past",
-    "plans for the future"
+    "habits and routines"
    ]
   },
   {
@@ -2732,9 +2732,9 @@
    "sourcePage": 64,
    "source": "authored",
    "options": [
-    "and, but, because, so, and then",
+    "neither, nor, either",
     "although, unless, whereas",
-    "neither, nor, either"
+    "and, but, because, so, and then"
    ]
   },
   {
@@ -2768,8 +2768,8 @@
    "source": "authored",
    "options": [
     "social media",
-    "traffic officer",
-    "librarian"
+    "librarian",
+    "traffic officer"
    ]
   },
   {
@@ -2782,9 +2782,9 @@
    "sourcePage": 65,
    "source": "authored",
    "options": [
-    "digital literacy, time management, digital responsibility, self-discipline and safe behavior",
     "social awareness, problem solving and community service",
-    "kindness, respect, cooperation and teamwork"
+    "kindness, respect, cooperation and teamwork",
+    "digital literacy, time management, digital responsibility, self-discipline and safe behavior"
    ]
   },
   {
@@ -2798,8 +2798,8 @@
    "source": "authored",
    "options": [
     "create a short 'Smart Technology Habits' guide for students",
-    "create a simple town guide or route card",
-    "write a short guided paragraph about a friend"
+    "write a short guided paragraph about a friend",
+    "create a simple town guide or route card"
    ]
   },
   {
@@ -2824,8 +2824,8 @@
    "options": [
     "laptop",
     "festival",
-    "smoothie",
-    "dentist"
+    "dentist",
+    "smoothie"
    ]
   },
   {
@@ -2838,10 +2838,10 @@
    "sourcePage": 82,
    "source": "printed",
    "options": [
-    "information",
     "vegetables",
-    "directions",
-    "customs"
+    "customs",
+    "information",
+    "directions"
    ]
   },
   {
@@ -2854,10 +2854,10 @@
    "sourcePage": 82,
    "source": "printed",
    "options": [
-    "screen",
-    "park",
+    "sleep",
     "bank",
-    "sleep"
+    "screen",
+    "park"
    ]
   },
   {
@@ -2870,9 +2870,9 @@
    "sourcePage": 82,
    "source": "printed",
    "options": [
-    "watch",
     "watches",
-    "watching"
+    "watching",
+    "watch"
    ]
   },
   {
@@ -2885,9 +2885,9 @@
    "sourcePage": 82,
    "source": "printed",
    "options": [
+    "is",
     "never",
-    "am",
-    "is"
+    "am"
    ]
   },
   {
@@ -2900,9 +2900,9 @@
    "sourcePage": 82,
    "source": "printed",
    "options": [
-    "because",
     "then",
-    "or"
+    "or",
+    "because"
    ]
   },
   {
@@ -3055,9 +3055,9 @@
    "sourcePage": 86,
    "source": "printed",
    "options": [
+    "hospital",
     "laptop",
-    "library",
-    "hospital"
+    "library"
    ]
   },
   {
@@ -3094,9 +3094,9 @@
    "sourcePage": 86,
    "source": "printed",
    "options": [
+    "talk to strangers",
     "share your password",
-    "keep personal information private",
-    "talk to strangers"
+    "keep personal information private"
    ]
   },
   {
@@ -3110,9 +3110,9 @@
    "source": "printed",
    "options": [
     "classmate",
+    "librarian",
     "dentist",
-    "volunteer",
-    "librarian"
+    "volunteer"
    ]
   },
   {
@@ -3125,9 +3125,9 @@
    "sourcePage": 87,
    "source": "printed",
    "options": [
+    "park",
     "bank",
     "library",
-    "park",
     "bus stop"
    ]
   },
@@ -3141,10 +3141,10 @@
    "sourcePage": 87,
    "source": "printed",
    "options": [
-    "information",
-    "carrots",
     "customs",
-    "streets"
+    "streets",
+    "carrots",
+    "information"
    ]
   },
   {
@@ -3157,10 +3157,10 @@
    "sourcePage": 87,
    "source": "printed",
    "options": [
-    "neighbor",
+    "doctor",
     "teacher",
     "driver",
-    "doctor"
+    "neighbor"
    ]
   },
   {
@@ -3173,10 +3173,10 @@
    "sourcePage": 87,
    "source": "printed",
    "options": [
+    "teacher",
     "stranger",
     "classmate",
-    "parent",
-    "teacher"
+    "parent"
    ]
   },
   {
@@ -3189,8 +3189,8 @@
    "sourcePage": 87,
    "source": "printed",
    "options": [
-    "helps",
     "is helping",
+    "helps",
     "helped"
    ]
   },
@@ -3204,9 +3204,9 @@
    "sourcePage": 89,
    "source": "printed",
    "options": [
-    "classmate",
     "neighbor",
-    "librarian"
+    "librarian",
+    "classmate"
    ]
   },
   {

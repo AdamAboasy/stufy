@@ -128,10 +128,10 @@
    "format": "mcq",
    "prompt": "The form of the number i⁴ⁿ⁻³, where n is a positive integer, is:",
    "options": [
-    "i",
     "negative i",
+    "negative 1",
     "1",
-    "negative 1"
+    "i"
    ],
    "answer": "i",
    "generated": true,
@@ -174,10 +174,10 @@
    "format": "mcq",
    "prompt": "The two roots of the equation x² - 4x + k = 0 are equal if:",
    "options": [
-    "k = 1",
     "k = 4",
-    "k = 8",
-    "k = 16"
+    "k = 1",
+    "k = 16",
+    "k = 8"
    ],
    "answer": "k = 4",
    "generated": true,
@@ -190,10 +190,10 @@
    "format": "mcq",
    "prompt": "The two roots of the equation L x² - 12x + 9 = 0 are complex and not real if:",
    "options": [
-    "L less than 4",
-    "L greater than 4",
+    "L equals 1",
     "L equals 4",
-    "L equals 1"
+    "L less than 4",
+    "L greater than 4"
    ],
    "answer": "L greater than 4",
    "generated": true,
@@ -366,8 +366,8 @@
    "format": "mcq",
    "prompt": "If one of the two roots of the equation x² - 3x + c = 0 is twice the other, then c =",
    "options": [
-    "negative 4",
     "negative 2",
+    "negative 4",
     "2",
     "4"
    ],
@@ -382,10 +382,10 @@
    "format": "mcq",
    "prompt": "If one of the two roots of the equation a x² - 3x + 2 = 0 is the multiplicative inverse of the other, then a =",
    "options": [
-    "1/3",
-    "1/2",
+    "3",
     "2",
-    "3"
+    "1/3",
+    "1/2"
    ],
    "answer": "2",
    "generated": true,
@@ -398,10 +398,10 @@
    "format": "mcq",
    "prompt": "If one of the two roots of the equation x² - (b - 3)x + 5 = 0 is the additive inverse of the other, then b =",
    "options": [
-    "negative 5",
+    "5",
     "negative 3",
     "3",
-    "5"
+    "negative 5"
    ],
    "answer": "3",
    "generated": true,
@@ -804,9 +804,9 @@
    "format": "mcq",
    "prompt": "The solution set in R of the inequality x² - x - 2 > 0 is",
    "options": [
-    "closed interval from negative 1 to 2",
     "open interval from negative 1 to 2",
     "x less than negative 1 or x greater than 2",
+    "closed interval from negative 1 to 2",
     "x less than or equal to negative 1 or x greater than or equal to 2"
    ],
    "answer": "x less than negative 1 or x greater than 2",
@@ -820,9 +820,9 @@
    "format": "mcq",
    "prompt": "The solution set in R of the inequality x² - x - 2 < 0 is",
    "options": [
-    "-1 less than x less than 2 (open interval)",
-    "-1 less than or equal to x less than or equal to 2 (closed interval)",
     "x less than -1 or x greater than 2",
+    "-1 less than or equal to x less than or equal to 2 (closed interval)",
+    "-1 less than x less than 2 (open interval)",
     "-2 less than x less than 1 (open interval)"
    ],
    "answer": "-1 less than x less than 2 (open interval)",
@@ -836,10 +836,10 @@
    "format": "mcq",
    "prompt": "The first step in solving the quadratic inequality x² - 5x - 6 > 0 is",
    "options": [
-    "divide both sides by x",
     "write the quadratic function related to the inequality, f(x) = x² - 5x - 6, and put f(x) = 0",
-    "take the square root of both sides",
-    "multiply both sides by -1"
+    "multiply both sides by -1",
+    "divide both sides by x",
+    "take the square root of both sides"
    ],
    "answer": "write the quadratic function related to the inequality, f(x) = x² - 5x - 6, and put f(x) = 0",
    "generated": true,
@@ -852,10 +852,10 @@
    "format": "mcq",
    "prompt": "The solution set of the inequality x² - 5x - 6 > 0 is",
    "options": [
-    "open interval from negative 1 to 6",
-    "x less than negative 1 or x greater than 6",
     "open interval from negative 6 to 1",
-    "x less than negative 6 or x greater than 1"
+    "x less than negative 6 or x greater than 1",
+    "open interval from negative 1 to 6",
+    "x less than negative 1 or x greater than 6"
    ],
    "answer": "x less than negative 1 or x greater than 6",
    "generated": true,
@@ -868,10 +868,10 @@
    "format": "mcq",
    "prompt": "When studying the sign of the function f(x) = x² - 5x - 6, the sign of f is",
    "options": [
-    "positive between -1 and 6",
+    "negative for every value of x",
     "negative between -1 and 6",
-    "positive only at x = -1",
-    "negative for every value of x"
+    "positive between -1 and 6",
+    "positive only at x = -1"
    ],
    "answer": "negative between -1 and 6",
    "generated": true,
@@ -884,10 +884,10 @@
    "format": "mcq",
    "prompt": "The solution set of the inequality x² - 5x - 6 < 0 is",
    "options": [
-    "-1 less than x less than 6 (open interval)",
-    "x less than -1 or x greater than 6",
+    "-6 less than x less than 1 (open interval)",
     "-1 less than or equal to x less than or equal to 6 (closed interval)",
-    "-6 less than x less than 1 (open interval)"
+    "-1 less than x less than 6 (open interval)",
+    "x less than -1 or x greater than 6"
    ],
    "answer": "-1 less than x less than 6 (open interval)",
    "generated": true,
@@ -990,9 +990,9 @@
    "format": "mcq",
    "prompt": "Two polygons having the same number of sides are similar if",
    "options": [
+    "their corresponding angles are congruent and the lengths of their corresponding sides are proportional",
     "their corresponding angles are congruent only",
     "the lengths of their corresponding sides are proportional only",
-    "their corresponding angles are congruent and the lengths of their corresponding sides are proportional",
     "their areas are equal"
    ],
    "answer": "their corresponding angles are congruent and the lengths of their corresponding sides are proportional",
@@ -1006,10 +1006,10 @@
    "format": "mcq",
    "prompt": "If polygon ABCD ~ polygon XYZL with similarity ratio K, then the similarity ratio of polygon XYZL to polygon ABCD equals",
    "options": [
-    "K",
+    "negative K",
     "1 over K",
-    "K squared",
-    "negative K"
+    "K",
+    "K squared"
    ],
    "answer": "1 over K",
    "generated": true,
@@ -1022,9 +1022,9 @@
    "format": "mcq",
    "prompt": "If polygon M1 ~ polygon M2, then the ratio perimeter of M1 / perimeter of M2 equals",
    "options": [
-    "the similarity ratio (scale factor)",
-    "the square of the similarity ratio",
     "1",
+    "the square of the similarity ratio",
+    "the similarity ratio (scale factor)",
     "half the similarity ratio"
    ],
    "answer": "the similarity ratio (scale factor)",
@@ -1038,10 +1038,10 @@
    "format": "mcq",
    "prompt": "If K is the similarity ratio of polygon M1 to polygon M2 and 0 < K < 1, then polygon M1 is",
    "options": [
-    "an enlargement of polygon M2",
     "a shrinking of polygon M2",
     "congruent to polygon M2",
-    "equal in area to polygon M2"
+    "equal in area to polygon M2",
+    "an enlargement of polygon M2"
    ],
    "answer": "a shrinking of polygon M2",
    "generated": true,
@@ -1054,10 +1054,10 @@
    "format": "mcq",
    "prompt": "Two congruent polygons are",
    "options": [
-    "never similar",
     "similar with similarity ratio 1",
-    "similar with similarity ratio 0",
-    "similar only when they are regular"
+    "never similar",
+    "similar only when they are regular",
+    "similar with similarity ratio 0"
    ],
    "answer": "similar with similarity ratio 1",
    "generated": true,
@@ -1070,10 +1070,10 @@
    "format": "mcq",
    "prompt": "Any two regular polygons having the same number of sides are",
    "options": [
-    "congruent",
+    "never similar",
     "similar",
-    "equal in area",
-    "never similar"
+    "congruent",
+    "equal in area"
    ],
    "answer": "similar",
    "generated": true,
@@ -1436,10 +1436,10 @@
    "format": "mcq",
    "prompt": "If the two chords AB and CD of a circle intersect at the point E, then",
    "options": [
-    "EA times EB equals EC times ED",
-    "EA plus EB equals EC plus ED",
+    "EA times EC equals EB times ED",
     "EA over EB equals EC over ED",
-    "EA times EC equals EB times ED"
+    "EA plus EB equals EC plus ED",
+    "EA times EB equals EC times ED"
    ],
    "answer": "EA times EB equals EC times ED",
    "generated": true,
@@ -1452,10 +1452,10 @@
    "format": "mcq",
    "prompt": "If EA is a tangent to the circle at A and the secant EC cuts the circle at D and C, then",
    "options": [
-    "EA squared equals EC times ED",
+    "EA times ED equals EC",
     "EA equals EC plus ED",
     "EA squared equals EC plus ED",
-    "EA times ED equals EC"
+    "EA squared equals EC times ED"
    ],
    "answer": "EA squared equals EC times ED",
    "generated": true,
@@ -1468,10 +1468,10 @@
    "format": "mcq",
    "prompt": "If the two segments AB and CD intersect at E and EA × EB = EC × ED, then",
    "options": [
-    "the points A, B, C and D lie on one circle",
-    "AB = CD",
     "the two segments are perpendicular",
-    "E is the centre of the circle"
+    "the points A, B, C and D lie on one circle",
+    "E is the centre of the circle",
+    "AB = CD"
    ],
    "answer": "the points A, B, C and D lie on one circle",
    "generated": true,
@@ -1484,8 +1484,8 @@
    "format": "mcq",
    "prompt": "If (EA)² = EB × EC, then",
    "options": [
-    "EA is a tangent segment to the circle which passes through the points A, B and C",
     "E is the centre of the circle",
+    "EA is a tangent segment to the circle which passes through the points A, B and C",
     "the points A, B and C are collinear",
     "EA is a diameter of the circle"
    ],
@@ -1500,10 +1500,10 @@
    "format": "mcq",
    "prompt": "If AB ∩ CD = {E}, EA/EB = 4/3, EC = 9 cm and ED = 4 cm, then the length of EB equals",
    "options": [
-    "3√3 cm",
-    "4√3 cm",
     "9 cm",
-    "6 cm"
+    "6 cm",
+    "3√3 cm",
+    "4√3 cm"
    ],
    "answer": "3√3 cm",
    "generated": true,
@@ -1516,10 +1516,10 @@
    "format": "mcq",
    "prompt": "If EA is a tangent to a circle and EC is a secant cutting the circle at D and C where ED = 4 cm and CD = 5 cm, then the length of EA equals",
    "options": [
-    "6 cm",
-    "9 cm",
+    "√20 cm",
     "3 cm",
-    "√20 cm"
+    "9 cm",
+    "6 cm"
    ],
    "answer": "6 cm",
    "generated": true,
@@ -1922,10 +1922,10 @@
    "format": "mcq",
    "prompt": "The angle of measure 60° in the standard position is equivalent to the angle of measure:",
    "options": [
-    "120°",
-    "240°",
+    "420°",
     "300°",
-    "420°"
+    "120°",
+    "240°"
    ],
    "answer": "420°",
    "generated": true,
@@ -1940,8 +1940,8 @@
    "options": [
     "First",
     "second",
-    "third",
-    "fourth"
+    "fourth",
+    "third"
    ],
    "answer": "third",
    "generated": true,
@@ -1954,9 +1954,9 @@
    "format": "mcq",
    "prompt": "The angle of measure -9π/4 lies in the ...... quadrant",
    "options": [
+    "third",
     "First",
     "second",
-    "third",
     "fourth"
    ],
    "answer": "fourth",
@@ -1971,9 +1971,9 @@
    "prompt": "If the sum of the measures of the interior angles of a regular polygon equals 180°(n - 2) where n is the number of its sides, then the measure of the angle of a regular pentagon in radian measure equals:",
    "options": [
     "π/3",
-    "7π/2",
     "3π/5",
-    "2π/3"
+    "2π/3",
+    "7π/2"
    ],
    "answer": "3π/5",
    "generated": true,
@@ -1986,10 +1986,10 @@
    "format": "mcq",
    "prompt": "The angle of measure 7π/3, its degree measure equals",
    "options": [
-    "105°",
-    "210°",
+    "840°",
     "420°",
-    "840°"
+    "105°",
+    "210°"
    ],
    "answer": "420°",
    "generated": true,
@@ -2002,10 +2002,10 @@
    "format": "mcq",
    "prompt": "If the degree measure of an angle is 64° 48', then its radian measure equals",
    "options": [
-    "0.18 rad",
-    "0.36 rad",
     "0.18π",
-    "0.36π"
+    "0.18 rad",
+    "0.36π",
+    "0.36 rad"
    ],
    "answer": "0.36π",
    "generated": true,
@@ -2018,9 +2018,9 @@
    "format": "mcq",
    "prompt": "The arc length in a circle of diameter length 24 cm and opposite to a central angle of measure 30° is",
    "options": [
-    "2π cm",
     "3π cm",
     "4π cm",
+    "2π cm",
     "5π cm"
    ],
    "answer": "2π cm",
@@ -2034,10 +2034,10 @@
    "format": "mcq",
    "prompt": "The measure of the central angle in a circle of radius length 15 cm and opposite to an arc length 5π cm equals",
    "options": [
-    "30°",
-    "60°",
+    "180°",
     "90°",
-    "180°"
+    "30°",
+    "60°"
    ],
    "answer": "60°",
    "generated": true,
@@ -2266,10 +2266,10 @@
    "format": "mcq",
    "prompt": "For any point (x, y) on the unit circle",
    "options": [
+    "x squared plus y squared equals 0",
     "x squared plus y squared equals 1",
     "x plus y equals 1",
-    "x squared minus y squared equals 1",
-    "x squared plus y squared equals 0"
+    "x squared minus y squared equals 1"
    ],
    "answer": "x squared plus y squared equals 1",
    "generated": true,
@@ -2282,10 +2282,10 @@
    "format": "mcq",
    "prompt": "Where cos θ ≠ 0, tan θ equals",
    "options": [
-    "sin θ / cos θ",
     "cos θ / sin θ",
-    "1 / cos θ",
-    "1 / sin θ"
+    "1 / sin θ",
+    "sin θ / cos θ",
+    "1 / cos θ"
    ],
    "answer": "sin θ / cos θ",
    "generated": true,
@@ -2298,10 +2298,10 @@
    "format": "mcq",
    "prompt": "The function sec θ equals",
    "options": [
-    "1 / cos θ",
-    "1 / sin θ",
     "cos θ / sin θ",
-    "1 / tan θ"
+    "1 / tan θ",
+    "1 / sin θ",
+    "1 / cos θ"
    ],
    "answer": "1 / cos θ",
    "generated": true,
@@ -2314,10 +2314,10 @@
    "format": "mcq",
    "prompt": "In the second quadrant",
    "options": [
-    "all trigonometric functions are positive",
-    "the sine and its reciprocal function are positive and the other functions are negative",
+    "the cosine and its reciprocal function are positive and the other functions are negative",
     "the tangent and its reciprocal function are positive and the other functions are negative",
-    "the cosine and its reciprocal function are positive and the other functions are negative"
+    "all trigonometric functions are positive",
+    "the sine and its reciprocal function are positive and the other functions are negative"
    ],
    "answer": "the sine and its reciprocal function are positive and the other functions are negative",
    "generated": true,
@@ -2330,10 +2330,10 @@
    "format": "mcq",
    "prompt": "The angle of measure 650° lies in the ...... quadrant and its cosine is",
    "options": [
-    "fourth quadrant, positive",
     "fourth quadrant, negative",
-    "third quadrant, positive",
-    "first quadrant, positive"
+    "first quadrant, positive",
+    "fourth quadrant, positive",
+    "third quadrant, positive"
    ],
    "answer": "fourth quadrant, positive",
    "generated": true,
@@ -2347,9 +2347,9 @@
    "prompt": "The value of sin 30° + cos 60° equals",
    "options": [
     "1",
-    "1/2",
     "√3/2",
-    "0"
+    "0",
+    "1/2"
    ],
    "answer": "1",
    "generated": true,
@@ -2502,10 +2502,10 @@
    "format": "mcq",
    "prompt": "If tan (180° + θ) = 1 where θ is the measure of the smallest positive angle, then the measure of θ equals",
    "options": [
-    "45°",
-    "30°",
     "60°",
-    "135°"
+    "135°",
+    "30°",
+    "45°"
    ],
    "answer": "45°",
    "generated": true,
@@ -2518,10 +2518,10 @@
    "format": "mcq",
    "prompt": "If cos 2θ = sin θ where θ ∈ ]0, π/2[, then cos 2θ equals",
    "options": [
-    "1 over root 2",
     "1 over 2",
-    "root 3 over 2",
-    "1"
+    "1 over root 2",
+    "1",
+    "root 3 over 2"
    ],
    "answer": "1 over 2",
    "generated": true,
@@ -2534,10 +2534,10 @@
    "format": "mcq",
    "prompt": "If sin α = cos β where α and β are two acute angles, then tan (α + β) equals",
    "options": [
-    "1/√3",
     "1",
     "√3",
-    "undefined"
+    "undefined",
+    "1/√3"
    ],
    "answer": "undefined",
    "generated": true,
@@ -2551,8 +2551,8 @@
    "prompt": "If sin 2θ = cos 4θ where θ is a positive acute angle, then tan (90° - 3θ) equals",
    "options": [
     "negative 1",
-    "1 over root 3",
     "1",
+    "1 over root 3",
     "root 3"
    ],
    "answer": "1",
@@ -2566,9 +2566,9 @@
    "format": "mcq",
    "prompt": "If cos (90° + θ) = 1/2 where θ is the measure of the smallest positive angle, then the measure of angle θ equals",
    "options": [
-    "150°",
     "210°",
     "240°",
+    "150°",
     "330°"
    ],
    "answer": "210°",
@@ -2823,9 +2823,9 @@
    "prompt": "If sin θ = 0.4325 where θ is a positive acute angle, then m(∠θ) equals",
    "options": [
     "25.626°",
-    "64.347°",
+    "46.316°",
     "32.388°",
-    "46.316°"
+    "64.347°"
    ],
    "answer": "25.626°",
    "generated": true,
@@ -2839,9 +2839,9 @@
    "prompt": "If tan θ = 1.8 and 90° ≤ θ ≤ 360°, then m(∠θ) equals",
    "options": [
     "60.945°",
-    "119.055°",
     "240.945°",
-    "299.055°"
+    "299.055°",
+    "119.055°"
    ],
    "answer": "240.945°",
    "generated": true,

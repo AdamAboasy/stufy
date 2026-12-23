@@ -58,10 +58,10 @@
    "format": "mcq",
    "prompt": "The molar mass of water H2O is:",
    "options": [
-    "18 g/mol",
     "16 g/mol",
-    "20 g/mol",
-    "10 g/mol"
+    "10 g/mol",
+    "18 g/mol",
+    "20 g/mol"
    ],
    "answer": "18 g/mol",
    "generated": true,
@@ -84,10 +84,10 @@
    "format": "mcq",
    "prompt": "The number of hydrogen atoms in 2 mol of methane CH4 is:",
    "options": [
-    "8 × 6.02 × 10^23",
-    "4 × 6.02 × 10^23",
     "2 × 6.02 × 10^23",
-    "6.02 × 10^23"
+    "6.02 × 10^23",
+    "8 × 6.02 × 10^23",
+    "4 × 6.02 × 10^23"
    ],
    "answer": "8 × 6.02 × 10^23",
    "generated": true,
@@ -140,10 +140,10 @@
    "format": "mcq",
    "prompt": "Each 1 mol of Na2CO3 contains how many moles of Na+ ions?",
    "options": [
-    "2",
-    "1",
     "3",
-    "5"
+    "5",
+    "1",
+    "2"
    ],
    "answer": "2",
    "generated": true,
@@ -186,10 +186,10 @@
    "format": "mcq",
    "prompt": "The volume occupied by one mole of any gas at STP is:",
    "options": [
-    "22.4 L",
-    "24 L",
     "1 L",
-    "44.8 L"
+    "22.4 L",
+    "44.8 L",
+    "24 L"
    ],
    "answer": "22.4 L",
    "generated": true,
@@ -232,10 +232,10 @@
    "format": "mcq",
    "prompt": "The volume of 0.1 mol of methane at rtp is:",
    "options": [
+    "24 L",
     "2 L and 400 mL",
     "2 L and 240 mL",
-    "22 L and 400 mL",
-    "24 L"
+    "22 L and 400 mL"
    ],
    "answer": "2 L and 400 mL",
    "generated": true,
@@ -278,10 +278,10 @@
    "format": "mcq",
    "prompt": "The balanced equation for the electrolysis of acidified water is:",
    "options": [
+    "H2O2 → H2O + O2",
     "2H2O → 2H2 + O2",
     "H2O → H2 + O2",
-    "2H2 + O2 → 2H2O",
-    "H2O2 → H2O + O2"
+    "2H2 + O2 → 2H2O"
    ],
    "answer": "2H2O → 2H2 + O2",
    "generated": true,
@@ -354,10 +354,10 @@
    "format": "mcq",
    "prompt": "The limiting reactant is the substance that:",
    "options": [
+    "does not react",
     "is completely consumed first",
     "is present in excess",
-    "has the larger molar mass",
-    "does not react"
+    "has the larger molar mass"
    ],
    "answer": "is completely consumed first",
    "generated": true,
@@ -410,9 +410,9 @@
    "format": "mcq",
    "prompt": "A compound with empirical formula CH2 and n = 2 has the molecular formula:",
    "options": [
+    "C2H2",
     "C2H4",
     "CH2",
-    "C2H2",
     "CH4"
    ],
    "answer": "C2H4",
@@ -466,10 +466,10 @@
    "format": "mcq",
    "prompt": "When a solution is diluted with water, its concentration:",
    "options": [
-    "decreases",
-    "increases",
     "stays the same",
-    "becomes zero"
+    "increases",
+    "becomes zero",
+    "decreases"
    ],
    "answer": "decreases",
    "generated": true,
@@ -502,10 +502,10 @@
    "format": "mcq",
    "prompt": "Which of the following has the smallest molar mass? [H = 1, O = 16, C = 12, Cl = 35.5]",
    "options": [
-    "Water",
     "Carbon Dioxide",
-    "Methane",
-    "Hydrogen Chloride"
+    "Water",
+    "Hydrogen Chloride",
+    "Methane"
    ],
    "answer": "Methane",
    "generated": true,
@@ -518,10 +518,10 @@
    "format": "mcq",
    "prompt": "How many ions are present in 16 g of anhydrous copper sulphate CuSO4? [Cu = 63.5, S = 32, O = 16]",
    "options": [
+    "3.61 × 10^24",
     "1.2 × 10^23",
     "3.61 × 10^23",
-    "1.2 × 10^24",
-    "3.61 × 10^24"
+    "1.2 × 10^24"
    ],
    "answer": "1.2 × 10^23",
    "generated": true,
@@ -535,9 +535,9 @@
    "prompt": "What is the mass of 0.2 mol of carbon? [C = 12]",
    "options": [
     "2.4 × 10^-3 g",
-    "4.8 × 10^-3 g",
+    "2.4 g",
     "0.2 g",
-    "2.4 g"
+    "4.8 × 10^-3 g"
    ],
    "answer": "2.4 g",
    "generated": true,
@@ -550,8 +550,8 @@
    "format": "mcq",
    "prompt": "Each of the following represents 0.25 mol of nitrogen gas (at rtp), except ........... [N = 14]",
    "options": [
-    "0.5 mol of atoms",
     "3.01 × 10^23 atom",
+    "0.5 mol of atoms",
     "7 g",
     "5.6 L"
    ],
@@ -566,9 +566,9 @@
    "format": "mcq",
    "prompt": "264 g of strontium Sr reacts completely with 213 g of chlorine to form a compound with the molecular formula ............... [Sr = 87.6, Cl = 35.5]",
    "options": [
-    "SrCl",
-    "SrCl2",
     "SrCl3",
+    "SrCl2",
+    "SrCl",
     "Sr2Cl"
    ],
    "answer": "SrCl2",
@@ -582,10 +582,10 @@
    "format": "mcq",
    "prompt": "From the reaction: 2NH3(g) + NaClO(s) → N2H4(g) + NaCl(aq) + H2O(l), what is the number of moles and mass of N2H4 produced from the reaction of 34 g of NH3? [N = 14, H = 1]",
    "options": [
-    "1 mol / 18 g",
-    "2 mol / 36 g",
+    "1 mol / 32 g",
     "2 mol / 64 g",
-    "1 mol / 32 g"
+    "2 mol / 36 g",
+    "1 mol / 18 g"
    ],
    "answer": "1 mol / 32 g",
    "generated": true,
@@ -618,10 +618,10 @@
    "format": "mcq",
    "prompt": "Which model describes the atom as a solid sphere with electrons embedded in it?",
    "options": [
+    "The wave mechanical model",
     "Thomson's model",
-    "Rutherford's model",
     "Bohr's model",
-    "The wave mechanical model"
+    "Rutherford's model"
    ],
    "answer": "Thomson's model",
    "generated": true,
@@ -704,10 +704,10 @@
    "format": "mcq",
    "prompt": "Rutherford concluded that the mass of the atom is concentrated in:",
    "options": [
-    "the nucleus",
-    "the electrons",
     "the whole sphere",
-    "the outer shell"
+    "the electrons",
+    "the outer shell",
+    "the nucleus"
    ],
    "answer": "the nucleus",
    "generated": true,
@@ -810,10 +810,10 @@
    "format": "mcq",
    "prompt": "The line spectrum is examined using:",
    "options": [
-    "a spectrometer",
-    "a microscope",
+    "a barometer",
     "a thermometer",
-    "a barometer"
+    "a microscope",
+    "a spectrometer"
    ],
    "answer": "a spectrometer",
    "generated": true,
@@ -877,8 +877,8 @@
    "prompt": "The radiation emitted when the electron returns to its original level has:",
    "options": [
     "a distinctive wavelength and frequency",
-    "a continuous range of wavelengths",
     "no frequency",
+    "a continuous range of wavelengths",
     "the same wavelength for all elements"
    ],
    "answer": "a distinctive wavelength and frequency",
@@ -942,10 +942,10 @@
    "format": "mcq",
    "prompt": "The dual nature of the electron means that it:",
    "options": [
-    "has both particle and wave properties",
-    "is only a particle",
     "is only a wave",
-    "has no charge"
+    "has both particle and wave properties",
+    "has no charge",
+    "is only a particle"
    ],
    "answer": "has both particle and wave properties",
    "generated": true,
@@ -999,9 +999,9 @@
    "prompt": "The third shell M is filled with:",
    "options": [
     "18 electrons",
+    "2 electrons",
     "8 electrons",
-    "32 electrons",
-    "2 electrons"
+    "32 electrons"
    ],
    "answer": "18 electrons",
    "generated": true,
@@ -1134,10 +1134,10 @@
    "format": "mcq",
    "prompt": "According to the book, the energy of 4s compared with 3d is:",
    "options": [
-    "lower",
-    "higher",
     "equal",
-    "not comparable"
+    "lower",
+    "not comparable",
+    "higher"
    ],
    "answer": "lower",
    "generated": true,
@@ -1170,8 +1170,8 @@
    "format": "mcq",
    "prompt": "Which of these diagrams shows the correct electron distribution in the last level of the oxygen atom ...............",
    "options": [
-    "a",
     "b",
+    "a",
     "c",
     "d"
    ],
@@ -1187,9 +1187,9 @@
    "format": "mcq",
    "prompt": "The Uncertainty Principle was proposed by ...............",
    "options": [
+    "Heisenberg",
     "Schrödinger",
     "Rutherford",
-    "Heisenberg",
     "Bohr"
    ],
    "answer": "Heisenberg",
@@ -1203,10 +1203,10 @@
    "format": "mcq",
    "prompt": "The letters s, p, d and f refer to ...............",
    "options": [
-    "principal energy levels",
+    "the number of unpaired electrons in each sublevel",
     "energy sublevels",
-    "the number of orbitals contained in a sub-level",
-    "the number of unpaired electrons in each sublevel"
+    "principal energy levels",
+    "the number of orbitals contained in a sub-level"
    ],
    "answer": "energy sublevels",
    "generated": true,
@@ -1219,10 +1219,10 @@
    "format": "mcq",
    "prompt": "The quantum number that determines the type of electron movement is the ...............",
    "options": [
-    "principal quantum number",
     "subsidiary quantum number",
-    "magnetic quantum number",
-    "spin quantum number"
+    "principal quantum number",
+    "spin quantum number",
+    "magnetic quantum number"
    ],
    "answer": "spin quantum number",
    "generated": true,
@@ -1235,10 +1235,10 @@
    "format": "mcq",
    "prompt": "Which of the following is the electron configuration of nitrogen, according to Hund's rule?",
    "options": [
-    "2 , 5",
-    "1s2 , 2s2 , 2p3",
+    "1s2 , 2s1 , 2p4",
     "1s2 , 2s2 , 2p1x , 2p1y , 2p1z",
-    "1s2 , 2s1 , 2p4"
+    "1s2 , 2s2 , 2p3",
+    "2 , 5"
    ],
    "answer": "1s2 , 2s2 , 2p1x , 2p1y , 2p1z",
    "generated": true,
@@ -1251,9 +1251,9 @@
    "format": "mcq",
    "prompt": "If the electron absorbs a quantum of energy, it ...............",
    "options": [
+    "moves to any lower energy level",
     "moves to all higher energy levels",
     "moves to the higher energy level that corresponds to the absorbed quantum of energy",
-    "moves to any lower energy level",
     "moves to the lower energy level that corresponds to the absorbed quantum of energy"
    ],
    "answer": "moves to the higher energy level that corresponds to the absorbed quantum of energy",
@@ -1267,10 +1267,10 @@
    "format": "mcq",
    "prompt": "The magnetic quantum number (ml) shows ...............",
    "options": [
-    "the number of the principal level in the atom",
+    "the number of electrons in the orbitals",
     "the number of sublevels",
-    "the shape of the orbitals and their spatial directions",
-    "the number of electrons in the orbitals"
+    "the number of the principal level in the atom",
+    "the shape of the orbitals and their spatial directions"
    ],
    "answer": "the shape of the orbitals and their spatial directions",
    "generated": true,
@@ -1283,10 +1283,10 @@
    "format": "mcq",
    "prompt": "The number of orbitals in the (3d) sublevel equals ...............",
    "options": [
-    "5",
-    "4",
+    "7",
     "6",
-    "7"
+    "5",
+    "4"
    ],
    "answer": "5",
    "generated": true,
@@ -1299,10 +1299,10 @@
    "format": "mcq",
    "prompt": "The number of orbitals in the principal energy level (n) equals ...............",
    "options": [
-    "2n",
-    "n2 (n أس 2)",
     "2n2 (2 في n أس 2)",
-    "(2n)2 (2n الكل أس 2)"
+    "(2n)2 (2n الكل أس 2)",
+    "2n",
+    "n2 (n أس 2)"
    ],
    "answer": "n2 (n أس 2)",
    "generated": true,
@@ -1315,10 +1315,10 @@
    "format": "mcq",
    "prompt": "The maximum number of electrons that can occupy the energy level of the principal quantum number (n) is ...............",
    "options": [
-    "2n",
     "n2 (n أس 2)",
-    "2n2 (2 في n أس 2)",
-    "(2n)2 (2n الكل أس 2)"
+    "(2n)2 (2n الكل أس 2)",
+    "2n",
+    "2n2 (2 في n أس 2)"
    ],
    "answer": "2n2 (2 في n أس 2)",
    "generated": true,
@@ -1332,9 +1332,9 @@
    "prompt": "The correct arrangement of the following group of energy sublevels according to their energy is ...............",
    "options": [
     "3s < 3p < 4d < 4s",
-    "3s < 4p < 3d < 4f",
     "3s < 3p < 3d < 4s",
-    "3s < 3p < 4s < 3d"
+    "3s < 3p < 4s < 3d",
+    "3s < 4p < 3d < 4f"
    ],
    "answer": "3s < 3p < 4s < 3d",
    "generated": true,
@@ -1347,10 +1347,10 @@
    "format": "mcq",
    "prompt": "Orbitals of the same energy sublevel are .................",
    "options": [
+    "a, c together",
     "different in energy",
-    "equal in energy",
     "different in shape",
-    "a, c together"
+    "equal in energy"
    ],
    "answer": "equal in energy",
    "generated": true,
@@ -1394,9 +1394,9 @@
    "prompt": "The periodic table arranges elements primarily by:",
    "options": [
     "increasing atomic number",
-    "increasing mass only",
     "alphabetical order",
-    "decreasing atomic number"
+    "decreasing atomic number",
+    "increasing mass only"
    ],
    "answer": "increasing atomic number",
    "generated": true,
@@ -1459,10 +1459,10 @@
    "format": "mcq",
    "prompt": "Elements of the same vertical group differ in:",
    "options": [
-    "the principal quantum number n",
-    "the number of outer electrons",
     "their group number",
-    "their block"
+    "the number of outer electrons",
+    "their block",
+    "the principal quantum number n"
    ],
    "answer": "the principal quantum number n",
    "generated": true,
@@ -1496,9 +1496,9 @@
    "prompt": "Atomic radius increases down a group because:",
    "options": [
     "the number of energy levels increases",
-    "the nuclear charge increases",
     "electrons are lost",
-    "the mass decreases"
+    "the mass decreases",
+    "the nuclear charge increases"
    ],
    "answer": "the number of energy levels increases",
    "generated": true,
@@ -1552,8 +1552,8 @@
    "prompt": "The second ionization potential produces an ion with charge:",
    "options": [
     "2+ (double positive)",
-    "1+ (single positive)",
     "1- (single negative)",
+    "1+ (single positive)",
     "2- (double negative)"
    ],
    "answer": "2+ (double positive)",
@@ -1617,10 +1617,10 @@
    "format": "mcq",
    "prompt": "The electron affinity value of nitrogen is positive because:",
    "options": [
-    "gaining an electron decreases its stability",
-    "it has a full outer level",
+    "it has no p electrons",
     "it is a metal",
-    "it has no p electrons"
+    "gaining an electron decreases its stability",
+    "it has a full outer level"
    ],
    "answer": "gaining an electron decreases its stability",
    "generated": true,
@@ -1674,9 +1674,9 @@
    "prompt": "Nonmetals tend to:",
    "options": [
     "gain electrons",
-    "lose electrons",
     "give up protons",
-    "keep their valence shell unchanged"
+    "keep their valence shell unchanged",
+    "lose electrons"
    ],
    "answer": "gain electrons",
    "generated": true,
@@ -1759,10 +1759,10 @@
    "format": "mcq",
    "prompt": "Basic oxides react with acids to produce:",
    "options": [
-    "a salt and water",
     "a gas only",
-    "an acid",
-    "a metal"
+    "a salt and water",
+    "a metal",
+    "an acid"
    ],
    "answer": "a salt and water",
    "generated": true,
@@ -1835,10 +1835,10 @@
    "format": "mcq",
    "prompt": "In potassium superoxide KO2 the oxidation number of oxygen is:",
    "options": [
-    "minus 0.5",
-    "minus 2",
+    "plus 1",
     "minus 1",
-    "plus 1"
+    "minus 2",
+    "minus 0.5"
    ],
    "answer": "minus 0.5",
    "generated": true,
@@ -1913,8 +1913,8 @@
    "options": [
     "oxidation-reduction reactions",
     "dissolution only",
-    "melting",
-    "filtration"
+    "filtration",
+    "melting"
    ],
    "answer": "oxidation-reduction reactions",
    "generated": true,
@@ -1988,9 +1988,9 @@
    "prompt": "The ion Na+ in the reaction between NaI and Cl2 is described as:",
    "options": [
     "a spectator ion",
-    "the oxidizing agent",
     "the reducing agent",
-    "a catalyst"
+    "a catalyst",
+    "the oxidizing agent"
    ],
    "answer": "a spectator ion",
    "generated": true,
@@ -2023,10 +2023,10 @@
    "format": "mcq",
    "prompt": "How many types of elements are present in the sixth period of the modern periodic table?",
    "options": [
-    "3",
+    "6",
     "4",
-    "5",
-    "6"
+    "3",
+    "5"
    ],
    "answer": "4",
    "generated": true,
@@ -2039,10 +2039,10 @@
    "format": "mcq",
    "prompt": "Nonmetals are characterized by ...............",
    "options": [
-    "their ionization energy is high.",
     "their elements are electropositive.",
+    "their atomic radius is large.",
     "their electronegativity is low.",
-    "their atomic radius is large."
+    "their ionization energy is high."
    ],
    "answer": "their ionization energy is high.",
    "generated": true,
@@ -2055,10 +2055,10 @@
    "format": "mcq",
    "prompt": "Electronegativity increases in horizontal periods ...............",
    "options": [
-    "with increasing atomic radius.",
-    "with decreasing atomic number.",
     "with decreasing atomic radius.",
-    "(a , b) together."
+    "(a , b) together.",
+    "with decreasing atomic number.",
+    "with increasing atomic radius."
    ],
    "answer": "with decreasing atomic radius.",
    "generated": true,
@@ -2073,8 +2073,8 @@
    "options": [
     "2P + 5HClO + 3H2O -> 2H3PO4 + 5HCl",
     "Zn + 2HCl -> ZnCl2 + H2",
-    "Mg + CuSO4 -> MgSO4 + Cu",
-    "NaOH + HNO3 -> NaNO3 + H2O"
+    "NaOH + HNO3 -> NaNO3 + H2O",
+    "Mg + CuSO4 -> MgSO4 + Cu"
    ],
    "answer": "NaOH + HNO3 -> NaNO3 + H2O",
    "generated": true,
@@ -2087,10 +2087,10 @@
    "format": "mcq",
    "prompt": "Which of the following reactions represents an oxidation-reduction reaction?",
    "options": [
-    "CuO + H2SO4 -> CuSO4 + H2O",
-    "CaCO3 + 2HCl -> CaCl2 + H2O + CO2",
+    "NaCl + AgNO3 -> AgCl + NaNO3",
     "Cr2O7 2- + 3H2S + 8H+ -> 2Cr3+ + 3S + 7H2O",
-    "NaCl + AgNO3 -> AgCl + NaNO3"
+    "CaCO3 + 2HCl -> CaCl2 + H2O + CO2",
+    "CuO + H2SO4 -> CuSO4 + H2O"
    ],
    "answer": "Cr2O7 2- + 3H2S + 8H+ -> 2Cr3+ + 3S + 7H2O",
    "generated": true,

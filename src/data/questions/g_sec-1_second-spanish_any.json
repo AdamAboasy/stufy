@@ -268,10 +268,10 @@
    "format": "mcq",
    "prompt": "Son las 3 de la tarde. El saludo correcto es:",
    "options": [
-    "buenos días",
-    "buenas tardes",
     "buenas noches",
-    "hasta luego"
+    "hasta luego",
+    "buenos días",
+    "buenas tardes"
    ],
    "answer": "buenas tardes",
    "generated": true,
@@ -284,9 +284,9 @@
    "format": "mcq",
    "prompt": "Son las 9 de la mañana. El saludo correcto es:",
    "options": [
-    "buenos días",
-    "buenas tardes",
     "buenas noches",
+    "buenas tardes",
+    "buenos días",
     "adiós"
    ],
    "answer": "buenos días",
@@ -302,8 +302,8 @@
    "options": [
     "buenos días",
     "buenas tardes",
-    "buenas noches",
-    "hola"
+    "hola",
+    "buenas noches"
    ],
    "answer": "buenas noches",
    "generated": true,
@@ -406,10 +406,10 @@
    "format": "mcq",
    "prompt": "Completa con un, una, unos o unas: En mi clase hay ______ póster de España.",
    "options": [
-    "un",
-    "una",
+    "unas",
     "unos",
-    "unas"
+    "una",
+    "un"
    ],
    "answer": "un",
    "generated": true,
@@ -423,9 +423,9 @@
    "prompt": "Completa con un, una, unos o unas: En mi escuela hay ______ profesor muy simpático.",
    "options": [
     "un",
-    "una",
+    "unas",
     "unos",
-    "unas"
+    "una"
    ],
    "answer": "un",
    "generated": true,
@@ -439,9 +439,9 @@
    "prompt": "Completa con un, una, unos o unas: En mi casa hay ______ terraza grande.",
    "options": [
     "un",
-    "una",
+    "unas",
     "unos",
-    "unas"
+    "una"
    ],
    "answer": "una",
    "generated": true,
@@ -454,10 +454,10 @@
    "format": "mcq",
    "prompt": "Completa con un, una, unos o unas: En la mochila hay ______ cuadernos.",
    "options": [
-    "un",
-    "una",
     "unos",
-    "unas"
+    "unas",
+    "un",
+    "una"
    ],
    "answer": "unos",
    "generated": true,
@@ -471,9 +471,9 @@
    "prompt": "Completa con un, una, unos o unas: En mi clase hay ______ sillas muy incómodas.",
    "options": [
     "un",
-    "una",
+    "unas",
     "unos",
-    "unas"
+    "una"
    ],
    "answer": "unas",
    "generated": true,
@@ -671,9 +671,9 @@
    "prompt": "Busca el intruso: camisa, falda, éste, blusa, zapato.",
    "options": [
     "camisa",
-    "falda",
+    "blusa",
     "éste",
-    "blusa"
+    "falda"
    ],
    "answer": "éste",
    "generated": true,
@@ -686,10 +686,10 @@
    "format": "mcq",
    "prompt": "Busca el intruso: verde, azul, alta, roja, naranja.",
    "options": [
-    "verde",
+    "roja",
     "azul",
-    "alta",
-    "roja"
+    "verde",
+    "alta"
    ],
    "answer": "alta",
    "generated": true,
@@ -702,8 +702,8 @@
    "format": "mcq",
    "prompt": "Busca el intruso: guapa, bajo, gordo, delgado, aquel.",
    "options": [
-    "guapa",
     "bajo",
+    "guapa",
     "gordo",
     "aquel"
    ],
@@ -718,10 +718,10 @@
    "format": "mcq",
    "prompt": "Busca el intruso: serio, sociable, tímido, nariz.",
    "options": [
-    "serio",
     "sociable",
+    "nariz",
     "tímido",
-    "nariz"
+    "serio"
    ],
    "answer": "nariz",
    "generated": true,
@@ -744,10 +744,10 @@
    "format": "mcq",
    "prompt": "El femenino de «alto» es:",
    "options": [
-    "alta",
     "alto",
-    "altos",
-    "altas"
+    "altas",
+    "alta",
+    "altos"
    ],
    "answer": "alta",
    "generated": true,
@@ -760,10 +760,10 @@
    "format": "mcq",
    "prompt": "El femenino de «guapo» es:",
    "options": [
+    "guapas",
     "guapa",
-    "guapo",
     "guapos",
-    "guapas"
+    "guapo"
    ],
    "answer": "guapa",
    "generated": true,
@@ -776,10 +776,10 @@
    "format": "mcq",
    "prompt": "El plural de «azul» es:",
    "options": [
-    "azuls",
+    "azulos",
     "azules",
     "azulas",
-    "azulos"
+    "azuls"
    ],
    "answer": "azules",
    "generated": true,
@@ -792,10 +792,10 @@
    "format": "mcq",
    "prompt": "Completa con ser: Miguel ______ alto y moreno.",
    "options": [
-    "es",
+    "lleva",
     "está",
     "tiene",
-    "lleva"
+    "es"
    ],
    "answer": "es",
    "generated": true,
@@ -808,10 +808,10 @@
    "format": "mcq",
    "prompt": "Completa con llevar: Karim ______ gafas.",
    "options": [
-    "lleva",
+    "está",
     "tiene",
     "es",
-    "está"
+    "lleva"
    ],
    "answer": "lleva",
    "generated": true,
@@ -824,10 +824,10 @@
    "format": "mcq",
    "prompt": "Completa con tener: Mi hermana ______ el pelo largo.",
    "options": [
-    "tiene",
     "lleva",
     "es",
-    "está"
+    "está",
+    "tiene"
    ],
    "answer": "tiene",
    "generated": true,
@@ -840,9 +840,9 @@
    "format": "mcq",
    "prompt": "Un color que empieza por la letra A es:",
    "options": [
-    "amarillo",
     "rojo",
     "verde",
+    "amarillo",
     "negro"
    ],
    "answer": "amarillo",
@@ -856,9 +856,9 @@
    "format": "mcq",
    "prompt": "La persona que es el jefe de todos los profesores es:",
    "options": [
+    "el conserje",
     "el director",
     "el alumno",
-    "el conserje",
     "el camarero"
    ],
    "answer": "el director",
@@ -912,9 +912,9 @@
    "format": "mcq",
    "prompt": "Completa con es, tiene o está: La escuela de Salma ______ en Maadi, y ______ una biblioteca que ______ muchos libros.",
    "options": [
-    "está, tiene, tiene",
-    "es, tiene, está",
     "está, está, tiene",
+    "es, tiene, está",
+    "está, tiene, tiene",
     "es, está, tiene"
    ],
    "answer": "está, tiene, tiene",
@@ -928,10 +928,10 @@
    "format": "mcq",
    "prompt": "Completa con es, tiene o está: El gimnasio ______ en el primer piso. ______ muchos aparatos para hacer deporte y ______ nuevo.",
    "options": [
-    "está, tiene, es",
     "es, tiene, está",
-    "tiene, está, es",
-    "está, es, tiene"
+    "está, es, tiene",
+    "está, tiene, es",
+    "tiene, está, es"
    ],
    "answer": "está, tiene, es",
    "generated": true,
@@ -944,10 +944,10 @@
    "format": "mcq",
    "prompt": "Completa con es, tiene o está: La secretaria ______ un ordenador pero ______ un poco pequeña. ______ en la planta baja.",
    "options": [
-    "tiene, es, está",
-    "es, tiene, está",
     "está, tiene, es",
-    "tiene, está, es"
+    "tiene, está, es",
+    "es, tiene, está",
+    "tiene, es, está"
    ],
    "answer": "tiene, es, está",
    "generated": true,
@@ -1118,10 +1118,10 @@
    "format": "mcq",
    "prompt": "Completa con la preposición adecuada: Miguel no puede estudiar ______ las tres.",
    "options": [
-    "a",
-    "por",
     "de",
-    "en"
+    "en",
+    "por",
+    "a"
    ],
    "answer": "a",
    "generated": true,
@@ -1134,10 +1134,10 @@
    "format": "mcq",
    "prompt": "Completa con la preposición adecuada: Salgo del colegio ______ la mañana.",
    "options": [
-    "a",
     "por",
     "de",
-    "en"
+    "en",
+    "a"
    ],
    "answer": "por",
    "generated": true,
@@ -1150,10 +1150,10 @@
    "format": "mcq",
    "prompt": "Escribe la frase con «nunca»: Escucho música clásica.",
    "options": [
-    "No escucho nunca música clásica.",
-    "Nunca escucho no música clásica.",
     "Escucho nunca música clásica.",
-    "No nunca escucho música clásica."
+    "Nunca escucho no música clásica.",
+    "No nunca escucho música clásica.",
+    "No escucho nunca música clásica."
    ],
    "answer": "No escucho nunca música clásica.",
    "generated": true,
@@ -1167,8 +1167,8 @@
    "prompt": "Escribe la frase con «nunca»: Mi familia y yo vamos al teatro.",
    "options": [
     "Mi familia y yo no vamos nunca al teatro.",
-    "Mi familia y yo nunca vamos no al teatro.",
     "Mi familia y yo vamos nunca al teatro.",
+    "Mi familia y yo nunca vamos no al teatro.",
     "Nunca mi familia no vamos al teatro."
    ],
    "answer": "Mi familia y yo no vamos nunca al teatro.",
@@ -1192,8 +1192,8 @@
    "format": "mcq",
    "prompt": "Completa con el presente de levantarse: Yo ______ a las siete.",
    "options": [
-    "me levanto",
     "te levantas",
+    "me levanto",
     "se levanta",
     "nos levantamos"
    ],
@@ -1208,9 +1208,9 @@
    "format": "mcq",
    "prompt": "Completa con el presente de comer: Nosotros ______ a las dos.",
    "options": [
+    "comen",
     "comemos",
     "coméis",
-    "comen",
     "como"
    ],
    "answer": "comemos",
@@ -1224,10 +1224,10 @@
    "format": "mcq",
    "prompt": "Completa con el presente de ir: Ellos ______ al instituto en metro.",
    "options": [
-    "van",
-    "vamos",
     "vais",
-    "va"
+    "vamos",
+    "va",
+    "van"
    ],
    "answer": "van",
    "generated": true,
@@ -1240,10 +1240,10 @@
    "format": "mcq",
    "prompt": "Un adverbio de frecuencia que significa «todos los días» es:",
    "options": [
+    "pronto",
     "siempre",
-    "nunca",
     "tarde",
-    "pronto"
+    "nunca"
    ],
    "answer": "siempre",
    "generated": true,
@@ -1256,8 +1256,8 @@
    "format": "mcq",
    "prompt": "El presente de «tú» del verbo salir es:",
    "options": [
-    "sales",
     "salgo",
+    "sales",
     "sale",
     "salís"
    ],
@@ -1272,10 +1272,10 @@
    "format": "mcq",
    "prompt": "El presente de «vosotros» del verbo volver es:",
    "options": [
-    "volvéis",
     "volvemos",
+    "vuelvo",
     "vuelven",
-    "vuelvo"
+    "volvéis"
    ],
    "answer": "volvéis",
    "generated": true,
@@ -1288,10 +1288,10 @@
    "format": "mcq",
    "prompt": "El plural de «el padre» es:",
    "options": [
-    "las padres",
-    "los padres",
+    "las padras",
     "los padros",
-    "las padras"
+    "las padres",
+    "los padres"
    ],
    "answer": "los padres",
    "generated": true,
@@ -1306,8 +1306,8 @@
    "options": [
     "la tío",
     "la tía",
-    "el tía",
-    "las tías"
+    "las tías",
+    "el tía"
    ],
    "answer": "la tía",
    "generated": true,
@@ -1321,9 +1321,9 @@
    "prompt": "El femenino de «el sobrino» es:",
    "options": [
     "la sobrino",
+    "los sobrinas",
     "la sobrina",
-    "el sobrina",
-    "los sobrinas"
+    "el sobrina"
    ],
    "answer": "la sobrina",
    "generated": true,

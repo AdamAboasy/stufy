@@ -8,9 +8,9 @@
    "format": "mcq",
    "prompt": "Choose the correct answer: The movement in man takes place by coordination of a group of systems which are:",
    "options": [
-    "The muscular, the skeletal and the circulatory systems.",
-    "The respiratory, the nervous and the skeletal systems.",
     "The skeletal, the nervous and the muscular systems.",
+    "The respiratory, the nervous and the skeletal systems.",
+    "The muscular, the skeletal and the circulatory systems.",
     "The skeletal, the respiratory and the circulatory systems."
    ],
    "answer": "The skeletal, the nervous and the muscular systems.",
@@ -24,10 +24,10 @@
    "format": "mcq",
    "prompt": "Choose the correct answer: The direct energy store for the muscle is:",
    "options": [
-    "ATP molecules.",
-    "Glycogen.",
     "Glucose.",
-    "Lactic acid."
+    "Glycogen.",
+    "Lactic acid.",
+    "ATP molecules."
    ],
    "answer": "ATP molecules.",
    "generated": true,
@@ -40,10 +40,10 @@
    "format": "mcq",
    "prompt": "Choose the correct answer: Muscle fatigue is due to accumulation of a chemical substance called:",
    "options": [
-    "Carbon dioxide.",
-    "Alcohol.",
+    "Amino acid.",
     "Lactic acid.",
-    "Amino acid."
+    "Carbon dioxide.",
+    "Alcohol."
    ],
    "answer": "Lactic acid.",
    "generated": true,
@@ -116,10 +116,10 @@
    "format": "mcq",
    "prompt": "The muscle consumes a part of the stored energy of which molecule to separate the transverse links from the actin filaments?",
    "options": [
-    "ATP",
-    "Glycogen",
+    "Lactic acid",
     "Glucose",
-    "Lactic acid"
+    "ATP",
+    "Glycogen"
    ],
    "answer": "ATP",
    "generated": true,
@@ -164,8 +164,8 @@
    "options": [
     "excess of oxygen",
     "shortage of oxygen",
-    "excess of ATP",
-    "shortage of lactic acid"
+    "shortage of lactic acid",
+    "excess of ATP"
    ],
    "answer": "shortage of oxygen",
    "generated": true,
@@ -198,10 +198,10 @@
    "format": "mcq",
    "prompt": "Choose the correct answer: The gland which stimulates the mammary gland to secrete milk after delivery is:",
    "options": [
-    "Ovary.",
-    "Adrenal.",
+    "Pituitary.",
     "Parathyroid.",
-    "Pituitary."
+    "Ovary.",
+    "Adrenal."
    ],
    "answer": "Pituitary.",
    "generated": true,
@@ -214,10 +214,10 @@
    "format": "mcq",
    "prompt": "Choose the correct answer: The adrenaline:",
    "options": [
-    "Stimulates the body to perform activities needed during emergency.",
     "Stimulates the liver to convert glucose to glycogen.",
-    "Is responsible for the appearance of secondary sexual characters.",
-    "Decreases the rate of heart beats."
+    "Stimulates the body to perform activities needed during emergency.",
+    "Decreases the rate of heart beats.",
+    "Is responsible for the appearance of secondary sexual characters."
    ],
    "answer": "Stimulates the body to perform activities needed during emergency.",
    "generated": true,
@@ -520,10 +520,10 @@
    "format": "mcq",
    "prompt": "Choose the correct answer: From the biochemical means of immunity in plants is the .............",
    "options": [
-    "cork formation",
-    "Phenol formation",
+    "Tylosis formation",
     "gum deposition",
-    "Tylosis formation"
+    "cork formation",
+    "Phenol formation"
    ],
    "answer": "Phenol formation",
    "generated": true,
@@ -536,10 +536,10 @@
    "format": "mcq",
    "prompt": "Choose the correct answer: The lymphoid stem cells mature and differentiate into different types of T lymphocytes in the .............",
    "options": [
-    "Bone marrow",
     "Thymus gland",
     "Spleen",
-    "Tonsils"
+    "Tonsils",
+    "Bone marrow"
    ],
    "answer": "Thymus gland",
    "generated": true,
@@ -552,10 +552,10 @@
    "format": "mcq",
    "prompt": "Choose the correct answer: The B-lymphocytes are produced and matured in the .............",
    "options": [
-    "Thymus gland",
     "Bone marrow",
+    "Tonsils",
     "Spleen",
-    "Tonsils"
+    "Thymus gland"
    ],
    "answer": "Bone marrow",
    "generated": true,
@@ -568,9 +568,9 @@
    "format": "mcq",
    "prompt": "Choose the correct answer: The lymphocytes that are found in the blood are ..........",
    "options": [
-    "B-cells",
     "T-cells",
     "Natural killer cells",
+    "B-cells",
     "All the previous"
    ],
    "answer": "All the previous",
@@ -585,9 +585,9 @@
    "prompt": "Choose the correct answer: Lymphocytes which attack carcinogenic cells and transplanted organs are ...........",
    "options": [
     "helper T-cells",
+    "All the previous",
     "Toxic T-cells",
-    "suppressor T-cells",
-    "All the previous"
+    "suppressor T-cells"
    ],
    "answer": "Toxic T-cells",
    "generated": true,
@@ -750,9 +750,9 @@
    "format": "mcq",
    "prompt": "Who discovered bacterial transformation and in which year?",
    "options": [
+    "Hershey and Chase, 1952",
     "Griffith, 1928",
     "Avery, 1944",
-    "Hershey and Chase, 1952",
     "Watson and Crick, 1953"
    ],
    "answer": "Griffith, 1928",
@@ -830,10 +830,10 @@
    "format": "mcq",
    "prompt": "The phenomenon in which a bacterium gains the characteristics of another strain after absorbing its DNA is called:",
    "options": [
-    "bacterial transformation",
+    "binary fission",
     "conjugation",
     "transduction",
-    "binary fission"
+    "bacterial transformation"
    ],
    "answer": "bacterial transformation",
    "generated": true,
@@ -846,10 +846,10 @@
    "format": "mcq",
    "prompt": "Which element is present in DNA but not in proteins?",
    "options": [
-    "Phosphorus",
-    "Sulphur",
+    "Carbon",
     "Nitrogen",
-    "Carbon"
+    "Phosphorus",
+    "Sulphur"
    ],
    "answer": "Phosphorus",
    "generated": true,
@@ -863,9 +863,9 @@
    "prompt": "Which element is present in proteins but not in DNA?",
    "options": [
     "Phosphorus",
-    "Sulphur",
     "Nitrogen",
-    "Oxygen"
+    "Oxygen",
+    "Sulphur"
    ],
    "answer": "Sulphur",
    "generated": true,
@@ -908,10 +908,10 @@
    "format": "mcq",
    "prompt": "The single-ring nitrogenous bases in DNA are:",
    "options": [
-    "thymine and cytosine",
-    "adenine and guanine",
     "thymine and adenine",
-    "guanine and cytosine"
+    "thymine and cytosine",
+    "guanine and cytosine",
+    "adenine and guanine"
    ],
    "answer": "thymine and cytosine",
    "generated": true,
@@ -924,10 +924,10 @@
    "format": "mcq",
    "prompt": "The double-ring nitrogenous bases in DNA are:",
    "options": [
+    "guanine and cytosine",
     "thymine and cytosine",
-    "adenine and guanine",
     "thymine and adenine",
-    "guanine and cytosine"
+    "adenine and guanine"
    ],
    "answer": "adenine and guanine",
    "generated": true,
@@ -980,10 +980,10 @@
    "format": "mcq",
    "prompt": "How many nucleotide pairs are there per turn of the DNA helix?",
    "options": [
-    "ten",
-    "five",
+    "twelve",
     "twenty",
-    "twelve"
+    "five",
+    "ten"
    ],
    "answer": "ten",
    "generated": true,
@@ -1038,8 +1038,8 @@
    "options": [
     "the nitrogenous bases",
     "the phosphate groups",
-    "the sugar molecules",
-    "the 5' carbons"
+    "the 5' carbons",
+    "the sugar molecules"
    ],
    "answer": "the nitrogenous bases",
    "generated": true,
@@ -1072,10 +1072,10 @@
    "format": "mcq",
    "prompt": "DNA polymerase can work on the template strand only in the direction:",
    "options": [
-    "from 3' to 5'",
-    "from 5' to 3'",
     "in both directions",
-    "randomly"
+    "randomly",
+    "from 5' to 3'",
+    "from 3' to 5'"
    ],
    "answer": "from 3' to 5'",
    "generated": true,
@@ -1098,9 +1098,9 @@
    "format": "mcq",
    "prompt": "For a new nucleotide to be added to the growing strand, it must:",
    "options": [
-    "pair with an exposed base on the template strand",
     "be cut by helicase",
     "bind to a phosphate group",
+    "pair with an exposed base on the template strand",
     "form a covalent bond with the sugar"
    ],
    "answer": "pair with an exposed base on the template strand",
@@ -1135,9 +1135,9 @@
    "prompt": "The short pieces formed on the lagging strand are called:",
    "options": [
     "Okazaki fragments",
-    "leading fragments",
     "replication forks",
-    "helicase pieces"
+    "helicase pieces",
+    "leading fragments"
    ],
    "answer": "Okazaki fragments",
    "generated": true,
@@ -1151,9 +1151,9 @@
    "prompt": "Which enzyme joins the short DNA pieces on the lagging strand?",
    "options": [
     "DNA ligase",
-    "DNA helicase",
+    "Reverse transcriptase",
     "DNA polymerase",
-    "Reverse transcriptase"
+    "DNA helicase"
    ],
    "answer": "DNA ligase",
    "generated": true,
@@ -1186,10 +1186,10 @@
    "format": "mcq",
    "prompt": "Approximately how many purine bases are lost each day from the DNA of each human cell?",
    "options": [
-    "5000",
-    "500",
+    "50000",
     "50",
-    "50000"
+    "5000",
+    "500"
    ],
    "answer": "5000",
    "generated": true,
@@ -1308,10 +1308,10 @@
    "format": "mcq",
    "prompt": "Which of the following minerals is formed of a single element?",
    "options": [
+    "Silicon dioxide",
     "Quartz",
     "Calcite",
-    "Gold",
-    "Silicon dioxide"
+    "Gold"
    ],
    "answer": "Gold",
    "generated": true,
@@ -1334,9 +1334,9 @@
    "format": "mcq",
    "prompt": "Quartz consists of:",
    "options": [
-    "calcium carbonate",
-    "silicon dioxide",
     "sodium chloride",
+    "silicon dioxide",
+    "calcium carbonate",
     "iron oxide"
    ],
    "answer": "silicon dioxide",
@@ -1350,10 +1350,10 @@
    "format": "mcq",
    "prompt": "Calcite consists of:",
    "options": [
+    "sulphur",
     "calcium carbonate",
-    "silicon dioxide",
     "carbon",
-    "sulphur"
+    "silicon dioxide"
    ],
    "answer": "calcium carbonate",
    "generated": true,
@@ -1386,8 +1386,8 @@
    "format": "mcq",
    "prompt": "The Earth's core is divided into:",
    "options": [
-    "an outer liquid core and an inner solid core",
     "two solid cores",
+    "an outer liquid core and an inner solid core",
     "two liquid cores",
     "a rocky mantle and a liquid core"
    ],
