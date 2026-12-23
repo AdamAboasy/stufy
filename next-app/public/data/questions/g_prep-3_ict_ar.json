@@ -802,13 +802,14 @@
    "options": [
     "Cannot divide!",
     "0",
-    "10",
+    "ZeroDivisionError",
     "result = 10"
    ],
    "answer": "Cannot divide!",
    "generated": true,
    "sourcePage": 60,
-   "source": "printed"
+   "source": "printed",
+   "fix_note": "خيار ميت عريان (10) في سؤال إجابته نص/صيغة؛ بدلته ببديل من محتوى السؤال"
   },
   {
    "id": "g|prep-3|ict|ar|4#10",

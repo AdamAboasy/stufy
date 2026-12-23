@@ -3349,14 +3349,15 @@
    "prompt": "Logical operators in PHP are symbolized as",
    "options": [
     "|| or OR and &&",
-    "+ and -",
-    "== and !=",
-    "> and <"
+    "+ (plus) and - (minus)",
+    "== (equal) and != (not equal)",
+    "> (greater) and < (less)"
    ],
    "answer": "|| or OR and &&",
    "generated": true,
    "sourcePage": 88,
-   "source": "authored"
+   "source": "authored",
+   "fix_note": "الخيارات كانت رموز بس، وبعد التطبيع كلها بتبقى \"and\" فكان أي اختيار يتحسب صح"
   },
   {
    "id": "g|sec-2|ict|en|5#14",

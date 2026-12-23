@@ -3159,24 +3159,6 @@
    "verified": false
   },
   {
-   "id": "g|prep-2|science|en|5#1",
-   "lessonId": "g|prep-2|science|en|5",
-   "format": "mcq",
-   "prompt": "In the balanced equation PCl5 + 4H2O → H3PO4 + 5HCl, what is the total number of coefficients of reactant molecules and the total number of subscripts of the products respectively?",
-   "options": [
-    "5, 7",
-    "5, 10",
-    "9, 5",
-    "6, 5"
-   ],
-   "answer": "5, 7",
-   "generated": true,
-   "sourcePage": 56,
-   "source": "printed",
-   "answerNote": "The book has no printed answer key; this answer is worked out from the lesson text.",
-   "verified": false
-  },
-  {
    "id": "g|prep-2|science|en|5#2",
    "lessonId": "g|prep-2|science|en|5",
    "format": "open",
@@ -11555,18 +11537,19 @@
    "lessonId": "g|prep-2|science|en|5",
    "format": "mcq",
    "prompt": "Which of the following is a balanced equation?",
-   "answer": "2KOH + H3PO4 -> K3PO4 + 3H2O",
+   "answer": "3KOH + H3PO4 -> K3PO4 + 3H2O",
    "generated": true,
    "sourcePage": 56,
    "source": "authored",
    "options": [
     "KOH + H3PO4 -> K3PO4 + H2O",
-    "2KOH + H3PO4 -> K3PO4 + 3H2O",
+    "3KOH + H3PO4 -> K3PO4 + 3H2O",
     "3KOH + H3PO4 -> K3PO4 + H2O",
     "KOH + 2H3PO4 -> K3PO4 + 2H2O"
    ],
    "answerNote": "The book has no answer key; this answer is computed here from the lesson.",
-   "verified": false
+   "verified": false,
+   "fix_note": "مفيش خيار موزون في السؤال: 2KOH بيدّي K2 مش K3، و3KOH+H3PO4→K3PO4+H2O مش موزون في الهيدروجين والأكسجين. بدلت الخيار بالمعادلة الموزونة الصح"
   },
   {
    "id": "g|prep-2|science|en|5#88",
@@ -16867,7 +16850,7 @@
   {
    "lessonId": "g|prep-2|science|en|5",
    "title": "Lesson two: Chemical Equations",
-   "count": 98
+   "count": 97
   },
   {
    "lessonId": "g|prep-2|science|en|6",
