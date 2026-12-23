@@ -6,7 +6,7 @@ import { PathQuestions } from '../student/PathQuestions';
 import { PlansSection } from '../plans/PlansSection';
 import { formatHours, hoursHint, STUDY_HOUR_OPTIONS } from '../../lib/studyHours';
 import { monthLabel, priceFor } from '../../lib/pricing';
-import { planDisplayName } from '../../lib/plans';
+import { PLAN_CATALOG, planDisplayName } from '../../lib/plans';
 import { ERROR_TEXT, cleanActivationCode, cleanPhone, emptyDraft, firstStepError, parseRegStep, type RegStep, type RegistrationDraft } from '../../lib/registration';
 import { track } from '../../lib/analytics';
 import { setWizardOpen } from '../../lib/uiFlags';
@@ -161,8 +161,9 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
    * إرسال الطلب فعلاً. الكود بيتبعت زي ما هو (أو فاضي = تجربة)، والتحقق الحقيقي
    * من الكود بيحصل في `handleRegisterPending` **قبل** إنشاء الحساب.
    */
-  const submit = async (activationCode: string) => {
+  const submit = async (activationCode: string, planOverride?: SubscriptionPlan) => {
     setError(null);
+    const plan = planOverride || (d.plan as SubscriptionPlan);
     const academicPath = finalizePath(d.stage, path);
     if (!academicPath) {
       setStep(1);
@@ -181,9 +182,9 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
         stage: d.stage,
         academicPath,
         hours: d.hours,
-        plan: d.plan as SubscriptionPlan,
+        plan,
         months: d.months,
-        price: priceFor(d.plan as SubscriptionPlan, d.months) ?? 0,
+        price: priceFor(plan, d.months) ?? 0,
         activationCode
       });
     } catch {
@@ -200,6 +201,16 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
       } catch {
         /* ignore */
       }
+      // الرابط كان بيفضل /register?step=4 بعد النجاح، فأي ريفريش كان بيرجّع
+      // المعالج تاني بدل ما يفتح حساب الطالب. بننضّفه من غير ما نعمل reload.
+      try {
+        const url = new URL(window.location.href);
+        if (url.pathname === '/register' || url.searchParams.has('step')) {
+          window.history.replaceState(null, '', '/');
+        }
+      } catch {
+        /* ignore */
+      }
       return;
     }
     // الكود اترفض ⇒ الكود مش بيمنع التجربة: بنعرض زر «كمّل من غير كود»
@@ -207,8 +218,29 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
     fail(res.error || (isArabic ? 'تعذّر إنشاء الحساب.' : 'Could not create the account.'), res.codeRejected ? 'code' : 'submit');
   };
 
+  /**
+   * الباقة الافتراضية لو الطالب دوس «ابدأ تجربة» من غير ما يختار: الأقل سعرًا
+   * (المجاني لو متاح). قبل كده كان بيطلع أليرت «اختار باقة.» والفورم واقف،
+   * رغم إن النص بيقول «مفيش دفع هنا» — طالب جديد كان بيتلخبط ويقفل.
+   */
+  const defaultPlan = (): SubscriptionPlan => {
+    const free = PLAN_CATALOG.find(p => p.id === 'Free');
+    if (free) return 'Free';
+    const cheapest = [...PLAN_CATALOG].sort(
+      (a, b) => (priceFor(a.id, 3) ?? 0) - (priceFor(b.id, 3) ?? 0)
+    )[0];
+    return (cheapest?.id as SubscriptionPlan) || 'Basic';
+  };
+
   const next = async () => {
     setError(null);
+    // خطوة الباقة: لو مفيش باقة مختارة بنختارها له بدل ما نوقفه
+    if (step === 4 && !d.plan) {
+      const picked = defaultPlan();
+      set({ plan: picked, months: d.months || 3 });
+      await submit(cleanActivationCode(d.activationCode), picked);
+      return;
+    }
     const e = firstStepError(step, d);
     if (e) {
       fail(isArabic ? ERROR_TEXT[e].ar : ERROR_TEXT[e].en, e);

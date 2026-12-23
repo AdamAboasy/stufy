@@ -12,7 +12,7 @@
  */
 import { createContext, useContext, useEffect, useRef, useState } from 'react';
 import { useQueryClient } from '@tanstack/react-query';
-import { watchSession, getCurrentAuthUser, isAdminRole, type AppSession } from '../../src/lib/authService';
+import { watchSession, isAdminRole, type AppSession } from '../../src/lib/authService';
 
 export type Role = 'guest' | 'student' | 'parent' | 'admin' | 'superadmin';
 
@@ -69,7 +69,11 @@ export function SessionProvider({ children }: { children: React.ReactNode }) {
     }
 
     return watchSession(session => {
-      if ((session?.uid ?? null) !== (getCurrentAuthUser()?.uid ?? null)) return;
+      // مفيش مقارنة بـgetCurrentAuthUser() هنا: على Next أول تحديث بيوصل من
+      // onAuthStateChanged قبل ما auth.currentUser يتظبط، فالمقارنة كانت بترمي
+      // الجلسة اللي لسه داخلة → الطالب بيسجّل دخول ناجح والتطبيق يفضل زائر
+      // (شاشة الدخول بتفضل مكانها و/student_dashboard بتقول «سجّل الدخول»).
+      // watchSession أصلاً بيبعت null وقت الخروج، فمفيش داعي للفلتر ده.
       const scope = session ? `${session.uid}:${session.role}` : null;
       if (lastScope.current !== scope) {
         queryClient.clear();
