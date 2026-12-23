@@ -91,7 +91,13 @@ test('ICS export is bounded against huge titles and carries no score or unsafe s
   );
   assert.ok(out.ics.length < 20_000, `ics stays bounded, got ${out.ics.length}`);
   assert.ok(!out.ics.includes('javascript:'), 'unsafe source URL never enters the file');
-  assert.ok(!/3 من 10|70|weakness/i.test(out.ics), 'no score/weakness planted on the session leaks');
+  // DTSTAMP/UID بيتولدوا من الساعة الحقيقية، فممكن يحتويوا على «70» بالصدفة
+  // (١٧:٠٧ → 170725). بنشيلهم قبل الفحص عشان الاختبار ميعلقش بالساعة.
+  const content = out.ics
+    .split('\n')
+    .filter(line => !/^(DTSTAMP|UID|LAST-MODIFIED|CREATED):/i.test(line.trim()))
+    .join('\n');
+  assert.ok(!/3 من 10|70|weakness/i.test(content), 'no score/weakness planted on the session leaks');
   assert.ok(!out.ics.includes('1.5'), 'fractional page numbers are not printed as pages');
 });
 
