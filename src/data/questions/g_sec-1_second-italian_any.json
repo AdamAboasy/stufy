@@ -58,9 +58,9 @@
    "format": "mcq",
    "prompt": "Nella parola 'casa' il gruppo CA ha un suono:",
    "options": [
-    "come SC",
-    "dolce",
     "duro",
+    "dolce",
+    "come SC",
     "muto"
    ],
    "answer": "duro",
@@ -74,10 +74,10 @@
    "format": "mcq",
    "prompt": "In 'ciao' e 'cinema' la C davanti a I ha un suono:",
    "options": [
-    "duro",
     "dolce",
-    "muto",
-    "come CH"
+    "duro",
+    "come CH",
+    "muto"
    ],
    "answer": "dolce",
    "generated": true,
@@ -90,10 +90,10 @@
    "format": "mcq",
    "prompt": "In 'chiavi' e 'Chiara' il gruppo CH dà:",
    "options": [
-    "un suono SC",
+    "un suono duro (come la C di casa)",
     "un suono dolce (come la C di ciao)",
-    "nessun suono",
-    "un suono duro (come la C di casa)"
+    "un suono SC",
+    "nessun suono"
    ],
    "answer": "un suono duro (come la C di casa)",
    "generated": true,
@@ -106,10 +106,10 @@
    "format": "mcq",
    "prompt": "In 'gelato' e 'Argentina' la G davanti a E e I ha un suono:",
    "options": [
-    "come GN",
     "dolce",
-    "muto",
-    "duro"
+    "duro",
+    "come GN",
+    "muto"
    ],
    "answer": "dolce",
    "generated": true,
@@ -122,9 +122,9 @@
    "format": "mcq",
    "prompt": "In 'Inghilterra' e 'dialoghi' il gruppo GH dà:",
    "options": [
+    "un suono duro (come la G di gatto)",
     "un suono dolce",
     "un suono GN",
-    "un suono duro (come la G di gatto)",
     "nessun suono"
    ],
    "answer": "un suono duro (come la G di gatto)",
@@ -138,10 +138,10 @@
    "format": "mcq",
    "prompt": "Nella parola 'scuola' il gruppo CU ha un suono:",
    "options": [
+    "duro",
     "dolce",
     "come CH",
-    "muto",
-    "duro"
+    "muto"
    ],
    "answer": "duro",
    "generated": true,
@@ -165,9 +165,9 @@
    "prompt": "I sostantivi maschili che finiscono in -o formano il plurale in:",
    "options": [
     "-i",
-    "-o",
+    "-e",
     "-a",
-    "-e"
+    "-o"
    ],
    "answer": "-i",
    "generated": true,
@@ -180,10 +180,10 @@
    "format": "mcq",
    "prompt": "I sostantivi femminili che finiscono in -a formano il plurale in:",
    "options": [
-    "-o",
-    "-a",
     "-e",
-    "-i"
+    "-i",
+    "-a",
+    "-o"
    ],
    "answer": "-e",
    "generated": true,
@@ -196,10 +196,10 @@
    "format": "mcq",
    "prompt": "I sostantivi che finiscono in -e formano il plurale in:",
    "options": [
+    "-i",
     "-e",
     "-a",
-    "-o",
-    "-i"
+    "-o"
    ],
    "answer": "-i",
    "generated": true,
@@ -353,9 +353,9 @@
    "prompt": "Quale frase è corretta?",
    "options": [
     "noi siamo italiani",
-    "noi è italiani",
+    "noi siete italiani",
     "noi sono italiani",
-    "noi siete italiani"
+    "noi è italiani"
    ],
    "answer": "noi siamo italiani",
    "generated": true,
@@ -428,10 +428,10 @@
    "format": "mcq",
    "prompt": "In 'casa' e 'frase' la S ha un suono:",
    "options": [
-    "come SC",
     "sonoro",
-    "muto",
-    "sordo"
+    "sordo",
+    "come SC",
+    "muto"
    ],
    "answer": "sonoro",
    "generated": true,
@@ -445,9 +445,9 @@
    "prompt": "In 'sport' e 'sedia' la S ha un suono:",
    "options": [
     "sordo",
-    "muto",
     "sonoro",
-    "come Z"
+    "come Z",
+    "muto"
    ],
    "answer": "sordo",
    "generated": true,
@@ -460,10 +460,10 @@
    "format": "mcq",
    "prompt": "In 'pesce' e 'uscita' il gruppo SC ha un suono:",
    "options": [
-    "come C",
-    "duro (sk)",
     "dolce",
-    "come S"
+    "duro (sk)",
+    "come S",
+    "come C"
    ],
    "answer": "dolce",
    "generated": true,
@@ -476,10 +476,10 @@
    "format": "mcq",
    "prompt": "In 'maschera' e 'maschile' il gruppo SCH ha un suono:",
    "options": [
-    "muto",
     "duro (sk)",
     "dolce (sc di pesce)",
-    "come S"
+    "come S",
+    "muto"
    ],
    "answer": "duro (sk)",
    "generated": true,
@@ -522,10 +522,10 @@
    "format": "mcq",
    "prompt": "La Piazza del Duomo si trova a:",
    "options": [
-    "Napoli",
+    "Milano",
     "Roma",
-    "Palermo",
-    "Milano"
+    "Napoli",
+    "Palermo"
    ],
    "answer": "Milano",
    "generated": true,
@@ -538,10 +538,10 @@
    "format": "mcq",
    "prompt": "Le due torri sono a:",
    "options": [
-    "Napoli",
-    "Firenze",
+    "Bologna",
     "Siena",
-    "Bologna"
+    "Firenze",
+    "Napoli"
    ],
    "answer": "Bologna",
    "generated": true,
@@ -555,9 +555,9 @@
    "prompt": "Il Palazzo Vecchio si trova a:",
    "options": [
     "Firenze",
-    "Milano",
+    "Venezia",
     "Roma",
-    "Venezia"
+    "Milano"
    ],
    "answer": "Firenze",
    "generated": true,
@@ -570,10 +570,10 @@
    "format": "mcq",
    "prompt": "Piazza del Campo si trova a:",
    "options": [
-    "Napoli",
-    "Palermo",
+    "Siena",
     "Bologna",
-    "Siena"
+    "Palermo",
+    "Napoli"
    ],
    "answer": "Siena",
    "generated": true,
@@ -587,8 +587,8 @@
    "prompt": "La Cattedrale indicata nella pagina si trova a:",
    "options": [
     "Palermo",
-    "Milano",
     "Siena",
+    "Milano",
     "Roma"
    ],
    "answer": "Palermo",
@@ -603,9 +603,9 @@
    "prompt": "Piazza del Plebiscito si trova a:",
    "options": [
     "Napoli",
-    "Venezia",
+    "Roma",
     "Firenze",
-    "Roma"
+    "Venezia"
    ],
    "answer": "Napoli",
    "generated": true,
@@ -618,10 +618,10 @@
    "format": "mcq",
    "prompt": "L'articolo determinativo maschile singolare davanti a vocale è:",
    "options": [
+    "l'",
     "il",
     "lo",
-    "i",
-    "l'"
+    "i"
    ],
    "answer": "l'",
    "generated": true,
@@ -635,9 +635,9 @@
    "prompt": "Davanti a s + consonante e a z (studente, zaino) si usa l'articolo:",
    "options": [
     "lo",
+    "il",
     "l'",
-    "la",
-    "il"
+    "la"
    ],
    "answer": "lo",
    "generated": true,
@@ -900,10 +900,10 @@
    "format": "mcq",
    "prompt": "Abbinate: 'Quanti anni hai?'",
    "options": [
-    "Antonio.",
+    "13 (tredici).",
     "Si chiama Fido.",
-    "E io sono Paola, piacere.",
-    "13 (tredici)."
+    "Antonio.",
+    "E io sono Paola, piacere."
    ],
    "answer": "13 (tredici).",
    "generated": true,
@@ -916,10 +916,10 @@
    "format": "mcq",
    "prompt": "Abbinate: 'Come si chiama il cane?'",
    "options": [
-    "E io sono Paola, piacere.",
-    "13 (tredici).",
     "Si chiama Fido.",
-    "Antonio."
+    "13 (tredici).",
+    "Antonio.",
+    "E io sono Paola, piacere."
    ],
    "answer": "Si chiama Fido.",
    "generated": true,
@@ -932,10 +932,10 @@
    "format": "mcq",
    "prompt": "Abbinate: 'Ciao, io mi chiamo Matteo.'",
    "options": [
-    "Antonio.",
     "E io sono Paola, piacere.",
     "13 (tredici).",
-    "Si chiama Fido."
+    "Si chiama Fido.",
+    "Antonio."
    ],
    "answer": "E io sono Paola, piacere.",
    "generated": true,
@@ -958,10 +958,10 @@
    "format": "mcq",
    "prompt": "Per chiedere a un professore di ripetere si dice:",
    "options": [
-    "Che significa esercizio?",
+    "Può ripetere, per favore?",
     "Come si scrive?",
     "A quale pagina siamo?",
-    "Può ripetere, per favore?"
+    "Che significa esercizio?"
    ],
    "answer": "Può ripetere, per favore?",
    "generated": true,
@@ -975,9 +975,9 @@
    "prompt": "'Come si dice \"I am\" in italiano?' serve per chiedere:",
    "options": [
     "una traduzione",
-    "il nome di una persona",
     "la pagina del libro",
-    "il permesso di uscire"
+    "il permesso di uscire",
+    "il nome di una persona"
    ],
    "answer": "una traduzione",
    "generated": true,
@@ -992,8 +992,8 @@
    "options": [
     "chiedere il permesso",
     "chiedere una traduzione",
-    "salutare",
-    "chiedere la pagina"
+    "chiedere la pagina",
+    "salutare"
    ],
    "answer": "chiedere il permesso",
    "generated": true,
@@ -1006,10 +1006,10 @@
    "format": "mcq",
    "prompt": "'A quale pagina siamo?' serve per chiedere:",
    "options": [
-    "il nome",
-    "il permesso",
     "la pagina del libro",
-    "il significato di una parola"
+    "il significato di una parola",
+    "il permesso",
+    "il nome"
    ],
    "answer": "la pagina del libro",
    "generated": true,
@@ -1022,10 +1022,10 @@
    "format": "mcq",
    "prompt": "'Per favore, può parlare piano?' serve per chiedere di:",
    "options": [
-    "tradurre in inglese",
     "parlare più lentamente",
+    "ripetere la stessa frase",
     "scrivere la parola",
-    "ripetere la stessa frase"
+    "tradurre in inglese"
    ],
    "answer": "parlare più lentamente",
    "generated": true,
@@ -1038,10 +1038,10 @@
    "format": "mcq",
    "prompt": "'Che significa \"esercizio\"?' serve per chiedere:",
    "options": [
-    "la pagina del libro",
-    "il nome del compagno",
     "il significato di una parola",
-    "il permesso"
+    "la pagina del libro",
+    "il permesso",
+    "il nome del compagno"
    ],
    "answer": "il significato di una parola",
    "generated": true,
@@ -1344,10 +1344,10 @@
    "format": "mcq",
    "prompt": "Qual è l'infinito del verbo 'parte'?",
    "options": [
-    "parlare",
     "partire",
     "portare",
-    "prendere"
+    "prendere",
+    "parlare"
    ],
    "answer": "partire",
    "generated": true,
@@ -1360,10 +1360,10 @@
    "format": "mcq",
    "prompt": "Qual è l'infinito del verbo 'leggete'?",
    "options": [
-    "lasciare",
     "leggere",
-    "leggo",
-    "lavorare"
+    "lasciare",
+    "lavorare",
+    "leggo"
    ],
    "answer": "leggere",
    "generated": true,
@@ -1376,9 +1376,9 @@
    "format": "mcq",
    "prompt": "Qual è l'infinito del verbo 'mangiano'?",
    "options": [
-    "mangire",
-    "mangere",
     "mangiare",
+    "mangere",
+    "mangire",
     "mettere"
    ],
    "answer": "mangiare",
@@ -1402,10 +1402,10 @@
    "format": "mcq",
    "prompt": "Abbinate: 'Alessia è ...'",
    "options": [
-    "un ragazzo che non parla molto.",
     "una ragazza intelligente.",
+    "un ragazzo sportivo.",
     "un'amica di Alessia, simpatica.",
-    "un ragazzo sportivo."
+    "un ragazzo che non parla molto."
    ],
    "answer": "una ragazza intelligente.",
    "generated": true,
@@ -1418,9 +1418,9 @@
    "format": "mcq",
    "prompt": "Abbinate: 'Paolo è ...'",
    "options": [
-    "un'amica simpatica.",
     "un ragazzo sportivo.",
     "una ragazza intelligente.",
+    "un'amica simpatica.",
     "un ragazzo che non parla molto."
    ],
    "answer": "un ragazzo sportivo.",
@@ -1434,10 +1434,10 @@
    "format": "mcq",
    "prompt": "Abbinate: 'Giulia è ...'",
    "options": [
+    "un'amica di Alessia, simpatica.",
     "un ragazzo sportivo.",
     "una ragazza intelligente.",
-    "un ragazzo che non parla molto.",
-    "un'amica di Alessia, simpatica."
+    "un ragazzo che non parla molto."
    ],
    "answer": "un'amica di Alessia, simpatica.",
    "generated": true,
@@ -1450,10 +1450,10 @@
    "format": "mcq",
    "prompt": "Abbinate: 'Dino è ...'",
    "options": [
+    "un ragazzo che non parla molto.",
     "una ragazza intelligente.",
     "un ragazzo sportivo.",
-    "un'amica simpatica.",
-    "un ragazzo che non parla molto."
+    "un'amica simpatica."
    ],
    "answer": "un ragazzo che non parla molto.",
    "generated": true,
@@ -1466,10 +1466,10 @@
    "format": "mcq",
    "prompt": "L'articolo indeterminativo maschile davanti a consonante o vocale (libro, amico) è:",
    "options": [
-    "un' (بأبوستروف)",
     "un (بدون أبوستروف)",
-    "uno",
-    "una"
+    "un' (بأبوستروف)",
+    "una",
+    "uno"
    ],
    "answer": "un' (بأبوستروف)",
    "generated": true,
@@ -1483,9 +1483,9 @@
    "prompt": "Davanti a s + consonante e a z (studente, zaino) l'articolo indeterminativo è:",
    "options": [
     "un (بدون أبوستروف)",
-    "uno",
+    "un' (بأبوستروف)",
     "una",
-    "un' (بأبوستروف)"
+    "uno"
    ],
    "answer": "un' (بأبوستروف)",
    "generated": true,
@@ -1499,9 +1499,9 @@
    "prompt": "L'articolo indeterminativo femminile davanti a vocale (amica, aula) è:",
    "options": [
     "un' (بأبوستروف)",
-    "uno",
+    "una",
     "un (بدون أبوستروف)",
-    "una"
+    "uno"
    ],
    "answer": "un' (بأبوستروف)",
    "generated": true,
@@ -1564,10 +1564,10 @@
    "format": "mcq",
    "prompt": "Il saluto formale del mattino è:",
    "options": [
-    "Ci vediamo!",
     "Buongiorno!",
     "Ciao!",
-    "Buonanotte!"
+    "Buonanotte!",
+    "Ci vediamo!"
    ],
    "answer": "Buongiorno!",
    "generated": true,
@@ -1580,8 +1580,8 @@
    "format": "mcq",
    "prompt": "Il saluto informale è:",
    "options": [
-    "Buongiorno!",
     "Ciao!",
+    "Buongiorno!",
     "Arrivederci!",
     "Buonasera!"
    ],
@@ -1597,8 +1597,8 @@
    "prompt": "Prima di andare a letto si dice:",
    "options": [
     "Buonanotte!",
-    "A dopo",
     "Buongiorno!",
+    "A dopo",
     "Arrivederci"
    ],
    "answer": "Buonanotte!",
@@ -1612,10 +1612,10 @@
    "format": "mcq",
    "prompt": "All'uscita di scuola con un amico si dice:",
    "options": [
-    "Buongiorno!",
-    "Buonasera!",
     "Ci vediamo!",
-    "Buonanotte!"
+    "Buongiorno!",
+    "Buonanotte!",
+    "Buonasera!"
    ],
    "answer": "Ci vediamo!",
    "generated": true,
@@ -1628,8 +1628,8 @@
    "format": "mcq",
    "prompt": "Con un professore si usa:",
    "options": [
-    "Ciao!",
     "Arrivederci!",
+    "Ciao!",
     "Ci vediamo!",
     "A dopo"
    ],
@@ -1644,10 +1644,10 @@
    "format": "mcq",
    "prompt": "'A dopo' si usa:",
    "options": [
-    "prima di dormire",
-    "solo con un professore",
+    "quando ci si rivede più tardi nello stesso giorno",
     "la mattina presto",
-    "quando ci si rivede più tardi nello stesso giorno"
+    "prima di dormire",
+    "solo con un professore"
    ],
    "answer": "quando ci si rivede più tardi nello stesso giorno",
    "generated": true,
@@ -1700,9 +1700,9 @@
    "format": "mcq",
    "prompt": "La scuola materna va:",
    "options": [
-    "dai 10,5-11 ai 13,5-14 anni",
-    "dai 5,5-6 ai 10,5-11 anni",
     "dai 2,5-3 ai 5,5-6 anni",
+    "dai 5,5-6 ai 10,5-11 anni",
+    "dai 10,5-11 ai 13,5-14 anni",
     "dai 13,5-14 ai 18,5-19 anni"
    ],
    "answer": "dai 2,5-3 ai 5,5-6 anni",
@@ -1717,9 +1717,9 @@
    "prompt": "La scuola elementare va:",
    "options": [
     "dai 5,5-6 ai 10,5-11 anni",
-    "dai 13,5-14 ai 18,5-19 anni",
     "dai 2,5-3 ai 5,5-6 anni",
-    "dai 10,5-11 ai 13,5-14 anni"
+    "dai 10,5-11 ai 13,5-14 anni",
+    "dai 13,5-14 ai 18,5-19 anni"
    ],
    "answer": "dai 5,5-6 ai 10,5-11 anni",
    "generated": true,
@@ -1732,10 +1732,10 @@
    "format": "mcq",
    "prompt": "La scuola media va:",
    "options": [
-    "dai 5,5-6 ai 10,5-11 anni",
     "dai 10,5-11 ai 13,5-14 anni",
-    "dai 13,5-14 ai 18,5-19 anni",
-    "dai 2,5-3 ai 5,5-6 anni"
+    "dai 5,5-6 ai 10,5-11 anni",
+    "dai 2,5-3 ai 5,5-6 anni",
+    "dai 13,5-14 ai 18,5-19 anni"
    ],
    "answer": "dai 10,5-11 ai 13,5-14 anni",
    "generated": true,
@@ -1748,10 +1748,10 @@
    "format": "mcq",
    "prompt": "La scuola superiore va:",
    "options": [
-    "dai 10,5-11 ai 13,5-14 anni",
     "dai 13,5-14 ai 18,5-19 anni",
-    "dai 2,5-3 ai 5,5-6 anni",
-    "dai 5,5-6 ai 10,5-11 anni"
+    "dai 10,5-11 ai 13,5-14 anni",
+    "dai 5,5-6 ai 10,5-11 anni",
+    "dai 2,5-3 ai 5,5-6 anni"
    ],
    "answer": "dai 13,5-14 ai 18,5-19 anni",
    "generated": true,
@@ -1764,9 +1764,9 @@
    "format": "mcq",
    "prompt": "In Italia la scuola inizia:",
    "options": [
-    "la prima settimana di ottobre",
     "la seconda o la terza settimana di settembre",
     "la prima settimana di settembre",
+    "la prima settimana di ottobre",
     "la prima settimana di giugno"
    ],
    "answer": "la seconda o la terza settimana di settembre",
@@ -1780,10 +1780,10 @@
    "format": "mcq",
    "prompt": "In Italia la scuola finisce:",
    "options": [
-    "la seconda settimana di settembre",
-    "l'ultima settimana di maggio",
     "la prima o la seconda settimana di giugno",
-    "la prima settimana di luglio"
+    "l'ultima settimana di maggio",
+    "la prima settimana di luglio",
+    "la seconda settimana di settembre"
    ],
    "answer": "la prima o la seconda settimana di giugno",
    "generated": true,
@@ -1796,10 +1796,10 @@
    "format": "mcq",
    "prompt": "La materia preferita dagli alunni italiani secondo la ricerca è:",
    "options": [
+    "Matematica (22%)",
     "Educazione fisica (18%)",
     "Inglese (15%)",
-    "Italiano (8%)",
-    "Matematica (22%)"
+    "Italiano (8%)"
    ],
    "answer": "Matematica (22%)",
    "generated": true,
@@ -1822,10 +1822,10 @@
    "format": "mcq",
    "prompt": "Nel mondo ci sono circa ... scuole italiane:",
    "options": [
-    "50",
-    "15",
     "150",
-    "1.500"
+    "15",
+    "1.500",
+    "50"
    ],
    "answer": "150",
    "generated": true,
@@ -1838,10 +1838,10 @@
    "format": "mcq",
    "prompt": "La scuola italiana chiude per circa due settimane a:",
    "options": [
-    "ottobre",
     "Natale",
-    "giugno",
-    "maggio"
+    "ottobre",
+    "maggio",
+    "giugno"
    ],
    "answer": "Natale",
    "generated": true,
@@ -1874,9 +1874,9 @@
    "format": "mcq",
    "prompt": "Abbinate: 'Di dove sei?'",
    "options": [
+    "Sono di Bari.",
     "Sì.",
     "È architetto.",
-    "Sono di Bari.",
     "Fuori città."
    ],
    "answer": "Sono di Bari.",
@@ -1890,10 +1890,10 @@
    "format": "mcq",
    "prompt": "Abbinate: 'Che lavoro fa?'",
    "options": [
-    "Sono di Bari.",
     "È architetto.",
-    "Siamo qui da due mesi.",
-    "Fuori città."
+    "Sono di Bari.",
+    "Fuori città.",
+    "Siamo qui da due mesi."
    ],
    "answer": "È architetto.",
    "generated": true,
@@ -1906,10 +1906,10 @@
    "format": "mcq",
    "prompt": "Abbinate: 'Dove abitate?'",
    "options": [
-    "Io mi chiamo Paolo.",
     "Fuori città.",
     "Sì.",
-    "Sono di Bari."
+    "Sono di Bari.",
+    "Io mi chiamo Paolo."
    ],
    "answer": "Fuori città.",
    "generated": true,
@@ -1922,9 +1922,9 @@
    "format": "mcq",
    "prompt": "Abbinate: 'Da quanto tempo siete qui?'",
    "options": [
+    "Siamo qui da due mesi.",
     "Sì.",
     "È architetto.",
-    "Siamo qui da due mesi.",
     "Fuori città."
    ],
    "answer": "Siamo qui da due mesi.",
@@ -1938,9 +1938,9 @@
    "format": "mcq",
    "prompt": "Abbinate: 'E tu, come ti chiami?'",
    "options": [
-    "Fuori città.",
-    "Sono di Bari.",
     "Io mi chiamo Paolo.",
+    "Sono di Bari.",
+    "Fuori città.",
     "Sì."
    ],
    "answer": "Io mi chiamo Paolo.",
@@ -1954,10 +1954,10 @@
    "format": "mcq",
    "prompt": "Abbinate: 'Tu sei Chiara, vero?'",
    "options": [
-    "Fuori città.",
-    "Sono di Bari.",
     "Sì.",
-    "È architetto."
+    "Sono di Bari.",
+    "È architetto.",
+    "Fuori città."
    ],
    "answer": "Sì.",
    "generated": true,
@@ -1991,9 +1991,9 @@
    "prompt": "Quali verbi si coniugano come 'preferire'?",
    "options": [
     "finire, capire, spedire, pulire",
-    "prendere, leggere, scrivere",
     "aprire, offrire, partire, sentire",
-    "parlare, lavorare, studiare"
+    "parlare, lavorare, studiare",
+    "prendere, leggere, scrivere"
    ],
    "answer": "finire, capire, spedire, pulire",
    "generated": true,
@@ -2006,10 +2006,10 @@
    "format": "mcq",
    "prompt": "Quali verbi si coniugano come 'dormire'?",
    "options": [
-    "finire, capire, spedire, pulire",
     "aprire, offrire, partire, sentire",
-    "essere, avere, stare",
-    "andare, venire, fare"
+    "finire, capire, spedire, pulire",
+    "andare, venire, fare",
+    "essere, avere, stare"
    ],
    "answer": "aprire, offrire, partire, sentire",
    "generated": true,
@@ -2022,10 +2022,10 @@
    "format": "mcq",
    "prompt": "Chiara è di:",
    "options": [
-    "Fiesole",
-    "Perugia",
     "Bari",
-    "Firenze"
+    "Firenze",
+    "Fiesole",
+    "Perugia"
    ],
    "answer": "Bari",
    "generated": true,
@@ -2038,10 +2038,10 @@
    "format": "mcq",
    "prompt": "Il padre di Chiara fa:",
    "options": [
-    "l'insegnante di matematica",
     "l'architetto",
     "il professore",
-    "il medico"
+    "il medico",
+    "l'insegnante di matematica"
    ],
    "answer": "l'architetto",
    "generated": true,
@@ -2054,9 +2054,9 @@
    "format": "mcq",
    "prompt": "Chiara e la sua famiglia abitano:",
    "options": [
-    "a Bari",
     "fuori città, a Fiesole",
     "in centro a Firenze",
+    "a Bari",
     "a Perugia"
    ],
    "answer": "fuori città, a Fiesole",
@@ -2080,10 +2080,10 @@
    "format": "mcq",
    "prompt": "La forma di cortesia (dare del Lei) usa il verbo:",
    "options": [
-    "alla terza persona plurale",
     "alla terza persona singolare",
     "alla seconda persona singolare",
-    "alla prima persona plurale"
+    "alla prima persona plurale",
+    "alla terza persona plurale"
    ],
    "answer": "alla terza persona singolare",
    "generated": true,
@@ -2096,9 +2096,9 @@
    "format": "mcq",
    "prompt": "Nel dialogo, chi usa la forma di cortesia?",
    "options": [
+    "Chiara",
     "il professor Rossi",
     "tutti e due in modo informale",
-    "Chiara",
     "nessuno dei due"
    ],
    "answer": "Chiara",
@@ -2154,9 +2154,9 @@
    "format": "mcq",
    "prompt": "Il professor Rossi insegna:",
    "options": [
+    "matematica",
     "storia",
     "italiano",
-    "matematica",
     "inglese"
    ],
    "answer": "matematica",
@@ -2210,10 +2210,10 @@
    "format": "mcq",
    "prompt": "Com'è Gloria?",
    "options": [
-    "bassa e abbastanza magra",
     "bionda, con i capelli molto lunghi e gli occhi azzurri",
-    "vecchia e antipatica",
-    "bruna, con i capelli corti e gli occhi neri"
+    "bruna, con i capelli corti e gli occhi neri",
+    "bassa e abbastanza magra",
+    "vecchia e antipatica"
    ],
    "answer": "bionda, con i capelli molto lunghi e gli occhi azzurri",
    "generated": true,
@@ -2247,9 +2247,9 @@
    "prompt": "Il contrario di 'allegro' è:",
    "options": [
     "triste",
-    "vecchio",
+    "simpatico",
     "gentile",
-    "simpatico"
+    "vecchio"
    ],
    "answer": "triste",
    "generated": true,
@@ -2262,9 +2262,9 @@
    "format": "mcq",
    "prompt": "Il contrario di 'gentile' è:",
    "options": [
-    "allegro",
-    "simpatico",
     "scortese",
+    "simpatico",
+    "allegro",
     "brutto"
    ],
    "answer": "scortese",
@@ -2278,10 +2278,10 @@
    "format": "mcq",
    "prompt": "Il contrario di 'antipatico' è:",
    "options": [
-    "bello",
-    "gentile",
     "simpatico",
-    "triste"
+    "triste",
+    "gentile",
+    "bello"
    ],
    "answer": "simpatico",
    "generated": true,
@@ -2295,9 +2295,9 @@
    "prompt": "Gli aggettivi in -e (interessante) al plurale fanno:",
    "options": [
     "-i",
-    "-o",
+    "-e",
     "-a",
-    "-e"
+    "-o"
    ],
    "answer": "-i",
    "generated": true,
@@ -2330,10 +2330,10 @@
    "format": "mcq",
    "prompt": "Quale espressione è corretta?",
    "options": [
+    "i capelli castani",
     "i capelli castane",
     "le capelli castani",
-    "il capelli castani",
-    "i capelli castani"
+    "il capelli castani"
    ],
    "answer": "i capelli castani",
    "generated": true,
@@ -2366,10 +2366,10 @@
    "format": "mcq",
    "prompt": "Quale parte del corpo è femminile?",
    "options": [
-    "il naso",
     "la mano",
+    "il braccio",
     "il piede",
-    "il braccio"
+    "il naso"
    ],
    "answer": "la mano",
    "generated": true,
@@ -2418,10 +2418,10 @@
    "format": "mcq",
    "prompt": "Molte scuole italiane hanno il nome di:",
    "options": [
-    "una città",
-    "un animale",
     "un personaggio famoso",
-    "un numero"
+    "una città",
+    "un numero",
+    "un animale"
    ],
    "answer": "un personaggio famoso",
    "generated": true,
@@ -2435,9 +2435,9 @@
    "prompt": "Quale di questi personaggi dà il nome a scuole italiane?",
    "options": [
     "Cristoforo Colombo",
-    "Dante Alighieri",
+    "Napoleone Bonaparte",
     "Giulio Cesare",
-    "Napoleone Bonaparte"
+    "Dante Alighieri"
    ],
    "answer": "Cristoforo Colombo",
    "generated": true,
@@ -2491,9 +2491,9 @@
    "prompt": "La ricerca sulle materie preferite riguarda gli alunni:",
    "options": [
     "tra gli 11 e i 16 anni",
+    "tra i 6 e i 10 anni",
     "solo delle scuole superiori",
-    "universitari",
-    "tra i 6 e i 10 anni"
+    "universitari"
    ],
    "answer": "tra gli 11 e i 16 anni",
    "generated": true,
@@ -2506,10 +2506,10 @@
    "format": "mcq",
    "prompt": "La fonte della ricerca sulle materie preferite è:",
    "options": [
-    "Edilingua",
+    "la Repubblica",
     "il Corriere della Sera",
-    "la Rai",
-    "la Repubblica"
+    "Edilingua",
+    "la Rai"
    ],
    "answer": "la Repubblica",
    "generated": true,
@@ -2522,10 +2522,10 @@
    "format": "mcq",
    "prompt": "Nella classifica delle materie preferite, dopo Matematica ed Educazione fisica viene:",
    "options": [
-    "Francese (5%)",
-    "Scienze (4%)",
+    "Inglese (15%)",
     "Italiano (8%)",
-    "Inglese (15%)"
+    "Francese (5%)",
+    "Scienze (4%)"
    ],
    "answer": "Inglese (15%)",
    "generated": true,
@@ -2704,10 +2704,10 @@
    "format": "mcq",
    "prompt": "Quale di queste è un passatempo?",
    "options": [
-    "studiare matematica",
-    "andare a scuola",
     "giocare con i videogiochi",
-    "fare i compiti"
+    "fare i compiti",
+    "andare a scuola",
+    "studiare matematica"
    ],
    "answer": "giocare con i videogiochi",
    "generated": true,
@@ -2730,10 +2730,10 @@
    "format": "mcq",
    "prompt": "I giorni della settimana: dopo mercoledì viene:",
    "options": [
-    "martedì",
-    "domenica",
     "giovedì",
-    "venerdì"
+    "martedì",
+    "venerdì",
+    "domenica"
    ],
    "answer": "giovedì",
    "generated": true,
@@ -2746,9 +2746,9 @@
    "format": "mcq",
    "prompt": "Per invitare qualcuno si dice:",
    "options": [
+    "Vieni con noi?",
     "Mi dispiace, ma non posso.",
     "Purtroppo non posso.",
-    "Vieni con noi?",
     "No, grazie, devo..."
    ],
    "answer": "Vieni con noi?",
@@ -2762,9 +2762,9 @@
    "format": "mcq",
    "prompt": "Per accettare un invito si dice:",
    "options": [
-    "Purtroppo non posso.",
     "Volentieri!",
     "Mi dispiace, ma non posso.",
+    "Purtroppo non posso.",
     "No, grazie."
    ],
    "answer": "Volentieri!",
@@ -2779,9 +2779,9 @@
    "prompt": "Per rifiutare un invito si dice:",
    "options": [
     "Mi dispiace, ma non posso.",
+    "Certo!",
     "Volentieri!",
-    "D'accordo!",
-    "Certo!"
+    "D'accordo!"
    ],
    "answer": "Mi dispiace, ma non posso.",
    "generated": true,
@@ -2794,9 +2794,9 @@
    "format": "mcq",
    "prompt": "Quale espressione NON serve per invitare?",
    "options": [
-    "Perché non...?",
     "Mi dispiace, ma non posso.",
     "Che ne dici di...?",
+    "Perché non...?",
     "Vuoi venire...?"
    ],
    "answer": "Mi dispiace, ma non posso.",
@@ -2860,10 +2860,10 @@
    "format": "mcq",
    "prompt": "Quanti sono i giorni della settimana?",
    "options": [
-    "dieci",
     "sette",
+    "cinque",
     "sei",
-    "cinque"
+    "dieci"
    ],
    "answer": "sette",
    "generated": true,
@@ -2903,9 +2903,9 @@
    "prompt": "I verbi modali sono:",
    "options": [
     "potere, dovere, volere",
-    "fare, dire, dare",
+    "essere, avere, stare",
     "andare, venire, uscire",
-    "essere, avere, stare"
+    "fare, dire, dare"
    ],
    "answer": "potere, dovere, volere",
    "generated": true,
@@ -3008,9 +3008,9 @@
    "format": "mcq",
    "prompt": "Il numero ordinale 1° è:",
    "options": [
+    "primo",
     "uno",
     "unesimo",
-    "primo",
     "un primo"
    ],
    "answer": "primo",
@@ -3025,9 +3025,9 @@
    "prompt": "Il numero ordinale 5° è:",
    "options": [
     "quinto",
-    "quintino",
+    "cinque",
     "cinquesimo",
-    "cinque"
+    "quintino"
    ],
    "answer": "quinto",
    "generated": true,
@@ -3040,10 +3040,10 @@
    "format": "mcq",
    "prompt": "Dall'11 in poi i numeri ordinali finiscono in:",
    "options": [
+    "-esimo",
     "-o",
-    "-ento",
     "-imo",
-    "-esimo"
+    "-ento"
    ],
    "answer": "-esimo",
    "generated": true,
@@ -3116,10 +3116,10 @@
    "format": "mcq",
    "prompt": "L'articolo determinativo di 'cucina' è:",
    "options": [
-    "lo",
+    "la",
     "il",
-    "l'",
-    "la"
+    "lo",
+    "l'"
    ],
    "answer": "la",
    "generated": true,
@@ -3132,10 +3132,10 @@
    "format": "mcq",
    "prompt": "L'articolo determinativo di 'studio' è:",
    "options": [
+    "lo",
     "il",
     "la",
-    "l'",
-    "lo"
+    "l'"
    ],
    "answer": "lo",
    "generated": true,
@@ -3148,10 +3148,10 @@
    "format": "mcq",
    "prompt": "L'articolo determinativo di 'bagno' è:",
    "options": [
-    "l'",
-    "la",
     "il",
-    "lo"
+    "lo",
+    "la",
+    "l'"
    ],
    "answer": "il",
    "generated": true,
@@ -3174,10 +3174,10 @@
    "format": "mcq",
    "prompt": "Completate: 'vado ______ Italia'",
    "options": [
-    "per",
-    "da",
     "in",
-    "a"
+    "a",
+    "da",
+    "per"
    ],
    "answer": "in",
    "generated": true,
@@ -3190,10 +3190,10 @@
    "format": "mcq",
    "prompt": "Completate: 'vado ______ Roma'",
    "options": [
+    "a",
     "in",
     "da",
-    "di",
-    "a"
+    "di"
    ],
    "answer": "a",
    "generated": true,
@@ -3206,10 +3206,10 @@
    "format": "mcq",
    "prompt": "Completate: 'vado ______ cinema'",
    "options": [
-    "da",
-    "in",
     "al",
-    "a"
+    "in",
+    "a",
+    "da"
    ],
    "answer": "al",
    "generated": true,
@@ -3222,10 +3222,10 @@
    "format": "mcq",
    "prompt": "Completate: 'vengo ______ un amico'",
    "options": [
-    "in",
     "da",
-    "per",
-    "a"
+    "a",
+    "in",
+    "per"
    ],
    "answer": "da",
    "generated": true,
@@ -3239,9 +3239,9 @@
    "prompt": "Completate: 'parto ______ l'Italia'",
    "options": [
     "per",
+    "a",
     "in",
-    "da",
-    "a"
+    "da"
    ],
    "answer": "per",
    "generated": true,
@@ -3254,10 +3254,10 @@
    "format": "mcq",
    "prompt": "'A me piace la musica': al plurale si dice:",
    "options": [
+    "Mi piacciono le canzoni",
     "Mi piace le canzoni",
-    "Io piaccio le canzoni",
     "Mi piacciono la canzone",
-    "Mi piacciono le canzoni"
+    "Io piaccio le canzoni"
    ],
    "answer": "Mi piacciono le canzoni",
    "generated": true,
@@ -3290,10 +3290,10 @@
    "format": "mcq",
    "prompt": "Completate: 'vado ______ autobus'",
    "options": [
-    "da",
     "in",
     "a",
-    "con"
+    "con",
+    "da"
    ],
    "answer": "in",
    "generated": true,
@@ -3306,10 +3306,10 @@
    "format": "mcq",
    "prompt": "Completate: 'vado ______ piedi'",
    "options": [
-    "per",
     "a",
+    "in",
     "da",
-    "in"
+    "per"
    ],
    "answer": "a",
    "generated": true,
@@ -3346,10 +3346,10 @@
    "format": "mcq",
    "prompt": "Il numero 70 è:",
    "options": [
-    "settina",
-    "settantina",
     "settanta",
-    "sette"
+    "sette",
+    "settina",
+    "settantina"
    ],
    "answer": "settanta",
    "generated": true,
@@ -3362,8 +3362,8 @@
    "format": "mcq",
    "prompt": "Il numero 80 è:",
    "options": [
-    "otto",
     "ottanta",
+    "otto",
     "ottocento",
     "ottantina"
    ],
@@ -3378,10 +3378,10 @@
    "format": "mcq",
    "prompt": "Le 13:00 si dicono:",
    "options": [
-    "Sono l'una",
-    "È le una",
+    "È l'una",
     "Sono le una",
-    "È l'una"
+    "È le una",
+    "Sono l'una"
    ],
    "answer": "È l'una",
    "generated": true,
@@ -3395,8 +3395,8 @@
    "prompt": "Le 12:00 si dicono:",
    "options": [
     "È mezzogiorno",
-    "Sono le dodici e mezza",
     "È mezzanotte",
+    "Sono le dodici e mezza",
     "Sono le dodici meno"
    ],
    "answer": "È mezzogiorno",
@@ -3411,8 +3411,8 @@
    "prompt": "Le 24:00 si dicono:",
    "options": [
     "È mezzanotte",
-    "Sono le ventiquattro",
     "È mezzogiorno",
+    "Sono le ventiquattro",
     "È l'una"
    ],
    "answer": "È mezzanotte",
@@ -3506,10 +3506,10 @@
    "format": "mcq",
    "prompt": "Secondo la tabella dei passatempi, la musica piace al ... delle ragazze:",
    "options": [
-    "70%",
     "97%",
+    "95%",
     "79%",
-    "95%"
+    "70%"
    ],
    "answer": "97%",
    "generated": true,
@@ -3522,9 +3522,9 @@
    "format": "mcq",
    "prompt": "Secondo la tabella dei passatempi, lo sport piace al ... dei ragazzi:",
    "options": [
+    "79%",
     "70%",
     "71%",
-    "79%",
     "95%"
    ],
    "answer": "79%",
@@ -3538,9 +3538,9 @@
    "format": "mcq",
    "prompt": "Secondo la tabella dei passatempi, internet piace al ... dei ragazzi:",
    "options": [
-    "57%",
-    "79%",
     "71%",
+    "79%",
+    "57%",
     "95%"
    ],
    "answer": "71%",
@@ -3584,10 +3584,10 @@
    "format": "mcq",
    "prompt": "Quale mezzo è a due ruote con il motore?",
    "options": [
+    "il motorino",
     "la bicicletta",
     "il tram",
-    "l'autobus",
-    "il motorino"
+    "l'autobus"
    ],
    "answer": "il motorino",
    "generated": true,
@@ -3600,10 +3600,10 @@
    "format": "mcq",
    "prompt": "Secondo il testo, il passatempo preferito dai ragazzi italiani è:",
    "options": [
-    "lo sport (79%)",
-    "i libri e le riviste (68%)",
     "la musica (95%)",
-    "internet (71%)"
+    "lo sport (79%)",
+    "internet (71%)",
+    "i libri e le riviste (68%)"
    ],
    "answer": "la musica (95%)",
    "generated": true,
@@ -3616,10 +3616,10 @@
    "format": "mcq",
    "prompt": "Quale passatempo è descritto come 'parallelo', perché si può fare in ogni momento?",
    "options": [
-    "stare con gli amici",
-    "giocare con i videogiochi",
     "ascoltare musica",
-    "leggere"
+    "leggere",
+    "giocare con i videogiochi",
+    "stare con gli amici"
    ],
    "answer": "ascoltare musica",
    "generated": true,
@@ -3642,10 +3642,10 @@
    "format": "mcq",
    "prompt": "Il calcio, la pallacanestro, la pallavolo, la ginnastica e la danza sono:",
    "options": [
+    "sport",
     "mezzi di trasporto",
     "materie scolastiche",
-    "passatempi tecnologici",
-    "sport"
+    "passatempi tecnologici"
    ],
    "answer": "sport",
    "generated": true,
@@ -3660,8 +3660,8 @@
    "options": [
     "68%",
     "71%",
-    "95%",
-    "57%"
+    "57%",
+    "95%"
    ],
    "answer": "68%",
    "generated": true,
@@ -3674,10 +3674,10 @@
    "format": "mcq",
    "prompt": "Tra i mezzi elencati nel testo ci sono:",
    "options": [
-    "autobus, treno, aereo, nave",
-    "metrò, treno, bicicletta, aereo",
     "autobus, tram, metrò, motorino, bicicletta",
-    "tram, taxi, nave, aereo"
+    "autobus, treno, aereo, nave",
+    "tram, taxi, nave, aereo",
+    "metrò, treno, bicicletta, aereo"
    ],
    "answer": "autobus, tram, metrò, motorino, bicicletta",
    "generated": true,
@@ -3900,9 +3900,9 @@
    "format": "mcq",
    "prompt": "Per dare del Lei a una persona si dice:",
    "options": [
-    "Di dove sei?",
     "Lei di dov'è?",
     "Tu di dove sei?",
+    "Di dove sei?",
     "Come stai?"
    ],
    "answer": "Lei di dov'è?",
@@ -3918,8 +3918,8 @@
    "options": [
     "domenica",
     "sabato",
-    "venerdì",
-    "lunedì"
+    "lunedì",
+    "venerdì"
    ],
    "answer": "domenica",
    "generated": true,
@@ -3934,8 +3934,8 @@
    "options": [
     "-i",
     "-e",
-    "-o",
-    "-a"
+    "-a",
+    "-o"
    ],
    "answer": "-i",
    "generated": true,
@@ -3948,10 +3948,10 @@
    "format": "mcq",
    "prompt": "I sostantivi in -ione, -ice e -udine sono:",
    "options": [
-    "invariabili",
-    "sempre plurali",
+    "femminili",
     "maschili",
-    "femminili"
+    "invariabili",
+    "sempre plurali"
    ],
    "answer": "femminili",
    "generated": true,
@@ -3964,10 +3964,10 @@
    "format": "mcq",
    "prompt": "I sostantivi maschili di origine greca in -a (problema, programma, tema) al plurale fanno:",
    "options": [
-    "-o",
     "-i",
     "-e",
-    "-a"
+    "-a",
+    "-o"
    ],
    "answer": "-i",
    "generated": true,
@@ -4000,8 +4000,8 @@
    "format": "mcq",
    "prompt": "I sostantivi femminili in -i (la crisi, la tesi) al plurale:",
    "options": [
-    "fanno -e",
     "restano uguali",
+    "fanno -e",
     "fanno -i con raddoppio",
     "fanno -a"
    ],
@@ -4016,10 +4016,10 @@
    "format": "mcq",
    "prompt": "Il plurale di 'la pancia' è:",
    "options": [
+    "le pance",
     "le panci",
     "le pancee",
-    "le panche",
-    "le pance"
+    "le panche"
    ],
    "answer": "le pance",
    "generated": true,
@@ -4032,9 +4032,9 @@
    "format": "mcq",
    "prompt": "Il plurale di 'la farmacia' è:",
    "options": [
+    "le farmacie",
     "le farmace",
     "le farmaci",
-    "le farmacie",
     "le farmacia"
    ],
    "answer": "le farmacie",
@@ -4049,9 +4049,9 @@
    "prompt": "Il plurale di 'il caffè' è:",
    "options": [
     "i caffè",
-    "i caffèi",
     "i caffei",
-    "le caffè"
+    "le caffè",
+    "i caffèi"
    ],
    "answer": "i caffè",
    "generated": true,
@@ -4064,10 +4064,10 @@
    "format": "mcq",
    "prompt": "Il plurale di 'lo sport' è:",
    "options": [
-    "i sport",
-    "le sport",
     "gli sport",
-    "gli sports"
+    "gli sports",
+    "i sport",
+    "le sport"
    ],
    "answer": "gli sport",
    "generated": true,
@@ -4100,10 +4100,10 @@
    "format": "mcq",
    "prompt": "I verbi in -care e -gare prendono una -h:",
    "options": [
-    "solo alla terza persona plurale",
     "alle persone tu e noi",
+    "a tutte le persone",
     "solo alla prima persona",
-    "a tutte le persone"
+    "solo alla terza persona plurale"
    ],
    "answer": "alle persone tu e noi",
    "generated": true,
@@ -4116,10 +4116,10 @@
    "format": "mcq",
    "prompt": "Il verbo 'cominciare' alla 2a persona singolare è:",
    "options": [
-    "comincio",
+    "cominci",
     "comincii",
-    "cominciate",
-    "cominci"
+    "comincio",
+    "cominciate"
    ],
    "answer": "cominci",
    "generated": true,
@@ -4132,9 +4132,9 @@
    "format": "mcq",
    "prompt": "Il verbo 'mangiare' alla 1a persona plurale è:",
    "options": [
-    "mangi amo",
+    "mangiamo (بدون مسافة)",
     "mang iamo (بمسافة)",
-    "mangiamo (بدون مسافة)"
+    "mangi amo"
    ],
    "answer": "mangiamo (بدون مسافة)",
    "generated": true,
@@ -4147,10 +4147,10 @@
    "format": "mcq",
    "prompt": "La maggior parte dei verbi in -ire aggiunge -isc tra la radice e le desinenze di:",
    "options": [
-    "solo la terza persona plurale",
-    "solo noi e voi",
     "io, tu, lui/lei e loro",
-    "tutte le persone"
+    "tutte le persone",
+    "solo noi e voi",
+    "solo la terza persona plurale"
    ],
    "answer": "io, tu, lui/lei e loro",
    "generated": true,
@@ -4239,10 +4239,10 @@
    "sourcePage": 50,
    "source": "authored",
    "options": [
-    "trenta",
+    "ventisette",
     "venti",
     "venticinque",
-    "ventisette"
+    "trenta"
    ]
   },
   {
@@ -4255,9 +4255,9 @@
    "sourcePage": 50,
    "source": "authored",
    "options": [
-    "Luxor",
     "Il Cairo",
     "Alessandria",
+    "Luxor",
     "Aswan"
    ]
   },
@@ -4271,10 +4271,10 @@
    "sourcePage": 50,
    "source": "authored",
    "options": [
-    "Casablanca",
     "Sinai del Nord",
     "Tunisi",
-    "Beirut"
+    "Beirut",
+    "Casablanca"
    ]
   },
   {
@@ -4287,10 +4287,10 @@
    "sourcePage": 109,
    "source": "authored",
    "options": [
+    "Chiara",
     "Giulia",
-    "Victor",
     "Félicie",
-    "Chiara"
+    "Victor"
    ]
   },
   {
@@ -4304,9 +4304,9 @@
    "source": "authored",
    "options": [
     "Ballerina",
-    "L'orfanotrofio",
     "Il musical",
-    "La danza"
+    "La danza",
+    "L'orfanotrofio"
    ]
   },
   {
@@ -4319,10 +4319,10 @@
    "sourcePage": 109,
    "source": "authored",
    "options": [
-    "giallo",
+    "musicale",
     "comico",
-    "d'azione",
-    "musicale"
+    "giallo",
+    "d'azione"
    ]
   },
   {
@@ -4335,10 +4335,10 @@
    "sourcePage": 109,
    "source": "authored",
    "options": [
+    "la danza",
     "il cinema",
     "la musica",
-    "la pittura",
-    "la danza"
+    "la pittura"
    ]
   },
   {
@@ -4351,8 +4351,8 @@
    "sourcePage": 109,
    "source": "authored",
    "options": [
-    "Francia",
     "Gran Bretagna",
+    "Francia",
     "Stati Uniti",
     "Egitto"
    ]
@@ -4367,8 +4367,8 @@
    "sourcePage": 109,
    "source": "authored",
    "options": [
-    "Con sua sorella",
     "Con il suo amico Victor",
+    "Con sua sorella",
     "Con un suo parente",
     "Da sola"
    ]
@@ -4383,10 +4383,10 @@
    "sourcePage": 109,
    "source": "authored",
    "options": [
-    "A Roma",
     "A Parigi",
-    "Al Cairo",
-    "A Londra"
+    "A Londra",
+    "A Roma",
+    "Al Cairo"
    ]
   },
   {
@@ -4399,10 +4399,10 @@
    "sourcePage": 109,
    "source": "authored",
    "options": [
-    "dieci",
     "undici",
-    "tredici",
-    "dodici"
+    "dodici",
+    "dieci",
+    "tredici"
    ]
   },
   {
@@ -4543,9 +4543,9 @@
    "format": "mcq",
    "prompt": "Completate: «Ciao, mi chiamo Paolo e ______ 15 anni e tu, come ti chiami?»",
    "options": [
-    "hai",
     "ho",
-    "ha"
+    "ha",
+    "hai"
    ],
    "answer": "ho",
    "generated": true,
@@ -4559,9 +4559,9 @@
    "format": "mcq",
    "prompt": "Completate: «______ amici di Sandra sono americani.»",
    "options": [
+    "Gli",
     "Le",
-    "L'",
-    "Gli"
+    "L'"
    ],
    "answer": "Gli",
    "generated": true,
@@ -4591,9 +4591,9 @@
    "format": "mcq",
    "prompt": "Completate: «Alessia è un'amica di Paolo ed è molto simpatica anche se non ______ molto.»",
    "options": [
-    "parlo",
+    "parla",
     "parli",
-    "parla"
+    "parlo"
    ],
    "answer": "parla",
    "generated": true,
@@ -4639,9 +4639,9 @@
    "format": "mcq",
    "prompt": "Completate: «Ha i capelli corti ______ ed è giovane.»",
    "options": [
-    "nere",
+    "neri",
     "nerie",
-    "neri"
+    "nere"
    ],
    "answer": "neri",
    "generated": true,
@@ -4655,10 +4655,10 @@
    "format": "mcq",
    "prompt": "Qual è la parola intrusa: viso, orecchio, naso, occhio, gamba?",
    "options": [
-    "occhio",
     "gamba",
     "viso",
-    "orecchio"
+    "orecchio",
+    "occhio"
    ],
    "answer": "gamba",
    "generated": true,
@@ -4672,9 +4672,9 @@
    "format": "mcq",
    "prompt": "Completate: «Piacere, io sono Marco, ______!» (a una ragazza)",
    "options": [
-    "benvenuti",
+    "benvenuta",
     "benvenuto",
-    "benvenuta"
+    "benvenuti"
    ],
    "answer": "benvenuta",
    "generated": true,
@@ -4704,9 +4704,9 @@
    "format": "mcq",
    "prompt": "Completate: «Di niente, Laura, ci vediamo domani in classe, ______.»",
    "options": [
-    "buongiorno",
+    "a dopo",
     "piacere",
-    "a dopo"
+    "buongiorno"
    ],
    "answer": "a dopo",
    "generated": true,
@@ -4721,8 +4721,8 @@
    "prompt": "Completate: «Abito fuori città, a Fiesole, sono qui ______ tre settimane.»",
    "options": [
     "da",
-    "a",
-    "di"
+    "di",
+    "a"
    ],
    "answer": "da",
    "generated": true,
@@ -4737,8 +4737,8 @@
    "prompt": "Completate: «______ dove sei?»",
    "options": [
     "Di",
-    "Per",
-    "Da"
+    "Da",
+    "Per"
    ],
    "answer": "Di",
    "generated": true,
@@ -4752,8 +4752,8 @@
    "format": "mcq",
    "prompt": "Completate: «Mio padre ______ molto lontano e ______ la macchina tutti i giorni.»",
    "options": [
-    "lavoro / prendo",
     "lavora / prende",
+    "lavoro / prendo",
     "lavora / prendo"
    ],
    "answer": "lavora / prende",
@@ -4768,9 +4768,9 @@
    "format": "mcq",
    "prompt": "Completate: «Laura, ______ gli occhi azzurri o castani?»",
    "options": [
-    "preferisco",
+    "preferisci",
     "preferisce",
-    "preferisci"
+    "preferisco"
    ],
    "answer": "preferisci",
    "generated": true,
@@ -4784,9 +4784,9 @@
    "format": "mcq",
    "prompt": "Completate: «Buongiorno, ______ è il professore di storia?»",
    "options": [
+    "Lei",
     "tu",
-    "voi",
-    "Lei"
+    "voi"
    ],
    "answer": "Lei",
    "generated": true,
@@ -4817,8 +4817,8 @@
    "prompt": "Completate: «Il giorno della settimana che preferisco è la domenica perché ______ dormire fino a tardi.»",
    "options": [
     "posso",
-    "potete",
-    "può"
+    "può",
+    "potete"
    ],
    "answer": "posso",
    "generated": true,
@@ -4832,9 +4832,9 @@
    "format": "mcq",
    "prompt": "Completate: «Poi ______ un po' con gli amici fino all'ora di pranzo.»",
    "options": [
-    "esce",
     "esco",
-    "esci"
+    "esci",
+    "esce"
    ],
    "answer": "esco",
    "generated": true,
@@ -4848,8 +4848,8 @@
    "format": "mcq",
    "prompt": "Completate: «Parto ______ Roma alle 9 e cambio treno ______ Firenze.»",
    "options": [
-    "a / da",
     "da / a",
+    "a / da",
     "di / in"
    ],
    "answer": "da / a",
@@ -4864,8 +4864,8 @@
    "format": "mcq",
    "prompt": "Completate: «La sua squadra è all'______ posto.»",
    "options": [
-    "undicesima",
     "undicesimo",
+    "undicesima",
     "undicesimi"
    ],
    "answer": "undicesimo",
@@ -4880,9 +4880,9 @@
    "format": "mcq",
    "prompt": "Completate: «______ molto la camera da letto di Alessia.»",
    "options": [
-    "Mi piaci",
+    "Mi piace",
     "A me piaci",
-    "Mi piace"
+    "Mi piaci"
    ],
    "answer": "Mi piace",
    "generated": true,
@@ -4896,9 +4896,9 @@
    "format": "mcq",
    "prompt": "Completate: «Sono stanca, studiamo da tre ore, perché non ______ a prendere un gelato qui vicino?»",
    "options": [
-    "vanno",
+    "andiamo",
     "veniamo",
-    "andiamo"
+    "vanno"
    ],
    "answer": "andiamo",
    "generated": true,
@@ -4912,9 +4912,9 @@
    "format": "mcq",
    "prompt": "Completate: «Vuole venire con me a mangiare una pizza giovedì?» — «Sì, ______!»",
    "options": [
-    "dispiace",
     "volentieri",
-    "purtroppo"
+    "purtroppo",
+    "dispiace"
    ],
    "answer": "volentieri",
    "generated": true,
@@ -4928,9 +4928,9 @@
    "format": "mcq",
    "prompt": "Completate: «Il giorno dopo, ______, mi devo alzare molto presto.»",
    "options": [
-    "venerdì",
     "mercoledì",
-    "martedì"
+    "martedì",
+    "venerdì"
    ],
    "answer": "mercoledì",
    "generated": true,
@@ -4944,9 +4944,9 @@
    "format": "mcq",
    "prompt": "Completate: «Francesco, ______ venire a casa mia sabato?»",
    "options": [
-    "che ne dici",
     "che ne dici di",
-    "che dici"
+    "che dici",
+    "che ne dici"
    ],
    "answer": "che ne dici di",
    "generated": true,
@@ -4960,8 +4960,8 @@
    "format": "mcq",
    "prompt": "Completate: «______, questo fine settimana vado con mia madre e mio padre al mare.»",
    "options": [
-    "Mi piace",
     "Mi dispiace",
+    "Mi piace",
     "Purtroppo"
    ],
    "answer": "Mi dispiace",
@@ -4993,8 +4993,8 @@
    "prompt": "Completate: «Alle 8 devo essere ______ centro.»",
    "options": [
     "in",
-    "per",
-    "a"
+    "a",
+    "per"
    ],
    "answer": "in",
    "generated": true,
@@ -5008,9 +5008,9 @@
    "format": "mcq",
    "prompt": "Qual è la parola intrusa: di, per, in, lo?",
    "options": [
+    "lo",
     "di",
     "per",
-    "lo",
     "in"
    ],
    "answer": "lo",
@@ -5042,10 +5042,10 @@
    "format": "mcq",
    "prompt": "Qual è la parola intrusa: penna, finestra, porta, ragazza?",
    "options": [
+    "penna",
     "finestra",
-    "ragazza",
     "porta",
-    "penna"
+    "ragazza"
    ],
    "answer": "penna",
    "generated": true,
@@ -5059,10 +5059,10 @@
    "format": "mcq",
    "prompt": "Qual è la parola intrusa: ho, hanno, hai, oh?",
    "options": [
-    "hanno",
+    "oh",
     "ho",
-    "hai",
-    "oh"
+    "hanno",
+    "hai"
    ],
    "answer": "oh",
    "generated": true,
@@ -5076,10 +5076,10 @@
    "format": "mcq",
    "prompt": "Qual è la parola intrusa: studiare, cantare, giocare, mangio?",
    "options": [
+    "mangio",
     "studiare",
-    "giocare",
     "cantare",
-    "mangio"
+    "giocare"
    ],
    "answer": "mangio",
    "generated": true,
@@ -5093,9 +5093,9 @@
    "format": "mcq",
    "prompt": "Qual è la parola intrusa: bello, interessante, nonno, buono?",
    "options": [
-    "interessante",
-    "bello",
     "nonno",
+    "bello",
+    "interessante",
     "buono"
    ],
    "answer": "nonno",
@@ -5110,8 +5110,8 @@
    "format": "mcq",
    "prompt": "Qual è la parola intrusa: quanti, quale, ma, chi?",
    "options": [
-    "quanti",
     "ma",
+    "quanti",
     "quale",
     "chi"
    ],
@@ -5127,9 +5127,9 @@
    "format": "mcq",
    "prompt": "Completate: «In treno ______ molte persone.»",
    "options": [
-    "sono",
+    "ci sono",
     "c'è",
-    "ci sono"
+    "sono"
    ],
    "answer": "ci sono",
    "generated": true,
@@ -5143,9 +5143,9 @@
    "format": "mcq",
    "prompt": "Completate: «Chiara ______ gli occhi verdi.»",
    "options": [
-    "ci sono",
+    "ha",
     "è",
-    "ha"
+    "ci sono"
    ],
    "answer": "ha",
    "generated": true,
@@ -5160,8 +5160,8 @@
    "prompt": "Completate: «Nel mio zaino ______ due libri e un quaderno.»",
    "options": [
     "ci sono",
-    "ha",
-    "c'è"
+    "c'è",
+    "ha"
    ],
    "answer": "ci sono",
    "generated": true,
@@ -5191,9 +5191,9 @@
    "format": "mcq",
    "prompt": "Completate: «Maria ______ fame.»",
    "options": [
-    "c'è",
+    "ha",
     "è",
-    "ha"
+    "c'è"
    ],
    "answer": "ha",
    "generated": true,
@@ -5207,9 +5207,9 @@
    "format": "mcq",
    "prompt": "Completate: «In questa biblioteca ______ molti libri.»",
    "options": [
-    "ha",
+    "ci sono",
     "c'è",
-    "ci sono"
+    "ha"
    ],
    "answer": "ci sono",
    "generated": true,
@@ -5223,9 +5223,9 @@
    "format": "mcq",
    "prompt": "Completate: «Il professor Cartolano ______ un bravo insegnante.»",
    "options": [
+    "è",
     "ha",
-    "ci sono",
-    "è"
+    "ci sono"
    ],
    "answer": "è",
    "generated": true,
@@ -5255,9 +5255,9 @@
    "format": "mcq",
    "prompt": "Completate: «A Roma ______ tanti monumenti antichi.»",
    "options": [
+    "ci sono",
     "c'è",
-    "sono",
-    "ci sono"
+    "sono"
    ],
    "answer": "ci sono",
    "generated": true,
@@ -5271,9 +5271,9 @@
    "format": "mcq",
    "prompt": "Completate: «Loro ______ un appartamento in centro.»",
    "options": [
+    "hanno",
     "sono",
-    "c'è",
-    "hanno"
+    "c'è"
    ],
    "answer": "hanno",
    "generated": true,
@@ -5288,8 +5288,8 @@
    "prompt": "Completate: «Oggi andiamo ______ Francesco.»",
    "options": [
     "da",
-    "per",
-    "a"
+    "a",
+    "per"
    ],
    "answer": "da",
    "generated": true,
@@ -5304,8 +5304,8 @@
    "prompt": "Completate: «Sono nato ad Alessandria: sono ______ Alessandria.»",
    "options": [
     "di",
-    "a",
-    "da"
+    "da",
+    "a"
    ],
    "answer": "di",
    "generated": true,
@@ -5352,8 +5352,8 @@
    "prompt": "Completate: «Il treno parte ______ Roma il pomeriggio.»",
    "options": [
     "per",
-    "in",
-    "a"
+    "a",
+    "in"
    ],
    "answer": "per",
    "generated": true,
@@ -5367,8 +5367,8 @@
    "format": "mcq",
    "prompt": "Completate: «I genitori ______ Martin sono professori.»",
    "options": [
-    "da",
     "di",
+    "da",
     "a"
    ],
    "answer": "di",
@@ -5415,8 +5415,8 @@
    "format": "mcq",
    "prompt": "Completate: «Preferisco andare ______ piedi.»",
    "options": [
-    "in",
     "a",
+    "in",
     "di"
    ],
    "answer": "a",
@@ -5450,8 +5450,8 @@
    "options": [
     "Unità 1 e 2, Unità 3 e 4, Unità 5 e 6",
     "Unità 1 e 3, Unità 2 e 4",
-    "Unità 1, 2, 3",
-    "Unità 4 e 5"
+    "Unità 4 e 5",
+    "Unità 1, 2, 3"
    ],
    "answer": "Unità 1 e 2, Unità 3 e 4, Unità 5 e 6",
    "generated": true,
@@ -5465,10 +5465,10 @@
    "format": "mcq",
    "prompt": "Le schede di autovalutazione si intitolano:",
    "options": [
-    "Test di progresso",
-    "Che cosa hai capito?",
     "Cosa so fare?",
-    "Impariamo insieme"
+    "Test di progresso",
+    "Impariamo insieme",
+    "Che cosa hai capito?"
    ],
    "answer": "Cosa so fare?",
    "generated": true,
@@ -5482,9 +5482,9 @@
    "format": "mcq",
    "prompt": "L'indicatore «Lo so fare bene» vale:",
    "options": [
+    "il 10%",
     "il 5%",
     "lo 0%",
-    "il 10%",
     "il 20%"
    ],
    "answer": "il 10%",
@@ -5499,10 +5499,10 @@
    "format": "mcq",
    "prompt": "L'indicatore «Non lo so fare tanto bene» vale:",
    "options": [
-    "lo 0%",
-    "il 15%",
+    "il 5%",
     "il 10%",
-    "il 5%"
+    "lo 0%",
+    "il 15%"
    ],
    "answer": "il 5%",
    "generated": true,
@@ -5516,10 +5516,10 @@
    "format": "mcq",
    "prompt": "L'indicatore «Non lo so fare» vale:",
    "options": [
-    "il 20%",
+    "lo 0%",
     "il 5%",
     "il 10%",
-    "lo 0%"
+    "il 20%"
    ],
    "answer": "lo 0%",
    "generated": true,
@@ -5566,8 +5566,8 @@
    "format": "mcq",
    "prompt": "Quante voci comprende ciascuna scheda di autovalutazione?",
    "options": [
-    "Cinque voci",
     "Dieci voci",
+    "Cinque voci",
     "Otto voci",
     "Quindici voci"
    ],
@@ -5583,10 +5583,10 @@
    "format": "mcq",
    "prompt": "Le schede di autovalutazione coprono le Unità:",
    "options": [
-    "6 e 7",
     "1 e 2, 3 e 4, 5 e 6",
+    "1, 2, 3",
     "4 e 5",
-    "1, 2, 3"
+    "6 e 7"
    ],
    "answer": "1 e 2, 3 e 4, 5 e 6",
    "generated": true,
@@ -5618,9 +5618,9 @@
    "prompt": "Nella scheda delle Unità 1 e 2 la prima voce è:",
    "options": [
     "fare lo spelling",
-    "descrivere l'abitazione",
     "fare un invito",
-    "chiedere l'ora"
+    "chiedere l'ora",
+    "descrivere l'abitazione"
    ],
    "answer": "fare lo spelling",
    "generated": true,
@@ -5634,10 +5634,10 @@
    "format": "mcq",
    "prompt": "Nella scheda delle Unità 1 e 2 si chiede di saper chiedere e dire:",
    "options": [
-    "l'ora",
-    "il tempo libero",
     "la nazionalità",
-    "l'indirizzo"
+    "l'indirizzo",
+    "l'ora",
+    "il tempo libero"
    ],
    "answer": "la nazionalità",
    "generated": true,
@@ -5651,9 +5651,9 @@
    "format": "mcq",
    "prompt": "Nella scheda delle Unità 1 e 2 si chiede di saper chiedere e dire anche:",
    "options": [
-    "il prezzo",
     "l'età",
     "il lavoro",
+    "il prezzo",
     "la strada"
    ],
    "answer": "l'età",
@@ -5668,10 +5668,10 @@
    "format": "mcq",
    "prompt": "L'ultima voce della scheda delle Unità 1 e 2 riguarda:",
    "options": [
-    "il tempo libero",
+    "le espressioni in classe",
     "i mezzi di trasporto",
     "la scuola italiana",
-    "le espressioni in classe"
+    "il tempo libero"
    ],
    "answer": "le espressioni in classe",
    "generated": true,
@@ -5686,8 +5686,8 @@
    "prompt": "La prima voce della scheda delle Unità 3 e 4 è:",
    "options": [
     "fare conoscenza",
-    "fare un invito",
     "presentarmi",
+    "fare un invito",
     "dire l'ora"
    ],
    "answer": "fare conoscenza",
@@ -5702,10 +5702,10 @@
    "format": "mcq",
    "prompt": "Nella scheda delle Unità 3 e 4 la voce 4 riguarda:",
    "options": [
-    "descrivere l'abitazione",
     "salutare in modo formale e informale",
-    "parlare dei passatempi",
-    "chiedere l'ora"
+    "descrivere l'abitazione",
+    "chiedere l'ora",
+    "parlare dei passatempi"
    ],
    "answer": "salutare in modo formale e informale",
    "generated": true,
@@ -5719,10 +5719,10 @@
    "format": "mcq",
    "prompt": "Nella scheda delle Unità 3 e 4 si chiede di saper usare:",
    "options": [
-    "il passato prossimo",
-    "il futuro",
     "la forma di cortesia",
-    "l'imperativo"
+    "il passato prossimo",
+    "l'imperativo",
+    "il futuro"
    ],
    "answer": "la forma di cortesia",
    "generated": true,
@@ -5736,10 +5736,10 @@
    "format": "mcq",
    "prompt": "Nella scheda delle Unità 3 e 4 si chiede di saper descrivere:",
    "options": [
-    "il tempo libero",
     "l'aspetto fisico e il carattere di una persona",
-    "i mezzi di trasporto",
-    "l'abitazione"
+    "l'abitazione",
+    "il tempo libero",
+    "i mezzi di trasporto"
    ],
    "answer": "l'aspetto fisico e il carattere di una persona",
    "generated": true,
@@ -5753,10 +5753,10 @@
    "format": "mcq",
    "prompt": "Nella scheda delle Unità 3 e 4 si chiede di saper usare il modo:",
    "options": [
-    "il congiuntivo",
-    "l'imperativo",
     "il presente indicativo",
-    "il condizionale"
+    "il congiuntivo",
+    "il condizionale",
+    "l'imperativo"
    ],
    "answer": "il presente indicativo",
    "generated": true,
@@ -5787,9 +5787,9 @@
    "format": "mcq",
    "prompt": "La prima voce della scheda delle Unità 5 e 6 è:",
    "options": [
-    "chiedere l'ora",
     "fare un invito",
     "accettare un invito",
+    "chiedere l'ora",
     "descrivere l'abitazione"
    ],
    "answer": "fare un invito",
@@ -5804,9 +5804,9 @@
    "format": "mcq",
    "prompt": "La seconda voce della scheda delle Unità 5 e 6 è:",
    "options": [
+    "accettare o rifiutare un invito",
     "fare un invito",
     "dare l'indirizzo",
-    "accettare o rifiutare un invito",
     "dire l'ora"
    ],
    "answer": "accettare o rifiutare un invito",
@@ -5821,8 +5821,8 @@
    "format": "mcq",
    "prompt": "Nella scheda delle Unità 5 e 6 si chiede di saper chiedere e dare:",
    "options": [
-    "la nazionalità",
     "l'indirizzo",
+    "la nazionalità",
     "l'età",
     "il nome"
    ],
@@ -5838,10 +5838,10 @@
    "format": "mcq",
    "prompt": "Nella scheda delle Unità 5 e 6 si chiede di saper descrivere:",
    "options": [
-    "il carattere di una persona",
     "l'abitazione",
+    "l'aspetto fisico",
     "la scuola italiana",
-    "l'aspetto fisico"
+    "il carattere di una persona"
    ],
    "answer": "l'abitazione",
    "generated": true,
@@ -5855,10 +5855,10 @@
    "format": "mcq",
    "prompt": "Nella scheda delle Unità 5 e 6 si chiede di saper chiedere e dire:",
    "options": [
-    "l'età",
-    "il nome",
+    "l'ora",
     "la nazionalità",
-    "l'ora"
+    "l'età",
+    "il nome"
    ],
    "answer": "l'ora",
    "generated": true,
@@ -5873,9 +5873,9 @@
    "prompt": "Nella scheda delle Unità 5 e 6 si chiede di saper parlare dei mezzi di:",
    "options": [
     "trasporto",
-    "studio",
+    "comunicazione",
     "lavoro",
-    "comunicazione"
+    "studio"
    ],
    "answer": "trasporto",
    "generated": true,
@@ -5889,9 +5889,9 @@
    "format": "mcq",
    "prompt": "L'ultima voce della scheda delle Unità 5 e 6 riguarda:",
    "options": [
-    "le espressioni in classe",
     "i passatempi più diffusi tra i ragazzi italiani",
     "la scuola italiana",
+    "le espressioni in classe",
     "l'indirizzo"
    ],
    "answer": "i passatempi più diffusi tra i ragazzi italiani",
@@ -5960,7 +5960,7 @@
   {
    "lessonId": "g|sec-1|second-italian|any|0",
    "title": "A Parole e lettere",
-   "count": 11
+   "count": 12
   },
   {
    "lessonId": "g|sec-1|second-italian|any|1",
@@ -5970,7 +5970,7 @@
   {
    "lessonId": "g|sec-1|second-italian|any|2",
    "title": "C Ciao, io sono Gianna...",
-   "count": 13
+   "count": 14
   },
   {
    "lessonId": "g|sec-1|second-italian|any|3",
@@ -5985,12 +5985,12 @@
   {
    "lessonId": "g|sec-1|second-italian|any|5",
    "title": "B Chi è?",
-   "count": 12
+   "count": 13
   },
   {
    "lessonId": "g|sec-1|second-italian|any|6",
    "title": "C In classe",
-   "count": 9
+   "count": 10
   },
   {
    "lessonId": "g|sec-1|second-italian|any|7",
@@ -6000,37 +6000,37 @@
   {
    "lessonId": "g|sec-1|second-italian|any|8",
    "title": "A Sei nuova, no?",
-   "count": 16
+   "count": 17
   },
   {
    "lessonId": "g|sec-1|second-italian|any|9",
    "title": "B Una giornata importante!",
-   "count": 11
+   "count": 12
   },
   {
    "lessonId": "g|sec-1|second-italian|any|10",
    "title": "C Ciao Maria!",
-   "count": 9
+   "count": 10
   },
   {
    "lessonId": "g|sec-1|second-italian|any|11",
    "title": "Conosciamo l'Italia: La scuola in Italia",
-   "count": 11
+   "count": 12
   },
   {
    "lessonId": "g|sec-1|second-italian|any|12",
    "title": "A Di dove sei?",
-   "count": 13
+   "count": 14
   },
   {
    "lessonId": "g|sec-1|second-italian|any|13",
    "title": "B E Lei, come si chiama?",
-   "count": 9
+   "count": 10
   },
   {
    "lessonId": "g|sec-1|second-italian|any|14",
    "title": "C Com'è?",
-   "count": 14
+   "count": 15
   },
   {
    "lessonId": "g|sec-1|second-italian|any|15",
@@ -6040,37 +6040,37 @@
   {
    "lessonId": "g|sec-1|second-italian|any|16",
    "title": "A Dove andate di solito?",
-   "count": 16
+   "count": 17
   },
   {
    "lessonId": "g|sec-1|second-italian|any|17",
    "title": "B Vieni con noi?",
-   "count": 12
+   "count": 13
   },
   {
    "lessonId": "g|sec-1|second-italian|any|18",
    "title": "A Perché non venite a casa mia?",
-   "count": 9
+   "count": 10
   },
   {
    "lessonId": "g|sec-1|second-italian|any|19",
    "title": "B Un appartamento al quarto piano",
-   "count": 12
+   "count": 13
   },
   {
    "lessonId": "g|sec-1|second-italian|any|20",
    "title": "C Che fai nel tempo libero?",
-   "count": 13
+   "count": 14
   },
   {
    "lessonId": "g|sec-1|second-italian|any|21",
    "title": "D Che ora è? / Che ore sono?",
-   "count": 10
+   "count": 11
   },
   {
    "lessonId": "g|sec-1|second-italian|any|22",
    "title": "Conosciamo l'Italia: mezzi di trasporto urbani, tempo libero dei ragazzi italiani",
-   "count": 13
+   "count": 14
   },
   {
    "lessonId": "g|sec-1|second-italian|any|23",
@@ -6287,7 +6287,7 @@
    "lessonId": "g|sec-1|second-italian|any|32",
    "title": "Cosa so fare? Schede di autovalutazione",
    "printedPage": 111,
-   "pageTo": 111
+   "pageTo": 112
   }
  ],
  "sourceNoteAr": "بنك مادة الإيطالي للصف الأول الثانوي، من كتاب Nuovo Progetto italiano Junior 1 (Edilingua) المدرج في المانيفست. النص مقروء من طبقة نص الكتاب نفسه (مش OCR). الأسئلة منقولة من تمارين وقراءات الكتاب المطبوعة، والإجابات متحققة من جداول القواعد والنصوص وصفحة الحلول ص95. كل سؤال عليه printed أو authored، وsourcePage رقم الصفحة اللي فيها نص السؤال أو القاعدة اللي بتثبت الإجابة.",

@@ -123,16 +123,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|0#13",
-   "lessonId": "g|sec-3|math-pure|en|0",
-   "format": "blank",
-   "prompt": "The sum of the coefficients of the expansion of (1 + x)^n equals ______",
-   "answer": "2^n",
-   "generated": true,
-   "sourcePage": 4,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|0#14",
    "lessonId": "g|sec-3|math-pure|en|0",
    "format": "blank",
@@ -193,16 +183,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|0#20",
-   "lessonId": "g|sec-3|math-pure|en|0",
-   "format": "blank",
-   "prompt": "The coefficient of the last term in the expansion of (x + y)^n equals ______",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 4,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|0#21",
    "lessonId": "g|sec-3|math-pure|en|0",
    "format": "blank",
@@ -228,9 +208,9 @@
    "format": "mcq",
    "prompt": "The ranks of the two middle terms in the expansion of (x + y)^9 are:",
    "options": [
-    "5 and 7",
     "4 and 5",
     "5 and 6",
+    "5 and 7",
     "4 and 6"
    ],
    "answer": "5 and 6",
@@ -244,10 +224,10 @@
    "format": "mcq",
    "prompt": "The number of middle terms in the expansion of (x + y)^14 is:",
    "options": [
+    "one",
     "two",
-    "none",
     "three",
-    "one"
+    "none"
    ],
    "answer": "one",
    "generated": true,
@@ -260,10 +240,10 @@
    "format": "mcq",
    "prompt": "In the expansion of (x - y)^7 the terms are:",
    "options": [
-    "positive except the first",
-    "alternating in sign",
+    "all positive",
     "all negative",
-    "all positive"
+    "alternating in sign",
+    "positive except the first"
    ],
    "answer": "alternating in sign",
    "generated": true,
@@ -278,8 +258,8 @@
    "options": [
     "8",
     "28",
-    "1",
-    "56"
+    "56",
+    "1"
    ],
    "answer": "28",
    "generated": true,
@@ -292,8 +272,8 @@
    "format": "mcq",
    "prompt": "The number of terms in the expansion of (1 + x)^9 equals:",
    "options": [
-    "10",
     "9",
+    "10",
     "11",
     "8"
    ],
@@ -308,9 +288,9 @@
    "format": "mcq",
    "prompt": "The general term is used to find:",
    "options": [
-    "the number of terms only",
     "any term given its rank",
     "the sum of terms",
+    "the number of terms only",
     "the last term only"
    ],
    "answer": "any term given its rank",
@@ -729,16 +709,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|0#70",
-   "lessonId": "g|sec-3|math-pure|en|0",
-   "format": "blank",
-   "prompt": "The sum of the coefficients of the expansion of (3x + 2y)^3 equals ______",
-   "answer": "125",
-   "generated": true,
-   "sourcePage": 4,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|0#71",
    "lessonId": "g|sec-3|math-pure|en|0",
    "format": "blank",
@@ -753,36 +723,6 @@
    "lessonId": "g|sec-3|math-pure|en|0",
    "format": "blank",
    "prompt": "In the expansion of (x + y)^6, the power of x in the term of rank 3 equals ______",
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 4,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|0#73",
-   "lessonId": "g|sec-3|math-pure|en|0",
-   "format": "blank",
-   "prompt": "In the expansion of (x + y)^8, the power of x in the term of rank 5 equals ______",
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 4,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|0#74",
-   "lessonId": "g|sec-3|math-pure|en|0",
-   "format": "blank",
-   "prompt": "In the expansion of (x + y)^7, the power of x in the term of rank 4 equals ______",
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 4,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|0#75",
-   "lessonId": "g|sec-3|math-pure|en|0",
-   "format": "blank",
-   "prompt": "In the expansion of (x + y)^10, the power of x in the term of rank 7 equals ______",
    "answer": "4",
    "generated": true,
    "sourcePage": 4,
@@ -959,16 +899,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|1#9",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "In the expansion of (2x + 3/x)^n the power of x in the term of rank r+1 equals ______",
-   "answer": "n - 2r",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|1#10",
    "lessonId": "g|sec-3|math-pure|en|1",
    "format": "blank",
@@ -1064,16 +994,6 @@
    "format": "blank",
    "prompt": "The coefficient of the term containing x^4 in the expansion of (x + 2/x)^8 equals ______",
    "answer": "112",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#20",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The coefficient of the term containing x^2 in the expansion of (2x + 1/x)^8 equals ______",
-   "answer": "1792",
    "generated": true,
    "sourcePage": 12,
    "source": "authored"
@@ -1189,31 +1109,11 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|1#32",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The greatest term in the expansion of (x + 3y)^4 has rank ______",
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|1#33",
    "lessonId": "g|sec-3|math-pure|en|1",
    "format": "blank",
    "prompt": "The coefficient of the greatest term in the expansion of (x + 3y)^4 equals ______",
    "answer": "108",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#34",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The greatest term in the expansion of (2x + 3y)^4 has rank ______",
-   "answer": "4",
    "generated": true,
    "sourcePage": 12,
    "source": "authored"
@@ -1319,36 +1219,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|1#45",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The coefficient of the term containing x^4 in the expansion of (2x^2 + 1/x)^6 equals ______",
-   "answer": "does not exist",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#46",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The coefficient of the term containing x^5 in the expansion of (x^3 + 1/x)^9 equals ______",
-   "answer": "does not exist",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#47",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The term free of x in the expansion of (x + 1/x^2)^6 equals ______",
-   "answer": "15",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|1#48",
    "lessonId": "g|sec-3|math-pure|en|1",
    "format": "blank",
@@ -1424,10 +1294,10 @@
    "format": "mcq",
    "prompt": "The term free of x in the expansion of (x^3 + 1/x)^4:",
    "options": [
-    "exists and its rank is 1",
     "exists and its rank is 2",
+    "exists and its rank is 4",
     "does not exist",
-    "exists and its rank is 4"
+    "exists and its rank is 1"
    ],
    "answer": "does not exist",
    "generated": true,
@@ -1456,8 +1326,8 @@
    "format": "mcq",
    "prompt": "If the power of x in the general term of (x + 1/x)^10 is zero, then r equals:",
    "options": [
-    "4",
     "3",
+    "4",
     "5",
     "6"
    ],
@@ -1504,216 +1374,6 @@
    "answer": "The power of x in the general term is 7 - 2r, which cannot equal zero for any integer r because 7 is odd, so no such term exists.",
    "generated": true,
    "sourcePage": 15,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#62",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The coefficient of the term containing x^2 in the expansion of (1x + 2/x)^6 equals ______",
-   "answer": "60",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#63",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The term free of x in the expansion of (1x + 3/x)^4 equals ______",
-   "answer": "54",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#64",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The coefficient of the term containing x^4 in the expansion of (1x + 2/x)^8 equals ______",
-   "answer": "112",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#65",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The rank of the term free of x in the expansion of (1x + 1/x)^8 equals ______",
-   "answer": "5",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#66",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The rank of the term free of x in the expansion of (1x + 2/x)^4 equals ______",
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#67",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The greatest term in the expansion of (1x + 2y)^6 has rank ______",
-   "answer": "5",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#68",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The coefficient of the greatest term in the expansion of (1x + 2y)^6 equals ______",
-   "answer": "240",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#69",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The greatest term in the expansion of (2x + 1y)^8 has rank ______",
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#70",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The coefficient of the greatest term in the expansion of (2x + 1y)^8 equals ______",
-   "answer": "1792",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#71",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The greatest term in the expansion of (1x + 3y)^4 has rank ______",
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#72",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The coefficient of the greatest term in the expansion of (1x + 3y)^4 equals ______",
-   "answer": "108",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#73",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The coefficient of the term containing x^3 in the expansion of (1x^2 + 1/x)^6 equals ______",
-   "answer": "20",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#74",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The term free of x in the expansion of (1x^2 + 1/x)^6 equals ______",
-   "answer": "15",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#75",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The term free of x in the expansion of (1x^2 + 2/x)^6 equals ______",
-   "answer": "240",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#76",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The coefficient of the term containing x^4 in the expansion of (1x^2 + 1/x)^8 equals ______",
-   "answer": "70",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#77",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The coefficient of the term containing x^5 in the expansion of (1x^2 + 1/x)^7 equals ______",
-   "answer": "35",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#78",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The coefficient of the term containing x^2 in the expansion of (1x^2 + 1/x)^10 equals ______",
-   "answer": "210",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#79",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The coefficient of the term containing x^5 in the expansion of (1x^3 + 1/x)^9 equals ______",
-   "answer": "does not exist",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#80",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The term free of x in the expansion of (1x + 1/x^2)^6 equals ______",
-   "answer": "15",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#81",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The coefficient of the term free of x in the expansion of (1x + 1/x)^6 equals ______",
-   "answer": "20",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|1#82",
-   "lessonId": "g|sec-3|math-pure|en|1",
-   "format": "blank",
-   "prompt": "The coefficient of the term free of x in the expansion of (1x + 2/x)^8 equals ______",
-   "answer": "1120",
-   "generated": true,
-   "sourcePage": 12,
    "source": "authored"
   },
   {
@@ -1838,10 +1498,10 @@
    "format": "mcq",
    "prompt": "If the ratio between a term and the next is greater than one then:",
    "options": [
-    "they are equal",
     "the next term is greater",
-    "nothing",
-    "the first is greater"
+    "the first is greater",
+    "they are equal",
+    "nothing"
    ],
    "answer": "the next term is greater",
    "generated": true,
@@ -1854,10 +1514,10 @@
    "format": "mcq",
    "prompt": "The ratio between the coefficients of the last term and the term before it in (x + y)^n equals:",
    "options": [
-    "1",
-    "n",
     "1/n",
-    "n - 1"
+    "n",
+    "n - 1",
+    "1"
    ],
    "answer": "1/n",
    "generated": true,
@@ -2025,16 +1685,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|2#30",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "The ratio between the term of rank 3 and the term of rank 2 in the expansion of (3x + 2y)^7 equals ______",
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|2#31",
    "lessonId": "g|sec-3|math-pure|en|2",
    "format": "blank",
@@ -2095,70 +1745,10 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|2#37",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "In the expansion of (x + y)^7 the ratio between the second middle term and the first middle term equals ______",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#38",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "In the expansion of (x + y)^9 the ratio between the second middle term and the first middle term equals ______",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#39",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "In the expansion of (x + y)^11 the ratio between the second middle term and the first middle term equals ______",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#40",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "In the expansion of (x + y)^13 the ratio between the second middle term and the first middle term equals ______",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|2#41",
    "lessonId": "g|sec-3|math-pure|en|2",
    "format": "blank",
    "prompt": "In the expansion of (x + y)^6 the ratio between the term after the middle term and the middle term equals ______",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#42",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "In the expansion of (x + y)^8 the ratio between the term after the middle term and the middle term equals ______",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#43",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "In the expansion of (x + y)^10 the ratio between the term after the middle term and the middle term equals ______",
    "answer": "1",
    "generated": true,
    "sourcePage": 17,
@@ -2185,16 +1775,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|2#46",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "The rank of the greatest term in the expansion of (x + y)^10 equals ______",
-   "answer": "6",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|2#47",
    "lessonId": "g|sec-3|math-pure|en|2",
    "format": "blank",
@@ -2210,10 +1790,10 @@
    "format": "mcq",
    "prompt": "The ratio between the coefficients of the fifth and the fourth terms of (x + y)^9 equals:",
    "options": [
-    "4/6",
     "6/4",
     "5/4",
-    "6/5"
+    "6/5",
+    "4/6"
    ],
    "answer": "6/4",
    "generated": true,
@@ -2226,9 +1806,9 @@
    "format": "mcq",
    "prompt": "In the expansion of (x + 2y)^6 the ratio between the second and the first terms equals:",
    "options": [
-    "2y/x",
     "12y/x",
     "6y/x",
+    "2y/x",
     "3y/x"
    ],
    "answer": "12y/x",
@@ -2242,9 +1822,9 @@
    "format": "mcq",
    "prompt": "When the ratio between two consecutive terms equals one, the two terms are:",
    "options": [
-    "the second is greater",
-    "the first is greater",
     "equal",
+    "the first is greater",
+    "the second is greater",
     "one of them is zero"
    ],
    "answer": "equal",
@@ -2258,10 +1838,10 @@
    "format": "mcq",
    "prompt": "The greatest term in the expansion of (1 + x)^8 when x = 1 is:",
    "options": [
-    "the third",
-    "the fifth",
     "the fourth",
-    "the sixth"
+    "the fifth",
+    "the sixth",
+    "the third"
    ],
    "answer": "the fifth",
    "generated": true,
@@ -2306,196 +1886,6 @@
    "answer": "We compare the ratio between each term and the next with one; while it is greater than one the next term is greater, and when it becomes less than one the previous term is the greatest.",
    "generated": true,
    "sourcePage": 18,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#56",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "The ratio between the term of rank 2 and the term of rank 1 in the expansion of (1x + 1y)^7 equals ______",
-   "answer": "7",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#57",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "The ratio between the term of rank 3 and the term of rank 2 in the expansion of (1x + 1y)^8 equals ______",
-   "answer": "7/2",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#58",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "The ratio between the term of rank 4 and the term of rank 3 in the expansion of (1x + 1y)^9 equals ______",
-   "answer": "7/3",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#59",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "The ratio between the term of rank 5 and the term of rank 4 in the expansion of (1x + 1y)^10 equals ______",
-   "answer": "7/4",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#60",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "The ratio between the term of rank 2 and the term of rank 1 in the expansion of (2x + 1y)^6 equals ______",
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#61",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "The ratio between the term of rank 3 and the term of rank 2 in the expansion of (2x + 1y)^6 equals ______",
-   "answer": "5/4",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#62",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "The ratio between the term of rank 4 and the term of rank 3 in the expansion of (2x + 1y)^8 equals ______",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#63",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "The ratio between the term of rank 3 and the term of rank 2 in the expansion of (1x + 2y)^5 equals ______",
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#64",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "The ratio between the term of rank 5 and the term of rank 4 in the expansion of (1x + 2y)^7 equals ______",
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#65",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "The ratio between the term of rank 3 and the term of rank 2 in the expansion of (3x + 1y)^9 equals ______",
-   "answer": "4/3",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#66",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "The ratio between the term of rank 6 and the term of rank 5 in the expansion of (1x + 1y)^10 equals ______",
-   "answer": "6/5",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#67",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "The ratio between the term of rank 6 and the term of rank 5 in the expansion of (1x + 1y)^11 equals ______",
-   "answer": "7/5",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#68",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "The ratio between the term of rank 7 and the term of rank 6 in the expansion of (1x + 1y)^12 equals ______",
-   "answer": "7/6",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#69",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "The ratio between the term of rank 5 and the term of rank 4 in the expansion of (2x + 1y)^9 equals ______",
-   "answer": "3/4",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#70",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "The ratio between the term of rank 6 and the term of rank 5 in the expansion of (1x + 3y)^8 equals ______",
-   "answer": "12/5",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#71",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "The rank of the greatest term in the expansion of (1x + 2y)^8 equals ______",
-   "answer": "6",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#72",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "The rank of the greatest term in the expansion of (2x + 1y)^6 equals ______",
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#73",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "The rank of the greatest term in the expansion of (1x + 1y)^10 equals ______",
-   "answer": "6",
-   "generated": true,
-   "sourcePage": 17,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|2#74",
-   "lessonId": "g|sec-3|math-pure|en|2",
-   "format": "blank",
-   "prompt": "The rank of the greatest term in the expansion of (3x + 1y)^7 equals ______",
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 17,
    "source": "authored"
   },
   {
@@ -2759,16 +2149,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|3#27",
-   "lessonId": "g|sec-3|math-pure|en|3",
-   "format": "blank",
-   "prompt": "The amplitude of z = -1 + i equals ______",
-   "answer": "3pi/4",
-   "generated": true,
-   "sourcePage": 24,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|3#28",
    "lessonId": "g|sec-3|math-pure|en|3",
    "format": "blank",
@@ -2844,10 +2224,10 @@
    "format": "mcq",
    "prompt": "The modulus of z = 4 + 3i equals:",
    "options": [
-    "25",
-    "1",
+    "7",
     "5",
-    "7"
+    "25",
+    "1"
    ],
    "answer": "5",
    "generated": true,
@@ -2862,8 +2242,8 @@
    "options": [
     "3 / pi",
     "-2pi/3",
-    "-pi/3",
-    "3 / 2pi"
+    "3 / 2pi",
+    "-pi/3"
    ],
    "answer": "-2pi/3",
    "generated": true,
@@ -2878,8 +2258,8 @@
    "options": [
     "first quadrant",
     "second quadrant",
-    "fourth quadrant",
-    "third quadrant"
+    "third quadrant",
+    "fourth quadrant"
    ],
    "answer": "second quadrant",
    "generated": true,
@@ -2894,8 +2274,8 @@
    "options": [
     "8",
     "15",
-    "5/3",
-    "2"
+    "2",
+    "5/3"
    ],
    "answer": "15",
    "generated": true,
@@ -2908,9 +2288,9 @@
    "format": "mcq",
    "prompt": "If the amplitude of z is pi/4 and of w is pi/3 then the amplitude of z w is:",
    "options": [
+    "7pi/12",
     "12 / pi",
     "pi/7",
-    "7pi/12",
     "-pi/12"
    ],
    "answer": "7pi/12",
@@ -2924,10 +2304,10 @@
    "format": "mcq",
    "prompt": "If the amplitude of z is pi/2 and of w is pi/3 then the amplitude of z / w is:",
    "options": [
-    "-pi/7",
-    "pi/5",
     "pi/6",
-    "5pi/6"
+    "5pi/6",
+    "-pi/7",
+    "pi/5"
    ],
    "answer": "pi/6",
    "generated": true,
@@ -2940,10 +2320,10 @@
    "format": "mcq",
    "prompt": "The product 2(cos pi/6 + i sin pi/6) x 3(cos pi/3 + i sin pi/3) equals:",
    "options": [
-    "1(cos pi/2 + i sin pi/2)",
     "6(cos pi/2 + i sin pi/2)",
+    "5(cos pi/2 + i sin pi/2)",
     "6(cos pi/9 + i sin pi/9)",
-    "5(cos pi/2 + i sin pi/2)"
+    "1(cos pi/2 + i sin pi/2)"
    ],
    "answer": "6(cos pi/2 + i sin pi/2)",
    "generated": true,
@@ -2976,36 +2356,6 @@
    "format": "blank",
    "prompt": "The principal amplitude of z = 1 + 1 i equals ______",
    "answer": "pi/4",
-   "generated": true,
-   "sourcePage": 24,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|3#45",
-   "lessonId": "g|sec-3|math-pure|en|3",
-   "format": "blank",
-   "prompt": "The principal amplitude of z = -1 + sqrt3 i equals ______",
-   "answer": "2pi/3",
-   "generated": true,
-   "sourcePage": 24,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|3#46",
-   "lessonId": "g|sec-3|math-pure|en|3",
-   "format": "blank",
-   "prompt": "The principal amplitude of z = -sqrt3 + 1 i equals ______",
-   "answer": "5pi/6",
-   "generated": true,
-   "sourcePage": 24,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|3#47",
-   "lessonId": "g|sec-3|math-pure|en|3",
-   "format": "blank",
-   "prompt": "The principal amplitude of z = -1 + 1 i equals ______",
-   "answer": "3pi/4",
    "generated": true,
    "sourcePage": 24,
    "source": "authored"
@@ -3061,8 +2411,8 @@
    "source": "authored",
    "options": [
     "-5",
-    "-3",
     "-6",
+    "-3",
     "-4"
    ]
   },
@@ -3302,10 +2652,10 @@
    "sourcePage": 36,
    "source": "authored",
    "options": [
-    "-4",
-    "-5",
     "-6",
-    "-7"
+    "-7",
+    "-4",
+    "-5"
    ]
   },
   {
@@ -3348,10 +2698,10 @@
    "sourcePage": 36,
    "source": "authored",
    "options": [
-    "-2 + 3i",
     "-4 + 2i",
     "-2 + 2i",
-    "-3 + 2i"
+    "-3 + 2i",
+    "-2 + 3i"
    ]
   },
   {
@@ -3364,10 +2714,10 @@
    "sourcePage": 36,
    "source": "authored",
    "options": [
-    "-6 - 4i",
     "-4 - 4i",
+    "-5 - 4i",
     "-4 - 5i",
-    "-5 - 4i"
+    "-6 - 4i"
    ]
   },
   {
@@ -3380,10 +2730,10 @@
    "sourcePage": 36,
    "source": "authored",
    "options": [
-    "-11i",
-    "-8i",
     "-9i",
-    "-10i"
+    "-10i",
+    "-11i",
+    "-8i"
    ]
   },
   {
@@ -3436,10 +2786,10 @@
    "sourcePage": 36,
    "source": "authored",
    "options": [
-    "-33 + 32i",
     "-32 + 33i",
     "-34 + 32i",
-    "-32 + 32i"
+    "-32 + 32i",
+    "-33 + 32i"
    ]
   },
   {
@@ -3452,8 +2802,8 @@
    "sourcePage": 36,
    "source": "authored",
    "options": [
-    "-64",
     "-67",
+    "-64",
     "-65",
     "-66"
    ]
@@ -3479,25 +2829,9 @@
    "source": "authored",
    "options": [
     "-16 + 16i",
-    "-18 + 16i",
+    "-17 + 16i",
     "-16 + 17i",
-    "-17 + 16i"
-   ]
-  },
-  {
-   "id": "g|sec-3|math-pure|en|4#28",
-   "lessonId": "g|sec-3|math-pure|en|4",
-   "format": "mcq",
-   "prompt": "The value of (2 + i)^4 in algebraic form equals ______",
-   "answer": "-64",
-   "generated": true,
-   "sourcePage": 36,
-   "source": "authored",
-   "options": [
-    "-66",
-    "-67",
-    "-65",
-    "-64"
+    "-18 + 16i"
    ]
   },
   {
@@ -3510,8 +2844,8 @@
    "sourcePage": 36,
    "source": "authored",
    "options": [
-    "-5 + 4i",
     "-3 + 5i",
+    "-5 + 4i",
     "-3 + 4i",
     "-4 + 4i"
    ]
@@ -3683,9 +3017,9 @@
    "prompt": "The modulus of (3 + 4i)^2 equals:",
    "options": [
     "25",
+    "5",
     "7",
-    "50",
-    "5"
+    "50"
    ],
    "answer": "25",
    "generated": true,
@@ -3698,10 +3032,10 @@
    "format": "mcq",
    "prompt": "If |z| = 2 and its amplitude is pi/6 then the modulus of z^6 is:",
    "options": [
+    "64",
     "12",
-    "32",
     "2",
-    "64"
+    "32"
    ],
    "answer": "64",
    "generated": true,
@@ -3714,10 +3048,10 @@
    "format": "mcq",
    "prompt": "If |z| = 2 and its amplitude is pi/6 then the amplitude of z^6 is:",
    "options": [
-    "0",
-    "6pi",
     "pi",
-    "pi/6"
+    "pi/6",
+    "6pi",
+    "0"
    ],
    "answer": "pi",
    "generated": true,
@@ -3730,10 +3064,10 @@
    "format": "mcq",
    "prompt": "De Moivre theorem is used to:",
    "options": [
-    "find the conjugate",
+    "raise a complex number to a power",
     "add two complex numbers",
-    "find the real part only",
-    "raise a complex number to a power"
+    "find the conjugate",
+    "find the real part only"
    ],
    "answer": "raise a complex number to a power",
    "generated": true,
@@ -3747,9 +3081,9 @@
    "prompt": "From De Moivre theorem, cos 2 theta equals:",
    "options": [
     "cos^2 theta - sin^2 theta",
-    "sin^2 theta - cos^2 theta",
     "2 sin theta cos theta",
-    "1 - 2 cos^2 theta"
+    "1 - 2 cos^2 theta",
+    "sin^2 theta - cos^2 theta"
    ],
    "answer": "cos^2 theta - sin^2 theta",
    "generated": true,
@@ -3764,8 +3098,8 @@
    "options": [
     "2 sin theta cos theta",
     "sin^2 theta - cos^2 theta",
-    "2 cos theta",
-    "cos^2 theta - sin^2 theta"
+    "cos^2 theta - sin^2 theta",
+    "2 cos theta"
    ],
    "answer": "2 sin theta cos theta",
    "generated": true,
@@ -3788,16 +3122,6 @@
    "format": "open",
    "prompt": "Link: in the binomial theorem you expanded (1 + i)^n by hand; which method is faster for large n?",
    "answer": "De Moivre theorem",
-   "generated": true,
-   "sourcePage": 36,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|4#56",
-   "lessonId": "g|sec-3|math-pure|en|4",
-   "format": "blank",
-   "prompt": "The modulus of (1 + 1i)^8 equals ______",
-   "answer": "16",
    "generated": true,
    "sourcePage": 36,
    "source": "authored"
@@ -3863,9 +3187,9 @@
    "source": "authored",
    "options": [
     "-4",
+    "-1",
     "-2",
-    "-3",
-    "-1"
+    "-3"
    ]
   },
   {
@@ -3884,16 +3208,6 @@
    "format": "blank",
    "prompt": "The value of omega^5 equals ______",
    "answer": "omega^2",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#10",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "blank",
-   "prompt": "The value of omega^6 equals ______",
-   "answer": "1",
    "generated": true,
    "sourcePage": 41,
    "source": "authored"
@@ -3978,10 +3292,10 @@
    "sourcePage": 41,
    "source": "authored",
    "options": [
-    "-3pi/4",
     "-5pi/6",
+    "-pi/2",
     "-2pi/3",
-    "-pi/2"
+    "-3pi/4"
    ]
   },
   {
@@ -3995,22 +3309,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#20",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "mcq",
-   "prompt": "The value of omega^7 + omega^8 equals ______",
-   "answer": "-1",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored",
-   "options": [
-    "-1",
-    "-2",
-    "-3",
-    "-4"
-   ]
-  },
-  {
    "id": "g|sec-3|math-pure|en|5#21",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "mcq",
@@ -4020,37 +3318,11 @@
    "sourcePage": 41,
    "source": "authored",
    "options": [
-    "-4",
-    "-1",
+    "-2",
     "-3",
-    "-2"
-   ]
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#22",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "mcq",
-   "prompt": "The value of (1 + omega^2)^3 equals ______",
-   "answer": "-1",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored",
-   "options": [
-    "-1",
     "-4",
-    "-3",
-    "-2"
+    "-1"
    ]
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#23",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "blank",
-   "prompt": "The value of omega^2025 equals ______",
-   "answer": "omega^2",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
   },
   {
    "id": "g|sec-3|math-pure|en|5#24",
@@ -4083,146 +3355,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#28",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "blank",
-   "prompt": "The value of omega^7 equals ______",
-   "answer": "omega",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#29",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "blank",
-   "prompt": "The value of omega^8 equals ______",
-   "answer": "omega^2",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#30",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "blank",
-   "prompt": "The value of omega^9 equals ______",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#31",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "blank",
-   "prompt": "The value of omega^10 equals ______",
-   "answer": "omega",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#32",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "blank",
-   "prompt": "The value of omega^11 equals ______",
-   "answer": "omega^2",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#33",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "blank",
-   "prompt": "The value of omega^12 equals ______",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#34",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "blank",
-   "prompt": "The value of omega^13 equals ______",
-   "answer": "omega",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#35",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "blank",
-   "prompt": "The value of omega^14 equals ______",
-   "answer": "omega^2",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#36",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "blank",
-   "prompt": "The value of omega^15 equals ______",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#37",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "blank",
-   "prompt": "The value of omega^16 equals ______",
-   "answer": "omega",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#38",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "blank",
-   "prompt": "The value of omega^17 equals ______",
-   "answer": "omega^2",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#39",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "blank",
-   "prompt": "The value of omega^18 equals ______",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#40",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "blank",
-   "prompt": "The value of omega^19 equals ______",
-   "answer": "omega",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#41",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "blank",
-   "prompt": "The value of omega^20 equals ______",
-   "answer": "omega^2",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|5#42",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
@@ -4243,46 +3375,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#44",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "blank",
-   "prompt": "The value of 1 + omega^6 + omega^12 equals ______",
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#45",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "blank",
-   "prompt": "The value of 1 + omega^7 + omega^14 equals ______",
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#46",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "blank",
-   "prompt": "The value of 1 + omega^8 + omega^16 equals ______",
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#47",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "blank",
-   "prompt": "The value of 1 + omega^9 + omega^18 equals ______",
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|5#48",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
@@ -4293,106 +3385,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|5#49",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "blank",
-   "prompt": "The value of 1 + omega^11 + omega^22 equals ______",
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#50",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "blank",
-   "prompt": "The value of 1 + omega^12 + omega^24 equals ______",
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#51",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "mcq",
-   "prompt": "The value of omega^1 + omega^2 equals ______",
-   "answer": "-1",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored",
-   "options": [
-    "-3",
-    "-2",
-    "-4",
-    "-1"
-   ]
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#52",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "mcq",
-   "prompt": "The value of omega^2 + omega^3 equals ______",
-   "answer": "-1",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored",
-   "options": [
-    "-1",
-    "-4",
-    "-2",
-    "-3"
-   ]
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#53",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "mcq",
-   "prompt": "The value of omega^4 + omega^5 equals ______",
-   "answer": "-1",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored",
-   "options": [
-    "-3",
-    "-2",
-    "-1",
-    "-4"
-   ]
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#54",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "mcq",
-   "prompt": "The value of omega^5 + omega^6 equals ______",
-   "answer": "-1",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored",
-   "options": [
-    "-1",
-    "-4",
-    "-3",
-    "-2"
-   ]
-  },
-  {
-   "id": "g|sec-3|math-pure|en|5#55",
-   "lessonId": "g|sec-3|math-pure|en|5",
-   "format": "mcq",
-   "prompt": "The value of omega^8 + omega^9 equals ______",
-   "answer": "-1",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored",
-   "options": [
-    "-3",
-    "-1",
-    "-4",
-    "-2"
-   ]
-  },
-  {
    "id": "g|sec-3|math-pure|en|5#56",
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "mcq",
@@ -4400,8 +3392,8 @@
    "options": [
     "1",
     "3",
-    "2",
-    "0"
+    "0",
+    "2"
    ],
    "answer": "1",
    "generated": true,
@@ -4414,9 +3406,9 @@
    "format": "mcq",
    "prompt": "The value of 1 + omega + omega^2 equals:",
    "options": [
+    "0",
     "2",
     "3",
-    "0",
     "-1"
    ],
    "answer": "0",
@@ -4430,10 +3422,10 @@
    "format": "mcq",
    "prompt": "The value of omega^2 x omega^4 equals:",
    "options": [
-    "omega^2",
+    "1",
     "omega",
-    "-2",
-    "1"
+    "omega^2",
+    "-2"
    ],
    "answer": "1",
    "generated": true,
@@ -4446,10 +3438,10 @@
    "format": "mcq",
    "prompt": "The number of cubic roots of any non-zero complex number is:",
    "options": [
-    "2",
     "3",
-    "6",
-    "1"
+    "1",
+    "2",
+    "6"
    ],
    "answer": "3",
    "generated": true,
@@ -4462,10 +3454,10 @@
    "format": "mcq",
    "prompt": "The cubic roots of 8 are:",
    "options": [
-    "2 only",
-    "2, -2, 2i",
     "2, 2omega, 2omega^2",
-    "8, 8omega, 8omega^2"
+    "2, -2, 2i",
+    "8, 8omega, 8omega^2",
+    "2 only"
    ],
    "answer": "2, 2omega, 2omega^2",
    "generated": true,
@@ -4478,10 +3470,10 @@
    "format": "mcq",
    "prompt": "The value of (1 + omega)^2 equals:",
    "options": [
-    "omega^2",
     "omega",
-    "2omega",
-    "1"
+    "omega^2",
+    "1",
+    "2omega"
    ],
    "answer": "omega",
    "generated": true,
@@ -4749,16 +3741,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|6#23",
-   "lessonId": "g|sec-3|math-pure|en|6",
-   "format": "blank",
-   "prompt": "The direction cosine of the vector (1, 2, 2) with the z-axis equals ______",
-   "answer": "2/3",
-   "generated": true,
-   "sourcePage": 48,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|6#24",
    "lessonId": "g|sec-3|math-pure|en|6",
    "format": "blank",
@@ -4889,16 +3871,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|6#37",
-   "lessonId": "g|sec-3|math-pure|en|6",
-   "format": "blank",
-   "prompt": "The distance of the point (4, 4, 7) from the origin equals ______",
-   "answer": "9",
-   "generated": true,
-   "sourcePage": 48,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|6#38",
    "lessonId": "g|sec-3|math-pure|en|6",
    "format": "blank",
@@ -4929,26 +3901,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|6#41",
-   "lessonId": "g|sec-3|math-pure|en|6",
-   "format": "blank",
-   "prompt": "The distance of the point (6, 6, 7) from the origin equals ______",
-   "answer": "11",
-   "generated": true,
-   "sourcePage": 48,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|6#42",
-   "lessonId": "g|sec-3|math-pure|en|6",
-   "format": "blank",
-   "prompt": "The distance of the point (4, 12, 3) from the origin equals ______",
-   "answer": "13",
-   "generated": true,
-   "sourcePage": 48,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|6#43",
    "lessonId": "g|sec-3|math-pure|en|6",
    "format": "blank",
@@ -4964,10 +3916,10 @@
    "format": "mcq",
    "prompt": "The distance between (1, 1, 1) and (3, 3, 3) equals:",
    "options": [
-    "6",
+    "2sqrt3",
     "3sqrt2",
-    "12",
-    "2sqrt3"
+    "6",
+    "12"
    ],
    "answer": "2sqrt3",
    "generated": true,
@@ -4980,9 +3932,9 @@
    "format": "mcq",
    "prompt": "The point (0, 5, 0) lies on the:",
    "options": [
-    "z-axis",
     "x-axis",
     "y-axis",
+    "z-axis",
     "origin"
    ],
    "answer": "y-axis",
@@ -4996,10 +3948,10 @@
    "format": "mcq",
    "prompt": "The plane whose equation is z = 0 is the:",
    "options": [
-    "no plane",
     "xy-plane",
     "yz-plane",
-    "xz-plane"
+    "xz-plane",
+    "no plane"
    ],
    "answer": "xy-plane",
    "generated": true,
@@ -5028,10 +3980,10 @@
    "format": "mcq",
    "prompt": "The unit vector in the direction of (2, 2, 1) is:",
    "options": [
-    "(1/3, 1/3, 1/3)",
+    "(2/3, 2/3, 1/3)",
     "(2, 2, 1)",
-    "(4, 4, 1)",
-    "(2/3, 2/3, 1/3)"
+    "(1/3, 1/3, 1/3)",
+    "(4, 4, 1)"
    ],
    "answer": "(2/3, 2/3, 1/3)",
    "generated": true,
@@ -5249,40 +4201,10 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|7#19",
-   "lessonId": "g|sec-3|math-pure|en|7",
-   "format": "blank",
-   "prompt": "The magnitude of the vector a = (0, 1, 0) equals ______",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 54,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|7#20",
-   "lessonId": "g|sec-3|math-pure|en|7",
-   "format": "blank",
-   "prompt": "The magnitude of the vector a = (0, 0, 1) equals ______",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 54,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|7#21",
    "lessonId": "g|sec-3|math-pure|en|7",
    "format": "blank",
    "prompt": "The magnitude of the vector a = (2, 2, 1) equals ______",
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 54,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|7#22",
-   "lessonId": "g|sec-3|math-pure|en|7",
-   "format": "blank",
-   "prompt": "The magnitude of the vector a = (1, 2, 2) equals ______",
    "answer": "3",
    "generated": true,
    "sourcePage": 54,
@@ -5574,10 +4496,10 @@
    "format": "mcq",
    "prompt": "The vectors (1, 2, 3) and (2, 4, 6) are:",
    "options": [
-    "none of these",
     "parallel",
     "perpendicular",
-    "equal in magnitude"
+    "equal in magnitude",
+    "none of these"
    ],
    "answer": "parallel",
    "generated": true,
@@ -5606,10 +4528,10 @@
    "format": "mcq",
    "prompt": "The magnitude of the vector (1, 2, 2) equals:",
    "options": [
-    "9",
-    "sqrt5",
+    "3",
     "5",
-    "3"
+    "9",
+    "sqrt5"
    ],
    "answer": "3",
    "generated": true,
@@ -5623,9 +4545,9 @@
    "prompt": "The unit vector in the direction of (1, 2, 2) is:",
    "options": [
     "(1/3, 2/3, 2/3)",
-    "(1/2, 1, 1)",
+    "(1, 2, 2)",
     "(3, 6, 6)",
-    "(1, 2, 2)"
+    "(1/2, 1, 1)"
    ],
    "answer": "(1/3, 2/3, 2/3)",
    "generated": true,
@@ -5638,10 +4560,10 @@
    "format": "mcq",
    "prompt": "The points (1, 2, 3), (2, 4, 6) and (3, 6, 9) are:",
    "options": [
-    "identical",
     "collinear",
-    "undetermined",
-    "forming a triangle"
+    "forming a triangle",
+    "identical",
+    "undetermined"
    ],
    "answer": "collinear",
    "generated": true,
@@ -5654,9 +4576,9 @@
    "format": "mcq",
    "prompt": "If a + b = 0 then:",
    "options": [
-    "a = 2b",
-    "b = a",
     "a = -b",
+    "b = a",
+    "a = 2b",
     "a perpendicular to b"
    ],
    "answer": "a = -b",
@@ -5955,16 +4877,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|8#27",
-   "lessonId": "g|sec-3|math-pure|en|8",
-   "format": "blank",
-   "prompt": "If a = (0, 0, 1) and b = (1, 1, 0) then a . b equals ______",
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 63,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|8#28",
    "lessonId": "g|sec-3|math-pure|en|8",
    "format": "blank",
@@ -6225,31 +5137,11 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|8#54",
-   "lessonId": "g|sec-3|math-pure|en|8",
-   "format": "blank",
-   "prompt": "The cosine of the angle between (1, 0, 0) and (1, 0, 1) equals ______",
-   "answer": "1/sqrt2",
-   "generated": true,
-   "sourcePage": 63,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|8#55",
    "lessonId": "g|sec-3|math-pure|en|8",
    "format": "blank",
    "prompt": "The cosine of the angle between (1, 0, 0) and (0, 1, 0) equals ______",
    "answer": "0",
-   "generated": true,
-   "sourcePage": 63,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|8#56",
-   "lessonId": "g|sec-3|math-pure|en|8",
-   "format": "blank",
-   "prompt": "The cosine of the angle between (1, 1, 0) and (1, 0, 0) equals ______",
-   "answer": "1/sqrt2",
    "generated": true,
    "sourcePage": 63,
    "source": "authored"
@@ -6310,10 +5202,10 @@
    "format": "mcq",
    "prompt": "The angle between (1, 1, 0) and (1, 0, 0) equals:",
    "options": [
+    "45 degrees",
     "60 degrees",
     "90 degrees",
-    "30 degrees",
-    "45 degrees"
+    "30 degrees"
    ],
    "answer": "45 degrees",
    "generated": true,
@@ -6326,28 +5218,12 @@
    "format": "mcq",
    "prompt": "If a.b = |a||b| then the angle between them is:",
    "options": [
+    "0 degrees",
     "90 degrees",
     "180 degrees",
-    "0 degrees",
     "45 degrees"
    ],
    "answer": "0 degrees",
-   "generated": true,
-   "sourcePage": 63,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|8#64",
-   "lessonId": "g|sec-3|math-pure|en|8",
-   "format": "mcq",
-   "prompt": "If a.b = -|a||b| then the angle between them is:",
-   "options": [
-    "180 degrees",
-    "0 degrees",
-    "270 degrees",
-    "90 degrees"
-   ],
-   "answer": "180 degrees",
    "generated": true,
    "sourcePage": 63,
    "source": "authored"
@@ -6359,9 +5235,9 @@
    "prompt": "The cross product (1, 0, 0) x (0, 1, 0) equals:",
    "options": [
     "(0, 0, 1)",
-    "(0, 0, 0)",
+    "(1, 0, -1)",
     "(1, 1, 0)",
-    "(1, 0, -1)"
+    "(0, 0, 0)"
    ],
    "answer": "(0, 0, 1)",
    "generated": true,
@@ -6374,10 +5250,10 @@
    "format": "mcq",
    "prompt": "The cross product (0, 1, 0) x (1, 0, 0) equals:",
    "options": [
-    "(0, 0, 0)",
+    "(0, 0, -1)",
     "(1, 0, 1)",
     "(1, 1, 0)",
-    "(0, 0, -1)"
+    "(0, 0, 0)"
    ],
    "answer": "(0, 0, -1)",
    "generated": true,
@@ -6390,8 +5266,8 @@
    "format": "mcq",
    "prompt": "The area of the triangle built on (1, 0, 0) and (0, 1, 0) equals:",
    "options": [
-    "1",
     "1/2",
+    "1",
     "2",
     "0"
    ],
@@ -6761,16 +5637,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|9#34",
-   "lessonId": "g|sec-3|math-pure|en|9",
-   "format": "blank",
-   "prompt": "The cosine of the angle between two lines with direction vectors (2, 1, 2) and (2, 1, 2) equals ______",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 80,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|9#35",
    "lessonId": "g|sec-3|math-pure|en|9",
    "format": "blank",
@@ -6837,9 +5703,9 @@
    "prompt": "The line (x-1)/2 = (y-2)/3 = (z-3)/4 passes through the point:",
    "options": [
     "(1, 2, 3)",
+    "(2, 3, 4)",
     "(1, 3, 4)",
-    "(0, 0, 0)",
-    "(2, 3, 4)"
+    "(0, 0, 0)"
    ],
    "answer": "(1, 2, 3)",
    "generated": true,
@@ -6853,9 +5719,9 @@
    "prompt": "The direction vector of the line x = 2, y = 3 is:",
    "options": [
     "(0, 0, 1)",
-    "(0, 1, 0)",
     "(2, 3, 0)",
-    "(1, 0, 0)"
+    "(1, 0, 0)",
+    "(0, 1, 0)"
    ],
    "answer": "(0, 0, 1)",
    "generated": true,
@@ -6869,9 +5735,9 @@
    "prompt": "Two lines are parallel if:",
    "options": [
     "their direction vectors are parallel",
-    "they have the same length",
+    "their direction vectors are perpendicular",
     "they meet at one point",
-    "their direction vectors are perpendicular"
+    "they have the same length"
    ],
    "answer": "their direction vectors are parallel",
    "generated": true,
@@ -6884,10 +5750,10 @@
    "format": "mcq",
    "prompt": "The angle between the line x/1 = y/1 = z/1 and the x-axis equals:",
    "options": [
+    "45 degrees",
     "60 degrees",
     "90 degrees",
-    "30 degrees",
-    "45 degrees"
+    "30 degrees"
    ],
    "answer": "45 degrees",
    "generated": true,
@@ -7285,16 +6151,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|10#37",
-   "lessonId": "g|sec-3|math-pure|en|10",
-   "format": "blank",
-   "prompt": "Are the planes with normal vectors (1, 1, 0) and (1, -1, 0) perpendicular? ______",
-   "answer": "yes",
-   "generated": true,
-   "sourcePage": 90,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|10#38",
    "lessonId": "g|sec-3|math-pure|en|10",
    "format": "blank",
@@ -7312,8 +6168,8 @@
    "options": [
     "(1, 1, 0)",
     "(1, 1, 4)",
-    "(0, 0, 1)",
-    "(4, 4, 0)"
+    "(4, 4, 0)",
+    "(0, 0, 1)"
    ],
    "answer": "(1, 1, 0)",
    "generated": true,
@@ -7326,10 +6182,10 @@
    "format": "mcq",
    "prompt": "The planes x + y + z = 1 and 2x + 2y + 2z = 5 are:",
    "options": [
-    "identical",
-    "perpendicular",
     "parallel",
-    "intersecting at 45 degrees"
+    "perpendicular",
+    "intersecting at 45 degrees",
+    "identical"
    ],
    "answer": "parallel",
    "generated": true,
@@ -7342,10 +6198,10 @@
    "format": "mcq",
    "prompt": "The planes x = 1 and y = 2 are:",
    "options": [
-    "identical",
-    "none",
     "perpendicular",
-    "parallel"
+    "parallel",
+    "identical",
+    "none"
    ],
    "answer": "perpendicular",
    "generated": true,
@@ -7358,10 +6214,10 @@
    "format": "mcq",
    "prompt": "The plane z = 3 is parallel to the:",
    "options": [
-    "no plane",
+    "xy-plane",
     "yz-plane",
     "xz-plane",
-    "xy-plane"
+    "no plane"
    ],
    "answer": "xy-plane",
    "generated": true,
@@ -7374,10 +6230,10 @@
    "format": "mcq",
    "prompt": "A line perpendicular to the plane x + y + z = 1 has direction vector:",
    "options": [
-    "(0, 0, 1)",
-    "(1, 0, 0)",
+    "(1, 1, 1)",
     "(1, 1, 0)",
-    "(1, 1, 1)"
+    "(0, 0, 1)",
+    "(1, 0, 0)"
    ],
    "answer": "(1, 1, 1)",
    "generated": true,
@@ -7445,31 +6301,11 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|10#50",
-   "lessonId": "g|sec-3|math-pure|en|10",
-   "format": "blank",
-   "prompt": "The distance from the point (2, 2, 0) to the plane 1x + 1y + 0z = 4 equals ______",
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 90,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|10#51",
    "lessonId": "g|sec-3|math-pure|en|10",
    "format": "blank",
    "prompt": "The distance from the point (1, 1, 7) to the plane 0x + 0y + 1z = 5 equals ______",
    "answer": "2",
-   "generated": true,
-   "sourcePage": 90,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|10#52",
-   "lessonId": "g|sec-3|math-pure|en|10",
-   "format": "blank",
-   "prompt": "The distance from the point (4, 1, 1) to the plane 2x + 0y + 0z = 6 equals ______",
-   "answer": "1",
    "generated": true,
    "sourcePage": 90,
    "source": "authored"
@@ -7545,9 +6381,9 @@
    "source": "authored",
    "options": [
     "-3sin x",
+    "-sin x",
     "-cos x",
-    "-2sin x",
-    "-sin x"
+    "-2sin x"
    ]
   },
   {
@@ -7660,10 +6496,10 @@
    "sourcePage": 102,
    "source": "authored",
    "options": [
+    "-1/x^3",
     "-3/x^2",
     "-1/x^2",
-    "-2/x^2",
-    "-1/x^3"
+    "-2/x^2"
    ]
   },
   {
@@ -7867,16 +6703,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|11#40",
-   "lessonId": "g|sec-3|math-pure|en|11",
-   "format": "blank",
-   "prompt": "If f(x) = 3x^2 then f-prime(2) equals ______",
-   "answer": "12",
-   "generated": true,
-   "sourcePage": 102,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|11#41",
    "lessonId": "g|sec-3|math-pure|en|11",
    "format": "blank",
@@ -7933,9 +6759,9 @@
    "prompt": "The derivative of x^5 equals:",
    "options": [
     "5x^4",
-    "x^4",
     "4x^5",
-    "5x^6"
+    "5x^6",
+    "x^4"
    ],
    "answer": "5x^4",
    "generated": true,
@@ -7948,10 +6774,10 @@
    "format": "mcq",
    "prompt": "The derivative of sin x + cos x equals:",
    "options": [
-    "-sin x - cos x",
+    "cos x - sin x",
     "2cos x",
-    "sec^2 x",
-    "cos x - sin x"
+    "-sin x - cos x",
+    "sec^2 x"
    ],
    "answer": "cos x - sin x",
    "generated": true,
@@ -7964,10 +6790,10 @@
    "format": "mcq",
    "prompt": "If f(x) = x^2 + 2x then f-prime(x) equals:",
    "options": [
+    "2x + 2",
     "2x",
-    "2x^2 + 2",
     "x + 2",
-    "2x + 2"
+    "2x^2 + 2"
    ],
    "answer": "2x + 2",
    "generated": true,
@@ -7980,10 +6806,10 @@
    "format": "mcq",
    "prompt": "The limit of (x^2 - 1)/(x - 1) as x tends to 1 equals:",
    "options": [
-    "does not exist",
-    "0",
     "2",
-    "1"
+    "1",
+    "0",
+    "does not exist"
    ],
    "answer": "2",
    "generated": true,
@@ -7996,10 +6822,10 @@
    "format": "mcq",
    "prompt": "The slope of the tangent to y = x^2 at x = 3 equals:",
    "options": [
+    "6",
     "9",
     "3",
-    "12",
-    "6"
+    "12"
    ],
    "answer": "6",
    "generated": true,
@@ -8013,9 +6839,9 @@
    "prompt": "The derivative of (x+1)^2 equals:",
    "options": [
     "2(x+1)",
-    "3x+1",
+    "(x+1)",
     "2x",
-    "(x+1)"
+    "3x+1"
    ],
    "answer": "2(x+1)",
    "generated": true,
@@ -8048,26 +6874,6 @@
    "format": "open",
    "prompt": "State the chain rule and give the derivative of (3x + 2)^5.",
    "answer": "The chain rule: the derivative of f(g(x)) is f-prime(g(x)) times g-prime(x); so the derivative is 5(3x + 2)^4 x 3 = 15(3x + 2)^4.",
-   "generated": true,
-   "sourcePage": 102,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|11#56",
-   "lessonId": "g|sec-3|math-pure|en|11",
-   "format": "blank",
-   "prompt": "If f(x) = 2x^2 + 1x then f-prime(1) equals ______",
-   "answer": "5",
-   "generated": true,
-   "sourcePage": 102,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|11#57",
-   "lessonId": "g|sec-3|math-pure|en|11",
-   "format": "blank",
-   "prompt": "If f(x) = 3x^2 - 1x then f-prime(2) equals ______",
-   "answer": "11",
    "generated": true,
    "sourcePage": 102,
    "source": "authored"
@@ -8142,10 +6948,10 @@
    "sourcePage": 106,
    "source": "authored",
    "options": [
-    "-x/y",
-    "-3x/y",
+    "-y/x",
     "-2x/y",
-    "-y/x"
+    "-3x/y",
+    "-x/y"
    ]
   },
   {
@@ -8158,8 +6964,8 @@
    "sourcePage": 106,
    "source": "authored",
    "options": [
-    "-4/7",
     "-2/3",
+    "-4/7",
     "-3/4",
     "-4/5"
    ]
@@ -8214,10 +7020,10 @@
    "sourcePage": 106,
    "source": "authored",
    "options": [
-    "-3tan t",
+    "-tan t",
     "-cot t",
     "-2tan t",
-    "-tan t"
+    "-3tan t"
    ]
   },
   {
@@ -8230,10 +7036,10 @@
    "sourcePage": 106,
    "source": "authored",
    "options": [
-    "-2cot t",
-    "-cot t",
     "-tan t",
-    "-3cot t"
+    "-2cot t",
+    "-3cot t",
+    "-cot t"
    ]
   },
   {
@@ -8297,70 +7103,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#19",
-   "lessonId": "g|sec-3|math-pure|en|12",
-   "format": "mcq",
-   "prompt": "If x^2 + y^2 = 9 then dy/dx equals ______",
-   "answer": "-x/y",
-   "generated": true,
-   "sourcePage": 106,
-   "source": "authored",
-   "options": [
-    "-y/x",
-    "-x/y",
-    "-2x/y",
-    "-3x/y"
-   ]
-  },
-  {
-   "id": "g|sec-3|math-pure|en|12#20",
-   "lessonId": "g|sec-3|math-pure|en|12",
-   "format": "mcq",
-   "prompt": "If x^2 + y^2 = 16 then dy/dx equals ______",
-   "answer": "-x/y",
-   "generated": true,
-   "sourcePage": 106,
-   "source": "authored",
-   "options": [
-    "-3x/y",
-    "-x/y",
-    "-2x/y",
-    "-y/x"
-   ]
-  },
-  {
-   "id": "g|sec-3|math-pure|en|12#21",
-   "lessonId": "g|sec-3|math-pure|en|12",
-   "format": "mcq",
-   "prompt": "If x^2 + y^2 = 100 then dy/dx equals ______",
-   "answer": "-x/y",
-   "generated": true,
-   "sourcePage": 106,
-   "source": "authored",
-   "options": [
-    "-3x/y",
-    "-2x/y",
-    "-x/y",
-    "-y/x"
-   ]
-  },
-  {
-   "id": "g|sec-3|math-pure|en|12#22",
-   "lessonId": "g|sec-3|math-pure|en|12",
-   "format": "mcq",
-   "prompt": "If x^2 + y^2 = 49 then dy/dx equals ______",
-   "answer": "-x/y",
-   "generated": true,
-   "sourcePage": 106,
-   "source": "authored",
-   "options": [
-    "-2x/y",
-    "-x/y",
-    "-3x/y",
-    "-y/x"
-   ]
-  },
-  {
    "id": "g|sec-3|math-pure|en|12#23",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "mcq",
@@ -8370,10 +7112,10 @@
    "sourcePage": 106,
    "source": "authored",
    "options": [
-    "-5/4",
     "-4/3",
-    "-6/5",
-    "-7/5"
+    "-7/5",
+    "-5/4",
+    "-6/5"
    ]
   },
   {
@@ -8386,10 +7128,10 @@
    "sourcePage": 106,
    "source": "authored",
    "options": [
-    "-7/10",
-    "-6/8",
     "-7/9",
-    "-5/7"
+    "-5/7",
+    "-7/10",
+    "-6/8"
    ]
   },
   {
@@ -8402,9 +7144,9 @@
    "sourcePage": 106,
    "source": "authored",
    "options": [
-    "-5/12",
     "-4/10",
     "-5/13",
+    "-5/12",
     "-6/14"
    ]
   },
@@ -8418,8 +7160,8 @@
    "sourcePage": 106,
    "source": "authored",
    "options": [
-    "-8/6",
     "-7/5",
+    "-8/6",
     "-11/8",
     "-9/7"
    ]
@@ -8485,51 +7227,11 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|12#33",
-   "lessonId": "g|sec-3|math-pure|en|12",
-   "format": "blank",
-   "prompt": "If x = t and y = t^2 then dy/dx equals ______",
-   "answer": "t/1",
-   "generated": true,
-   "sourcePage": 106,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|12#34",
    "lessonId": "g|sec-3|math-pure|en|12",
    "format": "blank",
    "prompt": "If x = 3t and y = t^2 then dy/dx equals ______",
    "answer": "t/3",
-   "generated": true,
-   "sourcePage": 106,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|12#35",
-   "lessonId": "g|sec-3|math-pure|en|12",
-   "format": "blank",
-   "prompt": "If x = t^2 + 2 and y = t^3 + 3 then dy/dx equals ______",
-   "answer": "3t^2/(2t)",
-   "generated": true,
-   "sourcePage": 106,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|12#36",
-   "lessonId": "g|sec-3|math-pure|en|12",
-   "format": "blank",
-   "prompt": "If x = t^2 + 1 and y = t^3 + 4 then dy/dx equals ______",
-   "answer": "3t^2/(2t)",
-   "generated": true,
-   "sourcePage": 106,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|12#37",
-   "lessonId": "g|sec-3|math-pure|en|12",
-   "format": "blank",
-   "prompt": "If x = t^2 + 5 and y = t^3 + 1 then dy/dx equals ______",
-   "answer": "3t^2/(2t)",
    "generated": true,
    "sourcePage": 106,
    "source": "authored"
@@ -8541,9 +7243,9 @@
    "prompt": "dy/dx for the parametric curve x = t^2, y = t^4 equals:",
    "options": [
     "2t^2",
-    "4t^3",
     "2t",
-    "t^2"
+    "t^2",
+    "4t^3"
    ],
    "answer": "2t^2",
    "generated": true,
@@ -8556,10 +7258,10 @@
    "format": "mcq",
    "prompt": "The slope of the tangent to x^2+y^2=25 at (4, 3) equals:",
    "options": [
-    "3/5",
-    "-3/4",
+    "-4/3",
     "4/5",
-    "-4/3"
+    "-3/4",
+    "3/5"
    ],
    "answer": "-4/3",
    "generated": true,
@@ -8572,10 +7274,10 @@
    "format": "mcq",
    "prompt": "In implicit differentiation, differentiating y^3 with respect to x gives:",
    "options": [
-    "3y^2",
-    "3y dy/dx",
     "3y^2 dy/dx",
-    "y^2 dy/dx"
+    "3y^2",
+    "y^2 dy/dx",
+    "3y dy/dx"
    ],
    "answer": "3y^2 dy/dx",
    "generated": true,
@@ -8588,10 +7290,10 @@
    "format": "mcq",
    "prompt": "dy/dx if x = 2t, y = t^2 + 1 equals:",
    "options": [
-    "1",
-    "2",
     "t",
-    "2t"
+    "2t",
+    "1",
+    "2"
    ],
    "answer": "t",
    "generated": true,
@@ -8624,26 +7326,6 @@
    "format": "open",
    "prompt": "Find dy/dx if x^2 + y^2 - 6x = 0.",
    "answer": "Differentiating implicitly: 2x + 2y dy/dx - 6 = 0, so dy/dx = (6 - 2x)/(2y) = (3 - x)/y.",
-   "generated": true,
-   "sourcePage": 106,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|12#45",
-   "lessonId": "g|sec-3|math-pure|en|12",
-   "format": "blank",
-   "prompt": "If x = 1t and y = t^1 then dy/dx equals ______",
-   "answer": "t/1",
-   "generated": true,
-   "sourcePage": 106,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|12#46",
-   "lessonId": "g|sec-3|math-pure|en|12",
-   "format": "blank",
-   "prompt": "If x = 1t and y = t^2 then dy/dx equals ______",
-   "answer": "t/1",
    "generated": true,
    "sourcePage": 106,
    "source": "authored"
@@ -8729,16 +7411,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|13#9",
-   "lessonId": "g|sec-3|math-pure|en|13",
-   "format": "blank",
-   "prompt": "If y = 7 then y-double-prime equals ______",
-   "answer": "zero",
-   "generated": true,
-   "sourcePage": 112,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|13#10",
    "lessonId": "g|sec-3|math-pure|en|13",
    "format": "mcq",
@@ -8748,10 +7420,10 @@
    "sourcePage": 112,
    "source": "authored",
    "options": [
+    "-2sin x",
     "-3sin x",
-    "-cos x",
     "-sin x",
-    "-2sin x"
+    "-cos x"
    ]
   },
   {
@@ -8764,10 +7436,10 @@
    "sourcePage": 112,
    "source": "authored",
    "options": [
-    "-2cos x",
+    "-3cos x",
     "-cos x",
     "-sin x",
-    "-3cos x"
+    "-2cos x"
    ]
   },
   {
@@ -8786,16 +7458,6 @@
    "format": "blank",
    "prompt": "If y = x^3 - 3x^2 then y-double-prime equals ______",
    "answer": "6x - 6",
-   "generated": true,
-   "sourcePage": 112,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|13#14",
-   "lessonId": "g|sec-3|math-pure|en|13",
-   "format": "blank",
-   "prompt": "If y = x^4 + 2x then y-double-prime equals ______",
-   "answer": "12x^2",
    "generated": true,
    "sourcePage": 112,
    "source": "authored"
@@ -9021,16 +7683,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|13#37",
-   "lessonId": "g|sec-3|math-pure|en|13",
-   "format": "blank",
-   "prompt": "If y = 2x^3 then y-double-prime at x = 1 equals ______",
-   "answer": "12",
-   "generated": true,
-   "sourcePage": 112,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|13#38",
    "lessonId": "g|sec-3|math-pure|en|13",
    "format": "blank",
@@ -9046,9 +7698,9 @@
    "format": "mcq",
    "prompt": "The second derivative of y = x^2 + 3x equals:",
    "options": [
-    "2x",
-    "2x + 3",
     "2",
+    "2x + 3",
+    "2x",
     "0"
    ],
    "answer": "2",
@@ -9078,10 +7730,10 @@
    "format": "mcq",
    "prompt": "If y = x^4 then the fourth derivative equals:",
    "options": [
-    "0",
     "24",
     "12x^2",
-    "4x^3"
+    "4x^3",
+    "0"
    ],
    "answer": "24",
    "generated": true,
@@ -9094,8 +7746,8 @@
    "format": "mcq",
    "prompt": "The second derivative of y = e^x equals:",
    "options": [
-    "x e^x",
     "e^x",
+    "x e^x",
     "1",
     "0"
    ],
@@ -9110,10 +7762,10 @@
    "format": "mcq",
    "prompt": "If the first derivative is positive and the second is negative then the function is:",
    "options": [
+    "increasing and concave down",
     "decreasing and concave up",
     "increasing and concave up",
-    "constant",
-    "increasing and concave down"
+    "constant"
    ],
    "answer": "increasing and concave down",
    "generated": true,
@@ -9246,16 +7898,6 @@
    "format": "blank",
    "prompt": "The derivative of ln(x + 1) equals ______",
    "answer": "1/(x + 1)",
-   "generated": true,
-   "sourcePage": 116,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|14#12",
-   "lessonId": "g|sec-3|math-pure|en|14",
-   "format": "blank",
-   "prompt": "The derivative of (ln x)^2 equals ______",
-   "answer": "2 ln x / x",
    "generated": true,
    "sourcePage": 116,
    "source": "authored"
@@ -9626,10 +8268,10 @@
    "format": "mcq",
    "prompt": "The derivative of e^(4x) equals:",
    "options": [
+    "4e^(4x)",
     "e^(4x)",
     "4x e^(4x)",
-    "e^4",
-    "4e^(4x)"
+    "e^4"
    ],
    "answer": "4e^(4x)",
    "generated": true,
@@ -9642,9 +8284,9 @@
    "format": "mcq",
    "prompt": "The derivative of ln(5x) equals:",
    "options": [
+    "1/x",
     "5/x",
     "1/(5x)",
-    "1/x",
     "ln 5"
    ],
    "answer": "1/x",
@@ -9658,10 +8300,10 @@
    "format": "mcq",
    "prompt": "The derivative of 2^x equals:",
    "options": [
-    "2 ln x",
-    "x 2^(x-1)",
+    "2^x ln 2",
     "2^x",
-    "2^x ln 2"
+    "x 2^(x-1)",
+    "2 ln x"
    ],
    "answer": "2^x ln 2",
    "generated": true,
@@ -9674,10 +8316,10 @@
    "format": "mcq",
    "prompt": "The derivative of x e^x equals:",
    "options": [
-    "x e^x",
     "e^x(1 + x)",
-    "e^x(x - 1)",
-    "e^x"
+    "e^x",
+    "x e^x",
+    "e^x(x - 1)"
    ],
    "answer": "e^x(1 + x)",
    "generated": true,
@@ -9690,9 +8332,9 @@
    "format": "mcq",
    "prompt": "The derivative of ln(x)/x equals:",
    "options": [
-    "(ln x - 1)/x^2",
-    "1/x^2",
     "(1 - ln x)/x^2",
+    "1/x^2",
+    "(ln x - 1)/x^2",
     "1/x"
    ],
    "answer": "(1 - ln x)/x^2",
@@ -9820,10 +8462,10 @@
    "sourcePage": 126,
    "source": "authored",
    "options": [
-    "-10",
+    "-12",
     "-13",
-    "-11",
-    "-12"
+    "-10",
+    "-11"
    ]
   },
   {
@@ -9866,10 +8508,10 @@
    "sourcePage": 126,
    "source": "authored",
    "options": [
-    "-12/5",
     "-7/3",
-    "-11/5",
-    "-9/4"
+    "-12/5",
+    "-9/4",
+    "-11/5"
    ]
   },
   {
@@ -9882,10 +8524,10 @@
    "sourcePage": 126,
    "source": "authored",
    "options": [
-    "-11/4",
-    "-10/3",
     "-5/2",
-    "-8/3"
+    "-8/3",
+    "-11/4",
+    "-10/3"
    ]
   },
   {
@@ -10110,8 +8752,8 @@
    "options": [
     "-7/5",
     "-8/5",
-    "-6/4",
-    "-4/3"
+    "-4/3",
+    "-6/4"
    ]
   },
   {
@@ -10126,8 +8768,8 @@
    "options": [
     "-11/3",
     "-13/3",
-    "-15/4",
-    "-12/3"
+    "-12/3",
+    "-15/4"
    ]
   },
   {
@@ -10140,10 +8782,10 @@
    "sourcePage": 126,
    "source": "authored",
    "options": [
-    "-23/14",
     "-18/11",
-    "-22/13",
-    "-20/12"
+    "-20/12",
+    "-23/14",
+    "-22/13"
    ]
   },
   {
@@ -10156,10 +8798,10 @@
    "sourcePage": 126,
    "source": "authored",
    "options": [
+    "-30/8",
     "-33/9",
     "-27/7",
-    "-29/8",
-    "-30/8"
+    "-29/8"
    ]
   },
   {
@@ -10168,10 +8810,10 @@
    "format": "mcq",
    "prompt": "The rate of change of the volume of a sphere with respect to its radius equals:",
    "options": [
-    "pi r^2",
     "4 pi r^2",
     "2 pi r",
-    "4/3 pi r^3"
+    "4/3 pi r^3",
+    "pi r^2"
    ],
    "answer": "4 pi r^2",
    "generated": true,
@@ -10186,8 +8828,8 @@
    "options": [
     "10",
     "7",
-    "3",
-    "2.5"
+    "2.5",
+    "3"
    ],
    "answer": "10",
    "generated": true,
@@ -10200,10 +8842,10 @@
    "format": "mcq",
    "prompt": "The rate of change of the area of a square with respect to its side when l = 3 equals:",
    "options": [
-    "3",
-    "12",
+    "6",
     "9",
-    "6"
+    "3",
+    "12"
    ],
    "answer": "6",
    "generated": true,
@@ -10217,8 +8859,8 @@
    "prompt": "Related time rates depend on:",
    "options": [
     "the chain rule",
-    "integration",
     "the product rule only",
+    "integration",
     "limits only"
    ],
    "answer": "the chain rule",
@@ -10312,16 +8954,6 @@
    "format": "blank",
    "prompt": "If y = x^3 the function is ______ on R",
    "answer": "increasing",
-   "generated": true,
-   "sourcePage": 136,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|16#7",
-   "lessonId": "g|sec-3|math-pure|en|16",
-   "format": "blank",
-   "prompt": "If y = -x^2 the function is increasing on ______",
-   "answer": "(-infinity, 0)",
    "generated": true,
    "sourcePage": 136,
    "source": "authored"
@@ -10427,31 +9059,11 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|16#18",
-   "lessonId": "g|sec-3|math-pure|en|16",
-   "format": "blank",
-   "prompt": "If y = x^4 the function is decreasing on ______",
-   "answer": "(-infinity, 0)",
-   "generated": true,
-   "sourcePage": 136,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|16#19",
    "lessonId": "g|sec-3|math-pure|en|16",
    "format": "blank",
    "prompt": "If y = x^2 - 2x then the function is increasing on ______",
    "answer": "(1, infinity)",
-   "generated": true,
-   "sourcePage": 136,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|16#20",
-   "lessonId": "g|sec-3|math-pure|en|16",
-   "format": "blank",
-   "prompt": "If y = x^2 - 4x then the function is increasing on ______",
-   "answer": "(2, infinity)",
    "generated": true,
    "sourcePage": 136,
    "source": "authored"
@@ -10497,16 +9109,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|16#25",
-   "lessonId": "g|sec-3|math-pure|en|16",
-   "format": "blank",
-   "prompt": "If y = x^2 - 4x then the function is decreasing on ______",
-   "answer": "(-infinity, 2)",
-   "generated": true,
-   "sourcePage": 136,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|16#26",
    "lessonId": "g|sec-3|math-pure|en|16",
    "format": "blank",
@@ -10522,16 +9124,6 @@
    "format": "blank",
    "prompt": "If y = x^2 - 8x then the function is decreasing on ______",
    "answer": "(-infinity, 4)",
-   "generated": true,
-   "sourcePage": 136,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|16#28",
-   "lessonId": "g|sec-3|math-pure|en|16",
-   "format": "blank",
-   "prompt": "If y = x^3 - 3x then the two critical points are x = ______",
-   "answer": "1 and -1",
    "generated": true,
    "sourcePage": 136,
    "source": "authored"
@@ -10617,50 +9209,10 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|16#37",
-   "lessonId": "g|sec-3|math-pure|en|16",
-   "format": "blank",
-   "prompt": "The critical point of y = 2x^2 - 8x is x = ______",
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 136,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|16#38",
-   "lessonId": "g|sec-3|math-pure|en|16",
-   "format": "blank",
-   "prompt": "The critical point of y = 3x^2 - 12x is x = ______",
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 136,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|16#39",
    "lessonId": "g|sec-3|math-pure|en|16",
    "format": "blank",
    "prompt": "If y = x^3 on the interval (0, infinity) the function is ______",
-   "answer": "increasing",
-   "generated": true,
-   "sourcePage": 136,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|16#40",
-   "lessonId": "g|sec-3|math-pure|en|16",
-   "format": "blank",
-   "prompt": "If y = x^4 on the interval (0, infinity) the function is ______",
-   "answer": "increasing",
-   "generated": true,
-   "sourcePage": 136,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|16#41",
-   "lessonId": "g|sec-3|math-pure|en|16",
-   "format": "blank",
-   "prompt": "If y = x^5 on the interval (0, infinity) the function is ______",
    "answer": "increasing",
    "generated": true,
    "sourcePage": 136,
@@ -10672,10 +9224,10 @@
    "format": "mcq",
    "prompt": "The function y = x^2 is increasing on:",
    "options": [
-    "(1, infinity)",
     "(0, infinity)",
+    "(-infinity, 0)",
     "R",
-    "(-infinity, 0)"
+    "(1, infinity)"
    ],
    "answer": "(0, infinity)",
    "generated": true,
@@ -10688,10 +9240,10 @@
    "format": "mcq",
    "prompt": "The function y = x^3 is increasing on:",
    "options": [
-    "(0, infinity)",
     "R",
-    "(1, infinity)",
-    "(-infinity, 0)"
+    "(0, infinity)",
+    "(-infinity, 0)",
+    "(1, infinity)"
    ],
    "answer": "R",
    "generated": true,
@@ -10704,9 +9256,9 @@
    "format": "mcq",
    "prompt": "The number of critical points of y = x^2 - 6x is:",
    "options": [
-    "three",
-    "two",
     "one",
+    "two",
+    "three",
     "none"
    ],
    "answer": "one",
@@ -10721,8 +9273,8 @@
    "prompt": "If the first derivative is negative on an interval then the function is:",
    "options": [
     "decreasing",
-    "constant",
     "increasing",
+    "constant",
     "none"
    ],
    "answer": "decreasing",
@@ -10736,28 +9288,12 @@
    "format": "mcq",
    "prompt": "The critical point of y = x^2 + 4x is:",
    "options": [
-    "x = 4",
     "x = -2",
     "2 = x",
+    "x = 4",
     "x = 0"
    ],
    "answer": "x = -2",
-   "generated": true,
-   "sourcePage": 136,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|16#47",
-   "lessonId": "g|sec-3|math-pure|en|16",
-   "format": "mcq",
-   "prompt": "The function y = -x^2 is increasing on:",
-   "options": [
-    "R",
-    "(-infinity, 0)",
-    "(0, infinity)",
-    "(1, infinity)"
-   ],
-   "answer": "(-infinity, 0)",
    "generated": true,
    "sourcePage": 136,
    "source": "authored"
@@ -10862,10 +9398,10 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
-    "-4",
+    "-6",
     "-3",
-    "-5",
-    "-6"
+    "-4",
+    "-5"
    ]
   },
   {
@@ -10878,10 +9414,10 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
+    "-1",
     "-2",
     "-3",
-    "-4",
-    "-1"
+    "-4"
    ]
   },
   {
@@ -10904,10 +9440,10 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
-    "-3",
     "-4",
     "-5",
-    "-2"
+    "-2",
+    "-3"
    ]
   },
   {
@@ -10930,10 +9466,10 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
-    "-19",
-    "-17",
     "-16",
-    "-18"
+    "-17",
+    "-18",
+    "-19"
    ]
   },
   {
@@ -10956,10 +9492,10 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
+    "-6",
     "-7",
-    "-5",
     "-4",
-    "-6"
+    "-5"
    ]
   },
   {
@@ -11068,10 +9604,10 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
-    "-17",
     "-16",
-    "-19",
-    "-18"
+    "-17",
+    "-18",
+    "-19"
    ]
   },
   {
@@ -11094,10 +9630,10 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
-    "-54",
-    "-55",
+    "-56",
     "-57",
-    "-56"
+    "-54",
+    "-55"
    ]
   },
   {
@@ -11120,10 +9656,10 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
-    "-6",
-    "-7",
+    "-4",
     "-5",
-    "-4"
+    "-6",
+    "-7"
    ]
   },
   {
@@ -11136,10 +9672,10 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
-    "-7",
-    "-4",
+    "-5",
     "-6",
-    "-5"
+    "-7",
+    "-4"
    ]
   },
   {
@@ -11153,8 +9689,8 @@
    "source": "authored",
    "options": [
     "-18",
-    "-16",
     "-19",
+    "-16",
     "-17"
    ]
   },
@@ -11169,22 +9705,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|17#32",
-   "lessonId": "g|sec-3|math-pure|en|17",
-   "format": "mcq",
-   "prompt": "The minimum value of y = x^2 + 4x + 0 equals ______",
-   "answer": "-4",
-   "generated": true,
-   "sourcePage": 140,
-   "source": "authored",
-   "options": [
-    "-7",
-    "-5",
-    "-6",
-    "-4"
-   ]
-  },
-  {
    "id": "g|sec-3|math-pure|en|17#33",
    "lessonId": "g|sec-3|math-pure|en|17",
    "format": "mcq",
@@ -11194,10 +9714,10 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
-    "-25",
+    "-26",
     "-27",
     "-28",
-    "-26"
+    "-25"
    ]
   },
   {
@@ -11226,10 +9746,10 @@
    "format": "mcq",
    "prompt": "The function y = x^3 - 3x has:",
    "options": [
-    "a local maximum only",
+    "a local maximum and a local minimum",
     "a local minimum only",
-    "no critical points",
-    "a local maximum and a local minimum"
+    "a local maximum only",
+    "no critical points"
    ],
    "answer": "a local maximum and a local minimum",
    "generated": true,
@@ -11242,10 +9762,10 @@
    "format": "mcq",
    "prompt": "If the second derivative at a critical point is positive then the function has there:",
    "options": [
-    "an inflection point",
     "a minimum",
-    "nothing",
-    "a maximum"
+    "a maximum",
+    "an inflection point",
+    "nothing"
    ],
    "answer": "a minimum",
    "generated": true,
@@ -11258,10 +9778,10 @@
    "format": "mcq",
    "prompt": "The maximum value of y = -x^2 + 6x equals:",
    "options": [
+    "9",
     "3",
-    "6",
     "0",
-    "9"
+    "6"
    ],
    "answer": "9",
    "generated": true,
@@ -11274,9 +9794,9 @@
    "format": "mcq",
    "prompt": "A critical point at which the second derivative vanishes needs:",
    "options": [
-    "nothing",
     "a study of the sign of the first derivative",
     "integration",
+    "nothing",
     "the third derivative only"
    ],
    "answer": "a study of the sign of the first derivative",
@@ -11313,22 +9833,6 @@
    "generated": true,
    "sourcePage": 140,
    "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|17#45",
-   "lessonId": "g|sec-3|math-pure|en|17",
-   "format": "mcq",
-   "prompt": "The minimum value of y = x^2 - 10x + 0 equals ______",
-   "answer": "-25",
-   "generated": true,
-   "sourcePage": 140,
-   "source": "authored",
-   "options": [
-    "-27",
-    "-26",
-    "-28",
-    "-25"
-   ]
   },
   {
    "id": "g|sec-3|math-pure|en|18#1",
@@ -11385,26 +9889,6 @@
    "lessonId": "g|sec-3|math-pure|en|18",
    "format": "blank",
    "prompt": "The function y = x^3 is ______",
-   "answer": "odd",
-   "generated": true,
-   "sourcePage": 146,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|18#7",
-   "lessonId": "g|sec-3|math-pure|en|18",
-   "format": "blank",
-   "prompt": "The function y = x^4 is ______",
-   "answer": "even",
-   "generated": true,
-   "sourcePage": 146,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|18#8",
-   "lessonId": "g|sec-3|math-pure|en|18",
-   "format": "blank",
-   "prompt": "The function y = x^5 is ______",
    "answer": "odd",
    "generated": true,
    "sourcePage": 146,
@@ -11471,26 +9955,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|18#15",
-   "lessonId": "g|sec-3|math-pure|en|18",
-   "format": "blank",
-   "prompt": "The function y = x^3 - 3x has a point of inflection at x = ______",
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 146,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|18#16",
-   "lessonId": "g|sec-3|math-pure|en|18",
-   "format": "blank",
-   "prompt": "The function y = x^4 has a point of inflection at x = ______",
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 146,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|18#17",
    "lessonId": "g|sec-3|math-pure|en|18",
    "format": "mcq",
@@ -11502,8 +9966,8 @@
    "options": [
     "-2",
     "-3",
-    "-1",
-    "-4"
+    "-4",
+    "-1"
    ]
   },
   {
@@ -11526,10 +9990,10 @@
    "sourcePage": 146,
    "source": "authored",
    "options": [
-    "-2x",
+    "-4x",
     "-x",
-    "-3x",
-    "-4x"
+    "-2x",
+    "-3x"
    ]
   },
   {
@@ -11548,56 +10012,6 @@
    "format": "blank",
    "prompt": "If f(-x) = f(x) the function is ______",
    "answer": "even",
-   "generated": true,
-   "sourcePage": 146,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|18#22",
-   "lessonId": "g|sec-3|math-pure|en|18",
-   "format": "blank",
-   "prompt": "If f(-x) = -f(x) the function is ______",
-   "answer": "odd",
-   "generated": true,
-   "sourcePage": 146,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|18#23",
-   "lessonId": "g|sec-3|math-pure|en|18",
-   "format": "blank",
-   "prompt": "The function y = x^6 is ______",
-   "answer": "even",
-   "generated": true,
-   "sourcePage": 146,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|18#24",
-   "lessonId": "g|sec-3|math-pure|en|18",
-   "format": "blank",
-   "prompt": "The function y = x^7 is ______",
-   "answer": "odd",
-   "generated": true,
-   "sourcePage": 146,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|18#25",
-   "lessonId": "g|sec-3|math-pure|en|18",
-   "format": "blank",
-   "prompt": "The function y = x^8 is ______",
-   "answer": "even",
-   "generated": true,
-   "sourcePage": 146,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|18#26",
-   "lessonId": "g|sec-3|math-pure|en|18",
-   "format": "blank",
-   "prompt": "The function y = x^9 is ______",
-   "answer": "odd",
    "generated": true,
    "sourcePage": 146,
    "source": "authored"
@@ -11622,10 +10036,10 @@
    "sourcePage": 146,
    "source": "authored",
    "options": [
-    "-4",
     "-1",
     "-2",
-    "-3"
+    "-3",
+    "-4"
    ]
   },
   {
@@ -11643,16 +10057,6 @@
    "lessonId": "g|sec-3|math-pure|en|18",
    "format": "blank",
    "prompt": "The function y = x^3 + x + 0 cuts the y-axis at ______",
-   "answer": "(0)",
-   "generated": true,
-   "sourcePage": 146,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|18#31",
-   "lessonId": "g|sec-3|math-pure|en|18",
-   "format": "blank",
-   "prompt": "The function y = x^3 + 4x + 0 cuts the y-axis at ______",
    "answer": "(0)",
    "generated": true,
    "sourcePage": 146,
@@ -11709,25 +10113,15 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|18#37",
-   "lessonId": "g|sec-3|math-pure|en|18",
-   "format": "blank",
-   "prompt": "The product of the x-intercepts of y = x^2 - 8x + 6 equals ______",
-   "answer": "6",
-   "generated": true,
-   "sourcePage": 146,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|18#38",
    "lessonId": "g|sec-3|math-pure|en|18",
    "format": "mcq",
    "prompt": "The point of inflection of y = x^3 is at:",
    "options": [
     "x = 0",
+    "1 = x",
     "x = -1",
-    "none",
-    "1 = x"
+    "none"
    ],
    "answer": "x = 0",
    "generated": true,
@@ -11740,10 +10134,10 @@
    "format": "mcq",
    "prompt": "The function y = x^2 - 1 is symmetric about:",
    "options": [
-    "the origin",
     "the y-axis",
-    "nothing",
-    "the x-axis"
+    "the origin",
+    "the x-axis",
+    "nothing"
    ],
    "answer": "the y-axis",
    "generated": true,
@@ -11756,10 +10150,10 @@
    "format": "mcq",
    "prompt": "The function y = x^3 is symmetric about:",
    "options": [
-    "the y-axis",
     "the origin",
-    "nothing",
-    "the x-axis"
+    "the y-axis",
+    "the x-axis",
+    "nothing"
    ],
    "answer": "the origin",
    "generated": true,
@@ -11772,10 +10166,10 @@
    "format": "mcq",
    "prompt": "The curve is concave down when the second derivative is:",
    "options": [
-    "zero",
-    "undefined",
     "negative",
-    "positive"
+    "positive",
+    "zero",
+    "undefined"
    ],
    "answer": "negative",
    "generated": true,
@@ -11788,9 +10182,9 @@
    "format": "mcq",
    "prompt": "The number of points of inflection a quadratic function can have is:",
    "options": [
-    "two",
-    "one",
     "zero",
+    "one",
+    "two",
     "three"
    ],
    "answer": "zero",
@@ -11824,16 +10218,6 @@
    "format": "open",
    "prompt": "Study the curve y = x^3 - 3x in terms of symmetry, intercepts and points of inflection.",
    "answer": "The function is odd so it is symmetric about the origin; it cuts the x-axis at x = 0 and +-sqrt3; y-double-prime = 6x so the point of inflection is at x = 0.",
-   "generated": true,
-   "sourcePage": 146,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|18#46",
-   "lessonId": "g|sec-3|math-pure|en|18",
-   "format": "blank",
-   "prompt": "The function y = x^3 + 1x + 0 cuts the y-axis at ______",
-   "answer": "(0)",
    "generated": true,
    "sourcePage": 146,
    "source": "authored"
@@ -12274,10 +10658,10 @@
    "format": "mcq",
    "prompt": "The largest area of a rectangle with perimeter 16 equals:",
    "options": [
-    "64",
     "16",
-    "8",
-    "32"
+    "32",
+    "64",
+    "8"
    ],
    "answer": "16",
    "generated": true,
@@ -12290,10 +10674,10 @@
    "format": "mcq",
    "prompt": "The shape that gives the least perimeter for a given area:",
    "options": [
-    "the rectangle",
-    "the circle",
     "the square",
-    "the triangle"
+    "the rectangle",
+    "the triangle",
+    "the circle"
    ],
    "answer": "the square",
    "generated": true,
@@ -12306,10 +10690,10 @@
    "format": "mcq",
    "prompt": "If the sum of two numbers is 8 then their largest product is:",
    "options": [
-    "12",
     "16",
-    "64",
-    "15"
+    "15",
+    "12",
+    "64"
    ],
    "answer": "16",
    "generated": true,
@@ -12412,10 +10796,10 @@
    "sourcePage": 164,
    "source": "authored",
    "options": [
+    "-2e^(-x) + c",
     "-3e^(-x) + c",
-    "-e^(-x) + c",
     "-4e^(-x) + c",
-    "-2e^(-x) + c"
+    "-e^(-x) + c"
    ]
   },
   {
@@ -12518,10 +10902,10 @@
    "sourcePage": 164,
    "source": "authored",
    "options": [
-    "-4/x + c",
     "-1/x + c",
     "-2/x + c",
-    "-3/x + c"
+    "-3/x + c",
+    "-4/x + c"
    ]
   },
   {
@@ -12795,16 +11179,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|20#46",
-   "lessonId": "g|sec-3|math-pure|en|20",
-   "format": "blank",
-   "prompt": "The integral of x/(x^2 + 1) equals ______",
-   "answer": "1/2 ln (x^2 + 1) + c",
-   "generated": true,
-   "sourcePage": 164,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|20#47",
    "lessonId": "g|sec-3|math-pure|en|20",
    "format": "blank",
@@ -12840,9 +11214,9 @@
    "format": "mcq",
    "prompt": "The integral of 1/x equals:",
    "options": [
-    "-1/x + c",
-    "1/x^2 + c",
     "ln |x| + c",
+    "1/x^2 + c",
+    "-1/x + c",
     "x + c"
    ],
    "answer": "ln |x| + c",
@@ -12856,10 +11230,10 @@
    "format": "mcq",
    "prompt": "The integral of 2^x equals:",
    "options": [
+    "2^x/ln 2 + c",
     "2^x + c",
-    "3^x ln 2 + c",
     "x 2^x + c",
-    "2^x/ln 2 + c"
+    "3^x ln 2 + c"
    ],
    "answer": "2^x/ln 2 + c",
    "generated": true,
@@ -12872,10 +11246,10 @@
    "format": "mcq",
    "prompt": "The integral of e^(5x) equals:",
    "options": [
-    "e^(5x) + c",
-    "e^(5x)/5x + c",
+    "e^(5x)/5 + c",
     "5e^(5x) + c",
-    "e^(5x)/5 + c"
+    "e^(5x) + c",
+    "e^(5x)/5x + c"
    ],
    "answer": "e^(5x)/5 + c",
    "generated": true,
@@ -12890,8 +11264,8 @@
    "options": [
     "x^3 + c",
     "6x + c",
-    "x^2 + c",
-    "3x^3 + c"
+    "3x^3 + c",
+    "x^2 + c"
    ],
    "answer": "x^3 + c",
    "generated": true,
@@ -12924,26 +11298,6 @@
    "format": "open",
    "prompt": "Find the integral of (2x + 1)/(x^2 + x + 1).",
    "answer": "The derivative of the denominator is 2x + 1, so the integral is ln |x^2 + x + 1| + c.",
-   "generated": true,
-   "sourcePage": 164,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|20#58",
-   "lessonId": "g|sec-3|math-pure|en|20",
-   "format": "blank",
-   "prompt": "The integral of 1x^5 equals ______",
-   "answer": "1/6x^6 + c",
-   "generated": true,
-   "sourcePage": 164,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|20#59",
-   "lessonId": "g|sec-3|math-pure|en|20",
-   "format": "blank",
-   "prompt": "The integral of 1x/(x^2 + 1) equals ______",
-   "answer": "1/2 ln (x^2 + 1) + c",
    "generated": true,
    "sourcePage": 164,
    "source": "authored"
@@ -13000,8 +11354,8 @@
    "options": [
     "-2x cos x + sin x + c",
     "-3x cos x + sin x + c",
-    "-x cos x + cos x + c",
-    "-x cos x + sin x + c"
+    "-x cos x + sin x + c",
+    "-x cos x + cos x + c"
    ]
   },
   {
@@ -13140,10 +11494,10 @@
    "sourcePage": 170,
    "source": "authored",
    "options": [
-    "-cos 2x/2 + c",
+    "-cos 3x/2 + c",
     "-cos 2x/3 + c",
     "-cos 4x/2 + c",
-    "-cos 3x/2 + c"
+    "-cos 2x/2 + c"
    ]
   },
   {
@@ -13157,8 +11511,8 @@
    "source": "authored",
    "options": [
     "-cos 4x/5 + c",
-    "-cos 4x/4 + c",
     "-cos 6x/4 + c",
+    "-cos 4x/4 + c",
     "-cos 5x/4 + c"
    ]
   },
@@ -13173,9 +11527,9 @@
    "source": "authored",
    "options": [
     "-cos 7x/5 + c",
+    "-cos 5x/5 + c",
     "-cos 6x/5 + c",
-    "-cos 5x/6 + c",
-    "-cos 5x/5 + c"
+    "-cos 5x/6 + c"
    ]
   },
   {
@@ -13188,10 +11542,10 @@
    "sourcePage": 170,
    "source": "authored",
    "options": [
+    "-cos 6x/6 + c",
     "-cos 7x/6 + c",
-    "-cos 8x/6 + c",
     "-cos 6x/7 + c",
-    "-cos 6x/6 + c"
+    "-cos 8x/6 + c"
    ]
   },
   {
@@ -13256,16 +11610,6 @@
    "format": "blank",
    "prompt": "The integral of cos 7x dx equals ______",
    "answer": "sin 7x/7 + c",
-   "generated": true,
-   "sourcePage": 170,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|21#31",
-   "lessonId": "g|sec-3|math-pure|en|21",
-   "format": "blank",
-   "prompt": "The integral of (2x + 1)^3 dx equals ______",
-   "answer": "(2x + 1)^4/8 + c",
    "generated": true,
    "sourcePage": 170,
    "source": "authored"
@@ -13408,8 +11752,8 @@
    "options": [
     "(x - 1)e^x + c",
     "x e^x + c",
-    "(x + 2)e^x + c",
-    "e^x + c"
+    "e^x + c",
+    "(x + 2)e^x + c"
    ],
    "answer": "(x - 1)e^x + c",
    "generated": true,
@@ -13422,10 +11766,10 @@
    "format": "mcq",
    "prompt": "The integral of ln x dx equals:",
    "options": [
-    "ln x + c",
-    "x ln x + c",
     "x ln x - x + c",
-    "1/x + c"
+    "x ln x + c",
+    "1/x + c",
+    "ln x + c"
    ],
    "answer": "x ln x - x + c",
    "generated": true,
@@ -13438,10 +11782,10 @@
    "format": "mcq",
    "prompt": "Integration by substitution is used when the integral has the form:",
    "options": [
-    "the sum of two functions",
-    "always a fraction",
     "f(g(x)) g-prime(x)",
-    "the product of any two functions"
+    "the product of any two functions",
+    "the sum of two functions",
+    "always a fraction"
    ],
    "answer": "f(g(x)) g-prime(x)",
    "generated": true,
@@ -13454,10 +11798,10 @@
    "format": "mcq",
    "prompt": "The integral of x cos x dx equals:",
    "options": [
-    "-x cos x + c",
-    "sin x + c",
+    "x sin x + cos x + c",
     "x cos x + sin x + c",
-    "x sin x + cos x + c"
+    "-x cos x + c",
+    "sin x + c"
    ],
    "answer": "x sin x + cos x + c",
    "generated": true,
@@ -13765,31 +12109,11 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|22#28",
-   "lessonId": "g|sec-3|math-pure|en|22",
-   "format": "blank",
-   "prompt": "The value of the definite integral of (3x^2) from 0 to 1 equals ______",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 180,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|22#29",
    "lessonId": "g|sec-3|math-pure|en|22",
    "format": "blank",
    "prompt": "The value of the definite integral of (3x^2) from 1 to 2 equals ______",
    "answer": "7",
-   "generated": true,
-   "sourcePage": 180,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|22#30",
-   "lessonId": "g|sec-3|math-pure|en|22",
-   "format": "blank",
-   "prompt": "The value of the definite integral of (4x^3) from 0 to 1 equals ______",
-   "answer": "1",
    "generated": true,
    "sourcePage": 180,
    "source": "authored"
@@ -13860,10 +12184,10 @@
    "format": "mcq",
    "prompt": "The integral of x^2 from 0 to 3 equals:",
    "options": [
-    "27",
-    "6",
+    "9",
     "3",
-    "9"
+    "27",
+    "6"
    ],
    "answer": "9",
    "generated": true,
@@ -13876,10 +12200,10 @@
    "format": "mcq",
    "prompt": "The definite integral of the constant 5 from 1 to 4 equals:",
    "options": [
-    "3",
-    "5",
     "15",
-    "20"
+    "5",
+    "20",
+    "3"
    ],
    "answer": "15",
    "generated": true,
@@ -13892,10 +12216,10 @@
    "format": "mcq",
    "prompt": "The integral of x from -1 to 1 equals:",
    "options": [
-    "1",
     "0",
-    "-2",
-    "3"
+    "1",
+    "3",
+    "-2"
    ],
    "answer": "0",
    "generated": true,
@@ -13909,8 +12233,8 @@
    "prompt": "The value of the integral of 2x from 1 to 3 equals:",
    "options": [
     "8",
-    "6",
     "4",
+    "6",
     "9"
    ],
    "answer": "8",
@@ -14109,26 +12433,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|23#17",
-   "lessonId": "g|sec-3|math-pure|en|23",
-   "format": "blank",
-   "prompt": "The area under y = 2x from 0 to 3 equals ______",
-   "answer": "9",
-   "generated": true,
-   "sourcePage": 187,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|23#18",
-   "lessonId": "g|sec-3|math-pure|en|23",
-   "format": "blank",
-   "prompt": "The area under y = x + 1 from 0 to 2 equals ______",
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 187,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|23#19",
    "lessonId": "g|sec-3|math-pure|en|23",
    "format": "blank",
@@ -14209,16 +12513,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|en|23#27",
-   "lessonId": "g|sec-3|math-pure|en|23",
-   "format": "blank",
-   "prompt": "The area under the curve y = 1 + x between x = 0 and x = 2 equals ______",
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 187,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|en|23#28",
    "lessonId": "g|sec-3|math-pure|en|23",
    "format": "blank",
@@ -14275,9 +12569,9 @@
    "prompt": "The area under y = x^2 from 0 to 2 equals:",
    "options": [
     "8/3",
-    "8",
+    "4",
     "2",
-    "4"
+    "8"
    ],
    "answer": "8/3",
    "generated": true,
@@ -14290,10 +12584,10 @@
    "format": "mcq",
    "prompt": "The area enclosed between y = x and y = x^2 equals:",
    "options": [
-    "1/3",
+    "1/6",
     "1/2",
-    "1",
-    "1/6"
+    "1/3",
+    "1"
    ],
    "answer": "1/6",
    "generated": true,
@@ -14306,9 +12600,9 @@
    "format": "mcq",
    "prompt": "The area under y = 2 from 0 to 3 equals:",
    "options": [
+    "6",
     "3",
     "9",
-    "6",
     "2"
    ],
    "answer": "6",
@@ -14322,10 +12616,10 @@
    "format": "mcq",
    "prompt": "If the integral is negative then the area is:",
    "options": [
-    "undefined",
     "taken as an absolute value",
+    "negative",
     "zero",
-    "negative"
+    "undefined"
    ],
    "answer": "taken as an absolute value",
    "generated": true,
@@ -14338,10 +12632,10 @@
    "format": "mcq",
    "prompt": "The area under y = x from 1 to 3 equals:",
    "options": [
+    "4",
     "2",
-    "3",
     "9",
-    "4"
+    "3"
    ],
    "answer": "4",
    "generated": true,
@@ -14387,38 +12681,28 @@
    "generated": true,
    "sourcePage": 188,
    "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|en|23#42",
-   "lessonId": "g|sec-3|math-pure|en|23",
-   "format": "blank",
-   "prompt": "The area under the curve y = 3 + -1x^2 between x = 0 and x = 2 equals ______",
-   "answer": "10/3",
-   "generated": true,
-   "sourcePage": 187,
-   "source": "authored"
   }
  ],
  "perLesson": [
   {
    "lessonId": "g|sec-3|math-pure|en|0",
    "title": "1 - 1 Binomial theorem for integer positive power",
-   "count": 75
+   "count": 78
   },
   {
    "lessonId": "g|sec-3|math-pure|en|1",
    "title": "1 - 2 Finding the term containing x^k in the expansion of binomial",
-   "count": 78
+   "count": 54
   },
   {
    "lessonId": "g|sec-3|math-pure|en|2",
    "title": "1 - 3 Ratio between two consecutive terms of the Binomial expansion",
-   "count": 70
+   "count": 47
   },
   {
    "lessonId": "g|sec-3|math-pure|en|3",
    "title": "2 - 1 The trigonometric form of a complex number",
-   "count": 60
+   "count": 58
   },
   {
    "lessonId": "g|sec-3|math-pure|en|4",
@@ -14428,12 +12712,12 @@
   {
    "lessonId": "g|sec-3|math-pure|en|5",
    "title": "2 - 3 The cubic roots of unity",
-   "count": 59
+   "count": 34
   },
   {
    "lessonId": "g|sec-3|math-pure|en|6",
    "title": "3 - 1 The 3D orthogonal coordinate system",
-   "count": 49
+   "count": 47
   },
   {
    "lessonId": "g|sec-3|math-pure|en|7",
@@ -14443,12 +12727,12 @@
   {
    "lessonId": "g|sec-3|math-pure|en|8",
    "title": "3 - 3 Vector multiplication",
-   "count": 68
+   "count": 66
   },
   {
    "lessonId": "g|sec-3|math-pure|en|9",
    "title": "4 - 1 The equation of a straight line in space.",
-   "count": 44
+   "count": 46
   },
   {
    "lessonId": "g|sec-3|math-pure|en|10",
@@ -14463,52 +12747,52 @@
   {
    "lessonId": "g|sec-3|math-pure|en|12",
    "title": "1 - 1 Implicit and parametric differentiation",
-   "count": 43
+   "count": 36
   },
   {
    "lessonId": "g|sec-3|math-pure|en|13",
    "title": "1 - 2 Heigher devivatives of the function",
-   "count": 45
+   "count": 43
   },
   {
    "lessonId": "g|sec-3|math-pure|en|14",
    "title": "1 - 3 Derivatives of the exponential and logarithmic functions",
-   "count": 52
+   "count": 54
   },
   {
    "lessonId": "g|sec-3|math-pure|en|15",
    "title": "1 - 4 Related time rates",
-   "count": 44
+   "count": 46
   },
   {
    "lessonId": "g|sec-3|math-pure|en|16",
    "title": "2 - 1 Increasing and decreasing of the functions.",
-   "count": 48
+   "count": 40
   },
   {
    "lessonId": "g|sec-3|math-pure|en|17",
    "title": "2 - 2 Maximum and minimum values",
-   "count": 40
+   "count": 41
   },
   {
    "lessonId": "g|sec-3|math-pure|en|18",
    "title": "2 - 3 Study curves",
-   "count": 43
+   "count": 34
   },
   {
    "lessonId": "g|sec-3|math-pure|en|19",
    "title": "2 - 4 Applications on maximum and minimum values.",
-   "count": 48
+   "count": 50
   },
   {
    "lessonId": "g|sec-3|math-pure|en|20",
    "title": "3 - 1 Integration of the exponential and logarithmic functions.",
-   "count": 53
+   "count": 52
   },
   {
    "lessonId": "g|sec-3|math-pure|en|21",
    "title": "3 - 2 Methods of integration.",
-   "count": 45
+   "count": 47
   },
   {
    "lessonId": "g|sec-3|math-pure|en|22",
@@ -14518,7 +12802,7 @@
   {
    "lessonId": "g|sec-3|math-pure|en|23",
    "title": "3 - 4 Application on definite integral.",
-   "count": 39
+   "count": 38
   }
  ],
  "lessons": [

@@ -33,16 +33,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|0#4",
-   "lessonId": "g|sec-3|math-pure|fr|0",
-   "format": "blank",
-   "prompt": "Dans le développement de (x + y)^n, les puissances de y sont rangées dans l'ordre ______",
-   "answer": "croissant",
-   "generated": true,
-   "sourcePage": 4,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|0#5",
    "lessonId": "g|sec-3|math-pure|fr|0",
    "format": "blank",
@@ -219,8 +209,8 @@
    "prompt": "Les rangs des deux termes du milieu du développement de (x + y)^9 sont:",
    "options": [
     "4 et 5",
-    "5 et 7",
     "5 et 6",
+    "5 et 7",
     "4 et 6"
    ],
    "answer": "5 et 6",
@@ -235,9 +225,9 @@
    "prompt": "Le nombre de termes du milieu du développement de (x + y)^14 est:",
    "options": [
     "un",
-    "aucun",
     "deux",
-    "trois"
+    "trois",
+    "aucun"
    ],
    "answer": "un",
    "generated": true,
@@ -250,10 +240,10 @@
    "format": "mcq",
    "prompt": "Dans le développement de (x - y)^7 les termes sont:",
    "options": [
-    "tous négatifs",
     "tous positifs",
-    "positifs sauf le premier",
-    "de signes alternés"
+    "tous négatifs",
+    "de signes alternés",
+    "positifs sauf le premier"
    ],
    "answer": "de signes alternés",
    "generated": true,
@@ -266,10 +256,10 @@
    "format": "mcq",
    "prompt": "Le coefficient du troisième terme du développement de (x + y)^8 vaut:",
    "options": [
+    "8",
     "28",
-    "1",
     "56",
-    "8"
+    "1"
    ],
    "answer": "28",
    "generated": true,
@@ -282,10 +272,10 @@
    "format": "mcq",
    "prompt": "Le nombre de termes du développement de (1 + x)^9 vaut:",
    "options": [
+    "9",
     "10",
     "11",
-    "8",
-    "9"
+    "8"
    ],
    "answer": "10",
    "generated": true,
@@ -1328,10 +1318,10 @@
    "format": "mcq",
    "prompt": "Le terme indépendant de x dans le développement de (x^3 + 1/x)^4:",
    "options": [
-    "n'existe pas",
+    "existe et son rang est 2",
     "existe et son rang est 4",
-    "existe et son rang est 1",
-    "existe et son rang est 2"
+    "n'existe pas",
+    "existe et son rang est 1"
    ],
    "answer": "n'existe pas",
    "generated": true,
@@ -1344,10 +1334,10 @@
    "format": "mcq",
    "prompt": "Dans le développement de (x^2 + 1/x)^9 le rang du terme indépendant de x est:",
    "options": [
-    "6",
     "4",
-    "7",
-    "5"
+    "5",
+    "6",
+    "7"
    ],
    "answer": "7",
    "generated": true,
@@ -1361,9 +1351,9 @@
    "prompt": "Si la puissance de x dans le terme général de (x + 1/x)^10 est nulle, alors r vaut:",
    "options": [
     "3",
-    "6",
     "4",
-    "5"
+    "5",
+    "6"
    ],
    "answer": "5",
    "generated": true,
@@ -1516,10 +1506,10 @@
    "format": "mcq",
    "prompt": "Le rapport entre le troisième et le deuxième terme du développement de (x + y)^7 vaut:",
    "options": [
-    "7",
     "3",
+    "6",
     "2",
-    "6"
+    "7"
    ],
    "answer": "3",
    "generated": true,
@@ -1532,10 +1522,10 @@
    "format": "mcq",
    "prompt": "Si le rapport entre un terme et le suivant est supérieur à un alors:",
    "options": [
+    "le terme suivant est plus grand",
     "le premier est plus grand",
     "ils sont égaux",
-    "aucun",
-    "le terme suivant est plus grand"
+    "aucun"
    ],
    "answer": "le terme suivant est plus grand",
    "generated": true,
@@ -1548,10 +1538,10 @@
    "format": "mcq",
    "prompt": "Le rapport entre les coefficients du dernier terme et du terme précédent dans (x + y)^n vaut:",
    "options": [
+    "1/n",
     "n",
-    "1",
     "n - 1",
-    "1/n"
+    "1"
    ],
    "answer": "1/n",
    "generated": true,
@@ -1904,10 +1894,10 @@
    "format": "mcq",
    "prompt": "Le rapport entre les coefficients du cinquième et du quatrième terme de (x + y)^9 vaut:",
    "options": [
-    "6/5",
+    "6/4",
     "5/4",
-    "4/6",
-    "6/4"
+    "6/5",
+    "4/6"
    ],
    "answer": "6/4",
    "generated": true,
@@ -1938,8 +1928,8 @@
    "options": [
     "égaux",
     "le premier plus grand",
-    "l'un est nul",
-    "le second plus grand"
+    "le second plus grand",
+    "l'un est nul"
    ],
    "answer": "égaux",
    "generated": true,
@@ -2113,26 +2103,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|3#12",
-   "lessonId": "g|sec-3|math-pure|fr|3",
-   "format": "blank",
-   "prompt": "Si x < 0 et y > 0 le nombre complexe se trouve dans le ______ quadrant",
-   "answer": "deuxième",
-   "generated": true,
-   "sourcePage": 24,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|3#13",
-   "lessonId": "g|sec-3|math-pure|fr|3",
-   "format": "blank",
-   "prompt": "Si x < 0 et y < 0 le nombre complexe se trouve dans le ______ quadrant",
-   "answer": "troisième",
-   "generated": true,
-   "sourcePage": 24,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|3#15",
    "lessonId": "g|sec-3|math-pure|fr|3",
    "format": "mcq",
@@ -2142,10 +2112,10 @@
    "sourcePage": 24,
    "source": "authored",
    "options": [
-    "-pi/2",
-    "-pi/3",
     "-3pi/4",
-    "-2pi/3"
+    "-pi/2",
+    "-2pi/3",
+    "-pi/3"
    ]
   },
   {
@@ -2219,32 +2189,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|3#24",
-   "lessonId": "g|sec-3|math-pure|fr|3",
-   "format": "blank",
-   "prompt": "L'argument de z = -1 + i vaut ______",
-   "answer": "3pi/4",
-   "generated": true,
-   "sourcePage": 24,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|3#25",
-   "lessonId": "g|sec-3|math-pure|fr|3",
-   "format": "mcq",
-   "prompt": "L'argument de z = -1 - i vaut ______",
-   "answer": "-3pi/4",
-   "generated": true,
-   "sourcePage": 24,
-   "source": "authored",
-   "options": [
-    "-5pi/6",
-    "-2pi/3",
-    "-3pi/4",
-    "-pi/2"
-   ]
-  },
-  {
    "id": "g|sec-3|math-pure|fr|3#26",
    "lessonId": "g|sec-3|math-pure|fr|3",
    "format": "blank",
@@ -2310,10 +2254,10 @@
    "format": "mcq",
    "prompt": "Le module de z = 4 + 3i vaut:",
    "options": [
-    "25",
     "7",
-    "1",
-    "5"
+    "5",
+    "25",
+    "1"
    ],
    "answer": "5",
    "generated": true,
@@ -2342,10 +2286,10 @@
    "format": "mcq",
    "prompt": "Le nombre complexe z = -2 + 2i se trouve dans le:",
    "options": [
-    "quatrième quadrant",
     "premier quadrant",
     "deuxième quadrant",
-    "troisième quadrant"
+    "troisième quadrant",
+    "quatrième quadrant"
    ],
    "answer": "deuxième quadrant",
    "generated": true,
@@ -2359,9 +2303,9 @@
    "prompt": "Si |z| = 3 et |w| = 5 alors |z w| vaut:",
    "options": [
     "8",
+    "15",
     "2",
-    "5/3",
-    "15"
+    "5/3"
    ],
    "answer": "15",
    "generated": true,
@@ -2375,8 +2319,8 @@
    "prompt": "Si l'argument de z est pi/4 et celui de w est pi/3, l'argument de z w est:",
    "options": [
     "7pi/12",
-    "pi/7",
     "pi/14",
+    "pi/7",
     "-pi/12"
    ],
    "answer": "7pi/12",
@@ -2413,102 +2357,6 @@
    "generated": true,
    "sourcePage": 24,
    "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|3#43",
-   "lessonId": "g|sec-3|math-pure|fr|3",
-   "format": "mcq",
-   "prompt": "L'argument principal de z = -1 + -1 i vaut ______",
-   "answer": "-3pi/4",
-   "generated": true,
-   "sourcePage": 24,
-   "source": "authored",
-   "options": [
-    "-2pi/3",
-    "-3pi/4",
-    "-5pi/6",
-    "-pi/2"
-   ]
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|3#44",
-   "lessonId": "g|sec-3|math-pure|fr|3",
-   "format": "mcq",
-   "prompt": "L'argument principal de z = -sqrt3 + -1 i vaut ______",
-   "answer": "-5pi/6",
-   "generated": true,
-   "sourcePage": 24,
-   "source": "authored",
-   "options": [
-    "-3pi/4",
-    "-7pi/6",
-    "-2pi/3",
-    "-5pi/6"
-   ]
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|3#45",
-   "lessonId": "g|sec-3|math-pure|fr|3",
-   "format": "mcq",
-   "prompt": "L'argument principal de z = 1 + -1 i vaut ______",
-   "answer": "-pi/4",
-   "generated": true,
-   "sourcePage": 24,
-   "source": "authored",
-   "options": [
-    "-pi/2",
-    "-pi/4",
-    "-pi/6",
-    "-pi/3"
-   ]
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|3#46",
-   "lessonId": "g|sec-3|math-pure|fr|3",
-   "format": "mcq",
-   "prompt": "L'argument principal de z = sqrt3 + -1 i vaut ______",
-   "answer": "-pi/6",
-   "generated": true,
-   "sourcePage": 24,
-   "source": "authored",
-   "options": [
-    "-pi/3",
-    "-pi/2",
-    "-pi/6",
-    "-pi/4"
-   ]
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|3#47",
-   "lessonId": "g|sec-3|math-pure|fr|3",
-   "format": "mcq",
-   "prompt": "L'argument principal de z = 1 + -sqrt3 i vaut ______",
-   "answer": "-pi/3",
-   "generated": true,
-   "sourcePage": 24,
-   "source": "authored",
-   "options": [
-    "-pi/6",
-    "-pi/2",
-    "-pi/3",
-    "-pi/4"
-   ]
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|3#48",
-   "lessonId": "g|sec-3|math-pure|fr|3",
-   "format": "mcq",
-   "prompt": "L'argument principal de z = -1 + -sqrt3 i vaut ______",
-   "answer": "-2pi/3",
-   "generated": true,
-   "sourcePage": 24,
-   "source": "authored",
-   "options": [
-    "-5pi/6",
-    "-3pi/4",
-    "-2pi/3",
-    "-pi/2"
-   ]
   },
   {
    "id": "g|sec-3|math-pure|fr|3#49",
@@ -2560,10 +2408,10 @@
    "sourcePage": 24,
    "source": "authored",
    "options": [
-    "-3",
     "-4",
+    "-5",
     "-6",
-    "-5"
+    "-3"
    ]
   },
   {
@@ -2576,10 +2424,10 @@
    "sourcePage": 24,
    "source": "authored",
    "options": [
-    "-sqrt(2) + sqrt(3) i",
+    "-sqrt(4) + sqrt(2) i",
     "-sqrt(2) + sqrt(2) i",
     "-sqrt(3) + sqrt(2) i",
-    "-sqrt(4) + sqrt(2) i"
+    "-sqrt(2) + sqrt(3) i"
    ]
   },
   {
@@ -2812,10 +2660,10 @@
    "sourcePage": 36,
    "source": "authored",
    "options": [
-    "-3",
     "-4",
+    "-5",
     "-6",
-    "-5"
+    "-3"
    ]
   },
   {
@@ -2859,8 +2707,8 @@
    "source": "authored",
    "options": [
     "-3 + 2i",
-    "-4 + 2i",
     "-2 + 3i",
+    "-4 + 2i",
     "-2 + 2i"
    ]
   },
@@ -2874,10 +2722,10 @@
    "sourcePage": 36,
    "source": "authored",
    "options": [
-    "-5 - 4i",
-    "-4 - 4i",
+    "-4 - 5i",
     "-6 - 4i",
-    "-4 - 5i"
+    "-4 - 4i",
+    "-5 - 4i"
    ]
   },
   {
@@ -2890,10 +2738,10 @@
    "sourcePage": 36,
    "source": "authored",
    "options": [
-    "-10i",
-    "-9i",
+    "-11i",
     "-8i",
-    "-11i"
+    "-9i",
+    "-10i"
    ]
   },
   {
@@ -2937,16 +2785,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|4#30",
-   "lessonId": "g|sec-3|math-pure|fr|4",
-   "format": "blank",
-   "prompt": "La valeur de (1 + -i)^6 sous forme algébrique vaut ______",
-   "answer": "8i",
-   "generated": true,
-   "sourcePage": 36,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|4#32",
    "lessonId": "g|sec-3|math-pure|fr|4",
    "format": "blank",
@@ -2966,10 +2804,10 @@
    "sourcePage": 36,
    "source": "authored",
    "options": [
-    "-18 + 16i",
+    "-17 + 16i",
     "-16 + 17i",
-    "-16 + 16i",
-    "-17 + 16i"
+    "-18 + 16i",
+    "-16 + 16i"
    ]
   },
   {
@@ -2982,10 +2820,10 @@
    "sourcePage": 36,
    "source": "authored",
    "options": [
-    "-4 + 4i",
+    "-3 + 5i",
     "-5 + 4i",
     "-3 + 4i",
-    "-3 + 5i"
+    "-4 + 4i"
    ]
   },
   {
@@ -3214,10 +3052,10 @@
    "format": "mcq",
    "prompt": "La valeur de (1 + i)^4 vaut:",
    "options": [
-    "4i",
     "-8",
-    "-2i",
-    "-4"
+    "-4",
+    "4i",
+    "-2i"
    ],
    "answer": "-4",
    "generated": true,
@@ -3230,10 +3068,10 @@
    "format": "mcq",
    "prompt": "Le module de (3 + 4i)^2 vaut:",
    "options": [
-    "50",
     "25",
+    "5",
     "7",
-    "5"
+    "50"
    ],
    "answer": "25",
    "generated": true,
@@ -3246,8 +3084,8 @@
    "format": "mcq",
    "prompt": "Le théorème de Moivre sert à:",
    "options": [
-    "additionner deux nombres complexes",
     "élever un nombre complexe à une puissance",
+    "additionner deux nombres complexes",
     "trouver le conjugué",
     "trouver la partie réelle seule"
    ],
@@ -3262,10 +3100,10 @@
    "format": "mcq",
    "prompt": "Le nombre de racines quatrièmes d'un nombre complexe non nul est:",
    "options": [
-    "1",
     "4",
-    "8",
-    "2"
+    "2",
+    "1",
+    "8"
    ],
    "answer": "4",
    "generated": true,
@@ -3279,8 +3117,8 @@
    "prompt": "La forme exponentielle de z = 2(cos π/4 + i sin π/4) est:",
    "options": [
     "2e^(iπ/4)",
-    "e^(iπ/4)",
     "2e^(iπ/2)",
+    "e^(iπ/4)",
     "4e^(iπ/4)"
    ],
    "answer": "2e^(iπ/4)",
@@ -3388,9 +3226,9 @@
    "sourcePage": 42,
    "source": "authored",
    "options": [
-    "-2",
     "-4",
     "-1",
+    "-2",
     "-3"
    ]
   },
@@ -3494,9 +3332,9 @@
    "sourcePage": 42,
    "source": "authored",
    "options": [
+    "-2",
     "-3",
     "-4",
-    "-2",
     "-1"
    ]
   },
@@ -3780,9 +3618,9 @@
    "sourcePage": 42,
    "source": "authored",
    "options": [
+    "-3",
     "-4",
     "-1",
-    "-3",
     "-2"
    ]
   },
@@ -3796,8 +3634,8 @@
    "sourcePage": 42,
    "source": "authored",
    "options": [
-    "-1",
     "-4",
+    "-1",
     "-2",
     "-3"
    ]
@@ -3814,8 +3652,8 @@
    "options": [
     "-1",
     "-2",
-    "-4",
-    "-3"
+    "-3",
+    "-4"
    ]
   },
   {
@@ -3829,9 +3667,9 @@
    "source": "authored",
    "options": [
     "-2",
-    "-1",
+    "-3",
     "-4",
-    "-3"
+    "-1"
    ]
   },
   {
@@ -3844,10 +3682,10 @@
    "sourcePage": 42,
    "source": "authored",
    "options": [
-    "-4",
-    "-2",
     "-3",
-    "-1"
+    "-4",
+    "-1",
+    "-2"
    ]
   },
   {
@@ -3860,9 +3698,9 @@
    "sourcePage": 42,
    "source": "authored",
    "options": [
-    "-2",
-    "-1",
     "-4",
+    "-1",
+    "-2",
     "-3"
    ]
   },
@@ -3902,10 +3740,10 @@
    "format": "mcq",
    "prompt": "Les racines cubiques de l'unité se trouvent sur un cercle de rayon:",
    "options": [
-    "2",
     "1",
     "3",
-    "0"
+    "0",
+    "2"
    ],
    "answer": "1",
    "generated": true,
@@ -3918,10 +3756,10 @@
    "format": "mcq",
    "prompt": "La valeur de 1 + ω + ω2 vaut:",
    "options": [
+    "0",
     "1",
-    "-2",
     "3",
-    "0"
+    "-2"
    ],
    "answer": "0",
    "generated": true,
@@ -3934,10 +3772,10 @@
    "format": "mcq",
    "prompt": "Le nombre de racines cubiques de tout nombre complexe non nul est:",
    "options": [
-    "6",
-    "2",
+    "3",
     "1",
-    "3"
+    "2",
+    "6"
    ],
    "answer": "3",
    "generated": true,
@@ -3950,10 +3788,10 @@
    "format": "mcq",
    "prompt": "Les racines cubiques de 8 sont:",
    "options": [
+    "2, 2ω, 2ω²",
     "2, -2, 2i",
-    "2 seulement",
     "8, 8ω, 8ω²",
-    "2, 2ω, 2ω²"
+    "2 seulement"
    ],
    "answer": "2, 2ω, 2ω²",
    "generated": true,
@@ -3966,10 +3804,10 @@
    "format": "mcq",
    "prompt": "La valeur de (1 + ω)^2 vaut:",
    "options": [
-    "2ω",
+    "ω",
     "ω²",
     "1",
-    "ω"
+    "2ω"
    ],
    "answer": "ω",
    "generated": true,
@@ -4177,16 +4015,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|6#18",
-   "lessonId": "g|sec-3|math-pure|fr|6",
-   "format": "blank",
-   "prompt": "Le cosinus directeur du vecteur (1, 2, 2) avec l'axe des y vaut ______",
-   "answer": "2/3",
-   "generated": true,
-   "sourcePage": 48,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|6#19",
    "lessonId": "g|sec-3|math-pure|fr|6",
    "format": "blank",
@@ -4202,16 +4030,6 @@
    "format": "blank",
    "prompt": "Le vecteur unitaire de l'axe des x est ______",
    "answer": "(1, 0, 0)",
-   "generated": true,
-   "sourcePage": 48,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|6#21",
-   "lessonId": "g|sec-3|math-pure|fr|6",
-   "format": "blank",
-   "prompt": "Le vecteur unitaire de l'axe des z est ______",
-   "answer": "(0, 0, 1)",
    "generated": true,
    "sourcePage": 48,
    "source": "authored"
@@ -4367,16 +4185,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|6#37",
-   "lessonId": "g|sec-3|math-pure|fr|6",
-   "format": "blank",
-   "prompt": "La distance du point (4, 12, 3) à l'origine vaut ______",
-   "answer": "13",
-   "generated": true,
-   "sourcePage": 48,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|6#38",
    "lessonId": "g|sec-3|math-pure|fr|6",
    "format": "blank",
@@ -4394,8 +4202,8 @@
    "options": [
     "2sqrt(3)",
     "3sqrt(2)",
-    "12",
-    "6"
+    "6",
+    "12"
    ],
    "answer": "2sqrt(3)",
    "generated": true,
@@ -4408,10 +4216,10 @@
    "format": "mcq",
    "prompt": "Le point (0, 5, 0) se trouve sur:",
    "options": [
-    "l'origine",
-    "l'axe des z",
+    "l'axe des x",
     "l'axe des y",
-    "l'axe des x"
+    "l'axe des z",
+    "l'origine"
    ],
    "answer": "l'axe des y",
    "generated": true,
@@ -4424,9 +4232,9 @@
    "format": "mcq",
    "prompt": "Le plan d'équation z = 0 est le plan:",
    "options": [
-    "(xOz)",
     "(xOy)",
     "(yOz)",
+    "(xOz)",
     "aucun"
    ],
    "answer": "(xOy)",
@@ -4441,8 +4249,8 @@
    "prompt": "Le nombre de plans coordonnés dans l'espace est:",
    "options": [
     "trois",
-    "un",
     "deux",
+    "un",
     "six"
    ],
    "answer": "trois",
@@ -4641,40 +4449,10 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|7#17",
-   "lessonId": "g|sec-3|math-pure|fr|7",
-   "format": "blank",
-   "prompt": "La norme du vecteur a = (0, 1, 0) vaut ______",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 54,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|7#18",
-   "lessonId": "g|sec-3|math-pure|fr|7",
-   "format": "blank",
-   "prompt": "La norme du vecteur a = (0, 0, 1) vaut ______",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 54,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|7#19",
    "lessonId": "g|sec-3|math-pure|fr|7",
    "format": "blank",
    "prompt": "La norme du vecteur a = (2, 2, 1) vaut ______",
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 54,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|7#20",
-   "lessonId": "g|sec-3|math-pure|fr|7",
-   "format": "blank",
-   "prompt": "La norme du vecteur a = (1, 2, 2) vaut ______",
    "answer": "3",
    "generated": true,
    "sourcePage": 54,
@@ -4751,41 +4529,11 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|7#28",
-   "lessonId": "g|sec-3|math-pure|fr|7",
-   "format": "blank",
-   "prompt": "Le vecteur unitaire de la direction de (0, 3, 4) vaut ______",
-   "answer": "(0, 3/5, 4/5)",
-   "generated": true,
-   "sourcePage": 54,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|7#29",
-   "lessonId": "g|sec-3|math-pure|fr|7",
-   "format": "blank",
-   "prompt": "Le vecteur unitaire de la direction de (1, 2, 2) vaut ______",
-   "answer": "(1/3, 2/3, 2/3)",
-   "generated": true,
-   "sourcePage": 54,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|7#30",
    "lessonId": "g|sec-3|math-pure|fr|7",
    "format": "blank",
    "prompt": "Le vecteur unitaire de la direction de (2, 3, 6) vaut ______",
    "answer": "(2/7, 3/7, 6/7)",
-   "generated": true,
-   "sourcePage": 54,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|7#31",
-   "lessonId": "g|sec-3|math-pure|fr|7",
-   "format": "blank",
-   "prompt": "Le vecteur unitaire de la direction de (3, 0, 4) vaut ______",
-   "answer": "(3/5, 0, 4/5)",
    "generated": true,
    "sourcePage": 54,
    "source": "authored"
@@ -4801,31 +4549,11 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|7#33",
-   "lessonId": "g|sec-3|math-pure|fr|7",
-   "format": "blank",
-   "prompt": "Si a = (1, 2, 3) et b = (3, 2, 1) alors a - b = ______",
-   "answer": "(-2, 0, 2)",
-   "generated": true,
-   "sourcePage": 54,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|7#34",
    "lessonId": "g|sec-3|math-pure|fr|7",
    "format": "blank",
    "prompt": "Si a = (2, -1, 4) et b = (1, 1, 2) alors a + b = ______",
    "answer": "(3, 0, 6)",
-   "generated": true,
-   "sourcePage": 54,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|7#35",
-   "lessonId": "g|sec-3|math-pure|fr|7",
-   "format": "blank",
-   "prompt": "Si a = (2, -1, 4) et b = (1, 1, 2) alors a - b = ______",
-   "answer": "(1, -2, 2)",
    "generated": true,
    "sourcePage": 54,
    "source": "authored"
@@ -4851,31 +4579,11 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|7#39",
-   "lessonId": "g|sec-3|math-pure|fr|7",
-   "format": "blank",
-   "prompt": "Si a = (3, 0, 1) et b = (2, 5, 0) alors a - b = ______",
-   "answer": "(1, -5, 1)",
-   "generated": true,
-   "sourcePage": 54,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|7#40",
    "lessonId": "g|sec-3|math-pure|fr|7",
    "format": "blank",
    "prompt": "Si a = (-1, 2, 1) et b = (1, 1, 1) alors a + b = ______",
    "answer": "(0, 3, 2)",
-   "generated": true,
-   "sourcePage": 54,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|7#41",
-   "lessonId": "g|sec-3|math-pure|fr|7",
-   "format": "blank",
-   "prompt": "Si a = (-1, 2, 1) et b = (1, 1, 1) alors a - b = ______",
-   "answer": "(-2, 1, 0)",
    "generated": true,
    "sourcePage": 54,
    "source": "authored"
@@ -4966,10 +4674,10 @@
    "format": "mcq",
    "prompt": "Les vecteurs (1, 2, 3) et (2, 4, 6) sont:",
    "options": [
-    "de même norme",
+    "colinéaires",
     "orthogonaux",
-    "aucun",
-    "colinéaires"
+    "de même norme",
+    "aucun"
    ],
    "answer": "colinéaires",
    "generated": true,
@@ -4982,28 +4690,12 @@
    "format": "mcq",
    "prompt": "Les vecteurs (1, 0, 0) et (0, 1, 0) sont:",
    "options": [
+    "orthogonaux",
     "colinéaires",
     "égaux",
-    "opposés",
-    "orthogonaux"
+    "opposés"
    ],
    "answer": "orthogonaux",
-   "generated": true,
-   "sourcePage": 54,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|7#52",
-   "lessonId": "g|sec-3|math-pure|fr|7",
-   "format": "mcq",
-   "prompt": "La norme du vecteur (1, 2, 2) vaut:",
-   "options": [
-    "sqrt(5)",
-    "3",
-    "5",
-    "9"
-   ],
-   "answer": "3",
    "generated": true,
    "sourcePage": 54,
    "source": "authored"
@@ -5014,10 +4706,10 @@
    "format": "mcq",
    "prompt": "Les points (1, 2, 3), (2, 4, 6) et (3, 6, 9) sont:",
    "options": [
-    "indéterminés",
-    "confondus",
     "alignés",
-    "formant un triangle"
+    "formant un triangle",
+    "confondus",
+    "indéterminés"
    ],
    "answer": "alignés",
    "generated": true,
@@ -5185,16 +4877,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|8#14",
-   "lessonId": "g|sec-3|math-pure|fr|8",
-   "format": "blank",
-   "prompt": "Si a = (1, 0, 0) et b = (0, 1, 0) alors a x b vaut ______",
-   "answer": "(0, 0, 1)",
-   "generated": true,
-   "sourcePage": 63,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|8#15",
    "lessonId": "g|sec-3|math-pure|fr|8",
    "format": "blank",
@@ -5285,16 +4967,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|8#24",
-   "lessonId": "g|sec-3|math-pure|fr|8",
-   "format": "blank",
-   "prompt": "Si a = (0, 0, 1) et b = (1, 1, 0) alors a . b vaut ______",
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 63,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|8#25",
    "lessonId": "g|sec-3|math-pure|fr|8",
    "format": "blank",
@@ -5320,36 +4992,6 @@
    "format": "blank",
    "prompt": "Si a = (2, 0, 1) et b = (1, 4, 2) alors a . b vaut ______",
    "answer": "4",
-   "generated": true,
-   "sourcePage": 63,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|8#28",
-   "lessonId": "g|sec-3|math-pure|fr|8",
-   "format": "blank",
-   "prompt": "Si a = (1, 0, 0) et b = (0, 0, 1) alors a x b vaut ______",
-   "answer": "(0, -1, 0)",
-   "generated": true,
-   "sourcePage": 63,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|8#29",
-   "lessonId": "g|sec-3|math-pure|fr|8",
-   "format": "blank",
-   "prompt": "Si a = (0, 1, 0) et b = (0, 0, 1) alors a x b vaut ______",
-   "answer": "(1, 0, 0)",
-   "generated": true,
-   "sourcePage": 63,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|8#30",
-   "lessonId": "g|sec-3|math-pure|fr|8",
-   "format": "blank",
-   "prompt": "Si a = (1, 1, 0) et b = (0, 0, 1) alors a x b vaut ______",
-   "answer": "(1, -1, 0)",
    "generated": true,
    "sourcePage": 63,
    "source": "authored"
@@ -5535,16 +5177,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|8#49",
-   "lessonId": "g|sec-3|math-pure|fr|8",
-   "format": "blank",
-   "prompt": "Le cosinus de l'angle entre (1, 1, 0) et (1, 0, 0) vaut ______",
-   "answer": "1/sqrt(2)",
-   "generated": true,
-   "sourcePage": 63,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|8#50",
    "lessonId": "g|sec-3|math-pure|fr|8",
    "format": "blank",
@@ -5590,10 +5222,10 @@
    "format": "mcq",
    "prompt": "L'angle entre (1, 1, 0) et (1, 0, 0) vaut:",
    "options": [
-    "90 degrés",
-    "30 degrés",
     "45 degrés",
-    "60 degrés"
+    "60 degrés",
+    "90 degrés",
+    "30 degrés"
    ],
    "answer": "45 degrés",
    "generated": true,
@@ -5606,10 +5238,10 @@
    "format": "mcq",
    "prompt": "Si a.b = |a||b| alors l'angle entre eux vaut:",
    "options": [
-    "180 degrés",
     "0 degré",
-    "45 degrés",
-    "90 degrés"
+    "90 degrés",
+    "180 degrés",
+    "45 degrés"
    ],
    "answer": "0 degré",
    "generated": true,
@@ -5623,9 +5255,9 @@
    "prompt": "Le produit vectoriel (1, 0, 0) x (0, 1, 0) vaut:",
    "options": [
     "(0, 0, 1)",
-    "(0, 0, 0)",
     "(2, 0, -1)",
-    "(1, 1, 0)"
+    "(1, 1, 0)",
+    "(0, 0, 0)"
    ],
    "answer": "(0, 0, 1)",
    "generated": true,
@@ -5638,10 +5270,10 @@
    "format": "mcq",
    "prompt": "L'aire du triangle construit sur (1, 0, 0) et (0, 1, 0) vaut:",
    "options": [
-    "2",
-    "0",
+    "1/2",
     "1",
-    "1/2"
+    "2",
+    "0"
    ],
    "answer": "1/2",
    "generated": true,
@@ -5899,16 +5531,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|9#23",
-   "lessonId": "g|sec-3|math-pure|fr|9",
-   "format": "blank",
-   "prompt": "L'équation de la droite passant par l'origine et de vecteur directeur (3, 2, 1) est ______",
-   "answer": "x/3 = y/2 = z/1",
-   "generated": true,
-   "sourcePage": 80,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|9#24",
    "lessonId": "g|sec-3|math-pure|fr|9",
    "format": "blank",
@@ -5989,26 +5611,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|9#32",
-   "lessonId": "g|sec-3|math-pure|fr|9",
-   "format": "blank",
-   "prompt": "Le cosinus de l'angle entre deux droites de vecteurs directeurs (1, 1, 1) et (1, 0, 0) vaut ______",
-   "answer": "1/sqrt(3)",
-   "generated": true,
-   "sourcePage": 80,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|9#33",
-   "lessonId": "g|sec-3|math-pure|fr|9",
-   "format": "blank",
-   "prompt": "Le cosinus de l'angle entre deux droites de vecteurs directeurs (2, 1, 2) et (0, 0, 1) vaut ______",
-   "answer": "2/3",
-   "generated": true,
-   "sourcePage": 80,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|9#34",
    "lessonId": "g|sec-3|math-pure|fr|9",
    "format": "blank",
@@ -6054,9 +5656,9 @@
    "format": "mcq",
    "prompt": "La droite (x-1)/2 = (y-2)/3 = (z-3)/4 passe par le point:",
    "options": [
-    "(1, 3, 4)",
-    "(2, 3, 4)",
     "(1, 2, 3)",
+    "(2, 3, 4)",
+    "(1, 3, 4)",
     "(0, 0, 0)"
    ],
    "answer": "(1, 2, 3)",
@@ -6070,10 +5672,10 @@
    "format": "mcq",
    "prompt": "Le vecteur directeur de la droite x = 2, y = 3 est:",
    "options": [
-    "(0, 1, 0)",
     "(0, 0, 1)",
+    "(2, 3, 0)",
     "(1, 0, 0)",
-    "(2, 3, 0)"
+    "(0, 1, 0)"
    ],
    "answer": "(0, 0, 1)",
    "generated": true,
@@ -6086,10 +5688,10 @@
    "format": "mcq",
    "prompt": "Deux droites sont parallèles si:",
    "options": [
-    "elles ont la même longueur",
-    "leurs vecteurs directeurs sont orthogonaux",
     "leurs vecteurs directeurs sont colinéaires",
-    "elles se coupent"
+    "leurs vecteurs directeurs sont orthogonaux",
+    "elles se coupent",
+    "elles ont la même longueur"
    ],
    "answer": "leurs vecteurs directeurs sont colinéaires",
    "generated": true,
@@ -6287,31 +5889,11 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|10#17",
-   "lessonId": "g|sec-3|math-pure|fr|10",
-   "format": "blank",
-   "prompt": "L'équation du plan passant par (1, 1, 1) et perpendiculaire à (3, 2, 1) est ______",
-   "answer": "3x + 2y + z = 6",
-   "generated": true,
-   "sourcePage": 90,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|10#18",
    "lessonId": "g|sec-3|math-pure|fr|10",
    "format": "blank",
    "prompt": "L'équation du plan passant par (1, 0, 0) et perpendiculaire à (1, 0, 0) est ______",
    "answer": "x = 1",
-   "generated": true,
-   "sourcePage": 90,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|10#19",
-   "lessonId": "g|sec-3|math-pure|fr|10",
-   "format": "blank",
-   "prompt": "L'équation du plan passant par (0, 1, 0) et perpendiculaire à (0, 1, 0) est ______",
-   "answer": "y = 1",
    "generated": true,
    "sourcePage": 90,
    "source": "authored"
@@ -6357,16 +5939,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|10#24",
-   "lessonId": "g|sec-3|math-pure|fr|10",
-   "format": "blank",
-   "prompt": "Le plan passant par l'origine et de vecteur normal (0, 1, 0) a pour équation ______",
-   "answer": "y = 5",
-   "generated": true,
-   "sourcePage": 90,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|10#25",
    "lessonId": "g|sec-3|math-pure|fr|10",
    "format": "blank",
@@ -6382,16 +5954,6 @@
    "format": "blank",
    "prompt": "Le plan passant par l'origine et de vecteur normal (1, 2, 2) a pour équation ______",
    "answer": "x + 2y + 2z = 9",
-   "generated": true,
-   "sourcePage": 90,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|10#27",
-   "lessonId": "g|sec-3|math-pure|fr|10",
-   "format": "blank",
-   "prompt": "Le plan passant par l'origine et de vecteur normal (0, 0, 1) a pour équation ______",
-   "answer": "z = 7",
    "generated": true,
    "sourcePage": 90,
    "source": "authored"
@@ -6504,8 +6066,8 @@
    "options": [
     "(1, 1, 0)",
     "(1, 1, 4)",
-    "(0, 0, 1)",
-    "(4, 4, 0)"
+    "(4, 4, 0)",
+    "(0, 0, 1)"
    ],
    "answer": "(1, 1, 0)",
    "generated": true,
@@ -6518,9 +6080,9 @@
    "format": "mcq",
    "prompt": "Les plans x + y + z = 1 et 2x + 2y + 2z = 5 sont:",
    "options": [
-    "sécants à 45 degrés",
-    "perpendiculaires",
     "parallèles",
+    "perpendiculaires",
+    "sécants à 45 degrés",
     "confondus"
    ],
    "answer": "parallèles",
@@ -6534,10 +6096,10 @@
    "format": "mcq",
    "prompt": "Les plans x = 1 et y = 2 sont:",
    "options": [
+    "perpendiculaires",
     "parallèles",
-    "aucun",
     "confondus",
-    "perpendiculaires"
+    "aucun"
    ],
    "answer": "perpendiculaires",
    "generated": true,
@@ -6550,9 +6112,9 @@
    "format": "mcq",
    "prompt": "Une droite perpendiculaire au plan x + y + z = 1 a pour vecteur directeur:",
    "options": [
-    "(0, 0, 1)",
-    "(1, 1, 0)",
     "(1, 1, 1)",
+    "(1, 1, 0)",
+    "(0, 0, 1)",
     "(1, 0, 0)"
    ],
    "answer": "(1, 1, 1)",
@@ -6660,10 +6222,10 @@
    "sourcePage": 104,
    "source": "authored",
    "options": [
-    "-sin x",
-    "-2sin x",
     "-3sin x",
-    "-cos x"
+    "-sin x",
+    "-cos x",
+    "-2sin x"
    ]
   },
   {
@@ -6778,8 +6340,8 @@
    "options": [
     "-1/x^3",
     "-3/x^2",
-    "-2/x^2",
-    "-1/x^2"
+    "-1/x^2",
+    "-2/x^2"
    ]
   },
   {
@@ -6943,16 +6505,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|11#36",
-   "lessonId": "g|sec-3|math-pure|fr|11",
-   "format": "blank",
-   "prompt": "Si f(x) = 3x^2 alors f'(2) vaut ______",
-   "answer": "12",
-   "generated": true,
-   "sourcePage": 104,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|11#37",
    "lessonId": "g|sec-3|math-pure|fr|11",
    "format": "blank",
@@ -7019,9 +6571,9 @@
    "prompt": "La dérivée de x^5 vaut:",
    "options": [
     "5x^4",
+    "4x^5",
     "5x^6",
-    "x^4",
-    "4x^5"
+    "x^4"
    ],
    "answer": "5x^4",
    "generated": true,
@@ -7035,9 +6587,9 @@
    "prompt": "La dérivée de sin x + cos x vaut:",
    "options": [
     "cos x - sin x",
-    "sec^2 x",
     "2cos x",
-    "-sin x - cos x"
+    "-sin x - cos x",
+    "sec^2 x"
    ],
    "answer": "cos x - sin x",
    "generated": true,
@@ -7066,10 +6618,10 @@
    "format": "mcq",
    "prompt": "La pente de la tangente à y = x^2 en x = 3 vaut:",
    "options": [
-    "12",
     "6",
+    "9",
     "3",
-    "9"
+    "12"
    ],
    "answer": "6",
    "generated": true,
@@ -7156,10 +6708,10 @@
    "sourcePage": 108,
    "source": "authored",
    "options": [
-    "-2x/y",
-    "-x/y",
     "-y/x",
-    "-3x/y"
+    "-2x/y",
+    "-3x/y",
+    "-x/y"
    ]
   },
   {
@@ -7172,21 +6724,11 @@
    "sourcePage": 108,
    "source": "authored",
    "options": [
-    "-4/7",
     "-2/3",
-    "-4/5",
-    "-3/4"
+    "-4/7",
+    "-3/4",
+    "-4/5"
    ]
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|12#7",
-   "lessonId": "g|sec-3|math-pure|fr|12",
-   "format": "blank",
-   "prompt": "Si x^2 + y^2 = 25 alors la pente de la tangente en (3, -4) vaut ______",
-   "answer": "3/4",
-   "generated": true,
-   "sourcePage": 108,
-   "source": "authored"
   },
   {
    "id": "g|sec-3|math-pure|fr|12#8",
@@ -7285,9 +6827,9 @@
    "source": "authored",
    "options": [
     "-x/y",
-    "-3x/y",
+    "-y/x",
     "-2x/y",
-    "-y/x"
+    "-3x/y"
    ]
   },
   {
@@ -7316,10 +6858,10 @@
    "sourcePage": 108,
    "source": "authored",
    "options": [
-    "-3x/y",
-    "-y/x",
     "-2x/y",
-    "-x/y"
+    "-3x/y",
+    "-x/y",
+    "-y/x"
    ]
   },
   {
@@ -7332,26 +6874,10 @@
    "sourcePage": 108,
    "source": "authored",
    "options": [
+    "-3x/y",
     "-x/y",
     "-y/x",
-    "-2x/y",
-    "-3x/y"
-   ]
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|12#20",
-   "lessonId": "g|sec-3|math-pure|fr|12",
-   "format": "mcq",
-   "prompt": "Si x^2 + y^2 = 25 alors la pente de la tangente en (4, 3) vaut ______",
-   "answer": "-4/3",
-   "generated": true,
-   "sourcePage": 108,
-   "source": "authored",
-   "options": [
-    "-6/5",
-    "-4/3",
-    "-5/4",
-    "-7/5"
+    "-2x/y"
    ]
   },
   {
@@ -7365,9 +6891,9 @@
    "source": "authored",
    "options": [
     "-7/9",
+    "-5/7",
     "-7/10",
-    "-6/8",
-    "-5/7"
+    "-6/8"
    ]
   },
   {
@@ -7380,26 +6906,10 @@
    "sourcePage": 108,
    "source": "authored",
    "options": [
-    "-6/14",
-    "-5/12",
     "-4/10",
-    "-5/13"
-   ]
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|12#23",
-   "lessonId": "g|sec-3|math-pure|fr|12",
-   "format": "mcq",
-   "prompt": "Si x^2 + y^2 = 100 alors la pente de la tangente en (8, 6) vaut ______",
-   "answer": "-8/6",
-   "generated": true,
-   "sourcePage": 108,
-   "source": "authored",
-   "options": [
-    "-8/6",
-    "-9/7",
-    "-11/8",
-    "-7/5"
+    "-5/13",
+    "-5/12",
+    "-6/14"
    ]
   },
   {
@@ -7488,10 +6998,10 @@
    "format": "mcq",
    "prompt": "dy/dx pour la courbe paramétrique x = t^2, y = t^4 vaut:",
    "options": [
-    "t^2",
-    "4t^3",
     "2t^2",
-    "2t"
+    "2t",
+    "t^2",
+    "4t^3"
    ],
    "answer": "2t^2",
    "generated": true,
@@ -7504,10 +7014,10 @@
    "format": "mcq",
    "prompt": "La pente de la tangente à x^2+y^2=25 en (4, 3) vaut:",
    "options": [
-    "3/5",
+    "-4/3",
     "4/5",
     "-3/4",
-    "-4/3"
+    "3/5"
    ],
    "answer": "-4/3",
    "generated": true,
@@ -7520,10 +7030,10 @@
    "format": "mcq",
    "prompt": "En dérivation implicite, la dérivée de y^3 par rapport à x donne:",
    "options": [
+    "3y^2 dy/dx",
     "3y^2",
-    "3y dy/dx",
     "y^2 dy/dx",
-    "3y^2 dy/dx"
+    "3y dy/dx"
    ],
    "answer": "3y^2 dy/dx",
    "generated": true,
@@ -7657,9 +7167,9 @@
    "source": "authored",
    "options": [
     "-sin x",
-    "-cos x",
+    "-2cos x",
     "-3cos x",
-    "-2cos x"
+    "-cos x"
    ]
   },
   {
@@ -7768,16 +7278,6 @@
    "format": "blank",
    "prompt": "Si y = 4x^2 alors y'' vaut ______",
    "answer": "8",
-   "generated": true,
-   "sourcePage": 113,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|13#21",
-   "lessonId": "g|sec-3|math-pure|fr|13",
-   "format": "blank",
-   "prompt": "Si y = 5x^3 alors y'' vaut ______",
-   "answer": "30x",
    "generated": true,
    "sourcePage": 113,
    "source": "authored"
@@ -7928,10 +7428,10 @@
    "format": "mcq",
    "prompt": "La dérivée seconde de y = x^2 + 3x vaut:",
    "options": [
+    "2",
     "2x + 3",
     "2x",
-    "0",
-    "2"
+    "0"
    ],
    "answer": "2",
    "generated": true,
@@ -7945,9 +7445,9 @@
    "prompt": "La dérivée seconde de y = sin x vaut:",
    "options": [
     "-sin x",
-    "2cos x",
+    "2sin x",
     "cos x",
-    "2sin x"
+    "2cos x"
    ],
    "answer": "-sin x",
    "generated": true,
@@ -7960,10 +7460,10 @@
    "format": "mcq",
    "prompt": "Si y = x^4 alors la dérivée quatrième vaut:",
    "options": [
-    "0",
-    "12x^2",
     "24",
-    "4x^3"
+    "12x^2",
+    "4x^3",
+    "0"
    ],
    "answer": "24",
    "generated": true,
@@ -7976,10 +7476,10 @@
    "format": "mcq",
    "prompt": "Si la dérivée première est positive et la seconde négative, la fonction est:",
    "options": [
-    "constante",
-    "décroissante et concave vers le haut",
     "croissante et concave vers le bas",
-    "croissante et concave vers le haut"
+    "décroissante et concave vers le haut",
+    "croissante et concave vers le haut",
+    "constante"
    ],
    "answer": "croissante et concave vers le bas",
    "generated": true,
@@ -8036,10 +7536,10 @@
    "sourcePage": 117,
    "source": "authored",
    "options": [
-    "-4e^(-x)",
     "-e^(-x)",
+    "-2e^(-x)",
     "-3e^(-x)",
-    "-2e^(-x)"
+    "-4e^(-x)"
    ]
   },
   {
@@ -8168,16 +7668,6 @@
    "format": "blank",
    "prompt": "La dérivée de e^(x^2) vaut ______",
    "answer": "2x e^(x^2)",
-   "generated": true,
-   "sourcePage": 117,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|14#20",
-   "lessonId": "g|sec-3|math-pure|fr|14",
-   "format": "blank",
-   "prompt": "La dérivée de x ln x vaut ______",
-   "answer": "ln x + 1",
    "generated": true,
    "sourcePage": 117,
    "source": "authored"
@@ -8450,26 +7940,10 @@
    "options": [
     "2 e^(2x)",
     "e^(2x)",
-    "e^(2x)/2",
-    "2x e^(2x)"
+    "2x e^(2x)",
+    "e^(2x)/2"
    ],
    "answer": "2 e^(2x)",
-   "generated": true,
-   "sourcePage": 117,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|14#50",
-   "lessonId": "g|sec-3|math-pure|fr|14",
-   "format": "mcq",
-   "prompt": "La dérivée de ln x vaut:",
-   "options": [
-    "x",
-    "1/x^2",
-    "ln x",
-    "1/x"
-   ],
-   "answer": "1/x",
    "generated": true,
    "sourcePage": 117,
    "source": "authored"
@@ -8480,10 +7954,10 @@
    "format": "mcq",
    "prompt": "La dérivée de x e^x vaut:",
    "options": [
-    "x^2 e^x",
     "(x + 1)e^x",
-    "e^x",
-    "x e^x"
+    "x e^x",
+    "x^2 e^x",
+    "e^x"
    ],
    "answer": "(x + 1)e^x",
    "generated": true,
@@ -8497,9 +7971,9 @@
    "prompt": "La dérivée de 3^x vaut:",
    "options": [
     "3^x ln 3",
-    "3 ln 3^x",
     "3^x",
-    "x 3^(x-1)"
+    "x 3^(x-1)",
+    "3 ln 3^x"
    ],
    "answer": "3^x ln 3",
    "generated": true,
@@ -8512,9 +7986,9 @@
    "format": "mcq",
    "prompt": "La dérivée de ln(5x) vaut:",
    "options": [
-    "1/(5x)",
     "1/x",
     "5/x",
+    "1/(5x)",
     "ln 5/x"
    ],
    "answer": "1/x",
@@ -8672,10 +8146,10 @@
    "sourcePage": 128,
    "source": "authored",
    "options": [
-    "-12/5",
-    "-11/5",
     "-9/4",
-    "-7/3"
+    "-11/5",
+    "-7/3",
+    "-12/5"
    ]
   },
   {
@@ -8688,10 +8162,10 @@
    "sourcePage": 128,
    "source": "authored",
    "options": [
-    "-8/3",
     "-11/4",
+    "-10/3",
     "-5/2",
-    "-10/3"
+    "-8/3"
    ]
   },
   {
@@ -8745,26 +8219,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|15#19",
-   "lessonId": "g|sec-3|math-pure|fr|15",
-   "format": "blank",
-   "prompt": "Si A = pi r^2, r = 5 et dr/dt = 2 alors dA/dt vaut ______",
-   "answer": "20 pi",
-   "generated": true,
-   "sourcePage": 128,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|15#20",
-   "lessonId": "g|sec-3|math-pure|fr|15",
-   "format": "blank",
-   "prompt": "Si A = pi r^2, r = 3 et dr/dt = 1 alors dA/dt vaut ______",
-   "answer": "6 pi",
-   "generated": true,
-   "sourcePage": 128,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|15#21",
    "lessonId": "g|sec-3|math-pure|fr|15",
    "format": "blank",
@@ -8785,31 +8239,11 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|15#23",
-   "lessonId": "g|sec-3|math-pure|fr|15",
-   "format": "blank",
-   "prompt": "Si A = pi r^2, r = 2 et dr/dt = 5 alors dA/dt vaut ______",
-   "answer": "20 pi",
-   "generated": true,
-   "sourcePage": 128,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|15#24",
    "lessonId": "g|sec-3|math-pure|fr|15",
    "format": "blank",
    "prompt": "Si V = x^3, x = 4 et dx/dt = 1 alors dV/dt vaut ______",
    "answer": "48",
-   "generated": true,
-   "sourcePage": 128,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|15#25",
-   "lessonId": "g|sec-3|math-pure|fr|15",
-   "format": "blank",
-   "prompt": "Si V = x^3, x = 3 et dx/dt = 2 alors dV/dt vaut ______",
-   "answer": "54",
    "generated": true,
    "sourcePage": 128,
    "source": "authored"
@@ -8825,41 +8259,11 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|15#27",
-   "lessonId": "g|sec-3|math-pure|fr|15",
-   "format": "blank",
-   "prompt": "Si V = x^3, x = 2 et dx/dt = 3 alors dV/dt vaut ______",
-   "answer": "36",
-   "generated": true,
-   "sourcePage": 128,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|15#28",
    "lessonId": "g|sec-3|math-pure|fr|15",
    "format": "blank",
    "prompt": "Si V = x^3, x = 6 et dx/dt = 2 alors dV/dt vaut ______",
    "answer": "216",
-   "generated": true,
-   "sourcePage": 128,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|15#29",
-   "lessonId": "g|sec-3|math-pure|fr|15",
-   "format": "blank",
-   "prompt": "Si V = (4/3) pi r^3, r = 3 et dr/dt = 1 alors dV/dt vaut ______",
-   "answer": "36 pi",
-   "generated": true,
-   "sourcePage": 128,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|15#30",
-   "lessonId": "g|sec-3|math-pure|fr|15",
-   "format": "blank",
-   "prompt": "Si V = (4/3) pi r^3, r = 2 et dr/dt = 3 alors dV/dt vaut ______",
-   "answer": "48 pi",
    "generated": true,
    "sourcePage": 128,
    "source": "authored"
@@ -8930,9 +8334,9 @@
    "format": "mcq",
    "prompt": "Si A = pi r^2, la relation entre dA/dt et dr/dt est:",
    "options": [
+    "dA/dt = 2 pi r dr/dt",
     "dA/dt = pi r dr/dt",
     "dA/dt = 2 pi dr/dt",
-    "dA/dt = 2 pi r dr/dt",
     "dA/dt = pi r^2 dr/dt"
    ],
    "answer": "dA/dt = 2 pi r dr/dt",
@@ -8946,10 +8350,10 @@
    "format": "mcq",
    "prompt": "Si V = x^3 et dV/dt = 27 quand x = 3, alors dx/dt vaut:",
    "options": [
-    "9",
-    "27",
     "1",
-    "3"
+    "3",
+    "9",
+    "27"
    ],
    "answer": "1",
    "generated": true,
@@ -8962,10 +8366,10 @@
    "format": "mcq",
    "prompt": "La vitesse d'un corps est la dérivée par rapport au temps de:",
    "options": [
-    "la masse",
     "la position",
-    "la force",
-    "l'accélération"
+    "l'accélération",
+    "la masse",
+    "la force"
    ],
    "answer": "la position",
    "generated": true,
@@ -9052,9 +8456,9 @@
    "sourcePage": 138,
    "source": "authored",
    "options": [
-    "-3 et 1",
-    "-1 et 2",
     "-2 et 1",
+    "-1 et 2",
+    "-3 et 1",
     "-1 et 1"
    ]
   },
@@ -9150,8 +8554,8 @@
    "options": [
     "-3 et 2",
     "-5 et 1",
-    "-4 et 1",
-    "-3 et 1"
+    "-3 et 1",
+    "-4 et 1"
    ]
   },
   {
@@ -9274,10 +8678,10 @@
    "sourcePage": 138,
    "source": "authored",
    "options": [
+    "-1 et 2",
     "-3 et 1",
-    "-2 et 1",
     "-1 et 1",
-    "-1 et 2"
+    "-2 et 1"
    ]
   },
   {
@@ -9290,9 +8694,9 @@
    "sourcePage": 138,
    "source": "authored",
    "options": [
+    "-4 et 2",
     "-2 et 2",
     "-3 et 2",
-    "-4 et 2",
     "-2 et 3"
    ]
   },
@@ -9306,10 +8710,10 @@
    "sourcePage": 138,
    "source": "authored",
    "options": [
+    "-2 et 2",
     "-3 et 2",
     "-2 et 3",
-    "-4 et 2",
-    "-2 et 2"
+    "-4 et 2"
    ]
   },
   {
@@ -9338,10 +8742,10 @@
    "sourcePage": 138,
    "source": "authored",
    "options": [
-    "-3 et 2",
     "-2 et 3",
+    "-4 et 2",
     "-2 et 2",
-    "-4 et 2"
+    "-3 et 2"
    ]
   },
   {
@@ -9395,31 +8799,15 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|16#36",
-   "lessonId": "g|sec-3|math-pure|fr|16",
-   "format": "mcq",
-   "prompt": "Si f'(x) > 0 sur un intervalle, alors sur cet intervalle f est:",
-   "options": [
-    "croissante",
-    "constante",
-    "décroissante",
-    "nulle"
-   ],
-   "answer": "croissante",
-   "generated": true,
-   "sourcePage": 138,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|16#37",
    "lessonId": "g|sec-3|math-pure|fr|16",
    "format": "mcq",
    "prompt": "La fonction f(x) = x^2 - 4x est décroissante sur:",
    "options": [
-    "R",
-    "]-infini, 4[",
     "]-infini, 2[",
-    "]2, +infini["
+    "]2, +infini[",
+    "R",
+    "]-infini, 4["
    ],
    "answer": "]-infini, 2[",
    "generated": true,
@@ -9432,9 +8820,9 @@
    "format": "mcq",
    "prompt": "La fonction f(x) = x^3 est:",
    "options": [
+    "croissante sur R",
     "décroissante sur R",
     "croissante puis décroissante",
-    "croissante sur R",
     "constante"
    ],
    "answer": "croissante sur R",
@@ -9448,10 +8836,10 @@
    "format": "mcq",
    "prompt": "La fonction ln x est croissante sur:",
    "options": [
-    "[1, +infini[",
     "]0, +infini[",
+    "R",
     "]-infini, 0[",
-    "R"
+    "[1, +infini["
    ],
    "answer": "]0, +infini[",
    "generated": true,
@@ -9509,16 +8897,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|17#3",
-   "lessonId": "g|sec-3|math-pure|fr|17",
-   "format": "blank",
-   "prompt": "Si f'(a) = 0 et f''(a) < 0 alors f admet en a un ______ local",
-   "answer": "maximum",
-   "generated": true,
-   "sourcePage": 142,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|17#4",
    "lessonId": "g|sec-3|math-pure|fr|17",
    "format": "blank",
@@ -9549,8 +8927,8 @@
    "source": "authored",
    "options": [
     "-6",
-    "-4",
     "-7",
+    "-4",
     "-5"
    ]
   },
@@ -9606,8 +8984,8 @@
    "options": [
     "-4",
     "-1",
-    "-3",
-    "-2"
+    "-2",
+    "-3"
    ]
   },
   {
@@ -9641,9 +9019,9 @@
    "source": "authored",
    "options": [
     "-4",
-    "-3",
+    "-5",
     "-2",
-    "-5"
+    "-3"
    ]
   },
   {
@@ -9656,10 +9034,10 @@
    "sourcePage": 142,
    "source": "authored",
    "options": [
-    "-b/(4a)",
     "-b/(5a)",
     "-b/(2a)",
-    "-b/(3a)"
+    "-b/(3a)",
+    "-b/(4a)"
    ]
   },
   {
@@ -9693,16 +9071,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|math-pure|fr|17#19",
-   "lessonId": "g|sec-3|math-pure|fr|17",
-   "format": "blank",
-   "prompt": "Si f'(x) change de négatif à positif en a alors f(a) est un ______",
-   "answer": "minimum local",
-   "generated": true,
-   "sourcePage": 142,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-3|math-pure|fr|17#20",
    "lessonId": "g|sec-3|math-pure|fr|17",
    "format": "blank",
@@ -9724,8 +9092,8 @@
    "options": [
     "-10",
     "-11",
-    "-9",
-    "-12"
+    "-12",
+    "-9"
    ]
   },
   {
@@ -9748,10 +9116,10 @@
    "sourcePage": 142,
    "source": "authored",
    "options": [
-    "-17",
-    "-18",
+    "-19",
     "-16",
-    "-19"
+    "-17",
+    "-18"
    ]
   },
   {
@@ -9774,9 +9142,9 @@
    "sourcePage": 142,
    "source": "authored",
    "options": [
-    "-5",
     "-3",
     "-4",
+    "-5",
     "-2"
    ]
   },
@@ -9790,10 +9158,10 @@
    "sourcePage": 142,
    "source": "authored",
    "options": [
-    "-2",
     "-4",
-    "-3",
-    "-5"
+    "-5",
+    "-2",
+    "-3"
    ]
   },
   {
@@ -9806,9 +9174,9 @@
    "sourcePage": 142,
    "source": "authored",
    "options": [
-    "-5",
     "-7",
     "-4",
+    "-5",
     "-6"
    ]
   },
@@ -9832,10 +9200,10 @@
    "sourcePage": 142,
    "source": "authored",
    "options": [
-    "-12",
+    "-13",
     "-14",
     "-15",
-    "-13"
+    "-12"
    ]
   },
   {
@@ -9858,10 +9226,10 @@
    "sourcePage": 142,
    "source": "authored",
    "options": [
-    "-3",
-    "-5",
     "-6",
-    "-4"
+    "-3",
+    "-4",
+    "-5"
    ]
   },
   {
@@ -9904,10 +9272,10 @@
    "sourcePage": 142,
    "source": "authored",
    "options": [
-    "-8",
-    "-9",
+    "-10",
     "-7",
-    "-10"
+    "-8",
+    "-9"
    ]
   },
   {
@@ -9920,10 +9288,10 @@
    "sourcePage": 142,
    "source": "authored",
    "options": [
-    "-6",
     "-3",
+    "-4",
     "-5",
-    "-4"
+    "-6"
    ]
   },
   {
@@ -9938,8 +9306,8 @@
    "options": [
     "-8",
     "-9",
-    "-7",
-    "-10"
+    "-10",
+    "-7"
    ]
   },
   {
@@ -9968,10 +9336,10 @@
    "format": "mcq",
    "prompt": "Si f'(a) = 0 et f''(a) > 0, alors f admet en a:",
    "options": [
-    "aucun extremum",
     "un minimum local",
     "un maximum local",
-    "un point d'inflexion"
+    "un point d'inflexion",
+    "aucun extremum"
    ],
    "answer": "un minimum local",
    "generated": true,
@@ -9984,9 +9352,9 @@
    "format": "mcq",
    "prompt": "Le minimum de f(x) = x^2 - 4x est:",
    "options": [
+    "-4",
     "0",
     "16",
-    "-4",
     "2"
    ],
    "answer": "-4",
@@ -10000,10 +9368,10 @@
    "format": "mcq",
    "prompt": "Le maximum de f(x) = -x^2 + 6x est:",
    "options": [
+    "9",
     "3",
-    "0",
     "6",
-    "9"
+    "0"
    ],
    "answer": "9",
    "generated": true,
@@ -10016,10 +9384,10 @@
    "format": "mcq",
    "prompt": "f(x) = x^3 - 3x admet un maximum local en:",
    "options": [
-    "x = 0",
-    "x = 3",
     "x = -1",
-    "x = 2"
+    "x = 2",
+    "x = 0",
+    "x = 3"
    ],
    "answer": "x = -1",
    "generated": true,
@@ -10182,16 +9550,6 @@
    "format": "blank",
    "prompt": "Si f''(x) > 0 la courbe est concave vers le ______",
    "answer": "haut",
-   "generated": true,
-   "sourcePage": 148,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-3|math-pure|fr|18#14",
-   "lessonId": "g|sec-3|math-pure|fr|18",
-   "format": "blank",
-   "prompt": "Si f''(x) < 0 la courbe est concave vers le ______",
-   "answer": "bas",
    "generated": true,
    "sourcePage": 148,
    "source": "authored"
@@ -10442,10 +9800,10 @@
    "format": "mcq",
    "prompt": "L'asymptote horizontale de f(x) = (2x + 1)/(x - 1) est:",
    "options": [
-    "y = 1",
-    "y = 1/2",
     "y = 2",
-    "y = 0"
+    "y = 1",
+    "y = 0",
+    "y = 1/2"
    ],
    "answer": "y = 2",
    "generated": true,
@@ -10458,10 +9816,10 @@
    "format": "mcq",
    "prompt": "L'asymptote verticale de f(x) = 1/(x - 3) est:",
    "options": [
-    "y = 3",
     "x = 3",
     "x = 0",
-    "x = 2"
+    "x = 2",
+    "y = 3"
    ],
    "answer": "x = 3",
    "generated": true,
@@ -10475,9 +9833,9 @@
    "prompt": "La courbe de f(x) = x^3 a un point d'inflexion en:",
    "options": [
     "x = 0",
+    "x = 1",
     "x = 2",
-    "elle n'en a pas",
-    "x = 1"
+    "elle n'en a pas"
    ],
    "answer": "x = 0",
    "generated": true,
@@ -10490,8 +9848,8 @@
    "format": "mcq",
    "prompt": "Le domaine de définition de f(x) = ln x est:",
    "options": [
-    "R",
     "]0, +infini[",
+    "R",
     "]-infini, 0[",
     "R privé de 0"
    ],
@@ -10886,10 +10244,10 @@
    "format": "mcq",
    "prompt": "Parmi deux nombres de somme 10, le produit maximal est:",
    "options": [
-    "50",
     "25",
+    "24",
     "20",
-    "24"
+    "50"
    ],
    "answer": "25",
    "generated": true,
@@ -10902,10 +10260,10 @@
    "format": "mcq",
    "prompt": "L'aire maximale d'un rectangle de périmètre 20 est:",
    "options": [
-    "20",
-    "100",
     "25",
-    "16"
+    "20",
+    "16",
+    "100"
    ],
    "answer": "25",
    "generated": true,
@@ -10918,10 +10276,10 @@
    "format": "mcq",
    "prompt": "Pour maximiser une grandeur, on cherche en général:",
    "options": [
-    "sa valeur en zéro",
-    "son maximum sur les bornes seulement",
     "les zéros de sa dérivée",
-    "les zéros de la fonction"
+    "les zéros de la fonction",
+    "son maximum sur les bornes seulement",
+    "sa valeur en zéro"
    ],
    "answer": "les zéros de sa dérivée",
    "generated": true,
@@ -11008,10 +10366,10 @@
    "sourcePage": 166,
    "source": "authored",
    "options": [
+    "-3cos x + C",
     "-cos x + C",
-    "-2cos x + C",
     "-sin x + C",
-    "-3cos x + C"
+    "-2cos x + C"
    ]
   },
   {
@@ -11094,9 +10452,9 @@
    "sourcePage": 166,
    "source": "authored",
    "options": [
-    "-2/x + C",
     "-4/x + C",
     "-1/x + C",
+    "-2/x + C",
     "-3/x + C"
    ]
   },
@@ -11281,9 +10639,9 @@
    "source": "authored",
    "options": [
     "-2/(2x^2) + C",
-    "-1/(2x^2) + C",
+    "-1/(3x^2) + C",
     "-1/(2x^3) + C",
-    "-1/(3x^2) + C"
+    "-1/(2x^2) + C"
    ]
   },
   {
@@ -11296,10 +10654,10 @@
    "sourcePage": 166,
    "source": "authored",
    "options": [
-    "-1/(3x^4) + C",
     "-1/(4x^3) + C",
-    "-2/(3x^3) + C",
-    "-1/(3x^3) + C"
+    "-1/(3x^4) + C",
+    "-1/(3x^3) + C",
+    "-2/(3x^3) + C"
    ]
   },
   {
@@ -11312,10 +10670,10 @@
    "sourcePage": 166,
    "source": "authored",
    "options": [
-    "-1/(5x^4) + C",
+    "-1/(4x^5) + C",
     "-1/(4x^4) + C",
     "-2/(4x^4) + C",
-    "-1/(4x^5) + C"
+    "-1/(5x^4) + C"
    ]
   },
   {
@@ -11325,9 +10683,9 @@
    "prompt": "Une primitive de 2x + 3 est:",
    "options": [
     "x^2 + 3x + C",
+    "2 + C",
     "x^2 + C",
-    "2x^2 + 3x + C",
-    "2 + C"
+    "2x^2 + 3x + C"
    ],
    "answer": "x^2 + 3x + C",
    "generated": true,
@@ -11340,10 +10698,10 @@
    "format": "mcq",
    "prompt": "Une primitive de cos x est:",
    "options": [
-    "2 cos x + C",
     "sin x + C",
     "sin 2x + C",
-    "cos x + C"
+    "cos x + C",
+    "2 cos x + C"
    ],
    "answer": "sin x + C",
    "generated": true,
@@ -11358,8 +10716,8 @@
    "options": [
     "ln|x| + C",
     "1/x^2 + C",
-    "x + C",
-    "x^2 + C"
+    "x^2 + C",
+    "x + C"
    ],
    "answer": "ln|x| + C",
    "generated": true,
@@ -11372,10 +10730,10 @@
    "format": "mcq",
    "prompt": "Deux primitives de la même fonction sur un intervalle:",
    "options": [
-    "n'existent pas toujours",
+    "diffèrent d'une constante",
     "sont toujours égales",
     "diffèrent par une fonction affine",
-    "diffèrent d'une constante"
+    "n'existent pas toujours"
    ],
    "answer": "diffèrent d'une constante",
    "generated": true,
@@ -11593,8 +10951,8 @@
    "source": "authored",
    "options": [
     "-cos 5x/3 + C",
-    "-cos 4x/3 + C",
     "-cos 3x/3 + C",
+    "-cos 4x/3 + C",
     "-cos 3x/4 + C"
    ]
   },
@@ -11738,10 +11096,10 @@
    "sourcePage": 172,
    "source": "authored",
    "options": [
-    "-cos 2x/3 + C",
-    "-cos 2x/2 + C",
     "-cos 3x/2 + C",
-    "-cos 4x/2 + C"
+    "-cos 2x/3 + C",
+    "-cos 4x/2 + C",
+    "-cos 2x/2 + C"
    ]
   },
   {
@@ -11785,9 +11143,9 @@
    "source": "authored",
    "options": [
     "-cos 5x/4 + C",
+    "-cos 4x/5 + C",
     "-cos 6x/4 + C",
-    "-cos 4x/4 + C",
-    "-cos 4x/5 + C"
+    "-cos 4x/4 + C"
    ]
   },
   {
@@ -11821,9 +11179,9 @@
    "source": "authored",
    "options": [
     "-cos 5x/5 + C",
-    "-cos 7x/5 + C",
     "-cos 6x/5 + C",
-    "-cos 5x/6 + C"
+    "-cos 5x/6 + C",
+    "-cos 7x/5 + C"
    ]
   },
   {
@@ -11842,10 +11200,10 @@
    "format": "mcq",
    "prompt": "La primitive de x e^x vaut:",
    "options": [
-    "x e^(x+1) + C",
-    "e^x/x + C",
     "(x - 1)e^x + C",
-    "x e^x + C"
+    "x e^x + C",
+    "x e^(x+1) + C",
+    "e^x/x + C"
    ],
    "answer": "(x - 1)e^x + C",
    "generated": true,
@@ -11858,10 +11216,10 @@
    "format": "mcq",
    "prompt": "La primitive de ln x vaut:",
    "options": [
-    "1/x + C",
     "x ln x - x + C",
+    "x ln x + C",
     "ln x/x + C",
-    "x ln x + C"
+    "1/x + C"
    ],
    "answer": "x ln x - x + C",
    "generated": true,
@@ -11874,10 +11232,10 @@
    "format": "mcq",
    "prompt": "La primitive de x cos x vaut:",
    "options": [
-    "-x sin x + C",
+    "x sin x + cos x + C",
     "x cos x + sin x + C",
     "sin x + C",
-    "x sin x + cos x + C"
+    "-x sin x + C"
    ],
    "answer": "x sin x + cos x + C",
    "generated": true,
@@ -12247,9 +11605,9 @@
    "prompt": "L'intégrale de 0 à 2 de x^2 dx vaut:",
    "options": [
     "8/3",
+    "4/3",
     "8",
-    "2/3",
-    "4/3"
+    "2/3"
    ],
    "answer": "8/3",
    "generated": true,
@@ -12263,9 +11621,9 @@
    "prompt": "L'intégrale de 0 à 1 de e^x dx vaut:",
    "options": [
     "e - 1",
-    "1",
     "e",
-    "e^2 - 1"
+    "e^2 - 1",
+    "1"
    ],
    "answer": "e - 1",
    "generated": true,
@@ -12278,10 +11636,10 @@
    "format": "mcq",
    "prompt": "L'intégrale de 1 à 2 de 1/x dx vaut:",
    "options": [
-    "1/2",
     "ln 2",
-    "ln(1/2)",
-    "ln 3"
+    "ln 3",
+    "1/2",
+    "ln(1/2)"
    ],
    "answer": "ln 2",
    "generated": true,
@@ -12294,10 +11652,10 @@
    "format": "mcq",
    "prompt": "Si on échange les bornes de l'intégrale, sa valeur:",
    "options": [
-    "est doublée",
-    "devient nulle",
+    "change de signe",
     "ne change pas",
-    "change de signe"
+    "est doublée",
+    "devient nulle"
    ],
    "answer": "change de signe",
    "generated": true,
@@ -12646,10 +12004,10 @@
    "format": "mcq",
    "prompt": "L'aire entre y = x et y = x^2 de 0 à 1 vaut:",
    "options": [
-    "1",
+    "1/6",
     "1/3",
     "1/2",
-    "1/6"
+    "1"
    ],
    "answer": "1/6",
    "generated": true,
@@ -12662,9 +12020,9 @@
    "format": "mcq",
    "prompt": "Le volume de révolution de y = x autour de l'axe des abscisses de 0 à 1 vaut:",
    "options": [
+    "pi/3",
     "pi",
     "pi/2",
-    "pi/3",
     "1/3"
    ],
    "answer": "pi/3",
@@ -12678,9 +12036,9 @@
    "format": "mcq",
    "prompt": "L'aire sous la courbe de y = x^2 de 0 à 1 vaut:",
    "options": [
+    "1/3",
     "1/2",
     "1",
-    "1/3",
     "2/3"
    ],
    "answer": "1/3",
@@ -12694,10 +12052,10 @@
    "format": "mcq",
    "prompt": "L'aire entre deux courbes f et g avec f au-dessus de g s'écrit:",
    "options": [
-    "la somme des deux intégrales",
-    "intégrale de (g - f)",
     "intégrale de (f - g)",
-    "intégrale de f x g"
+    "intégrale de (g - f)",
+    "intégrale de f x g",
+    "la somme des deux intégrales"
    ],
    "answer": "intégrale de (f - g)",
    "generated": true,
@@ -12739,47 +12097,47 @@
   {
    "lessonId": "g|sec-3|math-pure|fr|0",
    "title": "1 - 1 Formule du binôme à une puissance entière positive",
-   "count": 73
+   "count": 74
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|1",
    "title": "1 - 2 Trouver le terme contenant x^k dans le développement d'un binôme",
-   "count": 57
+   "count": 61
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|2",
    "title": "1 - 3 Rapport entre deux termes consécutifs dans le développement d'un binôme",
-   "count": 51
+   "count": 55
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|3",
    "title": "2 - 1 Forme trigonométrique d'un nombre complexe",
-   "count": 54
+   "count": 46
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|4",
    "title": "2 - 2 Théorème de Moivre",
-   "count": 57
+   "count": 60
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|5",
    "title": "2 - 3 Racines cubiques de l'unité",
-   "count": 57
+   "count": 60
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|6",
    "title": "3 - 1 Repère orthogonal dans trois dimensions",
-   "count": 43
+   "count": 42
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|7",
    "title": "3 - 2 Vecteurs dans l'espace",
-   "count": 52
+   "count": 44
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|8",
    "title": "3 - 3 Produit des vecteurs",
-   "count": 58
+   "count": 54
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|9",
@@ -12789,12 +12147,12 @@
   {
    "lessonId": "g|sec-3|math-pure|fr|10",
    "title": "4 - 2 Équation d'un plan dans l'espace",
-   "count": 42
+   "count": 40
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|11",
    "title": "Conditions préalables au calcul différentiel et intégral",
-   "count": 45
+   "count": 47
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|12",
@@ -12809,52 +12167,52 @@
   {
    "lessonId": "g|sec-3|math-pure|fr|14",
    "title": "1 - 3 Dérivation des fonctions exponentielles et logarithmiques",
-   "count": 47
+   "count": 48
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|15",
    "title": "1 - 4 Dérivation de fonctions liées au temps",
-   "count": 39
+   "count": 35
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|16",
    "title": "2 - 1 Croissance et décroissance des fonctions",
-   "count": 39
+   "count": 41
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|17",
    "title": "2 - 2 Valeurs maximales et minimales (Valeurs extrémales)",
-   "count": 43
+   "count": 44
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|18",
    "title": "2 - 3 Étude de courbes",
-   "count": 42
+   "count": 44
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|19",
    "title": "2 - 4 Applications sur les valeurs maximales et minimales",
-   "count": 38
+   "count": 41
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|20",
    "title": "3 - 1 Intégral des fonctions exponentielles et logarithmiques",
-   "count": 37
+   "count": 40
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|21",
    "title": "3 - 2 Méthodes d'intégrations",
-   "count": 44
+   "count": 47
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|22",
    "title": "3 - 3 Intégral finie",
-   "count": 36
+   "count": 38
   },
   {
    "lessonId": "g|sec-3|math-pure|fr|23",
    "title": "3 - 4 Applications sur l'intégral fini",
-   "count": 34
+   "count": 37
   }
  ],
  "lessons": [

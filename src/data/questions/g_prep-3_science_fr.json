@@ -8,10 +8,10 @@
    "format": "mcq",
    "prompt": "La combustion de la laine d'acier dans l'air est un exemple de réaction de ............",
    "options": [
-    "double déplacement",
+    "combinaison directe",
     "décomposition thermique",
     "déplacement simple",
-    "combinaison directe"
+    "double déplacement"
    ],
    "answer": "combinaison directe",
    "generated": true,
@@ -25,9 +25,9 @@
    "prompt": "Tu as deux réactions chimiques (X) et (Y) . Réaction (X) : 2Na(s) + 2H2O(l) → 2NaOH(aq) + H2(g) . Réaction (Y) : NaOH(aq) + HCl(aq) → NaCl(aq) + H2O(l) . Laquelle des affirmations suivantes est correcte concernant ces deux réactions ?",
    "options": [
     "Les deux sont des réactions de déplacement simple.",
-    "La réaction (X) est une réaction de double déplacement , tandis que la réaction (Y) est une réaction de déplacement simple.",
+    "Les deux sont des réactions de double déplacement.",
     "La réaction (X) est une réaction de déplacement simple , tandis que la réaction (Y) est une réaction de double déplacement.",
-    "Les deux sont des réactions de double déplacement."
+    "La réaction (X) est une réaction de double déplacement , tandis que la réaction (Y) est une réaction de déplacement simple."
    ],
    "answer": "La réaction (X) est une réaction de déplacement simple , tandis que la réaction (Y) est une réaction de double déplacement.",
    "generated": true,
@@ -40,9 +40,9 @@
    "format": "mcq",
    "prompt": "Quel gaz se dégage lorsque l'oxyde de mercure rouge est chauffé ?",
    "options": [
+    "Oxygène",
     "Dihydrogène",
     "Diazote",
-    "Oxygène",
     "Dioxyde de carbone"
    ],
    "answer": "Oxygène",
@@ -56,10 +56,10 @@
    "format": "mcq",
    "prompt": "Lorsqu'une tige de zinc est plongée dans une solution de sulfate de cuivre , le zinc ............",
    "options": [
-    "précipite dans la solution",
     "est oxydé",
+    "est réduit",
     "devient bleu",
-    "est réduit"
+    "précipite dans la solution"
    ],
    "answer": "est oxydé",
    "generated": true,
@@ -72,10 +72,10 @@
    "format": "mcq",
    "prompt": "Tu as trois tubes à essai numérotés (1) , (2) et (3) , contenant respectivement des masses égales de zinc (Zn) , de plomb (Pb) et de magnésium (Mg) . Un volume égal d'acide chlorhydrique dilué est ajouté à chacun des métaux , et le gaz dégagé de chaque tube est recueilli . Quel est le bon ordre des tubes à essai selon la quantité de gaz recueillie une minute après le début de la réaction ?",
    "options": [
-    "(1) < (3) < (2)",
     "(3) < (2) < (1)",
-    "(2) < (1) < (3)",
-    "(1) < (2) < (3)"
+    "(1) < (2) < (3)",
+    "(1) < (3) < (2)",
+    "(2) < (1) < (3)"
    ],
    "answer": "(2) < (1) < (3)",
    "generated": true,
@@ -158,9 +158,9 @@
    "format": "mcq",
    "prompt": "Pourquoi le pourcentage de gaz nocifs dans les gaz d'échappement des voitures augmente-t-il lorsque le moteur n'est pas correctement entretenu ?",
    "options": [
-    "Parce que la température du moteur diminue.",
     "Parce que le carburant ne brûle pas complètement.",
     "Parce que la vitesse de combustion du carburant augmente.",
+    "Parce que la température du moteur diminue.",
     "Parce que la vapeur d'eau se condense à l'intérieur du moteur."
    ],
    "answer": "Parce que le carburant ne brûle pas complètement.",
@@ -174,9 +174,9 @@
    "format": "mcq",
    "prompt": "Combien de molécules de dioxygène sont nécessaires pour la combustion complète de 4 molécules de méthane ?",
    "options": [
-    "6",
-    "4",
     "2",
+    "4",
+    "6",
     "8"
    ],
    "answer": "8",
@@ -190,10 +190,10 @@
    "format": "mcq",
    "prompt": "Lequel des gaz suivants est brun , possède une odeur âcre et est produit lors de la combustion d'une impureté présente dans les combustibles fossiles ?",
    "options": [
-    "Dioxyde de soufre",
     "Monoxyde d'azote",
-    "Dioxyde d'azote",
-    "Monoxyde de carbone"
+    "Monoxyde de carbone",
+    "Dioxyde de soufre",
+    "Dioxyde d'azote"
    ],
    "answer": "Dioxyde d'azote",
    "generated": true,
@@ -208,8 +208,8 @@
    "options": [
     "de l'oxyde de mercure et de la poudre de verre",
     "du phosphore rouge et de la poudre de verre",
-    "du chlorate de potassium et du sulfure d'antimoine",
-    "du soufre et du phosphore rouge"
+    "du soufre et du phosphore rouge",
+    "du chlorate de potassium et du sulfure d'antimoine"
    ],
    "answer": "du chlorate de potassium et du sulfure d'antimoine",
    "generated": true,
@@ -222,9 +222,9 @@
    "format": "mcq",
    "prompt": "La couleur du chlorure de cobalt anhydre passe du bleu au rose en présence de ............",
    "options": [
-    "NO2",
     "H2O",
     "CO2",
+    "NO2",
     "SO2"
    ],
    "answer": "H2O",
@@ -309,10 +309,10 @@
    "format": "mcq",
    "prompt": "Laquelle des substances suivantes est responsable de la dépendance au tabagisme ?",
    "options": [
-    "L'oxygène",
-    "La nicotine",
     "Le goudron",
-    "La vapeur d'eau"
+    "La nicotine",
+    "La vapeur d'eau",
+    "L'oxygène"
    ],
    "answer": "La nicotine",
    "generated": true,
@@ -325,10 +325,10 @@
    "format": "mcq",
    "prompt": "Lequel des gaz suivants , lorsqu'il est inhalé , réduit la capacité du sang à transporter l'oxygène ?",
    "options": [
-    "L'oxygène",
-    "Le monoxyde de carbone",
+    "Le dioxyde de carbone",
     "L'azote",
-    "Le dioxyde de carbone"
+    "Le monoxyde de carbone",
+    "L'oxygène"
    ],
    "answer": "Le monoxyde de carbone",
    "generated": true,
@@ -342,9 +342,9 @@
    "prompt": "Les parois des alvéoles pulmonaires sont endommagées et la surface disponible pour les échanges gazeux diminue en raison de l'accumulation de :",
    "options": [
     "la nicotine",
-    "les cendres",
     "le goudron",
-    "le plomb"
+    "le plomb",
+    "les cendres"
    ],
    "answer": "le goudron",
    "generated": true,
@@ -357,10 +357,10 @@
    "format": "mcq",
    "prompt": "Quel organe est directement endommagé par le tabagisme , ce qui nuit à la santé et à l'activité de l'être humain ?",
    "options": [
-    "Les dents",
-    "Les ongles",
     "Les poumons",
-    "Les os"
+    "Les dents",
+    "Les os",
+    "Les ongles"
    ],
    "answer": "Les poumons",
    "generated": true,
@@ -373,10 +373,10 @@
    "format": "mcq",
    "prompt": "Le danger du tabagisme réside dans le fait qu'il :",
    "options": [
-    "réduit la pollution de l'air.",
-    "améliore le fonctionnement des poumons.",
     "produit des substances toxiques et cancérigènes.",
-    "augmente la quantité d'oxygène dans le sang."
+    "augmente la quantité d'oxygène dans le sang.",
+    "améliore le fonctionnement des poumons.",
+    "réduit la pollution de l'air."
    ],
    "answer": "produit des substances toxiques et cancérigènes.",
    "generated": true,
@@ -390,8 +390,8 @@
    "prompt": "Lequel des éléments suivants est radioactif et pénètre dans les poumons lors du tabagisme ?",
    "options": [
     "Le cadmium",
-    "Le polonium",
     "Le plomb",
+    "Le polonium",
     "L'arsenic"
    ],
    "answer": "Le polonium",
@@ -445,10 +445,10 @@
    "format": "mcq",
    "prompt": "Laquelle des unités suivantes est équivalente au joule par coulomb ?",
    "options": [
-    "Ohm",
-    "Seconde",
+    "Ampère",
     "Volt",
-    "Ampère"
+    "Ohm",
+    "Seconde"
    ],
    "answer": "Volt",
    "generated": true,
@@ -462,8 +462,8 @@
    "prompt": "Quel est le rôle principal de la source électrique dans un circuit électrique ?",
    "options": [
     "Produire des charges électriques.",
-    "S'opposer au mouvement des charges électriques.",
     "Provoquer le déplacement des charges électriques.",
+    "S'opposer au mouvement des charges électriques.",
     "Fermer le trajet des charges électriques."
    ],
    "answer": "Provoquer le déplacement des charges électriques.",
@@ -477,9 +477,9 @@
    "format": "mcq",
    "prompt": "Quatre piles électriques identiques sont connectées en série , donnant une force électromotrice totale de 6 volts . Quelle est leur force électromotrice lorsqu'elles sont toutes connectées en parallèle ?",
    "options": [
-    "3 volts",
     "6 volts",
     "4,5 volts",
+    "3 volts",
     "1,5 volt"
    ],
    "answer": "1,5 volt",
@@ -563,10 +563,10 @@
    "format": "mcq",
    "prompt": "Dans une expérience visant à vérifier la loi d'Ohm à l'aide d'un conducteur , la résistance du rhéostat est modifiée plusieurs fois . Le facteur constant est ............",
    "options": [
-    "la résistance du conducteur.",
-    "la quantité de charge traversant la section transversale du conducteur.",
     "la différence de potentiel aux bornes du conducteur.",
-    "l'intensité du courant traversant le conducteur."
+    "l'intensité du courant traversant le conducteur.",
+    "la résistance du conducteur.",
+    "la quantité de charge traversant la section transversale du conducteur."
    ],
    "answer": "la résistance du conducteur.",
    "generated": true,
@@ -579,8 +579,8 @@
    "format": "mcq",
    "prompt": "L'unité utilisée pour mesurer la puissance à laquelle un appareil électrique consomme de l'énergie électrique est le ............",
    "options": [
-    "volt",
     "ampère",
+    "volt",
     "ohm",
     "watt"
    ],
@@ -596,8 +596,8 @@
    "prompt": "Lorsque la différence de potentiel aux bornes d'une résistance est de 10 volts et qu'un courant électrique d'intensité 2 ampères la traverse , la valeur de cette résistance est ............",
    "options": [
     "0,2 ohm",
-    "8 ohms",
     "5 ohms",
+    "8 ohms",
     "20 ohms"
    ],
    "answer": "5 ohms",
@@ -611,10 +611,10 @@
    "format": "mcq",
    "prompt": "Trois résistances identiques sont montées en parallèle et leur résistance équivalente est de 2 ohms . Quelle serait leur résistance équivalente si elles étaient montées en série ?",
    "options": [
-    "6 ohms",
     "2 ohms",
-    "18 ohms",
-    "3 ohms"
+    "3 ohms",
+    "6 ohms",
+    "18 ohms"
    ],
    "answer": "18 ohms",
    "generated": true,
@@ -628,9 +628,9 @@
    "prompt": "Deux appareils électriques (x) et (y) ont des puissances nominales respectives de 2000 watts et 1000 watts . Si l'appareil (x) consomme une certaine quantité d'énergie lorsqu'il fonctionne pendant 3 heures , combien de temps l'appareil (y) doit-il fonctionner pour consommer la même quantité d'énergie ?",
    "options": [
     "6 heures",
-    "1 heure",
     "3 heures",
-    "1,5 heure"
+    "1,5 heure",
+    "1 heure"
    ],
    "answer": "6 heures",
    "generated": true,
@@ -704,9 +704,9 @@
    "format": "mcq",
    "prompt": "Lorsqu'un courant électrique circule dans un fil rectiligne , il produit ............ autour de lui.",
    "options": [
-    "des courants d'air",
     "une différence de potentiel électrique",
     "un champ magnétique",
+    "des courants d'air",
     "des charges électriques"
    ],
    "answer": "un champ magnétique",
@@ -720,10 +720,10 @@
    "format": "mcq",
    "prompt": "Quelle est la fonction des deux balais en graphite dans un moteur électrique ?",
    "options": [
-    "Réduire la vitesse de rotation de la bobine.",
-    "Faire passer le courant électrique dans la bobine.",
     "Augmenter la résistance du circuit.",
-    "Produire un champ magnétique."
+    "Faire passer le courant électrique dans la bobine.",
+    "Produire un champ magnétique.",
+    "Réduire la vitesse de rotation de la bobine."
    ],
    "answer": "Faire passer le courant électrique dans la bobine.",
    "generated": true,
@@ -736,10 +736,10 @@
    "format": "mcq",
    "prompt": "Un moteur électrique convertit l'énergie de ............",
    "options": [
-    "électrique en mécanique.",
     "thermique en électrique.",
-    "mécanique en électrique.",
-    "lumineuse en électrique."
+    "électrique en mécanique.",
+    "lumineuse en électrique.",
+    "mécanique en électrique."
    ],
    "answer": "électrique en mécanique.",
    "generated": true,
@@ -752,10 +752,10 @@
    "format": "mcq",
    "prompt": "Le principe de fonctionnement d'un générateur électrique repose sur ............",
    "options": [
-    "la production d'une force électromotrice dans une bobine lorsqu'elle est mise en rotation dans un champ magnétique.",
     "l'effet magnétique du courant électrique.",
     "l'effet thermique du courant électrique.",
-    "la production d'un couple sur une bobine parcourue par un courant et placée dans un champ magnétique."
+    "la production d'un couple sur une bobine parcourue par un courant et placée dans un champ magnétique.",
+    "la production d'une force électromotrice dans une bobine lorsqu'elle est mise en rotation dans un champ magnétique."
    ],
    "answer": "la production d'une force électromotrice dans une bobine lorsqu'elle est mise en rotation dans un champ magnétique.",
    "generated": true,
@@ -768,9 +768,9 @@
    "format": "mcq",
    "prompt": "Laquelle des affirmations suivantes décrit correctement une propriété d'un électroaimant ?",
    "options": [
+    "Il ne peut pas soulever des objets lourds en fer.",
     "Il peut attirer des matériaux non magnétiques.",
     "L'intensité de son champ magnétique ne peut pas être contrôlée.",
-    "Il ne peut pas soulever des objets lourds en fer.",
     "Il perd son magnétisme dès que le courant électrique est coupé."
    ],
    "answer": "Il perd son magnétisme dès que le courant électrique est coupé.",
@@ -844,9 +844,9 @@
    "format": "mcq",
    "prompt": "Quel est le segment d'ADN qui porte l'information génétique d'un caractère donné ?",
    "options": [
+    "Chromosome",
     "Gène",
     "Noyau",
-    "Chromosome",
     "Protéine"
    ],
    "answer": "Gène",
@@ -860,12 +860,12 @@
    "format": "mcq",
    "prompt": "L'allèle des yeux marron (B) est dominant sur l'allèle des yeux bleus (b). Le génotype d'une personne aux yeux bleus est ............",
    "options": [
-    "Bb",
-    "bb",
-    "Aucune réponse correcte",
-    "BB"
+    "BB (homozygote dominant)",
+    "Bb (hétérozygote)",
+    "bb (homozygote récessif)",
+    "Aucune réponse correcte"
    ],
-   "answer": "bb",
+   "answer": "bb (homozygote récessif)",
    "generated": true,
    "sourcePage": 74,
    "source": "printed"
@@ -876,10 +876,10 @@
    "format": "mcq",
    "prompt": "Lequel des énoncés suivants est correct ?",
    "options": [
-    "Les types de gamètes dépendent des phénotypes des parents.",
     "L'allèle dominant fait apparaître le caractère récessif.",
+    "Chaque individu ne porte qu'un seul allèle pour chaque caractère.",
     "Les caractères héréditaires sont transmis par les gamètes.",
-    "Chaque individu ne porte qu'un seul allèle pour chaque caractère."
+    "Les types de gamètes dépendent des phénotypes des parents."
    ],
    "answer": "Les caractères héréditaires sont transmis par les gamètes.",
    "generated": true,
@@ -892,10 +892,10 @@
    "format": "mcq",
    "prompt": "Lorsque deux plants de pois hybrides ayant des graines jaunes sont croisés, quel pourcentage de la descendance devrait avoir des graines vertes ?",
    "options": [
-    "100 %",
+    "25 %",
     "50 %",
     "75 %",
-    "25 %"
+    "100 %"
    ],
    "answer": "25 %",
    "generated": true,
@@ -908,10 +908,10 @@
    "format": "mcq",
    "prompt": "Lequel des éléments suivants est une maladie héréditaire ?",
    "options": [
-    "Intoxication alimentaire",
     "Grippe",
+    "Thalassémie",
     "Rhume",
-    "Thalassémie"
+    "Intoxication alimentaire"
    ],
    "answer": "Thalassémie",
    "generated": true,
@@ -1001,9 +1001,9 @@
    "prompt": "Que signifie la capacité de charge d'un environnement ?",
    "options": [
     "Le nombre minimal d'individus d'une espèce qui peuvent survivre dans l'environnement.",
-    "Le nombre de prédateurs dans l'environnement.",
+    "Le nombre maximal d'individus d'une espèce que l'environnement peut soutenir durablement.",
     "Le taux de reproduction d'une population.",
-    "Le nombre maximal d'individus d'une espèce que l'environnement peut soutenir durablement."
+    "Le nombre de prédateurs dans l'environnement."
    ],
    "answer": "Le nombre maximal d'individus d'une espèce que l'environnement peut soutenir durablement.",
    "generated": true,
@@ -1016,10 +1016,10 @@
    "format": "mcq",
    "prompt": "Lequel des éléments suivants est un facteur environnemental qui influe sur la croissance des populations ?",
    "options": [
-    "Quantité de nourriture disponible",
-    "Diversité génétique de l'espèce",
     "Couleur de la fourrure",
-    "Forme du bec"
+    "Forme du bec",
+    "Quantité de nourriture disponible",
+    "Diversité génétique de l'espèce"
    ],
    "answer": "Quantité de nourriture disponible",
    "generated": true,
@@ -1032,9 +1032,9 @@
    "format": "mcq",
    "prompt": "Quel facteur environnemental empêche la croissance exponentielle de se poursuivre indéfiniment ?",
    "options": [
-    "Augmentation des ressources",
     "Adaptation",
     "Résistance environnementale",
+    "Augmentation des ressources",
     "Capacité de charge"
    ],
    "answer": "Résistance environnementale",
@@ -1050,8 +1050,8 @@
    "options": [
     "Fourrure épaisse",
     "Cou court",
-    "Capacité à nager",
-    "Une excellente vue"
+    "Une excellente vue",
+    "Capacité à nager"
    ],
    "answer": "Fourrure épaisse",
    "generated": true,
@@ -1066,8 +1066,8 @@
    "options": [
     "l'augmentation de la production de cultures agricoles.",
     "la réduction du nombre de prédateurs.",
-    "accroître la diversité génétique au sein d'une population.",
-    "permettre la survie des individus les moins adaptés."
+    "permettre la survie des individus les moins adaptés.",
+    "accroître la diversité génétique au sein d'une population."
    ],
    "answer": "l'augmentation de la production de cultures agricoles.",
    "generated": true,
@@ -1081,8 +1081,8 @@
    "prompt": "Lequel des éléments suivants est un exemple de sélection artificielle ?",
    "options": [
     "Augmentation du nombre de papillons de nuit de couleur sombre à la suite d'une pollution de l'environnement.",
-    "Migration des oiseaux en hiver.",
     "Faire reproduire des vaches ayant la production de lait la plus élevée.",
+    "Migration des oiseaux en hiver.",
     "Changement de la couleur de la fourrure de certains animaux en hiver."
    ],
    "answer": "Faire reproduire des vaches ayant la production de lait la plus élevée.",
@@ -1193,10 +1193,10 @@
    "format": "mcq",
    "prompt": "Lequel des exemples suivants correspond à des structures homologues ?",
    "options": [
-    "Une aile de chauve-souris et une aile d'insecte.",
-    "Une nageoire de poisson et une aile de chauve-souris.",
     "Une aile de papillon et une aile d'oiseau.",
-    "Une nageoire de baleine et un bras humain."
+    "Une nageoire de baleine et un bras humain.",
+    "Une aile de chauve-souris et une aile d'insecte.",
+    "Une nageoire de poisson et une aile de chauve-souris."
    ],
    "answer": "Une nageoire de baleine et un bras humain.",
    "generated": true,
@@ -1209,10 +1209,10 @@
    "format": "mcq",
    "prompt": "Deux organismes volants différents possèdent des ailes. L'une des ailes est soutenue par des os, tandis que l'autre est une extension de l'exosquelette de l'organisme. Que peut-on déduire à propos de ces deux organismes ?",
    "options": [
-    "Ils ont tous deux évolué à partir d'une même espèce par des mutations génétiques.",
-    "Ils ont tous deux évolué à partir d'une même espèce par isolement géographique.",
     "Ils ont des liens évolutifs.",
-    "Ils ne partagent pas d'ancêtre commun récent."
+    "Ils ne partagent pas d'ancêtre commun récent.",
+    "Ils ont tous deux évolué à partir d'une même espèce par isolement géographique.",
+    "Ils ont tous deux évolué à partir d'une même espèce par des mutations génétiques."
    ],
    "answer": "Ils ne partagent pas d'ancêtre commun récent.",
    "generated": true,
@@ -1225,9 +1225,9 @@
    "format": "mcq",
    "prompt": "Lequel des fossiles suivants serait le meilleur choix pour obtenir un échantillon intact de tissus mous provenant d'un organisme éteint ?",
    "options": [
+    "Un moule externe dans du calcaire.",
     "Un moule interne dans de la boue durcie.",
     "Un fossile pétrifié.",
-    "Un moule externe dans du calcaire.",
     "Un corps entier conservé dans la glace."
    ],
    "answer": "Un corps entier conservé dans la glace.",
@@ -1241,10 +1241,10 @@
    "format": "mcq",
    "prompt": "Lequel des facteurs suivants peut entraîner une extinction massive ?",
    "options": [
-    "L'augmentation de la biodiversité.",
-    "L'abondance de nourriture.",
     "L'isolement géographique.",
-    "De graves changements environnementaux."
+    "L'abondance de nourriture.",
+    "De graves changements environnementaux.",
+    "L'augmentation de la biodiversité."
    ],
    "answer": "De graves changements environnementaux.",
    "generated": true,
@@ -1370,9 +1370,9 @@
    "prompt": "Laquelle des méthodes suivantes permet de déterminer avec précision l'âge d'un échantillon de roche en années ?",
    "options": [
     "Le principe de superposition",
-    "L'anatomie comparée",
     "Les fossiles stratigraphiques",
-    "La désintégration radioactive"
+    "La désintégration radioactive",
+    "L'anatomie comparée"
    ],
    "answer": "La désintégration radioactive",
    "generated": true,
@@ -1386,9 +1386,9 @@
    "prompt": "Dans une succession de couches rocheuses non perturbée, un fossile de dinosaure est trouvé dans une couche inférieure (X), tandis qu'un fossile de mammifère est trouvé dans une couche située au-dessus (Y). Quelle conclusion peut-on en tirer ?",
    "options": [
     "Les mammifères sont apparus sur Terre avant les dinosaures.",
+    "La couche rocheuse X est plus ancienne que la couche rocheuse Y.",
     "La couche rocheuse Y est plus ancienne que la couche rocheuse X.",
-    "Les dinosaures étaient plus lourds que les mammifères.",
-    "La couche rocheuse X est plus ancienne que la couche rocheuse Y."
+    "Les dinosaures étaient plus lourds que les mammifères."
    ],
    "answer": "La couche rocheuse X est plus ancienne que la couche rocheuse Y.",
    "generated": true,
@@ -1402,8 +1402,8 @@
    "prompt": "Si un échantillon de roche ne contient plus que 50 % de la quantité initiale d'un élément radioactif, combien de demi-vies se sont écoulées ?",
    "options": [
     "Une demi-vie.",
-    "Trois demi-vies.",
     "Deux demi-vies.",
+    "Trois demi-vies.",
     "Quatre demi-vies."
    ],
    "answer": "Une demi-vie.",
@@ -1417,10 +1417,10 @@
    "format": "mcq",
    "prompt": "La présence de fossiles marins dans un désert actuel indique que ............",
    "options": [
-    "les organismes se sont déplacés pour vivre dans le désert.",
     "des séismes destructeurs se sont produits dans la région.",
+    "la région était autrefois recouverte d'eau.",
     "la surface de la Terre n'a pas changé depuis sa formation.",
-    "la région était autrefois recouverte d'eau."
+    "les organismes se sont déplacés pour vivre dans le désert."
    ],
    "answer": "la région était autrefois recouverte d'eau.",
    "generated": true,
@@ -1502,52 +1502,52 @@
   {
    "lessonId": "g|prep-3|science|fr|0",
    "title": "Leçon Un: Les types de réactions chimiques",
-   "count": 5
+   "count": 12
   },
   {
    "lessonId": "g|prep-3|science|fr|1",
    "title": "Leçon Deux: Les réactions de combustion et la pollution environnementale",
-   "count": 5
+   "count": 12
   },
   {
    "lessonId": "g|prep-3|science|fr|2",
    "title": "Leçon Trois: Le tabagisme et ses risques",
-   "count": 6
+   "count": 10
   },
   {
    "lessonId": "g|prep-3|science|fr|3",
    "title": "Leçon Un: Le courant électrique",
-   "count": 3
+   "count": 10
   },
   {
    "lessonId": "g|prep-3|science|fr|4",
    "title": "Leçon Deux: Les circuits électriques",
-   "count": 5
+   "count": 11
   },
   {
    "lessonId": "g|prep-3|science|fr|5",
    "title": "Leçon Trois: Les forces électriques et magnétiques",
-   "count": 5
+   "count": 11
   },
   {
    "lessonId": "g|prep-3|science|fr|6",
    "title": "Leçon Un: L'hérédité et la variation des caractères",
-   "count": 6
+   "count": 12
   },
   {
    "lessonId": "g|prep-3|science|fr|7",
    "title": "Leçon Deux: La sélection naturelle et la sélection artificielle",
-   "count": 6
+   "count": 14
   },
   {
    "lessonId": "g|prep-3|science|fr|8",
    "title": "Leçon Un: Les archives fossiles",
-   "count": 5
+   "count": 13
   },
   {
    "lessonId": "g|prep-3|science|fr|9",
    "title": "Leçon Deux: Le temps géologique",
-   "count": 6
+   "count": 13
   }
  ],
  "lessons": [

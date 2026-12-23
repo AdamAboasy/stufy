@@ -18,45 +18,15 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|math-general|en|0#2",
-   "lessonId": "g|sec-2|math-general|en|0",
-   "format": "mcq",
-   "prompt": "The range of the function f(x) = x2 is:",
-   "options": [
-    "(1, ∞)",
-    "[0, ∞)",
-    "R"
-   ],
-   "answer": "[0, ∞)",
-   "generated": true,
-   "sourcePage": 4,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|0#4",
-   "lessonId": "g|sec-2|math-general|en|0",
-   "format": "mcq",
-   "prompt": "If f(x) = x2 + 1, then f(-2) =",
-   "options": [
-    "5",
-    "-2",
-    "4"
-   ],
-   "answer": "5",
-   "generated": true,
-   "sourcePage": 4,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-general|en|0#5",
    "lessonId": "g|sec-2|math-general|en|0",
    "format": "mcq",
    "prompt": "Which of the following relations is NOT a function of x?",
    "options": [
-    "y = x2 - 4",
-    "y = sin x",
+    "y = 3x + 1",
     "x = y2 - 2",
-    "y = 3x + 1"
+    "y = sin x",
+    "y = x2 - 4"
    ],
    "answer": "x = y2 - 2",
    "generated": true,
@@ -79,46 +49,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|math-general|en|0#7",
-   "lessonId": "g|sec-2|math-general|en|0",
-   "format": "blank",
-   "prompt": "If f(x) = 3x + 1 and g(x) = x2 - 5, then (g ∘ f)(-3) = ______.",
-   "answer": "59",
-   "generated": true,
-   "sourcePage": 4,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|0#8",
-   "lessonId": "g|sec-2|math-general|en|0",
-   "format": "mcq",
-   "prompt": "The domain of f(x) = (x + 3) / (x2 - 5x + 6) is:",
-   "options": [
-    "R - {2}",
-    "R - {-3, -3}",
-    "R - {2, 3}"
-   ],
-   "answer": "R - {2, 3}",
-   "generated": true,
-   "sourcePage": 4,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|0#9",
-   "lessonId": "g|sec-2|math-general|en|0",
-   "format": "mcq",
-   "prompt": "The domain of f(x) = √(x2 - 4) is:",
-   "options": [
-    "R - (-2, 2)",
-    "x ≤ -2 or x ≥ 2",
-    "x ≥ 2"
-   ],
-   "answer": "x ≤ -2 or x ≥ 2",
-   "generated": true,
-   "sourcePage": 4,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-general|en|0#10",
    "lessonId": "g|sec-2|math-general|en|0",
    "format": "blank",
@@ -135,8 +65,8 @@
    "prompt": "The domain of f(x) = √(x + 5) is:",
    "options": [
     "x ≥ 6",
-    "x ≤ -4",
-    "x ≥ -5"
+    "x ≥ -5",
+    "x ≤ -4"
    ],
    "answer": "x ≥ -5",
    "generated": true,
@@ -160,8 +90,8 @@
    "prompt": "The range of f(x) = x2 + 2 is:",
    "options": [
     "[0, ∞)",
-    "[2, ∞)",
-    "R"
+    "R",
+    "[2, ∞)"
    ],
    "answer": "[2, ∞)",
    "generated": true,
@@ -174,9 +104,9 @@
    "format": "mcq",
    "prompt": "If f(x) = 2x + 1 and g(x) = x - 3, then (f ∘ g)(x) =",
    "options": [
-    "2x - 5",
     "2x + 4",
-    "2x - 2"
+    "2x - 2",
+    "2x - 5"
    ],
    "answer": "2x - 5",
    "generated": true,
@@ -200,8 +130,8 @@
    "prompt": "The domain of f(x) = 1/x is:",
    "options": [
     "R",
-    "(0, ∞)",
-    "R - {0}"
+    "R - {0}",
+    "(0, ∞)"
    ],
    "answer": "R - {0}",
    "generated": true,
@@ -224,9 +154,9 @@
    "format": "mcq",
    "prompt": "If f(x) = x2 - 1, then f(-3) =",
    "options": [
-    "10",
+    "8",
     "-9",
-    "8"
+    "10"
    ],
    "answer": "8",
    "generated": true,
@@ -254,21 +184,11 @@
    "format": "mcq",
    "prompt": "If f(x) = x² + 1, then f(-2) =",
    "options": [
-    "5",
     "-2",
+    "5",
     "4"
    ],
    "answer": "5",
-   "generated": true,
-   "sourcePage": 4,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|0#21",
-   "lessonId": "g|sec-2|math-general|en|0",
-   "format": "blank",
-   "prompt": "If f(x) = 3x + 1 and g(x) = x² - 5, then (f ∘ g)(2) = ______.",
-   "answer": "-2",
    "generated": true,
    "sourcePage": 4,
    "source": "authored"
@@ -289,9 +209,9 @@
    "format": "mcq",
    "prompt": "The domain of f(x) = (x + 3) / (x² - 5x + 6) is:",
    "options": [
-    "R - {-3, -3}",
     "R - {2}",
-    "R - {2, 3}"
+    "R - {2, 3}",
+    "R - {-3, -3}"
    ],
    "answer": "R - {2, 3}",
    "generated": true,
@@ -314,91 +234,16 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|math-general|en|0#25",
-   "lessonId": "g|sec-2|math-general|en|0",
-   "format": "blank",
-   "prompt": "If f(x) = x² - 3, then f(4) = ______.",
-   "answer": "13",
-   "generated": true,
-   "sourcePage": 4,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|0#26",
-   "lessonId": "g|sec-2|math-general|en|0",
-   "format": "mcq",
-   "prompt": "The range of f(x) = x² + 2 is:",
-   "options": [
-    "[2, ∞)",
-    "R",
-    "[0, ∞)"
-   ],
-   "answer": "[2, ∞)",
-   "generated": true,
-   "sourcePage": 4,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|0#27",
-   "lessonId": "g|sec-2|math-general|en|0",
-   "format": "blank",
-   "prompt": "If f(x) = x² and g(x) = x + 1, then (f ∘ g)(2) = ______.",
-   "answer": "9",
-   "generated": true,
-   "sourcePage": 4,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|0#28",
-   "lessonId": "g|sec-2|math-general|en|0",
-   "format": "blank",
-   "prompt": "If f(x) = 3x, then f⁻¹(x) = ______.",
-   "answer": "x/3",
-   "generated": true,
-   "sourcePage": 4,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|0#29",
-   "lessonId": "g|sec-2|math-general|en|0",
-   "format": "mcq",
-   "prompt": "If f(x) = x² - 1, then f(-3) =",
-   "options": [
-    "10",
-    "-9",
-    "8"
-   ],
-   "answer": "8",
-   "generated": true,
-   "sourcePage": 4,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-general|en|1#1",
    "lessonId": "g|sec-2|math-general|en|1",
    "format": "mcq",
    "prompt": "The function f(x) = x2 is, on the interval (0, ∞):",
    "options": [
-    "decreasing",
     "constant",
+    "decreasing",
     "increasing"
    ],
    "answer": "increasing",
-   "generated": true,
-   "sourcePage": 11,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|1#2",
-   "lessonId": "g|sec-2|math-general|en|1",
-   "format": "mcq",
-   "prompt": "The function f(x) = -x2 is increasing on the interval:",
-   "options": [
-    "(1, ∞)",
-    "(-∞, 0)",
-    "R"
-   ],
-   "answer": "(-∞, 0)",
    "generated": true,
    "sourcePage": 11,
    "source": "authored"
@@ -419,26 +264,11 @@
    "format": "mcq",
    "prompt": "If f is increasing on [1, 4], f(1) = 2 and f(4) = 10, then the range of f on this interval is:",
    "options": [
-    "[2, 10]",
+    "[1, 4]",
     "(3, 10)",
-    "[1, 4]"
+    "[2, 10]"
    ],
    "answer": "[2, 10]",
-   "generated": true,
-   "sourcePage": 11,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|1#5",
-   "lessonId": "g|sec-2|math-general|en|1",
-   "format": "mcq",
-   "prompt": "The function f(x) = x2 - 4x is decreasing on the interval:",
-   "options": [
-    "(-∞, 2)",
-    "R",
-    "(3, ∞)"
-   ],
-   "answer": "(-∞, 2)",
    "generated": true,
    "sourcePage": 11,
    "source": "authored"
@@ -454,46 +284,16 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|math-general|en|1#7",
-   "lessonId": "g|sec-2|math-general|en|1",
-   "format": "mcq",
-   "prompt": "The function f(x) = x3 is increasing on the interval:",
-   "options": [
-    "x < 0",
-    "all real numbers",
-    "0 < x < 3"
-   ],
-   "answer": "all real numbers",
-   "generated": true,
-   "sourcePage": 11,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-general|en|1#8",
    "lessonId": "g|sec-2|math-general|en|1",
    "format": "mcq",
    "prompt": "The function f(x) = |x - 2| is decreasing on:",
    "options": [
-    "(-∞, 2)",
+    "(3, ∞)",
     "R",
-    "(3, ∞)"
+    "(-∞, 2)"
    ],
    "answer": "(-∞, 2)",
-   "generated": true,
-   "sourcePage": 11,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|1#9",
-   "lessonId": "g|sec-2|math-general|en|1",
-   "format": "mcq",
-   "prompt": "The function f(x) = -x3 is decreasing on the interval:",
-   "options": [
-    "x < 0",
-    "all real numbers",
-    "0 < x < 3"
-   ],
-   "answer": "all real numbers",
    "generated": true,
    "sourcePage": 11,
    "source": "authored"
@@ -504,9 +304,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = x2 - 6x is decreasing on:",
    "options": [
-    "(-∞, 3)",
+    "(4, ∞)",
     "R",
-    "(4, ∞)"
+    "(-∞, 3)"
    ],
    "answer": "(-∞, 3)",
    "generated": true,
@@ -529,8 +329,8 @@
    "format": "mcq",
    "prompt": "The function f(x) = -3x + 1 is:",
    "options": [
-    "increasing on R",
     "constant",
+    "increasing on R",
     "decreasing on R"
    ],
    "answer": "decreasing on R",
@@ -545,8 +345,8 @@
    "prompt": "The function f(x) = x2 + 2x is increasing on:",
    "options": [
     "R",
-    "(-∞, -2)",
-    "(-1, ∞)"
+    "(-1, ∞)",
+    "(-∞, -2)"
    ],
    "answer": "(-1, ∞)",
    "generated": true,
@@ -569,9 +369,9 @@
    "format": "mcq",
    "prompt": "If f is decreasing on R, then f(3) is ______ f(5):",
    "options": [
+    "less than",
     "greater than",
-    "equal to",
-    "less than"
+    "equal to"
    ],
    "answer": "greater than",
    "generated": true,
@@ -584,23 +384,8 @@
    "format": "mcq",
    "prompt": "The function f(x) = x3 + x on R is:",
    "options": [
-    "constant",
     "decreasing",
-    "increasing"
-   ],
-   "answer": "increasing",
-   "generated": true,
-   "sourcePage": 11,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|1#17",
-   "lessonId": "g|sec-2|math-general|en|1",
-   "format": "mcq",
-   "prompt": "The function f(x) = x² is, on the interval (0, ∞):",
-   "options": [
     "increasing",
-    "decreasing",
     "constant"
    ],
    "answer": "increasing",
@@ -614,9 +399,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = -x² is increasing on the interval:",
    "options": [
-    "(-∞, 0)",
     "R",
-    "(1, ∞)"
+    "(1, ∞)",
+    "(-∞, 0)"
    ],
    "answer": "(-∞, 0)",
    "generated": true,
@@ -629,9 +414,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = x² - 4x is decreasing on the interval:",
    "options": [
-    "(-∞, 2)",
+    "(3, ∞)",
     "R",
-    "(3, ∞)"
+    "(-∞, 2)"
    ],
    "answer": "(-∞, 2)",
    "generated": true,
@@ -654,101 +439,16 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|math-general|en|1#21",
-   "lessonId": "g|sec-2|math-general|en|1",
-   "format": "mcq",
-   "prompt": "The function f(x) = -x³ is decreasing on the interval:",
-   "options": [
-    "all real numbers",
-    "]-∞, 0[",
-    "]0, 3["
-   ],
-   "answer": "all real numbers",
-   "generated": true,
-   "sourcePage": 11,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|1#22",
-   "lessonId": "g|sec-2|math-general|en|1",
-   "format": "mcq",
-   "prompt": "The function f(x) = x² - 6x is decreasing on:",
-   "options": [
-    "R",
-    "(-∞, 3)",
-    "(4, ∞)"
-   ],
-   "answer": "(-∞, 3)",
-   "generated": true,
-   "sourcePage": 11,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|1#23",
-   "lessonId": "g|sec-2|math-general|en|1",
-   "format": "mcq",
-   "prompt": "The function f(x) = x² + 2x is increasing on:",
-   "options": [
-    "R",
-    "(-1, ∞)",
-    "(-∞, -2)"
-   ],
-   "answer": "(-1, ∞)",
-   "generated": true,
-   "sourcePage": 11,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|1#24",
-   "lessonId": "g|sec-2|math-general|en|1",
-   "format": "mcq",
-   "prompt": "The function f(x) = x³ + x on R is:",
-   "options": [
-    "increasing",
-    "constant",
-    "decreasing"
-   ],
-   "answer": "increasing",
-   "generated": true,
-   "sourcePage": 11,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-general|en|2#1",
    "lessonId": "g|sec-2|math-general|en|2",
    "format": "mcq",
    "prompt": "The function f(x) = x2 is even because f(-x) =",
    "options": [
-    "1/f(x)",
     "f(x)",
+    "1/f(x)",
     "None of the above"
    ],
    "answer": "f(x)",
-   "generated": true,
-   "sourcePage": 15,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|2#2",
-   "lessonId": "g|sec-2|math-general|en|2",
-   "format": "mcq",
-   "prompt": "The function f(x) = x3 is:",
-   "options": [
-    "even",
-    "neither even nor odd",
-    "odd"
-   ],
-   "answer": "odd",
-   "generated": true,
-   "sourcePage": 15,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|2#3",
-   "lessonId": "g|sec-2|math-general|en|2",
-   "format": "blank",
-   "prompt": "The function f(x) = |x| is an ______ function.",
-   "answer": "even",
    "generated": true,
    "sourcePage": 15,
    "source": "authored"
@@ -760,25 +460,10 @@
    "prompt": "The constant function f(x) = 5 is:",
    "options": [
     "even",
-    "odd",
-    "neither even nor odd"
+    "neither even nor odd",
+    "odd"
    ],
    "answer": "even",
-   "generated": true,
-   "sourcePage": 15,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|2#5",
-   "lessonId": "g|sec-2|math-general|en|2",
-   "format": "mcq",
-   "prompt": "The function f(x) = x2 + x is:",
-   "options": [
-    "odd",
-    "even",
-    "neither even nor odd"
-   ],
-   "answer": "neither even nor odd",
    "generated": true,
    "sourcePage": 15,
    "source": "authored"
@@ -794,41 +479,16 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|math-general|en|2#7",
-   "lessonId": "g|sec-2|math-general|en|2",
-   "format": "mcq",
-   "prompt": "The function f(x) = x4 + 2 is:",
-   "options": [
-    "odd",
-    "neither even nor odd",
-    "even"
-   ],
-   "answer": "even",
-   "generated": true,
-   "sourcePage": 15,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-general|en|2#8",
    "lessonId": "g|sec-2|math-general|en|2",
    "format": "mcq",
    "prompt": "If f is an odd function and f(2) = 5, then f(-2) = ______.",
    "options": [
-    "-5",
     "-6",
+    "-5",
     "-4"
    ],
    "answer": "-5",
-   "generated": true,
-   "sourcePage": 15,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|2#9",
-   "lessonId": "g|sec-2|math-general|en|2",
-   "format": "blank",
-   "prompt": "The function f(x) = x4 is an ______ function.",
-   "answer": "even",
    "generated": true,
    "sourcePage": 15,
    "source": "authored"
@@ -840,8 +500,8 @@
    "prompt": "The function f(x) = x2 + 3x4 is:",
    "options": [
     "odd",
-    "neither",
-    "even"
+    "even",
+    "neither"
    ],
    "answer": "even",
    "generated": true,
@@ -854,9 +514,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = x3 + x is:",
    "options": [
-    "odd",
     "even",
-    "neither"
+    "neither",
+    "odd"
    ],
    "answer": "odd",
    "generated": true,
@@ -885,8 +545,8 @@
    "prompt": "The function f(x) = 1/x is:",
    "options": [
     "odd",
-    "even",
-    "neither"
+    "neither",
+    "even"
    ],
    "answer": "odd",
    "generated": true,
@@ -899,9 +559,9 @@
    "format": "mcq",
    "prompt": "The graph of an even function is symmetric about:",
    "options": [
-    "the y-axis",
+    "the origin",
     "the x-axis",
-    "the origin"
+    "the y-axis"
    ],
    "answer": "the y-axis",
    "generated": true,
@@ -915,25 +575,10 @@
    "prompt": "The graph of an odd function is symmetric about:",
    "options": [
     "the x-axis",
-    "the origin",
-    "the y-axis"
+    "the y-axis",
+    "the origin"
    ],
    "answer": "the origin",
-   "generated": true,
-   "sourcePage": 15,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|2#16",
-   "lessonId": "g|sec-2|math-general|en|2",
-   "format": "mcq",
-   "prompt": "The function f(x) = x² is even because f(-x) =",
-   "options": [
-    "1/f(x)",
-    "f(x)",
-    "None of the above"
-   ],
-   "answer": "f(x)",
    "generated": true,
    "sourcePage": 15,
    "source": "authored"
@@ -944,9 +589,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = x³ is:",
    "options": [
-    "neither even nor odd",
+    "even",
     "odd",
-    "even"
+    "neither even nor odd"
    ],
    "answer": "odd",
    "generated": true,
@@ -959,9 +604,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = x² + x is:",
    "options": [
-    "neither even nor odd",
     "odd",
-    "even"
+    "even",
+    "neither even nor odd"
    ],
    "answer": "neither even nor odd",
    "generated": true,
@@ -994,44 +639,14 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|math-general|en|2#21",
-   "lessonId": "g|sec-2|math-general|en|2",
-   "format": "mcq",
-   "prompt": "The function f(x) = x² + 3x⁴ is:",
-   "options": [
-    "neither",
-    "even",
-    "odd"
-   ],
-   "answer": "even",
-   "generated": true,
-   "sourcePage": 15,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|2#22",
-   "lessonId": "g|sec-2|math-general|en|2",
-   "format": "mcq",
-   "prompt": "The function f(x) = x³ + x is:",
-   "options": [
-    "even",
-    "odd",
-    "neither"
-   ],
-   "answer": "odd",
-   "generated": true,
-   "sourcePage": 15,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-general|en|3#1",
    "lessonId": "g|sec-2|math-general|en|3",
    "format": "mcq",
    "prompt": "The image of the graph of f(x) after shifting it 3 units upwards is:",
    "options": [
-    "f(x) + 3",
     "f(x) - 4",
-    "f(x + 2)"
+    "f(x + 2)",
+    "f(x) + 3"
    ],
    "answer": "f(x) + 3",
    "generated": true,
@@ -1044,9 +659,9 @@
    "format": "mcq",
    "prompt": "The image of the graph of f(x) after shifting it 2 units to the left is:",
    "options": [
+    "f(x - 3)",
     "f(x) + 1",
-    "f(x + 2)",
-    "f(x - 3)"
+    "f(x + 2)"
    ],
    "answer": "f(x + 2)",
    "generated": true,
@@ -1059,26 +674,11 @@
    "format": "mcq",
    "prompt": "The graph of f(-x) is the reflection of the graph of f(x) about:",
    "options": [
-    "the y-axis",
     "the x-axis",
-    "the origin"
-   ],
-   "answer": "the y-axis",
-   "generated": true,
-   "sourcePage": 21,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|3#4",
-   "lessonId": "g|sec-2|math-general|en|3",
-   "format": "mcq",
-   "prompt": "The graph of -f(x) is the reflection of the graph of f(x) about:",
-   "options": [
-    "the line x = 1",
-    "the x-axis",
+    "the origin",
     "the y-axis"
    ],
-   "answer": "the x-axis",
+   "answer": "the y-axis",
    "generated": true,
    "sourcePage": 21,
    "source": "authored"
@@ -1124,8 +724,8 @@
    "format": "mcq",
    "prompt": "Changing f(x) to f(x - 1) is a shift:",
    "options": [
-    "1 unit right",
     "1 unit left",
+    "1 unit right",
     "1 unit down"
    ],
    "answer": "1 unit right",
@@ -1139,9 +739,9 @@
    "format": "mcq",
    "prompt": "The graph of f(x + 4) is a shift of the graph of f(x):",
    "options": [
+    "4 units left",
     "4 units up",
-    "4 units right",
-    "4 units left"
+    "4 units right"
    ],
    "answer": "4 units left",
    "generated": true,
@@ -1164,9 +764,9 @@
    "format": "mcq",
    "prompt": "If the graph of f passes through (1, 2), then the graph of f(x) + 3 passes through:",
    "options": [
-    "(1, 5)",
     "(4, 2)",
-    "(1, -1)"
+    "(1, -1)",
+    "(1, 5)"
    ],
    "answer": "(1, 5)",
    "generated": true,
@@ -1180,8 +780,8 @@
    "prompt": "If the graph of f passes through (1, 2), then the graph of f(x - 2) passes through:",
    "options": [
     "(-1, 2)",
-    "(3, 2)",
-    "(1, 0)"
+    "(1, 0)",
+    "(3, 2)"
    ],
    "answer": "(3, 2)",
    "generated": true,
@@ -1204,8 +804,8 @@
    "format": "mcq",
    "prompt": "The graph of 2f(x) is:",
    "options": [
-    "a reflection",
     "a shift up 2 units",
+    "a reflection",
     "a vertical stretch by a factor 2"
    ],
    "answer": "a vertical stretch by a factor 2",
@@ -1219,8 +819,8 @@
    "format": "mcq",
    "prompt": "The graph of f(2x) is:",
    "options": [
-    "a horizontal compression by a factor 1/2",
     "a horizontal stretch by 2",
+    "a horizontal compression by a factor 1/2",
     "a horizontal shift"
    ],
    "answer": "a horizontal compression by a factor 1/2",
@@ -1235,8 +835,8 @@
    "prompt": "The transformation from f(x) to f(-x) is:",
    "options": [
     "a reflection about the x-axis",
-    "a reflection about the y-axis",
-    "a shift"
+    "a shift",
+    "a reflection about the y-axis"
    ],
    "answer": "a reflection about the y-axis",
    "generated": true,
@@ -1249,9 +849,9 @@
    "format": "mcq",
    "prompt": "The solution set of |x - 2| = 3 is:",
    "options": [
+    "{-4, 1}",
     "{6, 1}",
-    "{5, -1}",
-    "{-4, 1}"
+    "{5, -1}"
    ],
    "answer": "{5, -1}",
    "generated": true,
@@ -1264,9 +864,9 @@
    "format": "mcq",
    "prompt": "The solution set of |2x - 3| = 7 is ______.",
    "options": [
-    "{5, -2}",
+    "{7, -2}",
     "{5, 3}",
-    "{7, -2}"
+    "{5, -2}"
    ],
    "answer": "{5, -2}",
    "generated": true,
@@ -1279,9 +879,9 @@
    "format": "mcq",
    "prompt": "The solution set of |x - 1| ≤ 2 is:",
    "options": [
-    "-1 ≤ x ≤ 3",
+    "x ≥ 3",
     "-3 ≤ x ≤ 1",
-    "x ≥ 3"
+    "-1 ≤ x ≤ 3"
    ],
    "answer": "-1 ≤ x ≤ 3",
    "generated": true,
@@ -1294,9 +894,9 @@
    "format": "mcq",
    "prompt": "The solution set of |x - 2| < 3 is ______.",
    "options": [
+    "1 < x < 7",
     "-2 < x < 6",
-    "-1 < x < 5",
-    "1 < x < 7"
+    "-1 < x < 5"
    ],
    "answer": "-1 < x < 5",
    "generated": true,
@@ -1309,9 +909,9 @@
    "format": "mcq",
    "prompt": "The solution set of |x| = 5 is:",
    "options": [
-    "{6}",
+    "{-4}",
     "{5, -5}",
-    "{-4}"
+    "{6}"
    ],
    "answer": "{5, -5}",
    "generated": true,
@@ -1334,9 +934,9 @@
    "format": "mcq",
    "prompt": "The solution set of |x + 1| > 2 is:",
    "options": [
+    "-3 < x < 1",
     "x > 1",
-    "x > 1 or x < -3",
-    "-3 < x < 1"
+    "x > 1 or x < -3"
    ],
    "answer": "x > 1 or x < -3",
    "generated": true,
@@ -1349,9 +949,9 @@
    "format": "mcq",
    "prompt": "The solution set of |2x| = 6 is ______.",
    "options": [
+    "{3, 4}",
     "{5, -3}",
-    "{3, -3}",
-    "{3, 4}"
+    "{3, -3}"
    ],
    "answer": "{3, -3}",
    "generated": true,
@@ -1365,8 +965,8 @@
    "prompt": "The solution set of |x| < 4 is:",
    "options": [
     "x < 5",
-    "-4 < x < 4",
-    "x > -3"
+    "x > -3",
+    "-4 < x < 4"
    ],
    "answer": "-4 < x < 4",
    "generated": true,
@@ -1379,9 +979,9 @@
    "format": "mcq",
    "prompt": "The solution set of |x - 4| = 1 is:",
    "options": [
+    "{5, 3}",
     "{-4, 3}",
-    "{6, -3}",
-    "{5, 3}"
+    "{6, -3}"
    ],
    "answer": "{5, 3}",
    "generated": true,
@@ -1394,9 +994,9 @@
    "format": "mcq",
    "prompt": "The solution set of |3x| = 12 is ______.",
    "options": [
-    "{4, -4}",
     "{6, -4}",
-    "{4, 5}"
+    "{4, 5}",
+    "{4, -4}"
    ],
    "answer": "{4, -4}",
    "generated": true,
@@ -1409,8 +1009,8 @@
    "format": "mcq",
    "prompt": "The solution set of |x + 2| ≥ 3 is:",
    "options": [
-    "x ≥ 1",
     "-5 ≤ x ≤ 1",
+    "x ≥ 1",
     "x ≥ 1 or x ≤ -5"
    ],
    "answer": "x ≥ 1 or x ≤ -5",
@@ -1440,8 +1040,8 @@
    "prompt": "The solution set of |2x - 1| = 5 is:",
    "options": [
     "{3, -2}",
-    "{4, 2}",
-    "{-2, 2}"
+    "{-2, 2}",
+    "{4, 2}"
    ],
    "answer": "{3, -2}",
    "generated": true,
@@ -1454,9 +1054,9 @@
    "format": "mcq",
    "prompt": "The solution set of |x| ≤ 7 is ______.",
    "options": [
-    "-6 ≤ x ≤ 8",
     "-5 ≤ x ≤ 5",
-    "-7 ≤ x ≤ 7"
+    "-7 ≤ x ≤ 7",
+    "-6 ≤ x ≤ 8"
    ],
    "answer": "-7 ≤ x ≤ 7",
    "generated": true,
@@ -1469,8 +1069,8 @@
    "format": "mcq",
    "prompt": "The solution set of |x + 3| < 1 is:",
    "options": [
-    "-4 < x < -2",
     "x < -4",
+    "-4 < x < -2",
     "-2 < x < 4"
    ],
    "answer": "-4 < x < -2",
@@ -1484,9 +1084,9 @@
    "format": "mcq",
    "prompt": "The solution set of |x - 2| ≥ 0 is:",
    "options": [
-    "R",
+    "empty set",
     "{2}",
-    "empty set"
+    "R"
    ],
    "answer": "R",
    "generated": true,
@@ -1510,8 +1110,8 @@
    "prompt": "16^(1/2) =",
    "options": [
     "2",
-    "4",
-    "8"
+    "8",
+    "4"
    ],
    "answer": "4",
    "generated": true,
@@ -1524,9 +1124,9 @@
    "format": "mcq",
    "prompt": "27^(2/3) =",
    "options": [
-    "9",
     "18",
-    "3"
+    "3",
+    "9"
    ],
    "answer": "9",
    "generated": true,
@@ -1549,9 +1149,9 @@
    "format": "mcq",
    "prompt": "x^(1/2) equals:",
    "options": [
-    "x2",
     "√x",
-    "1/x"
+    "1/x",
+    "x2"
    ],
    "answer": "√x",
    "generated": true,
@@ -1574,8 +1174,8 @@
    "format": "mcq",
    "prompt": "(a^m)^(1/n) =",
    "options": [
-    "a^(m/n)",
     "a^n",
+    "a^(m/n)",
     "a^m × a^n"
    ],
    "answer": "a^(m/n)",
@@ -1599,9 +1199,9 @@
    "format": "mcq",
    "prompt": "64^(1/3) =",
    "options": [
-    "8",
     "4",
-    "16"
+    "16",
+    "8"
    ],
    "answer": "4",
    "generated": true,
@@ -1624,9 +1224,9 @@
    "format": "mcq",
    "prompt": "125^(2/3) =",
    "options": [
-    "10",
     "5",
-    "25"
+    "25",
+    "10"
    ],
    "answer": "25",
    "generated": true,
@@ -1650,8 +1250,8 @@
    "prompt": "x^(2/3) equals:",
    "options": [
     "x3",
-    "(cube root of x)2",
-    "x^(3/2)"
+    "x^(3/2)",
+    "(cube root of x)2"
    ],
    "answer": "(cube root of x)2",
    "generated": true,
@@ -1664,21 +1264,6 @@
    "format": "blank",
    "prompt": "100^(1/2) = ______.",
    "answer": "10",
-   "generated": true,
-   "sourcePage": 38,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|5#15",
-   "lessonId": "g|sec-2|math-general|en|5",
-   "format": "mcq",
-   "prompt": "8^(-1/3) =",
-   "options": [
-    "1",
-    "1/2",
-    "-3"
-   ],
-   "answer": "1/2",
    "generated": true,
    "sourcePage": 38,
    "source": "authored"
@@ -1699,9 +1284,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = 2^x is:",
    "options": [
-    "a logarithmic function",
     "an exponential function",
-    "a polynomial"
+    "a polynomial",
+    "a logarithmic function"
    ],
    "answer": "an exponential function",
    "generated": true,
@@ -1739,9 +1324,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = 2^x on R is:",
    "options": [
+    "constant",
     "increasing",
-    "decreasing",
-    "constant"
+    "decreasing"
    ],
    "answer": "increasing",
    "generated": true,
@@ -1754,9 +1339,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = (1/2)^x on R is:",
    "options": [
-    "constant",
     "increasing",
-    "decreasing"
+    "decreasing",
+    "constant"
    ],
    "answer": "decreasing",
    "generated": true,
@@ -1779,9 +1364,9 @@
    "format": "mcq",
    "prompt": "The graph of f(x) = 2^x cuts the y-axis at:",
    "options": [
+    "(1, 0)",
     "(0, 1)",
-    "(0, 0)",
-    "(1, 0)"
+    "(0, 0)"
    ],
    "answer": "(0, 1)",
    "generated": true,
@@ -1804,14 +1389,16 @@
    "format": "mcq",
    "prompt": "2^3 =",
    "options": [
-    "6",
+    "8",
     "9",
-    "8"
+    "6"
    ],
    "answer": "8",
    "generated": true,
    "sourcePage": 44,
-   "source": "authored"
+   "source": "authored",
+   "needsHumanReview": true,
+   "reviewNote": "نص السؤال قصير جدًا"
   },
   {
    "id": "g|sec-2|math-general|en|6#10",
@@ -1829,9 +1416,9 @@
    "format": "mcq",
    "prompt": "The domain of f(x) = 2^x is:",
    "options": [
-    "R",
+    "[2, ∞)",
     "(1, ∞)",
-    "[2, ∞)"
+    "R"
    ],
    "answer": "R",
    "generated": true,
@@ -1854,9 +1441,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = 3^x at x = 0 equals:",
    "options": [
-    "1",
     "0",
-    "3"
+    "3",
+    "1"
    ],
    "answer": "1",
    "generated": true,
@@ -1869,9 +1456,9 @@
    "format": "mcq",
    "prompt": "The graph of f(x) = 2^x does not cut:",
    "options": [
-    "the x-axis",
     "the y-axis",
-    "neither axis"
+    "neither axis",
+    "the x-axis"
    ],
    "answer": "the x-axis",
    "generated": true,
@@ -1884,9 +1471,9 @@
    "format": "mcq",
    "prompt": "The function f(x) = (1/3)^x is:",
    "options": [
-    "decreasing",
+    "constant",
     "increasing",
-    "constant"
+    "decreasing"
    ],
    "answer": "decreasing",
    "generated": true,
@@ -1899,8 +1486,8 @@
    "format": "mcq",
    "prompt": "The exponential function a^x is increasing when:",
    "options": [
-    "a = 0",
     "a < 2",
+    "a = 0",
     "a > 1"
    ],
    "answer": "a > 1",
@@ -1914,9 +1501,9 @@
    "format": "mcq",
    "prompt": "The solution of 2^x = 8 is:",
    "options": [
+    "2",
     "4",
-    "3",
-    "2"
+    "3"
    ],
    "answer": "3",
    "generated": true,
@@ -1940,8 +1527,8 @@
    "prompt": "The solution of 4^x = 2 is:",
    "options": [
     "2",
-    "1/2",
-    "1"
+    "1",
+    "1/2"
    ],
    "answer": "1/2",
    "generated": true,
@@ -1964,9 +1551,9 @@
    "format": "mcq",
    "prompt": "The solution of 2^(2x) = 16 is:",
    "options": [
+    "1",
     "2",
-    "4",
-    "1"
+    "4"
    ],
    "answer": "2",
    "generated": true,
@@ -1989,9 +1576,9 @@
    "format": "mcq",
    "prompt": "If 2^x = 2^3 then x =",
    "options": [
+    "8",
     "6",
-    "3",
-    "8"
+    "3"
    ],
    "answer": "3",
    "generated": true,
@@ -2015,8 +1602,8 @@
    "prompt": "The solution of 2^x = 32 is:",
    "options": [
     "4",
-    "5",
-    "6"
+    "6",
+    "5"
    ],
    "answer": "5",
    "generated": true,
@@ -2039,8 +1626,8 @@
    "format": "mcq",
    "prompt": "The solution of 4^x = 1/2 is:",
    "options": [
-    "2/2",
     "-2",
+    "2/2",
     "-1/2"
    ],
    "answer": "-1/2",
@@ -2064,8 +1651,8 @@
    "format": "mcq",
    "prompt": "The solution of 5^x = 125 is:",
    "options": [
-    "4",
     "2",
+    "4",
     "3"
    ],
    "answer": "3",
@@ -2089,9 +1676,9 @@
    "format": "mcq",
    "prompt": "The solution of 10^x = 1000 is:",
    "options": [
+    "2",
     "4",
-    "3",
-    "2"
+    "3"
    ],
    "answer": "3",
    "generated": true,
@@ -2114,46 +1701,11 @@
    "format": "mcq",
    "prompt": "log2 8 =",
    "options": [
-    "2",
+    "4",
     "3",
-    "4"
+    "2"
    ],
    "answer": "3",
-   "generated": true,
-   "sourcePage": 51,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|8#2",
-   "lessonId": "g|sec-2|math-general|en|8",
-   "format": "blank",
-   "prompt": "log3 9 = ______.",
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 51,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|8#3",
-   "lessonId": "g|sec-2|math-general|en|8",
-   "format": "mcq",
-   "prompt": "log5 1 =",
-   "options": [
-    "1",
-    "0",
-    "5"
-   ],
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 51,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|8#4",
-   "lessonId": "g|sec-2|math-general|en|8",
-   "format": "blank",
-   "prompt": "log10 100 = ______.",
-   "answer": "2",
    "generated": true,
    "sourcePage": 51,
    "source": "authored"
@@ -2164,9 +1716,9 @@
    "format": "mcq",
    "prompt": "The domain of f(x) = log x is:",
    "options": [
+    "[1, ∞)",
     "(0, ∞)",
-    "R",
-    "[1, ∞)"
+    "R"
    ],
    "answer": "(0, ∞)",
    "generated": true,
@@ -2179,51 +1731,11 @@
    "format": "mcq",
    "prompt": "The logarithmic function is the inverse of:",
    "options": [
-    "the sine function",
     "the quadratic function",
+    "the sine function",
     "the exponential function"
    ],
    "answer": "the exponential function",
-   "generated": true,
-   "sourcePage": 51,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|8#7",
-   "lessonId": "g|sec-2|math-general|en|8",
-   "format": "blank",
-   "prompt": "log2 2 = ______.",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 51,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|8#8",
-   "lessonId": "g|sec-2|math-general|en|8",
-   "format": "mcq",
-   "prompt": "log4 16 =",
-   "options": [
-    "8",
-    "4",
-    "2"
-   ],
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 51,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|8#9",
-   "lessonId": "g|sec-2|math-general|en|8",
-   "format": "mcq",
-   "prompt": "log2 16 =",
-   "options": [
-    "2",
-    "4",
-    "8"
-   ],
-   "answer": "4",
    "generated": true,
    "sourcePage": 51,
    "source": "authored"
@@ -2244,9 +1756,9 @@
    "format": "mcq",
    "prompt": "log5 25 =",
    "options": [
-    "2",
+    "1",
     "5",
-    "1"
+    "2"
    ],
    "answer": "2",
    "generated": true,
@@ -2269,9 +1781,9 @@
    "format": "mcq",
    "prompt": "The domain of f(x) = log(x - 2) is:",
    "options": [
-    "x > 2",
+    "R",
     "x ≥ 3",
-    "R"
+    "x > 2"
    ],
    "answer": "x > 2",
    "generated": true,
@@ -2314,21 +1826,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|math-general|en|8#17",
-   "lessonId": "g|sec-2|math-general|en|8",
-   "format": "mcq",
-   "prompt": "log₂ 8 =",
-   "options": [
-    "4",
-    "3",
-    "2"
-   ],
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 51,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-general|en|8#18",
    "lessonId": "g|sec-2|math-general|en|8",
    "format": "blank",
@@ -2344,9 +1841,9 @@
    "format": "mcq",
    "prompt": "log₅ 1 =",
    "options": [
+    "1",
     "5",
-    "0",
-    "1"
+    "0"
    ],
    "answer": "0",
    "generated": true,
@@ -2379,9 +1876,9 @@
    "format": "mcq",
    "prompt": "log₄ 16 =",
    "options": [
-    "4",
+    "2",
     "8",
-    "2"
+    "4"
    ],
    "answer": "2",
    "generated": true,
@@ -2394,80 +1891,10 @@
    "format": "mcq",
    "prompt": "log₂ 16 =",
    "options": [
-    "2",
+    "8",
     "4",
-    "8"
-   ],
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 51,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|8#24",
-   "lessonId": "g|sec-2|math-general|en|8",
-   "format": "blank",
-   "prompt": "log₃ 81 = ______.",
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 51,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|8#25",
-   "lessonId": "g|sec-2|math-general|en|8",
-   "format": "mcq",
-   "prompt": "log₅ 25 =",
-   "options": [
-    "5",
-    "1",
     "2"
    ],
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 51,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|8#26",
-   "lessonId": "g|sec-2|math-general|en|8",
-   "format": "blank",
-   "prompt": "log₁₀ 1 = ______.",
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 51,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|8#27",
-   "lessonId": "g|sec-2|math-general|en|8",
-   "format": "blank",
-   "prompt": "log₇ 7 = ______.",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 51,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|8#28",
-   "lessonId": "g|sec-2|math-general|en|8",
-   "format": "mcq",
-   "prompt": "log₂ 1 =",
-   "options": [
-    "0",
-    "2",
-    "1"
-   ],
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 51,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|8#29",
-   "lessonId": "g|sec-2|math-general|en|8",
-   "format": "blank",
-   "prompt": "log₁₀ 10000 = ______.",
    "answer": "4",
    "generated": true,
    "sourcePage": 51,
@@ -2479,8 +1906,8 @@
    "format": "mcq",
    "prompt": "log (a × b) =",
    "options": [
-    "log a",
     "log a + log b",
+    "log a",
     "log(a + b)"
    ],
    "answer": "log a + log b",
@@ -2499,66 +1926,6 @@
     "n log a"
    ],
    "answer": "n log a",
-   "generated": true,
-   "sourcePage": 56,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|9#4",
-   "lessonId": "g|sec-2|math-general|en|9",
-   "format": "blank",
-   "prompt": "log2 8 + log2 4 = ______.",
-   "answer": "5",
-   "generated": true,
-   "sourcePage": 56,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|9#5",
-   "lessonId": "g|sec-2|math-general|en|9",
-   "format": "mcq",
-   "prompt": "log3 9 - log3 3 =",
-   "options": [
-    "6",
-    "3",
-    "1"
-   ],
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 56,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|9#6",
-   "lessonId": "g|sec-2|math-general|en|9",
-   "format": "blank",
-   "prompt": "log10 1000 = ______.",
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 56,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|9#7",
-   "lessonId": "g|sec-2|math-general|en|9",
-   "format": "mcq",
-   "prompt": "log2 42 =",
-   "options": [
-    "4",
-    "8",
-    "2"
-   ],
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 56,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|9#8",
-   "lessonId": "g|sec-2|math-general|en|9",
-   "format": "blank",
-   "prompt": "log5 25 + log5 5 = ______.",
-   "answer": "3",
    "generated": true,
    "sourcePage": 56,
    "source": "authored"
@@ -2604,9 +1971,9 @@
    "format": "mcq",
    "prompt": "log₃ 9 - log₃ 3 =",
    "options": [
+    "1",
     "6",
-    "3",
-    "1"
+    "3"
    ],
    "answer": "1",
    "generated": true,
@@ -2629,8 +1996,8 @@
    "format": "mcq",
    "prompt": "log₂ 4² =",
    "options": [
-    "8",
     "2",
+    "8",
     "4"
    ],
    "answer": "4",
@@ -2649,39 +2016,14 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|math-general|en|9#20",
-   "lessonId": "g|sec-2|math-general|en|9",
-   "format": "mcq",
-   "prompt": "log₂ (8 × 4) =",
-   "options": [
-    "12",
-    "7",
-    "5"
-   ],
-   "answer": "5",
-   "generated": true,
-   "sourcePage": 56,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|9#21",
-   "lessonId": "g|sec-2|math-general|en|9",
-   "format": "blank",
-   "prompt": "log₃ (81 ÷ 9) = ______.",
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 56,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-general|en|10#1",
    "lessonId": "g|sec-2|math-general|en|10",
    "format": "mcq",
    "prompt": "lim(x→2) (3x + 1) =",
    "options": [
     "6",
-    "7",
-    "5"
+    "5",
+    "7"
    ],
    "answer": "7",
    "generated": true,
@@ -2705,8 +2047,8 @@
    "prompt": "lim(x→0) 5 =",
    "options": [
     "does not exist",
-    "0",
-    "5"
+    "5",
+    "0"
    ],
    "answer": "5",
    "generated": true,
@@ -2724,60 +2066,15 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|math-general|en|10#5",
-   "lessonId": "g|sec-2|math-general|en|10",
-   "format": "mcq",
-   "prompt": "lim(x→2) (x2 - 4)/(x - 2) =",
-   "options": [
-    "does not exist",
-    "0",
-    "4"
-   ],
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 64,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|10#6",
-   "lessonId": "g|sec-2|math-general|en|10",
-   "format": "blank",
-   "prompt": "lim(x→1) (x2 - 1)/(x - 1) = ______.",
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 64,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-general|en|10#7",
    "lessonId": "g|sec-2|math-general|en|10",
    "format": "mcq",
    "prompt": "If f(x) = x + 2, then lim(x→2) f(x) =",
    "options": [
-    "2",
     "0",
-    "4"
+    "4",
+    "2"
    ],
-   "answer": "4",
-   "generated": true,
-   "sourcePage": 64,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|10#8",
-   "lessonId": "g|sec-2|math-general|en|10",
-   "format": "blank",
-   "prompt": "lim(x→-1) (x2 + 2x + 1) = ______.",
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 64,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|10#9",
-   "lessonId": "g|sec-2|math-general|en|10",
-   "format": "blank",
-   "prompt": "lim(x→1) (x² + 3) = ______.",
    "answer": "4",
    "generated": true,
    "sourcePage": 64,
@@ -2824,9 +2121,9 @@
    "format": "mcq",
    "prompt": "lim(x→3) (x2 - 9)/(x - 3) =",
    "options": [
+    "3",
     "0",
-    "6",
-    "3"
+    "6"
    ],
    "answer": "6",
    "generated": true,
@@ -2864,91 +2161,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|math-general|en|11#4",
-   "lessonId": "g|sec-2|math-general|en|11",
-   "format": "blank",
-   "prompt": "lim(x→1) (x3 - 1)/(x - 1) = ______.",
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 70,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|11#5",
-   "lessonId": "g|sec-2|math-general|en|11",
-   "format": "mcq",
-   "prompt": "lim(x→-2) (x2 - 4)/(x + 2) =",
-   "options": [
-    "-4",
-    "0",
-    "5"
-   ],
-   "answer": "-4",
-   "generated": true,
-   "sourcePage": 70,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|11#6",
-   "lessonId": "g|sec-2|math-general|en|11",
-   "format": "blank",
-   "prompt": "lim(x→4) (x2 - 16)/(x - 4) = ______.",
-   "answer": "8",
-   "generated": true,
-   "sourcePage": 70,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|11#7",
-   "lessonId": "g|sec-2|math-general|en|11",
-   "format": "mcq",
-   "prompt": "lim(x→2) (x2 - 2x)/(x - 2) =",
-   "options": [
-    "0",
-    "2",
-    "1"
-   ],
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 70,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|11#8",
-   "lessonId": "g|sec-2|math-general|en|11",
-   "format": "blank",
-   "prompt": "lim(x→0) (x2 + 3x)/x = ______.",
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 70,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|11#9",
-   "lessonId": "g|sec-2|math-general|en|11",
-   "format": "mcq",
-   "prompt": "lim(x→3) (x² - 9)/(x - 3) =",
-   "options": [
-    "6",
-    "3",
-    "0"
-   ],
-   "answer": "6",
-   "generated": true,
-   "sourcePage": 70,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|11#10",
-   "lessonId": "g|sec-2|math-general|en|11",
-   "format": "blank",
-   "prompt": "lim(x→2) (x² - 5x + 6)/(x - 2) = ______.",
-   "answer": "-1",
-   "generated": true,
-   "sourcePage": 70,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-general|en|11#11",
    "lessonId": "g|sec-2|math-general|en|11",
    "format": "blank",
@@ -2965,8 +2177,8 @@
    "prompt": "lim(x→-2) (x² - 4)/(x + 2) =",
    "options": [
     "5",
-    "0",
-    "-4"
+    "-4",
+    "0"
    ],
    "answer": "-4",
    "generated": true,
@@ -2989,8 +2201,8 @@
    "format": "mcq",
    "prompt": "lim(x→2) (x² - 2x)/(x - 2) =",
    "options": [
-    "1",
     "2",
+    "1",
     "0"
    ],
    "answer": "2",
@@ -3015,8 +2227,8 @@
    "prompt": "lim(x→∞) 1/x =",
    "options": [
     "1",
-    "infinity",
-    "0"
+    "0",
+    "infinity"
    ],
    "answer": "0",
    "generated": true,
@@ -3039,9 +2251,9 @@
    "format": "mcq",
    "prompt": "lim(x→∞) (2x + 1)/x =",
    "options": [
+    "1",
     "infinity",
-    "2",
-    "1"
+    "2"
    ],
    "answer": "2",
    "generated": true,
@@ -3059,74 +2271,14 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|math-general|en|12#5",
-   "lessonId": "g|sec-2|math-general|en|12",
-   "format": "mcq",
-   "prompt": "lim(x→∞) (x + 1)/x2 =",
-   "options": [
-    "1",
-    "infinity",
-    "0"
-   ],
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 76,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|12#6",
-   "lessonId": "g|sec-2|math-general|en|12",
-   "format": "blank",
-   "prompt": "lim(x→-∞) 1/x2 = ______.",
-   "answer": "0",
-   "generated": true,
-   "sourcePage": 76,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|12#7",
-   "lessonId": "g|sec-2|math-general|en|12",
-   "format": "mcq",
-   "prompt": "lim(x→∞) (4x2 - 1)/(2x2 + 3) =",
-   "options": [
-    "1/2",
-    "4",
-    "2"
-   ],
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 76,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|12#8",
-   "lessonId": "g|sec-2|math-general|en|12",
-   "format": "blank",
-   "prompt": "lim(x→∞) (x2 + x)/x2 = ______.",
-   "answer": "1",
-   "generated": true,
-   "sourcePage": 76,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|12#9",
-   "lessonId": "g|sec-2|math-general|en|12",
-   "format": "blank",
-   "prompt": "lim(x→∞) (3x² + 1)/x² = ______.",
-   "answer": "3",
-   "generated": true,
-   "sourcePage": 76,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-general|en|12#10",
    "lessonId": "g|sec-2|math-general|en|12",
    "format": "mcq",
    "prompt": "lim(x→∞) (x + 1)/x² =",
    "options": [
     "∞",
-    "0",
-    "1"
+    "1",
+    "0"
    ],
    "answer": "0",
    "generated": true,
@@ -3149,9 +2301,9 @@
    "format": "mcq",
    "prompt": "lim(x→∞) (4x² - 1)/(2x² + 3) =",
    "options": [
+    "1/2",
     "2",
-    "4",
-    "1/2"
+    "4"
    ],
    "answer": "2",
    "generated": true,
@@ -3175,8 +2327,8 @@
    "prompt": "In triangle ABC: a/sin A =",
    "options": [
     "b/cos B",
-    "b/sin B",
-    "None of the above"
+    "None of the above",
+    "b/sin B"
    ],
    "answer": "b/sin B",
    "generated": true,
@@ -3224,8 +2376,8 @@
    "format": "mcq",
    "prompt": "The sine rule is used when we know:",
    "options": [
-    "two angles and a side",
     "two sides and the included angle",
+    "two angles and a side",
     "three sides"
    ],
    "answer": "two angles and a side",
@@ -3249,9 +2401,9 @@
    "format": "mcq",
    "prompt": "In a triangle with angles 30°, 60°, 90° whose side opposite 90° is 10, the side opposite 30° is:",
    "options": [
-    "10",
     "5",
-    "5√3"
+    "5√3",
+    "10"
    ],
    "answer": "5",
    "generated": true,
@@ -3275,8 +2427,8 @@
    "prompt": "The cosine rule: c2 =",
    "options": [
     "a2 + b2 - 2ab cos C",
-    "a2 + b2 + 3ab cos C",
-    "a2 - b2"
+    "a2 - b2",
+    "a2 + b2 + 3ab cos C"
    ],
    "answer": "a2 + b2 - 2ab cos C",
    "generated": true,
@@ -3324,8 +2476,8 @@
    "format": "mcq",
    "prompt": "The cosine rule is used when we know:",
    "options": [
-    "two angles and a side",
     "three angles",
+    "two angles and a side",
     "two sides and the included angle"
    ],
    "answer": "two sides and the included angle",
@@ -3339,21 +2491,6 @@
    "format": "blank",
    "prompt": "In a triangle, a = 6, b = 8 and c = 10, then cos C = ______.",
    "answer": "0",
-   "generated": true,
-   "sourcePage": 90,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|math-general|en|14#7",
-   "lessonId": "g|sec-2|math-general|en|14",
-   "format": "mcq",
-   "prompt": "In a triangle, a = 2, b = 3 and cos C = 1/3, then c2 =",
-   "options": [
-    "11",
-    "9",
-    "13"
-   ],
-   "answer": "9",
    "generated": true,
    "sourcePage": 90,
    "source": "authored"
@@ -3374,8 +2511,8 @@
    "format": "mcq",
    "prompt": "In triangle ABC: a = 5, b = 7 and c = 8. Prove that m(∠B) = 60°.",
    "options": [
-    "cos B = 1/2, so m(∠B) = 60°",
     "cos B = -1/2, so m(∠B) = 120°",
+    "cos B = 1/2, so m(∠B) = 60°",
     "cos B = √3/2, so m(∠B) = 30°"
    ],
    "answer": "cos B = 1/2, so m(∠B) = 60°",
@@ -3404,9 +2541,9 @@
    "format": "mcq",
    "prompt": "In triangle ABC: a = 13, b = 7 and c = 13, find m(∠C).",
    "options": [
-    "≈ 105.6°",
+    "≈ 60°",
     "≈ 74.4°",
-    "≈ 60°"
+    "≈ 105.6°"
    ],
    "answer": "≈ 74.4°",
    "generated": true,
@@ -3419,9 +2556,9 @@
    "format": "mcq",
    "prompt": "In triangle ABC: a = 13, b = 8 and c = 7, find m(∠A).",
    "options": [
-    "90°",
+    "60°",
     "120°",
-    "60°"
+    "90°"
    ],
    "answer": "120°",
    "generated": true,
@@ -3434,9 +2571,9 @@
    "format": "mcq",
    "prompt": "In triangle ABC: a = 10, b = 17 and c = 21, find the measurement of the smallest angle.",
    "options": [
-    "≈ 28.0°",
+    "≈ 14.5°",
     "≈ 52.6°",
-    "≈ 14.5°"
+    "≈ 28.0°"
    ],
    "answer": "≈ 28.0°",
    "generated": true,
@@ -3450,8 +2587,8 @@
    "prompt": "In triangle ABC: a = 5, b = 6 and c = 7, find the measurement of the largest angle.",
    "options": [
     "≈ 57.1°",
-    "≈ 101.5°",
-    "≈ 78.5°"
+    "≈ 78.5°",
+    "≈ 101.5°"
    ],
    "answer": "≈ 78.5°",
    "generated": true,
@@ -3464,9 +2601,9 @@
    "format": "mcq",
    "prompt": "In triangle ABC: a = 17, b = 11 and m(∠C) = 42°, find c to the nearest two decimals.",
    "options": [
-    "13.24 cm",
     "9.87 cm",
-    "11.49 cm"
+    "11.49 cm",
+    "13.24 cm"
    ],
    "answer": "11.49 cm",
    "generated": true,
@@ -3479,9 +2616,9 @@
    "format": "mcq",
    "prompt": "In triangle ABC: b = 16 cm, c = 14 cm and m(∠A) = 72°, find a to the nearest two decimals.",
    "options": [
-    "15.02 cm",
     "17.71 cm",
-    "19.34 cm"
+    "19.34 cm",
+    "15.02 cm"
    ],
    "answer": "17.71 cm",
    "generated": true,
@@ -3495,8 +2632,8 @@
    "prompt": "The triangle ABC in which a = 3 cm, b = 5 cm and c = √19 cm: find m(∠C).",
    "options": [
     "120°",
-    "30°",
-    "60°"
+    "60°",
+    "30°"
    ],
    "answer": "60°",
    "generated": true,
@@ -3510,8 +2647,8 @@
    "prompt": "The triangle ABC in which a = 3 cm, b = 5 cm and c = √19 cm: find the area of triangle ABC.",
    "options": [
     "13 cm2",
-    "6.5 cm2",
-    "7.5 cm2"
+    "7.5 cm2",
+    "6.5 cm2"
    ],
    "answer": "6.5 cm2",
    "generated": true,
@@ -3524,9 +2661,9 @@
    "format": "mcq",
    "prompt": "ABC is a triangle in which a = 9 cm, b = 15 cm and c = 21 cm. The largest angle of the triangle is:",
    "options": [
-    "120°",
+    "150°",
     "100°",
-    "150°"
+    "120°"
    ],
    "answer": "120°",
    "generated": true,
@@ -3539,9 +2676,9 @@
    "format": "mcq",
    "prompt": "ABCD is a parallelogram in which AB = 12 cm, BC = 10 cm and the diagonal BD = 14 cm. The diagonal AC to the nearest centimeter is:",
    "options": [
-    "22 cm",
     "14 cm",
-    "17 cm"
+    "17 cm",
+    "22 cm"
    ],
    "answer": "17 cm",
    "generated": true,
@@ -3555,8 +2692,8 @@
    "prompt": "ABCD is a quadrilateral in which BD = 78 cm, CD = 96 cm, m(∠BCD) = 97°, m(∠ABD) = 72° and m(∠ADB) = 43°. The length AB is:",
    "options": [
     "47.2 cm",
-    "58.7 cm",
-    "72.0 cm"
+    "72.0 cm",
+    "58.7 cm"
    ],
    "answer": "58.7 cm",
    "generated": true,
@@ -3574,29 +2711,14 @@
    "source": "printed"
   },
   {
-   "id": "g|sec-2|math-general|en|14#23",
-   "lessonId": "g|sec-2|math-general|en|14",
-   "format": "mcq",
-   "prompt": "The cosine rule: c² =",
-   "options": [
-    "a² + b² + 3ab cos C",
-    "a² - b²",
-    "a² + b² - 2ab cos C"
-   ],
-   "answer": "a² + b² - 2ab cos C",
-   "generated": true,
-   "sourcePage": 90,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|math-general|en|14#24",
    "lessonId": "g|sec-2|math-general|en|14",
    "format": "mcq",
    "prompt": "In a triangle, a = 2, b = 3 and cos C = 1/3, then c² =",
    "options": [
+    "11",
     "13",
-    "9",
-    "11"
+    "9"
    ],
    "answer": "9",
    "generated": true,
@@ -3608,22 +2730,22 @@
   {
    "lessonId": "g|sec-2|math-general|en|0",
    "title": "1-1 Real functions",
-   "count": 28
+   "count": 17
   },
   {
    "lessonId": "g|sec-2|math-general|en|1",
    "title": "1-2 Monotony of functions",
-   "count": 24
+   "count": 15
   },
   {
    "lessonId": "g|sec-2|math-general|en|2",
    "title": "1-3 Even and odd functions",
-   "count": 22
+   "count": 14
   },
   {
    "lessonId": "g|sec-2|math-general|en|3",
    "title": "1-4 Graphical representation of functions and geometric transformations",
-   "count": 16
+   "count": 15
   },
   {
    "lessonId": "g|sec-2|math-general|en|4",
@@ -3633,7 +2755,7 @@
   {
    "lessonId": "g|sec-2|math-general|en|5",
    "title": "2-1 Rational exponents",
-   "count": 16
+   "count": 15
   },
   {
    "lessonId": "g|sec-2|math-general|en|6",
@@ -3648,27 +2770,27 @@
   {
    "lessonId": "g|sec-2|math-general|en|8",
    "title": "2-4 Logarithmic function and its graphical representation",
-   "count": 29
+   "count": 16
   },
   {
    "lessonId": "g|sec-2|math-general|en|9",
    "title": "2-5 Some properties of logarithms",
-   "count": 16
+   "count": 9
   },
   {
    "lessonId": "g|sec-2|math-general|en|10",
    "title": "3-1 Introduction to limits",
-   "count": 12
+   "count": 8
   },
   {
    "lessonId": "g|sec-2|math-general|en|11",
    "title": "3-2 Finding the limit of a function algebraically",
-   "count": 15
+   "count": 8
   },
   {
    "lessonId": "g|sec-2|math-general|en|12",
    "title": "3-3 Limit of a function at infinity",
-   "count": 13
+   "count": 8
   },
   {
    "lessonId": "g|sec-2|math-general|en|13",
@@ -3678,7 +2800,7 @@
   {
    "lessonId": "g|sec-2|math-general|en|14",
    "title": "4-2 Cosine rule",
-   "count": 23
+   "count": 22
   }
  ],
  "lessons": [

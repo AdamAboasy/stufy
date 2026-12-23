@@ -8,9 +8,9 @@
    "format": "mcq",
    "prompt": "Freeware programs are the programs whose owner allows others to:",
    "options": [
-    "use them free of charge or with written permission from him",
     "use them only after paying a yearly fee",
-    "modify their source code only"
+    "modify their source code only",
+    "use them free of charge or with written permission from him"
    ],
    "answer": "use them free of charge or with written permission from him",
    "generated": true,
@@ -34,8 +34,8 @@
    "prompt": "A static web page can be saved with the extension:",
    "options": [
     "php or aspx",
-    "htm or html",
-    "sql or mdb"
+    "sql or mdb",
+    "htm or html"
    ],
    "answer": "htm or html",
    "generated": true,
@@ -58,9 +58,9 @@
    "format": "mcq",
    "prompt": "The code of a dynamic web page is executed on:",
    "options": [
+    "the client browser only",
     "the printer",
-    "the server",
-    "the client browser only"
+    "the server"
    ],
    "answer": "the server",
    "generated": true,
@@ -83,9 +83,9 @@
    "format": "mcq",
    "prompt": "The hardware server is:",
    "options": [
-    "a device with high technical specifications that controls the rest of the network devices",
     "a browser program",
-    "a role run in the network through software"
+    "a role run in the network through software",
+    "a device with high technical specifications that controls the rest of the network devices"
    ],
    "answer": "a device with high technical specifications that controls the rest of the network devices",
    "generated": true,
@@ -98,8 +98,8 @@
    "format": "mcq",
    "prompt": "The aim of the project in this unit is:",
    "options": [
-    "designing a computer game",
     "designing and creating a site of an illustrated dictionary of computer terms using free or open source programs",
+    "designing a computer game",
     "building a social network"
    ],
    "answer": "designing and creating a site of an illustrated dictionary of computer terms using free or open source programs",
@@ -124,8 +124,8 @@
    "prompt": "One of the tasks to be implemented in creating the site is:",
    "options": [
     "writing a book about computers",
-    "adding a term in Arabic and English with its scientific definition and a picture",
-    "printing the dictionary on paper"
+    "printing the dictionary on paper",
+    "adding a term in Arabic and English with its scientific definition and a picture"
    ],
    "answer": "adding a term in Arabic and English with its scientific definition and a picture",
    "generated": true,
@@ -148,9 +148,9 @@
    "format": "mcq",
    "prompt": "The option selected for publishing the project site is:",
    "options": [
-    "publishing the site locally on your computer Localhost",
     "booking a site on a paid host server",
-    "booking a site on a free hosting server"
+    "booking a site on a free hosting server",
+    "publishing the site locally on your computer Localhost"
    ],
    "answer": "publishing the site locally on your computer Localhost",
    "generated": true,
@@ -163,9 +163,9 @@
    "format": "mcq",
    "prompt": "The first stage of the implementation of the project is:",
    "options": [
-    "determining the project's web pages, the name of each page, the purpose and its content",
+    "creating the database tables",
     "publishing the site on the internet",
-    "creating the database tables"
+    "determining the project's web pages, the name of each page, the purpose and its content"
    ],
    "answer": "determining the project's web pages, the name of each page, the purpose and its content",
    "generated": true,
@@ -188,9 +188,9 @@
    "format": "mcq",
    "prompt": "The Connection.php page is separated in order to:",
    "options": [
-    "delete a term from the database",
+    "show the banner picture on every page",
     "limit typing the code that connects to the database to one line at the beginning of each page",
-    "show the banner picture on every page"
+    "delete a term from the database"
    ],
    "answer": "limit typing the code that connects to the database to one line at the beginning of each page",
    "generated": true,
@@ -213,8 +213,8 @@
    "format": "mcq",
    "prompt": "The page used to add a term and all its data in the terminology table is:",
    "options": [
-    "Add_Term.php",
     "Help.php",
+    "Add_Term.php",
     "Search_Term.php"
    ],
    "answer": "Add_Term.php",
@@ -228,9 +228,9 @@
    "format": "mcq",
    "prompt": "The database is:",
    "options": [
-    "a type of computer network",
     "a program for designing web pages",
-    "a store of a set of structured data associated with a particular subject in order to restore it to make decisions"
+    "a store of a set of structured data associated with a particular subject in order to restore it to make decisions",
+    "a type of computer network"
    ],
    "answer": "a store of a set of structured data associated with a particular subject in order to restore it to make decisions",
    "generated": true,
@@ -253,9 +253,9 @@
    "format": "mcq",
    "prompt": "A record in a data table is:",
    "options": [
+    "a row containing all the data for only one person or one case",
     "the name of the field",
-    "a column in the table",
-    "a row containing all the data for only one person or one case"
+    "a column in the table"
    ],
    "answer": "a row containing all the data for only one person or one case",
    "generated": true,
@@ -278,9 +278,9 @@
    "format": "mcq",
    "prompt": "The field data types mentioned in the lesson are:",
    "options": [
+    "Integer, Float and Boolean only",
     "Text, Image and Video",
-    "String, Numeric and Date",
-    "Integer, Float and Boolean only"
+    "String, Numeric and Date"
    ],
    "answer": "String, Numeric and Date",
    "generated": true,
@@ -329,8 +329,8 @@
    "prompt": "HTML pages are saved with the extension:",
    "options": [
     "txt",
-    "htm or html",
-    "php only"
+    "php only",
+    "htm or html"
    ],
    "answer": "htm or html",
    "generated": true,
@@ -353,8 +353,8 @@
    "format": "mcq",
    "prompt": "Which of the following tags has no close or end?",
    "options": [
-    "<BR>",
     "<Title>",
+    "<BR>",
     "<Body>"
    ],
    "answer": "<BR>",
@@ -378,9 +378,9 @@
    "format": "mcq",
    "prompt": "In the tag <H1> ... </H1>, the number 1 refers to:",
    "options": [
-    "the largest font size",
     "the smallest font size",
-    "the number of paragraphs"
+    "the number of paragraphs",
+    "the largest font size"
    ],
    "answer": "the largest font size",
    "generated": true,
@@ -393,9 +393,9 @@
    "format": "mcq",
    "prompt": "The result of 10 % 3 in PHP is:",
    "options": [
+    "0",
     "1",
-    "3",
-    "0"
+    "3"
    ],
    "answer": "1",
    "generated": true,
@@ -418,9 +418,9 @@
    "format": "mcq",
    "prompt": "The operator $x++ means:",
    "options": [
-    "$x = $x * 1 (multiply by 1)",
     "$x = $x - 1 (decrease by 1)",
-    "$x = $x + 1 (increase by 1)"
+    "$x = $x + 1 (increase by 1)",
+    "$x = $x * 1 (multiply by 1)"
    ],
    "answer": "$x = $x + 1 (increase by 1)",
    "generated": true,
@@ -443,8 +443,8 @@
    "format": "mcq",
    "prompt": "The logical operators in PHP are symbolized as:",
    "options": [
-    "|| , && and ! (logical operators)",
     "+ , - and * (arithmetic operators)",
+    "|| , && and ! (logical operators)",
     "== , != and > (comparison operators)"
    ],
    "answer": "|| , && and ! (logical operators)",
@@ -469,8 +469,8 @@
    "prompt": "The number of types of operators in the PHP language mentioned in the lesson is:",
    "options": [
     "three",
-    "two",
-    "five"
+    "five",
+    "two"
    ],
    "answer": "three",
    "generated": true,
@@ -483,14 +483,16 @@
    "format": "mcq",
    "prompt": "The add term page is named:",
    "options": [
-    "Help.php",
     "Edit_term.php",
+    "Help.php",
     "Add_Term.php"
    ],
    "answer": "Add_Term.php",
    "generated": true,
    "sourcePage": 59,
-   "source": "authored"
+   "source": "authored",
+   "needsHumanReview": true,
+   "reviewNote": "صفحة السؤال 59 بره نطاق الدرس (95–95)"
   },
   {
    "id": "g|sec-2|ict|en|6#2",

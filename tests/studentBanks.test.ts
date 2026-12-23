@@ -24,12 +24,12 @@ test('تالتة عام علمي: بنوك مواده بس — ٨ بنوك / ١�
     subjectIds: ['arabic', 'english', 'biology', 'chemistry', 'physics', 'geology']
   });
   assert.equal(picked.length, 8);
-  assert.equal(total(picked), 13185);
+  assert.equal(total(picked), 13021);
 
   // اللي كان بيحصل قبل الإصلاح: المرحلة كلها
   const stageOnly = banksForStudent(banks, { stageId: 'sec-3', system: 'general' });
-  assert.equal(stageOnly.length, 25);
-  assert.equal(total(stageOnly), 22515);
+  assert.equal(stageOnly.length, 28);
+  assert.equal(total(stageOnly), 22239);
 
   assert.deepEqual([...new Set(subjects(picked))].sort(), ['arabic', 'biology', 'chemistry', 'english', 'physics']);
   for (const stranger of ['math-pure', 'math-applied', 'statistics', 'psychology', 'national-ed', 'ict']) {
@@ -44,7 +44,7 @@ test('رياضة تالتة: اختيار «math» يطلع math-pure بس، م�
     subjectIds: ['arabic', 'english', 'math', 'chemistry', 'physics']
   });
   assert.equal(picked.length, 8);
-  assert.equal(total(picked), 16621);
+  assert.equal(total(picked), 16135);
   assert.deepEqual([...new Set(subjects(picked))].sort(), ['arabic', 'chemistry', 'english', 'math-pure', 'physics']);
   assert.ok(!subjects(picked).includes('math-applied'));
 });
@@ -52,20 +52,20 @@ test('رياضة تالتة: اختيار «math» يطلع math-pure بس، م�
 test('رياضة تانية ثانوي: العائلة كلها بتفضل (المنهج بيعتبرها مادة واحدة)', () => {
   const picked = banksForStudent(banks, { stageId: 'sec-2', system: 'general', subjectIds: ['math'] });
   assert.equal(picked.length, 5);
-  assert.equal(total(picked), 1227);
+  assert.equal(total(picked), 1153);
   assert.deepEqual([...new Set(subjects(picked))].sort(), ['math-applied', 'math-general', 'math-pure']);
 });
 
 test('«arabic» مش بتسحب «arabic-grammar»', () => {
   const picked = banksForStudent(banks, { stageId: 'sec-2', system: 'general', subjectIds: ['arabic'] });
   assert.equal(picked.length, 1);
-  assert.equal(total(picked), 818);
+  assert.equal(total(picked), 816);
 });
 
 test('نسخ اللغة بتفضل كلها للمادة المختارة (تالتة أحياء: ar + en + fr)', () => {
   const picked = banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: ['biology'] });
   assert.equal(picked.length, 3);
-  assert.equal(total(picked), 569);
+  assert.equal(total(picked), 564);
   assert.deepEqual(picked.map(bank => partsOf(bank.bookKey).track).sort(), ['ar', 'en', 'fr']);
 });
 
@@ -73,7 +73,7 @@ test('مادة في المنهج ومالهاش بنك مش بتفضّي الق�
   assert.equal(banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: ['geology'] }).length, 0);
   const withArabic = banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: ['geology', 'arabic'] });
   assert.equal(withArabic.length, 1);
-  assert.equal(total(withArabic), 2816);
+  assert.equal(total(withArabic), 2742);
   // إنجليزي تالتة: مفيش بنك إنجليزي للمرحلة، فبيفضل العربي بس
   const englishToo = banksForStudent(banks, {
     stageId: 'sec-3',
@@ -85,8 +85,8 @@ test('مادة في المنهج ومالهاش بنك مش بتفضّي الق�
 
 test('subjectIds فاضية = نفس سلوك المسار القديم بالظبط (١٩,٨٤٦ و١٨,٥٣٤)', () => {
   const noSubjects = banksForStudent(banks, { stageId: 'sec-3', system: 'general', secondLanguage: 'english' });
-  assert.equal(noSubjects.length, 23);
-  assert.equal(total(noSubjects), 22207);
+  assert.equal(noSubjects.length, 26);
+  assert.equal(total(noSubjects), 21931);
 
   const islamic = banksForStudent(banks, {
     stageId: 'sec-3',
@@ -94,14 +94,14 @@ test('subjectIds فاضية = نفس سلوك المسار القديم بالظ
     secondLanguage: 'english',
     religiousEducation: 'islamic'
   });
-  assert.equal(islamic.length, 22);
-  assert.equal(total(islamic), 20895);
+  assert.equal(islamic.length, 25);
+  assert.equal(total(islamic), 20622);
 });
 
 test('النظام والمرحلة لسه بيفلتروا: أزهر تانية ١٢ بنك / ٣,٨٦٠', () => {
   const azhar = banksForStudent(banks, { stageId: 'sec-2', system: 'azhar' });
   assert.equal(azhar.length, 12);
-  assert.equal(total(azhar), 3860);
+  assert.equal(total(azhar), 3826);
 });
 
 test('طالب من غير مسار: بنوك عام بس — نفس صف «عام»، مش اتحاد النظامين', () => {
@@ -125,8 +125,8 @@ test('طالب من غير مسار: بنوك عام بس — نفس صف «عا
 
   // نفس الحاجة لما النظام يتبعت null صريح (الحساب القديم من غير academicPath)
   const sec2 = banksForStudent(banks, { stageId: 'sec-2', system: null });
-  assert.equal(sec2.length, 20);
-  assert.equal(total(sec2), 5489);
+  assert.equal(sec2.length, 21);
+  assert.equal(total(sec2), 6046);
   assert.notEqual(total(sec2), 26743); // الاتحاد اللي كان بيحصل قبل الإصلاح
 });
 
@@ -178,7 +178,7 @@ test('حد المواد في الباقة بيقصّ اختيار الطالب: 
   const free = banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: chosen, maxSubjects: 2 });
   assert.deepEqual([...new Set(subjects(free))].sort(), ['arabic', 'chemistry']);
   // ٩٣٨ عربي تالتة + ٤٧٦٨ بنك الكيمياء + ٢٣٦ بنك كيمياء مندليف ج١ المنفصل
-  assert.equal(total(free), 2816 + 4872 + 236);
+  assert.equal(total(free), 2742 + 4836 + 236);
 
   // شاطر ٤ مواد: الاختيار كله بيفضل
   const basic = banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: chosen, maxSubjects: 4 });
