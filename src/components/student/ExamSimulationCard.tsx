@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { AlertCircle, Check, Timer, X } from 'lucide-react';
 import { loadBank } from '../../data/questions';
 import { dirProps } from '../../lib/bidi';
+import { QuestionPassage } from './QuestionPassage';
 import { cairoTodayIso } from '../../lib/examCountdown';
 import {
   buildSimulationSpec,
@@ -440,6 +441,7 @@ export const ExamSimulationCard: React.FC<Props> = ({
                           className="w-full h-auto max-h-[60svh] object-contain rounded-xl border border-line bg-white"
                         />
                       )}
+                      <QuestionPassage passage={question.passage} isArabic={isArabic} />
                       <p className="text-xs font-semibold text-slate-800 leading-relaxed" {...dirProps(question.prompt)}>
                         {startsWithNumber(question.prompt) ? question.prompt : `${index + 1}. ${question.prompt}`}
                       </p>

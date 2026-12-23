@@ -214,6 +214,11 @@ export const QuestionsReview: React.FC<Props> = ({ isArabic, hidden, hiddenByLes
                             {q.image && (
                               <img src={q.image} alt="" loading="lazy" className="mb-1 max-h-40 w-auto rounded border border-line bg-white" />
                             )}
+                            {q.passage && (
+                              <p className="mb-1 whitespace-pre-line rounded border border-line bg-surface p-1.5 text-[10px] leading-relaxed text-slate-600" {...dirProps(q.passage)}>
+                                {q.passage}
+                              </p>
+                            )}
                             <p className="leading-relaxed" {...dirProps(q.prompt)}>
                               <span className={`me-1 inline-block rounded-full border px-1.5 py-0.5 text-[10px] font-bold ${isPrintedQuestion(q) ? 'border-emerald-200 bg-emerald-50 text-emerald-800' : 'border-amber-200 bg-amber-50 text-amber-900'}`}>
                                 {isPrintedQuestion(q) ? (isArabic ? 'أسئلة الكتاب' : 'book') : (isArabic ? 'تدريب إضافي' : 'extra')}
