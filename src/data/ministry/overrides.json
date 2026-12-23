@@ -1530,6 +1530,7 @@
   "b|sec-2|second-english|any",
   "b|sec-2|second-spanish|any",
   "ext|kyan-balagha|balagha",
+  "g|prep-1|arabic|any",
   "g|prep-1|library|any",
   "g|prep-2|religion-christian|any",
   "g|prep-2|religion-islamic|any",
@@ -1540,6 +1541,7 @@
   "g|prep-3|math|en",
   "g|prep-3|religion-christian|any",
   "g|prep-3|religion-islamic|any",
+  "g|sec-1|arabic-grammar|ar",
   "g|sec-1|integrated-science|en",
   "g|sec-1|second-italian|any",
   "g|sec-2|arabic-grammar|ar",
@@ -1548,6 +1550,7 @@
   "g|sec-2|religion-islamic|any",
   "g|sec-3|arabic|ar",
   "g|sec-3|biology|ar",
+  "g|sec-3|history|ar",
   "g|sec-3|ict|ar",
   "g|sec-3|math-pure|fr",
   "g|sec-3|psychology|ar"
@@ -2004,6 +2007,18 @@
   {
    "bank": "b|sec-2|second-spanish|any",
    "fix": "أربع أسئلة إملاء (5#15..5#18) إجاباتها أطول من ٣ حروف فقاعدة الاستثناء مش بتغطيهم — محتاجين قرار"
+  },
+  {
+   "bank": "g|prep-1|arabic|any",
+   "fix": "٤٣ درس فاضي من ٤٨ — البنك فيه ١٣٩ سؤال بس. وكيل العربي شغال عليه، والاستثناء يتشال لما يخلص."
+  },
+  {
+   "bank": "g|sec-1|arabic-grammar|ar",
+   "fix": "٣٨ درس فاضي من ٥٠ — البنك فيه ~٥٠٠ سؤال في ١٢ درس. محتاج بناء محتوى (todo-01MAJ37HB92NYQG3M12V5CCA7B)."
+  },
+  {
+   "bank": "g|sec-3|history|ar",
+   "fix": "٦ دروس فاضية من ٨ — الـ١٬١٢٦ سؤال كلهم في درس ٠ و١. محتاج توزيع/بناء (todo-01MAJ37HE4CKG7BEJSJ33CK7N0)."
   }
  ],
  "pageOffsets": {
