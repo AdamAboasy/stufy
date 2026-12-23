@@ -99,12 +99,20 @@ export const buildTodayNote = (params: {
         ? 'شيل مادة من الخطة أو زوّد أيام المذاكرة.'
         : 'Drop a subject or add study days.';
 
+  // «سيء» بيغطي حالتين مختلفتين: وقت مش كافي فعلاً، أو دروس ملقيتش مكان قبل الامتحان.
+  // الصياغة لازم تفرّق بينهم، وإلا بتطلع جملة متناقضة لما المتاح أكبر من المحتاج.
+  const lead = feas.isImpossible
+    ? isArabic
+      ? `الوقت مش كافي: المنهج محتاج ~${feas.neededHours} ساعة والمتاح ${feas.availableHours}.`
+      : `Not enough time: ~${feas.neededHours}h of study needed, ${feas.availableHours}h available.`
+    : isArabic
+      ? `${unplaced} درس ملقاش مكان قبل الامتحان (المنهج محتاج ~${feas.neededHours} ساعة، والمتاح ${feas.availableHours}).`
+      : `${unplaced} lesson${unplaced === 1 ? '' : 's'} did not fit before the exam (~${feas.neededHours}h needed, ${feas.availableHours}h available).`;
+
   return {
     tone,
     unplaced,
     suggestedHours,
-    sentence: isArabic
-      ? `الوقت مش كافي: المنهج محتاج ~${feas.neededHours} ساعة والمتاح ${feas.availableHours}. ${hoursPart}`
-      : `Not enough time: ~${feas.neededHours}h of study needed, ${feas.availableHours}h available. ${hoursPart}`
+    sentence: `${lead} ${hoursPart}`
   };
 };

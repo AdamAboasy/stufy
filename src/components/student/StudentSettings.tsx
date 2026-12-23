@@ -137,8 +137,19 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
     }
 
     const samePath = JSON.stringify(student.academicPath || null) === JSON.stringify(academicPath);
-    const keepPlan = student.curriculumStageId === stageId && samePath;
+    const pathChanged = !(student.curriculumStageId === stageId && samePath);
     const stage = ACADEMIC_STAGES.find(s => s.id === stageId);
+
+    // تغيير السنة أو المسار معناه جدول جديد — بنحذّر الأول، وبنسبة الجدول القديم
+    // مكانه لحد ما الطالب يبني الجديد بنفسه (مش بنمسحه من تحت رجليه).
+    if (pathChanged && student.generatedPlan) {
+      const ok = window.confirm(
+        isArabic
+          ? 'تغيير السنة أو النظام هيعيد بناء جدولك من الأول. جدولك الحالي هيفضل زي ما هو لحد ما تبني الجديد. متأكد؟'
+          : 'Changing your year or system rebuilds your schedule from scratch. Your current schedule stays until you build the new one. Continue?'
+      );
+      if (!ok) return;
+    }
 
     const updated: Student = {
       ...student,
@@ -150,11 +161,10 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
       avatarUrl,
       academicYear: stage?.labelEn || student.academicYear,
       academicYearAr: stage?.labelAr || student.academicYearAr,
-      // تغيير السنة بيلغي الجدول المبني على السنة القديمة (لازم إعادة توزيع)
       curriculumStageId: stageId,
-      // تغيير السنة أو المسار (مواد مختلفة) بيلغي الجدول القديم — لازم إعادة توزيع
-      generatedPlan: keepPlan ? student.generatedPlan : null,
-      studyProfile: keepPlan ? student.studyProfile : null,
+      // الجدول القديم بيفضل مكانه؛ إعادة البناء بتحصل من المعالج، والطالب وافق قبلها
+      generatedPlan: student.generatedPlan,
+      studyProfile: student.studyProfile,
       academicPath,
       lastActivity: new Date().toISOString()
     };
