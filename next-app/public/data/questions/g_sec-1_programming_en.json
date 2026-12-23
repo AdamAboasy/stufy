@@ -71454,6 +71454,198 @@
   {
    "id": "g|sec-1|programming|en|45#51",
    "lessonId": "g|sec-1|programming|en|45",
+   "format": "mcq",
+   "prompt": "What does print(3 + 4) display?",
+   "options": [
+    "7",
+    "34",
+    "An error",
+    "The word seven"
+   ],
+   "answer": "7",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#52",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "mcq",
+   "prompt": "What is displayed by print('3' + '4')?",
+   "options": [
+    "34",
+    "7",
+    "An error",
+    "The word three"
+   ],
+   "answer": "34",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#53",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "mcq",
+   "prompt": "Why do the two previous results differ?",
+   "options": [
+    "Because numbers are added while text is joined",
+    "Because print is random",
+    "Because quotation marks change the value",
+    "Because 3 and 4 are equal"
+   ],
+   "answer": "Because numbers are added while text is joined",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#54",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "mcq",
+   "prompt": "What does a variable hold after a = 10 then a = 3?",
+   "options": [
+    "3",
+    "10",
+    "13",
+    "0"
+   ],
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#55",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "mcq",
+   "prompt": "What is the result of 2 ** 4?",
+   "options": [
+    "16",
+    "8",
+    "6",
+    "24"
+   ],
+   "answer": "16",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#56",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "mcq",
+   "prompt": "What is the result of 15 % 4?",
+   "options": [
+    "3",
+    "3.75",
+    "4",
+    "1"
+   ],
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#57",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "mcq",
+   "prompt": "What does 15 // 4 evaluate to?",
+   "options": [
+    "3",
+    "3.75",
+    "4",
+    "15"
+   ],
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#58",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "mcq",
+   "prompt": "What is the result of 8 + 2 * 3?",
+   "options": [
+    "14",
+    "30",
+    "24",
+    "10"
+   ],
+   "answer": "14",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#59",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "mcq",
+   "prompt": "Which line stores a number in a variable?",
+   "options": [
+    "The line with a single equals sign",
+    "The line with a double equals sign",
+    "The line that calls print",
+    "The line that writes the number first"
+   ],
+   "answer": "The line with a single equals sign",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#60",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "mcq",
+   "prompt": "What does print('Total') display?",
+   "options": [
+    "Total",
+    "An error",
+    "An empty line",
+    "The word print"
+   ],
+   "answer": "Total",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#61",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "mcq",
+   "prompt": "Which operator would you use to get the last digit of a number?",
+   "options": [
+    "The remainder operator",
+    "The quotient operator",
+    "The power operator",
+    "The assignment operator"
+   ],
+   "answer": "The remainder operator",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#62",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "mcq",
+   "prompt": "What does the assignment operator do with the right side?",
+   "options": [
+    "Stores it in the variable on the left",
+    "Compares it with the left side",
+    "Prints it",
+    "Deletes it"
+   ],
+   "answer": "Stores it in the variable on the left",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#63",
+   "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "The function that displays a value is ______.",
    "answer": "print",
@@ -71462,7 +71654,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#52",
+   "id": "g|sec-1|programming|en|45#64",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "A named box that stores data is a ______.",
@@ -71472,7 +71664,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#53",
+   "id": "g|sec-1|programming|en|45#65",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "The = symbol is the ______ operator.",
@@ -71482,7 +71674,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#54",
+   "id": "g|sec-1|programming|en|45#66",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "A symbol such as + used in calculations is an ______ operator.",
@@ -71492,7 +71684,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#55",
+   "id": "g|sec-1|programming|en|45#67",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "Text written inside quotation marks is a ______.",
@@ -71502,7 +71694,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#56",
+   "id": "g|sec-1|programming|en|45#68",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "A whole number without quotation marks is an ______.",
@@ -71512,7 +71704,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#57",
+   "id": "g|sec-1|programming|en|45#69",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "The operator // gives the ______.",
@@ -71522,7 +71714,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#58",
+   "id": "g|sec-1|programming|en|45#70",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "The operator ** gives a number to a ______.",
@@ -71532,7 +71724,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#59",
+   "id": "g|sec-1|programming|en|45#71",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "print('Hello') displays ______.",
@@ -71542,7 +71734,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#60",
+   "id": "g|sec-1|programming|en|45#72",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "print(2023) displays ______.",
@@ -71552,7 +71744,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#61",
+   "id": "g|sec-1|programming|en|45#73",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "After city = 'Cairo', print(city) displays ______.",
@@ -71562,7 +71754,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#62",
+   "id": "g|sec-1|programming|en|45#74",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "7 // 2 equals ______.",
@@ -71572,7 +71764,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#63",
+   "id": "g|sec-1|programming|en|45#75",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "2 ** 3 equals ______.",
@@ -71582,7 +71774,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#64",
+   "id": "g|sec-1|programming|en|45#76",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "10 % 3 equals ______.",
@@ -71592,7 +71784,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#65",
+   "id": "g|sec-1|programming|en|45#77",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "5 * 4 equals ______.",
@@ -71602,7 +71794,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#66",
+   "id": "g|sec-1|programming|en|45#78",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "9 - 4 equals ______.",
@@ -71612,7 +71804,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#67",
+   "id": "g|sec-1|programming|en|45#79",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "3 + 6 equals ______.",
@@ -71622,7 +71814,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#68",
+   "id": "g|sec-1|programming|en|45#80",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "In programming, = means assign the right side to the ______ side.",
@@ -71632,7 +71824,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#69",
+   "id": "g|sec-1|programming|en|45#81",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "To print text the program needs ______ marks around it.",
@@ -71642,7 +71834,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#70",
+   "id": "g|sec-1|programming|en|45#82",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "The value stored in a variable can be ______ later.",
@@ -71652,7 +71844,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#71",
+   "id": "g|sec-1|programming|en|45#83",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "a = 5 then a = a + 2 leaves a equal to ______.",
@@ -71662,7 +71854,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#72",
+   "id": "g|sec-1|programming|en|45#84",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "12 % 5 equals ______.",
@@ -71672,7 +71864,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#73",
+   "id": "g|sec-1|programming|en|45#85",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "4 ** 2 equals ______.",
@@ -71682,7 +71874,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#74",
+   "id": "g|sec-1|programming|en|45#86",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "The operator for multiplication is the ______ sign.",
@@ -71692,7 +71884,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#75",
+   "id": "g|sec-1|programming|en|45#87",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "The operator for division is the ______.",
@@ -71702,7 +71894,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#76",
+   "id": "g|sec-1|programming|en|45#88",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "A variable name can be used in print to display its ______.",
@@ -71712,7 +71904,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#77",
+   "id": "g|sec-1|programming|en|45#89",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "The result of 6 / 3 is ______.",
@@ -71722,7 +71914,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#78",
+   "id": "g|sec-1|programming|en|45#90",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "blank",
    "prompt": "The result of 6 // 4 is ______.",
@@ -71732,7 +71924,167 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#79",
+   "id": "g|sec-1|programming|en|45#91",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "blank",
+   "prompt": "print(3 + 4) displays ______.",
+   "answer": "7",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#92",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "blank",
+   "prompt": "Joining the texts 3 and 4 with + displays ______.",
+   "answer": "34",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#93",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "blank",
+   "prompt": "After a = 10 then a = 3, a holds ______.",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#94",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "blank",
+   "prompt": "2 ** 4 equals ______.",
+   "answer": "16",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#95",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "blank",
+   "prompt": "15 % 4 equals ______.",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#96",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "blank",
+   "prompt": "The whole-number quotient of 15 divided by 4 is ______.",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#97",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "blank",
+   "prompt": "8 + 2 * 3 equals ______.",
+   "answer": "14",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#98",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "blank",
+   "prompt": "The line price = 25 stores ______ in the variable price.",
+   "answer": "25",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#99",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "blank",
+   "prompt": "print('Total') displays the word ______.",
+   "answer": "Total",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#100",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "blank",
+   "prompt": "The remainder operator is useful for finding the last ______ of a number.",
+   "answer": "digit",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#101",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "blank",
+   "prompt": "In print('3' + '4') the values are joined as ______.",
+   "answer": "text",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#102",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "blank",
+   "prompt": "The variable on the left of = receives the value on the ______.",
+   "answer": "right",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#103",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "blank",
+   "prompt": "print(2 * 5) displays ______.",
+   "answer": "10",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#104",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "blank",
+   "prompt": "A string must be closed with the same ______ mark it opened with.",
+   "answer": "quotation",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#105",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "blank",
+   "prompt": "Because / keeps decimals, 5 / 2 gives ______.",
+   "answer": "2.5",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#106",
+   "lessonId": "g|sec-1|programming|en|45",
+   "format": "blank",
+   "prompt": "Because // drops decimals, 5 // 2 gives ______.",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 159,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|45#107",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "open",
    "prompt": "What does print do?",
@@ -71742,7 +72094,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#80",
+   "id": "g|sec-1|programming|en|45#108",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "open",
    "prompt": "Why are strings written inside quotation marks?",
@@ -71752,7 +72104,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#81",
+   "id": "g|sec-1|programming|en|45#109",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "open",
    "prompt": "What does print('Hello Khalid') display?",
@@ -71762,7 +72114,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#82",
+   "id": "g|sec-1|programming|en|45#110",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "open",
    "prompt": "What is a variable?",
@@ -71772,7 +72124,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#83",
+   "id": "g|sec-1|programming|en|45#111",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "open",
    "prompt": "What does city = 'Cairo' do?",
@@ -71782,7 +72134,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#84",
+   "id": "g|sec-1|programming|en|45#112",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "open",
    "prompt": "What does print(city) display after that assignment?",
@@ -71792,7 +72144,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#85",
+   "id": "g|sec-1|programming|en|45#113",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "open",
    "prompt": "What does the = symbol mean in programming?",
@@ -71802,7 +72154,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#86",
+   "id": "g|sec-1|programming|en|45#114",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "open",
    "prompt": "What is the difference between = and equal to in mathematics?",
@@ -71812,7 +72164,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#87",
+   "id": "g|sec-1|programming|en|45#115",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "open",
    "prompt": "What does the + operator do?",
@@ -71822,7 +72174,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#88",
+   "id": "g|sec-1|programming|en|45#116",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "open",
    "prompt": "What does the * operator do?",
@@ -71832,7 +72184,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#89",
+   "id": "g|sec-1|programming|en|45#117",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "open",
    "prompt": "Calculate 7 // 2 and 7 % 2.",
@@ -71842,7 +72194,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#90",
+   "id": "g|sec-1|programming|en|45#118",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "open",
    "prompt": "Calculate 2 ** 3.",
@@ -71852,7 +72204,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#91",
+   "id": "g|sec-1|programming|en|45#119",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "open",
    "prompt": "Calculate 10 % 3 and 10 // 3.",
@@ -71862,7 +72214,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#92",
+   "id": "g|sec-1|programming|en|45#120",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "open",
    "prompt": "Why does 7 / 2 give 3.5 while 7 // 2 gives 3?",
@@ -71872,7 +72224,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#93",
+   "id": "g|sec-1|programming|en|45#121",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "open",
    "prompt": "What happens to a after a = 5 and then a = a + 2?",
@@ -71882,7 +72234,7 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-1|programming|en|45#94",
+   "id": "g|sec-1|programming|en|45#122",
    "lessonId": "g|sec-1|programming|en|45",
    "format": "open",
    "prompt": "Why must numbers used in calculations not be in quotation marks?",
@@ -72038,6 +72390,1416 @@
    "sourcePage": 165,
    "source": "authored",
    "answerNote": "Authored from the lesson text in the printed book; the answer is taken from the lesson itself because the book prints no key for this exercise."
+  },
+  {
+   "id": "g|sec-1|programming|en|46#11",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "Which of these terms is defined as: \"The statement that repeats an indented block of code a number of times\"?",
+   "options": [
+    "for statement",
+    "range function",
+    "Indented block",
+    "Loop variable"
+   ],
+   "answer": "for statement",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#12",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "\"The instruction used with for to specify the values a variable takes\" — which term does this describe?",
+   "options": [
+    "Indented block",
+    "Loop variable",
+    "Increment",
+    "range function"
+   ],
+   "answer": "range function",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#13",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "Choose the term that means: The lines of code written with indentation under a for statement that repeat",
+   "options": [
+    "Increment",
+    "for statement",
+    "Indented block",
+    "Loop variable"
+   ],
+   "answer": "Indented block",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#14",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "Which of these terms is defined as: \"The variable in a for statement that takes each value of the range in turn\"?",
+   "options": [
+    "range function",
+    "Loop variable",
+    "Increment",
+    "for statement"
+   ],
+   "answer": "Loop variable",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#15",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "\"The step by which the loop variable increases in range(start, end, increment)\" — which term does this describe?",
+   "options": [
+    "Increment",
+    "for statement",
+    "range function",
+    "Indented block"
+   ],
+   "answer": "Increment",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#16",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "True or false: A for statement repeats a process.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#17",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "True or false: The indented block under a for statement is the part that repeats.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#18",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "True or false: range(4) gives the values 0, 1, 2 and 3.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#19",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "True or false: range(0, 4) gives the values 0, 1, 2 and 3.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#20",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "True or false: range(1, 6) gives the values 1 to 5.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#21",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "True or false: range(0, 5, 2) gives the values 0, 2 and 4.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#22",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "True or false: range(4) gives the values 1, 2, 3 and 4.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#23",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "True or false: range(1, 6) includes the value 6.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#24",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "True or false: The end value of range is not included in the values produced.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#25",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "True or false: In range(start, end, increment) the variable increases by the increment.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#26",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "True or false: In range(start, end, increment) the variable increases by 1 always.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#27",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "True or false: The loop variable takes each value of the range in turn.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#28",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "True or false: A for statement ends when the range values are used up.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#29",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "True or false: Code inside the loop must be indented.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#30",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "True or false: The lines after the loop must be indented to stay outside the loop.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#31",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "What values does range(3) produce?",
+   "options": [
+    "0, 1, 2",
+    "1, 2, 3",
+    "0, 1, 2, 3",
+    "3"
+   ],
+   "answer": "0, 1, 2",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#32",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "What values does range(2, 5) produce?",
+   "options": [
+    "2, 3, 4",
+    "2, 3, 4, 5",
+    "2, 5",
+    "0, 1, 2"
+   ],
+   "answer": "2, 3, 4",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#33",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "What values does range(1, 8, 3) produce?",
+   "options": [
+    "1, 4, 7",
+    "1, 3, 6",
+    "1, 2, 3",
+    "1, 4, 7, 10"
+   ],
+   "answer": "1, 4, 7",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#34",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "What does for i in range(0, 3): print(i) display?",
+   "options": [
+    "0, 1, 2 each on its own line",
+    "1, 2, 3",
+    "0, 1, 2, 3",
+    "3"
+   ],
+   "answer": "0, 1, 2 each on its own line",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#35",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "How many times does the loop for i in range(5) repeat?",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "1"
+   ],
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#36",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "How many times does the loop for i in range(2, 7) repeat?",
+   "options": [
+    "5",
+    "6",
+    "4",
+    "7"
+   ],
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#37",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "What is the last value of i in for i in range(0, 6, 2)?",
+   "options": [
+    "4",
+    "6",
+    "5",
+    "2"
+   ],
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#38",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "Which values does range(10, 0, -2) produce?",
+   "options": [
+    "10, 8, 6, 4, 2",
+    "10, 8, 6, 4, 2, 0",
+    "0, 2, 4, 6, 8, 10",
+    "10"
+   ],
+   "answer": "10, 8, 6, 4, 2",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#39",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "Why is the end value of range not produced?",
+   "options": [
+    "Because range stops before the end value",
+    "Because the loop skips it",
+    "Because it is always zero",
+    "Because it is negative"
+   ],
+   "answer": "Because range stops before the end value",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#40",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "What happens if the block under for is not indented?",
+   "options": [
+    "The program raises an error",
+    "The loop repeats once",
+    "The block runs after the loop",
+    "Nothing changes"
+   ],
+   "answer": "The program raises an error",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#41",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "Which part of a for statement decides how many repetitions occur?",
+   "options": [
+    "The range",
+    "The print line",
+    "The indentation",
+    "The variable name"
+   ],
+   "answer": "The range",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#42",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "What does range(1, 4) produce?",
+   "options": [
+    "1, 2, 3",
+    "1, 2, 3, 4",
+    "0, 1, 2",
+    "4"
+   ],
+   "answer": "1, 2, 3",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#43",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "What does a loop variable hold during each repetition?",
+   "options": [
+    "The current value of the range",
+    "Always the first value",
+    "Always the last value",
+    "The total sum"
+   ],
+   "answer": "The current value of the range",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#44",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "Which loop prints the numbers 0 to 9?",
+   "options": [
+    "for i in range(10)",
+    "for i in range(9)",
+    "for i in range(1, 10)",
+    "for i in range(0, 9, 2)"
+   ],
+   "answer": "for i in range(10)",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#45",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "Which loop prints only the even numbers from 0 to 8?",
+   "options": [
+    "for i in range(0, 9, 2)",
+    "for i in range(0, 8)",
+    "for i in range(2, 8)",
+    "for i in range(8)"
+   ],
+   "answer": "for i in range(0, 9, 2)",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#46",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "What is the sum of the values produced by range(1, 5)?",
+   "options": [
+    "10",
+    "15",
+    "4",
+    "9"
+   ],
+   "answer": "10",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#47",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "How many lines does for i in range(0, 4): print(i) display?",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "1"
+   ],
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#48",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "Why is a for statement useful for repeated work?",
+   "options": [
+    "Because it repeats the block without writing it many times",
+    "Because it stores data",
+    "Because it defines a function",
+    "Because it prints once"
+   ],
+   "answer": "Because it repeats the block without writing it many times",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#49",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "What values does range(1, 5) produce?",
+   "options": [
+    "1, 2, 3, 4",
+    "1, 2, 3, 4, 5",
+    "0, 1, 2, 3",
+    "5"
+   ],
+   "answer": "1, 2, 3, 4",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#50",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "What values does range(0, 8, 4) produce?",
+   "options": [
+    "0, 4",
+    "0, 4, 8",
+    "4, 8",
+    "0, 1, 2, 3"
+   ],
+   "answer": "0, 4",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#51",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "What values does range(5, 8) produce?",
+   "options": [
+    "5, 6, 7",
+    "5, 6, 7, 8",
+    "0 to 8",
+    "5, 7"
+   ],
+   "answer": "5, 6, 7",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#52",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "What values does range(9, 4, -1) produce?",
+   "options": [
+    "9, 8, 7, 6, 5",
+    "9, 8, 7, 6, 5, 4",
+    "4, 5, 6, 7, 8",
+    "9"
+   ],
+   "answer": "9, 8, 7, 6, 5",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#53",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "How many times does for i in range(0, 10, 5) repeat?",
+   "options": [
+    "2",
+    "3",
+    "10",
+    "5"
+   ],
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#54",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "What does the loop print for i in range(1, 4): print(i * 2)?",
+   "options": [
+    "2, 4, 6",
+    "1, 2, 3",
+    "2, 4, 6, 8",
+    "6"
+   ],
+   "answer": "2, 4, 6",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#55",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "What does a loop print for i in range(3): print('Hi')?",
+   "options": [
+    "Hi three times",
+    "Hi once",
+    "Hi four times",
+    "Nothing"
+   ],
+   "answer": "Hi three times",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#56",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "Which loop repeats 0 times?",
+   "options": [
+    "for i in range(0)",
+    "for i in range(1)",
+    "for i in range(0, 1)",
+    "for i in range(2)"
+   ],
+   "answer": "for i in range(0)",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#57",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "Which range produces exactly three values?",
+   "options": [
+    "range(4, 7)",
+    "range(3)",
+    "range(1, 5)",
+    "range(0, 10, 2)"
+   ],
+   "answer": "range(4, 7)",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#58",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "What is the sum produced by range(2, 6)?",
+   "options": [
+    "14",
+    "12",
+    "10",
+    "20"
+   ],
+   "answer": "14",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#59",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "Why does range(0) produce no values?",
+   "options": [
+    "Because the start equals the end, so there is nothing to loop over",
+    "Because zero is not allowed",
+    "Because the loop is infinite",
+    "Because it starts at 1"
+   ],
+   "answer": "Because the start equals the end, so there is nothing to loop over",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#60",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "mcq",
+   "prompt": "Which line prints 5, 4, 3, 2, 1?",
+   "options": [
+    "for i in range(5, 0, -1): print(i)",
+    "for i in range(1, 6): print(i)",
+    "for i in range(5): print(i)",
+    "for i in range(0, 5, -1): print(i)"
+   ],
+   "answer": "for i in range(5, 0, -1): print(i)",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#61",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "The statement that repeats a block of code is the ______ statement.",
+   "answer": "for",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#62",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "The instruction that gives the values of a loop variable is ______.",
+   "answer": "range",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#63",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "The lines under a for statement must be ______.",
+   "answer": "indented",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#64",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "The variable that takes each value in a loop is the loop ______.",
+   "answer": "variable",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#65",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "range(4) produces 0, 1, 2 and ______.",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#66",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "range(2, 5) produces 2, 3 and ______.",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#67",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "range(0, 6, 2) produces 0, 2 and ______.",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#68",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "range(1, 4) produces 1, 2 and ______.",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#69",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "The end value of range is not ______ in the values.",
+   "answer": "included",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#70",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "In range(start, end, increment) the third value is the ______.",
+   "answer": "increment",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#71",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "A loop of range(5) repeats ______ times.",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#72",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "A loop of range(2, 7) repeats ______ times.",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#73",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "The sum of the values of range(1, 5) is ______.",
+   "answer": "10",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#74",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "The loop for i in range(3) prints three ______.",
+   "answer": "lines",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#75",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "The last value printed by for i in range(0, 9, 3) is ______.",
+   "answer": "6",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#76",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "A negative increment makes the values ______.",
+   "answer": "decrease",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#77",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "range(10, 0, -2) starts at 10 and ends at ______.",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#78",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "Without indentation the block is not part of the ______.",
+   "answer": "loop",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#79",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "The value of the loop variable changes in each ______.",
+   "answer": "repetition",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#80",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "A loop stops when the values of the ______ are used up.",
+   "answer": "range",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#81",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "range(1, 7, 2) produces 1, 3 and ______.",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#82",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "for i in range(0, 3) prints 0, 1 and ______.",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#83",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "The block that repeats is written below the for line with ______.",
+   "answer": "indentation",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#84",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "A loop that repeats 6 times uses range(______) if it starts at 0.",
+   "answer": "6",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#85",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "range(3, 6) produces 3, 4 and ______.",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#86",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "Each repetition of the loop runs the whole ______.",
+   "answer": "block",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#87",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "The first value of range(4, 9) is ______.",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#88",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "The increment in range(0, 10, 5) is ______.",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#89",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "A for statement saves writing the same line many ______.",
+   "answer": "times",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#90",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "The value after the loop variable in the for line is the ______.",
+   "answer": "range",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#91",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "range(1, 5) produces 1, 2, 3 and ______.",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#92",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "range(0, 8, 4) produces 0 and ______.",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#93",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "range(5, 8) produces 5, 6 and ______.",
+   "answer": "7",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#94",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "range(9, 4, -1) starts at 9 and ends at ______.",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#95",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "for i in range(0, 10, 5) repeats ______ times.",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#96",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "for i in range(3): print('Hi') prints Hi ______ times.",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#97",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "for i in range(0) repeats ______ times.",
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#98",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "The sum of range(2, 6) is ______.",
+   "answer": "14",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#99",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "for i in range(1, 4): print(i * 2) prints 2, 4 and ______.",
+   "answer": "6",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#100",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "range(4, 7) produces exactly ______ values.",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#101",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "The loop that counts down uses a ______ increment.",
+   "answer": "negative",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#102",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "A range whose start equals its end produces no ______.",
+   "answer": "values",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#103",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "The default start value of range is ______.",
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#104",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "blank",
+   "prompt": "range(7, 10) produces 7, 8 and ______.",
+   "answer": "9",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#105",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "open",
+   "prompt": "What does a for statement do?",
+   "answer": "It repeats an indented block of code for each value in a range.",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#106",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "open",
+   "prompt": "What does range(4) produce?",
+   "answer": "The values 0, 1, 2 and 3.",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#107",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "open",
+   "prompt": "What does range(2, 5) produce?",
+   "answer": "The values 2, 3 and 4.",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#108",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "open",
+   "prompt": "What does range(0, 6, 2) produce?",
+   "answer": "The values 0, 2 and 4.",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#109",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "open",
+   "prompt": "Why is the end value of range not included?",
+   "answer": "Because range stops before reaching it.",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#110",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "open",
+   "prompt": "What does range(start, end, increment) mean?",
+   "answer": "Start at the start value, increase by the increment and stop before the end value.",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#111",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "open",
+   "prompt": "How many times does for i in range(5) repeat?",
+   "answer": "Five times.",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#112",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "open",
+   "prompt": "What is displayed by for i in range(0, 3): print(i)?",
+   "answer": "0, 1 and 2, each on its own line.",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#113",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "open",
+   "prompt": "Why must the block be indented?",
+   "answer": "Because indentation shows which lines belong to the loop.",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#114",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "open",
+   "prompt": "What happens if the indentation is missing?",
+   "answer": "The program raises an error, because the block is not part of the loop.",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#115",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "open",
+   "prompt": "What is the loop variable?",
+   "answer": "The variable that takes each value of the range in turn.",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#116",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "open",
+   "prompt": "How do you print the numbers 0 to 9?",
+   "answer": "for i in range(10): print(i).",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#117",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "open",
+   "prompt": "How do you print the even numbers 0 to 8?",
+   "answer": "for i in range(0, 9, 2): print(i).",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#118",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "open",
+   "prompt": "What is the sum of range(1, 5)?",
+   "answer": "10, because 1 + 2 + 3 + 4 = 10.",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#119",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "open",
+   "prompt": "How many values does range(3, 10) produce?",
+   "answer": "Seven values, from 3 to 9.",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#120",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "open",
+   "prompt": "Why is a loop better than repeating print lines?",
+   "answer": "Because the block is written once and the loop repeats it.",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#121",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "open",
+   "prompt": "What does a negative increment do?",
+   "answer": "It makes the loop count downwards.",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#122",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "open",
+   "prompt": "What is the last value produced by range(10, 0, -3)?",
+   "answer": "1.",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#123",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "open",
+   "prompt": "How would you loop exactly ten times starting at 1?",
+   "answer": "for i in range(1, 11).",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|46#124",
+   "lessonId": "g|sec-1|programming|en|46",
+   "format": "open",
+   "prompt": "Why does range(5) start at 0?",
+   "answer": "Because the default start value is 0.",
+   "generated": true,
+   "sourcePage": 163,
+   "source": "authored"
   },
   {
    "id": "g|sec-1|programming|en|47#1",
@@ -72212,6 +73974,1398 @@
    "sourcePage": 169,
    "source": "authored",
    "answerNote": "Authored from the lesson text in the printed book; the answer is taken from the lesson itself because the book prints no key for this exercise."
+  },
+  {
+   "id": "g|sec-1|programming|en|47#13",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "Which of these terms is defined as: \"A collection of data items arranged in sequence and managed together\"?",
+   "options": [
+    "List",
+    "Element",
+    "Index",
+    "append method"
+   ],
+   "answer": "List",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#14",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "\"Each value included in a list\" — which term does this describe?",
+   "options": [
+    "Index",
+    "append method",
+    "List",
+    "Element"
+   ],
+   "answer": "Element",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#15",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "Choose the term that means: The position number used to retrieve an element from a list",
+   "options": [
+    "List",
+    "Element",
+    "Index",
+    "append method"
+   ],
+   "answer": "Index",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#16",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "Which of these terms is defined as: \"The method that adds a new element to the end of a list\"?",
+   "options": [
+    "Index",
+    "append method",
+    "List",
+    "Element"
+   ],
+   "answer": "append method",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#17",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "True or false: A list is a collection of data items arranged in sequence.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#18",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "True or false: Each value in a list is called an element.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#19",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "True or false: An index is used to retrieve an element from a list.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#20",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "True or false: The first index of a list is 0.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#21",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "True or false: The first index of a list is 1.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#22",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "True or false: The append method adds an element to the end of a list.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#23",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "True or false: A list is written with square brackets and values separated by commas.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#24",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "True or false: A list can hold strings or numbers.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#25",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "True or false: Using a variable as an index such as a[i] lets a loop process the elements one at a time.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#26",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "True or false: The append method removes the last element of a list.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#27",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "True or false: The element at index 2 is the third element of the list.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#28",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "True or false: A list named week can hold the names of the days.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#29",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "True or false: The length of a list is the number of its elements.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#30",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "True or false: Index numbers increase from left to right.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#31",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "True or false: Lists can only store numbers.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#32",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "In a = [7, 22, 11, 34, 17], what is a[0]?",
+   "options": [
+    "7",
+    "22",
+    "17",
+    "0"
+   ],
+   "answer": "7",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#33",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "In the same list, what is a[2]?",
+   "options": [
+    "11",
+    "22",
+    "34",
+    "2"
+   ],
+   "answer": "11",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#34",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "In the same list, what is the last element a[4]?",
+   "options": [
+    "17",
+    "34",
+    "11",
+    "4"
+   ],
+   "answer": "17",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#35",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "How many elements are in [7, 22, 11, 34, 17]?",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "17"
+   ],
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#36",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "What does week.append('Mon') do?",
+   "options": [
+    "Adds Mon to the end of the list",
+    "Removes Mon",
+    "Sorts the list",
+    "Prints the list"
+   ],
+   "answer": "Adds Mon to the end of the list",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#37",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "Which index gives the third element of a list?",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "0"
+   ],
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#38",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "Which index gives the first element?",
+   "options": [
+    "0",
+    "1",
+    "3",
+    "2"
+   ],
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#39",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "Why does an index start at 0?",
+   "options": [
+    "Because the first position is counted as zero",
+    "Because lists are empty",
+    "Because computers count from 2",
+    "Because the index is the value"
+   ],
+   "answer": "Because the first position is counted as zero",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#40",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "What does a loop with a[i] do?",
+   "options": [
+    "Processes each element one at a time",
+    "Deletes elements",
+    "Sorts the list",
+    "Adds elements"
+   ],
+   "answer": "Processes each element one at a time",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#41",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "What is the result of a[1] for a = ['Mon', 'Tue', 'Wed']?",
+   "options": [
+    "Tue",
+    "Mon",
+    "Wed",
+    "1"
+   ],
+   "answer": "Tue",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#42",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "How would you add a value to an empty list?",
+   "options": [
+    "Use the append method",
+    "Use print",
+    "Use a loop",
+    "Use an index of 0 assignment only"
+   ],
+   "answer": "Use the append method",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#43",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "Which pair is correctly matched?",
+   "options": [
+    "List: a sequence of items",
+    "Index: a value in the list",
+    "Element: a position number",
+    "Append: removing an item"
+   ],
+   "answer": "List: a sequence of items",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#44",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "What does print(a[4]) show for [7, 22, 11, 34, 17]?",
+   "options": [
+    "17",
+    "34",
+    "4",
+    "11"
+   ],
+   "answer": "17",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#45",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "Why is a list useful for many values?",
+   "options": [
+    "Because they can be managed together with one name",
+    "Because it stores only one value",
+    "Because it sorts automatically",
+    "Because it prints nothing"
+   ],
+   "answer": "Because they can be managed together with one name",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#46",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "What happens if you ask for an index beyond the list?",
+   "options": [
+    "The program raises an error",
+    "It returns 0",
+    "It returns the last element",
+    "It adds an element"
+   ],
+   "answer": "The program raises an error",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#47",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "What does the expression a[3] refer to?",
+   "options": [
+    "The fourth element",
+    "The third element",
+    "The last element always",
+    "The whole list"
+   ],
+   "answer": "The fourth element",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#48",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "Why can a variable be used as an index?",
+   "options": [
+    "Because a loop variable changes and selects each element in turn",
+    "Because variables are numbers",
+    "Because lists need names",
+    "Because print requires it"
+   ],
+   "answer": "Because a loop variable changes and selects each element in turn",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#49",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "Which list holds the days of the week?",
+   "options": [
+    "[\"Mon\",\"Tue\",\"Wed\",\"Thu\",\"Fri\",\"Sat\",\"Sun\"]",
+    "[1,2,3,4,5,6,7]",
+    "[\"day\"] only",
+    "[7,22,11]"
+   ],
+   "answer": "[\"Mon\",\"Tue\",\"Wed\",\"Thu\",\"Fri\",\"Sat\",\"Sun\"]",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#50",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "What is a[0] for a = [4, 8, 12, 16]?",
+   "options": [
+    "4",
+    "8",
+    "12",
+    "16"
+   ],
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#51",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "What is a[3] for a = [4, 8, 12, 16]?",
+   "options": [
+    "16",
+    "12",
+    "4",
+    "3"
+   ],
+   "answer": "16",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#52",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "What is the index of 12 in [4, 8, 12, 16]?",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "0"
+   ],
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#53",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "How many elements are in [4, 8, 12, 16]?",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "16"
+   ],
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#54",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "After b = [1, 2] and b.append(3), what is b?",
+   "options": [
+    "[1, 2, 3]",
+    "[3, 1, 2]",
+    "[1, 2]",
+    "[1, 3, 2]"
+   ],
+   "answer": "[1, 2, 3]",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#55",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "What does for i in range(0, 3): print(a[i]) do for a = [5, 6, 7]?",
+   "options": [
+    "Prints 5, 6 and 7",
+    "Prints the whole list once",
+    "Prints 0, 1, 2",
+    "Prints nothing"
+   ],
+   "answer": "Prints 5, 6 and 7",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#56",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "Which index would give the value 34 in [7, 22, 11, 34, 17]?",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "34"
+   ],
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#57",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "What is the value of the last index in a list of 10 elements?",
+   "options": [
+    "9",
+    "10",
+    "0",
+    "11"
+   ],
+   "answer": "9",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#58",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "Why does the index of the last element equal the length minus one?",
+   "options": [
+    "Because the first index is zero, so the count is shifted by one",
+    "Because lists lose one item",
+    "Because the last item is empty",
+    "Because append removes one"
+   ],
+   "answer": "Because the first index is zero, so the count is shifted by one",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#59",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "What does a[0] = 99 do?",
+   "options": [
+    "Replaces the first element with 99",
+    "Adds 99 at the end",
+    "Deletes the first element",
+    "Prints 99"
+   ],
+   "answer": "Replaces the first element with 99",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#60",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "Which method adds to the end of a list?",
+   "options": [
+    "append",
+    "print",
+    "range",
+    "index"
+   ],
+   "answer": "append",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#61",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "What does print(a) show for a = [1, 2, 3]?",
+   "options": [
+    "The whole list with brackets",
+    "[1, 2, 3] one number per line",
+    "3",
+    "1"
+   ],
+   "answer": "The whole list with brackets",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#62",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "What does a[1] give for a = [9, 4, 7]?",
+   "options": [
+    "4",
+    "9",
+    "7",
+    "1"
+   ],
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#63",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "What is the index of 7 in [9, 4, 7]?",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "0"
+   ],
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#64",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "mcq",
+   "prompt": "How many elements does ['a', 'b', 'c', 'd'] hold?",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "1"
+   ],
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#65",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "A collection of items in sequence is a ______.",
+   "answer": "list",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#66",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "Each value in a list is an ______.",
+   "answer": "element",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#67",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "The position number used to retrieve an element is the ______.",
+   "answer": "index",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#68",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "The first index of a list is ______.",
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#69",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "In [7, 22, 11, 34, 17] the element a[0] is ______.",
+   "answer": "7",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#70",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "In the same list the element a[2] is ______.",
+   "answer": "11",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#71",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "In the same list the element a[4] is ______.",
+   "answer": "17",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#72",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "The list [7, 22, 11, 34, 17] has ______ elements.",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#73",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "The element a[3] of that list is ______.",
+   "answer": "34",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#74",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "The element a[1] of that list is ______.",
+   "answer": "22",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#75",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "Adding an element at the end uses the ______ method.",
+   "answer": "append",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#76",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "A list is written inside square ______.",
+   "answer": "brackets",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#77",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "The values of a list are separated by ______.",
+   "answer": "commas",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#78",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "The third element of a list is at index ______.",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#79",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "The last element of a five-item list is at index ______.",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#80",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "A list can hold text values called ______.",
+   "answer": "strings",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#81",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "A loop with a[i] processes elements one at a ______.",
+   "answer": "time",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#82",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "Asking for an index beyond the list raises an ______.",
+   "answer": "error",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#83",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "The number of elements of a list is its ______.",
+   "answer": "length",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#84",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "The list of weekdays starts with ______ at index 0.",
+   "answer": "Mon",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#85",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "The element at index 1 of ['Mon', 'Tue', 'Wed'] is ______.",
+   "answer": "Tue",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#86",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "The element at index 2 of ['Mon', 'Tue', 'Wed'] is ______.",
+   "answer": "Wed",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#87",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "An empty list is written as two square brackets with nothing ______.",
+   "answer": "inside",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#88",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "Because the index starts at 0, a three-item list ends at index ______.",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#89",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "A list lets many values be managed under one ______.",
+   "answer": "name",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#90",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "The append method changes the ______ of the list.",
+   "answer": "length",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#91",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "Index numbers increase from left to ______.",
+   "answer": "right",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#92",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "The element in the middle of a five-item list is at index ______.",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#93",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "A loop over a list usually uses a variable as the ______.",
+   "answer": "index",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#94",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "a[0] for [4, 8, 12, 16] is ______.",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#95",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "a[3] for [4, 8, 12, 16] is ______.",
+   "answer": "16",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#96",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "The value 12 sits at index ______.",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#97",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "After b = [1, 2] and b.append(3) the list is [1, 2, ______].",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#98",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "The last index of a list of 10 elements is ______.",
+   "answer": "9",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#99",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "a[0] = 99 replaces the ______ element.",
+   "answer": "first",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#100",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "A loop over a list usually repeats once per ______.",
+   "answer": "element",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#101",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "The index of 34 in [7, 22, 11, 34, 17] is ______.",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#102",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "The number of elements of [4, 8, 12, 16] is ______.",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#103",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "a[1] for [9, 4, 7] gives ______.",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#104",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "blank",
+   "prompt": "The value 7 in [9, 4, 7] sits at index ______.",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#105",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "open",
+   "prompt": "Define a list.",
+   "answer": "A collection of data items arranged in sequence that can be managed together.",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#106",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "open",
+   "prompt": "What is an element?",
+   "answer": "Each value included in a list.",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#107",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "open",
+   "prompt": "What is an index?",
+   "answer": "The position number used to retrieve an element from a list.",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#108",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "open",
+   "prompt": "What does the append method do?",
+   "answer": "It adds a new element to the end of the list.",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#109",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "open",
+   "prompt": "Why does the first index equal 0?",
+   "answer": "Because positions are counted from zero, so the first element sits at index 0.",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#110",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "open",
+   "prompt": "In a = [7, 22, 11, 34, 17], what is a[0] and a[4]?",
+   "answer": "7 and 17.",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#111",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "open",
+   "prompt": "How many elements are in that list?",
+   "answer": "Five.",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#112",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "open",
+   "prompt": "Which index holds the third element?",
+   "answer": "Index 2.",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#113",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "open",
+   "prompt": "How do you add 'Mon' to a list called week?",
+   "answer": "week.append('Mon').",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#114",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "open",
+   "prompt": "How can a loop process every element of a list?",
+   "answer": "By using a loop variable as the index, such as a[i] inside a for loop.",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#115",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "open",
+   "prompt": "What happens if you use an index larger than the last position?",
+   "answer": "The program raises an error.",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#116",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "open",
+   "prompt": "Why is a list better than five separate variables?",
+   "answer": "Because one name holds all the values and a loop can process them.",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#117",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "open",
+   "prompt": "What is the index of the last element of a list with eight items?",
+   "answer": "7.",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#118",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "open",
+   "prompt": "Give an example of a list of numbers.",
+   "answer": "[7, 22, 11, 34, 17].",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#119",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "open",
+   "prompt": "Give an example of a list of strings.",
+   "answer": "['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#120",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "open",
+   "prompt": "What does a[2] mean in words?",
+   "answer": "The third element of the list a.",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#121",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "open",
+   "prompt": "How does append differ from assignment?",
+   "answer": "Append adds at the end, while assignment replaces a value at a given index.",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#122",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "open",
+   "prompt": "Why must the index be an integer?",
+   "answer": "Because it identifies a position in the sequence.",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|47#123",
+   "lessonId": "g|sec-1|programming|en|47",
+   "format": "open",
+   "prompt": "What does the length of a list tell you?",
+   "answer": "How many elements the list holds.",
+   "generated": true,
+   "sourcePage": 168,
+   "source": "authored"
   },
   {
    "id": "g|sec-1|programming|en|48#1",
@@ -72389,6 +75543,1390 @@
    "answer": "verify its output against other sources such as search engines or a teacher",
    "generated": true,
    "sourcePage": 176,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#14",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "Which of these terms is defined as: \"A set of operations described as a cohesive unit that can be called by name\"?",
+   "options": [
+    "Function",
+    "Argument",
+    "Return",
+    "Return value"
+   ],
+   "answer": "Function",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#15",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "\"A variable specified to receive a value within a function\" — which term does this describe?",
+   "options": [
+    "Return",
+    "Return value",
+    "Calling a function",
+    "Argument"
+   ],
+   "answer": "Argument",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#16",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "Choose the term that means: The statement that passes the result of a function back to the caller",
+   "options": [
+    "Calling a function",
+    "def statement",
+    "Return",
+    "Return value"
+   ],
+   "answer": "Return",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#17",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "Which of these terms is defined as: \"The value passed back to the caller from a function\"?",
+   "options": [
+    "Function",
+    "Return value",
+    "Calling a function",
+    "def statement"
+   ],
+   "answer": "Return value",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#18",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "\"Using a function by writing its name with its arguments\" — which term does this describe?",
+   "options": [
+    "Calling a function",
+    "def statement",
+    "Function",
+    "Argument"
+   ],
+   "answer": "Calling a function",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#19",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "Choose the term that means: The statement that defines a function",
+   "options": [
+    "Function",
+    "Argument",
+    "Return",
+    "def statement"
+   ],
+   "answer": "def statement",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#20",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "True or false: A function is a set of operations described as a cohesive unit.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#21",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "True or false: An argument is a variable that receives a value inside a function.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#22",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "True or false: The return statement passes a value back to the caller.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#23",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "True or false: The value returned by a function is the return value.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#24",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "True or false: Using a function requires calling it.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#25",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "True or false: A function is defined with the def statement.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#26",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "True or false: A function can only be used once.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#27",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "True or false: A function can take more than one argument.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#28",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "True or false: print(function(5)) calls the function with 5 as the argument.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#29",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "True or false: The return statement prints the value on the screen.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#30",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "True or false: A function without a return statement gives no useful value back.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#31",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "True or false: The name of the function is written after def.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#32",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "True or false: Arguments are written inside the parentheses of the function call.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#33",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "True or false: A function can be called many times with different arguments.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#34",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "True or false: The body of a function is indented under the def line.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#35",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "What does def function(x): define?",
+   "options": [
+    "A function named function with one argument x",
+    "A variable named x",
+    "A loop",
+    "A list"
+   ],
+   "answer": "A function named function with one argument x",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#36",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "In def function(x): y = 2 * x; return y, what does function(5) give?",
+   "options": [
+    "10",
+    "5",
+    "2",
+    "25"
+   ],
+   "answer": "10",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#37",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "In def area(base, height): S = base*height/2; return S, what does area(10, 5) give?",
+   "options": [
+    "25",
+    "50",
+    "15",
+    "5"
+   ],
+   "answer": "25",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#38",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "What is the role of the return statement?",
+   "options": [
+    "It passes a value back to the caller",
+    "It prints a value",
+    "It defines the function",
+    "It calls the function"
+   ],
+   "answer": "It passes a value back to the caller",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#39",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "What is passed into a function when it is called?",
+   "options": [
+    "An argument",
+    "A return value",
+    "The function name",
+    "A list index"
+   ],
+   "answer": "An argument",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#40",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "What must a programmer do to make a defined function run?",
+   "options": [
+    "Call it by name with its arguments",
+    "Print its name",
+    "Store it in a list",
+    "Delete the def line"
+   ],
+   "answer": "Call it by name with its arguments",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#41",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "How many arguments does area(base, height) take?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "0"
+   ],
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#42",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "What happens if a function is defined but never called?",
+   "options": [
+    "Its code never runs",
+    "It runs automatically",
+    "It prints its result",
+    "It raises an error"
+   ],
+   "answer": "Its code never runs",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#43",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "What does a function do with its arguments?",
+   "options": [
+    "Uses their values inside its operations",
+    "Stores them in a list",
+    "Prints them always",
+    "Returns them unchanged"
+   ],
+   "answer": "Uses their values inside its operations",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#44",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "Which line defines a function?",
+   "options": [
+    "def total(a, b):",
+    "total(a, b)",
+    "print(a, b)",
+    "return a + b"
+   ],
+   "answer": "def total(a, b):",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#45",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "Which line calls a function named total with 3 and 4?",
+   "options": [
+    "total(3, 4)",
+    "def total(3, 4)",
+    "return total(3, 4)",
+    "print total"
+   ],
+   "answer": "total(3, 4)",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#46",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "Why is a function useful when the same calculation repeats?",
+   "options": [
+    "Because it is written once and called many times",
+    "Because it removes the need for variables",
+    "Because it runs faster than code",
+    "Because it prints automatically"
+   ],
+   "answer": "Because it is written once and called many times",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#47",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "What is the return value of a function that returns y after y = x * 3 with x = 4?",
+   "options": [
+    "12",
+    "4",
+    "3",
+    "7"
+   ],
+   "answer": "12",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#48",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "Which pair is correctly matched?",
+   "options": [
+    "Argument: value passed in",
+    "Argument: value returned",
+    "Return: value passed in",
+    "def: a function call"
+   ],
+   "answer": "Argument: value passed in",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#49",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "What does print(function(5)) display if function returns 2 * x?",
+   "options": [
+    "10",
+    "5",
+    "2",
+    "7"
+   ],
+   "answer": "10",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#50",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "Why are the lines of a function written with indentation?",
+   "options": [
+    "Because indentation marks them as part of the function",
+    "Because Python needs colours",
+    "Because the body is a loop",
+    "Because return requires it"
+   ],
+   "answer": "Because indentation marks them as part of the function",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#51",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "What does a function return if it has no return statement?",
+   "options": [
+    "No usable value",
+    "The last argument",
+    "The first line",
+    "Zero always"
+   ],
+   "answer": "No usable value",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#52",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "What does the name after def become?",
+   "options": [
+    "The name used to call the function",
+    "A variable",
+    "An argument",
+    "A list"
+   ],
+   "answer": "The name used to call the function",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#53",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "Which part of a function definition holds its arguments?",
+   "options": [
+    "The parentheses after the name",
+    "The def keyword",
+    "The indented body",
+    "The return line"
+   ],
+   "answer": "The parentheses after the name",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#54",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "What does return do when the function is called?",
+   "options": [
+    "It sends a value back to the caller",
+    "It prints the value on screen",
+    "It ends the whole program",
+    "It defines a new function"
+   ],
+   "answer": "It sends a value back to the caller",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#55",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "What is the output of print(function(4)) if the function returns 3 * x?",
+   "options": [
+    "12",
+    "4",
+    "7",
+    "34"
+   ],
+   "answer": "12",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#56",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "What does a function named total with arguments 2 and 5 receive?",
+   "options": [
+    "The values 2 and 5",
+    "The value 25",
+    "The value 7 only",
+    "No values"
+   ],
+   "answer": "The values 2 and 5",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#57",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "Why does a function need a name?",
+   "options": [
+    "Because the name is used to call it",
+    "Because Python requires colours",
+    "Because names store data",
+    "Because the body needs it"
+   ],
+   "answer": "Because the name is used to call it",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#58",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "Which of these is a correct function call for area(base, height)?",
+   "options": [
+    "area(6, 3)",
+    "def area(6, 3)",
+    "return area",
+    "area = 6"
+   ],
+   "answer": "area(6, 3)",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#59",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "What happens if a function is called with too few arguments?",
+   "options": [
+    "The program raises an error",
+    "The missing value becomes zero",
+    "The function is skipped",
+    "The result is empty text"
+   ],
+   "answer": "The program raises an error",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#60",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "What does a function return if the last statement is return S?",
+   "options": [
+    "The value of S",
+    "The name S",
+    "The argument list",
+    "Nothing"
+   ],
+   "answer": "The value of S",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#61",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "Why can one function serve many calls with different values?",
+   "options": [
+    "Because the arguments change with each call",
+    "Because the function is rewritten each time",
+    "Because the return value is fixed",
+    "Because the body is copied"
+   ],
+   "answer": "Because the arguments change with each call",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#62",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "mcq",
+   "prompt": "Which statement about return is correct?",
+   "options": [
+    "It sends a value back to the caller",
+    "It defines a function",
+    "It calls a function",
+    "It stores the returned value in a list"
+   ],
+   "answer": "It sends a value back to the caller",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#63",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "A set of operations described as a cohesive unit is a ______.",
+   "answer": "function",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#64",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "A variable that receives a value in a function is an ______.",
+   "answer": "argument",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#65",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "The statement that passes a result back is ______.",
+   "answer": "return",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#66",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "The value passed back to the caller is the return ______.",
+   "answer": "value",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#67",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "Using a function is called ______ it.",
+   "answer": "calling",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#68",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "A function is defined with the ______ statement.",
+   "answer": "def",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#69",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "function(5) passes ______ as the argument.",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#70",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "If function returns 2 * x, function(5) gives ______.",
+   "answer": "10",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#71",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "area(10, 5) with base*height/2 gives ______.",
+   "answer": "25",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#72",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "A function with two arguments is called with ______ values.",
+   "answer": "two",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#73",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "The body of a function is ______ under the def line.",
+   "answer": "indented",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#74",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "Without a return statement the function gives no usable ______.",
+   "answer": "value",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#75",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "The name used to call a function is written after ______.",
+   "answer": "def",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#76",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "A function can be called many times with different ______.",
+   "answer": "arguments",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#77",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "If y = x * 3 and x = 4, the return value is ______.",
+   "answer": "12",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#78",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "The parentheses after the function name hold the ______.",
+   "answer": "arguments",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#79",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "Calling a function runs its ______.",
+   "answer": "body",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#80",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "A function that is never called never ______.",
+   "answer": "runs",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#81",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "The return statement sends a value back to the ______.",
+   "answer": "caller",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#82",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "A function can make a program shorter by removing ______ code.",
+   "answer": "repeated",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#83",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "def total(a, b): defines a function named ______.",
+   "answer": "total",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#84",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "total(3, 4) calls the function with the arguments 3 and ______.",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#85",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "A function with one argument receives ______ value in the call.",
+   "answer": "one",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#86",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "The value printed by print(function(5)) comes from the ______ value.",
+   "answer": "return",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#87",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "Indentation shows which lines belong to the ______.",
+   "answer": "function",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#88",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "The keyword that starts a function definition is ______.",
+   "answer": "def",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#89",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "A function that returns S after base*height/2 with 10 and 5 returns ______.",
+   "answer": "25",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#90",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "Because a function has a name, it can be reused in other ______.",
+   "answer": "places",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#91",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "The arguments are passed in the order written in the function ______.",
+   "answer": "definition",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#92",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "A function without a name cannot be ______.",
+   "answer": "called",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#93",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "The parentheses in def area(base, height) hold the ______.",
+   "answer": "arguments",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#94",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "print(function(4)) with a return of 3 * x prints ______.",
+   "answer": "12",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#95",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "A function is called by writing its ______ with arguments.",
+   "answer": "name",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#96",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "The value sent back by return is the ______ value.",
+   "answer": "return",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#97",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "If a call gives too few arguments, Python raises an ______.",
+   "answer": "error",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#98",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "The keyword that defines a function is ______.",
+   "answer": "def",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#99",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "area(6, 3) passes base 6 and height ______.",
+   "answer": "3",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#100",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "A function that returns S gives back the value of ______.",
+   "answer": "S",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#101",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "The body of a function is written below the def line with ______.",
+   "answer": "indentation",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#102",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "A function used many times keeps the program ______.",
+   "answer": "shorter",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#103",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "The arguments of a call must match the ______ of the definition.",
+   "answer": "order",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#104",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "A function without a return statement gives back no usable ______.",
+   "answer": "value",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#105",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "blank",
+   "prompt": "total(2, 5) receives the values 2 and ______.",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#106",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "open",
+   "prompt": "Define a function.",
+   "answer": "A set of operations performed by a computer described as a cohesive unit.",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#107",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "open",
+   "prompt": "What is an argument?",
+   "answer": "A variable specified to receive a value within a function.",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#108",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "open",
+   "prompt": "What does the return statement do?",
+   "answer": "It passes the value resulting from the process inside the function back to the caller.",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#109",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "open",
+   "prompt": "What is a return value?",
+   "answer": "The value passed back to the caller from a function.",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#110",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "open",
+   "prompt": "What does calling a function mean?",
+   "answer": "Using the function by writing its name with its arguments.",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#111",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "open",
+   "prompt": "Which statement defines a function?",
+   "answer": "The def statement, followed by the function name and its arguments.",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#112",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "open",
+   "prompt": "What does def function(x): y = 2 * x; return y give for function(5)?",
+   "answer": "10.",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#113",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "open",
+   "prompt": "What does area(10, 5) give if the function returns base*height/2?",
+   "answer": "25.",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#114",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "open",
+   "prompt": "How many arguments does a function with two arguments need in a call?",
+   "answer": "Two values, in the order of the definition.",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#115",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "open",
+   "prompt": "Why is the function body indented?",
+   "answer": "Because indentation shows which lines belong to the function.",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#116",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "open",
+   "prompt": "Why is a function useful?",
+   "answer": "Because it groups a repeated calculation in one place that can be called many times.",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#117",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "open",
+   "prompt": "What happens if a function is never called?",
+   "answer": "Its body never runs.",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#118",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "open",
+   "prompt": "What happens if a function has no return statement?",
+   "answer": "It gives no usable value back to the caller.",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#119",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "open",
+   "prompt": "Distinguish an argument from a return value.",
+   "answer": "An argument is passed into the function, while the return value is passed back out.",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#120",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "open",
+   "prompt": "Give an example of a function call with one argument.",
+   "answer": "print(function(5)) calls function with the argument 5.",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#121",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "open",
+   "prompt": "Give an example of a function call with two arguments.",
+   "answer": "area(10, 5) calls area with base 10 and height 5.",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#122",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "open",
+   "prompt": "Why does a function make a program easier to read?",
+   "answer": "Because the repeated steps are described once by a meaningful name.",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#123",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "open",
+   "prompt": "What does a function do with the values of its arguments?",
+   "answer": "It uses them in its operations to compute a result.",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#124",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "open",
+   "prompt": "Why must the number of arguments in a call match the definition?",
+   "answer": "Because each argument must be received by a corresponding variable.",
+   "generated": true,
+   "sourcePage": 172,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-1|programming|en|48#125",
+   "lessonId": "g|sec-1|programming|en|48",
+   "format": "open",
+   "prompt": "What is the purpose of the parentheses after a function name in a call?",
+   "answer": "They hold the arguments passed to the function.",
+   "generated": true,
+   "sourcePage": 172,
    "source": "authored"
   }
  ],
@@ -72621,22 +77159,22 @@
   {
    "lessonId": "g|sec-1|programming|en|45",
    "title": "12-2 Programming Basics [1]",
-   "count": 76
+   "count": 104
   },
   {
    "lessonId": "g|sec-1|programming|en|46",
    "title": "12-3 Programming Basics [2]",
-   "count": 7
+   "count": 101
   },
   {
    "lessonId": "g|sec-1|programming|en|47",
    "title": "12-4 Application of Programming [1]",
-   "count": 8
+   "count": 100
   },
   {
    "lessonId": "g|sec-1|programming|en|48",
    "title": "12-5 Application of Programming [2]",
-   "count": 8
+   "count": 100
   }
  ],
  "lessons": [
