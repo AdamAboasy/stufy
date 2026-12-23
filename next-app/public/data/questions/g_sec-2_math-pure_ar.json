@@ -9,8 +9,8 @@
    "prompt": "جميع العلاقات الآتية تكون فيها ص دالة في س ما عدا العلاقة:",
    "options": [
     "ص = 3س + 1",
-    "س = ص2 - 2",
     "ص = س2 - 4",
+    "س = ص2 - 2",
     "ص = حا س"
    ],
    "answer": "س = ص2 - 2",
@@ -2846,8 +2846,8 @@
    "prompt": "الدالة د(س) = أ^س حيث أ > 1 تكون د(س) > 1 عندما:",
    "options": [
     "س < 1",
-    "س > 0",
     "س = 2",
+    "س > 0",
     "س ≠ 3"
    ],
    "answer": "س > 0",
@@ -5724,8 +5724,8 @@
    "options": [
     "واحدًا",
     "غير موجودة",
-    "مالانهاية",
-    "صفرًا"
+    "صفرًا",
+    "مالانهاية"
    ],
    "answer": "صفرًا",
    "generated": true,
@@ -5738,10 +5738,10 @@
    "format": "mcq",
    "prompt": "نهاية (جا ه مقسومًا على ه) عندما تقترب ه من الصفر تساوي :",
    "options": [
-    "واحدًا",
     "صفرًا",
     "غير موجودة",
-    "مالانهاية"
+    "مالانهاية",
+    "واحدًا"
    ],
    "answer": "واحدًا",
    "generated": true,
@@ -5755,9 +5755,9 @@
    "prompt": "نهاية جيب تمام الزاوية عندما تقترب الزاوية من الصفر تساوي :",
    "options": [
     "صفرًا",
+    "واحدًا",
     "سالب واحد",
-    "غير موجودة",
-    "واحدًا"
+    "غير موجودة"
    ],
    "answer": "واحدًا",
    "generated": true,
@@ -5818,10 +5818,10 @@
    "format": "mcq",
    "prompt": "توجد نهاية الدالة عند نقطة إذا كانت النهاية من اليمين :",
    "options": [
-    "تساوي النهاية من اليسار",
     "أكبر من النهاية من اليسار",
     "أصغر من النهاية من اليسار",
-    "معدومة"
+    "معدومة",
+    "تساوي النهاية من اليسار"
    ],
    "answer": "تساوي النهاية من اليسار",
    "generated": true,
@@ -5834,8 +5834,8 @@
    "format": "mcq",
    "prompt": "إذا اختلفت النهاية من اليمين عن النهاية من اليسار فإن النهاية :",
    "options": [
-    "تساوي مجموعهما",
     "غير موجودة",
+    "تساوي مجموعهما",
     "تساوي صفرًا",
     "تساوي أحدهما"
    ],
@@ -5852,8 +5852,8 @@
    "options": [
     "تعويض مباشر",
     "ضرب في صفر",
-    "تبسيط الدالة",
-    "جمع المقام"
+    "جمع المقام",
+    "تبسيط الدالة"
    ],
    "answer": "تبسيط الدالة",
    "generated": true,
@@ -5914,10 +5914,10 @@
    "format": "mcq",
    "prompt": "لوغاريتم حاصل ضرب عددين يساوي :",
    "options": [
+    "مجموع لوغاريتميهما",
     "حاصل ضرب لوغاريتميهما",
     "الفرق بين لوغاريتميهما",
-    "لوغاريتم مجموعهما",
-    "مجموع لوغاريتميهما"
+    "لوغاريتم مجموعهما"
    ],
    "answer": "مجموع لوغاريتميهما",
    "generated": true,
@@ -5946,9 +5946,9 @@
    "format": "mcq",
    "prompt": "لوغاريتم قوة عدد يساوي :",
    "options": [
+    "الأس في لوغاريتم العدد",
     "لوغاريتم الأس",
     "الأس مقسومًا على العدد",
-    "الأس في لوغاريتم العدد",
     "مجموع الأس والعدد"
    ],
    "answer": "الأس في لوغاريتم العدد",
@@ -5962,8 +5962,8 @@
    "format": "mcq",
    "prompt": "لوغاريتم الواحد لأي أساس يساوي :",
    "options": [
-    "صفرًا",
     "واحدًا",
+    "صفرًا",
     "الأساس نفسه",
     "غير موجود"
    ],
@@ -6016,9 +6016,9 @@
    "format": "mcq",
    "prompt": "النهاية هي القيمة التي تقترب منها الدالة عندما يقترب المتغير من :",
    "options": [
+    "قيمة معينة",
     "الصفر دائمًا",
     "اللانهاية دائمًا",
-    "قيمة معينة",
     "قيمة سالبة"
    ],
    "answer": "قيمة معينة",
@@ -6033,8 +6033,8 @@
    "prompt": "إذا كانت الدالة كثيرة حدود فإن نهايتها عند أي نقطة تساوي :",
    "options": [
     "صفرًا",
-    "قيمة الدالة عند هذه النقطة",
     "اللانهاية",
+    "قيمة الدالة عند هذه النقطة",
     "غير موجودة"
    ],
    "answer": "قيمة الدالة عند هذه النقطة",
@@ -6086,10 +6086,10 @@
    "format": "mcq",
    "prompt": "نهاية الدالة الكسرية عند اللانهاية تعتمد على درجة البسط ودرجة :",
    "options": [
+    "المقام",
     "العدد",
     "الأس",
-    "اللوغاريتم",
-    "المقام"
+    "اللوغاريتم"
    ],
    "answer": "المقام",
    "generated": true,
@@ -6104,8 +6104,8 @@
    "options": [
     "واحدًا",
     "اللانهاية",
-    "نسبة المعاملات",
-    "صفرًا"
+    "صفرًا",
+    "نسبة المعاملات"
    ],
    "answer": "صفرًا",
    "generated": true,
@@ -6164,8 +6164,8 @@
    "format": "mcq",
    "prompt": "قانون الجيب يستخدم في حل المثلث عند معرفة :",
    "options": [
-    "ثلاثة أضلاع فقط",
     "زاويتين وضلع",
+    "ثلاثة أضلاع فقط",
     "ضلعين والزاوية المحصورة",
     "مساحة المثلث"
    ],
@@ -6244,9 +6244,9 @@
    "format": "mcq",
    "prompt": "قانون جيب التمام يربط بين الأضلاع الثلاثة و :",
    "options": [
-    "زاوية واحدة",
     "ثلاث زوايا",
     "مساحة المثلث",
+    "زاوية واحدة",
     "محيطه"
    ],
    "answer": "زاوية واحدة",
@@ -6277,8 +6277,8 @@
    "prompt": "في قانون جيب التمام يظهر الحد :",
    "options": [
     "موجب حاصل ضرب الضلعين",
-    "سالب مجموع الضلعين",
     "سالب ضعف حاصل ضرب الضلعين في جيب تمام الزاوية",
+    "سالب مجموع الضلعين",
     "موجب جيب الزاوية"
    ],
    "answer": "سالب ضعف حاصل ضرب الضلعين في جيب تمام الزاوية",
@@ -6333,38 +6333,3130 @@
    "generated": true,
    "sourcePage": 136,
    "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#100",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "قيمة لو (س ص) تساوي :",
+   "options": [
+    "لو س زائد لو ص",
+    "لو س ناقص لو ص",
+    "لو س مضروبًا في لو ص",
+    "لو س مقسومًا على لو ص"
+   ],
+   "answer": "لو س زائد لو ص",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#101",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "قيمة لو (س على ص) تساوي :",
+   "options": [
+    "لو س زائد لو ص",
+    "لو س في لو ص",
+    "لو س ناقص لو ص",
+    "لو س مقسومًا على لو ص"
+   ],
+   "answer": "لو س ناقص لو ص",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#102",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "قيمة لو س أس ن تساوي :",
+   "options": [
+    "لو س مقسومًا على ن",
+    "ن زائد لو س",
+    "ن في لو س",
+    "لو (ن س)"
+   ],
+   "answer": "ن في لو س",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#103",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "لو (س زائد ص) :",
+   "options": [
+    "تساوي لو س زائد لو ص",
+    "تساوي لو س في لو ص",
+    "لا تساوي لو س زائد لو ص",
+    "تساوي لو (س ص)"
+   ],
+   "answer": "لا تساوي لو س زائد لو ص",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#104",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "لو (س تربيع ص تكعيب) يساوي :",
+   "options": [
+    "ثلاثة لو س زائد اثنين لو ص",
+    "اثنين لو س زائد ثلاثة لو ص",
+    "لو س زائد لو ص",
+    "ستة لو (س ص)"
+   ],
+   "answer": "اثنين لو س زائد ثلاثة لو ص",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#105",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "لو (س ص) تساوي لو س زائد لو ص.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#106",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "لو (س زائد ص) تساوي لو س زائد لو ص.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#107",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "لو س أس ن تساوي ن في لو س.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#108",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "blank",
+   "prompt": "لو (س ص) تساوي لو س ______ لو ص.",
+   "answer": "زائد",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#109",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "blank",
+   "prompt": "لو (س على ص) تساوي لو س ______ لو ص.",
+   "answer": "ناقص",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#110",
+   "lessonId": "g|sec-2|math-pure|ar|11",
+   "format": "mcq",
+   "prompt": "وجود نهاية الدالة عند نقطة لا يعني بالضرورة أن تكون الدالة :",
+   "options": [
+    "معرفة عند هذه النقطة",
+    "غير معرفة",
+    "متزايدة",
+    "متصلة"
+   ],
+   "answer": "معرفة عند هذه النقطة",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#111",
+   "lessonId": "g|sec-2|math-pure|ar|11",
+   "format": "mcq",
+   "prompt": "لإيجاد نهاية دالة كثيرة الحدود عند نقطة نستخدم :",
+   "options": [
+    "القسمة المطولة",
+    "الضرب في صفر",
+    "التعويض المباشر",
+    "الاشتقاق"
+   ],
+   "answer": "التعويض المباشر",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#112",
+   "lessonId": "g|sec-2|math-pure|ar|11",
+   "format": "mcq",
+   "prompt": "إذا كان التعويض المباشر يعطي كسرًا مقامه صفر فإننا :",
+   "options": [
+    "نتوقف",
+    "نقول النهاية صفر",
+    "نبسط الدالة أولًا",
+    "نضرب في صفر"
+   ],
+   "answer": "نبسط الدالة أولًا",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#113",
+   "lessonId": "g|sec-2|math-pure|ar|11",
+   "format": "mcq",
+   "prompt": "وجود النهاية عند نقطة لا يشترط أن تكون الدالة معرفة عندها.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#114",
+   "lessonId": "g|sec-2|math-pure|ar|11",
+   "format": "mcq",
+   "prompt": "إذا كان مقام الدالة صفرًا عند النقطة فلا توجد نهاية أبدًا.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#115",
+   "lessonId": "g|sec-2|math-pure|ar|11",
+   "format": "blank",
+   "prompt": "لإيجاد نهاية كثيرة حدود عند نقطة نستخدم ______ المباشر.",
+   "answer": "التعويض",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#116",
+   "lessonId": "g|sec-2|math-pure|ar|12",
+   "format": "mcq",
+   "prompt": "نهاية الدالة (س تربيع ناقص واحد) على (س ناقص واحد) عندما تقترب س من واحد تساوي :",
+   "options": [
+    "اثنين",
+    "صفرًا",
+    "واحدًا",
+    "غير موجودة"
+   ],
+   "answer": "اثنين",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#117",
+   "lessonId": "g|sec-2|math-pure|ar|12",
+   "format": "mcq",
+   "prompt": "لإيجاد نهاية دالة كسرية عند نقطة تجعل المقام صفرًا نحلل :",
+   "options": [
+    "المقام فقط",
+    "البسط فقط",
+    "الثابت",
+    "البسط والمقام"
+   ],
+   "answer": "البسط والمقام",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#118",
+   "lessonId": "g|sec-2|math-pure|ar|12",
+   "format": "mcq",
+   "prompt": "نهاية الدالة (س تربيع ناقص أربعة) على (س ناقص اثنين) عندما تقترب س من اثنين تساوي :",
+   "options": [
+    "صفرًا",
+    "أربعة",
+    "اثنين",
+    "غير موجودة"
+   ],
+   "answer": "أربعة",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#119",
+   "lessonId": "g|sec-2|math-pure|ar|12",
+   "format": "mcq",
+   "prompt": "نهاية (س تربيع ناقص واحد) على (س ناقص واحد) عند س تساوي واحدًا هي اثنان.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#120",
+   "lessonId": "g|sec-2|math-pure|ar|12",
+   "format": "mcq",
+   "prompt": "لإيجاد نهاية دالة كسرية عند نقطة نشطب المقام فقط.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#121",
+   "lessonId": "g|sec-2|math-pure|ar|12",
+   "format": "blank",
+   "prompt": "نهاية (س تربيع ناقص أربعة) على (س ناقص اثنين) عند س تساوي اثنين هي ______ .",
+   "answer": "أربعة",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#122",
+   "lessonId": "g|sec-2|math-pure|ar|12",
+   "format": "blank",
+   "prompt": "لإيجاد نهاية دالة كسرية نحلل البسط و______ .",
+   "answer": "المقام",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#123",
+   "lessonId": "g|sec-2|math-pure|ar|13",
+   "format": "mcq",
+   "prompt": "نهاية الدالة واحد على س عندما تقترب س من مالانهاية تساوي :",
+   "options": [
+    "واحدًا",
+    "صفرًا",
+    "مالانهاية",
+    "غير موجودة"
+   ],
+   "answer": "صفرًا",
+   "generated": true,
+   "sourcePage": 103,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#124",
+   "lessonId": "g|sec-2|math-pure|ar|13",
+   "format": "mcq",
+   "prompt": "نهاية كثيرة حدود عندما يقترب المتغير من مالانهاية تتحدد ب :",
+   "options": [
+    "حدها الأعلى درجة",
+    "حدها المطلق",
+    "معاملها الأول فقط",
+    "عدد حدودها"
+   ],
+   "answer": "حدها الأعلى درجة",
+   "generated": true,
+   "sourcePage": 103,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#125",
+   "lessonId": "g|sec-2|math-pure|ar|13",
+   "format": "mcq",
+   "prompt": "إذا كانت درجة البسط أكبر من درجة المقام فإن النهاية عند اللانهاية :",
+   "options": [
+    "صفر",
+    "مالانهاية",
+    "واحد",
+    "نسبة المعاملين"
+   ],
+   "answer": "مالانهاية",
+   "generated": true,
+   "sourcePage": 103,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#126",
+   "lessonId": "g|sec-2|math-pure|ar|13",
+   "format": "mcq",
+   "prompt": "نهاية واحد على س عند مالانهاية تساوي صفرًا.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 103,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#127",
+   "lessonId": "g|sec-2|math-pure|ar|13",
+   "format": "blank",
+   "prompt": "نهاية واحد على س عند مالانهاية تساوي ______ .",
+   "answer": "صفرًا",
+   "generated": true,
+   "sourcePage": 103,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#128",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "mcq",
+   "prompt": "نهاية (جا س على س) عندما تقترب س من الصفر تساوي :",
+   "options": [
+    "صفرًا",
+    "واحدًا",
+    "مالانهاية",
+    "غير موجودة"
+   ],
+   "answer": "واحدًا",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#129",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "mcq",
+   "prompt": "نهاية جا س عندما تقترب س من الصفر تساوي :",
+   "options": [
+    "واحدًا",
+    "مالانهاية",
+    "غير موجودة",
+    "صفرًا"
+   ],
+   "answer": "صفرًا",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#130",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "mcq",
+   "prompt": "نهاية (جا س على س) عند الصفر تساوي واحدًا.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#131",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "mcq",
+   "prompt": "نهاية جا س عند الصفر تساوي واحدًا.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#132",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "blank",
+   "prompt": "نهاية (ظا س على س) عند الصفر تساوي ______ .",
+   "answer": "واحدًا",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#133",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "mcq",
+   "prompt": "إذا كانت النهاية من اليمين لا تساوي النهاية من اليسار فإن النهاية :",
+   "options": [
+    "غير موجودة",
+    "تساوي مجموعهما",
+    "تساوي صفرًا",
+    "تساوي الفرق"
+   ],
+   "answer": "غير موجودة",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#134",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "mcq",
+   "prompt": "إذا اختلفت النهاية من اليمين عن النهاية من اليسار فإن النهاية غير موجودة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#135",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "mcq",
+   "prompt": "توجد النهاية عند نقطة إذا اختلفت النهايتان من اليمين واليسار.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#136",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "blank",
+   "prompt": "توجد النهاية عند نقطة إذا كانت النهاية من اليمين ______ النهاية من اليسار.",
+   "answer": "تساوي",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#137",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "blank",
+   "prompt": "إذا اختلفت النهاية من اليمين عن اليسار فإن النهاية غير ______ .",
+   "answer": "موجودة",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#138",
+   "lessonId": "g|sec-2|math-pure|ar|3",
+   "format": "mcq",
+   "prompt": "التحويل الهندسي الذي يرفع المنحنى لأعلى بمقدار وحدتين يضيف إلى الدالة :",
+   "options": [
+    "اثنين",
+    "سالب اثنين",
+    "س",
+    "سالب س"
+   ],
+   "answer": "اثنين",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#139",
+   "lessonId": "g|sec-2|math-pure|ar|3",
+   "format": "mcq",
+   "prompt": "التحويل الذي ينقل المنحنى لليمين بمقدار ثلاث وحدات يستبدل س ب :",
+   "options": [
+    "س ناقص ثلاثة",
+    "س زائد ثلاثة",
+    "ثلاثة س",
+    "س على ثلاثة"
+   ],
+   "answer": "س ناقص ثلاثة",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#140",
+   "lessonId": "g|sec-2|math-pure|ar|3",
+   "format": "mcq",
+   "prompt": "رفع المنحنى لأعلى بمقدار وحدتين يضيف اثنين إلى الدالة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#141",
+   "lessonId": "g|sec-2|math-pure|ar|3",
+   "format": "mcq",
+   "prompt": "نقل المنحنى لليمين بمقدار ثلاث وحدات يستبدل س ب س زائد ثلاثة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#142",
+   "lessonId": "g|sec-2|math-pure|ar|5",
+   "format": "mcq",
+   "prompt": "س أس نصف يساوي :",
+   "options": [
+    "س تربيع",
+    "الجذر التكعيبي لس",
+    "نصف س",
+    "الجذر التربيعي لس"
+   ],
+   "answer": "الجذر التربيعي لس",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#143",
+   "lessonId": "g|sec-2|math-pure|ar|5",
+   "format": "mcq",
+   "prompt": "س أس ثلث يساوي :",
+   "options": [
+    "الجذر التربيعي لس",
+    "ثلث س",
+    "س تكعيب",
+    "الجذر التكعيبي لس"
+   ],
+   "answer": "الجذر التكعيبي لس",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#144",
+   "lessonId": "g|sec-2|math-pure|ar|5",
+   "format": "mcq",
+   "prompt": "س أس نصف يساوي الجذر التربيعي لس.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#145",
+   "lessonId": "g|sec-2|math-pure|ar|5",
+   "format": "mcq",
+   "prompt": "س أس ثلث يساوي الجذر التربيعي لس.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#146",
+   "lessonId": "g|sec-2|math-pure|ar|5",
+   "format": "blank",
+   "prompt": "س أس نصف يساوي الجذر ______ لس.",
+   "answer": "التربيعي",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#147",
+   "lessonId": "g|sec-2|math-pure|ar|5",
+   "format": "blank",
+   "prompt": "س أس ثلث يساوي الجذر ______ لس.",
+   "answer": "التكعيبي",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#148",
+   "lessonId": "g|sec-2|math-pure|ar|7",
+   "format": "mcq",
+   "prompt": "لحل معادلة أسية نساوي بين :",
+   "options": [
+    "الثوابت",
+    "المقامات",
+    "الحدود المطلقة",
+    "الأساسات أو الأسس"
+   ],
+   "answer": "الأساسات أو الأسس",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#149",
+   "lessonId": "g|sec-2|math-pure|ar|7",
+   "format": "mcq",
+   "prompt": "حل المعادلة اثنان أس س يساوي ثمانية هو :",
+   "options": [
+    "أربعة",
+    "اثنان",
+    "ثمانية",
+    "ثلاثة"
+   ],
+   "answer": "ثلاثة",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#150",
+   "lessonId": "g|sec-2|math-pure|ar|7",
+   "format": "mcq",
+   "prompt": "حل المعادلة اثنان أس س يساوي ثمانية هو ثلاثة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#151",
+   "lessonId": "g|sec-2|math-pure|ar|7",
+   "format": "mcq",
+   "prompt": "لحل معادلة أسية نساوي بين المقامات.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#152",
+   "lessonId": "g|sec-2|math-pure|ar|7",
+   "format": "blank",
+   "prompt": "لحل معادلة أسية نساوي بين ______ أو الأسس.",
+   "answer": "الأساسات",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#153",
+   "lessonId": "g|sec-2|math-pure|ar|16",
+   "format": "mcq",
+   "prompt": "الدالة تكون متصلة عند نقطة إذا كانت معرفة عندها ونهايتها عندها :",
+   "options": [
+    "أكبر من قيمتها",
+    "تساوي قيمتها",
+    "أصغر من قيمتها",
+    "معدومة"
+   ],
+   "answer": "تساوي قيمتها",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#154",
+   "lessonId": "g|sec-2|math-pure|ar|16",
+   "format": "mcq",
+   "prompt": "الدالة الكسرية تكون غير متصلة عند النقاط التي :",
+   "options": [
+    "ينعدم عندها البسط",
+    "ينعدم عندها المقام",
+    "تساوي فيها س صفرًا",
+    "تكون فيها الدالة موجبة"
+   ],
+   "answer": "ينعدم عندها المقام",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#155",
+   "lessonId": "g|sec-2|math-pure|ar|16",
+   "format": "mcq",
+   "prompt": "الدالة تكون متصلة عند نقطة إذا كانت نهايتها عندها تساوي قيمتها.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#156",
+   "lessonId": "g|sec-2|math-pure|ar|16",
+   "format": "mcq",
+   "prompt": "الدالة الكسرية تكون غير متصلة عند النقاط التي ينعدم عندها البسط.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#157",
+   "lessonId": "g|sec-2|math-pure|ar|16",
+   "format": "blank",
+   "prompt": "الدالة تكون متصلة عند نقطة إذا كانت نهايتها عندها ______ قيمتها.",
+   "answer": "تساوي",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#158",
+   "lessonId": "g|sec-2|math-pure|ar|17",
+   "format": "mcq",
+   "prompt": "قانون الجيب يستخدم عند معرفة :",
+   "options": [
+    "زاويتين وضلع",
+    "ثلاثة أضلاع",
+    "ضلعين والزاوية المحصورة",
+    "مساحة المثلث"
+   ],
+   "answer": "زاويتين وضلع",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#159",
+   "lessonId": "g|sec-2|math-pure|ar|17",
+   "format": "mcq",
+   "prompt": "في المثلث تكون نسبة الضلع إلى جيب الزاوية المقابلة :",
+   "options": [
+    "متغيرة",
+    "ثابتة",
+    "صفرًا",
+    "واحدًا"
+   ],
+   "answer": "ثابتة",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#160",
+   "lessonId": "g|sec-2|math-pure|ar|17",
+   "format": "mcq",
+   "prompt": "قانون الجيب يستخدم عند معرفة زاويتين وضلع.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#161",
+   "lessonId": "g|sec-2|math-pure|ar|17",
+   "format": "mcq",
+   "prompt": "نسبة الضلع إلى جيب الزاوية المقابلة متغيرة في المثلث.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#162",
+   "lessonId": "g|sec-2|math-pure|ar|18",
+   "format": "mcq",
+   "prompt": "قانون جيب التمام يستخدم عند معرفة ثلاثة أضلاع فقط دون أي زاوية.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#163",
+   "lessonId": "g|sec-2|math-pure|ar|18",
+   "format": "mcq",
+   "prompt": "قانون جيب التمام لا يستخدم عند معرفة ضلعين والزاوية المحصورة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#164",
+   "lessonId": "g|sec-2|math-pure|ar|18",
+   "format": "mcq",
+   "prompt": "قانون الجيب لا يستخدم لحل مثلث بمعرفة ثلاث زوايا فقط.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#165",
+   "lessonId": "g|sec-2|math-pure|ar|18",
+   "format": "mcq",
+   "prompt": "لحل مثلث بمعرفة أطوال أضلاعه الثلاثة نستخدم قانون :",
+   "options": [
+    "الجيب",
+    "المساحة",
+    "الظل",
+    "جيب التمام"
+   ],
+   "answer": "جيب التمام",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#166",
+   "lessonId": "g|sec-2|math-pure|ar|18",
+   "format": "mcq",
+   "prompt": "لحل مثلث بمعرفة أطوال أضلاعه الثلاثة نستخدم قانون جيب التمام.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#167",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "لو (س ناقص ص) تساوي لو س ناقص لو ص.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#168",
+   "lessonId": "g|sec-2|math-pure|ar|11",
+   "format": "mcq",
+   "prompt": "إذا كان التعويض المباشر يعطي مقامًا صفريًا فإن النهاية لا توجد أبدًا.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#169",
+   "lessonId": "g|sec-2|math-pure|ar|13",
+   "format": "mcq",
+   "prompt": "نهاية واحد على س عند مالانهاية تساوي واحدًا.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 103,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#170",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "mcq",
+   "prompt": "نهاية جتا س عندما تقترب س من الصفر تساوي صفرًا.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#171",
+   "lessonId": "g|sec-2|math-pure|ar|16",
+   "format": "mcq",
+   "prompt": "الدالة تكون متصلة عند نقطة إذا كانت غير معرفة عندها.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#172",
+   "lessonId": "g|sec-2|math-pure|ar|5",
+   "format": "mcq",
+   "prompt": "س أس نصف يساوي س تربيع.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#173",
+   "lessonId": "g|sec-2|math-pure|ar|7",
+   "format": "mcq",
+   "prompt": "حل المعادلة اثنان أس س يساوي ثمانية هو أربعة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#174",
+   "lessonId": "g|sec-2|math-pure|ar|5",
+   "format": "mcq",
+   "prompt": "ثمانية أس ثلث تساوي :",
+   "options": [
+    "أربعة",
+    "ثمانية",
+    "اثنين",
+    "ثلاثة"
+   ],
+   "answer": "اثنين",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#175",
+   "lessonId": "g|sec-2|math-pure|ar|5",
+   "format": "mcq",
+   "prompt": "ستة عشر أس نصف تساوي :",
+   "options": [
+    "ثمانية",
+    "اثنين",
+    "ستة عشر",
+    "أربعة"
+   ],
+   "answer": "أربعة",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#176",
+   "lessonId": "g|sec-2|math-pure|ar|5",
+   "format": "mcq",
+   "prompt": "تسعة أس نصف تساوي :",
+   "options": [
+    "تسعة",
+    "أربعة",
+    "اثنين",
+    "ثلاثة"
+   ],
+   "answer": "ثلاثة",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#177",
+   "lessonId": "g|sec-2|math-pure|ar|5",
+   "format": "mcq",
+   "prompt": "ثمانية أس ثلث تساوي اثنين.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#178",
+   "lessonId": "g|sec-2|math-pure|ar|5",
+   "format": "mcq",
+   "prompt": "ستة عشر أس نصف تساوي ثمانية.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#179",
+   "lessonId": "g|sec-2|math-pure|ar|7",
+   "format": "mcq",
+   "prompt": "حل المعادلة ثلاثة أس س يساوي سبعة وعشرين هو :",
+   "options": [
+    "تسعة",
+    "اثنان",
+    "ثلاثة",
+    "سبعة وعشرون"
+   ],
+   "answer": "ثلاثة",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#180",
+   "lessonId": "g|sec-2|math-pure|ar|7",
+   "format": "mcq",
+   "prompt": "حل المعادلة خمسة أس س يساوي خمسة وعشرين هو :",
+   "options": [
+    "خمسة",
+    "واحد",
+    "اثنان",
+    "عشرة"
+   ],
+   "answer": "اثنان",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#181",
+   "lessonId": "g|sec-2|math-pure|ar|7",
+   "format": "mcq",
+   "prompt": "حل المعادلة ثلاثة أس س يساوي سبعة وعشرين هو ثلاثة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#182",
+   "lessonId": "g|sec-2|math-pure|ar|7",
+   "format": "mcq",
+   "prompt": "حل المعادلة خمسة أس س يساوي خمسة وعشرين هو خمسة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#183",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "لو (مائة) للأساس عشرة يساوي :",
+   "options": [
+    "عشرة",
+    "واحد",
+    "مائة",
+    "اثنين"
+   ],
+   "answer": "اثنين",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#184",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "لو (ألف) للأساس عشرة يساوي :",
+   "options": [
+    "ثلاثة",
+    "عشرة",
+    "مائة",
+    "ألف"
+   ],
+   "answer": "ثلاثة",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#185",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "لو (عشرة) للأساس عشرة يساوي :",
+   "options": [
+    "صفرًا",
+    "عشرة",
+    "واحدًا",
+    "اثنين"
+   ],
+   "answer": "واحدًا",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#186",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "لو مائة للأساس عشرة يساوي اثنين.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#187",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "لو ألف للأساس عشرة يساوي مائة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#188",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "لو (س تربيع) يساوي :",
+   "options": [
+    "لو س تربيع مرة واحدة",
+    "اثنين لو س",
+    "نصف لو س",
+    "لو (2 س)"
+   ],
+   "answer": "اثنين لو س",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#189",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "لو (س تكعيب ص) يساوي :",
+   "options": [
+    "ثلاثة لو س زائد ثلاثة لو ص",
+    "لو س زائد لو ص",
+    "ستة لو (س ص)",
+    "ثلاثة لو س زائد لو ص"
+   ],
+   "answer": "ثلاثة لو س زائد لو ص",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#190",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "لو (س تربيع) يساوي اثنين لو س.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#191",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "لو (س تكعيب ص) يساوي ثلاثة لو (س ص).",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#192",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "blank",
+   "prompt": "لو (س تربيع) يساوي ______ لو س.",
+   "answer": "اثنين",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#193",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "blank",
+   "prompt": "لو (س تكعيب ص) يساوي ثلاثة لو س زائد لو ______ .",
+   "answer": "ص",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#194",
+   "lessonId": "g|sec-2|math-pure|ar|12",
+   "format": "mcq",
+   "prompt": "نهاية (س تربيع ناقص تسعة) على (س ناقص ثلاثة) عند س تساوي ثلاثة هي :",
+   "options": [
+    "ستة",
+    "صفر",
+    "ثلاثة",
+    "تسعة"
+   ],
+   "answer": "ستة",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#195",
+   "lessonId": "g|sec-2|math-pure|ar|12",
+   "format": "mcq",
+   "prompt": "نهاية (س تربيع ناقص ستة عشر) على (س ناقص أربعة) عند س تساوي أربعة هي :",
+   "options": [
+    "أربعة",
+    "ستة عشر",
+    "صفر",
+    "ثمانية"
+   ],
+   "answer": "ثمانية",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#196",
+   "lessonId": "g|sec-2|math-pure|ar|12",
+   "format": "mcq",
+   "prompt": "نهاية (س تربيع ناقص ستة عشر) على (س ناقص أربعة) عند أربعة هي صفر.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#197",
+   "lessonId": "g|sec-2|math-pure|ar|12",
+   "format": "blank",
+   "prompt": "نهاية (س تربيع ناقص تسعة) على (س ناقص ثلاثة) عند ثلاثة تساوي ______ .",
+   "answer": "ستة",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#198",
+   "lessonId": "g|sec-2|math-pure|ar|12",
+   "format": "blank",
+   "prompt": "نهاية (س تربيع ناقص ستة عشر) على (س ناقص أربعة) عند أربعة تساوي ______ .",
+   "answer": "ثمانية",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#199",
+   "lessonId": "g|sec-2|math-pure|ar|13",
+   "format": "mcq",
+   "prompt": "نهاية اثنين على س عندما تقترب س من مالانهاية تساوي :",
+   "options": [
+    "صفرًا",
+    "اثنين",
+    "مالانهاية",
+    "نصفًا"
+   ],
+   "answer": "صفرًا",
+   "generated": true,
+   "sourcePage": 103,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#200",
+   "lessonId": "g|sec-2|math-pure|ar|13",
+   "format": "mcq",
+   "prompt": "نهاية (س زائد واحد) على س عندما تقترب س من مالانهاية تساوي :",
+   "options": [
+    "صفرًا",
+    "واحدًا",
+    "مالانهاية",
+    "اثنين"
+   ],
+   "answer": "واحدًا",
+   "generated": true,
+   "sourcePage": 103,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#201",
+   "lessonId": "g|sec-2|math-pure|ar|13",
+   "format": "mcq",
+   "prompt": "نهاية اثنين على س عند مالانهاية تساوي صفرًا.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 103,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#202",
+   "lessonId": "g|sec-2|math-pure|ar|13",
+   "format": "mcq",
+   "prompt": "نهاية (س زائد واحد) على س عند مالانهاية تساوي اثنين.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 103,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#203",
+   "lessonId": "g|sec-2|math-pure|ar|13",
+   "format": "blank",
+   "prompt": "نهاية اثنين على س عند مالانهاية تساوي ______ .",
+   "answer": "صفرًا",
+   "generated": true,
+   "sourcePage": 103,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#204",
+   "lessonId": "g|sec-2|math-pure|ar|13",
+   "format": "blank",
+   "prompt": "نهاية (س زائد واحد) على س عند مالانهاية تساوي ______ .",
+   "answer": "واحدًا",
+   "generated": true,
+   "sourcePage": 103,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#205",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "mcq",
+   "prompt": "نهاية (جا اثنين س على س) عندما تقترب س من الصفر تساوي :",
+   "options": [
+    "واحدًا",
+    "نصفًا",
+    "صفرًا",
+    "اثنين"
+   ],
+   "answer": "اثنين",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#206",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "mcq",
+   "prompt": "نهاية (جا ثلاثة س على س) عندما تقترب س من الصفر تساوي :",
+   "options": [
+    "واحدًا",
+    "ثلثًا",
+    "صفرًا",
+    "ثلاثة"
+   ],
+   "answer": "ثلاثة",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#207",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "mcq",
+   "prompt": "نهاية (جا اثنين س على س) عند الصفر تساوي اثنين.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#208",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "mcq",
+   "prompt": "نهاية (جا ثلاثة س على س) عند الصفر تساوي ثلثًا.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#209",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "blank",
+   "prompt": "نهاية (جا اثنين س على س) عند الصفر تساوي ______ .",
+   "answer": "اثنين",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#210",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "blank",
+   "prompt": "نهاية (جا ثلاثة س على س) عند الصفر تساوي ______ .",
+   "answer": "ثلاثة",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#211",
+   "lessonId": "g|sec-2|math-pure|ar|3",
+   "format": "mcq",
+   "prompt": "التحويل الذي يخفض المنحنى لأسفل بمقدار أربع وحدات يطرح من الدالة :",
+   "options": [
+    "سالب أربعة",
+    "أربع س",
+    "س على أربعة",
+    "أربعة"
+   ],
+   "answer": "أربعة",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#212",
+   "lessonId": "g|sec-2|math-pure|ar|3",
+   "format": "mcq",
+   "prompt": "التحويل الذي ينقل المنحنى لليسار بمقدار وحدتين يستبدل س ب :",
+   "options": [
+    "س ناقص اثنين",
+    "س زائد اثنين",
+    "اثنين س",
+    "س على اثنين"
+   ],
+   "answer": "س زائد اثنين",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#213",
+   "lessonId": "g|sec-2|math-pure|ar|3",
+   "format": "mcq",
+   "prompt": "ضرب الدالة في سالب واحد يعكس المنحنى حول :",
+   "options": [
+    "المحور الرأسي",
+    "نقطة الأصل فقط",
+    "المحور الأفقي",
+    "المستقيم ص يساوي س"
+   ],
+   "answer": "المحور الأفقي",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#214",
+   "lessonId": "g|sec-2|math-pure|ar|3",
+   "format": "mcq",
+   "prompt": "خفض المنحنى أربع وحدات يطرح أربعة من الدالة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#215",
+   "lessonId": "g|sec-2|math-pure|ar|3",
+   "format": "mcq",
+   "prompt": "نقل المنحنى لليسار بمقدار وحدتين يستبدل س ب س ناقص اثنين.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#216",
+   "lessonId": "g|sec-2|math-pure|ar|3",
+   "format": "mcq",
+   "prompt": "ضرب الدالة في سالب واحد يعكس المنحنى حول المحور الأفقي.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#217",
+   "lessonId": "g|sec-2|math-pure|ar|3",
+   "format": "blank",
+   "prompt": "خفض المنحنى لأسفل بمقدار أربع وحدات يطرح ______ من الدالة.",
+   "answer": "أربعة",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#218",
+   "lessonId": "g|sec-2|math-pure|ar|3",
+   "format": "blank",
+   "prompt": "ضرب الدالة في سالب واحد يعكس المنحنى حول المحور ______ .",
+   "answer": "الأفقي",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#219",
+   "lessonId": "g|sec-2|math-pure|ar|2",
+   "format": "mcq",
+   "prompt": "الدالة تسمى متزايدة على فترة إذا كان كل زيادة في س تقابلها :",
+   "options": [
+    "نقص في د",
+    "ثبات في د",
+    "تغير عشوائي",
+    "زيادة في د"
+   ],
+   "answer": "زيادة في د",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#220",
+   "lessonId": "g|sec-2|math-pure|ar|2",
+   "format": "mcq",
+   "prompt": "الدالة تسمى متناقصة على فترة إذا كان كل زيادة في س تقابلها :",
+   "options": [
+    "زيادة في د",
+    "نقص في د",
+    "ثبات في د",
+    "قفزة"
+   ],
+   "answer": "نقص في د",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#221",
+   "lessonId": "g|sec-2|math-pure|ar|2",
+   "format": "mcq",
+   "prompt": "الدالة الثابتة على فترة تكون :",
+   "options": [
+    "متزايدة",
+    "لا متزايدة ولا متناقصة",
+    "متناقصة",
+    "دورية"
+   ],
+   "answer": "لا متزايدة ولا متناقصة",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#222",
+   "lessonId": "g|sec-2|math-pure|ar|2",
+   "format": "mcq",
+   "prompt": "الدالة المتزايدة تقابل كل زيادة في س بزيادة في د.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#223",
+   "lessonId": "g|sec-2|math-pure|ar|2",
+   "format": "mcq",
+   "prompt": "الدالة المتناقصة تقابل كل زيادة في س بزيادة في د.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#224",
+   "lessonId": "g|sec-2|math-pure|ar|2",
+   "format": "blank",
+   "prompt": "الدالة ______ على فترة يقابل كل زيادة في س فيها زيادة في د.",
+   "answer": "المتزايدة",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#225",
+   "lessonId": "g|sec-2|math-pure|ar|2",
+   "format": "blank",
+   "prompt": "الدالة المتناقصة يقابل كل زيادة في س فيها ______ في د.",
+   "answer": "نقص",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#226",
+   "lessonId": "g|sec-2|math-pure|ar|17",
+   "format": "mcq",
+   "prompt": "في قانون الجيب إذا كان الضلع المقابل للزاوية أ طوله ستة وجيب الزاوية أ يساوي نصفًا فإن نسبة الضلع إلى الجيب تساوي :",
+   "options": [
+    "ثلاثة",
+    "ستة",
+    "نصفًا",
+    "اثني عشر"
+   ],
+   "answer": "اثني عشر",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#227",
+   "lessonId": "g|sec-2|math-pure|ar|17",
+   "format": "mcq",
+   "prompt": "قانون الجيب يستخدم أيضًا في إيجاد :",
+   "options": [
+    "مساحة المثلث",
+    "نصف قطر الدائرة المحيطة",
+    "محيط المثلث",
+    "ارتفاع المثلث"
+   ],
+   "answer": "نصف قطر الدائرة المحيطة",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#228",
+   "lessonId": "g|sec-2|math-pure|ar|17",
+   "format": "mcq",
+   "prompt": "قانون الجيب يستخدم في إيجاد نصف قطر الدائرة المحيطة بالمثلث.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#229",
+   "lessonId": "g|sec-2|math-pure|ar|17",
+   "format": "mcq",
+   "prompt": "في قانون الجيب إذا كان الضلع ستة وجيب الزاوية نصفًا فإن النسبة ثلاثة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#230",
+   "lessonId": "g|sec-2|math-pure|ar|17",
+   "format": "blank",
+   "prompt": "قانون الجيب يستخدم في إيجاد نصف قطر الدائرة ______ .",
+   "answer": "المحيطة",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#231",
+   "lessonId": "g|sec-2|math-pure|ar|17",
+   "format": "blank",
+   "prompt": "إذا كان الضلع المقابل للزاوية ستة وجيب الزاوية نصفًا فإن نسبة الضلع إلى الجيب تساوي ______ .",
+   "answer": "اثني عشر",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#232",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "mcq",
+   "prompt": "للبحث عن وجود نهاية دالة عند نقطة ندرس النهايتين :",
+   "options": [
+    "من أعلى ومن أسفل",
+    "عند الصفر وعند مالانهاية",
+    "من اليمين ومن اليسار",
+    "الداخلية والخارجية"
+   ],
+   "answer": "من اليمين ومن اليسار",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#233",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "mcq",
+   "prompt": "إذا كانت النهايتان من اليمين واليسار متساويتين فإن النهاية :",
+   "options": [
+    "موجودة",
+    "غير موجودة",
+    "معدومة",
+    "مالانهاية"
+   ],
+   "answer": "موجودة",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#234",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "mcq",
+   "prompt": "للبحث عن وجود النهاية ندرس النهايتين من اليمين ومن اليسار.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#235",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "mcq",
+   "prompt": "إذا تساوت النهايتان من اليمين واليسار فإن النهاية غير موجودة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#236",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "blank",
+   "prompt": "للبحث عن وجود النهاية ندرس النهايتين من اليمين ومن ______ .",
+   "answer": "اليسار",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#237",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "blank",
+   "prompt": "إذا تساوت النهايتان من اليمين واليسار فإن النهاية ______ .",
+   "answer": "موجودة",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#238",
+   "lessonId": "g|sec-2|math-pure|ar|16",
+   "format": "mcq",
+   "prompt": "الدالة كثيرة الحدود تكون متصلة على :",
+   "options": [
+    "نقطة واحدة",
+    "مجموعة خالية",
+    "مجموعة الأعداد الحقيقية",
+    "الأعداد الصحيحة فقط"
+   ],
+   "answer": "مجموعة الأعداد الحقيقية",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#239",
+   "lessonId": "g|sec-2|math-pure|ar|16",
+   "format": "mcq",
+   "prompt": "دالة القيمة المطلقة تكون متصلة :",
+   "options": [
+    "عند الصفر فقط",
+    "عند كل نقطة",
+    "عند الأعداد الموجبة فقط",
+    "عند الأعداد السالبة فقط"
+   ],
+   "answer": "عند كل نقطة",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#240",
+   "lessonId": "g|sec-2|math-pure|ar|16",
+   "format": "mcq",
+   "prompt": "الدالة كثيرة الحدود متصلة على مجموعة الأعداد الحقيقية.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#241",
+   "lessonId": "g|sec-2|math-pure|ar|16",
+   "format": "mcq",
+   "prompt": "دالة القيمة المطلقة غير متصلة عند الصفر.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#242",
+   "lessonId": "g|sec-2|math-pure|ar|16",
+   "format": "blank",
+   "prompt": "الدالة كثيرة الحدود تكون ______ على مجموعة الأعداد الحقيقية.",
+   "answer": "متصلة",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#243",
+   "lessonId": "g|sec-2|math-pure|ar|16",
+   "format": "blank",
+   "prompt": "دالة القيمة المطلقة تكون متصلة عند ______ نقطة.",
+   "answer": "كل",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#244",
+   "lessonId": "g|sec-2|math-pure|ar|11",
+   "format": "mcq",
+   "prompt": "نهاية دالة كثيرة الحدود عند نقطة تساوي :",
+   "options": [
+    "صفرًا",
+    "قيمة الدالة عند النقطة",
+    "مالانهاية",
+    "غير موجودة"
+   ],
+   "answer": "قيمة الدالة عند النقطة",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#245",
+   "lessonId": "g|sec-2|math-pure|ar|11",
+   "format": "mcq",
+   "prompt": "نهاية مجموع دالتين تساوي :",
+   "options": [
+    "حاصل ضربهما",
+    "مجموع النهايتين",
+    "الفرق بينهما",
+    "نهاية أحدهما"
+   ],
+   "answer": "مجموع النهايتين",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#246",
+   "lessonId": "g|sec-2|math-pure|ar|11",
+   "format": "mcq",
+   "prompt": "نهاية مجموع دالتين تساوي مجموع النهايتين.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#247",
+   "lessonId": "g|sec-2|math-pure|ar|11",
+   "format": "mcq",
+   "prompt": "نهاية كثيرة الحدود عند نقطة لا تساوي قيمتها عندها.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#248",
+   "lessonId": "g|sec-2|math-pure|ar|11",
+   "format": "blank",
+   "prompt": "نهاية مجموع دالتين تساوي ______ النهايتين.",
+   "answer": "مجموع",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#249",
+   "lessonId": "g|sec-2|math-pure|ar|1",
+   "format": "mcq",
+   "prompt": "الدالة تكون زوجية إذا كان د(سالب س) يساوي :",
+   "options": [
+    "سالب د(س)",
+    "صفرًا",
+    "د(س)",
+    "س"
+   ],
+   "answer": "د(س)",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#250",
+   "lessonId": "g|sec-2|math-pure|ar|1",
+   "format": "mcq",
+   "prompt": "الدالة تكون فردية إذا كان د(سالب س) يساوي :",
+   "options": [
+    "د(س)",
+    "سالب د(س)",
+    "صفرًا",
+    "سالب س"
+   ],
+   "answer": "سالب د(س)",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#251",
+   "lessonId": "g|sec-2|math-pure|ar|1",
+   "format": "mcq",
+   "prompt": "الدالة الزوجية تحقق د(سالب س) يساوي د(س).",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#252",
+   "lessonId": "g|sec-2|math-pure|ar|1",
+   "format": "mcq",
+   "prompt": "الدالة الفردية تحقق د(سالب س) يساوي د(س).",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#253",
+   "lessonId": "g|sec-2|math-pure|ar|4",
+   "format": "mcq",
+   "prompt": "حل المعادلة |س| يساوي خمسة هو :",
+   "options": [
+    "س يساوي خمسة أو سالب خمسة",
+    "س يساوي خمسة فقط",
+    "س يساوي سالب خمسة فقط",
+    "لا حل"
+   ],
+   "answer": "س يساوي خمسة أو سالب خمسة",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#254",
+   "lessonId": "g|sec-2|math-pure|ar|4",
+   "format": "mcq",
+   "prompt": "حل المعادلة |س ناقص اثنين| يساوي ثلاثة هو :",
+   "options": [
+    "س يساوي خمسة أو سالب واحد",
+    "س يساوي خمسة فقط",
+    "س يساوي سالب واحد فقط",
+    "لا حل"
+   ],
+   "answer": "س يساوي خمسة أو سالب واحد",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#255",
+   "lessonId": "g|sec-2|math-pure|ar|4",
+   "format": "mcq",
+   "prompt": "متباينة |س| أصغر من أربعة تعني أن س محصورة بين :",
+   "options": [
+    "صفر وأربعة",
+    "أربعة وثمانية",
+    "سالب أربعة وصفر",
+    "سالب أربعة وأربعة"
+   ],
+   "answer": "سالب أربعة وأربعة",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#256",
+   "lessonId": "g|sec-2|math-pure|ar|4",
+   "format": "mcq",
+   "prompt": "متباينة |س| أكبر من أربعة تعني أن س :",
+   "options": [
+    "أكبر من أربعة أو أصغر من سالب أربعة",
+    "محصورة بين سالب أربعة وأربعة",
+    "أكبر من صفر",
+    "أصغر من أربعة فقط"
+   ],
+   "answer": "أكبر من أربعة أو أصغر من سالب أربعة",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#257",
+   "lessonId": "g|sec-2|math-pure|ar|4",
+   "format": "mcq",
+   "prompt": "حل المعادلة |س| يساوي خمسة هو خمسة أو سالب خمسة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#258",
+   "lessonId": "g|sec-2|math-pure|ar|4",
+   "format": "mcq",
+   "prompt": "متباينة |س| أصغر من أربعة تعني أن س أكبر من أربعة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#259",
+   "lessonId": "g|sec-2|math-pure|ar|4",
+   "format": "mcq",
+   "prompt": "حل المعادلة |س ناقص اثنين| يساوي ثلاثة هو خمسة أو سالب واحد.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#260",
+   "lessonId": "g|sec-2|math-pure|ar|4",
+   "format": "blank",
+   "prompt": "حل المعادلة |س| يساوي خمسة هو خمسة أو ______ خمسة.",
+   "answer": "سالب",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#261",
+   "lessonId": "g|sec-2|math-pure|ar|4",
+   "format": "blank",
+   "prompt": "متباينة |س| أصغر من أربعة تعني أن س محصورة بين سالب أربعة و______ .",
+   "answer": "أربعة",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#262",
+   "lessonId": "g|sec-2|math-pure|ar|0",
+   "format": "mcq",
+   "prompt": "مجال الدالة هو مجموعة قيم :",
+   "options": [
+    "د",
+    "س",
+    "ص",
+    "الأعداد الصحيحة"
+   ],
+   "answer": "س",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#263",
+   "lessonId": "g|sec-2|math-pure|ar|0",
+   "format": "mcq",
+   "prompt": "مدى الدالة هو مجموعة قيم :",
+   "options": [
+    "س",
+    "ص",
+    "د",
+    "الأعداد الطبيعية"
+   ],
+   "answer": "د",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#264",
+   "lessonId": "g|sec-2|math-pure|ar|0",
+   "format": "mcq",
+   "prompt": "الدالة الكسرية تكون غير معرفة عندما :",
+   "options": [
+    "ينعدم البسط",
+    "تساوي س واحدًا",
+    "ينعدم المقام",
+    "تكون الدالة موجبة"
+   ],
+   "answer": "ينعدم المقام",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#265",
+   "lessonId": "g|sec-2|math-pure|ar|0",
+   "format": "mcq",
+   "prompt": "مجال الدالة هو مجموعة قيم س التي تكون الدالة معرفة عندها.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#266",
+   "lessonId": "g|sec-2|math-pure|ar|0",
+   "format": "mcq",
+   "prompt": "الدالة الكسرية غير معرفة عندما ينعدم المقام.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#267",
+   "lessonId": "g|sec-2|math-pure|ar|0",
+   "format": "blank",
+   "prompt": "الدالة الكسرية تكون غير معرفة عندما ينعدم ______ .",
+   "answer": "المقام",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#268",
+   "lessonId": "g|sec-2|math-pure|ar|7",
+   "format": "mcq",
+   "prompt": "حل المعادلة سبعة أس س يساوي تسعة وأربعين هو :",
+   "options": [
+    "سبعة",
+    "اثنان",
+    "واحد",
+    "تسعة"
+   ],
+   "answer": "اثنان",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#269",
+   "lessonId": "g|sec-2|math-pure|ar|7",
+   "format": "mcq",
+   "prompt": "حل المعادلة اثنان أس س يساوي ستة عشر هو :",
+   "options": [
+    "ثمانية",
+    "اثنان",
+    "أربعة",
+    "ستة عشر"
+   ],
+   "answer": "أربعة",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#270",
+   "lessonId": "g|sec-2|math-pure|ar|7",
+   "format": "mcq",
+   "prompt": "إذا تساوت دالتان أسيتان لهما نفس الأساس فإن :",
+   "options": [
+    "الأسس متساوية",
+    "الأساسات متساوية",
+    "الثوابت متساوية",
+    "الحدود المطلقة متساوية"
+   ],
+   "answer": "الأسس متساوية",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#271",
+   "lessonId": "g|sec-2|math-pure|ar|7",
+   "format": "mcq",
+   "prompt": "حل المعادلة سبعة أس س يساوي تسعة وأربعين هو اثنان.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#272",
+   "lessonId": "g|sec-2|math-pure|ar|7",
+   "format": "mcq",
+   "prompt": "حل المعادلة اثنان أس س يساوي ستة عشر هو ثمانية.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#273",
+   "lessonId": "g|sec-2|math-pure|ar|7",
+   "format": "mcq",
+   "prompt": "إذا تساوت دالتان أسيتان لهما نفس الأساس فإن الأسس متساوية.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#274",
+   "lessonId": "g|sec-2|math-pure|ar|7",
+   "format": "blank",
+   "prompt": "إذا تساوت دالتان أسيتان لهما نفس الأساس فإن ______ متساوية.",
+   "answer": "الأسس",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#275",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "mcq",
+   "prompt": "نهاية (جا أربعة س على س) عندما تقترب س من الصفر تساوي :",
+   "options": [
+    "واحدًا",
+    "أربعة",
+    "ربعًا",
+    "صفرًا"
+   ],
+   "answer": "أربعة",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#276",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "mcq",
+   "prompt": "نهاية (جا س على خمسة س) عندما تقترب س من الصفر تساوي :",
+   "options": [
+    "خمسة",
+    "صفرًا",
+    "واحدًا",
+    "خمس واحد"
+   ],
+   "answer": "خمس واحد",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#277",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "mcq",
+   "prompt": "نهاية (جا أربعة س على س) عند الصفر تساوي أربعة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#278",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "mcq",
+   "prompt": "نهاية (جا س على خمسة س) عند الصفر تساوي خمسة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#279",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "blank",
+   "prompt": "نهاية (جا أربعة س على س) عند الصفر تساوي ______ .",
+   "answer": "أربعة",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#280",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "blank",
+   "prompt": "نهاية (جا س على خمسة س) عند الصفر تساوي ______ .",
+   "answer": "خمس",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#281",
+   "lessonId": "g|sec-2|math-pure|ar|18",
+   "format": "mcq",
+   "prompt": "قانون جيب التمام يستخدم لحل مثلث عُلم فيه :",
+   "options": [
+    "زاويتان وضلع",
+    "ثلاث زوايا",
+    "مساحة المثلث",
+    "ضلعان والزاوية المحصورة"
+   ],
+   "answer": "ضلعان والزاوية المحصورة",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#282",
+   "lessonId": "g|sec-2|math-pure|ar|18",
+   "format": "mcq",
+   "prompt": "في قانون جيب التمام إذا كانت الزاوية المحصورة قائمة فإن الحد الأخير :",
+   "options": [
+    "ينعدم",
+    "يتضاعف",
+    "يصبح موجبًا",
+    "يصبح سالبًا"
+   ],
+   "answer": "ينعدم",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#283",
+   "lessonId": "g|sec-2|math-pure|ar|18",
+   "format": "mcq",
+   "prompt": "في قانون جيب التمام إذا كانت الزاوية قائمة فإن الحد الأخير يتضاعف.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#284",
+   "lessonId": "g|sec-2|math-pure|ar|18",
+   "format": "blank",
+   "prompt": "قانون جيب التمام يستخدم عند معرفة ضلعين والزاوية ______ .",
+   "answer": "المحصورة",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#285",
+   "lessonId": "g|sec-2|math-pure|ar|18",
+   "format": "blank",
+   "prompt": "في قانون جيب التمام إذا كانت الزاوية قائمة فإن الحد الأخير ______ .",
+   "answer": "ينعدم",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#286",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "mcq",
+   "prompt": "إذا كانت النهاية من اليمين تساوي خمسة والنهاية من اليسار تساوي خمسة فإن النهاية :",
+   "options": [
+    "غير موجودة",
+    "صفر",
+    "عشرة",
+    "خمسة"
+   ],
+   "answer": "خمسة",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#287",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "mcq",
+   "prompt": "إذا كانت النهاية من اليمين تساوي خمسة والنهاية من اليسار تساوي ثلاثة فإن النهاية :",
+   "options": [
+    "غير موجودة",
+    "أربعة",
+    "ثمانية",
+    "خمسة"
+   ],
+   "answer": "غير موجودة",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#288",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "mcq",
+   "prompt": "إذا كانت النهايتان من اليمين واليسار خمسة فإن النهاية خمسة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#289",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "mcq",
+   "prompt": "إذا كانت النهايتان خمسة وثلاثة فإن النهاية تساوي أربعة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#290",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "blank",
+   "prompt": "إذا كانت النهاية من اليمين خمسة ومن اليسار خمسة فإن النهاية ______ .",
+   "answer": "خمسة",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#291",
+   "lessonId": "g|sec-2|math-pure|ar|17",
+   "format": "mcq",
+   "prompt": "في المثلث إذا كان الضلع أ يساوي ستة والزاوية أ تساوي ثلاثين درجة فإن نسبة أ على جا أ تساوي :",
+   "options": [
+    "ثلاثة",
+    "ستة",
+    "ثلاثين",
+    "اثني عشر"
+   ],
+   "answer": "اثني عشر",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#292",
+   "lessonId": "g|sec-2|math-pure|ar|17",
+   "format": "mcq",
+   "prompt": "إذا كانت نسبة الضلع إلى جيب الزاوية في مثلث تساوي عشرة وكانت الزاوية المقابلة للضلع ب تساوي ثلاثين درجة فإن الضلع ب يساوي :",
+   "options": [
+    "عشرة",
+    "عشرين",
+    "خمسة",
+    "خمسة عشر"
+   ],
+   "answer": "خمسة",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#293",
+   "lessonId": "g|sec-2|math-pure|ar|17",
+   "format": "mcq",
+   "prompt": "إذا كانت نسبة الضلع إلى الجيب عشرة والزاوية ثلاثون درجة فإن الضلع خمسة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#294",
+   "lessonId": "g|sec-2|math-pure|ar|17",
+   "format": "mcq",
+   "prompt": "نسبة الضلع إلى جيب الزاوية المقابلة في المثلث تتغير بتغير الأضلاع.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#295",
+   "lessonId": "g|sec-2|math-pure|ar|17",
+   "format": "blank",
+   "prompt": "في المثلث نسبة الضلع إلى ______ الزاوية المقابلة ثابتة.",
+   "answer": "جيب",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#296",
+   "lessonId": "g|sec-2|math-pure|ar|3",
+   "format": "mcq",
+   "prompt": "التمثيل البياني للدالة د(س) يساوي س تربيع هو :",
+   "options": [
+    "خط مستقيم",
+    "دائرة",
+    "قطع مكافئ",
+    "قطع زائد"
+   ],
+   "answer": "قطع مكافئ",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#297",
+   "lessonId": "g|sec-2|math-pure|ar|3",
+   "format": "mcq",
+   "prompt": "التمثيل البياني للدالة د(س) يساوي س هو :",
+   "options": [
+    "خط مستقيم",
+    "قطع مكافئ",
+    "دائرة",
+    "منحنى أسي"
+   ],
+   "answer": "خط مستقيم",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#298",
+   "lessonId": "g|sec-2|math-pure|ar|3",
+   "format": "mcq",
+   "prompt": "التمثيل البياني للدالة د(س) يساوي س تربيع قطع مكافئ.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#299",
+   "lessonId": "g|sec-2|math-pure|ar|3",
+   "format": "mcq",
+   "prompt": "التمثيل البياني للدالة د(س) يساوي س دائرة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#300",
+   "lessonId": "g|sec-2|math-pure|ar|3",
+   "format": "blank",
+   "prompt": "التمثيل البياني للدالة د(س) يساوي س خط ______ .",
+   "answer": "مستقيم",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#301",
+   "lessonId": "g|sec-2|math-pure|ar|5",
+   "format": "mcq",
+   "prompt": "سبعة وعشرون أس ثلث تساوي :",
+   "options": [
+    "ثلاثة",
+    "تسعة",
+    "سبعة وعشرين",
+    "واحدًا"
+   ],
+   "answer": "ثلاثة",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#302",
+   "lessonId": "g|sec-2|math-pure|ar|5",
+   "format": "mcq",
+   "prompt": "مائة أس نصف تساوي :",
+   "options": [
+    "خمسين",
+    "عشرة",
+    "مائة",
+    "واحدًا"
+   ],
+   "answer": "عشرة",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#303",
+   "lessonId": "g|sec-2|math-pure|ar|5",
+   "format": "mcq",
+   "prompt": "سبعة وعشرون أس ثلث تساوي ثلاثة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#304",
+   "lessonId": "g|sec-2|math-pure|ar|5",
+   "format": "mcq",
+   "prompt": "مائة أس نصف تساوي خمسين.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#305",
+   "lessonId": "g|sec-2|math-pure|ar|16",
+   "format": "mcq",
+   "prompt": "الدالة المتصلة على فترة يمكن رسمها دون :",
+   "options": [
+    "تغيير المحاور",
+    "رفع القلم",
+    "حساب القيم",
+    "تحديد المجال"
+   ],
+   "answer": "رفع القلم",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#306",
+   "lessonId": "g|sec-2|math-pure|ar|16",
+   "format": "mcq",
+   "prompt": "نقطة عدم الاتصال في الدالة الكسرية تكون عند :",
+   "options": [
+    "أصفار البسط",
+    "القيم الكبيرة",
+    "أصفار المقام",
+    "القيم السالبة"
+   ],
+   "answer": "أصفار المقام",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#307",
+   "lessonId": "g|sec-2|math-pure|ar|16",
+   "format": "mcq",
+   "prompt": "الدالة المتصلة على فترة ترسم دون رفع القلم.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#308",
+   "lessonId": "g|sec-2|math-pure|ar|16",
+   "format": "mcq",
+   "prompt": "نقطة عدم الاتصال في الدالة الكسرية تكون عند أصفار البسط.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#309",
+   "lessonId": "g|sec-2|math-pure|ar|16",
+   "format": "blank",
+   "prompt": "نقطة عدم الاتصال في الدالة الكسرية عند أصفار ______ .",
+   "answer": "المقام",
+   "generated": true,
+   "sourcePage": 119,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#310",
+   "lessonId": "g|sec-2|math-pure|ar|8",
+   "format": "mcq",
+   "prompt": "إذا كانت د(س) يساوي س زائد ثلاثة فإن الدالة العكسية تحصل بحل المعادلة بالنسبة ل :",
+   "options": [
+    "د",
+    "ص فقط",
+    "الثابت",
+    "س"
+   ],
+   "answer": "س",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#311",
+   "lessonId": "g|sec-2|math-pure|ar|8",
+   "format": "mcq",
+   "prompt": "الدالة العكسية للدالة د(س) يساوي س زائد ثلاثة هي :",
+   "options": [
+    "س زائد ثلاثة",
+    "ثلاثة س",
+    "س ناقص ثلاثة",
+    "س على ثلاثة"
+   ],
+   "answer": "س ناقص ثلاثة",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#312",
+   "lessonId": "g|sec-2|math-pure|ar|8",
+   "format": "mcq",
+   "prompt": "الدالة العكسية للدالة س زائد ثلاثة هي س ناقص ثلاثة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#313",
+   "lessonId": "g|sec-2|math-pure|ar|8",
+   "format": "mcq",
+   "prompt": "الدالة العكسية للدالة س زائد ثلاثة هي س زائد ثلاثة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#314",
+   "lessonId": "g|sec-2|math-pure|ar|8",
+   "format": "blank",
+   "prompt": "الدالة العكسية للدالة س زائد ثلاثة هي س ______ ثلاثة.",
+   "answer": "ناقص",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#315",
+   "lessonId": "g|sec-2|math-pure|ar|8",
+   "format": "blank",
+   "prompt": "لإيجاد الدالة العكسية نحل المعادلة بالنسبة للمتغير ______ .",
+   "answer": "س",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#316",
+   "lessonId": "g|sec-2|math-pure|ar|12",
+   "format": "mcq",
+   "prompt": "نهاية (س تربيع ناقص واحد) على (س ناقص واحد) عند س تساوي واحدًا هي :",
+   "options": [
+    "صفر",
+    "واحد",
+    "سالب واحد",
+    "اثنان"
+   ],
+   "answer": "اثنان",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#317",
+   "lessonId": "g|sec-2|math-pure|ar|12",
+   "format": "mcq",
+   "prompt": "نهاية (س تربيع ناقص خمسة وعشرين) على (س ناقص خمسة) عند س تساوي خمسة هي :",
+   "options": [
+    "خمسة",
+    "عشرة",
+    "خمسة وعشرين",
+    "صفر"
+   ],
+   "answer": "عشرة",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#318",
+   "lessonId": "g|sec-2|math-pure|ar|12",
+   "format": "mcq",
+   "prompt": "نهاية (س تربيع ناقص واحد) على (س ناقص واحد) عند واحد هي اثنان.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#319",
+   "lessonId": "g|sec-2|math-pure|ar|12",
+   "format": "mcq",
+   "prompt": "نهاية (س تربيع ناقص خمسة وعشرين) على (س ناقص خمسة) عند خمسة هي خمسة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#320",
+   "lessonId": "g|sec-2|math-pure|ar|12",
+   "format": "blank",
+   "prompt": "نهاية (س تربيع ناقص خمسة وعشرين) على (س ناقص خمسة) عند خمسة تساوي ______ .",
+   "answer": "عشرة",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#321",
+   "lessonId": "g|sec-2|math-pure|ar|12",
+   "format": "blank",
+   "prompt": "نهاية (س تربيع ناقص واحد) على (س ناقص واحد) عند واحد تساوي ______ .",
+   "answer": "اثنان",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
   }
  ],
  "perLesson": [
   {
    "lessonId": "g|sec-2|math-pure|ar|0",
    "title": "1-1 الدوال الحقيقية",
-   "count": 54
+   "count": 60
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|1",
    "title": "2-1 بعض خواص الدوال",
-   "count": 27
+   "count": 31
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|2",
    "title": "3-1 اطراد الدوال",
-   "count": 25
+   "count": 32
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|3",
    "title": "4-1 التمثيل البياني للدوال والتحويلات الهندسية",
-   "count": 17
+   "count": 34
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|4",
    "title": "5-1 حل معادلات ومتباينات القيمة المطلقة",
-   "count": 41
+   "count": 50
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|5",
    "title": "1-2 الأسس الكسرية",
-   "count": 17
+   "count": 33
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|6",
@@ -6374,12 +9466,12 @@
   {
    "lessonId": "g|sec-2|math-pure|ar|7",
    "title": "3-2 المعادلات الأسية",
-   "count": 18
+   "count": 35
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|8",
    "title": "4-2 الدالة العكسية",
-   "count": 31
+   "count": 37
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|9",
@@ -6389,47 +9481,47 @@
   {
    "lessonId": "g|sec-2|math-pure|ar|10",
    "title": "6-2 بعض خواص اللوغاريتمات",
-   "count": 23
+   "count": 45
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|11",
    "title": "1-3 مقدمة في النهايات",
-   "count": 20
+   "count": 32
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|12",
    "title": "2-3 إيجاد نهاية الدالة جبريًا",
-   "count": 19
+   "count": 37
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|13",
    "title": "3-3 نهاية الدالة عند اللانهاية",
-   "count": 21
+   "count": 33
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|14",
    "title": "4-3 نهاية الدوال المثلثية",
-   "count": 17
+   "count": 35
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|15",
    "title": "5-3 بحث وجود نهاية للدالة عند نقطة",
-   "count": 18
+   "count": 34
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|16",
    "title": "6-3 الاتصال",
-   "count": 18
+   "count": 35
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|17",
    "title": "1-4 قانون الجيب",
-   "count": 18
+   "count": 33
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|18",
    "title": "2-4 قانون جيب التمام",
-   "count": 24
+   "count": 34
   }
  ],
  "lessons": [
