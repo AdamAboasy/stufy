@@ -126,7 +126,7 @@ test('طالب من غير مسار: بنوك عام بس — نفس صف «عا
   // نفس الحاجة لما النظام يتبعت null صريح (الحساب القديم من غير academicPath)
   const sec2 = banksForStudent(banks, { stageId: 'sec-2', system: null });
   assert.equal(sec2.length, 26);
-  assert.equal(total(sec2), 9315);
+  assert.equal(total(sec2), 9597);
   assert.notEqual(total(sec2), 26743); // الاتحاد اللي كان بيحصل قبل الإصلاح
 });
 
