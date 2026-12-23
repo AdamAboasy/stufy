@@ -52,14 +52,32 @@ const stem = (word: string): string => {
   return w;
 };
 
+/**
+ * الأرقام والحروف اللاتينية المفردة (9، 2، x، y) **بتفضل** توكن، لأنها اللي بتفرّق
+ * بين «حل التناسب 9/4 = x/8» و«حل التناسب x/6 = 4/3». حروف الجر العربية المفردة
+ * (و، ب، ل، ف) بتترمي زي الأول.
+ */
+const SIGNIFICANT_SINGLE = /^[0-9a-z]$/;
+
+/**
+ * بترجّع التوكنز **بعدد مراتها** (مش Set)، لأن التكرار والترتيب بيفرّقوا:
+ * «(3^2)^3» و«(2^3)^2» ليهم نفس الحروف لكن مش نفس السؤال.
+ */
 const tokensOf = (normalized: string): string[] =>
-  [...new Set(normalized.split(' ').filter(t => t.length > 1 && !STOPWORDS.has(t)).map(stem))];
+  normalized
+    .split(' ')
+    .filter(t => (t.length > 1 || SIGNIFICANT_SINGLE.test(t)) && !STOPWORDS.has(t))
+    .map(stem);
 
 const jaccard = (a: string[], b: string[]): number => {
   if (!a.length || !b.length) return 0;
-  const setB = new Set(b);
+  const countB = new Map<string, number>();
+  for (const t of b) countB.set(t, (countB.get(t) ?? 0) + 1);
   let inter = 0;
-  for (const t of a) if (setB.has(t)) inter += 1;
+  for (const t of a) {
+    const c = countB.get(t) ?? 0;
+    if (c > 0) { inter += 1; countB.set(t, c - 1); }
+  }
   return inter / (a.length + b.length - inter);
 };
 
