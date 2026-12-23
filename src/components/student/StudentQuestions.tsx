@@ -6,8 +6,8 @@ import { BANK_STALE_MS, MANIFEST_STALE_MS } from '../../lib/queryClient';
 import { lessonForPagesIn, lessonsWithQuestions, lessonViews, visibleCounts, type BankMeta, type HiddenByLesson, type LessonView, type Manifest } from '../../lib/questionIndex';
 import { banksForStudent, effectiveSubjectIds } from '../../lib/studentBanks';
 import { bookParts, subjectLabel, languageLabel } from '../../lib/subjects';
-import { firstMissingQuestion, QUESTION_ERRORS, RELIGIOUS_EDUCATION_SUBJECT } from '../../data/academicPath';
-import type { AcademicPath, ReligiousEducation, Student, StudySession } from '../../types';
+import { firstMissingQuestion, QUESTION_ERRORS, RELIGIOUS_EDUCATION_SUBJECT, STUDY_LANGUAGES } from '../../data/academicPath';
+import type { AcademicPath, ReligiousEducation, Student, StudyLanguage, StudySession } from '../../types';
 import { dirProps } from '../../lib/bidi';
 import { useModalEscape } from '../../lib/useModalEscape';
 import { useDialogFocus } from '../../lib/useDialogFocus';
@@ -70,6 +70,11 @@ interface Props {
   onCompletePath?: () => void;
   /** الحفظ لما الطالب يختار التربية الدينية أول مرة (من غير ما يروح للإعدادات) */
   onChooseReligiousEducation?: (choice: ReligiousEducation) => void;
+  /**
+   * طالب «لغات» اللي لسه ما حددش لغة دراسته: بنسأله هنا مرة واحدة ونحفظ
+   * اختياره على طول (آدم ٢٣/١٢: «لو مختار لغات يختار اللغة الأولى»).
+   */
+  onChooseStudyLanguage?: (choice: StudyLanguage) => void;
   /** نتيجة اختبار درس بعد التصحيح: بتترفع لملف الطالب وتتقري منها تقارير ولي الأمر ودفتر الأخطاء */
   onQuizResult?: (result: {
     lessonId: string;
@@ -745,6 +750,47 @@ export const StudentQuestions: React.FC<Props> = ({
           <span className="inline-block w-3.5 h-3.5 rounded-full border-2 border-slate-300 border-t-brand-blue animate-spin" aria-hidden="true" />
           {isArabic ? 'بنجهّز الأسئلة…' : 'Loading the questions…'}
         </p>
+      </div>
+    );
+  }
+
+  /**
+   * طالب «لغات» من غير لغة دراسة مسجّلة: بنسأله يختار قبل ما يشوف أي أسئلة.
+   * من غير كده كان بيشوف نسخ المادة كلها (عربي/إنجليزي/فرنساوي) — «مهرجان»،
+   * وده اللي آدم رفضه ٢٣/١٢. الحسابات القديمة بتعدّي من هنا مرة واحدة بس.
+   */
+  const needsStudyLanguage =
+    academicPath?.languageTrack === 'languages' && !academicPath.studyLanguage;
+  if (needsStudyLanguage) {
+    return (
+      <div className="space-y-4">
+        {mistakeNotebook}
+        {flashcards}
+        {sessionQuizMissBanner}
+        <div className="rounded-2xl border border-brand-blue/30 bg-brand-blue/10 px-3 py-3 space-y-2">
+          <p className="text-xs font-black text-slate-900">
+            {isArabic ? 'اختار لغة دراستك الأول' : 'Pick your study language first'}
+          </p>
+          <p className="text-[11px] leading-relaxed text-slate-600">
+            {isArabic
+              ? 'إنت في قسم «لغات»، فبتذاكر كتبك بإنجليزي ولا فرنساوي؟ اختار مرة واحدة عشان يظهرلك سؤال كل درس بنسخته بس.'
+              : 'You are in the Languages track. Do you study your books in English or French? Pick once so each lesson shows in that copy only.'}
+          </p>
+          <div className="grid grid-cols-2 gap-2">
+            {STUDY_LANGUAGES.map(option => (
+              <button
+                key={option.v}
+                type="button"
+                onClick={() => onChooseStudyLanguage?.(option.v as StudyLanguage)}
+                className="min-h-[44px] rounded-xl border border-slate-200 bg-surface text-xs font-bold text-slate-700"
+              >
+                {isArabic ? option.ar : option.en}
+              </button>
+            ))}
+          </div>
+        </div>
+        {bookAssistant}
+        {lessonSearch}
       </div>
     );
   }
