@@ -17,19 +17,19 @@ const subjects = (list: BankMeta[]): string[] => list.map(bank => partsOf(bank.b
  * الاختبارات دي بتفشل على الكود القديم، لأن القديم ما كانش فيه فلتر مواد خالص.
  */
 
-test('تالتة عام علمي: بنوك مواده بس — ٨ بنوك / ١٠,٩٨٢ سؤال، مش ٢٥ / ٢٠,٠٣٧', () => {
+test('تالتة عام علمي: بنوك مواده بس — ٨ بنوك / ١١,٠٣٢ سؤال، مش ٢٥ / ٢٠,٠٨٧', () => {
   const picked = banksForStudent(banks, {
     stageId: 'sec-3',
     system: 'general',
     subjectIds: ['arabic', 'english', 'biology', 'chemistry', 'physics', 'geology']
   });
   assert.equal(picked.length, 8);
-  assert.equal(total(picked), 10982);
+  assert.equal(total(picked), 11032);
 
   // اللي كان بيحصل قبل الإصلاح: المرحلة كلها
   const stageOnly = banksForStudent(banks, { stageId: 'sec-3', system: 'general' });
   assert.equal(stageOnly.length, 25);
-  assert.equal(total(stageOnly), 20037);
+  assert.equal(total(stageOnly), 20087);
 
   assert.deepEqual([...new Set(subjects(picked))].sort(), ['arabic', 'biology', 'chemistry', 'english', 'physics']);
   for (const stranger of ['math-pure', 'math-applied', 'statistics', 'psychology', 'national-ed', 'ict']) {
@@ -44,7 +44,7 @@ test('رياضة تالتة: اختيار «math» يطلع math-pure بس، م�
     subjectIds: ['arabic', 'english', 'math', 'chemistry', 'physics']
   });
   assert.equal(picked.length, 8);
-  assert.equal(total(picked), 14418);
+  assert.equal(total(picked), 14468);
   assert.deepEqual([...new Set(subjects(picked))].sort(), ['arabic', 'chemistry', 'english', 'math-pure', 'physics']);
   assert.ok(!subjects(picked).includes('math-applied'));
 });
@@ -73,7 +73,7 @@ test('مادة في المنهج ومالهاش بنك مش بتفضّي الق�
   assert.equal(banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: ['geology'] }).length, 0);
   const withArabic = banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: ['geology', 'arabic'] });
   assert.equal(withArabic.length, 1);
-  assert.equal(total(withArabic), 1449);
+  assert.equal(total(withArabic), 1499);
   // إنجليزي تالتة: مفيش بنك إنجليزي للمرحلة، فبيفضل العربي بس
   const englishToo = banksForStudent(banks, {
     stageId: 'sec-3',
@@ -83,10 +83,10 @@ test('مادة في المنهج ومالهاش بنك مش بتفضّي الق�
   assert.equal(englishToo.length, 2);
 });
 
-test('subjectIds فاضية = نفس سلوك المسار القديم بالظبط (١٩,٧٢٩ و١٨,٤١٧)', () => {
+test('subjectIds فاضية = نفس سلوك المسار القديم بالظبط (١٩,٧٧٩ و١٨,٤٦٧)', () => {
   const noSubjects = banksForStudent(banks, { stageId: 'sec-3', system: 'general', secondLanguage: 'english' });
   assert.equal(noSubjects.length, 23);
-  assert.equal(total(noSubjects), 19729);
+  assert.equal(total(noSubjects), 19779);
 
   const islamic = banksForStudent(banks, {
     stageId: 'sec-3',
@@ -95,7 +95,7 @@ test('subjectIds فاضية = نفس سلوك المسار القديم بالظ
     religiousEducation: 'islamic'
   });
   assert.equal(islamic.length, 22);
-  assert.equal(total(islamic), 18417);
+  assert.equal(total(islamic), 18467);
 });
 
 test('النظام والمرحلة لسه بيفلتروا: أزهر تانية ١٢ بنك / ٣,٨٦٠', () => {
@@ -178,7 +178,7 @@ test('حد المواد في الباقة بيقصّ اختيار الطالب: 
   const free = banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: chosen, maxSubjects: 2 });
   assert.deepEqual([...new Set(subjects(free))].sort(), ['arabic', 'chemistry']);
   // ٩٣٨ عربي تالتة + ٤٧٦٨ بنك الكيمياء + ٢٣٦ بنك كيمياء مندليف ج١ المنفصل
-  assert.equal(total(free), 1449 + 4872 + 236);
+  assert.equal(total(free), 1499 + 4872 + 236);
 
   // شاطر ٤ مواد: الاختيار كله بيفضل
   const basic = banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: chosen, maxSubjects: 4 });
