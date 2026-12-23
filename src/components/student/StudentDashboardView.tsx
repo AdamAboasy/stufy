@@ -804,6 +804,7 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
               onCompletePath={() => setActiveSubTab('settings')}
               student={activeStudent}
               onSeePlans={openPlans}
+              onChooseSubjects={() => setShowBuilder(true)}
               onChooseReligiousEducation={choice => {
                 if (!onUpdateStudent || isAdmin) return;
                 const base = activeStudent.academicPath || { languageTrack: 'arabic' as const, system: 'general' as const };

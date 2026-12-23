@@ -89,7 +89,8 @@ export function StudentQuestionsList({
     secondLanguage,
     bacTrack,
     religiousEducation,
-    subjectIds
+    subjectIds,
+    maxSubjects: PLAN_LIMITS[plan].maxSubjects
   });
   const bySubject = new Map<string, { lessons: number; questions: number }>();
   // نفس حد `PLAN_LIMITS` اللي البوابة بتقصّ بيه وقت العرض، فالعدّاد هنا ما يوعدش

@@ -4,13 +4,13 @@ import { useQuery } from '@tanstack/react-query';
 import { loadBank, loadManifest } from '../../data/questions';
 import { BANK_STALE_MS, MANIFEST_STALE_MS } from '../../lib/queryClient';
 import { lessonForPagesIn, lessonsWithQuestions, lessonViews, visibleCounts, type BankMeta, type HiddenByLesson, type LessonView, type Manifest } from '../../lib/questionIndex';
-import { banksForStudent } from '../../lib/studentBanks';
+import { banksForStudent, effectiveSubjectIds } from '../../lib/studentBanks';
 import { firstMissingQuestion, QUESTION_ERRORS, RELIGIOUS_EDUCATION_SUBJECT } from '../../data/academicPath';
 import type { AcademicPath, ReligiousEducation, Student, StudySession } from '../../types';
 import { dirProps } from '../../lib/bidi';
 import { useModalEscape } from '../../lib/useModalEscape';
 import { useDialogFocus } from '../../lib/useDialogFocus';
-import { effectivePlan, planLimits } from '../../lib/plans';
+import { effectivePlan, isUnlimited, planDisplayName, planLimits } from '../../lib/plans';
 import { examAllowance, limitNotice, questionAllowance, questionsAr, withExam, withQuestions, type UsageCounters } from '../../lib/tierGates';
 import { commitUsage, readUsage } from '../../lib/studentUsage';
 import { LessonQuiz, type QuizMode } from './LessonQuiz';
@@ -102,6 +102,8 @@ interface Props {
   student?: Student | null;
   /** فتح قائمة الباقات من رسالة الحد. لو مش موجود مفيش زرار */
   onSeePlans?: () => void;
+  /** يفتح معالج الخطة على خطوة المواد لما الطالب مااختارش مواده بعد */
+  onChooseSubjects?: () => void;
   /** منهج مرحلة الطالب لبحث الدروس؛ غيابه بيخلي البحث في البنك بس */
   curriculum?: StageCurriculum | null;
   /** جلسات الخطة كلها لحالة كل نتيجة بحث (خلص/النهاردة/جاي/فات) */
@@ -162,6 +164,7 @@ export const StudentQuestions: React.FC<Props> = ({
   onFlashcardVerdict,
   student = null,
   onSeePlans,
+  onChooseSubjects,
   curriculum = null,
   planSessions = [],
   today,
@@ -175,6 +178,19 @@ export const StudentQuestions: React.FC<Props> = ({
   });
   const manifest: Manifest | null = manifestQuery.data ?? null;
 
+  // الباقة الفعلية وحدودها: بيتحسبوا قبل فلتر المواد، لأن حد المواد في الباقة
+  // هو اللي بيقصّ المواد اللي الطالب اختارها (مجاني مادتين، شاطر ٤، دحيح وبطل
+  // من غير حد). اشتراك خلص أو تجربة انتهت بيرجّعوا لـ«مجاني» بنفس القص ده.
+  const plan = effectivePlan(student ?? {}, Date.now());
+  const limits = planLimits(student ?? {}, Date.now());
+  // مواد الطالب: اختياره بس، مقصوص على حد باقته. ترتيب الاختيار هو اللي بيحدد
+  // مين يفضل، زي `clampSubjects` في معالج الخطة بالظبط.
+  const chosenSubjectIds = useMemo(
+    () => effectiveSubjectIds(subjectIds, limits.maxSubjects),
+    [subjectIds, limits.maxSubjects]
+  );
+  const clampedSubjects = chosenSubjectIds.length < subjectIds.length;
+
   // الفلترة كلها في مكان واحد (`banksForStudent`): المرحلة + المسار + المواد اللي
   // الطالب اختارها. الشاشة ما بتفلترش لوحدها عشان الريأكت والنيكست ما يختلفوش.
   const metas = useMemo(
@@ -186,10 +202,11 @@ export const StudentQuestions: React.FC<Props> = ({
             secondLanguage: academicPath?.secondLanguage ?? null,
             bacTrack: academicPath?.bacTrack ?? null,
             religiousEducation: academicPath?.religiousEducation ?? religiousEducation,
-            subjectIds
+            subjectIds: chosenSubjectIds,
+            maxSubjects: limits.maxSubjects
           })
         : [],
-    [manifest, stageId, academicPath, religiousEducation, subjectIds]
+    [manifest, stageId, academicPath, religiousEducation, chosenSubjectIds, limits.maxSubjects]
   );
   // المسار الناقص: من غيره الفلتر بيقع على «عام» (شوف banksForStudent)، فالطالب
   // لازم يعرف إنه بيشوف مواد النظام العام لحد ما يكمّل مساره.
@@ -203,7 +220,7 @@ export const StudentQuestions: React.FC<Props> = ({
   // مساعد الكتاب بيشارك نفس فهرس بحث الدروس، وبيتبني بس لما الطالب
   // يلمس المساعد أو يكتب في البحث، مش مع فتح الشاشة
   const [assistantActive, setAssistantActive] = useState(false);
-  const subjectIdsKey = subjectIds.join('|');
+  const subjectIdsKey = chosenSubjectIds.join('|');
   const searchIndex = useMemo(
     () =>
       searchActive || assistantActive
@@ -217,7 +234,7 @@ export const StudentQuestions: React.FC<Props> = ({
               secondLanguage: academicPath?.secondLanguage ?? null,
               bacTrack: academicPath?.bacTrack ?? null,
               religiousEducation: academicPath?.religiousEducation ?? religiousEducation,
-              subjectIds
+              subjectIds: chosenSubjectIds
             }
           })
         : null,
@@ -261,9 +278,6 @@ export const StudentQuestions: React.FC<Props> = ({
    * نسيبه في صفحة الأسئلة من غير تفسير، ومش بنخترع أسئلة من عندنا.
    */
   const [sessionQuizMiss, setSessionQuizMiss] = useState<string | null>(null);
-
-  const plan = effectivePlan(student ?? {}, Date.now());
-  const limits = planLimits(student ?? {}, Date.now());
 
   /**
    * سطر صغير بيقول للطالب الباقي من حدوده قبل ما يخبط فيها. بيظهر بس للباقة اللي
@@ -730,6 +744,48 @@ export const StudentQuestions: React.FC<Props> = ({
     );
   }
 
+  const noSubjectsYet = subjectIds.length === 0;
+  const subjectCapText = isUnlimited(limits.maxSubjects)
+    ? isArabic
+      ? 'كل المواد'
+      : 'every subject'
+    : isArabic
+      ? `${limits.maxSubjects} مواد`
+      : `${limits.maxSubjects} subjects`;
+
+  // ما اختارش مواده بعد: الصفحة ما بتعرضش كل مواد سنته، بتسأله يختار الأول
+  // (آدم ٢٣/١٢: «المواد اللي هو اختارها بس. متحطش كل المواد»).
+  if (noSubjectsYet) {
+    return (
+      <div className="space-y-4">
+        {mistakeNotebook}
+        {flashcards}
+        {sessionQuizMissBanner}
+        <div className="rounded-2xl border border-brand-blue/30 bg-brand-blue/10 px-3 py-3 space-y-2">
+          <p className="text-xs font-black text-slate-900">
+            {isArabic ? 'اختار موادك الأول' : 'Pick your subjects first'}
+          </p>
+          <p className="text-[11px] leading-relaxed text-slate-600">
+            {isArabic
+              ? `«أسئلتي» بتعرض أسئلة المواد اللي تختارها بس، مش كل مواد سنتك. باقتك (${planDisplayName(plan, true)}) بتغطي ${subjectCapText}.`
+              : `“My questions” only shows the subjects you pick, not every subject of your year. Your ${planDisplayName(plan, false)} plan covers ${subjectCapText}.`}
+          </p>
+          {onChooseSubjects && (
+            <button
+              type="button"
+              onClick={onChooseSubjects}
+              className="min-h-[44px] rounded-xl bg-brand-blue px-3 text-xs font-bold text-white"
+            >
+              {isArabic ? 'اختار موادك' : 'Choose your subjects'}
+            </button>
+          )}
+        </div>
+        {bookAssistant}
+        {lessonSearch}
+      </div>
+    );
+  }
+
   if (metas.length === 0) {
     const chosen = subjectIds.length > 0;
     return (
@@ -784,6 +840,25 @@ export const StudentQuestions: React.FC<Props> = ({
         <p className="text-[11px] text-slate-500 px-1">
           {allowanceLine}
         </p>
+      )}
+
+      {clampedSubjects && (
+        <div className="flex items-start gap-2 rounded-xl border border-brand-blue/30 bg-brand-blue/10 px-3 py-2 text-[11px] text-brand-blue-dark">
+          <span className="flex-1 leading-relaxed">
+            {isArabic
+              ? `باقتك (${planDisplayName(plan, true)}) بتغطي ${subjectCapText}، فبتشوف أول ${chosenSubjectIds.length} من موادك. باقي موادك هتفضل في خطتك، وأسئلتها بتفتح مع باقة أعلى.`
+              : `Your ${planDisplayName(plan, false)} plan covers ${subjectCapText}, so you see the first ${chosenSubjectIds.length} of your subjects. The rest stay in your plan; their questions open with a higher plan.`}
+          </span>
+          {onSeePlans && (
+            <button
+              type="button"
+              onClick={onSeePlans}
+              className="min-h-[44px] shrink-0 rounded-lg bg-brand-blue px-2.5 text-[11px] font-bold text-white"
+            >
+              {isArabic ? 'شوف الباقات' : 'See plans'}
+            </button>
+          )}
+        </div>
       )}
 
       <React.Suspense
@@ -866,6 +941,13 @@ export const StudentQuestions: React.FC<Props> = ({
             <ul className="divide-y divide-line rounded-xl border border-line bg-surface-raised">
               {lessons.map(lesson => {
                 const counts = visibleCounts(lesson, hiddenByLesson);
+                // العدّاد بيقول اللي الطالب هياخده فعلًا، مش حجم البنك: مجاني
+                // بيدخل الدرس وبياخد أول ١٠، فاللي جنب الدرس ١٠ من ١٢٢ مش ١٢٢.
+                const perLesson = limits.maxQuestionsPerLesson;
+                const servedHere = Number.isFinite(perLesson)
+                  ? Math.min(counts.total, Math.max(0, perLesson))
+                  : counts.total;
+                const cappedHere = servedHere < counts.total;
                 return (
                   <li key={lesson.lessonId}>
                     <button
@@ -874,14 +956,21 @@ export const StudentQuestions: React.FC<Props> = ({
                     >
                       <span className="text-xs text-slate-700 min-w-0 break-words" {...dirProps(lesson.title)}>{lesson.title}</span>
                       <span className="text-[11px] text-slate-500 text-end leading-tight whitespace-nowrap shrink-0">
-                        {counts.graded > 0 && (isArabic ? `${counts.graded} ${qWord(counts.graded)}` : `${counts.graded} q`)}
-                        {counts.graded > 0 && counts.reviewed > 0 && ' · '}
-                        {counts.reviewed > 0 &&
-                          (isArabic
-                            ? counts.graded > 0
-                              ? `${counts.reviewed} للمراجعة`
-                              : `${counts.reviewed === 1 ? 'سؤال' : counts.reviewed + ' أسئلة'} للمراجعة`
-                            : `${counts.reviewed} to review`)}
+                        {cappedHere
+                          ? isArabic
+                            ? `${servedHere} من ${counts.total}`
+                            : `${servedHere} of ${counts.total}`
+                          : [
+                              counts.graded > 0 && (isArabic ? `${counts.graded} ${qWord(counts.graded)}` : `${counts.graded} q`),
+                              counts.reviewed > 0 &&
+                                (isArabic
+                                  ? counts.graded > 0
+                                    ? `${counts.reviewed} للمراجعة`
+                                    : `${counts.reviewed === 1 ? 'سؤال' : counts.reviewed + ' أسئلة'} للمراجعة`
+                                  : `${counts.reviewed} to review`)
+                            ]
+                              .filter(Boolean)
+                              .join(' · ')}
                       </span>
                     </button>
                   </li>

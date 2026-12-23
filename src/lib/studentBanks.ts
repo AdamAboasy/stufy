@@ -18,9 +18,10 @@
  * 3. البكالوريا: المسارات غير «آداب» مالهاش لغة تانية، فبنوك `second-*` بتتشال.
  * 4. اللغة التانية: مادة واحدة بس اللي بتظهر.
  * 5. التربية الدينية: اختيار الطالب (`filterBanksByReligion`).
- * 6. المواد: لو `subjectIds` فيها حاجة، بنسيب بنوك موادها بس. فاضية = كل مواد
- *    المرحلة — نفس قاعدة `selectSubjects` في curriculumPlanner، عشان الحسابات
- *    القديمة اللي ما اختارتش مواد ما تفضاش.
+ * 6. المواد: لو `subjectIds` فيها حاجة، بنسيب بنوك موادها بس، **وبنقصّها على
+ *    حد الباقة** (`maxSubjects`): مجاني مادتين، شاطر ٤، دحيح وبطل من غير حد.
+ *    فاضية = كل مواد المرحلة على مستوى الدالة دي؛ شاشة «أسئلتي» مش بتناديها
+ *    فاضية، لأنها بتسأل الطالب يختار مواده الأول (آدم ٢٣/١٢).
  * 7. نسخ اللغة (`ar`/`en`/`fr`): بنسيب كل نسخ المادة المختارة. الفلترة على لغة
  *    الدراسة محتاجة حقل «لغة كتاب الطالب» وده مش موجود في التطبيق لسه.
  *
@@ -105,7 +106,26 @@ export interface StudentBankFilter {
   religiousEducation?: ReligiousEducationKey | null;
   /** `StudyProfile.subjectIds` — المواد اللي الطالب اختار يذاكرها */
   subjectIds?: string[] | null;
+  /**
+   * حد المواد في باقة الطالب (`PLAN_LIMITS[plan].maxSubjects`). غيابه = من غير
+   * حد. لو الطالب اختار أكتر من باقته (اشتراك خلص أو تجربة انتهت) بنشيل الزيادة
+   * بنفس ترتيب اختياره، زي `clampSubjects` في معالج الخطة بالظبط.
+   */
+  maxSubjects?: number | null;
 }
+
+/**
+ * المواد اللي الطالب بيشوفها فعلًا: اختياره، مقصوص على حد باقته.
+ * ترتيب الاختيار هو اللي بيحدد مين يفضل، عشان يبقى نفس اللي معالج الخطة بيعمله.
+ */
+export const effectiveSubjectIds = (
+  subjectIds: string[] | null | undefined,
+  maxSubjects?: number | null
+): string[] => {
+  const chosen = (subjectIds ?? []).filter(id => typeof id === 'string' && id.trim().length > 0);
+  if (!Number.isFinite(maxSubjects as number)) return chosen;
+  return chosen.slice(0, Math.max(0, Math.floor(maxSubjects as number)));
+};
 
 export const banksForStudent = (banks: BankMeta[], filter: StudentBankFilter): BankMeta[] => {
   const { stageId, secondLanguage, bacTrack, religiousEducation, subjectIds } = filter;
@@ -140,7 +160,7 @@ export const banksForStudent = (banks: BankMeta[], filter: StudentBankFilter): B
   picked = filterBanksByReligion(picked, religiousEducation);
 
   // المواد المختارة: آخر فلتر، وبعد كل حاجة تانية عشان ما يوسّعش اللي قبلها.
-  const chosen = (subjectIds ?? []).filter(id => typeof id === 'string' && id.trim().length > 0);
+  const chosen = effectiveSubjectIds(subjectIds, filter.maxSubjects);
   if (chosen.length > 0) {
     const wanted = new Set<string>();
     for (const id of chosen) {
