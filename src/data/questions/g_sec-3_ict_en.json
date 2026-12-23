@@ -6,11 +6,12 @@
    "id": "g|sec-3|ict|en|0#1",
    "lessonId": "g|sec-3|ict|en|0",
    "format": "mcq",
-   "prompt": "The logic AND gate is called:",
+   "prompt": "The logic AND gate is called",
    "options": [
     "the compatibility gate",
+    "the addition gate",
     "the inverter gate",
-    "the addition gate"
+    "the OR gate"
    ],
    "answer": "the compatibility gate",
    "generated": true,
@@ -20,9 +21,15 @@
   {
    "id": "g|sec-3|ict|en|0#2",
    "lessonId": "g|sec-3|ict|en|0",
-   "format": "blank",
-   "prompt": "The logic AND gate has two inputs or more and only one ______ .",
-   "answer": "output",
+   "format": "mcq",
+   "prompt": "The logic AND gate has",
+   "options": [
+    "two inputs or more and only one output",
+    "one input and two outputs",
+    "two inputs and two outputs",
+    "no inputs"
+   ],
+   "answer": "two inputs or more and only one output",
    "generated": true,
    "sourcePage": 11,
    "source": "authored"
@@ -31,11 +38,60 @@
    "id": "g|sec-3|ict|en|0#3",
    "lessonId": "g|sec-3|ict|en|0",
    "format": "mcq",
-   "prompt": "In the electric representation of the AND gate, a lighted light means that the output value is equivalent to:",
+   "prompt": "The AND gate is represented electrically by",
+   "options": [
+    "two switches or more connected respectively",
+    "one switch only",
+    "a single lamp",
+    "a resistor"
+   ],
+   "answer": "two switches or more connected respectively",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#4",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "In the electrical representation of the AND gate the switches represent",
+   "options": [
+    "two binary variables",
+    "the output",
+    "the power supply",
+    "the lamp"
+   ],
+   "answer": "two binary variables",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#5",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "In the electrical representation of the AND gate the light (L) stands for",
+   "options": [
+    "the output",
+    "an input",
+    "the battery",
+    "the switch"
+   ],
+   "answer": "the output",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#6",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "Connecting a switch closes the circuit which represents an input value of",
    "options": [
     "1",
     "0",
-    "2"
+    "2",
+    "10"
    ],
    "answer": "1",
    "generated": true,
@@ -43,24 +99,223 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|ict|en|0#4",
+   "id": "g|sec-3|ict|en|0#7",
    "lessonId": "g|sec-3|ict|en|0",
-   "format": "blank",
-   "prompt": "The number of forms of a logic gate is calculated by the law N = 2 to the power of n, where n refers to the number of the gate's ______ .",
-   "answer": "inputs",
+   "format": "mcq",
+   "prompt": "Disconnecting any switch opens the circle which represents an input value of",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "11"
+   ],
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#8",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "A lighted light means that the output value is",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "undefined"
+   ],
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#9",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "A non-lighted light means that the output value is",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "undefined"
+   ],
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#10",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "In the AND gate truth table, the light is lighted only when",
+   "options": [
+    "both switches are ON",
+    "one switch is ON",
+    "both switches are OFF",
+    "any switch is OFF"
+   ],
+   "answer": "both switches are ON",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#11",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "When switch A is OFF and switch B is ON, the light is",
+   "options": [
+    "non-lighted",
+    "lighted",
+    "flashing",
+    "undefined"
+   ],
+   "answer": "non-lighted",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#12",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "When switch A is ON and switch B is OFF, the light is",
+   "options": [
+    "non-lighted",
+    "lighted",
+    "flashing",
+    "undefined"
+   ],
+   "answer": "non-lighted",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#13",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "In the AND gate symbol, (A, B) refer to",
+   "options": [
+    "the inputs of the gate",
+    "the output of the gate",
+    "the power supply",
+    "the lamp"
+   ],
+   "answer": "the inputs of the gate",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#14",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "In the AND gate symbol, (L) refers to",
+   "options": [
+    "the output of the gate",
+    "an input of the gate",
+    "the switch",
+    "the battery"
+   ],
+   "answer": "the output of the gate",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#15",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "The gate inputs in the symbol are on the",
+   "options": [
+    "left side",
+    "right side",
+    "top",
+    "bottom"
+   ],
+   "answer": "left side",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#16",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "The output of the gate in the symbol is on the",
+   "options": [
+    "right side",
+    "left side",
+    "top",
+    "bottom"
+   ],
+   "answer": "right side",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#17",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "The number of forms or possibilities of a logic gate is calculated by the law",
+   "options": [
+    "N equals two raised to the power n",
+    "N equals n squared",
+    "N equals two multiplied by n",
+    "N equals n plus two"
+   ],
+   "answer": "N equals two raised to the power n",
    "generated": true,
    "sourcePage": 15,
    "source": "authored"
   },
   {
-   "id": "g|sec-3|ict|en|0#5",
+   "id": "g|sec-3|ict|en|0#18",
    "lessonId": "g|sec-3|ict|en|0",
    "format": "mcq",
-   "prompt": "The number of forms (possibilities) of an AND gate with two binary inputs is:",
+   "prompt": "In the law N = 2^n, the number (2) refers to",
+   "options": [
+    "the binary system base",
+    "the number of outputs",
+    "the number of gates",
+    "the number of lamps"
+   ],
+   "answer": "the binary system base",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#19",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "In the law N = 2^n, (n) refers to",
+   "options": [
+    "the number of the gate inputs",
+    "the number of outputs",
+    "the number of forms",
+    "the number of switches in the lamp"
+   ],
+   "answer": "the number of the gate inputs",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#20",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "The number of forms of an AND gate with two binary inputs is",
    "options": [
     "4",
     "2",
-    "8"
+    "8",
+    "16"
    ],
    "answer": "4",
    "generated": true,
@@ -68,36 +323,295 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|ict|en|0#6",
+   "id": "g|sec-3|ict|en|0#21",
    "lessonId": "g|sec-3|ict|en|0",
-   "format": "blank",
-   "prompt": "The ______ table is a table that helps in explaining the behavior of the logic gate, taking into account the relation between the input and the output.",
-   "answer": "Truth",
+   "format": "mcq",
+   "prompt": "The number of forms of an AND gate with three inputs is",
+   "options": [
+    "8",
+    "4",
+    "6",
+    "9"
+   ],
+   "answer": "8",
    "generated": true,
    "sourcePage": 15,
    "source": "authored"
   },
   {
-   "id": "g|sec-3|ict|en|0#7",
+   "id": "g|sec-3|ict|en|0#22",
    "lessonId": "g|sec-3|ict|en|0",
    "format": "mcq",
-   "prompt": "The output of the logic AND gate equals (1):",
+   "prompt": "The binary value of a connected switch in the AND gate circuit is",
    "options": [
-    "just when all the inputs equal the value (1)",
-    "when any input equals the value (1)",
-    "when all the inputs equal the value (0)"
+    "1",
+    "0",
+    "2",
+    "3"
    ],
-   "answer": "just when all the inputs equal the value (1)",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#23",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "blank",
+   "prompt": "The logic AND gate is also called the ______ gate",
+   "answer": "compatibility",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#24",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "blank",
+   "prompt": "The AND gate has two inputs or more and only one ______",
+   "answer": "output",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#26",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "blank",
+   "prompt": "The number of forms of a logic gate is calculated by N = ______",
+   "answer": "2^n",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#27",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "blank",
+   "prompt": "An AND gate with two inputs has ______ forms",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#28",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "The AND gate is called the compatibility gate.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#29",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "The AND gate has two outputs.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#30",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "A non-lighted light means the output is 0.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#31",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "In the AND gate the light is lighted when both switches are ON.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#32",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "The inputs of the gate are on the right side of the symbol.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#33",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "An AND gate with three inputs has 8 forms.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#34",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "The AND gate has an output equal to (1) only when",
+   "options": [
+    "each of the two inputs has the same value (1)",
+    "one input is 1",
+    "both inputs are 0",
+    "the inputs differ"
+   ],
+   "answer": "each of the two inputs has the same value (1)",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#35",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "The output in the AND gate equals (1) just when",
+   "options": [
+    "all the inputs equal the value (1)",
+    "any input equals 1",
+    "all inputs equal 0",
+    "the inputs are different"
+   ],
+   "answer": "all the inputs equal the value (1)",
    "generated": true,
    "sourcePage": 17,
    "source": "authored"
   },
   {
-   "id": "g|sec-3|ict|en|0#8",
+   "id": "g|sec-3|ict|en|0#36",
    "lessonId": "g|sec-3|ict|en|0",
-   "format": "blank",
-   "prompt": "The Boolean formula of the two-input AND gate is Y = A ______ B.",
-   "answer": "AND",
+   "format": "mcq",
+   "prompt": "Considering any input as a condition, the AND gate output is obtained when",
+   "options": [
+    "the two conditions are achieved",
+    "one condition is achieved",
+    "no condition is achieved",
+    "the conditions are ignored"
+   ],
+   "answer": "the two conditions are achieved",
+   "generated": true,
+   "sourcePage": 17,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#37",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "Boolean algebra is considered",
+   "options": [
+    "a formula of logic that shows how logic gates work",
+    "a programming language",
+    "a database system",
+    "a type of network"
+   ],
+   "answer": "a formula of logic that shows how logic gates work",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#38",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "The Boolean expression is a brief method to show",
+   "options": [
+    "what is happening in any logic circuit",
+    "the price of the circuit",
+    "the size of the screen",
+    "the colour of the wires"
+   ],
+   "answer": "what is happening in any logic circuit",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#39",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "The Boolean formula of the two input AND gate is",
+   "options": [
+    "Y equals A plus B",
+    "Y equals A multiplied by B",
+    "Y equals A minus B",
+    "Y equals A divided by B"
+   ],
+   "answer": "Y equals A plus B",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#40",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "The AND gate output is 1 only when all inputs are 1.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#41",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "The Boolean formula of the AND gate is Y = A + B.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|0#42",
+   "lessonId": "g|sec-3|ict|en|0",
+   "format": "mcq",
+   "prompt": "Boolean algebra shows how logic gates work.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
    "generated": true,
    "sourcePage": 18,
    "source": "authored"
@@ -106,48 +620,62 @@
    "id": "g|sec-3|ict|en|1#1",
    "lessonId": "g|sec-3|ict|en|1",
    "format": "mcq",
-   "prompt": "The basic object on which all the used controls are put on the user's interface is:",
+   "prompt": "The purpose of the project is producing a program to",
    "options": [
-    "Form 1",
-    "Button1",
-    "PictureBox1"
+    "simulate the logic AND gate",
+    "simulate the OR gate",
+    "design a database",
+    "create a web site"
    ],
-   "answer": "Form 1",
+   "answer": "simulate the logic AND gate",
    "generated": true,
-   "sourcePage": 22,
+   "sourcePage": 20,
    "source": "authored"
   },
   {
    "id": "g|sec-3|ict|en|1#2",
    "lessonId": "g|sec-3|ict|en|1",
-   "format": "blank",
-   "prompt": "The object that is used to implement a specific code when it is clicked is the ______ .",
-   "answer": "Button",
+   "format": "mcq",
+   "prompt": "The project is produced by using the application",
+   "options": [
+    "Visual Studio.Net",
+    "MySQL",
+    "Apache",
+    "Expression Web"
+   ],
+   "answer": "Visual Studio.Net",
    "generated": true,
-   "sourcePage": 22,
+   "sourcePage": 19,
    "source": "authored"
   },
   {
    "id": "g|sec-3|ict|en|1#3",
    "lessonId": "g|sec-3|ict|en|1",
    "format": "mcq",
-   "prompt": "The control used in showing the picture of the lighted or non-lighted light is:",
+   "prompt": "The first project production requirement is",
    "options": [
-    "PictureBox1",
-    "Button2",
-    "Form1"
+    "the scientific background of the logic AND gate",
+    "buying a printer",
+    "installing a database",
+    "designing a web site"
    ],
-   "answer": "PictureBox1",
+   "answer": "the scientific background of the logic AND gate",
    "generated": true,
-   "sourcePage": 22,
+   "sourcePage": 20,
    "source": "authored"
   },
   {
    "id": "g|sec-3|ict|en|1#4",
    "lessonId": "g|sec-3|ict|en|1",
-   "format": "blank",
-   "prompt": "The programming language that you can use in producing the project, besides Visual Basic.Net, is ______ .",
-   "answer": "PHP",
+   "format": "mcq",
+   "prompt": "The programming languages that can be used in the project are",
+   "options": [
+    "Visual Basic.Net and PHP",
+    "HTML and CSS",
+    "SQL and MySQL",
+    "Java and C"
+   ],
+   "answer": "Visual Basic.Net and PHP",
    "generated": true,
    "sourcePage": 20,
    "source": "authored"
@@ -156,76 +684,842 @@
    "id": "g|sec-3|ict|en|1#5",
    "lessonId": "g|sec-3|ict|en|1",
    "format": "mcq",
-   "prompt": "The button state is changed between On and Off by:",
+   "prompt": "The interface the user uses for the project is called",
    "options": [
-    "pressing on Click",
-    "closing the form",
-    "changing the colour of the form"
+    "Graphical User Interface (GUI)",
+    "Data Base Connection",
+    "Uniform Resource Locator",
+    "Hyper Text Markup Language"
    ],
-   "answer": "pressing on Click",
+   "answer": "Graphical User Interface (GUI)",
    "generated": true,
-   "sourcePage": 24,
+   "sourcePage": 20,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#6",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "The first stage of the project production is",
+   "options": [
+    "the designing stage",
+    "the printing stage",
+    "the selling stage",
+    "the deleting stage"
+   ],
+   "answer": "the designing stage",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#7",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "In the designing stage the interface includes controls to simulate",
+   "options": [
+    "the connect and disconnect switch of turning on the electric light",
+    "the database tables",
+    "the web pages",
+    "the network cables"
+   ],
+   "answer": "the connect and disconnect switch of turning on the electric light",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#8",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "Form 1 in the project is",
+   "options": [
+    "the basic object on which all the used controls are put",
+    "a picture of the light",
+    "a database table",
+    "a web page"
+   ],
+   "answer": "the basic object on which all the used controls are put",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#9",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "Button1 in the project is",
+   "options": [
+    "an object used to implement specific code when it is clicked",
+    "an object used to show the picture of the light",
+    "the basic object of the form",
+    "a database field"
+   ],
+   "answer": "an object used to implement specific code when it is clicked",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#10",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "PictureBox1 in the project is used in",
+   "options": [
+    "showing the picture of the lighted or non-lighted light",
+    "connecting to the database",
+    "printing the form",
+    "closing the form"
+   ],
+   "answer": "showing the picture of the lighted or non-lighted light",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#11",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "Before writing the project code we should suggest",
+   "options": [
+    "the possible results of the code implementation according to the light state",
+    "the price of the project",
+    "the name of the teacher",
+    "the colour of the form"
+   ],
+   "answer": "the possible results of the code implementation according to the light state",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#12",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "The number of possible light states in the project of the AND gate is",
+   "options": [
+    "four",
+    "two",
+    "three",
+    "eight"
+   ],
+   "answer": "four",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#13",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "blank",
+   "prompt": "The project produces a program to simulate the logic ______ gate",
+   "answer": "AND",
+   "generated": true,
+   "sourcePage": 20,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#14",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "blank",
+   "prompt": "The application used to produce the project is Visual ______.Net",
+   "answer": "Studio",
+   "generated": true,
+   "sourcePage": 19,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#15",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "blank",
+   "prompt": "The basic object on which all the controls are put is Form ______",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#16",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "blank",
+   "prompt": "The object used to show the picture of the light is ______",
+   "answer": "PictureBox1",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#17",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "The project simulates the logic AND gate.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#18",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "Visual Studio.Net is used to produce the project.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#19",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "Form 1 is used to show the picture of the light.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#20",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "PictureBox1 shows the picture of the lighted or non-lighted light.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#21",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "The light has four possible states in the project.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#22",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "The first part of the project code is",
+   "options": [
+    "setting the default state of the circuit",
+    "testing the second switch",
+    "printing the form",
+    "closing the project"
+   ],
+   "answer": "setting the default state of the circuit",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#23",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "The first part of the code is implemented in the event",
+   "options": [
+    "Form1_Load",
+    "Button1_Click",
+    "Button2_Click",
+    "Form1_Close"
+   ],
+   "answer": "Form1_Load",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#24",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "In the first part of the code the non-lighted light image is specified from the file",
+   "options": [
+    "off.jpg",
+    "andcircuit.jpg",
+    "light.jpg",
+    "on.jpg"
+   ],
+   "answer": "off.jpg",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#25",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "In the first part of the code the picture of the circuit is specified to PictureBox2 from the file",
+   "options": [
+    "andcircuit.jpg",
+    "off.jpg",
+    "on.jpg",
+    "circuit2.jpg"
+   ],
+   "answer": "andcircuit.jpg",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#26",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "In the first part of the code the text of Button1 and Button2 is set to",
+   "options": [
+    "Off",
+    "On",
+    "Start",
+    "Stop"
+   ],
+   "answer": "Off",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#27",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "The second part of the code handles the event",
+   "options": [
+    "Button1_Click",
+    "Form1_Load",
+    "Button2_Click",
+    "PictureBox1_Click"
+   ],
+   "answer": "Button1_Click",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#28",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "When Button1 is in the Off state and we click it, its state changes into",
+   "options": [
+    "On",
+    "Off",
+    "Stop",
+    "Null"
+   ],
+   "answer": "On",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#29",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "If the first switch is in the On state and we click Button1, its state changes into Off and",
+   "options": [
+    "the non-lighted light image is shown",
+    "the lighted light image is shown",
+    "the form is closed",
+    "the code stops"
+   ],
+   "answer": "the non-lighted light image is shown",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#30",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "The third part of the code handles the event",
+   "options": [
+    "Button2_Click",
+    "Button1_Click",
+    "Form1_Load",
+    "Form1_Close"
+   ],
+   "answer": "Button2_Click",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#31",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "Adjusting the properties setting through the code has",
+   "options": [
+    "a better and stronger effect than the properties window",
+    "no effect at all",
+    "a weaker effect",
+    "the same effect only"
+   ],
+   "answer": "a better and stronger effect than the properties window",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#32",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "blank",
+   "prompt": "The first part of the code runs in the ______ event",
+   "answer": "Form1_Load",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#33",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "blank",
+   "prompt": "The non-lighted light image is loaded from the file ______",
+   "answer": "off.jpg",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#34",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "The first part of the code sets the default state of the circuit.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#35",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "The Form1_Load event handles the click on Button1.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#36",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "Button1 changes its state between On and Off when clicked.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|1#37",
+   "lessonId": "g|sec-3|ict|en|1",
+   "format": "mcq",
+   "prompt": "Adjusting properties through code has a better effect than the properties window.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 29,
    "source": "authored"
   },
   {
    "id": "g|sec-3|ict|en|2#1",
    "lessonId": "g|sec-3|ict|en|2",
    "format": "mcq",
-   "prompt": "In the PHP project of the AND gate simulation, the state of the two switches is selected from:",
+   "prompt": "The project of the AND gate in PHP language is implemented through",
    "options": [
-    "a DropDown Box",
-    "a text field",
-    "a radio button"
+    "the internet browser window",
+    "a printed page",
+    "the printer server",
+    "a database table"
    ],
-   "answer": "a DropDown Box",
+   "answer": "the internet browser window",
    "generated": true,
-   "sourcePage": 34,
+   "sourcePage": 33,
    "source": "authored"
   },
   {
    "id": "g|sec-3|ict|en|2#2",
    "lessonId": "g|sec-3|ict|en|2",
-   "format": "blank",
-   "prompt": "In the PHP code of the AND gate, the image file of the non-lighted light is ______ .",
-   "answer": "off.jpg",
+   "format": "mcq",
+   "prompt": "The project in PHP depends on some basics of",
+   "options": [
+    "HTML, Expression Web application and PHP language",
+    "MySQL only",
+    "Apache only",
+    "Visual Basic only"
+   ],
+   "answer": "HTML, Expression Web application and PHP language",
    "generated": true,
-   "sourcePage": 35,
+   "sourcePage": 33,
    "source": "authored"
   },
   {
    "id": "g|sec-3|ict|en|2#3",
    "lessonId": "g|sec-3|ict|en|2",
    "format": "mcq",
-   "prompt": "In the PHP code of the AND gate, the light image becomes on.jpg when:",
+   "prompt": "Expression Web application is used to",
    "options": [
-    "$choosekey1 equals \"on\" and $choosekey2 equals \"on\"",
-    "one of the two keys equals \"on\"",
-    "both keys equal \"off\""
+    "set up a static web page that helps design the user interface",
+    "create the database",
+    "run the server",
+    "print the page"
    ],
-   "answer": "$choosekey1 equals \"on\" and $choosekey2 equals \"on\"",
+   "answer": "set up a static web page that helps design the user interface",
    "generated": true,
-   "sourcePage": 35,
+   "sourcePage": 33,
    "source": "authored"
   },
   {
    "id": "g|sec-3|ict|en|2#4",
    "lessonId": "g|sec-3|ict|en|2",
-   "format": "blank",
-   "prompt": "The web page of the project is designed using the ______ Web application.",
-   "answer": "Expression",
+   "format": "mcq",
+   "prompt": "The switches in the PHP project interface are selected from",
+   "options": [
+    "Drop-Down Box",
+    "PictureBox",
+    "Button",
+    "Label"
+   ],
+   "answer": "Drop-Down Box",
    "generated": true,
-   "sourcePage": 33,
+   "sourcePage": 34,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|2#5",
+   "lessonId": "g|sec-3|ict|en|2",
+   "format": "mcq",
+   "prompt": "In the PHP project interface, clicking on Apply makes",
+   "options": [
+    "the image of the light appear lighted or non-lighted according to the two switches state",
+    "the database open",
+    "the page close",
+    "the form print"
+   ],
+   "answer": "the image of the light appear lighted or non-lighted according to the two switches state",
+   "generated": true,
+   "sourcePage": 34,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|2#6",
+   "lessonId": "g|sec-3|ict|en|2",
+   "format": "mcq",
+   "prompt": "The default value of the variable $lightstate in the code is",
+   "options": [
+    "off.jpg",
+    "on.jpg",
+    "andcircuit.jpg",
+    "light.jpg"
+   ],
+   "answer": "off.jpg",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|2#7",
+   "lessonId": "g|sec-3|ict|en|2",
+   "format": "mcq",
+   "prompt": "The variables that represent the two switches in the PHP code are",
+   "options": [
+    "$choosekey1 and $choosekey2",
+    "$lightstate and $light",
+    "$A and $B",
+    "$select1 and $select2"
+   ],
+   "answer": "$choosekey1 and $choosekey2",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|2#8",
+   "lessonId": "g|sec-3|ict|en|2",
+   "format": "mcq",
+   "prompt": "The PHP code checks whether the form was submitted by using",
+   "options": [
+    "isset($_POST[Submit1])",
+    "if($A==$B)",
+    "echo $lightstate",
+    "select name"
+   ],
+   "answer": "isset($_POST[Submit1])",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|2#9",
+   "lessonId": "g|sec-3|ict|en|2",
+   "format": "mcq",
+   "prompt": "The light is lighted in the PHP project when",
+   "options": [
+    "both $choosekey1 and $choosekey2 equal on",
+    "one of them equals on",
+    "both equal off",
+    "the page is loaded"
+   ],
+   "answer": "both $choosekey1 and $choosekey2 equal on",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|2#10",
+   "lessonId": "g|sec-3|ict|en|2",
+   "format": "mcq",
+   "prompt": "The logical operator used in the PHP condition of the AND gate is",
+   "options": [
+    "the AND operator",
+    "the OR operator",
+    "the equal operator",
+    "the not equal operator"
+   ],
+   "answer": "the AND operator",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|2#11",
+   "lessonId": "g|sec-3|ict|en|2",
+   "format": "mcq",
+   "prompt": "The HTML code of the project page contains the title",
+   "options": [
+    "AND GATE",
+    "OR GATE",
+    "PHP PAGE",
+    "LIGHT PAGE"
+   ],
+   "answer": "AND GATE",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|2#12",
+   "lessonId": "g|sec-3|ict|en|2",
+   "format": "mcq",
+   "prompt": "The code select is used to insert",
+   "options": [
+    "the first Drop-Down box and determine its name and width",
+    "the image of the light",
+    "the submit button",
+    "the database connection"
+   ],
+   "answer": "the first Drop-Down box and determine its name and width",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|2#13",
+   "lessonId": "g|sec-3|ict|en|2",
+   "format": "mcq",
+   "prompt": "The code input with name Submit1 and value Apply is used to insert",
+   "options": [
+    "a button named Submit1 with the value Apply",
+    "a text box",
+    "an image of the light",
+    "a drop-down box"
+   ],
+   "answer": "a button named Submit1 with the value Apply",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|2#14",
+   "lessonId": "g|sec-3|ict|en|2",
+   "format": "mcq",
+   "prompt": "The code input with name Image1 and type image is used to insert",
+   "options": [
+    "an object that displays the light image",
+    "a submit button",
+    "a drop-down box",
+    "a database table"
+   ],
+   "answer": "an object that displays the light image",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|2#15",
+   "lessonId": "g|sec-3|ict|en|2",
+   "format": "mcq",
+   "prompt": "In the PHP project, when the two power switches are off the light is",
+   "options": [
+    "non-lighted",
+    "lighted",
+    "flashing",
+    "undefined"
+   ],
+   "answer": "non-lighted",
+   "generated": true,
+   "sourcePage": 39,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|2#16",
+   "lessonId": "g|sec-3|ict|en|2",
+   "format": "mcq",
+   "prompt": "In the PHP project, the light is lighted only when",
+   "options": [
+    "the two power switches are on",
+    "one switch is on",
+    "both switches are off",
+    "the page is refreshed"
+   ],
+   "answer": "the two power switches are on",
+   "generated": true,
+   "sourcePage": 39,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|2#17",
+   "lessonId": "g|sec-3|ict|en|2",
+   "format": "blank",
+   "prompt": "The switches in the PHP project are selected from Drop-Down ______",
+   "answer": "Box",
+   "generated": true,
+   "sourcePage": 34,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|2#18",
+   "lessonId": "g|sec-3|ict|en|2",
+   "format": "blank",
+   "prompt": "The default light state variable in the code is $lightstate=\"______\"",
+   "answer": "off.jpg",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|2#19",
+   "lessonId": "g|sec-3|ict|en|2",
+   "format": "blank",
+   "prompt": "The button in the PHP page has the value ______",
+   "answer": "Apply",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|2#20",
+   "lessonId": "g|sec-3|ict|en|2",
+   "format": "mcq",
+   "prompt": "The PHP project is implemented through the internet browser window.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|2#21",
+   "lessonId": "g|sec-3|ict|en|2",
+   "format": "mcq",
+   "prompt": "Expression Web is used to set up a static web page for the interface.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|2#22",
+   "lessonId": "g|sec-3|ict|en|2",
+   "format": "mcq",
+   "prompt": "The light in the PHP project is lighted when one switch is on.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|2#23",
+   "lessonId": "g|sec-3|ict|en|2",
+   "format": "mcq",
+   "prompt": "The PHP condition uses the && operator.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|2#24",
+   "lessonId": "g|sec-3|ict|en|2",
+   "format": "mcq",
+   "prompt": "The default light state in the code is on.jpg.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 36,
    "source": "authored"
   },
   {
    "id": "g|sec-3|ict|en|3#1",
    "lessonId": "g|sec-3|ict|en|3",
    "format": "mcq",
-   "prompt": "The logic OR gate is called:",
+   "prompt": "The logic OR gate is called",
    "options": [
     "the selecting gate",
     "the compatibility gate",
-    "the inverter gate"
+    "the inverter gate",
+    "the addition gate"
    ],
    "answer": "the selecting gate",
    "generated": true,
@@ -235,9 +1529,15 @@
   {
    "id": "g|sec-3|ict|en|3#2",
    "lessonId": "g|sec-3|ict|en|3",
-   "format": "blank",
-   "prompt": "In the OR gate, the two switches are conducted together in ______ .",
-   "answer": "parallel",
+   "format": "mcq",
+   "prompt": "The OR gate has",
+   "options": [
+    "two inputs or more and only one output",
+    "one input and one output",
+    "two inputs and two outputs",
+    "no inputs"
+   ],
+   "answer": "two inputs or more and only one output",
    "generated": true,
    "sourcePage": 41,
    "source": "authored"
@@ -246,103 +1546,902 @@
    "id": "g|sec-3|ict|en|3#3",
    "lessonId": "g|sec-3|ict|en|3",
    "format": "mcq",
-   "prompt": "In the truth table of the OR gate, the light is non-lighted only when:",
+   "prompt": "The OR gate is represented electrically with two switches or more conducted",
    "options": [
-    "the two switches are off",
-    "one switch is on",
-    "the two switches are on"
+    "in parallel",
+    "in series",
+    "in a circle",
+    "separately"
    ],
-   "answer": "the two switches are off",
+   "answer": "in parallel",
    "generated": true,
-   "sourcePage": 43,
+   "sourcePage": 41,
    "source": "authored"
   },
   {
    "id": "g|sec-3|ict|en|3#4",
    "lessonId": "g|sec-3|ict|en|3",
-   "format": "blank",
-   "prompt": "The number of forms (possibilities) of an OR gate that has three inputs is ______ .",
-   "answer": "8",
+   "format": "mcq",
+   "prompt": "In the OR gate, connecting the switch to close the circuit by clicking on represents an input of",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "11"
+   ],
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|3#5",
+   "lessonId": "g|sec-3|ict|en|3",
+   "format": "mcq",
+   "prompt": "In the OR gate, any switch in the off state equals",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "undefined"
+   ],
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|3#6",
+   "lessonId": "g|sec-3|ict|en|3",
+   "format": "mcq",
+   "prompt": "In the OR gate, the lighted light means the output equals",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "undefined"
+   ],
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|3#7",
+   "lessonId": "g|sec-3|ict|en|3",
+   "format": "mcq",
+   "prompt": "In the OR gate, the non-lighted light means the circuit is open and the output equals",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "undefined"
+   ],
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|3#8",
+   "lessonId": "g|sec-3|ict|en|3",
+   "format": "mcq",
+   "prompt": "In the OR gate symbol, A and B refer to",
+   "options": [
+    "the inputs of the gate",
+    "the outputs of the gate",
+    "the power supply",
+    "the lamps"
+   ],
+   "answer": "the inputs of the gate",
    "generated": true,
    "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|3#9",
+   "lessonId": "g|sec-3|ict|en|3",
+   "format": "mcq",
+   "prompt": "In the OR gate symbol, L refers to",
+   "options": [
+    "the output of the gate",
+    "an input of the gate",
+    "the switch",
+    "the battery"
+   ],
+   "answer": "the output of the gate",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|3#10",
+   "lessonId": "g|sec-3|ict|en|3",
+   "format": "mcq",
+   "prompt": "The number of forms of an OR gate with two binary inputs is",
+   "options": [
+    "4",
+    "2",
+    "8",
+    "16"
+   ],
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|3#11",
+   "lessonId": "g|sec-3|ict|en|3",
+   "format": "mcq",
+   "prompt": "The number of forms of an OR gate with three inputs is",
+   "options": [
+    "8",
+    "4",
+    "6",
+    "9"
+   ],
+   "answer": "8",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|3#12",
+   "lessonId": "g|sec-3|ict|en|3",
+   "format": "mcq",
+   "prompt": "The truth table helps in explaining",
+   "options": [
+    "the logic OR gate behaviour according to the relation between inputs and output",
+    "the price of the gate",
+    "the size of the circuit",
+    "the colour of the wires"
+   ],
+   "answer": "the logic OR gate behaviour according to the relation between inputs and output",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|3#13",
+   "lessonId": "g|sec-3|ict|en|3",
+   "format": "mcq",
+   "prompt": "In the OR gate the output equals 1 when",
+   "options": [
+    "any of the two inputs equals 1 or both of them equal 1",
+    "both inputs equal 0",
+    "one input equals 0",
+    "the inputs are different"
+   ],
+   "answer": "any of the two inputs equals 1 or both of them equal 1",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|3#14",
+   "lessonId": "g|sec-3|ict|en|3",
+   "format": "mcq",
+   "prompt": "The Boolean formula of the two input OR gate is",
+   "options": [
+    "Y equals A plus B",
+    "Y equals A multiplied by B",
+    "Y equals A minus B",
+    "Y equals A divided by B"
+   ],
+   "answer": "Y equals A plus B",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|3#15",
+   "lessonId": "g|sec-3|ict|en|3",
+   "format": "mcq",
+   "prompt": "The formula Y = A + B is expressed as",
+   "options": [
+    "the output Y equals A OR B",
+    "the output Y equals A AND B",
+    "the output Y equals A NOT B",
+    "the output Y equals A minus B"
+   ],
+   "answer": "the output Y equals A OR B",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|3#16",
+   "lessonId": "g|sec-3|ict|en|3",
+   "format": "mcq",
+   "prompt": "In the OR gate, if the value of the two inputs A and B equals 0 the output is",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "undefined"
+   ],
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|3#17",
+   "lessonId": "g|sec-3|ict|en|3",
+   "format": "blank",
+   "prompt": "The OR gate is called the ______ gate",
+   "answer": "selecting",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|3#18",
+   "lessonId": "g|sec-3|ict|en|3",
+   "format": "blank",
+   "prompt": "The switches in the OR gate are conducted together in ______",
+   "answer": "parallel",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|3#19",
+   "lessonId": "g|sec-3|ict|en|3",
+   "format": "blank",
+   "prompt": "An OR gate with two inputs has ______ forms",
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|3#20",
+   "lessonId": "g|sec-3|ict|en|3",
+   "format": "mcq",
+   "prompt": "The OR gate is called the selecting gate.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|3#21",
+   "lessonId": "g|sec-3|ict|en|3",
+   "format": "mcq",
+   "prompt": "The switches in the OR gate are connected in series.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|3#22",
+   "lessonId": "g|sec-3|ict|en|3",
+   "format": "mcq",
+   "prompt": "In the OR gate the output is 1 when any input is 1.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|3#23",
+   "lessonId": "g|sec-3|ict|en|3",
+   "format": "mcq",
+   "prompt": "The Boolean formula of the OR gate is Y = A . B.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|3#24",
+   "lessonId": "g|sec-3|ict|en|3",
+   "format": "mcq",
+   "prompt": "An OR gate with three inputs has 8 forms.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 44,
    "source": "authored"
   },
   {
    "id": "g|sec-3|ict|en|4#1",
    "lessonId": "g|sec-3|ict|en|4",
    "format": "mcq",
-   "prompt": "In the project of the OR gate simulation by Visual Basic.NET, the object used to display the electrical circuit is:",
+   "prompt": "The purpose of the project is producing a program that",
    "options": [
-    "PictureBox2",
-    "Button1",
-    "Form1"
+    "simulates the logic OR gate",
+    "simulates the AND gate",
+    "creates a database",
+    "designs a web site"
    ],
-   "answer": "PictureBox2",
+   "answer": "simulates the logic OR gate",
    "generated": true,
-   "sourcePage": 51,
+   "sourcePage": 49,
    "source": "authored"
   },
   {
    "id": "g|sec-3|ict|en|4#2",
    "lessonId": "g|sec-3|ict|en|4",
-   "format": "blank",
-   "prompt": "The basic object on which the controls of the user's interface are put is ______ .",
-   "answer": "Form1",
+   "format": "mcq",
+   "prompt": "The project of the OR gate simulation is produced by using the language",
+   "options": [
+    "VB.NET",
+    "HTML",
+    "SQL",
+    "CSS"
+   ],
+   "answer": "VB.NET",
    "generated": true,
-   "sourcePage": 51,
+   "sourcePage": 48,
    "source": "authored"
   },
   {
    "id": "g|sec-3|ict|en|4#3",
    "lessonId": "g|sec-3|ict|en|4",
    "format": "mcq",
-   "prompt": "One of the requirements of producing the OR gate project is:",
+   "prompt": "The first requirement of the project is providing",
    "options": [
-    "providing the scientific background of the gate, its truth table and its Boolean formula",
-    "buying a new computer",
-    "printing the project on paper"
+    "the scientific background of the OR gate: its concept, truth table and Boolean formula",
+    "a new printer",
+    "a database server",
+    "a web hosting account"
    ],
-   "answer": "providing the scientific background of the gate, its truth table and its Boolean formula",
+   "answer": "the scientific background of the OR gate: its concept, truth table and Boolean formula",
    "generated": true,
    "sourcePage": 49,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|4#4",
+   "lessonId": "g|sec-3|ict|en|4",
+   "format": "mcq",
+   "prompt": "The interface of the project is designed by using the application",
+   "options": [
+    "Visual Studio.NET",
+    "Expression Web",
+    "MySQL",
+    "Apache"
+   ],
+   "answer": "Visual Studio.NET",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|4#5",
+   "lessonId": "g|sec-3|ict|en|4",
+   "format": "mcq",
+   "prompt": "The controls used on the form window of the OR project include",
+   "options": [
+    "Form1, Button1, Button2, PictureBox1 and PictureBox2",
+    "Header.php and Index.php",
+    "Select1 and Select2 only",
+    "Table1 and Field1"
+   ],
+   "answer": "Form1, Button1, Button2, PictureBox1 and PictureBox2",
+   "generated": true,
+   "sourcePage": 51,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|4#6",
+   "lessonId": "g|sec-3|ict|en|4",
+   "format": "mcq",
+   "prompt": "In the OR project, the switch state is changed between On and Off by",
+   "options": [
+    "clicking on the switch",
+    "closing the form",
+    "loading the page",
+    "printing the form"
+   ],
+   "answer": "clicking on the switch",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|4#7",
+   "lessonId": "g|sec-3|ict|en|4",
+   "format": "mcq",
+   "prompt": "In the OR project there are two images of the light in two separated files",
+   "options": [
+    "one lighted and the other non-lighted",
+    "both lighted",
+    "both non-lighted",
+    "one coloured and one black"
+   ],
+   "answer": "one lighted and the other non-lighted",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|4#8",
+   "lessonId": "g|sec-3|ict|en|4",
+   "format": "mcq",
+   "prompt": "In the OR project, when the first switch is on and the second is off, the light image is",
+   "options": [
+    "lighted",
+    "non-lighted",
+    "flashing",
+    "undefined"
+   ],
+   "answer": "lighted",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|4#9",
+   "lessonId": "g|sec-3|ict|en|4",
+   "format": "mcq",
+   "prompt": "The first part of the OR project code adjusts",
+   "options": [
+    "the default mode of the electrical circuit",
+    "the second switch only",
+    "the database connection",
+    "the page header"
+   ],
+   "answer": "the default mode of the electrical circuit",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|4#10",
+   "lessonId": "g|sec-3|ict|en|4",
+   "format": "mcq",
+   "prompt": "In the first part of the OR project code the non-lighted light image is loaded from",
+   "options": [
+    "off.jpg",
+    "orcircuit.jpg",
+    "on.jpg",
+    "light.jpg"
+   ],
+   "answer": "off.jpg",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|4#11",
+   "lessonId": "g|sec-3|ict|en|4",
+   "format": "mcq",
+   "prompt": "In the OR project code the circuit image is loaded from the file",
+   "options": [
+    "orcircuit.jpg",
+    "andcircuit.jpg",
+    "off.jpg",
+    "circuit.jpg"
+   ],
+   "answer": "orcircuit.jpg",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|4#12",
+   "lessonId": "g|sec-3|ict|en|4",
+   "format": "mcq",
+   "prompt": "The properties of the controls in the OR project can be adjusted",
+   "options": [
+    "through the properties window or programmatically",
+    "only through the code",
+    "only through the properties window",
+    "only by printing"
+   ],
+   "answer": "through the properties window or programmatically",
+   "generated": true,
+   "sourcePage": 57,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|4#13",
+   "lessonId": "g|sec-3|ict|en|4",
+   "format": "mcq",
+   "prompt": "The second part of the OR project code handles",
+   "options": [
+    "the possibilities of operating the first switch",
+    "the database connection",
+    "the page header",
+    "the printing process"
+   ],
+   "answer": "the possibilities of operating the first switch",
+   "generated": true,
+   "sourcePage": 57,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|4#14",
+   "lessonId": "g|sec-3|ict|en|4",
+   "format": "mcq",
+   "prompt": "The third part of the OR project code handles",
+   "options": [
+    "the possibilities of operating the second switch",
+    "the first switch only",
+    "the form closing",
+    "the light file saving"
+   ],
+   "answer": "the possibilities of operating the second switch",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|4#15",
+   "lessonId": "g|sec-3|ict|en|4",
+   "format": "mcq",
+   "prompt": "If Button1 is on the On state and we click it, its state changes into Off and",
+   "options": [
+    "the second switch state is tested",
+    "the form is closed",
+    "the code stops",
+    "the image is deleted"
+   ],
+   "answer": "the second switch state is tested",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|4#16",
+   "lessonId": "g|sec-3|ict|en|4",
+   "format": "mcq",
+   "prompt": "In the OR project, if both switches are in the Off state the displayed image is",
+   "options": [
+    "the non-lighted light image",
+    "the lighted light image",
+    "no image",
+    "the circuit image only"
+   ],
+   "answer": "the non-lighted light image",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|4#17",
+   "lessonId": "g|sec-3|ict|en|4",
+   "format": "blank",
+   "prompt": "The project produces a program that simulates the logic ______ gate",
+   "answer": "OR",
+   "generated": true,
+   "sourcePage": 49,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|4#18",
+   "lessonId": "g|sec-3|ict|en|4",
+   "format": "blank",
+   "prompt": "The OR project is produced by using the language ______.NET",
+   "answer": "VB",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|4#19",
+   "lessonId": "g|sec-3|ict|en|4",
+   "format": "blank",
+   "prompt": "The circuit image in the OR project is loaded from the file ______",
+   "answer": "orcircuit.jpg",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|4#20",
+   "lessonId": "g|sec-3|ict|en|4",
+   "format": "blank",
+   "prompt": "The switch state is changed between On and Off by ______ on the switch",
+   "answer": "clicking",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|4#21",
+   "lessonId": "g|sec-3|ict|en|4",
+   "format": "mcq",
+   "prompt": "The OR project simulates the logic OR gate.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|4#22",
+   "lessonId": "g|sec-3|ict|en|4",
+   "format": "mcq",
+   "prompt": "The OR project uses Visual Studio.NET to design the interface.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|4#23",
+   "lessonId": "g|sec-3|ict|en|4",
+   "format": "mcq",
+   "prompt": "In the OR project both light images are lighted.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|4#24",
+   "lessonId": "g|sec-3|ict|en|4",
+   "format": "mcq",
+   "prompt": "Properties can be adjusted programmatically in the OR project.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|4#25",
+   "lessonId": "g|sec-3|ict|en|4",
+   "format": "mcq",
+   "prompt": "When both switches are off the light image is lighted.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 53,
    "source": "authored"
   },
   {
    "id": "g|sec-3|ict|en|5#1",
    "lessonId": "g|sec-3|ict|en|5",
    "format": "mcq",
-   "prompt": "In the PHP project of the OR gate, the light image is shown by clicking on:",
+   "prompt": "The project of the OR gate in PHP language is implemented through",
    "options": [
-    "Submit1",
-    "Form1",
-    "PictureBox2"
+    "the internet browser window",
+    "a printed page",
+    "the printer server",
+    "a database table"
    ],
-   "answer": "Submit1",
+   "answer": "the internet browser window",
    "generated": true,
-   "sourcePage": 62,
+   "sourcePage": 61,
    "source": "authored"
   },
   {
    "id": "g|sec-3|ict|en|5#2",
    "lessonId": "g|sec-3|ict|en|5",
-   "format": "blank",
-   "prompt": "In the OR gate project on the browser window, the states of the two switches are selected from two ______ lists.",
-   "answer": "Drop down",
+   "format": "mcq",
+   "prompt": "The PHP project of the OR gate depends on basics of",
+   "options": [
+    "HTML, Expression Web application and PHP language",
+    "MySQL only",
+    "Visual Basic only",
+    "Apache only"
+   ],
+   "answer": "HTML, Expression Web application and PHP language",
    "generated": true,
-   "sourcePage": 62,
+   "sourcePage": 61,
    "source": "authored"
   },
   {
    "id": "g|sec-3|ict|en|5#3",
    "lessonId": "g|sec-3|ict|en|5",
    "format": "mcq",
-   "prompt": "In the OR circuit on the browser window, the light is non-lighted when:",
+   "prompt": "Expression Web application is used in the OR project to",
    "options": [
-    "the two power switches are off",
-    "one of the two switches is on",
-    "the two switches are on"
+    "create a static web page that helps design the user interface",
+    "run the server",
+    "create the database",
+    "print the page"
    ],
-   "answer": "the two power switches are off",
+   "answer": "create a static web page that helps design the user interface",
+   "generated": true,
+   "sourcePage": 61,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|5#4",
+   "lessonId": "g|sec-3|ict|en|5",
+   "format": "mcq",
+   "prompt": "The controls of the OR project web page include",
+   "options": [
+    "Switch Select1, Submit1 and the light image",
+    "Form1 and PictureBox1 only",
+    "Button1 and Button2 only",
+    "Header.php and Index.php"
+   ],
+   "answer": "Switch Select1, Submit1 and the light image",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|5#5",
+   "lessonId": "g|sec-3|ict|en|5",
+   "format": "mcq",
+   "prompt": "In the PHP OR project, when the two power switches are off the light is",
+   "options": [
+    "non-lighted",
+    "lighted",
+    "flashing",
+    "undefined"
+   ],
+   "answer": "non-lighted",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|5#6",
+   "lessonId": "g|sec-3|ict|en|5",
+   "format": "mcq",
+   "prompt": "In the PHP OR project, when one of the two power switches is on the light is",
+   "options": [
+    "lighted",
+    "non-lighted",
+    "flashing",
+    "undefined"
+   ],
+   "answer": "lighted",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|5#7",
+   "lessonId": "g|sec-3|ict|en|5",
+   "format": "mcq",
+   "prompt": "In the PHP OR project, when the two power switches are on the light is",
+   "options": [
+    "lighted",
+    "non-lighted",
+    "flashing",
+    "undefined"
+   ],
+   "answer": "lighted",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|5#8",
+   "lessonId": "g|sec-3|ict|en|5",
+   "format": "mcq",
+   "prompt": "The third stage of the OR project in PHP is",
+   "options": [
+    "the stage of writing the programming code",
+    "the stage of printing",
+    "the stage of deleting the page",
+    "the stage of closing the browser"
+   ],
+   "answer": "the stage of writing the programming code",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|5#9",
+   "lessonId": "g|sec-3|ict|en|5",
+   "format": "blank",
+   "prompt": "The OR project in PHP is displayed on the internet ______ window",
+   "answer": "browser",
+   "generated": true,
+   "sourcePage": 61,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|5#10",
+   "lessonId": "g|sec-3|ict|en|5",
+   "format": "blank",
+   "prompt": "In the OR project the two switches are selected from Select ______ and Select 2",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|5#11",
+   "lessonId": "g|sec-3|ict|en|5",
+   "format": "blank",
+   "prompt": "In the OR project the light is lighted when ______ of the switches is on",
+   "answer": "one",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|5#12",
+   "lessonId": "g|sec-3|ict|en|5",
+   "format": "mcq",
+   "prompt": "The OR project in PHP runs on the internet browser window.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|5#13",
+   "lessonId": "g|sec-3|ict|en|5",
+   "format": "mcq",
+   "prompt": "In the OR project the light is non-lighted when both switches are off.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|5#14",
+   "lessonId": "g|sec-3|ict|en|5",
+   "format": "mcq",
+   "prompt": "In the OR project the light is non-lighted when both switches are on.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|5#15",
+   "lessonId": "g|sec-3|ict|en|5",
+   "format": "mcq",
+   "prompt": "The third stage of the project is writing the programming code.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
    "generated": true,
    "sourcePage": 63,
    "source": "authored"
@@ -351,11 +2450,12 @@
    "id": "g|sec-3|ict|en|6#1",
    "lessonId": "g|sec-3|ict|en|6",
    "format": "mcq",
-   "prompt": "The logic NOT gate is called:",
+   "prompt": "The logic NOT gate is called",
    "options": [
     "the inverter gate",
     "the compatibility gate",
-    "the selecting gate"
+    "the selecting gate",
+    "the addition gate"
    ],
    "answer": "the inverter gate",
    "generated": true,
@@ -365,9 +2465,15 @@
   {
    "id": "g|sec-3|ict|en|6#2",
    "lessonId": "g|sec-3|ict|en|6",
-   "format": "blank",
-   "prompt": "The NOT gate has only one input and one ______ .",
-   "answer": "output",
+   "format": "mcq",
+   "prompt": "The NOT gate has",
+   "options": [
+    "only one input and one output",
+    "two inputs and one output",
+    "one input and two outputs",
+    "two inputs and two outputs"
+   ],
+   "answer": "only one input and one output",
    "generated": true,
    "sourcePage": 66,
    "source": "authored"
@@ -376,13 +2482,14 @@
    "id": "g|sec-3|ict|en|6#3",
    "lessonId": "g|sec-3|ict|en|6",
    "format": "mcq",
-   "prompt": "If the value of the input of the NOT gate is (1), the value of the output is:",
+   "prompt": "The inverter changes the logic value of the input into",
    "options": [
-    "0",
-    "1",
-    "2"
+    "its reflection",
+    "the same value",
+    "zero always",
+    "one always"
    ],
-   "answer": "0",
+   "answer": "its reflection",
    "generated": true,
    "sourcePage": 66,
    "source": "authored"
@@ -390,22 +2497,109 @@
   {
    "id": "g|sec-3|ict|en|6#4",
    "lessonId": "g|sec-3|ict|en|6",
-   "format": "blank",
-   "prompt": "In the truth table of the NOT gate, the light is lighted only when the switch is in the ______ state.",
-   "answer": "Off",
+   "format": "mcq",
+   "prompt": "In the NOT gate, if the value of the input is 1 the value of the output is",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "undefined"
+   ],
+   "answer": "0",
    "generated": true,
-   "sourcePage": 67,
+   "sourcePage": 66,
    "source": "authored"
   },
   {
    "id": "g|sec-3|ict|en|6#5",
    "lessonId": "g|sec-3|ict|en|6",
    "format": "mcq",
-   "prompt": "The number of forms (possibilities) of the NOT gate is:",
+   "prompt": "In the NOT gate, if the value of the input is 0 the value of the output is",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "undefined"
+   ],
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 66,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|6#6",
+   "lessonId": "g|sec-3|ict|en|6",
+   "format": "mcq",
+   "prompt": "The NOT gate is represented electrically with",
+   "options": [
+    "only one switch A",
+    "two switches A and B",
+    "three switches",
+    "no switch"
+   ],
+   "answer": "only one switch A",
+   "generated": true,
+   "sourcePage": 66,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|6#7",
+   "lessonId": "g|sec-3|ict|en|6",
+   "format": "mcq",
+   "prompt": "In the NOT gate the light is lighted only when the switch is",
+   "options": [
+    "separated and in the Off state",
+    "connected and in the On state",
+    "in any state",
+    "broken"
+   ],
+   "answer": "separated and in the Off state",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|6#8",
+   "lessonId": "g|sec-3|ict|en|6",
+   "format": "mcq",
+   "prompt": "In the NOT gate table, when the switch A is OFF the light is",
+   "options": [
+    "lighted",
+    "non-lighted",
+    "flashing",
+    "undefined"
+   ],
+   "answer": "lighted",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|6#9",
+   "lessonId": "g|sec-3|ict|en|6",
+   "format": "mcq",
+   "prompt": "In the NOT gate table, when the switch A is ON the light is",
+   "options": [
+    "non-lighted",
+    "lighted",
+    "flashing",
+    "undefined"
+   ],
+   "answer": "non-lighted",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|6#10",
+   "lessonId": "g|sec-3|ict|en|6",
+   "format": "mcq",
+   "prompt": "The number of forms of the NOT gate is",
    "options": [
     "2",
     "4",
-    "8"
+    "8",
+    "1"
    ],
    "answer": "2",
    "generated": true,
@@ -413,16 +2607,181 @@
    "source": "authored"
   },
   {
+   "id": "g|sec-3|ict|en|6#11",
+   "lessonId": "g|sec-3|ict|en|6",
+   "format": "mcq",
+   "prompt": "The NOT gate has only one input so its forms are calculated as",
+   "options": [
+    "N = 2^1 = 2",
+    "N = 2^2 = 4",
+    "N = 2^3 = 8",
+    "N = 1"
+   ],
+   "answer": "N = 2^1 = 2",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|6#12",
+   "lessonId": "g|sec-3|ict|en|6",
+   "format": "mcq",
+   "prompt": "In the NOT gate the output equals 1 when the input equals",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "undefined"
+   ],
+   "answer": "0",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|6#13",
+   "lessonId": "g|sec-3|ict|en|6",
+   "format": "mcq",
+   "prompt": "The Boolean formula of the NOT gate is expressed by",
+   "options": [
+    "Y equals NOT A",
+    "Y equals A AND B",
+    "Y equals A OR B",
+    "Y equals A divided by B"
+   ],
+   "answer": "Y equals NOT A",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|6#14",
+   "lessonId": "g|sec-3|ict|en|6",
+   "format": "mcq",
+   "prompt": "The Boolean formula of the NOT gate is said as",
+   "options": [
+    "the output Y equals NOT A",
+    "the output Y equals A OR B",
+    "the output Y equals A AND B",
+    "the output Y equals A minus B"
+   ],
+   "answer": "the output Y equals NOT A",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|6#15",
+   "lessonId": "g|sec-3|ict|en|6",
+   "format": "blank",
+   "prompt": "The NOT gate is called the ______ gate",
+   "answer": "inverter",
+   "generated": true,
+   "sourcePage": 66,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|6#16",
+   "lessonId": "g|sec-3|ict|en|6",
+   "format": "blank",
+   "prompt": "The NOT gate has only one ______ and one output",
+   "answer": "input",
+   "generated": true,
+   "sourcePage": 66,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|6#17",
+   "lessonId": "g|sec-3|ict|en|6",
+   "format": "blank",
+   "prompt": "The number of forms of the NOT gate is N = 2^1 = ______",
+   "answer": "2",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|6#19",
+   "lessonId": "g|sec-3|ict|en|6",
+   "format": "mcq",
+   "prompt": "The NOT gate is called the inverter gate.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|6#20",
+   "lessonId": "g|sec-3|ict|en|6",
+   "format": "mcq",
+   "prompt": "The NOT gate has two inputs.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|6#21",
+   "lessonId": "g|sec-3|ict|en|6",
+   "format": "mcq",
+   "prompt": "In the NOT gate the output is the reflection of the input value.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|6#22",
+   "lessonId": "g|sec-3|ict|en|6",
+   "format": "mcq",
+   "prompt": "The number of forms of the NOT gate is 4.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|6#23",
+   "lessonId": "g|sec-3|ict|en|6",
+   "format": "mcq",
+   "prompt": "The Boolean formula of the NOT gate is Y = NOT A.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored"
+  },
+  {
    "id": "g|sec-3|ict|en|7#1",
    "lessonId": "g|sec-3|ict|en|7",
    "format": "mcq",
-   "prompt": "The stages of the project implementation are:",
+   "prompt": "The project of the NOT gate simulation produces a program that",
    "options": [
-    "designing the user's interface, setting the controls properties, and writing the programming code",
-    "printing, signing and archiving the project",
-    "buying, installing and uninstalling the program"
+    "simulates the logic NOT gate",
+    "simulates the AND gate",
+    "creates a database",
+    "designs a web site"
    ],
-   "answer": "designing the user's interface, setting the controls properties, and writing the programming code",
+   "answer": "simulates the logic NOT gate",
    "generated": true,
    "sourcePage": 72,
    "source": "authored"
@@ -430,37 +2789,281 @@
   {
    "id": "g|sec-3|ict|en|7#2",
    "lessonId": "g|sec-3|ict|en|7",
-   "format": "blank",
-   "prompt": "The project of the NOT gate simulation by VB.NET is designed using Visual Studio.NET application and one of the ______ programs.",
-   "answer": "graphic",
+   "format": "mcq",
+   "prompt": "The NOT gate project is produced by using the language",
+   "options": [
+    "VB.NET",
+    "HTML",
+    "SQL",
+    "CSS"
+   ],
+   "answer": "VB.NET",
    "generated": true,
-   "sourcePage": 73,
+   "sourcePage": 71,
    "source": "authored"
   },
   {
    "id": "g|sec-3|ict|en|7#3",
    "lessonId": "g|sec-3|ict|en|7",
    "format": "mcq",
-   "prompt": "The purpose of the project in the NOT gate subject is:",
+   "prompt": "The first requirement of the NOT project is providing",
    "options": [
-    "producing a program that simulates the logic NOT gate",
-    "producing a database for the school",
-    "producing a website for the teacher"
+    "the scientific background of the NOT gate: its concept, truth table and Boolean formula",
+    "a new printer",
+    "a web host",
+    "a database server"
    ],
-   "answer": "producing a program that simulates the logic NOT gate",
+   "answer": "the scientific background of the NOT gate: its concept, truth table and Boolean formula",
    "generated": true,
    "sourcePage": 72,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|7#4",
+   "lessonId": "g|sec-3|ict|en|7",
+   "format": "mcq",
+   "prompt": "In the designing stage of the NOT project we use one of the graphic programs to design",
+   "options": [
+    "the circuit image and the lighted and non-lighted light images",
+    "the database tables",
+    "the web pages only",
+    "the printer settings"
+   ],
+   "answer": "the circuit image and the lighted and non-lighted light images",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|7#5",
+   "lessonId": "g|sec-3|ict|en|7",
+   "format": "mcq",
+   "prompt": "The second stage of the NOT project production is",
+   "options": [
+    "the implementation stage of inserting the necessary controls",
+    "the designing stage",
+    "the printing stage",
+    "the selling stage"
+   ],
+   "answer": "the implementation stage of inserting the necessary controls",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|7#6",
+   "lessonId": "g|sec-3|ict|en|7",
+   "format": "mcq",
+   "prompt": "In the NOT project, when the switch state is Off the light image is",
+   "options": [
+    "lighted",
+    "non-lighted",
+    "flashing",
+    "undefined"
+   ],
+   "answer": "lighted",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|7#7",
+   "lessonId": "g|sec-3|ict|en|7",
+   "format": "mcq",
+   "prompt": "In the NOT project, when the switch state is On the light image is",
+   "options": [
+    "non-lighted",
+    "lighted",
+    "flashing",
+    "undefined"
+   ],
+   "answer": "non-lighted",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|7#8",
+   "lessonId": "g|sec-3|ict|en|7",
+   "format": "mcq",
+   "prompt": "The third stage of the NOT project is",
+   "options": [
+    "the stage of writing the programming code",
+    "the designing stage",
+    "the implementation stage",
+    "the printing stage"
+   ],
+   "answer": "the stage of writing the programming code",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|7#9",
+   "lessonId": "g|sec-3|ict|en|7",
+   "format": "mcq",
+   "prompt": "The code of the NOT project is written for",
+   "options": [
+    "the two project objects",
+    "three objects",
+    "four objects",
+    "one object"
+   ],
+   "answer": "the two project objects",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|7#10",
+   "lessonId": "g|sec-3|ict|en|7",
+   "format": "mcq",
+   "prompt": "In the NOT project the light state changes according to",
+   "options": [
+    "the operating switch state when it is clicked",
+    "the printer state",
+    "the database size",
+    "the page colour"
+   ],
+   "answer": "the operating switch state when it is clicked",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|7#11",
+   "lessonId": "g|sec-3|ict|en|7",
+   "format": "blank",
+   "prompt": "The NOT project simulates the logic ______ gate",
+   "answer": "NOT",
+   "generated": true,
+   "sourcePage": 72,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|7#12",
+   "lessonId": "g|sec-3|ict|en|7",
+   "format": "blank",
+   "prompt": "In the NOT project, when the switch is Off the light image is ______",
+   "answer": "lighted",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|7#13",
+   "lessonId": "g|sec-3|ict|en|7",
+   "format": "mcq",
+   "prompt": "The NOT project simulates the logic NOT gate.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|7#14",
+   "lessonId": "g|sec-3|ict|en|7",
+   "format": "mcq",
+   "prompt": "In the NOT project the light is lighted when the switch is On.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|7#15",
+   "lessonId": "g|sec-3|ict|en|7",
+   "format": "mcq",
+   "prompt": "Graphic programs are used to design the circuit and light images.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|7#16",
+   "lessonId": "g|sec-3|ict|en|7",
+   "format": "mcq",
+   "prompt": "The NOT project is produced by using VB.NET.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 75,
    "source": "authored"
   },
   {
    "id": "g|sec-3|ict|en|8#1",
    "lessonId": "g|sec-3|ict|en|8",
    "format": "mcq",
-   "prompt": "In the PHP project of the NOT gate, the operating switch state is selected from:",
+   "prompt": "The NOT gate project in PHP is implemented through",
+   "options": [
+    "the internet browser screen",
+    "a printed page",
+    "the printer server",
+    "a database table"
+   ],
+   "answer": "the internet browser screen",
+   "generated": true,
+   "sourcePage": 79,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|8#2",
+   "lessonId": "g|sec-3|ict|en|8",
+   "format": "mcq",
+   "prompt": "The PHP NOT project depends on basics of",
+   "options": [
+    "HTML, Expression Web application and PHP language",
+    "VB.NET only",
+    "MySQL only",
+    "Apache only"
+   ],
+   "answer": "HTML, Expression Web application and PHP language",
+   "generated": true,
+   "sourcePage": 79,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|8#3",
+   "lessonId": "g|sec-3|ict|en|8",
+   "format": "mcq",
+   "prompt": "Expression Web application is used in the NOT project to",
+   "options": [
+    "create a static web page that helps design the user interface",
+    "run the server",
+    "print the page",
+    "create the database"
+   ],
+   "answer": "create a static web page that helps design the user interface",
+   "generated": true,
+   "sourcePage": 79,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|8#4",
+   "lessonId": "g|sec-3|ict|en|8",
+   "format": "mcq",
+   "prompt": "The operating switch state in the NOT project is selected from",
    "options": [
     "Select 1",
-    "Submit 1",
-    "Form1"
+    "Select 2",
+    "Button 1",
+    "PictureBox1"
    ],
    "answer": "Select 1",
    "generated": true,
@@ -468,26 +3071,95 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-3|ict|en|8#2",
+   "id": "g|sec-3|ict|en|8#5",
    "lessonId": "g|sec-3|ict|en|8",
-   "format": "blank",
-   "prompt": "In the NOT gate project on the browser window, the light image is shown at the ______ of the selecting state.",
-   "answer": "opposite",
+   "format": "mcq",
+   "prompt": "In the PHP NOT project, by pressing the connect circuit switch the light image is shown",
+   "options": [
+    "opposite to the selecting state",
+    "the same as the selecting state",
+    "always lighted",
+    "always non-lighted"
+   ],
+   "answer": "opposite to the selecting state",
    "generated": true,
    "sourcePage": 80,
    "source": "authored"
   },
   {
-   "id": "g|sec-3|ict|en|8#3",
+   "id": "g|sec-3|ict|en|8#6",
    "lessonId": "g|sec-3|ict|en|8",
    "format": "mcq",
-   "prompt": "In the NOT circuit on the browser window, when the power switch is off the light is:",
+   "prompt": "The light image in the NOT project is displayed by pressing",
    "options": [
-    "lighted",
-    "non-lighted",
-    "removed from the page"
+    "Submit 1",
+    "Select 1",
+    "Form 1",
+    "PictureBox 1"
    ],
-   "answer": "lighted",
+   "answer": "Submit 1",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|8#7",
+   "lessonId": "g|sec-3|ict|en|8",
+   "format": "blank",
+   "prompt": "In the NOT project the switch state is selected from Select ______",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|8#8",
+   "lessonId": "g|sec-3|ict|en|8",
+   "format": "blank",
+   "prompt": "In the NOT project the light is shown opposite to the ______ state",
+   "answer": "selecting",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|8#9",
+   "lessonId": "g|sec-3|ict|en|8",
+   "format": "mcq",
+   "prompt": "The NOT project in PHP runs on the internet browser screen.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|8#10",
+   "lessonId": "g|sec-3|ict|en|8",
+   "format": "mcq",
+   "prompt": "In the NOT project the light image is the opposite of the selecting state.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|8#11",
+   "lessonId": "g|sec-3|ict|en|8",
+   "format": "mcq",
+   "prompt": "In the NOT project the switch state is selected from Select 2.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
    "generated": true,
    "sourcePage": 80,
    "source": "authored"
@@ -495,9 +3167,157 @@
   {
    "id": "g|sec-3|ict|en|9#1",
    "lessonId": "g|sec-3|ict|en|9",
+   "format": "mcq",
+   "prompt": "Taking any decision in life depends on",
+   "options": [
+    "the possible inputs and the required outputs",
+    "the price of the gate",
+    "the colour of the circuit",
+    "the size of the screen"
+   ],
+   "answer": "the possible inputs and the required outputs",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|9#2",
+   "lessonId": "g|sec-3|ict|en|9",
+   "format": "mcq",
+   "prompt": "The selection of the appropriate gate for a decision depends on",
+   "options": [
+    "the logic gate type that is appropriate to the decision kind",
+    "the number of students",
+    "the type of printer",
+    "the speed of the internet"
+   ],
+   "answer": "the logic gate type that is appropriate to the decision kind",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|9#3",
+   "lessonId": "g|sec-3|ict|en|9",
+   "format": "mcq",
+   "prompt": "The behaviour in life decision taking is enormously similar to",
+   "options": [
+    "the logic gate idea",
+    "the printing process",
+    "the database design",
+    "the network cabling"
+   ],
+   "answer": "the logic gate idea",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|9#4",
+   "lessonId": "g|sec-3|ict|en|9",
+   "format": "mcq",
+   "prompt": "Logic gates can be considered a method of",
+   "options": [
+    "thinking and a life style that we can practise",
+    "printing documents",
+    "storing data only",
+    "designing images only"
+   ],
+   "answer": "thinking and a life style that we can practise",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|9#5",
+   "lessonId": "g|sec-3|ict|en|9",
+   "format": "mcq",
+   "prompt": "In solving a problem by logic gates we first examine the problem depending on",
+   "options": [
+    "the possible inputs and the required outputs",
+    "the colour of the page",
+    "the type of the browser",
+    "the size of the printer"
+   ],
+   "answer": "the possible inputs and the required outputs",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|9#6",
+   "lessonId": "g|sec-3|ict|en|9",
+   "format": "mcq",
+   "prompt": "To solve a problem with logic gates we must select",
+   "options": [
+    "the appropriate logic gate",
+    "any gate at random",
+    "no gate",
+    "the most expensive gate"
+   ],
+   "answer": "the appropriate logic gate",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|9#7",
+   "lessonId": "g|sec-3|ict|en|9",
    "format": "blank",
-   "prompt": "The project of the NOT gate simulation on the web page is produced by employing ______ code.",
-   "answer": "PHP",
+   "prompt": "Taking a decision depends on the possible inputs and the required ______",
+   "answer": "outputs",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|9#8",
+   "lessonId": "g|sec-3|ict|en|9",
+   "format": "blank",
+   "prompt": "Logic gates can be used as a method of ______ in life decisions",
+   "answer": "thinking",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|9#9",
+   "lessonId": "g|sec-3|ict|en|9",
+   "format": "mcq",
+   "prompt": "Life decision taking is similar to the logic gate idea.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|9#10",
+   "lessonId": "g|sec-3|ict|en|9",
+   "format": "mcq",
+   "prompt": "Any gate can be used for any decision without thinking.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|ict|en|9#11",
+   "lessonId": "g|sec-3|ict|en|9",
+   "format": "mcq",
+   "prompt": "Logic gates can be employed in life decision taking.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
    "generated": true,
    "sourcePage": 82,
    "source": "authored"
@@ -507,52 +3327,52 @@
   {
    "lessonId": "g|sec-3|ict|en|0",
    "title": "First subject: The logic AND gate",
-   "count": 8
+   "count": 41
   },
   {
    "lessonId": "g|sec-3|ict|en|1",
    "title": "Second subject: Producing a project of the logic gate simulation AND by using visual basic.net",
-   "count": 5
+   "count": 37
   },
   {
    "lessonId": "g|sec-3|ict|en|2",
    "title": "Third subject: Producing a project of the logic AND gate simulation by using PHP",
-   "count": 4
+   "count": 24
   },
   {
    "lessonId": "g|sec-3|ict|en|3",
    "title": "Forth subject: The logic OR gate",
-   "count": 4
+   "count": 24
   },
   {
    "lessonId": "g|sec-3|ict|en|4",
    "title": "Fifth subject: Producing a project of the logic OR gate simulation",
-   "count": 3
+   "count": 25
   },
   {
    "lessonId": "g|sec-3|ict|en|5",
    "title": "Sixth subject: Producing a project of the logic gate OR simulation by PHP language",
-   "count": 3
+   "count": 15
   },
   {
    "lessonId": "g|sec-3|ict|en|6",
    "title": "Sevens subject: The logic NOT gate",
-   "count": 5
+   "count": 22
   },
   {
    "lessonId": "g|sec-3|ict|en|7",
    "title": "Eighth subject: Producing a project of the logic NOT gate simulation",
-   "count": 3
+   "count": 16
   },
   {
    "lessonId": "g|sec-3|ict|en|8",
    "title": "Ninth subject: Producing a project of the logic NOT gate simulation by PHP language",
-   "count": 3
+   "count": 11
   },
   {
    "lessonId": "g|sec-3|ict|en|9",
    "title": "Tenth subject: Employing the logic gates in taking life decisions",
-   "count": 1
+   "count": 11
   }
  ],
  "lessons": [
