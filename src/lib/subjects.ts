@@ -102,6 +102,24 @@ export const systemLabel = (code: string, isArabic: boolean): string => {
   return isArabic ? item.ar : item.en;
 };
 
+const LANGUAGE_LABELS: Record<string, { ar: string; en: string }> = {
+  ar: { ar: 'عربي', en: 'Arabic' },
+  en: { ar: 'إنجليزي', en: 'English' },
+  fr: { ar: 'فرنسي', en: 'French' }
+};
+
+/**
+ * لغة نسخ البنك (الحقل التاني في `bookKey` بعد المادة).
+ * `any`/غير معروف → نص فاضي: البنك «بلا لغة محددة» مالوش شارة، والشارات
+ * بتظهر جنب نسخ ar/en/fr عشان نسختي الكيمياء (عربي + إنجليزي) ما يتبعوش
+ * لبعض في نفس القايمة — زرار كان ناقص في تعديل الأسئلة وشاشة طالب.
+ */
+export const languageLabel = (code: string, isArabic: boolean): string => {
+  const item = LANGUAGE_LABELS[code];
+  if (!item) return '';
+  return isArabic ? item.ar : item.en;
+};
+
 /** كل المواد اللي عندها بنوك فعلاً، بترتيب أبجدي بالاسم العربي */
 export const subjectOptions = (bookKeys: string[]): string[] => {
   const seen = new Set<string>();

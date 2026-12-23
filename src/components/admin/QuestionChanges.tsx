@@ -3,7 +3,7 @@ import { RotateCcw } from 'lucide-react';
 import { Button } from '../ui/button';
 import { fetchChangesSince, revertChange } from '../../lib/questionReviews';
 import type { ActorRole, QuestionChange } from '../../lib/reviewMerge';
-import { bookParts, subjectLabel, systemLabel } from '../../lib/subjects';
+import { bookParts, subjectLabel, systemLabel, languageLabel } from '../../lib/subjects';
 import { ACADEMIC_STAGES } from '../../data/academicStages';
 import { ReviewProgress } from './ReviewProgress';
 
@@ -211,6 +211,12 @@ export const QuestionChanges: React.FC<QuestionChangesProps> = ({
                   {stageLabel ? (isArabic ? stageLabel.labelAr : stageLabel.labelEn) : parts.stage}
                   {' · '}
                   {systemLabel(parts.system, isArabic)}
+                  {languageLabel(parts.language, isArabic) && (
+                    <>
+                      {' · '}
+                      {languageLabel(parts.language, isArabic)}
+                    </>
+                  )}
                 </p>
 
                 {change.after && (

@@ -6,7 +6,7 @@ import { applyReviews } from '../../lib/reviewMerge';
 import { analyzeBankQuestions, orderQueueByQuality, type LessonQuality } from '../../lib/questionQuality';
 import { lessonViews, type BankMeta, type LessonView, type Manifest } from '../../lib/questionIndex';
 import { ACADEMIC_STAGES } from '../../data/academicStages';
-import { bookParts, subjectLabel, systemLabel } from '../../lib/subjects';
+import { bookParts, subjectLabel, systemLabel, languageLabel } from '../../lib/subjects';
 import { getTeacherProfile, type TeacherProfile } from '../../lib/teachersService';
 import { fetchBookReviews } from '../../lib/questionReviews';
 import type { QuestionReview } from '../../lib/reviewMerge';
@@ -54,6 +54,7 @@ export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({
   const [attempt, setAttempt] = useState(0);
   const [stage, setStage] = useState('all');
   const [system, setSystem] = useState('all');
+  const [language, setLanguage] = useState('all');
   const [search, setSearch] = useState('');
   const [openBank, setOpenBank] = useState<BankMeta | null>(null);
   const [openLesson, setOpenLesson] = useState<LessonView | null>(null);
@@ -152,8 +153,9 @@ export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({
       if (!adminMode && myStages.length > 0 && !myStages.includes(parts.stage)) return false;
       if (stage !== 'all' && parts.stage !== stage) return false;
       if (system !== 'all' && parts.system !== system) return false;
+      if (language !== 'all' && parts.language !== language) return false;
       if (!term) return true;
-      const haystack = `${subjectLabel(parts.subject, isArabic)} ${parts.subject} ${bank.bookKey}`.toLowerCase();
+      const haystack = `${subjectLabel(parts.subject, isArabic)} ${parts.subject} ${languageLabel(parts.language, isArabic)} ${parts.language} ${bank.bookKey}`.toLowerCase();
       return haystack.includes(term.toLowerCase());
     }).sort((a, b) => {
       const partsA = bookParts(a.bookKey);
@@ -163,7 +165,7 @@ export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({
       if (stageA !== stageB) return stageA - stageB;
       return subjectLabel(partsA.subject, isArabic).localeCompare(subjectLabel(partsB.subject, isArabic), 'ar');
     });
-  }, [manifest, mySubjects, myStages, adminMode, stage, system, search, isArabic]);
+  }, [manifest, mySubjects, myStages, adminMode, stage, system, language, search, isArabic]);
 
   // إشارات جودة الكتاب: بنك الكتاب المفتوح بس (نفس البنك اللي شاشة الدرس
   // هتحتاجه وبيتكاش)، بعد تعديلات المدرسين. الإشارات عن الأسئلة نفسها
@@ -355,6 +357,12 @@ export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({
                 {subjectLabel(bookParts(openBank.bookKey).subject, isArabic)}
                 {' · '}
                 {systemLabel(bookParts(openBank.bookKey).system, isArabic)}
+                {languageLabel(bookParts(openBank.bookKey).language, isArabic) && (
+                  <>
+                    {' · '}
+                    {languageLabel(bookParts(openBank.bookKey).language, isArabic)}
+                  </>
+                )}
               </p>
             </div>
 
@@ -581,7 +589,7 @@ export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({
           </div>
         ) : (
           <div className="space-y-2">
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
+            <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-2">
               <div>
                 <label htmlFor="teacher-stage" className="block text-[11px] font-bold text-slate-700 mb-1">
                   {isArabic ? 'المرحلة' : 'Stage'}
@@ -617,6 +625,22 @@ export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({
                   <option value="g">{systemLabel('g', isArabic)}</option>
                   <option value="b">{systemLabel('b', isArabic)}</option>
                   <option value="a">{systemLabel('a', isArabic)}</option>
+                </select>
+              </div>
+              <div>
+                <label htmlFor="teacher-language" className="block text-[11px] font-bold text-slate-700 mb-1">
+                  {isArabic ? 'اللغة' : 'Language'}
+                </label>
+                <select
+                  id="teacher-language"
+                  value={language}
+                  onChange={event => setLanguage(event.target.value)}
+                  className="w-full min-h-[44px] rounded-xl border border-line bg-surface-raised px-3 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
+                >
+                  <option value="all">{isArabic ? 'كل اللغات' : 'All languages'}</option>
+                  <option value="ar">{languageLabel('ar', isArabic)}</option>
+                  <option value="en">{languageLabel('en', isArabic)}</option>
+                  <option value="fr">{languageLabel('fr', isArabic)}</option>
                 </select>
               </div>
               <div>
@@ -685,6 +709,12 @@ export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({
                           {stageLabel ? (isArabic ? stageLabel.labelAr : stageLabel.labelEn) : parts.stage}
                           {' · '}
                           {systemLabel(parts.system, isArabic)}
+                          {languageLabel(parts.language, isArabic) && (
+                            <>
+                              {' · '}
+                              {languageLabel(parts.language, isArabic)}
+                            </>
+                          )}
                           {' · '}
                           {isArabic ? `${bank.questions} سؤال` : `${bank.questions} questions`}
                         </span>
