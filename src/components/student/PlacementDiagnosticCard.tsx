@@ -99,6 +99,7 @@ export const PlacementDiagnosticCard: React.FC<Props> = ({
         ? banksForStudent(manifestQuery.data.banks, {
             stageId: student.curriculumStageId,
             system: student.academicPath?.system ?? null,
+            languageTrack: student.academicPath?.languageTrack ?? null,
             secondLanguage: student.academicPath?.secondLanguage ?? null,
             bacTrack: student.academicPath?.bacTrack ?? null,
             religiousEducation: student.academicPath?.religiousEducation ?? null,
