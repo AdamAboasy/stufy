@@ -8,8 +8,8 @@
    "format": "mcq",
    "prompt": "Complète : Je vais ______ cinéma.",
    "options": [
-    "à le",
     "au",
+    "à le",
     "à la",
     "aux"
    ],
@@ -41,9 +41,9 @@
    "prompt": "Complète : Il revient ______ lycée.",
    "options": [
     "de le",
-    "du",
     "de la",
-    "des"
+    "des",
+    "du"
    ],
    "answer": "du",
    "generated": true,
@@ -56,8 +56,8 @@
    "format": "mcq",
    "prompt": "Complète : Elle sort ______ bibliothèques.",
    "options": [
-    "des",
     "de les",
+    "des",
     "du",
     "de la"
    ],
@@ -73,8 +73,8 @@
    "prompt": "Le premier jour de la semaine est :",
    "options": [
     "le deuxième",
-    "le premier",
     "le troisième",
+    "le premier",
     "le dernier"
    ],
    "answer": "le premier",
@@ -90,8 +90,8 @@
    "options": [
     "acteure",
     "acteuse",
-    "acteurette",
-    "actrice"
+    "actrice",
+    "acteurette"
    ],
    "answer": "actrice",
    "generated": true,
@@ -105,8 +105,8 @@
    "prompt": "Le féminin de professeur est :",
    "options": [
     "professoresse",
-    "professeure",
     "professrice",
+    "professeure",
     "professeuse"
    ],
    "answer": "professeure",
@@ -136,10 +136,10 @@
    "format": "mcq",
    "prompt": "Complète : Ils ______ le bus.",
    "options": [
+    "prennent",
     "prend",
     "prenons",
-    "prenez",
-    "prennent"
+    "prenez"
    ],
    "answer": "prennent",
    "generated": true,
@@ -152,8 +152,8 @@
    "format": "mcq",
    "prompt": "La forme négative de l'impératif est :",
    "options": [
-    "Prends pas ton vélo.",
     "Ne prends pas ton vélo.",
+    "Prends pas ton vélo.",
     "Tu ne prends pas ton vélo.",
     "Prends ne pas ton vélo."
    ],
@@ -258,9 +258,9 @@
    "format": "mcq",
    "prompt": "Quand il y a du soleil et il fait chaud, c'est :",
    "options": [
-    "l'été",
     "l'hiver",
     "l'automne",
+    "l'été",
     "le printemps"
    ],
    "answer": "l'été",
@@ -275,9 +275,9 @@
    "prompt": "On dit : j'habite ______ France.",
    "options": [
     "au",
-    "en",
     "aux",
-    "à"
+    "à",
+    "en"
    ],
    "answer": "en",
    "generated": true,
@@ -291,9 +291,9 @@
    "prompt": "On dit : j'habite ______ Maroc.",
    "options": [
     "en",
+    "au",
     "aux",
-    "à",
-    "au"
+    "à"
    ],
    "answer": "au",
    "generated": true,
@@ -307,9 +307,9 @@
    "prompt": "On dit : j'habite ______ États-Unis.",
    "options": [
     "au",
-    "aux",
     "en",
-    "à"
+    "à",
+    "aux"
    ],
    "answer": "aux",
    "generated": true,
@@ -322,9 +322,9 @@
    "format": "mcq",
    "prompt": "On dit : j'habite ______ Alexandrie.",
    "options": [
+    "à",
     "en",
     "au",
-    "à",
     "aux"
    ],
    "answer": "à",
@@ -340,8 +340,8 @@
    "options": [
     "vient",
     "venons",
-    "viens",
-    "venez"
+    "venez",
+    "viens"
    ],
    "answer": "viens",
    "generated": true,
@@ -370,8 +370,8 @@
    "format": "mcq",
    "prompt": "Complète : Nous allons ______ un film.",
    "options": [
-    "regarder",
     "regardons",
+    "regarder",
     "regardé",
     "regarde"
    ],
@@ -387,9 +387,9 @@
    "prompt": "On dit quand il pleut :",
    "options": [
     "il neige",
-    "il pleut",
     "il fait chaud",
-    "il y a du soleil"
+    "il y a du soleil",
+    "il pleut"
    ],
    "answer": "il pleut",
    "generated": true,
@@ -402,10 +402,10 @@
    "format": "mcq",
    "prompt": "Le cinéma est un lieu où on regarde :",
    "options": [
+    "des films",
     "des livres",
     "des médicaments",
-    "des bus",
-    "des films"
+    "des bus"
    ],
    "answer": "des films",
    "generated": true,
@@ -613,8 +613,8 @@
    "prompt": "L'impératif affirmatif de prendre avec tu est :",
    "options": [
     "Tu prends !",
-    "Prends !",
     "Prenons !",
+    "Prends !",
     "Prenez !"
    ],
    "answer": "Prends !",
@@ -645,8 +645,8 @@
    "prompt": "Complète : Ils ______ de Tunisie.",
    "options": [
     "vient",
-    "viennent",
     "venons",
+    "viennent",
     "venez"
    ],
    "answer": "viennent",
@@ -660,8 +660,8 @@
    "format": "mcq",
    "prompt": "Complète : Elle va ______ au parc.",
    "options": [
-    "aller",
     "va",
+    "aller",
     "allée",
     "vais"
    ],
@@ -773,10 +773,10 @@
    "format": "mcq",
    "prompt": "Complète : Il est ______ gentil.",
    "options": [
-    "très",
     "beaucoup",
     "trop de",
-    "plus"
+    "plus",
+    "très"
    ],
    "answer": "très",
    "generated": true,
@@ -789,10 +789,10 @@
    "format": "mcq",
    "prompt": "Complète : J'aime ______ le cinéma.",
    "options": [
+    "beaucoup",
     "très",
     "plus",
-    "aussi",
-    "beaucoup"
+    "aussi"
    ],
    "answer": "beaucoup",
    "generated": true,
@@ -805,9 +805,9 @@
    "format": "mcq",
    "prompt": "Complète : ______ robe est jolie.",
    "options": [
-    "Cette",
     "Ce",
     "Ces",
+    "Cette",
     "Cet"
    ],
    "answer": "Cette",
@@ -838,8 +838,8 @@
    "prompt": "Complète : Elle achète ces chaussures et elle ______ aime.",
    "options": [
     "le",
-    "les",
     "la",
+    "les",
     "lui"
    ],
    "answer": "les",
@@ -886,9 +886,9 @@
    "prompt": "Complète : Je ______ vouloir essayer cette veste.",
    "options": [
     "veux",
+    "voudrais",
     "veut",
-    "voulons",
-    "voudrais"
+    "voulons"
    ],
    "answer": "voudrais",
    "generated": true,
@@ -978,9 +978,9 @@
    "prompt": "Complète : Je ______ lève à sept heures.",
    "options": [
     "te",
+    "me",
     "se",
-    "me suis",
-    "me"
+    "me suis"
    ],
    "answer": "me",
    "generated": true,
@@ -1025,9 +1025,9 @@
    "format": "mcq",
    "prompt": "Complète : Elle est ______ que sa sœur.",
    "options": [
-    "plus grande",
     "plus grand",
     "la plus grande",
+    "plus grande",
     "grande plus"
    ],
    "answer": "plus grande",
@@ -1041,9 +1041,9 @@
    "format": "mcq",
    "prompt": "Le passé récent se forme avec le verbe venir de et :",
    "options": [
+    "l'infinitif",
     "le participe passé",
     "le présent",
-    "l'infinitif",
     "l'impératif"
    ],
    "answer": "l'infinitif",
@@ -1058,8 +1058,8 @@
    "prompt": "Complète : Je viens ______ finir mon travail.",
    "options": [
     "à",
-    "de",
     "d'",
+    "de",
     "en"
    ],
    "answer": "de",
@@ -1073,8 +1073,8 @@
    "format": "mcq",
    "prompt": "Complète : Elle ______ le thé.",
    "options": [
-    "préfére",
     "préfère",
+    "préfére",
     "préfèr",
     "préférer"
    ],
@@ -1090,9 +1090,9 @@
    "prompt": "Complète : Nous ______ à la maison.",
    "options": [
     "se reposons",
+    "nous reposons",
     "nous repose",
-    "reposons nous",
-    "nous reposons"
+    "reposons nous"
    ],
    "answer": "nous reposons",
    "generated": true,
@@ -1182,8 +1182,8 @@
    "prompt": "Complète : Bruno et Noémie sont sur le ______ devant le centre commercial.",
    "options": [
     "feu tricolore",
-    "autobus",
     "trottoir",
+    "autobus",
     "rue"
    ],
    "answer": "trottoir",
@@ -1197,9 +1197,9 @@
    "format": "mcq",
    "prompt": "Le camion est dans la ______ à droite du feu.",
    "options": [
+    "rue",
     "place",
     "trottoir",
-    "rue",
     "voiture"
    ],
    "answer": "rue",
@@ -1213,8 +1213,8 @@
    "format": "mcq",
    "prompt": "Pour indiquer la direction on dit : Tournez à ______ au troisième feu.",
    "options": [
-    "gauche",
     "gauchement",
+    "gauche",
     "gauches",
     "gauchir"
    ],
@@ -1230,9 +1230,9 @@
    "prompt": "On dit : Prends la première rue à ______ .",
    "options": [
     "droit",
+    "droite",
     "droites",
-    "droitiser",
-    "droite"
+    "droitiser"
    ],
    "answer": "droite",
    "generated": true,
@@ -1245,8 +1245,8 @@
    "format": "mcq",
    "prompt": "Le feu qui règle la circulation s'appelle le feu :",
    "options": [
-    "tricolore",
     "tricolore rouge",
+    "tricolore",
     "tricycle",
     "tricot"
    ],
@@ -1263,8 +1263,8 @@
    "options": [
     "marche",
     "marchez",
-    "marchent",
-    "marchons"
+    "marchons",
+    "marchent"
    ],
    "answer": "marchent",
    "generated": true,
@@ -1277,10 +1277,10 @@
    "format": "mcq",
    "prompt": "Complète : La voiture ______ à gauche.",
    "options": [
+    "tourne",
     "tournent",
     "tournez",
-    "tournons",
-    "tourne"
+    "tournons"
    ],
    "answer": "tourne",
    "generated": true,
@@ -1411,9 +1411,9 @@
    "format": "mcq",
    "prompt": "Complète : Le chat est ______ la table.",
    "options": [
+    "sur",
     "dans",
     "devant",
-    "sur",
     "entre"
    ],
    "answer": "sur",
@@ -1427,9 +1427,9 @@
    "format": "mcq",
    "prompt": "Complète : Le sac est ______ la chambre.",
    "options": [
+    "dans",
     "sur",
     "devant",
-    "dans",
     "sous"
    ],
    "answer": "dans",
@@ -1444,9 +1444,9 @@
    "prompt": "Complète : La voiture est ______ la maison.",
    "options": [
     "dans",
+    "devant",
     "sur",
-    "entre",
-    "devant"
+    "entre"
    ],
    "answer": "devant",
    "generated": true,
@@ -1476,9 +1476,9 @@
    "prompt": "Complète : Le stylo est ______ le cahier.",
    "options": [
     "sur",
+    "sous",
     "entre",
-    "devant",
-    "sous"
+    "devant"
    ],
    "answer": "sous",
    "generated": true,
@@ -1491,8 +1491,8 @@
    "format": "mcq",
    "prompt": "Le gymnase est à côté ______ cinéma.",
    "options": [
-    "de le",
     "du",
+    "de le",
     "de la",
     "des"
    ],
@@ -1507,10 +1507,10 @@
    "format": "mcq",
    "prompt": "Je vais ______ piscine.",
    "options": [
-    "à la",
     "au",
     "aux",
-    "à le"
+    "à le",
+    "à la"
    ],
    "answer": "à la",
    "generated": true,
@@ -1590,9 +1590,9 @@
    "prompt": "Complète : Je viens ______ arriver.",
    "options": [
     "de",
+    "d'",
     "à",
-    "du",
-    "d'"
+    "du"
    ],
    "answer": "d'",
    "generated": true,
@@ -1607,8 +1607,8 @@
    "options": [
     "d'",
     "du",
-    "de",
-    "à"
+    "à",
+    "de"
    ],
    "answer": "de",
    "generated": true,
@@ -1639,8 +1639,8 @@
    "options": [
     "moin",
     "plus moins",
-    "aussi peu",
-    "moins"
+    "moins",
+    "aussi peu"
    ],
    "answer": "moins",
    "generated": true,
@@ -1653,10 +1653,10 @@
    "format": "mcq",
    "prompt": "Complète : Tu ______ à sept heures.",
    "options": [
-    "te lèves",
     "se lèves",
     "te lève",
-    "me lèves"
+    "me lèves",
+    "te lèves"
    ],
    "answer": "te lèves",
    "generated": true,
@@ -1776,10 +1776,10 @@
    "format": "mcq",
    "prompt": "Le pluriel de l'adjectif blanc est :",
    "options": [
-    "blancs",
     "blanc",
     "blanches",
-    "blanx"
+    "blanx",
+    "blancs"
    ],
    "answer": "blancs",
    "generated": true,
@@ -1792,8 +1792,8 @@
    "format": "mcq",
    "prompt": "Complète : ______ chaussures sont belles.",
    "options": [
-    "Cette",
     "Ces",
+    "Cette",
     "Ce",
     "Cet"
    ],
@@ -1810,8 +1810,8 @@
    "options": [
     "met",
     "mettons",
-    "mettent",
-    "mets"
+    "mets",
+    "mettent"
    ],
    "answer": "mets",
    "generated": true,
@@ -1840,8 +1840,8 @@
    "format": "mcq",
    "prompt": "Pour demander la permission on dit : Est-ce que je ______ essayer ?",
    "options": [
-    "peux",
     "peut",
+    "peux",
     "pouvons",
     "pouvez"
    ],
@@ -1856,9 +1856,9 @@
    "format": "mcq",
    "prompt": "Complète : Elle ______ acheter une robe.",
    "options": [
+    "veut",
     "veux",
     "voulons",
-    "veut",
     "voulez"
    ],
    "answer": "veut",
@@ -1938,10 +1938,10 @@
    "format": "mcq",
    "prompt": "Complète : Je prends ces chaussures et je ______ mets.",
    "options": [
-    "les",
     "le",
     "la",
-    "lui"
+    "lui",
+    "les"
    ],
    "answer": "les",
    "generated": true,
@@ -1956,8 +1956,8 @@
    "options": [
     "le",
     "la",
-    "l'",
-    "les"
+    "les",
+    "l'"
    ],
    "answer": "l'",
    "generated": true,
@@ -1998,10 +1998,10 @@
    "format": "mcq",
    "prompt": "Complète : Nous allons ______ nos devoirs.",
    "options": [
+    "faire",
     "faisons",
     "fait",
-    "faites",
-    "faire"
+    "faites"
    ],
    "answer": "faire",
    "generated": true,
@@ -2014,9 +2014,9 @@
    "format": "mcq",
    "prompt": "Complète : Je vais ______ au cinéma.",
    "options": [
+    "aller",
     "vais",
     "allé",
-    "aller",
     "aille"
    ],
    "answer": "aller",
@@ -2255,8 +2255,8 @@
    "prompt": "Complète : En été, il ______ chaud.",
    "options": [
     "est",
-    "a",
     "fait",
+    "a",
     "faire"
    ],
    "answer": "fait",
@@ -2270,9 +2270,9 @@
    "format": "mcq",
    "prompt": "Complète : En hiver, il fait ______ .",
    "options": [
+    "froid",
     "chaud",
     "chaleur",
-    "froid",
     "froide"
    ],
    "answer": "froid",
@@ -2286,9 +2286,9 @@
    "format": "mcq",
    "prompt": "Complète : Aujourd'hui, il ______ du soleil.",
    "options": [
-    "y a",
     "est",
     "fait de",
+    "y a",
     "a y"
    ],
    "answer": "y a",
@@ -2318,9 +2318,9 @@
    "format": "mcq",
    "prompt": "Complète : En automne, il y a du ______ .",
    "options": [
-    "vent",
     "vents de plus",
     "vente",
+    "vent",
     "venter"
    ],
    "answer": "vent",
@@ -2350,8 +2350,8 @@
    "format": "mcq",
    "prompt": "Après l'hiver vient :",
    "options": [
-    "le printemps",
     "l'automne",
+    "le printemps",
     "l'été",
     "le décembre"
    ],
@@ -2367,9 +2367,9 @@
    "prompt": "Après l'été vient :",
    "options": [
     "le printemps",
+    "l'automne",
     "l'hiver",
-    "le septembre",
-    "l'automne"
+    "le septembre"
    ],
    "answer": "l'automne",
    "generated": true,
@@ -2382,9 +2382,9 @@
    "format": "mcq",
    "prompt": "Complète : J'habite ______ Le Caire.",
    "options": [
+    "au",
     "à",
     "en",
-    "au",
     "aux"
    ],
    "answer": "au",
@@ -2398,10 +2398,10 @@
    "format": "mcq",
    "prompt": "Complète : J'habite ______ Égypte.",
    "options": [
+    "en",
     "au",
     "à",
-    "aux",
-    "en"
+    "aux"
    ],
    "answer": "en",
    "generated": true,
@@ -2414,8 +2414,8 @@
    "format": "mcq",
    "prompt": "Complète : J'habite ______ France.",
    "options": [
-    "en",
     "au",
+    "en",
     "à",
     "aux"
    ],
@@ -2430,9 +2430,9 @@
    "format": "mcq",
    "prompt": "Complète : Il habite ______ Maroc.",
    "options": [
+    "au",
     "en",
     "à",
-    "au",
     "aux"
    ],
    "answer": "au",
@@ -2447,9 +2447,9 @@
    "prompt": "Complète : Elle habite ______ États-Unis.",
    "options": [
     "au",
-    "aux",
     "en",
-    "à"
+    "à",
+    "aux"
    ],
    "answer": "aux",
    "generated": true,
@@ -2464,8 +2464,8 @@
    "options": [
     "au",
     "à",
-    "en",
-    "aux"
+    "aux",
+    "en"
    ],
    "answer": "en",
    "generated": true,
@@ -2478,9 +2478,9 @@
    "format": "mcq",
    "prompt": "Complète : Je viens ______ Égypte.",
    "options": [
-    "d'",
     "de",
     "du",
+    "d'",
     "des"
    ],
    "answer": "d'",
@@ -2510,9 +2510,9 @@
    "format": "mcq",
    "prompt": "Complète : Elle vient ______ France.",
    "options": [
+    "de",
     "du",
     "des",
-    "de",
     "d'"
    ],
    "answer": "de",
@@ -2527,8 +2527,8 @@
    "prompt": "Complète : Le verbe venir : je ______ .",
    "options": [
     "vient",
-    "viens",
     "venons",
+    "viens",
     "venez"
    ],
    "answer": "viens",
@@ -2560,8 +2560,8 @@
    "options": [
     "viennent",
     "viens",
-    "venons",
-    "venez de plus"
+    "venez de plus",
+    "venons"
    ],
    "answer": "venons",
    "generated": true,
@@ -2591,9 +2591,9 @@
    "prompt": "La nationalité de la France est :",
    "options": [
     "françai",
+    "français",
     "française de plus",
-    "franceais",
-    "français"
+    "franceais"
    ],
    "answer": "français",
    "generated": true,
@@ -2608,8 +2608,8 @@
    "options": [
     "italien de plus",
     "italiane",
-    "italiquien",
-    "italien"
+    "italien",
+    "italiquien"
    ],
    "answer": "italien",
    "generated": true,
@@ -2640,8 +2640,8 @@
    "options": [
     "italiene",
     "italien",
-    "italianne",
-    "italienne"
+    "italienne",
+    "italianne"
    ],
    "answer": "italienne",
    "generated": true,
@@ -2656,8 +2656,8 @@
    "options": [
     "va",
     "vais de plus",
-    "aller",
-    "vais"
+    "vais",
+    "aller"
    ],
    "answer": "vais",
    "generated": true,
@@ -2671,9 +2671,9 @@
    "prompt": "Complète : Nous allons ______ au cinéma.",
    "options": [
     "allons",
-    "aller",
     "allé",
-    "va"
+    "va",
+    "aller"
    ],
    "answer": "aller",
    "generated": true,
@@ -2687,9 +2687,9 @@
    "prompt": "Complète : Il ______ pleuvoir demain.",
    "options": [
     "vais",
-    "va",
     "aller",
-    "va de plus"
+    "va de plus",
+    "va"
    ],
    "answer": "va",
    "generated": true,
@@ -2702,10 +2702,10 @@
    "format": "mcq",
    "prompt": "Complète : La semaine ______ , je vais partir.",
    "options": [
+    "prochaine",
     "prochain",
     "prochaines",
-    "prochainement",
-    "prochaine"
+    "prochainement"
    ],
    "answer": "prochaine",
    "generated": true,
@@ -2720,8 +2720,8 @@
    "options": [
     "Ce soir de plus",
     "Cette soir",
-    "Ce soir",
-    "Cet soir"
+    "Cet soir",
+    "Ce soir"
    ],
    "answer": "Ce soir",
    "generated": true,
@@ -2734,8 +2734,8 @@
    "format": "mcq",
    "prompt": "Complète : Pour voir des animaux, je vais ______ .",
    "options": [
-    "à le zoo",
     "au zoo",
+    "à le zoo",
     "au zoos",
     "à la zoo"
    ],
@@ -2750,8 +2750,8 @@
    "format": "mcq",
    "prompt": "Complète : Pour nager, je vais ______ .",
    "options": [
-    "au piscine",
     "à la piscine",
+    "au piscine",
     "à le piscine",
     "aux piscine"
    ],
@@ -2768,8 +2768,8 @@
    "options": [
     "au gare",
     "à le gare",
-    "aux gare",
-    "à la gare"
+    "à la gare",
+    "aux gare"
    ],
    "answer": "à la gare",
    "generated": true,
@@ -2783,9 +2783,9 @@
    "prompt": "Complète : Pour lire un roman, je vais ______ .",
    "options": [
     "au bibliothèque",
-    "à la bibliothèque",
     "à le bibliothèque",
-    "aux bibliothèque"
+    "aux bibliothèque",
+    "à la bibliothèque"
    ],
    "answer": "à la bibliothèque",
    "generated": true,
@@ -2798,9 +2798,9 @@
    "format": "mcq",
    "prompt": "Complète : Pour manger avec mes parents, je vais ______ .",
    "options": [
-    "au restaurant",
     "à le restaurant",
     "à la restaurant",
+    "au restaurant",
     "aux restaurant"
    ],
    "answer": "au restaurant",
@@ -2816,8 +2816,8 @@
    "options": [
     "le forêt",
     "les forêt",
-    "la forêt",
-    "aux forêt"
+    "aux forêt",
+    "la forêt"
    ],
    "answer": "la forêt",
    "generated": true,
@@ -2832,8 +2832,8 @@
    "options": [
     "océane",
     "océans",
-    "océan",
-    "océanique"
+    "océanique",
+    "océan"
    ],
    "answer": "océan",
    "generated": true,
@@ -2846,8 +2846,8 @@
    "format": "mcq",
    "prompt": "Complète : Le Nil est un ______ .",
    "options": [
-    "rivière de plus",
     "fleuve",
+    "rivière de plus",
     "fleuve de plus",
     "flotte"
    ],
@@ -3088,8 +3088,8 @@
    "format": "mcq",
    "prompt": "Complète : La ______ est le lieu où l'on emprunte des livres.",
    "options": [
-    "boulangerie",
     "bibliothèque",
+    "boulangerie",
     "pharmacie",
     "gare"
    ],
@@ -3104,10 +3104,10 @@
    "format": "mcq",
    "prompt": "Complète : On achète du pain à la ______ .",
    "options": [
-    "boulangerie",
     "bibliothèque",
     "gare",
-    "poste"
+    "poste",
+    "boulangerie"
    ],
    "answer": "boulangerie",
    "generated": true,
@@ -3138,8 +3138,8 @@
    "options": [
     "vas",
     "aller",
-    "allé",
-    "va"
+    "va",
+    "allé"
    ],
    "answer": "va",
    "generated": true,
@@ -3152,10 +3152,10 @@
    "format": "mcq",
    "prompt": "Complète : Tournez ______ droite au feu.",
    "options": [
-    "à",
     "en",
     "de",
-    "sur"
+    "sur",
+    "à"
    ],
    "answer": "à",
    "generated": true,
@@ -3168,9 +3168,9 @@
    "format": "mcq",
    "prompt": "Complète : La pharmacie est ______ de la banque.",
    "options": [
-    "en face",
     "en face à",
     "enface de la de",
+    "en face",
     "face en"
    ],
    "answer": "en face",
@@ -3185,9 +3185,9 @@
    "prompt": "Le métier de la personne qui soigne les malades est:",
    "options": [
     "boulanger",
+    "médecin",
     "facteur",
-    "acteur",
-    "médecin"
+    "acteur"
    ],
    "answer": "médecin",
    "generated": true,
@@ -3200,9 +3200,9 @@
    "format": "mcq",
    "prompt": "Le métier de la personne qui apporte les lettres est:",
    "options": [
-    "facteur",
     "médecin",
     "boulanger",
+    "facteur",
     "professeur"
    ],
    "answer": "facteur",
@@ -3265,8 +3265,8 @@
    "prompt": "Complète : Elle porte une ______ rouge.",
    "options": [
     "robes",
-    "robe",
     "robs",
+    "robe",
     "robé"
    ],
    "answer": "robe",
@@ -3281,9 +3281,9 @@
    "prompt": "Complète : Il porte un ______ bleu.",
    "options": [
     "pantalons",
+    "pantalon",
     "pantalonne",
-    "pantalonné",
-    "pantalon"
+    "pantalonné"
    ],
    "answer": "pantalon",
    "generated": true,
@@ -3314,8 +3314,8 @@
    "options": [
     "ce",
     "ces",
-    "cette",
-    "cet"
+    "cet",
+    "cette"
    ],
    "answer": "cette",
    "generated": true,
@@ -3328,10 +3328,10 @@
    "format": "mcq",
    "prompt": "Complète : Ce manteau est en ______ .",
    "options": [
+    "laine",
     "laines",
     "lainé",
-    "lainer",
-    "laine"
+    "lainer"
    ],
    "answer": "laine",
    "generated": true,
@@ -3346,8 +3346,8 @@
    "options": [
     "cher de plus",
     "chers",
-    "bon marché",
-    "chère"
+    "chère",
+    "bon marché"
    ],
    "answer": "bon marché",
    "generated": true,
@@ -3408,10 +3408,10 @@
    "format": "mcq",
    "prompt": "Complète : Je ______ couche à dix heures.",
    "options": [
-    "me",
     "te",
     "se",
-    "me de plus"
+    "me de plus",
+    "me"
    ],
    "answer": "me",
    "generated": true,
@@ -3442,8 +3442,8 @@
    "options": [
     "vous",
     "se",
-    "me",
-    "nous"
+    "nous",
+    "me"
    ],
    "answer": "nous",
    "generated": true,
@@ -3456,9 +3456,9 @@
    "format": "mcq",
    "prompt": "Complète : La chambre est ______ le salon.",
    "options": [
+    "à côté du",
     "à côté de le",
     "à coté du",
-    "à côté du",
     "au côté de"
    ],
    "answer": "à côté du",
@@ -3553,8 +3553,8 @@
    "prompt": "Complète : Il fait ______ en automne.",
    "options": [
     "du vents",
-    "du vent",
     "des vent",
+    "du vent",
     "le vent de plus"
    ],
    "answer": "du vent",
@@ -3570,8 +3570,8 @@
    "options": [
     "À le",
     "En le",
-    "Au",
-    "Aux"
+    "Aux",
+    "Au"
    ],
    "answer": "Au",
    "generated": true,
@@ -3584,8 +3584,8 @@
    "format": "mcq",
    "prompt": "Complète : Elle habite ______ Espagne.",
    "options": [
-    "au",
     "en",
+    "au",
     "aux",
     "à"
    ],
@@ -3600,8 +3600,8 @@
    "format": "mcq",
    "prompt": "Complète : Nous habitons ______ Maroc.",
    "options": [
-    "au",
     "en",
+    "au",
     "à",
     "aux"
    ],
@@ -3632,10 +3632,10 @@
    "format": "mcq",
    "prompt": "La nationalité d'un habitant du Maroc est:",
    "options": [
-    "marocain",
     "marocaine de plus",
     "maroquin",
-    "marocains"
+    "marocains",
+    "marocain"
    ],
    "answer": "marocain",
    "generated": true,
@@ -3714,8 +3714,8 @@
    "options": [
     "allez",
     "vont",
-    "allons",
-    "vais"
+    "vais",
+    "allons"
    ],
    "answer": "allons",
    "generated": true,
@@ -3730,8 +3730,8 @@
    "options": [
     "apprend",
     "apprenez",
-    "apprennent",
-    "apprends"
+    "apprends",
+    "apprennent"
    ],
    "answer": "apprennent",
    "generated": true,
@@ -3785,33 +3785,669 @@
    "generated": true,
    "sourcePage": 74,
    "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#49-b1",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "Complète : Je ______ au marché le samedi.",
+   "options": [
+    "vais",
+    "va",
+    "allez",
+    "vont"
+   ],
+   "answer": "vais",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#50",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "Complète : Il ______ ses devoirs le soir.",
+   "options": [
+    "fais",
+    "fait",
+    "faites",
+    "font"
+   ],
+   "answer": "fait",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#51",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "Complète : Nous ______ le bus à sept heures.",
+   "options": [
+    "prend",
+    "prenez",
+    "prennent",
+    "prenons"
+   ],
+   "answer": "prenons",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#52",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "Complète : Ils ______ de Paris.",
+   "options": [
+    "vient",
+    "viennent",
+    "venons",
+    "venez"
+   ],
+   "answer": "viennent",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#53",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "Complète : Je ne ______ pas de café le soir.",
+   "options": [
+    "boit",
+    "bois",
+    "buvez",
+    "boivent"
+   ],
+   "answer": "bois",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#54",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "On dit : je vais au marché le samedi.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#55",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "On dit : je va au marché le samedi.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#56",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "On dit : ils viennent de Paris.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#57",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "blank",
+   "prompt": "Complète : Nous ______ le bus à sept heures.",
+   "answer": "prenons",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#58",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "blank",
+   "prompt": "Complète : Ils ______ de Paris.",
+   "answer": "viennent",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#59",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "Complète : Le musée est ______ du parc.",
+   "options": [
+    "à côté de le",
+    "à coté",
+    "au côté",
+    "à côté"
+   ],
+   "answer": "à côté",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#60",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "Complète : ______ la première rue à droite.",
+   "options": [
+    "Prend",
+    "Prendre",
+    "Prenons",
+    "Prenez"
+   ],
+   "answer": "Prenez",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#61",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "Complète : La poste est ______ la banque et l'école.",
+   "options": [
+    "entre de",
+    "entra",
+    "entre",
+    "entre à"
+   ],
+   "answer": "entre",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#62",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "Le métier de la personne qui enseigne est:",
+   "options": [
+    "médecin",
+    "professeur",
+    "boulanger",
+    "facteur"
+   ],
+   "answer": "professeur",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#63",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "On dit : le musée est à côté du parc.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#64",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "On dit : le musée est à côté de le parc.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#65",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "mcq",
+   "prompt": "On dit : prenez la première rue à droite.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#66",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "blank",
+   "prompt": "Complète : La poste est ______ la banque et l'école.",
+   "answer": "entre",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|1#67",
+   "lessonId": "g|sec-2|second-french|any|1",
+   "format": "blank",
+   "prompt": "Le métier de la personne qui enseigne est ______ .",
+   "answer": "professeur",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#47",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "Complète : Elle achète une ______ pour l'hiver.",
+   "options": [
+    "écharpes",
+    "écharpé",
+    "écharpe",
+    "écharper"
+   ],
+   "answer": "écharpe",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#48",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "Complète : Ces bottes sont très ______ .",
+   "options": [
+    "belle",
+    "belles",
+    "beau",
+    "beaux de plus"
+   ],
+   "answer": "belles",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#49",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "Complète : Je cherche une chemise ______ coton.",
+   "options": [
+    "de",
+    "à",
+    "en",
+    "du"
+   ],
+   "answer": "en",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#50",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "On dit : je cherche une chemise en coton.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#51",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "mcq",
+   "prompt": "On dit : je cherche une chemise de coton.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|2#52",
+   "lessonId": "g|sec-2|second-french|any|2",
+   "format": "blank",
+   "prompt": "Complète : Elle achète une ______ pour l'hiver.",
+   "answer": "écharpe",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#43",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "mcq",
+   "prompt": "Complète : Il ______ endort à dix heures.",
+   "options": [
+    "se",
+    "s'",
+    "me",
+    "te"
+   ],
+   "answer": "s'",
+   "generated": true,
+   "sourcePage": 100,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#44",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "mcq",
+   "prompt": "Complète : Le tapis est ______ la table.",
+   "options": [
+    "sous de",
+    "sous",
+    "sou",
+    "sous la de"
+   ],
+   "answer": "sous",
+   "generated": true,
+   "sourcePage": 100,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#45",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "mcq",
+   "prompt": "Complète : Ma chambre est plus petite ______ la tienne.",
+   "options": [
+    "que",
+    "de",
+    "comme",
+    "de que"
+   ],
+   "answer": "que",
+   "generated": true,
+   "sourcePage": 100,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#46",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "mcq",
+   "prompt": "On dit : il s'endort à dix heures.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 100,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#47",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "mcq",
+   "prompt": "On dit : il se endort à dix heures.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 100,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|3#48",
+   "lessonId": "g|sec-2|second-french|any|3",
+   "format": "blank",
+   "prompt": "Complète : Il ______ endort à dix heures.",
+   "answer": "s'",
+   "generated": true,
+   "sourcePage": 100,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#66",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : En hiver, il ______ souvent.",
+   "options": [
+    "neiges",
+    "neige",
+    "neiger",
+    "neigé"
+   ],
+   "answer": "neige",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#67",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Nous allons ______ Paris l'été prochain.",
+   "options": [
+    "au",
+    "en",
+    "à",
+    "aux"
+   ],
+   "answer": "à",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#68",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Elle vient ______ Italie.",
+   "options": [
+    "d'",
+    "de",
+    "du",
+    "des"
+   ],
+   "answer": "d'",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#69",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Il fait ______ en été au Caire.",
+   "options": [
+    "très chaleur",
+    "très chaud",
+    "beaucoup chaud",
+    "très chaude"
+   ],
+   "answer": "très chaud",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#70",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "On dit : en hiver, il neige souvent.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#71",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "On dit : il fait beaucoup chaud en été.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#72",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "On dit : elle vient d'Italie.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#73",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "blank",
+   "prompt": "Complète : En hiver, il ______ souvent.",
+   "answer": "neige",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#74",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "blank",
+   "prompt": "Complète : Elle vient ______ Italie.",
+   "answer": "d'",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#59",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "Complète : ______ heure est-il ?",
+   "options": [
+    "Quel",
+    "Quels",
+    "Quelle",
+    "Quelles de plus"
+   ],
+   "answer": "Quelle",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#60",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "Complète : Il est sept heures ______ matin.",
+   "options": [
+    "de",
+    "le",
+    "du",
+    "au"
+   ],
+   "answer": "du",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#61",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "On dit : quelle heure est-il ?",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#62",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "mcq",
+   "prompt": "On dit : quel heure est-il ?",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|0#63",
+   "lessonId": "g|sec-2|second-french|any|0",
+   "format": "blank",
+   "prompt": "Complète : Il est sept heures ______ matin.",
+   "answer": "du",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
   }
  ],
  "perLesson": [
   {
    "lessonId": "g|sec-2|second-french|any|0",
    "title": "Unité 0 : Révisions (prépositions de lieu, articles contractés, ordinaux, professions, prendre/faire, impératif)",
-   "count": 48
+   "count": 63
   },
   {
    "lessonId": "g|sec-2|second-french|any|1",
    "title": "Unité 1 : Le Club des citadins (la ville, les itinéraires, les professions, la météo, habiter à/en/au, venir, futur proche)",
-   "count": 58
+   "count": 67
   },
   {
    "lessonId": "g|sec-2|second-french|any|2",
    "title": "Unité 3 : Le Club des lookés (vêtements, couleurs, très/beaucoup, adjectifs démonstratifs, pronoms COD, essayer/acheter/mettre, vouloir/pouvoir)",
-   "count": 46
+   "count": 52
   },
   {
    "lessonId": "g|sec-2|second-french|any|3",
    "title": "Unité 4 : Le Club des décorateurs (la maison, verbes pronominaux, comparatif, impératif, passé récent, préférer)",
-   "count": 42
+   "count": 48
   },
   {
    "lessonId": "g|sec-2|second-french|any|4",
    "title": "Unité 2 : Le Club des photographes (le climat et les saisons, les éléments naturels, les pays et les nationalités, habiter à/en/au/aux, venir, le futur proche)",
-   "count": 65
+   "count": 74
   }
  ],
  "lessons": [
