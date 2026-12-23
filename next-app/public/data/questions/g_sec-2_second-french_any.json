@@ -9,8 +9,8 @@
    "prompt": "Complète : Je vais ______ cinéma.",
    "options": [
     "à le",
-    "à la",
     "au",
+    "à la",
     "aux"
    ],
    "answer": "au",
@@ -26,8 +26,8 @@
    "options": [
     "au",
     "à les",
-    "aux",
-    "des"
+    "des",
+    "aux"
    ],
    "answer": "aux",
    "generated": true,
@@ -40,9 +40,9 @@
    "format": "mcq",
    "prompt": "Complète : Il revient ______ lycée.",
    "options": [
-    "du",
     "de le",
     "de la",
+    "du",
     "des"
    ],
    "answer": "du",
@@ -57,9 +57,9 @@
    "prompt": "Complète : Elle sort ______ bibliothèques.",
    "options": [
     "de les",
+    "des",
     "du",
-    "de la",
-    "des"
+    "de la"
    ],
    "answer": "des",
    "generated": true,
@@ -72,10 +72,10 @@
    "format": "mcq",
    "prompt": "Le premier jour de la semaine est :",
    "options": [
+    "le premier",
     "le deuxième",
     "le troisième",
-    "le dernier",
-    "le premier"
+    "le dernier"
    ],
    "answer": "le premier",
    "generated": true,
@@ -90,8 +90,8 @@
    "options": [
     "acteure",
     "acteuse",
-    "acteurette",
-    "actrice"
+    "actrice",
+    "acteurette"
    ],
    "answer": "actrice",
    "generated": true,
@@ -120,10 +120,10 @@
    "format": "mcq",
    "prompt": "Complète : Nous ______ nos devoirs.",
    "options": [
-    "faisons",
     "faites",
     "font",
-    "fais"
+    "fais",
+    "faisons"
    ],
    "answer": "faisons",
    "generated": true,
@@ -332,8 +332,8 @@
    "options": [
     "en",
     "aux",
-    "à",
-    "au"
+    "au",
+    "à"
    ],
    "answer": "au",
    "generated": true,
@@ -346,9 +346,9 @@
    "format": "mcq",
    "prompt": "On dit : j'habite ______ États-Unis.",
    "options": [
+    "aux",
     "au",
     "en",
-    "aux",
     "à"
    ],
    "answer": "aux",
@@ -395,8 +395,8 @@
    "prompt": "Le futur proche se forme avec le verbe aller et :",
    "options": [
     "le participe passé",
-    "l'infinitif",
     "le présent",
+    "l'infinitif",
     "l'impératif"
    ],
    "answer": "l'infinitif",
@@ -411,8 +411,8 @@
    "prompt": "Complète : Nous allons ______ un film.",
    "options": [
     "regardons",
-    "regarder",
     "regardé",
+    "regarder",
     "regarde"
    ],
    "answer": "regarder",
@@ -428,8 +428,8 @@
    "options": [
     "il neige",
     "il fait chaud",
-    "il pleut",
-    "il y a du soleil"
+    "il y a du soleil",
+    "il pleut"
    ],
    "answer": "il pleut",
    "generated": true,
@@ -443,9 +443,9 @@
    "prompt": "Le cinéma est un lieu où on regarde :",
    "options": [
     "des livres",
-    "des films",
     "des médicaments",
-    "des bus"
+    "des bus",
+    "des films"
    ],
    "answer": "des films",
    "generated": true,
@@ -682,9 +682,9 @@
    "format": "mcq",
    "prompt": "L'impératif affirmatif de prendre avec tu est :",
    "options": [
-    "Prends !",
     "Tu prends !",
     "Prenons !",
+    "Prends !",
     "Prenez !"
    ],
    "answer": "Prends !",
@@ -699,9 +699,9 @@
    "prompt": "L'impératif affirmatif de faire avec vous est :",
    "options": [
     "Faites-vous !",
+    "Faites !",
     "Vous faites !",
-    "Fais !",
-    "Faites !"
+    "Fais !"
    ],
    "answer": "Faites !",
    "generated": true,
@@ -715,8 +715,8 @@
    "prompt": "Complète : Ils ______ de Tunisie.",
    "options": [
     "vient",
-    "venons",
     "viennent",
+    "venons",
     "venez"
    ],
    "answer": "viennent",
@@ -731,8 +731,8 @@
    "prompt": "Complète : Elle va ______ au parc.",
    "options": [
     "va",
-    "aller",
     "allée",
+    "aller",
     "vais"
    ],
    "answer": "aller",
@@ -853,10 +853,10 @@
    "format": "mcq",
    "prompt": "Complète : Il est ______ gentil.",
    "options": [
+    "très",
     "beaucoup",
     "trop de",
-    "plus",
-    "très"
+    "plus"
    ],
    "answer": "très",
    "generated": true,
@@ -870,8 +870,8 @@
    "prompt": "Complète : J'aime ______ le cinéma.",
    "options": [
     "très",
-    "beaucoup",
     "plus",
+    "beaucoup",
     "aussi"
    ],
    "answer": "beaucoup",
@@ -885,10 +885,10 @@
    "format": "mcq",
    "prompt": "Complète : ______ robe est jolie.",
    "options": [
-    "Cette",
     "Ce",
     "Ces",
-    "Cet"
+    "Cet",
+    "Cette"
    ],
    "answer": "Cette",
    "generated": true,
@@ -901,8 +901,8 @@
    "format": "mcq",
    "prompt": "Complète : Je prends ce livre et je ______ lis.",
    "options": [
-    "la",
     "le",
+    "la",
     "les",
     "lui"
    ],
@@ -917,10 +917,10 @@
    "format": "mcq",
    "prompt": "Complète : Elle achète ces chaussures et elle ______ aime.",
    "options": [
-    "les",
     "le",
     "la",
-    "lui"
+    "lui",
+    "les"
    ],
    "answer": "les",
    "generated": true,
@@ -950,9 +950,9 @@
    "prompt": "Complète : Nous ______ une robe.",
    "options": [
     "achetez",
+    "achetons",
     "achètent",
-    "achète",
-    "achetons"
+    "achète"
    ],
    "answer": "achetons",
    "generated": true,
@@ -1120,9 +1120,9 @@
    "prompt": "Le comparatif de grand est :",
    "options": [
     "grand que",
+    "plus grand que",
     "le plus grand",
-    "aussi grand",
-    "plus grand que"
+    "aussi grand"
    ],
    "answer": "plus grand que",
    "generated": true,
@@ -1136,8 +1136,8 @@
    "prompt": "Complète : Elle est ______ que sa sœur.",
    "options": [
     "plus grand",
-    "la plus grande",
     "plus grande",
+    "la plus grande",
     "grande plus"
    ],
    "answer": "plus grande",
@@ -1151,8 +1151,8 @@
    "format": "mcq",
    "prompt": "Le passé récent se forme avec le verbe venir de et :",
    "options": [
-    "l'infinitif",
     "le participe passé",
+    "l'infinitif",
     "le présent",
     "l'impératif"
    ],
@@ -1167,10 +1167,10 @@
    "format": "mcq",
    "prompt": "Complète : Je viens ______ finir mon travail.",
    "options": [
+    "de",
     "à",
     "d'",
-    "en",
-    "de"
+    "en"
    ],
    "answer": "de",
    "generated": true,
@@ -1200,9 +1200,9 @@
    "prompt": "Complète : Nous ______ à la maison.",
    "options": [
     "se reposons",
-    "nous reposons",
     "nous repose",
-    "reposons nous"
+    "reposons nous",
+    "nous reposons"
    ],
    "answer": "nous reposons",
    "generated": true,
@@ -1332,9 +1332,9 @@
    "prompt": "Complète : Bruno et Noémie sont sur le ______ devant le centre commercial.",
    "options": [
     "feu tricolore",
-    "trottoir",
     "autobus",
-    "rue"
+    "rue",
+    "trottoir"
    ],
    "answer": "trottoir",
    "generated": true,
@@ -1348,9 +1348,9 @@
    "prompt": "Le camion est dans la ______ à droite du feu.",
    "options": [
     "place",
-    "rue",
     "trottoir",
-    "voiture"
+    "voiture",
+    "rue"
    ],
    "answer": "rue",
    "generated": true,
@@ -1363,9 +1363,9 @@
    "format": "mcq",
    "prompt": "Pour indiquer la direction on dit : Tournez à ______ au troisième feu.",
    "options": [
+    "gauche",
     "gauchement",
     "gauches",
-    "gauche",
     "gauchir"
    ],
    "answer": "gauche",
@@ -1380,9 +1380,9 @@
    "prompt": "On dit : Prends la première rue à ______ .",
    "options": [
     "droit",
+    "droite",
     "droites",
-    "droitiser",
-    "droite"
+    "droitiser"
    ],
    "answer": "droite",
    "generated": true,
@@ -1396,8 +1396,8 @@
    "prompt": "Le feu qui règle la circulation s'appelle le feu :",
    "options": [
     "tricolore rouge",
-    "tricolore",
     "tricycle",
+    "tricolore",
     "tricot"
    ],
    "answer": "tricolore",
@@ -1411,8 +1411,8 @@
    "format": "mcq",
    "prompt": "Complète : Les enfants ______ sur le trottoir.",
    "options": [
-    "marche",
     "marchent",
+    "marche",
     "marchez",
     "marchons"
    ],
@@ -1427,10 +1427,10 @@
    "format": "mcq",
    "prompt": "Complète : La voiture ______ à gauche.",
    "options": [
-    "tourne",
     "tournent",
     "tournez",
-    "tournons"
+    "tournons",
+    "tourne"
    ],
    "answer": "tourne",
    "generated": true,
@@ -1443,8 +1443,8 @@
    "format": "mcq",
    "prompt": "Complète : Les piétons ______ la rue.",
    "options": [
-    "traversent",
     "traverse",
+    "traversent",
     "traversez",
     "traversons"
    ],
@@ -1459,9 +1459,9 @@
    "format": "mcq",
    "prompt": "Complète : La moto ______ à droite.",
    "options": [
+    "avance",
     "avancent",
     "avancez",
-    "avance",
     "avançons"
    ],
    "answer": "avance",
@@ -1597,9 +1597,9 @@
    "format": "mcq",
    "prompt": "Complète : Le sac est ______ la chambre.",
    "options": [
-    "dans",
     "sur",
     "devant",
+    "dans",
     "sous"
    ],
    "answer": "dans",
@@ -1613,9 +1613,9 @@
    "format": "mcq",
    "prompt": "Complète : La voiture est ______ la maison.",
    "options": [
-    "devant",
     "dans",
     "sur",
+    "devant",
     "entre"
    ],
    "answer": "devant",
@@ -1645,10 +1645,10 @@
    "format": "mcq",
    "prompt": "Complète : Le stylo est ______ le cahier.",
    "options": [
-    "sous",
     "sur",
     "entre",
-    "devant"
+    "devant",
+    "sous"
    ],
    "answer": "sous",
    "generated": true,
@@ -1662,9 +1662,9 @@
    "prompt": "Le gymnase est à côté ______ cinéma.",
    "options": [
     "de le",
+    "du",
     "de la",
-    "des",
-    "du"
+    "des"
    ],
    "answer": "du",
    "generated": true,
@@ -1678,9 +1678,9 @@
    "prompt": "Je vais ______ piscine.",
    "options": [
     "au",
-    "à la",
     "aux",
-    "à le"
+    "à le",
+    "à la"
    ],
    "answer": "à la",
    "generated": true,
@@ -1832,8 +1832,8 @@
    "prompt": "Complète : Amélie est aussi élégante ______ Noémie.",
    "options": [
     "qu'",
-    "comme",
     "que",
+    "comme",
     "de"
    ],
    "answer": "que",
@@ -1848,9 +1848,9 @@
    "prompt": "Complète : Louis est ______ bavard que Maxime.",
    "options": [
     "moin",
+    "moins",
     "plus moins",
-    "aussi peu",
-    "moins"
+    "aussi peu"
    ],
    "answer": "moins",
    "generated": true,
@@ -1864,9 +1864,9 @@
    "prompt": "Complète : Tu ______ à sept heures.",
    "options": [
     "se lèves",
-    "te lèves",
     "te lève",
-    "me lèves"
+    "me lèves",
+    "te lèves"
    ],
    "answer": "te lèves",
    "generated": true,
@@ -1976,8 +1976,8 @@
    "prompt": "Complète : Je ______ cette chemise, elle est jolie.",
    "options": [
     "préfére",
-    "préférer",
     "préfère",
+    "préférer",
     "préfères-tu"
    ],
    "answer": "préfère",
@@ -2039,9 +2039,9 @@
    "prompt": "Complète : Je ______ cette veste.",
    "options": [
     "met",
+    "mets",
     "mettons",
-    "mettent",
-    "mets"
+    "mettent"
    ],
    "answer": "mets",
    "generated": true,
@@ -2056,8 +2056,8 @@
    "options": [
     "pouvez",
     "peuvent",
-    "pouvons",
-    "peux"
+    "peux",
+    "pouvons"
    ],
    "answer": "pouvons",
    "generated": true,
@@ -2070,10 +2070,10 @@
    "format": "mcq",
    "prompt": "Pour demander la permission on dit : Est-ce que je ______ essayer ?",
    "options": [
-    "peux",
     "peut",
     "pouvons",
-    "pouvez"
+    "pouvez",
+    "peux"
    ],
    "answer": "peux",
    "generated": true,
@@ -2087,8 +2087,8 @@
    "prompt": "Complète : Elle ______ acheter une robe.",
    "options": [
     "veux",
-    "veut",
     "voulons",
+    "veut",
     "voulez"
    ],
    "answer": "veut",
@@ -2199,8 +2199,8 @@
    "prompt": "Complète : Je prends ces chaussures et je ______ mets.",
    "options": [
     "le",
-    "la",
     "les",
+    "la",
     "lui"
    ],
    "answer": "les",
@@ -2280,8 +2280,8 @@
    "options": [
     "faisons",
     "fait",
-    "faites",
-    "faire"
+    "faire",
+    "faites"
    ],
    "answer": "faire",
    "generated": true,
@@ -2547,6 +2547,910 @@
    "generated": true,
    "sourcePage": 80,
    "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#1",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : En été, il ______ chaud.",
+   "options": [
+    "est",
+    "fait",
+    "a",
+    "faire"
+   ],
+   "answer": "fait",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#2",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : En hiver, il fait ______ .",
+   "options": [
+    "chaud",
+    "chaleur",
+    "froide",
+    "froid"
+   ],
+   "answer": "froid",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#3",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Aujourd'hui, il ______ du soleil.",
+   "options": [
+    "est",
+    "y a",
+    "fait de",
+    "a y"
+   ],
+   "answer": "y a",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#4",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Il ______ et je prends mon parapluie.",
+   "options": [
+    "pluie",
+    "pleut",
+    "pleuvoir",
+    "pleuvait de plus"
+   ],
+   "answer": "pleut",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#5",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : En automne, il y a du ______ .",
+   "options": [
+    "vents de plus",
+    "vente",
+    "vent",
+    "venter"
+   ],
+   "answer": "vent",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#6",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Les quatre saisons sont le printemps, l'été, l'automne et ______ .",
+   "options": [
+    "l'hiver",
+    "le hiver",
+    "l'hivers",
+    "les hivers"
+   ],
+   "answer": "l'hiver",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#7",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Après l'hiver vient :",
+   "options": [
+    "l'automne",
+    "l'été",
+    "le printemps",
+    "le décembre"
+   ],
+   "answer": "le printemps",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#8",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Après l'été vient :",
+   "options": [
+    "le printemps",
+    "l'automne",
+    "l'hiver",
+    "le septembre"
+   ],
+   "answer": "l'automne",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#9",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : J'habite ______ Le Caire.",
+   "options": [
+    "au",
+    "à",
+    "en",
+    "aux"
+   ],
+   "answer": "au",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#10",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : J'habite ______ Égypte.",
+   "options": [
+    "au",
+    "en",
+    "à",
+    "aux"
+   ],
+   "answer": "en",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#11",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : J'habite ______ France.",
+   "options": [
+    "en",
+    "au",
+    "à",
+    "aux"
+   ],
+   "answer": "en",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#12",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Il habite ______ Maroc.",
+   "options": [
+    "au",
+    "en",
+    "à",
+    "aux"
+   ],
+   "answer": "au",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#13",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Elle habite ______ États-Unis.",
+   "options": [
+    "aux",
+    "au",
+    "en",
+    "à"
+   ],
+   "answer": "aux",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#14",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Nous habitons ______ Italie.",
+   "options": [
+    "au",
+    "à",
+    "aux",
+    "en"
+   ],
+   "answer": "en",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#15",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Je viens ______ Égypte.",
+   "options": [
+    "d'",
+    "de",
+    "du",
+    "des"
+   ],
+   "answer": "d'",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#16",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Il vient ______ Caire.",
+   "options": [
+    "du",
+    "de",
+    "d'",
+    "des"
+   ],
+   "answer": "du",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#17",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Elle vient ______ France.",
+   "options": [
+    "du",
+    "des",
+    "de",
+    "d'"
+   ],
+   "answer": "de",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#18",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Le verbe venir : je ______ .",
+   "options": [
+    "vient",
+    "venons",
+    "viens",
+    "venez"
+   ],
+   "answer": "viens",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#19",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Le verbe venir : ils ______ .",
+   "options": [
+    "viennent",
+    "vient",
+    "venons",
+    "viens"
+   ],
+   "answer": "viennent",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#20",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Le verbe venir : nous ______ .",
+   "options": [
+    "viennent",
+    "viens",
+    "venons",
+    "venez de plus"
+   ],
+   "answer": "venons",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#21",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "La nationalité de l'Égypte est :",
+   "options": [
+    "égyptien",
+    "égyptienne de plus",
+    "égyptiane",
+    "égyptiquien"
+   ],
+   "answer": "égyptien",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#22",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "La nationalité de la France est :",
+   "options": [
+    "françai",
+    "français",
+    "française de plus",
+    "franceais"
+   ],
+   "answer": "français",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#23",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "La nationalité de l'Italie est :",
+   "options": [
+    "italien de plus",
+    "italiane",
+    "italiquien",
+    "italien"
+   ],
+   "answer": "italien",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#24",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Le féminin de français est :",
+   "options": [
+    "françoise",
+    "français",
+    "françai",
+    "française"
+   ],
+   "answer": "française",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#25",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Le féminin de italien est :",
+   "options": [
+    "italienne",
+    "italiene",
+    "italien",
+    "italianne"
+   ],
+   "answer": "italienne",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#26",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : L'été prochain, je ______ visiter Paris.",
+   "options": [
+    "va",
+    "vais de plus",
+    "aller",
+    "vais"
+   ],
+   "answer": "vais",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#27",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Nous allons ______ au cinéma.",
+   "options": [
+    "aller",
+    "allons",
+    "allé",
+    "va"
+   ],
+   "answer": "aller",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#28",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Il ______ pleuvoir demain.",
+   "options": [
+    "vais",
+    "aller",
+    "va de plus",
+    "va"
+   ],
+   "answer": "va",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#29",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : La semaine ______ , je vais partir.",
+   "options": [
+    "prochain",
+    "prochaines",
+    "prochaine",
+    "prochainement"
+   ],
+   "answer": "prochaine",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#30",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : ______ , je vais téléphoner à mon ami.",
+   "options": [
+    "Ce soir de plus",
+    "Cette soir",
+    "Ce soir",
+    "Cet soir"
+   ],
+   "answer": "Ce soir",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#31",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Pour voir des animaux, je vais ______ .",
+   "options": [
+    "au zoo",
+    "à le zoo",
+    "au zoos",
+    "à la zoo"
+   ],
+   "answer": "au zoo",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#32",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Pour nager, je vais ______ .",
+   "options": [
+    "à la piscine",
+    "au piscine",
+    "à le piscine",
+    "aux piscine"
+   ],
+   "answer": "à la piscine",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#33",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Pour prendre le train, je vais ______ .",
+   "options": [
+    "au gare",
+    "à la gare",
+    "à le gare",
+    "aux gare"
+   ],
+   "answer": "à la gare",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#34",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Pour lire un roman, je vais ______ .",
+   "options": [
+    "au bibliothèque",
+    "à le bibliothèque",
+    "à la bibliothèque",
+    "aux bibliothèque"
+   ],
+   "answer": "à la bibliothèque",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#35",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Pour manger avec mes parents, je vais ______ .",
+   "options": [
+    "à le restaurant",
+    "à la restaurant",
+    "aux restaurant",
+    "au restaurant"
+   ],
+   "answer": "au restaurant",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#36",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Il y a des arbres dans ______ .",
+   "options": [
+    "le forêt",
+    "les forêt",
+    "la forêt",
+    "aux forêt"
+   ],
+   "answer": "la forêt",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#37",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : La mer est grande, l'______ aussi.",
+   "options": [
+    "océane",
+    "océans",
+    "océanique",
+    "océan"
+   ],
+   "answer": "océan",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#38",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Complète : Le Nil est un ______ .",
+   "options": [
+    "rivière de plus",
+    "fleuve",
+    "fleuve de plus",
+    "flotte"
+   ],
+   "answer": "fleuve",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#39",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "On dit : en été, il fait chaud.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#40",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "On dit : en été, il est chaud.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#41",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "On dit : il y a du soleil.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#42",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "On dit : il est du soleil.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#43",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "On dit : j'habite au Caire.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#44",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "On dit : j'habite à Le Caire.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#45",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "On dit : j'habite en Égypte.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#46",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "On dit : j'habite au Égypte.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#47",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "On dit : je vais visiter Paris.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#48",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "On dit : je vais visiter Paris l'été prochain.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#49",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Le féminin de italien est italienne.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#50",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "Le féminin de italien est italiane.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#51",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "On dit : nous allons au cinéma.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#52",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "mcq",
+   "prompt": "On dit : nous allons à le cinéma.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#53",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "blank",
+   "prompt": "Complète : En été, il ______ chaud.",
+   "answer": "fait",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#54",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "blank",
+   "prompt": "Complète : Aujourd'hui, il ______ du soleil.",
+   "answer": "y a",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#55",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "blank",
+   "prompt": "Complète : J'habite ______ Égypte.",
+   "answer": "en",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#56",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "blank",
+   "prompt": "Complète : J'habite ______ Caire.",
+   "answer": "au",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#57",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "blank",
+   "prompt": "Complète : Le verbe venir : nous ______ .",
+   "answer": "venons",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#58",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "blank",
+   "prompt": "Complète : Nous allons ______ au cinéma.",
+   "answer": "aller",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#59",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "blank",
+   "prompt": "Le féminin de français est ______ .",
+   "answer": "française",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#60",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "blank",
+   "prompt": "Après l'été vient ______ .",
+   "answer": "l'automne",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#61",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "blank",
+   "prompt": "Complète : Pour nager, je vais ______ .",
+   "answer": "à la piscine",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-french|any|4#62",
+   "lessonId": "g|sec-2|second-french|any|4",
+   "format": "blank",
+   "prompt": "Complète : Il y a des arbres dans ______ .",
+   "answer": "la forêt",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored"
   }
  ],
  "perLesson": [
@@ -2569,6 +3473,11 @@
    "lessonId": "g|sec-2|second-french|any|3",
    "title": "Unité 4 : Le Club des décorateurs (la maison, verbes pronominaux, comparatif, impératif, passé récent, préférer)",
    "count": 40
+  },
+  {
+   "lessonId": "g|sec-2|second-french|any|4",
+   "title": "Unité 2 : Le Club des photographes (le climat et les saisons, les éléments naturels, les pays et les nationalités, habiter à/en/au/aux, venir, le futur proche)",
+   "count": 62
   }
  ],
  "lessons": [
@@ -2590,6 +3499,11 @@
   {
    "lessonId": "g|sec-2|second-french|any|3",
    "title": "Unité 4 : Le Club des décorateurs (la maison, verbes pronominaux, comparatif, impératif, passé récent, préférer)",
+   "pages": null
+  },
+  {
+   "lessonId": "g|sec-2|second-french|any|4",
+   "title": "Unité 2 : Le Club des photographes (le climat et les saisons, les éléments naturels, les pays et les nationalités, habiter à/en/au/aux, venir, le futur proche)",
    "pages": null
   }
  ],
