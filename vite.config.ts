@@ -36,5 +36,25 @@ export default defineConfig({
     host: true,
     // Allow the sandbox preview hosts (e.g. 5173-xxxx.e2b.app) to load the app
     allowedHosts: true
+  },
+  build: {
+    rollupOptions: {
+      output: {
+        /**
+         * تقطيع مكتبات التخزين لكروت مستقلة عن كود التطبيق.
+         * الـ`index` الوحيدة كانت ≈980 كيلو (تحذير Vite نفسه)؛ المكتبات دلوقتي
+         * بقت كروت بـhash ثابت بين النشرات — الطالب المتكرر بينزّل كود التطبيق
+         * بس، والتحميل بقى متوازي كمان. مفيش تغيير في السلوك: نفس الوحدات
+         * بالحرف، بس موزّعة.
+         */
+        manualChunks(id: string) {
+          if (!id.includes('node_modules')) return undefined;
+          if (/node_modules\/(@firebase|firebase)\//.test(id)) return 'vendor-firebase';
+          if (/node_modules\/(react|react-dom|scheduler)\//.test(id)) return 'vendor-react';
+          if (id.includes('@tanstack')) return 'vendor-query';
+          return undefined;
+        }
+      }
+    }
   }
 });
