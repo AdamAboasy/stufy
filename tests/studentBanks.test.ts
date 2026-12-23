@@ -177,7 +177,8 @@ test('حد المواد في الباقة بيقصّ اختيار الطالب: 
   const chosen = ['arabic', 'chemistry', 'physics', 'biology'];
   const free = banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: chosen, maxSubjects: 2 });
   assert.deepEqual([...new Set(subjects(free))].sort(), ['arabic', 'chemistry']);
-  assert.equal(total(free), 533 + 3910);
+  // ٥٣٣ عربي تالتة + ٣٩١٠ بنك الكيمياء + ٢٣٦ بنك الكيمياء الخارجي (مندليف)
+  assert.equal(total(free), 533 + 3910 + 236);
 
   // شاطر ٤ مواد: الاختيار كله بيفضل
   const basic = banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: chosen, maxSubjects: 4 });

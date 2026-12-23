@@ -41,6 +41,8 @@ interface Props {
    * (`weaknessAudience`). لو ولي الأمر هو اللي بيشوفه، بتفضل بره خالص.
    */
   includeWeakLessons: boolean;
+  /** حد أسئلة الدرس في باقة الطالب (`PLAN_LIMITS.maxQuestionsPerLesson`) */
+  perLessonCap?: number;
 }
 
 /**
@@ -58,7 +60,8 @@ export const OfflinePackCard: React.FC<Props> = ({
   studentId,
   mistakes,
   quizResults,
-  includeWeakLessons
+  includeWeakLessons,
+  perLessonCap
 }) => {
   const pack = useMemo(
     () =>
@@ -70,9 +73,10 @@ export const OfflinePackCard: React.FC<Props> = ({
         includeWeakLessons,
         hiddenByLesson,
         stageId,
-        today
+        today,
+        perLessonCap
       }),
-    [metas, sessions, mistakes, quizResults, includeWeakLessons, hiddenByLesson, stageId, today]
+    [metas, sessions, mistakes, quizResults, includeWeakLessons, hiddenByLesson, stageId, today, perLessonCap]
   );
   const packUrls = useMemo(() => [MANIFEST_URL, ...pack.files.map(file => file.url)], [pack]);
   const packUrlsKey = packUrls.join('|');

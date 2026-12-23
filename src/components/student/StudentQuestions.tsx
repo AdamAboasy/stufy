@@ -877,6 +877,7 @@ export const StudentQuestions: React.FC<Props> = ({
         mistakes={student?.mistakeNotebook}
         quizResults={student?.quizResults}
         includeWeakLessons={weaknessAudience(student) === 'student'}
+        perLessonCap={limits.maxQuestionsPerLesson}
       />
       </React.Suspense>
 

@@ -28,6 +28,7 @@ import {
   type LessonView
 } from './questionIndex.ts';
 import { bankSubjectsFor, partsOf } from './studentBanks.ts';
+import { isAutoMarkable, isOpenQuestion, isPrintedQuestion, type GeneratedQuestion, type QuestionBank } from './questions.ts';
 import { weakLessons } from './lessonWeakness.ts';
 import type { MistakeEntry, QuizResult, StudySession } from '../types/index.ts';
 
@@ -85,6 +86,12 @@ export interface OfflinePack {
   truncated: boolean;
   windowStart: string;
   windowEnd: string;
+  /**
+   * حد الأسئلة في الدرس الواحد حسب باقة الطالب (`PLAN_LIMITS.maxQuestionsPerLesson`).
+   * Infinity = كل أسئلة الدرس. الرقم بيحكم حاجتين: عدّاد الحزمة، والبايتات اللي
+   * بتنزل على الجهاز (شوف `capBankQuestions`).
+   */
+  perLessonCap: number;
 }
 
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
@@ -139,6 +146,12 @@ export interface BuildPackParams {
   windowDays?: number;
   maxFiles?: number;
   maxLessons?: number;
+  /**
+   * حد أسئلة الدرس في باقة الطالب. غيابه = من غير حد (زي الطالب اللي على باقة
+   * بتفتح كل الأسئلة). الحزمة بتنزّل نفس اللي الطالب مسموح له بيه في الشاشة،
+   * مش بنك الدرس كله.
+   */
+  perLessonCap?: number;
 }
 
 /**
@@ -178,7 +191,9 @@ export const buildOfflinePack = (params: BuildPackParams): OfflinePack => {
 
   const addLesson = (meta: BankMeta, lesson: LessonView, source: PackSource, date?: string): void => {
     if (seenLessons.has(lesson.lessonId)) return;
-    const questions = visibleCounts(lesson, params.hiddenByLesson).total;
+    const visible = visibleCounts(lesson, params.hiddenByLesson).total;
+    const cap = params.perLessonCap;
+    const questions = Number.isFinite(cap as number) ? Math.min(visible, Math.max(0, Math.floor(cap as number))) : visible;
     if (questions <= 0) return;
     if (lessonCount >= maxLessons) {
       truncated = true;
@@ -281,7 +296,54 @@ export const buildOfflinePack = (params: BuildPackParams): OfflinePack => {
     sourceCounts,
     truncated,
     windowStart: today,
-    windowEnd
+    windowEnd,
+    perLessonCap: Number.isFinite(params.perLessonCap as number)
+      ? Math.max(0, Math.floor(params.perLessonCap as number))
+      : Infinity
+  };
+};
+
+/**
+ * بنك الدرس زي ما الطالب مسموح له بيه في باقته.
+ *
+ * الحزمة بتخزّن ملف البنك كامل من السيرفر (ملف ساكن، مفيش نسخة مقصوصة منه)،
+ * فالطالب المجاني كان بياخد بنك الدرس كله على جهازه: ١٢٢ سؤال في درس بياخد
+ * منه ١٠ في الشاشة. الدالة دي بتقصّ الأسئلة قبل ما تتخزن، بنفس ترتيب
+ * `capSections` في الكويز: المطبوع المصحّح، المطبوع للمراجعة، بعدين المولّد.
+ *
+ * `perLessonCap` غير محدود = البنك زي ما هو (باقة بتفتح كل الأسئلة).
+ */
+export const capBankQuestions = (bank: QuestionBank, perLessonCap: number): QuestionBank => {
+  if (!Number.isFinite(perLessonCap)) return bank;
+  const cap = Math.max(0, Math.floor(perLessonCap));
+  const rank = (q: GeneratedQuestion): number => {
+    const printed = isPrintedQuestion(q);
+    const open = isOpenQuestion(q);
+    if (printed && !open && isAutoMarkable(q)) return 0;
+    if (printed && open) return 1;
+    if (!printed && !open && isAutoMarkable(q)) return 2;
+    return 3;
+  };
+  const byLesson = new Map<string, GeneratedQuestion[]>();
+  for (const q of bank.questions) {
+    const list = byLesson.get(q.lessonId);
+    if (list) list.push(q);
+    else byLesson.set(q.lessonId, [q]);
+  }
+  const keptIds = new Set<string>();
+  for (const list of byLesson.values()) {
+    // الترتيب داخل الدرس ثابت: بنختار أول `cap` بالترتيب ده، وبعدين نرجّعهم
+    // لترتيبهم الأصلي في البنك عشان الكويز ما يتلخبطش.
+    const ordered = [...list].sort((a, b) => rank(a) - rank(b));
+    for (const q of ordered.slice(0, cap)) keptIds.add(q.id);
+  }
+  const questions = bank.questions.filter(q => keptIds.has(q.id));
+  const counts = new Map<string, number>();
+  for (const q of questions) counts.set(q.lessonId, (counts.get(q.lessonId) ?? 0) + 1);
+  return {
+    ...bank,
+    questions,
+    perLesson: bank.perLesson.map(summary => ({ ...summary, count: counts.get(summary.lessonId) ?? 0 }))
   };
 };
 
@@ -471,7 +533,16 @@ export const downloadOfflinePack = async (
     // صور دروس الحزمة من البنك ده. بنك مش JSON سليم: الصور بتتساب
     // والبنك نفسه متخزن، فمش بنعلن فشل بنك نجح تخزينه.
     try {
-      const bank = await response.json();
+      const raw = await response.json();
+      // البنك المقصوص هو اللي يفضل على الجهاز: طالب مجاني كان بينزّل بنك
+      // الدرس كله (١٢٢ سؤال) وبيلعب منه ١٠ بس في الشاشة.
+      const bank = capBankQuestions(raw as QuestionBank, pack.perLessonCap);
+      if (bank !== raw) {
+        await cache.put(
+          file.url,
+          new Response(JSON.stringify(bank), { headers: { 'Content-Type': 'application/json' } })
+        );
+      }
       const lessonIds = new Set(file.lessons.map(lesson => lesson.lessonId));
       for (const url of extractBankImageUrls(bank, lessonIds, maxImages)) {
         if (queuedImages.has(url) || result.imagesTotal >= maxImages) continue;

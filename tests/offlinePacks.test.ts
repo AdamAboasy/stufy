@@ -6,6 +6,7 @@ import {
   PACK_DOWNLOAD_HEADER,
   addDaysIso,
   buildOfflinePack,
+  capBankQuestions,
   cachedPackUrls,
   deletePackUrls,
   downloadOfflinePack,
@@ -458,4 +459,79 @@ test('storage estimate and pack record parsing never invent numbers', () => {
     parsePackRecord('{"downloadedAt":"2026-12-21T10:00:00Z","urls":["/a",42],"lessonCount":3.7,"bytes":-1}'),
     { downloadedAt: '2026-12-21T10:00:00Z', urls: ['/a'], lessonCount: 3, bytes: null }
   );
+});
+
+/**
+ * ثغرة اتقفلت ٢٣/١٢: الحزمة كانت بتنزّل بنك الدرس كله (١٢٢ سؤال) للطالب
+ * المجاني اللي بياخد ١٠ في الشاشة. دلوقتي الحزمة بتنزّل نفس اللي باقته
+ * بتسمح له بيه، والقص بنفس ترتيب الكويز.
+ */
+test('الحزمة بتحترم حد الباقة: مجاني ١٠ أسئلة لكل درس', () => {
+  const bankMeta: BankMeta = {
+    bookKey: 'g|sec-3|chemistry|ar',
+    file: 'g_sec-3_chemistry_ar.json',
+    questions: 60,
+    problems: 0,
+    lessons: [
+      ['1', 'درس أول', 1, 10, 30, 0, 30, 0],
+      ['2', 'درس تاني', 11, 20, 30, 0, 30, 0]
+    ] as LessonRow[]
+  };
+  const session = (id: string, page: number) =>
+    ({
+      id,
+      date: TODAY,
+      lessonId: `sec-3|chemistry|ch-1|${page}`,
+      subjectId: 'chemistry',
+      chapterTitle: '',
+      pageFrom: page,
+      pageTo: page + 5,
+      durationMinutes: 45,
+      kind: 'study',
+      roundNumber: 0,
+      title: '',
+      titleAr: '',
+      isCompleted: false
+    }) as StudySession;
+
+  const free = buildOfflinePack({
+    metas: [bankMeta],
+    today: TODAY,
+    sessions: [session('s1', 1), session('s2', 11)],
+    perLessonCap: 10
+  });
+  assert.equal(free.perLessonCap, 10);
+  assert.deepEqual(free.files[0].lessons.map(l => l.questions), [10, 10]);
+  assert.equal(free.questionCount, 20);
+
+  // باقة بتفتح كل الأسئلة: الحزمة زي ما هي
+  const pro = buildOfflinePack({ metas: [bankMeta], today: TODAY, sessions: [session('s1', 1)], perLessonCap: Infinity });
+  assert.equal(pro.perLessonCap, Infinity);
+  assert.deepEqual(pro.files[0].lessons.map(l => l.questions), [30]);
+});
+
+test('capBankQuestions بيقصّ الأسئلة المخزّنة بنفس ترتيب الكويز', () => {
+  const q = (id: string, lessonId: string, printed: boolean, format: 'mcq' | 'open') =>
+    ({ id, lessonId, prompt: id, source: printed ? 'printed' : 'authored', format, answer: 'أ', options: [] }) as never;
+  const bank = {
+    bookKey: 'g|sec-3|chemistry|ar',
+    generated: true as const,
+    questions: [
+      q('a1', 'L1', false, 'mcq'), // مولّد مصحح
+      q('p1', 'L1', true, 'mcq'), // مطبوع مصحح (الأولوية ١)
+      q('p2', 'L1', true, 'open'), // مطبوع للمراجعة (٢)
+      q('p3', 'L1', true, 'mcq'), // مطبوع مصحح
+      q('x1', 'L2', true, 'mcq')
+    ],
+    perLesson: [
+      { lessonId: 'L1', title: 'أول', count: 4 },
+      { lessonId: 'L2', title: 'تاني', count: 1 }
+    ]
+  };
+  const capped = capBankQuestions(bank, 2);
+  assert.deepEqual(capped.questions.map(item => item.id), ['p1', 'p3', 'x1']);
+  assert.deepEqual(capped.perLesson.map(l => l.count), [2, 1]);
+
+  // من غير حد: نفس البنك بالحرف
+  assert.equal(capBankQuestions(bank, Infinity), bank);
 });
