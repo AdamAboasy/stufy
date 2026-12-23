@@ -295,3 +295,38 @@ test('لغة الكتاب: البنوك اللي لغتها مش لغة كتاب
   assert.ok(picked.length > 0);
   for (const bank of picked) assert.ok(['any', 'ar'].includes(partsOf(bank.bookKey).track), bank.bookKey);
 });
+
+
+test('لغة الدراسة المسجّلة لطالب «لغات»: إنجليزي ياخد en وفرنساوي ياخد fr', () => {
+  const base = {
+    stageId: 'sec-3',
+    system: 'general' as const,
+    languageTrack: 'languages' as const,
+    subjectIds: ['arabic', 'english', 'biology', 'chemistry', 'physics', 'geology']
+  };
+  const en = banksForStudent(banks, { ...base, studyLanguage: 'english' });
+  assert.deepEqual(
+    en.filter(bank => partsOf(bank.bookKey).subject === 'biology').map(bank => bank.bookKey),
+    ['g|sec-3|biology|en']
+  );
+  assert.equal(en.length, 6);
+
+  const fr = banksForStudent(banks, { ...base, studyLanguage: 'french' });
+  assert.deepEqual(
+    fr.filter(bank => partsOf(bank.bookKey).subject === 'biology').map(bank => bank.bookKey),
+    ['g|sec-3|biology|fr']
+  );
+  assert.equal(fr.length, 6);
+});
+
+test('لغة الدراسة بتغلب لغة المسار: طالب «لغات» فرنساوي مش بيشوف الإنجليزي', () => {
+  const picked = banksForStudent(banks, {
+    stageId: 'sec-3',
+    system: 'general',
+    languageTrack: 'languages',
+    studyLanguage: 'french',
+    subjectIds: ['biology']
+  });
+  assert.equal(picked.length, 1);
+  assert.equal(partsOf(picked[0].bookKey).track, 'fr');
+});
