@@ -45,8 +45,9 @@ const imageIssues = (bank: QuestionBank): string[] => {
   return out;
 };
 
-for (const name of readdirSync(dir).filter((n) => n.endsWith('.json')).sort()) {
+for (const name of readdirSync(dir).filter((n) => n.endsWith('.json') && n !== 'manifest.json').sort()) {
   const bank = JSON.parse(readFileSync(`${dir}/${name}`, 'utf8')) as QuestionBank;
+  if (!Array.isArray(bank.questions)) continue; // ملفات مش بنوك (مانيفست ونحوه)
   books += 1;
   total += bank.questions.length;
   const issues = validateBank(bank);
