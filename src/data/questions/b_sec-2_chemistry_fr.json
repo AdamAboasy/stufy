@@ -44,8 +44,8 @@
    "format": "mcq",
    "prompt": "La fonte de la glace et la vaporisation de l'eau sont deux exemples de:",
    "options": [
-    "changements d'état",
     "réactions chimiques",
+    "changements d'état",
     "variations de masse",
     "variations du nombre de particules"
    ],
@@ -70,9 +70,9 @@
    "format": "mcq",
    "prompt": "Les flaques disparaissent après la pluie parce que l'eau:",
    "options": [
-    "s'évapore en vapeur",
     "gèle",
     "est absorbée par le sol",
+    "s'évapore en vapeur",
     "change de masse"
    ],
    "answer": "s'évapore en vapeur",
@@ -96,10 +96,10 @@
    "format": "mcq",
    "prompt": "La question directrice de la leçon est:",
    "options": [
-    "Comment l'énergie façonne-t-elle les états de la matière ?",
     "Comment mesure-t-on la masse des gaz ?",
     "Quels sont les types de liaisons ioniques ?",
-    "Comment calcule-t-on le pH ?"
+    "Comment calcule-t-on le pH ?",
+    "Comment l'énergie façonne-t-elle les états de la matière ?"
    ],
    "answer": "Comment l'énergie façonne-t-elle les états de la matière ?",
    "generated": true,
@@ -138,8 +138,8 @@
    "format": "mcq",
    "prompt": "Les bulles qui apparaissent à l'ébullition de l'eau sont remplies de:",
    "options": [
-    "vapeur d'eau",
     "air",
+    "vapeur d'eau",
     "oxygène",
     "dioxyde de carbone"
    ],
@@ -164,9 +164,9 @@
    "format": "mcq",
    "prompt": "Les bulles d'ébullition ne se forment que lorsque l'eau atteint:",
    "options": [
-    "une certaine température",
     "n'importe quelle température",
     "zéro",
+    "une certaine température",
     "le point de congélation"
    ],
    "answer": "une certaine température",
@@ -190,10 +190,10 @@
    "format": "mcq",
    "prompt": "L'unité SI de pression est le:",
    "options": [
-    "pascal",
     "newton",
     "joule",
-    "kelvin"
+    "kelvin",
+    "pascal"
    ],
    "answer": "pascal",
    "generated": true,
@@ -232,27 +232,13 @@
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|2",
-   "format": "mcq",
-   "prompt": "Exemple : Selon le graphique, sous une pression atmosphérique de 1,013 × 105 Pa, l'eau bout à une température de 100∘ C.",
-   "answer": "True",
-   "generated": true,
-   "sourcePage": 9,
-   "source": "authored",
-   "options": [
-    "True",
-    "False"
-   ],
-   "id": "b|sec-2|chemistry|fr|2#11"
-  },
-  {
-   "lessonId": "b|sec-2|chemistry|fr|2",
    "format": "blank",
    "prompt": "La hauteur de la colonne de mercure est directement proportionnelle à la pression ______.",
    "answer": "atmosphérique",
    "generated": true,
    "sourcePage": 11,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|2#12"
+   "id": "b|sec-2|chemistry|fr|2#11"
   },
   {
    "id": "b|sec-2|chemistry|fr|3#1",
@@ -286,8 +272,8 @@
    "format": "mcq",
    "prompt": "À des températures et pressions très élevées:",
    "options": [
-    "la distinction entre liquide et gaz disparaît",
     "l'eau gèle toujours",
+    "la distinction entre liquide et gaz disparaît",
     "la matière disparaît",
     "les gaz se solidifient"
    ],
@@ -312,9 +298,9 @@
    "format": "mcq",
    "prompt": "L'état d'un corps pur est déterminé par:",
    "options": [
-    "les conditions de température et de pression",
     "sa couleur",
     "la masse de l'échantillon",
+    "les conditions de température et de pression",
     "la forme du récipient seulement"
    ],
    "answer": "les conditions de température et de pression",
@@ -338,10 +324,10 @@
    "format": "mcq",
    "prompt": "Dans certaines conditions, les trois états de l'eau peuvent exister:",
    "options": [
-    "en même temps",
     "seulement l'un après l'autre",
     "seulement dans le vide",
-    "jamais"
+    "jamais",
+    "en même temps"
    ],
    "answer": "en même temps",
    "generated": true,
@@ -360,27 +346,13 @@
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|3",
-   "format": "mcq",
-   "prompt": "La température au point D est appelée (III), et cette température atteint 100∘ C.",
-   "answer": "True",
-   "generated": true,
-   "sourcePage": 16,
-   "source": "authored",
-   "options": [
-    "True",
-    "False"
-   ],
-   "id": "b|sec-2|chemistry|fr|3#9"
-  },
-  {
-   "lessonId": "b|sec-2|chemistry|fr|3",
    "format": "blank",
    "prompt": "Avec l'augmentation de la pression de F à J, au point G, le gaz commence à former une matière ______ par (VI) ; au point H, il s'est entièrement transformé en matière solide ; et au point I, la matière solide (VII) pour former un liquide.",
    "answer": "solide",
    "generated": true,
    "sourcePage": 16,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|3#10"
+   "id": "b|sec-2|chemistry|fr|3#9"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|3",
@@ -396,7 +368,7 @@
     "inversée",
     "l’argent"
    ],
-   "id": "b|sec-2|chemistry|fr|3#11"
+   "id": "b|sec-2|chemistry|fr|3#10"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|3",
@@ -406,7 +378,7 @@
    "generated": true,
    "sourcePage": 16,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|3#12"
+   "id": "b|sec-2|chemistry|fr|3#11"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|3",
@@ -422,7 +394,7 @@
     "substance",
     "élevée"
    ],
-   "id": "b|sec-2|chemistry|fr|3#13"
+   "id": "b|sec-2|chemistry|fr|3#12"
   },
   {
    "id": "b|sec-2|chemistry|fr|4#1",
@@ -456,8 +428,8 @@
    "format": "mcq",
    "prompt": "Le pneu est plus ferme par temps chaud parce que:",
    "options": [
-    "la pression intérieure augmente avec la température",
     "on a ajouté de l'air",
+    "la pression intérieure augmente avec la température",
     "le nombre de particules diminue",
     "le gaz change de nature"
    ],
@@ -482,9 +454,9 @@
    "format": "mcq",
    "prompt": "Un ballon-sonde qui monte dans l'atmosphère illustre:",
    "options": [
-    "le changement de comportement d'un gaz avec les conditions",
     "une réaction chimique",
     "la formation d'un solide",
+    "le changement de comportement d'un gaz avec les conditions",
     "une pression nulle"
    ],
    "answer": "le changement de comportement d'un gaz avec les conditions",
@@ -508,10 +480,10 @@
    "format": "mcq",
    "prompt": "Un récipient de gaz fermé placé au congélateur montre:",
    "options": [
-    "une baisse de pression quand la température baisse",
     "un passage définitif à l'état liquide",
     "une baisse du nombre de particules",
-    "une fuite de gaz"
+    "une fuite de gaz",
+    "une baisse de pression quand la température baisse"
    ],
    "answer": "une baisse de pression quand la température baisse",
    "generated": true,
@@ -560,8 +532,8 @@
    "format": "mcq",
    "prompt": "La pâte à pain lève au four parce que:",
    "options": [
-    "les gaz produits se dilatent avec la température",
     "l'eau gèle",
+    "les gaz produits se dilatent avec la température",
     "la pression baisse",
     "le nombre de particules diminue"
    ],
@@ -576,9 +548,9 @@
    "format": "mcq",
    "prompt": "Une brique de jus fermée gonfle dans une voiture chaude parce que:",
    "options": [
-    "la pression du gaz intérieur augmente",
     "sa masse augmente",
     "le jus fuit",
+    "la pression du gaz intérieur augmente",
     "le nombre de particules diminue"
    ],
    "answer": "la pression du gaz intérieur augmente",
@@ -602,10 +574,10 @@
    "format": "mcq",
    "prompt": "L'équation des gaz parfaits permet de prévoir le comportement du gaz si l'on connaît:",
    "options": [
-    "pression, volume, température et nombre de moles",
     "la densité seulement",
     "la couleur seulement",
-    "le volume seulement"
+    "le volume seulement",
+    "pression, volume, température et nombre de moles"
    ],
    "answer": "pression, volume, température et nombre de moles",
    "generated": true,
@@ -621,20 +593,6 @@
    "generated": true,
    "sourcePage": 22,
    "source": "authored"
-  },
-  {
-   "lessonId": "b|sec-2|chemistry|fr|5",
-   "format": "mcq",
-   "prompt": "Une brique de jus hermétiquement fermée se gonfle lorsqu'on la laisse dans une voiture où la température est élevée.",
-   "answer": "True",
-   "generated": true,
-   "sourcePage": 23,
-   "source": "authored",
-   "options": [
-    "True",
-    "False"
-   ],
-   "id": "b|sec-2|chemistry|fr|5#8"
   },
   {
    "id": "b|sec-2|chemistry|fr|6#1",
@@ -658,8 +616,8 @@
    "format": "mcq",
    "prompt": "La pression partielle d'un gaz est la pression qu'il exercerait s'il occupait:",
    "options": [
-    "seul le même volume que le mélange",
     "un volume plus petit",
+    "seul le même volume que le mélange",
     "un volume plus grand",
     "la moitié du volume"
    ],
@@ -674,9 +632,9 @@
    "format": "mcq",
    "prompt": "Le plongeur respire un mélange d'oxygène et d'azote plutôt que de l'oxygène pur parce que:",
    "options": [
-    "les proportions des gaz modifient les effets de la pression sur le corps",
     "l'oxygène pur est toxique à toute profondeur",
     "l'azote fournit de l'énergie",
+    "les proportions des gaz modifient les effets de la pression sur le corps",
     "l'oxygène ne se dissout pas"
    ],
    "answer": "les proportions des gaz modifient les effets de la pression sur le corps",
@@ -700,10 +658,10 @@
    "format": "mcq",
    "prompt": "Pour prévoir le comportement d'un mélange gazeux on analyse:",
    "options": [
-    "la contribution de chaque gaz à la pression totale",
     "la couleur du mélange",
     "une seule température",
-    "la masse de la bouteille"
+    "la masse de la bouteille",
+    "la contribution de chaque gaz à la pression totale"
    ],
    "answer": "la contribution de chaque gaz à la pression totale",
    "generated": true,
@@ -765,8 +723,8 @@
    "sourcePage": 27,
    "source": "authored",
    "options": [
-    "plongeur",
     "dispositif",
+    "plongeur",
     "peut-elle",
     "rechargée"
    ],
@@ -862,8 +820,8 @@
    "format": "mcq",
    "prompt": "L'équation des gaz parfaits est la plus précise à:",
    "options": [
-    "basses pressions et hautes températures",
     "très hautes pressions",
+    "basses pressions et hautes températures",
     "très basses températures",
     "toutes conditions"
    ],
@@ -888,9 +846,9 @@
    "format": "mcq",
    "prompt": "Un gaz stocké dans une bouteille de plongée à très haute pression se comporte:",
    "options": [
-    "d'une manière qui s'écarte de l'idéal",
     "parfaitement idéalement",
     "comme un liquide",
+    "d'une manière qui s'écarte de l'idéal",
     "comme à la pression atmosphérique"
    ],
    "answer": "d'une manière qui s'écarte de l'idéal",
@@ -914,10 +872,10 @@
    "format": "mcq",
    "prompt": "L'azote liquide qui se réchauffe lentement jusqu'à la température ambiante représente:",
    "options": [
-    "une basse pression et une température variable",
     "une très haute pression",
     "un gaz parfait",
-    "un solide"
+    "un solide",
+    "une basse pression et une température variable"
    ],
    "answer": "une basse pression et une température variable",
    "generated": true,
@@ -966,8 +924,8 @@
    "format": "mcq",
    "prompt": "Laquelle de ces substances se dissout dans l'eau ?",
    "options": [
-    "Le sel de table",
     "L'huile de cuisson",
+    "Le sel de table",
     "La cire de paraffine",
     "Le benzène"
    ],
@@ -992,9 +950,9 @@
    "format": "mcq",
    "prompt": "Le fait qu'une substance reste dissoute ou se sépare dépend:",
    "options": [
-    "des facteurs qui déterminent la solubilité",
     "de la couleur de la solution",
     "de la forme du flacon",
+    "des facteurs qui déterminent la solubilité",
     "de la durée d'agitation"
    ],
    "answer": "des facteurs qui déterminent la solubilité",
@@ -1018,10 +976,10 @@
    "format": "mcq",
    "prompt": "Pour prévoir si une substance se dissout dans l'eau il faut connaître:",
    "options": [
-    "les propriétés du soluté et du solvant",
     "le volume du flacon",
     "la pression atmosphérique",
-    "la couleur de la substance"
+    "la couleur de la substance",
+    "les propriétés du soluté et du solvant"
    ],
    "answer": "les propriétés du soluté et du solvant",
    "generated": true,
@@ -1037,20 +995,6 @@
    "sourcePage": 40,
    "source": "authored",
    "id": "b|sec-2|chemistry|fr|8#8"
-  },
-  {
-   "lessonId": "b|sec-2|chemistry|fr|8",
-   "format": "mcq",
-   "prompt": "À une température de 20∘ C et sous une pression de 1,0 × 105 Pa, un volume de 125 mL de dioxygène se dissout dans 1,0 L d'eau, sachant que le volume du gaz est mesuré à une température de 0∘ C et sous une pression de 1,0 × 105 Pa.",
-   "answer": "True",
-   "generated": true,
-   "sourcePage": 40,
-   "source": "authored",
-   "options": [
-    "True",
-    "False"
-   ],
-   "id": "b|sec-2|chemistry|fr|8#9"
   },
   {
    "id": "b|sec-2|chemistry|fr|9#1",
@@ -1074,8 +1018,8 @@
    "format": "mcq",
    "prompt": "L'eau de mer reste liquide à une température où un lac d'eau douce gèle parce que:",
    "options": [
-    "les substances dissoutes abaissent le point de congélation",
     "l'eau de mer est plus dense",
+    "les substances dissoutes abaissent le point de congélation",
     "le lac est plus profond",
     "le sel bout"
    ],
@@ -1100,9 +1044,9 @@
    "format": "mcq",
    "prompt": "Augmenter la quantité de sel dissous dans l'eau provoque:",
    "options": [
-    "une plus forte élévation du point d'ébullition",
     "une baisse du point d'ébullition",
     "aucun effet",
+    "une plus forte élévation du point d'ébullition",
     "la solidification de l'eau"
    ],
    "answer": "une plus forte élévation du point d'ébullition",
@@ -1126,10 +1070,10 @@
    "format": "mcq",
    "prompt": "La pression de vapeur d'une solution comparée au solvant pur est:",
    "options": [
-    "plus faible",
     "plus élevée",
     "égale",
-    "nulle"
+    "nulle",
+    "plus faible"
    ],
    "answer": "plus faible",
    "generated": true,
@@ -1181,8 +1125,8 @@
    "sourcePage": 44,
    "source": "authored",
    "options": [
-    "d'ébullition",
     "nombres",
+    "d'ébullition",
     "Identification",
     "Combinons"
    ],
@@ -1222,8 +1166,8 @@
    "source": "authored",
    "options": [
     "nombres",
-    "d'ébullition",
     "Identification",
+    "d'ébullition",
     "Combinons"
    ],
    "id": "b|sec-2|chemistry|fr|9#13"
@@ -1263,24 +1207,10 @@
    "options": [
     "symboles",
     "inversée",
-    "liquide",
-    "l’argent"
+    "l’argent",
+    "liquide"
    ],
    "id": "b|sec-2|chemistry|fr|9#16"
-  },
-  {
-   "lessonId": "b|sec-2|chemistry|fr|9",
-   "format": "mcq",
-   "prompt": "La surfusion (super-cooling) : c'est le phénomène d'abaissement de la température du solvant liquide en dessous de son point de congélation (température de solidification) tout en restant à l'état liquide pendant le refroidissement.",
-   "answer": "True",
-   "generated": true,
-   "sourcePage": 45,
-   "source": "authored",
-   "options": [
-    "True",
-    "False"
-   ],
-   "id": "b|sec-2|chemistry|fr|9#17"
   },
   {
    "id": "b|sec-2|chemistry|fr|10#1",
@@ -1304,8 +1234,8 @@
    "format": "mcq",
    "prompt": "Un concombre placé dans une solution salée concentrée devient plus petit parce que:",
    "options": [
-    "l'eau en sort par osmose",
     "le sel y entre",
+    "l'eau en sort par osmose",
     "ses tissus se décomposent",
     "il perd sa couleur"
    ],
@@ -1330,9 +1260,9 @@
    "format": "mcq",
    "prompt": "Une membrane semi-perméable laisse passer:",
    "options": [
-    "le solvant mais pas certaines substances dissoutes",
     "toutes les particules",
     "les substances dissoutes seulement",
+    "le solvant mais pas certaines substances dissoutes",
     "rien"
    ],
    "answer": "le solvant mais pas certaines substances dissoutes",
@@ -1346,10 +1276,10 @@
    "format": "mcq",
    "prompt": "Dans un tube en U séparé par une membrane semi-perméable, l'eau passe de:",
    "options": [
-    "l'eau pure vers la solution",
     "la solution vers l'eau pure",
     "partout de façon égale",
-    "nulle part"
+    "nulle part",
+    "l'eau pure vers la solution"
    ],
    "answer": "l'eau pure vers la solution",
    "generated": true,
@@ -1435,8 +1365,8 @@
    "sourcePage": 52,
    "source": "authored",
    "options": [
-    "dissolvant",
     "utiliser",
+    "dissolvant",
     "graphite",
     "produisant"
    ],
@@ -1476,8 +1406,8 @@
    "source": "authored",
    "options": [
     "utiliser",
-    "dissolvant",
     "graphite",
+    "dissolvant",
     "produisant"
    ],
    "id": "b|sec-2|chemistry|fr|10#15"
@@ -1542,8 +1472,8 @@
    "format": "mcq",
    "prompt": "Les particules colloïdales peuvent traverser:",
    "options": [
-    "le papier filtre",
     "le cellophane",
+    "le papier filtre",
     "une membrane semi-perméable",
     "rien"
    ],
@@ -1568,9 +1498,9 @@
    "format": "mcq",
    "prompt": "Quand un faisceau laser traverse du lait dilué:",
    "options": [
-    "le trajet du faisceau est visible car la lumière est diffusée",
     "on ne voit rien",
     "le lait devient de l'eau",
+    "le trajet du faisceau est visible car la lumière est diffusée",
     "le lait gèle"
    ],
    "answer": "le trajet du faisceau est visible car la lumière est diffusée",
@@ -1584,10 +1514,10 @@
    "format": "mcq",
    "prompt": "Les colloïdes qui coagulent sous l'action des sels sont:",
    "options": [
-    "des colloïdes hydrophobes",
     "des colloïdes hydrophiles",
     "des solutions vraies",
-    "des cristaux ioniques"
+    "des cristaux ioniques",
+    "des colloïdes hydrophobes"
    ],
    "answer": "des colloïdes hydrophobes",
    "generated": true,
@@ -1978,27 +1908,13 @@
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|11",
-   "format": "mcq",
-   "prompt": "L'exposition d'une solution d'amidon à une lumière vive entraîne l'éclairement du trajet du faisceau lumineux.",
-   "answer": "True",
-   "generated": true,
-   "sourcePage": 57,
-   "source": "authored",
-   "options": [
-    "True",
-    "False"
-   ],
-   "id": "b|sec-2|chemistry|fr|11#36"
-  },
-  {
-   "lessonId": "b|sec-2|chemistry|fr|11",
    "format": "blank",
    "prompt": "Sous une tension en courant continu, les ______ d'hydroxyde de fer(III) se déplacent vers la cathode.",
    "answer": "particules",
    "generated": true,
    "sourcePage": 57,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|11#37"
+   "id": "b|sec-2|chemistry|fr|11#36"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|11",
@@ -2014,7 +1930,7 @@
     "dégagement",
     "courant continu"
    ],
-   "id": "b|sec-2|chemistry|fr|11#38"
+   "id": "b|sec-2|chemistry|fr|11#37"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|11",
@@ -2024,7 +1940,7 @@
    "generated": true,
    "sourcePage": 57,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|11#39"
+   "id": "b|sec-2|chemistry|fr|11#38"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|11",
@@ -2040,7 +1956,7 @@
     "qu’une réaction",
     "l’ajout d’un"
    ],
-   "id": "b|sec-2|chemistry|fr|11#40"
+   "id": "b|sec-2|chemistry|fr|11#39"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|11",
@@ -2050,7 +1966,7 @@
    "generated": true,
    "sourcePage": 57,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|11#41"
+   "id": "b|sec-2|chemistry|fr|11#40"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|11",
@@ -2066,7 +1982,7 @@
     "libérée",
     "demi-équations"
    ],
-   "id": "b|sec-2|chemistry|fr|11#42"
+   "id": "b|sec-2|chemistry|fr|11#41"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|11",
@@ -2076,7 +1992,7 @@
    "generated": true,
    "sourcePage": 57,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|11#43"
+   "id": "b|sec-2|chemistry|fr|11#42"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|11",
@@ -2092,7 +2008,7 @@
     "d'électrolyte",
     "demi-équations"
    ],
-   "id": "b|sec-2|chemistry|fr|11#44"
+   "id": "b|sec-2|chemistry|fr|11#43"
   },
   {
    "id": "b|sec-2|chemistry|fr|12#1",
@@ -2136,8 +2052,8 @@
    "format": "mcq",
    "prompt": "Le nombre de coordination est:",
    "options": [
-    "le nombre d'atomes ou d'ions voisins autour d'un atome",
     "le nombre d'atomes du cristal",
+    "le nombre d'atomes ou d'ions voisins autour d'un atome",
     "le nombre d'électrons",
     "le nombre de types de cristaux"
    ],
@@ -2152,9 +2068,9 @@
    "format": "mcq",
    "prompt": "Bien que les métaux soient faits d'atomes séparés par du vide, ils:",
    "options": [
-    "supportent des charges énormes et servent dans les avions et les ponts",
     "sont fragiles",
     "ne sont pas utilisés industriellement",
+    "supportent des charges énormes et servent dans les avions et les ponts",
     "ne sont pas cristallins"
    ],
    "answer": "supportent des charges énormes et servent dans les avions et les ponts",
@@ -2178,10 +2094,10 @@
    "format": "mcq",
    "prompt": "Les solides dont les particules ne sont pas disposées régulièrement sont dits:",
    "options": [
-    "amorphes",
     "cristallins",
     "ioniques",
-    "moléculaires"
+    "moléculaires",
+    "amorphes"
    ],
    "answer": "amorphes",
    "generated": true,
@@ -2197,20 +2113,6 @@
    "generated": true,
    "sourcePage": 58,
    "source": "authored"
-  },
-  {
-   "lessonId": "b|sec-2|chemistry|fr|12",
-   "format": "mcq",
-   "prompt": "Dans b, en supposant que le rayon atomique est rr et que la longueur de l'arête de la maille est ll, exprimez rr en fonction de ll.",
-   "answer": "True",
-   "generated": true,
-   "sourcePage": 60,
-   "source": "authored",
-   "options": [
-    "True",
-    "False"
-   ],
-   "id": "b|sec-2|chemistry|fr|12#9"
   },
   {
    "id": "b|sec-2|chemistry|fr|13#1",
@@ -2254,8 +2156,8 @@
    "format": "mcq",
    "prompt": "L'arrangement des ions dans un cristal détermine:",
    "options": [
-    "sa structure, sa stabilité et ses propriétés physiques",
     "la couleur de la solution",
+    "sa structure, sa stabilité et ses propriétés physiques",
     "la vitesse d'évaporation seulement",
     "le nombre de moles"
    ],
@@ -2280,9 +2182,9 @@
    "format": "mcq",
    "prompt": "La question directrice demande comment l'arrangement des ions détermine la structure, la stabilité et les propriétés ______ du cristal.",
    "options": [
-    "physiques",
     "chimiques",
     "nucléaires",
+    "physiques",
     "magnétiques"
    ],
    "answer": "physiques",
@@ -2322,8 +2224,8 @@
    "format": "mcq",
    "prompt": "D'après le tableau de données, la masse molaire de l'eau (H2O) est:",
    "options": [
-    "18 g/mol",
     "34 g/mol",
+    "18 g/mol",
     "81 g/mol",
     "6 g/mol"
    ],
@@ -2338,9 +2240,9 @@
    "format": "mcq",
    "prompt": "D'après le tableau de données, la masse molaire de H2S est:",
    "options": [
-    "34 g/mol",
     "18 g/mol",
     "81 g/mol",
+    "34 g/mol",
     "2,4 g/mol"
    ],
    "answer": "34 g/mol",
@@ -2354,10 +2256,10 @@
    "format": "mcq",
    "prompt": "D'après le tableau de données, la masse molaire de HBr est:",
    "options": [
-    "81 g/mol",
     "18 g/mol",
     "34 g/mol",
-    "17 g/mol"
+    "17 g/mol",
+    "81 g/mol"
    ],
    "answer": "81 g/mol",
    "generated": true,
@@ -2386,8 +2288,8 @@
    "format": "mcq",
    "prompt": "La chaleur de fusion de l'eau est:",
    "options": [
-    "6,0 kJ/mol",
     "41 kJ/mol",
+    "6,0 kJ/mol",
     "2,4 kJ/mol",
     "2,2 kJ/mol"
    ],
@@ -2402,9 +2304,9 @@
    "format": "mcq",
    "prompt": "La chaleur de vaporisation de H2S est:",
    "options": [
-    "18 kJ/mol",
     "41 kJ/mol",
     "17 kJ/mol",
+    "18 kJ/mol",
     "6,0 kJ/mol"
    ],
    "answer": "18 kJ/mol",
@@ -2418,10 +2320,10 @@
    "format": "mcq",
    "prompt": "La chaleur de vaporisation de HBr est:",
    "options": [
-    "17 kJ/mol",
     "18 kJ/mol",
     "41 kJ/mol",
-    "2,2 kJ/mol"
+    "2,2 kJ/mol",
+    "17 kJ/mol"
    ],
    "answer": "17 kJ/mol",
    "generated": true,
@@ -2450,8 +2352,8 @@
    "format": "mcq",
    "prompt": "La force intermoléculaire dominante dans H2S et HBr est:",
    "options": [
-    "l'interaction dipôle-dipôle et les forces de Van der Waals",
     "la liaison hydrogène",
+    "l'interaction dipôle-dipôle et les forces de Van der Waals",
     "la liaison covalente",
     "la liaison métallique"
    ],
@@ -2466,9 +2368,9 @@
    "format": "mcq",
    "prompt": "Le point d'ébullition de l'eau d'après le tableau est:",
    "options": [
-    "100 °C",
     "-60 °C",
     "-67 °C",
+    "100 °C",
     "0 °C"
    ],
    "answer": "100 °C",
@@ -2482,10 +2384,10 @@
    "format": "mcq",
    "prompt": "Le point d'ébullition de H2S est:",
    "options": [
-    "-60 °C",
     "100 °C",
     "-67 °C",
-    "34 °C"
+    "34 °C",
+    "-60 °C"
    ],
    "answer": "-60 °C",
    "generated": true,
@@ -2514,8 +2416,8 @@
    "format": "mcq",
    "prompt": "La substance qui absorbe la plus grande quantité d'énergie lors du passage de l'état liquide à l'état gazeux est:",
    "options": [
-    "l'eau",
     "H2S",
+    "l'eau",
     "HBr",
     "les trois à égalité"
    ],
@@ -2530,9 +2432,9 @@
    "format": "mcq",
    "prompt": "La raison pour laquelle l'eau absorbe plus d'énergie que les deux autres substances lors de la vaporisation est:",
    "options": [
-    "la présence de liaisons hydrogène plus fortes à rompre",
     "sa masse molaire plus élevée",
     "son point d'ébullition plus bas",
+    "la présence de liaisons hydrogène plus fortes à rompre",
     "l'absence de forces intermoléculaires"
    ],
    "answer": "la présence de liaisons hydrogène plus fortes à rompre",
@@ -2546,10 +2448,10 @@
    "format": "mcq",
    "prompt": "Malgré une masse molaire plus faible, l'eau a un point d'ébullition très supérieur à celui de H2S parce que:",
    "options": [
-    "les liaisons hydrogène de l'eau sont plus fortes que les forces dipôle-dipôle de H2S",
     "l'eau est plus lourde que H2S",
     "H2S n'a aucune force intermoléculaire",
-    "l'eau est un solide à température ambiante"
+    "l'eau est un solide à température ambiante",
+    "les liaisons hydrogène de l'eau sont plus fortes que les forces dipôle-dipôle de H2S"
    ],
    "answer": "les liaisons hydrogène de l'eau sont plus fortes que les forces dipôle-dipôle de H2S",
    "generated": true,
@@ -2578,8 +2480,8 @@
    "format": "mcq",
    "prompt": "Pour passer de la température en Celsius à la température absolue en kelvin, on ajoute:",
    "options": [
-    "273",
     "100",
+    "273",
     "0",
     "50"
    ],
@@ -2594,9 +2496,9 @@
    "format": "mcq",
    "prompt": "La chaleur de fusion est la quantité de chaleur nécessaire pour changer une mole d'un solide en:",
    "options": [
-    "un liquide",
     "un gaz",
     "un plasma",
+    "un liquide",
     "un solide plus dense"
    ],
    "answer": "un liquide",
@@ -2610,10 +2512,10 @@
    "format": "mcq",
    "prompt": "La chaleur de vaporisation est la quantité de chaleur nécessaire pour changer une mole d'un liquide en:",
    "options": [
-    "un gaz",
     "un solide",
     "un liquide plus dense",
-    "un cristal"
+    "un cristal",
+    "un gaz"
    ],
    "answer": "un gaz",
    "generated": true,
@@ -2642,8 +2544,8 @@
    "format": "mcq",
    "prompt": "Pour les forces de Van der Waals, plus la masse moléculaire relative est grande:",
    "options": [
-    "plus les forces sont fortes",
     "plus les forces sont faibles",
+    "plus les forces sont fortes",
     "plus elles deviennent constantes",
     "plus elles disparaissent"
    ],
@@ -2658,9 +2560,9 @@
    "format": "mcq",
    "prompt": "Pour des masses moléculaires relatives similaires, les forces entre molécules polaires sont:",
    "options": [
-    "plus fortes que celles entre molécules non polaires",
     "plus faibles que celles entre molécules non polaires",
     "identiques dans tous les cas",
+    "plus fortes que celles entre molécules non polaires",
     "sans effet sur les points d'ébullition"
    ],
    "answer": "plus fortes que celles entre molécules non polaires",
@@ -2674,10 +2576,10 @@
    "format": "mcq",
    "prompt": "La liaison hydrogène se forme entre deux atomes très électronégatifs qui sont:",
    "options": [
-    "F, O ou N liés de façon covalente à un atome d'hydrogène",
     "C et H uniquement",
     "Na et Cl uniquement",
-    "Fe et Cu uniquement"
+    "Fe et Cu uniquement",
+    "F, O ou N liés de façon covalente à un atome d'hydrogène"
    ],
    "answer": "F, O ou N liés de façon covalente à un atome d'hydrogène",
    "generated": true,
@@ -2706,8 +2608,8 @@
    "format": "mcq",
    "prompt": "Plus les forces attractives entre les particules constitutives sont fortes:",
    "options": [
-    "plus le point de fusion et le point d'ébullition sont élevés",
     "plus le point d'ébullition est bas",
+    "plus le point de fusion et le point d'ébullition sont élevés",
     "plus la masse molaire diminue",
     "moins la substance est stable"
    ],
@@ -2805,26 +2707,12 @@
    "sourcePage": 68,
    "source": "authored",
    "options": [
-    "compresse froide",
     "nuit froide",
     "soudainement froide",
+    "compresse froide",
     "possèdent"
    ],
    "id": "b|sec-2|chemistry|fr|14#35"
-  },
-  {
-   "lessonId": "b|sec-2|chemistry|fr|14",
-   "format": "mcq",
-   "prompt": "1 — Les réactions chimiques et les variations d’enthalpie INTRODUCTION Imaginez que vous tenez une compresse froide instantanée après une blessure sportive.",
-   "answer": "True",
-   "generated": true,
-   "sourcePage": 68,
-   "source": "authored",
-   "options": [
-    "True",
-    "False"
-   ],
-   "id": "b|sec-2|chemistry|fr|14#36"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|14",
@@ -2834,7 +2722,7 @@
    "generated": true,
    "sourcePage": 68,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|14#37"
+   "id": "b|sec-2|chemistry|fr|14#36"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|14",
@@ -2844,7 +2732,7 @@
    "generated": true,
    "sourcePage": 68,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|14#38"
+   "id": "b|sec-2|chemistry|fr|14#37"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|14",
@@ -2856,11 +2744,11 @@
    "source": "authored",
    "options": [
     "sodium",
-    "froide",
     "l’expression",
-    "empêcher"
+    "empêcher",
+    "froide"
    ],
-   "id": "b|sec-2|chemistry|fr|14#39"
+   "id": "b|sec-2|chemistry|fr|14#38"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|14",
@@ -2870,7 +2758,7 @@
    "generated": true,
    "sourcePage": 68,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|14#40"
+   "id": "b|sec-2|chemistry|fr|14#39"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|14",
@@ -2881,12 +2769,12 @@
    "sourcePage": 68,
    "source": "authored",
    "options": [
+    "compresse froide",
     "nuit froide",
     "soudainement froide",
-    "compresse froide",
     "possèdent"
    ],
-   "id": "b|sec-2|chemistry|fr|14#41"
+   "id": "b|sec-2|chemistry|fr|14#40"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|14",
@@ -2896,7 +2784,7 @@
    "generated": true,
    "sourcePage": 68,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|14#42"
+   "id": "b|sec-2|chemistry|fr|14#41"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|14",
@@ -2908,11 +2796,11 @@
    "source": "authored",
    "options": [
     "identiques",
+    "chaleur",
     "expérimentaux",
-    "apparaît",
-    "chaleur"
+    "apparaît"
    ],
-   "id": "b|sec-2|chemistry|fr|14#43"
+   "id": "b|sec-2|chemistry|fr|14#42"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|14",
@@ -2922,7 +2810,7 @@
    "generated": true,
    "sourcePage": 68,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|14#44"
+   "id": "b|sec-2|chemistry|fr|14#43"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|14",
@@ -2933,12 +2821,12 @@
    "sourcePage": 68,
    "source": "authored",
    "options": [
-    "chaleur",
     "identiques",
     "expérimentaux",
+    "chaleur",
     "apparaît"
    ],
-   "id": "b|sec-2|chemistry|fr|14#45"
+   "id": "b|sec-2|chemistry|fr|14#44"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|14",
@@ -2948,7 +2836,7 @@
    "generated": true,
    "sourcePage": 68,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|14#46"
+   "id": "b|sec-2|chemistry|fr|14#45"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|14",
@@ -2958,7 +2846,7 @@
    "generated": true,
    "sourcePage": 68,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|14#47"
+   "id": "b|sec-2|chemistry|fr|14#46"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|14",
@@ -2970,11 +2858,11 @@
    "source": "authored",
    "options": [
     "ci-contre",
-    "exothermiques",
     "L'électrolyse",
-    "transformation"
+    "transformation",
+    "exothermiques"
    ],
-   "id": "b|sec-2|chemistry|fr|14#48"
+   "id": "b|sec-2|chemistry|fr|14#47"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|14",
@@ -2984,7 +2872,7 @@
    "generated": true,
    "sourcePage": 68,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|14#49"
+   "id": "b|sec-2|chemistry|fr|14#48"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|14",
@@ -2995,12 +2883,12 @@
    "sourcePage": 68,
    "source": "authored",
    "options": [
+    "chaleur",
     "identiques",
     "expérimentaux",
-    "chaleur",
     "apparaît"
    ],
-   "id": "b|sec-2|chemistry|fr|14#50"
+   "id": "b|sec-2|chemistry|fr|14#49"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|14",
@@ -3010,7 +2898,7 @@
    "generated": true,
    "sourcePage": 68,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|14#51"
+   "id": "b|sec-2|chemistry|fr|14#50"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|14",
@@ -3022,11 +2910,11 @@
    "source": "authored",
    "options": [
     "identiques",
+    "chaleur",
     "expérimentaux",
-    "apparaît",
-    "chaleur"
+    "apparaît"
    ],
-   "id": "b|sec-2|chemistry|fr|14#52"
+   "id": "b|sec-2|chemistry|fr|14#51"
   },
   {
    "id": "b|sec-2|chemistry|fr|15#1",
@@ -3050,8 +2938,8 @@
    "format": "mcq",
    "prompt": "La combustion du gaz dans un feu de camp est une réaction qui:",
    "options": [
-    "libère de la chaleur et de la lumière",
     "absorbe de la chaleur",
+    "libère de la chaleur et de la lumière",
     "ne montre aucun changement d'énergie",
     "n'a lieu qu'au laboratoire"
    ],
@@ -3086,9 +2974,9 @@
    "format": "mcq",
    "prompt": "Le transfert invisible d'énergie dans les réactions chimiques façonne:",
    "options": [
-    "le monde qui nous entoure",
     "seulement la couleur des substances",
     "la masse des atomes",
+    "le monde qui nous entoure",
     "le nombre de molécules"
    ],
    "answer": "le monde qui nous entoure",
@@ -3112,10 +3000,10 @@
    "format": "mcq",
    "prompt": "La poche de froid utilisée après une blessure sportive repose sur une réaction:",
    "options": [
-    "endothermique",
     "exothermique",
     "qui n'est pas une réaction",
-    "électrique"
+    "électrique",
+    "endothermique"
    ],
    "answer": "endothermique",
    "generated": true,
@@ -4036,27 +3924,13 @@
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
-   "format": "mcq",
-   "prompt": "Puisque la chaleur absorbée lors de l’évaporation de 0,50 mol d’eau est 22 kJ, donc l’enthalpie de la réaction lors de l’évaporation de 1 mole d’eau est 44 kJ/ mol.",
-   "answer": "True",
-   "generated": true,
-   "sourcePage": 71,
-   "source": "authored",
-   "options": [
-    "True",
-    "False"
-   ],
-   "id": "b|sec-2|chemistry|fr|15#78"
-  },
-  {
-   "lessonId": "b|sec-2|chemistry|fr|15",
    "format": "blank",
    "prompt": "Indiquez le type de variation thermique (______ de réaction) représenté par ΔH et la substance concernée.",
    "answer": "l’enthalpie",
    "generated": true,
    "sourcePage": 72,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|15#79"
+   "id": "b|sec-2|chemistry|fr|15#78"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4072,7 +3946,7 @@
     "substance",
     "RÉFÉRENCE"
    ],
-   "id": "b|sec-2|chemistry|fr|15#80"
+   "id": "b|sec-2|chemistry|fr|15#79"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4082,7 +3956,7 @@
    "generated": true,
    "sourcePage": 72,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|15#81"
+   "id": "b|sec-2|chemistry|fr|15#80"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4098,7 +3972,7 @@
     "dispositif",
     "carbone"
    ],
-   "id": "b|sec-2|chemistry|fr|15#82"
+   "id": "b|sec-2|chemistry|fr|15#81"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4108,7 +3982,7 @@
    "generated": true,
    "sourcePage": 72,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|15#83"
+   "id": "b|sec-2|chemistry|fr|15#82"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4124,7 +3998,7 @@
     "basicité",
     "différente"
    ],
-   "id": "b|sec-2|chemistry|fr|15#84"
+   "id": "b|sec-2|chemistry|fr|15#83"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4134,7 +4008,7 @@
    "generated": true,
    "sourcePage": 72,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|15#85"
+   "id": "b|sec-2|chemistry|fr|15#84"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4144,7 +4018,7 @@
    "generated": true,
    "sourcePage": 73,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|15#86"
+   "id": "b|sec-2|chemistry|fr|15#85"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4160,7 +4034,7 @@
     "phénomène",
     "RÉFÉRENCE"
    ],
-   "id": "b|sec-2|chemistry|fr|15#87"
+   "id": "b|sec-2|chemistry|fr|15#86"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4170,7 +4044,7 @@
    "generated": true,
    "sourcePage": 73,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|15#88"
+   "id": "b|sec-2|chemistry|fr|15#87"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4186,7 +4060,7 @@
     "équation",
     "durabilité"
    ],
-   "id": "b|sec-2|chemistry|fr|15#89"
+   "id": "b|sec-2|chemistry|fr|15#88"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4196,7 +4070,7 @@
    "generated": true,
    "sourcePage": 73,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|15#90"
+   "id": "b|sec-2|chemistry|fr|15#89"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4212,7 +4086,7 @@
     "différente",
     "l’énergie"
    ],
-   "id": "b|sec-2|chemistry|fr|15#91"
+   "id": "b|sec-2|chemistry|fr|15#90"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4222,7 +4096,7 @@
    "generated": true,
    "sourcePage": 73,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|15#92"
+   "id": "b|sec-2|chemistry|fr|15#91"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4238,7 +4112,7 @@
     "diminue",
     "réduction"
    ],
-   "id": "b|sec-2|chemistry|fr|15#93"
+   "id": "b|sec-2|chemistry|fr|15#92"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4248,7 +4122,7 @@
    "generated": true,
    "sourcePage": 73,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|15#94"
+   "id": "b|sec-2|chemistry|fr|15#93"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4258,7 +4132,7 @@
    "generated": true,
    "sourcePage": 74,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|15#95"
+   "id": "b|sec-2|chemistry|fr|15#94"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4274,7 +4148,7 @@
     "Baccalauréat",
     "facteurs"
    ],
-   "id": "b|sec-2|chemistry|fr|15#96"
+   "id": "b|sec-2|chemistry|fr|15#95"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4284,7 +4158,7 @@
    "generated": true,
    "sourcePage": 74,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|15#97"
+   "id": "b|sec-2|chemistry|fr|15#96"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4300,7 +4174,7 @@
     "variations",
     "rapport"
    ],
-   "id": "b|sec-2|chemistry|fr|15#98"
+   "id": "b|sec-2|chemistry|fr|15#97"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4316,7 +4190,7 @@
     "exprimez",
     "l’enthalpie"
    ],
-   "id": "b|sec-2|chemistry|fr|15#99"
+   "id": "b|sec-2|chemistry|fr|15#98"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4332,7 +4206,7 @@
     "d’ammonium",
     "complètement"
    ],
-   "id": "b|sec-2|chemistry|fr|15#100"
+   "id": "b|sec-2|chemistry|fr|15#99"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4348,7 +4222,7 @@
     "d’ammonium",
     "complètement"
    ],
-   "id": "b|sec-2|chemistry|fr|15#101"
+   "id": "b|sec-2|chemistry|fr|15#100"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4364,7 +4238,7 @@
     "l’enthalpie",
     "exprimez"
    ],
-   "id": "b|sec-2|chemistry|fr|15#102"
+   "id": "b|sec-2|chemistry|fr|15#101"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4380,7 +4254,7 @@
     "durabilité",
     "équation"
    ],
-   "id": "b|sec-2|chemistry|fr|15#103"
+   "id": "b|sec-2|chemistry|fr|15#102"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4396,7 +4270,7 @@
     "d'électrolyte",
     "dissous"
    ],
-   "id": "b|sec-2|chemistry|fr|15#104"
+   "id": "b|sec-2|chemistry|fr|15#103"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
@@ -4412,7 +4286,7 @@
     "longueur",
     "relargage"
    ],
-   "id": "b|sec-2|chemistry|fr|15#105"
+   "id": "b|sec-2|chemistry|fr|15#104"
   },
   {
    "id": "b|sec-2|chemistry|fr|16#1",
@@ -4456,8 +4330,8 @@
    "format": "mcq",
    "prompt": "Si les enthalpies de deux réactions mènent à une troisième, son enthalpie:",
    "options": [
-    "égale la somme des deux le long du chemin",
     "égale toujours leur différence",
+    "égale la somme des deux le long du chemin",
     "ne peut pas être connue",
     "est nulle"
    ],
@@ -4482,9 +4356,9 @@
    "format": "mcq",
    "prompt": "Utiliser la loi de Hess est utile pour:",
    "options": [
-    "calculer l'enthalpie de réactions difficiles à mesurer en pratique",
     "mesurer la pression de vapeur",
     "déterminer la structure cristalline",
+    "calculer l'enthalpie de réactions difficiles à mesurer en pratique",
     "mesurer la conductivité"
    ],
    "answer": "calculer l'enthalpie de réactions difficiles à mesurer en pratique",
@@ -4508,10 +4382,10 @@
    "format": "mcq",
    "prompt": "La question directrice demande comment déterminer la variation d'énergie d'une réaction qui:",
    "options": [
-    "ne peut pas être mesurée directement",
     "n'a pas de produits",
     "est instantanée",
-    "ne demande aucune énergie"
+    "ne demande aucune énergie",
+    "ne peut pas être mesurée directement"
    ],
    "answer": "ne peut pas être mesurée directement",
    "generated": true,
@@ -4858,27 +4732,13 @@
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|16",
-   "format": "mcq",
-   "prompt": "À partir des équations thermochimiques suivantes, calculez l’énergie de la liaison (enthalpie de la liaison) O–H [kJ/mol] et arrondissez votre réponse au nombre entier le plus proche.",
-   "answer": "True",
-   "generated": true,
-   "sourcePage": 76,
-   "source": "authored",
-   "options": [
-    "True",
-    "False"
-   ],
-   "id": "b|sec-2|chemistry|fr|16#35"
-  },
-  {
-   "lessonId": "b|sec-2|chemistry|fr|16",
    "format": "blank",
    "prompt": "Objectivité : ______ scientifiques obtiennent la même valeur de ΔH lorsqu’ils utilisent les mêmes données.",
    "answer": "Différents",
    "generated": true,
    "sourcePage": 76,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|16#36"
+   "id": "b|sec-2|chemistry|fr|16#35"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|16",
@@ -4894,7 +4754,7 @@
     "libération",
     "possède"
    ],
-   "id": "b|sec-2|chemistry|fr|16#37"
+   "id": "b|sec-2|chemistry|fr|16#36"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|16",
@@ -4904,7 +4764,7 @@
    "generated": true,
    "sourcePage": 77,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|16#38"
+   "id": "b|sec-2|chemistry|fr|16#37"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|16",
@@ -4920,7 +4780,7 @@
     "enthalpie",
     "également"
    ],
-   "id": "b|sec-2|chemistry|fr|16#39"
+   "id": "b|sec-2|chemistry|fr|16#38"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|16",
@@ -4930,7 +4790,7 @@
    "generated": true,
    "sourcePage": 77,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|16#40"
+   "id": "b|sec-2|chemistry|fr|16#39"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|16",
@@ -4946,7 +4806,7 @@
     "déplace-t-il",
     "l’éthanol"
    ],
-   "id": "b|sec-2|chemistry|fr|16#41"
+   "id": "b|sec-2|chemistry|fr|16#40"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|16",
@@ -4956,7 +4816,7 @@
    "generated": true,
    "sourcePage": 77,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|16#42"
+   "id": "b|sec-2|chemistry|fr|16#41"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|16",
@@ -4972,7 +4832,7 @@
     "présence d’un",
     "Lorsqu'une"
    ],
-   "id": "b|sec-2|chemistry|fr|16#43"
+   "id": "b|sec-2|chemistry|fr|16#42"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|16",
@@ -4982,7 +4842,7 @@
    "generated": true,
    "sourcePage": 78,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|16#44"
+   "id": "b|sec-2|chemistry|fr|16#43"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|16",
@@ -4998,7 +4858,7 @@
     "absorbent",
     "valide"
    ],
-   "id": "b|sec-2|chemistry|fr|16#45"
+   "id": "b|sec-2|chemistry|fr|16#44"
   },
   {
    "id": "b|sec-2|chemistry|fr|17#1",
@@ -5032,8 +4892,8 @@
    "format": "mcq",
    "prompt": "Les batteries et les générateurs font fonctionner:",
    "options": [
-    "les hôpitaux, les réseaux de communication et les transports",
     "seulement les usines",
+    "les hôpitaux, les réseaux de communication et les transports",
     "seulement les maisons",
     "seulement les véhicules"
    ],
@@ -5058,9 +4918,9 @@
    "format": "mcq",
    "prompt": "Dans une pile électrochimique, la conversion d'énergie va de:",
    "options": [
-    "chimique vers électrique",
     "électrique vers chimique",
     "thermique vers lumineuse",
+    "chimique vers électrique",
     "lumineuse vers chimique"
    ],
    "answer": "chimique vers électrique",
@@ -5084,10 +4944,10 @@
    "format": "mcq",
    "prompt": "Une coupure générale de courant amène des millions de personnes à dépendre de:",
    "options": [
-    "batteries, générateurs et systèmes de secours",
     "panneaux solaires seulement",
     "l'eau courante",
-    "le charbon directement"
+    "le charbon directement",
+    "batteries, générateurs et systèmes de secours"
    ],
    "answer": "batteries, générateurs et systèmes de secours",
    "generated": true,
@@ -5132,27 +4992,13 @@
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
-   "format": "mcq",
-   "prompt": "3 — Cellule électrochimique (1) — La pile de Daniell INTRODUCTION Imaginez qu’une panne d’électricité survienne soudainement dans votre ville.",
-   "answer": "True",
-   "generated": true,
-   "sourcePage": 79,
-   "source": "authored",
-   "options": [
-    "True",
-    "False"
-   ],
-   "id": "b|sec-2|chemistry|fr|17#11"
-  },
-  {
-   "lessonId": "b|sec-2|chemistry|fr|17",
    "format": "blank",
    "prompt": "En quelques secondes, des millions de personnes dépendent des batteries, des générateurs et des ______ de secours pour maintenir en fonctionnement les hôpitaux, les réseaux de communication et les transports.",
    "answer": "systèmes d’alimentation",
    "generated": true,
    "sourcePage": 79,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|17#12"
+   "id": "b|sec-2|chemistry|fr|17#11"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5168,7 +5014,7 @@
     "boisson",
     "bécher"
    ],
-   "id": "b|sec-2|chemistry|fr|17#13"
+   "id": "b|sec-2|chemistry|fr|17#12"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5178,7 +5024,7 @@
    "generated": true,
    "sourcePage": 79,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|17#14"
+   "id": "b|sec-2|chemistry|fr|17#13"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5188,7 +5034,7 @@
    "generated": true,
    "sourcePage": 79,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|17#15"
+   "id": "b|sec-2|chemistry|fr|17#14"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5204,7 +5050,7 @@
     "électrique",
     "correcte"
    ],
-   "id": "b|sec-2|chemistry|fr|17#16"
+   "id": "b|sec-2|chemistry|fr|17#15"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5214,7 +5060,7 @@
    "generated": true,
    "sourcePage": 79,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|17#17"
+   "id": "b|sec-2|chemistry|fr|17#16"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5230,7 +5076,7 @@
     "différente",
     "l’énergie"
    ],
-   "id": "b|sec-2|chemistry|fr|17#18"
+   "id": "b|sec-2|chemistry|fr|17#17"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5240,7 +5086,7 @@
    "generated": true,
    "sourcePage": 79,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|17#19"
+   "id": "b|sec-2|chemistry|fr|17#18"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5256,7 +5102,7 @@
     "effervescent",
     "correcte"
    ],
-   "id": "b|sec-2|chemistry|fr|17#20"
+   "id": "b|sec-2|chemistry|fr|17#19"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5266,7 +5112,7 @@
    "generated": true,
    "sourcePage": 80,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|17#21"
+   "id": "b|sec-2|chemistry|fr|17#20"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5282,7 +5128,7 @@
     "convertit",
     "correcte"
    ],
-   "id": "b|sec-2|chemistry|fr|17#22"
+   "id": "b|sec-2|chemistry|fr|17#21"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5292,7 +5138,7 @@
    "generated": true,
    "sourcePage": 80,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|17#23"
+   "id": "b|sec-2|chemistry|fr|17#22"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5302,7 +5148,7 @@
    "generated": true,
    "sourcePage": 80,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|17#24"
+   "id": "b|sec-2|chemistry|fr|17#23"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5318,7 +5164,7 @@
     "série électrochimique",
     "être utilisé"
    ],
-   "id": "b|sec-2|chemistry|fr|17#25"
+   "id": "b|sec-2|chemistry|fr|17#24"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5328,7 +5174,7 @@
    "generated": true,
    "sourcePage": 80,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|17#26"
+   "id": "b|sec-2|chemistry|fr|17#25"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5344,7 +5190,7 @@
     "protéines",
     "cuivre"
    ],
-   "id": "b|sec-2|chemistry|fr|17#27"
+   "id": "b|sec-2|chemistry|fr|17#26"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5354,7 +5200,7 @@
    "generated": true,
    "sourcePage": 80,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|17#28"
+   "id": "b|sec-2|chemistry|fr|17#27"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5370,7 +5216,7 @@
     "utilise",
     "positivement"
    ],
-   "id": "b|sec-2|chemistry|fr|17#29"
+   "id": "b|sec-2|chemistry|fr|17#28"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5380,7 +5226,7 @@
    "generated": true,
    "sourcePage": 81,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|17#30"
+   "id": "b|sec-2|chemistry|fr|17#29"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5396,7 +5242,7 @@
     "fabriqué",
     "protéines"
    ],
-   "id": "b|sec-2|chemistry|fr|17#31"
+   "id": "b|sec-2|chemistry|fr|17#30"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5406,7 +5252,7 @@
    "generated": true,
    "sourcePage": 81,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|17#32"
+   "id": "b|sec-2|chemistry|fr|17#31"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5422,7 +5268,7 @@
     "faible",
     "ingénieurs"
    ],
-   "id": "b|sec-2|chemistry|fr|17#33"
+   "id": "b|sec-2|chemistry|fr|17#32"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5432,7 +5278,7 @@
    "generated": true,
    "sourcePage": 81,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|17#34"
+   "id": "b|sec-2|chemistry|fr|17#33"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5442,7 +5288,7 @@
    "generated": true,
    "sourcePage": 81,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|17#35"
+   "id": "b|sec-2|chemistry|fr|17#34"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5458,7 +5304,7 @@
     "prévoir",
     "l’énergie"
    ],
-   "id": "b|sec-2|chemistry|fr|17#36"
+   "id": "b|sec-2|chemistry|fr|17#35"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5468,7 +5314,7 @@
    "generated": true,
    "sourcePage": 82,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|17#37"
+   "id": "b|sec-2|chemistry|fr|17#36"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5478,7 +5324,7 @@
    "generated": true,
    "sourcePage": 82,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|17#38"
+   "id": "b|sec-2|chemistry|fr|17#37"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5488,7 +5334,7 @@
    "generated": true,
    "sourcePage": 82,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|17#39"
+   "id": "b|sec-2|chemistry|fr|17#38"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5504,7 +5350,7 @@
     "référant",
     "Justification"
    ],
-   "id": "b|sec-2|chemistry|fr|17#40"
+   "id": "b|sec-2|chemistry|fr|17#39"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5514,7 +5360,7 @@
    "generated": true,
    "sourcePage": 82,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|17#41"
+   "id": "b|sec-2|chemistry|fr|17#40"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5530,7 +5376,7 @@
     "graphite",
     "l’oxygène"
    ],
-   "id": "b|sec-2|chemistry|fr|17#42"
+   "id": "b|sec-2|chemistry|fr|17#41"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5540,7 +5386,7 @@
    "generated": true,
    "sourcePage": 83,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|17#43"
+   "id": "b|sec-2|chemistry|fr|17#42"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5556,7 +5402,7 @@
     "utilisant",
     "Justification"
    ],
-   "id": "b|sec-2|chemistry|fr|17#44"
+   "id": "b|sec-2|chemistry|fr|17#43"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5566,7 +5412,7 @@
    "generated": true,
    "sourcePage": 83,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|17#45"
+   "id": "b|sec-2|chemistry|fr|17#44"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5576,7 +5422,7 @@
    "generated": true,
    "sourcePage": 83,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|17#46"
+   "id": "b|sec-2|chemistry|fr|17#45"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
@@ -5592,7 +5438,7 @@
     "l’enthalpie",
     "électrodes"
    ],
-   "id": "b|sec-2|chemistry|fr|17#47"
+   "id": "b|sec-2|chemistry|fr|17#46"
   },
   {
    "id": "b|sec-2|chemistry|fr|18#1",
@@ -5626,8 +5472,8 @@
    "format": "mcq",
    "prompt": "Les scientifiques utilisent les preuves chimiques pour expliquer la performance attendue des piles et la:",
    "options": [
-    "prévoir",
     "annuler",
+    "prévoir",
     "ignorer",
     "changer les lois de la chimie"
    ],
@@ -5642,9 +5488,9 @@
    "format": "mcq",
    "prompt": "Différentes piles électrochimiques sont utilisées parce qu'elles:",
    "options": [
-    "stockent et produisent de l'électricité pour des usages différents",
     "fonctionnent toutes de la même façon",
     "ne stockent aucune charge",
+    "stockent et produisent de l'électricité pour des usages différents",
     "ne demandent pas de produits chimiques"
    ],
    "answer": "stockent et produisent de l'électricité pour des usages différents",
@@ -5668,10 +5514,10 @@
    "format": "mcq",
    "prompt": "Quelles piles cette leçon présente-t-elle ?",
    "options": [
-    "Les piles à combustible et les batteries plomb-acide",
     "Les cellules solaires seulement",
     "Les générateurs hydrauliques",
-    "Les réacteurs nucléaires"
+    "Les réacteurs nucléaires",
+    "Les piles à combustible et les batteries plomb-acide"
    ],
    "answer": "Les piles à combustible et les batteries plomb-acide",
    "generated": true,
@@ -5733,8 +5579,8 @@
    "sourcePage": 84,
    "source": "authored",
    "options": [
-    "hydrogène",
     "Valeur",
+    "hydrogène",
     "difficile",
     "L’économie"
    ],
@@ -5774,8 +5620,8 @@
    "source": "authored",
    "options": [
     "l’électrolyte",
-    "plomb-acide",
     "continu",
+    "plomb-acide",
     "Faraday"
    ],
    "id": "b|sec-2|chemistry|fr|18#14"
@@ -5801,8 +5647,8 @@
    "options": [
     "élevée",
     "déposée",
-    "cellules",
-    "milieu"
+    "milieu",
+    "cellules"
    ],
    "id": "b|sec-2|chemistry|fr|18#16"
   },
@@ -5825,10 +5671,10 @@
    "sourcePage": 84,
    "source": "authored",
    "options": [
+    "diminue",
     "métalliques",
     "toujours",
-    "Réfléchis",
-    "diminue"
+    "Réfléchis"
    ],
    "id": "b|sec-2|chemistry|fr|18#18"
   },
@@ -5851,8 +5697,8 @@
    "sourcePage": 84,
    "source": "authored",
    "options": [
-    "électrique",
     "d’équations",
+    "électrique",
     "effervescent",
     "correcte"
    ],
@@ -5878,8 +5724,8 @@
    "source": "authored",
    "options": [
     "circulent-ils",
-    "combustible",
     "Section",
+    "combustible",
     "Concepts"
    ],
    "id": "b|sec-2|chemistry|fr|18#22"
@@ -5905,8 +5751,8 @@
    "options": [
     "dihydrogène",
     "Pensez",
-    "d’électricité",
-    "Electrode"
+    "Electrode",
+    "d’électricité"
    ],
    "id": "b|sec-2|chemistry|fr|18#24"
   },
@@ -5943,10 +5789,10 @@
    "sourcePage": 85,
    "source": "authored",
    "options": [
+    "électrique",
     "d’équations",
     "effervescent",
-    "correcte",
-    "électrique"
+    "correcte"
    ],
    "id": "b|sec-2|chemistry|fr|18#27"
   },
@@ -5983,8 +5829,8 @@
    "sourcePage": 85,
    "source": "authored",
    "options": [
-    "produisent",
     "déterminée",
+    "produisent",
     "métalliques",
     "présentés"
    ],
@@ -6010,8 +5856,8 @@
    "source": "authored",
    "options": [
     "l’électrolyte",
-    "plomb-acide",
     "continu",
+    "plomb-acide",
     "Faraday"
    ],
    "id": "b|sec-2|chemistry|fr|18#32"
@@ -6037,8 +5883,8 @@
    "options": [
     "d’équations",
     "effervescent",
-    "électrique",
-    "correcte"
+    "correcte",
+    "électrique"
    ],
    "id": "b|sec-2|chemistry|fr|18#34"
   },
@@ -6061,10 +5907,10 @@
    "sourcePage": 86,
    "source": "authored",
    "options": [
+    "l’anode",
     "obtient",
     "morceaux",
-    "consommés",
-    "l’anode"
+    "consommés"
    ],
    "id": "b|sec-2|chemistry|fr|18#36"
   },
@@ -6087,8 +5933,8 @@
    "sourcePage": 86,
    "source": "authored",
    "options": [
-    "d’électrons",
     "fermée",
+    "d’électrons",
     "apparaît",
     "Affirmation"
    ],
@@ -6134,8 +5980,8 @@
    "source": "authored",
    "options": [
     "l’électrolyte",
-    "plomb-acide",
     "continu",
+    "plomb-acide",
     "Faraday"
    ],
    "id": "b|sec-2|chemistry|fr|18#42"
@@ -6161,8 +6007,8 @@
    "options": [
     "l’électrolyte",
     "continu",
-    "plomb-acide",
-    "Faraday"
+    "Faraday",
+    "plomb-acide"
    ],
    "id": "b|sec-2|chemistry|fr|18#44"
   },
@@ -6185,10 +6031,10 @@
    "sourcePage": 87,
    "source": "authored",
    "options": [
+    "électrodes",
     "devient",
     "extrait",
-    "l’enthalpie",
-    "électrodes"
+    "l’enthalpie"
    ],
    "id": "b|sec-2|chemistry|fr|18#46"
   },
@@ -6211,8 +6057,8 @@
    "sourcePage": 87,
    "source": "authored",
    "options": [
-    "recharge",
     "contenu",
+    "recharge",
     "convertissent",
     "ACTIVITÉ"
    ],
@@ -6238,8 +6084,8 @@
    "source": "authored",
    "options": [
     "l’électrolyte",
-    "plomb-acide",
     "continu",
+    "plomb-acide",
     "Faraday"
    ],
    "id": "b|sec-2|chemistry|fr|18#50"
@@ -6265,8 +6111,8 @@
    "options": [
     "d’équations",
     "effervescent",
-    "électrique",
-    "correcte"
+    "correcte",
+    "électrique"
    ],
    "id": "b|sec-2|chemistry|fr|18#52"
   },
@@ -6289,10 +6135,10 @@
    "sourcePage": 87,
    "source": "authored",
    "options": [
+    "cathode",
     "chlorure",
     "s’oxydent",
-    "d'hydroxyde",
-    "cathode"
+    "d'hydroxyde"
    ],
    "id": "b|sec-2|chemistry|fr|18#54"
   },
@@ -6315,8 +6161,8 @@
    "sourcePage": 87,
    "source": "authored",
    "options": [
-    "décharge",
     "aucune",
+    "décharge",
     "Synthèse",
     "partiellement"
    ],
@@ -6342,8 +6188,8 @@
    "source": "authored",
    "options": [
     "obtient",
-    "l’anode",
     "morceaux",
+    "l’anode",
     "consommés"
    ],
    "id": "b|sec-2|chemistry|fr|18#58"
@@ -6474,8 +6320,8 @@
    "format": "mcq",
    "prompt": "Les produits de l'électrolyse de la saumure dans cette leçon sont:",
    "options": [
-    "l'hydrogène et le chlore",
     "l'oxygène et l'azote",
+    "l'hydrogène et le chlore",
     "le méthane et l'éthane",
     "le fer et le cuivre"
    ],
@@ -6490,9 +6336,9 @@
    "format": "mcq",
    "prompt": "L'électrolyse nécessite:",
    "options": [
-    "une source extérieure de courant électrique",
     "seulement une forte chaleur",
     "seulement une haute pression",
+    "une source extérieure de courant électrique",
     "de la lumière"
    ],
    "answer": "une source extérieure de courant électrique",
@@ -6516,10 +6362,10 @@
    "format": "mcq",
    "prompt": "Pour produire de l'hydrogène et du chlore, les ingénieurs font passer un courant dans:",
    "options": [
-    "une solution saline",
     "de l'eau pure",
     "de l'huile",
-    "un acide concentré"
+    "un acide concentré",
+    "une solution saline"
    ],
    "answer": "une solution saline",
    "generated": true,
@@ -6581,8 +6427,8 @@
    "sourcePage": 89,
    "source": "authored",
    "options": [
-    "électrodes",
     "devient",
+    "électrodes",
     "extrait",
     "l’enthalpie"
    ],
@@ -6632,8 +6478,8 @@
    "source": "authored",
    "options": [
     "transformer",
-    "présents",
     "déplacera-t-il",
+    "présents",
     "déplacent"
    ],
    "id": "b|sec-2|chemistry|fr|19#15"
@@ -6659,8 +6505,8 @@
    "options": [
     "devient",
     "extrait",
-    "électrodes",
-    "l’enthalpie"
+    "l’enthalpie",
+    "électrodes"
    ],
    "id": "b|sec-2|chemistry|fr|19#17"
   },
@@ -6683,10 +6529,10 @@
    "sourcePage": 90,
    "source": "authored",
    "options": [
+    "membrane échangeuse",
     "oxydation",
     "Lorsqu'une",
-    "constant",
-    "membrane échangeuse"
+    "constant"
    ],
    "id": "b|sec-2|chemistry|fr|19#19"
   },
@@ -6709,8 +6555,8 @@
    "sourcePage": 91,
    "source": "authored",
    "options": [
-    "dépend",
     "solides",
+    "dépend",
     "transférée",
     "gagnent"
    ],
@@ -6736,8 +6582,8 @@
    "source": "authored",
    "options": [
     "circulent-ils",
-    "combustible",
     "Section",
+    "combustible",
     "Concepts"
    ],
    "id": "b|sec-2|chemistry|fr|19#23"
@@ -6773,8 +6619,8 @@
    "options": [
     "presque",
     "Expérience",
-    "s’ionise",
-    "anodique"
+    "anodique",
+    "s’ionise"
    ],
    "id": "b|sec-2|chemistry|fr|19#26"
   },
@@ -6797,10 +6643,10 @@
    "sourcePage": 91,
    "source": "authored",
    "options": [
+    "l’hydrogène",
     "Enzyme",
     "s’oxyde",
-    "provoque",
-    "l’hydrogène"
+    "provoque"
    ],
    "id": "b|sec-2|chemistry|fr|19#28"
   },
@@ -6823,8 +6669,8 @@
    "sourcePage": 91,
    "source": "authored",
    "options": [
-    "l’électrolyse",
     "électrodes",
+    "l’électrolyse",
     "française",
     "d'abord"
    ],
@@ -6860,8 +6706,8 @@
    "source": "authored",
    "options": [
     "oxydation",
-    "membrane échangeuse",
     "Lorsqu'une",
+    "membrane échangeuse",
     "constant"
    ],
    "id": "b|sec-2|chemistry|fr|19#33"
@@ -6901,24 +6747,10 @@
    "options": [
     "devient",
     "extrait",
-    "électrodes",
-    "l’enthalpie"
+    "l’enthalpie",
+    "électrodes"
    ],
    "id": "b|sec-2|chemistry|fr|19#36"
-  },
-  {
-   "lessonId": "b|sec-2|chemistry|fr|19",
-   "format": "mcq",
-   "prompt": "Défiez votre réflexion : Par l’électrolyse d’une solution aqueuse concentrée de chlorure de sodium avec des électrodes en carbone.",
-   "answer": "True",
-   "generated": true,
-   "sourcePage": 93,
-   "source": "authored",
-   "options": [
-    "True",
-    "False"
-   ],
-   "id": "b|sec-2|chemistry|fr|19#37"
   },
   {
    "id": "b|sec-2|chemistry|fr|20#1",
@@ -6962,8 +6794,8 @@
    "format": "mcq",
    "prompt": "Les élèves peuvent recouvrir une pièce de monnaie d'un autre métal par:",
    "options": [
-    "électrolyse",
     "filtration",
+    "électrolyse",
     "distillation",
     "cristallisation"
    ],
@@ -6988,9 +6820,9 @@
    "format": "mcq",
    "prompt": "Les ingénieurs savent à l'avance la quantité de cuivre déposée en mesurant:",
    "options": [
-    "le courant qui traverse la pile",
     "la masse de l'anode",
     "la couleur de la solution",
+    "le courant qui traverse la pile",
     "la taille de la pile"
    ],
    "answer": "le courant qui traverse la pile",
@@ -7014,10 +6846,10 @@
    "format": "mcq",
    "prompt": "La question directrice demande comment prévoir la quantité de produit à partir de mesures comme:",
    "options": [
-    "le courant et la durée",
     "la masse et le volume",
     "la couleur et l'odeur",
-    "la longueur et la largeur"
+    "la longueur et la largeur",
+    "le courant et la durée"
    ],
    "answer": "le courant et la durée",
    "generated": true,
@@ -7347,8 +7179,8 @@
    "options": [
     "devient",
     "extrait",
-    "l’enthalpie",
-    "électrodes"
+    "électrodes",
+    "l’enthalpie"
    ],
    "id": "b|sec-2|chemistry|fr|20#33"
   },
@@ -7385,10 +7217,10 @@
    "sourcePage": 96,
    "source": "authored",
    "options": [
-    "contient",
     "température",
     "dissoute",
-    "nickel"
+    "nickel",
+    "contient"
    ],
    "id": "b|sec-2|chemistry|fr|20#36"
   },
@@ -7425,8 +7257,8 @@
    "sourcePage": 97,
    "source": "authored",
    "options": [
-    "Raffinage électrolytique",
     "cellule électrolytique",
+    "Raffinage électrolytique",
     "concentration molaire",
     "d’ammonium dans"
    ],
@@ -7452,8 +7284,8 @@
    "source": "authored",
    "options": [
     "chlorure",
-    "s’oxydent",
     "cathode",
+    "s’oxydent",
     "d'hydroxyde"
    ],
    "id": "b|sec-2|chemistry|fr|20#41"
@@ -7479,8 +7311,8 @@
    "options": [
     "atomes",
     "essentiel",
-    "pour atteindre",
-    "deux cellules"
+    "deux cellules",
+    "pour atteindre"
    ],
    "id": "b|sec-2|chemistry|fr|20#43"
   },
@@ -7503,10 +7335,10 @@
    "sourcePage": 97,
    "source": "authored",
    "options": [
-    "courant",
     "absence",
     "nombre",
-    "présent"
+    "présent",
+    "courant"
    ],
    "id": "b|sec-2|chemistry|fr|20#45"
   },
@@ -7529,8 +7361,8 @@
    "sourcePage": 98,
    "source": "authored",
    "options": [
-    "dirigent",
     "électrolytique",
+    "dirigent",
     "entoure",
     "Défiez"
    ],
@@ -7576,9 +7408,9 @@
    "source": "authored",
    "options": [
     "dirigent",
+    "électrolytique",
     "entoure",
-    "Défiez",
-    "électrolytique"
+    "Défiez"
    ],
    "id": "b|sec-2|chemistry|fr|20#51"
   },
@@ -7615,9 +7447,9 @@
    "sourcePage": 98,
    "source": "authored",
    "options": [
-    "réalisée",
     "années",
     "travers",
+    "réalisée",
     "d'abaissement"
    ],
    "id": "b|sec-2|chemistry|fr|20#54"
@@ -7642,9 +7474,9 @@
    "source": "authored",
    "options": [
     "chlorure",
-    "cathode",
     "s’oxydent",
-    "d'hydroxyde"
+    "d'hydroxyde",
+    "cathode"
    ],
    "id": "b|sec-2|chemistry|fr|20#56"
   },
@@ -7681,9 +7513,9 @@
    "sourcePage": 99,
    "source": "authored",
    "options": [
+    "cathode",
     "chlorure",
     "s’oxydent",
-    "cathode",
     "d'hydroxyde"
    ],
    "id": "b|sec-2|chemistry|fr|20#59"
@@ -7714,27 +7546,13 @@
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|20",
-   "format": "mcq",
-   "prompt": "Lorsque la décharge se poursuit, un dépôt blanc se forme sur les deux électrodes et la force électromotrice diminue.",
-   "answer": "True",
-   "generated": true,
-   "sourcePage": 99,
-   "source": "authored",
-   "options": [
-    "True",
-    "False"
-   ],
-   "id": "b|sec-2|chemistry|fr|20#62"
-  },
-  {
-   "lessonId": "b|sec-2|chemistry|fr|20",
    "format": "blank",
    "prompt": "La batterie déchargée peut être rechargée en reliant ses électrodes à une source extérieure et en faisant circuler un ______.",
    "answer": "courant",
    "generated": true,
    "sourcePage": 99,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|20#63"
+   "id": "b|sec-2|chemistry|fr|20#62"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|20",
@@ -7746,11 +7564,11 @@
    "source": "authored",
    "options": [
     "devient",
+    "électrodes",
     "extrait",
-    "l’enthalpie",
-    "électrodes"
+    "l’enthalpie"
    ],
-   "id": "b|sec-2|chemistry|fr|20#64"
+   "id": "b|sec-2|chemistry|fr|20#63"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|20",
@@ -7760,7 +7578,7 @@
    "generated": true,
    "sourcePage": 99,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|20#65"
+   "id": "b|sec-2|chemistry|fr|20#64"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|20",
@@ -7771,12 +7589,12 @@
    "sourcePage": 99,
    "source": "authored",
    "options": [
-    "Sulfate",
     "D’ESSAYER",
     "nombreuses",
+    "Sulfate",
     "rechargée"
    ],
-   "id": "b|sec-2|chemistry|fr|20#66"
+   "id": "b|sec-2|chemistry|fr|20#65"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|20",
@@ -7786,7 +7604,7 @@
    "generated": true,
    "sourcePage": 99,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|20#67"
+   "id": "b|sec-2|chemistry|fr|20#66"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|20",
@@ -7798,11 +7616,11 @@
    "source": "authored",
    "options": [
     "nombre",
-    "demi-équation",
     "potassium",
-    "structure"
+    "structure",
+    "demi-équation"
    ],
-   "id": "b|sec-2|chemistry|fr|20#68"
+   "id": "b|sec-2|chemistry|fr|20#67"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|20",
@@ -7812,7 +7630,7 @@
    "generated": true,
    "sourcePage": 99,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|20#69"
+   "id": "b|sec-2|chemistry|fr|20#68"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|20",
@@ -7823,12 +7641,12 @@
    "sourcePage": 99,
    "source": "authored",
    "options": [
+    "électrodes",
     "devient",
     "extrait",
-    "électrodes",
     "l’enthalpie"
    ],
-   "id": "b|sec-2|chemistry|fr|20#70"
+   "id": "b|sec-2|chemistry|fr|20#69"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|20",
@@ -7838,7 +7656,7 @@
    "generated": true,
    "sourcePage": 99,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|20#71"
+   "id": "b|sec-2|chemistry|fr|20#70"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|20",
@@ -7850,11 +7668,11 @@
    "source": "authored",
    "options": [
     "l’électrolyte",
+    "plomb-acide",
     "continu",
-    "Faraday",
-    "plomb-acide"
+    "Faraday"
    ],
-   "id": "b|sec-2|chemistry|fr|20#72"
+   "id": "b|sec-2|chemistry|fr|20#71"
   },
   {
    "id": "b|sec-2|chemistry|fr|21#1",
@@ -7888,8 +7706,8 @@
    "format": "mcq",
    "prompt": "Dans l'industrie, certaines réactions doivent être ralenties pour des raisons de:",
    "options": [
-    "sécurité",
     "coût seulement",
+    "sécurité",
     "couleur",
     "taille"
    ],
@@ -7914,9 +7732,9 @@
    "format": "mcq",
    "prompt": "La vitesse de réaction se calcule à partir de:",
    "options": [
-    "la variation de concentration pendant un temps donné",
     "la masse du récipient",
     "la couleur de la substance",
+    "la variation de concentration pendant un temps donné",
     "la conductivité"
    ],
    "answer": "la variation de concentration pendant un temps donné",
@@ -7940,10 +7758,10 @@
    "format": "mcq",
    "prompt": "La question directrice demande pourquoi certaines réactions prennent des secondes et d'autres:",
    "options": [
-    "des jours, des mois ou des années",
     "seulement des minutes",
     "aucun temps",
-    "exactement une heure"
+    "exactement une heure",
+    "des jours, des mois ou des années"
    ],
    "answer": "des jours, des mois ou des années",
    "generated": true,
@@ -8463,20 +8281,6 @@
    "id": "b|sec-2|chemistry|fr|21#47"
   },
   {
-   "lessonId": "b|sec-2|chemistry|fr|21",
-   "format": "mcq",
-   "prompt": "Prévoyez ce qui se produirait si [A] était divisée par deux alors que [B] reste constante.",
-   "answer": "True",
-   "generated": true,
-   "sourcePage": 104,
-   "source": "authored",
-   "options": [
-    "True",
-    "False"
-   ],
-   "id": "b|sec-2|chemistry|fr|21#48"
-  },
-  {
    "id": "b|sec-2|chemistry|fr|22#1",
    "lessonId": "b|sec-2|chemistry|fr|22",
    "format": "mcq",
@@ -8508,8 +8312,8 @@
    "format": "mcq",
    "prompt": "L'eau oxygénée reste stable des semaines en flacon mais mousse sur une plaie parce que:",
    "options": [
-    "un catalyseur accélère sa décomposition",
     "la pression baisse",
+    "un catalyseur accélère sa décomposition",
     "la concentration augmente",
     "la couleur change"
    ],
@@ -8534,9 +8338,9 @@
    "format": "mcq",
    "prompt": "Élever la température agit sur la vitesse de réaction en:",
    "options": [
-    "l'augmentant",
     "l'arrêtant",
     "la laissant inchangée",
+    "l'augmentant",
     "l'inversant"
    ],
    "answer": "l'augmentant",
@@ -8560,10 +8364,10 @@
    "format": "mcq",
    "prompt": "La question directrice demande comment contrôler la vitesse pour rendre les procédés:",
    "options": [
-    "plus sûrs, plus rapides et plus efficaces",
     "plus lents et moins chers seulement",
     "indépendants des conditions",
-    "impossibles à mesurer"
+    "impossibles à mesurer",
+    "plus sûrs, plus rapides et plus efficaces"
    ],
    "answer": "plus sûrs, plus rapides et plus efficaces",
    "generated": true,
@@ -9757,20 +9561,6 @@
    "id": "b|sec-2|chemistry|fr|22#97"
   },
   {
-   "lessonId": "b|sec-2|chemistry|fr|22",
-   "format": "mcq",
-   "prompt": "Il est préférable de conserver le peroxyde d'hydrogène au réfrigérateur lorsque cela est possible.",
-   "answer": "True",
-   "generated": true,
-   "sourcePage": 110,
-   "source": "authored",
-   "options": [
-    "True",
-    "False"
-   ],
-   "id": "b|sec-2|chemistry|fr|22#98"
-  },
-  {
    "id": "b|sec-2|chemistry|fr|23#1",
    "lessonId": "b|sec-2|chemistry|fr|23",
    "format": "blank",
@@ -9812,8 +9602,8 @@
    "format": "mcq",
    "prompt": "Les réactions qui se produisent dans les deux sens sont dites:",
    "options": [
-    "réversibles",
     "complètes",
+    "réversibles",
     "à sens unique",
     "spontanées"
    ],
@@ -9838,9 +9628,9 @@
    "format": "mcq",
    "prompt": "Si la bouteille reste fermée, le dioxyde de carbone:",
    "options": [
-    "reste dissous dans la boisson",
     "devient gaz aussitôt",
     "se décompose",
+    "reste dissous dans la boisson",
     "disparaît"
    ],
    "answer": "reste dissous dans la boisson",
@@ -9864,10 +9654,10 @@
    "format": "mcq",
    "prompt": "La question directrice demande comment les réactions réversibles atteignent l'équilibre et comment les chimistes:",
    "options": [
-    "prévoient et contrôlent les systèmes chimiques",
     "changent les lois de l'équilibre",
     "éliminent les réactifs",
-    "arrêtent les réactions"
+    "arrêtent les réactions",
+    "prévoient et contrôlent les systèmes chimiques"
    ],
    "answer": "prévoient et contrôlent les systèmes chimiques",
    "generated": true,
@@ -10760,8 +10550,8 @@
    "format": "mcq",
    "prompt": "Le principe de Le Chatelier décrit:",
    "options": [
-    "la réponse d'un système à l'équilibre à un changement de conditions",
     "seulement la vitesse de réaction",
+    "la réponse d'un système à l'équilibre à un changement de conditions",
     "la structure cristalline",
     "le type de liaison"
    ],
@@ -10786,9 +10576,9 @@
    "format": "mcq",
    "prompt": "Élever la température d'une réaction exothermique déplace l'équilibre:",
    "options": [
-    "vers les réactifs",
     "vers les produits",
     "pas du tout",
+    "vers les réactifs",
     "vers l'arrêt"
    ],
    "answer": "vers les réactifs",
@@ -10802,10 +10592,10 @@
    "format": "mcq",
    "prompt": "Un catalyseur agit sur l'équilibre en:",
    "options": [
-    "accélérant son obtention sans changer sa position",
     "le déplaçant vers les produits",
     "le déplaçant vers les réactifs",
-    "le supprimant"
+    "le supprimant",
+    "accélérant son obtention sans changer sa position"
    ],
    "answer": "accélérant son obtention sans changer sa position",
    "generated": true,
@@ -10857,8 +10647,8 @@
    "sourcePage": 116,
    "source": "authored",
    "options": [
-    "Chatelier",
     "liaisons",
+    "Chatelier",
     "membrane",
     "Donnez"
    ],
@@ -10898,8 +10688,8 @@
    "source": "authored",
    "options": [
     "acétate",
-    "d’hydrogène",
     "Constante",
+    "d’hydrogène",
     "immergé"
    ],
    "id": "b|sec-2|chemistry|fr|24#13"
@@ -10925,8 +10715,8 @@
    "options": [
     "fermée",
     "représentant",
-    "production",
-    "froide"
+    "froide",
+    "production"
    ],
    "id": "b|sec-2|chemistry|fr|24#15"
   },
@@ -10949,10 +10739,10 @@
    "sourcePage": 116,
    "source": "authored",
    "options": [
+    "déplace",
     "Donnez",
     "absorption",
-    "chimistes",
-    "déplace"
+    "chimistes"
    ],
    "id": "b|sec-2|chemistry|fr|24#17"
   },
@@ -10975,8 +10765,8 @@
    "sourcePage": 116,
    "source": "authored",
    "options": [
-    "déplace",
     "Donnez",
+    "déplace",
     "absorption",
     "chimistes"
    ],
@@ -11002,8 +10792,8 @@
    "source": "authored",
    "options": [
     "Constante d’équilibre",
-    "état d’équilibre",
     "nous découvrirons",
+    "état d’équilibre",
     "convertissent l’énergie"
    ],
    "id": "b|sec-2|chemistry|fr|24#21"
@@ -11029,8 +10819,8 @@
    "options": [
     "thermique",
     "Déduisez",
-    "d’équilibre",
-    "directement"
+    "directement",
+    "d’équilibre"
    ],
    "id": "b|sec-2|chemistry|fr|24#23"
   },
@@ -11053,10 +10843,10 @@
    "sourcePage": 117,
    "source": "authored",
    "options": [
+    "déplace dans",
     "placé dans",
     "introduite dans",
-    "Application dans",
-    "déplace dans"
+    "Application dans"
    ],
    "id": "b|sec-2|chemistry|fr|24#25"
   },
@@ -11354,27 +11144,13 @@
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|24",
-   "format": "mcq",
-   "prompt": "Le graphique montre la variation de la quantité d’ammoniac formée en fonction du temps à 400 °C et 500 °C, représentée par des courbes continues.",
-   "answer": "True",
-   "generated": true,
-   "sourcePage": 119,
-   "source": "authored",
-   "options": [
-    "True",
-    "False"
-   ],
-   "id": "b|sec-2|chemistry|fr|24#49"
-  },
-  {
-   "lessonId": "b|sec-2|chemistry|fr|24",
    "format": "blank",
    "prompt": "La réaction de formation de ______ est une réaction endothermique.",
    "answer": "l’ammoniac",
    "generated": true,
    "sourcePage": 119,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|24#50"
+   "id": "b|sec-2|chemistry|fr|24#49"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|24",
@@ -11390,7 +11166,7 @@
     "endothermique",
     "directement"
    ],
-   "id": "b|sec-2|chemistry|fr|24#51"
+   "id": "b|sec-2|chemistry|fr|24#50"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|24",
@@ -11400,7 +11176,7 @@
    "generated": true,
    "sourcePage": 119,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|24#52"
+   "id": "b|sec-2|chemistry|fr|24#51"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|24",
@@ -11414,7 +11190,7 @@
     "True",
     "False"
    ],
-   "id": "b|sec-2|chemistry|fr|24#53"
+   "id": "b|sec-2|chemistry|fr|24#52"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|24",
@@ -11424,7 +11200,7 @@
    "generated": true,
    "sourcePage": 119,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|24#54"
+   "id": "b|sec-2|chemistry|fr|24#53"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|24",
@@ -11440,21 +11216,7 @@
     "provenant",
     "formation"
    ],
-   "id": "b|sec-2|chemistry|fr|24#55"
-  },
-  {
-   "lessonId": "b|sec-2|chemistry|fr|24",
-   "format": "mcq",
-   "prompt": "La vitesse de formation de l’ammoniac augmente avec le temps à 400 °C et à 500 °C.",
-   "answer": "True",
-   "generated": true,
-   "sourcePage": 119,
-   "source": "authored",
-   "options": [
-    "True",
-    "False"
-   ],
-   "id": "b|sec-2|chemistry|fr|24#56"
+   "id": "b|sec-2|chemistry|fr|24#54"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|24",
@@ -11464,7 +11226,7 @@
    "generated": true,
    "sourcePage": 119,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|24#57"
+   "id": "b|sec-2|chemistry|fr|24#55"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|24",
@@ -11480,7 +11242,7 @@
     "collisions",
     "l’absorption"
    ],
-   "id": "b|sec-2|chemistry|fr|24#58"
+   "id": "b|sec-2|chemistry|fr|24#56"
   },
   {
    "id": "b|sec-2|chemistry|fr|25#1",
@@ -11514,8 +11276,8 @@
    "format": "mcq",
    "prompt": "Une solution qui ne montre aucune réponse électrique bien qu'elle se dissolve dans l'eau est:",
    "options": [
-    "un non-électrolyte",
     "un électrolyte fort",
+    "un non-électrolyte",
     "un acide fort",
     "une base forte"
    ],
@@ -11540,9 +11302,9 @@
    "format": "mcq",
    "prompt": "Les ions d'une solution proviennent de:",
    "options": [
-    "la dissociation des substances dissoutes",
     "l'évaporation de l'eau",
     "un changement de couleur",
+    "la dissociation des substances dissoutes",
     "une baisse de pression"
    ],
    "answer": "la dissociation des substances dissoutes",
@@ -11566,10 +11328,10 @@
    "format": "mcq",
    "prompt": "La force d'un électrolyte se juge à:",
    "options": [
-    "l'éclat de la lampe du conductimètre",
     "sa couleur",
     "son odeur",
-    "son volume"
+    "son volume",
+    "l'éclat de la lampe du conductimètre"
    ],
    "answer": "l'éclat de la lampe du conductimètre",
    "generated": true,
@@ -11635,8 +11397,8 @@
    "sourcePage": 121,
    "source": "authored",
    "options": [
-    "l’eau pure",
     "Réaction inverse",
+    "l’eau pure",
     "Exemple Lorsque",
     "dissout"
    ],
@@ -11662,8 +11424,8 @@
    "source": "authored",
    "options": [
     "constantes",
-    "complètement",
     "RAPIDE",
+    "complètement",
     "schéma"
    ],
    "id": "b|sec-2|chemistry|fr|25#14"
@@ -11689,8 +11451,8 @@
    "options": [
     "c’est l’eau",
     "fort base",
-    "dans l’eau",
-    "Electrode"
+    "Electrode",
+    "dans l’eau"
    ],
    "id": "b|sec-2|chemistry|fr|25#16"
   },
@@ -11713,10 +11475,10 @@
    "sourcePage": 121,
    "source": "authored",
    "options": [
+    "solutions aqueuses",
     "constituant",
     "énergétique",
-    "avec l’oxygène",
-    "solutions aqueuses"
+    "avec l’oxygène"
    ],
    "id": "b|sec-2|chemistry|fr|25#18"
   },
@@ -11739,8 +11501,8 @@
    "sourcePage": 121,
    "source": "authored",
    "options": [
-    "dissocient",
     "personnes",
+    "dissocient",
     "Affirmation",
     "d’iodure"
    ],
@@ -11766,8 +11528,8 @@
    "source": "authored",
    "options": [
     "solides",
-    "dépend",
     "transférée",
+    "dépend",
     "gagnent"
    ],
    "id": "b|sec-2|chemistry|fr|25#22"
@@ -11793,8 +11555,8 @@
    "options": [
     "personnes",
     "Affirmation",
-    "dissocient",
-    "d’iodure"
+    "d’iodure",
+    "dissocient"
    ],
    "id": "b|sec-2|chemistry|fr|25#24"
   },
@@ -11817,10 +11579,10 @@
    "sourcePage": 121,
    "source": "authored",
    "options": [
+    "dissocient",
     "personnes",
     "Affirmation",
-    "d’iodure",
-    "dissocient"
+    "d’iodure"
    ],
    "id": "b|sec-2|chemistry|fr|25#26"
   },
@@ -11843,8 +11605,8 @@
    "sourcePage": 122,
    "source": "authored",
    "options": [
-    "dans l’eau",
     "c’est l’eau",
+    "dans l’eau",
     "fort base",
     "Electrode"
    ],
@@ -11870,8 +11632,8 @@
    "source": "authored",
    "options": [
     "demandée",
-    "dissociation",
     "Indiquez",
+    "dissociation",
     "appelée"
    ],
    "id": "b|sec-2|chemistry|fr|25#30"
@@ -11897,8 +11659,8 @@
    "options": [
     "obtient",
     "oxygène",
-    "pourquoi",
-    "Preuves"
+    "Preuves",
+    "pourquoi"
    ],
    "id": "b|sec-2|chemistry|fr|25#32"
   },
@@ -11921,10 +11683,10 @@
    "sourcePage": 122,
    "source": "authored",
    "options": [
+    "dissociation",
     "demandée",
     "Indiquez",
-    "appelée",
-    "dissociation"
+    "appelée"
    ],
    "id": "b|sec-2|chemistry|fr|25#34"
   },
@@ -11947,8 +11709,8 @@
    "sourcePage": 122,
    "source": "authored",
    "options": [
-    "l’eau pure",
     "Réaction inverse",
+    "l’eau pure",
     "Exemple Lorsque",
     "dissout"
    ],
@@ -12008,8 +11770,8 @@
    "source": "authored",
    "options": [
     "représente",
-    "électrolytes",
     "valide",
+    "électrolytes",
     "lorsqu’on"
    ],
    "id": "b|sec-2|chemistry|fr|25#41"
@@ -12049,8 +11811,8 @@
    "options": [
     "possède",
     "Valeur",
-    "solutions",
-    "parenthèses"
+    "parenthèses",
+    "solutions"
    ],
    "id": "b|sec-2|chemistry|fr|25#44"
   },
@@ -12100,8 +11862,8 @@
    "format": "mcq",
    "prompt": "Les sels dans l'eau contrôlent:",
    "options": [
-    "l'acidité ou l'alcalinité de l'eau",
     "seulement le point d'ébullition",
+    "l'acidité ou l'alcalinité de l'eau",
     "la couleur de l'eau",
     "seulement la densité"
    ],
@@ -12126,9 +11888,9 @@
    "format": "mcq",
    "prompt": "Mélanger deux solutions limpides peut produire:",
    "options": [
-    "un précipité solide",
     "toujours un gaz",
     "rien du tout",
+    "un précipité solide",
     "un changement de type d'atomes"
    ],
    "answer": "un précipité solide",
@@ -12152,10 +11914,10 @@
    "format": "mcq",
    "prompt": "L'étude des sels et des solutions aqueuses explique:",
    "options": [
-    "pourquoi des solutions d'apparence identique diffèrent par leur acidité",
     "la vitesse de chute des corps",
     "seulement la couleur des cristaux",
-    "la conduction des métaux"
+    "la conduction des métaux",
+    "pourquoi des solutions d'apparence identique diffèrent par leur acidité"
    ],
    "answer": "pourquoi des solutions d'apparence identique diffèrent par leur acidité",
    "generated": true,
@@ -12197,26 +11959,12 @@
    "sourcePage": 127,
    "source": "authored",
    "options": [
-    "chlorhydrique",
     "termes",
+    "chlorhydrique",
     "PENSER",
     "partielles"
    ],
    "id": "b|sec-2|chemistry|fr|26#10"
-  },
-  {
-   "lessonId": "b|sec-2|chemistry|fr|26",
-   "format": "mcq",
-   "prompt": "12 — Sels et solutions aqueuses INTRODUCTION Lorsque de l’acide chlorhydrique est ajouté à une solution d’acétate de sodium, rien de spectaculaire ne semble se produire.",
-   "answer": "True",
-   "generated": true,
-   "sourcePage": 127,
-   "source": "authored",
-   "options": [
-    "True",
-    "False"
-   ],
-   "id": "b|sec-2|chemistry|fr|26#11"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12226,7 +11974,7 @@
    "generated": true,
    "sourcePage": 127,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#12"
+   "id": "b|sec-2|chemistry|fr|26#11"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12238,11 +11986,11 @@
    "source": "authored",
    "options": [
     "dissocient",
-    "réagissent",
     "résultat",
+    "réagissent",
     "positivement"
    ],
-   "id": "b|sec-2|chemistry|fr|26#13"
+   "id": "b|sec-2|chemistry|fr|26#12"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12252,7 +12000,7 @@
    "generated": true,
    "sourcePage": 127,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#14"
+   "id": "b|sec-2|chemistry|fr|26#13"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12265,10 +12013,10 @@
    "options": [
     "Calcul",
     "chimiquement",
-    "faible",
-    "ingénieurs"
+    "ingénieurs",
+    "faible"
    ],
-   "id": "b|sec-2|chemistry|fr|26#15"
+   "id": "b|sec-2|chemistry|fr|26#14"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12278,7 +12026,7 @@
    "generated": true,
    "sourcePage": 127,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#16"
+   "id": "b|sec-2|chemistry|fr|26#15"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12289,12 +12037,12 @@
    "sourcePage": 127,
    "source": "authored",
    "options": [
+    "l’acide",
     "considérant",
     "dispositif",
-    "déterminez",
-    "l’acide"
+    "déterminez"
    ],
-   "id": "b|sec-2|chemistry|fr|26#17"
+   "id": "b|sec-2|chemistry|fr|26#16"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12304,7 +12052,7 @@
    "generated": true,
    "sourcePage": 127,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#18"
+   "id": "b|sec-2|chemistry|fr|26#17"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12315,12 +12063,12 @@
    "sourcePage": 127,
    "source": "authored",
    "options": [
-    "variations",
     "phénomène",
+    "variations",
     "platine",
     "rapport"
    ],
-   "id": "b|sec-2|chemistry|fr|26#19"
+   "id": "b|sec-2|chemistry|fr|26#18"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12330,7 +12078,7 @@
    "generated": true,
    "sourcePage": 128,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#20"
+   "id": "b|sec-2|chemistry|fr|26#19"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12342,11 +12090,11 @@
    "source": "authored",
    "options": [
     "critique",
-    "l'acide",
     "diminué",
+    "l'acide",
     "Formulez"
    ],
-   "id": "b|sec-2|chemistry|fr|26#21"
+   "id": "b|sec-2|chemistry|fr|26#20"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12356,7 +12104,7 @@
    "generated": true,
    "sourcePage": 128,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#22"
+   "id": "b|sec-2|chemistry|fr|26#21"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12369,10 +12117,10 @@
    "options": [
     "preuve",
     "anodique",
-    "Bicarbonate",
-    "potassium"
+    "potassium",
+    "Bicarbonate"
    ],
-   "id": "b|sec-2|chemistry|fr|26#23"
+   "id": "b|sec-2|chemistry|fr|26#22"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12382,7 +12130,7 @@
    "generated": true,
    "sourcePage": 128,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#24"
+   "id": "b|sec-2|chemistry|fr|26#23"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12393,12 +12141,12 @@
    "sourcePage": 128,
    "source": "authored",
    "options": [
+    "l'ionisation",
     "décimaux",
     "attraction",
-    "appropriées",
-    "l'ionisation"
+    "appropriées"
    ],
-   "id": "b|sec-2|chemistry|fr|26#25"
+   "id": "b|sec-2|chemistry|fr|26#24"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12408,7 +12156,7 @@
    "generated": true,
    "sourcePage": 128,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#26"
+   "id": "b|sec-2|chemistry|fr|26#25"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12418,7 +12166,7 @@
    "generated": true,
    "sourcePage": 128,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#27"
+   "id": "b|sec-2|chemistry|fr|26#26"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12429,12 +12177,12 @@
    "sourcePage": 128,
    "source": "authored",
    "options": [
-    "base faible",
     "plus faible",
+    "base faible",
     "l'acide faible",
     "couleur"
    ],
-   "id": "b|sec-2|chemistry|fr|26#28"
+   "id": "b|sec-2|chemistry|fr|26#27"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12444,7 +12192,7 @@
    "generated": true,
    "sourcePage": 128,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#29"
+   "id": "b|sec-2|chemistry|fr|26#28"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12456,11 +12204,11 @@
    "source": "authored",
    "options": [
     "contenant",
-    "molécules",
     "d’ionisation",
+    "molécules",
     "exprimez"
    ],
-   "id": "b|sec-2|chemistry|fr|26#30"
+   "id": "b|sec-2|chemistry|fr|26#29"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12470,7 +12218,7 @@
    "generated": true,
    "sourcePage": 128,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#31"
+   "id": "b|sec-2|chemistry|fr|26#30"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12483,10 +12231,10 @@
    "options": [
     "considérant",
     "dispositif",
-    "l’acide",
-    "déterminez"
+    "déterminez",
+    "l’acide"
    ],
-   "id": "b|sec-2|chemistry|fr|26#32"
+   "id": "b|sec-2|chemistry|fr|26#31"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12496,7 +12244,7 @@
    "generated": true,
    "sourcePage": 128,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#33"
+   "id": "b|sec-2|chemistry|fr|26#32"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12507,12 +12255,12 @@
    "sourcePage": 128,
    "source": "authored",
    "options": [
+    "Correction",
     "compresse",
     "réactifs",
-    "fabriqué",
-    "Correction"
+    "fabriqué"
    ],
-   "id": "b|sec-2|chemistry|fr|26#34"
+   "id": "b|sec-2|chemistry|fr|26#33"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12522,7 +12270,7 @@
    "generated": true,
    "sourcePage": 129,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#35"
+   "id": "b|sec-2|chemistry|fr|26#34"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12533,12 +12281,12 @@
    "sourcePage": 129,
    "source": "authored",
    "options": [
-    "reste pratiquement",
     "effervescent",
+    "reste pratiquement",
     "courant électrique",
     "Évaluez cette"
    ],
-   "id": "b|sec-2|chemistry|fr|26#36"
+   "id": "b|sec-2|chemistry|fr|26#35"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12548,7 +12296,7 @@
    "generated": true,
    "sourcePage": 129,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#37"
+   "id": "b|sec-2|chemistry|fr|26#36"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12560,11 +12308,11 @@
    "source": "authored",
    "options": [
     "effervescent",
-    "reste pratiquement",
     "courant électrique",
+    "reste pratiquement",
     "Évaluez cette"
    ],
-   "id": "b|sec-2|chemistry|fr|26#38"
+   "id": "b|sec-2|chemistry|fr|26#37"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12574,7 +12322,7 @@
    "generated": true,
    "sourcePage": 129,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#39"
+   "id": "b|sec-2|chemistry|fr|26#38"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12587,10 +12335,10 @@
    "options": [
     "vitesse",
     "température",
-    "contrôle",
-    "sécurité"
+    "sécurité",
+    "contrôle"
    ],
-   "id": "b|sec-2|chemistry|fr|26#40"
+   "id": "b|sec-2|chemistry|fr|26#39"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12600,7 +12348,7 @@
    "generated": true,
    "sourcePage": 129,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#41"
+   "id": "b|sec-2|chemistry|fr|26#40"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12611,12 +12359,12 @@
    "sourcePage": 129,
    "source": "authored",
    "options": [
+    "base faible",
     "plus faible",
     "l'acide faible",
-    "acide faible",
-    "base faible"
+    "acide faible"
    ],
-   "id": "b|sec-2|chemistry|fr|26#42"
+   "id": "b|sec-2|chemistry|fr|26#41"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12626,7 +12374,7 @@
    "generated": true,
    "sourcePage": 129,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#43"
+   "id": "b|sec-2|chemistry|fr|26#42"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12637,12 +12385,12 @@
    "sourcePage": 129,
    "source": "authored",
    "options": [
-    "l'acide",
     "critique",
+    "l'acide",
     "diminué",
     "Formulez"
    ],
-   "id": "b|sec-2|chemistry|fr|26#44"
+   "id": "b|sec-2|chemistry|fr|26#43"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12652,7 +12400,7 @@
    "generated": true,
    "sourcePage": 130,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#45"
+   "id": "b|sec-2|chemistry|fr|26#44"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12664,11 +12412,11 @@
    "source": "authored",
    "options": [
     "positifs",
-    "d'acétate",
     "garantir",
+    "d'acétate",
     "donnée"
    ],
-   "id": "b|sec-2|chemistry|fr|26#46"
+   "id": "b|sec-2|chemistry|fr|26#45"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12678,7 +12426,7 @@
    "generated": true,
    "sourcePage": 130,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#47"
+   "id": "b|sec-2|chemistry|fr|26#46"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12688,7 +12436,7 @@
    "generated": true,
    "sourcePage": 130,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#48"
+   "id": "b|sec-2|chemistry|fr|26#47"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12701,10 +12449,10 @@
    "options": [
     "positifs",
     "garantir",
-    "d'acétate",
-    "donnée"
+    "donnée",
+    "d'acétate"
    ],
-   "id": "b|sec-2|chemistry|fr|26#49"
+   "id": "b|sec-2|chemistry|fr|26#48"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12714,7 +12462,7 @@
    "generated": true,
    "sourcePage": 130,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#50"
+   "id": "b|sec-2|chemistry|fr|26#49"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12725,12 +12473,12 @@
    "sourcePage": 130,
    "source": "authored",
    "options": [
+    "quantités",
     "appareils",
     "présentés",
-    "équimolaires",
-    "quantités"
+    "équimolaires"
    ],
-   "id": "b|sec-2|chemistry|fr|26#51"
+   "id": "b|sec-2|chemistry|fr|26#50"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12740,7 +12488,7 @@
    "generated": true,
    "sourcePage": 130,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#52"
+   "id": "b|sec-2|chemistry|fr|26#51"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12751,12 +12499,12 @@
    "sourcePage": 130,
    "source": "authored",
    "options": [
-    "pratiquement",
     "schéma",
+    "pratiquement",
     "égyptien",
     "s'ionise"
    ],
-   "id": "b|sec-2|chemistry|fr|26#53"
+   "id": "b|sec-2|chemistry|fr|26#52"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12766,7 +12514,7 @@
    "generated": true,
    "sourcePage": 130,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#54"
+   "id": "b|sec-2|chemistry|fr|26#53"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12778,11 +12526,11 @@
    "source": "authored",
    "options": [
     "Indiquez",
-    "ions acétate",
     "procédés",
+    "ions acétate",
     "applique"
    ],
-   "id": "b|sec-2|chemistry|fr|26#55"
+   "id": "b|sec-2|chemistry|fr|26#54"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12792,7 +12540,7 @@
    "generated": true,
    "sourcePage": 130,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#56"
+   "id": "b|sec-2|chemistry|fr|26#55"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12805,10 +12553,10 @@
    "options": [
     "schéma",
     "égyptien",
-    "pratiquement",
-    "s'ionise"
+    "s'ionise",
+    "pratiquement"
    ],
-   "id": "b|sec-2|chemistry|fr|26#57"
+   "id": "b|sec-2|chemistry|fr|26#56"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12818,7 +12566,7 @@
    "generated": true,
    "sourcePage": 132,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|26#58"
+   "id": "b|sec-2|chemistry|fr|26#57"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
@@ -12829,12 +12577,12 @@
    "sourcePage": 132,
    "source": "authored",
    "options": [
+    "ions acétate",
     "Indiquez",
     "procédés",
-    "applique",
-    "ions acétate"
+    "applique"
    ],
-   "id": "b|sec-2|chemistry|fr|26#59"
+   "id": "b|sec-2|chemistry|fr|26#58"
   },
   {
    "id": "b|sec-2|chemistry|fr|27#1",
@@ -12868,8 +12616,8 @@
    "format": "mcq",
    "prompt": "La constante de produit de solubilité s'écrit:",
    "options": [
-    "Ksp",
     "Ka",
+    "Ksp",
     "pH",
     "R"
    ],
@@ -12894,9 +12642,9 @@
    "format": "mcq",
    "prompt": "Les ions dissous dans une solution:",
    "options": [
-    "bougent sans cesse et peuvent s'unir pour former un précipité",
     "sont totalement immobiles",
     "disparaissent avec le temps",
+    "bougent sans cesse et peuvent s'unir pour former un précipité",
     "se transforment en atomes"
    ],
    "answer": "bougent sans cesse et peuvent s'unir pour former un précipité",
@@ -12920,10 +12668,10 @@
    "format": "mcq",
    "prompt": "Pour prévoir précisément une précipitation les chimistes utilisent:",
    "options": [
-    "la solubilité et le produit de solubilité",
     "l'enthalpie et la loi de Hess",
     "la vitesse de réaction et les catalyseurs",
-    "la conductivité électrique"
+    "la conductivité électrique",
+    "la solubilité et le produit de solubilité"
    ],
    "answer": "la solubilité et le produit de solubilité",
    "generated": true,
@@ -13009,8 +12757,8 @@
    "sourcePage": 133,
    "source": "authored",
    "options": [
-    "tandis",
     "conducteur",
+    "tandis",
     "d’iodure",
     "d'énergie"
    ],
@@ -13036,8 +12784,8 @@
    "source": "authored",
    "options": [
     "l’augmentation",
-    "précipité",
     "d’autres",
+    "précipité",
     "propane"
    ],
    "id": "b|sec-2|chemistry|fr|27#16"
@@ -13063,8 +12811,8 @@
    "options": [
     "mouvement",
     "Électroraffinage",
-    "l'équilibre",
-    "différence"
+    "différence",
+    "l'équilibre"
    ],
    "id": "b|sec-2|chemistry|fr|27#18"
   },
@@ -13087,10 +12835,10 @@
    "sourcePage": 133,
    "source": "authored",
    "options": [
+    "précipitation",
     "chemin",
     "lequel",
-    "durable",
-    "précipitation"
+    "durable"
    ],
    "id": "b|sec-2|chemistry|fr|27#20"
   },
@@ -13123,8 +12871,8 @@
    "sourcePage": 134,
    "source": "authored",
    "options": [
-    "précipitation",
     "chemin",
+    "précipitation",
     "lequel",
     "durable"
    ],
@@ -13150,8 +12898,8 @@
    "source": "authored",
    "options": [
     "chemin",
-    "précipitation",
     "lequel",
+    "précipitation",
     "durable"
    ],
    "id": "b|sec-2|chemistry|fr|27#25"
@@ -13191,8 +12939,8 @@
    "options": [
     "peroxyde d'hydrogène",
     "réaction sans",
-    "sulfure d'hydrogène",
-    "mesurée directement"
+    "mesurée directement",
+    "sulfure d'hydrogène"
    ],
    "id": "b|sec-2|chemistry|fr|27#28"
   },
@@ -13229,10 +12977,10 @@
    "sourcePage": 134,
    "source": "authored",
    "options": [
+    "l'équilibre",
     "mouvement",
     "Électroraffinage",
-    "différence",
-    "l'équilibre"
+    "différence"
    ],
    "id": "b|sec-2|chemistry|fr|27#31"
   },
@@ -13255,8 +13003,8 @@
    "sourcePage": 134,
    "source": "authored",
    "options": [
-    "sulfure d'hydrogène",
     "peroxyde d'hydrogène",
+    "sulfure d'hydrogène",
     "réaction sans",
     "mesurée directement"
    ],
@@ -13296,25 +13044,11 @@
    "source": "authored",
    "options": [
     "déplacent",
-    "contenant",
     "morceau",
+    "contenant",
     "libère"
    ],
    "id": "b|sec-2|chemistry|fr|27#36"
-  },
-  {
-   "lessonId": "b|sec-2|chemistry|fr|27",
-   "format": "mcq",
-   "prompt": "Pensez de manière critique : Une usine rejette des eaux usées industrielles contenant des ions plomb Pb2+.",
-   "answer": "True",
-   "generated": true,
-   "sourcePage": 135,
-   "source": "authored",
-   "options": [
-    "True",
-    "False"
-   ],
-   "id": "b|sec-2|chemistry|fr|27#37"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|27",
@@ -13324,7 +13058,7 @@
    "generated": true,
    "sourcePage": 135,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|27#38"
+   "id": "b|sec-2|chemistry|fr|27#37"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|27",
@@ -13337,10 +13071,10 @@
    "options": [
     "Quel processus",
     "D'après",
-    "ions sulfure",
-    "formule"
+    "formule",
+    "ions sulfure"
    ],
-   "id": "b|sec-2|chemistry|fr|27#39"
+   "id": "b|sec-2|chemistry|fr|27#38"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|27",
@@ -13350,7 +13084,7 @@
    "generated": true,
    "sourcePage": 136,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|27#40"
+   "id": "b|sec-2|chemistry|fr|27#39"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|27",
@@ -13360,7 +13094,7 @@
    "generated": true,
    "sourcePage": 137,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|27#41"
+   "id": "b|sec-2|chemistry|fr|27#40"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|27",
@@ -13371,12 +13105,12 @@
    "sourcePage": 137,
    "source": "authored",
    "options": [
+    "Systèmes d'énergie",
     "dans l’énergie",
     "sciences",
-    "L'osmose",
-    "Systèmes d'énergie"
+    "L'osmose"
    ],
-   "id": "b|sec-2|chemistry|fr|27#42"
+   "id": "b|sec-2|chemistry|fr|27#41"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|27",
@@ -13386,7 +13120,7 @@
    "generated": true,
    "sourcePage": 137,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|27#43"
+   "id": "b|sec-2|chemistry|fr|27#42"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|27",
@@ -13396,7 +13130,7 @@
    "generated": true,
    "sourcePage": 137,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|27#44"
+   "id": "b|sec-2|chemistry|fr|27#43"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|27",
@@ -13407,12 +13141,12 @@
    "sourcePage": 137,
    "source": "authored",
    "options": [
-    "combustible",
     "circulent-ils",
+    "combustible",
     "Section",
     "Concepts"
    ],
-   "id": "b|sec-2|chemistry|fr|27#45"
+   "id": "b|sec-2|chemistry|fr|27#44"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|27",
@@ -13422,7 +13156,7 @@
    "generated": true,
    "sourcePage": 137,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|27#46"
+   "id": "b|sec-2|chemistry|fr|27#45"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|27",
@@ -13434,11 +13168,11 @@
    "source": "authored",
    "options": [
     "circulent-ils",
-    "combustible",
     "Section",
+    "combustible",
     "Concepts"
    ],
-   "id": "b|sec-2|chemistry|fr|27#47"
+   "id": "b|sec-2|chemistry|fr|27#46"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|27",
@@ -13448,7 +13182,7 @@
    "generated": true,
    "sourcePage": 137,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|27#48"
+   "id": "b|sec-2|chemistry|fr|27#47"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|27",
@@ -13461,10 +13195,10 @@
    "options": [
     "l’électrolyte",
     "continu",
-    "plomb-acide",
-    "Faraday"
+    "Faraday",
+    "plomb-acide"
    ],
-   "id": "b|sec-2|chemistry|fr|27#49"
+   "id": "b|sec-2|chemistry|fr|27#48"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|27",
@@ -13474,7 +13208,7 @@
    "generated": true,
    "sourcePage": 137,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|27#50"
+   "id": "b|sec-2|chemistry|fr|27#49"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|27",
@@ -13485,12 +13219,12 @@
    "sourcePage": 137,
    "source": "authored",
    "options": [
+    "expliquez",
     "résultat",
     "d’alimentation",
-    "établit",
-    "expliquez"
+    "établit"
    ],
-   "id": "b|sec-2|chemistry|fr|27#51"
+   "id": "b|sec-2|chemistry|fr|27#50"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|27",
@@ -13500,7 +13234,7 @@
    "generated": true,
    "sourcePage": 138,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|27#52"
+   "id": "b|sec-2|chemistry|fr|27#51"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|27",
@@ -13511,12 +13245,12 @@
    "sourcePage": 138,
    "source": "authored",
    "options": [
-    "plomb-acide",
     "l’électrolyte",
+    "plomb-acide",
     "continu",
     "Faraday"
    ],
-   "id": "b|sec-2|chemistry|fr|27#53"
+   "id": "b|sec-2|chemistry|fr|27#52"
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|27",
@@ -13526,7 +13260,7 @@
    "generated": true,
    "sourcePage": 138,
    "source": "authored",
-   "id": "b|sec-2|chemistry|fr|27#54"
+   "id": "b|sec-2|chemistry|fr|27#53"
   }
  ],
  "perLesson": [
@@ -13543,12 +13277,12 @@
   {
    "lessonId": "b|sec-2|chemistry|fr|2",
    "title": "1-2 Équilibre liquide-vapeur et pression de vapeur",
-   "count": 12
+   "count": 11
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|3",
    "title": "1-3 Diagramme de phases",
-   "count": 13
+   "count": 12
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|4",
@@ -13558,7 +13292,7 @@
   {
    "lessonId": "b|sec-2|chemistry|fr|5",
    "title": "1-5 Équation des gaz parfaits",
-   "count": 8
+   "count": 7
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|6",
@@ -13573,12 +13307,12 @@
   {
    "lessonId": "b|sec-2|chemistry|fr|8",
    "title": "1-8 Propriétés des solutions",
-   "count": 9
+   "count": 8
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|9",
    "title": "1-9 Élévation du point d'ébullition et abaissement du point de congélation",
-   "count": 17
+   "count": 16
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|10",
@@ -13588,12 +13322,12 @@
   {
    "lessonId": "b|sec-2|chemistry|fr|11",
    "title": "1-11 Colloïdes",
-   "count": 44
+   "count": 43
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|12",
    "title": "1-12 Structure des cristaux métalliques",
-   "count": 9
+   "count": 8
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|13",
@@ -13603,22 +13337,22 @@
   {
    "lessonId": "b|sec-2|chemistry|fr|14",
    "title": "Chapitre 2، Transformations et équilibre de la matière",
-   "count": 52
+   "count": 51
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|15",
    "title": "2-1 Réactions chimiques et variations d'enthalpie",
-   "count": 105
+   "count": 104
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|16",
    "title": "2-2 Loi de Hess",
-   "count": 45
+   "count": 44
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|17",
    "title": "2-3 Cellule électrochimique (1) (pile Daniell)",
-   "count": 47
+   "count": 46
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|18",
@@ -13628,22 +13362,22 @@
   {
    "lessonId": "b|sec-2|chemistry|fr|19",
    "title": "2-5 Électrolyse (1) (réactions aux électrodes)",
-   "count": 37
+   "count": 36
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|20",
    "title": "2-6 Électrolyse (2) (quantité d'électricité, deux cellules électrolytiques)",
-   "count": 72
+   "count": 71
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|21",
    "title": "2-7 Vitesse de réaction",
-   "count": 48
+   "count": 47
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|22",
    "title": "2-8 Facteurs influençant la vitesse de réaction",
-   "count": 98
+   "count": 97
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|23",
@@ -13653,7 +13387,7 @@
   {
    "lessonId": "b|sec-2|chemistry|fr|24",
    "title": "2-10 Principe de Le Châtelier",
-   "count": 58
+   "count": 56
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|25",
@@ -13663,12 +13397,12 @@
   {
    "lessonId": "b|sec-2|chemistry|fr|26",
    "title": "2-12 Sel et solution aqueuse",
-   "count": 59
+   "count": 58
   },
   {
    "lessonId": "b|sec-2|chemistry|fr|27",
    "title": "2-13 Produit de solubilité",
-   "count": 54
+   "count": 53
   }
  ],
  "lessons": [
