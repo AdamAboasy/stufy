@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { bankSubjectsFor, banksForStudent, partsOf } from '../src/lib/studentBanks.ts';
+import { bankSubjectsFor, banksForStudent, effectiveSubjectIds, partsOf } from '../src/lib/studentBanks.ts';
 import type { BankMeta, Manifest } from '../src/lib/questionIndex.ts';
 
 const DIR = 'src/data/questions';
@@ -170,4 +170,35 @@ test('تحويل id المنهج لسلَج البنك', () => {
   assert.deepEqual(bankSubjectsFor('math', 'sec-3'), ['math-pure']);
   assert.deepEqual(bankSubjectsFor('math', 'sec-2'), ['math', 'math-pure', 'math-applied', 'math-general']);
   assert.deepEqual(bankSubjectsFor('  '), []);
+});
+
+test('حد المواد في الباقة بيقصّ اختيار الطالب: مجاني مادتين مهما اختار', () => {
+  // طالب كان على باقة أعلى واختار ٤ مواد، ثم التجربة/الاشتراك خلص ورجع لمجاني
+  const chosen = ['arabic', 'chemistry', 'physics', 'biology'];
+  const free = banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: chosen, maxSubjects: 2 });
+  assert.deepEqual([...new Set(subjects(free))].sort(), ['arabic', 'chemistry']);
+  // ٥٣٣ عربي تالتة + ٣٩١٠ بنك الكيمياء + ٢٣٦ بنك الكيمياء الخارجي (مندليف)
+  assert.equal(total(free), 533 + 3910 + 236);
+
+  // شاطر ٤ مواد: الاختيار كله بيفضل
+  const basic = banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: chosen, maxSubjects: 4 });
+  assert.deepEqual([...new Set(subjects(basic))].sort(), ['arabic', 'biology', 'chemistry', 'physics']);
+
+  // دحيح وبطل من غير حد
+  for (const unlimited of [Infinity, undefined, null]) {
+    const picked = banksForStudent(banks, {
+      stageId: 'sec-3',
+      system: 'general',
+      subjectIds: chosen,
+      maxSubjects: unlimited as number | null | undefined
+    });
+    assert.equal(new Set(subjects(picked)).size, 4);
+  }
+});
+
+test('القص بيحافظ على ترتيب اختيار الطالب', () => {
+  assert.deepEqual(effectiveSubjectIds(['physics', 'arabic', 'chemistry'], 2), ['physics', 'arabic']);
+  assert.deepEqual(effectiveSubjectIds(['physics', 'arabic'], Infinity), ['physics', 'arabic']);
+  assert.deepEqual(effectiveSubjectIds([], 2), []);
+  assert.deepEqual(effectiveSubjectIds(['  ', 'arabic'], 2), ['arabic']);
 });
