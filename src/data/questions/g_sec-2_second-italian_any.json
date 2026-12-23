@@ -38,32 +38,32 @@
   {
    "lessonId": "g|sec-2|second-italian|any|1",
    "title": "Unità 1: In contatto (preposizioni articolate, chiedere e dire l'orario, orari di apertura, esprimere incertezza, lessico di cellulari e computer)",
-   "count": 129
+   "count": 127
   },
   {
    "lessonId": "g|sec-2|second-italian|any|2",
    "title": "Unità 2: Dov'è? (espressioni di luogo, c'è / ci sono, il partitivo, possessivi, ringraziare e rispondere)",
-   "count": 141
+   "count": 132
   },
   {
    "lessonId": "g|sec-2|second-italian|any|3",
    "title": "Unità 3: Una festa (passato prossimo, ausiliare essere o avere, participio passato regolare, espressioni di tempo, scrivere una email)",
-   "count": 91
+   "count": 83
   },
   {
    "lessonId": "g|sec-2|second-italian|any|4",
    "title": "Unità 4: Quanti regali! (participio passato irregolare, avverbi di tempo con il passato prossimo, le date, mesi e stagioni, verbi modali al passato prossimo)",
-   "count": 93
+   "count": 86
   },
   {
    "lessonId": "g|sec-2|second-italian|any|5",
    "title": "Unità 5: A tavola (possessivi con i nomi di famiglia, parlare dei pasti, la famiglia e i nomi di parentela, alcuni piatti italiani)",
-   "count": 89
+   "count": 82
   },
   {
    "lessonId": "g|sec-2|second-italian|any|6",
    "title": "Unità 6: Cosa cuciniamo? (mi piace / mi piacciono, vorrei, gli alimenti e i gusti, volerci / metterci, il menù e le posate)",
-   "count": 95
+   "count": 86
   }
  ],
  "questions": [
@@ -74,9 +74,9 @@
    "prompt": "Completa: Vado ______ scuola ogni mattina.",
    "options": [
     "alla",
+    "a",
     "all'",
-    "al",
-    "a"
+    "al"
    ],
    "answer": "a",
    "generated": true,
@@ -89,10 +89,10 @@
    "format": "mcq",
    "prompt": "Completa: Paolo telefona ______ amico.",
    "options": [
-    "all'",
     "al",
     "alla",
-    "allo"
+    "allo",
+    "all'"
    ],
    "answer": "all'",
    "generated": true,
@@ -121,10 +121,10 @@
    "format": "mcq",
    "prompt": "Completa: Andiamo ______ Alessia.",
    "options": [
-    "da",
     "dalla",
     "dal",
-    "dalle"
+    "dalle",
+    "da"
    ],
    "answer": "da",
    "generated": true,
@@ -138,9 +138,9 @@
    "prompt": "Completa: Il libro è ______ tavolo.",
    "options": [
     "sullo",
+    "sul",
     "sulla",
-    "sui",
-    "sul"
+    "sui"
    ],
    "answer": "sul",
    "generated": true,
@@ -169,8 +169,8 @@
    "format": "mcq",
    "prompt": "Completa: Le chiavi sono ______ borsa.",
    "options": [
-    "nella",
     "nel",
+    "nella",
     "nello",
     "nelle"
    ],
@@ -186,8 +186,8 @@
    "prompt": "Completa: Parliamo ______ studenti.",
    "options": [
     "dei",
-    "delle",
     "degli",
+    "delle",
     "dello"
    ],
    "answer": "degli",
@@ -201,8 +201,8 @@
    "format": "mcq",
    "prompt": "Completa: Il colore ______ libro è rosso.",
    "options": [
-    "dello",
     "del",
+    "dello",
     "della",
     "dei"
    ],
@@ -218,9 +218,9 @@
    "prompt": "Completa: Vengo ______ casa di Chiara.",
    "options": [
     "dal",
-    "dalla",
     "dallo",
-    "dalle"
+    "dalle",
+    "dalla"
    ],
    "answer": "dalla",
    "generated": true,
@@ -234,8 +234,8 @@
    "prompt": "Che ora è? 10.30 si dice:",
    "options": [
     "è la dieci e mezza",
-    "sono le dieci e mezza",
     "sono le dieci e trenta minuti",
+    "sono le dieci e mezza",
     "è le dieci e mezza"
    ],
    "answer": "sono le dieci e mezza",
@@ -266,8 +266,8 @@
    "prompt": "Che ora è? 12.00 del giorno si dice:",
    "options": [
     "è la mezzogiorno",
-    "è mezzogiorno",
     "sono le mezzogiorno",
+    "è mezzogiorno",
     "è mezza notte"
    ],
    "answer": "è mezzogiorno",
@@ -283,8 +283,8 @@
    "options": [
     "è mezzogiorno",
     "sono le mezzanotte",
-    "è mezzanotte",
-    "è la mezzanotte"
+    "è la mezzanotte",
+    "è mezzanotte"
    ],
    "answer": "è mezzanotte",
    "generated": true,
@@ -331,8 +331,8 @@
    "options": [
     "A quale ora esatta",
     "Che ora",
-    "Alla che",
-    "A che"
+    "A che",
+    "Alla che"
    ],
    "answer": "A che",
    "generated": true,
@@ -346,9 +346,9 @@
    "prompt": "Completa: L'ufficio è aperto ______ 9 ______ 17.",
    "options": [
     "da / a",
+    "dalle / alle",
     "dalle / alla",
-    "dalla / alle",
-    "dalle / alle"
+    "dalla / alle"
    ],
    "answer": "dalle / alle",
    "generated": true,
@@ -361,9 +361,9 @@
    "format": "mcq",
    "prompt": "Il contrario di aperto è:",
    "options": [
-    "chiuso",
     "chiusa",
     "chiude",
+    "chiuso",
     "chiudere"
    ],
    "answer": "chiuso",
@@ -377,8 +377,8 @@
    "format": "mcq",
    "prompt": "Completa: Il negozio ______ alle otto di sera.",
    "options": [
-    "chiuda",
     "chiude",
+    "chiuda",
     "chiudi",
     "chiuso"
    ],
@@ -394,9 +394,9 @@
    "prompt": "Completa: Il museo apre ______ mattina alle nove.",
    "options": [
     "alla",
+    "la",
     "il",
-    "di",
-    "la"
+    "di"
    ],
    "answer": "la",
    "generated": true,
@@ -427,8 +427,8 @@
    "options": [
     "Sicuramente no",
     "Certamente no",
-    "Mai",
-    "Forse"
+    "Forse",
+    "Mai"
    ],
    "answer": "Forse",
    "generated": true,
@@ -441,10 +441,10 @@
    "format": "mcq",
    "prompt": "Completa: Non ______ dove sia Dino.",
    "options": [
+    "so",
     "sai",
     "sa",
-    "sanno",
-    "so"
+    "sanno"
    ],
    "answer": "so",
    "generated": true,
@@ -458,9 +458,9 @@
    "prompt": "Completa: Paolo ______ che Dino è al computer.",
    "options": [
     "credo",
+    "crede",
     "credete",
-    "credere",
-    "crede"
+    "credere"
    ],
    "answer": "crede",
    "generated": true,
@@ -505,9 +505,9 @@
    "format": "mcq",
    "prompt": "Completa: Mando un ______ a Chiara con il cellulare.",
    "options": [
+    "messaggio",
     "messaggia",
     "messaggiare",
-    "messaggio",
     "messaggi"
    ],
    "answer": "messaggio",
@@ -522,8 +522,8 @@
    "prompt": "Completa: Dino ______ al computer da due ore.",
    "options": [
     "giocano",
-    "giocare",
     "gioca",
+    "giocare",
     "giochi"
    ],
    "answer": "gioca",
@@ -537,8 +537,8 @@
    "format": "mcq",
    "prompt": "Completa: Sotto casa mia c'è un ______ Internet.",
    "options": [
-    "point",
     "post",
+    "point",
     "punto esatto",
     "place"
    ],
@@ -601,10 +601,10 @@
    "format": "mcq",
    "prompt": "Completa: Aspetta, ______ so dov'è.",
    "options": [
+    "forse",
     "forza",
     "forse no di",
-    "fors'anche no",
-    "forse"
+    "fors'anche no"
    ],
    "answer": "forse",
    "generated": true,
@@ -780,16 +780,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|second-italian|any|1#47",
-   "lessonId": "g|sec-2|second-italian|any|1",
-   "format": "blank",
-   "prompt": "Completa: Dino è ______ Internet point.",
-   "answer": "all'",
-   "generated": true,
-   "sourcePage": 8,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|second-italian|any|1#48",
    "lessonId": "g|sec-2|second-italian|any|1",
    "format": "blank",
@@ -835,8 +825,8 @@
    "format": "mcq",
    "prompt": "Completa: Il gatto è ______ al tavolo.",
    "options": [
-    "sotto",
     "sopra",
+    "sotto",
     "davanti",
     "dentro"
    ],
@@ -851,8 +841,8 @@
    "format": "mcq",
    "prompt": "Completa: Il libro è ______ al tavolo, non sotto.",
    "options": [
-    "sopra",
     "sotto",
+    "sopra",
     "dentro",
     "dietro"
    ],
@@ -885,8 +875,8 @@
    "options": [
     "davanti",
     "sopra",
-    "dietro",
-    "dentro"
+    "dentro",
+    "dietro"
    ],
    "answer": "dietro",
    "generated": true,
@@ -932,9 +922,9 @@
    "prompt": "Completa: I libri sono ______ allo zaino.",
    "options": [
     "sopra",
-    "dentro",
     "dietro",
-    "davanti"
+    "davanti",
+    "dentro"
    ],
    "answer": "dentro",
    "generated": true,
@@ -947,8 +937,8 @@
    "format": "mcq",
    "prompt": "Completa: ______ un libro sul banco.",
    "options": [
-    "C'è",
     "Ci sono",
+    "C'è",
     "Ci sta",
     "Sono"
    ],
@@ -979,10 +969,10 @@
    "format": "mcq",
    "prompt": "Completa: ______ una penna e due matite.",
    "options": [
+    "C'è",
     "Ci sono",
     "Ci hanno",
-    "Ci stanno",
-    "C'è"
+    "Ci stanno"
    ],
    "answer": "C'è",
    "generated": true,
@@ -997,8 +987,8 @@
    "options": [
     "C'è",
     "Ci è",
-    "Ci sono",
-    "Ci ha"
+    "Ci ha",
+    "Ci sono"
    ],
    "answer": "Ci sono",
    "generated": true,
@@ -1011,9 +1001,9 @@
    "format": "mcq",
    "prompt": "Completa: Vorrei ______ pane.",
    "options": [
+    "del",
     "dei",
     "delle",
-    "del",
     "dello"
    ],
    "answer": "del",
@@ -1027,9 +1017,9 @@
    "format": "mcq",
    "prompt": "Completa: Compro ______ mele.",
    "options": [
+    "delle",
     "dei",
     "del",
-    "delle",
     "degli"
    ],
    "answer": "delle",
@@ -1043,10 +1033,10 @@
    "format": "mcq",
    "prompt": "Completa: Bevo ______ latte.",
    "options": [
-    "del",
     "della",
     "dei",
-    "delle"
+    "delle",
+    "del"
    ],
    "answer": "del",
    "generated": true,
@@ -1059,8 +1049,8 @@
    "format": "mcq",
    "prompt": "Completa: Mangio ______ spaghetti.",
    "options": [
-    "dei",
     "degli",
+    "dei",
     "delle",
     "del"
    ],
@@ -1076,8 +1066,8 @@
    "prompt": "Completa: Questo è ______ libro.",
    "options": [
     "mio il",
-    "il meo",
     "il mio",
+    "il meo",
     "lo mio"
    ],
    "answer": "il mio",
@@ -1093,8 +1083,8 @@
    "options": [
     "Di che",
     "Chi di",
-    "Di chi",
-    "A chi è di"
+    "A chi è di",
+    "Di chi"
    ],
    "answer": "Di chi",
    "generated": true,
@@ -1107,9 +1097,9 @@
    "format": "mcq",
    "prompt": "Completa: Questi sono ______ quaderni.",
    "options": [
+    "i miei",
     "miei i",
     "i meie",
-    "i miei",
     "gli miei"
    ],
    "answer": "i miei",
@@ -1140,8 +1130,8 @@
    "prompt": "Completa: Vivo con ______ genitori.",
    "options": [
     "miei",
-    "gli miei",
     "i miei",
+    "gli miei",
     "i meie"
    ],
    "answer": "i miei",
@@ -1171,9 +1161,9 @@
    "format": "mcq",
    "prompt": "Completa: ______ grazie!",
    "options": [
-    "Molte",
     "Molto",
     "Molti",
+    "Molte",
     "Molta"
    ],
    "answer": "Molte",
@@ -1187,8 +1177,8 @@
    "format": "mcq",
    "prompt": "Risposta a un ringraziamento:",
    "options": [
-    "prego",
     "grazie mille",
+    "prego",
     "per favore",
     "scusi"
    ],
@@ -1204,8 +1194,8 @@
    "prompt": "Completa: Grazie ______ aiuto.",
    "options": [
     "per il",
-    "per l'",
     "per la",
+    "per l'",
     "per lo"
    ],
    "answer": "per l'",
@@ -1236,9 +1226,9 @@
    "prompt": "Completa: La posta è ______ al supermercato.",
    "options": [
     "lontano",
-    "vicino",
     "dentro",
-    "sotto"
+    "sotto",
+    "vicino"
    ],
    "answer": "vicino",
    "generated": true,
@@ -1285,8 +1275,8 @@
    "options": [
     "sul",
     "dal",
-    "al",
-    "nel"
+    "nel",
+    "al"
    ],
    "answer": "nel",
    "generated": true,
@@ -1299,10 +1289,10 @@
    "format": "mcq",
    "prompt": "Completa: Vado ______ banca.",
    "options": [
-    "in",
     "alla",
     "nella",
-    "dalla"
+    "dalla",
+    "in"
    ],
    "answer": "in",
    "generated": true,
@@ -1316,8 +1306,8 @@
    "prompt": "Completa: Vado ______ Italia.",
    "options": [
     "alla",
-    "nella",
     "in",
+    "nella",
     "da"
    ],
    "answer": "in",
@@ -1333,8 +1323,8 @@
    "options": [
     "alla",
     "nello",
-    "in",
-    "da"
+    "da",
+    "in"
    ],
    "answer": "in",
    "generated": true,
@@ -1479,56 +1469,6 @@
    "answer": "Vero",
    "generated": true,
    "sourcePage": 14,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|2#43",
-   "lessonId": "g|sec-2|second-italian|any|2",
-   "format": "blank",
-   "prompt": "Completa: ______ un libro sul banco.",
-   "answer": "C'è",
-   "generated": true,
-   "sourcePage": 14,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|2#44",
-   "lessonId": "g|sec-2|second-italian|any|2",
-   "format": "blank",
-   "prompt": "Completa: ______ tre quaderni nello zaino.",
-   "answer": "Ci sono",
-   "generated": true,
-   "sourcePage": 14,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|2#45",
-   "lessonId": "g|sec-2|second-italian|any|2",
-   "format": "blank",
-   "prompt": "Completa: Vorrei ______ pane.",
-   "answer": "del",
-   "generated": true,
-   "sourcePage": 16,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|2#46",
-   "lessonId": "g|sec-2|second-italian|any|2",
-   "format": "blank",
-   "prompt": "Completa: Compro ______ mele.",
-   "answer": "delle",
-   "generated": true,
-   "sourcePage": 16,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|2#47",
-   "lessonId": "g|sec-2|second-italian|any|2",
-   "format": "blank",
-   "prompt": "Completa: Questo è ______ libro.",
-   "answer": "il mio",
-   "generated": true,
-   "sourcePage": 18,
    "source": "authored"
   },
   {
@@ -2119,56 +2059,6 @@
    "answer": "alle",
    "generated": true,
    "sourcePage": 8,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|1#74",
-   "lessonId": "g|sec-2|second-italian|any|1",
-   "format": "blank",
-   "prompt": "Completa: Parliamo ______ studenti.",
-   "answer": "agli",
-   "generated": true,
-   "sourcePage": 8,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|2#71",
-   "lessonId": "g|sec-2|second-italian|any|2",
-   "format": "blank",
-   "prompt": "Completa: Vivo con ______ genitori.",
-   "answer": "i miei",
-   "generated": true,
-   "sourcePage": 18,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|2#72",
-   "lessonId": "g|sec-2|second-italian|any|2",
-   "format": "blank",
-   "prompt": "Completa: Il gatto è ______ al tavolo.",
-   "answer": "sotto",
-   "generated": true,
-   "sourcePage": 14,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|2#73",
-   "lessonId": "g|sec-2|second-italian|any|2",
-   "format": "blank",
-   "prompt": "Completa: Vado ______ Italia.",
-   "answer": "in",
-   "generated": true,
-   "sourcePage": 14,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|2#74",
-   "lessonId": "g|sec-2|second-italian|any|2",
-   "format": "blank",
-   "prompt": "Completa: ______ molti studenti in classe.",
-   "answer": "Ci sono",
-   "generated": true,
-   "sourcePage": 14,
    "source": "authored"
   },
   {
@@ -3914,9 +3804,9 @@
    "prompt": "Completa: Ieri ______ andato alla festa di Chiara.",
    "options": [
     "ho",
-    "sono",
     "è",
-    "hai"
+    "hai",
+    "sono"
    ],
    "answer": "sono",
    "generated": true,
@@ -3929,8 +3819,8 @@
    "format": "mcq",
    "prompt": "Completa: Noi ______ mangiato una pizza.",
    "options": [
-    "abbiamo",
     "siamo",
+    "abbiamo",
     "avete",
     "hanno"
    ],
@@ -3963,8 +3853,8 @@
    "options": [
     "hanno",
     "è",
-    "sono",
-    "abbiamo"
+    "abbiamo",
+    "sono"
    ],
    "answer": "sono",
    "generated": true,
@@ -4010,9 +3900,9 @@
    "prompt": "Completa: Voi ______ visto un bel film.",
    "options": [
     "siete",
+    "avete",
     "hanno",
-    "abbiamo",
-    "avete"
+    "abbiamo"
    ],
    "answer": "avete",
    "generated": true,
@@ -4025,10 +3915,10 @@
    "format": "mcq",
    "prompt": "Con il verbo andare il passato prossimo usa l'ausiliare:",
    "options": [
-    "essere",
     "avere",
     "stare",
-    "fare"
+    "fare",
+    "essere"
    ],
    "answer": "essere",
    "generated": true,
@@ -4042,8 +3932,8 @@
    "prompt": "Con il verbo mangiare il passato prossimo usa l'ausiliare:",
    "options": [
     "essere",
-    "avere",
     "stare",
+    "avere",
     "andare"
    ],
    "answer": "avere",
@@ -4057,9 +3947,9 @@
    "format": "mcq",
    "prompt": "Completa: La festa ______ stata bellissima.",
    "options": [
-    "è",
     "ha",
     "sono",
+    "è",
     "hanno"
    ],
    "answer": "è",
@@ -4073,8 +3963,8 @@
    "format": "mcq",
    "prompt": "Completa: Noi ______ rimasti a casa.",
    "options": [
-    "siamo",
     "abbiamo",
+    "siamo",
     "siete",
     "hanno"
    ],
@@ -4089,9 +3979,9 @@
    "format": "mcq",
    "prompt": "Completa: Hai ______ la email a Chiara?",
    "options": [
+    "scritto",
     "scritta",
     "scritti",
-    "scritto",
     "scrivere"
    ],
    "answer": "scritto",
@@ -4107,8 +3997,8 @@
    "options": [
     "aperta",
     "aperti",
-    "aperto",
-    "aprire"
+    "aprire",
+    "aperto"
    ],
    "answer": "aperto",
    "generated": true,
@@ -4121,8 +4011,8 @@
    "format": "mcq",
    "prompt": "Completa: Ho ______ la email.",
    "options": [
-    "chiusa",
     "chiuso",
+    "chiusa",
     "chiusi",
     "chiudere"
    ],
@@ -4137,10 +4027,10 @@
    "format": "mcq",
    "prompt": "Completa: Che cosa ______ fatto ieri sera?",
    "options": [
+    "hai",
     "sei",
     "ha",
-    "avete",
-    "hai"
+    "avete"
    ],
    "answer": "hai",
    "generated": true,
@@ -4154,8 +4044,8 @@
    "prompt": "Completa: ______ successo che Dino è arrivato tardi.",
    "options": [
     "Ha",
-    "È",
     "Sono",
+    "È",
     "Hanno"
    ],
    "answer": "È",
@@ -4169,10 +4059,10 @@
    "format": "mcq",
    "prompt": "Completa: Ieri sera ______ una festa da Chiara.",
    "options": [
+    "c'è stata",
     "c'è stato",
     "ci sono stata",
-    "ci è stata",
-    "c'è stata"
+    "ci è stata"
    ],
    "answer": "c'è stata",
    "generated": true,
@@ -4185,10 +4075,10 @@
    "format": "mcq",
    "prompt": "Completa: Due giorni ______ sono andato al cinema.",
    "options": [
-    "fa",
     "prima",
     "dopo",
-    "dopo di"
+    "dopo di",
+    "fa"
    ],
    "answer": "fa",
    "generated": true,
@@ -4202,8 +4092,8 @@
    "prompt": "Completa: ______ settimana ho incontrato Paolo.",
    "options": [
     "Il",
-    "Le",
     "La",
+    "Le",
     "Gli"
    ],
    "answer": "La",
@@ -4217,9 +4107,9 @@
    "format": "mcq",
    "prompt": "Completa: L'anno ______ sono stato in Italia.",
    "options": [
-    "scorso",
     "passato di",
     "scorsa",
+    "scorso",
     "scorsi"
    ],
    "answer": "scorso",
@@ -4234,9 +4124,9 @@
    "prompt": "Completa: ______ mattina mi sono alzato tardi.",
    "options": [
     "Questo",
+    "Questa",
     "Quest'",
-    "Queste",
-    "Questa"
+    "Queste"
    ],
    "answer": "Questa",
    "generated": true,
@@ -4250,8 +4140,8 @@
    "prompt": "Completa: Non ______ mai stato a Roma.",
    "options": [
     "ho",
-    "sono",
     "è",
+    "sono",
     "sei"
    ],
    "answer": "sono",
@@ -4267,8 +4157,8 @@
    "options": [
     "Sono",
     "È",
-    "Ho",
-    "Ha"
+    "Ha",
+    "Ho"
    ],
    "answer": "Ho",
    "generated": true,
@@ -4281,10 +4171,10 @@
    "format": "mcq",
    "prompt": "Completa: Dino non ______ ancora arrivato.",
    "options": [
+    "è",
     "ha",
     "sono",
-    "hanno",
-    "è"
+    "hanno"
    ],
    "answer": "è",
    "generated": true,
@@ -4298,8 +4188,8 @@
    "prompt": "Completa: Abbiamo ______ una bella serata.",
    "options": [
     "passata",
-    "passati",
     "passato",
+    "passati",
     "passare"
    ],
    "answer": "passato",
@@ -4314,9 +4204,9 @@
    "prompt": "Completa: Chiara ______ invitato tutti gli amici.",
    "options": [
     "è",
-    "ha",
     "sono",
-    "hanno"
+    "hanno",
+    "ha"
    ],
    "answer": "ha",
    "generated": true,
@@ -4330,9 +4220,9 @@
    "prompt": "Completa: Gli amici ______ venuti alle nove.",
    "options": [
     "hanno",
-    "sono",
     "è",
-    "abbiamo"
+    "abbiamo",
+    "sono"
    ],
    "answer": "sono",
    "generated": true,
@@ -4345,8 +4235,8 @@
    "format": "mcq",
    "prompt": "Completa: ______ hai conosciuto Chiara?",
    "options": [
-    "Di dove",
     "Dove",
+    "Di dove",
     "Dove di",
     "A dove è"
    ],
@@ -4363,8 +4253,8 @@
    "options": [
     "stato",
     "stati",
-    "stare",
-    "stata"
+    "stata",
+    "stare"
    ],
    "answer": "stata",
    "generated": true,
@@ -4377,10 +4267,10 @@
    "format": "mcq",
    "prompt": "Completa: Noi siamo ______ al cinema.",
    "options": [
+    "andati",
     "andato",
     "andata",
-    "andare",
-    "andati"
+    "andare"
    ],
    "answer": "andati",
    "generated": true,
@@ -4393,9 +4283,9 @@
    "format": "mcq",
    "prompt": "Completa: Lei è ______ a casa presto.",
    "options": [
-    "tornata",
     "tornato",
     "tornati",
+    "tornata",
     "tornare"
    ],
    "answer": "tornata",
@@ -4458,8 +4348,8 @@
    "prompt": "Completa: Il passato prossimo di fare è:",
    "options": [
     "sono fatto",
-    "ho facito",
     "ho fatto",
+    "ho facito",
     "sono faccio"
    ],
    "answer": "ho fatto",
@@ -4473,8 +4363,8 @@
    "format": "mcq",
    "prompt": "Completa: Il passato prossimo di dire è:",
    "options": [
-    "ho detto",
     "sono detto",
+    "ho detto",
     "ho ditto",
     "ho dicuto"
    ],
@@ -4490,8 +4380,8 @@
    "prompt": "Completa: Per aprire una email si usa il verbo:",
    "options": [
     "aprire di più",
-    "aprire",
     "apertare",
+    "aprire",
     "aprire su"
    ],
    "answer": "aprire",
@@ -4506,8 +4396,8 @@
    "prompt": "Completa: In fondo a una email si scrive:",
    "options": [
     "a dopo di",
-    "a presto",
     "a presto di",
+    "a presto",
     "presto a"
    ],
    "answer": "a presto",
@@ -4521,8 +4411,8 @@
    "format": "mcq",
    "prompt": "Completa: In fondo a una email si scrive anche:",
    "options": [
-    "ciao di ciao",
     "ciao",
+    "ciao di ciao",
     "saluti di saluti",
     "ciao e ciao"
    ],
@@ -4538,8 +4428,8 @@
    "prompt": "Completa: Per iniziare una email si scrive:",
    "options": [
     "amico caro di",
-    "caro di amico",
     "caro amico",
+    "caro di amico",
     "amico caro a"
    ],
    "answer": "caro amico",
@@ -4744,36 +4634,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|second-italian|any|3#55",
-   "lessonId": "g|sec-2|second-italian|any|3",
-   "format": "blank",
-   "prompt": "Completa: Ieri ______ andato alla festa di Chiara.",
-   "answer": "sono",
-   "generated": true,
-   "sourcePage": 21,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|3#56",
-   "lessonId": "g|sec-2|second-italian|any|3",
-   "format": "blank",
-   "prompt": "Completa: Noi ______ mangiato una pizza.",
-   "answer": "abbiamo",
-   "generated": true,
-   "sourcePage": 21,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|3#57",
-   "lessonId": "g|sec-2|second-italian|any|3",
-   "format": "blank",
-   "prompt": "Completa: Loro ______ partiti alle otto.",
-   "answer": "sono",
-   "generated": true,
-   "sourcePage": 21,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|second-italian|any|3#58",
    "lessonId": "g|sec-2|second-italian|any|3",
    "format": "blank",
@@ -4794,26 +4654,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|second-italian|any|3#60",
-   "lessonId": "g|sec-2|second-italian|any|3",
-   "format": "blank",
-   "prompt": "Completa: Due giorni ______ sono andato al cinema.",
-   "answer": "fa",
-   "generated": true,
-   "sourcePage": 23,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|3#61",
-   "lessonId": "g|sec-2|second-italian|any|3",
-   "format": "blank",
-   "prompt": "Completa: Dino non ______ ancora arrivato.",
-   "answer": "è",
-   "generated": true,
-   "sourcePage": 23,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|second-italian|any|4#1",
    "lessonId": "g|sec-2|second-italian|any|4",
    "format": "mcq",
@@ -4821,8 +4661,8 @@
    "options": [
     "prenduto",
     "prendato",
-    "prendendo",
-    "preso"
+    "preso",
+    "prendendo"
    ],
    "answer": "preso",
    "generated": true,
@@ -4835,8 +4675,8 @@
    "format": "mcq",
    "prompt": "Completa: Il participio passato di vedere è:",
    "options": [
-    "visto",
     "veduto di più",
+    "visto",
     "vedato",
     "vedendo"
    ],
@@ -4851,8 +4691,8 @@
    "format": "mcq",
    "prompt": "Completa: Il participio passato di leggere è:",
    "options": [
-    "legguto",
     "letto",
+    "legguto",
     "leggendo",
     "letto di"
    ],
@@ -4867,10 +4707,10 @@
    "format": "mcq",
    "prompt": "Completa: Il participio passato di scrivere è:",
    "options": [
+    "scritto",
     "scrivuto",
     "scrivendo",
-    "scrivato",
-    "scritto"
+    "scrivato"
    ],
    "answer": "scritto",
    "generated": true,
@@ -4884,8 +4724,8 @@
    "prompt": "Completa: Il participio passato di mettere è:",
    "options": [
     "mettuto",
-    "messo",
     "mettendo",
+    "messo",
     "mettato"
    ],
    "answer": "messo",
@@ -4899,10 +4739,10 @@
    "format": "mcq",
    "prompt": "Completa: Il participio passato di chiedere è:",
    "options": [
-    "chiesto",
     "chieduto",
     "chiedendo",
-    "chiedato"
+    "chiedato",
+    "chiesto"
    ],
    "answer": "chiesto",
    "generated": true,
@@ -4947,10 +4787,10 @@
    "format": "mcq",
    "prompt": "Completa: Il participio passato di nascere è:",
    "options": [
+    "nato",
     "nasciuto",
     "nascendo",
-    "nasquito",
-    "nato"
+    "nasquito"
    ],
    "answer": "nato",
    "generated": true,
@@ -4963,9 +4803,9 @@
    "format": "mcq",
    "prompt": "Completa: Il participio passato di morire è:",
    "options": [
+    "morto",
     "morito",
     "morendo",
-    "morto",
     "moruto"
    ],
    "answer": "morto",
@@ -4995,8 +4835,8 @@
    "format": "mcq",
    "prompt": "Completa: Il participio passato di scegliere è:",
    "options": [
-    "scegliuto",
     "scelto",
+    "scegliuto",
     "scegliendo",
     "scelgliato"
    ],
@@ -5011,8 +4851,8 @@
    "format": "mcq",
    "prompt": "Completa: Il participio passato di perdere è:",
    "options": [
-    "perso",
     "perduto di più",
+    "perso",
     "perdendo",
     "perdato"
    ],
@@ -5029,8 +4869,8 @@
    "options": [
     "aprito",
     "aprendo",
-    "aperto",
-    "aprato"
+    "aprato",
+    "aperto"
    ],
    "answer": "aperto",
    "generated": true,
@@ -5043,9 +4883,9 @@
    "format": "mcq",
    "prompt": "Completa: Il participio passato di chiudere è:",
    "options": [
-    "chiuso",
     "chiuduto",
     "chiudendo",
+    "chiuso",
     "chiudato"
    ],
    "answer": "chiuso",
@@ -5059,8 +4899,8 @@
    "format": "mcq",
    "prompt": "Completa: Il participio passato di offrire è:",
    "options": [
-    "offrito",
     "offerto",
+    "offrito",
     "offrendo",
     "offrato"
    ],
@@ -5076,9 +4916,9 @@
    "prompt": "Oggi è il primo ______ .",
    "options": [
     "genaio",
+    "gennaio",
     "gennaro",
-    "genai",
-    "gennaio"
+    "genai"
    ],
    "answer": "gennaio",
    "generated": true,
@@ -5092,9 +4932,9 @@
    "prompt": "Il mese dopo marzo è:",
    "options": [
     "maggio",
+    "aprile",
     "giugno",
-    "febbraio",
-    "aprile"
+    "febbraio"
    ],
    "answer": "aprile",
    "generated": true,
@@ -5108,9 +4948,9 @@
    "prompt": "Il mese prima di dicembre è:",
    "options": [
     "ottobre",
+    "novembre",
     "gennaio",
-    "settembre",
-    "novembre"
+    "settembre"
    ],
    "answer": "novembre",
    "generated": true,
@@ -5124,9 +4964,9 @@
    "prompt": "La stagione dopo l'inverno è:",
    "options": [
     "l'estate",
-    "la primavera",
     "l'autunno",
-    "il novembre"
+    "il novembre",
+    "la primavera"
    ],
    "answer": "la primavera",
    "generated": true,
@@ -5139,9 +4979,9 @@
    "format": "mcq",
    "prompt": "La stagione dopo l'estate è:",
    "options": [
-    "l'autunno",
     "la primavera",
     "l'inverno",
+    "l'autunno",
     "il settembre"
    ],
    "answer": "l'autunno",
@@ -5187,8 +5027,8 @@
    "format": "mcq",
    "prompt": "Completa: Oggi è ______ venti dicembre.",
    "options": [
-    "il",
     "al",
+    "il",
     "di",
     "in"
    ],
@@ -5203,10 +5043,10 @@
    "format": "mcq",
    "prompt": "Completa: In inverno fa:",
    "options": [
+    "freddo",
     "caldo",
     "caldissimo",
-    "calore",
-    "freddo"
+    "calore"
    ],
    "answer": "freddo",
    "generated": true,
@@ -5236,8 +5076,8 @@
    "prompt": "Completa: ______ hai comprato il regalo? L'ho comprato ieri.",
    "options": [
     "Quanto",
-    "Quando",
     "Quale",
+    "Quando",
     "Chi"
    ],
    "answer": "Quando",
@@ -5251,8 +5091,8 @@
    "format": "mcq",
    "prompt": "Completa: ______ regalo hai scelto? Un libro.",
    "options": [
-    "Che",
     "Chi",
+    "Che",
     "Quando",
     "Dove"
    ],
@@ -5267,9 +5107,9 @@
    "format": "mcq",
    "prompt": "Completa: Ho comprato un regalo ______ mia sorella.",
    "options": [
+    "per",
     "a di",
     "da di",
-    "per",
     "in di"
    ],
    "answer": "per",
@@ -5300,8 +5140,8 @@
    "prompt": "Completa: Il regalo è ______ Chiara.",
    "options": [
     "a di",
-    "per di",
     "di",
+    "per di",
     "da di"
    ],
    "answer": "di",
@@ -5316,9 +5156,9 @@
    "prompt": "Completa: Ieri ______ potuto venire alla festa.",
    "options": [
     "sono",
-    "ho",
     "è",
-    "ha"
+    "ha",
+    "ho"
    ],
    "answer": "ho",
    "generated": true,
@@ -5332,8 +5172,8 @@
    "prompt": "Completa: Non ______ voluto andare via.",
    "options": [
     "sono",
-    "è",
     "ho",
+    "è",
     "hanno"
    ],
    "answer": "ho",
@@ -5364,9 +5204,9 @@
    "prompt": "Completa: Abbiamo ______ una foto insieme.",
    "options": [
     "prenduto",
-    "preso",
     "prendendo",
-    "prendato"
+    "prendato",
+    "preso"
    ],
    "answer": "preso",
    "generated": true,
@@ -5379,8 +5219,8 @@
    "format": "mcq",
    "prompt": "Completa: Avete ______ il film?",
    "options": [
-    "veduto di",
     "visto",
+    "veduto di",
     "vedando",
     "vedendo"
    ],
@@ -5396,9 +5236,9 @@
    "prompt": "Completa: Ho ______ la verità a Chiara.",
    "options": [
     "ditto",
+    "detto",
     "dicuto",
-    "dicendo",
-    "detto"
+    "dicendo"
    ],
    "answer": "detto",
    "generated": true,
@@ -5412,8 +5252,8 @@
    "prompt": "Completa: Ieri ______ una bella festa.",
    "options": [
     "c'è stato",
-    "c'è stata",
     "ci sono stata",
+    "c'è stata",
     "ci è stato"
    ],
    "answer": "c'è stata",
@@ -5658,26 +5498,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|second-italian|any|4#57",
-   "lessonId": "g|sec-2|second-italian|any|4",
-   "format": "blank",
-   "prompt": "Completa: Il mio compleanno è ______ cinque maggio.",
-   "answer": "il",
-   "generated": true,
-   "sourcePage": 30,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|4#58",
-   "lessonId": "g|sec-2|second-italian|any|4",
-   "format": "blank",
-   "prompt": "Completa: Sono nato ______ 2009.",
-   "answer": "nel",
-   "generated": true,
-   "sourcePage": 30,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|second-italian|any|4#59",
    "lessonId": "g|sec-2|second-italian|any|4",
    "format": "blank",
@@ -5688,23 +5508,13 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|second-italian|any|4#60",
-   "lessonId": "g|sec-2|second-italian|any|4",
-   "format": "blank",
-   "prompt": "Completa: Ho ______ un bel regalo a Chiara.",
-   "answer": "scelto",
-   "generated": true,
-   "sourcePage": 28,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|second-italian|any|5#1",
    "lessonId": "g|sec-2|second-italian|any|5",
    "format": "mcq",
    "prompt": "Completa: ______ sorella cucina molto bene.",
    "options": [
-    "Mia",
     "La mia",
+    "Mia",
     "Mio",
     "Il mia"
    ],
@@ -5720,9 +5530,9 @@
    "prompt": "Completa: ______ nonno abita in campagna.",
    "options": [
     "Il mio",
+    "Mio",
     "Mia",
-    "La mio",
-    "Mio"
+    "La mio"
    ],
    "answer": "Mio",
    "generated": true,
@@ -5735,10 +5545,10 @@
    "format": "mcq",
    "prompt": "Completa: ______ fratelli sono due.",
    "options": [
-    "I miei",
     "Miei",
     "Gli miei",
-    "I meie"
+    "I meie",
+    "I miei"
    ],
    "answer": "I miei",
    "generated": true,
@@ -5784,9 +5594,9 @@
    "prompt": "Completa: Il figlio di mio fratello è ______ .",
    "options": [
     "mio cugino",
-    "mio nipote",
     "mio figlio",
-    "mio zio"
+    "mio zio",
+    "mio nipote"
    ],
    "answer": "mio nipote",
    "generated": true,
@@ -5801,8 +5611,8 @@
    "options": [
     "mia nipote",
     "mia sorella",
-    "mia figlia",
-    "mia cugina"
+    "mia cugina",
+    "mia figlia"
    ],
    "answer": "mia cugina",
    "generated": true,
@@ -5832,9 +5642,9 @@
    "prompt": "Completa: ______ marito di mia zia è mio zio.",
    "options": [
     "Lo",
-    "Il",
     "La",
-    "L'"
+    "L'",
+    "Il"
    ],
    "answer": "Il",
    "generated": true,
@@ -5849,8 +5659,8 @@
    "options": [
     "il",
     "lo",
-    "le",
-    "la"
+    "la",
+    "le"
    ],
    "answer": "la",
    "generated": true,
@@ -5864,8 +5674,8 @@
    "prompt": "Completa: A mezzogiorno mangio ______ .",
    "options": [
     "la pranzo",
-    "lo pranzo",
     "il pranzo",
+    "lo pranzo",
     "le pranzo"
    ],
    "answer": "il pranzo",
@@ -5879,10 +5689,10 @@
    "format": "mcq",
    "prompt": "Completa: La sera mangio ______ .",
    "options": [
-    "la cena",
     "il cena",
     "lo cena",
-    "le cena"
+    "le cena",
+    "la cena"
    ],
    "answer": "la cena",
    "generated": true,
@@ -5896,8 +5706,8 @@
    "prompt": "Completa: ______ sa cucinare in casa tua?",
    "options": [
     "Che",
-    "Chi",
     "Quale",
+    "Chi",
     "Quanto"
    ],
    "answer": "Chi",
@@ -5927,8 +5737,8 @@
    "format": "mcq",
    "prompt": "Completa: Tu ______ nuotare?",
    "options": [
-    "sai di",
     "sai",
+    "sai di",
     "sa",
     "sanno"
    ],
@@ -5959,8 +5769,8 @@
    "format": "mcq",
    "prompt": "Completa: ______ piatto italiano preferito è la pizza.",
    "options": [
-    "Il mio",
     "Mio il",
+    "Il mio",
     "Lo mio",
     "Il meo"
    ],
@@ -5975,9 +5785,9 @@
    "format": "mcq",
    "prompt": "Completa: La pasta al pomodoro è un piatto ______ .",
    "options": [
+    "italiano",
     "italiana",
     "italiani",
-    "italiano",
     "italiane"
    ],
    "answer": "italiano",
@@ -5991,9 +5801,9 @@
    "format": "mcq",
    "prompt": "Completa: La pizza margherita ha pomodoro e ______ .",
    "options": [
+    "mozzarella",
     "riso",
     "pasta",
-    "mozzarella",
     "minestra"
    ],
    "answer": "mozzarella",
@@ -6008,9 +5818,9 @@
    "prompt": "Completa: Il primo piatto è di solito:",
    "options": [
     "la carne",
+    "la pasta",
     "il dolce",
-    "il caffè",
-    "la pasta"
+    "il caffè"
    ],
    "answer": "la pasta",
    "generated": true,
@@ -6024,9 +5834,9 @@
    "prompt": "Completa: Il secondo piatto è di solito:",
    "options": [
     "la pasta",
-    "la carne",
     "il dolce",
-    "l'acqua"
+    "l'acqua",
+    "la carne"
    ],
    "answer": "la carne",
    "generated": true,
@@ -6040,8 +5850,8 @@
    "prompt": "Completa: Alla fine del pasto si mangia:",
    "options": [
     "il primo",
-    "il secondo",
     "il dolce",
+    "il secondo",
     "l'antipasto"
    ],
    "answer": "il dolce",
@@ -6072,9 +5882,9 @@
    "prompt": "Completa: ______ è il marito di mia madre.",
    "options": [
     "Mio zio",
-    "Mio padre",
     "Mio nonno",
-    "Mio fratello"
+    "Mio fratello",
+    "Mio padre"
    ],
    "answer": "Mio padre",
    "generated": true,
@@ -6135,10 +5945,10 @@
    "format": "mcq",
    "prompt": "Completa: A casa mia si mangia ______ sette di sera.",
    "options": [
+    "alle",
     "a le",
     "al",
-    "alla",
-    "alle"
+    "alla"
    ],
    "answer": "alle",
    "generated": true,
@@ -6152,9 +5962,9 @@
    "prompt": "Completa: ______ famiglia è numerosa.",
    "options": [
     "Mia la",
-    "La mia",
     "La mea",
-    "Il mia"
+    "Il mia",
+    "La mia"
    ],
    "answer": "La mia",
    "generated": true,
@@ -6168,8 +5978,8 @@
    "prompt": "Completa: ______ cugini abitano al Cairo.",
    "options": [
     "Miei",
-    "I miei",
     "Gli miei",
+    "I miei",
     "I meie"
    ],
    "answer": "I miei",
@@ -6183,9 +5993,9 @@
    "format": "mcq",
    "prompt": "Completa: La nonna prepara una torta ______ .",
    "options": [
-    "buonissima",
     "buonissimo",
     "buonissimi",
+    "buonissima",
     "buonissime di più"
    ],
    "answer": "buonissima",
@@ -6199,8 +6009,8 @@
    "format": "mcq",
    "prompt": "Completa: In Italia si mangia la pasta quasi ______ giorno.",
    "options": [
-    "ogni",
     "ognuno",
+    "ogni",
     "ognuna",
     "ogni di"
    ],
@@ -6215,10 +6025,10 @@
    "format": "mcq",
    "prompt": "Completa: Il pesce è un alimento ______ .",
    "options": [
+    "leggero",
     "leggera",
     "leggeri",
-    "leggere",
-    "leggero"
+    "leggere"
    ],
    "answer": "leggero",
    "generated": true,
@@ -6233,8 +6043,8 @@
    "options": [
     "importanti",
     "importanta",
-    "importante",
-    "importanto"
+    "importanto",
+    "importante"
    ],
    "answer": "importante",
    "generated": true,
@@ -6263,8 +6073,8 @@
    "format": "mcq",
    "prompt": "Completa: ______ sono i figli dei miei zii.",
    "options": [
-    "I miei nipoti",
     "I miei cugini",
+    "I miei nipoti",
     "I miei fratelli",
     "I miei nonni"
    ],
@@ -6279,8 +6089,8 @@
    "format": "mcq",
    "prompt": "Completa: Per parlare di possesso si usano:",
    "options": [
-    "i possessivi",
     "i partitivi",
+    "i possessivi",
     "gli articoli",
     "le preposizioni"
    ],
@@ -6297,8 +6107,8 @@
    "options": [
     "la preposizione",
     "il partitivo",
-    "l'avverbio",
-    "l'articolo"
+    "l'articolo",
+    "l'avverbio"
    ],
    "answer": "l'articolo",
    "generated": true,
@@ -6311,9 +6121,9 @@
    "format": "mcq",
    "prompt": "Completa: Con i nomi di famiglia al singolare l'articolo:",
    "options": [
+    "non si usa",
     "si usa sempre",
     "si usa al plurale",
-    "non si usa",
     "si usa con il possessivo"
    ],
    "answer": "non si usa",
@@ -6518,16 +6328,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|second-italian|any|5#55",
-   "lessonId": "g|sec-2|second-italian|any|5",
-   "format": "blank",
-   "prompt": "Completa: ______ sorella cucina molto bene.",
-   "answer": "Mia",
-   "generated": true,
-   "sourcePage": 35,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|second-italian|any|5#57",
    "lessonId": "g|sec-2|second-italian|any|5",
    "format": "blank",
@@ -6548,36 +6348,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|second-italian|any|5#59",
-   "lessonId": "g|sec-2|second-italian|any|5",
-   "format": "blank",
-   "prompt": "Completa: A mezzogiorno mangio ______ .",
-   "answer": "il pranzo",
-   "generated": true,
-   "sourcePage": 35,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|5#60",
-   "lessonId": "g|sec-2|second-italian|any|5",
-   "format": "blank",
-   "prompt": "Completa: Io so ______ la pasta.",
-   "answer": "cucinare",
-   "generated": true,
-   "sourcePage": 35,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|5#61",
-   "lessonId": "g|sec-2|second-italian|any|5",
-   "format": "blank",
-   "prompt": "Completa: ______ piatto italiano preferito è la pizza.",
-   "answer": "Il mio",
-   "generated": true,
-   "sourcePage": 37,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|second-italian|any|5#62",
    "lessonId": "g|sec-2|second-italian|any|5",
    "format": "blank",
@@ -6593,10 +6363,10 @@
    "format": "mcq",
    "prompt": "Completa: ______ la pizza.",
    "options": [
+    "Mi piace",
     "Mi piacciono",
     "Mi piace di",
-    "Mi piacciono di",
-    "Mi piace"
+    "Mi piacciono di"
    ],
    "answer": "Mi piace",
    "generated": true,
@@ -6609,10 +6379,10 @@
    "format": "mcq",
    "prompt": "Completa: ______ gli spaghetti.",
    "options": [
-    "Mi piacciono",
     "Mi piace",
     "Mi piace di",
-    "Mi piaci"
+    "Mi piaci",
+    "Mi piacciono"
    ],
    "answer": "Mi piacciono",
    "generated": true,
@@ -6626,9 +6396,9 @@
    "prompt": "Completa: ______ il pesce.",
    "options": [
     "Mi piacciono",
-    "Mi piace",
     "Mi piaci",
-    "Mi piacciono di"
+    "Mi piacciono di",
+    "Mi piace"
    ],
    "answer": "Mi piace",
    "generated": true,
@@ -6643,8 +6413,8 @@
    "options": [
     "Mi piace",
     "Mi piaci",
-    "Mi piacere",
-    "Mi piacciono"
+    "Mi piacciono",
+    "Mi piacere"
    ],
    "answer": "Mi piacciono",
    "generated": true,
@@ -6657,10 +6427,10 @@
    "format": "mcq",
    "prompt": "Completa: ______ un gelato, per favore.",
    "options": [
+    "Vorrei",
     "Voglio di",
     "Vorrei di",
-    "Vorreste",
-    "Vorrei"
+    "Vorreste"
    ],
    "answer": "Vorrei",
    "generated": true,
@@ -6673,9 +6443,9 @@
    "format": "mcq",
    "prompt": "Completa: ______ un bicchiere d'acqua.",
    "options": [
-    "Vorrei",
     "Vorrei di",
     "Voglio di",
+    "Vorrei",
     "Vorrebbero"
    ],
    "answer": "Vorrei",
@@ -6689,10 +6459,10 @@
    "format": "mcq",
    "prompt": "Completa: Il contrario di dolce è:",
    "options": [
+    "salato",
     "amaro",
     "acido",
-    "piccante",
-    "salato"
+    "piccante"
    ],
    "answer": "salato",
    "generated": true,
@@ -6706,9 +6476,9 @@
    "prompt": "Completa: Il caffè senza zucchero è:",
    "options": [
     "dolce",
+    "amaro",
     "salato",
-    "piccante",
-    "amaro"
+    "piccante"
    ],
    "answer": "amaro",
    "generated": true,
@@ -6739,8 +6509,8 @@
    "options": [
     "dolce",
     "acido",
-    "amaro",
-    "piccante"
+    "piccante",
+    "amaro"
    ],
    "answer": "piccante",
    "generated": true,
@@ -6753,8 +6523,8 @@
    "format": "mcq",
    "prompt": "Completa: Per mangiare la minestra si usa:",
    "options": [
-    "il cucchiaio",
     "la forchetta",
+    "il cucchiaio",
     "il coltello",
     "il bicchiere"
    ],
@@ -6802,9 +6572,9 @@
    "prompt": "Completa: Per bere si usa:",
    "options": [
     "il piatto",
-    "il bicchiere",
     "la forchetta",
-    "il tovagliolo"
+    "il tovagliolo",
+    "il bicchiere"
    ],
    "answer": "il bicchiere",
    "generated": true,
@@ -6817,8 +6587,8 @@
    "format": "mcq",
    "prompt": "Completa: Sulle ginocchia si mette:",
    "options": [
-    "il cucchiaio",
     "il tovagliolo",
+    "il cucchiaio",
     "il bicchiere",
     "il coltello"
    ],
@@ -6834,8 +6604,8 @@
    "prompt": "Completa: Il menù è:",
    "options": [
     "il conto del ristorante",
-    "la lista dei vini soltanto",
     "la lista dei piatti",
+    "la lista dei vini soltanto",
     "il nome del cuoco"
    ],
    "answer": "la lista dei piatti",
@@ -6865,9 +6635,9 @@
    "format": "mcq",
    "prompt": "Completa: Per la pasta ______ venti minuti.",
    "options": [
+    "ci vogliono",
     "ci vuole",
     "ci metto",
-    "ci vogliono",
     "ci metti"
    ],
    "answer": "ci vogliono",
@@ -6881,9 +6651,9 @@
    "format": "mcq",
    "prompt": "Completa: Io ______ un'ora per cucinare.",
    "options": [
-    "ci metto",
     "ci vuole",
     "ci vogliono",
+    "ci metto",
     "ci mette"
    ],
    "answer": "ci metto",
@@ -6899,8 +6669,8 @@
    "options": [
     "ci vuole",
     "ci vogliono",
-    "ci mette",
-    "ci metti"
+    "ci metti",
+    "ci mette"
    ],
    "answer": "ci metti",
    "generated": true,
@@ -6913,9 +6683,9 @@
    "format": "mcq",
    "prompt": "Completa: A colazione mangio pane e ______ .",
    "options": [
-    "burro",
     "pasta",
     "riso",
+    "burro",
     "carne"
    ],
    "answer": "burro",
@@ -6930,8 +6700,8 @@
    "prompt": "Completa: Bevo un ______ di latte.",
    "options": [
     "piatto",
-    "bicchiere",
     "cucchiaio",
+    "bicchiere",
     "tovagliolo"
    ],
    "answer": "bicchiere",
@@ -6946,9 +6716,9 @@
    "prompt": "Completa: Mangio un ______ di minestra.",
    "options": [
     "bicchiere",
-    "piatto",
     "coltello",
-    "tovagliolo"
+    "tovagliolo",
+    "piatto"
    ],
    "answer": "piatto",
    "generated": true,
@@ -6961,8 +6731,8 @@
    "format": "mcq",
    "prompt": "Completa: La carne, il pesce e le uova sono:",
    "options": [
-    "proteine",
     "vitamine",
+    "proteine",
     "carboidrati",
     "grassi di più"
    ],
@@ -6979,8 +6749,8 @@
    "options": [
     "proteine",
     "grassi",
-    "vitamine",
-    "zuccheri di più"
+    "zuccheri di più",
+    "vitamine"
    ],
    "answer": "vitamine",
    "generated": true,
@@ -6994,8 +6764,8 @@
    "prompt": "Completa: La pasta e il pane sono:",
    "options": [
     "proteine",
-    "carboidrati",
     "vitamine",
+    "carboidrati",
     "minerali"
    ],
    "answer": "carboidrati",
@@ -7011,8 +6781,8 @@
    "options": [
     "primo",
     "secondo",
-    "dolce",
-    "antipasto"
+    "antipasto",
+    "dolce"
    ],
    "answer": "dolce",
    "generated": true,
@@ -7026,8 +6796,8 @@
    "prompt": "Completa: L'acqua è una:",
    "options": [
     "pietanza",
-    "portata",
     "bevanda",
+    "portata",
     "posata"
    ],
    "answer": "bevanda",
@@ -7091,8 +6861,8 @@
    "options": [
     "mi piacciono",
     "mi piaci",
-    "mi piacere",
-    "mi piace"
+    "mi piace",
+    "mi piacere"
    ],
    "answer": "mi piace",
    "generated": true,
@@ -7107,8 +6877,8 @@
    "options": [
     "Adora di",
     "Adoro di",
-    "Adoro",
-    "Adorano io"
+    "Adorano io",
+    "Adoro"
    ],
    "answer": "Adoro",
    "generated": true,
@@ -7186,8 +6956,8 @@
    "prompt": "Completa: La forchetta, il coltello e il cucchiaio sono:",
    "options": [
     "i piatti",
-    "le posate",
     "i bicchieri",
+    "le posate",
     "i tovaglioli"
    ],
    "answer": "le posate",
@@ -7203,8 +6973,8 @@
    "options": [
     "le posate",
     "le bevande",
-    "le stoviglie",
-    "le portate"
+    "le portate",
+    "le stoviglie"
    ],
    "answer": "le stoviglie",
    "generated": true,
@@ -7219,8 +6989,8 @@
    "options": [
     "le posate",
     "le stoviglie",
-    "le bevande",
-    "le portate"
+    "le portate",
+    "le bevande"
    ],
    "answer": "le portate",
    "generated": true,
@@ -7452,36 +7222,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|second-italian|any|6#57",
-   "lessonId": "g|sec-2|second-italian|any|6",
-   "format": "blank",
-   "prompt": "Completa: ______ la pizza.",
-   "answer": "Mi piace",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|6#58",
-   "lessonId": "g|sec-2|second-italian|any|6",
-   "format": "blank",
-   "prompt": "Completa: ______ gli spaghetti.",
-   "answer": "Mi piacciono",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|6#59",
-   "lessonId": "g|sec-2|second-italian|any|6",
-   "format": "blank",
-   "prompt": "Completa: ______ un gelato, per favore.",
-   "answer": "Vorrei",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|second-italian|any|6#60",
    "lessonId": "g|sec-2|second-italian|any|6",
    "format": "blank",
@@ -7499,26 +7239,6 @@
    "answer": "il coltello",
    "generated": true,
    "sourcePage": 43,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|6#62",
-   "lessonId": "g|sec-2|second-italian|any|6",
-   "format": "blank",
-   "prompt": "Completa: Io ______ un'ora per cucinare.",
-   "answer": "ci metto",
-   "generated": true,
-   "sourcePage": 44,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|6#63",
-   "lessonId": "g|sec-2|second-italian|any|6",
-   "format": "blank",
-   "prompt": "Completa: Per la pasta ______ venti minuti.",
-   "answer": "ci vogliono",
-   "generated": true,
-   "sourcePage": 44,
    "source": "authored"
   },
   {
@@ -7563,8 +7283,8 @@
    "format": "mcq",
    "prompt": "Completa: ______ anno sono stato a Roma con la scuola.",
    "options": [
-    "L'anno di",
     "L'anno",
+    "L'anno di",
     "Un anno di",
     "Gli anni"
    ],
@@ -7597,8 +7317,8 @@
    "options": [
     "vieni di alla mia festa?",
     "vieni a la mia festa?",
-    "vieni nella mia festa?",
-    "vieni alla mia festa?"
+    "vieni alla mia festa?",
+    "vieni nella mia festa?"
    ],
    "answer": "vieni alla mia festa?",
    "generated": true,
@@ -7613,8 +7333,8 @@
    "options": [
     "un esame",
     "un orario",
-    "un regalo",
-    "un biglietto del treno"
+    "un biglietto del treno",
+    "un regalo"
    ],
    "answer": "un regalo",
    "generated": true,
@@ -7643,9 +7363,9 @@
    "format": "mcq",
    "prompt": "Completa: Al momento della torta si fa un ______ .",
    "options": [
+    "brindisi",
     "brindare",
     "brindisi di più",
-    "brindisi",
     "brindo"
    ],
    "answer": "brindisi",
@@ -7661,8 +7381,8 @@
    "options": [
     "hanno venuti",
     "sono venuto",
-    "hanno venire",
-    "sono venuti"
+    "sono venuti",
+    "hanno venire"
    ],
    "answer": "sono venuti",
    "generated": true,
@@ -7675,10 +7395,10 @@
    "format": "mcq",
    "prompt": "Completa: Chiara ______ molto contenta della festa.",
    "options": [
-    "è stata",
     "ha stata",
     "è stato",
-    "ha stato"
+    "ha stato",
+    "è stata"
    ],
    "answer": "è stata",
    "generated": true,
@@ -7709,8 +7429,8 @@
    "options": [
     "avere",
     "stare",
-    "essere",
-    "fare"
+    "fare",
+    "essere"
    ],
    "answer": "essere",
    "generated": true,
@@ -7723,8 +7443,8 @@
    "format": "mcq",
    "prompt": "Completa: Il verbo telefonare al passato prossimo vuole l'ausiliare:",
    "options": [
-    "avere",
     "essere",
+    "avere",
     "stare",
     "venire"
    ],
@@ -7739,10 +7459,10 @@
    "format": "mcq",
    "prompt": "Completa: Ieri sera ______ tardi perché c'era la festa.",
    "options": [
+    "sono tornato",
     "ho tornato",
     "sono tornare",
-    "ho tornare",
-    "sono tornato"
+    "ho tornare"
    ],
    "answer": "sono tornato",
    "generated": true,
@@ -7773,8 +7493,8 @@
    "options": [
     "un salutare",
     "un saluti",
-    "un saluto",
-    "un salutone di più"
+    "un salutone di più",
+    "un saluto"
    ],
    "answer": "un saluto",
    "generated": true,
@@ -7787,10 +7507,10 @@
    "format": "mcq",
    "prompt": "Completa: In una email si scrive l'______ del messaggio.",
    "options": [
+    "oggetto",
     "oggetti",
     "oggettivo",
-    "oggettare",
-    "oggetto"
+    "oggettare"
    ],
    "answer": "oggetto",
    "generated": true,
@@ -7803,9 +7523,9 @@
    "format": "mcq",
    "prompt": "Completa: Ho ricevuto una ______ di invito.",
    "options": [
+    "email",
     "emails",
     "email di più",
-    "email",
     "emaila"
    ],
    "answer": "email",
@@ -7820,9 +7540,9 @@
    "prompt": "Completa: Il participio passato di spendere è:",
    "options": [
     "spenduto",
+    "speso",
     "spendendo",
-    "spendato",
-    "speso"
+    "spendato"
    ],
    "answer": "speso",
    "generated": true,
@@ -7942,36 +7662,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|second-italian|any|3#89",
-   "lessonId": "g|sec-2|second-italian|any|3",
-   "format": "blank",
-   "prompt": "Completa: L'altro ______ sono andato a trovare mia nonna.",
-   "answer": "ieri",
-   "generated": true,
-   "sourcePage": 23,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|3#90",
-   "lessonId": "g|sec-2|second-italian|any|3",
-   "format": "blank",
-   "prompt": "Completa: La settimana scorsa ______ una festa in classe.",
-   "answer": "c'è stata",
-   "generated": true,
-   "sourcePage": 21,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|3#91",
-   "lessonId": "g|sec-2|second-italian|any|3",
-   "format": "blank",
-   "prompt": "Completa: Noi ci ______ divertiti molto.",
-   "answer": "siamo",
-   "generated": true,
-   "sourcePage": 21,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|second-italian|any|3#92",
    "lessonId": "g|sec-2|second-italian|any|3",
    "format": "blank",
@@ -7987,10 +7677,10 @@
    "format": "mcq",
    "prompt": "Completa: Ho ______ un libro per il compleanno di Chiara.",
    "options": [
-    "comprato",
     "comprato di più",
     "compro",
-    "comprare"
+    "comprare",
+    "comprato"
    ],
    "answer": "comprato",
    "generated": true,
@@ -8021,8 +7711,8 @@
    "options": [
     "chieduto",
     "chiedato",
-    "chiedendo",
-    "chiesto"
+    "chiesto",
+    "chiedendo"
    ],
    "answer": "chiesto",
    "generated": true,
@@ -8035,9 +7725,9 @@
    "format": "mcq",
    "prompt": "Completa: Il participio passato di rimanere è:",
    "options": [
-    "rimasto",
     "rimanuto",
     "rimanendo",
+    "rimasto",
     "rimanato"
    ],
    "answer": "rimasto",
@@ -8051,8 +7741,8 @@
    "format": "mcq",
    "prompt": "Completa: Il participio passato di succedere è:",
    "options": [
-    "succeduto",
     "successo",
+    "succeduto",
     "succedendo",
     "succedato"
    ],
@@ -8069,8 +7759,8 @@
    "options": [
     "vivuto",
     "vivendo",
-    "vivato",
-    "vissuto"
+    "vissuto",
+    "vivato"
    ],
    "answer": "vissuto",
    "generated": true,
@@ -8083,30 +7773,14 @@
    "format": "mcq",
    "prompt": "Completa: Ieri ______ un bel film.",
    "options": [
-    "ho visto",
     "sono visto",
     "ho vedere",
-    "sono vedere"
+    "sono vedere",
+    "ho visto"
    ],
    "answer": "ho visto",
    "generated": true,
    "sourcePage": 28,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|4#69",
-   "lessonId": "g|sec-2|second-italian|any|4",
-   "format": "mcq",
-   "prompt": "Completa: Abbiamo ______ una bella serata.",
-   "options": [
-    "passare",
-    "passo",
-    "passato",
-    "passato di più"
-   ],
-   "answer": "passato",
-   "generated": true,
-   "sourcePage": 30,
    "source": "authored"
   },
   {
@@ -8131,9 +7805,9 @@
    "format": "mcq",
    "prompt": "Completa: Siamo in ______ , fa caldo.",
    "options": [
-    "estate",
     "estato",
     "estati",
+    "estate",
     "estatamente"
    ],
    "answer": "estate",
@@ -8149,8 +7823,8 @@
    "options": [
     "autunno di più",
     "autunni",
-    "autunno",
-    "autunnale"
+    "autunnale",
+    "autunno"
    ],
    "answer": "autunno",
    "generated": true,
@@ -8163,9 +7837,9 @@
    "format": "mcq",
    "prompt": "Completa: A dicembre ______ Natale.",
    "options": [
+    "c'è",
     "ci sono",
     "è di",
-    "c'è",
     "ha"
    ],
    "answer": "c'è",
@@ -8179,8 +7853,8 @@
    "format": "mcq",
    "prompt": "Completa: Il 25 dicembre è ______ .",
    "options": [
-    "Capodanno",
     "Natale",
+    "Capodanno",
     "Pasqua",
     "Ferragosto"
    ],
@@ -8196,8 +7870,8 @@
    "prompt": "Completa: Il primo gennaio è ______ .",
    "options": [
     "Natale",
-    "Capodanno",
     "Pasqua",
+    "Capodanno",
     "Ferragosto"
    ],
    "answer": "Capodanno",
@@ -8426,16 +8100,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|second-italian|any|4#91",
-   "lessonId": "g|sec-2|second-italian|any|4",
-   "format": "blank",
-   "prompt": "Completa: Il regalo ______ molto a Chiara.",
-   "answer": "è piaciuto",
-   "generated": true,
-   "sourcePage": 30,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|second-italian|any|4#92",
    "lessonId": "g|sec-2|second-italian|any|4",
    "format": "blank",
@@ -8443,26 +8107,6 @@
    "answer": "offerto",
    "generated": true,
    "sourcePage": 28,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|4#93",
-   "lessonId": "g|sec-2|second-italian|any|4",
-   "format": "blank",
-   "prompt": "Completa: Non ______ venire alla festa perché ero malato.",
-   "answer": "ho potuto",
-   "generated": true,
-   "sourcePage": 30,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|4#94",
-   "lessonId": "g|sec-2|second-italian|any|4",
-   "format": "blank",
-   "prompt": "Completa: Il 25 dicembre è ______ .",
-   "answer": "Natale",
-   "generated": true,
-   "sourcePage": 30,
    "source": "authored"
   },
   {
@@ -8850,26 +8494,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|second-italian|any|5#88",
-   "lessonId": "g|sec-2|second-italian|any|5",
-   "format": "blank",
-   "prompt": "Completa: ______ nonni abitano in campagna.",
-   "answer": "I miei",
-   "generated": true,
-   "sourcePage": 36,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|5#89",
-   "lessonId": "g|sec-2|second-italian|any|5",
-   "format": "blank",
-   "prompt": "Completa: ______ zia prepara la torta.",
-   "answer": "Mia",
-   "generated": true,
-   "sourcePage": 36,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|second-italian|any|5#90",
    "lessonId": "g|sec-2|second-italian|any|5",
    "format": "blank",
@@ -8877,16 +8501,6 @@
    "answer": "i miei cugini",
    "generated": true,
    "sourcePage": 36,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|5#91",
-   "lessonId": "g|sec-2|second-italian|any|5",
-   "format": "blank",
-   "prompt": "Completa: A colazione bevo ______ e mangio pane.",
-   "answer": "il latte",
-   "generated": true,
-   "sourcePage": 35,
    "source": "authored"
   },
   {
@@ -9274,36 +8888,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|second-italian|any|6#91",
-   "lessonId": "g|sec-2|second-italian|any|6",
-   "format": "blank",
-   "prompt": "Completa: ______ i dolci.",
-   "answer": "Mi piacciono",
-   "generated": true,
-   "sourcePage": 41,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|6#92",
-   "lessonId": "g|sec-2|second-italian|any|6",
-   "format": "blank",
-   "prompt": "Completa: Per due persone ______ due ore per cucinare.",
-   "answer": "ci vogliono",
-   "generated": true,
-   "sourcePage": 44,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|6#93",
-   "lessonId": "g|sec-2|second-italian|any|6",
-   "format": "blank",
-   "prompt": "Completa: Lui ______ mezz'ora per preparare la cena.",
-   "answer": "ci mette",
-   "generated": true,
-   "sourcePage": 44,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|second-italian|any|6#94",
    "lessonId": "g|sec-2|second-italian|any|6",
    "format": "blank",
@@ -9311,16 +8895,6 @@
    "answer": "la minestra",
    "generated": true,
    "sourcePage": 43,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|6#95",
-   "lessonId": "g|sec-2|second-italian|any|6",
-   "format": "blank",
-   "prompt": "Completa: ______ un piatto di pasta, per favore.",
-   "answer": "Vorrei",
-   "generated": true,
-   "sourcePage": 41,
    "source": "authored"
   }
  ]
