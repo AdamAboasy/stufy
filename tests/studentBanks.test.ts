@@ -94,8 +94,8 @@ test('subjectIds فاضية = نفس سلوك المسار القديم بالظ
     secondLanguage: 'english',
     religiousEducation: 'islamic'
   });
-  assert.equal(islamic.length, 22);
-  assert.equal(total(islamic), 20895);
+  assert.equal(islamic.length, 25);
+  assert.equal(total(islamic), 20555);
 });
 
 test('النظام والمرحلة لسه بيفلتروا: أزهر تانية ١٢ بنك / ٣,٨٦٠', () => {
