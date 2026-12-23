@@ -12,6 +12,7 @@ import { cappedNotice } from '../../lib/tierGates';
 import type { SubscriptionPlan } from '../../types';
 import { LimitNotice } from './LimitNotice';
 import { SourceBookNote } from './SourceBookNote';
+import { QuestionPassage } from './QuestionPassage';
 import { useDialogFocus } from '../../lib/useDialogFocus';
 
 /** امتحان = محاولة بتتحسب على الباقة. مراجعة = الأسئلة بتتعرض وتنكشف إجاباتها من غير تصحيح */
@@ -245,6 +246,7 @@ export const LessonQuiz: React.FC<Props> = ({
           {q.image && first.get(q.image) === q.id && (
             <QuestionImage src={q.image} isArabic={isArabic} onZoom={setZoomed} />
           )}
+          <QuestionPassage passage={q.passage} isArabic={isArabic} />
           <p className="text-xs font-semibold text-slate-800 leading-relaxed" {...dirProps(q.prompt)}>
             {startsWithNumber(q.prompt) ? q.prompt : `${i + 1}. ${q.prompt}`}
           </p>

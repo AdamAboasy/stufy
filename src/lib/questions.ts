@@ -44,6 +44,11 @@ export interface GeneratedQuestion {
    */
   answerSource?: AnswerSource;
   /**
+   * نص الفقرة اللي السؤال بيتكلم عنها (فهم المقروء، القواعد من نص، النصوص).
+   * بيتعرض في بلوك مميز فوق السؤال. اختياري، ومتحقَّق منه لو موجود.
+   */
+  passage?: string | null;
+  /**
    * قصّة الشكل من صفحة الكتاب، اختيارية: مسار ثابت تحت public/questions/
    * (مثال "/questions/g_sec-1_arabic_ar/t12-3.webp"). السؤال من غير صورة
    * بيتعرض زي ما هو بالظبط.
@@ -436,6 +441,13 @@ export const validateBank = (bank: QuestionBank): string[] => {
       problems.push(`question without a source label: ${q.id}`);
     if (q.answerSource !== undefined && !ANSWER_SOURCES.includes(q.answerSource))
       problems.push(`unknown answerSource: ${q.id}`);
+    // الفقرة اللي السؤال بيعتمد عليها: لو موجودة لازم نص حقيقي مش فراغ ولا حاجة طويلة بلا معنى
+    if (q.passage !== undefined && q.passage !== null) {
+      if (typeof q.passage !== 'string' || q.passage.trim().length < 20)
+        problems.push(`passage too short: ${q.id}`);
+      else if (q.passage.length > 4000)
+        problems.push(`passage too long: ${q.id}`);
+    }
     if (q.image !== undefined) {
       // المسار لازم يكون تحت مجلد الأصول وبامتداد صورة معروفة، عشان مفيش صورة
       // من برّه الريبو ولا ملف مش صورة يتعرض للطالب
