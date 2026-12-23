@@ -25,3 +25,19 @@ test('invalid preview query values never become selections', () => {
   assert.equal(path.draft.system, 'general');
   assert.equal(path.draft.religiousEducation, undefined);
 });
+
+test('طالب «لغات» ما يقدرش يحفظ مساره من غير لغة الدراسة', () => {
+  const draft = { languageTrack: 'languages', system: 'general', generalStream: 'science', secondLanguage: 'english' } as const;
+  assert.equal(studentPathPatch('sec-2', draft), null);
+  assert.ok(studentPathPatch('sec-2', { ...draft, studyLanguage: 'french' }));
+
+  // قيمة مش من الخيارين بتتشال
+  const cleaned = cleanNextPath('sec-2', { ...draft, studyLanguage: 'german' } as never);
+  assert.equal(cleaned.studyLanguage, undefined);
+
+  // طالب «عربي» مش بيتسأل، والحقل بيتشال منه
+  const arabic = cleanNextPath('sec-2', {
+    languageTrack: 'arabic', system: 'general', generalStream: 'science', secondLanguage: 'english', studyLanguage: 'french'
+  } as never);
+  assert.equal(arabic.studyLanguage, undefined);
+});
