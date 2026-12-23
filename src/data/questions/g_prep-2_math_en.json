@@ -3768,7 +3768,7 @@
    "prompt": "If $a = 2\\sqrt[3]{\\frac{1}{4}} - \\frac{1}{2}\\sqrt[3]{16}$, what is the value of $a$?",
    "options": [
     "-1",
-    "1 (صيغة أخرى)",
+    "1/2",
     "$\\sqrt[3]{2}$",
     "0"
    ],
@@ -7101,12 +7101,12 @@
    "format": "mcq",
    "prompt": "If $x^2 - 14x + 24 = (x-a)(x-b)$, what is the value of $a+b$?",
    "options": [
-    "-10",
-    "-14",
-    "10 (صيغة أخرى)",
-    "14 (صيغة أخرى)"
+    "14",
+    "24",
+    "10",
+    "48"
    ],
-   "answer": "14 (صيغة أخرى)",
+   "answer": "14",
    "generated": true,
    "sourcePage": 60,
    "source": "printed",
@@ -7808,12 +7808,12 @@
    "format": "mcq",
    "prompt": "$x^3 + y^3 = (\\text{......})(x^2 - xy + y^2)$",
    "options": [
-    "$(x-y)$",
-    "$(x+y)$ (صيغة أخرى)",
-    "$(x^2-y^2)$",
-    "$(x^2+y^2)$ (صيغة أخرى)"
+    "$(x+y)$",
+    "$(x+y)(x-y)$",
+    "$(x^2+y^2)$",
+    "$(x^3+y^3)$"
    ],
-   "answer": "$(x+y)$ (صيغة أخرى)",
+   "answer": "$(x+y)$",
    "generated": true,
    "sourcePage": 60,
    "source": "printed",
