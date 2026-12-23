@@ -68,10 +68,10 @@
    "format": "mcq",
    "prompt": "Measurement is the process of comparing an unknown quantity with:",
    "options": [
-    "another quantity of the same kind",
-    "a derived quantity",
     "a dimensional formula",
-    "a physical law"
+    "another quantity of the same kind",
+    "a physical law",
+    "a derived quantity"
    ],
    "answer": "another quantity of the same kind",
    "generated": true,
@@ -96,10 +96,10 @@
    "format": "mcq",
    "prompt": "Which of the following is NOT one of the three main elements of the measurement process?",
    "options": [
-    "Physical quantities",
-    "Measuring instruments",
+    "Dimensional formulas",
     "Units of measurement",
-    "Dimensional formulas"
+    "Physical quantities",
+    "Measuring instruments"
    ],
    "answer": "Dimensional formulas",
    "generated": true,
@@ -113,10 +113,10 @@
    "format": "mcq",
    "prompt": "A physical quantity that is not defined in terms of other physical quantities is called:",
    "options": [
-    "a fundamental physical quantity",
     "a derived physical quantity",
-    "a scalar quantity",
-    "a vector quantity"
+    "a vector quantity",
+    "a fundamental physical quantity",
+    "a scalar quantity"
    ],
    "answer": "a fundamental physical quantity",
    "generated": true,
@@ -131,9 +131,9 @@
    "prompt": "Which of the following is a derived physical quantity?",
    "options": [
     "Volume",
-    "Length",
+    "Mass",
     "Time",
-    "Mass"
+    "Length"
    ],
    "answer": "Volume",
    "generated": true,
@@ -148,9 +148,9 @@
    "prompt": "Which of the following is a fundamental physical quantity?",
    "options": [
     "Mass",
-    "Speed",
+    "Acceleration",
     "Volume",
-    "Acceleration"
+    "Speed"
    ],
    "answer": "Mass",
    "generated": true,
@@ -186,9 +186,9 @@
    "format": "mcq",
    "prompt": "In the C.G.S system, the unit of length is the:",
    "options": [
+    "foot",
     "centimeter",
     "meter",
-    "foot",
     "kilogram"
    ],
    "answer": "centimeter",
@@ -203,9 +203,9 @@
    "format": "mcq",
    "prompt": "In the F.P.S system, the unit of mass is the:",
    "options": [
-    "pound",
-    "gram",
     "kilogram",
+    "gram",
+    "pound",
     "meter"
    ],
    "answer": "pound",
@@ -220,10 +220,10 @@
    "format": "mcq",
    "prompt": "In the M.K.S system, the unit of time is the:",
    "options": [
+    "meter",
     "second",
     "minute",
-    "hour",
-    "meter"
+    "hour"
    ],
    "answer": "second",
    "generated": true,
@@ -249,9 +249,9 @@
    "prompt": "The International System of Units (SI) was agreed upon in:",
    "options": [
     "1960",
-    "1906",
+    "1690",
     "1860",
-    "1690"
+    "1906"
    ],
    "answer": "1960",
    "generated": true,
@@ -287,10 +287,10 @@
    "format": "mcq",
    "prompt": "The SI unit for the amount of substance is the:",
    "options": [
+    "kelvin",
     "mole",
-    "candela",
     "ampere",
-    "kelvin"
+    "candela"
    ],
    "answer": "mole",
    "generated": true,
@@ -304,10 +304,10 @@
    "format": "mcq",
    "prompt": "The SI unit of luminous intensity is the:",
    "options": [
-    "candela",
-    "mole",
+    "radian",
     "kelvin",
-    "radian"
+    "mole",
+    "candela"
    ],
    "answer": "candela",
    "generated": true,
@@ -321,10 +321,10 @@
    "format": "mcq",
    "prompt": "Which unit was added to the SI for measuring plane angles?",
    "options": [
-    "Radian",
-    "Steradian",
     "Candela",
-    "Mole"
+    "Mole",
+    "Radian",
+    "Steradian"
    ],
    "answer": "Radian",
    "generated": true,
@@ -338,10 +338,10 @@
    "format": "mcq",
    "prompt": "Which unit was added to the SI for measuring solid angles?",
    "options": [
-    "Steradian",
-    "Radian",
     "Ampere",
-    "Kelvin"
+    "Radian",
+    "Kelvin",
+    "Steradian"
    ],
    "answer": "Steradian",
    "generated": true,
@@ -355,10 +355,10 @@
    "format": "mcq",
    "prompt": "Absolute zero equals:",
    "options": [
-    "0 K, which corresponds to −273 °C",
-    "100 K, which corresponds to −173 °C",
     "273 K, which corresponds to 100 °C",
-    "0 K, which corresponds to 0 °C"
+    "0 K, which corresponds to −273 °C",
+    "0 K, which corresponds to 0 °C",
+    "100 K, which corresponds to −173 °C"
    ],
    "answer": "0 K, which corresponds to −273 °C",
    "generated": true,
@@ -411,10 +411,10 @@
    "format": "mcq",
    "prompt": "A femtosecond equals:",
    "options": [
-    "10−15 s",
+    "10−18 s",
     "10−9 s",
     "10−12 s",
-    "10−18 s"
+    "10−15 s"
    ],
    "answer": "10−15 s",
    "generated": true,
@@ -439,9 +439,9 @@
    "format": "mcq",
    "prompt": "The instrument used to measure mass is the:",
    "options": [
-    "balance",
     "vernier caliper",
     "stop watch",
+    "balance",
     "measuring tape"
    ],
    "answer": "balance",
@@ -456,10 +456,10 @@
    "format": "mcq",
    "prompt": "The instrument used to measure time is the:",
    "options": [
-    "stop watch",
-    "micrometer",
     "balance",
-    "ruler"
+    "stop watch",
+    "ruler",
+    "micrometer"
    ],
    "answer": "stop watch",
    "generated": true,
@@ -473,9 +473,9 @@
    "format": "mcq",
    "prompt": "The vernier caliper is used to measure:",
    "options": [
-    "length",
     "mass",
     "time",
+    "length",
     "temperature"
    ],
    "answer": "length",
@@ -490,10 +490,10 @@
    "format": "mcq",
    "prompt": "In the past, humans used parts of the body such as the arm, hand and foot as units of:",
    "options": [
+    "volume",
     "length",
-    "mass",
     "time",
-    "volume"
+    "mass"
    ],
    "answer": "length",
    "generated": true,
@@ -573,10 +573,10 @@
    "format": "mcq",
    "prompt": "Motion is defined as the change occurring in the position of an object:",
    "options": [
-    "over time relative to the position of another object",
     "when a force acts on it",
-    "when its speed increases",
-    "when it moves in a circle"
+    "when it moves in a circle",
+    "over time relative to the position of another object",
+    "when its speed increases"
    ],
    "answer": "over time relative to the position of another object",
    "generated": true,
@@ -601,10 +601,10 @@
    "format": "mcq",
    "prompt": "Motion in a straight line is described in the book as:",
    "options": [
-    "the simplest type of motion",
+    "circular motion",
     "the most complex type of motion",
-    "periodic motion",
-    "circular motion"
+    "the simplest type of motion",
+    "periodic motion"
    ],
    "answer": "the simplest type of motion",
    "generated": true,
@@ -618,9 +618,9 @@
    "format": "mcq",
    "prompt": "Motion that has a starting point and an ending point is called:",
    "options": [
+    "circular motion",
     "translational motion",
     "periodic motion",
-    "circular motion",
     "vibrational motion"
    ],
    "answer": "translational motion",
@@ -637,8 +637,8 @@
    "options": [
     "periodic motion",
     "translational motion",
-    "projectile motion",
-    "straight-line motion"
+    "straight-line motion",
+    "projectile motion"
    ],
    "answer": "periodic motion",
    "generated": true,
@@ -670,9 +670,9 @@
    "prompt": "Which of the following is an example of translational motion?",
    "options": [
     "Projectile motion",
+    "The motion of a clock pendulum",
     "Circular motion",
-    "Vibrational motion",
-    "The motion of a clock pendulum"
+    "Vibrational motion"
    ],
    "answer": "Projectile motion",
    "generated": true,
@@ -686,10 +686,10 @@
    "format": "mcq",
    "prompt": "The motion of the prong of a tuning fork is an example of:",
    "options": [
-    "vibrational motion",
-    "translational motion",
     "projectile motion",
-    "straight-line motion"
+    "vibrational motion",
+    "straight-line motion",
+    "translational motion"
    ],
    "answer": "vibrational motion",
    "generated": true,
@@ -742,10 +742,10 @@
    "format": "mcq",
    "prompt": "The unit of velocity in the International System is:",
    "options": [
-    "m/s",
-    "kg/m3",
     "N/m2",
-    "J/s"
+    "m/s",
+    "J/s",
+    "kg/m3"
    ],
    "answer": "m/s",
    "generated": true,
@@ -761,8 +761,8 @@
    "options": [
     "km/h",
     "cm3",
-    "mol",
-    "K"
+    "K",
+    "mol"
    ],
    "answer": "km/h",
    "generated": true,
@@ -777,9 +777,9 @@
    "prompt": "On a displacement-time graph, the velocity is determined by:",
    "options": [
     "the slope of the straight line",
-    "the area under the line",
+    "the length of the line",
     "the intercept on the vertical axis",
-    "the length of the line"
+    "the area under the line"
    ],
    "answer": "the slope of the straight line",
    "generated": true,
@@ -815,10 +815,10 @@
    "format": "mcq",
    "prompt": "Speed is a scalar quantity because it is determined by:",
    "options": [
-    "magnitude only",
     "magnitude and direction",
+    "time only",
     "direction only",
-    "time only"
+    "magnitude only"
    ],
    "answer": "magnitude only",
    "generated": true,
@@ -832,10 +832,10 @@
    "format": "mcq",
    "prompt": "Velocity is a vector quantity because it is determined by:",
    "options": [
+    "mass and time",
     "magnitude and direction",
-    "magnitude only",
     "direction only",
-    "mass and time"
+    "magnitude only"
    ],
    "answer": "magnitude and direction",
    "generated": true,
@@ -849,10 +849,10 @@
    "format": "mcq",
    "prompt": "The sign of speed is:",
    "options": [
-    "always positive",
     "positive or negative",
     "always negative",
-    "always zero"
+    "always zero",
+    "always positive"
    ],
    "answer": "always positive",
    "generated": true,
@@ -866,10 +866,10 @@
    "format": "mcq",
    "prompt": "The sign of velocity is:",
    "options": [
+    "always zero",
     "positive in a certain direction and negative in the opposite direction",
     "always positive",
-    "always negative",
-    "always zero"
+    "always negative"
    ],
    "answer": "positive in a certain direction and negative in the opposite direction",
    "generated": true,
@@ -950,9 +950,9 @@
    "prompt": "Force is defined as:",
    "options": [
     "an external influence that affects an object, changing or attempting to change its kinematic state or direction",
-    "the mass of an object multiplied by its velocity",
+    "the tendency of an object to remain at rest",
     "the rate of change of displacement",
-    "the tendency of an object to remain at rest"
+    "the mass of an object multiplied by its velocity"
    ],
    "answer": "an external influence that affects an object, changing or attempting to change its kinematic state or direction",
    "generated": true,
@@ -994,10 +994,10 @@
    "format": "mcq",
    "prompt": "Newton's first law states that an object remains at rest or moves with a constant velocity in a straight line unless:",
    "options": [
-    "acted upon by a resultant force that changes its state",
     "its mass changes",
-    "its temperature changes",
-    "it is placed in a vacuum"
+    "acted upon by a resultant force that changes its state",
+    "it is placed in a vacuum",
+    "its temperature changes"
    ],
    "answer": "acted upon by a resultant force that changes its state",
    "generated": true,
@@ -1022,10 +1022,10 @@
    "format": "mcq",
    "prompt": "Newton's first law is also called:",
    "options": [
-    "the law of inertia",
-    "the law of momentum",
     "the law of action and reaction",
-    "the law of acceleration"
+    "the law of inertia",
+    "the law of acceleration",
+    "the law of momentum"
    ],
    "answer": "the law of inertia",
    "generated": true,
@@ -1040,8 +1040,8 @@
    "prompt": "Inertia is:",
    "options": [
     "the tendency of an object to resist change to its state of rest or motion",
-    "the force that stops a moving object",
     "the rate of change of velocity",
+    "the force that stops a moving object",
     "the product of mass and acceleration"
    ],
    "answer": "the tendency of an object to resist change to its state of rest or motion",
@@ -1067,10 +1067,10 @@
    "format": "mcq",
    "prompt": "The unit of momentum is:",
    "options": [
-    "kg·m/s",
-    "N/m",
     "kg/m3",
-    "J"
+    "J",
+    "kg·m/s",
+    "N/m"
    ],
    "answer": "kg·m/s",
    "generated": true,
@@ -1085,9 +1085,9 @@
    "prompt": "Momentum is a:",
    "options": [
     "vector quantity",
-    "scalar quantity",
     "unit of force",
-    "type of energy"
+    "type of energy",
+    "scalar quantity"
    ],
    "answer": "vector quantity",
    "generated": true,
@@ -1146,10 +1146,10 @@
    "format": "mcq",
    "prompt": "According to the second law, acceleration is:",
    "options": [
-    "directly proportional to the force and inversely proportional to the mass",
-    "inversely proportional to the force and directly proportional to the mass",
+    "equal to the momentum",
     "independent of the force",
-    "equal to the momentum"
+    "directly proportional to the force and inversely proportional to the mass",
+    "inversely proportional to the force and directly proportional to the mass"
    ],
    "answer": "directly proportional to the force and inversely proportional to the mass",
    "generated": true,
@@ -1207,10 +1207,10 @@
    "format": "mcq",
    "prompt": "Fluids are materials characterized by:",
    "options": [
-    "their ability to flow",
+    "their compressibility",
     "their fixed shape",
     "their high density",
-    "their compressibility"
+    "their ability to flow"
    ],
    "answer": "their ability to flow",
    "generated": true,
@@ -1224,9 +1224,9 @@
    "format": "mcq",
    "prompt": "Which statement about gases is correct?",
    "options": [
-    "They are easily compressible",
-    "They resist compression almost entirely",
     "They have a definite volume",
+    "They resist compression almost entirely",
+    "They are easily compressible",
     "They do not flow"
    ],
    "answer": "They are easily compressible",
@@ -1242,9 +1242,9 @@
    "prompt": "Density is defined as:",
    "options": [
     "the mass per unit of volume",
-    "the volume per unit of mass",
+    "the force per unit area",
     "the weight per unit area",
-    "the force per unit area"
+    "the volume per unit of mass"
    ],
    "answer": "the mass per unit of volume",
    "generated": true,
@@ -1269,10 +1269,10 @@
    "format": "mcq",
    "prompt": "Density varies from one material to another because of:",
    "options": [
-    "difference in atomic or molecular mass and in intermolecular spaces",
-    "difference in temperature only",
     "difference in shape only",
-    "difference in colour"
+    "difference in temperature only",
+    "difference in colour",
+    "difference in atomic or molecular mass and in intermolecular spaces"
    ],
    "answer": "difference in atomic or molecular mass and in intermolecular spaces",
    "generated": true,
@@ -1286,10 +1286,10 @@
    "format": "mcq",
    "prompt": "The relative density of a material is the ratio of its density to:",
    "options": [
-    "the density of water at 4 °C",
-    "the density of mercury",
     "the density of air",
-    "its mass"
+    "the density of mercury",
+    "its mass",
+    "the density of water at 4 °C"
    ],
    "answer": "the density of water at 4 °C",
    "generated": true,
@@ -1314,10 +1314,10 @@
    "format": "mcq",
    "prompt": "Relative density has:",
    "options": [
-    "no units of measurement",
     "the unit kg/m3",
-    "the unit g/cm3",
-    "the unit N/m2"
+    "no units of measurement",
+    "the unit N/m2",
+    "the unit g/cm3"
    ],
    "answer": "no units of measurement",
    "generated": true,
@@ -1332,9 +1332,9 @@
    "prompt": "When a car battery discharges, the density of the electrolytic solution:",
    "options": [
     "decreases",
-    "increases",
     "remains constant",
-    "becomes zero"
+    "becomes zero",
+    "increases"
    ],
    "answer": "decreases",
    "generated": true,
@@ -1359,10 +1359,10 @@
    "format": "mcq",
    "prompt": "The normal density of blood ranges between:",
    "options": [
-    "1040 and 1060 kg/m3",
-    "1000 and 1020 kg/m3",
     "900 and 1000 kg/m3",
-    "1060 and 1100 kg/m3"
+    "1060 and 1100 kg/m3",
+    "1040 and 1060 kg/m3",
+    "1000 and 1020 kg/m3"
    ],
    "answer": "1040 and 1060 kg/m3",
    "generated": true,
@@ -1442,10 +1442,10 @@
    "format": "mcq",
    "prompt": "Pressure at a point is defined as:",
    "options": [
-    "the average force acting perpendicularly to unit area surrounding that point",
     "the force acting parallel to the surface",
     "the mass per unit volume",
-    "the weight of the liquid column"
+    "the weight of the liquid column",
+    "the average force acting perpendicularly to unit area surrounding that point"
    ],
    "answer": "the average force acting perpendicularly to unit area surrounding that point",
    "generated": true,
@@ -1470,9 +1470,9 @@
    "format": "mcq",
    "prompt": "The measuring unit of pressure is:",
    "options": [
+    "m/s2",
     "N/m2",
     "kg/m3",
-    "m/s2",
     "N·m"
    ],
    "answer": "N/m2",
@@ -1487,10 +1487,10 @@
    "format": "mcq",
    "prompt": "The direction of the force due to pressure on a surface is:",
    "options": [
-    "always perpendicular to that surface",
     "always parallel to the surface",
-    "always vertical",
-    "always horizontal"
+    "always horizontal",
+    "always perpendicular to that surface",
+    "always vertical"
    ],
    "answer": "always perpendicular to that surface",
    "generated": true,
@@ -1515,10 +1515,10 @@
    "format": "mcq",
    "prompt": "The weight of the liquid column is given by:",
    "options": [
-    "Fg = Ahρg",
-    "Fg = Aρ",
+    "Fg = mg/A",
     "Fg = hρ",
-    "Fg = mg/A"
+    "Fg = Aρ",
+    "Fg = Ahρg"
    ],
    "answer": "Fg = Ahρg",
    "generated": true,
@@ -1655,10 +1655,10 @@
    "format": "mcq",
    "prompt": "In 1827 Brown observed that pollen grains suspended in water are:",
    "options": [
-    "always in random motion",
+    "dissolving",
     "at rest",
-    "moving in straight lines",
-    "dissolving"
+    "always in random motion",
+    "moving in straight lines"
    ],
    "answer": "always in random motion",
    "generated": true,
@@ -1672,10 +1672,10 @@
    "format": "mcq",
    "prompt": "A carbon particle moves in a specific direction for a short distance when:",
    "options": [
+    "the container is closed",
     "the number of collisions on one side is greater than on the opposite side",
     "it becomes heavier",
-    "the gas cools down",
-    "the container is closed"
+    "the gas cools down"
    ],
    "answer": "the number of collisions on one side is greater than on the opposite side",
    "generated": true,
@@ -1700,10 +1700,10 @@
    "format": "mcq",
    "prompt": "The spaces between gas molecules are called:",
    "options": [
-    "intermolecular spaces",
-    "interatomic bonds",
     "molecular masses",
-    "vapour spaces"
+    "vapour spaces",
+    "intermolecular spaces",
+    "interatomic bonds"
    ],
    "answer": "intermolecular spaces",
    "generated": true,
@@ -1718,9 +1718,9 @@
    "prompt": "The large intermolecular spaces between gas molecules explain:",
    "options": [
     "the compressibility of gases",
-    "the density of solids",
+    "the viscosity of liquids",
     "the colour of gases",
-    "the viscosity of liquids"
+    "the density of solids"
    ],
    "answer": "the compressibility of gases",
    "generated": true,

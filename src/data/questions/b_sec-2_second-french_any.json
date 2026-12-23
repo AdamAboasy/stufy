@@ -7,10 +7,10 @@
    "format": "mcq",
    "prompt": "Le titre de l'unité 1 est :",
    "options": [
-    "Les repas et les habitudes alimentaires",
+    "La technologie dans notre vie",
     "Le look quotidien",
-    "Mon temps libre",
-    "La technologie dans notre vie"
+    "Les repas et les habitudes alimentaires",
+    "Mon temps libre"
    ],
    "answer": "Les repas et les habitudes alimentaires",
    "generated": true,
@@ -23,10 +23,10 @@
    "format": "mcq",
    "prompt": "Parmi les actes de langage de l'unité 1 :",
    "options": [
-    "Nommer les repas.",
     "Décrire un look.",
     "Parler du temps qu'il fait.",
-    "Créer un robot."
+    "Créer un robot.",
+    "Nommer les repas."
    ],
    "answer": "Nommer les repas.",
    "generated": true,
@@ -39,10 +39,10 @@
    "format": "mcq",
    "prompt": "Les sons étudiés en phonétique dans l'unité 1 sont :",
    "options": [
-    "[w] et [ɥ]",
-    "[o] et [ø]",
     "[u] et [y]",
-    "[e] et [ɛ]"
+    "[e] et [ɛ]",
+    "[w] et [ɥ]",
+    "[o] et [ø]"
    ],
    "answer": "[w] et [ɥ]",
    "generated": true,
@@ -56,9 +56,9 @@
    "prompt": "Quel point de grammaire appartient à l'unité 1 ?",
    "options": [
     "Les articles partitifs",
+    "Les adjectifs possessifs",
     "Le futur proche",
-    "Les présentatifs",
-    "Les adjectifs possessifs"
+    "Les présentatifs"
    ],
    "answer": "Les articles partitifs",
    "generated": true,
@@ -71,10 +71,10 @@
    "format": "mcq",
    "prompt": "Le projet final de l'unité 1 est :",
    "options": [
-    "Créer une recette pour préparer un plat.",
-    "Créer une vidéo pour décrire le look de votre ami(e).",
     "Planifier votre temps libre pour les vacances.",
-    "Créer une affiche pour accueillir un groupe de touristes."
+    "Créer une recette pour préparer un plat.",
+    "Créer une affiche pour accueillir un groupe de touristes.",
+    "Créer une vidéo pour décrire le look de votre ami(e)."
    ],
    "answer": "Créer une recette pour préparer un plat.",
    "generated": true,
@@ -117,10 +117,10 @@
    "format": "mcq",
    "prompt": "Le thème de la rubrique «Culture» de l'unité 1 est :",
    "options": [
-    "Les repas et la cuisine en Égypte et en France.",
-    "Les fêtes en Égypte et en France.",
+    "L'importance d'une utilisation responsable d'Internet.",
     "Les loisirs et les vacances des jeunes.",
-    "L'importance d'une utilisation responsable d'Internet."
+    "Les fêtes en Égypte et en France.",
+    "Les repas et la cuisine en Égypte et en France."
    ],
    "answer": "Les repas et la cuisine en Égypte et en France.",
    "generated": true,
@@ -144,10 +144,10 @@
    "format": "mcq",
    "prompt": "Pierre prend le petit déjeuner ...",
    "options": [
-    "à 6 heures",
     "à 7 heures",
     "à 8 heures",
-    "à 9 heures"
+    "à 9 heures",
+    "à 6 heures"
    ],
    "answer": "à 7 heures",
    "generated": true,
@@ -242,10 +242,10 @@
    "format": "mcq",
    "prompt": "a. Françoise ... du gâteau comme dessert.",
    "options": [
-    "prends",
-    "prend",
     "prennent",
-    "prendre"
+    "prendre",
+    "prend",
+    "prends"
    ],
    "answer": "prend",
    "generated": true,
@@ -259,9 +259,9 @@
    "prompt": "b. Je ... des croissants au petit-déjeuner.",
    "options": [
     "manges",
+    "mange",
     "mangent",
-    "manger",
-    "mange"
+    "manger"
    ],
    "answer": "mange",
    "generated": true,
@@ -275,9 +275,9 @@
    "prompt": "c. Sara et sa sœur aiment ... du poulet au déjeuner.",
    "options": [
     "prends",
-    "prend",
     "prennent",
-    "prendre"
+    "prendre",
+    "prend"
    ],
    "answer": "prendre",
    "generated": true,
@@ -291,9 +291,9 @@
    "prompt": "d. Mes amis ... du café le matin.",
    "options": [
     "boit",
+    "bois",
     "buvons",
-    "boivent",
-    "bois"
+    "boivent"
    ],
    "answer": "boivent",
    "generated": true,
@@ -516,8 +516,8 @@
    "format": "mcq",
    "prompt": "Cochez la bonne réponse : a. Françoise ............. du gâteau comme dessert.",
    "options": [
-    "prends",
     "prend",
+    "prends",
     "prennent",
     "prendre"
    ],
@@ -532,9 +532,9 @@
    "format": "mcq",
    "prompt": "Cochez la bonne réponse : b. Je ............. des croissants au petit-déjeuner.",
    "options": [
-    "manges",
-    "mangent",
     "manger",
+    "mangent",
+    "manges",
     "mange"
    ],
    "answer": "mange",
@@ -548,10 +548,10 @@
    "format": "mcq",
    "prompt": "Cochez la bonne réponse : c. Sara et sa sœur aiment ............. du poulet au déjeuner.",
    "options": [
+    "prendre",
     "prends",
     "prend",
-    "prennent",
-    "prendre"
+    "prennent"
    ],
    "answer": "prendre",
    "generated": true,
@@ -565,9 +565,9 @@
    "prompt": "Cochez la bonne réponse : d. Mes amis ............. du café le matin.",
    "options": [
     "boit",
-    "buvons",
     "bois",
-    "boivent"
+    "boivent",
+    "buvons"
    ],
    "answer": "boivent",
    "generated": true,
@@ -826,10 +826,10 @@
    "source": "printed",
    "image": "/questions/b_sec-2_second-french_any/p011-affiche-bon-gout.webp",
    "options": [
-    "une ville",
+    "un hôtel",
     "un club",
     "un restaurant",
-    "un hôtel"
+    "une ville"
    ]
   },
   {
@@ -844,9 +844,9 @@
    "image": "/questions/b_sec-2_second-french_any/p011-affiche-bon-gout.webp",
    "options": [
     "de la glace",
+    "du poulet",
     "des pâtes",
-    "de l'eau",
-    "du poulet"
+    "de l'eau"
    ]
   },
   {
@@ -860,9 +860,9 @@
    "source": "printed",
    "image": "/questions/b_sec-2_second-french_any/p011-affiche-bon-gout.webp",
    "options": [
+    "par fax",
     "par mail",
     "par téléphone",
-    "par fax",
     "en ligne"
    ]
   },
@@ -877,10 +877,10 @@
    "source": "printed",
    "image": "/questions/b_sec-2_second-french_any/p011-affiche-bon-gout.webp",
    "options": [
-    "des poissons",
     "des salades composées",
+    "des boissons",
     "de la salade de fruits",
-    "des boissons"
+    "des poissons"
    ]
   },
   {
@@ -1037,10 +1037,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (1.3 Au supermarché, p. 20) :\n« Dimanche après-midi, Sara va au supermarché avec sa mère pour faire les courses de la semaine. Le supermarché est grand, propre et bien organisé. On peut y acheter des aliments, des boissons, des fruits, des légumes et même des produits pour la maison.\nSara aime le rayon des desserts. Elle veut acheter du chocolat noir, des biscuits sucrés et du jus d’orange. Elle va au rayon des produits laitiers pour acheter du yaourt à la fraise, du fromage blanc et du lait.\nSa mère préfère acheter des aliments sains comme du pain, des légumes, des fruits frais, du poulet et de la viande, ce n’est pas cher.\nÀ la fin, Sara et sa mère paient les achats et rentrent à la maison à 18h. »\n1. Cochez la bonne case : A) Sara va ................",
    "options": [
-    "au restaurant",
-    "au supermarché",
     "au parc",
-    "au marché"
+    "au marché",
+    "au supermarché",
+    "au restaurant"
    ],
    "answer": "au supermarché",
    "generated": true,
@@ -1053,10 +1053,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (1.3 Au supermarché, p. 20) :\n« Dimanche après-midi, Sara va au supermarché avec sa mère pour faire les courses de la semaine. Le supermarché est grand, propre et bien organisé. On peut y acheter des aliments, des boissons, des fruits, des légumes et même des produits pour la maison.\nSara aime le rayon des desserts. Elle veut acheter du chocolat noir, des biscuits sucrés et du jus d’orange. Elle va au rayon des produits laitiers pour acheter du yaourt à la fraise, du fromage blanc et du lait.\nSa mère préfère acheter des aliments sains comme du pain, des légumes, des fruits frais, du poulet et de la viande, ce n’est pas cher.\nÀ la fin, Sara et sa mère paient les achats et rentrent à la maison à 18h. »\n1. Cochez la bonne case : B) Le supermarché est ................",
    "options": [
+    "cher",
     "petit",
-    "désordonné",
     "propre",
-    "cher"
+    "désordonné"
    ],
    "answer": "propre",
    "generated": true,
@@ -1069,10 +1069,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (1.3 Au supermarché, p. 20) :\n« Dimanche après-midi, Sara va au supermarché avec sa mère pour faire les courses de la semaine. Le supermarché est grand, propre et bien organisé. On peut y acheter des aliments, des boissons, des fruits, des légumes et même des produits pour la maison.\nSara aime le rayon des desserts. Elle veut acheter du chocolat noir, des biscuits sucrés et du jus d’orange. Elle va au rayon des produits laitiers pour acheter du yaourt à la fraise, du fromage blanc et du lait.\nSa mère préfère acheter des aliments sains comme du pain, des légumes, des fruits frais, du poulet et de la viande, ce n’est pas cher.\nÀ la fin, Sara et sa mère paient les achats et rentrent à la maison à 18h. »\n1. Cochez la bonne case : C) Sara aime le rayon .................",
    "options": [
-    "des vêtements",
     "des boissons",
     "des produits de la mer",
-    "des desserts"
+    "des desserts",
+    "des vêtements"
    ],
    "answer": "des desserts",
    "generated": true,
@@ -1085,10 +1085,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (1.3 Au supermarché, p. 20) :\n« Dimanche après-midi, Sara va au supermarché avec sa mère pour faire les courses de la semaine. Le supermarché est grand, propre et bien organisé. On peut y acheter des aliments, des boissons, des fruits, des légumes et même des produits pour la maison.\nSara aime le rayon des desserts. Elle veut acheter du chocolat noir, des biscuits sucrés et du jus d’orange. Elle va au rayon des produits laitiers pour acheter du yaourt à la fraise, du fromage blanc et du lait.\nSa mère préfère acheter des aliments sains comme du pain, des légumes, des fruits frais, du poulet et de la viande, ce n’est pas cher.\nÀ la fin, Sara et sa mère paient les achats et rentrent à la maison à 18h. »\n1. Cochez la bonne case : D) La mère préfère ..................",
    "options": [
+    "les vêtements",
     "les desserts",
     "les boissons gazeuses",
-    "les aliments sains",
-    "les vêtements"
+    "les aliments sains"
    ],
    "answer": "les aliments sains",
    "generated": true,
@@ -1253,10 +1253,10 @@
    "format": "mcq",
    "prompt": "B. Cochez la bonne case : A) Je vais ................ une tarte aux pommes.",
    "options": [
-    "achète",
-    "achètes",
     "acheter",
-    "achetez"
+    "achète",
+    "achetez",
+    "achètes"
    ],
    "answer": "acheter",
    "generated": true,
@@ -1270,9 +1270,9 @@
    "prompt": "B. Cochez la bonne case : B) François va ................ la table.",
    "options": [
     "met",
-    "mettre",
     "mets",
-    "mettent"
+    "mettent",
+    "mettre"
    ],
    "answer": "mettre",
    "generated": true,
@@ -1285,10 +1285,10 @@
    "format": "mcq",
    "prompt": "B. Cochez la bonne case : C) Mariam et Sara ................ demander le prix des produits.",
    "options": [
-    "va",
-    "vas",
     "vont",
-    "allons"
+    "allons",
+    "va",
+    "vas"
    ],
    "answer": "vont",
    "generated": true,
@@ -1301,10 +1301,10 @@
    "format": "mcq",
    "prompt": "B. Cochez la bonne case : D) Nour et moi ................ payer à la caisse.",
    "options": [
+    "allons",
     "va",
     "vas",
-    "vont",
-    "allons"
+    "vont"
    ],
    "answer": "allons",
    "generated": true,
@@ -1333,8 +1333,8 @@
    "format": "mcq",
    "prompt": "Maman prépare le dîner ... cuisine.",
    "options": [
-    "au",
     "à la",
+    "au",
     "à l’",
     "aux"
    ],
@@ -1349,9 +1349,9 @@
    "format": "mcq",
    "prompt": "Nada préfère faire les achats ... magasins.",
    "options": [
-    "au",
-    "à la",
     "à l’",
+    "à la",
+    "au",
     "aux"
    ],
    "answer": "aux",
@@ -1365,10 +1365,10 @@
    "format": "mcq",
    "prompt": "Je vais ... rayon du dessert pour acheter un gâteau.",
    "options": [
+    "aux",
     "au",
     "à la",
-    "à l’",
-    "aux"
+    "à l’"
    ],
    "answer": "au",
    "generated": true,
@@ -1411,10 +1411,10 @@
    "format": "mcq",
    "prompt": "A) Cochez la bonne case : 1) Ahmed fait les courses ................ l’épicerie.",
    "options": [
-    "au",
     "à la",
-    "à l’",
-    "à"
+    "à",
+    "au",
+    "à l’"
    ],
    "answer": "à l’",
    "generated": true,
@@ -1428,9 +1428,9 @@
    "prompt": "A) Cochez la bonne case : 2) Maman prépare le diner ................ cuisine.",
    "options": [
     "au",
-    "à la",
     "à l’",
-    "aux"
+    "aux",
+    "à la"
    ],
    "answer": "à la",
    "generated": true,
@@ -1443,10 +1443,10 @@
    "format": "mcq",
    "prompt": "A) Cochez la bonne case : 3) Nada préfère faire les achats ................ magasins.",
    "options": [
-    "au",
+    "aux",
     "à la",
     "à l’",
-    "aux"
+    "au"
    ],
    "answer": "aux",
    "generated": true,
@@ -1605,10 +1605,10 @@
    "format": "mcq",
    "prompt": "A) ... tu manges au petit déjeuner ?",
    "options": [
-    "Quel",
     "Quoi",
     "Qu’est-ce que",
-    "Qui"
+    "Qui",
+    "Quel"
    ],
    "answer": "Qu’est-ce que",
    "generated": true,
@@ -1621,10 +1621,10 @@
    "format": "mcq",
    "prompt": "B) Tu préfères ... comme boisson ?",
    "options": [
+    "d’où",
     "que",
-    "quoi",
     "qu’est-ce que",
-    "d’où"
+    "quoi"
    ],
    "answer": "quoi",
    "generated": true,
@@ -1637,10 +1637,10 @@
    "format": "mcq",
    "prompt": "C) ... est-ce que tu veux manger ?",
    "options": [
-    "Qu’",
-    "Quoi",
+    "Que",
     "Qu’est-ce que",
-    "Que"
+    "Quoi",
+    "Qu’"
    ],
    "answer": "Qu’est-ce que",
    "generated": true,
@@ -1653,10 +1653,10 @@
    "format": "mcq",
    "prompt": "D) ... il boit au restaurant ?",
    "options": [
-    "Que",
     "Qui",
     "Qu’est-ce qu’",
-    "Quoi"
+    "Quoi",
+    "Que"
    ],
    "answer": "Qu’est-ce qu’",
    "generated": true,
@@ -1674,10 +1674,10 @@
    "source": "printed",
    "image": "/questions/b_sec-2_second-french_any/p030-restaurant-menu.webp",
    "options": [
-    "Paris",
     "Le Nil",
-    "Le Caire",
-    "Alexandrie"
+    "Paris",
+    "Alexandrie",
+    "Le Caire"
    ]
   },
   {
@@ -1691,10 +1691,10 @@
    "source": "printed",
    "image": "/questions/b_sec-2_second-french_any/p030-restaurant-menu.webp",
    "options": [
-    "le poisson",
+    "la pizza",
     "le poulet",
-    "la viande",
-    "la pizza"
+    "le poisson",
+    "la viande"
    ]
   },
   {
@@ -1708,10 +1708,10 @@
    "source": "printed",
    "image": "/questions/b_sec-2_second-french_any/p030-restaurant-menu.webp",
    "options": [
-    "quinze LE",
-    "vingt LE",
     "vingt-cinq LE",
-    "trente LE"
+    "vingt LE",
+    "trente LE",
+    "quinze LE"
    ]
   },
   {
@@ -1727,8 +1727,8 @@
    "options": [
     "cinq",
     "six",
-    "sept",
-    "huit"
+    "huit",
+    "sept"
    ]
   },
   {
@@ -1822,9 +1822,9 @@
    "format": "mcq",
    "prompt": "Youssef commande une omelette avec ...",
    "options": [
+    "des pâtes",
     "du riz",
-    "des frites",
-    "des pâtes"
+    "des frites"
    ],
    "answer": "des frites",
    "generated": true,
@@ -1852,9 +1852,9 @@
    "format": "mcq",
    "prompt": "Texte du livre (1. Évaluation, p. 38) :\n« Le garçon : Bienvenue, vous avez choisi vos plats?\nSami : Bonjour ! Oui, je voudrais une grande pizza aux légumes s’il vous plaît.\nYoussef : Et pour moi, une omelette avec des frites. je veux avoir de la salade aussi.\nLe garçon : Bien sûr, désirez-vous des boissons ?\nSami : Oui, je prends du jus d’orange frais.\nYoussef : Pour moi, de l’eau minérale.\nQuelques minutes plus tard\nLe garçon : Voilà vos plats. Bon appétit !\nLes deux amis : Merci. »\nA. Choisissez la bonne case : 2. Sami commande comme boisson ...",
    "options": [
-    "du coca",
     "du jus d’orange",
-    "de l’eau minérale"
+    "de l’eau minérale",
+    "du coca"
    ],
    "answer": "du jus d’orange",
    "generated": true,
@@ -1867,8 +1867,8 @@
    "format": "mcq",
    "prompt": "Texte du livre (1. Évaluation, p. 38) :\n« Le garçon : Bienvenue, vous avez choisi vos plats?\nSami : Bonjour ! Oui, je voudrais une grande pizza aux légumes s’il vous plaît.\nYoussef : Et pour moi, une omelette avec des frites. je veux avoir de la salade aussi.\nLe garçon : Bien sûr, désirez-vous des boissons ?\nSami : Oui, je prends du jus d’orange frais.\nYoussef : Pour moi, de l’eau minérale.\nQuelques minutes plus tard\nLe garçon : Voilà vos plats. Bon appétit !\nLes deux amis : Merci. »\nA. Choisissez la bonne case : 3. Youssef et Sami sont dans ...",
    "options": [
-    "un restaurant",
     "une école",
+    "un restaurant",
     "un magasin de vêtements"
    ],
    "answer": "un restaurant",
@@ -1924,9 +1924,9 @@
    "format": "mcq",
    "prompt": "Choisissez la bonne réponse : 1. Je mange ............... salade.",
    "options": [
-    "du",
+    "des",
     "de la",
-    "des"
+    "du"
    ],
    "answer": "de la",
    "generated": true,
@@ -1954,9 +1954,9 @@
    "format": "mcq",
    "prompt": "Choisissez la bonne réponse : 3. Chaque matin, je .............. un thé chaud",
    "options": [
-    "boit",
     "bois",
-    "boivent"
+    "boivent",
+    "boit"
    ],
    "answer": "bois",
    "generated": true,
@@ -1969,9 +1969,9 @@
    "format": "mcq",
    "prompt": "Choisissez la bonne réponse : 4. Je ne prends pas ............. viande.",
    "options": [
-    "de",
     "de la",
-    "des"
+    "des",
+    "de"
    ],
    "answer": "de",
    "generated": true,
@@ -1983,9 +1983,9 @@
    "format": "mcq",
    "prompt": "En Égypte, quel est le repas principal de la journée ?",
    "options": [
+    "Le dîner",
     "Le déjeuner",
     "Le petit-déjeuner",
-    "Le dîner",
     "Le goûter"
    ],
    "answer": "Le déjeuner",
@@ -1999,10 +1999,10 @@
    "format": "mcq",
    "prompt": "Quel plat égyptien est fait de riz, de lentilles et de pâtes ?",
    "options": [
-    "Le koshari",
     "La molokhia",
-    "Le foul",
-    "La basbousa"
+    "La basbousa",
+    "Le koshari",
+    "Le foul"
    ],
    "answer": "Le koshari",
    "generated": true,
@@ -2016,9 +2016,9 @@
    "prompt": "Parmi les boissons traditionnelles égyptiennes du magazine :",
    "options": [
     "La Sobia égyptienne",
-    "Le café",
+    "Le jus d'orange",
     "L'eau minérale",
-    "Le jus d'orange"
+    "Le café"
    ],
    "answer": "La Sobia égyptienne",
    "generated": true,
@@ -2052,8 +2052,8 @@
    "prompt": "Selon le magazine, en Égypte on aime :",
    "options": [
     "Les saveurs épicées",
-    "Les escargots",
     "Les macarons",
+    "Les escargots",
     "Le coq au vin"
    ],
    "answer": "Les saveurs épicées",
@@ -2068,9 +2068,9 @@
    "prompt": "Quel plat français célèbre est cité dans le magazine ?",
    "options": [
     "La quiche lorraine",
+    "Le foul",
     "La molokhia",
-    "Le koshari",
-    "Le foul"
+    "Le koshari"
    ],
    "answer": "La quiche lorraine",
    "generated": true,
@@ -2084,8 +2084,8 @@
    "prompt": "En France, on dit ______ avant de manger.",
    "options": [
     "« Bon appétit ! »",
-    "« Bonne nuit ! »",
     "« Bienvenue ! »",
+    "« Bonne nuit ! »",
     "« Bon voyage ! »"
    ],
    "answer": "« Bon appétit ! »",
@@ -2119,10 +2119,10 @@
    "format": "mcq",
    "prompt": "Quelles boissons le magazine cite-t-il pour la France ?",
    "options": [
-    "Le café, l'eau minérale et le jus d'orange",
+    "Le sirop et le soda",
     "Le thé et le lait",
     "La Sobia et le jus de canne",
-    "Le sirop et le soda"
+    "Le café, l'eau minérale et le jus d'orange"
    ],
    "answer": "Le café, l'eau minérale et le jus d'orange",
    "generated": true,
@@ -2146,9 +2146,9 @@
    "prompt": "Le titre de l'unité 2 est :",
    "options": [
     "Le look quotidien",
+    "À la découverte de mon pays",
     "Les repas et les habitudes alimentaires",
-    "Mon temps libre",
-    "À la découverte de mon pays"
+    "Mon temps libre"
    ],
    "answer": "Le look quotidien",
    "generated": true,
@@ -2161,10 +2161,10 @@
    "format": "mcq",
    "prompt": "Parmi les actes de langage de l'unité 2 :",
    "options": [
-    "Décrire un look.",
-    "Commander un plat au restaurant.",
+    "Créer un forum sur Internet.",
     "Parler de mes sports préférés.",
-    "Créer un forum sur Internet."
+    "Commander un plat au restaurant.",
+    "Décrire un look."
    ],
    "answer": "Décrire un look.",
    "generated": true,
@@ -2177,9 +2177,9 @@
    "format": "mcq",
    "prompt": "Quel point de grammaire appartient à l'unité 2 ?",
    "options": [
-    "Les verbes porter, mettre, s'habiller et vouloir au présent",
-    "Les articles partitifs",
     "Le futur proche",
+    "Les articles partitifs",
+    "Les verbes porter, mettre, s'habiller et vouloir au présent",
     "Les verbes pronominaux au présent"
    ],
    "answer": "Les verbes porter, mettre, s'habiller et vouloir au présent",
@@ -2213,10 +2213,10 @@
    "format": "mcq",
    "prompt": "Le lexique de l'unité 2 comprend :",
    "options": [
-    "Les vêtements, les couleurs, les accessoires et les matières",
     "Les repas et les boissons",
+    "Les appareils numériques et les actions en ligne",
     "Les moyens de transport et les lieux de vacances",
-    "Les appareils numériques et les actions en ligne"
+    "Les vêtements, les couleurs, les accessoires et les matières"
    ],
    "answer": "Les vêtements, les couleurs, les accessoires et les matières",
    "generated": true,
@@ -2239,10 +2239,10 @@
    "format": "mcq",
    "prompt": "Le thème de la rubrique «Culture» de l'unité 2 est :",
    "options": [
-    "Les fêtes en Égypte et en France.",
-    "Le climat en Égypte.",
     "Les monuments célèbres en Égypte.",
-    "Les usages du numérique en France et en Égypte."
+    "Les usages du numérique en France et en Égypte.",
+    "Le climat en Égypte.",
+    "Les fêtes en Égypte et en France."
    ],
    "answer": "Les fêtes en Égypte et en France.",
    "generated": true,
@@ -2256,8 +2256,8 @@
    "prompt": "La phonétique de l'unité 2 comprend :",
    "options": [
     "L'intonation de la phrase exclamative",
-    "L'intonation de la question",
     "La liaison avec le son [z]",
+    "L'intonation de la question",
     "Les sons [o] et [ø]"
    ],
    "answer": "L'intonation de la phrase exclamative",
@@ -2282,10 +2282,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (2.1 Au magasin de vêtements, p. 44) :\n« Généralement, Léa va à la boutique de mode avec sa mère. Elle veut acheter une robe bleue et des chaussures noires pour une fête. Dans la boutique, il y a beaucoup de vêtements : des pantalons, des jupes, des pulls et des tee-shirts.\nLe vendeur montre une jolie robe à Léa. La robe coûte 40 euros. Léa essaie aussi une veste rouge, mais elle préfère la robe bleue. Sa mère achète aussi un manteau et une écharpe.\nÀ la fin, Léa est très contente de ses achats. »\n1. Cochez la bonne case : A) Léa va ................",
    "options": [
-    "au marché",
     "au restaurant",
     "à la fête",
-    "au magasin de vêtements"
+    "au magasin de vêtements",
+    "au marché"
    ],
    "answer": "au magasin de vêtements",
    "generated": true,
@@ -2298,9 +2298,9 @@
    "format": "mcq",
    "prompt": "Texte du livre (2.1 Au magasin de vêtements, p. 44) :\n« Généralement, Léa va à la boutique de mode avec sa mère. Elle veut acheter une robe bleue et des chaussures noires pour une fête. Dans la boutique, il y a beaucoup de vêtements : des pantalons, des jupes, des pulls et des tee-shirts.\nLe vendeur montre une jolie robe à Léa. La robe coûte 40 euros. Léa essaie aussi une veste rouge, mais elle préfère la robe bleue. Sa mère achète aussi un manteau et une écharpe.\nÀ la fin, Léa est très contente de ses achats. »\n1. Cochez la bonne case : B) Léa veut acheter ................ bleue",
    "options": [
-    "une jupe",
     "une robe",
     "un manteau",
+    "une jupe",
     "une écharpe"
    ],
    "answer": "une robe",
@@ -2314,10 +2314,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (2.1 Au magasin de vêtements, p. 44) :\n« Généralement, Léa va à la boutique de mode avec sa mère. Elle veut acheter une robe bleue et des chaussures noires pour une fête. Dans la boutique, il y a beaucoup de vêtements : des pantalons, des jupes, des pulls et des tee-shirts.\nLe vendeur montre une jolie robe à Léa. La robe coûte 40 euros. Léa essaie aussi une veste rouge, mais elle préfère la robe bleue. Sa mère achète aussi un manteau et une écharpe.\nÀ la fin, Léa est très contente de ses achats. »\n1. Cochez la bonne case : C) La robe coûte ................ euros",
    "options": [
-    "vingt",
-    "vingt-cinq",
     "trente-cinq",
-    "quarante"
+    "quarante",
+    "vingt-cinq",
+    "vingt"
    ],
    "answer": "quarante",
    "generated": true,
@@ -2464,9 +2464,9 @@
    "format": "mcq",
    "prompt": "A) Les chaussures de Magdy sont ...",
    "options": [
+    "noirs",
     "noir",
     "noire",
-    "noirs",
     "noires"
    ],
    "answer": "noires",
@@ -2480,9 +2480,9 @@
    "format": "mcq",
    "prompt": "B) Le pull de Rana est ...",
    "options": [
+    "verte",
     "jaunes",
     "rouge",
-    "verte",
     "grise"
    ],
    "answer": "rouge",
@@ -2497,9 +2497,9 @@
    "prompt": "C) Jean préfère porter les chemises ...",
    "options": [
     "marron",
+    "verts",
     "gris",
-    "rouge",
-    "verts"
+    "rouge"
    ],
    "answer": "verts",
    "generated": true,
@@ -2512,10 +2512,10 @@
    "format": "mcq",
    "prompt": "Choisissez la bonne réponse : A) Les chaussures de Magdy sont ................",
    "options": [
-    "noir",
+    "noires",
     "noire",
     "noirs",
-    "noires"
+    "noir"
    ],
    "answer": "noires",
    "generated": true,
@@ -2530,8 +2530,8 @@
    "options": [
     "jaunes",
     "rouge",
-    "verte",
-    "grise"
+    "grise",
+    "verte"
    ],
    "answer": "rouge",
    "generated": true,
@@ -2545,9 +2545,9 @@
    "prompt": "Choisissez la bonne réponse : C) Jean préfère porter les chemises ................",
    "options": [
     "marron",
+    "verts",
     "gris",
-    "rouge",
-    "verts"
+    "rouge"
    ],
    "answer": "verts",
    "generated": true,
@@ -2560,10 +2560,10 @@
    "format": "mcq",
    "prompt": "Choisissez la bonne réponse : D) Ma mère aime mettre, les robes ................",
    "options": [
-    "foncé",
     "bleu",
     "bleue",
     "bleus",
+    "foncé",
     "bleues"
    ],
    "answer": "bleues",
@@ -2617,9 +2617,9 @@
    "format": "mcq",
    "prompt": "A) ... chemises préfères-tu ?",
    "options": [
-    "Quel",
-    "Quelle",
     "Quels",
+    "Quelle",
+    "Quel",
     "Quelles"
    ],
    "answer": "Quelles",
@@ -2633,9 +2633,9 @@
    "format": "mcq",
    "prompt": "B) ... tenue achètes-tu pour le concert ?",
    "options": [
+    "Quels",
     "Quel",
     "Quelle",
-    "Quels",
     "Quelles"
    ],
    "answer": "Quelle",
@@ -2651,8 +2651,8 @@
    "options": [
     "Quel",
     "Quelle",
-    "Quels",
-    "Quelles"
+    "Quelles",
+    "Quels"
    ],
    "answer": "Quelle",
    "generated": true,
@@ -2665,10 +2665,10 @@
    "format": "mcq",
    "prompt": "D) ... est le prix de ce jean ?",
    "options": [
+    "Quelles",
     "Quel",
     "Quelle",
-    "Quels",
-    "Quelles"
+    "Quels"
    ],
    "answer": "Quel",
    "generated": true,
@@ -2681,10 +2681,10 @@
    "format": "mcq",
    "prompt": "B) Cochez la bonne réponse : A) ................. chemises préfères-tu ?",
    "options": [
-    "Quel",
     "Quelle",
-    "Quels",
-    "Quelles"
+    "Quel",
+    "Quelles",
+    "Quels"
    ],
    "answer": "Quelles",
    "generated": true,
@@ -2697,10 +2697,10 @@
    "format": "mcq",
    "prompt": "B) Cochez la bonne réponse : B) ................. tenue achètes-tu pour le concert ?",
    "options": [
-    "Quel",
     "Quelle",
+    "Quelles",
     "Quels",
-    "Quelles"
+    "Quel"
    ],
    "answer": "Quelle",
    "generated": true,
@@ -2713,10 +2713,10 @@
    "format": "mcq",
    "prompt": "B) Cochez la bonne réponse : C) ................. est votre taille ?",
    "options": [
-    "Quel",
+    "Quelles",
     "Quelle",
     "Quels",
-    "Quelles"
+    "Quel"
    ],
    "answer": "Quelle",
    "generated": true,
@@ -2729,10 +2729,10 @@
    "format": "mcq",
    "prompt": "B) Cochez la bonne réponse : D) ................. est le prix de ce jean ?",
    "options": [
+    "Quelles",
     "Quel",
-    "Quelle",
     "Quels",
-    "Quelles"
+    "Quelle"
    ],
    "answer": "Quel",
    "generated": true,
@@ -2800,10 +2800,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (2.2 Mon style préféré, p. 53) :\n« Camille adore la mode et aime porter des vêtements modernes et confortables. Pour aller au lycée, elle préfère un jean bleu, un tee-shirt blanc et des baskets. Quand il fait froid, Elle aime mettre un pull chaud et un blouson noir.\nSa sœur Julie a un style différent. Elle aime les robes, les jupes et les couleurs vives.\nLe week-end, les deux filles vont parfois au centre commercial pour regarder les nouvelles collections et essayer des vêtements.\nAujourd’hui, Camille veut acheter un manteau bleu marine et une écharpe pour l’hiver. Elle aime les vêtements simples mais élégants. »\n1. Cochez la bonne case : A) Camille aime ................",
    "options": [
-    "la musique",
+    "la cuisine",
     "le sport",
-    "la mode",
-    "la cuisine"
+    "la musique",
+    "la mode"
    ],
    "answer": "la mode",
    "generated": true,
@@ -2816,10 +2816,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (2.2 Mon style préféré, p. 53) :\n« Camille adore la mode et aime porter des vêtements modernes et confortables. Pour aller au lycée, elle préfère un jean bleu, un tee-shirt blanc et des baskets. Quand il fait froid, Elle aime mettre un pull chaud et un blouson noir.\nSa sœur Julie a un style différent. Elle aime les robes, les jupes et les couleurs vives.\nLe week-end, les deux filles vont parfois au centre commercial pour regarder les nouvelles collections et essayer des vêtements.\nAujourd’hui, Camille veut acheter un manteau bleu marine et une écharpe pour l’hiver. Elle aime les vêtements simples mais élégants. »\n1. Cochez la bonne case : B) Pour aller au lycée, Camille porte ................",
    "options": [
-    "un manteau bleu",
     "une robe rouge",
-    "un blouson noir",
-    "un jean bleu"
+    "un jean bleu",
+    "un manteau bleu",
+    "un blouson noir"
    ],
    "answer": "un jean bleu",
    "generated": true,
@@ -2832,10 +2832,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (2.2 Mon style préféré, p. 53) :\n« Camille adore la mode et aime porter des vêtements modernes et confortables. Pour aller au lycée, elle préfère un jean bleu, un tee-shirt blanc et des baskets. Quand il fait froid, Elle aime mettre un pull chaud et un blouson noir.\nSa sœur Julie a un style différent. Elle aime les robes, les jupes et les couleurs vives.\nLe week-end, les deux filles vont parfois au centre commercial pour regarder les nouvelles collections et essayer des vêtements.\nAujourd’hui, Camille veut acheter un manteau bleu marine et une écharpe pour l’hiver. Elle aime les vêtements simples mais élégants. »\n1. Cochez la bonne case : C) La sœur de Camille préfère ................",
    "options": [
+    "les vestes",
     "les pantalons",
-    "les manteaux",
     "les robes et les jupes",
-    "les vestes"
+    "les manteaux"
    ],
    "answer": "les robes et les jupes",
    "generated": true,
@@ -2848,10 +2848,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (2.2 Mon style préféré, p. 53) :\n« Camille adore la mode et aime porter des vêtements modernes et confortables. Pour aller au lycée, elle préfère un jean bleu, un tee-shirt blanc et des baskets. Quand il fait froid, Elle aime mettre un pull chaud et un blouson noir.\nSa sœur Julie a un style différent. Elle aime les robes, les jupes et les couleurs vives.\nLe week-end, les deux filles vont parfois au centre commercial pour regarder les nouvelles collections et essayer des vêtements.\nAujourd’hui, Camille veut acheter un manteau bleu marine et une écharpe pour l’hiver. Elle aime les vêtements simples mais élégants. »\n1. Cochez la bonne case : D) Pour l’hiver, Camille veut acheter ................",
    "options": [
+    "un pull",
     "un manteau et une écharpe",
     "un jean",
-    "une robe",
-    "un pull"
+    "une robe"
    ],
    "answer": "un manteau et une écharpe",
    "generated": true,
@@ -3041,9 +3041,9 @@
    "prompt": "A) Je porte ... de soleil car il fait chaud.",
    "options": [
     "des lunettes",
+    "des bagues",
     "des chaussures",
-    "des boucles",
-    "des bagues"
+    "des boucles"
    ],
    "answer": "des lunettes",
    "generated": true,
@@ -3056,10 +3056,10 @@
    "format": "mcq",
    "prompt": "C) Il préfère mettre ... noires.",
    "options": [
-    "une casquette",
-    "un chapeau",
+    "des chaussettes",
     "des bracelets",
-    "des chaussettes"
+    "une casquette",
+    "un chapeau"
    ],
    "answer": "des chaussettes",
    "generated": true,
@@ -3445,10 +3445,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (2.3 Les vêtements et les saisons, p. 62) :\n« Bonjour ! Je m’appelle Lina. J’ai 16 ans. J’aime les vêtements simples et modernes. Pour aller à l’école, je porte souvent un jean bleu, un tee-shirt blanc et des baskets noires.\nEn hiver, je mets un manteau bleu marine, des bottes et une écharpe grise à carreaux parce qu’il fait froid. Au printemps, j’aime porter une veste légère et une jupe jaune.\nEn été, je préfère un short, un chapeau et des sandales parce qu’il fait chaud. En automne, je porte un pull marron et un pantalon confortable.\nMa couleur préférée est le bleu. Le week-end, j’aime porter une robe rose avec un pull. Ma sœur préfère les vêtements sportifs, mais moi, j’adore le style classique et élégant. »\n1. Cochez la bonne case : A) Lina a ................ ans",
    "options": [
-    "quatorze",
     "quinze",
     "seize",
-    "dix-sept"
+    "dix-sept",
+    "quatorze"
    ],
    "answer": "seize",
    "generated": true,
@@ -3461,10 +3461,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (2.3 Les vêtements et les saisons, p. 62) :\n« Bonjour ! Je m’appelle Lina. J’ai 16 ans. J’aime les vêtements simples et modernes. Pour aller à l’école, je porte souvent un jean bleu, un tee-shirt blanc et des baskets noires.\nEn hiver, je mets un manteau bleu marine, des bottes et une écharpe grise à carreaux parce qu’il fait froid. Au printemps, j’aime porter une veste légère et une jupe jaune.\nEn été, je préfère un short, un chapeau et des sandales parce qu’il fait chaud. En automne, je porte un pull marron et un pantalon confortable.\nMa couleur préférée est le bleu. Le week-end, j’aime porter une robe rose avec un pull. Ma sœur préfère les vêtements sportifs, mais moi, j’adore le style classique et élégant. »\n1. Cochez la bonne case : B) Pour aller à l’école, Lina porte ................",
    "options": [
-    "une robe rouge",
-    "un jean bleu",
     "un short noir",
-    "des bottes"
+    "des bottes",
+    "un jean bleu",
+    "une robe rouge"
    ],
    "answer": "un jean bleu",
    "generated": true,
@@ -3477,10 +3477,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (2.3 Les vêtements et les saisons, p. 62) :\n« Bonjour ! Je m’appelle Lina. J’ai 16 ans. J’aime les vêtements simples et modernes. Pour aller à l’école, je porte souvent un jean bleu, un tee-shirt blanc et des baskets noires.\nEn hiver, je mets un manteau bleu marine, des bottes et une écharpe grise à carreaux parce qu’il fait froid. Au printemps, j’aime porter une veste légère et une jupe jaune.\nEn été, je préfère un short, un chapeau et des sandales parce qu’il fait chaud. En automne, je porte un pull marron et un pantalon confortable.\nMa couleur préférée est le bleu. Le week-end, j’aime porter une robe rose avec un pull. Ma sœur préfère les vêtements sportifs, mais moi, j’adore le style classique et élégant. »\n1. Cochez la bonne case : C) En été, Lina préfère .................",
    "options": [
-    "un manteau",
-    "une écharpe",
+    "un short et des sandales",
     "des bottes",
-    "un short et des sandales"
+    "un manteau",
+    "une écharpe"
    ],
    "answer": "un short et des sandales",
    "generated": true,
@@ -3494,9 +3494,9 @@
    "prompt": "Texte du livre (2.3 Les vêtements et les saisons, p. 62) :\n« Bonjour ! Je m’appelle Lina. J’ai 16 ans. J’aime les vêtements simples et modernes. Pour aller à l’école, je porte souvent un jean bleu, un tee-shirt blanc et des baskets noires.\nEn hiver, je mets un manteau bleu marine, des bottes et une écharpe grise à carreaux parce qu’il fait froid. Au printemps, j’aime porter une veste légère et une jupe jaune.\nEn été, je préfère un short, un chapeau et des sandales parce qu’il fait chaud. En automne, je porte un pull marron et un pantalon confortable.\nMa couleur préférée est le bleu. Le week-end, j’aime porter une robe rose avec un pull. Ma sœur préfère les vêtements sportifs, mais moi, j’adore le style classique et élégant. »\n1. Cochez la bonne case : D) Au printemps, elle porte ..................",
    "options": [
     "une veste légère",
-    "un pyjama",
+    "un manteau bleu marine",
     "des gants",
-    "un manteau bleu marine"
+    "un pyjama"
    ],
    "answer": "une veste légère",
    "generated": true,
@@ -3672,8 +3672,8 @@
    "prompt": "Choisissez la bonne réponse : A) Les vêtements d’hiver sont souvent en ..............",
    "options": [
     "coton",
-    "laine",
-    "soie"
+    "soie",
+    "laine"
    ],
    "answer": "laine",
    "generated": true,
@@ -3903,10 +3903,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (2.4 Les vêtements et la fête, p. 71) :\n« En Égypte, les familles célèbrent Sham El-Nessim au printemps. Ce jour-là, les enfants aiment porter des vêtements colorés et confortables pour sortir dans les jardins et les parcs. Les filles mettent souvent des robes légères et des chapeaux, tandis que les garçons portent des tee-shirts, des pantalons et des baskets.\nEn France, les jeunes célèbrent aussi la Fête de la Musique le 21 juin. Pendant cette fête, les gens chantent, dansent et écoutent de la musique dans les rues. Beaucoup de jeunes aiment porter des vêtements modernes comme des jeans, des vestes et des accessoires à la mode.\nCes fêtes sont joyeuses et permettent aux familles et aux amis de passer de bons moments ensemble. »\n1. Cochez la bonne case : A) Sham El-Nessim est célébré ................",
    "options": [
-    "en hiver",
+    "en été",
     "au printemps",
-    "en automne",
-    "en été"
+    "en hiver",
+    "en automne"
    ],
    "answer": "au printemps",
    "generated": true,
@@ -3920,9 +3920,9 @@
    "prompt": "Texte du livre (2.4 Les vêtements et la fête, p. 71) :\n« En Égypte, les familles célèbrent Sham El-Nessim au printemps. Ce jour-là, les enfants aiment porter des vêtements colorés et confortables pour sortir dans les jardins et les parcs. Les filles mettent souvent des robes légères et des chapeaux, tandis que les garçons portent des tee-shirts, des pantalons et des baskets.\nEn France, les jeunes célèbrent aussi la Fête de la Musique le 21 juin. Pendant cette fête, les gens chantent, dansent et écoutent de la musique dans les rues. Beaucoup de jeunes aiment porter des vêtements modernes comme des jeans, des vestes et des accessoires à la mode.\nCes fêtes sont joyeuses et permettent aux familles et aux amis de passer de bons moments ensemble. »\n1. Cochez la bonne case : B) À la fête de Sham El-Nessim enfants vont ................",
    "options": [
     "au cinéma",
+    "au musée",
     "à l’école",
-    "aux jardins",
-    "au musée"
+    "aux jardins"
    ],
    "answer": "aux jardins",
    "generated": true,
@@ -3935,10 +3935,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (2.4 Les vêtements et la fête, p. 71) :\n« En Égypte, les familles célèbrent Sham El-Nessim au printemps. Ce jour-là, les enfants aiment porter des vêtements colorés et confortables pour sortir dans les jardins et les parcs. Les filles mettent souvent des robes légères et des chapeaux, tandis que les garçons portent des tee-shirts, des pantalons et des baskets.\nEn France, les jeunes célèbrent aussi la Fête de la Musique le 21 juin. Pendant cette fête, les gens chantent, dansent et écoutent de la musique dans les rues. Beaucoup de jeunes aiment porter des vêtements modernes comme des jeans, des vestes et des accessoires à la mode.\nCes fêtes sont joyeuses et permettent aux familles et aux amis de passer de bons moments ensemble. »\n1. Cochez la bonne case : C) En France, les jeunes célèbrent la fête ................",
    "options": [
+    "de la Musique",
     "nationale",
-    "du Livre",
     "du fromage",
-    "de la Musique"
+    "du Livre"
    ],
    "answer": "de la Musique",
    "generated": true,
@@ -3951,9 +3951,9 @@
    "format": "mcq",
    "prompt": "Texte du livre (2.4 Les vêtements et la fête, p. 71) :\n« En Égypte, les familles célèbrent Sham El-Nessim au printemps. Ce jour-là, les enfants aiment porter des vêtements colorés et confortables pour sortir dans les jardins et les parcs. Les filles mettent souvent des robes légères et des chapeaux, tandis que les garçons portent des tee-shirts, des pantalons et des baskets.\nEn France, les jeunes célèbrent aussi la Fête de la Musique le 21 juin. Pendant cette fête, les gens chantent, dansent et écoutent de la musique dans les rues. Beaucoup de jeunes aiment porter des vêtements modernes comme des jeans, des vestes et des accessoires à la mode.\nCes fêtes sont joyeuses et permettent aux familles et aux amis de passer de bons moments ensemble. »\n1. Cochez la bonne case : D) Pendant la fête de la musique, les jeunes portent des vêtements ................",
    "options": [
-    "modernes",
     "scolaires",
     "sportifs",
+    "modernes",
     "classiques"
    ],
    "answer": "modernes",
@@ -4183,9 +4183,9 @@
    "format": "mcq",
    "prompt": "Cochez la bonne case : A) Pour ...... quelqu’un vous dites : « tu peux venir ? »",
    "options": [
+    "décrire",
     "inviter",
     "accepter",
-    "décrire",
     "refuser"
    ],
    "answer": "inviter",
@@ -4199,8 +4199,8 @@
    "format": "mcq",
    "prompt": "Cochez la bonne case : B) Pour ............., vous dites : « Pardon, je ne peux pas car je suis malade ? »",
    "options": [
-    "inviter",
     "accepter",
+    "inviter",
     "décrire",
     "refuser"
    ],
@@ -4215,10 +4215,10 @@
    "format": "mcq",
    "prompt": "Cochez la bonne case : C) Pour ............., vous dites : « D’accord, j’aime ça ! »",
    "options": [
-    "inviter",
+    "refuser",
     "accepter",
     "décrire",
-    "refuser"
+    "inviter"
    ],
    "answer": "accepter",
    "generated": true,
@@ -4232,8 +4232,8 @@
    "prompt": "Cochez la bonne case : D) Pour ............., vous dites : « La fête est géniale ! »",
    "options": [
     "inviter",
-    "accepter",
     "décrire",
+    "accepter",
     "refuser"
    ],
    "answer": "décrire",
@@ -4288,8 +4288,8 @@
    "prompt": "Dans ce document, Fatma parle ...",
    "options": [
     "du soleil",
-    "du jardin",
-    "de sa tenue"
+    "de sa tenue",
+    "du jardin"
    ],
    "answer": "de sa tenue",
    "generated": true,
@@ -4302,9 +4302,9 @@
    "format": "mcq",
    "prompt": "Fatma va porter ... comme accessoire.",
    "options": [
-    "une jupe",
+    "une casquette",
     "une blouse",
-    "une casquette"
+    "une jupe"
    ],
    "answer": "une casquette",
    "generated": true,
@@ -4317,8 +4317,8 @@
    "format": "mcq",
    "prompt": "Texte du livre (2. Évaluation, p. 79) :\n« Sur le chat\nBonjour Françoise !\nComment ça va ? Pour la fête, je vais aller au jardin avec mes amies de classe. Je m’habille à la mode. Je vais porter une jupe bleue en coton et une blouse blanche, pour les accessoires, je vais mettre une casquette, des lunettes de soleil et aussi mes chaussures noires, elles sont en cuir. J’aime cette tenue parce qu’elle est très chic.\nAvec mes amitiés, Fatma »\nA. Choisissez la bonne réponse : 1. Dans ce document, Fatma parle ........................",
    "options": [
-    "du soleil",
     "du jardin",
+    "du soleil",
     "de sa tenue"
    ],
    "answer": "de sa tenue",
@@ -4332,8 +4332,8 @@
    "format": "mcq",
    "prompt": "Texte du livre (2. Évaluation, p. 79) :\n« Sur le chat\nBonjour Françoise !\nComment ça va ? Pour la fête, je vais aller au jardin avec mes amies de classe. Je m’habille à la mode. Je vais porter une jupe bleue en coton et une blouse blanche, pour les accessoires, je vais mettre une casquette, des lunettes de soleil et aussi mes chaussures noires, elles sont en cuir. J’aime cette tenue parce qu’elle est très chic.\nAvec mes amitiés, Fatma »\nA. Choisissez la bonne réponse : 2. Fatma va porter ........................comme accessoire",
    "options": [
-    "une jupe",
     "une blouse",
+    "une jupe",
     "une casquette"
    ],
    "answer": "une casquette",
@@ -4347,9 +4347,9 @@
    "format": "mcq",
    "prompt": "Texte du livre (2. Évaluation, p. 79) :\n« Sur le chat\nBonjour Françoise !\nComment ça va ? Pour la fête, je vais aller au jardin avec mes amies de classe. Je m’habille à la mode. Je vais porter une jupe bleue en coton et une blouse blanche, pour les accessoires, je vais mettre une casquette, des lunettes de soleil et aussi mes chaussures noires, elles sont en cuir. J’aime cette tenue parce qu’elle est très chic.\nAvec mes amitiés, Fatma »\nA. Choisissez la bonne réponse : 3. Fatma écrit ce message .................",
    "options": [
+    "en classe",
     "au jardin",
-    "sur le chat",
-    "en classe"
+    "sur le chat"
    ],
    "answer": "sur le chat",
    "generated": true,
@@ -4390,9 +4390,9 @@
    "format": "mcq",
    "prompt": "Choisissez la bonne réponse : 1. Au magasin, Yara ............ la jupe rouge.",
    "options": [
+    "essaies",
     "essayer",
-    "essaie",
-    "essaies"
+    "essaie"
    ],
    "answer": "essaie",
    "generated": true,
@@ -4405,9 +4405,9 @@
    "format": "mcq",
    "prompt": "Choisissez la bonne réponse : 2. ............ tu trouves ma chemise?",
    "options": [
+    "Comment",
     "Que",
-    "Quoi",
-    "Comment"
+    "Quoi"
    ],
    "answer": "Comment",
    "generated": true,
@@ -4420,9 +4420,9 @@
    "format": "mcq",
    "prompt": "Choisissez la bonne réponse : 3. Je préfère mettre ............ accessoire",
    "options": [
-    "cet",
+    "ce",
     "cette",
-    "ce"
+    "cet"
    ],
    "answer": "cet",
    "generated": true,
@@ -4435,9 +4435,9 @@
    "prompt": "Sham El-Nessim est une fête :",
    "options": [
     "égyptienne",
-    "française",
+    "marocaine",
     "tunisienne",
-    "marocaine"
+    "française"
    ],
    "answer": "égyptienne",
    "generated": true,
@@ -4450,10 +4450,10 @@
    "format": "mcq",
    "prompt": "Quand célèbre-t-on Sham El-Nessim ?",
    "options": [
-    "Au printemps, généralement en avril",
-    "En hiver, en décembre",
     "En été, en juillet",
-    "En automne, en octobre"
+    "En automne, en octobre",
+    "Au printemps, généralement en avril",
+    "En hiver, en décembre"
    ],
    "answer": "Au printemps, généralement en avril",
    "generated": true,
@@ -4476,10 +4476,10 @@
    "format": "mcq",
    "prompt": "Où célèbre-t-on Sham El-Nessim ?",
    "options": [
+    "Dans les salles de concert",
     "Dans les jardins, les parcs et au bord du Nil",
-    "Dans les écoles seulement",
     "À la montagne",
-    "Dans les salles de concert"
+    "Dans les écoles seulement"
    ],
    "answer": "Dans les jardins, les parcs et au bord du Nil",
    "generated": true,
@@ -4503,9 +4503,9 @@
    "prompt": "La Fête de la Musique a lieu :",
    "options": [
     "Le 21 juin",
-    "Le 21 mars",
     "Le 1er janvier",
-    "Le 15 août"
+    "Le 15 août",
+    "Le 21 mars"
    ],
    "answer": "Le 21 juin",
    "generated": true,
@@ -4528,10 +4528,10 @@
    "format": "mcq",
    "prompt": "Que font les gens pendant la Fête de la Musique ?",
    "options": [
-    "Chanter, danser, jouer des instruments et écouter de la musique",
+    "Planter des arbres",
     "Cuisiner des plats traditionnels",
-    "Faire du sport",
-    "Planter des arbres"
+    "Chanter, danser, jouer des instruments et écouter de la musique",
+    "Faire du sport"
    ],
    "answer": "Chanter, danser, jouer des instruments et écouter de la musique",
    "generated": true,
@@ -4554,10 +4554,10 @@
    "format": "mcq",
    "prompt": "La Fête de la Musique a été créée pour :",
    "options": [
-    "Rendre la musique accessible à tous gratuitement",
-    "Vendre des instruments",
     "Célébrer le printemps",
-    "Fêter la fin de l'école"
+    "Vendre des instruments",
+    "Fêter la fin de l'école",
+    "Rendre la musique accessible à tous gratuitement"
    ],
    "answer": "Rendre la musique accessible à tous gratuitement",
    "generated": true,
@@ -4571,9 +4571,9 @@
    "prompt": "Le titre de l'unité 3 est :",
    "options": [
     "Mon temps libre",
+    "La technologie dans notre vie",
     "Le look quotidien",
-    "À la rencontre des saisons",
-    "La technologie dans notre vie"
+    "À la rencontre des saisons"
    ],
    "answer": "Mon temps libre",
    "generated": true,
@@ -4586,10 +4586,10 @@
    "format": "mcq",
    "prompt": "Parmi les actes de langage de l'unité 3 :",
    "options": [
-    "Parler de mes loisirs préférés.",
     "Nommer les repas.",
-    "Réserver une chambre d'hôtel.",
-    "Nommer les appareils numériques."
+    "Nommer les appareils numériques.",
+    "Parler de mes loisirs préférés.",
+    "Réserver une chambre d'hôtel."
    ],
    "answer": "Parler de mes loisirs préférés.",
    "generated": true,
@@ -4602,10 +4602,10 @@
    "format": "mcq",
    "prompt": "Quel point de grammaire appartient à l'unité 3 ?",
    "options": [
-    "Les adjectifs et pronoms possessifs (mon, ma, mes...)",
     "Les articles partitifs",
-    "Les présentatifs",
-    "Les articles indéfinis et définis"
+    "Les articles indéfinis et définis",
+    "Les adjectifs et pronoms possessifs (mon, ma, mes...)",
+    "Les présentatifs"
    ],
    "answer": "Les adjectifs et pronoms possessifs (mon, ma, mes...)",
    "generated": true,
@@ -4638,10 +4638,10 @@
    "format": "mcq",
    "prompt": "Parmi les structures de l'unité 3 :",
    "options": [
+    "aller + infinitif",
     "aimer + infinitif",
     "grâce à + nom",
-    "il fait + température",
-    "aller + infinitif"
+    "il fait + température"
    ],
    "answer": "aimer + infinitif",
    "generated": true,
@@ -4655,9 +4655,9 @@
    "prompt": "Le lexique de l'unité 3 comprend :",
    "options": [
     "Les loisirs, les sports, les voyages et les vacances",
+    "Les monuments et les sites touristiques",
     "Les vêtements et les couleurs",
-    "Les aliments et les boissons",
-    "Les monuments et les sites touristiques"
+    "Les aliments et les boissons"
    ],
    "answer": "Les loisirs, les sports, les voyages et les vacances",
    "generated": true,
@@ -4681,8 +4681,8 @@
    "prompt": "Le thème de la rubrique «Culture» de l'unité 3 est :",
    "options": [
     "Les loisirs et les vacances des jeunes en Égypte et en France",
-    "Les repas et la cuisine en Égypte et en France",
     "Le climat en Égypte",
+    "Les repas et la cuisine en Égypte et en France",
     "Les villes touristiques"
    ],
    "answer": "Les loisirs et les vacances des jeunes en Égypte et en France",
@@ -4707,10 +4707,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (3.1 Mes loisirs préférés, p. 84) :\n« Paul est un adolescent français. Pendant son temps libre, il aime faire beaucoup d’activités. Après l’école, il écoute souvent de la musique et regarde des vidéos sur Internet. Le week-end, il joue au football avec ses amis au club sportif. Paul adore aussi lire des bandes dessinées et dessiner dans sa chambre. Parfois, il aide sa mère à la maison puis il joue aux jeux vidéo pendant une heure. En été, il voyage avec sa famille à Alexandrie ou à Charm el-Cheikh pour passer les vacances.\nSon amie Clara préfère des loisirs différents. Elle aime faire du vélo, prendre des photos et surfer sur Internet. Les deux amis parlent souvent de leurs activités préférées à l’école.\nÀ la fin de la journée, Paul est toujours heureux parce qu’il passe un bon moment avec ses amis et sa famille. »\n1. Cochez la bonne réponse : A) Après l’école, Paul écoute souvent ................",
    "options": [
-    "la radio",
+    "les nouvelles",
     "de la musique",
     "le professeur",
-    "les nouvelles"
+    "la radio"
    ],
    "answer": "de la musique",
    "generated": true,
@@ -4723,10 +4723,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (3.1 Mes loisirs préférés, p. 84) :\n« Paul est un adolescent français. Pendant son temps libre, il aime faire beaucoup d’activités. Après l’école, il écoute souvent de la musique et regarde des vidéos sur Internet. Le week-end, il joue au football avec ses amis au club sportif. Paul adore aussi lire des bandes dessinées et dessiner dans sa chambre. Parfois, il aide sa mère à la maison puis il joue aux jeux vidéo pendant une heure. En été, il voyage avec sa famille à Alexandrie ou à Charm el-Cheikh pour passer les vacances.\nSon amie Clara préfère des loisirs différents. Elle aime faire du vélo, prendre des photos et surfer sur Internet. Les deux amis parlent souvent de leurs activités préférées à l’école.\nÀ la fin de la journée, Paul est toujours heureux parce qu’il passe un bon moment avec ses amis et sa famille. »\n1. Cochez la bonne réponse : B) Le week-end, Paul joue ................",
    "options": [
-    "au basket",
-    "au football",
     "au volley",
-    "au tennis"
+    "au football",
+    "au tennis",
+    "au basket"
    ],
    "answer": "au football",
    "generated": true,
@@ -4740,9 +4740,9 @@
    "prompt": "Texte du livre (3.1 Mes loisirs préférés, p. 84) :\n« Paul est un adolescent français. Pendant son temps libre, il aime faire beaucoup d’activités. Après l’école, il écoute souvent de la musique et regarde des vidéos sur Internet. Le week-end, il joue au football avec ses amis au club sportif. Paul adore aussi lire des bandes dessinées et dessiner dans sa chambre. Parfois, il aide sa mère à la maison puis il joue aux jeux vidéo pendant une heure. En été, il voyage avec sa famille à Alexandrie ou à Charm el-Cheikh pour passer les vacances.\nSon amie Clara préfère des loisirs différents. Elle aime faire du vélo, prendre des photos et surfer sur Internet. Les deux amis parlent souvent de leurs activités préférées à l’école.\nÀ la fin de la journée, Paul est toujours heureux parce qu’il passe un bon moment avec ses amis et sa famille. »\n1. Cochez la bonne réponse : C) En été, Paul voyage avec ................",
    "options": [
     "ses amis",
-    "son professeur",
+    "son frère",
     "sa famille",
-    "son frère"
+    "son professeur"
    ],
    "answer": "sa famille",
    "generated": true,
@@ -4756,9 +4756,9 @@
    "prompt": "Texte du livre (3.1 Mes loisirs préférés, p. 84) :\n« Paul est un adolescent français. Pendant son temps libre, il aime faire beaucoup d’activités. Après l’école, il écoute souvent de la musique et regarde des vidéos sur Internet. Le week-end, il joue au football avec ses amis au club sportif. Paul adore aussi lire des bandes dessinées et dessiner dans sa chambre. Parfois, il aide sa mère à la maison puis il joue aux jeux vidéo pendant une heure. En été, il voyage avec sa famille à Alexandrie ou à Charm el-Cheikh pour passer les vacances.\nSon amie Clara préfère des loisirs différents. Elle aime faire du vélo, prendre des photos et surfer sur Internet. Les deux amis parlent souvent de leurs activités préférées à l’école.\nÀ la fin de la journée, Paul est toujours heureux parce qu’il passe un bon moment avec ses amis et sa famille. »\n1. Cochez la bonne réponse : D) Clara aime ................",
    "options": [
     "cuisiner",
-    "faire du vélo",
+    "dessiner",
     "chanter",
-    "dessiner"
+    "faire du vélo"
    ],
    "answer": "faire du vélo",
    "generated": true,
@@ -4897,10 +4897,10 @@
    "format": "mcq",
    "prompt": "A) Tu regardes toujours la télévision ? — Non, je ne regarde ...",
    "options": [
-    "pas",
-    "jamais",
+    "rien",
     "personne",
-    "rien"
+    "jamais",
+    "pas"
    ],
    "answer": "jamais",
    "generated": true,
@@ -4929,10 +4929,10 @@
    "format": "mcq",
    "prompt": "C) Elle écoute de la musique à l’école ? — Non, elle n’écoute ...",
    "options": [
-    "pas",
-    "ni",
     "personne",
-    "rien"
+    "ni",
+    "rien",
+    "pas"
    ],
    "answer": "pas",
    "generated": true,
@@ -4945,10 +4945,10 @@
    "format": "mcq",
    "prompt": "D) Vous allez faire du vélo ? — Non, nous n’allons ...",
    "options": [
+    "jamais",
     "pas",
     "rien",
-    "plus",
-    "jamais"
+    "plus"
    ],
    "answer": "pas",
    "generated": true,
@@ -4981,10 +4981,10 @@
    "format": "mcq",
    "prompt": "A) Quel sport aime Ahmed ? — Il aime ...",
    "options": [
+    "le basket",
     "le tennis",
     "la natation",
-    "le football",
-    "le basket"
+    "le football"
    ],
    "answer": "le football",
    "generated": true,
@@ -5039,10 +5039,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (3.2 Mes sports préférés, p. 94) :\n« Bonjour ! Je m’appelle Ahmed. J’ai 16 ans et j’habite au Caire, en Égypte. J’aime beaucoup le sport, surtout le football. Après l’école, je joue souvent au football avec mes amis. J’aime marquer des buts et gagner des matchs.\nMon joueur préféré est Mohamed Salah. C’est un grand joueur égyptien. Il joue très bien. Je rêve de devenir comme lui. Mes amis aiment aussi le sport, mais chacun préfère une activité différente.\nLucas adore le football. Il joue avec ses amis après les cours. Son joueur préféré est Kylian Mbappé. Il veut devenir un grand footballeur. Emma préfère la natation. Elle va à la piscine trois fois par semaine. Tom aime le tennis. Le week-end, il joue dans un club sportif. Son joueur préféré est Novak Djokovic.\nLe sport est important, Il nous aide à être actifs, heureux, en bonne santé et nous donne confiance. »\n1. Cochez la bonne réponse : A) Quel sport aime Ahmed ?",
    "options": [
-    "le tennis",
     "la natation",
-    "le football",
-    "le basket"
+    "le basket",
+    "le tennis",
+    "le football"
    ],
    "answer": "le football",
    "generated": true,
@@ -5076,9 +5076,9 @@
    "prompt": "Texte du livre (3.2 Mes sports préférés, p. 94) :\n« Bonjour ! Je m’appelle Ahmed. J’ai 16 ans et j’habite au Caire, en Égypte. J’aime beaucoup le sport, surtout le football. Après l’école, je joue souvent au football avec mes amis. J’aime marquer des buts et gagner des matchs.\nMon joueur préféré est Mohamed Salah. C’est un grand joueur égyptien. Il joue très bien. Je rêve de devenir comme lui. Mes amis aiment aussi le sport, mais chacun préfère une activité différente.\nLucas adore le football. Il joue avec ses amis après les cours. Son joueur préféré est Kylian Mbappé. Il veut devenir un grand footballeur. Emma préfère la natation. Elle va à la piscine trois fois par semaine. Tom aime le tennis. Le week-end, il joue dans un club sportif. Son joueur préféré est Novak Djokovic.\nLe sport est important, Il nous aide à être actifs, heureux, en bonne santé et nous donne confiance. »\n1. Cochez la bonne réponse : D) Quelle est la nationalité de Mohamed Salah ? - Il est ........................................",
    "options": [
     "français",
-    "anglais",
     "serbe",
-    "égyptien"
+    "égyptien",
+    "anglais"
    ],
    "answer": "égyptien",
    "generated": true,
@@ -5223,8 +5223,8 @@
    "format": "mcq",
    "prompt": "Cochez la bonne réponse : A) Préfères-tu jouer................. football?",
    "options": [
-    "au",
     "à la",
+    "au",
     "du",
     "le"
    ],
@@ -5719,10 +5719,10 @@
    "format": "mcq",
    "prompt": "C) Choisissez la bonne réponse : A) .................. roule sur des rails sous terre.",
    "options": [
-    "Le vélo",
     "Le métro",
     "Le bus",
-    "La voiture"
+    "La voiture",
+    "Le vélo"
    ],
    "answer": "Le métro",
    "generated": true,
@@ -5806,8 +5806,8 @@
    "prompt": "Cochez la bonne réponse : A) Je viens d’ ................ un livre.",
    "options": [
     "achètes",
-    "acheter",
-    "achète"
+    "achète",
+    "acheter"
    ],
    "answer": "acheter",
    "generated": true,
@@ -5894,10 +5894,10 @@
    "sourcePage": 102,
    "source": "printed",
    "options": [
-    "Paris",
+    "Rome",
     "Alexandrie",
     "Londres",
-    "Rome"
+    "Paris"
    ],
    "image": "/questions/b_sec-2_second-french_any/p102-vacances-transport-illustration.webp"
   },
@@ -5911,10 +5911,10 @@
    "sourcePage": 102,
    "source": "printed",
    "options": [
-    "le bus",
     "la voiture",
     "le train",
-    "le vélo"
+    "le vélo",
+    "le bus"
    ],
    "image": "/questions/b_sec-2_second-french_any/p102-vacances-transport-illustration.webp"
   },
@@ -5929,8 +5929,8 @@
    "source": "printed",
    "options": [
     "découvrir d’autres pays",
-    "faire du sport",
     "voyager à Alex",
+    "faire du sport",
     "aller au cinéma"
    ],
    "image": "/questions/b_sec-2_second-french_any/p102-vacances-transport-illustration.webp"
@@ -5946,9 +5946,9 @@
    "source": "printed",
    "options": [
     "regarde la télévision",
-    "nage à la piscine",
+    "fait du vélo",
     "joue au tennis",
-    "fait du vélo"
+    "nage à la piscine"
    ],
    "image": "/questions/b_sec-2_second-french_any/p102-vacances-transport-illustration.webp"
   },
@@ -6018,10 +6018,10 @@
    "format": "mcq",
    "prompt": "A) Mariam va à l’école ...",
    "options": [
+    "en métro",
     "à pied",
-    "en bus",
     "en voiture",
-    "en métro"
+    "en bus"
    ],
    "answer": "en bus",
    "generated": true,
@@ -6090,10 +6090,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (3.4 Ma routine quotidienne, p. 111) :\n« Bonjour ! Je m’appelle Mariam. Chaque jour, je me réveille à six heures et demie. Je prends mon petit-déjeuner puis je vais à l’école en bus. Après les cours, je rentre à la maison à trois heures.\nÀ la maison, j’aide ma famille dans les tâches ménagères. Je range ma chambre, je mets la table et parfois je lave la vaisselle.\nMa sœur Rana balaie le sol et aide notre mère dans la cuisine. Le week-end, nous faisons le ménage ensemble : nous passons l’aspirateur, nous dépoussiérons les meubles et nous plions le linge.\nLe soir, je fais mes devoirs puis je regarde un peu la télévision. Après le dîner, je prépare mon sac pour l’école et je me couche à dix heures.\nJ’aime ma routine quotidienne parce qu’elle est bien organisée et agréable. Elle me laisse du temps pour étudier, aider ma famille et me reposer. »\nA) Cochez la bonne réponse : A) Mariam va à l’école ................",
    "options": [
-    "à pied",
     "en bus",
-    "en voiture",
-    "en métro"
+    "à pied",
+    "en métro",
+    "en voiture"
    ],
    "answer": "en bus",
    "generated": true,
@@ -6106,10 +6106,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (3.4 Ma routine quotidienne, p. 111) :\n« Bonjour ! Je m’appelle Mariam. Chaque jour, je me réveille à six heures et demie. Je prends mon petit-déjeuner puis je vais à l’école en bus. Après les cours, je rentre à la maison à trois heures.\nÀ la maison, j’aide ma famille dans les tâches ménagères. Je range ma chambre, je mets la table et parfois je lave la vaisselle.\nMa sœur Rana balaie le sol et aide notre mère dans la cuisine. Le week-end, nous faisons le ménage ensemble : nous passons l’aspirateur, nous dépoussiérons les meubles et nous plions le linge.\nLe soir, je fais mes devoirs puis je regarde un peu la télévision. Après le dîner, je prépare mon sac pour l’école et je me couche à dix heures.\nJ’aime ma routine quotidienne parce qu’elle est bien organisée et agréable. Elle me laisse du temps pour étudier, aider ma famille et me reposer. »\nA) Cochez la bonne réponse : B) À la maison, Mariam ................",
    "options": [
-    "joue au football",
     "fait du sport",
-    "aide sa famille",
-    "fait les boutiques"
+    "fait les boutiques",
+    "joue au football",
+    "aide sa famille"
    ],
    "answer": "aide sa famille",
    "generated": true,
@@ -6122,10 +6122,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (3.4 Ma routine quotidienne, p. 111) :\n« Bonjour ! Je m’appelle Mariam. Chaque jour, je me réveille à six heures et demie. Je prends mon petit-déjeuner puis je vais à l’école en bus. Après les cours, je rentre à la maison à trois heures.\nÀ la maison, j’aide ma famille dans les tâches ménagères. Je range ma chambre, je mets la table et parfois je lave la vaisselle.\nMa sœur Rana balaie le sol et aide notre mère dans la cuisine. Le week-end, nous faisons le ménage ensemble : nous passons l’aspirateur, nous dépoussiérons les meubles et nous plions le linge.\nLe soir, je fais mes devoirs puis je regarde un peu la télévision. Après le dîner, je prépare mon sac pour l’école et je me couche à dix heures.\nJ’aime ma routine quotidienne parce qu’elle est bien organisée et agréable. Elle me laisse du temps pour étudier, aider ma famille et me reposer. »\nA) Cochez la bonne réponse : C) Mariam aime sa routine parce qu’elle est ................",
    "options": [
-    "difficile",
     "agréable",
+    "dure",
     "ennuyeuse",
-    "dure"
+    "difficile"
    ],
    "answer": "agréable",
    "generated": true,
@@ -6319,9 +6319,9 @@
    "format": "mcq",
    "prompt": "Sur le terrain, les élèves font ...",
    "options": [
-    "du foot",
+    "de la musique",
     "du tennis",
-    "de la musique"
+    "du foot"
    ],
    "answer": "du foot",
    "generated": true,
@@ -6334,8 +6334,8 @@
    "format": "mcq",
    "prompt": "Nader aime ...",
    "options": [
-    "la musique",
     "la lecture",
+    "la musique",
     "le sport"
    ],
    "answer": "la lecture",
@@ -6377,8 +6377,8 @@
    "format": "mcq",
    "prompt": "Texte du livre (3. Évaluation, document 1, p. 119) :\n« La journée d'activités\nAujourd'hui, c'est la journée d'activités dans mon lycée. Les élèves font leurs activités préférées. Mes amis et moi, nous allons au terrain pour jouer au foot. Il y a aussi un court de tennis où des filles jouent. Manar et Samar n'aiment pas les activités sportives. Elles vont au centre des ressources pour chercher sur Internet. Nader est à la bibliothèque. Il aime beaucoup lire. Aya et ses amies adorent le tricot. Elles sont dans la salle des activités domestiques. Ahmed et 19 de nos camarades participent à la troupe musicale. Ils font de la musique. Ils participent toujours aux fêtes et aux concours. Mon lycée est petit mais il y a des activités variées, j'adore ça. »\nA) Choisissez la bonne réponse : 1. Sur le terrain, les élèves font ...",
    "options": [
-    "du foot",
     "du tennis",
+    "du foot",
     "de la musique"
    ],
    "answer": "du foot",
@@ -6392,9 +6392,9 @@
    "format": "mcq",
    "prompt": "Texte du livre (3. Évaluation, document 1, p. 119) :\n« La journée d'activités\nAujourd'hui, c'est la journée d'activités dans mon lycée. Les élèves font leurs activités préférées. Mes amis et moi, nous allons au terrain pour jouer au foot. Il y a aussi un court de tennis où des filles jouent. Manar et Samar n'aiment pas les activités sportives. Elles vont au centre des ressources pour chercher sur Internet. Nader est à la bibliothèque. Il aime beaucoup lire. Aya et ses amies adorent le tricot. Elles sont dans la salle des activités domestiques. Ahmed et 19 de nos camarades participent à la troupe musicale. Ils font de la musique. Ils participent toujours aux fêtes et aux concours. Mon lycée est petit mais il y a des activités variées, j'adore ça. »\nA) Choisissez la bonne réponse : 2. Nader aime.............",
    "options": [
-    "la musique",
     "la lecture",
-    "le sport"
+    "le sport",
+    "la musique"
    ],
    "answer": "la lecture",
    "generated": true,
@@ -6407,9 +6407,9 @@
    "format": "mcq",
    "prompt": "Texte du livre (3. Évaluation, document 1, p. 119) :\n« La journée d'activités\nAujourd'hui, c'est la journée d'activités dans mon lycée. Les élèves font leurs activités préférées. Mes amis et moi, nous allons au terrain pour jouer au foot. Il y a aussi un court de tennis où des filles jouent. Manar et Samar n'aiment pas les activités sportives. Elles vont au centre des ressources pour chercher sur Internet. Nader est à la bibliothèque. Il aime beaucoup lire. Aya et ses amies adorent le tricot. Elles sont dans la salle des activités domestiques. Ahmed et 19 de nos camarades participent à la troupe musicale. Ils font de la musique. Ils participent toujours aux fêtes et aux concours. Mon lycée est petit mais il y a des activités variées, j'adore ça. »\nA) Choisissez la bonne réponse : 3. Aya et ses amies préfèrent ...",
    "options": [
+    "le tricot",
     "les concours",
-    "les recherches",
-    "le tricot"
+    "les recherches"
    ],
    "answer": "le tricot",
    "generated": true,
@@ -6422,9 +6422,9 @@
    "format": "mcq",
    "prompt": "Texte du livre (3. Évaluation, document 1, p. 119) :\n« La journée d'activités\nAujourd'hui, c'est la journée d'activités dans mon lycée. Les élèves font leurs activités préférées. Mes amis et moi, nous allons au terrain pour jouer au foot. Il y a aussi un court de tennis où des filles jouent. Manar et Samar n'aiment pas les activités sportives. Elles vont au centre des ressources pour chercher sur Internet. Nader est à la bibliothèque. Il aime beaucoup lire. Aya et ses amies adorent le tricot. Elles sont dans la salle des activités domestiques. Ahmed et 19 de nos camarades participent à la troupe musicale. Ils font de la musique. Ils participent toujours aux fêtes et aux concours. Mon lycée est petit mais il y a des activités variées, j'adore ça. »\nA) Choisissez la bonne réponse : 4. La troupe musicale se compose de...",
    "options": [
-    "quinze",
+    "vingt",
     "dix-neuf",
-    "vingt"
+    "quinze"
    ],
    "answer": "vingt",
    "generated": true,
@@ -6466,8 +6466,8 @@
    "prompt": "Texte du livre (3. Évaluation, document 2, p. 119) :\n« Salut Ali, je m'appelle Théo. Je suis français. J'habite à Rouen. Je suis hyper dynamique. Je fais du sport partout. Dans l'école, je fais du volley-ball. Après-midi, je fais de la course à pied à côté de la Seine. Le week-end, je vais au club où je joue au tennis avec ma sœur. En vacances, je vais à la montagne pour faire du ski et de l'escalade avec mes amis. J'adore le sport mais j'aime aussi le chat sur Facebook. »\nA) Choisissez la bonne réponse : 1. Théo court ............",
    "options": [
     "à côté de la Seine",
-    "au club",
-    "dans l'école"
+    "dans l'école",
+    "au club"
    ],
    "answer": "à côté de la Seine",
    "generated": true,
@@ -6481,8 +6481,8 @@
    "prompt": "Texte du livre (3. Évaluation, document 2, p. 119) :\n« Salut Ali, je m'appelle Théo. Je suis français. J'habite à Rouen. Je suis hyper dynamique. Je fais du sport partout. Dans l'école, je fais du volley-ball. Après-midi, je fais de la course à pied à côté de la Seine. Le week-end, je vais au club où je joue au tennis avec ma sœur. En vacances, je vais à la montagne pour faire du ski et de l'escalade avec mes amis. J'adore le sport mais j'aime aussi le chat sur Facebook. »\nA) Choisissez la bonne réponse : 2. Théo va au club.........",
    "options": [
     "avec ses amis",
-    "seul",
-    "avec sa sœur"
+    "avec sa sœur",
+    "seul"
    ],
    "answer": "avec sa sœur",
    "generated": true,
@@ -6495,9 +6495,9 @@
    "format": "mcq",
    "prompt": "Texte du livre (3. Évaluation, document 2, p. 119) :\n« Salut Ali, je m'appelle Théo. Je suis français. J'habite à Rouen. Je suis hyper dynamique. Je fais du sport partout. Dans l'école, je fais du volley-ball. Après-midi, je fais de la course à pied à côté de la Seine. Le week-end, je vais au club où je joue au tennis avec ma sœur. En vacances, je vais à la montagne pour faire du ski et de l'escalade avec mes amis. J'adore le sport mais j'aime aussi le chat sur Facebook. »\nA) Choisissez la bonne réponse : 3. Théo fait de l'escalade....",
    "options": [
-    "en vacances",
     "le week-end",
-    "le mercredi"
+    "le mercredi",
+    "en vacances"
    ],
    "answer": "en vacances",
    "generated": true,
@@ -6510,9 +6510,9 @@
    "format": "mcq",
    "prompt": "Texte du livre (3. Évaluation, document 2, p. 119) :\n« Salut Ali, je m'appelle Théo. Je suis français. J'habite à Rouen. Je suis hyper dynamique. Je fais du sport partout. Dans l'école, je fais du volley-ball. Après-midi, je fais de la course à pied à côté de la Seine. Le week-end, je vais au club où je joue au tennis avec ma sœur. En vacances, je vais à la montagne pour faire du ski et de l'escalade avec mes amis. J'adore le sport mais j'aime aussi le chat sur Facebook. »\nA) Choisissez la bonne réponse : 4. Il va à la montagne pour...",
    "options": [
-    "skier",
     "courir",
-    "nager"
+    "nager",
+    "skier"
    ],
    "answer": "skier",
    "generated": true,
@@ -6553,8 +6553,8 @@
    "prompt": "Mohamed Salah est né le :",
    "options": [
     "15 juin 1992",
-    "20 décembre 1998",
     "15 juin 1998",
+    "20 décembre 1998",
     "20 décembre 1992"
    ],
    "answer": "15 juin 1992",
@@ -6568,10 +6568,10 @@
    "format": "mcq",
    "prompt": "Kylian Mbappé a été champion du monde en :",
    "options": [
-    "2018",
+    "2022",
     "1998",
     "1992",
-    "2022"
+    "2018"
    ],
    "answer": "2018",
    "generated": true,
@@ -6604,10 +6604,10 @@
    "format": "mcq",
    "prompt": "Le Tour de France a été créé en :",
    "options": [
-    "1903",
-    "1993",
     "1953",
-    "2003"
+    "2003",
+    "1993",
+    "1903"
    ],
    "answer": "1903",
    "generated": true,
@@ -6630,10 +6630,10 @@
    "format": "mcq",
    "prompt": "Que porte le meilleur cycliste du Tour de France ?",
    "options": [
-    "Le maillot jaune",
-    "Le maillot vert",
     "Le maillot rouge",
-    "Le maillot blanc"
+    "Le maillot blanc",
+    "Le maillot jaune",
+    "Le maillot vert"
    ],
    "answer": "Le maillot jaune",
    "generated": true,
@@ -6656,10 +6656,10 @@
    "format": "mcq",
    "prompt": "En Égypte, le sport préféré est :",
    "options": [
-    "Le football",
-    "Le tennis",
     "Le cyclisme",
-    "Le rugby"
+    "Le rugby",
+    "Le tennis",
+    "Le football"
    ],
    "answer": "Le football",
    "generated": true,
@@ -6682,10 +6682,10 @@
    "format": "mcq",
    "prompt": "Quelles valeurs sont associées à Mohamed Salah dans le magazine ?",
    "options": [
-    "Le travail, le respect et la persévérance",
+    "La vitesse et la force",
     "Le talent, la discipline et l'esprit d'équipe",
     "La patience et la chance",
-    "La vitesse et la force"
+    "Le travail, le respect et la persévérance"
    ],
    "answer": "Le travail, le respect et la persévérance",
    "generated": true,
@@ -6724,10 +6724,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, « Assiette (n. f) » est :",
    "options": [
-    "un nom féminin",
-    "un nom masculin",
     "un adverbe",
-    "une préposition"
+    "une préposition",
+    "un nom féminin",
+    "un nom masculin"
    ],
    "answer": "un nom féminin",
    "generated": true,
@@ -6742,8 +6742,8 @@
    "options": [
     "un verbe",
     "un nom",
-    "un adjectif",
-    "une conjonction"
+    "une conjonction",
+    "un adjectif"
    ],
    "answer": "un verbe",
    "generated": true,
@@ -6756,10 +6756,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, « Actif (adj.) » est :",
    "options": [
-    "un adjectif",
-    "un adverbe",
+    "un nom",
     "un verbe",
-    "un nom"
+    "un adjectif",
+    "un adverbe"
    ],
    "answer": "un adjectif",
    "generated": true,
@@ -6772,10 +6772,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, « Aujourd'hui (adv.) » est :",
    "options": [
-    "un adverbe",
     "un adjectif",
     "une préposition",
-    "un nom"
+    "un nom",
+    "un adverbe"
    ],
    "answer": "un adverbe",
    "generated": true,
@@ -6788,8 +6788,8 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, « Avec (pré) » est :",
    "options": [
-    "une préposition",
     "un adverbe",
+    "une préposition",
     "un verbe",
     "un nom"
    ],
@@ -6804,10 +6804,10 @@
    "format": "mcq",
    "prompt": "Dans le glossaire, « Avoir faim (loc. v) » est :",
    "options": [
-    "une locution verbale",
     "un nom masculin",
-    "un adjectif",
-    "un adverbe"
+    "un adverbe",
+    "une locution verbale",
+    "un adjectif"
    ],
    "answer": "une locution verbale",
    "generated": true,
@@ -6850,10 +6850,10 @@
    "format": "mcq",
    "prompt": "Les présentatifs de la leçon sont :",
    "options": [
-    "C'est, Ce sont, Il y a",
-    "Il fait, Il y a",
+    "grâce à, pour",
     "aller + infinitif",
-    "grâce à, pour"
+    "Il fait, Il y a",
+    "C'est, Ce sont, Il y a"
    ],
    "answer": "C'est, Ce sont, Il y a",
    "generated": true,
@@ -6893,9 +6893,9 @@
    "prompt": "Parmi les actes de langage de la leçon :",
    "options": [
     "Accueillir un touriste.",
-    "Décrire un look.",
+    "Limiter le temps passé en ligne.",
     "Parler du temps qu'il fait.",
-    "Limiter le temps passé en ligne."
+    "Décrire un look."
    ],
    "answer": "Accueillir un touriste.",
    "generated": true,
@@ -6908,10 +6908,10 @@
    "format": "mcq",
    "prompt": "Le lexique de la leçon est :",
    "options": [
-    "Les sites touristiques et les monuments célèbres",
-    "Les repas de la journée",
+    "Les vêtements et les accessoires",
     "Les appareils numériques",
-    "Les vêtements et les accessoires"
+    "Les repas de la journée",
+    "Les sites touristiques et les monuments célèbres"
    ],
    "answer": "Les sites touristiques et les monuments célèbres",
    "generated": true,
@@ -6934,10 +6934,10 @@
    "format": "mcq",
    "prompt": "Le thème de la rubrique «Culture» de la leçon est :",
    "options": [
-    "Les monuments célèbres en Égypte",
+    "Les usages du numérique",
     "Les fêtes en Égypte et en France",
-    "Le climat en Égypte",
-    "Les usages du numérique"
+    "Les monuments célèbres en Égypte",
+    "Le climat en Égypte"
    ],
    "answer": "Les monuments célèbres en Égypte",
    "generated": true,
@@ -6970,10 +6970,10 @@
    "format": "mcq",
    "prompt": "Quel moyen de transport est cité dans la leçon ?",
    "options": [
-    "L'avion",
-    "Le vélo",
     "Le bateau",
-    "La moto"
+    "La moto",
+    "Le vélo",
+    "L'avion"
    ],
    "answer": "L'avion",
    "generated": true,
@@ -7132,10 +7132,10 @@
    "format": "mcq",
    "prompt": "Où se passe le dialogue ?",
    "options": [
-    "À l’aéroport",
-    "Au musée",
+    "À l’hôtel",
     "Au restaurant",
-    "À l’hôtel"
+    "À l’aéroport",
+    "Au musée"
    ],
    "answer": "À l’hôtel",
    "generated": true,
@@ -7148,10 +7148,10 @@
    "format": "mcq",
    "prompt": "Pourquoi la famille Dupont est-elle à l’hôtel ?",
    "options": [
-    "Pour visiter le musée",
     "Pour prendre le petit-déjeuner",
+    "Pour rencontrer un guide",
     "Pour réserver une chambre",
-    "Pour rencontrer un guide"
+    "Pour visiter le musée"
    ],
    "answer": "Pour réserver une chambre",
    "generated": true,
@@ -7165,9 +7165,9 @@
    "prompt": "Combien de nuits la famille reste-t-elle à l’hôtel ?",
    "options": [
     "deux nuits",
-    "trois nuits",
     "quatre nuits",
-    "cinq nuits"
+    "cinq nuits",
+    "trois nuits"
    ],
    "answer": "trois nuits",
    "generated": true,
@@ -7180,10 +7180,10 @@
    "format": "mcq",
    "prompt": "Combien coûte une nuit dans cet hôtel ?",
    "options": [
-    "450 €",
     "400 €",
-    "550 €",
-    "150 €"
+    "150 €",
+    "450 €",
+    "550 €"
    ],
    "answer": "150 €",
    "generated": true,
@@ -7470,8 +7470,8 @@
    "options": [
     "Au restaurant.",
     "À la pharmacie.",
-    "Au musée.",
-    "À la poste."
+    "À la poste.",
+    "Au musée."
    ],
    "answer": "À la pharmacie.",
    "generated": true,
@@ -7527,8 +7527,8 @@
    "format": "mcq",
    "prompt": "B) Cochez la bonne case : 1) Les deux touristes sont ……………………………………",
    "options": [
-    "à l'aéroport.",
     "au musée.",
+    "à l'aéroport.",
     "en ville.",
     "à l'hôtel."
    ],
@@ -7545,8 +7545,8 @@
    "prompt": "B) Cochez la bonne case : 2) Les touristes utilisent ……………………………… pour aller au musée.",
    "options": [
     "le plan de la ville.",
-    "l’ordinateur.",
     "le portable.",
+    "l’ordinateur.",
     "le dictionnaire."
    ],
    "answer": "le plan de la ville.",
@@ -7561,10 +7561,10 @@
    "format": "mcq",
    "prompt": "B) Cochez la bonne case : 3) Il n’y a pas de ……………… sur les panneaux.",
    "options": [
-    "musée.",
-    "poste.",
+    "tour.",
     "banque.",
-    "tour."
+    "musée.",
+    "poste."
    ],
    "answer": "tour.",
    "generated": true,
@@ -7628,10 +7628,10 @@
    "source": "printed",
    "image": "/questions/b_sec-2_second-french_any/p039-tourist-cards-six-cities.webp",
    "options": [
-    "Un menu de restaurant",
     "Un dépliant touristique",
+    "Une affiche de cinéma",
     "Un emploi du temps",
-    "Une affiche de cinéma"
+    "Un menu de restaurant"
    ]
   },
   {
@@ -7645,10 +7645,10 @@
    "source": "printed",
    "image": "/questions/b_sec-2_second-french_any/p039-tourist-cards-six-cities.webp",
    "options": [
-    "quatre",
-    "cinq",
     "six",
-    "sept"
+    "cinq",
+    "sept",
+    "quatre"
    ]
   },
   {
@@ -7662,10 +7662,10 @@
    "source": "printed",
    "image": "/questions/b_sec-2_second-french_any/p039-tourist-cards-six-cities.webp",
    "options": [
-    "au Caire",
-    "à Alexandrie",
     "à Louxor",
-    "à Assouan"
+    "à Assouan",
+    "à Alexandrie",
+    "au Caire"
    ]
   },
   {
@@ -7679,10 +7679,10 @@
    "source": "printed",
    "image": "/questions/b_sec-2_second-french_any/p039-tourist-cards-six-cities.webp",
    "options": [
-    "Le Caire",
-    "Alexandrie",
+    "Assouan",
     "Louxor",
-    "Assouan"
+    "Le Caire",
+    "Alexandrie"
    ]
   },
   {
@@ -7696,10 +7696,10 @@
    "source": "printed",
    "image": "/questions/b_sec-2_second-french_any/p039-tourist-cards-six-cities.webp",
    "options": [
-    "Le Caire",
-    "Alexandrie",
     "Louxor",
-    "Assouan"
+    "Alexandrie",
+    "Assouan",
+    "Le Caire"
    ]
   },
   {
@@ -7713,10 +7713,10 @@
    "source": "printed",
    "image": "/questions/b_sec-2_second-french_any/p039-tourist-cards-six-cities.webp",
    "options": [
-    "Le Caire",
-    "Assouan",
     "Paris",
-    "Nice"
+    "Nice",
+    "Assouan",
+    "Le Caire"
    ]
   },
   {
@@ -7735,9 +7735,9 @@
    "format": "mcq",
    "prompt": "A) Cochez la bonne case, puis justifiez votre réponse ! - Quelle est la nature de ce document ?",
    "options": [
-    "Un menu de restaurant",
-    "Un dépliant touristique",
     "Un emploi du temps",
+    "Un dépliant touristique",
+    "Un menu de restaurant",
     "Une affiche de cinéma"
    ],
    "answer": "Un dépliant touristique",
@@ -7973,10 +7973,10 @@
    "format": "mcq",
    "prompt": "Choisissez la bonne case : A) Demain, on ................. la citadelle.",
    "options": [
+    "visites",
     "vont visiter",
     "va visiter",
-    "visiter",
-    "visites"
+    "visiter"
    ],
    "answer": "va visiter",
    "generated": true,
@@ -7989,10 +7989,10 @@
    "format": "mcq",
    "prompt": "Choisissez la bonne case : B) Pour arriver au musée, ................. à droite.",
    "options": [
-    "tournes",
-    "tourner",
+    "tournez",
     "tournent",
-    "tournez"
+    "tourner",
+    "tournes"
    ],
    "answer": "tournez",
    "generated": true,
@@ -8005,10 +8005,10 @@
    "format": "mcq",
    "prompt": "Choisissez la bonne case : C) L’avion est ................. rapide que le train.",
    "options": [
-    "plus",
-    "moins",
     "aussi",
-    "beaucoup"
+    "beaucoup",
+    "plus",
+    "moins"
    ],
    "answer": "plus",
    "generated": true,
@@ -8021,10 +8021,10 @@
    "format": "mcq",
    "prompt": "Choisissez la bonne case : A) Vous êtes guide touristique. Un touriste vous demande : « Quel monument me conseillez-vous de visiter ? » : Vous lui dites ......................................",
    "options": [
-    "Je visite les pyramides.",
+    "Visitez les pyramides.",
     "Les pyramides sont grandes.",
     "Ma famille va visiter les pyramides.",
-    "Visitez les pyramides."
+    "Je visite les pyramides."
    ],
    "answer": "Visitez les pyramides.",
    "generated": true,
@@ -8038,9 +8038,9 @@
    "prompt": "Choisissez la bonne case : B) Vous proposez un voyage à Louxor avec votre famille. Que dites-vous ?",
    "options": [
     "Visitons Louxor en hiver !",
-    "Mon ami aime Louxor !",
     "Le temps à Louxor est chaud !",
-    "La visite à Louxor est très chère !"
+    "La visite à Louxor est très chère !",
+    "Mon ami aime Louxor !"
    ],
    "answer": "Visitons Louxor en hiver !",
    "generated": true,
@@ -8058,8 +8058,8 @@
    "source": "printed",
    "image": "/questions/b_sec-2_second-french_any/p047-assouan-tourist-brochure.webp",
    "options": [
-    "Un menu de restaurant.",
     "Un dépliant touristique.",
+    "Un menu de restaurant.",
     "Une carte postale.",
     "Une lettre."
    ]
@@ -8075,10 +8075,10 @@
    "source": "printed",
    "image": "/questions/b_sec-2_second-french_any/p047-assouan-tourist-brochure.webp",
    "options": [
-    "L’avion",
-    "Le métro",
+    "Le bus",
     "Le train",
-    "Le bus"
+    "L’avion",
+    "Le métro"
    ]
   },
   {
@@ -8092,10 +8092,10 @@
    "source": "printed",
    "image": "/questions/b_sec-2_second-french_any/p047-assouan-tourist-brochure.webp",
    "options": [
-    "Pour voir ses monuments célèbres.",
+    "Pour voir la tour iconique.",
     "Pour faire du ski.",
     "Pour jouir de son climat froid.",
-    "Pour voir la tour iconique."
+    "Pour voir ses monuments célèbres."
    ]
   },
   {
@@ -8170,10 +8170,10 @@
    "format": "mcq",
    "prompt": "La Tour Eiffel est :",
    "options": [
-    "Le symbole de Paris et de la France",
-    "Un chef-d'œuvre de l'architecture",
     "Un musée de cire",
-    "Une plage de la Côte d'Azur"
+    "Une plage de la Côte d'Azur",
+    "Le symbole de Paris et de la France",
+    "Un chef-d'œuvre de l'architecture"
    ],
    "answer": "Le symbole de Paris et de la France",
    "generated": true,
@@ -8186,10 +8186,10 @@
    "format": "mcq",
    "prompt": "Le Château de Versailles est présenté comme :",
    "options": [
-    "Un chef-d'œuvre de l'architecture",
+    "Une promenade de Nice",
     "Un îlot magique entre terre et mer",
     "La capitale du vin",
-    "Une promenade de Nice"
+    "Un chef-d'œuvre de l'architecture"
    ],
    "answer": "Un chef-d'œuvre de l'architecture",
    "generated": true,
@@ -8212,8 +8212,8 @@
    "format": "mcq",
    "prompt": "Bordeaux est la capitale :",
    "options": [
-    "du vin",
     "du fromage",
+    "du vin",
     "de la pâtisserie",
     "du cinéma"
    ],
@@ -8238,10 +8238,10 @@
    "format": "mcq",
    "prompt": "Le Mont-Saint-Michel est :",
    "options": [
-    "Un îlot magique entre terre et mer",
+    "Une ville élégante",
     "Une station de sports d'hiver",
     "Un château de la Loire",
-    "Une ville élégante"
+    "Un îlot magique entre terre et mer"
    ],
    "answer": "Un îlot magique entre terre et mer",
    "generated": true,
@@ -8264,10 +8264,10 @@
    "format": "mcq",
    "prompt": "« La France en 4 mots » comprend :",
    "options": [
-    "Patrimoine, culture, nature et gastronomie",
-    "Patrimoine, sport, musique et cinéma",
     "Nature, histoire, sport et mode",
-    "Culture, plages, montagne et vin"
+    "Patrimoine, sport, musique et cinéma",
+    "Culture, plages, montagne et vin",
+    "Patrimoine, culture, nature et gastronomie"
    ],
    "answer": "Patrimoine, culture, nature et gastronomie",
    "generated": true,
@@ -8290,10 +8290,10 @@
    "format": "mcq",
    "prompt": "Dans « La cuisine française », le magazine cite :",
    "options": [
-    "Des fromages, des pâtisseries et des croissants",
     "Des pizzas et des hamburgers",
+    "Des sushis et des nouilles",
     "Du koshari et du foul",
-    "Des sushis et des nouilles"
+    "Des fromages, des pâtisseries et des croissants"
    ],
    "answer": "Des fromages, des pâtisseries et des croissants",
    "generated": true,
@@ -8307,9 +8307,9 @@
    "prompt": "Les structures de la leçon sont :",
    "options": [
     "Il fait... / Il y a...",
-    "C'est / Ce sont",
+    "aimer + infinitif",
     "aller + infinitif",
-    "aimer + infinitif"
+    "C'est / Ce sont"
    ],
    "answer": "Il fait... / Il y a...",
    "generated": true,
@@ -8332,9 +8332,9 @@
    "format": "mcq",
    "prompt": "Les sons étudiés dans la leçon sont :",
    "options": [
+    "[e] et [ɛ]",
     "[o] et [ø]",
     "[u] et [y]",
-    "[e] et [ɛ]",
     "[w] et [ɥ]"
    ],
    "answer": "[o] et [ø]",
@@ -8348,10 +8348,10 @@
    "format": "mcq",
    "prompt": "Le lexique de la leçon comprend :",
    "options": [
-    "Les phénomènes météorologiques et la température",
-    "Les sites touristiques et les monuments",
+    "Les vêtements et les couleurs",
     "Les loisirs et les sports",
-    "Les vêtements et les couleurs"
+    "Les sites touristiques et les monuments",
+    "Les phénomènes météorologiques et la température"
    ],
    "answer": "Les phénomènes météorologiques et la température",
    "generated": true,
@@ -8374,8 +8374,8 @@
    "format": "mcq",
    "prompt": "Le thème de la rubrique «Culture» de la leçon est :",
    "options": [
-    "Le climat en Égypte",
     "Les monuments célèbres en Égypte",
+    "Le climat en Égypte",
     "Les fêtes en Égypte et en France",
     "Les usages du numérique"
    ],
@@ -8410,10 +8410,10 @@
    "format": "mcq",
    "prompt": "Parmi les actes de langage de la leçon :",
    "options": [
-    "Exprimer la température.",
+    "Réserver une chambre d'hôtel.",
     "Nommer les repas.",
-    "Décrire un look.",
-    "Réserver une chambre d'hôtel."
+    "Exprimer la température.",
+    "Décrire un look."
    ],
    "answer": "Exprimer la température.",
    "generated": true,
@@ -8437,9 +8437,9 @@
    "format": "mcq",
    "prompt": "Choisissez la bonne réponse : 1- Il fait 36 °C.",
    "options": [
-    "Il fait froid.",
+    "Il neige.",
     "Il fait chaud.",
-    "Il neige."
+    "Il fait froid."
    ],
    "answer": "Il fait chaud.",
    "generated": true,
@@ -8697,9 +8697,9 @@
    "sourcePage": 57,
    "source": "printed",
    "options": [
+    "Il fait froid.",
     "Il fait beau.",
-    "Il neige.",
-    "Il fait froid."
+    "Il neige."
    ],
    "image": "/questions/b_sec-2_second-french_any/p057-quatre-images-bonne-reponse.webp"
   },
@@ -8713,9 +8713,9 @@
    "sourcePage": 57,
    "source": "printed",
    "options": [
+    "Il fait chaud.",
     "Il pleut.",
-    "Il neige.",
-    "Il fait chaud."
+    "Il neige."
    ],
    "image": "/questions/b_sec-2_second-french_any/p057-quatre-images-bonne-reponse.webp"
   },
@@ -8729,9 +8729,9 @@
    "sourcePage": 57,
    "source": "printed",
    "options": [
-    "Il y a du vent.",
     "Il y a du soleil.",
-    "Il fait beau."
+    "Il fait beau.",
+    "Il y a du vent."
    ],
    "image": "/questions/b_sec-2_second-french_any/p057-quatre-images-bonne-reponse.webp"
   },
@@ -8746,8 +8746,8 @@
    "source": "printed",
    "options": [
     "Il y a de l’orage.",
-    "Il fait froid.",
-    "Il neige."
+    "Il neige.",
+    "Il fait froid."
    ],
    "image": "/questions/b_sec-2_second-french_any/p057-quatre-images-bonne-reponse.webp"
   },
@@ -8756,9 +8756,9 @@
    "format": "mcq",
    "prompt": "D'après l'image, cochez la bonne réponse : 1) Les enfants sont ……………",
    "options": [
-    "à la maison",
     "à l'école",
-    "au parc"
+    "au parc",
+    "à la maison"
    ],
    "answer": "à l'école",
    "generated": true,
@@ -8773,8 +8773,8 @@
    "prompt": "D'après l'image, cochez la bonne réponse : 2) Aujourd'hui, ……………",
    "options": [
     "il pleut",
-    "il fait beau",
-    "il neige"
+    "il neige",
+    "il fait beau"
    ],
    "answer": "il fait beau",
    "generated": true,
@@ -8788,8 +8788,8 @@
    "format": "mcq",
    "prompt": "D'après l'image, cochez la bonne réponse : 3) Il y a ……………",
    "options": [
-    "du vent",
     "du soleil",
+    "du vent",
     "de la neige"
    ],
    "answer": "du soleil",
@@ -9253,9 +9253,9 @@
    "prompt": "Quelle saison Adam préfère-t-il ?",
    "options": [
     "l’hiver",
-    "l’été",
     "l’automne",
-    "le printemps"
+    "le printemps",
+    "l’été"
    ],
    "answer": "l’été",
    "generated": true,
@@ -9268,10 +9268,10 @@
    "format": "mcq",
    "prompt": "En été, Adam aime ...",
    "options": [
-    "lire",
-    "se promener",
     "regarder la télévision",
-    "nager"
+    "se promener",
+    "nager",
+    "lire"
    ],
    "answer": "nager",
    "generated": true,
@@ -9300,9 +9300,9 @@
    "format": "mcq",
    "prompt": "Au printemps, Adam ...",
    "options": [
+    "regarde la télévision",
     "fait du vélo",
     "lit",
-    "regarde la télévision",
     "va à la plage"
    ],
    "answer": "fait du vélo",
@@ -9642,10 +9642,10 @@
    "format": "mcq",
    "prompt": "Qui parle dans ce texte ?",
    "options": [
-    "Un professeur",
     "Un élève",
+    "Un enfant",
     "Un jeune homme",
-    "Un enfant"
+    "Un professeur"
    ],
    "answer": "Un jeune homme",
    "generated": true,
@@ -9659,9 +9659,9 @@
    "prompt": "Quel temps fait-il aujourd’hui ?",
    "options": [
     "Il fait froid.",
+    "Il neige.",
     "Il fait très chaud.",
-    "Il pleut.",
-    "Il neige."
+    "Il pleut."
    ],
    "answer": "Il fait très chaud.",
    "generated": true,
@@ -9675,9 +9675,9 @@
    "prompt": "Comment Thomas va-t-il au travail ?",
    "options": [
     "En voiture",
+    "En bus",
     "À pied",
-    "En métro",
-    "En bus"
+    "En métro"
    ],
    "answer": "À pied",
    "generated": true,
@@ -9690,10 +9690,10 @@
    "format": "mcq",
    "prompt": "Qu’est-ce que Thomas fait à la maison ?",
    "options": [
-    "Il ferme l’eau après sa douche.",
     "Il utilise beaucoup de plastique.",
+    "Il surfe sur Internet.",
     "Il regarde la télévision.",
-    "Il surfe sur Internet."
+    "Il ferme l’eau après sa douche."
    ],
    "answer": "Il ferme l’eau après sa douche.",
    "generated": true,
@@ -9776,10 +9776,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (5.4 Ensemble, protégeons notre planète, p. 86) :\n« Ma planète et moi\nBonjour ! Je m’appelle Thomas. J’ai 25 ans et j’habite à Lyon. Aujourd’hui, il fait très chaud. En été, il y a trop de soleil et il ne pleut pas beaucoup. Le climat change. Notre planète, la Terre, est malade.\nPour aider la Terre, je change mes habitudes. Le matin, je ne prends pas la voiture. Je marche ou je prends le vélo pour aller au travail. À la maison, je ferme l’eau après ma douche rapide. Je n’aime pas le plastique, alors, j’utilise un sac en tissu pour faire les courses. »\nA) D’après le texte, cochez la bonne réponse : 1) Qui parle dans ce texte ?",
    "options": [
-    "Un professeur",
     "Un élève",
-    "Un jeune homme",
-    "Un enfant"
+    "Un professeur",
+    "Un enfant",
+    "Un jeune homme"
    ],
    "answer": "Un jeune homme",
    "generated": true,
@@ -9792,10 +9792,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (5.4 Ensemble, protégeons notre planète, p. 86) :\n« Ma planète et moi\nBonjour ! Je m’appelle Thomas. J’ai 25 ans et j’habite à Lyon. Aujourd’hui, il fait très chaud. En été, il y a trop de soleil et il ne pleut pas beaucoup. Le climat change. Notre planète, la Terre, est malade.\nPour aider la Terre, je change mes habitudes. Le matin, je ne prends pas la voiture. Je marche ou je prends le vélo pour aller au travail. À la maison, je ferme l’eau après ma douche rapide. Je n’aime pas le plastique, alors, j’utilise un sac en tissu pour faire les courses. »\nA) D’après le texte, cochez la bonne réponse : 2) Quel temps fait-il aujourd’hui ?",
    "options": [
-    "Il fait froid.",
-    "Il fait très chaud.",
     "Il pleut.",
-    "Il neige"
+    "Il fait très chaud.",
+    "Il neige",
+    "Il fait froid."
    ],
    "answer": "Il fait très chaud.",
    "generated": true,
@@ -9808,8 +9808,8 @@
    "format": "mcq",
    "prompt": "Texte du livre (5.4 Ensemble, protégeons notre planète, p. 86) :\n« Ma planète et moi\nBonjour ! Je m’appelle Thomas. J’ai 25 ans et j’habite à Lyon. Aujourd’hui, il fait très chaud. En été, il y a trop de soleil et il ne pleut pas beaucoup. Le climat change. Notre planète, la Terre, est malade.\nPour aider la Terre, je change mes habitudes. Le matin, je ne prends pas la voiture. Je marche ou je prends le vélo pour aller au travail. À la maison, je ferme l’eau après ma douche rapide. Je n’aime pas le plastique, alors, j’utilise un sac en tissu pour faire les courses. »\nA) D’après le texte, cochez la bonne réponse : 3) Comment Thomas va-t-il au travail ?",
    "options": [
-    "En voiture",
     "À pied",
+    "En voiture",
     "En métro",
     "En bus"
    ],
@@ -9824,10 +9824,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (5.4 Ensemble, protégeons notre planète, p. 86) :\n« Ma planète et moi\nBonjour ! Je m’appelle Thomas. J’ai 25 ans et j’habite à Lyon. Aujourd’hui, il fait très chaud. En été, il y a trop de soleil et il ne pleut pas beaucoup. Le climat change. Notre planète, la Terre, est malade.\nPour aider la Terre, je change mes habitudes. Le matin, je ne prends pas la voiture. Je marche ou je prends le vélo pour aller au travail. À la maison, je ferme l’eau après ma douche rapide. Je n’aime pas le plastique, alors, j’utilise un sac en tissu pour faire les courses. »\nA) D’après le texte, cochez la bonne réponse : 4) Qu’est-ce que Thomas fait à la maison ?",
    "options": [
-    "Il ferme l’eau après sa douche.",
     "Il utilise beaucoup de plastique.",
-    "Il regarde la télévision.",
-    "Il surfe sur Internet."
+    "Il surfe sur Internet.",
+    "Il ferme l’eau après sa douche.",
+    "Il regarde la télévision."
    ],
    "answer": "Il ferme l’eau après sa douche.",
    "generated": true,
@@ -10096,10 +10096,10 @@
    "format": "mcq",
    "prompt": "1) B) Choisissez la bonne réponse : 1) À gauche, il fait ______",
    "options": [
-    "chaud",
+    "mauvais",
     "froid",
     "frais",
-    "mauvais"
+    "chaud"
    ],
    "answer": "chaud",
    "generated": true,
@@ -10113,10 +10113,10 @@
    "format": "mcq",
    "prompt": "1) B) Choisissez la bonne réponse : 2) À droite, la nature est ______",
    "options": [
-    "verte",
-    "sèche",
+    "vide",
     "grise",
-    "vide"
+    "verte",
+    "sèche"
    ],
    "answer": "verte",
    "generated": true,
@@ -10130,9 +10130,9 @@
    "format": "mcq",
    "prompt": "1) B) Choisissez la bonne réponse : 3) À gauche, il y a ______",
    "options": [
-    "beaucoup d'eau",
-    "peu d'eau",
     "beaucoup de neige",
+    "peu d'eau",
+    "beaucoup d'eau",
     "beaucoup de fleurs"
    ],
    "answer": "peu d'eau",
@@ -10147,10 +10147,10 @@
    "format": "mcq",
    "prompt": "1) B) Choisissez la bonne réponse : 4) Quelle partie montre un problème ?",
    "options": [
-    "à gauche",
-    "à droite",
     "les deux",
-    "aucune"
+    "à gauche",
+    "aucune",
+    "à droite"
    ],
    "answer": "à gauche",
    "generated": true,
@@ -10165,9 +10165,9 @@
    "prompt": "1) B) Choisissez la bonne réponse : 5) Quelle partie montre des solutions ?",
    "options": [
     "à gauche",
-    "à droite",
     "les deux",
-    "aucune"
+    "aucune",
+    "à droite"
    ],
    "answer": "à droite",
    "generated": true,
@@ -10181,10 +10181,10 @@
    "format": "mcq",
    "prompt": "1) B) Choisissez la bonne réponse : 6) L'enfant plante ______",
    "options": [
-    "une fleur",
-    "un arbre",
+    "un vélo",
     "une voiture",
-    "un vélo"
+    "une fleur",
+    "un arbre"
    ],
    "answer": "un arbre",
    "generated": true,
@@ -10511,9 +10511,9 @@
    "format": "mcq",
    "prompt": "Choisissez la bonne réponse : 1. ..................... été, il fait très chaud.",
    "options": [
+    "En",
     "À l’",
-    "Au",
-    "En"
+    "Au"
    ],
    "answer": "En",
    "generated": true,
@@ -10526,9 +10526,9 @@
    "format": "mcq",
    "prompt": "Choisissez la bonne réponse : 2. ..................... hiver, il fait froid.",
    "options": [
+    "À",
     "En",
-    "Au",
-    "À"
+    "Au"
    ],
    "answer": "En",
    "generated": true,
@@ -10541,8 +10541,8 @@
    "format": "mcq",
    "prompt": "Choisissez la bonne réponse : 3. .....................printemps, les fleurs poussent.",
    "options": [
-    "À la",
     "Au",
+    "À la",
     "En"
    ],
    "answer": "Au",
@@ -10570,10 +10570,10 @@
    "format": "mcq",
    "prompt": "Au printemps, en France, quels champs embaument la Provence ?",
    "options": [
-    "Les champs de lavande",
-    "Les champs de blé",
     "Les champs de maïs",
-    "Les champs de roses"
+    "Les champs de blé",
+    "Les champs de roses",
+    "Les champs de lavande"
    ],
    "answer": "Les champs de lavande",
    "generated": true,
@@ -10586,10 +10586,10 @@
    "format": "mcq",
    "prompt": "Selon Mathis, pourquoi aime-t-il toutes les saisons ?",
    "options": [
-    "Parce que chacune a ses couleurs, ses ambiances et ses activités",
+    "Parce qu'il préfère l'été",
     "Parce qu'il n'aime pas l'école",
-    "Parce qu'il aime la neige",
-    "Parce qu'il préfère l'été"
+    "Parce que chacune a ses couleurs, ses ambiances et ses activités",
+    "Parce qu'il aime la neige"
    ],
    "answer": "Parce que chacune a ses couleurs, ses ambiances et ses activités",
    "generated": true,
@@ -10622,9 +10622,9 @@
    "format": "mcq",
    "prompt": "En hiver, la montagne offre :",
    "options": [
-    "Des paysages magiques et des sports de neige",
-    "Des plages et du soleil",
     "Des récoltes et des saveurs",
+    "Des plages et du soleil",
+    "Des paysages magiques et des sports de neige",
     "Des festivals de musique"
    ],
    "answer": "Des paysages magiques et des sports de neige",
@@ -10649,9 +10649,9 @@
    "prompt": "Quel âge a Mathis ?",
    "options": [
     "17 ans",
+    "15 ans",
     "16 ans",
-    "18 ans",
-    "15 ans"
+    "18 ans"
    ],
    "answer": "17 ans",
    "generated": true,
@@ -10692,8 +10692,8 @@
    "options": [
     "Le temps qu'il fait, les quatre saisons, nos préférences, bien s'habiller, nos activités, climat et planète",
     "Les repas, les vêtements, les fêtes et les métiers",
-    "Les monuments, la gastronomie et les villes",
-    "Le sport, les loisirs et les voyages"
+    "Le sport, les loisirs et les voyages",
+    "Les monuments, la gastronomie et les villes"
    ],
    "answer": "Le temps qu'il fait, les quatre saisons, nos préférences, bien s'habiller, nos activités, climat et planète",
    "generated": true,
@@ -10706,8 +10706,8 @@
    "format": "mcq",
    "prompt": "Les appareils numériques de la leçon sont :",
    "options": [
-    "un ordinateur, un smartphone, une tablette, un écran, des écouteurs",
     "une tablette, un robot, un logiciel, une application",
+    "un ordinateur, un smartphone, une tablette, un écran, des écouteurs",
     "un train, un avion, un bateau",
     "une robe, une veste, une écharpe"
    ],
@@ -10732,10 +10732,10 @@
    "format": "mcq",
    "prompt": "Parmi les verbes pronominaux de la leçon :",
    "options": [
-    "se connecter",
-    "réserver",
+    "fabriquer",
     "accueillir",
-    "fabriquer"
+    "réserver",
+    "se connecter"
    ],
    "answer": "se connecter",
    "generated": true,
@@ -10758,10 +10758,10 @@
    "format": "mcq",
    "prompt": "Parmi les états du lexique :",
    "options": [
-    "être en ligne",
-    "avoir faim",
     "avoir soif",
-    "avoir froid"
+    "avoir froid",
+    "avoir faim",
+    "être en ligne"
    ],
    "answer": "être en ligne",
    "generated": true,
@@ -10784,8 +10784,8 @@
    "format": "mcq",
    "prompt": "La tâche langagière de la leçon est :",
    "options": [
-    "Créer un forum sur Internet, puis présenter votre appareil numérique préféré.",
     "Présenter un menu.",
+    "Créer un forum sur Internet, puis présenter votre appareil numérique préféré.",
     "Créer une affiche pour accueillir des touristes.",
     "Planifier votre temps libre."
    ],
@@ -10800,10 +10800,10 @@
    "format": "mcq",
    "prompt": "Parmi les thèmes de la rubrique «Culture» :",
    "options": [
-    "L'importance d'une utilisation responsable d'Internet",
+    "Les fêtes en Égypte et en France",
     "Le climat en Égypte",
     "Les repas et la cuisine en Égypte et en France",
-    "Les fêtes en Égypte et en France"
+    "L'importance d'une utilisation responsable d'Internet"
    ],
    "answer": "L'importance d'une utilisation responsable d'Internet",
    "generated": true,
@@ -10826,10 +10826,10 @@
    "format": "mcq",
    "prompt": "Les mots interrogatifs de la leçon sont :",
    "options": [
-    "quel, quelle, quels, quelles",
-    "que, quel",
+    "qui, quoi",
     "où, quand, comment",
-    "qui, quoi"
+    "quel, quelle, quels, quelles",
+    "que, quel"
    ],
    "answer": "quel, quelle, quels, quelles",
    "generated": true,
@@ -10843,9 +10843,9 @@
    "format": "mcq",
    "prompt": "Maya regarde son téléphone pendant ...",
    "options": [
-    "quatre heures",
     "trois heures",
     "deux heures",
+    "quatre heures",
     "cinq heures"
    ],
    "answer": "trois heures",
@@ -10859,10 +10859,10 @@
    "format": "mcq",
    "prompt": "Léo utilise son smartphone pour ...",
    "options": [
-    "faire des devoirs",
-    "cuisiner",
     "envoyer des messages",
-    "lire un livre"
+    "faire des devoirs",
+    "lire un livre",
+    "cuisiner"
    ],
    "answer": "envoyer des messages",
    "generated": true,
@@ -10903,10 +10903,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (6.1 Ma vie numérique, p. 102) :\n« MON SMARTPHONE ET MOI\nLéo : Salut Maya ! Tu passes combien d’heures sur ton smartphone?\nMaya : Salut Léo ! J’utilise mon téléphone environ trois heures par jour et toi ?\nLéo : Moi, je l’utilise quatre heures. J’envoie des messages et j’écoute de la musique.\nMaya : Est-ce que tu surfes sur internet avec ta maman ?\nLéo : Non, je surfe seul ou avec mes amis. Nous regardons des vidéos.\nMaya : Tu partages aussi des photos sur les réseaux sociaux?\nLéo : Oui, de temps en temps. Mais le soir, je préfère éteindre mon écran à 22 heures. »\nA. Cochez la bonne case : 1) Maya regarde son téléphone pendant ...................",
    "options": [
-    "quatre heures",
     "trois heures",
-    "deux heures",
-    "cinq heures"
+    "cinq heures",
+    "quatre heures",
+    "deux heures"
    ],
    "answer": "trois heures",
    "generated": true,
@@ -10919,9 +10919,9 @@
    "format": "mcq",
    "prompt": "Texte du livre (6.1 Ma vie numérique, p. 102) :\n« MON SMARTPHONE ET MOI\nLéo : Salut Maya ! Tu passes combien d’heures sur ton smartphone?\nMaya : Salut Léo ! J’utilise mon téléphone environ trois heures par jour et toi ?\nLéo : Moi, je l’utilise quatre heures. J’envoie des messages et j’écoute de la musique.\nMaya : Est-ce que tu surfes sur internet avec ta maman ?\nLéo : Non, je surfe seul ou avec mes amis. Nous regardons des vidéos.\nMaya : Tu partages aussi des photos sur les réseaux sociaux?\nLéo : Oui, de temps en temps. Mais le soir, je préfère éteindre mon écran à 22 heures. »\nA. Cochez la bonne case : 2) Léo utilise son smartphone pour ...................",
    "options": [
-    "faire des devoirs",
     "cuisiner",
     "envoyer des messages",
+    "faire des devoirs",
     "lire un livre"
    ],
    "answer": "envoyer des messages",
@@ -10983,8 +10983,8 @@
    "format": "mcq",
    "prompt": "Cochez la bonne case : 1. J’______ Internet pour faire mes devoirs de français.",
    "options": [
-    "utilise",
     "utilises",
+    "utilise",
     "utilisent"
    ],
    "answer": "utilise",
@@ -11030,8 +11030,8 @@
    "options": [
     "Les saisons",
     "Les vêtements",
-    "La vie numérique",
-    "Les voyages"
+    "Les voyages",
+    "La vie numérique"
    ],
    "answer": "La vie numérique",
    "generated": true,
@@ -11045,8 +11045,8 @@
    "format": "mcq",
    "prompt": "A) D'après l'image, cochez la bonne case : 2- Que fait le garçon ?",
    "options": [
-    "Il fait du sport.",
     "Il cuisine",
+    "Il fait du sport.",
     "Il utilise son portable.",
     "Il dort"
    ],
@@ -11062,10 +11062,10 @@
    "format": "mcq",
    "prompt": "A) D'après l'image, cochez la bonne case : 3- Que voit-on sur le bureau ?",
    "options": [
-    "Un ordinateur portable",
-    "Un ballon",
     "Un vélo",
-    "Une guitare"
+    "Une guitare",
+    "Un ordinateur portable",
+    "Un ballon"
    ],
    "answer": "Un ordinateur portable",
    "generated": true,
@@ -11079,10 +11079,10 @@
    "format": "mcq",
    "prompt": "A) D'après l'image, cochez la bonne case : 4- Pourquoi utilise-t-il la tablette ?",
    "options": [
+    "Pour faire les courses",
     "Pour regarder un cours en ligne",
     "Pour cuisiner",
-    "Pour jouer au football",
-    "Pour faire les courses"
+    "Pour jouer au football"
    ],
    "answer": "Pour regarder un cours en ligne",
    "generated": true,
@@ -11226,9 +11226,9 @@
    "format": "mcq",
    "prompt": "Jean a mal ...",
    "options": [
-    "à la tête et aux yeux",
-    "au ventre",
     "aux dents",
+    "au ventre",
+    "à la tête et aux yeux",
     "aux pieds"
    ],
    "answer": "à la tête et aux yeux",
@@ -11242,10 +11242,10 @@
    "format": "mcq",
    "prompt": "Jean a l’air fatigué parce qu’il ...",
    "options": [
-    "fait du sport",
-    "marche beaucoup",
     "dort bien",
-    "regarde l’écran toute la nuit"
+    "fait du sport",
+    "regarde l’écran toute la nuit",
+    "marche beaucoup"
    ],
    "answer": "regarde l’écran toute la nuit",
    "generated": true,
@@ -11259,9 +11259,9 @@
    "prompt": "Pour être en forme, Omar conseille d’...",
    "options": [
     "continuer de jouer",
-    "boire du café",
+    "éteindre son téléphone",
     "faire une pause et marcher",
-    "éteindre son téléphone"
+    "boire du café"
    ],
    "answer": "éteindre son téléphone",
    "generated": true,
@@ -11463,10 +11463,10 @@
    "format": "mcq",
    "prompt": "Activité 1 — 1) A) Cochez la bonne case : 1- Pour protéger ma santé, le garçon limite :",
    "options": [
-    "le temps d'écran",
-    "le temps de sommeil",
+    "le temps de lecture",
     "le temps de sport",
-    "le temps de lecture"
+    "le temps de sommeil",
+    "le temps d'écran"
    ],
    "answer": "le temps d'écran",
    "generated": true,
@@ -11480,10 +11480,10 @@
    "format": "mcq",
    "prompt": "Activité 1 — 1) A) Cochez la bonne case : 2- Où faut-il utiliser la technologie ?",
    "options": [
-    "Dans le noir",
     "Dans un endroit bien éclairé",
     "Dans la rue",
-    "Sous la pluie"
+    "Sous la pluie",
+    "Dans le noir"
    ],
    "answer": "Dans un endroit bien éclairé",
    "generated": true,
@@ -11497,10 +11497,10 @@
    "format": "mcq",
    "prompt": "Activité 1 — 1) A) Cochez la bonne case : 3- Pour protéger ses yeux, il faut :",
    "options": [
-    "regarder l'écran de très près",
-    "garder une bonne distance",
+    "fermer les yeux",
     "utiliser le téléphone toute la nuit",
-    "fermer les yeux"
+    "regarder l'écran de très près",
+    "garder une bonne distance"
    ],
    "answer": "garder une bonne distance",
    "generated": true,
@@ -11581,10 +11581,10 @@
    "format": "mcq",
    "prompt": "Thomas utilise l’Internet pour ...",
    "options": [
-    "jouer au football",
-    "faire ses devoirs",
     "regarder la télé",
-    "faire les courses"
+    "faire ses devoirs",
+    "faire les courses",
+    "jouer au football"
    ],
    "answer": "faire ses devoirs",
    "generated": true,
@@ -11598,9 +11598,9 @@
    "prompt": "Sur Internet, il faut protéger son ...",
    "options": [
     "livre",
-    "cahier",
+    "sac",
     "mot de passe",
-    "sac"
+    "cahier"
    ],
    "answer": "mot de passe",
    "generated": true,
@@ -11613,10 +11613,10 @@
    "format": "mcq",
    "prompt": "À 21h, Thomas va ...",
    "options": [
-    "éteindre l’ordinateur",
     "publier une photo",
-    "naviguer sur le web",
-    "sortir au parc"
+    "éteindre l’ordinateur",
+    "sortir au parc",
+    "naviguer sur le web"
    ],
    "answer": "éteindre l’ordinateur",
    "generated": true,
@@ -11629,10 +11629,10 @@
    "format": "mcq",
    "prompt": "Léa utilise l’Internet ...",
    "options": [
-    "chaque soir",
-    "deux fois par semaine",
     "toujours",
-    "jamais"
+    "chaque soir",
+    "jamais",
+    "deux fois par semaine"
    ],
    "answer": "deux fois par semaine",
    "generated": true,
@@ -11825,10 +11825,10 @@
    "format": "mcq",
    "prompt": "Activité 1 — 1) A) Cochez la bonne case : 1-Quelle bonne attitude concernant vos informations personnelles ?",
    "options": [
-    "Protéger mes données",
     "vendre mes données",
     "Publier mes données",
-    "Partager mes données"
+    "Partager mes données",
+    "Protéger mes données"
    ],
    "answer": "Protéger mes données",
    "generated": true,
@@ -11842,10 +11842,10 @@
    "format": "mcq",
    "prompt": "Activité 1 — 1) A) Cochez la bonne case : 2-Que faut-il faire avant de partager les informations en ligne?",
    "options": [
-    "Il faut les vérifier.",
-    "Il faut les ignorer.",
     "Il faut les supprimer.",
-    "Il faut les publier immédiatement."
+    "Il faut les ignorer.",
+    "Il faut les publier immédiatement.",
+    "Il faut les vérifier."
    ],
    "answer": "Il faut les vérifier.",
    "generated": true,
@@ -11859,10 +11859,10 @@
    "format": "mcq",
    "prompt": "Activité 1 — 1) A) Cochez la bonne case : 3-Que devez-vous faire en cas de problème sur l'Internet :",
    "options": [
-    "Supprimer l'accès.",
+    "Éteindre l'écran.",
     "Demander de l'aide",
     "Garder le silence.",
-    "Éteindre l'écran."
+    "Supprimer l'accès."
    ],
    "answer": "Demander de l'aide",
    "generated": true,
@@ -11932,9 +11932,9 @@
    "format": "mcq",
    "prompt": "Qui conçoit des images, des jeux et des sites web ?",
    "options": [
-    "Le designer numérique",
     "Le médecin spécialiste",
-    "Le développeur d’application"
+    "Le développeur d’application",
+    "Le designer numérique"
    ],
    "answer": "Le designer numérique",
    "generated": true,
@@ -11962,9 +11962,9 @@
    "format": "mcq",
    "prompt": "Qui crée des systèmes intelligents ?",
    "options": [
-    "Le spécialiste en intelligence artificielle",
+    "Le médecin spécialiste",
     "Le designer numérique",
-    "Le médecin spécialiste"
+    "Le spécialiste en intelligence artificielle"
    ],
    "answer": "Le spécialiste en intelligence artificielle",
    "generated": true,
@@ -12005,10 +12005,10 @@
    "format": "mcq",
    "prompt": "Victor veut fabriquer ...",
    "options": [
-    "des maisons",
     "des robots",
+    "des vêtements",
     "des voitures",
-    "des vêtements"
+    "des maisons"
    ],
    "answer": "des robots",
    "generated": true,
@@ -12021,9 +12021,9 @@
    "format": "mcq",
    "prompt": "Sur internet, on peut créer : ...",
    "options": [
-    "des stylos",
     "des sites internet",
     "des gâteaux",
+    "des stylos",
     "des écoles"
    ],
    "answer": "des sites internet",
@@ -12037,10 +12037,10 @@
    "format": "mcq",
    "prompt": "Pour Victor et Samiha, la technologie est importante pour ...",
    "options": [
+    "faire du sport",
     "préparer leur travail",
     "dormir longtemps",
-    "manger à la maison",
-    "faire du sport"
+    "manger à la maison"
    ],
    "answer": "préparer leur travail",
    "generated": true,
@@ -12228,9 +12228,9 @@
    "format": "mcq",
    "prompt": "Activité 1 — 1) A) Choisissez la bonne réponse : 1. Qui conçoit des images, des jeux et des sites web ?",
    "options": [
+    "Le développeur d'applications",
     "Le designer numérique",
-    "Le médecin spécialiste",
-    "Le développeur d'applications"
+    "Le médecin spécialiste"
    ],
    "answer": "Le designer numérique",
    "generated": true,
@@ -12260,9 +12260,9 @@
    "format": "mcq",
    "prompt": "Activité 1 — 1) A) Choisissez la bonne réponse : 3. Qui crée des systèmes intelligents ?",
    "options": [
-    "Le spécialiste en intelligence artificielle",
     "Le designer numérique",
-    "Le médecin spécialiste"
+    "Le médecin spécialiste",
+    "Le spécialiste en intelligence artificielle"
    ],
    "answer": "Le spécialiste en intelligence artificielle",
    "generated": true,
@@ -12355,10 +12355,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (6. Évaluation, p. 139) :\n« Sami : Salut Omar ! Tu fais quoi sur ton smartphone ?\nOmar : Salut Sami ! Je regarde des vidéos et je me connecte sur les réseaux sociaux. J'utilise aussi mon téléphone pour échanger des messages avec mes amis.\nSami : Tu passes combien de temps en ligne ?\nOmar : Environ 3 heures par jour. Mais parfois, le soir, j'ai très mal aux yeux et au dos, et je suis fatigué.\nSami : Attention ! Pour garder de bonnes habitudes sur Internet, il ne faut jamais utiliser l'écran avant de dormir. Il faut faire du sport et bien se reposer.\nOmar : Tu as raison. Je vais me déconnecter et faire une pause maintenant ! »\nA) Choisissez la bonne réponse : 1- Omar utilise son smartphone pour .........................",
    "options": [
-    "regarder des vidéos",
-    "cuisiner un repas",
     "réparer une voiture",
-    "faire du sport"
+    "faire du sport",
+    "cuisiner un repas",
+    "regarder des vidéos"
    ],
    "answer": "regarder des vidéos",
    "generated": true,
@@ -12371,8 +12371,8 @@
    "format": "mcq",
    "prompt": "Texte du livre (6. Évaluation, p. 139) :\n« Sami : Salut Omar ! Tu fais quoi sur ton smartphone ?\nOmar : Salut Sami ! Je regarde des vidéos et je me connecte sur les réseaux sociaux. J'utilise aussi mon téléphone pour échanger des messages avec mes amis.\nSami : Tu passes combien de temps en ligne ?\nOmar : Environ 3 heures par jour. Mais parfois, le soir, j'ai très mal aux yeux et au dos, et je suis fatigué.\nSami : Attention ! Pour garder de bonnes habitudes sur Internet, il ne faut jamais utiliser l'écran avant de dormir. Il faut faire du sport et bien se reposer.\nOmar : Tu as raison. Je vais me déconnecter et faire une pause maintenant ! »\nA) Choisissez la bonne réponse : 2- Omar passe environ ......................... en ligne chaque jour.",
    "options": [
-    "1 heure",
     "3 heures",
+    "1 heure",
     "6 heures",
     "10 heures"
    ],
@@ -12387,10 +12387,10 @@
    "format": "mcq",
    "prompt": "Texte du livre (6. Évaluation, p. 139) :\n« Sami : Salut Omar ! Tu fais quoi sur ton smartphone ?\nOmar : Salut Sami ! Je regarde des vidéos et je me connecte sur les réseaux sociaux. J'utilise aussi mon téléphone pour échanger des messages avec mes amis.\nSami : Tu passes combien de temps en ligne ?\nOmar : Environ 3 heures par jour. Mais parfois, le soir, j'ai très mal aux yeux et au dos, et je suis fatigué.\nSami : Attention ! Pour garder de bonnes habitudes sur Internet, il ne faut jamais utiliser l'écran avant de dormir. Il faut faire du sport et bien se reposer.\nOmar : Tu as raison. Je vais me déconnecter et faire une pause maintenant ! »\nA) Choisissez la bonne réponse : 3- À cause des écrans, Omar a mal .........................",
    "options": [
+    "au bras",
     "aux yeux et au dos",
     "à la tête",
-    "aux pieds",
-    "au bras"
+    "aux pieds"
    ],
    "answer": "aux yeux et au dos",
    "generated": true,
@@ -12403,10 +12403,10 @@
    "format": "mcq",
    "prompt": "Choisissez la bonne réponse : 1- Tous les soirs, je .................... sur ma tablette.",
    "options": [
-    "me connecte",
-    "te connectes",
     "se connecte",
-    "nous connectons"
+    "me connecte",
+    "nous connectons",
+    "te connectes"
    ],
    "answer": "me connecte",
    "generated": true,
@@ -12419,10 +12419,10 @@
    "format": "mcq",
    "prompt": "Choisissez la bonne réponse : 2- Quand je reste trop longtemps devant l’écran, j’ai mal .................... tête.",
    "options": [
-    "au",
-    "à la",
+    "à l’",
     "aux",
-    "à l’"
+    "au",
+    "à la"
    ],
    "answer": "à la",
    "generated": true,
@@ -12435,9 +12435,9 @@
    "format": "mcq",
    "prompt": "Choisissez la bonne réponse : 3- Pour ta sécurité sur Internet, il .................... partager ton mot de passe.",
    "options": [
-    "faut",
-    "ne faut pas",
     "dois",
+    "ne faut pas",
+    "faut",
     "peux"
    ],
    "answer": "ne faut pas",
@@ -12451,10 +12451,10 @@
    "format": "mcq",
    "prompt": "Choisissez la bonne réponse : 4- Je .................... jamais sur les réseaux sociaux tard le soir.",
    "options": [
+    "ne navigue pas",
     "ne navigue",
     "navigue",
-    "navigue plus",
-    "ne navigue pas"
+    "navigue plus"
    ],
    "answer": "ne navigue",
    "generated": true,
@@ -12492,10 +12492,10 @@
    "format": "mcq",
    "prompt": "Où se trouve la Seine Musicale ?",
    "options": [
-    "À Boulogne-Billancourt",
-    "À Paris, près de la Tour Eiffel",
     "À Nice",
-    "À Bordeaux"
+    "À Paris, près de la Tour Eiffel",
+    "À Bordeaux",
+    "À Boulogne-Billancourt"
    ],
    "answer": "À Boulogne-Billancourt",
    "generated": true,
@@ -12518,10 +12518,10 @@
    "format": "mcq",
    "prompt": "« Santé connectée » signifie :",
    "options": [
-    "Des applications et des objets pour suivre notre bien-être",
     "Des hôpitaux modernes",
-    "Des médicaments en ligne",
-    "Des salles de sport"
+    "Des applications et des objets pour suivre notre bien-être",
+    "Des salles de sport",
+    "Des médicaments en ligne"
    ],
    "answer": "Des applications et des objets pour suivre notre bien-être",
    "generated": true,
@@ -12545,9 +12545,9 @@
    "prompt": "Quel âge a Lucas ?",
    "options": [
     "16 ans",
+    "15 ans",
     "17 ans",
-    "18 ans",
-    "15 ans"
+    "18 ans"
    ],
    "answer": "16 ans",
    "generated": true,
@@ -12570,10 +12570,10 @@
    "format": "mcq",
    "prompt": "Parmi les rubriques du magazine figurent :",
    "options": [
-    "« À voir absolument », « Gourmandise » et « Rencontres »",
-    "« Recettes » et « Mode »",
+    "« Voyages » et « Musique »",
     "« Sport » et « Cinéma »",
-    "« Voyages » et « Musique »"
+    "« Recettes » et « Mode »",
+    "« À voir absolument », « Gourmandise » et « Rencontres »"
    ],
    "answer": "« À voir absolument », « Gourmandise » et « Rencontres »",
    "generated": true,
@@ -12596,10 +12596,10 @@
    "format": "mcq",
    "prompt": "Selon le magazine, la technologie nous aide à :",
    "options": [
-    "Apprendre, communiquer, travailler et prendre soin de notre santé",
-    "Dormir mieux et manger plus",
     "Voyager et faire du sport",
-    "Chanter et danser"
+    "Dormir mieux et manger plus",
+    "Chanter et danser",
+    "Apprendre, communiquer, travailler et prendre soin de notre santé"
    ],
    "answer": "Apprendre, communiquer, travailler et prendre soin de notre santé",
    "generated": true,
@@ -12612,10 +12612,10 @@
    "format": "mcq",
    "prompt": "Le projet final de l'unité 6 est :",
    "options": [
-    "Créer une affiche ou une infographie intitulée « Ma vie numérique responsable »",
-    "Créer une vidéo pour décrire le look",
     "Créer une recette pour préparer un plat",
-    "Créer une affiche illustrée sur une saison préférée"
+    "Créer une affiche illustrée sur une saison préférée",
+    "Créer une affiche ou une infographie intitulée « Ma vie numérique responsable »",
+    "Créer une vidéo pour décrire le look"
    ],
    "answer": "Créer une affiche ou une infographie intitulée « Ma vie numérique responsable »",
    "generated": true,
@@ -12628,9 +12628,9 @@
    "format": "mcq",
    "prompt": "Les sons [ʃ] et [ʒ] figurent dans la phonétique de :",
    "options": [
-    "L'unité 6",
-    "L'unité 5",
     "L'unité 4",
+    "L'unité 5",
+    "L'unité 6",
     "L'unité 3"
    ],
    "answer": "L'unité 6",
@@ -12654,10 +12654,10 @@
    "format": "mcq",
    "prompt": "Quelle structure sert à donner des règles simples pour utiliser Internet en toute sécurité ?",
    "options": [
-    "Il faut... / Il ne faut pas...",
     "C'est... / Ce sont...",
     "Il fait... / Il y a...",
-    "aller + infinitif"
+    "aller + infinitif",
+    "Il faut... / Il ne faut pas..."
    ],
    "answer": "Il faut... / Il ne faut pas...",
    "generated": true,
@@ -12680,10 +12680,10 @@
    "format": "mcq",
    "prompt": "Parmi les tâches langagières de l'unité 6 :",
    "options": [
-    "Publier un message sur le blog de l'école pour présenter son futur métier",
+    "Décrire sa tenue",
     "Raconter un voyage ou des vacances",
-    "Écrire un dialogue au restaurant",
-    "Décrire sa tenue"
+    "Publier un message sur le blog de l'école pour présenter son futur métier",
+    "Écrire un dialogue au restaurant"
    ],
    "answer": "Publier un message sur le blog de l'école pour présenter son futur métier",
    "generated": true,
@@ -12707,8 +12707,8 @@
    "prompt": "Le lexique « Métiers » de l'unité 6 porte sur :",
    "options": [
     "Les métiers du numérique",
-    "Les métiers de la santé",
     "Les métiers de la mode",
+    "Les métiers de la santé",
     "Les métiers du tourisme"
    ],
    "answer": "Les métiers du numérique",
@@ -12732,10 +12732,10 @@
    "format": "mcq",
    "prompt": "Quelle structure correspond à l'acte de langage « dire ce qui est bon ou mauvais pour la santé » ?",
    "options": [
-    "C'est bon pour... / Ce n'est pas bon pour...",
+    "Avoir mal à...",
     "Grâce à... / pour...",
-    "Il fait... / Il y a...",
-    "Avoir mal à..."
+    "C'est bon pour... / Ce n'est pas bon pour...",
+    "Il fait... / Il y a..."
    ],
    "answer": "C'est bon pour... / Ce n'est pas bon pour...",
    "generated": true,

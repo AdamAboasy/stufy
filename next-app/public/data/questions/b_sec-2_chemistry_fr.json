@@ -19,9 +19,9 @@
    "prompt": "L'échelle Celsius est le mode de mesure utilisé dans:",
    "options": [
     "la vie quotidienne",
+    "la mesure de la pression",
     "les calculs théoriques seulement",
-    "la mesure de la masse",
-    "la mesure de la pression"
+    "la mesure de la masse"
    ],
    "answer": "la vie quotidienne",
    "generated": true,
@@ -44,10 +44,10 @@
    "format": "mcq",
    "prompt": "La fonte de la glace et la vaporisation de l'eau sont deux exemples de:",
    "options": [
-    "changements d'état",
     "réactions chimiques",
+    "variations du nombre de particules",
     "variations de masse",
-    "variations du nombre de particules"
+    "changements d'état"
    ],
    "answer": "changements d'état",
    "generated": true,
@@ -71,9 +71,9 @@
    "prompt": "Les flaques disparaissent après la pluie parce que l'eau:",
    "options": [
     "s'évapore en vapeur",
+    "change de masse",
     "gèle",
-    "est absorbée par le sol",
-    "change de masse"
+    "est absorbée par le sol"
    ],
    "answer": "s'évapore en vapeur",
    "generated": true,
@@ -97,8 +97,8 @@
    "prompt": "La question directrice de la leçon est:",
    "options": [
     "Comment l'énergie façonne-t-elle les états de la matière ?",
-    "Comment mesure-t-on la masse des gaz ?",
     "Quels sont les types de liaisons ioniques ?",
+    "Comment mesure-t-on la masse des gaz ?",
     "Comment calcule-t-on le pH ?"
    ],
    "answer": "Comment l'énergie façonne-t-elle les états de la matière ?",
@@ -122,10 +122,10 @@
    "format": "mcq",
    "prompt": "Un hectopascal vaut:",
    "options": [
-    "100 Pa",
     "1000 Pa",
     "10 Pa",
-    "10000 Pa"
+    "10000 Pa",
+    "100 Pa"
    ],
    "answer": "100 Pa",
    "generated": true,
@@ -138,10 +138,10 @@
    "format": "mcq",
    "prompt": "Les bulles qui apparaissent à l'ébullition de l'eau sont remplies de:",
    "options": [
-    "vapeur d'eau",
-    "air",
+    "dioxyde de carbone",
     "oxygène",
-    "dioxyde de carbone"
+    "vapeur d'eau",
+    "air"
    ],
    "answer": "vapeur d'eau",
    "generated": true,
@@ -164,10 +164,10 @@
    "format": "mcq",
    "prompt": "Les bulles d'ébullition ne se forment que lorsque l'eau atteint:",
    "options": [
-    "une certaine température",
+    "le point de congélation",
     "n'importe quelle température",
     "zéro",
-    "le point de congélation"
+    "une certaine température"
    ],
    "answer": "une certaine température",
    "generated": true,
@@ -191,9 +191,9 @@
    "prompt": "L'unité SI de pression est le:",
    "options": [
     "pascal",
-    "newton",
     "joule",
-    "kelvin"
+    "kelvin",
+    "newton"
    ],
    "answer": "pascal",
    "generated": true,
@@ -238,8 +238,8 @@
    "options": [
     "trois états : solide, liquide et gazeux",
     "deux états seulement",
-    "un seul état",
-    "quatre états"
+    "quatre états",
+    "un seul état"
    ],
    "answer": "trois états : solide, liquide et gazeux",
    "generated": true,
@@ -252,9 +252,9 @@
    "format": "mcq",
    "prompt": "À des températures et pressions très élevées:",
    "options": [
-    "la distinction entre liquide et gaz disparaît",
-    "l'eau gèle toujours",
     "la matière disparaît",
+    "l'eau gèle toujours",
+    "la distinction entre liquide et gaz disparaît",
     "les gaz se solidifient"
    ],
    "answer": "la distinction entre liquide et gaz disparaît",
@@ -278,10 +278,10 @@
    "format": "mcq",
    "prompt": "L'état d'un corps pur est déterminé par:",
    "options": [
+    "la forme du récipient seulement",
     "les conditions de température et de pression",
-    "sa couleur",
     "la masse de l'échantillon",
-    "la forme du récipient seulement"
+    "sa couleur"
    ],
    "answer": "les conditions de température et de pression",
    "generated": true,
@@ -304,8 +304,8 @@
    "format": "mcq",
    "prompt": "Dans certaines conditions, les trois états de l'eau peuvent exister:",
    "options": [
-    "en même temps",
     "seulement l'un après l'autre",
+    "en même temps",
     "seulement dans le vide",
     "jamais"
    ],
@@ -356,10 +356,10 @@
    "format": "mcq",
    "prompt": "Le pneu est plus ferme par temps chaud parce que:",
    "options": [
-    "la pression intérieure augmente avec la température",
-    "on a ajouté de l'air",
     "le nombre de particules diminue",
-    "le gaz change de nature"
+    "le gaz change de nature",
+    "on a ajouté de l'air",
+    "la pression intérieure augmente avec la température"
    ],
    "answer": "la pression intérieure augmente avec la température",
    "generated": true,
@@ -382,10 +382,10 @@
    "format": "mcq",
    "prompt": "Un ballon-sonde qui monte dans l'atmosphère illustre:",
    "options": [
-    "le changement de comportement d'un gaz avec les conditions",
-    "une réaction chimique",
     "la formation d'un solide",
-    "une pression nulle"
+    "une pression nulle",
+    "une réaction chimique",
+    "le changement de comportement d'un gaz avec les conditions"
    ],
    "answer": "le changement de comportement d'un gaz avec les conditions",
    "generated": true,
@@ -409,8 +409,8 @@
    "prompt": "Un récipient de gaz fermé placé au congélateur montre:",
    "options": [
     "une baisse de pression quand la température baisse",
-    "un passage définitif à l'état liquide",
     "une baisse du nombre de particules",
+    "un passage définitif à l'état liquide",
     "une fuite de gaz"
    ],
    "answer": "une baisse de pression quand la température baisse",
@@ -436,8 +436,8 @@
    "options": [
     "PV = nRT (P مضروبة في V)",
     "PV = nT",
-    "P/V = nRT (P مقسومة على V)",
-    "PV = RT/n"
+    "PV = RT/n",
+    "P/V = nRT (P مقسومة على V)"
    ],
    "answer": "PV = nRT (P مضروبة في V)",
    "generated": true,
@@ -450,10 +450,10 @@
    "format": "mcq",
    "prompt": "Un chimiste peut identifier un gaz inconnu en mesurant:",
    "options": [
-    "sa pression, son volume, sa température et sa masse",
-    "sa couleur et son odeur",
+    "la forme de ses cristaux",
     "sa masse atomique seulement",
-    "la forme de ses cristaux"
+    "sa couleur et son odeur",
+    "sa pression, son volume, sa température et sa masse"
    ],
    "answer": "sa pression, son volume, sa température et sa masse",
    "generated": true,
@@ -478,8 +478,8 @@
    "options": [
     "les gaz produits se dilatent avec la température",
     "l'eau gèle",
-    "la pression baisse",
-    "le nombre de particules diminue"
+    "le nombre de particules diminue",
+    "la pression baisse"
    ],
    "answer": "les gaz produits se dilatent avec la température",
    "generated": true,
@@ -493,9 +493,9 @@
    "prompt": "Une brique de jus fermée gonfle dans une voiture chaude parce que:",
    "options": [
     "la pression du gaz intérieur augmente",
+    "le nombre de particules diminue",
     "sa masse augmente",
-    "le jus fuit",
-    "le nombre de particules diminue"
+    "le jus fuit"
    ],
    "answer": "la pression du gaz intérieur augmente",
    "generated": true,
@@ -518,8 +518,8 @@
    "format": "mcq",
    "prompt": "L'équation des gaz parfaits permet de prévoir le comportement du gaz si l'on connaît:",
    "options": [
-    "pression, volume, température et nombre de moles",
     "la densité seulement",
+    "pression, volume, température et nombre de moles",
     "la couleur seulement",
     "le volume seulement"
    ],
@@ -544,10 +544,10 @@
    "format": "mcq",
    "prompt": "La loi de Dalton concerne:",
    "options": [
+    "la masse d'une mole",
     "la pression totale d'un mélange de gaz",
     "la vitesse des molécules",
-    "le volume d'un liquide",
-    "la masse d'une mole"
+    "le volume d'un liquide"
    ],
    "answer": "la pression totale d'un mélange de gaz",
    "generated": true,
@@ -560,10 +560,10 @@
    "format": "mcq",
    "prompt": "La pression partielle d'un gaz est la pression qu'il exercerait s'il occupait:",
    "options": [
-    "seul le même volume que le mélange",
     "un volume plus petit",
-    "un volume plus grand",
-    "la moitié du volume"
+    "la moitié du volume",
+    "seul le même volume que le mélange",
+    "un volume plus grand"
    ],
    "answer": "seul le même volume que le mélange",
    "generated": true,
@@ -576,9 +576,9 @@
    "format": "mcq",
    "prompt": "Le plongeur respire un mélange d'oxygène et d'azote plutôt que de l'oxygène pur parce que:",
    "options": [
-    "les proportions des gaz modifient les effets de la pression sur le corps",
-    "l'oxygène pur est toxique à toute profondeur",
     "l'azote fournit de l'énergie",
+    "l'oxygène pur est toxique à toute profondeur",
+    "les proportions des gaz modifient les effets de la pression sur le corps",
     "l'oxygène ne se dissout pas"
    ],
    "answer": "les proportions des gaz modifient les effets de la pression sur le corps",
@@ -602,9 +602,9 @@
    "format": "mcq",
    "prompt": "Pour prévoir le comportement d'un mélange gazeux on analyse:",
    "options": [
-    "la contribution de chaque gaz à la pression totale",
-    "la couleur du mélange",
     "une seule température",
+    "la couleur du mélange",
+    "la contribution de chaque gaz à la pression totale",
     "la masse de la bouteille"
    ],
    "answer": "la contribution de chaque gaz à la pression totale",
@@ -628,10 +628,10 @@
    "format": "mcq",
    "prompt": "La pression totale d'un mélange de gaz sans réaction égale:",
    "options": [
-    "la somme des pressions partielles",
-    "la pression du gaz le plus lourd",
     "la moyenne des pressions",
-    "la plus forte pression partielle"
+    "la plus forte pression partielle",
+    "la pression du gaz le plus lourd",
+    "la somme des pressions partielles"
    ],
    "answer": "la somme des pressions partielles",
    "generated": true,
@@ -655,9 +655,9 @@
    "prompt": "Pourquoi les gaz réels s'écartent-ils du comportement idéal ?",
    "options": [
     "À cause des forces intermoléculaires et du volume des molécules",
-    "À cause de la couleur du gaz",
     "À cause de la forme du cylindre",
-    "Parce que les gaz parfaits n'existent pas"
+    "Parce que les gaz parfaits n'existent pas",
+    "À cause de la couleur du gaz"
    ],
    "answer": "À cause des forces intermoléculaires et du volume des molécules",
    "generated": true,
@@ -680,10 +680,10 @@
    "format": "mcq",
    "prompt": "L'équation des gaz parfaits est la plus précise à:",
    "options": [
-    "basses pressions et hautes températures",
+    "toutes conditions",
     "très hautes pressions",
-    "très basses températures",
-    "toutes conditions"
+    "basses pressions et hautes températures",
+    "très basses températures"
    ],
    "answer": "basses pressions et hautes températures",
    "generated": true,
@@ -706,8 +706,8 @@
    "format": "mcq",
    "prompt": "Un gaz stocké dans une bouteille de plongée à très haute pression se comporte:",
    "options": [
-    "d'une manière qui s'écarte de l'idéal",
     "parfaitement idéalement",
+    "d'une manière qui s'écarte de l'idéal",
     "comme un liquide",
     "comme à la pression atmosphérique"
    ],
@@ -733,9 +733,9 @@
    "prompt": "L'azote liquide qui se réchauffe lentement jusqu'à la température ambiante représente:",
    "options": [
     "une basse pression et une température variable",
-    "une très haute pression",
+    "un solide",
     "un gaz parfait",
-    "un solide"
+    "une très haute pression"
    ],
    "answer": "une basse pression et une température variable",
    "generated": true,
@@ -758,10 +758,10 @@
    "format": "mcq",
    "prompt": "Après avoir agité de l'eau et de l'huile puis les avoir laissées reposer:",
    "options": [
+    "elles gèlent",
     "les deux couches se séparent de nouveau",
     "elles restent mélangées pour toujours",
-    "elles forment une solution unique",
-    "elles gèlent"
+    "elles forment une solution unique"
    ],
    "answer": "les deux couches se séparent de nouveau",
    "generated": true,
@@ -784,10 +784,10 @@
    "format": "mcq",
    "prompt": "Laquelle de ces substances se dissout dans l'eau ?",
    "options": [
-    "Le sel de table",
+    "Le benzène",
     "L'huile de cuisson",
     "La cire de paraffine",
-    "Le benzène"
+    "Le sel de table"
    ],
    "answer": "Le sel de table",
    "generated": true,
@@ -810,10 +810,10 @@
    "format": "mcq",
    "prompt": "Le fait qu'une substance reste dissoute ou se sépare dépend:",
    "options": [
-    "des facteurs qui déterminent la solubilité",
-    "de la couleur de la solution",
     "de la forme du flacon",
-    "de la durée d'agitation"
+    "de la couleur de la solution",
+    "de la durée d'agitation",
+    "des facteurs qui déterminent la solubilité"
    ],
    "answer": "des facteurs qui déterminent la solubilité",
    "generated": true,
@@ -838,8 +838,8 @@
    "options": [
     "les propriétés du soluté et du solvant",
     "le volume du flacon",
-    "la pression atmosphérique",
-    "la couleur de la substance"
+    "la couleur de la substance",
+    "la pression atmosphérique"
    ],
    "answer": "les propriétés du soluté et du solvant",
    "generated": true,
@@ -862,10 +862,10 @@
    "format": "mcq",
    "prompt": "L'ajout de sel à l'eau provoque:",
    "options": [
-    "une élévation du point d'ébullition et un abaissement du point de congélation",
-    "un abaissement de l'ébullition et une élévation de la congélation",
     "aucun changement",
-    "l'évaporation totale de l'eau"
+    "une élévation du point d'ébullition et un abaissement du point de congélation",
+    "l'évaporation totale de l'eau",
+    "un abaissement de l'ébullition et une élévation de la congélation"
    ],
    "answer": "une élévation du point d'ébullition et un abaissement du point de congélation",
    "generated": true,
@@ -878,10 +878,10 @@
    "format": "mcq",
    "prompt": "L'eau de mer reste liquide à une température où un lac d'eau douce gèle parce que:",
    "options": [
-    "les substances dissoutes abaissent le point de congélation",
     "l'eau de mer est plus dense",
     "le lac est plus profond",
-    "le sel bout"
+    "le sel bout",
+    "les substances dissoutes abaissent le point de congélation"
    ],
    "answer": "les substances dissoutes abaissent le point de congélation",
    "generated": true,
@@ -904,10 +904,10 @@
    "format": "mcq",
    "prompt": "Augmenter la quantité de sel dissous dans l'eau provoque:",
    "options": [
+    "la solidification de l'eau",
     "une plus forte élévation du point d'ébullition",
-    "une baisse du point d'ébullition",
     "aucun effet",
-    "la solidification de l'eau"
+    "une baisse du point d'ébullition"
    ],
    "answer": "une plus forte élévation du point d'ébullition",
    "generated": true,
@@ -930,10 +930,10 @@
    "format": "mcq",
    "prompt": "La pression de vapeur d'une solution comparée au solvant pur est:",
    "options": [
-    "plus faible",
     "plus élevée",
+    "nulle",
     "égale",
-    "nulle"
+    "plus faible"
    ],
    "answer": "plus faible",
    "generated": true,
@@ -956,10 +956,10 @@
    "format": "mcq",
    "prompt": "Les particules responsables de ces changements sont:",
    "options": [
+    "le gaz au-dessus du liquide",
     "les particules de soluté dissoutes",
     "les molécules de solvant seules",
-    "les parois du récipient",
-    "le gaz au-dessus du liquide"
+    "les parois du récipient"
    ],
    "answer": "les particules de soluté dissoutes",
    "generated": true,
@@ -972,9 +972,9 @@
    "format": "mcq",
    "prompt": "Le passage du solvant à travers une membrane semi-perméable s'appelle:",
    "options": [
-    "l'osmose",
     "la diffusion",
     "la filtration",
+    "l'osmose",
     "l'électrolyse"
    ],
    "answer": "l'osmose",
@@ -988,8 +988,8 @@
    "format": "mcq",
    "prompt": "Un concombre placé dans une solution salée concentrée devient plus petit parce que:",
    "options": [
-    "l'eau en sort par osmose",
     "le sel y entre",
+    "l'eau en sort par osmose",
     "ses tissus se décomposent",
     "il perd sa couleur"
    ],
@@ -1014,10 +1014,10 @@
    "format": "mcq",
    "prompt": "Une membrane semi-perméable laisse passer:",
    "options": [
-    "le solvant mais pas certaines substances dissoutes",
+    "rien",
     "toutes les particules",
-    "les substances dissoutes seulement",
-    "rien"
+    "le solvant mais pas certaines substances dissoutes",
+    "les substances dissoutes seulement"
    ],
    "answer": "le solvant mais pas certaines substances dissoutes",
    "generated": true,
@@ -1031,9 +1031,9 @@
    "prompt": "Dans un tube en U séparé par une membrane semi-perméable, l'eau passe de:",
    "options": [
     "l'eau pure vers la solution",
-    "la solution vers l'eau pure",
+    "nulle part",
     "partout de façon égale",
-    "nulle part"
+    "la solution vers l'eau pure"
    ],
    "answer": "l'eau pure vers la solution",
    "generated": true,
@@ -1056,9 +1056,9 @@
    "format": "mcq",
    "prompt": "Mesurer la pression osmotique est utile pour:",
    "options": [
+    "mesurer le volume du récipient",
     "estimer la concentration d'une solution",
     "mesurer la couleur d'une solution",
-    "mesurer le volume du récipient",
     "identifier le solvant seulement"
    ],
    "answer": "estimer la concentration d'une solution",
@@ -1082,10 +1082,10 @@
    "format": "mcq",
    "prompt": "Les particules colloïdales sont plus grosses que les ions et les molécules et ne peuvent pas traverser:",
    "options": [
-    "une membrane semi-perméable",
-    "le papier filtre",
     "une paroi de verre",
-    "l'air"
+    "l'air",
+    "le papier filtre",
+    "une membrane semi-perméable"
    ],
    "answer": "une membrane semi-perméable",
    "generated": true,
@@ -1099,8 +1099,8 @@
    "prompt": "Les particules colloïdales peuvent traverser:",
    "options": [
     "le papier filtre",
-    "le cellophane",
     "une membrane semi-perméable",
+    "le cellophane",
     "rien"
    ],
    "answer": "le papier filtre",
@@ -1124,10 +1124,10 @@
    "format": "mcq",
    "prompt": "Quand un faisceau laser traverse du lait dilué:",
    "options": [
-    "le trajet du faisceau est visible car la lumière est diffusée",
-    "on ne voit rien",
+    "le lait gèle",
     "le lait devient de l'eau",
-    "le lait gèle"
+    "le trajet du faisceau est visible car la lumière est diffusée",
+    "on ne voit rien"
    ],
    "answer": "le trajet du faisceau est visible car la lumière est diffusée",
    "generated": true,
@@ -1140,9 +1140,9 @@
    "format": "mcq",
    "prompt": "Les colloïdes qui coagulent sous l'action des sels sont:",
    "options": [
-    "des colloïdes hydrophobes",
     "des colloïdes hydrophiles",
     "des solutions vraies",
+    "des colloïdes hydrophobes",
     "des cristaux ioniques"
    ],
    "answer": "des colloïdes hydrophobes",
@@ -1222,10 +1222,10 @@
    "format": "mcq",
    "prompt": "Le nombre de coordination est:",
    "options": [
-    "le nombre d'atomes ou d'ions voisins autour d'un atome",
+    "le nombre de types de cristaux",
     "le nombre d'atomes du cristal",
-    "le nombre d'électrons",
-    "le nombre de types de cristaux"
+    "le nombre d'atomes ou d'ions voisins autour d'un atome",
+    "le nombre d'électrons"
    ],
    "answer": "le nombre d'atomes ou d'ions voisins autour d'un atome",
    "generated": true,
@@ -1238,10 +1238,10 @@
    "format": "mcq",
    "prompt": "Bien que les métaux soient faits d'atomes séparés par du vide, ils:",
    "options": [
-    "supportent des charges énormes et servent dans les avions et les ponts",
     "sont fragiles",
+    "ne sont pas cristallins",
     "ne sont pas utilisés industriellement",
-    "ne sont pas cristallins"
+    "supportent des charges énormes et servent dans les avions et les ponts"
    ],
    "answer": "supportent des charges énormes et servent dans les avions et les ponts",
    "generated": true,
@@ -1264,10 +1264,10 @@
    "format": "mcq",
    "prompt": "Les solides dont les particules ne sont pas disposées régulièrement sont dits:",
    "options": [
-    "amorphes",
     "cristallins",
     "ioniques",
-    "moléculaires"
+    "moléculaires",
+    "amorphes"
    ],
    "answer": "amorphes",
    "generated": true,
@@ -1300,9 +1300,9 @@
    "format": "mcq",
    "prompt": "Les cristaux de sel de table sont formés d'ions:",
    "options": [
-    "sodium et chlorure",
-    "sodium et calcium",
     "chlore et hydrogène",
+    "sodium et calcium",
+    "sodium et chlorure",
     "fer et soufre"
    ],
    "answer": "sodium et chlorure",
@@ -1316,10 +1316,10 @@
    "format": "mcq",
    "prompt": "Chaque ion d'un cristal ionique est entouré:",
    "options": [
-    "du plus grand nombre possible d'ions de charge opposée",
-    "d'ions de même charge",
+    "de rien",
     "de molécules d'eau",
-    "de rien"
+    "d'ions de même charge",
+    "du plus grand nombre possible d'ions de charge opposée"
    ],
    "answer": "du plus grand nombre possible d'ions de charge opposée",
    "generated": true,
@@ -1342,10 +1342,10 @@
    "format": "mcq",
    "prompt": "L'arrangement des ions dans un cristal détermine:",
    "options": [
-    "sa structure, sa stabilité et ses propriétés physiques",
+    "le nombre de moles",
     "la couleur de la solution",
-    "la vitesse d'évaporation seulement",
-    "le nombre de moles"
+    "sa structure, sa stabilité et ses propriétés physiques",
+    "la vitesse d'évaporation seulement"
    ],
    "answer": "sa structure, sa stabilité et ses propriétés physiques",
    "generated": true,
@@ -1368,10 +1368,10 @@
    "format": "mcq",
    "prompt": "La question directrice demande comment l'arrangement des ions détermine la structure, la stabilité et les propriétés ______ du cristal.",
    "options": [
-    "physiques",
-    "chimiques",
     "nucléaires",
-    "magnétiques"
+    "magnétiques",
+    "chimiques",
+    "physiques"
    ],
    "answer": "physiques",
    "generated": true,
@@ -1395,9 +1395,9 @@
    "prompt": "Une poche de froid instantané devient froide quand on la presse parce que la réaction:",
    "options": [
     "absorbe de l'énergie du milieu",
-    "libère de la chaleur",
+    "brûle de l'oxygène",
     "ne consomme aucune énergie",
-    "brûle de l'oxygène"
+    "libère de la chaleur"
    ],
    "answer": "absorbe de l'énergie du milieu",
    "generated": true,
@@ -1410,9 +1410,9 @@
    "format": "mcq",
    "prompt": "La combustion du gaz dans un feu de camp est une réaction qui:",
    "options": [
+    "ne montre aucun changement d'énergie",
     "libère de la chaleur et de la lumière",
     "absorbe de la chaleur",
-    "ne montre aucun changement d'énergie",
     "n'a lieu qu'au laboratoire"
    ],
    "answer": "libère de la chaleur et de la lumière",
@@ -1446,10 +1446,10 @@
    "format": "mcq",
    "prompt": "Le transfert invisible d'énergie dans les réactions chimiques façonne:",
    "options": [
-    "le monde qui nous entoure",
-    "seulement la couleur des substances",
     "la masse des atomes",
-    "le nombre de molécules"
+    "seulement la couleur des substances",
+    "le nombre de molécules",
+    "le monde qui nous entoure"
    ],
    "answer": "le monde qui nous entoure",
    "generated": true,
@@ -1472,10 +1472,10 @@
    "format": "mcq",
    "prompt": "La poche de froid utilisée après une blessure sportive repose sur une réaction:",
    "options": [
-    "endothermique",
     "exothermique",
     "qui n'est pas une réaction",
-    "électrique"
+    "électrique",
+    "endothermique"
    ],
    "answer": "endothermique",
    "generated": true,
@@ -1508,10 +1508,10 @@
    "format": "mcq",
    "prompt": "La loi de Hess sert à déterminer:",
    "options": [
-    "la variation d'énergie d'une réaction impossible à mesurer directement",
-    "la masse du produit",
     "le volume de la solution",
-    "la concentration des ions"
+    "la concentration des ions",
+    "la variation d'énergie d'une réaction impossible à mesurer directement",
+    "la masse du produit"
    ],
    "answer": "la variation d'énergie d'une réaction impossible à mesurer directement",
    "generated": true,
@@ -1534,10 +1534,10 @@
    "format": "mcq",
    "prompt": "Si les enthalpies de deux réactions mènent à une troisième, son enthalpie:",
    "options": [
+    "est nulle",
     "égale la somme des deux le long du chemin",
-    "égale toujours leur différence",
     "ne peut pas être connue",
-    "est nulle"
+    "égale toujours leur différence"
    ],
    "answer": "égale la somme des deux le long du chemin",
    "generated": true,
@@ -1560,10 +1560,10 @@
    "format": "mcq",
    "prompt": "Utiliser la loi de Hess est utile pour:",
    "options": [
-    "calculer l'enthalpie de réactions difficiles à mesurer en pratique",
-    "mesurer la pression de vapeur",
     "déterminer la structure cristalline",
-    "mesurer la conductivité"
+    "mesurer la conductivité",
+    "mesurer la pression de vapeur",
+    "calculer l'enthalpie de réactions difficiles à mesurer en pratique"
    ],
    "answer": "calculer l'enthalpie de réactions difficiles à mesurer en pratique",
    "generated": true,
@@ -1586,10 +1586,10 @@
    "format": "mcq",
    "prompt": "La question directrice demande comment déterminer la variation d'énergie d'une réaction qui:",
    "options": [
-    "ne peut pas être mesurée directement",
-    "n'a pas de produits",
     "est instantanée",
-    "ne demande aucune énergie"
+    "n'a pas de produits",
+    "ne demande aucune énergie",
+    "ne peut pas être mesurée directement"
    ],
    "answer": "ne peut pas être mesurée directement",
    "generated": true,
@@ -1603,9 +1603,9 @@
    "prompt": "La pile Daniell est un exemple de pile qui:",
    "options": [
     "convertit une réaction chimique en énergie électrique",
+    "fonctionne par la chaleur",
     "nécessite un courant extérieur",
-    "fonctionne à la lumière",
-    "fonctionne par la chaleur"
+    "fonctionne à la lumière"
    ],
    "answer": "convertit une réaction chimique en énergie électrique",
    "generated": true,
@@ -1629,9 +1629,9 @@
    "prompt": "Les batteries et les générateurs font fonctionner:",
    "options": [
     "les hôpitaux, les réseaux de communication et les transports",
-    "seulement les usines",
+    "seulement les véhicules",
     "seulement les maisons",
-    "seulement les véhicules"
+    "seulement les usines"
    ],
    "answer": "les hôpitaux, les réseaux de communication et les transports",
    "generated": true,
@@ -1654,10 +1654,10 @@
    "format": "mcq",
    "prompt": "Dans une pile électrochimique, la conversion d'énergie va de:",
    "options": [
-    "chimique vers électrique",
     "électrique vers chimique",
+    "lumineuse vers chimique",
     "thermique vers lumineuse",
-    "lumineuse vers chimique"
+    "chimique vers électrique"
    ],
    "answer": "chimique vers électrique",
    "generated": true,
@@ -1680,8 +1680,8 @@
    "format": "mcq",
    "prompt": "Une coupure générale de courant amène des millions de personnes à dépendre de:",
    "options": [
-    "batteries, générateurs et systèmes de secours",
     "panneaux solaires seulement",
+    "batteries, générateurs et systèmes de secours",
     "l'eau courante",
     "le charbon directement"
    ],
@@ -1706,10 +1706,10 @@
    "format": "mcq",
    "prompt": "L'échappement d'un bus à hydrogène ne contient que:",
    "options": [
-    "de l'eau",
-    "du dioxyde de carbone",
+    "des oxydes d'azote",
     "de la fumée",
-    "des oxydes d'azote"
+    "de l'eau",
+    "du dioxyde de carbone"
    ],
    "answer": "de l'eau",
    "generated": true,
@@ -1732,10 +1732,10 @@
    "format": "mcq",
    "prompt": "Les scientifiques utilisent les preuves chimiques pour expliquer la performance attendue des piles et la:",
    "options": [
-    "prévoir",
-    "annuler",
     "ignorer",
-    "changer les lois de la chimie"
+    "annuler",
+    "changer les lois de la chimie",
+    "prévoir"
    ],
    "answer": "prévoir",
    "generated": true,
@@ -1748,9 +1748,9 @@
    "format": "mcq",
    "prompt": "Différentes piles électrochimiques sont utilisées parce qu'elles:",
    "options": [
-    "stockent et produisent de l'électricité pour des usages différents",
-    "fonctionnent toutes de la même façon",
     "ne stockent aucune charge",
+    "fonctionnent toutes de la même façon",
+    "stockent et produisent de l'électricité pour des usages différents",
     "ne demandent pas de produits chimiques"
    ],
    "answer": "stockent et produisent de l'électricité pour des usages différents",
@@ -1774,10 +1774,10 @@
    "format": "mcq",
    "prompt": "Quelles piles cette leçon présente-t-elle ?",
    "options": [
-    "Les piles à combustible et les batteries plomb-acide",
-    "Les cellules solaires seulement",
     "Les générateurs hydrauliques",
-    "Les réacteurs nucléaires"
+    "Les piles à combustible et les batteries plomb-acide",
+    "Les réacteurs nucléaires",
+    "Les cellules solaires seulement"
    ],
    "answer": "Les piles à combustible et les batteries plomb-acide",
    "generated": true,
@@ -1800,10 +1800,10 @@
    "format": "mcq",
    "prompt": "La question directrice demande comment concevoir et contrôler les réactions pour obtenir de l'énergie électrique à des fins:",
    "options": [
-    "différentes",
     "uniques",
+    "de laboratoire seulement",
     "nulles",
-    "de laboratoire seulement"
+    "différentes"
    ],
    "answer": "différentes",
    "generated": true,
@@ -1868,10 +1868,10 @@
    "format": "mcq",
    "prompt": "L'électrolyse nécessite:",
    "options": [
-    "une source extérieure de courant électrique",
-    "seulement une forte chaleur",
     "seulement une haute pression",
-    "de la lumière"
+    "de la lumière",
+    "une source extérieure de courant électrique",
+    "seulement une forte chaleur"
    ],
    "answer": "une source extérieure de courant électrique",
    "generated": true,
@@ -1894,10 +1894,10 @@
    "format": "mcq",
    "prompt": "Pour produire de l'hydrogène et du chlore, les ingénieurs font passer un courant dans:",
    "options": [
-    "une solution saline",
-    "de l'eau pure",
+    "un acide concentré",
     "de l'huile",
-    "un acide concentré"
+    "une solution saline",
+    "de l'eau pure"
    ],
    "answer": "une solution saline",
    "generated": true,
@@ -1920,9 +1920,9 @@
    "format": "mcq",
    "prompt": "La question directrice demande comment le courant provoque des réactions non spontanées et comment prévoir les produits à chaque:",
    "options": [
+    "membrane",
     "électrode",
     "récipient",
-    "membrane",
     "fil"
    ],
    "answer": "électrode",
@@ -1946,10 +1946,10 @@
    "format": "mcq",
    "prompt": "La quantité de substance déposée par électrolyse dépend:",
    "options": [
-    "du courant et de la durée",
-    "de la pression seulement",
     "de la couleur de la solution",
-    "de la surface du récipient"
+    "du courant et de la durée",
+    "de la surface du récipient",
+    "de la pression seulement"
    ],
    "answer": "du courant et de la durée",
    "generated": true,
@@ -1982,9 +1982,9 @@
    "format": "mcq",
    "prompt": "Les élèves peuvent recouvrir une pièce de monnaie d'un autre métal par:",
    "options": [
-    "électrolyse",
-    "filtration",
     "distillation",
+    "filtration",
+    "électrolyse",
     "cristallisation"
    ],
    "answer": "électrolyse",
@@ -2008,9 +2008,9 @@
    "format": "mcq",
    "prompt": "Les ingénieurs savent à l'avance la quantité de cuivre déposée en mesurant:",
    "options": [
-    "le courant qui traverse la pile",
     "la masse de l'anode",
     "la couleur de la solution",
+    "le courant qui traverse la pile",
     "la taille de la pile"
    ],
    "answer": "le courant qui traverse la pile",
@@ -2036,8 +2036,8 @@
    "options": [
     "le courant et la durée",
     "la masse et le volume",
-    "la couleur et l'odeur",
-    "la longueur et la largeur"
+    "la longueur et la largeur",
+    "la couleur et l'odeur"
    ],
    "answer": "le courant et la durée",
    "generated": true,
@@ -2050,10 +2050,10 @@
    "format": "mcq",
    "prompt": "Un morceau de fer laissé à l'air rouille en mois tandis qu'un comprimé effervescent réagit:",
    "options": [
-    "presque instantanément",
     "après des jours",
     "après des mois",
-    "pas du tout"
+    "pas du tout",
+    "presque instantanément"
    ],
    "answer": "presque instantanément",
    "generated": true,
@@ -2077,9 +2077,9 @@
    "prompt": "Dans l'industrie, certaines réactions doivent être ralenties pour des raisons de:",
    "options": [
     "sécurité",
-    "coût seulement",
+    "taille",
     "couleur",
-    "taille"
+    "coût seulement"
    ],
    "answer": "sécurité",
    "generated": true,
@@ -2103,9 +2103,9 @@
    "prompt": "La vitesse de réaction se calcule à partir de:",
    "options": [
     "la variation de concentration pendant un temps donné",
-    "la masse du récipient",
+    "la conductivité",
     "la couleur de la substance",
-    "la conductivité"
+    "la masse du récipient"
    ],
    "answer": "la variation de concentration pendant un temps donné",
    "generated": true,
@@ -2128,10 +2128,10 @@
    "format": "mcq",
    "prompt": "La question directrice demande pourquoi certaines réactions prennent des secondes et d'autres:",
    "options": [
-    "des jours, des mois ou des années",
     "seulement des minutes",
-    "aucun temps",
-    "exactement une heure"
+    "exactement une heure",
+    "des jours, des mois ou des années",
+    "aucun temps"
    ],
    "answer": "des jours, des mois ou des années",
    "generated": true,
@@ -2154,10 +2154,10 @@
    "format": "mcq",
    "prompt": "Quels facteurs influencent la vitesse de réaction selon cette leçon ?",
    "options": [
-    "Concentration, température, catalyseurs, surface de contact et lumière",
-    "Couleur du récipient",
     "Forme du solide seulement",
-    "Type de solvant seulement"
+    "Type de solvant seulement",
+    "Concentration, température, catalyseurs, surface de contact et lumière",
+    "Couleur du récipient"
    ],
    "answer": "Concentration, température, catalyseurs, surface de contact et lumière",
    "generated": true,
@@ -2181,8 +2181,8 @@
    "prompt": "L'eau oxygénée reste stable des semaines en flacon mais mousse sur une plaie parce que:",
    "options": [
     "un catalyseur accélère sa décomposition",
-    "la pression baisse",
     "la concentration augmente",
+    "la pression baisse",
     "la couleur change"
    ],
    "answer": "un catalyseur accélère sa décomposition",
@@ -2232,10 +2232,10 @@
    "format": "mcq",
    "prompt": "La question directrice demande comment contrôler la vitesse pour rendre les procédés:",
    "options": [
-    "plus sûrs, plus rapides et plus efficaces",
     "plus lents et moins chers seulement",
-    "indépendants des conditions",
-    "impossibles à mesurer"
+    "impossibles à mesurer",
+    "plus sûrs, plus rapides et plus efficaces",
+    "indépendants des conditions"
    ],
    "answer": "plus sûrs, plus rapides et plus efficaces",
    "generated": true,
@@ -2269,9 +2269,9 @@
    "prompt": "À l'ouverture d'une bouteille de boisson gazeuse, le dioxyde de carbone:",
    "options": [
     "s'échappe de la solution",
-    "devient plus soluble",
     "se transforme en eau",
-    "n'est pas affecté"
+    "n'est pas affecté",
+    "devient plus soluble"
    ],
    "answer": "s'échappe de la solution",
    "generated": true,
@@ -2294,10 +2294,10 @@
    "format": "mcq",
    "prompt": "Les réactions qui se produisent dans les deux sens sont dites:",
    "options": [
-    "réversibles",
+    "spontanées",
     "complètes",
-    "à sens unique",
-    "spontanées"
+    "réversibles",
+    "à sens unique"
    ],
    "answer": "réversibles",
    "generated": true,
@@ -2321,9 +2321,9 @@
    "prompt": "Si la bouteille reste fermée, le dioxyde de carbone:",
    "options": [
     "reste dissous dans la boisson",
-    "devient gaz aussitôt",
     "se décompose",
-    "disparaît"
+    "disparaît",
+    "devient gaz aussitôt"
    ],
    "answer": "reste dissous dans la boisson",
    "generated": true,
@@ -2346,10 +2346,10 @@
    "format": "mcq",
    "prompt": "La question directrice demande comment les réactions réversibles atteignent l'équilibre et comment les chimistes:",
    "options": [
+    "arrêtent les réactions",
     "prévoient et contrôlent les systèmes chimiques",
-    "changent les lois de l'équilibre",
     "éliminent les réactifs",
-    "arrêtent les réactions"
+    "changent les lois de l'équilibre"
    ],
    "answer": "prévoient et contrôlent les systèmes chimiques",
    "generated": true,
@@ -2363,9 +2363,9 @@
    "prompt": "Augmenter la pression dans la synthèse de l'ammoniac produit:",
    "options": [
     "plus d'ammoniac",
-    "moins d'ammoniac",
     "aucun changement",
-    "un autre produit"
+    "un autre produit",
+    "moins d'ammoniac"
    ],
    "answer": "plus d'ammoniac",
    "generated": true,
@@ -2388,10 +2388,10 @@
    "format": "mcq",
    "prompt": "Le principe de Le Chatelier décrit:",
    "options": [
-    "la réponse d'un système à l'équilibre à un changement de conditions",
     "seulement la vitesse de réaction",
-    "la structure cristalline",
-    "le type de liaison"
+    "le type de liaison",
+    "la réponse d'un système à l'équilibre à un changement de conditions",
+    "la structure cristalline"
    ],
    "answer": "la réponse d'un système à l'équilibre à un changement de conditions",
    "generated": true,
@@ -2414,9 +2414,9 @@
    "format": "mcq",
    "prompt": "Élever la température d'une réaction exothermique déplace l'équilibre:",
    "options": [
-    "vers les réactifs",
     "vers les produits",
     "pas du tout",
+    "vers les réactifs",
     "vers l'arrêt"
    ],
    "answer": "vers les réactifs",
@@ -2430,8 +2430,8 @@
    "format": "mcq",
    "prompt": "Un catalyseur agit sur l'équilibre en:",
    "options": [
-    "accélérant son obtention sans changer sa position",
     "le déplaçant vers les produits",
+    "accélérant son obtention sans changer sa position",
     "le déplaçant vers les réactifs",
     "le supprimant"
    ],
@@ -2457,9 +2457,9 @@
    "prompt": "La question directrice demande comment les changements de concentration, pression, température et catalyseurs affectent:",
    "options": [
     "l'état d'équilibre chimique",
+    "la taille des molécules",
     "la couleur du mélange",
-    "la masse du réacteur",
-    "la taille des molécules"
+    "la masse du réacteur"
    ],
    "answer": "l'état d'équilibre chimique",
    "generated": true,
@@ -2472,10 +2472,10 @@
    "format": "mcq",
    "prompt": "Les différences de conductivité électrique des solutions s'expliquent par l'étendue de:",
    "options": [
+    "la température",
     "la formation d'ions dans la solution",
-    "la couleur de la solution",
     "la taille du récipient",
-    "la température"
+    "la couleur de la solution"
    ],
    "answer": "la formation d'ions dans la solution",
    "generated": true,
@@ -2499,8 +2499,8 @@
    "prompt": "Une solution qui ne montre aucune réponse électrique bien qu'elle se dissolve dans l'eau est:",
    "options": [
     "un non-électrolyte",
-    "un électrolyte fort",
     "un acide fort",
+    "un électrolyte fort",
     "une base forte"
    ],
    "answer": "un non-électrolyte",
@@ -2524,10 +2524,10 @@
    "format": "mcq",
    "prompt": "Les ions d'une solution proviennent de:",
    "options": [
-    "la dissociation des substances dissoutes",
     "l'évaporation de l'eau",
-    "un changement de couleur",
-    "une baisse de pression"
+    "une baisse de pression",
+    "la dissociation des substances dissoutes",
+    "un changement de couleur"
    ],
    "answer": "la dissociation des substances dissoutes",
    "generated": true,
@@ -2550,9 +2550,9 @@
    "format": "mcq",
    "prompt": "La force d'un électrolyte se juge à:",
    "options": [
+    "son odeur",
     "l'éclat de la lampe du conductimètre",
     "sa couleur",
-    "son odeur",
     "son volume"
    ],
    "answer": "l'éclat de la lampe du conductimètre",
@@ -2566,9 +2566,9 @@
    "format": "mcq",
    "prompt": "La question directrice demande comment expliquer et prévoir le comportement électrique des solutions à partir de:",
    "options": [
-    "l'étendue de la formation d'ions",
     "la taille du bécher",
     "la couleur du soluté",
+    "l'étendue de la formation d'ions",
     "la masse d'eau"
    ],
    "answer": "l'étendue de la formation d'ions",
@@ -2608,10 +2608,10 @@
    "format": "mcq",
    "prompt": "Les sels dans l'eau contrôlent:",
    "options": [
-    "l'acidité ou l'alcalinité de l'eau",
     "seulement le point d'ébullition",
-    "la couleur de l'eau",
-    "seulement la densité"
+    "l'acidité ou l'alcalinité de l'eau",
+    "seulement la densité",
+    "la couleur de l'eau"
    ],
    "answer": "l'acidité ou l'alcalinité de l'eau",
    "generated": true,
@@ -2635,9 +2635,9 @@
    "prompt": "Mélanger deux solutions limpides peut produire:",
    "options": [
     "un précipité solide",
-    "toujours un gaz",
+    "un changement de type d'atomes",
     "rien du tout",
-    "un changement de type d'atomes"
+    "toujours un gaz"
    ],
    "answer": "un précipité solide",
    "generated": true,
@@ -2661,8 +2661,8 @@
    "prompt": "L'étude des sels et des solutions aqueuses explique:",
    "options": [
     "pourquoi des solutions d'apparence identique diffèrent par leur acidité",
-    "la vitesse de chute des corps",
     "seulement la couleur des cristaux",
+    "la vitesse de chute des corps",
     "la conduction des métaux"
    ],
    "answer": "pourquoi des solutions d'apparence identique diffèrent par leur acidité",
@@ -2676,10 +2676,10 @@
    "format": "mcq",
    "prompt": "La question directrice demande comment l'équilibre ionique décide quel acide ou base faible:",
    "options": [
-    "reste dans la solution",
+    "devient un gaz",
     "s'évapore d'abord",
     "précipite totalement",
-    "devient un gaz"
+    "reste dans la solution"
    ],
    "answer": "reste dans la solution",
    "generated": true,
@@ -2692,9 +2692,9 @@
    "format": "mcq",
    "prompt": "Le produit de solubilité sert à prévoir:",
    "options": [
-    "le moment où la précipitation se produit",
     "la couleur du précipité",
     "la vitesse de filtration",
+    "le moment où la précipitation se produit",
     "le type d'atomes"
    ],
    "answer": "le moment où la précipitation se produit",
@@ -2718,10 +2718,10 @@
    "format": "mcq",
    "prompt": "La constante de produit de solubilité s'écrit:",
    "options": [
-    "Ksp",
     "Ka",
+    "R",
     "pH",
-    "R"
+    "Ksp"
    ],
    "answer": "Ksp",
    "generated": true,
@@ -2744,10 +2744,10 @@
    "format": "mcq",
    "prompt": "Les ions dissous dans une solution:",
    "options": [
-    "bougent sans cesse et peuvent s'unir pour former un précipité",
+    "se transforment en atomes",
     "sont totalement immobiles",
     "disparaissent avec le temps",
-    "se transforment en atomes"
+    "bougent sans cesse et peuvent s'unir pour former un précipité"
    ],
    "answer": "bougent sans cesse et peuvent s'unir pour former un précipité",
    "generated": true,
@@ -2770,10 +2770,10 @@
    "format": "mcq",
    "prompt": "Pour prévoir précisément une précipitation les chimistes utilisent:",
    "options": [
-    "la solubilité et le produit de solubilité",
     "l'enthalpie et la loi de Hess",
+    "la conductivité électrique",
     "la vitesse de réaction et les catalyseurs",
-    "la conductivité électrique"
+    "la solubilité et le produit de solubilité"
    ],
    "answer": "la solubilité et le produit de solubilité",
    "generated": true,
@@ -2786,10 +2786,10 @@
    "format": "mcq",
    "prompt": "La question directrice demande comment le produit de solubilité permet de prévoir des changements dans:",
    "options": [
+    "la vitesse de la lumière",
     "les systèmes naturels et industriels",
-    "seulement la couleur des solutions",
     "la masse des béchers",
-    "la vitesse de la lumière"
+    "seulement la couleur des solutions"
    ],
    "answer": "les systèmes naturels et industriels",
    "generated": true,
@@ -2812,9 +2812,9 @@
    "format": "mcq",
    "prompt": "Dans l'étude de cas, les trois substances comparées comme matériaux de refroidissement sont:",
    "options": [
-    "l'eau, le sulfure d'hydrogène et le bromure d'hydrogène",
-    "l'eau, l'ammoniac et le méthane",
     "le méthane, le dioxyde de carbone et l'eau",
+    "l'eau, l'ammoniac et le méthane",
+    "l'eau, le sulfure d'hydrogène et le bromure d'hydrogène",
     "le fer, le cuivre et l'aluminium"
    ],
    "answer": "l'eau, le sulfure d'hydrogène et le bromure d'hydrogène",
@@ -2844,9 +2844,9 @@
    "format": "mcq",
    "prompt": "D'après le tableau de données, la masse molaire de H2S est:",
    "options": [
-    "34 g/mol",
     "18 g/mol",
     "81 g/mol",
+    "34 g/mol",
     "2,4 g/mol"
    ],
    "answer": "34 g/mol",
@@ -2860,10 +2860,10 @@
    "format": "mcq",
    "prompt": "D'après le tableau de données, la masse molaire de HBr est:",
    "options": [
-    "81 g/mol",
-    "18 g/mol",
     "34 g/mol",
-    "17 g/mol"
+    "18 g/mol",
+    "17 g/mol",
+    "81 g/mol"
    ],
    "answer": "81 g/mol",
    "generated": true,
@@ -2876,10 +2876,10 @@
    "format": "mcq",
    "prompt": "La chaleur de vaporisation de l'eau est:",
    "options": [
-    "41 kJ/mol",
-    "6,0 kJ/mol",
     "18 kJ/mol",
-    "17 kJ/mol"
+    "17 kJ/mol",
+    "41 kJ/mol",
+    "6,0 kJ/mol"
    ],
    "answer": "41 kJ/mol",
    "generated": true,
@@ -2892,10 +2892,10 @@
    "format": "mcq",
    "prompt": "La chaleur de fusion de l'eau est:",
    "options": [
-    "6,0 kJ/mol",
+    "2,2 kJ/mol",
     "41 kJ/mol",
-    "2,4 kJ/mol",
-    "2,2 kJ/mol"
+    "6,0 kJ/mol",
+    "2,4 kJ/mol"
    ],
    "answer": "6,0 kJ/mol",
    "generated": true,
@@ -2908,10 +2908,10 @@
    "format": "mcq",
    "prompt": "La chaleur de vaporisation de H2S est:",
    "options": [
-    "18 kJ/mol",
-    "41 kJ/mol",
     "17 kJ/mol",
-    "6,0 kJ/mol"
+    "41 kJ/mol",
+    "6,0 kJ/mol",
+    "18 kJ/mol"
    ],
    "answer": "18 kJ/mol",
    "generated": true,
@@ -2940,10 +2940,10 @@
    "format": "mcq",
    "prompt": "La force intermoléculaire dominante dans l'eau est:",
    "options": [
-    "la liaison hydrogène",
     "les forces de Van der Waals seules",
-    "la liaison ionique",
-    "la liaison métallique"
+    "la liaison hydrogène",
+    "la liaison métallique",
+    "la liaison ionique"
    ],
    "answer": "la liaison hydrogène",
    "generated": true,
@@ -2956,10 +2956,10 @@
    "format": "mcq",
    "prompt": "La force intermoléculaire dominante dans H2S et HBr est:",
    "options": [
-    "l'interaction dipôle-dipôle et les forces de Van der Waals",
-    "la liaison hydrogène",
     "la liaison covalente",
-    "la liaison métallique"
+    "la liaison métallique",
+    "l'interaction dipôle-dipôle et les forces de Van der Waals",
+    "la liaison hydrogène"
    ],
    "answer": "l'interaction dipôle-dipôle et les forces de Van der Waals",
    "generated": true,
@@ -2972,10 +2972,10 @@
    "format": "mcq",
    "prompt": "Le point d'ébullition de l'eau d'après le tableau est:",
    "options": [
-    "100 °C",
     "-60 °C",
-    "-67 °C",
-    "0 °C"
+    "100 °C",
+    "0 °C",
+    "-67 °C"
    ],
    "answer": "100 °C",
    "generated": true,
@@ -2990,8 +2990,8 @@
    "options": [
     "-60 °C",
     "100 °C",
-    "-67 °C",
-    "34 °C"
+    "34 °C",
+    "-67 °C"
    ],
    "answer": "-60 °C",
    "generated": true,
@@ -3004,10 +3004,10 @@
    "format": "mcq",
    "prompt": "Le point d'ébullition de HBr est:",
    "options": [
-    "-67 °C",
+    "81 °C",
     "-60 °C",
-    "100 °C",
-    "81 °C"
+    "-67 °C",
+    "100 °C"
    ],
    "answer": "-67 °C",
    "generated": true,
@@ -3020,10 +3020,10 @@
    "format": "mcq",
    "prompt": "La substance qui absorbe la plus grande quantité d'énergie lors du passage de l'état liquide à l'état gazeux est:",
    "options": [
-    "l'eau",
     "H2S",
-    "HBr",
-    "les trois à égalité"
+    "les trois à égalité",
+    "l'eau",
+    "HBr"
    ],
    "answer": "l'eau",
    "generated": true,
@@ -3036,10 +3036,10 @@
    "format": "mcq",
    "prompt": "La raison pour laquelle l'eau absorbe plus d'énergie que les deux autres substances lors de la vaporisation est:",
    "options": [
-    "la présence de liaisons hydrogène plus fortes à rompre",
-    "sa masse molaire plus élevée",
     "son point d'ébullition plus bas",
-    "l'absence de forces intermoléculaires"
+    "l'absence de forces intermoléculaires",
+    "sa masse molaire plus élevée",
+    "la présence de liaisons hydrogène plus fortes à rompre"
    ],
    "answer": "la présence de liaisons hydrogène plus fortes à rompre",
    "generated": true,
@@ -3052,9 +3052,9 @@
    "format": "mcq",
    "prompt": "Malgré une masse molaire plus faible, l'eau a un point d'ébullition très supérieur à celui de H2S parce que:",
    "options": [
-    "les liaisons hydrogène de l'eau sont plus fortes que les forces dipôle-dipôle de H2S",
     "l'eau est plus lourde que H2S",
     "H2S n'a aucune force intermoléculaire",
+    "les liaisons hydrogène de l'eau sont plus fortes que les forces dipôle-dipôle de H2S",
     "l'eau est un solide à température ambiante"
    ],
    "answer": "les liaisons hydrogène de l'eau sont plus fortes que les forces dipôle-dipôle de H2S",
@@ -3068,10 +3068,10 @@
    "format": "mcq",
    "prompt": "L'affirmation selon laquelle la substance de masse molaire la plus élevée a toujours le point d'ébullition le plus élevé est:",
    "options": [
-    "non valide, car HBr a la masse molaire la plus élevée mais le point d'ébullition le plus bas",
-    "valide, car les trois substances le confirment",
     "valide pour l'eau seulement",
-    "non valide, car H2O a la masse molaire la plus élevée"
+    "valide, car les trois substances le confirment",
+    "non valide, car H2O a la masse molaire la plus élevée",
+    "non valide, car HBr a la masse molaire la plus élevée mais le point d'ébullition le plus bas"
    ],
    "answer": "non valide, car HBr a la masse molaire la plus élevée mais le point d'ébullition le plus bas",
    "generated": true,
@@ -3085,9 +3085,9 @@
    "prompt": "Pour passer de la température en Celsius à la température absolue en kelvin, on ajoute:",
    "options": [
     "273",
-    "100",
+    "-273",
     "0",
-    "-273"
+    "100"
    ],
    "answer": "273",
    "generated": true,
@@ -3100,10 +3100,10 @@
    "format": "mcq",
    "prompt": "La chaleur de fusion est la quantité de chaleur nécessaire pour changer une mole d'un solide en:",
    "options": [
-    "un liquide",
     "un gaz",
-    "un plasma",
-    "un solide plus dense"
+    "un liquide",
+    "un solide plus dense",
+    "un plasma"
    ],
    "answer": "un liquide",
    "generated": true,
@@ -3117,8 +3117,8 @@
    "prompt": "La chaleur de vaporisation est la quantité de chaleur nécessaire pour changer une mole d'un liquide en:",
    "options": [
     "un gaz",
-    "un solide",
     "un liquide plus dense",
+    "un solide",
     "un cristal"
    ],
    "answer": "un gaz",
@@ -3132,9 +3132,9 @@
    "format": "mcq",
    "prompt": "Les forces intermoléculaires sont, par rapport aux liaisons covalentes, ioniques et métalliques:",
    "options": [
+    "égales",
     "plus faibles",
     "plus fortes",
-    "égales",
     "inexistantes"
    ],
    "answer": "plus faibles",
@@ -3148,9 +3148,9 @@
    "format": "mcq",
    "prompt": "Pour les forces de Van der Waals, plus la masse moléculaire relative est grande:",
    "options": [
+    "plus elles deviennent constantes",
     "plus les forces sont fortes",
     "plus les forces sont faibles",
-    "plus elles deviennent constantes",
     "plus elles disparaissent"
    ],
    "answer": "plus les forces sont fortes",
@@ -3164,10 +3164,10 @@
    "format": "mcq",
    "prompt": "Pour des masses moléculaires relatives similaires, les forces entre molécules polaires sont:",
    "options": [
-    "plus fortes que celles entre molécules non polaires",
     "plus faibles que celles entre molécules non polaires",
+    "sans effet sur les points d'ébullition",
     "identiques dans tous les cas",
-    "sans effet sur les points d'ébullition"
+    "plus fortes que celles entre molécules non polaires"
    ],
    "answer": "plus fortes que celles entre molécules non polaires",
    "generated": true,
@@ -3180,10 +3180,10 @@
    "format": "mcq",
    "prompt": "La liaison hydrogène se forme entre deux atomes très électronégatifs qui sont:",
    "options": [
-    "F, O ou N liés de façon covalente à un atome d'hydrogène",
-    "C et H uniquement",
+    "Fe et Cu uniquement",
     "Na et Cl uniquement",
-    "Fe et Cu uniquement"
+    "F, O ou N liés de façon covalente à un atome d'hydrogène",
+    "C et H uniquement"
    ],
    "answer": "F, O ou N liés de façon covalente à un atome d'hydrogène",
    "generated": true,
@@ -3196,10 +3196,10 @@
    "format": "mcq",
    "prompt": "Les liaisons hydrogène sont, par rapport aux forces de Van der Waals:",
    "options": [
-    "plus fortes",
-    "plus faibles",
+    "de même nature",
     "égales",
-    "de même nature"
+    "plus faibles",
+    "plus fortes"
    ],
    "answer": "plus fortes",
    "generated": true,
@@ -3212,10 +3212,10 @@
    "format": "mcq",
    "prompt": "Plus les forces attractives entre les particules constitutives sont fortes:",
    "options": [
+    "moins la substance est stable",
     "plus le point de fusion et le point d'ébullition sont élevés",
-    "plus le point d'ébullition est bas",
     "plus la masse molaire diminue",
-    "moins la substance est stable"
+    "plus le point d'ébullition est bas"
    ],
    "answer": "plus le point de fusion et le point d'ébullition sont élevés",
    "generated": true,
@@ -3228,10 +3228,10 @@
    "format": "mcq",
    "prompt": "La comparaison des points d'ébullition dans la figure 1.1.2 montre que H2O a un point d'ébullition supérieur à H2S à cause:",
    "options": [
-    "de la formation de liaisons hydrogène entre les molécules d'eau",
     "de la masse molaire de l'eau plus élevée",
-    "de l'absence de liaisons dans H2S",
-    "de la polarité de H2S"
+    "de la polarité de H2S",
+    "de la formation de liaisons hydrogène entre les molécules d'eau",
+    "de l'absence de liaisons dans H2S"
    ],
    "answer": "de la formation de liaisons hydrogène entre les molécules d'eau",
    "generated": true,

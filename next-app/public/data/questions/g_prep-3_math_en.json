@@ -9,9 +9,9 @@
    "prompt": "Which of the following is equal to (a^4)^7 ?",
    "options": [
     "a^3",
-    "a^11",
+    "a^47",
     "a^28",
-    "a^47"
+    "a^11"
    ],
    "answer": "a^28",
    "generated": true,
@@ -24,10 +24,10 @@
    "format": "mcq",
    "prompt": "What is the value of (3^8)^0 ?",
    "options": [
-    "3^8",
     "3^80",
-    "1",
-    "24"
+    "24",
+    "3^8",
+    "1"
    ],
    "answer": "1",
    "generated": true,
@@ -56,9 +56,9 @@
    "format": "mcq",
    "prompt": "What is the result of (x^3)^5 / (x^8)^2 in its simplest form ?",
    "options": [
-    "1/x",
-    "x",
     "x^-2",
+    "x",
+    "1/x",
     "x^31"
    ],
    "answer": "1/x",
@@ -72,10 +72,10 @@
    "format": "mcq",
    "prompt": "What is the result of x^2 x (x^5)^2 in its simplest form ?",
    "options": [
-    "x^9",
     "x^12",
-    "x^14",
-    "x^20"
+    "x^9",
+    "x^20",
+    "x^14"
    ],
    "answer": "x^12",
    "generated": true,
@@ -88,9 +88,9 @@
    "format": "mcq",
    "prompt": "What is the result of (-a^3 b)^2 in its simplest form ?",
    "options": [
-    "a^3 b^3",
     "-a^5 b^3",
     "a^6 b^2 (option 3)",
+    "a^3 b^3",
     "-a^6 b^2 (negative)"
    ],
    "answer": "a^6 b^2 (option 3)",
@@ -104,10 +104,10 @@
    "format": "mcq",
    "prompt": "If 2^x = 5 , what is the value of 8^x ?",
    "options": [
-    "125",
-    "32",
     "27",
-    "15"
+    "32",
+    "15",
+    "125"
    ],
    "answer": "125",
    "generated": true,
@@ -120,8 +120,8 @@
    "format": "mcq",
    "prompt": "What is the result of (3a^2 / 2b)^2 in its simplest form ?",
    "options": [
-    "9a^4 / 4b^3",
     "9a^4 / 4b^2",
+    "9a^4 / 4b^3",
     "3a^4 / 2b^2",
     "3a^4 / 2b^3"
    ],
@@ -516,10 +516,10 @@
    "format": "mcq",
    "prompt": "If 2^(x-3) = 1 , what is the value of x ?",
    "options": [
-    "0",
     "1",
-    "2",
-    "3"
+    "3",
+    "0",
+    "2"
    ],
    "answer": "3",
    "generated": true,
@@ -534,8 +534,8 @@
    "options": [
     "1",
     "2",
-    "3",
-    "4"
+    "4",
+    "3"
    ],
    "answer": "3",
    "generated": true,
@@ -548,9 +548,9 @@
    "format": "mcq",
    "prompt": "If 3^(-x) = 3 , what is the value of x ?",
    "options": [
-    "-3 (negative)",
     "-1 (negative)",
     "1 (option 3)",
+    "-3 (negative)",
     "3 (option 4)"
    ],
    "answer": "-1 (negative)",
@@ -564,8 +564,8 @@
    "format": "mcq",
    "prompt": "If 3^(x+2) = 3^(2x-1) , what is the value of x ?",
    "options": [
-    "2",
     "3",
+    "2",
     "4",
     "5"
    ],
@@ -580,10 +580,10 @@
    "format": "mcq",
    "prompt": "If 5^(x-1) = 3^(x-1) , what is the value of x ?",
    "options": [
-    "0",
     "1",
-    "3",
-    "5"
+    "0",
+    "5",
+    "3"
    ],
    "answer": "1",
    "generated": true,
@@ -598,8 +598,8 @@
    "options": [
     "2/3",
     "3/2",
-    "1/3",
-    "3"
+    "3",
+    "1/3"
    ],
    "answer": "3/2",
    "generated": true,
@@ -612,10 +612,10 @@
    "format": "mcq",
    "prompt": "If 5^(2x-1) = (1/5)^(-7) , what is the value of x ?",
    "options": [
-    "2",
-    "3",
     "4",
-    "5"
+    "2",
+    "5",
+    "3"
    ],
    "answer": "4",
    "generated": true,
@@ -628,10 +628,10 @@
    "format": "mcq",
    "prompt": "If 3^x + 3^x = 6 , what is the value of x ?",
    "options": [
-    "1",
-    "2",
+    "9",
     "3",
-    "9"
+    "2",
+    "1"
    ],
    "answer": "1",
    "generated": true,
@@ -734,10 +734,10 @@
    "format": "mcq",
    "prompt": "Which of the following is equal to (a^2)^4 × a^5 ?",
    "options": [
-    "a^11",
+    "a^30",
     "a^13",
-    "a^40",
-    "a^30"
+    "a^11",
+    "a^40"
    ],
    "answer": "a^13",
    "generated": true,
@@ -750,10 +750,10 @@
    "format": "mcq",
    "prompt": "If (3^x × 27^x) ÷ 81^x = 2^(-2x) , what is the value of X ?",
    "options": [
-    "0",
-    "1 (option 2)",
     "2",
-    "-1 (negative)"
+    "0",
+    "-1 (negative)",
+    "1 (option 2)"
    ],
    "answer": "0",
    "generated": true,
@@ -767,8 +767,8 @@
    "prompt": "If 3^x = b , which of the following is equal to 9^(x+1) ?",
    "options": [
     "27b^2",
-    "3b^2",
     "9b^2",
+    "3b^2",
     "3b"
    ],
    "answer": "9b^2",
@@ -782,10 +782,10 @@
    "format": "mcq",
    "prompt": "If 4^x = 8 , what is the value of X ?",
    "options": [
-    "1",
-    "2",
+    "3/2",
     "2/3",
-    "3/2"
+    "1",
+    "2"
    ],
    "answer": "3/2",
    "generated": true,
@@ -878,10 +878,10 @@
    "format": "mcq",
    "prompt": "What is the vertex of the curve of the function f , where f(x) = 2(x-3)^2 + 1 ?",
    "options": [
-    "(2 , 3)",
-    "(2 , 1)",
     "(-3 , 1) (negative)",
-    "(3 , 1) (option 4)"
+    "(3 , 1) (option 4)",
+    "(2 , 3)",
+    "(2 , 1)"
    ],
    "answer": "(3 , 1) (option 4)",
    "generated": true,
@@ -894,10 +894,10 @@
    "format": "mcq",
    "prompt": "If (h , k) is the vertex of the curve of the function f , where f(x) = 2x^2 - 8x + 7 , what is the value of h ?",
    "options": [
+    "8",
     "2",
     "4",
-    "6",
-    "8"
+    "6"
    ],
    "answer": "2",
    "generated": true,
@@ -911,9 +911,9 @@
    "prompt": "What is the point of intersection of the curve of the function f , where f(x) = x^2 - 3x - 5 with the y-axis ?",
    "options": [
     "(0 , -5) (negative)",
-    "(0 , -3) (negative)",
     "(0 , 3) (option 3)",
-    "(0 , 5) (option 4)"
+    "(0 , 5) (option 4)",
+    "(0 , -3) (negative)"
    ],
    "answer": "(0 , -5) (negative)",
    "generated": true,
@@ -926,9 +926,9 @@
    "format": "mcq",
    "prompt": "What is the minimum value of the function f , where f(x) = x^2 - 6x + 14 ?",
    "options": [
-    "-6",
-    "5",
     "9",
+    "5",
+    "-6",
     "14"
    ],
    "answer": "5",
@@ -943,9 +943,9 @@
    "prompt": "If the function f , where f(x) = (a+4)x^3 + x^2 - 5x + 6 is a quadratic function , what is the value of a ?",
    "options": [
     "-4",
-    "-5 (negative)",
     "5 (option 3)",
-    "6"
+    "6",
+    "-5 (negative)"
    ],
    "answer": "-4",
    "generated": true,
@@ -958,10 +958,10 @@
    "format": "mcq",
    "prompt": "If -2 is the x-coordinate of the vertex of the curve of the function f , where f(x) = ax^2 + 12x + 7 , what is the value of a ?",
    "options": [
-    "3 (option 1)",
     "2 (option 2)",
     "-2 (negative)",
-    "-3 (negative)"
+    "-3 (negative)",
+    "3 (option 1)"
    ],
    "answer": "3 (option 1)",
    "generated": true,
@@ -1074,10 +1074,10 @@
    "format": "mcq",
    "prompt": "What is the set of zeros of the function f , where f(x) = -3x ?",
    "options": [
+    "R - {0}",
     "{3} (option 1)",
     "{-3} (negative)",
-    "{0}",
-    "R - {0}"
+    "{0}"
    ],
    "answer": "{0}",
    "generated": true,
@@ -1090,10 +1090,10 @@
    "format": "mcq",
    "prompt": "What is the set of real zeros of the function p , where p(x) = x^2 + 25 ?",
    "options": [
-    "{5}",
-    "{5 , -5}",
     "{0}",
-    "the empty set"
+    "the empty set",
+    "{5 , -5}",
+    "{5}"
    ],
    "answer": "the empty set",
    "generated": true,
@@ -1106,10 +1106,10 @@
    "format": "mcq",
    "prompt": "Which of the following has the set of zeros {-2 , 0} ?",
    "options": [
-    "f(x) = x^2 - 2x (negative)",
-    "f(x) = x^3 + 8",
     "f(x) = x^2 + 2x (positive)",
-    "f(x) = x^2 - 4"
+    "f(x) = x^2 - 2x (negative)",
+    "f(x) = x^2 - 4",
+    "f(x) = x^3 + 8"
    ],
    "answer": "f(x) = x^2 + 2x (positive)",
    "generated": true,
@@ -1122,10 +1122,10 @@
    "format": "mcq",
    "prompt": "What is the set of zeros of the function g , where g(x) = 3 ?",
    "options": [
-    "{3}",
-    "{0}",
+    "R",
     "the empty set",
-    "R"
+    "{3}",
+    "{0}"
    ],
    "answer": "the empty set",
    "generated": true,
@@ -1140,8 +1140,8 @@
    "options": [
     "p(0) = 3 (option 1)",
     "p(0) = -3 (negative)",
-    "p(3) = 0 (option 3)",
-    "p(-3) = 0 (negative)"
+    "p(-3) = 0 (negative)",
+    "p(3) = 0 (option 3)"
    ],
    "answer": "p(-3) = 0 (negative)",
    "generated": true,
@@ -1156,8 +1156,8 @@
    "options": [
     "p(0) = 1 (option 1)",
     "p(0) = -1 (negative)",
-    "p(1) = 0 (option 3)",
-    "p(-1) = 0 (negative)"
+    "p(-1) = 0 (negative)",
+    "p(1) = 0 (option 3)"
    ],
    "answer": "p(1) = 0 (option 3)",
    "generated": true,
@@ -1170,10 +1170,10 @@
    "format": "mcq",
    "prompt": "If {-3 , 3} is the set of zeros of the function f , where f(x) = x^2 + k , what is the value of k ?",
    "options": [
-    "±3",
     "9 (option 2)",
-    "-9 (negative)",
-    "±9 (option 4)"
+    "±9 (option 4)",
+    "±3",
+    "-9 (negative)"
    ],
    "answer": "-9 (negative)",
    "generated": true,
@@ -1347,9 +1347,9 @@
    "prompt": "Which of the following values makes the algebraic fraction (x-1)/(x+2) undefined ?",
    "options": [
     "1 (option 1)",
-    "2 (option 2)",
     "-1 (negative)",
-    "-2 (negative)"
+    "-2 (negative)",
+    "2 (option 2)"
    ],
    "answer": "-2 (negative)",
    "generated": true,
@@ -1362,10 +1362,10 @@
    "format": "mcq",
    "prompt": "Which of the following values makes the function f , where f(x) = (x+3)/(x-2) , equal to zero ?",
    "options": [
-    "-3 (negative)",
+    "2 (option 4)",
     "3 (option 2)",
     "-2 (negative)",
-    "2 (option 4)"
+    "-3 (negative)"
    ],
    "answer": "-3 (negative)",
    "generated": true,
@@ -1378,10 +1378,10 @@
    "format": "mcq",
    "prompt": "What is the domain of the function g , where g(x) = (x^2 - x - 2)/(x^2 + 4) ?",
    "options": [
-    "R - {2} (negative)",
-    "R - {-2} (option 2)",
     "R - {-4}",
-    "R"
+    "R - {-2} (option 2)",
+    "R",
+    "R - {2} (negative)"
    ],
    "answer": "R",
    "generated": true,
@@ -1394,10 +1394,10 @@
    "format": "mcq",
    "prompt": "What is the domain of the function f , where f(x) = (x^2 - 25)/7 ?",
    "options": [
-    "R",
-    "{7}",
+    "{-5 , 5}",
     "R - {7}",
-    "{-5 , 5}"
+    "{7}",
+    "R"
    ],
    "answer": "R",
    "generated": true,
@@ -1410,9 +1410,9 @@
    "format": "mcq",
    "prompt": "What is the set of zeros of the function f , where f(x) = (x^2 - 2x)/(x^2 + 2x) ?",
    "options": [
-    "{0}",
     "{2} (option 2)",
     "{-2} (negative)",
+    "{0}",
     "{2 , 0}"
    ],
    "answer": "{2} (option 2)",
@@ -1426,8 +1426,8 @@
    "format": "mcq",
    "prompt": "If the domain of the function f , where f(x) = 2x/(x-a) , is equal to R - {-2} , what is the value of a ?",
    "options": [
-    "1 (option 1)",
     "-1 (negative)",
+    "1 (option 1)",
     "2 (option 3)",
     "-2 (negative)"
    ],
@@ -1443,9 +1443,9 @@
    "prompt": "If the set of zeros of the function f , where f(x) = (x^2 - x + a)/(x + 2) , is {3} , what is the value of a ?",
    "options": [
     "-6 (negative)",
-    "-2",
+    "6 (option 4)",
     "3",
-    "6 (option 4)"
+    "-2"
    ],
    "answer": "-6 (negative)",
    "generated": true,
@@ -1648,8 +1648,8 @@
    "format": "mcq",
    "prompt": "What is the common domain of the two functions f and g , if f(x) = 3/(x + 2) and g(x) = -1/(x - 2) ?",
    "options": [
-    "R - {2} (negative)",
     "R - {-2} (option 2)",
+    "R - {2} (negative)",
     "R - {-2 , 2}",
     "R"
    ],
@@ -1664,9 +1664,9 @@
    "format": "mcq",
    "prompt": "If f(x) = x/(x(x - 3)) and g(x) = 1/(x - 3) , which of the following sets expresses the set of values of x at which f(x) = g(x) ?",
    "options": [
+    "R - {0 , 3}",
     "R - {3}",
     "R - {0}",
-    "R - {0 , 3}",
     "R"
    ],
    "answer": "R - {0 , 3}",
@@ -1680,10 +1680,10 @@
    "format": "mcq",
    "prompt": "If f(x) = x/(x - k) and g(x) = -2/(x + 3) and the common domain of the two functions f and g is R - {-3} , what is the value of k ?",
    "options": [
-    "3 (option 1)",
-    "-3 (negative)",
     "0",
-    "-2"
+    "-2",
+    "3 (option 1)",
+    "-3 (negative)"
    ],
    "answer": "-3 (negative)",
    "generated": true,
@@ -1826,10 +1826,10 @@
    "format": "mcq",
    "prompt": "x/(x - 1) x (x^2 - 1)/x^2 = ......... ?",
    "options": [
-    "x/(x - 1) (negative)",
-    "(x - 1)/x (negative)",
     "x/(x + 1) (positive)",
-    "(x + 1)/x (positive)"
+    "(x - 1)/x (negative)",
+    "(x + 1)/x (positive)",
+    "x/(x - 1) (negative)"
    ],
    "answer": "(x + 1)/x (positive)",
    "generated": true,
@@ -1843,9 +1843,9 @@
    "prompt": "What is the domain of the function f where f(x) = (x - 2)/(x + 3) / (x/(x - 5)) ?",
    "options": [
     "R - {-3}",
-    "R - {2 , -3 , 0 , 5}",
     "R - {2 , -3 , 5}",
-    "R - {-3 , 5 , 0}"
+    "R - {-3 , 5 , 0}",
+    "R - {2 , -3 , 0 , 5}"
    ],
    "answer": "R - {-3 , 5 , 0}",
    "generated": true,
@@ -1858,10 +1858,10 @@
    "format": "mcq",
    "prompt": "If g(x) is the reciprocal of the function f where f(x) = (x - 5)/(x + 7) and g(k) = 3/2 , what is the value of k ?",
    "options": [
-    "2",
-    "3",
     "29 (option 3)",
-    "-29 (negative)"
+    "2",
+    "-29 (negative)",
+    "3"
    ],
    "answer": "29 (option 3)",
    "generated": true,
@@ -1874,10 +1874,10 @@
    "format": "mcq",
    "prompt": "If f(x) = 4/(3x) + 5/(3x) , then [f(x)]^-1 = ......... ?",
    "options": [
-    "3/x",
+    "x/6",
     "x/3",
-    "6/x",
-    "x/6"
+    "3/x",
+    "6/x"
    ],
    "answer": "x/3",
    "generated": true,
@@ -2130,9 +2130,9 @@
    "format": "mcq",
    "prompt": "What is the set of real zeros of the function f , where f(X) = X^2 + 4 ?",
    "options": [
-    "{-2} (negative)",
     "{2} (positive)",
     "{-2 , 2}",
+    "{-2} (negative)",
     "empty set"
    ],
    "answer": "empty set",
@@ -2146,10 +2146,10 @@
    "format": "mcq",
    "prompt": "What is the domain of the function f , where f(X) = (X^2 - 3X) ÷ (X^2 - 4X + 3) ?",
    "options": [
-    "R",
-    "R - {0 , 1 , 3}",
+    "R - {0 , 3}",
     "R - {1 , 3}",
-    "R - {0 , 3}"
+    "R",
+    "R - {0 , 1 , 3}"
    ],
    "answer": "R - {1 , 3}",
    "generated": true,
@@ -2163,8 +2163,8 @@
    "prompt": "What is the set of real zeros of the function f , where f(X) = (X^2 - X)/(X^2 - 1) × (X^2 + X)/X^2 ?",
    "options": [
     "empty set",
-    "R",
     "{0 , 1 , -3}",
+    "R",
     "{0 , 1}"
    ],
    "answer": "empty set",
@@ -2258,10 +2258,10 @@
    "format": "mcq",
    "prompt": "Two similar polygons , the ratio between the lengths of two corresponding sides is 2 : 3 , and the perimeter of the smaller polygon is 34 cm. What is the perimeter of the larger polygon ?",
    "options": [
+    "68 cm",
     "17 cm",
-    "34 cm",
     "51 cm",
-    "68 cm"
+    "34 cm"
    ],
    "answer": "51 cm",
    "generated": true,
@@ -2324,10 +2324,10 @@
    "format": "mcq",
    "prompt": "In the given figure DE is parallel to BC , DE = 4 cm , BC = 14 cm and the perimeter of triangle ABC is 49 cm. What is the perimeter of triangle AED ?",
    "options": [
+    "7 cm",
     "35 cm",
     "14 cm",
-    "24.5 cm",
-    "7 cm"
+    "24.5 cm"
    ],
    "answer": "14 cm",
    "generated": true,
@@ -2370,8 +2370,8 @@
    "format": "mcq",
    "prompt": "In two triangles, if two angles of one triangle are congruent with two angles of the other triangle, which case of similarity is used?",
    "options": [
-    "Case 1: Two angles (AA)",
     "Case 2: Three sides (SSS)",
+    "Case 1: Two angles (AA)",
     "Case 3: Two sides and the included angle (SAS)",
     "None of the cases"
    ],
@@ -2387,9 +2387,9 @@
    "prompt": "In two triangles, if the lengths of the corresponding sides are proportional, which case of similarity is used?",
    "options": [
     "Case 1: Two angles (AA)",
-    "Case 2: Three sides (SSS)",
+    "None of the cases",
     "Case 3: Two sides and the included angle (SAS)",
-    "None of the cases"
+    "Case 2: Three sides (SSS)"
    ],
    "answer": "Case 2: Three sides (SSS)",
    "generated": true,
@@ -2402,10 +2402,10 @@
    "format": "mcq",
    "prompt": "In two triangles, if an angle of one triangle is congruent to an angle of the other triangle and the lengths of the sides containing these two angles are proportional, which case of similarity is used?",
    "options": [
-    "Case 1: Two angles (AA)",
-    "Case 2: Three sides (SSS)",
     "Case 3: Two sides and the included angle (SAS)",
-    "None of the cases"
+    "Case 2: Three sides (SSS)",
+    "None of the cases",
+    "Case 1: Two angles (AA)"
    ],
    "answer": "Case 3: Two sides and the included angle (SAS)",
    "generated": true,
@@ -2418,10 +2418,10 @@
    "format": "mcq",
    "prompt": "In the two triangles of the lesson: AB // DC , AC intersects BD at E , AB = 6 cm , AE = 7.5 cm , DC = 4 cm and BD = 7 cm. What is the length of DE ?",
    "options": [
-    "2.8 cm",
-    "3.5 cm",
+    "5 cm",
     "4.2 cm",
-    "5 cm"
+    "2.8 cm",
+    "3.5 cm"
    ],
    "answer": "2.8 cm",
    "generated": true,
@@ -2446,8 +2446,8 @@
    "options": [
     "1 / 2",
     "2 / 1",
-    "3 / 2",
-    "1"
+    "1",
+    "3 / 2"
    ],
    "answer": "2 / 1",
    "generated": true,
@@ -2470,10 +2470,10 @@
    "format": "mcq",
    "prompt": "In triangle ABC , m(angle BAC) = 90 degree and AD is perpendicular to BC where D lies on BC . Which of the following relations is correct?",
    "options": [
-    "(AD)^2 = BD x DC",
-    "(AD)^2 = AB x AC",
+    "(AD)^2 = BC x DC",
     "(AD)^2 = BD + DC",
-    "(AD)^2 = BC x DC"
+    "(AD)^2 = AB x AC",
+    "(AD)^2 = BD x DC"
    ],
    "answer": "(AD)^2 = BD x DC",
    "generated": true,
@@ -2496,10 +2496,10 @@
    "format": "mcq",
    "prompt": "A vertical stick 2 m long casts a shadow 1.2 m long on the ground , and at the same time a palm tree casts a shadow 3.6 m long. What is the height of the palm tree ?",
    "options": [
-    "2.4 m",
     "4.5 m",
+    "7.2 m",
     "6 m",
-    "7.2 m"
+    "2.4 m"
    ],
    "answer": "6 m",
    "generated": true,
@@ -2512,10 +2512,10 @@
    "format": "mcq",
    "prompt": "What is the image of the point P(-1 , 3) under a dilation with center at the origin and dilation factor 4 ?",
    "options": [
+    "(-4 , 3)",
     "(3 , 7)",
-    "(-4 , 7)",
     "(-4 , 12)",
-    "(-4 , 3)"
+    "(-4 , 7)"
    ],
    "answer": "(-4 , 12)",
    "generated": true,
@@ -2528,10 +2528,10 @@
    "format": "mcq",
    "prompt": "What ratio expresses the dilation factor of a dilation with center O mapping the point A(6 , -2) to the point B(3 , -1) ?",
    "options": [
-    "2",
-    "3",
     "1/2",
-    "1/3"
+    "3",
+    "1/3",
+    "2"
    ],
    "answer": "1/2",
    "generated": true,
@@ -2544,10 +2544,10 @@
    "format": "mcq",
    "prompt": "If A' is the image of A under a dilation with center at the origin and dilation factor 3/4 , what is the dilation factor that makes A the image of A' with center at the origin ?",
    "options": [
-    "3/4",
-    "4/3",
     "3/7",
-    "4/7"
+    "3/4",
+    "4/7",
+    "4/3"
    ],
    "answer": "4/3",
    "generated": true,
@@ -2560,10 +2560,10 @@
    "format": "mcq",
    "prompt": "Under a dilation with center C , the point Q maps to the point Q' where CQ = 5 cm and CQ' = 15 cm. What is the dilation factor ?",
    "options": [
+    "15",
     "1/3",
-    "3",
     "5",
-    "15"
+    "3"
    ],
    "answer": "3",
    "generated": true,
@@ -2622,10 +2622,10 @@
    "format": "mcq",
    "prompt": "Triangle ABC has vertices A(1 , 3) , B(2 , -1) , C(5 , 0). What is the image of the point B under a dilation with center O and dilation factor 2 ?",
    "options": [
-    "(4 , -2)",
     "(2 , -1)",
     "(3 , -2)",
-    "(1 , -2)"
+    "(1 , -2)",
+    "(4 , -2)"
    ],
    "answer": "(4 , -2)",
    "generated": true,
@@ -2639,8 +2639,8 @@
    "prompt": "The point A(-3 , 6) is dilated with center O and dilation factor 1/3 . What is the image of A ?",
    "options": [
     "(-1 , 2)",
-    "(-1 , 6)",
     "(-9 , 18)",
+    "(-1 , 6)",
     "(-3 , 2)"
    ],
    "answer": "(-1 , 2)",
@@ -2654,10 +2654,10 @@
    "format": "mcq",
    "prompt": "If sin theta = 1/2 and cos theta = sqrt(3)/2 , what is the value of tan theta ?",
    "options": [
-    "1",
     "sqrt(3)/2",
+    "2/sqrt(3)",
     "1/sqrt(3)",
-    "2/sqrt(3)"
+    "1"
    ],
    "answer": "1/sqrt(3)",
    "generated": true,
@@ -2670,8 +2670,8 @@
    "format": "mcq",
    "prompt": "If A and B are the measures of two complementary angles and sin A = 12/13 , what is the value of cos B ?",
    "options": [
-    "12/13",
     "5/13",
+    "12/13",
     "5/12",
     "13/12"
    ],
@@ -2686,10 +2686,10 @@
    "format": "mcq",
    "prompt": "Triangle ABC is right-angled at B , and 26 AB = 10 AC. What is the value of tan C ?",
    "options": [
-    "12/5",
-    "5/12",
+    "5/13",
     "12/13",
-    "5/13"
+    "12/5",
+    "5/12"
    ],
    "answer": "5/12",
    "generated": true,
@@ -2722,10 +2722,10 @@
    "format": "mcq",
    "prompt": "In triangle ABC , m(angle B) = 90 degree , AB = 12 cm and BC = 5 cm. What is cos theta where theta is the angle at A ?",
    "options": [
-    "12/13",
-    "5/13",
+    "12/5",
     "5/12",
-    "12/5"
+    "5/13",
+    "12/13"
    ],
    "answer": "12/13",
    "generated": true,
@@ -2750,8 +2750,8 @@
    "options": [
     "1/4",
     "1/2",
-    "3/4",
-    "1"
+    "1",
+    "3/4"
    ],
    "answer": "1/4",
    "generated": true,
@@ -2774,10 +2774,10 @@
    "format": "mcq",
    "prompt": "In a right-angled triangle , the ratio between the lengths of its two legs is 3 : 4 and the length of its hypotenuse is 20 cm. What is the length of the shorter leg ?",
    "options": [
-    "9 cm",
-    "12 cm",
     "16 cm",
-    "20 cm"
+    "9 cm",
+    "20 cm",
+    "12 cm"
    ],
    "answer": "12 cm",
    "generated": true,
@@ -2790,10 +2790,10 @@
    "format": "mcq",
    "prompt": "If sin 40° = cos y , where y is the measure of an acute angle , what is the value of y ?",
    "options": [
-    "30°",
-    "40°",
     "50°",
-    "60°"
+    "60°",
+    "30°",
+    "40°"
    ],
    "answer": "50°",
    "generated": true,
@@ -2806,10 +2806,10 @@
    "format": "mcq",
    "prompt": "What is the value of (sin 30°)^2 + (cos 30°)^2 ?",
    "options": [
-    "sin 60°",
+    "cos 60°",
     "sin 45°",
-    "tan 45°",
-    "cos 60°"
+    "sin 60°",
+    "tan 45°"
    ],
    "answer": "tan 45°",
    "generated": true,
@@ -2822,10 +2822,10 @@
    "format": "mcq",
    "prompt": "If ABC is an isosceles right-angled triangle at C , what is the value of tan B ?",
    "options": [
-    "1",
-    "2",
     "1/2",
-    "1/sqrt(3)"
+    "1",
+    "1/sqrt(3)",
+    "2"
    ],
    "answer": "1",
    "generated": true,
@@ -2838,10 +2838,10 @@
    "format": "mcq",
    "prompt": "In an acute-angled triangle ABC , if m(angle A) = 70° and cos B = sin B , what is m(angle C) ?",
    "options": [
-    "65°",
     "70°",
-    "40°",
-    "30°"
+    "30°",
+    "65°",
+    "40°"
    ],
    "answer": "65°",
    "generated": true,
@@ -2854,10 +2854,10 @@
    "format": "mcq",
    "prompt": "If theta is an acute angle and sin(theta - 10°) = 1/sqrt(2) , what is the value of theta ?",
    "options": [
-    "65°",
-    "55°",
     "45°",
-    "35°"
+    "35°",
+    "55°",
+    "65°"
    ],
    "answer": "55°",
    "generated": true,
@@ -2871,9 +2871,9 @@
    "prompt": "If sin 4 theta = sqrt(3)/2 , where 4 theta is an acute angle , what is the value of theta ?",
    "options": [
     "15°",
-    "30°",
+    "60°",
     "45°",
-    "60°"
+    "30°"
    ],
    "answer": "15°",
    "generated": true,
@@ -2926,10 +2926,10 @@
    "format": "mcq",
    "prompt": "What is the slope of the straight line whose inclination angle measures 60° ?",
    "options": [
-    "sqrt(3)/2",
     "1/2",
-    "sqrt(3)",
-    "sqrt(3)/3"
+    "sqrt(3)/3",
+    "sqrt(3)/2",
+    "sqrt(3)"
    ],
    "answer": "sqrt(3)",
    "generated": true,
@@ -2952,8 +2952,8 @@
    "format": "mcq",
    "prompt": "The straight line l1 passes through the two points (7 , 5) and (6 , -1) , and the straight line l2 passes through the two points (-4 , 4) and (2 , 3). Which of the following statements is correct ?",
    "options": [
-    "l1 // l2",
     "l1 perpendicular to l2",
+    "l1 // l2",
     "l1 and l2 intersect and they are not perpendicular"
    ],
    "answer": "l1 perpendicular to l2",
@@ -3314,8 +3314,8 @@
    "options": [
     "30°",
     "45°",
-    "60°",
-    "75°"
+    "75°",
+    "60°"
    ],
    "answer": "60°",
    "generated": true,
@@ -3328,8 +3328,8 @@
    "format": "mcq",
    "prompt": "What is the dilation factor of the dilation with center at the origin O and mapping P (-3 , 6) to P' (-2 , 4) ?",
    "options": [
-    "1/3",
     "2",
+    "1/3",
     "2/3",
     "3/2"
    ],
@@ -3445,8 +3445,8 @@
    "prompt": "Which of the following is not a measure of dispersion ?",
    "options": [
     "Range",
-    "Interquartile range",
     "Median",
+    "Interquartile range",
     "Standard deviation"
    ],
    "answer": "Median",
@@ -3461,8 +3461,8 @@
    "prompt": "The staff of the Grand Egyptian Museum recorded the number of visitors , in thousands , over several days : first 19 , second 17 , third 11 , fourth 18 , fifth 22 , sixth 23 , seventh 15 . What is the range of the number of visitors during these days ?",
    "options": [
     "12",
-    "15",
     "12000",
+    "15",
     "15000"
    ],
    "answer": "12",
@@ -3477,9 +3477,9 @@
    "prompt": "If the interquartile range is 8.5 and the lower quartile is 29 , what is the upper quartile ?",
    "options": [
     "12",
+    "41.5",
     "21.5",
-    "37.5",
-    "41.5"
+    "37.5"
    ],
    "answer": "37.5",
    "generated": true,
@@ -3492,10 +3492,10 @@
    "format": "mcq",
    "prompt": "If Σ(X - X̄)^2 = 36 for a set of 9 values , what is the value of σ ?",
    "options": [
-    "16",
-    "8",
     "4",
-    "2"
+    "2",
+    "8",
+    "16"
    ],
    "answer": "2",
    "generated": true,
@@ -3510,8 +3510,8 @@
    "options": [
     "0",
     "4",
-    "8",
-    "16"
+    "16",
+    "8"
    ],
    "answer": "0",
    "generated": true,
@@ -3524,10 +3524,10 @@
    "format": "mcq",
    "prompt": "In the given stem-and-leaf plot : stems 35 with leaves 2 , 3 ; 36 with leaves 4 , 6 , 7 , 8 ; m with leaves 8 , 9 , 9 ; 38 with leaves 0 , 1 , 5 ; 39 with leaves 4 , k ( key : 36 | 4 means 36.4 ) . If the range is 4.6 , what is the value of k + m ?",
    "options": [
-    "8",
-    "37",
+    "37.8",
     "45",
-    "37.8"
+    "37",
+    "8"
    ],
    "answer": "45",
    "generated": true,
@@ -3540,10 +3540,10 @@
    "format": "mcq",
    "prompt": "If the range of the values 55 , 61 , 56 , 59 , a , 54 is equal to 9 , which of the following could be a value of a ?",
    "options": [
-    "64",
     "62",
-    "56",
-    "52"
+    "64",
+    "52",
+    "56"
    ],
    "answer": "52",
    "generated": true,
@@ -3662,10 +3662,10 @@
    "format": "mcq",
    "prompt": "If the standard deviation of the data set 7X , 4X , 5X , 6X , 3X , where X is a positive integer , is equal to 4√2 , what is the value of X ?",
    "options": [
-    "1",
     "2",
     "3",
-    "4"
+    "4",
+    "1"
    ],
    "answer": "4",
    "generated": true,
@@ -3678,10 +3678,10 @@
    "format": "mcq",
    "prompt": "If the standard deviation of seven consecutive positive numbers is equal to √k ÷ 3 , what is the value of k ?",
    "options": [
-    "14",
+    "42",
     "21",
     "36",
-    "42"
+    "14"
    ],
    "answer": "36",
    "generated": true,
@@ -3694,10 +3694,10 @@
    "format": "mcq",
    "prompt": "From the given stem-and-leaf plot : stems 26 with leaves 1 , 4 ; 27 with leaves 4 , 6 , 7 ; 28 with leaves 7 , 8 , 9 ; 29 with leaves 2 , 3 ( key : 27 | 6 means 27.6 ) , what is the value of the range ?",
    "options": [
-    "3.6",
     "3.4",
+    "3",
     "3.2",
-    "3"
+    "3.6"
    ],
    "answer": "3.2",
    "generated": true,
@@ -3710,10 +3710,10 @@
    "format": "mcq",
    "prompt": "If the range of the values 7 - 3k , 7 + 6k , 7 - k , 7 + k is equal to 18 , where k is a positive integer , what is the value of k ?",
    "options": [
-    "1",
-    "2",
     "3",
-    "4"
+    "4",
+    "2",
+    "1"
    ],
    "answer": "2",
    "generated": true,
@@ -3726,10 +3726,10 @@
    "format": "mcq",
    "prompt": "What is the standard deviation of five consecutive integers if the smallest one is 3 ?",
    "options": [
+    "1",
     "√3",
     "√2 (root)",
-    "2 (option 3)",
-    "1"
+    "2 (option 3)"
    ],
    "answer": "√2 (root)",
    "generated": true,
@@ -3742,10 +3742,10 @@
    "format": "mcq",
    "prompt": "Which of the following sets of values has the greatest standard deviation ?",
    "options": [
+    "16 , 20 , 6 , 2",
     "10 , 7 , 9 , 8",
-    "5 , 5 , 5 , 5",
     "6 , 5 , 4 , 3",
-    "16 , 20 , 6 , 2"
+    "5 , 5 , 5 , 5"
    ],
    "answer": "16 , 20 , 6 , 2",
    "generated": true,
@@ -3828,8 +3828,8 @@
    "format": "mcq",
    "prompt": "What is the equation of the axis of symmetry of the quadratic function f where f(X) = (X - 3)^2 + 1 ?",
    "options": [
-    "X = 1",
     "Y = 1",
+    "X = 1",
     "X = 3",
     "Y = 3"
    ],
@@ -3845,9 +3845,9 @@
    "prompt": "What is the image of the point (-3 , 6) under a dilation with center at the origin and a dilation factor 3 ?",
    "options": [
     "(-1 , 2)",
+    "(-9 , 18)",
     "(-9 , 6)",
-    "(-3 , 2)",
-    "(-9 , 18)"
+    "(-3 , 2)"
    ],
    "answer": "(-9 , 18)",
    "generated": true,
@@ -3860,10 +3860,10 @@
    "format": "mcq",
    "prompt": "What is the set of real zeros of the function f , where f(X) = (X^2 - 4) ÷ (X^2 - 5X + 6) ?",
    "options": [
-    "{2 , 3}",
     "{-2 , 2}",
-    "{-2}",
-    "{3}"
+    "{2 , 3}",
+    "{3}",
+    "{-2}"
    ],
    "answer": "{-2}",
    "generated": true,
@@ -3877,9 +3877,9 @@
    "prompt": "What is the standard form of the equation of the straight line whose angle of inclination is of measure 45° , and its Y-intercept is 3 ?",
    "options": [
     "X - Y = -3 (negative)",
+    "X + Y = 3 (positive)",
     "X + Y = -3 (option 2)",
-    "X - Y = 3 (option 3)",
-    "X + Y = 3 (positive)"
+    "X - Y = 3 (option 3)"
    ],
    "answer": "X - Y = -3 (negative)",
    "generated": true,
@@ -3892,10 +3892,10 @@
    "format": "mcq",
    "prompt": "If 2 sin θ = tan θ , where θ is the measure of an acute angle , what is the value of θ ?",
    "options": [
-    "60°",
-    "45°",
     "30°",
-    "15°"
+    "15°",
+    "45°",
+    "60°"
    ],
    "answer": "60°",
    "generated": true,
@@ -3908,9 +3908,9 @@
    "format": "mcq",
    "prompt": "What is the slope of the perpendicular to the straight line whose equation is X = 3Y + 1 ?",
    "options": [
+    "-1/3 (negative)",
     "-3 (negative)",
     "3 (option 2)",
-    "-1/3 (negative)",
     "1/3 (option 4)"
    ],
    "answer": "-3 (negative)",
@@ -3924,10 +3924,10 @@
    "format": "mcq",
    "prompt": "What is the interquartile range of the data represented by the given stem-and-leaf plot : stems 3 with leaves 1 , 2 , 3 ; 4 with leaves 5 , 5 , 7 , 8 ; 5 with leaves 1 , 3 , 4 ; 6 with leaves 7 ( key : 3 | 1 means 3.1 ) ?",
    "options": [
-    "36 (option 1)",
     "3.6 (option 2)",
+    "2",
     "4.7",
-    "2"
+    "36 (option 1)"
    ],
    "answer": "2",
    "generated": true,

@@ -8,9 +8,9 @@
    "format": "mcq",
    "prompt": "La mécanique est la branche de la physique qui étudie :",
    "options": [
+    "la lumière seulement",
     "le mouvement et l'équilibre des corps",
-    "la composition des acides",
-    "la lumière seulement"
+    "la composition des acides"
    ],
    "answer": "le mouvement et l'équilibre des corps",
    "generated": true,
@@ -23,8 +23,8 @@
    "format": "mcq",
    "prompt": "La statique étudie :",
    "options": [
-    "l'équilibre des corps",
     "le mouvement des corps",
+    "l'équilibre des corps",
     "les gaz"
    ],
    "answer": "l'équilibre des corps",
@@ -48,8 +48,8 @@
    "format": "mcq",
    "prompt": "La mécanique est une branche de :",
    "options": [
-    "la physique",
     "la chimie",
+    "la physique",
     "la biologie"
    ],
    "answer": "la physique",
@@ -64,8 +64,8 @@
    "prompt": "La cinématique étudie :",
    "options": [
     "le mouvement sans ses causes",
-    "l'équilibre des corps",
-    "les forces seulement"
+    "les forces seulement",
+    "l'équilibre des corps"
    ],
    "answer": "le mouvement sans ses causes",
    "generated": true,
@@ -78,9 +78,9 @@
    "format": "mcq",
    "prompt": "La dynamique étudie :",
    "options": [
+    "les gaz parfaits",
     "le mouvement et ses causes",
-    "l'équilibre seulement",
-    "les gaz parfaits"
+    "l'équilibre seulement"
    ],
    "answer": "le mouvement et ses causes",
    "generated": true,
@@ -105,8 +105,8 @@
    "prompt": "La mécanique fait partie des sciences :",
    "options": [
     "physiques",
-    "biologiques",
-    "économiques"
+    "économiques",
+    "biologiques"
    ],
    "answer": "physiques",
    "generated": true,
@@ -119,9 +119,9 @@
    "format": "mcq",
    "prompt": "L'unité de la force dans le SI est :",
    "options": [
-    "le newton",
+    "le mètre",
     "le kilogramme",
-    "le mètre"
+    "le newton"
    ],
    "answer": "le newton",
    "generated": true,
@@ -134,9 +134,9 @@
    "format": "mcq",
    "prompt": "Une force est caractérisée par :",
    "options": [
+    "longueur et temps",
     "point d'application, direction, sens et intensité",
-    "masse et volume",
-    "longueur et temps"
+    "masse et volume"
    ],
    "answer": "point d'application, direction, sens et intensité",
    "generated": true,
@@ -184,9 +184,9 @@
    "format": "mcq",
    "prompt": "Une force de 5 N est représentée par un vecteur dont la longueur dépend de :",
    "options": [
-    "l'échelle choisie",
     "la masse du corps",
-    "la température"
+    "la température",
+    "l'échelle choisie"
    ],
    "answer": "l'échelle choisie",
    "generated": true,
@@ -209,9 +209,9 @@
    "format": "mcq",
    "prompt": "Deux forces sont égales si elles ont :",
    "options": [
-    "même direction, même sens et même intensité",
+    "même point d'application seulement",
     "même intensité seulement",
-    "même point d'application seulement"
+    "même direction, même sens et même intensité"
    ],
    "answer": "même direction, même sens et même intensité",
    "generated": true,
@@ -274,10 +274,10 @@
    "format": "mcq",
    "prompt": "L'intensité de la résultante des deux forces d'intensité 3 et 5 Newton et la mesure de leur angle est 60°, est égale à :",
    "options": [
-    "2 Newton",
-    "6 Newton",
+    "8 Newton",
     "7 Newton",
-    "8 Newton"
+    "6 Newton",
+    "2 Newton"
    ],
    "answer": "7 Newton",
    "generated": true,
@@ -290,8 +290,8 @@
    "format": "mcq",
    "prompt": "Si deux forces d'intensités 3 et 4 Newton ont une résultante d'intensité 5 Newton alors la mesure de l'angle de deux forces est égale à :",
    "options": [
-    "30°",
     "45°",
+    "30°",
     "60°",
     "90°"
    ],
@@ -322,9 +322,9 @@
    "format": "mcq",
    "prompt": "Si deux forces d'intensités 3 et F Newton, la mesure de l'angle de leurs directions est de 120° et si leur résultante est orthogonale à la première force alors la valeur de F en Newton est égale à :",
    "options": [
-    "1,5",
-    "3",
     "3 racine de 3",
+    "3",
+    "1,5",
     "6"
    ],
    "answer": "6",
@@ -338,10 +338,10 @@
    "format": "mcq",
    "prompt": "Si deux forces d'intensités 6 et 8 Newton sont orthogonales, alors le sinus de l'angle que fait leur résultante avec la première force est égal à :",
    "options": [
-    "3/5",
+    "4/3",
     "4/5",
-    "3/4",
-    "4/3"
+    "3/5",
+    "3/4"
    ],
    "answer": "4/5",
    "generated": true,
@@ -475,8 +475,8 @@
    "prompt": "La composante d'une force F sur l'axe des x s'écrit :",
    "options": [
     "Fx = F cos θ",
-    "Fx = F sin θ",
-    "Fx = F tan θ"
+    "Fx = F tan θ",
+    "Fx = F sin θ"
    ],
    "answer": "Fx = F cos θ",
    "generated": true,
@@ -524,9 +524,9 @@
    "format": "mcq",
    "prompt": "Si θ = 90°, la composante Fx est :",
    "options": [
+    "égale à F/2",
     "nulle",
-    "égale à F",
-    "égale à F/2"
+    "égale à F"
    ],
    "answer": "nulle",
    "generated": true,
@@ -549,9 +549,9 @@
    "format": "mcq",
    "prompt": "La somme vectorielle des composantes d'une force redonne :",
    "options": [
-    "la force elle-même",
     "une force nulle",
-    "le double de la force"
+    "le double de la force",
+    "la force elle-même"
    ],
    "answer": "la force elle-même",
    "generated": true,
@@ -705,8 +705,8 @@
    "prompt": "La résultante de deux forces de même sens a pour intensité :",
    "options": [
     "F1 + F2",
-    "Aucune de ces réponses",
-    "√(F1² + F2²)"
+    "√(F1² + F2²)",
+    "Aucune de ces réponses"
    ],
    "answer": "F1 + F2",
    "generated": true,
@@ -779,9 +779,9 @@
    "format": "mcq",
    "prompt": "Si deux forces de même sens valent chacune 5 N, la résultante vaut :",
    "options": [
-    "10 N",
+    "5 N",
     "0 N",
-    "5 N"
+    "10 N"
    ],
    "answer": "10 N",
    "generated": true,
@@ -794,9 +794,9 @@
    "format": "mcq",
    "prompt": "La résultante de deux forces concourantes est :",
    "options": [
+    "toujours horizontale",
     "une force unique qui remplace leur effet",
-    "toujours nulle",
-    "toujours horizontale"
+    "toujours nulle"
    ],
    "answer": "une force unique qui remplace leur effet",
    "generated": true,
@@ -924,9 +924,9 @@
    "format": "mcq",
    "prompt": "Trois forces concourantes équilibrent une particule ; leur résultante est :",
    "options": [
+    "égale à la somme",
     "nulle",
-    "égale à la plus grande",
-    "égale à la somme"
+    "égale à la plus grande"
    ],
    "answer": "nulle",
    "generated": true,
@@ -939,8 +939,8 @@
    "format": "mcq",
    "prompt": "L'équilibre d'une particule exige que les forces soient :",
    "options": [
-    "coplanaires et concourantes",
     "parallèles seulement",
+    "coplanaires et concourantes",
     "verticales seulement"
    ],
    "answer": "coplanaires et concourantes",
@@ -964,9 +964,9 @@
    "format": "mcq",
    "prompt": "Un corps suspendu à un fil est en équilibre sous l'action de :",
    "options": [
-    "son poids et la tension du fil",
+    "la tension seulement",
     "son poids seulement",
-    "la tension seulement"
+    "son poids et la tension du fil"
    ],
    "answer": "son poids et la tension du fil",
    "generated": true,
@@ -989,9 +989,9 @@
    "format": "mcq",
    "prompt": "Si trois forces équilibrent une particule, l'une d'elles est :",
    "options": [
+    "perpendiculaire aux deux autres",
     "opposée à la résultante des deux autres",
-    "égale à la somme des deux autres",
-    "perpendiculaire aux deux autres"
+    "égale à la somme des deux autres"
    ],
    "answer": "opposée à la résultante des deux autres",
    "generated": true,
@@ -1165,8 +1165,8 @@
    "prompt": "Sur un plan horizontal, la réaction normale N est :",
    "options": [
     "égale au poids P",
-    "égale à zéro",
-    "égale à la force de frottement"
+    "égale à la force de frottement",
+    "égale à zéro"
    ],
    "answer": "égale au poids P",
    "generated": true,
@@ -1180,8 +1180,8 @@
    "prompt": "La force de frottement s'écrit :",
    "options": [
     "f = μ N",
-    "f = N / μ",
-    "Aucune de ces réponses"
+    "Aucune de ces réponses",
+    "f = N / μ"
    ],
    "answer": "f = μ N",
    "generated": true,
@@ -1204,8 +1204,8 @@
    "format": "mcq",
    "prompt": "Le coefficient de frottement μ est :",
    "options": [
-    "sans unité",
     "en newton",
+    "sans unité",
     "en mètre"
    ],
    "answer": "sans unité",
@@ -1229,9 +1229,9 @@
    "format": "mcq",
    "prompt": "La réaction du plan sur un corps est :",
    "options": [
+    "inclinée à 45°",
     "perpendiculaire au plan",
-    "parallèle au plan",
-    "inclinée à 45°"
+    "parallèle au plan"
    ],
    "answer": "perpendiculaire au plan",
    "generated": true,
@@ -1254,8 +1254,8 @@
    "format": "mcq",
    "prompt": "La force de frottement s'oppose :",
    "options": [
-    "au mouvement du corps",
     "au poids",
+    "au mouvement du corps",
     "à la réaction normale"
    ],
    "answer": "au mouvement du corps",
@@ -1394,9 +1394,9 @@
    "format": "mcq",
    "prompt": "Sur un plan incliné d'angle α, la réaction normale est :",
    "options": [
-    "P cos α",
     "P sin α",
-    "P"
+    "P",
+    "P cos α"
    ],
    "answer": "P cos α",
    "generated": true,
@@ -1429,9 +1429,9 @@
    "format": "mcq",
    "prompt": "Quand α augmente, la composante du poids parallèle au plan :",
    "options": [
-    "augmente",
+    "reste constante",
     "diminue",
-    "reste constante"
+    "augmente"
    ],
    "answer": "augmente",
    "generated": true,
@@ -1444,9 +1444,9 @@
    "format": "mcq",
    "prompt": "Quand α = 0°, la composante parallèle au plan est :",
    "options": [
-    "nulle",
+    "égale à P/2",
     "égale à P",
-    "égale à P/2"
+    "nulle"
    ],
    "answer": "nulle",
    "generated": true,
@@ -1469,9 +1469,9 @@
    "format": "mcq",
    "prompt": "L'équilibre sur un plan incliné sans frottement est possible si :",
    "options": [
-    "une force extérieure compense P sin α",
+    "le poids est nul",
     "α = 0° seulement",
-    "le poids est nul"
+    "une force extérieure compense P sin α"
    ],
    "answer": "une force extérieure compense P sin α",
    "generated": true,
@@ -1568,10 +1568,10 @@
    "format": "mcq",
    "prompt": "Dans la figure ci-contre : si le corps est sur le point de se glisser vers le bas, alors la force de frottement limite est égale à :",
    "options": [
-    "3",
-    "2 racine de 3",
+    "9",
     "3 racine de 3",
-    "9"
+    "2 racine de 3",
+    "3"
    ],
    "answer": "3",
    "generated": true,
@@ -1584,10 +1584,10 @@
    "format": "mcq",
    "prompt": "Dans la figure ci-contre : le corps est sur le point de se glisser vers le bas du plan, alors la mesure de l'angle de frottement statique est égale à :",
    "options": [
-    "36,87°",
+    "53,13°",
     "41,41°",
     "48,59°",
-    "53,13°"
+    "36,87°"
    ],
    "answer": "36,87°",
    "generated": true,
@@ -1600,10 +1600,10 @@
    "format": "mcq",
    "prompt": "Dans la figure ci-contre : le corps est sur le point de se glisser vers le bas du plan, alors la mesure de l'angle d'inclinaison du plan est égale à :",
    "options": [
-    "14,04°",
+    "75,87°",
     "14,48°",
     "75,52°",
-    "75,87°"
+    "14,04°"
    ],
    "answer": "14,04°",
    "generated": true,
@@ -1676,9 +1676,9 @@
    "format": "mcq",
    "prompt": "Un plan est déterminé par :",
    "options": [
+    "un point",
     "trois points non alignés",
-    "deux points",
-    "un point"
+    "deux points"
    ],
    "answer": "trois points non alignés",
    "generated": true,
@@ -1692,8 +1692,8 @@
    "prompt": "Deux droites de l'espace sont dites parallèles si :",
    "options": [
     "elles sont coplanaires et ne se coupent pas",
-    "elles ne se coupent pas",
-    "elles sont perpendiculaires"
+    "elles sont perpendiculaires",
+    "elles ne se coupent pas"
    ],
    "answer": "elles sont coplanaires et ne se coupent pas",
    "generated": true,
@@ -1707,8 +1707,8 @@
    "prompt": "Si une droite est orthogonale à deux droites sécantes d'un plan, alors elle est :",
    "options": [
     "perpendiculaire à ce plan",
-    "parallèle à ce plan",
-    "incluse dans ce plan"
+    "incluse dans ce plan",
+    "parallèle à ce plan"
    ],
    "answer": "perpendiculaire à ce plan",
    "generated": true,
@@ -1722,8 +1722,8 @@
    "prompt": "Deux plans sont parallèles si :",
    "options": [
     "ils n'ont aucun point commun",
-    "ils se coupent selon une droite",
-    "ils ont un point commun"
+    "ils ont un point commun",
+    "ils se coupent selon une droite"
    ],
    "answer": "ils n'ont aucun point commun",
    "generated": true,
@@ -1746,8 +1746,8 @@
    "format": "mcq",
    "prompt": "Une droite et un plan sont parallèles si :",
    "options": [
-    "ils n'ont aucun point commun",
     "ils ont un point commun",
+    "ils n'ont aucun point commun",
     "ils sont perpendiculaires"
    ],
    "answer": "ils n'ont aucun point commun",
@@ -1771,9 +1771,9 @@
    "format": "mcq",
    "prompt": "Si deux plans sont parallèles, toute droite de l'un est :",
    "options": [
-    "parallèle à l'autre plan",
+    "sécante avec l'autre plan",
     "perpendiculaire à l'autre plan",
-    "sécante avec l'autre plan"
+    "parallèle à l'autre plan"
    ],
    "answer": "parallèle à l'autre plan",
    "generated": true,
@@ -1920,10 +1920,10 @@
    "format": "mcq",
    "prompt": "Quatre points non coplanaires :",
    "options": [
+    "ne déterminent pas un plan",
     "déterminent deux plans",
-    "déterminent trois plans",
     "déterminent quatre plans",
-    "ne déterminent pas un plan"
+    "déterminent trois plans"
    ],
    "answer": "ne déterminent pas un plan",
    "generated": true,
@@ -1936,10 +1936,10 @@
    "format": "mcq",
    "prompt": "Si deux plans ont deux points A et B en commun, alors ils :",
    "options": [
-    "sont confondus",
-    "sont sécants en AB",
+    "ont un troisième point n'appartenant pas à AB",
     "sont sécants en une droite parallèle à AB",
-    "ont un troisième point n'appartenant pas à AB"
+    "sont sécants en AB",
+    "sont confondus"
    ],
    "answer": "sont sécants en AB",
    "generated": true,
@@ -1952,10 +1952,10 @@
    "format": "mcq",
    "prompt": "Les droites L1 et L2 sont parallèles si :",
    "options": [
-    "L1 ∩ L2 = l'ensemble vide",
+    "L1 ∩ L2 = l'ensemble vide et L1, L2 ne sont pas inclus dans un même plan",
     "L1 et L2 sont inclus dans un même plan",
     "L1 ∩ L2 = l'ensemble vide et L1, L2 sont inclus dans un même plan",
-    "L1 ∩ L2 = l'ensemble vide et L1, L2 ne sont pas inclus dans un même plan"
+    "L1 ∩ L2 = l'ensemble vide"
    ],
    "answer": "L1 ∩ L2 = l'ensemble vide et L1, L2 sont inclus dans un même plan",
    "generated": true,
@@ -1968,9 +1968,9 @@
    "format": "mcq",
    "prompt": "Deux droites sont non coplanaires si elles :",
    "options": [
-    "ne sont pas parallèles",
-    "ne sont pas confondues",
     "ne sont pas incluses dans un même plan",
+    "ne sont pas confondues",
+    "ne sont pas parallèles",
     "sont incluses dans un même plan"
    ],
    "answer": "ne sont pas incluses dans un même plan",
@@ -2050,8 +2050,8 @@
    "prompt": "Un cône de révolution a pour base :",
    "options": [
     "un cercle",
-    "un carré",
-    "un triangle"
+    "un triangle",
+    "un carré"
    ],
    "answer": "un cercle",
    "generated": true,
@@ -2064,9 +2064,9 @@
    "format": "mcq",
    "prompt": "La hauteur d'une pyramide est :",
    "options": [
+    "le périmètre de la base",
     "la distance du sommet au plan de la base",
-    "la longueur d'une arête latérale",
-    "le périmètre de la base"
+    "la longueur d'une arête latérale"
    ],
    "answer": "la distance du sommet au plan de la base",
    "generated": true,
@@ -2089,8 +2089,8 @@
    "format": "mcq",
    "prompt": "L'apothème d'une pyramide régulière est :",
    "options": [
-    "la hauteur d'une face latérale",
     "la hauteur de la pyramide",
+    "la hauteur d'une face latérale",
     "le côté de la base"
    ],
    "answer": "la hauteur d'une face latérale",
@@ -2224,8 +2224,8 @@
    "format": "mcq",
    "prompt": "L'aire totale d'une pyramide est :",
    "options": [
-    "aire latérale + aire de la base",
     "aire latérale seulement",
+    "aire latérale + aire de la base",
     "aire de la base seulement"
    ],
    "answer": "aire latérale + aire de la base",
@@ -2239,9 +2239,9 @@
    "format": "mcq",
    "prompt": "L'aire totale d'un cône de rayon r et de génératrice g est :",
    "options": [
-    "π r² + π r g",
     "π r g",
-    "2 π r"
+    "2 π r",
+    "π r² + π r g"
    ],
    "answer": "π r² + π r g",
    "generated": true,
@@ -2275,8 +2275,8 @@
    "prompt": "L'aire latérale d'une pyramide régulière est :",
    "options": [
     "somme des aires des faces latérales",
-    "aire de la base",
-    "le périmètre de la base"
+    "le périmètre de la base",
+    "aire de la base"
    ],
    "answer": "somme des aires des faces latérales",
    "generated": true,
@@ -2290,8 +2290,8 @@
    "prompt": "Si r = 3 et g = 5, l'aire totale du cône = ______ π",
    "options": [
     "24",
-    "15",
-    "9"
+    "9",
+    "15"
    ],
    "answer": "24",
    "generated": true,
@@ -2314,8 +2314,8 @@
    "format": "mcq",
    "prompt": "L'aire totale d'un cône de rayon 1 et de génératrice 2 vaut :",
    "options": [
-    "3π",
     "2π",
+    "3π",
     "π"
    ],
    "answer": "3π",
@@ -2390,8 +2390,8 @@
    "prompt": "Le volume d'une pyramide est :",
    "options": [
     "V = (1/3) B h",
-    "V = B h",
-    "V = (1/2) B h"
+    "V = (1/2) B h",
+    "V = B h"
    ],
    "answer": "V = (1/3) B h",
    "generated": true,
@@ -2404,9 +2404,9 @@
    "format": "mcq",
    "prompt": "Le volume d'un cône droit est :",
    "options": [
-    "V = (1/3) π r² h",
+    "V = (1/2) π r² h",
     "V = π r² h",
-    "V = (1/2) π r² h"
+    "V = (1/3) π r² h"
    ],
    "answer": "V = (1/3) π r² h",
    "generated": true,
@@ -2440,8 +2440,8 @@
    "prompt": "Le volume d'un cône de rayon 1 et de hauteur 3 vaut :",
    "options": [
     "π",
-    "3π",
-    "π/3"
+    "π/3",
+    "3π"
    ],
    "answer": "π",
    "generated": true,
@@ -2455,8 +2455,8 @@
    "prompt": "Le volume d'une pyramide de base carrée de côté 3 et de hauteur 4 vaut :",
    "options": [
     "12",
-    "36",
-    "9"
+    "9",
+    "36"
    ],
    "answer": "12",
    "generated": true,
@@ -2574,8 +2574,8 @@
    "format": "mcq",
    "prompt": "L'équation d'un cercle de centre (a, b) et de rayon r est :",
    "options": [
-    "(x - a)² + (y - b)² = r²",
     "Aucune de ces réponses",
+    "(x - a)² + (y - b)² = r²",
     "x² + y² = r"
    ],
    "answer": "(x - a)² + (y - b)² = r²",
@@ -2624,9 +2624,9 @@
    "format": "mcq",
    "prompt": "Le centre du cercle x² + y² = 4 est :",
    "options": [
-    "(0, 0)",
     "(2, 2)",
-    "(4, 4)"
+    "(4, 4)",
+    "(0, 0)"
    ],
    "answer": "(0, 0)",
    "generated": true,
@@ -2639,9 +2639,9 @@
    "format": "mcq",
    "prompt": "Le cercle (x - 1)² + (y + 2)² = 4 a pour rayon :",
    "options": [
-    "2",
+    "1",
     "4",
-    "1"
+    "2"
    ],
    "answer": "2",
    "generated": true,
@@ -2664,9 +2664,9 @@
    "format": "mcq",
    "prompt": "L'équation x² + y² = 0 représente :",
    "options": [
-    "un point",
     "un cercle de rayon 1",
-    "une droite"
+    "une droite",
+    "un point"
    ],
    "answer": "un point",
    "generated": true,
@@ -2680,8 +2680,8 @@
    "prompt": "Écrivez l'équation du cercle si son centre est le point M(7 ; -5) et il passe par le point A(3 ; 2).",
    "options": [
     "(x - 7)² + (y + 5)² = 65",
-    "(x + 8)² + (y - 5)² = 65",
-    "(x - 7)² + (y + 5)² = 33"
+    "(x - 7)² + (y + 5)² = 33",
+    "(x + 8)² + (y - 5)² = 65"
    ],
    "answer": "(x - 7)² + (y + 5)² = 65",
    "generated": true,
@@ -2710,8 +2710,8 @@
    "prompt": "Écrivez l'équation du cercle de centre (5 ; -3) tangent à l'axe des abscisses.",
    "options": [
     "(x - 5)² + (y + 3)² = 9",
-    "(x - 5)² + (y + 3)² = 3",
-    "(x - 5)² + (y + 3)² = 25"
+    "(x - 5)² + (y + 3)² = 25",
+    "(x - 5)² + (y + 3)² = 3"
    ],
    "answer": "(x - 5)² + (y + 3)² = 9",
    "generated": true,
@@ -2724,9 +2724,9 @@
    "format": "mcq",
    "prompt": "Trouvez le centre et la longueur du rayon du cercle x² + y² = 27.",
    "options": [
-    "centre (0 ; 0), rayon 3√3",
+    "centre (3 ; 3), rayon √27",
     "centre (0 ; 0), rayon 27",
-    "centre (3 ; 3), rayon √27"
+    "centre (0 ; 0), rayon 3√3"
    ],
    "answer": "centre (0 ; 0), rayon 3√3",
    "generated": true,
@@ -2740,8 +2740,8 @@
    "prompt": "Trouvez le centre et la longueur du rayon du cercle (x + 3)² + (y - 5)² = 49.",
    "options": [
     "centre (-3 ; 5), rayon 7",
-    "centre (4 ; -5), rayon 7",
-    "centre (-3 ; 5), rayon 49"
+    "centre (-3 ; 5), rayon 49",
+    "centre (4 ; -5), rayon 7"
    ],
    "answer": "centre (-3 ; 5), rayon 7",
    "generated": true,
@@ -2755,8 +2755,8 @@
    "prompt": "Trouvez le centre et la longueur du rayon du cercle x² + (y + 7)² = 24.",
    "options": [
     "centre (0 ; -7), rayon 2√6",
-    "centre (1 ; 7), rayon 2√6",
-    "centre (0 ; -7), rayon 24"
+    "centre (0 ; -7), rayon 24",
+    "centre (1 ; 7), rayon 2√6"
    ],
    "answer": "centre (0 ; -7), rayon 2√6",
    "generated": true,
@@ -2769,9 +2769,9 @@
    "format": "mcq",
    "prompt": "Écrivez la forme générale de l'équation du cercle de centre M(3 ; 1) et de diamètre 8.",
    "options": [
-    "x² + y² - 6x - 2y - 6 = 0",
+    "x² + y² - 3x - y - 4 = 0",
     "x² + y² - 6x - 2y + 10 = 0",
-    "x² + y² - 3x - y - 4 = 0"
+    "x² + y² - 6x - 2y - 6 = 0"
    ],
    "answer": "x² + y² - 6x - 2y - 6 = 0",
    "generated": true,
@@ -2814,9 +2814,9 @@
    "format": "mcq",
    "prompt": "Trouvez le centre et la longueur du rayon du cercle x² + y² - 4x + 6y - 12 = 0.",
    "options": [
+    "centre (2 ; -3), rayon 25",
     "centre (2 ; -3), rayon 5",
-    "centre (-3 ; 3), rayon 5",
-    "centre (2 ; -3), rayon 25"
+    "centre (-3 ; 3), rayon 5"
    ],
    "answer": "centre (2 ; -3), rayon 5",
    "generated": true,
@@ -2844,8 +2844,8 @@
    "format": "mcq",
    "prompt": "Trouvez le centre et la longueur du rayon du cercle x² + y² - 8x = 12.",
    "options": [
-    "centre (4 ; 0), rayon 2√7",
     "centre (-5 ; 0), rayon 2√7",
+    "centre (4 ; 0), rayon 2√7",
     "centre (4 ; 0), rayon 12"
    ],
    "answer": "centre (4 ; 0), rayon 2√7",
@@ -2859,9 +2859,9 @@
    "format": "mcq",
    "prompt": "Parmi ces cercles, quels sont les deux cercles superposables ?",
    "options": [
-    "x² + y² - 14x + 37 = 0 et x² + y² + 10x + 13 = 0",
+    "x² + y² - 14x + 37 = 0 et x² + y² + 6x - 11 = 0",
     "x² + y² - 2x + 4y - 3 = 0 et x² + y² + 6x - 11 = 0",
-    "x² + y² - 14x + 37 = 0 et x² + y² + 6x - 11 = 0"
+    "x² + y² - 14x + 37 = 0 et x² + y² + 10x + 13 = 0"
    ],
    "answer": "x² + y² - 14x + 37 = 0 et x² + y² + 10x + 13 = 0",
    "generated": true,
@@ -2874,9 +2874,9 @@
    "format": "mcq",
    "prompt": "Laquelle de ces équations représente un cercle de centre (-4 ; 8) et de rayon 9 ?",
    "options": [
+    "x² + y² - 7x + 16y - 1 = 0",
     "x² + y² + 8x - 16y - 1 = 0",
-    "x² + y² + 9x - 16y + 1 = 0",
-    "x² + y² - 7x + 16y - 1 = 0"
+    "x² + y² + 9x - 16y + 1 = 0"
    ],
    "answer": "x² + y² + 8x - 16y - 1 = 0",
    "generated": true,
@@ -2889,9 +2889,9 @@
    "format": "mcq",
    "prompt": "Parmi les équations suivantes, laquelle ne représente pas un cercle ?",
    "options": [
+    "2x² + 2y² + 3y - 8 = 0",
     "x² + y² + 2xy - 12 = 0",
-    "x² + y² - 2x + 4y + 7 = 0",
-    "2x² + 2y² + 3y - 8 = 0"
+    "x² + y² - 2x + 4y + 7 = 0"
    ],
    "answer": "x² + y² + 2xy - 12 = 0",
    "generated": true,
@@ -2905,8 +2905,8 @@
    "prompt": "Trouvez l'équation du cercle passant par les points A(1 ; 3) et B(2 ; -4) sachant que son centre est situé sur l'axe des abscisses.",
    "options": [
     "(x - 5)² + y² = 25",
-    "(x - 5)² + y² = 16",
-    "(x - 3)² + y² = 25"
+    "(x - 3)² + y² = 25",
+    "(x - 5)² + y² = 16"
    ],
    "answer": "(x - 5)² + y² = 25",
    "generated": true,
@@ -2920,9 +2920,9 @@
    "prompt": "Le point (2 ; 0) appartient à :",
    "options": [
     "l'axe des abscisses",
+    "le cercle d'équation x carré plus y carré égale 9",
     "l'axe des ordonnées",
-    "la droite d'équation y égale deux x",
-    "le cercle d'équation x carré plus y carré égale 9"
+    "la droite d'équation y égale deux x"
    ],
    "answer": "l'axe des abscisses",
    "generated": true,
@@ -2951,9 +2951,9 @@
    "format": "mcq",
    "prompt": "La distance entre les deux points (2 ; 4) et (10 ; -2) est égale à :",
    "options": [
-    "9",
     "10",
     "3 racine de 10",
+    "9",
     "6"
    ],
    "answer": "10",
@@ -2967,10 +2967,10 @@
    "format": "mcq",
    "prompt": "Le cercle d'équation x carré plus y carré égale 25 et de centre (0 ; 0) passe par le point :",
    "options": [
-    "(1 ; 4)",
     "(5 ; 0)",
-    "(25 ; 0)",
-    "(5 ; 1)"
+    "(1 ; 4)",
+    "(5 ; 1)",
+    "(25 ; 0)"
    ],
    "answer": "(5 ; 0)",
    "generated": true,
@@ -2984,9 +2984,9 @@
    "prompt": "L'équation du cercle ayant pour centre le point (3 ; -5) et pour longueur de rayon 7 unités est :",
    "options": [
     "le cercle de centre trois et moins cinq et de rayon sept",
-    "le cercle de centre moins trois et cinq et de rayon sept",
     "le cercle de centre trois et cinq et de rayon sept",
-    "le cercle de centre moins trois et moins cinq et de rayon sept"
+    "le cercle de centre moins trois et moins cinq et de rayon sept",
+    "le cercle de centre moins trois et cinq et de rayon sept"
    ],
    "answer": "le cercle de centre trois et moins cinq et de rayon sept",
    "generated": true,
@@ -3000,9 +3000,9 @@
    "prompt": "Le périmètre du cercle d'équation x carré plus y carré égale 8 est :",
    "options": [
     "8 pi",
-    "64 pi",
+    "4 racine de 2 pi",
     "2 racine de 2 pi",
-    "4 racine de 2 pi"
+    "64 pi"
    ],
    "answer": "4 racine de 2 pi",
    "generated": true,

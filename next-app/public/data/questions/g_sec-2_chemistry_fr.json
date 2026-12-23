@@ -58,10 +58,10 @@
    "format": "mcq",
    "prompt": "La masse molaire de l'eau H2O est:",
    "options": [
-    "18 g/mol",
-    "16 g/mol",
+    "10 g/mol",
     "20 g/mol",
-    "10 g/mol"
+    "18 g/mol",
+    "16 g/mol"
    ],
    "answer": "18 g/mol",
    "generated": true,
@@ -94,10 +94,10 @@
    "format": "mcq",
    "prompt": "Le nombre d'atomes d'hydrogène dans 2 moles de méthane est:",
    "options": [
-    "8 × 6,02 × 10^23",
-    "4 × 6,02 × 10^23",
     "2 × 6,02 × 10^23",
-    "6,02 × 10^23"
+    "6,02 × 10^23",
+    "4 × 6,02 × 10^23",
+    "8 × 6,02 × 10^23"
    ],
    "answer": "8 × 6,02 × 10^23",
    "generated": true,
@@ -140,8 +140,8 @@
    "format": "mcq",
    "prompt": "Chaque mole de Na2CO3 contient combien de moles d'ions sodium?",
    "options": [
-    "2",
     "1",
+    "2",
     "3",
     "5"
    ],
@@ -232,10 +232,10 @@
    "format": "mcq",
    "prompt": "Le volume de 0,1 mol de méthane aux conditions ambiantes est:",
    "options": [
+    "24 L",
     "2 L et 400 mL",
-    "2 L et 240 mL",
     "22 L et 400 mL",
-    "24 L"
+    "2 L et 240 mL"
    ],
    "answer": "2 L et 400 mL",
    "generated": true,
@@ -278,10 +278,10 @@
    "format": "mcq",
    "prompt": "L'équation équilibrée de l'électrolyse de l'eau acidifiée est:",
    "options": [
-    "2H2O → 2H2 + O2",
-    "H2O → H2 + O2",
     "2H2 + O2 → 2H2O",
-    "H2O2 → H2O + O2"
+    "H2O2 → H2O + O2",
+    "H2O → H2 + O2",
+    "2H2O → 2H2 + O2"
    ],
    "answer": "2H2O → 2H2 + O2",
    "generated": true,
@@ -354,9 +354,9 @@
    "format": "mcq",
    "prompt": "Le réactif limitant est celui qui:",
    "options": [
-    "est entièrement consommé",
     "reste en excès",
     "a la plus grande masse",
+    "est entièrement consommé",
     "ne réagit pas"
    ],
    "answer": "est entièrement consommé",
@@ -410,10 +410,10 @@
    "format": "mcq",
    "prompt": "Un composé de formule empirique CH2 avec n = 2 a pour formule moléculaire:",
    "options": [
-    "C2H4",
-    "CH2",
     "C2H2",
-    "CH4"
+    "CH4",
+    "C2H4",
+    "CH2"
    ],
    "answer": "C2H4",
    "generated": true,
@@ -467,9 +467,9 @@
    "prompt": "Lorsqu'on dilue une solution avec de l'eau, sa concentration:",
    "options": [
     "diminue",
-    "augmente",
+    "devient nulle",
     "ne change pas",
-    "devient nulle"
+    "augmente"
    ],
    "answer": "diminue",
    "generated": true,
@@ -518,10 +518,10 @@
    "format": "mcq",
    "prompt": "Combien d'ions sont présents dans 16 g de sulfate de cuivre anhydre ? [Cu = 63.5, S = 32, O = 16]",
    "options": [
-    "1,2 × 10^23",
     "3,61 × 10^23",
-    "1,2 × 10^24",
-    "3,61 × 10^24"
+    "3,61 × 10^24",
+    "1,2 × 10^23",
+    "1,2 × 10^24"
    ],
    "answer": "1,2 × 10^23",
    "generated": true,
@@ -535,9 +535,9 @@
    "prompt": "Quelle est la masse de 0,2 mole de carbone ? [C = 12]",
    "options": [
     "2,4 × 10^-3 g",
-    "4,8 × 10^-3 g",
+    "2,4 g",
     "0,2 g",
-    "2,4 g"
+    "4,8 × 10^-3 g"
    ],
    "answer": "2,4 g",
    "generated": true,
@@ -551,9 +551,9 @@
    "prompt": "Chacun des éléments suivants représente 0,25 mole de gaz azote TPA, sauf ........... [N = 14]",
    "options": [
     "0,5 mole d'atomes",
-    "3,01 × 10^23 atomes",
     "7 g",
-    "5,6 L"
+    "5,6 L",
+    "3,01 × 10^23 atomes"
    ],
    "answer": "5,6 L",
    "generated": true,
@@ -566,10 +566,10 @@
    "format": "mcq",
    "prompt": "264 g de strontium Sr réagissent complètement avec 213 g de chlore pour former un composé de formule moléculaire ............... [Sr = 87,6, Cl = 35,5]",
    "options": [
-    "SrCl",
     "SrCl2",
-    "SrCl3",
-    "Sr2Cl3"
+    "SrCl",
+    "Sr2Cl3",
+    "SrCl3"
    ],
    "answer": "SrCl2",
    "generated": true,
@@ -582,9 +582,9 @@
    "format": "mcq",
    "prompt": "À partir de la réaction 2NH3(g) + NaClO(s) -> N2H4(g) + NaCl(aq) + H2O(l), quel est le nombre de moles et la masse de N2H4 produite à partir de 34 g de NH3 ? [N = 14, H = 1]",
    "options": [
+    "2 moles / 64 g",
     "1 mole / 18 g",
     "2 moles / 36 g",
-    "2 moles / 64 g",
     "1 mole / 32 g"
    ],
    "answer": "1 mole / 32 g",
@@ -598,10 +598,10 @@
    "format": "mcq",
    "prompt": "Un échantillon de gaz oxygène de masse 8 g contient le même nombre d'atomes que 16 g de l'élément X. Quelle est la masse molaire de l'élément X ? [O = 16]",
    "options": [
-    "4",
     "8",
+    "32",
     "16",
-    "32"
+    "4"
    ],
    "answer": "32",
    "generated": true,
@@ -614,10 +614,10 @@
    "format": "mcq",
    "prompt": "Quel est le volume de gaz (TPN) produit lorsque 4,6 g de sodium réagit avec un excès d'eau selon 2Na(s) + 2H2O(l) -> 2NaOH(aq) + H2(g) ?",
    "options": [
-    "1,12 L (واحد فاصلة اثنا عشر)",
     "2,24 L (اثنان فاصلة أربعة وعشرون)",
-    "4,48 L",
-    "11,2 L (أحد عشر فاصلة اثنان)"
+    "11,2 L (أحد عشر فاصلة اثنان)",
+    "1,12 L (واحد فاصلة اثنا عشر)",
+    "4,48 L"
    ],
    "answer": "2,24 L (اثنان فاصلة أربعة وعشرون)",
    "generated": true,
@@ -630,9 +630,9 @@
    "format": "mcq",
    "prompt": "Quel est le nombre de moles d'hydroxyde de sodium dans une solution de volume 2 L et de concentration 5 M ?",
    "options": [
+    "7 moles",
     "2,5 moles",
     "5 moles",
-    "7 moles",
     "10 moles"
    ],
    "answer": "10 moles",
@@ -646,10 +646,10 @@
    "format": "mcq",
    "prompt": "Quelle est la concentration de la solution de carbonate de sodium obtenue après ajout de 240 cm3 d'eau à 10 cm3 d'une solution de concentration 0,8 M ?",
    "options": [
-    "0,016 M",
+    "0,064 M",
     "0,032 M",
     "0,04 M",
-    "0,064 M"
+    "0,016 M"
    ],
    "answer": "0,032 M",
    "generated": true,
@@ -832,10 +832,10 @@
    "format": "mcq",
    "prompt": "Quel modèle décrit l'atome comme une sphère solide contenant des électrons?",
    "options": [
+    "La théorie moderne",
     "Le modèle de Thomson",
     "Le modèle de Rutherford",
-    "Le modèle de Bohr",
-    "La théorie moderne"
+    "Le modèle de Bohr"
    ],
    "answer": "Le modèle de Thomson",
    "generated": true,
@@ -898,10 +898,10 @@
    "format": "mcq",
    "prompt": "La charge du noyau est de même nature que celle des particules alpha, c'est pourquoi elles:",
    "options": [
-    "se repoussent",
     "s'attirent",
-    "restent immobiles",
-    "se désintègrent"
+    "se désintègrent",
+    "se repoussent",
+    "restent immobiles"
    ],
    "answer": "se repoussent",
    "generated": true,
@@ -954,9 +954,9 @@
    "format": "mcq",
    "prompt": "Le spectre de raies d'un élément est:",
    "options": [
-    "une propriété caractéristique de cet élément",
-    "identique pour tous les éléments",
     "un spectre continu",
+    "identique pour tous les éléments",
+    "une propriété caractéristique de cet élément",
     "indépendant de l'élément"
    ],
    "answer": "une propriété caractéristique de cet élément",
@@ -1020,10 +1020,10 @@
    "format": "mcq",
    "prompt": "Bohr a ajouté ses postulats aux hypothèses de:",
    "options": [
-    "Rutherford",
+    "Dalton",
     "Thomson",
-    "Heisenberg",
-    "Dalton"
+    "Rutherford",
+    "Heisenberg"
    ],
    "answer": "Rutherford",
    "generated": true,
@@ -1076,10 +1076,10 @@
    "format": "mcq",
    "prompt": "La dualité de l'électron signifie qu'il:",
    "options": [
-    "a une nature particulaire et ondulatoire",
-    "est seulement une particule",
     "est seulement une onde",
-    "n'a pas de charge"
+    "est seulement une particule",
+    "n'a pas de charge",
+    "a une nature particulaire et ondulatoire"
    ],
    "answer": "a une nature particulaire et ondulatoire",
    "generated": true,
@@ -1208,10 +1208,10 @@
    "format": "mcq",
    "prompt": "Deux électrons du même niveau peuvent avoir les mêmes nombres quantiques n, l et ml mais diffèrent par:",
    "options": [
-    "ms",
     "n",
-    "l",
-    "ml"
+    "ms",
+    "ml",
+    "l"
    ],
    "answer": "ms",
    "generated": true,
@@ -1234,10 +1234,10 @@
    "format": "mcq",
    "prompt": "Le principe d'incertitude a été établi par ............",
    "options": [
-    "Schrödinger.",
     "Bohr.",
     "Heisenberg.",
-    "Rutherford."
+    "Rutherford.",
+    "Schrödinger."
    ],
    "answer": "Heisenberg.",
    "generated": true,
@@ -1250,10 +1250,10 @@
    "format": "mcq",
    "prompt": "Les lettres s, p, d, f désignent ..............",
    "options": [
-    "les niveaux d'énergie principaux.",
-    "les sous-niveaux d'énergie.",
     "le nombre d'orbitales contenues dans le sous-niveau.",
-    "le nombre d'électrons célibataires dans un sous-niveau."
+    "le nombre d'électrons célibataires dans un sous-niveau.",
+    "les sous-niveaux d'énergie.",
+    "les niveaux d'énergie principaux."
    ],
    "answer": "les sous-niveaux d'énergie.",
    "generated": true,
@@ -1266,10 +1266,10 @@
    "format": "mcq",
    "prompt": "Le nombre quantique qui détermine la nature du mouvement de l'électron est ........",
    "options": [
-    "le nombre quantique principal.",
     "le nombre quantique secondaire.",
+    "le nombre quantique de spin.",
     "le nombre quantique magnétique.",
-    "le nombre quantique de spin."
+    "le nombre quantique principal."
    ],
    "answer": "le nombre quantique de spin.",
    "generated": true,
@@ -1282,10 +1282,10 @@
    "format": "mcq",
    "prompt": "Laquelle des configurations électroniques suivantes représente l'atome d'azote selon la règle de Hund ?",
    "options": [
-    "2,5",
+    "1s2, 2s1, 2p4",
     "1s2 , 2s2 , 2p3",
     "1s2, 2s2, 2p1x , 2p1y , 2p1z",
-    "1s2, 2s1, 2p4"
+    "2,5"
    ],
    "answer": "1s2, 2s2, 2p1x , 2p1y , 2p1z",
    "generated": true,
@@ -1298,10 +1298,10 @@
    "format": "mcq",
    "prompt": "Lorsqu'un électron absorbe une certaine quantité d'énergie (un quantum), .............",
    "options": [
-    "passe à tous les niveaux d'énergie supérieurs.",
+    "passe au niveau d'énergie inférieur correspondant à la quantité absorbée.",
     "passe au niveau d'énergie supérieur correspondant à la quantité d'énergie absorbée.",
     "passe à n'importe quel niveau d'énergie inférieur.",
-    "passe au niveau d'énergie inférieur correspondant à la quantité absorbée."
+    "passe à tous les niveaux d'énergie supérieurs."
    ],
    "answer": "passe au niveau d'énergie supérieur correspondant à la quantité d'énergie absorbée.",
    "generated": true,
@@ -1314,10 +1314,10 @@
    "format": "mcq",
    "prompt": "Le nombre quantique magnétique (ml) indique ..............",
    "options": [
-    "le numéro du niveau principal dans l'atome.",
-    "le nombre de sous-niveaux.",
     "la forme et l'orientation des orbitales.",
-    "le nombre d'électrons dans les orbitales."
+    "le numéro du niveau principal dans l'atome.",
+    "le nombre d'électrons dans les orbitales.",
+    "le nombre de sous-niveaux."
    ],
    "answer": "la forme et l'orientation des orbitales.",
    "generated": true,
@@ -1330,10 +1330,10 @@
    "format": "mcq",
    "prompt": "Le nombre d'orbitales du sous-niveau (3d) est égal à .............",
    "options": [
-    "5",
-    "4",
     "6",
-    "7"
+    "4",
+    "7",
+    "5"
    ],
    "answer": "5",
    "generated": true,
@@ -1346,10 +1346,10 @@
    "format": "mcq",
    "prompt": "Le nombre d'orbitales d'un niveau principal d'énergie (n) est égal ..................",
    "options": [
+    "(n-1)",
     "2n2",
-    "3n2",
     "n2",
-    "(n-1)"
+    "3n2"
    ],
    "answer": "n2",
    "generated": true,
@@ -1363,9 +1363,9 @@
    "prompt": "Le nombre maximal d'électrons pouvant occuper un niveau d'énergie dont son nombre quantique principal est .............",
    "options": [
     "2n",
-    "n2 (n أس 2)",
+    "(2n)2 (2n الكل أس 2)",
     "2n2 (2 في n أس 2)",
-    "(2n)2 (2n الكل أس 2)"
+    "n2 (n أس 2)"
    ],
    "answer": "2n2 (2 في n أس 2)",
    "generated": true,
@@ -1378,10 +1378,10 @@
    "format": "mcq",
    "prompt": "Le groupe suivant des sous-niveaux d'énergie est classé selon l'augmentation de leur énergie comme suit .................",
    "options": [
+    "3s < 3p < 4s < 3d",
     "3s < 3p< 4d < 4s",
     "3s < 4p < 3d < 4f",
-    "3s < 3p < 3d < 4s",
-    "3s < 3p < 4s < 3d"
+    "3s < 3p < 3d < 4s"
    ],
    "answer": "3s < 3p < 4s < 3d",
    "generated": true,
@@ -1394,10 +1394,10 @@
    "format": "mcq",
    "prompt": "Les orbitales d'un même sous-niveau d'énergie sont .........",
    "options": [
-    "différentes en énergie.",
-    "identiques en énergie.",
     "différentes en forme.",
-    "a et c à la fois."
+    "différentes en énergie.",
+    "a et c à la fois.",
+    "identiques en énergie."
    ],
    "answer": "identiques en énergie.",
    "generated": true,
@@ -1660,10 +1660,10 @@
    "format": "mcq",
    "prompt": "Le tableau périodique moderne classe les éléments principalement selon:",
    "options": [
+    "le nombre atomique décroissant",
     "le nombre atomique croissant",
     "la masse croissante seulement",
-    "l'ordre alphabétique",
-    "le nombre atomique décroissant"
+    "l'ordre alphabétique"
    ],
    "answer": "le nombre atomique croissant",
    "generated": true,
@@ -1717,8 +1717,8 @@
    "prompt": "Chaque élément d'une même période a combien d'électrons de plus que le précédent?",
    "options": [
     "un",
-    "deux",
     "huit",
+    "deux",
     "zéro"
    ],
    "answer": "un",
@@ -1762,10 +1762,10 @@
    "format": "mcq",
    "prompt": "Le rayon atomique augmente vers le bas d'un groupe parce que:",
    "options": [
+    "la masse diminue",
     "le nombre de niveaux d'énergie augmente",
-    "la charge du noyau augmente",
     "les électrons sont perdus",
-    "la masse diminue"
+    "la charge du noyau augmente"
    ],
    "answer": "le nombre de niveaux d'énergie augmente",
    "generated": true,
@@ -1808,10 +1808,10 @@
    "format": "mcq",
    "prompt": "Le deuxième potentiel d'ionisation forme un ion de charge:",
    "options": [
-    "2+ (deux charges positives)",
+    "2- (deux charges negatives)",
     "1+ (une charge positive)",
     "1- (une charge negative)",
-    "2- (deux charges negatives)"
+    "2+ (deux charges positives)"
    ],
    "answer": "2+ (deux charges positives)",
    "generated": true,
@@ -1864,10 +1864,10 @@
    "format": "mcq",
    "prompt": "L'affinité électronique des halogènes est élevée parce que:",
    "options": [
-    "leurs anions ont la structure d'un gaz noble",
-    "ce sont des métaux",
     "ils ont peu d'électrons",
-    "leur rayon est grand"
+    "ce sont des métaux",
+    "leur rayon est grand",
+    "leurs anions ont la structure d'un gaz noble"
    ],
    "answer": "leurs anions ont la structure d'un gaz noble",
    "generated": true,
@@ -1920,9 +1920,9 @@
    "format": "mcq",
    "prompt": "Les non-métaux ont tendance à:",
    "options": [
+    "perdre des protons",
     "gagner des électrons",
     "perdre des électrons",
-    "perdre des protons",
     "garder leur couche de valence"
    ],
    "answer": "gagner des électrons",
@@ -1996,10 +1996,10 @@
    "format": "mcq",
    "prompt": "Les oxydes basiques réagissent avec les acides pour former:",
    "options": [
-    "un sel et de l'eau",
+    "un métal",
     "un gaz seulement",
-    "un acide",
-    "un métal"
+    "un sel et de l'eau",
+    "un acide"
    ],
    "answer": "un sel et de l'eau",
    "generated": true,
@@ -2052,10 +2052,10 @@
    "format": "mcq",
    "prompt": "Dans le superoxyde de potassium KO2 le nombre d'oxydation de l'oxygène est:",
    "options": [
-    "moins 0,5",
-    "moins 2",
     "moins 1",
-    "plus 1"
+    "plus 1",
+    "moins 0,5",
+    "moins 2"
    ],
    "answer": "moins 0,5",
    "generated": true,
@@ -2128,10 +2128,10 @@
    "format": "mcq",
    "prompt": "Dans l'hydrure d'aluminium AlH3 le nombre d'oxydation de l'aluminium est:",
    "options": [
-    "plus 3",
+    "moins 1",
     "plus 1",
     "moins 3",
-    "moins 1"
+    "plus 3"
    ],
    "answer": "plus 3",
    "generated": true,
@@ -2196,8 +2196,8 @@
    "options": [
     "perd des électrons",
     "gagne des électrons",
-    "garde ses électrons",
-    "perd des protons"
+    "perd des protons",
+    "garde ses électrons"
    ],
    "answer": "perd des électrons",
    "generated": true,
@@ -2210,10 +2210,10 @@
    "format": "mcq",
    "prompt": "Quel est le nombre des types d'éléments existant dans la sixième période du tableau périodique moderne ?",
    "options": [
+    "6",
     "3",
     "4",
-    "5",
-    "6"
+    "5"
    ],
    "answer": "4",
    "generated": true,
@@ -2226,10 +2226,10 @@
    "format": "mcq",
    "prompt": "Les non-métaux se caractérisent par ...............",
    "options": [
-    "une énergie d'ionisation élevée.",
-    "leurs éléments sont électropositifs.",
+    "le rayon de leurs atomes est grand.",
     "leur électronégativité est faible.",
-    "le rayon de leurs atomes est grand."
+    "leurs éléments sont électropositifs.",
+    "une énergie d'ionisation élevée."
    ],
    "answer": "une énergie d'ionisation élevée.",
    "generated": true,
@@ -2243,9 +2243,9 @@
    "prompt": "L'électronégativité augmente, dans les périodes horizontales, par ...............",
    "options": [
     "l'augmentation du rayon atomique.",
-    "la diminution du nombre atomique.",
+    "(a) et (b) ensemble.",
     "la diminution du rayon.",
-    "(a) et (b) ensemble."
+    "la diminution du nombre atomique."
    ],
    "answer": "la diminution du rayon.",
    "generated": true,
@@ -2258,10 +2258,10 @@
    "format": "mcq",
    "prompt": "Les réactions suivantes représentent des réactions d'oxydation et de réduction, sauf ...............",
    "options": [
-    "2P + 5HClO + 3H2O -> 2H3PO4 + 5HCl",
     "Zn + 2HCl -> ZnCl2 + H2",
     "Mg + CuSO4 -> MgSO4 + Cu",
-    "NaOH + HNO3 -> NaNO3 + H2O"
+    "NaOH + HNO3 -> NaNO3 + H2O",
+    "2P + 5HClO + 3H2O -> 2H3PO4 + 5HCl"
    ],
    "answer": "NaOH + HNO3 -> NaNO3 + H2O",
    "generated": true,

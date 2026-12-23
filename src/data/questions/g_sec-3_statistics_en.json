@@ -18,9 +18,9 @@
    "format": "mcq",
    "prompt": "If one variable increases and the other variable increases too, the correlation between them is:",
    "options": [
-    "direct (positive)",
+    "no correlation",
     "inverse (negative)",
-    "no correlation"
+    "direct (positive)"
    ],
    "answer": "direct (positive)",
    "generated": true,
@@ -34,8 +34,8 @@
    "prompt": "The correlation coefficient S satisfies:",
    "options": [
     "-1 ≤ S ≤ 1",
-    "0 ≤ S ≤ 1",
-    "S ≥ 1"
+    "S ≥ 1",
+    "0 ≤ S ≤ 1"
    ],
    "answer": "-1 ≤ S ≤ 1",
    "generated": true,
@@ -58,9 +58,9 @@
    "format": "mcq",
    "prompt": "In the lesson example of ten students' marks in history and geography, Pearson's correlation coefficient is approximately:",
    "options": [
-    "plus 0.8606",
     "minus 0.8606",
-    "0.0861"
+    "0.0861",
+    "plus 0.8606"
    ],
    "answer": "plus 0.8606",
    "generated": true,
@@ -73,9 +73,9 @@
    "format": "mcq",
    "prompt": "The scatter diagram is:",
    "options": [
-    "a graphic representation of a number of ordered pairs (x, y) to describe the relation between two variables",
+    "a box plot of quartiles",
     "a table of cumulative frequencies",
-    "a box plot of quartiles"
+    "a graphic representation of a number of ordered pairs (x, y) to describe the relation between two variables"
    ],
    "answer": "a graphic representation of a number of ordered pairs (x, y) to describe the relation between two variables",
    "generated": true,
@@ -113,9 +113,9 @@
    "format": "mcq",
    "prompt": "The regression in which the dependent variable depends on more than one independent variable is called:",
    "options": [
+    "non-linear regression",
     "multiple regression",
-    "simple linear regression",
-    "non-linear regression"
+    "simple linear regression"
    ],
    "answer": "multiple regression",
    "generated": true,
@@ -138,9 +138,9 @@
    "format": "mcq",
    "prompt": "When all the points lie on the regression line, the value of the correlation coefficient is:",
    "options": [
-    "+1 or -1",
     "zero",
-    "0.5"
+    "0.5",
+    "+1 or -1"
    ],
    "answer": "+1 or -1",
    "generated": true,
@@ -163,9 +163,9 @@
    "format": "mcq",
    "prompt": "In the stem-and-leaf representation the leaves are arranged:",
    "options": [
-    "in ascending order",
+    "only in descending order",
     "randomly",
-    "only in descending order"
+    "in ascending order"
    ],
    "answer": "in ascending order",
    "generated": true,
@@ -188,9 +188,9 @@
    "format": "mcq",
    "prompt": "The median is:",
    "options": [
-    "the value that lies in the middle of a set of values arranged ascending or descending",
+    "the difference between the largest and the smallest value",
     "the most frequent value in the set",
-    "the difference between the largest and the smallest value"
+    "the value that lies in the middle of a set of values arranged ascending or descending"
    ],
    "answer": "the value that lies in the middle of a set of values arranged ascending or descending",
    "generated": true,
@@ -203,9 +203,9 @@
    "format": "mcq",
    "prompt": "The mode is:",
    "options": [
+    "the difference between the largest and the smallest value",
     "the most frequent or common value",
-    "the value in the middle of the set",
-    "the difference between the largest and the smallest value"
+    "the value in the middle of the set"
    ],
    "answer": "the most frequent or common value",
    "generated": true,
@@ -238,9 +238,9 @@
    "format": "mcq",
    "prompt": "The number of quartiles that divide the data into four equal parts is:",
    "options": [
-    "three",
+    "two",
     "four",
-    "two"
+    "three"
    ],
    "answer": "three",
    "generated": true,
@@ -253,8 +253,8 @@
    "format": "mcq",
    "prompt": "The second quartile is:",
    "options": [
-    "the median",
     "the smallest value of the data",
+    "the median",
     "the largest value of the data"
    ],
    "answer": "the median",
@@ -278,8 +278,8 @@
    "format": "mcq",
    "prompt": "If the number of data K is odd and (K+1) is divisible by 4, the rank of the first quartile is:",
    "options": [
-    "(K+1) ÷ 4",
     "(K+1) ÷ 2",
+    "(K+1) ÷ 4",
     "3(K+1) ÷ 4"
    ],
    "answer": "(K+1) ÷ 4",
@@ -304,8 +304,8 @@
    "prompt": "One advantage of the semi-interquartile range is:",
    "options": [
     "it is preferred when there are extreme values and it is simple and easy to calculate",
-    "it takes all the values into account",
-    "it always equals the range"
+    "it always equals the range",
+    "it takes all the values into account"
    ],
    "answer": "it is preferred when there are extreme values and it is simple and easy to calculate",
    "generated": true,
@@ -318,9 +318,9 @@
    "format": "mcq",
    "prompt": "One disadvantage of the semi-interquartile range is:",
    "options": [
-    "it does not take all the values into account",
     "it is difficult to calculate",
-    "it is affected by extreme values"
+    "it is affected by extreme values",
+    "it does not take all the values into account"
    ],
    "answer": "it does not take all the values into account",
    "generated": true,
@@ -333,9 +333,9 @@
    "format": "mcq",
    "prompt": "In the lesson example of the marks of 15 students, the first quartile equals:",
    "options": [
-    "32",
     "40",
-    "49"
+    "49",
+    "32"
    ],
    "answer": "32",
    "generated": true,
@@ -358,9 +358,9 @@
    "format": "mcq",
    "prompt": "A random experiment is an experiment in which:",
    "options": [
-    "all possible outcomes can be known before performing it but we cannot determine which of them will occur",
     "the outcome is known before performing it",
-    "no outcome can be known at all"
+    "no outcome can be known at all",
+    "all possible outcomes can be known before performing it but we cannot determine which of them will occur"
    ],
    "answer": "all possible outcomes can be known before performing it but we cannot determine which of them will occur",
    "generated": true,
@@ -383,9 +383,9 @@
    "format": "mcq",
    "prompt": "The number of elements of the sample space of tossing a coin three times is:",
    "options": [
-    "8",
     "6",
-    "4"
+    "4",
+    "8"
    ],
    "answer": "8",
    "generated": true,
@@ -418,8 +418,8 @@
    "format": "mcq",
    "prompt": "The probability of an event equals:",
    "options": [
-    "the number of elements of the event ÷ the number of elements of the sample space",
     "the number of elements of the sample space ÷ the number of elements of the event",
+    "the number of elements of the event ÷ the number of elements of the sample space",
     "one minus the number of elements of the event"
    ],
    "answer": "the number of elements of the event ÷ the number of elements of the sample space",
@@ -469,8 +469,8 @@
    "prompt": "P(A') the probability that the event A does not occur equals:",
    "options": [
     "1 - P(A) (one minus the probability)",
-    "P(A) - 1 (probability minus one)",
-    "P(A) + 1 (probability plus one)"
+    "P(A) + 1 (probability plus one)",
+    "P(A) - 1 (probability minus one)"
    ],
    "answer": "1 - P(A) (one minus the probability)",
    "generated": true,
@@ -483,9 +483,9 @@
    "format": "mcq",
    "prompt": "The conditional probability P(A|B) equals:",
    "options": [
-    "P(A ∩ B) / P(B) (intersection over B)",
+    "P(A) / P(B) (A over B)",
     "P(A) x P(B) (product of the probabilities)",
-    "P(A) / P(B) (A over B)"
+    "P(A ∩ B) / P(B) (intersection over B)"
    ],
    "answer": "P(A ∩ B) / P(B) (intersection over B)",
    "generated": true,
@@ -498,9 +498,9 @@
    "format": "mcq",
    "prompt": "Two events A and B are independent if and only if:",
    "options": [
-    "P(A ∩ B) = P(A) x P(B) (product)",
+    "P(A ∩ B) = zero",
     "P(A ∩ B) = P(A) + P(B) (sum)",
-    "P(A ∩ B) = zero"
+    "P(A ∩ B) = P(A) x P(B) (product)"
    ],
    "answer": "P(A ∩ B) = P(A) x P(B) (product)",
    "generated": true,
@@ -513,8 +513,8 @@
    "format": "mcq",
    "prompt": "Drawing a ball from a bag, returning it to the bag, then drawing a second ball represents two events that are:",
    "options": [
-    "independent",
     "dependent",
+    "independent",
     "mutually exclusive"
    ],
    "answer": "independent",
@@ -528,8 +528,8 @@
    "format": "mcq",
    "prompt": "Drawing two balls from a bag without returning the first ball represents two events that are:",
    "options": [
-    "dependent",
     "independent",
+    "dependent",
     "certain"
    ],
    "answer": "dependent",
@@ -553,8 +553,8 @@
    "format": "mcq",
    "prompt": "In the example of a box containing 5 white and 7 black balls, two balls are drawn without replacement; if the first ball is white, the probability that the second ball is white equals:",
    "options": [
-    "4/11",
     "5/12",
+    "4/11",
     "5/11"
    ],
    "answer": "4/11",
@@ -568,9 +568,9 @@
    "format": "mcq",
    "prompt": "The random variable is a function whose domain is:",
    "options": [
-    "the set of elements of the sample space and whose codomain is the set of real numbers",
+    "the set of mutually exclusive events only",
     "the set of real numbers and whose codomain is the sample space",
-    "the set of mutually exclusive events only"
+    "the set of elements of the sample space and whose codomain is the set of real numbers"
    ],
    "answer": "the set of elements of the sample space and whose codomain is the set of real numbers",
    "generated": true,
@@ -583,9 +583,9 @@
    "format": "mcq",
    "prompt": "The range of a discrete random variable is:",
    "options": [
-    "a finite set of real numbers that can be counted",
+    "always an infinite set",
     "an interval of real numbers",
-    "always an infinite set"
+    "a finite set of real numbers that can be counted"
    ],
    "answer": "a finite set of real numbers that can be counted",
    "generated": true,
@@ -598,9 +598,9 @@
    "format": "mcq",
    "prompt": "In the experiment of tossing a coin three times, the range of the random variable that expresses the number of heads is:",
    "options": [
-    "{0, 1, 2, 3}",
+    "{0, 1}",
     "{1, 2, 3}",
-    "{0, 1}"
+    "{0, 1, 2, 3}"
    ],
    "answer": "{0, 1, 2, 3}",
    "generated": true,
@@ -633,9 +633,9 @@
    "format": "mcq",
    "prompt": "The variance measures:",
    "options": [
-    "the dispersion of the values of the random variable about the mean",
+    "the number of elements of the sample space",
     "the largest value of the random variable",
-    "the number of elements of the sample space"
+    "the dispersion of the values of the random variable about the mean"
    ],
    "answer": "the dispersion of the values of the random variable about the mean",
    "generated": true,
@@ -658,9 +658,9 @@
    "format": "mcq",
    "prompt": "The coefficient of variation is one of the measures dealt with in this lesson along with:",
    "options": [
+    "the quartiles",
     "the expectation and the variance",
-    "the correlation coefficient",
-    "the quartiles"
+    "the correlation coefficient"
    ],
    "answer": "the expectation and the variance",
    "generated": true,
@@ -673,9 +673,9 @@
    "format": "mcq",
    "prompt": "A Bernoulli experiment is a random experiment that has:",
    "options": [
-    "only two outcomes, one expressed as success and the other as failure",
     "three possible outcomes",
-    "only one outcome"
+    "only one outcome",
+    "only two outcomes, one expressed as success and the other as failure"
    ],
    "answer": "only two outcomes, one expressed as success and the other as failure",
    "generated": true,
@@ -699,8 +699,8 @@
    "prompt": "One of the conditions of the geometric probability experiment is:",
    "options": [
     "the probability of success is constant in every trial",
-    "the probability of success changes from one trial to another",
-    "there is no failure in any trial"
+    "there is no failure in any trial",
+    "the probability of success changes from one trial to another"
    ],
    "answer": "the probability of success is constant in every trial",
    "generated": true,
@@ -723,9 +723,9 @@
    "format": "mcq",
    "prompt": "The range of a continuous random variable is:",
    "options": [
-    "an interval of real numbers, closed or open",
+    "a set of two elements only",
     "a finite set of numbers",
-    "a set of two elements only"
+    "an interval of real numbers, closed or open"
    ],
    "answer": "an interval of real numbers, closed or open",
    "generated": true,
@@ -748,9 +748,9 @@
    "format": "mcq",
    "prompt": "The probability density function f(x) of a continuous random variable satisfies:",
    "options": [
+    "f(x) = 1 for every value of x",
     "f(x) ≥ 0 for all values of x in the domain of the function",
-    "f(x) ≤ 0 for all values of x",
-    "f(x) = 1 for every value of x"
+    "f(x) ≤ 0 for all values of x"
    ],
    "answer": "f(x) ≥ 0 for all values of x in the domain of the function",
    "generated": true,
@@ -789,8 +789,8 @@
    "prompt": "The shape of the normal curve is determined by:",
    "options": [
     "the mean and the standard deviation",
-    "the median and the mode",
-    "the range and the variance"
+    "the range and the variance",
+    "the median and the mode"
    ],
    "answer": "the mean and the standard deviation",
    "generated": true,
@@ -813,8 +813,8 @@
    "format": "mcq",
    "prompt": "The normal curve has:",
    "options": [
-    "one peak and its two ends extend to ∞ and -∞",
     "two equal peaks",
+    "one peak and its two ends extend to ∞ and -∞",
     "two ends that meet at zero"
    ],
    "answer": "one peak and its two ends extend to ∞ and -∞",
@@ -828,8 +828,8 @@
    "format": "mcq",
    "prompt": "In the cylinders example, the lengths follow a normal distribution with mean 56 cm and standard deviation 2 cm; the probability that a cylinder is accepted, its length being between 51 cm and 60 cm, equals:",
    "options": [
-    "0.9710",
     "0.4772",
+    "0.9710",
     "0.4938"
    ],
    "answer": "0.9710",
@@ -877,9 +877,9 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
-    "a constant numerical value that characterises a population and is often unknown",
-    "the arithmetic mean of the sample",
     "the confidence interval",
+    "the arithmetic mean of the sample",
+    "a constant numerical value that characterises a population and is often unknown",
     "the estimation error"
    ]
   },
@@ -893,10 +893,10 @@
    "sourcePage": 140,
    "source": "authored",
    "options": [
-    "a point estimate",
     "interval estimation",
     "an estimation error",
-    "a critical value"
+    "a critical value",
+    "a point estimate"
    ]
   },
   {
@@ -909,10 +909,10 @@
    "sourcePage": 141,
    "source": "authored",
    "options": [
-    "1.28",
+    "2.58",
     "1.645",
     "1.96",
-    "2.58"
+    "1.28"
    ]
   },
   {
@@ -925,10 +925,10 @@
    "sourcePage": 142,
    "source": "authored",
    "options": [
-    "E = v multiplied by Z divided by the square root of n",
-    "E = X divided by n",
+    "E = Z divided by v",
     "E = v multiplied by n",
-    "E = Z divided by v"
+    "E = v multiplied by Z divided by the square root of n",
+    "E = X divided by n"
    ]
   },
   {
@@ -941,10 +941,10 @@
    "sourcePage": 143,
    "source": "authored",
    "options": [
-    "1.75",
+    "12.5",
     "3.5",
     "5",
-    "12.5"
+    "1.75"
    ]
   },
   {
@@ -957,10 +957,10 @@
    "sourcePage": 143,
    "source": "authored",
    "options": [
-    "]73 , 80[",
-    "]70 , 83[",
     "]76.5 , 80[",
-    "]73 , 76.5["
+    "]70 , 83[",
+    "]73 , 76.5[",
+    "]73 , 80["
    ]
   },
   {
@@ -983,10 +983,10 @@
    "sourcePage": 142,
    "source": "authored",
    "options": [
-    "the lower and upper bounds of the confidence interval",
     "the critical values",
-    "the parameters of the population",
-    "the variances of the sample"
+    "the variances of the sample",
+    "the lower and upper bounds of the confidence interval",
+    "the parameters of the population"
    ]
   },
   {
@@ -999,10 +999,10 @@
    "sourcePage": 141,
    "source": "authored",
    "options": [
-    "0.95",
     "0.475",
-    "0.05",
-    "0.025"
+    "0.95",
+    "0.025",
+    "0.05"
    ]
   },
   {
@@ -1016,9 +1016,9 @@
    "source": "authored",
    "options": [
     "95 intervals contain the true value of the population mean",
-    "all intervals contain the true value of the population mean",
     "5 intervals contain the true value of the population mean",
-    "no interval contains the true value of the population mean"
+    "no interval contains the true value of the population mean",
+    "all intervals contain the true value of the population mean"
    ]
   }
  ],

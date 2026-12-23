@@ -8,9 +8,9 @@
    "format": "mcq",
    "prompt": "Completa: «Mi habitación ______ pequeña, pero ______ muy agradable.»",
    "options": [
+    "está / hay",
     "es / es",
-    "hay / está",
-    "está / hay"
+    "hay / está"
    ],
    "answer": "es / es",
    "generated": true,
@@ -23,9 +23,9 @@
    "format": "mcq",
    "prompt": "Completa: «A la derecha ______ la cama.»",
    "options": [
+    "es",
     "está",
-    "hay",
-    "es"
+    "hay"
    ],
    "answer": "está",
    "generated": true,
@@ -38,9 +38,9 @@
    "format": "mcq",
    "prompt": "Completa: «En el rincón ______ una estantería con mis libros preferidos.»",
    "options": [
-    "hay",
+    "es",
     "está",
-    "es"
+    "hay"
    ],
    "answer": "hay",
    "generated": true,
@@ -54,8 +54,8 @@
    "prompt": "Completa: «¿Qué ______ en tu habitación?»",
    "options": [
     "hay",
-    "está",
-    "es"
+    "es",
+    "está"
    ],
    "answer": "hay",
    "generated": true,
@@ -68,9 +68,9 @@
    "format": "mcq",
    "prompt": "Los nombres masculinos en español terminan generalmente en:",
    "options": [
-    "-o / -or",
     "-a / -ción",
-    "-a / -dad"
+    "-a / -dad",
+    "-o / -or"
    ],
    "answer": "-o / -or",
    "generated": true,
@@ -103,9 +103,9 @@
    "format": "mcq",
    "prompt": "En el correo de Rafa: ¿cuántos cuadros hay en la pared?",
    "options": [
+    "4",
     "2",
-    "3",
-    "4"
+    "3"
    ],
    "answer": "2",
    "generated": true,
@@ -133,8 +133,8 @@
    "format": "mcq",
    "prompt": "En el correo de Rafa: ¿dónde está la tableta?",
    "options": [
-    "encima de la mesa de estudio",
     "en la estantería",
+    "encima de la mesa de estudio",
     "debajo de la cama"
    ],
    "answer": "encima de la mesa de estudio",
@@ -148,8 +148,8 @@
    "format": "mcq",
    "prompt": "En la habitación de Rafa, la cama está:",
    "options": [
-    "a la derecha de la puerta",
     "a la izquierda de la puerta",
+    "a la derecha de la puerta",
     "en el centro"
    ],
    "answer": "a la derecha de la puerta",
@@ -163,8 +163,8 @@
    "format": "mcq",
    "prompt": "En la habitación de Rafa, a la izquierda está:",
    "options": [
-    "el armario",
     "la cama",
+    "el armario",
     "la terraza"
    ],
    "answer": "el armario",
@@ -181,9 +181,9 @@
    "sourcePage": 4,
    "source": "authored",
    "options": [
-    "hay",
     "es",
-    "está"
+    "está",
+    "hay"
    ],
    "id": "b|sec-2|second-spanish|any|0#13"
   },
@@ -196,9 +196,9 @@
    "sourcePage": 4,
    "source": "authored",
    "options": [
-    "-a / -ción",
+    "-és / -án",
     "-o / -or",
-    "-és / -án"
+    "-a / -ción"
    ],
    "id": "b|sec-2|second-spanish|any|0#14"
   },
@@ -237,8 +237,8 @@
    "source": "printed",
    "options": [
     "sobre",
-    "detrás de",
-    "a la izquierda de"
+    "a la izquierda de",
+    "detrás de"
    ],
    "id": "b|sec-2|second-spanish|any|0#17"
   },
@@ -251,9 +251,9 @@
    "sourcePage": 6,
    "source": "printed",
    "options": [
-    "derecha",
+    "debajo",
     "delante",
-    "debajo"
+    "derecha"
    ],
    "id": "b|sec-2|second-spanish|any|0#18"
   },
@@ -266,8 +266,8 @@
    "sourcePage": 6,
    "source": "authored",
    "options": [
-    "detrás de",
     "debajo de",
+    "detrás de",
     "a la derecha de"
    ],
    "id": "b|sec-2|second-spanish|any|0#19"
@@ -282,8 +282,8 @@
    "source": "authored",
    "options": [
     "debajo de",
-    "detrás de",
-    "a la izquierda de"
+    "a la izquierda de",
+    "detrás de"
    ],
    "id": "b|sec-2|second-spanish|any|0#20"
   },
@@ -316,8 +316,8 @@
    "sourcePage": 9,
    "source": "authored",
    "options": [
-    "tienen el mismo sonido",
     "tienen sonidos completamente distintos",
+    "tienen el mismo sonido",
     "la (v) se pronuncia como (f)"
    ],
    "id": "b|sec-2|second-spanish|any|0#23"
@@ -446,9 +446,9 @@
    "sourcePage": 5,
    "source": "printed",
    "options": [
+    "antigua",
     "oscura",
-    "bonita",
-    "antigua"
+    "bonita"
    ],
    "id": "b|sec-2|second-spanish|any|0#33"
   },
@@ -461,8 +461,8 @@
    "sourcePage": 5,
    "source": "printed",
    "options": [
-    "antigua",
     "fea",
+    "antigua",
     "ruidosa"
    ],
    "id": "b|sec-2|second-spanish|any|0#34"
@@ -477,8 +477,8 @@
    "source": "printed",
    "options": [
     "fea",
-    "tranquila",
-    "pequeña"
+    "pequeña",
+    "tranquila"
    ],
    "id": "b|sec-2|second-spanish|any|0#35"
   },
@@ -683,9 +683,9 @@
    "sourcePage": 16,
    "source": "authored",
    "options": [
-    "tiene",
+    "está",
     "hay",
-    "está"
+    "tiene"
    ],
    "id": "b|sec-2|second-spanish|any|1#1"
   },
@@ -698,9 +698,9 @@
    "sourcePage": 16,
    "source": "authored",
    "options": [
-    "las cantidades en plural",
+    "la hora",
     "el lugar de un objeto",
-    "la hora"
+    "las cantidades en plural"
    ],
    "id": "b|sec-2|second-spanish|any|1#2"
   },
@@ -713,9 +713,9 @@
    "sourcePage": 16,
    "source": "printed",
    "options": [
-    "Cuántas",
     "Cuántos",
-    "Cuánto"
+    "Cuánto",
+    "Cuántas"
    ],
    "id": "b|sec-2|second-spanish|any|1#3"
   },
@@ -728,8 +728,8 @@
    "sourcePage": 16,
    "source": "authored",
    "options": [
-    "Cuántos",
     "Cuántas",
+    "Cuántos",
     "Cuánta"
    ],
    "id": "b|sec-2|second-spanish|any|1#4"
@@ -743,9 +743,9 @@
    "sourcePage": 15,
    "source": "authored",
    "options": [
-    "es",
+    "hay",
     "tiene",
-    "hay"
+    "es"
    ],
    "id": "b|sec-2|second-spanish|any|1#5"
   },
@@ -758,9 +758,9 @@
    "sourcePage": 15,
    "source": "authored",
    "options": [
+    "está",
     "tiene",
-    "es",
-    "está"
+    "es"
    ],
    "id": "b|sec-2|second-spanish|any|1#6"
   },
@@ -773,8 +773,8 @@
    "sourcePage": 15,
    "source": "authored",
    "options": [
-    "está",
     "es",
+    "está",
     "tiene"
    ],
    "id": "b|sec-2|second-spanish|any|1#7"
@@ -798,9 +798,9 @@
    "sourcePage": 17,
    "source": "authored",
    "options": [
-    "la cocina",
     "el baño",
-    "el dormitorio"
+    "el dormitorio",
+    "la cocina"
    ],
    "id": "b|sec-2|second-spanish|any|1#9"
   },
@@ -813,9 +813,9 @@
    "sourcePage": 17,
    "source": "authored",
    "options": [
-    "el baño",
     "la cocina",
-    "el salón"
+    "el salón",
+    "el baño"
    ],
    "id": "b|sec-2|second-spanish|any|1#10"
   },
@@ -829,8 +829,8 @@
    "source": "authored",
    "options": [
     "el salón",
-    "el baño",
-    "la cocina"
+    "la cocina",
+    "el baño"
    ],
    "id": "b|sec-2|second-spanish|any|1#11"
   },
@@ -843,9 +843,9 @@
    "sourcePage": 17,
    "source": "authored",
    "options": [
-    "el dormitorio",
+    "la cocina",
     "el comedor",
-    "la cocina"
+    "el dormitorio"
    ],
    "id": "b|sec-2|second-spanish|any|1#12"
   },
@@ -904,8 +904,8 @@
    "sourcePage": 24,
    "source": "authored",
    "options": [
-    "al",
     "del",
+    "al",
     "a el"
    ],
    "id": "b|sec-2|second-spanish|any|2#2"
@@ -934,8 +934,8 @@
    "sourcePage": 25,
    "source": "printed",
    "options": [
-    "enfrente",
     "entre",
+    "enfrente",
     "a la derecha"
    ],
    "id": "b|sec-2|second-spanish|any|2#4"
@@ -989,9 +989,9 @@
    "sourcePage": 26,
    "source": "authored",
    "options": [
-    "monumentos",
     "monumentoes",
-    "monumentoss"
+    "monumentoss",
+    "monumentos"
    ],
    "id": "b|sec-2|second-spanish|any|2#8"
   },
@@ -1042,9 +1042,9 @@
    "format": "mcq",
    "prompt": "¿A dónde vas para comprar medicina?",
    "options": [
+    "Al cine",
     "A la farmacia",
-    "Al restaurante",
-    "Al cine"
+    "Al restaurante"
    ],
    "answer": "A la farmacia",
    "generated": true,
@@ -1057,9 +1057,9 @@
    "format": "mcq",
    "prompt": "¿A dónde vas para comer?",
    "options": [
-    "Al restaurante",
     "A la farmacia",
-    "A la estación"
+    "A la estación",
+    "Al restaurante"
    ],
    "answer": "Al restaurante",
    "generated": true,
@@ -1072,9 +1072,9 @@
    "format": "mcq",
    "prompt": "¿A dónde vas para ver películas?",
    "options": [
-    "Al cine",
     "A la biblioteca",
-    "A la playa"
+    "A la playa",
+    "Al cine"
    ],
    "answer": "Al cine",
    "generated": true,
@@ -1088,8 +1088,8 @@
    "prompt": "¿A dónde vas para coger el tren?",
    "options": [
     "A la estación",
-    "Al aeropuerto",
-    "Al mercado"
+    "Al mercado",
+    "Al aeropuerto"
    ],
    "answer": "A la estación",
    "generated": true,
@@ -1106,8 +1106,8 @@
    "source": "authored",
    "options": [
     "a",
-    "de",
-    "en"
+    "en",
+    "de"
    ],
    "id": "b|sec-2|second-spanish|any|3#1"
   },
@@ -1140,9 +1140,9 @@
    "sourcePage": 36,
    "source": "authored",
    "options": [
-    "primero",
+    "tercero",
     "segundo",
-    "tercero"
+    "primero"
    ],
    "id": "b|sec-2|second-spanish|any|3#4"
   },
@@ -1155,8 +1155,8 @@
    "sourcePage": 36,
    "source": "authored",
    "options": [
-    "tercero",
     "primero",
+    "tercero",
     "segundo"
    ],
    "id": "b|sec-2|second-spanish|any|3#5"
@@ -1190,8 +1190,8 @@
    "sourcePage": 34,
    "source": "authored",
    "options": [
-    "teléfono",
     "correo",
+    "teléfono",
     "carta"
    ],
    "id": "b|sec-2|second-spanish|any|3#8"
@@ -1216,9 +1216,9 @@
    "sourcePage": 49,
    "source": "authored",
    "options": [
+    "levanta tarde",
     "despierta",
-    "acuesta",
-    "levanta tarde"
+    "acuesta"
    ],
    "id": "b|sec-2|second-spanish|any|4#1"
   },
@@ -1232,8 +1232,8 @@
    "source": "authored",
    "options": [
     "se acuesta",
-    "se despierta",
-    "se levanta"
+    "se levanta",
+    "se despierta"
    ],
    "id": "b|sec-2|second-spanish|any|4#2"
   },
@@ -1246,8 +1246,8 @@
    "sourcePage": 49,
    "source": "authored",
    "options": [
-    "hace",
     "pone",
+    "hace",
     "limpia"
    ],
    "id": "b|sec-2|second-spanish|any|4#3"
@@ -1261,8 +1261,8 @@
    "sourcePage": 50,
    "source": "printed",
    "options": [
-    "Por",
     "A",
+    "Por",
     "Al"
    ],
    "id": "b|sec-2|second-spanish|any|4#4"
@@ -1301,9 +1301,9 @@
    "sourcePage": 48,
    "source": "authored",
    "options": [
+    "en",
     "a",
-    "por",
-    "en"
+    "por"
    ],
    "id": "b|sec-2|second-spanish|any|4#7"
   },
@@ -1336,8 +1336,8 @@
    "sourcePage": 49,
    "source": "authored",
    "options": [
-    "empiezo",
     "empezo",
+    "empiezo",
     "empieze"
    ],
    "id": "b|sec-2|second-spanish|any|4#10"
@@ -1374,9 +1374,9 @@
    "format": "mcq",
    "prompt": "Completa: ______ la tarde vuelvo del colegio.",
    "options": [
-    "Por",
+    "En",
     "A",
-    "En"
+    "Por"
    ],
    "answer": "Por",
    "generated": true,
@@ -1404,8 +1404,8 @@
    "format": "mcq",
    "prompt": "Completa: ______ las 8 ceno.",
    "options": [
-    "A",
     "Por",
+    "A",
     "En"
    ],
    "answer": "A",
@@ -1420,8 +1420,8 @@
    "prompt": "Completa: ______ la mañana empiezo mis clases.",
    "options": [
     "Por",
-    "A",
-    "Al"
+    "Al",
+    "A"
    ],
    "answer": "Por",
    "generated": true,
@@ -1438,8 +1438,8 @@
    "source": "authored",
    "options": [
     "encanta",
-    "encantan",
-    "encanto"
+    "encanto",
+    "encantan"
    ],
    "id": "b|sec-2|second-spanish|any|5#1"
   },
@@ -1467,9 +1467,9 @@
    "sourcePage": 59,
    "source": "authored",
    "options": [
-    "nada",
+    "bastante",
     "mucho",
-    "bastante"
+    "nada"
    ],
    "id": "b|sec-2|second-spanish|any|5#3"
   },
@@ -1502,8 +1502,8 @@
    "sourcePage": 59,
    "source": "printed",
    "options": [
-    "porque es muy aburrido",
     "porque es difícil",
+    "porque es muy aburrido",
     "porque no tiene tiempo"
    ],
    "id": "b|sec-2|second-spanish|any|5#6"
@@ -1545,9 +1545,9 @@
    "format": "mcq",
    "prompt": "Completa con que, qui, gue o gui el instrumento musical de cuerdas: ______.",
    "options": [
-    "guitarra",
     "guitara",
-    "gitarra"
+    "gitarra",
+    "guitarra"
    ],
    "answer": "guitarra",
    "generated": true,
@@ -1560,9 +1560,9 @@
    "format": "mcq",
    "prompt": "Completa con que, qui, gue o gui el lugar público con árboles donde se pasea: ______.",
    "options": [
-    "parque",
+    "parce",
     "parge",
-    "parce"
+    "parque"
    ],
    "answer": "parque",
    "generated": true,
@@ -1575,9 +1575,9 @@
    "format": "mcq",
    "prompt": "Completa con que, qui, gue o gui el nombre propio de hombre: ______.",
    "options": [
-    "Miguel",
     "Miquel",
-    "Migueel"
+    "Migueel",
+    "Miguel"
    ],
    "answer": "Miguel",
    "generated": true,
@@ -1590,9 +1590,9 @@
    "format": "mcq",
    "prompt": "Completa con que, qui, gue o gui la primera persona del verbo querer: ______.",
    "options": [
-    "quiero",
     "guiero",
-    "quero"
+    "quero",
+    "quiero"
    ],
    "answer": "quiero",
    "generated": true,
@@ -1605,9 +1605,9 @@
    "format": "mcq",
    "prompt": "«Mis aficiones» significa:",
    "options": [
-    "mis pasatiempos favoritos",
     "mis tareas escolares",
-    "mis amigos"
+    "mis amigos",
+    "mis pasatiempos favoritos"
    ],
    "answer": "mis pasatiempos favoritos",
    "generated": true,
@@ -1636,8 +1636,8 @@
    "prompt": "Completa con que, qui, gue o gui: Par___",
    "options": [
     "parque",
-    "parge",
-    "parce"
+    "parce",
+    "parge"
    ],
    "answer": "parque",
    "generated": true,
@@ -1650,9 +1650,9 @@
    "format": "mcq",
    "prompt": "Completa con que, qui, gue o gui: Mi___l",
    "options": [
+    "Migueel",
     "Miguel",
-    "Miquel",
-    "Migueel"
+    "Miquel"
    ],
    "answer": "Miguel",
    "generated": true,
@@ -1665,9 +1665,9 @@
    "format": "mcq",
    "prompt": "Completa con que, qui, gue o gui: ___ero",
    "options": [
-    "quiero",
     "guiero",
-    "quero"
+    "quero",
+    "quiero"
    ],
    "answer": "quiero",
    "generated": true,
@@ -1683,8 +1683,8 @@
    "sourcePage": 66,
    "source": "printed",
    "options": [
-    "por",
     "a",
+    "por",
     "en"
    ],
    "id": "b|sec-2|second-spanish|any|6#1"
@@ -1698,8 +1698,8 @@
    "sourcePage": 66,
    "source": "printed",
    "options": [
-    "en",
     "por",
+    "en",
     "a"
    ],
    "id": "b|sec-2|second-spanish|any|6#2"
@@ -1763,9 +1763,9 @@
    "sourcePage": 67,
    "source": "authored",
    "options": [
-    "pongo",
     "pono",
-    "pones"
+    "pones",
+    "pongo"
    ],
    "id": "b|sec-2|second-spanish|any|6#7"
   },
@@ -1799,8 +1799,8 @@
    "sourcePage": 76,
    "source": "authored",
    "options": [
-    "hace",
     "hay",
+    "hace",
     "está"
    ],
    "id": "b|sec-2|second-spanish|any|7#1"
@@ -1814,9 +1814,9 @@
    "sourcePage": 76,
    "source": "authored",
    "options": [
-    "hace",
     "es",
-    "está"
+    "está",
+    "hace"
    ],
    "id": "b|sec-2|second-spanish|any|7#2"
   },
@@ -1830,8 +1830,8 @@
    "source": "authored",
    "options": [
     "está",
-    "hace",
-    "hay"
+    "hay",
+    "hace"
    ],
    "id": "b|sec-2|second-spanish|any|7#3"
   },
@@ -2044,9 +2044,9 @@
    "sourcePage": 75,
    "source": "printed",
    "options": [
-    "sol / calor",
+    "frío / nieve",
     "niebla / granizo",
-    "frío / nieve"
+    "sol / calor"
    ],
    "id": "b|sec-2|second-spanish|any|7#21"
   },
@@ -2059,9 +2059,9 @@
    "sourcePage": 75,
    "source": "printed",
    "options": [
-    "es",
+    "hay",
     "hace",
-    "hay"
+    "es"
    ],
    "id": "b|sec-2|second-spanish|any|7#22"
   },
@@ -2074,9 +2074,9 @@
    "sourcePage": 75,
    "source": "printed",
    "options": [
-    "caluroso / húmedo",
+    "niebla / viento",
     "sol / calor",
-    "niebla / viento"
+    "caluroso / húmedo"
    ],
    "id": "b|sec-2|second-spanish|any|7#23"
   },
@@ -2101,8 +2101,8 @@
    "source": "printed",
    "options": [
     "En la panadería",
-    "En la carnicería",
-    "En la pescadería"
+    "En la pescadería",
+    "En la carnicería"
    ],
    "id": "b|sec-2|second-spanish|any|8#1"
   },
@@ -2115,9 +2115,9 @@
    "sourcePage": 91,
    "source": "printed",
    "options": [
+    "En la lechería",
     "En la pescadería",
-    "En la frutería",
-    "En la lechería"
+    "En la frutería"
    ],
    "id": "b|sec-2|second-spanish|any|8#2"
   },
@@ -2130,9 +2130,9 @@
    "sourcePage": 91,
    "source": "printed",
    "options": [
-    "En la frutería",
+    "En la carnicería",
     "En la panadería",
-    "En la carnicería"
+    "En la frutería"
    ],
    "id": "b|sec-2|second-spanish|any|8#3"
   },
@@ -2145,9 +2145,9 @@
    "sourcePage": 91,
    "source": "printed",
    "options": [
-    "En la carnicería",
     "En la lechería",
-    "En la pescadería"
+    "En la pescadería",
+    "En la carnicería"
    ],
    "id": "b|sec-2|second-spanish|any|8#4"
   },
@@ -2160,9 +2160,9 @@
    "sourcePage": 91,
    "source": "printed",
    "options": [
-    "En la lechería",
     "En la frutería",
-    "En la panadería"
+    "En la panadería",
+    "En la lechería"
    ],
    "id": "b|sec-2|second-spanish|any|8#5"
   },
@@ -2215,9 +2215,9 @@
    "sourcePage": 101,
    "source": "authored",
    "options": [
-    "cinco",
+    "cuatro",
     "tres",
-    "cuatro"
+    "cinco"
    ],
    "id": "b|sec-2|second-spanish|any|9#1"
   },
@@ -2240,9 +2240,9 @@
    "sourcePage": 101,
    "source": "authored",
    "options": [
-    "al mediodía, entre las dos y las tres",
+    "por la noche a las diez",
     "por la mañana a las siete",
-    "por la noche a las diez"
+    "al mediodía, entre las dos y las tres"
    ],
    "id": "b|sec-2|second-spanish|any|9#3"
   },
@@ -2265,8 +2265,8 @@
    "sourcePage": 101,
    "source": "authored",
    "options": [
-    "una fruta, un flan o un helado",
     "sopa o ensalada",
+    "una fruta, un flan o un helado",
     "carne o pollo"
    ],
    "id": "b|sec-2|second-spanish|any|9#5"
@@ -2331,9 +2331,9 @@
    "sourcePage": 109,
    "source": "printed",
    "options": [
+    "un helado",
     "sopa de tomate",
-    "pollo asado",
-    "un helado"
+    "pollo asado"
    ],
    "id": "b|sec-2|second-spanish|any|10#1"
   },
@@ -2371,8 +2371,8 @@
    "sourcePage": 108,
    "source": "authored",
    "options": [
-    "postres",
     "primeros",
+    "postres",
     "segundos"
    ],
    "id": "b|sec-2|second-spanish|any|10#4"
@@ -2427,9 +2427,9 @@
    "sourcePage": 119,
    "source": "printed",
    "options": [
-    "pasteles",
     "globos",
-    "regalos"
+    "regalos",
+    "pasteles"
    ],
    "id": "b|sec-2|second-spanish|any|11#1"
   },
@@ -2442,9 +2442,9 @@
    "sourcePage": 119,
    "source": "printed",
    "options": [
-    "globos",
+    "regalos",
     "velas",
-    "regalos"
+    "globos"
    ],
    "id": "b|sec-2|second-spanish|any|11#2"
   },
@@ -2458,8 +2458,8 @@
    "source": "printed",
    "options": [
     "regalos",
-    "postres",
-    "globos"
+    "globos",
+    "postres"
    ],
    "id": "b|sec-2|second-spanish|any|11#3"
   },
@@ -2473,8 +2473,8 @@
    "source": "printed",
    "options": [
     "velas",
-    "globos",
-    "tartas"
+    "tartas",
+    "globos"
    ],
    "id": "b|sec-2|second-spanish|any|11#4"
   },
@@ -2517,9 +2517,9 @@
    "sourcePage": 119,
    "source": "authored",
    "options": [
-    "muy divertida y todos cantan y bailan",
+    "triste y silenciosa",
     "aburrida y nadie baila",
-    "triste y silenciosa"
+    "muy divertida y todos cantan y bailan"
    ],
    "id": "b|sec-2|second-spanish|any|11#8"
   },

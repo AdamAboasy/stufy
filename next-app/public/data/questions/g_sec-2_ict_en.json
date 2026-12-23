@@ -33,8 +33,8 @@
    "format": "mcq",
    "prompt": "A static web page can be saved with the extension:",
    "options": [
-    "htm or html",
     "php or aspx",
+    "htm or html",
     "sql or mdb"
    ],
    "answer": "htm or html",
@@ -58,9 +58,9 @@
    "format": "mcq",
    "prompt": "The code of a dynamic web page is executed on:",
    "options": [
+    "the printer",
     "the server",
-    "the client browser only",
-    "the printer"
+    "the client browser only"
    ],
    "answer": "the server",
    "generated": true,
@@ -84,8 +84,8 @@
    "prompt": "The hardware server is:",
    "options": [
     "a device with high technical specifications that controls the rest of the network devices",
-    "a role run in the network through software",
-    "a browser program"
+    "a browser program",
+    "a role run in the network through software"
    ],
    "answer": "a device with high technical specifications that controls the rest of the network devices",
    "generated": true,
@@ -98,9 +98,9 @@
    "format": "mcq",
    "prompt": "The aim of the project in this unit is:",
    "options": [
+    "designing a computer game",
     "designing and creating a site of an illustrated dictionary of computer terms using free or open source programs",
-    "building a social network",
-    "designing a computer game"
+    "building a social network"
    ],
    "answer": "designing and creating a site of an illustrated dictionary of computer terms using free or open source programs",
    "generated": true,
@@ -123,8 +123,8 @@
    "format": "mcq",
    "prompt": "One of the tasks to be implemented in creating the site is:",
    "options": [
-    "adding a term in Arabic and English with its scientific definition and a picture",
     "writing a book about computers",
+    "adding a term in Arabic and English with its scientific definition and a picture",
     "printing the dictionary on paper"
    ],
    "answer": "adding a term in Arabic and English with its scientific definition and a picture",
@@ -164,8 +164,8 @@
    "prompt": "The first stage of the implementation of the project is:",
    "options": [
     "determining the project's web pages, the name of each page, the purpose and its content",
-    "creating the database tables",
-    "publishing the site on the internet"
+    "publishing the site on the internet",
+    "creating the database tables"
    ],
    "answer": "determining the project's web pages, the name of each page, the purpose and its content",
    "generated": true,
@@ -188,9 +188,9 @@
    "format": "mcq",
    "prompt": "The Connection.php page is separated in order to:",
    "options": [
+    "delete a term from the database",
     "limit typing the code that connects to the database to one line at the beginning of each page",
-    "show the banner picture on every page",
-    "delete a term from the database"
+    "show the banner picture on every page"
    ],
    "answer": "limit typing the code that connects to the database to one line at the beginning of each page",
    "generated": true,
@@ -214,8 +214,8 @@
    "prompt": "The page used to add a term and all its data in the terminology table is:",
    "options": [
     "Add_Term.php",
-    "Search_Term.php",
-    "Help.php"
+    "Help.php",
+    "Search_Term.php"
    ],
    "answer": "Add_Term.php",
    "generated": true,
@@ -228,9 +228,9 @@
    "format": "mcq",
    "prompt": "The database is:",
    "options": [
-    "a store of a set of structured data associated with a particular subject in order to restore it to make decisions",
+    "a type of computer network",
     "a program for designing web pages",
-    "a type of computer network"
+    "a store of a set of structured data associated with a particular subject in order to restore it to make decisions"
    ],
    "answer": "a store of a set of structured data associated with a particular subject in order to restore it to make decisions",
    "generated": true,
@@ -253,9 +253,9 @@
    "format": "mcq",
    "prompt": "A record in a data table is:",
    "options": [
-    "a row containing all the data for only one person or one case",
+    "the name of the field",
     "a column in the table",
-    "the name of the field"
+    "a row containing all the data for only one person or one case"
    ],
    "answer": "a row containing all the data for only one person or one case",
    "generated": true,
@@ -278,9 +278,9 @@
    "format": "mcq",
    "prompt": "The field data types mentioned in the lesson are:",
    "options": [
+    "Text, Image and Video",
     "String, Numeric and Date",
-    "Integer, Float and Boolean only",
-    "Text, Image and Video"
+    "Integer, Float and Boolean only"
    ],
    "answer": "String, Numeric and Date",
    "generated": true,
@@ -303,9 +303,9 @@
    "format": "mcq",
    "prompt": "The project folder named \"Dictionary\" must be created inside the folder:",
    "options": [
+    "windows",
     "htdocs",
-    "images",
-    "windows"
+    "images"
    ],
    "answer": "htdocs",
    "generated": true,
@@ -328,9 +328,9 @@
    "format": "mcq",
    "prompt": "HTML pages are saved with the extension:",
    "options": [
+    "txt",
     "htm or html",
-    "php only",
-    "txt"
+    "php only"
    ],
    "answer": "htm or html",
    "generated": true,
@@ -354,8 +354,8 @@
    "prompt": "Which of the following tags has no close or end?",
    "options": [
     "<BR>",
-    "<Body>",
-    "<Title>"
+    "<Title>",
+    "<Body>"
    ],
    "answer": "<BR>",
    "generated": true,
@@ -418,9 +418,9 @@
    "format": "mcq",
    "prompt": "The operator $x++ means:",
    "options": [
-    "$x = $x + 1 (increase by 1)",
+    "$x = $x * 1 (multiply by 1)",
     "$x = $x - 1 (decrease by 1)",
-    "$x = $x * 1 (multiply by 1)"
+    "$x = $x + 1 (increase by 1)"
    ],
    "answer": "$x = $x + 1 (increase by 1)",
    "generated": true,
@@ -483,9 +483,9 @@
    "format": "mcq",
    "prompt": "The add term page is named:",
    "options": [
-    "Add_Term.php",
+    "Help.php",
     "Edit_term.php",
-    "Help.php"
+    "Add_Term.php"
    ],
    "answer": "Add_Term.php",
    "generated": true,

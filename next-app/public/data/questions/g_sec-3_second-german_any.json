@@ -9,8 +9,8 @@
    "prompt": "Ergänze den Possessivartikel: ............ Arzt ist sehr freundlich. (ich)",
    "options": [
     "mein",
-    "meine",
     "meinen",
+    "meine",
     "meiner"
    ],
    "answer": "mein",
@@ -24,10 +24,10 @@
    "format": "mcq",
    "prompt": "Ergänze den Possessivartikel: Wie heißt ............ Bruder? (du)",
    "options": [
+    "deiner",
     "dein",
     "deine",
-    "deinen",
-    "deiner"
+    "deinen"
    ],
    "answer": "dein",
    "generated": true,
@@ -40,10 +40,10 @@
    "format": "mcq",
    "prompt": "Ergänze den Possessivartikel: ............ Angebot ist wirklich gut. (er)",
    "options": [
-    "sein",
     "seine",
     "seinen",
-    "seiner"
+    "seiner",
+    "sein"
    ],
    "answer": "sein",
    "generated": true,
@@ -56,10 +56,10 @@
    "format": "mcq",
    "prompt": "Ergänze den Possessivartikel: ............ Medizin schmeckt bitter. (sie, 3. Person Singular)",
    "options": [
-    "ihr",
+    "ihrer",
     "ihre",
     "ihren",
-    "ihrer"
+    "ihr"
    ],
    "answer": "ihre",
    "generated": true,
@@ -72,10 +72,10 @@
    "format": "mcq",
    "prompt": "Ergänze den Possessivartikel: ............ Augen sind blau. (wir)",
    "options": [
-    "unser",
-    "unsere",
     "unseren",
-    "unserer"
+    "unserer",
+    "unser",
+    "unsere"
    ],
    "answer": "unsere",
    "generated": true,
@@ -104,10 +104,10 @@
    "format": "mcq",
    "prompt": "Ergänze den Possessivartikel: ............ Kinder spielen im Garten. (sie, Plural)",
    "options": [
-    "ihr",
-    "ihre",
+    "ihrer",
     "ihren",
-    "ihrer"
+    "ihre",
+    "ihr"
    ],
    "answer": "ihre",
    "generated": true,
@@ -120,10 +120,10 @@
    "format": "mcq",
    "prompt": "Ergänze den Possessivartikel (formell): ............ Name ist Müller, nicht wahr? (Sie)",
    "options": [
-    "Ihr",
-    "Ihre",
     "Ihren",
-    "Ihrer"
+    "Ihrer",
+    "Ihr",
+    "Ihre"
    ],
    "answer": "Ihr",
    "generated": true,
@@ -206,10 +206,10 @@
    "format": "mcq",
    "prompt": "Ergänze die Präposition mit + Dativ: Ich fahre mit ............ Zug.",
    "options": [
-    "dem",
-    "den",
     "der",
-    "das"
+    "den",
+    "das",
+    "dem"
    ],
    "answer": "dem",
    "generated": true,
@@ -223,9 +223,9 @@
    "prompt": "Ergänze die Präposition mit + Dativ: Ich fahre mit ............ U-Bahn.",
    "options": [
     "dem",
+    "das",
     "den",
-    "der",
-    "das"
+    "der"
    ],
    "answer": "der",
    "generated": true,
@@ -238,10 +238,10 @@
    "format": "mcq",
    "prompt": "Ergänze die Präposition mit + Dativ: Ich fahre mit ............ Auto.",
    "options": [
-    "dem",
     "den",
+    "das",
     "der",
-    "das"
+    "dem"
    ],
    "answer": "dem",
    "generated": true,
@@ -254,10 +254,10 @@
    "format": "mcq",
    "prompt": "Wo ist Herr Roth? Er ist vor ............ Haus.",
    "options": [
-    "dem",
-    "den",
     "der",
-    "das"
+    "den",
+    "das",
+    "dem"
    ],
    "answer": "dem",
    "generated": true,
@@ -300,10 +300,10 @@
    "format": "mcq",
    "prompt": "Wohin ist Timo gefahren? ............ Buchladen.",
    "options": [
-    "Zum",
-    "Zur",
     "Nach",
-    "Im"
+    "Zum",
+    "Im",
+    "Zur"
    ],
    "answer": "Zum",
    "generated": true,
@@ -316,10 +316,10 @@
    "format": "mcq",
    "prompt": "Wohin? ............ Post.",
    "options": [
-    "Zum",
+    "Im",
     "Zur",
-    "Nach",
-    "Im"
+    "Zum",
+    "Nach"
    ],
    "answer": "Zur",
    "generated": true,
@@ -342,10 +342,10 @@
    "format": "mcq",
    "prompt": "Ergänze die temporale Präposition: ............ dem Mittagessen gehen wir spazieren.",
    "options": [
+    "Bis",
     "Nach",
-    "Vor",
     "Bei",
-    "Bis"
+    "Vor"
    ],
    "answer": "Nach",
    "generated": true,
@@ -358,10 +358,10 @@
    "format": "mcq",
    "prompt": "Ergänze die temporale Präposition: ............ der Arbeit fahre ich nach Hause.",
    "options": [
-    "Nach",
     "Vor",
     "Bei",
-    "Bis"
+    "Bis",
+    "Nach"
    ],
    "answer": "Nach",
    "generated": true,
@@ -374,10 +374,10 @@
    "format": "mcq",
    "prompt": "Ergänze die temporale Präposition: ............ dem Ausflug sind wir sehr müde.",
    "options": [
-    "Nach",
-    "Vor",
     "Bei",
-    "Bis"
+    "Bis",
+    "Nach",
+    "Vor"
    ],
    "answer": "Vor",
    "generated": true,
@@ -411,9 +411,9 @@
    "prompt": "Höfliche Aufforderung (Konjunktiv II): ............ Sie bitte die Brille reparieren?",
    "options": [
     "Können",
-    "Könnten",
+    "Könnt",
     "Konnten",
-    "Könnt"
+    "Könnten"
    ],
    "answer": "Könnten",
    "generated": true,
@@ -427,8 +427,8 @@
    "prompt": "Höfliche Aufforderung (Konjunktiv II): ............ Sie bitte einen Moment warten?",
    "options": [
     "Werden",
-    "Würden",
     "Wurden",
+    "Würden",
     "Werdet"
    ],
    "answer": "Würden",
@@ -472,10 +472,10 @@
    "format": "mcq",
    "prompt": "Demonstrativpronomen (Nominativ): ............ Rock ist super.",
    "options": [
-    "Der",
     "Den",
+    "Das",
     "Dem",
-    "Das"
+    "Der"
    ],
    "answer": "Der",
    "generated": true,
@@ -488,9 +488,9 @@
    "format": "mcq",
    "prompt": "Demonstrativpronomen (Nominativ): ............ Kleid finde ich langweilig.",
    "options": [
-    "Der",
-    "Den",
     "Das",
+    "Den",
+    "Der",
     "Die"
    ],
    "answer": "Das",
@@ -520,9 +520,9 @@
    "format": "mcq",
    "prompt": "Welcher Rock? — ............ .",
    "options": [
+    "Diesem",
     "Dieser",
     "Diesen",
-    "Diesem",
     "Dieses"
    ],
    "answer": "Dieser",
@@ -537,9 +537,9 @@
    "prompt": "Welches Kleid? — ............ .",
    "options": [
     "Dieser",
-    "Diesen",
+    "Diese",
     "Dieses",
-    "Diese"
+    "Diesen"
    ],
    "answer": "Dieses",
    "generated": true,

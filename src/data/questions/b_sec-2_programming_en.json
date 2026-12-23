@@ -118,10 +118,10 @@
    "format": "mcq",
    "prompt": "From the following options (A–D), choose the one that is NOT an appropriate description of services that use AI.",
    "options": [
-    "A recommendation system predicts preferences from past behavior data and displays recommendations.",
     "A voice assistant recognizes a voice, understands commands, and executes them.",
-    "Machine translation is a system in which humans manually translate foreign languages.",
-    "Face recognition automatically detects and identifies human faces in photographs."
+    "A recommendation system predicts preferences from past behavior data and displays recommendations.",
+    "Face recognition automatically detects and identifies human faces in photographs.",
+    "Machine translation is a system in which humans manually translate foreign languages."
    ],
    "answer": "Machine translation is a system in which humans manually translate foreign languages.",
    "generated": true,
@@ -154,10 +154,10 @@
    "format": "mcq",
    "prompt": "Which AI ethics basic principle is most closely related to ensuring that a hiring AI evaluates fairly regardless of gender?",
    "options": [
-    "Fairness",
-    "Transparency",
     "Privacy protection",
-    "Accountability"
+    "Transparency",
+    "Accountability",
+    "Fairness"
    ],
    "answer": "Fairness",
    "generated": true,
@@ -170,10 +170,10 @@
    "format": "mcq",
    "prompt": "Which AI ethics basic principle is most closely related to disclosing the AI's decision-making process to users in an easy-to-understand way?",
    "options": [
-    "Fairness",
-    "Transparency",
     "Privacy protection",
-    "Accountability"
+    "Transparency",
+    "Accountability",
+    "Fairness"
    ],
    "answer": "Transparency",
    "generated": true,
@@ -186,10 +186,10 @@
    "format": "mcq",
    "prompt": "Which AI ethics basic principle is most closely related to not using collected personal data for purposes other than as originally intended?",
    "options": [
-    "Fairness",
+    "Accountability",
     "Transparency",
-    "Privacy protection",
-    "Accountability"
+    "Fairness",
+    "Privacy protection"
    ],
    "answer": "Privacy protection",
    "generated": true,
@@ -203,9 +203,9 @@
    "prompt": "Which AI ethics basic principle is most closely related to being answerable when an AI's diagnostic result turns out to be wrong?",
    "options": [
     "Fairness",
-    "Transparency",
     "Privacy protection",
-    "Accountability"
+    "Accountability",
+    "Transparency"
    ],
    "answer": "Accountability",
    "generated": true,
@@ -299,8 +299,8 @@
    "prompt": "From the following options (A–D), choose the most appropriate reason for providing a DMZ.",
    "options": [
     "To improve communication speed.",
-    "To expose all servers to the outside.",
     "To prevent damage to the internal network even if a public-facing server is attacked.",
+    "To expose all servers to the outside.",
     "To automatically detect and remove viruses."
    ],
    "answer": "To prevent damage to the internal network even if a public-facing server is attacked.",
@@ -314,10 +314,10 @@
    "format": "mcq",
    "prompt": "From the following options (A–D), choose the one that most appropriately describes the concept of zero trust.",
    "options": [
+    "Only access from outside needs to be monitored.",
     "Access from within the organization's network is safe, so verification is unnecessary.",
-    "A firewall alone is sufficient to protect the network.",
     "No communication is trusted and is always verified.",
-    "Only access from outside needs to be monitored."
+    "A firewall alone is sufficient to protect the network."
    ],
    "answer": "No communication is trusted and is always verified.",
    "generated": true,
@@ -401,9 +401,9 @@
    "prompt": "From the following options (A–D), choose the one that most appropriately describes the three-tier architecture of a web application.",
    "options": [
     "The frontend has the role of storing and managing data.",
+    "The database has the role of displaying screens to users.",
     "The backend is the part that users interact with directly on the browser.",
-    "In response to user actions, the frontend, backend, and database cooperate to perform processing.",
-    "The database has the role of displaying screens to users."
+    "In response to user actions, the frontend, backend, and database cooperate to perform processing."
    ],
    "answer": "In response to user actions, the frontend, backend, and database cooperate to perform processing.",
    "generated": true,
@@ -417,8 +417,8 @@
    "prompt": "Which tier of an SNS does the timeline screen belong to?",
    "options": [
     "Frontend",
-    "Backend",
-    "Database"
+    "Database",
+    "Backend"
    ],
    "answer": "Frontend",
    "generated": true,
@@ -431,9 +431,9 @@
    "format": "mcq",
    "prompt": "Which tier of an SNS does the processing that determines the audience for a post belong to?",
    "options": [
-    "Frontend",
+    "Database",
     "Backend",
-    "Database"
+    "Frontend"
    ],
    "answer": "Backend",
    "generated": true,
@@ -461,8 +461,8 @@
    "format": "mcq",
    "prompt": "Which tier of an SNS does the post screen belong to?",
    "options": [
-    "Frontend",
     "Backend",
+    "Frontend",
     "Database"
    ],
    "answer": "Frontend",
@@ -603,8 +603,8 @@
    "prompt": "Which technology is used to describe the structure of headings and paragraphs?",
    "options": [
     "HTML",
-    "CSS",
-    "JavaScript"
+    "JavaScript",
+    "CSS"
    ],
    "answer": "HTML",
    "generated": true,
@@ -617,9 +617,9 @@
    "format": "mcq",
    "prompt": "Which technology is used to change the color and size of text?",
    "options": [
-    "HTML",
+    "JavaScript",
     "CSS",
-    "JavaScript"
+    "HTML"
    ],
    "answer": "CSS",
    "generated": true,
@@ -632,9 +632,9 @@
    "format": "mcq",
    "prompt": "Which technology is used to update part of the screen when a button is pressed?",
    "options": [
+    "JavaScript",
     "HTML",
-    "CSS",
-    "JavaScript"
+    "CSS"
    ],
    "answer": "JavaScript",
    "generated": true,
@@ -648,8 +648,8 @@
    "prompt": "Which technology is used to place images and links?",
    "options": [
     "HTML",
-    "CSS",
-    "JavaScript"
+    "JavaScript",
+    "CSS"
    ],
    "answer": "HTML",
    "generated": true,
@@ -662,9 +662,9 @@
    "format": "mcq",
    "prompt": "Which technology is used to set the background color of the entire page?",
    "options": [
+    "JavaScript",
     "HTML",
-    "CSS",
-    "JavaScript"
+    "CSS"
    ],
    "answer": "CSS",
    "generated": true,
@@ -722,10 +722,10 @@
    "format": "mcq",
    "prompt": "From the following options (A–D), choose the one that most appropriately describes the characteristics of media.",
    "options": [
-    "Radio is a medium that conveys information through video and audio.",
+    "TV is a medium that allows two-way interaction with users.",
     "Newspapers are media highly effective at spreading information rapidly.",
     "SNS is a medium that allows users to post and share information.",
-    "TV is a medium that allows two-way interaction with users."
+    "Radio is a medium that conveys information through video and audio."
    ],
    "answer": "SNS is a medium that allows users to post and share information.",
    "generated": true,
@@ -768,9 +768,9 @@
    "format": "mcq",
    "prompt": "From the following options (A–D), choose the one that is NOT included in the four principles of design (CRAP principles).",
    "options": [
-    "Contrast",
     "Encryption",
     "Alignment",
+    "Contrast",
     "Proximity"
    ],
    "answer": "Encryption",
@@ -785,9 +785,9 @@
    "prompt": "From the following options (A–D), choose the one that most appropriately describes the concept of user-centered design.",
    "options": [
     "Prioritize the design that the developer finds easy to use.",
+    "Use as many of the latest technologies as possible.",
     "Place the highest importance on visual design.",
-    "Begin the design from what the user needs.",
-    "Use as many of the latest technologies as possible."
+    "Begin the design from what the user needs."
    ],
    "answer": "Begin the design from what the user needs.",
    "generated": true,
@@ -962,10 +962,10 @@
    "format": "mcq",
    "prompt": "Which are key concepts of this lesson?",
    "options": [
-    "Social networks and e-commerce",
     "Quadratic equations",
+    "Geological maps",
     "Chemical reactions",
-    "Geological maps"
+    "Social networks and e-commerce"
    ],
    "answer": "Social networks and e-commerce",
    "generated": true,
@@ -988,10 +988,10 @@
    "format": "mcq",
    "prompt": "Computing performed near the data source instead of a distant data centre is called:",
    "options": [
-    "edge computing",
-    "quantum computing",
     "public cloud computing",
-    "parallel computing"
+    "parallel computing",
+    "quantum computing",
+    "edge computing"
    ],
    "answer": "edge computing",
    "generated": true,
@@ -1016,8 +1016,8 @@
    "options": [
     "communicates, works and does business",
     "farms only",
-    "practises medicine only",
-    "teaches only"
+    "teaches only",
+    "practises medicine only"
    ],
    "answer": "communicates, works and does business",
    "generated": true,
@@ -1060,10 +1060,10 @@
    "format": "mcq",
    "prompt": "Machine learning, deep learning and generative AI are:",
    "options": [
+    "identical concepts",
     "interrelated concepts inside one field",
-    "contradictory ideas",
     "unrelated topics",
-    "identical concepts"
+    "contradictory ideas"
    ],
    "answer": "interrelated concepts inside one field",
    "generated": true,
@@ -1086,9 +1086,9 @@
    "format": "mcq",
    "prompt": "Neural networks are the basis of:",
    "options": [
-    "deep learning",
     "e-commerce",
     "encryption",
+    "deep learning",
     "edge computing"
    ],
    "answer": "deep learning",
@@ -1113,9 +1113,9 @@
    "prompt": "Hallucination in generative AI means:",
    "options": [
     "producing incorrect information that looks convincing",
-    "the model stopping",
+    "faster processing",
     "refusing to answer",
-    "faster processing"
+    "the model stopping"
    ],
    "answer": "producing incorrect information that looks convincing",
    "generated": true,
@@ -1158,10 +1158,10 @@
    "format": "mcq",
    "prompt": "Voice assistants and machine translation are examples of:",
    "options": [
-    "AI in daily life",
-    "encryption",
+    "database administration",
     "network design",
-    "database administration"
+    "AI in daily life",
+    "encryption"
    ],
    "answer": "AI in daily life",
    "generated": true,
@@ -1184,10 +1184,10 @@
    "format": "mcq",
    "prompt": "Human judgement remains necessary when the matter involves:",
    "options": [
-    "ethics, privacy and responsibility",
+    "the number of users",
     "calculation speed",
-    "data size",
-    "the number of users"
+    "ethics, privacy and responsibility",
+    "data size"
    ],
    "answer": "ethics, privacy and responsibility",
    "generated": true,
@@ -1211,9 +1211,9 @@
    "prompt": "The black box problem means:",
    "options": [
     "it is hard to understand how the model reached its decision",
+    "running costs rise",
     "the hardware fails",
-    "data is missing",
-    "running costs rise"
+    "data is missing"
    ],
    "answer": "it is hard to understand how the model reached its decision",
    "generated": true,
@@ -1256,9 +1256,9 @@
    "format": "mcq",
    "prompt": "Which are the core principles of AI ethics?",
    "options": [
-    "Fairness, transparency, privacy protection and accountability",
     "Speed, accuracy and cost",
     "Expansion and profit",
+    "Fairness, transparency, privacy protection and accountability",
     "Memorising and repeating"
    ],
    "answer": "Fairness, transparency, privacy protection and accountability",
@@ -1282,10 +1282,10 @@
    "format": "mcq",
    "prompt": "Using AI responsibly means:",
    "options": [
-    "checking for bias, explaining decisions and knowing who is accountable",
+    "banning it completely",
     "using it everywhere without limits",
     "using it only for critical decisions",
-    "banning it completely"
+    "checking for bias, explaining decisions and knowing who is accountable"
    ],
    "answer": "checking for bias, explaining decisions and knowing who is accountable",
    "generated": true,
@@ -1308,10 +1308,10 @@
    "format": "mcq",
    "prompt": "Transparency in AI means:",
    "options": [
+    "reducing data size",
     "being able to explain how the system decided",
     "hiding how it works",
-    "answering faster",
-    "reducing data size"
+    "answering faster"
    ],
    "answer": "being able to explain how the system decided",
    "generated": true,
@@ -1354,10 +1354,10 @@
    "format": "mcq",
    "prompt": "The protocol used for secure web connections is:",
    "options": [
-    "HTTPS",
+    "DNS",
     "FTP",
-    "SMTP",
-    "DNS"
+    "HTTPS",
+    "SMTP"
    ],
    "answer": "HTTPS",
    "generated": true,
@@ -1380,10 +1380,10 @@
    "format": "mcq",
    "prompt": "Encryption that uses one key for both locking and unlocking is called:",
    "options": [
+    "digital certificate",
     "symmetric encryption",
-    "public key encryption",
     "digital signature",
-    "digital certificate"
+    "public key encryption"
    ],
    "answer": "symmetric encryption",
    "generated": true,
@@ -1408,8 +1408,8 @@
    "options": [
     "the server identity and the validity of its public key",
     "connection speed",
-    "data size",
-    "browser type"
+    "browser type",
+    "data size"
    ],
    "answer": "the server identity and the validity of its public key",
    "generated": true,
@@ -1452,10 +1452,10 @@
    "format": "mcq",
    "prompt": "Defence in depth means:",
    "options": [
-    "stacking several security measures instead of relying on one",
     "relying on one firewall",
-    "dropping monitoring",
-    "stopping updates"
+    "stopping updates",
+    "stacking several security measures instead of relying on one",
+    "dropping monitoring"
    ],
    "answer": "stacking several security measures instead of relying on one",
    "generated": true,
@@ -1479,9 +1479,9 @@
    "prompt": "The isolated zone where public-facing services are placed is called:",
    "options": [
     "DMZ",
-    "LAN",
+    "TLS",
     "VPN",
-    "TLS"
+    "LAN"
    ],
    "answer": "DMZ",
    "generated": true,
@@ -1550,9 +1550,9 @@
    "format": "mcq",
    "prompt": "Risks are prioritised by:",
    "options": [
-    "likelihood multiplied by impact",
     "number of devices only",
     "connection speed",
+    "likelihood multiplied by impact",
     "number of staff"
    ],
    "answer": "likelihood multiplied by impact",
@@ -1578,8 +1578,8 @@
    "options": [
     "containment, eradication and recovery",
     "ignoring and delaying",
-    "stopping the service permanently",
-    "deleting the logs"
+    "deleting the logs",
+    "stopping the service permanently"
    ],
    "answer": "containment, eradication and recovery",
    "generated": true,
@@ -1602,10 +1602,10 @@
    "format": "mcq",
    "prompt": "A response may return to an earlier phase if:",
    "options": [
-    "the assessment of the incident requires it",
     "the incident ends",
     "devices are fewer",
-    "the owner changes"
+    "the owner changes",
+    "the assessment of the incident requires it"
    ],
    "answer": "the assessment of the incident requires it",
    "generated": true,
@@ -1648,9 +1648,9 @@
    "format": "mcq",
    "prompt": "The frontend is responsible for:",
    "options": [
-    "what the user sees and interacts with in the browser",
     "storing data on the server",
     "managing databases",
+    "what the user sees and interacts with in the browser",
     "encrypting traffic"
    ],
    "answer": "what the user sees and interacts with in the browser",
@@ -1674,10 +1674,10 @@
    "format": "mcq",
    "prompt": "The backend handles:",
    "options": [
-    "processing requests, logic and data storage",
-    "page design",
     "interface colours",
-    "cursor movement"
+    "processing requests, logic and data storage",
+    "cursor movement",
+    "page design"
    ],
    "answer": "processing requests, logic and data storage",
    "generated": true,
@@ -1700,9 +1700,9 @@
    "format": "mcq",
    "prompt": "The data layer is responsible for:",
    "options": [
-    "storing and retrieving data",
     "rendering the page",
     "managing the network",
+    "storing and retrieving data",
     "formatting text"
    ],
    "answer": "storing and retrieving data",
@@ -1772,10 +1772,10 @@
    "format": "mcq",
    "prompt": "GET is used to:",
    "options": [
-    "request data from the server",
+    "encrypt the connection",
     "send sensitive data for storage",
-    "delete data",
-    "encrypt the connection"
+    "request data from the server",
+    "delete data"
    ],
    "answer": "request data from the server",
    "generated": true,
@@ -1798,10 +1798,10 @@
    "format": "mcq",
    "prompt": "HTTP status codes are used to:",
    "options": [
-    "show the result of a request such as success or error",
     "encrypt data",
-    "count users",
-    "compress files"
+    "compress files",
+    "show the result of a request such as success or error",
+    "count users"
    ],
    "answer": "show the result of a request such as success or error",
    "generated": true,
@@ -1834,10 +1834,10 @@
    "format": "mcq",
    "prompt": "CSS is responsible for:",
    "options": [
-    "styling the page and its appearance",
-    "building the structure",
     "programming interactive behaviour",
-    "storing data"
+    "building the structure",
+    "storing data",
+    "styling the page and its appearance"
    ],
    "answer": "styling the page and its appearance",
    "generated": true,
@@ -1886,10 +1886,10 @@
    "format": "mcq",
    "prompt": "Frontend frameworks help by:",
    "options": [
-    "speeding up development and organising code",
     "replacing HTML",
-    "replacing the database",
-    "encrypting traffic"
+    "encrypting traffic",
+    "speeding up development and organising code",
+    "replacing the database"
    ],
    "answer": "speeding up development and organising code",
    "generated": true,
@@ -1932,9 +1932,9 @@
    "format": "mcq",
    "prompt": "Choosing the right medium for a website depends on:",
    "options": [
-    "the purpose and the target audience",
-    "the number of pages only",
     "the colour scheme",
+    "the number of pages only",
+    "the purpose and the target audience",
     "internet speed"
    ],
    "answer": "the purpose and the target audience",
@@ -1958,10 +1958,10 @@
    "format": "mcq",
    "prompt": "Examples of web media types include:",
    "options": [
-    "text, images, audio and video",
     "equations only",
-    "tables only",
-    "maps only"
+    "maps only",
+    "text, images, audio and video",
+    "tables only"
    ],
    "answer": "text, images, audio and video",
    "generated": true,
@@ -1984,10 +1984,10 @@
    "format": "mcq",
    "prompt": "A limitation of heavy media such as video is:",
    "options": [
-    "larger data size and slower loading",
     "easier reading",
+    "no connection needed",
     "smaller files",
-    "no connection needed"
+    "larger data size and slower loading"
    ],
    "answer": "larger data size and slower loading",
    "generated": true,
@@ -2030,10 +2030,10 @@
    "format": "mcq",
    "prompt": "A wireframe or structure plan is used to:",
    "options": [
-    "organise information before the final visual design",
-    "write code",
+    "analyse data",
     "test speed",
-    "analyse data"
+    "organise information before the final visual design",
+    "write code"
    ],
    "answer": "organise information before the final visual design",
    "generated": true,
@@ -2058,8 +2058,8 @@
    "options": [
     "data about users and their behaviour",
     "the designer guess alone",
-    "visitor count only",
-    "file size"
+    "file size",
+    "visitor count only"
    ],
    "answer": "data about users and their behaviour",
    "generated": true,
@@ -2083,9 +2083,9 @@
    "prompt": "Good user experience means:",
    "options": [
     "the user achieves their goals easily",
+    "there are more clicks",
     "the page is crowded",
-    "there are many colours",
-    "there are more clicks"
+    "there are many colours"
    ],
    "answer": "the user achieves their goals easily",
    "generated": true,
@@ -2128,10 +2128,10 @@
    "format": "mcq",
    "prompt": "The PV metric in web analytics means:",
    "options": [
-    "page views",
+    "error count",
     "conversion rate",
-    "load time",
-    "error count"
+    "page views",
+    "load time"
    ],
    "answer": "page views",
    "generated": true,
@@ -2154,10 +2154,10 @@
    "format": "mcq",
    "prompt": "Heuristic evaluation is used to:",
    "options": [
-    "identify problems in the user interface",
-    "measure server speed",
     "analyse costs",
-    "encrypt data"
+    "measure server speed",
+    "encrypt data",
+    "identify problems in the user interface"
    ],
    "answer": "identify problems in the user interface",
    "generated": true,
@@ -2181,9 +2181,9 @@
    "prompt": "Quantitative evaluation relies on:",
    "options": [
     "numbers and measurable metrics",
-    "personal impressions",
     "developer opinions",
-    "random notes"
+    "random notes",
+    "personal impressions"
    ],
    "answer": "numbers and measurable metrics",
    "generated": true,
@@ -2226,9 +2226,9 @@
    "format": "mcq",
    "prompt": "PDCA stands for:",
    "options": [
-    "plan, do, check, act",
-    "write, test, deploy",
     "analyse, design, implement",
+    "write, test, deploy",
+    "plan, do, check, act",
     "read, write, test"
    ],
    "answer": "plan, do, check, act",
@@ -2252,10 +2252,10 @@
    "format": "mcq",
    "prompt": "A/B testing compares:",
    "options": [
-    "two versions to see which performs better",
-    "two servers",
+    "two databases",
     "two programming languages",
-    "two databases"
+    "two versions to see which performs better",
+    "two servers"
    ],
    "answer": "two versions to see which performs better",
    "generated": true,
@@ -2279,8 +2279,8 @@
    "prompt": "Iterative improvement means:",
    "options": [
     "improving the site in successive cycles based on measurement",
-    "rebuilding the site from scratch each time",
     "stopping development after launch",
+    "rebuilding the site from scratch each time",
     "ignoring user feedback"
    ],
    "answer": "improving the site in successive cycles based on measurement",
@@ -2325,9 +2325,9 @@
    "prompt": "Primary data is:",
    "options": [
     "data collected for a specific purpose",
-    "data that already exists",
+    "data that is always inaccurate",
     "deleted data",
-    "data that is always inaccurate"
+    "data that already exists"
    ],
    "answer": "data collected for a specific purpose",
    "generated": true,
@@ -2350,10 +2350,10 @@
    "format": "mcq",
    "prompt": "Sampling aims to:",
    "options": [
+    "transform data",
     "study a part in order to estimate the population",
     "collect all data",
-    "delete outliers",
-    "transform data"
+    "delete outliers"
    ],
    "answer": "study a part in order to estimate the population",
    "generated": true,
@@ -2376,10 +2376,10 @@
    "format": "mcq",
    "prompt": "The data collection method should suit:",
    "options": [
-    "the research question and purpose",
-    "the number of files only",
     "the programming language",
-    "the device type"
+    "the device type",
+    "the research question and purpose",
+    "the number of files only"
    ],
    "answer": "the research question and purpose",
    "generated": true,
@@ -2422,10 +2422,10 @@
    "format": "mcq",
    "prompt": "Data cleaning handles:",
    "options": [
-    "missing values, outliers and duplicates",
-    "interface design",
+    "internet speed",
     "network encryption",
-    "internet speed"
+    "interface design",
+    "missing values, outliers and duplicates"
    ],
    "answer": "missing values, outliers and duplicates",
    "generated": true,
@@ -2448,10 +2448,10 @@
    "format": "mcq",
    "prompt": "The principle “garbage in, garbage out” means:",
    "options": [
-    "analysis quality depends on data quality",
-    "data does not affect results",
     "transformation is unnecessary",
-    "outliers are always useful"
+    "data does not affect results",
+    "outliers are always useful",
+    "analysis quality depends on data quality"
    ],
    "answer": "analysis quality depends on data quality",
    "generated": true,
@@ -2475,9 +2475,9 @@
    "prompt": "Reshaping data aims to:",
    "options": [
     "make it suitable for the analytical purpose",
+    "encrypt it",
     "delete every row",
-    "increase its size",
-    "encrypt it"
+    "increase its size"
    ],
    "answer": "make it suitable for the analytical purpose",
    "generated": true,
@@ -2520,10 +2520,10 @@
    "format": "mcq",
    "prompt": "Examples of open data sources include:",
    "options": [
-    "World Bank Open Data, UN Data and Kaggle",
+    "local device files",
     "personal social media pages",
-    "unverified forums",
-    "local device files"
+    "World Bank Open Data, UN Data and Kaggle",
+    "unverified forums"
    ],
    "answer": "World Bank Open Data, UN Data and Kaggle",
    "generated": true,
@@ -2546,10 +2546,10 @@
    "format": "mcq",
    "prompt": "API data is usually provided in:",
    "options": [
-    "JSON",
-    "MP3",
     "EXE",
-    "ZIP only"
+    "MP3",
+    "ZIP only",
+    "JSON"
    ],
    "answer": "JSON",
    "generated": true,
@@ -2572,10 +2572,10 @@
    "format": "mcq",
    "prompt": "Ways to obtain open data include:",
    "options": [
-    "downloading it in a browser or fetching it programmatically",
-    "copying it by hand from the screen",
+    "deleting it",
     "guessing its values",
-    "deleting it"
+    "downloading it in a browser or fetching it programmatically",
+    "copying it by hand from the screen"
    ],
    "answer": "downloading it in a browser or fetching it programmatically",
    "generated": true,
@@ -2618,9 +2618,9 @@
    "format": "mcq",
    "prompt": "The confidence level indicates:",
    "options": [
+    "the mean only",
     "how confident we are that the interval contains the true value",
     "the sample size",
-    "the mean only",
     "the data type"
    ],
    "answer": "how confident we are that the interval contains the true value",
@@ -2644,10 +2644,10 @@
    "format": "mcq",
    "prompt": "A caution when interpreting hypothesis test results:",
    "options": [
-    "results depend on the sample and on statistical significance limits",
+    "the confidence level does not matter",
     "sample size can be ignored",
-    "results are always exact",
-    "the confidence level does not matter"
+    "results depend on the sample and on statistical significance limits",
+    "results are always exact"
    ],
    "answer": "results depend on the sample and on statistical significance limits",
    "generated": true,
@@ -2670,8 +2670,8 @@
    "format": "mcq",
    "prompt": "Interval estimation gives:",
    "options": [
-    "a range of values instead of one value",
     "one value only",
+    "a range of values instead of one value",
     "no value",
     "an integer only"
    ],
@@ -2717,9 +2717,9 @@
    "prompt": "Multiple regression uses:",
    "options": [
     "more than one independent variable",
-    "one variable only",
+    "categorical variables only",
     "no variables",
-    "categorical variables only"
+    "one variable only"
    ],
    "answer": "more than one independent variable",
    "generated": true,
@@ -2742,10 +2742,10 @@
    "format": "mcq",
    "prompt": "A good model fit:",
    "options": [
+    "means there is no error",
     "does not prove causation",
     "always proves causation",
-    "removes the need for data",
-    "means there is no error"
+    "removes the need for data"
    ],
    "answer": "does not prove causation",
    "generated": true,
@@ -2768,10 +2768,10 @@
    "format": "mcq",
    "prompt": "RMSE and MAE measure:",
    "options": [
-    "the size of the error in the model predictions",
-    "the number of variables",
     "the data size",
-    "the training time"
+    "the number of variables",
+    "the training time",
+    "the size of the error in the model predictions"
    ],
    "answer": "the size of the error in the model predictions",
    "generated": true,
@@ -2840,8 +2840,8 @@
    "format": "mcq",
    "prompt": "Criteria for choosing a chart include:",
    "options": [
-    "the data type and the number of variables",
     "the background colour only",
+    "the data type and the number of variables",
     "the file size",
     "the computer speed"
    ],
@@ -2866,10 +2866,10 @@
    "format": "mcq",
    "prompt": "Honest data storytelling means:",
    "options": [
-    "not misleading the reader through scales or axes",
+    "hiding the source",
     "choosing axes that exaggerate differences",
-    "always deleting outliers",
-    "hiding the source"
+    "not misleading the reader through scales or axes",
+    "always deleting outliers"
    ],
    "answer": "not misleading the reader through scales or axes",
    "generated": true,
@@ -2938,10 +2938,10 @@
    "format": "mcq",
    "prompt": "Unsupervised learning aims to:",
    "options": [
-    "find hidden groups in the data",
-    "use rewards",
+    "generate text",
     "classify labelled data",
-    "generate text"
+    "find hidden groups in the data",
+    "use rewards"
    ],
    "answer": "find hidden groups in the data",
    "generated": true,
@@ -2964,10 +2964,10 @@
    "format": "mcq",
    "prompt": "Because machine learning results depend on data:",
    "options": [
+    "the model is independent of its data",
     "bias in the data affects the results",
     "data has no effect",
-    "bias does not matter",
-    "the model is independent of its data"
+    "bias does not matter"
    ],
    "answer": "bias in the data affects the results",
    "generated": true,
@@ -3011,8 +3011,8 @@
    "prompt": "The layers of a neural network are:",
    "options": [
     "an input layer, hidden layers and an output layer",
-    "one layer only",
     "input and output layers only",
+    "one layer only",
     "data layers only"
    ],
    "answer": "an input layer, hidden layers and an output layer",
@@ -3036,9 +3036,9 @@
    "format": "mcq",
    "prompt": "Each neuron:",
    "options": [
+    "only stores data",
     "multiplies its inputs by the weights and sums them",
     "deletes the inputs",
-    "only stores data",
     "generates text"
    ],
    "answer": "multiplies its inputs by the weights and sums them",
@@ -3062,10 +3062,10 @@
    "format": "mcq",
    "prompt": "Deep learning is characterised by:",
    "options": [
-    "stacking many layers of neural networks",
-    "using one layer",
     "needing no data",
-    "relying on hand-written rules"
+    "using one layer",
+    "relying on hand-written rules",
+    "stacking many layers of neural networks"
    ],
    "answer": "stacking many layers of neural networks",
    "generated": true,
@@ -3108,10 +3108,10 @@
    "format": "mcq",
    "prompt": "The unit a language model adds at each step is called a:",
    "options": [
-    "token",
-    "pixel",
     "byte",
-    "frame"
+    "frame",
+    "pixel",
+    "token"
    ],
    "answer": "token",
    "generated": true,
@@ -3134,9 +3134,9 @@
    "format": "mcq",
    "prompt": "A large model size:",
    "options": [
+    "prevents hallucination",
     "does not guarantee that information is true",
     "always guarantees truth",
-    "prevents hallucination",
     "removes the need for data"
    ],
    "answer": "does not guarantee that information is true",
@@ -3160,9 +3160,9 @@
    "format": "mcq",
    "prompt": "Methods used to align language models include:",
    "options": [
-    "reinforcement learning from human feedback (RLHF)",
     "restarting the computer",
     "deleting the data",
+    "reinforcement learning from human feedback (RLHF)",
     "shrinking the model"
    ],
    "answer": "reinforcement learning from human feedback (RLHF)",
@@ -3200,9 +3200,9 @@
    "source": "authored",
    "options": [
     "TV",
+    "A website",
     "Radio",
-    "A newspaper",
-    "A website"
+    "A newspaper"
    ],
    "id": "b|sec-2|programming|en|13#1"
   },
@@ -3216,8 +3216,8 @@
    "source": "authored",
    "options": [
     "Radio",
-    "TV",
     "A newspaper",
+    "TV",
     "SNS"
    ],
    "id": "b|sec-2|programming|en|13#2"
@@ -3241,10 +3241,10 @@
    "sourcePage": 76,
    "source": "authored",
    "options": [
-    "A website",
-    "A newspaper",
     "TV",
-    "Radio"
+    "Radio",
+    "A website",
+    "A newspaper"
    ],
    "id": "b|sec-2|programming|en|13#4"
   },
@@ -3257,10 +3257,10 @@
    "sourcePage": 76,
    "source": "authored",
    "options": [
-    "SNS (social networking services)",
     "A newspaper",
-    "Radio",
-    "TV"
+    "SNS (social networking services)",
+    "TV",
+    "Radio"
    ],
    "id": "b|sec-2|programming|en|13#5"
   },
@@ -3304,8 +3304,8 @@
    "sourcePage": 85,
    "source": "authored",
    "options": [
-    "Proximity",
     "Contrast",
+    "Proximity",
     "Repetition",
     "Alignment"
    ],
@@ -3321,8 +3321,8 @@
    "source": "authored",
    "options": [
     "Contrast",
-    "Proximity",
     "Repetition",
+    "Proximity",
     "Alignment"
    ],
    "id": "b|sec-2|programming|en|14#26"
@@ -3401,9 +3401,9 @@
    "sourcePage": 91,
    "source": "authored",
    "options": [
-    "The total number of times a page has been viewed",
     "The proportion of visits that ended after viewing only the first page",
-    "The proportion of visits that reached a goal"
+    "The proportion of visits that reached a goal",
+    "The total number of times a page has been viewed"
    ],
    "id": "b|sec-2|programming|en|15#10"
   },
@@ -3416,9 +3416,9 @@
    "sourcePage": 91,
    "source": "authored",
    "options": [
-    "The proportion of visits that ended after viewing only the first page",
+    "The number of unique visitors per day",
     "The total number of times a page has been viewed",
-    "The number of unique visitors per day"
+    "The proportion of visits that ended after viewing only the first page"
    ],
    "id": "b|sec-2|programming|en|15#11"
   },
@@ -3451,9 +3451,9 @@
    "sourcePage": 90,
    "source": "authored",
    "options": [
-    "Experts checking the site against known usability principles",
+    "Asking visitors to fill in a purchase form",
     "Counting page views over a month",
-    "Asking visitors to fill in a purchase form"
+    "Experts checking the site against known usability principles"
    ],
    "id": "b|sec-2|programming|en|15#14"
   },
@@ -3496,10 +3496,10 @@
    "sourcePage": 98,
    "source": "authored",
    "options": [
-    "Measure",
-    "Empathize",
+    "Prototype",
     "Ideate",
-    "Prototype"
+    "Measure",
+    "Empathize"
    ],
    "id": "b|sec-2|programming|en|16#4"
   },
@@ -3522,9 +3522,9 @@
    "sourcePage": 98,
    "source": "authored",
    "options": [
-    "Check",
-    "Plan",
     "Do",
+    "Plan",
+    "Check",
     "Act"
    ],
    "id": "b|sec-2|programming|en|16#6"

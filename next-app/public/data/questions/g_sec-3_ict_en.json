@@ -8,9 +8,9 @@
    "format": "mcq",
    "prompt": "The logic AND gate is called:",
    "options": [
-    "the compatibility gate",
     "the inverter gate",
-    "the addition gate"
+    "the addition gate",
+    "the compatibility gate"
    ],
    "answer": "the compatibility gate",
    "generated": true,
@@ -33,9 +33,9 @@
    "format": "mcq",
    "prompt": "In the electric representation of the AND gate, a lighted light means that the output value is equivalent to:",
    "options": [
-    "1",
+    "2",
     "0",
-    "2"
+    "1"
    ],
    "answer": "1",
    "generated": true,
@@ -59,8 +59,8 @@
    "prompt": "The number of forms (possibilities) of an AND gate with two binary inputs is:",
    "options": [
     "4",
-    "2",
-    "8"
+    "8",
+    "2"
    ],
    "answer": "4",
    "generated": true,
@@ -84,8 +84,8 @@
    "prompt": "The output of the logic AND gate equals (1):",
    "options": [
     "just when all the inputs equal the value (1)",
-    "when any input equals the value (1)",
-    "when all the inputs equal the value (0)"
+    "when all the inputs equal the value (0)",
+    "when any input equals the value (1)"
    ],
    "answer": "just when all the inputs equal the value (1)",
    "generated": true,
@@ -108,9 +108,9 @@
    "format": "mcq",
    "prompt": "The basic object on which all the used controls are put on the user's interface is:",
    "options": [
-    "Form 1",
     "Button1",
-    "PictureBox1"
+    "PictureBox1",
+    "Form 1"
    ],
    "answer": "Form 1",
    "generated": true,
@@ -133,9 +133,9 @@
    "format": "mcq",
    "prompt": "The control used in showing the picture of the lighted or non-lighted light is:",
    "options": [
-    "PictureBox1",
     "Button2",
-    "Form1"
+    "Form1",
+    "PictureBox1"
    ],
    "answer": "PictureBox1",
    "generated": true,
@@ -158,8 +158,8 @@
    "format": "mcq",
    "prompt": "The button state is changed between On and Off by:",
    "options": [
-    "pressing on Click",
     "closing the form",
+    "pressing on Click",
     "changing the colour of the form"
    ],
    "answer": "pressing on Click",
@@ -173,9 +173,9 @@
    "format": "mcq",
    "prompt": "In the PHP project of the AND gate simulation, the state of the two switches is selected from:",
    "options": [
-    "a DropDown Box",
+    "a radio button",
     "a text field",
-    "a radio button"
+    "a DropDown Box"
    ],
    "answer": "a DropDown Box",
    "generated": true,
@@ -198,8 +198,8 @@
    "format": "mcq",
    "prompt": "In the PHP code of the AND gate, the light image becomes on.jpg when:",
    "options": [
-    "$choosekey1 equals \"on\" and $choosekey2 equals \"on\"",
     "one of the two keys equals \"on\"",
+    "$choosekey1 equals \"on\" and $choosekey2 equals \"on\"",
     "both keys equal \"off\""
    ],
    "answer": "$choosekey1 equals \"on\" and $choosekey2 equals \"on\"",
@@ -223,9 +223,9 @@
    "format": "mcq",
    "prompt": "The logic OR gate is called:",
    "options": [
+    "the inverter gate",
     "the selecting gate",
-    "the compatibility gate",
-    "the inverter gate"
+    "the compatibility gate"
    ],
    "answer": "the selecting gate",
    "generated": true,
@@ -248,9 +248,9 @@
    "format": "mcq",
    "prompt": "In the truth table of the OR gate, the light is non-lighted only when:",
    "options": [
-    "the two switches are off",
     "one switch is on",
-    "the two switches are on"
+    "the two switches are on",
+    "the two switches are off"
    ],
    "answer": "the two switches are off",
    "generated": true,
@@ -298,8 +298,8 @@
    "format": "mcq",
    "prompt": "One of the requirements of producing the OR gate project is:",
    "options": [
-    "providing the scientific background of the gate, its truth table and its Boolean formula",
     "buying a new computer",
+    "providing the scientific background of the gate, its truth table and its Boolean formula",
     "printing the project on paper"
    ],
    "answer": "providing the scientific background of the gate, its truth table and its Boolean formula",
@@ -313,9 +313,9 @@
    "format": "mcq",
    "prompt": "In the PHP project of the OR gate, the light image is shown by clicking on:",
    "options": [
-    "Submit1",
+    "PictureBox2",
     "Form1",
-    "PictureBox2"
+    "Submit1"
    ],
    "answer": "Submit1",
    "generated": true,
@@ -338,9 +338,9 @@
    "format": "mcq",
    "prompt": "In the OR circuit on the browser window, the light is non-lighted when:",
    "options": [
-    "the two power switches are off",
+    "the two switches are on",
     "one of the two switches is on",
-    "the two switches are on"
+    "the two power switches are off"
    ],
    "answer": "the two power switches are off",
    "generated": true,
@@ -353,9 +353,9 @@
    "format": "mcq",
    "prompt": "The logic NOT gate is called:",
    "options": [
+    "the selecting gate",
     "the inverter gate",
-    "the compatibility gate",
-    "the selecting gate"
+    "the compatibility gate"
    ],
    "answer": "the inverter gate",
    "generated": true,
@@ -378,8 +378,8 @@
    "format": "mcq",
    "prompt": "If the value of the input of the NOT gate is (1), the value of the output is:",
    "options": [
-    "0",
     "1",
+    "0",
     "2"
    ],
    "answer": "0",
@@ -403,9 +403,9 @@
    "format": "mcq",
    "prompt": "The number of forms (possibilities) of the NOT gate is:",
    "options": [
-    "2",
+    "8",
     "4",
-    "8"
+    "2"
    ],
    "answer": "2",
    "generated": true,
@@ -443,9 +443,9 @@
    "format": "mcq",
    "prompt": "The purpose of the project in the NOT gate subject is:",
    "options": [
+    "producing a website for the teacher",
     "producing a program that simulates the logic NOT gate",
-    "producing a database for the school",
-    "producing a website for the teacher"
+    "producing a database for the school"
    ],
    "answer": "producing a program that simulates the logic NOT gate",
    "generated": true,
@@ -459,8 +459,8 @@
    "prompt": "In the PHP project of the NOT gate, the operating switch state is selected from:",
    "options": [
     "Select 1",
-    "Submit 1",
-    "Form1"
+    "Form1",
+    "Submit 1"
    ],
    "answer": "Select 1",
    "generated": true,
@@ -484,8 +484,8 @@
    "prompt": "In the NOT circuit on the browser window, when the power switch is off the light is:",
    "options": [
     "lighted",
-    "non-lighted",
-    "removed from the page"
+    "removed from the page",
+    "non-lighted"
    ],
    "answer": "lighted",
    "generated": true,

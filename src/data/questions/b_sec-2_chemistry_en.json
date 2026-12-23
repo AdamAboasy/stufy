@@ -19,8 +19,8 @@
    "prompt": "The elements represented by the symbols A to C in the figure belong to:",
    "options": [
     "the same group",
-    "different periods only",
-    "unrelated elements"
+    "unrelated elements",
+    "different periods only"
    ],
    "answer": "the same group",
    "generated": true,
@@ -43,10 +43,10 @@
    "format": "mcq",
    "prompt": "The Celsius scale is the temperature measure used in:",
    "options": [
-    "everyday life",
-    "theoretical calculations only",
+    "measuring pressure",
     "measuring mass",
-    "measuring pressure"
+    "everyday life",
+    "theoretical calculations only"
    ],
    "answer": "everyday life",
    "generated": true,
@@ -69,10 +69,10 @@
    "format": "mcq",
    "prompt": "Ice melting and water turning into vapour are both examples of:",
    "options": [
-    "changes of state",
     "chemical reactions",
-    "changes in mass",
-    "changes in the number of particles"
+    "changes in the number of particles",
+    "changes of state",
+    "changes in mass"
    ],
    "answer": "changes of state",
    "generated": true,
@@ -95,10 +95,10 @@
    "format": "mcq",
    "prompt": "Puddles disappear after rain because the water:",
    "options": [
+    "changes mass",
     "evaporates into vapour",
     "freezes",
-    "is absorbed by the soil",
-    "changes mass"
+    "is absorbed by the soil"
    ],
    "answer": "evaporates into vapour",
    "generated": true,
@@ -216,9 +216,9 @@
    "format": "mcq",
    "prompt": "The heat needed to melt 36 g of ice, given an enthalpy of fusion of 6.0 kJ/mol and a molar mass of 18 g/mol, is:",
    "options": [
-    "12 kJ",
+    "36 kJ",
     "6 kJ",
-    "36 kJ"
+    "12 kJ"
    ],
    "answer": "12 kJ",
    "generated": true,
@@ -232,8 +232,8 @@
    "prompt": "The heat needed to warm 100 g of water from 5 to 25 degrees Celsius is:",
    "options": [
     "8.4 kJ",
-    "4.2 kJ",
-    "840 kJ"
+    "840 kJ",
+    "4.2 kJ"
    ],
    "answer": "8.4 kJ",
    "generated": true,
@@ -266,8 +266,8 @@
    "format": "mcq",
    "prompt": "Which factors determine the melting point of a substance?",
    "options": [
-    "Energy transfer and the attraction forces between particles",
     "The colour of the substance",
+    "Energy transfer and the attraction forces between particles",
     "The size of the container"
    ],
    "answer": "Energy transfer and the attraction forces between particles",
@@ -336,10 +336,10 @@
    "format": "mcq",
    "prompt": "One hectopascal equals:",
    "options": [
-    "100 Pa",
     "1000 Pa",
-    "10 Pa",
-    "10000 Pa"
+    "10000 Pa",
+    "100 Pa",
+    "10 Pa"
    ],
    "answer": "100 Pa",
    "generated": true,
@@ -353,9 +353,9 @@
    "prompt": "The bubbles that appear when water boils are filled with:",
    "options": [
     "water vapour",
-    "air",
     "oxygen",
-    "carbon dioxide"
+    "carbon dioxide",
+    "air"
    ],
    "answer": "water vapour",
    "generated": true,
@@ -378,10 +378,10 @@
    "format": "mcq",
    "prompt": "Boiling bubbles form only when the water reaches:",
    "options": [
-    "a certain temperature",
-    "any temperature",
     "zero",
-    "the freezing point"
+    "the freezing point",
+    "any temperature",
+    "a certain temperature"
    ],
    "answer": "a certain temperature",
    "generated": true,
@@ -396,8 +396,8 @@
    "options": [
     "pascal",
     "newton",
-    "joule",
-    "kelvin"
+    "kelvin",
+    "joule"
    ],
    "answer": "pascal",
    "generated": true,
@@ -430,8 +430,8 @@
    "format": "mcq",
    "prompt": "The process in which vapour particles return from the liquid surface to the liquid is called:",
    "options": [
-    "condensation",
     "evaporation",
+    "condensation",
     "boiling"
    ],
    "answer": "condensation",
@@ -495,8 +495,8 @@
    "format": "mcq",
    "prompt": "Which of these liquids has the highest vapour pressure at the same temperature?",
    "options": [
-    "Diethyl ether",
     "Ethanol",
+    "Diethyl ether",
     "Water"
    ],
    "answer": "Diethyl ether",
@@ -510,9 +510,9 @@
    "format": "mcq",
    "prompt": "Vapour pressure does not depend on:",
    "options": [
-    "the volume of vapour in the container",
+    "the type of substance",
     "the temperature",
-    "the type of substance"
+    "the volume of vapour in the container"
    ],
    "answer": "the volume of vapour in the container",
    "generated": true,
@@ -545,9 +545,9 @@
    "format": "mcq",
    "prompt": "Boiling happens when:",
    "options": [
-    "the vapour pressure equals the external pressure",
     "the temperature falls",
-    "the volume of liquid falls"
+    "the volume of liquid falls",
+    "the vapour pressure equals the external pressure"
    ],
    "answer": "the vapour pressure equals the external pressure",
    "generated": true,
@@ -605,9 +605,9 @@
    "format": "mcq",
    "prompt": "Which substance evaporates fastest at the same temperature?",
    "options": [
-    "The substance with the weakest intermolecular forces",
+    "The solid substance",
     "The substance with the strongest intermolecular forces",
-    "The solid substance"
+    "The substance with the weakest intermolecular forces"
    ],
    "answer": "The substance with the weakest intermolecular forces",
    "generated": true,
@@ -650,10 +650,10 @@
    "format": "mcq",
    "prompt": "Water can exist in:",
    "options": [
-    "three states: solid, liquid and gas",
-    "two states only",
+    "four states",
     "one state",
-    "four states"
+    "three states: solid, liquid and gas",
+    "two states only"
    ],
    "answer": "three states: solid, liquid and gas",
    "generated": true,
@@ -666,10 +666,10 @@
    "format": "mcq",
    "prompt": "At extremely high temperatures and pressures:",
    "options": [
-    "the distinction between liquid and gas disappears",
-    "water always freezes",
+    "gases solidify",
     "matter vanishes",
-    "gases solidify"
+    "the distinction between liquid and gas disappears",
+    "water always freezes"
    ],
    "answer": "the distinction between liquid and gas disappears",
    "generated": true,
@@ -692,9 +692,9 @@
    "format": "mcq",
    "prompt": "The state of a pure substance is determined by:",
    "options": [
-    "temperature and pressure conditions",
     "its colour",
     "the mass of the sample",
+    "temperature and pressure conditions",
     "the shape of the container only"
    ],
    "answer": "temperature and pressure conditions",
@@ -718,10 +718,10 @@
    "format": "mcq",
    "prompt": "Under certain conditions all three states of water can exist:",
    "options": [
-    "at the same time",
-    "only in sequence",
+    "never",
     "only in a vacuum",
-    "never"
+    "only in sequence",
+    "at the same time"
    ],
    "answer": "at the same time",
    "generated": true,
@@ -744,9 +744,9 @@
    "format": "mcq",
    "prompt": "A phase diagram shows the state of a substance at:",
    "options": [
-    "a given temperature and pressure",
+    "a given time",
     "a given volume and mass",
-    "a given time"
+    "a given temperature and pressure"
    ],
    "answer": "a given temperature and pressure",
    "generated": true,
@@ -820,8 +820,8 @@
    "prompt": "At the triple point a substance exists as:",
    "options": [
     "all three states together in equilibrium",
-    "the liquid state only",
-    "the gaseous state only"
+    "the gaseous state only",
+    "the liquid state only"
    ],
    "answer": "all three states together in equilibrium",
    "generated": true,
@@ -844,9 +844,9 @@
    "format": "mcq",
    "prompt": "Lowering the pressure at constant temperature for a substance in the liquid region means it:",
    "options": [
-    "turns into a gas when it crosses the vapour pressure curve",
+    "does not change",
     "turns into a solid",
-    "does not change"
+    "turns into a gas when it crosses the vapour pressure curve"
    ],
    "answer": "turns into a gas when it crosses the vapour pressure curve",
    "generated": true,
@@ -904,9 +904,9 @@
    "format": "mcq",
    "prompt": "Which conditions put a substance in the gaseous state on a phase diagram?",
    "options": [
-    "High temperature and low pressure",
     "Low temperature and high pressure",
-    "Low temperature and low pressure"
+    "Low temperature and low pressure",
+    "High temperature and low pressure"
    ],
    "answer": "High temperature and low pressure",
    "generated": true,
@@ -940,8 +940,8 @@
    "prompt": "Which conditions put a substance in the solid state on a phase diagram?",
    "options": [
     "Low temperature and high pressure",
-    "High temperature and low pressure",
-    "High temperature and high pressure"
+    "High temperature and high pressure",
+    "High temperature and low pressure"
    ],
    "answer": "Low temperature and high pressure",
    "generated": true,
@@ -954,10 +954,10 @@
    "format": "mcq",
    "prompt": "This lesson explores the relation between pressure, volume and:",
    "options": [
-    "temperature",
+    "optical density",
     "molar mass only",
     "number of electrodes",
-    "optical density"
+    "temperature"
    ],
    "answer": "temperature",
    "generated": true,
@@ -981,8 +981,8 @@
    "prompt": "The tyre feels firmer in hot weather because:",
    "options": [
     "the pressure inside rises with temperature",
-    "air has been added",
     "the number of particles falls",
+    "air has been added",
     "the gas changes type"
    ],
    "answer": "the pressure inside rises with temperature",
@@ -1006,10 +1006,10 @@
    "format": "mcq",
    "prompt": "A weather balloon rising through the atmosphere is an example of:",
    "options": [
+    "zero pressure",
     "gas behaviour changing with conditions",
     "a chemical reaction",
-    "a solid forming",
-    "zero pressure"
+    "a solid forming"
    ],
    "answer": "gas behaviour changing with conditions",
    "generated": true,
@@ -1032,10 +1032,10 @@
    "format": "mcq",
    "prompt": "A sealed gas container placed in a freezer will show:",
    "options": [
+    "the gas leaking out",
     "a fall in pressure as temperature falls",
-    "the gas turning permanently to liquid",
     "a fall in the number of particles",
-    "the gas leaking out"
+    "the gas turning permanently to liquid"
    ],
    "answer": "a fall in pressure as temperature falls",
    "generated": true,
@@ -1068,9 +1068,9 @@
    "format": "mcq",
    "prompt": "Charles's law states that the volume of a fixed mass of gas is directly proportional to its absolute temperature at constant:",
    "options": [
-    "pressure",
     "volume",
-    "number of moles"
+    "number of moles",
+    "pressure"
    ],
    "answer": "pressure",
    "generated": true,
@@ -1113,9 +1113,9 @@
    "format": "mcq",
    "prompt": "In Charles's law the relation between volume and absolute temperature at constant pressure is:",
    "options": [
-    "direct",
     "inverse",
-    "no relation"
+    "no relation",
+    "direct"
    ],
    "answer": "direct",
    "generated": true,
@@ -1153,9 +1153,9 @@
    "format": "mcq",
    "prompt": "The relation V/T = constant applies at constant:",
    "options": [
-    "pressure",
     "temperature",
-    "number of moles"
+    "number of moles",
+    "pressure"
    ],
    "answer": "pressure",
    "generated": true,
@@ -1188,8 +1188,8 @@
    "format": "mcq",
    "prompt": "An unsafe gas cylinder design may lead to:",
    "options": [
-    "a dangerous gas pressure",
     "a fall in temperature",
+    "a dangerous gas pressure",
     "a change in the gas colour"
    ],
    "answer": "a dangerous gas pressure",
@@ -1279,10 +1279,10 @@
    "format": "mcq",
    "prompt": "A chemist can identify key characteristics of an unknown gas by measuring:",
    "options": [
+    "its crystal shape",
     "its pressure, volume, temperature and mass",
-    "its colour and smell",
     "its atomic weight only",
-    "its crystal shape"
+    "its colour and smell"
    ],
    "answer": "its pressure, volume, temperature and mass",
    "generated": true,
@@ -1305,10 +1305,10 @@
    "format": "mcq",
    "prompt": "Bread dough rises in the oven because:",
    "options": [
-    "the gases produced expand as temperature rises",
-    "the water freezes",
     "the pressure falls",
-    "the number of particles decreases"
+    "the number of particles decreases",
+    "the water freezes",
+    "the gases produced expand as temperature rises"
    ],
    "answer": "the gases produced expand as temperature rises",
    "generated": true,
@@ -1321,9 +1321,9 @@
    "format": "mcq",
    "prompt": "A sealed juice carton swells in a hot car because:",
    "options": [
+    "the juice leaks",
     "the pressure of the gas inside increases",
     "its mass increases",
-    "the juice leaks",
     "the number of particles falls"
    ],
    "answer": "the pressure of the gas inside increases",
@@ -1349,8 +1349,8 @@
    "options": [
     "pressure, volume, temperature and number of moles",
     "density only",
-    "colour only",
-    "volume only"
+    "volume only",
+    "colour only"
    ],
    "answer": "pressure, volume, temperature and number of moles",
    "generated": true,
@@ -1438,9 +1438,9 @@
    "format": "mcq",
    "prompt": "A gas of density 0.53 g/L at 27 degrees Celsius and 3.0 × 10⁴ Pa has a molar mass of about:",
    "options": [
-    "44 g/mol",
+    "88 g/mol",
     "22 g/mol",
-    "88 g/mol"
+    "44 g/mol"
    ],
    "answer": "44 g/mol",
    "generated": true,
@@ -1464,8 +1464,8 @@
    "prompt": "One mole of gas at 17 degrees Celsius occupying 24.07 L has a pressure of about:",
    "options": [
     "1.0 × 10⁵ Pa",
-    "2.0 × 10⁵ Pa",
-    "0.5 × 10⁵ Pa"
+    "0.5 × 10⁵ Pa",
+    "2.0 × 10⁵ Pa"
    ],
    "answer": "1.0 × 10⁵ Pa",
    "generated": true,
@@ -1533,9 +1533,9 @@
    "format": "mcq",
    "prompt": "The value of R in Pa.L per mol per kelvin is:",
    "options": [
+    "0.082",
     "8.31 × 10³",
-    "8.31",
-    "0.082"
+    "8.31"
    ],
    "answer": "8.31 × 10³",
    "generated": true,
@@ -1558,9 +1558,9 @@
    "format": "mcq",
    "prompt": "Dalton's law concerns:",
    "options": [
+    "the volume of a liquid",
     "the total pressure of a gas mixture",
     "the speed of gas molecules",
-    "the volume of a liquid",
     "the mass of a mole"
    ],
    "answer": "the total pressure of a gas mixture",
@@ -1575,9 +1575,9 @@
    "prompt": "The partial pressure of a gas is the pressure it would exert if it occupied:",
    "options": [
     "the same volume of the mixture alone",
+    "half the volume",
     "a smaller volume",
-    "a larger volume",
-    "half the volume"
+    "a larger volume"
    ],
    "answer": "the same volume of the mixture alone",
    "generated": true,
@@ -1590,10 +1590,10 @@
    "format": "mcq",
    "prompt": "A diver breathes a mixture of oxygen and nitrogen rather than pure oxygen because:",
    "options": [
-    "the proportions of the gases change the pressure effects on the body",
-    "pure oxygen is poisonous at all depths",
     "nitrogen provides energy",
-    "oxygen does not dissolve"
+    "pure oxygen is poisonous at all depths",
+    "oxygen does not dissolve",
+    "the proportions of the gases change the pressure effects on the body"
    ],
    "answer": "the proportions of the gases change the pressure effects on the body",
    "generated": true,
@@ -1616,10 +1616,10 @@
    "format": "mcq",
    "prompt": "To predict the behaviour of a gas mixture we analyse:",
    "options": [
-    "the contribution of each gas to the total pressure",
     "the colour of the mixture",
     "one temperature only",
-    "the mass of the tank"
+    "the mass of the tank",
+    "the contribution of each gas to the total pressure"
    ],
    "answer": "the contribution of each gas to the total pressure",
    "generated": true,
@@ -1643,8 +1643,8 @@
    "prompt": "The total pressure of a mixture of non-reacting gases equals:",
    "options": [
     "the sum of the partial pressures",
-    "the pressure of the heaviest gas",
     "the average of the pressures",
+    "the pressure of the heaviest gas",
     "the highest partial pressure only"
    ],
    "answer": "the sum of the partial pressures",
@@ -1724,8 +1724,8 @@
    "prompt": "The average relative molecular mass of a gas mixture equals:",
    "options": [
     "the sum of each mole fraction times that gas's molar mass",
-    "the largest molar mass in the mixture",
-    "the average of the gas volumes"
+    "the average of the gas volumes",
+    "the largest molar mass in the mixture"
    ],
    "answer": "the sum of each mole fraction times that gas's molar mass",
    "generated": true,
@@ -1748,9 +1748,9 @@
    "format": "mcq",
    "prompt": "Collecting a gas over water is used to measure:",
    "options": [
-    "the volume of the gas",
     "the colour of the gas",
-    "the mass of the water"
+    "the mass of the water",
+    "the volume of the gas"
    ],
    "answer": "the volume of the gas",
    "generated": true,
@@ -1794,8 +1794,8 @@
    "prompt": "The partial pressure of a gas in a mixture is:",
    "options": [
     "always less than the total pressure",
-    "greater than the total pressure",
-    "equal to the total pressure"
+    "equal to the total pressure",
+    "greater than the total pressure"
    ],
    "answer": "always less than the total pressure",
    "generated": true,
@@ -1818,9 +1818,9 @@
    "format": "mcq",
    "prompt": "Which statement about the mole fraction is correct?",
    "options": [
-    "It is the moles of the gas divided by the total moles",
     "It is the mass of the gas divided by the mixture volume",
-    "It is the pressure divided by the volume"
+    "It is the pressure divided by the volume",
+    "It is the moles of the gas divided by the total moles"
    ],
    "answer": "It is the moles of the gas divided by the total moles",
    "generated": true,
@@ -1854,8 +1854,8 @@
    "prompt": "To find the partial pressure of a gas collected over water we subtract from atmospheric pressure:",
    "options": [
     "the vapour pressure of water",
-    "the pressure of the gas",
-    "the volume of water"
+    "the volume of water",
+    "the pressure of the gas"
    ],
    "answer": "the vapour pressure of water",
    "generated": true,
@@ -1879,8 +1879,8 @@
    "prompt": "Why do real gases deviate from ideal behaviour?",
    "options": [
     "Because of intermolecular forces and the volume of the molecules themselves",
-    "Because of the colour of the gas",
     "Because of the shape of the cylinder",
+    "Because of the colour of the gas",
     "Because ideal gases do not exist"
    ],
    "answer": "Because of intermolecular forces and the volume of the molecules themselves",
@@ -1905,9 +1905,9 @@
    "prompt": "The ideal gas equation is most accurate at:",
    "options": [
     "low pressures and high temperatures",
-    "very high pressures",
+    "any conditions",
     "very low temperatures",
-    "any conditions"
+    "very high pressures"
    ],
    "answer": "low pressures and high temperatures",
    "generated": true,
@@ -1930,10 +1930,10 @@
    "format": "mcq",
    "prompt": "A gas stored in a scuba tank at extremely high pressure behaves:",
    "options": [
-    "in a way that departs from ideality",
-    "perfectly ideally",
     "as if it were liquid",
-    "exactly as at atmospheric pressure"
+    "in a way that departs from ideality",
+    "exactly as at atmospheric pressure",
+    "perfectly ideally"
    ],
    "answer": "in a way that departs from ideality",
    "generated": true,
@@ -1946,10 +1946,10 @@
    "format": "mcq",
    "prompt": "Liquid nitrogen warming slowly to room temperature represents:",
    "options": [
-    "low pressure with changing temperature",
-    "very high pressure",
     "a perfectly ideal gas",
-    "a solid"
+    "low pressure with changing temperature",
+    "a solid",
+    "very high pressure"
    ],
    "answer": "low pressure with changing temperature",
    "generated": true,
@@ -1992,9 +1992,9 @@
    "format": "mcq",
    "prompt": "Which of the following distinguishes a real gas from an ideal gas?",
    "options": [
+    "No forces exist between its molecules",
     "Its molecules have a finite volume and attraction forces exist between them",
-    "Its molecules occupy no volume at all",
-    "No forces exist between its molecules"
+    "Its molecules occupy no volume at all"
    ],
    "answer": "Its molecules have a finite volume and attraction forces exist between them",
    "generated": true,
@@ -2037,8 +2037,8 @@
    "format": "mcq",
    "prompt": "The value of Z for a real gas at high pressures:",
    "options": [
-    "differs from 1",
     "always equals 1",
+    "differs from 1",
     "equals zero"
    ],
    "answer": "differs from 1",
@@ -2072,9 +2072,9 @@
    "format": "mcq",
    "prompt": "Which of these gases behaves most like an ideal gas?",
    "options": [
-    "Hydrogen",
     "Water vapour",
-    "Ammonia"
+    "Ammonia",
+    "Hydrogen"
    ],
    "answer": "Hydrogen",
    "generated": true,
@@ -2133,8 +2133,8 @@
    "prompt": "Which statement describes an ideal gas?",
    "options": [
     "There are no attraction forces between its molecules",
-    "Its molecules are large",
-    "It turns into a liquid easily"
+    "It turns into a liquid easily",
+    "Its molecules are large"
    ],
    "answer": "There are no attraction forces between its molecules",
    "generated": true,
@@ -2157,9 +2157,9 @@
    "format": "mcq",
    "prompt": "The deviation of a real gas from ideal behaviour grows at:",
    "options": [
-    "high pressures and low temperatures",
     "low pressures and high temperatures",
-    "ordinary atmospheric pressure only"
+    "ordinary atmospheric pressure only",
+    "high pressures and low temperatures"
    ],
    "answer": "high pressures and low temperatures",
    "generated": true,
@@ -2182,9 +2182,9 @@
    "format": "mcq",
    "prompt": "After shaking water and cooking oil and leaving them to stand:",
    "options": [
+    "they form a single solution",
     "the two layers separate again",
     "they stay mixed forever",
-    "they form a single solution",
     "they freeze"
    ],
    "answer": "the two layers separate again",
@@ -2199,9 +2199,9 @@
    "prompt": "Which of these dissolves in water?",
    "options": [
     "Table salt",
-    "Cooking oil",
     "Paraffin wax",
-    "Benzene"
+    "Benzene",
+    "Cooking oil"
    ],
    "answer": "Table salt",
    "generated": true,
@@ -2224,10 +2224,10 @@
    "format": "mcq",
    "prompt": "Whether a substance stays dissolved or separates depends on:",
    "options": [
-    "the factors that determine solubility",
+    "how long it is shaken",
     "the colour of the solution",
     "the shape of the bottle",
-    "how long it is shaken"
+    "the factors that determine solubility"
    ],
    "answer": "the factors that determine solubility",
    "generated": true,
@@ -2250,9 +2250,9 @@
    "format": "mcq",
    "prompt": "To predict whether a substance dissolves in water we need to know:",
    "options": [
+    "the atmospheric pressure",
     "the properties of the solute and the solvent",
     "the volume of the bottle",
-    "the atmospheric pressure",
     "the colour of the substance"
    ],
    "answer": "the properties of the solute and the solvent",
@@ -2286,9 +2286,9 @@
    "format": "mcq",
    "prompt": "Which of the following dissolves easily in a polar solvent?",
    "options": [
-    "Polar molecules",
     "Non-polar molecules",
-    "Non-polar substances only"
+    "Non-polar substances only",
+    "Polar molecules"
    ],
    "answer": "Polar molecules",
    "generated": true,
@@ -2341,9 +2341,9 @@
    "format": "mcq",
    "prompt": "Which of these does not dissolve in water?",
    "options": [
-    "Oil",
     "Sugar",
-    "Table salt"
+    "Table salt",
+    "Oil"
    ],
    "answer": "Oil",
    "generated": true,
@@ -2367,8 +2367,8 @@
    "prompt": "A solubility curve shows the relation between solubility and:",
    "options": [
     "temperature",
-    "pressure",
-    "volume"
+    "volume",
+    "pressure"
    ],
    "answer": "temperature",
    "generated": true,
@@ -2401,8 +2401,8 @@
    "format": "mcq",
    "prompt": "Which statement describes substances of similar nature?",
    "options": [
-    "They dissolve in one another",
     "They do not dissolve in one another",
+    "They dissolve in one another",
     "They evaporate together"
    ],
    "answer": "They dissolve in one another",
@@ -2427,8 +2427,8 @@
    "prompt": "Recrystallisation depends on:",
    "options": [
     "the change of solubility with temperature",
-    "the colour of the substance",
-    "the size of the container"
+    "the size of the container",
+    "the colour of the substance"
    ],
    "answer": "the change of solubility with temperature",
    "generated": true,
@@ -2471,10 +2471,10 @@
    "format": "mcq",
    "prompt": "Adding salt to water causes:",
    "options": [
-    "boiling point elevation and freezing point depression",
     "boiling point depression and freezing point elevation",
     "no change in either",
-    "the water to evaporate completely"
+    "the water to evaporate completely",
+    "boiling point elevation and freezing point depression"
    ],
    "answer": "boiling point elevation and freezing point depression",
    "generated": true,
@@ -2487,10 +2487,10 @@
    "format": "mcq",
    "prompt": "Seawater stays liquid at a temperature where a freshwater lake freezes because:",
    "options": [
-    "dissolved substances lower the freezing point",
     "seawater is denser",
-    "the lake is deeper",
-    "salt boils"
+    "dissolved substances lower the freezing point",
+    "salt boils",
+    "the lake is deeper"
    ],
    "answer": "dissolved substances lower the freezing point",
    "generated": true,
@@ -2513,10 +2513,10 @@
    "format": "mcq",
    "prompt": "Increasing the amount of dissolved salt in water causes:",
    "options": [
-    "a greater rise in boiling point",
-    "a fall in boiling point",
     "no effect",
-    "the water to solidify"
+    "a fall in boiling point",
+    "the water to solidify",
+    "a greater rise in boiling point"
    ],
    "answer": "a greater rise in boiling point",
    "generated": true,
@@ -2539,10 +2539,10 @@
    "format": "mcq",
    "prompt": "The vapour pressure of a solution compared with the pure solvent is:",
    "options": [
-    "lower",
     "higher",
     "equal",
-    "zero"
+    "zero",
+    "lower"
    ],
    "answer": "lower",
    "generated": true,
@@ -2555,10 +2555,10 @@
    "format": "mcq",
    "prompt": "The particles responsible for these changes are the:",
    "options": [
-    "dissolved solute particles",
     "solvent molecules only",
-    "container walls",
-    "gas above the liquid"
+    "dissolved solute particles",
+    "gas above the liquid",
+    "container walls"
    ],
    "answer": "dissolved solute particles",
    "generated": true,
@@ -2591,9 +2591,9 @@
    "format": "mcq",
    "prompt": "The vapour pressure of a solution containing a non-volatile solute is:",
    "options": [
+    "equal to the vapour pressure of the pure solvent",
     "lower than the vapour pressure of the pure solvent",
-    "higher than the vapour pressure of the pure solvent",
-    "equal to the vapour pressure of the pure solvent"
+    "higher than the vapour pressure of the pure solvent"
    ],
    "answer": "lower than the vapour pressure of the pure solvent",
    "generated": true,
@@ -2636,8 +2636,8 @@
    "format": "mcq",
    "prompt": "The unit of the boiling point elevation constant is:",
    "options": [
-    "kelvin per molal",
     "joule",
+    "kelvin per molal",
     "pascal"
    ],
    "answer": "kelvin per molal",
@@ -2661,9 +2661,9 @@
    "format": "mcq",
    "prompt": "Which solution has the higher boiling point at the same concentration?",
    "options": [
-    "The one with more dissolved particles",
+    "Pure water",
     "The one with fewer particles",
-    "Pure water"
+    "The one with more dissolved particles"
    ],
    "answer": "The one with more dissolved particles",
    "generated": true,
@@ -2697,8 +2697,8 @@
    "prompt": "Cooling a solution is used to obtain:",
    "options": [
     "pure crystals of the solute",
-    "a gas",
-    "a dilute solution"
+    "a dilute solution",
+    "a gas"
    ],
    "answer": "pure crystals of the solute",
    "generated": true,
@@ -2721,9 +2721,9 @@
    "format": "mcq",
    "prompt": "Compared with the pure solvent at the same temperature, the vapour pressure of a solution is:",
    "options": [
+    "the same",
     "lower",
-    "higher",
-    "the same"
+    "higher"
    ],
    "answer": "lower",
    "generated": true,
@@ -2746,9 +2746,9 @@
    "format": "mcq",
    "prompt": "Which factor does not affect the size of the boiling point elevation?",
    "options": [
+    "The amount of solvent",
     "The type of solute",
-    "The number of dissolved particles",
-    "The amount of solvent"
+    "The number of dissolved particles"
    ],
    "answer": "The type of solute",
    "generated": true,
@@ -2781,10 +2781,10 @@
    "format": "mcq",
    "prompt": "The movement of solvent through a semipermeable membrane is called:",
    "options": [
-    "osmosis",
-    "diffusion",
     "filtration",
-    "electrolysis"
+    "diffusion",
+    "electrolysis",
+    "osmosis"
    ],
    "answer": "osmosis",
    "generated": true,
@@ -2797,10 +2797,10 @@
    "format": "mcq",
    "prompt": "A cucumber in a concentrated salt solution becomes smaller because:",
    "options": [
+    "it loses colour",
     "water leaves it by osmosis",
-    "salt enters it",
     "its tissues break down",
-    "it loses colour"
+    "salt enters it"
    ],
    "answer": "water leaves it by osmosis",
    "generated": true,
@@ -2823,10 +2823,10 @@
    "format": "mcq",
    "prompt": "A semipermeable membrane allows through:",
    "options": [
-    "the solvent but not some of the dissolved substances",
-    "all particles",
     "dissolved substances only",
-    "nothing"
+    "nothing",
+    "the solvent but not some of the dissolved substances",
+    "all particles"
    ],
    "answer": "the solvent but not some of the dissolved substances",
    "generated": true,
@@ -2839,10 +2839,10 @@
    "format": "mcq",
    "prompt": "In a U-tube divided by a semipermeable membrane, water moves from:",
    "options": [
-    "pure water into the solution",
-    "the solution into pure water",
     "both sides equally",
-    "nowhere"
+    "nowhere",
+    "the solution into pure water",
+    "pure water into the solution"
    ],
    "answer": "pure water into the solution",
    "generated": true,
@@ -2865,10 +2865,10 @@
    "format": "mcq",
    "prompt": "Measuring osmotic pressure is useful for:",
    "options": [
-    "estimating the concentration of a solution",
     "measuring the colour of a solution",
     "measuring the volume of a container",
-    "identifying the solvent only"
+    "identifying the solvent only",
+    "estimating the concentration of a solution"
    ],
    "answer": "estimating the concentration of a solution",
    "generated": true,
@@ -2901,8 +2901,8 @@
    "format": "mcq",
    "prompt": "In osmosis, water molecules move:",
    "options": [
-    "from the pure water towards the solution",
     "from the solution towards the pure water",
+    "from the pure water towards the solution",
     "equally in both directions with no change"
    ],
    "answer": "from the pure water towards the solution",
@@ -2946,9 +2946,9 @@
    "format": "mcq",
    "prompt": "Which materials work as a semipermeable membrane?",
    "options": [
-    "Cellophane and animal membrane",
     "Glass",
-    "Iron"
+    "Iron",
+    "Cellophane and animal membrane"
    ],
    "answer": "Cellophane and animal membrane",
    "generated": true,
@@ -2971,9 +2971,9 @@
    "format": "mcq",
    "prompt": "The osmotic pressure of a dilute solution is proportional:",
    "options": [
-    "directly to the concentration",
     "inversely to the concentration",
-    "not to the concentration"
+    "not to the concentration",
+    "directly to the concentration"
    ],
    "answer": "directly to the concentration",
    "generated": true,
@@ -3081,10 +3081,10 @@
    "format": "mcq",
    "prompt": "Colloidal particles are larger than ions and molecules and cannot pass through:",
    "options": [
-    "a semipermeable membrane",
-    "filter paper",
     "a glass wall",
-    "the air"
+    "the air",
+    "a semipermeable membrane",
+    "filter paper"
    ],
    "answer": "a semipermeable membrane",
    "generated": true,
@@ -3099,8 +3099,8 @@
    "options": [
     "filter paper",
     "cellophane",
-    "a semipermeable membrane",
-    "nothing"
+    "nothing",
+    "a semipermeable membrane"
    ],
    "answer": "filter paper",
    "generated": true,
@@ -3124,9 +3124,9 @@
    "prompt": "When a laser beam shines through diluted milk:",
    "options": [
     "the beam's path is visible because light is scattered",
-    "nothing is seen",
+    "the milk freezes",
     "the milk turns into water",
-    "the milk freezes"
+    "nothing is seen"
    ],
    "answer": "the beam's path is visible because light is scattered",
    "generated": true,
@@ -3140,9 +3140,9 @@
    "prompt": "Colloids that coagulate when salts are added are:",
    "options": [
     "hydrophobic colloids",
+    "ionic crystals",
     "hydrophilic colloids",
-    "true solutions",
-    "ionic crystals"
+    "true solutions"
    ],
    "answer": "hydrophobic colloids",
    "generated": true,
@@ -3196,8 +3196,8 @@
    "prompt": "In electrophoresis, positively charged colloidal particles move towards the:",
    "options": [
     "cathode",
-    "anode",
-    "they do not move"
+    "they do not move",
+    "anode"
    ],
    "answer": "cathode",
    "generated": true,
@@ -3300,9 +3300,9 @@
    "format": "mcq",
    "prompt": "Which of these forms a colloidal solution?",
    "options": [
-    "Milk",
+    "Distilled water",
     "Salt solution",
-    "Distilled water"
+    "Milk"
    ],
    "answer": "Milk",
    "generated": true,
@@ -3325,8 +3325,8 @@
    "format": "mcq",
    "prompt": "A colloidal solution looks:",
    "options": [
-    "homogeneous to the eye",
     "perfectly transparent",
+    "homogeneous to the eye",
     "like a precipitate"
    ],
    "answer": "homogeneous to the eye",
@@ -3350,8 +3350,8 @@
    "format": "mcq",
    "prompt": "Which observation shows that a solution contains colloidal particles?",
    "options": [
-    "Scattering of light",
     "Rapid settling",
+    "Scattering of light",
     "A constant colour"
    ],
    "answer": "Scattering of light",
@@ -3396,9 +3396,9 @@
    "prompt": "A crystal lattice is:",
    "options": [
     "the regular arrangement of particles in a crystal",
-    "the smallest building unit",
+    "a liquid state of matter",
     "the number of neighbours",
-    "a liquid state of matter"
+    "the smallest building unit"
    ],
    "answer": "the regular arrangement of particles in a crystal",
    "generated": true,
@@ -3421,10 +3421,10 @@
    "format": "mcq",
    "prompt": "The coordination number is:",
    "options": [
-    "the number of nearest atoms or ions surrounding an atom",
     "the number of atoms in the crystal",
-    "the number of electrons",
-    "the number of crystal types"
+    "the number of nearest atoms or ions surrounding an atom",
+    "the number of crystal types",
+    "the number of electrons"
    ],
    "answer": "the number of nearest atoms or ions surrounding an atom",
    "generated": true,
@@ -3437,10 +3437,10 @@
    "format": "mcq",
    "prompt": "Although metals are made of tiny atoms separated by empty space, they:",
    "options": [
-    "support enormous loads and are used in aircraft and bridges",
+    "are non-crystalline",
     "are weak and brittle",
-    "are not used industrially",
-    "are non-crystalline"
+    "support enormous loads and are used in aircraft and bridges",
+    "are not used industrially"
    ],
    "answer": "support enormous loads and are used in aircraft and bridges",
    "generated": true,
@@ -3463,10 +3463,10 @@
    "format": "mcq",
    "prompt": "Solids whose particles are not arranged in a regular pattern are called:",
    "options": [
+    "molecular",
     "amorphous",
     "crystalline",
-    "ionic",
-    "molecular"
+    "ionic"
    ],
    "answer": "amorphous",
    "generated": true,
@@ -3509,8 +3509,8 @@
    "format": "mcq",
    "prompt": "The unit cell of a crystal is:",
    "options": [
-    "the smallest repeating building unit of the crystal lattice",
     "the largest crystal in the material",
+    "the smallest repeating building unit of the crystal lattice",
     "the number of atoms next to one atom"
    ],
    "answer": "the smallest repeating building unit of the crystal lattice",
@@ -3544,8 +3544,8 @@
    "format": "mcq",
    "prompt": "For a body-centred cubic lattice the relation between atomic radius and cell edge is:",
    "options": [
-    "r = √3a / 4",
     "r = √2a / 4",
+    "r = √3a / 4",
     "r = a / 2"
    ],
    "answer": "r = √3a / 4",
@@ -3559,9 +3559,9 @@
    "format": "mcq",
    "prompt": "Iron is an example of a:",
    "options": [
-    "body-centred cubic lattice",
+    "hexagonal close-packed lattice",
     "face-centred cubic lattice",
-    "hexagonal close-packed lattice"
+    "body-centred cubic lattice"
    ],
    "answer": "body-centred cubic lattice",
    "generated": true,
@@ -3620,8 +3620,8 @@
    "prompt": "An amorphous solid has:",
    "options": [
     "a disordered arrangement of particles",
-    "a perfectly ordered arrangement",
-    "a liquid structure"
+    "a liquid structure",
+    "a perfectly ordered arrangement"
    ],
    "answer": "a disordered arrangement of particles",
    "generated": true,
@@ -3644,9 +3644,9 @@
    "format": "mcq",
    "prompt": "Which lattice has the highest packing efficiency?",
    "options": [
-    "FCC",
+    "They are all equal",
     "BCC",
-    "They are all equal"
+    "FCC"
    ],
    "answer": "FCC",
    "generated": true,
@@ -3689,10 +3689,10 @@
    "format": "mcq",
    "prompt": "Table salt crystals are made of ions of:",
    "options": [
-    "sodium and chloride",
     "sodium and calcium",
-    "chlorine and hydrogen",
-    "iron and sulfur"
+    "iron and sulfur",
+    "sodium and chloride",
+    "chlorine and hydrogen"
    ],
    "answer": "sodium and chloride",
    "generated": true,
@@ -3731,9 +3731,9 @@
    "format": "mcq",
    "prompt": "The arrangement of ions within a crystal determines:",
    "options": [
-    "its structure, stability and physical properties",
-    "the colour of the solution",
     "the rate of evaporation only",
+    "the colour of the solution",
+    "its structure, stability and physical properties",
     "the number of moles"
    ],
    "answer": "its structure, stability and physical properties",
@@ -3777,9 +3777,9 @@
    "format": "mcq",
    "prompt": "The coordination number of the sodium ion in a sodium chloride crystal is:",
    "options": [
-    "6",
     "4",
-    "8"
+    "8",
+    "6"
    ],
    "answer": "6",
    "generated": true,
@@ -3833,8 +3833,8 @@
    "prompt": "The coordination number of the chloride ion in NaCl is:",
    "options": [
     "6",
-    "4",
-    "8"
+    "8",
+    "4"
    ],
    "answer": "6",
    "generated": true,
@@ -3857,9 +3857,9 @@
    "format": "mcq",
    "prompt": "The coordination number in a caesium chloride crystal is:",
    "options": [
-    "8",
     "6",
-    "4"
+    "4",
+    "8"
    ],
    "answer": "8",
    "generated": true,
@@ -3892,9 +3892,9 @@
    "format": "mcq",
    "prompt": "The density of an ionic crystal is found by dividing the mass of formula units per cell by:",
    "options": [
+    "the number of ions",
     "the cell volume multiplied by Avogadro's number",
-    "the cell mass",
-    "the number of ions"
+    "the cell mass"
    ],
    "answer": "the cell volume multiplied by Avogadro's number",
    "generated": true,
@@ -3942,9 +3942,9 @@
    "format": "mcq",
    "prompt": "The bond in an ionic crystal is:",
    "options": [
+    "metallic",
     "strong and needs a lot of energy to break",
-    "very weak",
-    "metallic"
+    "very weak"
    ],
    "answer": "strong and needs a lot of energy to break",
    "generated": true,
@@ -3993,10 +3993,10 @@
    "format": "mcq",
    "prompt": "Burning gas in a campfire is an example of a reaction that:",
    "options": [
-    "releases heat and light",
-    "absorbs heat",
     "shows no energy change",
-    "happens only in a lab"
+    "absorbs heat",
+    "happens only in a lab",
+    "releases heat and light"
    ],
    "answer": "releases heat and light",
    "generated": true,
@@ -4029,10 +4029,10 @@
    "format": "mcq",
    "prompt": "The invisible transfer of energy in chemical reactions shapes:",
    "options": [
-    "the world around us",
+    "the number of molecules",
     "only the colour of substances",
     "the mass of atoms",
-    "the number of molecules"
+    "the world around us"
    ],
    "answer": "the world around us",
    "generated": true,
@@ -4055,8 +4055,8 @@
    "format": "mcq",
    "prompt": "The instant cold pack used after a sports injury relies on a reaction that is:",
    "options": [
-    "endothermic",
     "exothermic",
+    "endothermic",
     "not a reaction at all",
     "electrical"
    ],
@@ -4092,8 +4092,8 @@
    "prompt": "The value of ΔH is negative for:",
    "options": [
     "exothermic reactions",
-    "endothermic reactions",
-    "reactions with no heat change"
+    "reactions with no heat change",
+    "endothermic reactions"
    ],
    "answer": "exothermic reactions",
    "generated": true,
@@ -4136,9 +4136,9 @@
    "format": "mcq",
    "prompt": "Burning fuel is an example of a reaction that is:",
    "options": [
-    "exothermic",
     "endothermic",
-    "has no heat change"
+    "has no heat change",
+    "exothermic"
    ],
    "answer": "exothermic",
    "generated": true,
@@ -4162,8 +4162,8 @@
    "prompt": "The unit of enthalpy change is:",
    "options": [
     "joule",
-    "pascal",
-    "kelvin"
+    "kelvin",
+    "pascal"
    ],
    "answer": "joule",
    "generated": true,
@@ -4196,9 +4196,9 @@
    "format": "mcq",
    "prompt": "Which statement about an endothermic reaction is correct?",
    "options": [
-    "It absorbs heat from the surroundings",
+    "It only happens when heated",
     "It releases heat to the surroundings",
-    "It only happens when heated"
+    "It absorbs heat from the surroundings"
    ],
    "answer": "It absorbs heat from the surroundings",
    "generated": true,
@@ -4212,8 +4212,8 @@
    "prompt": "The sign of ΔH for an exothermic reaction is:",
    "options": [
     "negative",
-    "positive",
-    "zero"
+    "zero",
+    "positive"
    ],
    "answer": "negative",
    "generated": true,
@@ -4236,9 +4236,9 @@
    "format": "mcq",
    "prompt": "Which change releases energy?",
    "options": [
-    "Burning wood",
+    "Melting ice",
     "Evaporating water by heating",
-    "Melting ice"
+    "Burning wood"
    ],
    "answer": "Burning wood",
    "generated": true,
@@ -4271,9 +4271,9 @@
    "format": "mcq",
    "prompt": "Which statement describes heat content?",
    "options": [
-    "The thermal energy stored in a substance",
+    "The volume of the substance",
     "The mass of the substance",
-    "The volume of the substance"
+    "The thermal energy stored in a substance"
    ],
    "answer": "The thermal energy stored in a substance",
    "generated": true,
@@ -4296,10 +4296,10 @@
    "format": "mcq",
    "prompt": "Hess's law is used to find:",
    "options": [
-    "the energy change of a reaction that cannot be measured directly",
     "the mass of the product",
+    "the ion concentration",
     "the volume of the solution",
-    "the ion concentration"
+    "the energy change of a reaction that cannot be measured directly"
    ],
    "answer": "the energy change of a reaction that cannot be measured directly",
    "generated": true,
@@ -4323,9 +4323,9 @@
    "prompt": "If the enthalpy changes of two reactions lead to a third reaction, its enthalpy change:",
    "options": [
     "equals the sum of the two along the path",
-    "always equals their difference",
+    "is zero",
     "cannot be known",
-    "is zero"
+    "always equals their difference"
    ],
    "answer": "equals the sum of the two along the path",
    "generated": true,
@@ -4348,10 +4348,10 @@
    "format": "mcq",
    "prompt": "Using Hess's law is useful for:",
    "options": [
-    "calculating the enthalpy of reactions that are hard to measure in practice",
+    "measuring conductivity",
     "measuring vapour pressure",
-    "determining crystal structure",
-    "measuring conductivity"
+    "calculating the enthalpy of reactions that are hard to measure in practice",
+    "determining crystal structure"
    ],
    "answer": "calculating the enthalpy of reactions that are hard to measure in practice",
    "generated": true,
@@ -4407,8 +4407,8 @@
    "prompt": "When a thermochemical equation is reversed, the sign of ΔH:",
    "options": [
     "is reversed",
-    "stays the same",
-    "becomes zero"
+    "becomes zero",
+    "stays the same"
    ],
    "answer": "is reversed",
    "generated": true,
@@ -4451,9 +4451,9 @@
    "format": "mcq",
    "prompt": "If the required equation is the reverse of the given one, we:",
    "options": [
+    "leave ΔH unchanged",
     "reverse the sign of ΔH",
-    "double ΔH",
-    "leave ΔH unchanged"
+    "double ΔH"
    ],
    "answer": "reverse the sign of ΔH",
    "generated": true,
@@ -4476,9 +4476,9 @@
    "format": "mcq",
    "prompt": "The steps of applying Hess's law begin with:",
    "options": [
+    "deleting the elements",
     "writing the given equations",
-    "calculating the final enthalpy",
-    "deleting the elements"
+    "calculating the final enthalpy"
    ],
    "answer": "writing the given equations",
    "generated": true,
@@ -4501,9 +4501,9 @@
    "format": "mcq",
    "prompt": "Which statement describes Hess's law?",
    "options": [
-    "The total heat change does not depend on the reaction path",
     "The total heat change depends on the reaction path",
-    "The total heat change is always zero"
+    "The total heat change is always zero",
+    "The total heat change does not depend on the reaction path"
    ],
    "answer": "The total heat change does not depend on the reaction path",
    "generated": true,
@@ -4536,9 +4536,9 @@
    "format": "mcq",
    "prompt": "Hess's law is an application of the law of:",
    "options": [
-    "conservation of energy",
+    "Dalton",
     "Boyle",
-    "Dalton"
+    "conservation of energy"
    ],
    "answer": "conservation of energy",
    "generated": true,
@@ -4562,8 +4562,8 @@
    "prompt": "Which equations can be added directly in Hess's law?",
    "options": [
     "Those whose intermediate substances cancel",
-    "Any two equations",
-    "Only exothermic equations"
+    "Only exothermic equations",
+    "Any two equations"
    ],
    "answer": "Those whose intermediate substances cancel",
    "generated": true,
@@ -4596,10 +4596,10 @@
    "format": "mcq",
    "prompt": "The Daniell cell is an example of a cell that:",
    "options": [
-    "converts a chemical reaction into electrical energy",
-    "needs an external current",
     "runs on sunlight",
-    "works by heat"
+    "works by heat",
+    "needs an external current",
+    "converts a chemical reaction into electrical energy"
    ],
    "answer": "converts a chemical reaction into electrical energy",
    "generated": true,
@@ -4623,9 +4623,9 @@
    "prompt": "Batteries and generators keep working:",
    "options": [
     "hospitals, communication networks and transport",
-    "only factories",
+    "only vehicles",
     "only homes",
-    "only vehicles"
+    "only factories"
    ],
    "answer": "hospitals, communication networks and transport",
    "generated": true,
@@ -4648,9 +4648,9 @@
    "format": "mcq",
    "prompt": "In an electrochemical cell the energy conversion is from:",
    "options": [
+    "heat to light",
     "chemical to electrical",
     "electrical to chemical",
-    "heat to light",
     "light to chemical"
    ],
    "answer": "chemical to electrical",
@@ -4665,9 +4665,9 @@
    "prompt": "A city-wide power cut makes millions of people depend on:",
    "options": [
     "batteries, generators and backup power systems",
-    "solar panels alone",
     "running water",
-    "coal directly"
+    "coal directly",
+    "solar panels alone"
    ],
    "answer": "batteries, generators and backup power systems",
    "generated": true,
@@ -4710,9 +4710,9 @@
    "format": "mcq",
    "prompt": "In an electrochemical cell energy is converted from:",
    "options": [
-    "chemical energy to electrical energy",
+    "heat energy to chemical energy",
     "electrical energy to chemical energy",
-    "heat energy to chemical energy"
+    "chemical energy to electrical energy"
    ],
    "answer": "chemical energy to electrical energy",
    "generated": true,
@@ -4755,9 +4755,9 @@
    "format": "mcq",
    "prompt": "In an electrochemical cell reduction takes place at the:",
    "options": [
-    "cathode",
     "anode",
-    "solution"
+    "solution",
+    "cathode"
    ],
    "answer": "cathode",
    "generated": true,
@@ -4800,9 +4800,9 @@
    "format": "mcq",
    "prompt": "Which statement describes the anode?",
    "options": [
-    "Oxidation happens there",
     "Reduction happens there",
-    "No reaction happens there"
+    "No reaction happens there",
+    "Oxidation happens there"
    ],
    "answer": "Oxidation happens there",
    "generated": true,
@@ -4825,8 +4825,8 @@
    "format": "mcq",
    "prompt": "In the Daniell cell the zinc electrode dissolves because:",
    "options": [
-    "it is oxidised into ions",
     "it is reduced",
+    "it is oxidised into ions",
     "it does not react"
    ],
    "answer": "it is oxidised into ions",
@@ -4841,8 +4841,8 @@
    "prompt": "Which statement about an electrochemical cell is correct?",
    "options": [
     "It produces an electric current spontaneously",
-    "It always needs an external supply",
-    "It has no electrodes"
+    "It has no electrodes",
+    "It always needs an external supply"
    ],
    "answer": "It produces an electric current spontaneously",
    "generated": true,
@@ -4875,8 +4875,8 @@
    "format": "mcq",
    "prompt": "Which of these works as an electrolyte in an electrochemical cell?",
    "options": [
-    "Salt solution",
     "Glass",
+    "Salt solution",
     "Solid copper"
    ],
    "answer": "Salt solution",
@@ -4901,9 +4901,9 @@
    "prompt": "The exhaust of a hydrogen-powered bus contains:",
    "options": [
     "water only",
+    "nitrogen oxides",
     "carbon dioxide",
-    "smoke",
-    "nitrogen oxides"
+    "smoke"
    ],
    "answer": "water only",
    "generated": true,
@@ -4926,10 +4926,10 @@
    "format": "mcq",
    "prompt": "Scientists use chemical evidence to explain the expected performance of cells and to:",
    "options": [
-    "predict it",
     "cancel it",
+    "change the laws of chemistry",
     "ignore it",
-    "change the laws of chemistry"
+    "predict it"
    ],
    "answer": "predict it",
    "generated": true,
@@ -4942,8 +4942,8 @@
    "format": "mcq",
    "prompt": "Different electrochemical cells are used because they:",
    "options": [
-    "store and generate electricity for different purposes",
     "all work identically",
+    "store and generate electricity for different purposes",
     "cannot store charge",
     "need no chemicals"
    ],
@@ -4968,8 +4968,8 @@
    "format": "mcq",
    "prompt": "Which cells does this lesson present?",
    "options": [
-    "Fuel cells and lead–acid batteries",
     "Solar cells only",
+    "Fuel cells and lead–acid batteries",
     "Water generators",
     "Nuclear reactors"
    ],
@@ -5014,9 +5014,9 @@
    "format": "mcq",
    "prompt": "The overall reaction in the hydrogen-oxygen fuel cell is:",
    "options": [
+    "H₂ → 2H⁺ + 2e⁻",
     "2H₂ + O₂ → 2H₂O",
-    "Pb + PbO₂ + 2H₂SO₄ → 2PbSO₄ + 2H₂O",
-    "H₂ → 2H⁺ + 2e⁻"
+    "Pb + PbO₂ + 2H₂SO₄ → 2PbSO₄ + 2H₂O"
    ],
    "answer": "2H₂ + O₂ → 2H₂O",
    "generated": true,
@@ -5060,8 +5060,8 @@
    "prompt": "When a lead-acid battery is charged:",
    "options": [
     "the reverse reactions take place at the electrodes",
-    "the acid concentration falls",
-    "it turns into a fuel cell"
+    "it turns into a fuel cell",
+    "the acid concentration falls"
    ],
    "answer": "the reverse reactions take place at the electrodes",
    "generated": true,
@@ -5084,9 +5084,9 @@
    "format": "mcq",
    "prompt": "The fuel cell electrolyte shown in the lesson is:",
    "options": [
-    "phosphoric acid",
     "sulphuric acid",
-    "sodium hydroxide"
+    "sodium hydroxide",
+    "phosphoric acid"
    ],
    "answer": "phosphoric acid",
    "generated": true,
@@ -5109,9 +5109,9 @@
    "format": "mcq",
    "prompt": "Which statement about a fuel cell is correct?",
    "options": [
+    "It needs no oxygen",
     "It produces electricity from fuel continuously",
-    "It needs periodic recharging",
-    "It needs no oxygen"
+    "It needs periodic recharging"
    ],
    "answer": "It produces electricity from fuel continuously",
    "generated": true,
@@ -5144,9 +5144,9 @@
    "format": "mcq",
    "prompt": "Which lead-acid electrode is oxidised during discharge?",
    "options": [
-    "Lead",
+    "Both",
     "Lead dioxide",
-    "Both"
+    "Lead"
    ],
    "answer": "Lead",
    "generated": true,
@@ -5205,9 +5205,9 @@
    "prompt": "Electrolysis uses electrical energy to drive a reaction that is:",
    "options": [
     "non-spontaneous",
-    "spontaneous",
     "not chemical",
-    "purely thermal"
+    "purely thermal",
+    "spontaneous"
    ],
    "answer": "non-spontaneous",
    "generated": true,
@@ -5246,9 +5246,9 @@
    "format": "mcq",
    "prompt": "Electrolysis requires:",
    "options": [
-    "an external source of electric current",
-    "only high heat",
     "only high pressure",
+    "only high heat",
+    "an external source of electric current",
     "light"
    ],
    "answer": "an external source of electric current",
@@ -5272,9 +5272,9 @@
    "format": "mcq",
    "prompt": "To produce hydrogen and chlorine, engineers pass a current through:",
    "options": [
-    "a salt solution",
-    "pure water",
     "oil",
+    "pure water",
+    "a salt solution",
     "concentrated acid"
    ],
    "answer": "a salt solution",
@@ -5328,8 +5328,8 @@
    "format": "mcq",
    "prompt": "Which of the following metal ions is deposited at the cathode most easily?",
    "options": [
-    "Silver ions Ag⁺",
     "Sodium ions Na⁺",
+    "Silver ions Ag⁺",
     "Potassium ions K⁺"
    ],
    "answer": "Silver ions Ag⁺",
@@ -5373,9 +5373,9 @@
    "format": "mcq",
    "prompt": "With an inert electrode, the gas released at the anode is:",
    "options": [
-    "oxygen",
+    "chlorine",
     "hydrogen",
-    "chlorine"
+    "oxygen"
    ],
    "answer": "oxygen",
    "generated": true,
@@ -5399,8 +5399,8 @@
    "prompt": "When ions of a metal more reactive than hydrogen are present at the cathode:",
    "options": [
     "water is reduced and hydrogen is released",
-    "the metal is deposited",
-    "nothing happens"
+    "nothing happens",
+    "the metal is deposited"
    ],
    "answer": "water is reduced and hydrogen is released",
    "generated": true,
@@ -5458,9 +5458,9 @@
    "format": "mcq",
    "prompt": "Electrolysis needs:",
    "options": [
-    "an external current source",
+    "nothing",
     "a spontaneous reaction",
-    "nothing"
+    "an external current source"
    ],
    "answer": "an external current source",
    "generated": true,
@@ -5493,9 +5493,9 @@
    "format": "mcq",
    "prompt": "Which statement describes the anode in electrolysis?",
    "options": [
-    "Oxidation happens there",
+    "It is always negative",
     "Reduction happens there",
-    "It is always negative"
+    "Oxidation happens there"
    ],
    "answer": "Oxidation happens there",
    "generated": true,
@@ -5508,10 +5508,10 @@
    "format": "mcq",
    "prompt": "The amount of substance deposited in electrolysis depends on:",
    "options": [
-    "the current and the time",
-    "the pressure only",
     "the colour of the solution",
-    "the area of the container"
+    "the area of the container",
+    "the pressure only",
+    "the current and the time"
    ],
    "answer": "the current and the time",
    "generated": true,
@@ -5544,10 +5544,10 @@
    "format": "mcq",
    "prompt": "Students can coat a coin with another metal using:",
    "options": [
-    "electrolysis",
-    "filtration",
+    "crystallisation",
     "distillation",
-    "crystallisation"
+    "electrolysis",
+    "filtration"
    ],
    "answer": "electrolysis",
    "generated": true,
@@ -5570,9 +5570,9 @@
    "format": "mcq",
    "prompt": "Engineers know in advance how much copper will be deposited by measuring:",
    "options": [
-    "the current flowing through the cell",
-    "the weight of the anode",
     "the colour of the solution",
+    "the weight of the anode",
+    "the current flowing through the cell",
     "the size of the cell"
    ],
    "answer": "the current flowing through the cell",
@@ -5616,9 +5616,9 @@
    "format": "mcq",
    "prompt": "The mass of substance produced by electrolysis is directly proportional to:",
    "options": [
-    "the quantity of electricity passed",
     "the area of the electrode",
-    "the volume of the electrolyte"
+    "the volume of the electrolyte",
+    "the quantity of electricity passed"
    ],
    "answer": "the quantity of electricity passed",
    "generated": true,
@@ -5661,9 +5661,9 @@
    "format": "mcq",
    "prompt": "Faraday's constant equals:",
    "options": [
-    "9.65 × 10⁴ coulombs per mole",
     "9.65 × 10³ coulombs per mole",
-    "one coulomb per mole"
+    "one coulomb per mole",
+    "9.65 × 10⁴ coulombs per mole"
    ],
    "answer": "9.65 × 10⁴ coulombs per mole",
    "generated": true,
@@ -5686,9 +5686,9 @@
    "format": "mcq",
    "prompt": "The mass deposited is directly proportional to:",
    "options": [
-    "the current and the time",
     "the electrode area",
-    "the temperature"
+    "the temperature",
+    "the current and the time"
    ],
    "answer": "the current and the time",
    "generated": true,
@@ -5737,8 +5737,8 @@
    "prompt": "If a current of 2 amperes flows for 10 seconds the quantity of electricity is:",
    "options": [
     "20 coulombs",
-    "12 coulombs",
-    "5 coulombs"
+    "5 coulombs",
+    "12 coulombs"
    ],
    "answer": "20 coulombs",
    "generated": true,
@@ -5761,9 +5761,9 @@
    "format": "mcq",
    "prompt": "The electrochemical equivalent of a substance is the mass deposited by passing:",
    "options": [
-    "one coulomb",
+    "one ampere",
     "one faraday",
-    "one ampere"
+    "one coulomb"
    ],
    "answer": "one coulomb",
    "generated": true,
@@ -5797,9 +5797,9 @@
    "prompt": "An iron piece left in air rusts over months while an effervescent tablet in water reacts:",
    "options": [
     "almost instantly",
+    "not at all",
     "after days",
-    "after months",
-    "not at all"
+    "after months"
    ],
    "answer": "almost instantly",
    "generated": true,
@@ -5824,8 +5824,8 @@
    "options": [
     "safety",
     "cost only",
-    "colour",
-    "size"
+    "size",
+    "colour"
    ],
    "answer": "safety",
    "generated": true,
@@ -5849,8 +5849,8 @@
    "prompt": "Reaction rate is found from:",
    "options": [
     "the change in concentration over a given time",
-    "the mass of the container",
     "the colour of the substance",
+    "the mass of the container",
     "the conductivity"
    ],
    "answer": "the change in concentration over a given time",
@@ -5904,9 +5904,9 @@
    "format": "mcq",
    "prompt": "Increasing the concentration of the reactants leads to:",
    "options": [
-    "an increase in the rate of reaction",
     "a decrease in the rate of reaction",
-    "no change in the rate of reaction"
+    "no change in the rate of reaction",
+    "an increase in the rate of reaction"
    ],
    "answer": "an increase in the rate of reaction",
    "generated": true,
@@ -5949,9 +5949,9 @@
    "format": "mcq",
    "prompt": "Which factors must be kept constant for a fair test of reaction rate?",
    "options": [
-    "Reactant concentration and temperature",
+    "The container volume only",
     "The colour of the solution",
-    "The container volume only"
+    "Reactant concentration and temperature"
    ],
    "answer": "Reactant concentration and temperature",
    "generated": true,
@@ -5985,8 +5985,8 @@
    "prompt": "Which of these reactions is the fastest?",
    "options": [
     "An effervescent tablet in water",
-    "Iron rusting",
-    "Rock weathering"
+    "Rock weathering",
+    "Iron rusting"
    ],
    "answer": "An effervescent tablet in water",
    "generated": true,
@@ -6019,9 +6019,9 @@
    "format": "mcq",
    "prompt": "Measuring reaction rate depends on following:",
    "options": [
+    "the mass of the container",
     "the change in amount of reactants or products with time",
-    "the colour of the container",
-    "the mass of the container"
+    "the colour of the container"
    ],
    "answer": "the change in amount of reactants or products with time",
    "generated": true,
@@ -6054,9 +6054,9 @@
    "format": "mcq",
    "prompt": "Which statement describes a fast reaction?",
    "options": [
-    "A large change in concentration in a short time",
     "A small change in concentration over a long time",
-    "No change in concentration"
+    "No change in concentration",
+    "A large change in concentration in a short time"
    ],
    "answer": "A large change in concentration in a short time",
    "generated": true,
@@ -6079,8 +6079,8 @@
    "format": "mcq",
    "prompt": "Which factor slows a reaction down?",
    "options": [
-    "Lowering the temperature",
     "Raising the concentration",
+    "Lowering the temperature",
     "Adding a catalyst"
    ],
    "answer": "Lowering the temperature",
@@ -6094,10 +6094,10 @@
    "format": "mcq",
    "prompt": "Which factors affect reaction rate as presented in this lesson?",
    "options": [
-    "Concentration, temperature, catalysts, surface area and light",
-    "Colour of the container",
     "Shape of the solid only",
-    "Type of solvent only"
+    "Concentration, temperature, catalysts, surface area and light",
+    "Type of solvent only",
+    "Colour of the container"
    ],
    "answer": "Concentration, temperature, catalysts, surface area and light",
    "generated": true,
@@ -6121,9 +6121,9 @@
    "prompt": "Hydrogen peroxide stays stable for weeks in a bottle but foams on a wound because:",
    "options": [
     "a catalyst speeds up its decomposition",
-    "the pressure falls",
+    "the colour changes",
     "the concentration rises",
-    "the colour changes"
+    "the pressure falls"
    ],
    "answer": "a catalyst speeds up its decomposition",
    "generated": true,
@@ -6146,10 +6146,10 @@
    "format": "mcq",
    "prompt": "Raising the temperature affects reaction rate by:",
    "options": [
-    "increasing it",
-    "stopping it",
     "leaving it unchanged",
-    "reversing it"
+    "stopping it",
+    "reversing it",
+    "increasing it"
    ],
    "answer": "increasing it",
    "generated": true,
@@ -6202,9 +6202,9 @@
    "format": "mcq",
    "prompt": "Which of the following decreases the rate of a reaction?",
    "options": [
-    "Lowering the temperature",
+    "Adding a catalyst",
     "Increasing the concentration of reactants",
-    "Adding a catalyst"
+    "Lowering the temperature"
    ],
    "answer": "Lowering the temperature",
    "generated": true,
@@ -6248,8 +6248,8 @@
    "prompt": "A homogeneous catalyst is:",
    "options": [
     "in the same physical state as the reactants",
-    "in a different state from the reactants",
-    "always a solid"
+    "always a solid",
+    "in a different state from the reactants"
    ],
    "answer": "in the same physical state as the reactants",
    "generated": true,
@@ -6273,8 +6273,8 @@
    "prompt": "Increasing the concentration of reactants leads to:",
    "options": [
     "more collisions and a faster reaction",
-    "fewer collisions",
-    "no change in rate"
+    "no change in rate",
+    "fewer collisions"
    ],
    "answer": "more collisions and a faster reaction",
    "generated": true,
@@ -6322,9 +6322,9 @@
    "format": "mcq",
    "prompt": "Particles react only if their collision energy exceeds the ______ energy.",
    "options": [
-    "activation",
+    "mass",
     "heat",
-    "mass"
+    "activation"
    ],
    "answer": "activation",
    "generated": true,
@@ -6348,8 +6348,8 @@
    "prompt": "Enzymes are examples of:",
    "options": [
     "internal catalysts",
-    "solid reactants",
-    "products"
+    "products",
+    "solid reactants"
    ],
    "answer": "internal catalysts",
    "generated": true,
@@ -6407,10 +6407,10 @@
    "format": "mcq",
    "prompt": "When a fizzy drink bottle is opened, carbon dioxide:",
    "options": [
-    "escapes from the solution",
-    "becomes more soluble",
     "turns into water",
-    "is unaffected"
+    "is unaffected",
+    "becomes more soluble",
+    "escapes from the solution"
    ],
    "answer": "escapes from the solution",
    "generated": true,
@@ -6433,9 +6433,9 @@
    "format": "mcq",
    "prompt": "Reactions that proceed in both directions are called:",
    "options": [
-    "reversible",
     "complete",
     "one-way",
+    "reversible",
     "spontaneous"
    ],
    "answer": "reversible",
@@ -6459,10 +6459,10 @@
    "format": "mcq",
    "prompt": "If the bottle stays closed, the carbon dioxide:",
    "options": [
-    "stays dissolved in the drink",
-    "turns into gas at once",
+    "disappears",
     "decomposes",
-    "disappears"
+    "turns into gas at once",
+    "stays dissolved in the drink"
    ],
    "answer": "stays dissolved in the drink",
    "generated": true,
@@ -6505,9 +6505,9 @@
    "format": "mcq",
    "prompt": "An irreversible reaction is written with an arrow:",
    "options": [
+    "that is not drawn",
     "pointing in one direction only",
-    "that is double-headed",
-    "that is not drawn"
+    "that is double-headed"
    ],
    "answer": "pointing in one direction only",
    "generated": true,
@@ -6541,8 +6541,8 @@
    "prompt": "Which of these reactions is reversible?",
    "options": [
     "Forming hydrogen iodide from hydrogen and iodine",
-    "Burning magnesium",
-    "Forming iron oxide"
+    "Forming iron oxide",
+    "Burning magnesium"
    ],
    "answer": "Forming hydrogen iodide from hydrogen and iodine",
    "generated": true,
@@ -6585,9 +6585,9 @@
    "format": "mcq",
    "prompt": "Which statement describes chemical equilibrium?",
    "options": [
+    "Only the forward reaction continues",
     "Both rates are equal and concentrations stay constant",
-    "The reaction stops completely",
-    "Only the forward reaction continues"
+    "The reaction stops completely"
    ],
    "answer": "Both rates are equal and concentrations stay constant",
    "generated": true,
@@ -6621,8 +6621,8 @@
    "prompt": "An irreversible reaction goes in:",
    "options": [
     "one direction",
-    "two directions",
-    "no direction"
+    "no direction",
+    "two directions"
    ],
    "answer": "one direction",
    "generated": true,
@@ -6645,9 +6645,9 @@
    "format": "mcq",
    "prompt": "At equilibrium the concentrations of substances are:",
    "options": [
-    "constant",
     "always changing",
-    "zero"
+    "zero",
+    "constant"
    ],
    "answer": "constant",
    "generated": true,
@@ -6695,8 +6695,8 @@
    "format": "mcq",
    "prompt": "Increasing the pressure in the ammonia synthesis reaction produces:",
    "options": [
-    "more ammonia",
     "less ammonia",
+    "more ammonia",
     "no change",
     "a different product"
    ],
@@ -6721,10 +6721,10 @@
    "format": "mcq",
    "prompt": "Le Chatelier's principle describes:",
    "options": [
-    "how a system at equilibrium responds to a change in conditions",
-    "only the reaction rate",
     "the crystal structure",
-    "the type of bond"
+    "only the reaction rate",
+    "the type of bond",
+    "how a system at equilibrium responds to a change in conditions"
    ],
    "answer": "how a system at equilibrium responds to a change in conditions",
    "generated": true,
@@ -6747,10 +6747,10 @@
    "format": "mcq",
    "prompt": "Raising the temperature of an exothermic reaction shifts the equilibrium:",
    "options": [
+    "to a stop",
     "towards the reactants",
     "towards the products",
-    "not at all",
-    "to a stop"
+    "not at all"
    ],
    "answer": "towards the reactants",
    "generated": true,
@@ -6763,10 +6763,10 @@
    "format": "mcq",
    "prompt": "A catalyst affects the equilibrium by:",
    "options": [
-    "speeding up its attainment without changing its position",
     "shifting it towards the products",
-    "shifting it towards the reactants",
-    "removing it"
+    "speeding up its attainment without changing its position",
+    "removing it",
+    "shifting it towards the reactants"
    ],
    "answer": "speeding up its attainment without changing its position",
    "generated": true,
@@ -6809,9 +6809,9 @@
    "format": "mcq",
    "prompt": "When the concentration of a product increases in a system at equilibrium, the equilibrium:",
    "options": [
-    "shifts in the reverse direction",
+    "is not affected",
     "shifts in the forward direction",
-    "is not affected"
+    "shifts in the reverse direction"
    ],
    "answer": "shifts in the reverse direction",
    "generated": true,
@@ -6844,9 +6844,9 @@
    "format": "mcq",
    "prompt": "Increasing the concentration of a reactant in a system at equilibrium:",
    "options": [
+    "does not change the equilibrium",
     "shifts the equilibrium forward",
-    "shifts the equilibrium backward",
-    "does not change the equilibrium"
+    "shifts the equilibrium backward"
    ],
    "answer": "shifts the equilibrium forward",
    "generated": true,
@@ -6869,9 +6869,9 @@
    "format": "mcq",
    "prompt": "Changing the temperature of a system at equilibrium:",
    "options": [
-    "changes the position of equilibrium",
     "does not affect the system",
-    "stops the reaction"
+    "stops the reaction",
+    "changes the position of equilibrium"
    ],
    "answer": "changes the position of equilibrium",
    "generated": true,
@@ -6894,9 +6894,9 @@
    "format": "mcq",
    "prompt": "Which factors affect the position of equilibrium?",
    "options": [
+    "The shape of the container",
     "Concentration, temperature and pressure",
-    "The colour of the container",
-    "The shape of the container"
+    "The colour of the container"
    ],
    "answer": "Concentration, temperature and pressure",
    "generated": true,
@@ -6944,9 +6944,9 @@
    "format": "mcq",
    "prompt": "When the concentration of HI is reduced in H2 + I2 ⇌ 2HI the equilibrium:",
    "options": [
+    "does not change",
     "shifts forward",
-    "shifts backward",
-    "does not change"
+    "shifts backward"
    ],
    "answer": "shifts forward",
    "generated": true,
@@ -6969,9 +6969,9 @@
    "format": "mcq",
    "prompt": "Which change shifts the equilibrium backwards?",
    "options": [
+    "Adding a catalyst",
     "Increasing the concentration of a product",
-    "Increasing the concentration of a reactant",
-    "Adding a catalyst"
+    "Increasing the concentration of a reactant"
    ],
    "answer": "Increasing the concentration of a product",
    "generated": true,
@@ -7004,10 +7004,10 @@
    "format": "mcq",
    "prompt": "Differences in the electrical conductivity of solutions are explained by the extent of:",
    "options": [
-    "ion formation in the solution",
-    "the colour of the solution",
     "the size of the container",
-    "the temperature"
+    "the temperature",
+    "the colour of the solution",
+    "ion formation in the solution"
    ],
    "answer": "ion formation in the solution",
    "generated": true,
@@ -7030,9 +7030,9 @@
    "format": "mcq",
    "prompt": "A solution that shows no electrical response although it dissolves in water is:",
    "options": [
-    "a non-electrolyte",
     "a strong electrolyte",
     "a strong acid",
+    "a non-electrolyte",
     "a strong base"
    ],
    "answer": "a non-electrolyte",
@@ -7056,10 +7056,10 @@
    "format": "mcq",
    "prompt": "Ions in a solution are produced by:",
    "options": [
-    "the dissociation of dissolved substances",
     "evaporation of water",
-    "a change of colour",
-    "a fall in pressure"
+    "a fall in pressure",
+    "the dissociation of dissolved substances",
+    "a change of colour"
    ],
    "answer": "the dissociation of dissolved substances",
    "generated": true,
@@ -7118,8 +7118,8 @@
    "format": "mcq",
    "prompt": "A strong electrolyte is a substance that:",
    "options": [
-    "ionises completely into ions in aqueous solution",
     "ionises only a very small fraction",
+    "ionises completely into ions in aqueous solution",
     "does not ionise in water"
    ],
    "answer": "ionises completely into ions in aqueous solution",
@@ -7154,8 +7154,8 @@
    "prompt": "Which of these is a strong electrolyte?",
    "options": [
     "Hydrochloric acid",
-    "Acetic acid",
-    "Ammonia"
+    "Ammonia",
+    "Acetic acid"
    ],
    "answer": "Hydrochloric acid",
    "generated": true,
@@ -7178,9 +7178,9 @@
    "format": "mcq",
    "prompt": "Which of these is a weak electrolyte?",
    "options": [
-    "Acetic acid",
     "Hydrogen chloride",
-    "Sodium hydroxide"
+    "Sodium hydroxide",
+    "Acetic acid"
    ],
    "answer": "Acetic acid",
    "generated": true,
@@ -7203,9 +7203,9 @@
    "format": "mcq",
    "prompt": "Electrolyte solutions conduct electricity because of the presence of:",
    "options": [
+    "atoms",
     "ions",
-    "neutral molecules",
-    "atoms"
+    "neutral molecules"
    ],
    "answer": "ions",
    "generated": true,
@@ -7228,9 +7228,9 @@
    "format": "mcq",
    "prompt": "In a weak electrolyte the degree of ionisation α is:",
    "options": [
-    "very small",
+    "greater than 1",
     "equal to 1",
-    "greater than 1"
+    "very small"
    ],
    "answer": "very small",
    "generated": true,
@@ -7288,8 +7288,8 @@
    "format": "mcq",
    "prompt": "The degree of ionisation expresses:",
    "options": [
-    "how far a substance breaks into ions",
     "the colour of the solution",
+    "how far a substance breaks into ions",
     "the mass of the substance"
    ],
    "answer": "how far a substance breaks into ions",
@@ -7313,9 +7313,9 @@
    "format": "mcq",
    "prompt": "Adding hydrochloric acid to sodium acetate solution causes:",
    "options": [
-    "competition between ions and shifts in equilibrium positions",
     "nothing at the molecular level",
     "the water to evaporate",
+    "competition between ions and shifts in equilibrium positions",
     "all ions to precipitate"
    ],
    "answer": "competition between ions and shifts in equilibrium positions",
@@ -7339,10 +7339,10 @@
    "format": "mcq",
    "prompt": "Salts in aqueous solutions control:",
    "options": [
-    "the acidity or alkalinity of the water",
-    "only the boiling point",
     "the colour of the water",
-    "only the density"
+    "only the density",
+    "only the boiling point",
+    "the acidity or alkalinity of the water"
    ],
    "answer": "the acidity or alkalinity of the water",
    "generated": true,
@@ -7365,10 +7365,10 @@
    "format": "mcq",
    "prompt": "Mixing two clear solutions can produce:",
    "options": [
-    "a solid precipitate",
-    "always a gas",
     "nothing at all",
-    "a change in the type of atoms"
+    "a change in the type of atoms",
+    "always a gas",
+    "a solid precipitate"
    ],
    "answer": "a solid precipitate",
    "generated": true,
@@ -7391,10 +7391,10 @@
    "format": "mcq",
    "prompt": "Studying salts and aqueous solutions explains:",
    "options": [
-    "why solutions that look alike differ in acidity",
-    "how fast objects fall",
     "only the colour of crystals",
-    "how metals conduct"
+    "how metals conduct",
+    "how fast objects fall",
+    "why solutions that look alike differ in acidity"
    ],
    "answer": "why solutions that look alike differ in acidity",
    "generated": true,
@@ -7427,9 +7427,9 @@
    "format": "mcq",
    "prompt": "Weak acids and weak bases in solutions of their salts:",
    "options": [
-    "resist changes in pH",
     "increase changes in pH",
-    "do not affect pH"
+    "do not affect pH",
+    "resist changes in pH"
    ],
    "answer": "resist changes in pH",
    "generated": true,
@@ -7462,9 +7462,9 @@
    "format": "mcq",
    "prompt": "The products of sodium acetate with hydrochloric acid are:",
    "options": [
-    "sodium chloride and acetic acid",
     "sodium hydroxide and acetic acid",
-    "no reaction"
+    "no reaction",
+    "sodium chloride and acetic acid"
    ],
    "answer": "sodium chloride and acetic acid",
    "generated": true,
@@ -7488,8 +7488,8 @@
    "prompt": "Weak acids in solutions of their salts:",
    "options": [
     "resist changes in pH",
-    "increase changes in pH",
-    "have no effect on pH"
+    "have no effect on pH",
+    "increase changes in pH"
    ],
    "answer": "resist changes in pH",
    "generated": true,
@@ -7512,9 +7512,9 @@
    "format": "mcq",
    "prompt": "Adding a strong base to a salt of a weak base gives:",
    "options": [
-    "a weak base and a strong salt",
     "a strong acid",
-    "only a gas"
+    "only a gas",
+    "a weak base and a strong salt"
    ],
    "answer": "a weak base and a strong salt",
    "generated": true,
@@ -7537,9 +7537,9 @@
    "format": "mcq",
    "prompt": "Which reaction is called a displacement reaction?",
    "options": [
-    "A strong acid with a salt of a weak acid",
+    "Evaporating water",
     "Dissolving salt in water",
-    "Evaporating water"
+    "A strong acid with a salt of a weak acid"
    ],
    "answer": "A strong acid with a salt of a weak acid",
    "generated": true,
@@ -7562,8 +7562,8 @@
    "format": "mcq",
    "prompt": "The solution of a salt of a strong acid and a strong base is:",
    "options": [
-    "neutral",
     "acidic",
+    "neutral",
     "basic"
    ],
    "answer": "neutral",
@@ -7587,9 +7587,9 @@
    "format": "mcq",
    "prompt": "Acetic acid is an example of a:",
    "options": [
+    "strong base",
     "weak acid",
-    "strong acid",
-    "strong base"
+    "strong acid"
    ],
    "answer": "weak acid",
    "generated": true,
@@ -7612,8 +7612,8 @@
    "format": "mcq",
    "prompt": "In the reaction CH3COONa + HCl the products are:",
    "options": [
-    "NaCl and CH3COOH",
     "NaOH and CH3COOH",
+    "NaCl and CH3COOH",
     "no products"
    ],
    "answer": "NaCl and CH3COOH",
@@ -7653,10 +7653,10 @@
    "format": "mcq",
    "prompt": "The solubility product constant is written:",
    "options": [
+    "R",
     "Ksp",
     "Ka",
-    "pH",
-    "R"
+    "pH"
    ],
    "answer": "Ksp",
    "generated": true,
@@ -7679,10 +7679,10 @@
    "format": "mcq",
    "prompt": "Dissolved ions in a solution:",
    "options": [
-    "move constantly and may combine to form a precipitate",
-    "are completely still",
     "disappear over time",
-    "turn into atoms"
+    "are completely still",
+    "turn into atoms",
+    "move constantly and may combine to form a precipitate"
    ],
    "answer": "move constantly and may combine to form a precipitate",
    "generated": true,
@@ -7705,10 +7705,10 @@
    "format": "mcq",
    "prompt": "To predict precipitation accurately chemists use:",
    "options": [
-    "solubility and the solubility product",
-    "enthalpy and Hess's law",
     "reaction rate and catalysts",
-    "electrical conductivity"
+    "enthalpy and Hess's law",
+    "electrical conductivity",
+    "solubility and the solubility product"
    ],
    "answer": "solubility and the solubility product",
    "generated": true,
@@ -7751,8 +7751,8 @@
    "format": "mcq",
    "prompt": "The solubility product of a sparingly soluble salt at constant temperature is:",
    "options": [
-    "a constant value",
     "changed by changing the concentration",
+    "a constant value",
     "always zero"
    ],
    "answer": "a constant value",
@@ -7786,9 +7786,9 @@
    "format": "mcq",
    "prompt": "The solubility product of a sparingly soluble salt depends on:",
    "options": [
+    "solution colour",
     "temperature",
-    "container volume",
-    "solution colour"
+    "container volume"
    ],
    "answer": "temperature",
    "generated": true,
@@ -7811,9 +7811,9 @@
    "format": "mcq",
    "prompt": "Adding a common ion to a saturated solution makes the solubility:",
    "options": [
-    "decrease",
+    "stay the same",
     "increase",
-    "stay the same"
+    "decrease"
    ],
    "answer": "decrease",
    "generated": true,
@@ -7836,9 +7836,9 @@
    "format": "mcq",
    "prompt": "A saturated solution is one that:",
    "options": [
-    "cannot dissolve more solute at that temperature",
+    "contains no solute",
     "dissolves any amount of solute",
-    "contains no solute"
+    "cannot dissolve more solute at that temperature"
    ],
    "answer": "cannot dissolve more solute at that temperature",
    "generated": true,
@@ -7861,9 +7861,9 @@
    "format": "mcq",
    "prompt": "If the ion product exceeds Ksp:",
    "options": [
+    "nothing changes",
     "the salt precipitates",
-    "more salt dissolves",
-    "nothing changes"
+    "more salt dissolves"
    ],
    "answer": "the salt precipitates",
    "generated": true,
@@ -7886,9 +7886,9 @@
    "format": "mcq",
    "prompt": "The solubility product has:",
    "options": [
+    "the unit gram",
     "no unit",
-    "the unit mol per litre",
-    "the unit gram"
+    "the unit mol per litre"
    ],
    "answer": "no unit",
    "generated": true,
@@ -7912,8 +7912,8 @@
    "prompt": "A sparingly soluble salt has a solubility product that is:",
    "options": [
     "very small",
-    "very large",
-    "equal to zero"
+    "equal to zero",
+    "very large"
    ],
    "answer": "very small",
    "generated": true,
@@ -7946,8 +7946,8 @@
    "format": "mcq",
    "prompt": "Which gas in the lesson's table is the most chemically reactive?",
    "options": [
-    "Hydrogen",
     "Helium",
+    "Hydrogen",
     "Neon"
    ],
    "answer": "Hydrogen",
@@ -7981,10 +7981,10 @@
    "format": "mcq",
    "prompt": "Noble gases are chemically very stable because:",
    "options": [
+    "they react with every element",
     "their outer electron shells are complete",
     "they have one valence electron",
-    "they lose electrons easily",
-    "they react with every element"
+    "they lose electrons easily"
    ],
    "answer": "their outer electron shells are complete",
    "generated": true,
@@ -8007,10 +8007,10 @@
    "format": "mcq",
    "prompt": "Electron configuration explains:",
    "options": [
-    "the chemical properties and periodic trends of elements",
+    "the speed of light in matter",
     "only the colour of elements",
     "the density of liquids",
-    "the speed of light in matter"
+    "the chemical properties and periodic trends of elements"
    ],
    "answer": "the chemical properties and periodic trends of elements",
    "generated": true,
@@ -8033,10 +8033,10 @@
    "format": "mcq",
    "prompt": "Hydrogen is:",
    "options": [
-    "a light gas that can exist free or combined",
-    "a heavy metal",
     "a noble gas",
-    "a liquid at room temperature"
+    "a heavy metal",
+    "a liquid at room temperature",
+    "a light gas that can exist free or combined"
    ],
    "answer": "a light gas that can exist free or combined",
    "generated": true,
@@ -8089,9 +8089,9 @@
    "format": "mcq",
    "prompt": "Why are weather balloons filled with helium rather than hydrogen?",
    "options": [
+    "Because hydrogen cannot lift a balloon",
     "Because helium is not flammable",
-    "Because helium is heavier than hydrogen",
-    "Because hydrogen cannot lift a balloon"
+    "Because helium is heavier than hydrogen"
    ],
    "answer": "Because helium is not flammable",
    "generated": true,
@@ -8124,9 +8124,9 @@
    "format": "mcq",
    "prompt": "Which of these gases is lighter than air?",
    "options": [
-    "Hydrogen",
     "Oxygen",
-    "Nitrogen"
+    "Nitrogen",
+    "Hydrogen"
    ],
    "answer": "Hydrogen",
    "generated": true,
@@ -8150,8 +8150,8 @@
    "prompt": "Why do noble gases not burn?",
    "options": [
     "Because their electron levels are complete",
-    "Because they are heavier than air",
-    "Because they dissolve in water"
+    "Because they dissolve in water",
+    "Because they are heavier than air"
    ],
    "answer": "Because their electron levels are complete",
    "generated": true,
@@ -8174,9 +8174,9 @@
    "format": "mcq",
    "prompt": "Which statement about hydrogen is correct?",
    "options": [
+    "It is a toxic gas",
     "It is a flammable gas",
-    "It cannot burn",
-    "It is a toxic gas"
+    "It cannot burn"
    ],
    "answer": "It is a flammable gas",
    "generated": true,
@@ -8199,8 +8199,8 @@
    "format": "mcq",
    "prompt": "Hydrogen behaves differently from the noble gases because of:",
    "options": [
-    "the number of electrons in its outer level",
     "its colour",
+    "the number of electrons in its outer level",
     "its mass alone"
    ],
    "answer": "the number of electrons in its outer level",
@@ -8224,8 +8224,8 @@
    "format": "mcq",
    "prompt": "Which gas is used to fill balloons safely?",
    "options": [
-    "Helium",
     "Hydrogen",
+    "Helium",
     "Chlorine"
    ],
    "answer": "Helium",
@@ -8249,8 +8249,8 @@
    "format": "mcq",
    "prompt": "Noble gases exist in nature as:",
    "options": [
-    "single atoms",
     "diatomic molecules",
+    "single atoms",
     "compounds"
    ],
    "answer": "single atoms",
@@ -8309,10 +8309,10 @@
    "format": "mcq",
    "prompt": "Going down the halogen group, the oxidising power:",
    "options": [
-    "decreases",
-    "increases",
     "stays the same",
-    "becomes zero"
+    "becomes zero",
+    "decreases",
+    "increases"
    ],
    "answer": "decreases",
    "generated": true,
@@ -8325,10 +8325,10 @@
    "format": "mcq",
    "prompt": "Chlorine compounds are added to swimming pools to:",
    "options": [
-    "kill harmful micro-organisms",
     "remove dissolved salts",
     "remove heavy metals",
-    "remove dissolved gases"
+    "remove dissolved gases",
+    "kill harmful micro-organisms"
    ],
    "answer": "kill harmful micro-organisms",
    "generated": true,
@@ -8361,10 +8361,10 @@
    "format": "mcq",
    "prompt": "A halide ion is:",
    "options": [
-    "a halogen atom that has gained an electron",
     "a halogen atom that has lost an electron",
-    "a halogen molecule",
-    "a silver compound"
+    "a silver compound",
+    "a halogen atom that has gained an electron",
+    "a halogen molecule"
    ],
    "answer": "a halogen atom that has gained an electron",
    "generated": true,
@@ -8408,8 +8408,8 @@
    "prompt": "Which of these halogens is the most chemically reactive?",
    "options": [
     "Fluorine",
-    "Chlorine",
-    "Iodine"
+    "Iodine",
+    "Chlorine"
    ],
    "answer": "Fluorine",
    "generated": true,
@@ -8452,9 +8452,9 @@
    "format": "mcq",
    "prompt": "The oxidising power of the halogens decreases going:",
    "options": [
-    "down the group",
     "up the group",
-    "across the period"
+    "across the period",
+    "down the group"
    ],
    "answer": "down the group",
    "generated": true,
@@ -8477,9 +8477,9 @@
    "format": "mcq",
    "prompt": "Which halogen is the strongest oxidising agent?",
    "options": [
+    "Iodine",
     "Fluorine",
-    "Chlorine",
-    "Iodine"
+    "Chlorine"
    ],
    "answer": "Fluorine",
    "generated": true,
@@ -8527,9 +8527,9 @@
    "format": "mcq",
    "prompt": "Which statement describes chlorine?",
    "options": [
-    "A strong oxidising agent",
     "A strong reducing agent",
-    "An inert gas"
+    "An inert gas",
+    "A strong oxidising agent"
    ],
    "answer": "A strong oxidising agent",
    "generated": true,
@@ -8562,9 +8562,9 @@
    "format": "mcq",
    "prompt": "Which of these solutions contains halide ions?",
    "options": [
+    "Sodium nitrate solution",
     "Sodium chloride solution",
-    "Sodium sulphate solution",
-    "Sodium nitrate solution"
+    "Sodium sulphate solution"
    ],
    "answer": "Sodium chloride solution",
    "generated": true,
@@ -8587,9 +8587,9 @@
    "format": "mcq",
    "prompt": "The reaction of chlorine with potassium bromide solution gives:",
    "options": [
-    "potassium chloride and bromine",
     "potassium bromide and chlorine",
-    "no reaction"
+    "no reaction",
+    "potassium chloride and bromine"
    ],
    "answer": "potassium chloride and bromine",
    "generated": true,
@@ -8612,10 +8612,10 @@
    "format": "mcq",
    "prompt": "Ozone is an oxidising agent that is:",
    "options": [
-    "stronger than oxygen",
+    "not an oxidising agent",
     "weaker than oxygen",
     "the same as oxygen",
-    "not an oxidising agent"
+    "stronger than oxygen"
    ],
    "answer": "stronger than oxygen",
    "generated": true,
@@ -8638,10 +8638,10 @@
    "format": "mcq",
    "prompt": "Molecular structure explains:",
    "options": [
-    "differences in properties and uses",
-    "only the colour of elements",
     "the number of neutrons",
-    "the speed of light"
+    "the speed of light",
+    "differences in properties and uses",
+    "only the colour of elements"
    ],
    "answer": "differences in properties and uses",
    "generated": true,
@@ -8664,10 +8664,10 @@
    "format": "mcq",
    "prompt": "Dehydration of sugars by concentrated sulfuric acid shows a property that depends on:",
    "options": [
-    "concentration",
     "melting point",
-    "density",
-    "colour"
+    "colour",
+    "concentration",
+    "density"
    ],
    "answer": "concentration",
    "generated": true,
@@ -8721,8 +8721,8 @@
    "prompt": "Which statement about oxygen and ozone is correct?",
    "options": [
     "Both are made of the same element",
-    "Each is a different element",
-    "Ozone is a metal and oxygen is a gas"
+    "Ozone is a metal and oxygen is a gas",
+    "Each is a different element"
    ],
    "answer": "Both are made of the same element",
    "generated": true,
@@ -8780,9 +8780,9 @@
    "format": "mcq",
    "prompt": "Concentrated sulphuric acid acts with some substances as:",
    "options": [
-    "a dehydrating agent",
+    "a gas",
     "a reducing agent",
-    "a gas"
+    "a dehydrating agent"
    ],
    "answer": "a dehydrating agent",
    "generated": true,
@@ -8815,9 +8815,9 @@
    "format": "mcq",
    "prompt": "The gas needed for respiration is:",
    "options": [
+    "Ozone",
     "Oxygen",
-    "Nitrogen",
-    "Ozone"
+    "Nitrogen"
    ],
    "answer": "Oxygen",
    "generated": true,
@@ -8840,8 +8840,8 @@
    "format": "mcq",
    "prompt": "In a redox reaction the oxidising agent is the substance that:",
    "options": [
-    "gains electrons",
     "loses electrons",
+    "gains electrons",
     "does not react"
    ],
    "answer": "gains electrons",
@@ -8866,8 +8866,8 @@
    "prompt": "Which substance is used to dry gases?",
    "options": [
     "Concentrated sulphuric acid",
-    "Water",
-    "Salt solution"
+    "Salt solution",
+    "Water"
    ],
    "answer": "Concentrated sulphuric acid",
    "generated": true,
@@ -8890,10 +8890,10 @@
    "format": "mcq",
    "prompt": "Under ordinary conditions nitrogen is:",
    "options": [
-    "chemically unreactive",
+    "unstable",
     "extremely reactive",
     "reactive with every element",
-    "unstable"
+    "chemically unreactive"
    ],
    "answer": "chemically unreactive",
    "generated": true,
@@ -8926,10 +8926,10 @@
    "format": "mcq",
    "prompt": "Ammonia is used to make:",
    "options": [
-    "nitric acid",
-    "sulfuric acid",
+    "cement",
     "glass",
-    "cement"
+    "sulfuric acid",
+    "nitric acid"
    ],
    "answer": "nitric acid",
    "generated": true,
@@ -8952,9 +8952,9 @@
    "format": "mcq",
    "prompt": "The Ostwald process is used to make:",
    "options": [
-    "nitric acid",
-    "ammonia",
     "hydrochloric acid",
+    "ammonia",
+    "nitric acid",
     "ozone"
    ],
    "answer": "nitric acid",
@@ -8998,8 +8998,8 @@
    "format": "mcq",
    "prompt": "Plants cannot use nitrogen directly in its:",
    "options": [
-    "molecular form",
     "ammonia form",
+    "molecular form",
     "nitrate form"
    ],
    "answer": "molecular form",
@@ -9043,9 +9043,9 @@
    "format": "mcq",
    "prompt": "Which gas is less dense than air and has a pungent smell?",
    "options": [
-    "Ammonia",
     "Nitrogen",
-    "Oxygen"
+    "Oxygen",
+    "Ammonia"
    ],
    "answer": "Ammonia",
    "generated": true,
@@ -9078,9 +9078,9 @@
    "format": "mcq",
    "prompt": "Which element is essential for plant growth and is found in rocks and phosphates?",
    "options": [
-    "Phosphorus",
+    "Gold",
     "Iron",
-    "Gold"
+    "Phosphorus"
    ],
    "answer": "Phosphorus",
    "generated": true,
@@ -9103,8 +9103,8 @@
    "format": "mcq",
    "prompt": "Which statement describes nitrogen gas?",
    "options": [
-    "It makes up about 78% of air",
     "It makes up half of air",
+    "It makes up about 78% of air",
     "It is absent from air"
    ],
    "answer": "It makes up about 78% of air",
@@ -9128,9 +9128,9 @@
    "format": "mcq",
    "prompt": "Which use of ammonia is correct?",
    "options": [
-    "Making fertilisers",
+    "Disinfecting wounds",
     "Filling balloons",
-    "Disinfecting wounds"
+    "Making fertilisers"
    ],
    "answer": "Making fertilisers",
    "generated": true,
@@ -9143,9 +9143,9 @@
    "format": "mcq",
    "prompt": "Which process is used to make ammonia industrially?",
    "options": [
+    "The Solvay process",
     "The Haber process",
-    "The Ostwald process",
-    "The Solvay process"
+    "The Ostwald process"
    ],
    "answer": "The Haber process",
    "generated": true,
@@ -9178,10 +9178,10 @@
    "format": "mcq",
    "prompt": "Carbon dioxide is essential for:",
    "options": [
-    "photosynthesis",
+    "distillation",
     "respiration",
     "combustion",
-    "distillation"
+    "photosynthesis"
    ],
    "answer": "photosynthesis",
    "generated": true,
@@ -9204,10 +9204,10 @@
    "format": "mcq",
    "prompt": "Carbon monoxide is produced by:",
    "options": [
-    "incomplete combustion of fuels",
     "photosynthesis",
+    "dissolving salt",
     "evaporation of water",
-    "dissolving salt"
+    "incomplete combustion of fuels"
    ],
    "answer": "incomplete combustion of fuels",
    "generated": true,
@@ -9231,9 +9231,9 @@
    "prompt": "Silicon is used to make:",
    "options": [
     "semiconductors",
+    "sulfuric acid",
     "fertilisers",
-    "soap",
-    "sulfuric acid"
+    "soap"
    ],
    "answer": "semiconductors",
    "generated": true,
@@ -9276,9 +9276,9 @@
    "format": "mcq",
    "prompt": "Which statement about carbon and silicon is correct?",
    "options": [
-    "Their compounds differ in properties and uses",
+    "Both are metals",
     "Their compounds have identical properties",
-    "Both are metals"
+    "Their compounds differ in properties and uses"
    ],
    "answer": "Their compounds differ in properties and uses",
    "generated": true,
@@ -9347,8 +9347,8 @@
    "prompt": "Which gas causes suffocation in closed rooms during incomplete combustion?",
    "options": [
     "Carbon monoxide",
-    "Carbon dioxide",
-    "Oxygen"
+    "Oxygen",
+    "Carbon dioxide"
    ],
    "answer": "Carbon monoxide",
    "generated": true,
@@ -9371,9 +9371,9 @@
    "format": "mcq",
    "prompt": "Which statement about carbon is correct?",
    "options": [
-    "It is part of every organic compound",
     "It is an active metal",
-    "It is an inert gas"
+    "It is an inert gas",
+    "It is part of every organic compound"
    ],
    "answer": "It is part of every organic compound",
    "generated": true,
@@ -9397,8 +9397,8 @@
    "prompt": "Which substance is used to dry air?",
    "options": [
     "Silica gel",
-    "Water",
-    "Oil"
+    "Oil",
+    "Water"
    ],
    "answer": "Silica gel",
    "generated": true,
@@ -9456,10 +9456,10 @@
    "format": "mcq",
    "prompt": "Alkali metals form ions that are:",
    "options": [
-    "positive with a single charge",
-    "negative with a single charge",
+    "neutral",
     "positive with a double charge",
-    "neutral"
+    "negative with a single charge",
+    "positive with a single charge"
    ],
    "answer": "positive with a single charge",
    "generated": true,
@@ -9482,10 +9482,10 @@
    "format": "mcq",
    "prompt": "The high chemical reactivity of alkali metals is caused by:",
    "options": [
-    "the ease of losing the valence electron",
+    "being gases",
     "their large atomic mass",
     "having two valence electrons",
-    "being gases"
+    "the ease of losing the valence electron"
    ],
    "answer": "the ease of losing the valence electron",
    "generated": true,
@@ -9508,10 +9508,10 @@
    "format": "mcq",
    "prompt": "An important industrial sodium compound is:",
    "options": [
+    "nitric acid",
     "sodium carbonate",
     "silver chloride",
-    "carbon monoxide",
-    "nitric acid"
+    "carbon monoxide"
    ],
    "answer": "sodium carbonate",
    "generated": true,
@@ -9565,8 +9565,8 @@
    "prompt": "Which of these substances is safe to use in food?",
    "options": [
     "Sodium chloride",
-    "The metal sodium",
-    "Sodium hydroxide"
+    "Sodium hydroxide",
+    "The metal sodium"
    ],
    "answer": "Sodium chloride",
    "generated": true,
@@ -9609,9 +9609,9 @@
    "format": "mcq",
    "prompt": "Which of these metals is the most chemically active?",
    "options": [
-    "Sodium",
     "Copper",
-    "Gold"
+    "Gold",
+    "Sodium"
    ],
    "answer": "Sodium",
    "generated": true,
@@ -9644,9 +9644,9 @@
    "format": "mcq",
    "prompt": "Which compound is used in baking?",
    "options": [
-    "Sodium bicarbonate",
     "Sodium hydroxide",
-    "Sodium chloride"
+    "Sodium chloride",
+    "Sodium bicarbonate"
    ],
    "answer": "Sodium bicarbonate",
    "generated": true,
@@ -9670,8 +9670,8 @@
    "prompt": "Which statement describes group 1 metals?",
    "options": [
     "They are very active and react with water",
-    "They are chemically inert",
-    "They do not react with oxygen"
+    "They do not react with oxygen",
+    "They are chemically inert"
    ],
    "answer": "They are very active and react with water",
    "generated": true,
@@ -9719,9 +9719,9 @@
    "format": "mcq",
    "prompt": "Which alkali metal is used in lamps?",
    "options": [
-    "Sodium",
+    "Silver",
     "Iron",
-    "Silver"
+    "Sodium"
    ],
    "answer": "Sodium",
    "generated": true,
@@ -9745,8 +9745,8 @@
    "prompt": "Which use of sodium hydroxide is correct?",
    "options": [
     "Soap making",
-    "Filling balloons",
-    "Desalination"
+    "Desalination",
+    "Filling balloons"
    ],
    "answer": "Soap making",
    "generated": true,
@@ -9769,9 +9769,9 @@
    "format": "mcq",
    "prompt": "Group 2 metals form ions that are:",
    "options": [
+    "positive with a single charge",
     "positive with a double charge",
     "negative with a double charge",
-    "positive with a single charge",
     "neutral"
    ],
    "answer": "positive with a double charge",
@@ -9795,10 +9795,10 @@
    "format": "mcq",
    "prompt": "Slaked lime is made by adding ______ to quicklime.",
    "options": [
-    "water",
+    "chlorine",
     "carbon dioxide",
-    "sulfuric acid",
-    "chlorine"
+    "water",
+    "sulfuric acid"
    ],
    "answer": "water",
    "generated": true,
@@ -9821,10 +9821,10 @@
    "format": "mcq",
    "prompt": "Stalactites and stalagmites in limestone caves are formed from compounds of:",
    "options": [
-    "calcium",
-    "iron",
     "sodium",
-    "silicon"
+    "iron",
+    "silicon",
+    "calcium"
    ],
    "answer": "calcium",
    "generated": true,
@@ -9878,8 +9878,8 @@
    "prompt": "Calcium hydroxide is used in:",
    "options": [
     "treating drinking water",
-    "making mobile phones",
-    "making plastic"
+    "making plastic",
+    "making mobile phones"
    ],
    "answer": "treating drinking water",
    "generated": true,
@@ -9942,9 +9942,9 @@
    "format": "mcq",
    "prompt": "The white precipitate formed when carbon dioxide is passed through limewater is:",
    "options": [
+    "calcium chloride",
     "calcium carbonate",
-    "calcium hydroxide",
-    "calcium chloride"
+    "calcium hydroxide"
    ],
    "answer": "calcium carbonate",
    "generated": true,
@@ -10018,8 +10018,8 @@
    "prompt": "Which use of quicklime is correct?",
    "options": [
     "Making cement",
-    "Filling balloons",
-    "Making clothes"
+    "Making clothes",
+    "Filling balloons"
    ],
    "answer": "Making cement",
    "generated": true,
@@ -10087,10 +10087,10 @@
    "format": "mcq",
    "prompt": "A metal that reacts with both strong acids and strong alkalis is described as:",
    "options": [
-    "amphoteric",
     "noble",
     "alkali",
-    "transition"
+    "transition",
+    "amphoteric"
    ],
    "answer": "amphoteric",
    "generated": true,
@@ -10113,9 +10113,9 @@
    "format": "mcq",
    "prompt": "Aluminium oxide, which reacts with both acids and alkalis, is an example of an:",
    "options": [
-    "amphoteric oxide",
     "basic oxide",
     "acidic oxide",
+    "amphoteric oxide",
     "neutral oxide"
    ],
    "answer": "amphoteric oxide",
@@ -10139,10 +10139,10 @@
    "format": "mcq",
    "prompt": "A precipitate dissolving in excess reagent is explained by the formation of:",
    "options": [
-    "a soluble complex ion",
     "a gas",
-    "another precipitate",
-    "an acidic solution"
+    "an acidic solution",
+    "a soluble complex ion",
+    "another precipitate"
    ],
    "answer": "a soluble complex ion",
    "generated": true,
@@ -10185,9 +10185,9 @@
    "format": "mcq",
    "prompt": "A complex ion is an ion in which:",
    "options": [
-    "molecules or anions are attached to a metal ion by coordinate bonds",
     "only a metal is present",
-    "nothing dissolves in water"
+    "nothing dissolves in water",
+    "molecules or anions are attached to a metal ion by coordinate bonds"
    ],
    "answer": "molecules or anions are attached to a metal ion by coordinate bonds",
    "generated": true,
@@ -10240,8 +10240,8 @@
    "format": "mcq",
    "prompt": "An amphoteric metal is one that:",
    "options": [
-    "reacts with acids and bases",
     "does not react with acids",
+    "reacts with acids and bases",
     "is a noble metal"
    ],
    "answer": "reacts with acids and bases",
@@ -10265,8 +10265,8 @@
    "format": "mcq",
    "prompt": "When more sodium hydroxide is added to aluminium hydroxide precipitate:",
    "options": [
-    "the precipitate dissolves forming a complex ion",
     "the precipitate increases",
+    "the precipitate dissolves forming a complex ion",
     "nothing changes"
    ],
    "answer": "the precipitate dissolves forming a complex ion",
@@ -10291,8 +10291,8 @@
    "prompt": "Which metal ions form complex ions?",
    "options": [
     "Aluminium and zinc",
-    "Sodium and potassium",
-    "Lithium"
+    "Lithium",
+    "Sodium and potassium"
    ],
    "answer": "Aluminium and zinc",
    "generated": true,
@@ -10365,9 +10365,9 @@
    "format": "mcq",
    "prompt": "Which reagent is used to detect metal ions in solution?",
    "options": [
+    "Sulphuric acid",
     "Sodium hydroxide",
-    "Limewater",
-    "Sulphuric acid"
+    "Limewater"
    ],
    "answer": "Sodium hydroxide",
    "generated": true,
@@ -10390,10 +10390,10 @@
    "format": "mcq",
    "prompt": "Many ions and compounds of transition elements are:",
    "options": [
+    "transparent",
     "coloured",
     "always colourless",
-    "always white",
-    "transparent"
+    "always white"
    ],
    "answer": "coloured",
    "generated": true,
@@ -10416,10 +10416,10 @@
    "format": "mcq",
    "prompt": "The colour of a transition metal ion can change when:",
    "options": [
+    "its number of neutrons changes",
     "its oxidation state or surrounding ligands change",
-    "its boiling point changes",
     "its atomic mass changes",
-    "its number of neutrons changes"
+    "its boiling point changes"
    ],
    "answer": "its oxidation state or surrounding ligands change",
    "generated": true,
@@ -10442,9 +10442,9 @@
    "format": "mcq",
    "prompt": "Qualitative analysis is used to:",
    "options": [
-    "identify which ion is present",
     "measure mass",
     "measure volume",
+    "identify which ion is present",
     "measure temperature"
    ],
    "answer": "identify which ion is present",
@@ -10498,9 +10498,9 @@
    "format": "mcq",
    "prompt": "Why do ions of transition elements have different colours?",
    "options": [
-    "Because of electron transitions between their orbitals",
+    "Because they do not dissolve in water",
     "Because they are metals",
-    "Because they do not dissolve in water"
+    "Because of electron transitions between their orbitals"
    ],
    "answer": "Because of electron transitions between their orbitals",
    "generated": true,
@@ -10544,8 +10544,8 @@
    "prompt": "Which of these is a transition element?",
    "options": [
     "Iron",
-    "Sodium",
-    "Calcium"
+    "Calcium",
+    "Sodium"
    ],
    "answer": "Iron",
    "generated": true,
@@ -10568,9 +10568,9 @@
    "format": "mcq",
    "prompt": "Chemists use precipitation reactions in ______ analysis.",
    "options": [
-    "qualitative",
+    "electrical",
     "thermal",
-    "electrical"
+    "qualitative"
    ],
    "answer": "qualitative",
    "generated": true,
@@ -10593,9 +10593,9 @@
    "format": "mcq",
    "prompt": "Which statement describes transition element ions?",
    "options": [
-    "They form complex ions",
+    "They show one oxidation state",
     "They form no coloured compounds",
-    "They show one oxidation state"
+    "They form complex ions"
    ],
    "answer": "They form complex ions",
    "generated": true,
@@ -10618,8 +10618,8 @@
    "format": "mcq",
    "prompt": "Which element is used in medicine and engineering?",
    "options": [
-    "Silver",
     "Krypton",
+    "Silver",
     "Neon"
    ],
    "answer": "Silver",
@@ -10643,9 +10643,9 @@
    "format": "mcq",
    "prompt": "Which statement about oxidation states is correct?",
    "options": [
-    "They vary in transition elements",
     "They never change",
-    "They are always zero"
+    "They are always zero",
+    "They vary in transition elements"
    ],
    "answer": "They vary in transition elements",
    "generated": true,
@@ -10668,9 +10668,9 @@
    "format": "mcq",
    "prompt": "Which materials are used in qualitative analysis of metals?",
    "options": [
-    "Precipitating reagents",
+    "Helium",
     "Distilled water",
-    "Helium"
+    "Precipitating reagents"
    ],
    "answer": "Precipitating reagents",
    "generated": true,
@@ -10703,10 +10703,10 @@
    "format": "mcq",
    "prompt": "The colour of a compound changes when its element changes:",
    "options": [
-    "oxidation state",
-    "mass",
     "volume",
-    "pressure"
+    "pressure",
+    "oxidation state",
+    "mass"
    ],
    "answer": "oxidation state",
    "generated": true,
@@ -10729,10 +10729,10 @@
    "format": "mcq",
    "prompt": "Metals that resist oxidation and do not react easily are called:",
    "options": [
-    "noble metals",
-    "alkali metals",
     "alkaline earth metals",
-    "representative metals"
+    "representative metals",
+    "noble metals",
+    "alkali metals"
    ],
    "answer": "noble metals",
    "generated": true,
@@ -10755,10 +10755,10 @@
    "format": "mcq",
    "prompt": "Which transition elements are covered in this lesson?",
    "options": [
-    "Chromium and manganese",
-    "Sodium and potassium",
     "Calcium and magnesium",
-    "Nitrogen and phosphorus"
+    "Chromium and manganese",
+    "Nitrogen and phosphorus",
+    "Sodium and potassium"
    ],
    "answer": "Chromium and manganese",
    "generated": true,
@@ -10811,9 +10811,9 @@
    "format": "mcq",
    "prompt": "The colours of chromium and manganese compounds change during reactions because of:",
    "options": [
-    "changes in oxidation states",
+    "changes in the vessel volume",
     "changes in room temperature only",
-    "changes in the vessel volume"
+    "changes in oxidation states"
    ],
    "answer": "changes in oxidation states",
    "generated": true,
@@ -10846,9 +10846,9 @@
    "format": "mcq",
    "prompt": "Why does gold not rust?",
    "options": [
-    "It is a noble metal of low activity",
+    "It dissolves in air",
     "It reacts with water",
-    "It dissolves in air"
+    "It is a noble metal of low activity"
    ],
    "answer": "It is a noble metal of low activity",
    "generated": true,
@@ -10896,9 +10896,9 @@
    "format": "mcq",
    "prompt": "Which statement about redox reactions is correct?",
    "options": [
-    "They involve electron transfer",
     "They involve no change in oxidation state",
-    "They happen only in noble gases"
+    "They happen only in noble gases",
+    "They involve electron transfer"
    ],
    "answer": "They involve electron transfer",
    "generated": true,
@@ -10921,9 +10921,9 @@
    "format": "mcq",
    "prompt": "Which materials are used in electroplating?",
    "options": [
-    "Gold and silver",
+    "Nitrogen",
     "Helium",
-    "Nitrogen"
+    "Gold and silver"
    ],
    "answer": "Gold and silver",
    "generated": true,
@@ -10946,9 +10946,9 @@
    "format": "mcq",
    "prompt": "Which statement describes noble metals?",
    "options": [
-    "They have low chemical activity",
     "They are very active",
-    "They react violently with water"
+    "They react violently with water",
+    "They have low chemical activity"
    ],
    "answer": "They have low chemical activity",
    "generated": true,
@@ -10972,8 +10972,8 @@
    "prompt": "Which element shows several oxidation states?",
    "options": [
     "Manganese",
-    "Sodium",
-    "Helium"
+    "Helium",
+    "Sodium"
    ],
    "answer": "Manganese",
    "generated": true,
@@ -10996,8 +10996,8 @@
    "format": "mcq",
    "prompt": "Which use of gold is correct?",
    "options": [
-    "Jewellery and plating",
     "Fertiliser making",
+    "Jewellery and plating",
     "Water disinfection"
    ],
    "answer": "Jewellery and plating",
@@ -11021,10 +11021,10 @@
    "format": "mcq",
    "prompt": "Chloride ions give white precipitates with:",
    "options": [
-    "silver and lead ions",
+    "sodium ions",
     "copper ions",
-    "iron ions",
-    "sodium ions"
+    "silver and lead ions",
+    "iron ions"
    ],
    "answer": "silver and lead ions",
    "generated": true,
@@ -11049,8 +11049,8 @@
    "options": [
     "separate metal ions from one another",
     "measure temperature",
-    "prepare gases",
-    "distil liquids"
+    "distil liquids",
+    "prepare gases"
    ],
    "answer": "separate metal ions from one another",
    "generated": true,
@@ -11073,9 +11073,9 @@
    "format": "mcq",
    "prompt": "When a reagent is added to a sample containing several metal ions:",
    "options": [
-    "the ions precipitate in stages",
-    "all ions always precipitate together",
     "no precipitate forms",
+    "all ions always precipitate together",
+    "the ions precipitate in stages",
     "only the colour changes"
    ],
    "answer": "the ions precipitate in stages",
@@ -11164,9 +11164,9 @@
    "format": "mcq",
    "prompt": "Separating ions by precipitation depends on:",
    "options": [
+    "mass alone",
     "differences in compound solubility",
-    "colour alone",
-    "mass alone"
+    "colour alone"
    ],
    "answer": "differences in compound solubility",
    "generated": true,
@@ -11189,9 +11189,9 @@
    "format": "mcq",
    "prompt": "Which materials can be used to separate metal ions?",
    "options": [
+    "Helium",
     "Precipitating reagents",
-    "Distilled water",
-    "Helium"
+    "Distilled water"
    ],
    "answer": "Precipitating reagents",
    "generated": true,
@@ -11214,9 +11214,9 @@
    "format": "mcq",
    "prompt": "Why is precipitation used in drinking water treatment?",
    "options": [
-    "To remove dissolved metal ions",
     "To add colour",
-    "To raise the temperature"
+    "To raise the temperature",
+    "To remove dissolved metal ions"
    ],
    "answer": "To remove dissolved metal ions",
    "generated": true,
@@ -11264,8 +11264,8 @@
    "format": "mcq",
    "prompt": "Which factors affect precipitate solubility?",
    "options": [
-    "Reagent concentration and temperature",
     "The container colour",
+    "Reagent concentration and temperature",
     "The container shape"
    ],
    "answer": "Reagent concentration and temperature",
@@ -11289,9 +11289,9 @@
    "format": "mcq",
    "prompt": "Which reagent is used to detect silver ions?",
    "options": [
-    "Sodium chloride",
+    "Silica gel",
     "Limewater",
-    "Silica gel"
+    "Sodium chloride"
    ],
    "answer": "Sodium chloride",
    "generated": true,
@@ -11314,8 +11314,8 @@
    "format": "mcq",
    "prompt": "Which statement about metal precipitates is correct?",
    "options": [
-    "Their different colours help identify them",
     "They are all white",
+    "Their different colours help identify them",
     "They have no colour"
    ],
    "answer": "Their different colours help identify them",
@@ -11339,9 +11339,9 @@
    "format": "mcq",
    "prompt": "In forming a covalent bond atoms share electron pairs that are:",
    "options": [
-    "shared",
+    "single electrons",
     "free",
-    "single electrons"
+    "shared"
    ],
    "answer": "shared",
    "generated": true,
@@ -11374,10 +11374,10 @@
    "format": "mcq",
    "prompt": "Molecules are made of atoms joined by:",
    "options": [
-    "covalent bonds",
     "ionic bonds only",
+    "hydrogen bonds",
     "metallic bonds",
-    "hydrogen bonds"
+    "covalent bonds"
    ],
    "answer": "covalent bonds",
    "generated": true,
@@ -11400,9 +11400,9 @@
    "format": "mcq",
    "prompt": "Lone pairs of electrons:",
    "options": [
+    "always form covalent bonds",
     "do not take part in bonding",
     "form ionic bonds",
-    "always form covalent bonds",
     "set the number of neutrons"
    ],
    "answer": "do not take part in bonding",
@@ -11426,10 +11426,10 @@
    "format": "mcq",
    "prompt": "Water is formed when hydrogen and oxygen share electrons in a:",
    "options": [
-    "covalent bond",
-    "ionic bond",
     "metallic bond",
-    "coordinate bond"
+    "coordinate bond",
+    "covalent bond",
+    "ionic bond"
    ],
    "answer": "covalent bond",
    "generated": true,
@@ -11482,9 +11482,9 @@
    "format": "mcq",
    "prompt": "A covalent bond forms by:",
    "options": [
-    "sharing electrons between atoms",
+    "attraction between different ions",
     "complete transfer of electrons from one atom to another",
-    "attraction between different ions"
+    "sharing electrons between atoms"
    ],
    "answer": "sharing electrons between atoms",
    "generated": true,
@@ -11517,8 +11517,8 @@
    "format": "mcq",
    "prompt": "Electron pairs that take part in a bond are called ______ pairs.",
    "options": [
-    "bonding",
     "lone",
+    "bonding",
     "single"
    ],
    "answer": "bonding",
@@ -11542,9 +11542,9 @@
    "format": "mcq",
    "prompt": "The number of lone pairs in a water molecule is:",
    "options": [
+    "three",
     "two",
-    "one",
-    "three"
+    "one"
    ],
    "answer": "two",
    "generated": true,
@@ -11567,9 +11567,9 @@
    "format": "mcq",
    "prompt": "The formula showing the number of atoms of each element in a molecule is the ______ formula.",
    "options": [
-    "molecular",
+    "structural",
     "empirical",
-    "structural"
+    "molecular"
    ],
    "answer": "molecular",
    "generated": true,
@@ -11617,9 +11617,9 @@
    "format": "mcq",
    "prompt": "Which statement about a covalent bond is correct?",
    "options": [
-    "It forms between non-metal atoms",
+    "It forms between two ions",
     "It forms between a metal and a non-metal",
-    "It forms between two ions"
+    "It forms between non-metal atoms"
    ],
    "answer": "It forms between non-metal atoms",
    "generated": true,
@@ -11643,8 +11643,8 @@
    "prompt": "A nitrogen molecule contains:",
    "options": [
     "a triple bond",
-    "a single bond",
-    "an ionic bond"
+    "an ionic bond",
+    "a single bond"
    ],
    "answer": "a triple bond",
    "generated": true,
@@ -11692,10 +11692,10 @@
    "format": "mcq",
    "prompt": "Most organic compounds contain:",
    "options": [
+    "nitrogen and oxygen only",
     "carbon and hydrogen",
     "iron and copper",
-    "sodium and chlorine",
-    "nitrogen and oxygen only"
+    "sodium and chlorine"
    ],
    "answer": "carbon and hydrogen",
    "generated": true,
@@ -11718,10 +11718,10 @@
    "format": "mcq",
    "prompt": "Hydrocarbons contain:",
    "options": [
-    "carbon and hydrogen only",
-    "carbon and oxygen only",
     "hydrogen and nitrogen only",
-    "carbon and chlorine"
+    "carbon and chlorine",
+    "carbon and hydrogen only",
+    "carbon and oxygen only"
    ],
    "answer": "carbon and hydrogen only",
    "generated": true,
@@ -11745,9 +11745,9 @@
    "prompt": "The molecular structure of an organic compound determines:",
    "options": [
     "its properties and reactions",
+    "room temperature",
     "only the colour of light",
-    "the number of neutrons",
-    "room temperature"
+    "the number of neutrons"
    ],
    "answer": "its properties and reactions",
    "generated": true,
@@ -11800,8 +11800,8 @@
    "format": "mcq",
    "prompt": "Which property of organic compounds is correct?",
    "options": [
-    "Most of them are flammable",
     "All of them dissolve easily in water",
+    "Most of them are flammable",
     "Their melting and boiling points are very high"
    ],
    "answer": "Most of them are flammable",
@@ -11845,8 +11845,8 @@
    "format": "mcq",
    "prompt": "A functional group is:",
    "options": [
-    "a group of atoms that determines the compound's properties",
     "a branch of carbon only",
+    "a group of atoms that determines the compound's properties",
     "a group of water molecules"
    ],
    "answer": "a group of atoms that determines the compound's properties",
@@ -11870,9 +11870,9 @@
    "format": "mcq",
    "prompt": "Which of these compounds is organic?",
    "options": [
-    "Ethanol",
     "Sodium chloride",
-    "Sulphuric acid"
+    "Sulphuric acid",
+    "Ethanol"
    ],
    "answer": "Ethanol",
    "generated": true,
@@ -11895,8 +11895,8 @@
    "format": "mcq",
    "prompt": "Which property belongs to organic compounds?",
    "options": [
-    "Most do not dissolve in water",
     "All dissolve in water",
+    "Most do not dissolve in water",
     "All are salts"
    ],
    "answer": "Most do not dissolve in water",
@@ -11946,8 +11946,8 @@
    "prompt": "Which of these compounds has a functional group containing oxygen?",
    "options": [
     "Alcohols",
-    "Alkanes",
-    "Hydrogen"
+    "Hydrogen",
+    "Alkanes"
    ],
    "answer": "Alcohols",
    "generated": true,
@@ -12032,10 +12032,10 @@
    "format": "mcq",
    "prompt": "The formula that shows how atoms are arranged and bonded is the:",
    "options": [
-    "structural formula",
-    "empirical formula",
+    "general formula",
     "molecular formula",
-    "general formula"
+    "empirical formula",
+    "structural formula"
    ],
    "answer": "structural formula",
    "generated": true,
@@ -12088,8 +12088,8 @@
    "format": "mcq",
    "prompt": "The first step in determining the structural formula of an organic compound is:",
    "options": [
-    "obtaining a pure sample",
     "determining the structural formula",
+    "obtaining a pure sample",
     "calculating the density"
    ],
    "answer": "obtaining a pure sample",
@@ -12123,9 +12123,9 @@
    "format": "mcq",
    "prompt": "A structural formula shows:",
    "options": [
-    "how the atoms are joined in the molecule",
     "only the mass",
-    "only the colour"
+    "only the colour",
+    "how the atoms are joined in the molecule"
    ],
    "answer": "how the atoms are joined in the molecule",
    "generated": true,
@@ -12148,9 +12148,9 @@
    "format": "mcq",
    "prompt": "The first step in finding the empirical formula is:",
    "options": [
-    "calculating the moles of each element",
     "measuring the colour",
-    "measuring the pressure"
+    "measuring the pressure",
+    "calculating the moles of each element"
    ],
    "answer": "calculating the moles of each element",
    "generated": true,
@@ -12163,8 +12163,8 @@
    "format": "mcq",
    "prompt": "If the empirical formula is CH2 and the molar mass is 28 the molecular formula is:",
    "options": [
-    "C2H4",
     "CH2",
+    "C2H4",
     "C3H6"
    ],
    "answer": "C2H4",
@@ -12188,9 +12188,9 @@
    "format": "mcq",
    "prompt": "Which formula shows the simplest ratio?",
    "options": [
-    "The empirical formula",
+    "The structural formula",
     "The molecular formula",
-    "The structural formula"
+    "The empirical formula"
    ],
    "answer": "The empirical formula",
    "generated": true,
@@ -12213,8 +12213,8 @@
    "format": "mcq",
    "prompt": "To convert an empirical formula to a molecular formula we need:",
    "options": [
-    "the molar mass of the compound",
     "its colour",
+    "the molar mass of the compound",
     "its volume"
    ],
    "answer": "the molar mass of the compound",
@@ -12238,9 +12238,9 @@
    "format": "mcq",
    "prompt": "Which statement about the structural formula is correct?",
    "options": [
-    "It differs from the molecular formula in the arrangement of atoms",
     "It is the same as the empirical formula",
-    "It shows no atoms"
+    "It shows no atoms",
+    "It differs from the molecular formula in the arrangement of atoms"
    ],
    "answer": "It differs from the molecular formula in the arrangement of atoms",
    "generated": true,
@@ -12263,9 +12263,9 @@
    "format": "mcq",
    "prompt": "Alkanes contain:",
    "options": [
-    "single bonds only",
-    "double bonds only",
     "triple bonds only",
+    "double bonds only",
+    "single bonds only",
     "double and triple bonds"
    ],
    "answer": "single bonds only",
@@ -12291,8 +12291,8 @@
    "options": [
     "natural gas, an alkane",
     "petrol",
-    "ethene",
-    "ethyne"
+    "ethyne",
+    "ethene"
    ],
    "answer": "natural gas, an alkane",
    "generated": true,
@@ -12315,10 +12315,10 @@
    "format": "mcq",
    "prompt": "A cycloalkane is an alkane:",
    "options": [
-    "whose carbon atoms form a ring",
     "that contains a double bond",
     "that contains a carboxyl group",
-    "that is always branched"
+    "that is always branched",
+    "whose carbon atoms form a ring"
    ],
    "answer": "whose carbon atoms form a ring",
    "generated": true,
@@ -12371,9 +12371,9 @@
    "format": "mcq",
    "prompt": "The hydrocarbon with five carbon atoms in a straight chain is:",
    "options": [
+    "hexane",
     "pentane",
-    "butane",
-    "hexane"
+    "butane"
    ],
    "answer": "pentane",
    "generated": true,
@@ -12426,9 +12426,9 @@
    "format": "mcq",
    "prompt": "Which formula is an alkane?",
    "options": [
-    "C4H10",
     "C4H8",
-    "C4H6"
+    "C4H6",
+    "C4H10"
    ],
    "answer": "C4H10",
    "generated": true,
@@ -12476,9 +12476,9 @@
    "format": "mcq",
    "prompt": "Compounds with the same molecular formula but different arrangements are called:",
    "options": [
-    "isomers",
     "acids",
-    "alcohols"
+    "alcohols",
+    "isomers"
    ],
    "answer": "isomers",
    "generated": true,
@@ -12501,9 +12501,9 @@
    "format": "mcq",
    "prompt": "Which elements take part in the substitution reaction with alkanes?",
    "options": [
-    "Halogens",
     "Noble gases",
-    "Alkali metals"
+    "Alkali metals",
+    "Halogens"
    ],
    "answer": "Halogens",
    "generated": true,
@@ -12526,8 +12526,8 @@
    "format": "mcq",
    "prompt": "Which formula represents a cycloalkane?",
    "options": [
-    "C3H6",
     "C3H8",
+    "C3H6",
     "C3H4"
    ],
    "answer": "C3H6",
@@ -12561,10 +12561,10 @@
    "format": "mcq",
    "prompt": "Alkenes are hydrocarbons that are:",
    "options": [
-    "unsaturated and contain a double bond",
-    "saturated with single bonds",
     "containing a triple bond",
-    "saturated rings"
+    "saturated rings",
+    "unsaturated and contain a double bond",
+    "saturated with single bonds"
    ],
    "answer": "unsaturated and contain a double bond",
    "generated": true,
@@ -12589,8 +12589,8 @@
    "options": [
     "ethene",
     "methane",
-    "propane",
-    "nitrogen"
+    "nitrogen",
+    "propane"
    ],
    "answer": "ethene",
    "generated": true,
@@ -12613,10 +12613,10 @@
    "format": "mcq",
    "prompt": "Addition polymerisation joins:",
    "options": [
-    "monomers containing double bonds",
     "saturated alkanes",
+    "alcohols",
     "carboxylic acids",
-    "alcohols"
+    "monomers containing double bonds"
    ],
    "answer": "monomers containing double bonds",
    "generated": true,
@@ -12669,8 +12669,8 @@
    "format": "mcq",
    "prompt": "Compounds containing a double bond between two carbon atoms are called:",
    "options": [
-    "alkenes",
     "alkanes",
+    "alkenes",
     "alcohols"
    ],
    "answer": "alkenes",
@@ -12714,8 +12714,8 @@
    "format": "mcq",
    "prompt": "The addition reaction of alkenes takes place at:",
    "options": [
-    "the double bond",
     "the hydrogen atom",
+    "the double bond",
     "the carbon chain"
    ],
    "answer": "the double bond",
@@ -12739,9 +12739,9 @@
    "format": "mcq",
    "prompt": "Which formula represents an alkene?",
    "options": [
-    "C2H4",
+    "C2H2",
     "C2H6",
-    "C2H2"
+    "C2H4"
    ],
    "answer": "C2H4",
    "generated": true,
@@ -12764,9 +12764,9 @@
    "format": "mcq",
    "prompt": "Which statement describes alkenes?",
    "options": [
-    "They are unsaturated and undergo addition",
     "They are saturated and unreactive",
-    "They contain a triple bond"
+    "They contain a triple bond",
+    "They are unsaturated and undergo addition"
    ],
    "answer": "They are unsaturated and undergo addition",
    "generated": true,
@@ -12789,9 +12789,9 @@
    "format": "mcq",
    "prompt": "Which of these is an addition reaction?",
    "options": [
+    "Burning methane",
     "Adding hydrogen to an alkene",
-    "Replacing an alkane hydrogen with a halogen",
-    "Burning methane"
+    "Replacing an alkane hydrogen with a halogen"
    ],
    "answer": "Adding hydrogen to an alkene",
    "generated": true,
@@ -12814,8 +12814,8 @@
    "format": "mcq",
    "prompt": "Which substances decolourise bromine water quickly?",
    "options": [
-    "Alkenes",
     "Alkanes",
+    "Alkenes",
     "Noble gases"
    ],
    "answer": "Alkenes",
@@ -12839,9 +12839,9 @@
    "format": "mcq",
    "prompt": "Which formula represents an alkyne?",
    "options": [
-    "C2H2",
+    "C2H4",
     "C2H6",
-    "C2H4"
+    "C2H2"
    ],
    "answer": "C2H2",
    "generated": true,
@@ -12874,9 +12874,9 @@
    "format": "mcq",
    "prompt": "Compared with alkanes, alkynes are:",
    "options": [
+    "equally reactive",
     "more reactive",
     "less reactive",
-    "equally reactive",
     "unreactive"
    ],
    "answer": "more reactive",
@@ -12901,9 +12901,9 @@
    "prompt": "The very hot flame used to weld steel comes from burning:",
    "options": [
     "ethyne, an alkyne",
+    "benzene",
     "methane",
-    "ethanol",
-    "benzene"
+    "ethanol"
    ],
    "answer": "ethyne, an alkyne",
    "generated": true,
@@ -12928,8 +12928,8 @@
    "options": [
     "one sigma bond and two pi bonds",
     "three sigma bonds",
-    "three pi bonds",
-    "one sigma bond only"
+    "one sigma bond only",
+    "three pi bonds"
    ],
    "answer": "one sigma bond and two pi bonds",
    "generated": true,
@@ -12982,9 +12982,9 @@
    "format": "mcq",
    "prompt": "Why is ethyne more reactive than many other hydrocarbons?",
    "options": [
-    "Because it contains a triple bond",
+    "Because it contains an oxygen atom",
     "Because it is a gas at room temperature",
-    "Because it contains an oxygen atom"
+    "Because it contains a triple bond"
    ],
    "answer": "Because it contains a triple bond",
    "generated": true,
@@ -13027,9 +13027,9 @@
    "format": "mcq",
    "prompt": "Which statement describes ethyne?",
    "options": [
+    "An odourless liquid",
     "A flammable gas with a very hot flame",
-    "An inert gas",
-    "An odourless liquid"
+    "An inert gas"
    ],
    "answer": "A flammable gas with a very hot flame",
    "generated": true,
@@ -13077,9 +13077,9 @@
    "format": "mcq",
    "prompt": "Ethyne is used in:",
    "options": [
+    "disinfecting water",
     "welding and cutting metals",
-    "filling balloons",
-    "disinfecting water"
+    "filling balloons"
    ],
    "answer": "welding and cutting metals",
    "generated": true,
@@ -13102,8 +13102,8 @@
    "format": "mcq",
    "prompt": "Which substances decolourise bromine water?",
    "options": [
-    "Alkynes",
     "Alkanes",
+    "Alkynes",
     "Noble gases"
    ],
    "answer": "Alkynes",
@@ -13127,9 +13127,9 @@
    "format": "mcq",
    "prompt": "Which statement about alkynes is correct?",
    "options": [
+    "They contain only single bonds",
     "They are unsaturated and undergo addition",
-    "They are saturated and unreactive",
-    "They contain only single bonds"
+    "They are saturated and unreactive"
    ],
    "answer": "They are unsaturated and undergo addition",
    "generated": true,
@@ -13152,9 +13152,9 @@
    "format": "mcq",
    "prompt": "A hydrocarbon containing a triple bond is called an:",
    "options": [
-    "alkyne",
     "alkane",
-    "alcohol"
+    "alcohol",
+    "alkyne"
    ],
    "answer": "alkyne",
    "generated": true,
@@ -13198,9 +13198,9 @@
    "prompt": "Alcohols are classified as primary, secondary or tertiary by:",
    "options": [
     "the number of carbon atoms attached to the carbon bearing the OH group",
+    "their solubility",
     "their colour",
-    "their molecular mass",
-    "their solubility"
+    "their molecular mass"
    ],
    "answer": "the number of carbon atoms attached to the carbon bearing the OH group",
    "generated": true,
@@ -13213,9 +13213,9 @@
    "format": "mcq",
    "prompt": "Primary and secondary alcohols give different oxidation products because:",
    "options": [
-    "the oxidation pattern depends on the type of alcohol",
-    "they all give the same product",
     "they do not oxidise",
+    "they all give the same product",
+    "the oxidation pattern depends on the type of alcohol",
     "tertiary alcohols oxidise fastest"
    ],
    "answer": "the oxidation pattern depends on the type of alcohol",
@@ -13239,10 +13239,10 @@
    "format": "mcq",
    "prompt": "A tertiary alcohol:",
    "options": [
-    "does not oxidise easily",
+    "oxidises to a ketone",
     "oxidises to a carboxylic acid",
     "oxidises to an aldehyde",
-    "oxidises to a ketone"
+    "does not oxidise easily"
    ],
    "answer": "does not oxidise easily",
    "generated": true,
@@ -13296,8 +13296,8 @@
    "prompt": "The group that distinguishes alcohols is the:",
    "options": [
     "hydroxyl group",
-    "carboxyl group",
-    "amine group"
+    "amine group",
+    "carboxyl group"
    ],
    "answer": "hydroxyl group",
    "generated": true,
@@ -13330,9 +13330,9 @@
    "format": "mcq",
    "prompt": "Alcohols form hydrogen bonds with:",
    "options": [
-    "water",
+    "metals",
     "noble gases",
-    "metals"
+    "water"
    ],
    "answer": "water",
    "generated": true,
@@ -13355,8 +13355,8 @@
    "format": "mcq",
    "prompt": "Dehydrating ethanol gives:",
    "options": [
-    "ethylene",
     "methane",
+    "ethylene",
     "acetone"
    ],
    "answer": "ethylene",
@@ -13380,8 +13380,8 @@
    "format": "mcq",
    "prompt": "Which alcohol dissolves easily in water?",
    "options": [
-    "Ethanol",
     "Large alcohols",
+    "Ethanol",
     "Paraffin"
    ],
    "answer": "Ethanol",
@@ -13405,9 +13405,9 @@
    "format": "mcq",
    "prompt": "The functional group in an ether is:",
    "options": [
-    "an ether group containing oxygen",
+    "a carboxyl group",
     "a hydroxyl group",
-    "a carboxyl group"
+    "an ether group containing oxygen"
    ],
    "answer": "an ether group containing oxygen",
    "generated": true,
@@ -13430,8 +13430,8 @@
    "format": "mcq",
    "prompt": "Which use of alcohols is correct?",
    "options": [
-    "Disinfection and solvents",
     "Filling balloons",
+    "Disinfection and solvents",
     "Glass making"
    ],
    "answer": "Disinfection and solvents",
@@ -13490,10 +13490,10 @@
    "format": "mcq",
    "prompt": "The difference between an aldehyde and a ketone is:",
    "options": [
-    "the position of the carbonyl group in the chain",
+    "the presence of a benzene ring",
     "only the number of hydrogen atoms",
     "the type of single bond",
-    "the presence of a benzene ring"
+    "the position of the carbonyl group in the chain"
    ],
    "answer": "the position of the carbonyl group in the chain",
    "generated": true,
@@ -13516,10 +13516,10 @@
    "format": "mcq",
    "prompt": "Fehling’s solution reacts with:",
    "options": [
-    "aldehydes",
-    "ketones only",
     "tertiary alcohols",
-    "ethers"
+    "ketones only",
+    "ethers",
+    "aldehydes"
    ],
    "answer": "aldehydes",
    "generated": true,
@@ -13542,10 +13542,10 @@
    "format": "mcq",
    "prompt": "In an aldehyde the carbonyl group is attached to:",
    "options": [
+    "one oxygen atom",
     "a hydrogen atom and a hydrocarbon group",
     "two carbon atoms",
-    "two hydrogen atoms",
-    "one oxygen atom"
+    "two hydrogen atoms"
    ],
    "answer": "a hydrogen atom and a hydrocarbon group",
    "generated": true,
@@ -13598,9 +13598,9 @@
    "format": "mcq",
    "prompt": "How does a chemist distinguish an aldehyde from a ketone?",
    "options": [
-    "By their reaction with Tollens reagent",
     "By their colour",
-    "By their boiling point"
+    "By their boiling point",
+    "By their reaction with Tollens reagent"
    ],
    "answer": "By their reaction with Tollens reagent",
    "generated": true,
@@ -13643,9 +13643,9 @@
    "format": "mcq",
    "prompt": "Fehling's solution is used to detect:",
    "options": [
+    "tertiary alcohols",
     "aldehydes",
-    "ketones",
-    "tertiary alcohols"
+    "ketones"
    ],
    "answer": "aldehydes",
    "generated": true,
@@ -13693,9 +13693,9 @@
    "format": "mcq",
    "prompt": "Which of these is a ketone?",
    "options": [
+    "Ethanol",
     "Acetone",
-    "Methanal",
-    "Ethanol"
+    "Methanal"
    ],
    "answer": "Acetone",
    "generated": true,
@@ -13743,8 +13743,8 @@
    "format": "mcq",
    "prompt": "Which reaction gives a yellow precipitate?",
    "options": [
-    "The iodoform reaction",
     "The Fehling's reaction",
+    "The iodoform reaction",
     "Combustion"
    ],
    "answer": "The iodoform reaction",
@@ -13768,9 +13768,9 @@
    "format": "mcq",
    "prompt": "Which use of aldehydes is correct?",
    "options": [
-    "Making other chemicals",
     "Filling balloons",
-    "Disinfecting water"
+    "Disinfecting water",
+    "Making other chemicals"
    ],
    "answer": "Making other chemicals",
    "generated": true,
@@ -13793,10 +13793,10 @@
    "format": "mcq",
    "prompt": "Optical isomers are:",
    "options": [
-    "mirror images of each other with no identical copy",
-    "isomers with the same arrangement",
     "compounds with different molecular formulas",
-    "fatty acids only"
+    "mirror images of each other with no identical copy",
+    "fatty acids only",
+    "isomers with the same arrangement"
    ],
    "answer": "mirror images of each other with no identical copy",
    "generated": true,
@@ -13819,10 +13819,10 @@
    "format": "mcq",
    "prompt": "The general formula of the carboxyl group is:",
    "options": [
+    "-NH2",
     "-COOH",
     "-OH",
-    "-CHO",
-    "-NH2"
+    "-CHO"
    ],
    "answer": "-COOH",
    "generated": true,
@@ -13846,9 +13846,9 @@
    "prompt": "A carboxylic acid becomes stronger when it is attached to:",
    "options": [
     "electron-withdrawing atoms",
+    "a saturated ring",
     "electron-donating atoms",
-    "a long hydrocarbon chain",
-    "a saturated ring"
+    "a long hydrocarbon chain"
    ],
    "answer": "electron-withdrawing atoms",
    "generated": true,
@@ -13961,9 +13961,9 @@
    "format": "mcq",
    "prompt": "Which property belongs to carboxylic acids?",
    "options": [
+    "They are strong bases",
     "They react with bases forming salts",
-    "They do not react with bases",
-    "They are strong bases"
+    "They do not react with bases"
    ],
    "answer": "They react with bases forming salts",
    "generated": true,
@@ -14061,9 +14061,9 @@
    "format": "mcq",
    "prompt": "Which use of carboxylic acids is correct?",
    "options": [
-    "Food preservation and medicines",
     "Filling balloons",
-    "Glass making"
+    "Glass making",
+    "Food preservation and medicines"
    ],
    "answer": "Food preservation and medicines",
    "generated": true,
@@ -14096,10 +14096,10 @@
    "format": "mcq",
    "prompt": "Most esters are:",
    "options": [
-    "poorly soluble in water",
-    "very soluble in water",
+    "strong acids",
     "impossible to hydrolyse",
-    "strong acids"
+    "poorly soluble in water",
+    "very soluble in water"
    ],
    "answer": "poorly soluble in water",
    "generated": true,
@@ -14122,9 +14122,9 @@
    "format": "mcq",
    "prompt": "Esterification is a reaction that is:",
    "options": [
-    "reversible",
-    "irreversible",
     "a combustion",
+    "irreversible",
+    "reversible",
     "a precipitation"
    ],
    "answer": "reversible",
@@ -14204,8 +14204,8 @@
    "format": "mcq",
    "prompt": "Esters are used in making:",
    "options": [
-    "perfumes",
     "nitrogen fertilisers",
+    "perfumes",
     "glass"
    ],
    "answer": "perfumes",
@@ -14239,9 +14239,9 @@
    "format": "mcq",
    "prompt": "The reaction that produces an ester is called:",
    "options": [
-    "condensation",
+    "combustion",
     "substitution",
-    "combustion"
+    "condensation"
    ],
    "answer": "condensation",
    "generated": true,
@@ -14264,9 +14264,9 @@
    "format": "mcq",
    "prompt": "Breaking down esters with alkalis is called:",
    "options": [
-    "saponification",
     "oxidation",
-    "reduction"
+    "reduction",
+    "saponification"
    ],
    "answer": "saponification",
    "generated": true,
@@ -14305,8 +14305,8 @@
    "prompt": "Which substances are used in making perfumes?",
    "options": [
     "Esters",
-    "Alkanes",
-    "Noble gases"
+    "Noble gases",
+    "Alkanes"
    ],
    "answer": "Esters",
    "generated": true,
@@ -14354,8 +14354,8 @@
    "format": "mcq",
    "prompt": "Which statement describes the ester bond?",
    "options": [
-    "It links a carboxyl group and an alcohol after water is lost",
     "It is an ionic bond",
+    "It links a carboxyl group and an alcohol after water is lost",
     "It is a metallic bond"
    ],
    "answer": "It links a carboxyl group and an alcohol after water is lost",
@@ -14389,10 +14389,10 @@
    "format": "mcq",
    "prompt": "Saturated fats:",
    "options": [
-    "contain no C=C bonds",
-    "contain one C=C bond",
+    "contain three C=C bonds",
     "contain two C=C bonds",
-    "contain three C=C bonds"
+    "contain one C=C bond",
+    "contain no C=C bonds"
    ],
    "answer": "contain no C=C bonds",
    "generated": true,
@@ -14415,8 +14415,8 @@
    "format": "mcq",
    "prompt": "The iodine value is used to measure:",
    "options": [
-    "the degree of unsaturation of fats",
     "the boiling point",
+    "the degree of unsaturation of fats",
     "the molecular mass",
     "the type of alcohol"
    ],
@@ -14441,10 +14441,10 @@
    "format": "mcq",
    "prompt": "Soap is made by reacting fats with:",
    "options": [
-    "sodium hydroxide",
-    "sulfuric acid",
     "chlorine",
-    "water alone"
+    "water alone",
+    "sulfuric acid",
+    "sodium hydroxide"
    ],
    "answer": "sodium hydroxide",
    "generated": true,
@@ -14497,9 +14497,9 @@
    "format": "mcq",
    "prompt": "Vegetable oil at room temperature is:",
    "options": [
-    "liquid",
+    "a gas",
     "solid",
-    "a gas"
+    "liquid"
    ],
    "answer": "liquid",
    "generated": true,
@@ -14543,8 +14543,8 @@
    "prompt": "Hydrogenation of oils turns them into:",
    "options": [
     "solid fats",
-    "gases",
-    "acids"
+    "acids",
+    "gases"
    ],
    "answer": "solid fats",
    "generated": true,
@@ -14567,9 +14567,9 @@
    "format": "mcq",
    "prompt": "The saponification value is used to estimate:",
    "options": [
-    "the mass of potassium hydroxide needed to saponify the fat",
+    "the density of the fat",
     "the colour of the fat",
-    "the density of the fat"
+    "the mass of potassium hydroxide needed to saponify the fat"
    ],
    "answer": "the mass of potassium hydroxide needed to saponify the fat",
    "generated": true,
@@ -14592,9 +14592,9 @@
    "format": "mcq",
    "prompt": "Which fat is solid at room temperature?",
    "options": [
+    "A gas",
     "A saturated fat",
-    "An unsaturated oil",
-    "A gas"
+    "An unsaturated oil"
    ],
    "answer": "A saturated fat",
    "generated": true,
@@ -14617,9 +14617,9 @@
    "format": "mcq",
    "prompt": "Fats and oils are fatty acids attached to:",
    "options": [
-    "glycerol",
+    "oxygen",
     "water",
-    "oxygen"
+    "glycerol"
    ],
    "answer": "glycerol",
    "generated": true,
@@ -14643,8 +14643,8 @@
    "prompt": "Which statement about soap is correct?",
    "options": [
     "It comes from saponifying fats",
-    "It comes from hydrogenating oils",
-    "It is a gas at room temperature"
+    "It is a gas at room temperature",
+    "It comes from hydrogenating oils"
    ],
    "answer": "It comes from saponifying fats",
    "generated": true,
@@ -14668,8 +14668,8 @@
    "prompt": "Which oil contains unsaturated fatty acids?",
    "options": [
     "Olive oil",
-    "Hard animal fat",
-    "Wax"
+    "Wax",
+    "Hard animal fat"
    ],
    "answer": "Olive oil",
    "generated": true,
@@ -14702,10 +14702,10 @@
    "format": "mcq",
    "prompt": "All the carbon-carbon bonds in benzene are:",
    "options": [
-    "equal in length",
     "different in length",
     "single bonds only",
-    "triple bonds"
+    "triple bonds",
+    "equal in length"
    ],
    "answer": "equal in length",
    "generated": true,
@@ -14728,10 +14728,10 @@
    "format": "mcq",
    "prompt": "Aromatic compounds prefer:",
    "options": [
-    "substitution reactions",
     "addition reactions",
     "combustion only",
-    "polymerisation"
+    "polymerisation",
+    "substitution reactions"
    ],
    "answer": "substitution reactions",
    "generated": true,
@@ -14754,10 +14754,10 @@
    "format": "mcq",
    "prompt": "The benzene ring contains:",
    "options": [
+    "four carbon atoms",
     "six carbon atoms",
     "five carbon atoms",
-    "seven carbon atoms",
-    "four carbon atoms"
+    "seven carbon atoms"
    ],
    "answer": "six carbon atoms",
    "generated": true,
@@ -14810,8 +14810,8 @@
    "format": "mcq",
    "prompt": "The number of carbon atoms in the benzene ring is:",
    "options": [
-    "6",
     "5",
+    "6",
     "8"
    ],
    "answer": "6",
@@ -14855,9 +14855,9 @@
    "format": "mcq",
    "prompt": "Benzene is characterised by:",
    "options": [
-    "great stability",
+    "the absence of bonds",
     "high reactivity like alkenes",
-    "the absence of bonds"
+    "great stability"
    ],
    "answer": "great stability",
    "generated": true,
@@ -14905,9 +14905,9 @@
    "format": "mcq",
    "prompt": "Which of these contains a benzene ring?",
    "options": [
-    "Aspirin",
     "Methane",
-    "Ethanol"
+    "Ethanol",
+    "Aspirin"
    ],
    "answer": "Aspirin",
    "generated": true,
@@ -14920,9 +14920,9 @@
    "format": "mcq",
    "prompt": "Why does benzene prefer substitution?",
    "options": [
-    "Because it keeps the ring stable",
+    "Because it is a gas",
     "Because it has no hydrogen",
-    "Because it is a gas"
+    "Because it keeps the ring stable"
    ],
    "answer": "Because it keeps the ring stable",
    "generated": true,
@@ -14995,10 +14995,10 @@
    "format": "mcq",
    "prompt": "Compared with alcohols, phenols are:",
    "options": [
-    "more acidic",
-    "less acidic",
+    "strong bases",
     "equally acidic",
-    "strong bases"
+    "more acidic",
+    "less acidic"
    ],
    "answer": "more acidic",
    "generated": true,
@@ -15022,9 +15022,9 @@
    "prompt": "Iron(III) chloride solution is used to identify:",
    "options": [
     "phenolic compounds",
+    "alkanes",
     "alcohols",
-    "ethers",
-    "alkanes"
+    "ethers"
    ],
    "answer": "phenolic compounds",
    "generated": true,
@@ -15047,10 +15047,10 @@
    "format": "mcq",
    "prompt": "Phenol is more acidic than an alcohol because:",
    "options": [
+    "it has a high boiling point",
     "the resulting ion is stabilised by charge spreading round the ring",
-    "its molecule is larger",
     "it contains only oxygen",
-    "it has a high boiling point"
+    "its molecule is larger"
    ],
    "answer": "the resulting ion is stabilised by charge spreading round the ring",
    "generated": true,
@@ -15103,8 +15103,8 @@
    "format": "mcq",
    "prompt": "Which reagent gives a characteristic colour with phenol?",
    "options": [
-    "Iron(III) chloride",
     "Tollens reagent",
+    "Iron(III) chloride",
     "Limewater"
    ],
    "answer": "Iron(III) chloride",
@@ -15148,9 +15148,9 @@
    "format": "mcq",
    "prompt": "Which reagent gives a violet colour with phenol?",
    "options": [
-    "Iron(III) chloride",
+    "Limewater",
     "Tollens reagent",
-    "Limewater"
+    "Iron(III) chloride"
    ],
    "answer": "Iron(III) chloride",
    "generated": true,
@@ -15163,8 +15163,8 @@
    "format": "mcq",
    "prompt": "Which statement about phenols is correct?",
    "options": [
-    "Their properties differ from alcohols although they contain hydroxyl",
     "They are exactly the same as alcohols",
+    "Their properties differ from alcohols although they contain hydroxyl",
     "They contain no hydroxyl"
    ],
    "answer": "Their properties differ from alcohols although they contain hydroxyl",
@@ -15188,8 +15188,8 @@
    "format": "mcq",
    "prompt": "Which of these is an aromatic carboxylic acid?",
    "options": [
-    "Benzoic acid",
     "Ethanol",
+    "Benzoic acid",
     "Acetone"
    ],
    "answer": "Benzoic acid",
@@ -15214,8 +15214,8 @@
    "prompt": "Which test distinguishes phenol from alcohols?",
    "options": [
     "Iron(III) chloride test",
-    "Flame test",
-    "Solubility in water"
+    "Solubility in water",
+    "Flame test"
    ],
    "answer": "Iron(III) chloride test",
    "generated": true,
@@ -15238,9 +15238,9 @@
    "format": "mcq",
    "prompt": "Which use of phenol is correct?",
    "options": [
+    "Glass making",
     "Disinfectants and medicine making",
-    "Filling balloons",
-    "Glass making"
+    "Filling balloons"
    ],
    "answer": "Disinfectants and medicine making",
    "generated": true,
@@ -15264,8 +15264,8 @@
    "prompt": "Which statement describes the functional group in phenol?",
    "options": [
     "A hydroxyl attached to a carbon in a benzene ring",
-    "A carboxyl attached to a ring",
-    "An amine attached to a ring"
+    "An amine attached to a ring",
+    "A carboxyl attached to a ring"
    ],
    "answer": "A hydroxyl attached to a carbon in a benzene ring",
    "generated": true,
@@ -15298,10 +15298,10 @@
    "format": "mcq",
    "prompt": "The simplest aromatic amine is:",
    "options": [
-    "aniline",
-    "methane",
     "benzene",
-    "phenol"
+    "methane",
+    "phenol",
+    "aniline"
    ],
    "answer": "aniline",
    "generated": true,
@@ -15326,8 +15326,8 @@
    "options": [
     "nitrous acid at low temperature",
     "sodium hydroxide",
-    "chlorine",
-    "water"
+    "water",
+    "chlorine"
    ],
    "answer": "nitrous acid at low temperature",
    "generated": true,
@@ -15351,9 +15351,9 @@
    "prompt": "Azo coupling is used to make:",
    "options": [
     "coloured azo compounds",
-    "fatty acids",
+    "alcohols",
     "esters",
-    "alcohols"
+    "fatty acids"
    ],
    "answer": "coloured azo compounds",
    "generated": true,
@@ -15406,9 +15406,9 @@
    "format": "mcq",
    "prompt": "Azo compounds are used in:",
    "options": [
-    "fabric dyes and medical test strips",
     "nitrogen fertilisers",
-    "glass making"
+    "glass making",
+    "fabric dyes and medical test strips"
    ],
    "answer": "fabric dyes and medical test strips",
    "generated": true,
@@ -15451,9 +15451,9 @@
    "format": "mcq",
    "prompt": "Diazonium salts are used to prepare:",
    "options": [
-    "azo compounds",
     "alkanes",
-    "alcohols"
+    "alcohols",
+    "azo compounds"
    ],
    "answer": "azo compounds",
    "generated": true,
@@ -15551,9 +15551,9 @@
    "format": "mcq",
    "prompt": "Which reagent is used in diazotisation?",
    "options": [
-    "Nitrous acid",
+    "Silica gel",
     "Limewater",
-    "Silica gel"
+    "Nitrous acid"
    ],
    "answer": "Nitrous acid",
    "generated": true,
@@ -15611,10 +15611,10 @@
    "format": "mcq",
    "prompt": "Neutral molecules can be turned into water-soluble salts by:",
    "options": [
-    "acid-base reactions",
+    "polymerisation",
     "oxidation only",
-    "combustion",
-    "polymerisation"
+    "acid-base reactions",
+    "combustion"
    ],
    "answer": "acid-base reactions",
    "generated": true,
@@ -15638,8 +15638,8 @@
    "prompt": "Extraction with two liquids depends on:",
    "options": [
     "the different solubility of the substance in each solvent",
-    "the colour of the solvent",
     "the boiling point of the solvent",
+    "the colour of the solvent",
     "the vapour density"
    ],
    "answer": "the different solubility of the substance in each solvent",
@@ -15664,9 +15664,9 @@
    "prompt": "Choosing a solvent for extraction requires a solvent that:",
    "options": [
     "does not mix with water and dissolves the required substance",
-    "mixes completely with water",
+    "dissolves nothing",
     "boils at a very high temperature",
-    "dissolves nothing"
+    "mixes completely with water"
    ],
    "answer": "does not mix with water and dissolves the required substance",
    "generated": true,
@@ -15719,9 +15719,9 @@
    "format": "mcq",
    "prompt": "Which of the following dissolves in dilute hydrochloric acid?",
    "options": [
-    "Aniline",
     "Phenol",
-    "Salicylic acid"
+    "Salicylic acid",
+    "Aniline"
    ],
    "answer": "Aniline",
    "generated": true,
@@ -15764,9 +15764,9 @@
    "format": "mcq",
    "prompt": "Which of these dissolves in dilute hydrochloric acid?",
    "options": [
-    "Aniline",
+    "Salicylic acid",
     "Phenol",
-    "Salicylic acid"
+    "Aniline"
    ],
    "answer": "Aniline",
    "generated": true,
@@ -15789,9 +15789,9 @@
    "format": "mcq",
    "prompt": "Which compound reacts with sodium bicarbonate?",
    "options": [
-    "Salicylic acid",
+    "Benzene",
     "Aniline",
-    "Benzene"
+    "Salicylic acid"
    ],
    "answer": "Salicylic acid",
    "generated": true,
@@ -15814,9 +15814,9 @@
    "format": "mcq",
    "prompt": "Which statement describes separation with a separating funnel?",
    "options": [
-    "It separates two immiscible layers",
     "It mixes the two layers",
-    "It dissolves all substances"
+    "It dissolves all substances",
+    "It separates two immiscible layers"
    ],
    "answer": "It separates two immiscible layers",
    "generated": true,
@@ -15840,8 +15840,8 @@
    "prompt": "Which substances stay in the organic layer during separation?",
    "options": [
     "Organic compounds insoluble in water",
-    "Salts",
-    "Strong acids"
+    "Strong acids",
+    "Salts"
    ],
    "answer": "Organic compounds insoluble in water",
    "generated": true,
@@ -15864,9 +15864,9 @@
    "format": "mcq",
    "prompt": "Which property distinguishes organic compounds from salts?",
    "options": [
-    "They dissolve in organic solvents",
+    "They conduct electricity",
     "They always dissolve in water",
-    "They conduct electricity"
+    "They dissolve in organic solvents"
    ],
    "answer": "They dissolve in organic solvents",
    "generated": true,
@@ -15889,9 +15889,9 @@
    "format": "mcq",
    "prompt": "Which compound dissolves in sodium hydroxide solution?",
    "options": [
-    "Phenol",
     "Benzene",
-    "Methane"
+    "Methane",
+    "Phenol"
    ],
    "answer": "Phenol",
    "generated": true,
