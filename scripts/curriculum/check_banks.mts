@@ -65,6 +65,21 @@ for (const name of readdirSync(dir).filter((n) => n.endsWith('.json') && n !== '
     console.log(`PERLESSON MISMATCH ${bank.bookKey}`);
     for (const row of mismatch.slice(0, 10)) console.log(`   ${row.lessonId}: says ${row.count}`);
   }
+  // دروس بنفس الترقيم (1-1 مثلًا) في نفس البنك: خطر على أي مطابقة بالرقم،
+  // لأن رقم واحد بيشاور على أكتر من درس (زي فيزياء بكالوريا: ترم ١ وترم ٢).
+  const byNumber = new Map<string, string[]>();
+  for (const l of bank.lessons ?? []) {
+    const m = /^\s*(\d+)\s*-\s*(\d+)/.exec(l.title);
+    if (!m) continue;
+    const key = `${Number(m[1])}-${Number(m[2])}`;
+    byNumber.set(key, [...(byNumber.get(key) ?? []), l.lessonId]);
+  }
+  const dupNumbers = [...byNumber.entries()].filter(([, ids]) => ids.length > 1);
+  if (dupNumbers.length) {
+    console.log(`WARN ${bank.bookKey}: ${dupNumbers.length} درس بنفس الترقيم`);
+    for (const [key, ids] of dupNumbers.slice(0, 5))
+      console.log(`   ${key}: ${ids.map(i => i.split('|').pop()).join(', ')}`);
+  }
   for (const issue of imageIssues(bank)) {
     problems += 1;
     console.log(`IMAGE ${bank.bookKey}`);
