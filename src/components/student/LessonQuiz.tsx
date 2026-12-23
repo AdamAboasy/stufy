@@ -206,6 +206,9 @@ export const LessonQuiz: React.FC<Props> = ({
   }, [zoomed]);
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [result, setResult] = useState<ReturnType<typeof gradeQuiz> | null>(null);
+  // سؤال واحد في المرة: الطالب على الموبايل كان بيشوف ٥ أسئلة في سكرول واحد
+  // ومش عارف إن فيه غير سؤال واحد، وزرار التصحيح كان آخر الصفحة.
+  const [step, setStep] = useState(0);
 
   const review = mode === 'review';
   const submit = () => {
@@ -231,12 +234,16 @@ export const LessonQuiz: React.FC<Props> = ({
     }
   };
   const answeredAll = questions.every(q => (answers[q.id] || '').trim().length > 0);
+  /** كل الأسئلة المصححة في قايمة واحدة — العرض بقى سؤال واحد في المرة */
+  const gradedFlat = sections.flatMap(section => section.graded.map(q => ({ q, section })));
+  const current = gradedFlat[Math.min(step, Math.max(gradedFlat.length - 1, 0))];
+  const currentAnswered = current ? (answers[current.q.id] || '').trim().length > 0 : false;
 
   /** نتيجة كل قسم على حدة، عشان الطالب يعرف هو غلط في الكتاب ولا في التدريب */
   const scoreOf = (list: GeneratedQuestion[]): number =>
     list.filter(q => (answers[q.id] || '') !== '').filter(q => gradeQuiz([q], answers).correct).length;
 
-  const renderGraded = (list: GeneratedQuestion[]) => {
+  const renderGraded = (list: GeneratedQuestion[], numberFrom = 1) => {
     const first = firstUse(list);
     return list.map((q, i) => {
       const wrong = result?.wrong.find(w => w.question.id === q.id);
@@ -248,7 +255,7 @@ export const LessonQuiz: React.FC<Props> = ({
           )}
           <QuestionPassage passage={q.passage} isArabic={isArabic} />
           <p className="text-xs font-semibold text-slate-800 leading-relaxed" {...dirProps(q.prompt)}>
-            {startsWithNumber(q.prompt) ? q.prompt : `${i + 1}. ${q.prompt}`}
+            {startsWithNumber(q.prompt) ? q.prompt : `${numberFrom + i}. ${q.prompt}`}
           </p>
           <SourceBookNote question={q} isArabic={isArabic} />
           {q.format === 'mcq' && q.options ? (
@@ -261,7 +268,7 @@ export const LessonQuiz: React.FC<Props> = ({
                     role="radio"
                     aria-checked={picked}
                     onClick={() => !result && setAnswers(a => ({ ...a, [q.id]: opt }))}
-                    className={`text-start min-h-[44px] px-3 py-2 rounded-xl border text-xs ${picked ? 'border-brand-blue bg-blue-50 text-slate-900 font-bold' : 'border-line bg-surface text-slate-700'}`}
+                    className={`text-start min-h-[48px] px-3 py-2.5 rounded-xl border-2 text-sm transition-colors ${picked ? 'border-brand-blue bg-blue-50 text-slate-900 font-bold' : 'border-slate-300 bg-white text-slate-800 shadow-sm active:bg-slate-50'}`}
                     {...dirProps(opt)}
                   >
                     {opt}
@@ -366,7 +373,30 @@ export const LessonQuiz: React.FC<Props> = ({
           </div>
         )}
 
-        {sections.map(section => (
+        {!review && !result && gradedFlat.length > 0 ? (
+          <div className="px-4 py-3 space-y-3">
+            <div className="flex items-center justify-between gap-2 text-[11px] font-bold text-slate-600">
+              <span className="rounded-full bg-brand-blue/10 px-2.5 py-1 text-brand-blue-dark">
+                {isArabic
+                  ? `سؤال ${Math.min(step, gradedFlat.length - 1) + 1} من ${gradedFlat.length}`
+                  : `Question ${Math.min(step, gradedFlat.length - 1) + 1} of ${gradedFlat.length}`}
+              </span>
+              <span className="truncate text-slate-500">{current?.section.title}</span>
+            </div>
+            <div className="h-1.5 w-full overflow-hidden rounded-full bg-slate-200" aria-hidden="true">
+              <div
+                className="h-full rounded-full bg-brand-blue transition-all"
+                style={{ width: `${((Math.min(step, gradedFlat.length - 1) + 1) / gradedFlat.length) * 100}%` }}
+              />
+            </div>
+            {current && (
+              <div className="space-y-3">
+                {renderGraded([current.q], Math.min(step, gradedFlat.length - 1) + 1)}
+              </div>
+            )}
+          </div>
+        ) : (
+        sections.map(section => (
           <div key={section.key}>
             <div className={`flex items-center gap-1.5 px-4 py-2 border-b text-[11px] ${section.key === 'printed' ? 'bg-emerald-50 border-emerald-200 text-emerald-800' : 'bg-amber-50 border-amber-200 text-amber-800'}`}>
               {section.key === 'printed'
@@ -417,7 +447,8 @@ export const LessonQuiz: React.FC<Props> = ({
               </>
             )}
           </div>
-        ))}
+        ))
+        )}
 
         {zoomed && (
           <div
@@ -484,6 +515,37 @@ export const LessonQuiz: React.FC<Props> = ({
               <button onClick={onClose} className="min-h-[44px] px-4 rounded-xl bg-brand-blue text-white text-xs font-bold">
                 {isArabic ? 'تمام' : 'Done'}
               </button>
+            </div>
+          ) : gradedFlat.length > 0 ? (
+            <div className="flex items-center gap-2">
+              {step > 0 && (
+                <button
+                  type="button"
+                  onClick={() => setStep(s => Math.max(0, s - 1))}
+                  className="min-h-[44px] px-4 rounded-xl border border-slate-300 bg-white text-xs font-bold text-slate-700"
+                >
+                  {isArabic ? 'السابق' : 'Back'}
+                </button>
+              )}
+              {step < gradedFlat.length - 1 ? (
+                <button
+                  type="button"
+                  onClick={() => setStep(s => Math.min(gradedFlat.length - 1, s + 1))}
+                  disabled={!currentAnswered}
+                  className="flex-1 min-h-[44px] rounded-xl bg-brand-blue text-white text-xs font-bold disabled:opacity-50"
+                >
+                  {isArabic ? 'السؤال اللي بعده' : 'Next question'}
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  onClick={submit}
+                  disabled={!answeredAll}
+                  className="flex-1 min-h-[44px] rounded-xl bg-emerald-600 text-white text-xs font-bold disabled:opacity-50"
+                >
+                  {isArabic ? 'صحّح إجاباتي' : 'Check my answers'}
+                </button>
+              )}
             </div>
           ) : (
             <button
