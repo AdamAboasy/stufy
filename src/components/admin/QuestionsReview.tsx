@@ -5,6 +5,8 @@ import { loadBank, loadManifest } from '../../data/questions';
 import { isAutoMarkable, isPrintedQuestion, type GeneratedQuestion, type QuestionBank } from '../../lib/questions';
 import { hideQuestions, unhideQuestion } from '../../lib/questionOverrides';
 import { lessonViews, visibleCounts, type HiddenByLesson, type LessonView, type Manifest } from '../../lib/questionIndex';
+import { bookParts, subjectLabel, systemLabel, languageLabel } from '../../lib/subjects';
+import { ACADEMIC_STAGES } from '../../data/academicStages';
 import { dirProps } from '../../lib/bidi';
 import { SourceBookNote } from '../student/SourceBookNote';
 
@@ -110,10 +112,21 @@ export const QuestionsReview: React.FC<Props> = ({ isArabic, hidden, hiddenByLes
         // الدرس اللي فيه أسئلة مقالية بس مش درس فاضي: لازم يظهر للمراجعة برضه.
         const lessons: LessonView[] = lessonViews(meta).filter(lesson => lesson.total > 0);
         const openBank = loaded && loaded.bookKey === meta.bookKey ? loaded.bank : null;
+        // عنوان مقروء بدل bookKey الخام (g|sec-2|chemistry|en) — اللغة بتظهر
+        // جنب المادة عشان النسخة الإنجليزية ما تطوفش من غير شارة
+        const parts = bookParts(meta.bookKey);
+        const stageLabel = ACADEMIC_STAGES.find(item => item.id === parts.stage);
+        const lang = languageLabel(parts.language, isArabic);
         return (
           <div key={meta.bookKey} className="rounded-2xl border border-line bg-surface-raised p-4">
             <div className="flex items-center gap-2 flex-wrap">
-              <h3 className="text-sm font-black text-slate-900">{meta.bookKey}</h3>
+              <h3 className="text-sm font-black text-slate-900">
+                {subjectLabel(parts.subject, isArabic)}
+                {stageLabel ? ` · ${isArabic ? stageLabel.labelAr : stageLabel.labelEn}` : ''}
+                {' · '}
+                {systemLabel(parts.system, isArabic)}
+                {lang && ` · ${lang}`}
+              </h3>
               <span className="text-[11px] px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 inline-flex items-center gap-1">
                 <Sparkles className="w-3 h-3" aria-hidden="true" />
                 {isArabic ? 'أسئلة مولّدة' : 'generated'}

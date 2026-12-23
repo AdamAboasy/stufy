@@ -5,6 +5,7 @@ import { loadBank, loadManifest } from '../../data/questions';
 import { BANK_STALE_MS, MANIFEST_STALE_MS } from '../../lib/queryClient';
 import { lessonForPagesIn, lessonsWithQuestions, lessonViews, visibleCounts, type BankMeta, type HiddenByLesson, type LessonView, type Manifest } from '../../lib/questionIndex';
 import { banksForStudent, effectiveSubjectIds } from '../../lib/studentBanks';
+import { bookParts, subjectLabel, languageLabel } from '../../lib/subjects';
 import { firstMissingQuestion, QUESTION_ERRORS, RELIGIOUS_EDUCATION_SUBJECT } from '../../data/academicPath';
 import type { AcademicPath, ReligiousEducation, Student, StudySession } from '../../types';
 import { dirProps } from '../../lib/bidi';
@@ -933,11 +934,16 @@ export const StudentQuestions: React.FC<Props> = ({
       {metas.map(meta => {
         const lessons = lessonsWithQuestions(meta, hiddenByLesson);
         if (lessons.length === 0) return null;
+        // عنوان المادة بالعربي (مش السلَج الخام) + شارة لغة النسخة لما البنك
+        // ليه نسخ ar/en/fr — من غيرها نسختي الكيمياء بتبنوا بنفس العنوان
+        const parts = bookParts(meta.bookKey);
+        const lang = languageLabel(parts.language, isArabic);
         return (
           <div key={meta.bookKey} className="space-y-2">
             <h2 className="text-xs font-black text-slate-800 flex items-center gap-1.5 break-words">
               <ListChecks className="w-4 h-4 text-slate-500 shrink-0" aria-hidden="true" />
-              {meta.bookKey.split('|')[2]}
+              {subjectLabel(parts.subject, isArabic)}
+              {lang && ` · ${lang}`}
             </h2>
             <ul className="divide-y divide-line rounded-xl border border-line bg-surface-raised">
               {lessons.map(lesson => {

@@ -4,6 +4,7 @@ import { collectionGroup, getDocs, query } from 'firebase/firestore';
 import { db } from '../../lib/firebase';
 import { loadManifest } from '../../data/questions';
 import type { Manifest } from '../../lib/questionIndex';
+import { bookParts, subjectLabel, systemLabel, languageLabel } from '../../lib/subjects';
 import { progressFromCounts, stagePercent } from '../../lib/reviewProgress';
 
 interface ReviewProgressProps {
@@ -134,8 +135,12 @@ export const ReviewProgress: React.FC<ReviewProgressProps> = ({ isArabic }) => {
           {worst.map(bank => (
             <li key={bank.bookKey} className="space-y-1">
               <div className="flex items-baseline justify-between gap-2 text-[11px]">
-                <span className="text-slate-700 truncate" dir="ltr" title={bank.bookKey}>
-                  {bank.bookKey}
+                <span className="text-slate-700 truncate" title={bank.bookKey}>
+                  {(() => {
+                    const parts = bookParts(bank.bookKey);
+                    const lang = languageLabel(parts.language, isArabic);
+                    return `${subjectLabel(parts.subject, isArabic)} · ${systemLabel(parts.system, isArabic)}${lang ? ` · ${lang}` : ''}`;
+                  })()}
                 </span>
                 <span className="text-slate-500 shrink-0" dir="ltr">
                   {bank.confirmed}/{bank.total} · {bank.percent}%
