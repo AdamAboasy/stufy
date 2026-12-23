@@ -8,6 +8,7 @@ import {
   RELIGIOUS_EDUCATION,
   SECOND_LANGUAGES,
   STREAMS_BY_STAGE,
+  STUDY_LANGUAGES,
   asksReligiousEducation,
   asksSecondLanguage,
   isSecondaryTrackStage,
@@ -96,6 +97,23 @@ export const PathQuestions: React.FC<PathQuestionsProps> = ({
           isArabic={isArabic}
         />
       </fieldset>
+
+      {shown.includes('studyLanguage') && (
+        <fieldset>
+          <Label>{isArabic ? 'لغة الدراسة' : 'Study language'}</Label>
+          <ChoiceGrid
+            options={STUDY_LANGUAGES}
+            value={value.studyLanguage}
+            onChange={v => patch({ studyLanguage: v as PathDraft['studyLanguage'] })}
+            isArabic={isArabic}
+          />
+          <p className="mt-1.5 text-[10px] text-slate-500">
+            {isArabic
+              ? 'اللغة اللي بتذاكر بيها كتبك، عشان يظهرلك سؤال الدرس بنسختها بس.'
+              : 'The language your books are in, so each lesson shows in that copy only.'}
+          </p>
+        </fieldset>
+      )}
 
       <fieldset>
         <Label>{isArabic ? 'النظام الدراسي' : 'Education system'}</Label>
