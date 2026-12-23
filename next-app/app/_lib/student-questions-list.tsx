@@ -9,7 +9,7 @@ import { ListChecks } from 'lucide-react';
 import { loadManifest } from '../../../src/data/questions';
 import { lessonViews } from '../../../src/lib/questionIndex';
 import { PLAN_LIMITS, isUnlimited } from '../../../src/lib/plans';
-import type { SubscriptionPlan } from '../../../src/types';
+import type { LanguageTrack, SubscriptionPlan } from '../../../src/types';
 import {
   banksForStudent,
   partsOf,
@@ -54,6 +54,7 @@ const SUBJECT_AR: Record<string, string> = {
 export function StudentQuestionsList({
   stageId,
   system,
+  languageTrack,
   secondLanguage,
   bacTrack,
   religiousEducation,
@@ -62,6 +63,8 @@ export function StudentQuestionsList({
 }: {
   stageId: string;
   system: EducationSystemKey;
+  /** لغة دراسة الطالب — بتختار نسخة الكتاب الواحدة (عربي/إنجليزي/فرنسي) */
+  languageTrack?: LanguageTrack | null;
   secondLanguage?: string | null;
   bacTrack?: BacTrackKey | null;
   religiousEducation?: ReligiousEducationKey | null;
@@ -86,6 +89,7 @@ export function StudentQuestionsList({
   const banks = banksForStudent(manifestQuery.data.banks, {
     stageId,
     system,
+    languageTrack,
     secondLanguage,
     bacTrack,
     religiousEducation,
