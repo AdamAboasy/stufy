@@ -1507,13 +1507,14 @@
    "needs_human_review": false,
    "options": [
     "5 A",
-    "5 A",
+    "0.5 A",
     "50 A",
     "6 A"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch1|0#54",
@@ -3234,11 +3235,12 @@
     "25 Ω",
     "4 Ω",
     "100 Ω",
-    "25 Ω"
+    "5 Ω"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged | duplicate option replaced with a clearly different value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch1|0#128",
@@ -3246,7 +3248,7 @@
    "lessonTitle": "Chapter 1: Electric Current and Ohm's Law",
    "format": "mcq",
    "prompt": "A conductor of resistance 8 Ω, cross-sectional area 1 × 10⁻⁶ m² and length 4 m has a resistivity of ______",
-   "answer": "0000002 Ω m",
+   "answer": "0.000002 Ω m",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -3258,10 +3260,10 @@
    "pageVerified": true,
    "needs_human_review": false,
    "options": [
-    "000032 Ω m",
-    "0000002 Ω m",
-    "000002 Ω m",
-    "000005 Ω m"
+    "0.00032 Ω m",
+    "0.000002 Ω m",
+    "0.00002 Ω m",
+    "0.00005 Ω m"
    ],
    "reviewNote": "",
    "language": "en",
@@ -4071,11 +4073,12 @@
     "10 Ω",
     "6 Ω",
     "4 Ω",
-    "6 Ω"
+    "0.6 Ω"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch1|0#159",
@@ -4556,12 +4559,13 @@
    "options": [
     "9 Ω",
     "5 Ω",
-    "5 Ω",
+    "0.5 Ω",
     "6 Ω"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch1|0#177",
@@ -6029,11 +6033,12 @@
     "20 A",
     "2 A",
     "5 A",
-    "5 A"
+    "0.5 A"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch1|0#241",
@@ -6257,7 +6262,7 @@
    "lessonTitle": "Chapter 1: Electric Current and Ohm's Law",
    "format": "mcq",
    "prompt": "A conductor of resistivity 2 × 10⁻⁸ Ω m, length 10 m and area 1 × 10⁻⁶ m² has a resistance of ______",
-   "answer": "02 Ω",
+   "answer": "0.2 Ω",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -6271,8 +6276,7 @@
    "options": [
     "2 Ω",
     "20 Ω",
-    "2 Ω",
-    "02 Ω"
+    "0.2 Ω"
    ],
    "reviewNote": "",
    "language": "en",
@@ -6488,11 +6492,12 @@
     "3 A",
     "5 A",
     "1 A",
-    "5 A"
+    "0.5 A"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch1|0#258",
@@ -6513,13 +6518,14 @@
    "needs_human_review": false,
    "options": [
     "5 V",
-    "5 V",
+    "0.5 V",
     "2 V",
     "1 V"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch1|0#259",
@@ -6905,7 +6911,7 @@
    "lessonTitle": "Chapter 1: Electric Current and Ohm's Law",
    "format": "mcq",
    "prompt": "The resistance of a conductor of length 2 m, area 2 × 10⁻⁶ m² and resistivity 4 × 10⁻⁷ Ω m equals ______",
-   "answer": "04 Ω",
+   "answer": "0.4 Ω",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -6917,9 +6923,8 @@
    "pageVerified": true,
    "needs_human_review": false,
    "options": [
-    "04 Ω",
+    "0.4 Ω",
     "40 Ω",
-    "4 Ω",
     "4 Ω"
    ],
    "reviewNote": "",
@@ -9108,12 +9113,13 @@
    "options": [
     "10 A",
     "5 A",
-    "5 A",
+    "0.5 A",
     "2 A"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch1|0#365",
@@ -9324,12 +9330,13 @@
    "options": [
     "6 A",
     "5 A",
-    "5 A",
+    "0.5 A",
     "3 A"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch1|0#373",
@@ -9809,13 +9816,14 @@
    "needs_human_review": false,
    "options": [
     "5 A",
-    "5 A",
+    "0.5 A",
     "2 A",
     "10 A"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch1|0#391",
@@ -9997,7 +10005,7 @@
    "pageVerified": true,
    "needs_human_review": false,
    "options": [
-    "0008 s",
+    "0.008 s",
     "300 s",
     "1200 s",
     "75 s"
@@ -10295,13 +10303,14 @@
    "needs_human_review": false,
    "options": [
     "1 Ω",
-    "1 Ω",
+    "0.1 Ω",
     "2 Ω",
     "10 Ω"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch1|0#409",
@@ -15094,7 +15103,7 @@
    "lessonTitle": "Chapter 2: Magnetic Effects of Electric Current and Measuring Instruments",
    "format": "mcq",
    "prompt": "A solenoid of length 50 cm, 4000 turns and current 2 A has a flux density on its axis of about ______",
-   "answer": "002 tesla",
+   "answer": "0.02 tesla",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -15106,10 +15115,10 @@
    "pageVerified": true,
    "needs_human_review": false,
    "options": [
-    "05 tesla",
-    "02 tesla",
+    "0.5 tesla",
+    "0.2 tesla",
     "2 tesla",
-    "002 tesla"
+    "0.02 tesla"
    ],
    "reviewNote": "",
    "language": "en",
@@ -15323,13 +15332,14 @@
    "needs_human_review": false,
    "options": [
     "5 tesla",
-    "5 tesla",
-    "05 tesla",
+    "0.5 tesla",
+    "0.05 tesla",
     "50 tesla"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch2|0#139",
@@ -15391,7 +15401,7 @@
    "lessonTitle": "Chapter 2: Magnetic Effects of Electric Current and Measuring Instruments",
    "format": "mcq",
    "prompt": "A wire of length 20 cm carrying 5 A perpendicular to a field of 0.2 tesla experiences a force of ______",
-   "answer": "02 N",
+   "answer": "0.2 N",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -15404,8 +15414,7 @@
    "needs_human_review": false,
    "options": [
     "2 N",
-    "02 N",
-    "2 N",
+    "0.2 N",
     "5 N"
    ],
    "reviewNote": "",
@@ -15580,7 +15589,7 @@
    "lessonTitle": "Chapter 2: Magnetic Effects of Electric Current and Measuring Instruments",
    "format": "mcq",
    "prompt": "A rectangular loop 12 cm × 10 cm with 50 turns carrying 3 A is placed in a 0.4 tesla field with its plane parallel to the field. The torque equals ______",
-   "answer": "072 N m",
+   "answer": "0.72 N m",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -15592,7 +15601,7 @@
    "pageVerified": true,
    "needs_human_review": false,
    "options": [
-    "072 N m",
+    "0.72 N m",
     "2 N m",
     "36 N m",
     "72 N m"
@@ -15917,13 +15926,14 @@
    "needs_human_review": false,
    "options": [
     "1 N",
-    "1 N",
+    "0.1 N",
     "10 N",
-    "01 N"
+    "0.01 N"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch2|0#161",
@@ -16081,11 +16091,12 @@
     "40 A m²",
     "400 A m²",
     "4 A m²",
-    "4 A m²"
+    "0.4 A m²"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch2|0#167",
@@ -16282,7 +16293,7 @@
    "lessonTitle": "Chapter 2: Magnetic Effects of Electric Current and Measuring Instruments",
    "format": "mcq",
    "prompt": "A rectangular coil of 100 turns, area 0.02 m² and current 0.5 A in a field of 0.2 tesla with its plane parallel to the field experiences a torque of ______",
-   "answer": "02 N m",
+   "answer": "0.2 N m",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -16296,8 +16307,7 @@
    "options": [
     "2 N m",
     "4 N m",
-    "2 N m",
-    "02 N m"
+    "0.2 N m"
    ],
    "reviewNote": "",
    "language": "en",
@@ -18105,7 +18115,7 @@
    "lessonTitle": "Chapter 2: Magnetic Effects of Electric Current and Measuring Instruments",
    "format": "mcq",
    "prompt": "A galvanometer of resistance 100 Ω needs 0.001 A for full scale deflection. The shunt needed for a range of 0.5 A is about ______",
-   "answer": "02 Ω",
+   "answer": "0.2 Ω",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -18117,8 +18127,7 @@
    "pageVerified": true,
    "needs_human_review": false,
    "options": [
-    "02 Ω",
-    "2 Ω",
+    "0.2 Ω",
     "2 Ω",
     "20 Ω"
    ],
@@ -18780,7 +18789,7 @@
    "lessonTitle": "Chapter 2: Magnetic Effects of Electric Current and Measuring Instruments",
    "format": "mcq",
    "prompt": "A galvanometer of resistance 20 Ω and full scale current 0.02 A is shunted to measure 2 A. The shunt resistance is about ______",
-   "answer": "02 Ω",
+   "answer": "0.2 Ω",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -18793,9 +18802,8 @@
    "needs_human_review": false,
    "options": [
     "2 Ω",
-    "02 Ω",
-    "20 Ω",
-    "2 Ω"
+    "0.2 Ω",
+    "20 Ω"
    ],
    "reviewNote": "",
    "language": "en",
@@ -18982,7 +18990,7 @@
    "needs_human_review": false,
    "options": [
     "11 Ω",
-    "011 Ω",
+    "0.11 Ω",
     "5 Ω",
     "1 Ω"
    ],
@@ -19104,7 +19112,7 @@
    "lessonTitle": "Chapter 2: Magnetic Effects of Electric Current and Measuring Instruments",
    "format": "mcq",
    "prompt": "A galvanometer of resistance 5 Ω with full scale current 0.01 A is converted to an ammeter of range 1 A. The shunt equals about ______",
-   "answer": "005 Ω",
+   "answer": "0.05 Ω",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -19116,10 +19124,9 @@
    "pageVerified": true,
    "needs_human_review": false,
    "options": [
-    "05 Ω",
+    "0.5 Ω",
     "5 Ω",
-    "5 Ω",
-    "005 Ω"
+    "0.05 Ω"
    ],
    "reviewNote": "",
    "language": "en",
@@ -20671,10 +20678,10 @@
    "pageVerified": true,
    "needs_human_review": false,
    "options": [
-    "9,000 Ω",
-    "1,000 Ω",
+    "9,0.00 Ω",
+    "1,0.00 Ω",
     "9,900 Ω",
-    "10,000 Ω"
+    "10,0.00 Ω"
    ],
    "reviewNote": "",
    "language": "en",
@@ -20699,7 +20706,7 @@
    "needs_human_review": false,
    "options": [
     "2,500 Ω",
-    "2,000 Ω",
+    "2,0.00 Ω",
     "500 Ω",
     "2,450 Ω"
    ],
@@ -20726,7 +20733,7 @@
    "needs_human_review": false,
    "options": [
     "975 Ω",
-    "1,000 Ω",
+    "1,0.00 Ω",
     "750 Ω",
     "250 Ω"
    ],
@@ -20767,7 +20774,7 @@
    "lessonTitle": "Chapter 2: Magnetic Effects of Electric Current and Measuring Instruments",
    "format": "mcq",
    "prompt": "A galvanometer of resistance 60 Ω with full scale current 0.03 A is shunted to measure 3 A. The shunt resistance is about ______",
-   "answer": "061 Ω",
+   "answer": "0.61 Ω",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -20779,7 +20786,7 @@
    "pageVerified": true,
    "needs_human_review": false,
    "options": [
-    "061 Ω",
+    "0.61 Ω",
     "2 Ω",
     "61 Ω",
     "1 Ω"
@@ -21295,11 +21302,12 @@
     "1 N",
     "10 N",
     "25 N",
-    "1 N"
+    "0.1 N"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch2|0#382",
@@ -21442,7 +21450,7 @@
    "lessonTitle": "Chapter 2: Magnetic Effects of Electric Current and Measuring Instruments",
    "format": "mcq",
    "prompt": "A rectangular coil of 40 turns and area 0.005 m² carries 2 A in a field of 0.5 tesla with its plane parallel to the field. The torque equals ______",
-   "answer": "02 N m",
+   "answer": "0.2 N m",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -21456,8 +21464,7 @@
    "options": [
     "5 N m",
     "2 N m",
-    "02 N m",
-    "2 N m"
+    "0.2 N m"
    ],
    "reviewNote": "",
    "language": "en",
@@ -21523,7 +21530,7 @@
    "lessonTitle": "Chapter 2: Magnetic Effects of Electric Current and Measuring Instruments",
    "format": "mcq",
    "prompt": "A galvanometer of resistance 90 Ω with full scale current 0.005 A is converted to an ammeter of range 5 A. The shunt is about ______",
-   "answer": "009 Ω",
+   "answer": "0.09 Ω",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -21535,9 +21542,8 @@
    "pageVerified": true,
    "needs_human_review": false,
    "options": [
-    "009 Ω",
-    "09 Ω",
-    "9 Ω",
+    "0.09 Ω",
+    "0.9 Ω",
     "9 Ω"
    ],
    "reviewNote": "",
@@ -21562,10 +21568,10 @@
    "pageVerified": true,
    "needs_human_review": false,
    "options": [
-    "8,000 Ω",
+    "8,0.00 Ω",
     "900 Ω",
     "8,910 Ω",
-    "9,000 Ω"
+    "9,0.00 Ω"
    ],
    "reviewNote": "",
    "language": "en",
@@ -21766,7 +21772,7 @@
    "lessonTitle": "Chapter 2: Magnetic Effects of Electric Current and Measuring Instruments",
    "format": "mcq",
    "prompt": "A straight wire of 40 cm carrying 6 A is perpendicular to a field of 0.25 tesla. The force on it equals ______",
-   "answer": "06 N",
+   "answer": "0.6 N",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -21780,8 +21786,7 @@
    "options": [
     "6 N",
     "5 N",
-    "6 N",
-    "06 N"
+    "0.6 N"
    ],
    "reviewNote": "",
    "language": "en",
@@ -22009,7 +22014,7 @@
    "lessonTitle": "Chapter 2: Magnetic Effects of Electric Current and Measuring Instruments",
    "format": "mcq",
    "prompt": "A solenoid of length 1 m with 5000 turns carrying 2 A produces on its axis a flux density of about ______",
-   "answer": "00126 tesla",
+   "answer": "0.0126 tesla",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -22021,9 +22026,9 @@
    "pageVerified": true,
    "needs_human_review": false,
    "options": [
-    "0126 tesla",
+    "0.126 tesla",
     "126 tesla",
-    "00126 tesla",
+    "0.0126 tesla",
     "5 tesla"
    ],
    "reviewNote": "",
@@ -22036,7 +22041,7 @@
    "lessonTitle": "Chapter 2: Magnetic Effects of Electric Current and Measuring Instruments",
    "format": "mcq",
    "prompt": "A coil of 200 turns and area 0.004 m² carries 0.5 A. Its magnetic dipole moment equals ______",
-   "answer": "04 A m²",
+   "answer": "0.4 A m²",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -22050,8 +22055,7 @@
    "options": [
     "40 A m²",
     "4 A m²",
-    "4 A m²",
-    "04 A m²"
+    "0.4 A m²"
    ],
    "reviewNote": "",
    "language": "en",
@@ -22117,7 +22121,7 @@
    "lessonTitle": "Chapter 2: Magnetic Effects of Electric Current and Measuring Instruments",
    "format": "mcq",
    "prompt": "A galvanometer of resistance 30 Ω with full scale current 0.004 A is converted to an ammeter of range 2 A. The shunt is about ______",
-   "answer": "006 Ω",
+   "answer": "0.06 Ω",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -22129,9 +22133,8 @@
    "pageVerified": true,
    "needs_human_review": false,
    "options": [
-    "006 Ω",
-    "06 Ω",
-    "6 Ω",
+    "0.06 Ω",
+    "0.6 Ω",
     "6 Ω"
    ],
    "reviewNote": "",
@@ -22198,7 +22201,7 @@
    "lessonTitle": "Chapter 2: Magnetic Effects of Electric Current and Measuring Instruments",
    "format": "mcq",
    "prompt": "A coil of 150 turns and area 0.008 m² carries 0.4 A. Its magnetic dipole moment equals ______",
-   "answer": "048 A m²",
+   "answer": "0.48 A m²",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -22212,7 +22215,7 @@
    "options": [
     "48 A m²",
     "8 A m²",
-    "048 A m²",
+    "0.48 A m²",
     "9 A m²"
    ],
    "reviewNote": "",
@@ -24384,11 +24387,12 @@
     "20 V",
     "2 V",
     "200 V",
-    "2 V"
+    "0.2 V"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch3|0#30",
@@ -25032,11 +25036,12 @@
     "20 V",
     "2 V",
     "200 V",
-    "2 V"
+    "0.2 V"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch3|0#54",
@@ -26617,7 +26622,7 @@
    "lessonTitle": "Chapter 3: Electromagnetic Induction",
    "format": "mcq",
    "prompt": "A straight wire of length 0.5 m moves with a velocity of 4 m/s perpendicular to a field of 0.2 tesla. The induced emf equals ______",
-   "answer": "04 V",
+   "answer": "0.4 V",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -26631,8 +26636,7 @@
    "options": [
     "5 V",
     "4 V",
-    "4 V",
-    "04 V"
+    "0.4 V"
    ],
    "reviewNote": "",
    "language": "en",
@@ -26644,7 +26648,7 @@
    "lessonTitle": "Chapter 3: Electromagnetic Induction",
    "format": "mcq",
    "prompt": "A straight wire of length 0.2 m moves at 5 m/s perpendicular to a field of 0.5 tesla. The induced emf equals ______",
-   "answer": "05 V",
+   "answer": "0.5 V",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -26656,9 +26660,8 @@
    "pageVerified": true,
    "needs_human_review": false,
    "options": [
-    "05 V",
+    "0.5 V",
     "2 V",
-    "5 V",
     "5 V"
    ],
    "reviewNote": "",
@@ -27467,13 +27470,14 @@
    "needs_human_review": false,
    "options": [
     "1 V",
-    "1 V",
+    "0.1 V",
     "10 V",
     "25 V"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch3|0#154",
@@ -27792,12 +27796,13 @@
    "options": [
     "2 V",
     "20 V",
-    "2 V",
+    "0.2 V",
     "200 V"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch3|0#166",
@@ -28048,7 +28053,7 @@
    "lessonTitle": "Chapter 3: Electromagnetic Induction",
    "format": "mcq",
    "prompt": "A straight wire of 0.25 m moves at 8 m/s perpendicular to a field of 0.4 tesla. The induced emf equals ______",
-   "answer": "08 V",
+   "answer": "0.8 V",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -28060,9 +28065,8 @@
    "pageVerified": true,
    "needs_human_review": false,
    "options": [
-    "08 V",
+    "0.8 V",
     "6 V",
-    "8 V",
     "8 V"
    ],
    "reviewNote": "",
@@ -29810,11 +29814,12 @@
     "4 A",
     "75 A",
     "15 A",
-    "4 A"
+    "0.4 A"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch3|0#251",
@@ -32609,12 +32614,13 @@
    "options": [
     "160 V",
     "16 V",
-    "16 V",
+    "3.6 V",
     "32 V"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged | duplicate option replaced with a clearly different value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch3|0#367",
@@ -32637,11 +32643,12 @@
     "4 V",
     "40 V",
     "2 V",
-    "4 V"
+    "0.4 V"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch3|0#368",
@@ -33068,12 +33075,13 @@
    "options": [
     "2 V",
     "200 V",
-    "2 V",
+    "0.2 V",
     "20 V"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch3|0#384",
@@ -33202,13 +33210,14 @@
    "needs_human_review": false,
    "options": [
     "5 V",
-    "5 V",
+    "0.5 V",
     "50 V",
     "2 V"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch3|0#389",
@@ -33363,7 +33372,7 @@
    "pageVerified": true,
    "needs_human_review": false,
    "options": [
-    "07 A",
+    "0.7 A",
     "28.28 A",
     "10 A",
     "20 A"
@@ -33690,11 +33699,12 @@
     "30 V",
     "5 V",
     "3 V",
-    "3 V"
+    "0.3 V"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch3|0#407",
@@ -33702,7 +33712,7 @@
    "lessonTitle": "Chapter 3: Electromagnetic Induction",
    "format": "mcq",
    "prompt": "The magnetic flux through a coil of area 0.2 m² in a field of 0.5 tesla perpendicular to the coil plane equals ______",
-   "answer": "01 weber",
+   "answer": "0.1 weber",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -33715,9 +33725,8 @@
    "needs_human_review": false,
    "options": [
     "1 weber",
-    "01 weber",
-    "5 weber",
-    "1 weber"
+    "0.1 weber",
+    "5 weber"
    ],
    "reviewNote": "",
    "language": "en",
@@ -33729,7 +33738,7 @@
    "lessonTitle": "Chapter 3: Electromagnetic Induction",
    "format": "mcq",
    "prompt": "An induced emf of 12 V is produced in a coil of 60 turns. The rate of change of flux equals ______",
-   "answer": "02 weber per second",
+   "answer": "0.2 weber per second",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -33741,8 +33750,7 @@
    "pageVerified": true,
    "needs_human_review": false,
    "options": [
-    "02 weber per second",
-    "2 weber per second",
+    "0.2 weber per second",
     "2 weber per second",
     "720 weber per second"
    ],
@@ -33891,7 +33899,7 @@
    "lessonTitle": "Chapter 3: Electromagnetic Induction",
    "format": "mcq",
    "prompt": "The flux density in a region is 0.6 tesla and the area perpendicular to it is 0.5 m². The flux equals ______",
-   "answer": "03 weber",
+   "answer": "0.3 weber",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -33904,9 +33912,8 @@
    "needs_human_review": false,
    "options": [
     "3 weber",
-    "03 weber",
-    "2 weber",
-    "3 weber"
+    "0.3 weber",
+    "2 weber"
    ],
    "reviewNote": "",
    "language": "en",
@@ -34040,12 +34047,13 @@
    "options": [
     "100 V",
     "25 V",
-    "25 V",
+    "5 V",
     "400 V"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged | duplicate option replaced with a clearly different value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch3|0#420",
@@ -40173,7 +40181,7 @@
    "needs_human_review": false,
    "options": [
     "54 microcoulomb",
-    "08 microcoulomb",
+    "0.8 microcoulomb",
     "200 microcoulomb",
     "12.5 microcoulomb"
    ],
@@ -43559,11 +43567,12 @@
     "2 microfarad",
     "5 microfarad",
     "6 microfarad",
-    "5 microfarad"
+    "0.5 microfarad"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch4|0#313",
@@ -43774,12 +43783,13 @@
    "options": [
     "5 A",
     "5000 A",
-    "5 A",
+    "0.5 A",
     "2 A"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch4|0#321",
@@ -45487,7 +45497,7 @@
    "lessonTitle": "Chapter 4: AC Circuits",
    "format": "mcq",
    "prompt": "An inductor of reactance 80 ohm on a 50 Hz supply has a self inductance of about ______",
-   "answer": "0255 henry",
+   "answer": "0.255 henry",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -45501,7 +45511,7 @@
    "options": [
     "255 henry",
     "55 henry",
-    "0255 henry",
+    "0.255 henry",
     "51.0 henry"
    ],
    "reviewNote": "",
@@ -52581,11 +52591,12 @@
     "5 times ten to the power minus 19 joule",
     "zero",
     "10 times ten to the power minus 19 joule",
-    "5 times ten to the power minus 19 joule"
+    "0.5 times ten to the power minus 19 joule"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch5|0#163",
@@ -85606,11 +85617,12 @@
     "1 Ω",
     "5 Ω",
     "4 Ω",
-    "4 Ω"
+    "0.4 Ω"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch1|0#487",
@@ -85990,7 +86002,7 @@
    "lessonTitle": "Chapter 2: Magnetic Effects of Electric Current and Measuring Instruments",
    "format": "mcq",
    "prompt": "A galvanometer of resistance 90 Ω is shunted by a resistance of 10 Ω. The fraction of the current that passes through the galvanometer is ______",
-   "answer": "01",
+   "answer": "0.1",
    "answerSource": "generated",
    "source": "authored",
    "sourceBook": "وزارة التربية والتعليم والتعليم الفني — Physics — الصف الثالث الثانوي (لغات/إنجليزي) 2026/2027",
@@ -86005,7 +86017,7 @@
     "1",
     "9",
     "5",
-    "01"
+    "0.1"
    ],
    "reviewNote": "",
    "language": "en",
@@ -86113,11 +86125,12 @@
     "2 N m",
     "1 N m",
     "4 N m",
-    "2 N m"
+    "0.2 N m"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch2|0#488",
@@ -86414,11 +86427,12 @@
     "4 V",
     "2 V",
     "40 V",
-    "4 V"
+    "0.4 V"
    ],
    "reviewNote": "",
    "language": "en",
-   "generated": true
+   "generated": true,
+   "fix_note": " | duplicate option replaced with a distinct decimal variant of the same value; answer unchanged"
   },
   {
    "id": "g|sec-3|physics|en|ch3|0#495",
