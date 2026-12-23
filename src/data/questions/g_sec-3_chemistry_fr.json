@@ -8,9 +8,9 @@
    "format": "mcq",
    "prompt": "Les éléments de transition occupent le milieu du tableau périodique entre les blocs :",
    "options": [
-    "s et p",
     "s et f",
     "p et f",
+    "s et p",
     "d et f"
    ],
    "answer": "s et p",
@@ -57,8 +57,8 @@
    "prompt": "Les éléments de transition principaux sont les éléments du bloc :",
    "options": [
     "s",
-    "p",
     "d",
+    "p",
     "f"
    ],
    "answer": "d",
@@ -121,8 +121,8 @@
    "prompt": "La première série de transition se trouve dans la période :",
    "options": [
     "troisième",
-    "cinquième",
     "quatrième",
+    "cinquième",
     "sixième"
    ],
    "answer": "quatrième",
@@ -136,9 +136,9 @@
    "format": "mcq",
    "prompt": "La première série de transition commence par le scandium et se termine par le :",
    "options": [
+    "zinc",
     "cuivre",
     "cadmium",
-    "zinc",
     "mercure"
    ],
    "answer": "zinc",
@@ -153,9 +153,9 @@
    "prompt": "La deuxième série de transition se trouve dans la période :",
    "options": [
     "quatrième",
-    "cinquième",
     "sixième",
-    "septième"
+    "septième",
+    "cinquième"
    ],
    "answer": "cinquième",
    "generated": true,
@@ -168,9 +168,9 @@
    "format": "mcq",
    "prompt": "La troisième série de transition commence par le lanthane et se termine par le :",
    "options": [
+    "mercure",
     "zinc",
     "cadmium",
-    "mercure",
     "or"
    ],
    "answer": "mercure",
@@ -186,8 +186,8 @@
    "options": [
     "1%",
     "25%",
-    "50%",
-    "7%"
+    "7%",
+    "50%"
    ],
    "answer": "7%",
    "generated": true,
@@ -200,8 +200,8 @@
    "format": "mcq",
    "prompt": "Le scandium ajouté à l'aluminium donne un alliage utilisé dans la fabrication :",
    "options": [
-    "des trains",
     "des avions de chasse MiG",
+    "des trains",
     "des bateaux",
     "des bicyclettes"
    ],
@@ -424,9 +424,9 @@
    "format": "mcq",
    "prompt": "Le chrome résiste à l'air atmosphérique parce qu'il forme :",
    "options": [
+    "une couche d'oxyde non poreuse",
     "une couche poreuse",
     "une couche de carbonate",
-    "une couche d'oxyde non poreuse",
     "une couche de nitrate"
    ],
    "answer": "une couche d'oxyde non poreuse",
@@ -456,10 +456,10 @@
    "format": "mcq",
    "prompt": "Le manganèse n'est pas utilisé à l'état pur parce qu'il est :",
    "options": [
-    "cassant",
     "mou",
     "radioactif",
-    "cher"
+    "cher",
+    "cassant"
    ],
    "answer": "cassant",
    "generated": true,
@@ -472,10 +472,10 @@
    "format": "mcq",
    "prompt": "Le dioxyde de manganèse est utilisé dans les piles sèches comme :",
    "options": [
-    "agent oxydant fort",
     "agent réducteur",
     "isolant",
-    "conducteur"
+    "conducteur",
+    "agent oxydant fort"
    ],
    "answer": "agent oxydant fort",
    "generated": true,
@@ -490,8 +490,8 @@
    "options": [
     "Solvay",
     "contact",
-    "Haber-Bosch",
-    "Fischer-Tropsch"
+    "Fischer-Tropsch",
+    "Haber-Bosch"
    ],
    "answer": "Haber-Bosch",
    "generated": true,
@@ -506,8 +506,8 @@
    "options": [
     "mesurer la tension",
     "nettoyer les instruments",
-    "le diagnostic et le traitement des tumeurs",
-    "anesthésier"
+    "anesthésier",
+    "le diagnostic et le traitement des tumeurs"
    ],
    "answer": "le diagnostic et le traitement des tumeurs",
    "generated": true,
@@ -537,9 +537,9 @@
    "prompt": "Le cuivre est utilisé dans les câbles électriques parce qu'il est :",
    "options": [
     "mauvais conducteur",
+    "bon conducteur de l'électricité",
     "magnétique",
-    "léger",
-    "bon conducteur de l'électricité"
+    "léger"
    ],
    "answer": "bon conducteur de l'électricité",
    "generated": true,
@@ -552,10 +552,10 @@
    "format": "mcq",
    "prompt": "La solution de Fehling sert à détecter :",
    "options": [
-    "le glucose",
     "l'amidon",
     "les protéines",
-    "les chlorures"
+    "les chlorures",
+    "le glucose"
    ],
    "answer": "le glucose",
    "generated": true,
@@ -569,8 +569,8 @@
    "prompt": "Le zinc est utilisé pour galvaniser les métaux afin de les protéger de :",
    "options": [
     "la fusion",
-    "la rayure",
     "la rouille",
+    "la rayure",
     "la flexion"
    ],
    "answer": "la rouille",
@@ -600,8 +600,8 @@
    "format": "mcq",
    "prompt": "La configuration électronique anormale du chrome est :",
    "options": [
-    "[Ar] 3d4 4s2",
     "[Ar] 3d5 4s1",
+    "[Ar] 3d4 4s2",
     "[Ar] 3d6 4s0",
     "[Ar] 3d10 4s1"
    ],
@@ -616,8 +616,8 @@
    "format": "mcq",
    "prompt": "Fe II s'oxyde facilement en Fe III parce que Fe III possède :",
    "options": [
-    "un sous-niveau 3d rempli",
     "un sous-niveau 3d à demi-rempli",
+    "un sous-niveau 3d rempli",
     "un sous-niveau 3d vide",
     "aucun électron d"
    ],
@@ -632,8 +632,8 @@
    "format": "mcq",
    "prompt": "Tous les éléments de la première série de transition présentent l'état d'oxydation +2 après la perte des électrons :",
    "options": [
-    "4s en premier",
     "3d en premier",
+    "4s en premier",
     "3p",
     "4p"
    ],
@@ -854,10 +854,10 @@
    "format": "mcq",
    "prompt": "Le zinc, le cadmium et le mercure ne sont pas des éléments de transition car le sous-niveau d est :",
    "options": [
+    "complètement rempli dans l'atome et dans l'ion +2",
     "vide dans l'atome",
     "partiellement rempli dans l'ion +2",
-    "absent",
-    "complètement rempli dans l'atome et dans l'ion +2"
+    "absent"
    ],
    "answer": "complètement rempli dans l'atome et dans l'ion +2",
    "generated": true,
@@ -967,9 +967,9 @@
    "prompt": "La masse atomique des éléments de la première série de transition augmente avec :",
    "options": [
     "le rayon atomique",
-    "le numéro atomique",
     "la densité",
-    "la couleur"
+    "la couleur",
+    "le numéro atomique"
    ],
    "answer": "le numéro atomique",
    "generated": true,
@@ -982,10 +982,10 @@
    "format": "mcq",
    "prompt": "Le rayon atomique est presque constant du chrome au cuivre à cause de :",
    "options": [
-    "deux facteurs opposés",
     "un seul facteur",
     "l'absence de charge nucléaire",
-    "une masse constante"
+    "une masse constante",
+    "deux facteurs opposés"
    ],
    "answer": "deux facteurs opposés",
    "generated": true,
@@ -1000,8 +1000,8 @@
    "options": [
     "la répulsion électronique",
     "la masse atomique",
-    "le nombre de neutrons",
-    "la charge nucléaire effective"
+    "la charge nucléaire effective",
+    "le nombre de neutrons"
    ],
    "answer": "la charge nucléaire effective",
    "generated": true,
@@ -1015,9 +1015,9 @@
    "prompt": "Les points de fusion élevés des éléments de transition sont dus à :",
    "options": [
     "des forces de van der Waals",
-    "la liaison métallique forte",
     "des liaisons ioniques",
-    "des liaisons hydrogène"
+    "des liaisons hydrogène",
+    "la liaison métallique forte"
    ],
    "answer": "la liaison métallique forte",
    "generated": true,
@@ -1030,9 +1030,9 @@
    "format": "mcq",
    "prompt": "Le paramagnétisme apparaît dans les substances qui possèdent :",
    "options": [
+    "des électrons non appariés",
     "des électrons appariés",
     "aucun électron",
-    "des électrons non appariés",
     "des orbitales vides"
    ],
    "answer": "des électrons non appariés",
@@ -1046,8 +1046,8 @@
    "format": "mcq",
    "prompt": "Une substance diamagnétique :",
    "options": [
-    "repousse un champ magnétique externe",
     "attire un champ magnétique",
+    "repousse un champ magnétique externe",
     "n'a aucun effet",
     "perd son magnétisme"
    ],
@@ -1063,8 +1063,8 @@
    "prompt": "Le moment magnétique d'une substance diamagnétique est égal à :",
    "options": [
     "un",
-    "deux",
     "zéro",
+    "deux",
     "trois"
    ],
    "answer": "zéro",
@@ -1080,8 +1080,8 @@
    "options": [
     "la fabrication de l'acide sulfurique",
     "la décomposition de l'eau",
-    "la fabrication du verre",
-    "l'hydrogénation des huiles"
+    "l'hydrogénation des huiles",
+    "la fabrication du verre"
    ],
    "answer": "l'hydrogénation des huiles",
    "generated": true,
@@ -1095,9 +1095,9 @@
    "prompt": "Le pentoxyde de vanadium est utilisé comme catalyseur dans la fabrication de l'acide sulfurique par le procédé :",
    "options": [
     "Haber-Bosch",
-    "de contact",
     "Solvay",
-    "d'électrolyse"
+    "d'électrolyse",
+    "de contact"
    ],
    "answer": "de contact",
    "generated": true,
@@ -1111,9 +1111,9 @@
    "prompt": "Un catalyseur diminue :",
    "options": [
     "la concentration des réactifs",
-    "l'énergie d'activation",
     "la température",
-    "le nombre de chocs"
+    "le nombre de chocs",
+    "l'énergie d'activation"
    ],
    "answer": "l'énergie d'activation",
    "generated": true,
@@ -1319,8 +1319,8 @@
    "prompt": "Le fer est le quatrième élément le plus abondant de la croûte terrestre après l'oxygène, le silicium et :",
    "options": [
     "le calcium",
-    "l'aluminium",
     "le sodium",
+    "l'aluminium",
     "le magnésium"
    ],
    "answer": "l'aluminium",
@@ -1334,10 +1334,10 @@
    "format": "mcq",
    "prompt": "Le fer forme environ de la croûte terrestre en masse :",
    "options": [
-    "5%",
     "1%",
     "20%",
-    "50%"
+    "50%",
+    "5%"
    ],
    "answer": "5%",
    "generated": true,
@@ -1352,8 +1352,8 @@
    "options": [
     "l'eau de mer",
     "les roches volcaniques",
-    "le calcaire",
-    "les météorites"
+    "les météorites",
+    "le calcaire"
    ],
    "answer": "les météorites",
    "generated": true,
@@ -1398,10 +1398,10 @@
    "format": "mcq",
    "prompt": "Le grillage du minerai se fait par chauffage intense dans :",
    "options": [
+    "l'air",
     "le vide",
     "l'azote",
-    "la vapeur d'eau",
-    "l'air"
+    "la vapeur d'eau"
    ],
    "answer": "l'air",
    "generated": true,
@@ -1415,9 +1415,9 @@
    "prompt": "Dans le haut fourneau, les oxydes de fer sont réduits par :",
    "options": [
     "l'hydrogène seul",
+    "le monoxyde de carbone",
     "l'azote",
-    "le dioxyde de carbone",
-    "le monoxyde de carbone"
+    "le dioxyde de carbone"
    ],
    "answer": "le monoxyde de carbone",
    "generated": true,
@@ -1431,9 +1431,9 @@
    "prompt": "Le four Midrex utilise un mélange réducteur de monoxyde de carbone et de :",
    "options": [
     "azote",
-    "hydrogène",
     "méthane",
-    "dioxyde de soufre"
+    "dioxyde de soufre",
+    "hydrogène"
    ],
    "answer": "hydrogène",
    "generated": true,
@@ -1446,10 +1446,10 @@
    "format": "mcq",
    "prompt": "Le gaz naturel utilisé dans le four Midrex contient environ de méthane :",
    "options": [
+    "93%",
     "50%",
     "70%",
-    "99%",
-    "93%"
+    "99%"
    ],
    "answer": "93%",
    "generated": true,
@@ -1592,10 +1592,10 @@
    "format": "mcq",
    "prompt": "Les alliages sont généralement formés de deux métaux ou plus, et parfois d'un métal et d'un :",
    "options": [
-    "non-métal",
     "gaz rare",
     "acide",
-    "solvant"
+    "solvant",
+    "non-métal"
    ],
    "answer": "non-métal",
    "generated": true,
@@ -1624,8 +1624,8 @@
    "format": "mcq",
    "prompt": "Les alliages peuvent être préparés par fusion ou par :",
    "options": [
-    "sublimation",
     "électrodéposition",
+    "sublimation",
     "distillation",
     "filtration"
    ],
@@ -1640,10 +1640,10 @@
    "format": "mcq",
    "prompt": "Dans les alliages interstitiels, les petits atomes occupent les espaces du réseau et empêchent :",
    "options": [
+    "le glissement des couches métalliques",
     "la fusion du métal",
     "le passage du courant",
-    "la formation d'oxydes",
-    "le glissement des couches métalliques"
+    "la formation d'oxydes"
    ],
    "answer": "le glissement des couches métalliques",
    "generated": true,
@@ -1658,8 +1658,8 @@
    "options": [
     "la mollesse",
     "la transparence",
-    "la solubilité",
-    "la dureté"
+    "la dureté",
+    "la solubilité"
    ],
    "answer": "la dureté",
    "generated": true,
@@ -1673,9 +1673,9 @@
    "prompt": "Le fer pur n'a pas d'importance industrielle car il est :",
    "options": [
     "radioactif",
-    "relativement mou",
     "cassant",
-    "mauvais conducteur"
+    "mauvais conducteur",
+    "relativement mou"
    ],
    "answer": "relativement mou",
    "generated": true,
@@ -1689,9 +1689,9 @@
    "prompt": "Le fer pur fond à :",
    "options": [
     "1000°C",
+    "1538°C",
     "2000°C",
-    "660°C",
-    "1538°C"
+    "660°C"
    ],
    "answer": "1538°C",
    "generated": true,
@@ -1821,9 +1821,9 @@
    "prompt": "Le fer chauffé au rouge réagit avec la vapeur d'eau à 500°C en donnant de l'oxyde magnétique et :",
    "options": [
     "de l'oxygène",
+    "de l'hydrogène",
     "du dioxyde de carbone",
-    "du dioxyde de soufre",
-    "de l'hydrogène"
+    "du dioxyde de soufre"
    ],
    "answer": "de l'hydrogène",
    "generated": true,
@@ -1836,10 +1836,10 @@
    "format": "mcq",
    "prompt": "Le fer réagit avec le chlore en donnant :",
    "options": [
-    "le chlorure de fer III",
     "le chlorure de fer II",
     "le sulfure de fer",
-    "l'oxyde de fer II"
+    "l'oxyde de fer II",
+    "le chlorure de fer III"
    ],
    "answer": "le chlorure de fer III",
    "generated": true,
@@ -1853,9 +1853,9 @@
    "prompt": "Le fer dissous dans les acides minéraux dilués donne des sels de fer :",
    "options": [
     "III",
+    "II",
     "I",
-    "IV",
-    "II"
+    "IV"
    ],
    "answer": "II",
    "generated": true,
@@ -1868,8 +1868,8 @@
    "format": "mcq",
    "prompt": "L'acide nitrique concentré provoque la passivité du fer par formation d'une couche mince de :",
    "options": [
-    "oxyde",
     "sulfure",
+    "oxyde",
     "chlorure",
     "nitrure"
    ],
@@ -1886,8 +1886,8 @@
    "options": [
     "rouge",
     "blanche",
-    "verte",
-    "noire"
+    "noire",
+    "verte"
    ],
    "answer": "noire",
    "generated": true,
@@ -1900,8 +1900,8 @@
    "format": "mcq",
    "prompt": "L'hydroxyde de fer III a une couleur :",
    "options": [
-    "blanche",
     "brun rougeâtre",
+    "blanche",
     "verte",
     "noire"
    ],
@@ -1917,8 +1917,8 @@
    "prompt": "L'oxyde de fer III se trouve dans la nature sous forme d' :",
    "options": [
     "magnétite",
-    "hématite",
     "sidérite",
+    "hématite",
     "pyrite"
    ],
    "answer": "hématite",
@@ -2073,8 +2073,8 @@
    "prompt": "L'analyse chimique joue un rôle important dans :",
    "options": [
     "le sport uniquement",
-    "la médecine, l'agriculture et l'industrie",
     "l'art uniquement",
+    "la médecine, l'agriculture et l'industrie",
     "la musique"
    ],
    "answer": "la médecine, l'agriculture et l'industrie",
@@ -2105,9 +2105,9 @@
    "prompt": "L'analyse quantitative vise à déterminer :",
    "options": [
     "la nature des constituants",
-    "le pourcentage de chaque constituant",
     "la couleur",
-    "l'odeur"
+    "l'odeur",
+    "le pourcentage de chaque constituant"
    ],
    "answer": "le pourcentage de chaque constituant",
    "generated": true,
@@ -2122,8 +2122,8 @@
    "options": [
     "cation",
     "isotope",
-    "atome",
-    "anion"
+    "anion",
+    "atome"
    ],
    "answer": "anion",
    "generated": true,
@@ -2137,9 +2137,9 @@
    "prompt": "Le radical basique d'un sel est appelé :",
    "options": [
     "anion",
+    "cation",
     "ligand",
-    "molécule",
-    "cation"
+    "molécule"
    ],
    "answer": "cation",
    "generated": true,
@@ -2169,8 +2169,8 @@
    "prompt": "Les anions du premier groupe sont détectés par :",
    "options": [
     "l'acide sulfurique concentré",
-    "l'acide chlorhydrique dilué",
     "le chlorure de baryum",
+    "l'acide chlorhydrique dilué",
     "la soude"
    ],
    "answer": "l'acide chlorhydrique dilué",
@@ -2184,8 +2184,8 @@
    "format": "mcq",
    "prompt": "La mole contient le nombre d'Avogadro de :",
    "options": [
-    "grammes",
     "particules",
+    "grammes",
     "litres",
     "calories"
    ],
@@ -2200,10 +2200,10 @@
    "format": "mcq",
    "prompt": "Le volume molaire d'un gaz dans les conditions normales est :",
    "options": [
-    "22,4 L/mol",
     "24 L/mol",
     "11,2 L/mol",
-    "1 L/mol"
+    "1 L/mol",
+    "22,4 L/mol"
    ],
    "answer": "22,4 L/mol",
    "generated": true,
@@ -2328,8 +2328,8 @@
    "format": "mcq",
    "prompt": "Le dioxyde de carbone trouble :",
    "options": [
-    "l'eau salée",
     "l'eau de chaux",
+    "l'eau salée",
     "l'eau sucrée",
     "l'alcool"
    ],
@@ -2344,9 +2344,9 @@
    "format": "mcq",
    "prompt": "Le gaz dégagé par un sulfite avec l'acide chlorhydrique dilué est :",
    "options": [
-    "le dioxyde de soufre",
     "le dioxyde de carbone",
     "l'hydrogène",
+    "le dioxyde de soufre",
     "l'oxygène"
    ],
    "answer": "le dioxyde de soufre",
@@ -2361,8 +2361,8 @@
    "prompt": "Le dioxyde de soufre fait virer au vert le papier de dichromate :",
    "options": [
     "de sodium",
-    "de baryum",
     "de potassium acidifié",
+    "de baryum",
     "de calcium"
    ],
    "answer": "de potassium acidifié",
@@ -2376,10 +2376,10 @@
    "format": "mcq",
    "prompt": "Le sulfure d'hydrogène noircit le papier imbibé de :",
    "options": [
+    "acétate de plomb",
     "chlorure de sodium",
     "nitrate d'argent",
-    "sulfate de cuivre",
-    "acétate de plomb"
+    "sulfate de cuivre"
    ],
    "answer": "acétate de plomb",
    "generated": true,
@@ -2393,9 +2393,9 @@
    "prompt": "Le nitrate d'argent donne avec les ions sulfure un précipité :",
    "options": [
     "blanc",
-    "noir",
     "jaune",
-    "rouge"
+    "rouge",
+    "noir"
    ],
    "answer": "noir",
    "generated": true,
@@ -2410,8 +2410,8 @@
    "options": [
     "le chlore",
     "le brome",
-    "le dioxyde de soufre",
-    "le dioxyde d'azote"
+    "le dioxyde d'azote",
+    "le dioxyde de soufre"
    ],
    "answer": "le dioxyde d'azote",
    "generated": true,
@@ -2561,9 +2561,9 @@
    "prompt": "Le chlorure d'hydrogène donne avec l'ammoniac :",
    "options": [
     "des fumées noires",
+    "des fumées blanches",
     "des fumées vertes",
-    "aucune fumée",
-    "des fumées blanches"
+    "aucune fumée"
    ],
    "answer": "des fumées blanches",
    "generated": true,
@@ -2578,8 +2578,8 @@
    "options": [
     "jaune",
     "noir",
-    "blanc",
-    "brun"
+    "brun",
+    "blanc"
    ],
    "answer": "blanc",
    "generated": true,
@@ -2592,9 +2592,9 @@
    "format": "mcq",
    "prompt": "Le bromure d'argent est de couleur :",
    "options": [
-    "blanc jaunâtre",
     "noir",
     "rouge",
+    "blanc jaunâtre",
     "vert"
    ],
    "answer": "blanc jaunâtre",
@@ -2609,9 +2609,9 @@
    "prompt": "L'iodure d'argent est insoluble dans :",
    "options": [
     "l'eau",
+    "l'ammoniac",
     "l'acide nitrique",
-    "l'alcool",
-    "l'ammoniac"
+    "l'alcool"
    ],
    "answer": "l'ammoniac",
    "generated": true,
@@ -2626,8 +2626,8 @@
    "options": [
     "acétate",
     "dichromate",
-    "amidon",
-    "tournesol"
+    "tournesol",
+    "amidon"
    ],
    "answer": "amidon",
    "generated": true,
@@ -2726,8 +2726,8 @@
    "format": "mcq",
    "prompt": "Les cations du troisième groupe analytique sont précipités en hydroxydes par :",
    "options": [
-    "l'hydroxyde d'ammonium",
     "le carbonate d'ammonium",
+    "l'hydroxyde d'ammonium",
     "le chlorure de sodium",
     "l'acide sulfurique dilué"
    ],
@@ -2742,9 +2742,9 @@
    "format": "mcq",
    "prompt": "L'hydroxyde d'aluminium est un précipité :",
    "options": [
+    "blanc gélatineux",
     "brun rougeâtre",
     "noir",
-    "blanc gélatineux",
     "jaune"
    ],
    "answer": "blanc gélatineux",
@@ -2758,8 +2758,8 @@
    "format": "mcq",
    "prompt": "L'hydroxyde d'aluminium se dissout dans les acides dilués et dans :",
    "options": [
-    "la soude",
     "l'ammoniac",
+    "la soude",
     "l'eau",
     "l'alcool"
    ],
@@ -2774,10 +2774,10 @@
    "format": "mcq",
    "prompt": "L'hydroxyde de fer II est un précipité :",
    "options": [
-    "blanc verdâtre",
     "brun rougeâtre",
     "noir",
-    "bleu"
+    "bleu",
+    "blanc verdâtre"
    ],
    "answer": "blanc verdâtre",
    "generated": true,
@@ -2808,8 +2808,8 @@
    "options": [
     "jaune",
     "verte",
-    "violette",
-    "rouge brique"
+    "rouge brique",
+    "violette"
    ],
    "answer": "rouge brique",
    "generated": true,
@@ -2918,9 +2918,9 @@
    "format": "mcq",
    "prompt": "L'analyse volumétrique est basée sur la mesure des :",
    "options": [
+    "volumes",
     "masses",
     "couleurs",
-    "volumes",
     "densités"
    ],
    "answer": "volumes",
@@ -2982,8 +2982,8 @@
    "format": "mcq",
    "prompt": "L'indicateur utilisé avec le méthylorange est la :",
    "options": [
-    "soude",
     "phénolphtaléine",
+    "soude",
     "ammoniaque",
     "eau de chaux"
    ],
@@ -3088,8 +3088,8 @@
    "options": [
     "volume",
     "couleur",
-    "densité",
-    "masse"
+    "masse",
+    "densité"
    ],
    "answer": "masse",
    "generated": true,
@@ -3103,8 +3103,8 @@
    "prompt": "Les deux méthodes de séparation en gravimétrie sont la volatilisation et la :",
    "options": [
     "filtration",
-    "distillation",
     "précipitation",
+    "distillation",
     "sublimation"
    ],
    "answer": "précipitation",
@@ -3118,8 +3118,8 @@
    "format": "mcq",
    "prompt": "La masse molaire du chlorure de baryum est :",
    "options": [
-    "208 g",
     "233 g",
+    "208 g",
     "137 g",
     "172 g"
    ],
@@ -3134,9 +3134,9 @@
    "format": "mcq",
    "prompt": "La masse molaire du sulfate de baryum est :",
    "options": [
-    "233 g",
     "208 g",
     "137 g",
+    "233 g",
     "172 g"
    ],
    "answer": "233 g",
@@ -3223,8 +3223,8 @@
    "prompt": "Un gaz qui trouble l'eau de chaux indique l'anion :",
    "options": [
     "sulfate",
-    "carbonate",
     "chlorure",
+    "carbonate",
     "nitrate"
    ],
    "answer": "carbonate",
@@ -3238,10 +3238,10 @@
    "format": "mcq",
    "prompt": "Un précipité blanc avec le nitrate d'argent soluble dans l'ammoniac indique :",
    "options": [
+    "le chlorure",
     "le bromure",
     "l'iodure",
-    "le sulfure",
-    "le chlorure"
+    "le sulfure"
    ],
    "answer": "le chlorure",
    "generated": true,
@@ -3254,8 +3254,8 @@
    "format": "mcq",
    "prompt": "Un précipité jaune avec le nitrate d'argent insoluble dans l'ammoniac indique :",
    "options": [
-    "l'iodure",
     "le chlorure",
+    "l'iodure",
     "le bromure",
     "le sulfate"
    ],
@@ -3271,9 +3271,9 @@
    "prompt": "Un précipité brun rougeâtre avec la soude indique le cation :",
    "options": [
     "aluminium",
+    "fer III",
     "calcium",
-    "zinc",
-    "fer III"
+    "zinc"
    ],
    "answer": "fer III",
    "generated": true,
@@ -3338,8 +3338,8 @@
    "format": "mcq",
    "prompt": "Le système en équilibre est apparemment stationnaire mais en réalité il est :",
    "options": [
-    "statique",
     "dynamique",
+    "statique",
     "gelé",
     "irréversible"
    ],
@@ -3354,9 +3354,9 @@
    "format": "mcq",
    "prompt": "Dans un récipient fermé, l'équilibre est atteint quand la vitesse d'évaporation égale la vitesse de :",
    "options": [
-    "condensation",
     "dissolution",
     "sublimation",
+    "condensation",
     "diffusion"
    ],
    "answer": "condensation",
@@ -3387,9 +3387,9 @@
    "prompt": "L'équilibre chimique est atteint quand la vitesse de la réaction directe égale celle de la réaction :",
    "options": [
     "secondaire",
-    "inverse",
     "de dissolution",
-    "de combustion"
+    "de combustion",
+    "inverse"
    ],
    "answer": "inverse",
    "generated": true,
@@ -3530,9 +3530,9 @@
    "format": "mcq",
    "prompt": "La vitesse d'une réaction augmente avec la température parce que le nombre de molécules activées :",
    "options": [
-    "augmente",
     "diminue",
     "reste constant",
+    "augmente",
     "devient nul"
    ],
    "answer": "augmente",
@@ -3548,8 +3548,8 @@
    "options": [
     "masse",
     "densité",
-    "pureté",
-    "surface de contact"
+    "surface de contact",
+    "pureté"
    ],
    "answer": "surface de contact",
    "generated": true,
@@ -3562,10 +3562,10 @@
    "format": "mcq",
    "prompt": "La loi d'action de masse a été établie par :",
    "options": [
-    "Waage et Guldberg",
     "Le Chatelier",
     "Faraday",
-    "Arrhenius"
+    "Arrhenius",
+    "Waage et Guldberg"
    ],
    "answer": "Waage et Guldberg",
    "generated": true,
@@ -3595,8 +3595,8 @@
    "prompt": "Une valeur de Kc très faible signifie que la réaction se déroule :",
    "options": [
     "presque totalement",
-    "sans réactifs",
     "peu vers les produits",
+    "sans réactifs",
     "instantanément"
    ],
    "answer": "peu vers les produits",
@@ -3682,9 +3682,9 @@
    "format": "mcq",
    "prompt": "L'énergie minimale nécessaire pour qu'une réaction se produise est l'énergie d' :",
    "options": [
-    "activation",
     "ionisation",
     "liaison",
+    "activation",
     "réseau"
    ],
    "answer": "activation",
@@ -3700,8 +3700,8 @@
    "options": [
     "plus élevée",
     "égale",
-    "nulle",
-    "plus faible"
+    "plus faible",
+    "nulle"
    ],
    "answer": "plus faible",
    "generated": true,
@@ -3731,8 +3731,8 @@
    "prompt": "La loi prévoyant l'effet de la concentration, de la température et de la pression sur l'équilibre est celle de :",
    "options": [
     "Arrhenius",
-    "Le Chatelier",
     "Faraday",
+    "Le Chatelier",
     "Waage"
    ],
    "answer": "Le Chatelier",
@@ -3842,10 +3842,10 @@
    "format": "mcq",
    "prompt": "Le chlorure de sodium se dissout dans l'eau et conduit le courant car il :",
    "options": [
+    "s'ionise complètement",
     "s'ionise partiellement",
     "ne s'ionise pas",
-    "s'évapore",
-    "s'ionise complètement"
+    "s'évapore"
    ],
    "answer": "s'ionise complètement",
    "generated": true,
@@ -3875,9 +3875,9 @@
    "prompt": "Le chlorure d'hydrogène dans l'eau s'ionise à environ :",
    "options": [
     "1%",
-    "100%",
     "10%",
-    "50%"
+    "50%",
+    "100%"
    ],
    "answer": "100%",
    "generated": true,
@@ -3906,8 +3906,8 @@
    "format": "mcq",
    "prompt": "En diluant l'acide acétique, l'éclat de la lampe :",
    "options": [
-    "diminue",
     "augmente",
+    "diminue",
     "ne change pas",
     "s'éteint"
    ],
@@ -3939,8 +3939,8 @@
    "prompt": "La forme simplifiée de la loi d'Ostwald est :",
    "options": [
     "Ka = aC²",
-    "Ka = a²C",
     "Ka = a/C",
+    "Ka = a²C",
     "Ka = C/a²"
    ],
    "answer": "Ka = a²C",
@@ -4022,8 +4022,8 @@
    "options": [
     "C multiplié par Ka",
     "C divisé par Ka",
-    "Ka divisé par C",
-    "la racine carrée de C multiplié par Ka"
+    "la racine carrée de C multiplié par Ka",
+    "Ka divisé par C"
    ],
    "answer": "la racine carrée de C multiplié par Ka",
    "generated": true,
@@ -4053,8 +4053,8 @@
    "prompt": "Le pH est le logarithme négatif de la concentration en ions :",
    "options": [
     "hydroxyde",
-    "hydrogène",
     "sodium",
+    "hydrogène",
     "chlorure"
    ],
    "answer": "hydrogène",
@@ -4084,8 +4084,8 @@
    "format": "mcq",
    "prompt": "Une solution de pH 5 a un pOH de :",
    "options": [
-    "9",
     "5",
+    "9",
     "7",
     "14"
    ],
@@ -4101,8 +4101,8 @@
    "prompt": "Une solution basique a un pH :",
    "options": [
     "inférieur à 7",
-    "égal à 7",
     "supérieur à 7",
+    "égal à 7",
     "égal à zéro"
    ],
    "answer": "supérieur à 7",
@@ -4203,8 +4203,8 @@
    "prompt": "Une solution saturée est en équilibre avec le solide non dissous :",
    "options": [
     "statique",
-    "instable",
     "dynamique",
+    "instable",
     "déplacé"
    ],
    "answer": "dynamique",
@@ -4218,8 +4218,8 @@
    "format": "mcq",
    "prompt": "La solubilité du nitrate de potassium à 20°C est :",
    "options": [
-    "63,2 g/100 ml",
     "31,6 g/100 ml",
+    "63,2 g/100 ml",
     "1,6 g/100 ml",
     "0,0016 g/100 ml"
    ],
@@ -4252,8 +4252,8 @@
    "options": [
     "[Pb²⁺][Br⁻]",
     "[Pb²⁺]²[Br⁻]",
-    "[Pb²⁺][Br⁻]²",
-    "[PbBr₂]"
+    "[PbBr₂]",
+    "[Pb²⁺][Br⁻]²"
    ],
    "answer": "[Pb²⁺][Br⁻]²",
    "generated": true,
@@ -4338,10 +4338,10 @@
    "format": "mcq",
    "prompt": "Dans une réaction exothermique, l'élévation de la température déplace l'équilibre :",
    "options": [
-    "vers la gauche",
     "vers la droite",
     "sans changement",
-    "vers les produits"
+    "vers les produits",
+    "vers la gauche"
    ],
    "answer": "vers la gauche",
    "generated": true,
@@ -4354,8 +4354,8 @@
    "format": "mcq",
    "prompt": "L'ajout d'un réactif déplace l'équilibre :",
    "options": [
-    "vers les réactifs",
     "vers les produits",
+    "vers les réactifs",
     "sans changement",
     "vers le catalyseur"
    ],
@@ -4370,9 +4370,9 @@
    "format": "mcq",
    "prompt": "L'élimination d'un produit déplace l'équilibre :",
    "options": [
+    "vers les produits",
     "vers les réactifs",
     "sans changement",
-    "vers les produits",
     "vers le catalyseur"
    ],
    "answer": "vers les produits",
@@ -4434,10 +4434,10 @@
    "format": "mcq",
    "prompt": "L'électrochimie étudie la conversion entre l'énergie chimique et l'énergie :",
    "options": [
+    "électrique",
     "nucléaire",
     "sonore",
-    "mécanique",
-    "électrique"
+    "mécanique"
    ],
    "answer": "électrique",
    "generated": true,
@@ -4451,8 +4451,8 @@
    "prompt": "Quand on plonge une lame de zinc dans une solution bleue de sulfate de cuivre, le métal déposé est :",
    "options": [
     "le zinc",
-    "l'hydrogène",
     "le cuivre",
+    "l'hydrogène",
     "l'oxygène"
    ],
    "answer": "le cuivre",
@@ -4468,8 +4468,8 @@
    "options": [
     "Cu²⁺ plus 2e⁻ donne Cu",
     "Zn²⁺ plus 2e⁻ donne Zn",
-    "Zn donne Zn²⁺ plus 2e⁻",
-    "Cu donne Cu²⁺ plus 2e⁻"
+    "Cu donne Cu²⁺ plus 2e⁻",
+    "Zn donne Zn²⁺ plus 2e⁻"
    ],
    "answer": "Zn donne Zn²⁺ plus 2e⁻",
    "generated": true,
@@ -4483,9 +4483,9 @@
    "prompt": "Une pile galvanique est constituée de deux demi-piles reliées par un :",
    "options": [
     "tube de verre",
+    "pont salin",
     "fil de fer",
-    "bouchon",
-    "pont salin"
+    "bouchon"
    ],
    "answer": "pont salin",
    "generated": true,
@@ -4514,10 +4514,10 @@
    "format": "mcq",
    "prompt": "Dans la pile Daniell, la lame de zinc est le pôle :",
    "options": [
-    "négatif",
     "positif",
     "neutre",
-    "variable"
+    "variable",
+    "négatif"
    ],
    "answer": "négatif",
    "generated": true,
@@ -4547,8 +4547,8 @@
    "prompt": "Une pile électrolytique utilise une énergie électrique externe pour une réaction :",
    "options": [
     "spontanée",
-    "non spontanée",
     "instantanée",
+    "non spontanée",
     "réversible"
    ],
    "answer": "non spontanée",
@@ -4640,8 +4640,8 @@
    "options": [
     "ionisation",
     "liaison",
-    "fusion",
-    "oxydation"
+    "oxydation",
+    "fusion"
    ],
    "answer": "oxydation",
    "generated": true,
@@ -4654,8 +4654,8 @@
    "format": "mcq",
    "prompt": "Le potentiel de l'électrode standard à hydrogène est :",
    "options": [
-    "zéro",
     "un volt",
+    "zéro",
     "moins un volt",
     "quatorze volts"
    ],
@@ -4670,9 +4670,9 @@
    "format": "mcq",
    "prompt": "Les éléments en tête de série sont de bons :",
    "options": [
-    "réducteurs",
     "oxydants",
     "catalyseurs",
+    "réducteurs",
     "isolants"
    ],
    "answer": "réducteurs",
@@ -4686,10 +4686,10 @@
    "format": "mcq",
    "prompt": "Les éléments en fin de série sont de bons :",
    "options": [
-    "oxydants",
     "réducteurs",
     "solvants",
-    "combustibles"
+    "combustibles",
+    "oxydants"
    ],
    "answer": "oxydants",
    "generated": true,
@@ -4703,9 +4703,9 @@
    "prompt": "Les métaux situés avant l'hydrogène déplacent les ions hydrogène en donnant :",
    "options": [
     "du dioxygène",
-    "du dihydrogène",
     "de l'eau",
-    "du chlore"
+    "du chlore",
+    "du dihydrogène"
    ],
    "answer": "du dihydrogène",
    "generated": true,
@@ -4780,10 +4780,10 @@
    "format": "mcq",
    "prompt": "Les piles galvaniques se divisent en piles primaires et piles :",
    "options": [
+    "secondaires",
     "solaires",
     "thermiques",
-    "nucléaires",
-    "secondaires"
+    "nucléaires"
    ],
    "answer": "secondaires",
    "generated": true,
@@ -4796,8 +4796,8 @@
    "format": "mcq",
    "prompt": "La force électromotrice de la pile au mercure est :",
    "options": [
-    "1,35 volt",
     "1,23 volt",
+    "1,35 volt",
     "2 volts",
     "12 volts"
    ],
@@ -4813,8 +4813,8 @@
    "prompt": "La pile à combustible est préférée dans les vaisseaux spatiaux car son combustible sert aussi à :",
    "options": [
     "chauffer la cabine",
-    "lancer les fusées",
     "produire de l'eau douce",
+    "lancer les fusées",
     "refroidir les moteurs"
    ],
    "answer": "lancer les fusées",
@@ -4828,10 +4828,10 @@
    "format": "mcq",
    "prompt": "La batterie au plomb comprend six éléments montés en :",
    "options": [
-    "série",
     "parallèle",
     "triangle",
-    "étoile"
+    "étoile",
+    "série"
    ],
    "answer": "série",
    "generated": true,
@@ -4845,9 +4845,9 @@
    "prompt": "Chaque élément de la batterie au plomb donne une force électromotrice de :",
    "options": [
     "1,2 volt",
+    "2 volts",
     "6 volts",
-    "12 volts",
-    "2 volts"
+    "12 volts"
    ],
    "answer": "2 volts",
    "generated": true,
@@ -4860,8 +4860,8 @@
    "format": "mcq",
    "prompt": "L'électrolyte de la batterie au plomb est l'acide :",
    "options": [
-    "sulfurique dilué",
     "chlorhydrique",
+    "sulfurique dilué",
     "nitrique",
     "acétique"
    ],
@@ -4958,9 +4958,9 @@
    "format": "mcq",
    "prompt": "Les tuyaux de fer enterrés sont protégés en les reliant à un métal plus actif comme le :",
    "options": [
+    "magnésium",
     "cuivre",
     "argent",
-    "magnésium",
     "or"
    ],
    "answer": "magnésium",
@@ -4975,9 +4975,9 @@
    "prompt": "Le métal plus actif utilisé pour protéger le fer est appelé électrode :",
    "options": [
     "inerte",
+    "sacrificielle",
     "de référence",
-    "de mesure",
-    "sacrificielle"
+    "de mesure"
    ],
    "answer": "sacrificielle",
    "generated": true,
@@ -4991,8 +4991,8 @@
    "prompt": "Dans une cellule électrolytique, l'énergie électrique est convertie en énergie :",
    "options": [
     "lumineuse",
-    "chimique",
     "mécanique",
+    "chimique",
     "nucléaire"
    ],
    "answer": "chimique",
@@ -5022,10 +5022,10 @@
    "format": "mcq",
    "prompt": "L'électrolyse est la décomposition chimique d'une substance par :",
    "options": [
-    "le courant électrique",
     "le chauffage",
     "le refroidissement",
-    "un catalyseur"
+    "un catalyseur",
+    "le courant électrique"
    ],
    "answer": "le courant électrique",
    "generated": true,
@@ -5055,9 +5055,9 @@
    "prompt": "La deuxième loi de Faraday relie les masses aux masses :",
    "options": [
     "molaires",
+    "équivalentes",
     "atomiques",
-    "volumiques",
-    "équivalentes"
+    "volumiques"
    ],
    "answer": "équivalentes",
    "generated": true,
@@ -5152,8 +5152,8 @@
    "format": "mcq",
    "prompt": "Dans une pile galvanique, l'électrode où les électrons sont perdus est :",
    "options": [
-    "l'anode",
     "la cathode",
+    "l'anode",
     "le pont salin",
     "l'électrolyte"
    ],
@@ -5200,9 +5200,9 @@
    "format": "mcq",
    "prompt": "Une pile rechargeable est appelée pile :",
    "options": [
-    "secondaire",
     "primaire",
     "sèche",
+    "secondaire",
     "à combustible"
    ],
    "answer": "secondaire",
@@ -5265,8 +5265,8 @@
    "prompt": "En 1806, le savant qui a divisé les composés en organiques et inorganiques est :",
    "options": [
     "Wöhler",
-    "Faraday",
     "Berzelius",
+    "Faraday",
     "Lavoisier"
    ],
    "answer": "Berzelius",
@@ -5282,8 +5282,8 @@
    "options": [
     "électrique",
     "thermique",
-    "vitale",
-    "magnétique"
+    "magnétique",
+    "vitale"
    ],
    "answer": "vitale",
    "generated": true,
@@ -5297,8 +5297,8 @@
    "prompt": "La théorie de la force vitale a été détruite en 1828 par :",
    "options": [
     "Berzelius",
-    "Kekulé",
     "Wöhler",
+    "Kekulé",
     "Arrhenius"
    ],
    "answer": "Wöhler",
@@ -5312,10 +5312,10 @@
    "format": "mcq",
    "prompt": "Wöhler a préparé l'urée en chauffant du chlorure d'ammonium avec du :",
    "options": [
+    "cyanate d'argent",
     "nitrate d'argent",
     "chlorure de sodium",
-    "carbonate d'ammonium",
-    "cyanate d'argent"
+    "carbonate d'ammonium"
    ],
    "answer": "cyanate d'argent",
    "generated": true,
@@ -5329,8 +5329,8 @@
    "prompt": "La formule brute indique le nombre et la nature des atomes mais pas :",
    "options": [
     "le nombre d'atomes",
-    "la masse molaire",
     "les liaisons entre les atomes",
+    "la masse molaire",
     "la nature des atomes"
    ],
    "answer": "les liaisons entre les atomes",
@@ -5344,9 +5344,9 @@
    "format": "mcq",
    "prompt": "La valence du carbone dans les composés organiques est :",
    "options": [
+    "tétravalent",
     "monovalent",
     "divalent",
-    "tétravalent",
     "trivalent"
    ],
    "answer": "tétravalent",
@@ -5361,8 +5361,8 @@
    "prompt": "La valence de l'oxygène dans les composés organiques est :",
    "options": [
     "monovalent",
-    "trivalent",
     "divalent",
+    "trivalent",
     "tétravalent"
    ],
    "answer": "divalent",
@@ -5377,8 +5377,8 @@
    "prompt": "La valence de l'azote dans les composés organiques est :",
    "options": [
     "divalent",
-    "tétravalent",
     "trivalent",
+    "tétravalent",
     "monovalent"
    ],
    "answer": "trivalent",
@@ -5488,9 +5488,9 @@
    "format": "mcq",
    "prompt": "La formule générale des alcanes est :",
    "options": [
-    "CnH2n plus deux",
     "CnH2n",
     "CnH2n moins deux",
+    "CnH2n plus deux",
     "CnHn"
    ],
    "answer": "CnH2n plus deux",
@@ -5504,10 +5504,10 @@
    "format": "mcq",
    "prompt": "Le premier membre des alcanes est le :",
    "options": [
-    "méthane",
     "éthane",
     "propane",
-    "butane"
+    "butane",
+    "méthane"
    ],
    "answer": "méthane",
    "generated": true,
@@ -5521,8 +5521,8 @@
    "prompt": "Le méthane forme environ du gaz naturel :",
    "options": [
     "50%",
-    "70%",
     "93%",
+    "70%",
     "99%"
    ],
    "answer": "93%",
@@ -5537,8 +5537,8 @@
    "prompt": "Le méthane est préparé par distillation sèche de l'acétate de sodium anhydre avec :",
    "options": [
     "le chlorure de sodium",
-    "le carbonate de calcium",
     "la chaux sodée",
+    "le carbonate de calcium",
     "l'acide sulfurique"
    ],
    "answer": "la chaux sodée",
@@ -5554,8 +5554,8 @@
    "options": [
     "des liquides",
     "des solides",
-    "des gaz",
-    "des plasmas"
+    "des plasmas",
+    "des gaz"
    ],
    "answer": "des gaz",
    "generated": true,
@@ -5570,8 +5570,8 @@
    "options": [
     "gazeux",
     "solides",
-    "vapeurs",
-    "liquides"
+    "liquides",
+    "vapeurs"
    ],
    "answer": "liquides",
    "generated": true,
@@ -5667,9 +5667,9 @@
    "prompt": "Le nom usuel de l'éthène est :",
    "options": [
     "propylène",
-    "éthylène",
     "acétylène",
-    "méthane"
+    "méthane",
+    "éthylène"
    ],
    "answer": "éthylène",
    "generated": true,
@@ -5682,10 +5682,10 @@
    "format": "mcq",
    "prompt": "L'éthène est préparé par déshydratation de l'alcool éthylique par :",
    "options": [
+    "l'acide sulfurique concentré à chaud",
     "l'acide chlorhydrique dilué",
     "la soude",
-    "l'eau",
-    "l'acide sulfurique concentré à chaud"
+    "l'eau"
    ],
    "answer": "l'acide sulfurique concentré à chaud",
    "generated": true,
@@ -5698,9 +5698,9 @@
    "format": "mcq",
    "prompt": "La température de préparation de l'éthène à partir de l'éthanol est :",
    "options": [
-    "180°C",
     "50°C",
     "100°C",
+    "180°C",
     "500°C"
    ],
    "answer": "180°C",
@@ -5732,8 +5732,8 @@
    "options": [
     "la substitution",
     "l'élimination",
-    "l'addition",
-    "la combustion"
+    "la combustion",
+    "l'addition"
    ],
    "answer": "l'addition",
    "generated": true,
@@ -5746,10 +5746,10 @@
    "format": "mcq",
    "prompt": "L'addition de HBr à l'éthène donne :",
    "options": [
+    "le bromoéthane",
     "le dibromoéthane",
     "l'éthanol",
-    "l'acide acétique",
-    "le bromoéthane"
+    "l'acide acétique"
    ],
    "answer": "le bromoéthane",
    "generated": true,
@@ -5762,9 +5762,9 @@
    "format": "mcq",
    "prompt": "L'hydratation de l'éthène donne :",
    "options": [
-    "l'alcool éthylique",
     "l'acide acétique",
     "l'éthane",
+    "l'alcool éthylique",
     "le sulfate d'éthyle"
    ],
    "answer": "l'alcool éthylique",
@@ -5845,9 +5845,9 @@
    "prompt": "Le PVC est obtenu par polymérisation du :",
    "options": [
     "tétrafluoroéthène",
-    "chloroéthène",
     "styrène",
-    "éthène"
+    "éthène",
+    "chloroéthène"
    ],
    "answer": "chloroéthène",
    "generated": true,
@@ -5861,8 +5861,8 @@
    "prompt": "Les alcynes contiennent au moins une liaison :",
    "options": [
     "double",
-    "triple",
     "simple",
+    "triple",
     "ionique"
    ],
    "answer": "triple",
@@ -5876,10 +5876,10 @@
    "format": "mcq",
    "prompt": "Le premier membre des alcynes est l' :",
    "options": [
+    "éthyne",
     "éthène",
     "éthane",
-    "propène",
-    "éthyne"
+    "propène"
    ],
    "answer": "éthyne",
    "generated": true,
@@ -5892,10 +5892,10 @@
    "format": "mcq",
    "prompt": "L'éthyne est préparé au laboratoire par action de l'eau sur le :",
    "options": [
-    "carbure de calcium",
     "chlorure de sodium",
     "carbonate de calcium",
-    "sulfate de cuivre"
+    "sulfate de cuivre",
+    "carbure de calcium"
    ],
    "answer": "carbure de calcium",
    "generated": true,
@@ -5908,10 +5908,10 @@
    "format": "mcq",
    "prompt": "La flamme oxyacétylénique atteint environ :",
    "options": [
+    "3000°C",
     "500°C",
     "1000°C",
-    "1500°C",
-    "3000°C"
+    "1500°C"
    ],
    "answer": "3000°C",
    "generated": true,
@@ -5924,8 +5924,8 @@
    "format": "mcq",
    "prompt": "L'hydratation de l'éthyne donne l' :",
    "options": [
-    "éthanal",
     "éthanol",
+    "éthanal",
     "acide acétique",
     "éthène"
    ],
@@ -5996,8 +5996,8 @@
    "format": "mcq",
    "prompt": "Le nom d'un benzène monosubstitué dérive du groupe fixé suivi du mot :",
    "options": [
-    "phénol",
     "benzène",
+    "phénol",
     "toluène",
     "phényle"
    ],
@@ -6013,9 +6013,9 @@
    "prompt": "Le radical obtenu en enlevant un atome d'hydrogène du benzène est le radical :",
    "options": [
     "benzyle",
+    "phényle",
     "méthyle",
-    "éthyle",
-    "phényle"
+    "éthyle"
    ],
    "answer": "phényle",
    "generated": true,
@@ -6045,8 +6045,8 @@
    "prompt": "Les groupes qui orientent en méta sont les groupes aldéhyde, cétone, carboxyle et :",
    "options": [
     "hydroxyle",
-    "nitro",
     "amino",
+    "nitro",
     "alkyle"
    ],
    "answer": "nitro",
@@ -6060,10 +6060,10 @@
    "format": "mcq",
    "prompt": "Le benzène bout à :",
    "options": [
+    "80°C",
     "0°C",
     "180°C",
-    "280°C",
-    "80°C"
+    "280°C"
    ],
    "answer": "80°C",
    "generated": true,
@@ -6094,8 +6094,8 @@
    "options": [
     "élimination",
     "polymérisation",
-    "substitution",
-    "oxydation seulement"
+    "oxydation seulement",
+    "substitution"
    ],
    "answer": "substitution",
    "generated": true,
@@ -6109,8 +6109,8 @@
    "prompt": "La formule moléculaire du benzène est :",
    "options": [
     "C6H12",
-    "C6H6",
     "C6H14",
+    "C6H6",
     "C6H10"
    ],
    "answer": "C6H6",
@@ -6216,8 +6216,8 @@
    "format": "mcq",
    "prompt": "Si le groupe hydroxyle est fixé à un groupe alkyle, le composé est un :",
    "options": [
-    "phénol",
     "alcool",
+    "phénol",
     "éther",
     "aldéhyde"
    ],
@@ -6234,8 +6234,8 @@
    "options": [
     "al",
     "one",
-    "ol",
-    "oïque"
+    "oïque",
+    "ol"
    ],
    "answer": "ol",
    "generated": true,
@@ -6249,8 +6249,8 @@
    "prompt": "L'éthylène glycol est un alcool :",
    "options": [
     "monohydrique",
-    "dihydrique",
     "trihydrique",
+    "dihydrique",
     "aromatique"
    ],
    "answer": "dihydrique",
@@ -6265,8 +6265,8 @@
    "prompt": "Le glycérol est un alcool :",
    "options": [
     "dihydrique",
-    "trihydrique",
     "monohydrique",
+    "trihydrique",
     "aromatique"
    ],
    "answer": "trihydrique",
@@ -6280,8 +6280,8 @@
    "format": "mcq",
    "prompt": "Les alcools secondaires donnent par oxydation :",
    "options": [
-    "des cétones",
     "des aldéhydes",
+    "des cétones",
     "des acides",
     "des éthers"
    ],
@@ -6372,8 +6372,8 @@
    "format": "mcq",
    "prompt": "Le phénol réagit avec l'acide nitrique concentré pour donner le trinitrophénol appelé :",
    "options": [
-    "acide benzoïque",
     "acide picrique",
+    "acide benzoïque",
     "acide oxalique",
     "acide sulfurique"
    ],
@@ -6390,8 +6390,8 @@
    "options": [
     "nylon",
     "polyéthylène",
-    "bakélite",
-    "PVC"
+    "PVC",
+    "bakélite"
    ],
    "answer": "bakélite",
    "generated": true,
@@ -6420,10 +6420,10 @@
    "format": "mcq",
    "prompt": "Les acides carboxyliques sont des acides :",
    "options": [
-    "faibles",
     "forts",
     "neutres",
-    "basiques"
+    "basiques",
+    "faibles"
    ],
    "answer": "faibles",
    "generated": true,
@@ -6436,9 +6436,9 @@
    "format": "mcq",
    "prompt": "L'acide ascorbique est la vitamine :",
    "options": [
+    "C",
     "A",
     "B",
-    "C",
     "D"
    ],
    "answer": "C",
@@ -6453,9 +6453,9 @@
    "prompt": "La saponification d'un ester par la soude donne un sel et un :",
    "options": [
     "acide",
-    "alcool",
     "aldéhyde",
-    "éther"
+    "éther",
+    "alcool"
    ],
    "answer": "alcool",
    "generated": true,
@@ -6583,178 +6583,3914 @@
    "generated": true,
    "sourcePage": 186,
    "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#470",
+   "lessonId": "g|sec-3|chemistry|fr|33",
+   "format": "mcq",
+   "prompt": "La formule brute C6H6 correspond au :",
+   "options": [
+    "hexane",
+    "hexène",
+    "benzène",
+    "cyclohexane"
+   ],
+   "answer": "benzène",
+   "generated": true,
+   "sourcePage": 186,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#471",
+   "lessonId": "g|sec-3|chemistry|fr|33",
+   "format": "mcq",
+   "prompt": "Le composé CH3CH2OH est l' :",
+   "options": [
+    "éthanal",
+    "acide éthanoïque",
+    "éthène",
+    "éthanol"
+   ],
+   "answer": "éthanol",
+   "generated": true,
+   "sourcePage": 186,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#472",
+   "lessonId": "g|sec-3|chemistry|fr|33",
+   "format": "mcq",
+   "prompt": "Le composé CH3COOH est l' :",
+   "options": [
+    "éthanol",
+    "éthanal",
+    "acétate d'éthyle",
+    "acide éthanoïque"
+   ],
+   "answer": "acide éthanoïque",
+   "generated": true,
+   "sourcePage": 186,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#473",
+   "lessonId": "g|sec-3|chemistry|fr|33",
+   "format": "mcq",
+   "prompt": "Un composé de formule CnH2n moins deux peut être un :",
+   "options": [
+    "alcane",
+    "alcène",
+    "alcool saturé",
+    "alcyne"
+   ],
+   "answer": "alcyne",
+   "generated": true,
+   "sourcePage": 186,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#474",
+   "lessonId": "g|sec-3|chemistry|fr|33",
+   "format": "mcq",
+   "prompt": "Le composé CH3COOH est l'acide éthanoïque.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 186,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#475",
+   "lessonId": "g|sec-3|chemistry|fr|33",
+   "format": "mcq",
+   "prompt": "Un alcyne a pour formule générale CnH2n.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 186,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#476",
+   "lessonId": "g|sec-3|chemistry|fr|33",
+   "format": "blank",
+   "prompt": "Un composé de formule CnH2n moins deux est un ______ .",
+   "answer": "alcyne",
+   "generated": true,
+   "sourcePage": 186,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#477",
+   "lessonId": "g|sec-3|chemistry|fr|20",
+   "format": "mcq",
+   "prompt": "Le quotient réactionnel Q comparé à Kc permet de prévoir :",
+   "options": [
+    "le sens d'évolution",
+    "la masse molaire",
+    "la densité",
+    "la couleur"
+   ],
+   "answer": "le sens d'évolution",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#478",
+   "lessonId": "g|sec-3|chemistry|fr|20",
+   "format": "mcq",
+   "prompt": "Si Q est inférieur à Kc, la réaction évolue vers :",
+   "options": [
+    "la gauche",
+    "l'arrêt",
+    "la décomposition",
+    "la droite"
+   ],
+   "answer": "la droite",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#479",
+   "lessonId": "g|sec-3|chemistry|fr|20",
+   "format": "mcq",
+   "prompt": "Si Q est supérieur à Kc, la réaction évolue vers :",
+   "options": [
+    "la gauche",
+    "la droite",
+    "l'arrêt",
+    "l'explosion"
+   ],
+   "answer": "la gauche",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#480",
+   "lessonId": "g|sec-3|chemistry|fr|20",
+   "format": "mcq",
+   "prompt": "Si Q est égal à Kc le système est à l'équilibre.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#481",
+   "lessonId": "g|sec-3|chemistry|fr|20",
+   "format": "mcq",
+   "prompt": "Si Q est inférieur à Kc la réaction évolue vers la gauche.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#482",
+   "lessonId": "g|sec-3|chemistry|fr|13",
+   "format": "mcq",
+   "prompt": "Un précipité blanc avec le chlorure de baryum insoluble dans les acides indique :",
+   "options": [
+    "le chlorure",
+    "le carbonate",
+    "le sulfate",
+    "le nitrate"
+   ],
+   "answer": "le sulfate",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#483",
+   "lessonId": "g|sec-3|chemistry|fr|13",
+   "format": "mcq",
+   "prompt": "Un cation donnant un précipité blanc avec la soude soluble en excès est :",
+   "options": [
+    "le fer III",
+    "le calcium",
+    "le zinc",
+    "le cuivre"
+   ],
+   "answer": "le zinc",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#484",
+   "lessonId": "g|sec-3|chemistry|fr|13",
+   "format": "mcq",
+   "prompt": "Le sulfate de baryum est insoluble dans :",
+   "options": [
+    "l'eau de chaux",
+    "les acides dilués",
+    "l'ammoniac",
+    "l'alcool"
+   ],
+   "answer": "les acides dilués",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#485",
+   "lessonId": "g|sec-3|chemistry|fr|13",
+   "format": "mcq",
+   "prompt": "Le nitrate d'argent détecte les ions sulfate.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#486",
+   "lessonId": "g|sec-3|chemistry|fr|13",
+   "format": "blank",
+   "prompt": "Un précipité blanc avec le chlorure de baryum indique le sulfate de ______ .",
+   "answer": "baryum",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#487",
+   "lessonId": "g|sec-3|chemistry|fr|13",
+   "format": "blank",
+   "prompt": "Un précipité blanc soluble en excès de soude indique le cation ______ .",
+   "answer": "zinc",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#488",
+   "lessonId": "g|sec-3|chemistry|fr|2",
+   "format": "mcq",
+   "prompt": "Le zinc forme le laiton lorsqu'il est allié au :",
+   "options": [
+    "fer",
+    "cuivre",
+    "plomb",
+    "étain"
+   ],
+   "answer": "cuivre",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#489",
+   "lessonId": "g|sec-3|chemistry|fr|2",
+   "format": "mcq",
+   "prompt": "Le cadmium est utilisé dans les piles :",
+   "options": [
+    "au plomb",
+    "au lithium",
+    "zinc-carbone",
+    "nickel-cadmium"
+   ],
+   "answer": "nickel-cadmium",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#490",
+   "lessonId": "g|sec-3|chemistry|fr|2",
+   "format": "mcq",
+   "prompt": "Le mercure est utilisé dans les :",
+   "options": [
+    "piles à combustible",
+    "piles au mercure",
+    "batteries de voiture",
+    "piles solaires"
+   ],
+   "answer": "piles au mercure",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#491",
+   "lessonId": "g|sec-3|chemistry|fr|2",
+   "format": "mcq",
+   "prompt": "Le zinc a dix électrons dans le sous-niveau 3d à l'état atomique.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#492",
+   "lessonId": "g|sec-3|chemistry|fr|2",
+   "format": "mcq",
+   "prompt": "Le cadmium est un élément de transition.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#493",
+   "lessonId": "g|sec-3|chemistry|fr|2",
+   "format": "blank",
+   "prompt": "Le zinc est utilisé pour ______ le fer contre la rouille.",
+   "answer": "protéger",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#494",
+   "lessonId": "g|sec-3|chemistry|fr|2",
+   "format": "blank",
+   "prompt": "Le cadmium sert dans les piles nickel-______ .",
+   "answer": "cadmium",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#495",
+   "lessonId": "g|sec-3|chemistry|fr|25",
+   "format": "mcq",
+   "prompt": "Dans l'électrolyse, les cations se déplacent vers :",
+   "options": [
+    "l'anode",
+    "la cathode",
+    "le pont salin",
+    "le fil"
+   ],
+   "answer": "la cathode",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#496",
+   "lessonId": "g|sec-3|chemistry|fr|25",
+   "format": "mcq",
+   "prompt": "La corrosion du fer est accélérée par :",
+   "options": [
+    "l'air humide",
+    "l'air sec",
+    "le vide",
+    "l'azote"
+   ],
+   "answer": "l'air humide",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#497",
+   "lessonId": "g|sec-3|chemistry|fr|25",
+   "format": "mcq",
+   "prompt": "La protection cathodique du fer utilise un métal :",
+   "options": [
+    "plus actif que le fer",
+    "moins actif",
+    "inerte",
+    "identique"
+   ],
+   "answer": "plus actif que le fer",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#498",
+   "lessonId": "g|sec-3|chemistry|fr|25",
+   "format": "mcq",
+   "prompt": "L'air humide accélère la corrosion du fer.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#499",
+   "lessonId": "g|sec-3|chemistry|fr|25",
+   "format": "mcq",
+   "prompt": "Un métal moins actif que le fer le protège par protection cathodique.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#500",
+   "lessonId": "g|sec-3|chemistry|fr|25",
+   "format": "blank",
+   "prompt": "Dans l'électrolyse les cations vont vers la ______ .",
+   "answer": "cathode",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#501",
+   "lessonId": "g|sec-3|chemistry|fr|25",
+   "format": "blank",
+   "prompt": "La corrosion du fer est accélérée par l'air ______ .",
+   "answer": "humide",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#502",
+   "lessonId": "g|sec-3|chemistry|fr|25",
+   "format": "blank",
+   "prompt": "La protection du fer par un métal plus actif est la protection ______ .",
+   "answer": "cathodique",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#503",
+   "lessonId": "g|sec-3|chemistry|fr|19",
+   "format": "mcq",
+   "prompt": "Le Ksp d'un sel peu soluble augmente avec :",
+   "options": [
+    "la température",
+    "la pression",
+    "le volume",
+    "la couleur"
+   ],
+   "answer": "la température",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#504",
+   "lessonId": "g|sec-3|chemistry|fr|19",
+   "format": "mcq",
+   "prompt": "Pour un sel MX de solubilité s, le Ksp est égal à :",
+   "options": [
+    "s",
+    "deux s",
+    "s au cube",
+    "s au carré"
+   ],
+   "answer": "s au carré",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#505",
+   "lessonId": "g|sec-3|chemistry|fr|19",
+   "format": "mcq",
+   "prompt": "Un précipité se forme quand le produit ionique :",
+   "options": [
+    "dépasse Ksp",
+    "est inférieur à Ksp",
+    "est nul",
+    "est négatif"
+   ],
+   "answer": "dépasse Ksp",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#506",
+   "lessonId": "g|sec-3|chemistry|fr|19",
+   "format": "mcq",
+   "prompt": "Le Ksp d'un sel change avec sa concentration.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#507",
+   "lessonId": "g|sec-3|chemistry|fr|19",
+   "format": "mcq",
+   "prompt": "Pour un sel MX de solubilité s, Ksp égale s au carré.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#508",
+   "lessonId": "g|sec-3|chemistry|fr|19",
+   "format": "blank",
+   "prompt": "Pour un sel MX de solubilité s, Ksp égale ______ .",
+   "answer": "s²",
+   "generated": true,
+   "sourcePage": 80,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#509",
+   "lessonId": "g|sec-3|chemistry|fr|22",
+   "format": "mcq",
+   "prompt": "La série électrochimique permet de prévoir si une réaction est :",
+   "options": [
+    "réversible",
+    "spontanée",
+    "endothermique",
+    "catalytique"
+   ],
+   "answer": "spontanée",
+   "generated": true,
+   "sourcePage": 92,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#510",
+   "lessonId": "g|sec-3|chemistry|fr|22",
+   "format": "mcq",
+   "prompt": "Le cuivre ne dégage pas d'hydrogène avec les acides dilués car il est :",
+   "options": [
+    "au-dessus de l'hydrogène",
+    "au-dessous de l'hydrogène",
+    "à côté de l'hydrogène",
+    "dans le bloc f"
+   ],
+   "answer": "au-dessous de l'hydrogène",
+   "generated": true,
+   "sourcePage": 92,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#511",
+   "lessonId": "g|sec-3|chemistry|fr|22",
+   "format": "mcq",
+   "prompt": "Le zinc est au-dessus du cuivre et le déplace de sa solution.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 92,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#512",
+   "lessonId": "g|sec-3|chemistry|fr|22",
+   "format": "blank",
+   "prompt": "Le cuivre est ______ l'hydrogène dans la série électrochimique.",
+   "answer": "au-dessous de",
+   "generated": true,
+   "sourcePage": 92,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#513",
+   "lessonId": "g|sec-3|chemistry|fr|22",
+   "format": "blank",
+   "prompt": "Le zinc ______ le cuivre de sa solution saline.",
+   "answer": "déplace",
+   "generated": true,
+   "sourcePage": 92,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#514",
+   "lessonId": "g|sec-3|chemistry|fr|29",
+   "format": "mcq",
+   "prompt": "L'éthyne avec l'hydrogène en deux étapes donne d'abord l'éthène puis l' :",
+   "options": [
+    "éthanol",
+    "éthanal",
+    "acide acétique",
+    "éthane"
+   ],
+   "answer": "éthane",
+   "generated": true,
+   "sourcePage": 146,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#515",
+   "lessonId": "g|sec-3|chemistry|fr|29",
+   "format": "mcq",
+   "prompt": "La combustion de l'éthyne dans un excès d'oxygène donne du dioxyde de carbone et de l' :",
+   "options": [
+    "eau",
+    "hydrogène",
+    "azote",
+    "oxyde de carbone"
+   ],
+   "answer": "eau",
+   "generated": true,
+   "sourcePage": 146,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#516",
+   "lessonId": "g|sec-3|chemistry|fr|29",
+   "format": "mcq",
+   "prompt": "L'éthyne peut être hydrogéné en éthane en deux étapes.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 146,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#517",
+   "lessonId": "g|sec-3|chemistry|fr|29",
+   "format": "blank",
+   "prompt": "L'hydrogénation de l'éthyne en deux étapes donne l'éthène puis l'______ .",
+   "answer": "éthane",
+   "generated": true,
+   "sourcePage": 146,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#518",
+   "lessonId": "g|sec-3|chemistry|fr|0",
+   "format": "mcq",
+   "prompt": "Les éléments de transition se trouvent dans le bloc s du tableau périodique.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#519",
+   "lessonId": "g|sec-3|chemistry|fr|0",
+   "format": "mcq",
+   "prompt": "La première série de transition se termine par le cuivre.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 8,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#520",
+   "lessonId": "g|sec-3|chemistry|fr|1",
+   "format": "mcq",
+   "prompt": "Le chrome forme une couche poreuse qui laisse l'air atteindre le métal.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 10,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#521",
+   "lessonId": "g|sec-3|chemistry|fr|1",
+   "format": "mcq",
+   "prompt": "Le manganèse est utilisé pur parce qu'il est malléable.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 10,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#522",
+   "lessonId": "g|sec-3|chemistry|fr|1",
+   "format": "mcq",
+   "prompt": "Le sulfure de zinc sert dans les câbles électriques.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#523",
+   "lessonId": "g|sec-3|chemistry|fr|2",
+   "format": "mcq",
+   "prompt": "Le zinc possède un sous-niveau d partiellement rempli à l'état atomique.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#524",
+   "lessonId": "g|sec-3|chemistry|fr|3",
+   "format": "mcq",
+   "prompt": "Le rayon atomique de la première série de transition augmente fortement avec le numéro atomique.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#525",
+   "lessonId": "g|sec-3|chemistry|fr|3",
+   "format": "mcq",
+   "prompt": "Les substances paramagnétiques repoussent un champ magnétique externe.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 17,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#526",
+   "lessonId": "g|sec-3|chemistry|fr|4",
+   "format": "mcq",
+   "prompt": "Le fer est l'élément le plus abondant de la croûte terrestre.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 20,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#527",
+   "lessonId": "g|sec-3|chemistry|fr|4",
+   "format": "mcq",
+   "prompt": "Le frittage réduit l'oxyde de fer en fer métal.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#528",
+   "lessonId": "g|sec-3|chemistry|fr|5",
+   "format": "mcq",
+   "prompt": "Dans les alliages de substitution, de petits atomes occupent les espaces du réseau.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#529",
+   "lessonId": "g|sec-3|chemistry|fr|6",
+   "format": "mcq",
+   "prompt": "Le fer réagit avec le chlore pour donner le chlorure de fer II.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 25,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#530",
+   "lessonId": "g|sec-3|chemistry|fr|6",
+   "format": "mcq",
+   "prompt": "Fe3O4 réagit avec les acides concentrés à chaud en donnant seulement des sels de fer II.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#531",
+   "lessonId": "g|sec-3|chemistry|fr|7",
+   "format": "mcq",
+   "prompt": "L'analyse quantitative se fait avant l'analyse qualitative en pratique.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#532",
+   "lessonId": "g|sec-3|chemistry|fr|7",
+   "format": "mcq",
+   "prompt": "Les anions du premier groupe sont détectés par l'acide sulfurique concentré.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#533",
+   "lessonId": "g|sec-3|chemistry|fr|8",
+   "format": "mcq",
+   "prompt": "Le sulfure d'hydrogène fait virer le papier d'acétate de plomb au rouge.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 39,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#534",
+   "lessonId": "g|sec-3|chemistry|fr|8",
+   "format": "mcq",
+   "prompt": "Le dioxyde de carbone fait virer l'eau de chaux au bleu.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#535",
+   "lessonId": "g|sec-3|chemistry|fr|9",
+   "format": "mcq",
+   "prompt": "La vapeur de brome fait virer le papier d'amidon au bleu.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#536",
+   "lessonId": "g|sec-3|chemistry|fr|10",
+   "format": "mcq",
+   "prompt": "L'hydroxyde de fer III est soluble dans la soude en excès.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#537",
+   "lessonId": "g|sec-3|chemistry|fr|10",
+   "format": "mcq",
+   "prompt": "Le calcium donne une couleur jaune à la flamme.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#538",
+   "lessonId": "g|sec-3|chemistry|fr|11",
+   "format": "mcq",
+   "prompt": "Une pipette sert à verser la solution étalon contenue dans la burette.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#539",
+   "lessonId": "g|sec-3|chemistry|fr|11",
+   "format": "mcq",
+   "prompt": "Le point d'équivalence se détecte avec un thermomètre.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 46,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#540",
+   "lessonId": "g|sec-3|chemistry|fr|12",
+   "format": "mcq",
+   "prompt": "L'analyse gravimétrique mesure le volume du précipité.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#541",
+   "lessonId": "g|sec-3|chemistry|fr|13",
+   "format": "mcq",
+   "prompt": "Une vapeur brune avec l'acide sulfurique concentré indique un sulfate.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#542",
+   "lessonId": "g|sec-3|chemistry|fr|13",
+   "format": "mcq",
+   "prompt": "Une couleur rouge brique à la flamme indique le cation sodium.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 54,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#543",
+   "lessonId": "g|sec-3|chemistry|fr|14",
+   "format": "mcq",
+   "prompt": "L'estérification de l'acide acétique avec l'éthanol est une réaction complète.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#544",
+   "lessonId": "g|sec-3|chemistry|fr|15",
+   "format": "mcq",
+   "prompt": "L'augmentation de la surface de contact d'un solide diminue la vitesse de réaction.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#545",
+   "lessonId": "g|sec-3|chemistry|fr|15",
+   "format": "mcq",
+   "prompt": "Une valeur faible de Kc signifie que la réaction est presque complète.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 65,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#546",
+   "lessonId": "g|sec-3|chemistry|fr|16",
+   "format": "mcq",
+   "prompt": "Un catalyseur modifie la valeur de la constante d'équilibre.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#547",
+   "lessonId": "g|sec-3|chemistry|fr|17",
+   "format": "mcq",
+   "prompt": "L'acide acétique pur conduit fortement le courant électrique.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#548",
+   "lessonId": "g|sec-3|chemistry|fr|17",
+   "format": "mcq",
+   "prompt": "La dilution diminue le degré d'ionisation de l'acide acétique.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#549",
+   "lessonId": "g|sec-3|chemistry|fr|18",
+   "format": "mcq",
+   "prompt": "L'ammoniac est une base forte qui s'ionise complètement dans l'eau.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#550",
+   "lessonId": "g|sec-3|chemistry|fr|21",
+   "format": "mcq",
+   "prompt": "La cathode d'une pile galvanique est le pôle négatif.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 89,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#551",
+   "lessonId": "g|sec-3|chemistry|fr|22",
+   "format": "mcq",
+   "prompt": "Les éléments en fin de série électrochimique sont de bons réducteurs.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 92,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#552",
+   "lessonId": "g|sec-3|chemistry|fr|23",
+   "format": "mcq",
+   "prompt": "La pile au mercure a une force électromotrice de 1,23 volt.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#553",
+   "lessonId": "g|sec-3|chemistry|fr|24",
+   "format": "mcq",
+   "prompt": "Dans une cellule électrolytique, l'anode est reliée au pôle négatif de la pile.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 105,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#554",
+   "lessonId": "g|sec-3|chemistry|fr|26",
+   "format": "mcq",
+   "prompt": "Wöhler a soutenu la théorie de la force vitale par son expérience.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 121,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#555",
+   "lessonId": "g|sec-3|chemistry|fr|26",
+   "format": "mcq",
+   "prompt": "La formule brute montre les liaisons entre les atomes.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 124,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#556",
+   "lessonId": "g|sec-3|chemistry|fr|27",
+   "format": "mcq",
+   "prompt": "La numérotation de la chaîne commence par l'extrémité la plus éloignée de la ramification.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 130,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#557",
+   "lessonId": "g|sec-3|chemistry|fr|27",
+   "format": "mcq",
+   "prompt": "Le butane est plus volatil que le propane.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 133,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#558",
+   "lessonId": "g|sec-3|chemistry|fr|28",
+   "format": "mcq",
+   "prompt": "Les alcènes sont moins actifs que les alcanes.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 138,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#559",
+   "lessonId": "g|sec-3|chemistry|fr|29",
+   "format": "mcq",
+   "prompt": "Les alcynes contiennent au moins une liaison double.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 144,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#560",
+   "lessonId": "g|sec-3|chemistry|fr|30",
+   "format": "mcq",
+   "prompt": "Les groupes hydroxyle orientent en position méta.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 152,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#561",
+   "lessonId": "g|sec-3|chemistry|fr|32",
+   "format": "mcq",
+   "prompt": "La vitamine C est stable à la chaleur et à l'air.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 190,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#562",
+   "lessonId": "g|sec-3|chemistry|fr|11",
+   "format": "mcq",
+   "prompt": "Dans un titrage, la solution de concentration inconnue est placée dans :",
+   "options": [
+    "une burette",
+    "un erlenmeyer",
+    "une pipette",
+    "un entonnoir"
+   ],
+   "answer": "un erlenmeyer",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#563",
+   "lessonId": "g|sec-3|chemistry|fr|11",
+   "format": "mcq",
+   "prompt": "La burette permet de mesurer le volume de solution versé avec précision car elle est graduée en :",
+   "options": [
+    "millilitres",
+    "grammes",
+    "moles",
+    "litres entiers"
+   ],
+   "answer": "millilitres",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#564",
+   "lessonId": "g|sec-3|chemistry|fr|11",
+   "format": "mcq",
+   "prompt": "Les réactions de précipitation en titrage servent à doser les substances formant des produits :",
+   "options": [
+    "très solubles",
+    "peu solubles",
+    "gazeux",
+    "colorés"
+   ],
+   "answer": "peu solubles",
+   "generated": true,
+   "sourcePage": 46,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#565",
+   "lessonId": "g|sec-3|chemistry|fr|11",
+   "format": "mcq",
+   "prompt": "Les réactions d'oxydoréduction en titrage servent à doser les substances :",
+   "options": [
+    "acides seulement",
+    "bases seulement",
+    "redox",
+    "sels neutres"
+   ],
+   "answer": "redox",
+   "generated": true,
+   "sourcePage": 46,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#566",
+   "lessonId": "g|sec-3|chemistry|fr|11",
+   "format": "mcq",
+   "prompt": "La solution à doser est placée dans l'erlenmeyer.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#567",
+   "lessonId": "g|sec-3|chemistry|fr|11",
+   "format": "mcq",
+   "prompt": "On ajoute l'indicateur en grande quantité.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#568",
+   "lessonId": "g|sec-3|chemistry|fr|11",
+   "format": "blank",
+   "prompt": "La solution à doser est placée dans un ______ .",
+   "answer": "erlenmeyer",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#569",
+   "lessonId": "g|sec-3|chemistry|fr|11",
+   "format": "blank",
+   "prompt": "Les réactions de précipitation dosent les substances formant des produits peu ______ .",
+   "answer": "solubles",
+   "generated": true,
+   "sourcePage": 46,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#570",
+   "lessonId": "g|sec-3|chemistry|fr|12",
+   "format": "mcq",
+   "prompt": "Dans la relation de titrage, na représente le nombre de moles de :",
+   "options": [
+    "l'eau",
+    "l'indicateur",
+    "l'acide dans l'équation",
+    "la burette"
+   ],
+   "answer": "l'acide dans l'équation",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#571",
+   "lessonId": "g|sec-3|chemistry|fr|12",
+   "format": "mcq",
+   "prompt": "Le titrage de 25 ml de soude par 21 ml d'acide 0,1 M donne une concentration de :",
+   "options": [
+    "0,84 mol/L",
+    "0,0084 mol/L",
+    "8,4 mol/L",
+    "0,084 mol/L"
+   ],
+   "answer": "0,084 mol/L",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#572",
+   "lessonId": "g|sec-3|chemistry|fr|12",
+   "format": "mcq",
+   "prompt": "La masse molaire de l'hydroxyde de sodium est :",
+   "options": [
+    "20 g/mol",
+    "58,5 g/mol",
+    "80 g/mol",
+    "40 g/mol"
+   ],
+   "answer": "40 g/mol",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#573",
+   "lessonId": "g|sec-3|chemistry|fr|12",
+   "format": "mcq",
+   "prompt": "Le pourcentage d'hydroxyde de sodium dans le mélange de l'exemple est :",
+   "options": [
+    "40%",
+    "4%",
+    "14%",
+    "80%"
+   ],
+   "answer": "40%",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#574",
+   "lessonId": "g|sec-3|chemistry|fr|12",
+   "format": "mcq",
+   "prompt": "La masse molaire de l'hydroxyde de sodium est de 40 g/mol.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#575",
+   "lessonId": "g|sec-3|chemistry|fr|12",
+   "format": "mcq",
+   "prompt": "Dans la relation de titrage, Va est exprimé en grammes.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#576",
+   "lessonId": "g|sec-3|chemistry|fr|12",
+   "format": "blank",
+   "prompt": "Le pourcentage d'hydroxyde de sodium dans l'exemple est ______ %.",
+   "answer": "40",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#577",
+   "lessonId": "g|sec-3|chemistry|fr|15",
+   "format": "mcq",
+   "prompt": "La vitesse de réaction augmente avec la concentration car le nombre de chocs :",
+   "options": [
+    "diminue",
+    "reste constant",
+    "devient nul",
+    "augmente"
+   ],
+   "answer": "augmente",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#578",
+   "lessonId": "g|sec-3|chemistry|fr|15",
+   "format": "mcq",
+   "prompt": "Les réactifs ioniques donnent des réactions :",
+   "options": [
+    "très lentes",
+    "impossibles",
+    "très rapides",
+    "réversibles seulement"
+   ],
+   "answer": "très rapides",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#579",
+   "lessonId": "g|sec-3|chemistry|fr|15",
+   "format": "mcq",
+   "prompt": "Les réactifs covalents donnent des réactions :",
+   "options": [
+    "instantanées",
+    "explosives",
+    "lentes",
+    "nulles"
+   ],
+   "answer": "lentes",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#580",
+   "lessonId": "g|sec-3|chemistry|fr|15",
+   "format": "mcq",
+   "prompt": "Un facteur qui n'affecte pas la vitesse de réaction est :",
+   "options": [
+    "la température",
+    "le catalyseur",
+    "la couleur du récipient",
+    "la concentration"
+   ],
+   "answer": "la couleur du récipient",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#581",
+   "lessonId": "g|sec-3|chemistry|fr|15",
+   "format": "mcq",
+   "prompt": "Les réactifs ioniques réagissent très rapidement.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#582",
+   "lessonId": "g|sec-3|chemistry|fr|15",
+   "format": "mcq",
+   "prompt": "La couleur du récipient modifie la vitesse de réaction.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#583",
+   "lessonId": "g|sec-3|chemistry|fr|16",
+   "format": "mcq",
+   "prompt": "L'énergie d'activation est l'énergie minimale que doit acquérir une molécule pour :",
+   "options": [
+    "réagir lors du choc",
+    "fondre",
+    "s'évaporer",
+    "se dissoudre"
+   ],
+   "answer": "réagir lors du choc",
+   "generated": true,
+   "sourcePage": 66,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#584",
+   "lessonId": "g|sec-3|chemistry|fr|16",
+   "format": "mcq",
+   "prompt": "Les molécules activées sont celles dont l'énergie est :",
+   "options": [
+    "inférieure",
+    "nulle",
+    "égale à zéro",
+    "égale ou supérieure à l'énergie d'activation"
+   ],
+   "answer": "égale ou supérieure à l'énergie d'activation",
+   "generated": true,
+   "sourcePage": 66,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#585",
+   "lessonId": "g|sec-3|chemistry|fr|16",
+   "format": "mcq",
+   "prompt": "Le refroidissement du dioxyde d'azote rend sa couleur :",
+   "options": [
+    "plus foncée",
+    "verte",
+    "plus pâle",
+    "bleue"
+   ],
+   "answer": "plus pâle",
+   "generated": true,
+   "sourcePage": 66,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#586",
+   "lessonId": "g|sec-3|chemistry|fr|16",
+   "format": "mcq",
+   "prompt": "Les molécules activées ont une énergie au moins égale à l'énergie d'activation.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 66,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#587",
+   "lessonId": "g|sec-3|chemistry|fr|16",
+   "format": "mcq",
+   "prompt": "Le refroidissement du dioxyde d'azote fonce sa couleur.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 66,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#588",
+   "lessonId": "g|sec-3|chemistry|fr|16",
+   "format": "blank",
+   "prompt": "L'énergie minimale pour réagir est l'énergie d'______ .",
+   "answer": "activation",
+   "generated": true,
+   "sourcePage": 66,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#589",
+   "lessonId": "g|sec-3|chemistry|fr|32",
+   "format": "mcq",
+   "prompt": "Le phénol réagit avec la soude en donnant du phénolate de :",
+   "options": [
+    "sodium",
+    "potassium",
+    "baryum",
+    "calcium"
+   ],
+   "answer": "sodium",
+   "generated": true,
+   "sourcePage": 179,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#590",
+   "lessonId": "g|sec-3|chemistry|fr|32",
+   "format": "mcq",
+   "prompt": "Le phénol donne avec le chlorure ferrique une coloration :",
+   "options": [
+    "jaune",
+    "verte",
+    "incolore",
+    "violette"
+   ],
+   "answer": "violette",
+   "generated": true,
+   "sourcePage": 179,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#591",
+   "lessonId": "g|sec-3|chemistry|fr|32",
+   "format": "mcq",
+   "prompt": "Les acides carboxyliques réagissent avec les métaux situés avant l'hydrogène en donnant des :",
+   "options": [
+    "alcools",
+    "aldéhydes",
+    "éthers",
+    "sels organiques"
+   ],
+   "answer": "sels organiques",
+   "generated": true,
+   "sourcePage": 187,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#592",
+   "lessonId": "g|sec-3|chemistry|fr|32",
+   "format": "mcq",
+   "prompt": "L'acide acétique avec l'hydrogénocarbonate de sodium dégage du :",
+   "options": [
+    "dihydrogène",
+    "dioxyde de carbone",
+    "dioxygène",
+    "méthane"
+   ],
+   "answer": "dioxyde de carbone",
+   "generated": true,
+   "sourcePage": 187,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#593",
+   "lessonId": "g|sec-3|chemistry|fr|32",
+   "format": "mcq",
+   "prompt": "Le phénol donne une coloration violette avec le chlorure ferrique.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 179,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#594",
+   "lessonId": "g|sec-3|chemistry|fr|32",
+   "format": "mcq",
+   "prompt": "L'acide acétique ne réagit pas avec l'hydrogénocarbonate de sodium.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 187,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#595",
+   "lessonId": "g|sec-3|chemistry|fr|32",
+   "format": "blank",
+   "prompt": "Le phénol avec la soude donne du phénolate de ______ .",
+   "answer": "sodium",
+   "generated": true,
+   "sourcePage": 179,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#596",
+   "lessonId": "g|sec-3|chemistry|fr|32",
+   "format": "blank",
+   "prompt": "L'acide acétique avec l'hydrogénocarbonate dégage du dioxyde de ______ .",
+   "answer": "carbone",
+   "generated": true,
+   "sourcePage": 187,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#597",
+   "lessonId": "g|sec-3|chemistry|fr|33",
+   "format": "mcq",
+   "prompt": "Un alcool primaire s'oxyde en aldéhyde puis en :",
+   "options": [
+    "cétone",
+    "éther",
+    "alcène",
+    "acide carboxylique"
+   ],
+   "answer": "acide carboxylique",
+   "generated": true,
+   "sourcePage": 186,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#598",
+   "lessonId": "g|sec-3|chemistry|fr|33",
+   "format": "mcq",
+   "prompt": "Le groupe fonctionnel des aldéhydes est :",
+   "options": [
+    "COOH",
+    "CHO",
+    "OH",
+    "NH2"
+   ],
+   "answer": "CHO",
+   "generated": true,
+   "sourcePage": 186,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#599",
+   "lessonId": "g|sec-3|chemistry|fr|33",
+   "format": "mcq",
+   "prompt": "Le composé CH3CHO est l'éthanal.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 186,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#600",
+   "lessonId": "g|sec-3|chemistry|fr|33",
+   "format": "mcq",
+   "prompt": "Le groupe fonctionnel des aldéhydes est COOH.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 186,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#601",
+   "lessonId": "g|sec-3|chemistry|fr|20",
+   "format": "mcq",
+   "prompt": "Le produit ionique de l'eau à 25°C est :",
+   "options": [
+    "1 fois 10 puissance moins quatorze",
+    "1 fois 10 puissance moins sept",
+    "1 fois 10 puissance moins cinq",
+    "1 fois 10 puissance moins dix"
+   ],
+   "answer": "1 fois 10 puissance moins quatorze",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#602",
+   "lessonId": "g|sec-3|chemistry|fr|20",
+   "format": "mcq",
+   "prompt": "Une solution dont le pH est inférieur à 7 est :",
+   "options": [
+    "basique",
+    "acide",
+    "neutre",
+    "oxydante"
+   ],
+   "answer": "acide",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#603",
+   "lessonId": "g|sec-3|chemistry|fr|20",
+   "format": "mcq",
+   "prompt": "L'ajout d'un catalyseur à un système en équilibre :",
+   "options": [
+    "déplace vers les produits",
+    "ne change pas la position d'équilibre",
+    "déplace vers les réactifs",
+    "arrête la réaction"
+   ],
+   "answer": "ne change pas la position d'équilibre",
+   "generated": true,
+   "sourcePage": 83,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#604",
+   "lessonId": "g|sec-3|chemistry|fr|20",
+   "format": "mcq",
+   "prompt": "L'augmentation de la pression sur un équilibre gazeux déplace vers :",
+   "options": [
+    "moins de moles de gaz",
+    "plus de moles de gaz",
+    "les réactifs toujours",
+    "les produits toujours"
+   ],
+   "answer": "moins de moles de gaz",
+   "generated": true,
+   "sourcePage": 83,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#605",
+   "lessonId": "g|sec-3|chemistry|fr|20",
+   "format": "mcq",
+   "prompt": "Une solution de pH inférieur à 7 est acide.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#606",
+   "lessonId": "g|sec-3|chemistry|fr|20",
+   "format": "mcq",
+   "prompt": "L'augmentation de la pression déplace l'équilibre vers plus de moles de gaz.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 83,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#607",
+   "lessonId": "g|sec-3|chemistry|fr|20",
+   "format": "blank",
+   "prompt": "Une solution de pH inférieur à 7 est ______ .",
+   "answer": "acide",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#608",
+   "lessonId": "g|sec-3|chemistry|fr|31",
+   "format": "mcq",
+   "prompt": "Le nom usuel de CH3CH2OH est :",
+   "options": [
+    "alcool éthylique",
+    "alcool méthylique",
+    "alcool propylique",
+    "aldéhyde éthylique"
+   ],
+   "answer": "alcool éthylique",
+   "generated": true,
+   "sourcePage": 164,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#609",
+   "lessonId": "g|sec-3|chemistry|fr|31",
+   "format": "mcq",
+   "prompt": "La chaîne carbonée d'un alcool est numérotée à partir de l'extrémité la plus proche du groupe :",
+   "options": [
+    "alkyle",
+    "aryle",
+    "halogène",
+    "hydroxyle"
+   ],
+   "answer": "hydroxyle",
+   "generated": true,
+   "sourcePage": 164,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#610",
+   "lessonId": "g|sec-3|chemistry|fr|31",
+   "format": "mcq",
+   "prompt": "Le pentane donne combien d'alcools isomères :",
+   "options": [
+    "deux",
+    "trois",
+    "quatre",
+    "cinq"
+   ],
+   "answer": "trois",
+   "generated": true,
+   "sourcePage": 164,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#611",
+   "lessonId": "g|sec-3|chemistry|fr|31",
+   "format": "mcq",
+   "prompt": "L'éthylène glycol est utilisé dans les freins hydrauliques à cause de sa :",
+   "options": [
+    "faible densité",
+    "viscosité élevée",
+    "odeur",
+    "couleur"
+   ],
+   "answer": "viscosité élevée",
+   "generated": true,
+   "sourcePage": 176,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#612",
+   "lessonId": "g|sec-3|chemistry|fr|31",
+   "format": "mcq",
+   "prompt": "Le nom usuel de CH3CH2OH est alcool éthylique.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 164,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#613",
+   "lessonId": "g|sec-3|chemistry|fr|31",
+   "format": "mcq",
+   "prompt": "Le pentane donne cinq alcools isomères.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 164,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#614",
+   "lessonId": "g|sec-3|chemistry|fr|31",
+   "format": "blank",
+   "prompt": "Le nom usuel de CH3CH2OH est alcool ______ .",
+   "answer": "éthylique",
+   "generated": true,
+   "sourcePage": 164,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#615",
+   "lessonId": "g|sec-3|chemistry|fr|31",
+   "format": "blank",
+   "prompt": "Le pentane donne ______ alcools isomères.",
+   "answer": "trois",
+   "generated": true,
+   "sourcePage": 164,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#616",
+   "lessonId": "g|sec-3|chemistry|fr|28",
+   "format": "mcq",
+   "prompt": "Les alcènes sont insolubles dans l'eau mais solubles dans les solvants :",
+   "options": [
+    "organiques",
+    "aqueux",
+    "acides",
+    "basiques"
+   ],
+   "answer": "organiques",
+   "generated": true,
+   "sourcePage": 138,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#617",
+   "lessonId": "g|sec-3|chemistry|fr|28",
+   "format": "mcq",
+   "prompt": "La combustion des alcènes dans l'air donne du dioxyde de carbone, de la vapeur d'eau et :",
+   "options": [
+    "du monoxyde de carbone",
+    "de l'hydrogène",
+    "de l'énergie",
+    "du noir de carbone"
+   ],
+   "answer": "de l'énergie",
+   "generated": true,
+   "sourcePage": 138,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#618",
+   "lessonId": "g|sec-3|chemistry|fr|28",
+   "format": "mcq",
+   "prompt": "Les alcènes contenant 5 à 15 atomes de carbone sont liquides.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 138,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#619",
+   "lessonId": "g|sec-3|chemistry|fr|28",
+   "format": "mcq",
+   "prompt": "Les alcènes sont très solubles dans l'eau.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 138,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#620",
+   "lessonId": "g|sec-3|chemistry|fr|28",
+   "format": "blank",
+   "prompt": "Les alcènes sont solubles dans les solvants ______ .",
+   "answer": "organiques",
+   "generated": true,
+   "sourcePage": 138,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#621",
+   "lessonId": "g|sec-3|chemistry|fr|17",
+   "format": "mcq",
+   "prompt": "Le chlorure d'hydrogène gazeux dissous dans le benzène donne une solution qui :",
+   "options": [
+    "ne conduit pas le courant",
+    "conduit fortement",
+    "conduit faiblement",
+    "explose"
+   ],
+   "answer": "ne conduit pas le courant",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#622",
+   "lessonId": "g|sec-3|chemistry|fr|17",
+   "format": "mcq",
+   "prompt": "Les ions des composés ioniques sont liés par des forces d'attraction :",
+   "options": [
+    "covalentes",
+    "hydrogène",
+    "électrostatiques",
+    "métalliques"
+   ],
+   "answer": "électrostatiques",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#623",
+   "lessonId": "g|sec-3|chemistry|fr|17",
+   "format": "mcq",
+   "prompt": "L'ionisation de l'acide chlorhydrique n'est pas affectée par :",
+   "options": [
+    "la dilution",
+    "la température",
+    "le volume",
+    "l'agitation"
+   ],
+   "answer": "la dilution",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#624",
+   "lessonId": "g|sec-3|chemistry|fr|17",
+   "format": "mcq",
+   "prompt": "Le chlorure d'hydrogène dans le benzène ne conduit pas le courant.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#625",
+   "lessonId": "g|sec-3|chemistry|fr|17",
+   "format": "mcq",
+   "prompt": "L'ionisation de l'acide chlorhydrique augmente fortement par dilution.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#626",
+   "lessonId": "g|sec-3|chemistry|fr|17",
+   "format": "blank",
+   "prompt": "Le chlorure d'hydrogène dans le benzène ne conduit pas le ______ .",
+   "answer": "courant",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#627",
+   "lessonId": "g|sec-3|chemistry|fr|18",
+   "format": "mcq",
+   "prompt": "Une solution de pH 3 a une concentration en ions H+ de :",
+   "options": [
+    "10 puissance trois M",
+    "10 puissance moins onze M",
+    "10 puissance moins trois M",
+    "10 puissance moins sept M"
+   ],
+   "answer": "10 puissance moins trois M",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#628",
+   "lessonId": "g|sec-3|chemistry|fr|18",
+   "format": "mcq",
+   "prompt": "Le symbole p signifie :",
+   "options": [
+    "logarithme positif",
+    "logarithme négatif",
+    "racine carrée",
+    "inverse"
+   ],
+   "answer": "logarithme négatif",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#629",
+   "lessonId": "g|sec-3|chemistry|fr|18",
+   "format": "mcq",
+   "prompt": "Le pOH est le logarithme négatif de la concentration en ions hydroxyde.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#630",
+   "lessonId": "g|sec-3|chemistry|fr|18",
+   "format": "mcq",
+   "prompt": "Une solution de pH 3 a une concentration en H+ de 10 puissance trois M.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#631",
+   "lessonId": "g|sec-3|chemistry|fr|18",
+   "format": "blank",
+   "prompt": "Une solution de pH 3 a une concentration en ions H+ de 10 puissance moins ______ M.",
+   "answer": "trois",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#632",
+   "lessonId": "g|sec-3|chemistry|fr|23",
+   "format": "mcq",
+   "prompt": "La pile au mercure doit être éliminée de façon sûre car elle contient du :",
+   "options": [
+    "plomb",
+    "cadmium",
+    "mercure",
+    "lithium"
+   ],
+   "answer": "mercure",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#633",
+   "lessonId": "g|sec-3|chemistry|fr|23",
+   "format": "mcq",
+   "prompt": "La pile à combustible fonctionne à température :",
+   "options": [
+    "élevée",
+    "basse",
+    "nulle",
+    "constante basse"
+   ],
+   "answer": "élevée",
+   "generated": true,
+   "sourcePage": 97,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#634",
+   "lessonId": "g|sec-3|chemistry|fr|23",
+   "format": "mcq",
+   "prompt": "L'eau produite par la pile à combustible peut être condensée et réutilisée comme eau :",
+   "options": [
+    "potable",
+    "de mer",
+    "lourde",
+    "distillée industrielle"
+   ],
+   "answer": "potable",
+   "generated": true,
+   "sourcePage": 97,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#635",
+   "lessonId": "g|sec-3|chemistry|fr|23",
+   "format": "mcq",
+   "prompt": "La pile au mercure contient du mercure toxique.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#636",
+   "lessonId": "g|sec-3|chemistry|fr|23",
+   "format": "mcq",
+   "prompt": "L'eau produite par la pile à combustible ne peut pas être réutilisée.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 97,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#637",
+   "lessonId": "g|sec-3|chemistry|fr|23",
+   "format": "blank",
+   "prompt": "La pile au mercure contient du ______ toxique.",
+   "answer": "mercure",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#638",
+   "lessonId": "g|sec-3|chemistry|fr|23",
+   "format": "blank",
+   "prompt": "L'eau de la pile à combustible peut être réutilisée comme eau ______ .",
+   "answer": "potable",
+   "generated": true,
+   "sourcePage": 97,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#639",
+   "lessonId": "g|sec-3|chemistry|fr|27",
+   "format": "mcq",
+   "prompt": "La chaux sodée est un mélange de soude et de chaux :",
+   "options": [
+    "éteinte",
+    "vive",
+    "hydraulique",
+    "agricole"
+   ],
+   "answer": "vive",
+   "generated": true,
+   "sourcePage": 132,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#640",
+   "lessonId": "g|sec-3|chemistry|fr|27",
+   "format": "mcq",
+   "prompt": "Le méthane est parfois appelé gaz des :",
+   "options": [
+    "volcans",
+    "déserts",
+    "marais",
+    "montagnes"
+   ],
+   "answer": "marais",
+   "generated": true,
+   "sourcePage": 132,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#641",
+   "lessonId": "g|sec-3|chemistry|fr|27",
+   "format": "mcq",
+   "prompt": "Dans les pays froids, les bouteilles de gaz contiennent une proportion plus élevée de :",
+   "options": [
+    "propane",
+    "butane",
+    "méthane",
+    "éthane"
+   ],
+   "answer": "propane",
+   "generated": true,
+   "sourcePage": 133,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#642",
+   "lessonId": "g|sec-3|chemistry|fr|27",
+   "format": "mcq",
+   "prompt": "Dans les pays froids les bouteilles contiennent surtout du butane.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 133,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#643",
+   "lessonId": "g|sec-3|chemistry|fr|27",
+   "format": "blank",
+   "prompt": "Dans les pays froids les bouteilles contiennent surtout du ______ .",
+   "answer": "propane",
+   "generated": true,
+   "sourcePage": 133,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#644",
+   "lessonId": "g|sec-3|chemistry|fr|9",
+   "format": "mcq",
+   "prompt": "L'acide sulfurique concentré est ajouté au sel solide et chauffé si nécessaire pour dégager des :",
+   "options": [
+    "halogénures d'hydrogène",
+    "dioxyde de carbone",
+    "dihydrogène",
+    "ammoniac"
+   ],
+   "answer": "halogénures d'hydrogène",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#645",
+   "lessonId": "g|sec-3|chemistry|fr|9",
+   "format": "mcq",
+   "prompt": "Le chlorure d'argent est soluble dans :",
+   "options": [
+    "l'ammoniac",
+    "l'eau",
+    "l'acide nitrique",
+    "l'alcool"
+   ],
+   "answer": "l'ammoniac",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#646",
+   "lessonId": "g|sec-3|chemistry|fr|9",
+   "format": "mcq",
+   "prompt": "L'iodure d'hydrogène est oxydé par l'acide sulfurique en donnant des vapeurs violettes d' :",
+   "options": [
+    "brome",
+    "chlore",
+    "iode",
+    "dioxyde d'azote"
+   ],
+   "answer": "iode",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#647",
+   "lessonId": "g|sec-3|chemistry|fr|9",
+   "format": "mcq",
+   "prompt": "Le bromure d'hydrogène est oxydé en donnant des vapeurs de brome.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#648",
+   "lessonId": "g|sec-3|chemistry|fr|9",
+   "format": "blank",
+   "prompt": "L'iodure d'hydrogène donne des vapeurs violettes d'______ .",
+   "answer": "iode",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#649",
+   "lessonId": "g|sec-3|chemistry|fr|14",
+   "format": "mcq",
+   "prompt": "Une réaction qui se déroule presque totalement est dite :",
+   "options": [
+    "réversible",
+    "irréversible",
+    "équilibrée",
+    "catalytique"
+   ],
+   "answer": "irréversible",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#650",
+   "lessonId": "g|sec-3|chemistry|fr|14",
+   "format": "mcq",
+   "prompt": "Dans une réaction réversible, les réactifs et les produits coexistent à l' :",
+   "options": [
+    "équilibre",
+    "début",
+    "fin",
+    "point de fusion"
+   ],
+   "answer": "équilibre",
+   "generated": true,
+   "sourcePage": 61,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#651",
+   "lessonId": "g|sec-3|chemistry|fr|14",
+   "format": "mcq",
+   "prompt": "La vitesse d'une réaction s'exprime en mole par litre par unité de :",
+   "options": [
+    "temps",
+    "masse",
+    "volume",
+    "pression"
+   ],
+   "answer": "temps",
+   "generated": true,
+   "sourcePage": 61,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#652",
+   "lessonId": "g|sec-3|chemistry|fr|14",
+   "format": "mcq",
+   "prompt": "La pression de vapeur saturante est la pression maximale de vapeur d'eau dans l'air à une température :",
+   "options": [
+    "donnée",
+    "nulle",
+    "quelconque",
+    "variable"
+   ],
+   "answer": "donnée",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#653",
+   "lessonId": "g|sec-3|chemistry|fr|14",
+   "format": "mcq",
+   "prompt": "Une réaction réversible n'atteint jamais la fin totale.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#654",
+   "lessonId": "g|sec-3|chemistry|fr|14",
+   "format": "mcq",
+   "prompt": "À l'équilibre les concentrations deviennent nulles.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 61,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#655",
+   "lessonId": "g|sec-3|chemistry|fr|14",
+   "format": "blank",
+   "prompt": "Une réaction qui va presque jusqu'au bout est dite ______ .",
+   "answer": "irréversible",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#656",
+   "lessonId": "g|sec-3|chemistry|fr|14",
+   "format": "blank",
+   "prompt": "La pression de vapeur ______ est la pression maximale à une température donnée.",
+   "answer": "saturante",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#657",
+   "lessonId": "g|sec-3|chemistry|fr|15",
+   "format": "mcq",
+   "prompt": "La constante d'équilibre s'écrit comme le rapport des constantes de vitesse :",
+   "options": [
+    "k2 sur k1",
+    "k1 sur k2",
+    "k1 fois k2",
+    "k1 plus k2"
+   ],
+   "answer": "k1 sur k2",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#658",
+   "lessonId": "g|sec-3|chemistry|fr|15",
+   "format": "mcq",
+   "prompt": "Le carré de la concentration figure dans l'expression de Kc quand le coefficient stœchiométrique est :",
+   "options": [
+    "deux",
+    "un",
+    "trois",
+    "zéro"
+   ],
+   "answer": "deux",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#659",
+   "lessonId": "g|sec-3|chemistry|fr|15",
+   "format": "mcq",
+   "prompt": "La réaction de l'huile de colza avec la soude pour donner du savon est :",
+   "options": [
+    "relativement lente",
+    "instantanée",
+    "impossible",
+    "explosive"
+   ],
+   "answer": "relativement lente",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#660",
+   "lessonId": "g|sec-3|chemistry|fr|15",
+   "format": "mcq",
+   "prompt": "La constante d'équilibre Kc est le rapport k1 sur k2.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#661",
+   "lessonId": "g|sec-3|chemistry|fr|15",
+   "format": "mcq",
+   "prompt": "La réaction de saponification est instantanée.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#662",
+   "lessonId": "g|sec-3|chemistry|fr|15",
+   "format": "blank",
+   "prompt": "La constante d'équilibre est le rapport des constantes de vitesse k1 sur ______ .",
+   "answer": "k2",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#663",
+   "lessonId": "g|sec-3|chemistry|fr|15",
+   "format": "blank",
+   "prompt": "La saponification de l'huile par la soude est une réaction relativement ______ .",
+   "answer": "lente",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#664",
+   "lessonId": "g|sec-3|chemistry|fr|16",
+   "format": "mcq",
+   "prompt": "La loi de Le Chatelier prévoit l'effet de la concentration, de la température et de la :",
+   "options": [
+    "pression",
+    "couleur",
+    "masse",
+    "densité"
+   ],
+   "answer": "pression",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#665",
+   "lessonId": "g|sec-3|chemistry|fr|16",
+   "format": "mcq",
+   "prompt": "Pour les gaz, la concentration est exprimée par la pression :",
+   "options": [
+    "totale",
+    "partielle",
+    "critique",
+    "osmotique"
+   ],
+   "answer": "partielle",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#666",
+   "lessonId": "g|sec-3|chemistry|fr|16",
+   "format": "mcq",
+   "prompt": "La synthèse de l'ammoniac à partir de l'azote et de l'hydrogène s'accompagne d'une :",
+   "options": [
+    "augmentation du nombre de moles",
+    "absence de changement",
+    "augmentation du volume",
+    "diminution du nombre de moles"
+   ],
+   "answer": "diminution du nombre de moles",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#667",
+   "lessonId": "g|sec-3|chemistry|fr|16",
+   "format": "mcq",
+   "prompt": "La loi de Le Chatelier prévoit l'effet de la pression sur l'équilibre.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#668",
+   "lessonId": "g|sec-3|chemistry|fr|16",
+   "format": "mcq",
+   "prompt": "La synthèse de l'ammoniac augmente le nombre de moles gazeuses.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#669",
+   "lessonId": "g|sec-3|chemistry|fr|16",
+   "format": "blank",
+   "prompt": "La loi de Le Chatelier prévoit l'effet de la pression sur l'______ .",
+   "answer": "équilibre",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#670",
+   "lessonId": "g|sec-3|chemistry|fr|21",
+   "format": "mcq",
+   "prompt": "Dans la pile Daniell, l'électrode de zinc est plongée dans une solution de :",
+   "options": [
+    "sulfate de cuivre",
+    "sulfate de zinc",
+    "acide sulfurique",
+    "chlorure de sodium"
+   ],
+   "answer": "sulfate de zinc",
+   "generated": true,
+   "sourcePage": 89,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#671",
+   "lessonId": "g|sec-3|chemistry|fr|21",
+   "format": "mcq",
+   "prompt": "Dans la pile Daniell, l'électrode de cuivre est plongée dans une solution de :",
+   "options": [
+    "sulfate de zinc",
+    "sulfate de cuivre",
+    "chlorure de potassium",
+    "acide nitrique"
+   ],
+   "answer": "sulfate de cuivre",
+   "generated": true,
+   "sourcePage": 89,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#672",
+   "lessonId": "g|sec-3|chemistry|fr|21",
+   "format": "mcq",
+   "prompt": "Le sens de circulation des électrons dans le fil est du :",
+   "options": [
+    "cuivre vers le zinc",
+    "cathode vers l'anode",
+    "pont vers les électrodes",
+    "zinc vers le cuivre"
+   ],
+   "answer": "zinc vers le cuivre",
+   "generated": true,
+   "sourcePage": 89,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#673",
+   "lessonId": "g|sec-3|chemistry|fr|21",
+   "format": "mcq",
+   "prompt": "Dans la pile Daniell les électrons circulent du zinc vers le cuivre.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 89,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#674",
+   "lessonId": "g|sec-3|chemistry|fr|21",
+   "format": "mcq",
+   "prompt": "La solution de chaque demi-pile est appelée pont salin.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 89,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#675",
+   "lessonId": "g|sec-3|chemistry|fr|21",
+   "format": "blank",
+   "prompt": "L'électrode de zinc est plongée dans le sulfate de ______ .",
+   "answer": "zinc",
+   "generated": true,
+   "sourcePage": 89,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#676",
+   "lessonId": "g|sec-3|chemistry|fr|21",
+   "format": "blank",
+   "prompt": "Les électrons circulent du zinc vers le ______ .",
+   "answer": "cuivre",
+   "generated": true,
+   "sourcePage": 89,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#677",
+   "lessonId": "g|sec-3|chemistry|fr|24",
+   "format": "mcq",
+   "prompt": "Dans l'électrolyse du chlorure de cuivre, le chlore se dégage à :",
+   "options": [
+    "la cathode",
+    "le pont salin",
+    "la paroi",
+    "l'anode"
+   ],
+   "answer": "l'anode",
+   "generated": true,
+   "sourcePage": 106,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#678",
+   "lessonId": "g|sec-3|chemistry|fr|24",
+   "format": "mcq",
+   "prompt": "Dans l'électrolyse du chlorure de cuivre, le cuivre se dépose à :",
+   "options": [
+    "l'anode",
+    "le pont salin",
+    "la paroi",
+    "la cathode"
+   ],
+   "answer": "la cathode",
+   "generated": true,
+   "sourcePage": 106,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#679",
+   "lessonId": "g|sec-3|chemistry|fr|24",
+   "format": "mcq",
+   "prompt": "Le potentiel de la cellule électrolytique du chlorure de cuivre est :",
+   "options": [
+    "plus un point zéro deux volts",
+    "moins un point trois six volts",
+    "plus zéro point trois quatre volts",
+    "moins un point zéro deux volts"
+   ],
+   "answer": "moins un point zéro deux volts",
+   "generated": true,
+   "sourcePage": 107,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#680",
+   "lessonId": "g|sec-3|chemistry|fr|24",
+   "format": "mcq",
+   "prompt": "Dans l'électrolyse du chlorure de cuivre, le chlore se dégage à l'anode.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 106,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#681",
+   "lessonId": "g|sec-3|chemistry|fr|24",
+   "format": "mcq",
+   "prompt": "Dans l'électrolyse du chlorure de cuivre, le cuivre se dépose à l'anode.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 106,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#682",
+   "lessonId": "g|sec-3|chemistry|fr|24",
+   "format": "blank",
+   "prompt": "Le cuivre se dépose à la ______ .",
+   "answer": "cathode",
+   "generated": true,
+   "sourcePage": 106,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#683",
+   "lessonId": "g|sec-3|chemistry|fr|26",
+   "format": "mcq",
+   "prompt": "Le composé organique préparé par Wöhler est l' :",
+   "options": [
+    "acide acétique",
+    "éthanol",
+    "benzène",
+    "urée"
+   ],
+   "answer": "urée",
+   "generated": true,
+   "sourcePage": 121,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#684",
+   "lessonId": "g|sec-3|chemistry|fr|26",
+   "format": "mcq",
+   "prompt": "L'urée se forme dans l'urine des :",
+   "options": [
+    "oiseaux",
+    "poissons",
+    "mammifères",
+    "insectes"
+   ],
+   "answer": "mammifères",
+   "generated": true,
+   "sourcePage": 121,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#685",
+   "lessonId": "g|sec-3|chemistry|fr|26",
+   "format": "mcq",
+   "prompt": "Chaque liaison covalente simple représente :",
+   "options": [
+    "deux valences",
+    "trois valences",
+    "une demi-valence",
+    "une valence"
+   ],
+   "answer": "une valence",
+   "generated": true,
+   "sourcePage": 124,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#686",
+   "lessonId": "g|sec-3|chemistry|fr|26",
+   "format": "mcq",
+   "prompt": "L'urée est le composé organique préparé par Wöhler.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 121,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#687",
+   "lessonId": "g|sec-3|chemistry|fr|26",
+   "format": "mcq",
+   "prompt": "Chaque liaison covalente simple représente deux valences.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 124,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#688",
+   "lessonId": "g|sec-3|chemistry|fr|26",
+   "format": "blank",
+   "prompt": "Le composé préparé par Wöhler est l'______ .",
+   "answer": "urée",
+   "generated": true,
+   "sourcePage": 121,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#689",
+   "lessonId": "g|sec-3|chemistry|fr|30",
+   "format": "mcq",
+   "prompt": "Le benzène avec le chlore en présence de lumière réagit par :",
+   "options": [
+    "substitution",
+    "addition",
+    "élimination",
+    "oxydation"
+   ],
+   "answer": "addition",
+   "generated": true,
+   "sourcePage": 153,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#690",
+   "lessonId": "g|sec-3|chemistry|fr|30",
+   "format": "mcq",
+   "prompt": "Les positions ortho correspondent aux positions :",
+   "options": [
+    "1 et 3",
+    "1 et 4",
+    "1 et 2",
+    "2 et 4"
+   ],
+   "answer": "1 et 2",
+   "generated": true,
+   "sourcePage": 152,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#691",
+   "lessonId": "g|sec-3|chemistry|fr|30",
+   "format": "mcq",
+   "prompt": "Les positions méta correspondent aux positions :",
+   "options": [
+    "1 et 2",
+    "1 et 3",
+    "1 et 4",
+    "2 et 3"
+   ],
+   "answer": "1 et 3",
+   "generated": true,
+   "sourcePage": 152,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#692",
+   "lessonId": "g|sec-3|chemistry|fr|30",
+   "format": "mcq",
+   "prompt": "Les positions ortho sont les positions 1 et 2.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 152,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#693",
+   "lessonId": "g|sec-3|chemistry|fr|30",
+   "format": "mcq",
+   "prompt": "Les positions para sont les positions 1 et 3.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 152,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#694",
+   "lessonId": "g|sec-3|chemistry|fr|10",
+   "format": "mcq",
+   "prompt": "L'hydroxyde d'aluminium se dissout dans les acides dilués et dans la soude, il est donc :",
+   "options": [
+    "basique seulement",
+    "acide seulement",
+    "amphotère",
+    "neutre"
+   ],
+   "answer": "amphotère",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#695",
+   "lessonId": "g|sec-3|chemistry|fr|10",
+   "format": "mcq",
+   "prompt": "L'hydroxyde de fer II brunit à l'air car il est :",
+   "options": [
+    "réduit",
+    "dissous",
+    "oxydé",
+    "déshydraté"
+   ],
+   "answer": "oxydé",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#696",
+   "lessonId": "g|sec-3|chemistry|fr|10",
+   "format": "mcq",
+   "prompt": "Le carbonate de calcium se dissout dans l'eau contenant du :",
+   "options": [
+    "dioxygène",
+    "diazote",
+    "dihydrogène",
+    "dioxyde de carbone"
+   ],
+   "answer": "dioxyde de carbone",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#697",
+   "lessonId": "g|sec-3|chemistry|fr|10",
+   "format": "mcq",
+   "prompt": "L'hydroxyde d'aluminium est amphotère.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#698",
+   "lessonId": "g|sec-3|chemistry|fr|10",
+   "format": "mcq",
+   "prompt": "Le carbonate de calcium est insoluble dans l'eau contenant du dioxyde de carbone.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#699",
+   "lessonId": "g|sec-3|chemistry|fr|10",
+   "format": "blank",
+   "prompt": "L'hydroxyde d'aluminium est ______ car il se dissout dans les acides et les bases.",
+   "answer": "amphotère",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#700",
+   "lessonId": "g|sec-3|chemistry|fr|10",
+   "format": "blank",
+   "prompt": "Le carbonate de calcium se dissout dans l'eau contenant du dioxyde de ______ .",
+   "answer": "carbone",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#701",
+   "lessonId": "g|sec-3|chemistry|fr|11",
+   "format": "mcq",
+   "prompt": "Le volume d'alcali prélevé dans l'exemple du titrage est de :",
+   "options": [
+    "10 ml",
+    "50 ml",
+    "100 ml",
+    "25 ml"
+   ],
+   "answer": "25 ml",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#702",
+   "lessonId": "g|sec-3|chemistry|fr|11",
+   "format": "mcq",
+   "prompt": "La concentration de l'acide chlorhydrique étalon dans l'exemple est :",
+   "options": [
+    "1 molaire",
+    "0,01 molaire",
+    "0,1 molaire",
+    "10 molaire"
+   ],
+   "answer": "0,1 molaire",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#703",
+   "lessonId": "g|sec-3|chemistry|fr|11",
+   "format": "mcq",
+   "prompt": "L'acide est ajouté de la burette à l'alcali :",
+   "options": [
+    "d'un seul coup",
+    "après chauffage",
+    "goutte à goutte",
+    "en une grande portion"
+   ],
+   "answer": "goutte à goutte",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#704",
+   "lessonId": "g|sec-3|chemistry|fr|11",
+   "format": "mcq",
+   "prompt": "Dans l'exemple, on prélève 25 ml d'alcali.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#705",
+   "lessonId": "g|sec-3|chemistry|fr|11",
+   "format": "mcq",
+   "prompt": "L'acide est versé d'un seul coup dans le titrage.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#706",
+   "lessonId": "g|sec-3|chemistry|fr|11",
+   "format": "blank",
+   "prompt": "L'acide est ajouté ______ à goutte.",
+   "answer": "goutte",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#707",
+   "lessonId": "g|sec-3|chemistry|fr|12",
+   "format": "mcq",
+   "prompt": "La masse d'eau de cristallisation dans l'exemple du chlorure de baryum est de :",
+   "options": [
+    "0,398 g",
+    "2,2923 g",
+    "2,6903 g",
+    "0,04 g"
+   ],
+   "answer": "0,398 g",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#708",
+   "lessonId": "g|sec-3|chemistry|fr|12",
+   "format": "mcq",
+   "prompt": "Le pourcentage d'eau de cristallisation dans l'exemple est :",
+   "options": [
+    "22%",
+    "40%",
+    "7,4%",
+    "14,79%"
+   ],
+   "answer": "14,79%",
+   "generated": true,
+   "sourcePage": 51,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#709",
+   "lessonId": "g|sec-3|chemistry|fr|12",
+   "format": "mcq",
+   "prompt": "La formule du chlorure de baryum hydraté est :",
+   "options": [
+    "BaCl2 point H2O",
+    "BaCl2 point 2H2O",
+    "BaCl2 point 3H2O",
+    "BaCl2 point 4H2O"
+   ],
+   "answer": "BaCl2 point 2H2O",
+   "generated": true,
+   "sourcePage": 51,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#710",
+   "lessonId": "g|sec-3|chemistry|fr|12",
+   "format": "mcq",
+   "prompt": "La masse d'eau de cristallisation dans l'exemple est de 2,69 g.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#711",
+   "lessonId": "g|sec-3|chemistry|fr|12",
+   "format": "blank",
+   "prompt": "La masse d'eau de cristallisation dans l'exemple est ______ g.",
+   "answer": "0,398",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#712",
+   "lessonId": "g|sec-3|chemistry|fr|12",
+   "format": "blank",
+   "prompt": "Le pourcentage d'eau de cristallisation est ______ %.",
+   "answer": "14,79",
+   "generated": true,
+   "sourcePage": 51,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#713",
+   "lessonId": "g|sec-3|chemistry|fr|17",
+   "format": "mcq",
+   "prompt": "L'acide chlorhydrique dans l'eau s'écrit :",
+   "options": [
+    "HCl donne H2 plus Cl2",
+    "HCl plus H2O donne H2 plus ClO-",
+    "2HCl donne H2 plus Cl2",
+    "HCl donne H+ plus Cl-"
+   ],
+   "answer": "HCl donne H+ plus Cl-",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#714",
+   "lessonId": "g|sec-3|chemistry|fr|17",
+   "format": "mcq",
+   "prompt": "Pour un électrolyte faible, le degré d'ionisation a est :",
+   "options": [
+    "grand",
+    "petit",
+    "égal à un",
+    "égal à zéro"
+   ],
+   "answer": "petit",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#715",
+   "lessonId": "g|sec-3|chemistry|fr|17",
+   "format": "mcq",
+   "prompt": "La concentration de l'acide faible à l'équilibre est considérée égale à :",
+   "options": [
+    "C moins a",
+    "C fois a",
+    "C",
+    "zéro"
+   ],
+   "answer": "C",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#716",
+   "lessonId": "g|sec-3|chemistry|fr|17",
+   "format": "mcq",
+   "prompt": "Pour un électrolyte faible le degré d'ionisation est petit.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#717",
+   "lessonId": "g|sec-3|chemistry|fr|17",
+   "format": "mcq",
+   "prompt": "Le degré d'ionisation d'un électrolyte faible est proche de un.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#718",
+   "lessonId": "g|sec-3|chemistry|fr|18",
+   "format": "mcq",
+   "prompt": "La concentration en ions hydronium d'un acide faible est la racine carrée de :",
+   "options": [
+    "C divisé par Ka",
+    "Ka divisé par C",
+    "C au carré",
+    "C fois Ka"
+   ],
+   "answer": "C fois Ka",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#719",
+   "lessonId": "g|sec-3|chemistry|fr|18",
+   "format": "mcq",
+   "prompt": "Dans une solution de 0,1 M d'acide acétique avec Ka égal 1,8 fois 10 puissance moins cinq, la concentration en ions hydronium est :",
+   "options": [
+    "1,342 fois 10 puissance moins trois",
+    "1,8 fois 10 puissance moins cinq",
+    "1,342 fois 10 puissance moins cinq",
+    "1,8 fois 10 puissance moins trois"
+   ],
+   "answer": "1,342 fois 10 puissance moins trois",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#720",
+   "lessonId": "g|sec-3|chemistry|fr|18",
+   "format": "mcq",
+   "prompt": "Une solution neutre a un pH de :",
+   "options": [
+    "1",
+    "14",
+    "7",
+    "0"
+   ],
+   "answer": "7",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#721",
+   "lessonId": "g|sec-3|chemistry|fr|18",
+   "format": "mcq",
+   "prompt": "La concentration en ions hydronium d'un acide faible est la racine carrée de C fois Ka.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#722",
+   "lessonId": "g|sec-3|chemistry|fr|22",
+   "format": "mcq",
+   "prompt": "L'ordre décroissant des potentiels d'oxydation est aussi l'ordre décroissant de la :",
+   "options": [
+    "masse atomique",
+    "réactivité chimique",
+    "densité",
+    "couleur"
+   ],
+   "answer": "réactivité chimique",
+   "generated": true,
+   "sourcePage": 92,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#723",
+   "lessonId": "g|sec-3|chemistry|fr|22",
+   "format": "mcq",
+   "prompt": "L'élément en tête de la série est considéré comme l' :",
+   "options": [
+    "anode",
+    "cathode",
+    "électrolyte",
+    "pont"
+   ],
+   "answer": "anode",
+   "generated": true,
+   "sourcePage": 92,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#724",
+   "lessonId": "g|sec-3|chemistry|fr|22",
+   "format": "mcq",
+   "prompt": "L'ordre des potentiels d'oxydation correspond à l'ordre de réactivité chimique.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 92,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#725",
+   "lessonId": "g|sec-3|chemistry|fr|22",
+   "format": "mcq",
+   "prompt": "L'élément en tête de série est considéré comme la cathode.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 92,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#726",
+   "lessonId": "g|sec-3|chemistry|fr|22",
+   "format": "blank",
+   "prompt": "L'ordre des potentiels d'oxydation correspond à l'ordre de ______ chimique.",
+   "answer": "réactivité",
+   "generated": true,
+   "sourcePage": 92,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#727",
+   "lessonId": "g|sec-3|chemistry|fr|29",
+   "format": "mcq",
+   "prompt": "La polymérisation par addition du tétrafluoroéthène donne le :",
+   "options": [
+    "PVC",
+    "polystyrène",
+    "Téflon",
+    "nylon"
+   ],
+   "answer": "Téflon",
+   "generated": true,
+   "sourcePage": 143,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#728",
+   "lessonId": "g|sec-3|chemistry|fr|29",
+   "format": "mcq",
+   "prompt": "La polymérisation par condensation élimine une petite molécule comme l' :",
+   "options": [
+    "oxygène",
+    "eau",
+    "hydrogène",
+    "azote"
+   ],
+   "answer": "eau",
+   "generated": true,
+   "sourcePage": 143,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#729",
+   "lessonId": "g|sec-3|chemistry|fr|29",
+   "format": "mcq",
+   "prompt": "Le Téflon résiste à la chaleur et est utilisé dans les ustensiles de :",
+   "options": [
+    "jardin",
+    "cuisine",
+    "bureau",
+    "sport"
+   ],
+   "answer": "cuisine",
+   "generated": true,
+   "sourcePage": 143,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#730",
+   "lessonId": "g|sec-3|chemistry|fr|29",
+   "format": "mcq",
+   "prompt": "Le Téflon est obtenu à partir du tétrafluoroéthène.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Vrai",
+   "generated": true,
+   "sourcePage": 143,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#731",
+   "lessonId": "g|sec-3|chemistry|fr|29",
+   "format": "mcq",
+   "prompt": "La polycondensation n'élimine aucune molécule.",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": "Faux",
+   "generated": true,
+   "sourcePage": 143,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#732",
+   "lessonId": "g|sec-3|chemistry|fr|29",
+   "format": "blank",
+   "prompt": "Le Téflon provient du tétra______ éthène.",
+   "answer": "fluoro",
+   "generated": true,
+   "sourcePage": 143,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-3|chemistry|fr#733",
+   "lessonId": "g|sec-3|chemistry|fr|29",
+   "format": "blank",
+   "prompt": "La polycondensation élimine une petite molécule comme l'______ .",
+   "answer": "eau",
+   "generated": true,
+   "sourcePage": 143,
+   "source": "authored"
   }
  ],
  "perLesson": [
   {
    "lessonId": "g|sec-3|chemistry|fr|0",
    "title": "Chapitre 1 : Éléments de transition — Position, classification et séries",
-   "count": 29
+   "count": 31
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|1",
    "title": "Chapitre 1 : Éléments de transition — Importance économique et configuration électronique",
-   "count": 32
+   "count": 35
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|2",
    "title": "Chapitre 1 : Éléments de transition — Définition d'un élément de transition (Zn, Cd, Hg)",
-   "count": 8
+   "count": 16
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|3",
    "title": "Chapitre 1 : Éléments de transition — Propriétés générales, magnétisme et catalyseurs",
-   "count": 26
+   "count": 28
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|4",
    "title": "Chapitre 1 : Éléments de transition — Minerais de fer et extraction",
-   "count": 20
+   "count": 22
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|5",
    "title": "Chapitre 1 : Éléments de transition — Alliages",
-   "count": 15
+   "count": 16
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|6",
    "title": "Chapitre 1 : Éléments de transition — Propriétés du fer et de ses oxydes",
-   "count": 19
+   "count": 21
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|7",
    "title": "Chapitre 2 : Analyse chimique — Types d'analyse et révision de la mole",
-   "count": 17
+   "count": 19
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|8",
    "title": "Chapitre 2 : Analyse chimique — Anions du groupe de l'acide chlorhydrique dilué",
-   "count": 17
+   "count": 19
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|9",
    "title": "Chapitre 2 : Analyse chimique — Anions de l'acide sulfurique concentré et du chlorure de baryum",
-   "count": 13
+   "count": 19
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|10",
    "title": "Chapitre 2 : Analyse chimique — Groupes analytiques des cations",
-   "count": 14
+   "count": 23
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|11",
    "title": "Chapitre 2 : Analyse chimique — Analyse volumétrique et titrage",
-   "count": 11
+   "count": 27
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|12",
    "title": "Chapitre 2 : Analyse chimique — Calculs volumétriques et gravimétriques",
-   "count": 11
+   "count": 25
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|13",
    "title": "Chapitre 2 : Analyse chimique — Exercices du chapitre",
-   "count": 8
+   "count": 16
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|14",
    "title": "Chapitre 3 : Équilibre chimique — Réactions réversibles et équilibre dynamique",
-   "count": 14
+   "count": 23
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|15",
    "title": "Chapitre 3 : Équilibre chimique — Facteurs affectant la position d'équilibre",
-   "count": 11
+   "count": 26
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|16",
    "title": "Chapitre 3 : Équilibre chimique — Énergie d'activation et effet des catalyseurs",
-   "count": 12
+   "count": 25
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|17",
    "title": "Chapitre 3 : Équilibre chimique — Solutions électrolytiques et degré de dissociation",
-   "count": 12
+   "count": 25
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|18",
    "title": "Chapitre 3 : Équilibre chimique — Constantes d'ionisation et produit ionique de l'eau",
-   "count": 13
+   "count": 23
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|19",
    "title": "Chapitre 3 : Équilibre chimique — Produit de solubilité",
-   "count": 10
+   "count": 16
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|20",
    "title": "Chapitre 3 : Équilibre chimique — Exercices du chapitre",
-   "count": 7
+   "count": 19
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|21",
    "title": "Chapitre 4 : Électrochimie — Piles galvaniques, électrodes et réactions",
-   "count": 14
+   "count": 22
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|22",
    "title": "Chapitre 4 : Électrochimie — Série électrochimique et potentiels standards",
-   "count": 10
+   "count": 21
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|23",
    "title": "Chapitre 4 : Électrochimie — Accumulateurs, corrosion et protection",
-   "count": 13
+   "count": 21
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|24",
    "title": "Chapitre 4 : Électrochimie — Lois de Faraday et électrolyse",
-   "count": 14
+   "count": 21
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|25",
    "title": "Chapitre 4 : Électrochimie — Exercices du chapitre",
-   "count": 8
+   "count": 16
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|26",
    "title": "Chapitre 5 : Chimie organique — Introduction, théorie de la force vitale et formules",
-   "count": 16
+   "count": 24
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|27",
    "title": "Chapitre 5 : Chimie organique — Alcanes : nomenclature et préparation",
-   "count": 12
+   "count": 19
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|28",
    "title": "Chapitre 5 : Chimie organique — Alcènes : préparation et réactions",
-   "count": 12
+   "count": 18
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|29",
    "title": "Chapitre 5 : Chimie organique — Polymérisation et alcynes",
-   "count": 10
+   "count": 22
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|30",
    "title": "Chapitre 5 : Chimie organique — Benzène : préparation et réactions",
-   "count": 14
+   "count": 20
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|31",
    "title": "Chapitre 5 : Chimie organique — Alcools : nomenclature et propriétés",
-   "count": 12
+   "count": 20
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|32",
    "title": "Chapitre 5 : Chimie organique — Phénols, acides carboxyliques et esters",
-   "count": 11
+   "count": 20
   },
   {
    "lessonId": "g|sec-3|chemistry|fr|33",
    "title": "Chapitre 5 : Chimie organique — Exercices du chapitre",
-   "count": 4
+   "count": 15
   }
  ],
  "lessons": [
