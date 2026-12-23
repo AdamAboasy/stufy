@@ -810,6 +810,11 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                 const base = activeStudent.academicPath || { languageTrack: 'arabic' as const, system: 'general' as const };
                 onUpdateStudent({ ...activeStudent, academicPath: { ...base, religiousEducation: choice } });
               }}
+              onChooseStudyLanguage={choice => {
+                if (!onUpdateStudent || isAdmin) return;
+                const base = activeStudent.academicPath || { languageTrack: 'arabic' as const, system: 'general' as const };
+                onUpdateStudent({ ...activeStudent, academicPath: { ...base, studyLanguage: choice } });
+              }}
               readOnly={isAdmin}
               onQuizResult={onUpdateStudent && !isAdmin ? handleQuizResult : undefined}
               onQuizResults={onUpdateStudent && !isAdmin ? handleQuizResults : undefined}
