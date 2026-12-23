@@ -23,6 +23,10 @@ export type QuestionFormat = 'blank' | 'mcq' | 'open';
  */
 export type QuestionSource = 'printed' | 'authored' | 'ocr-generated';
 
+/** مصدر إجابة السؤال */
+export type AnswerSource = 'generated' | 'printed' | 'printed_supplement';
+const ANSWER_SOURCES: readonly string[] = ['generated', 'printed', 'printed_supplement'];
+
 export interface GeneratedQuestion {
   id: string;
   lessonId: string;
@@ -34,6 +38,11 @@ export interface GeneratedQuestion {
   sourcePage: number;
   /** منقول من الكتاب ولا مولّد — إلزامي وقت التحقق */
   source?: QuestionSource;
+  /**
+   * مصدر الإجابة نفسها (مش مصدر نص السؤال): مولّدة، مطبوعة في الكتاب،
+   * أو من ملحق إجابات. اختياري في البيانات القديمة، ومتحقَّق منه لو موجود.
+   */
+  answerSource?: AnswerSource;
   /**
    * قصّة الشكل من صفحة الكتاب، اختيارية: مسار ثابت تحت public/questions/
    * (مثال "/questions/g_sec-1_arabic_ar/t12-3.webp"). السؤال من غير صورة
@@ -425,6 +434,8 @@ export const validateBank = (bank: QuestionBank): string[] => {
       problems.push(`unsupported format: ${q.id}`);
     if (q.source !== 'printed' && q.source !== 'authored' && q.source !== 'ocr-generated')
       problems.push(`question without a source label: ${q.id}`);
+    if (q.answerSource !== undefined && !ANSWER_SOURCES.includes(q.answerSource))
+      problems.push(`unknown answerSource: ${q.id}`);
     if (q.image !== undefined) {
       // المسار لازم يكون تحت مجلد الأصول وبامتداد صورة معروفة، عشان مفيش صورة
       // من برّه الريبو ولا ملف مش صورة يتعرض للطالب

@@ -662,3 +662,17 @@ confirmed.
 exponents in the source is wrong in a way a reader cannot spot from the built
 text alone. Until the restore step above exists, treat any bank rebuilt with the
 old `repair` as `needsRebuild` even when its file looks clean.
+
+## `answerSource` — مصدر الإجابة
+
+`source` بيقول مصدر **نص السؤال** (`printed` / `authored` / `ocr-generated`)، و`answerSource` بيقول مصدر **الإجابة**:
+
+| القيمة | معناها |
+|---|---|
+| `generated` | إجابة مولّدة (والمراجعة مسؤولية من ولّدها) |
+| `printed` | إجابة مطبوعة في الكتاب نفسه |
+| `printed_supplement` | إجابة من ملحق/كتاب إجابات منفصل |
+
+**الحالة في الكود:** `validateBank` بيرفض أي قيمة تانية غير التلاتة دول. الحقل **اختياري** عشان البنوك القديمة، لكن **إلزامي لأي بنك خارجي جديد** (اللي أسئلته عليها `sourceBook`).
+
+**الفجوة المعروفة:** من ٩٬٤٧٨ سؤال خارجي على المنصة، ٨٬٢٩٥ عندهم `answerSource` (٨٧٫٥٪). الباقي (١٬١٨٣) أسئلة بنوك اترفعت قبل ما الحقل يتوحّد، وأغلبها كتاب الطالب عربي بكالوريا (٨٥٨) — ملفها المصدر مش موجود عندنا، فمينفعش نستنتج القيمة من غير المصدر.

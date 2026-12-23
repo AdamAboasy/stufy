@@ -124,6 +124,14 @@ test('السؤال المطبوع المقالي بيتقبل: سؤال زي م�
   assert.ok(validateBank({ bookKey: 'b', generated: true, perLesson: [], questions: [withOptions] }).some(p => p.includes('options')));
 });
 
+test('answerSource: القيم التلاتة بتتقبل والقيمة الغلط بتترفض', () => {
+  const mk = (v: string) => ({ ...q({ id: 'l1#7' }), answerSource: v });
+  for (const v of ['generated', 'printed', 'printed_supplement'])
+    assert.deepEqual(validateBank({ bookKey: 'b', generated: true, perLesson: [], questions: [mk(v) as never] }), []);
+  const bad = validateBank({ bookKey: 'b', generated: true, perLesson: [], questions: [mk('authored') as never] });
+  assert.ok(bad.some(p => p.includes('answerSource')));
+});
+
 test('سؤال من غير تصنيف مصدر بيترفض', () => {
   const unlabelled = { ...q({ id: 'l1#9' }), source: undefined };
   const problems = validateBank({ bookKey: 'b', generated: true, perLesson: [], questions: [unlabelled] });
