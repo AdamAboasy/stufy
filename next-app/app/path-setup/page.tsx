@@ -99,7 +99,7 @@ function Editor({ initialStage, initialPath, student, uid, canSave }: {
       {feedback && <p role={feedback.ok ? 'status' : 'alert'} className={feedback.ok ? 'text-xs text-emerald-700' : 'text-xs text-rose-700'}>{feedback.text}</p>}
       {system === 'baccalaureate' && stageId !== 'sec-2' && <p className="text-[11px] text-slate-600">مفيش بنوك للبكالوريا في المرحلة دي حاليًا.</p>}
     </form>
-    <StudentQuestionsList stageId={stageId} system={system} secondLanguage={showLanguage ? path.secondLanguage : null}
+    <StudentQuestionsList stageId={stageId} system={system} languageTrack={path.languageTrack ?? null} secondLanguage={showLanguage ? path.secondLanguage : null}
       bacTrack={system === 'baccalaureate' ? path.bacTrack : null} religiousEducation={path.religiousEducation}
       subjectIds={student?.studyProfile?.subjectIds ?? []} plan={student ? effectivePlan(student) : 'Free'} />
   </div>;
