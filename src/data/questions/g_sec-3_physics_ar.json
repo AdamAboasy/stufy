@@ -19892,19 +19892,20 @@
    "lessonId": "g|sec-3|physics|ar|1",
    "format": "mcq",
    "prompt": "(مصر 2025) أميتر مقاومته (R) يتكون من جلفانومتر مقاومته 45 Ω ومجزئه تيار (R_s) فإذا كان التيار المار في الجلفانومتر يمثل 1/5 التيار المار في المجزئ فما مقاومة الأميتر (R)؟ ........",
-   "answer": "7.5 Ω",
+   "answer": "11.25 Ω",
    "generated": true,
    "sourcePage": 197,
    "source": "printed",
    "sourceBook": "الخبير — بنك أسئلة الفيزياء — الصف الثالث الثانوي (الثانوية العامة 2027)",
    "options": [
     "9 Ω",
-    "7.5 Ω",
+    "11.25 Ω",
     "10 Ω",
     "15 Ω"
    ],
    "answerSource": "generated",
-   "verified": false
+   "verified": true,
+   "fix_note": "1/5 من التيار في الجلفانومتر ⇒ Rs = Rg×(1/5)/(4/5) = 45/4 = 11.25 Ω (كانت 7.5 Ω، وهي تطابق 1/7)"
   },
   {
    "id": "g|sec-3|physics|ar|1#452",
@@ -21726,25 +21727,6 @@
     "10 V",
     "Zero"
    ],
-   "verified": false
-  },
-  {
-   "id": "g|sec-3|physics|ar|2#121",
-   "lessonId": "g|sec-3|physics|ar|2",
-   "format": "mcq",
-   "prompt": "لفة واحدة من سلك على شكل مستطيل طوله 10 cm وعرضه 5 cm ومستواه عمودي على اتجاه مجال مغناطيسي كثافة فيضه 1 × 10⁻³ wb/m² ، فإن القوة الدافعة الكهربية المستحثة الناتجة في هذه اللفة عندما يختفي الفيض في زمن قدره 2 ms تساوي ........",
-   "answer": "25 × 10⁻³ V",
-   "generated": true,
-   "sourcePage": 233,
-   "source": "printed",
-   "sourceBook": "الخبير — بنك أسئلة الفيزياء — الصف الثالث الثانوي (الثانوية العامة 2027)",
-   "options": [
-    "25 × 10⁻³ V",
-    "5 × 10⁻³ V",
-    "10 × 10⁻³ V",
-    "15 × 10⁻³ V"
-   ],
-   "answerSource": "generated",
    "verified": false
   },
   {
@@ -23953,25 +23935,6 @@
    "verified": false
   },
   {
-   "id": "g|sec-3|physics|ar|2#248",
-   "lessonId": "g|sec-3|physics|ar|2",
-   "format": "mcq",
-   "prompt": "عندما يولد ملف الدينامو ق.د.ك = نصف ق.د.ك العظمى تكون الزاوية المحصورة بين العمودي على الملف واتجاه خطوط الفيض المغناطيسي تساوي .........",
-   "answer": "60°",
-   "generated": true,
-   "sourcePage": 280,
-   "source": "printed",
-   "sourceBook": "الخبير — بنك أسئلة الفيزياء — الصف الثالث الثانوي (الثانوية العامة 2027)",
-   "options": [
-    "90°",
-    "60°",
-    "45°",
-    "30°"
-   ],
-   "answerSource": "generated",
-   "verified": false
-  },
-  {
    "id": "g|sec-3|physics|ar|2#249",
    "lessonId": "g|sec-3|physics|ar|2",
    "format": "mcq",
@@ -24499,25 +24462,6 @@
     "960 V",
     "96 V",
     "19.2 V"
-   ],
-   "answerSource": "generated",
-   "verified": false
-  },
-  {
-   "id": "g|sec-3|physics|ar|2#278",
-   "lessonId": "g|sec-3|physics|ar|2",
-   "format": "mcq",
-   "prompt": "إذا كانت ق.د.ك المترددة تعطى من العلاقة: e.m.f = 200 sin 18000 t ، فإن الطاقة المستنفذة في مقاومة 20 Ω خلال دورة واحدة فقط للتيار المتردد تساوي .........",
-   "answer": "20 J",
-   "generated": true,
-   "sourcePage": 285,
-   "source": "printed",
-   "sourceBook": "الخبير — بنك أسئلة الفيزياء — الصف الثالث الثانوي (الثانوية العامة 2027)",
-   "options": [
-    "2000 J",
-    "200 J",
-    "20 J",
-    "2 J"
    ],
    "answerSource": "generated",
    "verified": false
@@ -25829,25 +25773,6 @@
     "②",
     "③",
     "④"
-   ],
-   "answerSource": "generated",
-   "verified": false
-  },
-  {
-   "id": "g|sec-3|physics|ar|2#350",
-   "lessonId": "g|sec-3|physics|ar|2",
-   "format": "mcq",
-   "prompt": "وصل طالب محولًا مثاليًا بمصدر جهد مقداره 24 V فقاس 8 V في الملف الثانوي، فإذا عكست دائرة الملف الابتدائي والثانوي فإن مقدار الجهد الناتج في هذه الحالة يساوي .........",
-   "answer": "24 V",
-   "generated": true,
-   "sourcePage": 310,
-   "source": "printed",
-   "sourceBook": "الخبير — بنك أسئلة الفيزياء — الصف الثالث الثانوي (الثانوية العامة 2027)",
-   "options": [
-    "72 V",
-    "24 V",
-    "8 V",
-    "3 V"
    ],
    "answerSource": "generated",
    "verified": false
@@ -27259,7 +27184,7 @@
    "lessonId": "g|sec-3|physics|ar|3",
    "format": "mcq",
    "prompt": "ملف حث يمر به تيار متردد تردده 500 Hz معامل حثه الذاتي 0.21 H والقيمة الفعالة للقوة الدافعة المترددة 220 V فإن مفاعلته الحثية والنهاية العظمى لشدة التيار المار به على الترتيب تساوي .........",
-   "answer": "0.471 A - 660 Ω",
+   "answer": "0.333 A - 660 Ω",
    "generated": true,
    "sourcePage": 336,
    "source": "printed",
@@ -27267,11 +27192,12 @@
    "options": [
     "47.1 A - 660 Ω",
     "0.471 A - 60 Ω",
-    "0.471 A - 660 Ω",
+    "0.333 A - 660 Ω",
     "4.71 A - 66 Ω"
    ],
    "answerSource": "generated",
-   "verified": false
+   "verified": true,
+   "fix_note": "XL = 2π×500×0.21 = 660 Ω، I = 220/660 = 0.333 A (كانت 0.471 = 220√2/660)"
   },
   {
    "id": "g|sec-3|physics|ar|3#64",
@@ -27298,7 +27224,7 @@
    "lessonId": "g|sec-3|physics|ar|3",
    "format": "mcq",
    "prompt": "أربع ملفات حث عديمة المقاومة معامل الحث الذاتي لكل منها 0.14 H وصلت جميعًا على التوالي مرة وعلى التوازي مرة أخرى مع مصدر متردد تردده 50 Hz، فإن المفاعلة الحثية للتيار المتردد في كل حالة على الترتيب .........",
-   "answer": "11 Ω - 176 Ω",
+   "answer": "176 Ω - 11 Ω",
    "generated": true,
    "sourcePage": 336,
    "source": "printed",
@@ -27306,11 +27232,12 @@
    "options": [
     "10 Ω - 176 Ω",
     "11 Ω - 167 Ω",
-    "11 Ω - 176 Ω",
+    "176 Ω - 11 Ω",
     "10 Ω - 167 Ω"
    ],
    "answerSource": "generated",
-   "verified": false
+   "verified": true,
+   "fix_note": "توالي: XL = 2π×50×0.56 = 176 Ω؛ توازي: 2π×50×0.035 = 11 Ω — الترتيب كان معكوسًا"
   },
   {
    "id": "g|sec-3|physics|ar|3#66",
@@ -31042,25 +30969,6 @@
    "verified": false
   },
   {
-   "id": "g|sec-3|physics|ar|4#38",
-   "lessonId": "g|sec-3|physics|ar|4",
-   "format": "mcq",
-   "prompt": "(استرشادي 2025) جسم درجة حرارته (T) كلفن، الطول الموجي الذي له أقصى شدة إشعاع يساوي (λ) فعند زيادة درجة حرارة الجسم بمقدار (3 T) كلفن فإن الطول الموجي الذي له أقصى شدة إشعاع يصبح ........",
-   "answer": "λ/4",
-   "generated": true,
-   "sourcePage": 393,
-   "source": "printed",
-   "sourceBook": "الخبير — بنك أسئلة الفيزياء — الصف الثالث الثانوي (الثانوية العامة 2027)",
-   "options": [
-    "λ/3",
-    "3λ",
-    "λ/4",
-    "4λ"
-   ],
-   "answerSource": "generated",
-   "verified": false
-  },
-  {
    "id": "g|sec-3|physics|ar|4#39",
    "lessonId": "g|sec-3|physics|ar|4",
    "format": "mcq",
@@ -32515,25 +32423,6 @@
    "verified": false
   },
   {
-   "id": "g|sec-3|physics|ar|4#119",
-   "lessonId": "g|sec-3|physics|ar|4",
-   "format": "mcq",
-   "prompt": "(استرشادي 2025) عندما يصطدم فوتون الأشعة السينية له طول موجي 1.2×10⁻¹¹ m بإلكترون، يكون تردد الفوتون المشتت 1.5×10¹⁹ Hz فإن الطاقة الحركية التي يكتسبها الإلكترون هي ........ (حيث c = 3×10⁸ m/s، h = 6.625×10⁻³⁴ J.s)",
-   "answer": "6.625×10⁻¹⁵ J",
-   "generated": true,
-   "sourcePage": 418,
-   "source": "printed",
-   "sourceBook": "الخبير — بنك أسئلة الفيزياء — الصف الثالث الثانوي (الثانوية العامة 2027)",
-   "options": [
-    "2.955×10⁻¹⁹ J",
-    "8.752×10⁻¹⁶ J",
-    "1.257×10⁻¹⁷ J",
-    "6.625×10⁻¹⁵ J"
-   ],
-   "answerSource": "generated",
-   "verified": false
-  },
-  {
    "id": "g|sec-3|physics|ar|4#120",
    "lessonId": "g|sec-3|physics|ar|4",
    "format": "mcq",
@@ -33650,7 +33539,7 @@
    "lessonId": "g|sec-3|physics|ar|5",
    "format": "mcq",
    "prompt": "أكبر طاقة في الحالات الآتية هو انتقال الإلكترون من ........",
-   "answer": "n = ∞ → n = 2",
+   "answer": "n = 2 → n = 1",
    "generated": true,
    "sourcePage": 434,
    "source": "printed",
@@ -33662,7 +33551,8 @@
     "n = ∞ → n = 2"
    ],
    "answerSource": "generated",
-   "verified": false
+   "verified": true,
+   "fix_note": "أكبر طاقة: 2→1 = 10.2 eV، وهي أكبر من ∞→2 = 3.4 eV"
   },
   {
    "id": "g|sec-3|physics|ar|5#37",
@@ -39008,42 +38898,42 @@
   {
    "lessonId": "g|sec-3|physics|ar|0",
    "title": "الفصل الأول: التيار الكهربي وقانون أوم وكيرتشوف",
-   "count": 384
+   "count": 331
   },
   {
    "lessonId": "g|sec-3|physics|ar|1",
    "title": "الفصل الثاني: التأثير المغناطيسي والتيار الكهربي",
-   "count": 532
+   "count": 447
   },
   {
    "lessonId": "g|sec-3|physics|ar|2",
    "title": "الفصل الثالث: الحث الكهرومغناطيسي",
-   "count": 396
+   "count": 350
   },
   {
    "lessonId": "g|sec-3|physics|ar|3",
    "title": "الفصل الرابع: دوائر التيار المتردد",
-   "count": 259
+   "count": 240
   },
   {
    "lessonId": "g|sec-3|physics|ar|4",
    "title": "الفصل الخامس: ازدواجية الموجة والجسيم",
-   "count": 170
+   "count": 146
   },
   {
    "lessonId": "g|sec-3|physics|ar|5",
    "title": "الفصل السادس: الأطياف الذرية",
-   "count": 105
+   "count": 91
   },
   {
    "lessonId": "g|sec-3|physics|ar|6",
    "title": "الفصل السابع: الليزر",
-   "count": 87
+   "count": 75
   },
   {
    "lessonId": "g|sec-3|physics|ar|7",
    "title": "الفصل الثامن: الإلكترونيات الحديثة",
-   "count": 138
+   "count": 123
   }
  ],
  "lessons": [

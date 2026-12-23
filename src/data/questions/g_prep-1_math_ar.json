@@ -7216,7 +7216,7 @@
    "format": "mcq",
    "prompt": "ناتج 3/4 - 1/2 يساوي ........",
    "options": [
-    "2/4",
+    "3/4",
     "5/4",
     "1/4",
     "1/2"
@@ -7224,7 +7224,8 @@
    "answer": "1/4",
    "generated": true,
    "sourcePage": 26,
-   "source": "authored"
+   "source": "authored",
+   "fix_note": "خيار مكرر/مساوي في القيمة (2/4) اتغيّر لـ3/4"
   },
   {
    "id": "g|prep-1|math|ar|4#20",
@@ -7392,7 +7393,7 @@
    "format": "mcq",
    "prompt": "ناتج 5/6 - 1/6 يساوي ........",
    "options": [
-    "6/6",
+    "5/6",
     "2/3",
     "4/12",
     "1"
@@ -7400,7 +7401,8 @@
    "answer": "2/3",
    "generated": true,
    "sourcePage": 26,
-   "source": "authored"
+   "source": "authored",
+   "fix_note": "خيار مكرر/مساوي في القيمة (6/6) اتغيّر لـ5/6"
   },
   {
    "id": "g|prep-1|math|ar|4#31",
@@ -24869,27 +24871,27 @@
   {
    "lessonId": "g|prep-1|math|ar|0",
    "title": "1-1 التناسب",
-   "count": 111
+   "count": 100
   },
   {
    "lessonId": "g|prep-1|math|ar|1",
    "title": "1-2 تطبيقات النسبة والتناسب",
-   "count": 135
+   "count": 100
   },
   {
    "lessonId": "g|prep-1|math|ar|2",
    "title": "1-3 المجموعات والعمليات عليها",
-   "count": 114
+   "count": 100
   },
   {
    "lessonId": "g|prep-1|math|ar|3",
    "title": "1-4 العمليات على الأعداد الصحيحة",
-   "count": 131
+   "count": 100
   },
   {
    "lessonId": "g|prep-1|math|ar|4",
    "title": "1-5 العمليات على الأعداد النسبية",
-   "count": 128
+   "count": 100
   },
   {
    "lessonId": "g|prep-1|math|ar|5",

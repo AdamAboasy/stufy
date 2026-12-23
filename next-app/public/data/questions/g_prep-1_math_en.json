@@ -1190,13 +1190,14 @@
    "options": [
     "3/2",
     "2/3",
-    "6/9",
-    "12/18"
+    "3/4",
+    "5/8"
    ],
    "answer": "2/3",
    "generated": true,
    "sourcePage": 2,
-   "source": "authored"
+   "source": "authored",
+   "fix_note": "خيار مساوي للإجابة (أو مساوي لخيار تاني) في سؤال أبسط صورة: ['3/2', '2/3', '6/9', '12/18'] ← ['3/2', '2/3', '3/4', '5/8']"
   },
   {
    "id": "g|prep-1|math|en|0#101",
@@ -6918,14 +6919,15 @@
    "prompt": "The fraction 12/18 in simplest form is",
    "options": [
     "12/17",
-    "6/9",
+    "4/9",
     "18/12",
     "2/3"
    ],
    "answer": "2/3",
    "generated": true,
    "sourcePage": 25,
-   "source": "authored"
+   "source": "authored",
+   "fix_note": "خيار مساوي للإجابة (أو مساوي لخيار تاني) في سؤال أبسط صورة: ['12/17', '6/9', '18/12', '2/3'] ← ['12/17', '4/9', '18/12', '2/3']"
   },
   {
    "id": "g|prep-1|math|en|4#38",
@@ -6933,7 +6935,7 @@
    "format": "mcq",
    "prompt": "The fraction 15/25 in simplest form is",
    "options": [
-    "15/24",
+    "15/27",
     "25/15",
     "5/8",
     "3/5"
@@ -6941,7 +6943,8 @@
    "answer": "3/5",
    "generated": true,
    "sourcePage": 25,
-   "source": "authored"
+   "source": "authored",
+   "fix_note": "خيار مساوي للإجابة (أو مساوي لخيار تاني) في سؤال أبسط صورة: ['15/24', '25/15', '5/8', '3/5'] ← ['15/27', '25/15', '5/8', '3/5']"
   },
   {
    "id": "g|prep-1|math|en|4#39",
@@ -6950,14 +6953,15 @@
    "prompt": "The fraction 24/36 in simplest form is",
    "options": [
     "24/35",
-    "12/18",
+    "18/24",
     "2/3",
     "36/24"
    ],
    "answer": "2/3",
    "generated": true,
    "sourcePage": 25,
-   "source": "authored"
+   "source": "authored",
+   "fix_note": "خيار مساوي للإجابة (أو مساوي لخيار تاني) في سؤال أبسط صورة: ['24/35', '12/18', '2/3', '36/24'] ← ['24/35', '18/24', '2/3', '36/24']"
   },
   {
    "id": "g|prep-1|math|en|4#40",
@@ -6968,12 +6972,13 @@
     "56/42",
     "3/4",
     "42/55",
-    "21/28"
+    "21/24"
    ],
    "answer": "3/4",
    "generated": true,
    "sourcePage": 25,
-   "source": "authored"
+   "source": "authored",
+   "fix_note": "خيار مساوي للإجابة (أو مساوي لخيار تاني) في سؤال أبسط صورة: ['56/42', '3/4', '42/55', '21/28'] ← ['56/42', '3/4', '42/55', '21/24']"
   },
   {
    "id": "g|prep-1|math|en|4#41",
@@ -6981,7 +6986,7 @@
    "format": "mcq",
    "prompt": "The fraction 18/27 in simplest form is",
    "options": [
-    "18/26",
+    "18/24",
     "2/3",
     "27/18",
     "9/13"
@@ -6989,7 +6994,8 @@
    "answer": "2/3",
    "generated": true,
    "sourcePage": 25,
-   "source": "authored"
+   "source": "authored",
+   "fix_note": "خيار مساوي للإجابة (أو مساوي لخيار تاني) في سؤال أبسط صورة: ['18/26', '2/3', '27/18', '9/13'] ← ['18/24', '2/3', '27/18', '9/13']"
   },
   {
    "id": "g|prep-1|math|en|4#42",
@@ -6998,14 +7004,15 @@
    "prompt": "The fraction 45/60 in simplest form is",
    "options": [
     "45/59",
-    "15/20",
+    "15/21",
     "3/4",
     "60/45"
    ],
    "answer": "3/4",
    "generated": true,
    "sourcePage": 25,
-   "source": "authored"
+   "source": "authored",
+   "fix_note": "خيار مساوي للإجابة (أو مساوي لخيار تاني) في سؤال أبسط صورة: ['45/59', '15/20', '3/4', '60/45'] ← ['45/59', '15/21', '3/4', '60/45']"
   },
   {
    "id": "g|prep-1|math|en|4#43",
@@ -7013,7 +7020,7 @@
    "format": "mcq",
    "prompt": "The fraction 28/35 in simplest form is",
    "options": [
-    "28/34",
+    "28/36",
     "14/17",
     "35/28",
     "4/5"
@@ -7021,7 +7028,8 @@
    "answer": "4/5",
    "generated": true,
    "sourcePage": 25,
-   "source": "authored"
+   "source": "authored",
+   "fix_note": "خيار مساوي للإجابة (أو مساوي لخيار تاني) في سؤال أبسط صورة: ['28/34', '14/17', '35/28', '4/5'] ← ['28/36', '14/17', '35/28', '4/5']"
   },
   {
    "id": "g|prep-1|math|en|4#44",
@@ -7032,12 +7040,13 @@
     "3/4",
     "54/71",
     "72/54",
-    "27/36"
+    "27/32"
    ],
    "answer": "3/4",
    "generated": true,
    "sourcePage": 25,
-   "source": "authored"
+   "source": "authored",
+   "fix_note": "خيار مساوي للإجابة (أو مساوي لخيار تاني) في سؤال أبسط صورة: ['3/4', '54/71', '72/54', '27/36'] ← ['3/4', '54/71', '72/54', '27/32']"
   },
   {
    "id": "g|prep-1|math|en|4#45",
