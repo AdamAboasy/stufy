@@ -161,6 +161,7 @@ export const StudentQuestions: React.FC<Props> = ({
   onSessionOpened,
   religiousEducation = null,
   onChooseReligiousEducation,
+  onChooseStudyLanguage,
   academicPath = null,
   subjectIds = [],
   onCompletePath,
