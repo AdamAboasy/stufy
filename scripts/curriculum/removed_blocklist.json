@@ -1,0 +1,123 @@
+{
+ "updated": "2026-12-23",
+ "note": "كل سؤال اتشال من أي بنك، ببصمة نصه وسبب شيله. check_blocklist.py بيقارن أي ملف جديد بالبصمات دي قبل الرفع.",
+ "removed": [
+  {
+   "id": "b|sec-2|accounting|en|5#5",
+   "bookKey": "b|sec-2|accounting|en",
+   "fp": "e36eae9ba1d1f222",
+   "prompt": "Total assets in Omar’s Statement of Financial Position are:",
+   "reason": "مثال Omar Trading فيه أرقام متناقضة داخليًا: الأصول 100,000 مقابل الخصوم+الملكية 95,000، وميزان المراجعة 200,000 مدين مقابل 195,000 دائن. الميزانية والميزان مستحيل يتوازنوا بالفرق 5,000، فالسؤال مستحيل يتحل صح. اتشالوا بقرار Main؛ لو الكتاب ظهر نرجّعهم مصلحين.",
+   "date": "2026-12-23",
+   "source": "b_sec-2_accounting_REVIEW_REMOVED-4fc6678d.json"
+  },
+  {
+   "id": "b|sec-2|accounting|en|5#6",
+   "bookKey": "b|sec-2|accounting|en",
+   "fp": "712d5e85e7002803",
+   "prompt": "Total liabilities and equity in Omar’s Statement of Financial Position are:",
+   "reason": "مثال Omar Trading فيه أرقام متناقضة داخليًا: الأصول 100,000 مقابل الخصوم+الملكية 95,000، وميزان المراجعة 200,000 مدين مقابل 195,000 دائن. الميزانية والميزان مستحيل يتوازنوا بالفرق 5,000، فالسؤال مستحيل يتحل صح. اتشالوا بقرار Main؛ لو الكتاب ظهر نرجّعهم مصلحين.",
+   "date": "2026-12-23",
+   "source": "b_sec-2_accounting_REVIEW_REMOVED-4fc6678d.json"
+  },
+  {
+   "id": "b|sec-2|accounting|en|5#9",
+   "bookKey": "b|sec-2|accounting|en",
+   "fp": "c75add8f5d48462f",
+   "prompt": "The debit side total of Omar’s trial balance was:",
+   "reason": "مثال Omar Trading فيه أرقام متناقضة داخليًا: الأصول 100,000 مقابل الخصوم+الملكية 95,000، وميزان المراجعة 200,000 مدين مقابل 195,000 دائن. الميزانية والميزان مستحيل يتوازنوا بالفرق 5,000، فالسؤال مستحيل يتحل صح. اتشالوا بقرار Main؛ لو الكتاب ظهر نرجّعهم مصلحين.",
+   "date": "2026-12-23",
+   "source": "b_sec-2_accounting_REVIEW_REMOVED-4fc6678d.json"
+  },
+  {
+   "id": "b|sec-2|accounting|en|5#10",
+   "bookKey": "b|sec-2|accounting|en",
+   "fp": "bd4420740704e188",
+   "prompt": "The credit side total of Omar’s trial balance was:",
+   "reason": "مثال Omar Trading فيه أرقام متناقضة داخليًا: الأصول 100,000 مقابل الخصوم+الملكية 95,000، وميزان المراجعة 200,000 مدين مقابل 195,000 دائن. الميزانية والميزان مستحيل يتوازنوا بالفرق 5,000، فالسؤال مستحيل يتحل صح. اتشالوا بقرار Main؛ لو الكتاب ظهر نرجّعهم مصلحين.",
+   "date": "2026-12-23",
+   "source": "b_sec-2_accounting_REVIEW_REMOVED-4fc6678d.json"
+  },
+  {
+   "id": "b|sec-2|accounting|en|5#36",
+   "bookKey": "b|sec-2|accounting|en",
+   "fp": "ee7734d572baa24a",
+   "prompt": "In the Omar Trading example, total assets were:",
+   "reason": "مثال Omar Trading فيه أرقام متناقضة داخليًا: الأصول 100,000 مقابل الخصوم+الملكية 95,000، وميزان المراجعة 200,000 مدين مقابل 195,000 دائن. الميزانية والميزان مستحيل يتوازنوا بالفرق 5,000، فالسؤال مستحيل يتحل صح. اتشالوا بقرار Main؛ لو الكتاب ظهر نرجّعهم مصلحين.",
+   "date": "2026-12-23",
+   "source": "b_sec-2_accounting_REVIEW_REMOVED-4fc6678d.json"
+  },
+  {
+   "id": "b|sec-2|accounting|en|5#37",
+   "bookKey": "b|sec-2|accounting|en",
+   "fp": "8c5b4b876f96e4e1",
+   "prompt": "In the Omar Trading example, total liabilities and equity were:",
+   "reason": "مثال Omar Trading فيه أرقام متناقضة داخليًا: الأصول 100,000 مقابل الخصوم+الملكية 95,000، وميزان المراجعة 200,000 مدين مقابل 195,000 دائن. الميزانية والميزان مستحيل يتوازنوا بالفرق 5,000، فالسؤال مستحيل يتحل صح. اتشالوا بقرار Main؛ لو الكتاب ظهر نرجّعهم مصلحين.",
+   "date": "2026-12-23",
+   "source": "b_sec-2_accounting_REVIEW_REMOVED-4fc6678d.json"
+  },
+  {
+   "id": "b|sec-2|math|ar|1#7",
+   "bookKey": "b|sec-2|math|ar",
+   "fp": "8972fbbdb6aa52e2",
+   "prompt": "الضلع النهائي للزاوية 140 ينطبق على الضلع النهائي لكل من الزاويتين:",
+   "reason": "السؤال فاسد من الأصل: الضلع النهائي للزاوية 140° بينطبق على 500° و −220°، ومفيش خيار فيه زوج متطرف (الخيارات فيها 220° بالموجب). اتشال بقرار Main.",
+   "date": "2026-12-23",
+   "source": "b_sec-2_math_REVIEW_REMOVED-fd8a1af6.json"
+  },
+  {
+   "id": "b|sec-2|math|en|0#6",
+   "bookKey": "b|sec-2|math|en",
+   "fp": "e4ddcb63eb390c3e",
+   "prompt": "The terminal side of an angle of 140° coincides with the terminal side of:",
+   "reason": "السؤال فاسد من الأصل: الضلع النهائي للزاوية 140° بينطبق على 500° و −220°، ومفيش خيار فيه زوج متطرف (الخيارات فيها 220° بالموجب). اتشال بقرار Main.",
+   "date": "2026-12-23",
+   "source": "b_sec-2_math_REVIEW_REMOVED-fd8a1af6.json"
+  },
+  {
+   "id": "g|prep-2|science|ar|5#1",
+   "bookKey": "g|prep-2|science|ar",
+   "fp": "cdb1ad6d2ad175a2",
+   "prompt": "في المعادلة الموزونة: PCl5 + 4H2O → H3PO4 + 5HCl، ما مجموع أعداد معاملات جزيئات المتفاعلات ومجموع الأعداد التحتية للنواتج على الترتيب؟",
+   "reason": "سؤال بيحل بطريقتين: «مجموع معاملات المتفاعلات ومجموع الأعداد التحتية للنواتج». لو الـ1 الضمنية بتتعدّ الإجابة (5، 9)، ولو المكتوب بس الإجابة (5، 7). النسخة العربية مخزّنة (5، 9) والإنجليزية والفرنساوية (5، 7). سؤال غامض = مش سؤال. اتشال من التلات لغات بقرار Main.",
+   "date": "2026-12-23",
+   "source": "g_prep-2_science_REVIEW_REMOVED-f4e4141f.json"
+  },
+  {
+   "id": "g|prep-2|science|en|5#1",
+   "bookKey": "g|prep-2|science|en",
+   "fp": "59e82df1a8b160ed",
+   "prompt": "In the balanced equation PCl5 + 4H2O → H3PO4 + 5HCl, what is the total number of coefficients of reactant molecules and the total number of subscripts of the products respectively?",
+   "reason": "سؤال بيحل بطريقتين: «مجموع معاملات المتفاعلات ومجموع الأعداد التحتية للنواتج». لو الـ1 الضمنية بتتعدّ الإجابة (5، 9)، ولو المكتوب بس الإجابة (5، 7). النسخة العربية مخزّنة (5، 9) والإنجليزية والفرنساوية (5، 7). سؤال غامض = مش سؤال. اتشال من التلات لغات بقرار Main.",
+   "date": "2026-12-23",
+   "source": "g_prep-2_science_REVIEW_REMOVED-f4e4141f.json"
+  },
+  {
+   "id": "g|prep-2|science|fr|5#1",
+   "bookKey": "g|prep-2|science|fr",
+   "fp": "84d62a364596e839",
+   "prompt": "Dans l'équation équilibrée PCl5 + 4H2O → H3PO4 + 5HCl, quelle est la somme des coefficients des molécules des réactifs et la somme des indices des produits, respectivement?",
+   "reason": "سؤال بيحل بطريقتين: «مجموع معاملات المتفاعلات ومجموع الأعداد التحتية للنواتج». لو الـ1 الضمنية بتتعدّ الإجابة (5، 9)، ولو المكتوب بس الإجابة (5، 7). النسخة العربية مخزّنة (5، 9) والإنجليزية والفرنساوية (5، 7). سؤال غامض = مش سؤال. اتشال من التلات لغات بقرار Main.",
+   "date": "2026-12-23",
+   "source": "g_prep-2_science_REVIEW_REMOVED-f4e4141f.json"
+  },
+  {
+   "id": "g|sec-2|chemistry|ar|7#2",
+   "bookKey": "g|sec-2|chemistry|ar",
+   "fp": "a49c7bc00205436e",
+   "prompt": "عدد أيونات النحاس الموجودة في 16 جم من كبريتات النحاس CuSO4 يساوي:",
+   "reason": "عدد أيونات النحاس في 16 جم CuSO4 (M=160) = 0.1 مول = 6.02×10²² أيون. الموجود في الخيارات 1.2×10²³ وهو عدد الأيونات الكلية (0.2 مول)، فالسؤال بيحل بطريقتين. الإجابة الصح مش بين الخيارات. (اتشال قبل كده من النسخة 1097 ورجع مع دفعة التوليد.)",
+   "date": "2026-12-23",
+   "source": "g_sec-2_chemistry_ar_REVIEW_REMOVED-e685375a.json"
+  },
+  {
+   "id": "g|sec-2|chemistry|ar|10#184",
+   "bookKey": "g|sec-2|chemistry",
+   "fp": null,
+   "prompt": null,
+   "reason": "اتشال بواسطة وكيل الجودة — النص مش متاح في أي ملف عندي لحد دلوقتي",
+   "date": "2026-12-23",
+   "source": "parent report"
+  }
+ ]
+}
