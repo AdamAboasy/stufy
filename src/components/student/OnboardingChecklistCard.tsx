@@ -197,8 +197,8 @@ export const OnboardingChecklistCard: React.FC<OnboardingChecklistCardProps> = (
             </h2>
             <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-bold text-slate-600">
               {isArabic
-                ? `${checklist.resolvedCount} من ${checklist.totalCount} · ${checklist.percent}%`
-                : `${checklist.resolvedCount} of ${checklist.totalCount} · ${checklist.percent}%`}
+                ? `خطوات البداية ${checklist.resolvedCount}/${checklist.totalCount}`
+                : `Setup steps ${checklist.resolvedCount}/${checklist.totalCount}`}
             </span>
           </div>
           <p className="mt-1 text-xs leading-relaxed text-slate-600">{guidance}</p>

@@ -848,8 +848,8 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
 
         {/* ---------- EXAM ---------- */}
         {activeSubTab === 'exam' && (
-          <div className="space-y-4">
-            <div className="panel rounded-3xl border border-slate-200 p-5 space-y-4">
+          <div className="space-y-4 flex flex-col min-h-[calc(100dvh-14rem)]">
+            <div className="panel rounded-3xl border border-slate-200 p-5 space-y-4 flex-1">
               <h2 className="text-sm sm:text-base font-bold text-slate-900 flex items-center gap-2">
                 <Target aria-hidden="true" className="w-5 h-5 text-brand-blue-dark" />
                 {isArabic ? 'خطة الامتحان' : 'Exam plan'}
@@ -889,7 +889,11 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                           <div className="text-[11px] font-bold text-slate-900 break-words">{isArabic ? r.titleAr : r.title}</div>
                           <div className="text-[10px] text-slate-500 font-mono">{r.startDate} {isArabic ? '←' : '→'} {r.targetDate}</div>
                         </div>
-                        <span className="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 shrink-0">{r.status}</span>
+                        <span className="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 shrink-0">
+                          {isArabic
+                            ? (r.status === 'Completed' ? 'خلصت' : r.status === 'In Progress' ? 'شغالة' : 'لسه')
+                            : r.status}
+                        </span>
                       </div>
                     ))}
                   </div>
@@ -907,6 +911,27 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
                     >
                       {isArabic ? 'جدول المذاكرة' : 'Study schedule'}
                     </button>
+                  </div>
+
+                  <div className="mt-auto pt-2 space-y-2 border-t border-slate-100">
+                    <div className="text-[11px] font-bold text-slate-600">{isArabic ? 'الخطوة الجاية' : 'Next step'}</div>
+                    <button
+                      onClick={() => setActiveSubTab('questions')}
+                      className="w-full min-h-[44px] rounded-xl bg-brand-blue text-white text-xs font-bold"
+                    >
+                      {isArabic ? 'روح للاختبار' : 'Go to the check'}
+                    </button>
+                    <div className="flex items-center justify-between gap-2 text-[11px] text-slate-600">
+                      <span className="min-w-0 truncate">
+                        {isArabic ? 'آخر جولة مراجعة' : 'Last review round'}:{' '}
+                        {plan.rounds.length === 0
+                          ? (isArabic ? 'بدون' : 'None')
+                          : (isArabic ? plan.rounds[plan.rounds.length - 1].titleAr : plan.rounds[plan.rounds.length - 1].title)}
+                      </span>
+                      <span className="shrink-0 font-bold text-slate-700">
+                        {examDaysLeft} {isArabic ? 'يوم متبقي' : 'days left'}
+                      </span>
+                    </div>
                   </div>
                 </>
               )}
