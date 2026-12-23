@@ -12,6 +12,26 @@
    "lessonId": "g|sec-2|second-italian|any|2",
    "title": "Unità 2: Dov'è? (espressioni di luogo, c'è / ci sono, il partitivo, possessivi, ringraziare e rispondere)",
    "pages": null
+  },
+  {
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "title": "Unità 3: Una festa (passato prossimo, ausiliare essere o avere, participio passato regolare, espressioni di tempo, scrivere una email)",
+   "pages": null
+  },
+  {
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "title": "Unità 4: Quanti regali! (participio passato irregolare, avverbi di tempo con il passato prossimo, le date, mesi e stagioni, verbi modali al passato prossimo)",
+   "pages": null
+  },
+  {
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "title": "Unità 5: A tavola (possessivi con i nomi di famiglia, parlare dei pasti, la famiglia e i nomi di parentela, alcuni piatti italiani)",
+   "pages": null
+  },
+  {
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "title": "Unità 6: Cosa cuciniamo? (mi piace / mi piacciono, vorrei, gli alimenti e i gusti, volerci / metterci, il menù e le posate)",
+   "pages": null
   }
  ],
  "perLesson": [
@@ -24,6 +44,26 @@
    "lessonId": "g|sec-2|second-italian|any|2",
    "title": "Unità 2: Dov'è? (espressioni di luogo, c'è / ci sono, il partitivo, possessivi, ringraziare e rispondere)",
    "count": 142
+  },
+  {
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "title": "Unità 3: Una festa (passato prossimo, ausiliare essere o avere, participio passato regolare, espressioni di tempo, scrivere una email)",
+   "count": 61
+  },
+  {
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "title": "Unità 4: Quanti regali! (participio passato irregolare, avverbi di tempo con il passato prossimo, le date, mesi e stagioni, verbi modali al passato prossimo)",
+   "count": 60
+  },
+  {
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "title": "Unità 5: A tavola (possessivi con i nomi di famiglia, parlare dei pasti, la famiglia e i nomi di parentela, alcuni piatti italiani)",
+   "count": 62
+  },
+  {
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "title": "Unità 6: Cosa cuciniamo? (mi piace / mi piacciono, vorrei, gli alimenti e i gusti, volerci / metterci, il menù e le posate)",
+   "count": 65
   }
  ],
  "questions": [
@@ -33,9 +73,9 @@
    "format": "mcq",
    "prompt": "Completa: Vado ______ scuola ogni mattina.",
    "options": [
+    "a",
     "alla",
     "all'",
-    "a",
     "al"
    ],
    "answer": "a",
@@ -49,8 +89,8 @@
    "format": "mcq",
    "prompt": "Completa: Paolo telefona ______ amico.",
    "options": [
-    "all'",
     "al",
+    "all'",
     "alla",
     "allo"
    ],
@@ -65,9 +105,9 @@
    "format": "mcq",
    "prompt": "Completa: Dino è ______ Internet point.",
    "options": [
-    "all'",
     "al",
     "allo",
+    "all'",
     "alla"
    ],
    "answer": "all'",
@@ -81,8 +121,8 @@
    "format": "mcq",
    "prompt": "Completa: Andiamo ______ Alessia.",
    "options": [
-    "dalla",
     "da",
+    "dalla",
     "dal",
     "dalle"
    ],
@@ -113,10 +153,10 @@
    "format": "mcq",
    "prompt": "Completa: I quaderni sono ______ zaino.",
    "options": [
-    "nello",
     "nel",
     "nella",
-    "negli"
+    "negli",
+    "nello"
    ],
    "answer": "nello",
    "generated": true,
@@ -129,9 +169,9 @@
    "format": "mcq",
    "prompt": "Completa: Le chiavi sono ______ borsa.",
    "options": [
+    "nella",
     "nel",
     "nello",
-    "nella",
     "nelle"
    ],
    "answer": "nella",
@@ -162,8 +202,8 @@
    "prompt": "Completa: Il colore ______ libro è rosso.",
    "options": [
     "dello",
-    "della",
     "del",
+    "della",
     "dei"
    ],
    "answer": "del",
@@ -178,8 +218,8 @@
    "prompt": "Completa: Vengo ______ casa di Chiara.",
    "options": [
     "dal",
-    "dalla",
     "dallo",
+    "dalla",
     "dalle"
    ],
    "answer": "dalla",
@@ -193,10 +233,10 @@
    "format": "mcq",
    "prompt": "Che ora è? 10.30 si dice:",
    "options": [
-    "sono le dieci e mezza",
     "è la dieci e mezza",
     "sono le dieci e trenta minuti",
-    "è le dieci e mezza"
+    "è le dieci e mezza",
+    "sono le dieci e mezza"
    ],
    "answer": "sono le dieci e mezza",
    "generated": true,
@@ -209,8 +249,8 @@
    "format": "mcq",
    "prompt": "Che ora è? 13.00 si dice:",
    "options": [
-    "è l'una",
     "sono le una",
+    "è l'una",
     "è la una",
     "sono l'una"
    ],
@@ -257,10 +297,10 @@
    "format": "mcq",
    "prompt": "Che ora è? 8.15 si dice:",
    "options": [
+    "sono le otto e un quarto",
     "sono le otto e quarto",
     "è le otto e un quarto",
-    "sono le otto e quindici quarti",
-    "sono le otto e un quarto"
+    "sono le otto e quindici quarti"
    ],
    "answer": "sono le otto e un quarto",
    "generated": true,
@@ -273,10 +313,10 @@
    "format": "mcq",
    "prompt": "Che ora è? 9.45 si dice:",
    "options": [
-    "sono le dieci meno un quarto",
     "sono le nove e un quarto",
     "sono le dieci e un quarto",
-    "sono le nove meno quarto"
+    "sono le nove meno quarto",
+    "sono le dieci meno un quarto"
    ],
    "answer": "sono le dieci meno un quarto",
    "generated": true,
@@ -305,8 +345,8 @@
    "format": "mcq",
    "prompt": "Completa: L'ufficio è aperto ______ 9 ______ 17.",
    "options": [
-    "da / a",
     "dalle / alle",
+    "da / a",
     "dalle / alla",
     "dalla / alle"
    ],
@@ -337,8 +377,8 @@
    "format": "mcq",
    "prompt": "Completa: Il negozio ______ alle otto di sera.",
    "options": [
-    "chiude",
     "chiuda",
+    "chiude",
     "chiudi",
     "chiuso"
    ],
@@ -353,8 +393,8 @@
    "format": "mcq",
    "prompt": "Completa: Il museo apre ______ mattina alle nove.",
    "options": [
-    "la",
     "alla",
+    "la",
     "il",
     "di"
    ],
@@ -370,9 +410,9 @@
    "prompt": "Completa: Per esprimere dubbio si dice:",
    "options": [
     "certo, sicuro",
-    "mah, non so",
     "sì, esatto",
-    "certo che sì"
+    "certo che sì",
+    "mah, non so"
    ],
    "answer": "mah, non so",
    "generated": true,
@@ -401,10 +441,10 @@
    "format": "mcq",
    "prompt": "Completa: Non ______ dove sia Dino.",
    "options": [
+    "so",
     "sai",
     "sa",
-    "sanno",
-    "so"
+    "sanno"
    ],
    "answer": "so",
    "generated": true,
@@ -434,8 +474,8 @@
    "prompt": "Completa: Dino è in ritardo: non è ______.",
    "options": [
     "puntuali",
-    "puntualità",
     "puntuale",
+    "puntualità",
     "puntualizzare"
    ],
    "answer": "puntuale",
@@ -450,8 +490,8 @@
    "prompt": "Il cellulare serve per:",
    "options": [
     "cucinare",
-    "dormire",
     "telefonare",
+    "dormire",
     "camminare"
    ],
    "answer": "telefonare",
@@ -465,8 +505,8 @@
    "format": "mcq",
    "prompt": "Completa: Mando un ______ a Chiara con il cellulare.",
    "options": [
-    "messaggia",
     "messaggio",
+    "messaggia",
     "messaggiare",
     "messaggi"
    ],
@@ -482,9 +522,9 @@
    "prompt": "Completa: Dino ______ al computer da due ore.",
    "options": [
     "giocano",
+    "gioca",
     "giocare",
-    "giochi",
-    "gioca"
+    "giochi"
    ],
    "answer": "gioca",
    "generated": true,
@@ -499,8 +539,8 @@
    "options": [
     "post",
     "punto esatto",
-    "place",
-    "point"
+    "point",
+    "place"
    ],
    "answer": "point",
    "generated": true,
@@ -546,9 +586,9 @@
    "prompt": "Completa: Non risponde ______ al cellulare.",
    "options": [
     "niente persone",
+    "nessuno",
     "nulla gente",
-    "niente di gente",
-    "nessuno"
+    "niente di gente"
    ],
    "answer": "nessuno",
    "generated": true,
@@ -561,10 +601,10 @@
    "format": "mcq",
    "prompt": "Completa: Aspetta, ______ so dov'è.",
    "options": [
+    "forse",
     "forza",
     "forse no di",
-    "fors'anche no",
-    "forse"
+    "fors'anche no"
    ],
    "answer": "forse",
    "generated": true,
@@ -796,8 +836,8 @@
    "prompt": "Completa: Il gatto è ______ al tavolo.",
    "options": [
     "sopra",
-    "davanti",
     "sotto",
+    "davanti",
     "dentro"
    ],
    "answer": "sotto",
@@ -812,9 +852,9 @@
    "prompt": "Completa: Il libro è ______ al tavolo, non sotto.",
    "options": [
     "sotto",
-    "sopra",
     "dentro",
-    "dietro"
+    "dietro",
+    "sopra"
    ],
    "answer": "sopra",
    "generated": true,
@@ -829,8 +869,8 @@
    "options": [
     "dentro",
     "sopra",
-    "davanti",
-    "sotto"
+    "sotto",
+    "davanti"
    ],
    "answer": "davanti",
    "generated": true,
@@ -845,8 +885,8 @@
    "options": [
     "davanti",
     "sopra",
-    "dietro",
-    "dentro"
+    "dentro",
+    "dietro"
    ],
    "answer": "dietro",
    "generated": true,
@@ -861,8 +901,8 @@
    "options": [
     "sopra i",
     "dentro i",
-    "sotto i",
-    "tra"
+    "tra",
+    "sotto i"
    ],
    "answer": "tra",
    "generated": true,
@@ -875,9 +915,9 @@
    "format": "mcq",
    "prompt": "Completa: La farmacia è ______ alla banca.",
    "options": [
+    "accanto",
     "dentro",
     "sopra",
-    "accanto",
     "sotto"
    ],
    "answer": "accanto",
@@ -924,8 +964,8 @@
    "prompt": "Completa: ______ tre quaderni nello zaino.",
    "options": [
     "C'è",
-    "Ci è",
     "Ci sono",
+    "Ci è",
     "Sono tre di"
    ],
    "answer": "Ci sono",
@@ -973,8 +1013,8 @@
    "options": [
     "dei",
     "delle",
-    "dello",
-    "del"
+    "del",
+    "dello"
    ],
    "answer": "del",
    "generated": true,
@@ -1003,10 +1043,10 @@
    "format": "mcq",
    "prompt": "Completa: Bevo ______ latte.",
    "options": [
-    "del",
     "della",
     "dei",
-    "delle"
+    "delle",
+    "del"
    ],
    "answer": "del",
    "generated": true,
@@ -1020,8 +1060,8 @@
    "prompt": "Completa: Mangio ______ spaghetti.",
    "options": [
     "dei",
-    "delle",
     "degli",
+    "delle",
     "del"
    ],
    "answer": "degli",
@@ -1035,10 +1075,10 @@
    "format": "mcq",
    "prompt": "Completa: Questo è ______ libro.",
    "options": [
+    "il mio",
     "mio il",
     "il meo",
-    "lo mio",
-    "il mio"
+    "lo mio"
    ],
    "answer": "il mio",
    "generated": true,
@@ -1051,8 +1091,8 @@
    "format": "mcq",
    "prompt": "Completa: ______ è questa borsa? È di Chiara.",
    "options": [
-    "Di che",
     "Di chi",
+    "Di che",
     "Chi di",
     "A chi è di"
    ],
@@ -1084,9 +1124,9 @@
    "prompt": "Completa: ______ sorella si chiama Anna.",
    "options": [
     "La mia",
-    "Mia",
     "Mio",
-    "Il mia"
+    "Il mia",
+    "Mia"
    ],
    "answer": "Mia",
    "generated": true,
@@ -1115,8 +1155,8 @@
    "format": "mcq",
    "prompt": "Completa: Dov'è ______ zaino?",
    "options": [
-    "tuo il",
     "il tuo",
+    "tuo il",
     "lo tuo",
     "il tuo di te"
    ],
@@ -1132,9 +1172,9 @@
    "prompt": "Completa: ______ grazie!",
    "options": [
     "Molto",
-    "Molte",
     "Molti",
-    "Molta"
+    "Molta",
+    "Molte"
    ],
    "answer": "Molte",
    "generated": true,
@@ -1149,8 +1189,8 @@
    "options": [
     "grazie mille",
     "per favore",
-    "scusi",
-    "prego"
+    "prego",
+    "scusi"
    ],
    "answer": "prego",
    "generated": true,
@@ -1164,8 +1204,8 @@
    "prompt": "Completa: Grazie ______ aiuto.",
    "options": [
     "per il",
-    "per la",
     "per l'",
+    "per la",
     "per lo"
    ],
    "answer": "per l'",
@@ -1179,9 +1219,9 @@
    "format": "mcq",
    "prompt": "Completa: ______ scusi, dov'è la posta?",
    "options": [
+    "Mi",
     "Ti",
     "Si",
-    "Mi",
     "Ci"
    ],
    "answer": "Mi",
@@ -1195,8 +1235,8 @@
    "format": "mcq",
    "prompt": "Completa: La posta è ______ al supermercato.",
    "options": [
-    "vicino",
     "lontano",
+    "vicino",
     "dentro",
     "sotto"
    ],
@@ -1229,8 +1269,8 @@
    "options": [
     "nel",
     "dal",
-    "al",
-    "sul"
+    "sul",
+    "al"
    ],
    "answer": "sul",
    "generated": true,
@@ -1244,8 +1284,8 @@
    "prompt": "Completa: Il gatto dorme ______ letto.",
    "options": [
     "sul",
-    "nel",
     "dal",
+    "nel",
     "al"
    ],
    "answer": "nel",
@@ -1261,8 +1301,8 @@
    "options": [
     "alla",
     "nella",
-    "in",
-    "dalla"
+    "dalla",
+    "in"
    ],
    "answer": "in",
    "generated": true,
@@ -1277,8 +1317,8 @@
    "options": [
     "alla",
     "nella",
-    "da",
-    "in"
+    "in",
+    "da"
    ],
    "answer": "in",
    "generated": true,
@@ -3885,6 +3925,3666 @@
    "answer": "Falso",
    "generated": true,
    "sourcePage": 19,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#1",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Ieri ______ andato alla festa di Chiara.",
+   "options": [
+    "ho",
+    "è",
+    "hai",
+    "sono"
+   ],
+   "answer": "sono",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#2",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Noi ______ mangiato una pizza.",
+   "options": [
+    "abbiamo",
+    "siamo",
+    "avete",
+    "hanno"
+   ],
+   "answer": "abbiamo",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#3",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Dino ______ arrivato tardi.",
+   "options": [
+    "ha",
+    "sono",
+    "hanno",
+    "è"
+   ],
+   "answer": "è",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#4",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Loro ______ partiti alle otto.",
+   "options": [
+    "sono",
+    "hanno",
+    "è",
+    "abbiamo"
+   ],
+   "answer": "sono",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#5",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Chiara ______ aperto la porta.",
+   "options": [
+    "ha",
+    "è",
+    "sono",
+    "hanno"
+   ],
+   "answer": "ha",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#6",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Io ______ andato a casa.",
+   "options": [
+    "ho",
+    "è",
+    "abbiamo",
+    "sono"
+   ],
+   "answer": "sono",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#7",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Voi ______ visto un bel film.",
+   "options": [
+    "siete",
+    "avete",
+    "hanno",
+    "abbiamo"
+   ],
+   "answer": "avete",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#8",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Con il verbo andare il passato prossimo usa l'ausiliare:",
+   "options": [
+    "avere",
+    "stare",
+    "essere",
+    "fare"
+   ],
+   "answer": "essere",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#9",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Con il verbo mangiare il passato prossimo usa l'ausiliare:",
+   "options": [
+    "essere",
+    "stare",
+    "avere",
+    "andare"
+   ],
+   "answer": "avere",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#10",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: La festa ______ stata bellissima.",
+   "options": [
+    "ha",
+    "è",
+    "sono",
+    "hanno"
+   ],
+   "answer": "è",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#11",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Noi ______ rimasti a casa.",
+   "options": [
+    "abbiamo",
+    "siete",
+    "siamo",
+    "hanno"
+   ],
+   "answer": "siamo",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#12",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Hai ______ la email a Chiara?",
+   "options": [
+    "scritta",
+    "scritto",
+    "scritti",
+    "scrivere"
+   ],
+   "answer": "scritto",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#13",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Ho ______ una email.",
+   "options": [
+    "aperta",
+    "aperti",
+    "aprire",
+    "aperto"
+   ],
+   "answer": "aperto",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#14",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Ho ______ la email.",
+   "options": [
+    "chiusa",
+    "chiuso",
+    "chiusi",
+    "chiudere"
+   ],
+   "answer": "chiuso",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#15",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Che cosa ______ fatto ieri sera?",
+   "options": [
+    "sei",
+    "ha",
+    "avete",
+    "hai"
+   ],
+   "answer": "hai",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#16",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: ______ successo che Dino è arrivato tardi.",
+   "options": [
+    "Ha",
+    "Sono",
+    "È",
+    "Hanno"
+   ],
+   "answer": "È",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#17",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Ieri sera ______ una festa da Chiara.",
+   "options": [
+    "c'è stato",
+    "ci sono stata",
+    "ci è stata",
+    "c'è stata"
+   ],
+   "answer": "c'è stata",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#18",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Due giorni ______ sono andato al cinema.",
+   "options": [
+    "prima",
+    "dopo",
+    "fa",
+    "dopo di"
+   ],
+   "answer": "fa",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#19",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: ______ settimana ho incontrato Paolo.",
+   "options": [
+    "Il",
+    "La",
+    "Le",
+    "Gli"
+   ],
+   "answer": "La",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#20",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: L'anno ______ sono stato in Italia.",
+   "options": [
+    "scorso",
+    "passato di",
+    "scorsa",
+    "scorsi"
+   ],
+   "answer": "scorso",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#21",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: ______ mattina mi sono alzato tardi.",
+   "options": [
+    "Questo",
+    "Quest'",
+    "Questa",
+    "Queste"
+   ],
+   "answer": "Questa",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#22",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Non ______ mai stato a Roma.",
+   "options": [
+    "sono",
+    "ho",
+    "è",
+    "sei"
+   ],
+   "answer": "sono",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#23",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: ______ già mangiato.",
+   "options": [
+    "Sono",
+    "È",
+    "Ho",
+    "Ha"
+   ],
+   "answer": "Ho",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#24",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Dino non ______ ancora arrivato.",
+   "options": [
+    "ha",
+    "sono",
+    "è",
+    "hanno"
+   ],
+   "answer": "è",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#25",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Abbiamo ______ una bella serata.",
+   "options": [
+    "passato",
+    "passata",
+    "passati",
+    "passare"
+   ],
+   "answer": "passato",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#26",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Chiara ______ invitato tutti gli amici.",
+   "options": [
+    "è",
+    "sono",
+    "ha",
+    "hanno"
+   ],
+   "answer": "ha",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#27",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Gli amici ______ venuti alle nove.",
+   "options": [
+    "hanno",
+    "è",
+    "abbiamo",
+    "sono"
+   ],
+   "answer": "sono",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#28",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: ______ hai conosciuto Chiara?",
+   "options": [
+    "Di dove",
+    "Dove",
+    "Dove di",
+    "A dove è"
+   ],
+   "answer": "Dove",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#29",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: La festa è ______ in giardino.",
+   "options": [
+    "stata",
+    "stato",
+    "stati",
+    "stare"
+   ],
+   "answer": "stata",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#30",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Noi siamo ______ al cinema.",
+   "options": [
+    "andati",
+    "andato",
+    "andata",
+    "andare"
+   ],
+   "answer": "andati",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#31",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Lei è ______ a casa presto.",
+   "options": [
+    "tornato",
+    "tornati",
+    "tornata",
+    "tornare"
+   ],
+   "answer": "tornata",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#32",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Ho ______ il regalo a Chiara.",
+   "options": [
+    "data",
+    "dato",
+    "dati",
+    "dare"
+   ],
+   "answer": "dato",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#33",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Il passato prossimo di essere è:",
+   "options": [
+    "ho stato",
+    "sono stato",
+    "sono essere",
+    "ho essuto"
+   ],
+   "answer": "sono stato",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#34",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Il passato prossimo di avere è:",
+   "options": [
+    "sono avuto",
+    "ho avuto di",
+    "sono stato avuto",
+    "ho avuto"
+   ],
+   "answer": "ho avuto",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#35",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Il passato prossimo di fare è:",
+   "options": [
+    "sono fatto",
+    "ho facito",
+    "ho fatto",
+    "sono faccio"
+   ],
+   "answer": "ho fatto",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#36",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Il passato prossimo di dire è:",
+   "options": [
+    "ho detto",
+    "sono detto",
+    "ho ditto",
+    "ho dicuto"
+   ],
+   "answer": "ho detto",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#37",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Per aprire una email si usa il verbo:",
+   "options": [
+    "aprire di più",
+    "apertare",
+    "aprire su",
+    "aprire"
+   ],
+   "answer": "aprire",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#38",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: In fondo a una email si scrive:",
+   "options": [
+    "a dopo di",
+    "a presto",
+    "a presto di",
+    "presto a"
+   ],
+   "answer": "a presto",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#39",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: In fondo a una email si scrive anche:",
+   "options": [
+    "ciao di ciao",
+    "saluti di saluti",
+    "ciao e ciao",
+    "ciao"
+   ],
+   "answer": "ciao",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#40",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Completa: Per iniziare una email si scrive:",
+   "options": [
+    "amico caro di",
+    "caro di amico",
+    "caro amico",
+    "amico caro a"
+   ],
+   "answer": "caro amico",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#41",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Si dice: ieri sono andato alla festa.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#42",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Si dice: ieri ho andato alla festa.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#43",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Si dice: noi abbiamo mangiato una pizza.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#44",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Si dice: noi siamo mangiato una pizza.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#45",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Con il verbo partire si usa l'ausiliare essere.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#46",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Con il verbo partire si usa l'ausiliare avere.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#47",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Si dice: ho aperto la email.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#48",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Si dice: sono aperto la email.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#49",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Si dice: due giorni fa sono andato al cinema.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#50",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Si dice: due giorni prima sono andato al cinema.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#51",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Si dice: la settimana scorsa ho incontrato Paolo.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#52",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Si dice: la settimana scorso ho incontrato Paolo.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#53",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Si dice: non sono mai stato a Roma.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#54",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "mcq",
+   "prompt": "Si dice: non ho mai stato a Roma.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#55",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "blank",
+   "prompt": "Completa: Ieri ______ andato alla festa di Chiara.",
+   "answer": "sono",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#56",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "blank",
+   "prompt": "Completa: Noi ______ mangiato una pizza.",
+   "answer": "abbiamo",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#57",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "blank",
+   "prompt": "Completa: Loro ______ partiti alle otto.",
+   "answer": "sono",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#58",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "blank",
+   "prompt": "Completa: Il passato prossimo di fare è ______ .",
+   "answer": "ho fatto",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#59",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "blank",
+   "prompt": "Completa: Il passato prossimo di dire è ______ .",
+   "answer": "ho detto",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#60",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "blank",
+   "prompt": "Completa: Due giorni ______ sono andato al cinema.",
+   "answer": "fa",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|3#61",
+   "lessonId": "g|sec-2|second-italian|any|3",
+   "format": "blank",
+   "prompt": "Completa: Dino non ______ ancora arrivato.",
+   "answer": "è",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#1",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Il participio passato di prendere è:",
+   "options": [
+    "prenduto",
+    "preso",
+    "prendato",
+    "prendendo"
+   ],
+   "answer": "preso",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#2",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Il participio passato di vedere è:",
+   "options": [
+    "veduto di più",
+    "visto",
+    "vedato",
+    "vedendo"
+   ],
+   "answer": "visto",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#3",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Il participio passato di leggere è:",
+   "options": [
+    "legguto",
+    "leggendo",
+    "letto di",
+    "letto"
+   ],
+   "answer": "letto",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#4",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Il participio passato di scrivere è:",
+   "options": [
+    "scrivuto",
+    "scrivendo",
+    "scritto",
+    "scrivato"
+   ],
+   "answer": "scritto",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#5",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Il participio passato di mettere è:",
+   "options": [
+    "mettuto",
+    "mettendo",
+    "mettato",
+    "messo"
+   ],
+   "answer": "messo",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#6",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Il participio passato di chiedere è:",
+   "options": [
+    "chieduto",
+    "chiedendo",
+    "chiedato",
+    "chiesto"
+   ],
+   "answer": "chiesto",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#7",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Il participio passato di rispondere è:",
+   "options": [
+    "risponduto",
+    "risposto",
+    "rispondendo",
+    "rispondato"
+   ],
+   "answer": "risposto",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#8",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Il participio passato di venire è:",
+   "options": [
+    "venito",
+    "venendo",
+    "venuto",
+    "venato"
+   ],
+   "answer": "venuto",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#9",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Il participio passato di nascere è:",
+   "options": [
+    "nasciuto",
+    "nascendo",
+    "nasquito",
+    "nato"
+   ],
+   "answer": "nato",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#10",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Il participio passato di morire è:",
+   "options": [
+    "morito",
+    "morendo",
+    "moruto",
+    "morto"
+   ],
+   "answer": "morto",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#11",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Ho ______ un bel regalo a Chiara.",
+   "options": [
+    "scegliuto",
+    "scelto",
+    "scegliendo",
+    "scelgo"
+   ],
+   "answer": "scelto",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#12",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Il participio passato di scegliere è:",
+   "options": [
+    "scelto",
+    "scegliuto",
+    "scegliendo",
+    "scelgliato"
+   ],
+   "answer": "scelto",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#13",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Il participio passato di perdere è:",
+   "options": [
+    "perso",
+    "perduto di più",
+    "perdendo",
+    "perdato"
+   ],
+   "answer": "perso",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#14",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Il participio passato di aprire è:",
+   "options": [
+    "aprito",
+    "aperto",
+    "aprendo",
+    "aprato"
+   ],
+   "answer": "aperto",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#15",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Il participio passato di chiudere è:",
+   "options": [
+    "chiuso",
+    "chiuduto",
+    "chiudendo",
+    "chiudato"
+   ],
+   "answer": "chiuso",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#16",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Il participio passato di offrire è:",
+   "options": [
+    "offrito",
+    "offrendo",
+    "offrato",
+    "offerto"
+   ],
+   "answer": "offerto",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#17",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Oggi è il primo ______ .",
+   "options": [
+    "genaio",
+    "gennaio",
+    "gennaro",
+    "genai"
+   ],
+   "answer": "gennaio",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#18",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Il mese dopo marzo è:",
+   "options": [
+    "aprile",
+    "maggio",
+    "giugno",
+    "febbraio"
+   ],
+   "answer": "aprile",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#19",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Il mese prima di dicembre è:",
+   "options": [
+    "ottobre",
+    "gennaio",
+    "novembre",
+    "settembre"
+   ],
+   "answer": "novembre",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#20",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "La stagione dopo l'inverno è:",
+   "options": [
+    "l'estate",
+    "l'autunno",
+    "la primavera",
+    "il novembre"
+   ],
+   "answer": "la primavera",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#21",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "La stagione dopo l'estate è:",
+   "options": [
+    "l'autunno",
+    "la primavera",
+    "l'inverno",
+    "il settembre"
+   ],
+   "answer": "l'autunno",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#22",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Il mio compleanno è ______ cinque maggio.",
+   "options": [
+    "il",
+    "al",
+    "in",
+    "di"
+   ],
+   "answer": "il",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#23",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Sono nato ______ 2009.",
+   "options": [
+    "al",
+    "nel",
+    "sul",
+    "del"
+   ],
+   "answer": "nel",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#24",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Oggi è ______ venti dicembre.",
+   "options": [
+    "al",
+    "di",
+    "in",
+    "il"
+   ],
+   "answer": "il",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#25",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: In inverno fa:",
+   "options": [
+    "caldo",
+    "caldissimo",
+    "calore",
+    "freddo"
+   ],
+   "answer": "freddo",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#26",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: In estate fa:",
+   "options": [
+    "freddo",
+    "fresco",
+    "neve",
+    "caldo"
+   ],
+   "answer": "caldo",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#27",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: ______ hai comprato il regalo? L'ho comprato ieri.",
+   "options": [
+    "Quanto",
+    "Quale",
+    "Quando",
+    "Chi"
+   ],
+   "answer": "Quando",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#28",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: ______ regalo hai scelto? Un libro.",
+   "options": [
+    "Chi",
+    "Che",
+    "Quando",
+    "Dove"
+   ],
+   "answer": "Che",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#29",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Ho comprato un regalo ______ mia sorella.",
+   "options": [
+    "a di",
+    "per",
+    "da di",
+    "in di"
+   ],
+   "answer": "per",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#30",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Auguri ______ compleanno!",
+   "options": [
+    "a",
+    "per di",
+    "di",
+    "del"
+   ],
+   "answer": "di",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#31",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Il regalo è ______ Chiara.",
+   "options": [
+    "a di",
+    "di",
+    "per di",
+    "da di"
+   ],
+   "answer": "di",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#32",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Ieri ______ potuto venire alla festa.",
+   "options": [
+    "sono",
+    "è",
+    "ho",
+    "ha"
+   ],
+   "answer": "ho",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#33",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Non ______ voluto andare via.",
+   "options": [
+    "sono",
+    "è",
+    "hanno",
+    "ho"
+   ],
+   "answer": "ho",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#34",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Ho ______ un bel libro.",
+   "options": [
+    "legguto",
+    "leggendo",
+    "leggato",
+    "letto"
+   ],
+   "answer": "letto",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#35",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Abbiamo ______ una foto insieme.",
+   "options": [
+    "preso",
+    "prenduto",
+    "prendendo",
+    "prendato"
+   ],
+   "answer": "preso",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#36",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Avete ______ il film?",
+   "options": [
+    "veduto di",
+    "vedando",
+    "visto",
+    "vedendo"
+   ],
+   "answer": "visto",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#37",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Ho ______ la verità a Chiara.",
+   "options": [
+    "ditto",
+    "detto",
+    "dicuto",
+    "dicendo"
+   ],
+   "answer": "detto",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#38",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Completa: Ieri ______ una bella festa.",
+   "options": [
+    "c'è stato",
+    "ci sono stata",
+    "c'è stata",
+    "ci è stato"
+   ],
+   "answer": "c'è stata",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#39",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Il participio passato di prendere è preso.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#40",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Il participio passato di prendere è prenduto.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#41",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Il participio passato di leggere è letto.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#42",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Il participio passato di leggere è legguto.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#43",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Si dice: ho scritto una lettera.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#44",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Si dice: ho scrivuto una lettera.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#45",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Si dice: il mio compleanno è il cinque maggio.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#46",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Si dice: il mio compleanno è al cinque maggio.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#47",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Dicembre è il dodicesimo mese dell'anno.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#48",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Dicembre è il decimo mese dell'anno.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#49",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "In autunno le foglie cadono.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#50",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "In primavera fa molto freddo e nevica sempre.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#51",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Si dice: auguri di compleanno.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#52",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "mcq",
+   "prompt": "Si dice: auguri a compleanno.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#53",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "blank",
+   "prompt": "Completa: Il participio passato di prendere è ______ .",
+   "answer": "preso",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#54",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "blank",
+   "prompt": "Completa: Il participio passato di vedere è ______ .",
+   "answer": "visto",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#55",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "blank",
+   "prompt": "Completa: Il participio passato di mettere è ______ .",
+   "answer": "messo",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#56",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "blank",
+   "prompt": "Completa: Il participio passato di nascere è ______ .",
+   "answer": "nato",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#57",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "blank",
+   "prompt": "Completa: Il mio compleanno è ______ cinque maggio.",
+   "answer": "il",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#58",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "blank",
+   "prompt": "Completa: Sono nato ______ 2009.",
+   "answer": "nel",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#59",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "blank",
+   "prompt": "La stagione dopo l'estate è ______ .",
+   "answer": "l'autunno",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|4#60",
+   "lessonId": "g|sec-2|second-italian|any|4",
+   "format": "blank",
+   "prompt": "Completa: Ho ______ un bel regalo a Chiara.",
+   "answer": "scelto",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#1",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: ______ sorella cucina molto bene.",
+   "options": [
+    "La mia",
+    "Mio",
+    "Il mia",
+    "Mia"
+   ],
+   "answer": "Mia",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#2",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: ______ nonno abita in campagna.",
+   "options": [
+    "Il mio",
+    "Mia",
+    "Mio",
+    "La mio"
+   ],
+   "answer": "Mio",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#3",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: Vivo con ______ genitori.",
+   "options": [
+    "miei",
+    "gli miei",
+    "i miei",
+    "i meie"
+   ],
+   "answer": "i miei",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#4",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: ______ fratelli sono due.",
+   "options": [
+    "Miei",
+    "I miei",
+    "Gli miei",
+    "I meie"
+   ],
+   "answer": "I miei",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#5",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: La madre di mio padre è ______ .",
+   "options": [
+    "mia nonna",
+    "mia zia",
+    "mia sorella",
+    "mia cugina"
+   ],
+   "answer": "mia nonna",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#6",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: Il fratello di mio padre è ______ .",
+   "options": [
+    "mio zio",
+    "mio nonno",
+    "mio cugino",
+    "mio figlio"
+   ],
+   "answer": "mio zio",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#7",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: Il figlio di mio fratello è ______ .",
+   "options": [
+    "mio cugino",
+    "mio figlio",
+    "mio nipote",
+    "mio zio"
+   ],
+   "answer": "mio nipote",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#8",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: La figlia di mia zia è ______ .",
+   "options": [
+    "mia nipote",
+    "mia sorella",
+    "mia figlia",
+    "mia cugina"
+   ],
+   "answer": "mia cugina",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#9",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: I genitori di mia madre sono ______ .",
+   "options": [
+    "i miei zii",
+    "i miei cugini",
+    "i miei fratelli",
+    "i miei nonni"
+   ],
+   "answer": "i miei nonni",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#10",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: ______ marito di mia zia è mio zio.",
+   "options": [
+    "Il",
+    "Lo",
+    "La",
+    "L'"
+   ],
+   "answer": "Il",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#11",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: Mangio ______ colazione alle sette.",
+   "options": [
+    "la",
+    "il",
+    "lo",
+    "le"
+   ],
+   "answer": "la",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#12",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: A mezzogiorno mangio ______ .",
+   "options": [
+    "il pranzo",
+    "la pranzo",
+    "lo pranzo",
+    "le pranzo"
+   ],
+   "answer": "il pranzo",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#13",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: La sera mangio ______ .",
+   "options": [
+    "il cena",
+    "lo cena",
+    "le cena",
+    "la cena"
+   ],
+   "answer": "la cena",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#14",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: ______ sa cucinare in casa tua?",
+   "options": [
+    "Che",
+    "Quale",
+    "Quanto",
+    "Chi"
+   ],
+   "answer": "Chi",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#15",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: Io so ______ la pasta.",
+   "options": [
+    "cucinare",
+    "cucino",
+    "cucina",
+    "cucinato"
+   ],
+   "answer": "cucinare",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#16",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: Tu ______ nuotare?",
+   "options": [
+    "sai di",
+    "sai",
+    "sa",
+    "sanno"
+   ],
+   "answer": "sai",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#17",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: Noi ______ suonare la chitarra.",
+   "options": [
+    "sappiamo",
+    "sapete",
+    "sanno",
+    "so"
+   ],
+   "answer": "sappiamo",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#18",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: ______ piatto italiano preferito è la pizza.",
+   "options": [
+    "Mio il",
+    "Lo mio",
+    "Il meo",
+    "Il mio"
+   ],
+   "answer": "Il mio",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#19",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: La pasta al pomodoro è un piatto ______ .",
+   "options": [
+    "italiano",
+    "italiana",
+    "italiani",
+    "italiane"
+   ],
+   "answer": "italiano",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#20",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: La pizza margherita ha pomodoro e ______ .",
+   "options": [
+    "riso",
+    "pasta",
+    "mozzarella",
+    "minestra"
+   ],
+   "answer": "mozzarella",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#21",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: Il primo piatto è di solito:",
+   "options": [
+    "la carne",
+    "la pasta",
+    "il dolce",
+    "il caffè"
+   ],
+   "answer": "la pasta",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#22",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: Il secondo piatto è di solito:",
+   "options": [
+    "la pasta",
+    "il dolce",
+    "l'acqua",
+    "la carne"
+   ],
+   "answer": "la carne",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#23",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: Alla fine del pasto si mangia:",
+   "options": [
+    "il dolce",
+    "il primo",
+    "il secondo",
+    "l'antipasto"
+   ],
+   "answer": "il dolce",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#24",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: Prima del primo piatto si mangia:",
+   "options": [
+    "l'antipasto",
+    "il dolce",
+    "il caffè",
+    "la frutta"
+   ],
+   "answer": "l'antipasto",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#25",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: ______ è il marito di mia madre.",
+   "options": [
+    "Mio zio",
+    "Mio nonno",
+    "Mio fratello",
+    "Mio padre"
+   ],
+   "answer": "Mio padre",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#26",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: ______ è la moglie di mio padre.",
+   "options": [
+    "Mia zia",
+    "Mia nonna",
+    "Mia sorella",
+    "Mia madre"
+   ],
+   "answer": "Mia madre",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#27",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: Noi siamo in ______ persone a tavola.",
+   "options": [
+    "sei",
+    "sei di",
+    "sesto",
+    "sesta"
+   ],
+   "answer": "sei",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#28",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: ______ piace la cucina italiana a tutti.",
+   "options": [
+    "Le",
+    "Il",
+    "Lo",
+    "Gli"
+   ],
+   "answer": "Gli",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#29",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: A casa mia si mangia ______ sette di sera.",
+   "options": [
+    "a le",
+    "al",
+    "alla",
+    "alle"
+   ],
+   "answer": "alle",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#30",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: ______ famiglia è numerosa.",
+   "options": [
+    "La mia",
+    "Mia la",
+    "La mea",
+    "Il mia"
+   ],
+   "answer": "La mia",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#31",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: ______ cugini abitano al Cairo.",
+   "options": [
+    "Miei",
+    "Gli miei",
+    "I miei",
+    "I meie"
+   ],
+   "answer": "I miei",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#32",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: La nonna prepara una torta ______ .",
+   "options": [
+    "buonissimo",
+    "buonissimi",
+    "buonissima",
+    "buonissime di più"
+   ],
+   "answer": "buonissima",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#33",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: In Italia si mangia la pasta quasi ______ giorno.",
+   "options": [
+    "ognuno",
+    "ognuna",
+    "ogni",
+    "ogni di"
+   ],
+   "answer": "ogni",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#34",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: Il pesce è un alimento ______ .",
+   "options": [
+    "leggera",
+    "leggeri",
+    "leggere",
+    "leggero"
+   ],
+   "answer": "leggero",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#35",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: La verdura è ______ per la salute.",
+   "options": [
+    "importanti",
+    "importanta",
+    "importante",
+    "importanto"
+   ],
+   "answer": "importante",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#36",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: ______ è la figlia di mia madre.",
+   "options": [
+    "Mia zia",
+    "Mia cugina",
+    "Mia sorella",
+    "Mia nonna"
+   ],
+   "answer": "Mia sorella",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#37",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: ______ sono i figli dei miei zii.",
+   "options": [
+    "I miei nipoti",
+    "I miei fratelli",
+    "I miei cugini",
+    "I miei nonni"
+   ],
+   "answer": "I miei cugini",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#38",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: Per parlare di possesso si usano:",
+   "options": [
+    "i partitivi",
+    "gli articoli",
+    "i possessivi",
+    "le preposizioni"
+   ],
+   "answer": "i possessivi",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#39",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: Il possessivo va sempre con:",
+   "options": [
+    "l'articolo",
+    "la preposizione",
+    "il partitivo",
+    "l'avverbio"
+   ],
+   "answer": "l'articolo",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#40",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Completa: Con i nomi di famiglia al singolare l'articolo:",
+   "options": [
+    "si usa sempre",
+    "si usa al plurale",
+    "non si usa",
+    "si usa con il possessivo"
+   ],
+   "answer": "non si usa",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#41",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Si dice: mia sorella cucina molto bene.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#42",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Si dice: la mia sorella cucina molto bene.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#43",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Si dice: i miei fratelli sono due.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#44",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Si dice: miei fratelli sono due.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#45",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "La madre di mio padre è mia nonna.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#46",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "La madre di mio padre è mia zia.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#47",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Il figlio di mio fratello è mio nipote.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#48",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Il figlio di mio fratello è mio cugino.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#49",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Si dice: la colazione, il pranzo, la cena.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#50",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Si dice: il colazione, la pranzo, il cena.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#51",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Si dice: so cucinare la pasta.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#52",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "Si dice: so cucino la pasta.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#53",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "La pizza margherita ha pomodoro e mozzarella.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#54",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "mcq",
+   "prompt": "La pizza margherita ha riso e pasta.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#55",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "blank",
+   "prompt": "Completa: ______ sorella cucina molto bene.",
+   "answer": "Mia",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#56",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "blank",
+   "prompt": "Completa: Vivo con ______ genitori.",
+   "answer": "i miei",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#57",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "blank",
+   "prompt": "La madre di mio padre è ______ .",
+   "answer": "mia nonna",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#58",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "blank",
+   "prompt": "Il fratello di mio padre è ______ .",
+   "answer": "mio zio",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#59",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "blank",
+   "prompt": "Completa: A mezzogiorno mangio ______ .",
+   "answer": "il pranzo",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#60",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "blank",
+   "prompt": "Completa: Io so ______ la pasta.",
+   "answer": "cucinare",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#61",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "blank",
+   "prompt": "Completa: ______ piatto italiano preferito è la pizza.",
+   "answer": "Il mio",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|5#62",
+   "lessonId": "g|sec-2|second-italian|any|5",
+   "format": "blank",
+   "prompt": "La figlia di mia zia è ______ .",
+   "answer": "mia cugina",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#1",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: ______ la pizza.",
+   "options": [
+    "Mi piacciono",
+    "Mi piace di",
+    "Mi piace",
+    "Mi piacciono di"
+   ],
+   "answer": "Mi piace",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#2",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: ______ gli spaghetti.",
+   "options": [
+    "Mi piace",
+    "Mi piace di",
+    "Mi piacciono",
+    "Mi piaci"
+   ],
+   "answer": "Mi piacciono",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#3",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: ______ il pesce.",
+   "options": [
+    "Mi piacciono",
+    "Mi piaci",
+    "Mi piace",
+    "Mi piacciono di"
+   ],
+   "answer": "Mi piace",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#4",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: ______ le mele.",
+   "options": [
+    "Mi piace",
+    "Mi piaci",
+    "Mi piacere",
+    "Mi piacciono"
+   ],
+   "answer": "Mi piacciono",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#5",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: ______ un gelato, per favore.",
+   "options": [
+    "Vorrei",
+    "Voglio di",
+    "Vorrei di",
+    "Vorreste"
+   ],
+   "answer": "Vorrei",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#6",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: ______ un bicchiere d'acqua.",
+   "options": [
+    "Vorrei di",
+    "Voglio di",
+    "Vorrebbero",
+    "Vorrei"
+   ],
+   "answer": "Vorrei",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#7",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Il contrario di dolce è:",
+   "options": [
+    "amaro",
+    "salato",
+    "acido",
+    "piccante"
+   ],
+   "answer": "salato",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#8",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Il caffè senza zucchero è:",
+   "options": [
+    "dolce",
+    "salato",
+    "amaro",
+    "piccante"
+   ],
+   "answer": "amaro",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#9",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Il limone è:",
+   "options": [
+    "dolce",
+    "salato",
+    "amaro",
+    "acido"
+   ],
+   "answer": "acido",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#10",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Il peperoncino è:",
+   "options": [
+    "piccante",
+    "dolce",
+    "acido",
+    "amaro"
+   ],
+   "answer": "piccante",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#11",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Per mangiare la minestra si usa:",
+   "options": [
+    "la forchetta",
+    "il cucchiaio",
+    "il coltello",
+    "il bicchiere"
+   ],
+   "answer": "il cucchiaio",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#12",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Per mangiare la pasta si usa:",
+   "options": [
+    "la forchetta",
+    "il cucchiaio",
+    "il coltello",
+    "il tovagliolo"
+   ],
+   "answer": "la forchetta",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#13",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Per tagliare la carne si usa:",
+   "options": [
+    "la forchetta",
+    "il coltello",
+    "il cucchiaio",
+    "il piatto"
+   ],
+   "answer": "il coltello",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#14",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Per bere si usa:",
+   "options": [
+    "il piatto",
+    "il bicchiere",
+    "la forchetta",
+    "il tovagliolo"
+   ],
+   "answer": "il bicchiere",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#15",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Sulle ginocchia si mette:",
+   "options": [
+    "il cucchiaio",
+    "il bicchiere",
+    "il coltello",
+    "il tovagliolo"
+   ],
+   "answer": "il tovagliolo",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#16",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Il menù è:",
+   "options": [
+    "la lista dei piatti",
+    "il conto del ristorante",
+    "la lista dei vini soltanto",
+    "il nome del cuoco"
+   ],
+   "answer": "la lista dei piatti",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#17",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: ______ tempo per arrivare? Ci vogliono dieci minuti.",
+   "options": [
+    "Ci vogliono",
+    "Ci metto",
+    "Ci mette",
+    "Ci vuole"
+   ],
+   "answer": "Ci vuole",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#18",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Per la pasta ______ venti minuti.",
+   "options": [
+    "ci vogliono",
+    "ci vuole",
+    "ci metto",
+    "ci metti"
+   ],
+   "answer": "ci vogliono",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#19",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Io ______ un'ora per cucinare.",
+   "options": [
+    "ci vuole",
+    "ci metto",
+    "ci vogliono",
+    "ci mette"
+   ],
+   "answer": "ci metto",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#20",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Tu quanto ______ per arrivare a scuola?",
+   "options": [
+    "ci vuole",
+    "ci vogliono",
+    "ci mette",
+    "ci metti"
+   ],
+   "answer": "ci metti",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#21",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: A colazione mangio pane e ______ .",
+   "options": [
+    "pasta",
+    "burro",
+    "riso",
+    "carne"
+   ],
+   "answer": "burro",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#22",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Bevo un ______ di latte.",
+   "options": [
+    "piatto",
+    "bicchiere",
+    "cucchiaio",
+    "tovagliolo"
+   ],
+   "answer": "bicchiere",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#23",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Mangio un ______ di minestra.",
+   "options": [
+    "bicchiere",
+    "coltello",
+    "tovagliolo",
+    "piatto"
+   ],
+   "answer": "piatto",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#24",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: La carne, il pesce e le uova sono:",
+   "options": [
+    "vitamine",
+    "carboidrati",
+    "grassi di più",
+    "proteine"
+   ],
+   "answer": "proteine",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#25",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: La frutta e la verdura hanno molte:",
+   "options": [
+    "proteine",
+    "grassi",
+    "vitamine",
+    "zuccheri di più"
+   ],
+   "answer": "vitamine",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#26",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: La pasta e il pane sono:",
+   "options": [
+    "proteine",
+    "carboidrati",
+    "vitamine",
+    "minerali"
+   ],
+   "answer": "carboidrati",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#27",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Il gelato è un:",
+   "options": [
+    "primo",
+    "secondo",
+    "dolce",
+    "antipasto"
+   ],
+   "answer": "dolce",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#28",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: L'acqua è una:",
+   "options": [
+    "pietanza",
+    "bevanda",
+    "portata",
+    "posata"
+   ],
+   "answer": "bevanda",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#29",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Preferisco il tè ______ caffè.",
+   "options": [
+    "del",
+    "nel",
+    "al",
+    "sul"
+   ],
+   "answer": "al",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#30",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Preferisco la pizza ______ pasta.",
+   "options": [
+    "della",
+    "alla",
+    "nella",
+    "sulla"
+   ],
+   "answer": "alla",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#31",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: ______ ti piace di più, la carne o il pesce?",
+   "options": [
+    "Che cose",
+    "Che cosa",
+    "Quale cose",
+    "Chi cosa"
+   ],
+   "answer": "Che cosa",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#32",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Non ______ il pesce, preferisco la carne.",
+   "options": [
+    "mi piace",
+    "mi piacciono",
+    "mi piaci",
+    "mi piacere"
+   ],
+   "answer": "mi piace",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#33",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: ______ la pasta al forno.",
+   "options": [
+    "Adora di",
+    "Adoro",
+    "Adoro di",
+    "Adorano io"
+   ],
+   "answer": "Adoro",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#34",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Il ristorante serve il menù ______ mezzogiorno.",
+   "options": [
+    "di a",
+    "in a",
+    "a",
+    "da a"
+   ],
+   "answer": "a",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#35",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: In Egitto si mangia molto ______ .",
+   "options": [
+    "riso di più",
+    "risi",
+    "riso",
+    "risare"
+   ],
+   "answer": "riso",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#36",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Il formaggio si mangia con:",
+   "options": [
+    "il pane",
+    "il bicchiere",
+    "il tovagliolo",
+    "la forchetta di legno"
+   ],
+   "answer": "il pane",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#37",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: ______ un menù per due persone, per favore.",
+   "options": [
+    "Vorrei di",
+    "Voglio di",
+    "Vorrei",
+    "Vorreste io"
+   ],
+   "answer": "Vorrei",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#38",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: La forchetta, il coltello e il cucchiaio sono:",
+   "options": [
+    "i piatti",
+    "le posate",
+    "i bicchieri",
+    "i tovaglioli"
+   ],
+   "answer": "le posate",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#39",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Il piatto, il bicchiere e la tazza sono:",
+   "options": [
+    "le posate",
+    "le bevande",
+    "le stoviglie",
+    "le portate"
+   ],
+   "answer": "le stoviglie",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#40",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Completa: Il primo, il secondo e il dolce sono:",
+   "options": [
+    "le posate",
+    "le stoviglie",
+    "le portate",
+    "le bevande"
+   ],
+   "answer": "le portate",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#41",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Si dice: mi piace la pizza.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#42",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Si dice: mi piacciono la pizza.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#43",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Si dice: mi piacciono gli spaghetti.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#44",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Si dice: mi piace gli spaghetti.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#45",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Con i nomi plurali si usa mi piacciono.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#46",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Con i nomi plurali si usa mi piace.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#47",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Si dice: vorrei un bicchiere d'acqua.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#48",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Si dice: vorrei di un bicchiere d'acqua.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#49",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Il limone è acido.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#50",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Il limone è dolce.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#51",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Per mangiare la minestra si usa il cucchiaio.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#52",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Per mangiare la minestra si usa il coltello.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#53",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Si dice: ci vogliono venti minuti per la pasta.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#54",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Si dice: ci vuole venti minuti per la pasta.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#55",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Si dice: io ci metto un'ora per cucinare.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Vero",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#56",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "mcq",
+   "prompt": "Si dice: io ci vuole un'ora per cucinare.",
+   "options": [
+    "Vero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#57",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "blank",
+   "prompt": "Completa: ______ la pizza.",
+   "answer": "Mi piace",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#58",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "blank",
+   "prompt": "Completa: ______ gli spaghetti.",
+   "answer": "Mi piacciono",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#59",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "blank",
+   "prompt": "Completa: ______ un gelato, per favore.",
+   "answer": "Vorrei",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#60",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "blank",
+   "prompt": "Per mangiare la minestra si usa ______ .",
+   "answer": "il cucchiaio",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#61",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "blank",
+   "prompt": "Per tagliare la carne si usa ______ .",
+   "answer": "il coltello",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#62",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "blank",
+   "prompt": "Completa: Io ______ un'ora per cucinare.",
+   "answer": "ci metto",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#63",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "blank",
+   "prompt": "Completa: Per la pasta ______ venti minuti.",
+   "answer": "ci vogliono",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#64",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "blank",
+   "prompt": "Il contrario di dolce è ______ .",
+   "answer": "salato",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|6#65",
+   "lessonId": "g|sec-2|second-italian|any|6",
+   "format": "blank",
+   "prompt": "La forchetta, il coltello e il cucchiaio sono ______ .",
+   "answer": "le posate",
+   "generated": true,
+   "sourcePage": 43,
    "source": "authored"
   }
  ]
