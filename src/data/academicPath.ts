@@ -3,7 +3,7 @@
  * Pure module (no React/Firebase) so it is unit-testable with node --test.
  *
  * الأسئلة بالترتيب:
- *  1) لغات ولا عربي؟
+ *  1) لغات ولا عربي؟ — وطالب «لغات» بيختار لغة دراسته (إنجليزي/فرنساوي)
  *  2) النظام: عام / أزهر / (بكالوريا في تانية وتالتة ثانوي)
  *  3) تانية ثانوي عام: أدبي أو علمي — تالتة ثانوي عام: علم علوم / علم رياضة / أدبي
  *  4) بكالوريا: المسار (طب وعلوم حياة / هندسة وعلوم حاسب / أعمال / آداب) ثم مادة التخصص
@@ -16,7 +16,8 @@ import type {
   EducationSystem,
   GeneralStream,
   LanguageTrack,
-  ReligiousEducation
+  ReligiousEducation,
+  StudyLanguage
 } from '../types/index.ts';
 
 export interface ChoiceOption {
@@ -28,6 +29,15 @@ export interface ChoiceOption {
 export const LANG_TRACKS: ChoiceOption[] = [
   { v: 'languages', ar: 'لغات', en: 'Languages' },
   { v: 'arabic', ar: 'عربي', en: 'Arabic' }
+];
+
+/**
+ * لغة الدراسة لطالب «لغات» — آدم طلبها ١٦/١٢: «الطالب اللغات يختار هو اللغة
+ * الأولى ايه انجليزي ولا فرنسي». طالب «عربي» مش بيتسأل: لغته ar تلقائي.
+ */
+export const STUDY_LANGUAGES: ChoiceOption[] = [
+  { v: 'english', ar: 'إنجليزي', en: 'English' },
+  { v: 'french', ar: 'فرنساوي', en: 'French' }
 ];
 
 const SYSTEM_GENERAL: ChoiceOption = { v: 'general', ar: 'عام', en: 'General' };
@@ -151,6 +161,10 @@ export const sanitizePath = (stageId: string | undefined, draft: PathDraft): Pat
   const secondary = isSecondaryTrackStage(stageId);
 
   if (next.system && !systemOptions(stageId).some(o => o.v === next.system)) delete next.system;
+  // لغة الدراسة تخص طالب «لغات» بس، وأي قيمة غريبة بتتشال
+  if (next.languageTrack !== 'languages' || !STUDY_LANGUAGES.some(o => o.v === next.studyLanguage)) {
+    delete next.studyLanguage;
+  }
 
   const streams = (stageId && STREAMS_BY_STAGE[stageId]) || [];
   if (next.system !== 'general' || !streams.some(o => o.v === next.generalStream)) delete next.generalStream;
@@ -190,6 +204,7 @@ export const patchPath = (stageId: string | undefined, prev: PathDraft, patch: P
 
 export type PathQuestion =
   | 'languageTrack'
+  | 'studyLanguage'
   | 'system'
   | 'fiqhMadhhab'
   | 'generalStream'
@@ -199,7 +214,10 @@ export type PathQuestion =
 
 /** الأسئلة المطلوبة حالياً (بالترتيب) — اللي لسه ما اتجاوبش بيتحدد في validatePath */
 export const requiredQuestions = (stageId: string | undefined, path: PathDraft): PathQuestion[] => {
-  const q: PathQuestion[] = ['languageTrack', 'system'];
+  const q: PathQuestion[] = ['languageTrack'];
+  // لغة الدراسة بتتسأل لطالب «لغات» بس، وبتيجي بعد اختيار لغته على طول
+  if (path.languageTrack === 'languages') q.push('studyLanguage');
+  q.push('system');
   if (isSecondaryTrackStage(stageId)) {
     if (path.system === 'general') q.push('generalStream');
     if (path.system === 'baccalaureate') q.push('bacTrack', 'bacSpecialization');
@@ -225,6 +243,7 @@ export const finalizePath = (stageId: string | undefined, path: PathDraft): Acad
     languageTrack: clean.languageTrack as LanguageTrack,
     system: clean.system as EducationSystem
   };
+  if (clean.studyLanguage) out.studyLanguage = clean.studyLanguage as StudyLanguage;
   if (clean.generalStream) out.generalStream = clean.generalStream as GeneralStream;
   if (clean.bacTrack) out.bacTrack = clean.bacTrack as BacTrack;
   if (clean.bacSpecialization) out.bacSpecialization = clean.bacSpecialization;
@@ -236,6 +255,10 @@ export const finalizePath = (stageId: string | undefined, path: PathDraft): Acad
 
 export const QUESTION_ERRORS: Record<PathQuestion, { ar: string; en: string }> = {
   languageTrack: { ar: 'اختار لغتك: لغات ولا عربي.', en: 'Choose Languages or Arabic.' },
+  studyLanguage: {
+    ar: 'اختار لغة دراستك: إنجليزي ولا فرنساوي.',
+    en: 'Choose your study language: English or French.'
+  },
   system: { ar: 'اختار النظام الدراسي.', en: 'Choose your education system.' },
   fiqhMadhhab: { ar: 'اختار مذهب الفقه: حنفي، شافعي أو مالكي.', en: 'Choose your Fiqh school: Hanafi, Shafi\'i or Maliki.' },
   generalStream: { ar: 'اختار شعبتك في العام.', en: 'Choose your general stream.' },
