@@ -8,10 +8,10 @@
    "format": "mcq",
    "prompt": "In the reading text, Ali is the writer's:",
    "options": [
+    "best friend",
     "teacher",
     "neighbour",
-    "brother",
-    "best friend"
+    "brother"
    ],
    "answer": "best friend",
    "generated": true,
@@ -40,8 +40,8 @@
    "format": "mcq",
    "prompt": "Where is Ali sitting today?",
    "options": [
-    "in the classroom",
     "in the garden",
+    "in the classroom",
     "at home",
     "in the library"
    ],
@@ -56,10 +56,10 @@
    "format": "mcq",
    "prompt": "What is Ali sending on his phone?",
    "options": [
-    "a message",
     "a photo of the school",
     "a homework file",
-    "a long letter"
+    "a long letter",
+    "a message"
    ],
    "answer": "a message",
    "generated": true,
@@ -72,10 +72,10 @@
    "format": "mcq",
    "prompt": "The word kind means:",
    "options": [
-    "nice and helpful to others",
     "making you laugh",
     "feeling very happy",
-    "a person in your class"
+    "a person in your class",
+    "nice and helpful to others"
    ],
    "answer": "nice and helpful to others",
    "generated": true,
@@ -88,8 +88,8 @@
    "format": "mcq",
    "prompt": "The word classmate means:",
    "options": [
-    "a person in your class",
     "a person who lives near you",
+    "a person in your class",
     "a short message online",
     "a polite person"
    ],
@@ -105,8 +105,8 @@
    "prompt": "The word neighbour means:",
    "options": [
     "a person in your class",
-    "a helpful friend at school",
     "a person who lives near you",
+    "a helpful friend at school",
     "a short online post"
    ],
    "answer": "a person who lives near you",
@@ -120,9 +120,9 @@
    "format": "mcq",
    "prompt": "The word post means:",
    "options": [
-    "a short message you write online",
     "something you send on your phone",
     "a person in your class",
+    "a short message you write online",
     "a polite answer"
    ],
    "answer": "a short message you write online",
@@ -260,8 +260,8 @@
    "options": [
     "playground",
     "library",
-    "classroom",
-    "street"
+    "street",
+    "classroom"
    ],
    "answer": "classroom",
    "generated": true,
@@ -275,8 +275,8 @@
    "prompt": "One friend is writing in a:",
    "options": [
     "computer",
-    "notebook",
     "board",
+    "notebook",
     "newspaper"
    ],
    "answer": "notebook",
@@ -290,9 +290,9 @@
    "format": "mcq",
    "prompt": "Salma is helping her:",
    "options": [
-    "classmate",
     "teacher",
     "mother",
+    "classmate",
     "neighbour"
    ],
    "answer": "classmate",
@@ -322,10 +322,10 @@
    "format": "mcq",
    "prompt": "Complete: She is talking to her friend ______ .",
    "options": [
+    "now",
     "yesterday",
     "last week",
-    "always",
-    "now"
+    "always"
    ],
    "answer": "now",
    "generated": true,
@@ -340,8 +340,8 @@
    "options": [
     "every day",
     "usually",
-    "at the moment",
-    "last year"
+    "last year",
+    "at the moment"
    ],
    "answer": "at the moment",
    "generated": true,
@@ -354,8 +354,8 @@
    "format": "mcq",
    "prompt": "One friend is writing ______ a notebook.",
    "options": [
-    "in",
     "on",
+    "in",
     "at",
     "from"
    ],
@@ -463,8 +463,8 @@
    "prompt": "Where is Huda now?",
    "options": [
     "inside her house",
-    "outside her house",
     "at school",
+    "outside her house",
     "in a car"
    ],
    "answer": "outside her house",
@@ -478,8 +478,8 @@
    "format": "mcq",
    "prompt": "What are the neighbours doing together?",
    "options": [
-    "sleeping",
     "talking",
+    "sleeping",
     "running",
     "studying"
    ],
@@ -495,9 +495,9 @@
    "prompt": "Huda is asking her neighbour about her:",
    "options": [
     "school",
-    "day",
     "family",
-    "work"
+    "work",
+    "day"
    ],
    "answer": "day",
    "generated": true,
@@ -512,8 +512,8 @@
    "options": [
     "crying",
     "sleeping",
-    "reading",
-    "laughing"
+    "laughing",
+    "reading"
    ],
    "answer": "laughing",
    "generated": true,
@@ -526,8 +526,8 @@
    "format": "mcq",
    "prompt": "Everyone is smiling and feeling:",
    "options": [
-    "happy",
     "tired",
+    "happy",
     "angry",
     "sad"
    ],
@@ -559,8 +559,8 @@
    "prompt": "The word helpful means:",
    "options": [
     "kind and nice to people",
-    "giving ideas to others",
     "helping other people",
+    "giving ideas to others",
     "showing you are happy"
    ],
    "answer": "helping other people",
@@ -575,9 +575,9 @@
    "prompt": "The word share means:",
    "options": [
     "speak to someone",
-    "give something or ideas to others",
     "show you are happy",
-    "live near someone"
+    "live near someone",
+    "give something or ideas to others"
    ],
    "answer": "give something or ideas to others",
    "generated": true,
@@ -672,10 +672,10 @@
    "format": "mcq",
    "prompt": "In two-syllable words such as friendly, one part is:",
    "options": [
-    "stronger than the other",
     "always silent",
     "the same as the other",
-    "missing"
+    "missing",
+    "stronger than the other"
    ],
    "answer": "stronger than the other",
    "generated": true,
@@ -705,8 +705,8 @@
    "prompt": "How many syllables does the word neighbour have?",
    "options": [
     "three",
-    "two",
     "one",
+    "two",
     "four"
    ],
    "answer": "two",
@@ -720,9 +720,9 @@
    "format": "mcq",
    "prompt": "The vowel sound in the word bag is the same as in:",
    "options": [
+    "map",
     "pen",
     "sit",
-    "map",
     "hot"
    ],
    "answer": "map",
@@ -737,9 +737,9 @@
    "prompt": "The vowel sound in the word pen is the same as in:",
    "options": [
     "bag",
-    "ten",
     "sit",
-    "sun"
+    "sun",
+    "ten"
    ],
    "answer": "ten",
    "generated": true,
@@ -866,8 +866,8 @@
    "format": "mcq",
    "prompt": "Where does Adam wait for the bus?",
    "options": [
-    "at the bus stop",
     "at the library",
+    "at the bus stop",
     "in the park",
     "at the cinema"
    ],
@@ -882,9 +882,9 @@
    "format": "mcq",
    "prompt": "What does Adam do in the park on Friday?",
    "options": [
-    "plays football",
     "reads books",
     "watches films",
+    "plays football",
     "buys food"
    ],
    "answer": "plays football",
@@ -914,8 +914,8 @@
    "format": "mcq",
    "prompt": "A library is a place where you can:",
    "options": [
-    "read or borrow books",
     "buy food",
+    "read or borrow books",
     "wait for a bus",
     "watch films"
    ],
@@ -931,8 +931,8 @@
    "prompt": "A hospital is a place where:",
    "options": [
     "students learn and study",
-    "people keep money",
     "doctors help sick people",
+    "people keep money",
     "people watch movies"
    ],
    "answer": "doctors help sick people",
@@ -947,8 +947,8 @@
    "prompt": "A bank is a place where you:",
    "options": [
     "borrow books",
-    "keep or get money",
     "wait for a bus",
+    "keep or get money",
     "play football"
    ],
    "answer": "keep or get money",
@@ -1060,8 +1060,8 @@
    "options": [
     "bank",
     "library",
-    "supermarket",
-    "hospital"
+    "hospital",
+    "supermarket"
    ],
    "answer": "hospital",
    "generated": true,
@@ -1074,8 +1074,8 @@
    "format": "mcq",
    "prompt": "The word directions means:",
    "options": [
-    "moving forward without turning",
     "information about how to go to a place",
+    "moving forward without turning",
     "passing by something",
     "moving to the left side"
    ],
@@ -1154,10 +1154,10 @@
    "format": "mcq",
    "prompt": "We use superlative adjectives to compare:",
    "options": [
+    "three or more things",
     "two things",
     "one thing",
-    "four things only",
-    "three or more things"
+    "four things only"
    ],
    "answer": "three or more things",
    "generated": true,
@@ -1277,8 +1277,8 @@
    "prompt": "A librarian works in a library and:",
    "options": [
     "controls the cars",
-    "gives books to students",
     "helps people buy things",
+    "gives books to students",
     "takes care of teeth"
    ],
    "answer": "gives books to students",
@@ -1293,9 +1293,9 @@
    "prompt": "A traffic officer helps to:",
    "options": [
     "sell books in a store",
+    "control the cars in the street",
     "take care of teeth",
-    "give books to students",
-    "control the cars in the street"
+    "give books to students"
    ],
    "answer": "control the cars in the street",
    "generated": true,
@@ -1310,8 +1310,8 @@
    "options": [
     "money",
     "books",
-    "free",
-    "food"
+    "food",
+    "free"
    ],
    "answer": "free",
    "generated": true,
@@ -1324,10 +1324,10 @@
    "format": "mcq",
    "prompt": "A shop assistant works in a:",
    "options": [
+    "store",
     "library",
     "street",
-    "clinic",
-    "store"
+    "clinic"
    ],
    "answer": "store",
    "generated": true,
@@ -1356,10 +1356,10 @@
    "format": "mcq",
    "prompt": "A consonant cluster happens when:",
    "options": [
-    "two consonants come together",
     "two vowels come together",
     "a word ends in e",
-    "a word has one syllable"
+    "a word has one syllable",
+    "two consonants come together"
    ],
    "answer": "two consonants come together",
    "generated": true,
@@ -1458,10 +1458,10 @@
    "format": "mcq",
    "prompt": "In the town there is a computer centre near the:",
    "options": [
-    "school",
     "bank",
     "park",
-    "hospital"
+    "hospital",
+    "school"
    ],
    "answer": "school",
    "generated": true,
@@ -1474,8 +1474,8 @@
    "format": "mcq",
    "prompt": "Students go to the computer centre to use:",
    "options": [
-    "devices like computers and tablets",
     "books and notebooks",
+    "devices like computers and tablets",
     "cars and buses",
     "games and toys"
    ],
@@ -1538,9 +1538,9 @@
    "format": "mcq",
    "prompt": "The computer centre helps students to learn new things and:",
    "options": [
+    "watch videos for study",
     "play football",
     "buy food",
-    "watch videos for study",
     "wait for buses"
    ],
    "answer": "watch videos for study",
@@ -1570,9 +1570,9 @@
    "format": "mcq",
    "prompt": "People use their phones to send messages and:",
    "options": [
+    "talk to friends",
     "wash clothes",
     "cook food",
-    "talk to friends",
     "drive cars"
    ],
    "answer": "talk to friends",
@@ -1586,10 +1586,10 @@
    "format": "mcq",
    "prompt": "In a simple email we start each sentence with a:",
    "options": [
+    "capital letter",
     "small letter",
     "number",
-    "comma",
-    "capital letter"
+    "comma"
    ],
    "answer": "capital letter",
    "generated": true,
@@ -1780,9 +1780,9 @@
    "format": "mcq",
    "prompt": "How old is Omar?",
    "options": [
-    "seventeen years old",
     "fifteen years old",
     "nineteen years old",
+    "seventeen years old",
     "twelve years old"
    ],
    "answer": "seventeen years old",
@@ -1796,10 +1796,10 @@
    "format": "mcq",
    "prompt": "What time does Omar wake up?",
    "options": [
-    "at seven o'clock",
     "at nine o'clock",
     "at ten thirty",
-    "at six o'clock"
+    "at six o'clock",
+    "at seven o'clock"
    ],
    "answer": "at seven o'clock",
    "generated": true,
@@ -1814,8 +1814,8 @@
    "options": [
     "does his homework",
     "plays football",
-    "downloads a short video",
-    "reads a book"
+    "reads a book",
+    "downloads a short video"
    ],
    "answer": "downloads a short video",
    "generated": true,
@@ -1828,10 +1828,10 @@
    "format": "mcq",
    "prompt": "What time does Omar go to bed?",
    "options": [
+    "at ten thirty",
     "at seven o'clock",
     "at nine o'clock",
-    "at eleven thirty",
-    "at ten thirty"
+    "at eleven thirty"
    ],
    "answer": "at ten thirty",
    "generated": true,
@@ -1845,8 +1845,8 @@
    "prompt": "The word teenager means:",
    "options": [
     "a person who looks for something",
-    "a person who is 13 to 19 years old",
     "a small computer",
+    "a person who is 13 to 19 years old",
     "facts or things you learn"
    ],
    "answer": "a person who is 13 to 19 years old",
@@ -1892,8 +1892,8 @@
    "format": "mcq",
    "prompt": "The word search means:",
    "options": [
-    "get something from the internet",
     "look for something",
+    "get something from the internet",
     "talk with someone",
     "look at something carefully"
    ],
@@ -2004,10 +2004,10 @@
    "format": "mcq",
    "prompt": "Sara always logs in and:",
    "options": [
+    "browses the internet",
     "types her homework",
     "reads a book",
-    "plays football",
-    "browses the internet"
+    "plays football"
    ],
    "answer": "browses the internet",
    "generated": true,
@@ -2020,8 +2020,8 @@
    "format": "mcq",
    "prompt": "I log in to my account with my:",
    "options": [
-    "phone number",
     "password",
+    "phone number",
     "school bag",
     "email address only"
    ],
@@ -2036,10 +2036,10 @@
    "format": "mcq",
    "prompt": "Adverbs of frequency tell us:",
    "options": [
-    "how often we do something",
     "where we do something",
     "why we do something",
-    "when we finish"
+    "when we finish",
+    "how often we do something"
    ],
    "answer": "how often we do something",
    "generated": true,
@@ -2053,8 +2053,8 @@
    "prompt": "The adverb of frequency is placed:",
    "options": [
     "after the main verb",
-    "at the end of the sentence",
     "before the main verb",
+    "at the end of the sentence",
     "before the subject"
    ],
    "answer": "before the main verb",
@@ -2068,9 +2068,9 @@
    "format": "mcq",
    "prompt": "After the verb be, the adverb of frequency comes:",
    "options": [
+    "after be",
     "before the subject",
     "at the end",
-    "after be",
     "before be"
    ],
    "answer": "after be",
@@ -2086,8 +2086,8 @@
    "options": [
     "a contrast",
     "a result",
-    "a reason",
-    "an order"
+    "an order",
+    "a reason"
    ],
    "answer": "a reason",
    "generated": true,
@@ -2101,9 +2101,9 @@
    "prompt": "The conjunction so shows:",
    "options": [
     "a reason",
-    "a result",
     "a contrast",
-    "order"
+    "order",
+    "a result"
    ],
    "answer": "a result",
    "generated": true,
@@ -2116,9 +2116,9 @@
    "format": "mcq",
    "prompt": "The conjunction but shows:",
    "options": [
+    "contrast",
     "a reason",
     "a result",
-    "contrast",
     "order"
    ],
    "answer": "contrast",
@@ -2238,8 +2238,8 @@
    "format": "mcq",
    "prompt": "Hassan uses his phone and:",
    "options": [
-    "computer every day",
     "radio every day",
+    "computer every day",
     "television every day",
     "tablet every week"
    ],
@@ -2255,9 +2255,9 @@
    "prompt": "Hassan always studies:",
    "options": [
     "last",
-    "first",
     "never",
-    "sometimes"
+    "sometimes",
+    "first"
    ],
    "answer": "first",
    "generated": true,
@@ -2272,8 +2272,8 @@
    "options": [
     "cooking",
     "sports",
-    "reading only",
-    "games or videos"
+    "games or videos",
+    "reading only"
    ],
    "answer": "games or videos",
    "generated": true,
@@ -2320,8 +2320,8 @@
    "options": [
     "plays games on his phone",
     "watches videos",
-    "reads books",
-    "uses the computer"
+    "uses the computer",
+    "reads books"
    ],
    "answer": "reads books",
    "generated": true,
@@ -2430,10 +2430,10 @@
    "format": "mcq",
    "prompt": "Using the internet is useful, but we must be:",
    "options": [
-    "careful",
     "careless",
     "silent",
-    "alone"
+    "alone",
+    "careful"
    ],
    "answer": "careful",
    "generated": true,
@@ -2447,9 +2447,9 @@
    "prompt": "We should not share personal information online because it is:",
    "options": [
     "useful",
+    "dangerous",
     "polite",
-    "healthy",
-    "dangerous"
+    "healthy"
    ],
    "answer": "dangerous",
    "generated": true,
@@ -2463,8 +2463,8 @@
    "prompt": "We should be kind and respect others when using:",
    "options": [
     "the school bus",
-    "social media",
     "textbooks",
+    "social media",
     "the library"
    ],
    "answer": "social media",
@@ -2479,9 +2479,9 @@
    "prompt": "We should limit our screen time and take:",
    "options": [
     "photos",
-    "breaks",
     "notes",
-    "books"
+    "books",
+    "breaks"
    ],
    "answer": "breaks",
    "generated": true,
@@ -2496,8 +2496,8 @@
    "options": [
     "closing sentence",
     "question",
-    "number",
-    "topic sentence"
+    "topic sentence",
+    "number"
    ],
    "answer": "topic sentence",
    "generated": true,
@@ -2510,9 +2510,9 @@
    "format": "mcq",
    "prompt": "A good paragraph ends with a:",
    "options": [
-    "closing sentence",
     "topic sentence",
     "list",
+    "closing sentence",
     "title"
    ],
    "answer": "closing sentence",
@@ -2527,9 +2527,9 @@
    "prompt": "Linking words include and, but, because, so and:",
    "options": [
     "very",
-    "then",
     "always",
-    "only"
+    "only",
+    "then"
    ],
    "answer": "then",
    "generated": true,
@@ -2648,10 +2648,10 @@
    "format": "mcq",
    "prompt": "My friend is very ______ and helps everyone.",
    "options": [
+    "kind",
     "angry",
     "tired",
-    "slow",
-    "kind"
+    "slow"
    ],
    "answer": "kind",
    "generated": true,
@@ -2664,8 +2664,8 @@
    "format": "mcq",
    "prompt": "A ______ is a person in your class.",
    "options": [
-    "classmate",
     "neighbor",
+    "classmate",
     "driver",
     "dentist"
    ],
@@ -2680,9 +2680,9 @@
    "format": "mcq",
    "prompt": "I am happy and ______ because today is my birthday.",
    "options": [
-    "excited",
     "sad",
     "tired",
+    "excited",
     "angry"
    ],
    "answer": "excited",
@@ -2696,10 +2696,10 @@
    "format": "mcq",
    "prompt": "She is always ______ and uses good manners.",
    "options": [
+    "polite",
     "rude",
     "loud",
-    "lazy",
-    "polite"
+    "lazy"
    ],
    "answer": "polite",
    "generated": true,
@@ -2713,8 +2713,8 @@
    "prompt": "I watch movies at the:",
    "options": [
     "library",
-    "bank",
     "cinema",
+    "bank",
     "hospital"
    ],
    "answer": "cinema",
@@ -2728,10 +2728,10 @@
    "format": "mcq",
    "prompt": "My mother buys food from the:",
    "options": [
+    "supermarket",
     "library",
     "park",
-    "bus stop",
-    "supermarket"
+    "bus stop"
    ],
    "answer": "supermarket",
    "generated": true,
@@ -2746,8 +2746,8 @@
    "options": [
     "librarian",
     "teacher",
-    "dentist",
-    "shop assistant"
+    "shop assistant",
+    "dentist"
    ],
    "answer": "dentist",
    "generated": true,
@@ -2760,8 +2760,8 @@
    "format": "mcq",
    "prompt": "We wait for the bus at the ______ every morning.",
    "options": [
-    "park",
     "bus stop",
+    "park",
     "cinema",
     "library"
    ],
@@ -2778,8 +2778,8 @@
    "options": [
     "friend",
     "student",
-    "doctor",
-    "neighbor"
+    "neighbor",
+    "doctor"
    ],
    "answer": "neighbor",
    "generated": true,
@@ -2870,10 +2870,10 @@
    "format": "mcq",
    "prompt": "Choose the correct word: She is a ______ girl; she says hello to everyone.",
    "options": [
+    "polite",
     "polity",
     "politely",
-    "polited",
-    "polite"
+    "polited"
    ],
    "answer": "polite",
    "generated": true,
@@ -2886,8 +2886,8 @@
    "format": "mcq",
    "prompt": "Choose the correct word: A person who lives near you is a ______ .",
    "options": [
-    "classmate",
     "neighbour",
+    "classmate",
     "teacher",
     "cousin"
    ],
@@ -2903,8 +2903,8 @@
    "prompt": "Choose the correct word: A person in your class at school is a ______ .",
    "options": [
     "neighbour",
-    "relative",
     "classmate",
+    "relative",
     "stranger"
    ],
    "answer": "classmate",
@@ -2919,9 +2919,9 @@
    "prompt": "Complete: I ______ my lunch with my friend every day.",
    "options": [
     "shares",
+    "share",
     "sharing",
-    "shared",
-    "share"
+    "shared"
    ],
    "answer": "share",
    "generated": true,
@@ -2934,10 +2934,10 @@
    "format": "mcq",
    "prompt": "Complete: We work as a team, so ______ is important.",
    "options": [
-    "teamwork",
     "teamworks",
     "teaming",
-    "teamed"
+    "teamed",
+    "teamwork"
    ],
    "answer": "teamwork",
    "generated": true,
@@ -2950,10 +2950,10 @@
    "format": "mcq",
    "prompt": "Complete: My friend and I are in the same ______ ; we play football together.",
    "options": [
+    "team",
     "teams",
     "teamed",
-    "teaming",
-    "team"
+    "teaming"
    ],
    "answer": "team",
    "generated": true,
@@ -2967,8 +2967,8 @@
    "prompt": "Complete: She feels ______ about the school trip.",
    "options": [
     "exciting",
-    "excite",
     "excited",
+    "excite",
     "excitement"
    ],
    "answer": "excited",
@@ -2983,9 +2983,9 @@
    "prompt": "Complete: The film was very ______ ; we all laughed.",
    "options": [
     "excited",
+    "exciting",
     "excite",
-    "excitedly",
-    "exciting"
+    "excitedly"
    ],
    "answer": "exciting",
    "generated": true,
@@ -2998,9 +2998,9 @@
    "format": "mcq",
    "prompt": "Choose the correct question: ______ is your best friend?",
    "options": [
+    "Who",
     "Whose",
     "Which of",
-    "Who",
     "What of"
    ],
    "answer": "Who",
@@ -3016,8 +3016,8 @@
    "options": [
     "come",
     "coming",
-    "is come",
-    "comes"
+    "comes",
+    "is come"
    ],
    "answer": "comes",
    "generated": true,
@@ -3032,8 +3032,8 @@
    "options": [
     "Do",
     "Is",
-    "Are",
-    "Does"
+    "Does",
+    "Are"
    ],
    "answer": "Does",
    "generated": true,
@@ -3046,9 +3046,9 @@
    "format": "mcq",
    "prompt": "Complete: He is kind ______ he is also very funny.",
    "options": [
+    "and",
     "but",
     "or",
-    "and",
     "so that"
    ],
    "answer": "and",
@@ -3078,9 +3078,9 @@
    "format": "mcq",
    "prompt": "Complete: We have been friends ______ five years.",
    "options": [
+    "for",
     "since",
     "from",
-    "for",
     "during of"
    ],
    "answer": "for",
@@ -3094,8 +3094,8 @@
    "format": "mcq",
    "prompt": "Complete: I met my friend ______ 2020.",
    "options": [
-    "on",
     "in",
+    "on",
     "at",
     "for"
    ],
@@ -3206,8 +3206,8 @@
    "options": [
     "play",
     "plays",
-    "are playing",
-    "is playing"
+    "is playing",
+    "are playing"
    ],
    "answer": "are playing",
    "generated": true,
@@ -3221,8 +3221,8 @@
    "prompt": "Complete: She ______ to music at the moment.",
    "options": [
     "listens",
-    "is listening",
     "listen",
+    "is listening",
     "are listening"
    ],
    "answer": "is listening",
@@ -3237,8 +3237,8 @@
    "prompt": "Complete: They ______ not coming to the party.",
    "options": [
     "is",
-    "do",
     "are",
+    "do",
     "does"
    ],
    "answer": "are",
@@ -3268,10 +3268,10 @@
    "format": "mcq",
    "prompt": "Complete: I am ______ a letter to my friend.",
    "options": [
+    "writing",
     "write",
     "writes",
-    "wrote",
-    "writing"
+    "wrote"
    ],
    "answer": "writing",
    "generated": true,
@@ -3284,10 +3284,10 @@
    "format": "mcq",
    "prompt": "Complete: We use the present continuous for actions that ______ now.",
    "options": [
-    "are happening",
     "happened",
     "will happen",
-    "always happen"
+    "always happen",
+    "are happening"
    ],
    "answer": "are happening",
    "generated": true,
@@ -3300,10 +3300,10 @@
    "format": "mcq",
    "prompt": "Complete: He is ______ his homework right now.",
    "options": [
+    "doing",
     "do",
     "does",
-    "did",
-    "doing"
+    "did"
    ],
    "answer": "doing",
    "generated": true,
@@ -3318,8 +3318,8 @@
    "options": [
     "cook",
     "cooks",
-    "are cooking",
-    "is cooking"
+    "is cooking",
+    "are cooking"
    ],
    "answer": "is cooking",
    "generated": true,
@@ -3333,9 +3333,9 @@
    "prompt": "Complete: ______ is the boy running? Because he is late.",
    "options": [
     "Who",
-    "Why",
     "Whose",
-    "Which"
+    "Which",
+    "Why"
    ],
    "answer": "Why",
    "generated": true,
@@ -3348,9 +3348,9 @@
    "format": "mcq",
    "prompt": "Complete: A group activity where everyone has a job is a ______ task.",
    "options": [
+    "teamwork",
     "teamworks",
     "team task of",
-    "teamwork",
     "teamed"
    ],
    "answer": "teamwork",
@@ -3366,8 +3366,8 @@
    "options": [
     "shares",
     "sharing",
-    "shared",
-    "share"
+    "share",
+    "shared"
    ],
    "answer": "share",
    "generated": true,
@@ -3397,9 +3397,9 @@
    "prompt": "Complete: The project is ______ than we thought.",
    "options": [
     "easy",
-    "easier",
     "easiest",
-    "more easy"
+    "more easy",
+    "easier"
    ],
    "answer": "easier",
    "generated": true,
@@ -3414,8 +3414,8 @@
    "options": [
     "more active",
     "activer",
-    "activest",
-    "most active"
+    "most active",
+    "activest"
    ],
    "answer": "most active",
    "generated": true,
@@ -3512,10 +3512,10 @@
    "format": "mcq",
    "prompt": "Complete: A good friend always ______ the truth.",
    "options": [
-    "tells",
     "tell",
     "telling",
-    "told of"
+    "told of",
+    "tells"
    ],
    "answer": "tells",
    "generated": true,
@@ -3528,9 +3528,9 @@
    "format": "mcq",
    "prompt": "Complete: We should ______ our friends when they are sad.",
    "options": [
+    "support",
     "supports",
     "supporting",
-    "support",
     "supported of"
    ],
    "answer": "support",
@@ -3544,9 +3544,9 @@
    "format": "mcq",
    "prompt": "Complete: A person you can depend on is ______ .",
    "options": [
-    "reliable",
     "rely",
     "reliably",
+    "reliable",
     "reliability"
    ],
    "answer": "reliable",
@@ -3562,8 +3562,8 @@
    "options": [
     "kinds",
     "kindly",
-    "kind",
-    "kindness"
+    "kindness",
+    "kind"
    ],
    "answer": "kind",
    "generated": true,
@@ -3576,8 +3576,8 @@
    "format": "mcq",
    "prompt": "Complete: It is important to ______ your promises.",
    "options": [
-    "keep",
     "keeps",
+    "keep",
     "keeping",
     "kept of"
    ],
@@ -3609,9 +3609,9 @@
    "prompt": "Complete: We ______ friends again after the fight.",
    "options": [
     "become",
+    "became",
     "becoming",
-    "becomes of",
-    "became"
+    "becomes of"
    ],
    "answer": "became",
    "generated": true,
@@ -3625,9 +3625,9 @@
    "prompt": "Complete: A friendship becomes strong when people ______ each other.",
    "options": [
     "respects",
-    "respect",
     "respecting",
-    "respected of"
+    "respected of",
+    "respect"
    ],
    "answer": "respect",
    "generated": true,
@@ -3641,9 +3641,9 @@
    "prompt": "Complete: He ______ his friend with the heavy bags.",
    "options": [
     "help",
+    "helped",
     "helping",
-    "helps of",
-    "helped"
+    "helps of"
    ],
    "answer": "helped",
    "generated": true,
@@ -3656,8 +3656,8 @@
    "format": "mcq",
    "prompt": "Choose the opposite of rude:",
    "options": [
-    "noisy",
     "polite",
+    "noisy",
     "angry",
     "lazy"
    ],
@@ -3673,9 +3673,9 @@
    "prompt": "Choose the opposite of selfish:",
    "options": [
     "quiet",
-    "generous",
     "serious",
-    "careful"
+    "careful",
+    "generous"
    ],
    "answer": "generous",
    "generated": true,
@@ -3689,9 +3689,9 @@
    "prompt": "Complete: I ______ my friend for his advice.",
    "options": [
     "thank",
-    "thanked",
     "thanking",
-    "thanks of"
+    "thanks of",
+    "thanked"
    ],
    "answer": "thanked",
    "generated": true,
@@ -3814,8 +3814,8 @@
    "format": "mcq",
    "prompt": "Complete: It is not polite to ______ at people.",
    "options": [
-    "shout",
     "shouts",
+    "shout",
     "shouting",
     "shouted of"
    ],
@@ -3831,9 +3831,9 @@
    "prompt": "Complete: We must ______ turns when we speak.",
    "options": [
     "takes",
-    "take",
     "taking",
-    "took of"
+    "took of",
+    "take"
    ],
    "answer": "take",
    "generated": true,
@@ -3847,8 +3847,8 @@
    "prompt": "Complete: A good behaviour is to ______ others politely.",
    "options": [
     "greets",
-    "greet",
     "greeting",
+    "greet",
     "greeted of"
    ],
    "answer": "greet",
@@ -3863,8 +3863,8 @@
    "prompt": "Complete: He ______ his friend's opinion even when he disagrees.",
    "options": [
     "respect",
-    "respects",
     "respecting",
+    "respects",
     "respected of"
    ],
    "answer": "respects",
@@ -3879,9 +3879,9 @@
    "prompt": "Complete: Sharing your things with friends is a sign of ______ .",
    "options": [
     "generous",
+    "generosity",
     "generously",
-    "generousness",
-    "generosity"
+    "generousness"
    ],
    "answer": "generosity",
    "generated": true,
@@ -3894,10 +3894,10 @@
    "format": "mcq",
    "prompt": "Complete: It is ______ to interrupt someone who is speaking.",
    "options": [
+    "rude",
     "polite",
     "kind",
-    "helpful",
-    "rude"
+    "helpful"
    ],
    "answer": "rude",
    "generated": true,
@@ -3912,8 +3912,8 @@
    "options": [
     "apology",
     "apologising",
-    "apologised of",
-    "apologise"
+    "apologise",
+    "apologised of"
    ],
    "answer": "apologise",
    "generated": true,
@@ -3926,9 +3926,9 @@
    "format": "mcq",
    "prompt": "Complete: We ______ arguments by talking calmly.",
    "options": [
+    "solve",
     "solves",
     "solving",
-    "solve",
     "solved of"
    ],
    "answer": "solve",
@@ -3943,9 +3943,9 @@
    "prompt": "Complete: A friend in need is a friend ______ .",
    "options": [
     "indeeds",
+    "indeed",
     "indeed of",
-    "indeedly",
-    "indeed"
+    "indeedly"
    ],
    "answer": "indeed",
    "generated": true,
@@ -4015,9 +4015,9 @@
    "prompt": "Complete: I buy medicine at the ______ .",
    "options": [
     "bakery",
-    "chemist's",
     "library",
-    "butcher's"
+    "butcher's",
+    "chemist's"
    ],
    "answer": "chemist's",
    "generated": true,
@@ -4030,10 +4030,10 @@
    "format": "mcq",
    "prompt": "Complete: I buy bread at the ______ .",
    "options": [
-    "bakery",
     "chemist's",
     "bank",
-    "post office"
+    "post office",
+    "bakery"
    ],
    "answer": "bakery",
    "generated": true,
@@ -4046,8 +4046,8 @@
    "format": "mcq",
    "prompt": "Complete: I borrow books from the ______ .",
    "options": [
-    "bakery",
     "library",
+    "bakery",
     "chemist's",
     "station"
    ],
@@ -4064,8 +4064,8 @@
    "options": [
     "library",
     "bakery",
-    "post office",
-    "chemist's"
+    "chemist's",
+    "post office"
    ],
    "answer": "post office",
    "generated": true,
@@ -4078,8 +4078,8 @@
    "format": "mcq",
    "prompt": "Complete: I keep my money in the ______ .",
    "options": [
-    "bank",
     "bakery",
+    "bank",
     "library",
     "chemist's"
    ],
@@ -4095,9 +4095,9 @@
    "prompt": "Complete: The place where we catch a train is the ______ .",
    "options": [
     "library",
+    "station",
     "bakery",
-    "bank",
-    "station"
+    "bank"
    ],
    "answer": "station",
    "generated": true,
@@ -4111,9 +4111,9 @@
    "prompt": "Complete: We watch films at the ______ .",
    "options": [
     "library",
-    "cinema",
     "bank",
-    "chemist's"
+    "chemist's",
+    "cinema"
    ],
    "answer": "cinema",
    "generated": true,
@@ -4126,8 +4126,8 @@
    "format": "mcq",
    "prompt": "Complete: Children study at ______ .",
    "options": [
-    "school",
     "the bank",
+    "school",
     "the bakery",
     "the station"
    ],
@@ -4143,8 +4143,8 @@
    "prompt": "Complete: The ______ is a place with trees and grass where people walk.",
    "options": [
     "bank",
-    "park",
     "bakery",
+    "park",
     "post office"
    ],
    "answer": "park",
@@ -4175,9 +4175,9 @@
    "prompt": "Complete: There ______ two shops in my street.",
    "options": [
     "is",
+    "are",
     "be",
-    "was of",
-    "are"
+    "was of"
    ],
    "answer": "are",
    "generated": true,
@@ -4190,9 +4190,9 @@
    "format": "mcq",
    "prompt": "Complete: My town ______ very quiet.",
    "options": [
+    "is",
     "are",
     "have",
-    "is",
     "has of"
    ],
    "answer": "is",
@@ -4291,8 +4291,8 @@
    "prompt": "Complete: ______ left at the traffic lights.",
    "options": [
     "Turns",
-    "Turning",
     "Turn",
+    "Turning",
     "Turned of"
    ],
    "answer": "Turn",
@@ -4307,8 +4307,8 @@
    "prompt": "Complete: Go ______ along this street.",
    "options": [
     "straights",
-    "straightly",
     "straight",
+    "straightly",
     "straighten"
    ],
    "answer": "straight",
@@ -4338,8 +4338,8 @@
    "format": "mcq",
    "prompt": "Complete: The cinema is ______ the bank and the school.",
    "options": [
-    "between",
     "among",
+    "between",
     "between of",
     "in middle"
    ],
@@ -4355,8 +4355,8 @@
    "prompt": "Complete: The shop is ______ the corner.",
    "options": [
     "in",
-    "at of",
     "on",
+    "at of",
     "by of"
    ],
    "answer": "on",
@@ -4370,10 +4370,10 @@
    "format": "mcq",
    "prompt": "Complete: The park is ______ the school, just two minutes on foot.",
    "options": [
-    "opposite",
     "opposited",
     "opposition",
-    "opposing"
+    "opposing",
+    "opposite"
    ],
    "answer": "opposite",
    "generated": true,
@@ -4388,8 +4388,8 @@
    "options": [
     "crossed",
     "acrossing",
-    "cross of",
-    "across"
+    "across",
+    "cross of"
    ],
    "answer": "across",
    "generated": true,
@@ -4402,10 +4402,10 @@
    "format": "mcq",
    "prompt": "Complete: The mosque is ______ the end of the street.",
    "options": [
-    "at",
     "in",
     "on of",
-    "by of"
+    "by of",
+    "at"
    ],
    "answer": "at",
    "generated": true,
@@ -4418,8 +4418,8 @@
    "format": "mcq",
    "prompt": "Complete: How do I ______ to the station?",
    "options": [
-    "get",
     "gets",
+    "get",
     "getting",
     "got of"
    ],
@@ -4434,9 +4434,9 @@
    "format": "mcq",
    "prompt": "Complete: ______ me, where is the nearest pharmacy?",
    "options": [
-    "Excuse",
     "Excuses",
     "Excused",
+    "Excuse",
     "Excusing"
    ],
    "answer": "Excuse",
@@ -4450,8 +4450,8 @@
    "format": "mcq",
    "prompt": "Complete: It is about five minutes ______ foot.",
    "options": [
-    "on",
     "by",
+    "on",
     "in",
     "at"
    ],
@@ -4468,8 +4468,8 @@
    "options": [
     "inside",
     "onto",
-    "behind",
-    "into"
+    "into",
+    "behind"
    ],
    "answer": "into",
    "generated": true,
@@ -4566,8 +4566,8 @@
    "format": "mcq",
    "prompt": "A person who makes bread is a ______ .",
    "options": [
-    "baker",
     "butcher",
+    "baker",
     "baker's shop",
     "bake"
    ],
@@ -4583,9 +4583,9 @@
    "prompt": "A person who sells meat is a ______ .",
    "options": [
     "baker",
-    "butcher",
     "farmer",
-    "nurse"
+    "nurse",
+    "butcher"
    ],
    "answer": "butcher",
    "generated": true,
@@ -4598,9 +4598,9 @@
    "format": "mcq",
    "prompt": "A person who takes care of sick people in hospital is a ______ .",
    "options": [
-    "nurse",
     "farmer",
     "baker",
+    "nurse",
     "driver"
    ],
    "answer": "nurse",
@@ -4616,8 +4616,8 @@
    "options": [
     "nurse",
     "baker",
-    "engineer",
-    "farmer"
+    "farmer",
+    "engineer"
    ],
    "answer": "farmer",
    "generated": true,
@@ -4630,10 +4630,10 @@
    "format": "mcq",
    "prompt": "A person who repairs cars is a ______ .",
    "options": [
-    "mechanic",
     "mechanism",
     "mechanical",
-    "mechanically"
+    "mechanically",
+    "mechanic"
    ],
    "answer": "mechanic",
    "generated": true,
@@ -4647,8 +4647,8 @@
    "prompt": "A person who puts out fires is a ______ .",
    "options": [
     "firefight",
-    "fireman's",
     "firefighter",
+    "fireman's",
     "fire fighting"
    ],
    "answer": "firefighter",
@@ -4678,10 +4678,10 @@
    "format": "mcq",
    "prompt": "Complete: ______ does your mother work? She works in a school.",
    "options": [
-    "Where",
     "What",
     "Who",
-    "Whose"
+    "Whose",
+    "Where"
    ],
    "answer": "Where",
    "generated": true,
@@ -4694,9 +4694,9 @@
    "format": "mcq",
    "prompt": "Complete: What ______ your brother do?",
    "options": [
-    "does",
     "do",
     "is",
+    "does",
     "are"
    ],
    "answer": "does",
@@ -4710,9 +4710,9 @@
    "format": "mcq",
    "prompt": "Complete: A teacher ______ students at school.",
    "options": [
-    "teaches",
     "teach",
     "teaching",
+    "teaches",
     "teached of"
    ],
    "answer": "teaches",
@@ -4726,8 +4726,8 @@
    "format": "mcq",
    "prompt": "Complete: A doctor ______ people.",
    "options": [
-    "help",
     "helps",
+    "help",
     "helping",
     "helped of"
    ],
@@ -4832,8 +4832,8 @@
    "options": [
     "on line of",
     "onlining",
-    "onlines",
-    "online"
+    "online",
+    "onlines"
    ],
    "answer": "online",
    "generated": true,
@@ -4846,9 +4846,9 @@
    "format": "mcq",
    "prompt": "Complete: The internet is ______ than it was ten years ago.",
    "options": [
-    "faster",
     "fast",
     "fastest",
+    "faster",
     "more fast"
    ],
    "answer": "faster",
@@ -4880,8 +4880,8 @@
    "options": [
     "uses",
     "using",
-    "use",
-    "used of"
+    "used of",
+    "use"
    ],
    "answer": "use",
    "generated": true,
@@ -4894,9 +4894,9 @@
    "format": "mcq",
    "prompt": "Complete: Please ______ the file to my email.",
    "options": [
+    "send",
     "sends",
     "sending",
-    "send",
     "sent of"
    ],
    "answer": "send",
@@ -4910,9 +4910,9 @@
    "format": "mcq",
    "prompt": "Complete: We ______ a video call with our teacher.",
    "options": [
+    "make",
     "makes",
     "making",
-    "make",
     "made of"
    ],
    "answer": "make",
@@ -4926,10 +4926,10 @@
    "format": "mcq",
    "prompt": "Complete: A password protects your ______ .",
    "options": [
+    "account",
     "accounts of",
     "accounting",
-    "accounted",
-    "account"
+    "accounted"
    ],
    "answer": "account",
    "generated": true,
@@ -5016,8 +5016,8 @@
    "options": [
     "wakes",
     "waking",
-    "wake",
-    "woke of"
+    "woke of",
+    "wake"
    ],
    "answer": "wake",
    "generated": true,
@@ -5030,9 +5030,9 @@
    "format": "mcq",
    "prompt": "Complete: She ______ her teeth after breakfast.",
    "options": [
+    "brushes",
     "brush",
     "brushing",
-    "brushes",
     "brushed of"
    ],
    "answer": "brushes",
@@ -5047,8 +5047,8 @@
    "prompt": "Complete: We ______ breakfast at seven.",
    "options": [
     "has",
-    "having",
     "have",
+    "having",
     "had of"
    ],
    "answer": "have",
@@ -5078,8 +5078,8 @@
    "format": "mcq",
    "prompt": "Complete: I ______ my homework in the evening.",
    "options": [
-    "do",
     "does",
+    "do",
     "doing",
     "did of"
    ],
@@ -5096,8 +5096,8 @@
    "options": [
     "always of",
     "alway",
-    "always",
-    "allways"
+    "allways",
+    "always"
    ],
    "answer": "always",
    "generated": true,
@@ -5110,9 +5110,9 @@
    "format": "mcq",
    "prompt": "Complete: I ______ play football on Fridays.",
    "options": [
+    "usually",
     "usual",
     "usually of",
-    "usually",
     "usuals"
    ],
    "answer": "usually",
@@ -5142,10 +5142,10 @@
    "format": "mcq",
    "prompt": "Complete: We ______ visit our grandparents at the weekend.",
    "options": [
+    "often",
     "oftens",
     "often of",
-    "oftener",
-    "often"
+    "oftener"
    ],
    "answer": "often",
    "generated": true,
@@ -5158,9 +5158,9 @@
    "format": "mcq",
    "prompt": "Complete: ______ do you get up? At six thirty.",
    "options": [
-    "What time",
     "What times",
     "Which time of",
+    "What time",
     "How times"
    ],
    "answer": "What time",
@@ -5174,8 +5174,8 @@
    "format": "mcq",
    "prompt": "Complete: After school I ______ a short rest.",
    "options": [
-    "takes",
     "take",
+    "takes",
     "taking",
     "took of"
    ],
@@ -5192,8 +5192,8 @@
    "options": [
     "dry",
     "drying",
-    "dried of",
-    "dries"
+    "dries",
+    "dried of"
    ],
    "answer": "dries",
    "generated": true,
@@ -5262,10 +5262,10 @@
    "format": "mcq",
    "prompt": "Complete: I ______ my phone for three hours every evening.",
    "options": [
+    "use",
     "uses",
     "using",
-    "used of",
-    "use"
+    "used of"
    ],
    "answer": "use",
    "generated": true,
@@ -5280,8 +5280,8 @@
    "options": [
     "make",
     "making",
-    "made of",
-    "makes"
+    "makes",
+    "made of"
    ],
    "answer": "makes",
    "generated": true,
@@ -5296,8 +5296,8 @@
    "options": [
     "takes",
     "taking",
-    "take",
-    "took of"
+    "took of",
+    "take"
    ],
    "answer": "take",
    "generated": true,
@@ -5310,10 +5310,10 @@
    "format": "mcq",
    "prompt": "Complete: We ______ the internet for research.",
    "options": [
+    "need",
     "needs",
     "needing",
-    "needed of",
-    "need"
+    "needed of"
    ],
    "answer": "need",
    "generated": true,
@@ -5326,10 +5326,10 @@
    "format": "mcq",
    "prompt": "Complete: A device used to type homework is a ______ .",
    "options": [
-    "laptop",
     "laptops of",
     "lap top of",
-    "laptoping"
+    "laptoping",
+    "laptop"
    ],
    "answer": "laptop",
    "generated": true,
@@ -5358,8 +5358,8 @@
    "format": "mcq",
    "prompt": "Complete: I ______ my files in the cloud.",
    "options": [
-    "stores",
     "store",
+    "stores",
     "storing",
     "stored of"
    ],
@@ -5376,8 +5376,8 @@
    "options": [
     "lower of",
     "lowly",
-    "lowing",
-    "low"
+    "low",
+    "lowing"
    ],
    "answer": "low",
    "generated": true,
@@ -5390,9 +5390,9 @@
    "format": "mcq",
    "prompt": "Complete: He ______ a message to his teacher.",
    "options": [
-    "sent",
     "send",
     "sending",
+    "sent",
     "sends of"
    ],
    "answer": "sent",
@@ -5408,8 +5408,8 @@
    "options": [
     "finds",
     "finding",
-    "found of",
-    "find"
+    "find",
+    "found of"
    ],
    "answer": "find",
    "generated": true,
@@ -5478,10 +5478,10 @@
    "format": "mcq",
    "prompt": "Complete: Too much screen time is ______ for your eyes.",
    "options": [
+    "bad",
     "worse of",
     "badly",
-    "badder",
-    "bad"
+    "badder"
    ],
    "answer": "bad",
    "generated": true,
@@ -5494,10 +5494,10 @@
    "format": "mcq",
    "prompt": "Complete: You should ______ your eyes every twenty minutes.",
    "options": [
-    "rest",
     "rests",
     "resting",
-    "rested of"
+    "rested of",
+    "rest"
    ],
    "answer": "rest",
    "generated": true,
@@ -5511,8 +5511,8 @@
    "prompt": "Complete: I ______ the time I spend online.",
    "options": [
     "limits of",
-    "limit",
     "limiting",
+    "limit",
     "limited of"
    ],
    "answer": "limit",
@@ -5528,8 +5528,8 @@
    "options": [
     "after of",
     "during of",
-    "since of",
-    "before"
+    "before",
+    "since of"
    ],
    "answer": "before",
    "generated": true,
@@ -5543,8 +5543,8 @@
    "prompt": "Complete: Sport is a good ______ to screen time.",
    "options": [
     "alternatives of",
-    "alternative",
     "alternate",
+    "alternative",
     "alternatively"
    ],
    "answer": "alternative",
@@ -5559,8 +5559,8 @@
    "prompt": "Complete: Sleeping well is ______ for teenagers.",
    "options": [
     "importance",
-    "important",
     "importantly",
+    "important",
     "imported"
    ],
    "answer": "important",
@@ -5574,10 +5574,10 @@
    "format": "mcq",
    "prompt": "Complete: I ______ my phone at night to sleep better.",
    "options": [
+    "turn off",
     "turn on",
     "turning off of",
-    "turned on of",
-    "turn off"
+    "turned on of"
    ],
    "answer": "turn off",
    "generated": true,
@@ -5592,8 +5592,8 @@
    "options": [
     "takes",
     "taking",
-    "took of",
-    "take"
+    "take",
+    "took of"
    ],
    "answer": "take",
    "generated": true,
@@ -5679,8 +5679,8 @@
    "prompt": "Complete: A strong password has letters, numbers and ______ .",
    "options": [
     "symbol of",
-    "symbols",
     "symbolic",
+    "symbols",
     "symbolise"
    ],
    "answer": "symbols",
@@ -5696,8 +5696,8 @@
    "options": [
     "clicks",
     "clicking",
-    "click",
-    "clicked of"
+    "clicked of",
+    "click"
    ],
    "answer": "click",
    "generated": true,
@@ -5711,8 +5711,8 @@
    "prompt": "Complete: Be careful with people you meet ______ .",
    "options": [
     "on line of",
-    "online",
     "onlining",
+    "online",
     "onlines"
    ],
    "answer": "online",
@@ -5728,8 +5728,8 @@
    "options": [
     "parent of",
     "parenting",
-    "parents",
-    "parently"
+    "parently",
+    "parents"
    ],
    "answer": "parents",
    "generated": true,
@@ -5742,8 +5742,8 @@
    "format": "mcq",
    "prompt": "Complete: Fake news is information that is not ______ .",
    "options": [
-    "truth",
     "true",
+    "truth",
     "truly",
     "truest of"
    ],
@@ -5758,8 +5758,8 @@
    "format": "mcq",
    "prompt": "Complete: You should ______ your account after using a public computer.",
    "options": [
-    "log in",
     "log out",
+    "log in",
     "logging out of",
     "logged in of"
    ],
@@ -5774,8 +5774,8 @@
    "format": "mcq",
    "prompt": "Complete: Cyberbullying is when someone ______ you online.",
    "options": [
-    "hurts",
     "hurt",
+    "hurts",
     "hurting",
     "hurted of"
    ],
@@ -5864,8 +5864,8 @@
    "options": [
     "is",
     "am",
-    "are",
-    "be"
+    "be",
+    "are"
    ],
    "answer": "are",
    "generated": true,
@@ -5878,9 +5878,9 @@
    "format": "mcq",
    "prompt": "Complete: She ______ to school by bus every day.",
    "options": [
+    "goes",
     "go",
     "going",
-    "goes",
     "went of"
    ],
    "answer": "goes",
@@ -5894,9 +5894,9 @@
    "format": "mcq",
    "prompt": "Complete: There ______ a library in my town.",
    "options": [
-    "is",
     "are",
     "be",
+    "is",
     "were of"
    ],
    "answer": "is",
@@ -5910,9 +5910,9 @@
    "format": "mcq",
    "prompt": "Complete: I have lived here ______ 2019.",
    "options": [
+    "since",
     "for",
     "from",
-    "since",
     "during of"
    ],
    "answer": "since",
@@ -5943,8 +5943,8 @@
    "prompt": "Complete: I ______ my phone for two hours every day.",
    "options": [
     "uses",
-    "using",
     "use",
+    "using",
     "used of"
    ],
    "answer": "use",
@@ -5960,8 +5960,8 @@
    "options": [
     "bake",
     "bakery of",
-    "baker",
-    "baked"
+    "baked",
+    "baker"
    ],
    "answer": "baker",
    "generated": true,
@@ -6023,6 +6023,582 @@
    "generated": true,
    "sourcePage": 47,
    "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|9#32",
+   "lessonId": "g|sec-2|second-english|any|9",
+   "format": "mcq",
+   "prompt": "Complete: My father ______ me how to use the computer.",
+   "options": [
+    "taught",
+    "teached",
+    "teach",
+    "teaching"
+   ],
+   "answer": "taught",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|9#33",
+   "lessonId": "g|sec-2|second-english|any|9",
+   "format": "mcq",
+   "prompt": "Complete: I ______ an email to my teacher yesterday.",
+   "options": [
+    "send",
+    "sending",
+    "sends",
+    "sent"
+   ],
+   "answer": "sent",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|9#34",
+   "lessonId": "g|sec-2|second-english|any|9",
+   "format": "mcq",
+   "prompt": "Complete: We ______ a video for the school project.",
+   "options": [
+    "make",
+    "making",
+    "makes",
+    "made"
+   ],
+   "answer": "made",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|9#35",
+   "lessonId": "g|sec-2|second-english|any|9",
+   "format": "mcq",
+   "prompt": "Complete: My phone ______ down yesterday.",
+   "options": [
+    "broke",
+    "break",
+    "breaking",
+    "breaks"
+   ],
+   "answer": "broke",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|9#36",
+   "lessonId": "g|sec-2|second-english|any|9",
+   "format": "mcq",
+   "prompt": "Complete: I ______ my homework on the laptop.",
+   "options": [
+    "typing",
+    "typed",
+    "type",
+    "types"
+   ],
+   "answer": "typed",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|9#37",
+   "lessonId": "g|sec-2|second-english|any|9",
+   "format": "mcq",
+   "prompt": "Complete: She ______ a message to her friend.",
+   "options": [
+    "receive",
+    "receiving",
+    "receives",
+    "received"
+   ],
+   "answer": "received",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|9#38",
+   "lessonId": "g|sec-2|second-english|any|9",
+   "format": "mcq",
+   "prompt": "The correct sentence is: my father taught me how to use the computer.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|9#39",
+   "lessonId": "g|sec-2|second-english|any|9",
+   "format": "mcq",
+   "prompt": "The correct sentence is: my father teached me how to use the computer.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|9#40",
+   "lessonId": "g|sec-2|second-english|any|9",
+   "format": "blank",
+   "prompt": "Complete: I ______ an email to my teacher yesterday.",
+   "answer": "sent",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|9#41",
+   "lessonId": "g|sec-2|second-english|any|9",
+   "format": "blank",
+   "prompt": "Complete: My phone ______ down yesterday.",
+   "answer": "broke",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|10#27",
+   "lessonId": "g|sec-2|second-english|any|10",
+   "format": "mcq",
+   "prompt": "Complete: You should ______ your phone during the exam.",
+   "options": [
+    "switch on",
+    "switch off",
+    "turn up",
+    "put up"
+   ],
+   "answer": "switch off",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|10#28",
+   "lessonId": "g|sec-2|second-english|any|10",
+   "format": "mcq",
+   "prompt": "Complete: I ______ my eyes after one hour of screen time.",
+   "options": [
+    "rests",
+    "rest",
+    "resting",
+    "rested of"
+   ],
+   "answer": "rest",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|10#29",
+   "lessonId": "g|sec-2|second-english|any|10",
+   "format": "mcq",
+   "prompt": "Complete: A healthy habit is to ______ for twenty minutes every day.",
+   "options": [
+    "exercises",
+    "exercising",
+    "exercised of",
+    "exercise"
+   ],
+   "answer": "exercise",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|10#30",
+   "lessonId": "g|sec-2|second-english|any|10",
+   "format": "mcq",
+   "prompt": "Complete: Do not ______ your phone in bed.",
+   "options": [
+    "keeps",
+    "keeping",
+    "kept of",
+    "keep"
+   ],
+   "answer": "keep",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|10#31",
+   "lessonId": "g|sec-2|second-english|any|10",
+   "format": "mcq",
+   "prompt": "Complete: Too many hours online can ______ your sleep.",
+   "options": [
+    "affects",
+    "affecting",
+    "affect",
+    "affected of"
+   ],
+   "answer": "affect",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|10#32",
+   "lessonId": "g|sec-2|second-english|any|10",
+   "format": "mcq",
+   "prompt": "Complete: I ______ a timer to control my screen time.",
+   "options": [
+    "sets",
+    "set",
+    "setting",
+    "setted"
+   ],
+   "answer": "set",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|10#33",
+   "lessonId": "g|sec-2|second-english|any|10",
+   "format": "mcq",
+   "prompt": "Resting your eyes after screen time is a healthy habit.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|10#34",
+   "lessonId": "g|sec-2|second-english|any|10",
+   "format": "mcq",
+   "prompt": "Keeping your phone in bed helps you sleep better.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|10#35",
+   "lessonId": "g|sec-2|second-english|any|10",
+   "format": "blank",
+   "prompt": "Complete: You should ______ your phone during the exam.",
+   "answer": "switch off",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|10#36",
+   "lessonId": "g|sec-2|second-english|any|10",
+   "format": "blank",
+   "prompt": "Complete: Too many hours online can ______ your sleep.",
+   "answer": "affect",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|11#29",
+   "lessonId": "g|sec-2|second-english|any|11",
+   "format": "mcq",
+   "prompt": "Complete: You should not ______ your personal photos to strangers.",
+   "options": [
+    "sends",
+    "sending",
+    "send",
+    "sent of"
+   ],
+   "answer": "send",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|11#30",
+   "lessonId": "g|sec-2|second-english|any|11",
+   "format": "mcq",
+   "prompt": "Complete: I ______ my account with a strong password.",
+   "options": [
+    "protects",
+    "protect",
+    "protecting",
+    "protected of"
+   ],
+   "answer": "protect",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|11#31",
+   "lessonId": "g|sec-2|second-english|any|11",
+   "format": "mcq",
+   "prompt": "Complete: Do not ______ false information online.",
+   "options": [
+    "share",
+    "shares",
+    "sharing",
+    "shared of"
+   ],
+   "answer": "share",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|11#32",
+   "lessonId": "g|sec-2|second-english|any|11",
+   "format": "mcq",
+   "prompt": "Complete: If a stranger ______ you, tell your parents.",
+   "options": [
+    "contact",
+    "contacting",
+    "contacts",
+    "contacted of"
+   ],
+   "answer": "contacts",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|11#33",
+   "lessonId": "g|sec-2|second-english|any|11",
+   "format": "mcq",
+   "prompt": "Complete: Always ______ your source before believing the news.",
+   "options": [
+    "checks",
+    "check",
+    "checking",
+    "checked of"
+   ],
+   "answer": "check",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|11#34",
+   "lessonId": "g|sec-2|second-english|any|11",
+   "format": "mcq",
+   "prompt": "Complete: You should ______ your privacy settings.",
+   "options": [
+    "reviews",
+    "reviewing",
+    "reviewed of",
+    "review"
+   ],
+   "answer": "review",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|11#35",
+   "lessonId": "g|sec-2|second-english|any|11",
+   "format": "mcq",
+   "prompt": "You should check the source before believing online news.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|11#36",
+   "lessonId": "g|sec-2|second-english|any|11",
+   "format": "mcq",
+   "prompt": "You should send your personal photos to anyone who asks.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|11#37",
+   "lessonId": "g|sec-2|second-english|any|11",
+   "format": "blank",
+   "prompt": "Complete: I ______ my account with a strong password.",
+   "answer": "protect",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|11#38",
+   "lessonId": "g|sec-2|second-english|any|11",
+   "format": "blank",
+   "prompt": "Complete: Always ______ your source before believing the news.",
+   "answer": "check",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|12#27-b1",
+   "lessonId": "g|sec-2|second-english|any|12",
+   "format": "mcq",
+   "prompt": "Complete: My friend is polite, ______ he is also funny.",
+   "options": [
+    "and",
+    "but of",
+    "or of",
+    "so that of"
+   ],
+   "answer": "and",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|12#28-b1",
+   "lessonId": "g|sec-2|second-english|any|12",
+   "format": "mcq",
+   "prompt": "Complete: I usually ______ up at six thirty.",
+   "options": [
+    "gets",
+    "get",
+    "getting",
+    "got of"
+   ],
+   "answer": "get",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|12#29-b1",
+   "lessonId": "g|sec-2|second-english|any|12",
+   "format": "mcq",
+   "prompt": "Complete: The pharmacy is ______ the bank.",
+   "options": [
+    "opposite",
+    "opposite of",
+    "opposited",
+    "opposing"
+   ],
+   "answer": "opposite",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|12#30-b1",
+   "lessonId": "g|sec-2|second-english|any|12",
+   "format": "mcq",
+   "prompt": "Complete: She has studied English ______ three years.",
+   "options": [
+    "since",
+    "from",
+    "for",
+    "during"
+   ],
+   "answer": "for",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|12#31",
+   "lessonId": "g|sec-2|second-english|any|12",
+   "format": "mcq",
+   "prompt": "Complete: We ______ to the library every Thursday.",
+   "options": [
+    "goes",
+    "go",
+    "going",
+    "went of"
+   ],
+   "answer": "go",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|12#32",
+   "lessonId": "g|sec-2|second-english|any|12",
+   "format": "mcq",
+   "prompt": "Complete: There ______ a park and two schools in my area.",
+   "options": [
+    "are",
+    "is",
+    "be",
+    "been"
+   ],
+   "answer": "is",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|12#33",
+   "lessonId": "g|sec-2|second-english|any|12",
+   "format": "mcq",
+   "prompt": "The correct sentence is: she has studied English for three years.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|12#34",
+   "lessonId": "g|sec-2|second-english|any|12",
+   "format": "mcq",
+   "prompt": "The correct sentence is: she has studied English since three years.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|12#35",
+   "lessonId": "g|sec-2|second-english|any|12",
+   "format": "blank",
+   "prompt": "Complete: She has studied English ______ three years.",
+   "answer": "for",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-english|any|12#36",
+   "lessonId": "g|sec-2|second-english|any|12",
+   "format": "blank",
+   "prompt": "Complete: I usually ______ up at six thirty.",
+   "answer": "get",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
   }
  ],
  "perLesson": [
@@ -6074,22 +6650,22 @@
   {
    "lessonId": "g|sec-2|second-english|any|9",
    "title": "Unit 3: Daily Routine & Technology Use - Lesson 2: Technology in My Life",
-   "count": 31
+   "count": 41
   },
   {
    "lessonId": "g|sec-2|second-english|any|10",
    "title": "Unit 3: Daily Routine & Technology Use - Lesson 3: Healthy Technology Use",
-   "count": 26
+   "count": 36
   },
   {
    "lessonId": "g|sec-2|second-english|any|11",
    "title": "Unit 3: Daily Routine & Technology Use - Lesson 4: Online Safety & Responsibility",
-   "count": 28
+   "count": 38
   },
   {
    "lessonId": "g|sec-2|second-english|any|12",
    "title": "Review 1",
-   "count": 26
+   "count": 36
   }
  ],
  "lessons": [
