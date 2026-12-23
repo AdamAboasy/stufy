@@ -9,8 +9,8 @@
    "prompt": "جميع العلاقات الآتية تكون فيها ص دالة في س ما عدا العلاقة:",
    "options": [
     "ص = 3س + 1",
-    "ص = س2 - 4",
     "س = ص2 - 2",
+    "ص = س2 - 4",
     "ص = حا س"
    ],
    "answer": "س = ص2 - 2",
@@ -64,7 +64,7 @@
    "format": "mcq",
    "prompt": "مجال الدالة د(س) = جذر(س2 - 4) هو:",
    "options": [
-    "]-2، 2[",
+    "ح - ]-2، 2[",
     "س ≤ -2 أو س ≥ 2",
     "س ≥ 2"
    ],
@@ -356,7 +356,7 @@
    "options": [
     "5س + 3، مجالها [-2، 3]",
     "5س + 3، مجالها ح",
-    "5، مجالها [-2، 3]"
+    "س - 5، مجالها [-2، 3]"
    ],
    "answer": "5س + 3، مجالها [-2، 3]",
    "generated": true,
@@ -524,7 +524,7 @@
    "format": "mcq",
    "prompt": "مجال الدالة د(س) = جذر(س² - 4) هو:",
    "options": [
-    "]-2، 2[",
+    "ح - ]-2، 2[",
     "س ≤ -2 أو س ≥ 2",
     "س ≥ 2"
    ],
@@ -661,7 +661,7 @@
    "options": [
     "5س + 3، مجالها [-2، 3]",
     "5س + 3، مجالها ح",
-    "5، مجالها [-2، 3]"
+    "س - 5، مجالها [-2، 3]"
    ],
    "answer": "5س + 3، مجالها [-2، 3]",
    "generated": true,
@@ -780,8 +780,8 @@
    "prompt": "الدالة د(س) = س2 دالة زوجية لأن د(-س) =",
    "options": [
     "د(س)",
-    "1/د(س)",
-    "لا شيء مما سبق"
+    "لا شيء مما سبق",
+    "1/د(س)"
    ],
    "answer": "د(س)",
    "generated": true,
@@ -1015,8 +1015,8 @@
    "prompt": "الدالة د(س) = س² دالة زوجية لأن د(-س) =",
    "options": [
     "د(س)",
-    "1/د(س)",
-    "لا شيء مما سبق"
+    "لا شيء مما سبق",
+    "1/د(س)"
    ],
    "answer": "د(س)",
    "generated": true,
@@ -1155,7 +1155,7 @@
    "prompt": "الدالة د(س) = 1/س تكون متناقصة على:",
    "options": [
     "]0، ∞[",
-    "{0}",
+    "ح - {0}",
     "ح"
    ],
    "answer": "]0، ∞[",
@@ -2829,10 +2829,10 @@
    "format": "mcq",
    "prompt": "الدالة الأسية د(س) = أ^س حيث 0 < أ < 1 يقترب خطها البياني من:",
    "options": [
-    "محور السينات في الاتجاه الموجب",
     "محور السينات في الاتجاه السالب",
     "محور الصادات في الاتجاه الموجب",
-    "محور الصادات في الاتجاه السالب"
+    "محور الصادات في الاتجاه السالب",
+    "محور السينات في الاتجاه الموجب"
    ],
    "answer": "محور السينات في الاتجاه الموجب",
    "generated": true,
@@ -2845,8 +2845,8 @@
    "format": "mcq",
    "prompt": "الدالة د(س) = أ^س حيث أ > 1 تكون د(س) > 1 عندما:",
    "options": [
-    "س > 0",
     "س < 1",
+    "س > 0",
     "س = 2",
     "س ≠ 3"
    ],
@@ -2861,9 +2861,9 @@
    "format": "mcq",
    "prompt": "الدالة د(س) = أ^س حيث 0 < أ < 1 تكون 0 < د(س) < 1 عندما:",
    "options": [
-    "س > 0",
     "س < 2",
     "س = 3",
+    "س > 0",
     "س = 1"
    ],
    "answer": "س > 0",
@@ -5715,6 +5715,624 @@
    "generated": true,
    "sourcePage": 144,
    "source": "printed"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#56",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "mcq",
+   "prompt": "نهاية دالة الجيب عندما تقترب الزاوية من الصفر تساوي :",
+   "options": [
+    "واحدًا",
+    "غير موجودة",
+    "مالانهاية",
+    "صفرًا"
+   ],
+   "answer": "صفرًا",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#57",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "mcq",
+   "prompt": "نهاية (جا ه مقسومًا على ه) عندما تقترب ه من الصفر تساوي :",
+   "options": [
+    "واحدًا",
+    "صفرًا",
+    "غير موجودة",
+    "مالانهاية"
+   ],
+   "answer": "واحدًا",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#58",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "mcq",
+   "prompt": "نهاية جيب تمام الزاوية عندما تقترب الزاوية من الصفر تساوي :",
+   "options": [
+    "صفرًا",
+    "سالب واحد",
+    "غير موجودة",
+    "واحدًا"
+   ],
+   "answer": "واحدًا",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#59",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "mcq",
+   "prompt": "نهاية جا ه على ه عندما تقترب ه من الصفر تساوي واحدًا.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#60",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "mcq",
+   "prompt": "نهاية جتا ه عندما تقترب ه من الصفر تساوي صفرًا.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#61",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "blank",
+   "prompt": "نهاية جا ه على ه عندما تقترب ه من الصفر تساوي ______ .",
+   "answer": "واحدًا",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#62",
+   "lessonId": "g|sec-2|math-pure|ar|14",
+   "format": "blank",
+   "prompt": "نهاية جتا ه عندما تقترب ه من الصفر تساوي ______ .",
+   "answer": "واحدًا",
+   "generated": true,
+   "sourcePage": 109,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#63",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "mcq",
+   "prompt": "توجد نهاية الدالة عند نقطة إذا كانت النهاية من اليمين :",
+   "options": [
+    "تساوي النهاية من اليسار",
+    "أكبر من النهاية من اليسار",
+    "أصغر من النهاية من اليسار",
+    "معدومة"
+   ],
+   "answer": "تساوي النهاية من اليسار",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#64",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "mcq",
+   "prompt": "إذا اختلفت النهاية من اليمين عن النهاية من اليسار فإن النهاية :",
+   "options": [
+    "تساوي مجموعهما",
+    "غير موجودة",
+    "تساوي صفرًا",
+    "تساوي أحدهما"
+   ],
+   "answer": "غير موجودة",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#65",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "mcq",
+   "prompt": "نهاية الدالة الكسرية عند نقطة تجعل المقام صفرًا تحتاج إلى :",
+   "options": [
+    "تعويض مباشر",
+    "ضرب في صفر",
+    "تبسيط الدالة",
+    "جمع المقام"
+   ],
+   "answer": "تبسيط الدالة",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#66",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "mcq",
+   "prompt": "توجد النهاية عند نقطة إذا تساوت النهايتان من اليمين واليسار.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#67",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "mcq",
+   "prompt": "إذا اختلفت النهاية من اليمين عن اليسار فإن النهاية تساوي صفرًا.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#68",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "blank",
+   "prompt": "توجد النهاية عند نقطة إذا تساوت النهاية من اليمين مع النهاية من ______ .",
+   "answer": "اليسار",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#69",
+   "lessonId": "g|sec-2|math-pure|ar|15",
+   "format": "blank",
+   "prompt": "إذا اختلفت النهايتان من اليمين واليسار فإن النهاية غير ______ .",
+   "answer": "موجودة",
+   "generated": true,
+   "sourcePage": 114,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#70",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "لوغاريتم حاصل ضرب عددين يساوي :",
+   "options": [
+    "حاصل ضرب لوغاريتميهما",
+    "الفرق بين لوغاريتميهما",
+    "لوغاريتم مجموعهما",
+    "مجموع لوغاريتميهما"
+   ],
+   "answer": "مجموع لوغاريتميهما",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#71",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "لوغاريتم خارج قسمة عددين يساوي :",
+   "options": [
+    "الفرق بين لوغاريتميهما",
+    "مجموع لوغاريتميهما",
+    "حاصل ضربهما",
+    "لوغاريتم أحدهما"
+   ],
+   "answer": "الفرق بين لوغاريتميهما",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#72",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "لوغاريتم قوة عدد يساوي :",
+   "options": [
+    "لوغاريتم الأس",
+    "الأس مقسومًا على العدد",
+    "الأس في لوغاريتم العدد",
+    "مجموع الأس والعدد"
+   ],
+   "answer": "الأس في لوغاريتم العدد",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#73",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "لوغاريتم الواحد لأي أساس يساوي :",
+   "options": [
+    "صفرًا",
+    "واحدًا",
+    "الأساس نفسه",
+    "غير موجود"
+   ],
+   "answer": "صفرًا",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#74",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "لوغاريتم حاصل الضرب يساوي مجموع اللوغاريتمين.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#75",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "mcq",
+   "prompt": "لوغاريتم الواحد يساوي واحدًا.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#76",
+   "lessonId": "g|sec-2|math-pure|ar|10",
+   "format": "blank",
+   "prompt": "لوغاريتم حاصل الضرب يساوي ______ لوغاريتمي العددين.",
+   "answer": "مجموع",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#77",
+   "lessonId": "g|sec-2|math-pure|ar|11",
+   "format": "mcq",
+   "prompt": "النهاية هي القيمة التي تقترب منها الدالة عندما يقترب المتغير من :",
+   "options": [
+    "الصفر دائمًا",
+    "اللانهاية دائمًا",
+    "قيمة معينة",
+    "قيمة سالبة"
+   ],
+   "answer": "قيمة معينة",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#78",
+   "lessonId": "g|sec-2|math-pure|ar|11",
+   "format": "mcq",
+   "prompt": "إذا كانت الدالة كثيرة حدود فإن نهايتها عند أي نقطة تساوي :",
+   "options": [
+    "صفرًا",
+    "قيمة الدالة عند هذه النقطة",
+    "اللانهاية",
+    "غير موجودة"
+   ],
+   "answer": "قيمة الدالة عند هذه النقطة",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#79",
+   "lessonId": "g|sec-2|math-pure|ar|11",
+   "format": "mcq",
+   "prompt": "النهاية هي القيمة التي تقترب منها الدالة عند اقتراب المتغير من قيمة معينة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#80",
+   "lessonId": "g|sec-2|math-pure|ar|11",
+   "format": "mcq",
+   "prompt": "نهاية كثيرة الحدود عند أي نقطة لا تساوي قيمة الدالة عندها.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#81",
+   "lessonId": "g|sec-2|math-pure|ar|11",
+   "format": "blank",
+   "prompt": "نهاية كثيرة الحدود عند نقطة تساوي ______ الدالة عند هذه النقطة.",
+   "answer": "قيمة",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#82",
+   "lessonId": "g|sec-2|math-pure|ar|13",
+   "format": "mcq",
+   "prompt": "نهاية الدالة الكسرية عند اللانهاية تعتمد على درجة البسط ودرجة :",
+   "options": [
+    "العدد",
+    "الأس",
+    "اللوغاريتم",
+    "المقام"
+   ],
+   "answer": "المقام",
+   "generated": true,
+   "sourcePage": 103,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#83",
+   "lessonId": "g|sec-2|math-pure|ar|13",
+   "format": "mcq",
+   "prompt": "إذا كانت درجة البسط أقل من درجة المقام فإن النهاية عند اللانهاية تساوي :",
+   "options": [
+    "واحدًا",
+    "اللانهاية",
+    "نسبة المعاملات",
+    "صفرًا"
+   ],
+   "answer": "صفرًا",
+   "generated": true,
+   "sourcePage": 103,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#84",
+   "lessonId": "g|sec-2|math-pure|ar|13",
+   "format": "mcq",
+   "prompt": "إذا تساوت درجتا البسط والمقام فإن النهاية عند اللانهاية تساوي :",
+   "options": [
+    "صفرًا",
+    "نسبة المعاملين الرئيسيين",
+    "اللانهاية",
+    "واحدًا دائمًا"
+   ],
+   "answer": "نسبة المعاملين الرئيسيين",
+   "generated": true,
+   "sourcePage": 103,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#85",
+   "lessonId": "g|sec-2|math-pure|ar|13",
+   "format": "mcq",
+   "prompt": "إذا كانت درجة البسط أقل من درجة المقام فإن النهاية عند اللانهاية صفر.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 103,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#86",
+   "lessonId": "g|sec-2|math-pure|ar|17",
+   "format": "mcq",
+   "prompt": "قانون الجيب ينص على أن نسبة طول الضلع إلى جيب الزاوية المقابلة له :",
+   "options": [
+    "تساوي واحدًا",
+    "تساوي صفرًا",
+    "ثابتة في المثلث",
+    "تتغير بتغير الأضلاع"
+   ],
+   "answer": "ثابتة في المثلث",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#87",
+   "lessonId": "g|sec-2|math-pure|ar|17",
+   "format": "mcq",
+   "prompt": "قانون الجيب يستخدم في حل المثلث عند معرفة :",
+   "options": [
+    "ثلاثة أضلاع فقط",
+    "زاويتين وضلع",
+    "ضلعين والزاوية المحصورة",
+    "مساحة المثلث"
+   ],
+   "answer": "زاويتين وضلع",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#88",
+   "lessonId": "g|sec-2|math-pure|ar|17",
+   "format": "mcq",
+   "prompt": "نسبة الضلع إلى جيب الزاوية المقابلة تساوي ضعف :",
+   "options": [
+    "نصف قطر الدائرة المحيطة",
+    "مساحة المثلث",
+    "محيط المثلث",
+    "ارتفاع المثلث"
+   ],
+   "answer": "نصف قطر الدائرة المحيطة",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#89",
+   "lessonId": "g|sec-2|math-pure|ar|17",
+   "format": "mcq",
+   "prompt": "قانون الجيب ينص على أن نسبة الضلع إلى جيب الزاوية المقابلة ثابتة في المثلث.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#90",
+   "lessonId": "g|sec-2|math-pure|ar|17",
+   "format": "mcq",
+   "prompt": "قانون الجيب يستخدم عند معرفة ثلاثة أضلاع فقط.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#91",
+   "lessonId": "g|sec-2|math-pure|ar|17",
+   "format": "blank",
+   "prompt": "قانون الجيب ينص على أن نسبة طول الضلع إلى ______ الزاوية المقابلة ثابتة.",
+   "answer": "جيب",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#92",
+   "lessonId": "g|sec-2|math-pure|ar|17",
+   "format": "blank",
+   "prompt": "نسبة الضلع إلى جيب الزاوية المقابلة تساوي ضعف نصف قطر الدائرة ______ .",
+   "answer": "المحيطة",
+   "generated": true,
+   "sourcePage": 120,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#93",
+   "lessonId": "g|sec-2|math-pure|ar|18",
+   "format": "mcq",
+   "prompt": "قانون جيب التمام يربط بين الأضلاع الثلاثة و :",
+   "options": [
+    "زاوية واحدة",
+    "ثلاث زوايا",
+    "مساحة المثلث",
+    "محيطه"
+   ],
+   "answer": "زاوية واحدة",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#94",
+   "lessonId": "g|sec-2|math-pure|ar|18",
+   "format": "mcq",
+   "prompt": "قانون جيب التمام يستخدم عند معرفة :",
+   "options": [
+    "ضلعين والزاوية المحصورة",
+    "زاويتين وضلع",
+    "ثلاث زوايا",
+    "مساحة المثلث فقط"
+   ],
+   "answer": "ضلعين والزاوية المحصورة",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#95",
+   "lessonId": "g|sec-2|math-pure|ar|18",
+   "format": "mcq",
+   "prompt": "في قانون جيب التمام يظهر الحد :",
+   "options": [
+    "موجب حاصل ضرب الضلعين",
+    "سالب مجموع الضلعين",
+    "سالب ضعف حاصل ضرب الضلعين في جيب تمام الزاوية",
+    "موجب جيب الزاوية"
+   ],
+   "answer": "سالب ضعف حاصل ضرب الضلعين في جيب تمام الزاوية",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#96",
+   "lessonId": "g|sec-2|math-pure|ar|18",
+   "format": "mcq",
+   "prompt": "قانون جيب التمام يستخدم عند معرفة ضلعين والزاوية المحصورة بينهما.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#97",
+   "lessonId": "g|sec-2|math-pure|ar|18",
+   "format": "mcq",
+   "prompt": "قانون جيب التمام لا يحتوي على جيب تمام الزاوية.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#98",
+   "lessonId": "g|sec-2|math-pure|ar|18",
+   "format": "blank",
+   "prompt": "قانون جيب التمام يربط بين الأضلاع الثلاثة و______ واحدة.",
+   "answer": "زاوية",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-pure|ar#99",
+   "lessonId": "g|sec-2|math-pure|ar|18",
+   "format": "blank",
+   "prompt": "قانون جيب التمام يستخدم عند معرفة ضلعين والزاوية ______ بينهما.",
+   "answer": "المحصورة",
+   "generated": true,
+   "sourcePage": 136,
+   "source": "authored"
   }
  ],
  "perLesson": [
@@ -5771,12 +6389,12 @@
   {
    "lessonId": "g|sec-2|math-pure|ar|10",
    "title": "6-2 بعض خواص اللوغاريتمات",
-   "count": 16
+   "count": 23
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|11",
    "title": "1-3 مقدمة في النهايات",
-   "count": 15
+   "count": 20
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|12",
@@ -5786,17 +6404,17 @@
   {
    "lessonId": "g|sec-2|math-pure|ar|13",
    "title": "3-3 نهاية الدالة عند اللانهاية",
-   "count": 17
+   "count": 21
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|14",
    "title": "4-3 نهاية الدوال المثلثية",
-   "count": 10
+   "count": 17
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|15",
    "title": "5-3 بحث وجود نهاية للدالة عند نقطة",
-   "count": 11
+   "count": 18
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|16",
@@ -5806,12 +6424,12 @@
   {
    "lessonId": "g|sec-2|math-pure|ar|17",
    "title": "1-4 قانون الجيب",
-   "count": 11
+   "count": 18
   },
   {
    "lessonId": "g|sec-2|math-pure|ar|18",
    "title": "2-4 قانون جيب التمام",
-   "count": 17
+   "count": 24
   }
  ],
  "lessons": [

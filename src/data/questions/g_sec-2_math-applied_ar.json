@@ -8,10 +8,10 @@
    "format": "mcq",
    "prompt": "تقاس الكتلة بوحدة:",
    "options": [
-    "الكيلو جرام",
+    "الداين",
     "النيوتن",
     "ثقل الكيلو جرام",
-    "الداين"
+    "الكيلو جرام"
    ],
    "answer": "الكيلو جرام",
    "generated": true,
@@ -40,10 +40,10 @@
    "format": "mcq",
    "prompt": "الملليمتر وحدة تعادل:",
    "options": [
-    "10−2 سنتيمتر",
-    "10−4 ديسيمتر",
     "10−3 متر",
-    "10−3 متر مكعب"
+    "10−3 متر مكعب",
+    "10−2 سنتيمتر",
+    "10−4 ديسيمتر"
    ],
    "answer": "10−3 متر",
    "generated": true,
@@ -56,9 +56,9 @@
    "format": "mcq",
    "prompt": "مقدار محصلة القوتين 3، 5 نيوتن وقياس الزاوية بينهما 60° تساوي:",
    "options": [
-    "6 نيوتن",
-    "7 نيوتن",
     "2 نيوتن",
+    "7 نيوتن",
+    "6 نيوتن",
     "8 نيوتن"
    ],
    "answer": "7 نيوتن",
@@ -73,8 +73,8 @@
    "prompt": "قوتان مقدارها 3، 4 نيوتن تؤثران في نقطة مادية ومقدار محصلتهما 5 نيوتن فإن قياس الزاوية بينهما تساوي:",
    "options": [
     "30°",
-    "90°",
     "45°",
+    "90°",
     "60°"
    ],
    "answer": "90°",
@@ -89,9 +89,9 @@
    "prompt": "قوتان متساويتان متلاقيتان في نقطة، مقدار كل منهما 6 نيوتن ومقدار محصلتهما 6 نيوتن فإن قياس الزاوية بينهما يساوي:",
    "options": [
     "30°",
-    "150°",
+    "120°",
     "60°",
-    "120°"
+    "150°"
    ],
    "answer": "120°",
    "generated": true,
@@ -105,8 +105,8 @@
    "prompt": "إذا كانت القوتان 6، 8 نيوتن متعامدتين فإن جيب زاوية ميل محصلتهما على القوة الأولى تساوي:",
    "options": [
     "3/5",
-    "3/4",
     "4/5",
+    "3/4",
     "4/3"
    ],
    "answer": "4/5",
@@ -315,6 +315,16 @@
    "source": "authored"
   },
   {
+   "id": "g|sec-2|math-applied|ar|3#6",
+   "lessonId": "g|sec-2|math-applied|ar|3",
+   "format": "blank",
+   "prompt": "قوتان مقداراهما 12، 5 نيوتن تؤثران في نقطة والزاوية بينهما 90°، أوجد مقدار محصلتهما = ______ نيوتن",
+   "answer": "13.0",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
    "id": "g|sec-2|math-applied|ar|3#7",
    "lessonId": "g|sec-2|math-applied|ar|3",
    "format": "blank",
@@ -431,6 +441,16 @@
    "lessonId": "g|sec-2|math-applied|ar|5",
    "format": "blank",
    "prompt": "ضع جسم وزنه 40 نيوتن على مستوى أفقي خشن، فإذا كان معامل الاحتكاك السكوني بين الجسم والمستوى 0.3، أوجد مقدار القوة الأفقية التي تكفي لجعل الجسم على وشك الحركة = ______ نيوتن",
+   "answer": "12.0",
+   "generated": true,
+   "sourcePage": 46,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar|5#4",
+   "lessonId": "g|sec-2|math-applied|ar|5",
+   "format": "blank",
+   "prompt": "ضع جسم وزنه 60 نيوتن على مستوى أفقي خشن، فإذا كان معامل الاحتكاك السكوني بين الجسم والمستوى 0.2، أوجد مقدار القوة الأفقية التي تكفي لجعل الجسم على وشك الحركة = ______ نيوتن",
    "answer": "12.0",
    "generated": true,
    "sourcePage": 46,
@@ -684,10 +704,10 @@
    "format": "mcq",
    "prompt": "إذا كان مستقيمان متوازيين فإن كل مستوٍ يحتوى أحدهما ويقطع الآخر يكون ______ به.",
    "options": [
+    "عموديًا",
     "متخالفًا",
     "مائلًا",
-    "موازيًا",
-    "عموديًا"
+    "موازيًا"
    ],
    "answer": "موازيًا",
    "generated": true,
@@ -701,9 +721,9 @@
    "prompt": "عدد المستويات التي يمكن رسمها من ثلاث نقاط ليست على استقامة واحدة يساوي ______.",
    "options": [
     "اثنان",
+    "واحد",
     "ثلاثة",
-    "لا نهائي",
-    "واحد"
+    "لا نهائي"
    ],
    "answer": "واحد",
    "generated": true,
@@ -716,10 +736,10 @@
    "format": "mcq",
    "prompt": "إذا كان مستقيم عموديًا على مستوٍ فإنه يكون عموديًا على ______ مستقيم في هذا المستوى.",
    "options": [
+    "كل",
     "بعض",
     "مستقيم واحد فقط",
-    "لا",
-    "كل"
+    "لا"
    ],
    "answer": "كل",
    "generated": true,
@@ -950,7 +970,7 @@
   {
    "lessonId": "g|sec-2|math-applied|ar|10",
    "format": "open",
-   "prompt": "كيف يرتبط حجم الهرم والمخروط بمساحتهما التي درستها في الدرس السابق؟",
+   "prompt": "كيف يرتبط حجم الهرم وحجم المخروط بمساحة قاعدتهما وارتفاعهما؟",
    "answer": "الحجم = ثلث مساحة القاعدة × الارتفاع، فقيمة المساحة أساس في حساب الحجم.",
    "generated": true,
    "sourcePage": 73,
@@ -1088,68 +1108,2670 @@
    "generated": true,
    "sourcePage": 79,
    "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#14",
+   "lessonId": "g|sec-2|math-applied|ar|0",
+   "format": "mcq",
+   "prompt": "الإستاتيكا هي فرع الميكانيكا الذي يدرس القوى وشروط اتزان :",
+   "options": [
+    "الموائع فقط",
+    "الغازات فقط",
+    "النجوم",
+    "الأجسام المادية"
+   ],
+   "answer": "الأجسام المادية",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#15",
+   "lessonId": "g|sec-2|math-applied|ar|0",
+   "format": "mcq",
+   "prompt": "من أشهر مؤلفات نيوتن في الميكانيكا كتاب المبادئ الرياضية :",
+   "options": [
+    "للفلسفة الاجتماعية",
+    "للفلسفة الطبيعية",
+    "للحساب العددي",
+    "للهندسة التحليلية"
+   ],
+   "answer": "للفلسفة الطبيعية",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#16",
+   "lessonId": "g|sec-2|math-applied|ar|0",
+   "format": "mcq",
+   "prompt": "تطبيقات الإستاتيكا تشمل بناء المنازل والمباني و :",
+   "options": [
+    "الأقمار الصناعية",
+    "المحركات الكهربية",
+    "الجسور",
+    "الخلايا الشمسية"
+   ],
+   "answer": "الجسور",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#17",
+   "lessonId": "g|sec-2|math-applied|ar|0",
+   "format": "mcq",
+   "prompt": "الإستاتيكا تدرس اتزان الأجسام تحت تأثير القوى.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#18",
+   "lessonId": "g|sec-2|math-applied|ar|0",
+   "format": "mcq",
+   "prompt": "الإستاتيكا فرع من علم الأحياء.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#19",
+   "lessonId": "g|sec-2|math-applied|ar|0",
+   "format": "blank",
+   "prompt": "الإستاتيكا فرع من علم ______ الذي يدرس اتزان الأجسام.",
+   "answer": "الميكانيكا",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#20",
+   "lessonId": "g|sec-2|math-applied|ar|0",
+   "format": "blank",
+   "prompt": "من تطبيقات الإستاتيكا بناء المنازل والجسور وتصميم ______ .",
+   "answer": "الآلات",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#21",
+   "lessonId": "g|sec-2|math-applied|ar|1",
+   "format": "mcq",
+   "prompt": "القوة كمية :",
+   "options": [
+    "متجهة",
+    "قياسية",
+    "ثابتة",
+    "معدومة"
+   ],
+   "answer": "متجهة",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#22",
+   "lessonId": "g|sec-2|math-applied|ar|1",
+   "format": "mcq",
+   "prompt": "تتحدد القوة تحديدًا تامًا بقيمتها العددية و :",
+   "options": [
+    "كتلتها",
+    "اتجاهها",
+    "حجمها",
+    "درجة حرارتها"
+   ],
+   "answer": "اتجاهها",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#23",
+   "lessonId": "g|sec-2|math-applied|ar|1",
+   "format": "mcq",
+   "prompt": "الكمية القياسية تتحدد بقيمتها العددية مثل المسافة و :",
+   "options": [
+    "القوة",
+    "العجلة",
+    "الوزن",
+    "الكتلة"
+   ],
+   "answer": "الكتلة",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#24",
+   "lessonId": "g|sec-2|math-applied|ar|1",
+   "format": "mcq",
+   "prompt": "يُمثل متجه القوة بقطعة مستقيمة :",
+   "options": [
+    "موجهة",
+    "أفقية",
+    "دائرية",
+    "مغلقة"
+   ],
+   "answer": "موجهة",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#25",
+   "lessonId": "g|sec-2|math-applied|ar|1",
+   "format": "mcq",
+   "prompt": "يعبر عن مقدار القوة بمعيار المتجه أي :",
+   "options": [
+    "لونه",
+    "اتجاهه فقط",
+    "طوله",
+    "نقطة بدايته"
+   ],
+   "answer": "طوله",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#26",
+   "lessonId": "g|sec-2|math-applied|ar|1",
+   "format": "mcq",
+   "prompt": "يناظر اتجاه السهم في متجه القوة :",
+   "options": [
+    "اتجاه القوة",
+    "مقدار القوة",
+    "نقطة التأثير فقط",
+    "كتلة الجسم"
+   ],
+   "answer": "اتجاه القوة",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#27",
+   "lessonId": "g|sec-2|math-applied|ar|1",
+   "format": "mcq",
+   "prompt": "وحدة قياس القوة هي :",
+   "options": [
+    "الجول",
+    "النيوتن",
+    "الواط",
+    "الباسكال"
+   ],
+   "answer": "النيوتن",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#28",
+   "lessonId": "g|sec-2|math-applied|ar|1",
+   "format": "mcq",
+   "prompt": "القوة كمية متجهة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#29",
+   "lessonId": "g|sec-2|math-applied|ar|1",
+   "format": "mcq",
+   "prompt": "الكتلة كمية متجهة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#30",
+   "lessonId": "g|sec-2|math-applied|ar|1",
+   "format": "mcq",
+   "prompt": "يُمثل متجه القوة بقطعة مستقيمة موجهة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#31",
+   "lessonId": "g|sec-2|math-applied|ar|1",
+   "format": "blank",
+   "prompt": "القوة كمية ______ تتحدد بالمقدار والاتجاه.",
+   "answer": "متجهة",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#32",
+   "lessonId": "g|sec-2|math-applied|ar|2",
+   "format": "mcq",
+   "prompt": "تحليل قوة يعني إيجاد مجموعة قوى تكون القوة المعلومة هي :",
+   "options": [
+    "حاصل ضربها",
+    "متوسطها",
+    "محصلتها",
+    "مركبتها الأولى فقط"
+   ],
+   "answer": "محصلتها",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#33",
+   "lessonId": "g|sec-2|math-applied|ar|2",
+   "format": "mcq",
+   "prompt": "إذا حللنا قوة إلى مركبتين متعامدتين وكانت القوة تميل على الاتجاه بزاوية ه فإن المركبة الأفقية تساوي :",
+   "options": [
+    "ق جتا ه",
+    "ق جا ه",
+    "ق ظا ه",
+    "ق"
+   ],
+   "answer": "ق جتا ه",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#34",
+   "lessonId": "g|sec-2|math-applied|ar|2",
+   "format": "mcq",
+   "prompt": "المركبة الرأسية لقوة ق تميل بزاوية ه على الاتجاه الأفقي تساوي :",
+   "options": [
+    "ق جتا ه",
+    "ق ظا ه",
+    "ق جا ه",
+    "ق"
+   ],
+   "answer": "ق جا ه",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#35",
+   "lessonId": "g|sec-2|math-applied|ar|2",
+   "format": "mcq",
+   "prompt": "مصباح معلق بحبلين يميلان على الأفقي بزاويتين متساويتين فإن الشد في الحبلين :",
+   "options": [
+    "متساوٍ",
+    "مختلف",
+    "معدوم",
+    "يساوي الوزن دائمًا"
+   ],
+   "answer": "متساوٍ",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#36",
+   "lessonId": "g|sec-2|math-applied|ar|2",
+   "format": "mcq",
+   "prompt": "تحليل قوة يعني إيجاد مركبات تكون القوة المعلومة محصلتها.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#37",
+   "lessonId": "g|sec-2|math-applied|ar|2",
+   "format": "mcq",
+   "prompt": "المركبة الأفقية لقوة تميل بزاوية ه تساوي ق جا ه.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#38",
+   "lessonId": "g|sec-2|math-applied|ar|2",
+   "format": "mcq",
+   "prompt": "المركبة الرأسية لقوة تميل بزاوية ه تساوي ق جا ه.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#39",
+   "lessonId": "g|sec-2|math-applied|ar|2",
+   "format": "blank",
+   "prompt": "تحليل قوة يعني إيجاد ______ تكون القوة المعلومة محصلتها.",
+   "answer": "مركبات",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#40",
+   "lessonId": "g|sec-2|math-applied|ar|3",
+   "format": "mcq",
+   "prompt": "مقدار محصلة قوتين تؤثران في نقطة بزاوية بينهما يحسب من قانون :",
+   "options": [
+    "جيب التمام",
+    "الجيب",
+    "المماس",
+    "التسارع"
+   ],
+   "answer": "جيب التمام",
+   "generated": true,
+   "sourcePage": 17,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#41",
+   "lessonId": "g|sec-2|math-applied|ar|3",
+   "format": "mcq",
+   "prompt": "القيمة العظمى لمحصلة قوتين متلاقيتين في نقطة تساوي :",
+   "options": [
+    "الفرق بين مقداريهما",
+    "حاصل ضربهما",
+    "مجموع مقداريهما",
+    "مربع مجموعهما"
+   ],
+   "answer": "مجموع مقداريهما",
+   "generated": true,
+   "sourcePage": 20,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#42",
+   "lessonId": "g|sec-2|math-applied|ar|3",
+   "format": "mcq",
+   "prompt": "القيمة الصغرى لمحصلة قوتين متلاقيتين في نقطة تساوي :",
+   "options": [
+    "مجموع مقداريهما",
+    "حاصل ضربهما",
+    "الفرق بين مقداريهما",
+    "صفرًا دائمًا"
+   ],
+   "answer": "الفرق بين مقداريهما",
+   "generated": true,
+   "sourcePage": 20,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#43",
+   "lessonId": "g|sec-2|math-applied|ar|3",
+   "format": "mcq",
+   "prompt": "إذا كانت القوتان متعامدتين فإن مقدار المحصلة يساوي :",
+   "options": [
+    "الجذر التربيعي لمجموع مربعي المقدارين",
+    "مجموع المقدارين",
+    "الفرق بين المقدارين",
+    "حاصل ضربهما"
+   ],
+   "answer": "الجذر التربيعي لمجموع مربعي المقدارين",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#44",
+   "lessonId": "g|sec-2|math-applied|ar|3",
+   "format": "mcq",
+   "prompt": "زاوية ميل المحصلة مع إحدى القوتين توجد باستخدام :",
+   "options": [
+    "قانون الجيب",
+    "قانون المساحة",
+    "قانون الحجم",
+    "قانون الكثافة"
+   ],
+   "answer": "قانون الجيب",
+   "generated": true,
+   "sourcePage": 17,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#45",
+   "lessonId": "g|sec-2|math-applied|ar|3",
+   "format": "mcq",
+   "prompt": "القيمة العظمى لمحصلة قوتين تساوي مجموع مقداريهما.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 20,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#46",
+   "lessonId": "g|sec-2|math-applied|ar|3",
+   "format": "mcq",
+   "prompt": "القيمة الصغرى لمحصلة قوتين تساوي مجموع مقداريهما.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 20,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#47",
+   "lessonId": "g|sec-2|math-applied|ar|3",
+   "format": "mcq",
+   "prompt": "مقدار محصلة قوتين متعامدتين يساوي الجذر التربيعي لمجموع مربعي المقدارين.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#48",
+   "lessonId": "g|sec-2|math-applied|ar|3",
+   "format": "blank",
+   "prompt": "مقدار محصلة قوتين متلاقيتين يحسب من قانون جيب ______ .",
+   "answer": "التمام",
+   "generated": true,
+   "sourcePage": 17,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#49",
+   "lessonId": "g|sec-2|math-applied|ar|3",
+   "format": "blank",
+   "prompt": "القيمة العظمى لمحصلة قوتين تساوي ______ مقداريهما.",
+   "answer": "مجموع",
+   "generated": true,
+   "sourcePage": 20,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#50",
+   "lessonId": "g|sec-2|math-applied|ar|3",
+   "format": "blank",
+   "prompt": "القيمة الصغرى لمحصلة قوتين تساوي ______ بين مقداريهما.",
+   "answer": "الفرق",
+   "generated": true,
+   "sourcePage": 20,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#51",
+   "lessonId": "g|sec-2|math-applied|ar|3",
+   "format": "blank",
+   "prompt": "إذا كانت القوتان متعامدتين فإن المحصلة تساوي الجذر التربيعي لمجموع ______ المقدارين.",
+   "answer": "مربعي",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#52",
+   "lessonId": "g|sec-2|math-applied|ar|4",
+   "format": "mcq",
+   "prompt": "شروط اتزان جسم جاسئ تحت تأثير مجموعة قوى مستوية متلاقية في نقطة هي أن تكون المحصلة :",
+   "options": [
+    "أكبر ما يمكن",
+    "صفرًا",
+    "مساوية لإحدى القوى",
+    "رأسية"
+   ],
+   "answer": "صفرًا",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#53",
+   "lessonId": "g|sec-2|math-applied|ar|4",
+   "format": "mcq",
+   "prompt": "مجموع المركبات الأفقية للقوى في حالة الاتزان يساوي :",
+   "options": [
+    "المحصلة",
+    "صفرًا",
+    "الوزن",
+    "أكبر قوة"
+   ],
+   "answer": "صفرًا",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#54",
+   "lessonId": "g|sec-2|math-applied|ar|4",
+   "format": "mcq",
+   "prompt": "في حالة اتزان جسم تحت تأثير قوى متلاقية تكون المحصلة صفرًا.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#55",
+   "lessonId": "g|sec-2|math-applied|ar|4",
+   "format": "mcq",
+   "prompt": "في حالة الاتزان يكون مجموع المركبات الأفقية مساويًا للوزن.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#56",
+   "lessonId": "g|sec-2|math-applied|ar|4",
+   "format": "blank",
+   "prompt": "في حالة الاتزان يكون مجموع المركبات الأفقية للقوى ______ .",
+   "answer": "صفرًا",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#57",
+   "lessonId": "g|sec-2|math-applied|ar|1",
+   "format": "mcq",
+   "prompt": "القوة كمية قياسية تتحدد بقيمتها العددية فقط.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#58",
+   "lessonId": "g|sec-2|math-applied|ar|3",
+   "format": "mcq",
+   "prompt": "القيمة الصغرى لمحصلة قوتين متلاقيتين تساوي مجموعهما.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 20,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#59",
+   "lessonId": "g|sec-2|math-applied|ar|4",
+   "format": "mcq",
+   "prompt": "في حالة الاتزان يكون مجموع المركبات الرأسية مساويًا لأكبر قوة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#60",
+   "lessonId": "g|sec-2|math-applied|ar|0",
+   "format": "mcq",
+   "prompt": "الإستاتيكا تدرس حركة الأجسام المتسارعة فقط.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#61",
+   "lessonId": "g|sec-2|math-applied|ar|5",
+   "format": "mcq",
+   "prompt": "معامل الاحتكاك كمية لها وحدة قياس.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#62",
+   "lessonId": "g|sec-2|math-applied|ar|5",
+   "format": "mcq",
+   "prompt": "قوة الاحتكاك تعمل دائمًا في اتجاه مضاد لاتجاه الحركة أو الميل للحركة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#63",
+   "lessonId": "g|sec-2|math-applied|ar|6",
+   "format": "mcq",
+   "prompt": "شروط اتزان جسم على مستوى مائل خشن تتضمن قوة الاحتكاك ورد الفعل العمودي.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#64",
+   "lessonId": "g|sec-2|math-applied|ar|11",
+   "format": "mcq",
+   "prompt": "معادلة الدائرة التي مركزها نقطة الأصل ونصف قطرها نق هي س تربيع زائد ص تربيع يساوي نق تربيع.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#65",
+   "lessonId": "g|sec-2|math-applied|ar|5",
+   "format": "mcq",
+   "prompt": "إذا كان معامل الاحتكاك يساوي صفرًا فإن قوى الاحتكاك :",
+   "options": [
+    "تزداد",
+    "تتضاعف",
+    "تبقى ثابتة",
+    "تنعدم تمامًا"
+   ],
+   "answer": "تنعدم تمامًا",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#66",
+   "lessonId": "g|sec-2|math-applied|ar|5",
+   "format": "mcq",
+   "prompt": "رد الفعل العمودي في حالة السطوح الملساء يكون :",
+   "options": [
+    "موازيًا للسطح",
+    "عموديًا على سطح التماس",
+    "مائلًا على السطح",
+    "في اتجاه الحركة"
+   ],
+   "answer": "عموديًا على سطح التماس",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#67",
+   "lessonId": "g|sec-2|math-applied|ar|5",
+   "format": "mcq",
+   "prompt": "اتجاه قوة الاحتكاك الحركي يكون :",
+   "options": [
+    "في اتجاه الحركة",
+    "عموديًا على الحركة",
+    "رأسيًا دائمًا",
+    "عكس اتجاه الحركة"
+   ],
+   "answer": "عكس اتجاه الحركة",
+   "generated": true,
+   "sourcePage": 46,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#68",
+   "lessonId": "g|sec-2|math-applied|ar|5",
+   "format": "mcq",
+   "prompt": "قوة الاحتكاك الحركي تساوي :",
+   "options": [
+    "معامل الاحتكاك في الوزن",
+    "معامل الاحتكاك الحركي في رد الفعل العمودي",
+    "رد الفعل العمودي مقسومًا على المعامل",
+    "حاصل ضرب الوزن في المسافة"
+   ],
+   "answer": "معامل الاحتكاك الحركي في رد الفعل العمودي",
+   "generated": true,
+   "sourcePage": 46,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#69",
+   "lessonId": "g|sec-2|math-applied|ar|5",
+   "format": "mcq",
+   "prompt": "كلما ازداد معامل الاحتكاك ازدادت :",
+   "options": [
+    "ملاسة السطح",
+    "كتلة الجسم",
+    "سرعة الجسم",
+    "خشونة السطح"
+   ],
+   "answer": "خشونة السطح",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#70",
+   "lessonId": "g|sec-2|math-applied|ar|5",
+   "format": "mcq",
+   "prompt": "اتجاه قوة الاحتكاك الحركي عكس اتجاه الحركة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 46,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#71",
+   "lessonId": "g|sec-2|math-applied|ar|5",
+   "format": "mcq",
+   "prompt": "إذا كان معامل الاحتكاك صفرًا فإن قوى الاحتكاك تصبح أكبر.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#72",
+   "lessonId": "g|sec-2|math-applied|ar|5",
+   "format": "mcq",
+   "prompt": "قوة الاحتكاك الحركي تساوي معامل الاحتكاك الحركي في رد الفعل العمودي.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 46,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#73",
+   "lessonId": "g|sec-2|math-applied|ar|5",
+   "format": "blank",
+   "prompt": "قوة الاحتكاك الحركي تساوي معامل الاحتكاك في رد الفعل ______ .",
+   "answer": "العمودي",
+   "generated": true,
+   "sourcePage": 46,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#74",
+   "lessonId": "g|sec-2|math-applied|ar|5",
+   "format": "blank",
+   "prompt": "إذا ساوى معامل الاحتكاك الصفر انعدمت قوى الاحتكاك ______ .",
+   "answer": "تمامًا",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#75",
+   "lessonId": "g|sec-2|math-applied|ar|6",
+   "format": "mcq",
+   "prompt": "عند الاحتكاك النهائي فإن معامل الاحتكاك يساوي :",
+   "options": [
+    "جيب زاوية الاحتكاك",
+    "جيب تمام زاوية الاحتكاك",
+    "ظل زاوية الاحتكاك",
+    "مربع زاوية الاحتكاك"
+   ],
+   "answer": "ظل زاوية الاحتكاك",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#76",
+   "lessonId": "g|sec-2|math-applied|ar|6",
+   "format": "mcq",
+   "prompt": "في حالة الاحتكاك النهائي يكون الجسم على وشك :",
+   "options": [
+    "السكون الدائم",
+    "التبخر",
+    "الانصهار",
+    "الحركة"
+   ],
+   "answer": "الحركة",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#77",
+   "lessonId": "g|sec-2|math-applied|ar|6",
+   "format": "mcq",
+   "prompt": "قوة الاحتكاك السكوني تكون :",
+   "options": [
+    "أصغر من الاحتكاك الحركي دائمًا",
+    "مساوية للوزن",
+    "معدومة",
+    "أكبر من الاحتكاك الحركي عادة"
+   ],
+   "answer": "أكبر من الاحتكاك الحركي عادة",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#78",
+   "lessonId": "g|sec-2|math-applied|ar|6",
+   "format": "mcq",
+   "prompt": "عند الاحتكاك النهائي يساوي معامل الاحتكاك ظل زاوية الاحتكاك.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#79",
+   "lessonId": "g|sec-2|math-applied|ar|6",
+   "format": "mcq",
+   "prompt": "في حالة الاحتكاك النهائي يكون الجسم في حالة سكون دائم.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#80",
+   "lessonId": "g|sec-2|math-applied|ar|7",
+   "format": "mcq",
+   "prompt": "المستقيمان المتخالفان في الفراغ هما مستقيمان :",
+   "options": [
+    "يتقاطعان دائمًا",
+    "لا يتقاطعان وليسا متوازيين",
+    "متوازيان دائمًا",
+    "متطابقان"
+   ],
+   "answer": "لا يتقاطعان وليسا متوازيين",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#81",
+   "lessonId": "g|sec-2|math-applied|ar|7",
+   "format": "mcq",
+   "prompt": "المستقيم والمنحنى اللذان يتقاطعان في الفراغ يحددان :",
+   "options": [
+    "مستويين",
+    "مستوى واحدًا",
+    "ثلاثة مستويات",
+    "لا مستوى"
+   ],
+   "answer": "مستوى واحدًا",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#82",
+   "lessonId": "g|sec-2|math-applied|ar|7",
+   "format": "mcq",
+   "prompt": "المستقيمان المتخالفان لا يتقاطعان وليسا متوازيين.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#83",
+   "lessonId": "g|sec-2|math-applied|ar|7",
+   "format": "mcq",
+   "prompt": "المستقيمان المتوازيان يتقاطعان في نقطة واحدة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#84",
+   "lessonId": "g|sec-2|math-applied|ar|7",
+   "format": "blank",
+   "prompt": "المستقيمان المتخالفان في الفراغ لا يتقاطعان وليسا ______ .",
+   "answer": "متوازيين",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#85",
+   "lessonId": "g|sec-2|math-applied|ar|7",
+   "format": "blank",
+   "prompt": "المستقيمان المتقاطعان يحددان ______ واحدًا.",
+   "answer": "مستوى",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#86",
+   "lessonId": "g|sec-2|math-applied|ar|8",
+   "format": "mcq",
+   "prompt": "الهرم القائم هو الذي يكون فيه ارتفاعه عموديًا على :",
+   "options": [
+    "الوجه الجانبي",
+    "الحرف الجانبي",
+    "القاعدة",
+    "المستوى المائل"
+   ],
+   "answer": "القاعدة",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#87",
+   "lessonId": "g|sec-2|math-applied|ar|8",
+   "format": "mcq",
+   "prompt": "المخروط القائم هو الذي يكون فيه ارتفاعه عموديًا على :",
+   "options": [
+    "المولد",
+    "السطح الجانبي",
+    "القطر",
+    "القاعدة"
+   ],
+   "answer": "القاعدة",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#88",
+   "lessonId": "g|sec-2|math-applied|ar|8",
+   "format": "mcq",
+   "prompt": "ارتفاع الهرم القائم عمودي على قاعدته.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#89",
+   "lessonId": "g|sec-2|math-applied|ar|8",
+   "format": "mcq",
+   "prompt": "ارتفاع المخروط القائم موازٍ لقاعدته.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#90",
+   "lessonId": "g|sec-2|math-applied|ar|8",
+   "format": "blank",
+   "prompt": "ارتفاع الهرم القائم عمودي على ______ .",
+   "answer": "القاعدة",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#91",
+   "lessonId": "g|sec-2|math-applied|ar|8",
+   "format": "blank",
+   "prompt": "الهرم المنتظم قاعدته ______ منتظم.",
+   "answer": "مضلع",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#92",
+   "lessonId": "g|sec-2|math-applied|ar|9",
+   "format": "mcq",
+   "prompt": "المساحة الجانبية للمخروط القائم تساوي :",
+   "options": [
+    "نصف محيط القاعدة في الارتفاع الجانبي",
+    "محيط القاعدة في الارتفاع",
+    "مساحة القاعدة في الارتفاع",
+    "نصف القاعدة في الارتفاع"
+   ],
+   "answer": "نصف محيط القاعدة في الارتفاع الجانبي",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#93",
+   "lessonId": "g|sec-2|math-applied|ar|9",
+   "format": "mcq",
+   "prompt": "المساحة الكلية للهرم تساوي المساحة الجانبية زائد :",
+   "options": [
+    "الارتفاع",
+    "مساحة القاعدة",
+    "المحيط",
+    "نصف القطر"
+   ],
+   "answer": "مساحة القاعدة",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#94",
+   "lessonId": "g|sec-2|math-applied|ar|9",
+   "format": "mcq",
+   "prompt": "المساحة الكلية للهرم تساوي المساحة الجانبية زائد مساحة القاعدة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#95",
+   "lessonId": "g|sec-2|math-applied|ar|9",
+   "format": "mcq",
+   "prompt": "المساحة الجانبية للمخروط تساوي محيط القاعدة في الارتفاع.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#96",
+   "lessonId": "g|sec-2|math-applied|ar|9",
+   "format": "blank",
+   "prompt": "المساحة الكلية للهرم تساوي المساحة الجانبية زائد مساحة ______ .",
+   "answer": "القاعدة",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#97",
+   "lessonId": "g|sec-2|math-applied|ar|9",
+   "format": "blank",
+   "prompt": "المساحة الجانبية للمخروط القائم تساوي نصف محيط القاعدة في الارتفاع ______ .",
+   "answer": "الجانبي",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#98",
+   "lessonId": "g|sec-2|math-applied|ar|10",
+   "format": "mcq",
+   "prompt": "حجم الهرم يساوي ثلث مساحة القاعدة في :",
+   "options": [
+    "المحيط",
+    "الحرف الجانبي",
+    "الارتفاع",
+    "نصف القطر"
+   ],
+   "answer": "الارتفاع",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#99",
+   "lessonId": "g|sec-2|math-applied|ar|10",
+   "format": "mcq",
+   "prompt": "حجم المخروط القائم يساوي ثلث مساحة القاعدة في :",
+   "options": [
+    "المولد",
+    "الارتفاع",
+    "المحيط",
+    "القطر"
+   ],
+   "answer": "الارتفاع",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#100",
+   "lessonId": "g|sec-2|math-applied|ar|10",
+   "format": "mcq",
+   "prompt": "حجم الهرم يساوي ثلث مساحة القاعدة في الارتفاع.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#101",
+   "lessonId": "g|sec-2|math-applied|ar|10",
+   "format": "mcq",
+   "prompt": "حجم المخروط يساوي مساحة القاعدة في الارتفاع كاملة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#102",
+   "lessonId": "g|sec-2|math-applied|ar|10",
+   "format": "blank",
+   "prompt": "حجم المخروط القائم يساوي ثلث مساحة ______ في الارتفاع.",
+   "answer": "القاعدة",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#103",
+   "lessonId": "g|sec-2|math-applied|ar|11",
+   "format": "mcq",
+   "prompt": "معادلة الدائرة التي مركزها نقطة الأصل ونصف قطرها نق هي :",
+   "options": [
+    "س زائد ص يساوي نق",
+    "س تربيع ناقص ص تربيع يساوي نق",
+    "س تربيع زائد ص تربيع يساوي نق تربيع",
+    "س تربيع زائد ص تربيع يساوي نق"
+   ],
+   "answer": "س تربيع زائد ص تربيع يساوي نق تربيع",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#104",
+   "lessonId": "g|sec-2|math-applied|ar|11",
+   "format": "mcq",
+   "prompt": "معادلة الدائرة التي مركزها النقطة (أ، ب) ونصف قطرها نق هي :",
+   "options": [
+    "س زائد أ الكل تربيع زائد ص زائد ب الكل تربيع يساوي نق",
+    "س ناقص أ الكل تربيع زائد ص ناقص ب الكل تربيع يساوي نق تربيع",
+    "س ناقص أ زائد ص ناقص ب يساوي نق تربيع",
+    "س تربيع زائد ص تربيع يساوي أ تربيع"
+   ],
+   "answer": "س ناقص أ الكل تربيع زائد ص ناقص ب الكل تربيع يساوي نق تربيع",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#105",
+   "lessonId": "g|sec-2|math-applied|ar|11",
+   "format": "mcq",
+   "prompt": "معادلة الدائرة التي مركزها نقطة الأصل هي س تربيع زائد ص تربيع يساوي نق تربيع.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#106",
+   "lessonId": "g|sec-2|math-applied|ar|11",
+   "format": "mcq",
+   "prompt": "نصف قطر الدائرة في معادلتها يساوي الحد المطلق دائمًا.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#107",
+   "lessonId": "g|sec-2|math-applied|ar|11",
+   "format": "blank",
+   "prompt": "معادلة الدائرة التي مركزها النقطة (أ، ب) تحتوي على س ناقص ______ الكل تربيع.",
+   "answer": "أ",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#108",
+   "lessonId": "g|sec-2|math-applied|ar|1",
+   "format": "mcq",
+   "prompt": "رد فعل السطح المائل الأملس يكون عموديًا على :",
+   "options": [
+    "الأفقي",
+    "الرأسي",
+    "السطح المائل",
+    "اتجاه الحركة"
+   ],
+   "answer": "السطح المائل",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#109",
+   "lessonId": "g|sec-2|math-applied|ar|1",
+   "format": "mcq",
+   "prompt": "وزن الجسم هو قوة :",
+   "options": [
+    "تأثير الجسم على الأرض",
+    "الاحتكاك",
+    "تأثير الأرض على الجسم",
+    "الشد"
+   ],
+   "answer": "تأثير الأرض على الجسم",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#110",
+   "lessonId": "g|sec-2|math-applied|ar|1",
+   "format": "mcq",
+   "prompt": "قوة الشد في الخيط تكون في اتجاه :",
+   "options": [
+    "عمودي على الخيط",
+    "الخيط",
+    "أفقي دائمًا",
+    "رأسي دائمًا"
+   ],
+   "answer": "الخيط",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#111",
+   "lessonId": "g|sec-2|math-applied|ar|1",
+   "format": "mcq",
+   "prompt": "رد فعل السطح المائل الأملس عمودي على السطح.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#112",
+   "lessonId": "g|sec-2|math-applied|ar|1",
+   "format": "mcq",
+   "prompt": "قوة الشد في الخيط تكون عمودية على الخيط.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#113",
+   "lessonId": "g|sec-2|math-applied|ar|1",
+   "format": "blank",
+   "prompt": "رد فعل السطح المائل الأملس يكون ______ على السطح.",
+   "answer": "عموديًا",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#114",
+   "lessonId": "g|sec-2|math-applied|ar|4",
+   "format": "mcq",
+   "prompt": "الجسم الجاسئ هو الجسم الذي لا يتغير شكله تحت تأثير :",
+   "options": [
+    "الحرارة فقط",
+    "الضوء",
+    "الصوت",
+    "القوى"
+   ],
+   "answer": "القوى",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#115",
+   "lessonId": "g|sec-2|math-applied|ar|4",
+   "format": "mcq",
+   "prompt": "في اتزان جسم جاسئ تحت تأثير قوى متلاقية يجب أن تكون القوى :",
+   "options": [
+    "متوازية",
+    "متخالفة",
+    "متلاقية في نقطة",
+    "متعامدة فقط"
+   ],
+   "answer": "متلاقية في نقطة",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#116",
+   "lessonId": "g|sec-2|math-applied|ar|4",
+   "format": "mcq",
+   "prompt": "الجسم الجاسئ لا يتغير شكله تحت تأثير القوى.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#117",
+   "lessonId": "g|sec-2|math-applied|ar|4",
+   "format": "mcq",
+   "prompt": "اتزان الجسم الجاسئ تحت تأثير قوى متلاقية لا يشترط تلاقيها في نقطة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#118",
+   "lessonId": "g|sec-2|math-applied|ar|4",
+   "format": "blank",
+   "prompt": "الجسم الجاسئ هو الذي لا يتغير ______ تحت تأثير القوى.",
+   "answer": "شكله",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#119",
+   "lessonId": "g|sec-2|math-applied|ar|4",
+   "format": "blank",
+   "prompt": "في اتزان جسم جاسئ تحت تأثير قوى متلاقية تكون القوى متلاقية في ______ .",
+   "answer": "نقطة",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#120",
+   "lessonId": "g|sec-2|math-applied|ar|7",
+   "format": "mcq",
+   "prompt": "المستقيم والمستوى يكونان متوازيين إذا لم يكن بينهما :",
+   "options": [
+    "نقطتان مشتركتان",
+    "زاوية",
+    "نقطة مشتركة",
+    "مسافة"
+   ],
+   "answer": "نقطة مشتركة",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#121",
+   "lessonId": "g|sec-2|math-applied|ar|7",
+   "format": "mcq",
+   "prompt": "المستويان المتوازيان لا :",
+   "options": [
+    "يتطابقان",
+    "يتباعدان",
+    "يتساويان",
+    "يتقاطعان"
+   ],
+   "answer": "يتقاطعان",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#122",
+   "lessonId": "g|sec-2|math-applied|ar|7",
+   "format": "mcq",
+   "prompt": "المستقيم والمستوى المتوازيان ليس بينهما نقطة مشتركة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#123",
+   "lessonId": "g|sec-2|math-applied|ar|7",
+   "format": "mcq",
+   "prompt": "المستويان المتوازيان يتقاطعان في مستقيم.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#124",
+   "lessonId": "g|sec-2|math-applied|ar|7",
+   "format": "blank",
+   "prompt": "المستقيم والمستوى المتوازيان ليس بينهما نقطة ______ .",
+   "answer": "مشتركة",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#125",
+   "lessonId": "g|sec-2|math-applied|ar|10",
+   "format": "mcq",
+   "prompt": "حجم المخروط يساوي ثلث حجم :",
+   "options": [
+    "الكرة",
+    "الأسطوانة التي لها نفس القاعدة والارتفاع",
+    "المكعب",
+    "الهرم الثلاثي"
+   ],
+   "answer": "الأسطوانة التي لها نفس القاعدة والارتفاع",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#126",
+   "lessonId": "g|sec-2|math-applied|ar|10",
+   "format": "mcq",
+   "prompt": "إذا تضاعف ارتفاع الهرم مع ثبوت القاعدة فإن حجمه :",
+   "options": [
+    "يتضاعف",
+    "يقل للنصف",
+    "يبقى ثابتًا",
+    "يصبح أربعة أمثاله"
+   ],
+   "answer": "يتضاعف",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#127",
+   "lessonId": "g|sec-2|math-applied|ar|10",
+   "format": "mcq",
+   "prompt": "حجم المخروط يساوي ثلث حجم الأسطوانة التي لها نفس القاعدة والارتفاع.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#128",
+   "lessonId": "g|sec-2|math-applied|ar|10",
+   "format": "mcq",
+   "prompt": "إذا تضاعف ارتفاع الهرم مع ثبوت القاعدة فإن حجمه يقل للنصف.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#129",
+   "lessonId": "g|sec-2|math-applied|ar|11",
+   "format": "mcq",
+   "prompt": "الدائرة التي معادلتها س تربيع زائد ص تربيع يساوي 25 نصف قطرها يساوي :",
+   "options": [
+    "5",
+    "25",
+    "12.5",
+    "50"
+   ],
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#130",
+   "lessonId": "g|sec-2|math-applied|ar|11",
+   "format": "mcq",
+   "prompt": "الدائرة التي معادلتها س تربيع زائد ص تربيع يساوي 25 مركزها :",
+   "options": [
+    "النقطة (5، 0)",
+    "النقطة (0، 5)",
+    "النقطة (25، 25)",
+    "نقطة الأصل"
+   ],
+   "answer": "نقطة الأصل",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#131",
+   "lessonId": "g|sec-2|math-applied|ar|11",
+   "format": "mcq",
+   "prompt": "الدائرة س تربيع زائد ص تربيع يساوي 25 نصف قطرها 5.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#132",
+   "lessonId": "g|sec-2|math-applied|ar|11",
+   "format": "mcq",
+   "prompt": "الدائرة س تربيع زائد ص تربيع يساوي 25 مركزها النقطة (5، 5).",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#133",
+   "lessonId": "g|sec-2|math-applied|ar|11",
+   "format": "blank",
+   "prompt": "الدائرة التي مركزها نقطة الأصل معادلتها س تربيع زائد ______ تربيع يساوي نق تربيع.",
+   "answer": "ص",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#134",
+   "lessonId": "g|sec-2|math-applied|ar|8",
+   "format": "mcq",
+   "prompt": "الهرم الثلاثي قاعدته :",
+   "options": [
+    "مربع",
+    "مثلث",
+    "دائرة",
+    "خماسي"
+   ],
+   "answer": "مثلث",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#135",
+   "lessonId": "g|sec-2|math-applied|ar|8",
+   "format": "mcq",
+   "prompt": "الهرم الرباعي قاعدته :",
+   "options": [
+    "مثلث",
+    "دائرة",
+    "مربع",
+    "مسدس"
+   ],
+   "answer": "مربع",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#136",
+   "lessonId": "g|sec-2|math-applied|ar|8",
+   "format": "mcq",
+   "prompt": "الهرم الثلاثي قاعدته مثلث.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#137",
+   "lessonId": "g|sec-2|math-applied|ar|8",
+   "format": "mcq",
+   "prompt": "الهرم الرباعي قاعدته دائرة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#138",
+   "lessonId": "g|sec-2|math-applied|ar|9",
+   "format": "mcq",
+   "prompt": "الارتفاع الجانبي للمخروط هو طول :",
+   "options": [
+    "المولد",
+    "نصف القطر",
+    "الارتفاع",
+    "المحيط"
+   ],
+   "answer": "المولد",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#139",
+   "lessonId": "g|sec-2|math-applied|ar|9",
+   "format": "mcq",
+   "prompt": "المساحة الجانبية للهرم تساوي نصف محيط القاعدة في :",
+   "options": [
+    "الارتفاع الجانبي",
+    "الارتفاع",
+    "نصف القطر",
+    "المولد"
+   ],
+   "answer": "الارتفاع الجانبي",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#140",
+   "lessonId": "g|sec-2|math-applied|ar|9",
+   "format": "mcq",
+   "prompt": "الارتفاع الجانبي للمخروط هو طول المولد.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#141",
+   "lessonId": "g|sec-2|math-applied|ar|9",
+   "format": "mcq",
+   "prompt": "المساحة الجانبية للهرم تساوي محيط القاعدة في الارتفاع.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#142",
+   "lessonId": "g|sec-2|math-applied|ar|6",
+   "format": "mcq",
+   "prompt": "إذا كان جسم على مستوى مائل خشن وعلى وشك الانزلاق تحت تأثير وزنه فقط فإن زاوية ميل المستوى :",
+   "options": [
+    "تساوي ضعف زاوية الاحتكاك",
+    "تساوي نصف زاوية الاحتكاك",
+    "تساوي صفرًا",
+    "تساوي زاوية الاحتكاك"
+   ],
+   "answer": "تساوي زاوية الاحتكاك",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#143",
+   "lessonId": "g|sec-2|math-applied|ar|6",
+   "format": "mcq",
+   "prompt": "في حالة الاتزان على مستوى مائل خشن يكون رد الفعل العمودي مساويًا لمركبة الوزن :",
+   "options": [
+    "العمودية على المستوى",
+    "الموازية للمستوى",
+    "الأفقية",
+    "الرأسية"
+   ],
+   "answer": "العمودية على المستوى",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#144",
+   "lessonId": "g|sec-2|math-applied|ar|6",
+   "format": "mcq",
+   "prompt": "قوة الاحتكاك على المستوى المائل تعمل في اتجاه :",
+   "options": [
+    "أسفل المستوى",
+    "عمودي على المستوى",
+    "أعلى المستوى",
+    "أفقي"
+   ],
+   "answer": "أعلى المستوى",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#145",
+   "lessonId": "g|sec-2|math-applied|ar|6",
+   "format": "mcq",
+   "prompt": "عندما يكون الجسم على وشك الانزلاق تحت تأثير وزنه فقط تكون زاوية ميل المستوى مساوية لزاوية الاحتكاك.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#146",
+   "lessonId": "g|sec-2|math-applied|ar|6",
+   "format": "mcq",
+   "prompt": "رد الفعل العمودي على المستوى المائل يساوي الوزن كاملًا.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#147",
+   "lessonId": "g|sec-2|math-applied|ar|6",
+   "format": "blank",
+   "prompt": "عندما يكون الجسم على وشك الانزلاق تحت تأثير وزنه فقط تكون زاوية ميل المستوى مساوية لزاوية ______ .",
+   "answer": "الاحتكاك",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#148",
+   "lessonId": "g|sec-2|math-applied|ar|6",
+   "format": "blank",
+   "prompt": "رد الفعل العمودي على المستوى المائل يساوي مركبة الوزن ______ على المستوى.",
+   "answer": "العمودية",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#149",
+   "lessonId": "g|sec-2|math-applied|ar|0",
+   "format": "mcq",
+   "prompt": "الميكانيكا الكلاسيكية تقوم أساسًا على أبحاث :",
+   "options": [
+    "نيوتن",
+    "أينشتاين",
+    "بور",
+    "دالتون"
+   ],
+   "answer": "نيوتن",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#150",
+   "lessonId": "g|sec-2|math-applied|ar|0",
+   "format": "mcq",
+   "prompt": "كتاب المبادئ الرياضية للفلسفة الطبيعية يتكون من :",
+   "options": [
+    "جزأين",
+    "أربعة أجزاء",
+    "ثلاثة أجزاء",
+    "جزء واحد"
+   ],
+   "answer": "ثلاثة أجزاء",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#151",
+   "lessonId": "g|sec-2|math-applied|ar|0",
+   "format": "mcq",
+   "prompt": "الميكانيكا الكلاسيكية تقوم على أبحاث نيوتن.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#152",
+   "lessonId": "g|sec-2|math-applied|ar|0",
+   "format": "mcq",
+   "prompt": "كتاب المبادئ الرياضية للفلسفة الطبيعية يتكون من خمسة أجزاء.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#153",
+   "lessonId": "g|sec-2|math-applied|ar|0",
+   "format": "blank",
+   "prompt": "الميكانيكا الكلاسيكية تقوم على أبحاث العالم ______ .",
+   "answer": "نيوتن",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#154",
+   "lessonId": "g|sec-2|math-applied|ar|10",
+   "format": "mcq",
+   "prompt": "إذا تضاعف نصف قطر قاعدة المخروط مع ثبوت الارتفاع فإن الحجم يصبح :",
+   "options": [
+    "أربعة أمثاله",
+    "ضعفه",
+    "ثمانية أمثاله",
+    "نصفه"
+   ],
+   "answer": "أربعة أمثاله",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#155",
+   "lessonId": "g|sec-2|math-applied|ar|10",
+   "format": "mcq",
+   "prompt": "وحدة قياس الحجم هي :",
+   "options": [
+    "وحدة طول مربعة",
+    "وحدة طول مكعبة",
+    "وحدة طول",
+    "وحدة كتلة"
+   ],
+   "answer": "وحدة طول مكعبة",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#156",
+   "lessonId": "g|sec-2|math-applied|ar|10",
+   "format": "mcq",
+   "prompt": "إذا تضاعف نصف قطر القاعدة مع ثبوت الارتفاع فإن حجم المخروط يصبح أربعة أمثاله.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#157",
+   "lessonId": "g|sec-2|math-applied|ar|10",
+   "format": "mcq",
+   "prompt": "وحدة قياس الحجم هي وحدة طول مربعة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#158",
+   "lessonId": "g|sec-2|math-applied|ar|10",
+   "format": "blank",
+   "prompt": "وحدة قياس الحجم هي وحدة طول ______ .",
+   "answer": "مكعبة",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#159",
+   "lessonId": "g|sec-2|math-applied|ar|5",
+   "format": "mcq",
+   "prompt": "زاوية الاحتكاك هي الزاوية التي يصنعها رد الفعل الكلي مع :",
+   "options": [
+    "الوزن",
+    "القوة الأفقية",
+    "اتجاه الحركة",
+    "رد الفعل العمودي"
+   ],
+   "answer": "رد الفعل العمودي",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#160",
+   "lessonId": "g|sec-2|math-applied|ar|5",
+   "format": "mcq",
+   "prompt": "عند الاحتكاك النهائي تكون محصلة رد الفعل العمودي وقوة الاحتكاك هي :",
+   "options": [
+    "الوزن",
+    "الشد",
+    "المحصلة الأفقية",
+    "رد الفعل الكلي"
+   ],
+   "answer": "رد الفعل الكلي",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#161",
+   "lessonId": "g|sec-2|math-applied|ar|5",
+   "format": "mcq",
+   "prompt": "زاوية الاحتكاك هي الزاوية بين رد الفعل الكلي ورد الفعل العمودي.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#162",
+   "lessonId": "g|sec-2|math-applied|ar|5",
+   "format": "mcq",
+   "prompt": "زاوية الاحتكاك هي الزاوية بين الوزن والاحتكاك.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#163",
+   "lessonId": "g|sec-2|math-applied|ar|5",
+   "format": "blank",
+   "prompt": "زاوية الاحتكاك هي الزاوية بين رد الفعل الكلي ورد الفعل ______ .",
+   "answer": "العمودي",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#164",
+   "lessonId": "g|sec-2|math-applied|ar|5",
+   "format": "blank",
+   "prompt": "محصلة رد الفعل العمودي وقوة الاحتكاك تسمى رد الفعل ______ .",
+   "answer": "الكلي",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#165",
+   "lessonId": "g|sec-2|math-applied|ar|4",
+   "format": "mcq",
+   "prompt": "لتحقيق اتزان جسم تحت تأثير ثلاث قوى مستوية متلاقية فإن القوى تمثل أضلاع :",
+   "options": [
+    "مثلث مغلق",
+    "مربع",
+    "دائرة",
+    "خط مستقيم"
+   ],
+   "answer": "مثلث مغلق",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#166",
+   "lessonId": "g|sec-2|math-applied|ar|4",
+   "format": "mcq",
+   "prompt": "إذا كانت ثلاث قوى متزنة فإن محصلة أي قوتين منها :",
+   "options": [
+    "تساوي صفرًا",
+    "تساوي مجموع الثلاث",
+    "تكون عمودية عليها",
+    "تساوي الثالثة في المقدار وتعاكسها في الاتجاه"
+   ],
+   "answer": "تساوي الثالثة في المقدار وتعاكسها في الاتجاه",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#167",
+   "lessonId": "g|sec-2|math-applied|ar|4",
+   "format": "mcq",
+   "prompt": "القوى الثلاث المتزنة المستوية تمثل أضلاع مثلث مغلق.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#168",
+   "lessonId": "g|sec-2|math-applied|ar|4",
+   "format": "mcq",
+   "prompt": "في اتزان ثلاث قوى تكون محصلة أي قوتين في نفس اتجاه الثالثة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#169",
+   "lessonId": "g|sec-2|math-applied|ar|4",
+   "format": "blank",
+   "prompt": "القوى الثلاث المتزنة تمثل أضلاع ______ مغلق.",
+   "answer": "مثلث",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#170",
+   "lessonId": "g|sec-2|math-applied|ar|4",
+   "format": "blank",
+   "prompt": "في اتزان ثلاث قوى تكون محصلة أي قوتين مساوية للثالثة في المقدار ومضادة لها في ______ .",
+   "answer": "الاتجاه",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#171",
+   "lessonId": "g|sec-2|math-applied|ar|2",
+   "format": "mcq",
+   "prompt": "إذا كانت القوة ق تميل على الاتجاه الأفقي بزاوية ه فإن مركبتها الأفقية تساوي :",
+   "options": [
+    "ق جتا ه",
+    "ق جا ه",
+    "ق ظا ه",
+    "ق مقسومًا على جتا ه"
+   ],
+   "answer": "ق جتا ه",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#172",
+   "lessonId": "g|sec-2|math-applied|ar|2",
+   "format": "mcq",
+   "prompt": "مجموع مربعي المركبتين المتعامدتين لقوة يساوي :",
+   "options": [
+    "القوة",
+    "ضعف القوة",
+    "صفرًا",
+    "مربع القوة"
+   ],
+   "answer": "مربع القوة",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#173",
+   "lessonId": "g|sec-2|math-applied|ar|2",
+   "format": "mcq",
+   "prompt": "إذا كانت الزاوية بين القوة والاتجاه الأفقي 90 درجة فإن المركبة الأفقية تساوي :",
+   "options": [
+    "القوة",
+    "نصف القوة",
+    "صفرًا",
+    "ضعف القوة"
+   ],
+   "answer": "صفرًا",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#174",
+   "lessonId": "g|sec-2|math-applied|ar|2",
+   "format": "mcq",
+   "prompt": "مجموع مربعي المركبتين المتعامدتين لقوة يساوي مربع القوة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#175",
+   "lessonId": "g|sec-2|math-applied|ar|2",
+   "format": "mcq",
+   "prompt": "إذا كانت القوة عمودية فإن مركبتها الأفقية تساوي القوة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#176",
+   "lessonId": "g|sec-2|math-applied|ar|3",
+   "format": "mcq",
+   "prompt": "إذا كانت الزاوية بين قوتين متلاقيتين 180 درجة فإن المحصلة تساوي :",
+   "options": [
+    "مجموع المقدارين",
+    "صفرًا",
+    "الفرق بين المقدارين",
+    "حاصل ضربهما"
+   ],
+   "answer": "الفرق بين المقدارين",
+   "generated": true,
+   "sourcePage": 20,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#177",
+   "lessonId": "g|sec-2|math-applied|ar|3",
+   "format": "mcq",
+   "prompt": "إذا كانت الزاوية بين قوتين متلاقيتين صفرًا فإن المحصلة تساوي :",
+   "options": [
+    "مجموع المقدارين",
+    "الفرق بين المقدارين",
+    "صفرًا",
+    "حاصل ضربهما"
+   ],
+   "answer": "مجموع المقدارين",
+   "generated": true,
+   "sourcePage": 20,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#178",
+   "lessonId": "g|sec-2|math-applied|ar|3",
+   "format": "mcq",
+   "prompt": "إذا كانت الزاوية بين قوتين متلاقيتين 90 درجة فإن جيب تمامها يساوي :",
+   "options": [
+    "صفرًا",
+    "واحدًا",
+    "نصفًا",
+    "سالب واحد"
+   ],
+   "answer": "صفرًا",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#179",
+   "lessonId": "g|sec-2|math-applied|ar|3",
+   "format": "mcq",
+   "prompt": "إذا كانت الزاوية بين قوتين 180 درجة فإن المحصلة تساوي الفرق بين المقدارين.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 20,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#180",
+   "lessonId": "g|sec-2|math-applied|ar|3",
+   "format": "mcq",
+   "prompt": "إذا كانت الزاوية بين قوتين صفرًا فإن المحصلة تساوي صفرًا.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 20,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#181",
+   "lessonId": "g|sec-2|math-applied|ar|3",
+   "format": "blank",
+   "prompt": "إذا كانت الزاوية بين قوتين متلاقيتين 180 درجة فإن المحصلة تساوي ______ بين المقدارين.",
+   "answer": "الفرق",
+   "generated": true,
+   "sourcePage": 20,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#182",
+   "lessonId": "g|sec-2|math-applied|ar|3",
+   "format": "blank",
+   "prompt": "إذا كانت الزاوية بين قوتين متلاقيتين صفرًا فإن المحصلة تساوي ______ المقدارين.",
+   "answer": "مجموع",
+   "generated": true,
+   "sourcePage": 20,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#183",
+   "lessonId": "g|sec-2|math-applied|ar|7",
+   "format": "mcq",
+   "prompt": "المستقيم والمستوى المتقاطعان يتقاطعان في :",
+   "options": [
+    "نقطتين",
+    "نقطة واحدة",
+    "مستقيم",
+    "لا نقطة"
+   ],
+   "answer": "نقطة واحدة",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#184",
+   "lessonId": "g|sec-2|math-applied|ar|7",
+   "format": "mcq",
+   "prompt": "المستويان المتقاطعان يتقاطعان في :",
+   "options": [
+    "نقطة واحدة",
+    "دائرة",
+    "مستقيم واحد",
+    "لا شيء"
+   ],
+   "answer": "مستقيم واحد",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#185",
+   "lessonId": "g|sec-2|math-applied|ar|7",
+   "format": "mcq",
+   "prompt": "المستقيم والمستوى المتقاطعان يتقاطعان في نقطة واحدة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#186",
+   "lessonId": "g|sec-2|math-applied|ar|7",
+   "format": "mcq",
+   "prompt": "المستويان المتقاطعان يتقاطعان في نقطة واحدة فقط.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#187",
+   "lessonId": "g|sec-2|math-applied|ar|7",
+   "format": "blank",
+   "prompt": "المستويان المتقاطعان يتقاطعان في ______ واحد.",
+   "answer": "مستقيم",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#188",
+   "lessonId": "g|sec-2|math-applied|ar|8",
+   "format": "mcq",
+   "prompt": "عدد أوجه الهرم الثلاثي يساوي :",
+   "options": [
+    "ثلاثة",
+    "خمسة",
+    "ستة",
+    "أربعة"
+   ],
+   "answer": "أربعة",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#189",
+   "lessonId": "g|sec-2|math-applied|ar|8",
+   "format": "mcq",
+   "prompt": "الهرم الثلاثي له من الأوجه الجانبية :",
+   "options": [
+    "أربعة",
+    "اثنان",
+    "ثلاثة",
+    "خمسة"
+   ],
+   "answer": "ثلاثة",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#190",
+   "lessonId": "g|sec-2|math-applied|ar|8",
+   "format": "mcq",
+   "prompt": "الهرم الثلاثي له أربعة أوجه.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#191",
+   "lessonId": "g|sec-2|math-applied|ar|8",
+   "format": "mcq",
+   "prompt": "الهرم الثلاثي له ثلاثة أوجه جانبية.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#192",
+   "lessonId": "g|sec-2|math-applied|ar|8",
+   "format": "blank",
+   "prompt": "عدد أوجه الهرم الثلاثي ______ .",
+   "answer": "أربعة",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#193",
+   "lessonId": "g|sec-2|math-applied|ar|8",
+   "format": "blank",
+   "prompt": "الهرم الثلاثي له ______ أوجه جانبية.",
+   "answer": "ثلاثة",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#194",
+   "lessonId": "g|sec-2|math-applied|ar|9",
+   "format": "mcq",
+   "prompt": "المساحة الجانبية للهرم المنتظم تساوي نصف محيط القاعدة مضروبًا في :",
+   "options": [
+    "الارتفاع الكلي",
+    "طول الحرف",
+    "نصف قطر القاعدة",
+    "الارتفاع الجانبي"
+   ],
+   "answer": "الارتفاع الجانبي",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#195",
+   "lessonId": "g|sec-2|math-applied|ar|9",
+   "format": "mcq",
+   "prompt": "المساحة الكلية للمخروط القائم تساوي المساحة الجانبية زائد مساحة :",
+   "options": [
+    "المقطع",
+    "القاعدة",
+    "الارتفاع",
+    "المولد"
+   ],
+   "answer": "القاعدة",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#196",
+   "lessonId": "g|sec-2|math-applied|ar|9",
+   "format": "mcq",
+   "prompt": "المساحة الكلية للمخروط تساوي المساحة الجانبية زائد مساحة القاعدة.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "صح",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#197",
+   "lessonId": "g|sec-2|math-applied|ar|9",
+   "format": "mcq",
+   "prompt": "المساحة الجانبية للهرم المنتظم تساوي محيط القاعدة مضروبًا في الارتفاع الكلي.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer": "خطأ",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#198",
+   "lessonId": "g|sec-2|math-applied|ar|9",
+   "format": "blank",
+   "prompt": "المساحة الكلية للمخروط تساوي المساحة الجانبية زائد مساحة ______ .",
+   "answer": "القاعدة",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|math-applied|ar#199",
+   "lessonId": "g|sec-2|math-applied|ar|9",
+   "format": "blank",
+   "prompt": "المساحة الجانبية للهرم المنتظم تساوي نصف ______ القاعدة في الارتفاع الجانبي.",
+   "answer": "محيط",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored"
   }
  ],
  "perLesson": [
   {
    "lessonId": "g|sec-2|math-applied|ar|0",
    "title": "مقدمة عن تطور علم الميكانيكا",
-   "count": 3
+   "count": 16
   },
   {
    "lessonId": "g|sec-2|math-applied|ar|1",
    "title": "1-1 القوى",
-   "count": 6
+   "count": 24
   },
   {
    "lessonId": "g|sec-2|math-applied|ar|2",
    "title": "2-1 تحليل القوى",
-   "count": 13
+   "count": 26
   },
   {
    "lessonId": "g|sec-2|math-applied|ar|3",
    "title": "3-1 محصلة عدة قوى مستوية متلاقية في نقطة",
-   "count": 10
+   "count": 31
   },
   {
    "lessonId": "g|sec-2|math-applied|ar|4",
    "title": "4-1 اتزان جسم جاسئ تحت تأثير مجموعة من القوى المستوية المتلاقية في نقطة",
-   "count": 4
+   "count": 22
   },
   {
    "lessonId": "g|sec-2|math-applied|ar|5",
    "title": "5-1 اتزان جسم على مستوٍ أفقي خشن",
-   "count": 10
+   "count": 29
   },
   {
    "lessonId": "g|sec-2|math-applied|ar|6",
    "title": "6-1 اتزان جسم على مستوٍ مائل خشن",
-   "count": 12
+   "count": 25
   },
   {
    "lessonId": "g|sec-2|math-applied|ar|7",
    "title": "1-2 المستقيمات والمستويات في الفراغ",
-   "count": 8
+   "count": 24
   },
   {
    "lessonId": "g|sec-2|math-applied|ar|8",
    "title": "2-2 الهرم والمخروط",
-   "count": 8
+   "count": 24
   },
   {
    "lessonId": "g|sec-2|math-applied|ar|9",
    "title": "3-2 المساحة الكلية لكل من الهرم والمخروط",
-   "count": 9
+   "count": 25
   },
   {
    "lessonId": "g|sec-2|math-applied|ar|10",
    "title": "4-2 حجم الهرم والمخروط القائم",
-   "count": 6
+   "count": 20
   },
   {
    "lessonId": "g|sec-2|math-applied|ar|11",
    "title": "5-2 معادلة الدائرة",
-   "count": 13
+   "count": 24
   }
  ],
  "lessons": [
