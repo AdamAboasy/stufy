@@ -8,9 +8,9 @@
    "format": "mcq",
    "prompt": "Trennbare Verben: Timo ______ die Wohnung auf.",
    "options": [
-    "räumt",
     "aufräumt",
-    "räumt auf"
+    "räumt auf",
+    "räumt"
    ],
    "answer": "räumt",
    "generated": true,
@@ -23,9 +23,9 @@
    "format": "mcq",
    "prompt": "Das trennbare Verb «aufstehen» in der 3. Person Singular lautet:",
    "options": [
+    "er aufsteht",
     "er steht auf",
-    "er aufstehen",
-    "er aufsteht"
+    "er aufstehen"
    ],
    "answer": "er steht auf",
    "generated": true,
@@ -48,9 +48,9 @@
    "format": "mcq",
    "prompt": "«Am Montag» ist eine temporale Präposition für:",
    "options": [
-    "Tageszeit",
+    "Uhrzeit",
     "Tag",
-    "Uhrzeit"
+    "Tageszeit"
    ],
    "answer": "Tag",
    "generated": true,
@@ -63,8 +63,8 @@
    "format": "mcq",
    "prompt": "«Um acht Uhr» ist eine temporale Präposition für:",
    "options": [
-    "Uhrzeit",
     "Jahreszeit",
+    "Uhrzeit",
     "Tag"
    ],
    "answer": "Uhrzeit",
@@ -78,9 +78,9 @@
    "format": "mcq",
    "prompt": "«Am Morgen» ist eine temporale Präposition für:",
    "options": [
-    "Tageszeit",
     "Tag",
-    "Monat"
+    "Monat",
+    "Tageszeit"
    ],
    "answer": "Tageszeit",
    "generated": true,
@@ -103,9 +103,9 @@
    "format": "mcq",
    "prompt": "Konjugation von «arbeiten»: du ______ jeden Tag.",
    "options": [
+    "arbeitet",
     "arbeiten",
-    "arbeitest",
-    "arbeitet"
+    "arbeitest"
    ],
    "answer": "arbeitest",
    "generated": true,
@@ -118,9 +118,9 @@
    "format": "mcq",
    "prompt": "Konjugation von «fernsehen»: er ______ fern.",
    "options": [
+    "seht fern",
     "sieht fern",
-    "sehen fern",
-    "seht fern"
+    "sehen fern"
    ],
    "answer": "sieht fern",
    "generated": true,
@@ -133,9 +133,9 @@
    "format": "mcq",
    "prompt": "Im Hauptsatz steht das konjugierte Verb auf:",
    "options": [
-    "Position 2",
     "Position 1",
-    "am Ende"
+    "am Ende",
+    "Position 2"
    ],
    "answer": "Position 2",
    "generated": true,
@@ -148,9 +148,9 @@
    "format": "mcq",
    "prompt": "«aufstehen» ist:",
    "options": [
-    "ein trennbares Verb",
+    "ein Hilfsverb",
     "ein untrennbares Verb",
-    "ein Hilfsverb"
+    "ein trennbares Verb"
    ],
    "answer": "ein trennbares Verb",
    "generated": true,
@@ -183,8 +183,8 @@
    "format": "mcq",
    "prompt": "Wann gehen Sie zum Deutschkurs? — ______ Montag.",
    "options": [
-    "Am",
     "Im",
+    "Am",
     "Um"
    ],
    "answer": "Am",
@@ -198,8 +198,8 @@
    "format": "mcq",
    "prompt": "Wann gehen Sie zum Deutschkurs? — ______ Viertel nach acht.",
    "options": [
-    "In",
     "Um",
+    "In",
     "Am"
    ],
    "answer": "Um",
@@ -238,9 +238,9 @@
    "format": "mcq",
    "prompt": "Akkusativ: Ich habe ______ Anzug. (der Anzug)",
    "options": [
-    "den",
+    "der",
     "dem",
-    "der"
+    "den"
    ],
    "answer": "den",
    "generated": true,
@@ -253,9 +253,9 @@
    "format": "mcq",
    "prompt": "Akkusativ: Ich möchte ______ Fahrrad. (ein Fahrrad)",
    "options": [
-    "ein",
+    "einen",
     "eine",
-    "einen"
+    "ein"
    ],
    "answer": "ein",
    "generated": true,
@@ -268,8 +268,8 @@
    "format": "mcq",
    "prompt": "Akkusativ: Ich habe ______ Tasche. (die Tasche)",
    "options": [
-    "der",
     "den",
+    "der",
     "die"
    ],
    "answer": "die",
@@ -283,9 +283,9 @@
    "format": "mcq",
    "prompt": "Akkusativ: Ich habe ______ Schuhe. (Plural)",
    "options": [
+    "der",
     "den",
-    "die",
-    "der"
+    "die"
    ],
    "answer": "die",
    "generated": true,
@@ -308,9 +308,9 @@
    "format": "mcq",
    "prompt": "Möchten Sie kein Eis? — ______, ich möchte ein Eis.",
    "options": [
+    "Nein",
     "Doch",
-    "Ja",
-    "Nein"
+    "Ja"
    ],
    "answer": "Doch",
    "generated": true,
@@ -323,8 +323,8 @@
    "format": "mcq",
    "prompt": "Konjugation von «lesen»: du ______ gern.",
    "options": [
-    "lest",
     "lesen",
+    "lest",
     "liest"
    ],
    "answer": "liest",
@@ -338,9 +338,9 @@
    "format": "mcq",
    "prompt": "Konjugation von «schlafen»: er ______ lange.",
    "options": [
-    "schlaft",
     "schläft",
-    "schlafen"
+    "schlafen",
+    "schlaft"
    ],
    "answer": "schläft",
    "generated": true,
@@ -354,8 +354,8 @@
    "prompt": "Konjugation von «möchten»: ich ______ ein Eis.",
    "options": [
     "möchtest",
-    "möchten",
-    "möchte"
+    "möchte",
+    "möchten"
    ],
    "answer": "möchte",
    "generated": true,
@@ -383,9 +383,9 @@
    "format": "mcq",
    "prompt": "Modalverb «können»: ich ______ Gitarre spielen.",
    "options": [
-    "kann",
     "können",
-    "kannst"
+    "kannst",
+    "kann"
    ],
    "answer": "kann",
    "generated": true,
@@ -398,9 +398,9 @@
    "format": "mcq",
    "prompt": "Modalverb «wollen»: du ______ das machen.",
    "options": [
+    "will",
     "willst",
-    "wollst",
-    "will"
+    "wollst"
    ],
    "answer": "willst",
    "generated": true,
@@ -423,9 +423,9 @@
    "format": "mcq",
    "prompt": "Perfekt von «lernen»:",
    "options": [
-    "hat gelernen",
+    "ist gelernt",
     "hat gelernt",
-    "ist gelernt"
+    "hat gelernen"
    ],
    "answer": "hat gelernt",
    "generated": true,
@@ -438,9 +438,9 @@
    "format": "mcq",
    "prompt": "Perfekt von «fahren»:",
    "options": [
-    "ist gefahren",
     "hat gefahren",
-    "ist gefahrt"
+    "ist gefahrt",
+    "ist gefahren"
    ],
    "answer": "ist gefahren",
    "generated": true,
@@ -464,8 +464,8 @@
    "prompt": "Perfekt von «gehen»:",
    "options": [
     "ist gegeht",
-    "ist gegangen",
-    "hat gegangen"
+    "hat gegangen",
+    "ist gegangen"
    ],
    "answer": "ist gegangen",
    "generated": true,
@@ -494,8 +494,8 @@
    "prompt": "Im Perfekt-Satz steht das Hilfsverb auf:",
    "options": [
     "Position 1",
-    "Position 2",
-    "am Ende"
+    "am Ende",
+    "Position 2"
    ],
    "answer": "Position 2",
    "generated": true,
@@ -508,9 +508,9 @@
    "format": "mcq",
    "prompt": "Perfekt von «kommen»:",
    "options": [
-    "ist gekommen",
     "hat gekommen",
-    "ist gekommt"
+    "ist gekommt",
+    "ist gekommen"
    ],
    "answer": "ist gekommen",
    "generated": true,
@@ -603,9 +603,9 @@
    "format": "mcq",
    "prompt": "der Lehrer — die ______",
    "options": [
+    "Lehrfrau",
     "Lehrere",
-    "Lehrerin",
-    "Lehrfrau"
+    "Lehrerin"
    ],
    "answer": "Lehrerin",
    "generated": true,
@@ -618,8 +618,8 @@
    "format": "mcq",
    "prompt": "der Kaufmann — die ______",
    "options": [
-    "Kaufmännin",
     "Kaufleute",
+    "Kaufmännin",
     "Kauffrau"
    ],
    "answer": "Kauffrau",
@@ -643,9 +643,9 @@
    "format": "mcq",
    "prompt": "Präteritum von «sein»: ich ______",
    "options": [
-    "wart",
     "bin",
-    "war"
+    "war",
+    "wart"
    ],
    "answer": "war",
    "generated": true,
@@ -658,8 +658,8 @@
    "format": "mcq",
    "prompt": "Präteritum von «haben»: er ______",
    "options": [
-    "habte",
     "hat",
+    "habte",
     "hatte"
    ],
    "answer": "hatte",
@@ -683,8 +683,8 @@
    "format": "mcq",
    "prompt": "«seit» verlangt den:",
    "options": [
-    "Dativ",
     "Akkusativ",
+    "Dativ",
     "Nominativ"
    ],
    "answer": "Dativ",
@@ -698,8 +698,8 @@
    "format": "mcq",
    "prompt": "«für» verlangt den:",
    "options": [
-    "Akkusativ",
     "Genitiv",
+    "Akkusativ",
     "Dativ"
    ],
    "answer": "Akkusativ",
@@ -738,9 +738,9 @@
    "format": "mcq",
    "prompt": "die weibliche Form von «der Lehrer»:",
    "options": [
-    "die Lehrerfrau",
     "die Lehrerin",
-    "die Lehrering"
+    "die Lehrering",
+    "die Lehrerfrau"
    ],
    "answer": "die Lehrerin",
    "generated": true,
@@ -753,8 +753,8 @@
    "format": "mcq",
    "prompt": "die weibliche Form von «der Kaufmann»:",
    "options": [
-    "die Kaufmannin",
     "die Kaufleute",
+    "die Kaufmannin",
     "die Kauffrau"
    ],
    "answer": "die Kauffrau",
@@ -788,8 +788,8 @@
    "format": "mcq",
    "prompt": "er/es/sie — haben (Präteritum):",
    "options": [
-    "habte",
     "hätte",
+    "habte",
     "hatte"
    ],
    "answer": "hatte",
@@ -818,9 +818,9 @@
    "format": "mcq",
    "prompt": "Modalverb «müssen»: ich ______",
    "options": [
-    "musst",
     "müssen",
-    "muss"
+    "muss",
+    "musst"
    ],
    "answer": "muss",
    "generated": true,
@@ -834,8 +834,8 @@
    "prompt": "Modalverb «dürfen»: du ______",
    "options": [
     "darf",
-    "darfst",
-    "dürfst"
+    "dürfst",
+    "darfst"
    ],
    "answer": "darfst",
    "generated": true,
@@ -858,9 +858,9 @@
    "format": "mcq",
    "prompt": "Das Pronomen «man» bedeutet:",
    "options": [
+    "ich",
     "du",
-    "alle / eine unbestimmte Person",
-    "ich"
+    "alle / eine unbestimmte Person"
    ],
    "answer": "alle / eine unbestimmte Person",
    "generated": true,
@@ -889,8 +889,8 @@
    "prompt": "Imperativ (ihr) von «hören»:",
    "options": [
     "Hör zu",
-    "Hört zu",
-    "Hören Sie zu"
+    "Hören Sie zu",
+    "Hört zu"
    ],
    "answer": "Hört zu",
    "generated": true,
@@ -903,9 +903,9 @@
    "format": "mcq",
    "prompt": "Imperativ (Sie) von «gehen»:",
    "options": [
+    "Geh",
     "Geht",
-    "Gehen Sie",
-    "Geh"
+    "Gehen Sie"
    ],
    "answer": "Gehen Sie",
    "generated": true,
@@ -929,8 +929,8 @@
    "prompt": "Modalverb «dürfen»: er ______ hier nicht rauchen.",
    "options": [
     "dürft",
-    "darf",
-    "dürfen"
+    "dürfen",
+    "darf"
    ],
    "answer": "darf",
    "generated": true,
@@ -943,9 +943,9 @@
    "format": "mcq",
    "prompt": "Im Satz mit Modalverb steht das zweite Verb:",
    "options": [
-    "am Ende",
     "auf Position 2",
-    "auf Position 1"
+    "auf Position 1",
+    "am Ende"
    ],
    "answer": "am Ende",
    "generated": true,
@@ -994,8 +994,8 @@
    "prompt": "«Timo möchte München kennenlernen.» — «möchte» ist:",
    "options": [
     "das Perfekt",
-    "ein Modalverb",
-    "das Präteritum von «müssen»"
+    "das Präteritum von «müssen»",
+    "ein Modalverb"
    ],
    "answer": "ein Modalverb",
    "generated": true,

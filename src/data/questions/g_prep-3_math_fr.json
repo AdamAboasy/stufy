@@ -12,10 +12,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "x^(m/n) (valeur 4)",
-    "x^(m-n) (valeur 3)",
     "x^(m×n)",
-    "x^(m+n) (valeur 2)"
+    "x^(m+n) (valeur 2)",
+    "x^(m-n) (valeur 3)",
+    "x^(m/n) (valeur 4)"
    ]
   },
   {
@@ -28,10 +28,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "le coefficient",
-    "la puissance",
+    "l'exposant",
     "la base",
-    "l'exposant"
+    "la puissance",
+    "le coefficient"
    ]
   },
   {
@@ -44,10 +44,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "le produit",
-    "la puissance",
+    "la base",
     "l'exposant",
-    "la base"
+    "la puissance",
+    "le produit"
    ]
   },
   {
@@ -72,8 +72,8 @@
    "options": [
     "2^6",
     "2^5",
-    "4^6",
-    "2^9"
+    "2^9",
+    "4^6"
    ]
   },
   {
@@ -86,10 +86,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "3×27 cm³",
-    "27/5 cm³",
     "27^3 cm³",
-    "27^2 cm³"
+    "3×27 cm³",
+    "27^2 cm³",
+    "27/5 cm³"
    ]
   },
   {
@@ -112,10 +112,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "a^(m×n) (valeur 3)",
+    "a^(m-n)",
     "a^(m+n) (valeur 2)",
-    "a^(n-m)",
-    "a^(m-n)"
+    "a^(m×n) (valeur 3)",
+    "a^(n-m)"
    ]
   },
   {
@@ -128,10 +128,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
+    "5^7",
     "5^6",
     "5^5",
-    "5^8",
-    "5^7"
+    "5^8"
    ]
   },
   {
@@ -144,26 +144,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "le coefficient",
+    "l'exposant",
     "la base",
     "la puissance",
-    "l'exposant"
-   ]
-  },
-  {
-   "id": "g|prep-3|math|fr|0#11",
-   "lessonId": "g|prep-3|math|fr|0",
-   "format": "mcq",
-   "prompt": "Dans l'expression a^m, le nombre a s'appelle:",
-   "answer": "la base",
-   "generated": true,
-   "sourcePage": 2,
-   "source": "authored",
-   "options": [
-    "l'exposant",
-    "le produit",
-    "la base",
-    "la puissance"
+    "le coefficient"
    ]
   },
   {
@@ -196,10 +180,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "-3",
+    "1",
     "0",
     "a",
-    "1"
+    "-3"
    ]
   },
   {
@@ -223,9 +207,9 @@
    "source": "authored",
    "options": [
     "5^6",
-    "25^6",
+    "5^5",
     "5^9",
-    "5^5"
+    "25^6"
    ]
   },
   {
@@ -238,10 +222,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "14^5",
+    "7^10",
     "7^7",
     "7^32",
-    "7^10"
+    "14^5"
    ]
   },
   {
@@ -254,10 +238,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
+    "x^12",
     "x^7",
     "x^64",
-    "x^81",
-    "x^12"
+    "x^81"
    ]
   },
   {
@@ -270,9 +254,9 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "12",
-    "32",
     "64",
+    "32",
+    "12",
     "128"
    ]
   },
@@ -287,9 +271,9 @@
    "source": "authored",
    "options": [
     "729",
-    "216",
     "243",
-    "27"
+    "27",
+    "216"
    ]
   },
   {
@@ -304,8 +288,8 @@
    "options": [
     "-8",
     "10",
-    "4",
-    "-6"
+    "-6",
+    "4"
    ]
   },
   {
@@ -318,9 +302,9 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
+    "pair",
     "impair",
     "nul",
-    "pair",
     "négatif"
    ]
   },
@@ -335,9 +319,9 @@
    "source": "authored",
    "options": [
     "128",
+    "64",
     "32",
-    "256",
-    "64"
+    "256"
    ]
   },
   {
@@ -350,9 +334,9 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
+    "27",
     "9",
     "81",
-    "27",
     "243"
    ]
   },
@@ -366,9 +350,9 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
+    "x^10",
     "x^9",
     "x^24",
-    "x^10",
     "x^6"
    ]
   },
@@ -382,10 +366,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "4x^9y^4",
-    "2x^6y^4",
     "4x^6y^4",
-    "4x^5y^4"
+    "2x^6y^4",
+    "4x^5y^4",
+    "4x^9y^4"
    ]
   },
   {
@@ -398,9 +382,9 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "27a^5b^3",
     "27a^6b^3",
     "9a^6b^3",
+    "27a^5b^3",
     "3a^6b^3"
    ]
   },
@@ -414,10 +398,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "x^15",
     "x^9",
-    "x^3",
-    "x^6"
+    "x^6",
+    "x^15",
+    "x^3"
    ]
   },
   {
@@ -430,10 +414,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "2",
     "4",
     "1/4",
-    "-6"
+    "-6",
+    "2"
    ]
   },
   {
@@ -446,8 +430,8 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "0",
     "1",
+    "0",
     "4",
     "1/4"
    ]
@@ -462,10 +446,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "0",
     "1",
-    "12",
-    "35"
+    "0",
+    "35",
+    "12"
    ]
   },
   {
@@ -479,9 +463,9 @@
    "source": "authored",
    "options": [
     "4",
-    "16",
     "2",
-    "8"
+    "8",
+    "16"
    ]
   },
   {
@@ -494,9 +478,9 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "a^3",
     "1",
     "0",
+    "a^3",
     "a"
    ]
   },
@@ -510,10 +494,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
+    "81",
     "-79",
-    "-10",
     "12",
-    "81"
+    "-10"
    ]
   },
   {
@@ -527,8 +511,8 @@
    "source": "authored",
    "options": [
     "27^3 cm³",
-    "27^2 cm³",
     "3 × 27 cm³",
+    "27^2 cm³",
     "27 cm³"
    ]
   },
@@ -542,9 +526,9 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "531441",
-    "729",
     "19683",
+    "729",
+    "531441",
     "19683 cm"
    ]
   },
@@ -558,10 +542,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "4x^9y^4",
+    "4x^6y^4",
     "2x^6y^4",
     "4x^5y^4",
-    "4x^6y^4"
+    "4x^9y^4"
    ]
   },
   {
@@ -575,8 +559,8 @@
    "source": "authored",
    "options": [
     "64x^9y^3",
-    "64x^6y^3",
     "12x^9y^3",
+    "64x^6y^3",
     "16x^9y^3"
    ]
   },
@@ -590,9 +574,9 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "16πk^2w^4",
     "16πk^3w^4",
     "8πk^3w^4",
+    "16πk^2w^4",
     "4πk^3w^4"
    ]
   },
@@ -606,10 +590,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "15",
     "125",
-    "32",
-    "25"
+    "15",
+    "25",
+    "32"
    ]
   },
   {
@@ -622,10 +606,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "10",
-    "50",
     "25",
-    "125"
+    "10",
+    "125",
+    "50"
    ]
   },
   {
@@ -638,9 +622,9 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "6^a",
     "9^a",
     "3^a",
+    "6^a",
     "9^2a"
    ]
   },
@@ -655,8 +639,8 @@
    "source": "authored",
    "options": [
     "3",
-    "10",
     "2",
+    "10",
     "100"
    ]
   },
@@ -687,9 +671,9 @@
    "source": "authored",
    "options": [
     "2",
-    "1",
+    "4",
     "3",
-    "4"
+    "1"
    ]
   },
   {
@@ -702,10 +686,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "8",
-    "16",
+    "4",
     "2",
-    "4"
+    "8",
+    "16"
    ]
   },
   {
@@ -718,8 +702,8 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "a^6",
     "a^12",
+    "a^6",
     "a^18",
     "a^5"
    ]
@@ -734,10 +718,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "x^6",
-    "x^4",
     "x^8",
-    "x^16"
+    "x^6",
+    "x^16",
+    "x^4"
    ]
   },
   {
@@ -750,10 +734,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "6^n",
     "2^(3n)",
-    "2^(n/5)",
-    "2^(n+3)"
+    "2^(n+3)",
+    "6^n",
+    "2^(n/5)"
    ]
   },
   {
@@ -766,10 +750,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "2",
-    "12",
     "3",
-    "6"
+    "2",
+    "6",
+    "12"
    ]
   },
   {
@@ -782,10 +766,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "100",
     "1",
-    "0",
-    "-3"
+    "-3",
+    "100",
+    "0"
    ]
   },
   {
@@ -798,9 +782,9 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "-99",
     "-1",
     "3",
+    "-99",
     "101"
    ]
   },
@@ -814,10 +798,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "1",
     "4",
+    "2",
     "8",
-    "2"
+    "1"
    ]
   },
   {
@@ -830,9 +814,9 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
+    "32",
     "64",
     "0",
-    "32",
     "10"
    ]
   },
@@ -846,10 +830,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "100",
     "1024",
     "512",
-    "2048"
+    "2048",
+    "100"
    ]
   },
   {
@@ -862,10 +846,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "25",
-    "625",
+    "125",
     "15",
-    "125"
+    "25",
+    "625"
    ]
   },
   {
@@ -878,10 +862,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "40",
-    "100000",
+    "10000",
     "1000",
-    "10000"
+    "40",
+    "100000"
    ]
   },
   {
@@ -894,10 +878,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "a^3",
-    "a^6",
     "a^5",
-    "a^8"
+    "a^6",
+    "a^8",
+    "a^3"
    ]
   },
   {
@@ -910,10 +894,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
+    "x^6y^9",
     "x^5y^6",
     "x^6y^6",
-    "x^9y^6",
-    "x^6y^9"
+    "x^9y^6"
    ]
   },
   {
@@ -926,10 +910,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "6a^3",
     "8a^3",
-    "8a",
-    "2a^3"
+    "6a^3",
+    "2a^3",
+    "8a"
    ]
   },
   {
@@ -942,10 +926,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "a/b^3",
     "a^3/b^3",
-    "3a/b",
-    "a^3/b"
+    "a/b^3",
+    "a^3/b",
+    "3a/b"
    ]
   },
   {
@@ -958,10 +942,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "256",
-    "1024",
+    "4096",
     "64",
-    "4096"
+    "1024",
+    "256"
    ]
   },
   {
@@ -975,8 +959,8 @@
    "source": "authored",
    "options": [
     "729",
-    "81",
     "243",
+    "81",
     "27"
    ]
   },
@@ -992,8 +976,8 @@
    "options": [
     "0,25",
     "1",
-    "2,5",
-    "0,5"
+    "0,5",
+    "2,5"
    ]
   },
   {
@@ -1006,10 +990,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "46656",
     "7776",
-    "36",
-    "1296"
+    "1296",
+    "46656",
+    "36"
    ]
   },
   {
@@ -1022,10 +1006,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "16",
-    "2",
     "4",
-    "8"
+    "2",
+    "8",
+    "16"
    ]
   },
   {
@@ -1039,9 +1023,9 @@
    "source": "authored",
    "options": [
     "10^6",
-    "100^6",
     "10^5",
-    "10^8"
+    "10^8",
+    "100^6"
    ]
   },
   {
@@ -1054,9 +1038,9 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
+    "1 000 000",
     "100 000",
     "10 000",
-    "1 000 000",
     "10 000 000"
    ]
   },
@@ -1070,10 +1054,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
+    "16",
     "-14",
     "8",
-    "-6",
-    "16"
+    "-6"
    ]
   },
   {
@@ -1087,9 +1071,9 @@
    "source": "authored",
    "options": [
     "1000",
-    "30",
     "100",
-    "250"
+    "250",
+    "30"
    ]
   },
   {
@@ -1103,8 +1087,8 @@
    "source": "authored",
    "options": [
     "144",
-    "24",
     "49",
+    "24",
     "12"
    ]
   },
@@ -1118,9 +1102,9 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
+    "4",
     "2",
     "25",
-    "4",
     "10"
    ]
   },
@@ -1134,10 +1118,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "63",
-    "21",
     "49",
-    "14"
+    "14",
+    "21",
+    "63"
    ]
   },
   {
@@ -1151,9 +1135,9 @@
    "source": "authored",
    "options": [
     "9",
-    "16",
     "6",
-    "12"
+    "12",
+    "16"
    ]
   },
   {
@@ -1166,10 +1150,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "50",
-    "100",
+    "25",
     "10",
-    "25"
+    "50",
+    "100"
    ]
   },
   {
@@ -1182,10 +1166,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "x^10",
-    "x^1",
     "x^2",
-    "x^5"
+    "x^1",
+    "x^5",
+    "x^10"
    ]
   },
   {
@@ -1198,9 +1182,9 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
+    "4",
     "2",
     "8",
-    "4",
     "16"
    ]
   },
@@ -1215,9 +1199,9 @@
    "source": "authored",
    "options": [
     "a^6",
-    "a^3",
     "a^10",
-    "a^14"
+    "a^14",
+    "a^3"
    ]
   },
   {
@@ -1232,8 +1216,8 @@
    "options": [
     "x^4",
     "x^1",
-    "x^6",
-    "x^10"
+    "x^10",
+    "x^6"
    ]
   },
   {
@@ -1246,10 +1230,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "il faut additionner: a^5 est juste",
-    "l'expression n'a pas de sens",
     "il faut multiplier les exposants: a^6",
-    "il faut diviser: a^1,5"
+    "il faut additionner: a^5 est juste",
+    "il faut diviser: a^1,5",
+    "l'expression n'a pas de sens"
    ]
   },
   {
@@ -1262,10 +1246,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "a^6 est juste",
-    "il faut diviser: a^(2/3)",
     "il faut additionner les exposants: a^5",
-    "il faut multiplier: a^6"
+    "a^6 est juste",
+    "il faut multiplier: a^6",
+    "il faut diviser: a^(2/3)"
    ]
   },
   {
@@ -1278,10 +1262,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "a^0 = 0 est juste",
+    "a^0 = 1 pour a ≠ 0",
     "a^0 = a",
-    "a^0 n'existe pas",
-    "a^0 = 1 pour a ≠ 0"
+    "a^0 = 0 est juste",
+    "a^0 n'existe pas"
    ]
   },
   {
@@ -1294,10 +1278,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "il faut diviser: 2^1,5",
-    "il faut additionner les bases",
     "il faut multiplier les exposants: 2^6",
-    "2^5 est juste"
+    "2^5 est juste",
+    "il faut diviser: 2^1,5",
+    "il faut additionner les bases"
    ]
   },
   {
@@ -1311,8 +1295,8 @@
    "source": "authored",
    "options": [
     "Non, car x^6 ≠ x^9",
-    "Oui, les deux valent x^9",
     "Oui, les deux valent x^6",
+    "Oui, les deux valent x^9",
     "Non, car x^6 ≠ x^5"
    ]
   },
@@ -1326,9 +1310,9 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
+    "Non, car 512 ≠ 64",
     "Oui, les deux valent 64",
     "Oui, les deux valent 512",
-    "Non, car 512 ≠ 64",
     "Non, car 8 ≠ 64"
    ]
   },
@@ -1342,10 +1326,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
+    "4",
     "3",
-    "12",
     "7",
-    "4"
+    "12"
    ]
   },
   {
@@ -1358,10 +1342,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "2a^6",
-    "6a^6",
     "8a^6",
-    "8a^5"
+    "6a^6",
+    "8a^5",
+    "2a^6"
    ]
   },
   {
@@ -1374,10 +1358,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
+    "9x^4y^2",
     "3x^4y^2",
-    "6x^4y^2",
     "9x^2y^2",
-    "9x^4y^2"
+    "6x^4y^2"
    ]
   },
   {
@@ -1390,10 +1374,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "2x^3y^2",
+    "4x^4y^2",
     "4x^8y^6",
-    "4x^3y^2",
-    "4x^4y^2"
+    "2x^3y^2",
+    "4x^3y^2"
    ]
   },
   {
@@ -1406,10 +1390,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "16",
-    "32",
     "64",
-    "128"
+    "32",
+    "128",
+    "16"
    ]
   },
   {
@@ -1422,10 +1406,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
+    "243",
     "81",
     "729",
-    "15",
-    "243"
+    "15"
    ]
   },
   {
@@ -1438,10 +1422,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "250",
-    "125",
     "625",
-    "50"
+    "125",
+    "50",
+    "250"
    ]
   },
   {
@@ -1454,10 +1438,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "y^25",
+    "y^10",
     "y^7",
-    "y^3",
-    "y^10"
+    "y^25",
+    "y^3"
    ]
   },
   {
@@ -1470,10 +1454,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "4",
     "32",
+    "16",
     "64",
-    "16"
+    "4"
    ]
   },
   {
@@ -1487,9 +1471,9 @@
    "source": "authored",
    "options": [
     "343",
-    "7",
     "49",
-    "2401"
+    "2401",
+    "7"
    ]
   },
   {
@@ -1502,8 +1486,8 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "6",
     "7",
+    "6",
     "12",
     "1"
    ]
@@ -1518,10 +1502,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "2048",
-    "256",
     "1024",
-    "512"
+    "512",
+    "256",
+    "2048"
    ]
   },
   {
@@ -1534,10 +1518,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "18",
-    "1",
+    "81",
     "9",
-    "81"
+    "18",
+    "1"
    ]
   },
   {
@@ -1550,10 +1534,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "a^25",
     "a^10",
+    "a^7",
     "a^32",
-    "a^7"
+    "a^25"
    ]
   },
   {
@@ -1568,8 +1552,8 @@
    "options": [
     "64",
     "0",
-    "256",
-    "16"
+    "16",
+    "256"
    ]
   },
   {
@@ -1582,10 +1566,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "4",
     "8",
-    "2",
-    "16"
+    "4",
+    "16",
+    "2"
    ]
   },
   {
@@ -1598,8 +1582,8 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "5",
     "25",
+    "5",
     "125",
     "625"
    ]
@@ -1700,9 +1684,9 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "34",
     "7",
     "12",
+    "34",
     "64"
    ],
    "id": "g|prep-3|math|fr|0#111"
@@ -1726,10 +1710,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "additionner deux puissances de même base",
-    "diviser deux puissances de même base",
+    "répéter la multiplication de la base par elle-même",
     "élever une puissance déjà élevée à un autre exposant",
-    "répéter la multiplication de la base par elle-même"
+    "diviser deux puissances de même base",
+    "additionner deux puissances de même base"
    ],
    "id": "g|prep-3|math|fr|0#113"
   },
@@ -1762,10 +1746,10 @@
    "sourcePage": 3,
    "source": "authored",
    "options": [
-    "la loi de l'égalité des puissances",
-    "la loi de la puissance d'un produit de deux puissances",
     "la loi de la puissance d'une puissance",
-    "la loi de la puissance d'un quotient de deux puissances"
+    "la loi de la puissance d'un produit de deux puissances",
+    "la loi de la puissance d'un quotient de deux puissances",
+    "la loi de l'égalité des puissances"
    ],
    "id": "g|prep-3|math|fr|0#116"
   },
@@ -1788,10 +1772,10 @@
    "sourcePage": 2,
    "source": "authored",
    "options": [
-    "(2^3)^4",
-    "2^3 ÷ 2^4 (choix 4)",
     "2^3 × 2^4 (choix 1)",
-    "2^3 + 2^4 (positif)"
+    "(2^3)^4",
+    "2^3 + 2^4 (positif)",
+    "2^3 ÷ 2^4 (choix 4)"
    ],
    "id": "g|prep-3|math|fr|0#118"
   },
@@ -1905,10 +1889,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "25^5",
-    "3^5",
+    "5^3",
     "5^2",
-    "5^3"
+    "3^5",
+    "25^5"
    ]
   },
   {
@@ -1937,8 +1921,8 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "dans la base",
     "dans l'exposant",
+    "dans la base",
     "au dénominateur",
     "sous une racine"
    ]
@@ -1963,10 +1947,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 16",
     "x = 5",
     "x = 4",
-    "x = 6"
+    "x = 6",
+    "x = 16"
    ]
   },
   {
@@ -1979,10 +1963,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
+    "2^10",
     "2×12",
     "10^2",
-    "2+8",
-    "2^10"
+    "2+8"
    ]
   },
   {
@@ -2005,10 +1989,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
+    "2x = 8",
     "x = 8",
-    "x = 16",
     "2x = 4",
-    "2x = 8"
+    "x = 16"
    ]
   },
   {
@@ -2021,10 +2005,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "au dénominateur",
-    "sous une racine",
+    "dans l'exposant",
     "dans la base",
-    "dans l'exposant"
+    "au dénominateur",
+    "sous une racine"
    ]
   },
   {
@@ -2037,10 +2021,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x + y = 0",
-    "y = 0",
     "x = y",
-    "x = 0"
+    "x = 0",
+    "y = 0",
+    "x + y = 0"
    ]
   },
   {
@@ -2053,10 +2037,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
+    "x = 0",
     "x = 1",
-    "aucune solution",
     "x = a",
-    "x = 0"
+    "aucune solution"
    ]
   },
   {
@@ -2070,9 +2054,9 @@
    "source": "authored",
    "options": [
     "x = 0",
-    "aucune solution",
+    "x = 1",
     "x = a - b",
-    "x = 1"
+    "aucune solution"
    ]
   },
   {
@@ -2085,10 +2069,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 8",
     "x = 3",
+    "x = 2",
     "x = 4",
-    "x = 2"
+    "x = 8"
    ]
   },
   {
@@ -2101,10 +2085,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 81",
     "x = 4",
+    "x = 3",
     "x = 27",
-    "x = 3"
+    "x = 81"
    ]
   },
   {
@@ -2133,10 +2117,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 16",
-    "x = 6",
+    "x = 5",
     "x = 4",
-    "x = 5"
+    "x = 16",
+    "x = 6"
    ]
   },
   {
@@ -2150,9 +2134,9 @@
    "source": "authored",
    "options": [
     "x = 3",
-    "x = 4",
     "x = 2",
-    "x = 16"
+    "x = 16",
+    "x = 4"
    ]
   },
   {
@@ -2165,8 +2149,8 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 9",
     "x = 2",
+    "x = 9",
     "x = 3",
     "x = 4"
    ]
@@ -2181,10 +2165,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 100",
-    "x = 4",
     "x = 3",
-    "x = 2"
+    "x = 2",
+    "x = 100",
+    "x = 4"
    ]
   },
   {
@@ -2197,10 +2181,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 1",
     "x = 0",
-    "aucune solution",
-    "x = 7"
+    "x = 1",
+    "x = 7",
+    "aucune solution"
    ]
   },
   {
@@ -2214,9 +2198,9 @@
    "source": "authored",
    "options": [
     "x = 4",
+    "x = 5",
     "x = 6",
-    "x = 3",
-    "x = 5"
+    "x = 3"
    ]
   },
   {
@@ -2229,10 +2213,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 2",
     "x = 4",
-    "x = 5",
-    "x = 3"
+    "x = 3",
+    "x = 2",
+    "x = 5"
    ]
   },
   {
@@ -2245,9 +2229,9 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
+    "x = 2",
     "x = 4",
     "x = 8",
-    "x = 2",
     "x = 1"
    ]
   },
@@ -2261,10 +2245,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 4",
+    "x = 2",
     "x = 3",
     "x = 1",
-    "x = 2"
+    "x = 4"
    ]
   },
   {
@@ -2277,10 +2261,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 0",
+    "x = 1",
     "x = 2",
     "x = 3",
-    "x = 1"
+    "x = 0"
    ]
   },
   {
@@ -2309,10 +2293,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 4",
-    "x = 5",
     "x = -2",
-    "x = -3"
+    "x = 5",
+    "x = -3",
+    "x = 4"
    ]
   },
   {
@@ -2325,10 +2309,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
+    "x = -2",
     "x = 5",
-    "x = 1/2",
     "x = -4",
-    "x = -2"
+    "x = 1/2"
    ]
   },
   {
@@ -2341,10 +2325,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 1/2",
+    "x = 1/3",
     "x = 3",
-    "x = -1",
-    "x = 1/3"
+    "x = 1/2",
+    "x = -1"
    ]
   },
   {
@@ -2357,10 +2341,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = -1",
-    "x = 1/2",
     "x = 1/3",
-    "x = 3"
+    "x = 3",
+    "x = 1/2",
+    "x = -1"
    ]
   },
   {
@@ -2373,8 +2357,8 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 2",
     "x = 1/2",
+    "x = 2",
     "x = 1/5",
     "x = 5"
    ]
@@ -2389,9 +2373,9 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 2",
-    "x = 6",
     "x = -4",
+    "x = 6",
+    "x = 2",
     "x = 1"
    ]
   },
@@ -2407,8 +2391,8 @@
    "options": [
     "x = 7",
     "x = 3",
-    "x = 1",
-    "x = -5"
+    "x = -5",
+    "x = 1"
    ]
   },
   {
@@ -2421,10 +2405,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = -6",
-    "x = 5",
     "x = 3",
-    "x = 1"
+    "x = -6",
+    "x = 1",
+    "x = 5"
    ]
   },
   {
@@ -2437,10 +2421,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = -5",
+    "x = 2",
     "x = 1",
     "x = 4",
-    "x = 2"
+    "x = -5"
    ]
   },
   {
@@ -2453,10 +2437,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 21",
-    "x = 3",
     "x = 4",
-    "x = 10"
+    "x = 10",
+    "x = 3",
+    "x = 21"
    ]
   },
   {
@@ -2469,10 +2453,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 15",
     "x = 4",
     "x = 3",
-    "x = 9"
+    "x = 9",
+    "x = 15"
    ]
   },
   {
@@ -2485,9 +2469,9 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 9",
     "x = 3",
     "x = 6",
+    "x = 9",
     "x = 2"
    ]
   },
@@ -2501,8 +2485,8 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 1",
     "x = 5",
+    "x = 1",
     "x = -3",
     "x = 2"
    ]
@@ -2518,9 +2502,9 @@
    "source": "authored",
    "options": [
     "x = -5",
-    "x = 3",
+    "x = 7",
     "x = -1",
-    "x = 7"
+    "x = 3"
    ]
   },
   {
@@ -2533,10 +2517,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 2",
     "x = 5",
-    "x = 3",
-    "x = 1"
+    "x = 2",
+    "x = 1",
+    "x = 3"
    ]
   },
   {
@@ -2550,8 +2534,8 @@
    "source": "authored",
    "options": [
     "n'a pas de solution",
-    "a pour solution x = 5",
     "a pour solution x = -3",
+    "a pour solution x = 5",
     "a deux solutions"
    ]
   },
@@ -2565,10 +2549,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "a une infinité de solutions",
+    "n'a pas de solution",
     "a pour solution x = 0",
     "a pour solution x = 1",
-    "n'a pas de solution"
+    "a une infinité de solutions"
    ]
   },
   {
@@ -2581,9 +2565,9 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = -5",
-    "x = 3",
     "x = -1",
+    "x = 3",
+    "x = -5",
     "x = 7"
    ]
   },
@@ -2597,10 +2581,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 27",
     "x = 3",
     "x = 2",
-    "x = 9"
+    "x = 9",
+    "x = 27"
    ]
   },
   {
@@ -2614,9 +2598,9 @@
    "source": "authored",
    "options": [
     "x = 1",
-    "x = -3",
+    "x = 2",
     "x = 0",
-    "x = 2"
+    "x = -3"
    ]
   },
   {
@@ -2629,10 +2613,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 3",
     "x = 4",
+    "x = 2",
     "x = 1",
-    "x = 2"
+    "x = 3"
    ]
   },
   {
@@ -2645,10 +2629,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 6",
     "x = 7",
-    "x = 8",
-    "x = 64"
+    "x = 6",
+    "x = 64",
+    "x = 8"
    ]
   },
   {
@@ -2661,10 +2645,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 81",
-    "x = 6",
+    "x = 5",
     "x = 4",
-    "x = 5"
+    "x = 81",
+    "x = 6"
    ]
   },
   {
@@ -2677,10 +2661,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 2",
-    "x = 4",
     "x = 3",
-    "x = 36"
+    "x = 2",
+    "x = 36",
+    "x = 4"
    ]
   },
   {
@@ -2693,10 +2677,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 3",
+    "x = 2",
     "x = 1",
     "x = 11",
-    "x = 2"
+    "x = 3"
    ]
   },
   {
@@ -2709,10 +2693,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = -2",
+    "x = -1/2",
     "x = 1/4",
-    "x = 4",
-    "x = -1/2"
+    "x = -2",
+    "x = 4"
    ]
   },
   {
@@ -2725,10 +2709,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 2/5",
-    "x = 3/4",
     "x = -2/3",
-    "x = -3/2"
+    "x = 2/5",
+    "x = -3/2",
+    "x = 3/4"
    ]
   },
   {
@@ -2741,10 +2725,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "3^5",
+    "3^4",
     "3^3",
     "4^3",
-    "3^4"
+    "3^5"
    ]
   },
   {
@@ -2758,8 +2742,8 @@
    "source": "authored",
    "options": [
     "2^5",
-    "5^2",
     "2^4",
+    "5^2",
     "2^6"
    ]
   },
@@ -2773,9 +2757,9 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "3^5",
-    "5^2",
     "5^3",
+    "5^2",
+    "3^5",
     "25^5"
    ]
   },
@@ -2789,10 +2773,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "4^5",
-    "25^4",
     "5^4",
-    "5^3"
+    "5^3",
+    "4^5",
+    "25^4"
    ]
   },
   {
@@ -2805,10 +2789,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "4^3",
     "2^4",
-    "2^5",
-    "2^3"
+    "2^3",
+    "4^3",
+    "2^5"
    ]
   },
   {
@@ -2821,10 +2805,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "2^(-2)",
+    "2^(-3)",
     "2^5",
-    "(-2)^1",
-    "2^(-3)"
+    "2^(-2)",
+    "(-2)^1"
    ]
   },
   {
@@ -2837,10 +2821,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "4^2",
-    "4^4",
     "4^3",
-    "3^4"
+    "4^2",
+    "3^4",
+    "4^4"
    ]
   },
   {
@@ -2853,8 +2837,8 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "3^2",
     "3^3",
+    "3^2",
     "2^3",
     "3^4"
    ]
@@ -2869,10 +2853,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "-3 et 4",
-    "-4 et 3",
     "-6 et 2",
-    "6 et -4"
+    "6 et -4",
+    "-4 et 3",
+    "-3 et 4"
    ]
   },
   {
@@ -2885,10 +2869,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 2",
-    "x = 3",
     "x = 1",
-    "x = 0"
+    "x = 2",
+    "x = 0",
+    "x = 3"
    ]
   },
   {
@@ -2903,8 +2887,8 @@
    "options": [
     "2^(x+1)",
     "2^(2x)",
-    "2x",
-    "4^x"
+    "4^x",
+    "2x"
    ]
   },
   {
@@ -2917,9 +2901,9 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = -2",
-    "x = 3",
     "x = -1",
+    "x = 3",
+    "x = -2",
     "x = 4"
    ]
   },
@@ -2933,10 +2917,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 3",
-    "x = 4",
     "x = 2",
-    "x = 1"
+    "x = 1",
+    "x = 3",
+    "x = 4"
    ]
   },
   {
@@ -2949,9 +2933,9 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = -1",
     "x = -2",
     "x = 4",
+    "x = -1",
     "x = 3"
    ]
   },
@@ -2965,10 +2949,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 4",
     "x = 3",
+    "x = 2",
     "x = 1",
-    "x = 2"
+    "x = 4"
    ]
   },
   {
@@ -2981,10 +2965,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "il faut écrire x + 1 = 32",
     "il faut écrire 32 = 2^5 puis x + 1 = 5 donc x = 4",
-    "l'équation n'a pas de solution",
-    "x = 5 est juste"
+    "x = 5 est juste",
+    "il faut écrire x + 1 = 32",
+    "l'équation n'a pas de solution"
    ]
   },
   {
@@ -2997,8 +2981,8 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "2x = 9 est juste",
     "il faut écrire 9 = 3^2 puis 2x = 2 donc x = 1",
+    "2x = 9 est juste",
     "il faut écrire 2x = 3",
     "l'équation n'a pas de solution"
    ]
@@ -3013,10 +2997,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
+    "25",
     "15",
     "10",
-    "45",
-    "25"
+    "45"
    ]
   },
   {
@@ -3029,10 +3013,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "21",
     "343",
-    "128",
-    "49"
+    "21",
+    "49",
+    "128"
    ]
   },
   {
@@ -3045,10 +3029,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "2",
-    "10",
     "4",
-    "25"
+    "10",
+    "25",
+    "2"
    ]
   },
   {
@@ -3061,10 +3045,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "b = 3",
-    "b quelconque",
     "b > 0",
-    "b < 2"
+    "b < 2",
+    "b = 3",
+    "b quelconque"
    ]
   },
   {
@@ -3078,9 +3062,9 @@
    "source": "authored",
    "options": [
     "x = 4",
-    "x = 2",
     "x = 8",
-    "x = 3"
+    "x = 3",
+    "x = 2"
    ]
   },
   {
@@ -3093,10 +3077,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
+    "3x + 3 = 0",
     "3x + 3 = 1",
     "x = 3",
-    "3x = 3",
-    "3x + 3 = 0"
+    "3x = 3"
    ]
   },
   {
@@ -3109,10 +3093,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "-3",
     "-1",
+    "4",
     "0",
-    "4"
+    "-3"
    ]
   },
   {
@@ -3125,10 +3109,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "2",
+    "-1",
     "3",
     "0",
-    "-1"
+    "2"
    ]
   },
   {
@@ -3141,10 +3125,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "1 m ; 1 m et 1 m",
-    "2 m ; 2 m et 2 m",
     "2 m ; 1 m et 1 m",
-    "4 m ; 2 m et 1 m"
+    "4 m ; 2 m et 1 m",
+    "1 m ; 1 m et 1 m",
+    "2 m ; 2 m et 2 m"
    ]
   },
   {
@@ -3159,8 +3143,8 @@
    "options": [
     "3^(3+1) = 81",
     "3 × 9 = 81",
-    "3 + 3 = 83",
-    "3^3 = 81"
+    "3^3 = 81",
+    "3 + 3 = 83"
    ]
   },
   {
@@ -3173,10 +3157,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "2",
     "1",
-    "une infinité",
-    "0"
+    "2",
+    "0",
+    "une infinité"
    ]
   },
   {
@@ -3189,10 +3173,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "-2 et -3",
     "2 et -6",
     "-2 et 8",
-    "2 et 4"
+    "2 et 4",
+    "-2 et -3"
    ]
   },
   {
@@ -3205,9 +3189,9 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
+    "x = 5/3",
     "x = 3/5",
     "x = 1",
-    "x = 5/3",
     "x = 5"
    ]
   },
@@ -3222,8 +3206,8 @@
    "source": "authored",
    "options": [
     "la base soit positive et différente de 1",
-    "l'exposant soit positif",
     "la base soit négative",
+    "l'exposant soit positif",
     "la base soit nulle"
    ]
   },
@@ -3237,10 +3221,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 6",
     "x = 3",
-    "x = 12",
-    "x = 2"
+    "x = 6",
+    "x = 2",
+    "x = 12"
    ]
   },
   {
@@ -3253,10 +3237,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 6",
+    "x = 2",
     "x = 3",
-    "x = 1",
-    "x = 2"
+    "x = 6",
+    "x = 1"
    ]
   },
   {
@@ -3269,10 +3253,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
+    "x = 2",
     "x = 4",
     "x = 8",
-    "x = 1",
-    "x = 2"
+    "x = 1"
    ]
   },
   {
@@ -3285,10 +3269,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "7",
-    "10",
     "20",
-    "25"
+    "7",
+    "25",
+    "10"
    ]
   },
   {
@@ -3301,10 +3285,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "2",
-    "6",
+    "2/3",
     "1",
-    "2/3"
+    "6",
+    "2"
    ]
   },
   {
@@ -3317,10 +3301,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
+    "x = 6",
     "x = 5",
     "x = 8",
-    "x = 32",
-    "x = 6"
+    "x = 32"
    ]
   },
   {
@@ -3333,8 +3317,8 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 5",
     "x = 6",
+    "x = 5",
     "x = 7",
     "x = 243"
    ]
@@ -3349,10 +3333,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 125",
+    "x = 4",
     "x = 5",
     "x = 3",
-    "x = 4"
+    "x = 125"
    ]
   },
   {
@@ -3365,10 +3349,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 4",
     "x = 2",
-    "x = 3",
-    "x = 6"
+    "x = 6",
+    "x = 4",
+    "x = 3"
    ]
   },
   {
@@ -3383,8 +3367,8 @@
    "options": [
     "x = 2",
     "x = 5",
-    "x = 4",
-    "x = 3"
+    "x = 3",
+    "x = 4"
    ]
   },
   {
@@ -3397,9 +3381,9 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
+    "x = 1",
     "x = 2",
     "x = 4",
-    "x = 1",
     "x = 1/2"
    ]
   },
@@ -3413,10 +3397,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 2",
     "x = 1,5",
-    "x = 3",
-    "x = 1"
+    "x = 2",
+    "x = 1",
+    "x = 3"
    ]
   },
   {
@@ -3429,10 +3413,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 8",
-    "x = 5",
     "x = 3",
-    "x = 4"
+    "x = 5",
+    "x = 4",
+    "x = 8"
    ]
   },
   {
@@ -3445,10 +3429,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 2",
-    "x = 1",
     "x = 3",
-    "x = 4"
+    "x = 2",
+    "x = 4",
+    "x = 1"
    ]
   },
   {
@@ -3462,9 +3446,9 @@
    "source": "authored",
    "options": [
     "x = -3",
-    "x = 4",
+    "x = 5",
     "x = -2",
-    "x = 5"
+    "x = 4"
    ]
   },
   {
@@ -3477,10 +3461,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x = 1",
-    "x = 5",
+    "x = 7",
     "x = 4",
-    "x = 7"
+    "x = 5",
+    "x = 1"
    ]
   },
   {
@@ -3580,9 +3564,9 @@
    "source": "authored",
    "options": [
     "2x + 3 = 9",
+    "2^x = 8",
     "x^2 = 9",
-    "3x − 4 = 1",
-    "2^x = 8"
+    "3x − 4 = 1"
    ],
    "id": "g|prep-3|math|fr|1#110"
   },
@@ -3595,10 +3579,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "x × y = 1",
     "x > y (choix 1)",
     "x = y (choix 2)",
-    "x < y (choix 3)"
+    "x < y (choix 3)",
+    "x × y = 1"
    ],
    "id": "g|prep-3|math|fr|1#111"
   },
@@ -3611,10 +3595,10 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
-    "5",
+    "2",
     "3",
-    "15",
-    "2"
+    "5",
+    "15"
    ],
    "id": "g|prep-3|math|fr|1#112"
   },
@@ -3687,9 +3671,9 @@
    "sourcePage": 7,
    "source": "authored",
    "options": [
+    "8",
     "10",
     "12",
-    "8",
     "16"
    ],
    "id": "g|prep-3|math|fr|1#119"
@@ -3810,10 +3794,10 @@
    "format": "mcq",
    "prompt": "Lequel de ce qui suit est égal à (a^2)^4 × a^5 ?",
    "options": [
-    "a^40",
-    "a^30",
     "a^11",
-    "a^13"
+    "a^13",
+    "a^40",
+    "a^30"
    ],
    "answer": "a^13",
    "generated": true,
@@ -3826,10 +3810,10 @@
    "format": "mcq",
    "prompt": "Si (3^x × 27^x) ÷ 81^x = 2^(-2x) , quelle est la valeur de X ?",
    "options": [
-    "2",
     "0",
-    "-3",
-    "1"
+    "1",
+    "2",
+    "-3"
    ],
    "answer": "0",
    "generated": true,
@@ -3842,10 +3826,10 @@
    "format": "mcq",
    "prompt": "Si 3^x = b , lequel de ce qui suit est égal à 9^(x+1) ?",
    "options": [
-    "9 b^2",
-    "3 b",
+    "27 b^2",
     "3 b^2",
-    "27 b^2"
+    "9 b^2",
+    "3 b"
    ],
    "answer": "9 b^2",
    "generated": true,
@@ -3859,9 +3843,9 @@
    "prompt": "Si 4^x = 8 , quelle est la valeur de X ?",
    "options": [
     "1",
+    "2",
     "2/3",
-    "3/2",
-    "2"
+    "3/2"
    ],
    "answer": "3/2",
    "generated": true,
@@ -3878,9 +3862,9 @@
    "sourcePage": 12,
    "source": "printed",
    "options": [
-    "1/7",
     "-1",
-    "0"
+    "0",
+    "1/7"
    ]
   },
   {
@@ -3893,9 +3877,9 @@
    "sourcePage": 12,
    "source": "printed",
    "options": [
-    "-2a^5",
+    "-4a^5",
     "4a^6",
-    "-4a^5"
+    "-2a^5"
    ]
   },
   {
@@ -3990,8 +3974,8 @@
    "sourcePage": 12,
    "source": "authored",
    "options": [
-    "14",
     "49",
+    "14",
     "28"
    ]
   },
@@ -4005,9 +3989,9 @@
    "sourcePage": 12,
    "source": "authored",
    "options": [
+    "225",
     "75",
-    "9",
-    "225"
+    "9"
    ]
   },
   {
@@ -4031,46 +4015,6 @@
    "source": "printed"
   },
   {
-   "id": "g|prep-3|math|fr|2#19",
-   "lessonId": "g|prep-3|math|fr|2",
-   "format": "open",
-   "prompt": "Complète : Si 7^(x+1) = 5^(x+1) , alors X = ............",
-   "answer": "X = -1",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "printed"
-  },
-  {
-   "id": "g|prep-3|math|fr|2#20",
-   "lessonId": "g|prep-3|math|fr|2",
-   "format": "open",
-   "prompt": "Complète : Le résultat de (-2a^2)^3 ÷ 2a sous la forme la plus simple est ............",
-   "answer": "-4a^5",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "printed"
-  },
-  {
-   "id": "g|prep-3|math|fr|2#21",
-   "lessonId": "g|prep-3|math|fr|2",
-   "format": "open",
-   "prompt": "Complète : Si 5^(x-3) = 1 , alors 2^x = ............",
-   "answer": "8",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "printed"
-  },
-  {
-   "id": "g|prep-3|math|fr|2#22",
-   "lessonId": "g|prep-3|math|fr|2",
-   "format": "open",
-   "prompt": "Complète : Si 2^a + 2^a + 2^a = 24 , alors a = ............",
-   "answer": "a = 3",
-   "generated": true,
-   "sourcePage": 12,
-   "source": "printed"
-  },
-  {
    "id": "g|prep-3|math|fr|3#1",
    "lessonId": "g|prep-3|math|fr|3",
    "format": "mcq",
@@ -4080,10 +4024,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "constante",
     "du second degré d'une variable",
     "du premier degré",
-    "du troisième degré"
+    "du troisième degré",
+    "constante"
    ]
   },
   {
@@ -4096,10 +4040,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "hyperbole",
-    "cercle",
     "parabole",
-    "droite"
+    "droite",
+    "hyperbole",
+    "cercle"
    ]
   },
   {
@@ -4122,10 +4066,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "]2 ; +∞[",
+    "l'ensemble des nombres réels R",
     "R*",
     "[0 ; +∞[",
-    "l'ensemble des nombres réels R"
+    "]2 ; +∞["
    ]
   },
   {
@@ -4138,10 +4082,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "x = -b / a",
-    "x = c / (2a)",
+    "x = -b / (2a)",
     "x = b / (4a)",
-    "x = -b / (2a)"
+    "x = -b / a",
+    "x = c / (2a)"
    ]
   },
   {
@@ -4165,9 +4109,9 @@
    "source": "authored",
    "options": [
     "la droite verticale passant par le sommet",
-    "la droite d'équation y = x",
     "l'axe des abscisses",
-    "l'axe des ordonnées"
+    "l'axe des ordonnées",
+    "la droite d'équation y = x"
    ]
   },
   {
@@ -4197,9 +4141,9 @@
    "source": "authored",
    "options": [
     "x = 5",
-    "x = 10",
+    "x = -3",
     "x = 2",
-    "x = -3"
+    "x = 10"
    ]
   },
   {
@@ -4213,9 +4157,9 @@
    "source": "authored",
    "options": [
     "parabole",
-    "cercle",
     "droite",
-    "hyperbole"
+    "hyperbole",
+    "cercle"
    ]
   },
   {
@@ -4228,8 +4172,8 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "vers le bas",
     "vers le haut",
+    "vers le bas",
     "vers la droite",
     "vers la gauche"
    ]
@@ -4245,9 +4189,9 @@
    "source": "authored",
    "options": [
     "une valeur minimale au sommet",
-    "deux extrema",
+    "une valeur maximale au sommet",
     "aucun extremum",
-    "une valeur maximale au sommet"
+    "deux extrema"
    ]
   },
   {
@@ -4271,9 +4215,9 @@
    "source": "authored",
    "options": [
     "(2 ; 3)",
-    "(3 ; 2)",
+    "(-2 ; 5)",
     "(2 ; -1)",
-    "(-2 ; 5)"
+    "(3 ; 2)"
    ]
   },
   {
@@ -4286,10 +4230,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "(-1 ; -2)",
-    "(4 ; -1)",
+    "(-1 ; 4)",
     "(1 ; 6)",
-    "(-1 ; 4)"
+    "(-1 ; -2)",
+    "(4 ; -1)"
    ]
   },
   {
@@ -4302,10 +4246,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "x = 4",
-    "x = 1",
     "x = 2",
-    "x = -5"
+    "x = -5",
+    "x = 4",
+    "x = 1"
    ]
   },
   {
@@ -4318,10 +4262,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "3",
     "-1",
-    "-5",
-    "4"
+    "3",
+    "4",
+    "-5"
    ]
   },
   {
@@ -4334,10 +4278,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "3",
-    "0",
     "-1",
-    "2"
+    "3",
+    "2",
+    "0"
    ]
   },
   {
@@ -4350,8 +4294,8 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "-1 et -1",
     "1 et 3",
+    "-1 et -1",
     "1 et -5",
     "3 et 4"
    ]
@@ -4366,10 +4310,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "x = 6",
     "x = 3",
-    "x = 5",
-    "x = -1"
+    "x = -1",
+    "x = 6",
+    "x = 5"
    ]
   },
   {
@@ -4382,10 +4326,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "-3",
     "-4",
     "5",
-    "6"
+    "6",
+    "-3"
    ]
   },
   {
@@ -4398,10 +4342,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "5 et 6",
-    "1 et -7",
     "1 et 5",
-    "-1 et -3"
+    "-1 et -3",
+    "1 et -7",
+    "5 et 6"
    ]
   },
   {
@@ -4430,9 +4374,9 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "4",
-    "3",
     "-1",
+    "3",
+    "4",
     "2"
    ]
   },
@@ -4447,9 +4391,9 @@
    "source": "authored",
    "options": [
     "4",
-    "0",
     "-6",
-    "2"
+    "2",
+    "0"
    ]
   },
   {
@@ -4462,10 +4406,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "2",
     "-1",
-    "0",
-    "3"
+    "3",
+    "2",
+    "0"
    ]
   },
   {
@@ -4478,10 +4422,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "(0 ; 3)",
     "(0 ; 0)",
-    "(1 ; 3)",
-    "(3 ; 0)"
+    "(3 ; 0)",
+    "(0 ; 3)",
+    "(1 ; 3)"
    ]
   },
   {
@@ -4496,8 +4440,8 @@
    "options": [
     "3 et -3",
     "9 et -9",
-    "3 et 9",
-    "0 et 9"
+    "0 et 9",
+    "3 et 9"
    ]
   },
   {
@@ -4510,10 +4454,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "3",
-    "11",
     "-9",
-    "0"
+    "11",
+    "0",
+    "3"
    ]
   },
   {
@@ -4526,10 +4470,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "vers la droite",
-    "vers la gauche",
+    "vers le haut",
     "vers le bas",
-    "vers le haut"
+    "vers la droite",
+    "vers la gauche"
    ]
   },
   {
@@ -4542,10 +4486,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "vers la droite",
-    "vers la gauche",
+    "vers le bas",
     "vers le haut",
-    "vers le bas"
+    "vers la droite",
+    "vers la gauche"
    ]
   },
   {
@@ -4559,9 +4503,9 @@
    "source": "authored",
    "options": [
     "(0 ; 3)",
-    "(0 ; 4)",
     "(3 ; 0)",
-    "(0 ; -1)"
+    "(0 ; -1)",
+    "(0 ; 4)"
    ]
   },
   {
@@ -4574,10 +4518,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "(0 ; 5)",
-    "(0 ; -9)",
     "(0 ; 7)",
-    "(7 ; 0)"
+    "(7 ; 0)",
+    "(0 ; -9)",
+    "(0 ; 5)"
    ]
   },
   {
@@ -4590,10 +4534,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "x = 2",
-    "x = 10",
+    "x = 5",
     "x = -3",
-    "x = 5"
+    "x = 2",
+    "x = 10"
    ]
   },
   {
@@ -4606,9 +4550,9 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "la droite x = 1",
-    "l'axe des abscisses",
     "l'axe des ordonnées",
+    "l'axe des abscisses",
+    "la droite x = 1",
     "la droite y = 1"
    ]
   },
@@ -4622,10 +4566,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "la droite y = 3",
+    "la droite x = 3",
     "la droite x = -1",
     "l'axe des ordonnées",
-    "la droite x = 3"
+    "la droite y = 3"
    ]
   },
   {
@@ -4638,10 +4582,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "(3 ; 3)",
     "(3 ; 0)",
     "(-3 ; 2)",
-    "(0 ; 3)"
+    "(0 ; 3)",
+    "(3 ; 3)"
    ]
   },
   {
@@ -4654,10 +4598,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "(0 ; -2)",
     "(0 ; 4)",
-    "(2 ; 4)",
-    "(4 ; 0)"
+    "(4 ; 0)",
+    "(0 ; -2)",
+    "(2 ; 4)"
    ]
   },
   {
@@ -4670,10 +4614,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
+    "(x - 1)²",
     "(x + 3)²",
-    "x² - 1",
     "(x - 1)² + 1",
-    "(x - 1)²"
+    "x² - 1"
    ]
   },
   {
@@ -4686,9 +4630,9 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "(x - 2)² + 4",
-    "(x + 5)²",
     "(x - 2)²",
+    "(x + 5)²",
+    "(x - 2)² + 4",
     "(x - 4)²"
    ]
   },
@@ -4702,10 +4646,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "(x - 9)²",
     "(x - 3)²",
     "(x + 5)²",
-    "(x - 3)² + 9"
+    "(x - 3)² + 9",
+    "(x - 9)²"
    ]
   },
   {
@@ -4718,10 +4662,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "(x - 2)² + 3",
-    "(x + 2)² - 4",
     "(x - 2)² - 1",
-    "(x - 4)² - 1"
+    "(x - 2)² + 3",
+    "(x - 4)² - 1",
+    "(x + 2)² - 4"
    ]
   },
   {
@@ -4734,9 +4678,9 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "(x - 6)² - 4",
-    "(x - 3)² + 6",
     "(x - 3)² - 4",
+    "(x - 3)² + 6",
+    "(x - 6)² - 4",
     "(x + 3)² - 2"
    ]
   },
@@ -4750,10 +4694,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "(x + 1)² - 1",
-    "2(x - 1)² - 3",
     "2(x + 1)² - 1",
-    "2(x + 1)² + 4"
+    "2(x - 1)² - 3",
+    "2(x + 1)² + 4",
+    "(x + 1)² - 1"
    ]
   },
   {
@@ -4767,9 +4711,9 @@
    "source": "authored",
    "options": [
     "-(x - 2)² + 4",
-    "-(x - 2)² - 7",
+    "-(x + 2)² + 6",
     "(x - 2)² + 2",
-    "-(x + 2)² + 6"
+    "-(x - 2)² - 7"
    ]
   },
   {
@@ -4798,10 +4742,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
+    "0",
     "1",
-    "une infinité",
     "2",
-    "0"
+    "une infinité"
    ]
   },
   {
@@ -4814,10 +4758,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "4",
-    "0",
     "2",
-    "1"
+    "1",
+    "0",
+    "4"
    ]
   },
   {
@@ -4830,10 +4774,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
+    "1",
     "2",
     "0",
-    "4",
-    "1"
+    "4"
    ]
   },
   {
@@ -4847,9 +4791,9 @@
    "source": "authored",
    "options": [
     "2 (double)",
-    "aucun",
     "2 et -2",
-    "-2 seulement"
+    "-2 seulement",
+    "aucun"
    ]
   },
   {
@@ -4864,8 +4808,8 @@
    "options": [
     "3",
     "-5",
-    "0",
-    "1"
+    "1",
+    "0"
    ]
   },
   {
@@ -4880,8 +4824,8 @@
    "options": [
     "-1",
     "3",
-    "4",
-    "0"
+    "0",
+    "4"
    ]
   },
   {
@@ -4895,8 +4839,8 @@
    "source": "authored",
    "options": [
     "0",
-    "3",
     "1",
+    "3",
     "2"
    ]
   },
@@ -4911,9 +4855,9 @@
    "source": "authored",
    "options": [
     "2",
-    "3",
+    "1",
     "0",
-    "1"
+    "3"
    ]
   },
   {
@@ -4926,10 +4870,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "une infinité",
-    "0",
     "1",
-    "2"
+    "2",
+    "0",
+    "une infinité"
    ]
   },
   {
@@ -4943,9 +4887,9 @@
    "source": "authored",
    "options": [
     "0",
-    "une infinité",
     "1",
-    "2"
+    "2",
+    "une infinité"
    ]
   },
   {
@@ -4958,42 +4902,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "7",
     "3",
-    "2",
-    "-5"
-   ]
-  },
-  {
-   "id": "g|prep-3|math|fr|3#59",
-   "lessonId": "g|prep-3|math|fr|3",
-   "format": "mcq",
-   "prompt": "La valeur de b dans f(x) = 3x² - 5x + 2 est:",
-   "answer": "-5",
-   "generated": true,
-   "sourcePage": 14,
-   "source": "authored",
-   "options": [
     "-5",
-    "3",
-    "7",
-    "2"
-   ]
-  },
-  {
-   "id": "g|prep-3|math|fr|3#60",
-   "lessonId": "g|prep-3|math|fr|3",
-   "format": "mcq",
-   "prompt": "La valeur de c dans f(x) = 3x² - 5x + 2 est:",
-   "answer": "2",
-   "generated": true,
-   "sourcePage": 14,
-   "source": "authored",
-   "options": [
-    "7",
     "2",
-    "-5",
-    "3"
+    "7"
    ]
   },
   {
@@ -5006,10 +4918,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "-1",
-    "4",
     "-2",
-    "7"
+    "4",
+    "7",
+    "-1"
    ]
   },
   {
@@ -5022,9 +4934,9 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
+    "négatif",
     "positif",
     "nul",
-    "négatif",
     "indéfini"
    ]
   },
@@ -5038,10 +4950,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "indéfini",
     "positif",
+    "négatif",
     "nul",
-    "négatif"
+    "indéfini"
    ]
   },
   {
@@ -5054,9 +4966,9 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "0 et 3",
     "1 et 3",
     "2 et 4",
+    "0 et 3",
     "-1 et 5"
    ]
   },
@@ -5070,10 +4982,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
+    "la droite x = 2",
     "la droite x = -4",
-    "l'axe des ordonnées",
     "la droite x = 1",
-    "la droite x = 2"
+    "l'axe des ordonnées"
    ]
   },
   {
@@ -5086,8 +4998,8 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "à des distances différentes",
     "à égale distance de l'axe",
+    "à des distances différentes",
     "sur l'axe",
     "confondus"
    ]
@@ -5119,8 +5031,8 @@
    "source": "authored",
    "options": [
     "3",
-    "0",
     "2",
+    "0",
     "-1"
    ]
   },
@@ -5134,10 +5046,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "-1",
-    "3",
     "0",
-    "4"
+    "4",
+    "-1",
+    "3"
    ]
   },
   {
@@ -5166,10 +5078,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "0",
+    "4",
     "-6",
     "2",
-    "4"
+    "0"
    ]
   },
   {
@@ -5182,10 +5094,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "1",
     "0",
-    "4",
-    "2"
+    "2",
+    "1",
+    "4"
    ]
   },
   {
@@ -5198,9 +5110,9 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "9",
     "3",
     "6",
+    "9",
     "0"
    ]
   },
@@ -5214,10 +5126,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "2 et 1",
+    "2 et -3",
     "-2 et 5",
-    "-2 et -6",
-    "2 et -3"
+    "2 et 1",
+    "-2 et -6"
    ]
   },
   {
@@ -5230,10 +5142,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "3",
     "-0,5",
+    "0,7",
     "-1",
-    "0,7"
+    "3"
    ]
   },
   {
@@ -5247,9 +5159,9 @@
    "source": "authored",
    "options": [
     "-6,25",
-    "0",
+    "6,27",
     "-6",
-    "6,27"
+    "0"
    ]
   },
   {
@@ -5262,8 +5174,8 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "un maximum",
     "un minimum",
+    "un maximum",
     "deux minima",
     "aucun extremum"
    ]
@@ -5278,10 +5190,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "un zéro",
     "la valeur maximale",
-    "l'ordonnée à l'origine",
-    "la valeur minimale"
+    "la valeur minimale",
+    "un zéro",
+    "l'ordonnée à l'origine"
    ]
   },
   {
@@ -5296,8 +5208,8 @@
    "options": [
     "5",
     "-3",
-    "25",
-    "0"
+    "0",
+    "25"
    ]
   },
   {
@@ -5310,10 +5222,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "1",
-    "-3",
+    "0",
     "5",
-    "0"
+    "-3",
+    "1"
    ]
   },
   {
@@ -5327,9 +5239,9 @@
    "source": "authored",
    "options": [
     "(-3 ; -2)",
+    "(3 ; -4)",
     "(-3 ; 5)",
-    "(3 ; -1)",
-    "(3 ; -4)"
+    "(3 ; -1)"
    ]
   },
   {
@@ -5342,10 +5254,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "la droite y = -2",
     "la droite x = -3",
+    "la droite x = 5",
     "l'axe des ordonnées",
-    "la droite x = 5"
+    "la droite y = -2"
    ]
   },
   {
@@ -5358,10 +5270,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "0",
+    "1",
     "2",
     "-3",
-    "1"
+    "0"
    ]
   },
   {
@@ -5376,8 +5288,8 @@
    "options": [
     "(1 ; 2)",
     "(-1 ; 4)",
-    "(2 ; 1)",
-    "(1 ; 1)"
+    "(1 ; 1)",
+    "(2 ; 1)"
    ]
   },
   {
@@ -5392,8 +5304,8 @@
    "options": [
     "x = 0",
     "y = 0",
-    "y = 1",
-    "x = 1"
+    "x = 1",
+    "y = 1"
    ]
   },
   {
@@ -5407,8 +5319,8 @@
    "source": "authored",
    "options": [
     "f(x) = 0",
-    "x = 0",
     "f(x) = 1",
+    "x = 0",
     "f(0) = 0"
    ]
   },
@@ -5422,10 +5334,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "0",
     "3",
-    "1",
-    "-5"
+    "0",
+    "-5",
+    "1"
    ]
   },
   {
@@ -5438,10 +5350,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "0",
     "-1",
-    "2",
-    "3"
+    "3",
+    "0",
+    "2"
    ]
   },
   {
@@ -5454,10 +5366,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "[4 ; +∞[",
     "]-∞ ; 2]",
-    "[0 ; +∞[",
-    "R"
+    "[4 ; +∞[",
+    "R",
+    "[0 ; +∞["
    ]
   },
   {
@@ -5472,8 +5384,8 @@
    "options": [
     "x = 1",
     "x = -4",
-    "x = 3",
-    "x = 2"
+    "x = 2",
+    "x = 3"
    ]
   },
   {
@@ -5486,10 +5398,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "1",
-    "-4",
     "2",
-    "3"
+    "3",
+    "1",
+    "-4"
    ]
   },
   {
@@ -5502,10 +5414,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "x = 8",
     "x = 2",
     "x = 1",
-    "x = 4"
+    "x = 4",
+    "x = 8"
    ]
   },
   {
@@ -5518,10 +5430,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "-7",
     "-3",
     "1",
-    "5"
+    "5",
+    "-7"
    ]
   },
   {
@@ -5534,10 +5446,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
+    "(-2 ; 0)",
     "(2 ; 2)",
     "(-2 ; 4)",
-    "(0 ; 4)",
-    "(-2 ; 0)"
+    "(0 ; 4)"
    ]
   },
   {
@@ -5550,10 +5462,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "4",
+    "1",
     "2",
     "0",
-    "1"
+    "4"
    ]
   },
   {
@@ -5566,10 +5478,10 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "x = 1",
     "x = 2",
-    "x = 12",
-    "x = 4"
+    "x = 1",
+    "x = 4",
+    "x = 12"
    ]
   },
   {
@@ -5583,8 +5495,8 @@
    "source": "authored",
    "options": [
     "-5",
-    "7",
     "3",
+    "7",
     "-9"
    ]
   },
@@ -5598,9 +5510,9 @@
    "sourcePage": 14,
    "source": "authored",
    "options": [
-    "3",
-    "-7",
     "5",
+    "-7",
+    "3",
     "8"
    ]
   },
@@ -5731,9 +5643,9 @@
    "source": "authored",
    "options": [
     "est ouverte vers le haut et admet une valeur minimale au sommet",
-    "est ouverte vers le bas et admet une valeur maximale au sommet",
+    "est ouverte vers le haut et admet une valeur maximale au sommet",
     "est ouverte vers le bas et admet une valeur minimale au sommet",
-    "est ouverte vers le haut et admet une valeur maximale au sommet"
+    "est ouverte vers le bas et admet une valeur maximale au sommet"
    ],
    "id": "g|prep-3|math|fr|3#110"
   },
@@ -5756,10 +5668,10 @@
    "sourcePage": 20,
    "source": "authored",
    "options": [
+    "4.9",
     "9.8",
-    "19.6",
     "14.7",
-    "4.9"
+    "19.6"
    ],
    "id": "g|prep-3|math|fr|3#112"
   },
@@ -5799,9 +5711,9 @@
    "source": "authored",
    "options": [
     "l'axe de symétrie",
+    "l'axe des ordonnées",
     "l'origine du repère",
-    "l'ordonnée à l'origine",
-    "l'axe des ordonnées"
+    "l'ordonnée à l'origine"
    ],
    "id": "g|prep-3|math|fr|3#115"
   },
@@ -5915,10 +5827,10 @@
    "sourcePage": 22,
    "source": "authored",
    "options": [
-    "f(x) = 1",
-    "f(x) est maximale",
     "f(x) = 0",
-    "x = 0"
+    "f(x) = 1",
+    "x = 0",
+    "f(x) est maximale"
    ]
   },
   {
@@ -5931,10 +5843,10 @@
    "sourcePage": 22,
    "source": "authored",
    "options": [
+    "coupe l'axe des abscisses",
     "coupe l'axe des ordonnées",
     "atteint son sommet",
-    "est croissante",
-    "coupe l'axe des abscisses"
+    "est croissante"
    ]
   },
   {
@@ -5957,10 +5869,10 @@
    "sourcePage": 22,
    "source": "authored",
    "options": [
-    "une racine carrée",
-    "une fonction exponentielle",
     "un polynôme",
-    "une fraction rationnelle"
+    "une fraction rationnelle",
+    "une racine carrée",
+    "une fonction exponentielle"
    ]
   },
   {
@@ -5973,10 +5885,10 @@
    "sourcePage": 22,
    "source": "authored",
    "options": [
-    "36 heures",
     "6 heures",
     "4,5 heures",
-    "9 heures"
+    "9 heures",
+    "36 heures"
    ]
   },
   {
@@ -5989,9 +5901,9 @@
    "sourcePage": 22,
    "source": "authored",
    "options": [
+    "x = 4",
     "x = -6",
     "x = 8",
-    "x = 4",
     "x = 2"
    ]
   },
@@ -6005,9 +5917,9 @@
    "sourcePage": 22,
    "source": "authored",
    "options": [
+    "-3",
     "9",
-    "1/3",
-    "-3"
+    "1/3"
    ]
   },
   {
@@ -6020,10 +5932,10 @@
    "sourcePage": 22,
    "source": "authored",
    "options": [
+    "l'axe des abscisses",
     "l'axe des ordonnées",
-    "l'origine du repère",
     "la droite y = x",
-    "l'axe des abscisses"
+    "l'origine du repère"
    ]
   },
   {
@@ -6058,9 +5970,9 @@
    "sourcePage": 23,
    "source": "authored",
    "options": [
-    "{8}",
     "{2}",
-    "{-2 ; 2}"
+    "{-2 ; 2}",
+    "{8}"
    ]
   },
   {
@@ -6074,8 +5986,8 @@
    "source": "authored",
    "options": [
     "{0 ; 2 ; -4}",
-    "{2 ; -4}",
-    "{0 ; 4}"
+    "{0 ; 4}",
+    "{2 ; -4}"
    ]
   },
   {
@@ -6088,10 +6000,10 @@
    "sourcePage": 22,
    "source": "authored",
    "options": [
-    "2 heures",
     "4,5 heures",
-    "18 heures",
-    "9 heures"
+    "9 heures",
+    "2 heures",
+    "18 heures"
    ]
   },
   {
@@ -6113,10 +6025,10 @@
    "sourcePage": 22,
    "source": "authored",
    "options": [
-    "f(2) = 5",
-    "f(5) = 2",
+    "f(5) = 0",
     "f(0) = 5",
-    "f(5) = 0"
+    "f(2) = 5",
+    "f(5) = 2"
    ],
    "id": "g|prep-3|math|fr|4#16"
   },
@@ -6149,10 +6061,10 @@
    "sourcePage": 22,
    "source": "authored",
    "options": [
-    "{25}",
-    "{0}",
     "{5 ; -5}",
-    "{5}"
+    "{25}",
+    "{5}",
+    "{0}"
    ],
    "id": "g|prep-3|math|fr|4#19"
   },
@@ -6165,10 +6077,10 @@
    "sourcePage": 22,
    "source": "authored",
    "options": [
-    "{27} (choix 4)",
     "{-3} (négatif)",
     "{3} (choix 2)",
-    "{-27} (négatif)"
+    "{-27} (négatif)",
+    "{27} (choix 4)"
    ],
    "id": "g|prep-3|math|fr|4#20"
   },
@@ -6181,10 +6093,10 @@
    "sourcePage": 22,
    "source": "authored",
    "options": [
-    "{3} (choix 3)",
     "l'ensemble vide",
-    "{-3} (négatif)",
-    "{3 ; -3}"
+    "{3 ; -3}",
+    "{3} (choix 3)",
+    "{-3} (négatif)"
    ],
    "id": "g|prep-3|math|fr|4#21"
   },
@@ -6199,8 +6111,8 @@
    "options": [
     "f(x) = x^3 + 2x^2 - 1",
     "f(x) = x^2 - 6",
-    "f(x) = 7",
-    "f(x) = x - 9"
+    "f(x) = x - 9",
+    "f(x) = 7"
    ],
    "id": "g|prep-3|math|fr|4#22"
   },
@@ -6223,10 +6135,10 @@
    "sourcePage": 22,
    "source": "authored",
    "options": [
-    "est de degré deux",
+    "n'a pas de degré",
     "est de degré zéro",
     "est de degré un",
-    "n'a pas de degré"
+    "est de degré deux"
    ],
    "id": "g|prep-3|math|fr|4#24"
   },
@@ -6300,10 +6212,10 @@
    "sourcePage": 27,
    "source": "authored",
    "options": [
-    "des logarithmes",
+    "des polynômes seulement",
     "des radicaux",
     "des exposants fractionnaires",
-    "des polynômes seulement"
+    "des logarithmes"
    ]
   },
   {
@@ -6316,10 +6228,10 @@
    "sourcePage": 27,
    "source": "authored",
    "options": [
-    "annulent le numérateur",
     "annulent le dénominateur",
-    "sont positives",
-    "sont négatives"
+    "annulent le numérateur",
+    "sont négatives",
+    "sont positives"
    ]
   },
   {
@@ -6342,10 +6254,10 @@
    "sourcePage": 27,
    "source": "authored",
    "options": [
+    "(x + 6) / (x - 3)",
     "(x + 2) / (x - 3)",
-    "(x - 3) / (x + 2)",
     "(x + 2)(x + 6)",
-    "(x + 6) / (x - 3)"
+    "(x - 3) / (x + 2)"
    ]
   },
   {
@@ -6358,10 +6270,10 @@
    "sourcePage": 27,
    "source": "authored",
    "options": [
-    "R \\ {-1}",
     "R \\ {3}",
     "R \\ {-6}",
-    "R"
+    "R",
+    "R \\ {-1}"
    ]
   },
   {
@@ -6384,10 +6296,10 @@
    "sourcePage": 27,
    "source": "authored",
    "options": [
-    "x²",
+    "x + 2",
     "x - 4",
-    "1",
-    "x + 2"
+    "x²",
+    "1"
    ]
   },
   {
@@ -6400,10 +6312,10 @@
    "sourcePage": 27,
    "source": "authored",
    "options": [
-    "des exponentielles",
-    "des logarithmes",
+    "des radicaux",
     "seulement des polynômes",
-    "des radicaux"
+    "des logarithmes",
+    "des exponentielles"
    ]
   },
   {
@@ -6438,9 +6350,9 @@
    "sourcePage": 28,
    "source": "authored",
    "options": [
+    "l'ensemble vide",
     "{-4 ; 4}",
-    "{3}",
-    "l'ensemble vide"
+    "{3}"
    ]
   },
   {
@@ -6454,8 +6366,8 @@
    "source": "authored",
    "options": [
     "{-4}",
-    "{-4 ; 1 ; 2}",
-    "{1 ; 2}"
+    "{1 ; 2}",
+    "{-4 ; 1 ; 2}"
    ]
   },
   {
@@ -6487,9 +6399,9 @@
    "sourcePage": 27,
    "source": "authored",
    "options": [
+    "(x+2)/(x^2-4)",
     "(√x)/x",
     "(x^(1/2)+1)/x",
-    "(x+2)/(x^2-4)",
     "(x+√2)/x"
    ],
    "id": "g|prep-3|math|fr|5#15"
@@ -6503,10 +6415,10 @@
    "sourcePage": 27,
    "source": "authored",
    "options": [
-    "x = 4",
+    "x = -2 (négatif)",
     "x = 2 (choix 2)",
     "x = 0",
-    "x = -2 (négatif)"
+    "x = 4"
    ],
    "id": "g|prep-3|math|fr|5#16"
   },
@@ -6549,10 +6461,10 @@
    "sourcePage": 27,
    "source": "authored",
    "options": [
-    "(2x)/(x^2+3)",
-    "(x^2+1)/(x-1)",
     "√x/x",
-    "(x+1)/x"
+    "(x+1)/x",
+    "(x^2+1)/(x-1)",
+    "(2x)/(x^2+3)"
    ],
    "id": "g|prep-3|math|fr|5#20"
   },
@@ -6686,10 +6598,10 @@
    "sourcePage": 33,
    "source": "authored",
    "options": [
+    "l'intersection de leurs deux ensembles de définition",
     "leur réunion",
-    "l'ensemble vide",
     "le plus grand des deux",
-    "l'intersection de leurs deux ensembles de définition"
+    "l'ensemble vide"
    ]
   },
   {
@@ -6702,8 +6614,8 @@
    "sourcePage": 33,
    "source": "authored",
    "options": [
-    "R - {2}",
     "R - {1 ; 2 ; 3}",
+    "R - {2}",
     "R - {1 ; 3}",
     "R"
    ]
@@ -6728,10 +6640,10 @@
    "sourcePage": 33,
    "source": "authored",
    "options": [
-    "elles ont le même zéro",
     "leurs ensembles de définition sont égaux et f(x) = g(x) sur cet ensemble",
+    "leurs numérateurs sont égaux",
     "leurs dénominateurs sont égaux",
-    "leurs numérateurs sont égaux"
+    "elles ont le même zéro"
    ]
   },
   {
@@ -6744,10 +6656,10 @@
    "sourcePage": 33,
    "source": "authored",
    "options": [
-    "Oui, les deux valent 4",
     "Non, car 2 n'appartient pas à l'ensemble de définition de f",
-    "Non, car g n'est pas définie en 2",
-    "Oui, car les deux expressions sont égales"
+    "Oui, les deux valent 4",
+    "Oui, car les deux expressions sont égales",
+    "Non, car g n'est pas définie en 2"
    ]
   },
   {
@@ -6771,9 +6683,9 @@
    "source": "authored",
    "options": [
     "son dénominateur ne s'annule pas",
-    "x est entier",
+    "son numérateur ne s'annule pas",
     "x est positif",
-    "son numérateur ne s'annule pas"
+    "x est entier"
    ]
   },
   {
@@ -6786,8 +6698,8 @@
    "sourcePage": 33,
    "source": "authored",
    "options": [
-    "f(x) = -g(x) (valeur 2)",
     "f(x) = g(x)",
+    "f(x) = -g(x) (valeur 2)",
     "f(x) = 0",
     "g(x) = 1"
    ]
@@ -6824,9 +6736,9 @@
    "sourcePage": 34,
    "source": "authored",
    "options": [
-    "R - {-1 ; 5}",
     "R - {-1 ; 3 ; 5}",
-    "R - {3}"
+    "R - {3}",
+    "R - {-1 ; 5}"
    ]
   },
   {
@@ -6839,8 +6751,8 @@
    "sourcePage": 34,
    "source": "authored",
    "options": [
-    "Oui, car f et g sont égales",
     "Non, car 3 n'appartient pas à l'ensemble de définition de f",
+    "Oui, car f et g sont égales",
     "Oui, car f(3) = 6"
    ]
   },
@@ -6873,10 +6785,10 @@
    "sourcePage": 33,
    "source": "authored",
    "options": [
-    "l'ensemble des zéros des deux dénominateurs",
-    "la réunion des deux domaines",
+    "tous les nombres réels sauf l'ensemble des zéros des deux dénominateurs",
     "tous les nombres réels",
-    "tous les nombres réels sauf l'ensemble des zéros des deux dénominateurs"
+    "l'ensemble des zéros des deux dénominateurs",
+    "la réunion des deux domaines"
    ],
    "id": "g|prep-3|math|fr|6#15"
   },
@@ -6909,10 +6821,10 @@
    "sourcePage": 33,
    "source": "authored",
    "options": [
-    "on multiplie les deux dénominateurs par les numérateurs",
-    "on ajoute aux nombres réels les zéros des deux dénominateurs",
+    "on exclut des nombres réels les zéros des deux dénominateurs",
     "on exclut des nombres réels les zéros des deux numérateurs",
-    "on exclut des nombres réels les zéros des deux dénominateurs"
+    "on ajoute aux nombres réels les zéros des deux dénominateurs",
+    "on multiplie les deux dénominateurs par les numérateurs"
    ],
    "id": "g|prep-3|math|fr|6#18"
   },
@@ -6996,9 +6908,9 @@
    "sourcePage": 38,
    "source": "authored",
    "options": [
-    "(a×c) / (b×d)",
     "(a×d + b×c) / (b×d)",
     "(a + b) / (c + d)",
+    "(a×c) / (b×d)",
     "(a + d) / (b + c)"
    ]
   },
@@ -7022,10 +6934,10 @@
    "sourcePage": 38,
    "source": "authored",
    "options": [
+    "b/a",
     "-a/b",
-    "1/(a×b)",
     "a/b (valeur 3)",
-    "b/a"
+    "1/(a×b)"
    ]
   },
   {
@@ -7038,10 +6950,10 @@
    "sourcePage": 38,
    "source": "authored",
    "options": [
-    "a/(-b) (valeur 4)",
-    "b/a",
     "-a/b",
-    "1/(a/b)"
+    "b/a",
+    "1/(a/b)",
+    "a/(-b) (valeur 4)"
    ]
   },
   {
@@ -7064,10 +6976,10 @@
    "sourcePage": 38,
    "source": "authored",
    "options": [
-    "5/49",
+    "5/7",
     "5/14",
     "4/49",
-    "5/7"
+    "5/49"
    ]
   },
   {
@@ -7080,9 +6992,9 @@
    "sourcePage": 38,
    "source": "authored",
    "options": [
-    "5/12",
-    "6/7",
     "1/2",
+    "6/7",
+    "5/12",
     "2/5"
    ]
   },
@@ -7107,21 +7019,6 @@
    "sourcePage": 38,
    "source": "authored",
    "answerNote": "Question de liaison entre la leçon et une autre leçon."
-  },
-  {
-   "id": "g|prep-3|math|fr|7#10",
-   "lessonId": "g|prep-3|math|fr|7",
-   "format": "mcq",
-   "prompt": "a/b × c/d est égal à :",
-   "answer": "(a × c) ÷ (b × d)",
-   "generated": true,
-   "sourcePage": 40,
-   "source": "authored",
-   "options": [
-    "(a × c) ÷ (b × d)",
-    "(a × d) ÷ (b × c)",
-    "(a ÷ b) + (c ÷ d)"
-   ]
   },
   {
    "id": "g|prep-3|math|fr|7#11",
@@ -7160,10 +7057,10 @@
    "sourcePage": 38,
    "source": "authored",
    "options": [
-    "écrire le résultat sous la forme la plus simple",
-    "multiplier les dénominateurs par les numérateurs",
     "factoriser le numérateur et le dénominateur de chaque fraction puis simplifier chacune séparément",
-    "réduire au même dénominateur"
+    "réduire au même dénominateur",
+    "écrire le résultat sous la forme la plus simple",
+    "multiplier les dénominateurs par les numérateurs"
    ],
    "id": "g|prep-3|math|fr|7#13"
   },
@@ -7198,8 +7095,8 @@
    "options": [
     "la commutativité",
     "la stabilité par la soustraction",
-    "l'absence d'opposé",
-    "l'absence d'élément neutre"
+    "l'absence d'élément neutre",
+    "l'absence d'opposé"
    ],
    "id": "g|prep-3|math|fr|7#16"
   },
@@ -7252,10 +7149,10 @@
    "sourcePage": 38,
    "source": "authored",
    "options": [
-    "zéro",
+    "l'inverse de la fonction",
     "l'opposé additif",
     "le domaine commun",
-    "l'inverse de la fonction"
+    "zéro"
    ],
    "id": "g|prep-3|math|fr|7#21"
   },
@@ -7279,9 +7176,9 @@
    "source": "authored",
    "options": [
     "factoriser et simplifier , puis réduire au même dénominateur , puis écrire le résultat sous la forme la plus simple",
-    "écrire le résultat sous la forme la plus simple , puis factoriser , puis réduire au même dénominateur",
     "réduire au même dénominateur , puis factoriser , puis multiplier",
-    "multiplier , puis diviser , puis additionner"
+    "multiplier , puis diviser , puis additionner",
+    "écrire le résultat sous la forme la plus simple , puis factoriser , puis réduire au même dénominateur"
    ],
    "id": "g|prep-3|math|fr|7#23"
   },
@@ -7294,10 +7191,10 @@
    "sourcePage": 40,
    "source": "authored",
    "options": [
-    "l'associativité",
-    "l'existence de l'opposé additif",
     "l'absence d'élément neutre de l'addition",
-    "la commutativité"
+    "la commutativité",
+    "l'associativité",
+    "l'existence de l'opposé additif"
    ],
    "id": "g|prep-3|math|fr|7#24"
   },
@@ -7417,8 +7314,8 @@
    "format": "mcq",
    "prompt": "Quel est l'ensemble des zéros réels de la fonction f , où f(X) = X^2 + 4 ?",
    "options": [
-    "{4}",
     "{-2}",
+    "{4}",
     "{-2 ; 2}",
     "aucune solution reelle"
    ],
@@ -7433,10 +7330,10 @@
    "format": "mcq",
    "prompt": "Quel est l'ensemble de définition de la fonction f , où f(X) = (X^2 - 3X) ÷ (X^2 - 4X + 3) ?",
    "options": [
-    "R - {0 ; 1 ; 3}",
     "R",
-    "R - {0 ; 3}",
-    "R - {1 ; 3}"
+    "R - {0 ; 1 ; 3}",
+    "R - {1 ; 3}",
+    "R - {0 ; 3}"
    ],
    "answer": "R - {1 ; 3}",
    "generated": true,
@@ -7473,9 +7370,9 @@
    "sourcePage": 45,
    "source": "printed",
    "options": [
+    "R - {-3 ; 0 ; 7}",
     "R - {0 ; 7}",
-    "R - {-3 ; 7}",
-    "R - {-3 ; 0 ; 7}"
+    "R - {-3 ; 7}"
    ]
   },
   {
@@ -7565,9 +7462,9 @@
    "sourcePage": 45,
    "source": "authored",
    "options": [
+    "{-3 ; 3}",
     "{3}",
-    "{-9 ; 9}",
-    "{-3 ; 3}"
+    "{-9 ; 9}"
    ]
   },
   {
@@ -7580,9 +7477,9 @@
    "sourcePage": 45,
    "source": "authored",
    "options": [
+    "R - {1}",
     "R - {-1 ; 1}",
-    "R",
-    "R - {1}"
+    "R"
    ]
   },
   {
@@ -7595,9 +7492,9 @@
    "sourcePage": 45,
    "source": "authored",
    "options": [
+    "R - {-2 ; 2}",
     "R - {2}",
-    "R - {-4 ; 4}",
-    "R - {-2 ; 2}"
+    "R - {-4 ; 4}"
    ]
   },
   {
@@ -7610,8 +7507,8 @@
    "sourcePage": 45,
    "source": "authored",
    "options": [
-    "(2 ; 3)",
     "(-2 ; -5)",
+    "(2 ; 3)",
     "(-3 ; -5)"
    ]
   },
@@ -7625,8 +7522,8 @@
    "sourcePage": 46,
    "source": "authored",
    "options": [
-    "{4}",
     "{-4 ; 4}",
+    "{4}",
     "{-16 ; 16}"
    ]
   },
@@ -7656,42 +7553,12 @@
    "format": "mcq",
    "prompt": "Quel est l'ensemble des zéros réels de la fonction f , où f(X) = (X^2 - X)/(X^2 - 1) × (X^2 + X)/X^2 ?",
    "options": [
-    "R",
-    "{0 ; 1}",
     "l'ensemble vide",
-    "{0 ; 1 ; -3}"
+    "R",
+    "{0 ; 1 ; -3}",
+    "{0 ; 1}"
    ],
    "answer": "l'ensemble vide",
-   "generated": true,
-   "sourcePage": 45,
-   "source": "printed"
-  },
-  {
-   "id": "g|prep-3|math|fr|8#21",
-   "lessonId": "g|prep-3|math|fr|8",
-   "format": "open",
-   "prompt": "Complète : Le sommet de la courbe de la fonction f , où f(X) = (X - 3)^2 + 1 , est ............",
-   "answer": "(3 ; 1)",
-   "generated": true,
-   "sourcePage": 45,
-   "source": "printed"
-  },
-  {
-   "id": "g|prep-3|math|fr|8#22",
-   "lessonId": "g|prep-3|math|fr|8",
-   "format": "open",
-   "prompt": "Complète : L'ensemble de définition commun des deux fonctions f1 et f2 , où f1(X) = (X - 7) ÷ X(X - 7) et f2(X) = (X + 3) ÷ (X + 1) , est ............",
-   "answer": "R - {-1 ; 0 ; 7}",
-   "generated": true,
-   "sourcePage": 45,
-   "source": "printed"
-  },
-  {
-   "id": "g|prep-3|math|fr|8#23",
-   "lessonId": "g|prep-3|math|fr|8",
-   "format": "open",
-   "prompt": "Complète : La fonction f , où f(X) = X^2 + 3X - 4 , coupe l'axe des Y au point ............",
-   "answer": "(0 ; -4)",
    "generated": true,
    "sourcePage": 45,
    "source": "printed"
@@ -7706,9 +7573,9 @@
    "sourcePage": 48,
    "source": "authored",
    "options": [
-    "leurs côtés sont égaux",
-    "leurs angles sont égaux seulement",
     "leurs angles correspondants sont de même mesure et les longueurs de leurs côtés correspondants sont proportionnelles",
+    "leurs angles sont égaux seulement",
+    "leurs côtés sont égaux",
     "leurs aires sont égales"
    ]
   },
@@ -7732,10 +7599,10 @@
    "sourcePage": 48,
    "source": "authored",
    "options": [
+    "dans le même ordre des sommets correspondants",
     "dans l'ordre alphabétique",
     "dans un ordre quelconque",
-    "par ordre de taille",
-    "dans le même ordre des sommets correspondants"
+    "par ordre de taille"
    ]
   },
   {
@@ -7748,10 +7615,10 @@
    "sourcePage": 48,
    "source": "authored",
    "options": [
-    "les diagonales",
     "les longueurs des côtés correspondants",
+    "les aires",
     "les angles",
-    "les aires"
+    "les diagonales"
    ]
   },
   {
@@ -7774,10 +7641,10 @@
    "sourcePage": 48,
    "source": "authored",
    "options": [
-    "de même aire",
-    "égaux",
+    "semblables",
     "non semblables",
-    "semblables"
+    "égaux",
+    "de même aire"
    ]
   },
   {
@@ -7791,9 +7658,9 @@
    "source": "authored",
    "options": [
     "les mesures des angles",
-    "les périmètres",
+    "les longueurs",
     "les aires",
-    "les longueurs"
+    "les périmètres"
    ]
   },
   {
@@ -7806,10 +7673,10 @@
    "sourcePage": 48,
    "source": "authored",
    "options": [
-    "k³",
     "k",
     "k²",
-    "1/k"
+    "1/k",
+    "k³"
    ]
   },
   {
@@ -7844,8 +7711,8 @@
    "sourcePage": 49,
    "source": "authored",
    "options": [
-    "k",
     "k^2",
+    "k",
     "2k"
    ]
   },
@@ -7860,8 +7727,8 @@
    "source": "authored",
    "options": [
     "semblables de rapport 2",
-    "non semblables",
-    "semblables de rapport 1/2"
+    "semblables de rapport 1/2",
+    "non semblables"
    ]
   },
   {
@@ -7874,9 +7741,9 @@
    "source": "authored",
    "options": [
     "leurs angles homologues ont la même mesure et les longueurs de leurs côtés homologues sont proportionnelles",
+    "leurs périmètres sont égaux",
     "leurs aires sont égales",
-    "ils ont seulement le même nombre de côtés",
-    "leurs périmètres sont égaux"
+    "ils ont seulement le même nombre de côtés"
    ],
    "id": "g|prep-3|math|fr|9#13"
   },
@@ -7909,8 +7776,8 @@
    "sourcePage": 48,
    "source": "authored",
    "options": [
-    "≅ (choix 2)",
     "~ (choix 1)",
+    "≅ (choix 2)",
     "= (choix 3)",
     "⊥ (choix 4)"
    ],
@@ -7935,10 +7802,10 @@
    "sourcePage": 48,
    "source": "authored",
    "options": [
-    "les mesures des angles homologues",
     "les longueurs des côtés homologues",
+    "les aires des deux polygones",
     "les périmètres des deux polygones",
-    "les aires des deux polygones"
+    "les mesures des angles homologues"
    ],
    "id": "g|prep-3|math|fr|9#18"
   },
@@ -7961,8 +7828,8 @@
    "sourcePage": 48,
    "source": "authored",
    "options": [
-    "l'égalité de mesure de leurs angles homologues",
     "l'égalité de leurs aires",
+    "l'égalité de mesure de leurs angles homologues",
     "la proportionnalité des longueurs de leurs côtés homologues",
     "la vérification simultanée des deux conditions de similitude"
    ],
@@ -7984,10 +7851,10 @@
    "format": "mcq",
    "prompt": "Deux polygones semblables, le rapport entre les longueurs de deux côtés correspondants est de 2 : 3 et le périmètre du plus petit polygone est de 34 cm. Quel est le périmètre du plus grand polygone ?",
    "options": [
-    "68 cm",
-    "34 cm",
     "17 cm",
-    "51 cm"
+    "34 cm",
+    "51 cm",
+    "68 cm"
    ],
    "answer": "51 cm",
    "generated": true,
@@ -8044,10 +7911,10 @@
    "sourcePage": 55,
    "source": "authored",
    "options": [
-    "deux côtés et l'angle compris",
+    "deux angles respectivement de même mesure (AA)",
     "trois côtés proportionnels",
-    "un angle et un côté",
-    "deux angles respectivement de même mesure (AA)"
+    "deux côtés et l'angle compris",
+    "un angle et un côté"
    ]
   },
   {
@@ -8071,9 +7938,9 @@
    "source": "authored",
    "options": [
     "AB/DE = BC/EF = AC/DF",
-    "les angles sont différents",
+    "AB/EF = BC/DE",
     "AB = DE",
-    "AB/EF = BC/DE"
+    "les angles sont différents"
    ]
   },
   {
@@ -8086,10 +7953,10 @@
    "sourcePage": 55,
    "source": "authored",
    "options": [
-    "différents",
-    "supplémentaires",
+    "de même mesure",
     "complémentaires",
-    "de même mesure"
+    "supplémentaires",
+    "différents"
    ]
   },
   {
@@ -8102,10 +7969,10 @@
    "sourcePage": 55,
    "source": "authored",
    "options": [
-    "au cube du rapport",
     "au rapport de similitude",
+    "au carré du rapport de similitude",
     "à l'inverse du rapport",
-    "au carré du rapport de similitude"
+    "au cube du rapport"
    ]
   },
   {
@@ -8128,10 +7995,10 @@
    "sourcePage": 55,
    "source": "authored",
    "options": [
-    "la symétrie axiale",
     "la similitude des triangles",
+    "le théorème de Pythagore",
     "le calcul des aires",
-    "le théorème de Pythagore"
+    "la symétrie axiale"
    ]
   },
   {
@@ -8144,10 +8011,10 @@
    "sourcePage": 55,
    "source": "authored",
    "options": [
-    "rectangles",
     "semblables",
-    "quelconques",
-    "isométriques"
+    "isométriques",
+    "rectangles",
+    "quelconques"
    ]
   },
   {
@@ -8182,9 +8049,9 @@
    "sourcePage": 56,
    "source": "authored",
    "options": [
-    "1/3",
     "3",
-    "9"
+    "9",
+    "1/3"
    ]
   },
   {
@@ -8197,9 +8064,9 @@
    "sourcePage": 56,
    "source": "authored",
    "options": [
-    "d'aires égales",
     "semblables",
-    "isométriques"
+    "isométriques",
+    "d'aires égales"
    ]
   },
   {
@@ -8221,10 +8088,10 @@
    "sourcePage": 55,
    "source": "authored",
    "options": [
-    "l'égalité de deux côtés seulement sans les angles",
-    "l'égalité des périmètres des deux triangles",
+    "l'égalité de deux angles du premier triangle avec deux angles du second triangle",
     "l'égalité des aires des deux triangles",
-    "l'égalité de deux angles du premier triangle avec deux angles du second triangle"
+    "l'égalité des périmètres des deux triangles",
+    "l'égalité de deux côtés seulement sans les angles"
    ],
    "id": "g|prep-3|math|fr|10#14"
   },
@@ -8247,10 +8114,10 @@
    "sourcePage": 56,
    "source": "authored",
    "options": [
-    "toujours égal à un",
+    "égal au rapport de similitude",
     "égal à zéro",
-    "non déterminé",
-    "égal au rapport de similitude"
+    "toujours égal à un",
+    "non déterminé"
    ],
    "id": "g|prep-3|math|fr|10#16"
   },
@@ -8273,10 +8140,10 @@
    "sourcePage": 55,
    "source": "authored",
    "options": [
-    "F",
-    "A",
     "E",
-    "D"
+    "D",
+    "F",
+    "A"
    ],
    "id": "g|prep-3|math|fr|10#18"
   },
@@ -8289,10 +8156,10 @@
    "sourcePage": 56,
    "source": "authored",
    "options": [
-    "n'a aucun lien avec le rapport de similitude",
     "est égal au rapport des longueurs des côtés homologues",
+    "est égal au carré du rapport de similitude",
     "est égal à zéro",
-    "est égal au carré du rapport de similitude"
+    "n'a aucun lien avec le rapport de similitude"
    ],
    "id": "g|prep-3|math|fr|10#19"
   },
@@ -8302,10 +8169,10 @@
    "format": "mcq",
    "prompt": "Quel cas de similitude de deux triangles correspond à l'énoncé suivant : « Si un angle d'un triangle a la même mesure qu'un angle d'un autre triangle et que les longueurs des côtés qui contiennent ces angles sont proportionnelles, alors les deux triangles sont semblables » ?",
    "options": [
+    "Le premier cas : deux angles de même mesure",
     "Le deuxième cas : trois côtés proportionnels",
     "Le troisième cas : deux côtés et l'angle compris",
-    "Le cas particulier des triangles rectangles",
-    "Le premier cas : deux angles de même mesure"
+    "Le cas particulier des triangles rectangles"
    ],
    "answer": "Le troisième cas : deux côtés et l'angle compris",
    "generated": true,
@@ -8318,10 +8185,10 @@
    "format": "mcq",
    "prompt": "Si deux triangles sont semblables, alors leurs angles homologues sont :",
    "options": [
+    "de même mesure",
     "complémentaires",
     "supplémentaires",
-    "proportionnels",
-    "de même mesure"
+    "proportionnels"
    ],
    "answer": "de même mesure",
    "generated": true,
@@ -8348,10 +8215,10 @@
    "sourcePage": 62,
    "source": "authored",
    "options": [
+    "agrandit ou réduit une figure selon un rapport donné",
     "conserve les longueurs",
     "translate la figure",
-    "fait tourner la figure",
-    "agrandit ou réduit une figure selon un rapport donné"
+    "fait tourner la figure"
    ]
   },
   {
@@ -8374,9 +8241,9 @@
    "sourcePage": 62,
    "source": "authored",
    "options": [
+    "semblables",
     "isométriques",
     "de même aire",
-    "semblables",
     "symétriques"
    ]
   },
@@ -8390,10 +8257,10 @@
    "sourcePage": 62,
    "source": "authored",
    "options": [
-    "changent",
-    "sont divisées par le rapport",
+    "restent inchangées",
     "doublent",
-    "restent inchangées"
+    "sont divisées par le rapport",
+    "changent"
    ]
   },
   {
@@ -8406,10 +8273,10 @@
    "sourcePage": 62,
    "source": "authored",
    "options": [
-    "1,5",
     "2,5",
-    "36",
-    "0,4"
+    "1,5",
+    "0,4",
+    "36"
    ]
   },
   {
@@ -8422,10 +8289,10 @@
    "sourcePage": 62,
    "source": "authored",
    "options": [
+    "un agrandissement",
     "une réduction",
     "une translation",
-    "une symétrie",
-    "un agrandissement"
+    "une symétrie"
    ]
   },
   {
@@ -8448,10 +8315,10 @@
    "sourcePage": 62,
    "source": "authored",
    "options": [
-    "deux fois plus courts",
-    "quatre fois plus longs",
     "deux fois plus longs",
-    "égaux"
+    "deux fois plus courts",
+    "égaux",
+    "quatre fois plus longs"
    ]
   },
   {
@@ -8486,8 +8353,8 @@
    "sourcePage": 63,
    "source": "authored",
    "options": [
-    "8 cm",
     "15 cm",
+    "8 cm",
     "5/3 cm"
    ]
   },
@@ -8502,8 +8369,8 @@
    "source": "authored",
    "options": [
     "compris entre 0 et 1",
-    "égal à 1",
-    "supérieur à 1"
+    "supérieur à 1",
+    "égal à 1"
    ]
   },
   {
@@ -8535,8 +8402,8 @@
    "sourcePage": 62,
    "source": "authored",
    "options": [
-    "selon un rapport variable au hasard",
     "selon un rapport constant",
+    "selon un rapport variable au hasard",
     "sans aucun rapport",
     "d'une quantité constante ajoutée à chaque côté"
    ],
@@ -8551,10 +8418,10 @@
    "sourcePage": 62,
    "source": "authored",
    "options": [
-    "égal à zéro",
+    "supérieur à 1",
     "inférieur à 1 et supérieur à 0",
     "égal à 1",
-    "supérieur à 1"
+    "égal à zéro"
    ],
    "id": "g|prep-3|math|fr|11#16"
   },
@@ -8587,10 +8454,10 @@
    "sourcePage": 62,
    "source": "authored",
    "options": [
-    "se déplace d'une quantité égale au rapport d'homothétie",
     "est sa propre image",
+    "se déplace vers un autre point",
     "disparaît de la figure",
-    "se déplace vers un autre point"
+    "se déplace d'une quantité égale au rapport d'homothétie"
    ],
    "id": "g|prep-3|math|fr|11#19"
   },
@@ -8613,10 +8480,10 @@
    "sourcePage": 62,
    "source": "authored",
    "options": [
-    "fractionnaire négatif",
-    "nul",
+    "positif",
     "négatif",
-    "positif"
+    "nul",
+    "fractionnaire négatif"
    ],
    "id": "g|prep-3|math|fr|11#21"
   },
@@ -8640,10 +8507,10 @@
    "sourcePage": 68,
    "source": "authored",
    "options": [
-    "côté opposé / côté adjacent",
-    "hypoténuse / côté opposé",
+    "côté opposé / hypoténuse",
     "côté adjacent / hypoténuse",
-    "côté opposé / hypoténuse"
+    "côté opposé / côté adjacent",
+    "hypoténuse / côté opposé"
    ]
   },
   {
@@ -8656,9 +8523,9 @@
    "sourcePage": 68,
    "source": "authored",
    "options": [
+    "côté adjacent / hypoténuse",
     "côté opposé / hypoténuse",
     "côté opposé / côté adjacent",
-    "côté adjacent / hypoténuse",
     "hypoténuse / côté adjacent"
    ]
   },
@@ -8672,10 +8539,10 @@
    "sourcePage": 68,
    "source": "authored",
    "options": [
-    "hypoténuse / côté opposé",
+    "côté opposé / côté adjacent",
     "côté adjacent / côté opposé",
-    "côté opposé / hypoténuse",
-    "côté opposé / côté adjacent"
+    "hypoténuse / côté opposé",
+    "côté opposé / hypoténuse"
    ]
   },
   {
@@ -8698,9 +8565,9 @@
    "sourcePage": 68,
    "source": "authored",
    "options": [
-    "deux hypoténuses",
-    "deux angles",
     "deux côtés d'un triangle rectangle",
+    "deux angles",
+    "deux hypoténuses",
     "deux aires"
    ]
   },
@@ -8715,9 +8582,9 @@
    "source": "authored",
    "options": [
     "opposé à l'angle droit",
+    "adjacent à l'angle droit",
     "le plus court",
-    "opposé à l'angle aigu",
-    "adjacent à l'angle droit"
+    "opposé à l'angle aigu"
    ]
   },
   {
@@ -8740,10 +8607,10 @@
    "sourcePage": 68,
    "source": "authored",
    "options": [
-    "calculer les aires des polygones",
     "calculer les longueurs des côtés d'un triangle rectangle",
-    "résoudre des équations exponentielles",
-    "trouver les pentes des droites"
+    "calculer les aires des polygones",
+    "trouver les pentes des droites",
+    "résoudre des équations exponentielles"
    ]
   },
   {
@@ -8778,9 +8645,9 @@
    "sourcePage": 69,
    "source": "authored",
    "options": [
-    "AC ÷ AB",
+    "AC ÷ BC",
     "AB ÷ BC",
-    "AC ÷ BC"
+    "AC ÷ AB"
    ]
   },
   {
@@ -8793,9 +8660,9 @@
    "sourcePage": 69,
    "source": "authored",
    "options": [
-    "5/3",
     "3/4",
-    "4/3"
+    "4/3",
+    "5/3"
    ]
   },
   {
@@ -8847,10 +8714,10 @@
    "sourcePage": 68,
    "source": "authored",
    "options": [
-    "3/4",
+    "3/5",
     "5/3",
     "4/5",
-    "3/5"
+    "3/4"
    ],
    "id": "g|prep-3|math|fr|12#17"
   },
@@ -8863,9 +8730,9 @@
    "sourcePage": 68,
    "source": "authored",
    "options": [
+    "4/5",
     "5/4",
     "3/5",
-    "4/5",
     "3/4"
    ],
    "id": "g|prep-3|math|fr|12#18"
@@ -8879,10 +8746,10 @@
    "sourcePage": 68,
    "source": "authored",
    "options": [
-    "4/5",
-    "3/5",
+    "3/4",
     "4/3",
-    "3/4"
+    "3/5",
+    "4/5"
    ],
    "id": "g|prep-3|math|fr|12#19"
   },
@@ -8912,9 +8779,9 @@
    "format": "mcq",
    "prompt": "Si sin θ = 1/2 et cos θ = √3/2 , quelle est la valeur de tg θ ?",
    "options": [
-    "1/√3",
     "1",
     "√3/2",
+    "1/√3",
     "2/√3"
    ],
    "answer": "1/√3",
@@ -8928,10 +8795,10 @@
    "format": "mcq",
    "prompt": "Si A et B sont les mesures de deux angles complémentaires et sin A = 12/13 , quelle est la valeur de cos B ?",
    "options": [
-    "5/12",
+    "12/13",
     "5/13",
-    "13/12",
-    "12/13"
+    "5/12",
+    "13/12"
    ],
    "answer": "12/13",
    "generated": true,
@@ -8944,10 +8811,10 @@
    "format": "mcq",
    "prompt": "ABC est un triangle rectangle en B , si 26 AB = 10 AC , quelle est la valeur de tg C ?",
    "options": [
-    "5/12",
     "12/5",
-    "5/13",
-    "12/13"
+    "5/12",
+    "12/13",
+    "5/13"
    ],
    "answer": "5/12",
    "generated": true,
@@ -8964,10 +8831,10 @@
    "sourcePage": 74,
    "source": "authored",
    "options": [
+    "1/2",
     "√3/2",
     "√2/2",
-    "1",
-    "1/2"
+    "1"
    ]
   },
   {
@@ -8981,9 +8848,9 @@
    "source": "authored",
    "options": [
     "1/2",
-    "0",
     "√3/2",
-    "√2/2"
+    "√2/2",
+    "0"
    ]
   },
   {
@@ -8996,10 +8863,10 @@
    "sourcePage": 74,
    "source": "authored",
    "options": [
-    "1/2",
-    "√3/3",
     "1",
-    "√3"
+    "1/2",
+    "√3",
+    "√3/3"
    ]
   },
   {
@@ -9022,9 +8889,9 @@
    "sourcePage": 74,
    "source": "authored",
    "options": [
+    "√2 cm",
     "4 cm",
     "1 cm",
-    "√2 cm",
     "√3 cm"
    ]
   },
@@ -9038,10 +8905,10 @@
    "sourcePage": 74,
    "source": "authored",
    "options": [
-    "40√3 m",
-    "80 m",
     "40 m",
-    "20 m"
+    "20 m",
+    "80 m",
+    "40√3 m"
    ]
   },
   {
@@ -9064,10 +8931,10 @@
    "sourcePage": 74,
    "source": "authored",
    "options": [
-    "1/2",
     "√3/2",
-    "1",
-    "√2/2"
+    "1/2",
+    "√2/2",
+    "1"
    ]
   },
   {
@@ -9102,8 +8969,8 @@
    "sourcePage": 75,
    "source": "authored",
    "options": [
-    "√3",
     "√3/3",
+    "√3",
     "1/2"
    ]
   },
@@ -9117,9 +8984,9 @@
    "sourcePage": 75,
    "source": "authored",
    "options": [
-    "√2",
+    "√2/2",
     "1/2",
-    "√2/2"
+    "√2"
    ]
   },
   {
@@ -9133,8 +9000,8 @@
    "options": [
     "(90 ; 60 ; 30) et (90 ; 45 ; 45)",
     "(90 ; 50 ; 40) et (90 ; 30 ; 30)",
-    "(90 ; 70 ; 20)",
-    "(60 ; 60 ; 60)"
+    "(60 ; 60 ; 60)",
+    "(90 ; 70 ; 20)"
    ],
    "id": "g|prep-3|math|fr|13#13"
   },
@@ -9157,10 +9024,10 @@
    "sourcePage": 74,
    "source": "authored",
    "options": [
-    "1/2",
     "1",
-    "0",
-    "√3"
+    "1/2",
+    "√3",
+    "0"
    ],
    "id": "g|prep-3|math|fr|13#15"
   },
@@ -9183,10 +9050,10 @@
    "sourcePage": 74,
    "source": "authored",
    "options": [
-    "la règle graduée",
     "la calculatrice",
-    "le compas",
-    "le rapporteur seulement"
+    "la règle graduée",
+    "le rapporteur seulement",
+    "le compas"
    ],
    "id": "g|prep-3|math|fr|13#17"
   },
@@ -9210,9 +9077,9 @@
    "source": "authored",
    "options": [
     "de même longueur",
-    "sans relation entre leurs longueurs",
+    "l'un le double de l'autre",
     "de même longueur que l'hypoténuse",
-    "l'un le double de l'autre"
+    "sans relation entre leurs longueurs"
    ],
    "id": "g|prep-3|math|fr|13#19"
   },
@@ -9222,10 +9089,10 @@
    "format": "mcq",
    "prompt": "Si sin 40° = cos y , où y est la mesure d'un angle aigu , quelle est la valeur de y ?",
    "options": [
-    "50°",
     "30°",
-    "60°",
-    "40°"
+    "40°",
+    "50°",
+    "60°"
    ],
    "answer": "50°",
    "generated": true,
@@ -9238,10 +9105,10 @@
    "format": "mcq",
    "prompt": "Quelle est la valeur de (sin 30°)² + (cos 30°)² ?",
    "options": [
-    "cos 60°",
-    "sin 45°",
     "sin 60°",
-    "tg 45°"
+    "sin 45°",
+    "tg 45°",
+    "cos 60°"
    ],
    "answer": "tg 45°",
    "generated": true,
@@ -9254,9 +9121,9 @@
    "format": "mcq",
    "prompt": "Si ABC est un triangle isocèle rectangle en C , quelle est la valeur de tg B ?",
    "options": [
-    "1/2",
     "1",
     "2",
+    "1/2",
     "1/√3"
    ],
    "answer": "1",
@@ -9272,8 +9139,8 @@
    "options": [
     "65°",
     "70°",
-    "30°",
-    "40°"
+    "40°",
+    "30°"
    ],
    "answer": "65°",
    "generated": true,
@@ -9286,10 +9153,10 @@
    "format": "mcq",
    "prompt": "Si θ est un angle aigu et sin (θ − 10°) = 1/√2 , quelle est la valeur de θ ?",
    "options": [
-    "55°",
     "65°",
-    "35°",
-    "45°"
+    "55°",
+    "45°",
+    "35°"
    ],
    "answer": "55°",
    "generated": true,
@@ -9303,9 +9170,9 @@
    "prompt": "Si sin 4θ = √3/2 , où 4θ est un angle aigu , quelle est la valeur de θ ?",
    "options": [
     "15°",
-    "60°",
+    "30°",
     "45°",
-    "30°"
+    "60°"
    ],
    "answer": "15°",
    "generated": true,
@@ -9322,10 +9189,10 @@
    "sourcePage": 80,
    "source": "authored",
    "options": [
-    "des pentes dont le produit est -1",
-    "pas de pente",
     "des pentes égales",
-    "des pentes opposées"
+    "des pentes dont le produit est -1",
+    "des pentes opposées",
+    "pas de pente"
    ]
   },
   {
@@ -9338,10 +9205,10 @@
    "sourcePage": 80,
    "source": "authored",
    "options": [
-    "des pentes positives",
     "le produit de leurs pentes égal à -1",
+    "des pentes égales",
     "des pentes nulles",
-    "des pentes égales"
+    "des pentes positives"
    ]
   },
   {
@@ -9364,10 +9231,10 @@
    "sourcePage": 80,
    "source": "authored",
    "options": [
-    "(x2 + x1) / (y2 + y3)",
     "(y2 - y1) / (x2 - x1)",
     "(x2 - x1) / (y2 - y1)",
-    "(y1 + y2) / (x1 + x2)"
+    "(y1 + y2) / (x1 + x2)",
+    "(x2 + x1) / (y2 + y3)"
    ]
   },
   {
@@ -9380,10 +9247,10 @@
    "sourcePage": 80,
    "source": "authored",
    "options": [
-    "1",
     "0",
-    "non définie",
-    "-3"
+    "1",
+    "-3",
+    "non définie"
    ]
   },
   {
@@ -9396,10 +9263,10 @@
    "sourcePage": 80,
    "source": "authored",
    "options": [
+    "non définie",
     "0",
     "1",
-    "-3",
-    "non définie"
+    "-3"
    ]
   },
   {
@@ -9412,10 +9279,10 @@
    "sourcePage": 80,
    "source": "authored",
    "options": [
-    "perpendiculaires",
-    "confondues",
     "parallèles",
-    "sécantes non perpendiculaires"
+    "perpendiculaires",
+    "sécantes non perpendiculaires",
+    "confondues"
    ]
   },
   {
@@ -9428,10 +9295,10 @@
    "sourcePage": 80,
    "source": "authored",
    "options": [
-    "horizontales",
     "perpendiculaires",
+    "parallèles",
     "sécantes non perpendiculaires",
-    "parallèles"
+    "horizontales"
    ]
   },
   {
@@ -9467,8 +9334,8 @@
    "source": "authored",
    "options": [
     "3",
-    "2",
-    "1/3"
+    "1/3",
+    "2"
    ]
   },
   {
@@ -9481,9 +9348,9 @@
    "sourcePage": 81,
    "source": "authored",
    "options": [
-    "confondues",
+    "perpendiculaires",
     "parallèles",
-    "perpendiculaires"
+    "confondues"
    ]
   },
   {
@@ -9515,10 +9382,10 @@
    "sourcePage": 80,
    "source": "authored",
    "options": [
-    "non définie",
-    "-1 (négatif)",
     "zéro",
-    "1 (choix 3)"
+    "non définie",
+    "1 (choix 3)",
+    "-1 (négatif)"
    ],
    "id": "g|prep-3|math|fr|14#15"
   },
@@ -9531,10 +9398,10 @@
    "sourcePage": 80,
    "source": "authored",
    "options": [
-    "-1 (négatif)",
     "non définie",
+    "zéro",
     "1 (choix 3)",
-    "zéro"
+    "-1 (négatif)"
    ],
    "id": "g|prep-3|math|fr|14#16"
   },
@@ -9557,10 +9424,10 @@
    "sourcePage": 82,
    "source": "authored",
    "options": [
-    "dont l'une est toujours nulle",
+    "égales",
     "dont le produit vaut -1",
-    "dont l'une est toujours non définie",
-    "égales"
+    "dont l'une est toujours nulle",
+    "dont l'une est toujours non définie"
    ],
    "id": "g|prep-3|math|fr|14#18"
   },
@@ -9573,10 +9440,10 @@
    "sourcePage": 82,
    "source": "authored",
    "options": [
-    "non défini",
-    "0",
+    "-1 (négatif)",
     "1 (choix 2)",
-    "-1 (négatif)"
+    "0",
+    "non défini"
    ],
    "id": "g|prep-3|math|fr|14#19"
   },
@@ -9599,10 +9466,10 @@
    "sourcePage": 80,
    "source": "authored",
    "options": [
-    "nul",
     "aigu",
+    "obtus",
     "droit",
-    "obtus"
+    "nul"
    ],
    "id": "g|prep-3|math|fr|14#21"
   },
@@ -9613,9 +9480,9 @@
    "prompt": "Si AB // CD et que la pente de AB = −2/3 , quelle est la pente de CD ?",
    "options": [
     "2/3",
-    "moins 3/2",
     "3/2",
-    "moins 2/3"
+    "moins 2/3",
+    "moins 3/2"
    ],
    "answer": "moins 2/3",
    "generated": true,
@@ -9628,9 +9495,9 @@
    "format": "mcq",
    "prompt": "Quelle est la pente de la droite perpendiculaire à la droite passant par les deux points (6 ; 3) et (−2 ; −4) ?",
    "options": [
-    "moins 8/7",
     "moins 7/8",
     "7/8",
+    "moins 8/7",
     "8/7"
    ],
    "answer": "moins 8/7",
@@ -9662,8 +9529,8 @@
    "options": [
     "0",
     "1",
-    "Indéfinie",
-    "moins 1"
+    "moins 1",
+    "Indéfinie"
    ],
    "answer": "Indéfinie",
    "generated": true,
@@ -9680,10 +9547,10 @@
    "sourcePage": 86,
    "source": "authored",
    "options": [
-    "y = b x + m",
-    "x = m y + b",
     "y = m x + b",
-    "y = x + m b"
+    "y = x + m b",
+    "y = b x + m",
+    "x = m y + b"
    ]
   },
   {
@@ -9696,10 +9563,10 @@
    "sourcePage": 86,
    "source": "authored",
    "options": [
-    "y = 40 000 x - 800 2",
+    "y = 40 000 x + 800 000",
     "y = 800 000 x + 40 000",
-    "y = 800 000 - x",
-    "y = 40 000 x + 800 000"
+    "y = 40 000 x - 800 2",
+    "y = 800 000 - x"
    ]
   },
   {
@@ -9722,10 +9589,10 @@
    "sourcePage": 86,
    "source": "authored",
    "options": [
-    "-2/5",
-    "-3/4",
+    "2/3",
     "3/2",
-    "2/3"
+    "-2/5",
+    "-3/4"
    ]
   },
   {
@@ -9738,10 +9605,10 @@
    "sourcePage": 86,
    "source": "authored",
    "options": [
-    "y = m x + b",
-    "y = b",
     "y = m x",
-    "x = a"
+    "y = m x + b",
+    "x = a",
+    "y = b"
    ]
   },
   {
@@ -9755,9 +9622,9 @@
    "source": "authored",
    "options": [
     "linéaire",
+    "exponentielle",
     "quadratique",
-    "inverse",
-    "exponentielle"
+    "inverse"
    ]
   },
   {
@@ -9781,9 +9648,9 @@
    "source": "authored",
    "options": [
     "y = 40 - x/15",
-    "y = 40 - 15x",
     "y = 15x + 40",
-    "y = 15 - 40x"
+    "y = 15 - 40x",
+    "y = 40 - 15x"
    ]
   },
   {
@@ -9818,9 +9685,9 @@
    "sourcePage": 87,
    "source": "authored",
    "options": [
-    "y = 2x + 5",
     "y = 2x - 3",
-    "y = -3x + 2"
+    "y = -3x + 2",
+    "y = 2x + 5"
    ]
   },
   {
@@ -9857,10 +9724,10 @@
    "sourcePage": 86,
    "source": "authored",
    "options": [
-    "y = 3x - 2 (choix 4)",
     "y = 2x - 3 (négatif)",
     "y = -3x + 2 (négatif)",
-    "y = 2x + 3 (positif)"
+    "y = 2x + 3 (positif)",
+    "y = 3x - 2 (choix 4)"
    ],
    "id": "g|prep-3|math|fr|15#14"
   },
@@ -9883,10 +9750,10 @@
    "sourcePage": 87,
    "source": "authored",
    "options": [
-    "y = 1",
     "y = 0",
+    "x = 0",
     "y = x",
-    "x = 0"
+    "y = 1"
    ],
    "id": "g|prep-3|math|fr|15#16"
   },
@@ -9899,9 +9766,9 @@
    "sourcePage": 87,
    "source": "authored",
    "options": [
+    "x = 0",
     "y = 0",
     "x = y",
-    "x = 0",
     "x = 1"
    ],
    "id": "g|prep-3|math|fr|15#17"
@@ -9971,10 +9838,10 @@
    "sourcePage": 86,
    "source": "authored",
    "options": [
-    "0",
-    "non définie",
     "5 (choix 1)",
-    "-5 (négatif)"
+    "0",
+    "-5 (négatif)",
+    "non définie"
    ],
    "id": "g|prep-3|math|fr|15#23"
   },
@@ -9999,9 +9866,9 @@
    "source": "authored",
    "options": [
     "2/3",
-    "-3",
+    "3/2",
     "-2/5",
-    "3/2"
+    "-3"
    ]
   },
   {
@@ -10040,10 +9907,10 @@
    "sourcePage": 93,
    "source": "authored",
    "options": [
-    "0,5",
     "0,6",
+    "0,8",
     "1,2",
-    "0,8"
+    "0,5"
    ]
   },
   {
@@ -10072,10 +9939,10 @@
    "sourcePage": 93,
    "source": "authored",
    "options": [
-    "1",
-    "0",
     "2 BC / AC",
-    "BC / AC"
+    "BC / AC",
+    "1",
+    "0"
    ]
   },
   {
@@ -10104,10 +9971,10 @@
    "sourcePage": 93,
    "source": "authored",
    "options": [
-    "perpendiculaires",
-    "parallèles",
+    "proportionnels",
     "égaux",
-    "proportionnels"
+    "perpendiculaires",
+    "parallèles"
    ]
   },
   {
@@ -10142,9 +10009,9 @@
    "sourcePage": 93,
    "source": "authored",
    "options": [
+    "(-3 ; 9)",
     "(-1 ; 9)",
-    "(9 ; -3)",
-    "(-3 ; 9)"
+    "(9 ; -3)"
    ]
   },
   {
@@ -10171,10 +10038,10 @@
    "sourcePage": 93,
    "source": "authored",
    "options": [
-    "−1/2 (négatif)",
     "1",
+    "1/2 (choix 2)",
     "2",
-    "1/2 (choix 2)"
+    "−1/2 (négatif)"
    ],
    "id": "g|prep-3|math|fr|16#13"
   },
@@ -10187,10 +10054,10 @@
    "sourcePage": 93,
    "source": "authored",
    "options": [
-    "3/2",
+    "1/3",
     "2",
     "2/3",
-    "1/3"
+    "3/2"
    ],
    "id": "g|prep-3|math|fr|16#14"
   },
@@ -10242,8 +10109,8 @@
    "options": [
     "30°",
     "45°",
-    "75°",
-    "60°"
+    "60°",
+    "75°"
    ],
    "answer": "60°",
    "generated": true,
@@ -10256,10 +10123,10 @@
    "format": "mcq",
    "prompt": "Quel est le rapport d'homothétie de centre l'origine O qui transforme le point P(−3 ; 6) en point P'(−2 ; 4) ?",
    "options": [
+    "1/3",
     "2",
     "2/3",
-    "3/2",
-    "1/3"
+    "3/2"
    ],
    "answer": "2/3",
    "generated": true,
@@ -10302,10 +10169,10 @@
    "format": "mcq",
    "prompt": "Lequel de ce qui suit n'est pas une mesure de dispersion ?",
    "options": [
-    "L'écart-type",
     "L'étendue",
+    "L'écart interquartile",
     "La médiane",
-    "L'écart interquartile"
+    "L'écart-type"
    ],
    "answer": "La médiane",
    "generated": true,
@@ -10320,8 +10187,8 @@
    "options": [
     "12",
     "15",
-    "15 000",
-    "12 000"
+    "12 000",
+    "15 000"
    ],
    "answer": "12",
    "generated": true,
@@ -10334,10 +10201,10 @@
    "format": "mcq",
    "prompt": "Si l'écart interquartile est 8,5 et que le quartile inférieur est 29 , quel est la valeur du quartile supérieur ?",
    "options": [
-    "41,5",
-    "21,5",
     "12",
-    "37,5"
+    "21,5",
+    "37,5",
+    "41,5"
    ],
    "answer": "37,5",
    "generated": true,
@@ -10351,9 +10218,9 @@
    "prompt": "Si Σ(X - X̄)^2 = 36 pour un ensemble de 9 valeurs , quelle est la valeur de σ ?",
    "options": [
     "16",
-    "2",
+    "8",
     "4",
-    "8"
+    "2"
    ],
    "answer": "2",
    "generated": true,
@@ -10366,10 +10233,10 @@
    "format": "mcq",
    "prompt": "Quel est l'écart-type des valeurs 8 ; 8 ; 8 ; 8 ; 8 ?",
    "options": [
-    "16",
+    "0",
     "4",
     "8",
-    "0"
+    "16"
    ],
    "answer": "0",
    "generated": true,
@@ -10383,9 +10250,9 @@
    "prompt": "Dans le diagramme à tige et à feuilles : tige 35 avec les feuilles 2 ; 3 ; tige 36 avec les feuilles 4 ; 6 ; 7 ; 8 ; tige m avec les feuilles 8 ; 9 ; 9 ; tige 38 avec les feuilles 0 ; 1 ; 5 ; tige 39 avec les feuilles 4 ; k ( la clé : 36 | 4 signifie 36,4 ) . Si l'étendue est 4,6 , quelle est la valeur de k + m ?",
    "options": [
     "8",
-    "37,8",
+    "37",
     "45",
-    "37"
+    "37,8"
    ],
    "answer": "45",
    "generated": true,
@@ -10398,10 +10265,10 @@
    "format": "mcq",
    "prompt": "Si l'étendue de l'ensemble de valeurs 55 ; 61 ; 56 ; 59 ; a ; 54 est égale à 9 , lequel de ce qui suit pourrait être une valeur de a ?",
    "options": [
-    "52",
-    "62",
     "64",
-    "56"
+    "62",
+    "56",
+    "52"
    ],
    "answer": "52",
    "generated": true,
@@ -10504,9 +10371,9 @@
    "format": "mcq",
    "prompt": "Quel est l'écart-type de cinq nombres pairs consécutifs ?",
    "options": [
-    "√7",
-    "√6",
     "√5",
+    "√6",
+    "√7",
     "√8"
    ],
    "answer": "√8",
@@ -10520,8 +10387,8 @@
    "format": "mcq",
    "prompt": "Si l'écart-type de l'ensemble de données 7X ; 4X ; 5X ; 6X ; 3X où X est un entier positif est égal à 4√2 , quelle est la valeur de X ?",
    "options": [
-    "2",
     "1",
+    "2",
     "3",
     "4"
    ],
@@ -10536,10 +10403,10 @@
    "format": "mcq",
    "prompt": "Si l'écart-type de sept nombres positifs consécutifs est égal à √k ÷ 3 , quelle est la valeur de k ?",
    "options": [
+    "14",
     "21",
     "36",
-    "42",
-    "14"
+    "42"
    ],
    "answer": "36",
    "generated": true,
@@ -10574,10 +10441,10 @@
    "format": "mcq",
    "prompt": "D'après le diagramme à tige et à feuilles : tige 26 avec les feuilles 1 ; 4 ; tige 27 avec les feuilles 4 ; 6 ; 7 ; tige 28 avec les feuilles 7 ; 8 ; 9 ; tige 29 avec les feuilles 2 ; 3 ( la clé : 27 | 6 signifie 27,6 ) , quelle est la valeur de l'étendue ?",
    "options": [
-    "3,2",
     "3,6",
-    "3",
-    "3,4"
+    "3,4",
+    "3,2",
+    "3"
    ],
    "answer": "3,2",
    "generated": true,
@@ -10590,10 +10457,10 @@
    "format": "mcq",
    "prompt": "Si l'étendue des valeurs 7 - 3k ; 7 + 6k ; 7 - k ; 7 + k est égale à 18 , où k est un entier positif , quelle est la valeur de k ?",
    "options": [
-    "3",
-    "4",
+    "1",
     "2",
-    "1"
+    "3",
+    "4"
    ],
    "answer": "2",
    "generated": true,
@@ -10607,8 +10474,8 @@
    "prompt": "Quel est l'écart-type de cinq entiers consécutifs dont le plus petit est 3 ?",
    "options": [
     "√3",
-    "4",
     "√2",
+    "4",
     "1"
    ],
    "answer": "√2",
@@ -10622,10 +10489,10 @@
    "format": "mcq",
    "prompt": "Lequel des ensembles de valeurs suivants a le plus grand écart-type ?",
    "options": [
-    "6 ; 5 ; 4 ; 3",
-    "16 ; 20 ; 6 ; 2",
+    "10 ; 7 ; 9 ; 8",
     "5 ; 5 ; 5 ; 5",
-    "10 ; 7 ; 9 ; 8"
+    "6 ; 5 ; 4 ; 3",
+    "16 ; 20 ; 6 ; 2"
    ],
    "answer": "16 ; 20 ; 6 ; 2",
    "generated": true,
@@ -10734,9 +10601,9 @@
    "sourcePage": 105,
    "source": "authored",
    "options": [
-    "45",
+    "38",
     "33",
-    "38"
+    "45"
    ]
   },
   {
@@ -10749,8 +10616,8 @@
    "sourcePage": 105,
    "source": "authored",
    "options": [
-    "16",
     "4",
+    "16",
     "256"
    ]
   },
@@ -10764,9 +10631,9 @@
    "sourcePage": 105,
    "source": "authored",
    "options": [
-    "19",
     "17",
-    "12"
+    "12",
+    "19"
    ]
   },
   {
@@ -10805,25 +10672,15 @@
    "source": "printed"
   },
   {
-   "id": "g|prep-3|math|fr|18#20",
-   "lessonId": "g|prep-3|math|fr|18",
-   "format": "open",
-   "prompt": "Complète : Si Σ(X - X̄)^2 = 60 et n = 12 , alors l'écart-type est égal à ............",
-   "answer": "σ = √(60 ÷ 12) = √5 ≈ 2,24",
-   "generated": true,
-   "sourcePage": 105,
-   "source": "printed"
-  },
-  {
    "id": "g|prep-3|math|fr|19#1",
    "lessonId": "g|prep-3|math|fr|19",
    "format": "mcq",
    "prompt": "Quelle est l'équation de l'axe de symétrie de la fonction quadratique f , où f(X) = (X - 3)^2 + 1 ?",
    "options": [
     "X = 1",
-    "Y = 3",
     "Y = 1",
-    "X = 3"
+    "X = 3",
+    "Y = 3"
    ],
    "answer": "X = 3",
    "generated": true,
@@ -10836,10 +10693,10 @@
    "format": "mcq",
    "prompt": "Quelle est l'image du point (-3 ; 6) par une homothétie de centre l'origine et de rapport 3 ?",
    "options": [
-    "(-9 ; 18)",
     "(-1 ; 2)",
+    "(-9 ; 6)",
     "(-3 ; 2)",
-    "(-9 ; 6)"
+    "(-9 ; 18)"
    ],
    "answer": "(-9 ; 18)",
    "generated": true,
@@ -10853,9 +10710,9 @@
    "prompt": "Quel est l'ensemble des zéros réels de la fonction f , où f(X) = (X^2 - 4) ÷ (X^2 - 5X + 6) ?",
    "options": [
     "{2 ; 3}",
+    "{-2 ; 2}",
     "{-2}",
-    "{3}",
-    "{-2 ; 2}"
+    "{3}"
    ],
    "answer": "{-2}",
    "generated": true,
@@ -10868,10 +10725,10 @@
    "format": "mcq",
    "prompt": "Quelle est la forme standard de l'équation de la droite dont l'angle d'inclinaison mesure 45° et dont l'ordonnée à l'origine est 3 ?",
    "options": [
+    "X - Y = -3",
     "X + Y = -1",
     "X - Y = 5",
-    "X + Y = 6",
-    "X - Y = -3"
+    "X + Y = 6"
    ],
    "answer": "X - Y = -3",
    "generated": true,
@@ -10884,10 +10741,10 @@
    "format": "mcq",
    "prompt": "Si 2 sin θ = tg θ , où θ est la mesure d'un angle aigu , quelle est la valeur de θ ?",
    "options": [
-    "45°",
     "60°",
-    "15°",
-    "30°"
+    "45°",
+    "30°",
+    "15°"
    ],
    "answer": "60°",
    "generated": true,
@@ -10900,10 +10757,10 @@
    "format": "mcq",
    "prompt": "Quelle est la pente de la droite perpendiculaire à la droite dont l'équation est X = 3Y + 1 ?",
    "options": [
-    "5",
     "-3",
-    "1/5",
-    "-1/3"
+    "5",
+    "-1/3",
+    "1/5"
    ],
    "answer": "-3",
    "generated": true,
@@ -10916,10 +10773,10 @@
    "format": "mcq",
    "prompt": "Quel est l'écart interquartile des données représentées par le diagramme à tige et à feuilles : tige 3 avec les feuilles 1 ; 2 ; 3 ; tige 4 avec les feuilles 5 ; 5 ; 7 ; 8 ; tige 5 avec les feuilles 1 ; 3 ; 4 ; tige 6 avec la feuille 7 ( la clé : 3 | 1 signifie 3,1 ) ?",
    "options": [
-    "4,7",
-    "2",
+    "36",
     "3,8",
-    "36"
+    "4,7",
+    "2"
    ],
    "answer": "2",
    "generated": true,
@@ -11008,8 +10865,8 @@
    "sourcePage": 107,
    "source": "authored",
    "options": [
-    "(4 ; -5)",
     "(4 ; -10)",
+    "(4 ; -5)",
     "(1 ; -2,5)"
    ]
   },
@@ -11023,9 +10880,9 @@
    "sourcePage": 107,
    "source": "authored",
    "options": [
-    "1/3",
     "-1/2",
-    "2"
+    "2",
+    "1/3"
    ]
   },
   {
@@ -11038,9 +10895,9 @@
    "sourcePage": 107,
    "source": "authored",
    "options": [
-    "X = -2",
+    "X = -4",
     "X = -5",
-    "X = -4"
+    "X = -2"
    ]
   }
  ],
@@ -11048,102 +10905,102 @@
   {
    "lessonId": "g|prep-3|math|fr|0",
    "title": "1-1 Powers of Powers",
-   "count": 112
+   "count": 127
   },
   {
    "lessonId": "g|prep-3|math|fr|1",
    "title": "1-2 Exponential Equations",
-   "count": 111
+   "count": 129
   },
   {
    "lessonId": "g|prep-3|math|fr|2",
    "title": "Unit One Assessment",
-   "count": 12
+   "count": 18
   },
   {
    "lessonId": "g|prep-3|math|fr|3",
    "title": "2-1 Quadratic Function",
-   "count": 107
+   "count": 122
   },
   {
    "lessonId": "g|prep-3|math|fr|4",
    "title": "2-2 Set of Real Zeros of Polynomial Functions",
-   "count": 21
+   "count": 29
   },
   {
    "lessonId": "g|prep-3|math|fr|5",
    "title": "2-3 Rational Algebraic Functions",
-   "count": 19
+   "count": 32
   },
   {
    "lessonId": "g|prep-3|math|fr|6",
    "title": "2-4 Common Domain and Equivalent Rational Algebraic Functions",
-   "count": 17
+   "count": 25
   },
   {
    "lessonId": "g|prep-3|math|fr|7",
    "title": "2-5 Operations on Rational Algebraic Fractions",
-   "count": 22
+   "count": 34
   },
   {
    "lessonId": "g|prep-3|math|fr|8",
    "title": "Unit Two Assessment",
-   "count": 13
+   "count": 20
   },
   {
    "lessonId": "g|prep-3|math|fr|9",
    "title": "3-1 Similarity of Polygons",
-   "count": 19
+   "count": 26
   },
   {
    "lessonId": "g|prep-3|math|fr|10",
    "title": "3-2 Similarity of Triangles",
-   "count": 19
+   "count": 22
   },
   {
    "lessonId": "g|prep-3|math|fr|11",
    "title": "3-3 Dilation",
-   "count": 20
+   "count": 22
   },
   {
    "lessonId": "g|prep-3|math|fr|12",
    "title": "3-4 Trigonometric Ratios of an Acute Angle",
-   "count": 22
+   "count": 24
   },
   {
    "lessonId": "g|prep-3|math|fr|13",
    "title": "3-5 Trigonometric Ratios of Some Special Angles",
-   "count": 23
+   "count": 25
   },
   {
    "lessonId": "g|prep-3|math|fr|14",
    "title": "3-6 The Relation between the Slopes of Two Parallel and Perpendicular Straight Lines",
-   "count": 23
+   "count": 25
   },
   {
    "lessonId": "g|prep-3|math|fr|15",
    "title": "3-7 Equation of the Straight Line",
-   "count": 22
+   "count": 24
   },
   {
    "lessonId": "g|prep-3|math|fr|16",
    "title": "Unit Three Assessment",
-   "count": 17
+   "count": 21
   },
   {
    "lessonId": "g|prep-3|math|fr|17",
    "title": "4-1 Measures of Dispersion",
-   "count": 10
+   "count": 23
   },
   {
    "lessonId": "g|prep-3|math|fr|18",
    "title": "Unit Four Assessment",
-   "count": 10
+   "count": 19
   },
   {
    "lessonId": "g|prep-3|math|fr|19",
    "title": "Final Assessment",
-   "count": 10
+   "count": 17
   }
  ],
  "lessons": [

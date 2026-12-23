@@ -49,9 +49,9 @@
    "format": "mcq",
    "prompt": "كان سقراط يعلم تلاميذه عن طريق .....",
    "options": [
+    "التلقين",
     "الحفظ",
-    "المناقشة والإقناع",
-    "التلقين"
+    "المناقشة والإقناع"
    ],
    "answer": "المناقشة والإقناع",
    "generated": true,
@@ -64,9 +64,9 @@
    "format": "mcq",
    "prompt": "الذي لُقّب بالمعلم الثاني هو ..............",
    "options": [
-    "الفارابي",
     "أرسطو",
-    "أفالطون"
+    "أفالطون",
+    "الفارابي"
    ],
    "answer": "الفارابي",
    "generated": true,
@@ -94,9 +94,9 @@
    "format": "mcq",
    "prompt": "موضوع علم المنطق .....",
    "options": [
-    "التصورات والتصديقات",
     "التصورات",
-    "التصديقات"
+    "التصديقات",
+    "التصورات والتصديقات"
    ],
    "answer": "التصورات والتصديقات",
    "generated": true,
@@ -116,12 +116,13 @@
   {
    "id": "a|sec-1|mantiq|any|1#10",
    "lessonId": "a|sec-1|mantiq|any|1",
-   "format": "blank",
+   "format": "open",
    "prompt": "ظهر السفسطائيون في القرن الخامس قبل الميلاد في أثينا، وذهبوا إلى ______.",
    "answer": "استحالة وجود مقياس ثابت للحق، وأن الحق أمر نسبي يتغير باختلاف الأشخاص",
    "generated": true,
    "sourcePage": 14,
-   "source": "printed"
+   "source": "printed",
+   "answerNote": " مراجعة ٢٣ ديسمبر: إجابة نصية طويلة — اتحولت لسؤال مقالي بدل إكمال لأن الطالب مش هيقدر يكتبها بنفس النص."
   },
   {
    "id": "a|sec-1|mantiq|any|1#11",
@@ -239,8 +240,8 @@
    "format": "mcq",
    "prompt": "العلم عند المناطقة هو مطلق ......",
    "options": [
-    "الإدراك",
     "التخيل",
+    "الإدراك",
     "الشعور"
    ],
    "answer": "الإدراك",
@@ -269,9 +270,9 @@
    "format": "mcq",
    "prompt": "النسبة الكلامية عند الحكماء هي ........",
    "options": [
-    "أجزاء وشرائط",
     "أجزاء",
-    "شروط"
+    "شروط",
+    "أجزاء وشرائط"
    ],
    "answer": "شروط",
    "generated": true,
@@ -284,9 +285,9 @@
    "format": "mcq",
    "prompt": "التصديق بسيط عند .......",
    "options": [
+    "الرازي",
     "الحكماء",
-    "المتكلمين",
-    "الرازي"
+    "المتكلمين"
    ],
    "answer": "الحكماء",
    "generated": true,
@@ -299,9 +300,9 @@
    "format": "mcq",
    "prompt": "ما يتوقف الحكم فيه على فكر ونظر يسمى......",
    "options": [
+    "تصورًا نظريًّا",
     "تصديقًا نظريًّا",
-    "تصديقًا ضروريًّا",
-    "تصورًا نظريًّا"
+    "تصديقًا ضروريًّا"
    ],
    "answer": "تصديقًا نظريًّا",
    "generated": true,
@@ -427,7 +428,9 @@
    "generated": true,
    "sourcePage": 28,
    "source": "printed",
-   "options": []
+   "options": [],
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (28) برّه نطاق درسه (22-23) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|3#2",
@@ -436,13 +439,15 @@
    "prompt": "دلالة الضحك على السرور دلالة لفظية ......",
    "options": [
     "عقلية",
-    "طبيعية",
-    "وضعية"
+    "وضعية",
+    "طبيعية"
    ],
    "answer": "طبيعية",
    "generated": true,
    "sourcePage": 28,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (28) برّه نطاق درسه (22-23) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|3#3",
@@ -456,7 +461,9 @@
    "answer": "صواب",
    "generated": true,
    "sourcePage": 28,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (28) برّه نطاق درسه (22-23) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|3#4",
@@ -470,7 +477,9 @@
    "answer": "خطأ",
    "generated": true,
    "sourcePage": 28,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (28) برّه نطاق درسه (22-23) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|3#5",
@@ -481,7 +490,9 @@
    "generated": true,
    "sourcePage": 28,
    "source": "printed",
-   "options": []
+   "options": [],
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (28) برّه نطاق درسه (22-23) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|3#6",
@@ -492,7 +503,9 @@
    "generated": true,
    "sourcePage": 28,
    "source": "printed",
-   "options": []
+   "options": [],
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (28) برّه نطاق درسه (22-23) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|4#1",
@@ -503,7 +516,9 @@
    "generated": true,
    "sourcePage": 28,
    "source": "printed",
-   "options": []
+   "options": [],
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (28) برّه نطاق درسه (24-25) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|4#2",
@@ -514,7 +529,9 @@
    "generated": true,
    "sourcePage": 28,
    "source": "printed",
-   "options": []
+   "options": [],
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (28) برّه نطاق درسه (24-25) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|4#3",
@@ -525,7 +542,9 @@
    "generated": true,
    "sourcePage": 28,
    "source": "printed",
-   "options": []
+   "options": [],
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (28) برّه نطاق درسه (24-25) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|4#4",
@@ -533,14 +552,16 @@
    "format": "mcq",
    "prompt": "دلالة اللفظ على تمام المعنى الذي وُضع له دلالة ......",
    "options": [
-    "مطابقة",
     "التزام",
-    "تضمن"
+    "تضمن",
+    "مطابقة"
    ],
    "answer": "مطابقة",
    "generated": true,
    "sourcePage": 28,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (28) برّه نطاق درسه (24-25) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|4#5",
@@ -548,14 +569,16 @@
    "format": "mcq",
    "prompt": "دلالة الأسد على الحيوان المفترس دلالة لفظية ......",
    "options": [
-    "وضعية",
     "طبيعية",
+    "وضعية",
     "عقلية"
    ],
    "answer": "وضعية",
    "generated": true,
    "sourcePage": 28,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (28) برّه نطاق درسه (24-25) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|4#6",
@@ -565,7 +588,9 @@
    "answer": "مطابقية",
    "generated": true,
    "sourcePage": 28,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (28) برّه نطاق درسه (24-25) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|4#7",
@@ -576,7 +601,9 @@
    "generated": true,
    "sourcePage": 28,
    "source": "printed",
-   "options": []
+   "options": [],
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (28) برّه نطاق درسه (24-25) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|4#8",
@@ -590,7 +617,9 @@
    "answer": "خطأ",
    "generated": true,
    "sourcePage": 28,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (28) برّه نطاق درسه (24-25) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|4#9",
@@ -604,7 +633,9 @@
    "answer": "صواب",
    "generated": true,
    "sourcePage": 28,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (28) برّه نطاق درسه (24-25) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|4#10",
@@ -618,7 +649,9 @@
    "answer": "صواب",
    "generated": true,
    "sourcePage": 28,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (28) برّه نطاق درسه (24-25) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|4#11",
@@ -632,7 +665,9 @@
    "answer": "خطأ",
    "generated": true,
    "sourcePage": 28,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (28) برّه نطاق درسه (24-25) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|4#12",
@@ -643,7 +678,9 @@
    "generated": true,
    "sourcePage": 28,
    "source": "printed",
-   "options": []
+   "options": [],
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (28) برّه نطاق درسه (24-25) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|4#13",
@@ -654,7 +691,9 @@
    "generated": true,
    "sourcePage": 28,
    "source": "printed",
-   "options": []
+   "options": [],
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (28) برّه نطاق درسه (24-25) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|4#14",
@@ -664,7 +703,9 @@
    "answer": "المطابقية",
    "generated": true,
    "sourcePage": 28,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (28) برّه نطاق درسه (24-25) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|4#15",
@@ -674,7 +715,9 @@
    "answer": "التضمنية",
    "generated": true,
    "sourcePage": 28,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (28) برّه نطاق درسه (24-25) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|4#16",
@@ -685,7 +728,9 @@
    "generated": true,
    "sourcePage": 28,
    "source": "printed",
-   "options": []
+   "options": [],
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (28) برّه نطاق درسه (24-25) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|5#1",
@@ -713,9 +758,9 @@
    "format": "mcq",
    "prompt": "من أقسام اللزوم باعتبار المحل: اللازم ......",
    "options": [
-    "في الذهن والخارج",
     "البي",
-    "غير البي"
+    "غير البي",
+    "في الذهن والخارج"
    ],
    "answer": "في الذهن والخارج",
    "generated": true,
@@ -728,9 +773,9 @@
    "format": "mcq",
    "prompt": "اللازم غير البي بالمعنى الأعم هو الذي يظهر اللزوم فيه بعد تصور ......",
    "options": [
-    "اللازم والملزوم",
     "الملزوم وحده",
-    "اللازم وحده"
+    "اللازم وحده",
+    "اللازم والملزوم"
    ],
    "answer": "اللازم والملزوم",
    "generated": true,
@@ -796,7 +841,9 @@
    "generated": true,
    "sourcePage": 38,
    "source": "printed",
-   "options": []
+   "options": [],
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (38) برّه نطاق درسه (30-31) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|6#2",
@@ -804,14 +851,16 @@
    "format": "mcq",
    "prompt": "المحكوم به والمحكوم عليه مجموعهما هو اللفظ .....",
    "options": [
-    "المركَّب",
+    "المهمل",
     "المفرد",
-    "المهمل"
+    "المركَّب"
    ],
    "answer": "المركَّب",
    "generated": true,
    "sourcePage": 38,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (38) برّه نطاق درسه (30-31) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|6#3",
@@ -825,7 +874,9 @@
    "answer": "صواب",
    "generated": true,
    "sourcePage": 38,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (38) برّه نطاق درسه (30-31) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|6#4",
@@ -839,7 +890,9 @@
    "answer": "خطأ",
    "generated": true,
    "sourcePage": 38,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (38) برّه نطاق درسه (30-31) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|7#1",
@@ -849,7 +902,9 @@
    "answer": "الكلي: ما لا يمنع تصوره من وقوع الشركة فيه، مثل: (إنسان) فإنه بالنظر إلى مفهومه يصدق على كل فرد من أفراد الإنسان. والجزئي: عكسه، وهو ما يمنع تصوره من وقوع الشركة فيه، مثل: (علي) علمًا على شخص، فإنه لا يصدق على كثيرين لأن لكل واحد من المسمَّين به مشخِّصات تعيّنه.",
    "generated": true,
    "sourcePage": 38,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (38) برّه نطاق درسه (32-34) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|7#2",
@@ -859,7 +914,9 @@
    "answer": "أولًا: ما لم يوجد منه شيء، كالعنقاء. وثانيًا: ما وُجد منه واحد فقط، وهو قسمان: ما يستحيل وجود غيره كواجب الوجود سبحانه، وما يمكن وجود غيره كالشمس. وثالثًا: ما وُجد منه أفراد، وهو قسمان: متناهية كأسد، وغير متناهية ككمالات الله تعالى.",
    "generated": true,
    "sourcePage": 38,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (38) برّه نطاق درسه (32-34) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|7#3",
@@ -867,14 +924,16 @@
    "format": "mcq",
    "prompt": "ما صدق على كثيرين هو .....",
    "options": [
-    "كلاهما",
     "الكلي",
-    "الجزئي"
+    "الجزئي",
+    "كلاهما"
    ],
    "answer": "الكلي",
    "generated": true,
    "sourcePage": 38,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (38) برّه نطاق درسه (32-34) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|7#4",
@@ -884,7 +943,9 @@
    "answer": "كلي؛ لأنه يصدق على كثيرين.",
    "generated": true,
    "sourcePage": 38,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (38) برّه نطاق درسه (32-34) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|7#5",
@@ -894,7 +955,9 @@
    "answer": "كلي؛ لأنه يصدق على كثيرين.",
    "generated": true,
    "sourcePage": 38,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (38) برّه نطاق درسه (32-34) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|7#6",
@@ -904,7 +967,9 @@
    "answer": "جزئي؛ لأنه علم على شخص بعينه لا يصدق على غيره.",
    "generated": true,
    "sourcePage": 38,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (38) برّه نطاق درسه (32-34) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|7#7",
@@ -914,7 +979,9 @@
    "answer": "كلي لا يوجد منه شيء في الخارج.",
    "generated": true,
    "sourcePage": 38,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (38) برّه نطاق درسه (32-34) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|7#8",
@@ -924,7 +991,9 @@
    "answer": "كلي يوجد منه أفراد متناهية.",
    "generated": true,
    "sourcePage": 38,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (38) برّه نطاق درسه (32-34) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|7#9",
@@ -934,7 +1003,9 @@
    "answer": "اجتماع النقيضين، وشريك الباري.",
    "generated": true,
    "sourcePage": 38,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (38) برّه نطاق درسه (32-34) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|7#10",
@@ -944,7 +1015,9 @@
    "answer": "أسد.",
    "generated": true,
    "sourcePage": 38,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (38) برّه نطاق درسه (32-34) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|8#1",
@@ -953,8 +1026,8 @@
    "prompt": "العريض هو ما كان ..... جزءًا من الماهية.",
    "options": [
     "مندرجا في",
-    "كلاها",
-    "خارجًا عن"
+    "خارجًا عن",
+    "كلاها"
    ],
    "answer": "خارجًا عن",
    "generated": true,
@@ -1038,7 +1111,9 @@
    "generated": true,
    "sourcePage": 50,
    "source": "printed",
-   "options": []
+   "options": [],
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (39-42) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|9#2",
@@ -1048,7 +1123,9 @@
    "answer": "الجنس: هو كلي صادق على كثيرين مختلفين بالحقيقة في جواب (ما هو؟). ومثاله (حيوان): فإنه يصدق على الإنسان والفرس والجمل، وإذا سُئل عن الإنسان والفرس والجمل: ما هو؟ كان الجواب: هو حيوان. و(صادق على كثيرين) يخرج الجزئي، و(مختلفين بالحقيقة) يخرج النوع، و(في جواب ما هو) يخرج العرض العام.",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (39-42) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|9#3",
@@ -1058,7 +1135,9 @@
    "answer": "إذا كان الكلي تمام الماهية سُمّي نوعًا، كالفرس فإنه يساوي (حيوان صاهل). وإذا كان جزء الماهية فإما أن يكون مساويًا لها فيسمى فصلًا ك(صاهل)، وإما أعم منها فيسمى جنسًا ك(حيوان). وإذا كان خارجًا عنها فإما أن يختص فيسمى خاصة ك(ضاحك)، وإما أن يعم فيسمى عرضًا عامًّا ك(ماش).",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (39-42) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|9#4",
@@ -1072,7 +1151,9 @@
    "answer": "خطأ",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (39-42) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|9#5",
@@ -1086,7 +1167,9 @@
    "answer": "صواب",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (39-42) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|9#6",
@@ -1096,7 +1179,9 @@
    "answer": "لأن النوع صادق على كثيرين متفقين في الحقيقة لا مختلفين فيها.",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (39-42) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|9#7",
@@ -1106,7 +1191,9 @@
    "answer": "لأن العرض العام لا يقال في الجواب كما هو اصطلاح المناطقة.",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (39-42) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|9#8",
@@ -1116,7 +1203,9 @@
    "answer": "ما لا جنس تحته وفوقه أجناس",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (39-42) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|9#9",
@@ -1126,7 +1215,9 @@
    "answer": "جنس قريب للإنسان.",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (39-42) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|9#10",
@@ -1134,14 +1225,16 @@
    "format": "mcq",
    "prompt": "ما لا جنس تحته وفوقه أجناس هو الجنس .....",
    "options": [
+    "القريب",
     "البعيد",
-    "المتوسط",
-    "القريب"
+    "المتوسط"
    ],
    "answer": "القريب",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (39-42) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|9#11",
@@ -1151,7 +1244,9 @@
    "answer": "حيوان بالنسبة للإنسان.",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (39-42) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|9#12",
@@ -1161,7 +1256,9 @@
    "answer": "جوهر بالنسبة للإنسان.",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (39-42) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|9#13",
@@ -1171,7 +1268,9 @@
    "answer": "نامٍ بالنسبة للإنسان.",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (39-42) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|10#1",
@@ -1181,7 +1280,9 @@
    "answer": "الفصل: جزء الماهية الصادق عليها في جواب (أي شيء هو في ذاته؟)، مثل (الصاهل) للفرس. وهو قسمان: قريب، وهو ما يميّز الشيء عما يشاركه في جنسه القريب، نحو (ناطق) للإنسان؛ وبعيد، وهو ما يميّز الشيء عما يشاركه في جنسه البعيد، نحو (حساس) للإنسان في (الإنسان نامٍ حساس).",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (43-45) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|10#2",
@@ -1191,7 +1292,9 @@
    "answer": "(حساس) هنا فصل بعيد؛ لأنه وقع في جواب (أي شيء هو في ذاته؟)، وميّز الإنسان عمن يشاركه في جنسه البعيد وهو (نامٍ) كالنبات. ولو وقعت في جواب (ما هو؟) كانت جنسًا.",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (43-45) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|10#3",
@@ -1205,7 +1308,9 @@
    "answer": "خطأ",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (43-45) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|10#4",
@@ -1219,7 +1324,9 @@
    "answer": "صواب",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (43-45) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|10#5",
@@ -1229,7 +1336,9 @@
    "answer": "لأن النوع تمام الماهية لا جزءها.",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (43-45) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|10#6",
@@ -1239,7 +1348,9 @@
    "answer": "فصل بعيد.",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (43-45) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|10#7",
@@ -1247,14 +1358,16 @@
    "format": "mcq",
    "prompt": "ينقسم الفصل إلى فصل .....",
    "options": [
-    "قريب وبعيد",
+    "قريب ووسيط",
     "بعيد ووسيط",
-    "قريب ووسيط"
+    "قريب وبعيد"
    ],
    "answer": "قريب وبعيد",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (43-45) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|10#8",
@@ -1262,14 +1375,16 @@
    "format": "mcq",
    "prompt": "جزء الماهية الصادق عليها في جواب (أي شيء هو في ذاته) هو .....",
    "options": [
+    "الفصل",
     "النوع",
-    "العرض العام",
-    "الفصل"
+    "العرض العام"
    ],
    "answer": "الفصل",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (43-45) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|10#9",
@@ -1279,7 +1394,9 @@
    "answer": "ناطق بالنسبة للإنسان.",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (43-45) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|10#10",
@@ -1289,7 +1406,9 @@
    "answer": "حساس بالنسبة للإنسان.",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (43-45) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|10#11",
@@ -1299,7 +1418,9 @@
    "answer": "القريب",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (43-45) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|10#12",
@@ -1309,7 +1430,9 @@
    "answer": "البعيد",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (43-45) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|11#1",
@@ -1319,7 +1442,9 @@
    "answer": "النوع الحقيقي: ما صدق على كثيرين متفقين في الحقيقة في جواب (ما هو؟)، فنوعيته بالنظر إلى نفس حقيقته، ك(إنسان). والنوع الإضافي: ما صدق في جواب (ما هو؟) على كثيرين مندرجين تحت جنس، فنوعيته بالإضافة إلى ما فوقه، ك(حيوان) فهو نوع للفرس وجنس للإنسان.",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (46-47) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|11#2",
@@ -1329,7 +1454,9 @@
    "answer": "لأن الجنس يقال على كثيرين مختلفين بالحقيقة.",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (46-47) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|11#3",
@@ -1344,7 +1471,9 @@
    "answer": "نوعًا",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (46-47) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|11#4",
@@ -1354,7 +1483,9 @@
    "answer": "إنسان.",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (46-47) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|11#5",
@@ -1364,7 +1495,9 @@
    "answer": "حيوان؛ فهو نوع بالنسبة للفرس وجنس بالنسبة للإنسان.",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (46-47) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|11#6",
@@ -1374,7 +1507,9 @@
    "answer": "(ما هو؟)",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (46-47) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|11#7",
@@ -1384,7 +1519,9 @@
    "answer": "تحت",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (46-47) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|12#1",
@@ -1398,7 +1535,9 @@
    "answer": "صواب",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (48-48) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|12#2",
@@ -1408,7 +1547,9 @@
    "answer": "خاصة.",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (48-48) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|12#3",
@@ -1418,7 +1559,9 @@
    "answer": "لازمة",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (48-48) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|12#4",
@@ -1428,7 +1571,9 @@
    "answer": "مفارقة",
    "generated": true,
    "sourcePage": 50,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (50) برّه نطاق درسه (48-48) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|13#1",
@@ -1466,9 +1611,9 @@
    "format": "mcq",
    "prompt": "الكلي الخارج عن الماهية الصادق عليها وعلى غيرها هو .....",
    "options": [
-    "العرض العام",
+    "الفصل",
     "النوع",
-    "الفصل"
+    "العرض العام"
    ],
    "answer": "العرض العام",
    "generated": true,
@@ -1661,7 +1806,9 @@
    "answer": "الكل: الحكم على المجموع من حيث هو مجموع، وليس الحكم على الجميع، مثل: (كل أزهري يتحمل مسئولية الدعوة الإسلامية إلى العالم) فالمراد مجموعهم لا جميعهم. والكلية: الحكم على جميع الأفراد، مثل: كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ، و(كل إنسان حيوان).",
    "generated": true,
    "sourcePage": 64,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (64) برّه نطاق درسه (59-60) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|15#2",
@@ -1671,7 +1818,9 @@
    "answer": "الجزء: ما تركَّب منه ومن غيره الكل، مثل: السقف بالنسبة للبيت، والخشب بالنسبة للباب. والجزئية: الحكم على بعض الأفراد، مثل: (بعض الحيوان صاهل).",
    "generated": true,
    "sourcePage": 64,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (64) برّه نطاق درسه (59-60) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|15#3",
@@ -1681,7 +1830,9 @@
    "answer": "منهم من يرى أنه من باب الكل الذي هو الحكم على المجموع، والراجح أنه من باب الكلية؛ لأن العبارة - وهي (كل ذلك لم يكن) - تفيد نفي كل من النسيان والقصر، ولا تفيد نفي الجمع بين النسيان والقصر.",
    "generated": true,
    "sourcePage": 64,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (64) برّه نطاق درسه (59-60) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|15#4",
@@ -1691,7 +1842,9 @@
    "answer": "الكلية",
    "generated": true,
    "sourcePage": 64,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (64) برّه نطاق درسه (59-60) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|15#5",
@@ -1705,7 +1858,9 @@
    "answer": "صواب",
    "generated": true,
    "sourcePage": 64,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (64) برّه نطاق درسه (59-60) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|15#6",
@@ -1719,7 +1874,9 @@
    "answer": "صواب",
    "generated": true,
    "sourcePage": 64,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (64) برّه نطاق درسه (59-60) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|15#7",
@@ -1733,7 +1890,9 @@
    "answer": "صواب",
    "generated": true,
    "sourcePage": 64,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (64) برّه نطاق درسه (59-60) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|15#8",
@@ -1743,7 +1902,9 @@
    "answer": "(كل أزهري يتحمل مسئولية الدعوة الإسلامية إلى العالم).",
    "generated": true,
    "sourcePage": 64,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (64) برّه نطاق درسه (59-60) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|15#9",
@@ -1753,7 +1914,9 @@
    "answer": "كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ، و(كل إنسان حيوان).",
    "generated": true,
    "sourcePage": 64,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (64) برّه نطاق درسه (59-60) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|15#10",
@@ -1763,7 +1926,9 @@
    "answer": "السقف بالنسبة للبيت.",
    "generated": true,
    "sourcePage": 64,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (64) برّه نطاق درسه (59-60) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|15#11",
@@ -1773,7 +1938,9 @@
    "answer": "(بعض الحيوان صاهل).",
    "generated": true,
    "sourcePage": 64,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (64) برّه نطاق درسه (59-60) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|15#12",
@@ -1783,7 +1950,9 @@
    "answer": "الحكم على المجموع من حيث هو مجموع",
    "generated": true,
    "sourcePage": 64,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (64) برّه نطاق درسه (59-60) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|15#13",
@@ -1793,7 +1962,9 @@
    "answer": "الحكم على جميع الأفراد",
    "generated": true,
    "sourcePage": 64,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (64) برّه نطاق درسه (59-60) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|15#14",
@@ -1803,7 +1974,9 @@
    "answer": "ما تركَّب منه ومن غيره الكل",
    "generated": true,
    "sourcePage": 64,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (64) برّه نطاق درسه (59-60) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|15#15",
@@ -1813,7 +1986,9 @@
    "answer": "الحكم على بعض الأفراد",
    "generated": true,
    "sourcePage": 64,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (64) برّه نطاق درسه (59-60) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|16#1",
@@ -1941,7 +2116,9 @@
    "answer": "التعريف: بيان المعرَّف بما يميزه. والمعرفات هي مقاصد التصورات، كما أن مبادئ التصورات هي الكليات الخمس. وأقسام المعرِّف إجمالًا ثلاثة: التعريف بالحد، والتعريف بالرسم، والتعريف اللفظي.",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#2",
@@ -1951,7 +2128,9 @@
    "answer": "التعريف بالحد يكون بذكر ذاتيات الشيء المعرَّف. فالحد التام: تعريف بالجنس القريب والفصل القريب بشرط تقديم الجنس على الفصل، مثل تعريف الفرس بأنه (حيوان صاهل). والحد الناقص: ما كان بالفصل القريب فقط، مثل تعريف الفرس بأنه (صاهل)، أو بالجنس البعيد مع الفصل القريب، مثل تعريف الفرس بأنه (جسم صاهل).",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#3",
@@ -1961,7 +2140,9 @@
    "answer": "المشهور عند المناطقة أن التعريف اللفظي يكون بتبديل اللفظ بمرادفه الأشهر، مثل تعريف الليث بالأسد، وبالمثال، وبالشرح. وألحقه المحققون بالرسم الناقص لأنه لا يفيد حقيقة المعرَّف ولا ذاتياته، وإنما يبدّل اللفظ بغيره.",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#4",
@@ -1971,7 +2152,9 @@
    "answer": "من أمثلته: تعريف الليث بالأسد (تبديل اللفظ بمرادفه الأشهر)، وتعريف الاسم بمحمد (بالمثال)، والتعريف بالشرح. وأرجعها المحققون إلى الرسم لأنها لا تشتمل على ذاتيات المعرَّف، فهي كالرسم الناقص الذي يذكر عرضيات.",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#5",
@@ -1981,7 +2164,9 @@
    "answer": "الرسم قسمان: تام وناقص. فالرسم التام: ما كان بالجنس القريب والخاصة، مثل تعريف الإنسان بأنه (حيوان ضاحك). والرسم الناقص: ما كان بالخاصة فقط، مثل تعريف الإنسان بأنه (ضاحك)، أو بالخاصة والجنس البعيد، مثل تعريف الإنسان بأنه (جسم ضاحك).",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#6",
@@ -1995,7 +2180,9 @@
    "answer": "صواب",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#7",
@@ -2009,7 +2196,9 @@
    "answer": "خطأ",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#8",
@@ -2023,7 +2212,9 @@
    "answer": "خطأ",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#9",
@@ -2032,13 +2223,15 @@
    "prompt": "المعرِّفات هي .....",
    "options": [
     "مقاصد التصورات",
-    "مبادئ التصورات",
-    "مقاصد التصديقات"
+    "مقاصد التصديقات",
+    "مبادئ التصورات"
    ],
    "answer": "مقاصد التصورات",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#10",
@@ -2046,14 +2239,16 @@
    "format": "mcq",
    "prompt": "التعريف بذكر عرضيات الشيء المعرَّف هو تعريف ب .....",
    "options": [
-    "الرسم",
     "الحد",
+    "الرسم",
     "اللفظ"
    ],
    "answer": "الرسم",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#11",
@@ -2062,13 +2257,15 @@
    "prompt": "تعريف الإنسان بأنه الماشي الضاحك هو تعريف بالعرض العام مع .....",
    "options": [
     "الخاصة",
-    "النوع",
-    "الفصل"
+    "الفصل",
+    "النوع"
    ],
    "answer": "الخاصة",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#12",
@@ -2076,14 +2273,16 @@
    "format": "mcq",
    "prompt": "المحققون من المناطقة أحلقوا التعريف اللفظي ب .....",
    "options": [
-    "الحد الناقص",
     "الرسم التام",
-    "الرسم الناقص"
+    "الرسم الناقص",
+    "الحد الناقص"
    ],
    "answer": "الرسم الناقص",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#13",
@@ -2093,7 +2292,9 @@
    "answer": "تعريف الإنسان بأنه (حيوان ضاحك).",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#14",
@@ -2103,7 +2304,9 @@
    "answer": "تعريف الفرس بأنه (صاهل).",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#15",
@@ -2113,7 +2316,9 @@
    "answer": "تعريف الإنسان بأنه (الناطق الضاحك).",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#16",
@@ -2123,7 +2328,9 @@
    "answer": "تعريف الإنسان بأنه (الماشي الضاحك).",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#17",
@@ -2133,7 +2340,9 @@
    "answer": "تعريف الليث بالأسد.",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#18",
@@ -2143,7 +2352,9 @@
    "answer": "الحد",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#19",
@@ -2153,7 +2364,9 @@
    "answer": "الرسم",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#20",
@@ -2163,7 +2376,9 @@
    "answer": "اللفظ",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#21",
@@ -2173,7 +2388,9 @@
    "answer": "القريب",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#22",
@@ -2183,7 +2400,9 @@
    "answer": "الفصل القريب",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#23",
@@ -2193,7 +2412,9 @@
    "answer": "الجنس",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#24",
@@ -2203,7 +2424,9 @@
    "answer": "الفصل",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|17#25",
@@ -2213,7 +2436,9 @@
    "answer": "بالرسم الناقص",
    "generated": true,
    "sourcePage": 72,
-   "source": "printed"
+   "source": "printed",
+   "needsHumanReview": true,
+   "reviewNote": "مراجعة ٢٣ ديسمبر: صفحة السؤال (72) برّه نطاق درسه (65-67) وفي نطاق درس تاني — محتاج يتظبط من الكتاب."
   },
   {
    "id": "a|sec-1|mantiq|any|18#1",
@@ -2535,8 +2760,8 @@
    "format": "mcq",
    "prompt": "الكتاب من إعداد:",
    "options": [
-    "مجمع اللغة العربية",
     "لجنة تطوير المناهج بالأزهر الشريف",
+    "مجمع اللغة العربية",
     "وزارة التربية والتعليم"
    ],
    "answer": "لجنة تطوير المناهج بالأزهر الشريف",
@@ -2551,8 +2776,8 @@
    "prompt": "مذهب الناظم الأخضري الفقهي:",
    "options": [
     "المالكي",
-    "الحنفي",
-    "الشافعي"
+    "الشافعي",
+    "الحنفي"
    ],
    "answer": "المالكي",
    "generated": true,
@@ -2569,92 +2794,92 @@
   {
    "lessonId": "a|sec-1|mantiq|any|1",
    "title": "نشأة علم المنطق وتعريفه وفائدته وحكمه ونسبته إلى العلوم",
-   "count": 14
+   "count": 18
   },
   {
    "lessonId": "a|sec-1|mantiq|any|2",
    "title": "أنواع العلم الحادث",
-   "count": 10
+   "count": 17
   },
   {
    "lessonId": "a|sec-1|mantiq|any|3",
    "title": "الدلالة وأقسامها",
-   "count": 3
+   "count": 6
   },
   {
    "lessonId": "a|sec-1|mantiq|any|4",
    "title": "أقسام الدلالة اللفظية الوضعية",
-   "count": 11
+   "count": 16
   },
   {
    "lessonId": "a|sec-1|mantiq|any|5",
    "title": "أقسام اللزوم",
-   "count": 5
+   "count": 9
   },
   {
    "lessonId": "a|sec-1|mantiq|any|6",
    "title": "مباحث الألفاظ",
-   "count": 3
+   "count": 4
   },
   {
    "lessonId": "a|sec-1|mantiq|any|7",
    "title": "أقسام المفرد باعتبار معناه",
-   "count": 1
+   "count": 10
   },
   {
    "lessonId": "a|sec-1|mantiq|any|8",
    "title": "الكلي إلى ذاتي وعرضي",
-   "count": 3
+   "count": 7
   },
   {
    "lessonId": "a|sec-1|mantiq|any|9",
    "title": "الجنس",
-   "count": 4
+   "count": 13
   },
   {
    "lessonId": "a|sec-1|mantiq|any|10",
    "title": "الفصل",
-   "count": 6
+   "count": 12
   },
   {
    "lessonId": "a|sec-1|mantiq|any|11",
    "title": "النوع",
-   "count": 3
+   "count": 7
   },
   {
    "lessonId": "a|sec-1|mantiq|any|12",
    "title": "الخاصة",
-   "count": 3
+   "count": 4
   },
   {
    "lessonId": "a|sec-1|mantiq|any|13",
    "title": "العرض العام",
-   "count": 2
+   "count": 4
   },
   {
    "lessonId": "a|sec-1|mantiq|any|14",
    "title": "نسبة الألفاظ للمعاني بعضها لبعض",
-   "count": 2
+   "count": 17
   },
   {
    "lessonId": "a|sec-1|mantiq|any|15",
    "title": "الكل والكلية",
-   "count": 8
+   "count": 15
   },
   {
    "lessonId": "a|sec-1|mantiq|any|16",
    "title": "السؤال بما وأي",
-   "count": 7
+   "count": 11
   },
   {
    "lessonId": "a|sec-1|mantiq|any|17",
    "title": "المعرفات: التعريف بالحد والرسم",
-   "count": 15
+   "count": 25
   },
   {
    "lessonId": "a|sec-1|mantiq|any|18",
    "title": "شروط التعريف",
-   "count": 3
+   "count": 7
   }
  ],
  "lessons": [
