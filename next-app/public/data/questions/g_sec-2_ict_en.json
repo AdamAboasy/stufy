@@ -6,13 +6,14 @@
    "id": "g|sec-2|ict|en|0#1",
    "lessonId": "g|sec-2|ict|en|0",
    "format": "mcq",
-   "prompt": "Freeware programs are the programs whose owner allows others to:",
+   "prompt": "Freeware programs are programs whose owner",
    "options": [
-    "use them only after paying a yearly fee",
-    "modify their source code only",
-    "use them free of charge or with written permission from him"
+    "allows others to use them free of charge or with written permission",
+    "forbids any use by others",
+    "sells them at a high price only",
+    "requires a yearly subscription"
    ],
-   "answer": "use them free of charge or with written permission from him",
+   "answer": "allows others to use them free of charge or with written permission",
    "generated": true,
    "sourcePage": 10,
    "source": "authored"
@@ -20,9 +21,15 @@
   {
    "id": "g|sec-2|ict|en|0#2",
    "lessonId": "g|sec-2|ict|en|0",
-   "format": "blank",
-   "prompt": "Open Source programs give users access to the ______ and the possibility to modify and develop it.",
-   "answer": "code",
+   "format": "mcq",
+   "prompt": "The owner of a freeware program holds the",
+   "options": [
+    "intellectual property right",
+    "network permission",
+    "server licence",
+    "database key"
+   ],
+   "answer": "intellectual property right",
    "generated": true,
    "sourcePage": 10,
    "source": "authored"
@@ -31,13 +38,14 @@
    "id": "g|sec-2|ict|en|0#3",
    "lessonId": "g|sec-2|ict|en|0",
    "format": "mcq",
-   "prompt": "A static web page can be saved with the extension:",
+   "prompt": "Open source programs give users access to",
    "options": [
-    "php or aspx",
-    "sql or mdb",
-    "htm or html"
+    "the code, to modify and develop it and republish or use it after amendment",
+    "the hardware only",
+    "the database passwords only",
+    "the printed manual only"
    ],
-   "answer": "htm or html",
+   "answer": "the code, to modify and develop it and republish or use it after amendment",
    "generated": true,
    "sourcePage": 10,
    "source": "authored"
@@ -45,22 +53,93 @@
   {
    "id": "g|sec-2|ict|en|0#4",
    "lessonId": "g|sec-2|ict|en|0",
-   "format": "blank",
-   "prompt": "A dynamic web page can be written in PHP or ______ .",
-   "answer": "ASP.NET",
+   "format": "mcq",
+   "prompt": "A static web page is displayed through",
+   "options": [
+    "one of the internet browsers",
+    "a database server only",
+    "a printer server",
+    "an e-mail client"
+   ],
+   "answer": "one of the internet browsers",
    "generated": true,
-   "sourcePage": 11,
+   "sourcePage": 10,
    "source": "authored"
   },
   {
    "id": "g|sec-2|ict|en|0#5",
    "lessonId": "g|sec-2|ict|en|0",
    "format": "mcq",
-   "prompt": "The code of a dynamic web page is executed on:",
+   "prompt": "A static web page can be saved with the extension",
    "options": [
-    "the client browser only",
+    ".htm or .html",
+    ".php or .aspx",
+    ".sql or .mdb",
+    ".exe or .dll"
+   ],
+   "answer": ".htm or .html",
+   "generated": true,
+   "sourcePage": 10,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#6",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "A static web page displays data such as",
+   "options": [
+    "text, numbers, images, video, tables and links",
+    "text only",
+    "numbers only",
+    "database records only"
+   ],
+   "answer": "text, numbers, images, video, tables and links",
+   "generated": true,
+   "sourcePage": 10,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#7",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "In a static web page we need not conduct",
+   "options": [
+    "any processing to the page content",
+    "any saving of the page",
+    "any display of images",
+    "any linking between pages"
+   ],
+   "answer": "any processing to the page content",
+   "generated": true,
+   "sourcePage": 10,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#8",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "A dynamic web page can be written in",
+   "options": [
+    "PHP or ASP.NET",
+    "HTML only",
+    "SQL only",
+    "CSS only"
+   ],
+   "answer": "PHP or ASP.NET",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#9",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "A dynamic web page contains code executed on",
+   "options": [
+    "the server",
     "the printer",
-    "the server"
+    "the router",
+    "the keyboard"
    ],
    "answer": "the server",
    "generated": true,
@@ -68,26 +147,871 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|ict|en|0#6",
+   "id": "g|sec-2|ict|en|0#10",
    "lessonId": "g|sec-2|ict|en|0",
-   "format": "blank",
-   "prompt": "A ______ server means the device on which the web site pages are stored.",
-   "answer": "Web",
+   "format": "mcq",
+   "prompt": "An example of the work of a dynamic web page is",
+   "options": [
+    "checking a user name and a password",
+    "displaying a fixed text",
+    "showing a saved image",
+    "printing a page"
+   ],
+   "answer": "checking a user name and a password",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#11",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "You can sometimes know the page type (static or dynamic) from",
+   "options": [
+    "the extension available in the URL",
+    "the colour of the page",
+    "the size of the screen",
+    "the name of the browser"
+   ],
+   "answer": "the extension available in the URL",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#12",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "The term server has",
+   "options": [
+    "two different meanings: hardware and software",
+    "one meaning only",
+    "no relation to networks",
+    "only a software meaning"
+   ],
+   "answer": "two different meanings: hardware and software",
    "generated": true,
    "sourcePage": 12,
    "source": "authored"
   },
   {
-   "id": "g|sec-2|ict|en|0#7",
+   "id": "g|sec-2|ict|en|0#13",
    "lessonId": "g|sec-2|ict|en|0",
    "format": "mcq",
-   "prompt": "The hardware server is:",
+   "prompt": "A hardware server is",
    "options": [
-    "a browser program",
-    "a role run in the network through software",
-    "a device with high technical specifications that controls the rest of the network devices"
+    "the most high power computer in a network",
+    "a small printer",
+    "a web page",
+    "a programming language"
    ],
-   "answer": "a device with high technical specifications that controls the rest of the network devices",
+   "answer": "the most high power computer in a network",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#14",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "The hardware server controls the rest of the network devices and determines",
+   "options": [
+    "the permissions of computer network users",
+    "the price of the devices",
+    "the language of the pages",
+    "the colour of the cables"
+   ],
+   "answer": "the permissions of computer network users",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#15",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "A web server means the device on which",
+   "options": [
+    "the web site pages are stored",
+    "the printers are connected",
+    "the e-mail messages are deleted",
+    "the passwords are printed"
+   ],
+   "answer": "the web site pages are stored",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#16",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "A print server means the computer",
+   "options": [
+    "the printer is connected to and that controls print management operations",
+    "that stores web pages",
+    "that stores e-mail messages",
+    "that runs the database only"
+   ],
+   "answer": "the printer is connected to and that controls print management operations",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#17",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "An e-mail server stores",
+   "options": [
+    "e-mail messages and controls the management of all e-mail processes",
+    "web pages only",
+    "printed documents",
+    "database tables only"
+   ],
+   "answer": "e-mail messages and controls the management of all e-mail processes",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#18",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "A script is",
+   "options": [
+    "a sequence of instructions or code written in one of the web page languages to perform a task",
+    "a hardware device",
+    "a network cable",
+    "a type of printer"
+   ],
+   "answer": "a sequence of instructions or code written in one of the web page languages to perform a task",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#19",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "Server side languages include",
+   "options": [
+    "PHP and ASP.NET",
+    "Java Script and VB Script",
+    "HTML and CSS",
+    "SQL and MySQL"
+   ],
+   "answer": "PHP and ASP.NET",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#20",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "Client side languages include",
+   "options": [
+    "Java Script and VB Script",
+    "PHP and ASP.NET",
+    "Apache and MySQL",
+    "LAMP and WAMP"
+   ],
+   "answer": "Java Script and VB Script",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#21",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "Server side code is run",
+   "options": [
+    "at the server",
+    "at the client",
+    "at the printer",
+    "at the router"
+   ],
+   "answer": "at the server",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#22",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "Client side code is run",
+   "options": [
+    "at the client",
+    "at the server",
+    "at the database",
+    "at the web server"
+   ],
+   "answer": "at the client",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#23",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "HTML stands for",
+   "options": [
+    "Hyper Text Markup Language",
+    "High Text Machine Language",
+    "Hyper Transfer Markup Link",
+    "Home Text Markup Language"
+   ],
+   "answer": "Hyper Text Markup Language",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#24",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "HTML is the language used to create",
+   "options": [
+    "the static web page",
+    "the database",
+    "the server hardware",
+    "the session"
+   ],
+   "answer": "the static web page",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#25",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "PHP stands for",
+   "options": [
+    "Personal Home Page",
+    "Private Host Protocol",
+    "Public Hyper Page",
+    "Personal Hyper Program"
+   ],
+   "answer": "Personal Home Page",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#26",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "PHP is one of the specialized languages in developing",
+   "options": [
+    "dynamic web sites",
+    "static pages only",
+    "database hardware",
+    "print servers"
+   ],
+   "answer": "dynamic web sites",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#27",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "PHP is a",
+   "options": [
+    "free open source language",
+    "paid closed language",
+    "hardware device",
+    "browser"
+   ],
+   "answer": "free open source language",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#28",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "To run PHP code on a personal computer we use",
+   "options": [
+    "Apache Server program",
+    "a print server",
+    "an e-mail client",
+    "MySQL only"
+   ],
+   "answer": "Apache Server program",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#29",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "Among the famous programs used to create web pages in PHP language",
+   "options": [
+    "Aptana Studio and Expression Web",
+    "Word and Excel",
+    "Photoshop and Illustrator",
+    "Windows and Linux"
+   ],
+   "answer": "Aptana Studio and Expression Web",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#30",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "Apache Server makes it easier for developers to",
+   "options": [
+    "test web pages locally on the local computer before hosting",
+    "design the hardware",
+    "print the pages",
+    "buy a domain"
+   ],
+   "answer": "test web pages locally on the local computer before hosting",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#31",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "Localhost means the site is displayed",
+   "options": [
+    "on our computer or in a LAN",
+    "on the internet for everyone",
+    "on a printer",
+    "on a mobile network only"
+   ],
+   "answer": "on our computer or in a LAN",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#32",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "Publishing a web site on a web server allows users to visit it through",
+   "options": [
+    "the web site address or URL",
+    "the printer name",
+    "the database password",
+    "the session number"
+   ],
+   "answer": "the web site address or URL",
+   "generated": true,
+   "sourcePage": 17,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#33",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "URL stands for",
+   "options": [
+    "Uniform Resource Locator",
+    "Universal Reading Link",
+    "Uniform Record List",
+    "United Resource Language"
+   ],
+   "answer": "Uniform Resource Locator",
+   "generated": true,
+   "sourcePage": 17,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#34",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "SQL stands for",
+   "options": [
+    "Structured Query Language",
+    "Simple Question Language",
+    "Stored Query List",
+    "System Query Logic"
+   ],
+   "answer": "Structured Query Language",
+   "generated": true,
+   "sourcePage": 17,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#35",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "SQL is used in all operations of",
+   "options": [
+    "database management",
+    "printer management",
+    "network cabling",
+    "page design"
+   ],
+   "answer": "database management",
+   "generated": true,
+   "sourcePage": 17,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#36",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "The SQL order used to insert new data is",
+   "options": [
+    "INSERT",
+    "SELECT",
+    "UPDATE",
+    "DELETE"
+   ],
+   "answer": "INSERT",
+   "generated": true,
+   "sourcePage": 17,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#37",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "The SQL order used to display previously stored data is",
+   "options": [
+    "SELECT",
+    "INSERT",
+    "UPDATE",
+    "DELETE"
+   ],
+   "answer": "SELECT",
+   "generated": true,
+   "sourcePage": 17,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#38",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "The SQL order used to edit data is",
+   "options": [
+    "UPDATE",
+    "SELECT",
+    "INSERT",
+    "DELETE"
+   ],
+   "answer": "UPDATE",
+   "generated": true,
+   "sourcePage": 17,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#39",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "The SQL order used to delete data is",
+   "options": [
+    "DELETE",
+    "INSERT",
+    "SELECT",
+    "UPDATE"
+   ],
+   "answer": "DELETE",
+   "generated": true,
+   "sourcePage": 17,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#40",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "MySQL Server is one of the applications of",
+   "options": [
+    "RDBMS (Relational Data Base Management System)",
+    "HTML editors",
+    "print servers",
+    "client side languages"
+   ],
+   "answer": "RDBMS (Relational Data Base Management System)",
+   "generated": true,
+   "sourcePage": 17,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#41",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "Web applications packages mainly contain installing",
+   "options": [
+    "web server (Apache Server) and database management system (MySQL)",
+    "a printer and a scanner",
+    "an e-mail client and a browser",
+    "a firewall and an antivirus"
+   ],
+   "answer": "web server (Apache Server) and database management system (MySQL)",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#42",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "The LAMP package runs on",
+   "options": [
+    "Linux operating system",
+    "Windows operating system",
+    "Mac operating system",
+    "any operating system"
+   ],
+   "answer": "Linux operating system",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#43",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "The WAMP package runs on",
+   "options": [
+    "Windows operating system",
+    "Linux operating system",
+    "Mac operating system",
+    "Android"
+   ],
+   "answer": "Windows operating system",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#44",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "The MAMP package runs on",
+   "options": [
+    "Mac operating system",
+    "Windows",
+    "Linux",
+    "Unix"
+   ],
+   "answer": "Mac operating system",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#45",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "XAMPP runs on",
+   "options": [
+    "any operating system",
+    "Windows only",
+    "Linux only",
+    "Mac only"
+   ],
+   "answer": "any operating system",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#46",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "The essential difference between the web applications packages is",
+   "options": [
+    "the operating system you are working with",
+    "the price of the package",
+    "the language of the pages",
+    "the number of users"
+   ],
+   "answer": "the operating system you are working with",
+   "generated": true,
+   "sourcePage": 19,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#47",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "A session is a way to store information about",
+   "options": [
+    "the user (visitor of the website)",
+    "the printer",
+    "the server hardware",
+    "the router"
+   ],
+   "answer": "the user (visitor of the website)",
+   "generated": true,
+   "sourcePage": 19,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#48",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "Information stored in a session can include",
+   "options": [
+    "user name, password and some general and personal data",
+    "the price of the server",
+    "the colour of the page",
+    "the network cable type"
+   ],
+   "answer": "user name, password and some general and personal data",
+   "generated": true,
+   "sourcePage": 19,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#49",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "The session is opened in memory as",
+   "options": [
+    "a variable that receives the user name and password",
+    "a printed page",
+    "a hardware device",
+    "a database table"
+   ],
+   "answer": "a variable that receives the user name and password",
+   "generated": true,
+   "sourcePage": 19,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#50",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "blank",
+   "prompt": "Freeware programs may be used free of charge or with written ______ from the owner",
+   "answer": "permission",
+   "generated": true,
+   "sourcePage": 10,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#51",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "blank",
+   "prompt": "Open source programs give users access to the ______",
+   "answer": "code",
+   "generated": true,
+   "sourcePage": 10,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#52",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "blank",
+   "prompt": "A static web page can be saved with the extension .htm or ______",
+   "answer": ".html",
+   "generated": true,
+   "sourcePage": 10,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#53",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "blank",
+   "prompt": "A dynamic web page can be written in PHP or ______",
+   "answer": "ASP.NET",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#54",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "blank",
+   "prompt": "The web server is the device on which the web site ______ are stored",
+   "answer": "pages",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#55",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "blank",
+   "prompt": "HTML is the language used to create the ______ web page",
+   "answer": "static",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#56",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "blank",
+   "prompt": "Apache Server translates the written code language ______",
+   "answer": "PHP",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#57",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "blank",
+   "prompt": "The LAMP package runs on the ______ operating system",
+   "answer": "Linux",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#58",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "blank",
+   "prompt": "A session stores information about the ______ of the website",
+   "answer": "user",
+   "generated": true,
+   "sourcePage": 19,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#59",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "Freeware programs are used free of charge or with written permission.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#60",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "Open source programs do not give access to the code.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#61",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "A static web page needs processing of its content each time it is displayed.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#62",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "A dynamic web page contains code executed on the server.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#63",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "A print server stores e-mail messages.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#64",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "PHP is a client side language.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#65",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "Java Script is a client side language.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#66",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "Localhost means the site is displayed on our computer or in a LAN.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#67",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "XAMPP runs on any operating system.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|0#68",
+   "lessonId": "g|sec-2|ict|en|0",
+   "format": "mcq",
+   "prompt": "A session stores information about the visitor of the website.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
    "generated": true,
    "sourcePage": 12,
    "source": "authored"
@@ -96,13 +1020,14 @@
    "id": "g|sec-2|ict|en|1#1",
    "lessonId": "g|sec-2|ict|en|1",
    "format": "mcq",
-   "prompt": "The aim of the project in this unit is:",
+   "prompt": "The aim of the project is designing and creating the site of",
    "options": [
-    "designing and creating a site of an illustrated dictionary of computer terms using free or open source programs",
-    "designing a computer game",
-    "building a social network"
+    "Illustrated Dictionary of Computer Terms",
+    "an online shop",
+    "a school management system",
+    "an e-mail service"
    ],
-   "answer": "designing and creating a site of an illustrated dictionary of computer terms using free or open source programs",
+   "answer": "Illustrated Dictionary of Computer Terms",
    "generated": true,
    "sourcePage": 21,
    "source": "authored"
@@ -110,24 +1035,31 @@
   {
    "id": "g|sec-2|ict|en|1#2",
    "lessonId": "g|sec-2|ict|en|1",
-   "format": "blank",
-   "prompt": "The project uses the ______ program to run MySQL and Apache applications.",
-   "answer": "XAMPP",
+   "format": "mcq",
+   "prompt": "The project uses",
+   "options": [
+    "free or open source programs and applications",
+    "paid commercial programs only",
+    "hardware only",
+    "printed books only"
+   ],
+   "answer": "free or open source programs and applications",
    "generated": true,
-   "sourcePage": 20,
+   "sourcePage": 21,
    "source": "authored"
   },
   {
    "id": "g|sec-2|ict|en|1#3",
    "lessonId": "g|sec-2|ict|en|1",
    "format": "mcq",
-   "prompt": "One of the tasks to be implemented in creating the site is:",
+   "prompt": "The importance of the project lies in practising writing your",
    "options": [
-    "writing a book about computers",
-    "printing the dictionary on paper",
-    "adding a term in Arabic and English with its scientific definition and a picture"
+    "PHP code of dealing with MySQL through web site pages",
+    "HTML code only",
+    "SQL queries only",
+    "hardware configuration"
    ],
-   "answer": "adding a term in Arabic and English with its scientific definition and a picture",
+   "answer": "PHP code of dealing with MySQL through web site pages",
    "generated": true,
    "sourcePage": 21,
    "source": "authored"
@@ -135,39 +1067,585 @@
   {
    "id": "g|sec-2|ict|en|1#4",
    "lessonId": "g|sec-2|ict|en|1",
-   "format": "blank",
-   "prompt": "All files of the site must be put in one ______ containing subfolders including single-type files together.",
-   "answer": "folder",
+   "format": "mcq",
+   "prompt": "The project can be considered a model to create",
+   "options": [
+    "new various sites with various uses after required modifications",
+    "one site only",
+    "printed dictionaries",
+    "computer networks"
+   ],
+   "answer": "new various sites with various uses after required modifications",
    "generated": true,
-   "sourcePage": 23,
+   "sourcePage": 21,
    "source": "authored"
   },
   {
    "id": "g|sec-2|ict|en|1#5",
    "lessonId": "g|sec-2|ict|en|1",
    "format": "mcq",
-   "prompt": "The option selected for publishing the project site is:",
+   "prompt": "The first task to implement in creating the site is",
    "options": [
-    "booking a site on a paid host server",
-    "booking a site on a free hosting server",
-    "publishing the site locally on your computer Localhost"
+    "configuring the suitable environment for creating a site",
+    "deleting a term",
+    "searching for a term",
+    "designing the main page"
    ],
-   "answer": "publishing the site locally on your computer Localhost",
+   "answer": "configuring the suitable environment for creating a site",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#6",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "The database of the project is created for",
+   "options": [
+    "saving the data of terms that are inserted or modified through web pages",
+    "saving the images of the school",
+    "saving the passwords of the server",
+    "printing the pages"
+   ],
+   "answer": "saving the data of terms that are inserted or modified through web pages",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#7",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "Adding a term in the project requires",
+   "options": [
+    "the term in Arabic and English, its scientific definition and a picture",
+    "the term in Arabic only",
+    "a picture only",
+    "the definition only"
+   ],
+   "answer": "the term in Arabic and English, its scientific definition and a picture",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#8",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "Tasks of the site include",
+   "options": [
+    "adding, searching, deleting and modifying a term in the database",
+    "printing the dictionary",
+    "selling the dictionary",
+    "designing the hardware"
+   ],
+   "answer": "adding, searching, deleting and modifying a term in the database",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#9",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "The first measure to create a web site is",
+   "options": [
+    "configure the suitable environment to create websites",
+    "buy a printer",
+    "design the logo",
+    "write the report"
+   ],
+   "answer": "configure the suitable environment to create websites",
    "generated": true,
    "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#10",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "Selecting the programs used in the project includes choosing",
+   "options": [
+    "the programs which will be installed on the computer",
+    "the colour of the pages",
+    "the number of students",
+    "the name of the teacher"
+   ],
+   "answer": "the programs which will be installed on the computer",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#11",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "One option for saving web pages is",
+   "options": [
+    "booking a site on the host server with charge",
+    "printing the pages",
+    "deleting the pages",
+    "saving them in a book"
+   ],
+   "answer": "booking a site on the host server with charge",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#12",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "Another option is booking a site on",
+   "options": [
+    "one of the free hosting servers free of charge",
+    "a paid host server only",
+    "a printer server",
+    "an e-mail server"
+   ],
+   "answer": "one of the free hosting servers free of charge",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#13",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "The option selected in producing the project of the illustrated dictionary is",
+   "options": [
+    "publishing the site locally on your computer (Localhost)",
+    "a paid host server",
+    "a free hosting server",
+    "printing the site"
+   ],
+   "answer": "publishing the site locally on your computer (Localhost)",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#14",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "All files of the site must be put in",
+   "options": [
+    "one folder containing subfolders including single-type files together",
+    "separate folders in different drives",
+    "the desktop only",
+    "the printer memory"
+   ],
+   "answer": "one folder containing subfolders including single-type files together",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#15",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "File names of the site must be",
+   "options": [
+    "brief and expressing their content in English",
+    "long and in Arabic",
+    "numbered only",
+    "random"
+   ],
+   "answer": "brief and expressing their content in English",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#16",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "Preparing your computer to act as a server requires",
+   "options": [
+    "Apache Server program which translates the code written in PHP",
+    "a print server",
+    "an e-mail client",
+    "MySQL only"
+   ],
+   "answer": "Apache Server program which translates the code written in PHP",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#17",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "XAMPP is one of the best programs to",
+   "options": [
+    "set up your computer as Local Host",
+    "design images",
+    "write reports",
+    "print documents"
+   ],
+   "answer": "set up your computer as Local Host",
+   "generated": true,
+   "sourcePage": 25,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#18",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "The project passes through three stages, the first is",
+   "options": [
+    "stage of creating a database",
+    "stage of designing the logo",
+    "stage of printing",
+    "stage of selling"
+   ],
+   "answer": "stage of creating a database",
+   "generated": true,
+   "sourcePage": 26,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#19",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "The database in the project can be created by programs such as",
+   "options": [
+    "Access and MySQL",
+    "Word and Excel",
+    "Photoshop and Illustrator",
+    "Chrome and Firefox"
+   ],
+   "answer": "Access and MySQL",
+   "generated": true,
+   "sourcePage": 26,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#20",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "The second stage of the project is",
+   "options": [
+    "stage of creating static web site pages",
+    "stage of deleting the database",
+    "stage of buying a server",
+    "stage of printing the site"
+   ],
+   "answer": "stage of creating static web site pages",
+   "generated": true,
+   "sourcePage": 26,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#21",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "Static web pages can be created through",
+   "options": [
+    "HTML or ready-to-run applications such as Expression Web",
+    "MySQL only",
+    "Apache only",
+    "XAMPP only"
+   ],
+   "answer": "HTML or ready-to-run applications such as Expression Web",
+   "generated": true,
+   "sourcePage": 26,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#22",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "The site created by an application or HTML contains",
+   "options": [
+    "static web pages including various images of data and information",
+    "dynamic pages only",
+    "database tables only",
+    "no pages"
+   ],
+   "answer": "static web pages including various images of data and information",
+   "generated": true,
+   "sourcePage": 26,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#23",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "The third stage is converting static web pages into",
+   "options": [
+    "dynamic web pages",
+    "printed pages",
+    "database tables",
+    "images"
+   ],
+   "answer": "dynamic web pages",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#24",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "Converting static pages into dynamic ones is done by",
+   "options": [
+    "writing code in PHP within the HTML code",
+    "deleting the HTML code",
+    "changing the browser",
+    "installing a printer"
+   ],
+   "answer": "writing code in PHP within the HTML code",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#25",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "The site pages are displayed using",
+   "options": [
+    "one of the internet browsers such as Internet Explorer, Google Chrome and Firefox",
+    "a database program",
+    "a print server",
+    "an e-mail client"
+   ],
+   "answer": "one of the internet browsers such as Internet Explorer, Google Chrome and Firefox",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#26",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "To create the project we first create static pages through",
+   "options": [
+    "the application of Expression Web",
+    "MySQL",
+    "Apache",
+    "PHP only"
+   ],
+   "answer": "the application of Expression Web",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#27",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "Running XAMPP program runs Apache program which makes the device act as",
+   "options": [
+    "a server",
+    "a printer",
+    "a browser",
+    "a database table"
+   ],
+   "answer": "a server",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#28",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "Running XAMPP program also runs MySQL program that enables you to",
+   "options": [
+    "deal with the database",
+    "print documents",
+    "design images",
+    "edit videos"
+   ],
+   "answer": "deal with the database",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#29",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "The production stages of the project are",
+   "options": [
+    "designing web pages, creating database tables, creating web site pages",
+    "printing, selling, distributing",
+    "buying, installing, deleting",
+    "reading, writing, drawing"
+   ],
+   "answer": "designing web pages, creating database tables, creating web site pages",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#30",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "blank",
+   "prompt": "The project site is the Illustrated Dictionary of ______ Terms",
+   "answer": "Computer",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#31",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "blank",
+   "prompt": "The importance of the project lies in practising writing your PHP code of dealing with ______",
+   "answer": "MySQL",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#32",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "blank",
+   "prompt": "The project database saves the data of ______ that are inserted or modified",
+   "answer": "terms",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#33",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "blank",
+   "prompt": "The selected publishing option for the project is publishing the site locally on ______",
+   "answer": "Localhost",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#34",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "blank",
+   "prompt": "All files of the site must be put in one ______",
+   "answer": "folder",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#35",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "blank",
+   "prompt": "XAMPP sets up your computer as Local ______",
+   "answer": "Host",
+   "generated": true,
+   "sourcePage": 25,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#36",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "blank",
+   "prompt": "The third stage converts static pages into ______ web pages",
+   "answer": "dynamic",
+   "generated": true,
+   "sourcePage": 27,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#37",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "The project uses free or open source programs and applications.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 26,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#38",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "The project importance lies in practising PHP code dealing with MySQL.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 26,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#39",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "The project will be published on a paid host server.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 26,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#40",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "File names of the site must be brief and in English.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 26,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#41",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "XAMPP is used to set up the computer as Local Host.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 26,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|1#42",
+   "lessonId": "g|sec-2|ict|en|1",
+   "format": "mcq",
+   "prompt": "Converting static pages into dynamic ones is done by writing PHP within HTML.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 26,
    "source": "authored"
   },
   {
    "id": "g|sec-2|ict|en|2#1",
    "lessonId": "g|sec-2|ict|en|2",
    "format": "mcq",
-   "prompt": "The first stage of the implementation of the project is:",
+   "prompt": "Designing web pages is",
    "options": [
-    "creating the database tables",
-    "publishing the site on the internet",
-    "determining the project's web pages, the name of each page, the purpose and its content"
+    "the first stage of the implementation of the project",
+    "the last stage of the project",
+    "not needed in the project",
+    "a stage after publishing"
    ],
-   "answer": "determining the project's web pages, the name of each page, the purpose and its content",
+   "answer": "the first stage of the implementation of the project",
    "generated": true,
    "sourcePage": 33,
    "source": "authored"
@@ -175,64 +1653,501 @@
   {
    "id": "g|sec-2|ict|en|2#2",
    "lessonId": "g|sec-2|ict|en|2",
-   "format": "blank",
-   "prompt": "The home page of the site is named ______ .",
-   "answer": "Index.php",
+   "format": "mcq",
+   "prompt": "In the design stage we determine",
+   "options": [
+    "the project web pages, the name of each page, the purpose and its content",
+    "only the colour of the pages",
+    "only the price of hosting",
+    "only the type of printer"
+   ],
+   "answer": "the project web pages, the name of each page, the purpose and its content",
    "generated": true,
-   "sourcePage": 34,
+   "sourcePage": 33,
    "source": "authored"
   },
   {
    "id": "g|sec-2|ict|en|2#3",
    "lessonId": "g|sec-2|ict|en|2",
    "format": "mcq",
-   "prompt": "The Connection.php page is separated in order to:",
+   "prompt": "The design stage also defines a proposal for",
    "options": [
-    "show the banner picture on every page",
-    "limit typing the code that connects to the database to one line at the beginning of each page",
-    "delete a term from the database"
+    "the main page components and the hyperlinks used in navigation",
+    "the network cables",
+    "the server hardware",
+    "the printing method"
    ],
-   "answer": "limit typing the code that connects to the database to one line at the beginning of each page",
+   "answer": "the main page components and the hyperlinks used in navigation",
    "generated": true,
-   "sourcePage": 34,
+   "sourcePage": 33,
    "source": "authored"
   },
   {
    "id": "g|sec-2|ict|en|2#4",
    "lessonId": "g|sec-2|ict|en|2",
-   "format": "blank",
-   "prompt": "The page that contains the banner picture and the hyperlinks used in all pages of the site is called ______ .",
-   "answer": "Header.php",
+   "format": "mcq",
+   "prompt": "A good design of the site before creation",
+   "options": [
+    "saves time and effort and helps in producing a special and professional site",
+    "increases the cost only",
+    "makes the site slower",
+    "has no effect on the work"
+   ],
+   "answer": "saves time and effort and helps in producing a special and professional site",
    "generated": true,
-   "sourcePage": 35,
+   "sourcePage": 33,
    "source": "authored"
   },
   {
    "id": "g|sec-2|ict|en|2#5",
    "lessonId": "g|sec-2|ict|en|2",
    "format": "mcq",
-   "prompt": "The page used to add a term and all its data in the terminology table is:",
+   "prompt": "The home page of the site is named",
    "options": [
+    "Index.php",
+    "Header.php",
     "Help.php",
-    "Add_Term.php",
     "Search_Term.php"
    ],
-   "answer": "Add_Term.php",
+   "answer": "Index.php",
+   "generated": true,
+   "sourcePage": 34,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#6",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "The purpose of the home page is",
+   "options": [
+    "to activate the links which can navigate between site web pages",
+    "to store the database",
+    "to print the terms",
+    "to delete the terms"
+   ],
+   "answer": "to activate the links which can navigate between site web pages",
+   "generated": true,
+   "sourcePage": 34,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#7",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "The page that connects to the database is",
+   "options": [
+    "Data Base Connection page",
+    "Home Page",
+    "Help Page",
+    "Header Page"
+   ],
+   "answer": "Data Base Connection page",
    "generated": true,
    "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#8",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "The database connection page",
+   "options": [
+    "does not appear in front of the user",
+    "is the first page the user sees",
+    "is a printed page",
+    "replaces the home page"
+   ],
+   "answer": "does not appear in front of the user",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#9",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "The site header page is named",
+   "options": [
+    "Header.php",
+    "Index.php",
+    "Add_Term.php",
+    "Del_Term.php"
+   ],
+   "answer": "Header.php",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#10",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "The site header page contains",
+   "options": [
+    "the banner picture and the hyperlinks that take us to all pages of the site",
+    "the database tables",
+    "the search results",
+    "the deleted terms"
+   ],
+   "answer": "the banner picture and the hyperlinks that take us to all pages of the site",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#11",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "The header page is retrieved through",
+   "options": [
+    "one line code written at the beginning of each page",
+    "a printed copy",
+    "the printer server",
+    "an e-mail message"
+   ],
+   "answer": "one line code written at the beginning of each page",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#12",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "The searching term page is named",
+   "options": [
+    "Search_Term.php",
+    "Header.php",
+    "Index.php",
+    "Help.php"
+   ],
+   "answer": "Search_Term.php",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#13",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "The purpose of the searching term page is",
+   "options": [
+    "to search a term in the terminology database table",
+    "to delete the database",
+    "to print the header",
+    "to design the banner"
+   ],
+   "answer": "to search a term in the terminology database table",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#14",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "The search page calls",
+   "options": [
+    "the page header.php and the page connection.php",
+    "the printer only",
+    "the e-mail server",
+    "the help page only"
+   ],
+   "answer": "the page header.php and the page connection.php",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#15",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "The page used to edit a term is",
+   "options": [
+    "Editing Term Page",
+    "Help Page",
+    "Home Page",
+    "Header Page"
+   ],
+   "answer": "Editing Term Page",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#16",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "The helping page is named",
+   "options": [
+    "Help.php",
+    "Index.php",
+    "Header.php",
+    "Search_Term.php"
+   ],
+   "answer": "Help.php",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#17",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "The purpose of the helping page is",
+   "options": [
+    "to view information about the site and its controllers",
+    "to store the terms",
+    "to delete the database",
+    "to connect to the server"
+   ],
+   "answer": "to view information about the site and its controllers",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#18",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "The help page usually displays information such as",
+   "options": [
+    "the location, methods of communication such as phone, address and e-mail",
+    "the database password only",
+    "the PHP code of the site",
+    "the list of deleted terms"
+   ],
+   "answer": "the location, methods of communication such as phone, address and e-mail",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#19",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "To avoid writing the same code in all site pages we should",
+   "options": [
+    "separate the image banner and hyperlinks in a separate page called at the beginning of each page",
+    "write the code in every page again",
+    "delete the banner",
+    "remove all hyperlinks"
+   ],
+   "answer": "separate the image banner and hyperlinks in a separate page called at the beginning of each page",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#20",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "We should also separate",
+   "options": [
+    "the connect code to the database in a separate page called at the beginning of each page",
+    "the printer settings",
+    "the site logo only",
+    "the help page"
+   ],
+   "answer": "the connect code to the database in a separate page called at the beginning of each page",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#21",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "The image that appears at the beginning of each page is called",
+   "options": [
+    "Banner",
+    "Header",
+    "Footer",
+    "Logo"
+   ],
+   "answer": "Banner",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#22",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "The hyperlinks used to navigate between the pages of the site are",
+   "options": [
+    "Main, Add term, Search term, Edit, Delete and Help",
+    "Insert, Select, Update and Delete",
+    "LAMP, WAMP, MAMP and XAMPP",
+    "PHP, HTML, SQL and MySQL"
+   ],
+   "answer": "Main, Add term, Search term, Edit, Delete and Help",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#23",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "Repeating the code for image and links in all pages represents",
+   "options": [
+    "a significant burden that should be avoided",
+    "a good practice",
+    "a security feature",
+    "a way to save time"
+   ],
+   "answer": "a significant burden that should be avoided",
+   "generated": true,
+   "sourcePage": 38,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#24",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "blank",
+   "prompt": "The home page of the site is named ______",
+   "answer": "Index.php",
+   "generated": true,
+   "sourcePage": 34,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#25",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "blank",
+   "prompt": "The site header page contains the ______ picture and the hyperlinks",
+   "answer": "banner",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#26",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "blank",
+   "prompt": "The searching term page is named ______",
+   "answer": "Search_Term.php",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#27",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "blank",
+   "prompt": "The helping page is named ______",
+   "answer": "Help.php",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#28",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "blank",
+   "prompt": "The page that connects to the database does not appear in front of the ______",
+   "answer": "user",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#29",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "Designing web pages is the first stage of the project.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#30",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "A good design before creation saves time and effort.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#31",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "The database connection page appears in front of the user.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#32",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "The header page contains the banner picture and the hyperlinks.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#33",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "The help page shows information about the site and its controllers.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|2#34",
+   "lessonId": "g|sec-2|ict|en|2",
+   "format": "mcq",
+   "prompt": "Repeating the same code in every page is recommended.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 36,
    "source": "authored"
   },
   {
    "id": "g|sec-2|ict|en|3#1",
    "lessonId": "g|sec-2|ict|en|3",
    "format": "mcq",
-   "prompt": "The database is:",
+   "prompt": "Creating database tables is",
    "options": [
-    "a program for designing web pages",
-    "a store of a set of structured data associated with a particular subject in order to restore it to make decisions",
-    "a type of computer network"
+    "the second stage in the construction phase of the project",
+    "the first stage of the project",
+    "the last stage of the project",
+    "not part of the project"
    ],
-   "answer": "a store of a set of structured data associated with a particular subject in order to restore it to make decisions",
+   "answer": "the second stage in the construction phase of the project",
    "generated": true,
    "sourcePage": 41,
    "source": "authored"
@@ -240,9 +2155,15 @@
   {
    "id": "g|sec-2|ict|en|3#2",
    "lessonId": "g|sec-2|ict|en|3",
-   "format": "blank",
-   "prompt": "The relational database relies on dividing the data in ______ with determining relationships between them.",
-   "answer": "tables",
+   "format": "mcq",
+   "prompt": "A database is",
+   "options": [
+    "a store of a set of structured data associated with a particular subject in order to restore it to make decisions",
+    "a program for designing images",
+    "a type of web browser",
+    "a printed dictionary"
+   ],
+   "answer": "a store of a set of structured data associated with a particular subject in order to restore it to make decisions",
    "generated": true,
    "sourcePage": 41,
    "source": "authored"
@@ -251,13 +2172,14 @@
    "id": "g|sec-2|ict|en|3#3",
    "lessonId": "g|sec-2|ict|en|3",
    "format": "mcq",
-   "prompt": "A record in a data table is:",
+   "prompt": "A relational database relies on",
    "options": [
-    "a row containing all the data for only one person or one case",
-    "the name of the field",
-    "a column in the table"
+    "dividing the data into tables with determining relationships between these tables",
+    "storing all data in one table",
+    "printing the data",
+    "deleting the relationships"
    ],
-   "answer": "a row containing all the data for only one person or one case",
+   "answer": "dividing the data into tables with determining relationships between these tables",
    "generated": true,
    "sourcePage": 41,
    "source": "authored"
@@ -265,9 +2187,15 @@
   {
    "id": "g|sec-2|ict|en|3#4",
    "lessonId": "g|sec-2|ict|en|3",
-   "format": "blank",
-   "prompt": "A ______ in a data table is a column, and it contains only one statement for each record of the table.",
-   "answer": "field",
+   "format": "mcq",
+   "prompt": "A table is",
+   "options": [
+    "the main component of the database and consists of records and fields",
+    "a printed page",
+    "a type of server",
+    "a programming language"
+   ],
+   "answer": "the main component of the database and consists of records and fields",
    "generated": true,
    "sourcePage": 41,
    "source": "authored"
@@ -276,36 +2204,418 @@
    "id": "g|sec-2|ict|en|3#5",
    "lessonId": "g|sec-2|ict|en|3",
    "format": "mcq",
-   "prompt": "The field data types mentioned in the lesson are:",
+   "prompt": "A record is",
    "options": [
-    "Integer, Float and Boolean only",
-    "Text, Image and Video",
-    "String, Numeric and Date"
+    "a row of the data table containing all the data for only one person or one case",
+    "a column in a table",
+    "the name of the table",
+    "a type of relationship"
    ],
-   "answer": "String, Numeric and Date",
+   "answer": "a row of the data table containing all the data for only one person or one case",
    "generated": true,
-   "sourcePage": 41,
+   "sourcePage": 42,
    "source": "authored"
   },
   {
    "id": "g|sec-2|ict|en|3#6",
    "lessonId": "g|sec-2|ict|en|3",
-   "format": "blank",
-   "prompt": "A database that consists of only one table containing all the necessary fields is called a ______ table.",
-   "answer": "Flat",
+   "format": "mcq",
+   "prompt": "A record consists of",
+   "options": [
+    "several data fields",
+    "several tables",
+    "several databases",
+    "several servers"
+   ],
+   "answer": "several data fields",
    "generated": true,
-   "sourcePage": 41,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#7",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "mcq",
+   "prompt": "A field is",
+   "options": [
+    "a column in a table that contains only one statement for each record",
+    "a row in a table",
+    "a whole table",
+    "a database server"
+   ],
+   "answer": "a column in a table that contains only one statement for each record",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#8",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "mcq",
+   "prompt": "Field properties include",
+   "options": [
+    "field name and field data type",
+    "field colour and field size of paper",
+    "field printer and field scanner",
+    "field browser and field server"
+   ],
+   "answer": "field name and field data type",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#9",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "mcq",
+   "prompt": "A field data type may be",
+   "options": [
+    "String, Numeric or Date",
+    "Header, Footer or Banner",
+    "Local, Host or Server",
+    "Insert, Select or Update"
+   ],
+   "answer": "String, Numeric or Date",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#10",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "mcq",
+   "prompt": "An example of a String field is",
+   "options": [
+    "Name or Address",
+    "Degree or Salary",
+    "Date of birth",
+    "Quantity"
+   ],
+   "answer": "Name or Address",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#11",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "mcq",
+   "prompt": "An example of a Numeric field is",
+   "options": [
+    "Degree or Salary",
+    "Name",
+    "Address",
+    "Date of birth"
+   ],
+   "answer": "Degree or Salary",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#12",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "mcq",
+   "prompt": "We usually separate the fields that share a common factor and put them in",
+   "options": [
+    "a single table",
+    "the same field",
+    "the same record",
+    "the same server"
+   ],
+   "answer": "a single table",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#13",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "mcq",
+   "prompt": "Creating relations between the database tables avoids",
+   "options": [
+    "duplication of data or fields",
+    "the use of primary keys",
+    "the creation of tables",
+    "the use of records"
+   ],
+   "answer": "duplication of data or fields",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#14",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "mcq",
+   "prompt": "To ensure the success of the linking process between tables you must",
+   "options": [
+    "set a Primary Key for each table",
+    "delete all fields",
+    "print all records",
+    "merge all tables"
+   ],
+   "answer": "set a Primary Key for each table",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#15",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "mcq",
+   "prompt": "A Primary Key can be set by",
+   "options": [
+    "selecting a field whose statement will not be repeated, or adding a new field",
+    "selecting any repeated field",
+    "deleting a field",
+    "printing the table"
+   ],
+   "answer": "selecting a field whose statement will not be repeated, or adding a new field",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#16",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "mcq",
+   "prompt": "Fields whose data can be repeated",
+   "options": [
+    "are not applicable to be a primary key field",
+    "must be the primary key",
+    "are deleted from the table",
+    "become records"
+   ],
+   "answer": "are not applicable to be a primary key field",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#17",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "mcq",
+   "prompt": "A One to One relationship means",
+   "options": [
+    "a record in the first table can be joined with only one record of the second table and vice versa",
+    "a record can be joined with many records",
+    "no relation exists",
+    "all records are joined with all records"
+   ],
+   "answer": "a record in the first table can be joined with only one record of the second table and vice versa",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#18",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "mcq",
+   "prompt": "The primary key fields in two linked tables",
+   "options": [
+    "do not require to have the same name",
+    "must have the same name",
+    "must be deleted",
+    "must be numeric"
+   ],
+   "answer": "do not require to have the same name",
+   "generated": true,
+   "sourcePage": 46,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#19",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "mcq",
+   "prompt": "The important thing in linking two tables is that the linking fields have",
+   "options": [
+    "identical content",
+    "identical names",
+    "identical size",
+    "identical colour"
+   ],
+   "answer": "identical content",
+   "generated": true,
+   "sourcePage": 46,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#20",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "mcq",
+   "prompt": "The order of entering records in the two linked tables",
+   "options": [
+    "does not prevent correct linking",
+    "must be identical",
+    "must be reversed",
+    "must be deleted"
+   ],
+   "answer": "does not prevent correct linking",
+   "generated": true,
+   "sourcePage": 46,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#21",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "mcq",
+   "prompt": "In a one to one relation between a classes table and a teachers table",
+   "options": [
+    "only one leader teacher is identified for a class",
+    "many leader teachers are identified for a class",
+    "no leader teacher is identified",
+    "teachers are not linked to classes"
+   ],
+   "answer": "only one leader teacher is identified for a class",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#22",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "blank",
+   "prompt": "A ______ is a row of the data table containing the data of one person or case",
+   "answer": "record",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#23",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "blank",
+   "prompt": "A ______ is a column in a table",
+   "answer": "field",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#24",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "blank",
+   "prompt": "The field data type may be String, Numeric or ______",
+   "answer": "Date",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#25",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "blank",
+   "prompt": "Each table must have a Primary ______",
+   "answer": "Key",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#26",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "blank",
+   "prompt": "A One to ______ relationship joins a record with only one record of the second table",
+   "answer": "One",
+   "generated": true,
+   "sourcePage": 45,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#27",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "mcq",
+   "prompt": "A relational database divides data into tables with relationships between them.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#28",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "mcq",
+   "prompt": "A record is a column in the table.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#29",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "mcq",
+   "prompt": "A field data type may be String, Numeric or Date.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#30",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "mcq",
+   "prompt": "Fields whose data can be repeated are suitable as primary keys.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#31",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "mcq",
+   "prompt": "Primary keys in two linked tables must have identical names.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 44,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|3#32",
+   "lessonId": "g|sec-2|ict|en|3",
+   "format": "mcq",
+   "prompt": "Identical content of the linking fields is what matters in linking.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 44,
    "source": "authored"
   },
   {
    "id": "g|sec-2|ict|en|4#1",
    "lessonId": "g|sec-2|ict|en|4",
    "format": "mcq",
-   "prompt": "The project folder named \"Dictionary\" must be created inside the folder:",
+   "prompt": "The project folder named Dictionary is created inside the folder",
    "options": [
-    "windows",
     "htdocs",
-    "images"
+    "Windows",
+    "Documents",
+    "Program Files"
    ],
    "answer": "htdocs",
    "generated": true,
@@ -315,89 +2625,543 @@
   {
    "id": "g|sec-2|ict|en|4#2",
    "lessonId": "g|sec-2|ict|en|4",
-   "format": "blank",
-   "prompt": "HTML stands for Hyper Text Markup ______ .",
-   "answer": "Language",
+   "format": "mcq",
+   "prompt": "The files displayed on the pages of the site should be",
+   "options": [
+    "in one folder containing subfolders for classifying files",
+    "in many separate drives",
+    "in the printer memory",
+    "in the database only"
+   ],
+   "answer": "in one folder containing subfolders for classifying files",
    "generated": true,
-   "sourcePage": 61,
+   "sourcePage": 58,
    "source": "authored"
   },
   {
    "id": "g|sec-2|ict|en|4#3",
    "lessonId": "g|sec-2|ict|en|4",
    "format": "mcq",
-   "prompt": "HTML pages are saved with the extension:",
+   "prompt": "The subfolders of the project classify the files into",
    "options": [
-    "txt",
-    "php only",
-    "htm or html"
+    "a folder of image files, a folder for video files and so on",
+    "a folder for printed pages only",
+    "a folder for the server only",
+    "a folder for passwords"
    ],
-   "answer": "htm or html",
+   "answer": "a folder of image files, a folder for video files and so on",
    "generated": true,
-   "sourcePage": 61,
+   "sourcePage": 58,
    "source": "authored"
   },
   {
    "id": "g|sec-2|ict|en|4#4",
    "lessonId": "g|sec-2|ict|en|4",
-   "format": "blank",
-   "prompt": "The command written in the HTML coding language is called a ______ .",
-   "answer": "Tag",
+   "format": "mcq",
+   "prompt": "The page used to add a new term is",
+   "options": [
+    "Add_term.php",
+    "Search_term.php",
+    "Del_term.php",
+    "Help.php"
+   ],
+   "answer": "Add_term.php",
    "generated": true,
-   "sourcePage": 61,
+   "sourcePage": 59,
    "source": "authored"
   },
   {
    "id": "g|sec-2|ict|en|4#5",
    "lessonId": "g|sec-2|ict|en|4",
    "format": "mcq",
-   "prompt": "Which of the following tags has no close or end?",
+   "prompt": "The page used to search for a term and view its data is",
    "options": [
-    "<Title>",
-    "<BR>",
-    "<Body>"
+    "Search_term.php",
+    "Add_term.php",
+    "Edit_term.php",
+    "Connection.php"
    ],
-   "answer": "<BR>",
+   "answer": "Search_term.php",
    "generated": true,
-   "sourcePage": 62,
+   "sourcePage": 59,
    "source": "authored"
   },
   {
    "id": "g|sec-2|ict|en|4#6",
    "lessonId": "g|sec-2|ict|en|4",
-   "format": "blank",
-   "prompt": "The tag ______ contains all types of information to be displayed on the browser page of text, pictures, videos and links.",
-   "answer": "Body",
+   "format": "mcq",
+   "prompt": "The page through which we can modify any data of a particular term is",
+   "options": [
+    "Edit_term.php",
+    "Add_term.php",
+    "Del_term.php",
+    "Header.php"
+   ],
+   "answer": "Edit_term.php",
    "generated": true,
-   "sourcePage": 63,
+   "sourcePage": 59,
    "source": "authored"
   },
   {
    "id": "g|sec-2|ict|en|4#7",
    "lessonId": "g|sec-2|ict|en|4",
    "format": "mcq",
-   "prompt": "In the tag <H1> ... </H1>, the number 1 refers to:",
+   "prompt": "The page through which we delete a term is",
    "options": [
-    "the smallest font size",
-    "the number of paragraphs",
-    "the largest font size"
+    "Del_term.php",
+    "Edit_term.php",
+    "Search_term.php",
+    "Help.php"
    ],
-   "answer": "the largest font size",
+   "answer": "Del_term.php",
    "generated": true,
-   "sourcePage": 66,
+   "sourcePage": 59,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#8",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "The page that contains information on how to deal with the site is",
+   "options": [
+    "Help.php",
+    "Header.php",
+    "Connection.php",
+    "Index.php"
+   ],
+   "answer": "Help.php",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#9",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "The Connection.php page is used to",
+   "options": [
+    "open a connection to the database on the server machine",
+    "print the pages",
+    "add a new term",
+    "show the banner"
+   ],
+   "answer": "open a connection to the database on the server machine",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#10",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "The Header.php page contains",
+   "options": [
+    "the banner displayed on the top of all pages and hyperlinks to all pages",
+    "the database tables",
+    "the search results",
+    "the site password"
+   ],
+   "answer": "the banner displayed on the top of all pages and hyperlinks to all pages",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#11",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "The authority of modifying or deleting term data is granted to",
+   "options": [
+    "the user who is logged in only",
+    "every visitor",
+    "the printer",
+    "the server"
+   ],
+   "answer": "the user who is logged in only",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#12",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "The logged in user should be logged out from the site",
+   "options": [
+    "after the end of his interaction with the site",
+    "before opening the site",
+    "while printing",
+    "only at the end of the year"
+   ],
+   "answer": "after the end of his interaction with the site",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#13",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "Whatever the application used to create web pages, it depends on",
+   "options": [
+    "the HTML coding language",
+    "the printer language",
+    "the database engine only",
+    "the network protocol only"
+   ],
+   "answer": "the HTML coding language",
+   "generated": true,
+   "sourcePage": 61,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#14",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "HTML stands for",
+   "options": [
+    "Hyper Text Markup Language",
+    "High Text Markup Language",
+    "Hyper Transfer Markup Language",
+    "Home Text Markup Language"
+   ],
+   "answer": "Hyper Text Markup Language",
+   "generated": true,
+   "sourcePage": 61,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#15",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "The HTML code begins with",
+   "options": [
+    "<Html>",
+    "<Head>",
+    "<Body>",
+    "<Title>"
+   ],
+   "answer": "<Html>",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#16",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "The HTML code ends with",
+   "options": [
+    "</Html>",
+    "</Body>",
+    "</Head>",
+    "</Title>"
+   ],
+   "answer": "</Html>",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#17",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "The tag used to display information such as a description of the site and the code writer is",
+   "options": [
+    "<Head>",
+    "<Body>",
+    "<Title>",
+    "<BR>"
+   ],
+   "answer": "<Head>",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#18",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "The tag used to write the title of the web page that appears in the title bar is",
+   "options": [
+    "<Title>",
+    "<Head>",
+    "<Body>",
+    "<Html>"
+   ],
+   "answer": "<Title>",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#19",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "The <Title> tag is part of the tag",
+   "options": [
+    "<Head>",
+    "<Body>",
+    "<Html>",
+    "<BR>"
+   ],
+   "answer": "<Head>",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#20",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "The tag that keeps all types of information to be displayed on the page is",
+   "options": [
+    "<Body>",
+    "<Head>",
+    "<Title>",
+    "<Html>"
+   ],
+   "answer": "<Body>",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#21",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "An example of a tag that does not have a close or an end is",
+   "options": [
+    "<BR>",
+    "<Head>",
+    "<Body>",
+    "<Title>"
+   ],
+   "answer": "<BR>",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#22",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "Each tag in HTML",
+   "options": [
+    "has a certain task to perform",
+    "performs all tasks",
+    "has no function",
+    "is a database field"
+   ],
+   "answer": "has a certain task to perform",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#23",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "The HTML code file is saved with the extension",
+   "options": [
+    ".htm or .html",
+    ".php or .aspx",
+    ".txt or .doc",
+    ".sql or .mdb"
+   ],
+   "answer": ".htm or .html",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#24",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "The HTML file should be saved as a text file type using",
+   "options": [
+    "Notepad program",
+    "Excel",
+    "Photoshop",
+    "MySQL"
+   ],
+   "answer": "Notepad program",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#25",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "After saving the HTML file with the correct specifications it takes",
+   "options": [
+    "the icon of the internet browser available on the computer",
+    "the icon of the printer",
+    "the icon of the database",
+    "no icon at all"
+   ],
+   "answer": "the icon of the internet browser available on the computer",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#26",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "blank",
+   "prompt": "The project folder named Dictionary is created inside the folder ______",
+   "answer": "htdocs",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#27",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "blank",
+   "prompt": "The page used to add a new term is ______",
+   "answer": "Add_term.php",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#28",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "blank",
+   "prompt": "The page used to open a connection to the database is ______",
+   "answer": "Connection.php",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#29",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "blank",
+   "prompt": "The HTML code begins with <Html> and ends with ______",
+   "answer": "</Html>",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#30",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "blank",
+   "prompt": "The HTML file is saved with the extension .htm or ______",
+   "answer": ".html",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#31",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "blank",
+   "prompt": "The <Body> tag keeps all types of information to be displayed on the ______",
+   "answer": "page",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#32",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "The Dictionary folder is created inside htdocs.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#33",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "Edit_term.php is used to delete a term.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#34",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "Only the logged in user can modify or delete term data.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#35",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "The <BR> tag has a closing tag.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#36",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "The <Title> tag appears in the title bar of the internet browser.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|4#37",
+   "lessonId": "g|sec-2|ict|en|4",
+   "format": "mcq",
+   "prompt": "HTML files are saved with the extension .php.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 62,
    "source": "authored"
   },
   {
    "id": "g|sec-2|ict|en|5#1",
    "lessonId": "g|sec-2|ict|en|5",
    "format": "mcq",
-   "prompt": "The result of 10 % 3 in PHP is:",
+   "prompt": "The number of types of operators in the PHP language is",
    "options": [
-    "0",
-    "1",
-    "3"
+    "three",
+    "two",
+    "four",
+    "five"
    ],
-   "answer": "1",
+   "answer": "three",
    "generated": true,
    "sourcePage": 87,
    "source": "authored"
@@ -405,9 +3169,15 @@
   {
    "id": "g|sec-2|ict|en|5#2",
    "lessonId": "g|sec-2|ict|en|5",
-   "format": "blank",
-   "prompt": "In PHP, the operator % gives the ______ of division.",
-   "answer": "remainder",
+   "format": "mcq",
+   "prompt": "The operator + in PHP refers to",
+   "options": [
+    "addition",
+    "subtraction",
+    "multiplication",
+    "division"
+   ],
+   "answer": "addition",
    "generated": true,
    "sourcePage": 87,
    "source": "authored"
@@ -416,13 +3186,14 @@
    "id": "g|sec-2|ict|en|5#3",
    "lessonId": "g|sec-2|ict|en|5",
    "format": "mcq",
-   "prompt": "The operator $x++ means:",
+   "prompt": "The operator - in PHP refers to",
    "options": [
-    "$x = $x - 1 (decrease by 1)",
-    "$x = $x + 1 (increase by 1)",
-    "$x = $x * 1 (multiply by 1)"
+    "subtraction",
+    "addition",
+    "remainder",
+    "division"
    ],
-   "answer": "$x = $x + 1 (increase by 1)",
+   "answer": "subtraction",
    "generated": true,
    "sourcePage": 87,
    "source": "authored"
@@ -430,76 +3201,731 @@
   {
    "id": "g|sec-2|ict|en|5#4",
    "lessonId": "g|sec-2|ict|en|5",
-   "format": "blank",
-   "prompt": "In PHP, the operator != means ______ .",
-   "answer": "not equal",
+   "format": "mcq",
+   "prompt": "The operator * in PHP refers to",
+   "options": [
+    "multiplication",
+    "division",
+    "addition",
+    "comparison"
+   ],
+   "answer": "multiplication",
    "generated": true,
-   "sourcePage": 88,
+   "sourcePage": 87,
    "source": "authored"
   },
   {
    "id": "g|sec-2|ict|en|5#5",
    "lessonId": "g|sec-2|ict|en|5",
    "format": "mcq",
-   "prompt": "The logical operators in PHP are symbolized as:",
+   "prompt": "The operator / in PHP refers to",
    "options": [
-    "+ , - and * (arithmetic operators)",
-    "|| , && and ! (logical operators)",
-    "== , != and > (comparison operators)"
+    "division",
+    "remainder",
+    "subtraction",
+    "equality"
    ],
-   "answer": "|| , && and ! (logical operators)",
+   "answer": "division",
    "generated": true,
-   "sourcePage": 88,
+   "sourcePage": 87,
    "source": "authored"
   },
   {
    "id": "g|sec-2|ict|en|5#6",
    "lessonId": "g|sec-2|ict|en|5",
-   "format": "blank",
-   "prompt": "In the IF statement, if the result of the condition is ______ , the program can implement specific code.",
-   "answer": "true",
+   "format": "mcq",
+   "prompt": "The operator % in PHP refers to",
+   "options": [
+    "remainder",
+    "division",
+    "addition",
+    "greater than"
+   ],
+   "answer": "remainder",
    "generated": true,
-   "sourcePage": 88,
+   "sourcePage": 87,
    "source": "authored"
   },
   {
    "id": "g|sec-2|ict|en|5#7",
    "lessonId": "g|sec-2|ict|en|5",
    "format": "mcq",
-   "prompt": "The number of types of operators in the PHP language mentioned in the lesson is:",
+   "prompt": "The outcome of 3+2 in PHP is",
    "options": [
-    "three",
-    "five",
-    "two"
+    "5",
+    "6",
+    "1",
+    "32"
    ],
-   "answer": "three",
+   "answer": "5",
    "generated": true,
    "sourcePage": 87,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#8",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "The outcome of 5*2 in PHP is",
+   "options": [
+    "10",
+    "7",
+    "3",
+    "25"
+   ],
+   "answer": "10",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#9",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "The compared operator == refers to",
+   "options": [
+    "Equal",
+    "Not Equal",
+    "Greater Than",
+    "Less Than"
+   ],
+   "answer": "Equal",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#10",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "The compared operator != refers to",
+   "options": [
+    "Not Equal",
+    "Equal",
+    "Greater Than Or Equal",
+    "Less Than"
+   ],
+   "answer": "Not Equal",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#11",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "The compared operator >= refers to",
+   "options": [
+    "Greater Than Or Equal",
+    "Greater Than",
+    "Less Than Or Equal",
+    "Equal"
+   ],
+   "answer": "Greater Than Or Equal",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#12",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "The compared operator <= refers to",
+   "options": [
+    "Less Than Or Equal",
+    "Less Than",
+    "Greater Than",
+    "Not Equal"
+   ],
+   "answer": "Less Than Or Equal",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#13",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "Logical operators in PHP are symbolized as",
+   "options": [
+    "|| or OR and &&",
+    "+ and -",
+    "== and !=",
+    "> and <"
+   ],
+   "answer": "|| or OR and &&",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#14",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "The If statement executes the code in brackets when",
+   "options": [
+    "the output of the condition is true",
+    "the output of the condition is false",
+    "the program starts",
+    "the page is printed"
+   ],
+   "answer": "the output of the condition is true",
+   "generated": true,
+   "sourcePage": 89,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#15",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "A logical condition compares between",
+   "options": [
+    "two variables or a variable and a constant",
+    "two servers",
+    "two databases",
+    "two printers"
+   ],
+   "answer": "two variables or a variable and a constant",
+   "generated": true,
+   "sourcePage": 89,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#16",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "An example of a logical condition is",
+   "options": [
+    "Degree > 50",
+    "print the page",
+    "open the database",
+    "save the file"
+   ],
+   "answer": "Degree > 50",
+   "generated": true,
+   "sourcePage": 89,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#17",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "The sign \"=\" in the code ($A = \"First\";) represents",
+   "options": [
+    "the assignment operator",
+    "the logical equal operator",
+    "a comparison",
+    "a comment"
+   ],
+   "answer": "the assignment operator",
+   "generated": true,
+   "sourcePage": 90,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#18",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "The sign \"==\" with the If statement represents",
+   "options": [
+    "a logical operator (Equal)",
+    "the assignment operator",
+    "a mathematical operator",
+    "a comment"
+   ],
+   "answer": "a logical operator (Equal)",
+   "generated": true,
+   "sourcePage": 90,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#19",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "Each sentence in the PHP language ends with",
+   "options": [
+    "a semicolon ;",
+    "a colon :",
+    "a full stop .",
+    "a comma ,"
+   ],
+   "answer": "a semicolon ;",
+   "generated": true,
+   "sourcePage": 90,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#20",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "The Else part of the If statement contains",
+   "options": [
+    "the code executed when the condition is not achieved",
+    "the code executed when the condition is achieved",
+    "the database connection",
+    "the page header"
+   ],
+   "answer": "the code executed when the condition is not achieved",
+   "generated": true,
+   "sourcePage": 90,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#21",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "The If code is fully considered",
+   "options": [
+    "one sentence",
+    "two sentences",
+    "a database table",
+    "a web page"
+   ],
+   "answer": "one sentence",
+   "generated": true,
+   "sourcePage": 91,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#22",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "The Elseif statement is used when",
+   "options": [
+    "there is more than one condition to check",
+    "there is no condition",
+    "the database is closed",
+    "the page is printed"
+   ],
+   "answer": "there is more than one condition to check",
+   "generated": true,
+   "sourcePage": 92,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#23",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "In the example where $X=5, the message printed is",
+   "options": [
+    "the number is positive",
+    "the number is negative",
+    "the number equals zero",
+    "nothing"
+   ],
+   "answer": "the number is positive",
+   "generated": true,
+   "sourcePage": 92,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#24",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "The colon (:) in the PHP code helped to",
+   "options": [
+    "write more than one sentence in one line instead of using brackets",
+    "connect to the database",
+    "print the page",
+    "close the file"
+   ],
+   "answer": "write more than one sentence in one line instead of using brackets",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#25",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "The Switch statement is one of",
+   "options": [
+    "the conditional statements in the PHP language",
+    "the mathematical operators",
+    "the database tables",
+    "the HTML tags"
+   ],
+   "answer": "the conditional statements in the PHP language",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#26",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "In the Switch statement a number of conditions are checked and",
+   "options": [
+    "each time a condition is achieved a specific code is executed",
+    "all conditions are executed together",
+    "no condition is executed",
+    "the database is deleted"
+   ],
+   "answer": "each time a condition is achieved a specific code is executed",
+   "generated": true,
+   "sourcePage": 93,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#27",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "We can exit the switch statement without doing anything by using",
+   "options": [
+    "Exit",
+    "Stop",
+    "Close",
+    "End"
+   ],
+   "answer": "Exit",
+   "generated": true,
+   "sourcePage": 94,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#28",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "In the Switch statement, case can take",
+   "options": [
+    "more than one value",
+    "only one value",
+    "no value",
+    "a database name"
+   ],
+   "answer": "more than one value",
+   "generated": true,
+   "sourcePage": 94,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#29",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "blank",
+   "prompt": "The operator % in PHP refers to the ______",
+   "answer": "remainder",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#30",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "blank",
+   "prompt": "The compared operator != refers to Not ______",
+   "answer": "Equal",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#31",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "blank",
+   "prompt": "The logical operator && means ______",
+   "answer": "And",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#32",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "blank",
+   "prompt": "Each sentence in PHP ends with a ______",
+   "answer": "semicolon",
+   "generated": true,
+   "sourcePage": 90,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#33",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "blank",
+   "prompt": "The sign = in the code represents the ______ operator",
+   "answer": "assignment",
+   "generated": true,
+   "sourcePage": 90,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#34",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "blank",
+   "prompt": "We can exit the switch statement by using ______",
+   "answer": "Exit",
+   "generated": true,
+   "sourcePage": 94,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#35",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "There are three types of operators in PHP.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 90,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#36",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "The operator * refers to division.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 90,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#37",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "The sign = represents the assignment operator.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 90,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#38",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "The sign == with If represents the logical equal operator.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 90,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#39",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "Each sentence in PHP ends with a semicolon.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 90,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|5#40",
+   "lessonId": "g|sec-2|ict|en|5",
+   "format": "mcq",
+   "prompt": "The Switch statement is a conditional statement in PHP.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 90,
    "source": "authored"
   },
   {
    "id": "g|sec-2|ict|en|6#1",
    "lessonId": "g|sec-2|ict|en|6",
    "format": "mcq",
-   "prompt": "The add term page is named:",
+   "prompt": "The Add_Term.php page is used to",
    "options": [
-    "Edit_term.php",
-    "Help.php",
-    "Add_Term.php"
+    "add a new term to the dictionary",
+    "delete a term",
+    "search a term",
+    "edit a term"
    ],
-   "answer": "Add_Term.php",
+   "answer": "add a new term to the dictionary",
    "generated": true,
-   "sourcePage": 59,
-   "source": "authored",
-   "needsHumanReview": true,
-   "reviewNote": "صفحة السؤال 59 بره نطاق الدرس (95–95)"
+   "sourcePage": 95,
+   "source": "authored"
   },
   {
    "id": "g|sec-2|ict|en|6#2",
    "lessonId": "g|sec-2|ict|en|6",
+   "format": "mcq",
+   "prompt": "The interface of the add_term page can be designed through",
+   "options": [
+    "one of the applications used to create web pages such as Expression Web",
+    "MySQL only",
+    "the printer driver",
+    "the network cable"
+   ],
+   "answer": "one of the applications used to create web pages such as Expression Web",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|6#3",
+   "lessonId": "g|sec-2|ict|en|6",
+   "format": "mcq",
+   "prompt": "The add_term page is saved in",
+   "options": [
+    "the site folder on the computer",
+    "the printer memory",
+    "an e-mail message",
+    "a printed book"
+   ],
+   "answer": "the site folder on the computer",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|6#4",
+   "lessonId": "g|sec-2|ict|en|6",
+   "format": "mcq",
+   "prompt": "The PHP code of the add_term page must include",
+   "options": [
+    "the Header and Connection pages",
+    "the printer settings",
+    "the firewall only",
+    "the help page only"
+   ],
+   "answer": "the Header and Connection pages",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|6#5",
+   "lessonId": "g|sec-2|ict|en|6",
+   "format": "mcq",
+   "prompt": "The Connection page is included in order to",
+   "options": [
+    "open a connection to the database",
+    "display the banner",
+    "print the page",
+    "close the site"
+   ],
+   "answer": "open a connection to the database",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|6#6",
+   "lessonId": "g|sec-2|ict|en|6",
+   "format": "mcq",
+   "prompt": "The Header page is included in order to",
+   "options": [
+    "display the banner and the hyperlinks on the page",
+    "open the database connection",
+    "delete a term",
+    "print the page"
+   ],
+   "answer": "display the banner and the hyperlinks on the page",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|6#7",
+   "lessonId": "g|sec-2|ict|en|6",
+   "format": "mcq",
+   "prompt": "After creating the add_term page we must",
+   "options": [
+    "verify that the term is added in the database",
+    "delete the database",
+    "close the server",
+    "print all terms"
+   ],
+   "answer": "verify that the term is added in the database",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|6#8",
+   "lessonId": "g|sec-2|ict|en|6",
    "format": "blank",
-   "prompt": "The add_term page code includes the ______ page and the Connection page.",
-   "answer": "Header",
+   "prompt": "The page used to add a new term is ______",
+   "answer": "Add_Term.php",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|6#9",
+   "lessonId": "g|sec-2|ict|en|6",
+   "format": "blank",
+   "prompt": "The add_term page includes the Header and ______ pages",
+   "answer": "Connection",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|6#10",
+   "lessonId": "g|sec-2|ict|en|6",
+   "format": "mcq",
+   "prompt": "The add_term page is used to add a new term.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|6#11",
+   "lessonId": "g|sec-2|ict|en|6",
+   "format": "mcq",
+   "prompt": "The add_term page does not need a database connection.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|6#12",
+   "lessonId": "g|sec-2|ict|en|6",
+   "format": "mcq",
+   "prompt": "The Header page displays the banner and hyperlinks.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|ict|en|6#13",
+   "lessonId": "g|sec-2|ict|en|6",
+   "format": "mcq",
+   "prompt": "After adding a term we verify it in the database.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True",
    "generated": true,
    "sourcePage": 95,
    "source": "authored"
@@ -509,37 +3935,37 @@
   {
    "lessonId": "g|sec-2|ict|en|0",
    "title": "The first topic: Cybernetic Entrance of the Project",
-   "count": 7
+   "count": 68
   },
   {
    "lessonId": "g|sec-2|ict|en|1",
    "title": "The second topic: Planning the project site of \"Illustrated Dictionary of Computer Terms\"",
-   "count": 5
+   "count": 42
   },
   {
    "lessonId": "g|sec-2|ict|en|2",
    "title": "The First topic: Design Web Site Pages",
-   "count": 5
+   "count": 34
   },
   {
    "lessonId": "g|sec-2|ict|en|3",
    "title": "The Second topic: Create a Database",
-   "count": 6
+   "count": 32
   },
   {
    "lessonId": "g|sec-2|ict|en|4",
    "title": "First topic: The PHP & HTML languages and applications of designing web sites",
-   "count": 7
+   "count": 37
   },
   {
    "lessonId": "g|sec-2|ict|en|5",
    "title": "The second topic: Transactions and conditional sentences in the language PHP",
-   "count": 7
+   "count": 40
   },
   {
    "lessonId": "g|sec-2|ict|en|6",
    "title": "The third topic: \"Add_Term.php\" page",
-   "count": 2
+   "count": 13
   }
  ],
  "lessons": [
