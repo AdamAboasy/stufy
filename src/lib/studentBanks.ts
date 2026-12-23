@@ -36,7 +36,7 @@
  * لوحدها والباقي بيفضل ظاهر.
  */
 import type { BankMeta } from './questionIndex.ts';
-import type { LanguageTrack } from '../types/index.ts';
+import type { LanguageTrack, StudyLanguage } from '../types/index.ts';
 import { filterBanksByReligion } from '../data/academicPath.ts';
 
 export type EducationSystemKey = 'general' | 'azhar' | 'baccalaureate';
@@ -105,8 +105,10 @@ export interface StudentBankFilter {
   stageId?: string | null;
   /** `AcademicPath.system` */
   system?: EducationSystemKey | null;
-  /** `AcademicPath.languageTrack` — لغة دراسة الطالب (لغات / عربي) */
+  /** `AcademicPath.languageTrack` — لغات ولا عربي */
   languageTrack?: LanguageTrack | null;
+  /** `AcademicPath.studyLanguage` — لغة دراسة طالب «لغات» (إنجليزي/فرنساوي) */
+  studyLanguage?: StudyLanguage | null;
   /** `AcademicPath.secondLanguage` */
   secondLanguage?: string | null;
   /** `AcademicPath.bacTrack` */
@@ -152,6 +154,16 @@ const BOOK_LANGUAGE_ORDER: Partial<Record<LanguageTrack, string[]>> = {
   arabic: ['ar', 'en', 'fr']
 };
 
+/**
+ * ترتيب نسخ المادة حسب لغة الدراسة المسجّلة لطالب «لغات»: الإنجليزي بياخد
+ * الإنجليزي، والفرنساوي بياخد الفرنساوي، وبعد كده نسخة اللغة التانية (مادة
+ * مالهاش نسخة بلغته)، وأخيرًا العربي — عشان مفيش مادة تختفي.
+ */
+const STUDY_LANGUAGE_ORDER: Record<StudyLanguage, string[]> = {
+  english: ['en', 'fr', 'ar'],
+  french: ['fr', 'en', 'ar']
+};
+
 /** لغات الكتاب اللي بتتكرر بيها نسخ المادة (`any`/`ext` مش نسخة لغوية) */
 const BOOK_LANGUAGES: string[] = ['ar', 'en', 'fr'];
 
@@ -167,9 +179,14 @@ const BOOK_LANGUAGES: string[] = ['ar', 'en', 'fr'];
  */
 export const filterBanksByLanguage = (
   banks: BankMeta[],
-  languageTrack?: LanguageTrack | null
+  languageTrack?: LanguageTrack | null,
+  studyLanguage?: StudyLanguage | null
 ): BankMeta[] => {
-  const order = languageTrack ? BOOK_LANGUAGE_ORDER[languageTrack] : null;
+  // لغة الدراسة المسجّلة أولًا (طالب «لغات»)، وبعدها ترتيب لغة المسار
+  const order =
+    (studyLanguage ? STUDY_LANGUAGE_ORDER[studyLanguage] : null) ??
+    (languageTrack ? BOOK_LANGUAGE_ORDER[languageTrack] : null) ??
+    null;
   if (!order) return banks;
 
   const groups = new Map<string, BankMeta[]>();
@@ -243,5 +260,5 @@ export const banksForStudent = (banks: BankMeta[], filter: StudentBankFilter): B
 
   // لغة الكتاب: نسخة واحدة لكل مادة، وآخر خطوة بعد كل الفلاتر عشان ما توسّعش
   // اللي قبلها وما تختارش نسخة لمادة اتشالت أصلًا.
-  return filterBanksByLanguage(picked, filter.languageTrack);
+  return filterBanksByLanguage(picked, filter.languageTrack, filter.studyLanguage);
 };
