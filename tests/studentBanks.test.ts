@@ -228,3 +228,63 @@ test('فهرس المانيفست مطابق لملفات البنوك: عدد �
   const mismatched = banks.filter(bank => fileQuestions.get(bank.bookKey) !== bank.questions);
   assert.deepEqual(mismatched.map(bank => bank.bookKey), []);
 });
+
+/**
+ * الباج اللي آدم بلّغ عنه ٢٣/١٢: طالب عربي كان بيشوف الأحياء ثلاث مرات
+ * (عربي/إنجليزي/فرنسي) لأن الفلترة على لغة الكتاب ما كانتش موجودة.
+ * القاعدة: نسخة واحدة لكل مادة حسب `languageTrack`، والغايب = من غير فلتر.
+ */
+test('لغة الكتاب: طالب عربي بيشوف نسخة عربي واحدة للأحياء، مش ثلاث نسخ', () => {
+  const base = {
+    stageId: 'sec-3',
+    system: 'general' as const,
+    subjectIds: ['arabic', 'english', 'biology', 'chemistry', 'physics', 'geology']
+  };
+  const arabic = banksForStudent(banks, { ...base, languageTrack: 'arabic' });
+  const biology = arabic.filter(bank => partsOf(bank.bookKey).subject === 'biology');
+  assert.deepEqual(biology.map(bank => bank.bookKey), ['g|sec-3|biology|ar']);
+  assert.equal(arabic.length, 6);
+  assert.equal(total(arabic), fileTotal(arabic));
+
+  const languages = banksForStudent(banks, { ...base, languageTrack: 'languages' });
+  assert.deepEqual(
+    languages.filter(bank => partsOf(bank.bookKey).subject === 'biology').map(bank => bank.bookKey),
+    ['g|sec-3|biology|en']
+  );
+  assert.equal(languages.length, 6);
+  assert.equal(total(languages), fileTotal(languages));
+});
+
+test('لغة الكتاب: الحساب القديم اللي مالوش لغة بيفضل شايف كل النسخ (مفيش حد بيخسر حاجة)', () => {
+  const noLanguage = banksForStudent(banks, {
+    stageId: 'sec-3',
+    system: 'general',
+    subjectIds: ['arabic', 'english', 'biology', 'chemistry', 'physics', 'geology']
+  });
+  assert.equal(noLanguage.length, 11);
+  assert.equal(total(noLanguage), fileTotal(noLanguage));
+  assert.equal(noLanguage.filter(bank => partsOf(bank.bookKey).subject === 'biology').length, 3);
+});
+
+test('لغة الكتاب: مادة مالهاش نسخة بلغة الطالب بتفضل ظاهرة (مفيش مادة بتختفي)', () => {
+  // بكالوريا تانية: أعمال فيها نسخة إنجليزي وفرنساوي بس، مفيش عربي
+  const picked = banksForStudent(banks, {
+    stageId: 'sec-2',
+    system: 'baccalaureate',
+    subjectIds: ['business-admin'],
+    languageTrack: 'arabic'
+  });
+  assert.equal(picked.length, 1);
+  assert.equal(partsOf(picked[0].bookKey).subject, 'business-admin');
+});
+
+test('لغة الكتاب: البنوك اللي لغتها مش لغة كتاب (`any`/`ext`) ما بتتشالش', () => {
+  const picked = banksForStudent(banks, {
+    stageId: 'prep-1',
+    system: 'azhar',
+    subjectIds: ['arabic', 'usul-din'],
+    languageTrack: 'arabic'
+  });
+  assert.ok(picked.length > 0);
+  for (const bank of picked) assert.ok(['any', 'ar'].includes(partsOf(bank.bookKey).track), bank.bookKey);
+});
