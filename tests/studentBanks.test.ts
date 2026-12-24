@@ -72,10 +72,12 @@ test('رياضة تالتة: اختيار «math» يطلع math-pure بس، م�
 
 test('رياضة تانية ثانوي: العائلة كلها بتفضل (المنهج بيعتبرها مادة واحدة)', () => {
   const picked = banksForStudent(banks, { stageId: 'sec-2', system: 'general', subjectIds: ['math'] });
-  // `math-general` مالهاش نسخة عربي، فبتتشال من طالب عربي (٢٤/١٢)
-  assert.equal(picked.length, 2);
+  // `math-general` بقى لها نسخة عربي (٢٤/١٢)، فبقت بتظهر لطالب عربي كمان
+  assert.equal(picked.length, 3);
   assert.equal(total(picked), fileTotal(picked));
-  assert.deepEqual([...new Set(subjects(picked))].sort(), ['math-applied', 'math-pure']);
+  assert.deepEqual([...new Set(subjects(picked))].sort(), ['math-applied', 'math-general', 'math-pure']);
+  const general = picked.filter(bank => partsOf(bank.bookKey).subject === 'math-general');
+  assert.deepEqual(general.map(bank => partsOf(bank.bookKey).track), ['ar']);
 });
 
 test('«arabic» مش بتسحب «arabic-grammar»', () => {
@@ -146,11 +148,12 @@ test('طالب من غير مسار: بنوك عام بس — نفس صف «عا
   }
 
   // نفس الحاجة لما النظام يتبعت null صريح (الحساب القديم من غير academicPath)
-  // ١٣ مش ٢٠، لسببين مع بعض:
-  // - `math-general` و`ict` مالهومش نسخة عربي، وطالب عربي مابيشوفهومش (#329)
+  // ١٤ مش ٢٠، لسببين مع بعض:
+  // - `ict` مالهاش نسخة عربي وطالب عربي مابيشوفهاش (#329). `math-general` بقى
+  //   لها نسخة عربي (٢٤/١٢) فبقت داخلة في العدّ
   // - بنوك `second-*` مابتظهرش قبل ما الطالب يختار لغته التانية (#328)
   const sec2 = banksForStudent(banks, { stageId: 'sec-2', system: null });
-  assert.equal(sec2.length, 13);
+  assert.equal(sec2.length, 14);
   assert.equal(total(sec2), fileTotal(sec2));
   assert.notEqual(total(sec2), 26743); // الاتحاد اللي كان بيحصل قبل الإصلاح
 });
@@ -341,7 +344,13 @@ test('لغة الدراسة بتغلب لغة المسار: طالب «لغات�
 test('طالب عربي مش بيشوف كتاب بلغة تانية لمادة مالهاش نسخة عربي', () => {
   const arabic = banksForStudent(banks, { stageId: 'sec-2', system: 'general' });
   const arabicSubjects = subjects(arabic);
-  assert.ok(!arabicSubjects.includes('math-general'), 'math-general ظهر بالإنجليزي لطالب عربي');
+  // `math-general` بقى لها نسخة عربي (٢٤/١٢): بتظهر، بس بالعربي مش بالإنجليزي
+  assert.ok(arabicSubjects.includes('math-general'), 'math-general مش ظاهر لطالب عربي');
+  assert.deepEqual(
+    arabic.filter(bank => partsOf(bank.bookKey).subject === 'math-general').map(bank => partsOf(bank.bookKey).track),
+    ['ar'],
+    'math-general ظهر بالإنجليزي لطالب عربي'
+  );
   assert.ok(!arabicSubjects.includes('ict'), 'ict ظهر بالإنجليزي لطالب عربي');
 
   // نفس المواد بتفضل ظاهرة لطالب «لغات» إنجليزي: النسخة الإنجليزية هي لغته
