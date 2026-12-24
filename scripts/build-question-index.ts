@@ -44,6 +44,8 @@ interface BankRow {
   problems: number;
   sourceNoteAr?: string;
   sourceNoteEn?: string;
+  /** اسم الكتاب اللي البنك متجمّع منه (بنوك الكتب الخارجية) */
+  sourceBook?: string;
   lessons: (string | number)[][];
 }
 
@@ -99,6 +101,9 @@ const rowFor = (file: string, bank: QuestionBank): BankRow => {
   };
   if (bank.sourceNoteAr) row.sourceNoteAr = bank.sourceNoteAr;
   if (bank.sourceNoteEn) row.sourceNoteEn = bank.sourceNoteEn;
+  // اسم الكتاب الخارجي: الشاشة بتسمّي البنك بيه في «أسئلتي» وفي الكويز
+  const bookName = (bank.sourceBook ?? bank.meta?.sourceBook ?? '').trim();
+  if (bookName) row.sourceBook = bookName;
   return row;
 };
 

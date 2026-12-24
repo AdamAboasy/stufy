@@ -102,6 +102,10 @@ export interface QuestionBank {
   sourceNoteAr?: string;
   /** نفس الملاحظة بالإنجليزي. سجل تدقيق داخلي، ما بيتعرضش للطالب. اختياري. */
   sourceNoteEn?: string;
+  /** اسم الكتاب اللي البنك ده متجمّع منه (بنوك الكتب الخارجية). اختياري */
+  sourceBook?: string;
+  /** بيانات بناء البنك من خط الإنتاج: معرّف البنك واسم الكتاب. اختياري */
+  meta?: { bankId?: string; sourceBook?: string };
   generated: true;
   questions: GeneratedQuestion[];
   perLesson: LessonSummary[];

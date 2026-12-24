@@ -5,6 +5,12 @@ import { loadBank, loadManifest } from '../../data/questions';
 import { BANK_STALE_MS, MANIFEST_STALE_MS } from '../../lib/queryClient';
 import { lessonForPagesIn, lessonsWithQuestions, lessonViews, visibleCounts, type BankMeta, type HiddenByLesson, type LessonView, type Manifest } from '../../lib/questionIndex';
 import { banksForStudent, effectiveSubjectIds } from '../../lib/studentBanks';
+import {
+  bankBookName,
+  isExternalBank,
+  sourceChoiceLabel,
+  type SourceChoice
+} from '../../lib/questionSource';
 import { bookParts, subjectLabel, languageLabel } from '../../lib/subjects';
 import { firstMissingQuestion, QUESTION_ERRORS, RELIGIOUS_EDUCATION_SUBJECT, STUDY_LANGUAGES } from '../../data/academicPath';
 import type { AcademicPath, ReligiousEducation, Student, StudyLanguage, StudySession } from '../../types';
@@ -152,6 +158,9 @@ interface OpenAttempt {
 /** جمع عربي مبسّط للعدّاد: سؤال / سؤالان / أسئلة */
 const qWord = (n: number): string => (n === 1 ? 'سؤال' : n === 2 ? 'سؤالان' : 'أسئلة');
 
+/** ترتيب بار المصادر: «الكل» الأول عشان الشاشة تفضل زي الأول لمن مش عايز يختار */
+const SOURCE_CHOICES: SourceChoice[] = ['all', 'ministry', 'external', 'generated'];
+
 export const StudentQuestions: React.FC<Props> = ({
   isArabic,
   stageId,
@@ -272,6 +281,39 @@ export const StudentQuestions: React.FC<Props> = ({
   }, [metas, searchResults]);
 
   const [open, setOpen] = useState<OpenAttempt | null>(null);
+  // مصدر الأسئلة اللي الطالب اختاره من البار: آدم ٢٤/١٢ عايزه يختار يحل منين
+  const [sourceChoice, setSourceChoice] = useState<SourceChoice>('all');
+  // كل اختيار في البار بياخد بنوكه ودروسه: «كتاب الوزارة» بنوك الوزارة،
+  // «كتب خارجية» بنوك `ext`/`ext-<كتاب>`، «مولدة» الدروس اللي فيها أسئلة مولّدة
+  // في أي بنك، و«الكل» زي الشاشة الأول بالظبط.
+  const sourceMetas = useMemo(() => {
+    if (sourceChoice === 'ministry') return metas.filter(meta => !isExternalBank(meta.bookKey));
+    if (sourceChoice === 'external') return metas.filter(meta => isExternalBank(meta.bookKey));
+    return metas;
+  }, [metas, sourceChoice]);
+  const lessonInSource = React.useCallback(
+    (lesson: LessonView): boolean => {
+      if (sourceChoice === 'generated') return lesson.authored > 0;
+      if (sourceChoice === 'ministry' || sourceChoice === 'external') return lesson.printed > 0;
+      return true;
+    },
+    [sourceChoice]
+  );
+  /** عدّاد الدروس لكل اختيار: أرقام المانيفست، عشان الطالب يعرف فيه إيه قبل ما يدوس */
+  const sourceCounts = useMemo(() => {
+    const out: Record<SourceChoice, number> = { all: 0, ministry: 0, external: 0, generated: 0 };
+    for (const meta of metas) {
+      const external = isExternalBank(meta.bookKey);
+      for (const lesson of lessonViews(meta)) {
+        if (lesson.total === 0) continue;
+        out.all += 1;
+        if (external) out.external += 1;
+        else out.ministry += 1;
+        if (lesson.authored > 0) out.generated += 1;
+      }
+    }
+    return out;
+  }, [metas]);
   const openKey = open?.meta.bookKey ?? null;
   const close = React.useCallback(() => setOpen(null), []);
   useModalEscape(open !== null, close);
@@ -957,11 +999,44 @@ export const StudentQuestions: React.FC<Props> = ({
         </div>
       )}
 
+      <div
+        role="group"
+        aria-label={isArabic ? 'مصدر الأسئلة' : 'Question source'}
+        className="grid grid-cols-4 gap-1 rounded-2xl border border-line bg-surface-raised p-1"
+      >
+        {SOURCE_CHOICES.map(choice => {
+          const active = sourceChoice === choice;
+          const lessonsHere = sourceCounts[choice];
+          return (
+            <button
+              key={choice}
+              type="button"
+              aria-pressed={active}
+              onClick={() => setSourceChoice(choice)}
+              className={`min-h-[44px] rounded-xl px-1 py-1 text-[11px] font-bold leading-tight transition-colors ${
+                active ? 'bg-brand-blue text-white' : 'text-slate-600 hover:bg-slate-50'
+              }`}
+            >
+              <span className="block">{sourceChoiceLabel(choice, isArabic)}</span>
+              <span className={`block text-[10px] font-normal ${active ? 'text-white' : 'text-slate-500'}`}>
+                {lessonsHere > 0
+                  ? isArabic
+                    ? `${lessonsHere} درس`
+                    : `${lessonsHere} ${lessonsHere === 1 ? 'lesson' : 'lessons'}`
+                  : isArabic
+                    ? 'مفيش'
+                    : 'none'}
+              </span>
+            </button>
+          );
+        })}
+      </div>
+
       <div className="flex items-center gap-1.5 text-[11px] text-amber-800 bg-amber-50 border border-amber-200 rounded-xl px-3 py-2">
         <Sparkles className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
         <span>{isArabic
-          ? 'كل سؤال مكتوب فوقه مصدره: منقول من كتاب الوزارة كما هو، أو مولّد من نص الدرس.'
-          : 'Every question says where it came from: taken from the Ministry book as it is, or generated from the lesson text.'}</span>
+          ? 'كل سؤال مكتوب تحته مصدره: كتاب الوزارة، أو اسم الكتاب الخارجي اللي جه منه، أو «مولّد من نص الدرس».'
+          : 'Every question says where it came from: the Ministry book, the other book it was copied from, or generated from the lesson text.'}</span>
       </div>
 
       {fromSessions.length > 0 && (
@@ -982,9 +1057,27 @@ export const StudentQuestions: React.FC<Props> = ({
         </div>
       )}
 
-      {metas.map(meta => {
-        const lessons = lessonsWithQuestions(meta, hiddenByLesson);
+      {sourceMetas.length === 0 || sourceMetas.every(meta => lessonsWithQuestions(meta, hiddenByLesson).filter(lessonInSource).length === 0) ? (
+        <p className="text-xs text-slate-500 px-1">
+          {sourceChoice === 'external'
+            ? isArabic
+              ? 'مفيش كتب خارجية لموادك لسه. اختار «الكل» أو «كتاب الوزارة».'
+              : 'No other books for your subjects yet. Pick “All” or “Ministry book”.'
+            : sourceChoice === 'generated'
+              ? isArabic
+                ? 'مفيش أسئلة مولّدة لموادك لسه. اختار «الكل» أو «كتاب الوزارة».'
+                : 'No generated questions for your subjects yet. Pick “All” or “Ministry book”.'
+              : isArabic
+                ? 'مفيش أسئلة في المصدر ده لموادك.'
+                : 'No questions in this source for your subjects.'}
+        </p>
+      ) : null}
+
+      {sourceMetas.map(meta => {
+        const lessons = lessonsWithQuestions(meta, hiddenByLesson).filter(lessonInSource);
         if (lessons.length === 0) return null;
+        const external = isExternalBank(meta.bookKey);
+        const bookName = external ? bankBookName(meta) : '';
         // عنوان المادة بالعربي (مش السلَج الخام) + شارة لغة النسخة لما البنك
         // ليه نسخ ar/en/fr — من غيرها نسختي الكيمياء بتبنوا بنفس العنوان
         const parts = bookParts(meta.bookKey);
@@ -996,16 +1089,30 @@ export const StudentQuestions: React.FC<Props> = ({
               {subjectLabel(parts.subject, isArabic)}
               {lang && ` · ${lang}`}
             </h2>
+            {external && (
+              <p className="text-[11px] text-slate-500 -mt-1 break-words" {...dirProps(bookName || '')}>
+                {isArabic ? 'كتاب خارجي' : 'Other book'}
+                {bookName ? ` · ${bookName}` : ''}
+              </p>
+            )}
             <ul className="divide-y divide-line rounded-xl border border-line bg-surface-raised">
               {lessons.map(lesson => {
                 const counts = visibleCounts(lesson, hiddenByLesson);
                 // العدّاد بيقول اللي الطالب هياخده فعلًا، مش حجم البنك: مجاني
                 // بيدخل الدرس وبياخد أول ١٠، فاللي جنب الدرس ١٠ من ١٢٢ مش ١٢٢.
+                // ولما الطالب يختار مصدر، العدّاد بيعدّ أسئلة المصدر ده بس
+                // (المانيفست بيحمل عدّاد المطبوع والمولّد لكل درس).
                 const perLesson = limits.maxQuestionsPerLesson;
+                const sourceTotal =
+                  sourceChoice === 'generated'
+                    ? lesson.authored
+                    : sourceChoice === 'all'
+                      ? counts.total
+                      : lesson.printed;
                 const servedHere = Number.isFinite(perLesson)
-                  ? Math.min(counts.total, Math.max(0, perLesson))
-                  : counts.total;
-                const cappedHere = servedHere < counts.total;
+                  ? Math.min(sourceTotal, Math.max(0, perLesson))
+                  : sourceTotal;
+                const cappedHere = servedHere < sourceTotal;
                 return (
                   <li key={lesson.lessonId}>
                     <button
@@ -1016,8 +1123,16 @@ export const StudentQuestions: React.FC<Props> = ({
                       <span className="text-[11px] text-slate-500 text-end leading-tight whitespace-nowrap shrink-0">
                         {cappedHere
                           ? isArabic
-                            ? `${servedHere} من ${counts.total}`
-                            : `${servedHere} of ${counts.total}`
+                            ? `${servedHere} من ${sourceTotal}`
+                            : `${servedHere} of ${sourceTotal}`
+                          : sourceChoice === 'generated'
+                          ? isArabic
+                            ? `${servedHere} ${qWord(servedHere)} مولّدة`
+                            : `${servedHere} generated`
+                          : sourceChoice === 'ministry' || sourceChoice === 'external'
+                          ? isArabic
+                            ? `${servedHere} ${qWord(servedHere)}`
+                            : `${servedHere} q`
                           : [
                               counts.graded > 0 && (isArabic ? `${counts.graded} ${qWord(counts.graded)}` : `${counts.graded} q`),
                               counts.reviewed > 0 &&
@@ -1045,6 +1160,7 @@ export const StudentQuestions: React.FC<Props> = ({
           bank={bank}
           lessonId={open.lesson.lessonId}
           lessonTitle={open.lesson.title}
+          onlySource={sourceChoice === 'generated' ? 'authored' : sourceChoice === 'all' ? undefined : 'printed'}
           onClose={close}
           onResult={
             onQuizResult

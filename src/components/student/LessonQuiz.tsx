@@ -8,6 +8,7 @@ import {
   type QuestionBank
 } from '../../lib/questions';
 import { dirProps } from '../../lib/bidi';
+import { bankFileBookName, generatedSectionCopy, printedSectionCopy } from '../../lib/questionSource';
 import { cappedNotice } from '../../lib/tierGates';
 import type { SubscriptionPlan } from '../../types';
 import { LimitNotice } from './LimitNotice';
@@ -52,6 +53,11 @@ interface Props {
   notice?: string | null;
   /** باقة الطالب: بيتبني منها سطر «بتشوف أول N سؤال من M» لما الأسئلة تتقصّ */
   plan?: SubscriptionPlan;
+  /**
+   * مصدر واحد بس: الطالب اختار «كتاب الوزارة» ولا «كتب خارجية» ولا «مولدة»
+   * من بار «أسئلتي». من غيرها بنعرض القسمين زي الأول.
+   */
+  onlySource?: 'printed' | 'authored';
   /** عدد الأسئلة اللي اتقدّمت فعلاً. بيتنادى مرة واحدة عند فتح المحاولة */
   onServed?: (count: number) => void;
 }
@@ -60,9 +66,11 @@ interface Props {
  * اختبار قصير بعد ما الطالب يعلّم الدرس كمذاكرة.
  *
  * الأسئلة بتتقسم قسمين ما بيتخلطوش أبدًا:
- * - «أسئلة الكتاب»: منقولة من كتاب الوزارة كما هي.
- * - «تدريب إضافي»: مولّدة من نص الدرس، ومكتوب عليها إنها مش من الوزارة.
+ * - المطبوع: منسوخ من كتاب (كتاب الوزارة أو كتاب خارجي)، والقسم بيسمّي الكتاب
+ *   اللي أسئلته جوّاه فعلًا، مش «كتاب الوزارة» على طول.
+ * - «تدريب إضافي»: مولّد من نص الدرس، ومكتوب عليه إنه مش من أي كتاب.
  * الدرس اللي فيه مصدر واحد بس بيظهر بقسم واحد، من غير أي قسم فاضي.
+ * `onlySource` بتحصر المحاولة في مصدر واحد لما الطالب يختاره من بار «أسئلتي».
  *
  * حدود الباقة بتتطبّق هنا عند نقطة العرض نفسها: `maxQuestions` بتقصّ الأسئلة
  * اللي بتتقدّم للطالب (الأولوية للأسئلة المطبوعة وترتيب الدرس)، و`mode: 'review'`
@@ -131,36 +139,44 @@ export const LessonQuiz: React.FC<Props> = ({
   mode = 'exam',
   notice = null,
   plan,
+  onlySource,
   onServed
 }) => {
   const split = useMemo(() => questionsBySourceForLesson(bank, lessonId), [bank, lessonId]);
+  /** اسم الكتاب اللي البنك ده منه، عشان قسم الأسئلة المطبوعة يسمّي كتابه */
+  const bankName = useMemo(() => bankFileBookName(bank), [bank]);
 
   const allSections = useMemo<QuizSection[]>(() => {
     const out: QuizSection[] = [];
     const printedTotal = split.printed.graded.length + split.printed.reviewed.length;
     const authoredTotal = split.authored.graded.length + split.authored.reviewed.length;
-    if (printedTotal > 0) {
+    if (printedTotal > 0 && onlySource !== 'authored') {
+      // القسم بيسمّي الكتاب اللي أسئلته جوّاه فعلًا، مش «الوزارة» على طول
+      const copy = printedSectionCopy(
+        [...split.printed.graded, ...split.printed.reviewed],
+        isArabic,
+        bankName
+      );
       out.push({
         key: 'printed',
-        title: isArabic ? 'أسئلة الكتاب' : 'Book questions',
-        note: isArabic ? 'منقولة من كتاب الوزارة كما هي' : 'Taken from the Ministry book as they are',
+        title: copy.title,
+        note: copy.note,
         graded: split.printed.graded,
         open: split.printed.reviewed
       });
     }
-    if (authoredTotal > 0) {
+    if (authoredTotal > 0 && onlySource !== 'printed') {
+      const copy = generatedSectionCopy(isArabic);
       out.push({
         key: 'authored',
-        title: isArabic ? 'تدريب إضافي' : 'Extra practice',
-        note: isArabic
-          ? 'أسئلة مولّدة من نص الدرس، مش من الوزارة'
-          : 'Questions generated from the lesson text, not from the Ministry',
+        title: copy.title,
+        note: copy.note,
         graded: split.authored.graded,
         open: split.authored.reviewed
       });
     }
     return out;
-  }, [split, isArabic]);
+  }, [split, isArabic, bankName, onlySource]);
 
   const sections = useMemo(() => capSections(allSections, maxQuestions), [allSections, maxQuestions]);
   const questions = useMemo(() => sections.flatMap(s => s.graded), [sections]);
@@ -259,7 +275,7 @@ export const LessonQuiz: React.FC<Props> = ({
           <p className="text-xs font-semibold text-slate-800 leading-relaxed" {...dirProps(q.prompt)}>
             {startsWithNumber(q.prompt) ? q.prompt : `${numberFrom + i}. ${q.prompt}`}
           </p>
-          <SourceBookNote question={q} isArabic={isArabic} />
+          <SourceBookNote question={q} isArabic={isArabic} bankName={bankName} />
           {q.format === 'mcq' && q.options ? (
             <div className="grid grid-cols-1 gap-1.5" role="radiogroup" aria-label={q.prompt}>
               {q.options.map(opt => {
@@ -310,7 +326,7 @@ export const LessonQuiz: React.FC<Props> = ({
           <QuestionImage src={q.image} isArabic={isArabic} onZoom={setZoomed} />
         )}
         <p className="text-xs font-semibold text-slate-800 leading-relaxed" {...dirProps(q.prompt)}>{i + 1}. {q.prompt}</p>
-        <SourceBookNote question={q} isArabic={isArabic} />
+        <SourceBookNote question={q} isArabic={isArabic} bankName={bankName} />
         {showOptions && q.options && q.options.length > 0 && (
           <ul className="grid grid-cols-1 gap-1">
             {q.options.map(opt => {
