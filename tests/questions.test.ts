@@ -89,6 +89,33 @@ test('الاختيار من متعدد لازم يختار خيار موجود،
   assert.equal(gradeAnswer(mcq, 'كلام من عندي').correct, false);
 });
 
+test('الاختيار من متعدد بيتقارن بمكان الخيار مش بنصه: 2.5 مش 25', () => {
+  const mcq = q({ format: 'mcq', options: ['2.5', '25', '250'], answer: '25', prompt: 'اختر: ______' });
+  assert.equal(gradeAnswer(mcq, '2.5').correct, false);
+  assert.equal(gradeAnswer(mcq, '25').correct, true);
+});
+
+test('الاختيار من متعدد بيفرّق بين > و <', () => {
+  const mcq = q({ format: 'mcq', options: ['T₁ > T₂', 'T₁ < T₂'], answer: 'T₁ < T₂', prompt: 'اختر: ______' });
+  assert.equal(gradeAnswer(mcq, 'T₁ > T₂').correct, false);
+  assert.equal(gradeAnswer(mcq, 'T₁ < T₂').correct, true);
+});
+
+test('الاختيار من متعدد بيفرّق بين × و ÷ وبين 125×10⁶ و1.25×10⁶', () => {
+  const exp = q({ format: 'mcq', options: ['1.25×10⁶', '125×10⁶'], answer: '125×10⁶', prompt: 'اختر: ______' });
+  assert.equal(gradeAnswer(exp, '1.25×10⁶').correct, false);
+  assert.equal(gradeAnswer(exp, '125×10⁶').correct, true);
+  const torque = q({ format: 'mcq', options: ['M = F×d', 'M = F/d'], answer: 'M = F/d', prompt: 'اختر: ______' });
+  assert.equal(gradeAnswer(torque, 'M = F×d').correct, false);
+  assert.equal(gradeAnswer(torque, 'M = F/d').correct, true);
+});
+
+test('لو الإجابة الصح مش موجودة حرفيًا في الخيارات، التصحيح بيرجع للسلوك القديم', () => {
+  const mcq = q({ format: 'mcq', options: ['الأسئلة', 'الثاني'], answer: 'الاسئله' });
+  assert.equal(gradeAnswer(mcq, 'الأسئلة').correct, true);
+  assert.equal(gradeAnswer(mcq, 'الثاني').correct, false);
+});
+
 test('كل الأسئلة في البنك لازم تكون قابلة للتصحيح الآلي', () => {
   assert.equal(isAutoMarkable(q()), true);
   assert.equal(isAutoMarkable(q({ answer: '   ' })), false);
