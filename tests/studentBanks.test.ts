@@ -242,18 +242,17 @@ test('لغة الكتاب: طالب عربي بيشوف نسخة عربي واح
 
 });
 
-test('لغة الكتاب: «لغات» لسه من غير فلتر لحد ما لغة الدراسة تتسجل', () => {
-  // `languageTrack` بيقول «لغات» بس؛ إنجليزي ولا فرنساوي مش مسجّل في أي حقل،
-  // وتخمين إنجليزي بيدّي طالب فرنساوي كتب إنجليزي — نفس الباج بلغة تانية.
+test('لغة الكتاب: «لغات» من غير لغة دراسة = مفيش أسئلة لحد ما يختار', () => {
+  // مفيش تخمين إنجليزي (بيدّي طالب فرنساوي كتب إنجليزي)، ومفيش «مهرجان» نسخ:
+  // الشاشة بتسأله لغة دراسته مرة واحدة، وده اللي بيحل النتيجة.
   const languages = banksForStudent(banks, {
     stageId: 'sec-3',
     system: 'general',
     subjectIds: ['arabic', 'english', 'biology', 'chemistry', 'physics', 'geology'],
     languageTrack: 'languages'
   });
-  assert.equal(languages.length, 11);
+  assert.equal(languages.length, 0);
   assert.equal(total(languages), fileTotal(languages));
-  assert.equal(languages.filter(bank => partsOf(bank.bookKey).subject === 'biology').length, 3);
 });
 
 test('لغة الكتاب: الحساب القديم اللي مالوش لغة بيتعامل كـ«عربي» (زي system الفاضي = عام)', () => {

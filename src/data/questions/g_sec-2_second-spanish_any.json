@@ -43,37 +43,37 @@
   {
    "lessonId": "g|sec-2|second-spanish|any|7",
    "title": "Unidad 7: En casa (preposiciones de lugar, para + infinitivo, tipos de viviendas, habitaciones y objetos de la casa)",
-   "count": 67
+   "count": 73
   },
   {
    "lessonId": "g|sec-2|second-spanish|any|8",
    "title": "Unidad 8: ¡A comer! (expresar gustos, ofrecer e invitar, aceptar y rechazar, comidas y alimentos, verbos irregulares en presente)",
-   "count": 66
+   "count": 72
   },
   {
    "lessonId": "g|sec-2|second-spanish|any|9",
    "title": "Unidad 9: Mi barrio (hay / está, dar y pedir información sobre lugares, dirección y orientación, espacios urbanos, tiendas y compras)",
-   "count": 83
+   "count": 89
   },
   {
    "lessonId": "g|sec-2|second-spanish|any|10",
    "title": "Unidad 10: ¡Vamos de excursión! (el tiempo y las estaciones, planes, querer / ir a + infinitivo, estar + gerundio, comparaciones, viajes y transportes)",
-   "count": 80
+   "count": 86
   },
   {
    "lessonId": "g|sec-2|second-spanish|any|11",
    "title": "Unidad 11: El viernes (el pretérito indefinido, interrogativos, narrar de forma oral y por carta, el ocio y el tiempo libre, expresiones temporales)",
-   "count": 81
+   "count": 88
   },
   {
    "lessonId": "g|sec-2|second-spanish|any|12",
    "title": "Unidad 12: Hoy no voy a clase (estar + adjetivo, tener + nombre, el verbo doler, partes del cuerpo, salud y enfermedades, el imperativo, llamadas telefónicas)",
-   "count": 84
+   "count": 89
   },
   {
    "lessonId": "g|sec-2|second-spanish|any|13",
    "title": "Unidad 13: ¿Qué has hecho hoy? (el pretérito perfecto con haber + participio, ya / aún / todavía no, acontecimientos recientes, valorar acciones, expresiones temporales)",
-   "count": 83
+   "count": 91
   }
  ],
  "questions": [
@@ -83,8 +83,8 @@
    "format": "mcq",
    "prompt": "Completa: El libro está ______ la mesa.",
    "options": [
-    "sobre",
     "sobra",
+    "sobre",
     "sobre de",
     "en sobre"
    ],
@@ -101,8 +101,8 @@
    "options": [
     "debajo",
     "debajo a",
-    "debajo de",
-    "bajo de la de"
+    "bajo de la de",
+    "debajo de"
    ],
    "answer": "debajo de",
    "generated": true,
@@ -116,8 +116,8 @@
    "prompt": "Completa: El armario está ______ la cama.",
    "options": [
     "al lado",
-    "lado de",
     "al lado de",
+    "lado de",
     "a el lado de"
    ],
    "answer": "al lado de",
@@ -148,9 +148,9 @@
    "prompt": "Completa: El jardín está ______ la casa.",
    "options": [
     "detrás",
+    "detrás de",
     "detrás a",
-    "detrás de la de",
-    "detrás de"
+    "detrás de la de"
    ],
    "answer": "detrás de",
    "generated": true,
@@ -163,10 +163,10 @@
    "format": "mcq",
    "prompt": "Completa: La lámpara está ______ la mesa.",
    "options": [
+    "encima de",
     "encima",
     "en el techo",
-    "delante de",
-    "encima de"
+    "delante de"
    ],
    "answer": "encima de",
    "generated": true,
@@ -179,10 +179,10 @@
    "format": "mcq",
    "prompt": "Completa: El espejo está ______ la pared.",
    "options": [
+    "en",
     "sobre de",
     "encima",
-    "debajo",
-    "en"
+    "debajo"
    ],
    "answer": "en",
    "generated": true,
@@ -197,8 +197,8 @@
    "options": [
     "sobre",
     "entre",
-    "en",
-    "debajo"
+    "debajo",
+    "en"
    ],
    "answer": "en",
    "generated": true,
@@ -227,8 +227,8 @@
    "format": "mcq",
    "prompt": "Una casa grande con jardín fuera de la ciudad es:",
    "options": [
-    "piso",
     "chalé",
+    "piso",
     "edificio",
     "apartamento"
    ],
@@ -243,8 +243,8 @@
    "format": "mcq",
    "prompt": "La habitación donde se duerme es:",
    "options": [
-    "el salón",
     "el dormitorio",
+    "el salón",
     "la cocina",
     "el baño"
    ],
@@ -261,8 +261,8 @@
    "options": [
     "el dormitorio",
     "el salón",
-    "la cocina",
-    "el pasillo"
+    "el pasillo",
+    "la cocina"
    ],
    "answer": "la cocina",
    "generated": true,
@@ -275,9 +275,9 @@
    "format": "mcq",
    "prompt": "La habitación donde se ve la televisión es:",
    "options": [
+    "el salón",
     "la cocina",
     "el baño",
-    "el salón",
     "el dormitorio"
    ],
    "answer": "el salón",
@@ -293,8 +293,8 @@
    "options": [
     "claro",
     "bonito",
-    "grande",
-    "oscuro"
+    "oscuro",
+    "grande"
    ],
    "answer": "oscuro",
    "generated": true,
@@ -325,8 +325,8 @@
    "options": [
     "moderno",
     "bonito",
-    "limpio",
-    "antiguo"
+    "antiguo",
+    "limpio"
    ],
    "answer": "antiguo",
    "generated": true,
@@ -341,8 +341,8 @@
    "options": [
     "bonito",
     "luminoso",
-    "ruidoso",
-    "moderno"
+    "moderno",
+    "ruidoso"
    ],
    "answer": "ruidoso",
    "generated": true,
@@ -355,9 +355,9 @@
    "format": "mcq",
    "prompt": "El contrario de bonito es:",
    "options": [
-    "feo",
     "grande",
     "antiguo",
+    "feo",
     "oscuro"
    ],
    "answer": "feo",
@@ -371,10 +371,10 @@
    "format": "mcq",
    "prompt": "Completa: ______ vives? Vivo en un piso.",
    "options": [
+    "¿Dónde",
     "¿Cuándo",
     "¿Cuánto",
-    "¿Quién",
-    "¿Dónde"
+    "¿Quién"
    ],
    "answer": "¿Dónde",
    "generated": true,
@@ -404,9 +404,9 @@
    "prompt": "Completa: Vivo en ______ casa de pueblo.",
    "options": [
     "un",
+    "una",
     "uno",
-    "unas",
-    "una"
+    "unas"
    ],
    "answer": "una",
    "generated": true,
@@ -421,8 +421,8 @@
    "options": [
     "una",
     "uno",
-    "un",
-    "unos"
+    "unos",
+    "un"
    ],
    "answer": "un",
    "generated": true,
@@ -435,10 +435,10 @@
    "format": "mcq",
    "prompt": "Completa: Este piso es ______ para estudiar.",
    "options": [
-    "tranquilo",
     "tranquila",
     "tranquilos",
-    "tranquilamente"
+    "tranquilamente",
+    "tranquilo"
    ],
    "answer": "tranquilo",
    "generated": true,
@@ -452,8 +452,8 @@
    "prompt": "Completa: Esta casa es muy ______ .",
    "options": [
     "antiguo",
-    "antigua",
     "antiguas",
+    "antigua",
     "antiguamente"
    ],
    "answer": "antigua",
@@ -467,8 +467,8 @@
    "format": "mcq",
    "prompt": "Completa: Las habitaciones son ______ .",
    "options": [
-    "grande",
     "grandes",
+    "grande",
     "grands",
     "grandas"
    ],
@@ -499,10 +499,10 @@
    "format": "mcq",
    "prompt": "Completa: Trabajo ______ ganar dinero.",
    "options": [
+    "para",
     "por",
     "a",
-    "de",
-    "para"
+    "de"
    ],
    "answer": "para",
    "generated": true,
@@ -515,9 +515,9 @@
    "format": "mcq",
    "prompt": "Completa: Este dinero es ______ comprar el regalo.",
    "options": [
-    "para",
     "por",
     "a",
+    "para",
     "en"
    ],
    "answer": "para",
@@ -531,9 +531,9 @@
    "format": "mcq",
    "prompt": "Completa: La mesa está ______ del sofá.",
    "options": [
-    "delante",
     "delante a",
     "delante de la de",
+    "delante",
     "delanta"
    ],
    "answer": "delante",
@@ -548,9 +548,9 @@
    "prompt": "Completa: El baño está ______ pasillo.",
    "options": [
     "en la",
+    "en el",
     "en los",
-    "en las",
-    "en el"
+    "en las"
    ],
    "answer": "en el",
    "generated": true,
@@ -564,9 +564,9 @@
    "prompt": "Completa: ______ muchos libros en la estantería.",
    "options": [
     "Está",
-    "Hay",
     "Están",
-    "Es"
+    "Es",
+    "Hay"
    ],
    "answer": "Hay",
    "generated": true,
@@ -579,9 +579,9 @@
    "format": "mcq",
    "prompt": "Completa: La nevera está ______ la cocina.",
    "options": [
+    "en",
     "sobre de",
     "entre de",
-    "en",
     "debajo de la de"
    ],
    "answer": "en",
@@ -596,8 +596,8 @@
    "prompt": "Completa: Mi casa tiene tres ______ .",
    "options": [
     "dormitorio",
-    "dormitorios",
     "dormitorias",
+    "dormitorios",
     "dormitorio de más"
    ],
    "answer": "dormitorios",
@@ -611,9 +611,9 @@
    "format": "mcq",
    "prompt": "Completa: En el salón ______ un sofá y dos sillones.",
    "options": [
-    "hay",
     "está",
     "es",
+    "hay",
     "son"
    ],
    "answer": "hay",
@@ -643,10 +643,10 @@
    "format": "mcq",
    "prompt": "Completa: Los platos están ______ el armario de la cocina.",
    "options": [
-    "dentro de",
     "dentro",
     "dentro a",
-    "dentro de el de"
+    "dentro de el de",
+    "dentro de"
    ],
    "answer": "dentro de",
    "generated": true,
@@ -676,8 +676,8 @@
    "prompt": "Completa: Mi edificio tiene ______ pisos.",
    "options": [
     "cinco de",
-    "quinto",
     "cinco",
+    "quinto",
     "quinta"
    ],
    "answer": "cinco",
@@ -708,8 +708,8 @@
    "prompt": "Completa: El ascensor está ______ la escalera.",
    "options": [
     "al lado",
-    "lado de",
     "al lado de",
+    "lado de",
     "a lado de"
    ],
    "answer": "al lado de",
@@ -949,9 +949,9 @@
    "format": "mcq",
    "prompt": "Completa: A mí ______ la pizza.",
    "options": [
-    "me gusta",
     "me gustan",
     "me gusto",
+    "me gusta",
     "me gustas"
    ],
    "answer": "me gusta",
@@ -966,8 +966,8 @@
    "prompt": "Completa: A mí ______ las manzanas.",
    "options": [
     "me gusta",
-    "me gustan",
     "me gusto",
+    "me gustan",
     "me gustas"
    ],
    "answer": "me gustan",
@@ -982,8 +982,8 @@
    "prompt": "Completa: A ti ______ el pescado?",
    "options": [
     "te gustan",
-    "te gusta",
     "te gustas",
+    "te gusta",
     "te gusto"
    ],
    "answer": "te gusta",
@@ -997,10 +997,10 @@
    "format": "mcq",
    "prompt": "Completa: A nosotros ______ los dulces.",
    "options": [
-    "nos gustan",
     "nos gusta",
     "nos gustamos",
-    "nos gustas"
+    "nos gustas",
+    "nos gustan"
    ],
    "answer": "nos gustan",
    "generated": true,
@@ -1013,10 +1013,10 @@
    "format": "mcq",
    "prompt": "Completa: A ellos ______ el arroz.",
    "options": [
+    "les gusta",
     "les gustan",
     "les gustas",
-    "les gusto",
-    "les gusta"
+    "les gusto"
    ],
    "answer": "les gusta",
    "generated": true,
@@ -1031,8 +1031,8 @@
    "options": [
     "¿Te",
     "¿Tu",
-    "¿Ti",
-    "¿Tú"
+    "¿Tú",
+    "¿Ti"
    ],
    "answer": "¿Tú",
    "generated": true,
@@ -1061,10 +1061,10 @@
    "format": "mcq",
    "prompt": "Completa: Él ______ carne.",
    "options": [
+    "quiere",
     "quiere de",
     "quiero",
-    "queremos",
-    "quiere"
+    "queremos"
    ],
    "answer": "quiere",
    "generated": true,
@@ -1077,10 +1077,10 @@
    "format": "mcq",
    "prompt": "Completa: Nosotros ______ una ensalada.",
    "options": [
+    "queremos",
     "queremos de",
     "quieremos",
-    "quieren",
-    "queremos"
+    "quieren"
    ],
    "answer": "queremos",
    "generated": true,
@@ -1109,10 +1109,10 @@
    "format": "mcq",
    "prompt": "Completa: Yo ______ ir al restaurante.",
    "options": [
+    "puedo",
     "podo",
     "puede",
-    "puedes",
-    "puedo"
+    "puedes"
    ],
    "answer": "puedo",
    "generated": true,
@@ -1125,8 +1125,8 @@
    "format": "mcq",
    "prompt": "Completa: Tú ______ comer ahora?",
    "options": [
-    "puedo",
     "puedes",
+    "puedo",
     "pode",
     "puede"
    ],
@@ -1141,10 +1141,10 @@
    "format": "mcq",
    "prompt": "Completa: El desayuno se toma:",
    "options": [
+    "por la mañana",
     "por la noche",
     "por la tarde",
-    "a medianoche",
-    "por la mañana"
+    "a medianoche"
    ],
    "answer": "por la mañana",
    "generated": true,
@@ -1158,8 +1158,8 @@
    "prompt": "Completa: La cena se toma:",
    "options": [
     "por la mañana",
-    "por la noche",
     "a mediodía",
+    "por la noche",
     "por la tarde temprano"
    ],
    "answer": "por la noche",
@@ -1173,8 +1173,8 @@
    "format": "mcq",
    "prompt": "Completa: El almuerzo se toma:",
    "options": [
-    "por la noche",
     "a mediodía",
+    "por la noche",
     "por la mañana",
     "a las seis de la tarde"
    ],
@@ -1189,10 +1189,10 @@
    "format": "mcq",
    "prompt": "Un alimento que viene de la vaca es:",
    "options": [
+    "la leche",
     "el pan",
     "la manzana",
-    "el arroz",
-    "la leche"
+    "el arroz"
    ],
    "answer": "la leche",
    "generated": true,
@@ -1205,9 +1205,9 @@
    "format": "mcq",
    "prompt": "Un alimento que viene del trigo es:",
    "options": [
-    "el pan",
     "la leche",
     "el pollo",
+    "el pan",
     "la naranja"
    ],
    "answer": "el pan",
@@ -1238,8 +1238,8 @@
    "prompt": "Una fruta es:",
    "options": [
     "la cebolla",
-    "el pan",
     "la naranja",
+    "el pan",
     "el queso"
    ],
    "answer": "la naranja",
@@ -1269,10 +1269,10 @@
    "format": "mcq",
    "prompt": "Completa: ¿______ un poco de agua? Sí, gracias.",
    "options": [
-    "Quieres",
     "Quiero",
     "Quiere",
-    "Queremos"
+    "Queremos",
+    "Quieres"
    ],
    "answer": "Quieres",
    "generated": true,
@@ -1303,8 +1303,8 @@
    "options": [
     "Lo siento de",
     "Siento lo",
-    "Lo siento",
-    "Lo siento mucho de"
+    "Lo siento mucho de",
+    "Lo siento"
    ],
    "answer": "Lo siento",
    "generated": true,
@@ -1317,8 +1317,8 @@
    "format": "mcq",
    "prompt": "Para aceptar una invitación se dice:",
    "options": [
-    "lo siento",
     "claro, gracias",
+    "lo siento",
     "no puedo",
     "de ninguna manera"
    ],
@@ -1334,9 +1334,9 @@
    "prompt": "Para rechazar una invitación se dice:",
    "options": [
     "claro, gracias",
-    "lo siento, no puedo",
     "vale, gracias",
-    "por supuesto"
+    "por supuesto",
+    "lo siento, no puedo"
    ],
    "answer": "lo siento, no puedo",
    "generated": true,
@@ -1350,8 +1350,8 @@
    "prompt": "Completa: El pollo es un tipo de:",
    "options": [
     "fruta",
-    "verdura",
     "carne",
+    "verdura",
     "bebida"
    ],
    "answer": "carne",
@@ -1383,8 +1383,8 @@
    "options": [
     "el tenedor",
     "el cuchillo",
-    "el vaso",
-    "la cuchara"
+    "la cuchara",
+    "el vaso"
    ],
    "answer": "la cuchara",
    "generated": true,
@@ -1429,10 +1429,10 @@
    "format": "mcq",
    "prompt": "Completa: Mi comida favorita ______ el arroz con pollo.",
    "options": [
-    "es",
     "son",
     "está",
-    "están"
+    "están",
+    "es"
    ],
    "answer": "es",
    "generated": true,
@@ -1445,9 +1445,9 @@
    "format": "mcq",
    "prompt": "Completa: ______ plato te gusta más?",
    "options": [
+    "¿Qué",
     "¿Cuál de más",
     "¿Quién",
-    "¿Qué",
     "¿Cuánto"
    ],
    "answer": "¿Qué",
@@ -1478,8 +1478,8 @@
    "prompt": "Completa: A mi hermano ______ gustan los dulces.",
    "options": [
     "me",
-    "te",
     "le",
+    "te",
     "les"
    ],
    "answer": "le",
@@ -1510,8 +1510,8 @@
    "prompt": "Completa: El verbo tener: yo ______ hambre.",
    "options": [
     "tiene",
-    "tienes",
     "tengo",
+    "tienes",
     "tenemos"
    ],
    "answer": "tengo",
@@ -1526,9 +1526,9 @@
    "prompt": "Completa: El verbo tener: él ______ sed.",
    "options": [
     "tengo",
+    "tiene",
     "tienes",
-    "tienen",
-    "tiene"
+    "tienen"
    ],
    "answer": "tiene",
    "generated": true,
@@ -1541,8 +1541,8 @@
    "format": "mcq",
    "prompt": "Completa: El verbo hacer: yo ______ la comida.",
    "options": [
-    "haco",
     "hago",
+    "haco",
     "hace",
     "haces"
    ],
@@ -1558,8 +1558,8 @@
    "prompt": "Completa: El verbo poner: yo ______ la mesa.",
    "options": [
     "pono",
-    "pongo",
     "pone",
+    "pongo",
     "pones"
    ],
    "answer": "pongo",
@@ -1574,8 +1574,8 @@
    "prompt": "Completa: El verbo traer: yo ______ el pan.",
    "options": [
     "traio",
-    "trae",
     "traigo",
+    "trae",
     "traes"
    ],
    "answer": "traigo",
@@ -1838,9 +1838,9 @@
    "prompt": "Completa: ______ dos panaderías en el barrio.",
    "options": [
     "Está",
+    "Hay",
     "Están",
-    "Es",
-    "Hay"
+    "Es"
    ],
    "answer": "Hay",
    "generated": true,
@@ -1853,9 +1853,9 @@
    "format": "mcq",
    "prompt": "Completa: El supermercado ______ en la esquina.",
    "options": [
-    "está",
     "hay",
     "es",
+    "está",
     "hay de"
    ],
    "answer": "está",
@@ -1869,10 +1869,10 @@
    "format": "mcq",
    "prompt": "Completa: Para preguntar por un lugar se dice: ¿______ está la estación?",
    "options": [
+    "Dónde",
     "Cuándo",
     "Cuánto",
-    "Quién",
-    "Dónde"
+    "Quién"
    ],
    "answer": "Dónde",
    "generated": true,
@@ -1902,8 +1902,8 @@
    "prompt": "Completa: Gira ______ la izquierda.",
    "options": [
     "en",
-    "de",
     "a",
+    "de",
     "por de"
    ],
    "answer": "a",
@@ -1919,8 +1919,8 @@
    "options": [
     "en",
     "de",
-    "a",
-    "por de"
+    "por de",
+    "a"
    ],
    "answer": "a",
    "generated": true,
@@ -1950,9 +1950,9 @@
    "prompt": "Completa: El parque está ______ del colegio.",
    "options": [
     "cerca a",
-    "cerca",
     "cerca de la de",
-    "cercas"
+    "cercas",
+    "cerca"
    ],
    "answer": "cerca",
    "generated": true,
@@ -1965,10 +1965,10 @@
    "format": "mcq",
    "prompt": "Completa: La biblioteca está ______ de la plaza.",
    "options": [
+    "al lado",
     "al lado a",
     "lado de",
-    "a lado",
-    "al lado"
+    "a lado"
    ],
    "answer": "al lado",
    "generated": true,
@@ -1999,8 +1999,8 @@
    "options": [
     "tomas de",
     "tomar",
-    "tomo de",
-    "toma"
+    "toma",
+    "tomo de"
    ],
    "answer": "toma",
    "generated": true,
@@ -2045,10 +2045,10 @@
    "format": "mcq",
    "prompt": "Un lugar donde se compra pan es:",
    "options": [
-    "la panadería",
     "la librería",
     "la farmacia",
-    "la zapatería"
+    "la zapatería",
+    "la panadería"
    ],
    "answer": "la panadería",
    "generated": true,
@@ -2077,8 +2077,8 @@
    "format": "mcq",
    "prompt": "Un lugar donde se compran medicinas es:",
    "options": [
-    "la panadería",
     "la farmacia",
+    "la panadería",
     "la librería",
     "la zapatería"
    ],
@@ -2094,9 +2094,9 @@
    "prompt": "Un lugar donde se compra carne es:",
    "options": [
     "la panadería",
-    "la carnicería",
     "la librería",
-    "la farmacia"
+    "la farmacia",
+    "la carnicería"
    ],
    "answer": "la carnicería",
    "generated": true,
@@ -2109,10 +2109,10 @@
    "format": "mcq",
    "prompt": "Un lugar donde se compra fruta es:",
    "options": [
-    "la frutería",
     "la librería",
     "la farmacia",
-    "la zapatería"
+    "la zapatería",
+    "la frutería"
    ],
    "answer": "la frutería",
    "generated": true,
@@ -2142,8 +2142,8 @@
    "prompt": "Completa: ______ cuánto cuesta el pan?",
    "options": [
     "¿Cuánta",
-    "¿Cuánto",
     "¿Cuántos",
+    "¿Cuánto",
     "¿Cuán"
    ],
    "answer": "¿Cuánto",
@@ -2158,9 +2158,9 @@
    "prompt": "Completa: El pan ______ dos euros.",
    "options": [
     "cuestan",
-    "cuesta",
     "costo",
-    "cuestas"
+    "cuestas",
+    "cuesta"
    ],
    "answer": "cuesta",
    "generated": true,
@@ -2191,8 +2191,8 @@
    "options": [
     "una",
     "uno",
-    "unos",
-    "un"
+    "un",
+    "unos"
    ],
    "answer": "un",
    "generated": true,
@@ -2205,10 +2205,10 @@
    "format": "mcq",
    "prompt": "Completa: ¿Me ______ un poco de queso, por favor?",
    "options": [
-    "pone",
     "pongo",
     "pones",
-    "ponemos"
+    "ponemos",
+    "pone"
    ],
    "answer": "pone",
    "generated": true,
@@ -2221,8 +2221,8 @@
    "format": "mcq",
    "prompt": "Completa: El mercado ______ los domingos.",
    "options": [
-    "abro",
     "abre",
+    "abro",
     "abres",
     "abren de más"
    ],
@@ -2239,8 +2239,8 @@
    "options": [
     "está",
     "hay",
-    "son",
-    "es"
+    "es",
+    "son"
    ],
    "answer": "es",
    "generated": true,
@@ -2253,8 +2253,8 @@
    "format": "mcq",
    "prompt": "Completa: El banco ______ cerrado ahora.",
    "options": [
-    "está",
     "es",
+    "está",
     "hay",
     "son"
    ],
@@ -2270,8 +2270,8 @@
    "prompt": "Completa: ______ un parque cerca de mi casa.",
    "options": [
     "Está",
-    "Hay",
     "Es",
+    "Hay",
     "Están"
    ],
    "answer": "Hay",
@@ -2286,9 +2286,9 @@
    "prompt": "Completa: Los edificios ______ altos.",
    "options": [
     "están",
+    "son",
     "hay",
-    "es",
-    "son"
+    "es"
    ],
    "answer": "son",
    "generated": true,
@@ -2302,8 +2302,8 @@
    "prompt": "Completa: La plaza ______ en el centro.",
    "options": [
     "es",
-    "está",
     "hay",
+    "está",
     "son"
    ],
    "answer": "está",
@@ -2318,9 +2318,9 @@
    "prompt": "Completa: Para orientarse en la ciudad se usa:",
    "options": [
     "el menú",
-    "el plano",
     "la carta",
-    "el billete"
+    "el billete",
+    "el plano"
    ],
    "answer": "el plano",
    "generated": true,
@@ -2334,8 +2334,8 @@
    "prompt": "Completa: La calle pequeña entre dos calles grandes es:",
    "options": [
     "la avenida",
-    "la plaza",
     "la callejuela",
+    "la plaza",
     "el barrio"
    ],
    "answer": "la callejuela",
@@ -2350,9 +2350,9 @@
    "prompt": "Completa: Una calle muy ancha y larga es:",
    "options": [
     "la callejuela",
-    "la avenida",
     "la esquina",
-    "la acera"
+    "la acera",
+    "la avenida"
    ],
    "answer": "la avenida",
    "generated": true,
@@ -2397,8 +2397,8 @@
    "format": "mcq",
    "prompt": "Completa: Gira a la derecha ______ la esquina.",
    "options": [
-    "a",
     "en",
+    "a",
     "de",
     "por de"
    ],
@@ -2617,8 +2617,8 @@
    "format": "mcq",
    "prompt": "Completa: En verano hace ______ .",
    "options": [
-    "calor",
     "frío",
+    "calor",
     "viento de más",
     "nieve"
    ],
@@ -2635,8 +2635,8 @@
    "options": [
     "calor",
     "sol de más",
-    "verano",
-    "frío"
+    "frío",
+    "verano"
    ],
    "answer": "frío",
    "generated": true,
@@ -2650,9 +2650,9 @@
    "prompt": "Completa: Hoy ______ lloviendo.",
    "options": [
     "es",
+    "está",
     "hay",
-    "son",
-    "está"
+    "son"
    ],
    "answer": "está",
    "generated": true,
@@ -2681,10 +2681,10 @@
    "format": "mcq",
    "prompt": "Completa: En primavera ______ flores en el campo.",
    "options": [
-    "hay",
     "está",
     "es",
-    "son"
+    "son",
+    "hay"
    ],
    "answer": "hay",
    "generated": true,
@@ -2715,8 +2715,8 @@
    "options": [
     "el verano",
     "el otoño",
-    "la primavera",
-    "el diciembre"
+    "el diciembre",
+    "la primavera"
    ],
    "answer": "la primavera",
    "generated": true,
@@ -2747,8 +2747,8 @@
    "options": [
     "Quiero de",
     "Quiere yo",
-    "Quiero",
-    "Quieren yo"
+    "Quieren yo",
+    "Quiero"
    ],
    "answer": "Quiero",
    "generated": true,
@@ -2761,10 +2761,10 @@
    "format": "mcq",
    "prompt": "Completa: ______ a viajar en tren.",
    "options": [
-    "Voy",
     "Voy de",
     "Va yo",
-    "Vas yo"
+    "Vas yo",
+    "Voy"
    ],
    "answer": "Voy",
    "generated": true,
@@ -2777,9 +2777,9 @@
    "format": "mcq",
    "prompt": "Completa: Vamos ______ visitar el museo.",
    "options": [
+    "a",
     "de",
     "en",
-    "a",
     "por de"
    ],
    "answer": "a",
@@ -2795,8 +2795,8 @@
    "options": [
     "de",
     "en",
-    "a",
-    "por"
+    "por",
+    "a"
    ],
    "answer": "a",
    "generated": true,
@@ -2809,9 +2809,9 @@
    "format": "mcq",
    "prompt": "Completa: Ahora ______ hablando por teléfono.",
    "options": [
-    "estoy",
     "soy",
     "hay",
+    "estoy",
     "es"
    ],
    "answer": "estoy",
@@ -2825,9 +2825,9 @@
    "format": "mcq",
    "prompt": "Completa: Ellos ______ estudiando.",
    "options": [
+    "están",
     "son",
     "hay",
-    "están",
     "es"
    ],
    "answer": "están",
@@ -2842,8 +2842,8 @@
    "prompt": "Completa: ______ leyendo un libro.",
    "options": [
     "Eres",
-    "Hay",
     "Estás",
+    "Hay",
     "Es"
    ],
    "answer": "Estás",
@@ -2858,8 +2858,8 @@
    "prompt": "Completa: El gerundio de hablar es:",
    "options": [
     "hablado",
-    "hablante",
     "hablando",
+    "hablante",
     "hablado de"
    ],
    "answer": "hablando",
@@ -2874,8 +2874,8 @@
    "prompt": "Completa: El gerundio de comer es:",
    "options": [
     "comido",
-    "comente",
     "comiendo",
+    "comente",
     "comendo"
    ],
    "answer": "comiendo",
@@ -2890,8 +2890,8 @@
    "prompt": "Completa: El gerundio de vivir es:",
    "options": [
     "vivido",
-    "viviendo",
     "vivente",
+    "viviendo",
     "vivienda"
    ],
    "answer": "viviendo",
@@ -2921,8 +2921,8 @@
    "format": "mcq",
    "prompt": "Completa: Este hotel es tan caro ______ el otro.",
    "options": [
-    "como",
     "que",
+    "como",
     "de",
     "más"
    ],
@@ -2937,8 +2937,8 @@
    "format": "mcq",
    "prompt": "Completa: El avión es el medio de transporte más ______ .",
    "options": [
-    "rápido",
     "rápida",
+    "rápido",
     "rápidos",
     "rapidamente"
    ],
@@ -2987,8 +2987,8 @@
    "options": [
     "sobra",
     "sobre de",
-    "sobre",
-    "en sobre"
+    "en sobre",
+    "sobre"
    ],
    "answer": "sobre",
    "generated": true,
@@ -3001,10 +3001,10 @@
    "format": "mcq",
    "prompt": "Completa: ¿______ tiempo hace hoy?",
    "options": [
-    "Qué",
     "Cuál",
     "Quién",
-    "Cuánto de"
+    "Cuánto de",
+    "Qué"
    ],
    "answer": "Qué",
    "generated": true,
@@ -3018,9 +3018,9 @@
    "prompt": "Completa: Hace ______ y no puedo salir.",
    "options": [
     "vientos",
+    "viento",
     "ventoso",
-    "ventar",
-    "viento"
+    "ventar"
    ],
    "answer": "viento",
    "generated": true,
@@ -3049,10 +3049,10 @@
    "format": "mcq",
    "prompt": "Completa: En Egipto casi nunca ______ .",
    "options": [
+    "nieva",
     "nieve de más",
     "nevar",
-    "nievo",
-    "nieva"
+    "nievo"
    ],
    "answer": "nieva",
    "generated": true,
@@ -3065,9 +3065,9 @@
    "format": "mcq",
    "prompt": "Completa: ______ planes tienes para el viernes?",
    "options": [
+    "¿Qué",
     "¿Cuál de más",
     "¿Quién",
-    "¿Qué",
     "¿Cuánto"
    ],
    "answer": "¿Qué",
@@ -3097,10 +3097,10 @@
    "format": "mcq",
    "prompt": "Completa: Este viaje es ______ interesante que el otro.",
    "options": [
-    "más",
     "mucho",
     "tan de",
-    "muy"
+    "muy",
+    "más"
    ],
    "answer": "más",
    "generated": true,
@@ -3115,8 +3115,8 @@
    "options": [
     "menor",
     "poco",
-    "menos",
-    "tan poco"
+    "tan poco",
+    "menos"
    ],
    "answer": "menos",
    "generated": true,
@@ -3146,9 +3146,9 @@
    "prompt": "Completa: Vamos a la playa ______ nadar.",
    "options": [
     "por",
-    "para",
     "para de",
-    "por de"
+    "por de",
+    "para"
    ],
    "answer": "para",
    "generated": true,
@@ -3161,10 +3161,10 @@
    "format": "mcq",
    "prompt": "Completa: El barco llega ______ puerto a las ocho.",
    "options": [
-    "al",
     "a el de",
     "del",
-    "en el de"
+    "en el de",
+    "al"
    ],
    "answer": "al",
    "generated": true,
@@ -3178,8 +3178,8 @@
    "prompt": "Completa: Compramos los billetes ______ la estación.",
    "options": [
     "a",
-    "de",
     "en",
+    "de",
     "por de"
    ],
    "answer": "en",
@@ -3397,9 +3397,9 @@
    "format": "mcq",
    "prompt": "Completa: El viernes ______ una película muy buena.",
    "options": [
-    "vimos",
     "vemos",
     "veremos",
+    "vimos",
     "veíamos de más"
    ],
    "answer": "vimos",
@@ -3415,8 +3415,8 @@
    "options": [
     "llego",
     "llegaré",
-    "llegaba de más",
-    "llegué"
+    "llegué",
+    "llegaba de más"
    ],
    "answer": "llegué",
    "generated": true,
@@ -3431,8 +3431,8 @@
    "options": [
     "era",
     "soy",
-    "seré",
-    "fui"
+    "fui",
+    "seré"
    ],
    "answer": "fui",
    "generated": true,
@@ -3445,10 +3445,10 @@
    "format": "mcq",
    "prompt": "Completa: El pretérito indefinido de ir: ellos ______ .",
    "options": [
+    "fueron",
     "iban",
     "van",
-    "irán",
-    "fueron"
+    "irán"
    ],
    "answer": "fueron",
    "generated": true,
@@ -3462,8 +3462,8 @@
    "prompt": "Completa: El pretérito indefinido de tener: él ______ .",
    "options": [
     "tenía",
-    "tiene",
     "tuvo",
+    "tiene",
     "tendrá"
    ],
    "answer": "tuvo",
@@ -3477,9 +3477,9 @@
    "format": "mcq",
    "prompt": "Completa: El pretérito indefinido de estar: nosotros ______ .",
    "options": [
+    "estuvimos",
     "estábamos",
     "estamos",
-    "estuvimos",
     "estaremos"
    ],
    "answer": "estuvimos",
@@ -3494,8 +3494,8 @@
    "prompt": "Completa: El pretérito indefinido de hacer: yo ______ .",
    "options": [
     "hacía",
-    "hago",
     "hice",
+    "hago",
     "haré"
    ],
    "answer": "hice",
@@ -3510,9 +3510,9 @@
    "prompt": "Completa: El pretérito indefinido de hablar: tú ______ .",
    "options": [
     "hablabas",
-    "hablaste",
     "hablas",
-    "hablarás"
+    "hablarás",
+    "hablaste"
    ],
    "answer": "hablaste",
    "generated": true,
@@ -3525,8 +3525,8 @@
    "format": "mcq",
    "prompt": "Completa: El pretérito indefinido de comer: ellos ______ .",
    "options": [
-    "comían",
     "comieron",
+    "comían",
     "comen",
     "comerán"
    ],
@@ -3541,9 +3541,9 @@
    "format": "mcq",
    "prompt": "Completa: El pretérito indefinido de vivir: yo ______ .",
    "options": [
-    "viví",
     "vivía",
     "vivo",
+    "viví",
     "viviré"
    ],
    "answer": "viví",
@@ -3558,9 +3558,9 @@
    "prompt": "Completa: La semana pasada ______ un partido de fútbol.",
    "options": [
     "juego",
-    "jugué",
     "jugaré",
-    "jugaba de más"
+    "jugaba de más",
+    "jugué"
    ],
    "answer": "jugué",
    "generated": true,
@@ -3573,9 +3573,9 @@
    "format": "mcq",
    "prompt": "Completa: El sábado ______ a la playa.",
    "options": [
-    "fuimos",
     "vamos",
     "iremos",
+    "fuimos",
     "íbamos de más"
    ],
    "answer": "fuimos",
@@ -3589,8 +3589,8 @@
    "format": "mcq",
    "prompt": "Completa: ¿______ hiciste el viernes? Fui al club.",
    "options": [
-    "Cuál",
     "Qué",
+    "Cuál",
     "Quién",
     "Cuánto"
    ],
@@ -3621,8 +3621,8 @@
    "format": "mcq",
    "prompt": "Completa: ¿______ llegaste? A las ocho.",
    "options": [
-    "Cuándo",
     "Dónde",
+    "Cuándo",
     "Quién",
     "Cuánto"
    ],
@@ -3637,10 +3637,10 @@
    "format": "mcq",
    "prompt": "Completa: ¿______ lo pasaste? Muy bien.",
    "options": [
-    "Cómo",
     "Cuándo",
     "Dónde",
-    "Quién"
+    "Quién",
+    "Cómo"
    ],
    "answer": "Cómo",
    "generated": true,
@@ -3655,8 +3655,8 @@
    "options": [
     "libres",
     "libra",
-    "librar",
-    "libre"
+    "libre",
+    "librar"
    ],
    "answer": "libre",
    "generated": true,
@@ -3669,10 +3669,10 @@
    "format": "mcq",
    "prompt": "Completa: En mi tiempo libre ______ música.",
    "options": [
+    "escucho",
     "escucha",
     "escucho de más",
-    "escuchar",
-    "escucho"
+    "escuchar"
    ],
    "answer": "escucho",
    "generated": true,
@@ -3701,8 +3701,8 @@
    "format": "mcq",
    "prompt": "Completa: Escribo una ______ a mi amigo.",
    "options": [
-    "carta",
     "cartas",
+    "carta",
     "cartera",
     "cartel"
    ],
@@ -3717,9 +3717,9 @@
    "format": "mcq",
    "prompt": "Completa: Querido Ahmed: ______ te escribo desde El Cairo.",
    "options": [
-    "te",
     "tú",
     "tu",
+    "te",
     "ti"
    ],
    "answer": "te",
@@ -3734,9 +3734,9 @@
    "prompt": "Completa: Al final de una carta se escribe:",
    "options": [
     "un abrazo de más",
-    "un abrazo",
     "abrazo un",
-    "un abrazos"
+    "un abrazos",
+    "un abrazo"
    ],
    "answer": "un abrazo",
    "generated": true,
@@ -3750,8 +3750,8 @@
    "prompt": "Completa: El contrario de temprano es:",
    "options": [
     "pronto",
-    "tarde",
     "temprano de más",
+    "tarde",
     "luego de más"
    ],
    "answer": "tarde",
@@ -3765,9 +3765,9 @@
    "format": "mcq",
    "prompt": "Completa: Anteayer ______ mis primos.",
    "options": [
+    "vi",
     "veo",
     "veré",
-    "vi",
     "veía de más"
    ],
    "answer": "vi",
@@ -3783,8 +3783,8 @@
    "options": [
     "doy",
     "daba",
-    "daré",
-    "di"
+    "di",
+    "daré"
    ],
    "answer": "di",
    "generated": true,
@@ -3830,9 +3830,9 @@
    "prompt": "Completa: El pretérito indefinido de decir: él ______ .",
    "options": [
     "dice",
+    "dijo",
     "decía",
-    "dirá",
-    "dijo"
+    "dirá"
    ],
    "answer": "dijo",
    "generated": true,
@@ -3846,8 +3846,8 @@
    "prompt": "Completa: El pretérito indefinido de poder: yo ______ .",
    "options": [
     "puedo",
-    "podía",
     "pude",
+    "podía",
     "podré"
    ],
    "answer": "pude",
@@ -3861,8 +3861,8 @@
    "format": "mcq",
    "prompt": "Completa: El pretérito indefinido de poner: tú ______ .",
    "options": [
-    "pusiste",
     "pones",
+    "pusiste",
     "ponías",
     "pondrás"
    ],
@@ -3878,9 +3878,9 @@
    "prompt": "Completa: El pretérito indefinido de saber: yo ______ .",
    "options": [
     "sé",
-    "supe",
     "sabía",
-    "sabré"
+    "sabré",
+    "supe"
    ],
    "answer": "supe",
    "generated": true,
@@ -3893,8 +3893,8 @@
    "format": "mcq",
    "prompt": "Completa: El pretérito indefinido de querer: él ______ .",
    "options": [
-    "quiso",
     "quiere",
+    "quiso",
     "quería",
     "querrá"
    ],
@@ -3909,10 +3909,10 @@
    "format": "mcq",
    "prompt": "Completa: ______ dos horas en el parque.",
    "options": [
+    "Estuve",
     "Estaba",
     "Estoy",
-    "Estaré",
-    "Estuve"
+    "Estaré"
    ],
    "answer": "Estuve",
    "generated": true,
@@ -4162,9 +4162,9 @@
    "prompt": "Completa: Me duele ______ .",
    "options": [
     "la cabezas",
-    "la cabeza",
     "el cabeza",
-    "los cabeza"
+    "los cabeza",
+    "la cabeza"
    ],
    "answer": "la cabeza",
    "generated": true,
@@ -4177,9 +4177,9 @@
    "format": "mcq",
    "prompt": "Completa: Me ______ la garganta.",
    "options": [
+    "duele",
     "duelen",
     "doler",
-    "duele",
     "dolía de más"
    ],
    "answer": "duele",
@@ -4193,8 +4193,8 @@
    "format": "mcq",
    "prompt": "Completa: Me ______ los pies.",
    "options": [
-    "duele",
     "duelen",
+    "duele",
     "dolor",
     "doler"
    ],
@@ -4209,10 +4209,10 @@
    "format": "mcq",
    "prompt": "Completa: Tengo ______ .",
    "options": [
+    "fiebre",
     "fiebres de más",
     "la fiebre alta de",
-    "fiebro",
-    "fiebre"
+    "fiebro"
    ],
    "answer": "fiebre",
    "generated": true,
@@ -4226,9 +4226,9 @@
    "prompt": "Completa: Tengo ______ de cabeza.",
    "options": [
     "dolores de más",
+    "dolor",
     "duele",
-    "dolido",
-    "dolor"
+    "dolido"
    ],
    "answer": "dolor",
    "generated": true,
@@ -4242,9 +4242,9 @@
    "prompt": "Completa: Estoy ______ , no voy a clase.",
    "options": [
     "enferma de más",
+    "enfermo",
     "enfermar",
-    "enfermedad",
-    "enfermo"
+    "enfermedad"
    ],
    "answer": "enfermo",
    "generated": true,
@@ -4257,10 +4257,10 @@
    "format": "mcq",
    "prompt": "Completa: El médico me ______ una receta.",
    "options": [
-    "da",
     "doy",
     "dan",
-    "dar"
+    "dar",
+    "da"
    ],
    "answer": "da",
    "generated": true,
@@ -4305,9 +4305,9 @@
    "format": "mcq",
    "prompt": "La parte del cuerpo que sirve para oír es:",
    "options": [
-    "la oreja",
     "el ojo",
     "la mano",
+    "la oreja",
     "el pie"
    ],
    "answer": "la oreja",
@@ -4321,10 +4321,10 @@
    "format": "mcq",
    "prompt": "La parte del cuerpo que sirve para oler es:",
    "options": [
+    "la nariz",
     "la boca",
     "el ojo",
-    "la oreja",
-    "la nariz"
+    "la oreja"
    ],
    "answer": "la nariz",
    "generated": true,
@@ -4353,10 +4353,10 @@
    "format": "mcq",
    "prompt": "Completa: ______ la mano para escribir.",
    "options": [
-    "Uso",
     "Usa",
     "Usar",
-    "Uso de más"
+    "Uso de más",
+    "Uso"
    ],
    "answer": "Uso",
    "generated": true,
@@ -4371,8 +4371,8 @@
    "options": [
     "viene",
     "venir",
-    "vienes",
-    "ven"
+    "ven",
+    "vienes"
    ],
    "answer": "ven",
    "generated": true,
@@ -4401,8 +4401,8 @@
    "format": "mcq",
    "prompt": "Completa: El imperativo de ir: ______ al médico.",
    "options": [
-    "vas",
     "ve",
+    "vas",
     "ir",
     "vaya"
    ],
@@ -4417,10 +4417,10 @@
    "format": "mcq",
    "prompt": "Completa: El imperativo de tener: ______ cuidado.",
    "options": [
-    "ten",
     "tiene",
     "tener",
-    "tienes"
+    "tienes",
+    "ten"
    ],
    "answer": "ten",
    "generated": true,
@@ -4433,10 +4433,10 @@
    "format": "mcq",
    "prompt": "Completa: El imperativo de poner: ______ el libro aquí.",
    "options": [
+    "pon",
     "pone",
     "poner",
-    "pones",
-    "pon"
+    "pones"
    ],
    "answer": "pon",
    "generated": true,
@@ -4467,8 +4467,8 @@
    "options": [
     "comes",
     "comer",
-    "come",
-    "coma"
+    "coma",
+    "come"
    ],
    "answer": "come",
    "generated": true,
@@ -4481,8 +4481,8 @@
    "format": "mcq",
    "prompt": "Completa: El imperativo negativo de hablar: no ______ .",
    "options": [
-    "habla",
     "hables",
+    "habla",
     "hablas",
     "hablar"
    ],
@@ -4498,9 +4498,9 @@
    "prompt": "Completa: El imperativo negativo de comer: no ______ .",
    "options": [
     "come",
+    "comas",
     "comes",
-    "comer",
-    "comas"
+    "comer"
    ],
    "answer": "comas",
    "generated": true,
@@ -4513,8 +4513,8 @@
    "format": "mcq",
    "prompt": "Completa: Estoy ______ porque tengo un examen.",
    "options": [
-    "nervioso",
     "nerviosa de más",
+    "nervioso",
     "nervios",
     "nerviosamente"
    ],
@@ -4529,8 +4529,8 @@
    "format": "mcq",
    "prompt": "Completa: Estoy ______ porque no dormí.",
    "options": [
-    "cansado",
     "cansancio",
+    "cansado",
     "cansar",
     "cansadamente"
    ],
@@ -4561,10 +4561,10 @@
    "format": "mcq",
    "prompt": "Completa: Estoy ______ porque llueve.",
    "options": [
-    "triste",
     "tristeza",
     "tristemente",
-    "tristes de más"
+    "tristes de más",
+    "triste"
    ],
    "answer": "triste",
    "generated": true,
@@ -4578,9 +4578,9 @@
    "prompt": "Completa: ¿______ puedo hablar con el médico?",
    "options": [
     "Oye de más",
-    "Oiga",
     "Oído",
-    "Oigamente"
+    "Oigamente",
+    "Oiga"
    ],
    "answer": "Oiga",
    "generated": true,
@@ -4593,8 +4593,8 @@
    "format": "mcq",
    "prompt": "Completa: Al contestar el teléfono se dice:",
    "options": [
-    "digo",
     "diga",
+    "digo",
     "decir",
     "dice de más"
    ],
@@ -4609,9 +4609,9 @@
    "format": "mcq",
    "prompt": "Completa: Al despedirse por teléfono se dice:",
    "options": [
+    "adiós",
     "adioses",
     "adiós de más",
-    "adiós",
     "adiós y adiós"
    ],
    "answer": "adiós",
@@ -4626,9 +4626,9 @@
    "prompt": "Completa: Tengo ______ , necesito beber agua.",
    "options": [
     "seda",
+    "sed",
     "sediento",
-    "sedes",
-    "sed"
+    "sedes"
    ],
    "answer": "sed",
    "generated": true,
@@ -4641,8 +4641,8 @@
    "format": "mcq",
    "prompt": "Completa: Tengo ______ , necesito comer.",
    "options": [
-    "hambres",
     "hambre",
+    "hambres",
     "hambriento",
     "hambra"
    ],
@@ -4657,8 +4657,8 @@
    "format": "mcq",
    "prompt": "Completa: Tengo ______ , necesito dormir.",
    "options": [
-    "sueños de más",
     "sueño",
+    "sueños de más",
     "soñar",
     "soñoliento"
    ],
@@ -4675,8 +4675,8 @@
    "options": [
     "braza",
     "brazos de más",
-    "brazado",
-    "brazo"
+    "brazo",
+    "brazado"
    ],
    "answer": "brazo",
    "generated": true,
@@ -4689,9 +4689,9 @@
    "format": "mcq",
    "prompt": "Completa: Me duelen las ______ .",
    "options": [
+    "piernas",
     "pierna",
     "piernos",
-    "piernas",
     "piernamente"
    ],
    "answer": "piernas",
@@ -4705,10 +4705,10 @@
    "format": "mcq",
    "prompt": "Completa: El médico trabaja en:",
    "options": [
-    "el hospital",
     "la farmacia",
     "la escuela",
-    "la panadería"
+    "la panadería",
+    "el hospital"
    ],
    "answer": "el hospital",
    "generated": true,
@@ -4738,9 +4738,9 @@
    "prompt": "Completa: ______ la puerta, por favor.",
    "options": [
     "Abres",
+    "Abre",
     "Abrir",
-    "Abro",
-    "Abre"
+    "Abro"
    ],
    "answer": "Abre",
    "generated": true,
@@ -4753,8 +4753,8 @@
    "format": "mcq",
    "prompt": "Completa: No ______ tarde a clase.",
    "options": [
-    "llegas",
     "llegues",
+    "llegas",
     "llegar",
     "llega"
    ],
@@ -4969,8 +4969,8 @@
    "options": [
     "soy",
     "es",
-    "he",
-    "ha de más"
+    "ha de más",
+    "he"
    ],
    "answer": "he",
    "generated": true,
@@ -4984,9 +4984,9 @@
    "prompt": "Completa: ¿______ has hecho la tarea?",
    "options": [
     "Aún de más",
-    "Ya",
     "Todavía de más",
-    "Nunca de más"
+    "Nunca de más",
+    "Ya"
    ],
    "answer": "Ya",
    "generated": true,
@@ -5000,8 +5000,8 @@
    "prompt": "Completa: ______ no he terminado.",
    "options": [
     "Ya",
-    "Todavía",
     "Siempre",
+    "Todavía",
     "Nunca"
    ],
    "answer": "Todavía",
@@ -5015,9 +5015,9 @@
    "format": "mcq",
    "prompt": "Completa: El perfecto se forma con haber + ______ .",
    "options": [
+    "participio",
     "gerundio",
     "infinitivo",
-    "participio",
     "imperativo"
    ],
    "answer": "participio",
@@ -5047,10 +5047,10 @@
    "format": "mcq",
    "prompt": "Completa: El participio de decir es:",
    "options": [
-    "dicho",
     "decido",
     "diciendo",
-    "decido de más"
+    "decido de más",
+    "dicho"
    ],
    "answer": "dicho",
    "generated": true,
@@ -5097,8 +5097,8 @@
    "options": [
     "escribido",
     "escribiendo",
-    "escrito",
-    "escribo"
+    "escribo",
+    "escrito"
    ],
    "answer": "escrito",
    "generated": true,
@@ -5111,9 +5111,9 @@
    "format": "mcq",
    "prompt": "Completa: El participio de abrir es:",
    "options": [
-    "abierto",
     "abrido",
     "abriendo",
+    "abierto",
     "abro"
    ],
    "answer": "abierto",
@@ -5128,9 +5128,9 @@
    "prompt": "Completa: El participio de volver es:",
    "options": [
     "volvido",
+    "vuelto",
     "volviendo",
-    "volvo",
-    "vuelto"
+    "volvo"
    ],
    "answer": "vuelto",
    "generated": true,
@@ -5144,9 +5144,9 @@
    "prompt": "Completa: El participio de romper es:",
    "options": [
     "rompido",
+    "roto",
     "rompiendo",
-    "rompo",
-    "roto"
+    "rompo"
    ],
    "answer": "roto",
    "generated": true,
@@ -5175,9 +5175,9 @@
    "format": "mcq",
    "prompt": "Completa: El participio de comer es:",
    "options": [
-    "comido",
     "comiendo",
     "comido de más",
+    "comido",
     "como"
    ],
    "answer": "comido",
@@ -5208,8 +5208,8 @@
    "prompt": "Completa: Hoy ______ al médico.",
    "options": [
     "fui de más",
-    "he ido",
     "voy",
+    "he ido",
     "iré"
    ],
    "answer": "he ido",
@@ -5224,9 +5224,9 @@
    "prompt": "Completa: ¿______ has visto esta película? No, nunca.",
    "options": [
     "Todavía de más",
-    "Ya",
     "Aún de más",
-    "Siempre de más"
+    "Siempre de más",
+    "Ya"
    ],
    "answer": "Ya",
    "generated": true,
@@ -5240,9 +5240,9 @@
    "prompt": "Completa: ______ no he comido.",
    "options": [
     "Ya",
-    "Aún",
     "Siempre",
-    "Nunca"
+    "Nunca",
+    "Aún"
    ],
    "answer": "Aún",
    "generated": true,
@@ -5303,10 +5303,10 @@
    "format": "mcq",
    "prompt": "Completa: Tú ______ hecho la tarea.",
    "options": [
+    "has",
     "ha",
     "hemos",
-    "habéis",
-    "has"
+    "habéis"
    ],
    "answer": "has",
    "generated": true,
@@ -5320,8 +5320,8 @@
    "prompt": "Completa: Ella ______ escrito una carta.",
    "options": [
     "has",
-    "hemos",
     "ha",
+    "hemos",
     "han"
    ],
    "answer": "ha",
@@ -5337,8 +5337,8 @@
    "options": [
     "soy",
     "es",
-    "hay",
-    "he"
+    "he",
+    "hay"
    ],
    "answer": "he",
    "generated": true,
@@ -5351,8 +5351,8 @@
    "format": "mcq",
    "prompt": "Completa: Hoy es un día muy ______ .",
    "options": [
-    "ocupado",
     "ocupada de más",
+    "ocupado",
     "ocupación",
     "ocupar"
    ],
@@ -5384,8 +5384,8 @@
    "prompt": "Completa: Los acontecimientos recientes se expresan con:",
    "options": [
     "el presente",
-    "el perfecto",
     "el imperativo",
+    "el perfecto",
     "el gerundio"
    ],
    "answer": "el perfecto",
@@ -5399,8 +5399,8 @@
    "format": "mcq",
    "prompt": "Completa: ______ has desayunado? Sí, ya.",
    "options": [
-    "Ya",
     "Aún",
+    "Ya",
     "Todavía",
     "Nunca"
    ],
@@ -5415,10 +5415,10 @@
    "format": "mcq",
    "prompt": "Completa: Nunca ______ estado en Alejandría.",
    "options": [
+    "he",
     "soy",
     "es",
-    "hay",
-    "he"
+    "hay"
    ],
    "answer": "he",
    "generated": true,
@@ -5448,8 +5448,8 @@
    "prompt": "Completa: ¿______ te has levantado hoy? A las siete.",
    "options": [
     "Qué hora",
-    "A qué hora",
     "Cuál hora",
+    "A qué hora",
     "A qué horas de más"
    ],
    "answer": "A qué hora",
@@ -5464,9 +5464,9 @@
    "prompt": "Completa: ¿Qué ______ hecho esta tarde?",
    "options": [
     "ha de más",
-    "has",
     "hemos de más",
-    "habéis de más"
+    "habéis de más",
+    "has"
    ],
    "answer": "has",
    "generated": true,
@@ -5511,9 +5511,9 @@
    "format": "mcq",
    "prompt": "Completa: El participio de hacer se escribe con h:",
    "options": [
-    "hecho",
     "echo",
     "heco",
+    "hecho",
     "hesho"
    ],
    "answer": "hecho",
@@ -5528,8 +5528,8 @@
    "prompt": "Completa: Ya he ______ la cama.",
    "options": [
     "hacido",
-    "hecho",
     "haciendo",
+    "hecho",
     "hacer"
    ],
    "answer": "hecho",
@@ -5545,8 +5545,8 @@
    "options": [
     "hay de más",
     "hubo de más",
-    "ha habido",
-    "habrá de más"
+    "habrá de más",
+    "ha habido"
    ],
    "answer": "ha habido",
    "generated": true,
@@ -5561,8 +5561,8 @@
    "options": [
     "Cuándo",
     "Quién",
-    "Dónde",
-    "Cuánto"
+    "Cuánto",
+    "Dónde"
    ],
    "answer": "Dónde",
    "generated": true,
@@ -5576,9 +5576,9 @@
    "prompt": "Completa: El verbo haber en el perfecto no cambia con el ______ .",
    "options": [
     "objeto",
+    "sujeto",
     "verbo",
-    "tiempo",
-    "sujeto"
+    "tiempo"
    ],
    "answer": "sujeto",
    "generated": true,
@@ -5806,9 +5806,9 @@
    "prompt": "Completa: ______ muchas tiendas en esta calle.",
    "options": [
     "Está",
-    "Hay",
     "Es",
-    "Son"
+    "Son",
+    "Hay"
    ],
    "answer": "Hay",
    "generated": true,
@@ -5823,8 +5823,8 @@
    "options": [
     "Disculpa de más",
     "Disculpas",
-    "Disculpar",
-    "Disculpe"
+    "Disculpe",
+    "Disculpar"
    ],
    "answer": "Disculpe",
    "generated": true,
@@ -5838,9 +5838,9 @@
    "prompt": "Completa: ______ el semáforo y gira a la derecha.",
    "options": [
     "Cruzar",
+    "Cruza",
     "Cruzando",
-    "Cruzo de más",
-    "Cruza"
+    "Cruzo de más"
    ],
    "answer": "Cruza",
    "generated": true,
@@ -5853,9 +5853,9 @@
    "format": "mcq",
    "prompt": "Completa: La estación está ______ del parque.",
    "options": [
+    "enfrente",
     "enfrente a",
     "enfrenta",
-    "enfrente",
     "en frente de la de"
    ],
    "answer": "enfrente",
@@ -5869,10 +5869,10 @@
    "format": "mcq",
    "prompt": "Completa: El quiosco está ______ la esquina.",
    "options": [
-    "en",
     "a",
     "de",
-    "por de"
+    "por de",
+    "en"
    ],
    "answer": "en",
    "generated": true,
@@ -5886,9 +5886,9 @@
    "prompt": "Completa: El cine está ______ la farmacia y el banco.",
    "options": [
     "entre de",
+    "entre",
     "entra",
-    "entre a",
-    "entre"
+    "entre a"
    ],
    "answer": "entre",
    "generated": true,
@@ -5901,8 +5901,8 @@
    "format": "mcq",
    "prompt": "Completa: ______ está la panadería? Al lado del colegio.",
    "options": [
-    "¿Dónde",
     "¿Cuándo",
+    "¿Dónde",
     "¿Quién",
     "¿Cuánto"
    ],
@@ -5918,9 +5918,9 @@
    "prompt": "Completa: Es una calle muy ______ , con muchos árboles.",
    "options": [
     "bonito",
+    "bonita",
     "bonitos",
-    "bonitamente",
-    "bonita"
+    "bonitamente"
    ],
    "answer": "bonita",
    "generated": true,
@@ -5933,9 +5933,9 @@
    "format": "mcq",
    "prompt": "Completa: El barrio ______ muy antiguo.",
    "options": [
+    "es",
     "está",
     "hay",
-    "es",
     "son"
    ],
    "answer": "es",
@@ -5949,9 +5949,9 @@
    "format": "mcq",
    "prompt": "Completa: Las tiendas ______ cerradas los domingos.",
    "options": [
-    "están",
     "son",
     "hay",
+    "están",
     "es"
    ],
    "answer": "están",
@@ -5966,8 +5966,8 @@
    "prompt": "Completa: Quiero comprar un ______ de leche.",
    "options": [
     "litra",
-    "litros de más",
     "litro",
+    "litros de más",
     "litraje"
    ],
    "answer": "litro",
@@ -5981,8 +5981,8 @@
    "format": "mcq",
    "prompt": "Completa: ¿Cuánto ______ el kilo de tomates?",
    "options": [
-    "cuesta",
     "cuestan",
+    "cuesta",
     "costar",
     "costo"
    ],
@@ -6111,8 +6111,8 @@
    "options": [
     "fresca",
     "frescos",
-    "frescamente",
-    "fresco"
+    "fresco",
+    "frescamente"
    ],
    "answer": "fresco",
    "generated": true,
@@ -6157,8 +6157,8 @@
    "format": "mcq",
    "prompt": "Completa: Estamos ______ un documental sobre Egipto.",
    "options": [
-    "viendo",
     "visto",
+    "viendo",
     "vemos de más",
     "ver"
    ],
@@ -6174,9 +6174,9 @@
    "prompt": "Completa: El gerundio de ir es:",
    "options": [
     "iendo",
+    "yendo",
     "ido",
-    "yendo de más",
-    "yendo"
+    "yendo de más"
    ],
    "answer": "yendo",
    "generated": true,
@@ -6189,8 +6189,8 @@
    "format": "mcq",
    "prompt": "Completa: El avión es más cómodo ______ el autobús.",
    "options": [
-    "de",
     "que",
+    "de",
     "como",
     "de que"
    ],
@@ -6222,8 +6222,8 @@
    "prompt": "Completa: El Nilo es el río más ______ del mundo.",
    "options": [
     "larga",
-    "largo",
     "largos",
+    "largo",
     "largamente"
    ],
    "answer": "largo",
@@ -6237,10 +6237,10 @@
    "format": "mcq",
    "prompt": "Completa: El clima de Alejandría es más suave ______ el de Asuán.",
    "options": [
-    "que",
     "de",
     "como",
-    "de que"
+    "de que",
+    "que"
    ],
    "answer": "que",
    "generated": true,
@@ -6253,9 +6253,9 @@
    "format": "mcq",
    "prompt": "Completa: Viajamos en ______ para ir a Luxor.",
    "options": [
-    "tren",
     "trenes de más",
     "tren de más",
+    "tren",
     "trend"
    ],
    "answer": "tren",
@@ -6270,9 +6270,9 @@
    "prompt": "Completa: El billete de ______ cuesta mucho.",
    "options": [
     "avión de más",
-    "avión",
     "aviones",
-    "avioneta de más"
+    "avioneta de más",
+    "avión"
    ],
    "answer": "avión",
    "generated": true,
@@ -6319,8 +6319,8 @@
    "options": [
     "nieblas",
     "nieblamente",
-    "neblina de más",
-    "niebla"
+    "niebla",
+    "neblina de más"
    ],
    "answer": "niebla",
    "generated": true,
@@ -6481,8 +6481,8 @@
    "options": [
     "Qué hora",
     "Cuál hora",
-    "A qué hora",
-    "A qué horas de más"
+    "A qué horas de más",
+    "A qué hora"
    ],
    "answer": "A qué hora",
    "generated": true,
@@ -6495,9 +6495,9 @@
    "format": "mcq",
    "prompt": "Completa: El pretérito indefinido de haber: hubo significa:",
    "options": [
-    "pasó",
     "había de más",
     "hay de más",
+    "pasó",
     "habrá de más"
    ],
    "answer": "pasó",
@@ -6511,9 +6511,9 @@
    "format": "mcq",
    "prompt": "Completa: El pretérito indefinido de andar: yo ______ .",
    "options": [
+    "anduve",
     "ando",
     "andaba",
-    "anduve",
     "andaré"
    ],
    "answer": "anduve",
@@ -6527,8 +6527,8 @@
    "format": "mcq",
    "prompt": "Completa: El pretérito indefinido de traer: él ______ .",
    "options": [
-    "trajo",
     "trae",
+    "trajo",
     "traía",
     "traerá"
    ],
@@ -6545,8 +6545,8 @@
    "options": [
     "conduzco",
     "conducía",
-    "conduje",
-    "conduciré"
+    "conduciré",
+    "conduje"
    ],
    "answer": "conduje",
    "generated": true,
@@ -6591,8 +6591,8 @@
    "format": "mcq",
    "prompt": "Completa: El fin de semana pasado ______ al club.",
    "options": [
-    "fui",
     "voy",
+    "fui",
     "iré",
     "iba de más"
    ],
@@ -6623,9 +6623,9 @@
    "format": "mcq",
    "prompt": "Completa: Al final de la carta se escribe:",
    "options": [
-    "hasta pronto",
     "hasta pronto de más",
     "pronto hasta",
+    "hasta pronto",
     "hasta de pronto"
    ],
    "answer": "hasta pronto",
@@ -6762,8 +6762,8 @@
    "prompt": "Completa: Me duele ______ izquierdo.",
    "options": [
     "la oído",
-    "el oído",
     "los oído",
+    "el oído",
     "las oído"
    ],
    "answer": "el oído",
@@ -6778,8 +6778,8 @@
    "prompt": "Completa: Tengo ______ en el estómago.",
    "options": [
     "dolores de más",
-    "duele",
     "dolor",
+    "duele",
     "dolido"
    ],
    "answer": "dolor",
@@ -6809,9 +6809,9 @@
    "format": "mcq",
    "prompt": "Completa: El imperativo de sentarse: ______ , por favor.",
    "options": [
+    "siéntate",
     "siéntate de más",
     "sentarte",
-    "siéntate",
     "te sientas de más"
    ],
    "answer": "siéntate",
@@ -6826,9 +6826,9 @@
    "prompt": "Completa: El imperativo de levantarse: ______ temprano.",
    "options": [
     "levantarte",
-    "levántate",
     "te levantas de más",
-    "levantarse"
+    "levantarse",
+    "levántate"
    ],
    "answer": "levántate",
    "generated": true,
@@ -6841,8 +6841,8 @@
    "format": "mcq",
    "prompt": "Completa: El imperativo negativo de ir: no ______ .",
    "options": [
-    "vayas",
     "ve",
+    "vayas",
     "vas",
     "ir"
    ],
@@ -6857,8 +6857,8 @@
    "format": "mcq",
    "prompt": "Completa: El imperativo negativo de hacer: no ______ ruido.",
    "options": [
-    "hagas",
     "haz",
+    "hagas",
     "haces",
     "hacer"
    ],
@@ -6873,9 +6873,9 @@
    "format": "mcq",
    "prompt": "Completa: El imperativo de escuchar: ______ bien.",
    "options": [
+    "escucha",
     "escuchas",
     "escuchar",
-    "escucha",
     "escucho"
    ],
    "answer": "escucha",
@@ -6890,9 +6890,9 @@
    "prompt": "Completa: El imperativo de escribir: ______ la respuesta.",
    "options": [
     "escribes",
-    "escribe",
     "escribir",
-    "escribo"
+    "escribo",
+    "escribe"
    ],
    "answer": "escribe",
    "generated": true,
@@ -6905,9 +6905,9 @@
    "format": "mcq",
    "prompt": "Completa: Al teléfono, para preguntar por alguien se dice:",
    "options": [
-    "¿está Ahmed?",
     "¿está de Ahmed?",
     "¿ahmed está de?",
+    "¿está Ahmed?",
     "¿está a Ahmed?"
    ],
    "answer": "¿está Ahmed?",
@@ -6937,9 +6937,9 @@
    "format": "mcq",
    "prompt": "Completa: La farmacia vende ______ .",
    "options": [
-    "medicinas",
     "libros",
     "zapatos",
+    "medicinas",
     "pan"
    ],
    "answer": "medicinas",
@@ -6953,8 +6953,8 @@
    "format": "mcq",
    "prompt": "Completa: Me duelen los ______ de tanto escribir.",
    "options": [
-    "dedo",
     "dedos",
+    "dedo",
     "dedas",
     "dedal"
    ],
@@ -7102,8 +7102,8 @@
    "prompt": "Completa: Esta tarde ______ un partido de fútbol.",
    "options": [
     "vi de más",
-    "he visto",
     "veo",
+    "he visto",
     "veré"
    ],
    "answer": "he visto",
@@ -7117,8 +7117,8 @@
    "format": "mcq",
    "prompt": "Completa: ¿Ya ______ el desayuno?",
    "options": [
-    "has tomado",
     "tomaste de más",
+    "has tomado",
     "tomas",
     "tomarás"
    ],
@@ -7149,8 +7149,8 @@
    "format": "mcq",
    "prompt": "Completa: El participio de cubrir es:",
    "options": [
-    "cubrido",
     "cubierto",
+    "cubrido",
     "cubriendo",
     "cubro"
    ],
@@ -7165,10 +7165,10 @@
    "format": "mcq",
    "prompt": "Completa: El participio de morir es:",
    "options": [
+    "muerto",
     "morido",
     "muriendo",
-    "muero",
-    "muerto"
+    "muero"
    ],
    "answer": "muerto",
    "generated": true,
@@ -7181,8 +7181,8 @@
    "format": "mcq",
    "prompt": "Completa: El participio de resolver es:",
    "options": [
-    "resolvido",
     "resuelto",
+    "resolvido",
     "resolviendo",
     "resuelvo"
    ],
@@ -7197,8 +7197,8 @@
    "format": "mcq",
    "prompt": "Completa: Hoy ______ muy bien: saqué una buena nota.",
    "options": [
-    "me fue de más",
     "me ha ido",
+    "me fue de más",
     "me va",
     "me irá"
    ],
@@ -7214,9 +7214,9 @@
    "prompt": "Completa: ¿Qué tal? ______ muy bien.",
    "options": [
     "Me fue de más",
+    "Me ha ido",
     "Me va",
-    "Me irá",
-    "Me ha ido"
+    "Me irá"
    ],
    "answer": "Me ha ido",
    "generated": true,
@@ -7231,8 +7231,8 @@
    "options": [
     "soy",
     "hay",
-    "es",
-    "he"
+    "he",
+    "es"
    ],
    "answer": "he",
    "generated": true,
@@ -7245,10 +7245,10 @@
    "format": "mcq",
    "prompt": "Completa: ¿Ya ______ vuelto del colegio?",
    "options": [
+    "has",
     "ha de más",
     "hemos de más",
-    "habéis de más",
-    "has"
+    "habéis de más"
    ],
    "answer": "has",
    "generated": true,
@@ -7277,10 +7277,10 @@
    "format": "mcq",
    "prompt": "Completa: Las expresiones temporales del perfecto son:",
    "options": [
-    "hoy, esta semana, este año",
     "ayer, anoche, el año pasado",
     "mañana, la semana próxima",
-    "nunca, jamás"
+    "nunca, jamás",
+    "hoy, esta semana, este año"
    ],
    "answer": "hoy, esta semana, este año",
    "generated": true,
@@ -7431,9 +7431,9 @@
    "format": "mcq",
    "prompt": "Completa: El sofá está ______ del televisor.",
    "options": [
+    "delante",
     "delante a",
     "delanta",
-    "delante",
     "en frente de la de"
    ],
    "answer": "delante",
@@ -7447,9 +7447,9 @@
    "format": "mcq",
    "prompt": "Completa: ______ una lámpara en el techo.",
    "options": [
+    "Hay",
     "Está",
     "Es",
-    "Hay",
     "Son"
    ],
    "answer": "Hay",
@@ -7465,8 +7465,8 @@
    "options": [
     "hay",
     "es",
-    "son",
-    "está"
+    "está",
+    "son"
    ],
    "answer": "está",
    "generated": true,
@@ -7495,9 +7495,9 @@
    "format": "mcq",
    "prompt": "Una casa de un solo piso con jardín grande es:",
    "options": [
+    "un chalé",
     "un piso",
     "un bloque",
-    "un chalé",
     "un apartamento"
    ],
    "answer": "un chalé",
@@ -7573,8 +7573,8 @@
    "format": "mcq",
    "prompt": "Completa: ¿______ un café con leche, por favor?",
    "options": [
-    "Me pongo",
     "Me pone",
+    "Me pongo",
     "Me pones",
     "Me ponen"
    ],
@@ -7589,9 +7589,9 @@
    "format": "mcq",
    "prompt": "Completa: A mí no ______ el pescado azul.",
    "options": [
+    "me gusta",
     "me gustan",
     "me gustas",
-    "me gusta",
     "me gusto"
    ],
    "answer": "me gusta",
@@ -7606,8 +7606,8 @@
    "prompt": "Completa: El zumo de naranja es una ______ .",
    "options": [
     "comida",
-    "verdura",
     "bebida",
+    "verdura",
     "carne"
    ],
    "answer": "bebida",
@@ -7623,8 +7623,8 @@
    "options": [
     "lácteo",
     "dulce",
-    "zumo",
-    "cereal"
+    "cereal",
+    "zumo"
    ],
    "answer": "cereal",
    "generated": true,
@@ -7637,10 +7637,10 @@
    "format": "mcq",
    "prompt": "Completa: La leche y el queso son ______ .",
    "options": [
+    "lácteos",
     "verduras",
     "carnes",
-    "frutas",
-    "lácteos"
+    "frutas"
    ],
    "answer": "lácteos",
    "generated": true,
@@ -7715,9 +7715,9 @@
    "format": "mcq",
    "prompt": "Completa: La farmacia está ______ de la plaza.",
    "options": [
+    "cerca",
     "cerca a",
     "cerca de la de",
-    "cerca",
     "cercas"
    ],
    "answer": "cerca",
@@ -7732,8 +7732,8 @@
    "prompt": "Completa: Para ir al mercado, ______ dos calles y gira.",
    "options": [
     "cruzar",
-    "cruzando",
     "cruza",
+    "cruzando",
     "cruzo"
    ],
    "answer": "cruza",
@@ -7747,10 +7747,10 @@
    "format": "mcq",
    "prompt": "Completa: El supermercado ______ abierto hasta las diez.",
    "options": [
-    "está",
     "es",
     "hay",
-    "son"
+    "son",
+    "está"
    ],
    "answer": "está",
    "generated": true,
@@ -7764,9 +7764,9 @@
    "prompt": "Completa: Compro el pan en ______ .",
    "options": [
     "el banco",
+    "la panadería",
     "la biblioteca",
-    "la farmacia",
-    "la panadería"
+    "la farmacia"
    ],
    "answer": "la panadería",
    "generated": true,
@@ -7874,9 +7874,9 @@
    "prompt": "Completa: Estamos ______ por el parque.",
    "options": [
     "paseado",
-    "paseando",
     "pasear",
-    "paseamos"
+    "paseamos",
+    "paseando"
    ],
    "answer": "paseando",
    "generated": true,
@@ -7891,8 +7891,8 @@
    "options": [
     "de",
     "como",
-    "que",
-    "de que"
+    "de que",
+    "que"
    ],
    "answer": "que",
    "generated": true,
@@ -7983,8 +7983,8 @@
    "format": "mcq",
    "prompt": "Completa: ______ has hecho esta tarde? He estudiado.",
    "options": [
-    "Qué",
     "Cuál",
+    "Qué",
     "Quién",
     "Cuánto"
    ],
@@ -8000,8 +8000,8 @@
    "prompt": "Completa: Anoche ______ una película en casa.",
    "options": [
     "vemos",
-    "veremos",
     "vimos",
+    "veremos",
     "veíamos de más"
    ],
    "answer": "vimos",
@@ -8078,8 +8078,8 @@
    "prompt": "Completa: Me ______ la garganta y tengo tos.",
    "options": [
     "duelen",
-    "duele",
     "doler",
+    "duele",
     "dolía"
    ],
    "answer": "duele",
@@ -8093,9 +8093,9 @@
    "format": "mcq",
    "prompt": "Completa: ______ la ventana, hace calor.",
    "options": [
-    "Abre",
     "Abres",
     "Abrir",
+    "Abre",
     "Abro"
    ],
    "answer": "Abre",
@@ -8110,9 +8110,9 @@
    "prompt": "Completa: Estoy ______ porque tengo un examen mañana.",
    "options": [
     "nervios",
-    "nervioso",
     "nerviosamente",
-    "nerviosidad"
+    "nerviosidad",
+    "nervioso"
    ],
    "answer": "nervioso",
    "generated": true,
@@ -8188,8 +8188,8 @@
    "prompt": "Completa: Hoy ______ muy bien: saqué una nota alta.",
    "options": [
     "me fue",
-    "me va",
     "me ha ido",
+    "me va",
     "me irá"
    ],
    "answer": "me ha ido",
@@ -8204,8 +8204,8 @@
    "prompt": "Completa: Todavía no ______ la tarea.",
    "options": [
     "terminé",
-    "he terminado",
     "termino",
+    "he terminado",
     "terminaré"
    ],
    "answer": "he terminado",
@@ -8273,6 +8273,632 @@
    "format": "blank",
    "prompt": "Completa: Todavía no ______ la tarea.",
    "answer": "he terminado",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|7#68",
+   "lessonId": "g|sec-2|second-spanish|any|7",
+   "format": "mcq",
+   "prompt": "Completa: El armario está ______ la pared.",
+   "options": [
+    "junto de",
+    "junto a la de",
+    "junto a",
+    "juntos a"
+   ],
+   "answer": "junto a",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|7#69",
+   "lessonId": "g|sec-2|second-spanish|any|7",
+   "format": "mcq",
+   "prompt": "Completa: En mi casa ______ dos dormitorios.",
+   "options": [
+    "está",
+    "es",
+    "hay",
+    "son"
+   ],
+   "answer": "hay",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|7#70",
+   "lessonId": "g|sec-2|second-spanish|any|7",
+   "format": "mcq",
+   "prompt": "Completa: La cocina ______ pequeña pero cómoda.",
+   "options": [
+    "está",
+    "hay",
+    "son",
+    "es"
+   ],
+   "answer": "es",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|7#71",
+   "lessonId": "g|sec-2|second-spanish|any|7",
+   "format": "mcq",
+   "prompt": "Se dice: en mi casa hay dos dormitorios.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": "Verdadero",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|7#72",
+   "lessonId": "g|sec-2|second-spanish|any|7",
+   "format": "mcq",
+   "prompt": "Se dice: en mi casa están dos dormitorios.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|7#73",
+   "lessonId": "g|sec-2|second-spanish|any|7",
+   "format": "blank",
+   "prompt": "Completa: El armario está ______ la pared.",
+   "answer": "junto a",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|8#67",
+   "lessonId": "g|sec-2|second-spanish|any|8",
+   "format": "mcq",
+   "prompt": "Completa: ______ un vaso de agua, por favor.",
+   "options": [
+    "Me traigo",
+    "Me traes",
+    "Me traen",
+    "Me trae"
+   ],
+   "answer": "Me trae",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|8#68",
+   "lessonId": "g|sec-2|second-spanish|any|8",
+   "format": "mcq",
+   "prompt": "Completa: A nosotros ______ la comida picante.",
+   "options": [
+    "nos gustan",
+    "nos gustas",
+    "nos gusta",
+    "nos gusto"
+   ],
+   "answer": "nos gusta",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|8#69",
+   "lessonId": "g|sec-2|second-spanish|any|8",
+   "format": "mcq",
+   "prompt": "Completa: El desayuno típico egipcio tiene ______ .",
+   "options": [
+    "pizza y pasta",
+    "arroz y pescado",
+    "habas y pan",
+    "sopa y carne"
+   ],
+   "answer": "habas y pan",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|8#70",
+   "lessonId": "g|sec-2|second-spanish|any|8",
+   "format": "mcq",
+   "prompt": "Se dice: a nosotros nos gusta la comida picante.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": "Verdadero",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|8#71",
+   "lessonId": "g|sec-2|second-spanish|any|8",
+   "format": "mcq",
+   "prompt": "Se dice: a nosotros nos gustan la comida picante.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|8#72",
+   "lessonId": "g|sec-2|second-spanish|any|8",
+   "format": "blank",
+   "prompt": "Completa: A nosotros ______ la comida picante.",
+   "answer": "nos gusta",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|9#84",
+   "lessonId": "g|sec-2|second-spanish|any|9",
+   "format": "mcq",
+   "prompt": "Completa: El banco está ______ la esquina.",
+   "options": [
+    "en",
+    "a",
+    "de",
+    "por de"
+   ],
+   "answer": "en",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|9#85",
+   "lessonId": "g|sec-2|second-spanish|any|9",
+   "format": "mcq",
+   "prompt": "Completa: ______ al final de la calle y verás el parque.",
+   "options": [
+    "Sigues",
+    "Seguir",
+    "Seguido",
+    "Sigue"
+   ],
+   "answer": "Sigue",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|9#86",
+   "lessonId": "g|sec-2|second-spanish|any|9",
+   "format": "mcq",
+   "prompt": "Completa: Compro las verduras en ______ .",
+   "options": [
+    "la librería",
+    "la frutería",
+    "el banco",
+    "la farmacia"
+   ],
+   "answer": "la frutería",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|9#87",
+   "lessonId": "g|sec-2|second-spanish|any|9",
+   "format": "mcq",
+   "prompt": "Se dice: el banco está en la esquina.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": "Verdadero",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|9#88",
+   "lessonId": "g|sec-2|second-spanish|any|9",
+   "format": "mcq",
+   "prompt": "Se dice: el banco está a la esquina.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|9#89",
+   "lessonId": "g|sec-2|second-spanish|any|9",
+   "format": "blank",
+   "prompt": "Completa: ______ al final de la calle y verás el parque.",
+   "answer": "Sigue",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|10#81",
+   "lessonId": "g|sec-2|second-spanish|any|10",
+   "format": "mcq",
+   "prompt": "Completa: En otoño ______ hojas en el suelo.",
+   "options": [
+    "está",
+    "es",
+    "son",
+    "hay"
+   ],
+   "answer": "hay",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|10#82",
+   "lessonId": "g|sec-2|second-spanish|any|10",
+   "format": "mcq",
+   "prompt": "Completa: El año que viene ______ a España.",
+   "options": [
+    "voy de ir",
+    "voy a ir",
+    "voy en ir",
+    "voy por ir"
+   ],
+   "answer": "voy a ir",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|10#83",
+   "lessonId": "g|sec-2|second-spanish|any|10",
+   "format": "mcq",
+   "prompt": "Completa: Este verano hace más calor ______ el año pasado.",
+   "options": [
+    "de",
+    "como",
+    "que",
+    "de que"
+   ],
+   "answer": "que",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|10#84",
+   "lessonId": "g|sec-2|second-spanish|any|10",
+   "format": "mcq",
+   "prompt": "Se dice: el año que viene voy a ir a España.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": "Verdadero",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|10#85",
+   "lessonId": "g|sec-2|second-spanish|any|10",
+   "format": "mcq",
+   "prompt": "Se dice: el año que viene voy de ir a España.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|10#86",
+   "lessonId": "g|sec-2|second-spanish|any|10",
+   "format": "blank",
+   "prompt": "Completa: En otoño ______ hojas en el suelo.",
+   "answer": "hay",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|11#82",
+   "lessonId": "g|sec-2|second-spanish|any|11",
+   "format": "mcq",
+   "prompt": "Completa: El viernes pasado ______ al cine con mi hermana.",
+   "options": [
+    "voy",
+    "iré",
+    "iba de más",
+    "fui"
+   ],
+   "answer": "fui",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|11#83",
+   "lessonId": "g|sec-2|second-spanish|any|11",
+   "format": "mcq",
+   "prompt": "Completa: ¿Qué ______ el fin de semana? Fui al club.",
+   "options": [
+    "hiciste",
+    "haces",
+    "harás",
+    "hacías de más"
+   ],
+   "answer": "hiciste",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|11#84",
+   "lessonId": "g|sec-2|second-spanish|any|11",
+   "format": "mcq",
+   "prompt": "Completa: Anteayer ______ una carta a mi abuela.",
+   "options": [
+    "escribo",
+    "escribiré",
+    "escribí",
+    "escribía de más"
+   ],
+   "answer": "escribí",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|11#85",
+   "lessonId": "g|sec-2|second-spanish|any|11",
+   "format": "mcq",
+   "prompt": "Se dice: el viernes pasado fui al cine.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": "Verdadero",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|11#86",
+   "lessonId": "g|sec-2|second-spanish|any|11",
+   "format": "mcq",
+   "prompt": "Se dice: ¿qué hiciste el fin de semana?",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": "Verdadero",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|11#87",
+   "lessonId": "g|sec-2|second-spanish|any|11",
+   "format": "mcq",
+   "prompt": "Se dice: anteayer escribo una carta.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|11#88",
+   "lessonId": "g|sec-2|second-spanish|any|11",
+   "format": "blank",
+   "prompt": "Completa: ¿Qué ______ el fin de semana? Fui al club.",
+   "answer": "hiciste",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|12#85",
+   "lessonId": "g|sec-2|second-spanish|any|12",
+   "format": "mcq",
+   "prompt": "Completa: Me ______ los pies de tanto caminar.",
+   "options": [
+    "duele",
+    "duelen",
+    "doler",
+    "dolía"
+   ],
+   "answer": "duelen",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|12#86",
+   "lessonId": "g|sec-2|second-spanish|any|12",
+   "format": "mcq",
+   "prompt": "Completa: ______ el libro en la mesa, por favor.",
+   "options": [
+    "Pon",
+    "Pones",
+    "Poner",
+    "Pongo"
+   ],
+   "answer": "Pon",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|12#87",
+   "lessonId": "g|sec-2|second-spanish|any|12",
+   "format": "mcq",
+   "prompt": "Completa: Estoy ______ porque no he dormido bien.",
+   "options": [
+    "cansancio",
+    "cansado",
+    "cansar",
+    "cansadamente"
+   ],
+   "answer": "cansado",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|12#90",
+   "lessonId": "g|sec-2|second-spanish|any|12",
+   "format": "mcq",
+   "prompt": "El imperativo de poner es pon.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": "Verdadero",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|12#91",
+   "lessonId": "g|sec-2|second-spanish|any|12",
+   "format": "blank",
+   "prompt": "Completa: ______ el libro en la mesa, por favor.",
+   "answer": "Pon",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|13#84",
+   "lessonId": "g|sec-2|second-spanish|any|13",
+   "format": "mcq",
+   "prompt": "Completa: Hoy ______ tres clases.",
+   "options": [
+    "tuve",
+    "tengo",
+    "he tenido",
+    "tendré"
+   ],
+   "answer": "he tenido",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|13#85",
+   "lessonId": "g|sec-2|second-spanish|any|13",
+   "format": "mcq",
+   "prompt": "Completa: ¿Ya ______ tu habitación?",
+   "options": [
+    "arreglaste",
+    "has arreglado",
+    "arreglas",
+    "arreglarás"
+   ],
+   "answer": "has arreglado",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|13#86",
+   "lessonId": "g|sec-2|second-spanish|any|13",
+   "format": "mcq",
+   "prompt": "Completa: Nunca ______ a Egipto antes.",
+   "options": [
+    "viajé",
+    "he viajado",
+    "viajo",
+    "viajaré"
+   ],
+   "answer": "he viajado",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|13#87",
+   "lessonId": "g|sec-2|second-spanish|any|13",
+   "format": "mcq",
+   "prompt": "Se dice: hoy he tenido tres clases.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": "Verdadero",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|13#88",
+   "lessonId": "g|sec-2|second-spanish|any|13",
+   "format": "mcq",
+   "prompt": "Se dice: nunca he viajado a Egipto antes.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": "Verdadero",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|13#89",
+   "lessonId": "g|sec-2|second-spanish|any|13",
+   "format": "mcq",
+   "prompt": "Se dice: hoy tuve tres clases hoy.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": "Falso",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|13#90",
+   "lessonId": "g|sec-2|second-spanish|any|13",
+   "format": "blank",
+   "prompt": "Completa: ¿Ya ______ tu habitación?",
+   "answer": "has arreglado",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-spanish|any|13#91",
+   "lessonId": "g|sec-2|second-spanish|any|13",
+   "format": "blank",
+   "prompt": "Completa: Nunca ______ a Egipto antes.",
+   "answer": "he viajado",
    "generated": true,
    "sourcePage": 9,
    "source": "authored"
