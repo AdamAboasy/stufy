@@ -46,8 +46,10 @@ test('تالتة عام علمي: بنوك مواده بس — ٦ بنوك / ١�
   assert.equal(total(picked), fileTotal(picked));
 
   // اللي كان بيحصل قبل الإصلاح: المرحلة كلها بكل نسخها اللغوية
+  // ١٦ مش ١٩: تالتة عام فيها ٣ بنوك لغة تانية (english/german/italian)، والطالب
+  // اللي ماختارش لغة تانية ما بيشوفهاش (٢٤/١٢).
   const stageOnly = banksForStudent(banks, { stageId: 'sec-3', system: 'general' });
-  assert.equal(stageOnly.length, 19);
+  assert.equal(stageOnly.length, 16);
   assert.equal(total(stageOnly), fileTotal(stageOnly));
 
   assert.deepEqual([...new Set(subjects(picked))].sort(), ['arabic', 'biology', 'chemistry', 'english', 'physics']);
@@ -143,8 +145,9 @@ test('طالب من غير مسار: بنوك عام بس — نفس صف «عا
   }
 
   // نفس الحاجة لما النظام يتبعت null صريح (الحساب القديم من غير academicPath)
+  // ١٥ مش ٢٠: تانية عام فيها ٥ بنوك لغة تانية، وبتتشال من غير اختيار
   const sec2 = banksForStudent(banks, { stageId: 'sec-2', system: null });
-  assert.equal(sec2.length, 20);
+  assert.equal(sec2.length, 15);
   assert.equal(total(sec2), fileTotal(sec2));
   assert.notEqual(total(sec2), 26743); // الاتحاد اللي كان بيحصل قبل الإصلاح
 });
@@ -325,4 +328,46 @@ test('لغة الدراسة بتغلب لغة المسار: طالب «لغات�
   });
   assert.equal(picked.length, 1);
   assert.equal(partsOf(picked[0].bookKey).track, 'fr');
+});
+/**
+ * الباج اللي آدم بلّغ عنه ٢٤/١٢: `secondLanguage` الغايب في الحسابات القديمة
+ * (اتفتحت قبل سؤال اللغة) كان بيخلّي فلتر اللغة التانية ما يشتغلش خالص، فالطالب
+ * يشوف كل مواد اللغة التانية في مرحلته مرة واحدة. الغايب = «لسه ماختارش».
+ */
+test('اللغة التانية: حساب قديم من غير secondLanguage مش بيشوف أي بنك second-*', () => {
+  const legacy = banksForStudent(banks, { stageId: 'sec-2', system: 'general' });
+  assert.ok(legacy.length > 0, 'الحساب القديم مالوش أي بنك — الفلتر شال كل حاجة');
+  assert.deepEqual(
+    legacy.filter(bank => partsOf(bank.bookKey).subject.startsWith('second-')).map(bank => bank.bookKey),
+    [],
+    'بنك مادة لغة تانية ظهر من غير ما الطالب يختار'
+  );
+
+  // والباقي زي ما هو: نفس بنوك المرحلة اللي بتظهر لطالب مختار لغة تانية
+  const italian = banksForStudent(banks, { stageId: 'sec-2', system: 'general', secondLanguage: 'italian' });
+  assert.deepEqual(
+    italian.filter(bank => partsOf(bank.bookKey).subject.startsWith('second-')).map(bank => partsOf(bank.bookKey).subject),
+    ['second-italian']
+  );
+  const others = (list: BankMeta[]) =>
+    list.map(bank => bank.bookKey).filter(key => !partsOf(key).subject.startsWith('second-'));
+  assert.deepEqual(others(legacy), others(italian), 'الفلتر الجديد شال مواد مش لغة تانية');
+});
+
+test('اللغة التانية: بكالوريا آداب من غير secondLanguage كمان مفيش second-*', () => {
+  const picked = banksForStudent(banks, { stageId: 'sec-2', system: 'baccalaureate', bacTrack: 'literature' });
+  assert.deepEqual(
+    picked.filter(bank => partsOf(bank.bookKey).subject.startsWith('second-')).map(bank => bank.bookKey),
+    []
+  );
+  const chinese = banksForStudent(banks, {
+    stageId: 'sec-2',
+    system: 'baccalaureate',
+    bacTrack: 'literature',
+    secondLanguage: 'chinese'
+  });
+  assert.deepEqual(
+    chinese.filter(bank => partsOf(bank.bookKey).subject.startsWith('second-')).map(bank => bank.bookKey),
+    ['b|sec-2|second-chinese|any']
+  );
 });

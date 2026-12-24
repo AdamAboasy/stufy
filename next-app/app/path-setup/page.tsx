@@ -13,7 +13,7 @@ import { effectivePlan } from '../../../src/lib/plans';
 import { COLLECTIONS, db } from '../../../src/lib/firebase';
 import type { Student } from '../../../src/types';
 import { StudentQuestionsList } from '../_lib/student-questions-list';
-import { availableSystemsFor } from '../_lib/path-filter';
+import { availableSystemsFor } from '../../../src/lib/studentBanks';
 import { cleanNextPath, hasSecondLanguage, missingNextPathField, previewPath, studentPathPatch } from '../_lib/student-path';
 import { useCurrentStudent } from '../_lib/use-student';
 import { useSession } from '../session';
