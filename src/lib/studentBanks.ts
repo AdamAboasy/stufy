@@ -16,7 +16,8 @@
  *    فلتر»: الحساب اللي اتفتح قبل ما أسئلة المسار تتضاف ماعندهوش `academicPath`،
  *    وكان بيشوف بنوك النظامين مع بعض (أزهر + عام) في نفس القايمة.
  * 3. البكالوريا: المسارات غير «آداب» مالهاش لغة تانية، فبنوك `second-*` بتتشال.
- * 4. اللغة التانية: مادة واحدة بس اللي بتظهر.
+ * 4. اللغة التانية: مادة واحدة بس اللي بتظهر، ولو الطالب ماختارش لسه مفيش أي
+ *    مادة `second-*` (الحقل الغايب = «لسه ماختارش»، مش «كل اللغات»).
  * 5. التربية الدينية: اختيار الطالب (`filterBanksByReligion`).
  * 6. المواد: لو `subjectIds` فيها حاجة، بنسيب بنوك موادها بس، **وبنقصّها على
  *    حد الباقة** (`maxSubjects`): مجاني مادتين، شاطر ٤، دحيح وبطل من غير حد.
@@ -267,12 +268,22 @@ export const banksForStudent = (banks: BankMeta[], filter: StudentBankFilter): B
   }
 
   // اللغة التانية: الطالب بيدرس واحدة. المادة معرّفة `second-<اللغة>`.
-  if (secondLanguage) {
-    picked = picked.filter(bank => {
-      const { subject } = partsOf(bank.bookKey);
-      return !subject.startsWith('second-') || subject === 'second-' + secondLanguage;
-    });
-  }
+  //
+  // الحقل الغايب = «لسه ماختارش»، مش «كل اللغات»: الحسابات اللي اتفتحت قبل
+  // سؤال اللغة (`missingNextPathField` بيطلبه عند الحفظ، فالجديد دايمًا مسجّل)
+  // كانت بتشوف كل مواد اللغة التانية في مرحلتها مرة واحدة — نفس «المهرجان»
+  // اللي آدم رفضه في نسخ اللغة. مفيش بنك `second-ar` في البنوك أصلًا، فطالب
+  // العربي مش بيخسر حاجة، والاختيار متاح في شاشة المسار.
+  //
+  // عدّ الحسابات القديمة اللي `academicPath.secondLanguage` فاضي عندها محتاج
+  // قراءة Firestore بحساب أدمن (`firestore.rules` بتسمح للأدمن بقراءة كل
+  // `students`): سطر واحد في جدول الطلاب في `(admin)` مقسّم على المرحلة. الرقم
+  // مش شرط للشحن — الإصلاح صح سواء الحسابات القديمة كتير ولا قليلة.
+  picked = picked.filter(bank => {
+    const { subject } = partsOf(bank.bookKey);
+    if (!subject.startsWith('second-')) return true;
+    return !!secondLanguage && subject === 'second-' + secondLanguage;
+  });
 
   // التربية الدينية: بنك واحد بس بيتعرض حسب اختيار الطالب.
   picked = filterBanksByReligion(picked, religiousEducation);

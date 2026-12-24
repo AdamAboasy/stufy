@@ -3,14 +3,15 @@
  * الطلب بيتبعت بـ Bearer ID token والأدمن بتاعه، والسيرفر بيتحقق من دوره
  * ويعيد قراءة ملف الطالب لوحده قبل ما يبعت إيميل عبر Resend.
  */
+import type { MessageTemplateType } from './messageTemplates';
 
 export interface SendMessagePayload {
   /** مفتاح مستند الطالب (student.id) */
   studentId: string;
   to: 'student' | 'parent';
   message: string;
-  /** نوع الرسالة: ترحيب / متابعة / لسه مبدأتش — بيأثر على العنوان */
-  kind?: 'welcome' | 'follow_up' | 'not_started';
+  /** نوع الرسالة (طالب أو ولي الأمر) — بيأثر على عنوان الإيميل */
+  kind?: MessageTemplateType;
 }
 
 export const sendStudentMessage = async (

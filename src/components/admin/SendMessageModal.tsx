@@ -8,8 +8,10 @@ import { sendStudentMessage } from '../../lib/adminMessageApi';
 import { whatsappChatUrl, whatsappCanChat, whatsappIntlPhone } from '../../lib/whatsapp';
 import {
   MESSAGE_TYPE_OPTIONS,
+  PARENT_MESSAGE_TYPE_OPTIONS,
   typeLabel,
   suggestMessageType,
+  suggestParentMessageType,
   messageContextFrom,
   buildMessage,
   pickVariantId,
@@ -26,6 +28,13 @@ interface SendMessageModalProps {
 }
 
 type SendState = 'idle' | 'sending' | 'sent';
+
+/** مسودة رسالة لطرف واحد (طالب أو ولي الأمر) — لكل طرف نوع ونص لوحده */
+interface Draft {
+  kind: MessageTemplateType;
+  variantId: number;
+  message: string;
+}
 
 const errorText = (code: string, isArabic: boolean): string => {
   const ar: Record<string, string> = {
@@ -149,23 +158,43 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
   onClose
 }) => {
   useModalEscape(isOpen, onClose);
-  // اقتراح من حالة الطالب (تسجيل حديث/لم يبدأ/نشاط وقف/اشتراك قرب يخلص)
-  // + نص عامية مصرية جاهز من أول فتح — بيتعاد توليده لو الأدمن عايز
+  // اقتراحان من حالة الطالب: واحد لرسالته هو (تسجيل حديث/لم يبدأ/نشاط وقف)
+  // وواحد لرسالة ولي الأمر (تحذير/تجديد/عرض باقات) — كل طرف ليه مسودته
   const suggestion = suggestMessageType(student);
+  const parentSuggestion = suggestParentMessageType(student);
   const [gender, setGender] = useState<MessageGender>(
     student.gender === 'female' ? 'female' : 'male'
   );
-  const [variantId, setVariantId] = useState<number>(() => pickVariantId(suggestion.type));
-  const [kind, setKind] = useState<MessageTemplateType>(suggestion.type);
-  // سياق الرسالة: الاسم + الجنس + مستوى الطالب (مرحلة/نسبة خطة/أقوى مادة)
+  // شريط المرسل: «الطالب» و«ولي الأمر» — كل واحد بنصه وقوالبه الخاصة
+  const [active, setActive] = useState<'student' | 'parent'>('student');
+  // سياق الرسالة: الاسم + جنس الطالب + مستواه (مرحلة/نسبة خطة/أقوى مادة)
   const ctx = messageContextFrom(student, gender);
-  const [message, setMessage] = useState(() => buildMessage(suggestion.type, variantId, ctx));
+  const [drafts, setDrafts] = useState<Record<'student' | 'parent', Draft>>(() => {
+    const sVar = pickVariantId(suggestion.type);
+    const pVar = pickVariantId(parentSuggestion.type);
+    return {
+      student: {
+        kind: suggestion.type,
+        variantId: sVar,
+        message: buildMessage(suggestion.type, sVar, ctx)
+      },
+      parent: {
+        kind: parentSuggestion.type,
+        variantId: pVar,
+        message: buildMessage(parentSuggestion.type, pVar, ctx)
+      }
+    };
+  });
   const [state, setState] = useState<SendState>('idle');
   const [error, setError] = useState<string | null>(null);
 
   if (!isOpen) return null;
 
-  const text = message.trim();
+  const draft = drafts[active];
+  const activeSuggestion = active === 'student' ? suggestion : parentSuggestion;
+  const options = active === 'student' ? MESSAGE_TYPE_OPTIONS : PARENT_MESSAGE_TYPE_OPTIONS;
+  const patchDraft = (patch: Partial<Draft>): void =>
+    setDrafts(d => ({ ...d, [active]: { ...d[active], ...patch } }));
   const invite = student.parentInvite ?? null;
   const isElite = student.subscriptionPlan === 'Elite';
   const parentAvailable = isElite && !!invite && invite.status !== 'revoked';
@@ -180,34 +209,47 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
   // النص لسه منقول من القوالب (أو فاضي)؟ ⇒ نبدّله. الأدمن عدّله بإيده ⇒
   // نسيبه ويختار النوع (العنوان) بس — مانمسحش كلامه أبدًا.
   const pickType = (type: MessageTemplateType): void => {
-    setKind(type);
     const id = pickVariantId(type);
-    setVariantId(id);
-    if (isGeneratedMessage(message, ctx)) setMessage(buildMessage(type, id, ctx));
+    patchDraft({
+      kind: type,
+      variantId: id,
+      message: isGeneratedMessage(draft.message, ctx) ? buildMessage(type, id, ctx) : draft.message
+    });
     resetStatus();
   };
 
   // «رسالة تانية 🔄»: نص مختلف لنوعه الحالي — إرادة صريحة فبيبدّل حتى لو
   // الأدمن عدّل النص (الزرار بعيد عن الصندوق وفيه توضيح في الـtitle)
   const regenerate = (): void => {
-    const id = pickVariantId(kind, variantId);
-    setVariantId(id);
-    setMessage(buildMessage(kind, id, ctx));
+    const id = pickVariantId(draft.kind, draft.variantId);
+    patchDraft({ variantId: id, message: buildMessage(draft.kind, id, ctx) });
     resetStatus();
   };
 
-  // مذكر/مؤنث: مأخوذ من ملف الطالب وقابل للتبديل — النص بيتعاد بالجنس
-  // الجديد لو لسه منقول من القوالب
+  // مذكر/مؤنث (جنس الطالب — بيوصل لولي الأمر كـ«ابنك/بنتك»): النصوص
+  // اللي لسه من القوالب بتتعاد بالجنس الجديد في المسودتين مع بعض
   const pickGender = (next: MessageGender): void => {
     if (next === gender) return;
-    const untouched = isGeneratedMessage(message, ctx);
+    const nextCtx = messageContextFrom(student, next);
+    setDrafts(d => {
+      const out = { ...d };
+      for (const key of ['student', 'parent'] as const) {
+        const cur = out[key];
+        if (isGeneratedMessage(cur.message, ctx)) {
+          out[key] = { ...cur, message: buildMessage(cur.kind, cur.variantId, nextCtx) };
+        }
+      }
+      return out;
+    });
     setGender(next);
-    if (untouched) setMessage(buildMessage(kind, variantId, messageContextFrom(student, next)));
     resetStatus();
   };
 
   const sendEmail = async (to: 'student' | 'parent') => {
-    if (!text) {
+    // كل زرار بيبعت مسودته هو (نص الطالب للي الأمر والعكس مش ممكن يتسافت)
+    const target = drafts[to];
+    const body = target.message.trim();
+    if (!body) {
       setError('empty');
       return;
     }
@@ -220,7 +262,12 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
         setState('idle');
         return;
       }
-      const result = await sendStudentMessage(token, { studentId: student.id, to, message: text, kind });
+      const result = await sendStudentMessage(token, {
+        studentId: student.id,
+        to,
+        message: body,
+        kind: target.kind
+      });
       if (result.ok) {
         setState('sent');
       } else {
@@ -233,8 +280,9 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
     }
   };
 
-  const openWhatsApp = (phone: string) => {
-    if (!text) {
+  const openWhatsApp = (phone: string, which: 'student' | 'parent') => {
+    const body = drafts[which].message.trim();
+    if (!body) {
       setError('empty');
       return;
     }
@@ -244,14 +292,16 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
     }
     setError(null);
     setState('idle');
-    window.open(whatsappChatUrl(phone, text), '_blank', 'noopener,noreferrer');
+    window.open(whatsappChatUrl(phone, body), '_blank', 'noopener,noreferrer');
   };
 
   const disabledTitle = isArabic ? 'مافيش بيانات تواصل كافية' : 'Missing contact info';
   // لينك الواتساب بيتحدّث مع كل حرف في النص — ولما النص فاضي الزرار بيرجّع
   // رسالة «اكتب النص الأول» بدل ما يفتح محادثة فاضية
-  const waHref = (phone: string): string | undefined =>
-    text && whatsappCanChat(phone) ? whatsappChatUrl(phone, text) : undefined;
+  const waHref = (phone: string, which: 'student' | 'parent'): string | undefined => {
+    const body = drafts[which].message.trim();
+    return body && whatsappCanChat(phone) ? whatsappChatUrl(phone, body) : undefined;
+  };
   const waLineOf = (phone: string): string | undefined =>
     whatsappCanChat(phone) ? `wa.me/${whatsappIntlPhone(phone)}` : undefined;
 
@@ -265,7 +315,13 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
               {isArabic ? 'إرسال رسالة' : 'Send Message'}
             </h3>
             <p className="text-xs text-slate-500 mt-0.5">
-              {isArabic ? `إلى: ${student.fullNameAr || student.fullName}` : `To: ${student.fullName}`}
+              {active === 'parent'
+                ? isArabic
+                  ? `إلى: ولي الأمر — ${student.fullNameAr || student.fullName}`
+                  : `To: guardian of ${student.fullName}`
+                : isArabic
+                  ? `إلى: ${student.fullNameAr || student.fullName}`
+                  : `To: ${student.fullName}`}
             </p>
           </div>
           <Button variant="ghost" size="icon" onClick={onClose} aria-label={isArabic ? 'إغلاق' : 'Close'}>
@@ -275,6 +331,47 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
 
         {/* Body */}
         <div className="p-4 space-y-4">
+          {/* المرسل: الطالب دايمًا، ولي الأمر لما تكون الدعوة سارية */}
+          {parentAvailable && (
+            <div className="flex items-center gap-2">
+              <span className="text-[11px] font-bold text-slate-500">
+                {isArabic ? 'لمن:' : 'To:'}
+              </span>
+              <div className="flex rounded-xl border border-slate-200 overflow-hidden">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setActive('student');
+                    resetStatus();
+                  }}
+                  aria-pressed={active === 'student'}
+                  className={`px-3 py-1.5 text-[11px] font-bold transition-colors ${
+                    active === 'student'
+                      ? 'bg-brand-blue text-white'
+                      : 'bg-white text-slate-600 hover:bg-slate-50'
+                  }`}
+                >
+                  {isArabic ? 'الطالب' : 'Student'}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setActive('parent');
+                    resetStatus();
+                  }}
+                  aria-pressed={active === 'parent'}
+                  className={`px-3 py-1.5 text-[11px] font-bold transition-colors ${
+                    active === 'parent'
+                      ? 'bg-brand-blue text-white'
+                      : 'bg-white text-slate-600 hover:bg-slate-50'
+                  }`}
+                >
+                  {isArabic ? 'ولي الأمر' : 'Guardian'}
+                </button>
+              </div>
+            </div>
+          )}
+
           {/* نوع الرسالة + المذكر/المؤنث + إعادة التوليد + الاقتراح الذكي */}
           <div>
             <div className="flex flex-wrap items-center justify-between gap-2 mb-1.5">
@@ -323,13 +420,13 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
               </div>
             </div>
             <div className="flex flex-wrap gap-2">
-              {MESSAGE_TYPE_OPTIONS.map(t => (
+              {options.map(t => (
                 <Button
                   key={t.type}
                   size="sm"
-                  variant={kind === t.type ? 'primary' : 'secondary'}
+                  variant={draft.kind === t.type ? 'primary' : 'secondary'}
                   onClick={() => pickType(t.type)}
-                  className={kind === t.type ? 'ring-2 ring-brand-blue/40' : ''}
+                  className={draft.kind === t.type ? 'ring-2 ring-brand-blue/40' : ''}
                 >
                   {isArabic ? t.labelAr : t.labelEn}
                 </Button>
@@ -337,8 +434,12 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
             </div>
             <p className="text-[11px] text-slate-600 bg-blue-50 border border-blue-100 rounded-xl px-2.5 py-1.5 mt-2 leading-relaxed">
               💡 {isArabic
-                ? `مقترح لهذا الطالب: «${typeLabel(suggestion.type, true)}» — ${suggestion.reasonAr}`
-                : `Suggested for this student: “${typeLabel(suggestion.type, false)}” — ${suggestion.reasonEn}`}
+                ? active === 'parent'
+                  ? `مقترح لولي الأمر: «${typeLabel(activeSuggestion.type, true)}» — ${activeSuggestion.reasonAr}`
+                  : `مقترح لهذا الطالب: «${typeLabel(activeSuggestion.type, true)}» — ${activeSuggestion.reasonAr}`
+                : active === 'parent'
+                  ? `Suggested for the guardian: “${typeLabel(activeSuggestion.type, false)}” — ${activeSuggestion.reasonEn}`
+                  : `Suggested for this student: “${typeLabel(activeSuggestion.type, false)}” — ${activeSuggestion.reasonEn}`}
             </p>
           </div>
 
@@ -348,19 +449,23 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
             </label>
             <textarea
               id="admin-message-body"
-              value={message}
+              value={draft.message}
               onChange={e => {
-                setMessage(e.target.value);
+                patchDraft({ message: e.target.value });
                 if (state === 'sent') resetStatus();
               }}
               rows={5}
               maxLength={2000}
               placeholder={isArabic
-                ? 'اكتب رسالتك هنا… (بتتبعت زي ما هي)'
-                : 'Write your message here… (sent as-is)'}
+                ? active === 'parent'
+                  ? 'نص رسالة ولي الأمر هنا… (بتتبعت زي ما هي)'
+                  : 'اكتب رسالتك هنا… (بتتبعت زي ما هي)'
+                : active === 'parent'
+                  ? 'Guardian message here… (sent as-is)'
+                  : 'Write your message here… (sent as-is)'}
               className="w-full rounded-2xl border border-slate-200 bg-white px-3.5 py-3 text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-blue/40 resize-y"
             />
-            <div className="text-[11px] text-slate-400 mt-1 text-left" dir="ltr">{message.length}/2000</div>
+            <div className="text-[11px] text-slate-400 mt-1 text-left" dir="ltr">{draft.message.length}/2000</div>
           </div>
 
           {/* الطالب — دائمًا */}
@@ -390,8 +495,8 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
               disabled={!whatsappCanChat(studentPhone)}
               busy={state === 'sending'}
               disabledTitle={disabledTitle}
-              href={waHref(studentPhone)}
-              onClick={() => openWhatsApp(studentPhone)}
+              href={waHref(studentPhone, 'student')}
+              onClick={() => openWhatsApp(studentPhone, 'student')}
               label={isArabic ? 'واتساب للطالب' : 'WhatsApp student'}
             />
           </RecipientCard>
@@ -425,8 +530,8 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
                   disabled={!whatsappCanChat(parentPhone)}
                   busy={state === 'sending'}
                   disabledTitle={disabledTitle}
-                  href={waHref(parentPhone)}
-                  onClick={() => openWhatsApp(parentPhone)}
+                  href={waHref(parentPhone, 'parent')}
+                  onClick={() => openWhatsApp(parentPhone, 'parent')}
                   label={isArabic ? 'واتساب لولي الأمر' : 'WhatsApp guardian'}
                 />
               </RecipientCard>

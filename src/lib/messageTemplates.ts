@@ -8,7 +8,15 @@
  * القالب نقطة بداية: الأدمن بيعدّله قبل الإرسال زي ما هو عايز.
  */
 
-export type MessageTemplateType = 'welcome' | 'follow_up' | 'not_started';
+export type MessageTemplateType =
+  | 'welcome'
+  | 'follow_up'
+  | 'not_started'
+  | 'parent_welcome'
+  | 'parent_follow_up'
+  | 'parent_warning'
+  | 'parent_plans'
+  | 'parent_renewal';
 export type MessageGender = 'male' | 'female';
 
 export interface MessageTypeOption {
@@ -23,8 +31,20 @@ export const MESSAGE_TYPE_OPTIONS: MessageTypeOption[] = [
   { type: 'not_started', labelAr: 'ليه لسه مبدأتش؟', labelEn: 'Not started yet' }
 ];
 
+/** أنواع رسائل ولي الأمر — بتظهر لمن شريط المرسل لولي الأمر بس */
+export const PARENT_MESSAGE_TYPE_OPTIONS: MessageTypeOption[] = [
+  { type: 'parent_welcome', labelAr: 'ترحيب', labelEn: 'Welcome' },
+  { type: 'parent_follow_up', labelAr: 'متابعة وتقرير', labelEn: 'Follow-up' },
+  { type: 'parent_warning', labelAr: 'تحذير', labelEn: 'Warning' },
+  { type: 'parent_plans', labelAr: 'عرض الباقات', labelEn: 'Plan offer' },
+  { type: 'parent_renewal', labelAr: 'تجديد الاشتراك', labelEn: 'Renewal' }
+];
+
 export const typeLabel = (type: MessageTemplateType, isArabic: boolean): string => {
-  const found = MESSAGE_TYPE_OPTIONS.find(t => t.type === type) || MESSAGE_TYPE_OPTIONS[0];
+  const found =
+    MESSAGE_TYPE_OPTIONS.find(t => t.type === type) ||
+    PARENT_MESSAGE_TYPE_OPTIONS.find(t => t.type === type) ||
+    MESSAGE_TYPE_OPTIONS[0];
   return isArabic ? found.labelAr : found.labelEn;
 };
 
@@ -40,6 +60,8 @@ export interface StudentMessageSnapshot {
   subscriptionExpiryDate?: string;
   lastActivity?: string;
   status?: string;
+  /** الباقة الحالية — الاقتراح لولي الأمر بيعرض باقة أعلى لما مش «بطل» */
+  subscriptionPlan?: string;
   generatedPlan?: unknown;
   studyPlans?: unknown[];
   subjects?: unknown[];
@@ -139,6 +161,80 @@ export const suggestMessageType = (
   };
 };
 
+/**
+ * اقتراح رسالة ولي الأمر — نفس منطق الطالب بترتيب مظبوط لولي الأمر:
+ * 1. حساب جديد (≤ يومين)          → ترحيب لولي الأمر
+ * 2. ما بدأش خطته                → تحذير
+ * 3. الاشتراك خلص/≤3 أيام        → تجديد
+ * 4. آخر نشاط ≥7 أيام/مافيش      → تحذير
+ * 5. الباقة مش «بطل»              → عرض الباقات
+ * 6. الباقي                       → متابعة وتقرير
+ */
+export const suggestParentMessageType = (
+  student: StudentMessageSnapshot,
+  now: Date = new Date()
+): MessageSuggestion => {
+  const daysRegistered = daysBetween(student.registrationDate, now);
+  const started = !!(
+    student.generatedPlan ||
+    (student.studyPlans && student.studyPlans.length > 0) ||
+    (student.subjects && student.subjects.length > 0) ||
+    student.lastActivity
+  );
+  const daysActive = daysBetween(student.lastActivity, now);
+  const sinceExpiry = daysBetween(student.subscriptionExpiryDate, now);
+  const daysToExpiry = sinceExpiry === null ? null : -sinceExpiry;
+  const expiredByStatus = student.status === 'Expired';
+
+  if (daysRegistered !== null && daysRegistered <= 2) {
+    return {
+      type: 'parent_welcome',
+      reasonAr: `حساب جديد${daysRegistered >= 0 ? ` (من ${daysRegistered} يوم)` : ''} — ترحيب لولي الأمر`,
+      reasonEn: 'Fresh parent account'
+    };
+  }
+  if (!started) {
+    return {
+      type: 'parent_warning',
+      reasonAr: 'سجل ولم يبدأ خطته — تنبيه لولي الأمر',
+      reasonEn: 'Never started — warn the guardian'
+    };
+  }
+  if (expiredByStatus || (daysToExpiry !== null && daysToExpiry <= 3)) {
+    const detail = daysToExpiry === null
+      ? 'انتهى'
+      : daysToExpiry < 0
+        ? `خلص من ${Math.abs(daysToExpiry)} يوم`
+        : `باقي ${daysToExpiry} يوم`;
+    return {
+      type: 'parent_renewal',
+      reasonAr: `الاشتراك ${detail} — تجديد`,
+      reasonEn: `Subscription ${detail} — renewal`
+    };
+  }
+  if (daysActive === null || daysActive >= 7) {
+    return {
+      type: 'parent_warning',
+      reasonAr: daysActive === null
+        ? 'مافيش نشاط مسجّل — تنبيه لولي الأمر'
+        : `مافيش نشاط من ${daysActive} يوم — تنبيه لولي الأمر`,
+      reasonEn: 'No recent activity — warn the guardian'
+    };
+  }
+  if (student.subscriptionPlan !== 'Elite') {
+    return {
+      type: 'parent_plans',
+      reasonAr: `الحساب في باقة «${student.subscriptionPlan || 'مجانية'}» — عرض باقة «بطل»`,
+      reasonEn: 'Non-Elite plan — offer Batal'
+    };
+  }
+  return {
+    type: 'parent_follow_up',
+    reasonAr: `نشط آخر مرة من ${daysActive} يوم — تقرير لولي الأمر`,
+    reasonEn: `Active ${daysActive} days ago — guardian report`
+  };
+};
+
 /* ------------------------------------------------------------------ */
 /*  سياق الرسالة: الاسم والجنس والمستوى                                */
 /* ------------------------------------------------------------------ */
@@ -152,11 +248,14 @@ export interface MessageContext {
   strongSubject?: string;
   streakDays?: number;
   lastActivityDays?: number | null;
+  /** أيام متبقية للاشتراك (سالب = خلص) — لرسائل تجديد ولي الأمر */
+  subscriptionDaysLeft?: number | null;
 }
 
 export const messageContextFrom = (
   student: StudentMessageSnapshot,
-  gender: MessageGender
+  gender: MessageGender,
+  now: Date = new Date()
 ): MessageContext => {
   const mastery = student.performanceReport?.subjectMastery || [];
   const best = mastery.length
@@ -177,7 +276,11 @@ export const messageContextFrom = (
         : null,
     strongSubject: best && best.score >= 70 ? best.subject : undefined,
     streakDays: streak >= 3 ? streak : undefined,
-    lastActivityDays: daysBetween(student.lastActivity, new Date())
+    lastActivityDays: daysBetween(student.lastActivity, now),
+    subscriptionDaysLeft: (() => {
+      const since = daysBetween(student.subscriptionExpiryDate, now);
+      return since === null ? null : -since;
+    })()
   };
 };
 
@@ -222,6 +325,54 @@ const lastSeen = (ctx: MessageContext): string => {
 };
 
 const FOOT = '— فريق SSP';
+
+/* ---- مساعدين رسائل ولي الأمر: «حضرتك» للولي + الطالب بالغائب ---- */
+
+/** «ابنك سامح» / «بنتك سارة» — جنس الطالب بس؛ ولي الأمر يتخاطب بـ«حضرتك» (محايد) */
+const kid = (ctx: MessageContext): string =>
+  ctx.name ? `${she(ctx) ? 'بنتك' : 'ابنك'} ${ctx.name}` : she(ctx) ? 'بنتك' : 'ابنك';
+
+/** وقائع المستوى بصيغة الغائب عن الطفل — نفس مصادر levelLine بالحرف */
+const levelLineForParent = (ctx: MessageContext): string => {
+  const parts: string[] = [];
+  if (ctx.stageAr) parts.push(`${kid(ctx)} في ${ctx.stageAr}`);
+  const facts: string[] = [];
+  if (ctx.subjectsCount) facts.push(`خطته فيها ${ctx.subjectsCount} مواد`);
+  if (ctx.planProgressPercent != null && ctx.planProgressPercent > 0) {
+    const pct = Math.round(ctx.planProgressPercent);
+    facts.push(she(ctx) ? `وعملت ${pct}% منها لحد دلوقتي` : `وعمل ${pct}% منها لحد دلوقتي`);
+  }
+  if (facts.length) parts.push(ctx.stageAr ? facts.join(' ') : `${kid(ctx)} ${facts.join(' ')}`);
+  if (ctx.strongSubject) {
+    parts.push(`و${ctx.strongSubject} كمان من أقوى مواد${she(ctx) ? 'ها' : 'ه'}`);
+  }
+  if (ctx.streakDays) {
+    parts.push(
+      she(ctx)
+        ? `وذاكرت ${ctx.streakDays} أيام وراك بعض — كمّلي كده`
+        : `ومذاكر ${ctx.streakDays} أيام وراك بعض — كمّل كده`
+    );
+  }
+  return parts.join('، ');
+};
+
+const levelOrParent = (ctx: MessageContext, fallback: string): string =>
+  levelLineForParent(ctx) || fallback;
+
+/** وصف آخر نشاط بصيغة الغائب (لرسائل التحذير) */
+const stoppedLine = (ctx: MessageContext): string => {
+  if (ctx.lastActivityDays == null) return 'مافيش نشاط مسجّل لحد دلوقتي';
+  if (ctx.lastActivityDays <= 1) return 'آخر نشاط من إمبارح';
+  return `${ctx.lastActivityDays} يوم مافيش نشاط جديد`;
+};
+
+/** باقي الاشتراك بصيغة جملة (لتجديد ولي الأمر) */
+const expiryPhrase = (ctx: MessageContext, fallback: string): string => {
+  const d = ctx.subscriptionDaysLeft;
+  if (d == null) return fallback;
+  if (d <= 0) return `خلص من ${Math.abs(d)} يوم`;
+  return `باقي ${d} يوم`;
+};
 
 export const MESSAGE_VARIANTS: Record<MessageTemplateType, MessageVariant[]> = {
   welcome: [
@@ -370,6 +521,162 @@ export const MESSAGE_VARIANTS: Record<MessageTemplateType, MessageVariant[]> = {
         she(ctx)
           ? 'خدي نص ساعة بس النهارده وابدئي بأول درس — وإحنا هنا لو احتجتِ أي حاجة.'
           : 'خد نص ساعة بس النهارده وابدأ بأول درس — وإحنا هنا لو احتجت أي حاجة.',
+        FOOT
+      ].filter(Boolean).join('\n\n')
+    }
+  ],
+  /* ---- رسائل ولي الأمر: «حضر الطفل» بالغائب، والولي بـ«حضرتك» (محايد) ---- */
+  parent_welcome: [
+    {
+      id: 0,
+      build: ctx => [
+        `حضرتك 👋 أهلاً بيك في SSP — حسابك مربوط بحساب ${kid(ctx)}.`,
+        levelOrParent(ctx, 'كل حاجة جاهزة ويقدر يبدأ في أي وقت.'),
+        'هنبعتلك تقرير أسبوعي تعرف بيه بيدرس إمتى وبيوصل فين، وأي وقت تحب تغيّر إعدادات الخطة كلّمنا.',
+        FOOT
+      ].filter(Boolean).join('\n\n')
+    },
+    {
+      id: 1,
+      build: ctx => [
+        `أهلاً بيك في SSP يا فندم 👋 — ${kid(ctx)} ${she(ctx) ? 'سجلت' : 'سجل'} وخطته لسه مستنيا${she(ctx) ? 'ها' : 'ه'}.`,
+        levelOrParent(ctx, 'كل حاجة مترتبة ويقدر يبدأ فورًا.'),
+        'التقارير بتوصلك على إيميلك دورياً، وبنك الأسئلة لكل درس متاح على طول — مافيش حاجة مخبية عنك.',
+        FOOT
+      ].filter(Boolean).join('\n\n')
+    },
+    {
+      id: 2,
+      build: ctx => [
+        `حضرتك 👋 دلوقتي تقدر تتابع ${kid(ctx)} من SSP: خطة أسبوعية مرتبة على قد وقته، وبنك أسئلة لكل درس.`,
+        levelOrParent(ctx, 'المواد مترتبة ويقدر يبدأ من أول درس.'),
+        'لو عايز نظبطلك التقارير على إيميلك أو نشرحلك النظام، رد على الرسالة دي وإحنا معاك.',
+        FOOT
+      ].filter(Boolean).join('\n\n')
+    }
+  ],
+  parent_follow_up: [
+    {
+      id: 0,
+      build: ctx => [
+        `حضرتك 👋 تقرير سريع عن ${kid(ctx)}:`,
+        levelOrParent(ctx, 'الخطة ماشية والمواد مترتبة.'),
+        'التقرير الأسبوعي الكامل بيوصلك على إيميلك — ولو عايز تفاصيل يوم معين رد علينا.',
+        FOOT
+      ].filter(Boolean).join('\n\n')
+    },
+    {
+      id: 1,
+      build: ctx => [
+        `حضرتك 👋 نبقي نقولك: ${kid(ctx)} — ${levelLineForParent(ctx) || 'الخطة ماشية تمام'}.`,
+        'أي تغيير في الروتين أو المذاكرة كلّمنا — إحنا معاك خطوة بخطوة.',
+        FOOT
+      ].filter(Boolean).join('\n\n')
+    },
+    {
+      id: 2,
+      build: ctx => [
+        `حضرتك 👋 ${kid(ctx)} ${she(ctx) ? 'ماشية' : 'ماشي'} على خطته${
+          ctx.streakDays
+            ? she(ctx)
+              ? ` وذاكرت ${ctx.streakDays} أيام وراك بعض`
+              : ` ومذاكر ${ctx.streakDays} أيام وراك بعض`
+            : ''
+        }.`,
+        levelOrParent(ctx, 'كل حاجة تحت السيطرة والتقارير بتوصلك دورياً.'),
+        'لو حبيت نراجع معاه أي درس أو نظبطله وقت أكتر، قولنا.',
+        FOOT
+      ].filter(Boolean).join('\n\n')
+    }
+  ],
+  parent_warning: [
+    {
+      id: 0,
+      build: ctx => [
+        `حضرتك ⚠️ محتاجين نقولك: ${kid(ctx)} ${stoppedLine(ctx)}.`,
+        levelOrParent(ctx, 'الخطة لسه مستنياه.'),
+        'ادّيله النهارده وقت في اليوم يرجع فيه لأول درس — الفرق بيبان في أول أسبوع.',
+        'لو عايز تعرف تفاصيل إيه اللي وقف، رد على الرسالة دي وإحنا نبعتهالك.',
+        FOOT
+      ].filter(Boolean).join('\n\n')
+    },
+    {
+      id: 1,
+      build: ctx => [
+        `حضرتك ⚠️ تنبيه بخصوص ${kid(ctx)}: ${stoppedLine(ctx)} والخطة لسه مستنياه يكمّل.`,
+        levelOrParent(ctx, 'المواد مرتبة ومستنياه.'),
+        'كل يوم تأخير بيفصل بينه وبين تقدمه — تدخلك الصغير دلوقتي بيوفر أسابيع.',
+        FOOT
+      ].filter(Boolean).join('\n\n')
+    },
+    {
+      id: 2,
+      build: ctx => [
+        `حضرتك، لاحظنا إن ${kid(ctx)} ${stoppedLine(ctx)}.`,
+        levelOrParent(ctx, 'خطته جاهزة ومستنياه.'),
+        'كلّمه النهارده وشجّعه يفتح أول درس — ولو احتجت أي مساعدة مننا إحنا هنا.',
+        FOOT
+      ].filter(Boolean).join('\n\n')
+    }
+  ],
+  parent_plans: [
+    {
+      id: 0,
+      build: ctx => [
+        `حضرتك 🎁 تقدر تفتح أكتر مع ${kid(ctx)} بباقة «بطل»:`,
+        'كل المواد وبنك الأسئلة كله مفتوح، ومحاكيات وامتحانات، وتقارير ولي الأمر الأسبوعية أدق.',
+        levelOrParent(ctx, 'الحساب الحالي شغّال والباقة بتكمل الباقي.'),
+        'شوف الباقات من التطبيق، أو رد على الرسالة دي ونساعدك تختار اللي يناسبك.',
+        FOOT
+      ].filter(Boolean).join('\n\n')
+    },
+    {
+      id: 1,
+      build: ctx => [
+        `حضرتك 👋 عرض لحساب ${kid(ctx)} في SSP: باقة «بطل» — كل المواد والأسئلة والتقارير في مكان واحد.`,
+        levelOrParent(ctx, 'خطته الحالية شغالة والباقي مفتوح في الباقة.'),
+        'ابدأ من التطبيق في أي وقت والتحويل بياخد أقل من ساعة.',
+        FOOT
+      ].filter(Boolean).join('\n\n')
+    },
+    {
+      id: 2,
+      build: ctx => [
+        `حضرتك، لو حابب تدي ${kid(ctx)} أقصى استفادة:`,
+        'باقة «بطل» بتفتح بنك الأسئلة كله + المحاكاة + تقارير ولي الأمر الكاملة — من غير قيود.',
+        levelOrParent(ctx, 'خطته الحالية شغالة والباقي على الباقة.'),
+        'عندك سؤال عن الفرق بين الباقات؟ رد علينا وهنشرحلك بالتفصيل.',
+        FOOT
+      ].filter(Boolean).join('\n\n')
+    }
+  ],
+  parent_renewal: [
+    {
+      id: 0,
+      build: ctx => [
+        `حضرتك ⏳ اشتراك ${kid(ctx)} في SSP ${expiryPhrase(ctx, 'قرب يخلص')}.`,
+        levelOrParent(ctx, 'خطته لسه ماشية والعمر الباقي للاشتراك هو اللي هيقطعها.'),
+        'التجديد بياخد دقيقة من التطبيق والخطة ما بتوقفش بعدها.',
+        'لو حابب تجدّد أو عندك سؤال، رد على الرسالة دي وإحنا معاك.',
+        FOOT
+      ].filter(Boolean).join('\n\n')
+    },
+    {
+      id: 1,
+      build: ctx => [
+        `حضرتك، ${expiryPhrase(ctx, 'الاشتراك قرب يخلص')} — عشان تقارير ${kid(ctx)} ما توقفش.`,
+        levelOrParent(ctx, 'خطته لسه ماشية والأيام بتمشي.'),
+        'جدّد من التطبيق في أي وقت، ولو عايز تغيّر الباقة كلّمنا الأول.',
+        FOOT
+      ].filter(Boolean).join('\n\n')
+    },
+    {
+      id: 2,
+      build: ctx => [
+        `⏳ تجديد لحساب ${kid(ctx)}: ${expiryPhrase(ctx, 'الاشتراك قرب يخلص')}.`,
+        levelOrParent(ctx, 'خطته مستنياه تكمل قبل ما الأيام تخلص.'),
+        'بعد الانتهاء الأسئلة والتقارير بتقف — التجديد دلوقتي بيوصل نفس التقدم من غير فجوة.',
+        'أي مشكلة في التجديد رد علينا وإحنا معاك.',
         FOOT
       ].filter(Boolean).join('\n\n')
     }

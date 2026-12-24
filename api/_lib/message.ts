@@ -49,17 +49,41 @@ export interface OutgoingMessage {
 }
 
 /** نوع الرسالة (بيختاره الأدمن في الواجهة) — العنوان في صندوق الوارد منه */
-export type MessageKind = 'welcome' | 'follow_up' | 'not_started';
+export type MessageKind =
+  | 'welcome'
+  | 'follow_up'
+  | 'not_started'
+  | 'parent_welcome'
+  | 'parent_follow_up'
+  | 'parent_warning'
+  | 'parent_plans'
+  | 'parent_renewal';
 
 const KIND_SUBJECTS: Record<MessageKind, string> = {
   welcome: 'رسالة ترحيب من SSP',
   follow_up: 'متابعة من SSP',
-  not_started: 'ابدأ خطتك في SSP'
+  not_started: 'ابدأ خطتك في SSP',
+  parent_welcome: 'أهلاً بيك في SSP — لولي الأمر',
+  parent_follow_up: 'متابعة الطالب من SSP',
+  parent_warning: 'تنبيه لولي الأمر من SSP',
+  parent_plans: 'عروض باقات SSP',
+  parent_renewal: 'تجديد اشتراك SSP'
 };
+
+const KINDS: readonly MessageKind[] = [
+  'welcome',
+  'follow_up',
+  'not_started',
+  'parent_welcome',
+  'parent_follow_up',
+  'parent_warning',
+  'parent_plans',
+  'parent_renewal'
+];
 
 /** قيم مغلقة — أي حاجة تانية بتترجع لعنوان عام */
 export const isMessageKind = (raw: unknown): raw is MessageKind =>
-  raw === 'welcome' || raw === 'follow_up' || raw === 'not_started';
+  typeof raw === 'string' && (KINDS as readonly string[]).includes(raw);
 
 export const messageSubject = (kind: unknown): string =>
   isMessageKind(kind) ? KIND_SUBJECTS[kind] : 'رسالة من فريق SSP';

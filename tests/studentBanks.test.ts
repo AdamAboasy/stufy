@@ -144,9 +144,11 @@ test('طالب من غير مسار: بنوك عام بس — نفس صف «عا
   }
 
   // نفس الحاجة لما النظام يتبعت null صريح (الحساب القديم من غير academicPath)
-  // ١٨ مش ٢٠: `math-general` و`ict` مالهومش نسخة عربي، وطالب عربي مابيشوفهومش
+  // ١٣ مش ٢٠، لسببين مع بعض:
+  // - `math-general` و`ict` مالهومش نسخة عربي، وطالب عربي مابيشوفهومش (#329)
+  // - بنوك `second-*` مابتظهرش قبل ما الطالب يختار لغته التانية (#328)
   const sec2 = banksForStudent(banks, { stageId: 'sec-2', system: null });
-  assert.equal(sec2.length, 18);
+  assert.equal(sec2.length, 13);
   assert.equal(total(sec2), fileTotal(sec2));
   assert.notEqual(total(sec2), 26743); // الاتحاد اللي كان بيحصل قبل الإصلاح
 });
