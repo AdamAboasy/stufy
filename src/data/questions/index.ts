@@ -8,6 +8,7 @@
  * شوف scripts/build-question-index.ts.
  */
 import type { QuestionBank } from '../../lib/questions';
+import { shuffledOptions } from '../../lib/questionShuffle';
 import { metaFor, type BankMeta, type Manifest } from '../../lib/questionIndex';
 
 const BASE = '/data/questions/';
@@ -47,7 +48,20 @@ export const loadBank = async (bookKey: string): Promise<QuestionBank> => {
   const meta: BankMeta | null = metaFor(manifest, bookKey);
   if (!meta) throw new Error(`bank not in the index: ${bookKey}`);
   const pending = getJson<QuestionBank>(meta.file)
-    .then(bank => {
+    .then(raw => {
+      // خلط الخيارات بترتيب ثابت مشتق من `id` السؤال: الإجابة الصح كانت في
+      // الخيار الأول في أكتر من نص بنوك main، فالطالب اللي بيدوس أول خيار
+      // بياخد صح من غير ما يقرأ. الترتيب deterministic، ونص الإجابة نفسه
+      // ما بيتغيرش، فالتصحيح (اللي بيقارن نص/موضع الإجابة جوه نفس المصفوفة)
+      // بيفضل صح.
+      const bank: QuestionBank = {
+        ...raw,
+        questions: raw.questions.map(question =>
+          Array.isArray(question.options) && question.options.length > 2
+            ? { ...question, options: shuffledOptions(question.id, question.options) }
+            : question
+        )
+      };
       recent.push(bookKey);
       while (recent.length > CACHE_LIMIT) {
         const old = recent.shift();
