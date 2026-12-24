@@ -30,6 +30,8 @@
  *    إنجليزي — نفس العيب اللي بنصلحه. النسخة اللي لغتها مش لغة كتاب
  *    (`any`/`ext`) مش نسخة لغوية، فبتفضل زي ما هي. `languageTrack` الغايب
  *    (حساب قديم قبل سؤال اللغة) = **عربي**، زي `system` الغايب = عام.
+ *    وطالب عربي مابيشوفش كتاب بلغة تانية لو المادة مالهاش نسخة عربي: المادة
+ *    بتتشال بدل ما يتعرض عليه كتاب إنجليزي (استثناء: `second-*` و البكالوريا).
  *
  * مادة في المنهج ومالهاش بنك (زي `geology` في تالتة علمي، و`english` في تالتة،
  * و`religion-islamic` في تالتة) مش بتزوّد حاجة ومش بتخفي حد: بتتشال من النتيجة
@@ -207,15 +209,34 @@ export const filterBanksByLanguage = (
     else groups.set(key, [bank]);
   }
 
+  // طالب عربي: ترتيب اللغات بيبدأ بالعربي، فأي مادة مالقهاش نسخة عربي معناها
+  // إن اللي هيظهر له كتاب بلغة تانية. آدم ٢٤/١٢: `g|sec-2|math-general` (٢٠٤)
+  // و`g|sec-2|ict` (٢٦٦) كانوا بيظهروا بالإنجليزي لطالب عربي. القاعدة: المادة
+  // بتتشال بدل ما تتعرض بلغة مش لغته.
+  //
+  // استثناءين مقصودين:
+  // - مواد `second-*`: لغتها هي اختيار الطالب نفسه (`second-english|en` مالهاش
+  //   نسخة عربي بطبيعتها)، وفلترها في `banksForStudent` لوحده.
+  // - البكالوريا: مناهجها إنجليزي/فرنساوي أصلًا (`b|sec-2|business-admin`
+  //   en/fr)، فطالب بكالوريا ميتحرمش من مادة التخصص بتاعته.
+  const arabicTrack = !studyLanguage && (languageTrack ?? 'arabic') === 'arabic';
+
   const drop = new Set<string>();
   for (const group of groups.values()) {
-    if (group.length < 2) continue;
     let best = Number.POSITIVE_INFINITY;
     for (const bank of group) {
       const rank = order.indexOf(partsOf(bank.bookKey).track);
       if (rank >= 0 && rank < best) best = rank;
     }
     if (!Number.isFinite(best)) continue;
+
+    const { prefix, subject } = partsOf(group[0].bookKey);
+    const foreignFallback = arabicTrack && best !== 0 && prefix !== 'b' && !subject.startsWith('second-');
+    if (foreignFallback) {
+      for (const bank of group) drop.add(bank.bookKey);
+      continue;
+    }
+
     for (const bank of group) {
       if (order.indexOf(partsOf(bank.bookKey).track) !== best) drop.add(bank.bookKey);
     }
