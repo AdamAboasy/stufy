@@ -229,8 +229,18 @@ export interface Grade {
 export const gradeAnswer = (q: GeneratedQuestion, given: string): Grade => {
   const expected = q.answer;
   if (q.format === 'mcq' && q.options && q.options.length > 0) {
-    const picked = q.options.find(o => normalizeAnswer(o) === normalizeAnswer(given));
-    return { correct: picked !== undefined && normalizeAnswer(picked) === normalizeAnswer(expected), expected, given };
+    // الخيار بيتحدد بمكانه مش بنصه: normalizeAnswer بتشيل النقطة العشرية والرموز،
+    // فـ`2.5` و`25` و`T₁ > T₂` و`T₁ < T₂` بيطلعوا نفس النص، والطالب اللي يختار
+    // الغلط كان بيتحسبله صح.
+    const exact = q.options.indexOf(given);
+    const pickedIndex = exact !== -1 ? exact : q.options.findIndex(o => normalizeAnswer(o) === normalizeAnswer(given));
+    const expectedIndex = q.options.indexOf(expected);
+    if (pickedIndex === -1) return { correct: false, expected, given };
+    if (expectedIndex === -1) {
+      // الإجابة الصح مش مكتوبة حرفيًا في الخيارات: ارجع للسلوك القديم بدل ما نكسر التصحيح.
+      return { correct: normalizeAnswer(q.options[pickedIndex]) === normalizeAnswer(expected), expected, given };
+    }
+    return { correct: pickedIndex === expectedIndex || q.options[pickedIndex] === expected, expected, given };
   }
   // السؤال اللي الطالب بيكتب إجابته بإيده بيتقارن بالتطبيع الموسّع، عشان نفس
   // الرقم بصيغة تانية يتحسب صح. الـmcq بيفضل على التطبيع القديم لأنه اختيار
