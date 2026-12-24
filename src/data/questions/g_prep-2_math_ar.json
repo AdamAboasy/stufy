@@ -8,7 +8,7 @@
    "format": "mcq",
    "prompt": "أي من الأعداد التالية عدد غير نسبي؟",
    "options": [
-    "3̄",
+    "0.3̄",
     "√(9/25)",
     "√5",
     "∛−125"
@@ -76,7 +76,7 @@
    "format": "mcq",
    "prompt": "أي من الأعداد التالية عدد غير نسبي يقع بين 2، 3؟",
    "options": [
-    "5",
+    "2.5",
     "√10",
     "√6.25",
     "∛9"
@@ -171,8 +171,8 @@
    "format": "mcq",
    "prompt": "أي الأعداد التالية عدد غير نسبي؟",
    "options": [
-    "125",
-    "6",
+    "0.125",
+    "3.6",
     "√13",
     "√25"
    ],
@@ -265,6 +265,17 @@
    "format": "open",
    "prompt": "إذا كانت X = ]−4, 1]، Y = [−2, 5[ فأوجد على صورة فترة: X ∩ Y",
    "answer": "[−2, 1]",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "printed",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|1#2",
+   "lessonId": "g|prep-2|math|ar|1",
+   "format": "open",
+   "prompt": "إذا كانت X = ]−4, 1]، Y = [−2, 5[ فأوجد على صورة فترة: X ∪ Y",
+   "answer": "]−4, 5[",
    "generated": true,
    "sourcePage": 13,
    "source": "printed",
@@ -1957,6 +1968,42 @@
    "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
   },
   {
+   "id": "g|prep-2|math|ar|9#2",
+   "lessonId": "g|prep-2|math|ar|9",
+   "format": "open",
+   "prompt": "ما هي الحالة المستخدمة في إثبات تطابق المثلثين في كل مما يأتي؟",
+   "answer": "ثلاثة أضلاع (SSS)",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p067-congruence-sss.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|9#3",
+   "lessonId": "g|prep-2|math|ar|9",
+   "format": "open",
+   "prompt": "ما هي الحالة المستخدمة في إثبات تطابق المثلثين في كل مما يأتي؟",
+   "answer": "وتر وأحد ضلعي القائمة (RHS)",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p067-congruence-rhs.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|9#4",
+   "lessonId": "g|prep-2|math|ar|9",
+   "format": "open",
+   "prompt": "ما هي الحالة المستخدمة في إثبات تطابق المثلثين في كل مما يأتي؟",
+   "answer": "زاويتان وضلع غير واصل بين الرأسين (AAS)",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p067-congruence-aas.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
    "id": "g|prep-2|math|ar|9#5",
    "lessonId": "g|prep-2|math|ar|9",
    "format": "open",
@@ -2255,7 +2302,7 @@
    "prompt": "أي من الأعداد الآتية يمكن أن تكون أطوال أضلاع مثلث منفرج الزاوية؟",
    "options": [
     "24، 10، 27",
-    "5، 2، 2.5",
+    "1.5، 2، 2.5",
     "7، 7، 7",
     "10، 10√3، 20"
    ],
@@ -2528,16 +2575,15 @@
    "options": [
     "20 سم",
     "10 سم",
-    "5 سم",
-    "15 سم"
+    "7.5 سم",
+    "5 سم"
    ],
    "answer": "20 سم",
    "generated": true,
    "sourcePage": 81,
    "source": "printed",
    "image": "/questions/g_prep-2_math_ar/p081-triangle-midpoint-ab.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات. أُزيلت الإشارة إلى «الشكل» وكُتبت المعطيات نصًا لأن التطبيق لا يعرض صورًا.",
-   "fix_note": "كان خيار مكرر حرفيًا لـ«5 سم»"
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات. أُزيلت الإشارة إلى «الشكل» وكُتبت المعطيات نصًا لأن التطبيق لا يعرض صورًا."
   },
   {
    "id": "g|prep-2|math|ar|11#4",
@@ -2717,16 +2763,33 @@
    "options": [
     "20 سم",
     "10 سم",
-    "5 سم",
-    "15 سم"
+    "7.5 سم",
+    "5 سم"
    ],
    "answer": "20 سم",
    "generated": true,
    "sourcePage": 81,
    "source": "printed",
    "image": "/questions/g_prep-2_math_ar/p081-triangle-midpoint-ab.webp",
-   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات.",
-   "fix_note": "كان خيار مكرر حرفيًا لـ«5 سم»"
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
+  },
+  {
+   "id": "g|prep-2|math|ar|11#20",
+   "lessonId": "g|prep-2|math|ar|11",
+   "format": "mcq",
+   "prompt": "في الشكل المقابل: ما قيمة X؟",
+   "options": [
+    "16",
+    "8",
+    "4",
+    "2"
+   ],
+   "answer": "4",
+   "generated": true,
+   "sourcePage": 81,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p081-midsegment-x-bc8.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
   },
   {
    "id": "g|prep-2|math|ar|11#21",
@@ -3238,6 +3301,24 @@
    "generated": true,
    "sourcePage": 92,
    "source": "authored"
+  },
+  {
+   "id": "g|prep-2|math|ar|13#10",
+   "lessonId": "g|prep-2|math|ar|13",
+   "format": "mcq",
+   "prompt": "في الشكل المقابل: ما قيمة X؟",
+   "options": [
+    "42",
+    "21",
+    "69",
+    "84"
+   ],
+   "answer": "69",
+   "generated": true,
+   "sourcePage": 94,
+   "source": "printed",
+   "image": "/questions/g_prep-2_math_ar/p094-isosceles-apex42.webp",
+   "answerNote": "الإجابة محسوبة عندنا بحل التمرين المطبوع بأسلوب الدرس؛ الكتاب مالوش مفتاح إجابات."
   },
   {
    "id": "g|prep-2|math|ar|13#11",
@@ -3802,7 +3883,7 @@
    "format": "mcq",
    "prompt": "أي الأعداد التالية غير نسبي؟",
    "options": [
-    "25",
+    "0.25",
     "9/25",
     "√64",
     "√3"
@@ -3836,7 +3917,7 @@
    "options": [
     "√6",
     "√144",
-    "05",
+    "0.05",
     "3/4"
    ],
    "answer": "√6",
@@ -4472,7 +4553,7 @@
    "options": [
     "√7√7√7√7√7√7√7",
     "√55",
-    "5",
+    "7.5",
     "√8√8√8√8√8√8√8√8"
    ],
    "answer": "√55",
@@ -4518,7 +4599,7 @@
    "format": "mcq",
    "prompt": "أي الأعداد الآتية يقع بين العددين 3 و 6؟",
    "options": [
-    "5",
+    "3.5",
     "√28",
     "√3√3√3",
     "√6√6√6√6√6√6"
@@ -6275,11 +6356,11 @@
    "prompt": "بأبسط صورة: √50 + √8 = ______",
    "options": [
     "√58",
-    "7√2",
+    "3√2",
     "√42",
     "6√2"
    ],
-   "answer": "7√2",
+   "answer": "3√2",
    "lessonId": "g|prep-2|math|ar|2",
    "sourcePage": 19,
    "source": "authored",
@@ -7780,12 +7861,32 @@
   },
   {
    "format": "blank",
+   "prompt": "قيمة (1/3)⁻² تساوي ______.",
+   "answer": "9",
+   "lessonId": "g|prep-2|math|ar|4",
+   "sourcePage": 29,
+   "source": "authored",
+   "id": "g|prep-2|math|ar|4#55",
+   "generated": true
+  },
+  {
+   "format": "blank",
    "prompt": "قيمة (1/4)⁻² تساوي ______.",
    "answer": "16",
    "lessonId": "g|prep-2|math|ar|4",
    "sourcePage": 29,
    "source": "authored",
    "id": "g|prep-2|math|ar|4#56",
+   "generated": true
+  },
+  {
+   "format": "blank",
+   "prompt": "قيمة (2 × 3)2 تساوي ______.",
+   "answer": "36",
+   "lessonId": "g|prep-2|math|ar|4",
+   "sourcePage": 30,
+   "source": "authored",
+   "id": "g|prep-2|math|ar|4#57",
    "generated": true
   },
   {
@@ -9110,7 +9211,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: س² + س − 6",
+   "prompt": "حلل: س² + س − -6",
    "options": [
     "(س ناقص 3)(س ناقص 2)",
     "(س زائد 4)(س ناقص 2)",
@@ -9126,7 +9227,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: س² + س − 6 = (س زائد ______)(س ناقص 2)",
+   "prompt": "حلل: س² + س − -6 = (س زائد ______)(س ناقص 2)",
    "answer": "3",
    "lessonId": "g|prep-2|math|ar|6",
    "sourcePage": 42,
@@ -9136,7 +9237,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: س² + 4س − 5",
+   "prompt": "حلل: س² + 4س − -5",
    "options": [
     "(س زائد 6)(س ناقص 1)",
     "(س زائد 5)(س زائد 1)",
@@ -9152,7 +9253,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: س² + 4س − 5 = (س زائد ______)(س ناقص 1)",
+   "prompt": "حلل: س² + 4س − -5 = (س زائد ______)(س ناقص 1)",
    "answer": "5",
    "lessonId": "g|prep-2|math|ar|6",
    "sourcePage": 42,
@@ -9162,7 +9263,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: س² + س − 12",
+   "prompt": "حلل: س² + س − -12",
    "options": [
     "(س زائد 4)(س ناقص 3)",
     "(س ناقص 4)(س ناقص 3)",
@@ -9178,7 +9279,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: س² + س − 12 = (س زائد ______)(س ناقص 3)",
+   "prompt": "حلل: س² + س − -12 = (س زائد ______)(س ناقص 3)",
    "answer": "4",
    "lessonId": "g|prep-2|math|ar|6",
    "sourcePage": 42,
@@ -9188,7 +9289,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: س² + 4س − 12",
+   "prompt": "حلل: س² + 4س − -12",
    "options": [
     "(س ناقص 6)(س ناقص 2)",
     "(س زائد 6)(س ناقص 2)",
@@ -9204,7 +9305,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: س² + 4س − 12 = (س زائد ______)(س ناقص 2)",
+   "prompt": "حلل: س² + 4س − -12 = (س زائد ______)(س ناقص 2)",
    "answer": "6",
    "lessonId": "g|prep-2|math|ar|6",
    "sourcePage": 42,
@@ -9214,7 +9315,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: س² + 6س − 7",
+   "prompt": "حلل: س² + 6س − -7",
    "options": [
     "(س زائد 7)(س زائد 1)",
     "(س زائد 8)(س ناقص 1)",
@@ -9230,7 +9331,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: س² + 6س − 7 = (س زائد ______)(س ناقص 1)",
+   "prompt": "حلل: س² + 6س − -7 = (س زائد ______)(س ناقص 1)",
    "answer": "7",
    "lessonId": "g|prep-2|math|ar|6",
    "sourcePage": 42,
@@ -9240,7 +9341,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: س² − 3س − 10",
+   "prompt": "حلل: س² − 3س − -10",
    "options": [
     "(س زائد 2)(س زائد 5)",
     "(س زائد 2)(س ناقص 5)",
@@ -9256,7 +9357,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: س² − 3س − 10 = (س زائد ______)(س ناقص 5)",
+   "prompt": "حلل: س² − 3س − -10 = (س زائد ______)(س ناقص 5)",
    "answer": "2",
    "lessonId": "g|prep-2|math|ar|6",
    "sourcePage": 42,
@@ -9266,7 +9367,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: س² + 5س − 24",
+   "prompt": "حلل: س² + 5س − -24",
    "options": [
     "(س ناقص 8)(س ناقص 3)",
     "(س زائد 8)(س زائد 3)",
@@ -9282,7 +9383,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: س² + 5س − 24 = (س زائد ______)(س ناقص 3)",
+   "prompt": "حلل: س² + 5س − -24 = (س زائد ______)(س ناقص 3)",
    "answer": "8",
    "lessonId": "g|prep-2|math|ar|6",
    "sourcePage": 42,
@@ -9292,7 +9393,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: س² − س − 12 = (س زائد ______)(س ناقص 4)",
+   "prompt": "حلل: س² − س − -12 = (س زائد ______)(س ناقص 4)",
    "answer": "3",
    "lessonId": "g|prep-2|math|ar|6",
    "sourcePage": 42,
@@ -9302,7 +9403,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: س² + 7س − 18",
+   "prompt": "حلل: س² + 7س − -18",
    "options": [
     "(س زائد 9)(س زائد 2)",
     "(س زائد 10)(س ناقص 2)",
@@ -9318,7 +9419,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: س² + 7س − 18 = (س زائد ______)(س ناقص 2)",
+   "prompt": "حلل: س² + 7س − -18 = (س زائد ______)(س ناقص 2)",
    "answer": "9",
    "lessonId": "g|prep-2|math|ar|6",
    "sourcePage": 42,
@@ -9328,7 +9429,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: س² + س − 20",
+   "prompt": "حلل: س² + س − -20",
    "options": [
     "(س ناقص 5)(س ناقص 4)",
     "(س زائد 5)(س ناقص 4)",
@@ -9344,7 +9445,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: س² + س − 20 = (س زائد ______)(س ناقص 4)",
+   "prompt": "حلل: س² + س − -20 = (س زائد ______)(س ناقص 4)",
    "answer": "5",
    "lessonId": "g|prep-2|math|ar|6",
    "sourcePage": 42,
@@ -10052,7 +10153,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: س² − 4",
+   "prompt": "حلل: س² − -4",
    "options": [
     "(س ناقص 2)(س زائد 2)",
     "(س زائد 2)(س زائد 2)",
@@ -10068,7 +10169,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: س² − 4 = (س ناقص ______)(س زائد 2)",
+   "prompt": "حلل: س² − -4 = (س ناقص ______)(س زائد 2)",
    "answer": "2",
    "lessonId": "g|prep-2|math|ar|7",
    "sourcePage": 47,
@@ -10078,7 +10179,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: س² − 9",
+   "prompt": "حلل: س² − -9",
    "options": [
     "(س زائد 3)(س زائد 3)",
     "(س ناقص 4)(س زائد 4)",
@@ -10094,7 +10195,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: س² − 9 = (س ناقص ______)(س زائد 3)",
+   "prompt": "حلل: س² − -9 = (س ناقص ______)(س زائد 3)",
    "answer": "3",
    "lessonId": "g|prep-2|math|ar|7",
    "sourcePage": 47,
@@ -10104,7 +10205,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: س² − 16",
+   "prompt": "حلل: س² − -16",
    "options": [
     "(س ناقص 5)(س زائد 5)",
     "(س ناقص 4)(س ناقص 4)",
@@ -10120,7 +10221,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: س² − 16 = (س ناقص ______)(س زائد 4)",
+   "prompt": "حلل: س² − -16 = (س ناقص ______)(س زائد 4)",
    "answer": "4",
    "lessonId": "g|prep-2|math|ar|7",
    "sourcePage": 47,
@@ -10130,7 +10231,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: س² − 25",
+   "prompt": "حلل: س² − -25",
    "options": [
     "(س ناقص 5)(س زائد 5)",
     "(س ناقص 6)(س زائد 6)",
@@ -10146,7 +10247,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: س² − 25 = (س ناقص ______)(س زائد 5)",
+   "prompt": "حلل: س² − -25 = (س ناقص ______)(س زائد 5)",
    "answer": "5",
    "lessonId": "g|prep-2|math|ar|7",
    "sourcePage": 47,
@@ -10156,7 +10257,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: س² − 36",
+   "prompt": "حلل: س² − -36",
    "options": [
     "(س ناقص 7)(س زائد 7)",
     "(س ناقص 6)(س ناقص 6)",
@@ -10172,7 +10273,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: س² − 36 = (س ناقص ______)(س زائد 6)",
+   "prompt": "حلل: س² − -36 = (س ناقص ______)(س زائد 6)",
    "answer": "6",
    "lessonId": "g|prep-2|math|ar|7",
    "sourcePage": 47,
@@ -10182,7 +10283,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: س² − 49",
+   "prompt": "حلل: س² − -49",
    "options": [
     "(س زائد 7)(س زائد 7)",
     "(س ناقص 7)(س ناقص 7)",
@@ -10198,7 +10299,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: س² − 49 = (س ناقص ______)(س زائد 7)",
+   "prompt": "حلل: س² − -49 = (س ناقص ______)(س زائد 7)",
    "answer": "7",
    "lessonId": "g|prep-2|math|ar|7",
    "sourcePage": 47,
@@ -10208,7 +10309,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: س² − 64",
+   "prompt": "حلل: س² − -64",
    "options": [
     "(س ناقص 8)(س ناقص 8)",
     "(س ناقص 8)(س زائد 8)",
@@ -10224,7 +10325,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: س² − 64 = (س ناقص ______)(س زائد 8)",
+   "prompt": "حلل: س² − -64 = (س ناقص ______)(س زائد 8)",
    "answer": "8",
    "lessonId": "g|prep-2|math|ar|7",
    "sourcePage": 47,
@@ -10234,7 +10335,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: س² − 81",
+   "prompt": "حلل: س² − -81",
    "options": [
     "(س ناقص 9)(س ناقص 9)",
     "(س ناقص 9)(س زائد 9)",
@@ -10250,7 +10351,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: س² − 81 = (س ناقص ______)(س زائد 9)",
+   "prompt": "حلل: س² − -81 = (س ناقص ______)(س زائد 9)",
    "answer": "9",
    "lessonId": "g|prep-2|math|ar|7",
    "sourcePage": 47,
@@ -10260,7 +10361,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: س² − 100",
+   "prompt": "حلل: س² − -100",
    "options": [
     "(س ناقص 10)(س ناقص 10)",
     "(س ناقص 10)(س زائد 10)",
@@ -10276,7 +10377,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: س² − 100 = (س ناقص ______)(س زائد 10)",
+   "prompt": "حلل: س² − -100 = (س ناقص ______)(س زائد 10)",
    "answer": "10",
    "lessonId": "g|prep-2|math|ar|7",
    "sourcePage": 47,
@@ -10286,7 +10387,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: س² − 121",
+   "prompt": "حلل: س² − -121",
    "options": [
     "(س زائد 11)(س زائد 11)",
     "(س ناقص 11)(س زائد 11)",
@@ -10302,7 +10403,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: س² − 121 = (س ناقص ______)(س زائد 11)",
+   "prompt": "حلل: س² − -121 = (س ناقص ______)(س زائد 11)",
    "answer": "11",
    "lessonId": "g|prep-2|math|ar|7",
    "sourcePage": 47,
@@ -10312,7 +10413,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: س² − 144",
+   "prompt": "حلل: س² − -144",
    "options": [
     "(س ناقص 12)(س ناقص 12)",
     "(س ناقص 13)(س زائد 13)",
@@ -10328,7 +10429,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: س² − 144 = (س ناقص ______)(س زائد 12)",
+   "prompt": "حلل: س² − -144 = (س ناقص ______)(س زائد 12)",
    "answer": "12",
    "lessonId": "g|prep-2|math|ar|7",
    "sourcePage": 47,
@@ -10338,7 +10439,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: س² − 169",
+   "prompt": "حلل: س² − -169",
    "options": [
     "(س زائد 13)(س زائد 13)",
     "(س ناقص 13)(س زائد 13)",
@@ -10354,7 +10455,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: س² − 169 = (س ناقص ______)(س زائد 13)",
+   "prompt": "حلل: س² − -169 = (س ناقص ______)(س زائد 13)",
    "answer": "13",
    "lessonId": "g|prep-2|math|ar|7",
    "sourcePage": 47,
@@ -10364,7 +10465,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: 4س² − 9",
+   "prompt": "حلل: 4س² − -9",
    "options": [
     "(3س ناقص 2)(3س زائد 2)",
     "(2س زائد 3)(2س زائد 3)",
@@ -10380,7 +10481,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: 4س² − 9 = (2س − 3)(2س زائد ______)",
+   "prompt": "حلل: 4س² − -9 = (2س − 3)(2س زائد ______)",
    "answer": "3",
    "lessonId": "g|prep-2|math|ar|7",
    "sourcePage": 48,
@@ -10390,7 +10491,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: 9س² − 4",
+   "prompt": "حلل: 9س² − -4",
    "options": [
     "(2س ناقص 3)(2س زائد 3)",
     "(3س ناقص 2)(3س زائد 2)",
@@ -10406,7 +10507,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: 9س² − 4 = (3س − 2)(3س زائد ______)",
+   "prompt": "حلل: 9س² − -4 = (3س − 2)(3س زائد ______)",
    "answer": "2",
    "lessonId": "g|prep-2|math|ar|7",
    "sourcePage": 48,
@@ -10416,7 +10517,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: 16س² − 9",
+   "prompt": "حلل: 16س² − -9",
    "options": [
     "(4س ناقص 4)(4س زائد 4)",
     "(4س ناقص 3)(4س زائد 3)",
@@ -10432,7 +10533,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: 16س² − 9 = (4س − 3)(4س زائد ______)",
+   "prompt": "حلل: 16س² − -9 = (4س − 3)(4س زائد ______)",
    "answer": "3",
    "lessonId": "g|prep-2|math|ar|7",
    "sourcePage": 48,
@@ -10442,7 +10543,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: 4س² − 25",
+   "prompt": "حلل: 4س² − -25",
    "options": [
     "(5س ناقص 2)(5س زائد 2)",
     "(2س زائد 5)(2س زائد 5)",
@@ -10458,7 +10559,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: 4س² − 25 = (2س − 5)(2س زائد ______)",
+   "prompt": "حلل: 4س² − -25 = (2س − 5)(2س زائد ______)",
    "answer": "5",
    "lessonId": "g|prep-2|math|ar|7",
    "sourcePage": 48,
@@ -10468,7 +10569,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: 25س² − 4",
+   "prompt": "حلل: 25س² − -4",
    "options": [
     "(2س ناقص 5)(2س زائد 5)",
     "(5س زائد 2)(5س زائد 2)",
@@ -10484,7 +10585,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: 25س² − 4 = (5س − 2)(5س زائد ______)",
+   "prompt": "حلل: 25س² − -4 = (5س − 2)(5س زائد ______)",
    "answer": "2",
    "lessonId": "g|prep-2|math|ar|7",
    "sourcePage": 48,
@@ -10494,7 +10595,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: 9س² − 16",
+   "prompt": "حلل: 9س² − -16",
    "options": [
     "(3س ناقص 4)(3س زائد 4)",
     "(4س ناقص 3)(4س زائد 3)",
@@ -10510,7 +10611,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: 9س² − 16 = (3س − 4)(3س زائد ______)",
+   "prompt": "حلل: 9س² − -16 = (3س − 4)(3س زائد ______)",
    "answer": "4",
    "lessonId": "g|prep-2|math|ar|7",
    "sourcePage": 48,
@@ -10520,7 +10621,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: 36س² − 1",
+   "prompt": "حلل: 36س² − -1",
    "options": [
     "(س ناقص 6)(س زائد 6)",
     "(6س ناقص 2)(6س زائد 2)",
@@ -10536,7 +10637,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: 36س² − 1 = (6س − 1)(6س زائد ______)",
+   "prompt": "حلل: 36س² − -1 = (6س − 1)(6س زائد ______)",
    "answer": "1",
    "lessonId": "g|prep-2|math|ar|7",
    "sourcePage": 48,
@@ -10546,7 +10647,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: 4س² − 49",
+   "prompt": "حلل: 4س² − -49",
    "options": [
     "(2س ناقص 8)(2س زائد 8)",
     "(2س زائد 7)(2س زائد 7)",
@@ -10562,7 +10663,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: 4س² − 49 = (2س − 7)(2س زائد ______)",
+   "prompt": "حلل: 4س² − -49 = (2س − 7)(2س زائد ______)",
    "answer": "7",
    "lessonId": "g|prep-2|math|ar|7",
    "sourcePage": 48,
@@ -10572,7 +10673,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: 16س² − 25",
+   "prompt": "حلل: 16س² − -25",
    "options": [
     "(4س زائد 5)(4س زائد 5)",
     "(4س ناقص 5)(4س زائد 5)",
@@ -10588,7 +10689,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: 16س² − 25 = (4س − 5)(4س زائد ______)",
+   "prompt": "حلل: 16س² − -25 = (4س − 5)(4س زائد ______)",
    "answer": "5",
    "lessonId": "g|prep-2|math|ar|7",
    "sourcePage": 48,
@@ -10598,7 +10699,7 @@
   },
   {
    "format": "mcq",
-   "prompt": "حلل: 9س² − 25",
+   "prompt": "حلل: 9س² − -25",
    "options": [
     "(3س ناقص 6)(3س زائد 6)",
     "(5س ناقص 3)(5س زائد 3)",
@@ -10614,7 +10715,7 @@
   },
   {
    "format": "blank",
-   "prompt": "حلل: 9س² − 25 = (3س − 5)(3س زائد ______)",
+   "prompt": "حلل: 9س² − -25 = (3س − 5)(3س زائد ______)",
    "answer": "5",
    "lessonId": "g|prep-2|math|ar|7",
    "sourcePage": 48,
@@ -16396,6 +16497,22 @@
   },
   {
    "format": "mcq",
+   "prompt": "العدد π هو عدد ______.",
+   "options": [
+    "نسبي",
+    "صحيح سالب",
+    "غير نسبي",
+    "طبيعي"
+   ],
+   "answer": "غير نسبي",
+   "lessonId": "g|prep-2|math|ar|0",
+   "sourcePage": 3,
+   "source": "authored",
+   "id": "g|prep-2|math|ar|0#93",
+   "generated": true
+  },
+  {
+   "format": "mcq",
    "prompt": "العدد 22/7 هو عدد ______.",
    "options": [
     "صحيح سالب",
@@ -17798,6 +17915,20 @@
    "sourcePage": 56,
    "source": "authored",
    "id": "g|prep-2|math|ar|8#92",
+   "generated": true
+  },
+  {
+   "format": "mcq",
+   "prompt": "س² + 3س + 4س + 12 يحلل إلى (س + 3)(س + 4).",
+   "options": [
+    "صواب",
+    "خطأ"
+   ],
+   "answer": "صواب",
+   "lessonId": "g|prep-2|math|ar|8",
+   "sourcePage": 56,
+   "source": "authored",
+   "id": "g|prep-2|math|ar|8#93",
    "generated": true
   },
   {
@@ -19508,6 +19639,70 @@
    "sourcePage": 99,
    "source": "authored",
    "id": "g|prep-2|math|ar|14#69",
+   "generated": true
+  },
+  {
+   "format": "mcq",
+   "prompt": "قياس كل زاوية داخلية في مضلع منتظم عدد أضلاعه 5 يساوي:",
+   "options": [
+    "113°",
+    "108°",
+    "540°",
+    "72°"
+   ],
+   "answer": "108°",
+   "lessonId": "g|prep-2|math|ar|14",
+   "sourcePage": 100,
+   "source": "authored",
+   "id": "g|prep-2|math|ar|14#70",
+   "generated": true
+  },
+  {
+   "format": "mcq",
+   "prompt": "قياس كل زاوية داخلية في مضلع منتظم عدد أضلاعه 6 يساوي:",
+   "options": [
+    "60°",
+    "120°",
+    "125°",
+    "720°"
+   ],
+   "answer": "120°",
+   "lessonId": "g|prep-2|math|ar|14",
+   "sourcePage": 100,
+   "source": "authored",
+   "id": "g|prep-2|math|ar|14#71",
+   "generated": true
+  },
+  {
+   "format": "mcq",
+   "prompt": "قياس كل زاوية داخلية في مضلع منتظم عدد أضلاعه 8 يساوي:",
+   "options": [
+    "1080°",
+    "45°",
+    "140°",
+    "135°"
+   ],
+   "answer": "135°",
+   "lessonId": "g|prep-2|math|ar|14",
+   "sourcePage": 100,
+   "source": "authored",
+   "id": "g|prep-2|math|ar|14#72",
+   "generated": true
+  },
+  {
+   "format": "mcq",
+   "prompt": "قياس كل زاوية داخلية في مضلع منتظم عدد أضلاعه 10 يساوي:",
+   "options": [
+    "149°",
+    "36°",
+    "1440°",
+    "144°"
+   ],
+   "answer": "144°",
+   "lessonId": "g|prep-2|math|ar|14",
+   "sourcePage": 100,
+   "source": "authored",
+   "id": "g|prep-2|math|ar|14#73",
    "generated": true
   },
   {
@@ -21705,6 +21900,118 @@
    "generated": true
   },
   {
+   "format": "mcq",
+   "prompt": "مجموع قياسات الزوايا الداخلية لمضلع عدد أضلاعه 4 يساوي:",
+   "options": [
+    "360°",
+    "365°",
+    "720°",
+    "540°"
+   ],
+   "answer": "360°",
+   "lessonId": "g|prep-2|math|ar|14",
+   "sourcePage": 99,
+   "source": "authored",
+   "id": "g|prep-2|math|ar|14#77",
+   "generated": true
+  },
+  {
+   "format": "mcq",
+   "prompt": "مجموع قياسات الزوايا الداخلية لمضلع عدد أضلاعه 5 يساوي:",
+   "options": [
+    "720°",
+    "900°",
+    "540°",
+    "360°"
+   ],
+   "answer": "540°",
+   "lessonId": "g|prep-2|math|ar|14",
+   "sourcePage": 99,
+   "source": "authored",
+   "id": "g|prep-2|math|ar|14#78",
+   "generated": true
+  },
+  {
+   "format": "mcq",
+   "prompt": "مجموع قياسات الزوايا الداخلية لمضلع عدد أضلاعه 6 يساوي:",
+   "options": [
+    "900°",
+    "360°",
+    "1080°",
+    "720°"
+   ],
+   "answer": "720°",
+   "lessonId": "g|prep-2|math|ar|14",
+   "sourcePage": 99,
+   "source": "authored",
+   "id": "g|prep-2|math|ar|14#79",
+   "generated": true
+  },
+  {
+   "format": "mcq",
+   "prompt": "مجموع قياسات الزوايا الداخلية لمضلع عدد أضلاعه 7 يساوي:",
+   "options": [
+    "360°",
+    "1080°",
+    "900°",
+    "1260°"
+   ],
+   "answer": "900°",
+   "lessonId": "g|prep-2|math|ar|14",
+   "sourcePage": 99,
+   "source": "authored",
+   "id": "g|prep-2|math|ar|14#80",
+   "generated": true
+  },
+  {
+   "format": "mcq",
+   "prompt": "مجموع قياسات الزوايا الداخلية لمضلع عدد أضلاعه 8 يساوي:",
+   "options": [
+    "1440°",
+    "1080°",
+    "360°",
+    "1260°"
+   ],
+   "answer": "1080°",
+   "lessonId": "g|prep-2|math|ar|14",
+   "sourcePage": 99,
+   "source": "authored",
+   "id": "g|prep-2|math|ar|14#81",
+   "generated": true
+  },
+  {
+   "format": "mcq",
+   "prompt": "مجموع قياسات الزوايا الداخلية لمضلع عدد أضلاعه 9 يساوي:",
+   "options": [
+    "360°",
+    "1260°",
+    "1440°",
+    "1620°"
+   ],
+   "answer": "1260°",
+   "lessonId": "g|prep-2|math|ar|14",
+   "sourcePage": 99,
+   "source": "authored",
+   "id": "g|prep-2|math|ar|14#82",
+   "generated": true
+  },
+  {
+   "format": "mcq",
+   "prompt": "مجموع قياسات الزوايا الداخلية لمضلع عدد أضلاعه 10 يساوي:",
+   "options": [
+    "1440°",
+    "360°",
+    "1620°",
+    "1800°"
+   ],
+   "answer": "1440°",
+   "lessonId": "g|prep-2|math|ar|14",
+   "sourcePage": 99,
+   "source": "authored",
+   "id": "g|prep-2|math|ar|14#83",
+   "generated": true
+  },
+  {
    "format": "blank",
    "prompt": "تكرارات أربع فئات 3، 5، 2، 4 فإن التكرار المتجمع الصاعد للفئة الثالثة يساوي ______.",
    "answer": "10",
@@ -22613,7 +22920,7 @@
     "صواب",
     "خطأ"
    ],
-   "answer": "صواب",
+   "answer": "خطأ",
    "lessonId": "g|prep-2|math|ar|6",
    "sourcePage": 42,
    "source": "authored",
@@ -24403,7 +24710,7 @@
   {
    "lessonId": "g|prep-2|math|ar|0",
    "title": "1-1 الأعداد الحقيقية",
-   "count": 125
+   "count": 126
   },
   {
    "lessonId": "g|prep-2|math|ar|1",
@@ -24423,7 +24730,7 @@
   {
    "lessonId": "g|prep-2|math|ar|4",
    "title": "1-5 قوانين الأسس في الأعداد الحقيقية",
-   "count": 100
+   "count": 102
   },
   {
    "lessonId": "g|prep-2|math|ar|5",
@@ -24443,7 +24750,7 @@
   {
    "lessonId": "g|prep-2|math|ar|8",
    "title": "2-4 التحليل بالتقسيم",
-   "count": 97
+   "count": 98
   },
   {
    "lessonId": "g|prep-2|math|ar|9",
@@ -24458,7 +24765,7 @@
   {
    "lessonId": "g|prep-2|math|ar|11",
    "title": "3-3 تطبيقات التوازي",
-   "count": 100
+   "count": 101
   },
   {
    "lessonId": "g|prep-2|math|ar|12",
@@ -24468,12 +24775,12 @@
   {
    "lessonId": "g|prep-2|math|ar|13",
    "title": "3-5 المثلث المتساوي الساقين",
-   "count": 117
+   "count": 118
   },
   {
    "lessonId": "g|prep-2|math|ar|14",
    "title": "3-6 الزوايا الداخلية والخارجة للمضلعات",
-   "count": 84
+   "count": 95
   },
   {
    "lessonId": "g|prep-2|math|ar|15",
