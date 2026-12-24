@@ -167,8 +167,24 @@ const STUDY_LANGUAGE_ORDER: Record<StudyLanguage, string[]> = {
   french: ['fr', 'en', 'ar']
 };
 
-/** لغات الكتاب اللي بتتكرر بيها نسخ المادة (`any`/`ext` مش نسخة لغوية) */
-const BOOK_LANGUAGES: string[] = ['ar', 'en', 'fr'];
+/**
+ * اللغات المعروفة اللي ممكن تبدأ بيها نسخة الكتاب. المفاتيح الخارجية بتحط اسم
+ * الكتاب جوه خانة النسخة (`ar-moasser-t1`، `fr-tafawwoq`)، فلو أخدنا الجزء
+ * الرابع زي ما هو مفيش فلتر لغة بيشتغل والطالب العربي بيشوف بنك إنجليزي.
+ */
+const KNOWN_LANGUAGES = new Set(['ar', 'en', 'fr', 'de', 'it', 'es', 'zh', 'la']);
+
+/**
+ * لغة نسخة البنك من الجزء الرابع: الجزء كله لو لغة، أو اللي قبل أول `-` لو
+ * لغة معروفة. أي حاجة تانية (`any`، `ext`، `kyan-nahw`، `ar-adwaa` بادئة مش
+ * لغة) بترجع `null` — يعني البنك مش نسخة لغوية، وما بيتشالش أبدًا.
+ */
+export const bookLanguage = (track: string): string | null => {
+  if (!track) return null;
+  if (KNOWN_LANGUAGES.has(track)) return track;
+  const head = track.split('-')[0];
+  return KNOWN_LANGUAGES.has(head) ? head : null;
+};
 
 /**
  * نسخة واحدة من كل مادة بلغة دراسة الطالب.
@@ -203,7 +219,7 @@ export const filterBanksByLanguage = (
   const groups = new Map<string, BankMeta[]>();
   for (const bank of banks) {
     const { prefix, stage, subject, track } = partsOf(bank.bookKey);
-    if (!BOOK_LANGUAGES.includes(track)) continue;
+    if (!bookLanguage(track)) continue;
     const key = `${prefix}|${stage}|${subject}`;
     const list = groups.get(key);
     if (list) list.push(bank);
@@ -226,7 +242,7 @@ export const filterBanksByLanguage = (
   for (const group of groups.values()) {
     let best = Number.POSITIVE_INFINITY;
     for (const bank of group) {
-      const rank = order.indexOf(partsOf(bank.bookKey).track);
+      const rank = order.indexOf(bookLanguage(partsOf(bank.bookKey).track) ?? '');
       if (rank >= 0 && rank < best) best = rank;
     }
     if (!Number.isFinite(best)) continue;
@@ -239,7 +255,7 @@ export const filterBanksByLanguage = (
     }
 
     for (const bank of group) {
-      if (order.indexOf(partsOf(bank.bookKey).track) !== best) drop.add(bank.bookKey);
+      if (order.indexOf(bookLanguage(partsOf(bank.bookKey).track) ?? '') !== best) drop.add(bank.bookKey);
     }
   }
 
