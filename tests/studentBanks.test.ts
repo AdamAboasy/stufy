@@ -46,8 +46,10 @@ test('تالتة عام علمي: بنوك مواده بس — ٦ بنوك / ١�
   assert.equal(total(picked), fileTotal(picked));
 
   // اللي كان بيحصل قبل الإصلاح: المرحلة كلها بكل نسخها اللغوية
+  // ١٦ مش ١٩: تالتة عام فيها ٣ بنوك لغة تانية (english/german/italian)، والطالب
+  // اللي ماختارش لغة تانية ما بيشوفهاش (٢٤/١٢).
   const stageOnly = banksForStudent(banks, { stageId: 'sec-3', system: 'general' });
-  assert.equal(stageOnly.length, 19);
+  assert.equal(stageOnly.length, 16);
   assert.equal(total(stageOnly), fileTotal(stageOnly));
 
   assert.deepEqual([...new Set(subjects(picked))].sort(), ['arabic', 'biology', 'chemistry', 'english', 'physics']);
