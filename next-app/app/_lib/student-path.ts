@@ -4,7 +4,7 @@ import {
   SECOND_LANGUAGES, STREAMS_BY_STAGE, STUDY_LANGUAGES, sanitizePath, type ChoiceOption, type PathDraft
 } from '../../../src/data/academicPath';
 import type { AcademicPath } from '../../../src/types';
-import { availableSystemsFor } from './path-filter';
+import { availableSystemsFor } from '../../../src/lib/studentBanks';
 
 const allowed = (choices: ChoiceOption[], value?: string) => choices.some(choice => choice.v === value);
 export const hasSecondLanguage = (path: PathDraft) => path.system !== 'baccalaureate' || path.bacTrack === 'literature';
