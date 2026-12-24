@@ -72,9 +72,10 @@ test('رياضة تالتة: اختيار «math» يطلع math-pure بس، م�
 
 test('رياضة تانية ثانوي: العائلة كلها بتفضل (المنهج بيعتبرها مادة واحدة)', () => {
   const picked = banksForStudent(banks, { stageId: 'sec-2', system: 'general', subjectIds: ['math'] });
-  assert.equal(picked.length, 3);
+  // `math-general` مالهاش نسخة عربي، فبتتشال من طالب عربي (٢٤/١٢)
+  assert.equal(picked.length, 2);
   assert.equal(total(picked), fileTotal(picked));
-  assert.deepEqual([...new Set(subjects(picked))].sort(), ['math-applied', 'math-general', 'math-pure']);
+  assert.deepEqual([...new Set(subjects(picked))].sort(), ['math-applied', 'math-pure']);
 });
 
 test('«arabic» مش بتسحب «arabic-grammar»', () => {
@@ -145,9 +146,11 @@ test('طالب من غير مسار: بنوك عام بس — نفس صف «عا
   }
 
   // نفس الحاجة لما النظام يتبعت null صريح (الحساب القديم من غير academicPath)
-  // ١٥ مش ٢٠: تانية عام فيها ٥ بنوك لغة تانية، وبتتشال من غير اختيار
+  // ١٣ مش ٢٠، لسببين مع بعض:
+  // - `math-general` و`ict` مالهومش نسخة عربي، وطالب عربي مابيشوفهومش (#329)
+  // - بنوك `second-*` مابتظهرش قبل ما الطالب يختار لغته التانية (#328)
   const sec2 = banksForStudent(banks, { stageId: 'sec-2', system: null });
-  assert.equal(sec2.length, 15);
+  assert.equal(sec2.length, 13);
   assert.equal(total(sec2), fileTotal(sec2));
   assert.notEqual(total(sec2), 26743); // الاتحاد اللي كان بيحصل قبل الإصلاح
 });
@@ -329,45 +332,47 @@ test('لغة الدراسة بتغلب لغة المسار: طالب «لغات�
   assert.equal(picked.length, 1);
   assert.equal(partsOf(picked[0].bookKey).track, 'fr');
 });
-/**
- * الباج اللي آدم بلّغ عنه ٢٤/١٢: `secondLanguage` الغايب في الحسابات القديمة
- * (اتفتحت قبل سؤال اللغة) كان بيخلّي فلتر اللغة التانية ما يشتغلش خالص، فالطالب
- * يشوف كل مواد اللغة التانية في مرحلته مرة واحدة. الغايب = «لسه ماختارش».
- */
-test('اللغة التانية: حساب قديم من غير secondLanguage مش بيشوف أي بنك second-*', () => {
-  const legacy = banksForStudent(banks, { stageId: 'sec-2', system: 'general' });
-  assert.ok(legacy.length > 0, 'الحساب القديم مالوش أي بنك — الفلتر شال كل حاجة');
-  assert.deepEqual(
-    legacy.filter(bank => partsOf(bank.bookKey).subject.startsWith('second-')).map(bank => bank.bookKey),
-    [],
-    'بنك مادة لغة تانية ظهر من غير ما الطالب يختار'
-  );
 
-  // والباقي زي ما هو: نفس بنوك المرحلة اللي بتظهر لطالب مختار لغة تانية
-  const italian = banksForStudent(banks, { stageId: 'sec-2', system: 'general', secondLanguage: 'italian' });
-  assert.deepEqual(
-    italian.filter(bank => partsOf(bank.bookKey).subject.startsWith('second-')).map(bank => partsOf(bank.bookKey).subject),
-    ['second-italian']
-  );
-  const others = (list: BankMeta[]) =>
-    list.map(bank => bank.bookKey).filter(key => !partsOf(key).subject.startsWith('second-'));
-  assert.deepEqual(others(legacy), others(italian), 'الفلتر الجديد شال مواد مش لغة تانية');
+/**
+ * آدم ٢٤/١٢: `g|sec-2|math-general` (٢٠٤) و`g|sec-2|ict` (٢٦٦) مالهومش نسخة
+ * عربي، والفلتر كان بيسيب النسخة الوحيدة الموجودة فالطالب العربي يشوفهم
+ * بالإنجليزي. المادة بتتشال بدل ما تتعرض بلغة مش لغته.
+ */
+test('طالب عربي مش بيشوف كتاب بلغة تانية لمادة مالهاش نسخة عربي', () => {
+  const arabic = banksForStudent(banks, { stageId: 'sec-2', system: 'general' });
+  const arabicSubjects = subjects(arabic);
+  assert.ok(!arabicSubjects.includes('math-general'), 'math-general ظهر بالإنجليزي لطالب عربي');
+  assert.ok(!arabicSubjects.includes('ict'), 'ict ظهر بالإنجليزي لطالب عربي');
+
+  // نفس المواد بتفضل ظاهرة لطالب «لغات» إنجليزي: النسخة الإنجليزية هي لغته
+  const english = banksForStudent(banks, {
+    stageId: 'sec-2',
+    system: 'general',
+    languageTrack: 'languages',
+    studyLanguage: 'english'
+  });
+  const englishSubjects = subjects(english);
+  assert.ok(englishSubjects.includes('math-general'));
+  assert.ok(englishSubjects.includes('ict'));
 });
 
-test('اللغة التانية: بكالوريا آداب من غير secondLanguage كمان مفيش second-*', () => {
-  const picked = banksForStudent(banks, { stageId: 'sec-2', system: 'baccalaureate', bacTrack: 'literature' });
-  assert.deepEqual(
-    picked.filter(bank => partsOf(bank.bookKey).subject.startsWith('second-')).map(bank => bank.bookKey),
-    []
-  );
-  const chinese = banksForStudent(banks, {
-    stageId: 'sec-2',
-    system: 'baccalaureate',
-    bacTrack: 'literature',
-    secondLanguage: 'chinese'
+test('استثناء مواد second-*: الطالب بيشوف مادة لغته التانية حتى لو مالهاش نسخة عربي', () => {
+  const picked = banksForStudent(banks, {
+    stageId: 'prep-3',
+    system: 'general',
+    secondLanguage: 'english'
   });
   assert.deepEqual(
-    chinese.filter(bank => partsOf(bank.bookKey).subject.startsWith('second-')).map(bank => bank.bookKey),
-    ['b|sec-2|second-chinese|any']
+    picked.filter(bank => partsOf(bank.bookKey).subject === 'second-english').map(bank => bank.bookKey),
+    ['g|prep-3|second-english|en']
   );
+});
+
+test('استثناء البكالوريا: مادة التخصص الإنجليزي بتفضل لطالب البكالوريا', () => {
+  const picked = banksForStudent(banks, {
+    stageId: 'sec-2',
+    system: 'baccalaureate',
+    bacTrack: 'business'
+  });
+  assert.ok(subjects(picked).includes('business-admin'), 'business-admin اتشالت من طالب بكالوريا');
 });
