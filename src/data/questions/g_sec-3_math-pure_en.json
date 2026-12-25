@@ -4008,7 +4008,7 @@
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of omega^2025 equals ______",
-   "answer": "omega^2",
+   "answer": "1",
    "generated": true,
    "sourcePage": 41,
    "source": "authored"
@@ -4208,7 +4208,7 @@
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of 1 + omega^6 + omega^12 equals ______",
-   "answer": "0",
+   "answer": "3",
    "generated": true,
    "sourcePage": 41,
    "source": "authored"
@@ -4238,7 +4238,7 @@
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of 1 + omega^9 + omega^18 equals ______",
-   "answer": "0",
+   "answer": "3",
    "generated": true,
    "sourcePage": 41,
    "source": "authored"
@@ -4268,7 +4268,7 @@
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "blank",
    "prompt": "The value of 1 + omega^12 + omega^24 equals ______",
-   "answer": "0",
+   "answer": "3",
    "generated": true,
    "sourcePage": 41,
    "source": "authored"
@@ -4294,7 +4294,7 @@
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "mcq",
    "prompt": "The value of omega^2 + omega^3 equals ______",
-   "answer": "-1",
+   "answer": "-omega",
    "generated": true,
    "sourcePage": 41,
    "source": "authored",
@@ -4302,7 +4302,7 @@
     "-2",
     "-3",
     "-4",
-    "-1"
+    "-omega"
    ]
   },
   {
@@ -4326,13 +4326,13 @@
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "mcq",
    "prompt": "The value of omega^5 + omega^6 equals ______",
-   "answer": "-1",
+   "answer": "-omega",
    "generated": true,
    "sourcePage": 41,
    "source": "authored",
    "options": [
     "-4",
-    "-1",
+    "-omega",
     "-2",
     "-3"
    ]
@@ -4342,12 +4342,12 @@
    "lessonId": "g|sec-3|math-pure|en|5",
    "format": "mcq",
    "prompt": "The value of omega^8 + omega^9 equals ______",
-   "answer": "-1",
+   "answer": "-omega",
    "generated": true,
    "sourcePage": 41,
    "source": "authored",
    "options": [
-    "-1",
+    "-omega",
     "-2",
     "-3",
     "-4"

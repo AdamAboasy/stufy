@@ -4961,7 +4961,7 @@
    "lessonId": "g|sec-3|math-pure|ar|5",
    "format": "blank",
    "prompt": "قيمة ω^٢٠٢٥ تساوي ______",
-   "answer": "ω^٢",
+   "answer": "1",
    "generated": true,
    "sourcePage": 41,
    "source": "authored"
@@ -5453,7 +5453,7 @@
    "lessonId": "g|sec-3|math-pure|ar|5",
    "format": "blank",
    "prompt": "قيمة ١ + ω^٦ + ω^١٢ تساوي ______",
-   "answer": "٠",
+   "answer": "3",
    "generated": true,
    "sourcePage": 41,
    "source": "authored"
@@ -5483,7 +5483,7 @@
    "lessonId": "g|sec-3|math-pure|ar|5",
    "format": "blank",
    "prompt": "قيمة ١ + ω^٩ + ω^١٨ تساوي ______",
-   "answer": "٠",
+   "answer": "3",
    "generated": true,
    "sourcePage": 41,
    "source": "authored"
@@ -5513,7 +5513,7 @@
    "lessonId": "g|sec-3|math-pure|ar|5",
    "format": "blank",
    "prompt": "قيمة ١ + ω^١٢ + ω^٢٤ تساوي ______",
-   "answer": "٠",
+   "answer": "3",
    "generated": true,
    "sourcePage": 41,
    "source": "authored"
@@ -5539,12 +5539,12 @@
    "lessonId": "g|sec-3|math-pure|ar|5",
    "format": "mcq",
    "prompt": "قيمة ω^٢ + ω^٣ تساوي ______",
-   "answer": "-١",
+   "answer": "-ω",
    "generated": true,
    "sourcePage": 41,
    "source": "authored",
    "options": [
-    "-١",
+    "-ω",
     "-٢",
     "-٣",
     "-٤"
@@ -5571,14 +5571,14 @@
    "lessonId": "g|sec-3|math-pure|ar|5",
    "format": "mcq",
    "prompt": "قيمة ω^٥ + ω^٦ تساوي ______",
-   "answer": "-١",
+   "answer": "-ω",
    "generated": true,
    "sourcePage": 41,
    "source": "authored",
    "options": [
     "-٣",
     "-٤",
-    "-١",
+    "-ω",
     "-٢"
    ]
   },
@@ -5587,13 +5587,13 @@
    "lessonId": "g|sec-3|math-pure|ar|5",
    "format": "mcq",
    "prompt": "قيمة ω^٨ + ω^٩ تساوي ______",
-   "answer": "-١",
+   "answer": "-ω",
    "generated": true,
    "sourcePage": 41,
    "source": "authored",
    "options": [
     "-٤",
-    "-١",
+    "-ω",
     "-٢",
     "-٣"
    ]
@@ -5643,7 +5643,7 @@
    "lessonId": "g|sec-3|math-pure|ar|5",
    "format": "blank",
    "prompt": "قيمة (١ + ω)^١(١ + ω^٢)^٢ تساوي ______",
-   "answer": "١",
+   "answer": "-ω",
    "generated": true,
    "sourcePage": 41,
    "source": "authored"
@@ -5653,7 +5653,7 @@
    "lessonId": "g|sec-3|math-pure|ar|5",
    "format": "blank",
    "prompt": "قيمة (١ + ω)^٢(١ + ω^٢)^١ تساوي ______",
-   "answer": "١",
+   "answer": "1 + ω",
    "generated": true,
    "sourcePage": 41,
    "source": "authored"
@@ -5683,7 +5683,7 @@
    "lessonId": "g|sec-3|math-pure|ar|5",
    "format": "blank",
    "prompt": "قيمة (١ + ω)^٣(١ + ω^٢)^١ تساوي ______",
-   "answer": "١",
+   "answer": "ω",
    "generated": true,
    "sourcePage": 41,
    "source": "authored"
@@ -5693,7 +5693,7 @@
    "lessonId": "g|sec-3|math-pure|ar|5",
    "format": "blank",
    "prompt": "قيمة (١ + ω)^١(١ + ω^٢)^٣ تساوي ______",
-   "answer": "١",
+   "answer": "-1 - ω",
    "generated": true,
    "sourcePage": 41,
    "source": "authored"
@@ -5736,12 +5736,12 @@
    "format": "mcq",
    "prompt": "قيمة (١ - ω)^٢ + (١ - ω^٢)^٢ تساوي:",
    "options": [
-    "-٣",
+    "3",
     "٤",
     "١",
     "٠"
    ],
-   "answer": "-٣",
+   "answer": "3",
    "generated": true,
    "sourcePage": 41,
    "source": "authored"
@@ -10815,7 +10815,7 @@
    "lessonId": "g|sec-3|math-pure|ar|13",
    "format": "blank",
    "prompt": "إذا كانت ص = ٣س^٢ فإن ص^َت تساوي ______",
-   "answer": "٦",
+   "answer": "٦س",
    "generated": true,
    "sourcePage": 113,
    "source": "authored"
@@ -10987,7 +10987,7 @@
    "lessonId": "g|sec-3|math-pure|ar|13",
    "format": "blank",
    "prompt": "إذا كانت ص = ٤س^٢ فإن ص^َت تساوي ______",
-   "answer": "٨",
+   "answer": "٨س",
    "generated": true,
    "sourcePage": 113,
    "source": "authored"
@@ -11037,7 +11037,7 @@
    "lessonId": "g|sec-3|math-pure|ar|13",
    "format": "blank",
    "prompt": "إذا كانت ص = ٦س^٢ فإن ص^َت تساوي ______",
-   "answer": "١٢",
+   "answer": "١٢س",
    "generated": true,
    "sourcePage": 113,
    "source": "authored"
@@ -11127,7 +11127,7 @@
    "lessonId": "g|sec-3|math-pure|ar|13",
    "format": "blank",
    "prompt": "إذا كانت ص = ٢س^٣ فإن ص^َت عند س = ١ تساوي ______",
-   "answer": "١٢",
+   "answer": "٦",
    "generated": true,
    "sourcePage": 113,
    "source": "authored"
