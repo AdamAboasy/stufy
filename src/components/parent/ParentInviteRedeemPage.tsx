@@ -9,6 +9,8 @@ import {
   parentAuthErrorText,
   type ParentDraft
 } from '../../lib/parentAccount';
+import { ContactField } from '../ui/ContactField';
+import { contactError, phoneIssue } from '../../lib/contact';
 import { getParentInvite, redeemParentInvite } from '../../lib/parentsService';
 import { adminSignOut } from '../../lib/authService';
 import type { ParentInvite } from '../../types';
@@ -38,6 +40,8 @@ export const ParentInviteRedeemPage: React.FC<Props> = ({ isArabic, onDone, onBa
   });
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  /** التليفون اتأكدنا منه إنه غلط عند الإرسال */
+  const [badContact, setBadContact] = useState(false);
   // كود الخطأ محفوظ لوحده: بعض الحالات (زي وجود جلسة لحساب تاني) محتاجة زرار
   // مش رسالة بس، والنص لوحده مش كفاية نعرف منه الحالة
   const [errorCode, setErrorCode] = useState<string | null>(null);
@@ -74,8 +78,11 @@ export const ParentInviteRedeemPage: React.FC<Props> = ({ isArabic, onDone, onBa
       setError(isArabic ? 'اكتب اسمك بالعربي وبالإنجليزي.' : 'Enter your name in Arabic and in English.');
       return;
     }
-    if (!/^\+?\d{10,15}$/.test(cleanPhone(draft.phone))) {
-      setError(isArabic ? 'رقم تليفون غير صحيح (مثال: 01012345678).' : 'Invalid phone number (e.g. 01012345678).');
+    if (phoneIssue(cleanPhone(draft.phone))) {
+      setBadContact(true);
+      setError(
+        contactError(phoneIssue(cleanPhone(draft.phone)), 'phone', isArabic, draft.phone).text
+      );
       return;
     }
     const issue = passwordIssue(draft.password);
@@ -143,7 +150,7 @@ export const ParentInviteRedeemPage: React.FC<Props> = ({ isArabic, onDone, onBa
         <button
           type="button"
           onClick={onBack}
-          className="inline-flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-50 hover:bg-slate-200 text-slate-600 border border-slate-300/60"
+          className="inline-flex min-h-[44px] items-center gap-2 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-50 hover:bg-slate-200 text-slate-600 border border-slate-300/60"
         >
           {isArabic ? <ArrowRight aria-hidden="true" className="w-3.5 h-3.5" /> : null}
           <span>{isArabic ? 'رجوع' : 'Back'}</span>
@@ -236,23 +243,22 @@ export const ParentInviteRedeemPage: React.FC<Props> = ({ isArabic, onDone, onBa
                 </div>
               </div>
 
-              <div>
-                <label htmlFor="p-phone" className="block text-xs font-semibold text-slate-600 mb-1">
-                  {isArabic ? 'رقم تليفونك' : 'Your phone number'}
-                </label>
-                <div className="relative">
-                  <input
-                    id="p-phone"
-                    type="tel"
-                    inputMode="tel"
-                    dir="ltr"
-                    value={draft.phone}
-                    onChange={e => setDraft(p => ({ ...p, phone: e.target.value }))}
-                    className="w-full px-4 py-2.5 rounded-xl bg-surface border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-xs pl-10 font-mono"
-                  />
-                  <Phone aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3 left-3.5" />
-                </div>
-              </div>
+              <ContactField
+                kind="phone"
+                id="p-phone"
+                label={isArabic ? 'رقم تليفونك' : 'Your phone number'}
+                value={draft.phone}
+                onChange={v => {
+                  setDraft(p => ({ ...p, phone: v }));
+                  if (badContact) setBadContact(false);
+                }}
+                forceError={badContact}
+                isArabic={isArabic}
+                autoComplete="tel"
+                placeholder="01012345678"
+                inputClassName="font-mono"
+                icon={<Phone aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3 left-3.5" />}
+              />
 
               <div>
                 <label htmlFor="p-email" className="block text-xs font-semibold text-slate-600 mb-1">

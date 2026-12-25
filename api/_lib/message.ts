@@ -2,6 +2,8 @@
 // كله بيتعمل هنا على السيرفر: العميل بيبعت نص خام بس، والتنسيق والحدود
 // (1..2000 حرف + قصّ محارف التحكم) بتتسجّل مرة واحدة وتشتغل في الاختبارات.
 
+import { isValidEmail } from '../../src/lib/contact.ts';
+
 /**
  * بيقصف محارف التحكم من النص: tab (9) و newline (10) مسموحين (الرسالة
  * سطور)، وأي كود أصغر من 32 غيرهم (محارف مسيطرة) و127 (DEL) بينشالوا،
@@ -34,7 +36,7 @@ export const sanitizeTo = (raw: unknown): 'student' | 'parent' | null =>
 /** إيميل مقبول (شكل بس — المصدر الحقيقي للمستلم هو قاعدة البيانات) */
 export const isEmail = (raw: unknown): boolean => {
   const s = String(raw ?? '').trim();
-  return s.length > 3 && s.length <= 254 && /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(s);
+  return s.length > 3 && s.length <= 254 && isValidEmail(s);
 };
 
 /** ترميز أي نص داخل HTML (نفس أسلوب send-activation-code) */

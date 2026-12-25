@@ -337,6 +337,11 @@ service cloud.firestore {
       allow update: if isAdmin()
                     || (isSelf(studentId)
                         && ownerUnchangedOrMine()
+                        // رقم التليفون: أرقام بس (10-15 رقم) أو فاضي — عشان مفيش
+                        // رقم مكسور يتخزّن ويفتح الواتساب على حد تاني
+                        && (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['phoneNumber'])
+                            || (request.resource.data.phoneNumber is string
+                                && request.resource.data.phoneNumber.matches('^([+]?[0-9]{10,15})?$')))
                         // نتائج الاختبارات سقفها 200 زي ما التطبيق بيكتبها
                         // (MAX_QUIZ_RESULTS)، فالمستند ما يكبرش من برّه التطبيق
                         && (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['quizResults'])
@@ -572,6 +577,12 @@ service cloud.firestore {
                         && request.resource.data.createdByUid == request.auth.uid
                         && request.resource.data.status == 'pending'
                         && request.resource.data.keys().hasOnly(['code', 'studentId', 'email', 'nameAr', 'nameEn', 'phone', 'status', 'createdByUid', 'createdAt', 'expiresAt'])
+                        // الإيميل لازم شكله إيميل، والتليفون أرقام — الدعوة بتتجيب
+                        // حساب ولي الأمر، فمفيش داعي نبقيها ناقصة
+                        && (!request.resource.data.keys().hasAny(['email'])
+                            || request.resource.data.email.matches('^[^@ ]+@[^@ ]+[.][^@ ]{2,}$'))
+                        && (!request.resource.data.keys().hasAny(['phone'])
+                            || request.resource.data.phone.matches('^([+]?[0-9]{10,15})?$'))
                         && eliteStudentSelf());
       allow update: if isAdmin()
                     // ولي الأمر بيستخدم الكود: بحسابه هو، وبإيميل الدعوة بالظبط

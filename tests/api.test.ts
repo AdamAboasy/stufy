@@ -40,6 +40,11 @@ test('sanitizeRegistration validates and cleans', () => {
   assert.equal(sanitizeRegistration({ ...good, plan: 'Gold' }), null);
   assert.equal(sanitizeRegistration({ ...good, nameEn: '' }), null);
   assert.equal(sanitizeRegistration({ ...good, nameAr: 'x\ny'.repeat(100) }).nameAr.includes('\n'), false);
+  // الإيميل/التليفون: نفس قاعدة الشاشات (نطاق غلط أو رقم غلط ⇒ 400)
+  assert.equal(sanitizeRegistration({ ...good, email: 'a@gmial.com' }), null);
+  assert.equal(sanitizeRegistration({ ...good, email: 'no-at-sign.com' }), null);
+  assert.equal(sanitizeRegistration({ ...good, phone: '07012345678' }), null);
+  assert.equal(sanitizeRegistration({ ...good, phone: '+201012345678' })?.phone, '+201012345678');
 });
 
 test('registration email lists every detail', () => {

@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from 'react';
 import { Copy, Mail, ShieldCheck, UserPlus, X } from 'lucide-react';
 import { Button } from '../ui/button';
+import { ContactField } from '../ui/ContactField';
+import { contactError, emailIssue } from '../../lib/contact';
 import {
   AdminInvite,
   buildInviteLink,
@@ -32,6 +34,14 @@ export const AdminInvites: React.FC<AdminInvitesProps> = ({ isArabic, adminUid, 
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
+    // الإيميل لازم يبقى مظبوط قبل ما نعمل الدعوة (وإلا الدعوة بتروح لحد تاني)
+    if (emailIssue(email)) {
+      setMessage({
+        kind: 'error',
+        text: contactError(emailIssue(email), 'email', isArabic, email).text
+      });
+      return;
+    }
     setBusy(true);
     setMessage(null);
     setCopied(false);
@@ -101,16 +111,18 @@ export const AdminInvites: React.FC<AdminInvitesProps> = ({ isArabic, adminUid, 
         </p>
 
         <form onSubmit={submit} className="flex flex-col sm:flex-row gap-2">
-          <input
-            type="email"
-            inputMode="email"
-            dir="ltr"
-            required
-            value={email}
-            onChange={e => setEmail(e.target.value)}
-            placeholder="name@example.com"
-            className="flex-1 min-h-[44px] rounded-xl border border-slate-200 bg-slate-50 px-3 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
-          />
+          <div className="flex-1">
+            <ContactField
+              kind="email"
+              id="admin-invite-email"
+              value={email}
+              onChange={setEmail}
+              isArabic={isArabic}
+              required
+              placeholder="name@example.com"
+              inputClassName="min-h-[44px] bg-slate-50"
+            />
+          </div>
           <Button type="submit" disabled={busy || !email.trim()}>
             <Mail aria-hidden="true" className="w-4 h-4" />
             {isArabic ? 'اعمل دعوة' : 'Create invite'}

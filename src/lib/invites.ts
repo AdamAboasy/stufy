@@ -19,6 +19,7 @@ import {
   writeBatch
 } from 'firebase/firestore';
 import { auth, db } from './firebase';
+import { isValidEmail } from './contact.ts';
 
 export const ADMIN_INVITES = 'adminInvites';
 export const ADMIN_INVITE_PARAM = 'adminInvite';
@@ -69,7 +70,7 @@ export const createAdminInvite = async (
   createdByName: string
 ): Promise<{ ok: boolean; token?: string; error?: string }> => {
   const clean = email.trim().toLowerCase();
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(clean)) return { ok: false, error: 'invalid-email' };
+  if (!isValidEmail(clean)) return { ok: false, error: 'invalid-email' };
   const token = makeToken();
   const now = new Date();
   const expires = new Date(now.getTime() + INVITE_DAYS * 24 * 60 * 60 * 1000);

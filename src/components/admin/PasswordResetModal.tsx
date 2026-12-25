@@ -80,9 +80,9 @@ export const PasswordResetModal: React.FC<PasswordResetModalProps> = ({
           </p>
         </div>
 
-        <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs flex justify-between">
-          <span className="text-slate-500">{isArabic ? 'البريد الإلكتروني:' : 'Email:'}</span>
-          <span className="text-slate-900 font-mono">{student.email}</span>
+        <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs flex justify-between gap-2">
+          <span className="text-slate-500 shrink-0">{isArabic ? 'البريد الإلكتروني:' : 'Email:'}</span>
+          <span className="text-slate-900 font-mono break-all text-end" dir="ltr">{student.email}</span>
         </div>
 
         {error && (
