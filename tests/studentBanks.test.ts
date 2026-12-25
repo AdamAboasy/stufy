@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { bankSubjectsFor, banksForStudent, effectiveSubjectIds, partsOf } from '../src/lib/studentBanks.ts';
+import { bankSubjectsFor, banksForStudent, bookLanguage, effectiveSubjectIds, filterBanksByLanguage, partsOf } from '../src/lib/studentBanks.ts';
 import type { BankMeta, Manifest } from '../src/lib/questionIndex.ts';
 
 const DIR = 'src/data/questions';
@@ -378,4 +378,34 @@ test('استثناء البكالوريا: مادة التخصص الإنجلي�
     bacTrack: 'business'
   });
   assert.ok(subjects(picked).includes('business-admin'), 'business-admin اتشالت من طالب بكالوريا');
+});
+
+test('لغة البنك من المفتاح: البادئة قبل أول شرطة لو لغة معروفة', () => {
+  assert.equal(bookLanguage('ar'), 'ar');
+  assert.equal(bookLanguage('ar-moasser-t1'), 'ar');
+  assert.equal(bookLanguage('en-moasser-t1'), 'en');
+  assert.equal(bookLanguage('ar-adwaa-t1'), 'ar');
+  assert.equal(bookLanguage('fr-tafawwoq'), 'fr');
+  assert.equal(bookLanguage('kyan-nahw'), null);
+  assert.equal(bookLanguage('any'), null);
+  assert.equal(bookLanguage('ext'), null);
+  assert.equal(bookLanguage(''), null);
+});
+
+test('بنك بلغة تانية ما بيظهرش لطالب لغته غيرها، و`any` بيظهر للاتنين', () => {
+  const make = (bookKey: string): BankMeta => ({ bookKey, file: 'x.json', questions: 10, problems: 0, lessons: [] });
+  const banks: BankMeta[] = [
+    make('ext|sec-1|math|ar-moasser-t1'),
+    make('ext|sec-1|math|en-moasser-t1'),
+    make('ext|sec-1|physics|any-book')
+  ];
+  const arabic = filterBanksByLanguage(banks, 'arabic', null).map(b => b.bookKey);
+  assert.ok(arabic.includes('ext|sec-1|math|ar-moasser-t1'));
+  assert.ok(!arabic.includes('ext|sec-1|math|en-moasser-t1'), 'طالب عربي شاف بنك إنجليزي');
+  assert.ok(arabic.includes('ext|sec-1|physics|any-book'));
+
+  const english = filterBanksByLanguage(banks, 'languages', 'english').map(b => b.bookKey);
+  assert.ok(english.includes('ext|sec-1|math|en-moasser-t1'));
+  assert.ok(!english.includes('ext|sec-1|math|ar-moasser-t1'), 'طالب إنجليزي شاف بنك عربي');
+  assert.ok(english.includes('ext|sec-1|physics|any-book'));
 });
