@@ -238,7 +238,9 @@ export const canonicalAnswer = (value: string): string => {
 
 /** السؤال ده بيتصحح لوحده ولا محتاج مراجعة بشر؟ */
 export const isAutoMarkable = (q: GeneratedQuestion): boolean =>
-  (q.format === 'blank' || q.format === 'mcq') && q.answer.trim().length > 0;
+  (q.format === 'blank' || q.format === 'mcq') &&
+  typeof q.answer === 'string' &&
+  q.answer.trim().length > 0;
 
 /** سؤال مقالي إجابته إجابة نموذجية: بيتعرض وبعدين تنكشف إجابته */
 export const isOpenQuestion = (q: GeneratedQuestion): boolean => q.format === 'open';
