@@ -224,13 +224,14 @@ def check(path):
             problems.append('lesson with no questions and the book is not in emptyLessonsAllowed: %s' % lid)
 
     def _n(a):
+        # مقارنة الخيارات: تشكيل ومسافات وترقيم بس.
+        # ة/ه و أ/إ/آ/ا و ى/ي **مش** بتتوحّد هنا: «فتاة» و«فتاه» سؤال عن
+        # الكتابة الصحيحة، والفرق بينهم هو السؤال نفسه، مش تصادم.
         text = (a or '').strip()
         # إشارة السالب قبل رقم مباشرة بتفضل — «1» و«-1» مش نفس الخيار.
         sign = '-' if SIGNED_NUMBER.match(text) else ''
         a = text.lower()
         a = re.sub(r'[\u064B-\u0652\u0670\u0640]', '', a)
-        a = re.sub(r'[\u0623\u0625\u0622\u0671]', '\u0627', a)
-        a = a.replace('\u0649', '\u064a').replace('\u0629', '\u0647')
         return sign + re.sub(r'[^\w]', '', a, flags=re.UNICODE)
     for question in bank['questions']:
         blob = ' '.join(str(question.get(k) or '') for k in ('prompt', 'answer'))

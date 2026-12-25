@@ -21,6 +21,8 @@ export interface BankMeta {
   problems: number;
   sourceNoteAr?: string;
   sourceNoteEn?: string;
+  /** اسم الكتاب اللي البنك ده متجمّع منه (بنوك الكتب الخارجية) */
+  sourceBook?: string;
   lessons: LessonRow[];
 }
 
