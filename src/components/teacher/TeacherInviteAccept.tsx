@@ -9,6 +9,8 @@ import { getTeacherProfile } from '../../lib/teachersService';
 import { loadManifest } from '../../data/questions';
 import { subjectLabel, subjectOptions } from '../../lib/subjects';
 import { ACADEMIC_STAGES } from '../../data/academicStages';
+import { ContactField } from '../ui/ContactField';
+import { contactError, emailIssue } from '../../lib/contact';
 
 interface TeacherInviteAcceptProps {
   token: string;
@@ -97,6 +99,12 @@ export const TeacherInviteAccept: React.FC<TeacherInviteAcceptProps> = ({ token,
     event.preventDefault();
     setError(null);
     const clean = email.trim().toLowerCase();
+    if (emailIssue(clean)) {
+      return fail(
+        contactError(emailIssue(clean), 'email', isArabic, clean).text,
+        contactError(emailIssue(clean), 'email', false, clean).text
+      );
+    }
     if (password.length < 6) return fail('كلمة المرور لازم ٦ حروف على الأقل.', 'The password needs at least 6 characters.');
     if (!alreadySignedIn && password !== confirm) return fail('كلمة المرور مش زي تأكيدها.', 'The two passwords do not match.');
     if (!subject) return fail('اختار المادة اللي بتدرّسها.', 'Pick the subject you teach.');
@@ -210,22 +218,18 @@ export const TeacherInviteAccept: React.FC<TeacherInviteAcceptProps> = ({ token,
             />
           </div>
 
-          <div>
-            <label htmlFor="teacher-email" className="block text-[11px] font-bold text-slate-700 mb-1">
-              {isArabic ? 'الإيميل' : 'Email'}
-            </label>
-            <input
-              id="teacher-email"
-              type="email"
-              dir="ltr"
-              required
-              readOnly={alreadySignedIn}
-              value={email}
-              onChange={event => setEmail(event.target.value)}
-              className="w-full min-h-[44px] rounded-xl border border-line bg-slate-50 px-3 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
-              placeholder="name@example.com"
-            />
-          </div>
+          <ContactField
+            kind="email"
+            id="teacher-email"
+            label={isArabic ? 'الإيميل' : 'Email'}
+            value={email}
+            onChange={setEmail}
+            isArabic={isArabic}
+            required
+            readOnly={alreadySignedIn}
+            placeholder="name@example.com"
+            inputClassName="min-h-[44px] bg-slate-50"
+          />
 
           <div>
             <label htmlFor="teacher-password" className="block text-[11px] font-bold text-slate-700 mb-1">

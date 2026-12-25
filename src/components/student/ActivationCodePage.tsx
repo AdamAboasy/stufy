@@ -17,6 +17,8 @@ import {
   Home
 } from 'lucide-react';
 import { GeneratedActivationCode } from '../../types';
+import { ContactField } from '../ui/ContactField';
+import { contactError, emailIssue } from '../../lib/contact';
 
 interface ActivationCodePageProps {
   isArabic: boolean;
@@ -49,6 +51,8 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
   const [studentPassword, setStudentPassword] = useState('');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  /** الإيميل اتأكدنا منه إنه غلط عند الإرسال */
+  const [badContact, setBadContact] = useState(false);
   const [success, setSuccess] = useState<string | null>(null);
   const [redirecting, setRedirecting] = useState(false);
 
@@ -74,8 +78,9 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
         setError(isArabic ? 'اكتب اسمك بالكامل.' : 'Please enter your full name.');
         return;
       }
-      if (!studentEmail.trim().includes('@')) {
-        setError(isArabic ? 'اكتب بريد إلكتروني صحيح.' : 'Please enter a valid email address.');
+      if (emailIssue(studentEmail)) {
+        setBadContact(true);
+        setError(contactError(emailIssue(studentEmail), 'email', isArabic, studentEmail).text);
         return;
       }
       const pwIssue = passwordIssue(studentPassword);
@@ -171,24 +176,22 @@ export const ActivationCodePage: React.FC<ActivationCodePageProps> = ({
                   </div>
                 </div>
 
-                <div>
-                  <label htmlFor="activation-email" className="block text-xs font-semibold text-slate-600 mb-1">
-                    {isArabic ? 'البريد الإلكتروني' : 'Email'}
-                  </label>
-                  <div className="relative">
-                    <input
-                      id="activation-email"
-                      type="email"
-                      autoComplete="email"
-                      inputMode="email"
-                      value={studentEmail}
-                      onChange={(e) => setStudentEmail(e.target.value)}
-                      placeholder="student@example.com"
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-xs pl-9 rtl:pl-3 rtl:pr-9"
-                    />
-                    <Mail aria-hidden="true" className="w-3.5 h-3.5 text-slate-500 absolute top-3 left-3 rtl:left-auto rtl:right-3" />
-                  </div>
-                </div>
+                <ContactField
+                  kind="email"
+                  id="activation-email"
+                  label={isArabic ? 'البريد الإلكتروني' : 'Email'}
+                  value={studentEmail}
+                  onChange={v => {
+                    setStudentEmail(v);
+                    if (badContact) setBadContact(false);
+                  }}
+                  forceError={badContact}
+                  isArabic={isArabic}
+                  autoComplete="email"
+                  placeholder="student@example.com"
+                  inputClassName="bg-slate-50 pl-9 rtl:pl-3 rtl:pr-9"
+                  icon={<Mail aria-hidden="true" className="w-3.5 h-3.5 text-slate-500 absolute top-3 left-3 rtl:left-auto rtl:right-3" />}
+                />
 
                 <div className="sm:col-span-2">
                   <label htmlFor="activation-password" className="block text-xs font-semibold text-slate-600 mb-1">

@@ -21,6 +21,7 @@ import {
   writeBatch
 } from 'firebase/firestore';
 import { auth, db } from './firebase';
+import { isValidEmail } from './contact.ts';
 
 export const TEACHER_INVITES = 'teacherInvites';
 export const TEACHERS = 'teachers';
@@ -68,7 +69,7 @@ export const createTeacherInvite = async (
   createdByName: string
 ): Promise<{ ok: boolean; token?: string; error?: string }> => {
   const clean = email.trim().toLowerCase();
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(clean)) return { ok: false, error: 'invalid-email' };
+  if (!isValidEmail(clean)) return { ok: false, error: 'invalid-email' };
   const token = makeToken();
   const now = new Date();
   const expires = new Date(now.getTime() + INVITE_DAYS * 24 * 60 * 60 * 1000);

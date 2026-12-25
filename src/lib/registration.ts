@@ -1,5 +1,8 @@
 /** معالج التسجيل (٤ خطوات) — منطق نقي بيتختبر */
 import { passwordIssue } from './passwordPolicy.ts';
+import { cleanPhone, isValidEmail, isValidPhone, toLatinDigits } from './contact.ts';
+
+export { toLatinDigits, isValidEmail, isValidPhone };
 
 /**
  * ترتيب الخطوات (آخر تعديل ٢٠/١٢/٢٠٢٦ بطلب آدم):
@@ -30,8 +33,7 @@ export const emptyDraft = (): RegistrationDraft => ({
 });
 
 /** أرقام عربية مشرقية (٠١٢٣) وفارسية (۰۱۲۳) بتتكتب كتير على موبايلات مصر */
-export const toLatinDigits = (v: string): string =>
-  v.replace(/[٠-٩۰-۹]/g, ch => String('٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹'.indexOf(ch) % 10));
+/* (التحويل نفسه بقى في lib/contact عشان مكان واحد لكل الشاشات) */
 
 /**
  * توحيد شكل الكود: حروف كابيتال (معرّف مستند الكود كابيتال)، وأرقام عربية
@@ -42,9 +44,7 @@ export const cleanActivationCode = (v: string): string =>
     .replace(/[\s\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]/g, '')
     .toUpperCase();
 
-export const cleanPhone = (v: string): string => toLatinDigits(v).replace(/[\s-]/g, '');
-export const isValidPhone = (v: string): boolean => /^\+?\d{10,15}$/.test(cleanPhone(v));
-export const isValidEmail = (v: string): boolean => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim());
+export { cleanPhone };
 const hasArabic = (v: string) => /[؀-ۿ]/.test(v);
 const hasLatin = (v: string) => /[A-Za-z]/.test(v);
 

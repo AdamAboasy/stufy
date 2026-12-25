@@ -1,4 +1,5 @@
 // نص إيميل «تسجيل جديد» — بيتبني على الخادم من حقول متنظّفة (نص عادي، مفيش HTML)
+import { isValidEmail, isValidPhone } from '../../src/lib/contact.ts';
 
 const clip = (v: unknown, n = 200): string =>
   String(v ?? '').replace(/[\u0000-\u001f\u007f]/g, ' ').trim().slice(0, n);
@@ -40,7 +41,9 @@ export const sanitizeRegistration = (raw: unknown): RegistrationFields | null =>
     months: Number(input.months) || 0,
     price: Number(input.price) || 0
   };
-  if (!clean.nameAr || !clean.nameEn || !clean.email.includes('@') || !/^\+?\d{10,15}$/.test(clean.phone)) return null;
+  // الإيميل والتليفون لازم يكونوا مظبوطين فعلاً (نفس قاعدة الشاشات)
+  if (!clean.nameAr || !clean.nameEn) return null;
+  if (!isValidEmail(clean.email) || !isValidPhone(clean.phone)) return null;
   if (!Number.isFinite(clean.hours) || clean.hours < 1 || clean.hours > 10) return null;
   if (!plan) return null;
   return { ...clean, plan };

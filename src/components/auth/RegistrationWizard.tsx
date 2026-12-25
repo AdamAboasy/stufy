@@ -8,6 +8,8 @@ import { formatHours, hoursHint, STUDY_HOUR_OPTIONS } from '../../lib/studyHours
 import { monthLabel, priceFor } from '../../lib/pricing';
 import { PLAN_CATALOG, planDisplayName } from '../../lib/plans';
 import { ERROR_TEXT, cleanActivationCode, cleanPhone, emptyDraft, firstStepError, parseRegStep, type RegStep, type RegistrationDraft } from '../../lib/registration';
+import { ContactField } from '../ui/ContactField';
+import { contactError, emailIssue, phoneIssue } from '../../lib/contact';
 import { track } from '../../lib/analytics';
 import { setWizardOpen } from '../../lib/uiFlags';
 import { passwordIssue } from '../../lib/passwordPolicy';
@@ -95,6 +97,8 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
   const [d, setD] = useState<RegistrationDraft>(() => ({ ...emptyDraft(), ...(saved.d || {}), password: '', password2: '' }));
   const [path, setPath] = useState<PathDraft>(() => saved.path || {});
   const [error, setError] = useState<string | null>(null);
+  /** خانة (إيميل/تليفون) اتأكدنا منها إنها غلط — الخطأ يظهر على طول */
+  const [badContact, setBadContact] = useState<'email' | 'phone' | null>(null);
   const [busy, setBusy] = useState(false);
   const [showPw, setShowPw] = useState(false);
   /** الكود اللي الطالب كتبه اترفض ⇒ نعرض له زر «كمّل من غير كود» */
@@ -104,6 +108,7 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
   /** كل رسالة خطأ بقت تمر من هنا، فالقياس ما بيفوتش حالة */
   const fail = (message: string, kind: string) => {
     setError(message);
+    if (kind === 'email' || kind === 'phone') setBadContact(kind);
     void track('signup_error', { step, kind });
   };
 
@@ -243,6 +248,15 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
     }
     const e = firstStepError(step, d);
     if (e) {
+      // الإيميل/التليفون: نوريه سبب الرفض بالظبط (غلط نطاق؟ رقم ناقص؟)
+      if (e === 'phone') {
+        fail(contactError(phoneIssue(d.phone), 'phone', isArabic, d.phone).text, e);
+        return;
+      }
+      if (e === 'email') {
+        fail(contactError(emailIssue(d.email), 'email', isArabic, d.email).text, e);
+        return;
+      }
       fail(isArabic ? ERROR_TEXT[e].ar : ERROR_TEXT[e].en, e);
       return;
     }
@@ -404,20 +418,38 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
               ))}
             </div>
           </div>
-          <div>
-            <label htmlFor="reg-phone" className="block text-xs font-semibold text-slate-600 mb-1">{isArabic ? 'رقم التليفون' : 'Phone number'}</label>
-            <div className="relative">
-              <input id="reg-phone" type="tel" inputMode="tel" autoComplete="tel" dir="ltr" value={d.phone} onChange={e => set({ phone: e.target.value })} placeholder="01012345678" className={`${INPUT} font-mono pl-10 rtl:pl-4 rtl:pr-10`} />
-              <Phone aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />
-            </div>
-          </div>
-          <div>
-            <label htmlFor="reg-email" className="block text-xs font-semibold text-slate-600 mb-1">{isArabic ? 'البريد الإلكتروني' : 'Email'}</label>
-            <div className="relative">
-              <input id="reg-email" type="email" inputMode="email" autoComplete="email" dir="ltr" value={d.email} onChange={e => set({ email: e.target.value })} placeholder="name@example.com" className={`${INPUT} pl-10 rtl:pl-4 rtl:pr-10`} />
-              <Mail aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />
-            </div>
-          </div>
+          <ContactField
+            kind="phone"
+            id="reg-phone"
+            label={isArabic ? 'رقم التليفون' : 'Phone number'}
+            value={d.phone}
+            onChange={v => {
+              set({ phone: v });
+              if (badContact === 'phone') setBadContact(null);
+            }}
+            forceError={badContact === 'phone'}
+            isArabic={isArabic}
+            autoComplete="tel"
+            placeholder="01012345678"
+            inputClassName="bg-slate-50/90 font-mono"
+            icon={<Phone aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />}
+          />
+          <ContactField
+            kind="email"
+            id="reg-email"
+            label={isArabic ? 'البريد الإلكتروني' : 'Email'}
+            value={d.email}
+            onChange={v => {
+              set({ email: v });
+              if (badContact === 'email') setBadContact(null);
+            }}
+            forceError={badContact === 'email'}
+            isArabic={isArabic}
+            autoComplete="email"
+            placeholder="name@example.com"
+            inputClassName="bg-slate-50/90"
+            icon={<Mail aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />}
+          />
           <div>
             <label htmlFor="reg-pw" className="block text-xs font-semibold text-slate-600 mb-1">{isArabic ? 'كلمة المرور (للدخول بيها بعدين)' : 'Password (to sign in later)'}</label>
             <div className="relative">

@@ -12,7 +12,8 @@
  * الأمر تبقى تمثيل. الكود هو التصريح، وكلمة المرور ملك ولي الأمر وحده.
  */
 import { effectivePlan } from './plans.ts';
-import { toLatinDigits } from './registration.ts';
+import { cleanPhone, toLatinDigits } from './contact.ts';
+import { isValidEmail, isValidPhone } from './contact.ts';
 import type { Student, StudentParentInvite, SubscriptionPlan } from '../types/index.ts';
 
 /** الباقة اللي فيها متابعة ولي الأمر */
@@ -47,13 +48,10 @@ export type ParentError = ParentField | null;
 const ARABIC = /[\u0600-\u06FF]/;
 const LATIN = /[A-Za-z]/;
 
-export const cleanPhone = (v: string): string =>
-  v
-    .replace(/[٠-٩۰-۹]/g, ch => String('٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹'.indexOf(ch) % 10))
-    .replace(/[\s-]/g, '');
-/** نفس قاعدة التسجيل: ١٠ لـ ١٥ رقم، بعلامة + اختيارية */
-export const isValidPhone = (v: string): boolean => /^\+?\d{10,15}$/.test(cleanPhone(v));
-export const isValidEmail = (v: string): boolean => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim());
+export { cleanPhone };
+/* التحقق نفسه بقى في lib/contact (أقوى: شكل الإيميل + أخطاء النطاق
+   الشائعة + أرقام مصر/دولية) — بنصدّره هنا عشان التوافق مع الشاشات */
+export { isValidEmail, isValidPhone };
 
 /** الاسم لازم يكون مكتوب بالحروف اللي طالبها: عربي في خانة العربي، لاتيني في الإنجليزية */
 export const isArabicName = (v: string): boolean => ARABIC.test(v) && !LATIN.test(v);

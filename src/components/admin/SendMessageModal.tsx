@@ -345,7 +345,7 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
                     resetStatus();
                   }}
                   aria-pressed={active === 'student'}
-                  className={`px-3 py-1.5 text-[11px] font-bold transition-colors ${
+                  className={`min-h-[44px] px-3 text-xs font-bold transition-colors ${
                     active === 'student'
                       ? 'bg-brand-blue text-white'
                       : 'bg-white text-slate-600 hover:bg-slate-50'
@@ -360,7 +360,7 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
                     resetStatus();
                   }}
                   aria-pressed={active === 'parent'}
-                  className={`px-3 py-1.5 text-[11px] font-bold transition-colors ${
+                  className={`min-h-[44px] px-3 text-xs font-bold transition-colors ${
                     active === 'parent'
                       ? 'bg-brand-blue text-white'
                       : 'bg-white text-slate-600 hover:bg-slate-50'
@@ -385,7 +385,7 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
                     type="button"
                     onClick={() => pickGender('male')}
                     aria-pressed={gender === 'male'}
-                    className={`px-2.5 py-1.5 text-[11px] font-bold transition-colors ${
+                    className={`min-h-[44px] px-3 text-xs font-bold transition-colors ${
                       gender === 'male'
                         ? 'bg-brand-blue text-white'
                         : 'bg-white text-slate-600 hover:bg-slate-50'
@@ -397,7 +397,7 @@ export const SendMessageModal: React.FC<SendMessageModalProps> = ({
                     type="button"
                     onClick={() => pickGender('female')}
                     aria-pressed={gender === 'female'}
-                    className={`px-2.5 py-1.5 text-[11px] font-bold transition-colors ${
+                    className={`min-h-[44px] px-3 text-xs font-bold transition-colors ${
                       gender === 'female'
                         ? 'bg-brand-blue text-white'
                         : 'bg-white text-slate-600 hover:bg-slate-50'

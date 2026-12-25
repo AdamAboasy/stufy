@@ -4,6 +4,8 @@ import { ShieldCheck } from 'lucide-react';
 import { auth } from '../../lib/firebase';
 import { Logo } from '../brand/Logo';
 import { getAdminInvite, redeemAdminInvite } from '../../lib/invites';
+import { ContactField } from '../ui/ContactField';
+import { contactError, emailIssue } from '../../lib/contact';
 
 interface AdminInviteAcceptProps {
   token: string;
@@ -28,6 +30,12 @@ export const AdminInviteAccept: React.FC<AdminInviteAcceptProps> = ({ token, isA
     e.preventDefault();
     setError(null);
     const clean = email.trim().toLowerCase();
+    if (emailIssue(clean)) {
+      return fail(
+        contactError(emailIssue(clean), 'email', isArabic, clean).text,
+        contactError(emailIssue(clean), 'email', false, clean).text
+      );
+    }
     if (password.length < 6) return fail('كلمة المرور لازم ٦ حروف على الأقل.', 'The password needs at least 6 characters.');
     if (password !== confirm) return fail('كلمة المرور مش زي تأكيدها.', 'The two passwords do not match.');
 
@@ -92,21 +100,17 @@ export const AdminInviteAccept: React.FC<AdminInviteAcceptProps> = ({ token, isA
         </div>
 
         <form onSubmit={submit} className="space-y-3">
-          <div>
-            <label htmlFor="invite-email" className="block text-[11px] font-bold text-slate-700 mb-1">
-              {isArabic ? 'الإيميل' : 'Email'}
-            </label>
-            <input
-              id="invite-email"
-              type="email"
-              dir="ltr"
-              required
-              value={email}
-              onChange={e => setEmail(e.target.value)}
-              className="w-full min-h-[44px] rounded-xl border border-slate-200 bg-slate-50 px-3 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
-              placeholder="name@example.com"
-            />
-          </div>
+          <ContactField
+            kind="email"
+            id="invite-email"
+            label={isArabic ? 'الإيميل' : 'Email'}
+            value={email}
+            onChange={setEmail}
+            isArabic={isArabic}
+            required
+            placeholder="name@example.com"
+            inputClassName="min-h-[44px] bg-slate-50"
+          />
           <div>
             <label htmlFor="invite-password" className="block text-[11px] font-bold text-slate-700 mb-1">
               {isArabic ? 'كلمة المرور' : 'Password'}

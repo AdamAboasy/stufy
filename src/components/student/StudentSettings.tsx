@@ -16,6 +16,8 @@ import {
   type PathDraft
 } from '../../data/academicPath';
 import { PathQuestions } from './PathQuestions';
+import { ContactField } from '../ui/ContactField';
+import { contactError, cleanPhone, emailIssue, phoneIssue } from '../../lib/contact';
 import { ReminderSettings } from './ReminderSettings';
 import { ACADEMIC_STAGES } from '../../data/academicStages';
 import {
@@ -86,6 +88,8 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
   const [avatarUrl, setAvatarUrl] = useState(student.avatarUrl);
   const [saved, setSaved] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  /** خانة (إيميل/تليفون) اتأكدنا منها إنها غلط عند الحفظ */
+  const [badContact, setBadContact] = useState<'email' | 'phone' | null>(null);
 
   /* ---------- المسار الدراسي (أسئلة الصفحة) ---------- */
   const [path, setPath] = useState<PathDraft>(() =>
@@ -122,8 +126,14 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
       setError(isArabic ? 'الاسم لا يمكن أن يكون فارغاً.' : 'Name cannot be empty.');
       return;
     }
-    if (!email.includes('@')) {
-      setError(isArabic ? 'البريد الإلكتروني غير صحيح.' : 'Please enter a valid email.');
+    if (emailIssue(email)) {
+      setBadContact('email');
+      setError(contactError(emailIssue(email), 'email', isArabic, email).text);
+      return;
+    }
+    if (phoneNumber.trim() && phoneIssue(phoneNumber)) {
+      setBadContact('phone');
+      setError(contactError(phoneIssue(phoneNumber), 'phone', isArabic, phoneNumber).text);
       return;
     }
 
@@ -156,7 +166,7 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
       fullNameAr: fullName.trim(),
       fullName: student.fullName === student.fullNameAr ? fullName.trim() : student.fullName,
       email: email.trim(),
-      phoneNumber: phoneNumber.trim(),
+      phoneNumber: cleanPhone(phoneNumber),
       gender,
       avatarUrl,
       academicYear: stage?.labelEn || student.academicYear,
@@ -281,44 +291,38 @@ export const StudentSettings: React.FC<StudentSettingsProps> = ({
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <div>
-              <label htmlFor="settings-email" className="block text-xs font-semibold text-slate-600 mb-1.5">
-                {isArabic ? 'البريد الإلكتروني' : 'Email'}
-              </label>
-              <div className="relative">
-                <Mail aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3.5 left-3.5 rtl:left-auto rtl:right-3.5" />
-                <input
-                  id="settings-email"
-                  type="email"
-                  autoComplete="email"
-                  inputMode="email"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  className="w-full px-4 py-3 rounded-xl bg-surface border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-sm pl-10 rtl:pl-4 rtl:pr-10"
-                  dir="ltr"
-                />
-              </div>
-            </div>
+            <ContactField
+              kind="email"
+              id="settings-email"
+              label={isArabic ? 'البريد الإلكتروني' : 'Email'}
+              value={email}
+              onChange={v => {
+                setEmail(v);
+                if (badContact === 'email') setBadContact(null);
+              }}
+              forceError={badContact === 'email'}
+              isArabic={isArabic}
+              autoComplete="email"
+              inputClassName="py-3"
+              icon={<Mail aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3.5 left-3.5 rtl:left-auto rtl:right-3.5" />}
+            />
 
-            <div>
-              <label htmlFor="settings-phone" className="block text-xs font-semibold text-slate-600 mb-1.5">
-                {isArabic ? 'رقم التليفون' : 'Phone number'}
-              </label>
-              <div className="relative">
-                <Phone aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3.5 left-3.5 rtl:left-auto rtl:right-3.5" />
-                <input
-                  id="settings-phone"
-                  type="tel"
-                  autoComplete="tel"
-                  inputMode="tel"
-                  value={phoneNumber}
-                  onChange={(e) => setPhoneNumber(e.target.value)}
-                  placeholder="01xxxxxxxxx"
-                  className="w-full px-4 py-3 rounded-xl bg-surface border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-sm pl-10 rtl:pl-4 rtl:pr-10 font-mono"
-                  dir="ltr"
-                />
-              </div>
-            </div>
+            <ContactField
+              kind="phone"
+              id="settings-phone"
+              label={isArabic ? 'رقم التليفون' : 'Phone number'}
+              value={phoneNumber}
+              onChange={v => {
+                setPhoneNumber(v);
+                if (badContact === 'phone') setBadContact(null);
+              }}
+              forceError={badContact === 'phone'}
+              isArabic={isArabic}
+              autoComplete="tel"
+              placeholder="01xxxxxxxxx"
+              inputClassName="py-3 font-mono"
+              icon={<Phone aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3.5 left-3.5 rtl:left-auto rtl:right-3.5" />}
+            />
           </div>
 
           <div>

@@ -63,7 +63,7 @@ import { clampDailyHours } from './lib/studyHours';
 import { currentDeviceInfo } from './lib/device';
 import { wipeAllAppData } from './lib/wipeService';
 import { DAY_MS, TRIAL_DAYS, codeExpiry, codeStatusIssue, planDisplayName } from './lib/plans';
-import { cleanActivationCode } from './lib/registration';
+import { cleanActivationCode, cleanPhone } from './lib/registration';
 import { parseStudentDeepLink, stripStudentDeepLinkParam, type StudentDeepLink } from './lib/deepLinks';
 import { verifyCaptcha, captchaFailedMessage } from './lib/recaptcha';
 import { createParentInvite, subscribeParentAccount } from './lib/parentsService';
@@ -685,7 +685,7 @@ export const App: React.FC = () => {
       fullName: data.fullName,
       fullNameAr: data.fullName,
       email: data.email.trim().toLowerCase(),
-      phoneNumber: data.phoneNumber?.trim() || '',
+      phoneNumber: cleanPhone(data.phoneNumber || ''),
       guardianPhoneNumber: '',
       nationalId: '',
       gender: data.gender || 'male',

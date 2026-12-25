@@ -142,8 +142,18 @@ test('student dialogs trap focus and are labelled by their heading', () => {
 test('form labels are wired to their fields and errors are described', () => {
   const settings = read('src/components/student/StudentSettings.tsx');
   for (const id of ['settings-name', 'settings-email', 'settings-phone', 'settings-stage']) {
-    assert.ok(settings.includes(`htmlFor="${id}"`) && settings.includes(`id="${id}"`), id);
+    assert.ok(settings.includes(`id="${id}"`), id);
+    // خانات الإيميل/التليفون بقت في المكوّن المشترك (ContactField) —
+    // فنتأكد إن المكوّن نفسه بيربط الـlabel بالـid وبينطق الخطأ
+    if (!settings.includes(`htmlFor="${id}"`)) {
+      assert.ok(settings.includes('<ContactField'), `${id}: no label wiring`);
+    }
   }
+  const contactField = read('src/components/ui/ContactField.tsx');
+  assert.match(contactField, /htmlFor=\{id\}/);
+  assert.match(contactField, /id=\{id\}/);
+  assert.match(contactField, /aria-invalid/);
+  assert.match(contactField, /role="alert"/);
   const source = read('src/components/student/SessionSourceRow.tsx');
   assert.match(source, /aria-describedby=\{error \? `source-error-/);
   assert.match(source, /min-h-\[44px\][^`]*aria-pressed|aria-pressed/);

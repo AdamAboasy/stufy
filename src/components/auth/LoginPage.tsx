@@ -24,6 +24,8 @@ const RegistrationWizard = React.lazy(() =>
   import('./RegistrationWizard').then(m => ({ default: m.RegistrationWizard }))
 );
 import { verifyCaptcha, captchaFailedMessage, preloadCaptcha } from '../../lib/recaptcha';
+import { ContactField } from '../ui/ContactField';
+import { contactError, emailIssue, phoneIssue } from '../../lib/contact';
 import { 
   Lock, 
   Mail, 
@@ -116,6 +118,8 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   
   const [loading, setLoading] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  /** خانة اتأكدنا منها إن she's غلط عند الإرسال — بتتعلّم بالخطأ على طول */
+  const [badContact, setBadContact] = useState<'email' | 'phone' | null>(null);
   const [successMessage, setSuccessMessage] = useState<string | null>(null);
   
   // Forgot Password Modal
@@ -151,7 +155,12 @@ export const LoginPage: React.FC<LoginPageProps> = ({
 
       // CASE 1: ADMIN LOGIN (Firebase Auth — مفيش كلمة سر في الكود)
       if (role === 'SUPER_ADMIN') {
-        if (!cleanEmail.includes('@') || password.length < 6) {
+        if (emailIssue(cleanEmail)) {
+          setBadContact('email');
+          setErrorMessage(contactError(emailIssue(cleanEmail), 'email', isArabic, cleanEmail).text);
+          return;
+        }
+        if (password.length < 6) {
           setErrorMessage(
             isArabic ? 'أدخل بريدك الإلكتروني وكلمة المرور (٦ أحرف على الأقل).' : 'Enter your email and password (6+ characters).'
           );
@@ -184,8 +193,11 @@ export const LoginPage: React.FC<LoginPageProps> = ({
           return;
         }
 
-        if (!cleanEmail || !cleanEmail.includes('@')) {
-          setErrorMessage(isArabic ? 'يرجى إدخال بريد إلكتروني صحيح.' : 'Please enter a valid email address.');
+        if (emailIssue(cleanEmail)) {
+          setBadContact('email');
+          setErrorMessage(
+            contactError(emailIssue(cleanEmail), 'email', isArabic, cleanEmail).text
+          );
           return;
         }
 
@@ -220,11 +232,10 @@ export const LoginPage: React.FC<LoginPageProps> = ({
         }
 
         const cleanPhone = phoneNumber.replace(/[\s-]/g, '');
-        if (!/^\+?\d{10,15}$/.test(cleanPhone)) {
+        if (phoneIssue(cleanPhone)) {
+          setBadContact('phone');
           setErrorMessage(
-            isArabic
-              ? 'يرجى إدخال رقم تليفون صحيح (مثال: 01012345678).'
-              : 'Please enter a valid phone number (e.g. 01012345678).'
+            contactError(phoneIssue(cleanPhone), 'phone', isArabic, cleanPhone).text
           );
           return;
         }
@@ -285,6 +296,14 @@ export const LoginPage: React.FC<LoginPageProps> = ({
 
   const handleForgotSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    // الإيميل لازم يبقى مظبوط قبل ما نبعث رابط الاستعادة
+    if (emailIssue(forgotEmail)) {
+      setBadContact('email');
+      setErrorMessage(
+        contactError(emailIssue(forgotEmail), 'email', isArabic, forgotEmail).text
+      );
+      return;
+    }
     if (onAdminPasswordReset) {
       const result = await onAdminPasswordReset(forgotEmail);
       if (!result.success) {
@@ -632,50 +651,47 @@ export const LoginPage: React.FC<LoginPageProps> = ({
 
             {/* Field: Phone (Register Mode Only) */}
             {role === 'STUDENT' && studentAuthMode === 'register' && (
-              <div>
-                <label htmlFor="reg-phone" className="block text-xs font-semibold text-slate-600 mb-1">
-                  {isArabic ? 'رقم التليفون' : 'Phone Number'}
-                </label>
-                <div className="relative">
-                  <input
-                    id="reg-phone"
-                    type="tel"
-                    inputMode="tel"
-                    autoComplete="tel"
-                    required
-                    value={phoneNumber}
-                    onChange={(e) => setPhoneNumber(e.target.value)}
-                    placeholder="01012345678"
-                    className="w-full px-4 py-2.5 rounded-xl bg-slate-50/90 border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-xs pl-10 rtl:pl-4 rtl:pr-10 font-mono"
-                    dir="ltr"
-                  />
-                  <Phone aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />
-                </div>
-              </div>
+              <ContactField
+                kind="phone"
+                id="reg-phone"
+                label={isArabic ? 'رقم التليفون' : 'Phone Number'}
+                value={phoneNumber}
+                onChange={v => {
+                  setPhoneNumber(v);
+                  if (badContact === 'phone') setBadContact(null);
+                }}
+                forceError={badContact === 'phone'}
+                isArabic={isArabic}
+                autoComplete="tel"
+                required
+                placeholder="01012345678"
+                inputClassName="bg-slate-50/90 font-mono"
+                icon={<Phone aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />}
+              />
             )}
 
             {/* Field 2: Email */}
-            <div>
-              <label htmlFor="auth-email" className="block text-xs font-semibold text-slate-600 mb-1">
-                {role === 'SUPER_ADMIN' 
+            <ContactField
+              kind="email"
+              id="auth-email"
+              label={
+                role === 'SUPER_ADMIN'
                   ? (isArabic ? 'البريد الإلكتروني المعتمد للمشرف' : 'Authorized Admin Email')
-                  : (isArabic ? 'البريد الإلكتروني للطالب' : 'Student Email Address')}
-              </label>
-              <div className="relative">
-                <input
-                  id="auth-email"
-                  type="email"
-                  inputMode="email"
-                  autoComplete="email"
-                  required
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  placeholder="name@example.com"
-                  className="w-full px-4 py-2.5 rounded-xl bg-slate-50/90 border border-slate-300 focus:border-brand-blue-dark text-slate-900 text-xs pl-10 rtl:pl-4 rtl:pr-10"
-                />
-                <Mail aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />
-              </div>
-            </div>
+                  : (isArabic ? 'البريد الإلكتروني للطالب' : 'Student Email Address')
+              }
+              value={email}
+              onChange={v => {
+                setEmail(v);
+                if (badContact === 'email') setBadContact(null);
+              }}
+              forceError={badContact === 'email'}
+              isArabic={isArabic}
+              autoComplete="email"
+              required
+              placeholder="name@example.com"
+              inputClassName="bg-slate-50/90"
+              icon={<Mail aria-hidden="true" className="w-4 h-4 text-slate-500 absolute top-3 left-3.5 rtl:left-auto rtl:right-3.5" />}
+            />
 
             {/* Field 3: Password */}
             <div>
@@ -859,19 +875,20 @@ export const LoginPage: React.FC<LoginPageProps> = ({
             </p>
 
             <form onSubmit={handleForgotSubmit} className="space-y-3">
-              <label htmlFor="forgot-email" className="block text-xs font-semibold text-slate-600">
-                {isArabic ? 'البريد الإلكتروني' : 'Email'}
-              </label>
-              <input
+              <ContactField
+                kind="email"
                 id="forgot-email"
-                type="email"
-                autoComplete="email"
-                inputMode="email"
-                required
+                label={isArabic ? 'البريد الإلكتروني' : 'Email'}
                 value={forgotEmail}
-                onChange={(e) => setForgotEmail(e.target.value)}
+                onChange={v => {
+                  setForgotEmail(v);
+                  if (badContact === 'email') setBadContact(null);
+                }}
+                forceError={badContact === 'email'}
+                isArabic={isArabic}
+                autoComplete="email"
+                required
                 placeholder="name@example.com"
-                className="w-full px-4 py-2.5 rounded-xl bg-surface border border-slate-300 text-slate-900 text-xs"
               />
               {forgotSent ? (
                 <div role="status" className="p-3 rounded-xl bg-emerald-50 text-emerald-700 text-xs flex items-center gap-2">

@@ -62,7 +62,7 @@ export const ParentVerifyEmailPage: React.FC<Props> = ({ email, isArabic, onVeri
         <button
           type="button"
           onClick={onLogout}
-          className="inline-flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-50 hover:bg-slate-200 text-slate-600 border border-slate-300/60"
+          className="inline-flex min-h-[44px] items-center gap-2 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-50 hover:bg-slate-200 text-slate-600 border border-slate-300/60"
         >
           <LogOut aria-hidden="true" className="w-3.5 h-3.5" />
           <span>{isArabic ? 'خروج' : 'Sign out'}</span>
