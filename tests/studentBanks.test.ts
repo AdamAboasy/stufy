@@ -36,20 +36,22 @@ const subjects = (list: BankMeta[]): string[] => list.map(bank => partsOf(bank.b
  * الاختبارات دي بتفشل على الكود القديم، لأن القديم ما كانش فيه فلتر مواد خالص.
  */
 
-test('تالتة عام علمي: بنوك مواده بس — ٦ بنوك / ١٢,٦٠٩ سؤال، مش ٢٥ / ٢٠,١٥٤', () => {
+test('تالتة عام علمي: بنوك مواده بس — ٨ بنوك / ١٢,٨٧٧ سؤال، مش ٢٥ / ٢٠,١٥٤', () => {
   const picked = banksForStudent(banks, {
     stageId: 'sec-3',
     system: 'general',
     subjectIds: ['arabic', 'english', 'biology', 'chemistry', 'physics', 'geology']
   });
-  assert.equal(picked.length, 6);
+  // ٨ مش ٦: جنب بنك الوزارة بقى فيه بنكين خارجيين ظاهرين — كيان للعربي
+  // (بلاغة) والتفوق للفيزياء (٢٤/١٢).
+  assert.equal(picked.length, 8);
   assert.equal(total(picked), fileTotal(picked));
 
   // اللي كان بيحصل قبل الإصلاح: المرحلة كلها بكل نسخها اللغوية
-  // ١٦ مش ١٩: تالتة عام فيها ٣ بنوك لغة تانية (english/german/italian)، والطالب
+  // ١٨ مش ٢٥: تالتة عام فيها ٣ بنوك لغة تانية (english/german/italian)، والطالب
   // اللي ماختارش لغة تانية ما بيشوفهاش (٢٤/١٢).
   const stageOnly = banksForStudent(banks, { stageId: 'sec-3', system: 'general' });
-  assert.equal(stageOnly.length, 16);
+  assert.equal(stageOnly.length, 18);
   assert.equal(total(stageOnly), fileTotal(stageOnly));
 
   assert.deepEqual([...new Set(subjects(picked))].sort(), ['arabic', 'biology', 'chemistry', 'english', 'physics']);
@@ -64,7 +66,7 @@ test('رياضة تالتة: اختيار «math» يطلع math-pure بس، م�
     system: 'general',
     subjectIds: ['arabic', 'english', 'math', 'chemistry', 'physics']
   });
-  assert.equal(picked.length, 6);
+  assert.equal(picked.length, 8);
   assert.equal(total(picked), fileTotal(picked));
   assert.deepEqual([...new Set(subjects(picked))].sort(), ['arabic', 'chemistry', 'english', 'math-pure', 'physics']);
   assert.ok(!subjects(picked).includes('math-applied'));
@@ -93,21 +95,22 @@ test('المادة المختارة بتظهر بنسخة لغتها: طالب �
 
 test('مادة في المنهج ومالهاش بنك مش بتفضّي القايمة ولا بتوسّعها', () => {
   assert.equal(banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: ['geology'] }).length, 0);
+  // عربي + بنكه الخارجي (كيان — البلاغة): المادة الواحدة ليها أكتر من بنك
   const withArabic = banksForStudent(banks, { stageId: 'sec-3', system: 'general', subjectIds: ['geology', 'arabic'] });
-  assert.equal(withArabic.length, 1);
+  assert.equal(withArabic.length, 2);
   assert.equal(total(withArabic), fileTotal(withArabic));
-  // إنجليزي تالتة: مفيش بنك إنجليزي للمرحلة، فبيفضل العربي بس
+  // إنجليزي تالتة: مفيش بنك إنجليزي للمرحلة، فبيفضل العربي وبنكه الخارجي + إنجليزي
   const englishToo = banksForStudent(banks, {
     stageId: 'sec-3',
     system: 'general',
     subjectIds: ['english', 'arabic']
   });
-  assert.equal(englishToo.length, 2);
+  assert.equal(englishToo.length, 3);
 });
 
-test('subjectIds فاضية = نفس سلوك المسار القديم بالظبط (١٩,٨٤٦ و١٨,٥٣٤)', () => {
+test('subjectIds فاضية = نفس سلوك المسار القديم بالظبط (٢٠,٠٣٧ و١٨,٧٢٦)', () => {
   const noSubjects = banksForStudent(banks, { stageId: 'sec-3', system: 'general', secondLanguage: 'english' });
-  assert.equal(noSubjects.length, 17);
+  assert.equal(noSubjects.length, 19);
   assert.equal(total(noSubjects), fileTotal(noSubjects));
 
   const islamic = banksForStudent(banks, {
@@ -116,7 +119,7 @@ test('subjectIds فاضية = نفس سلوك المسار القديم بالظ
     secondLanguage: 'english',
     religiousEducation: 'islamic'
   });
-  assert.equal(islamic.length, 16);
+  assert.equal(islamic.length, 18);
   assert.equal(total(islamic), fileTotal(islamic));
 });
 
@@ -243,7 +246,7 @@ test('لغة الكتاب: طالب عربي بيشوف نسخة عربي واح
   const arabic = banksForStudent(banks, { ...base, languageTrack: 'arabic' });
   const biology = arabic.filter(bank => partsOf(bank.bookKey).subject === 'biology');
   assert.deepEqual(biology.map(bank => bank.bookKey), ['g|sec-3|biology|ar']);
-  assert.equal(arabic.length, 6);
+  assert.equal(arabic.length, 8);
   assert.equal(total(arabic), fileTotal(arabic));
 
 });
@@ -267,7 +270,7 @@ test('لغة الكتاب: الحساب القديم اللي مالوش لغة 
     system: 'general',
     subjectIds: ['arabic', 'english', 'biology', 'chemistry', 'physics', 'geology']
   });
-  assert.equal(noLanguage.length, 6);
+  assert.equal(noLanguage.length, 8);
   assert.equal(total(noLanguage), fileTotal(noLanguage));
   assert.deepEqual(
     noLanguage.filter(bank => partsOf(bank.bookKey).subject === 'biology').map(bank => bank.bookKey),
@@ -311,14 +314,14 @@ test('لغة الدراسة المسجّلة لطالب «لغات»: إنجلي
     en.filter(bank => partsOf(bank.bookKey).subject === 'biology').map(bank => bank.bookKey),
     ['g|sec-3|biology|en']
   );
-  assert.equal(en.length, 6);
+  assert.equal(en.length, 8);
 
   const fr = banksForStudent(banks, { ...base, studyLanguage: 'french' });
   assert.deepEqual(
     fr.filter(bank => partsOf(bank.bookKey).subject === 'biology').map(bank => bank.bookKey),
     ['g|sec-3|biology|fr']
   );
-  assert.equal(fr.length, 6);
+  assert.equal(fr.length, 8);
 });
 
 test('لغة الدراسة بتغلب لغة المسار: طالب «لغات» فرنساوي مش بيشوف الإنجليزي', () => {

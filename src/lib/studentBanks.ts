@@ -254,6 +254,13 @@ export const banksForStudent = (banks: BankMeta[], filter: StudentBankFilter): B
   // و«مفيش فلتر» كانت بتخلّي الطالب يشوف بنوك النظامين مع بعض.
   const system = filter.system ?? 'general';
 
+  // مفتاح بتلات أجزاء (`ext|<كتاب>|<مادة>` زي `ext|kyan-nahw|nahw`) الجزء التاني
+  // فيه اسم الكتاب مش مرحلة، فبيسقط من الفلتر ده ومش بيظهر لحد. بنوك الكتب
+  // الخارجية اللي بتظهر اسمها `<نظام>|<مرحلة>|<مادة>|ext-<الكتاب>`
+  // (`g|sec-3|arabic|ext-kayan-balagha`، `g|sec-3|physics|ext-tafawwoq`).
+  // `ext|kyan-nahw|nahw` سايب كده بقصد (٢٤/١٢): ٢,٠٠٦ من أسئلته الـ٢,١٢٩
+  // موجودين أصلاً جوّه `g|sec-3|arabic|ar`، فظهوره كبنك تاني بيوري الطالب نفس
+  // السؤال مرتين. مصيره (يتشال ولا يتدمج) قرار آدم.
   let picked = stageId ? banks.filter(bank => partsOf(bank.bookKey).stage === stageId) : banks;
 
   picked = picked.filter(bank => {
