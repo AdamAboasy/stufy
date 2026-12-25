@@ -314,14 +314,43 @@ test('لغة الدراسة المسجّلة لطالب «لغات»: إنجلي
     en.filter(bank => partsOf(bank.bookKey).subject === 'biology').map(bank => bank.bookKey),
     ['g|sec-3|biology|en']
   );
-  assert.equal(en.length, 11);
+  // ٨ مش ١١: بنك الفيزياء العربي (`ext|sec-3|physics|khabir`)، وكيمياء `ext`،
+  // وتفوق الفيزياء (`ext-tafawwoq`) كانوا بيعدّوا للطالب الإنجليزي لأن الجزء
+  // الرابع بتاعهم مش لغة فكانوا بيتخطوا التجميع. اتصلح ٢٥/١٢.
+  assert.equal(en.length, 8);
 
   const fr = banksForStudent(banks, { ...base, studyLanguage: 'french' });
   assert.deepEqual(
     fr.filter(bank => partsOf(bank.bookKey).subject === 'biology').map(bank => bank.bookKey),
     ['g|sec-3|biology|fr']
   );
-  assert.equal(fr.length, 11);
+  assert.equal(fr.length, 8);
+});
+
+/**
+ * آدم ٢٥/١٢: «في أسئلة عربي موجودة في الإنجليزي». السبب: أي بنك الجزء الرابع
+ * بتاعه مش لغة (`ext`، `khabir`، `ext-tafawwoq`، `any`) كان بيتخطى التجميع
+ * كله فيعدّي لكل الطلاب. دلوقتي لغته بتتقرا من المادة (عربي افتراضيًا)، فطالب
+ * إنجليزي أو فرنساوي مابيشوفش بنك محتواه عربي في مادة ليها نسخة بلغته.
+ */
+test('طالب إنجليزي/فرنساوي مش بيشوف بنك محتواه عربي في مادة ليها نسخة بلغته', () => {
+  const en = banksForStudent(banks, { stageId: 'sec-3', system: 'general', languageTrack: 'languages', studyLanguage: 'english' }).map(bank => bank.bookKey);
+  assert.ok(!en.includes('ext|sec-3|physics|khabir'), 'فيزياء الخبير العربي ظهرت لطالب إنجليزي');
+  assert.ok(!en.includes('g|sec-3|chemistry|ext'), 'كيمياء ext العربي ظهرت لطالب إنجليزي');
+  assert.ok(!en.includes('g|sec-3|physics|ext-tafawwoq'), 'تفوق الفيزياء العربي ظهر لطالب إنجليزي');
+  assert.ok(en.includes('g|sec-3|physics|en'));
+
+  // وطالب عربي لسه شايفهم — الإصلاح شال العربي من الإنجليزي، مش من العربي.
+  const ar = banksForStudent(banks, { stageId: 'sec-3', system: 'general' }).map(bank => bank.bookKey);
+  assert.ok(ar.includes('ext|sec-3|physics|khabir'));
+  assert.ok(ar.includes('g|sec-3|chemistry|ext'));
+  assert.ok(ar.includes('g|sec-3|physics|ext-tafawwoq'));
+
+  // ونفس الحكاية مع بنوك `ext` اللي اسمها فيه اللغة: فرنساوي مايشوفش نسخة إنجليزي
+  // لمادة ليها نسخة فرنساوي (العلوم المتكاملة تانية/أولى ثانوي).
+  const fr = banksForStudent(banks, { stageId: 'sec-1', system: 'general', languageTrack: 'languages', studyLanguage: 'french' }).map(bank => bank.bookKey);
+  assert.ok(!fr.includes('ext|sec-1|integrated-science|en-moasser-t1'));
+  assert.ok(fr.includes('g|sec-1|integrated-science|fr'));
 });
 
 test('لغة الدراسة بتغلب لغة المسار: طالب «لغات» فرنساوي مش بيشوف الإنجليزي', () => {

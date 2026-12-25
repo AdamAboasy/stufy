@@ -187,6 +187,44 @@ export const bookLanguage = (track: string): string | null => {
 };
 
 /**
+ * لغة **محتوى** البنك، مش لغة اسمه بس.
+ *
+ * الجزء الرابع بيقول لغة النسخة لما تكون نسخة لغوية (`ar`/`en`/`fr`). لكن فيه
+ * بنوك كتير الجزء الرابع بتاعها اسم كتاب أو `any` (`ext-tafawwoq`، `khabir`،
+ * `ar-moasser-t1`)، و`bookLanguage` بترجع لهم `null`. الكود القديم كان بيعمل
+ * `continue` عليهم: يعني بيتخطوا التجميع خالص فبيعدّوا لكل الطلاب — وده اللي
+ * خلى طالب إنجليزي يشوف بنك فيزياء عربي (٢٣٦٨ سؤال) وبنك رياضة عربي.
+ *
+ * القاعدة: لغة النسخة لو معروفة، وإلا لغة المادة نفسها لو المادة لغة
+ * (`english`، `second-french`…)، وإلا **عربي** — لأن كل مادة تانية في المنهج
+ * (رياضة، علوم، كيمياء، فيزياء، دين، دراسات، عربي، أزهر) كتابها عربي.
+ */
+const SUBJECT_LANGUAGE: Record<string, string> = {
+  english: 'en',
+  'second-english': 'en',
+  'second-french': 'fr',
+  'second-german': 'de',
+  'second-italian': 'it',
+  'second-spanish': 'es',
+  'second-chinese': 'zh'
+};
+
+export const bankLanguage = (bookKey: string): string => {
+  const { subject, track } = partsOf(bookKey);
+  return bookLanguage(track) ?? SUBJECT_LANGUAGE[subject] ?? 'ar';
+};
+
+/**
+ * هل لغة البنك من المادة نفسها؟ المواد اللي بطبيعتها لغة واحدة (`english`،
+ * `second-french`) مالهاش «نسخة» تانية تتقارن بيها، فمبتتشالش أبدًا: طالب
+ * عربي بيدرس إنجليزي، وطالب «لغات» بيدرس العربي.
+ */
+const languageIsIntrinsic = (bookKey: string): boolean => {
+  const { subject, track } = partsOf(bookKey);
+  return !bookLanguage(track) && subject in SUBJECT_LANGUAGE;
+};
+
+/**
  * نسخة واحدة من كل مادة بلغة دراسة الطالب.
  *
  * الباج اللي آدم بلّغ عنه (٢٣/١٢): طالب عربي في تالتة ثانوي كان بيشوف الأحياء
@@ -216,11 +254,14 @@ export const filterBanksByLanguage = (
     null;
   if (!order) return banks;
 
+  // التجميع على (المرحلة، المادة) مش على البادئة: بنك `ext|…|khabir` وبنك
+  // `g|…|physics|ar` نفس المادة ونفس المرحلة، ولازم يتقارنوا ببعض عشان الطالب
+  // الإنجليزي مايشوفش العربي. الفلتر ده بيتنادى بعد فلتر النظام، فاللي واصل
+  // هنا كلهم نظام الطالب (أو بنوك `ext` اللي مالهاش نظام) — مفيش خلط بين أنظمة.
   const groups = new Map<string, BankMeta[]>();
   for (const bank of banks) {
-    const { prefix, stage, subject, track } = partsOf(bank.bookKey);
-    if (!bookLanguage(track)) continue;
-    const key = `${prefix}|${stage}|${subject}`;
+    const { stage, subject } = partsOf(bank.bookKey);
+    const key = `${stage}|${subject}`;
     const list = groups.get(key);
     if (list) list.push(bank);
     else groups.set(key, [bank]);
@@ -240,9 +281,14 @@ export const filterBanksByLanguage = (
 
   const drop = new Set<string>();
   for (const group of groups.values()) {
+    // المواد اللي لغتها من المادة نفسها (`english`، `second-*`) مالهاش نسخ،
+    // فبتفضل دايمًا — هي المادة نفسها بلغتها.
+    const versioned = group.filter(bank => !languageIsIntrinsic(bank.bookKey));
+    if (versioned.length === 0) continue;
+
     let best = Number.POSITIVE_INFINITY;
-    for (const bank of group) {
-      const rank = order.indexOf(bookLanguage(partsOf(bank.bookKey).track) ?? '');
+    for (const bank of versioned) {
+      const rank = order.indexOf(bankLanguage(bank.bookKey));
       if (rank >= 0 && rank < best) best = rank;
     }
     if (!Number.isFinite(best)) continue;
@@ -250,12 +296,12 @@ export const filterBanksByLanguage = (
     const { prefix, subject } = partsOf(group[0].bookKey);
     const foreignFallback = arabicTrack && best !== 0 && prefix !== 'b' && !subject.startsWith('second-');
     if (foreignFallback) {
-      for (const bank of group) drop.add(bank.bookKey);
+      for (const bank of versioned) drop.add(bank.bookKey);
       continue;
     }
 
-    for (const bank of group) {
-      if (order.indexOf(bookLanguage(partsOf(bank.bookKey).track) ?? '') !== best) drop.add(bank.bookKey);
+    for (const bank of versioned) {
+      if (order.indexOf(bankLanguage(bank.bookKey)) !== best) drop.add(bank.bookKey);
     }
   }
 
