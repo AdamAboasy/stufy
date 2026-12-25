@@ -6,54 +6,66 @@
   {
    "lessonId": "g|sec-2|second-italian|any|1",
    "title": "Unità 1: In contatto (preposizioni articolate, chiedere e dire l'orario, orari di apertura, esprimere incertezza, lessico di cellulari e computer)",
-   "pages": null
+   "printedPage": 7,
+   "pageTo": 12
   },
   {
    "lessonId": "g|sec-2|second-italian|any|2",
    "title": "Unità 2: Dov'è? (espressioni di luogo, c'è / ci sono, il partitivo, possessivi, ringraziare e rispondere)",
-   "pages": null
+   "printedPage": 13,
+   "pageTo": 20
   },
   {
    "lessonId": "g|sec-2|second-italian|any|3",
    "title": "Unità 3: Una festa (passato prossimo, ausiliare essere o avere, participio passato regolare, espressioni di tempo, scrivere una email)",
-   "pages": null
+   "printedPage": 21,
+   "pageTo": 27
   },
   {
    "lessonId": "g|sec-2|second-italian|any|4",
    "title": "Unità 4: Quanti regali! (participio passato irregolare, avverbi di tempo con il passato prossimo, le date, mesi e stagioni, verbi modali al passato prossimo)",
-   "pages": null
+   "printedPage": 28,
+   "pageTo": 34
   },
   {
    "lessonId": "g|sec-2|second-italian|any|5",
    "title": "Unità 5: A tavola (possessivi con i nomi di famiglia, parlare dei pasti, la famiglia e i nomi di parentela, alcuni piatti italiani)",
-   "pages": null
+   "printedPage": 35,
+   "pageTo": 40
   },
   {
    "lessonId": "g|sec-2|second-italian|any|6",
    "title": "Unità 6: Cosa cuciniamo? (mi piace / mi piacciono, vorrei, gli alimenti e i gusti, volerci / metterci, il menù e le posate)",
-   "pages": null
+   "printedPage": 41,
+   "pageTo": 48
+  },
+  {
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "title": "Valutazioni settimanali del ministero (esercizio in classe, compito, valutazione settimanale)",
+   "printedPage": 1,
+   "pageTo": 7
   }
  ],
  "perLesson": [
   {
    "lessonId": "g|sec-2|second-italian|any|1",
    "title": "Unità 1: In contatto (preposizioni articolate, chiedere e dire l'orario, orari di apertura, esprimere incertezza, lessico di cellulari e computer)",
-   "count": 131
+   "count": 129
   },
   {
    "lessonId": "g|sec-2|second-italian|any|2",
    "title": "Unità 2: Dov'è? (espressioni di luogo, c'è / ci sono, il partitivo, possessivi, ringraziare e rispondere)",
-   "count": 136
+   "count": 135
   },
   {
    "lessonId": "g|sec-2|second-italian|any|3",
    "title": "Unità 3: Una festa (passato prossimo, ausiliare essere o avere, participio passato regolare, espressioni di tempo, scrivere una email)",
-   "count": 105
+   "count": 103
   },
   {
    "lessonId": "g|sec-2|second-italian|any|4",
    "title": "Unità 4: Quanti regali! (participio passato irregolare, avverbi di tempo con il passato prossimo, le date, mesi e stagioni, verbi modali al passato prossimo)",
-   "count": 101
+   "count": 94
   },
   {
    "lessonId": "g|sec-2|second-italian|any|5",
@@ -64,6 +76,11 @@
    "lessonId": "g|sec-2|second-italian|any|6",
    "title": "Unità 6: Cosa cuciniamo? (mi piace / mi piacciono, vorrei, gli alimenti e i gusti, volerci / metterci, il menù e le posate)",
    "count": 103
+  },
+  {
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "title": "Valutazioni settimanali del ministero (esercizio in classe, compito, valutazione settimanale)",
+   "count": 68
   }
  ],
  "questions": [
@@ -766,20 +783,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|second-italian|any|1#46",
-   "lessonId": "g|sec-2|second-italian|any|1",
-   "format": "mcq",
-   "prompt": "Si dice: parlo agli studenti.",
-   "options": [
-    "Vero",
-    "Falso"
-   ],
-   "answer": "Vero",
-   "generated": true,
-   "sourcePage": 8,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|second-italian|any|1#48",
    "lessonId": "g|sec-2|second-italian|any|1",
    "format": "blank",
@@ -1469,16 +1472,6 @@
    "answer": "Vero",
    "generated": true,
    "sourcePage": 14,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|2#48",
-   "lessonId": "g|sec-2|second-italian|any|2",
-   "format": "blank",
-   "prompt": "Risposta a un ringraziamento: ______ .",
-   "answer": "prego",
-   "generated": true,
-   "sourcePage": 19,
    "source": "authored"
   },
   {
@@ -2654,20 +2647,6 @@
    "lessonId": "g|sec-2|second-italian|any|1",
    "format": "mcq",
    "prompt": "Si dice: vado a la scuola.",
-   "options": [
-    "Vero",
-    "Falso"
-   ],
-   "answer": "Falso",
-   "generated": true,
-   "sourcePage": 8,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|1#100",
-   "lessonId": "g|sec-2|second-italian|any|1",
-   "format": "mcq",
-   "prompt": "Si dice: parlo a gli studenti.",
    "options": [
     "Vero",
     "Falso"
@@ -4634,26 +4613,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|second-italian|any|3#58",
-   "lessonId": "g|sec-2|second-italian|any|3",
-   "format": "blank",
-   "prompt": "Completa: Il passato prossimo di fare è ______ .",
-   "answer": "ho fatto",
-   "generated": true,
-   "sourcePage": 21,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|3#59",
-   "lessonId": "g|sec-2|second-italian|any|3",
-   "format": "blank",
-   "prompt": "Completa: Il passato prossimo di dire è ______ .",
-   "answer": "ho detto",
-   "generated": true,
-   "sourcePage": 21,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|second-italian|any|4#1",
    "lessonId": "g|sec-2|second-italian|any|4",
    "format": "mcq",
@@ -5453,56 +5412,6 @@
     "Falso"
    ],
    "answer": "Falso",
-   "generated": true,
-   "sourcePage": 30,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|4#53",
-   "lessonId": "g|sec-2|second-italian|any|4",
-   "format": "blank",
-   "prompt": "Completa: Il participio passato di prendere è ______ .",
-   "answer": "preso",
-   "generated": true,
-   "sourcePage": 28,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|4#54",
-   "lessonId": "g|sec-2|second-italian|any|4",
-   "format": "blank",
-   "prompt": "Completa: Il participio passato di vedere è ______ .",
-   "answer": "visto",
-   "generated": true,
-   "sourcePage": 28,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|4#55",
-   "lessonId": "g|sec-2|second-italian|any|4",
-   "format": "blank",
-   "prompt": "Completa: Il participio passato di mettere è ______ .",
-   "answer": "messo",
-   "generated": true,
-   "sourcePage": 28,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|4#56",
-   "lessonId": "g|sec-2|second-italian|any|4",
-   "format": "blank",
-   "prompt": "Completa: Il participio passato di nascere è ______ .",
-   "answer": "nato",
-   "generated": true,
-   "sourcePage": 28,
-   "source": "authored"
-  },
-  {
-   "id": "g|sec-2|second-italian|any|4#59",
-   "lessonId": "g|sec-2|second-italian|any|4",
-   "format": "blank",
-   "prompt": "La stagione dopo l'estate è ______ .",
-   "answer": "l'autunno",
    "generated": true,
    "sourcePage": 30,
    "source": "authored"
@@ -9234,16 +9143,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|second-italian|any|4#99",
-   "lessonId": "g|sec-2|second-italian|any|4",
-   "format": "blank",
-   "prompt": "Completa: Il participio passato di rimanere è ______ .",
-   "answer": "rimasto",
-   "generated": true,
-   "sourcePage": 28,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|second-italian|any|5#83-b1",
    "lessonId": "g|sec-2|second-italian|any|5",
    "format": "mcq",
@@ -9744,16 +9643,6 @@
    "source": "authored"
   },
   {
-   "id": "g|sec-2|second-italian|any|4#104",
-   "lessonId": "g|sec-2|second-italian|any|4",
-   "format": "blank",
-   "prompt": "Completa: Il participio passato di succedere è ______ .",
-   "answer": "successo",
-   "generated": true,
-   "sourcePage": 28,
-   "source": "authored"
-  },
-  {
    "id": "g|sec-2|second-italian|any|5#95",
    "lessonId": "g|sec-2|second-italian|any|5",
    "format": "mcq",
@@ -10084,6 +9973,1435 @@
    "generated": true,
    "sourcePage": 96,
    "source": "authored"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#1",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Questo è il quaderno ______ studente nuovo.",
+   "options": [
+    "di",
+    "dello",
+    "della",
+    "del"
+   ],
+   "answer": "dello",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#2",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Oggi Paolo va ______ biblioteca dell'università.",
+   "options": [
+    "in",
+    "nel",
+    "nella",
+    "nell'"
+   ],
+   "answer": "nella",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#3",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Chiara mette le chiavi ______ borsa.",
+   "options": [
+    "in",
+    "nella",
+    "da",
+    "dalla"
+   ],
+   "answer": "nella",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#4",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Gli amici vanno a Roma ______ il treno delle 6.00.",
+   "options": [
+    "in",
+    "per",
+    "nel",
+    "con"
+   ],
+   "answer": "con",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#5",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Di solito studio ______ sei alle nove.",
+   "options": [
+    "dalle",
+    "delle",
+    "alle",
+    "nelle"
+   ],
+   "answer": "dalle",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#6",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "L'internet point apre ______ dieci.",
+   "options": [
+    "alle",
+    "dalle",
+    "delle",
+    "nelle"
+   ],
+   "answer": "alle",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#7",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Dino torna a casa ______ mezzogiorno.",
+   "options": [
+    "alla",
+    "alle",
+    "a",
+    "all'"
+   ],
+   "answer": "a",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#8",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "La casa ______ Alessia è grande.",
+   "options": [
+    "in",
+    "a",
+    "di",
+    "da"
+   ],
+   "answer": "di",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#9",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Metto le chiavi ______ cassetto.",
+   "options": [
+    "in",
+    "nella",
+    "nel",
+    "nello"
+   ],
+   "answer": "nel",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#10",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Ahmed va ______ ufficio del preside.",
+   "options": [
+    "in",
+    "nel",
+    "nell'",
+    "nella"
+   ],
+   "answer": "nell'",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#11",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Alberto va ______ teatro con gli amici.",
+   "options": [
+    "in",
+    "a",
+    "allo",
+    "Per"
+   ],
+   "answer": "allo",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#12",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "L'aereo arriva ______ sette.",
+   "options": [
+    "alle",
+    "delle",
+    "dalle",
+    "nelle"
+   ],
+   "answer": "alle",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#13",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Andiamo ______ pizzeria stasera.",
+   "options": [
+    "da",
+    "in",
+    "tra",
+    "a"
+   ],
+   "answer": "in",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#14",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Dialogo: Mario: C'è qualcosa d'interessante in tv? Gianni: Mah, non so! c'è qualche partita di calcio. Mario: È vero! c'è Inter - Milan! Sai a che ora comincia? Gianni: Non sono sicuro. Penso alle 8:00 o è alle 9:00. Mario: Probabilmente alle 8:00, ma su quale canale? Gianni: Forse su canale 5. Mario: Mancano 5 minuti cambio canale. ok? Gianni: Possiamo anche giocare Inter - Milan a Fifa Pro dopo la partita. — A che ora inizia la partita?",
+   "options": [
+    "alle otto",
+    "alle sette",
+    "alle dieci",
+    "alle undici"
+   ],
+   "answer": "alle otto",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#15",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Dialogo: Mario: C'è qualcosa d'interessante in tv? Gianni: Mah, non so! c'è qualche partita di calcio. Mario: È vero! c'è Inter - Milan! Sai a che ora comincia? Gianni: Non sono sicuro. Penso alle 8:00 o è alle 9:00. Mario: Probabilmente alle 8:00, ma su quale canale? Gianni: Forse su canale 5. Mario: Mancano 5 minuti cambio canale. ok? Gianni: Possiamo anche giocare Inter - Milan a Fifa Pro dopo la partita. — Su quale canale è la partita?",
+   "options": [
+    "Su canale cinque",
+    "Su canale due",
+    "Su canale tre",
+    "Su canale sei"
+   ],
+   "answer": "Su canale cinque",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#16",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Dialogo: Mario: C'è qualcosa d'interessante in tv? Gianni: Mah, non so! c'è qualche partita di calcio. Mario: È vero! c'è Inter - Milan! Sai a che ora comincia? Gianni: Non sono sicuro. Penso alle 8:00 o è alle 9:00. Mario: Probabilmente alle 8:00, ma su quale canale? Gianni: Forse su canale 5. Mario: Mancano 5 minuti cambio canale. ok? Gianni: Possiamo anche giocare Inter - Milan a Fifa Pro dopo la partita. — Che cosa fanno i due ragazzi a casa?",
+   "options": [
+    "Aspettano gli amici",
+    "Studiano insieme",
+    "Guardano la T.V",
+    "Fanno i compiti"
+   ],
+   "answer": "Guardano la T.V",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#17",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Dialogo: Mario: C'è qualcosa d'interessante in tv? Gianni: Mah, non so! c'è qualche partita di calcio. Mario: È vero! c'è Inter - Milan! Sai a che ora comincia? Gianni: Non sono sicuro. Penso alle 8:00 o è alle 9:00. Mario: Probabilmente alle 8:00, ma su quale canale? Gianni: Forse su canale 5. Mario: Mancano 5 minuti cambio canale. ok? Gianni: Possiamo anche giocare Inter - Milan a Fifa Pro dopo la partita. — Fifa Pro è ______ .",
+   "options": [
+    "un film famoso",
+    "una vera partita",
+    "un videogioco",
+    "una canzone"
+   ],
+   "answer": "un videogioco",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#18",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Paolo, vieni con me ______ dentista stasera?",
+   "options": [
+    "dal",
+    "dall'",
+    "dallo",
+    "dagli"
+   ],
+   "answer": "dal",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#19",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Dove andate? Andiamo ______ libreria del centro.",
+   "options": [
+    "al",
+    "alla",
+    "a",
+    "all'"
+   ],
+   "answer": "alla",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#20",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Perché entri ______ ufficio del preside?",
+   "options": [
+    "in",
+    "nella",
+    "nell'",
+    "nel"
+   ],
+   "answer": "nell'",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#21",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Dobbiamo salire ______ autobus della scuola.",
+   "options": [
+    "sul",
+    "sulla",
+    "sullo",
+    "sull'"
+   ],
+   "answer": "sull'",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#22",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Oggi vado ______ piscina con mio fratello.",
+   "options": [
+    "in",
+    "allo",
+    "nel",
+    "al"
+   ],
+   "answer": "in",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#23",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Tutto il giorno Alberto sta ______ casa a studiare.",
+   "options": [
+    "a",
+    "al",
+    "allo",
+    "all'"
+   ],
+   "answer": "a",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#24",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Di solito esco di casa ______ una.",
+   "options": [
+    "a",
+    "all'",
+    "alla",
+    "al"
+   ],
+   "answer": "all'",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#25",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Studio le lezioni ______ mezzogiorno fino alle due.",
+   "options": [
+    "da",
+    "in",
+    "a",
+    "per"
+   ],
+   "answer": "da",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#26",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Pietro e Dino vanno a scuola ______ otto.",
+   "options": [
+    "all'",
+    "in",
+    "con",
+    "alle"
+   ],
+   "answer": "alle",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#27",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Nella mia camera da letto ______ due lampade.",
+   "options": [
+    "c'è",
+    "sono",
+    "è",
+    "ci sono"
+   ],
+   "answer": "ci sono",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#28",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Sulla tavola ______ un giornale sportivo.",
+   "options": [
+    "c'è",
+    "sono",
+    "è",
+    "ci sono"
+   ],
+   "answer": "c'è",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#29",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Sopra lo scaffale ______ molti libri.",
+   "options": [
+    "c'è",
+    "sono",
+    "è",
+    "ci sono"
+   ],
+   "answer": "ci sono",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#30",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Accanto al letto ______ una sedia.",
+   "options": [
+    "c'è",
+    "sono",
+    "è",
+    "ci sono"
+   ],
+   "answer": "c'è",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#31",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "La mia casa è lontano ______ ristorante.",
+   "options": [
+    "al",
+    "dallo",
+    "dal",
+    "dalla"
+   ],
+   "answer": "dal",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#32",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "È tua questa borsa? – Sì, è ______ .",
+   "options": [
+    "la mia",
+    "il mio",
+    "mia",
+    "la tua"
+   ],
+   "answer": "la mia",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#33",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Gianna, posso prendere ______ fumetto?",
+   "options": [
+    "la sua",
+    "il tuo",
+    "la tua",
+    "tua"
+   ],
+   "answer": "il tuo",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#34",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Signore, ______ appuntamento è stasera alle 7:00 di sera.",
+   "options": [
+    "la sua",
+    "la tua",
+    "il Suo",
+    "il tuo"
+   ],
+   "answer": "il Suo",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#35",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Dov'è la classe di Stefano? – ______ classe è a destra della biblioteca.",
+   "options": [
+    "il suo",
+    "il tuo",
+    "la sua",
+    "la mia"
+   ],
+   "answer": "la sua",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#36",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "È tuo questo ufficio, Aldo? – No, non è ______ .",
+   "options": [
+    "mio",
+    "mia",
+    "tuo",
+    "suo"
+   ],
+   "answer": "mio",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#37",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Testo: Oggi è il fine settimana. Chiara invita gli amici Laura, Carlo, Paolo e Sandra a passare la giornata con lei a casa sua. Le ragazze accettano subito l'invito come Paolo e arrivano in orario. Ma Carlo non viene perché deve andare dal medico con la mamma. Da Chiara prima i ragazzi fanno la ricerca per il compito d'inglese con l'aiuto della sua mamma, poi mangiano la buona pizza che la mamma prepara. Dopo il pranzo tutti gli amici guardano un film interessante alla televisione. Il film comincia alle sei e finisce alle otto. Dopo il film i ragazzi salutano Chiara e la mamma e vanno via. — Quanti amici vanno da Chiara oggi?",
+   "options": [
+    "Tre amici",
+    "Quattro amici",
+    "Sei amici",
+    "Cinque amici"
+   ],
+   "answer": "Tre amici",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#38",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Testo: Oggi è il fine settimana. Chiara invita gli amici Laura, Carlo, Paolo e Sandra a passare la giornata con lei a casa sua. Le ragazze accettano subito l'invito come Paolo e arrivano in orario. Ma Carlo non viene perché deve andare dal medico con la mamma. Da Chiara prima i ragazzi fanno la ricerca per il compito d'inglese con l'aiuto della sua mamma, poi mangiano la buona pizza che la mamma prepara. Dopo il pranzo tutti gli amici guardano un film interessante alla televisione. Il film comincia alle sei e finisce alle otto. Dopo il film i ragazzi salutano Chiara e la mamma e vanno via. – Chi rifiuta l'invito di Chiara?",
+   "options": [
+    "Tutti i ragazzi",
+    "Solo Carlo",
+    "Solo Paolo",
+    "Sandra e Laura"
+   ],
+   "answer": "Solo Carlo",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#39",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Testo: Chiara abita con sua madre e suo padre in un palazzo moderno, lei studia in una scuola secondaria. Per essere a scuola alle otto, deve uscire di casa alle sette, prende la sua bicicletta fino alla stazione vicina e poi prende il treno. Chiara ha sedici anni e come molte ragazze della stessa età usa il cellulare per chattare, mandare messaggi, scambiare foto e navigare in internet. Lei cambia il cellulare ogni anno, per lei il telefonino è un oggetto da rinnovare come le scarpe o i vestiti. — Il testo parla ______ .",
+   "options": [
+    "di una studentessa",
+    "dell'uso del cellulare",
+    "di una scuola secondaria",
+    "dell'orario del treno"
+   ],
+   "answer": "di una studentessa",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#40",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Testo: Chiara abita con sua madre e suo padre in un palazzo moderno, lei studia in una scuola secondaria. Per essere a scuola alle otto, deve uscire di casa alle sette, prende la sua bicicletta fino alla stazione vicina e poi prende il treno. Chiara ha sedici anni e come molte ragazze della stessa età usa il cellulare per chattare, mandare messaggi, scambiare foto e navigare in internet. Lei cambia il cellulare ogni anno, per lei il telefonino è un oggetto da rinnovare come le scarpe o i vestiti. – Con chi vive Chiara?",
+   "options": [
+    "da sola",
+    "con la famiglia",
+    "con le ragazze",
+    "solo con la mamma"
+   ],
+   "answer": "con la famiglia",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#41",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Ieri le amiche spagnole ______ per Milano.",
+   "options": [
+    "sono partita",
+    "sono partiti",
+    "sono partite",
+    "partono"
+   ],
+   "answer": "sono partite",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#42",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Paolo, che cosa hai fatto alla festa? ______ la musica.",
+   "options": [
+    "Ascolti",
+    "Ascolto",
+    "Ho ascoltato",
+    "Hai ascoltato"
+   ],
+   "answer": "Ho ascoltato",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#43",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Ieri un gruppo di ragazzi ______ alla festa tardi.",
+   "options": [
+    "sono venute",
+    "sono venuti",
+    "è venuto",
+    "vengono"
+   ],
+   "answer": "sono venuti",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#44",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Stamattina Alessia e Chiara ______ la casa.",
+   "options": [
+    "ha pulito",
+    "pulite",
+    "avete pulito",
+    "hanno pulito"
+   ],
+   "answer": "hanno pulito",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#45",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Maria, dove ______ tu e Dino ieri sera?",
+   "options": [
+    "siete andate",
+    "siete andati",
+    "andate",
+    "sei andato"
+   ],
+   "answer": "siete andati",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#46",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "E-mail: Ciao Paolo, Ieri sono andato con Irina alla festa del compleanno di Roberta a casa sua. La festa è cominciata alle sette di sera. Proprio una bella festa! Tutti noi abbiamo ballato e abbiamo ascoltato la musica. Abbiamo anche mangiato tante cose buone! Quando è arrivata la torta alle otto, abbiamo cantato tutti insieme: “Tanti auguri a te!”. Alessia e Stefania sono arrivate in ritardo. La festa è finita a mezzanotte. Ma tu, dove sei sparito? Perché non hai risposto neppure alle mie telefonate? Baci, Ramy — Di chi è stata la festa d'ieri?",
+   "options": [
+    "Di Irina",
+    "Di Chiara",
+    "Di Roberta",
+    "Di Paolo"
+   ],
+   "answer": "Di Roberta",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#47",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Giulia, che cosa hanno fatto gli invitati alla festa? ______ la torta.",
+   "options": [
+    "Hanno mangiato",
+    "Mangia",
+    "Ho mangiato",
+    "Hai mangiato"
+   ],
+   "answer": "Hanno mangiato",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#48",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Stamattina i genitori di Lorenzo ______ per Roma.",
+   "options": [
+    "sono partito",
+    "è partito",
+    "sono partiti",
+    "parte"
+   ],
+   "answer": "sono partiti",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#49",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Il bambino ha dormito ______ .",
+   "options": [
+    "da un'ora",
+    "poco fa",
+    "ora",
+    "adesso"
+   ],
+   "answer": "poco fa",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#50",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Lunedì scorso Alessia ______ tutti i compagni alla festa del suo compleanno.",
+   "options": [
+    "invita",
+    "invitano",
+    "hanno invitato",
+    "ha invitato"
+   ],
+   "answer": "ha invitato",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#51",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Ieri pomeriggio ______ l'invito su hi5.",
+   "options": [
+    "carica",
+    "ho caricato",
+    "caricare",
+    "carico"
+   ],
+   "answer": "ho caricato",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#52",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Ieri il professore ______ agli studenti di fare una ricerca.",
+   "options": [
+    "hai chiesto",
+    "hanno chiesto",
+    "chiede",
+    "ha chiesto"
+   ],
+   "answer": "ha chiesto",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#53",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Domenica scorsa un sacco di ragazzi ______ alla festa di Giulia.",
+   "options": [
+    "viene",
+    "sono venute",
+    "è venuto",
+    "sono venuti"
+   ],
+   "answer": "sono venuti",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#54",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Mia madre ______ un libro poi è andata a letto.",
+   "options": [
+    "ha letto",
+    "hai letto",
+    "legge",
+    "ho letto"
+   ],
+   "answer": "ha letto",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#55",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Il mese passato la mia famiglia ______ una festa a casa.",
+   "options": [
+    "ha fatto",
+    "ho fatto",
+    "fanno",
+    "faccio"
+   ],
+   "answer": "ha fatto",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#56",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Testo: Un mese fa, Francesco è andato in gita con la scuola a Siena e ha mandato una cartolina al suo amico Fabio. Lui ha scritto: Caro Fabio, Finalmente ho visitato la Toscana. Sono qui in gita con la mia scuola. La Toscana è una regione bellissima. Siamo arrivati qui a mezzogiorno e siamo andati subito a fare un giro in centro, in Piazza del Campo. Abbiamo mangiato una pizza e dopo siamo entrati nel Duomo dove c'è anche un importante museo. Siamo tornati in albergo un'ora fa, ma adesso usciamo di nuovo. Francesco — Francesco è andato a Siena ______ .",
+   "options": [
+    "il mese scorso",
+    "la settimana passata",
+    "un'ora fa",
+    "da dieci giorni"
+   ],
+   "answer": "il mese scorso",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#57",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Testo: Un mese fa, Francesco è andato in gita con la scuola a Siena e ha mandato una cartolina al suo amico Fabio. Lui ha scritto: Caro Fabio, Finalmente ho visitato la Toscana. Sono qui in gita con la mia scuola. La Toscana è una regione bellissima. Siamo arrivati qui a mezzogiorno e siamo andati subito a fare un giro in centro, in Piazza del Campo. Abbiamo mangiato una pizza e dopo siamo entrati nel Duomo dove c'è anche un importante museo. Siamo tornati in albergo un'ora fa, ma adesso usciamo di nuovo. Francesco — Francesco ha visitato la Toscana ______ .",
+   "options": [
+    "da solo",
+    "con Fabio",
+    "con la scuola",
+    "con il suo amico"
+   ],
+   "answer": "con la scuola",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#58",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Testo: Un mese fa, Francesco è andato in gita con la scuola a Siena e ha mandato una cartolina al suo amico Fabio. Lui ha scritto: Caro Fabio, Finalmente ho visitato la Toscana. Sono qui in gita con la mia scuola. La Toscana è una regione bellissima. Siamo arrivati qui a mezzogiorno e siamo andati subito a fare un giro in centro, in Piazza del Campo. Abbiamo mangiato una pizza e dopo siamo entrati nel Duomo dove c'è anche un importante museo. Siamo tornati in albergo un'ora fa, ma adesso usciamo di nuovo. Francesco — A che ora è arrivato in Toscana?",
+   "options": [
+    "Alle 10:00",
+    "Alle 12:00",
+    "Alle 11:00",
+    "Alle 8:00"
+   ],
+   "answer": "Alle 12:00",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#59",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Testo: Un mese fa, Francesco è andato in gita con la scuola a Siena e ha mandato una cartolina al suo amico Fabio. Lui ha scritto: Caro Fabio, Finalmente ho visitato la Toscana. Sono qui in gita con la mia scuola. La Toscana è una regione bellissima. Siamo arrivati qui a mezzogiorno e siamo andati subito a fare un giro in centro, in Piazza del Campo. Abbiamo mangiato una pizza e dopo siamo entrati nel Duomo dove c'è anche un importante museo. Siamo tornati in albergo un'ora fa, ma adesso usciamo di nuovo. Francesco — Fabio ______ .",
+   "options": [
+    "è andato in gita a Siena",
+    "ha visitato la Toscana",
+    "ha fatto un giro nel Duomo",
+    "ha ricevuto una cartolina da Francesco"
+   ],
+   "answer": "ha ricevuto una cartolina da Francesco",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#60",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Giulia e le sue amiche ______ dei nuovi vestiti.",
+   "options": [
+    "hai comprato",
+    "hanno comprato",
+    "comprano",
+    "ha comprato"
+   ],
+   "answer": "hanno comprato",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#61",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "E-mail: Ciao Paolo, Domani è domenica, che bello! Che cosa fai questo fine settimana? Io e Alberto andiamo allo stadio per guardare una partita molto importante tra Inter-Milan. La partita comincia alle tre. Alberto ha da fare la mattina, deve andare dal dentista alle dieci, perciò incontro Alberto a mezzogiorno davanti alla fermata del metrò. All'inizio mangiamo in una pizzeria e poi mangiamo anche del gelato. Un'ora prima della partita dobbiamo entrare allo stadio. Dopo la partita come al solito giochiamo a Fifa Pro. Che ne dici di venire con noi? Giovanni — Giovanni invita Paolo a ______ .",
+   "options": [
+    "passare una giornata insieme",
+    "mangiare del gelato",
+    "andare dal dentista la mattina",
+    "venire a casa con lui"
+   ],
+   "answer": "passare una giornata insieme",
+   "generated": true,
+   "sourcePage": 1,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#62",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "E-mail: Ciao Paolo, Domani è domenica, che bello! Che cosa fai questo fine settimana? Io e Alberto andiamo allo stadio per guardare una partita molto importante tra Inter-Milan. La partita comincia alle tre. Alberto ha da fare la mattina, deve andare dal dentista alle dieci, perciò incontro Alberto a mezzogiorno davanti alla fermata del metrò. All'inizio mangiamo in una pizzeria e poi mangiamo anche del gelato. Un'ora prima della partita dobbiamo entrare allo stadio. Dopo la partita come al solito giochiamo a Fifa Pro. Che ne dici di venire con noi? Giovanni — Quando manda Giovanni quest'e-mail?",
+   "options": [
+    "La domenica",
+    "il venerdì",
+    "Il sabato",
+    "il lunedì"
+   ],
+   "answer": "Il sabato",
+   "generated": true,
+   "sourcePage": 1,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#63",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "E-mail: Ciao Paolo, Domani è domenica, che bello! Che cosa fai questo fine settimana? Io e Alberto andiamo allo stadio per guardare una partita molto importante tra Inter-Milan. La partita comincia alle tre. Alberto ha da fare la mattina, deve andare dal dentista alle dieci, perciò incontro Alberto a mezzogiorno davanti alla fermata del metrò. All'inizio mangiamo in una pizzeria e poi mangiamo anche del gelato. Un'ora prima della partita dobbiamo entrare allo stadio. Dopo la partita come al solito giochiamo a Fifa Pro. Che ne dici di venire con noi? Giovanni — I ragazzi mangiano ______ a pranzo.",
+   "options": [
+    "La pizza",
+    "i panini",
+    "Solo un gelato",
+    "la pasta"
+   ],
+   "answer": "La pizza",
+   "generated": true,
+   "sourcePage": 1,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#64",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "E-mail: Ciao Paolo, Domani è domenica, che bello! Che cosa fai questo fine settimana? Io e Alberto andiamo allo stadio per guardare una partita molto importante tra Inter-Milan. La partita comincia alle tre. Alberto ha da fare la mattina, deve andare dal dentista alle dieci, perciò incontro Alberto a mezzogiorno davanti alla fermata del metrò. All'inizio mangiamo in una pizzeria e poi mangiamo anche del gelato. Un'ora prima della partita dobbiamo entrare allo stadio. Dopo la partita come al solito giochiamo a Fifa Pro. Che ne dici di venire con noi? Giovanni — A che ora devono entrare allo stadio?",
+   "options": [
+    "Alle tre",
+    "alle due",
+    "All'una",
+    "alle dieci"
+   ],
+   "answer": "alle due",
+   "generated": true,
+   "sourcePage": 1,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#65",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Testo: Alessia, Maria e Lara sono molto amiche. Il sabato Maria e Lara passano la giornata da Alessia e fanno molte cose insieme: fanno ricerche al computer per i compiti di scuola, guardano un film con Orlando Bloom alla televisione, ascoltano la musica inglese e italiana. Al pomeriggio escono per mangiare insieme in un ristorante o per vedere un film al cinema accanto alla casa di Alessia. Per loro il sabato è un giorno molto interessante. — Dove passano le amiche il sabato?",
+   "options": [
+    "Passano tutta la giornata a casa.",
+    "Passano tutta la giornata fuori casa.",
+    "Passano tutta la giornata al cinema.",
+    "La mattina stanno a casa e il pomeriggio fuori casa."
+   ],
+   "answer": "La mattina stanno a casa e il pomeriggio fuori casa.",
+   "generated": true,
+   "sourcePage": 1,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#66",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Testo: Alessia, Maria e Lara sono molto amiche. Il sabato Maria e Lara passano la giornata da Alessia e fanno molte cose insieme: fanno ricerche al computer per i compiti di scuola, guardano un film con Orlando Bloom alla televisione, ascoltano la musica inglese e italiana. Al pomeriggio escono per mangiare insieme in un ristorante o per vedere un film al cinema accanto alla casa di Alessia. Per loro il sabato è un giorno molto interessante. — Dov'è il cinema?",
+   "options": [
+    "Vicino alla casa di Alessia.",
+    "Accanto alla scuola.",
+    "Lontano dalla casa di Alessia.",
+    "Sotto il ristorante."
+   ],
+   "answer": "Vicino alla casa di Alessia.",
+   "generated": true,
+   "sourcePage": 1,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#67",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Testo: Alessia, Maria e Lara sono molto amiche. Il sabato Maria e Lara passano la giornata da Alessia e fanno molte cose insieme: fanno ricerche al computer per i compiti di scuola, guardano un film con Orlando Bloom alla televisione, ascoltano la musica inglese e italiana. Al pomeriggio escono per mangiare insieme in un ristorante o per vedere un film al cinema accanto alla casa di Alessia. Per loro il sabato è un giorno molto interessante. — Ogni sabato le amiche ______ .",
+   "options": [
+    "Fanno ricerche in biblioteca",
+    "Vanno a scuola",
+    "Mangiano insieme a casa",
+    "Passano bel tempo."
+   ],
+   "answer": "Passano bel tempo.",
+   "generated": true,
+   "sourcePage": 1,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|sec-2|second-italian|any|evaluations-hebdomadaires#68",
+   "lessonId": "g|sec-2|second-italian|any|evaluations-hebdomadaires",
+   "format": "mcq",
+   "prompt": "Dico: „Il televisore è accanto alla libreria.“, per ______ .",
+   "options": [
+    "Chiedere il luogo",
+    "Chiedere l'indirizzo",
+    "Localizzare un oggetto",
+    "Esprimo certezza"
+   ],
+   "answer": "Localizzare un oggetto",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "printed",
+   "sourceBook": "أداءات وتقييمات — وزارة التربية والتعليم · الإيطالي (لغة أجنبية ثانية)، الصف الثاني الثانوي العام، الفصل الدراسي الأول",
+   "answerSource": "generated"
   }
- ]
+ ],
+ "meta": {
+  "ministryAssessments": {
+   "weeksDone": [
+    {
+     "subject": "second-italian",
+     "lang": "it",
+     "week": 3,
+     "pages": 7
+    },
+    {
+     "subject": "second-italian",
+     "lang": "it",
+     "week": 4,
+     "pages": 4
+    },
+    {
+     "subject": "second-italian",
+     "lang": "it",
+     "week": 5,
+     "pages": 4
+    },
+    {
+     "subject": "second-italian",
+     "lang": "it",
+     "week": 6,
+     "pages": 4
+    },
+    {
+     "subject": "second-italian",
+     "lang": "it",
+     "week": 7,
+     "pages": 4
+    },
+    {
+     "subject": "second-italian",
+     "lang": "it",
+     "week": 8,
+     "pages": 4
+    },
+    {
+     "subject": "second-italian",
+     "lang": "it",
+     "week": 9,
+     "pages": 4
+    },
+    {
+     "subject": "second-italian",
+     "lang": "it",
+     "week": 10,
+     "pages": 8
+    },
+    {
+     "subject": "second-italian",
+     "lang": "it",
+     "week": 11,
+     "pages": 8
+    },
+    {
+     "subject": "second-italian",
+     "lang": "it",
+     "week": 12,
+     "pages": 4
+    },
+    {
+     "subject": "second-italian",
+     "lang": "it",
+     "week": 13,
+     "pages": 4
+    },
+    {
+     "subject": "second-italian",
+     "lang": "it",
+     "week": 14,
+     "pages": 4
+    },
+    {
+     "subject": "second-italian",
+     "lang": "it",
+     "week": 15,
+     "pages": 4
+    }
+   ],
+   "skipped": [
+    {
+     "subject": "second-italian",
+     "week": 1,
+     "page": 2,
+     "reason": "نص PDF مبعزق (البدائل متداخلة مع أسئلة تانية) — مش مضمون الربط"
+    },
+    {
+     "subject": "second-italian",
+     "week": 2,
+     "page": 2,
+     "reason": "أسئلة فهم على حوار مسموع/صورة غير موجود في الملف"
+    },
+    {
+     "subject": "second-italian",
+     "week": 3,
+     "page": 3,
+     "reason": "سؤال «دوي فين Maria» مكرر من الأسبوع الأول، وسؤال «La domenica vado … palestra» بدائله مقطوعة في الـPDF"
+    },
+    {
+     "subject": "second-italian",
+     "week": 3,
+     "page": 3,
+     "reason": "أسئلة «اختر إجابتين» (situazioni) — أكتر من إجابة صحيحة"
+    },
+    {
+     "subject": "second-italian",
+     "page": null,
+     "reason": "اتشال 28 سؤال مكرر (نفس النص ونفس الإجابة) + سؤالان متناقضان Vero/Falso — تنضيف البنك"
+    },
+    {
+     "subject": "second-italian",
+     "week": 4,
+     "page": 3,
+     "reason": "تعبيرات الشك (open) + «اختر إجابتين» — مفتوح/أكتر من إجابة"
+    },
+    {
+     "subject": "second-italian",
+     "week": 6,
+     "page": 2,
+     "reason": "Correggi le frasi — تصحيح جمل بإجابة حرة"
+    },
+    {
+     "subject": "second-italian",
+     "week": 6,
+     "page": 3,
+     "reason": "سؤال «Dentro la borsa … un cellulare e gli occhiali» (c'è/ci sono) غامض + سؤال A destra … salotto بدائله مقطوعة في الـPDF"
+    },
+    {
+     "subject": "second-italian",
+     "week": 7,
+     "page": 2,
+     "reason": "Correggi le frasi (تصحيح حر) + Completa con il possessivo + Rispondi — إجابات حرة"
+    },
+    {
+     "subject": "second-italian",
+     "week": 8,
+     "page": 3,
+     "reason": "تعبير كتابي + سؤال «Quando chiedo possesso» بدائله مقطوعة، وسؤال الرد على الشكر له إجابتان صحيحتان"
+    },
+    {
+     "subject": "second-italian",
+     "week": 9,
+     "page": 3,
+     "reason": "إيميل/تعبير حر + باقي نص «Ogni domenica» (صفحة 4) لسه محتاج قراءة كاملة"
+    },
+    {
+     "subject": "second-italian",
+     "week": 10,
+     "page": 2,
+     "reason": "أسئلة فهم على حوار غير مطبوع في الملف + تدريبات الأوسيلياري والكونيوجازيون (إجابة حرة)"
+    },
+    {
+     "subject": "second-italian",
+     "week": 10,
+     "page": 4,
+     "reason": "سؤال «Alberto è arrivato a Roma …» (da un'ora / un'ora fa) — الصيغتان مقبولتان"
+    },
+    {
+     "subject": "second-italian",
+     "week": 11,
+     "page": 2,
+     "reason": "جدول تنظيم حفلة + جدول الأوسيلياري — مهام إنتاج حر"
+    },
+    {
+     "subject": "second-italian",
+     "week": 11,
+     "page": 3,
+     "reason": "سؤال 4 (Alla festa Paolo …) بدائله مقطوعة، وسؤال Claudio/Stefano في التقييم بدائله مقطوعة"
+    },
+    {
+     "subject": "second-italian",
+     "week": 12,
+     "page": 2,
+     "reason": "أسئلة فهم على حوار مسموع (Ascolta il dialogo) + تعبير حر بالتعبيرات الزمنية"
+    },
+    {
+     "subject": "second-italian",
+     "week": 13,
+     "page": 3,
+     "reason": "Volgete i verbi al passato prossimo (إجابة حرة) + سؤال «la Sicilia» بدائله مقطوعة"
+    },
+    {
+     "subject": "second-italian",
+     "week": 14,
+     "page": 2,
+     "reason": "أسئلة مقابلة Carlo المفتوحة + أسئلة Situazioni بدائلها مقطوعة"
+    },
+    {
+     "subject": "second-italian",
+     "week": 15,
+     "page": 1,
+     "reason": "سؤال «Che cosa fanno da Alessia?» (computer/canzoni) غامض"
+    },
+    {
+     "subject": "second-italian",
+     "week": 15,
+     "page": 2,
+     "reason": "أسئلة إيميل Paolo المفتوحة/بدائلها مقطوعة + سؤال «Sono nato a luglio» غامض"
+    }
+   ]
+  }
+ }
 }

@@ -5,22 +5,34 @@
   {
    "id": "g|sec-1|math|en|0#1",
    "lessonId": "g|sec-1|math|en|0",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Simplify: (A) i⁶⁶  (B) i⁻⁴⁵  (C) i⁴ⁿ⁺²  (D) i⁴ⁿ⁻¹, where n is a positive integer.",
-   "answer": "(A) i⁶⁶ = i² = -1 ; (B) i⁻⁴⁵ = 1/i⁴⁵ = 1/i = -i ; (C) i⁴ⁿ⁺² = i² = -1 ; (D) i⁴ⁿ⁻¹ = i³ = -i.",
+   "answer": "(A) i^66 = i^2 = -1 ; (B) i⁻^45 = 1/i^45 = 1/i = -i ; (C) i^4ⁿ⁺^2 = i^2 = -1 ; (D) i^4ⁿ⁻^1 = i^3 = -i.",
    "generated": true,
    "sourcePage": 9,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "(A) i^68 = i^2 = -1 ; (B) i⁻^45 = 1/i^45 = 1/i = -i ; (C) i^4ⁿ⁺^2 = i^2 = -1 ; (D) i^4ⁿ⁻^1 = i^3 = -i.",
+    "(A) i^66 = i^2 = -1 ; (B) i⁻^45 = 1/i^45 = 1/i = -i ; (C) i^4ⁿ⁺^2 = i^2 = -1 ; (D) i^4ⁿ⁻^1 = i^3 = -i.",
+    "(A) i^65 = i^2 = -1 ; (B) i⁻^45 = 1/i^45 = 1/i = -i ; (C) i^4ⁿ⁺^2 = i^2 = -1 ; (D) i^4ⁿ⁻^1 = i^3 = -i.",
+    "(A) i^67 = i^2 = -1 ; (B) i⁻^45 = 1/i^45 = 1/i = -i ; (C) i^4ⁿ⁺^2 = i^2 = -1 ; (D) i^4ⁿ⁻^1 = i^3 = -i."
+   ]
   },
   {
    "id": "g|sec-1|math|en|0#2",
    "lessonId": "g|sec-1|math|en|0",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Simplify: (A) √-18 × √-12  (B) 3i(-2i)  (C) (-4i)(-6i)  (D) (-2i)³(-3i)².",
-   "answer": "(A) i√18 × i√12 = i²√216 = -6√6 ; (B) -6i² = 6 ; (C) 24i² = -24 ; (D) (-2i)³ = 8i and (-3i)² = -9, so the product is -72i.",
+   "answer": "(A) i√18 × i√12 = i^2√216 = -6√6 ; (B) -6i^2 = 6 ; (C) 24i^2 = -24 ; (D) (-2i)^3 = 8i and (-3i)^2 = -9, so the product is -72i.",
    "generated": true,
    "sourcePage": 9,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "(A) i√18 × i√12 = i^4√216 = -6√6 ; (B) -6i^2 = 6 ; (C) 24i^2 = -24 ; (D) (-2i)^3 = 8i and (-3i)^2 = -9, so the product is -72i.",
+    "(A) i√18 × i√12 = i^3√216 = -6√6 ; (B) -6i^2 = 6 ; (C) 24i^2 = -24 ; (D) (-2i)^3 = 8i and (-3i)^2 = -9, so the product is -72i.",
+    "(A) i√18 × i√12 = i^1√216 = -6√6 ; (B) -6i^2 = 6 ; (C) 24i^2 = -24 ; (D) (-2i)^3 = 8i and (-3i)^2 = -9, so the product is -72i.",
+    "(A) i√18 × i√12 = i^2√216 = -6√6 ; (B) -6i^2 = 6 ; (C) 24i^2 = -24 ; (D) (-2i)^3 = 8i and (-3i)^2 = -9, so the product is -72i."
+   ]
   },
   {
    "id": "g|sec-1|math|en|0#3",
@@ -35,12 +47,18 @@
   {
    "id": "g|sec-1|math|en|0#4",
    "lessonId": "g|sec-1|math|en|0",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Rewrite each of the following in the form a + bi: (A) (2 + 3i) - (1 - 2i)  (B) (1 + 2i³)(2 + 3i⁵ + 4i⁶).",
-   "answer": "(A) 1 + 5i ; (B) i³ = -i, i⁵ = i, i⁶ = -1, so the product is (1 - 2i)(3i - 2) = 4 + 7i.",
+   "answer": "(A) 1 + 5i ; (B) i^3 = -i, i^5 = i, i^6 = -1, so the product is (1 - 2i)(3i - 2) = 4 + 7i.",
    "generated": true,
    "sourcePage": 9,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "(A) 1 + 5i ; (B) i^2 = -i, i^5 = i, i^6 = -1, so the product is (1 - 2i)(3i - 2) = 4 + 7i.",
+    "(A) 1 + 5i ; (B) i^5 = -i, i^5 = i, i^6 = -1, so the product is (1 - 2i)(3i - 2) = 4 + 7i.",
+    "(A) 1 + 5i ; (B) i^3 = -i, i^5 = i, i^6 = -1, so the product is (1 - 2i)(3i - 2) = 4 + 7i.",
+    "(A) 1 + 5i ; (B) i^4 = -i, i^5 = i, i^6 = -1, so the product is (1 - 2i)(3i - 2) = 4 + 7i."
+   ]
   },
   {
    "id": "g|sec-1|math|en|0#5",
@@ -55,32 +73,50 @@
   {
    "id": "g|sec-1|math|en|0#6",
    "lessonId": "g|sec-1|math|en|0",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Solve each of the following equations: (A) 3x² + 12 = 0  (B) 4y² + 20 = 0  (C) 4z² + 72 = 0  (D) (2/5)y² + 15 = 0.",
-   "answer": "(A) x² = -4, so x = ±2i ; (B) y² = -5, so y = ±√5 i ; (C) z² = -18, so z = ±3√2 i ; (D) y² = -75/2, so y = ±(5√6/2)i.",
+   "answer": "(A) x^2 = -4, so x = ±2i ; (B) y^2 = -5, so y = ±√5 i ; (C) z^2 = -18, so z = ±3√2 i ; (D) y^2 = -75/2, so y = ±(5√6/2)i.",
    "generated": true,
    "sourcePage": 9,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "(A) x^3 = -4, so x = ±2i ; (B) y^2 = -5, so y = ±√5 i ; (C) z^2 = -18, so z = ±3√2 i ; (D) y^2 = -75/2, so y = ±(5√6/2)i.",
+    "(A) x^4 = -4, so x = ±2i ; (B) y^2 = -5, so y = ±√5 i ; (C) z^2 = -18, so z = ±3√2 i ; (D) y^2 = -75/2, so y = ±(5√6/2)i.",
+    "(A) x^1 = -4, so x = ±2i ; (B) y^2 = -5, so y = ±√5 i ; (C) z^2 = -18, so z = ±3√2 i ; (D) y^2 = -75/2, so y = ±(5√6/2)i.",
+    "(A) x^2 = -4, so x = ±2i ; (B) y^2 = -5, so y = ±√5 i ; (C) z^2 = -18, so z = ±3√2 i ; (D) y^2 = -75/2, so y = ±(5√6/2)i."
+   ]
   },
   {
    "id": "g|sec-1|math|en|0#7",
    "lessonId": "g|sec-1|math|en|0",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Discover the error: Find the simplest form of (2 + 3i)²(2 - 3i). Ahmed wrote (2 + 3i)(2 + 3i)(2 - 3i) = (2 + 3i)(4 - 9i²) = 13(2 + 3i) = 26 + 39i, and Karim wrote (4 + 9i²)(2 - 3i) = -5(2 - 3i) = -10 + 15i. Which solution is correct and why?",
-   "answer": "Ahmed's solution is correct: (2 + 3i)² = 4 + 12i + 9i², not 4 + 9i². Karim treated the square as the square of each term and lost the middle term 12i, so the simplest form is 26 + 39i.",
+   "answer": "Ahmed's solution is correct: (2 + 3i)^2 = 4 + 12i + 9i^2, not 4 + 9i^2. Karim treated the square as the square of each term and lost the middle term 12i, so the simplest form is 26 + 39i.",
    "generated": true,
    "sourcePage": 9,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "Ahmed's solution is correct: (2 + 3i)^4 = 4 + 12i + 9i^2, not 4 + 9i^2. Karim treated the square as the square of each term and lost the middle term 12i, so the simplest form is 26 + 39i.",
+    "Ahmed's solution is correct: (2 + 3i)^3 = 4 + 12i + 9i^2, not 4 + 9i^2. Karim treated the square as the square of each term and lost the middle term 12i, so the simplest form is 26 + 39i.",
+    "Ahmed's solution is correct: (2 + 3i)^1 = 4 + 12i + 9i^2, not 4 + 9i^2. Karim treated the square as the square of each term and lost the middle term 12i, so the simplest form is 26 + 39i.",
+    "Ahmed's solution is correct: (2 + 3i)^2 = 4 + 12i + 9i^2, not 4 + 9i^2. Karim treated the square as the square of each term and lost the middle term 12i, so the simplest form is 26 + 39i."
+   ]
   },
   {
    "id": "g|sec-1|math|en|0#8",
    "lessonId": "g|sec-1|math|en|0",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Find in the simplest form: (1 - i)¹⁰.",
-   "answer": "(1 - i)² = -2i, so (1 - i)¹⁰ = ((1 - i)²)⁵ = (-2i)⁵ = -32i⁵ = -32i.",
+   "answer": "(1 - i)^2 = -2i, so (1 - i)^10 = ((1 - i)^2)^5 = (-2i)^5 = -32i^5 = -32i.",
    "generated": true,
    "sourcePage": 9,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "(1 - i)^1 = -2i, so (1 - i)^10 = ((1 - i)^2)^5 = (-2i)^5 = -32i^5 = -32i.",
+    "(1 - i)^3 = -2i, so (1 - i)^10 = ((1 - i)^2)^5 = (-2i)^5 = -32i^5 = -32i.",
+    "(1 - i)^4 = -2i, so (1 - i)^10 = ((1 - i)^2)^5 = (-2i)^5 = -32i^5 = -32i.",
+    "(1 - i)^2 = -2i, so (1 - i)^10 = ((1 - i)^2)^5 = (-2i)^5 = -32i^5 = -32i."
+   ]
   },
   {
    "id": "g|sec-1|math|en|0#9",
@@ -95,12 +131,18 @@
   {
    "id": "g|sec-1|math|en|0#10",
    "lessonId": "g|sec-1|math|en|0",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Is the sum of two conjugate numbers always a real number? Explain, and answer the same question for their product.",
-   "answer": "Yes: (a + bi) + (a - bi) = 2a, which is real, and (a + bi)(a - bi) = a² + b², which is also real.",
+   "answer": "Yes: (a + bi) + (a - bi) = 2a, which is real, and (a + bi)(a - bi) = a^2 + b^2, which is also real.",
    "generated": true,
    "sourcePage": 8,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "Yes: (a + bi) + (a - bi) = 2a, which is real, and (a + bi)(a - bi) = a^3 + b^2, which is also real.",
+    "Yes: (a + bi) + (a - bi) = 2a, which is real, and (a + bi)(a - bi) = a^2 + b^2, which is also real.",
+    "Yes: (a + bi) + (a - bi) = 2a, which is real, and (a + bi)(a - bi) = a^1 + b^2, which is also real.",
+    "Yes: (a + bi) + (a - bi) = 2a, which is real, and (a + bi)(a - bi) = a^4 + b^2, which is also real."
+   ]
   },
   {
    "id": "g|sec-1|math|en|0#11",
@@ -141,32 +183,50 @@
   {
    "id": "g|sec-1|math|en|0#14",
    "lessonId": "g|sec-1|math|en|0",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Solve the equation x² + 9 = 0 in the set of complex numbers.",
-   "answer": "x² = -9 = 9i², so x = ±3i and the solution set is {-3i ; 3i}.",
+   "answer": "x^2 = -9 = 9i^2, so x = ±3i and the solution set is {-3i ; 3i}.",
    "generated": true,
    "sourcePage": 6,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "x^1 = -9 = 9i^2, so x = ±3i and the solution set is {-3i ; 3i}.",
+    "x^2 = -9 = 9i^2, so x = ±3i and the solution set is {-3i ; 3i}.",
+    "x^4 = -9 = 9i^2, so x = ±3i and the solution set is {-3i ; 3i}.",
+    "x^3 = -9 = 9i^2, so x = ±3i and the solution set is {-3i ; 3i}."
+   ]
   },
   {
    "id": "g|sec-1|math|en|0#15",
    "lessonId": "g|sec-1|math|en|0",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Simplify (2 + 3i)(2 - 3i) and say whether the result is real.",
-   "answer": "(2 + 3i)(2 - 3i) = 4 - 9i² = 4 + 9 = 13, which is a real number.",
+   "answer": "(2 + 3i)(2 - 3i) = 4 - 9i^2 = 4 + 9 = 13, which is a real number.",
    "generated": true,
    "sourcePage": 7,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "(2 + 3i)(2 - 3i) = 4 - 9i^1 = 4 + 9 = 13, which is a real number.",
+    "(2 + 3i)(2 - 3i) = 4 - 9i^3 = 4 + 9 = 13, which is a real number.",
+    "(2 + 3i)(2 - 3i) = 4 - 9i^2 = 4 + 9 = 13, which is a real number.",
+    "(2 + 3i)(2 - 3i) = 4 - 9i^4 = 4 + 9 = 13, which is a real number."
+   ]
   },
   {
    "id": "g|sec-1|math|en|0#16",
    "lessonId": "g|sec-1|math|en|0",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Write the number (1 + i)/(1 - i) in the form a + bi.",
-   "answer": "(1 + i)/(1 - i) = (1 + i)²/((1 - i)(1 + i)) = 2i/2 = i.",
+   "answer": "(1 + i)/(1 - i) = (1 + i)^2/((1 - i)(1 + i)) = 2i/2 = i.",
    "generated": true,
    "sourcePage": 7,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "(1 + i)/(1 - i) = (1 + i)^1/((1 - i)(1 + i)) = 2i/2 = i.",
+    "(1 + i)/(1 - i) = (1 + i)^3/((1 - i)(1 + i)) = 2i/2 = i.",
+    "(1 + i)/(1 - i) = (1 + i)^2/((1 - i)(1 + i)) = 2i/2 = i.",
+    "(1 + i)/(1 - i) = (1 + i)^4/((1 - i)(1 + i)) = 2i/2 = i."
+   ]
   },
   {
    "id": "g|sec-1|math|en|1#1",
@@ -233,32 +293,50 @@
   {
    "id": "g|sec-1|math|en|1#6",
    "lessonId": "g|sec-1|math|en|1",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Discover the error: what is the number of solutions of the equation 2x² - 6x = 5 in R? Ahmed computed b² - 4ac = 36 - 40 = -4 and concluded there is no real solution, while Karim computed b² - 4ac = 36 + 40 = 76 and concluded there are two real different solutions. Which is correct and why?",
-   "answer": "Karim is correct: the equation must first be written 2x² - 6x - 5 = 0, so c = -5 and the discriminant is 36 - 4(2)(-5) = 76 > 0. Ahmed took c = 5 and changed the sign of the discriminant.",
+   "answer": "Karim is correct: the equation must first be written 2x^2 - 6x - 5 = 0, so c = -5 and the discriminant is 36 - 4(2)(-5) = 76 > 0. Ahmed took c = 5 and changed the sign of the discriminant.",
    "generated": true,
    "sourcePage": 13,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "Karim is correct: the equation must first be written 2x^1 - 6x - 5 = 0, so c = -5 and the discriminant is 36 - 4(2)(-5) = 76 > 0. Ahmed took c = 5 and changed the sign of the discriminant.",
+    "Karim is correct: the equation must first be written 2x^3 - 6x - 5 = 0, so c = -5 and the discriminant is 36 - 4(2)(-5) = 76 > 0. Ahmed took c = 5 and changed the sign of the discriminant.",
+    "Karim is correct: the equation must first be written 2x^2 - 6x - 5 = 0, so c = -5 and the discriminant is 36 - 4(2)(-5) = 76 > 0. Ahmed took c = 5 and changed the sign of the discriminant.",
+    "Karim is correct: the equation must first be written 2x^4 - 6x - 5 = 0, so c = -5 and the discriminant is 36 - 4(2)(-5) = 76 > 0. Ahmed took c = 5 and changed the sign of the discriminant."
+   ]
   },
   {
    "id": "g|sec-1|math|en|1#7",
    "lessonId": "g|sec-1|math|en|1",
-   "format": "open",
+   "format": "mcq",
    "prompt": "If the two roots of the equation x² + 2(K - 1)x + (2K + 1) = 0 are equal, find the real values of K and then find the two roots.",
-   "answer": "4(K - 1)² - 4(2K + 1) = 0 gives K² - 4K = 0, so K = 0 or K = 4 ; the repeated root is -(K - 1), i.e. 1 when K = 0 and -3 when K = 4.",
+   "answer": "4(K - 1)^2 - 4(2K + 1) = 0 gives K^2 - 4K = 0, so K = 0 or K = 4 ; the repeated root is -(K - 1), i.e. 1 when K = 0 and -3 when K = 4.",
    "generated": true,
    "sourcePage": 13,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "4(K - 1)^2 - 4(2K + 1) = 0 gives K^2 - 4K = 0, so K = 0 or K = 4 ; the repeated root is -(K - 1), i.e. 1 when K = 0 and -3 when K = 4.",
+    "4(K - 1)^3 - 4(2K + 1) = 0 gives K^2 - 4K = 0, so K = 0 or K = 4 ; the repeated root is -(K - 1), i.e. 1 when K = 0 and -3 when K = 4.",
+    "4(K - 1)^4 - 4(2K + 1) = 0 gives K^2 - 4K = 0, so K = 0 or K = 4 ; the repeated root is -(K - 1), i.e. 1 when K = 0 and -3 when K = 4.",
+    "4(K - 1)^1 - 4(2K + 1) = 0 gives K^2 - 4K = 0, so K = 0 or K = 4 ; the repeated root is -(K - 1), i.e. 1 when K = 0 and -3 when K = 4."
+   ]
   },
   {
    "id": "g|sec-1|math|en|1#8",
    "lessonId": "g|sec-1|math|en|1",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Critical thinking: solve the equation 36x² - 48x + 25 = 0 in the set of complex numbers.",
-   "answer": "The discriminant is 2304 - 3600 = -1296 = (36i)², so x = (48 ± 36i)/72 = 2/3 ± (1/2)i.",
+   "answer": "The discriminant is 2304 - 3600 = -1296 = (36i)^2, so x = (48 ± 36i)/72 = 2/3 ± (1/2)i.",
    "generated": true,
    "sourcePage": 13,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "The discriminant is 2304 - 3600 = -1296 = (36i)^4, so x = (48 ± 36i)/72 = 2/3 ± (1/2)i.",
+    "The discriminant is 2304 - 3600 = -1296 = (36i)^1, so x = (48 ± 36i)/72 = 2/3 ± (1/2)i.",
+    "The discriminant is 2304 - 3600 = -1296 = (36i)^2, so x = (48 ± 36i)/72 = 2/3 ± (1/2)i.",
+    "The discriminant is 2304 - 3600 = -1296 = (36i)^3, so x = (48 ± 36i)/72 = 2/3 ± (1/2)i."
+   ]
   },
   {
    "id": "g|sec-1|math|en|1#9",
@@ -283,42 +361,66 @@
   {
    "id": "g|sec-1|math|en|1#11",
    "lessonId": "g|sec-1|math|en|1",
-   "format": "open",
+   "format": "mcq",
    "prompt": "If the two roots of the equation x² - 2kx + 7k - 6x + 9 = 0 are equal, find the real values of K and then find the two roots.",
-   "answer": "The equation is x² - (2k + 6)x + (7k + 9) = 0, so (2k + 6)² - 4(7k + 9) = 0 gives 4k² - 4k = 0, K = 0 or K = 1 ; the repeated root is k + 3, i.e. 3 when K = 0 and 4 when K = 1.",
+   "answer": "The equation is x^2 - (2k + 6)x + (7k + 9) = 0, so (2k + 6)^2 - 4(7k + 9) = 0 gives 4k^2 - 4k = 0, K = 0 or K = 1 ; the repeated root is k + 3, i.e. 3 when K = 0 and 4 when K = 1.",
    "generated": true,
    "sourcePage": 11,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "The equation is x^2 - (2k + 6)x + (7k + 9) = 0, so (2k + 6)^2 - 4(7k + 9) = 0 gives 4k^2 - 4k = 0, K = 0 or K = 1 ; the repeated root is k + 3, i.e. 3 when K = 0 and 4 when K = 1.",
+    "The equation is x^1 - (2k + 6)x + (7k + 9) = 0, so (2k + 6)^2 - 4(7k + 9) = 0 gives 4k^2 - 4k = 0, K = 0 or K = 1 ; the repeated root is k + 3, i.e. 3 when K = 0 and 4 when K = 1.",
+    "The equation is x^4 - (2k + 6)x + (7k + 9) = 0, so (2k + 6)^2 - 4(7k + 9) = 0 gives 4k^2 - 4k = 0, K = 0 or K = 1 ; the repeated root is k + 3, i.e. 3 when K = 0 and 4 when K = 1.",
+    "The equation is x^3 - (2k + 6)x + (7k + 9) = 0, so (2k + 6)^2 - 4(7k + 9) = 0 gives 4k^2 - 4k = 0, K = 0 or K = 1 ; the repeated root is k + 3, i.e. 3 when K = 0 and 4 when K = 1."
+   ]
   },
   {
    "id": "g|sec-1|math|en|1#12",
    "lessonId": "g|sec-1|math|en|1",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Determine the type of the two roots of each of the following equations: (A) 6x² = 19x - 15  (B) 12x - 4x² = 9  (C) x(x - 2) = 5  (D) x(x + 5) = 2(x - 7).",
-   "answer": "(A) 6x² - 19x + 15 = 0, discriminant 1 > 0: two different real roots ; (B) 4x² - 12x + 9 = 0, discriminant 0: two equal real roots ; (C) x² - 2x - 5 = 0, discriminant 24 > 0: two different real roots ; (D) x² + 3x + 14 = 0, discriminant -47 < 0: two complex conjugate roots.",
+   "answer": "(A) 6x^2 - 19x + 15 = 0, discriminant 1 > 0: two different real roots ; (B) 4x^2 - 12x + 9 = 0, discriminant 0: two equal real roots ; (C) x^2 - 2x - 5 = 0, discriminant 24 > 0: two different real roots ; (D) x^2 + 3x + 14 = 0, discriminant -47 < 0: two complex conjugate roots.",
    "generated": true,
    "sourcePage": 11,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "(A) 6x^2 - 19x + 15 = 0, discriminant 1 > 0: two different real roots ; (B) 4x^2 - 12x + 9 = 0, discriminant 0: two equal real roots ; (C) x^2 - 2x - 5 = 0, discriminant 24 > 0: two different real roots ; (D) x^2 + 3x + 14 = 0, discriminant -47 < 0: two complex conjugate roots.",
+    "(A) 6x^3 - 19x + 15 = 0, discriminant 1 > 0: two different real roots ; (B) 4x^2 - 12x + 9 = 0, discriminant 0: two equal real roots ; (C) x^2 - 2x - 5 = 0, discriminant 24 > 0: two different real roots ; (D) x^2 + 3x + 14 = 0, discriminant -47 < 0: two complex conjugate roots.",
+    "(A) 6x^4 - 19x + 15 = 0, discriminant 1 > 0: two different real roots ; (B) 4x^2 - 12x + 9 = 0, discriminant 0: two equal real roots ; (C) x^2 - 2x - 5 = 0, discriminant 24 > 0: two different real roots ; (D) x^2 + 3x + 14 = 0, discriminant -47 < 0: two complex conjugate roots.",
+    "(A) 6x^1 - 19x + 15 = 0, discriminant 1 > 0: two different real roots ; (B) 4x^2 - 12x + 9 = 0, discriminant 0: two equal real roots ; (C) x^2 - 2x - 5 = 0, discriminant 24 > 0: two different real roots ; (D) x^2 + 3x + 14 = 0, discriminant -47 < 0: two complex conjugate roots."
+   ]
   },
   {
    "id": "g|sec-1|math|en|1#13",
    "lessonId": "g|sec-1|math|en|1",
-   "format": "open",
+   "format": "mcq",
    "prompt": "If the two roots of the equation x² + 2(K - 1)x + 9 = 0 are equal, find the real values of K and check your answer.",
-   "answer": "4(K - 1)² - 36 = 0 gives (K - 1)² = 9, so K = 4 or K = -2 ; for K = 4 the equation is x² + 6x + 9 = 0 with the repeated root -3, and for K = -2 it is x² - 6x + 9 = 0 with the repeated root 3.",
+   "answer": "4(K - 1)^2 - 36 = 0 gives (K - 1)^2 = 9, so K = 4 or K = -2 ; for K = 4 the equation is x^2 + 6x + 9 = 0 with the repeated root -3, and for K = -2 it is x^2 - 6x + 9 = 0 with the repeated root 3.",
    "generated": true,
    "sourcePage": 12,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "4(K - 1)^4 - 36 = 0 gives (K - 1)^2 = 9, so K = 4 or K = -2 ; for K = 4 the equation is x^2 + 6x + 9 = 0 with the repeated root -3, and for K = -2 it is x^2 - 6x + 9 = 0 with the repeated root 3.",
+    "4(K - 1)^1 - 36 = 0 gives (K - 1)^2 = 9, so K = 4 or K = -2 ; for K = 4 the equation is x^2 + 6x + 9 = 0 with the repeated root -3, and for K = -2 it is x^2 - 6x + 9 = 0 with the repeated root 3.",
+    "4(K - 1)^2 - 36 = 0 gives (K - 1)^2 = 9, so K = 4 or K = -2 ; for K = 4 the equation is x^2 + 6x + 9 = 0 with the repeated root -3, and for K = -2 it is x^2 - 6x + 9 = 0 with the repeated root 3.",
+    "4(K - 1)^3 - 36 = 0 gives (K - 1)^2 = 9, so K = 4 or K = -2 ; for K = 4 the equation is x^2 + 6x + 9 = 0 with the repeated root -3, and for K = -2 it is x^2 - 6x + 9 = 0 with the repeated root 3."
+   ]
   },
   {
    "id": "g|sec-1|math|en|1#14",
    "lessonId": "g|sec-1|math|en|1",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Critical thinking: if the discriminant is negative, is it necessary that the two roots of the quadratic equation in the set of complex numbers are conjugate numbers? Give an example to explain.",
-   "answer": "Yes, when the coefficients are real: the roots are (-b ± i√(4ac - b²))/2a, which differ only in the sign of the imaginary part. For example x² - 2x + 5 = 0 has the roots 2 + i and 2 - i.",
+   "answer": "Yes, when the coefficients are real: the roots are (-b ± i√(4ac - b^2))/2a, which differ only in the sign of the imaginary part. For example x^2 - 2x + 5 = 0 has the roots 2 + i and 2 - i.",
    "generated": true,
    "sourcePage": 12,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "Yes, when the coefficients are real: the roots are (-b ± i√(4ac - b^4))/2a, which differ only in the sign of the imaginary part. For example x^2 - 2x + 5 = 0 has the roots 2 + i and 2 - i.",
+    "Yes, when the coefficients are real: the roots are (-b ± i√(4ac - b^1))/2a, which differ only in the sign of the imaginary part. For example x^2 - 2x + 5 = 0 has the roots 2 + i and 2 - i.",
+    "Yes, when the coefficients are real: the roots are (-b ± i√(4ac - b^2))/2a, which differ only in the sign of the imaginary part. For example x^2 - 2x + 5 = 0 has the roots 2 + i and 2 - i.",
+    "Yes, when the coefficients are real: the roots are (-b ± i√(4ac - b^3))/2a, which differ only in the sign of the imaginary part. For example x^2 - 2x + 5 = 0 has the roots 2 + i and 2 - i."
+   ]
   },
   {
    "id": "g|sec-1|math|en|2#1",
@@ -343,22 +445,34 @@
   {
    "id": "g|sec-1|math|en|2#3",
    "lessonId": "g|sec-1|math|en|2",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Write the quadratic equation each of whose two roots increases by 1 than each of the two roots of the equation x² - 3x + 2 = 0.",
-   "answer": "The roots of x² - 3x + 2 = 0 are 1 and 2, so the new roots are 2 and 3: the equation is x² - 5x + 6 = 0.",
+   "answer": "The roots of x^2 - 3x + 2 = 0 are 1 and 2, so the new roots are 2 and 3: the equation is x^2 - 5x + 6 = 0.",
    "generated": true,
    "sourcePage": 18,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "The roots of x^2 - 3x + 2 = 0 are 1 and 2, so the new roots are 2 and 3: the equation is x^2 - 5x + 6 = 0.",
+    "The roots of x^1 - 3x + 2 = 0 are 1 and 2, so the new roots are 2 and 3: the equation is x^2 - 5x + 6 = 0.",
+    "The roots of x^4 - 3x + 2 = 0 are 1 and 2, so the new roots are 2 and 3: the equation is x^2 - 5x + 6 = 0.",
+    "The roots of x^3 - 3x + 2 = 0 are 1 and 2, so the new roots are 2 and 3: the equation is x^2 - 5x + 6 = 0."
+   ]
   },
   {
    "id": "g|sec-1|math|en|2#4",
    "lessonId": "g|sec-1|math|en|2",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Write the quadratic equation each of whose two roots decreases by 1 than each of the two roots of the equation x² - 5x + 6 = 0.",
-   "answer": "The roots are 2 and 3, so the new roots are 1 and 2: the equation is x² - 3x + 2 = 0.",
+   "answer": "The roots are 2 and 3, so the new roots are 1 and 2: the equation is x^2 - 3x + 2 = 0.",
    "generated": true,
    "sourcePage": 18,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "The roots are 2 and 3, so the new roots are 1 and 2: the equation is x^1 - 3x + 2 = 0.",
+    "The roots are 2 and 3, so the new roots are 1 and 2: the equation is x^4 - 3x + 2 = 0.",
+    "The roots are 2 and 3, so the new roots are 1 and 2: the equation is x^2 - 3x + 2 = 0.",
+    "The roots are 2 and 3, so the new roots are 1 and 2: the equation is x^3 - 3x + 2 = 0."
+   ]
   },
   {
    "id": "g|sec-1|math|en|2#5",
@@ -421,12 +535,18 @@
   {
    "id": "g|sec-1|math|en|2#9",
    "lessonId": "g|sec-1|math|en|2",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Find the value of a, then find the other root in each of the following: (A) x = -1 is one of the two roots of x² - 2x + a = 0  (B) x = 2 is one of the two roots of a x² - 5x + a = 0.",
-   "answer": "(A) 1 + 2 + a = 0, so a = -3 and the other root is 3 ; (B) 4a - 10 + a = 0, so a = 2, the equation is 2x² - 5x + 2 = 0 and the other root is 1/2.",
+   "answer": "(A) 1 + 2 + a = 0, so a = -3 and the other root is 3 ; (B) 4a - 10 + a = 0, so a = 2, the equation is 2x^2 - 5x + 2 = 0 and the other root is 1/2.",
    "generated": true,
    "sourcePage": 18,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "(A) 1 + 2 + a = 0, so a = -3 and the other root is 3 ; (B) 4a - 10 + a = 0, so a = 2, the equation is 2x^1 - 5x + 2 = 0 and the other root is 1/2.",
+    "(A) 1 + 2 + a = 0, so a = -3 and the other root is 3 ; (B) 4a - 10 + a = 0, so a = 2, the equation is 2x^3 - 5x + 2 = 0 and the other root is 1/2.",
+    "(A) 1 + 2 + a = 0, so a = -3 and the other root is 3 ; (B) 4a - 10 + a = 0, so a = 2, the equation is 2x^2 - 5x + 2 = 0 and the other root is 1/2.",
+    "(A) 1 + 2 + a = 0, so a = -3 and the other root is 3 ; (B) 4a - 10 + a = 0, so a = 2, the equation is 2x^4 - 5x + 2 = 0 and the other root is 1/2."
+   ]
   },
   {
    "id": "g|sec-1|math|en|2#10",
@@ -441,12 +561,18 @@
   {
    "id": "g|sec-1|math|en|2#11",
    "lessonId": "g|sec-1|math|en|2",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Investigate the type of the two roots in each of the following equations, then find the solution set of each equation: (A) x² + 2x - 35 = 0  (B) 2x² + 3x + 7 = 0  (C) x(x - 4) + 5 = 0  (D) 3x(3x - 8) + 16 = 0.",
-   "answer": "(A) discriminant 144 > 0, two different real roots 5 and -7 ; (B) discriminant -47 < 0, two complex conjugate roots (-3 ± i√47)/4 ; (C) x² - 4x + 5 = 0, discriminant -4, roots 2 ± i ; (D) 9x² - 24x + 16 = 0, discriminant 0, one repeated root 4/3.",
+   "answer": "(A) discriminant 144 > 0, two different real roots 5 and -7 ; (B) discriminant -47 < 0, two complex conjugate roots (-3 ± i√47)/4 ; (C) x^2 - 4x + 5 = 0, discriminant -4, roots 2 ± i ; (D) 9x^2 - 24x + 16 = 0, discriminant 0, one repeated root 4/3.",
    "generated": true,
    "sourcePage": 19,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "(A) discriminant 144 > 0, two different real roots 5 and -7 ; (B) discriminant -47 < 0, two complex conjugate roots (-3 ± i√47)/4 ; (C) x^4 - 4x + 5 = 0, discriminant -4, roots 2 ± i ; (D) 9x^2 - 24x + 16 = 0, discriminant 0, one repeated root 4/3.",
+    "(A) discriminant 144 > 0, two different real roots 5 and -7 ; (B) discriminant -47 < 0, two complex conjugate roots (-3 ± i√47)/4 ; (C) x^3 - 4x + 5 = 0, discriminant -4, roots 2 ± i ; (D) 9x^2 - 24x + 16 = 0, discriminant 0, one repeated root 4/3.",
+    "(A) discriminant 144 > 0, two different real roots 5 and -7 ; (B) discriminant -47 < 0, two complex conjugate roots (-3 ± i√47)/4 ; (C) x^1 - 4x + 5 = 0, discriminant -4, roots 2 ± i ; (D) 9x^2 - 24x + 16 = 0, discriminant 0, one repeated root 4/3.",
+    "(A) discriminant 144 > 0, two different real roots 5 and -7 ; (B) discriminant -47 < 0, two complex conjugate roots (-3 ± i√47)/4 ; (C) x^2 - 4x + 5 = 0, discriminant -4, roots 2 ± i ; (D) 9x^2 - 24x + 16 = 0, discriminant 0, one repeated root 4/3."
+   ]
   },
   {
    "id": "g|sec-1|math|en|2#12",
@@ -491,62 +617,98 @@
   {
    "id": "g|sec-1|math|en|2#16",
    "lessonId": "g|sec-1|math|en|2",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Find the value of K if one root of the equation 4K x² + 7x + K² + 4 = 0 is the multiplicative inverse of the other root.",
-   "answer": "The product of the roots must be 1, so (K² + 4)/(4K) = 1, which gives K² - 4K + 4 = 0 and K = 2.",
+   "answer": "The product of the roots must be 1, so (K^2 + 4)/(4K) = 1, which gives K^2 - 4K + 4 = 0 and K = 2.",
    "generated": true,
    "sourcePage": 19,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "The product of the roots must be 1, so (K^4 + 4)/(4K) = 1, which gives K^2 - 4K + 4 = 0 and K = 2.",
+    "The product of the roots must be 1, so (K^1 + 4)/(4K) = 1, which gives K^2 - 4K + 4 = 0 and K = 2.",
+    "The product of the roots must be 1, so (K^2 + 4)/(4K) = 1, which gives K^2 - 4K + 4 = 0 and K = 2.",
+    "The product of the roots must be 1, so (K^3 + 4)/(4K) = 1, which gives K^2 - 4K + 4 = 0 and K = 2."
+   ]
   },
   {
    "id": "g|sec-1|math|en|2#17",
    "lessonId": "g|sec-1|math|en|2",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Form the quadratic equation whose two roots are: (A) -2, 4  (B) -5i, 5i  (C) 2/3, 3/2  (D) 1 - 3i, 1 + 3i  (E) 3 - 2√2 i, 3 + 2√2 i.",
-   "answer": "(A) x² - 2x - 8 = 0 ; (B) x² + 25 = 0 ; (C) 6x² - 13x + 6 = 0 ; (D) x² - 2x + 10 = 0 ; (E) x² - 6x + 17 = 0.",
+   "answer": "(A) x^2 - 2x - 8 = 0 ; (B) x^2 + 25 = 0 ; (C) 6x^2 - 13x + 6 = 0 ; (D) x^2 - 2x + 10 = 0 ; (E) x^2 - 6x + 17 = 0.",
    "generated": true,
    "sourcePage": 19,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "(A) x^2 - 2x - 8 = 0 ; (B) x^2 + 25 = 0 ; (C) 6x^2 - 13x + 6 = 0 ; (D) x^2 - 2x + 10 = 0 ; (E) x^2 - 6x + 17 = 0.",
+    "(A) x^3 - 2x - 8 = 0 ; (B) x^2 + 25 = 0 ; (C) 6x^2 - 13x + 6 = 0 ; (D) x^2 - 2x + 10 = 0 ; (E) x^2 - 6x + 17 = 0.",
+    "(A) x^4 - 2x - 8 = 0 ; (B) x^2 + 25 = 0 ; (C) 6x^2 - 13x + 6 = 0 ; (D) x^2 - 2x + 10 = 0 ; (E) x^2 - 6x + 17 = 0.",
+    "(A) x^1 - 2x - 8 = 0 ; (B) x^2 + 25 = 0 ; (C) 6x^2 - 13x + 6 = 0 ; (D) x^2 - 2x + 10 = 0 ; (E) x^2 - 6x + 17 = 0."
+   ]
   },
   {
    "id": "g|sec-1|math|en|2#18",
    "lessonId": "g|sec-1|math|en|2",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Find the quadratic equation in which each of the two roots is twice one of the roots of the equation 2x² - 8x + 5 = 0.",
-   "answer": "The sum of the roots is 4 and their product is 5/2, so the new sum is 8 and the new product is 10: the equation is x² - 8x + 10 = 0.",
+   "answer": "The sum of the roots is 4 and their product is 5/2, so the new sum is 8 and the new product is 10: the equation is x^2 - 8x + 10 = 0.",
    "generated": true,
    "sourcePage": 19,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "The sum of the roots is 4 and their product is 5/2, so the new sum is 8 and the new product is 10: the equation is x^3 - 8x + 10 = 0.",
+    "The sum of the roots is 4 and their product is 5/2, so the new sum is 8 and the new product is 10: the equation is x^2 - 8x + 10 = 0.",
+    "The sum of the roots is 4 and their product is 5/2, so the new sum is 8 and the new product is 10: the equation is x^4 - 8x + 10 = 0.",
+    "The sum of the roots is 4 and their product is 5/2, so the new sum is 8 and the new product is 10: the equation is x^1 - 8x + 10 = 0."
+   ]
   },
   {
    "id": "g|sec-1|math|en|2#19",
    "lessonId": "g|sec-1|math|en|2",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Find the quadratic equation in which each of the two roots exceeds by 1 one of the two roots of the equation x² - 7x - 9 = 0.",
-   "answer": "The sum is 7 and the product is -9, so the new sum is 9 and the new product is -9 + 7 + 1 = -1: the equation is x² - 9x - 1 = 0.",
+   "answer": "The sum is 7 and the product is -9, so the new sum is 9 and the new product is -9 + 7 + 1 = -1: the equation is x^2 - 9x - 1 = 0.",
    "generated": true,
    "sourcePage": 19,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "The sum is 7 and the product is -9, so the new sum is 9 and the new product is -9 + 7 + 1 = -1: the equation is x^1 - 9x - 1 = 0.",
+    "The sum is 7 and the product is -9, so the new sum is 9 and the new product is -9 + 7 + 1 = -1: the equation is x^3 - 9x - 1 = 0.",
+    "The sum is 7 and the product is -9, so the new sum is 9 and the new product is -9 + 7 + 1 = -1: the equation is x^2 - 9x - 1 = 0.",
+    "The sum is 7 and the product is -9, so the new sum is 9 and the new product is -9 + 7 + 1 = -1: the equation is x^4 - 9x - 1 = 0."
+   ]
   },
   {
    "id": "g|sec-1|math|en|2#20",
    "lessonId": "g|sec-1|math|en|2",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Find the quadratic equation in which each of its two roots equals the square of the corresponding root of the equation x² + 3x - 5 = 0.",
-   "answer": "The sum is -3 and the product is -5, so r² + s² = 9 + 10 = 19 and r²s² = 25: the equation is x² - 19x + 25 = 0.",
+   "answer": "The sum is -3 and the product is -5, so r^2 + s^2 = 9 + 10 = 19 and r^2s^2 = 25: the equation is x^2 - 19x + 25 = 0.",
    "generated": true,
    "sourcePage": 19,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "The sum is -3 and the product is -5, so r^3 + s^2 = 9 + 10 = 19 and r^2s^2 = 25: the equation is x^2 - 19x + 25 = 0.",
+    "The sum is -3 and the product is -5, so r^1 + s^2 = 9 + 10 = 19 and r^2s^2 = 25: the equation is x^2 - 19x + 25 = 0.",
+    "The sum is -3 and the product is -5, so r^2 + s^2 = 9 + 10 = 19 and r^2s^2 = 25: the equation is x^2 - 19x + 25 = 0.",
+    "The sum is -3 and the product is -5, so r^4 + s^2 = 9 + 10 = 19 and r^2s^2 = 25: the equation is x^2 - 19x + 25 = 0."
+   ]
   },
   {
    "id": "g|sec-1|math|en|2#21",
    "lessonId": "g|sec-1|math|en|2",
-   "format": "open",
+   "format": "mcq",
    "prompt": "If L and M are the two roots of the equation x² - 7x + 3 = 0, find the quadratic equation whose roots are: (A) 2L, 2M  (B) L + 2, M + 2  (C) 2/L, 2/M  (D) L + M, L M.",
-   "answer": "L + M = 7 and L M = 3. (A) sum 14, product 12: x² - 14x + 12 = 0 ; (B) sum 11, product 21: x² - 11x + 21 = 0 ; (C) sum 14/3, product 4/3: 3x² - 14x + 4 = 0 ; (D) the roots are 7 and 3: x² - 10x + 21 = 0.",
+   "answer": "L + M = 7 and L M = 3. (A) sum 14, product 12: x^2 - 14x + 12 = 0 ; (B) sum 11, product 21: x^2 - 11x + 21 = 0 ; (C) sum 14/3, product 4/3: 3x^2 - 14x + 4 = 0 ; (D) the roots are 7 and 3: x^2 - 10x + 21 = 0.",
    "generated": true,
    "sourcePage": 19,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "L + M = 7 and L M = 3. (A) sum 14, product 12: x^3 - 14x + 12 = 0 ; (B) sum 11, product 21: x^2 - 11x + 21 = 0 ; (C) sum 14/3, product 4/3: 3x^2 - 14x + 4 = 0 ; (D) the roots are 7 and 3: x^2 - 10x + 21 = 0.",
+    "L + M = 7 and L M = 3. (A) sum 14, product 12: x^1 - 14x + 12 = 0 ; (B) sum 11, product 21: x^2 - 11x + 21 = 0 ; (C) sum 14/3, product 4/3: 3x^2 - 14x + 4 = 0 ; (D) the roots are 7 and 3: x^2 - 10x + 21 = 0.",
+    "L + M = 7 and L M = 3. (A) sum 14, product 12: x^4 - 14x + 12 = 0 ; (B) sum 11, product 21: x^2 - 11x + 21 = 0 ; (C) sum 14/3, product 4/3: 3x^2 - 14x + 4 = 0 ; (D) the roots are 7 and 3: x^2 - 10x + 21 = 0.",
+    "L + M = 7 and L M = 3. (A) sum 14, product 12: x^2 - 14x + 12 = 0 ; (B) sum 11, product 21: x^2 - 11x + 21 = 0 ; (C) sum 14/3, product 4/3: 3x^2 - 14x + 4 = 0 ; (D) the roots are 7 and 3: x^2 - 10x + 21 = 0."
+   ]
   },
   {
    "id": "g|sec-1|math|en|3#1",
@@ -561,22 +723,34 @@
   {
    "id": "g|sec-1|math|en|3#2",
    "lessonId": "g|sec-1|math|en|3",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Complete: the sign of the function f, where f(x) = x² + 1, is ______ in the interval ______",
-   "answer": "x² + 1 > 0 for every real x, so the sign is positive in the interval R.",
+   "answer": "x^2 + 1 > 0 for every real x, so the sign is positive in the interval R.",
    "generated": true,
    "sourcePage": 25,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "x^4 + 1 > 0 for every real x, so the sign is positive in the interval R.",
+    "x^3 + 1 > 0 for every real x, so the sign is positive in the interval R.",
+    "x^2 + 1 > 0 for every real x, so the sign is positive in the interval R.",
+    "x^1 + 1 > 0 for every real x, so the sign is positive in the interval R."
+   ]
   },
   {
    "id": "g|sec-1|math|en|3#3",
    "lessonId": "g|sec-1|math|en|3",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Complete: the sign of the function f, where f(x) = x² - 6x + 9, is positive in the interval ______",
-   "answer": "f(x) = (x - 3)², which is positive for every x ≠ 3, so the interval is R - {3}, i.e. ]-∞, 3[ ∪ ]3, ∞[.",
+   "answer": "f(x) = (x - 3)^2, which is positive for every x ≠ 3, so the interval is R - {3}, i.e. ]-∞, 3[ ∪ ]3, ∞[.",
    "generated": true,
    "sourcePage": 25,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "f(x) = (x - 3)^4, which is positive for every x ≠ 3, so the interval is R - {3}, i.e. ]-∞, 3[ ∪ ]3, ∞[.",
+    "f(x) = (x - 3)^1, which is positive for every x ≠ 3, so the interval is R - {3}, i.e. ]-∞, 3[ ∪ ]3, ∞[.",
+    "f(x) = (x - 3)^3, which is positive for every x ≠ 3, so the interval is R - {3}, i.e. ]-∞, 3[ ∪ ]3, ∞[.",
+    "f(x) = (x - 3)^2, which is positive for every x ≠ 3, so the interval is R - {3}, i.e. ]-∞, 3[ ∪ ]3, ∞[."
+   ]
   },
   {
    "id": "g|sec-1|math|en|3#4",
@@ -681,12 +855,18 @@
   {
    "id": "g|sec-1|math|en|4#1",
    "lessonId": "g|sec-1|math|en|4",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Find the solution set of the inequality x² ≤ 9.",
-   "answer": "x² - 9 ≤ 0, so (x - 3)(x + 3) ≤ 0 and the solution set is [-3, 3].",
+   "answer": "x^2 - 9 ≤ 0, so (x - 3)(x + 3) ≤ 0 and the solution set is [-3, 3].",
    "generated": true,
    "sourcePage": 29,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "x^1 - 9 ≤ 0, so (x - 3)(x + 3) ≤ 0 and the solution set is [-3, 3].",
+    "x^2 - 9 ≤ 0, so (x - 3)(x + 3) ≤ 0 and the solution set is [-3, 3].",
+    "x^3 - 9 ≤ 0, so (x - 3)(x + 3) ≤ 0 and the solution set is [-3, 3].",
+    "x^4 - 9 ≤ 0, so (x - 3)(x + 3) ≤ 0 and the solution set is [-3, 3]."
+   ]
   },
   {
    "id": "g|sec-1|math|en|4#2",
@@ -711,12 +891,18 @@
   {
    "id": "g|sec-1|math|en|4#4",
    "lessonId": "g|sec-1|math|en|4",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Find the solution set of the inequality x² + 5 ≤ 1.",
-   "answer": "x² ≤ -4, which has no real solution: the solution set is the empty set ∅.",
+   "answer": "x^2 ≤ -4, which has no real solution: the solution set is the empty set ∅.",
    "generated": true,
    "sourcePage": 29,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "x^3 ≤ -4, which has no real solution: the solution set is the empty set ∅.",
+    "x^4 ≤ -4, which has no real solution: the solution set is the empty set ∅.",
+    "x^1 ≤ -4, which has no real solution: the solution set is the empty set ∅.",
+    "x^2 ≤ -4, which has no real solution: the solution set is the empty set ∅."
+   ]
   },
   {
    "id": "g|sec-1|math|en|4#5",
@@ -741,42 +927,66 @@
   {
    "id": "g|sec-1|math|en|4#7",
    "lessonId": "g|sec-1|math|en|4",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Find the solution set of the inequality x² > 6x - 9.",
-   "answer": "x² - 6x + 9 > 0, i.e. (x - 3)² > 0, which holds for every x except 3: the solution set is R - {3}.",
+   "answer": "x^2 - 6x + 9 > 0, i.e. (x - 3)^2 > 0, which holds for every x except 3: the solution set is R - {3}.",
    "generated": true,
    "sourcePage": 29,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "x^3 - 6x + 9 > 0, i.e. (x - 3)^2 > 0, which holds for every x except 3: the solution set is R - {3}.",
+    "x^1 - 6x + 9 > 0, i.e. (x - 3)^2 > 0, which holds for every x except 3: the solution set is R - {3}.",
+    "x^4 - 6x + 9 > 0, i.e. (x - 3)^2 > 0, which holds for every x except 3: the solution set is R - {3}.",
+    "x^2 - 6x + 9 > 0, i.e. (x - 3)^2 > 0, which holds for every x except 3: the solution set is R - {3}."
+   ]
   },
   {
    "id": "g|sec-1|math|en|4#8",
    "lessonId": "g|sec-1|math|en|4",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Find the solution set of the inequality 3x² ≤ 11x + 4.",
-   "answer": "3x² - 11x - 4 ≤ 0, i.e. (3x + 1)(x - 4) ≤ 0, so the solution set is [-1/3, 4].",
+   "answer": "3x^2 - 11x - 4 ≤ 0, i.e. (3x + 1)(x - 4) ≤ 0, so the solution set is [-1/3, 4].",
    "generated": true,
    "sourcePage": 29,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "3x^4 - 11x - 4 ≤ 0, i.e. (3x + 1)(x - 4) ≤ 0, so the solution set is [-1/3, 4].",
+    "3x^3 - 11x - 4 ≤ 0, i.e. (3x + 1)(x - 4) ≤ 0, so the solution set is [-1/3, 4].",
+    "3x^1 - 11x - 4 ≤ 0, i.e. (3x + 1)(x - 4) ≤ 0, so the solution set is [-1/3, 4].",
+    "3x^2 - 11x - 4 ≤ 0, i.e. (3x + 1)(x - 4) ≤ 0, so the solution set is [-1/3, 4]."
+   ]
   },
   {
    "id": "g|sec-1|math|en|4#9",
    "lessonId": "g|sec-1|math|en|4",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Find the solution set of the inequality x² - 4x + 4 > 0.",
-   "answer": "(x - 2)² > 0, which holds for every x except 2: the solution set is R - {2}.",
+   "answer": "(x - 2)^2 > 0, which holds for every x except 2: the solution set is R - {2}.",
    "generated": true,
    "sourcePage": 29,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "(x - 2)^2 > 0, which holds for every x except 2: the solution set is R - {2}.",
+    "(x - 2)^3 > 0, which holds for every x except 2: the solution set is R - {2}.",
+    "(x - 2)^4 > 0, which holds for every x except 2: the solution set is R - {2}.",
+    "(x - 2)^1 > 0, which holds for every x except 2: the solution set is R - {2}."
+   ]
   },
   {
    "id": "g|sec-1|math|en|4#10",
    "lessonId": "g|sec-1|math|en|4",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Find the solution set of the inequality 7 + x² - 4x < 0.",
-   "answer": "x² - 4x + 7 has discriminant 16 - 28 = -12 < 0 and a > 0, so it is positive for every x: the solution set is ∅.",
+   "answer": "x^2 - 4x + 7 has discriminant 16 - 28 = -12 < 0 and a > 0, so it is positive for every x: the solution set is ∅.",
    "generated": true,
    "sourcePage": 29,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "x^2 - 4x + 7 has discriminant 16 - 28 = -12 < 0 and a > 0, so it is positive for every x: the solution set is ∅.",
+    "x^3 - 4x + 7 has discriminant 16 - 28 = -12 < 0 and a > 0, so it is positive for every x: the solution set is ∅.",
+    "x^4 - 4x + 7 has discriminant 16 - 28 = -12 < 0 and a > 0, so it is positive for every x: the solution set is ∅.",
+    "x^1 - 4x + 7 has discriminant 16 - 28 = -12 < 0 and a > 0, so it is positive for every x: the solution set is ∅."
+   ]
   },
   {
    "id": "g|sec-1|math|en|4#11",
@@ -885,32 +1095,50 @@
   {
    "id": "g|sec-1|math|en|5#3",
    "lessonId": "g|sec-1|math|en|5",
-   "format": "open",
+   "format": "mcq",
    "prompt": "The dimensions of a rectangle are 10 cm and 6 cm. Find the perimeter and the area of another rectangle similar to it if the scale factor equals 3.",
-   "answer": "The sides become 30 cm and 18 cm, so the perimeter is 96 cm and the area is 540 cm².",
+   "answer": "The sides become 30 cm and 18 cm, so the perimeter is 96 cm and the area is 540 cm^2.",
    "generated": true,
    "sourcePage": 35,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "The sides become 30 cm and 18 cm, so the perimeter is 96 cm and the area is 540 cm^2.",
+    "The sides become 30 cm and 18 cm, so the perimeter is 96 cm and the area is 540 cm^3.",
+    "The sides become 30 cm and 18 cm, so the perimeter is 96 cm and the area is 540 cm^1.",
+    "The sides become 30 cm and 18 cm, so the perimeter is 96 cm and the area is 540 cm^4."
+   ]
   },
   {
    "id": "g|sec-1|math|en|5#4",
    "lessonId": "g|sec-1|math|en|5",
-   "format": "open",
+   "format": "mcq",
    "prompt": "The dimensions of a rectangle are 10 cm and 6 cm. Find the perimeter and the area of another rectangle similar to it if the scale factor equals 0.4.",
-   "answer": "The sides become 4 cm and 2.4 cm, so the perimeter is 12.8 cm and the area is 9.6 cm².",
+   "answer": "The sides become 4 cm and 2.4 cm, so the perimeter is 12.8 cm and the area is 9.6 cm^2.",
    "generated": true,
    "sourcePage": 35,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "The sides become 4 cm and 2.4 cm, so the perimeter is 12.8 cm and the area is 9.6 cm^3.",
+    "The sides become 4 cm and 2.4 cm, so the perimeter is 12.8 cm and the area is 9.6 cm^4.",
+    "The sides become 4 cm and 2.4 cm, so the perimeter is 12.8 cm and the area is 9.6 cm^1.",
+    "The sides become 4 cm and 2.4 cm, so the perimeter is 12.8 cm and the area is 9.6 cm^2."
+   ]
   },
   {
    "id": "g|sec-1|math|en|5#5",
    "lessonId": "g|sec-1|math|en|5",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Two similar rectangles, the dimensions of the first are 8 cm and 12 cm and the perimeter of the second is 200 cm. Find the dimensions of the second rectangle and its area.",
-   "answer": "The perimeter of the first is 40 cm, so the scale factor is 200/40 = 5 and the second rectangle is 40 cm by 60 cm, with area 2400 cm².",
+   "answer": "The perimeter of the first is 40 cm, so the scale factor is 200/40 = 5 and the second rectangle is 40 cm by 60 cm, with area 2400 cm^2.",
    "generated": true,
    "sourcePage": 35,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "The perimeter of the first is 40 cm, so the scale factor is 200/40 = 5 and the second rectangle is 40 cm by 60 cm, with area 2400 cm^4.",
+    "The perimeter of the first is 40 cm, so the scale factor is 200/40 = 5 and the second rectangle is 40 cm by 60 cm, with area 2400 cm^1.",
+    "The perimeter of the first is 40 cm, so the scale factor is 200/40 = 5 and the second rectangle is 40 cm by 60 cm, with area 2400 cm^2.",
+    "The perimeter of the first is 40 cm, so the scale factor is 200/40 = 5 and the second rectangle is 40 cm by 60 cm, with area 2400 cm^3."
+   ]
   },
   {
    "id": "g|sec-1|math|en|5#6",
@@ -1081,32 +1309,50 @@
   {
    "id": "g|sec-1|math|en|6#4",
    "lessonId": "g|sec-1|math|en|6",
-   "format": "open",
+   "format": "mcq",
    "prompt": "AB and DC are two chords in a circle, AB ∩ DC = {E}, where E lies outside the circle, AB = 4 cm, DC = 7 cm and BE = 6 cm. Prove that △ADE ~ △CBE, then find the length of CE.",
-   "answer": "∠E is common and ∠EAD = ∠ECB (angles subtended by the same arc BD), so △ADE ~ △CBE. Then EA = EB + BA = 10 cm, and from the similarity EA/EC = EB/ED, i.e. EA × EB = EC × ED. With ED = EC + 7: 60 = EC(EC + 7), so EC² + 7EC - 60 = 0 and CE = 5 cm.",
+   "answer": "∠E is common and ∠EAD = ∠ECB (angles subtended by the same arc BD), so △ADE ~ △CBE. Then EA = EB + BA = 10 cm, and from the similarity EA/EC = EB/ED, i.e. EA × EB = EC × ED. With ED = EC + 7: 60 = EC(EC + 7), so EC^2 + 7EC - 60 = 0 and CE = 5 cm.",
    "generated": true,
    "sourcePage": 44,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "∠E is common and ∠EAD = ∠ECB (angles subtended by the same arc BD), so △ADE ~ △CBE. Then EA = EB + BA = 10 cm, and from the similarity EA/EC = EB/ED, i.e. EA × EB = EC × ED. With ED = EC + 7: 60 = EC(EC + 7), so EC^1 + 7EC - 60 = 0 and CE = 5 cm.",
+    "∠E is common and ∠EAD = ∠ECB (angles subtended by the same arc BD), so △ADE ~ △CBE. Then EA = EB + BA = 10 cm, and from the similarity EA/EC = EB/ED, i.e. EA × EB = EC × ED. With ED = EC + 7: 60 = EC(EC + 7), so EC^2 + 7EC - 60 = 0 and CE = 5 cm.",
+    "∠E is common and ∠EAD = ∠ECB (angles subtended by the same arc BD), so △ADE ~ △CBE. Then EA = EB + BA = 10 cm, and from the similarity EA/EC = EB/ED, i.e. EA × EB = EC × ED. With ED = EC + 7: 60 = EC(EC + 7), so EC^3 + 7EC - 60 = 0 and CE = 5 cm.",
+    "∠E is common and ∠EAD = ∠ECB (angles subtended by the same arc BD), so △ADE ~ △CBE. Then EA = EB + BA = 10 cm, and from the similarity EA/EC = EB/ED, i.e. EA × EB = EC × ED. With ED = EC + 7: 60 = EC(EC + 7), so EC^4 + 7EC - 60 = 0 and CE = 5 cm."
+   ]
   },
   {
    "id": "g|sec-1|math|en|6#5",
    "lessonId": "g|sec-1|math|en|6",
-   "format": "open",
+   "format": "mcq",
    "prompt": "In △ABC, AC < AB and M ∈ AC where m(∠ABM) = m(∠C). Prove that (AB)² = AM × AC.",
-   "answer": "∠A is common and ∠ABM = ∠ACB, so △ABM ~ △ACB (AAA). Hence AB/AC = AM/AB, and multiplying up gives (AB)² = AM × AC.",
+   "answer": "∠A is common and ∠ABM = ∠ACB, so △ABM ~ △ACB (AAA). Hence AB/AC = AM/AB, and multiplying up gives (AB)^2 = AM × AC.",
    "generated": true,
    "sourcePage": 44,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "∠A is common and ∠ABM = ∠ACB, so △ABM ~ △ACB (AAA). Hence AB/AC = AM/AB, and multiplying up gives (AB)^3 = AM × AC.",
+    "∠A is common and ∠ABM = ∠ACB, so △ABM ~ △ACB (AAA). Hence AB/AC = AM/AB, and multiplying up gives (AB)^4 = AM × AC.",
+    "∠A is common and ∠ABM = ∠ACB, so △ABM ~ △ACB (AAA). Hence AB/AC = AM/AB, and multiplying up gives (AB)^2 = AM × AC.",
+    "∠A is common and ∠ABM = ∠ACB, so △ABM ~ △ACB (AAA). Hence AB/AC = AM/AB, and multiplying up gives (AB)^1 = AM × AC."
+   ]
   },
   {
    "id": "g|sec-1|math|en|6#6",
    "lessonId": "g|sec-1|math|en|6",
-   "format": "open",
+   "format": "mcq",
    "prompt": "ABC is a right angled triangle at A, AD ⊥ BC to intersect it at D, and AD = 6√2 cm with BD/DC = 1/2. Find the length of BD, AB and AC.",
-   "answer": "AD² = BD × DC gives 72 = BD × 2BD, so BD = 6 cm and DC = 12 cm, hence BC = 18 cm. Then AB² = BD × BC = 108, so AB = 6√3 cm, and AC² = DC × BC = 216, so AC = 6√6 cm.",
+   "answer": "AD^2 = BD × DC gives 72 = BD × 2BD, so BD = 6 cm and DC = 12 cm, hence BC = 18 cm. Then AB^2 = BD × BC = 108, so AB = 6√3 cm, and AC^2 = DC × BC = 216, so AC = 6√6 cm.",
    "generated": true,
    "sourcePage": 44,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "AD^1 = BD × DC gives 72 = BD × 2BD, so BD = 6 cm and DC = 12 cm, hence BC = 18 cm. Then AB^2 = BD × BC = 108, so AB = 6√3 cm, and AC^2 = DC × BC = 216, so AC = 6√6 cm.",
+    "AD^4 = BD × DC gives 72 = BD × 2BD, so BD = 6 cm and DC = 12 cm, hence BC = 18 cm. Then AB^2 = BD × BC = 108, so AB = 6√3 cm, and AC^2 = DC × BC = 216, so AC = 6√6 cm.",
+    "AD^2 = BD × DC gives 72 = BD × 2BD, so BD = 6 cm and DC = 12 cm, hence BC = 18 cm. Then AB^2 = BD × BC = 108, so AB = 6√3 cm, and AC^2 = DC × BC = 216, so AC = 6√6 cm.",
+    "AD^3 = BD × DC gives 72 = BD × 2BD, so BD = 6 cm and DC = 12 cm, hence BC = 18 cm. Then AB^2 = BD × BC = 108, so AB = 6√3 cm, and AC^2 = DC × BC = 216, so AC = 6√6 cm."
+   ]
   },
   {
    "id": "g|sec-1|math|en|6#7",
@@ -1131,12 +1377,18 @@
   {
    "id": "g|sec-1|math|en|6#9",
    "lessonId": "g|sec-1|math|en|6",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Find the value of the symbol used: in the right angled triangle ABC (right angled at A), AD ⊥ BC with CD = 16 cm and DB = 9 cm, and AC = AB = x. Find x.",
-   "answer": "BC = 25 cm, and AC² = CD × CB = 16 × 25 = 400, so x = 20 cm (AB² = BD × BC = 9 × 25 = 225 would give 15, so the figure marks AC = AB = x only when the two results agree; here the marked x is on AC and its value is 20 cm).",
+   "answer": "BC = 25 cm, and AC^2 = CD × CB = 16 × 25 = 400, so x = 20 cm (AB^2 = BD × BC = 9 × 25 = 225 would give 15, so the figure marks AC = AB = x only when the two results agree; here the marked x is on AC and its value is 20 cm).",
    "generated": true,
    "sourcePage": 44,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "BC = 25 cm, and AC^1 = CD × CB = 16 × 25 = 400, so x = 20 cm (AB^2 = BD × BC = 9 × 25 = 225 would give 15, so the figure marks AC = AB = x only when the two results agree; here the marked x is on AC and its value is 20 cm).",
+    "BC = 25 cm, and AC^2 = CD × CB = 16 × 25 = 400, so x = 20 cm (AB^2 = BD × BC = 9 × 25 = 225 would give 15, so the figure marks AC = AB = x only when the two results agree; here the marked x is on AC and its value is 20 cm).",
+    "BC = 25 cm, and AC^4 = CD × CB = 16 × 25 = 400, so x = 20 cm (AB^2 = BD × BC = 9 × 25 = 225 would give 15, so the figure marks AC = AB = x only when the two results agree; here the marked x is on AC and its value is 20 cm).",
+    "BC = 25 cm, and AC^3 = CD × CB = 16 × 25 = 400, so x = 20 cm (AB^2 = BD × BC = 9 × 25 = 225 would give 15, so the figure marks AC = AB = x only when the two results agree; here the marked x is on AC and its value is 20 cm)."
+   ]
   },
   {
    "id": "g|sec-1|math|en|6#10",
@@ -1191,22 +1443,34 @@
   {
    "id": "g|sec-1|math|en|6#15",
    "lessonId": "g|sec-1|math|en|6",
-   "format": "open",
+   "format": "mcq",
    "prompt": "ABC is a triangle, D ∈ BC, where (AC)² = CD × CB. Prove that △ACD ~ △BCA.",
-   "answer": "∠C is a common angle, and (AC)² = CD × CB gives AC/CB = CD/AC, so the two sides around the common angle are proportional. By the SAS similarity theorem, △ACD ~ △BCA.",
+   "answer": "∠C is a common angle, and (AC)^2 = CD × CB gives AC/CB = CD/AC, so the two sides around the common angle are proportional. By the SAS similarity theorem, △ACD ~ △BCA.",
    "generated": true,
    "sourcePage": 43,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "∠C is a common angle, and (AC)^2 = CD × CB gives AC/CB = CD/AC, so the two sides around the common angle are proportional. By the SAS similarity theorem, △ACD ~ △BCA.",
+    "∠C is a common angle, and (AC)^3 = CD × CB gives AC/CB = CD/AC, so the two sides around the common angle are proportional. By the SAS similarity theorem, △ACD ~ △BCA.",
+    "∠C is a common angle, and (AC)^4 = CD × CB gives AC/CB = CD/AC, so the two sides around the common angle are proportional. By the SAS similarity theorem, △ACD ~ △BCA.",
+    "∠C is a common angle, and (AC)^1 = CD × CB gives AC/CB = CD/AC, so the two sides around the common angle are proportional. By the SAS similarity theorem, △ACD ~ △BCA."
+   ]
   },
   {
    "id": "g|sec-1|math|en|7#1",
    "lessonId": "g|sec-1|math|en|7",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Complete: if △ABC ~ △XYZ and AB = 3 XY, then area(△XYZ)/area(△ABC) = ______",
-   "answer": "The ratio of the areas equals the square of the ratio of the corresponding sides, so area(△XYZ)/area(△ABC) = (1/3)² = 1/9.",
+   "answer": "The ratio of the areas equals the square of the ratio of the corresponding sides, so area(△XYZ)/area(△ABC) = (1/3)^2 = 1/9.",
    "generated": true,
    "sourcePage": 52,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "The ratio of the areas equals the square of the ratio of the corresponding sides, so area(△XYZ)/area(△ABC) = (1/3)^2 = 1/9.",
+    "The ratio of the areas equals the square of the ratio of the corresponding sides, so area(△XYZ)/area(△ABC) = (1/3)^4 = 1/9.",
+    "The ratio of the areas equals the square of the ratio of the corresponding sides, so area(△XYZ)/area(△ABC) = (1/3)^1 = 1/9.",
+    "The ratio of the areas equals the square of the ratio of the corresponding sides, so area(△XYZ)/area(△ABC) = (1/3)^3 = 1/9."
+   ]
   },
   {
    "id": "g|sec-1|math|en|7#2",
@@ -1221,22 +1485,34 @@
   {
    "id": "g|sec-1|math|en|7#3",
    "lessonId": "g|sec-1|math|en|7",
-   "format": "open",
+   "format": "mcq",
    "prompt": "ABC is a triangle, D ∈ AB where AD = 2 BD and E ∈ AC where DE ∥ BC. If the area of △ADE = 60 cm², find the area of the trapezium DBCE.",
-   "answer": "DE ∥ BC gives △ADE ~ △ABC with ratio AD/AB = 2/3, so area(△ADE)/area(△ABC) = 4/9 and area(△ABC) = 60 × 9/4 = 135 cm². The trapezium DBCE = 135 - 60 = 75 cm².",
+   "answer": "DE ∥ BC gives △ADE ~ △ABC with ratio AD/AB = 2/3, so area(△ADE)/area(△ABC) = 4/9 and area(△ABC) = 60 × 9/4 = 135 cm^2. The trapezium DBCE = 135 - 60 = 75 cm^2.",
    "generated": true,
    "sourcePage": 52,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "DE ∥ BC gives △ADE ~ △ABC with ratio AD/AB = 2/3, so area(△ADE)/area(△ABC) = 4/9 and area(△ABC) = 60 × 9/4 = 135 cm^1. The trapezium DBCE = 135 - 60 = 75 cm^2.",
+    "DE ∥ BC gives △ADE ~ △ABC with ratio AD/AB = 2/3, so area(△ADE)/area(△ABC) = 4/9 and area(△ABC) = 60 × 9/4 = 135 cm^4. The trapezium DBCE = 135 - 60 = 75 cm^2.",
+    "DE ∥ BC gives △ADE ~ △ABC with ratio AD/AB = 2/3, so area(△ADE)/area(△ABC) = 4/9 and area(△ABC) = 60 × 9/4 = 135 cm^3. The trapezium DBCE = 135 - 60 = 75 cm^2.",
+    "DE ∥ BC gives △ADE ~ △ABC with ratio AD/AB = 2/3, so area(△ADE)/area(△ABC) = 4/9 and area(△ABC) = 60 × 9/4 = 135 cm^2. The trapezium DBCE = 135 - 60 = 75 cm^2."
+   ]
   },
   {
    "id": "g|sec-1|math|en|7#4",
    "lessonId": "g|sec-1|math|en|7",
-   "format": "open",
+   "format": "mcq",
    "prompt": "ABC is a right angled triangle at B. The equilateral triangles ABX, BCY and ACZ are drawn. Prove that area(△ABX) + area(△BCY) = area(△ACZ).",
-   "answer": "The three triangles are equilateral, so each area is proportional to the square of its side: area(△ABX) = (√3/4)AB², area(△BCY) = (√3/4)BC² and area(△ACZ) = (√3/4)AC². Since ABC is right angled at B, AB² + BC² = AC², and multiplying by √3/4 gives area(△ABX) + area(△BCY) = area(△ACZ).",
+   "answer": "The three triangles are equilateral, so each area is proportional to the square of its side: area(△ABX) = (√3/4)AB^2, area(△BCY) = (√3/4)BC^2 and area(△ACZ) = (√3/4)AC^2. Since ABC is right angled at B, AB^2 + BC^2 = AC^2, and multiplying by √3/4 gives area(△ABX) + area(△BCY) = area(△ACZ).",
    "generated": true,
    "sourcePage": 52,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "The three triangles are equilateral, so each area is proportional to the square of its side: area(△ABX) = (√3/4)AB^3, area(△BCY) = (√3/4)BC^2 and area(△ACZ) = (√3/4)AC^2. Since ABC is right angled at B, AB^2 + BC^2 = AC^2, and multiplying by √3/4 gives area(△ABX) + area(△BCY) = area(△ACZ).",
+    "The three triangles are equilateral, so each area is proportional to the square of its side: area(△ABX) = (√3/4)AB^1, area(△BCY) = (√3/4)BC^2 and area(△ACZ) = (√3/4)AC^2. Since ABC is right angled at B, AB^2 + BC^2 = AC^2, and multiplying by √3/4 gives area(△ABX) + area(△BCY) = area(△ACZ).",
+    "The three triangles are equilateral, so each area is proportional to the square of its side: area(△ABX) = (√3/4)AB^2, area(△BCY) = (√3/4)BC^2 and area(△ACZ) = (√3/4)AC^2. Since ABC is right angled at B, AB^2 + BC^2 = AC^2, and multiplying by √3/4 gives area(△ABX) + area(△BCY) = area(△ACZ).",
+    "The three triangles are equilateral, so each area is proportional to the square of its side: area(△ABX) = (√3/4)AB^4, area(△BCY) = (√3/4)BC^2 and area(△ACZ) = (√3/4)AC^2. Since ABC is right angled at B, AB^2 + BC^2 = AC^2, and multiplying by √3/4 gives area(△ABX) + area(△BCY) = area(△ACZ)."
+   ]
   },
   {
    "id": "g|sec-1|math|en|7#5",
@@ -1271,12 +1547,18 @@
   {
    "id": "g|sec-1|math|en|7#8",
    "lessonId": "g|sec-1|math|en|7",
-   "format": "open",
+   "format": "mcq",
    "prompt": "The ratio of the perimeters of two similar polygons equals 3:4. If the sum of their areas equals 225 cm², find the area of each of them.",
-   "answer": "The ratio of the corresponding sides equals the ratio of the perimeters, 3:4, so the ratio of the areas is 9:16. With 9x + 16x = 225 we get x = 9, so the areas are 81 cm² and 144 cm².",
+   "answer": "The ratio of the corresponding sides equals the ratio of the perimeters, 3:4, so the ratio of the areas is 9:16. With 9x + 16x = 225 we get x = 9, so the areas are 81 cm^2 and 144 cm^2.",
    "generated": true,
    "sourcePage": 51,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "The ratio of the corresponding sides equals the ratio of the perimeters, 3:4, so the ratio of the areas is 9:16. With 9x + 16x = 225 we get x = 9, so the areas are 81 cm^1 and 144 cm^2.",
+    "The ratio of the corresponding sides equals the ratio of the perimeters, 3:4, so the ratio of the areas is 9:16. With 9x + 16x = 225 we get x = 9, so the areas are 81 cm^2 and 144 cm^2.",
+    "The ratio of the corresponding sides equals the ratio of the perimeters, 3:4, so the ratio of the areas is 9:16. With 9x + 16x = 225 we get x = 9, so the areas are 81 cm^4 and 144 cm^2.",
+    "The ratio of the corresponding sides equals the ratio of the perimeters, 3:4, so the ratio of the areas is 9:16. With 9x + 16x = 225 we get x = 9, so the areas are 81 cm^3 and 144 cm^2."
+   ]
   },
   {
    "id": "g|sec-1|math|en|7#9",
@@ -1311,32 +1593,50 @@
   {
    "id": "g|sec-1|math|en|8#2",
    "lessonId": "g|sec-1|math|en|8",
-   "format": "open",
+   "format": "mcq",
    "prompt": "In the figure, A is a point outside a circle, AB = 4 cm, AD = 2 cm and DC = 6 cm, where ADC is a secant. Is AB a tangent to the circle? Explain.",
-   "answer": "Yes: AB² = 16 and AD × AC = 2 × 8 = 16, and since the square of AB equals the product of the two parts of the secant, AB is a tangent to the circle at B.",
+   "answer": "Yes: AB^2 = 16 and AD × AC = 2 × 8 = 16, and since the square of AB equals the product of the two parts of the secant, AB is a tangent to the circle at B.",
    "generated": true,
    "sourcePage": 59,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "Yes: AB^3 = 16 and AD × AC = 2 × 8 = 16, and since the square of AB equals the product of the two parts of the secant, AB is a tangent to the circle at B.",
+    "Yes: AB^2 = 16 and AD × AC = 2 × 8 = 16, and since the square of AB equals the product of the two parts of the secant, AB is a tangent to the circle at B.",
+    "Yes: AB^4 = 16 and AD × AC = 2 × 8 = 16, and since the square of AB equals the product of the two parts of the secant, AB is a tangent to the circle at B.",
+    "Yes: AB^1 = 16 and AD × AC = 2 × 8 = 16, and since the square of AB equals the product of the two parts of the secant, AB is a tangent to the circle at B."
+   ]
   },
   {
    "id": "g|sec-1|math|en|8#3",
    "lessonId": "g|sec-1|math|en|8",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Two circles intersect at A and B. C ∈ AB and C ∉ AB. From C, the two tangent segments CX and CY are drawn to the circle at X and Y respectively. Prove that CX = CY.",
-   "answer": "The power of the point C with respect to the circle is CX² = CA × CB, and the same power is CY² = CA × CB, so CX² = CY² and therefore CX = CY.",
+   "answer": "The power of the point C with respect to the circle is CX^2 = CA × CB, and the same power is CY^2 = CA × CB, so CX^2 = CY^2 and therefore CX = CY.",
    "generated": true,
    "sourcePage": 59,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "The power of the point C with respect to the circle is CX^4 = CA × CB, and the same power is CY^2 = CA × CB, so CX^2 = CY^2 and therefore CX = CY.",
+    "The power of the point C with respect to the circle is CX^3 = CA × CB, and the same power is CY^2 = CA × CB, so CX^2 = CY^2 and therefore CX = CY.",
+    "The power of the point C with respect to the circle is CX^2 = CA × CB, and the same power is CY^2 = CA × CB, so CX^2 = CY^2 and therefore CX = CY.",
+    "The power of the point C with respect to the circle is CX^1 = CA × CB, and the same power is CY^2 = CA × CB, so CX^2 = CY^2 and therefore CX = CY."
+   ]
   },
   {
    "id": "g|sec-1|math|en|8#4",
    "lessonId": "g|sec-1|math|en|8",
-   "format": "open",
+   "format": "mcq",
    "prompt": "In the figure opposite: M and N are two tangent circles at E. AC touches the circle M at B and touches the circle N at C. AE intersects the two circles at F and D respectively, where AF = 4 cm, FE = 5 cm and ED = 7 cm. Prove that B is the midpoint of AC.",
-   "answer": "With respect to circle M: AB² = AF × AE = 4 × 9 = 36, so AB = 6 cm. With respect to circle N: AC² = AD × AE = 16 × 9 = 144, so AC = 12 cm. Hence BC = 12 - 6 = 6 cm = AB and B is the midpoint of AC.",
+   "answer": "With respect to circle M: AB^2 = AF × AE = 4 × 9 = 36, so AB = 6 cm. With respect to circle N: AC^2 = AD × AE = 16 × 9 = 144, so AC = 12 cm. Hence BC = 12 - 6 = 6 cm = AB and B is the midpoint of AC.",
    "generated": true,
    "sourcePage": 59,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "With respect to circle M: AB^1 = AF × AE = 4 × 9 = 36, so AB = 6 cm. With respect to circle N: AC^2 = AD × AE = 16 × 9 = 144, so AC = 12 cm. Hence BC = 12 - 6 = 6 cm = AB and B is the midpoint of AC.",
+    "With respect to circle M: AB^3 = AF × AE = 4 × 9 = 36, so AB = 6 cm. With respect to circle N: AC^2 = AD × AE = 16 × 9 = 144, so AC = 12 cm. Hence BC = 12 - 6 = 6 cm = AB and B is the midpoint of AC.",
+    "With respect to circle M: AB^2 = AF × AE = 4 × 9 = 36, so AB = 6 cm. With respect to circle N: AC^2 = AD × AE = 16 × 9 = 144, so AC = 12 cm. Hence BC = 12 - 6 = 6 cm = AB and B is the midpoint of AC.",
+    "With respect to circle M: AB^4 = AF × AE = 4 × 9 = 36, so AB = 6 cm. With respect to circle N: AC^2 = AD × AE = 16 × 9 = 144, so AC = 12 cm. Hence BC = 12 - 6 = 6 cm = AB and B is the midpoint of AC."
+   ]
   },
   {
    "id": "g|sec-1|math|en|8#5",
@@ -1361,22 +1661,34 @@
   {
    "id": "g|sec-1|math|en|8#7",
    "lessonId": "g|sec-1|math|en|8",
-   "format": "open",
+   "format": "mcq",
    "prompt": "ABC is a triangle, D ∈ BC where DB = 5 cm and DC = 4 cm. If AC = 6 cm, prove that: (A) AC is a tangent segment to the circle passing through the points A, B and D  (B) △ACD ~ △BCA  (C) area(△ABD) : area(△ABC) = 5 : 9.",
-   "answer": "(A) AC² = 36 and DC × CB = 4 × 9 = 36, so the square of AC equals the product of the two parts of the secant CDB and AC is a tangent to the circle passing through A, B and D at the point A. (B) The angle C is common and AC/CB = DC/AC = 2/3, so △ACD ~ △BCA by SAS. (C) The triangles ABD and ABC have the same height from A, so the ratio of their areas equals the ratio of the bases BD/BC = 5/9.",
+   "answer": "(A) AC^2 = 36 and DC × CB = 4 × 9 = 36, so the square of AC equals the product of the two parts of the secant CDB and AC is a tangent to the circle passing through A, B and D at the point A. (B) The angle C is common and AC/CB = DC/AC = 2/3, so △ACD ~ △BCA by SAS. (C) The triangles ABD and ABC have the same height from A, so the ratio of their areas equals the ratio of the bases BD/BC = 5/9.",
    "generated": true,
    "sourcePage": 59,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "(A) AC^4 = 36 and DC × CB = 4 × 9 = 36, so the square of AC equals the product of the two parts of the secant CDB and AC is a tangent to the circle passing through A, B and D at the point A. (B) The angle C is common and AC/CB = DC/AC = 2/3, so △ACD ~ △BCA by SAS. (C) The triangles ABD and ABC have the same height from A, so the ratio of their areas equals the ratio of the bases BD/BC = 5/9.",
+    "(A) AC^1 = 36 and DC × CB = 4 × 9 = 36, so the square of AC equals the product of the two parts of the secant CDB and AC is a tangent to the circle passing through A, B and D at the point A. (B) The angle C is common and AC/CB = DC/AC = 2/3, so △ACD ~ △BCA by SAS. (C) The triangles ABD and ABC have the same height from A, so the ratio of their areas equals the ratio of the bases BD/BC = 5/9.",
+    "(A) AC^2 = 36 and DC × CB = 4 × 9 = 36, so the square of AC equals the product of the two parts of the secant CDB and AC is a tangent to the circle passing through A, B and D at the point A. (B) The angle C is common and AC/CB = DC/AC = 2/3, so △ACD ~ △BCA by SAS. (C) The triangles ABD and ABC have the same height from A, so the ratio of their areas equals the ratio of the bases BD/BC = 5/9.",
+    "(A) AC^3 = 36 and DC × CB = 4 × 9 = 36, so the square of AC equals the product of the two parts of the secant CDB and AC is a tangent to the circle passing through A, B and D at the point A. (B) The angle C is common and AC/CB = DC/AC = 2/3, so △ACD ~ △BCA by SAS. (C) The triangles ABD and ABC have the same height from A, so the ratio of their areas equals the ratio of the bases BD/BC = 5/9."
+   ]
   },
   {
    "id": "g|sec-1|math|en|8#8",
    "lessonId": "g|sec-1|math|en|8",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Two concentric circles at M have radii 12 cm and 7 cm. AD is a chord of the larger circle intersecting the smaller circle at B and C respectively. Prove that AB × BD = 95.",
-   "answer": "The power of the point A with respect to the smaller circle gives AB × AC = AM² - r² = 144 - 49 = 95, and since the chord is symmetric about the perpendicular from M, BD = AC, so AB × BD = 95.",
+   "answer": "The power of the point A with respect to the smaller circle gives AB × AC = AM^2 - r^2 = 144 - 49 = 95, and since the chord is symmetric about the perpendicular from M, BD = AC, so AB × BD = 95.",
    "generated": true,
    "sourcePage": 59,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "The power of the point A with respect to the smaller circle gives AB × AC = AM^1 - r^2 = 144 - 49 = 95, and since the chord is symmetric about the perpendicular from M, BD = AC, so AB × BD = 95.",
+    "The power of the point A with respect to the smaller circle gives AB × AC = AM^3 - r^2 = 144 - 49 = 95, and since the chord is symmetric about the perpendicular from M, BD = AC, so AB × BD = 95.",
+    "The power of the point A with respect to the smaller circle gives AB × AC = AM^4 - r^2 = 144 - 49 = 95, and since the chord is symmetric about the perpendicular from M, BD = AC, so AB × BD = 95.",
+    "The power of the point A with respect to the smaller circle gives AB × AC = AM^2 - r^2 = 144 - 49 = 95, and since the chord is symmetric about the perpendicular from M, BD = AC, so AB × BD = 95."
+   ]
   },
   {
    "id": "g|sec-1|math|en|8#9",
@@ -1391,12 +1703,18 @@
   {
    "id": "g|sec-1|math|en|8#10",
    "lessonId": "g|sec-1|math|en|8",
-   "format": "open",
+   "format": "mcq",
    "prompt": "AB is a chord of a circle and CT is a tangent at T. If a secant from an exterior point C cuts the circle at A and B with CA = 4 cm and CB = 9 cm, find the length of the tangent CT.",
-   "answer": "CT² = CA × CB = 4 × 9 = 36, so CT = 6 cm.",
+   "answer": "CT^2 = CA × CB = 4 × 9 = 36, so CT = 6 cm.",
    "generated": true,
    "sourcePage": 57,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "CT^4 = CA × CB = 4 × 9 = 36, so CT = 6 cm.",
+    "CT^1 = CA × CB = 4 × 9 = 36, so CT = 6 cm.",
+    "CT^2 = CA × CB = 4 × 9 = 36, so CT = 6 cm.",
+    "CT^3 = CA × CB = 4 × 9 = 36, so CT = 6 cm."
+   ]
   },
   {
    "id": "g|sec-1|math|en|8#11",
@@ -1597,12 +1915,18 @@
   {
    "id": "g|sec-1|math|en|9#11",
    "lessonId": "g|sec-1|math|en|9",
-   "format": "open",
+   "format": "mcq",
    "prompt": "From the figure, find the value of AB/BC in different methods, if possible, where A(2, 3), B(5, 5) and C(11, 9). Did you get the same result?",
-   "answer": "AB = √(3² + 2²) = √13 and BC = √(6² + 4²) = √52 = 2√13, so AB/BC = 1/2. Using the difference of the x-coordinates gives (5 - 2)/(11 - 5) = 3/6 = 1/2, the same result, because the three points are collinear.",
+   "answer": "AB = √(3^2 + 2^2) = √13 and BC = √(6^2 + 4^2) = √52 = 2√13, so AB/BC = 1/2. Using the difference of the x-coordinates gives (5 - 2)/(11 - 5) = 3/6 = 1/2, the same result, because the three points are collinear.",
    "generated": true,
    "sourcePage": 70,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "AB = √(3^3 + 2^2) = √13 and BC = √(6^2 + 4^2) = √52 = 2√13, so AB/BC = 1/2. Using the difference of the x-coordinates gives (5 - 2)/(11 - 5) = 3/6 = 1/2, the same result, because the three points are collinear.",
+    "AB = √(3^4 + 2^2) = √13 and BC = √(6^2 + 4^2) = √52 = 2√13, so AB/BC = 1/2. Using the difference of the x-coordinates gives (5 - 2)/(11 - 5) = 3/6 = 1/2, the same result, because the three points are collinear.",
+    "AB = √(3^1 + 2^2) = √13 and BC = √(6^2 + 4^2) = √52 = 2√13, so AB/BC = 1/2. Using the difference of the x-coordinates gives (5 - 2)/(11 - 5) = 3/6 = 1/2, the same result, because the three points are collinear.",
+    "AB = √(3^2 + 2^2) = √13 and BC = √(6^2 + 4^2) = √52 = 2√13, so AB/BC = 1/2. Using the difference of the x-coordinates gives (5 - 2)/(11 - 5) = 3/6 = 1/2, the same result, because the three points are collinear."
+   ]
   },
   {
    "id": "g|sec-1|math|en|9#12",
@@ -1677,12 +2001,18 @@
   {
    "id": "g|sec-1|math|en|10#6",
    "lessonId": "g|sec-1|math|en|10",
-   "format": "open",
+   "format": "mcq",
    "prompt": "ABC is a triangle in which AB = 8 cm, AC = 4 cm and BC = 6 cm. AD bisects ∠A and intersects BC at D, and AE bisects the exterior angle at A and intersects BC at E. Find the lengths of DE, AD and AE.",
-   "answer": "BD/DC = AB/AC = 2 with BD + DC = 6 gives BD = 4 cm and DC = 2 cm. AD² = AB × AC - BD × DC = 32 - 8 = 24, so AD = 2√6 cm. For the exterior bisector BE/CE = 2 and BE - CE = 6, so CE = 6 cm and BE = 12 cm, hence DE = 2 + 6 = 8 cm, and AE² = BE × CE - AB × AC = 72 - 32 = 40, so AE = 2√10 cm.",
+   "answer": "BD/DC = AB/AC = 2 with BD + DC = 6 gives BD = 4 cm and DC = 2 cm. AD^2 = AB × AC - BD × DC = 32 - 8 = 24, so AD = 2√6 cm. For the exterior bisector BE/CE = 2 and BE - CE = 6, so CE = 6 cm and BE = 12 cm, hence DE = 2 + 6 = 8 cm, and AE^2 = BE × CE - AB × AC = 72 - 32 = 40, so AE = 2√10 cm.",
    "generated": true,
    "sourcePage": 79,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "BD/DC = AB/AC = 2 with BD + DC = 6 gives BD = 4 cm and DC = 2 cm. AD^3 = AB × AC - BD × DC = 32 - 8 = 24, so AD = 2√6 cm. For the exterior bisector BE/CE = 2 and BE - CE = 6, so CE = 6 cm and BE = 12 cm, hence DE = 2 + 6 = 8 cm, and AE^2 = BE × CE - AB × AC = 72 - 32 = 40, so AE = 2√10 cm.",
+    "BD/DC = AB/AC = 2 with BD + DC = 6 gives BD = 4 cm and DC = 2 cm. AD^4 = AB × AC - BD × DC = 32 - 8 = 24, so AD = 2√6 cm. For the exterior bisector BE/CE = 2 and BE - CE = 6, so CE = 6 cm and BE = 12 cm, hence DE = 2 + 6 = 8 cm, and AE^2 = BE × CE - AB × AC = 72 - 32 = 40, so AE = 2√10 cm.",
+    "BD/DC = AB/AC = 2 with BD + DC = 6 gives BD = 4 cm and DC = 2 cm. AD^1 = AB × AC - BD × DC = 32 - 8 = 24, so AD = 2√6 cm. For the exterior bisector BE/CE = 2 and BE - CE = 6, so CE = 6 cm and BE = 12 cm, hence DE = 2 + 6 = 8 cm, and AE^2 = BE × CE - AB × AC = 72 - 32 = 40, so AE = 2√10 cm.",
+    "BD/DC = AB/AC = 2 with BD + DC = 6 gives BD = 4 cm and DC = 2 cm. AD^2 = AB × AC - BD × DC = 32 - 8 = 24, so AD = 2√6 cm. For the exterior bisector BE/CE = 2 and BE - CE = 6, so CE = 6 cm and BE = 12 cm, hence DE = 2 + 6 = 8 cm, and AE^2 = BE × CE - AB × AC = 72 - 32 = 40, so AE = 2√10 cm."
+   ]
   },
   {
    "id": "g|sec-1|math|en|10#7",
@@ -1727,12 +2057,18 @@
   {
    "id": "g|sec-1|math|en|10#11",
    "lessonId": "g|sec-1|math|en|10",
-   "format": "open",
+   "format": "mcq",
    "prompt": "In a right angled triangle ABC (right angled at A), AD is the bisector of the angle A meeting BC at D. Write the relation that gives AD in terms of AB, AC, BD and DC.",
-   "answer": "AD² = AB × AC - BD × DC.",
+   "answer": "AD^2 = AB × AC - BD × DC.",
    "generated": true,
    "sourcePage": 77,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "AD^1 = AB × AC - BD × DC.",
+    "AD^2 = AB × AC - BD × DC.",
+    "AD^3 = AB × AC - BD × DC.",
+    "AD^4 = AB × AC - BD × DC."
+   ]
   },
   {
    "id": "g|sec-1|math|en|11#1",
@@ -2141,12 +2477,18 @@
   {
    "id": "g|sec-1|math|en|13#3",
    "lessonId": "g|sec-1|math|en|13",
-   "format": "open",
+   "format": "mcq",
    "prompt": "If 90° < θ < 180° and sin θ = 4/5, find cos θ and tan θ where θ is an angle in the standard position in a unit circle.",
-   "answer": "θ is in the second quadrant, so cos θ is negative. cos²θ = 1 - 16/25 = 9/25, so cos θ = -3/5 and tan θ = sin θ / cos θ = -4/3.",
+   "answer": "θ is in the second quadrant, so cos θ is negative. cos^2θ = 1 - 16/25 = 9/25, so cos θ = -3/5 and tan θ = sin θ / cos θ = -4/3.",
    "generated": true,
    "sourcePage": 99,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "θ is in the second quadrant, so cos θ is negative. cos^1θ = 1 - 16/25 = 9/25, so cos θ = -3/5 and tan θ = sin θ / cos θ = -4/3.",
+    "θ is in the second quadrant, so cos θ is negative. cos^3θ = 1 - 16/25 = 9/25, so cos θ = -3/5 and tan θ = sin θ / cos θ = -4/3.",
+    "θ is in the second quadrant, so cos θ is negative. cos^2θ = 1 - 16/25 = 9/25, so cos θ = -3/5 and tan θ = sin θ / cos θ = -4/3.",
+    "θ is in the second quadrant, so cos θ is negative. cos^4θ = 1 - 16/25 = 9/25, so cos θ = -3/5 and tan θ = sin θ / cos θ = -4/3."
+   ]
   },
   {
    "id": "g|sec-1|math|en|13#4",
@@ -2181,32 +2523,50 @@
   {
    "id": "g|sec-1|math|en|13#7",
    "lessonId": "g|sec-1|math|en|13",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Prove the equality: 1 - 2 sin² 90° = cos 180°.",
-   "answer": "L.H.S. = 1 - 2(1)² = -1 and R.H.S. = cos 180° = -1, so the two sides are equal.",
+   "answer": "L.H.S. = 1 - 2(1)^2 = -1 and R.H.S. = cos 180° = -1, so the two sides are equal.",
    "generated": true,
    "sourcePage": 100,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "L.H.S. = 1 - 2(1)^2 = -1 and R.H.S. = cos 180° = -1, so the two sides are equal.",
+    "L.H.S. = 1 - 2(1)^4 = -1 and R.H.S. = cos 180° = -1, so the two sides are equal.",
+    "L.H.S. = 1 - 2(1)^3 = -1 and R.H.S. = cos 180° = -1, so the two sides are equal.",
+    "L.H.S. = 1 - 2(1)^1 = -1 and R.H.S. = cos 180° = -1, so the two sides are equal."
+   ]
   },
   {
    "id": "g|sec-1|math|en|13#8",
    "lessonId": "g|sec-1|math|en|13",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Prove the equality: cos π/2 = cos² π/4 - sin² π/4.",
-   "answer": "L.H.S. = cos 90° = 0 and R.H.S. = (1/√2)² - (1/√2)² = 1/2 - 1/2 = 0, so the two sides are equal.",
+   "answer": "L.H.S. = cos 90° = 0 and R.H.S. = (1/√2)^2 - (1/√2)^2 = 1/2 - 1/2 = 0, so the two sides are equal.",
    "generated": true,
    "sourcePage": 100,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "L.H.S. = cos 90° = 0 and R.H.S. = (1/√2)^1 - (1/√2)^2 = 1/2 - 1/2 = 0, so the two sides are equal.",
+    "L.H.S. = cos 90° = 0 and R.H.S. = (1/√2)^4 - (1/√2)^2 = 1/2 - 1/2 = 0, so the two sides are equal.",
+    "L.H.S. = cos 90° = 0 and R.H.S. = (1/√2)^2 - (1/√2)^2 = 1/2 - 1/2 = 0, so the two sides are equal.",
+    "L.H.S. = cos 90° = 0 and R.H.S. = (1/√2)^3 - (1/√2)^2 = 1/2 - 1/2 = 0, so the two sides are equal."
+   ]
   },
   {
    "id": "g|sec-1|math|en|13#9",
    "lessonId": "g|sec-1|math|en|13",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Define the unit circle and state the relation between the coordinates of a point on it.",
-   "answer": "The unit circle is the circle whose centre is the origin and whose radius is one unit of length; for any point (x, y) on it, x ∈ [-1, 1], y ∈ [-1, 1] and x² + y² = 1 (Pythagorean theorem).",
+   "answer": "The unit circle is the circle whose centre is the origin and whose radius is one unit of length; for any point (x, y) on it, x ∈ [-1, 1], y ∈ [-1, 1] and x^2 + y^2 = 1 (Pythagorean theorem).",
    "generated": true,
    "sourcePage": 96,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "The unit circle is the circle whose centre is the origin and whose radius is one unit of length; for any point (x, y) on it, x ∈ [-1, 1], y ∈ [-1, 1] and x^1 + y^2 = 1 (Pythagorean theorem).",
+    "The unit circle is the circle whose centre is the origin and whose radius is one unit of length; for any point (x, y) on it, x ∈ [-1, 1], y ∈ [-1, 1] and x^2 + y^2 = 1 (Pythagorean theorem).",
+    "The unit circle is the circle whose centre is the origin and whose radius is one unit of length; for any point (x, y) on it, x ∈ [-1, 1], y ∈ [-1, 1] and x^3 + y^2 = 1 (Pythagorean theorem).",
+    "The unit circle is the circle whose centre is the origin and whose radius is one unit of length; for any point (x, y) on it, x ∈ [-1, 1], y ∈ [-1, 1] and x^4 + y^2 = 1 (Pythagorean theorem)."
+   ]
   },
   {
    "id": "g|sec-1|math|en|13#10",
@@ -2889,12 +3249,18 @@
   {
    "id": "g|sec-1|math|en|16#10",
    "lessonId": "g|sec-1|math|en|16",
-   "format": "open",
+   "format": "mcq",
    "prompt": "Ladder: a ladder of length 5 metres rests on a wall; the height of the top of the ladder from the ground is 3 metres. Find in radian measure the angle of inclination of the ladder to the horizontal.",
-   "answer": "sin θ = 3/5, so θ = sin⁻¹ 0.6 ≈ 0.6435 rad.",
+   "answer": "sin θ = 3/5, so θ = sin⁻^1 0.6 ≈ 0.6435 rad.",
    "generated": true,
    "sourcePage": 119,
-   "source": "printed"
+   "source": "printed",
+   "options": [
+    "sin θ = 3/5, so θ = sin⁻^1 0.6 ≈ 0.6435 rad.",
+    "sin θ = 3/5, so θ = sin⁻^2 0.6 ≈ 0.6435 rad.",
+    "sin θ = 3/5, so θ = sin⁻^0 0.6 ≈ 0.6435 rad.",
+    "sin θ = 3/5, so θ = sin⁻^3 0.6 ≈ 0.6435 rad."
+   ]
   },
   {
    "id": "g|sec-1|math|en|16#11",
@@ -2909,99 +3275,2427 @@
   {
    "id": "g|sec-1|math|en|16#12",
    "lessonId": "g|sec-1|math|en|16",
-   "format": "open",
+   "format": "mcq",
    "prompt": "State the rule used to find the measure of an angle given the value of one of its trigonometric ratios with a scientific calculator.",
-   "answer": "Use the inverse function: θ = sin⁻¹ y for sin θ = y, θ = cos⁻¹ x for cos θ = x, and θ = tan⁻¹ (y/x) for tan θ = y/x, taking the quadrant of the terminal side into account when the angle is not acute.",
+   "answer": "Use the inverse function: θ = sin⁻^1 y for sin θ = y, θ = cos⁻^1 x for cos θ = x, and θ = tan⁻^1 (y/x) for tan θ = y/x, taking the quadrant of the terminal side into account when the angle is not acute.",
    "generated": true,
    "sourcePage": 116,
-   "source": "authored"
+   "source": "authored",
+   "options": [
+    "Use the inverse function: θ = sin⁻^1 y for sin θ = y, θ = cos⁻^1 x for cos θ = x, and θ = tan⁻^1 (y/x) for tan θ = y/x, taking the quadrant of the terminal side into account when the angle is not acute.",
+    "Use the inverse function: θ = sin⁻^3 y for sin θ = y, θ = cos⁻^1 x for cos θ = x, and θ = tan⁻^1 (y/x) for tan θ = y/x, taking the quadrant of the terminal side into account when the angle is not acute.",
+    "Use the inverse function: θ = sin⁻^2 y for sin θ = y, θ = cos⁻^1 x for cos θ = x, and θ = tan⁻^1 (y/x) for tan θ = y/x, taking the quadrant of the terminal side into account when the angle is not acute.",
+    "Use the inverse function: θ = sin⁻^0 y for sin θ = y, θ = cos⁻^1 x for cos θ = x, and θ = tan⁻^1 (y/x) for tan θ = y/x, taking the quadrant of the terminal side into account when the angle is not acute."
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|0#17",
+   "lessonId": "g|sec-1|math|en|0",
+   "format": "mcq",
+   "prompt": "Find i^101 in its simplest form.",
+   "answer": "i",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "i",
+    "negative i",
+    "1",
+    "negative 1"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|0#18",
+   "lessonId": "g|sec-1|math|en|0",
+   "format": "mcq",
+   "prompt": "Find i^-32 in its simplest form.",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "1",
+    "negative 1",
+    "i",
+    "negative i"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|0#19",
+   "lessonId": "g|sec-1|math|en|0",
+   "format": "mcq",
+   "prompt": "Find i^(4n+17) in its simplest form, where n is a positive integer.",
+   "answer": "i",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "i",
+    "negative i",
+    "1",
+    "negative 1"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|0#20",
+   "lessonId": "g|sec-1|math|en|0",
+   "format": "mcq",
+   "prompt": "Find i^2026 in its simplest form.",
+   "answer": "negative 1",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 1",
+    "1",
+    "i",
+    "negative i"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|0#21",
+   "lessonId": "g|sec-1|math|en|0",
+   "format": "mcq",
+   "prompt": "Find in C the solution set of the equation: 4x^2 + 36 = 0.",
+   "answer": "{3i, negative 3i}",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "{3i, negative 3i}",
+    "{6i, negative 6i}",
+    "{9i, negative 9i}",
+    "{2i, negative 2i}"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|0#22",
+   "lessonId": "g|sec-1|math|en|0",
+   "format": "mcq",
+   "prompt": "Find in C the solution set of the equation: (1/4)x^2 + 64 = 0.",
+   "answer": "{16i, negative 16i}",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "{16i, negative 16i}",
+    "{8i, negative 8i}",
+    "{32i, negative 32i}",
+    "{4i, negative 4i}"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|0#23",
+   "lessonId": "g|sec-1|math|en|0",
+   "format": "mcq",
+   "prompt": "Find the values of x and y if (3x + 1) + 4yi = 7 - 20i, where x, y are real numbers.",
+   "answer": "x = 2, y = negative 5",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "x = 2, y = negative 5",
+    "x = 2, y = 5",
+    "x = negative 2, y = negative 5",
+    "x = 3, y = negative 20"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|0#24",
+   "lessonId": "g|sec-1|math|en|0",
+   "format": "mcq",
+   "prompt": "Find in simplest form: (2 + 5i) + (4 - i).",
+   "answer": "6 + 4i",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "6 + 4i",
+    "6 + 6i",
+    "8 + 4i",
+    "6 minus 4i"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|0#25",
+   "lessonId": "g|sec-1|math|en|0",
+   "format": "mcq",
+   "prompt": "Find in simplest form: (sqrt 16 - 3i) - (negative 3 + sqrt(negative 36)).",
+   "answer": "7 minus 9i",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "7 minus 9i",
+    "7 plus 3i",
+    "1 minus 9i",
+    "7 minus 3i"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|0#26",
+   "lessonId": "g|sec-1|math|en|0",
+   "format": "mcq",
+   "prompt": "Find in simplest form: (2 - 7i)(2 - 7i).",
+   "answer": "negative 45 minus 28i",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 45 minus 28i",
+    "negative 45 plus 28i",
+    "4 minus 28i",
+    "45 minus 28i"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|0#27",
+   "lessonId": "g|sec-1|math|en|0",
+   "format": "mcq",
+   "prompt": "Find the values of x and y that satisfy the equation: ((4 - i)(4 + i))/(2 - i) = x + yi.",
+   "answer": "x = 34/5, y = 17/5",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "x = 34/5, y = 17/5",
+    "x = 17/5, y = 34/5",
+    "x = 34/5, y = negative 17/5",
+    "x = 17, y = 34"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|0#28",
+   "lessonId": "g|sec-1|math|en|0",
+   "format": "mcq",
+   "prompt": "Find in its simplest form: (3 - 6i)/(3i).",
+   "answer": "negative 2 minus i",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 2 minus i",
+    "negative 2 plus i",
+    "2 minus i",
+    "1 minus 2i"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|0#29",
+   "lessonId": "g|sec-1|math|en|0",
+   "format": "mcq",
+   "prompt": "Find in its simplest form: 50/(4 - 3i).",
+   "answer": "8 plus 6i",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "8 plus 6i",
+    "8 minus 6i",
+    "6 plus 8i",
+    "50 minus 3i"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|0#30",
+   "lessonId": "g|sec-1|math|en|0",
+   "format": "mcq",
+   "prompt": "Find in its simplest form: (2 - i)/(3 - i).",
+   "answer": "0.7 minus 0.1i",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "0.7 minus 0.1i",
+    "0.7 plus 0.1i",
+    "0.5 minus 0.5i",
+    "1 minus 0.3i"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|0#31",
+   "lessonId": "g|sec-1|math|en|0",
+   "format": "mcq",
+   "prompt": "Find the expression (1 - i)^10 + 32 i^100 in its simplest form.",
+   "answer": "32 minus 32i",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "32 minus 32i",
+    "32 plus 32i",
+    "negative 32i",
+    "64 minus 32i"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|11#16",
+   "lessonId": "g|sec-1|math|en|11",
+   "format": "mcq",
+   "prompt": "Determine the quadrant in which the angle whose measure is 240 degrees lies.",
+   "answer": "The third quadrant",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "The third quadrant",
+    "The second quadrant",
+    "The fourth quadrant",
+    "The first quadrant"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|11#17",
+   "lessonId": "g|sec-1|math|en|11",
+   "format": "mcq",
+   "prompt": "Determine the quadrant in which the angle whose measure is 124 degrees lies.",
+   "answer": "The second quadrant",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "The second quadrant",
+    "The first quadrant",
+    "The third quadrant",
+    "The fourth quadrant"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|11#18",
+   "lessonId": "g|sec-1|math|en|11",
+   "format": "mcq",
+   "prompt": "Determine the quadrant in which the angle whose measure is 267 degrees lies.",
+   "answer": "The third quadrant",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "The third quadrant",
+    "The fourth quadrant",
+    "The second quadrant",
+    "The first quadrant"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|11#19",
+   "lessonId": "g|sec-1|math|en|11",
+   "format": "mcq",
+   "prompt": "Determine the quadrant in which the angle whose measure is 50 degrees lies.",
+   "answer": "The first quadrant",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "The first quadrant",
+    "The second quadrant",
+    "The third quadrant",
+    "The fourth quadrant"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|11#20",
+   "lessonId": "g|sec-1|math|en|11",
+   "format": "mcq",
+   "prompt": "Find a negative angle that has the same terminal side as the angle 110 degrees.",
+   "answer": "negative 250 degrees",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 250 degrees",
+    "negative 110 degrees",
+    "negative 70 degrees",
+    "negative 290 degrees"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|11#21",
+   "lessonId": "g|sec-1|math|en|11",
+   "format": "mcq",
+   "prompt": "Find a negative angle that has the same terminal side as the angle negative 65 degrees.",
+   "answer": "negative 425 degrees",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 425 degrees",
+    "negative 295 degrees",
+    "negative 65 degrees",
+    "negative 115 degrees"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|11#22",
+   "lessonId": "g|sec-1|math|en|11",
+   "format": "mcq",
+   "prompt": "Find a positive angle that has the same terminal side as the angle negative 230 degrees.",
+   "answer": "130 degrees",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "130 degrees",
+    "230 degrees",
+    "50 degrees",
+    "310 degrees"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|11#23",
+   "lessonId": "g|sec-1|math|en|11",
+   "format": "mcq",
+   "prompt": "Find a negative angle that has the same terminal side as the angle 210 degrees.",
+   "answer": "negative 150 degrees",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 150 degrees",
+    "negative 210 degrees",
+    "negative 30 degrees",
+    "negative 330 degrees"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|0#32",
+   "lessonId": "g|sec-1|math|en|0",
+   "format": "mcq",
+   "prompt": "Find the values of x and y that satisfy the equation: (3x - y) + (x - 3y)i = 5 - i.",
+   "answer": "x = 2, y = 1",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "x = 2, y = 1",
+    "x = 1, y = 2",
+    "x = 2, y = negative 1",
+    "x = negative 2, y = negative 1"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|0#33",
+   "lessonId": "g|sec-1|math|en|0",
+   "format": "mcq",
+   "prompt": "Find in simplest form: (2 + sqrt(negative 9))(2 - 3i).",
+   "answer": "13",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "13",
+    "4 - 9i",
+    "13 - 12i",
+    "negative 5"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|0#34",
+   "lessonId": "g|sec-1|math|en|0",
+   "format": "mcq",
+   "prompt": "Find in simplest form: (1 + i)^6.",
+   "answer": "negative 8i",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 8i",
+    "8i",
+    "negative 8",
+    "8"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|0#35",
+   "lessonId": "g|sec-1|math|en|0",
+   "format": "mcq",
+   "prompt": "Put the number (2 - 3i)/(3 + 2i) as a complex number.",
+   "answer": "negative i",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative i",
+    "i",
+    "1 - i",
+    "negative 1 + i"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|12#19",
+   "lessonId": "g|sec-1|math|en|12",
+   "format": "mcq",
+   "prompt": "Find the radian measure of the angle whose measure is 30 degrees.",
+   "answer": "pi/6",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "pi/6",
+    "pi/3",
+    "pi/4",
+    "pi/12"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|12#20",
+   "lessonId": "g|sec-1|math|en|12",
+   "format": "mcq",
+   "prompt": "Find the radian measure of the angle whose measure is 390 degrees.",
+   "answer": "13pi/6",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "13pi/6",
+    "7pi/6",
+    "11pi/6",
+    "13pi/12"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|12#21",
+   "lessonId": "g|sec-1|math|en|12",
+   "format": "mcq",
+   "prompt": "Find the radian measure of the angle whose measure is negative 135 degrees.",
+   "answer": "negative 3pi/4",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 3pi/4",
+    "negative 2pi/3",
+    "negative 5pi/6",
+    "negative 3pi/2"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|12#22",
+   "lessonId": "g|sec-1|math|en|12",
+   "format": "mcq",
+   "prompt": "Find the radian measure of the angle whose measure is negative 750 degrees.",
+   "answer": "negative 25pi/6",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 25pi/6",
+    "negative 5pi/6",
+    "negative 15pi/6",
+    "negative 35pi/6"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|12#23",
+   "lessonId": "g|sec-1|math|en|12",
+   "format": "mcq",
+   "prompt": "Find the radian measure of the angle whose measure is 25 degrees and 18 minutes (to 3 decimal places).",
+   "answer": "0.442 rad",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "0.442 rad",
+    "0.220 rad",
+    "0.884 rad",
+    "0.441 rad"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|12#24",
+   "lessonId": "g|sec-1|math|en|12",
+   "format": "mcq",
+   "prompt": "Find the degree measure of the angle whose measure is 0.94 rad (to the nearest hundredth).",
+   "answer": "53.86 degrees",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "53.86 degrees",
+    "58.36 degrees",
+    "47.00 degrees",
+    "63.86 degrees"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|12#25",
+   "lessonId": "g|sec-1|math|en|12",
+   "format": "mcq",
+   "prompt": "Find the degree measure of the angle whose measure is 2.27 rad (to the nearest hundredth).",
+   "answer": "130.06 degrees",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "130.06 degrees",
+    "120.06 degrees",
+    "140.06 degrees",
+    "226.00 degrees"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|12#26",
+   "lessonId": "g|sec-1|math|en|12",
+   "format": "mcq",
+   "prompt": "Find the degree measure of the angle whose measure is 1.2 rad (to the nearest hundredth).",
+   "answer": "68.75 degrees",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "68.75 degrees",
+    "75.40 degrees",
+    "62.83 degrees",
+    "120.00 degrees"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|12#27",
+   "lessonId": "g|sec-1|math|en|12",
+   "format": "mcq",
+   "prompt": "Find the degree measure of the angle whose measure is negative 1.05 rad (to the nearest hundredth).",
+   "answer": "negative 60.16 degrees",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 60.16 degrees",
+    "negative 66.85 degrees",
+    "negative 51.62 degrees",
+    "negative 105.00 degrees"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|12#28",
+   "lessonId": "g|sec-1|math|en|12",
+   "format": "mcq",
+   "prompt": "A central angle of 120 degrees encloses an arc of length 10 cm. Calculate the length of the radius of its circle to the nearest tenth.",
+   "answer": "4.8 cm",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "4.8 cm",
+    "3.8 cm",
+    "6.0 cm",
+    "8.7 cm"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|1#15",
+   "lessonId": "g|sec-1|math|en|1",
+   "format": "mcq",
+   "prompt": "Determine the type of the roots of the equation: x^2 - 10x + 25 = 0.",
+   "answer": "Two equal real roots",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "Two equal real roots",
+    "Two different real roots",
+    "Two complex non-real roots",
+    "No roots"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|1#16",
+   "lessonId": "g|sec-1|math|en|1",
+   "format": "mcq",
+   "prompt": "Determine the type of the roots of the equation: x^2 - 2x + 5 = 0.",
+   "answer": "Two complex non-real roots",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "Two complex non-real roots",
+    "Two equal real roots",
+    "Two different real roots",
+    "One real root"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|1#17",
+   "lessonId": "g|sec-1|math|en|1",
+   "format": "mcq",
+   "prompt": "Determine the type of the roots of the equation: 12x - 4x^2 = 9.",
+   "answer": "Two equal real roots",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "Two equal real roots",
+    "Two different real roots",
+    "Two complex non-real roots",
+    "No roots"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|1#18",
+   "lessonId": "g|sec-1|math|en|1",
+   "format": "mcq",
+   "prompt": "Determine the type of the roots of the equation: x(x - 2) = 5.",
+   "answer": "Two different real irrational roots",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "Two different real irrational roots",
+    "Two equal real roots",
+    "Two complex non-real roots",
+    "Two different rational roots"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|1#19",
+   "lessonId": "g|sec-1|math|en|1",
+   "format": "mcq",
+   "prompt": "Find the real value of k which makes the two roots of the equation 4x^2 - 12x + k = 0 equal.",
+   "answer": "k = 9",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "k = 9",
+    "k = 36",
+    "k = 3",
+    "k = 12"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|1#20",
+   "lessonId": "g|sec-1|math|en|1",
+   "format": "mcq",
+   "prompt": "If the two roots of the equation 4x^2 - 12x + k = 0 are equal, find these two roots.",
+   "answer": "x = 1.5 (repeated twice)",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "x = 1.5 (repeated twice)",
+    "x = 3 (repeated twice)",
+    "x = 0.75 (repeated twice)",
+    "x = 2 (repeated twice)"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|12#29",
+   "lessonId": "g|sec-1|math|en|12",
+   "format": "mcq",
+   "prompt": "Find the length of the arc in a circle of radius length 6 cm which is opposite to a central angle of measure 7pi/6, to the nearest two decimal places.",
+   "answer": "22 cm",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "22 cm",
+    "18 cm",
+    "26.4 cm",
+    "11 cm"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|12#30",
+   "lessonId": "g|sec-1|math|en|12",
+   "format": "mcq",
+   "prompt": "Find the radian measure of a central angle opposite to an arc of length L = 10 cm in a circle of radius length r = 8 cm.",
+   "answer": "1.25 rad",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "1.25 rad",
+    "0.8 rad",
+    "1.8 rad",
+    "2.5 rad"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|12#31",
+   "lessonId": "g|sec-1|math|en|12",
+   "format": "mcq",
+   "prompt": "Find the degree measure of a central angle opposite to an arc of length L = 10 cm in a circle of radius length r = 8 cm (to the nearest degree).",
+   "answer": "72 degrees",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "72 degrees",
+    "80 degrees",
+    "36 degrees",
+    "45 degrees"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|12#32",
+   "lessonId": "g|sec-1|math|en|12",
+   "format": "mcq",
+   "prompt": "Find the degree measure of a central angle opposite to an arc of length L = pi cm in a circle of radius length r = 6 cm.",
+   "answer": "30 degrees",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "30 degrees",
+    "60 degrees",
+    "45 degrees",
+    "90 degrees"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|12#33",
+   "lessonId": "g|sec-1|math|en|12",
+   "format": "mcq",
+   "prompt": "Find the radian measure of a central angle opposite to an arc of length L = pi cm in a circle of radius length r = 6 cm.",
+   "answer": "pi/6",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "pi/6",
+    "pi/3",
+    "pi/12",
+    "pi/2"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|1#21",
+   "lessonId": "g|sec-1|math|en|1",
+   "format": "mcq",
+   "prompt": "Find the value of k which makes the two roots of the equation x^2 + 4x + k = 0 different real.",
+   "answer": "k smaller than 4",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "k smaller than 4",
+    "k greater than 4",
+    "k = 4",
+    "k smaller than 16"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|1#22",
+   "lessonId": "g|sec-1|math|en|1",
+   "format": "mcq",
+   "prompt": "Determine the type of the roots of the equation 3x + 10 = 4/x.",
+   "answer": "Two different real roots",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "Two different real roots",
+    "Two equal real roots",
+    "Two complex non-real roots",
+    "No roots"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|13#18",
+   "lessonId": "g|sec-1|math|en|13",
+   "format": "mcq",
+   "prompt": "If 90 < theta < 180 and sin theta = 4/5, find cos theta.",
+   "answer": "negative 3/5",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 3/5",
+    "3/5",
+    "negative 4/5",
+    "negative 5/3"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|13#19",
+   "lessonId": "g|sec-1|math|en|13",
+   "format": "mcq",
+   "prompt": "If 90 < theta < 180 and sin theta = 4/5, find tan theta.",
+   "answer": "negative 4/3",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 4/3",
+    "4/3",
+    "negative 3/4",
+    "negative 5/4"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|13#20",
+   "lessonId": "g|sec-1|math|en|13",
+   "format": "mcq",
+   "prompt": "If 180 < theta < 270 and 12 sec theta = negative 13, find cos theta.",
+   "answer": "negative 12/13",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 12/13",
+    "12/13",
+    "negative 13/12",
+    "negative 5/13"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|13#21",
+   "lessonId": "g|sec-1|math|en|13",
+   "format": "mcq",
+   "prompt": "If 180 < theta < 270 and 12 sec theta = negative 13, find sin theta.",
+   "answer": "negative 5/13",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 5/13",
+    "5/13",
+    "negative 12/13",
+    "negative 13/5"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|13#22",
+   "lessonId": "g|sec-1|math|en|13",
+   "format": "mcq",
+   "prompt": "If 180 < theta < 270 and 12 sec theta = negative 13, find tan theta.",
+   "answer": "5/12",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "5/12",
+    "negative 5/12",
+    "12/5",
+    "negative 12/5"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|13#23",
+   "lessonId": "g|sec-1|math|en|13",
+   "format": "mcq",
+   "prompt": "If 3pi/2 < theta < 2pi and 5 tan theta = negative 12, find sin theta.",
+   "answer": "negative 12/13",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 12/13",
+    "12/13",
+    "negative 5/13",
+    "negative 13/12"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|13#24",
+   "lessonId": "g|sec-1|math|en|13",
+   "format": "mcq",
+   "prompt": "If 3pi/2 < theta < 2pi and 5 tan theta = negative 12, find cos theta.",
+   "answer": "5/13",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "5/13",
+    "negative 5/13",
+    "12/13",
+    "negative 12/13"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|7#11",
+   "lessonId": "g|sec-1|math|en|7",
+   "format": "mcq",
+   "prompt": "In triangle ABC, D lies on AB where AD/DB = 3/2 and DE is parallel to BC intersecting AC at E. If the area of triangle ABC = 225 cm2, find the area of triangle ADE.",
+   "answer": "81 cm2",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "81 cm2",
+    "135 cm2",
+    "90 cm2",
+    "150 cm2"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|2#22",
+   "lessonId": "g|sec-1|math|en|2",
+   "format": "mcq",
+   "prompt": "If the product of the two roots of the equation 3x^2 + 8x - k = 0 equals 4, find the value of k.",
+   "answer": "k = negative 12",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "k = negative 12",
+    "k = 12",
+    "k = negative 4",
+    "k = 4"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|2#23",
+   "lessonId": "g|sec-1|math|en|2",
+   "format": "mcq",
+   "prompt": "If (3 + i) is one of the roots of the equation x^2 + kx + m = 0, where k and m are real numbers, find the value of the other root.",
+   "answer": "3 minus i",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "3 minus i",
+    "negative 3 plus i",
+    "3 plus i",
+    "negative 3 minus i"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|2#24",
+   "lessonId": "g|sec-1|math|en|2",
+   "format": "mcq",
+   "prompt": "If (3 + i) is one of the roots of the equation x^2 + kx + m = 0, where k and m are real numbers, find the value of k and m.",
+   "answer": "k = negative 6, m = 10",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "k = negative 6, m = 10",
+    "k = 6, m = 10",
+    "k = negative 6, m = negative 10",
+    "k = 6, m = negative 10"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|2#25",
+   "lessonId": "g|sec-1|math|en|2",
+   "format": "mcq",
+   "prompt": "If one of the roots of the equation x^2 - (k - 3)x = negative 5 is the additive inverse of the other root, find the value of k.",
+   "answer": "k = 3",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "k = 3",
+    "k = negative 3",
+    "k = 5",
+    "k = negative 5"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|14#33",
+   "lessonId": "g|sec-1|math|en|14",
+   "format": "mcq",
+   "prompt": "If sin alpha = 3/5 where alpha is the smallest positive angle, and tan theta = 5/12 where 180 < theta < 270, find the value of sin alpha cos theta minus cos alpha sin theta.",
+   "answer": "negative 16/65",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 16/65",
+    "16/65",
+    "negative 56/65",
+    "negative 4/65"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|2#26",
+   "lessonId": "g|sec-1|math|en|2",
+   "format": "mcq",
+   "prompt": "Form the quadratic equation whose roots are negative 4 and 1.",
+   "answer": "x^2 + 3x minus 4 = 0",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "x^2 + 3x minus 4 = 0",
+    "x^2 minus 3x minus 4 = 0",
+    "x^2 + 3x + 4 = 0",
+    "x^2 minus 3x + 4 = 0"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|2#27",
+   "lessonId": "g|sec-1|math|en|2",
+   "format": "mcq",
+   "prompt": "Form the quadratic equation whose roots are 3/5 and 5/3.",
+   "answer": "15x^2 minus 34x + 15 = 0",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "15x^2 minus 34x + 15 = 0",
+    "15x^2 + 34x + 15 = 0",
+    "x^2 minus 34x + 15 = 0",
+    "15x^2 minus 15x + 34 = 0"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|2#28",
+   "lessonId": "g|sec-1|math|en|2",
+   "format": "mcq",
+   "prompt": "Form the quadratic equation whose roots are 2 + sqrt3 i and 2 minus sqrt3 i.",
+   "answer": "x^2 minus 4x + 7 = 0",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "x^2 minus 4x + 7 = 0",
+    "x^2 + 4x + 7 = 0",
+    "x^2 minus 4x minus 7 = 0",
+    "x^2 minus 7x + 4 = 0"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|2#29",
+   "lessonId": "g|sec-1|math|en|2",
+   "format": "mcq",
+   "prompt": "Form the quadratic equation whose roots are (negative 2 + 2i)/(1 + i) and (negative 2 minus 4i)/(2 minus i).",
+   "answer": "x^2 + 4 = 0",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "x^2 + 4 = 0",
+    "x^2 minus 4 = 0",
+    "x^2 + 2x + 4 = 0",
+    "x^2 minus 2x + 4 = 0"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|14#34",
+   "lessonId": "g|sec-1|math|en|14",
+   "format": "mcq",
+   "prompt": "Find the value of tan 300.",
+   "answer": "negative sqrt3",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative sqrt3",
+    "sqrt3",
+    "negative 1/sqrt3",
+    "1/sqrt3"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|14#35",
+   "lessonId": "g|sec-1|math|en|14",
+   "format": "mcq",
+   "prompt": "Find the value of sin 150.",
+   "answer": "1/2",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "1/2",
+    "negative 1/2",
+    "sqrt3/2",
+    "negative sqrt3/2"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|14#36",
+   "lessonId": "g|sec-1|math|en|14",
+   "format": "mcq",
+   "prompt": "Find the value of cos 315.",
+   "answer": "sqrt2/2",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "sqrt2/2",
+    "negative sqrt2/2",
+    "1/2",
+    "negative 1/2"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|14#37",
+   "lessonId": "g|sec-1|math|en|14",
+   "format": "mcq",
+   "prompt": "Find the value of sin 135.",
+   "answer": "sqrt2/2",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "sqrt2/2",
+    "negative sqrt2/2",
+    "sqrt3/2",
+    "negative sqrt3/2"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|14#38",
+   "lessonId": "g|sec-1|math|en|14",
+   "format": "mcq",
+   "prompt": "Find the value of csc 300.",
+   "answer": "negative 2/sqrt3",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 2/sqrt3",
+    "2/sqrt3",
+    "negative 2",
+    "1/2"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|14#39",
+   "lessonId": "g|sec-1|math|en|14",
+   "format": "mcq",
+   "prompt": "Find the value of tan 210.",
+   "answer": "1/sqrt3",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "1/sqrt3",
+    "negative 1/sqrt3",
+    "sqrt3",
+    "negative sqrt3"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|14#40",
+   "lessonId": "g|sec-1|math|en|14",
+   "format": "mcq",
+   "prompt": "If cos theta = negative 5/13 where 90 < theta < 180, find sin(minus theta).",
+   "answer": "negative 12/13",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 12/13",
+    "12/13",
+    "negative 5/13",
+    "negative 13/12"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|14#41",
+   "lessonId": "g|sec-1|math|en|14",
+   "format": "mcq",
+   "prompt": "If cos theta = negative 5/13 where 90 < theta < 180, find tan(360 + theta).",
+   "answer": "negative 12/5",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 12/5",
+    "12/5",
+    "negative 5/12",
+    "5/12"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|14#42",
+   "lessonId": "g|sec-1|math|en|14",
+   "format": "mcq",
+   "prompt": "If cos theta = negative 5/13 where 90 < theta < 180, find csc(90 + theta).",
+   "answer": "negative 13/5",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 13/5",
+    "13/5",
+    "negative 5/13",
+    "negative 12/13"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|14#43",
+   "lessonId": "g|sec-1|math|en|14",
+   "format": "mcq",
+   "prompt": "If cos theta = negative 5/13 where 90 < theta < 180, find sec(270 minus theta).",
+   "answer": "negative 13/12",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 13/12",
+    "13/12",
+    "negative 12/13",
+    "negative 13/5"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|14#44",
+   "lessonId": "g|sec-1|math|en|14",
+   "format": "mcq",
+   "prompt": "If the terminal side of the directed angle of measure theta intersects the unit circle at the point (negative 4/5, negative 3/5), find sin(180 + theta).",
+   "answer": "3/5",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "3/5",
+    "negative 3/5",
+    "4/5",
+    "negative 4/5"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|14#45",
+   "lessonId": "g|sec-1|math|en|14",
+   "format": "mcq",
+   "prompt": "If the terminal side of the directed angle of measure theta intersects the unit circle at the point (negative 4/5, negative 3/5), find sin(pi/2 + theta).",
+   "answer": "negative 4/5",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 4/5",
+    "4/5",
+    "negative 3/5",
+    "3/5"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|14#46",
+   "lessonId": "g|sec-1|math|en|14",
+   "format": "mcq",
+   "prompt": "If the terminal side of the directed angle of measure theta intersects the unit circle at the point (negative 4/5, negative 3/5), find tan(360 minus theta).",
+   "answer": "negative 3/4",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 3/4",
+    "3/4",
+    "negative 4/3",
+    "4/3"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|14#47",
+   "lessonId": "g|sec-1|math|en|14",
+   "format": "mcq",
+   "prompt": "If the terminal side of the directed angle of measure theta intersects the unit circle at the point (negative 4/5, negative 3/5), find sin(3pi/2 + theta).",
+   "answer": "4/5",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "4/5",
+    "negative 4/5",
+    "3/5",
+    "negative 3/5"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|2#30",
+   "lessonId": "g|sec-1|math|en|2",
+   "format": "mcq",
+   "prompt": "If L and m are the two roots of the equation x^2 - 5x + 6 = 0, find the quadratic equation whose roots are L + 1 and m + 1.",
+   "answer": "x^2 minus 7x + 12 = 0",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "x^2 minus 7x + 12 = 0",
+    "x^2 + 7x + 12 = 0",
+    "x^2 minus 5x + 12 = 0",
+    "x^2 minus 7x + 6 = 0"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|2#31",
+   "lessonId": "g|sec-1|math|en|2",
+   "format": "mcq",
+   "prompt": "If 2/L and 2/m are the two roots of the equation 4x^2 + 3x minus 2 = 0, find the quadratic equation whose roots are L and m.",
+   "answer": "x^2 minus 3x minus 8 = 0",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "x^2 minus 3x minus 8 = 0",
+    "x^2 + 3x minus 8 = 0",
+    "x^2 minus 3x + 8 = 0",
+    "x^2 minus 8x minus 3 = 0"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|2#32",
+   "lessonId": "g|sec-1|math|en|2",
+   "format": "mcq",
+   "prompt": "If L and m are the two roots of the equation x^2 - 7x + 3 = 0, find the quadratic equation whose roots are L + m and Lm.",
+   "answer": "x^2 minus 10x + 21 = 0",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "x^2 minus 10x + 21 = 0",
+    "x^2 minus 10x + 3 = 0",
+    "x^2 minus 21x + 10 = 0",
+    "x^2 + 10x + 21 = 0"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|14#48",
+   "lessonId": "g|sec-1|math|en|14",
+   "format": "mcq",
+   "prompt": "Find the general solution of the equation cos 3theta = sin theta.",
+   "answer": "theta = 22.5 degrees + 90 degrees k",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "theta = 22.5 degrees + 90 degrees k",
+    "theta = 45 degrees + 90 degrees k",
+    "theta = 22.5 degrees + 180 degrees k",
+    "theta = 30 degrees + 60 degrees k"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|14#49",
+   "lessonId": "g|sec-1|math|en|14",
+   "format": "mcq",
+   "prompt": "Find one value of theta where 0 < theta < 90 that satisfies the equation sin(3theta + 15) = cos(2theta minus 5).",
+   "answer": "16 degrees",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "16 degrees",
+    "20 degrees",
+    "12 degrees",
+    "25 degrees"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|8#17",
+   "lessonId": "g|sec-1|math|en|8",
+   "format": "mcq",
+   "prompt": "In a circle, chords AB and CD intersect at E. If EA = 7 cm, EB = 12 cm and EC = 6 cm, find the value of ED.",
+   "answer": "14 cm",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "14 cm",
+    "10 cm",
+    "12 cm",
+    "16 cm"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|8#18",
+   "lessonId": "g|sec-1|math|en|8",
+   "format": "mcq",
+   "prompt": "In a circle, chords AB and CD intersect at E. If EA = 9 cm, EB = 4 cm and EC = x cm, ED = (15 minus x) cm, find the value of x.",
+   "answer": "x = 3 or x = 12",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "x = 3 or x = 12",
+    "x = 4 or x = 9",
+    "x = 6 only",
+    "x = 5 or x = 10"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|2#33",
+   "lessonId": "g|sec-1|math|en|2",
+   "format": "mcq",
+   "prompt": "Form the quadratic equation whose roots are 2/i and (2 + 2i)/(1 minus i).",
+   "answer": "x^2 + 4 = 0",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "x^2 + 4 = 0",
+    "x^2 minus 4 = 0",
+    "x^2 + 2x + 4 = 0",
+    "x^2 + 2x minus 4 = 0"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|2#34",
+   "lessonId": "g|sec-1|math|en|2",
+   "format": "mcq",
+   "prompt": "If one of the roots of the equation 3x^2 minus (k + 2)x + k^2 + 2k = 0 is the additive inverse of the other root, find the value of k.",
+   "answer": "k = negative 2",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "k = negative 2",
+    "k = 2",
+    "k = negative 1",
+    "k = 1"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|2#35",
+   "lessonId": "g|sec-1|math|en|2",
+   "format": "mcq",
+   "prompt": "If L and m are the two roots of the equation x^2 - 7x + 3 = 0, find the quadratic equation whose roots are 2L + 3 and 2m + 3.",
+   "answer": "x^2 minus 20x + 63 = 0",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "x^2 minus 20x + 63 = 0",
+    "x^2 + 20x + 63 = 0",
+    "x^2 minus 20x minus 63 = 0",
+    "x^2 minus 63x + 20 = 0"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|15#12",
+   "lessonId": "g|sec-1|math|en|15",
+   "format": "mcq",
+   "prompt": "Find the maximum value of the function f(theta) = sin theta.",
+   "answer": "1",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "1",
+    "negative 1",
+    "2",
+    "0"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|15#13",
+   "lessonId": "g|sec-1|math|en|15",
+   "format": "mcq",
+   "prompt": "Find the minimum value of the function f(theta) = sin theta.",
+   "answer": "negative 1",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 1",
+    "1",
+    "0",
+    "negative 2"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|15#14",
+   "lessonId": "g|sec-1|math|en|15",
+   "format": "mcq",
+   "prompt": "Find the maximum value of the function f(theta) = 5 cos theta.",
+   "answer": "5",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "5",
+    "negative 5",
+    "1",
+    "10"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|15#15",
+   "lessonId": "g|sec-1|math|en|15",
+   "format": "mcq",
+   "prompt": "Find the minimum value of the function f(theta) = 5 cos theta.",
+   "answer": "negative 5",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 5",
+    "5",
+    "0",
+    "negative 1"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|8#19",
+   "lessonId": "g|sec-1|math|en|8",
+   "format": "mcq",
+   "prompt": "A is a point outside a circle, AD is a tangent to the circle and AC intersects the circle at B and C. If AD = 12 cm and BC = 7 cm, find the length of AB.",
+   "answer": "9 cm",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "9 cm",
+    "5 cm",
+    "12 cm",
+    "16 cm"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|3#14",
+   "lessonId": "g|sec-1|math|en|3",
+   "format": "mcq",
+   "prompt": "Determine the sign of the function f(x) = 3.5.",
+   "answer": "Positive for all real values",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "Positive for all real values",
+    "Negative for all real values",
+    "Positive only when x is greater than zero",
+    "Equal to zero"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|3#15",
+   "lessonId": "g|sec-1|math|en|3",
+   "format": "mcq",
+   "prompt": "Determine the sign of the function f(x) = negative 6.",
+   "answer": "Negative for all real values",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "Negative for all real values",
+    "Positive for all real values",
+    "Negative only when x is smaller than zero",
+    "Equal to zero"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|3#16",
+   "lessonId": "g|sec-1|math|en|3",
+   "format": "mcq",
+   "prompt": "Determine the sign of the function f(x) = 3x + 6.",
+   "answer": "Positive when x is greater than negative 2 and negative when x is smaller than negative 2",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "Positive when x is greater than negative 2 and negative when x is smaller than negative 2",
+    "Positive when x is greater than 2 and negative when x is smaller than 2",
+    "Negative when x is greater than negative 2 and positive when x is smaller than negative 2",
+    "Positive for all real values"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|3#17",
+   "lessonId": "g|sec-1|math|en|3",
+   "format": "mcq",
+   "prompt": "Determine the sign of the function f(x) = 5 - 2x.",
+   "answer": "Positive when x is smaller than 2.5 and negative when x is greater than 2.5",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "Positive when x is smaller than 2.5 and negative when x is greater than 2.5",
+    "Positive when x is greater than 2.5 and negative when x is smaller than 2.5",
+    "Negative for all real values",
+    "Positive for all real values"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|3#18",
+   "lessonId": "g|sec-1|math|en|3",
+   "format": "mcq",
+   "prompt": "Determine the sign of the function f(x) = x^2 - 5x + 6 in R.",
+   "answer": "Positive when x is smaller than 2 or greater than 3, and negative between 2 and 3",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "Positive when x is smaller than 2 or greater than 3, and negative between 2 and 3",
+    "Negative when x is smaller than 2 or greater than 3, and positive between 2 and 3",
+    "Positive for all real values",
+    "Negative for all real values"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|3#19",
+   "lessonId": "g|sec-1|math|en|3",
+   "format": "mcq",
+   "prompt": "Determine the sign of the function f(x) = negative x^2 + 4x - 4 in R.",
+   "answer": "Negative for all real values except x = 2 where it equals zero",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "Negative for all real values except x = 2 where it equals zero",
+    "Positive for all real values except x = 2 where it equals zero",
+    "Positive between 0 and 4 and negative otherwise",
+    "Positive when x is greater than 2 and negative when x is smaller than 2"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|3#20",
+   "lessonId": "g|sec-1|math|en|3",
+   "format": "mcq",
+   "prompt": "Determine the sign of the function f(x) = x^2 + 2x + 4 in R.",
+   "answer": "Positive for all real values",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "Positive for all real values",
+    "Negative for all real values",
+    "Positive when x is greater than negative 1 and negative when x is smaller than negative 1",
+    "Equal to zero at x = negative 1"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|12#34",
+   "lessonId": "g|sec-1|math|en|12",
+   "format": "mcq",
+   "prompt": "A ladder of length 5 m rests on a vertical wall with its upper end at a distance 3 m above the ground. Find in radians the measure of the angle of inclination of the ladder to the horizontal (to the nearest hundredth).",
+   "answer": "0.93 rad",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "0.93 rad",
+    "0.64 rad",
+    "1.25 rad",
+    "0.75 rad"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|16#13",
+   "lessonId": "g|sec-1|math|en|16",
+   "format": "mcq",
+   "prompt": "If sin theta = 4/9 where 90 < theta < 180, calculate the measure of the angle theta to the nearest second.",
+   "answer": "153 degrees 36 minutes 44 seconds",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "153 degrees 36 minutes 44 seconds",
+    "26 degrees 23 minutes 44 seconds",
+    "153 degrees 44 minutes 36 seconds",
+    "206 degrees 23 minutes 44 seconds"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|13#25",
+   "lessonId": "g|sec-1|math|en|13",
+   "format": "mcq",
+   "prompt": "If sin theta = 4/9 where 90 < theta < 180, find the value of cos theta.",
+   "answer": "negative sqrt65/9",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative sqrt65/9",
+    "sqrt65/9",
+    "negative 4/9",
+    "negative 9/sqrt65"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|13#26",
+   "lessonId": "g|sec-1|math|en|13",
+   "format": "mcq",
+   "prompt": "If sin theta = 4/9 where 90 < theta < 180, find the value of tan theta.",
+   "answer": "negative 4/sqrt65",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 4/sqrt65",
+    "4/sqrt65",
+    "negative 9/4",
+    "negative sqrt65/4"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|13#27",
+   "lessonId": "g|sec-1|math|en|13",
+   "format": "mcq",
+   "prompt": "If sin theta = 4/9 where 90 < theta < 180, find the value of sec theta.",
+   "answer": "negative 9/sqrt65",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 9/sqrt65",
+    "9/sqrt65",
+    "negative sqrt65/4",
+    "negative 9/4"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|3#21",
+   "lessonId": "g|sec-1|math|en|3",
+   "format": "mcq",
+   "prompt": "Investigate the sign of the function f(x) = 5 - x.",
+   "answer": "Positive when x is smaller than 5 and negative when x is greater than 5",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "Positive when x is smaller than 5 and negative when x is greater than 5",
+    "Negative when x is smaller than 5 and positive when x is greater than 5",
+    "Positive for all real values",
+    "Negative for all real values"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|3#22",
+   "lessonId": "g|sec-1|math|en|3",
+   "format": "mcq",
+   "prompt": "Investigate the sign of the function f(x) = 12 - 5x - 2x^2.",
+   "answer": "Positive between negative 4 and 1.5 and negative otherwise",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "Positive between negative 4 and 1.5 and negative otherwise",
+    "Negative between negative 4 and 1.5 and positive otherwise",
+    "Positive between negative 1.5 and 4 and negative otherwise",
+    "Negative for all real values"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|4#18",
+   "lessonId": "g|sec-1|math|en|4",
+   "format": "mcq",
+   "prompt": "Find in R the solution set of the inequality (x - 2)(x - 5) is smaller than or equal to zero.",
+   "answer": "The interval from 2 to 5",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "The interval from 2 to 5",
+    "The interval from negative 5 to negative 2",
+    "Smaller than 2 or greater than 5",
+    "All real numbers"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|16#14",
+   "lessonId": "g|sec-1|math|en|16",
+   "format": "mcq",
+   "prompt": "If 5 sin theta minus 4 = 0 where theta belongs to the interval from 0 to pi/2, find the measure of the angle theta (to the nearest second).",
+   "answer": "53 degrees 7 minutes 48 seconds",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "53 degrees 7 minutes 48 seconds",
+    "36 degrees 52 minutes 12 seconds",
+    "53 degrees 8 minutes 7 seconds",
+    "26 degrees 33 minutes 54 seconds"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|13#28",
+   "lessonId": "g|sec-1|math|en|13",
+   "format": "mcq",
+   "prompt": "If 2 sin theta = negative 1 where 180 < theta < 270, calculate the measure of angle theta.",
+   "answer": "210 degrees",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "210 degrees",
+    "240 degrees",
+    "200 degrees",
+    "225 degrees"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|13#29",
+   "lessonId": "g|sec-1|math|en|13",
+   "format": "mcq",
+   "prompt": "If 2 sin theta = negative 1 where 180 < theta < 270, find the value of cos theta.",
+   "answer": "negative sqrt3/2",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative sqrt3/2",
+    "sqrt3/2",
+    "negative 1/2",
+    "negative 2/sqrt3"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|13#30",
+   "lessonId": "g|sec-1|math|en|13",
+   "format": "mcq",
+   "prompt": "If 2 sin theta = negative 1 where 180 < theta < 270, find the value of tan theta.",
+   "answer": "1/sqrt3",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "1/sqrt3",
+    "negative 1/sqrt3",
+    "sqrt3",
+    "negative sqrt3"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|13#31",
+   "lessonId": "g|sec-1|math|en|13",
+   "format": "mcq",
+   "prompt": "If 2 sin theta = negative 1 where 180 < theta < 270, find the value of sec theta.",
+   "answer": "negative 2/sqrt3",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "negative 2/sqrt3",
+    "2/sqrt3",
+    "negative sqrt3/2",
+    "negative 2"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|4#19",
+   "lessonId": "g|sec-1|math|en|4",
+   "format": "mcq",
+   "prompt": "Find in R the solution set of the inequality x^2 + 2x minus 8 is greater than zero.",
+   "answer": "Smaller than negative 4 or greater than 2",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "Smaller than negative 4 or greater than 2",
+    "Between negative 4 and 2",
+    "Smaller than negative 2 or greater than 4",
+    "All real numbers"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|4#20",
+   "lessonId": "g|sec-1|math|en|4",
+   "format": "mcq",
+   "prompt": "Find in R the solution set of the inequality x^2 minus 1 is smaller than zero.",
+   "answer": "The interval from negative 1 to 1",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "The interval from negative 1 to 1",
+    "Smaller than negative 1 or greater than 1",
+    "The interval from 0 to 1",
+    "All real numbers"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|4#21",
+   "lessonId": "g|sec-1|math|en|4",
+   "format": "mcq",
+   "prompt": "Find in R the solution set of the inequality (x - 1)(x + 3) is smaller than or equal to zero.",
+   "answer": "The interval from negative 3 to 1",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "The interval from negative 3 to 1",
+    "The interval from negative 1 to 3",
+    "Smaller than negative 3 or greater than 1",
+    "All real numbers"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|14#50",
+   "lessonId": "g|sec-1|math|en|14",
+   "format": "mcq",
+   "prompt": "If 5 cos theta + 4 = 0 where theta belongs to the interval from pi/2 to pi, find the value of sin(180 minus theta) + tan(360 minus theta) + 2 sin(270 minus theta).",
+   "answer": "2.95",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "2.95",
+    "2.05",
+    "3.4",
+    "1.6"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|14#51",
+   "lessonId": "g|sec-1|math|en|14",
+   "format": "mcq",
+   "prompt": "If 0 < alpha < 90, find the measure of the angle alpha which satisfies cos alpha = sin 750 cos 300 + sin(negative 60) cot 120 (to the nearest second).",
+   "answer": "41 degrees 24 minutes 35 seconds",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "41 degrees 24 minutes 35 seconds",
+    "48 degrees 35 minutes 25 seconds",
+    "41 degrees 35 minutes 24 seconds",
+    "60 degrees 00 minutes 00 seconds"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|16#15",
+   "lessonId": "g|sec-1|math|en|16",
+   "format": "mcq",
+   "prompt": "If sin alpha = 4/5 where 90 < alpha < 180, and tan beta = negative 12/5 where beta belongs to the interval from 3pi/2 to 2pi, and sin theta = sin(180 minus alpha) cos(beta minus 180) cos alpha, find the measure of the angle theta to the nearest minute where 0 < theta < 90.",
+   "answer": "10 degrees 38 minutes",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "10 degrees 38 minutes",
+    "12 degrees 22 minutes",
+    "9 degrees 46 minutes",
+    "14 degrees 5 minutes"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|10#12",
+   "lessonId": "g|sec-1|math|en|10",
+   "format": "mcq",
+   "prompt": "In triangle ABC, AB = 15 cm, AC = 9 cm, AD bisects angle BAC and intersects BC at D. If DB = (x + 1) cm and CD = 6 cm, find the value of x.",
+   "answer": "x = 9",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "x = 9",
+    "x = 5",
+    "x = 12",
+    "x = 6"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|0#36",
+   "lessonId": "g|sec-1|math|en|0",
+   "format": "mcq",
+   "prompt": "Find the value of (3 + 2i)(3 - 3i).",
+   "answer": "15 minus 3i",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "15 minus 3i",
+    "15 plus 3i",
+    "9 minus 3i",
+    "3 minus 3i"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|0#37",
+   "lessonId": "g|sec-1|math|en|0",
+   "format": "mcq",
+   "prompt": "Find the value of (1 + i)^24.",
+   "answer": "4096",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "4096",
+    "1024",
+    "2048",
+    "4096i"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|4#22",
+   "lessonId": "g|sec-1|math|en|4",
+   "format": "mcq",
+   "prompt": "Find in R the solution set of the inequality 6 + 5x is greater than x^2.",
+   "answer": "The interval from negative 1 to 6",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "The interval from negative 1 to 6",
+    "The interval from negative 6 to 1",
+    "Smaller than negative 1 or greater than 6",
+    "All real numbers"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|12#35",
+   "lessonId": "g|sec-1|math|en|12",
+   "format": "mcq",
+   "prompt": "Find the radian measure of a central angle subtended by an arc of length L = 20 cm in a circle of radius r = 5 cm.",
+   "answer": "4 rad",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "4 rad",
+    "0.25 rad",
+    "5 rad",
+    "20 rad"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|12#36",
+   "lessonId": "g|sec-1|math|en|12",
+   "format": "mcq",
+   "prompt": "Find the degree measure of a central angle subtended by an arc of length L = 20 cm in a circle of radius r = 5 cm (to the nearest minute).",
+   "answer": "229 degrees 11 minutes",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "229 degrees 11 minutes",
+    "114 degrees 35 minutes",
+    "57 degrees 18 minutes",
+    "360 degrees"
+   ]
+  },
+  {
+   "id": "g|sec-1|math|en|12#37",
+   "lessonId": "g|sec-1|math|en|12",
+   "format": "mcq",
+   "prompt": "Find the degree measure of a central angle subtended by an arc of length L = pi cm in a circle of radius r = 10 cm.",
+   "answer": "18 degrees",
+   "generated": true,
+   "sourcePage": 2,
+   "source": "printed",
+   "sourceBook": "Performance Tasks and Assessments — Ministry of Education and Technical Education · Mathematics (English), Grade 10, Term 1",
+   "answerSource": "generated",
+   "options": [
+    "18 degrees",
+    "36 degrees",
+    "180 degrees",
+    "9 degrees"
+   ]
   }
  ],
  "perLesson": [
   {
    "lessonId": "g|sec-1|math|en|0",
    "title": "1-1 Introduction in Complex Numbers",
-   "count": 1
+   "count": 32
   },
   {
    "lessonId": "g|sec-1|math|en|1",
    "title": "1-2 Determining the Types of the two Roots of a Quadratic Equation",
-   "count": 2
+   "count": 17
   },
   {
    "lessonId": "g|sec-1|math|en|2",
    "title": "1-3 The Relation Between The Two Roots of the Second Degree Equation and the Coefficients of its Terms",
-   "count": 4
+   "count": 28
   },
   {
    "lessonId": "g|sec-1|math|en|3",
    "title": "1-4 Sign of a Function",
-   "count": 0
+   "count": 11
   },
   {
    "lessonId": "g|sec-1|math|en|4",
    "title": "1-5 Quadratic Inequalities",
-   "count": 4
+   "count": 15
   },
   {
    "lessonId": "g|sec-1|math|en|5",
    "title": "2-1 Similarity of Polygons",
-   "count": 6
+   "count": 9
   },
   {
    "lessonId": "g|sec-1|math|en|6",
    "title": "2-2 Similarity of Triangles",
-   "count": 0
+   "count": 5
   },
   {
    "lessonId": "g|sec-1|math|en|7",
    "title": "2-3 The Relation Between the Area of Two Similar Polygons",
-   "count": 0
+   "count": 5
   },
   {
    "lessonId": "g|sec-1|math|en|8",
    "title": "2-4 Applications of Similarity in the circle",
-   "count": 6
+   "count": 15
   },
   {
    "lessonId": "g|sec-1|math|en|9",
    "title": "3-1 Parallel Lines and Proportional Parts",
-   "count": 0
+   "count": 1
   },
   {
    "lessonId": "g|sec-1|math|en|10",
    "title": "3-2 Angle of a triangle Bisectors and Proportional Parts",
-   "count": 4
+   "count": 7
   },
   {
    "lessonId": "g|sec-1|math|en|11",
    "title": "4-1 Directed Angle",
-   "count": 1
+   "count": 9
   },
   {
    "lessonId": "g|sec-1|math|en|12",
    "title": "4-2 Systems of Measuring Angle (degree - radian)",
-   "count": 9
+   "count": 28
   },
   {
    "lessonId": "g|sec-1|math|en|13",
    "title": "4-3 Trigonometric Functions",
-   "count": 6
+   "count": 24
   },
   {
    "lessonId": "g|sec-1|math|en|14",
    "title": "4-4 Related Angles",
-   "count": 11
+   "count": 30
   },
   {
    "lessonId": "g|sec-1|math|en|15",
    "title": "4-5 Graphing Trigonometric Functions",
-   "count": 2
+   "count": 6
   },
   {
    "lessonId": "g|sec-1|math|en|16",
    "title": "4-6 Finding the Measure of an Angle in terms of the value of one of its trigonometric ratios",
-   "count": 2
+   "count": 7
   }
  ],
  "lessons": [
@@ -3109,5 +5803,182 @@
   }
  ],
  "sourceNoteAr": "الكتاب سكان صورة بلا طبقة نص، اتقرأ بـ OCR على 300 dpi. أسئلة التمارين المطبوعة اتنقلت من صور الصفحات (Exercises)، والأشكال اتقريت كصور. كل سؤال عليه علامة printed أو authored، والإجابات مكتوبة من شرح الدرس نفسه لأن الكتاب مافيهوش مفتاح إجابات. الإجمالي 243 سؤال: 216 printed و27 authored (نظريات وتعريفات وتمارين عددية مكمّلة مكتوبة من نص الدرس). الأسئلة المقالية مطبوعة من الكتاب؛ الأسئلة auto-graded مولّدة من نفس الدرس لأن البراهين والإنشاءات مينفعش تتصحح آليًا.",
- "sourceNoteEn": "Image-only scan: OCR at 300 dpi. Printed exercise questions were read from page images (Exercises blocks) and figures were read as images. Each item is labelled printed or authored; answers come from the lesson's own explanation because the book has no answer key. Total 243 items: 216 printed and 27 authored (theorems, definitions and extra numeric practice written from the lesson body). The open questions are printed in the book; the auto-graded (mcq) questions are generated from the same lesson because proofs and constructions cannot be auto-marked."
+ "sourceNoteEn": "Image-only scan: OCR at 300 dpi. Printed exercise questions were read from page images (Exercises blocks) and figures were read as images. Each item is labelled printed or authored; answers come from the lesson's own explanation because the book has no answer key. Total 243 items: 216 printed and 27 authored (theorems, definitions and extra numeric practice written from the lesson body). The open questions are printed in the book; the auto-graded (mcq) questions are generated from the same lesson because proofs and constructions cannot be auto-marked.",
+ "meta": {
+  "ministryAssessments": {
+   "weeksDone": [
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 1,
+     "pages": 2
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 2,
+     "pages": 2
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 3,
+     "pages": 2
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 4,
+     "pages": 2
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 5,
+     "pages": 2
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 6,
+     "pages": 2
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 7,
+     "pages": 2
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 8,
+     "pages": 2
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 9,
+     "pages": 2
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 10,
+     "pages": 2
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 11,
+     "pages": 2
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 12,
+     "pages": 2
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 13,
+     "pages": 2
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 15,
+     "pages": 2
+    }
+   ],
+   "skipped": [
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 1,
+     "page": 2,
+     "reason": "Q4 (which directed angles are in standard position) depends on reading arrow directions in a figure; not reliably readable"
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 1,
+     "page": 2,
+     "reason": "Q5 (write angles using ordered pairs) depends on the figure's ray positions"
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 2,
+     "page": 2,
+     "reason": "Q7 similarity figure: side correspondence between ABCD and XYZL cannot be read reliably from the drawing"
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 4,
+     "page": 2,
+     "reason": "Q2 asks to prove the roots of x^2 - 11x + 5 = 0 are complex and not real, but its discriminant is 101 (positive), so the printed claim contradicts the equation"
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 5,
+     "page": 2,
+     "reason": "Q2 equation is garbled in the scan (x^2 + 2(k-1)x = -2k - 1 = 0); the sign of the constant term decides the answer, so k cannot be determined safely"
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 6,
+     "page": 2,
+     "reason": "Q4 and Q5 are trigonometric identity proofs, not multiple-choice items"
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 9,
+     "page": 2,
+     "reason": "Q4 and Q5 ask for graphing curves over [0, 2pi]; not a multiple-choice item"
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 10,
+     "page": 2,
+     "reason": "Q3 and Q4 read the zero and sign intervals off a hand-drawn graph; the intercepts are not precise enough in the scan"
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 11,
+     "page": 2,
+     "reason": "Q6 similarity figure: the position of A and the given lengths do not fix AD and EY unambiguously from the drawing"
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 12,
+     "page": 2,
+     "reason": "Q6 parallel-lines figure: the segment correspondence needed for AC cannot be read reliably from the drawing"
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 15,
+     "page": 2,
+     "reason": "Q2 reads the zero and sign intervals off a hand-drawn graph; the intercepts are not precise enough in the scan"
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "week": 15,
+     "page": 2,
+     "reason": "Q5 is a duplicate of week 13 Q6 (same data, same required angle)"
+    }
+   ]
+  },
+  "sourcePageKind": "assessment-booklet"
+ }
 }
