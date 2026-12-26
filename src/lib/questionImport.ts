@@ -18,7 +18,7 @@
  * - اختياري: `صفحة: ٤٥` و`النوع: أكمل` أو `النوع: مقالي` و`ملاحظة: ...`.
  * - من غير اختيارات: السؤال أكمل لو فيه فراغ `______`، وغير كده مقالي.
  */
-import { normalizeAnswer, type QuestionFormat } from './questions';
+import { literalAnswerKey, normalizeAnswer, type QuestionFormat } from './questions';
 import { analyzeLessonQuestions, type QualityFlag } from './questionQuality';
 import { checkQuestionDraft, normalizeSearchText } from './teacherReviewQueue';
 
@@ -43,6 +43,7 @@ export type ImportErrorCode =
   | 'options-many'
   | 'option-empty'
   | 'options-duplicate'
+  | 'answer-ambiguous'
   | 'answer-not-in-options'
   | 'choice-label-order'
   | 'duplicate-existing'
@@ -422,11 +423,33 @@ export const parseQuestionImport = (
             answer = choiceTexts[at];
           }
         } else {
-          // نص الإجابة نفسه: بنرجّعه لنص الاختيار بالحرف عشان التصحيح يطابق
-          const named = choiceTexts.findIndex(
-            choice => normalizeAnswer(choice) === normalizeAnswer(answer)
-          );
-          if (named >= 0) answer = choiceTexts[named];
+          // نص الإجابة نفسه: بنرجّعه لنص الاختيار بالحرف عشان التصحيح يطابق.
+          // المطابقة الحرفية الأول، وبعدها شبه الحرفية (مسافات/إملاء)، وبعدها
+          // المطابقة بعد التطبيع بشرط تكون **واحدة بس**. التطبيع بيشيل الرموز،
+          // فـ`T1 > T2` و`T1 < T2` بيبقوا نفس النص: لو الاتنين طابقوا الإجابة،
+          // اختيار واحد منهم اعتباطي والإجابة هتتحفظ غلط.
+          const exact = choiceTexts.indexOf(answer);
+          if (exact >= 0) {
+            answer = choiceTexts[exact];
+          } else {
+            // مسافات أو حالة حروف مختلفة: مقارنة حرفية بترجع لاختيار واحد
+            const literal = choiceTexts
+              .map((choice, at) => (literalAnswerKey(choice) === literalAnswerKey(answer) ? at : -1))
+              .filter(at => at >= 0);
+            const matches = literal.length > 0
+              ? literal
+              : choiceTexts
+                .map((choice, at) => (normalizeAnswer(choice) === normalizeAnswer(answer) ? at : -1))
+                .filter(at => at >= 0);
+            if (matches.length === 1) answer = choiceTexts[matches[0]];
+            else if (matches.length > 1) {
+              errors.push(error(
+                'answer-ambiguous',
+                'الإجابة بتطابق أكتر من اختيار بعد تجاهل الرموز. اكتب الإجابة بنص الخيار بالحرف.',
+                'The answer matches more than one option once symbols are ignored. Write it exactly as the option reads.'
+              ));
+            }
+          }
         }
       }
     }

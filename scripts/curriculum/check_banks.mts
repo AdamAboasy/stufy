@@ -9,7 +9,7 @@
  */
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { validateBank, questionsForLesson } from '../../src/lib/questions.ts';
+import { collidingOptions, validateBank, questionsForLesson } from '../../src/lib/questions.ts';
 import type { QuestionBank } from '../../src/lib/questions.ts';
 
 const dir = './src/data/questions';
@@ -19,6 +19,7 @@ let total = 0;
 let problems = 0;
 let books = 0;
 let images = 0;
+let collisions = 0;
 
 /**
  * كل صورة سؤال لازم تكون موجودة فعلًا تحت public/questions/ وبحجم معقول.
@@ -80,6 +81,18 @@ for (const name of readdirSync(dir).filter((n) => n.endsWith('.json') && n !== '
     for (const [key, ids] of dupNumbers.slice(0, 5))
       console.log(`   ${key}: ${ids.map(i => i.split('|').pop()).join(', ')}`);
   }
+  // خيارين بيتساووا بعد تجاهل الرموز: البنك بيمرّ (نصهم مختلف فعلًا) بس
+  // الطالب اللي يختار واحد منهم مش بيبقى فيه حاجة نصية تفرّق بينهم. تحذير
+  // مش فشل، لأن البنوك المنشورة فيها أسئلة كده بالفعل وبنصلّحها في دفعة بيانات
+  // لوحدها مش في نفس دفعة الكود.
+  const collide = bank.questions.filter((q) => collidingOptions(q.options).length > 0);
+  if (collide.length) {
+    collisions += collide.length;
+    console.log(`WARN ${bank.bookKey}: ${collide.length} سؤال فيهم اختيارين بيتساووا بعد تجاهل الرموز`);
+    for (const q of collide.slice(0, 3)) {
+      console.log(`   ${q.id}: ${collidingOptions(q.options).map(c => `«${c}»`).join(' = ')}`);
+    }
+  }
   for (const issue of imageIssues(bank)) {
     problems += 1;
     console.log(`IMAGE ${bank.bookKey}`);
@@ -89,5 +102,6 @@ for (const name of readdirSync(dir).filter((n) => n.endsWith('.json') && n !== '
     + `${bank.perLesson.filter((l) => l.count).length}/${bank.lessons.length} lessons`);
 }
 
-console.log(`banks ${books} questions ${total} images ${images} problems ${problems}`);
+console.log(`banks ${books} questions ${total} images ${images} problems ${problems} `
+  + `option-collisions ${collisions}`);
 process.exit(problems ? 1 : 0);
