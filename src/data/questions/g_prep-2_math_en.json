@@ -22554,7 +22554,8 @@
    "sourcePage": 61,
    "source": "printed",
    "sourceBook": "كتاب الأداءات والتقييمات - Mathematics - Second Preparatory - First Term",
-   "answerSource": "generated"
+   "answerSource": "generated",
+   "image": "/questions/g_prep-2_math_en/p61-gr-q24-dc.webp"
   },
   {
    "id": "g|prep-2|math|en|10#142",
@@ -25497,7 +25498,8 @@
    "sourcePage": 60,
    "source": "printed",
    "sourceBook": "كتاب الأداءات والتقييمات - Mathematics - Second Preparatory - First Term",
-   "answerSource": "generated"
+   "answerSource": "generated",
+   "image": "/questions/g_prep-2_math_en/p60-gr-q8-x.webp"
   },
   {
    "id": "g|prep-2|math|en|13#1",
@@ -26784,7 +26786,8 @@
    "sourcePage": 61,
    "source": "printed",
    "sourceBook": "كتاب الأداءات والتقييمات - Mathematics - Second Preparatory - First Term",
-   "answerSource": "generated"
+   "answerSource": "generated",
+   "image": "/questions/g_prep-2_math_en/p61-gr-q20-bad.webp"
   },
   {
    "id": "g|prep-2|math|en|13#116",
@@ -33011,9 +33014,49 @@
       57
      ],
      "reason": "The pure drawing tasks (represent the data by the ascending cumulative frequency curve, by the histogram, or on the number line) are graphical production work with no answer to check, so they were left out; where the same item also asks for a median, mode or mean, the numeric part was kept as a question"
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "pages": [
+      50,
+      51
+     ],
+     "reason": "Activity (1) prints the marks on the board as a few values followed by dots, so the class size and the interval counts cannot be determined, and Activity (2) completes its table from that same missing list; both were left out"
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "pages": [
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+     ],
+     "reason": "The pure drawing tasks (represent the data by the ascending cumulative frequency curve, by the histogram, or on the number line) are graphical production work with no answer to check, so they were left out; where the same item also asks for a median, mode or mean, the numeric part was kept as a question"
     }
    ],
    "pending": [
+    {
+     "subject": "math",
+     "lang": "en",
+     "pages": [
+      25,
+      49
+     ],
+     "reason": "Unit Three (congruence, similarity, the converse of Pythagoras) is figure-based: each item needs its printed figure cropped into the bank, so those pages are held for the figure pass"
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "pages": [
+      60,
+      61
+     ],
+     "reason": "General Revision items 8, 9, 20 and 24 refer to a printed figure and are held for the same figure pass"
+    },
     {
      "subject": "math",
      "lang": "en",
@@ -33071,10 +33114,17 @@
       49
      ],
      "note": "Figures for the isosceles-triangle and polygon-angle items on printed 44-49 were cropped from the page images and attached to the questions the bank already carried (15), ids and wording unchanged. One printed item on page 45 had no counterpart in the bank and was added as a new question (13#116): BC = AE = AC, DB = DA, CD perpendicular to AB, angle BCD = 50 degrees, find angle BAE."
+    },
+    {
+     "pages": [
+      60,
+      61
+     ],
+     "note": "General Revision figure items on printed 60-61 got their printed figures attached to the existing questions (Q8 midpoint, Q20 isosceles, Q24 right triangle): 3 questions. Q9 (regular hexagon with the parallelogram) was already figured."
     }
    ]
   },
   "mergedFrom": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027 (66 pp; the text layer mangles every formula, so all items were read from the page images)",
-  "mergeNote": "Added 19 printed items from pages 4-62 of the ministry booklet on 2026-12-26; every pre-existing question and id kept, and questions this bank already asked were not duplicated (348 skipped as duplicates). The booklet prints no answer key, so every added answer is generated and self-checked. Items whose printed data is incomplete, and pure drawing tasks, were left out; see ministryAssessments.skipped. Figure-based items still to come are listed in ministryAssessments.pending."
+  "mergeNote": "Added 0 printed items from pages 4-62 of the ministry booklet on 2026-12-26; every pre-existing question and id kept, and questions this bank already asked were not duplicated (359 skipped as duplicates). The booklet prints no answer key, so every added answer is generated and self-checked. Items whose printed data is incomplete, and pure drawing tasks, were left out; see ministryAssessments.skipped. Figure-based items still to come are listed in ministryAssessments.pending."
  }
 }
