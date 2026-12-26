@@ -152,15 +152,32 @@ export const parentDisplayName = (nameAr: string, nameEn: string, isArabic: bool
   (isArabic ? nameAr : nameEn) || nameAr || nameEn;
 
 /** نص رسالة واتساب اللي الطالب بيبعتها لولي أمره */
+/** اسم البارامتر اللي بيشيل كود الدعوة في اللينك — الاتنين بيقراه */
+export const PARENT_INVITE_PARAM = 'parentInvite';
+
+/**
+ * لينك الدعوة اللي بيتبعت لولي الأمر. بيفتح صفحة المتابعة على طول، والكود
+ * جواها، فمش محتاج يكتبه ولا يدوّر على شاشة تسجيل.
+ */
+export const parentInviteLink = (code: string, origin?: string): string => {
+  const base =
+    origin ||
+    (typeof window !== 'undefined' && window.location ? window.location.origin : '');
+  return `${base}/?${PARENT_INVITE_PARAM}=${encodeURIComponent(code)}`;
+};
+
 export const inviteMessage = (
   code: string,
   studentName: string,
   parentName: string,
-  isArabic: boolean
-): string =>
-  isArabic
-    ? `أهلاً ${parentName}،\n${studentName} فعّل متابعة ولي الأمر في تطبيق SSP.\nكود الدعوة: ${code}\n\nافتح التطبيق، اختار «دخول ولي الأمر»، واكتب الكود ده، وبعدها اختار كلمة مرورك بنفسك.`
-    : `Hello ${parentName},\n${studentName} set up parent follow-up in the SSP app.\nInvite code: ${code}\n\nOpen the app, choose "Parent sign-in", enter this code, then set your own password.`;
+  isArabic: boolean,
+  link?: string
+): string => {
+  const url = link || parentInviteLink(code);
+  return isArabic
+    ? `أهلاً ${parentName}،\n${studentName} فعّل متابعة ولي الأمر في تطبيق SSP.\nافتح اللينك ده واختار كلمة مرورك بنفسك، وهتدخل على صفحة المتابعة على طول:\n${url}\n\nولو اللينك مش راضي يفتح، كود الدعوة: ${code}`
+    : `Hello ${parentName},\n${studentName} set up parent follow-up in the SSP app.\nOpen this link and set your own password, and you land on the follow-up page:\n${url}\n\nIf the link does not open, the invite code is ${code}`;
+};
 
 /** رابط واتساب جاهز (بدون أي إرسال من عندنا — الطالب هو اللي بيبعت) */
 export const whatsappShareUrl = (text: string): string =>

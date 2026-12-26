@@ -67,7 +67,7 @@ import { cleanActivationCode, cleanPhone } from './lib/registration';
 import { parseStudentDeepLink, stripStudentDeepLinkParam, type StudentDeepLink } from './lib/deepLinks';
 import { verifyCaptcha, captchaFailedMessage } from './lib/recaptcha';
 import { createParentInvite, subscribeParentAccount } from './lib/parentsService';
-import { needsParentSetup, type ParentDraft } from './lib/parentAccount';
+import { needsParentSetup, PARENT_INVITE_PARAM, type ParentDraft } from './lib/parentAccount';
 // شاشات مش كل زائر بيحتاجها (ولي أمر/مدرس/دعوات/تفعيل/أقسام أدمن):
 // بتتحمّل عند فتحها بس، مش مع شاشة الدخول. كل استخدام ملفوف بـSuspense
 // محلي عشان التحميل ما يعلّقش التطبيق كله على هيكل الصفحة.
@@ -164,7 +164,16 @@ export const App: React.FC = () => {
   const canSeeAdminPanel = isAdminRole(session?.role);
 
   // Active View Tab: Defaults to 'login' if not authenticated as admin
-  const [activeTab, setActiveTab] = useState<ViewTab>('login');
+  // لينك دعوة ولي الأمر بيفتح صفحة المتابعة على طول، والكود جواه
+  const parentInviteCode = (() => {
+    try {
+      const code = new URLSearchParams(window.location.search).get(PARENT_INVITE_PARAM);
+      return code ? code.trim() : null;
+    } catch {
+      return null;
+    }
+  })();
+  const [activeTab, setActiveTab] = useState<ViewTab>(parentInviteCode ? 'parent_redeem' : 'login');
   const activeTabRef = useRef<ViewTab>('login');
   const [studentDocLoaded, setStudentDocLoaded] = useState(false);
   // آخر تبويب وموضع تمرير قبل الريفريش (بيتقرا مرة واحدة عند التركيب)
@@ -1976,8 +1985,10 @@ export const App: React.FC = () => {
       <Suspense fallback={PageFallback}>
       <ParentInviteRedeemPage
         isArabic={isArabic}
+        initialCode={parentInviteCode ?? undefined}
         onBack={() => setActiveTab('login')}
-        onDone={() => setActiveTab('login')}
+        // بعد ما يعمل كلمة مروره بيدخل صفحة المتابعة على طول، مش شاشة تسجيل
+        onDone={() => setActiveTab(session?.role === 'PARENT' ? 'parent_dashboard' : 'login')}
       />
       </Suspense>
     );

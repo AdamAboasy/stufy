@@ -4,6 +4,7 @@ import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { useRouter } from 'next/navigation';
 import { AdminInviteAccept } from '../../src/components/auth/AdminInviteAccept';
 import { ADMIN_INVITE_PARAM, getInviteTokenFromUrl } from '../../src/lib/invites';
+import { PARENT_INVITE_PARAM } from '../../src/lib/parentAccount';
 import { LoginPage } from '../../src/components/auth/LoginPage';
 import { studentSignIn, adminSignIn, adminSignOut, getCurrentAuthUser, isAdminRole } from '../../src/lib/authService';
 import { signInResult } from './_lib/sign-in-result';
@@ -22,6 +23,11 @@ export default function Page() {
   useEffect(() => {
     if (status !== 'ready') return;
     const params = new URLSearchParams(window.location.search);
+    // لينك دعوة ولي الأمر بيوصل هنا (?parentInvite=CODE) وبيروح لصفحة المتابعة
+    if (params.has(PARENT_INVITE_PARAM)) {
+      router.replace(`/parent_invite?${PARENT_INVITE_PARAM}=${encodeURIComponent(params.get(PARENT_INVITE_PARAM) || '')}`);
+      return;
+    }
     if (!params.has(ADMIN_INVITE_PARAM)) return;
     // Keep the first account check for this visit. The invite form signs in
     // during acceptance, and must stay mounted until the write completes.
