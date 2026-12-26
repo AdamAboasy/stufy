@@ -49,6 +49,12 @@ export interface GeneratedQuestion {
    */
   passage?: string | null;
   /**
+   * السؤال موجود في البنك بس مش بيتعرض للطالب ومش بيتعد في المانيفست.
+   * بيتحط لما السؤال يعتمد على فقرة أو شكل لسه ما اتضافش، وأول ما يتضاف
+   * العلامة بتتشال والعدد بيرجع لوحده من الفهرس.
+   */
+  hidden?: boolean;
+  /**
    * قصّة الشكل من صفحة الكتاب، اختيارية: مسار ثابت تحت public/questions/
    * (مثال "/questions/g_sec-1_arabic_ar/t12-3.webp"). السؤال من غير صورة
    * بيتعرض زي ما هو بالظبط.
@@ -153,6 +159,45 @@ export const normalizeOption = (value: string): string => {
     .replace(/[^\p{L}\p{N}]/gu, '')
     .trim();
 };
+
+/**
+ * خيارين مختلفين بنصهم وبيتساووا بعد التطبيع (`R - {3}` و`R - {-3}`).
+ *
+ * التطبيع بيشيل الأقواس والإشارات، فالخيارين بيتحولوا لنفس النص: التحقق
+ * العادي بيمرّهم، والطالب اللي يختار واحد منهم مش بيبقى فيه حاجة تفرّق بينهم
+ * في أي مقارنة نصية. بترجّع نصوص الخيارات المتصادمة (فاضية لو مفيش).
+ */
+export const collidingOptions = (options: string[] | undefined): string[] => {
+  if (!options || options.length < 2) return [];
+  const seen = new Map<string, string[]>();
+  for (const option of options) {
+    const key = normalizeOption(option);
+    seen.set(key, [...(seen.get(key) ?? []), option]);
+  }
+  return [...seen.values()].filter(group => group.length > 1).flat();
+};
+
+/**
+ * مفتاح شبه حرفي للمقارنة: بيسامح في الإملاء بس، مش في الرموز.
+ *
+ * بيسامح في: المسافات، حالة الحروف، التشكيل، والهمزة/الياء/التاء المربوطة
+ * (`الاسئله` = `الأسئلة`)، وأنواع الشرطة (`−` = `-`).
+ * ومش بيسامح في: الأقواس، الإشارة، النقطة العشرية، أو أي رمز تاني — عشان
+ * `R - {3}` و`R - {-3}` يفضلوا مختلفين و`2.5` مايتساواش مع `25`.
+ *
+ * ده اللي بيتستخدم لما الإجابة الصح مش مكتوبة حرفيًا في الخيارات: غلطة إملائية
+ * من اللي كتب السؤال ما تضيّعش حق الطالب، بس اختيار غلط مايتحسبلوش صح.
+ */
+export const literalAnswerKey = (value: string): string =>
+  String(value ?? '')
+    .trim()
+    .replace(/[\u064B-\u0652\u0670\u06D6-\u06ED]/g, '')
+    .replace(/[أإآٱ]/g, 'ا')
+    .replace(/ى/g, 'ي')
+    .replace(/ة/g, 'ه')
+    .replace(/[\u2212\u2013\u2010\u2014]/g, '-')
+    .replace(/\s+/g, '')
+    .toLowerCase();
 
 export const normalizeAnswer = (value: string): string => {
   const raw = String(value ?? '').trim();
@@ -263,8 +308,16 @@ export const gradeAnswer = (q: GeneratedQuestion, given: string): Grade => {
     const expectedIndex = q.options.indexOf(expected);
     if (pickedIndex === -1) return { correct: false, expected, given };
     if (expectedIndex === -1) {
-      // الإجابة الصح مش مكتوبة حرفيًا في الخيارات: ارجع للسلوك القديم بدل ما نكسر التصحيح.
-      return { correct: normalizeAnswer(q.options[pickedIndex]) === normalizeAnswer(expected), expected, given };
+      // الإجابة الصح مش مكتوبة حرفيًا في الخيارات. المقارنة هنا **حرفية** مش
+      // بالتطبيع: التطبيع بيشيل الأقواس والإشارات، فـ`R - {3}` و`R - {-3}`
+      // بيبقوا نفس النص، والطالب اللي يختار الغلط كان بيتحسبله صح. بنسمح
+      // بفرق المسافات وحالة الحرف وبس. الأمان هنا أهم من التساهل: ما نديش حد
+      // صح على اختيار غلط.
+      return {
+        correct: literalAnswerKey(q.options[pickedIndex]) === literalAnswerKey(expected),
+        expected,
+        given
+      };
     }
     return { correct: pickedIndex === expectedIndex || q.options[pickedIndex] === expected, expected, given };
   }

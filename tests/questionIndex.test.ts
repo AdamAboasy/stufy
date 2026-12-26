@@ -31,8 +31,10 @@ test('المانيفست بيغطي كل بنك على القرص', () => {
 test('عدادات المانيفست مطابقة للبنك نفسه، درس بدرس', () => {
   for (const meta of manifest.banks) {
     const bank = readBank(meta.file);
+    // الأسئلة المعلّمة `hidden` مش بتتقدم للطالب ومش بتتعد في الفهرس
+    const served: QuestionBank = { ...bank, questions: bank.questions.filter(q => !q.hidden) };
     assert.equal(meta.bookKey, bank.bookKey);
-    assert.equal(meta.questions, bank.questions.length, `question count: ${meta.bookKey}`);
+    assert.equal(meta.questions, served.questions.length, `question count: ${meta.bookKey}`);
     const views = lessonViews(meta);
     const expectedLessons = new Set([
       ...(bank.lessons ?? []).map(lesson => lesson.lessonId),
@@ -40,13 +42,13 @@ test('عدادات المانيفست مطابقة للبنك نفسه، درس 
     ]);
     assert.equal(views.length, expectedLessons.size, `lesson count: ${meta.bookKey}`);
     for (const view of views) {
-      const counts = lessonQuestionCounts(bank, view.lessonId);
+      const counts = lessonQuestionCounts(served, view.lessonId);
       assert.deepEqual(
         { graded: view.graded, reviewed: view.reviewed },
         counts,
         `counts for ${view.lessonId}`
       );
-      assert.equal(view.total, bank.questions.filter(q => q.lessonId === view.lessonId).length);
+      assert.equal(view.total, served.questions.filter(q => q.lessonId === view.lessonId).length);
     }
   }
 });

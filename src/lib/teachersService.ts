@@ -9,7 +9,11 @@ import { collection, doc, getDoc, getDocs, limit, query, setDoc, updateDoc } fro
 import { db } from './firebase';
 import { TEACHERS } from './teacherInvites';
 
-export type TeacherStatus = 'active' | 'stopped';
+/**
+ * `pending`: سجّل من لينك الدعوة ومستني موافقة الإدارة (مش بيدخل حاجة).
+ * `active`: متقبل. `stopped`: الإدارة وقفته. `rejected`: الإدارة رفضت طلبه.
+ */
+export type TeacherStatus = 'pending' | 'active' | 'stopped' | 'rejected';
 
 export interface TeacherProfile {
   uid: string;

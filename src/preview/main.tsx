@@ -1,0 +1,139 @@
+/**
+ * معاينة تطوير بس: بترندر صفحة «أسئلتي» ببيانات طالب ثابتة عشان تشوفها بعينك
+ * من غير Firestore. مش جزء من التطبيق ومش مستوردة من أي حاجة فيه.
+ *
+ *   /preview.html?case=free | pro | english
+ */
+import React from 'react';
+import { createRoot } from 'react-dom/client';
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
+import '../index.css';
+import { StudentQuestions } from '../components/student/StudentQuestions';
+import { buildPathCurriculum } from '../data/pathCurriculum';
+import type { AcademicPath, Student } from '../types';
+
+const cases: Record<string, { path: AcademicPath; subjects: string[]; plan: Student['subscriptionPlan'] }> = {
+  free: {
+    path: { system: 'general', languageTrack: 'arabic', secondLanguage: undefined, religiousEducation: 'islamic' } as AcademicPath,
+    subjects: ['arabic', 'english'],
+    plan: 'Free'
+  },
+  pro: {
+    path: { system: 'general', languageTrack: 'arabic', secondLanguage: undefined, religiousEducation: 'islamic' } as AcademicPath,
+    subjects: ['arabic', 'english', 'chemistry', 'biology', 'physics'],
+    plan: 'Pro'
+  },
+  english: {
+    path: { system: 'general', languageTrack: 'languages', studyLanguage: 'english', secondLanguage: 'french', religiousEducation: 'islamic' } as AcademicPath,
+    subjects: ['chemistry', 'biology', 'physics'],
+    plan: 'Basic'
+  }
+};
+
+const caseName = new URLSearchParams(location.search).get('case') || 'free';
+const config = cases[caseName] ?? cases.free;
+const stageId = 'sec-3';
+const curriculum = buildPathCurriculum({ stageId, path: config.path });
+
+const student = {
+  id: `preview-${caseName}`,
+  name: 'طالب تجربة',
+  curriculumStageId: stageId,
+  academicPath: config.path,
+  studyProfile: { stageId, subjectIds: config.subjects, dailyHours: 3, examDate: '2027-06-01', daysOff: [5] },
+  subscriptionPlan: config.plan,
+  subscriptionExpiryDate: '2027-12-31',
+  usage: null,
+  quizResults: [],
+  mistakeNotebook: [],
+  preferredDailyHours: 3
+} as unknown as Student;
+
+const client = new QueryClient({ defaultOptions: { queries: { retry: false } } });
+
+const step = new URLSearchParams(location.search).get('step') || 'collapsed';
+
+const clickByText = (needle: string): void => {
+  const button = [...document.querySelectorAll('button')].find(node => (node.textContent || '').includes(needle));
+  if (button) (button as HTMLButtonElement).click();
+};
+
+/** شرائح النطاق لازم تتضغط بنصها بالحرف، وإلا «باب» بتلاقي عنوان الكارت */
+const clickExact = (label: string): void => {
+  const button = [...document.querySelectorAll('button')].find(node => (node.textContent || '').trim() === label);
+  if (button) (button as HTMLButtonElement).click();
+};
+
+const Preview: React.FC = () => {
+  React.useEffect(() => {
+    if (step === 'collapsed') return;
+    const timers: number[] = [];
+    timers.push(window.setTimeout(() => clickByText('تدريب شامل'), 600));
+    if (step === 'lessonquiz') {
+      timers.push(
+        window.setTimeout(() => {
+          const row = [...document.querySelectorAll('button')].find(node => /من \d+/.test(node.textContent || ''));
+          (row as HTMLButtonElement | undefined)?.click();
+        }, 1200)
+      );
+    }
+    if (step === 'chapter') timers.push(window.setTimeout(() => clickExact('باب'), 1100));
+    if (step === 'lesson') timers.push(window.setTimeout(() => clickExact('درس'), 1100));
+    if (step === 'start') timers.push(window.setTimeout(() => clickByText('ابدأ التدريب'), 1600));
+    if (step === 'done') {
+      timers.push(window.setTimeout(() => clickByText('ابدأ التدريب'), 1600));
+      // إجابة كل سؤال وانتقال، وبعدين تصحيح: عشان نشوف شاشة النتيجة
+      const tick = window.setInterval(() => {
+        const buttons = [...document.querySelectorAll('button')];
+        const submit = buttons.find(node => (node.textContent || '').includes('صحّح إجاباتي')) as HTMLButtonElement | undefined;
+        if (submit && !submit.disabled) {
+          submit.click();
+          window.clearInterval(tick);
+          return;
+        }
+        const next = buttons.find(node => (node.textContent || '').includes('السؤال اللي بعده')) as HTMLButtonElement | undefined;
+        const radio = document.querySelector('[role="radio"]') as HTMLButtonElement | null;
+        const input = document.querySelector('input[aria-label]') as HTMLInputElement | null;
+        if (radio) {
+          radio.click();
+          if (next && !next.disabled) next.click();
+          return;
+        }
+        if (input) {
+          const setter = Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, 'value')?.set;
+          setter?.call(input, 'إجابة');
+          input.dispatchEvent(new Event('input', { bubbles: true }));
+          if (next && !next.disabled) window.setTimeout(() => next.click(), 30);
+        }
+      }, 220);
+      timers.push(tick);
+    }
+    return () => timers.forEach(id => window.clearTimeout(id));
+  }, []);
+  return (
+  <div className="mx-auto max-w-lg p-3">
+    <div className="mb-2 rounded-xl border border-dashed border-slate-300 bg-white px-3 py-2 text-[11px] text-slate-600">
+      معاينة تطوير: {caseName} · {config.plan} · {config.subjects.join(' + ')}
+    </div>
+    <StudentQuestions
+      isArabic
+      stageId={stageId}
+      todaySessions={[]}
+      academicPath={config.path}
+      subjectIds={config.subjects}
+      student={student}
+      curriculum={curriculum}
+      planSessions={[]}
+      today={new Date().toISOString().slice(0, 10)}
+      onQuizResults={() => undefined}
+      onQuizResult={() => undefined}
+    />
+  </div>
+  );
+};
+
+createRoot(document.getElementById('root') as HTMLElement).render(
+  <QueryClientProvider client={client}>
+    <Preview />
+  </QueryClientProvider>
+);

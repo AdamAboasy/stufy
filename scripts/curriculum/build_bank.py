@@ -106,6 +106,18 @@ def build(key, authored_path):
             question['figure'] = repair(item['figure'])
         if item.get('answerNote'):
             question['answerNote'] = repair(item['answerNote'])
+        # حقول البنوك الخارجية: النص اللي السؤال بيعتمد عليه، واسم الكتاب المطبوع،
+        # ومرجع الصفحة/البند، ومصدر الإجابة. كانت بتتبني بإيد قبل كده، والـ builder
+        # كان بيرميها، فالسؤال بيوصل للطالب من غير القطعة اللي بيقرأها.
+        for extra in ('passage', 'sourceBook', 'sourceBookEn', 'sourceRef',
+                      'answerSource', 'answerStatus'):
+            value = item.get(extra)
+            if isinstance(value, str) and value.strip():
+                question[extra] = repair(value)
+        for extra in ('sourceNumber', 'printedPage'):
+            value = item.get(extra)
+            if isinstance(value, int):
+                question[extra] = value
         buckets[n].append(question)
 
     questions = [q for n in range(len(ranges)) for q in buckets[n]]

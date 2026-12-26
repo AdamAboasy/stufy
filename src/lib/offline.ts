@@ -74,13 +74,15 @@ export const INSTALL_COOLDOWN_MS = 7 * 24 * 60 * 60 * 1000;
 
 export const shouldShowInstall = (params: {
   hasPrompt: boolean;
+  /** سفاري على آيفون/آيباد: مفيش beforeinstallprompt، فبنعرض خطوات التثبيت */
+  iosSafari?: boolean;
   standalone: boolean;
   wizardOpen: boolean;
   dismissedAt: number | null;
   now: number;
 }): boolean => {
-  const { hasPrompt, standalone, wizardOpen, dismissedAt, now } = params;
-  if (!hasPrompt || standalone || wizardOpen) return false;
+  const { hasPrompt, iosSafari = false, standalone, wizardOpen, dismissedAt, now } = params;
+  if ((!hasPrompt && !iosSafari) || standalone || wizardOpen) return false;
   if (dismissedAt === null || !Number.isFinite(dismissedAt) || !Number.isFinite(now)) return true;
   const age = now - dismissedAt;
   // ساعة الجهاز اتحركت لورا: ما نحبسش الشريط للأبد بسبب تاريخ في المستقبل

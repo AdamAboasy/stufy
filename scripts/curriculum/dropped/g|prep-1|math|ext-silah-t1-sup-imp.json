@@ -1,0 +1,151 @@
+{
+ "bookKey": "g|prep-1|math|ext-silah-t1-sup-imp",
+ "count": 12,
+ "dropped": [
+  {
+   "n": 32,
+   "printedPage": 42,
+   "prompt": "عددان الفرق بينهما 12 والنسبة بينهما 7 : 4، فإن أكبرهما يساوي …………",
+   "options": [
+    "9",
+    "12",
+    "21",
+    "33"
+   ],
+   "keyAnswer": "ج",
+   "reason": "no valid option: 7x - 4x = 12 gives x = 4, so the larger number is 28, which is not offered; the key's 21 would need a difference of 9. Printed question and options are inconsistent. Left out.",
+   "part": "u1m"
+  },
+  {
+   "n": 61,
+   "printedPage": 45,
+   "prompt": "عدد المجموعات الجزئية الفعلية للمجموعة {2، 5، 9} هو …………",
+   "options": [
+    "3",
+    "6",
+    "8",
+    "12"
+   ],
+   "reason": "no valid option as printed: the proper subsets of a 3-element set number 2^3 - 1 = 7, and 7 is not offered (8 is the total number of subsets, not the proper ones). Flagged, not guessed.",
+   "part": "u1m"
+  },
+  {
+   "n": 50,
+   "printedPage": 44,
+   "prompt": "إذا كانت: {6، 3، 5، y} = {3، 5، x، 7}، فما قيمة x − y؟",
+   "options": [
+    "5",
+    "2",
+    "7",
+    "12"
+   ],
+   "reason": "no valid option as printed: matching the elements gives x = 6 and y = 7, so x - y = -1, which is not offered. Flagged, not guessed.",
+   "part": "u1m"
+  },
+  {
+   "n": 47,
+   "printedPage": 44,
+   "prompt": "إذا كانت: {6، 5، 3، 7} = {6، 5، 7، x}، فإن قيمة x = …………",
+   "options": [
+    "7",
+    "6",
+    "5",
+    "3"
+   ],
+   "reason": "key disagrees: matching the elements gives x = 3 (د), which is offered; the printed key (page 117) letters it ج (5). Key does not line up with the question, so it is flagged, not guessed.",
+   "part": "u1m"
+  },
+  {
+   "n": 69,
+   "printedPage": 45,
+   "prompt": "0.5 = …………",
+   "options": [
+    "5%",
+    "1/2",
+    "5/9",
+    "4/9"
+   ],
+   "reason": "key disagrees: 0.5 = 1/2 (ب), which is offered; the printed key (page 117) letters it ج (5/9). Key does not line up with the question, so it is flagged, not guessed.",
+   "part": "u1m"
+  },
+  {
+   "n": 54,
+   "printedPage": 44,
+   "prompt": "{1، 3، 4} ………… ∅",
+   "options": [
+    "∈",
+    "∉",
+    "⊂",
+    "⊄"
+   ],
+   "reason": "key disagrees: {1، 3، 4} is not a subset of the empty set, so ⊄ (د) is the answer and it is offered; the printed key (page 117) letters it ج (⊂). Key does not line up with the question, so it is flagged, not guessed.",
+   "part": "u1m"
+  },
+  {
+   "n": 90,
+   "printedPage": 62,
+   "prompt": "إذا كانت: (1, b + 5) تقع على محور y، فإن قيمة: b = .........",
+   "options": [
+    "-5",
+    "0",
+    "1",
+    "5"
+   ],
+   "reason": "printed question contradicts itself: a point on the y-axis has x = 0, but the printed pair gives x = 1, so no reading of the printed text yields one of the options. Read as (b + 5, 1) it would give b = -5, but that changes the printed wording, so the item is flagged out rather than rewritten.",
+   "part": "u3m"
+  },
+  {
+   "n": 27,
+   "printedPage": 66,
+   "prompt": "في الشكل المقابل: m(∠D) = 120°، m(∠F) = 70°؛ أوجد بالبرهان قيمة x",
+   "reason": "printed text and printed figure disagree: the text gives m(∠D) = 120° while the figure prints 130° at D, and the key works x = 360° − (60° + 130° + 70°) = 100° from the figure's 130°. With the text's 120° the answer would be 110°. Flagged, not guessed.",
+   "part": "u3o"
+  },
+  {
+   "n": 4,
+   "printedPage": 67,
+   "prompt": "إذا كان المنوال للقيم: 9، x، 4، 3، 7، 4 هو 4، فإن x تساوي .........",
+   "options": [
+    "3",
+    "7",
+    "2",
+    "4"
+   ],
+   "reason": "under-determined as printed: 4 is the only repeated value for x = 2 as well as for x = 4, so both (ج) 2 and the intended (د) 4 satisfy the statement. Dropped rather than keyed, because a student who reasons correctly can land on 2.",
+   "part": "u4m"
+  },
+  {
+   "n": 5,
+   "printedPage": 67,
+   "prompt": "إذا كان المنوال لمجموعة القيم: 5، x + 1، 6، 3، 6، 5، 6 هو 6، فما قيمة x؟",
+   "options": [
+    "5",
+    "7",
+    "3",
+    "6"
+   ],
+   "reason": "under-determined as printed: 6 already occurs three times, so 6 is the mode for every value of x and the item cannot determine x. Only reading it as x + 1 = 6 (x = 5) gives a determinate answer, and the key's x = 6 is not derivable from the printed text.",
+   "part": "u4m"
+  },
+  {
+   "n": 6,
+   "printedPage": 67,
+   "prompt": "إذا كان المنوال للقيم: 3، 8، x − 2، 8، 3، 8 هو 8، فإن x = .........",
+   "options": [
+    "10",
+    "5",
+    "2",
+    "8"
+   ],
+   "reason": "under-determined as printed: 8 occurs three times, so 8 is the mode whatever x is and all four options satisfy the statement. Dropped rather than keyed.",
+   "part": "u4m"
+  },
+  {
+   "n": 9,
+   "printedPage": 73,
+   "prompt": "إذا كان المنوال للقيم: 9، 7، 9، 1، m + 3، 7، 9 هو 9: (أ) أوجد قيمة m (ب) أوجد الوسط الحسابي لهذه القيم.",
+   "reason": "سؤال غير محدد: القيمة 9 مكررة ثلاث مرات أصلًا، فالمنوال 9 لأي قيمة لـ m (ما عدا m = 4 حيث يصبح المنوال 9 و7 معًا)، فلا تحدد العبارة قيمة m. المفتاح يعطي m + 3 = 9 أي m = 6 ثم يجمع ست قيم فقط (42/6 = 7) بينما المطبوع سبع قيم مجموعها 51، فالمفتاح نفسه لا يطابق المطبوع.",
+   "part": "u4o"
+  }
+ ]
+}

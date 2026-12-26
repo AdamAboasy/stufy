@@ -70,7 +70,10 @@ const rowsFor = (bank: QuestionBank): (string | number)[][] => {
   for (const lessonId of summaries.keys()) if (!ranges.has(lessonId)) order.push(lessonId);
 
   const perLesson = new Map<string, { graded: number; reviewed: number; printed: number; total: number }>();
+  // السؤال المعلّم `hidden` مش بيتعرض للطالب، فمش بيتعد في الدرس ولا في البنك،
+  // والعدد بيرجع لوحده أول ما العلامة تتشال
   for (const q of bank.questions) {
+    if (q.hidden) continue;
     const row = perLesson.get(q.lessonId) ?? { graded: 0, reviewed: 0, printed: 0, total: 0 };
     if (isAutoMarkable(q)) row.graded += 1;
     if (isOpenQuestion(q)) row.reviewed += 1;
@@ -95,7 +98,7 @@ const rowFor = (file: string, bank: QuestionBank): BankRow => {
     bookKey: bank.bookKey,
     file,
     bytes: statSync(join(SRC_DIR, file)).size,
-    questions: bank.questions.length,
+    questions: bank.questions.filter(question => !question.hidden).length,
     problems: validateBank(bank).length,
     lessons: rowsFor(bank)
   };

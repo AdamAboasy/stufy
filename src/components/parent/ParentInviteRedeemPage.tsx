@@ -16,6 +16,8 @@ import { adminSignOut } from '../../lib/authService';
 import type { ParentInvite } from '../../types';
 
 interface Props {
+  /** الكود جاي من اللينك: بيتحط في الخانة ويتحقق منه لوحده */
+  initialCode?: string;
   isArabic: boolean;
   /** بعد ما الحساب يتعمل — بنرجّعه لصفحة الدخول */
   onDone: () => void;
@@ -28,8 +30,8 @@ interface Props {
  * الطالب ما بيعرفش كلمة المرور دي — الكود هو التصريح بس، والحساب بيتعمل
  * بالإيميل اللي الكود متسجل عليه.
  */
-export const ParentInviteRedeemPage: React.FC<Props> = ({ isArabic, onDone, onBack }) => {
-  const [codeInput, setCodeInput] = useState('');
+export const ParentInviteRedeemPage: React.FC<Props> = ({ isArabic, onDone, onBack, initialCode }) => {
+  const [codeInput, setCodeInput] = useState(initialCode ? initialCode : '');
   const [invite, setInvite] = useState<ParentInvite | null>(null);
   const [draft, setDraft] = useState<{ nameAr: string; nameEn: string; phone: string; password: string; password2: string }>({
     nameAr: '',
@@ -47,8 +49,8 @@ export const ParentInviteRedeemPage: React.FC<Props> = ({ isArabic, onDone, onBa
   const [errorCode, setErrorCode] = useState<string | null>(null);
   const [done, setDone] = useState<string | null>(null);
 
-  const lookup = async (e: React.FormEvent) => {
-    e.preventDefault();
+  const lookup = async (e?: React.FormEvent) => {
+    e?.preventDefault();
     const code = normalizeInviteCode(codeInput);
     if (!code) {
       setError(isArabic ? 'الكود ناقص. شكله PAR-XXXX-XXXX-XXXX-XXXX.' : 'The code looks incomplete. It should be PAR-XXXX-XXXX-XXXX-XXXX.');
@@ -70,6 +72,18 @@ export const ParentInviteRedeemPage: React.FC<Props> = ({ isArabic, onDone, onBa
       phone: found.invite!.phone || ''
     }));
   };
+
+  // الكود اللي جه من اللينك بيتحقق منه لوحده، فولي الأمر ما بيكتبش حاجة
+  const autoChecked = React.useRef(false);
+  React.useEffect(() => {
+    if (autoChecked.current) return;
+    if (!initialCode) return;
+    if (!normalizeInviteCode(initialCode)) return;
+    autoChecked.current = true;
+    void lookup();
+    // lookup ثابت في الجسم ده ومش محتاج يتنادى تاني
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [initialCode]);
 
   const create = async (e: React.FormEvent) => {
     e.preventDefault();
