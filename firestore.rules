@@ -259,6 +259,17 @@ service cloud.firestore {
         && request.resource.data.subscriptionPlan in ['Free', 'Basic', 'Pro', 'Elite VIP', 'Elite']
         && request.resource.data.activationHistory.size() == 1
         && request.resource.data.activationHistory[0].get('isTrial', false) == true
+        // سجل التجربة نفسه مقفول على القيم اللي بتحدّد الاستحقاق: كود ثابت
+        // «TRIAL»، صفر شهور، وTRIAL_DAYS أيام بالظبط (src/lib/plans.ts)،
+        // والباقة نفسها اللي في subscriptionPlan. كده تاريخ التجربة اللي
+        // السيرفر كاتبه (trialStartedAt) هو مصدر الحقيقة الوحيد، والعميل
+        // يقدرش يدّعِّم كود أو مدّة أو باقة من عنده.
+        && request.resource.data.activationHistory[0].code == 'TRIAL'
+        && request.resource.data.activationHistory[0].isTrial == true
+        && request.resource.data.activationHistory[0].durationMonths == 0
+        && request.resource.data.activationHistory[0].durationDays == 3
+        && request.resource.data.activationHistory[0].status == 'Active'
+        && request.resource.data.activationHistory[0].plan == request.resource.data.subscriptionPlan
         && request.resource.data.trialStartedAt == request.time
         // الانتهاء بيتكتب من الواجهة، فلازم يتقيّد: من غير السطرين دول أي طالب كان
         // يقدر يسجّل بباقة «بطل» وتاريخ انتهاء سنة ٢٠٩٩ (اشتراك مجاني للأبد).
@@ -507,9 +518,15 @@ service cloud.firestore {
                          'session_started', 'session_done', 'return_d1', 'plans_opened'
                        ]
                     && request.resource.data.anonId is string
-                    && request.resource.data.anonId.size() <= 40
+                    && request.resource.data.anonId.matches('^[A-Za-z0-9_-]{1,40}$')
                     && request.resource.data.day is string
                     && request.resource.data.day.size() == 10
+                    // **المعرّف لازم يكون الحتمي**: (المعرّف المجهول + الحدث + اليوم).
+                    // التطبيق بيكتب بنفس الطريقة (eventDocId في src/lib/eventIds.ts)،
+                    // فالتكرار بيتقفل من القاعدة نفسها. من غير القيد ده كان أي زائر
+                    // يقدر يكتب نفس الحدث أكتر من مرة بمعرّفات مختلفة، فيضخّم أرقام
+                    // لوحة القياس حسب ما يحب.
+                    && eventId == request.resource.data.anonId + '_' + request.resource.data.event + '_' + request.resource.data.day
                     && paramsOk(request.resource.data.params)
                     && request.resource.data.at == request.time;
       allow update: if false;
@@ -598,12 +615,19 @@ service cloud.firestore {
                         && request.auth.token.email == resource.data.email
                         && request.resource.data.studentId == resource.data.studentId
                         && request.resource.data.createdByUid == resource.data.createdByUid
+                        // الحقول المكتوبة في الاستخدام محدودة: الحالة ومَن استخدمها
+                        // ووقتها. من غير القيد ده كان ممكن يتكتب أي حقل زيادة
+                        // (زي تمديد تاريخ الانتهاء أو تغيير صاحب الدعوة).
+                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(
+                             ['status', 'redeemedByUid', 'redeemedAt'])
                         && inviteNotExpired(resource.data))
                     // الطالب بيلغي الدعوة (إيميل غلط أو الكود ضاع)
                     || (signedIn()
                         && resource.data.status == 'pending'
                         && resource.data.createdByUid == request.auth.uid
-                        && request.resource.data.status == 'revoked');
+                        && request.resource.data.status == 'revoked'
+                        // الإلغاء بيغيّر الحالة بس — مافيش حقول زيادة
+                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status']));
       allow delete: if isSuperAdmin();
     }
 
@@ -633,11 +657,16 @@ service cloud.firestore {
                         && resource.data.status == 'active'
                         && request.resource.data.status == 'active'
                         && request.resource.data.uid == resource.data.uid
+                        && request.resource.data.email == resource.data.email
                         && request.resource.data.createdByUid == resource.data.createdByUid
                         && request.resource.data.studentIds.size() == resource.data.studentIds.size() + 1
                         && request.resource.data.studentIds.hasAll(resource.data.studentIds)
                         && get(invitePath(request.resource.data.inviteCode)).data.studentId in request.resource.data.studentIds
-                        && inviteRedeemedByMe(request.resource.data.inviteCode))
+                        && inviteRedeemedByMe(request.resource.data.inviteCode)
+                        // الربط الجديد بيزوّد طالب واحد بس؛ باقي الحقول (الإيميل
+                        // والمالك والحالة) ما بتتغيّرش
+                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(
+                             ['studentIds', 'inviteCode', 'nameAr', 'nameEn', 'phone']))
                     // الطالب بيلغي وصول ولي الأمر
                     || (signedIn()
                         && resource.data.status == 'active'
@@ -646,7 +675,9 @@ service cloud.firestore {
                         && request.resource.data.createdByUid == resource.data.createdByUid
                         && request.resource.data.status == 'revoked'
                         && request.resource.data.uid == resource.data.uid
-                        && request.resource.data.studentIds == resource.data.studentIds);
+                        && request.resource.data.studentIds == resource.data.studentIds
+                        // الإلغاء بيغيّر الحالة بس
+                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status']));
       allow delete: if isSuperAdmin();
     }
 
@@ -691,13 +722,17 @@ service cloud.firestore {
       allow read: if isSuperAdmin()
                   || (signedIn() && resource.data.status == 'pending');
       allow create, delete: if isSuperAdmin();
+      // زيادة عدّاد الاستخدام مسموحة بس لو في نفس العملية اتكتب **ملف المدرس
+      // نفسه** بنفس التوكن. كده محدش يقدر يحرق عدّاد لينك مفتوح أو يوجّه حد
+      // على دعوة مدسوسة من غير ما يسجّل فعلاً (اللي بيسجّل هو اللي بيكمّل).
       allow update: if isSuperAdmin()
                     || (signedIn()
                         && resource.data.status == 'pending'
                         && inviteNotExpired(resource.data)
                         && request.resource.data.status == 'pending'
                         && request.resource.data.uses == resource.data.get('uses', 0) + 1
-                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['uses', 'lastRedeemedAt']));
+                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['uses', 'lastRedeemedAt'])
+                        && getAfter(/databases/$(database)/documents/teachers/$(request.auth.uid)).data.inviteToken == token);
     }
 
     // ---- Question reviews (مراجعة المدرسين والإدارة) ----

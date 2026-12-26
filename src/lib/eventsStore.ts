@@ -9,9 +9,9 @@
 import { collection, doc, getDocs, limit, orderBy, query, serverTimestamp, setDoc, where } from 'firebase/firestore';
 import { db } from './firebase';
 import type { AnalyticsEvent } from './analyticsEvents';
-import { dayKey, eventDocId } from './eventIds';
+import { anonIdSafe, dayKey, eventDocId } from './eventIds';
 
-export { dayKey, eventDocId } from './eventIds';
+export { anonIdSafe, dayKey, eventDocId } from './eventIds';
 
 export const EVENTS_COLLECTION = 'events';
 
@@ -24,9 +24,12 @@ export const recordEvent = async (
 ): Promise<void> => {
   try {
     const day = dayKey(now);
-    await setDoc(doc(db, EVENTS_COLLECTION, eventDocId(anonId, event, day)), {
+    // المعرّف بيتنضّف قبل ما يتكتب — نفس القيمة اللي بتتحقق منها القاعدة
+    // (القاعدة بتقفل المعرّف المجهول على [A-Za-z0-9_-] وبتربطه بمفتاح المستند)
+    const safeAnonId = anonIdSafe(anonId);
+    await setDoc(doc(db, EVENTS_COLLECTION, eventDocId(safeAnonId, event, day)), {
       event,
-      anonId: anonId || 'anon',
+      anonId: safeAnonId,
       day,
       params,
       at: serverTimestamp()

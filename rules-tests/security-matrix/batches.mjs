@@ -395,15 +395,17 @@ export const BATCH_CASES = [
     paths: () => ['parents/par1']
   },
   // ---- دعوة المدرس ----
+  // اللينك المفتوح: المدرس بيكتب ملفه بحالة «مستني موافقة» وبيزيد عدّاد
+  // استخدام الدعوة في نفس العملية (اللينك ما بيتحرقش).
   {
     name: 'teacher:redeem-valid',
     actors: ['teacherInvited'],
-    why: 'مدرس بيفتح ملفه بدعوة سارية على إيميله',
+    why: 'مدرس بيفتح ملفه بدعوة سارية وبيزيد عدّاد الاستخدام في نفس العملية',
     expect: { allow: ['teacherInvited'] },
     build: (db, a, { doc, writeBatch }) => {
       const b = writeBatch(db);
-      b.set(doc(db, 'teachers/t5'), { uid: 't5', email: 't5@x.com', name: 'T', subjects: ['math'], status: 'active', inviteToken: TTOK_VALID });
-      b.update(doc(db, `teacherInvites/${TTOK_VALID}`), { status: 'redeemed', redeemedBy: 't5', redeemedAt: iso(NOW) });
+      b.set(doc(db, 'teachers/t5'), { uid: 't5', email: 't5@x.com', name: 'T', subjects: ['math'], stages: ['sec-3'], status: 'pending', inviteToken: TTOK_VALID, createdAt: iso(NOW), updatedAt: iso(NOW) });
+      b.update(doc(db, `teacherInvites/${TTOK_VALID}`), { uses: 1, lastRedeemedAt: iso(NOW) });
       return b;
     },
     paths: () => ['teachers/t5', `teacherInvites/${TTOK_VALID}`]
@@ -415,8 +417,8 @@ export const BATCH_CASES = [
     expect: { allow: [] },
     build: (db, a, { doc, writeBatch }) => {
       const b = writeBatch(db);
-      b.set(doc(db, 'teachers/t6'), { uid: 't6', email: 't6@x.com', name: 'T', subjects: ['math'], status: 'active', inviteToken: TTOK_EXPIRED });
-      b.update(doc(db, `teacherInvites/${TTOK_EXPIRED}`), { status: 'redeemed', redeemedBy: 't6', redeemedAt: iso(NOW) });
+      b.set(doc(db, 'teachers/t6'), { uid: 't6', email: 't6@x.com', name: 'T', subjects: ['math'], stages: ['sec-3'], status: 'pending', inviteToken: TTOK_EXPIRED, createdAt: iso(NOW), updatedAt: iso(NOW) });
+      b.update(doc(db, `teacherInvites/${TTOK_EXPIRED}`), { uses: 1, lastRedeemedAt: iso(NOW) });
       return b;
     },
     paths: () => ['teachers/t6', `teacherInvites/${TTOK_EXPIRED}`]
@@ -428,11 +430,19 @@ export const BATCH_CASES = [
     expect: { allow: [] },
     build: (db, a, { doc, writeBatch }) => {
       const b = writeBatch(db);
-      b.set(doc(db, 'teachers/t7'), { uid: 't7', email: 't7@x.com', name: 'T', subjects: ['math'], status: 'active', inviteToken: TTOK_VALID });
-      b.update(doc(db, `teacherInvites/${TTOK_VALID}`), { status: 'redeemed', redeemedBy: 't7', redeemedAt: iso(NOW) });
+      b.set(doc(db, 'teachers/t7'), { uid: 't7', email: 't7@x.com', name: 'T', subjects: ['math'], stages: ['sec-3'], status: 'pending', inviteToken: TTOK_VALID, createdAt: iso(NOW), updatedAt: iso(NOW) });
+      b.update(doc(db, `teacherInvites/${TTOK_VALID}`), { uses: 1, lastRedeemedAt: iso(NOW) });
       return b;
     },
     paths: () => ['teachers/t7', `teacherInvites/${TTOK_VALID}`]
+  },
+  {
+    name: 'teacher:use-without-profile',
+    actors: ['teacherInvited'],
+    why: 'زيادة عدّاد الدعوة من غير ما يتكتب ملف المدرس',
+    expect: { allow: [] },
+    build: (db, a, { doc, updateDoc }) => updateDoc(doc(db, `teacherInvites/${TTOK_VALID}`), { uses: 1, lastRedeemedAt: iso(NOW) }),
+    paths: () => [`teacherInvites/${TTOK_VALID}`]
   },
   {
     name: 'admin:revoke-activation-code',

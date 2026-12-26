@@ -91,6 +91,9 @@ export interface FirestoreField {
 export interface FirestoreDocument {
   name: string;
   fields?: Record<string, FirestoreField>;
+  /** وقت آخر تعديل — بيتستخدم كشرط «المقارنة والتبادل» (compare-and-swap) */
+  updateTime?: string;
+  createTime?: string;
 }
 
 /**
@@ -169,6 +172,83 @@ export const runQueryFirestore = async (
   if (!res.ok) throw new FirestoreRestError(502, 'firestore-error');
   const rows = (await res.json()) as Array<{ document?: FirestoreDocument }>;
   return rows.filter(row => row.document).map(row => row.document!);
+};
+
+/**
+ * إنشاء وثيقة **بس لو مش موجودة** (`currentDocument.exists=false`).
+ * ذرّي: لو وثيقة موجودة السيرفر بيرجّع 409 — مفيش سباق بين نسختين.
+ * `null` = مقدرناش نوصل Firestore (الحد مش متاح).
+ */
+export const createFirestoreDocument = async (
+  collection: string,
+  id: string,
+  fields: Record<string, FirestoreField>
+): Promise<boolean | null> => {
+  const key = apiKey();
+  if (!key) return null;
+  const project = projectId();
+  const token = await accessToken(loadServiceAccount());
+  const url =
+    `https://firestore.googleapis.com/v1/projects/${project}/databases/(default)/documents/` +
+    `${collection}/${encodeURIComponent(id)}?key=${key}&currentDocument.exists=false`;
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${token}`, 'content-type': 'application/json' },
+    body: JSON.stringify({ fields })
+  });
+  if (res.status === 409) return false;
+  if (!res.ok) return null;
+  return true;
+};
+
+/**
+ * تعديل وثيقة بشرط إن مغيّرتش من حد تاني (`currentDocument.updateTime`).
+ * لو حد عدّلها في نفس اللحظة، السيرفر بيرجّع 412 — ده هو «المقارنة
+ * والتبادل» اللي بيخلّي العدّاد المشترك مظبوط من غير قفل.
+ */
+export const patchFirestoreDocumentIfUnchanged = async (
+  collection: string,
+  id: string,
+  fields: Record<string, FirestoreField>,
+  updateTime: string
+): Promise<boolean | null> => {
+  const key = apiKey();
+  if (!key) return null;
+  const project = projectId();
+  const token = await accessToken(loadServiceAccount());
+  const mask = Object.keys(fields)
+    .map((fieldPath) => `updateMask.fieldPaths=${encodeURIComponent(fieldPath)}`)
+    .join('&');
+  const url =
+    `https://firestore.googleapis.com/v1/projects/${project}/databases/(default)/documents/` +
+    `${collection}/${encodeURIComponent(id)}?key=${key}&${mask}` +
+    `&currentDocument.updateTime=${encodeURIComponent(updateTime)}`;
+  const res = await fetch(url, {
+    method: 'PATCH',
+    headers: { Authorization: `Bearer ${token}`, 'content-type': 'application/json' },
+    body: JSON.stringify({ fields })
+  });
+  if (res.status === 412) return false;
+  if (!res.ok) return null;
+  return true;
+};
+
+/** مسح وثيقة (مستعملة لو الإرسال فشل، عشان namesake يقدر يجرّب تاني) */
+export const deleteFirestoreDocument = async (
+  collection: string,
+  id: string
+): Promise<boolean | null> => {
+  const key = apiKey();
+  if (!key) return null;
+  const project = projectId();
+  const token = await accessToken(loadServiceAccount());
+  const url =
+    `https://firestore.googleapis.com/v1/projects/${project}/databases/(default)/documents/` +
+    `${collection}/${encodeURIComponent(id)}?key=${key}`;
+  const res = await fetch(url, { method: 'DELETE', headers: { Authorization: `Bearer ${token}` } });
+  if (res.status === 404) return true;
+  if (!res.ok) return null;
+  return true;
 };
 
 /**

@@ -89,7 +89,9 @@ export function buildCases() {
       for (const v of exists ? [] : (t.creates || [])) {
         const allow = allowed(v.allow, t).includes(a.id);
         push({
-          id: `${t.id}|${a.id}|create|${v.name}`, actor: a.id, op: 'create', path: t.path, group: t.group,
+          // بعض المستندات لازم كل حالة تكتب في مسار مختلف (زي الأحداث:
+          // القاعدة بتقفل مفتاح المستند على المحتوى نفسه).
+          id: `${t.id}|${a.id}|create|${v.name}`, actor: a.id, op: 'create', path: v.path || t.path, group: t.group,
           payload: resolvePayload(v.payload, payloadActor(a)), expect: allow ? 'allow' : 'deny', why: v.why, gap: v.gap,
           critical: isOwner || a.id === 'anon' || a.id === 'studentAdmin', tier: v.tier || 1
         });

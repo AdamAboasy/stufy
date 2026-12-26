@@ -15,7 +15,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { DURATIONS } from '../src/lib/pricing';
 import { KNOWN_MONTHS, KNOWN_PLANS } from '../src/lib/registration';
-import { PLAN_CATALOG, SELLABLE_PLANS } from '../src/lib/plans';
+import { PLAN_CATALOG, SELLABLE_PLANS, TRIAL_DAYS } from '../src/lib/plans';
 import { EVENT_PARAMS } from '../src/lib/analyticsEvents';
 
 const RULES = readFileSync('firestore.rules', 'utf8');
@@ -85,6 +85,30 @@ test('التجربة في القواعد تغطي كل كتالوج الباقا
     sortedStrings(rulesPlans),
     sortedStrings(PLAN_CATALOG.map(p => p.id)),
     'قائمة subscriptionPlan في trialStudentCreate = PLAN_CATALOG كامل'
+  );
+});
+
+test('مدّة التجربة في القواعد = TRIAL_DAYS في التطبيق', () => {
+  // القواعد بقت بتقفل سجل التجربة على مدّة ثابتة (durationDays). لو غيرنا
+  // TRIAL_DAYS في التطبيق من غير ما نعدّل القواعد، كل تسجيل جديد هيترفض
+  // بـ permission-denied والطلبة مش هيقدروا يسجّلوا. العقد ده بيمنع الانزلاق.
+  const m = RULES.match(/activationHistory\[0\]\.durationDays == (\d+)/);
+  assert.ok(m, 'قيد مدّة التجربة (durationDays) مش موجود في firestore.rules');
+  assert.equal(
+    Number(m[1]),
+    TRIAL_DAYS,
+    `مدّة التجربة في القواعد (${m[1]}) لازم تساوي TRIAL_DAYS في src/lib/plans.ts (${TRIAL_DAYS})`
+  );
+});
+
+test('سجل التجربة في القواعد: كود ثابت TRIAL وباقة = subscriptionPlan', () => {
+  assert.ok(
+    /activationHistory\[0\]\.code == 'TRIAL'/.test(RULES),
+    'قيد كود التجربة الثابت (TRIAL) مش موجود في firestore.rules'
+  );
+  assert.ok(
+    /activationHistory\[0\]\.plan == request\.resource\.data\.subscriptionPlan/.test(RULES),
+    'قيد ربط باقة التجربة بـ subscriptionPlan مش موجود في firestore.rules'
   );
 });
 
