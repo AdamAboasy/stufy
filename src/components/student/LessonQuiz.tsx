@@ -222,15 +222,20 @@ export const LessonQuiz: React.FC<Props> = ({
   const capNote = plan ? cappedNotice(plan, served, lessonTotal, isArabic) : '';
   const noticeText = [notice, capNote].filter(Boolean).join(' ');
 
+  // الامتحان بيسأل «ابدأ؟» الأول، ووضع التدريب والمراجعة بيدخلوا على طول
+  const [started, setStarted] = useState(mode !== 'exam');
   // الأسئلة اتقدّمت فعلاً دلوقتي: بنبلّغ الأب مرة واحدة عشان العدّاد يتكتب مرة واحدة
   const reported = useRef(false);
   const servedRef = useRef(onServed);
   servedRef.current = onServed;
+  // الامتحان ما بيبدأش غير بعد تأكيد البدء: العدّاد ما بيتكتبش لو الطالب رجع
+  // من شاشة التأكيد، عشان محاولة ما خدتش من باقته ما تتسجّلش عليه
   useEffect(() => {
     if (reported.current) return;
+    if (mode === 'exam' && !started) return;
     reported.current = true;
     servedRef.current?.(served);
-  }, [served]);
+  }, [served, mode, started]);
 
   const [revealed, setRevealed] = useState<Record<string, boolean>>({});
   // وضع المراجعة: الخيار اللي الطالب داس عليه — الضغطة بتعلّمه وبتكشف الإجابة على طول
@@ -252,6 +257,23 @@ export const LessonQuiz: React.FC<Props> = ({
   }, [zoomed]);
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [result, setResult] = useState<ReturnType<typeof gradeQuiz> | null>(null);
+  /**
+   * قفل الامتحان: من لحظة البدء لحد التسليم مفيش خروج، عشان المحاولة ما تتحسبش
+   * امتحان على الطالب وهو مشّي. التدريب والمراجعة بيتقفلوا عادي زي الأول.
+   */
+  const examLocked = mode === 'exam' && started && !result;
+  // قفل الامتحان: Escape ما يقفلش المحاولة قبل التسليم، ومستمع الشاشة الأب
+  // بيتوقف كمان (stopImmediatePropagation) عشان ما يلحقش يقفلها
+  useEffect(() => {
+    if (!examLocked) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return;
+      e.stopImmediatePropagation();
+    };
+    document.addEventListener('keydown', onKey, true);
+    return () => document.removeEventListener('keydown', onKey, true);
+  }, [examLocked]);
+
   // سؤال واحد في المرة: الطالب على الموبايل كان بيشوف ٥ أسئلة في سكرول واحد
   // ومش عارف إن فيه غير سؤال واحد، وزرار التصحيح كان آخر الصفحة.
   const [step, setStep] = useState(0);
@@ -420,7 +442,7 @@ export const LessonQuiz: React.FC<Props> = ({
         role="dialog"
         aria-modal="true"
         aria-labelledby="lesson-quiz-title"
-        className="w-full max-w-lg max-h-[92svh] overflow-y-auto rounded-2xl bg-surface-raised border border-line shadow-lg"
+        className="relative w-full max-w-lg max-h-[92svh] overflow-y-auto rounded-2xl bg-surface-raised border border-line shadow-lg"
       >
         <div className="flex items-start justify-between gap-3 border-b border-line px-4 py-3">
           <div className="min-w-0">
@@ -433,10 +455,40 @@ export const LessonQuiz: React.FC<Props> = ({
             </h2>
             <p className="text-[11px] text-slate-500 mt-0.5">{lessonTitle}</p>
           </div>
-          <button onClick={onClose} aria-label={isArabic ? 'إغلاق' : 'Close'} className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-lg text-slate-500 hover:text-slate-900">
-            <X className="w-4 h-4" aria-hidden="true" />
-          </button>
+          {!examLocked && (
+            <button onClick={onClose} aria-label={isArabic ? 'إغلاق' : 'Close'} className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-lg text-slate-500 hover:text-slate-900">
+              <X className="w-4 h-4" aria-hidden="true" />
+            </button>
+          )}
         </div>
+
+        {mode === 'exam' && !started && (
+          <div className="absolute inset-0 z-20 flex flex-col justify-center gap-3 rounded-2xl bg-surface-raised p-5">
+            <p className="text-sm font-black text-slate-900">
+              {isArabic ? 'هتبدأ امتحان الدرس' : 'Start the lesson exam'}
+            </p>
+            <p className="text-xs leading-relaxed text-slate-600">
+              {isArabic
+                ? `${gradedFlat.length} أسئلة بتتصحح. أول ما تبدأ مش هتقدر تخرج قبل ما تسلّم، والامتحان بيتحسب من حد باقتك.`
+                : `${gradedFlat.length} questions, auto-marked. Once you start you cannot leave until you submit, and the exam counts against your plan.`}
+            </p>
+            <button
+              type="button"
+              data-autofocus
+              onClick={() => setStarted(true)}
+              className="min-h-[44px] w-full rounded-xl bg-brand-blue text-xs font-bold text-white"
+            >
+              {isArabic ? 'ابدأ الامتحان' : 'Start exam'}
+            </button>
+            <button
+              type="button"
+              onClick={onClose}
+              className="min-h-[44px] w-full rounded-xl border border-slate-300 bg-white text-xs font-bold text-slate-700"
+            >
+              {isArabic ? 'رجوع' : 'Back'}
+            </button>
+          </div>
+        )}
 
         {noticeText && (
           <div className="px-4 pt-3">
@@ -611,7 +663,7 @@ export const LessonQuiz: React.FC<Props> = ({
                 <button
                   type="button"
                   onClick={submit}
-                  disabled={!answeredAll}
+                  disabled={!answeredAll && mode !== 'exam'}
                   className="flex-1 min-h-[44px] rounded-xl bg-emerald-600 text-white text-xs font-bold disabled:opacity-50"
                 >
                   {isArabic ? 'صحّح إجاباتي' : 'Check my answers'}
@@ -621,7 +673,7 @@ export const LessonQuiz: React.FC<Props> = ({
           ) : (
             <button
               onClick={submit}
-              disabled={!answeredAll}
+              disabled={!answeredAll && mode !== 'exam'}
               className="w-full min-h-[44px] rounded-xl bg-brand-blue text-white text-xs font-bold disabled:opacity-50"
             >
               {isArabic ? 'صحّح إجاباتي' : 'Check my answers'}
