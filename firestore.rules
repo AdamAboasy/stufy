@@ -259,6 +259,17 @@ service cloud.firestore {
         && request.resource.data.subscriptionPlan in ['Free', 'Basic', 'Pro', 'Elite VIP', 'Elite']
         && request.resource.data.activationHistory.size() == 1
         && request.resource.data.activationHistory[0].get('isTrial', false) == true
+        // سجل التجربة نفسه مقفول على القيم اللي بتحدّد الاستحقاق: كود ثابت
+        // «TRIAL»، صفر شهور، وTRIAL_DAYS أيام بالظبط (src/lib/plans.ts)،
+        // والباقة نفسها اللي في subscriptionPlan. كده تاريخ التجربة اللي
+        // السيرفر كاتبه (trialStartedAt) هو مصدر الحقيقة الوحيد، والعميل
+        // يقدرش يدّعِّم كود أو مدّة أو باقة من عنده.
+        && request.resource.data.activationHistory[0].code == 'TRIAL'
+        && request.resource.data.activationHistory[0].isTrial == true
+        && request.resource.data.activationHistory[0].durationMonths == 0
+        && request.resource.data.activationHistory[0].durationDays == 3
+        && request.resource.data.activationHistory[0].status == 'Active'
+        && request.resource.data.activationHistory[0].plan == request.resource.data.subscriptionPlan
         && request.resource.data.trialStartedAt == request.time
         // الانتهاء بيتكتب من الواجهة، فلازم يتقيّد: من غير السطرين دول أي طالب كان
         // يقدر يسجّل بباقة «بطل» وتاريخ انتهاء سنة ٢٠٩٩ (اشتراك مجاني للأبد).

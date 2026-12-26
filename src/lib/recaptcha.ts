@@ -39,12 +39,12 @@ const load = (): Promise<void> => {
 export type CaptchaAction = 'register' | 'login';
 
 /** نتيجة الفحص: اتخطّى (مش متظبّط)، عدّى، اترفض، أو البنية التحتية واقعة. */
-export type CaptchaCheck = 'skipped' | 'passed' | 'rejected' | 'unavailable';
+export type CaptchaCheck = 'skipped' | 'passed' | 'rejected' | 'unavailable' | 'misconfigured';
 
 export interface CaptchaResult {
   ok: boolean;
   /** سبب الرفض — بيتحوّل لرسالة للمستخدم */
-  error?: 'captcha-failed' | 'captcha-unavailable';
+  error?: 'captcha-failed' | 'captcha-unavailable' | 'captcha-misconfigured';
   /** Checks نعومة: «unavailable» مع تسجيل بنجاح (الدخول بس) */
   soft?: boolean;
 }
@@ -57,6 +57,11 @@ export interface CaptchaResult {
 export const captchaVerdict = (action: CaptchaAction, check: CaptchaCheck): CaptchaResult => {
   if (check === 'skipped' || check === 'passed') return { ok: true };
   if (check === 'rejected') return { ok: false, error: 'captcha-failed' };
+  // السيرفر اتظبّط نص: التحقق مش شغّال أصلاً — رسالة صريحة بدل «جرب تاني».
+  if (check === 'misconfigured') {
+    if (action === 'register') return { ok: false, error: 'captcha-misconfigured' };
+    return { ok: true, error: 'captcha-misconfigured', soft: true };
+  }
   if (action === 'register') return { ok: false, error: 'captcha-unavailable' };
   return { ok: true, error: 'captcha-unavailable', soft: true };
 };
@@ -102,6 +107,17 @@ export const verifyCaptcha = async (action: CaptchaAction): Promise<CaptchaResul
   // أي رد غير 2xx = رفض صريح (403 = Google رفض التوكن، 5xx = السيرفر وقع).
   // الردود الأخرى (200) هي بس اللي بتعدّي.
   if (!response.ok) {
+    if (response.status === 503) {
+      // السيرفر رجّع «التحقق مش مظبوط» — ده خطأ إعداد مش رفض من Google.
+      let misconfigured = false;
+      try {
+        const body = (await response.json()) as { error?: string };
+        misconfigured = body?.error === 'captcha-not-configured';
+      } catch {
+        misconfigured = false;
+      }
+      return captchaVerdict(action, misconfigured ? 'misconfigured' : 'unavailable');
+    }
     return captchaVerdict(action, response.status === 403 ? 'rejected' : 'unavailable');
   }
   return captchaVerdict(action, 'passed');
@@ -116,5 +132,13 @@ export const captchaUnavailableMessage = (isArabic: boolean): string =>
     : '❌ The security check (reCAPTCHA) could not start. Check your connection and try again.';
 
 /** الرسالة المناسبة لسبب الرفض — واحدة لكل حالة */
-export const captchaMessage = (result: CaptchaResult, isArabic: boolean): string =>
-  result.error === 'captcha-unavailable' ? captchaUnavailableMessage(isArabic) : captchaFailedMessage(isArabic);
+export const captchaMisconfiguredMessage = (isArabic: boolean): string =>
+  isArabic
+    ? '❌ التحقق الأمني غير مظبوط على السيرفر. جرّب تاني بعد قليل.'
+    : '❌ The security check is not configured on the server. Please try again shortly.';
+
+export const captchaMessage = (result: CaptchaResult, isArabic: boolean): string => {
+  if (result.error === 'captcha-unavailable') return captchaUnavailableMessage(isArabic);
+  if (result.error === 'captcha-misconfigured') return captchaMisconfiguredMessage(isArabic);
+  return captchaFailedMessage(isArabic);
+};

@@ -43,6 +43,17 @@ test('التحقق المتظبّط أو المعطّل بيعدّي عادي', 
   assert.deepEqual(captchaVerdict('login', 'passed'), { ok: true });
 });
 
+test('خطأ إعداد السيرفر (مفتاح عام من غير سري) بيقفل التسجيل', () => {
+  // التحقق مش شغّال أصلاً على السيرفر — لازم يبان كده، مش يعدّي زي 정상.
+  const blocked = captchaVerdict('register', 'misconfigured');
+  assert.equal(blocked.ok, false);
+  assert.equal(blocked.error, 'captcha-misconfigured');
+  // الدخول بيمشي (Firebase Auth عنده حماية تخمين) بس الرسالة بتوضّح السبب.
+  const login = captchaVerdict('login', 'misconfigured');
+  assert.equal(login.ok, true);
+  assert.equal(login.soft, true);
+});
+
 test('مفيش مسار في verifyCaptcha بيرجّع نجاح من غير نتيجة صريحة', () => {
   const src = read('src/lib/recaptcha.ts');
   const body = src.slice(src.indexOf('export const verifyCaptcha'));

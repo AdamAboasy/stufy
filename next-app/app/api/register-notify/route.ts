@@ -6,6 +6,7 @@
 import { NextResponse } from 'next/server';
 import { verifyIdToken } from '../../../../api/_lib/idtoken';
 import { buildRegistrationEmail, sanitizeRegistration } from '../../../../api/_lib/notify';
+import { reserveNotifySlot } from '../../../../api/_lib/notifyGuard';
 
 export const runtime = 'nodejs';
 
@@ -25,6 +26,16 @@ export async function POST(request: Request): Promise<NextResponse> {
 
   if (!env.RESEND_API_KEY) return NextResponse.json({ ok: false, error: 'email-not-configured' }, { status: 503 });
 
+  // نفس الحارس الموزّع بتاع نسخة Vite: مرة واحدة لكل حساب + سقف عام بالساعة.
+  // من غيره كان المسار ده بيبعت إيميل لكل طلب (بلا أي حد).
+  const reservation = await reserveNotifySlot(auth.uid);
+  if (!reservation.allowed) {
+    return NextResponse.json(
+      { ok: false, error: reservation.reason === 'budget' ? 'budget' : 'throttled' },
+      { status: 429 }
+    );
+  }
+
   const mail = buildRegistrationEmail(data);
   try {
     const sent = await fetch('https://api.resend.com/emails', {
@@ -38,9 +49,13 @@ export async function POST(request: Request): Promise<NextResponse> {
         text: mail.text
       })
     });
-    if (!sent.ok) return NextResponse.json({ ok: false, error: 'email-failed' }, { status: 502 });
+    if (!sent.ok) {
+      await reservation.release?.();
+      return NextResponse.json({ ok: false, error: 'email-failed' }, { status: 502 });
+    }
     return NextResponse.json({ ok: true });
   } catch {
+    await reservation.release?.();
     return NextResponse.json({ ok: false, error: 'email-failed' }, { status: 502 });
   }
 }

@@ -9,5 +9,8 @@ export default async function handler(req: ApiRequest, res: ApiResponse): Promis
   const { token, action } = (req.body || {}) as { token?: unknown; action?: unknown };
   if (!ACTIONS.includes(action as (typeof ACTIONS)[number])) return res.status(400).json({ ok: false, error: 'invalid' });
   const result = await verifyCaptchaToken(token, action as string);
+  // «مش مظبوط على السيرفر» مش رفض من Google — ده خطأ إعداد، فنرجّع 503
+  // (المتصفح بيعامله كعطل تحقق: بيقفل التسجيل وبيعدّي الدخول).
+  if (result.error === 'captcha-not-configured') return res.status(503).json(result);
   return res.status(result.ok ? 200 : 403).json(result);
 }
