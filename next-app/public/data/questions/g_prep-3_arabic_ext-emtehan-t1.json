@@ -215,17 +215,7 @@
     "reason": "الكاف في آخر الكلمة المطبوعة زيادة مطبعية لا معنى لها؛ المطلوب علاقة ما بعد «بل» بما قبله وهي الاستدراك، والمعنى واحد، فصُحّحت الكلمة وأُبقيت المسألة."
    }
   ],
-  "notes": "Ten model exams printed to the 2027 exam specification, four printed pages each. Every answer here is the book's own printed answer, read from the key booklet at the back (printed 42-46). The key marks the correct option with a rounded teal box around its letter, which is invisible at 150 dpi, so every key block was read at 300 dpi cropped to one question group. Passages are carried inline in the passage field; the printed tashkeel is normalised off the passages and kept where the item turns on it. Essay, calligraphy and dictation sections are excluded (see skipped).",
-  "hiddenPendingText": {
-   "count": 3,
-   "reason": "ثلاثة أسئلة نحوية في امتحان ٨ بتطلب الإعراب أو الاستخراج «من الفقرة»، والفقرة نفسها مش مطبوعة مع البنك ولا معاها نص. اتخفت لحد ما نص الفقرة يوصل؛ الاسترجاع بشيل hidden من الـids دي.",
-   "reasonEn": "Three grammar items in exam 8 ask for parsing or extraction \"from the paragraph\", and that paragraph is not printed in the bank and no passage is attached. Hidden until the text arrives; restoring is just removing hidden from these ids.",
-   "ids": [
-    "g|prep-3|arabic|ext-emtehan-t1|e08#17",
-    "g|prep-3|arabic|ext-emtehan-t1|e08#18",
-    "g|prep-3|arabic|ext-emtehan-t1|e08#19"
-   ]
-  }
+  "notes": "Ten model exams printed to the 2027 exam specification, four printed pages each. Every answer here is the book's own printed answer, read from the key booklet at the back (printed 42-46). The key marks the correct option with a rounded teal box around its letter, which is invisible at 150 dpi, so every key block was read at 300 dpi cropped to one question group. Passages are carried inline in the passage field; the printed tashkeel is normalised off the passages and kept where the item turns on it. Essay, calligraphy and dictation sections are excluded (see skipped)."
  },
  "lessons": [
   {
@@ -4214,6 +4204,7 @@
    "lessonId": "g|prep-3|arabic|ext-emtehan-t1|e08",
    "format": "mcq",
    "section": "امتحان ٨ — القواعد النحوية",
+   "passage": "«اسْتَيْقَظَ الْفَلَّاحُ نَشِيطًا. فَأَمْسَكَ بِالْفَأْسِ لِيَمْهَدَ الْأَرْضَ، ثُمَّ اتَّجَهَ إِلَى حَقْلِ الْقَمْحِ مُسْتَخْدِمًا الْمِنْجَلَ فِي عَمَلِهِ، وَبَعْدَ انْتِهَاءِ يَوْمِهِ، عَادَ إِلَى بَيْتِهِ لِيَتَنَاوَلَ طَعَامًا طَازَجًا حَفِظَتْهُ لَهُ زَوْجَتُهُ فِي الثَّلَّاجَةِ. ثُمَّ جَلَسَ يَتَابِعُ الْأَخْبَارَ عَبْرَ شَاشَةِ الْحَاسُوبِ.»",
    "prompt": "إعراب كلمة «نشيطًا» في الفقرة:",
    "options": [
     "ظرف زمان منصوب، وعلامة نصبه الفتحة",
@@ -4230,14 +4221,14 @@
    "printedPage": 32,
    "pageVerified": true,
    "generated": true,
-   "needs_human_review": false,
-   "hidden": true
+   "needs_human_review": false
   },
   {
    "id": "g|prep-3|arabic|ext-emtehan-t1|e08#18",
    "lessonId": "g|prep-3|arabic|ext-emtehan-t1|e08",
    "format": "mcq",
    "section": "امتحان ٨ — القواعد النحوية",
+   "passage": "«اسْتَيْقَظَ الْفَلَّاحُ نَشِيطًا. فَأَمْسَكَ بِالْفَأْسِ لِيَمْهَدَ الْأَرْضَ، ثُمَّ اتَّجَهَ إِلَى حَقْلِ الْقَمْحِ مُسْتَخْدِمًا الْمِنْجَلَ فِي عَمَلِهِ، وَبَعْدَ انْتِهَاءِ يَوْمِهِ، عَادَ إِلَى بَيْتِهِ لِيَتَنَاوَلَ طَعَامًا طَازَجًا حَفِظَتْهُ لَهُ زَوْجَتُهُ فِي الثَّلَّاجَةِ. ثُمَّ جَلَسَ يَتَابِعُ الْأَخْبَارَ عَبْرَ شَاشَةِ الْحَاسُوبِ.»",
    "prompt": "إعراب كلمة «طازجًا» في الفقرة:",
    "options": [
     "نعت منصوب، وعلامة نصبه الفتحة",
@@ -4254,14 +4245,14 @@
    "printedPage": 32,
    "pageVerified": true,
    "generated": true,
-   "needs_human_review": false,
-   "hidden": true
+   "needs_human_review": false
   },
   {
    "id": "g|prep-3|arabic|ext-emtehan-t1|e08#19",
    "lessonId": "g|prep-3|arabic|ext-emtehan-t1|e08",
    "format": "open",
    "section": "امتحان ٨ — القواعد النحوية",
+   "passage": "«اسْتَيْقَظَ الْفَلَّاحُ نَشِيطًا. فَأَمْسَكَ بِالْفَأْسِ لِيَمْهَدَ الْأَرْضَ، ثُمَّ اتَّجَهَ إِلَى حَقْلِ الْقَمْحِ مُسْتَخْدِمًا الْمِنْجَلَ فِي عَمَلِهِ، وَبَعْدَ انْتِهَاءِ يَوْمِهِ، عَادَ إِلَى بَيْتِهِ لِيَتَنَاوَلَ طَعَامًا طَازَجًا حَفِظَتْهُ لَهُ زَوْجَتُهُ فِي الثَّلَّاجَةِ. ثُمَّ جَلَسَ يَتَابِعُ الْأَخْبَارَ عَبْرَ شَاشَةِ الْحَاسُوبِ.»",
    "prompt": "استخرج من الفقرة اسم آلة على وزن «حديث»، وآخر على وزن «قديم».",
    "answer": "الحاسوب - المنجل.",
    "answerSource": "printed",
@@ -4273,14 +4264,14 @@
    "pageVerified": true,
    "generated": true,
    "needs_human_review": false,
-   "answerNote": "الطبعة تطبع الوزنين بكلمتين لا تصلحان وزنًا («حديث» و«قديم»)، والمراد وزنًا اسم الآلة: «فاعول» (الحاسوب) و«مِفْعَل» (المنجل)، وهو ما يطابقه مفتاح الكتاب. السؤال قابل للإجابة، فبقي كما طُبع مع هذه الملاحظة.",
-   "hidden": true
+   "answerNote": "الطبعة تطبع الوزنين بكلمتين لا تصلحان وزنًا («حديث» و«قديم»)، والمراد وزنًا اسم الآلة: «فاعول» (الحاسوب) و«مِفْعَل» (المنجل)، وهو ما يطابقه مفتاح الكتاب. السؤال قابل للإجابة، فبقي كما طُبع مع هذه الملاحظة."
   },
   {
    "id": "g|prep-3|arabic|ext-emtehan-t1|e08#20",
    "lessonId": "g|prep-3|arabic|ext-emtehan-t1|e08",
    "format": "open",
    "section": "امتحان ٨ — القواعد النحوية",
+   "passage": "«اسْتَيْقَظَ الْفَلَّاحُ نَشِيطًا. فَأَمْسَكَ بِالْفَأْسِ لِيَمْهَدَ الْأَرْضَ، ثُمَّ اتَّجَهَ إِلَى حَقْلِ الْقَمْحِ مُسْتَخْدِمًا الْمِنْجَلَ فِي عَمَلِهِ، وَبَعْدَ انْتِهَاءِ يَوْمِهِ، عَادَ إِلَى بَيْتِهِ لِيَتَنَاوَلَ طَعَامًا طَازَجًا حَفِظَتْهُ لَهُ زَوْجَتُهُ فِي الثَّلَّاجَةِ. ثُمَّ جَلَسَ يَتَابِعُ الْأَخْبَارَ عَبْرَ شَاشَةِ الْحَاسُوبِ.»",
    "prompt": "استخرج اسم فاعل غير ثلاثي، واذكر فعله.",
    "answer": "مستخدمًا - استخدم.",
    "answerSource": "printed",
@@ -4298,6 +4289,7 @@
    "lessonId": "g|prep-3|arabic|ext-emtehan-t1|e08",
    "format": "open",
    "section": "امتحان ٨ — القواعد النحوية",
+   "passage": "«اسْتَيْقَظَ الْفَلَّاحُ نَشِيطًا. فَأَمْسَكَ بِالْفَأْسِ لِيَمْهَدَ الْأَرْضَ، ثُمَّ اتَّجَهَ إِلَى حَقْلِ الْقَمْحِ مُسْتَخْدِمًا الْمِنْجَلَ فِي عَمَلِهِ، وَبَعْدَ انْتِهَاءِ يَوْمِهِ، عَادَ إِلَى بَيْتِهِ لِيَتَنَاوَلَ طَعَامًا طَازَجًا حَفِظَتْهُ لَهُ زَوْجَتُهُ فِي الثَّلَّاجَةِ. ثُمَّ جَلَسَ يَتَابِعُ الْأَخْبَارَ عَبْرَ شَاشَةِ الْحَاسُوبِ.»",
    "prompt": "أكمل الجملة التالية بصيغة مبالغة من الفعل «بنى»: «المؤمن ............... في الخير، لا هَدَّام».",
    "answer": "بنَّاء.",
    "answerSource": "printed",
@@ -4315,6 +4307,7 @@
    "lessonId": "g|prep-3|arabic|ext-emtehan-t1|e08",
    "format": "open",
    "section": "امتحان ٨ — القواعد النحوية",
+   "passage": "«اسْتَيْقَظَ الْفَلَّاحُ نَشِيطًا. فَأَمْسَكَ بِالْفَأْسِ لِيَمْهَدَ الْأَرْضَ، ثُمَّ اتَّجَهَ إِلَى حَقْلِ الْقَمْحِ مُسْتَخْدِمًا الْمِنْجَلَ فِي عَمَلِهِ، وَبَعْدَ انْتِهَاءِ يَوْمِهِ، عَادَ إِلَى بَيْتِهِ لِيَتَنَاوَلَ طَعَامًا طَازَجًا حَفِظَتْهُ لَهُ زَوْجَتُهُ فِي الثَّلَّاجَةِ. ثُمَّ جَلَسَ يَتَابِعُ الْأَخْبَارَ عَبْرَ شَاشَةِ الْحَاسُوبِ.»",
    "prompt": "مثّل لاسم مفعول في جملة مفيدة، واذكر فعله.",
    "answer": "الخير محمودة عواقبه - حُمِدَ.",
    "answerSource": "printed",
