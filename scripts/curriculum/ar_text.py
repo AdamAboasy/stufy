@@ -14,8 +14,12 @@ LIGATURES = [('األ', 'الأ'), ('اإل', 'الإ'), ('اآل', 'الآ'), (
 # words: تعالى would become تعإلى, والى would become وإلى.
 EXACT = {'فى': 'في', 'الى': 'إلى', 'ىف': 'في', 'ىفى': 'في'}
 
+# «العالق» used to sit at the head of this list, rewritten to «العلاق». It is a
+# real word: «الجسيمات العالقة» is correct Arabic, and the rule turned it into
+# «الجسيمات العلاقة» — a wrong sentence in a right question. A rule may only
+# rewrite a form that cannot be a correct word, so it is gone.
 WORDS = [
-    ('العالق', 'العلاق'), ('الذى', 'الذي'), ('التى', 'التي'),
+    ('الذى', 'الذي'), ('التى', 'التي'),
     ('اللذى', 'اللذي'), ('اللتى', 'اللتي'),
     ('مجاالت', 'مجالات'), ('الحاالت', 'الحالات'), ('حاالت', 'حالات'),
     ('مالحظ', 'ملاحظ'), ('خالل', 'خلال'), ('الاختالف', 'الاختلاف'),
@@ -40,7 +44,10 @@ _SUBSCRIPTS = ('\u2080\u2081\u2082\u2083\u2084\u2085\u2086\u2087\u2088\u2089'
 _MODIFIER_LETTERS = ''.join(chr(c) for c in range(0x1D2C, 0x1D6B))
 _SPACING_MODIFIERS = ''.join(chr(c) for c in range(0x02B0, 0x02BD))
 _MATH_SYMBOLS = '\u2102\u211d'
-_PARKED = _SUPERSCRIPTS + _SUBSCRIPTS + _MODIFIER_LETTERS + _SPACING_MODIFIERS + _MATH_SYMBOLS
+# Printed fractions fold the same way: ½ becomes 1⁄2 with a fraction slash, and
+# a chemistry answer written SO₂ + ½O₂ stops reading as the book wrote it.
+_FRACTIONS = ('\u00bc\u00bd\u00be' + ''.join(chr(c) for c in range(0x2150, 0x2160)) + '\u2189')
+_PARKED = _SUPERSCRIPTS + _SUBSCRIPTS + _MODIFIER_LETTERS + _SPACING_MODIFIERS + _MATH_SYMBOLS + _FRACTIONS
 _PARK_BASE = 0xE000
 
 
