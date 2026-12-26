@@ -60,16 +60,18 @@ test('الأسئلة الخمسة اللي فقرتها ناقصة معلّمة 
       }
     }
   }
-  assert.deepEqual(
-    hidden.map(q => q.id).sort(),
-    [
-      'g|prep-1|arabic|any|18#3',
-      'g|prep-1|arabic|any|2#19',
-      'g|prep-1|arabic|any|2#20',
-      'g|prep-1|arabic|any|8#35',
-      'g|sec-3|arabic|ext-kyan-balagha|u3-l1|0#7'
-    ]
-  );
+  // الخمسة الأصلية لازم يفضلوا مخفيين. المخفي بقى أكبر من كده: كل سؤال بيشاور
+  // على نص معروض ومش معاه نص بيتخفي (شوف tests/passageReference.test.ts).
+  const hiddenIds = new Set(hidden.map(q => q.id));
+  for (const id of [
+    'g|prep-1|arabic|any|18#3',
+    'g|prep-1|arabic|any|2#19',
+    'g|prep-1|arabic|any|2#20',
+    'g|prep-1|arabic|any|8#35',
+    'g|sec-3|arabic|ext-kyan-balagha|u3-l1|0#7'
+  ]) {
+    assert.ok(hiddenIds.has(id), `السؤال ${id} لازم يفضل مخفي`);
+  }
   const manifest = JSON.parse(readFileSync(join(DIR, 'manifest.json'), 'utf8')) as Manifest;
   const manifestTotal = manifest.banks.reduce((n, bank) => n + bank.questions, 0);
   assert.equal(manifestTotal, served, 'المانيفست لازم يعدّ الأسئلة اللي بتتقدم بس');
