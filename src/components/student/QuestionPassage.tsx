@@ -21,31 +21,37 @@ export function QuestionPassage({
   const [open, setOpen] = useState(false);
   const text = (passage || '').trim();
   if (!text) return null;
+  // مقفولة: شريط رفيع بس، من غير كارت فاضي حواليه
+  if (!open) {
+    return (
+      <button
+        type="button"
+        onClick={() => setOpen(true)}
+        aria-expanded={false}
+        className="flex min-h-[36px] w-full items-center gap-1.5 rounded-lg border border-dashed border-slate-300 bg-slate-50 px-2.5 py-1 text-start text-[11px] font-bold text-brand-blue-dark"
+      >
+        <BookOpen className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+        {isArabic ? 'أظهر الفقرة' : 'Show passage'}
+      </button>
+    );
+  }
   return (
     <div className="rounded-lg border border-slate-200 bg-slate-50 p-2.5">
       <button
         type="button"
-        onClick={() => setOpen(value => !value)}
-        aria-expanded={open}
-        className="flex min-h-[36px] w-full items-center gap-1.5 text-start text-[11px] font-bold text-brand-blue-dark"
+        onClick={() => setOpen(false)}
+        aria-expanded
+        className="flex min-h-[28px] w-full items-center gap-1.5 text-start text-[11px] font-bold text-brand-blue-dark"
       >
         <BookOpen className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-        {open
-          ? isArabic
-            ? 'إخفاء الفقرة'
-            : 'Hide passage'
-          : isArabic
-            ? 'أظهر الفقرة'
-            : 'Show passage'}
+        {isArabic ? 'إخفاء الفقرة' : 'Hide passage'}
       </button>
-      {open && (
-        <p
-          className="mt-1 whitespace-pre-line text-xs leading-loose text-slate-700"
-          {...dirProps(text)}
-        >
-          {text}
-        </p>
-      )}
+      <p
+        className="mt-1 whitespace-pre-line text-xs leading-loose text-slate-700"
+        {...dirProps(text)}
+      >
+        {text}
+      </p>
     </div>
   );
 }
