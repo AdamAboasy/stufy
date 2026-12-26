@@ -11,6 +11,7 @@ import json, re
 import os
 import re
 import sys
+from passage_rule import offenders_in_bank  # noqa: E402  (القاعدة المشتركة)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -257,6 +258,11 @@ def check(path):
             if len(group) > 1 and bank['bookKey'] not in ALLOWED_OPTION_COLLAPSE and question.get('id') not in ALLOWED_COLLAPSE_Q:
                 problems.append('two options collapse to the same text after normalisation: %s (%s)'
                                 % (question.get('id'), ' / '.join(map(str, group))))
+
+    # نفس قاعدة tests/passageReference.test.ts، من نفس الملف المشترك:
+    # سؤال ظاهر بيشاور على نص مش معاه لازم يتخفي أو يتاخد النص معاه.
+    for qid in offenders_in_bank(bank):
+        problems.append('question points at a text it does not carry (no passage, not hidden): %s' % qid)
 
     ids = {}
     for question in bank['questions']:
