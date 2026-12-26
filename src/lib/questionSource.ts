@@ -143,3 +143,60 @@ export const sourceChoiceLabel = (choice: SourceChoice, isArabic: boolean): stri
   if (choice === 'generated') return isArabic ? 'مولدة' : 'Generated';
   return isArabic ? 'الكل' : 'All';
 };
+
+/* ------------------------------------------------------------------ */
+/*  حفظ اختيار المصدر                                                  */
+/* ------------------------------------------------------------------ */
+
+/** مفتاح التخزين، على نفس نمط باقي مفاتيح `ssp.*` */
+export const SOURCE_CHOICE_KEY = 'ssp.sourceChoice';
+
+const SOURCE_CHOICES_ALL: SourceChoice[] = ['all', 'ministry', 'external', 'generated'];
+
+export const isSourceChoice = (value: unknown): value is SourceChoice =>
+  typeof value === 'string' && (SOURCE_CHOICES_ALL as string[]).includes(value);
+
+/** أقل حاجة محتاجينها من التخزين، عشان الاختبار يشتغل من غير متصفح */
+export interface SourceChoiceStorage {
+  getItem(key: string): string | null;
+  setItem(key: string, value: string): void;
+}
+
+const defaultStorage = (): SourceChoiceStorage | null => {
+  try {
+    if (typeof window === 'undefined' || !window.localStorage) return null;
+    return window.localStorage;
+  } catch {
+    // التخزين مقفول (وضع خاص أو إعدادات المتصفح): الشاشة تشتغل من غير حفظ
+    return null;
+  }
+};
+
+/**
+ * الاختيار اللي الطالب سابه آخر مرة. القيمة الغلط أو الغايبة بترجع «الكل»،
+ * فمفيش حالة الشاشة تفضل على اختيار مش موجود.
+ */
+export const readSourceChoice = (storage?: SourceChoiceStorage | null): SourceChoice => {
+  const store = storage === undefined ? defaultStorage() : storage;
+  if (!store) return 'all';
+  try {
+    const raw = store.getItem(SOURCE_CHOICE_KEY);
+    return isSourceChoice(raw) ? raw : 'all';
+  } catch {
+    return 'all';
+  }
+};
+
+/** حفظ اختيار الطالب. الفشل ما بيكسرش الشاشة */
+export const writeSourceChoice = (
+  choice: SourceChoice,
+  storage?: SourceChoiceStorage | null
+): void => {
+  const store = storage === undefined ? defaultStorage() : storage;
+  if (!store) return;
+  try {
+    store.setItem(SOURCE_CHOICE_KEY, choice);
+  } catch {
+    /* التخزين مقفول: الاختيار بيفضل في الذاكرة بس */
+  }
+};
