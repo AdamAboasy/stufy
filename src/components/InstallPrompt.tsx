@@ -31,6 +31,18 @@ const isStandalone = (): boolean => {
 };
 
 /**
+ * آيفون/آيباد: مفيش `beforeinstallprompt` في سفاري، فالتثبيت بيتم من زرار
+ * المشاركة ← «إضافة إلى الشاشة الرئيسية». بنشرحها خطوتين بدل ما الزرار ما يظهرش
+ * خالص. الآيباد الجديد بيعرّف نفسه Macintosh، والفريق بيميّزه بلمس متعدد.
+ */
+const isIosDevice = (): boolean => {
+  if (typeof navigator === 'undefined') return false;
+  const ua = navigator.userAgent || '';
+  if (/iPhone|iPad|iPod/i.test(ua)) return true;
+  return /Macintosh/i.test(ua) && (navigator.maxTouchPoints ?? 0) > 1;
+};
+
+/**
  * زر «ثبّت التطبيق» — بيظهر بس لما المتصفح يسمح بالتثبيت فعلاً،
  * ومش بيرجع يزنّ على الطالب لو قفله: أسبوع كامل قبل ما يظهر تاني.
  */
@@ -45,6 +57,10 @@ export const InstallPrompt: React.FC<{ isArabic: boolean }> = ({ isArabic: initi
     return () => observer.disconnect();
   }, []);
   const [deferred, setDeferred] = useState<BeforeInstallPromptEvent | null>(null);
+  // آيفون: مفيش حدث تثبيت، فالزرار بيفتح خطوتين مكتوبين
+  const [ios, setIos] = useState(false);
+  const [iosSteps, setIosSteps] = useState(false);
+  useEffect(() => setIos(isIosDevice()), []);
   const [dismissedAt, setDismissedAt] = useState<number | null>(readDismissedAt);
   // شريط التثبيت بيقعد في آخر الشاشة، وزرار «استكمال» في المعالج بيقع تحته بالظبط
   const [wizardOpen, setWizardOpen] = useState(isWizardOpen());
@@ -69,14 +85,16 @@ export const InstallPrompt: React.FC<{ isArabic: boolean }> = ({ isArabic: initi
 
   const visible = shouldShowInstall({
     hasPrompt: !!deferred,
+    iosSafari: ios,
     standalone: isStandalone(),
     wizardOpen,
     dismissedAt,
     now: Date.now()
   });
-  if (!visible || !deferred) return null;
+  if (!visible) return null;
 
   const install = async () => {
+    if (!deferred) return;
     // prompt() بيرمي لو الحدث اتستخدم قبل كده: ما نسيبش الزرار ميت
     await deferred.prompt().catch(() => undefined);
     const choice = await deferred.userChoice.catch(() => null);
@@ -98,15 +116,19 @@ export const InstallPrompt: React.FC<{ isArabic: boolean }> = ({ isArabic: initi
     <div className="layer-banner mx-auto mb-20 md:mb-3 w-[calc(100%-1.5rem)] max-w-md flex items-center gap-3 rounded-2xl border border-slate-300 bg-slate-50/95 px-4 py-3 shadow-sm lg:hidden">
       <Download aria-hidden="true" className="w-5 h-5 text-brand-blue-dark shrink-0" />
       <span className="text-xs font-semibold text-slate-700 leading-relaxed">
-        {isArabic
-          ? 'ثبّت SSP على موبايلك، وخطة النهاردة تفتح بسرعة حتى لو النت ضعيف. وبعد التثبيت، الضغط المطوّل على الأيقونة قد يعرض اختصارات للنهاردة والتركيز والخطة والأسئلة.'
-          : 'Install SSP on your phone so today’s plan opens fast, even on a weak connection. After installing, long-pressing the icon may offer shortcuts to Today, Focus, Plan and Questions.'}
+        {iosSteps
+          ? isArabic
+            ? 'دوس زرار المشاركة (المربع اللي فوقه سهم) تحت في سفاري، وبعدين «إضافة إلى الشاشة الرئيسية».'
+            : 'Tap the Share button (square with an arrow) at the bottom of Safari, then “Add to Home Screen”.'
+          : isArabic
+            ? 'ثبّت SSP على موبايلك، وخطة النهاردة تفتح بسرعة حتى لو النت ضعيف.'
+            : 'Install SSP on your phone so today’s plan opens fast, even on a weak connection.'}
       </span>
       <button
-        onClick={install}
+        onClick={deferred ? install : () => setIosSteps(step => !step)}
         className="min-h-[44px] shrink-0 rounded-xl bg-brand-blue px-3 py-1.5 text-xs font-bold text-white hover:bg-brand-blue-dark"
       >
-        {isArabic ? 'تثبيت' : 'Install'}
+        {isArabic ? 'ثبّت التطبيق' : 'Install app'}
       </button>
       <button
         onClick={dismiss}

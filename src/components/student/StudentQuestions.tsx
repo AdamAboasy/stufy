@@ -18,9 +18,10 @@ import { dirProps } from '../../lib/bidi';
 import { useModalEscape } from '../../lib/useModalEscape';
 import { useDialogFocus } from '../../lib/useDialogFocus';
 import { effectivePlan, isUnlimited, planDisplayName, planLimits } from '../../lib/plans';
-import { examAllowance, limitNotice, questionAllowance, questionsAr, withExam, withQuestions, type UsageCounters } from '../../lib/tierGates';
+import { examAllowance, lessonAttemptMode, limitNotice, questionAllowance, questionsAr, withExam, withQuestions, withQuizAttempt, type UsageCounters } from '../../lib/tierGates';
 import { commitUsage, readUsage } from '../../lib/studentUsage';
 import { LessonQuiz, type QuizMode } from './LessonQuiz';
+import { ScopePracticeCard } from './ScopePracticeCard';
 import { LazyCardBoundary, LazyCardFallback } from '../LazyCardFallback';
 // كروت تقيلة في شاشة الأسئلة: chunks لوحدها بعد ما الشاشة ترسم،
 // مش جوّه chunk الأسئلة نفسه. البحث وقائمة الدروس فضلوا ثابتين.
@@ -383,6 +384,7 @@ export const StudentQuestions: React.FC<Props> = ({
       return;
     }
     const exams = examAllowance(limits, current, now);
+    const attemptMode = lessonAttemptMode(exams);
     // الاختبار السريع بعد الجلسة: نفس بوابات الباقة بالظبط، وفوقها سقف ٥ أسئلة
     const sessionCap = opts?.sessionQuiz ? END_OF_SESSION_QUIZ_QUESTIONS : Infinity;
     const sessionNote = opts?.sessionQuiz
@@ -390,16 +392,28 @@ export const StudentQuestions: React.FC<Props> = ({
         ? `اختبار سريع بعد الجلسة: لحد ${END_OF_SESSION_QUIZ_QUESTIONS} أسئلة بس، عشان نعرف فهمت الدرس ولا لسه محتاج شغل.`
         : `Quick end-of-session quiz: up to ${END_OF_SESSION_QUIZ_QUESTIONS} questions, to see whether the lesson landed.`
       : null;
+    // الباقة اللي مفيهاش امتحانات: التدريب مصحّح، فنقولها صراحة بدل رسالة
+    // «من غير امتحانات» اللي بتتكلم عن المراجعة
+    const practiceNote =
+      attemptMode === 'practice'
+        ? isArabic
+          ? 'تدريب الدرس بيتصحح: كل إجابة بتتعرف صح ولا غلط، والغلط بيتحفظ في دفتر الأخطاء. الامتحانات الكاملة في الباقات المدفوعة.'
+          : 'Lesson practice is marked: every answer is checked, and mistakes go to your mistake notebook. Full exams come with the paid plans.'
+        : null;
     setBlocked(null);
     setSessionQuizMiss(null);
     setOpen({
       meta,
       lesson,
       ...(opts?.curriculumLessonId ? { curriculumLessonId: opts.curriculumLessonId } : {}),
-      mode: exams.allowed ? 'exam' : 'review',
+      mode: attemptMode,
       maxQuestions: Math.min(questions.allowed, sessionCap),
       notice:
-        [sessionNote, exams.allowed ? null : limitNotice(plan, exams.reason, isArabic, now)]
+        [
+          sessionNote,
+          practiceNote,
+          attemptMode === 'review' ? limitNotice(plan, exams.reason, isArabic, now) : null
+        ]
           .filter(Boolean)
           .join(' ') || null,
       showPlanCapNote: questions.allowed <= sessionCap
@@ -414,7 +428,21 @@ export const StudentQuestions: React.FC<Props> = ({
     if (!open || !student?.id) return;
     const now = new Date();
     const base = readUsage(student.id, student.usage, now);
-    const next = open.mode === 'exam' ? withExam(withQuestions(base, count, now), now) : withQuestions(base, count, now);
+    const next = withQuizAttempt(base, count, open.mode, now);
+    setUsage(next);
+    if (!readOnly) void commitUsage(student.id, next, now);
+  };
+
+  /**
+   * «تدريب شامل» بدأ: نفس حساب كويز الدرس بالظبط. امتحان واحد على حد
+   * الامتحانات، وأسئلته على حد اليوم. وضع المراجعة (الباقة اللي من غير
+   * امتحانات) بيحسب الأسئلة بس، زي محاكاة الامتحان بالحرف.
+   */
+  const handleScopeBegin = (count: number, mode: 'exam' | 'practice' | 'review') => {
+    if (!student?.id) return;
+    const now = new Date();
+    const base = readUsage(student.id, student.usage, now);
+    const next = withQuizAttempt(base, count, mode, now);
     setUsage(next);
     if (!readOnly) void commitUsage(student.id, next, now);
   };
@@ -906,6 +934,22 @@ export const StudentQuestions: React.FC<Props> = ({
     <div className="space-y-4">
       {mistakeNotebook}
       {flashcards}
+      <ScopePracticeCard
+        isArabic={isArabic}
+        metas={metas}
+        hiddenByLesson={hiddenByLesson}
+        curriculum={curriculum}
+        stageId={stageId}
+        plan={plan}
+        limits={limits}
+        usage={usage}
+        studentId={student?.id}
+        today={today ?? cairoTodayIso()}
+        readOnly={readOnly}
+        onBegin={handleScopeBegin}
+        onFinish={perLesson => onQuizResults?.(perLesson)}
+        onSeePlans={onSeePlans}
+      />
       <React.Suspense
         fallback={
           <LazyCardFallback isArabic={isArabic} labelAr="محاكاة الامتحان" labelEn="the exam simulation" />
@@ -1176,6 +1220,7 @@ export const StudentQuestions: React.FC<Props> = ({
           }
           mode={open.mode}
           maxQuestions={open.maxQuestions}
+          seed={`${student?.id ?? 'guest'}|${today ?? cairoTodayIso()}|${open.lesson.lessonId}`}
           notice={open.notice}
           plan={open.showPlanCapNote ? plan : undefined}
           onServed={handleServed}
