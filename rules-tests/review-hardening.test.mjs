@@ -178,3 +178,68 @@ test('التكرار بيتقفل: نفس الحدث تاني ما بيكتبش'
   await assertSucceeds(setDoc(ref, eventPayload()));
   await assertFails(setDoc(ref, eventPayload()));
 });
+
+/* ------------------------------------------------------------------ */
+/*  ٤) دعوة المدرس: العدّاد بيتقفل على التسجيل الحقيقي                 */
+/* ------------------------------------------------------------------ */
+
+const TEACHER_TOKEN = 'a'.repeat(32);
+
+const teacherInvite = (extra = {}) => ({
+  status: 'pending',
+  uses: 0,
+  createdBy: 'root',
+  createdByName: 'Root',
+  createdAt: iso(Date.now() - DAY),
+  expiresAt: FUTURE,
+  ...extra
+});
+
+const teacherProfile = (uid, extra = {}) => ({
+  uid,
+  email: `${uid}@x.com`,
+  name: 'Teacher',
+  subjects: ['math'],
+  stages: ['sec-3'],
+  status: 'pending',
+  inviteToken: TEACHER_TOKEN,
+  createdAt: iso(Date.now()),
+  updatedAt: iso(Date.now()),
+  ...extra
+});
+
+test('زيادة عدّاد الدعوة من غير ملف مدرس: مرفوضة (مينفعش تحرق عدّاد لينك مفتوح)', async () => {
+  await seed([[`teacherInvites/${TEACHER_TOKEN}`, teacherInvite()]]);
+  const db = as('t5');
+  // تحديث مفرد: عدّاد بس من غير ما يتكتب ملف المدرس
+  await assertFails(updateDoc(doc(db, `teacherInvites/${TEACHER_TOKEN}`), { uses: 1, lastRedeemedAt: iso(Date.now()) }));
+  // حتى بحقول زيادة
+  await assertFails(updateDoc(doc(db, `teacherInvites/${TEACHER_TOKEN}`), { uses: 1, status: 'revoked' }));
+});
+
+test('التسجيل الحقيقي: ملف المدرس + زيادة العدّاد في نفس العملية', async () => {
+  await seed([[`teacherInvites/${TEACHER_TOKEN}`, teacherInvite()]]);
+  const db = as('t5');
+  const batch = writeBatch(db);
+  batch.set(doc(db, 'teachers/t5'), teacherProfile('t5'));
+  batch.update(doc(db, `teacherInvites/${TEACHER_TOKEN}`), { uses: 1, lastRedeemedAt: iso(Date.now()) });
+  await assertSucceeds(batch.commit());
+});
+
+test('التسجيل بحالة «active» مرفوض — التفعيل قرار الإدارة', async () => {
+  await seed([[`teacherInvites/${TEACHER_TOKEN}`, teacherInvite()]]);
+  const db = as('t5');
+  const batch = writeBatch(db);
+  batch.set(doc(db, 'teachers/t5'), teacherProfile('t5', { status: 'active' }));
+  batch.update(doc(db, `teacherInvites/${TEACHER_TOKEN}`), { uses: 1, lastRedeemedAt: iso(Date.now()) });
+  await assertFails(batch.commit());
+});
+
+test('التسجيل بدعوة تانية (توكن مش موجود) مرفوض', async () => {
+  await seed([[`teacherInvites/${TEACHER_TOKEN}`, teacherInvite()]]);
+  const db = as('t5');
+  const batch = writeBatch(db);
+  batch.set(doc(db, 'teachers/t5'), teacherProfile('t5', { inviteToken: 'b'.repeat(32) }));
+  batch.update(doc(db, `teacherInvites/${TEACHER_TOKEN}`), { uses: 1, lastRedeemedAt: iso(Date.now()) });
+  await assertFails(batch.commit());
+});

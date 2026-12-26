@@ -711,13 +711,17 @@ service cloud.firestore {
       allow read: if isSuperAdmin()
                   || (signedIn() && resource.data.status == 'pending');
       allow create, delete: if isSuperAdmin();
+      // زيادة عدّاد الاستخدام مسموحة بس لو في نفس العملية اتكتب **ملف المدرس
+      // نفسه** بنفس التوكن. كده محدش يقدر يحرق عدّاد لينك مفتوح أو يوجّه حد
+      // على دعوة مدسوسة من غير ما يسجّل فعلاً (اللي بيسجّل هو اللي بيكمّل).
       allow update: if isSuperAdmin()
                     || (signedIn()
                         && resource.data.status == 'pending'
                         && inviteNotExpired(resource.data)
                         && request.resource.data.status == 'pending'
                         && request.resource.data.uses == resource.data.get('uses', 0) + 1
-                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['uses', 'lastRedeemedAt']));
+                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['uses', 'lastRedeemedAt'])
+                        && getAfter(/databases/$(database)/documents/teachers/$(request.auth.uid)).data.inviteToken == token);
     }
 
     // ---- Question reviews (مراجعة المدرسين والإدارة) ----

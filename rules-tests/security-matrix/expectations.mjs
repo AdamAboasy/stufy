@@ -228,7 +228,7 @@ const deviceTarget = (studentId, deviceId, owners, exists) => ({
     { name: 'update:token', payload: { token: 'stolen' }, allow: NOBODY, why: 'allow update: if false — حتى السوبر أدمن' }
   ] : [],
   creates: exists ? [] : [
-    { name: 'create:device', payload: { id: deviceId, token: 'tok-new' }, allow: owners, why: 'isSelf(studentId) بس — المسار بيحدد صاحب الجهاز' }
+    { name: 'create:device', payload: { token: 'tok-new', platform: 'web', createdAt: 'SERVER' }, allow: owners, why: 'isSelf(studentId) بس — المسار بيحدد صاحب الجهاز' }
   ]
 });
 
@@ -349,22 +349,27 @@ export const QUESTION_TARGETS = [
 // أحداث القمع (events)
 // ------------------------------------------------------------------
 const eventPayload = (extra = {}) => ({ event: 'entry_view', anonId: 'anon-1', day: '2026-12-20', params: {}, at: 'SERVER', ...extra });
+// القاعدة بقت بتقفل مفتاح المستند على (المعرّف المجهول + الحدث + اليوم)،
+// فكل حالة لازم تكتب في المسار المطابق بالظبط — من غير كده الكتابة مرفوضة
+// مش لأن المحتوى غلط.
+const eventDocId = (p = {}) => `events/${p.anonId || 'anon-1'}_${p.event || 'entry_view'}_${p.day || '2026-12-20'}`;
 export const EVENT_TARGETS = [
   { id: 'events/e1', path: 'events/e1', group: 'events', owners: [], get: ADMINS, delete: SUPER,
     updates: [{ name: 'update:event', payload: { event: 'signup_start' }, allow: NOBODY, why: 'allow update: if false' }] },
-  { id: 'events/new1', path: 'events/e-new-1', group: 'events', owners: [], get: NOBODY, creates: [
-    { name: 'create:valid-anon', payload: eventPayload(), allow: IDS, why: 'قمة الفانل بتتكتب من غير تسجيل دخول' },
-    { name: 'create:unknown-event', payload: eventPayload({ event: 'admin_login' }), allow: NOBODY, why: 'اسم حدث مش في القايمة' },
-    { name: 'create:extra-key', payload: eventPayload({ uid: 'free1' }), allow: NOBODY, why: 'مفاتيح زيادة (مفيش استثناء أدمن على شكل الحدث)' },
-    { name: 'create:anonId-41', payload: eventPayload({ anonId: 'x'.repeat(41) }), allow: NOBODY, why: 'anonId أطول من ٤٠' },
-    { name: 'create:day-short', payload: eventPayload({ day: '2026-12-2' }), allow: NOBODY, why: 'day لازم ١٠ حروف' },
-    { name: 'create:at-fixed', payload: eventPayload({ at: '2026-12-20T00:00:00.000Z' }), allow: NOBODY, why: 'at لازم request.time' },
-    { name: 'create:no-params', payload: { event: 'signup_step', anonId: 'anon-1', day: '2026-12-20', at: 'SERVER' }, allow: IDS, why: 'params مش إلزامي' },
-    { name: 'create:anonId-number', payload: eventPayload({ anonId: 123 }), allow: NOBODY, why: 'anonId لازم string' }
+  { id: 'events/new1', path: eventDocId(), group: 'events', owners: [], get: NOBODY, creates: [
+    { name: 'create:valid-anon', path: eventDocId(), payload: eventPayload(), allow: IDS, why: 'قمة الفانل بتتكتب من غير تسجيل دخول' },
+    { name: 'create:unknown-event', path: eventDocId({ event: 'admin_login' }), payload: eventPayload({ event: 'admin_login' }), allow: NOBODY, why: 'اسم حدث مش في القايمة' },
+    { name: 'create:extra-key', path: eventDocId(), payload: eventPayload({ uid: 'free1' }), allow: NOBODY, why: 'مفاتيح زيادة (مفيش استثناء أدمن على شكل الحدث)' },
+    { name: 'create:anonId-41', path: eventDocId({ anonId: 'x'.repeat(41) }), payload: eventPayload({ anonId: 'x'.repeat(41) }), allow: NOBODY, why: 'anonId أطول من ٤٠' },
+    { name: 'create:day-short', path: eventDocId({ day: '2026-12-2' }), payload: eventPayload({ day: '2026-12-2' }), allow: NOBODY, why: 'day لازم ١٠ حروف' },
+    { name: 'create:at-fixed', path: eventDocId(), payload: eventPayload({ at: '2026-12-20T00:00:00.000Z' }), allow: NOBODY, why: 'at لازم request.time' },
+    { name: 'create:no-params', path: eventDocId({ event: 'signup_step' }), payload: { event: 'signup_step', anonId: 'anon-1', day: '2026-12-20', at: 'SERVER' }, allow: NOBODY, why: 'params لازم خريطة (حتى لو فاضية)' },
+    { name: 'create:anonId-number', path: eventDocId(), payload: eventPayload({ anonId: 123 }), allow: NOBODY, why: 'anonId لازم string' },
+    { name: 'create:id-mismatch', path: eventDocId(), payload: eventPayload({ event: 'signup_start' }), allow: NOBODY, why: 'مفتاح المستند لازم يطابق (المعرّف + الحدث + اليوم)' }
   ] },
-  { id: 'events/new2', path: 'events/e-new-2', group: 'events', owners: [], get: NOBODY, creates: [
-    { name: 'create:valid-admin', payload: eventPayload({ event: 'plans_opened' }), allow: IDS, why: 'أدمن بيكتب حدث' },
-    { name: 'create:empty', payload: {}, allow: NOBODY, why: 'حدث فاضي' }
+  { id: 'events/new2', path: eventDocId({ event: 'plans_opened' }), group: 'events', owners: [], get: NOBODY, creates: [
+    { name: 'create:valid-admin', path: eventDocId({ event: 'plans_opened' }), payload: eventPayload({ event: 'plans_opened' }), allow: IDS, why: 'أدمن بيكتب حدث' },
+    { name: 'create:empty', path: eventDocId(), payload: {}, allow: NOBODY, why: 'حدث فاضي' }
   ] }
 ];
 
@@ -428,8 +433,10 @@ const parentInviteTarget = (path, extra) => ({
       allow: [...ADMINS, ...(extra.redeemer ? [extra.redeemer] : [])], why: 'إيميل الحساب = إيميل الدعوة + الدعوة سارية' },
     { name: 'revoke:student', payload: { status: 'revoked' }, allow: [...ADMINS, ...(extra.revoker ? [extra.revoker] : [])], why: 'الطالب صاحب الدعوة بيلغيها' },
     { name: 'redeem:change-email', payload: (a) => ({ status: 'redeemed', redeemedByUid: a.uid, email: 'hijack@x.com' }), allow: ADMINS, why: 'إيميل الدعوة مقفول' },
-    { name: 'redeem:add-student', payload: (a) => ({ status: 'redeemed', redeemedByUid: a.uid, studentIds: ['elite2'] }), allow: [...ADMINS, ...(extra.redeemer ? [extra.redeemer] : [])], why: 'فرع ولي الأمر مش بيقفل مفاتيح زيادة على الدعوة' },
-    { name: 'redeem:extra-key', payload: (a) => ({ status: 'redeemed', redeemedByUid: a.uid, plan: 'Elite' }), allow: [...ADMINS, ...(extra.redeemer ? [extra.redeemer] : [])], why: 'مفاتيح زيادة في الدعوة' }
+    // فرع ولي الأمر مسموحله التفعيل بس بالحقول التلاتة بس (الحالة ومَن استخدمها
+    // ووقتها) — أي حقل زيادة (زي studentIds أو plan) مرفوض.
+    { name: 'redeem:add-student', payload: (a) => ({ status: 'redeemed', redeemedByUid: a.uid, studentIds: ['elite2'] }), allow: ADMINS, why: 'فرع ولي الأمر مقفول على حقول التفعيل بس — الإضافة مرفوضة' },
+    { name: 'redeem:extra-key', payload: (a) => ({ status: 'redeemed', redeemedByUid: a.uid, plan: 'Elite' }), allow: ADMINS, why: 'مفاتيح زيادة في الدعوة — مرفوضة لغير الأدمن' }
   ]
 });
 export const PARENT_INVITE_TARGETS = [
@@ -531,20 +538,31 @@ const teacherTarget = (uid, owners, subjects, status = 'active') => ({
     { name: 'update:name+subjects', payload: { name: 'X', subjects: ['math', 'physics', 'chemistry'] }, allow: SUPER, why: 'حقل مسموح مع حقل ممنوع' }
   ]
 });
-const teacherCreates = () => [
-  { name: 'create:self-valid', payload: (a) => ({ uid: a.uid, email: a.email || `${a.uid}@x.com`, name: 'T', subjects: ['math'], status: 'active', inviteToken: 'e1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6' }),
-    allow: NOBODY, why: 'الدعوة لازم تتعلم redeemed في نفس العملية ⇒ كتابة مفردة مرفوضة' },
-  { name: 'create:status-pending', payload: (a) => ({ uid: a.uid, email: a.email || `${a.uid}@x.com`, name: 'T', subjects: ['math'], status: 'pending', inviteToken: 'e1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6' }),
-    allow: NOBODY, why: 'الحالة لازم active' },
-  { name: 'create:no-subjects', payload: (a) => ({ uid: a.uid, email: a.email || `${a.uid}@x.com`, name: 'T', subjects: [], status: 'active', inviteToken: 'e1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6' }),
-    allow: NOBODY, why: 'مادة واحدة على الأقل' },
-  { name: 'create:seven-subjects', payload: (a) => ({ uid: a.uid, email: a.email || `${a.uid}@x.com`, name: 'T', subjects: ['a','b','c','d','e','f','g'], status: 'active', inviteToken: 'e1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6' }),
-    allow: NOBODY, why: 'أقصى ٦ مواد' },
-  { name: 'create:no-invite', payload: (a) => ({ uid: a.uid, email: a.email || `${a.uid}@x.com`, name: 'T', subjects: ['math'], status: 'active' }),
-    allow: NOBODY, why: 'ملف مدرس من غير دعوة' },
-  { name: 'create:extra-key', payload: (a) => ({ uid: a.uid, email: a.email || `${a.uid}@x.com`, name: 'T', subjects: ['math'], status: 'active', inviteToken: 'e1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6', isAdmin: true }),
-    allow: NOBODY, why: 'مفاتيح زيادة' }
-];
+// المدرس بيكتب ملفه بنفسه مرة واحدة بحالة «مستني موافقة»، وفي نفس العملية
+// لازم يزيد عدّاد استخدام الدعوة (batch) — فأي كتابة مفردة مرفوضة.
+const teacherCreates = () => {
+  const base = (a, over = {}) => ({
+    uid: a.uid, email: a.email || `${a.uid}@x.com`, name: 'T', subjects: ['math'],
+    stages: ['sec-3'], status: 'pending', inviteToken: 'e1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6',
+    createdAt: '2026-12-20T00:00:00.000Z', updatedAt: '2026-12-20T00:00:00.000Z', ...over
+  });
+  return [
+    { name: 'create:self-valid', payload: (a) => base(a),
+      allow: NOBODY, why: 'زيادة عدّاد الدعوة لازم تكون في نفس العملية ⇒ كتابة مفردة مرفوضة' },
+    { name: 'create:status-active', payload: (a) => base(a, { status: 'active' }),
+      allow: NOBODY, why: 'الحالة لازم pending — التفعيل قرار الإدارة' },
+    { name: 'create:no-subjects', payload: (a) => base(a, { subjects: [] }),
+      allow: NOBODY, why: 'مادة واحدة على الأقل' },
+    { name: 'create:seven-subjects', payload: (a) => base(a, { subjects: ['a','b','c','d','e','f','g'] }),
+      allow: NOBODY, why: 'أقصى ٦ مواد' },
+    { name: 'create:no-stages', payload: (a) => { const d = base(a); delete d.stages; return d; },
+      allow: NOBODY, why: 'مرحلة واحدة على الأقل' },
+    { name: 'create:no-invite', payload: (a) => { const d = base(a); delete d.inviteToken; return d; },
+      allow: NOBODY, why: 'ملف مدرس من غير دعوة' },
+    { name: 'create:extra-key', payload: (a) => base(a, { isAdmin: true }),
+      allow: NOBODY, why: 'مفاتيح زيادة' }
+  ];
+};
 export const TEACHER_TARGETS = [
   teacherTarget('t1', ['teacherMath'], ['math']),
   teacherTarget('t2', ['teacherPhysics'], ['physics']),
@@ -556,16 +574,20 @@ export const TEACHER_TARGETS = [
 
 export const TEACHER_INVITE_TARGETS = [
   { id: 'teacherInvites/VALID', path: 'teacherInvites/e1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6', group: 'teacherInvites', owners: [],
-    get: [...SUPER, 'teacherInvited'], delete: SUPER,
+    // اللينك مفتوح: أي حساب مسجّل يقدر يقرا الدعوة السارية (اللي شايفها هو اللي
+    // معاه التوكن، والتوكن هو سر الدعوة).
+    get: SIGNED, delete: SUPER,
     updates: [
-      { name: 'redeem:valid', payload: (a) => ({ status: 'redeemed', redeemedBy: a.uid, redeemedAt: iso(NOW) }), allow: [...SUPER, 'teacherInvited'], why: 'إيميل المدعو + الدعوة سارية' },
-      { name: 'redeem:extra-key', payload: (a) => ({ status: 'redeemed', redeemedBy: a.uid, redeemedAt: iso(NOW), subjects: ['math'] }), allow: SUPER, why: 'مفاتيح زيادة (السوبر أدمن بيكتب أي حاجة)' },
+      // زيادة عدّاد الاستخدام لازم تكون في نفس عملية كتابة ملف المدرس — فأي
+      // تحديث مفرد مرفوض (وإلا حد يحرق عدّاد لينك مفتوح من غير ما يسجّل).
+      { name: 'use:alone', payload: () => ({ uses: 1, lastRedeemedAt: iso(NOW) }), allow: SUPER, why: 'زيادة العدّاد لازم تكون مع ملف المدرس في نفس العملية' },
+      { name: 'use:extra-key', payload: () => ({ uses: 1, lastRedeemedAt: iso(NOW), subjects: ['math'] }), allow: SUPER, why: 'مفاتيح زيادة (السوبر أدمن بيكتب أي حاجة)' },
       { name: 'revoke', payload: { status: 'revoked' }, allow: SUPER, why: 'المدعو مايلغيش الدعوة' }
     ] },
   { id: 'teacherInvites/EXPIRED', path: 'teacherInvites/f1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6', group: 'teacherInvites', owners: [],
-    get: [...SUPER, 'teacherInviteExpired'], delete: SUPER,
+    get: SIGNED, delete: SUPER,
     updates: [
-      { name: 'redeem:expired', payload: (a) => ({ status: 'redeemed', redeemedBy: a.uid, redeemedAt: iso(NOW) }), allow: SUPER, why: 'دعوة منتهية' }
+      { name: 'use:expired', payload: () => ({ uses: 1, lastRedeemedAt: iso(NOW) }), allow: SUPER, why: 'دعوة منتهية — مفيش تسجيل بيقفل العدّاد' }
     ] },
   { id: 'teacherInvites/NEW#create', path: 'teacherInvites/a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6', group: 'teacherInvites', owners: [],
     creates: [{ name: 'create:invite', payload: { email: 'new@x.com', status: 'pending', createdAt: iso(NOW), expiresAt: iso(NOW + 5 * D) }, allow: SUPER, why: 'الدعوات للسوبر أدمن' }] }
@@ -580,24 +602,24 @@ export const REVIEW_TARGETS = [
     get: SIGNED, delete: SUPER,
     updates: [
       { name: 'update:version+1', payload: (a) => reviewDoc('q1', 'math', { version: 2, teacherUid: a.uid, status: 'edited' }), allow: [...SUPER, 'teacherMath', 'teacherTwo'], why: 'مدرس المادة + نسخة جديدة' },
-      { name: 'update:version+2', payload: (a) => reviewDoc('q1', 'math', { version: 3, teacherUid: a.uid }), allow: SUPER, why: 'نسخة جديدة بخطوة واحدة بس' },
-      { name: 'update:teacherUid-other', payload: (a) => reviewDoc('q1', 'math', { version: 2, teacherUid: 't2' }), allow: SUPER, why: 'المراجعة باسم مدرس تاني' },
-      { name: 'update:subject-changed', payload: (a) => reviewDoc('q1', 'physics', { version: 2, teacherUid: a.uid }), allow: SUPER, why: 'المادة جزء من المسار' },
-      { name: 'update:bad-status', payload: (a) => reviewDoc('q1', 'math', { version: 2, teacherUid: a.uid, status: 'pending' }), allow: SUPER, why: 'حالة مش في القايمة' },
-      { name: 'update:extra-key', payload: (a) => reviewDoc('q1', 'math', { version: 2, teacherUid: a.uid, extra: 1 }), allow: SUPER, why: 'مفاتيح زيادة (السوبر أدمن بيكتب أي حاجة)' }
+      { name: 'update:version+2', payload: (a) => reviewDoc('q1', 'math', { version: 3, teacherUid: a.uid }), allow: NOBODY, why: 'نسخة جديدة بخطوة واحدة بس' },
+      { name: 'update:teacherUid-other', payload: (a) => reviewDoc('q1', 'math', { version: 2, teacherUid: 't2' }), allow: NOBODY, why: 'المراجعة باسم مدرس تاني' },
+      { name: 'update:subject-changed', payload: (a) => reviewDoc('q1', 'physics', { version: 2, teacherUid: a.uid }), allow: NOBODY, why: 'المادة جزء من المسار' },
+      { name: 'update:bad-status', payload: (a) => reviewDoc('q1', 'math', { version: 2, teacherUid: a.uid, status: 'pending' }), allow: NOBODY, why: 'حالة مش في القايمة' },
+      { name: 'update:extra-key', payload: (a) => reviewDoc('q1', 'math', { version: 2, teacherUid: a.uid, extra: 1 }), allow: NOBODY, why: 'مفاتيح زيادة (السوبر أدمن بيكتب أي حاجة)' }
     ] },
   { id: 'questionReviews/math/q2#create', path: 'questionReviews/math/books/b1/items/q2', group: 'questionReviews', owners: [],
     creates: [
       { name: 'create:valid', payload: (a) => reviewDoc('q2', 'math', { teacherUid: a.uid }), allow: [...SUPER, 'teacherMath', 'teacherTwo'], why: 'مدرس المادة، نسخة ١' },
-      { name: 'create:teacherUid-other', payload: () => reviewDoc('q2', 'math', { teacherUid: 't2' }), allow: SUPER, why: 'مراجعة باسم حد تاني' },
-      { name: 'create:version-2', payload: (a) => reviewDoc('q2', 'math', { teacherUid: a.uid, version: 2 }), allow: SUPER, why: 'النسخة الأولى لازم تكون ١' },
-      { name: 'create:subject-mismatch', payload: (a) => reviewDoc('q2', 'physics', { teacherUid: a.uid }), allow: SUPER, why: 'المادة في الحقل لازم تساوي المسار' },
-      { name: 'create:bad-status', payload: (a) => reviewDoc('q2', 'math', { teacherUid: a.uid, status: 'draft' }), allow: SUPER, why: 'حالة مش في القايمة' }
+      { name: 'create:teacherUid-other', payload: () => reviewDoc('q2', 'math', { teacherUid: 't2' }), allow: NOBODY, why: 'مراجعة باسم حد تاني' },
+      { name: 'create:version-2', payload: (a) => reviewDoc('q2', 'math', { teacherUid: a.uid, version: 2 }), allow: NOBODY, why: 'النسخة الأولى لازم تكون ١' },
+      { name: 'create:subject-mismatch', payload: (a) => reviewDoc('q2', 'physics', { teacherUid: a.uid }), allow: NOBODY, why: 'المادة في الحقل لازم تساوي المسار' },
+      { name: 'create:bad-status', payload: (a) => reviewDoc('q2', 'math', { teacherUid: a.uid, status: 'draft' }), allow: NOBODY, why: 'حالة مش في القايمة' }
     ] },
   { id: 'questionReviews/physics/q3#create', path: 'questionReviews/physics/books/b2/items/q3', group: 'questionReviews', owners: [],
     creates: [
       { name: 'create:valid', payload: (a) => ({ ...reviewDoc('q3', 'physics', { teacherUid: a.uid }), bookKey: 'b2' }), allow: [...SUPER, 'teacherPhysics', 'teacherTwo'], why: 'مدرس الفيزياء بيكتب في مادته' },
-      { name: 'create:math-teacher', payload: () => ({ ...reviewDoc('q3', 'physics', { teacherUid: 't1' }), bookKey: 'b2' }), allow: SUPER, why: 'مدرس رياضة مايكتبش فيزياء' }
+      { name: 'create:math-teacher', payload: () => ({ ...reviewDoc('q3', 'physics', { teacherUid: 't1' }), bookKey: 'b2' }), allow: NOBODY, why: 'مدرس رياضة مايكتبش فيزياء' }
     ] }
 ];
 
@@ -606,10 +628,10 @@ export const CHANGE_TARGETS = [
     updates: [{ name: 'update:entry', payload: { action: 'deleted' }, allow: SUPER, why: 'السجل إضافة بس' }] },
   { id: 'questionChanges/new#create', path: 'questionChanges/c-new', group: 'questionChanges', owners: [],
     creates: [
-      { name: 'create:math', payload: (a) => ({ questionId: 'q1', bookKey: 'b1', subject: 'math', action: 'edited', before: {}, after: {}, teacherUid: a.uid, teacherName: 'T', at: iso(NOW) }), allow: [...SUPER, 'teacherMath', 'teacherTwo'], why: 'مدرس المادة بيسجّل تعديله' },
-      { name: 'create:physics', payload: (a) => ({ questionId: 'q3', bookKey: 'b2', subject: 'physics', action: 'edited', before: {}, after: {}, teacherUid: a.uid, teacherName: 'T', at: iso(NOW) }), allow: [...SUPER, 'teacherPhysics', 'teacherTwo'], why: 'مدرس الفيزياء' },
-      { name: 'create:teacherUid-other', payload: () => ({ questionId: 'q1', bookKey: 'b1', subject: 'math', action: 'edited', before: {}, after: {}, teacherUid: 't2', teacherName: 'X', at: iso(NOW) }), allow: SUPER, why: 'تسجيل باسم مدرس تاني' },
-      { name: 'create:extra-key', payload: (a) => ({ questionId: 'q1', bookKey: 'b1', subject: 'math', action: 'edited', before: {}, after: {}, teacherUid: a.uid, teacherName: 'T', at: iso(NOW), admin: true }), allow: SUPER, why: 'مفاتيح زيادة (السوبر أدمن بيكتب أي حاجة)' }
+      { name: 'create:math', payload: (a) => ({ questionId: 'q1', bookKey: 'b1', subject: 'math', action: 'edited', before: {}, after: {}, teacherUid: a.uid, teacherName: 'T', actorRole: a.id === 'superAdmin' ? 'SUPER_ADMIN' : 'TEACHER', at: iso(NOW) }), allow: [...SUPER, 'teacherMath', 'teacherTwo'], why: 'مدرس المادة بيسجّل تعديله' },
+      { name: 'create:physics', payload: (a) => ({ questionId: 'q3', bookKey: 'b2', subject: 'physics', action: 'edited', before: {}, after: {}, teacherUid: a.uid, teacherName: 'T', actorRole: a.id === 'superAdmin' ? 'SUPER_ADMIN' : 'TEACHER', at: iso(NOW) }), allow: [...SUPER, 'teacherPhysics', 'teacherTwo'], why: 'مدرس الفيزياء' },
+      { name: 'create:teacherUid-other', payload: () => ({ questionId: 'q1', bookKey: 'b1', subject: 'math', action: 'edited', before: {}, after: {}, teacherUid: 't2', teacherName: 'X', actorRole: 'TEACHER', at: iso(NOW) }), allow: NOBODY, why: 'تسجيل باسم مدرس تاني' },
+      { name: 'create:extra-key', payload: (a) => ({ questionId: 'q1', bookKey: 'b1', subject: 'math', action: 'edited', before: {}, after: {}, teacherUid: a.uid, teacherName: 'T', actorRole: 'TEACHER', at: iso(NOW), admin: true }), allow: NOBODY, why: 'مفاتيح زيادة (السوبر أدمن بيكتب أي حاجة)' }
     ] }
 ];
 

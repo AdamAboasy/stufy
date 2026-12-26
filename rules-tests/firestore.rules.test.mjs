@@ -543,20 +543,21 @@ test('students read reviews but cannot write them', async () => {
 
 const TOKEN32 = 'a'.repeat(32);
 
+// المدرس بيسجّل نفسه «مستني موافقة» (PR #344) — التفعيل قرار الإدارة.
 const teacherDoc = (over = {}) => ({
   uid: 't3',
   email: 't3@x.com',
   name: 'Teacher Three',
   subjects: ['ict'],
   stages: ['sec-3'],
-  status: 'active',
+  status: 'pending',
   inviteToken: TOKEN32,
   createdAt: '2026-12-20T00:00:00.000Z',
   updatedAt: '2026-12-20T00:00:00.000Z',
   ...over
 });
 
-test('a teacher profile needs a live invite on the same email, redeemed in the same write', async () => {
+test('a teacher profile needs a live invite, and bumps its use count in the same write', async () => {
   await env.withSecurityRulesDisabled(async ctx => {
     await setDoc(doc(ctx.firestore(), `teacherInvites/${TOKEN32}`), {
       email: 't3@x.com',
@@ -568,18 +569,55 @@ test('a teacher profile needs a live invite on the same email, redeemed in the s
     });
   });
 
-  // من غير تعليم الدعوة redeemed في نفس العملية
+  // من غير زيادة عدّاد الاستخدام في نفس العملية
   await assertFails(setDoc(doc(as('t3'), 'teachers/t3'), teacherDoc()));
 
   const db = as('t3');
   const batch = writeBatch(db);
   batch.set(doc(db, 'teachers/t3'), teacherDoc());
   batch.update(doc(db, `teacherInvites/${TOKEN32}`), {
-    status: 'redeemed',
-    redeemedBy: 't3',
-    redeemedAt: '2026-12-20T00:00:00.000Z'
+    uses: 1,
+    lastRedeemedAt: '2026-12-20T00:00:00.000Z'
   });
   await assertSucceeds(batch.commit());
+});
+
+test('an invite bound to an email is still only usable by that email', async () => {
+  await env.withSecurityRulesDisabled(async ctx => {
+    await setDoc(doc(ctx.firestore(), `teacherInvites/${TOKEN32}`), {
+      email: 't3@x.com',
+      status: 'pending',
+      createdBy: 'root',
+      createdByName: 'Root',
+      createdAt: '2026-12-20T00:00:00.000Z',
+      expiresAt: '2099-01-01T00:00:00.000Z'
+    });
+  });
+
+  // حساب تاني: الدعوة مقفولة على الإيميل ده
+  const other = as('t9');
+  const batch = writeBatch(other);
+  batch.set(doc(other, 'teachers/t9'), teacherDoc({ uid: 't9', email: 't9@x.com' }));
+  batch.update(doc(other, `teacherInvites/${TOKEN32}`), { uses: 1 });
+  await assertFails(batch.commit());
+});
+
+test('a teacher profile cannot be created as active (the admin approves it)', async () => {
+  await env.withSecurityRulesDisabled(async ctx => {
+    await setDoc(doc(ctx.firestore(), `teacherInvites/${TOKEN32}`), {
+      status: 'pending',
+      createdBy: 'root',
+      createdByName: 'Root',
+      createdAt: '2026-12-20T00:00:00.000Z',
+      expiresAt: '2099-01-01T00:00:00.000Z'
+    });
+  });
+
+  const db = as('t3');
+  const batch = writeBatch(db);
+  batch.set(doc(db, 'teachers/t3'), teacherDoc({ status: 'active' }));
+  batch.update(doc(db, `teacherInvites/${TOKEN32}`), { uses: 1 });
+  await assertFails(batch.commit());
 });
 
 
