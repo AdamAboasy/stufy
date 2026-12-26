@@ -23,9 +23,40 @@ WORDS = [
 ]
 
 
+# NFKC folds superscripts and subscripts into plain digits: ² becomes 2, ³
+# becomes 3, ₄ becomes 4. On a maths or chemistry question that silently turns
+# x² into x2 and 4⁸ into 48, and the damage is invisible until a student reads
+# the question. NFKC itself has to stay (it is what folds Arabic presentation
+# forms into standard letters), so these characters are parked in the private
+# use area around the normalisation and put back afterwards.
+_SUPERSCRIPTS = '\u2070\u00b9\u00b2\u00b3\u2074\u2075\u2076\u2077\u2078\u2079\u207a\u207b\u207c\u207d\u207e\u207f\u2071'
+_SUBSCRIPTS = ('\u2080\u2081\u2082\u2083\u2084\u2085\u2086\u2087\u2088\u2089'
+               '\u208a\u208b\u208c\u208d\u208e'
+               '\u2090\u2091\u2092\u2093\u2094\u2095\u2096\u2097\u2098\u2099'
+               '\u209a\u209b\u209c')
+_PARKED = _SUPERSCRIPTS + _SUBSCRIPTS
+_PARK_BASE = 0xE000
+
+
+def _park_exponents(text):
+    """Swap every superscript and subscript for a private-use placeholder."""
+    for n, ch in enumerate(_PARKED):
+        if ch in text:
+            text = text.replace(ch, chr(_PARK_BASE + n))
+    return text
+
+
+def _unpark_exponents(text):
+    for n, ch in enumerate(_PARKED):
+        placeholder = chr(_PARK_BASE + n)
+        if placeholder in text:
+            text = text.replace(placeholder, ch)
+    return text
+
+
 def clean(text):
     """Strip presentation forms, tatweel, bidi marks and unmapped glyph runs."""
-    text = unicodedata.normalize('NFKC', text)
+    text = _unpark_exponents(unicodedata.normalize('NFKC', _park_exponents(text)))
     text = re.sub(r'[\ufb50-\ufdff\ufe70-\ufeff]', '', text)
     text = text.replace('\u0640', '')
     text = re.sub(r'[\u200b-\u200f\u202a-\u202e\u2066-\u2069]', '', text)
