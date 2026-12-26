@@ -56,11 +56,15 @@ export const loadBank = async (bookKey: string): Promise<QuestionBank> => {
       // بيفضل صح.
       const bank: QuestionBank = {
         ...raw,
-        questions: raw.questions.map(question =>
-          Array.isArray(question.options) && question.options.length > 2
-            ? { ...question, options: shuffledOptions(question.id, question.options) }
-            : question
-        )
+        // الأسئلة المعلّمة `hidden` مش بتتقدم للطالب (سؤال ناقص فقرة مثلاً)،
+        // وفهرس المانيفست بيعدّها برضه، فالأعداد اللي الطالب شايفها مطابقة
+        questions: raw.questions
+          .filter(question => !question.hidden)
+          .map(question =>
+            Array.isArray(question.options) && question.options.length > 2
+              ? { ...question, options: shuffledOptions(question.id, question.options) }
+              : question
+          )
       };
       recent.push(bookKey);
       while (recent.length > CACHE_LIMIT) {

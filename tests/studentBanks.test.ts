@@ -16,8 +16,12 @@ const fileQuestions = (() => {
   const map = new Map<string, number>();
   for (const name of readdirSync(DIR)) {
     if (!name.endsWith('.json') || name === 'manifest.json') continue;
-    const bank = JSON.parse(readFileSync(join(DIR, name), 'utf8')) as { bookKey?: string; questions?: unknown[] };
-    if (bank.bookKey) map.set(bank.bookKey, bank.questions?.length ?? 0);
+    const bank = JSON.parse(readFileSync(join(DIR, name), 'utf8')) as {
+      bookKey?: string;
+      questions?: { hidden?: boolean }[];
+    };
+    // السؤال المعلّم `hidden` مش بيتقدم للطالب، والفهرس بيعدّه برضه
+    if (bank.bookKey) map.set(bank.bookKey, (bank.questions ?? []).filter(q => !q.hidden).length);
   }
   return map;
 })();
