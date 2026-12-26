@@ -8,7 +8,9 @@ import { banksForStudent, effectiveSubjectIds } from '../../lib/studentBanks';
 import {
   bankBookName,
   isExternalBank,
+  readSourceChoice,
   sourceChoiceLabel,
+  writeSourceChoice,
   type SourceChoice
 } from '../../lib/questionSource';
 import { bookParts, subjectLabel, languageLabel } from '../../lib/subjects';
@@ -282,8 +284,13 @@ export const StudentQuestions: React.FC<Props> = ({
   }, [metas, searchResults]);
 
   const [open, setOpen] = useState<OpenAttempt | null>(null);
-  // مصدر الأسئلة اللي الطالب اختاره من البار: آدم ٢٤/١٢ عايزه يختار يحل منين
-  const [sourceChoice, setSourceChoice] = useState<SourceChoice>('all');
+  // مصدر الأسئلة اللي الطالب اختاره من البار: آدم ٢٤/١٢ عايزه يختار يحل منين،
+  // و٢٦/١٢ عايز الاختيار يفضل محفوظ، فبيتقرا من التخزين أول ما الشاشة تفتح
+  // وبيتكتب عليه كل ما يتغيّر.
+  const [sourceChoice, setSourceChoice] = useState<SourceChoice>(readSourceChoice);
+  React.useEffect(() => {
+    writeSourceChoice(sourceChoice);
+  }, [sourceChoice]);
   // كل اختيار في البار بياخد بنوكه ودروسه: «كتاب الوزارة» بنوك الوزارة،
   // «كتب خارجية» بنوك `ext`/`ext-<كتاب>`، «مولدة» الدروس اللي فيها أسئلة مولّدة
   // في أي بنك، و«الكل» زي الشاشة الأول بالظبط.
