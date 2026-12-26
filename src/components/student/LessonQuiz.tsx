@@ -18,7 +18,12 @@ import { QuestionPassage } from './QuestionPassage';
 import { useDialogFocus } from '../../lib/useDialogFocus';
 
 /** امتحان = محاولة بتتحسب على الباقة. مراجعة = الأسئلة بتتعرض وتنكشف إجاباتها من غير تصحيح */
-export type QuizMode = 'exam' | 'review';
+/**
+ * وضع الكويز: `exam` امتحان بياخد من حد الباقة، و`practice` تدريب مصحّح في باقة
+ * مفيهاش امتحانات أصلاً (المجاني) فمش بيعدّي على عدّاد الامتحانات، و`review`
+ * مراجعة من غير تصحيح ومن غير دفتر أخطاء.
+ */
+export type QuizMode = 'exam' | 'practice' | 'review';
 
 interface Props {
   isArabic: boolean;

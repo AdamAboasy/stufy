@@ -100,6 +100,19 @@ export const withExam = (usage: PlanUsage | null | undefined, now: Date): UsageC
 };
 
 /**
+ * عدّادات محاولة درس واحدة: الأسئلة بتتحسب في كل الأوضاع، والامتحان بيتحسب
+ * في وضع الامتحان بس. التدريب المصحّح (الباقة اللي مفيهاش امتحانات) والمراجعة
+ * مش امتحانات، فمش بياخدوا من حد الشهر ولا الأسبوع.
+ */
+export const withQuizAttempt = (
+  usage: PlanUsage | null | undefined,
+  served: number,
+  mode: 'exam' | 'practice' | 'review',
+  now: Date
+): UsageCounters =>
+  mode === 'exam' ? withExam(withQuestions(usage, served, now), now) : withQuestions(usage, served, now);
+
+/**
  * دمج نسختين من العدّادات (اللي على السيرفر واللي على الجهاز).
  * بناخد **الأكبر** لكل عدّاد في نفس الفترة: لو الكتابة على السيرفر فشلت،
  * العدّاد المحلي بيحمي الطالب من إنه يبدأ من صفر بعد refresh، وإحنا في كل
@@ -162,6 +175,17 @@ export interface ExamAllowance {
   /** الباقي في الأسبوع (Infinity = من غير حد) */
   weekLeft: number;
 }
+
+/**
+ * وضع محاولة الدرس. `exam` لما الباقة فيها امتحان متاح، و`practice` لما الباقة
+ * مفيهاش امتحانات أصلاً: التصحيح شغال ودفتر الأخطاء بيستقبل الغلط، بس المحاولة
+ * مش بتتحسب امتحان. و`review` لما الباقة فيها امتحانات والحد خلص، وده سلوك
+ * الباقات المدفوعة زي ما هو.
+ */
+export type LessonAttemptMode = 'exam' | 'practice' | 'review';
+
+export const lessonAttemptMode = (exams: ExamAllowance): LessonAttemptMode =>
+  exams.allowed ? 'exam' : exams.reason === 'none-in-plan' ? 'practice' : 'review';
 
 /**
  * ينفع الطالب يبدأ امتحان دلوقتي؟

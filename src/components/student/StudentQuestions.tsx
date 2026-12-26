@@ -18,7 +18,7 @@ import { dirProps } from '../../lib/bidi';
 import { useModalEscape } from '../../lib/useModalEscape';
 import { useDialogFocus } from '../../lib/useDialogFocus';
 import { effectivePlan, isUnlimited, planDisplayName, planLimits } from '../../lib/plans';
-import { examAllowance, limitNotice, questionAllowance, questionsAr, withExam, withQuestions, type UsageCounters } from '../../lib/tierGates';
+import { examAllowance, lessonAttemptMode, limitNotice, questionAllowance, questionsAr, withExam, withQuestions, withQuizAttempt, type UsageCounters } from '../../lib/tierGates';
 import { commitUsage, readUsage } from '../../lib/studentUsage';
 import { LessonQuiz, type QuizMode } from './LessonQuiz';
 import { ScopePracticeCard } from './ScopePracticeCard';
@@ -384,6 +384,7 @@ export const StudentQuestions: React.FC<Props> = ({
       return;
     }
     const exams = examAllowance(limits, current, now);
+    const attemptMode = lessonAttemptMode(exams);
     // الاختبار السريع بعد الجلسة: نفس بوابات الباقة بالظبط، وفوقها سقف ٥ أسئلة
     const sessionCap = opts?.sessionQuiz ? END_OF_SESSION_QUIZ_QUESTIONS : Infinity;
     const sessionNote = opts?.sessionQuiz
@@ -391,16 +392,28 @@ export const StudentQuestions: React.FC<Props> = ({
         ? `اختبار سريع بعد الجلسة: لحد ${END_OF_SESSION_QUIZ_QUESTIONS} أسئلة بس، عشان نعرف فهمت الدرس ولا لسه محتاج شغل.`
         : `Quick end-of-session quiz: up to ${END_OF_SESSION_QUIZ_QUESTIONS} questions, to see whether the lesson landed.`
       : null;
+    // الباقة اللي مفيهاش امتحانات: التدريب مصحّح، فنقولها صراحة بدل رسالة
+    // «من غير امتحانات» اللي بتتكلم عن المراجعة
+    const practiceNote =
+      attemptMode === 'practice'
+        ? isArabic
+          ? 'تدريب الدرس بيتصحح: كل إجابة بتتعرف صح ولا غلط، والغلط بيتحفظ في دفتر الأخطاء. الامتحانات الكاملة في الباقات المدفوعة.'
+          : 'Lesson practice is marked: every answer is checked, and mistakes go to your mistake notebook. Full exams come with the paid plans.'
+        : null;
     setBlocked(null);
     setSessionQuizMiss(null);
     setOpen({
       meta,
       lesson,
       ...(opts?.curriculumLessonId ? { curriculumLessonId: opts.curriculumLessonId } : {}),
-      mode: exams.allowed ? 'exam' : 'review',
+      mode: attemptMode,
       maxQuestions: Math.min(questions.allowed, sessionCap),
       notice:
-        [sessionNote, exams.allowed ? null : limitNotice(plan, exams.reason, isArabic, now)]
+        [
+          sessionNote,
+          practiceNote,
+          attemptMode === 'review' ? limitNotice(plan, exams.reason, isArabic, now) : null
+        ]
           .filter(Boolean)
           .join(' ') || null,
       showPlanCapNote: questions.allowed <= sessionCap
@@ -415,7 +428,7 @@ export const StudentQuestions: React.FC<Props> = ({
     if (!open || !student?.id) return;
     const now = new Date();
     const base = readUsage(student.id, student.usage, now);
-    const next = open.mode === 'exam' ? withExam(withQuestions(base, count, now), now) : withQuestions(base, count, now);
+    const next = withQuizAttempt(base, count, open.mode, now);
     setUsage(next);
     if (!readOnly) void commitUsage(student.id, next, now);
   };
