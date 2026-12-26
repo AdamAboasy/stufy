@@ -302,14 +302,35 @@ export const TeacherWorkspace: React.FC<TeacherWorkspaceProps> = ({
   }
 
   if (!adminMode && profile && profile.status !== 'active') {
+    // المدرس المسجّل من لينك الدعوة بيقف هنا لحد ما الإدارة تقبله
+    const waiting = profile.status === 'pending';
+    const rejected = profile.status === 'rejected';
     return (
       <div className="min-h-screen bg-surface p-4">
-        <div className="max-w-2xl mx-auto rounded-2xl border border-amber-200 bg-amber-50 p-4 space-y-2">
-          <h1 className="text-sm font-black text-ink">{isArabic ? 'الحساب موقوف' : 'Account stopped'}</h1>
+        <div
+          className={`max-w-2xl mx-auto rounded-2xl border p-4 space-y-2 ${
+            rejected ? 'border-rose-200 bg-rose-50' : 'border-amber-200 bg-amber-50'
+          }`}
+        >
+          <h1 className="text-sm font-black text-ink">
+            {waiting
+              ? isArabic ? 'طلبك مستني موافقة الإدارة' : 'Your request is waiting for approval'
+              : rejected
+                ? isArabic ? 'طلبك اترفض' : 'Your request was rejected'
+                : isArabic ? 'الحساب موقوف' : 'Account stopped'}
+          </h1>
           <p className="text-xs text-slate-700 leading-relaxed">
-            {isArabic
-              ? 'الإدارة وقفت حسابك، فمش هتقدر تعدّل أسئلة لحد ما ترجع.'
-              : 'The admin stopped this account, so editing is off until it is restored.'}
+            {waiting
+              ? isArabic
+                ? 'حسابك اتسجل وبياناتك وصلت للإدارة. أول ما يتم قبولك، الشاشة دي هتفتح لوحدها.'
+                : 'Your account is created and your details reached the admin. Once you are accepted, this screen opens by itself.'
+              : rejected
+                ? isArabic
+                  ? 'الإدارة رفضت طلبك، فمش هتقدر تعدّل أسئلة. كلّم الإدارة لو في حاجة اتغيّرت.'
+                  : 'The admin rejected your request, so editing is off. Contact the admin if something changes.'
+                : isArabic
+                  ? 'الإدارة وقفت حسابك، فمش هتقدر تعدّل أسئلة لحد ما ترجع.'
+                  : 'The admin stopped this account, so editing is off until it is restored.'}
           </p>
           <Button variant="secondary" size="sm" onClick={onLogout}>
             {isArabic ? 'خروج' : 'Sign out'}

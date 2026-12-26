@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Copy, GraduationCap, Mail, Pencil, UserPlus, X } from 'lucide-react';
+import { Check, Copy, GraduationCap, Mail, Pencil, UserPlus, X } from 'lucide-react';
 import { Button } from '../ui/button';
 import { ContactField } from '../ui/ContactField';
 import { contactError, emailIssue } from '../../lib/contact';
@@ -8,6 +8,7 @@ import {
   createTeacherInvite,
   listTeacherInvites,
   revokeTeacherInvite,
+  teacherInviteIsOpen,
   type TeacherInvite
 } from '../../lib/teacherInvites';
 import { listTeachers, setTeacherScope, setTeacherStatus, type TeacherProfile } from '../../lib/teachersService';
@@ -22,8 +23,9 @@ interface TeacherInvitesProps {
 }
 
 /**
- * إدارة المدرسين: دعوة بلينك (زي دعوة الأدمن)، وقايمة المدرسين مع إيقاف
- * وتفعيل وتعديل المواد.
+ * إدارة المدرسين: لينك دعوة مفتوح (من غير إيميل، وأكتر من مدرس يقدر يستخدمه)،
+ * وطلبات المدرسين اللي مستنية الموافقة، وقايمة المدرسين مع إيقاف وتفعيل
+ * وتعديل المواد.
  *
  * المدرس ما بيدخلش لوحة الإدارة: الشاشة دي بتدير مين مدرس، مش بتفتحله
  * صلاحيات إدارية.
@@ -65,7 +67,7 @@ export const TeacherInvites: React.FC<TeacherInvitesProps> = ({ isArabic, adminU
     setBusy(true);
     setMessage(null);
     setCopied(false);
-    const result = await createTeacherInvite(email, adminUid, adminName);
+    const result = await createTeacherInvite(email.trim() || null, adminUid, adminName);
     if (result.ok && result.token) {
       setLastLink(buildTeacherInviteLink(result.token));
       setEmail('');
@@ -144,28 +146,33 @@ export const TeacherInvites: React.FC<TeacherInvitesProps> = ({ isArabic, adminU
         </div>
         <p className="text-xs text-slate-600 leading-relaxed mb-4">
           {isArabic
-            ? 'اكتب إيميل المدرس، وابعتله اللينك اللي هيطلع. لما يفتحه ويعمل حسابه ويختار مادته، بيقدر يراجع أسئلة مادته في كل المراحل.'
-            : 'Enter the teacher address, then send the link that appears. Once they open it, create an account and pick their subject, they can review that subject across every stage.'}
+            ? 'اعمل لينك وانسخه وابعته للمدرس زي ما تحب. اللينك بيفضل شغال لحد ما تلغيه، وأكتر من مدرس يقدر يستخدمه. المدرس بيسجل ويختار مواده ومراحله، وطلبك بيوصلك هنا عشان تقبله أو ترفضه.'
+            : 'Create a link, copy it and send it however you like. It stays live until you revoke it, and more than one teacher can use it. The teacher registers and picks their subjects and stages, then the request lands here for you to accept or reject.'}
         </p>
 
         <form onSubmit={submit} className="flex flex-col sm:flex-row gap-2">
           <div className="flex-1">
+            {/* الإيميل اختياري: فاضي = لينك مفتوح، مكتوب = اللينك مقفول على العنوان ده */}
             <ContactField
               kind="email"
               id="teacher-invite-email"
               value={email}
               onChange={setEmail}
               isArabic={isArabic}
-              required
-              placeholder="name@example.com"
+              placeholder={isArabic ? 'إيميل المدرس (اختياري)' : 'Teacher email (optional)'}
               inputClassName="min-h-[44px] bg-slate-50"
             />
           </div>
-          <Button type="submit" disabled={busy || !email.trim()}>
+          <Button type="submit" disabled={busy}>
             <Mail aria-hidden="true" className="w-4 h-4" />
-            {isArabic ? 'اعمل دعوة' : 'Create invite'}
+            {isArabic ? 'اعمل لينك' : 'Create link'}
           </Button>
         </form>
+        <p className="mt-2 text-[11px] text-slate-500">
+          {isArabic
+            ? 'سيب الإيميل فاضي = لينك مفتوح لأي مدرس. اكتبه = اللينك يبقى للإيميل ده بس.'
+            : 'Leave the email empty for an open link anyone can use, or type one to lock the link to that address.'}
+        </p>
 
         {message && (
           <p className={`mt-3 text-xs font-semibold ${message.kind === 'ok' ? 'text-emerald-700' : 'text-rose-700'}`} role="status">
@@ -189,6 +196,67 @@ export const TeacherInvites: React.FC<TeacherInvitesProps> = ({ isArabic, adminU
         )}
       </div>
 
+      {teachers.some(teacher => teacher.status === 'pending') && (
+        <div className="rounded-2xl border border-amber-200 bg-amber-50 p-4 sm:p-5">
+          <h3 className="text-xs font-black text-ink mb-1">
+            {isArabic ? 'طلبات مستنية موافقتك' : 'Requests waiting for you'}
+          </h3>
+          <p className="text-[11px] text-slate-600 mb-3">
+            {isArabic
+              ? 'المدرس سجّل من اللينك، ومش قادر يعمل أي حاجة لحد ما تقرر.'
+              : 'The teacher registered from the link and can do nothing until you decide.'}
+          </p>
+          <ul className="space-y-2">
+            {teachers
+              .filter(teacher => teacher.status === 'pending')
+              .map(teacher => (
+                <li key={teacher.uid} className="rounded-xl border border-amber-200 bg-white p-3 space-y-2">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <GraduationCap aria-hidden="true" className="w-3.5 h-3.5 text-slate-500" />
+                    <span className="text-xs font-bold text-ink break-all">{teacher.name}</span>
+                    <span dir="ltr" className="text-[11px] text-slate-600 break-all">{teacher.email}</span>
+                  </div>
+                  <p className="text-[11px] text-slate-600">
+                    {teacher.subjects.map(subject => subjectLabel(subject, isArabic)).join(' · ')}
+                  </p>
+                  <p className="text-[11px] text-slate-500">
+                    {(teacher.stages ?? []).length > 0
+                      ? (teacher.stages ?? [])
+                          .map(stageId => ACADEMIC_STAGES.find(item => item.id === stageId))
+                          .filter(Boolean)
+                          .map(item => (isArabic ? item?.labelAr : item?.labelEn))
+                          .join(' · ')
+                      : isArabic ? 'كل المراحل' : 'All stages'}
+                  </p>
+                  <div className="flex gap-2">
+                    <Button
+                      size="sm"
+                      onClick={async () => {
+                        await setTeacherStatus(teacher.uid, 'active');
+                        await refresh();
+                      }}
+                    >
+                      <Check aria-hidden="true" className="w-3 h-3" />
+                      {isArabic ? 'قبول' : 'Accept'}
+                    </Button>
+                    <Button
+                      variant="dangerQuiet"
+                      size="sm"
+                      onClick={async () => {
+                        await setTeacherStatus(teacher.uid, 'rejected');
+                        await refresh();
+                      }}
+                    >
+                      <X aria-hidden="true" className="w-3 h-3" />
+                      {isArabic ? 'رفض' : 'Reject'}
+                    </Button>
+                  </div>
+                </li>
+              ))}
+          </ul>
+        </div>
+      )}
+
       <div className="rounded-2xl border border-line bg-surface-raised p-4 sm:p-5">
         <h3 className="text-xs font-black text-ink mb-3">{isArabic ? 'المدرسين' : 'Teachers'}</h3>
         {teachers.length === 0 ? (
@@ -204,12 +272,18 @@ export const TeacherInvites: React.FC<TeacherInvitesProps> = ({ isArabic, adminU
                     className={`inline-flex items-center rounded-full border px-2 py-0.5 text-[10px] font-bold ${
                       teacher.status === 'active'
                         ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
-                        : 'bg-slate-100 text-slate-600 border-slate-200'
+                        : teacher.status === 'pending'
+                          ? 'bg-amber-50 text-amber-700 border-amber-200'
+                          : 'bg-slate-100 text-slate-600 border-slate-200'
                     }`}
                   >
                     {teacher.status === 'active'
                       ? isArabic ? 'شغّال' : 'Active'
-                      : isArabic ? 'موقوف' : 'Stopped'}
+                      : teacher.status === 'pending'
+                        ? isArabic ? 'مستني موافقة' : 'Pending'
+                        : teacher.status === 'rejected'
+                          ? isArabic ? 'مرفوض' : 'Rejected'
+                          : isArabic ? 'موقوف' : 'Stopped'}
                   </span>
                   <span className="flex-1" />
                   <Button
@@ -231,7 +305,11 @@ export const TeacherInvites: React.FC<TeacherInvitesProps> = ({ isArabic, adminU
                     }}
                   >
                     <X aria-hidden="true" className="w-3 h-3" />
-                    {teacher.status === 'active' ? (isArabic ? 'إيقاف' : 'Stop') : isArabic ? 'تفعيل' : 'Activate'}
+                    {teacher.status === 'active'
+                      ? isArabic ? 'إيقاف' : 'Stop'
+                      : teacher.status === 'rejected'
+                        ? isArabic ? 'قبول' : 'Accept'
+                        : isArabic ? 'تفعيل' : 'Activate'}
                   </Button>
                 </div>
                 <p className="text-[11px] text-slate-600">
@@ -327,8 +405,15 @@ export const TeacherInvites: React.FC<TeacherInvitesProps> = ({ isArabic, adminU
           <ul className="space-y-2">
             {invites.map(invite => (
               <li key={invite.token} className="flex flex-wrap items-center gap-2 rounded-xl border border-line bg-slate-50 px-3 py-2">
-                <span dir="ltr" className="text-xs font-semibold text-ink break-all">{invite.email}</span>
+                <span dir="ltr" className="text-xs font-semibold text-ink break-all">
+                  {teacherInviteIsOpen(invite)
+                    ? isArabic ? 'لينك مفتوح' : 'Open link'
+                    : invite.email}
+                </span>
                 {statusPill(invite)}
+                <span className="text-[10px] text-slate-500">
+                  {isArabic ? 'استُخدم' : 'used'} {invite.uses ?? 0}
+                </span>
                 <span className="text-[10px] text-slate-500">
                   {isArabic ? 'لحد' : 'until'} {new Date(invite.expiresAt).toLocaleDateString(isArabic ? 'ar-EG' : 'en-GB')}
                 </span>
