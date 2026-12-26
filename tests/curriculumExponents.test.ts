@@ -28,6 +28,8 @@ test('the builder keeps superscripts and subscripts through its repair pass', (t
     // exponents written with letters, and the double-struck number sets
     'Dans le développement de (a + b + c)ⁿ, le terme aᵖbᵏcʳ',
     'x ∈ ℝ et z ∈ ℂ',
+    'SO₃ ⇌ SO₂ + ½O₂',
+    '⅓ و ⅞ و ¾',
   ];
   const first = repair(cases[0]);
   if (first === null) {
