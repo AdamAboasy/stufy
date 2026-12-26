@@ -26944,7 +26944,18 @@
      "n": 4,
      "reason": "The four hypotheses for the extinction of the dinosaurs are a list to recall from the school book; the assessment page does not print them and the list could not be verified from a source page, so the question was left out."
     }
-   ]
+   ],
+   "pageSpaces": {
+    "en": "This bank holds items from two different books, and their sourcePage values are in two different page spaces. Textbook items (the student book) use the student book's printed page numbers: PDF page = printed page + 7. Booklet items come from the ministry booklet of Performance and Evaluations for Science, grade 9 (prep 3), first term; they use the booklet's own printed page numbers, where PDF page = printed page. The booklet runs printed pages 3-71. The two page spaces do not correspond: the same sourcePage value can name one page in the student book and a different page in the booklet, so sourcePage alone does not say which book an item came from. Items whose prompt names a booklet section (Classroom performance, Homework Performance, Weekly Assessment, monthly training) are booklet items.",
+    "ar": "البنك ده فيه أسئلة من كتابين مختلفين، وقيمة sourcePage فيه بتنتمي لمساحتين مختلفتين للصفحات. أسئلة كتاب الطالب بتستخدم أرقام صفحات كتاب الطالب المطبوعة: PDF = المطبوعة + 7. أسئلة الكتيّب جاية من كتيّب الأداءات والتقييمات لوزارة التربية والتعليم، العلوم، الصف الثالث الإعدادي، الترم الأول، وبتستخدم أرقام صفحات الكتيّب نفسه، حيث PDF = المطبوعة. الكتيّب صفحاته المطبوعة من 3 إلى 71. المساحتين مش متطابقتين: نفس رقم sourcePage ممكن يشير لصفحة في كتاب الطالب وصفحة تانية خالص في الكتيّب، فـsourcePage لوحده مش بيقول السؤال من أنهي كتاب. الأسئلة اللي نصها بيذكر قسم من الكتيّب (أداء صفي، أداء منزلي، تقييم أسبوعي، تدريب شهري) هي أسئلة الكتيّب."
+   },
+   "booklet": {
+    "title": "الأداءات والتقييمات — وزارة التربية والتعليم · Science, Grade 9 (prep 3), First Term",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory3/Term1/Book_of_Performance_and_Evaluations/Science_en_prep3_t1_Assmt.pdf",
+    "printedPages": "3-71",
+    "pdfPageEqualsPrintedPage": true,
+    "note": "Every printed item in this booklet is followed by dotted answer lines; the booklet prints no answer key, so answers to booklet items are generated, not printed. Booklet page 72 is the authors and heads page and was never read into content."
+   }
   }
  }
 }
