@@ -11,7 +11,7 @@
  * إجمالي البنك، بيتحسب لوحده عشان العدّاد ما يعديش فوق إجمالي الدرس.
  */
 import type { LessonView } from './questionIndex';
-import { normalizeAnswer, type QuestionFormat } from './questions';
+import { literalAnswerKey, normalizeAnswer, type QuestionFormat } from './questions';
 import { isConfirmedStatus } from './reviewProgress';
 import type { ReviewStatus } from './reviewMerge';
 
@@ -311,7 +311,10 @@ export const checkQuestionDraft = (
       errors.push('options-few');
     } else {
       const normalized = options.map(option => normalizeAnswer(option));
-      if (new Set(normalized).size !== normalized.length) errors.push('options-duplicate');
+      // التكرار بيتقاس بمفتاح بيحافظ على الرموز، زي شاشة المراجعة بالظبط:
+      // `T1 > T2` و`T1 < T2` اختيارين مختلفين مش مكررين.
+      const literal = options.map(option => literalAnswerKey(option));
+      if (new Set(literal).size !== literal.length) errors.push('options-duplicate');
       if (answer && !normalized.includes(normalizeAnswer(answer))) {
         errors.push('answer-not-in-options');
       }

@@ -14,7 +14,7 @@
  * منطق خالص من غير Firebase ولا React، وبيتحمّل أسئلة بايظة الشكل
  * (حقول ناقصة أو أنواع غلط) من غير ما يوقع الشاشة.
  */
-import { normalizeAnswer } from './questions';
+import { literalAnswerKey, normalizeAnswer } from './questions';
 import { normalizeSearchText, type LessonQueueItem } from './teacherReviewQueue';
 
 /** الحقول اللي الجودة بتبص عليها بس، وكلها ممكن تيجي ناقصة أو بايظة */
@@ -127,7 +127,12 @@ export const analyzeQuestion = (input: QualityQuestionInput | null | undefined):
     } else {
       if (filled.length !== options.length) add('option-empty', 'high');
       const normalized = filled.map(option => normalizeAnswer(option));
-      if (new Set(normalized).size !== normalized.length) add('options-duplicate', 'high');
+      // التكرار الحقيقي بيتقاس بمفتاح بيحافظ على الرموز: `T1 > T2` و`T1 < T2`
+      // مش تكرار (الرمز هو الإجابة)، و`2.5` و`25` مش تكرار. `normalizeAnswer`
+      // بيشيل الاتنين فكان بيعلّم أسئلة صح كتكرار ويعلّم المدرّس ما يثقش في
+      // الشاشة. باقي الفحوصات تحت لسه على `normalizeAnswer` زي ما هي.
+      const literal = filled.map(option => literalAnswerKey(option));
+      if (new Set(literal).size !== literal.length) add('options-duplicate', 'high');
       if (answer && !normalized.includes(normalizeAnswer(answer))) {
         add('answer-not-in-options', 'high');
       } else if (answer && filled.length >= 3) {

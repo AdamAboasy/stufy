@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import { collidingOptions, gradeAnswer, normalizeOption } from '../src/lib/questions';
 import type { GeneratedQuestion } from '../src/lib/questions';
 import { parseQuestionImport } from '../src/lib/questionImport';
+import { analyzeQuestion } from '../src/lib/questionQuality';
+import { checkQuestionDraft } from '../src/lib/teacherReviewQueue';
 
 const mcqQuestion = (options: string[], answer: string): GeneratedQuestion => ({
   id: 'q1',
@@ -41,10 +43,8 @@ test('خيارات متصادمة: بترجع الخيارين اللي بيتس
   assert.deepEqual(collidingOptions(['x']), []);
 });
 
-test('استيراد: اختيارين الفرق بينهم إشارة بيترفضوا بقاعدة التكرار الموجودة', () => {
-  // `T1 > T2` و`T1 < T2` بيتساووا بعد التطبيع، والاستيراد بيرفضهم من الأول
-  // بقاعدة «اختيار مكرر» الموجودة. ده سلوك قديم مش من التعديل ده، ومكتوب هنا
-  // عشان يفضل معروف: الأسئلة اللي الفرق بينها إشارة مش بتتقبل باللصق.
+test('استيراد: اختيارين الفرق بينهم إشارة بيتقبلوا والإجابة بتتحفظ بنص خيارها', () => {
+  // `T1 > T2` و`T1 < T2` بيتساووا بعد التطبيع بس الرمز هو الإجابة، فمش تكرار.
   const text = [
     'أي العلاقات دي صح؟',
     'أ) T1 > T2',
@@ -52,8 +52,44 @@ test('استيراد: اختيارين الفرق بينهم إشارة بيتر
     'الإجابة: ب'
   ].join('\n');
   const result = parseQuestionImport(text, []);
+  assert.equal(result.items[0].valid, true);
+  assert.equal(result.items[0].draft.answer, 'T1 < T2');
+});
+
+test('استيراد: الاختيار المكرر الحقيقي لسه بيترفض', () => {
+  const text = [
+    'ما جمع كلمة ساحة؟',
+    'أ) الساحة',
+    'ب) الساحه',
+    'ج) ساحات',
+    'الإجابة: ج'
+  ].join('\n');
+  const result = parseQuestionImport(text, []);
   assert.equal(result.items[0].valid, false);
   assert.ok(result.items[0].errors.some(error => error.code === 'options-duplicate'));
+});
+
+test('علامات الجودة: الرمز اللي بيفرق بين اختيارين مش تكرار', () => {
+  const codes = (options: string[], answer: string) =>
+    analyzeQuestion({ prompt: 'أي العلاقات دي صح في المسألة؟', format: 'mcq', options, answer })
+      .map(flag => flag.code);
+
+  assert.equal(codes(['T1 > T2', 'T1 < T2'], 'T1 < T2').includes('options-duplicate'), false);
+  assert.equal(codes(['2.5', '25'], '2.5').includes('options-duplicate'), false);
+  assert.equal(codes(['R - {3}', 'R - {-3}'], 'R - {3}').includes('options-duplicate'), false);
+  // التكرار الحقيقي لسه بيتعلّم
+  assert.equal(codes(['الساحة', 'الساحه'], 'الساحة').includes('options-duplicate'), true);
+});
+
+test('محرر مراجعة الدرس: نفس القاعدة بالظبط زي اللصق', () => {
+  const draft = (options: string[], answer: string) => ({
+    prompt: 'أي العلاقات دي صح في المسألة؟',
+    format: 'mcq' as const,
+    options,
+    answer
+  });
+  assert.equal(checkQuestionDraft(draft(['T1 > T2', 'T1 < T2'], 'T1 < T2'), []).errors.includes('options-duplicate'), false);
+  assert.equal(checkQuestionDraft(draft(['الساحة', 'الساحه'], 'الساحة'), []).errors.includes('options-duplicate'), true);
 });
 
 test('استيراد: إجابة بتطابق أكتر من اختيار بعد التطبيع بترفض بدل ما تختار واحد', () => {
