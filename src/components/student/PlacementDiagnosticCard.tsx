@@ -104,7 +104,11 @@ export const PlacementDiagnosticCard: React.FC<Props> = ({
             secondLanguage: student.academicPath?.secondLanguage ?? null,
             bacTrack: student.academicPath?.bacTrack ?? null,
             religiousEducation: student.academicPath?.religiousEducation ?? null,
-            subjectIds: student.studyProfile?.subjectIds ?? []
+            subjectIds: student.studyProfile?.subjectIds ?? [],
+            // حد المواد في الباقة الحالية: طالب اختار ٤ مواد وباقته مجاني بيشوف
+            // أول مادتين بس، زي «أسئلتي» بالحرف. من غير السطر ده كان الاختبار
+            // بياخد من مواد فوق باقته.
+            maxSubjects: planLimits(student, Date.now()).maxSubjects
           })
         : [],
     [manifestQuery.data, student]

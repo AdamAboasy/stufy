@@ -10,6 +10,7 @@ import {
 import { dirProps } from '../../lib/bidi';
 import { bankFileBookName, generatedSectionCopy, printedSectionCopy } from '../../lib/questionSource';
 import { cappedNotice } from '../../lib/tierGates';
+import { seededSort } from '../../lib/seededOrder';
 import type { SubscriptionPlan } from '../../types';
 import { LimitNotice } from './LimitNotice';
 import { SourceBookNote } from './SourceBookNote';
@@ -60,6 +61,14 @@ interface Props {
   onlySource?: 'printed' | 'authored';
   /** عدد الأسئلة اللي اتقدّمت فعلاً. بيتنادى مرة واحدة عند فتح المحاولة */
   onServed?: (count: number) => void;
+  /**
+   * بذرة ترتيب الأسئلة: هوية الطالب + اليوم + الدرس.
+   *
+   * قبل كده الكويز كان بياخد أول N سؤال بترتيب البنك، فطالب المجاني بيشوف نفس
+   * العشرة في نفس الدرس كل مرة يفتحه. بالبذرة الترتيب بيتغيّر كل يوم ويثبت في
+   * نفس اليوم، والأسئلة المطبوعة بتفضل قبل التدريب زي ما هي.
+   */
+  seed?: string;
 }
 
 /**
@@ -140,7 +149,8 @@ export const LessonQuiz: React.FC<Props> = ({
   notice = null,
   plan,
   onlySource,
-  onServed
+  onServed,
+  seed
 }) => {
   const split = useMemo(() => questionsBySourceForLesson(bank, lessonId), [bank, lessonId]);
   /** اسم الكتاب اللي البنك ده منه، عشان قسم الأسئلة المطبوعة يسمّي كتابه */
@@ -178,7 +188,20 @@ export const LessonQuiz: React.FC<Props> = ({
     return out;
   }, [split, isArabic, bankName, onlySource]);
 
-  const sections = useMemo(() => capSections(allSections, maxQuestions), [allSections, maxQuestions]);
+  // الترتيب ببذرة جوه كل قسم: المطبوعة بتفضل قبل التدريب، والمصحح قبل المراجعة،
+  // والقصّ بعد كده بياخد مجموعة مختلفة كل يوم بدل نفس أول N سؤال.
+  const orderedSections = useMemo(
+    () =>
+      seed
+        ? allSections.map(section => ({
+            ...section,
+            graded: seededSort(section.graded, `${seed}|${section.key}`, q => q.id),
+            open: seededSort(section.open, `${seed}|${section.key}`, q => q.id)
+          }))
+        : allSections,
+    [allSections, seed]
+  );
+  const sections = useMemo(() => capSections(orderedSections, maxQuestions), [orderedSections, maxQuestions]);
   const questions = useMemo(() => sections.flatMap(s => s.graded), [sections]);
   const openQuestions = useMemo(() => sections.flatMap(s => s.open), [sections]);
   /** كل اللي اتقدّم للطالب في المحاولة دي: المصحّح والمراجعة */

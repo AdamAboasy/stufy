@@ -21,6 +21,7 @@ import { effectivePlan, isUnlimited, planDisplayName, planLimits } from '../../l
 import { examAllowance, limitNotice, questionAllowance, questionsAr, withExam, withQuestions, type UsageCounters } from '../../lib/tierGates';
 import { commitUsage, readUsage } from '../../lib/studentUsage';
 import { LessonQuiz, type QuizMode } from './LessonQuiz';
+import { ScopePracticeCard } from './ScopePracticeCard';
 import { LazyCardBoundary, LazyCardFallback } from '../LazyCardFallback';
 // كروت تقيلة في شاشة الأسئلة: chunks لوحدها بعد ما الشاشة ترسم،
 // مش جوّه chunk الأسئلة نفسه. البحث وقائمة الدروس فضلوا ثابتين.
@@ -415,6 +416,21 @@ export const StudentQuestions: React.FC<Props> = ({
     const now = new Date();
     const base = readUsage(student.id, student.usage, now);
     const next = open.mode === 'exam' ? withExam(withQuestions(base, count, now), now) : withQuestions(base, count, now);
+    setUsage(next);
+    if (!readOnly) void commitUsage(student.id, next, now);
+  };
+
+  /**
+   * «تدريب شامل» بدأ: نفس حساب كويز الدرس بالظبط. امتحان واحد على حد
+   * الامتحانات، وأسئلته على حد اليوم. وضع المراجعة (الباقة اللي من غير
+   * امتحانات) بيحسب الأسئلة بس، زي محاكاة الامتحان بالحرف.
+   */
+  const handleScopeBegin = (count: number, mode: 'exam' | 'review') => {
+    if (!student?.id) return;
+    const now = new Date();
+    const base = readUsage(student.id, student.usage, now);
+    const next =
+      mode === 'exam' ? withExam(withQuestions(base, count, now), now) : withQuestions(base, count, now);
     setUsage(next);
     if (!readOnly) void commitUsage(student.id, next, now);
   };
@@ -906,6 +922,22 @@ export const StudentQuestions: React.FC<Props> = ({
     <div className="space-y-4">
       {mistakeNotebook}
       {flashcards}
+      <ScopePracticeCard
+        isArabic={isArabic}
+        metas={metas}
+        hiddenByLesson={hiddenByLesson}
+        curriculum={curriculum}
+        stageId={stageId}
+        plan={plan}
+        limits={limits}
+        usage={usage}
+        studentId={student?.id}
+        today={today ?? cairoTodayIso()}
+        readOnly={readOnly}
+        onBegin={handleScopeBegin}
+        onFinish={perLesson => onQuizResults?.(perLesson)}
+        onSeePlans={onSeePlans}
+      />
       <React.Suspense
         fallback={
           <LazyCardFallback isArabic={isArabic} labelAr="محاكاة الامتحان" labelEn="the exam simulation" />
@@ -1176,6 +1208,7 @@ export const StudentQuestions: React.FC<Props> = ({
           }
           mode={open.mode}
           maxQuestions={open.maxQuestions}
+          seed={`${student?.id ?? 'guest'}|${today ?? cairoTodayIso()}|${open.lesson.lessonId}`}
           notice={open.notice}
           plan={open.showPlanCapNote ? plan : undefined}
           onServed={handleServed}
