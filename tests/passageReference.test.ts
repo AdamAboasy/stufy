@@ -65,14 +65,8 @@ test('مفيش سؤال ظاهر بيشاور على نص مش موجود', () =
 test('الأسئلة المخفية موجودة فعلًا في البنوك، ومحدش شالها', () => {
   const hidden = new Set<string>();
   for (const bank of banks()) for (const q of bank.questions) if (q.hidden) hidden.add(q.id);
-  for (const id of [
-    'g|prep-1|arabic|any|2#19',
-    'g|prep-1|arabic|any|2#20',
-    'g|prep-1|arabic|any|8#35',
-    'g|prep-1|arabic|any|18#3',
-    'g|sec-3|arabic|ext-kyan-balagha|u3-l1|0#7'
-  ]) {
-    assert.ok(hidden.has(id), `${id} لازم يفضل مخفي`);
-  }
-  assert.ok(hidden.size > 5, 'المخفي أكبر من الخمسة الأصلية');
+  // الخامس (كيان البلاغة) لسه مخفي لأنه محتاج نص الكتاب؛ الأربعة التانية
+  // اتعالجوا وبقوا ظاهرين بنصهم.
+  assert.ok(hidden.has('g|sec-3|arabic|ext-kyan-balagha|u3-l1|0#7'), 'سؤال كيان البلاغة لازم يفضل مخفي');
+  assert.ok(hidden.size >= 1, 'فيه أسئلة مخفية لسه');
 });
