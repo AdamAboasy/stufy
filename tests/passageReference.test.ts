@@ -52,8 +52,11 @@ test('مفيش سؤال ظاهر بيشاور على نص مش موجود', () =
       const prompt = q.prompt ?? '';
       if (EXCLUDE.some(rx => rx.test(prompt))) continue;
       // النص اللي جوه السؤال نفسه (اقتباس طويل) مش محتاج فقرة منفصلة
-      const inlineQuote = [...prompt.matchAll(/[«"]([^»"]{0,500})[»"]/g)]
-        .reduce((max, m) => Math.max(max, m[1].trim().length), 0);
+      // النص ممكن يكون مقتبس بعلامات تنصيص أو محصور بين قوسين في نفس السؤال
+      const inlineQuote = [
+        ...[...prompt.matchAll(/[«"]([^»"]{0,500})[»"]/g)].map(m => m[1].trim().length),
+        ...[...prompt.matchAll(/[(（]([^)）]{0,600})[)）]/g)].map(m => m[1].trim().length)
+      ].reduce((max, len) => Math.max(max, len), 0);
       if (inlineQuote >= 20) continue;
       const hit = DEICTIC.some(rx => rx.test(prompt)) || (/ثم\s+أجب/.test(prompt) && TEXT_NOUN.test(prompt));
       if (hit) offenders.push(q.id);
