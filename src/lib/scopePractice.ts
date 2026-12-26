@@ -40,7 +40,7 @@ import { bankSubjectsFor, partsOf } from './studentBanks.ts';
 import { subjectLabel } from './subjects.ts';
 import { seededRank as hashRank } from './seededOrder.ts';
 import { normalizeSearchText } from './teacherReviewQueue.ts';
-import { examAllowance, normalizeUsage, type LimitReason } from './tierGates.ts';
+import { examAllowance, lessonAttemptMode, normalizeUsage, type LimitReason } from './tierGates.ts';
 
 /** أعداد الأسئلة اللي الطالب بيختار منها، زي محاكاة الامتحان بالظبط */
 export const PRACTICE_COUNTS = [10, 20, 30] as const;
@@ -340,8 +340,12 @@ export const scopeLessons = (tree: PracticeTree, scope: PracticeScope): Practice
 export type PracticeCap = 'request' | 'daily' | 'per-lesson' | 'scope';
 
 export interface PracticePlan {
-  /** امتحان بيتصحح ويتسجل، ولا مراجعة بإجابات مكشوفة لأن الباقة منعت الامتحان */
-  mode: 'exam' | 'review';
+  /**
+   * امتحان بياخد من حد الباقة، ولا تدريب مصحّح في باقة مفيهاش امتحانات أصلاً
+   * (المجاني) فبيتصحح ويتسجل من غير ما يتحسب امتحان، ولا مراجعة بإجابات
+   * مكشوفة لما الباقة يكون حدها خلص.
+   */
+  mode: 'exam' | 'practice' | 'review';
   /** سبب وضع المراجعة، لما يكون بسبب الباقة */
   examReason?: LimitReason;
   /** اللي الطالب طلبه بعد التطبيع لاختيار معروف */
@@ -364,8 +368,9 @@ export const normalizePracticeCount = (value: unknown): number => {
  * حجم الجلسة ووضعها من الباقة الحالية.
  *
  * السقف = أقل حاجة بين: اللي طلبه الطالب، اللي النطاق بيسمح بيه بعد حد الدرس،
- * والباقي من حد اليوم. الباقة اللي من غير امتحانات بتاخد وضع مراجعة، واللي
- * امتحاناتها خلصت برضه، وده بيتقال للطالب قبل ما يبدأ.
+ * والباقي من حد اليوم. الباقة اللي من غير امتحانات بتاخد وضع التدريب المصحّح
+ * (زي تدريب الدرس بالظبط)، واللي امتحاناتها خلصت بتاخد وضع مراجعة، والاتنين
+ * بيتقالوا للطالب قبل ما يبدأ.
  */
 export const planPractice = (input: {
   lessons: PracticeLesson[] | null | undefined;
@@ -395,7 +400,7 @@ export const planPractice = (input: {
   }
 
   return {
-    mode: exams.allowed ? 'exam' : 'review',
+    mode: lessonAttemptMode(exams),
     ...(exams.allowed ? {} : { examReason: exams.reason }),
     requested,
     available,

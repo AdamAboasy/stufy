@@ -138,7 +138,7 @@ test('النطاق «باب» بيرجّع دروس الباب بس', () => {
   assert.ok(scoped.every(item => item.chapterId === chapter.id));
 });
 
-test('المجاني: ١٠ أسئلة من كل درس، ومراجعة من غير امتحان', () => {
+test('المجاني: ١٠ أسئلة من كل درس، وتدريب مصحّح من غير امتحان', () => {
   const lessons = [lesson('l1', 122), lesson('l2', 5)];
   const plan = planPractice({
     lessons,
@@ -150,7 +150,8 @@ test('المجاني: ١٠ أسئلة من كل درس، ومراجعة من غ�
   assert.equal(plan.perLessonCap, 10);
   assert.equal(plan.available, 15); // ١٠ من الأول + ٥ من التاني
   assert.equal(plan.served, 15);
-  assert.equal(plan.mode, 'review', 'المجاني من غير امتحانات');
+  // التدريب بيتصحح ويتسجل في دفتر الأخطاء، بس مش بيتحسب امتحان على الباقة
+  assert.equal(plan.mode, 'practice', 'المجاني من غير امتحانات');
   assert.equal(plan.examReason, 'none-in-plan');
 });
 

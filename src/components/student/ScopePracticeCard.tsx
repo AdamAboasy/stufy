@@ -46,7 +46,7 @@ interface Props {
   /** معاينة أدمن: العرض شغال بس مفيش تسجيل */
   readOnly?: boolean;
   /** الأسئلة اتعرضت فعلًا: الامتحان والأسئلة بيتحسبوا على الباقة مرة واحدة */
-  onBegin: (servedCount: number, mode: 'exam' | 'review') => void;
+  onBegin: (servedCount: number, mode: 'exam' | 'practice' | 'review') => void;
   /** نتيجة كل درس بعد التسليم، عشان الضعف ودفتر الأخطاء ياخدوا حقهم */
   onFinish: (results: SimulationLessonResult[]) => void;
   onSeePlans?: () => void;
@@ -134,7 +134,7 @@ export const ScopePracticeCard: React.FC<Props> = ({
   const [phase, setPhase] = useState<Phase>('idle');
   const [session, setSession] = useState<{
     items: PracticeQuestion[];
-    mode: 'exam' | 'review';
+    mode: 'exam' | 'practice' | 'review';
     planned: number;
   } | null>(null);
   const [answers, setAnswers] = useState<Record<string, string>>({});
@@ -282,11 +282,15 @@ export const ScopePracticeCard: React.FC<Props> = ({
   const shownMode = session ? session.mode : practicePlan.mode;
   const planLine = shownMode === 'review'
     ? isArabic
-      ? `باقتك (${planDisplayName(plan, true)}) من غير امتحانات، فالتدريب ده مراجعة: الإجابة بتظهرلك، ومفيش تصحيح ولا تسجيل. ${limitsLine}`
-      : `Your ${planDisplayName(plan, false)} plan has no exams, so this is review: answers show and nothing is graded. ${limitsLine}`
-    : isArabic
-      ? `هتاخد ${questionsAr(served)} في امتحان واحد بيتحسب على حد الامتحانات. ${limitsLine}`
-      : `You get ${served} questions as one exam that counts against your exam limit. ${limitsLine}`;
+      ? `باقتك (${planDisplayName(plan, true)}) خلص حد امتحاناتها، فالتدريب ده مراجعة: الإجابة بتظهرلك، ومفيش تصحيح ولا تسجيل. ${limitsLine}`
+      : `Your ${planDisplayName(plan, false)} plan has used its exams, so this is review: answers show and nothing is graded. ${limitsLine}`
+    : shownMode === 'practice'
+      ? isArabic
+        ? `باقتك (${planDisplayName(plan, true)}) من غير امتحانات، فالتدريب ده بيتصحح وكل غلطة بتتحفظ في دفتر الأخطاء، من غير ما يتحسب امتحان. ${limitsLine}`
+        : `Your ${planDisplayName(plan, false)} plan has no exams, so this practice is marked and every mistake goes to your notebook, without counting as an exam. ${limitsLine}`
+      : isArabic
+        ? `هتاخد ${questionsAr(served)} في امتحان واحد بيتحسب على حد الامتحانات. ${limitsLine}`
+        : `You get ${served} questions as one exam that counts against your exam limit. ${limitsLine}`;
 
   const chapterCount = tree.subjects.reduce((n, subject) => n + subject.chapters.length, 0);
   const scopeSummary = isArabic
@@ -662,7 +666,7 @@ export const ScopePracticeCard: React.FC<Props> = ({
 
             {phase === 'done' && results && (
               <div className="px-4 py-3 space-y-2">
-                {session.mode === 'exam' ? (
+                {session.mode !== 'review' ? (
                   <p role="status" className="text-sm font-black text-slate-900">
                     {isArabic ? `نتيجتك: ${results.correct} من ${results.total}` : `Score: ${results.correct} of ${results.total}`}
                   </p>
@@ -678,7 +682,7 @@ export const ScopePracticeCard: React.FC<Props> = ({
                         {cleanTitle(lesson.lessonTitle)}
                       </span>
                       <span className="text-[11px] text-slate-500 shrink-0">
-                        {session.mode === 'exam' ? `${lesson.correct} / ${lesson.total}` : `${lesson.total}`}
+                        {session.mode !== 'review' ? `${lesson.correct} / ${lesson.total}` : `${lesson.total}`}
                       </span>
                     </li>
                   ))}

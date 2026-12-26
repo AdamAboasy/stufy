@@ -438,12 +438,11 @@ export const StudentQuestions: React.FC<Props> = ({
    * الامتحانات، وأسئلته على حد اليوم. وضع المراجعة (الباقة اللي من غير
    * امتحانات) بيحسب الأسئلة بس، زي محاكاة الامتحان بالحرف.
    */
-  const handleScopeBegin = (count: number, mode: 'exam' | 'review') => {
+  const handleScopeBegin = (count: number, mode: 'exam' | 'practice' | 'review') => {
     if (!student?.id) return;
     const now = new Date();
     const base = readUsage(student.id, student.usage, now);
-    const next =
-      mode === 'exam' ? withExam(withQuestions(base, count, now), now) : withQuestions(base, count, now);
+    const next = withQuizAttempt(base, count, mode, now);
     setUsage(next);
     if (!readOnly) void commitUsage(student.id, next, now);
   };

@@ -64,17 +64,18 @@ test('جدول الباقات ما اتغيّرش: امتحانات المجان
   assert.equal(PLAN_LIMITS.Elite.maxExamsPerWeek, 3);
 });
 
-test('محاكاة الامتحان وتحديد المستوى والتدريب الشامل لسه بيقفلوا في المجاني', () => {
-  // مسارات الامتحان مش بتقرا lessonAttemptMode: البوابة عندها بتفضل ترفض
-  for (const path of [
-    'src/lib/examSimulation.ts',
-    'src/lib/placementDiagnostic.ts',
-    'src/lib/scopePractice.ts'
-  ]) {
+test('محاكاة الامتحان وتحديد المستوى لسه بيقفلوا في المجاني', () => {
+  // المسارين دول امتحانات فعلاً: البوابة عندهم بتفضل ترفض، ومش بياخدوا وضع التدريب
+  for (const path of ['src/lib/examSimulation.ts', 'src/lib/placementDiagnostic.ts']) {
     const source = read(path);
     assert.match(source, /examAllowance\(/, `${path}: بوابة الامتحان اتشالت`);
     assert.doesNotMatch(source, /lessonAttemptMode/, `${path}: مسار امتحان مايصحّحش ياخد وضع التدريب`);
   }
+});
+
+test('التدريب الشامل بيمشي على نفس قاعدة تدريب الدرس', () => {
+  const source = read('src/lib/scopePractice.ts');
+  assert.match(source, /lessonAttemptMode\(exams\)/, 'التدريب الشامل لازم ياخد وضع المحاولة من نفس البوابة');
 });
 
 test('الكويز بيتصحيح في كل وضع إلا المراجعة، والشاشة بتمرّر وضع التدريب', () => {
