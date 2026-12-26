@@ -6,8 +6,23 @@
  * ملف المدرس، مش حرق اللينك.
  */
 
+import { emailIssue, type EmailIssue } from './contact';
+
 /** سقف أمان: اللينك المفتوح ما يفضلش يولّد حسابات للأبد */
 export const TEACHER_INVITE_MAX_USES = 50;
+
+/**
+ * فحص إيميل الدعوة وقت إنشائها: **الفاضي مسموح** لأنه معناه لينك مفتوح.
+ *
+ * أي فحص بيتعامل مع الفاضي كخطأ («اكتب البريد الإلكتروني») بيمنع آدم من إنه
+ * يعمل لينك مفتوح من شاشة الأدمن، وده بالظبط اللي كان بيحصل: الخانة مش
+ * `required` بس الـsubmit كان بيرفض الفاضي.
+ */
+export const inviteEmailIssue = (raw: string | null | undefined): EmailIssue | null => {
+  const value = String(raw ?? '').trim();
+  if (!value) return null;
+  return emailIssue(value);
+};
 
 export interface TeacherInviteShape {
   /** إيميل محدَّد، أو غايب = لينك مفتوح */

@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import {
   TEACHER_INVITE_MAX_USES,
+  inviteEmailIssue,
   teacherInviteAccepts,
   teacherInviteIsOpen,
   teacherInviteUsable
@@ -64,6 +65,21 @@ test('الإدارة بتعمل لينك من غير إيميل وبتقبل أ�
   assert.match(admin, /setTeacherStatus\(teacher\.uid, 'active'\)/, 'قبول');
   assert.match(admin, /setTeacherStatus\(teacher\.uid, 'rejected'\)/, 'رفض');
   assert.match(admin, /teacherInviteIsOpen\(invite\)/, 'الدعوات المفتوحة بتتعرض باسمها');
+});
+
+test('شاشة الأدمن ما بتطلبش إيميل: الفاضي بيعمل لينك مفتوح', () => {
+  // الخانة مش `required` في الـHTML، بس الـsubmit كان بيرفض الفاضي برسالة
+  // «اكتب البريد الإلكتروني» فمفيش لينك مفتوح بيتعمل من الشاشة.
+  assert.equal(inviteEmailIssue(''), null);
+  assert.equal(inviteEmailIssue('   '), null);
+  assert.equal(inviteEmailIssue(null), null);
+  assert.equal(inviteEmailIssue('teacher@example.com'), null);
+  assert.equal(inviteEmailIssue('not-an-email'), 'format');
+  assert.equal(inviteEmailIssue('a b@example.com'), 'format');
+
+  const admin = read('src/components/admin/TeacherInvites.tsx');
+  assert.match(admin, /inviteEmailIssue\(email\)/, 'الشاشة بتستخدم فحص الدعوة');
+  assert.doesNotMatch(admin, /if \(emailIssue\(email\)\)/, 'مفيش فحص بيرفض الفاضي');
 });
 
 test('لينك ولي الأمر جواه الكود وبيوصل لصفحة المتابعة', () => {
