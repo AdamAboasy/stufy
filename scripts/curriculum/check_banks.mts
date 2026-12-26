@@ -10,9 +10,11 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { collidingOptions, validateBank, questionsForLesson } from '../../src/lib/questions.ts';
+import { allowedCollisionIds, unallowedCollisions } from './optionCollisions.mts';
 import type { QuestionBank } from '../../src/lib/questions.ts';
 
 const dir = './src/data/questions';
+const allowedCollisions = allowedCollisionIds();
 const root = process.cwd();
 const MAX_IMAGE_BYTES = 300 * 1024;
 let total = 0;
@@ -20,6 +22,7 @@ let problems = 0;
 let books = 0;
 let images = 0;
 let collisions = 0;
+let allowlistedCollisions = 0;
 
 /**
  * كل صورة سؤال لازم تكون موجودة فعلًا تحت public/questions/ وبحجم معقول.
@@ -85,12 +88,17 @@ for (const name of readdirSync(dir).filter((n) => n.endsWith('.json') && n !== '
   // الطالب اللي يختار واحد منهم مش بيبقى فيه حاجة نصية تفرّق بينهم. تحذير
   // مش فشل، لأن البنوك المنشورة فيها أسئلة كده بالفعل وبنصلّحها في دفعة بيانات
   // لوحدها مش في نفس دفعة الكود.
-  const collide = bank.questions.filter((q) => collidingOptions(q.options).length > 0);
+  // نفس قاعدة validate_bank.py: الخيارين اللي بيتساووا بعد التطبيع تحذير، إلا
+  // لو معرّف السؤال مسجّل في overrides.json إن الكتاب مطبعه كده.
+  const collide = unallowedCollisions(bank, allowedCollisions);
+  allowlistedCollisions += bank.questions.filter(
+    (q) => allowedCollisions.has(q.id) && collidingOptions(q.options).length > 0,
+  ).length;
   if (collide.length) {
     collisions += collide.length;
     console.log(`WARN ${bank.bookKey}: ${collide.length} سؤال فيهم اختيارين بيتساووا بعد تجاهل الرموز`);
     for (const q of collide.slice(0, 3)) {
-      console.log(`   ${q.id}: ${collidingOptions(q.options).map(c => `«${c}»`).join(' = ')}`);
+      console.log(`   ${q.id}: ${q.pairs.map((c) => `«${c}»`).join(' = ')}`);
     }
   }
   for (const issue of imageIssues(bank)) {
@@ -103,5 +111,5 @@ for (const name of readdirSync(dir).filter((n) => n.endsWith('.json') && n !== '
 }
 
 console.log(`banks ${books} questions ${total} images ${images} problems ${problems} `
-  + `option-collisions ${collisions}`);
+  + `option-collisions ${collisions} allowlisted-collisions ${allowlistedCollisions}`);
 process.exit(problems ? 1 : 0);
