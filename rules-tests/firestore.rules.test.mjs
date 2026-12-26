@@ -829,22 +829,36 @@ test('الحذف للأدمن العلوي بس (مسار «حذف كل البي
 });
 
 test('قياس الأحداث: الشكل الشائع بيتسجّل للزوار والقيم المكبّرة أو الغريبة مرفوضة', async () => {
+  // المعرّف لازم يكون حتمي: (المعرّف المجهول + الحدث + اليوم) — نفس الطريقة
+  // اللي `eventDocId` في src/lib/eventIds.ts بيحسبها.
   const base = { event: 'entry_view', anonId: 'anon1', day: '2026-12-22', at: serverTimestamp() };
-  await assertSucceeds(setDoc(doc(anon(), 'events/e1'), { ...base, params: { lang: 'ar' } }));
-  await assertSucceeds(setDoc(doc(anon(), 'events/e2'), { ...base, params: {} }));
+  await assertSucceeds(setDoc(doc(anon(), 'events/anon1_entry_view_2026-12-22'), { ...base, params: { lang: 'ar' } }));
   await assertSucceeds(
-    setDoc(doc(as('stu1'), 'events/e3'), {
+    setDoc(doc(anon(), 'events/anon2_entry_view_2026-12-22'), { ...base, anonId: 'anon2', params: {} })
+  );
+  await assertSucceeds(
+    setDoc(doc(as('stu1'), 'events/anon1_session_done_2026-12-22'), {
       ...base, event: 'session_done', params: { chapter: 'أجزاء الكلام', minutes: 45, completed: true }
     })
   );
   // نص أطول من السقف64 حرف
-  await assertFails(setDoc(doc(anon(), 'events/e4'), { ...base, params: { lang: 'x'.repeat(500) } }));
+  await assertFails(
+    setDoc(doc(anon(), 'events/anon1_entry_view_2026-12-23'), { ...base, day: '2026-12-23', params: { lang: 'x'.repeat(500) } })
+  );
   // مفتاح خارج القائمة البيضاء
-  await assertFails(setDoc(doc(anon(), 'events/e5'), { ...base, params: { evil: 'x' } }));
+  await assertFails(
+    setDoc(doc(anon(), 'events/anon1_entry_view_2026-12-24'), { ...base, day: '2026-12-24', params: { evil: 'x' } })
+  );
   // قيمة مركّبة (قائمة) مرفوضة
-  await assertFails(setDoc(doc(anon(), 'events/e6'), { ...base, params: { lang: ['a'] } }));
+  await assertFails(
+    setDoc(doc(anon(), 'events/anon1_entry_view_2026-12-25'), { ...base, day: '2026-12-25', params: { lang: ['a'] } })
+  );
   // حدث خارج القائمة البيضاء
-  await assertFails(setDoc(doc(anon(), 'events/e7'), { ...base, event: 'not_a_real_event' }));
+  await assertFails(
+    setDoc(doc(anon(), 'events/anon1_not_a_real_event_2026-12-22'), { ...base, event: 'not_a_real_event' })
+  );
+  // معرّف مش ماشي مع المحتوى مرفوض (كان بيسمح بتضخيم أرقام القياس)
+  await assertFails(setDoc(doc(anon(), 'events/free-id'), { ...base, params: {} }));
 });
 
 test('اشتراك الجهاز: الشكل المعروف بس — توكن ومنصة ووقت ومن غير حقول زيادة', async () => {

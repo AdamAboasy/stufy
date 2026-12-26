@@ -203,10 +203,13 @@ export const Logo: React.FC<LogoProps> = ({
         </div>
         {showText && (
           <>
-            <h1 className="text-2xl font-black tracking-tight text-slate-900 flex items-center justify-center gap-2">
+            {/* اسم العلامة التجارية: مش عنوان صفحة. العنوان الرئيسي (h1)
+                في شاشة الدخول هو جملة القيمة في LandingHero، وفي وضع
+                الإدارة هو عنوان لوحة الإدارة — فكل صفحة تفضل بعنوان h1 واحد. */}
+            <p className="text-2xl font-black tracking-tight text-slate-900 flex items-center justify-center gap-2">
               {/* اسم المنتج عنصر واحد باتجاه ltr، عشان مايتقلبش لو رجع كلمتين */}
               <span dir="ltr">SSP</span>
-            </h1>
+            </p>
             <p className="text-sm font-semibold text-slate-600 mt-1">
               {isArabic ? 'مخطط الدراسة والامتحانات الذكي' : 'Smart Study & Exam Planner'}
             </p>

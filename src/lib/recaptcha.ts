@@ -1,4 +1,17 @@
-/** reCAPTCHA v3 على التسجيل والدخول. من غير VITE_RECAPTCHA_SITE_KEY بيتخطّى (الموقع يفضل شغال). */
+/**
+ * reCAPTCHA v3 على التسجيل والدخول.
+ *
+ * سياسة الفشل (مهمة):
+ * - **التسجيل**: أي فشل = ممنوع. إنشاء الحساب هو العملية الغالية (حساب
+ *   Firebase + مستند طالب + تجربة + إيميل إشعار للفريق)، فلازم البوابة
+ *   تقفل بالكامل. من غير كده أي بوت بيعمل حسابات بلا حدود.
+ * - **الدخول**: الرفض الصريح من Google = ممنوع، لكن **عطل البنية التحتية**
+ *   (سكربت مش محمّل، شبكة مقفولة، أداة حجب) = نسمح. Firebase Auth عنده
+ *   حماية تخمين خاصة بيه، وده أحسن من إن الطالب الحقيقي يتطرد من
+ *   الموقع كله لما Google يكون محجوب عنده.
+ *
+ * من غير `VITE_RECAPTCHA_SITE_KEY` بيتخطّى كله (الوضع المحلي/قبل التظبّط).
+ */
 const SITE_KEY = (import.meta.env?.VITE_RECAPTCHA_SITE_KEY as string | undefined) || '';
 
 type Grecaptcha = { ready: (cb: () => void) => void; execute: (key: string, o: { action: string }) => Promise<string> };
@@ -25,6 +38,29 @@ const load = (): Promise<void> => {
 
 export type CaptchaAction = 'register' | 'login';
 
+/** نتيجة الفحص: اتخطّى (مش متظبّط)، عدّى، اترفض، أو البنية التحتية واقعة. */
+export type CaptchaCheck = 'skipped' | 'passed' | 'rejected' | 'unavailable';
+
+export interface CaptchaResult {
+  ok: boolean;
+  /** سبب الرفض — بيتحوّل لرسالة للمستخدم */
+  error?: 'captcha-failed' | 'captcha-unavailable';
+  /** Checks نعومة: «unavailable» مع تسجيل بنجاح (الدخول بس) */
+  soft?: boolean;
+}
+
+/**
+ * القرار النهائي — منطق نقي عشان يتختبر من غير متصفح ولا شبكة.
+ * `skipped`/`passed` بيعدّوا؛ `rejected` بيقفل دايماً؛ `unavailable` بيقفل
+ * التسجيل وبيعدّي الدخول (حماية Firebase Auth بتكفّل بالدخول).
+ */
+export const captchaVerdict = (action: CaptchaAction, check: CaptchaCheck): CaptchaResult => {
+  if (check === 'skipped' || check === 'passed') return { ok: true };
+  if (check === 'rejected') return { ok: false, error: 'captcha-failed' };
+  if (action === 'register') return { ok: false, error: 'captcha-unavailable' };
+  return { ok: true, error: 'captcha-unavailable', soft: true };
+};
+
 export const captchaEnabled = !!SITE_KEY;
 
 /** بيحمّل السكريبت بدري (لما الصفحة تفتح) عشان الضغطة الأولى ماتتأخرش */
@@ -33,29 +69,52 @@ export const preloadCaptcha = (): void => {
 };
 
 /**
- * @returns ok=false بس لو Google/الخادم رفضوا الطلب فعلاً.
- * لو الخدمة مش متظبّطة أو مش متاحة (شبكة/نشر محلي) بنعدّي — الحماية الحقيقية للبيانات من App Check + قواعد Firestore.
+ * يشغّل reCAPTCHA v3 ويبعت التوكن للسيرفر للتحقق.
+ * مافيش مسار بيتخطّى التحقق من غير سبب — كل فشل بيتحوّل لـ`check` صريح
+ * والقرار في `captchaVerdict` فوق.
  */
-export const verifyCaptcha = async (action: CaptchaAction): Promise<{ ok: boolean; error?: string }> => {
-  if (!SITE_KEY) return { ok: true };
+export const verifyCaptcha = async (action: CaptchaAction): Promise<CaptchaResult> => {
+  if (!SITE_KEY) return captchaVerdict(action, 'skipped');
+
+  let token: string;
   try {
     await load();
     const g = window.grecaptcha;
-    if (!g) return { ok: true };
-    const token = await new Promise<string>((resolve, reject) => {
+    if (!g) return captchaVerdict(action, 'unavailable');
+    token = await new Promise<string>((resolve, reject) => {
       g.ready(() => g.execute(SITE_KEY, { action }).then(resolve, reject));
     });
-    const r = await fetch('/api/verify-captcha', {
+  } catch {
+    return captchaVerdict(action, 'unavailable');
+  }
+
+  let response: Response;
+  try {
+    response = await fetch('/api/verify-captcha', {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
       body: JSON.stringify({ token, action })
     });
-    if (r.status === 403) return { ok: false, error: 'captcha-failed' };
-    return { ok: true };
   } catch {
-    return { ok: true };
+    return captchaVerdict(action, 'unavailable');
   }
+
+  // أي رد غير 2xx = رفض صريح (403 = Google رفض التوكن، 5xx = السيرفر وقع).
+  // الردود الأخرى (200) هي بس اللي بتعدّي.
+  if (!response.ok) {
+    return captchaVerdict(action, response.status === 403 ? 'rejected' : 'unavailable');
+  }
+  return captchaVerdict(action, 'passed');
 };
 
 export const captchaFailedMessage = (isArabic: boolean): string =>
   isArabic ? '❌ فشل التحقق الأمني (reCAPTCHA). حدّث الصفحة وجرّب تاني.' : '❌ Security check (reCAPTCHA) failed. Refresh and try again.';
+
+export const captchaUnavailableMessage = (isArabic: boolean): string =>
+  isArabic
+    ? '❌ تعذّر تشغيل التحقق الأمني (reCAPTCHA). اتأكد إن الاتصال بالإنترنت شغال وجرّب تاني.'
+    : '❌ The security check (reCAPTCHA) could not start. Check your connection and try again.';
+
+/** الرسالة المناسبة لسبب الرفض — واحدة لكل حالة */
+export const captchaMessage = (result: CaptchaResult, isArabic: boolean): string =>
+  result.error === 'captcha-unavailable' ? captchaUnavailableMessage(isArabic) : captchaFailedMessage(isArabic);

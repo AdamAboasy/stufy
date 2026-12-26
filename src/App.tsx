@@ -50,6 +50,7 @@ import {
 } from './lib/activationService';
 
 import { subscribeAuditLogs, pushAuditLog } from './lib/auditService';
+import { newAuditLogId } from './lib/ids';
 import type { PaymentRequest } from './lib/paymentRequests';
 import { subscribeRecentPaymentRequests, decidePaymentRequest } from './lib/paymentRequestsStore';
 import { sendActivationCodeEmail } from './lib/adminActivationApi';
@@ -65,7 +66,7 @@ import { wipeAllAppData } from './lib/wipeService';
 import { DAY_MS, TRIAL_DAYS, codeExpiry, codeStatusIssue, planDisplayName } from './lib/plans';
 import { cleanActivationCode, cleanPhone } from './lib/registration';
 import { parseStudentDeepLink, stripStudentDeepLinkParam, type StudentDeepLink } from './lib/deepLinks';
-import { verifyCaptcha, captchaFailedMessage } from './lib/recaptcha';
+import { verifyCaptcha, captchaMessage } from './lib/recaptcha';
 import { createParentInvite, subscribeParentAccount } from './lib/parentsService';
 import { needsParentSetup, type ParentDraft } from './lib/parentAccount';
 // شاشات مش كل زائر بيحتاجها (ولي أمر/مدرس/دعوات/تفعيل/أقسام أدمن):
@@ -558,7 +559,6 @@ export const App: React.FC = () => {
     setCurrentRole(promoted ? 'STUDENT_ADMIN' : 'STUDENT');
     setCurrentStudent(matched);
     localStorage.setItem('ssp_student_id', matched.id);
-    localStorage.setItem('ssp_student_email', clean);
     setActiveTab('student_dashboard');
     showToast(
       isArabic
@@ -799,7 +799,7 @@ export const App: React.FC = () => {
 
     // Add immutable audit log entry
     const newAuditLog: AuditLog = {
-      id: `log-reg-${Date.now()}`,
+      id: newAuditLogId('log-reg'),
       adminId: 'SYSTEM-AUTH',
       adminName: 'Registration System',
       targetStudentId: newStudentId,
@@ -818,7 +818,6 @@ export const App: React.FC = () => {
     setCurrentStudent(newStudent);
     setCurrentRole('STUDENT');
     localStorage.setItem('ssp_student_id', newStudentInternalId);
-    localStorage.setItem('ssp_student_email', data.email.trim().toLowerCase());
     setActiveTab('student_dashboard');
 
     showToast(
@@ -847,7 +846,7 @@ export const App: React.FC = () => {
     p: RegistrationPayload
   ): Promise<{ success: boolean; error?: string; codeRejected?: boolean }> => {
     const cap = await verifyCaptcha('register');
-    if (!cap.ok) return { success: false, error: captchaFailedMessage(isArabic) };
+    if (!cap.ok) return { success: false, error: captchaMessage(cap, isArabic) };
 
     // ١) الكود (لو اتكتب) بيتحقق منه **قبل** أي حساب: كود غلط ما يسيبش حساب يتيم.
     //    قراءة كود واحد مسموحة من غير تسجيل دخول (القواعد: allow get: if true).
@@ -1053,7 +1052,6 @@ export const App: React.FC = () => {
     setCurrentStudent(newStudent);
     setCurrentRole('STUDENT');
     localStorage.setItem('ssp_student_id', uid);
-    localStorage.setItem('ssp_student_email', p.email);
     setActiveTab('student_dashboard');
 
     if (codePlan) {
@@ -1064,7 +1062,7 @@ export const App: React.FC = () => {
           : `🎉 Welcome ${p.nameAr}! Your code is activated and your plan is now ${planDisplayName(plan, false)}.`
       );
       const activationLog: AuditLog = {
-        id: `log-reg-${Date.now()}`,
+        id: newAuditLogId('log-reg'),
         adminId: 'SYSTEM-AUTH',
         adminName: 'Registration System',
         targetStudentId: newStudentId,
@@ -1146,7 +1144,7 @@ export const App: React.FC = () => {
 
     // Log the creation in Audit Trail
     const newAuditLog: AuditLog = {
-      id: `log-code-gen-${Date.now()}`,
+      id: newAuditLogId('log-code-gen'),
       adminId: adminId,
       adminName: adminName,
       targetStudentId: newCode.assignedStudentId || 'GENERAL-VOUCHER',
@@ -1233,7 +1231,7 @@ export const App: React.FC = () => {
 
       // 4) سجل تدقيق زي باقي العمليات
       const log: AuditLog = {
-        id: `log-pay-${Date.now()}`,
+        id: newAuditLogId('log-pay'),
         adminId,
         adminName,
         targetStudentId: req.studentId,
@@ -1283,7 +1281,7 @@ export const App: React.FC = () => {
       return false;
     }
     const log: AuditLog = {
-      id: `log-payrej-${Date.now()}`,
+      id: newAuditLogId('log-payrej'),
       adminId,
       adminName,
       targetStudentId: req.studentId,
@@ -1434,9 +1432,9 @@ export const App: React.FC = () => {
     }
 
     const nowIso = new Date().toISOString();
-    const finalizedLogs: AuditLog[] = newLogs.map((l, index) => ({
+    const finalizedLogs: AuditLog[] = newLogs.map((l) => ({
       ...l,
-      id: `log-gen-${Date.now()}-${index}`,
+      id: newAuditLogId('log-gen'),
       timestamp: nowIso
     }));
 
@@ -1475,7 +1473,7 @@ export const App: React.FC = () => {
     }
 
     const newAuditLog: AuditLog = {
-      id: `log-dev-revoke-${Date.now()}`,
+      id: newAuditLogId('log-dev-revoke'),
       adminId: adminId,
       adminName: adminName,
       targetStudentId: targetStudent.studentId,
@@ -1547,7 +1545,7 @@ export const App: React.FC = () => {
     setEditingStudent(null);
 
     const newAuditLog: AuditLog = {
-      id: `log-del-${Date.now()}`,
+      id: newAuditLogId('log-del'),
       adminId: adminId,
       adminName: adminName,
       targetStudentId: student.studentId,
@@ -1633,12 +1631,11 @@ export const App: React.FC = () => {
       setCurrentStudent(updated);
       if (!isAuthenticated) {
         setCurrentRole(promoting ? 'STUDENT_ADMIN' : 'STUDENT');
-        localStorage.setItem('ssp_role', promoting ? 'STUDENT_ADMIN' : 'STUDENT');
       }
     }
 
     const newAuditLog: AuditLog = {
-      id: `log-role-${Date.now()}`,
+      id: newAuditLogId('log-role'),
       adminId: adminId,
       adminName: adminName,
       targetStudentId: student.studentId,
@@ -1787,7 +1784,7 @@ export const App: React.FC = () => {
   // Password Reset Log Handler
   const handleLogPasswordReset = (studentId: string, studentName: string) => {
     const newAuditLog: AuditLog = {
-      id: `log-pwd-rst-${Date.now()}`,
+      id: newAuditLogId('log-pwd-rst'),
       adminId: adminId,
       adminName: adminName,
       targetStudentId: studentId,
