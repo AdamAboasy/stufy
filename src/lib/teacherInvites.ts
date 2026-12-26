@@ -3,16 +3,20 @@
  *
  * نفس مبدأ دعوة الإدارة العليا: الدعوة مستند في `teacherInvites/{token}`،
  * والتوكن نفسه هو اللي في اللينك، فاللي معاه اللينك بس هو اللي يقدر يستخدمها.
- * المدرس بيعمل حسابه بنفسه، وفي نفس العملية بيكتب ملفه في `teachers/{uid}`
- * ويعلّم الدعوة إنها اتستخدمت. القواعد بتتحقق من الاتنين مع بعض.
  *
- * إنشاء الدعوة للسوبر أدمن بس، فمحدش غير آدم يقدر يدخّل مدرس.
+ * اللينك مفتوح: آدم بيعمله وينسخه ويبعته لأي مدرس، من غير ما يكتب إيميل حد.
+ * وبيفضل شغال لحد ما يتلغى أو تنتهي مدته، وأكتر من مدرس يقدر يستخدمه، لأن
+ * البوابة بقت **موافقة الإدارة** مش حرق اللينك.
+ *
+ * المدرس بيعمل حسابه بنفسه وبيكتب ملفه في `teachers/{uid}` بحالة `pending`،
+ * وبيقدر يعمل حاجة بعد ما الإدارة توافق بس.
  */
 import {
   collection,
   doc,
   getDoc,
   getDocs,
+  increment,
   limit,
   orderBy,
   query,
@@ -22,21 +26,40 @@ import {
 } from 'firebase/firestore';
 import { auth, db } from './firebase';
 import { isValidEmail } from './contact.ts';
+import {
+  TEACHER_INVITE_MAX_USES,
+  teacherInviteAccepts,
+  teacherInviteIsOpen,
+  teacherInviteUsable
+} from './teacherInviteRules';
+
+export {
+  TEACHER_INVITE_MAX_USES,
+  teacherInviteAccepts,
+  teacherInviteIsOpen,
+  teacherInviteUsable
+};
 
 export const TEACHER_INVITES = 'teacherInvites';
 export const TEACHERS = 'teachers';
 export const TEACHER_INVITE_PARAM = 'teacherInvite';
 
+/** `redeemed` من النسخة القديمة: دعوة بإيميل واحد كانت بتتحرق بعد أول استخدام */
 export type TeacherInviteStatus = 'pending' | 'redeemed' | 'revoked';
 
 export interface TeacherInvite {
   token: string;
-  email: string;
+  /** إيميل محدَّد للدعوة، أو غايب = لينك مفتوح لأي مدرس */
+  email?: string;
   status: TeacherInviteStatus;
   createdBy: string;
   createdByName: string;
   createdAt: string;
   expiresAt: string;
+  /** كام مدرس دخل من اللينك ده */
+  uses?: number;
+  lastRedeemedAt?: string;
+  /** حقول الدعوات القديمة (إيميل واحد) */
   redeemedBy?: string;
   redeemedAt?: string;
 }
@@ -63,20 +86,26 @@ export const getTeacherInviteTokenFromUrl = (): string | null => {
   }
 };
 
+/**
+ * إنشاء دعوة. من غير إيميل = لينك مفتوح بيتبعت زي ما هو، ومحدش بيتسجل
+ * فيه غير لما الإدارة توافق.
+ */
 export const createTeacherInvite = async (
-  email: string,
+  email: string | null | undefined,
   createdBy: string,
   createdByName: string
 ): Promise<{ ok: boolean; token?: string; error?: string }> => {
-  const clean = email.trim().toLowerCase();
-  if (!isValidEmail(clean)) return { ok: false, error: 'invalid-email' };
+  const clean = (email || '').trim().toLowerCase();
+  // من غير إيميل = لينك مفتوح، ولو فيه إيميل بنتحقق منه بنفس فحص باقي التطبيق
+  if (clean && !isValidEmail(clean)) return { ok: false, error: 'invalid-email' };
   const token = makeToken();
   const now = new Date();
   const expires = new Date(now.getTime() + INVITE_DAYS * 24 * 60 * 60 * 1000);
   try {
     await setDoc(doc(db, TEACHER_INVITES, token), {
-      email: clean,
+      ...(clean ? { email: clean } : {}),
       status: 'pending',
+      uses: 0,
       createdBy,
       createdByName,
       createdAt: now.toISOString(),
@@ -118,22 +147,46 @@ export const getTeacherInvite = async (token: string): Promise<TeacherInvite | n
   }
 };
 
+export type TeacherRedeemError =
+  | 'not-signed-in'
+  | 'invite-invalid'
+  | 'invite-revoked'
+  | 'invite-expired'
+  | 'invite-full'
+  | 'no-subjects'
+  | 'no-stages'
+  | 'rejected';
+
 /**
- * استخدام الدعوة: ملف المدرس + تعليم الدعوة، في نفس الـbatch، عشان القواعد
- * تشوف الاتنين مع بعض أو ترفض الاتنين.
+ * استخدام الدعوة: ملف المدرس بحالة `pending` + عدّاد استخدام اللينك، في نفس
+ * الـbatch. اللينك ما بيتحرقش: بيفضل شغال لحد ما الإدارة تلغيه، والموافقة هي
+ * اللي بتفتح الشاشة للمدرس.
  */
 export const redeemTeacherInvite = async (
   token: string,
   subjects: string[],
   stages: string[],
   name: string
-): Promise<{ ok: boolean; error?: string }> => {
+): Promise<{ ok: boolean; error?: TeacherRedeemError }> => {
   const user = auth.currentUser;
   if (!user || !user.email) return { ok: false, error: 'not-signed-in' };
   const cleanSubjects = subjects.map(subject => subject.trim()).filter(Boolean).slice(0, 6);
   const cleanStages = stages.map(stage => stage.trim()).filter(Boolean).slice(0, 6);
   if (cleanSubjects.length === 0) return { ok: false, error: 'no-subjects' };
   if (cleanStages.length === 0) return { ok: false, error: 'no-stages' };
+
+  const invite = await getTeacherInvite(token);
+  if (!invite) return { ok: false, error: 'invite-invalid' };
+  if (invite.status === 'revoked') return { ok: false, error: 'invite-revoked' };
+  if (invite.status === 'redeemed') return { ok: false, error: 'invite-invalid' };
+  if (!teacherInviteAccepts(invite, user.email)) return { ok: false, error: 'invite-invalid' };
+  if (!teacherInviteUsable(invite, Date.now())) {
+    return {
+      ok: false,
+      error: (invite.uses ?? 0) >= TEACHER_INVITE_MAX_USES ? 'invite-full' : 'invite-expired'
+    };
+  }
+
   const email = user.email.toLowerCase();
   const now = new Date().toISOString();
   try {
@@ -144,19 +197,18 @@ export const redeemTeacherInvite = async (
       name: name.trim() || email,
       subjects: cleanSubjects,
       stages: cleanStages,
-      status: 'active',
+      status: 'pending',
       inviteToken: token,
       createdAt: now,
       updatedAt: now
     });
     batch.update(doc(db, TEACHER_INVITES, token), {
-      status: 'redeemed',
-      redeemedBy: user.uid,
-      redeemedAt: now
+      uses: increment(1),
+      lastRedeemedAt: now
     });
     await batch.commit();
     return { ok: true };
   } catch {
-    return { ok: false, error: 'rejected' };
+    return { ok: false, error: 'invite-invalid' };
   }
 };

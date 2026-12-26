@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Check, Copy, RefreshCw, Share2, Users } from 'lucide-react';
 import type { ParentInvite, Student } from '../../types';
-import { inviteMessage, whatsappShareUrl } from '../../lib/parentAccount';
+import { inviteMessage, parentInviteLink, whatsappShareUrl } from '../../lib/parentAccount';
 import { createParentInvite, watchInvite } from '../../lib/parentsService';
 
 interface Props {
@@ -112,7 +112,9 @@ export const ParentInviteCard: React.FC<Props> = ({ student, isArabic, onUpdated
           {copied ? <Check aria-hidden="true" className="w-4 h-4 text-emerald-600" /> : <Copy aria-hidden="true" className="w-4 h-4" />}
         </button>
         <a
-          href={whatsappShareUrl(inviteMessage(invite.code, studentName, parentName, isArabic))}
+          href={whatsappShareUrl(
+            inviteMessage(invite.code, studentName, parentName, isArabic, parentInviteLink(invite.code))
+          )}
           target="_blank"
           rel="noreferrer"
           aria-label={isArabic ? 'ابعت على واتساب' : 'Send on WhatsApp'}

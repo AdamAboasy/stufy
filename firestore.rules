@@ -101,12 +101,16 @@ service cloud.firestore {
       return /databases/$(database)/documents/teacherInvites/$(token);
     }
 
-    // دعوة مدرس سارية لإيميل الحساب اللي بيسجّل دلوقتي
+    // دعوة مدرس سارية للحساب اللي بيسجّل دلوقتي: اللينك المفتوح (من غير إيميل)
+    // بيقبل أي حساب، والقديم المربوط بإيميل لسه بيحترم شرطه
     function teacherInviteForMe(token) {
       return token is string
         && token.size() == 32
         && exists(teacherInvitePath(token))
-        && get(teacherInvitePath(token)).data.email == request.auth.token.email
+        && (
+          !get(teacherInvitePath(token)).data.keys().hasAny(['email'])
+          || get(teacherInvitePath(token)).data.email == request.auth.token.email
+        )
         && get(teacherInvitePath(token)).data.status == 'pending'
         && inviteNotExpired(get(teacherInvitePath(token)).data);
     }
@@ -658,7 +662,8 @@ service cloud.firestore {
                     && request.resource.data.keys().hasOnly(['uid', 'email', 'name', 'subjects', 'stages', 'status', 'inviteToken', 'createdAt', 'updatedAt'])
                     && request.resource.data.uid == uid
                     && request.resource.data.email == request.auth.token.email
-                    && request.resource.data.status == 'active'
+                    // المدرس بيسجّل نفسه «مستني موافقة»؛ التفعيل قرار الإدارة
+                    && request.resource.data.status == 'pending'
                     && request.resource.data.subjects is list
                     && request.resource.data.subjects.size() > 0
                     && request.resource.data.subjects.size() <= 6
@@ -667,8 +672,10 @@ service cloud.firestore {
                     && request.resource.data.stages.size() > 0
                     && request.resource.data.stages.size() <= 6
                     && teacherInviteForMe(request.resource.data.inviteToken)
-                    && getAfter(teacherInvitePath(request.resource.data.inviteToken)).data.status == 'redeemed'
-                    && getAfter(teacherInvitePath(request.resource.data.inviteToken)).data.redeemedBy == request.auth.uid;
+                    // اللينك ما بيتحرقش: عدّاد الاستخدام بيزيد واحد، واللينك يفضل شغال
+                    && getAfter(teacherInvitePath(request.resource.data.inviteToken)).data.status == 'pending'
+                    && getAfter(teacherInvitePath(request.resource.data.inviteToken)).data.uses
+                       == get(teacherInvitePath(request.resource.data.inviteToken)).data.get('uses', 0) + 1;
       allow update: if isSuperAdmin()
                     || (signedIn()
                         && request.auth.uid == uid
@@ -677,22 +684,20 @@ service cloud.firestore {
     }
 
     // ---- Teacher invites ----
-    // نفس نموذج دعوة الإدارة العليا: التوكن هو مستند الدعوة، وبيتقرا من
-    // صاحب الإيميل بس، والمدعو بيعلّمه redeemed على حسابه هو.
+    // التوكن هو مستند الدعوة. اللينك مفتوح: أي حساب مسجّل معاه التوكن يقدر
+    // يقراه ويزود عدّاد الاستخدام مرة واحدة، واللينك يفضل شغال لحد ما الإدارة
+    // تلغيه. البوابة بقت موافقة الإدارة على ملف المدرس، مش حرق اللينك.
     match /teacherInvites/{token} {
       allow read: if isSuperAdmin()
-                  || (signedIn()
-                      && resource.data.email == request.auth.token.email
-                      && resource.data.status == 'pending');
+                  || (signedIn() && resource.data.status == 'pending');
       allow create, delete: if isSuperAdmin();
       allow update: if isSuperAdmin()
                     || (signedIn()
-                        && resource.data.email == request.auth.token.email
                         && resource.data.status == 'pending'
                         && inviteNotExpired(resource.data)
-                        && request.resource.data.status == 'redeemed'
-                        && request.resource.data.redeemedBy == request.auth.uid
-                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'redeemedBy', 'redeemedAt']));
+                        && request.resource.data.status == 'pending'
+                        && request.resource.data.uses == resource.data.get('uses', 0) + 1
+                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['uses', 'lastRedeemedAt']));
     }
 
     // ---- Question reviews (مراجعة المدرسين والإدارة) ----
