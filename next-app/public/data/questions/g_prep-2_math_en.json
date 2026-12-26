@@ -1624,36 +1624,48 @@
   {
    "id": "g|prep-2|math|en|0#162",
    "lessonId": "g|prep-2|math|en|0",
-   "format": "blank",
-   "prompt": "Put the suitable symbol ($\\in$ or $\\notin$): $\\sqrt{-2}$ ______ $\\mathbb{R}$",
-   "answer": "$\\notin$",
+   "format": "mcq",
+   "prompt": "Which of the following numbers belongs to the set of integers $\\mathbb{Z}$?",
+   "answer": "$-\\sqrt{9}$",
    "generated": true,
-   "sourcePage": 5,
+   "sourcePage": 4,
    "source": "printed",
    "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
-   "sourceRef": "Unit One - Lesson 1 - Home performance - (1)",
+   "sourceRef": "Unit One - Lesson 1 (Real number) - Class performance - Activity (1)",
    "answerSource": "generated",
-   "answerStatus": "self_checked"
+   "answerStatus": "self_checked",
+   "options": [
+    "$-\\sqrt{9}$",
+    "$\\sqrt{7}$",
+    "$-0.2$",
+    "$25\\%$"
+   ]
   },
   {
    "id": "g|prep-2|math|en|0#163",
    "lessonId": "g|prep-2|math|en|0",
-   "format": "blank",
-   "prompt": "Put the suitable symbol ($\\in$ or $\\notin$): $0.\\overline{5}$ ______ $\\mathbb{Q}$",
-   "answer": "$\\in$",
+   "format": "mcq",
+   "prompt": "Which of the following numbers is a rational number that is not an integer?",
+   "answer": "$-0.2$",
    "generated": true,
-   "sourcePage": 5,
+   "sourcePage": 4,
    "source": "printed",
    "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
-   "sourceRef": "Unit One - Lesson 1 - Home performance - (1)",
+   "sourceRef": "Unit One - Lesson 1 (Real number) - Class performance - Activity (1)",
    "answerSource": "generated",
-   "answerStatus": "self_checked"
+   "answerStatus": "self_checked",
+   "options": [
+    "$0$",
+    "$-0.2$",
+    "$\\sqrt{5}$",
+    "$-\\sqrt{9}$"
+   ]
   },
   {
    "id": "g|prep-2|math|en|0#164",
    "lessonId": "g|prep-2|math|en|0",
    "format": "blank",
-   "prompt": "Put the suitable symbol ($\\in$ or $\\notin$): $\\sqrt{5}$ ______ $\\mathbb{Z}$",
+   "prompt": "Put the suitable symbol ($\\in$ or $\\notin$): $\\sqrt{-2}$ ______ $\\mathbb{R}$",
    "answer": "$\\notin$",
    "generated": true,
    "sourcePage": 5,
@@ -1667,7 +1679,7 @@
    "id": "g|prep-2|math|en|0#165",
    "lessonId": "g|prep-2|math|en|0",
    "format": "blank",
-   "prompt": "Put the suitable symbol ($\\in$ or $\\notin$): $\\sqrt{8}$ ______ $\\mathbb{R}$",
+   "prompt": "Put the suitable symbol ($\\in$ or $\\notin$): $0.\\overline{5}$ ______ $\\mathbb{Q}$",
    "answer": "$\\in$",
    "generated": true,
    "sourcePage": 5,
@@ -1679,6 +1691,34 @@
   },
   {
    "id": "g|prep-2|math|en|0#166",
+   "lessonId": "g|prep-2|math|en|0",
+   "format": "blank",
+   "prompt": "Put the suitable symbol ($\\in$ or $\\notin$): $\\sqrt{5}$ ______ $\\mathbb{Z}$",
+   "answer": "$\\notin$",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit One - Lesson 1 - Home performance - (1)",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|0#167",
+   "lessonId": "g|prep-2|math|en|0",
+   "format": "blank",
+   "prompt": "Put the suitable symbol ($\\in$ or $\\notin$): $\\sqrt{8}$ ______ $\\mathbb{R}$",
+   "answer": "$\\in$",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit One - Lesson 1 - Home performance - (1)",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|0#168",
    "lessonId": "g|prep-2|math|en|0",
    "format": "open",
    "prompt": "Find in $\\mathbb{R}$ the solution set of: $2x^{2}-1=49$",
@@ -1692,7 +1732,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|0#167",
+   "id": "g|prep-2|math|en|0#169",
    "lessonId": "g|prep-2|math|en|0",
    "format": "open",
    "prompt": "Find in $\\mathbb{R}$ the solution set of: $x^{2}-5=2$",
@@ -1706,7 +1746,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|0#168",
+   "id": "g|prep-2|math|en|0#170",
    "lessonId": "g|prep-2|math|en|0",
    "format": "open",
    "prompt": "Find in $\\mathbb{R}$ the solution set of: $3x^{3}+7=31$",
@@ -1720,7 +1760,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|0#169",
+   "id": "g|prep-2|math|en|0#171",
    "lessonId": "g|prep-2|math|en|0",
    "format": "open",
    "prompt": "Find in $\\mathbb{R}$ the solution set of: $x^{3}-11=28$",
@@ -1734,7 +1774,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|0#170",
+   "id": "g|prep-2|math|en|0#172",
    "lessonId": "g|prep-2|math|en|0",
    "format": "open",
    "prompt": "Solve the equation $x^{2}=5$ in $\\mathbb{R}$, then determine whether its solution belongs to the set of real numbers and explain why.",
@@ -1748,7 +1788,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|0#171",
+   "id": "g|prep-2|math|en|0#173",
    "lessonId": "g|prep-2|math|en|0",
    "format": "open",
    "prompt": "Solve the equation $x^{2}=25$ in $\\mathbb{R}$, then determine whether its solution belongs to the set of real numbers and explain why.",
@@ -1762,7 +1802,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|0#172",
+   "id": "g|prep-2|math|en|0#174",
    "lessonId": "g|prep-2|math|en|0",
    "format": "open",
    "prompt": "Solve the equation $2x^{3}+3=8$ in $\\mathbb{R}$, then determine whether its solution belongs to the set of real numbers and explain why.",
@@ -1776,7 +1816,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|0#173",
+   "id": "g|prep-2|math|en|0#175",
    "lessonId": "g|prep-2|math|en|0",
    "format": "open",
    "prompt": "Solve the equation $x^{3}+1=7$ in $\\mathbb{R}$, then determine whether its solution belongs to the set of real numbers and explain why.",
@@ -1790,7 +1830,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|0#174",
+   "id": "g|prep-2|math|en|0#176",
    "lessonId": "g|prep-2|math|en|0",
    "format": "open",
    "prompt": "Weekly assessment - Group (A): Find in $\\mathbb{R}$ the solution set of $x^{2}-8=3$.",
@@ -1804,7 +1844,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|0#175",
+   "id": "g|prep-2|math|en|0#177",
    "lessonId": "g|prep-2|math|en|0",
    "format": "open",
    "prompt": "Weekly assessment - Group (B): Find in $\\mathbb{R}$ the solution set of $x^{2}-3=4$.",
@@ -1818,7 +1858,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|0#176",
+   "id": "g|prep-2|math|en|0#178",
    "lessonId": "g|prep-2|math|en|0",
    "format": "open",
    "prompt": "Weekly assessment - Group (C): Find in $\\mathbb{R}$ the solution set of $x^{2}-8=5$.",
@@ -1832,7 +1872,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|0#177",
+   "id": "g|prep-2|math|en|0#179",
    "lessonId": "g|prep-2|math|en|0",
    "format": "open",
    "prompt": "End of the first month: Which of the following numbers is not a real number? (a) $\\frac{22}{7}$ (b) $\\sqrt{25}$ (c) $\\sqrt{-25}$ (d) $25$",
@@ -1846,7 +1886,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|0#178",
+   "id": "g|prep-2|math|en|0#180",
    "lessonId": "g|prep-2|math|en|0",
    "format": "open",
    "prompt": "End of the first month: If $x<\\sqrt{51}<x+1$ and $x\\in\\mathbb{Z}$, find the value of $2x$.",
@@ -1860,7 +1900,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|0#179",
+   "id": "g|prep-2|math|en|0#181",
    "lessonId": "g|prep-2|math|en|0",
    "format": "open",
    "prompt": "End of the first month: Find in $\\mathbb{R}$ the solution set of the equation $x^{3}+1=730$.",
@@ -3967,6 +4007,48 @@
    "id": "g|prep-2|math|en|1#141",
    "lessonId": "g|prep-2|math|en|1",
    "format": "blank",
+   "prompt": "Using the number line, if $X=[1,4]$ and $Y=]2,6]$, then $X\\cap Y=$ ______",
+   "answer": "$]2,4]$",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit One - Lesson 2 - Class performance - Activity (2) - 1",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|1#142",
+   "lessonId": "g|prep-2|math|en|1",
+   "format": "blank",
+   "prompt": "Using the number line, if $X=[1,4]$ and $Y=]2,6]$, then $X\\cup Y=$ ______",
+   "answer": "$[1,6]$",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit One - Lesson 2 - Class performance - Activity (2) - 2",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|1#143",
+   "lessonId": "g|prep-2|math|en|1",
+   "format": "blank",
+   "prompt": "Using the number line, if $X=[1,4]$ and $Y=]2,6]$, then $X-Y=$ ______",
+   "answer": "$[1,2]$",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit One - Lesson 2 - Class performance - Activity (2) - 3",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|1#144",
+   "lessonId": "g|prep-2|math|en|1",
+   "format": "blank",
    "prompt": "Using the number line, if $X=]-\\infty,4[$ and $Y=]2,\\infty]$, then $X\\cap Y=$ ______",
    "answer": "$]2,4[$",
    "generated": true,
@@ -3978,7 +4060,35 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|1#142",
+   "id": "g|prep-2|math|en|1#145",
+   "lessonId": "g|prep-2|math|en|1",
+   "format": "blank",
+   "prompt": "Using the number line, if $X=[2,6]$ and $Y=]1,3]$, then $X\\cup Y=$ ______",
+   "answer": "$]1,6]$",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit One - Lesson 2 - Home performance - 2",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|1#146",
+   "lessonId": "g|prep-2|math|en|1",
+   "format": "blank",
+   "prompt": "Using the number line, if $X=[2,6]$ and $Y=]0,5]$, then $X-Y=$ ______",
+   "answer": "$]5,6]$",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit One - Lesson 2 - Home performance - 3",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|1#147",
    "lessonId": "g|prep-2|math|en|1",
    "format": "blank",
    "prompt": "Weekly assessment - Group (A): Using the number line, if $X=[3,4]$ and $Y=]1,3]$, then $X\\cup Y=$ ______",
@@ -3992,7 +4102,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|1#143",
+   "id": "g|prep-2|math|en|1#148",
    "lessonId": "g|prep-2|math|en|1",
    "format": "blank",
    "prompt": "Weekly assessment - Group (A): Using the number line, if $X=[3,6]$ and $Y=]1,3]$, then $X\\cap Y=$ ______",
@@ -4006,7 +4116,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|1#144",
+   "id": "g|prep-2|math|en|1#149",
    "lessonId": "g|prep-2|math|en|1",
    "format": "open",
    "prompt": "Weekly assessment - Group (A): Determine the interval that expresses $]2,5[\\cup\\{2,5\\}$.",
@@ -4020,7 +4130,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|1#145",
+   "id": "g|prep-2|math|en|1#150",
    "lessonId": "g|prep-2|math|en|1",
    "format": "blank",
    "prompt": "Weekly assessment - Group (B): Using the number line, if $X=[3,5]$ and $Y=]2,3]$, then $X\\cup Y=$ ______",
@@ -4034,7 +4144,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|1#146",
+   "id": "g|prep-2|math|en|1#151",
    "lessonId": "g|prep-2|math|en|1",
    "format": "blank",
    "prompt": "Weekly assessment - Group (B): Using the number line, if $X=[7,9]$ and $Y=]1,7]$, then $X\\cap Y=$ ______",
@@ -4048,7 +4158,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|1#147",
+   "id": "g|prep-2|math|en|1#152",
    "lessonId": "g|prep-2|math|en|1",
    "format": "open",
    "prompt": "Weekly assessment - Group (B): Determine the interval that expresses $]1,2[\\cup\\{1,2\\}$.",
@@ -4062,7 +4172,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|1#148",
+   "id": "g|prep-2|math|en|1#153",
    "lessonId": "g|prep-2|math|en|1",
    "format": "blank",
    "prompt": "Weekly assessment - Group (C): Using the number line, if $X=[5,7]$ and $Y=]4,5]$, then $X\\cup Y=$ ______",
@@ -4076,7 +4186,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|1#149",
+   "id": "g|prep-2|math|en|1#154",
    "lessonId": "g|prep-2|math|en|1",
    "format": "blank",
    "prompt": "Weekly assessment - Group (C): Using the number line, if $X=[8,9]$ and $Y=]1,8]$, then $X\\cap Y=$ ______",
@@ -4090,7 +4200,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|1#150",
+   "id": "g|prep-2|math|en|1#155",
    "lessonId": "g|prep-2|math|en|1",
    "format": "open",
    "prompt": "Weekly assessment - Group (C): Determine the interval that expresses $]3,4[\\cup\\{3,4\\}$.",
@@ -4104,7 +4214,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|1#151",
+   "id": "g|prep-2|math|en|1#156",
    "lessonId": "g|prep-2|math|en|1",
    "format": "open",
    "prompt": "End of the first month: The interval that expresses $]1,4[-\\{1\\}$ is ______",
@@ -4118,7 +4228,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|1#152",
+   "id": "g|prep-2|math|en|1#157",
    "lessonId": "g|prep-2|math|en|1",
    "format": "mcq",
    "prompt": "End of the first month: $\\mathbb{N}\\cap[1,4]=$ ______",
@@ -4138,7 +4248,7 @@
    ]
   },
   {
-   "id": "g|prep-2|math|en|1#153",
+   "id": "g|prep-2|math|en|1#158",
    "lessonId": "g|prep-2|math|en|1",
    "format": "open",
    "prompt": "End of the first month: If $X=]-\\infty,10]$, find the complement of $X$.",
@@ -4152,7 +4262,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|1#154",
+   "id": "g|prep-2|math|en|1#159",
    "lessonId": "g|prep-2|math|en|1",
    "format": "open",
    "prompt": "End of the first month: Express the situation \"You must be between 20 and 40 years old to be eligible for a job\" using an inequality, then write it as an interval and describe its representation on a number line.",
@@ -6256,6 +6366,20 @@
   {
    "id": "g|prep-2|math|en|2#153",
    "lessonId": "g|prep-2|math|en|2",
+   "format": "blank",
+   "prompt": "Find the result in its simplest form: $(\\sqrt{3}-2)^{2}=$ ______",
+   "answer": "$3-4\\sqrt{3}+4=7-4\\sqrt{3}$",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit One - Lesson 3 - Home performance - (1) - 3",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|2#154",
+   "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "Make the denominator an integer: $\\frac{10}{2\\sqrt{5}}$",
    "answer": "$\\frac{10}{2\\sqrt{5}}=\\frac{5}{\\sqrt{5}}=\\frac{5\\sqrt{5}}{5}=\\sqrt{5}$",
@@ -6268,7 +6392,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#154",
+   "id": "g|prep-2|math|en|2#155",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "Make the denominator an integer: $\\frac{10}{5-\\sqrt{15}}$",
@@ -6282,7 +6406,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#155",
+   "id": "g|prep-2|math|en|2#156",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "Find the area of a square whose side length is $2\\sqrt{5}$ cm. (The area of a square whose side length $x$ equals $x^{2}$.)",
@@ -6296,7 +6420,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#156",
+   "id": "g|prep-2|math|en|2#157",
    "lessonId": "g|prep-2|math|en|2",
    "format": "mcq",
    "prompt": "Weekly assessment - Group (A): If $\\frac{x}{3\\sqrt{2}}=\\frac{y}{2\\sqrt{5}}=1$, then the value of $x^{2}+y^{2}=$ ______",
@@ -6316,7 +6440,7 @@
    ]
   },
   {
-   "id": "g|prep-2|math|en|2#157",
+   "id": "g|prep-2|math|en|2#158",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "Weekly assessment - Group (A): Find in the simplest form: $(\\sqrt{5}-2)^{2}+(\\sqrt{5}+3)(\\sqrt{5}-2)$",
@@ -6330,7 +6454,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#158",
+   "id": "g|prep-2|math|en|2#159",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "Weekly assessment - Group (A): Make the denominator of the number $\\frac{6}{\\sqrt{3}}$ an integer.",
@@ -6344,7 +6468,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#159",
+   "id": "g|prep-2|math|en|2#160",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "Weekly assessment - Group (A): Find the area of a rectangle whose two dimensions are $(3\\sqrt{5}+2)$ cm and $(3\\sqrt{5}-2)$ cm.",
@@ -6358,7 +6482,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#160",
+   "id": "g|prep-2|math|en|2#161",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "Weekly assessment - Group (A): If $a\\sqrt{3}-3\\sqrt{3}=5\\sqrt{3}$, find the value of $a$.",
@@ -6372,7 +6496,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#161",
+   "id": "g|prep-2|math|en|2#162",
    "lessonId": "g|prep-2|math|en|2",
    "format": "mcq",
    "prompt": "Weekly assessment - Group (B): If $\\frac{x}{2\\sqrt{2}}=\\frac{y}{2\\sqrt{3}}=1$, then the value of $x^{2}+y^{2}=$ ______",
@@ -6392,7 +6516,7 @@
    ]
   },
   {
-   "id": "g|prep-2|math|en|2#162",
+   "id": "g|prep-2|math|en|2#163",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "Weekly assessment - Group (B): Find in the simplest form: $(\\sqrt{7}-2)^{2}+(\\sqrt{7}+3)(\\sqrt{7}-1)$",
@@ -6406,7 +6530,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#163",
+   "id": "g|prep-2|math|en|2#164",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "Weekly assessment - Group (B): Make the denominator of the number $\\frac{12}{\\sqrt{3}}$ an integer.",
@@ -6420,7 +6544,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#164",
+   "id": "g|prep-2|math|en|2#165",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "Weekly assessment - Group (B): Find the area of a rectangle whose two dimensions are $(3\\sqrt{2}+2)$ cm and $(3\\sqrt{2}-2)$ cm.",
@@ -6434,7 +6558,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#165",
+   "id": "g|prep-2|math|en|2#166",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "Weekly assessment - Group (B): If $a\\sqrt{3}+3\\sqrt{3}=5\\sqrt{3}$, find the value of $a$.",
@@ -6448,7 +6572,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#166",
+   "id": "g|prep-2|math|en|2#167",
    "lessonId": "g|prep-2|math|en|2",
    "format": "mcq",
    "prompt": "Weekly assessment - Group (C): If $\\frac{x}{2\\sqrt{2}}=\\frac{y}{2\\sqrt{5}}=1$, then the value of $x^{2}+y^{2}=$ ______",
@@ -6468,7 +6592,7 @@
    ]
   },
   {
-   "id": "g|prep-2|math|en|2#167",
+   "id": "g|prep-2|math|en|2#168",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "Weekly assessment - Group (C): Find in the simplest form: $(\\sqrt{3}-2)^{2}+(\\sqrt{3}+3)(\\sqrt{3}-2)$",
@@ -6482,7 +6606,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#168",
+   "id": "g|prep-2|math|en|2#169",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "Weekly assessment - Group (C): Make the denominator of the number $\\frac{24}{\\sqrt{3}}$ an integer.",
@@ -6496,7 +6620,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#169",
+   "id": "g|prep-2|math|en|2#170",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "Weekly assessment - Group (C): Find the area of a rectangle whose two dimensions are $(3\\sqrt{3}+2)$ cm and $(3\\sqrt{3}-2)$ cm.",
@@ -6510,7 +6634,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#170",
+   "id": "g|prep-2|math|en|2#171",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "Weekly assessment - Group (C): If $a\\sqrt{3}+3\\sqrt{3}=7\\sqrt{3}$, find the value of $a$.",
@@ -6524,7 +6648,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#171",
+   "id": "g|prep-2|math|en|2#172",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "Weekly assessment - Group (A): Find the value of $(\\sqrt{5}-\\sqrt{2})(\\sqrt{5}+\\sqrt{2})$.",
@@ -6538,7 +6662,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#172",
+   "id": "g|prep-2|math|en|2#173",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "Weekly assessment - Group (B): Find the value of $(\\sqrt{15}-\\sqrt{12})(\\sqrt{15}+\\sqrt{12})$.",
@@ -6552,7 +6676,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#173",
+   "id": "g|prep-2|math|en|2#174",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "Weekly assessment - Group (C): Find the value of $(\\sqrt{7}-\\sqrt{4})(\\sqrt{7}+\\sqrt{4})$.",
@@ -6566,7 +6690,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#174",
+   "id": "g|prep-2|math|en|2#175",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "End of the first month: If $a\\sqrt{3}+3\\sqrt{3}=9\\sqrt{3}$, find the value of $a$.",
@@ -6580,7 +6704,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#175",
+   "id": "g|prep-2|math|en|2#176",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "End of the first month: If $\\frac{x}{\\sqrt{2}}=\\frac{y}{\\sqrt{5}}=1$, find the value of $x^{2}+y^{2}$.",
@@ -6594,7 +6718,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#176",
+   "id": "g|prep-2|math|en|2#177",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "End of the first month: Find in the simplest form: $(\\sqrt{3}-1)^{2}+(\\sqrt{3}+1)(\\sqrt{3}-1)$",
@@ -6608,7 +6732,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#177",
+   "id": "g|prep-2|math|en|2#178",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "End of the first month: If $a=(\\sqrt{7}-\\sqrt{5})$ and $b=\\frac{2}{a}$, find in the simplest form $ab$.",
@@ -6622,7 +6746,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#178",
+   "id": "g|prep-2|math|en|2#179",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "End of the first month: If $a=(\\sqrt{7}-\\sqrt{5})$ and $b=\\frac{2}{a}$, find in the simplest form $a-b$.",
@@ -6636,7 +6760,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#179",
+   "id": "g|prep-2|math|en|2#180",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "End of the first month: If $x=\\sqrt{5}+\\sqrt{3}$ and $y=\\sqrt{5}-\\sqrt{3}$, find in the simplest form $(x+y)^{3}$.",
@@ -6650,7 +6774,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#180",
+   "id": "g|prep-2|math|en|2#181",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "End of the first month: If $x=\\sqrt{5}+\\sqrt{3}$ and $y=\\sqrt{5}-\\sqrt{3}$, find in the simplest form $xy$.",
@@ -6664,7 +6788,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#181",
+   "id": "g|prep-2|math|en|2#182",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "End of the first month: If $x=\\sqrt{5}+\\sqrt{3}$ and $y=\\sqrt{5}-\\sqrt{3}$, find in the simplest form $x-y$.",
@@ -6678,7 +6802,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|2#182",
+   "id": "g|prep-2|math|en|2#183",
    "lessonId": "g|prep-2|math|en|2",
    "format": "open",
    "prompt": "End of the first month: Make the denominator of the number $\\frac{4}{\\sqrt{7}+\\sqrt{3}}$ an integer.",
@@ -8466,6 +8590,20 @@
    "id": "g|prep-2|math|en|3#135",
    "lessonId": "g|prep-2|math|en|3",
    "format": "open",
+   "prompt": "Find in the simplest form: $\\sqrt[3]{16}$",
+   "answer": "$2\\sqrt[3]{2}$",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit One - Lesson 4 - Home performance - 1 - c",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|3#136",
+   "lessonId": "g|prep-2|math|en|3",
+   "format": "open",
    "prompt": "Find in the simplest form: $4\\sqrt{\\frac{1}{2}}$",
    "answer": "$4\\times\\frac{1}{\\sqrt{2}}=\\frac{4\\sqrt{2}}{2}=2\\sqrt{2}$",
    "generated": true,
@@ -8477,7 +8615,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|3#136",
+   "id": "g|prep-2|math|en|3#137",
    "lessonId": "g|prep-2|math|en|3",
    "format": "open",
    "prompt": "Find in the simplest form: $\\sqrt{108}-\\sqrt{48}+2\\sqrt{27}+\\sqrt{75}$",
@@ -8491,7 +8629,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|3#137",
+   "id": "g|prep-2|math|en|3#138",
    "lessonId": "g|prep-2|math|en|3",
    "format": "open",
    "prompt": "Find in the simplest form: $\\sqrt[3]{24}+\\sqrt[3]{81}-5\\sqrt[3]{3}$",
@@ -8505,7 +8643,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|3#138",
+   "id": "g|prep-2|math|en|3#139",
    "lessonId": "g|prep-2|math|en|3",
    "format": "mcq",
    "prompt": "Weekly assessment - Group (A): $\\sqrt[3]{2}+\\sqrt[3]{2}=$ ______",
@@ -8525,7 +8663,7 @@
    ]
   },
   {
-   "id": "g|prep-2|math|en|3#139",
+   "id": "g|prep-2|math|en|3#140",
    "lessonId": "g|prep-2|math|en|3",
    "format": "open",
    "prompt": "Weekly assessment - Group (A): If $x=(\\sqrt{2}-2)$ and $y=(\\sqrt{2}+2)$, find in the simplest form $xy$.",
@@ -8539,7 +8677,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|3#140",
+   "id": "g|prep-2|math|en|3#141",
    "lessonId": "g|prep-2|math|en|3",
    "format": "open",
    "prompt": "Weekly assessment - Group (A): If $x=(\\sqrt{2}-2)$ and $y=(\\sqrt{2}+2)$, find in the simplest form $x+y$.",
@@ -8553,7 +8691,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|3#141",
+   "id": "g|prep-2|math|en|3#142",
    "lessonId": "g|prep-2|math|en|3",
    "format": "open",
    "prompt": "Weekly assessment - Group (A): Find in the simplest form: $\\sqrt[3]{-16}-\\sqrt{28}+\\sqrt[3]{54}-\\frac{14}{\\sqrt{7}}$",
@@ -8567,7 +8705,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|3#142",
+   "id": "g|prep-2|math|en|3#143",
    "lessonId": "g|prep-2|math|en|3",
    "format": "mcq",
    "prompt": "Weekly assessment - Group (B): $\\sqrt[3]{3}+\\sqrt[3]{3}=$ ______",
@@ -8587,7 +8725,7 @@
    ]
   },
   {
-   "id": "g|prep-2|math|en|3#143",
+   "id": "g|prep-2|math|en|3#144",
    "lessonId": "g|prep-2|math|en|3",
    "format": "open",
    "prompt": "Weekly assessment - Group (B): If $x=(\\sqrt{5}-2)$ and $y=(\\sqrt{5}+2)$, find in the simplest form $xy$.",
@@ -8601,7 +8739,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|3#144",
+   "id": "g|prep-2|math|en|3#145",
    "lessonId": "g|prep-2|math|en|3",
    "format": "open",
    "prompt": "Weekly assessment - Group (B): If $x=(\\sqrt{5}-2)$ and $y=(\\sqrt{5}+2)$, find in the simplest form $x+y$.",
@@ -8615,7 +8753,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|3#145",
+   "id": "g|prep-2|math|en|3#146",
    "lessonId": "g|prep-2|math|en|3",
    "format": "open",
    "prompt": "Weekly assessment - Group (B): Find in the simplest form: $\\sqrt{18}+\\sqrt[3]{54}-\\sqrt{\\frac{216}{12}}-\\sqrt[3]{16}$",
@@ -8629,7 +8767,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|3#146",
+   "id": "g|prep-2|math|en|3#147",
    "lessonId": "g|prep-2|math|en|3",
    "format": "mcq",
    "prompt": "Weekly assessment - Group (C): $\\sqrt[3]{5}+\\sqrt[3]{5}=$ ______",
@@ -8649,7 +8787,7 @@
    ]
   },
   {
-   "id": "g|prep-2|math|en|3#147",
+   "id": "g|prep-2|math|en|3#148",
    "lessonId": "g|prep-2|math|en|3",
    "format": "open",
    "prompt": "Weekly assessment - Group (C): If $x=(\\sqrt{3}-5)$ and $y=(\\sqrt{3}+5)$, find in the simplest form $xy$.",
@@ -8663,7 +8801,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|3#148",
+   "id": "g|prep-2|math|en|3#149",
    "lessonId": "g|prep-2|math|en|3",
    "format": "open",
    "prompt": "Weekly assessment - Group (C): If $x=(\\sqrt{3}-5)$ and $y=(\\sqrt{3}+5)$, find in the simplest form $x+y$.",
@@ -8677,7 +8815,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|3#149",
+   "id": "g|prep-2|math|en|3#150",
    "lessonId": "g|prep-2|math|en|3",
    "format": "open",
    "prompt": "Weekly assessment - Group (C): Find in the simplest form: $5\\sqrt{2}-\\frac{1}{2}\\sqrt{200}-\\left(\\sqrt[3]{5}\\times\\sqrt[3]{25}\\right)$",
@@ -8691,7 +8829,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|3#150",
+   "id": "g|prep-2|math|en|3#151",
    "lessonId": "g|prep-2|math|en|3",
    "format": "open",
    "prompt": "End of the first month: Find in the simplest form: $2\\sqrt{32}+\\sqrt{18}+\\sqrt{50}$",
@@ -8705,7 +8843,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|3#151",
+   "id": "g|prep-2|math|en|3#152",
    "lessonId": "g|prep-2|math|en|3",
    "format": "open",
    "prompt": "End of the first month: In the opposite figure, find the area of the triangle whose base is $4\\sqrt{2}$ cm and height $2\\sqrt{2}$ cm.",
@@ -8719,7 +8857,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|3#152",
+   "id": "g|prep-2|math|en|3#153",
    "lessonId": "g|prep-2|math|en|3",
    "format": "open",
    "prompt": "End of the first month: Find the value of $x$ if $x\\sqrt[3]{10}=\\sqrt[3]{80}-\\sqrt[3]{270}$.",
@@ -8733,7 +8871,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|3#153",
+   "id": "g|prep-2|math|en|3#154",
    "lessonId": "g|prep-2|math|en|3",
    "format": "open",
    "prompt": "End of the first month: Find in the simplest form $\\frac{\\sqrt{98}+\\sqrt{18}}{\\sqrt{50}}$.",
@@ -8743,6 +8881,20 @@
    "source": "printed",
    "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
    "sourceRef": "End of the first month - Second - 17",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|3#155",
+   "lessonId": "g|prep-2|math|en|3",
+   "format": "open",
+   "prompt": "End of the first month: Which is greater: the length of the side of a square with a surface area of $25\\ \\text{cm}^{2}$ or the length of the side of a cube with a volume of $216\\ \\text{cm}^{3}$?",
+   "answer": "The square's side is $\\sqrt{25}=5$ cm and the cube's side is $\\sqrt[3]{216}=6$ cm, so the cube's side is greater.",
+   "generated": true,
+   "sourcePage": 20,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "End of the first month - Second - 19",
    "answerSource": "generated",
    "answerStatus": "self_checked"
   },
@@ -10545,6 +10697,34 @@
    "id": "g|prep-2|math|en|4#123",
    "lessonId": "g|prep-2|math|en|4",
    "format": "open",
+   "prompt": "The facade of a skyscraper is rectangular with dimensions $(\\sqrt{2})^{15}$ metres and $(\\sqrt{2})^{9}$ metres. Find the area of the facade.",
+   "answer": "$(\\sqrt{2})^{15}\\times(\\sqrt{2})^{9}=(\\sqrt{2})^{24}=2^{12}=4096\\ \\text{m}^{2}$",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit One - Lesson 5 (Laws of Exponents in Real Numbers) - Class performance - Activity (1)",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|4#124",
+   "lessonId": "g|prep-2|math|en|4",
+   "format": "open",
+   "prompt": "The facade of a skyscraper is rectangular with dimensions $(\\sqrt{2})^{15}$ metres and $(\\sqrt{2})^{9}$ metres. Find the ratio between its dimensions.",
+   "answer": "$\\frac{(\\sqrt{2})^{15}}{(\\sqrt{2})^{9}}=(\\sqrt{2})^{6}=8$",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit One - Lesson 5 - Class performance - Activity (1)",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|4#125",
+   "lessonId": "g|prep-2|math|en|4",
+   "format": "open",
    "prompt": "Find in the simplest form: $\\frac{(36)^{n}\\times(5)^{2n}}{(30)^{2n}}$",
    "answer": "$\\frac{(6^{2})^{n}\\times 25^{n}}{30^{2n}}=\\frac{36^{n}\\times 25^{n}}{900^{n}}=\\frac{900^{n}}{900^{n}}=1$",
    "generated": true,
@@ -10556,7 +10736,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|4#124",
+   "id": "g|prep-2|math|en|4#126",
    "lessonId": "g|prep-2|math|en|4",
    "format": "open",
    "prompt": "Find the value of $\\left(\\frac{3\\sqrt{2}}{2\\sqrt{3}}\\right)^{4}$",
@@ -10570,7 +10750,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|4#125",
+   "id": "g|prep-2|math|en|4#127",
    "lessonId": "g|prep-2|math|en|4",
    "format": "open",
    "prompt": "If $a=\\sqrt{8}$ and $b=\\frac{a}{2}$, find the value of $a^{3}+b^{5}$.",
@@ -10584,7 +10764,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|4#126",
+   "id": "g|prep-2|math|en|4#128",
    "lessonId": "g|prep-2|math|en|4",
    "format": "open",
    "prompt": "Weekly assessment - Group (A): Find in the simplest form: $\\frac{(\\sqrt{3})^{6}\\times(\\sqrt{3})^{4}}{(\\sqrt{3})^{5}\\times(\\sqrt{3})^{3}}$",
@@ -10598,7 +10778,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|4#127",
+   "id": "g|prep-2|math|en|4#129",
    "lessonId": "g|prep-2|math|en|4",
    "format": "open",
    "prompt": "Weekly assessment - Group (B): Find in the simplest form: $\\frac{(\\sqrt{5})^{5}\\times(\\sqrt{5})^{8}}{(\\sqrt{5})^{4}\\times(\\sqrt{5})^{5}}$",
@@ -10612,7 +10792,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|4#128",
+   "id": "g|prep-2|math|en|4#130",
    "lessonId": "g|prep-2|math|en|4",
    "format": "open",
    "prompt": "Weekly assessment - Group (C): Find in the simplest form: $\\frac{(\\sqrt{7})^{6}\\times(\\sqrt{7})^{2}}{(\\sqrt{7})^{3}\\times\\sqrt{7}}$",
@@ -10626,7 +10806,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|4#129",
+   "id": "g|prep-2|math|en|4#131",
    "lessonId": "g|prep-2|math|en|4",
    "format": "open",
    "prompt": "End of the first month: Find in the simplest form $\\left(\\frac{\\sqrt{3}}{\\sqrt[3]{3}}\\right)^{6}$",
@@ -10640,7 +10820,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|4#130",
+   "id": "g|prep-2|math|en|4#132",
    "lessonId": "g|prep-2|math|en|4",
    "format": "open",
    "prompt": "End of the first month: If $x=2\\sqrt{2}$ and $y=3\\sqrt[3]{3}$, find the value of $y^{3}-x^{4}$.",
@@ -10654,7 +10834,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|4#131",
+   "id": "g|prep-2|math|en|4#133",
    "lessonId": "g|prep-2|math|en|4",
    "format": "open",
    "prompt": "End of the first month: Find in the simplest form $\\frac{(\\sqrt{3})^{n}\\times(\\sqrt{2})^{n+2}}{(\\sqrt{6})^{n}}$.",
@@ -10668,7 +10848,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|4#132",
+   "id": "g|prep-2|math|en|4#134",
    "lessonId": "g|prep-2|math|en|4",
    "format": "open",
    "prompt": "End of the first month: If $x=\\sqrt{2}$ and $y=2$, find in the simplest form $x^{-10}y^{10}$.",
@@ -10682,7 +10862,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|4#133",
+   "id": "g|prep-2|math|en|4#135",
    "lessonId": "g|prep-2|math|en|4",
    "format": "open",
    "prompt": "End of the first month: If $3^{x}=5$, find the numerical value of $3^{x+1}$.",
@@ -10696,7 +10876,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|4#134",
+   "id": "g|prep-2|math|en|4#136",
    "lessonId": "g|prep-2|math|en|4",
    "format": "open",
    "prompt": "End of the first month: If $3^{x}=5$, find the numerical value of $3^{x-1}$.",
@@ -10710,7 +10890,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|4#135",
+   "id": "g|prep-2|math|en|4#137",
    "lessonId": "g|prep-2|math|en|4",
    "format": "open",
    "prompt": "End of the first month: If $3^{x}=5$, find the numerical value of $3^{x+2}+3^{x+3}$.",
@@ -12635,6 +12815,20 @@
    "id": "g|prep-2|math|en|5#141",
    "lessonId": "g|prep-2|math|en|5",
    "format": "open",
+   "prompt": "Factorise by taking out the greatest common factor: $9x^{2}+6xy$",
+   "answer": "$3x(3x+2y)$",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Two - Lesson 1 - Home performance - 1 - b",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|5#142",
+   "lessonId": "g|prep-2|math|en|5",
+   "format": "open",
    "prompt": "Factorise by taking out the greatest common factor: $8m^{3}-12m^{2}n+20mn^{2}$",
    "answer": "$4m(2m^{2}-3mn+5n^{2})$",
    "generated": true,
@@ -12646,7 +12840,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|5#142",
+   "id": "g|prep-2|math|en|5#143",
    "lessonId": "g|prep-2|math|en|5",
    "format": "open",
    "prompt": "Factorise by taking out the greatest common factor: $(x+4)^{2}+3(x+4)$",
@@ -12660,7 +12854,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|5#143",
+   "id": "g|prep-2|math|en|5#144",
    "lessonId": "g|prep-2|math|en|5",
    "format": "mcq",
    "prompt": "Weekly assessment - Group (A): $5x^{2}+15xy=5x(\\ldots+\\ldots)$",
@@ -12680,7 +12874,7 @@
    ]
   },
   {
-   "id": "g|prep-2|math|en|5#144",
+   "id": "g|prep-2|math|en|5#145",
    "lessonId": "g|prep-2|math|en|5",
    "format": "open",
    "prompt": "Weekly assessment - Group (A): Factorise by taking out the greatest common factor: $6x^{2}-2x^{3}+6x^{4}$",
@@ -12694,7 +12888,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|5#145",
+   "id": "g|prep-2|math|en|5#146",
    "lessonId": "g|prep-2|math|en|5",
    "format": "open",
    "prompt": "Weekly assessment - Group (A): Factorise by taking out the greatest common factor: $x(x+5)-3(x+5)$",
@@ -12708,7 +12902,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|5#146",
+   "id": "g|prep-2|math|en|5#147",
    "lessonId": "g|prep-2|math|en|5",
    "format": "open",
    "prompt": "Weekly assessment - Group (A): Find in $\\mathbb{R}$ the solution set of the equation $5y^{2}-25y=0$.",
@@ -12722,7 +12916,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|5#147",
+   "id": "g|prep-2|math|en|5#148",
    "lessonId": "g|prep-2|math|en|5",
    "format": "open",
    "prompt": "Weekly assessment - Group (A): What is the greatest common factor of $12x^{3}+6x^{2}$?",
@@ -12736,7 +12930,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|5#148",
+   "id": "g|prep-2|math|en|5#149",
    "lessonId": "g|prep-2|math|en|5",
    "format": "mcq",
    "prompt": "Weekly assessment - Group (B): $6x^{2}+18xy=6x(\\ldots+\\ldots)$",
@@ -12756,7 +12950,7 @@
    ]
   },
   {
-   "id": "g|prep-2|math|en|5#149",
+   "id": "g|prep-2|math|en|5#150",
    "lessonId": "g|prep-2|math|en|5",
    "format": "open",
    "prompt": "Weekly assessment - Group (B): Factorise by taking out the greatest common factor: $5x^{2}-10x^{3}+15x^{4}$",
@@ -12770,7 +12964,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|5#150",
+   "id": "g|prep-2|math|en|5#151",
    "lessonId": "g|prep-2|math|en|5",
    "format": "open",
    "prompt": "Weekly assessment - Group (B): Factorise by taking out the greatest common factor: $x(x+1)-7(x+1)$",
@@ -12784,7 +12978,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|5#151",
+   "id": "g|prep-2|math|en|5#152",
    "lessonId": "g|prep-2|math|en|5",
    "format": "open",
    "prompt": "Weekly assessment - Group (B): Find in $\\mathbb{R}$ the solution set of the equation $9y^{2}-18y=0$.",
@@ -12798,7 +12992,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|5#152",
+   "id": "g|prep-2|math|en|5#153",
    "lessonId": "g|prep-2|math|en|5",
    "format": "open",
    "prompt": "Weekly assessment - Group (B): What is the greatest common factor of $12x^{2}+8x$?",
@@ -12812,7 +13006,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|5#153",
+   "id": "g|prep-2|math|en|5#154",
    "lessonId": "g|prep-2|math|en|5",
    "format": "mcq",
    "prompt": "Weekly assessment - Group (C): $4x^{2}+12xy=4x(\\ldots+\\ldots)$",
@@ -12832,7 +13026,7 @@
    ]
   },
   {
-   "id": "g|prep-2|math|en|5#154",
+   "id": "g|prep-2|math|en|5#155",
    "lessonId": "g|prep-2|math|en|5",
    "format": "open",
    "prompt": "Weekly assessment - Group (C): Factorise by taking out the greatest common factor: $4x-12x^{2}+16x^{3}$",
@@ -12846,7 +13040,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|5#155",
+   "id": "g|prep-2|math|en|5#156",
    "lessonId": "g|prep-2|math|en|5",
    "format": "open",
    "prompt": "Weekly assessment - Group (C): Factorise by taking out the greatest common factor: $a(a+4)-3(a+4)$",
@@ -12860,7 +13054,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|5#156",
+   "id": "g|prep-2|math|en|5#157",
    "lessonId": "g|prep-2|math|en|5",
    "format": "open",
    "prompt": "Weekly assessment - Group (C): Find in $\\mathbb{R}$ the solution set of the equation $10y^{2}-30y=0$.",
@@ -12874,7 +13068,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|5#157",
+   "id": "g|prep-2|math|en|5#158",
    "lessonId": "g|prep-2|math|en|5",
    "format": "open",
    "prompt": "Weekly assessment - Group (C): What is the greatest common factor of $9x^{3}+3x^{2}$?",
@@ -12888,7 +13082,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|5#158",
+   "id": "g|prep-2|math|en|5#159",
    "lessonId": "g|prep-2|math|en|5",
    "format": "mcq",
    "prompt": "End of the first month: $6x^{2}+18xy=6x(\\ldots+\\ldots)$",
@@ -12908,7 +13102,7 @@
    ]
   },
   {
-   "id": "g|prep-2|math|en|5#159",
+   "id": "g|prep-2|math|en|5#160",
    "lessonId": "g|prep-2|math|en|5",
    "format": "open",
    "prompt": "End of the first month: Find in $\\mathbb{R}$ the solution set of $x^{2}+25x=0$.",
@@ -12922,7 +13116,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|5#160",
+   "id": "g|prep-2|math|en|5#161",
    "lessonId": "g|prep-2|math|en|5",
    "format": "open",
    "prompt": "End of the first month: Find the value by removing the greatest common factor: $25\\times 11+25\\times 18-25\\times 9$",
@@ -12936,7 +13130,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|5#161",
+   "id": "g|prep-2|math|en|5#162",
    "lessonId": "g|prep-2|math|en|5",
    "format": "open",
    "prompt": "End of the first month: Find the value by removing the greatest common factor: $14^{2}+14\\times 4-14\\times 8$",
@@ -12950,7 +13144,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|5#162",
+   "id": "g|prep-2|math|en|5#163",
    "lessonId": "g|prep-2|math|en|5",
    "format": "open",
    "prompt": "End of the first month: Find the value by removing the greatest common factor: $45\\times 55+45\\times 46-45$",
@@ -12964,7 +13158,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|5#163",
+   "id": "g|prep-2|math|en|5#164",
    "lessonId": "g|prep-2|math|en|5",
    "format": "open",
    "prompt": "End of the first month: Factorise by taking out the greatest common factor: $(x-5)^{2}-2(x-5)$",
@@ -12978,7 +13172,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|5#164",
+   "id": "g|prep-2|math|en|5#165",
    "lessonId": "g|prep-2|math|en|5",
    "format": "open",
    "prompt": "End of the first month: Find in $\\mathbb{R}$ the solution set of the equation $x^{2}=4x$.",
@@ -14541,6 +14735,48 @@
    "id": "g|prep-2|math|en|6#132",
    "lessonId": "g|prep-2|math|en|6",
    "format": "open",
+   "prompt": "Factorise completely: $2x^{2}-16x+30$",
+   "answer": "$2(x^{2}-8x+15)=2(x-3)(x-5)$",
+   "generated": true,
+   "sourcePage": 19,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Two - Lesson 2 - Home performance - 1 - 2",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|6#133",
+   "lessonId": "g|prep-2|math|en|6",
+   "format": "open",
+   "prompt": "Factorise completely: $-x^{2}+3x+10$",
+   "answer": "$-(x^{2}-3x-10)=-(x-5)(x+2)$",
+   "generated": true,
+   "sourcePage": 19,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Two - Lesson 2 - Home performance - 1 - 3",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|6#134",
+   "lessonId": "g|prep-2|math|en|6",
+   "format": "open",
+   "prompt": "Factorise completely: $9x^{2}-9x-4$",
+   "answer": "$(3x-4)(3x+1)$",
+   "generated": true,
+   "sourcePage": 19,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Two - Lesson 2 - Home performance - 1 - 6",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|6#135",
+   "lessonId": "g|prep-2|math|en|6",
+   "format": "open",
    "prompt": "Find the positive integer values of $b$ that make $x^{2}+bx+6$ factorisable.",
    "answer": "The two factors of $6$ are $1\\times 6$ giving $b=7$, and $2\\times 3$ giving $b=5$; so $b=5$ or $b=7$.",
    "generated": true,
@@ -14552,7 +14788,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|6#133",
+   "id": "g|prep-2|math|en|6#136",
    "lessonId": "g|prep-2|math|en|6",
    "format": "open",
    "prompt": "Find the positive integer values of $b$ that make $x^{2}+5x+b$ factorisable.",
@@ -16593,6 +16829,34 @@
    "id": "g|prep-2|math|en|7#152",
    "lessonId": "g|prep-2|math|en|7",
    "format": "open",
+   "prompt": "Factorise: $9x^{2}-30x+25$",
+   "answer": "$(3x-5)^{2}$",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Two - Lesson 3 - Home performance - 1 - 2",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|7#153",
+   "lessonId": "g|prep-2|math|en|7",
+   "format": "open",
+   "prompt": "Find the value of $b$ that makes $x^{2}+bx+81$ a perfect square.",
+   "answer": "$x^{2}+bx+81=(x+9)^{2}=x^{2}+18x+81$, so $b=18$.",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Two - Lesson 3 - Home performance - 2 - 1",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|7#154",
+   "lessonId": "g|prep-2|math|en|7",
+   "format": "open",
    "prompt": "Factorise: $x^{3}+125$",
    "answer": "$(x+5)(x^{2}-5x+25)$",
    "generated": true,
@@ -16604,7 +16868,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|7#153",
+   "id": "g|prep-2|math|en|7#155",
    "lessonId": "g|prep-2|math|en|7",
    "format": "open",
    "prompt": "Factorise: $8x^{3}-27$",
@@ -16618,7 +16882,35 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|7#154",
+   "id": "g|prep-2|math|en|7#156",
+   "lessonId": "g|prep-2|math|en|7",
+   "format": "open",
+   "prompt": "If $a-b=4$ and $a^{2}-b^{2}=24$, find the value of $a+b$.",
+   "answer": "$a^{2}-b^{2}=(a-b)(a+b)$, so $24=4(a+b)$ and $a+b=6$.",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Two - Lesson 3 - Home performance - 4",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|7#157",
+   "lessonId": "g|prep-2|math|en|7",
+   "format": "open",
+   "prompt": "Find in $\\mathbb{R}$ the solution set of the equation: $x^{3}=49x$",
+   "answer": "$x^{3}-49x=0$, so $x(x-7)(x+7)=0$; the solution set is $\\{-7,0,7\\}$.",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Two - Lesson 3 - Home performance - 5",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|7#158",
    "lessonId": "g|prep-2|math|en|7",
    "format": "mcq",
    "prompt": "Weekly assessment - Group (A): If the polynomial $(9x^{2}+bx+1)$ is a perfect square, then the value of $b$ is ______",
@@ -16638,7 +16930,7 @@
    ]
   },
   {
-   "id": "g|prep-2|math|en|7#155",
+   "id": "g|prep-2|math|en|7#159",
    "lessonId": "g|prep-2|math|en|7",
    "format": "open",
    "prompt": "Weekly assessment - Group (A): If $(x+b)(x+3)=x^{2}+ax+15$, what is the value of $a+b$?",
@@ -16652,7 +16944,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|7#156",
+   "id": "g|prep-2|math|en|7#160",
    "lessonId": "g|prep-2|math|en|7",
    "format": "open",
    "prompt": "Weekly assessment - Group (A): Factorise completely: $2x^{2}-7x+6$",
@@ -16666,7 +16958,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|7#157",
+   "id": "g|prep-2|math|en|7#161",
    "lessonId": "g|prep-2|math|en|7",
    "format": "open",
    "prompt": "Weekly assessment - Group (A): Factorise completely: $x^{3}+64$",
@@ -16680,7 +16972,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|7#158",
+   "id": "g|prep-2|math|en|7#162",
    "lessonId": "g|prep-2|math|en|7",
    "format": "open",
    "prompt": "Weekly assessment - Group (A): Factorise completely: $a^{2}b^{2}-4$",
@@ -16694,7 +16986,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|7#159",
+   "id": "g|prep-2|math|en|7#163",
    "lessonId": "g|prep-2|math|en|7",
    "format": "mcq",
    "prompt": "Weekly assessment - Group (B): If the polynomial $(16x^{2}+bx+1)$ is a perfect square, then the value of $b$ is ______",
@@ -16714,7 +17006,7 @@
    ]
   },
   {
-   "id": "g|prep-2|math|en|7#160",
+   "id": "g|prep-2|math|en|7#164",
    "lessonId": "g|prep-2|math|en|7",
    "format": "open",
    "prompt": "Weekly assessment - Group (B): If $(x+b)(x+3)=x^{2}+ax+15$, what is the value of $ab$?",
@@ -16728,7 +17020,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|7#161",
+   "id": "g|prep-2|math|en|7#165",
    "lessonId": "g|prep-2|math|en|7",
    "format": "open",
    "prompt": "Weekly assessment - Group (B): Factorise completely: $9x^{2}-12x+4$",
@@ -16742,7 +17034,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|7#162",
+   "id": "g|prep-2|math|en|7#166",
    "lessonId": "g|prep-2|math|en|7",
    "format": "open",
    "prompt": "Weekly assessment - Group (B): Factorise completely: $x^{3}+27$",
@@ -16756,7 +17048,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|7#163",
+   "id": "g|prep-2|math|en|7#167",
    "lessonId": "g|prep-2|math|en|7",
    "format": "open",
    "prompt": "Weekly assessment - Group (B): Factorise completely: $a^{2}b^{2}-9$",
@@ -16770,7 +17062,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|7#164",
+   "id": "g|prep-2|math|en|7#168",
    "lessonId": "g|prep-2|math|en|7",
    "format": "mcq",
    "prompt": "Weekly assessment - Group (C): If the polynomial $(25x^{2}+bx+1)$ is a perfect square, then the value of $b$ is ______",
@@ -16790,7 +17082,7 @@
    ]
   },
   {
-   "id": "g|prep-2|math|en|7#165",
+   "id": "g|prep-2|math|en|7#169",
    "lessonId": "g|prep-2|math|en|7",
    "format": "open",
    "prompt": "Weekly assessment - Group (C): If $(x+b)(x+3)=x^{2}+ax+15$, what is the value of $a-b$?",
@@ -16804,7 +17096,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|7#166",
+   "id": "g|prep-2|math|en|7#170",
    "lessonId": "g|prep-2|math|en|7",
    "format": "open",
    "prompt": "Weekly assessment - Group (C): Factorise completely: $5x^{2}-28x-12$",
@@ -16818,7 +17110,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|7#167",
+   "id": "g|prep-2|math|en|7#171",
    "lessonId": "g|prep-2|math|en|7",
    "format": "open",
    "prompt": "Weekly assessment - Group (C): Factorise completely: $x^{3}+216$",
@@ -16832,7 +17124,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|7#168",
+   "id": "g|prep-2|math|en|7#172",
    "lessonId": "g|prep-2|math|en|7",
    "format": "open",
    "prompt": "Weekly assessment - Group (C): Factorise completely: $a^{2}b^{2}-100$",
@@ -18562,6 +18854,40 @@
   {
    "id": "g|prep-2|math|en|8#138",
    "lessonId": "g|prep-2|math|en|8",
+   "format": "mcq",
+   "prompt": "Weekly assessment - Group (A): If $x^{2}+b=12$ and $x+a=6$, then the numerical value of the expression $x^{3}+ax^{2}+bx+ab$ is ______",
+   "answer": "72",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Weekly assessment - Group (A) - First - 1",
+   "answerSource": "generated",
+   "answerStatus": "self_checked",
+   "options": [
+    "6",
+    "12",
+    "18",
+    "72"
+   ]
+  },
+  {
+   "id": "g|prep-2|math|en|8#139",
+   "lessonId": "g|prep-2|math|en|8",
+   "format": "open",
+   "prompt": "Weekly assessment - Group (A): Completing the perfect square for the expression $x^{2}+9$, we add to it ______",
+   "answer": "$6x$ (or $-6x$), since $x^{2}+6x+9=(x+3)^{2}$.",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Weekly assessment - Group (A) - Second - 2",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|8#140",
+   "lessonId": "g|prep-2|math|en|8",
    "format": "open",
    "prompt": "Weekly assessment - Group (A): Factorise: $x^{2}+2x+xy+2y$",
    "answer": "$x(x+2)+y(x+2)=(x+2)(x+y)$",
@@ -18574,7 +18900,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|8#139",
+   "id": "g|prep-2|math|en|8#141",
    "lessonId": "g|prep-2|math|en|8",
    "format": "open",
    "prompt": "Weekly assessment - Group (A): Factorise: $4x^{4}+1$",
@@ -18588,7 +18914,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|8#140",
+   "id": "g|prep-2|math|en|8#142",
    "lessonId": "g|prep-2|math|en|8",
    "format": "open",
    "prompt": "Weekly assessment - Group (A): Solve the equation $x^{2}+7x-60=0$ in $\\mathbb{R}$.",
@@ -18602,7 +18928,41 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|8#141",
+   "id": "g|prep-2|math|en|8#143",
+   "lessonId": "g|prep-2|math|en|8",
+   "format": "mcq",
+   "prompt": "Weekly assessment - Group (B): If $x^{2}+b=15$ and $x+a=5$, then the numerical value of the expression $x^{3}+ax^{2}+bx+ab$ is ______",
+   "answer": "75",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Weekly assessment - Group (B) - First - 1",
+   "answerSource": "generated",
+   "answerStatus": "self_checked",
+   "options": [
+    "5",
+    "75",
+    "20",
+    "15"
+   ]
+  },
+  {
+   "id": "g|prep-2|math|en|8#144",
+   "lessonId": "g|prep-2|math|en|8",
+   "format": "open",
+   "prompt": "Weekly assessment - Group (B): Completing the perfect square for the expression $x^{2}+6x$, we add to it ______",
+   "answer": "$9$, since $x^{2}+6x+9=(x+3)^{2}$.",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Weekly assessment - Group (B) - Second - 2",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|8#145",
    "lessonId": "g|prep-2|math|en|8",
    "format": "open",
    "prompt": "Weekly assessment - Group (B): Factorise: $k^{4}+64$",
@@ -18616,7 +18976,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|8#142",
+   "id": "g|prep-2|math|en|8#146",
    "lessonId": "g|prep-2|math|en|8",
    "format": "open",
    "prompt": "Weekly assessment - Group (B): Solve the equation $x^{2}-6x+8=0$ in $\\mathbb{R}$.",
@@ -18630,7 +18990,41 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|8#143",
+   "id": "g|prep-2|math|en|8#147",
+   "lessonId": "g|prep-2|math|en|8",
+   "format": "mcq",
+   "prompt": "Weekly assessment - Group (C): If $x^{2}+b=18$ and $x+a=3$, then the numerical value of the expression $x^{3}+ax^{2}+bx+ab$ is ______",
+   "answer": "54",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Weekly assessment - Group (C) - First - 1",
+   "answerSource": "generated",
+   "answerStatus": "self_checked",
+   "options": [
+    "54",
+    "21",
+    "15",
+    "6"
+   ]
+  },
+  {
+   "id": "g|prep-2|math|en|8#148",
+   "lessonId": "g|prep-2|math|en|8",
+   "format": "open",
+   "prompt": "Weekly assessment - Group (C): Completing the perfect square for the expression $x^{2}+16$, we add to it ______",
+   "answer": "$8x$ (or $-8x$), since $x^{2}+8x+16=(x+4)^{2}$.",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Weekly assessment - Group (C) - Second - 2",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|8#149",
    "lessonId": "g|prep-2|math|en|8",
    "format": "open",
    "prompt": "Weekly assessment - Group (C): Factorise: $45x^{3}+20x^{2}+9x+4$",
@@ -18644,7 +19038,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|8#144",
+   "id": "g|prep-2|math|en|8#150",
    "lessonId": "g|prep-2|math|en|8",
    "format": "open",
    "prompt": "Weekly assessment - Group (C): Factorise: $x^{4}+y^{4}$",
@@ -18658,7 +19052,7 @@
    "answerStatus": "self_checked"
   },
   {
-   "id": "g|prep-2|math|en|8#145",
+   "id": "g|prep-2|math|en|8#151",
    "lessonId": "g|prep-2|math|en|8",
    "format": "open",
    "prompt": "Weekly assessment - Group (C): Solve the equation $x^{2}+8x+15=0$ in $\\mathbb{R}$.",
@@ -28795,6 +29189,146 @@
    "answerSource": "generated"
   },
   {
+   "id": "g|prep-2|math|en|15#123",
+   "lessonId": "g|prep-2|math|en|15",
+   "format": "open",
+   "prompt": "Form the frequency table with sets to represent the following data, using the intervals $10-$, $20-$, $30-$, $40-$ (and $0-$ for the marks below 10): 38, 11, 21, 39, 11, 33, 40, 10, 47, 25, 39, 35, 15, 18, 20, 33, 14, 8, 43, 35, 27, 19, 32, 39, 12, 33, 40, 10, 27, 42.",
+   "answer": "The table is: $0-$ : $1$; $10-$ : $9$; $20-$ : $5$; $30-$ : $10$; $40-$ : $5$; total $30$ students.",
+   "generated": true,
+   "sourcePage": 51,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 1 (Ascending cumulative frequency table and its graphical representation) - Home performance - (1)",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|15#124",
+   "lessonId": "g|prep-2|math|en|15",
+   "format": "open",
+   "prompt": "From the heights table ($110-$ : $5$, $115-$ : $12$, $120-$ : $17$, $125-$ : $28$, $130-$ : $18$, $135-$ : $14$, $140-$ : $6$, sum $100$), what is the number of students whose heights are less than $140$ cm?",
+   "answer": "$100-6=94$ students.",
+   "generated": true,
+   "sourcePage": 51,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 1 - Home performance - (2) - 2",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|15#125",
+   "lessonId": "g|prep-2|math|en|15",
+   "format": "open",
+   "prompt": "For the masses of the $20$ students given by the stem and leaves diagram (stems $2$, $3$, $4$, $5$, $6$ with leaves $5$, $6$; $0$, $2$, $3$, $5$, $5$; $2$, $4$, $6$, $6$, $7$, $9$; $1$, $4$, $7$, $8$, $8$; $0$, $1$), form the ascending cumulative frequency table.",
+   "answer": "less than $30$ : $2$; less than $40$ : $7$; less than $50$ : $13$; less than $60$ : $18$; less than $70$ : $20$.",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 1 - (5) - 2",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|15#126",
+   "lessonId": "g|prep-2|math|en|15",
+   "format": "open",
+   "prompt": "For the masses of the $20$ students given by the stem and leaves diagram (stems $2$, $3$, $4$, $5$, $6$ with leaves $5$, $6$; $0$, $2$, $3$, $5$, $5$; $2$, $4$, $6$, $6$, $7$, $9$; $1$, $4$, $7$, $8$, $8$; $0$, $1$), find the percentage of the number of students whose masses are less than $40$ kilograms.",
+   "answer": "$\\dfrac{7}{20}=0.35=35\\%$.",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 1 - (5) - 3",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|15#127",
+   "lessonId": "g|prep-2|math|en|15",
+   "format": "open",
+   "prompt": "For the daily studying hours table ($1-$ : $5$, $2-$ : $8$, $3-$ : $12$, $4-$ : $9$, $5-$ : $6$, sum $40$), form the ascending cumulative frequency table.",
+   "answer": "less than $2$ : $5$; less than $3$ : $13$; less than $4$ : $25$; less than $5$ : $34$; less than $6$ : $40$.",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 1 - Weekly assessment - Group (A) - Second - 2",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|15#128",
+   "lessonId": "g|prep-2|math|en|15",
+   "format": "open",
+   "prompt": "For the daily studying hours table ($1-$ : $5$, $2-$ : $8$, $3-$ : $12$, $4-$ : $9$, $5-$ : $6$, sum $40$), find the number of students whose studying hours are less than $4$ hours.",
+   "answer": "$5+8+12=25$ students.",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 1 - Weekly assessment - Group (A) - Second - 4",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|15#129",
+   "lessonId": "g|prep-2|math|en|15",
+   "format": "open",
+   "prompt": "For the daily studying hours table ($2-$ : $6$, $3-$ : $9$, $4-$ : $12$, $5-$ : $8$, $6-$ : $5$, sum $40$), form the ascending cumulative frequency table.",
+   "answer": "less than $3$ : $6$; less than $4$ : $15$; less than $5$ : $27$; less than $6$ : $35$; less than $7$ : $40$.",
+   "generated": true,
+   "sourcePage": 54,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 1 - Weekly assessment - Group (B) - Second - 2",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|15#130",
+   "lessonId": "g|prep-2|math|en|15",
+   "format": "open",
+   "prompt": "For the daily studying hours table ($2-$ : $6$, $3-$ : $9$, $4-$ : $12$, $5-$ : $8$, $6-$ : $5$, sum $40$), find the number of students whose studying hours are less than $3$ hours.",
+   "answer": "$6$ students.",
+   "generated": true,
+   "sourcePage": 54,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 1 - Weekly assessment - Group (B) - Second - 4",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|15#131",
+   "lessonId": "g|prep-2|math|en|15",
+   "format": "open",
+   "prompt": "For the daily studying hours table ($1-$ : $7$, $2-$ : $9$, $3-$ : $11$, $4-$ : $8$, $5-$ : $5$, sum $40$), form the ascending cumulative frequency table.",
+   "answer": "less than $2$ : $7$; less than $3$ : $16$; less than $4$ : $27$; less than $5$ : $35$; less than $6$ : $40$.",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 1 - Weekly assessment - Group (C) - Second - 2",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|15#132",
+   "lessonId": "g|prep-2|math|en|15",
+   "format": "open",
+   "prompt": "For the daily studying hours table ($1-$ : $7$, $2-$ : $9$, $3-$ : $11$, $4-$ : $8$, $5-$ : $5$, sum $40$), find the number of students whose studying hours are less than $2$ hours.",
+   "answer": "$7$ students.",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 1 - Weekly assessment - Group (C) - Second - 4",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
    "id": "g|prep-2|math|en|16#1",
    "lessonId": "g|prep-2|math|en|16",
    "format": "open",
@@ -30646,23 +31180,501 @@
    "source": "printed",
    "sourceBook": "كتاب الأداءات والتقييمات - Mathematics - Second Preparatory - First Term",
    "answerSource": "generated"
+  },
+  {
+   "id": "g|prep-2|math|en|16#129",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "The mathematics teacher chose one row of the class that contains $11$ students and asked each student separately about the number of hours he or she spends in studying each day. The answers were: $2, 4, 3, 5, 2, 3, 4, 1, 3, 5$ and $3$. Arrange these values in an ascending order, then find the arithmetic mean of these values.",
+   "answer": "Ascending order: $1, 2, 2, 3, 3, 3, 3, 4, 4, 5, 5$. The sum is $35$, so the arithmetic mean is $\\dfrac{35}{11}\\approx 3.18$ hours.",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 2 (Measurements of the central tendency for the frequency table with intervals) - Activity (1) - 1",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#130",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "For the $11$ answers about the daily number of studying hours ($2, 4, 3, 5, 2, 3, 4, 1, 3, 5, 3$), find the most repeated value.",
+   "answer": "The most repeated value is $3$, which is repeated $4$ times.",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 2 - Activity (1) - 2",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#131",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "For the $11$ answers about the daily number of studying hours ($2, 4, 3, 5, 2, 3, 4, 1, 3, 5, 3$), find the value that lies at the middle of the values.",
+   "answer": "After arranging them ($1, 2, 2, 3, 3, 3, 3, 4, 4, 5, 5$) the middle value is the sixth one, so the median is $3$.",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 2 - Activity (1) - 3",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#132",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "If $\\sum f = 50$ and $\\sum (f \\cdot x_m) = 1700$, find the arithmetic mean $\\bar{x}$.",
+   "answer": "$\\bar{x} = \\dfrac{\\sum (f \\cdot x_m)}{\\sum f} = \\dfrac{1700}{50} = 34$.",
+   "generated": true,
+   "sourcePage": 57,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 2 - Home performance - (1)",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#133",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "mcq",
+   "prompt": "If $\\sum f = 20$ and $\\sum (f \\cdot x_m) = 100$, then the arithmetic mean $\\bar{x} = \\ldots\\ldots$",
+   "answer": "$5$",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 2 - Weekly assessment - Group (A) - First - (1)",
+   "answerSource": "generated",
+   "answerStatus": "self_checked",
+   "options": [
+    "$120$",
+    "$80$",
+    "$50$",
+    "$5$"
+   ]
+  },
+  {
+   "id": "g|prep-2|math|en|16#134",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "For the marks table ($10-$ : $10$, $20-$ : $20$, $30-$ : $30$, $40-$ : $24$, $50-$ : $16$), form the ascending cumulative frequency table, then find the median.",
+   "answer": "less than $20$ : $10$; less than $30$ : $30$; less than $40$ : $60$; less than $50$ : $84$; less than $60$ : $100$. Since $\\dfrac{n}{2}=50$ lies in the set $30-$, the median is $30 + \\dfrac{50-30}{30}\\times 10 \\approx 36.7$ marks.",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 2 - Weekly assessment - Group (A) - Second - 2",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#135",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "For the marks table ($10-$ : $10$, $20-$ : $20$, $30-$ : $30$, $40-$ : $24$, $50-$ : $16$), find the mode from the histogram.",
+   "answer": "The modal class is $30-$, so the mode is $30 + \\dfrac{30-20}{(30-20)+(30-24)}\\times 10 = 30 + \\dfrac{10}{16}\\times 10 = 36.25$ marks.",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 2 - Weekly assessment - Group (A) - Second - 3",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#136",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "Find the mode for the opposite frequency distribution: marks $10$ : frequency $5$, marks $20$ : frequency $12$, marks $30$ : frequency $8$.",
+   "answer": "The mode is $20$, because it has the greatest frequency ($12$).",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 2 - Weekly assessment - Group (A) - Second - 4",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#137",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "mcq",
+   "prompt": "If $\\sum f = 20$ and $\\sum (f \\cdot x_m) = 200$, then the arithmetic mean $\\bar{x} = \\ldots\\ldots$",
+   "answer": "$10$",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 2 - Weekly assessment - Group (B) - First - (1)",
+   "answerSource": "generated",
+   "answerStatus": "self_checked",
+   "options": [
+    "$200$",
+    "$180$",
+    "$50$",
+    "$10$"
+   ]
+  },
+  {
+   "id": "g|prep-2|math|en|16#138",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "For the marks table ($10-$ : $12$, $20-$ : $30$, $30-$ : $20$, $40-$ : $24$, $50-$ : $14$), form the ascending cumulative frequency table, then find the median.",
+   "answer": "less than $20$ : $12$; less than $30$ : $42$; less than $40$ : $62$; less than $50$ : $86$; less than $60$ : $100$. The median lies in the set $30-$, so it is $30 + \\dfrac{50-42}{20}\\times 10 = 34$ marks.",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 2 - Weekly assessment - Group (B) - Second - 2",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#139",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "For the marks table ($10-$ : $12$, $20-$ : $30$, $30-$ : $20$, $40-$ : $24$, $50-$ : $14$), find the mode from the histogram.",
+   "answer": "The modal class is $20-$, so the mode is $20 + \\dfrac{30-12}{(30-12)+(30-20)}\\times 10 = 20 + \\dfrac{18}{28}\\times 10 \\approx 26.4$ marks.",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 2 - Weekly assessment - Group (B) - Second - 3",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#140",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "Find the mode for the opposite frequency distribution: marks $10$ : frequency $15$, marks $20$ : frequency $12$, marks $30$ : frequency $8$.",
+   "answer": "The mode is $10$, because it has the greatest frequency ($15$).",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 2 - Weekly assessment - Group (B) - Second - 4",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#141",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "mcq",
+   "prompt": "If $\\sum f = 20$ and $\\sum (f \\cdot x_m) = 500$, then the arithmetic mean $\\bar{x} = \\ldots\\ldots$",
+   "answer": "$25$",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 2 - Weekly assessment - Group (C) - First - (1)",
+   "answerSource": "generated",
+   "answerStatus": "self_checked",
+   "options": [
+    "$25$",
+    "$100$",
+    "$480$",
+    "$520$"
+   ]
+  },
+  {
+   "id": "g|prep-2|math|en|16#142",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "For the marks table ($10-$ : $15$, $20-$ : $24$, $30-$ : $30$, $40-$ : $20$, $50-$ : $11$), form the ascending cumulative frequency table, then find the median.",
+   "answer": "less than $20$ : $15$; less than $30$ : $39$; less than $40$ : $69$; less than $50$ : $89$; less than $60$ : $100$. The median lies in the set $30-$, so it is $30 + \\dfrac{50-39}{30}\\times 10 \\approx 33.7$ marks.",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 2 - Weekly assessment - Group (C) - Second - 2",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#143",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "For the marks table ($10-$ : $15$, $20-$ : $24$, $30-$ : $30$, $40-$ : $20$, $50-$ : $11$), find the mode from the histogram.",
+   "answer": "The modal class is $30-$, so the mode is $30 + \\dfrac{30-24}{(30-24)+(30-20)}\\times 10 = 30 + \\dfrac{6}{16}\\times 10 = 33.75$ marks.",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 2 - Weekly assessment - Group (C) - Second - 3",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#144",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "Find the mode for the opposite frequency distribution: marks $9$ : frequency $20$, marks $12$ : frequency $18$, marks $15$ : frequency $23$.",
+   "answer": "The mode is $15$, because it has the greatest frequency ($23$).",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "Unit Four - Lesson 2 - Weekly assessment - Group (C) - Second - 4",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#145",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "mcq",
+   "prompt": "Which of the following numbers is an irrational number that lies between $3$ and $4$?",
+   "answer": "$\\sqrt{11}$",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "General Revision - First - (1)",
+   "answerSource": "generated",
+   "answerStatus": "self_checked",
+   "options": [
+    "$\\sqrt{11}$",
+    "$3.5$",
+    "$\\sqrt[3]{12}$",
+    "$\\sqrt{7}$"
+   ]
+  },
+  {
+   "id": "g|prep-2|math|en|16#146",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "mcq",
+   "prompt": "What is the value of: $4^2 + 4^2 + 4^2 + 4^2$?",
+   "answer": "$4^3$",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "General Revision - First - (3)",
+   "answerSource": "generated",
+   "answerStatus": "self_checked",
+   "options": [
+    "$4^2$",
+    "$4^8$",
+    "$4^3$",
+    "$4^{16}$"
+   ]
+  },
+  {
+   "id": "g|prep-2|math|en|16#147",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "Using the number line, represent the two intervals $X = [-2, 5]$ and $Y = [-4, 2]$, then find $X \\cup Y$.",
+   "answer": "$X \\cup Y = [-4, 5]$.",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "General Revision - Second - 1 - 1",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#148",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "Find the solution set of the following equation in $\\mathbb{R}$: $x^2 + x = 20$.",
+   "answer": "$x^2+x-20=0$, so $(x+5)(x-4)=0$ and the solution set is $\\{-5, 4\\}$.",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "General Revision - Second - 2 - 1",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#149",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "Find the solution set of the following equation in $\\mathbb{R}$: $x^3 = 36x$.",
+   "answer": "$x^3-36x=0$, so $x(x-6)(x+6)=0$ and the solution set is $\\{-6, 0, 6\\}$.",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "General Revision - Second - 2 - 2",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#150",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "If the polynomial $(x^2 + 14x + k)$ is a perfect square, then what is the value of $k$?",
+   "answer": "$k = \\left(\\dfrac{14}{2}\\right)^2 = 49$, because $x^2+14x+49=(x+7)^2$.",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "General Revision - Second - 3",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#151",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "$ABC$ is a triangle in which $m(\\angle A) = 80^{\\circ}$ and $m(\\angle C) = 50^{\\circ}$. Then $\\triangle ABC$ is a/an $\\ldots\\ldots\\ldots\\ldots\\ldots$ triangle.",
+   "answer": "$m(\\angle B) = 180^{\\circ}-80^{\\circ}-50^{\\circ} = 50^{\\circ}$, so two angles are equal and the triangle is isosceles.",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "General Revision - Second - 4",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#152",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "If $x^2 - y^2 = 8$ and $x - y = 2$, what is the arithmetic mean of the two numbers $x$ and $y$?",
+   "answer": "$x+y = \\dfrac{x^2-y^2}{x-y} = \\dfrac{8}{2} = 4$, so the arithmetic mean is $\\dfrac{x+y}{2} = 2$.",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "General Revision - Second - 6",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#153",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "Simplify to its simplest form: $\\sqrt{72} + \\sqrt[3]{54} - \\sqrt{50} - \\sqrt[3]{16}$.",
+   "answer": "$6\\sqrt{2} + 3\\sqrt[3]{2} - 5\\sqrt{2} - 2\\sqrt[3]{2} = \\sqrt{2} + \\sqrt[3]{2}$.",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "General Revision - Second - 10",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#154",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "Factorize completely: $x^2 + 7x - 8$.",
+   "answer": "$(x+8)(x-1)$.",
+   "generated": true,
+   "sourcePage": 61,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "General Revision - 11",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#155",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "Factorize completely: $a^4 + 27a$.",
+   "answer": "$a(a^3+27) = a(a+3)(a^2-3a+9)$.",
+   "generated": true,
+   "sourcePage": 61,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "General Revision - 12",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#156",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "Factorize completely: $3x^2 + 8x + 4$.",
+   "answer": "$(3x+2)(x+2)$.",
+   "generated": true,
+   "sourcePage": 61,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "General Revision - 14",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#157",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "Factorize completely: $\\dfrac{1}{3}a^2 - 3$.",
+   "answer": "$\\dfrac{1}{3}(a^2-9) = \\dfrac{1}{3}(a-3)(a+3)$.",
+   "generated": true,
+   "sourcePage": 61,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "General Revision - 15",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#158",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "Factorize completely: $49 - (x+y)^2$.",
+   "answer": "A difference of two squares: $(7-x-y)(7+x+y)$.",
+   "generated": true,
+   "sourcePage": 61,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "General Revision - 16",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#159",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "Factorize completely: $z^4 + 64$.",
+   "answer": "$z^4+64 = (z^4+16z^2+64)-16z^2 = (z^2+8)^2-(4z)^2 = (z^2+4z+8)(z^2-4z+8)$.",
+   "generated": true,
+   "sourcePage": 61,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "General Revision - 18",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
+  },
+  {
+   "id": "g|prep-2|math|en|16#160",
+   "lessonId": "g|prep-2|math|en|16",
+   "format": "open",
+   "prompt": "If $a + b = 2$, $\\dfrac{1}{2}ab = 10$ and $a^2 + b^2 = 21$, find the numerical value of the expression $a^3 + b^3$.",
+   "answer": "$ab = 20$, and $a^3+b^3 = (a+b)(a^2-ab+b^2) = 2(21-20) = 2$.",
+   "generated": true,
+   "sourcePage": 61,
+   "source": "printed",
+   "sourceBook": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027",
+   "sourceRef": "General Revision - 19",
+   "answerSource": "generated",
+   "answerStatus": "self_checked"
   }
  ],
  "perLesson": [
   {
    "lessonId": "g|prep-2|math|en|0",
    "title": "1-1 Real Numbers",
-   "count": 118
+   "count": 120
   },
   {
    "lessonId": "g|prep-2|math|en|1",
    "title": "1-2 Intervals and Their Operations",
-   "count": 140
+   "count": 145
   },
   {
    "lessonId": "g|prep-2|math|en|2",
    "title": "1-3 Operations on Real Numbers",
-   "count": 152
+   "count": 153
   },
   {
    "lessonId": "g|prep-2|math|en|3",
@@ -30692,7 +31704,7 @@
   {
    "lessonId": "g|prep-2|math|en|8",
    "title": "2-4 Factoring by Grouping",
-   "count": 128
+   "count": 131
   },
   {
    "lessonId": "g|prep-2|math|en|9",
@@ -30732,7 +31744,7 @@
   {
    "lessonId": "g|prep-2|math|en|16",
    "title": "4-2 Measurements of Central Tendency of the Frequency Table with Intervals",
-   "count": 124
+   "count": 129
   }
  ],
  "lessons": [
@@ -31223,42 +32235,50 @@
      "reason": "the second part of question 25 asks the students to represent the ascending cumulative frequency graphically, which is a drawing task"
     },
     {
-     "subject": "arabic",
-     "lang": "any",
-     "page": 69,
-     "reason": "The two items on the listening text «إنسان أم ظل إنسان» depend on the recorded passage, which this book does not print, so they were left out"
-    },
-    {
-     "subject": "arabic",
-     "lang": "any",
-     "page": 70,
-     "reason": "The three items on the listening text of the first-term review depend on the recorded passage, which this book does not print, so they were left out"
-    },
-    {
-     "subject": "arabic",
-     "lang": "any",
+     "subject": "math",
+     "lang": "en",
      "pages": [
-      69,
-      70,
-      71
+      50,
+      51
      ],
-     "reason": "The two «أعرب ما تحته خط» items could not be settled because the underlined word in the scanned page cannot be identified with certainty"
+     "reason": "Activity (1) prints the marks on the board as a few values followed by dots, so the class size and the interval counts cannot be determined, and Activity (2) completes its table from that same missing list; both were left out"
     },
     {
-     "subject": "arabic",
-     "lang": "any",
+     "subject": "math",
+     "lang": "en",
      "pages": [
-      66,
-      67,
-      68,
-      69,
-      70
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
      ],
-     "reason": "The handwriting items (اكتب بخطي النسخ والرقعة), the dictation item (اكتب ما يملى عليك), the writing tasks (وصف مكان، خطبة إقناعية) and the sentence-construction item are production work, not answerable questions, so they were left out"
+     "reason": "The pure drawing tasks (represent the data by the ascending cumulative frequency curve, by the histogram, or on the number line) are graphical production work with no answer to check, so they were left out; where the same item also asks for a median, mode or mean, the numeric part was kept as a question"
+    }
+   ],
+   "pending": [
+    {
+     "subject": "math",
+     "lang": "en",
+     "pages": [
+      25,
+      49
+     ],
+     "reason": "Unit Three (congruence, similarity, the converse of Pythagoras) is figure-based: each item needs its printed figure cropped into the bank, so those pages are held for the figure pass"
+    },
+    {
+     "subject": "math",
+     "lang": "en",
+     "pages": [
+      60,
+      61
+     ],
+     "reason": "General Revision items 8, 9, 20 and 24 refer to a printed figure and are held for the same figure pass"
     }
    ]
   },
-  "mergedFrom": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term (66 pp, text layer with mangled math glyphs; formulas read from the page images)",
-  "mergeNote": "Added 173 printed items from pages 4-71 of the ministry booklet on 2026-12-26; every pre-existing question and id kept, and questions this bank already asked were not duplicated (59 skipped as duplicates). The book prints no answer key, so every added answer is generated and self-checked. Listening-comprehension items whose recorded passage is not printed, and the إعراب items whose underlined word cannot be read from the scan, were left out; see ministryAssessments.skipped."
+  "mergedFrom": "وزارة التربية والتعليم — كتاب الأداءات والتقييمات — Mathematics — Second Preparatory — First term 2026/2027 (66 pp; the text layer mangles every formula, so all items were read from the page images)",
+  "mergeNote": "Added 241 printed items from pages 4-62 of the ministry booklet on 2026-12-26; every pre-existing question and id kept, and questions this bank already asked were not duplicated (60 skipped as duplicates). The booklet prints no answer key, so every added answer is generated and self-checked. Items whose printed data is incomplete, and pure drawing tasks, were left out; see ministryAssessments.skipped. Figure-based items still to come are listed in ministryAssessments.pending."
  }
 }
