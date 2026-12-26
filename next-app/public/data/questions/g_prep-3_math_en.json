@@ -37804,13 +37804,90 @@
    "answerSource": "generated",
    "sourceBook": "الأداءات والتقييمات — وزارة التربية والتعليم · Mathematics, Grade 9 (prep 3), First Term",
    "answerNote": "الإجابة نموذج استرشادي من إعدادنا من نص الورقة أو كتاب الوزارة، مش إجابة مطبوعة في كتاب التقييمات."
+  },
+  {
+   "id": "g|prep-3|math|en|12#136",
+   "lessonId": "g|prep-3|math|en|12",
+   "format": "blank",
+   "prompt": "In right triangle ABC, the measure of angle B = 90 degrees, AB = 6 cm and BC = 8 cm. Calculate the length of AC (the hypotenuse) using Pythagoras: ______.",
+   "answer": "10 cm",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "printed",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|prep-3|math|en|12#137",
+   "lessonId": "g|prep-3|math|en|12",
+   "format": "blank",
+   "prompt": "In right triangle ABC, the measure of angle B = 90 degrees, AB = 6 cm and BC = 8 cm. Find the values of sin A, cos A and tan A: ______.",
+   "answer": "sin A = 4/5, cos A = 3/5 and tan A = 4/3",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "printed",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|prep-3|math|en|13#136",
+   "lessonId": "g|prep-3|math|en|13",
+   "format": "blank",
+   "prompt": "Draw a right-angled isosceles triangle with each side of the right angle measuring 1 cm. Calculate the length of the hypotenuse using Pythagoras: ______.",
+   "answer": "sqrt(2) cm",
+   "generated": true,
+   "sourcePage": 39,
+   "source": "printed",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|prep-3|math|en|13#137",
+   "lessonId": "g|prep-3|math|en|13",
+   "format": "blank",
+   "prompt": "In the right-angled isosceles triangle whose legs are each 1 cm, deduce the values of sin 45, cos 45 and tan 45: ______.",
+   "answer": "sin 45 = cos 45 = 1/sqrt(2) and tan 45 = 1",
+   "generated": true,
+   "sourcePage": 39,
+   "source": "printed",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|prep-3|math|en|13#138",
+   "lessonId": "g|prep-3|math|en|13",
+   "format": "blank",
+   "prompt": "Draw a right-angled triangle with angle measurements 30, 60 and 90 degrees, with the side opposite the 30 degree angle 1 cm long, then deduce the values of sin 30 and cos 60: ______.",
+   "answer": "sin 30 = 1/2 and cos 60 = 1/2",
+   "generated": true,
+   "sourcePage": 39,
+   "source": "printed",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|prep-3|math|en|0#159",
+   "lessonId": "g|prep-3|math|en|0",
+   "format": "blank",
+   "prompt": "An oil barrel in the shape of a cylinder has a base area of 25x cm^2 and a height of 5x + 1 cm. Find the volume of the barrel in cubic centimetres in simplest form: ______.",
+   "answer": "125x^2 + 25x",
+   "generated": true,
+   "sourcePage": 51,
+   "source": "printed",
+   "answerSource": "generated"
+  },
+  {
+   "id": "g|prep-3|math|en|15#161",
+   "lessonId": "g|prep-3|math|en|15",
+   "format": "blank",
+   "prompt": "If the straight line passing through the points (1, 2) and (6, 9) cuts the x-axis at (a, 0), find a: ______.",
+   "answer": "a = -3/7",
+   "generated": true,
+   "sourcePage": 46,
+   "source": "printed",
+   "answerSource": "generated"
   }
  ],
  "perLesson": [
   {
    "lessonId": "g|prep-3|math|en|0",
    "title": "1-1 Powers of Powers",
-   "count": 103
+   "count": 104
   },
   {
    "lessonId": "g|prep-3|math|en|1",
@@ -37870,12 +37947,12 @@
   {
    "lessonId": "g|prep-3|math|en|12",
    "title": "3-4 Trigonometric Ratios of an Acute Angle",
-   "count": 111
+   "count": 113
   },
   {
    "lessonId": "g|prep-3|math|en|13",
    "title": "3-5 Trigonometric Ratios of Some Special Angles",
-   "count": 110
+   "count": 113
   },
   {
    "lessonId": "g|prep-3|math|en|14",
@@ -37885,7 +37962,7 @@
   {
    "lessonId": "g|prep-3|math|en|15",
    "title": "3-7 Equation of the Straight Line",
-   "count": 107
+   "count": 108
   },
   {
    "lessonId": "g|prep-3|math|en|16",
@@ -38100,7 +38177,37 @@
     "ص١٩ و٢٠ (٣ أسئلة) و٢١: الصفحة المطبوعة بتقسم كسرين على بعض، وصيغة السؤال كانت مكتوبة كأربع قسمات متتالية — اتقرأت الصفحة تاني واتحطت أقواس"
    ],
    "stage3_final": "صفر نص مكرر · صفر id مكرر · كل إجابة جوه اختياراتها · مفيش اختيارات متطابقة · validate_bank OK",
-   "parity": "النسخ العربية (٦٢ بندًا) والفرنسية (٦٣) مطابقة للإنجليزي في الأرقام والإجابات"
+   "parity": "النسخ العربية (٦٢ بندًا) والفرنسية (٦٣) مطابقة للإنجليزي في الأرقام والإجابات",
+   "unionPass": {
+    "source": "assessment booklet, printed pages 4-55",
+    "added": 7,
+    "addedIds": [
+     "g|prep-3|math|en|12#136",
+     "g|prep-3|math|en|12#137",
+     "g|prep-3|math|en|13#136",
+     "g|prep-3|math|en|13#137",
+     "g|prep-3|math|en|13#138",
+     "g|prep-3|math|en|0#159",
+     "g|prep-3|math|en|15#161"
+    ],
+    "skippedDuplicate": "about 300 questions read from the booklet are already in this bank, same wording or an equivalent one; skipped as duplicates",
+    "skippedUnreadable": [
+     "p42 Model (B) 4: the printed slopes -2 and 2 give -4, not -1, so the printed condition is inconsistent",
+     "p50 Groups (B) and (C) Q1: the ranges 19 and 21 are not among the printed options",
+     "p41 homework 4: \"first slope twice the second\" plus perpendicular needs 2m^2 = -1, no real solution",
+     "p47/p48 Q5: the printed y-axis intercept magnitude does not match the two printed points",
+     "p37, p38, p51, p52: figures whose lengths are not readable with certainty (dilation, tan theta = 3/4, ABCDE/XYZLM, Y - X, ABC image of XYZ)",
+     "p4 and p30: procedural class activities (cards, dilation observations) with no single answer"
+    ],
+    "optionsCollapseRegistered": {
+     "ids": [
+      "g|prep-3|math|en|3#90",
+      "g|prep-3|math|en|3#92"
+     ],
+     "where": "src/data/ministry/overrides.json -> optionsCollapseAllowedQuestions",
+     "why": "the printed options are left exactly as printed: (-3, 1) and (3, 1) read differently on screen, the collision only happens inside the app normaliser, and the book question is not changed to suit the tool."
+    }
+   }
   }
  }
 }
