@@ -2,7 +2,8 @@ import React, { useEffect, useState } from 'react';
 import { Check, Copy, GraduationCap, Mail, Pencil, UserPlus, X } from 'lucide-react';
 import { Button } from '../ui/button';
 import { ContactField } from '../ui/ContactField';
-import { contactError, emailIssue } from '../../lib/contact';
+import { contactError } from '../../lib/contact';
+import { inviteEmailIssue } from '../../lib/teacherInviteRules';
 import {
   buildTeacherInviteLink,
   createTeacherInvite,
@@ -56,11 +57,14 @@ export const TeacherInvites: React.FC<TeacherInvitesProps> = ({ isArabic, adminU
 
   const submit = async (event: React.FormEvent) => {
     event.preventDefault();
-    // الإيميل لازم يبقى مظبوط قبل ما نعمل الدعوة (وإلا الدعوة بتروح لحد تاني)
-    if (emailIssue(email)) {
+    // الإيميل اختياري: فاضي = لينك مفتوح. لو اتكتب، لازم يبقى مظبوط (وإلا
+    // الدعوة بتروح لحد تاني). الفحص القديم كان بيرفض الفاضي، فالشاشة كانت
+    // بتطلب الإيميل رغم إنه اختياري.
+    const emailProblem = inviteEmailIssue(email);
+    if (emailProblem) {
       setMessage({
         kind: 'error',
-        text: contactError(emailIssue(email), 'email', isArabic, email).text
+        text: contactError(emailProblem, 'email', isArabic, email).text
       });
       return;
     }
