@@ -34,7 +34,13 @@ _SUBSCRIPTS = ('\u2080\u2081\u2082\u2083\u2084\u2085\u2086\u2087\u2088\u2089'
                '\u208a\u208b\u208c\u208d\u208e'
                '\u2090\u2091\u2092\u2093\u2094\u2095\u2096\u2097\u2098\u2099'
                '\u209a\u209b\u209c')
-_PARKED = _SUPERSCRIPTS + _SUBSCRIPTS
+# Modifier letters and double-struck maths symbols fold the same way, and they
+# are how exponents get written when the letters themselves are the exponent:
+# aᵖbᵏcʳ becomes apbkr, and ℂ / ℝ become C and R. Same parking, same reason.
+_MODIFIER_LETTERS = ''.join(chr(c) for c in range(0x1D2C, 0x1D6B))
+_SPACING_MODIFIERS = ''.join(chr(c) for c in range(0x02B0, 0x02BD))
+_MATH_SYMBOLS = '\u2102\u211d'
+_PARKED = _SUPERSCRIPTS + _SUBSCRIPTS + _MODIFIER_LETTERS + _SPACING_MODIFIERS + _MATH_SYMBOLS
 _PARK_BASE = 0xE000
 
 
