@@ -7,6 +7,8 @@ import {
   canonicalAnswer,
   isAutoMarkable,
   normalizeAnswer,
+  normalizeOption,
+  collidingOptions,
   questionsForLesson,
   lessonForPages,
   visibleQuestionsForLesson,
@@ -69,6 +71,23 @@ test('التطبيع الموسّع بيسيب الإشارة فاصلة، وب�
   assert.notEqual(canonicalAnswer('√3'), canonicalAnswer('3'));
   assert.equal(canonicalAnswer('√(3)'), canonicalAnswer('√3'));
   assert.equal(canonicalAnswer('√ 3'), canonicalAnswer('√3'));
+});
+
+test('العلامة العشرية فاصلة: 1.5 مش 15', () => {
+  assert.notEqual(normalizeAnswer('1.5'), normalizeAnswer('15'));
+  assert.notEqual(normalizeAnswer('١٫٥'), normalizeAnswer('١٥'));
+  assert.notEqual(normalizeOption('1.5'), normalizeOption('15'));
+  assert.deepEqual(collidingOptions(['1.5', '15']), []);
+  assert.notEqual(canonicalAnswer('1.5'), canonicalAnswer('15'));
+  assert.notEqual(canonicalAnswer('42.5'), canonicalAnswer('425'));
+  assert.equal(canonicalAnswer('.5'), canonicalAnswer('0.5'));
+  assert.notEqual(canonicalAnswer('-.5'), canonicalAnswer('.5'));
+  assert.equal(canonicalAnswer('5.'), canonicalAnswer('5'));
+  assert.equal(gradeAnswer(q({ format: 'blank', answer: '1.5' }), '15').correct, false);
+  assert.equal(gradeAnswer(q({ format: 'blank', answer: '1.5' }), '1.5').correct, true);
+  const mcq = q({ format: 'mcq', options: ['1.5', '15'], answer: '1.5', prompt: 'اختر: ______' });
+  assert.equal(gradeAnswer(mcq, '15').correct, false);
+  assert.equal(gradeAnswer(mcq, '1.5').correct, true);
 });
 
 test('الإجابة الصح بتتصحح صح حتى لو الطالب كتبها بهمزة مختلفة', () => {
