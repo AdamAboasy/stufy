@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowRight, Check, ClipboardPaste, FileWarning, Plus, Search, Trash2, X } from 'lucide-react';
 import { Button } from '../ui/button';
+import { TeacherExplanationPanel } from './TeacherExplanationPanel';
 import { loadBank } from '../../data/questions';
 import { isPrintedQuestion, type GeneratedQuestion, type QuestionBank } from '../../lib/questions';
 import type { LessonView } from '../../lib/questionIndex';
@@ -435,6 +436,13 @@ export const TeacherLessonReview: React.FC<Props> = ({ isArabic, teacherUid, tea
           ))}
         </div>
       </div>
+
+      <TeacherExplanationPanel
+        isArabic={isArabic}
+        bookKey={bookKey}
+        lessonId={lesson.lessonId}
+        actor={{ uid: teacherUid, name: teacherName, isSuperAdmin: actorRole === 'SUPER_ADMIN' }}
+      />
 
       {message && (
         <p className={`text-xs font-semibold ${message.kind === 'ok' ? 'text-emerald-700' : 'text-rose-700'}`} role="status">

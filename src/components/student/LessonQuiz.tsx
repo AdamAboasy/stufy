@@ -15,6 +15,7 @@ import type { SubscriptionPlan } from '../../types';
 import { LimitNotice } from './LimitNotice';
 import { SourceBookNote } from './SourceBookNote';
 import { QuestionPassage } from './QuestionPassage';
+import { LessonExplanation } from './LessonExplanation';
 import { useDialogFocus } from '../../lib/useDialogFocus';
 
 /** امتحان = محاولة بتتحسب على الباقة. مراجعة = الأسئلة بتتعرض وتنكشف إجاباتها من غير تصحيح */
@@ -495,6 +496,9 @@ export const LessonQuiz: React.FC<Props> = ({
             <LimitNotice text={noticeText} isArabic={isArabic} />
           </div>
         )}
+
+        {/* الشرح بيتعرض في التدريب والمراجعة بس: الامتحان ما فيهوش مساعدة */}
+        {mode !== 'exam' && <LessonExplanation isArabic={isArabic} bookKey={bank.bookKey} lessonId={lessonId} />}
 
         {!review && !result && gradedFlat.length > 0 ? (
           <div className="px-4 py-3 space-y-3">

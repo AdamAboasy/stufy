@@ -97,6 +97,23 @@ service cloud.firestore {
         && data.updatedAt is string;
     }
 
+    // شكل مستند شرح الدرس. المادة من المسار، والمحتوى أقسام (عنوان + نص).
+    // حدود الطول بتتفرض في التطبيق؛ القواعد بتحدّ عدد الأقسام والحقول بس.
+    function explanationShapeOk(subject, data) {
+      return data.keys().hasOnly(['bookKey', 'subject', 'lessonId', 'lang', 'sections', 'status', 'version', 'authorUid', 'authorName', 'reviewedByUid', 'reviewedAt', 'reviewNote', 'updatedAt'])
+        && data.subject == subject
+        && data.bookKey is string && data.bookKey.size() > 0 && data.bookKey.size() <= 120
+        && data.lessonId is string && data.lessonId.size() > 0 && data.lessonId.size() <= 200
+        && data.lang in ['ar', 'en']
+        && data.sections is list && data.sections.size() >= 1 && data.sections.size() <= 8
+        && data.status in ['draft', 'changes_requested', 'approved']
+        && data.version is int
+        && data.authorUid is string
+        && data.authorName is string && data.authorName.size() <= 160
+        && data.updatedAt is string && data.updatedAt.size() <= 40
+        && (!('reviewNote' in data.keys()) || (data.reviewNote is string && data.reviewNote.size() <= 500));
+    }
+
     function teacherInvitePath(token) {
       return /databases/$(database)/documents/teacherInvites/$(token);
     }
@@ -765,6 +782,46 @@ service cloud.firestore {
                     && request.resource.data.actorRole in ['TEACHER', 'SUPER_ADMIN', 'STUDENT_ADMIN']
                     && request.resource.data.action in ['approved', 'edited', 'flagged', 'delete_requested', 'reverted'];
       allow update, delete: if isSuperAdmin();
+    }
+
+    // ---- شرح الدرس المكتوب (الفجوة 2) ----
+    // المسار: lessonExplanations/{المادة}/items/{bookKey~lessonId}
+    // الطالب يقرا المتوافق عليه بس (get). المدرس في مواده والسوبر أدمن يقروا
+    // ويكتبوا أي حالة. مفيش إنشاء مباشر كـ approved: أي تعديل محتوى = draft
+    // وآخر محرّر هو authorUid، والموافقة (قرار منفصل بيغيّر حقول المراجعة بس)
+    // لازم تيجي من حد غير آخر محرّر، إلا السوبر أدمن.
+    match /lessonExplanations/{subject}/items/{key} {
+      // `resource == null` = المستند مش موجود: بنرجّع «مفيش» بدل خطأ صلاحية، فدروس
+      // من غير شرح (أغلب الدروس) ما بتملاش كونسول الطالب بأخطاء
+      allow get: if signedIn()
+                 && (resource == null || resource.data.status == 'approved' || isSuperAdmin() || teachesSubject(subject));
+      allow list: if isSuperAdmin() || teachesSubject(subject);
+      allow create: if (isSuperAdmin() || teachesSubject(subject))
+                    && explanationShapeOk(subject, request.resource.data)
+                    && request.resource.data.status == 'draft'
+                    && request.resource.data.version == 1
+                    && request.resource.data.authorUid == request.auth.uid
+                    && !('reviewedByUid' in request.resource.data.keys());
+      allow update: if (isSuperAdmin() || teachesSubject(subject))
+                    && explanationShapeOk(subject, request.resource.data)
+                    && request.resource.data.version == resource.data.version + 1
+                    && (
+                      // تعديل محتوى: بيرجع draft ومن غير أثر مراجعة قديم
+                      (request.resource.data.status == 'draft'
+                        && request.resource.data.authorUid == request.auth.uid
+                        && !('reviewedByUid' in request.resource.data.keys()))
+                      ||
+                      // قرار مراجعة: على مسودة، والمحتوى زي ما هو
+                      (resource.data.status == 'draft'
+                        && request.resource.data.status in ['approved', 'changes_requested']
+                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'version', 'reviewedByUid', 'reviewedAt', 'reviewNote', 'updatedAt'])
+                        && request.resource.data.reviewedByUid == request.auth.uid
+                        && request.resource.data.reviewedAt is string
+                        && (request.resource.data.status == 'changes_requested'
+                            || isSuperAdmin()
+                            || request.auth.uid != resource.data.authorUid))
+                    );
+      allow delete: if isSuperAdmin();
     }
 
     // ---- طلبات الاشتراك «حوّل وارفع الإثبات» (الفجوة 3) ----
