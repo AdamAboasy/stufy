@@ -104,6 +104,14 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
   /** الكود اللي الطالب كتبه اترفض ⇒ نعرض له زر «كمّل من غير كود» */
   const [codeRejected, setCodeRejected] = useState(false);
   const started = React.useRef(false);
+  const errorRef = React.useRef<HTMLDivElement | null>(null);
+
+  // الرسالة بتتعرض فوق الفورم؛ لو الطالب نازل لآخر الصفحة (زرار التسجيل) كان بيشوف
+  // الزرار بيلف ويرجع من غير سبب. بنجيب الرسالة في وسط الشاشة أول ما تظهر.
+  useEffect(() => {
+    if (!error) return;
+    errorRef.current?.scrollIntoView?.({ behavior: 'smooth', block: 'center' });
+  }, [error]);
 
   /** كل رسالة خطأ بقت تمر من هنا، فالقياس ما بيفوتش حالة */
   const fail = (message: string, kind: string) => {
@@ -283,6 +291,8 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
     go((step + 1) as RegStep);
   };
 
+  const selectedPrice = d.plan ? priceFor(d.plan as SubscriptionPlan, d.months) ?? 0 : 0;
+
   const titles = isArabic
     ? ['المرحلة والمسار', 'ساعات المذاكرة', 'بياناتك', 'الباقة والكود']
     : ['Stage & path', 'Study hours', 'Your details', 'Plan & code'];
@@ -308,7 +318,7 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
       </div>
 
       {error && (
-        <div role="alert" className="p-3 rounded-xl bg-red-50 border border-red-300/60 text-red-800 text-xs leading-relaxed">
+        <div ref={errorRef} role="alert" className="p-3 rounded-xl bg-red-50 border border-red-300/60 text-red-800 text-xs leading-relaxed scroll-mt-24">
           {error}
         </div>
       )}
@@ -491,8 +501,8 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
           {d.plan && (
             <p className="text-xs font-bold text-brand-blue-dark">
               {isArabic
-                ? `اخترت: ${planDisplayName(d.plan, true)}، ${monthLabel(d.months, true)}، ${priceFor(d.plan as SubscriptionPlan, d.months)} جنيه`
-                : `Selected: ${planDisplayName(d.plan, false)}, ${monthLabel(d.months, false)}, ${priceFor(d.plan as SubscriptionPlan, d.months)} EGP`}
+                ? `اخترت: ${planDisplayName(d.plan, true)}${selectedPrice ? `، ${monthLabel(d.months, true)}، ${selectedPrice} جنيه` : '، مجانًا'}`
+                : `Selected: ${planDisplayName(d.plan, false)}${selectedPrice ? `, ${monthLabel(d.months, false)}, ${selectedPrice} EGP` : ', free'}`}
             </p>
           )}
 
