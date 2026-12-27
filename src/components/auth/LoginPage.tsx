@@ -23,7 +23,7 @@ import { LandingHero } from './LandingHero';
 const RegistrationWizard = React.lazy(() =>
   import('./RegistrationWizard').then(m => ({ default: m.RegistrationWizard }))
 );
-import { verifyCaptcha, captchaFailedMessage, preloadCaptcha } from '../../lib/recaptcha';
+import { verifyCaptcha, captchaMessage, preloadCaptcha } from '../../lib/recaptcha';
 import { ContactField } from '../ui/ContactField';
 import { contactError, emailIssue, phoneIssue } from '../../lib/contact';
 import { 
@@ -176,7 +176,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
 
         const cap = await verifyCaptcha('login');
         if (!cap.ok) {
-          setErrorMessage(captchaFailedMessage(isArabic));
+          setErrorMessage(captchaMessage(cap, isArabic));
           return;
         }
         const result = await onAdminAuthSignIn(cleanEmail, password);
@@ -271,7 +271,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
           if (onStudentSignIn) {
             const cap = await verifyCaptcha('login');
             if (cap.ok === false) {
-              setErrorMessage(captchaFailedMessage(isArabic));
+              setErrorMessage(captchaMessage(cap, isArabic));
               return;
             }
             const result = await onStudentSignIn(cleanEmail, password);
@@ -292,6 +292,16 @@ export const LoginPage: React.FC<LoginPageProps> = ({
         }
       }
     }, 450);
+  };
+
+  /** فتح قسم الباقات: نفس المسار من الهيرو ومن شريط الأدوات فوق */
+  const showPlans = () => {
+    setStudentAuthMode('signin');
+    setErrorMessage(null);
+    window.setTimeout(
+      () => document.getElementById('plans')?.scrollIntoView({ behavior: 'smooth', block: 'start' }),
+      150
+    );
   };
 
   const handleForgotSubmit = async (e: React.FormEvent) => {
@@ -332,9 +342,11 @@ export const LoginPage: React.FC<LoginPageProps> = ({
         <div className="wrap flex items-center justify-between w-full max-w-7xl mx-auto">
         <Logo variant="main" size="md" isArabic={isArabic} />
         
-        <div className="flex items-center gap-2">
+        {/* أدوات الصفحة في landmark تنقّل: اللغة والأسعار */}
+        <nav aria-label={isArabic ? 'أدوات الصفحة' : 'Page tools'} className="flex items-center gap-2">
           {onToggleLanguage && (
             <button
+              type="button"
               onClick={onToggleLanguage}
               className="min-h-[44px] px-3 py-2 rounded-lg text-xs font-bold bg-surface text-slate-900 shadow-sm border border-slate-200 transition-colors"
             >
@@ -342,7 +354,16 @@ export const LoginPage: React.FC<LoginPageProps> = ({
             </button>
           )}
 
-        </div>
+          {role === 'STUDENT' && (
+            <button
+              type="button"
+              onClick={showPlans}
+              className="min-h-[44px] px-3 py-2 rounded-lg text-xs font-bold bg-surface text-slate-900 shadow-sm border border-slate-200 transition-colors"
+            >
+              {isArabic ? 'الباقات' : 'Plans'}
+            </button>
+          )}
+        </nav>
         </div>
       </header>
 
@@ -364,11 +385,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
               setErrorMessage(null);
               window.setTimeout(() => document.getElementById('auth-card')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 150);
             }}
-            onShowPlans={() => {
-              setStudentAuthMode('signin');
-              setErrorMessage(null);
-              window.setTimeout(() => document.getElementById('plans')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 150);
-            }}
+            onShowPlans={showPlans}
           />
         </aside>
       )}
@@ -380,6 +397,13 @@ export const LoginPage: React.FC<LoginPageProps> = ({
           <div className="mb-6">
             <Logo variant="login" size={72} isArabic={isArabic} />
           </div>
+
+          {/* في وضع الإدارة مفيش هيرو، فمحتاجين عنوان واضح للصفحة */}
+          {role === 'SUPER_ADMIN' && (
+            <h1 className="mb-3 text-lg font-black text-slate-900">
+              {isArabic ? 'لوحة الإدارة العليا' : 'Super Admin Console'}
+            </h1>
+          )}
 
           {/* مبدّل الدور: يظهر فقط وإنت داخل وضع الإدارة، عشان الطالب يشوف بوابة الطلاب بس */}
           {/* Role Switcher: Student Portal vs Super Admin */}
@@ -470,7 +494,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
 
           {/* Error Alert + سبب واضح وخطوة تالية */}
           {errorMessage && (
-            <div className="mb-4 p-3.5 rounded-2xl bg-red-50/70 border border-red-300/50 text-red-800 text-xs space-y-2 animate-in fade-in">
+            <div role="alert" aria-live="assertive" className="mb-4 p-3.5 rounded-2xl bg-red-50/70 border border-red-300/50 text-red-800 text-xs space-y-2 animate-in fade-in">
               <div className="flex items-start gap-2.5">
                 <AlertCircle aria-hidden="true" className="w-4 h-4 text-red-700 shrink-0 mt-0.5" />
                 <span className="leading-relaxed">{errorMessage}</span>
@@ -505,7 +529,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
 
           {/* Success Alert */}
           {successMessage && (
-            <div className="mb-4 p-3.5 rounded-2xl bg-emerald-50/70 border border-emerald-300/50 text-emerald-800 text-xs flex items-start gap-2.5 animate-in fade-in">
+            <div role="status" aria-live="polite" className="mb-4 p-3.5 rounded-2xl bg-emerald-50/70 border border-emerald-300/50 text-emerald-800 text-xs flex items-start gap-2.5 animate-in fade-in">
               <CheckCircle2 aria-hidden="true" className="w-4 h-4 text-emerald-700 shrink-0 mt-0.5" />
               <span>{successMessage}</span>
             </div>

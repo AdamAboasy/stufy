@@ -471,11 +471,16 @@ test('مفيش حد غير السوبر أدمن بيمسح مستند ولي أ
 });
 
 // ---- تجربة ٣ أيام: تاريخ الانتهاء لازم يتقيّد ----
+// نفس shape التجربة اللي التطبيق بيكتبه بالظبط (src/App.tsx):
+// كود ثابت TRIAL، صفر شهور، وTRIAL_DAYS أيام.
 const trial = (uid, expiresInMs, extra = {}) => ({
   ownerUid: uid, email: `${uid}@x.com`, studentId: 'STU-T', fullName: 'T', isAdmin: false,
   status: 'Active', subscriptionPlan: 'Elite',
   subscriptionExpiryDate: new Date(Date.now() + expiresInMs).toISOString(),
-  activationHistory: [{ code: 'TRIAL', isTrial: true }],
+  activationHistory: [{
+    code: 'TRIAL', plan: 'Elite', durationMonths: 0, durationDays: 3,
+    isTrial: true, status: 'Active'
+  }],
   trialStartedAt: serverTimestamp(), registrationDate: '2026-01-01', ...extra
 });
 
@@ -487,6 +492,25 @@ test('trial signup cannot set a far-future expiry (free forever)', async () => {
   await assertFails(setDoc(doc(as('t2'), 'students/t2'), trial('t2', 3650 * 86400000)));
   await assertFails(setDoc(doc(as('t2'), 'students/t2'), trial('t2', 30 * 86400000)));
   await assertFails(setDoc(doc(as('t2'), 'students/t2'), trial('t2', 86400000, { subscriptionExpiryDate: '2099-01-01' })));
+});
+
+test('سجل التجربة ما ينفعش يتزوّر (الاستحقاق لازم يبقى من السيرفر)', async () => {
+  // كود مزوّر
+  await assertFails(setDoc(doc(as('t3'), 'students/t3'), trial('t3', 3 * 86400000, {
+    activationHistory: [{ code: 'CODE_PRO_1M', plan: 'Elite', durationMonths: 0, durationDays: 3, isTrial: true, status: 'Active' }]
+  })));
+  // مدّة أطول من المدّة الحقيقية
+  await assertFails(setDoc(doc(as('t3'), 'students/t3'), trial('t3', 3 * 86400000, {
+    activationHistory: [{ code: 'TRIAL', plan: 'Elite', durationMonths: 0, durationDays: 999, isTrial: true, status: 'Active' }]
+  })));
+  // باقة مختلفة عن الباقة الفعلية
+  await assertFails(setDoc(doc(as('t3'), 'students/t3'), trial('t3', 3 * 86400000, {
+    activationHistory: [{ code: 'TRIAL', plan: 'Pro', durationMonths: 0, durationDays: 3, isTrial: true, status: 'Active' }]
+  })));
+  // شهر مدفوع جوّه سجل التجربة
+  await assertFails(setDoc(doc(as('t3'), 'students/t3'), trial('t3', 3 * 86400000, {
+    activationHistory: [{ code: 'TRIAL', plan: 'Elite', durationMonths: 12, durationDays: 3, isTrial: true, status: 'Active' }]
+  })));
 });
 
 /* ------------------------------------------------------------------ */
@@ -543,20 +567,21 @@ test('students read reviews but cannot write them', async () => {
 
 const TOKEN32 = 'a'.repeat(32);
 
+// المدرس بيسجّل نفسه «مستني موافقة» (PR #344) — التفعيل قرار الإدارة.
 const teacherDoc = (over = {}) => ({
   uid: 't3',
   email: 't3@x.com',
   name: 'Teacher Three',
   subjects: ['ict'],
   stages: ['sec-3'],
-  status: 'active',
+  status: 'pending',
   inviteToken: TOKEN32,
   createdAt: '2026-12-20T00:00:00.000Z',
   updatedAt: '2026-12-20T00:00:00.000Z',
   ...over
 });
 
-test('a teacher profile needs a live invite on the same email, redeemed in the same write', async () => {
+test('a teacher profile needs a live invite, and bumps its use count in the same write', async () => {
   await env.withSecurityRulesDisabled(async ctx => {
     await setDoc(doc(ctx.firestore(), `teacherInvites/${TOKEN32}`), {
       email: 't3@x.com',
@@ -568,18 +593,55 @@ test('a teacher profile needs a live invite on the same email, redeemed in the s
     });
   });
 
-  // من غير تعليم الدعوة redeemed في نفس العملية
+  // من غير زيادة عدّاد الاستخدام في نفس العملية
   await assertFails(setDoc(doc(as('t3'), 'teachers/t3'), teacherDoc()));
 
   const db = as('t3');
   const batch = writeBatch(db);
   batch.set(doc(db, 'teachers/t3'), teacherDoc());
   batch.update(doc(db, `teacherInvites/${TOKEN32}`), {
-    status: 'redeemed',
-    redeemedBy: 't3',
-    redeemedAt: '2026-12-20T00:00:00.000Z'
+    uses: 1,
+    lastRedeemedAt: '2026-12-20T00:00:00.000Z'
   });
   await assertSucceeds(batch.commit());
+});
+
+test('an invite bound to an email is still only usable by that email', async () => {
+  await env.withSecurityRulesDisabled(async ctx => {
+    await setDoc(doc(ctx.firestore(), `teacherInvites/${TOKEN32}`), {
+      email: 't3@x.com',
+      status: 'pending',
+      createdBy: 'root',
+      createdByName: 'Root',
+      createdAt: '2026-12-20T00:00:00.000Z',
+      expiresAt: '2099-01-01T00:00:00.000Z'
+    });
+  });
+
+  // حساب تاني: الدعوة مقفولة على الإيميل ده
+  const other = as('t9');
+  const batch = writeBatch(other);
+  batch.set(doc(other, 'teachers/t9'), teacherDoc({ uid: 't9', email: 't9@x.com' }));
+  batch.update(doc(other, `teacherInvites/${TOKEN32}`), { uses: 1 });
+  await assertFails(batch.commit());
+});
+
+test('a teacher profile cannot be created as active (the admin approves it)', async () => {
+  await env.withSecurityRulesDisabled(async ctx => {
+    await setDoc(doc(ctx.firestore(), `teacherInvites/${TOKEN32}`), {
+      status: 'pending',
+      createdBy: 'root',
+      createdByName: 'Root',
+      createdAt: '2026-12-20T00:00:00.000Z',
+      expiresAt: '2099-01-01T00:00:00.000Z'
+    });
+  });
+
+  const db = as('t3');
+  const batch = writeBatch(db);
+  batch.set(doc(db, 'teachers/t3'), teacherDoc({ status: 'active' }));
+  batch.update(doc(db, `teacherInvites/${TOKEN32}`), { uses: 1 });
+  await assertFails(batch.commit());
 });
 
 
@@ -829,22 +891,36 @@ test('الحذف للأدمن العلوي بس (مسار «حذف كل البي
 });
 
 test('قياس الأحداث: الشكل الشائع بيتسجّل للزوار والقيم المكبّرة أو الغريبة مرفوضة', async () => {
+  // المعرّف لازم يكون حتمي: (المعرّف المجهول + الحدث + اليوم) — نفس الطريقة
+  // اللي `eventDocId` في src/lib/eventIds.ts بيحسبها.
   const base = { event: 'entry_view', anonId: 'anon1', day: '2026-12-22', at: serverTimestamp() };
-  await assertSucceeds(setDoc(doc(anon(), 'events/e1'), { ...base, params: { lang: 'ar' } }));
-  await assertSucceeds(setDoc(doc(anon(), 'events/e2'), { ...base, params: {} }));
+  await assertSucceeds(setDoc(doc(anon(), 'events/anon1_entry_view_2026-12-22'), { ...base, params: { lang: 'ar' } }));
   await assertSucceeds(
-    setDoc(doc(as('stu1'), 'events/e3'), {
+    setDoc(doc(anon(), 'events/anon2_entry_view_2026-12-22'), { ...base, anonId: 'anon2', params: {} })
+  );
+  await assertSucceeds(
+    setDoc(doc(as('stu1'), 'events/anon1_session_done_2026-12-22'), {
       ...base, event: 'session_done', params: { chapter: 'أجزاء الكلام', minutes: 45, completed: true }
     })
   );
   // نص أطول من السقف64 حرف
-  await assertFails(setDoc(doc(anon(), 'events/e4'), { ...base, params: { lang: 'x'.repeat(500) } }));
+  await assertFails(
+    setDoc(doc(anon(), 'events/anon1_entry_view_2026-12-23'), { ...base, day: '2026-12-23', params: { lang: 'x'.repeat(500) } })
+  );
   // مفتاح خارج القائمة البيضاء
-  await assertFails(setDoc(doc(anon(), 'events/e5'), { ...base, params: { evil: 'x' } }));
+  await assertFails(
+    setDoc(doc(anon(), 'events/anon1_entry_view_2026-12-24'), { ...base, day: '2026-12-24', params: { evil: 'x' } })
+  );
   // قيمة مركّبة (قائمة) مرفوضة
-  await assertFails(setDoc(doc(anon(), 'events/e6'), { ...base, params: { lang: ['a'] } }));
+  await assertFails(
+    setDoc(doc(anon(), 'events/anon1_entry_view_2026-12-25'), { ...base, day: '2026-12-25', params: { lang: ['a'] } })
+  );
   // حدث خارج القائمة البيضاء
-  await assertFails(setDoc(doc(anon(), 'events/e7'), { ...base, event: 'not_a_real_event' }));
+  await assertFails(
+    setDoc(doc(anon(), 'events/anon1_not_a_real_event_2026-12-22'), { ...base, event: 'not_a_real_event' })
+  );
+  // معرّف مش ماشي مع المحتوى مرفوض (كان بيسمح بتضخيم أرقام القياس)
+  await assertFails(setDoc(doc(anon(), 'events/free-id'), { ...base, params: {} }));
 });
 
 test('اشتراك الجهاز: الشكل المعروف بس — توكن ومنصة ووقت ومن غير حقول زيادة', async () => {

@@ -27,6 +27,26 @@ test('verifyCaptchaToken skips without a secret and rejects without a token', as
   assert.equal((await verifyCaptchaToken('tok', 'login', { RECAPTCHA_SECRET_KEY: 's' }, fake as never)).ok, true);
 });
 
+test('في الإنتاج: مفتاح عام من غير سري = يفشل (مش يعدّي من غير تحقق)', async () => {
+  // نشر production فيه المفتاح العام بس ناقصه السري: ده أخطر من إن CAPTCHA
+  // مش متظبّط أصلاً، فالنظام لازم يرجّع «مش مظبوط» بدل ما يعدّي.
+  const prod = { VERCEL_ENV: 'production', VITE_RECAPTCHA_SITE_KEY: 'site-key' };
+  assert.deepEqual(await verifyCaptchaToken('tok', 'register', prod), {
+    ok: false,
+    error: 'captcha-not-configured'
+  });
+  // من غير مفتاح عام خالص: النشر مش بيستخدم CAPTCHA أصلاً — بنعدّي زي الأول.
+  assert.deepEqual(
+    await verifyCaptchaToken('tok', 'register', { VERCEL_ENV: 'production' }),
+    { ok: true, skipped: true }
+  );
+  // الـpreview ما بيقفش بسبب خطأ إعداد في الإنتاج.
+  assert.deepEqual(
+    await verifyCaptchaToken('tok', 'register', { VERCEL_ENV: 'preview', VITE_RECAPTCHA_SITE_KEY: 'site-key' }),
+    { ok: true, skipped: true }
+  );
+});
+
 const good = {
   nameAr: 'أحمد علي', nameEn: 'Ahmed Ali', gender: 'male', phone: '01012345678', email: 'A@x.com',
   stageLabel: 'تالتة ثانوي', pathLabel: 'علمي علوم', hours: 4, plan: 'Pro', months: 3, price: 90

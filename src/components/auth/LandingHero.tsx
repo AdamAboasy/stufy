@@ -166,17 +166,44 @@ export const LandingHero = ({ isArabic, onShowPlans, onStart }: LandingHeroProps
           {isArabic ? 'ابعت إيميل للدعم' : 'Email support'}
         </a>
         <p className="text-sm text-slate-600">
-          {isArabic ? 'أو انسخ الإيميل: ' : 'Or copy the email: '}
-          <a href={`mailto:${SUPPORT_EMAIL}`} dir="ltr" className="font-bold text-brand-blue-dark underline select-all">{SUPPORT_EMAIL}</a>
+          {isArabic ? 'أو انسخ الإيميل:' : 'Or copy the email:'}
         </p>
-        <p className="text-xs text-slate-500">
-          {isArabic ? 'تابعنا كمان: ' : 'Follow us: '}
-          <a className="underline" target="_blank" rel="noopener noreferrer" href="https://whatsapp.com/channel/0029Vb9QZii0G0Xe61T83G1r">{isArabic ? 'قناة واتساب' : 'WhatsApp channel'}</a>
-          {' · '}
-          <a className="underline" target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@smartstudyplanner-p5x">{isArabic ? 'يوتيوب' : 'YouTube'}</a>
-          {' · '}
-          <a className="underline" target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/profile.php?id=61597503031436">{isArabic ? 'فيسبوك' : 'Facebook'}</a>
-        </p>
+        <a
+          href={`mailto:${SUPPORT_EMAIL}`}
+          dir="ltr"
+          className="inline-flex min-h-[44px] w-fit items-center font-bold text-brand-blue-dark underline select-all"
+        >
+          {SUPPORT_EMAIL}
+        </a>
+        {/* روابط التواصل: كل رابط بمساحة لمس ٤٤px. كانت inline جوّه فقرة
+            صغيرة، فكانت ٢٠px على الموبايل وبيصعّب الضغط. */}
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="text-xs text-slate-500">{isArabic ? 'تابعنا كمان:' : 'Follow us:'}</span>
+          <a
+            className="inline-flex min-h-[44px] items-center rounded-xl border border-slate-200 bg-surface px-3 text-xs font-bold text-slate-700 hover:border-brand-blue/40 hover:text-brand-blue-dark transition-colors"
+            target="_blank"
+            rel="noopener noreferrer"
+            href="https://whatsapp.com/channel/0029Vb9QZii0G0Xe61T83G1r"
+          >
+            {isArabic ? 'قناة واتساب' : 'WhatsApp channel'}
+          </a>
+          <a
+            className="inline-flex min-h-[44px] items-center rounded-xl border border-slate-200 bg-surface px-3 text-xs font-bold text-slate-700 hover:border-brand-blue/40 hover:text-brand-blue-dark transition-colors"
+            target="_blank"
+            rel="noopener noreferrer"
+            href="https://www.youtube.com/@smartstudyplanner-p5x"
+          >
+            {isArabic ? 'يوتيوب' : 'YouTube'}
+          </a>
+          <a
+            className="inline-flex min-h-[44px] items-center rounded-xl border border-slate-200 bg-surface px-3 text-xs font-bold text-slate-700 hover:border-brand-blue/40 hover:text-brand-blue-dark transition-colors"
+            target="_blank"
+            rel="noopener noreferrer"
+            href="https://www.facebook.com/profile.php?id=61597503031436"
+          >
+            {isArabic ? 'فيسبوك' : 'Facebook'}
+          </a>
+        </div>
       </div>
 
       {/* رابط الأسعار — الباقات موجودة في تبويب «تسجيل دخول مسجل» */}

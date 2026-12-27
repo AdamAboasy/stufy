@@ -153,7 +153,13 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
                       {isArabic ? 'كلّمنا على الإيميل عن الباقة المجانية' : 'Email us about the Free plan'}
                     </a>
                     <p className="text-xs text-slate-500">
-                      <a href={`mailto:${SUPPORT_EMAIL}`} dir="ltr" className="underline select-all">{SUPPORT_EMAIL}</a>
+                      <a
+                        href={`mailto:${SUPPORT_EMAIL}`}
+                        dir="ltr"
+                        className="underline select-all inline-flex min-h-[44px] items-center"
+                      >
+                        {SUPPORT_EMAIL}
+                      </a>
                     </p>
                   </>
                 )
@@ -231,7 +237,13 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
                   </a>
                   <p className="text-xs text-slate-500 text-center">
                     {isArabic ? 'أو انسخ إيميلنا: ' : 'Or copy our email: '}
-                    <a href={`mailto:${SUPPORT_EMAIL}`} dir="ltr" className="underline select-all">{SUPPORT_EMAIL}</a>
+                    <a
+                        href={`mailto:${SUPPORT_EMAIL}`}
+                        dir="ltr"
+                        className="underline select-all inline-flex min-h-[44px] items-center"
+                      >
+                        {SUPPORT_EMAIL}
+                      </a>
                   </p>
                     </>
                   )}

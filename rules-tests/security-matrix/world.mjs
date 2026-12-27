@@ -155,8 +155,10 @@ export const buildSeed = () => {
       subscriptionExpiryDate: iso(NOW - 30 * DAY),
       activationHistory: [{ code: 'ELITE-1M' }]
     })],
+    // «مستني كود»: مالهوش اشتراك ساري، فالتاريخ بيبدأ من لحظة التفعيل.
     ['students/pend1', studentDoc('pend1', {
       subscriptionPlan: 'Free',
+      subscriptionExpiryDate: null,
       activationPending: true,
       activationHistory: []
     })],

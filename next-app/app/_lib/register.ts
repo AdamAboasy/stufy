@@ -20,7 +20,7 @@ import { codeExpiry } from '../../../src/lib/plans';
 import { findStudentByEmail } from '../../../src/lib/studentsService';
 import { createTrialStudent } from '../../../src/lib/activationService';
 import { DAY_MS, TRIAL_DAYS } from '../../../src/lib/plans';
-import { captchaFailedMessage, verifyCaptcha } from '../../../src/lib/recaptcha';
+import { captchaMessage, verifyCaptcha } from '../../../src/lib/recaptcha';
 import { clampDailyHours } from '../../../src/lib/studyHours';
 import type { RegistrationPayload } from '../../../src/components/auth/RegistrationWizard';
 import type { AcademicPath, AuditLog, Gender, GeneratedActivationCode, Student, SubscriptionPlan } from '../../../src/types';
@@ -233,7 +233,7 @@ export const registerStudent = async (data: RegisterInput): Promise<RegisterResu
  */
 export const registerPending = async (p: RegistrationPayload): Promise<RegisterResult> => {
   const cap = await verifyCaptcha('register');
-  if (!cap.ok) return { success: false, error: captchaFailedMessage(true) };
+  if (!cap.ok) return { success: false, error: captchaMessage(cap, true) };
 
   // false = الإيميل المسجّل بالفعل يرجّع رسالة واضحة بدل ما يسجّل الدخول في نص التسجيل
   const account = await studentEnsureAccount(p.email, p.password, true, false);

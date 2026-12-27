@@ -89,6 +89,43 @@ test('signup form can create its own student doc — free tier (مجاني)', as
   await assertSucceeds(setDoc(doc(as(uid), `students/${uid}`), signupPayload(uid, 'Free')));
 });
 
+test('سجل التجربة لازم يكون على القيم اللي بتحدّد الاستحقاق', async () => {
+  const uid = 'forged-trial';
+  const base = signupPayload(uid, 'Pro');
+
+  // كود مزوّر جوّه سجل التجربة (كان بيتقبل قبل كده)
+  await assertFails(
+    setDoc(doc(as(uid), `students/${uid}`), {
+      ...base,
+      activationHistory: [{ ...base.activationHistory[0], code: 'CODE_PRO_1M' }]
+    })
+  );
+
+  // مدّة تجربة أطول من المسموح
+  await assertFails(
+    setDoc(doc(as(uid), `students/${uid}`), {
+      ...base,
+      activationHistory: [{ ...base.activationHistory[0], durationDays: 9999 }]
+    })
+  );
+
+  // باقة في السجل مختلفة عن الباقة الفعلية
+  await assertFails(
+    setDoc(doc(as(uid), `students/${uid}`), {
+      ...base,
+      activationHistory: [{ ...base.activationHistory[0], plan: 'Elite' }]
+    })
+  );
+
+  // شهر مدفوع جوه سجل التجربة (الصفر هو الصح)
+  await assertFails(
+    setDoc(doc(as(uid), `students/${uid}`), {
+      ...base,
+      activationHistory: [{ ...base.activationHistory[0], durationMonths: 12 }]
+    })
+  );
+});
+
 test('a signup payload cannot grant itself admin or another owner', async () => {
   const uid = 'bad-1';
   await assertFails(setDoc(doc(as(uid), `students/${uid}`), { ...signupPayload(uid, 'Pro'), isAdmin: true }));

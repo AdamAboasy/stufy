@@ -80,7 +80,9 @@ export interface InviteResult {
 
 /**
  * بتعمل دعوة جديدة وبتخزّنها على ملف الطالب في نفس العملية.
- * بتلغي أي دعوة قديمة على نفس الملف قبلها (إصلاح إيميل غلط أو كود ضاع).
+ * وأي دعوة قديمة على نفس الملف بتتعلّم «ملغاة» في نفس العملية — عشان
+ * إعادة إصدار الكود (إيميل غلط أو كود ضاع) تلغي القديم فعلاً. قبل كده كان
+ * الكود القديم بيفضل ساري، فكان ينفع يلاقي كودين شغالين لنفس الطالب.
  */
 export const createParentInvite = async (
   studentId: string,
@@ -110,12 +112,47 @@ export const createParentInvite = async (
       expiresAt
     });
     batch.set(doc(db, COLLECTIONS.students, studentId), { parentInvite: studentInvite }, { merge: true });
+    // إلغاء الدعوة القديمة (إن وُجدت) في نفس العملية — «ملغي» مش «مستخدَم»,
+    // عشان صاحبها يقدر يعمل كود جديد بدل ما يتقفل.
+    const previousCode = await readPendingInviteCode(studentId, studentUid);
+    if (previousCode && previousCode !== code) {
+      batch.update(doc(db, COLLECTIONS.parentInvites, previousCode), { status: 'revoked' });
+    }
     await batch.commit();
   } catch (error) {
     return { ok: false, error: errCode(error) };
   }
 
   return { ok: true, code };
+};
+
+/**
+ * كود الدعوة الساري الحالي للطالب — بنقراه من **السيرفر** (مش من نسخة
+ * الطالب المحلية) عشان نلغي بس كود لسه «مستني» فعلاً. لو الدعوة اتستخدمت
+ * أو اتلغت قبل كده ما بنلمسهاش، عشان ما نكسرش عملية الإصدار.
+ */
+const readPendingInviteCode = async (
+  studentId: string,
+  studentUid: string | null
+): Promise<string | null> => {
+  try {
+    const snap = await getDoc(doc(db, COLLECTIONS.students, studentId));
+    if (!snap.exists()) return null;
+    const invite = snap.data() as { parentInvite?: { code?: string } };
+    const code = invite.parentInvite?.code;
+    if (!code || typeof code !== 'string') return null;
+
+    const inviteSnap = await getDoc(doc(db, COLLECTIONS.parentInvites, code));
+    if (!inviteSnap.exists()) return null;
+    const data = inviteSnap.data() as { status?: string; createdByUid?: string | null };
+    if (data.status !== 'pending') return null;
+    // بنلغي بس دعوة أنا صاحبها — غير كده الـbatch كله هيت رفض.
+    if (!studentUid) return null;
+    if (data.createdByUid && data.createdByUid !== studentUid) return null;
+    return code;
+  } catch {
+    return null;
+  }
 };
 
 /** إلغاء دعوة لسه ما اتستخدمتش (إيميل غلط، كود ضاع) */
@@ -225,12 +262,19 @@ export const redeemParentInvite = async (input: RedeemInput): Promise<{ ok: bool
       if (!fresh.exists()) throw new Error('invite-invalid');
       const data = fresh.data() as ParentInvite;
       if (data.status !== 'pending') throw new Error(`invite-${data.status}`);
+      // إعادة فحص الانتهاء جوّه المعاملة: الفحص الأول كان برّه المعاملة
+      // (getParentInvite)، فكان ممكن الكود يخلص بين الفحصين.
+      if (inviteExpired(data.expiresAt)) throw new Error('invite-expired');
 
       const parentRef = doc(db, COLLECTIONS.parents, uid!);
       const existing = await tx.get(parentRef);
-      const studentIds = existing.exists()
-        ? Array.from(new Set([...((existing.data() as ParentAccount).studentIds || []), data.studentId]))
+      const existingData = existing.exists() ? (existing.data() as ParentAccount) : null;
+      const studentIds = existingData
+        ? Array.from(new Set([...(existingData.studentIds || []), data.studentId]))
         : [data.studentId];
+      // مالك الحساب (صاحب أول دعوة) ما بيتغيّرش لما حد تاني يتربط بالحساب
+      // نفسه (أخ/أخت) — القواعد بتقفل `createdByUid` فماينفعش يتغيّر.
+      const ownerUid = existingData?.createdByUid || data.createdByUid;
 
       tx.set(parentRef, {
         uid,
@@ -239,10 +283,10 @@ export const redeemParentInvite = async (input: RedeemInput): Promise<{ ok: bool
         nameEn: (input.nameEn || data.nameEn).trim(),
         phone: cleanPhone(input.phone || data.phone),
         studentIds,
-        createdByUid: data.createdByUid,
+        createdByUid: ownerUid,
         inviteCode: code,
         status: 'active',
-        createdAt: serverTimestamp()
+        ...(existingData ? {} : { createdAt: serverTimestamp() })
       }, { merge: true });
 
       tx.set(inviteRef, {

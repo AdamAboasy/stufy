@@ -2,9 +2,14 @@
 // الطلب لازم يكون بـ Firebase ID token صحيح للإيميل نفسه (الحساب اتعمل للتو).
 import { verifyIdToken } from './_lib/idtoken.js';
 import { sanitizeRegistration, buildRegistrationEmail } from './_lib/notify.js';
+import { reserveNotifySlot } from './_lib/notifyGuard.js';
 import { bearer, isPost, type ApiRequest, type ApiResponse } from './_lib/http.js';
 
-/** آخر مرة اتبعت فيها إيميل إشعار لكل حساب — رافع الفيضان عن صندوق الإدارة */
+/**
+ * حدّ سريع داخل النسخة ( defense in depth ): الحد الأساسي الموزّع في
+ * `notifyGuard` بيشتغل من Firestore، بس ده بيمنع تكرار الطلبات من نفس
+ * النسخة قبل ما نعمل round-trip.
+ */
 const lastSentAt = new Map<string, number>();
 const THROTTLE_MS = 60_000;
 
@@ -30,6 +35,16 @@ export default async function handler(req: ApiRequest, res: ApiResponse): Promis
   if (data.email !== auth.email) return res.status(403).json({ ok: false, error: 'email-mismatch' });
 
   if (!env.RESEND_API_KEY) return res.status(503).json({ ok: false, error: 'email-not-configured' });
+
+  // الحد الموزّع على كل نسخ السيرفر: مرة واحدة لكل حساب + سقف عام بالساعة.
+  // بيتحجز **بعد** صحة الطلب عشان طلب غلط ماياكلش من حصة حد تاني.
+  const reservation = await reserveNotifySlot(auth.uid);
+  if (!reservation.allowed) {
+    // التكرار = نفس الحساب اتكلم قبل كده. السقف العام = زحمة على صندوق
+    // الإدارة ورصيد Resend. في الحالتين التسجيل نفسه شغال — الإشعار ملحق.
+    return res.status(429).json({ ok: false, error: reservation.reason === 'budget' ? 'budget' : 'throttled' });
+  }
+
   const mail = buildRegistrationEmail(data);
   try {
     const r = await fetch('https://api.resend.com/emails', {
@@ -43,10 +58,15 @@ export default async function handler(req: ApiRequest, res: ApiResponse): Promis
         text: mail.text
       })
     });
-    if (!r.ok) return res.status(502).json({ ok: false, error: 'email-failed' });
+    if (!r.ok) {
+      // فشل الإرسال: نرجّع الحجز عشان الطالب يقدر يجرّب تاني.
+      await reservation.release?.();
+      return res.status(502).json({ ok: false, error: 'email-failed' });
+    }
     lastSentAt.set(auth.uid, Date.now());
     return res.status(200).json({ ok: true });
   } catch {
+    await reservation.release?.();
     return res.status(502).json({ ok: false, error: 'email-failed' });
   }
 }
