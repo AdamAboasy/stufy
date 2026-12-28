@@ -102,6 +102,6 @@ export const buildQuestionSheet = (
 export const sheetCapLine = (sheet: QuestionSheet, isArabic: boolean): string => {
   if (!sheet.capped) return '';
   return isArabic
-    ? `الورقة فيها ${sheet.total} سؤال من ${sheet.lessonTotal} في الدرس، حسب حد باقتك.`
-    : `This sheet has ${sheet.total} of the lesson's ${sheet.lessonTotal} questions, per your plan limit.`;
+    ? `الورقة فيها ${sheet.total} سؤال من ${sheet.lessonTotal} متاح، حسب حد باقتك وحجم الورقة.`
+    : `This sheet has ${sheet.total} of ${sheet.lessonTotal} available questions, per your plan limit and the sheet size.`;
 };
