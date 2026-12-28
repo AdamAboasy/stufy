@@ -151,13 +151,25 @@ export const startsWithNumber = (prompt: string): boolean =>
  * الإجابة نفسها بتفضل بتتطبّع بـ`normalizeAnswer` (الطالب مش مطالب يكتب الهمزة
  * بنفس الشكل)، لكن الخيارين اللي الطالب بيشوفهم لازم يكونوا مختلفين حقيقةً.
  */
+/**
+ * حماية العلامة العشرية قبل حذف الرموز: النقطة (`.` أو `٫`) بين رقمين
+ * (1.5 · ١٫٥) أو في أول العدد قبل رقم (.5) مش زخرفة — من غيرها 1.5 و15
+ * بيتساووا والإجابة الغلط بتتصحح صح. بنبدّلها بعلامة مؤقتة ونرجّعها
+ * نقطة بعد الحذف. نقطة آخر الجملة (5.) أو بين حروف بتتشال زي ما هي.
+ */
+const protectDecimalPoint = (raw: string): string => raw
+  .replace(/(?<=\p{N})[.\u066B](?=\p{N})/gu, '\uE000')
+  .replace(/(^|[^\p{L}\p{N}])[.\u066B](?=\p{N})/gu, '$1\uE000');
+
+const restoreDecimalPoint = (value: string): string => value.replace(/\uE000/g, '.');
+
 export const normalizeOption = (value: string): string => {
   const raw = String(value ?? '').trim();
-  const sign = /^[-\u2212\u2013\u2010\u2014]\s*[0-9\u0660-\u0669\u06F0-\u06F9]/.test(raw) ? '-' : '';
-  return sign + raw
+  const sign = /^[-\u2212\u2013\u2010\u2014]\s*(?:[0-9\u0660-\u0669\u06F0-\u06F9]|[.\u066B]\s*[0-9\u0660-\u0669\u06F0-\u06F9])/.test(raw) ? '-' : '';
+  return sign + restoreDecimalPoint(protectDecimalPoint(raw)
     .replace(/[\u064B-\u0652\u0670\u06D6-\u06ED]/g, '')
-    .replace(/[^\p{L}\p{N}]/gu, '')
-    .trim();
+    .replace(/[^\p{L}\p{N}\uE000]/gu, '')
+    .trim());
 };
 
 /**
@@ -201,14 +213,14 @@ export const literalAnswerKey = (value: string): string =>
 
 export const normalizeAnswer = (value: string): string => {
   const raw = String(value ?? '').trim();
-  const sign = /^[-\u2212\u2013\u2010\u2014]\s*[0-9\u0660-\u0669\u06F0-\u06F9]/.test(raw) ? '-' : '';
-  return sign + raw
+  const sign = /^[-\u2212\u2013\u2010\u2014]\s*(?:[0-9\u0660-\u0669\u06F0-\u06F9]|[.\u066B]\s*[0-9\u0660-\u0669\u06F0-\u06F9])/.test(raw) ? '-' : '';
+  return sign + restoreDecimalPoint(protectDecimalPoint(raw)
     .replace(/[\u064B-\u0652\u0670\u06D6-\u06ED]/g, '')
     .replace(/[أإآٱ]/g, 'ا')
     .replace(/ى/g, 'ي')
     .replace(/ة/g, 'ه')
-    .replace(/[^\p{L}\p{N}]/gu, '')
-    .trim();
+    .replace(/[^\p{L}\p{N}\uE000]/gu, '')
+    .trim());
 };
 
 /**
@@ -267,6 +279,17 @@ export const canonicalAnswer = (value: string): string => {
   for (let i = 0; i < chars.length; i++) {
     const ch = chars[i];
     if (/\p{L}|\p{N}/u.test(ch) || ch === '√') { out += ch; continue; }
+    if (ch === '.' || ch === '\u066B') {
+      // علامة عشرية بس لو اللي بعدها رقم على طول، واللي قبلها رقم
+      // أو بداية العدد: 1.5 و.5 و-.5. نقطة آخر الجملة بتتشال.
+      const nextCh = chars[i + 1] ?? '';
+      if (!/\p{N}/u.test(nextCh)) continue;
+      const prevCh = out.slice(-1);
+      if (/\p{N}/u.test(prevCh)) { out += '.'; continue; }
+      if (!out) { out += '0.'; continue; }
+      if (prevCh === '-') { out += '0.'; continue; }
+      continue;
+    }
     if (ch !== '-') continue;
     const next = nextAlnum(i);
     if (!next) continue;
@@ -300,8 +323,8 @@ export interface Grade {
 export const gradeAnswer = (q: GeneratedQuestion, given: string): Grade => {
   const expected = q.answer;
   if (q.format === 'mcq' && q.options && q.options.length > 0) {
-    // الخيار بيتحدد بمكانه مش بنصه: normalizeAnswer بتشيل النقطة العشرية والرموز،
-    // فـ`2.5` و`25` و`T₁ > T₂` و`T₁ < T₂` بيطلعوا نفس النص، والطالب اللي يختار
+    // الخيار بيتحدد بمكانه مش بنصه: normalizeAnswer بتشيل الرموز،
+    // فـ`T₁ > T₂` و`T₁ < T₂` بيطلعوا نفس النص، والطالب اللي يختار
     // الغلط كان بيتحسبله صح.
     const exact = q.options.indexOf(given);
     const pickedIndex = exact !== -1 ? exact : q.options.findIndex(o => normalizeAnswer(o) === normalizeAnswer(given));
