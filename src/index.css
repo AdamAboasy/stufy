@@ -513,3 +513,62 @@ body { line-height: 1.7; }
     color: #64748B;
   }
 }
+
+/* ---- أسئلة الدرس على ورقة (PrintQuestionsSheet) ---- */
+.pq-sheet { display: none; }
+@page pq { size: A4 portrait; margin: 0; }
+@media print {
+  body:has(.pq-sheet) #root,
+  body:has(.pq-sheet) #boot { display: none !important; }
+  body:has(.pq-sheet) { background: #F5F2E7 !important; }
+
+  .pq-sheet {
+    display: block;
+    page: pq;
+    position: relative;
+    font-family: 'Cairo', system-ui, sans-serif;
+    color: #0F172A;
+    font-size: 11.5pt;
+    line-height: 1.55;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  /* ورقة SSP الخلفية: عنصر fixed بيتكرر على كل صفحة، من غير ما يتأثر بهوامش المحتوى */
+  .pq-paper {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    background: #F5F2E7 url('/brand/print-paper.jpg') 0 0 / 100% 100% no-repeat;
+  }
+  .pq-frame { position: relative; z-index: 1; width: 100%; border-collapse: collapse; }
+  .pq-top { height: 24mm; padding: 0; }
+  .pq-bottom { height: 26mm; padding: 0; }
+  .pq-body { padding: 0 22mm; vertical-align: top; }
+
+  .pq-head { border-bottom: 2px solid #1D4ED8; padding-bottom: 3mm; margin-bottom: 5mm; }
+  .pq-head h1 { font-size: 17pt; font-weight: 800; margin: 0 0 2mm; }
+  .pq-meta { display: flex; flex-wrap: wrap; gap: 3mm 8mm; font-size: 10.5pt; color: #1E293B; }
+  .pq-fill { display: inline-block; width: 48mm; border-bottom: 1px dotted #475569; height: 1em; vertical-align: baseline; }
+  .pq-fill-s { width: 26mm; }
+  .pq-fill-xs { width: 14mm; }
+  .pq-cap { margin: 2mm 0 0; font-size: 9.5pt; color: #92400E; }
+
+  .pq-list, .pq-opts, .pq-key { list-style: none; margin: 0; padding: 0; }
+  .pq-section { font-weight: 800; font-size: 11pt; color: #1D4ED8; margin: 4mm 0 3mm; break-after: avoid; }
+  .pq-item { break-inside: avoid; margin: 0 0 5mm; }
+  .pq-prompt { margin: 0 0 1.5mm; font-weight: 600; }
+  .pq-num { color: #1D4ED8; }
+  .pq-passage { margin: 0 0 2mm; padding: 2mm 3mm; border: 1px solid #CBD5E1; border-radius: 2mm; background: rgba(255,255,255,0.6); font-size: 10.5pt; white-space: pre-wrap; }
+  .pq-figure { display: block; max-width: 100%; max-height: 62mm; object-fit: contain; margin: 0 0 2mm; border: 1px solid #CBD5E1; background: #fff; }
+  .pq-opts { display: grid; grid-template-columns: 1fr; gap: 1mm 0; padding-inline-start: 4mm; }
+  .pq-opts-2 { grid-template-columns: 1fr 1fr; gap: 1mm 6mm; }
+  .pq-opts li { display: flex; align-items: baseline; gap: 2mm; }
+  .pq-box { flex: none; width: 3.4mm; height: 3.4mm; border: 1.2px solid #334155; border-radius: 50%; transform: translateY(0.5mm); }
+  .pq-line { border-bottom: 1px dotted #64748B; height: 8mm; margin-inline-start: 4mm; }
+
+  .pq-answers { break-before: page; }
+  .pq-answers h2 { font-size: 15pt; font-weight: 800; margin: 0 0 1mm; }
+  .pq-note { margin: 0 0 4mm; font-size: 10pt; color: #475569; }
+  .pq-key { columns: 2; column-gap: 8mm; font-size: 10.5pt; }
+  .pq-key li { break-inside: avoid; margin: 0 0 2mm; }
+}

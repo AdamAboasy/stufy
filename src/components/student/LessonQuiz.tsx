@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { X, Check, AlertCircle, Sparkles, BookOpen, GraduationCap } from 'lucide-react';
+import { X, Check, AlertCircle, Sparkles, BookOpen, GraduationCap, Printer } from 'lucide-react';
 import {
   gradeQuiz,
   questionsBySourceForLesson,
@@ -16,6 +16,8 @@ import { LimitNotice } from './LimitNotice';
 import { SourceBookNote } from './SourceBookNote';
 import { QuestionPassage } from './QuestionPassage';
 import { LessonExplanation } from './LessonExplanation';
+import { PrintQuestionsSheet } from './PrintQuestionsSheet';
+import { buildQuestionSheet, type QuestionSheet } from '../../lib/printableQuestions';
 import { useDialogFocus } from '../../lib/useDialogFocus';
 
 /** امتحان = محاولة بتتحسب على الباقة. مراجعة = الأسئلة بتتعرض وتنكشف إجاباتها من غير تصحيح */
@@ -242,6 +244,13 @@ export const LessonQuiz: React.FC<Props> = ({
   // وضع المراجعة: الخيار اللي الطالب داس عليه — الضغطة بتعلّمه وبتكشف الإجابة على طول
   const [picked, setPicked] = useState<Record<string, string>>({});
   const [zoomed, setZoomed] = useState<string | null>(null);
+  // طباعة الأسئلة: الورقة بتتبني من نفس الأقسام المقصوصة بحد الباقة، فمفيش طريق لأسئلة زيادة
+  const [printJob, setPrintJob] = useState<{ id: number; sheet: QuestionSheet; withAnswers: boolean } | null>(null);
+  const printSeq = useRef(0);
+  const startPrint = (withAnswers: boolean) => {
+    printSeq.current += 1;
+    setPrintJob({ id: printSeq.current, sheet: buildQuestionSheet(sections, lessonTotal), withAnswers });
+  };
   const dialogRef = useDialogFocus<HTMLDivElement>(true);
   const zoomRef = useDialogFocus<HTMLDivElement>(zoomed !== null);
   // Escape وانت مكبّر الشكل يقفل التكبير بس، مش الاختبار كله:
@@ -497,6 +506,28 @@ export const LessonQuiz: React.FC<Props> = ({
           </div>
         )}
 
+        {/* الطباعة: في الامتحان بعد التسليم بس، عشان الأسئلة ما تتسرّبش قبل ما المحاولة تتحسب */}
+        {served > 0 && (mode !== 'exam' || !!result) && (
+          <div className="flex flex-wrap items-center gap-2 px-4 pt-3">
+            <button
+              type="button"
+              onClick={() => startPrint(false)}
+              className="min-h-[44px] px-3 rounded-xl border border-slate-300 bg-white text-xs font-bold text-slate-800 inline-flex items-center gap-1.5"
+            >
+              <Printer className="w-4 h-4" aria-hidden="true" />
+              {isArabic ? 'اطبع الأسئلة PDF' : 'Print questions (PDF)'}
+            </button>
+            <button
+              type="button"
+              onClick={() => startPrint(true)}
+              className="min-h-[44px] px-3 rounded-xl border border-slate-300 bg-white text-xs font-bold text-slate-800 inline-flex items-center gap-1.5"
+            >
+              <Printer className="w-4 h-4" aria-hidden="true" />
+              {isArabic ? 'ومعاها ورقة الإجابات' : 'With answer key'}
+            </button>
+          </div>
+        )}
+
         {/* الشرح بيتعرض في التدريب والمراجعة بس: الامتحان ما فيهوش مساعدة */}
         {mode !== 'exam' && <LessonExplanation isArabic={isArabic} bookKey={bank.bookKey} lessonId={lessonId} />}
 
@@ -575,6 +606,17 @@ export const LessonQuiz: React.FC<Props> = ({
             )}
           </div>
         ))
+        )}
+
+        {printJob && (
+          <PrintQuestionsSheet
+            key={printJob.id}
+            sheet={printJob.sheet}
+            title={lessonTitle}
+            isArabic={isArabic}
+            withAnswers={printJob.withAnswers}
+            onDone={() => setPrintJob(null)}
+          />
         )}
 
         {zoomed && (
