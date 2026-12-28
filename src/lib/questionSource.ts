@@ -12,7 +12,7 @@
  *   معناها مولّد من نص الدرس.
  * - البنك الخارجي معروف من الجزء الرابع في مفتاحه: `ext` أو `ext-<اسم الكتاب>`.
  */
-import { isPrintedQuestion, questionSourceBook, type GeneratedQuestion } from './questions';
+import { isPrintedQuestion, questionSourceBook, type GeneratedQuestion } from './questions.ts';
 
 /** اللي الطالب بيختار منه في بار «أسئلتي» */
 export type SourceChoice = 'all' | 'ministry' | 'external' | 'generated';
