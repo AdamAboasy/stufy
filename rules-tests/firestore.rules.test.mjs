@@ -204,6 +204,19 @@ test('bookFiles are closed to everyone', async () => {
   await assertFails(getDoc(doc(as('root'), 'bookFiles/x')));
 });
 
+// ---- إجابات بنوك الأسئلة: السيرفر بس ----
+// الإجابات كانت بتتنزل ساكنة مع ملف البنك (يعني متاحة للعموم). دلوقتي هي في
+// `protectedQuestions`، ومفيش ولا عميل يقدر يقراها أو يكتبها — حتى السوبر أدمن
+// من المتصفح. السيرفر بس (بحساب الخدمة اللي بيتجاوز القواعد) هو اللي بيقراها.
+test('protected question answers are closed to every client', async () => {
+  for (const uid of ['stu1', 'root']) {
+    await assertFails(getDoc(doc(as(uid), 'protectedQuestions/g|sec-1|arabic|ar__0')));
+    await assertFails(setDoc(doc(as(uid), 'protectedQuestions/hack'), { payload: '{}' }));
+    await assertFails(updateDoc(doc(as(uid), 'protectedQuestions/g|sec-1|arabic|ar__0'), { payload: '{}' }));
+    await assertFails(deleteDoc(doc(as(uid), 'protectedQuestions/g|sec-1|arabic|ar__0')));
+  }
+});
+
 // ---- تسجيل «مستني كود التفعيل» ----
 const pending = (uid, extra = {}) => ({
   ownerUid: uid, email: `${uid}@x.com`, studentId: 'STU-1', fullName: 'N', isAdmin: false,

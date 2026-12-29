@@ -29,6 +29,8 @@ import {
 } from './questionIndex.ts';
 import { bankSubjectsFor, partsOf } from './studentBanks.ts';
 import { isAutoMarkable, isOpenQuestion, isPrintedQuestion, type GeneratedQuestion, type QuestionBank } from './questions.ts';
+import { bankHasAnswers, mergeBankAnswers, type BankAnswers } from './protectedQuestions.ts';
+import { fetchBankAnswers } from './questionAnswers.ts';
 import { weakLessons } from './lessonWeakness.ts';
 import type { MistakeEntry, QuizResult, StudySession } from '../types/index.ts';
 
@@ -462,10 +464,17 @@ export const downloadOfflinePack = async (
     onProgress?: (progress: PackProgress) => void;
     signal?: AbortSignal;
     maxImages?: number;
+    /**
+     * جلب إجابات البنك من السيرفر. الإجابة مش في الملف الساكن (بتترجع من
+     * `/api/question-answers` بعد تحقق الهوية والاستحقاق)، فلازم تتخزّن مع
+     * البنك عشان المذاكرة أوفلاين تشتغل. بيتحقن في الاختبارات.
+     */
+    fetchAnswers?: (bookKey: string) => Promise<BankAnswers>;
   } = {}
 ): Promise<PackDownloadResult> => {
   const fetchFn = deps.fetchFn ?? defaultFetch;
   const cacheStorage = deps.cacheStorage === undefined ? defaultCaches() : deps.cacheStorage;
+  const fetchAnswers = deps.fetchAnswers ?? fetchBankAnswers;
   const result: PackDownloadResult = {
     storedUrls: [],
     failed: [],
@@ -527,24 +536,61 @@ export const downloadOfflinePack = async (
   await store(MANIFEST_URL, 'manifest');
   for (const file of pack.files) {
     if (result.cancelled) break;
-    const response = await store(file.url, 'bank');
-    if (!response) continue;
-    result.banksStored += 1;
-    // صور دروس الحزمة من البنك ده. بنك مش JSON سليم: الصور بتتساب
-    // والبنك نفسه متخزن، فمش بنعلن فشل بنك نجح تخزينه.
+    // الإلغاء: لو الطالب قفل الشاشة أو قطع، بنوقف عند أول ملف بعده.
+    if (deps.signal?.aborted) {
+      result.cancelled = true;
+      break;
+    }
+    // البنك الساكن من غير إجابة: بنجيبه، وبعدين نجيب الإجابات من السيرفر،
+    // وندمجهم، وبعدين نقصّ الأسئلة ونخزّن النسخة النهائية في كاش الحزمة.
+    // لازم النسخة المخزّنة فيها إجابة، عشان المذاكرة أوفلاين تشتغل من غير نت.
+    let bank: QuestionBank;
     try {
-      const raw = await response.json();
+      const response = await fetchFn(file.url, {
+        headers: { [PACK_DOWNLOAD_HEADER]: '1' },
+        signal: deps.signal
+      });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const raw = (await response.json()) as QuestionBank;
+      bank = bankHasAnswers(raw) ? raw : mergeBankAnswers(raw, await fetchAnswers(file.bookKey));
+    } catch (err) {
+      if (deps.signal?.aborted || (err instanceof Error && err.name === 'AbortError')) {
+        result.cancelled = true;
+        break;
+      }
+      result.failed.push({
+        url: file.url,
+        kind: 'bank',
+        reason: err instanceof Error ? err.message : 'download-failed'
+      });
+      done += 1;
+      deps.onProgress?.({ done, total, url: file.url, kind: 'bank', ok: false });
+      continue;
+    }
+
+    try {
       // البنك المقصوص هو اللي يفضل على الجهاز: طالب مجاني كان بينزّل بنك
       // الدرس كله (١٢٢ سؤال) وبيلعب منه ١٠ بس في الشاشة.
-      const bank = capBankQuestions(raw as QuestionBank, pack.perLessonCap);
-      if (bank !== raw) {
-        await cache.put(
-          file.url,
-          new Response(JSON.stringify(bank), { headers: { 'Content-Type': 'application/json' } })
-        );
+      const capped = capBankQuestions(bank, pack.perLessonCap);
+      await cache.put(
+        file.url,
+        new Response(JSON.stringify(capped), { headers: { 'Content-Type': 'application/json' } })
+      );
+      // نسخة الحزمة هي اللي تتقدم: أي نسخة أقدم في كاش تاني بتتشال
+      for (const name of await cacheStorage.keys()) {
+        if (name === PACK_CACHE_NAME) continue;
+        const other = await cacheStorage.open(name);
+        await other.delete(file.url).catch(() => false);
       }
+      result.storedUrls.push(file.url);
+      result.banksStored += 1;
+      done += 1;
+      deps.onProgress?.({ done, total, url: file.url, kind: 'bank', ok: true });
+
+      // صور دروس الحزمة من البنك ده. بنك مش JSON سليم: الصور بتتساب
+      // والبنك نفسه متخزن، فمش بنعلن فشل بنك نجح تخزينه.
       const lessonIds = new Set(file.lessons.map(lesson => lesson.lessonId));
-      for (const url of extractBankImageUrls(bank, lessonIds, maxImages)) {
+      for (const url of extractBankImageUrls(capped, lessonIds, maxImages)) {
         if (queuedImages.has(url) || result.imagesTotal >= maxImages) continue;
         queuedImages.add(url);
         imageQueue.push(url);

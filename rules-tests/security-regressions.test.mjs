@@ -2,7 +2,7 @@
 // كل اختبار هنا بيفشل لو الثغرة رجعت، وبيتأكد إن المسار الشرعي لسه شغال.
 import { test, before, after, beforeEach } from 'node:test';
 import { assertFails, assertSucceeds } from '@firebase/rules-unit-testing';
-import { doc, setDoc, updateDoc, writeBatch } from 'firebase/firestore';
+import { doc, setDoc, updateDoc, writeBatch, getDoc, deleteDoc } from 'firebase/firestore';
 import { createRulesEnv } from './harness/env.mjs';
 
 let env;
@@ -215,6 +215,25 @@ test('دفتر الأخطاء بسقف ٢٠٠ وحالة تحديد المستو
   // طالب تاني ما يلمسش دفتر أخطاء غيره
   const other = as('stu2');
   await assertFails(updateDoc(doc(other, 'students/stu1'), { mistakeNotebook: [] }));
+});
+
+// ---- الإجابات المحمية: سيرفر بس (مش العميل) ----
+// إجابات بنوك الأسئلة كانت بتتنزل ساكنة مع ملف البنك، فأي حد على النت كان
+// بياخد مفتاح الإجابات كامل. دلوقتي هي في `protectedQuestions`، ومفيش ولا
+// عميل يقدر يقراها أو يعدّلها — السيرفر بس (بحساب الخدمة اللي بيتجاوز القواعد).
+test('العميل ميقدرش يقرا ولا يكتب إجابات الأسئلة المحمية', async () => {
+  await seed([
+    ['protectedQuestions/g|sec-1|arabic|ar__0', {
+      bankId: 'g|sec-1|arabic|ar', chunk: 0, questions: 1, payload: '{"q1":{"answer":"x"}}'
+    }]
+  ]);
+  for (const uid of ['stu1', 'root']) {
+    const db = as(uid);
+    await assertFails(getDoc(doc(db, 'protectedQuestions/g|sec-1|arabic|ar__0')));
+    await assertFails(setDoc(doc(db, 'protectedQuestions/hack'), { payload: '{}' }));
+    await assertFails(updateDoc(doc(db, 'protectedQuestions/g|sec-1|arabic|ar__0'), { payload: '{}' }));
+    await assertFails(deleteDoc(doc(db, 'protectedQuestions/g|sec-1|arabic|ar__0')));
+  }
 });
 
 // ---- ٦) حدود حقول الطالب الجديدة: خطة وتذكير وعدّادات ونبضة (pass 10) ----
