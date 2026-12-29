@@ -20,6 +20,8 @@ interface Props {
   hasPastQuizzes?: boolean;
   /** نتيجة إعادة محاولة من الدفتر: صح بيخرج السؤال، وغلط بيأجل معاده */
   onOutcome?: (questionId: string, correct: boolean) => void;
+  /** يفتح صفحة كل الأسئلة اللي غلط فيها (بالطباعة) */
+  onOpenAll?: () => void;
 }
 
 const dateLabel = (iso: string, isArabic: boolean): string => {
@@ -57,7 +59,8 @@ export const MistakeNotebookCard: React.FC<Props> = ({
   today,
   guardianReportingInPlan,
   hasPastQuizzes = false,
-  onOutcome
+  onOutcome,
+  onOpenAll
 }) => {
   const view = useMemo(
     () => notebookViewForAudience(mistakes, today, 'student', guardianReportingInPlan),
@@ -211,6 +214,15 @@ export const MistakeNotebookCard: React.FC<Props> = ({
             ? 'دفتر أخطائك: كل سؤال تغلط فيه في اختبار بييجي هنا، وبيعاد عليك بعد ٣ أيام. لو غلطت فيه تاني بيرجع بعد أسبوع، ولو جاوبته صح بيخرج من الدفتر.'
             : 'Your mistake notebook: every question you miss in a quiz lands here and comes back after 3 days. Miss it again and it returns in a week; answer it right and it leaves the notebook.'}
         </p>
+        {onOpenAll && view.activeCount > 0 && (
+          <button
+            type="button"
+            onClick={onOpenAll}
+            className="mt-2 min-h-[44px] px-3 rounded-xl border border-line text-[11px] font-bold text-brand-blue"
+          >
+            {isArabic ? 'شوف كل الأسئلة اللي غلطت فيها واطبعها' : 'See and print all the questions you missed'}
+          </button>
+        )}
       </div>
 
       {view.countsBySubject && view.countsBySubject.length > 0 && (
