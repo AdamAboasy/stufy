@@ -192,7 +192,12 @@ export const ScopePracticeCard: React.FC<Props> = ({
     try {
       const loaded = await Promise.all(bookKeys.map(async key => [key, await loadBank(key)] as const));
       const pools = new Map<string, QuestionBank>(loaded);
-      const items = selectPracticeQuestions({ allocations, pools, seed });
+      const items = selectPracticeQuestions({
+        allocations,
+        pools,
+        seed,
+        perLessonCap: limits.maxQuestionsPerLesson
+      });
       if (items.length === 0) {
         setLoadError(true);
         setPhase('idle');
