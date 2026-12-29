@@ -280,7 +280,10 @@ export const registerPending = async (p: RegistrationPayload): Promise<RegisterR
 
   const created = await createTrialStudent(uid, newStudent as unknown as Record<string, unknown>);
   if (!created.ok) {
-    const message = describeDataError(created.error || 'unknown', true);
+    const message =
+      created.error === 'trial-used'
+        ? 'الرقم ده أخد تجربة ٣ أيام قبل كده. تقدر تكمّل بكود تفعيل، أو تكلّم الدعم.'
+        : describeDataError(created.error || 'unknown', true);
     // التراجع **بعد** إرجاع الرسالة مش قبلها: مسح حساب Auth بيرجّع حدث «مفيش
     // جلسة» بيعيد رسم الشاشة، فلو مسحناه الأول الطالب بيشوف الفورم فاضي من غير سبب.
     const rollback = () => (account.created ? deleteCurrentAuthUser() : adminSignOut());
