@@ -18,7 +18,7 @@ import type {
   LanguageTrack,
   ReligiousEducation,
   StudyLanguage
-} from '../types/index.ts';
+} from '../types/index.js';
 
 export interface ChoiceOption {
   v: string;
