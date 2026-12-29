@@ -10,8 +10,8 @@
 // - ولي الأمر اللي معاه أكتر من طالب (أخوات) → رسالة واحدة فيها كل التقارير.
 // - مفيش إيميل لحساب بلا طلبة، ولا لطالب بلا أي أصل في البيانات (التقرير
 //   النقي بيرجع null)، ولا لحساب status غير active.
-import { bearer, isPost, type ApiRequest, type ApiResponse } from './_lib/http.js';
-import { localParts } from './send-reminders.ts';
+import { bearer, isPost, apiGuard, type ApiRequest, type ApiResponse } from './_lib/http.js';
+import { localParts } from './send-reminders.js';
 import {
   getFirestoreDocument,
   runQueryFirestore,
@@ -21,7 +21,7 @@ import {
   FirestoreRestError
 } from './_lib/firestore.js';
 import { buildStudentReportSection, parentReportSubject, SECTION_SEPARATOR } from './_lib/parentReportEmail.js';
-import type { Student } from '../src/types/index.ts';
+import type { Student } from '../src/types/index.js';
 
 /** حد أقصى لأولياء الأمور في تشغيل واحد (حماية من الاندفاع) */
 const PARENTS_CAP = 500;
@@ -52,7 +52,7 @@ const sendMail = async (to: string, subject: string, text: string): Promise<bool
   }
 };
 
-export default async function handler(req: ApiRequest, res: ApiResponse): Promise<unknown> {
+async function handler(req: ApiRequest, res: ApiResponse): Promise<unknown> {
   if (!isPost(req)) return res.status(405).json({ ok: false, error: 'method' });
 
   const secret = process.env.CRON_SECRET;
@@ -128,3 +128,6 @@ export default async function handler(req: ApiRequest, res: ApiResponse): Promis
     return res.status(500).json({ ok: false, error: 'internal' });
   }
 }
+
+// أي خطأ غير متوقع بيرجع { ok:false, error } بدل 500 فاضي (شوف apiGuard)
+export default apiGuard(handler);
