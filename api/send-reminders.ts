@@ -6,7 +6,7 @@
 // - الوقت عدّى والنافذة اتقفلت → اليوم بيتخطّى، ومفيش إرسال متأخر ولا قضاء.
 // - مفيش محاولة تانية لو الإرسال فشل: اليوم بيتسجّل زي ما هو، والفرصة الجاية بكرة.
 import { createSign } from 'node:crypto';
-import { bearer, type ApiRequest, type ApiResponse } from './_lib/http.ts';
+import { bearer, apiGuard, type ApiRequest, type ApiResponse } from './_lib/http.js';
 
 const WINDOW_MINUTES = 180;
 const SCOPES = 'https://www.googleapis.com/auth/datastore https://www.googleapis.com/auth/firebase.messaging';
@@ -139,7 +139,7 @@ export const hasOpenSessionToday = (studentFields: FsFields, iso: string): boole
   );
 };
 
-export default async function handler(req: ApiRequest, res: ApiResponse): Promise<unknown> {
+async function handler(req: ApiRequest, res: ApiResponse): Promise<unknown> {
   const env = process.env;
   const secret = env.CRON_SECRET;
   const given = bearer(req.headers);
@@ -271,5 +271,23 @@ export default async function handler(req: ApiRequest, res: ApiResponse): Promis
     }
   }
 
+  // نبضة الكرون: آخر مرة الجدولة نادت على الـendpoint فعلاً.
+  // من غيرها، كرون واقف ومستخدم مش بياخد تذكيرات بيبانوا زي مستخدمين
+  // مالهمش جلسة النهاردة. الفشل هنا مش بيفشّل التشغيل.
+  await fetch(`${base}/cronHeartbeat/reminders?updateMask.fieldPaths=at&updateMask.fieldPaths=sent&updateMask.fieldPaths=skipped`, {
+    method: 'PATCH',
+    headers,
+    body: JSON.stringify({
+      fields: {
+        at: { stringValue: now.toISOString() },
+        sent: { integerValue: String(sent.length) },
+        skipped: { integerValue: String(skipped.length) }
+      }
+    })
+  }).catch(() => undefined);
+
   return res.status(200).json({ ok: true, sent, skipped });
 }
+
+// أي خطأ غير متوقع بيرجع { ok:false, error } بدل 500 فاضي (شوف apiGuard)
+export default apiGuard(handler);

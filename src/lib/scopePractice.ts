@@ -38,6 +38,7 @@ import { lessonViews, visibleCounts, type BankMeta, type HiddenByLesson } from '
 import { isAutoMarkable, type GeneratedQuestion, type QuestionBank } from './questions.ts';
 import { bankSubjectsFor, partsOf } from './studentBanks.ts';
 import { subjectLabel } from './subjects.ts';
+import { capBankQuestions } from './questionPool.ts';
 import { seededRank as hashRank } from './seededOrder.ts';
 import { normalizeSearchText } from './teacherReviewQueue.ts';
 import { examAllowance, lessonAttemptMode, normalizeUsage, type LimitReason } from './tierGates.ts';
@@ -506,6 +507,12 @@ export const selectPracticeQuestions = (input: {
   allocations: PracticeAllocation[] | null | undefined;
   pools: Map<string, QuestionBank> | Record<string, QuestionBank>;
   seed: string;
+  /**
+   * حد أسئلة الدرس في باقة الطالب. لما يكون محدود، الاختيار بيتم من **نفس**
+   * المجموعة اللي السيرفر بيرجّع إجاباتها (أول N لكل درس بترتيب البنك)،
+   * والبذرة بتغيّر الترتيب جوه المجموعة دي بس.
+   */
+  perLessonCap?: number;
 }): PracticeQuestion[] => {
   const seed = String(input.seed ?? '');
   const allocations = Array.isArray(input.allocations) ? input.allocations : [];
@@ -519,8 +526,10 @@ export const selectPracticeQuestions = (input: {
 
   for (const allocation of allocations) {
     const { lesson } = allocation;
-    const bank = bankOf(lesson.bookKey);
-    if (!bank) continue;
+    const raw = bankOf(lesson.bookKey);
+    if (!raw) continue;
+    const cap = Number(input.perLessonCap);
+    const bank = Number.isFinite(cap) ? capBankQuestions(raw, cap) : raw;
     const pool = bank.questions
       .filter(question => {
         if (!question || typeof question.id !== 'string' || !question.id.trim()) return false;

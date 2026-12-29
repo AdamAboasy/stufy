@@ -243,6 +243,12 @@ export interface GeneratedPlan {
   /** تحذير واقعي بيتعرض للطالب لو الجدول مضغوط أو ناقص */
   warningAr?: string;
   warningEn?: string;
+  /**
+   * آخر يوم اتقال للطالب فيه «الخطة اتظبطت» (أو «X جلسة ملقيناش لها مكان»).
+   * بيمنع نفس الرسالة ترجع مع كل فتح للصفحة لو الجلسات اللي ملقيتش مكان
+   * فاضلة متأخرة زي ما هي.
+   */
+  lastReplanNotice?: string;
 }
 
 export interface ActivationHistoryItem {

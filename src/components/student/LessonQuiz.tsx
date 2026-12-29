@@ -149,10 +149,12 @@ export const LessonQuiz: React.FC<Props> = ({
     [bank, lessonId, isArabic, onlySource]
   );
 
-  // الترتيب ببذرة جوه كل قسم: المطبوعة بتفضل قبل التدريب، والمصحح قبل المراجعة،
-  // والقصّ بعد كده بياخد مجموعة مختلفة كل يوم بدل نفس أول N سؤال.
-  const orderedSections = useMemo(() => orderQuizSections(allSections, seed), [allSections, seed]);
-  const sections = useMemo(() => capQuizSections(orderedSections, maxQuestions), [orderedSections, maxQuestions]);
+  // القصّ الأول (بترتيب البنك) بعدين الترتيب ببذرة:
+  // المجموعة المسموحة للباقة بقت ثابتة (`capBankQuestions` على السيرفر بتحسب
+  // نفسها)، والبذرة بتغيّر ترتيب العرض جوه المجموعة دي بس. لو عكسنا الاتنين
+  // كان الطالب بيشوف سؤال مالوش إجابة عند السيرفر.
+  const cappedSections = useMemo(() => capQuizSections(allSections, maxQuestions), [allSections, maxQuestions]);
+  const sections = useMemo(() => orderQuizSections(cappedSections, seed), [cappedSections, seed]);
   const questions = useMemo(() => sections.flatMap(s => s.graded), [sections]);
   const openQuestions = useMemo(() => sections.flatMap(s => s.open), [sections]);
   /** كل اللي اتقدّم للطالب في المحاولة دي: المصحّح والمراجعة */

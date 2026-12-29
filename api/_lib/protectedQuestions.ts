@@ -14,8 +14,8 @@
  * المستند بيتقسم بـ`bankId` (لازم يبقى في الفهرس لو الاستعلام اتقفل بـwhere)
  * و`chunk` (ترتيب الأجزاء).
  */
-import { decodeFsValue, runQueryFirestore } from './firestore.ts';
-import type { BankAnswers, ProtectedAnswer } from '../../src/lib/protectedQuestions.ts';
+import { decodeFsValue, runQueryFirestore } from './firestore.js';
+import type { BankAnswers, ProtectedAnswer } from '../../src/lib/protectedQuestions.js';
 
 /** مجموعة الإجابات المحمية — ممنوعة للعميل في `firestore.rules` */
 export const PROTECTED_COLLECTION = 'protectedQuestions';

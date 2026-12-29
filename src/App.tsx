@@ -1046,6 +1046,10 @@ export const App: React.FC = () => {
           ? isArabic
             ? '❌ فيه ملف طالب بالإيميل ده بالفعل. جرّب تسجيل الدخول.'
             : '❌ A student profile already exists for this email. Try signing in.'
+          : created.error === 'trial-used'
+          ? isArabic
+            ? '❌ الرقم ده أخد تجربة ٣ أيام قبل كده. تقدر تكمّل بكود تفعيل، أو تكلّم الدعم.'
+            : '❌ This phone number already used the 3-day trial. Continue with an activation code, or contact support.'
           : describeDataError(created.error || 'unknown', isArabic);
       const rollback = () =>
         account.created ? deleteCurrentAuthUser() : adminSignOut();

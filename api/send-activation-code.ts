@@ -11,9 +11,9 @@
 // - الكود بيتعاد قرايته من `activationCodes/{code}` قبل الإرسال:
 //   مش موجود → 404، مش Active → 409، ومفيش إيميل بيخرج في الحالتين.
 import { verifyIdToken } from './_lib/idtoken.js';
-import { bearer, isPost, type ApiRequest, type ApiResponse } from './_lib/http.js';
+import { bearer, isPost, apiGuard, type ApiRequest, type ApiResponse } from './_lib/http.js';
 import { getFirestoreDocument, fsString, fsNumber, FirestoreRestError } from './_lib/firestore.js';
-import { planDisplayName } from '../src/lib/plans.ts';
+import { planDisplayName } from '../src/lib/plans.js';
 
 interface Payload {
   code?: unknown;
@@ -24,7 +24,7 @@ interface Payload {
 const fail = (res: ApiResponse, status: number, error: string): unknown =>
   res.status(status).json({ ok: false, error });
 
-export default async function handler(req: ApiRequest, res: ApiResponse): Promise<unknown> {
+async function handler(req: ApiRequest, res: ApiResponse): Promise<unknown> {
   if (!isPost(req)) return fail(res, 405, 'method');
 
   const projectId = process.env.FIREBASE_PROJECT_ID || 'study-managment-45332';
@@ -136,3 +136,6 @@ export default async function handler(req: ApiRequest, res: ApiResponse): Promis
     return fail(res, 502, 'email-failed');
   }
 }
+
+// أي خطأ غير متوقع بيرجع { ok:false, error } بدل 500 فاضي (شوف apiGuard)
+export default apiGuard(handler);

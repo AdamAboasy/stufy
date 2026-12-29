@@ -2,7 +2,7 @@
  * الباقات + التجربة المجانية — منطق نقي بيتختبر.
  * الاشتراك والتجربة بيتمّوا عن طريق الواتساب (الأدمن يبعت الكود)، والباقة بتتحدد من الكود نفسه.
  */
-import type { SubscriptionPlan } from '../types/index.ts';
+import type { SubscriptionPlan } from '../types/index.js';
 
 export const TRIAL_DAYS = 3;
 // رقم الدعم اتشال من الكود بطلب من صاحب المشروع (١٦/١٢/٢٠٢٦).

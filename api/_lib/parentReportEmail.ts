@@ -3,8 +3,8 @@
  * نفس قواعد `src/lib/parentReport.ts`: مبنعرضش رقم مالوش أصل في البيانات.
  * التقرير عربي (الجمهور أولياء أمور مصريين) والتاريخ باليوم المطلوب.
  */
-import { buildPeriodReport, planSnapshot, formatMinutes } from '../../src/lib/parentReport.ts';
-import type { Student } from '../../src/types/index.ts';
+import { buildPeriodReport, planSnapshot, formatMinutes } from '../../src/lib/parentReport.js';
+import type { Student } from '../../src/types/index.js';
 
 const line = (...parts: (string | number)[]): string => parts.join(' ');
 

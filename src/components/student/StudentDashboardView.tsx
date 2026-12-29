@@ -71,10 +71,10 @@ interface StudentDashboardViewProps {
 
 export type SubTab = 'home' | 'plan' | 'curriculum' | 'questions' | 'exam' | 'settings' | 'devices';
 
-const todayIso = (): string => {
-  const d = new Date();
-  return `${d.getFullYear()}-${`${d.getMonth() + 1}`.padStart(2, '0')}-${`${d.getDate()}`.padStart(2, '0')}`;
-};
+/** «النهارده» في اللوحة = «النهارده» في القاهرة، زي العدّاد والكويست والسلسلة.
+ *  قبل كده كانت بتتحسب من ساعة الجهاز، فجهاز مش على توقيت القاهرة كان بياخد
+ *  يوم الخطة من حتة ويوم الكويست من حتة تانية. */
+const todayIso = (): string => cairoTodayIso();
 
 export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
   initialDeepLink = null,
@@ -414,7 +414,9 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
   const handleReschedule = () => {
     if (!plan || !onUpdateStudent) return;
     const r = rescheduleOverdue(plan, today, { daysOff: activeStudent.studyProfile?.daysOff });
-    if (r.moved > 0) onUpdateStudent({ ...activeStudent, generatedPlan: r.plan });
+    if (r.moved > 0 || plan.lastReplanNotice !== today) {
+      onUpdateStudent({ ...activeStudent, generatedPlan: { ...r.plan, lastReplanNotice: today } });
+    }
     flash(
       r.unplaced > 0
         ? (isArabic
@@ -436,8 +438,13 @@ export const StudentDashboardView: React.FC<StudentDashboardViewProps> = ({
     if (autoReplanned.current === key) return;
     autoReplanned.current = key;
     const r = rescheduleOverdue(plan, today, { daysOff: activeStudent.studyProfile?.daysOff });
-    if (r.moved > 0) onUpdateStudent({ ...activeStudent, generatedPlan: r.plan });
-    if (r.moved > 0 || r.unplaced > 0) {
+    // الرسالة مرة واحدة في اليوم: الجلسات اللي ملقيتش لها مكان بتفضل متأخرة،
+    // فمن غير العلامة دي كانت الرسالة بترجع مع كل فتح للصفحة.
+    const noticeShown = plan.lastReplanNotice === today;
+    const nextPlan: GeneratedPlan =
+      r.moved > 0 || !noticeShown ? { ...r.plan, lastReplanNotice: today } : r.plan;
+    if (nextPlan !== plan) onUpdateStudent({ ...activeStudent, generatedPlan: nextPlan });
+    if ((r.moved > 0 || r.unplaced > 0) && !noticeShown) {
       flash(
         r.unplaced > 0
           ? (isArabic

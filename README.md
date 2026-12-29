@@ -42,7 +42,7 @@ It is built for Arabic first, RTL by default, and it works on a phone as an inst
 
 | Layer | Choice |
 |---|---|
-| UI | React 19 + TypeScript, Vite, Tailwind CSS |
+| UI | React 18 + TypeScript, Vite, Tailwind CSS |
 | Data | Firebase (Firestore, Auth, Storage) with security rules tested in the emulator |
 | Server | Vercel serverless functions in `api/` |
 | Email | Resend |
@@ -86,7 +86,7 @@ The overnight work of 2026-12-21 is summarized, with its data fields, rules to d
 
 Two things worth knowing:
 
-- **Cron.** `api/send-reminders` is called every 15 minutes. Vercel's Hobby plan only allows daily cron jobs, so the schedule lives outside `vercel.json`.
+- **Cron.** `api/send-reminders` has to be called every 15 minutes: it sends each student at their own time and accepts a reminder for up to 180 minutes after it. Vercel's Hobby plan only allows daily cron jobs, so the real schedule is `.github/workflows/reminders.yml` (GitHub Actions, every 15 minutes). It needs one repository secret, `SSP_CRON_SECRET`, with the same value as `CRON_SECRET` on Vercel, and the workflow file has to be on `main`. The daily entry in `vercel.json` stays as a backstop: `lastSentOn` makes the endpoint idempotent, so an extra run never sends twice. Every successful run writes `cronHeartbeat/reminders` in Firestore, which is how a dead schedule shows up instead of looking like students with nothing to study.
 - **Service worker.** It never calls `skipWaiting()` on install. A new build waits until the student accepts the update, so an open page is never left asking for chunks that no longer exist.
 
 ## Project structure

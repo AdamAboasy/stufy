@@ -195,15 +195,45 @@ export const createPendingStudent = async (
 };
 
 /**
+ * تجربة واحدة لكل رقم: بنسأل السيرفر قبل ما نكتب ملف الطالب.
+ * أي فشل في الشبكة أو في الـendpoint = بنكمّل (fail-open): التسجيل مش
+ * المفروض يتقفل بسبب خدمة مساعدة. الحارس الحقيقي في `api/trial-eligibility`.
+ */
+const trialPhoneAllowed = async (phone: unknown): Promise<boolean> => {
+  const value = String(phone ?? '').trim();
+  if (!value) return true;
+  try {
+    const token = await auth.currentUser?.getIdToken();
+    if (!token) return true;
+    const res = await fetch('/api/trial-eligibility', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', authorization: `Bearer ${token}` },
+      body: JSON.stringify({ phone: value })
+    });
+    if (!res.ok) return true;
+    const body = (await res.json()) as { ok?: boolean; allowed?: boolean } | null;
+    if (!body || body.ok !== true) return true;
+    return body.allowed !== false;
+  } catch {
+    return true;
+  }
+};
+
+/**
  * إنشاء ملف الطالب بتجربة ٣ أيام من غير كود (المرحلة ٢).
  * `trialStartedAt` بيتكتب بـserverTimestamp، وده اللي قواعد الأمان بتتحقق منه
  * (لازم يساوي request.time)، فمفيش طريقة العميل يبدأ تجربة في المستقبل أو يمددها.
+ *
+ * والرقم بيتفحص الأول: رقم أخد تجربة قبل كده ما ياخدش تانية (`trial-used`).
  */
 export const createTrialStudent = async (
   studentId: string,
   studentData: Record<string, unknown>
 ): Promise<{ ok: boolean; error?: string }> => {
   try {
+    if (!(await trialPhoneAllowed(studentData?.phoneNumber))) {
+      return { ok: false, error: 'trial-used' };
+    }
     const clean = Object.fromEntries(Object.entries(studentData).filter(([, v]) => v !== undefined));
     await setDoc(doc(db, COLLECTIONS.students, studentId), {
       ...clean,

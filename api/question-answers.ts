@@ -9,9 +9,11 @@
 // الطلب: GET /api/question-answers?bank=<مفتاح البنك>
 // الرد:   { ok: true, bank, answers: { <سؤال>: { answer, answerNote?, explain? } } }
 import { verifyIdToken } from './_lib/idtoken.js';
-import { bearer, queryValue, type ApiRequest, type ApiResponse } from './_lib/http.js';
+import { bearer, queryValue, apiGuard, type ApiRequest, type ApiResponse } from './_lib/http.js';
 import { resolveBankAccess } from './_lib/entitlement.js';
 import { loadBankAnswers } from './_lib/protectedQuestions.js';
+import { deployBaseUrls, loadLessonPool } from './_lib/answerPools.js';
+import { onlyPooledAnswers } from '../src/lib/protectedQuestions.js';
 
 /**
  * حدّ سريع جوه النسخة: كل طلب = قراءة من Firestore، فطلب بلا حدود = فاتورة
@@ -35,7 +37,7 @@ const throttled = (uid: string, now: number): boolean => {
   return row.count > MAX_REQUESTS_PER_WINDOW;
 };
 
-export default async function handler(req: ApiRequest, res: ApiResponse): Promise<unknown> {
+async function handler(req: ApiRequest, res: ApiResponse): Promise<unknown> {
   const method = (req.method ?? 'GET').toUpperCase();
   if (method !== 'GET') return res.status(405).json({ ok: false, error: 'method' });
 
@@ -57,7 +59,22 @@ export default async function handler(req: ApiRequest, res: ApiResponse): Promis
   const answers = await loadBankAnswers(bookKey);
   if (!answers) return res.status(404).json({ ok: false, error: 'answers-not-found' });
 
+  // حد الباقة بيتطبق هنا، مش في الواجهة بس: الباقة المحدودة بتاخد إجابات
+  // الأسئلة اللي مسموح لها تشوفها (أول N لكل درس)، والباقي مابينزلش أصلًا.
+  const cap = access.maxQuestionsPerLesson ?? Infinity;
+  let served = answers;
+  if (Number.isFinite(cap)) {
+    const pool = await loadLessonPool(bookKey, cap, deployBaseUrls(req.headers));
+    // مقدرناش نقرا البنك الساكن: بنرفض بدل ما نرجّع مفتاح الإجابات كله.
+    // (الملف بيتخدم من نفس النشر، فالحالة دي نادرة ومؤقتة.)
+    if (!pool) return res.status(503).json({ ok: false, error: 'answers-unavailable' });
+    served = onlyPooledAnswers(answers, pool);
+  }
+
   // رد خاص بالمستخدم: مينفعش يتخزّن في كاش مشترك.
   res.setHeader?.('Cache-Control', 'private, no-store');
-  return res.status(200).json({ ok: true, bank: bookKey, answers });
+  return res.status(200).json({ ok: true, bank: bookKey, answers: served });
 }
+
+// أي خطأ غير متوقع بيرجع { ok:false, error } بدل 500 فاضي (شوف apiGuard)
+export default apiGuard(handler);

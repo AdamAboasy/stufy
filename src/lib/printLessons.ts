@@ -55,11 +55,13 @@ export const buildPrintSections = (
     const raw = lessonQuizSections(bank, lesson.lessonId, opts.isArabic, opts.onlySource);
     lessonTotal += sectionQuestionCount(raw);
     if (budget <= 0) continue;
-    const ordered = orderQuizSections(raw, `${opts.seedBase}|${lesson.lessonId}`);
+    // القصّ الأول (نفس مجموعة السيرفر) بعدين الترتيب ببذرة — عشان الورقة
+    // المطبوعة تطابق الشاشة، والسؤال المطبوع تكون إجابته متاحة.
     const cap = Math.min(opts.perLessonCap, budget);
-    const capped = capQuizSections(ordered, cap);
-    const graded = capped.flatMap(s => s.graded);
-    const open = capped.flatMap(s => s.open);
+    const capped = capQuizSections(raw, cap);
+    const ordered = orderQuizSections(capped, `${opts.seedBase}|${lesson.lessonId}`);
+    const graded = ordered.flatMap(s => s.graded);
+    const open = ordered.flatMap(s => s.open);
     const count = graded.length + open.length;
     if (count === 0) continue;
     budget -= count;

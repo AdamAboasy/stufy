@@ -12,8 +12,8 @@
  * اللي مش متسجل ومش بنعرضه: دقة إجابة سؤال بسؤال، وقت مذاكرة حقيقي بالثانية،
  * درجات «إتقان» لكل درس. الحقول دي موجودة في النوع من زمان ومحدش بيكتبها.
  */
-import type { GeneratedPlan, QuizResult, Student, StudySession } from '../types/index.ts';
-import { countQuizAttempts } from './quizHistory.ts';
+import type { GeneratedPlan, QuizResult, Student, StudySession } from '../types/index.js';
+import { countQuizAttempts } from './quizHistory.js';
 
 export type ReportPeriod = 'day' | 'week' | 'month';
 

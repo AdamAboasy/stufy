@@ -12,7 +12,7 @@
 //   ولي الأمر بشرط باقة «بطل» (Elite) ودعوة ولي أمر مش ملغية — نفس شرط
 //   الواجهة، فالسيرفر لوحده كفيل بمنع التلاعب.
 import { verifyIdToken } from './_lib/idtoken.js';
-import { bearer, isPost, type ApiRequest, type ApiResponse } from './_lib/http.js';
+import { bearer, isPost, apiGuard, type ApiRequest, type ApiResponse } from './_lib/http.js';
 import { getFirestoreDocument, FirestoreRestError, decodeFirestoreDocument } from './_lib/firestore.js';
 import {
   sanitizeMessage,
@@ -35,7 +35,7 @@ interface Payload {
 const fail = (res: ApiResponse, status: number, error: string): unknown =>
   res.status(status).json({ ok: false, error });
 
-export default async function handler(req: ApiRequest, res: ApiResponse): Promise<unknown> {
+async function handler(req: ApiRequest, res: ApiResponse): Promise<unknown> {
   if (!isPost(req)) return fail(res, 405, 'method');
 
   const projectId = process.env.FIREBASE_PROJECT_ID || 'study-managment-45332';
@@ -115,3 +115,6 @@ export default async function handler(req: ApiRequest, res: ApiResponse): Promis
     return fail(res, 502, 'email-failed');
   }
 }
+
+// أي خطأ غير متوقع بيرجع { ok:false, error } بدل 500 فاضي (شوف apiGuard)
+export default apiGuard(handler);
