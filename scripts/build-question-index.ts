@@ -6,11 +6,16 @@
  * الـ١٦٥ بنك ٣٩ ميجا. قبل كده كانوا كلهم بيتحزموا مع التطبيق في ملف واحد
  * (٣٢ ميجا)، يعني الطالب اللي بيفتح درس واحد بينزّل المنهج كله. دلوقتي:
  *
- *   1) كل بنك بيتنسخ زي ما هو لـ`public/data/questions/`، فبيتقدم كملف ساكن
- *      والتطبيق بيطلبه بس لما الطالب يفتح درس منه.
+ *   1) كل بنك بيتنسخ لـ`public/data/questions/` **من غير الإجابة**، فبيتقدم
+ *      كملف ساكن والتطبيق بيطلبه بس لما الطالب يفتح درس منه. الإجابة
+ *      محفوظة عند السيرفر (شوف `src/lib/protectedQuestions.ts`).
  *   2) `src/data/questions/manifest.json` بيوصف كل بنك في سطور صغيرة: دروسه،
  *      نطاق صفحات كل درس، وعدد الأسئلة (مصححة / للمراجعة / مطبوعة / مؤلفة).
  *      كل القوايم والعدادات بتتقري من المانيفست من غير ما تنزّل أي بنك.
+ *
+ * **حراسة التسريب:** النسخة الساكنة مينفعش تحتوي `answer` ولا `answerNote`
+ * ولا `explain` أبدًا. الملف ده بيشيلها من كل نسخة قبل ما يكتبها، وبيفشل
+ * لو نسخة فيها إجابة اتكتبت من أي طريق تاني.
  *
  * التشغيل: npm run questions:index  (وبيشتغل تلقائيًا قبل dev و build)
  * الفحص:   npm run questions:index -- --check
@@ -19,7 +24,7 @@
  * المصدر الوحيد للحقيقة هو `src/data/questions/*.json` (خط إنتاج المنهج بيكتب
  * فيهم زي ما هو). الملف ده بيقرا منهم بس، وعمره ما بيعدّل بنك.
  */
-import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import {
   isAutoMarkable,
@@ -28,11 +33,40 @@ import {
   validateBank,
   type QuestionBank
 } from '../src/lib/questions.ts';
+import { bankLeaksAnswers, stripBankAnswers } from '../src/lib/protectedQuestions.ts';
 
 const SRC_DIR = 'src/data/questions';
 const PUB_DIR = 'public/data/questions';
 const MANIFEST_PATH = join(SRC_DIR, 'manifest.json');
+const BANK_KEYS_PATH = join(SRC_DIR, 'bankKeys.ts');
 const MANIFEST_VERSION = 1;
+
+/**
+ * نص النسخة الساكنة من بنك: نفس تنسيق ملفات المصدر (مسافة بادئة واحدة،
+ * من غير سطر أخير) عشان المقارنة بالبايت تفضل شغالة.
+ */
+const publicBankText = (bank: QuestionBank): string => JSON.stringify(stripBankAnswers(bank), null, 1);
+
+/**
+ * قائمة مفاتيح البنوك للسيرفر — مولّدة من المانيفست.
+ * السيرفر بيحتاجها يطبّق فلتر `banksForStudent` على طلب الإجابات (مين
+ * يقدر ينزّل بنك إجابات)، والفلتر محتاج قايمة كل البنوك.
+ */
+const bankKeysText = (rows: BankRow[]): string =>
+  `/**\n` +
+  ` * مفاتيح البنوك — مولّد من المانيفست (من \`scripts/build-question-index.ts\`).\n` +
+  ` *\n` +
+  ` * ليه الملف ده موجود؟ السيرفر محتاج يعرف قاائمة البنوك عشان يطبّق نفس\n` +
+  ` * فلتر \`banksForStudent\` على الطلب (مين يقدر ينزّل بنك إجابات). الفلتر\n` +
+  ` * محتاج مفاتيح كل البنوك (بيقارن النسخ اللغوية لنفس المادة)، بس مش\n` +
+  ` * محتاج الدروس ولا نص الأسئلة.\n` +
+  ` *\n` +
+  ` * **مولّد — ماتعدّلهش يدوي.** بعد أي تغيير في البنوك:\n` +
+  ` *   npm run questions:index\n` +
+  ` */\n` +
+  `export const BANK_KEYS: string[] = [\n` +
+  rows.map(row => `  '${row.bookKey.replace(/'/g, "\\'")}'`).join(',\n') +
+  `\n];\n`;
 
 /** صف بنك في المانيفست. كل درس صف من ٨ خانات (شوف LessonRow في src/lib/questionIndex.ts) */
 interface BankRow {
@@ -128,12 +162,15 @@ const main = (): void => {
   if (!existsSync(publicManifest) || readFileSync(publicManifest, 'utf8') !== text) {
     stale.push(publicManifest);
   }
-  for (const { file } of banks) {
-    const from = join(SRC_DIR, file);
+  // النسخة الساكنة = البنك من غير الإجابة. المقارنة بالبايت مع النص
+  // المتوقّع (مش مع ملف المصدر) — المصدر نفسه لسه ممكن يحتوي إجابات
+  // لحد ما صاحب المشروع يشغّل `npm run questions:protect`.
+  const leakingSource: string[] = [];
+  for (const { file, bank } of banks) {
     const to = join(PUB_DIR, file);
-    const fresh =
-      existsSync(to) && statSync(to).size === statSync(from).size && readFileSync(to).equals(readFileSync(from));
-    if (!fresh) stale.push(to);
+    const expected = publicBankText(bank);
+    if (!existsSync(to) || readFileSync(to, 'utf8') !== expected) stale.push(to);
+    if (bankLeaksAnswers(bank)) leakingSource.push(file);
   }
 
   const lessons = rows.reduce((sum, row) => sum + row.lessons.length, 0);
@@ -141,6 +178,12 @@ const main = (): void => {
   const problems = rows.reduce((sum, row) => sum + row.problems, 0);
   const summary = `${rows.length} بنك · ${lessons} درس · ${questions} سؤال · المانيفست ${(Buffer.byteLength(text) / 1024).toFixed(0)} كيلو`;
   if (problems > 0) console.warn(`[questions:index] تنبيه: ${problems} مشكلة في البنوك (شوف validateBank)`);
+  if (leakingSource.length > 0) {
+    console.warn(
+      `[questions:index] تنبيه: ${leakingSource.length} بنك في المصدر لسه فيه إجابات (النسخة الساكنة اتنضّفت). ` +
+        `شغّل: npm run questions:protect`
+    );
+  }
 
   // أرقام الموقع لقسم التعريفية: ملف صغير (٣ أرقام) يتقري من الواجهة مباشرة
   // من غير ما تنزّل المانيفست ٥٧٥ كيلو في أول تحميل. بيتحدّث مع كل بناء.
@@ -149,9 +192,22 @@ const main = (): void => {
   const totalsText = `${JSON.stringify({ banks: rows.length, lessons, questions })}\n`;
   const totalsStale = !existsSync(totalsPath) || readFileSync(totalsPath, 'utf8') !== totalsText;
 
+  // قائمة مفاتيح البنوك للسيرفر — لازم تتولّد مع المانيفست عشان ما تتأخرش.
+  const keysText = bankKeysText(rows);
+  const keysStale = !existsSync(BANK_KEYS_PATH) || readFileSync(BANK_KEYS_PATH, 'utf8') !== keysText;
+
   if (check) {
-    if (manifestStale || totalsStale) {
-      console.error(`[questions:index] ${manifestStale ? MANIFEST_PATH : totalsPath} مش مطابق لملفات البنوك.`);
+    if (manifestStale || totalsStale || keysStale) {
+      console.error(
+        `[questions:index] ${manifestStale ? MANIFEST_PATH : totalsStale ? totalsPath : BANK_KEYS_PATH} مش مطابق لملفات البنوك.`
+      );
+      console.error('[questions:index] شغّل: npm run questions:index');
+      process.exit(1);
+    }
+    // النسخ الساكنة لازم تكون مطابقة (يعني من غير إجابة) — أي فرق معناها
+    // إن نسخة اتكتبت من غير التنضيف، وده تسريب.
+    if (stale.length > 0) {
+      console.error(`[questions:index] ${stale.length} نسخة ساكنة مش مطابقة (أو فيها إجابة): ${stale.slice(0, 5).join(', ')}`);
       console.error('[questions:index] شغّل: npm run questions:index');
       process.exit(1);
     }
@@ -161,12 +217,32 @@ const main = (): void => {
 
   if (manifestStale) writeFileSync(MANIFEST_PATH, text);
   if (totalsStale) writeFileSync(totalsPath, totalsText);
+  if (keysStale) writeFileSync(BANK_KEYS_PATH, keysText);
   if (!existsSync(PUB_DIR)) mkdirSync(PUB_DIR, { recursive: true });
   if (stale.includes(publicManifest)) writeFileSync(publicManifest, text);
-  for (const { file } of banks) {
+  for (const { file, bank } of banks) {
     const to = join(PUB_DIR, file);
-    if (stale.includes(to)) copyFileSync(join(SRC_DIR, file), to);
+    if (stale.includes(to)) writeFileSync(to, publicBankText(bank));
   }
+
+  // حراسة التسريب: النسخة الساكنة مينفعش تحتوي إجابة. لو وصلتنا هنا
+  // النسخة مش مظبوطة، بنوقف البناء بدل ما ننشر تسريب.
+  const leaks = banks
+    .filter(({ file }) => {
+      const to = join(PUB_DIR, file);
+      if (!existsSync(to)) return false;
+      try {
+        return bankLeaksAnswers(JSON.parse(readFileSync(to, 'utf8')));
+      } catch {
+        return false;
+      }
+    })
+    .map(({ file }) => file);
+  if (leaks.length > 0) {
+    console.error(`[questions:index] تسريب: ${leaks.length} نسخة ساكنة فيها إجابات (${leaks.slice(0, 5).join(', ')}).`);
+    process.exit(1);
+  }
+
   console.log(`[questions:index] ${summary} · نسخ ${stale.length} ملف لـpublic`);
 };
 

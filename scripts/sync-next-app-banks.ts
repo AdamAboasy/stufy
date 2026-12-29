@@ -11,6 +11,8 @@
  * القواعد:
  *   - المصدر الوحيد للحقيقة `src/data/questions/` + `manifest.json`. النسخة
  *     التانية مخرَج بس، وعمرها ما تعدّل المصدر.
+ *   - **النسخة الساكنة من غير إجابة** (زي نسخة `public/`): الإجابة عند
+ *     السيرفر مش في الملفات (شوف `src/lib/protectedQuestions.ts`).
  *   - الملفات اللي في النسخة ومش في المصدر بتتبلَّغ عنها ومابتتمسحش.
  *   - بعد النسخ بيتأكد بالهاش إن الاتنين متطابقين، وبيفشل بصوت عالي لو لأ.
  *   - تشغيله تاني من غير أي تغيير في المصدر ما بيعملش حاجة.
@@ -19,8 +21,10 @@
  * الفحص:   npm run questions:sync -- --check   (مابيكتبش، وبيفشل لو فيه فرق)
  */
 import { createHash } from 'node:crypto';
-import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import type { QuestionBank } from '../src/lib/questions.ts';
+import { stripBankAnswers } from '../src/lib/protectedQuestions.ts';
 
 const SRC_DIR = 'src/data/questions';
 const DEST_DIR = 'next-app/public/data/questions';
@@ -30,6 +34,14 @@ const check = process.argv.includes('--check');
 
 function hash(path: string): string {
   return createHash('sha256').update(readFileSync(path)).digest('hex');
+}
+
+/** نص النسخة الساكنة (المانيفست بيتنسخ زي ما هو — مفيهوش أسئلة) */
+function publicText(file: string): string {
+  const raw = readFileSync(join(SRC_DIR, file), 'utf8');
+  if (file === MANIFEST) return raw;
+  const bank = JSON.parse(raw) as QuestionBank;
+  return JSON.stringify(stripBankAnswers(bank), null, 1);
 }
 
 function main(): number {
@@ -55,9 +67,12 @@ function main(): number {
   const same: string[] = [];
 
   for (const file of srcFiles) {
-    const from = join(SRC_DIR, file);
     const to = join(DEST_DIR, file);
-    const upToDate = destFiles.has(file) && hash(from) === hash(to);
+    const expected = publicText(file);
+    const upToDate =
+      destFiles.has(file) &&
+      existsSync(to) &&
+      createHash('sha256').update(expected).digest('hex') === hash(to);
     if (upToDate) {
       same.push(file);
       continue;
@@ -66,7 +81,7 @@ function main(): number {
       console.error(`✗ قديم أو ناقص في next-app: ${file}`);
       continue;
     }
-    copyFileSync(from, to);
+    writeFileSync(to, expected);
     copied.push(file);
   }
 
@@ -82,7 +97,13 @@ function main(): number {
   const mismatched: string[] = [];
   for (const file of srcFiles) {
     const to = join(DEST_DIR, file);
-    if (!existsSync(to) || hash(join(SRC_DIR, file)) !== hash(to)) mismatched.push(file);
+    if (!existsSync(to)) {
+      mismatched.push(file);
+      continue;
+    }
+    const expected = publicText(file);
+    const actual = hash(to);
+    if (createHash('sha256').update(expected).digest('hex') !== actual) mismatched.push(file);
   }
   if (mismatched.length) {
     console.error(`✗ ${mismatched.length} ملف مش متطابق بعد النسخ:`);

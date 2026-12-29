@@ -371,7 +371,8 @@ test('download stores manifest, banks, and lesson images, and evicts stale copie
   const result = await downloadOfflinePack(twoBookPack(), {
     fetchFn,
     cacheStorage: storage,
-    onProgress: p => progress.push(p.done)
+    onProgress: p => progress.push(p.done),
+    fetchAnswers: async () => ({})
   });
 
   assert.equal(result.cancelled, false);
@@ -387,13 +388,62 @@ test('download stores manifest, banks, and lesson images, and evicts stale copie
   assert.equal(progress[progress.length - 1], 5);
 });
 
+test('الحزمة بتخزّن البنك بالإجابات اللي جت من السيرفر', async () => {
+  const storage = new FakeCacheStorage();
+  const fetchFn: PackFetch = async url => {
+    if (url === MANIFEST_URL) return response({ version: 1, banks: [] });
+    return response({
+      questions: [
+        { id: 'q1', lessonId: 'g|sec-1|arabic|ar|1', prompt: 'سؤال' },
+        { id: 'q2', lessonId: 'g|sec-1|arabic|ar|1', prompt: 'سؤال تاني' }
+      ]
+    });
+  };
+  const result = await downloadOfflinePack(twoBookPack(), {
+    fetchFn,
+    cacheStorage: storage,
+    fetchAnswers: async bookKey => ({ q1: { answer: `إجابة ${bookKey}` } })
+  });
+  assert.equal(result.banksStored, 2);
+  const packCache = storage.caches.get(PACK_CACHE_NAME) as FakeCache;
+  const stored = packCache.store.get('/data/questions/g_sec-1_arabic_ar.json');
+  assert.ok(stored, 'البنك مفروض يكون متخزّن في كاش الحزمة');
+  const bank = (await stored.json()) as { questions: { id: string; answer?: string }[] };
+  assert.equal(bank.questions[0].answer, 'إجابة g|sec-1|arabic|ar');
+});
+
+test('بنك من غير إجابات (=السيرفر رافض) مش بيتخزّن: مذاكرة أوفلاين من غير إجابة مفيش', async () => {
+  const storage = new FakeCacheStorage();
+  const fetchFn: PackFetch = async url => {
+    if (url === MANIFEST_URL) return response({ version: 1, banks: [] });
+    return response({ questions: [{ id: 'q1', lessonId: 'g|sec-1|arabic|ar|1' }] });
+  };
+  const result = await downloadOfflinePack(twoBookPack(), {
+    fetchFn,
+    cacheStorage: storage,
+    fetchAnswers: async () => {
+      throw new Error('sign-in-required');
+    }
+  });
+  assert.equal(result.banksStored, 0);
+  assert.equal(result.failed.length, 2);
+  assert.equal(result.failed[0].kind, 'bank');
+  assert.match(result.failed[0].reason, /sign-in-required/);
+  const packCache = storage.caches.get(PACK_CACHE_NAME) as FakeCache;
+  assert.equal(packCache.store.has('/data/questions/g_sec-1_arabic_ar.json'), false);
+});
+
 test('a failed file is reported per file and the rest still downloads', async () => {
   const storage = new FakeCacheStorage();
   const fetchFn: PackFetch = async url => {
     if (url.includes('chemistry')) return response(null, false, 404);
     return response({ questions: [] });
   };
-  const result = await downloadOfflinePack(twoBookPack(), { fetchFn, cacheStorage: storage });
+  const result = await downloadOfflinePack(twoBookPack(), {
+    fetchFn,
+    cacheStorage: storage,
+    fetchAnswers: async () => ({})
+  });
   assert.equal(result.banksStored, 1);
   assert.equal(result.failed.length, 1);
   assert.equal(result.failed[0].kind, 'bank');
@@ -411,7 +461,8 @@ test('cancelling stops what is left and keeps what already stored', async () => 
   const result = await downloadOfflinePack(twoBookPack(), {
     fetchFn,
     cacheStorage: storage,
-    signal: controller.signal
+    signal: controller.signal,
+    fetchAnswers: async () => ({})
   });
   assert.equal(result.cancelled, true);
   assert.ok(result.storedUrls.includes(MANIFEST_URL));

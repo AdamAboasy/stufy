@@ -1,4 +1,7 @@
 import React, { useState, useEffect, useRef, useCallback, lazy, Suspense } from 'react';
+// تسجيل مزوّد توكين الإجابات: من غيره مفيش حد يقدر يطلب إجابات بنك.
+// الاستيراد ده بيجيب `authService` معاه، فبيبقى في مكان واحد بدل كل ملف.
+import './lib/answersAuth';
 import { pathLabelForReport } from './data/academicPath';
 import { Student, AuditLog, ViewTab, UserRole, GeneratedActivationCode, SubscriptionPlan, Gender, GeneratedPlan, StudyProfile, AcademicPath, ParentAccount } from './types';
 import { findAcademicStage } from './data/academicStages';
