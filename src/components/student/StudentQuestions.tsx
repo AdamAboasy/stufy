@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { GraduationCap, ListChecks, Search, Sparkles, X } from 'lucide-react';
+import { GraduationCap, ListChecks, Printer, Search, Sparkles, X } from 'lucide-react';
 import { useQuery } from '@tanstack/react-query';
 import { loadBank, loadManifest } from '../../data/questions';
 import { BANK_STALE_MS, MANIFEST_STALE_MS } from '../../lib/queryClient';
@@ -23,6 +23,9 @@ import { effectivePlan, isUnlimited, planDisplayName, planLimits } from '../../l
 import { examAllowance, lessonAttemptMode, limitNotice, questionAllowance, questionsAr, withExam, withQuestions, withQuizAttempt, type UsageCounters } from '../../lib/tierGates';
 import { commitUsage, readUsage } from '../../lib/studentUsage';
 import { LessonQuiz, type QuizMode } from './LessonQuiz';
+import { PrintQuestionsSheet } from './PrintQuestionsSheet';
+import { buildQuestionSheet, type QuestionSheet } from '../../lib/printableQuestions';
+import { buildPrintSections } from '../../lib/printLessons';
 import { ScopePracticeCard } from './ScopePracticeCard';
 import { LazyCardBoundary, LazyCardFallback } from '../LazyCardFallback';
 // كروت تقيلة في شاشة الأسئلة: chunks لوحدها بعد ما الشاشة ترسم،
@@ -326,7 +329,12 @@ export const StudentQuestions: React.FC<Props> = ({
     }
     return out;
   }, [metas]);
-  const openKey = open?.meta.bookKey ?? null;
+  // طباعة من القايمة: الطلب بيستنى البنك يتحمّل (نفس البنك المدموج بتعديلات المدرسين
+  // اللي الكويز بيفتحه)، وبعدين الورقة بتتبني وبتتفتح نافذة الطباعة
+  const [printReq, setPrintReq] = useState<{ meta: BankMeta; lessons: LessonView[]; title: string } | null>(null);
+  const [printJob, setPrintJob] = useState<{ id: number; sheet: QuestionSheet; title: string } | null>(null);
+  const printSeq = React.useRef(0);
+  const openKey = open?.meta.bookKey ?? printReq?.meta.bookKey ?? null;
   const close = React.useCallback(() => setOpen(null), []);
   useModalEscape(open !== null, close);
 
@@ -506,6 +514,60 @@ export const StudentQuestions: React.FC<Props> = ({
     [rawBank, reviewsQuery.data]
   );
   const loadingRef = useDialogFocus<HTMLDivElement>(open !== null && !bank);
+
+  /**
+   * طلب طباعة درس أو مادة. الطباعة بتتحسب «أسئلة اتقدّمت» على حد اليوم زي فتح
+   * الكويز، فمفيش باقة بتطبع أكتر من حدها. حد اليوم الخالص بيوقف الطلب هنا.
+   */
+  const requestPrint = (meta: BankMeta, lessons: LessonView[], title: string) => {
+    const now = new Date();
+    const current = readUsage(student?.id, student?.usage, now);
+    const allowance = questionAllowance(limits, current, Number.MAX_SAFE_INTEGER, now);
+    if (allowance.dailyLeft <= 0) {
+      setBlocked(limitNotice(plan, 'daily-cap', isArabic, now));
+      return;
+    }
+    setBlocked(null);
+    setPrintReq({ meta, lessons, title });
+  };
+
+  React.useEffect(() => {
+    if (!printReq || !bank || bank.bookKey !== printReq.meta.bookKey) return;
+    const now = new Date();
+    const base = readUsage(student?.id, student?.usage, now);
+    const dailyLeft = questionAllowance(limits, base, Number.MAX_SAFE_INTEGER, now).dailyLeft;
+    const built = buildPrintSections(
+      bank,
+      printReq.lessons.map(l => ({ lessonId: l.lessonId, title: l.title })),
+      {
+        isArabic,
+        onlySource: sourceChoice === 'generated' ? 'authored' : sourceChoice === 'all' ? undefined : 'printed',
+        seedBase: `${student?.id ?? 'guest'}|${today ?? cairoTodayIso()}`,
+        perLessonCap: limits.maxQuestionsPerLesson,
+        dailyLeft
+      }
+    );
+    const title = printReq.title;
+    setPrintReq(null);
+    if (built.served === 0) {
+      setBlocked(
+        isArabic
+          ? 'مفيش أسئلة تتطبع هنا دلوقتي: إما المصدر المختار فاضي أو حد اليوم خلص.'
+          : 'Nothing to print here right now: the chosen source is empty or today’s limit is used up.'
+      );
+      return;
+    }
+    // الطباعة بتتحسب على حد اليوم بالعدد اللي دخل الورقة فعلاً
+    if (student?.id) {
+      const next = withQuestions(base, built.served, now);
+      setUsage(next);
+      if (!readOnly) void commitUsage(student.id, next, now);
+    }
+    printSeq.current += 1;
+    setPrintJob({ id: printSeq.current, sheet: buildQuestionSheet(built.sections, built.lessonTotal), title });
+    // البنك بيتحمّل بالـprintReq بس، فباقي القيم دي ثابتة جوه الدورة
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [printReq, bank]);
 
   const fromSessions = useMemo(() => {
     const found: Array<{ lesson: LessonView; meta: BankMeta; curriculumLessonId?: string }> = [];
@@ -1160,11 +1222,23 @@ export const StudentQuestions: React.FC<Props> = ({
         const lang = languageLabel(parts.language, isArabic);
         return (
           <div key={meta.bookKey} className="space-y-2">
-            <h2 className="text-xs font-black text-slate-800 flex items-center gap-1.5 break-words">
-              <ListChecks className="w-4 h-4 text-slate-500 shrink-0" aria-hidden="true" />
-              {subjectLabel(parts.subject, isArabic)}
-              {lang && ` · ${lang}`}
-            </h2>
+            <div className="flex items-center justify-between gap-2">
+              <h2 className="min-w-0 text-xs font-black text-slate-800 flex items-center gap-1.5 break-words">
+                <ListChecks className="w-4 h-4 text-slate-500 shrink-0" aria-hidden="true" />
+                {subjectLabel(parts.subject, isArabic)}
+                {lang && ` · ${lang}`}
+              </h2>
+              <button
+                type="button"
+                onClick={() =>
+                  requestPrint(meta, lessons, `${subjectLabel(parts.subject, isArabic)}${lang ? ` · ${lang}` : ''}`)
+                }
+                className="min-h-[44px] shrink-0 px-3 rounded-xl border border-slate-300 bg-white text-[11px] font-bold text-slate-800 inline-flex items-center gap-1.5"
+              >
+                <Printer className="w-4 h-4" aria-hidden="true" />
+                {isArabic ? 'اطبع المادة' : 'Print subject'}
+              </button>
+            </div>
             {external && (
               <p className="text-[11px] text-slate-500 -mt-1 break-words" {...dirProps(bookName || '')}>
                 {isArabic ? 'كتاب خارجي' : 'Other book'}
@@ -1190,10 +1264,10 @@ export const StudentQuestions: React.FC<Props> = ({
                   : sourceTotal;
                 const cappedHere = servedHere < sourceTotal;
                 return (
-                  <li key={lesson.lessonId}>
+                  <li key={lesson.lessonId} className="flex items-stretch">
                     <button
                       onClick={() => openLesson(meta, lesson)}
-                      className="w-full min-h-[44px] flex items-center justify-between gap-2 px-3 py-2 text-start"
+                      className="flex-1 min-w-0 min-h-[44px] flex items-center justify-between gap-2 px-3 py-2 text-start"
                     >
                       <span className="text-xs text-slate-700 min-w-0 break-words" {...dirProps(lesson.title)}>{lesson.title}</span>
                       <span className="text-[11px] text-slate-500 text-end leading-tight whitespace-nowrap shrink-0">
@@ -1222,6 +1296,14 @@ export const StudentQuestions: React.FC<Props> = ({
                               .join(' · ')}
                       </span>
                     </button>
+                    <button
+                      type="button"
+                      onClick={() => requestPrint(meta, [lesson], lesson.title)}
+                      aria-label={isArabic ? `اطبع أسئلة ${lesson.title}` : `Print questions: ${lesson.title}`}
+                      className="min-h-[44px] min-w-[44px] shrink-0 inline-flex items-center justify-center border-s border-line text-slate-500 hover:text-brand-blue-dark"
+                    >
+                      <Printer className="w-4 h-4" aria-hidden="true" />
+                    </button>
                   </li>
                 );
               })}
@@ -1229,6 +1311,22 @@ export const StudentQuestions: React.FC<Props> = ({
           </div>
         );
       })}
+
+      {printReq && (
+        <p role="status" className="text-[11px] text-slate-500">
+          {isArabic ? 'بجهّز ورقة الأسئلة…' : 'Preparing your question sheet…'}
+        </p>
+      )}
+      {printJob && (
+        <PrintQuestionsSheet
+          key={printJob.id}
+          sheet={printJob.sheet}
+          title={printJob.title}
+          isArabic={isArabic}
+          withAnswers
+          onDone={() => setPrintJob(null)}
+        />
+      )}
 
       {open && bank && (
         <LessonQuiz

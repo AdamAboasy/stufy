@@ -2,15 +2,19 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { X, Check, AlertCircle, Sparkles, BookOpen, GraduationCap, Printer } from 'lucide-react';
 import {
   gradeQuiz,
-  questionsBySourceForLesson,
   startsWithNumber,
   type GeneratedQuestion,
   type QuestionBank
 } from '../../lib/questions';
 import { dirProps } from '../../lib/bidi';
-import { bankFileBookName, generatedSectionCopy, printedSectionCopy } from '../../lib/questionSource';
+import { bankFileBookName } from '../../lib/questionSource';
 import { cappedNotice } from '../../lib/tierGates';
-import { seededSort } from '../../lib/seededOrder';
+import {
+  capQuizSections,
+  lessonQuizSections,
+  orderQuizSections,
+  type QuizSection
+} from '../../lib/quizSections';
 import type { SubscriptionPlan } from '../../types';
 import { LimitNotice } from './LimitNotice';
 import { SourceBookNote } from './SourceBookNote';
@@ -122,29 +126,6 @@ const firstUse = (list: { id: string; image?: string }[]): Map<string, string> =
   return out;
 };
 
-interface QuizSection {
-  key: 'printed' | 'authored';
-  title: string;
-  note: string;
-  graded: GeneratedQuestion[];
-  open: GeneratedQuestion[];
-}
-
-/**
- * توزيع حد الباقة على الأقسام بترتيب الدرس: المطبوعة الأول بعدين التدريب،
- * والمصحّح قبل المراجعة جوه كل قسم. اللي فاضل من الحد بينزل للقسم اللي بعده.
- */
-const capSections = (sections: QuizSection[], maxQuestions: number): QuizSection[] => {
-  let left = Number.isFinite(maxQuestions) ? Math.max(0, Math.floor(maxQuestions)) : Infinity;
-  return sections.map(section => {
-    const graded = section.graded.slice(0, Math.max(0, left));
-    left -= graded.length;
-    const open = section.open.slice(0, Math.max(0, left));
-    left -= open.length;
-    return { ...section, graded, open };
-  });
-};
-
 export const LessonQuiz: React.FC<Props> = ({
   isArabic,
   bank,
@@ -160,56 +141,18 @@ export const LessonQuiz: React.FC<Props> = ({
   onServed,
   seed
 }) => {
-  const split = useMemo(() => questionsBySourceForLesson(bank, lessonId), [bank, lessonId]);
   /** اسم الكتاب اللي البنك ده منه، عشان قسم الأسئلة المطبوعة يسمّي كتابه */
   const bankName = useMemo(() => bankFileBookName(bank), [bank]);
 
-  const allSections = useMemo<QuizSection[]>(() => {
-    const out: QuizSection[] = [];
-    const printedTotal = split.printed.graded.length + split.printed.reviewed.length;
-    const authoredTotal = split.authored.graded.length + split.authored.reviewed.length;
-    if (printedTotal > 0 && onlySource !== 'authored') {
-      // القسم بيسمّي الكتاب اللي أسئلته جوّاه فعلًا، مش «الوزارة» على طول
-      const copy = printedSectionCopy(
-        [...split.printed.graded, ...split.printed.reviewed],
-        isArabic,
-        bankName
-      );
-      out.push({
-        key: 'printed',
-        title: copy.title,
-        note: copy.note,
-        graded: split.printed.graded,
-        open: split.printed.reviewed
-      });
-    }
-    if (authoredTotal > 0 && onlySource !== 'printed') {
-      const copy = generatedSectionCopy(isArabic);
-      out.push({
-        key: 'authored',
-        title: copy.title,
-        note: copy.note,
-        graded: split.authored.graded,
-        open: split.authored.reviewed
-      });
-    }
-    return out;
-  }, [split, isArabic, bankName, onlySource]);
+  const allSections = useMemo<QuizSection[]>(
+    () => lessonQuizSections(bank, lessonId, isArabic, onlySource),
+    [bank, lessonId, isArabic, onlySource]
+  );
 
   // الترتيب ببذرة جوه كل قسم: المطبوعة بتفضل قبل التدريب، والمصحح قبل المراجعة،
   // والقصّ بعد كده بياخد مجموعة مختلفة كل يوم بدل نفس أول N سؤال.
-  const orderedSections = useMemo(
-    () =>
-      seed
-        ? allSections.map(section => ({
-            ...section,
-            graded: seededSort(section.graded, `${seed}|${section.key}`, q => q.id),
-            open: seededSort(section.open, `${seed}|${section.key}`, q => q.id)
-          }))
-        : allSections,
-    [allSections, seed]
-  );
-  const sections = useMemo(() => capSections(orderedSections, maxQuestions), [orderedSections, maxQuestions]);
+  const orderedSections = useMemo(() => orderQuizSections(allSections, seed), [allSections, seed]);
+  const sections = useMemo(() => capQuizSections(orderedSections, maxQuestions), [orderedSections, maxQuestions]);
   const questions = useMemo(() => sections.flatMap(s => s.graded), [sections]);
   const openQuestions = useMemo(() => sections.flatMap(s => s.open), [sections]);
   /** كل اللي اتقدّم للطالب في المحاولة دي: المصحّح والمراجعة */
@@ -681,9 +624,19 @@ export const LessonQuiz: React.FC<Props> = ({
                   </span>
                 )}
               </span>
-              <button onClick={onClose} className="min-h-[44px] px-4 rounded-xl bg-brand-blue text-white text-xs font-bold">
-                {isArabic ? 'تمام' : 'Done'}
-              </button>
+              <div className="flex items-center gap-2 shrink-0">
+                <button
+                  type="button"
+                  onClick={() => startPrint(true)}
+                  className="min-h-[44px] px-3 rounded-xl border border-slate-300 bg-white text-xs font-bold text-slate-800 inline-flex items-center gap-1.5"
+                >
+                  <Printer className="w-4 h-4" aria-hidden="true" />
+                  {isArabic ? 'اطبع الدرس' : 'Print lesson'}
+                </button>
+                <button onClick={onClose} className="min-h-[44px] px-4 rounded-xl bg-brand-blue text-white text-xs font-bold">
+                  {isArabic ? 'تمام' : 'Done'}
+                </button>
+              </div>
             </div>
           ) : gradedFlat.length > 0 ? (
             <div className="flex items-center gap-2">
