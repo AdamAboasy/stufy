@@ -27,6 +27,9 @@ import { ScopePracticeCard } from './ScopePracticeCard';
 import { LazyCardBoundary, LazyCardFallback } from '../LazyCardFallback';
 // كروت تقيلة في شاشة الأسئلة: chunks لوحدها بعد ما الشاشة ترسم،
 // مش جوّه chunk الأسئلة نفسه. البحث وقائمة الدروس فضلوا ثابتين.
+const MistakesPage = React.lazy(() =>
+  import('./MistakesPage').then(m => ({ default: m.MistakesPage }))
+);
 const MistakeNotebookCard = React.lazy(() =>
   import('./MistakeNotebookCard').then(m => ({ default: m.MistakeNotebookCard }))
 );
@@ -241,6 +244,7 @@ export const StudentQuestions: React.FC<Props> = ({
   // مساعد الكتاب بيشارك نفس فهرس بحث الدروس، وبيتبني بس لما الطالب
   // يلمس المساعد أو يكتب في البحث، مش مع فتح الشاشة
   const [assistantActive, setAssistantActive] = useState(false);
+  const [mistakesPageOpen, setMistakesPageOpen] = useState(false);
   const subjectIdsKey = chosenSubjectIds.join('|');
   const searchIndex = useMemo(
     () =>
@@ -572,6 +576,7 @@ export const StudentQuestions: React.FC<Props> = ({
       guardianReportingInPlan={weaknessAudience(student) === 'guardian'}
       hasPastQuizzes={(student?.quizResults?.length ?? 0) > 0}
       onOutcome={onMistakeOutcome}
+      onOpenAll={() => setMistakesPageOpen(true)}
     />
     </React.Suspense>
   );
@@ -791,6 +796,26 @@ export const StudentQuestions: React.FC<Props> = ({
     />
     </React.Suspense>
   );
+
+  // صفحة «غلطت فيها» مش محتاجة الفهرس، فبتفتح حتى لو المانيفست ما نزلش
+  if (mistakesPageOpen) {
+    return (
+      <React.Suspense
+        fallback={
+          <LazyCardFallback isArabic={isArabic} labelAr="أسئلتك الغلط" labelEn="your missed questions" />
+        }
+      >
+        <MistakesPage
+          mistakes={student?.mistakeNotebook}
+          isArabic={isArabic}
+          today={cairoTodayIso()}
+          guardianReportingInPlan={weaknessAudience(student) === 'guardian'}
+          hasPastQuizzes={(student?.quizResults?.length ?? 0) > 0}
+          onBack={() => setMistakesPageOpen(false)}
+        />
+      </React.Suspense>
+    );
+  }
 
   if (!manifest) {
     return manifestQuery.isError ? (
