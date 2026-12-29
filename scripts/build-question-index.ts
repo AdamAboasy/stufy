@@ -204,6 +204,13 @@ const main = (): void => {
       console.error('[questions:index] شغّل: npm run questions:index');
       process.exit(1);
     }
+    // النسخ الساكنة لازم تكون مطابقة (يعني من غير إجابة) — أي فرق معناها
+    // إن نسخة اتكتبت من غير التنضيف، وده تسريب.
+    if (stale.length > 0) {
+      console.error(`[questions:index] ${stale.length} نسخة ساكنة مش مطابقة (أو فيها إجابة): ${stale.slice(0, 5).join(', ')}`);
+      console.error('[questions:index] شغّل: npm run questions:index');
+      process.exit(1);
+    }
     console.log(`[questions:index] المانيفست مطابق: ${summary}`);
     return;
   }

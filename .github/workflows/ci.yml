@@ -24,6 +24,10 @@ jobs:
         run: npm test
       - name: Build
         run: npm run build
+      # حراسة التسريب: النسخة الساكنة من بنوك الأسئلة لازم تكون من غير إجابات.
+      # الفحص ده بيفشل لو أي نسخة فيها إجابة (أو رجعت أقدم من المصدر).
+      - name: Verify the static banks carry no answers
+        run: npx tsx scripts/build-question-index.ts --check
       # الأنواع بقت نضيفة — نمنع الدمج على أي خطأ type جديد.
       - name: Type check
         run: npx tsc --noEmit
