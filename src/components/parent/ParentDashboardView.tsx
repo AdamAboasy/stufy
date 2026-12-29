@@ -27,6 +27,7 @@ import { computeEarlyWarning, earlyWarningAudience } from '../../lib/earlyWarnin
 import { EarlyWarningCard } from '../EarlyWarningCard';
 import { ProgressCardPanel } from '../ProgressCardPanel';
 import { GuardianDigestCard } from '../GuardianDigestCard';
+import { cairoTodayIso } from '../../lib/examCountdown';
 
 interface Props {
   parent: ParentAccount | null;
@@ -35,10 +36,8 @@ interface Props {
   onLogout: () => void;
 }
 
-const todayIso = (): string => {
-  const d = new Date();
-  return `${d.getFullYear()}-${`${d.getMonth() + 1}`.padStart(2, '0')}-${`${d.getDate()}`.padStart(2, '0')}`;
-};
+/** «النهارده» بتوقيت القاهرة — نفس مصدر اللوحة والتقارير، مش ساعة الجهاز */
+const todayIso = (): string => cairoTodayIso();
 
 const PERIODS: ReportPeriod[] = ['day', 'week', 'month'];
 
