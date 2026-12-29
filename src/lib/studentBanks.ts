@@ -38,9 +38,9 @@
  * و`religion-islamic` في تالتة) مش بتزوّد حاجة ومش بتخفي حد: بتتشال من النتيجة
  * لوحدها والباقي بيفضل ظاهر.
  */
-import type { BankMeta } from './questionIndex.ts';
-import type { LanguageTrack, StudyLanguage } from '../types/index.ts';
-import { filterBanksByReligion } from '../data/academicPath.ts';
+import type { BankMeta } from './questionIndex.js';
+import type { LanguageTrack, StudyLanguage } from '../types/index.js';
+import { filterBanksByReligion } from '../data/academicPath.js';
 
 export type EducationSystemKey = 'general' | 'azhar' | 'baccalaureate';
 export type BacTrackKey = 'medicine-life' | 'engineering-computer' | 'business' | 'literature';

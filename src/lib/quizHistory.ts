@@ -4,7 +4,7 @@
  * ملف الطالب مستند واحد بيتبعت كامل مع كل تعديل، فالسجل ده **محدود** عن قصد:
  * آخر ٢٠٠ نتيجة بس. التقارير بتقرا منه، واللي أقدم من كده بيتشال.
  */
-import type { QuizResult } from '../types/index.ts';
+import type { QuizResult } from '../types/index.js';
 
 export const MAX_QUIZ_RESULTS = 200;
 

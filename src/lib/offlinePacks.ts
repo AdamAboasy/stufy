@@ -33,6 +33,7 @@ import { bankHasAnswers, mergeBankAnswers, type BankAnswers } from './protectedQ
 import { fetchBankAnswers } from './questionAnswers.ts';
 import { weakLessons } from './lessonWeakness.ts';
 import type { MistakeEntry, QuizResult, StudySession } from '../types/index.ts';
+import { capBankQuestions } from './questionPool.ts';
 
 /** اسم كاش الحزمة. لازم يطابق `PACK_CACHE` في public/sw.js بالحرف */
 export const PACK_CACHE_NAME = 'ssp-question-packs-v1';
@@ -305,49 +306,8 @@ export const buildOfflinePack = (params: BuildPackParams): OfflinePack => {
   };
 };
 
-/**
- * بنك الدرس زي ما الطالب مسموح له بيه في باقته.
- *
- * الحزمة بتخزّن ملف البنك كامل من السيرفر (ملف ساكن، مفيش نسخة مقصوصة منه)،
- * فالطالب المجاني كان بياخد بنك الدرس كله على جهازه: ١٢٢ سؤال في درس بياخد
- * منه ١٠ في الشاشة. الدالة دي بتقصّ الأسئلة قبل ما تتخزن، بنفس ترتيب
- * `capSections` في الكويز: المطبوع المصحّح، المطبوع للمراجعة، بعدين المولّد.
- *
- * `perLessonCap` غير محدود = البنك زي ما هو (باقة بتفتح كل الأسئلة).
- */
-export const capBankQuestions = (bank: QuestionBank, perLessonCap: number): QuestionBank => {
-  if (!Number.isFinite(perLessonCap)) return bank;
-  const cap = Math.max(0, Math.floor(perLessonCap));
-  const rank = (q: GeneratedQuestion): number => {
-    const printed = isPrintedQuestion(q);
-    const open = isOpenQuestion(q);
-    if (printed && !open && isAutoMarkable(q)) return 0;
-    if (printed && open) return 1;
-    if (!printed && !open && isAutoMarkable(q)) return 2;
-    return 3;
-  };
-  const byLesson = new Map<string, GeneratedQuestion[]>();
-  for (const q of bank.questions) {
-    const list = byLesson.get(q.lessonId);
-    if (list) list.push(q);
-    else byLesson.set(q.lessonId, [q]);
-  }
-  const keptIds = new Set<string>();
-  for (const list of byLesson.values()) {
-    // الترتيب داخل الدرس ثابت: بنختار أول `cap` بالترتيب ده، وبعدين نرجّعهم
-    // لترتيبهم الأصلي في البنك عشان الكويز ما يتلخبطش.
-    const ordered = [...list].sort((a, b) => rank(a) - rank(b));
-    for (const q of ordered.slice(0, cap)) keptIds.add(q.id);
-  }
-  const questions = bank.questions.filter(q => keptIds.has(q.id));
-  const counts = new Map<string, number>();
-  for (const q of questions) counts.set(q.lessonId, (counts.get(q.lessonId) ?? 0) + 1);
-  return {
-    ...bank,
-    questions,
-    perLesson: bank.perLesson.map(summary => ({ ...summary, count: counts.get(summary.lessonId) ?? 0 }))
-  };
-};
+// الاستخدام القديم زي ما هو: نفس الدالة من مكانها النقي
+export { capBankQuestions };
 
 /** حجم مقروء للطالب. رقم بايظ بيطلع «غير معروف» مش صفر كاذب */
 export const formatBytes = (bytes: number | null | undefined, isArabic: boolean): string => {
