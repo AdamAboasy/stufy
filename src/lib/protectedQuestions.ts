@@ -22,7 +22,7 @@
  * الوحدة دي **نقية**: مفيش Firebase ولا DOM، عشان تتستخدم في الاختبارات وفي
  * السكربتات (بناء الفهرس) وفي السيرفر بنفس الشكل.
  */
-import type { QuestionBank } from './questions.ts';
+import type { QuestionBank } from './questions.js';
 
 /** الحقول اللي بتتشال من النسخة الساكنة وبتترجع من الـAPI */
 export const PROTECTED_QUESTION_FIELDS = ['answer', 'answerNote', 'explain'] as const;
@@ -85,6 +85,17 @@ export const stripBankAnswers = (bank: QuestionBank): QuestionBank => ({
     question => stripProtectedFields(question as unknown as Record<string, unknown>) as unknown as typeof question
   )
 });
+
+/** إجابات مسموحة بس: اللي معرّفاته في المجموعة المسموحة، والباقي بيتشال.
+ *  السيرفر بيستخدمها عشان الباقة المحدودة ما تنزّلش مفتاح إجابات الدرس كله. */
+export const onlyPooledAnswers = (answers: BankAnswers, allowed: Set<string> | null | undefined): BankAnswers => {
+  if (!allowed || allowed.size === 0) return {};
+  const out: BankAnswers = {};
+  for (const [id, entry] of Object.entries(answers || {})) {
+    if (allowed.has(id)) out[id] = entry;
+  }
+  return out;
+};
 
 /**
  * البنك كل أسئلته فيها إجابة؟
