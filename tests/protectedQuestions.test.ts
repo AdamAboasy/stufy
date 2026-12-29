@@ -170,3 +170,13 @@ test('مسار الـAPI ثابت ومطابق لللي في الكود', () => 
   assert.match(route, /resolveBankAccess/);
   assert.match(route, /loadBankAnswers/);
 });
+
+test('الرد بيقصّ على حد الباقة على السيرفر، مش في الواجهة بس', () => {
+  const route = readFileSync(join(ROOT, 'api/question-answers.ts'), 'utf8');
+  // الباقة المحدودة بتاخد إجابات الأسئلة المسموحة بس، ومفيش رد كامل ليها
+  assert.match(route, /loadLessonPool/);
+  assert.match(route, /onlyPooledAnswers/);
+  assert.match(route, /maxQuestionsPerLesson/);
+  const entitlement = readFileSync(join(ROOT, 'api/_lib/entitlement.ts'), 'utf8');
+  assert.match(entitlement, /maxQuestionsPerLesson/);
+});
