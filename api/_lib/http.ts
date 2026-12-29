@@ -18,6 +18,32 @@ export interface ApiResponse {
   setHeader?(name: string, value: string): unknown;
 }
 
+/**
+ * غلاف لكل دالة API: أي استثناء بيطلع رد JSON واضح بدل 500 فاضي.
+ *
+ * قبل كده، أي خطأ غير متوقع (قراءة Firestore، حساب خدمة ناقص، ملف مش موجود)
+ * كان بيطلع `FUNCTION_INVOCATION_FAILED` من غير أي تفصيل، والعميل بيشوف
+ * «حصل خطأ» ومحدش يعرف السبب. `FirestoreRestError` بيحمل status وكود،
+ * فبنستخدمهم زي ما هما.
+ */
+export const apiGuard = (
+  handler: (req: ApiRequest, res: ApiResponse) => Promise<unknown> | unknown
+): ((req: ApiRequest, res: ApiResponse) => Promise<unknown>) => async (req, res) => {
+  try {
+    return await handler(req, res);
+  } catch (error) {
+    const asError = error as { status?: unknown; code?: unknown; message?: unknown } | null;
+    const status = Number(asError?.status);
+    const code = typeof asError?.code === 'string' && asError.code ? asError.code : 'server-error';
+    const detail = typeof asError?.message === 'string' ? asError.message : String(error);
+    console.error(`[api] ${req.method ?? 'GET'} ${req.url ?? ''} -> ${status || 500} ${code}: ${detail}`);
+    return res.status(Number.isFinite(status) && status >= 400 && status <= 599 ? status : 500).json({
+      ok: false,
+      error: code
+    });
+  }
+};
+
 export const bearer = (headers: ApiRequest['headers']): string => {
   const raw = headers.authorization;
   const value = Array.isArray(raw) ? raw[0] : raw;

@@ -1,5 +1,5 @@
 // نص إيميل «تسجيل جديد» — بيتبني على الخادم من حقول متنظّفة (نص عادي، مفيش HTML)
-import { isValidEmail, isValidPhone } from '../../src/lib/contact.ts';
+import { isValidEmail, isValidPhone } from '../../src/lib/contact.js';
 
 const clip = (v: unknown, n = 200): string =>
   String(v ?? '').replace(/[\u0000-\u001f\u007f]/g, ' ').trim().slice(0, n);

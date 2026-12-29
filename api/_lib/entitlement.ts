@@ -18,12 +18,12 @@
  * الموظفون (أدمن/مدرس) ليهم حق كل البنوك — بياخدوا إجابات كل Banco عشان
  * المراجعة والتصحيح.
  */
-import { getFirestoreDocument, decodeFirestoreDocument } from './firestore.ts';
-import { banksForStudent, effectiveSubjectIds } from '../../src/lib/studentBanks.ts';
-import { effectivePlan, planLimits } from '../../src/lib/plans.ts';
-import { BANK_KEYS } from '../../src/data/questions/bankKeys.ts';
-import type { BankMeta } from '../../src/lib/questionIndex.ts';
-import type { AcademicPath, StudyProfile } from '../../src/types/index.ts';
+import { getFirestoreDocument, decodeFirestoreDocument } from './firestore.js';
+import { banksForStudent, effectiveSubjectIds } from '../../src/lib/studentBanks.js';
+import { effectivePlan, planLimits } from '../../src/lib/plans.js';
+import { BANK_KEYS } from '../../src/data/questions/bankKeys.js';
+import type { BankMeta } from '../../src/lib/questionIndex.js';
+import type { AcademicPath, StudyProfile } from '../../src/types/index.js';
 
 /** الأدوار اللي ليها حق في كل البنوك */
 const STAFF_ROLES = new Set(['SUPER_ADMIN', 'STUDENT_ADMIN', 'TEACHER']);
@@ -47,6 +47,12 @@ export interface AccessDecision {
   ok: boolean;
   status: number;
   error?: string;
+  /**
+   * أقصى عدد أسئلة تتقدّم للطالب من الدرس الواحد في باقة الطالب الحالية
+   * (`PLAN_LIMITS.maxQuestionsPerLesson`). Infinity = الباقة بتفتح كل الأسئلة.
+   * الرد بتاع `/api/question-answers` بيقص على الرقم ده، مش الواجهة بس.
+   */
+  maxQuestionsPerLesson?: number;
 }
 
 /** مفتاح بنك صالح؟ أربع أجزاء زي `a|prep-1|arabic|any` */
@@ -68,7 +74,8 @@ export const resolveBankAccess = async (uid: string, bookKey: string): Promise<A
   // ١) الموظف: أدمن/مدرس — حق كل البنوك (مراجعة وتصحيح).
   const staff = await getFirestoreDocument('staff', uid);
   const role = staff?.fields?.role?.stringValue ?? '';
-  if (STAFF_ROLES.has(role)) return { ok: true, status: 200 };
+  // الموظف بياخد إجابات كل البنوك للمراجعة والتصحيح، فمفيش قصّ
+  if (STAFF_ROLES.has(role)) return { ok: true, status: 200, maxQuestionsPerLesson: Infinity };
 
   // ٢) الطالب: مستنده هو `students/{uid}`.
   const doc = await getFirestoreDocument('students', uid);
@@ -109,7 +116,7 @@ export const resolveBankAccess = async (uid: string, bookKey: string): Promise<A
 
   const permitted = allowed.some(meta => meta.bookKey === bookKey);
   if (!permitted) return { ok: false, status: 403, error: 'bank-not-allowed' };
-  return { ok: true, status: 200 };
+  return { ok: true, status: 200, maxQuestionsPerLesson: limits.maxQuestionsPerLesson };
 };
 
 /** الباقة الفعلية للطالب (للتسجيل/المراقبة) */

@@ -24,7 +24,7 @@ import {
   fsNumber,
   getFirestoreDocument,
   patchFirestoreDocumentIfUnchanged
-} from './firestore.ts';
+} from './firestore.js';
 
 export const NOTIFY_GUARD_COLLECTION = 'notifyGuard';
 export const NOTIFY_HOURLY_CAP = 60;
