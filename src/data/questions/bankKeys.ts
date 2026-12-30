@@ -176,6 +176,7 @@ export const BANK_KEYS: string[] = [
   'g|prep-3|science|fr',
   'g|prep-3|second-english|en',
   'g|prep-3|social|ar',
+  'g|prep-3|theatre|any',
   'g|sec-1|arabic-grammar|ar',
   'g|sec-1|arabic|ar',
   'g|sec-1|english|any',
