@@ -197,7 +197,10 @@ export const createFirestoreDocument = async (
     body: JSON.stringify({ fields })
   });
   if (res.status === 409) return false;
-  if (!res.ok) return null;
+  if (!res.ok) {
+    const body = (await res.text()).slice(0, 200);
+    throw new Error(`firestore-write-failed: ${id}: HTTP ${res.status}: ${body}`);
+  }
   return true;
 };
 
