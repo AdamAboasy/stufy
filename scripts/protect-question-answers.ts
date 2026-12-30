@@ -36,6 +36,7 @@
  *   ٣) `npm run questions:protect -- --from ../المسار` — الإجابات بتروح Firestore.
  *   ٤) `npm run questions:index` يحدّث النسخة الساكنة والمانيفست.
  */
+import { createSign } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { QuestionBank } from '../src/lib/questions.ts';
@@ -45,12 +46,7 @@ import {
   chunkAnswers,
   MAX_CHUNK_BYTES
 } from '../api/_lib/protectedQuestions.ts';
-import {
-  createFirestoreDocument,
-  patchFirestoreDocument,
-  deleteFirestoreDocument,
-  runQueryFirestore
-} from '../api/_lib/firestore.ts';
+import { deleteFirestoreDocument, runQueryFirestore } from '../api/_lib/firestore.ts';
 
 const SRC_DIR = 'src/data/questions';
 
@@ -111,6 +107,96 @@ const sanitizedText = (bank: QuestionBank): string => JSON.stringify(stripBankAn
 
 const docId = (bookKey: string, chunk: number): string => `${bookKey}__${chunk}`;
 
+interface FirestoreServiceAccount {
+  client_email?: string;
+  private_key?: string;
+  project_id?: string;
+}
+
+let cachedServiceAccount: FirestoreServiceAccount | null = null;
+let cachedFirestoreToken: { value: string; exp: number } | null = null;
+
+const serviceAccount = (): FirestoreServiceAccount => {
+  if (cachedServiceAccount) return cachedServiceAccount;
+  let account: FirestoreServiceAccount;
+  try {
+    account = JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT || '') as FirestoreServiceAccount;
+  } catch {
+    throw new Error('service-account-missing');
+  }
+  if (!account.client_email || !account.private_key) throw new Error('service-account-missing');
+  cachedServiceAccount = account;
+  return account;
+};
+
+const firestoreProjectId = (): string => {
+  const project = process.env.FIREBASE_PROJECT_ID || serviceAccount().project_id;
+  if (!project) throw new Error('project-missing');
+  return project;
+};
+
+const firestoreApiKey = (): string => {
+  const key =
+    process.env.VITE_FIREBASE_API_KEY ||
+    process.env.FIREBASE_API_KEY ||
+    process.env.NEXT_PUBLIC_FIREBASE_API_KEY ||
+    '';
+  if (!key) throw new Error('api-key-missing');
+  return key;
+};
+
+const firestoreAccessToken = async (): Promise<string> => {
+  if (cachedFirestoreToken && cachedFirestoreToken.exp > Date.now() + 60_000) {
+    return cachedFirestoreToken.value;
+  }
+  const account = serviceAccount();
+  const now = Math.floor(Date.now() / 1000);
+  const b64url = (input: string): string => Buffer.from(input).toString('base64url');
+  const header = b64url(JSON.stringify({ alg: 'RS256', typ: 'JWT' }));
+  const claim = b64url(JSON.stringify({
+    iss: account.client_email,
+    scope: 'https://www.googleapis.com/auth/datastore',
+    aud: 'https://oauth2.googleapis.com/token',
+    iat: now,
+    exp: now + 3600
+  }));
+  const signer = createSign('RSA-SHA256');
+  signer.update(`${header}.${claim}`);
+  const signature = signer.sign(account.private_key!, 'base64url');
+  const response = await fetch('https://oauth2.googleapis.com/token', {
+    method: 'POST',
+    headers: { 'content-type': 'application/x-www-form-urlencoded' },
+    body: new URLSearchParams({
+      grant_type: 'urn:ietf:params:oauth:grant-type:jwt-bearer',
+      assertion: `${header}.${claim}.${signature}`
+    })
+  });
+  if (!response.ok) throw new Error('auth-failed');
+  const data = (await response.json()) as { access_token?: string };
+  const value = String(data.access_token || '');
+  if (!value) throw new Error('auth-failed');
+  cachedFirestoreToken = { value, exp: (now + 3600) * 1000 };
+  return value;
+};
+
+const commitFirestoreDocument = async (id: string, fields: Record<string, unknown>): Promise<void> => {
+  const project = firestoreProjectId();
+  const key = firestoreApiKey();
+  const token = await firestoreAccessToken();
+  const name = `projects/${project}/databases/(default)/documents/${PROTECTED_COLLECTION}/${id}`;
+  const url =
+    `https://firestore.googleapis.com/v1/projects/${project}/databases/(default)/documents:commit?key=${key}`;
+  const response = await fetch(url, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${token}`, 'content-type': 'application/json' },
+    body: JSON.stringify({ writes: [{ update: { name, fields } }] })
+  });
+  if (!response.ok) {
+    const body = (await response.text()).slice(0, 200);
+    throw new Error(`firestore-write-failed: ${id}: HTTP ${response.status}: ${body}`);
+  }
+};
+
 const existingDocIds = async (bookKey: string): Promise<string[]> => {
   const rows = await runQueryFirestore(PROTECTED_COLLECTION, {
     where: { field: 'bankId', value: bookKey },
@@ -133,9 +219,7 @@ const writeBank = async (bookKey: string, answers: Record<string, unknown>): Pro
       questions: { integerValue: String(Object.keys(answers).length) },
       payload: { stringValue: chunks[index] }
     };
-    const created = await createFirestoreDocument(PROTECTED_COLLECTION, id, fields);
-    if (created === null) throw new Error(`write-failed: ${id}`);
-    if (created === false) await patchFirestoreDocument(PROTECTED_COLLECTION, id, fields);
+    await commitFirestoreDocument(id, fields);
   }
   // أجزاء زايدة من نسخة قديمة (عدد الأجزاء اتغيّر) — نشيلها
   for (const id of await existingDocIds(bookKey)) {
