@@ -1,0 +1,40 @@
+name: Apply question bank patch
+on:
+  workflow_dispatch:
+    inputs:
+      patch:
+        description: Path in the repo to the patch file
+        required: true
+      message:
+        description: Commit message
+        required: true
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply the patch
+        env:
+          PATCH_PATH: ${{ inputs.patch }}
+        run: |
+          if [[ ! "$PATCH_PATH" =~ ^\.github/tmp/[A-Za-z0-9][A-Za-z0-9._-]*\.patch$ ]]; then
+            echo "refusing patch path"
+            exit 1
+          fi
+          test -f "$PATCH_PATH" || { echo "missing patch file"; exit 1; }
+          git apply "$PATCH_PATH"
+      - name: Commit and push
+        env:
+          PATCH_PATH: ${{ inputs.patch }}
+          COMMIT_MESSAGE: ${{ inputs.message }}
+        run: |
+          git config user.name "ssp-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git rm -q "$PATCH_PATH"
+          git add -A
+          git commit -m "$COMMIT_MESSAGE"
+          git push origin HEAD:main
