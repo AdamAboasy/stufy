@@ -149,7 +149,7 @@ export const runQueryFirestore = async (
   if (!key) throw new FirestoreRestError(500, 'misconfigured');
   const project = projectId();
   const token = await accessToken(loadServiceAccount());
-  const structuredQuery: Record<string, unknown> = { from: [collectionId] };
+  const structuredQuery: Record<string, unknown> = { from: [{ collectionId }] };
   if (opts.where) {
     structuredQuery.where = {
       fieldFilter: {
@@ -160,7 +160,7 @@ export const runQueryFirestore = async (
     };
   }
   if (opts.select?.length) {
-    structuredQuery.select = { fieldMask: opts.select.map(fieldPath => ({ fieldPath })) };
+    structuredQuery.select = { fields: opts.select.map(f => ({ fieldPath: f })) };
   }
   if (opts.pageSize) structuredQuery.limit = opts.pageSize;
   const url = `https://firestore.googleapis.com/v1/projects/${project}/databases/(default)/documents:runQuery?key=${key}`;
