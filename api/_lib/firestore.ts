@@ -190,11 +190,11 @@ export const createFirestoreDocument = async (
   const token = await accessToken(loadServiceAccount());
   const url =
     `https://firestore.googleapis.com/v1/projects/${project}/databases/(default)/documents/` +
-    `${collection}/${encodeURIComponent(id)}?key=${key}&currentDocument.exists=false`;
+    `${collection}/${encodeURIComponent(id)}?key=${key}`;
   const res = await fetch(url, {
     method: 'POST',
     headers: { Authorization: `Bearer ${token}`, 'content-type': 'application/json' },
-    body: JSON.stringify({ fields })
+    body: JSON.stringify({ fields, currentDocument: { exists: false } })
   });
   if (res.status === 409) return false;
   if (!res.ok) return null;
