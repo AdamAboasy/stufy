@@ -1,0 +1,3806 @@
+{
+ "bookKey": "a|prep-1|fiqh-hanafi|any",
+ "sourceNoteAr": "أسئلة مؤلَّفة داخليًا (تأليف داخلي) لدروس كتاب الفقه الحنفي — الصف الأول الإعدادي الأزهري. قايمة الدروس وفهرسها من ملف كتب الوزارة/الأزهر في الريبو (term1-2026-27.ts، المفتاح a|prep-1|fiqh-hanafi|any)، وأرقام الصفحات من الكتاب نفسه (نسخة ١٤٤٨هـ/٢٠٢٦-٢٠٢٧م المنشورة على mtrl.azhar.gov.eg). الأسئلة مكتوبة من نص الدرس بصياغتنا، وبعضها يتبع تدريبات الكتاب نفسها، ومفيش سؤال منقول من أي كتاب خارجي. الدروس الأربعة اللي هي صفحات أهداف تدريس ونموذج استرشادي مسجّلة في overrides.json كـ nonLessonLessons ومفيهاش أسئلة بقصد.",
+ "sourceNoteEn": "Authored questions (internal authorship) for the Azhar prep-1 Hanafi fiqh book. The lesson list and its index come from the ministry/Azhar book index in the repo (term1-2026-27.ts, key a|prep-1|fiqh-hanafi|any), and page numbers from the book itself (1448 AH / 2026-2027 edition published on mtrl.azhar.gov.eg). The questions are written from the lesson text in our own words, and some follow the book's own exercises; none is copied from an external book. The four objectives and model-exam pages are recorded in overrides.json as nonLessonLessons and deliberately carry no questions.",
+ "generated": true,
+ "questions": [
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|0#1",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|0",
+   "format": "mcq",
+   "prompt": "الاسم الكامل للإمام أبي حنيفة هو",
+   "options": [
+    "النعمان بن ثابت بن زوطى",
+    "زفر بن الهذيل بن قيس",
+    "محمد بن الحسن الشيباني",
+    "يعقوب بن إبراهيم بن حبيب"
+   ],
+   "answer": "النعمان بن ثابت بن زوطى",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ولقبه فقيه أهل العراق وإمام الأئمة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|0#2",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|0",
+   "format": "mcq",
+   "prompt": "وُلد الإمام أبو حنيفة وتوفي، على الترتيب، في",
+   "options": [
+    "الكوفة سنة ٨٠ هجرية، وبغداد سنة ١٥٠ هجرية",
+    "الكوفة سنة ١١٣ هجرية، وبغداد سنة ١٨٢ هجرية",
+    "البصرة سنة ٩٣ هجرية، والكوفة سنة ١٥٠ هجرية",
+    "بغداد سنة ٨٠ هجرية، والكوفة سنة ١٥٠ هجرية"
+   ],
+   "answer": "الكوفة سنة ٨٠ هجرية، وبغداد سنة ١٥٠ هجرية",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وُلد بالكوفة وتوفي ببغداد، وعمره سبعون سنة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|0#3",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|0",
+   "format": "mcq",
+   "prompt": "أكثر شيوخ الإمام أبي حنيفة ملازمة له هو:",
+   "options": [
+    "حماد بن أبي سليمان",
+    "محمد بن إدريس الشافعي",
+    "مالك بن أنس الأصبحي",
+    "محمد بن الحسن الشيباني"
+   ],
+   "answer": "حماد بن أبي سليمان",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لازمه الإمام مدة طويلة وكان وفيًّا له حتى بعد وفاته."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|0#4",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|0",
+   "format": "mcq",
+   "prompt": "قول الإمام الشافعي «الناس في الفقه عيال على أبي حنيفة» يدل على:",
+   "options": [
+    "أثر أبي حنيفة في الفقه",
+    "أن الشافعي لم يتعلم الفقه إلا منه",
+    "أن أبا حنيفة أخذ الفقه عن الشافعي",
+    "أن الفقه مقصور على أهل العراق"
+   ],
+   "answer": "أثر أبي حنيفة في الفقه",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "«عيال» أي محتاجون إليه، وهي شهادة من عالم كبير بفضله."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|0#5",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|0",
+   "format": "mcq",
+   "prompt": "الفرض في اصطلاح المذهب الحنفي هو:",
+   "options": [
+    "ما طُلب تركه طلبًا جازمًا بدليل قطعي لا شبهة فيه",
+    "ما خُيِّر فيه بين الفعل والترك",
+    "ما طُلب فعله طلبًا جازمًا بدليل ظني",
+    "ما طُلب فعله طلبًا جازمًا بدليل قطعي"
+   ],
+   "answer": "ما طُلب فعله طلبًا جازمًا بدليل قطعي",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "الفرض آكد من الواجب عند الحنفية؛ دليله قطعي لا يحتمل الشبهة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|0#6",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|0",
+   "format": "mcq",
+   "prompt": "المباح في اصطلاح المذهب الحنفي هو:",
+   "options": [
+    "ما طُلب تركه طلبًا جازمًا بدليل ظني",
+    "ما خُيِّر فيه بين الفعل والترك",
+    "ما طُلب تركه طلبًا غير جازم مع الكراهة",
+    "ما طُلب فعله طلبًا جازمًا بدليل قطعي"
+   ],
+   "answer": "ما خُيِّر فيه بين الفعل والترك",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "المباح لا ثواب في فعله ولا عقاب في تركه."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|0#7",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|0",
+   "format": "mcq",
+   "prompt": "قامت طريقة الإمام أبي حنيفة الفقهية على:",
+   "options": [
+    "الاقتصار على الحديث دون قياس",
+    "الشورى العلمية مع تلامذته",
+    "الأخذ بأقوال شيوخه دون مناقشة",
+    "الاجتهاد الفردي دون مشاورة"
+   ],
+   "answer": "الشورى العلمية مع تلامذته",
+   "generated": true,
+   "sourcePage": 4,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "الشورى العلمية من أبرز خصائص مذهبه، ويظهر أثرها في المسائل المروية عنه مع أصحابه."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|0#8",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|0",
+   "format": "mcq",
+   "prompt": "الإمام أبو يوسف كان يحضر مجلس الحديث فيحفظ:",
+   "options": [
+    "خمسين وستين حديثًا",
+    "مئة حديث",
+    "سبعين حديثًا",
+    "عشرين حديثًا"
+   ],
+   "answer": "خمسين وستين حديثًا",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ثم يقوم فيمليها على الناس."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|0#9",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|0",
+   "format": "mcq",
+   "prompt": "وُلد الإمام محمد بن الحسن الشيباني وتوفي على الترتيب في:",
+   "options": [
+    "١٣٢ه و١٨٩ه",
+    "٨٠ه و١٥٠ه",
+    "١١٣ه و١٨٢ه",
+    "١٤٢ه و١٩٩ه"
+   ],
+   "answer": "١٣٢ه و١٨٩ه",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو الإمام الثالث في المذهب."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|0#10",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|0",
+   "format": "mcq",
+   "prompt": "يطلق لقب «الإمام الأعظم» في المذهب الحنفي على:",
+   "options": [
+    "الإمام زفر",
+    "الإمام أبي يوسف",
+    "الإمام محمد بن الحسن",
+    "الإمام أبي حنيفة"
+   ],
+   "answer": "الإمام أبي حنيفة",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "الإمام الأعظم هو صاحب المذهب وإمامه، وهو النعمان بن ثابت."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|0#11",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|0",
+   "format": "mcq",
+   "prompt": "اللقب الذي يطلق على الإمامين أبي حنيفة وأبي يوسف معًا هو:",
+   "options": [
+    "الأصحاب",
+    "الشيخان",
+    "الصاحبان",
+    "الطرفان"
+   ],
+   "answer": "الشيخان",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "الشيخان: أبو حنيفة وأبو يوسف، والصاحبان: أبو يوسف ومحمد، والطرفان: أبو حنيفة ومحمد."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|0#12",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|0",
+   "format": "mcq",
+   "prompt": "اللقب الذي يطلق على الإمامين أبي يوسف ومحمد بن الحسن معًا هو:",
+   "options": [
+    "الطرفان",
+    "الصاحبان",
+    "الأئمة الثلاثة",
+    "الشيخان"
+   ],
+   "answer": "الصاحبان",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "الصاحبان هما صاحبا الإمام أبي حنيفة: أبو يوسف ومحمد."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|0#13",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|0",
+   "format": "mcq",
+   "prompt": "الواجب في اصطلاح المذهب الحنفي هو:",
+   "options": [
+    "ما خُيِّر فيه بين الفعل والترك",
+    "ما طُلب فعله طلبًا جازمًا بدليل قطعي",
+    "ما طُلب فعله طلبًا جازمًا بدليل ظني",
+    "ما طُلب تركه طلبًا جازمًا بدليل قطعي"
+   ],
+   "answer": "ما طُلب فعله طلبًا جازمًا بدليل ظني",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "الفرق بين الفرض والواجب عند الحنفية في نوع الدليل: قطعي أو ظني."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|0#14",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|0",
+   "format": "mcq",
+   "prompt": "المكروه كراهة تنزيهية هو:",
+   "options": [
+    "ما خُيِّر فيه بين الفعل والترك",
+    "ما طُلب فعله طلبًا جازمًا بدليل قطعي",
+    "ما طُلب تركه طلبًا غير جازم",
+    "ما طُلب تركه طلبًا جازمًا بدليل ظني"
+   ],
+   "answer": "ما طُلب تركه طلبًا غير جازم",
+   "generated": true,
+   "sourcePage": 7,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "الكراهة التنزيهية تركها أفضل ولا إثم في فعلها، بخلاف التحريمية."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|0#15",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|0",
+   "format": "mcq",
+   "prompt": "الطهارة في اللغة هي:",
+   "options": [
+    "النقاء من الحدث والخبث",
+    "غسل الأعضاء الأربعة",
+    "إزالة النجاسة بالماء",
+    "النظافة"
+   ],
+   "answer": "النظافة",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وأما في الشرع فهي النظافة من النجاسة الحسية والمعنوية."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|0#16",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|0",
+   "format": "mcq",
+   "prompt": "النجاسة المعنوية التي أمر الشرع بالتطهر منها مثالها:",
+   "options": [
+    "دم الحيض",
+    "البول والغائط",
+    "القيح",
+    "الشرك"
+   ],
+   "answer": "الشرك",
+   "generated": true,
+   "sourcePage": 12,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والحسية كالبول والغائط."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|1#1",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|1",
+   "format": "mcq",
+   "prompt": "الوضوء في الشرع هو:",
+   "options": [
+    "مسح الرأس والوجه واليدين",
+    "غسل جميع البدن بالماء",
+    "غسل ومسح أعضاء مخصوصة",
+    "التيمم عند فقد الماء"
+   ],
+   "answer": "غسل ومسح أعضاء مخصوصة",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وأما لغة فمن الوضاءة وهي الحسن والنظافة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|1#2",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|1",
+   "format": "mcq",
+   "prompt": "عدد فرائض الوضوء في المذهب الحنفي:",
+   "options": [
+    "أربع",
+    "ست فرائض",
+    "ثلاث فرائض",
+    "خمس فرائض"
+   ],
+   "answer": "أربع",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "جمعها الله في آية الوضوء من سورة المائدة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|1#3",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|1",
+   "format": "mcq",
+   "prompt": "فرائض الوضوء الأربع هي:",
+   "options": [
+    "النية، وغسل الوجه، ومسح الرأس، وغسل الرجلين",
+    "غسل الوجه واليدين مع المرفقين، ومسح جميع الرأس، وغسل الرجلين مع الكعبين",
+    "المضمضة، والاستنشاق، وغسل الوجه، ومسح الرأس",
+    "غسل الوجه واليدين مع المرفقين، ومسح ربع الرأس، وغسل الرجلين مع الكعبين"
+   ],
+   "answer": "غسل الوجه واليدين مع المرفقين، ومسح ربع الرأس، وغسل الرجلين مع الكعبين",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "النية والمضمضة والاستنشاق سنة عند الحنفية لا فرضًا."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|1#4",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|1",
+   "format": "mcq",
+   "prompt": "حدّ الوجه في الوضوء طولًا من:",
+   "options": [
+    "أعلى الأنف إلى أسفل الشفة",
+    "منبت شعر الرأس إلى الذقن",
+    "من الحاجبين إلى أسفل الذقن",
+    "منبت شعر الرأس إلى أسفل الأذن"
+   ],
+   "answer": "منبت شعر الرأس إلى الذقن",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وعرضًا: ما بين شحمتي الأذنين."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|1#5",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|1",
+   "format": "mcq",
+   "prompt": "المرفق في الوضوء هو:",
+   "options": [
+    "نهاية الكف عند المفصل",
+    "العظم البارز في أسفل القدم",
+    "أصل الأذن عند الفك",
+    "ملتقى الساعد مع العضد"
+   ],
+   "answer": "ملتقى الساعد مع العضد",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويجب غسل اليد مع المرفق، والمرفق داخل في الفرض."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|1#6",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|1",
+   "format": "mcq",
+   "prompt": "الكعبان اللذان يجب غسلهما مع الرجلين هما:",
+   "options": [
+    "العظمان البارزان أسفل القدم",
+    "نهاية الساق عند الركبة",
+    "عظمان في وسط القدم وأعلى الساق",
+    "العظمان في أعلى القدم"
+   ],
+   "answer": "العظمان البارزان أسفل القدم",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "غسل الرجلين مع الكعبين فرض، والكعبان داخلان في الفرض."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|1#7",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|1",
+   "format": "mcq",
+   "prompt": "السنة في الشرع هي:",
+   "options": [
+    "ما خُيِّر فيه بين الفعل والترك",
+    "ما فعله النبي ﷺ مرة واحدة ولم يواظب عليه",
+    "ما واظب عليه النبي ﷺ وتركه أحيانًا",
+    "ما أمر به أمرًا جازمًا بدليل قطعي"
+   ],
+   "answer": "ما واظب عليه النبي ﷺ وتركه أحيانًا",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "أما المستحب فما فعله ﷺ ولم يواظب عليه."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|1#8",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|1",
+   "format": "mcq",
+   "prompt": "حكم النية عند ابتداء الوضوء على المعتمد في المذهب الحنفي:",
+   "options": [
+    "سنة",
+    "مكروهة",
+    "مباحة",
+    "فرض"
+   ],
+   "answer": "سنة",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "عدّها الكتاب في سنن الوضوء على المعتمد، لا في فرائضه."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|1#9",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|1",
+   "format": "mcq",
+   "prompt": "يُسن للمتوضئ أن يبدأ بغسل كفيه إلى الرسغين، والرسغ هو:",
+   "options": [
+    "نهاية الكف عند المفصل",
+    "أصل الأصابع",
+    "العظم البارز أسفل القدم",
+    "الموضع الذي يلتقي فيه الساعد مع العضد"
+   ],
+   "answer": "نهاية الكف عند المفصل",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "يبدأ بغسل الكفين لأنهما آلة التطهير ووسيلته."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|1#10",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|1",
+   "format": "mcq",
+   "prompt": "المضمضة في الوضوء هي:",
+   "options": [
+    "تحريك أصابع اليدين في الماء",
+    "مسح اللحية بالماء",
+    "إدخال الماء في الأنف وإخراجه",
+    "إدخال الماء في الفم وإخراجه"
+   ],
+   "answer": "إدخال الماء في الفم وإخراجه",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وإدخال الماء في الأنف وإخراجه هو الاستنشاق والاستنثار."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|1#11",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|1",
+   "format": "mcq",
+   "prompt": "الفرق بين الفرض والسنة في الوضوء كما في الكتاب:",
+   "options": [
+    "ترك الفرض وترك السنة سواء في الإبطال",
+    "كلاهما لا يبطل الوضوء",
+    "ترك السنة يبطل الوضوء، وترك الفرض لا يبطله وإن أساء",
+    "ترك الفرض يبطل، وترك السنة لا يبطل"
+   ],
+   "answer": "ترك الفرض يبطل، وترك السنة لا يبطل",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "هذا الفرق هو الذي يضبط أي الأعمال فرض وأيها سنة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|1#12",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|1",
+   "format": "mcq",
+   "prompt": "الاستنشاق والاستنثار في الوضوء معناهما:",
+   "options": [
+    "مسح الأذنين بالماء",
+    "غسل الوجه ثلاث مرات",
+    "إدخال الماء في الأذنين ومسحهما",
+    "إدخال الماء في الأنف وإخراجه"
+   ],
+   "answer": "إدخال الماء في الأنف وإخراجه",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهما من سنن الوضوء لا من فرائضه."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|1#13",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|1",
+   "format": "mcq",
+   "prompt": "مسح جميع الرأس مرة واحدة في الوضوء حكمه عند الحنفية:",
+   "options": [
+    "فرض",
+    "مباح",
+    "مكروه",
+    "سنة"
+   ],
+   "answer": "سنة",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "الفرض مسح ربع الرأس، ومسح جميعه سنة زائدة على الفرض."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|1#14",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|1",
+   "format": "mcq",
+   "prompt": "غسل الأعضاء ثلاثًا في الوضوء حكمه:",
+   "options": [
+    "فرض",
+    "يجب مرة واحدة فقط ولا يجوز الثلاث",
+    "مكروه",
+    "سنة"
+   ],
+   "answer": "سنة",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "الفرض مرة واحدة، والتثليث سنة ثبتت بفعله ﷺ."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|1#15",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|1",
+   "format": "mcq",
+   "prompt": "نواقض الوضوء هي:",
+   "options": [
+    "أمور تُكره في الوضوء ولا تبطله",
+    "أمور إذا فعلها المتوضئ صح وضوؤه",
+    "أمور تُستحب قبل الوضوء",
+    "أمور إذا فعلها المتوضئ بطل وضوؤه"
+   ],
+   "answer": "أمور إذا فعلها المتوضئ بطل وضوؤه",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "سواء فعلها عمدًا أو وقعت منه."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|1#16",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|1",
+   "format": "mcq",
+   "prompt": "القيء إذا ملأ الفم:",
+   "options": [
+    "ينقض إن خرج معه دم",
+    "ينقض بعد الأكل فقط",
+    "لا ينقض الوضوء ولو ملأ الفم",
+    "ينقض الوضوء"
+   ],
+   "answer": "ينقض الوضوء",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "أما إذا لم يملأ الفم فلا ينقض، وكذلك خروج الدم والقيح ناقض."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|1#17",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|1",
+   "format": "mcq",
+   "prompt": "النوم على هيئة الصلاة، كمن نام في هيئة السجود أو قائمًا:",
+   "options": [
+    "ينقض الوضوء دائمًا",
+    "لا ينقض الوضوء",
+    "ينقض إن طال النوم",
+    "ينقض إن كان في المسجد"
+   ],
+   "answer": "لا ينقض الوضوء",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "للقدرة على الاستمساك من الحدث في هذه الهيئة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|1#18",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|1",
+   "format": "mcq",
+   "prompt": "القهقهة داخل صلاة كاملة:",
+   "options": [
+    "تنقض الوضوء ولا تبطل الصلاة",
+    "تبطل الصلاة والوضوء",
+    "لا تبطل الصلاة ولا الوضوء",
+    "تبطل الصلاة ولا تنقض الوضوء"
+   ],
+   "answer": "تبطل الصلاة والوضوء",
+   "generated": true,
+   "sourcePage": 18,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "بخلاف القهقهة في صلاة الجنازة فتبطل الصلاة ولا تنقض الطهارة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|2#1",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|2",
+   "format": "mcq",
+   "prompt": "الغسل في الشرع هو:",
+   "options": [
+    "مسح البدن بالماء",
+    "غسل الأعضاء الأربعة فقط",
+    "غسل الوجه واليدين فقط",
+    "تعميم البدن كله بالماء"
+   ],
+   "answer": "تعميم البدن كله بالماء",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وأما الوضوء فغسل ومسح في أعضاء مخصوصة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|2#2",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|2",
+   "format": "mcq",
+   "prompt": "فرائض الغسل هي:",
+   "options": [
+    "غسل اليدين والرجلين والرأس",
+    "النية وغسل الوجه ومسح الرأس",
+    "المضمضة والاستنشاق وغسل البدن",
+    "الوضوء ثم غسل البدن كله بالماء مرة واحدة"
+   ],
+   "answer": "المضمضة والاستنشاق وغسل البدن",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "بخلاف الوضوء، فالمضمضة والاستنشاق فيه سنة وفي الغسل فرض."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|2#3",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|2",
+   "format": "mcq",
+   "prompt": "المضمضة والاستنشاق في الغسل حكمهما:",
+   "options": [
+    "فرض",
+    "سنة",
+    "مكروه",
+    "مباح"
+   ],
+   "answer": "فرض",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهما في الوضوء سنة، والفرق بين العبادتين في الحكم مقصود."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|2#4",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|2",
+   "format": "mcq",
+   "prompt": "يُسن للمغتسل أن يتوضأ قبل الغسل وضوءًا:",
+   "options": [
+    "بعد إفاضة الماء على رأسه",
+    "أخف من وضوء الصلاة",
+    "بدون مضمضة",
+    "كأنه للصلاة"
+   ],
+   "answer": "كأنه للصلاة",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "الوضوء قبل الغسل من سنن الغسل عند الحنفية."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|2#5",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|2",
+   "format": "mcq",
+   "prompt": "حكم فك المرأة ضفائرها في الغسل:",
+   "options": [
+    "يجب فكها إن كان الشعر طويلًا فقط",
+    "يجب فكها في غسل الجمعة فقط",
+    "لا يجب عليها فكها وهو من التيسير",
+    "يجب عليها فكها دائمًا"
+   ],
+   "answer": "لا يجب عليها فكها وهو من التيسير",
+   "generated": true,
+   "sourcePage": 23,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "تكليفها بفك الضفائر في كل غسل فيه مشقة، والشرع رفع الحرج."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|2#6",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|2",
+   "format": "mcq",
+   "prompt": "عدد موجبات الغسل:",
+   "options": [
+    "خمسة موجبات",
+    "ثلاثة موجبات",
+    "أربعة موجبات",
+    "اثنان"
+   ],
+   "answer": "أربعة موجبات",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "خروج المني، والتقاء الختانين، وانقطاع دم الحيض، وانقطاع دم النفاس."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|2#7",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|2",
+   "format": "mcq",
+   "prompt": "خروج المني من الرجل أو المرأة يوجب الغسل إذا كان:",
+   "options": [
+    "بلا شهوة في أي حال من الأحوال",
+    "بسبب برد",
+    "بشهوة في النوم أو اليقظة",
+    "بسبب مرض"
+   ],
+   "answer": "بشهوة في النوم أو اليقظة",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "أما لو خرج بسبب مرض ونحوه فلا يجب الغسل."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|2#8",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|2",
+   "format": "mcq",
+   "prompt": "إذا حصل التقاء الختانين بين الرجل والمرأة فإن الغسل:",
+   "options": [
+    "لا يجب في أي حال",
+    "يجب ولو لم ينزل",
+    "لا يجب إلا إذا أنزل",
+    "يجب على المرأة فقط"
+   ],
+   "answer": "يجب ولو لم ينزل",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لقوله ﷺ: «إذا التقى الختانان فقد وجب الغسل»."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|2#9",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|2",
+   "format": "mcq",
+   "prompt": "من موجبات الغسل انقطاع:",
+   "options": [
+    "دم الاستحاضة",
+    "دم يسير من الجسد",
+    "دم الجرح أو الرعاف",
+    "دم الحيض والنفاس"
+   ],
+   "answer": "دم الحيض والنفاس",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "دم الاستحاضة حكمه حكم الحدث الأصغر عند الحنفية."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|2#10",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|2",
+   "format": "mcq",
+   "prompt": "من الأغسال المسنونة الواردة في الكتاب:",
+   "options": [
+    "الغسل عند السفر وعند دخول المسجد",
+    "غسل الجمعة والعيدين وعرفة والإحرام",
+    "الغسل عند قراءة القرآن وعند الأذان",
+    "الغسل عند لبس الثوب الجديد"
+   ],
+   "answer": "غسل الجمعة والعيدين وعرفة والإحرام",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهذه الأيام أيام اجتماع وزحام فسُنّ الاغتسال فيها."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|2#11",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|2",
+   "format": "mcq",
+   "prompt": "الحكمة التي ذكرها الكتاب في مشروعية الاغتسال يوم الجمعة والعيدين وعرفة:",
+   "options": [
+    "البرودة الشديدة في هذه الأيام",
+    "الاجتماع وكثرة العرق",
+    "النهي عن الطيب فيها",
+    "قلة الماء في هذه الأيام"
+   ],
+   "answer": "الاجتماع وكثرة العرق",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "حتى لا يؤذي المسلم أخاه برائحة، وهذا من اهتمام الإسلام بالنظافة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|2#12",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|2",
+   "format": "mcq",
+   "prompt": "الغسل للإحرام بالحج أو العمرة حكمه:",
+   "options": [
+    "مباح دون فضل",
+    "مكروه",
+    "مسنون",
+    "فرض"
+   ],
+   "answer": "مسنون",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو من الأغسال المسنونة الأربعة التي عدّها الكتاب."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|3#1",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|3",
+   "format": "mcq",
+   "prompt": "التيمم في اللغة هو:",
+   "options": [
+    "الطهارة",
+    "المسح",
+    "القصد",
+    "التراب"
+   ],
+   "answer": "القصد",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وفي الشرع: استعمال التراب الطاهر أو غيره من أجزاء الأرض الطاهرة في مسح الوجه واليدين بنية القربة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|3#2",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|3",
+   "format": "mcq",
+   "prompt": "ترجع أسباب التيمم في الشرع إلى أمرين أساسيين هما:",
+   "options": [
+    "البرد والحر فقط",
+    "قلة الماء وكثرة الأسفار",
+    "السفر والمرض فقط",
+    "فقد الماء والعجز عنه"
+   ],
+   "answer": "فقد الماء والعجز عنه",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فقدان الماء يشمل عدم وجوده أو عدم كفايته أو الحاجة إليه للشرب، والعجز يشمل المرض والجراحة والضرر."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|3#3",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|3",
+   "format": "mcq",
+   "prompt": "من فقد الماء وغلب على ظنه أنه يجده في آخر الوقت، فالأفضل له أن:",
+   "options": [
+    "يترك الصلاة حتى يجد الماء",
+    "يتيمم في أول الوقت ويصلي",
+    "يؤخر الصلاة إلى آخر الوقت",
+    "يتيمم ويصلي ثم يعيد إذا وجد الماء"
+   ],
+   "answer": "يؤخر الصلاة إلى آخر الوقت",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأنه إن وجد الماء توضأ، فيقع الأداء بأكمل الطهارتين."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|3#4",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|3",
+   "format": "mcq",
+   "prompt": "من تيمم في أول الوقت لفقده الماء ثم وجد الماء بعد أن صلى:",
+   "options": [
+    "يجب عليه الغسل فقط",
+    "يعيد إن كان الوقت باقيًا فقط",
+    "بطلت صلاته وعليه الإعادة",
+    "صحت صلاته ولا إعادة عليه"
+   ],
+   "answer": "صحت صلاته ولا إعادة عليه",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأن تيممه كان مشروعًا حال فقدان الماء، وقد أدى الصلاة بطهارة صحيحة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|3#5",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|3",
+   "format": "mcq",
+   "prompt": "المتيمم يصلي بتيممه:",
+   "options": [
+    "النوافل دون الفرائض",
+    "ما شاء كالمتوضئ",
+    "الفرائض دون النوافل",
+    "فرضًا واحدًا فقط"
+   ],
+   "answer": "ما شاء كالمتوضئ",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "تيممه يقوم مقام الوضوء في رفع الحدث ما دام قائمًا."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|3#6",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|3",
+   "format": "mcq",
+   "prompt": "يجوز التيمم بكل ما كان:",
+   "options": [
+    "من أجزاء الحيوان",
+    "طاهرًا من جنس الأرض",
+    "من جنس المعادن المنصهرة",
+    "من الثياب"
+   ],
+   "answer": "طاهرًا من جنس الأرض",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "كذلك يشترط أن يكون له غبار يعلق باليد."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|3#7",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|3",
+   "format": "mcq",
+   "prompt": "حكم النية في التيمم وفي الوضوء على الترتيب:",
+   "options": [
+    "سنة في كليهما",
+    "سنة في التيمم، وفرض في الوضوء عند الحنفية",
+    "فرض في كليهما",
+    "فرض في التيمم، وسنة في الوضوء"
+   ],
+   "answer": "فرض في التيمم، وسنة في الوضوء",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "هذا من فروق التيمم عن الوضوء التي نصّ عليها الكتاب."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|3#8",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|3",
+   "format": "mcq",
+   "prompt": "كل ما ينقض الوضوء فينقض التيمم، والفرق بينهما أن التيمم:",
+   "options": [
+    "يرتفع بوجود الماء",
+    "ينقضه الأكل والشرب فقط",
+    "ينقضه النوم فقط دون غيره",
+    "لا ينقضه شيء من المبطلات"
+   ],
+   "answer": "يرتفع بوجود الماء",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "التيمم طهارة ضرورة تنتهي بزوال سببها وهو فقدان الماء."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|3#9",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|3",
+   "format": "mcq",
+   "prompt": "فرائض التيمم هي:",
+   "options": [
+    "مسح الوجه واليدين مع المرفقين",
+    "مسح الوجه ومسح الرأس والقدمين",
+    "غسل الوجه واليدين",
+    "مسح الرأس والقدمين"
+   ],
+   "answer": "مسح الوجه واليدين مع المرفقين",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويشترط مسح العضو كله في الوجه واليدين، والنية فرض فيه."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|3#10",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|3",
+   "format": "mcq",
+   "prompt": "الخف في الشرع هو:",
+   "options": [
+    "ما يلبس في القدم من جلد رقيق فقط",
+    "ما يستر القدم إلى الكعبين من الجلد",
+    "ما يستر القدم إلى نصف الساق من الجلد",
+    "كل ما يلبس في القدم ولو كان قطنًا"
+   ],
+   "answer": "ما يستر القدم إلى الكعبين من الجلد",
+   "generated": true,
+   "sourcePage": 34,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وأما لغة فهو ما يلبس في القدم من جلد رقيق."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|3#11",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|3",
+   "format": "mcq",
+   "prompt": "الجورب الذي يطلق عليه الناس اليوم (الشراب) بالنسبة للخف الشرعي:",
+   "options": [
+    "هو الخف الشرعي بعينه",
+    "أفضل من الخف في المسح",
+    "يمنع المسح على الخف",
+    "ليس هو الخف الشرعي"
+   ],
+   "answer": "ليس هو الخف الشرعي",
+   "generated": true,
+   "sourcePage": 34,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "للجورب حكم خاص ذكره الكتاب في خلاف بين الإمام وصاحبيه."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|3#12",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|3",
+   "format": "mcq",
+   "prompt": "حكم المسح على الخفين:",
+   "options": [
+    "مكروه تحريمًا",
+    "جائز بالسنة",
+    "خاص بالمريض والمسافر",
+    "واجب على كل مكلف"
+   ],
+   "answer": "جائز بالسنة",
+   "generated": true,
+   "sourcePage": 34,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "شُرع تخفيفًا من الله على عباده ورفعًا للحرج عنهم."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|3#13",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|3",
+   "format": "mcq",
+   "prompt": "مدة المسح على الخفين للمقيم والمسافر على الترتيب:",
+   "options": [
+    "يوم للمقيم، ويومان للمسافر",
+    "ثلاثة أيام للمقيم، وأسبوع للمسافر",
+    "يوم وليلة للمقيم، وثلاثة للمسافر",
+    "يوم وليلة للمسافر، وثلاثة أيام للمقيم"
+   ],
+   "answer": "يوم وليلة للمقيم، وثلاثة للمسافر",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لقوله ﷺ: «يمسح المقيم يومًا وليلة، والمسافر ثلاثة أيام بلياليها»."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|3#14",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|3",
+   "format": "mcq",
+   "prompt": "تبدأ مدة المسح على الخفين من:",
+   "options": [
+    "وقت نقض الوضوء بعد اللبس",
+    "وقت ابتداء السفر",
+    "وقت أول صلاة بعد لبس الخف",
+    "وقت لبس الخف أول مرة"
+   ],
+   "answer": "وقت نقض الوضوء بعد اللبس",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لا من وقت اللبس؛ فالمدة تبدأ من أول حدث بعد اللبس."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|3#15",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|3",
+   "format": "mcq",
+   "prompt": "موضع المسح على الخفين وكيفيته:",
+   "options": [
+    "جميع الخف من أعلاه وأسفله",
+    "باطن الخفين مما يلاقي الأرض من أسفله",
+    "عقب القدم فقط",
+    "ظاهر الخفين من الأصابع إلى الساق"
+   ],
+   "answer": "ظاهر الخفين من الأصابع إلى الساق",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ومعناه أن تمسح بأصابعك على ظاهر خفك من الأصابع إلى الساق."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|3#16",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|3",
+   "format": "mcq",
+   "prompt": "من نواقض المسح على الخفين:",
+   "options": [
+    "خلع الخف ومضي المدة وما ينقض الوضوء",
+    "السفر والمرض ونحوهما",
+    "مضي المدة المؤقتة للمسح وخلع أحد الخفين فقط",
+    "خلع الخف فقط دون غيره"
+   ],
+   "answer": "خلع الخف ومضي المدة وما ينقض الوضوء",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فإذا خُلع الخف أو سقط انتقض المسح، وكذلك بانقضاء المدة المؤقتة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|3#17",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|3",
+   "format": "mcq",
+   "prompt": "الجبيرة هي:",
+   "options": [
+    "ما يوضع على العضو المكسور حتى يشفى كالجص",
+    "ما يوضع على العين المريضة",
+    "ما يلبس على القدم من الجلد",
+    "ما يُشد به الجرح من قماش فقط"
+   ],
+   "answer": "ما يوضع على العضو المكسور حتى يشفى كالجص",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فيمسح المريض عليها كلها مرة واحدة، ولو مسح على أكثرها جاز."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|3#18",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|3",
+   "format": "mcq",
+   "prompt": "الفرق بين المسح على الجبيرة والمسح على الخفين أن المسح على الجبيرة:",
+   "options": [
+    "محدد بثلاثة أيام للمسافر",
+    "غير محدد بوقت بل بالشفاء",
+    "لا يشترط له مسح أصلًا",
+    "محدد بيوم وليلة للمقيم"
+   ],
+   "answer": "غير محدد بوقت بل بالشفاء",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "بخلاف الخف فله وقت محدد، وتشترط الطهارة قبل لبسه."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|4#1",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|4",
+   "format": "mcq",
+   "prompt": "الحيض في الشرع هو:",
+   "options": [
+    "دم يخرج من رحم المرأة عقب الولادة",
+    "دم يخرج من رحم المرأة حال الصحة",
+    "كل دم تراه المرأة أقل من ثلاثة أيام",
+    "دم يخرج من الأنف بغير سبب"
+   ],
+   "answer": "دم يخرج من رحم المرأة حال الصحة",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو ما يعرف بالدورة الشهرية، وعلامة من علامات بلوغ المرأة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|4#2",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|4",
+   "format": "mcq",
+   "prompt": "أقل مدة الحيض وأكثرها على الترتيب:",
+   "options": [
+    "ثلاثة أيام ولياليها، وعشرة أيام",
+    "يوم وليلة، وعشرة أيام بلياليها",
+    "يوم وليلة، وأربعون يومًا",
+    "ثلاثة أيام، وأربعون يومًا بلياليها"
+   ],
+   "answer": "ثلاثة أيام ولياليها، وعشرة أيام",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "أقل الحيض ثلاثة أيام ولياليها أي ٧٢ ساعة، وأكثره عشرة أيام بلياليها."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|4#3",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|4",
+   "format": "mcq",
+   "prompt": "الصلاة والصوم في حق الحائض:",
+   "options": [
+    "لا تصلي ولا تقضي، ولا تصوم وتقضي الصوم",
+    "تصلي ولا تصوم وتقضي الصوم",
+    "تصلي وتصوم مع الكراهة",
+    "لا تصلي ولا تصوم ولا تقضي الصلاة ولا الصوم"
+   ],
+   "answer": "لا تصلي ولا تقضي، ولا تصوم وتقضي الصوم",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "قالت عائشة: «كنا نؤمر بقضاء الصيام ولا نؤمر بقضاء الصلاة»."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|4#4",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|4",
+   "format": "mcq",
+   "prompt": "الحكمة التي ذكرها الكتاب في عدم قضاء الحائض للصلاة وقضائها للصوم:",
+   "options": [
+    "الصلاة تتكرر كل يوم فقضاؤها مشقة، بخلاف الصوم",
+    "الصلاة لا تصح من المرأة في حال الحيض",
+    "الصلاة أعظم من الصوم في الشرع",
+    "الصوم لا يجب على المرأة في حال الحيض ولا في غيره"
+   ],
+   "answer": "الصلاة تتكرر كل يوم فقضاؤها مشقة، بخلاف الصوم",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "صوم رمضان يكون مرة واحدة في العام، فقضاؤه ليس فيه صعوبة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|4#5",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|4",
+   "format": "mcq",
+   "prompt": "من أحكام الحائض أنها:",
+   "options": [
+    "تدخل المسجد وتطوف بالبيت ولا حرج عليها أصلًا",
+    "تصلي النوافل دون الفرائض",
+    "تصوم إن قدرت على الصوم",
+    "لا تدخل المسجد إلا لضرورة، ولا تطوف بالبيت"
+   ],
+   "answer": "لا تدخل المسجد إلا لضرورة، ولا تطوف بالبيت",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ومن أحكامها أيضًا أنها لا تمس المصحف ولا تقرأ القرآن."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|4#6",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|4",
+   "format": "mcq",
+   "prompt": "حكم قراءة الحائض للقرآن ومس المصحف:",
+   "options": [
+    "يجوز لها المسّ والقراءة بلا كراهة",
+    "تقرأ ما شاءت من القرآن",
+    "تقرأ القرآن ولا تمس المصحف فقط",
+    "لا تمسّ المصحف ولا تقرأ القرآن"
+   ],
+   "answer": "لا تمسّ المصحف ولا تقرأ القرآن",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لقوله ﷺ: «لا يقرأ الجنب ولا الحائض شيئًا من القرآن»."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|4#7",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|4",
+   "format": "mcq",
+   "prompt": "جماع الزوج لزوجته في فترة الحيض:",
+   "options": [
+    "يجوز بلا كراهة",
+    "لا يجوز",
+    "يجوز مع الكراهة",
+    "يجوز بعد الوضوء فقط"
+   ],
+   "answer": "لا يجوز",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لقوله تعالى: ﴿ولا تقربوهن حتى يطهرن﴾."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|4#8",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|4",
+   "format": "mcq",
+   "prompt": "دم الاستحاضة هو كل دم تراه المرأة:",
+   "options": [
+    "أكثر من ثلاثة أيام وأقل من عشرة أيام بلياليها",
+    "أقل من يوم أو أكثر من شهر",
+    "يخرج عقب الولادة فقط",
+    "أقل من ثلاثة أيام أو أكثر من عشرة"
+   ],
+   "answer": "أقل من ثلاثة أيام أو أكثر من عشرة",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وكذلك ما تراه الصغيرة والحامل من دم، فليس حيضًا."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|4#9",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|4",
+   "format": "mcq",
+   "prompt": "دم الاستحاضة بالنسبة للصلاة والصوم:",
+   "options": [
+    "يمنع الصلاة ولا يمنع الصوم",
+    "يمنع الصلاة والصوم كالحيض",
+    "لا يمنع الصلاة ولا الصوم",
+    "يمنع الصوم ولا يمنع الصلاة"
+   ],
+   "answer": "لا يمنع الصلاة ولا الصوم",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لكنها تتوضأ عند كل صلاة، كما في حديث «توضئي وصلي»."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|4#10",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|4",
+   "format": "mcq",
+   "prompt": "المستحاضة تتوضأ:",
+   "options": [
+    "لا تتوضأ أصلًا",
+    "وضوءًا واحدًا في اليوم",
+    "بعد كل ساعة",
+    "عند كل صلاة"
+   ],
+   "answer": "عند كل صلاة",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "تجمع بين حكم الطاهرة في الصلاة والصوم وبين الوضوء لكل صلاة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|4#11",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|4",
+   "format": "mcq",
+   "prompt": "ما حكم صاحب العذر، كمن به سلس بول أو رعاف دائم أو انفلاط ريح؟",
+   "options": [
+    "لا يصلي أصلًا حتى يبرأ عذره",
+    "يكفيه وضوء واحد في وقت الصلاة",
+    "يتيمم لكل صلاة",
+    "يجب عليه الوضوء لكل صلاة ولو في الوقت نفسه"
+   ],
+   "answer": "يكفيه وضوء واحد في وقت الصلاة",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فإذا خرج الوقت بطل وضوؤه ووجب عليه الوضوء لصلاة أخرى."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|4#12",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|4",
+   "format": "mcq",
+   "prompt": "إذا خرج وقت الصلاة على صاحب العذر فإن وضوءه:",
+   "options": [
+    "يبقى صحيحًا ما دام عذره قائمًا ولو خرج الوقت",
+    "يبطل وعليه الوضوء لصلاة أخرى",
+    "يبقى صحيحًا حتى ينام",
+    "يبطل ويجب عليه الغسل"
+   ],
+   "answer": "يبطل وعليه الوضوء لصلاة أخرى",
+   "generated": true,
+   "sourcePage": 42,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "الوضوء متعلق بالوقت، فبخروجه ينتهي أثره."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|4#13",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|4",
+   "format": "mcq",
+   "prompt": "لا يجب على صاحب العذر غسل ما سقط على بدنه أو ثوبه من نجاسة:",
+   "options": [
+    "قبل الفراغ من الصلاة",
+    "إذا كان الدم كثيرًا",
+    "في أي وقت شاء",
+    "بعد الفراغ من الصلاة مباشرة"
+   ],
+   "answer": "قبل الفراغ من الصلاة",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وذلك من رحمة الله بعباده ورفعًا للحرج عن أصحاب الأعذار."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|4#14",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|4",
+   "format": "mcq",
+   "prompt": "دم النفاس هو:",
+   "options": [
+    "كل دم زائد على عشرة أيام",
+    "الدم الخارج من الرحم في حال الصحة",
+    "الدم الخارج قبل الولادة",
+    "الدم الخارج عقب الولادة"
+   ],
+   "answer": "الدم الخارج عقب الولادة",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والنفساء مثل الحائض في جميع الأحكام."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|4#15",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|4",
+   "format": "mcq",
+   "prompt": "أكثر مدة النفاس وأقلها:",
+   "options": [
+    "أكثره أربعون يومًا، وأقله عشرة",
+    "أكثره أربعون يومًا، ولا حد لأقله",
+    "أكثره ستون يومًا، وأقله يوم",
+    "أكثره عشرة أيام، وأقله ثلاثة أيام"
+   ],
+   "answer": "أكثره أربعون يومًا، ولا حد لأقله",
+   "generated": true,
+   "sourcePage": 43,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "إلا أن ترى الطهر قبل ذلك فتنتهي مدتها."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|5#1",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|5",
+   "format": "mcq",
+   "prompt": "الصلاة في الشرع هي:",
+   "options": [
+    "القيام والركوع بلا نية",
+    "الدعاء فقط في وقت مخصوص",
+    "أقوال مخصوصة في وقت مخصوص بلا نية",
+    "أفعال مخصوصة بين التكبير والتسليم"
+   ],
+   "answer": "أفعال مخصوصة بين التكبير والتسليم",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وأما لغة فالصلاة الدعاء، ومنه قوله تعالى: ﴿وصلِّ عليهم﴾ أي ادع لهم."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|5#2",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|5",
+   "format": "mcq",
+   "prompt": "حكم الصلاة في الشرع:",
+   "options": [
+    "سنة مؤكدة على كل مكلف",
+    "مستحبة في كل حال",
+    "فرض عين على كل مكلف",
+    "فرض كفاية على المسلمين"
+   ],
+   "answer": "فرض عين على كل مكلف",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لا تسقط عن أحد من المسلمين المكلفين."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|5#3",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|5",
+   "format": "mcq",
+   "prompt": "يؤمر الأولاد بالصلاة إذا بلغوا سبع سنين، ويضربون على تركها إذا بلغوا:",
+   "options": [
+    "عشر سنين",
+    "ثماني سنين",
+    "اثنتي عشرة سنة",
+    "خمس عشرة سنة"
+   ],
+   "answer": "عشر سنين",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو ضرب تعليم لا إيذاء، لقوله ﷺ: «مروا أولادكم بالصلاة وهم أبناء سبع سنين...»."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|5#4",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|5",
+   "format": "mcq",
+   "prompt": "حكم من ترك الصلاة تكاسلًا مع اعتقاد وجوبها:",
+   "options": [
+    "يكفر ويستتاب",
+    "لا شيء عليه مع الإثم",
+    "يعزَّر حتى يصلي",
+    "يخرج من الإسلام إن تركها"
+   ],
+   "answer": "يعزَّر حتى يصلي",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "أما جاحدها فيكفر لأنه أنكر أمرًا ثابتًا في الدين وأهدر ركنًا من أركان الإسلام."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|5#5",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|5",
+   "format": "mcq",
+   "prompt": "من أنكر وجوب الصلاة فإنه:",
+   "options": [
+    "يعزَّر تعزيرًا بليغًا ولا يكفر",
+    "لا شيء عليه ما دام يصلي ويعتقد وجوبها",
+    "يعيد الشهادتين فقط",
+    "يكفر لأنه أنكر أمرًا ثابتًا في الدين"
+   ],
+   "answer": "يكفر لأنه أنكر أمرًا ثابتًا في الدين",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "الجحود غير الترك تكاسلًا، فلكل منهما حكمه."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|5#6",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|5",
+   "format": "mcq",
+   "prompt": "يبدأ وقت صلاة الصبح وينتهي عند:",
+   "options": [
+    "من الفجر الصادق إلى الشروق",
+    "من زوال الشمس إلى الغروب",
+    "من غياب الشفق إلى طلوع الفجر",
+    "من شروق الشمس إلى الظهر"
+   ],
+   "answer": "من الفجر الصادق إلى الشروق",
+   "generated": true,
+   "sourcePage": 49,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وغياب الشفق بداية وقت العشاء لا بداية وقت الصبح."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|5#7",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|5",
+   "format": "mcq",
+   "prompt": "يبدأ وقت صلاة الظهر:",
+   "options": [
+    "بشروق الشمس وارتفاعها قليلًا",
+    "بغياب الشفق الأحمر",
+    "بزوال الشمس عن وسط السماء",
+    "بطلوع الفجر الصادق"
+   ],
+   "answer": "بزوال الشمس عن وسط السماء",
+   "generated": true,
+   "sourcePage": 49,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "الزوال هو ميل الشمس عن كبد السماء."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|5#8",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|5",
+   "format": "mcq",
+   "prompt": "يبدأ وقت صلاة العصر عند الإمام أبي حنيفة:",
+   "options": [
+    "عند غروب الشمس وغيبوبتها",
+    "إذا كان ظل الشيء مثليه",
+    "عند غياب الشفق الأحمر",
+    "إذا كان ظل الشيء مثله"
+   ],
+   "answer": "إذا كان ظل الشيء مثليه",
+   "generated": true,
+   "sourcePage": 49,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وقال الصاحبان: إذا صار ظل كل شيء مثله، وهو قول الجمهور وعليه الفتوى."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|5#9",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|5",
+   "format": "mcq",
+   "prompt": "ينتهي وقت صلاة المغرب عند:",
+   "options": [
+    "غروب الشمس وغيبوبة الحمرة",
+    "طلوع الفجر الصادق",
+    "زوال الشمس عن وسط السماء",
+    "غياب الشفق"
+   ],
+   "answer": "غياب الشفق",
+   "generated": true,
+   "sourcePage": 49,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فوقت المغرب يبدأ بغروب الشمس وينتهي بغياب الشفق الأحمر."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|5#10",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|5",
+   "format": "mcq",
+   "prompt": "يبدأ وقت صلاة العشاء:",
+   "options": [
+    "بغروب الشمس",
+    "بطلوع الفجر",
+    "بمنتصف الليل",
+    "بغياب الشفق"
+   ],
+   "answer": "بغياب الشفق",
+   "generated": true,
+   "sourcePage": 49,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والشفق هو الحمرة التي تظهر في السماء بعد الغروب."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|5#11",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|5",
+   "format": "mcq",
+   "prompt": "يُستحب الإسفار بصلاة الفجر، ومعناه:",
+   "options": [
+    "تعجيلها في أول الوقت",
+    "تأخيرها قليلًا حتى يتبدد ظلام الليل",
+    "تأخيرها حتى شروق الشمس",
+    "تأخيرها حتى يتبدد ظلام الليل تمامًا قبل الشروق"
+   ],
+   "answer": "تأخيرها قليلًا حتى يتبدد ظلام الليل",
+   "generated": true,
+   "sourcePage": 49,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لقوله ﷺ: «أسفروا بالفجر فإنه أعظم للأجر»."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|5#12",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|5",
+   "format": "mcq",
+   "prompt": "يُستحب الإبراد بصلاة الظهر في الصيف، والمراد به:",
+   "options": [
+    "تقديمها قبل الزوال",
+    "تأخيرها إلى وقت العصر",
+    "تأخيرها حتى يبرد الحر",
+    "تعجيلها بعد الزوال مباشرة"
+   ],
+   "answer": "تأخيرها حتى يبرد الحر",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لقوله ﷺ: «أبردوا بالظهر فإن شدة الحر من فيح جهنم»."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|5#13",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|5",
+   "format": "mcq",
+   "prompt": "الأذان في الشرع هو:",
+   "options": [
+    "الإعلام بدخول الوقت بألفاظ",
+    "قراءة آيات من القرآن قبل الصلاة",
+    "مناداة الناس إلى المسجد في رمضان",
+    "الإعلام بالصلاة فقط عند القيام"
+   ],
+   "answer": "الإعلام بدخول الوقت بألفاظ",
+   "generated": true,
+   "sourcePage": 51,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وأما لغة فالأذان الإعلام."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|5#14",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|5",
+   "format": "mcq",
+   "prompt": "حكم الأذان للصلوات الخمس والجمعة:",
+   "options": [
+    "فرض عين على كل مكلف",
+    "سنة مؤكدة",
+    "مباح بلا كراهة",
+    "فرض كفاية على المسلمين"
+   ],
+   "answer": "سنة مؤكدة",
+   "generated": true,
+   "sourcePage": 51,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ولا يُسن لغير ذلك من الصلوات كالعيدين والوتر والتراويح والجنازة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|5#15",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|5",
+   "format": "mcq",
+   "prompt": "ما يختص به أذان الفجر عن غيره:",
+   "options": [
+    "زيادة «قد قامت الصلاة» مرتين بعد الفلاح",
+    "زيادة «الصلاة خير من النوم» مرتين",
+    "قوله ثلاث مرات بلا ترجيع",
+    "إسقاط الشهادتين من الأذان"
+   ],
+   "answer": "زيادة «الصلاة خير من النوم» مرتين",
+   "generated": true,
+   "sourcePage": 51,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وأما «قد قامت الصلاة» مرتين فمن زيادات الإقامة لا الأذان."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|5#16",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|5",
+   "format": "mcq",
+   "prompt": "من مستحبات الأذان أن يؤذن:",
+   "options": [
+    "بعد دخول الوقت في كل صلاة",
+    "على طهارة مستقبلًا القبلة",
+    "جالسًا في المسجد",
+    "على غير طهارة مستقبلًا القبلة"
+   ],
+   "answer": "على طهارة مستقبلًا القبلة",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ومن مستحباته أن يقيم على الصلاة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|5#17",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|5",
+   "format": "mcq",
+   "prompt": "شروط الصلاة قبل الدخول فيها تشمل:",
+   "options": [
+    "النية والإقامة والخشوع",
+    "دخول الوقت والطهارة من الحدث والخبث وستر العورة",
+    "الطهارة وستر العورة دون دخول الوقت",
+    "دخول الوقت والنية فقط"
+   ],
+   "answer": "دخول الوقت والطهارة من الحدث والخبث وستر العورة",
+   "generated": true,
+   "sourcePage": 54,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فلا تصح صلاة قبل دخول وقتها."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|5#18",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|5",
+   "format": "mcq",
+   "prompt": "حدّ العورة في الرجل في الصلاة:",
+   "options": [
+    "السوأتان فقط",
+    "ما بين السرة إلى الركبة والركبة من العورة",
+    "ما بين الصدر إلى الركبة",
+    "ما بين السرة إلى القدمين"
+   ],
+   "answer": "ما بين السرة إلى الركبة والركبة من العورة",
+   "generated": true,
+   "sourcePage": 54,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وحدّ عورة المرأة: بدنها كله ما عدا الوجه والكفين."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|5#19",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|5",
+   "format": "mcq",
+   "prompt": "عدد أركان الصلاة وأولها:",
+   "options": [
+    "سبعة، أولها القيام",
+    "ستة، أولها تكبيرة الإحرام",
+    "خمسة، أولها النية",
+    "ستة، أولها القراءة"
+   ],
+   "answer": "ستة، أولها تكبيرة الإحرام",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وسميت تحريمة لأنها تحرّم الأشياء المباحة قبل الصلاة كالكلام والأكل."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|6#1",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|6",
+   "format": "mcq",
+   "prompt": "تكبيرة الإحرام (قول «الله أكبر» عند الدخول في الصلاة) حكمها:",
+   "options": [
+    "مباحة بلا كراهة",
+    "سنة مؤكدة",
+    "ركن (فرض)",
+    "مستحبة لا ركن"
+   ],
+   "answer": "ركن (فرض)",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "تكبيرة الإحرام أول أركان الصلاة، بخلاف تكبيرات الانتقال فهي سنة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|6#2",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|6",
+   "format": "mcq",
+   "prompt": "من ترك ركنًا من أركان الصلاة:",
+   "options": [
+    "صحت صلاته وأثم",
+    "بطلت صلاته",
+    "صحت صلاته ولا شيء عليه",
+    "يسجد للسهو فقط"
+   ],
+   "answer": "بطلت صلاته",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "الركن لا يُجبر بسجود السهو، بخلاف الواجب عند الحنفية."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|6#3",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|6",
+   "format": "mcq",
+   "prompt": "من ترك واجبًا من واجبات الصلاة:",
+   "options": [
+    "يجب عليه الغسل والإعادة",
+    "بطلت صلاته وعليه الإعادة في كل حال",
+    "صحت صلاته ويأثم إن تركه عمدًا، ويجب عليه إعادة الصلاة ما دام الوقت باقيًا",
+    "صحت صلاته ولا إعادة عليه ولو تعمده"
+   ],
+   "answer": "صحت صلاته ويأثم إن تركه عمدًا، ويجب عليه إعادة الصلاة ما دام الوقت باقيًا",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "هذا الفرق بين الركن والواجب هو الذي يضبط حكم الترك في الصلاة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|6#4",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|6",
+   "format": "mcq",
+   "prompt": "رفع اليدين عند تكبيرة الإحرام يكون للرجل حذو الأذنين، وللمرأة:",
+   "options": [
+    "إلى أعلى الرأس",
+    "حذو الأذنين أيضًا",
+    "حذو الكتفين",
+    "إلى الصدر"
+   ],
+   "answer": "حذو الكتفين",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والحذو معناه المساواة، فيكون الرفع مساويًا للأذنين في حق الرجل وللكتفين في حق المرأة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|6#5",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|6",
+   "format": "mcq",
+   "prompt": "يضع المصلي يديه في الصلاة على الصفة الآتية:",
+   "options": [
+    "اليسرى على اليمنى على الصدر",
+    "اليمنى على اليسرى على الصدر",
+    "اليمنى على اليسرى تحت السرة",
+    "يسبل يديه بلا وضع"
+   ],
+   "answer": "اليمنى على اليسرى تحت السرة",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو المذكور في سنن الصلاة وفي التطبيق العملي لها."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|6#6",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|6",
+   "format": "mcq",
+   "prompt": "تكبيرات الانتقال بين أركان الصلاة حكمها:",
+   "options": [
+    "سنة",
+    "مباح",
+    "فرض",
+    "واجب"
+   ],
+   "answer": "سنة",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "عدّها الكتاب في سنن الصلاة، وتكبيرة الإحرام ركن لا سنة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|6#7",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|6",
+   "format": "mcq",
+   "prompt": "الصلاة على النبي ﷺ في التشهد الأخير حكمها:",
+   "options": [
+    "واجب",
+    "سنة",
+    "فرض",
+    "مباح"
+   ],
+   "answer": "سنة",
+   "generated": true,
+   "sourcePage": 56,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والدعاء بعدها في التشهد الأخير سنة أيضًا."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|6#8",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|6",
+   "format": "mcq",
+   "prompt": "دعاء الاستفتاح الذي ذكره الكتاب بعد تكبيرة الإحرام هو:",
+   "options": [
+    "سبحان ربي العظيم",
+    "سبحانك اللهم وبحمدك وتبارك اسمك",
+    "ربنا لك الحمد",
+    "اللهم صل على سيدنا محمد وآله وسلم"
+   ],
+   "answer": "سبحانك اللهم وبحمدك وتبارك اسمك",
+   "generated": true,
+   "sourcePage": 57,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "يقال بعد وضع اليدين وقبل القراءة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|6#9",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|6",
+   "format": "mcq",
+   "prompt": "الاستعاذة والبسملة قبل القراءة في الصلاة:",
+   "options": [
+    "تكون جهرًا في الصلاة الجهرية دون السرية",
+    "تكون جهرًا في كل صلاة",
+    "لا تقال في الصلاة",
+    "تكون سرًّا حتى ولو كانت الصلاة جهرية"
+   ],
+   "answer": "تكون سرًّا حتى ولو كانت الصلاة جهرية",
+   "generated": true,
+   "sourcePage": 57,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والجهر إنما يكون في القراءة، لا في الاستعاذة والبسملة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|6#10",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|6",
+   "format": "mcq",
+   "prompt": "بعد قراءة الفاتحة يقرأ المصلي:",
+   "options": [
+    "سورة معها أو ثلاث آيات",
+    "الفاتحة مرة أخرى",
+    "آية واحدة فقط",
+    "لا يقرأ شيئًا بعد الفاتحة أصلًا"
+   ],
+   "answer": "سورة معها أو ثلاث آيات",
+   "generated": true,
+   "sourcePage": 57,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهذا في الركعتين الأوليين من الفرض وفي النفل."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|6#11",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|6",
+   "format": "mcq",
+   "prompt": "قول «آمين» بعد قراءة الإمام ﴿ولا الضالين﴾:",
+   "options": [
+    "يقولها الإمام فقط",
+    "لا تقال في الصلاة أصلًا",
+    "يقولها الإمام والمأموم",
+    "يقولها المأموم فقط"
+   ],
+   "answer": "يقولها الإمام والمأموم",
+   "generated": true,
+   "sourcePage": 57,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ومن يصلي منفردًا يجمع بينها فيقولها هو."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|6#12",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|6",
+   "format": "mcq",
+   "prompt": "التشهد الأول في الصلاة:",
+   "options": [
+    "يزيد فيه الصلاة على النبي ﷺ",
+    "لا يزيد فيه المصلي على التشهد",
+    "يسقط في الصلاة الرباعية",
+    "يزيد فيه الدعاء بعد الصلاة على النبي"
+   ],
+   "answer": "لا يزيد فيه المصلي على التشهد",
+   "generated": true,
+   "sourcePage": 58,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والزيادة بالصلاة على النبي ﷺ تكون في التشهد الأخير."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|6#13",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|6",
+   "format": "mcq",
+   "prompt": "موضع الجهر بالقراءة في الصلوات الخمس:",
+   "options": [
+    "الظهر والعصر والمغرب والعشاء كلها",
+    "الصلوات الخمس كلها جهرية",
+    "ركعتا الفجر وأولتا المغرب والعشاء",
+    "ركعتا الفجر والظهر معًا"
+   ],
+   "answer": "ركعتا الفجر وأولتا المغرب والعشاء",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويجهر أيضًا في الجمعة والعيدين والتراويح والوتر في رمضان."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|6#14",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|6",
+   "format": "mcq",
+   "prompt": "المصلي المنفرد في القراءة:",
+   "options": [
+    "لا يقرأ شيئًا في صلاته",
+    "يجب عليه الجهر دائمًا في كل صلاة",
+    "يجب عليه الإسرار دائمًا",
+    "مخير بين الجهر والإسرار"
+   ],
+   "answer": "مخير بين الجهر والإسرار",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأنه ليس خلفه من يسمعه."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|6#15",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|6",
+   "format": "mcq",
+   "prompt": "حكم الوتر عند الإمام أبي حنيفة وعند الصاحبين على الترتيب:",
+   "options": [
+    "فرض عند أبي حنيفة، سنة عند الصاحبين",
+    "سنة عند أبي حنيفة، فرض عند الصاحبين",
+    "سنة مؤكدة عند أبي حنيفة، وواجب عند الصاحبين",
+    "واجب عند أبي حنيفة، سنة مؤكدة عند الصاحبين"
+   ],
+   "answer": "واجب عند أبي حنيفة، سنة مؤكدة عند الصاحبين",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وكيفيته ثلاث ركعات لا يفصل بينهن بسلام كصلاة المغرب."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|6#16",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|6",
+   "format": "mcq",
+   "prompt": "أقل عدد تنعقد به صلاة الجماعة:",
+   "options": [
+    "أربعون رجلًا",
+    "اثنا عشر رجلًا",
+    "ثلاثة رجال سوى الإمام",
+    "اثنان: إمام وواحد معه"
+   ],
+   "answer": "اثنان: إمام وواحد معه",
+   "generated": true,
+   "sourcePage": 63,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "سواء كانت في المسجد أو في البيت."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|6#17",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|6",
+   "format": "mcq",
+   "prompt": "إذا صلى مع الإمام رجل واحد فإنه يقف:",
+   "options": [
+    "أمامه",
+    "خلفه مباشرة",
+    "عن يساره محاذيًا له",
+    "عن يمينه محاذيًا له"
+   ],
+   "answer": "عن يمينه محاذيًا له",
+   "generated": true,
+   "sourcePage": 64,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فإن كانا اثنين تقدم الإمام عليهما، وأكثر من اثنين تقدم عليهم اتفاقًا."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|7#1",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|7",
+   "format": "mcq",
+   "prompt": "العبث بالجسد أو الثوب في الصلاة، كتسوية الشعر أو تشمير الثياب، حكمه:",
+   "options": [
+    "واجب تركه على الفور وإعادة الصلاة",
+    "مكروه",
+    "مبطل للصلاة",
+    "مباح بلا كراهة"
+   ],
+   "answer": "مكروه",
+   "generated": true,
+   "sourcePage": 65,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأنه عمل لا فائدة فيه، والمراد به هنا ما ليس من أفعال الصلاة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|7#2",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|7",
+   "format": "mcq",
+   "prompt": "فرقعة الأصابع أثناء الصلاة حكمها:",
+   "options": [
+    "سنة",
+    "مكروهة",
+    "مباحة",
+    "مبطلة للصلاة"
+   ],
+   "answer": "مكروهة",
+   "generated": true,
+   "sourcePage": 65,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "عدّها الكتاب في المكروهات التي تُخلّ بالخشوع."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|7#3",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|7",
+   "format": "mcq",
+   "prompt": "وضع المصلي يده على وسطه أثناء الصلاة حكمه:",
+   "options": [
+    "مباح",
+    "واجب تركه مع إعادة الصلاة",
+    "سنة",
+    "مكروه"
+   ],
+   "answer": "مكروه",
+   "generated": true,
+   "sourcePage": 65,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو من المكروهات لا من المبطلات."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|7#4",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|7",
+   "format": "mcq",
+   "prompt": "الالتفات أثناء الصلاة حكمه:",
+   "options": [
+    "مبطل للصلاة",
+    "مباح",
+    "مكروه",
+    "سنة"
+   ],
+   "answer": "مكروه",
+   "generated": true,
+   "sourcePage": 65,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأنه يخل بالخشوع، والخشوع جوهر الصلاة وأساسها."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|7#5",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|7",
+   "format": "mcq",
+   "prompt": "الحكمة التي ذكرها الكتاب في النهي عن مكروهات الصلاة:",
+   "options": [
+    "أنها تزيد في ثواب الصلاة وتقربه إلى الله",
+    "أنها توجب الوضوء",
+    "أنها تؤدي إلى خلل في الخشوع",
+    "أنها تمنع القراءة"
+   ],
+   "answer": "أنها تؤدي إلى خلل في الخشوع",
+   "generated": true,
+   "sourcePage": 65,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالمقصود تنقية الصلاة مما يشغل القلب عن الله."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|7#6",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|7",
+   "format": "mcq",
+   "prompt": "من سبقه الحدث في أثناء الصلاة فإنه:",
+   "options": [
+    "يقطع الصلاة فيتوضأ ثم يبني على ما مضى",
+    "يتيمم ويكمل صلاته",
+    "يقطع الصلاة ولا يعيدها",
+    "يكمل صلاته ولو كان محدثًا ولا شيء عليه"
+   ],
+   "answer": "يقطع الصلاة فيتوضأ ثم يبني على ما مضى",
+   "generated": true,
+   "sourcePage": 65,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "بشرط ألا يطول تأخره عن الصلاة ولا يتكلم."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|7#7",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|7",
+   "format": "mcq",
+   "prompt": "إذا سبق الحدث الإمامَ في الصلاة فإنه:",
+   "options": [
+    "يكمل ولو كان محدثًا",
+    "يستخلف أحد المأمومين مكانه",
+    "يعيد الصلاة من أولها ولا يستخلف",
+    "يقطع الصلاة ويخرج من المسجد"
+   ],
+   "answer": "يستخلف أحد المأمومين مكانه",
+   "generated": true,
+   "sourcePage": 65,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو ما يسمى الاستخلاف، حتى لا تتعطل صلاة الجماعة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|7#8",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|7",
+   "format": "mcq",
+   "prompt": "إذا طال تأخر من سبقه الحدث أو تكلم قبل أن يكمل صلاته:",
+   "options": [
+    "أكمل صلاته ولا شيء عليه",
+    "يعيد الوضوء فقط",
+    "أعاد الصلاة من أولها",
+    "يسجد للسهو"
+   ],
+   "answer": "أعاد الصلاة من أولها",
+   "generated": true,
+   "sourcePage": 65,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأن الكلام وطول الفصل يقطعان الموالاة بين أجزاء الصلاة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|7#9",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|7",
+   "format": "mcq",
+   "prompt": "من مبطلات الصلاة:",
+   "options": [
+    "ترك السنة وترك الواجب",
+    "رد السلام والأكل والشرب والكلام",
+    "الالتفات وفرقعة الأصابع",
+    "وضع اليد على الوسط"
+   ],
+   "answer": "رد السلام والأكل والشرب والكلام",
+   "generated": true,
+   "sourcePage": 66,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "المكروهات تُنقص الثواب، والمبطلات تُذهب الصلاة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|7#10",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|7",
+   "format": "mcq",
+   "prompt": "إذا رأى المتيمم الماء في أثناء صلاته فإن صلاته:",
+   "options": [
+    "تبطل",
+    "تصح ويلزمه التيمم مرة أخرى",
+    "تصح وله أن يكمل",
+    "تصح لكنه يعيدها ندبًا"
+   ],
+   "answer": "تبطل",
+   "generated": true,
+   "sourcePage": 66,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأن التيمم يرتفع بوجود الماء، فبطلت الطهارة وبطلت الصلاة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|7#11",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|7",
+   "format": "mcq",
+   "prompt": "انقضاء مدة المسح على الخفين في أثناء الصلاة:",
+   "options": [
+    "يوجب إعادة الوضوء فقط مع إتمام الصلاة",
+    "يوجب سجود السهو",
+    "لا يؤثر في الصلاة",
+    "يبطل الصلاة"
+   ],
+   "answer": "يبطل الصلاة",
+   "generated": true,
+   "sourcePage": 66,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأن الطهارة انتقضت بانقضاء المدة، فهو من مبطلات الصلاة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|7#12",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|7",
+   "format": "mcq",
+   "prompt": "حكم قضاء الصلوات الفائتة:",
+   "options": [
+    "لا قضاء فيها بحال",
+    "يجب على من فاتته أن يقضيها",
+    "مستحب إن كان قادرًا",
+    "سنة مؤكدة في حق من فاتته"
+   ],
+   "answer": "يجب على من فاتته أن يقضيها",
+   "generated": true,
+   "sourcePage": 66,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويقدّم الفائتة على الصلاة الحاضرة في الأصل."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|7#13",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|7",
+   "format": "mcq",
+   "prompt": "الترتيب في قضاء الفوائت:",
+   "options": [
+    "غير واجب أصلًا",
+    "واجب في الفوائت القليلة فقط بلا استثناء",
+    "سنة في كل حال",
+    "واجب إلا في حالات استثناها الكتاب"
+   ],
+   "answer": "واجب إلا في حالات استثناها الكتاب",
+   "generated": true,
+   "sourcePage": 66,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالترتيب واجب، وتُستثنى منه حالات رفعًا للحرج."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|7#14",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|7",
+   "format": "mcq",
+   "prompt": "من الحالات التي لا يجب فيها الترتيب بين الفائتة والحاضرة:",
+   "options": [
+    "أن تكون الفائتة صلاة فجر",
+    "أن تكون الحاضرة صلاة جمعة",
+    "أن تزيد الفوائت على ست صلوات",
+    "أن يكون مسافرًا في سفره"
+   ],
+   "answer": "أن تزيد الفوائت على ست صلوات",
+   "generated": true,
+   "sourcePage": 66,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأن إيجاب الترتيب في هذه الحال حرج ومشقة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|7#15",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|7",
+   "format": "mcq",
+   "prompt": "إذا ضاق وقت الصلاة الحاضرة وخاف إن صلى الفائتة أن يفوت وقت الحاضرة فإنه:",
+   "options": [
+    "يصلي الفائتة ويفوت الحاضرة",
+    "يقدم الفائتة دائمًا",
+    "يترك الحاضرة",
+    "يقدم الحاضرة ثم يقضي الفائتة"
+   ],
+   "answer": "يقدم الحاضرة ثم يقضي الفائتة",
+   "generated": true,
+   "sourcePage": 66,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "من الحالات الثلاث التي يسقط فيها الترتيب."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|7#16",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|7",
+   "format": "mcq",
+   "prompt": "الأوقات التي تكره فيها الصلاة:",
+   "options": [
+    "بين الظهر والعصر",
+    "بعد صلاة الفجر وبعد صلاة العصر فقط",
+    "في الليل كله",
+    "عند الطلوع والقيام والغروب"
+   ],
+   "answer": "عند الطلوع والقيام والغروب",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "الطلوع حتى تبيض الشمس، والقيام قبل الزوال، والغروب حتى تغيب."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|7#17",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|7",
+   "format": "mcq",
+   "prompt": "عدد ركعات السنن الرواتب المؤكدة في اليوم والليلة:",
+   "options": [
+    "اثنتا عشرة ركعة",
+    "أربع عشرة ركعة",
+    "ثماني ركعات",
+    "عشر ركعات"
+   ],
+   "answer": "اثنتا عشرة ركعة",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "من ثابر عليها بنى الله له بيتًا في الجنة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|7#18",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|7",
+   "format": "mcq",
+   "prompt": "السنة الراتبة قبل صلاة الظهر:",
+   "options": [
+    "أربع ركعات بتسليمتين",
+    "ست ركعات بتسليمة واحدة",
+    "أربع ركعات بتسليمة واحدة",
+    "ركعتان بتسليمة واحدة"
+   ],
+   "answer": "أربع ركعات بتسليمة واحدة",
+   "generated": true,
+   "sourcePage": 71,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وكذلك الرواتب: ركعتان قبل الصبح، وركعتان بعد الظهر والمغرب والعشاء."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|7#19",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|7",
+   "format": "mcq",
+   "prompt": "حكم سجود السهو:",
+   "options": [
+    "واجب في النقص في السنن فقط",
+    "واجب في الزيادة والنقص في الواجبات",
+    "مباح لا يترتب عليه شيء",
+    "سنة في كل حال من أحوال الصلاة"
+   ],
+   "answer": "واجب في الزيادة والنقص في الواجبات",
+   "generated": true,
+   "sourcePage": 72,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فإن نقص ركنًا أعاده ثم سجد للسهو."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|8#1",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|8",
+   "format": "mcq",
+   "prompt": "المريض إذا عجز عن القيام في الصلاة فإنه:",
+   "options": [
+    "يصلي مضطجعًا من أول الأمر",
+    "يؤخر الصلاة إلى آخر الوقت",
+    "يترك الصلاة حتى يشفى",
+    "يصلي قاعدًا كيفما تيسر له"
+   ],
+   "answer": "يصلي قاعدًا كيفما تيسر له",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فإن استطاع القيام صلى قائمًا، وإن عجز صلى قاعدًا."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|8#2",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|8",
+   "format": "mcq",
+   "prompt": "إذا لم يستطع المريض الركوع والسجود فإنه:",
+   "options": [
+    "يؤخر الصلاة",
+    "يومئ برأسه",
+    "يسقط عنه الركوع والسجود بلا بدل",
+    "يصلي بلا ركوع ولا سجود ولا إيماء"
+   ],
+   "answer": "يومئ برأسه",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "الإيماء إشارة بالرأس يقوم بها مقام الركوع والسجود."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|8#3",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|8",
+   "format": "mcq",
+   "prompt": "يكون إيماء المريض بالسجود:",
+   "options": [
+    "أخفض من إيمائه بالركوع",
+    "مساويًا لإيمائه بالركوع",
+    "بلا انحناء أصلًا",
+    "أعلى من إيمائه بالركوع"
+   ],
+   "answer": "أخفض من إيمائه بالركوع",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأنه لا بد من فرق بين الركوع والسجود في الإيماء."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|8#4",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|8",
+   "format": "mcq",
+   "prompt": "حكم أن يسجد المريض على شيء يرفعه إلى وجهه:",
+   "options": [
+    "مستحب",
+    "لا يجوز، نهى عنه النبي ﷺ",
+    "جائز إن كان عاجزًا عن غيره",
+    "واجب إن قدر عليه"
+   ],
+   "answer": "لا يجوز، نهى عنه النبي ﷺ",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالسجود عبادة لا تُؤدى برفع شيء إلى الوجه."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|8#5",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|8",
+   "format": "mcq",
+   "prompt": "إذا لم يستطع المريض القعود في الصلاة فإنه:",
+   "options": [
+    "ينام على ظهره ورجلاه للقبلة",
+    "يجلس مستندًا إلى شيء دائمًا ولو عجز",
+    "يصلي على جنبه ولا يومئ",
+    "يترك الصلاة حتى يشفى"
+   ],
+   "answer": "ينام على ظهره ورجلاه للقبلة",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فلا تسقط الصلاة ما دام العقل حاضرًا."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|8#6",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|8",
+   "format": "mcq",
+   "prompt": "إذا لم يستطع المريض الإيماء برأسه فإنه:",
+   "options": [
+    "يومئ بعينيه",
+    "يومئ بقلبه",
+    "يومئ بحاجبيه إن قدر",
+    "يؤخرها حتى يتمكن"
+   ],
+   "answer": "يؤخرها حتى يتمكن",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ولا عبرة بالإيماء بالعينين ولا بالقلب ولا بالحاجبين."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|8#7",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|8",
+   "format": "mcq",
+   "prompt": "الأصل في صلاة المريض أن التيسير يكون في:",
+   "options": [
+    "وقت الصلاة",
+    "أصل وجوب الصلاة على المكلف",
+    "هيئة الصلاة لا في وجوبها",
+    "عدد الصلوات"
+   ],
+   "answer": "هيئة الصلاة لا في وجوبها",
+   "generated": true,
+   "sourcePage": 74,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالصلاة لا تسقط عن المريض، وإنما تتغير هيئتها بقدر عجزه."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|8#8",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|8",
+   "format": "mcq",
+   "prompt": "عدد مواضع سجود التلاوة في القرآن:",
+   "options": [
+    "أربعة عشر موضعًا",
+    "عشرة مواضع",
+    "خمسة عشر موضعًا",
+    "اثنا عشر موضعًا"
+   ],
+   "answer": "أربعة عشر موضعًا",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "أربعة في النصف الأول وعشرة في النصف الثاني."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|8#9",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|8",
+   "format": "mcq",
+   "prompt": "حكم سجود التلاوة:",
+   "options": [
+    "واجب على القارئ والسامع",
+    "سنة في كل قراءة",
+    "مباح بلا كراهة",
+    "مستحب عند قراءة آية السجدة"
+   ],
+   "answer": "واجب على القارئ والسامع",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فيلزم القارئ والسامع على السواء."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|8#10",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|8",
+   "format": "mcq",
+   "prompt": "إذا تلا الإمام آية سجدة في صلاة الجماعة فإن:",
+   "options": [
+    "لا سجود في صلاة الجماعة أصلًا",
+    "الإمام يسجد والمأموم يسجد معه",
+    "الإمام يسجد وحده",
+    "المأموم يسجد وحده"
+   ],
+   "answer": "الإمام يسجد والمأموم يسجد معه",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأن المأموم التزم متابعة الإمام."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|8#11",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|8",
+   "format": "mcq",
+   "prompt": "من كرر تلاوة آية سجدة في مجلس واحد فإنه:",
+   "options": [
+    "تجزئه سجدة واحدة",
+    "يسجد لكل مرة",
+    "يسجد سجدتين لكل مرة",
+    "لا يسجد أصلًا"
+   ],
+   "answer": "تجزئه سجدة واحدة",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأن السجود يتعلق بالآية لا بتكرار قراءتها في المجلس."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|8#12",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|8",
+   "format": "mcq",
+   "prompt": "كيفية سجود التلاوة:",
+   "options": [
+    "يكبر ويرفع يديه ثم يسلم تسليمتين",
+    "يصلي ركعتين ثم يسلم",
+    "يتشهد ويسلم",
+    "يكبر دون رفع اليدين ويسجد"
+   ],
+   "answer": "يكبر دون رفع اليدين ويسجد",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويقول في سجوده ما يقول في سجود الصلاة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|8#13",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|8",
+   "format": "mcq",
+   "prompt": "السفر الذي تتغير به الأحكام الفقهية عند الحنفية هو ما يبعد عن مكان الإقامة:",
+   "options": [
+    "نحو ٥٠٠ كيلومتر",
+    "نحو ٤٠ كيلومترًا",
+    "ثلاثة أيام وليالٍ، نحو ١٢٠ كم",
+    "مسيرة يوم وليلة، نحو ٨٠ كم"
+   ],
+   "answer": "ثلاثة أيام وليالٍ، نحو ١٢٠ كم",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وحددها جمهور الفقهاء بما يساوي ٨٠ كيلومترًا تقريبًا."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|8#14",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|8",
+   "format": "mcq",
+   "prompt": "يصلي المسافر الصلاة الرباعية:",
+   "options": [
+    "ركعة واحدة",
+    "ثلاثًا",
+    "أربعًا كالمقيم",
+    "ركعتين"
+   ],
+   "answer": "ركعتين",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "القصر من أحكام السفر التي تتغير بها الأحكام الفقهية."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|8#15",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|8",
+   "format": "mcq",
+   "prompt": "حدد جمهور الفقهاء مسافة السفر بما يساوي الآن:",
+   "options": [
+    "٨٠ كيلومترًا تقريبًا",
+    "٤٠ كيلومترًا تقريبًا",
+    "١٢٠ كيلومترًا تقريبًا",
+    "٢٠٠ كيلومتر تقريبًا"
+   ],
+   "answer": "٨٠ كيلومترًا تقريبًا",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "بينما حددها الحنفية بمسيرة ثلاثة أيام، وهي ١٢٠ كم تقريبًا."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|8#16",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|8",
+   "format": "mcq",
+   "prompt": "من خرج مسافرًا إلى بلد بعيدة للعمل ونوى الإقامة بها أكثر من خمسة عشر يومًا:",
+   "options": [
+    "يقصر أسبوعًا ثم يتم",
+    "يتم الصلاة",
+    "يجمع بلا قصر",
+    "يقصر الصلاة"
+   ],
+   "answer": "يتم الصلاة",
+   "generated": true,
+   "sourcePage": 79,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "أما من يترقب السفر كل يوم ولا ينوي إقامة خمسة عشر يومًا فيقصر."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|9#1",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|9",
+   "format": "mcq",
+   "prompt": "سُمي يوم الجمعة بهذا الاسم:",
+   "options": [
+    "لأنه آخر أيام الأسبوع",
+    "لأنه يوم الراحة",
+    "لأن الصلاة فيه سرية",
+    "لاجتماع الناس فيه"
+   ],
+   "answer": "لاجتماع الناس فيه",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والجمعة اسم للصلاة نفسها أيضًا، ومنه شرط الجماعة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|9#2",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|9",
+   "format": "mcq",
+   "prompt": "من شروط صحة إقامة صلاة الجمعة:",
+   "options": [
+    "أن تقام في بلد كبير",
+    "أن يكون عدد المصلين مئة على الأقل",
+    "أن تقام في مسجد واحد في العالم",
+    "أن تقام بعد العصر"
+   ],
+   "answer": "أن تقام في بلد كبير",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو شرط أول من شروط صحة إقامة الجمعة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|9#3",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|9",
+   "format": "mcq",
+   "prompt": "من شروط صحة إقامة الجمعة:",
+   "options": [
+    "أن تقام بأي مسلم ولو بلا إذن",
+    "أن تقام بالسلطان أو نائبه",
+    "أن يقيمها من يحفظ القرآن كله",
+    "أن تقام بإمام من أهل البلد فقط"
+   ],
+   "answer": "أن تقام بالسلطان أو نائبه",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "حتى لا تتعدد الجمع في مكان واحد بلا تنظيم."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|9#4",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|9",
+   "format": "mcq",
+   "prompt": "وقت صلاة الجمعة:",
+   "options": [
+    "تصح قبل الزوال",
+    "تصح بعد العصر",
+    "لا تصح إلا في وقت الظهر",
+    "تصح في أي وقت من النهار"
+   ],
+   "answer": "لا تصح إلا في وقت الظهر",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فلو خرج الوقت والإمام يخطب صلى بالناس الظهر."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|9#5",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|9",
+   "format": "mcq",
+   "prompt": "أقل عدد تنعقد به الجمعة عند الإمام أبي حنيفة:",
+   "options": [
+    "أربعة رجال سوى الإمام",
+    "اثنان سوى الإمام",
+    "عشرة رجال سوى الإمام",
+    "ثلاثة رجال سوى الإمام"
+   ],
+   "answer": "ثلاثة رجال سوى الإمام",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وقال الصاحبان: اثنان سوى الإمام، وهو قول الجمهور."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|9#6",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|9",
+   "format": "mcq",
+   "prompt": "موضع الخطبة بالنسبة لصلاة الجمعة:",
+   "options": [
+    "بعد الصلاة",
+    "لا خطبة في الجمعة",
+    "بعد الركعة الأولى",
+    "قبل الصلاة"
+   ],
+   "answer": "قبل الصلاة",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالخطبة شرط من شروط صحة الجمعة، وتُشترط قبلها."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|9#7",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|9",
+   "format": "mcq",
+   "prompt": "من سنن الخطبة:",
+   "options": [
+    "الفصل بين الخطبتين بقعدة",
+    "ترك استقبال الناس",
+    "تطويل الخطبة",
+    "الخطبة جالسًا"
+   ],
+   "answer": "الفصل بين الخطبتين بقعدة",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ومن سننها أيضًا عدم التطويل والخطبة قائمًا واستقبال الناس."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|9#8",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|9",
+   "format": "mcq",
+   "prompt": "القراءة في ركعتي صلاة الجمعة:",
+   "options": [
+    "جهرية، ويجب فيها قراءة سورة الجمعة",
+    "جهرية، ويجب فيها قراءة سورة الأعلى",
+    "سرية، وليس فيها سورة بعينها",
+    "جهرية، وليس فيها سورة بعينها"
+   ],
+   "answer": "جهرية، وليس فيها سورة بعينها",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "يهر الإمام بالقراءة في ركعتي الجمعة، وليس فيها سورة بعينها، ويُسرع فيها الإمام."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|9#9",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|9",
+   "format": "mcq",
+   "prompt": "الجماعة شرط في صحة الجمعة، والفرق بين الجمعة والظهر أن الظهر:",
+   "options": [
+    "لا يصح في المسجد",
+    "لا يصح في وقت الجمعة",
+    "تصح منفردًا ولا تشترط له الجماعة",
+    "تشترط له الجماعة كالجمعة في كل حال"
+   ],
+   "answer": "تصح منفردًا ولا تشترط له الجماعة",
+   "generated": true,
+   "sourcePage": 82,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فشرط الجماعة من خصائص الجمعة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|9#10",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|9",
+   "format": "mcq",
+   "prompt": "من الذين لا تجب عليهم صلاة الجمعة:",
+   "options": [
+    "من كان قريبًا من المسجد",
+    "المسافر والمرأة والمريض",
+    "من كان غنيًّا",
+    "الرجل الصحيح المقيم"
+   ],
+   "answer": "المسافر والمرأة والمريض",
+   "generated": true,
+   "sourcePage": 83,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "رفعًا للحرج عنهم، ولو حضروا وصلوا مع الناس أجزأهم."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|9#11",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|9",
+   "format": "mcq",
+   "prompt": "إذا حضر من لا تجب عليه الجمعة وصلى مع الناس:",
+   "options": [
+    "وجبت عليه الإعادة ظهرًا",
+    "لم تصح منه",
+    "صلى الظهر بعدها",
+    "أجزأته عن الظهر"
+   ],
+   "answer": "أجزأته عن الظهر",
+   "generated": true,
+   "sourcePage": 83,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالسقوط عنهم رخصة لا منع من الأداء."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|9#12",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|9",
+   "format": "mcq",
+   "prompt": "الحكمة في إسقاط الجمعة عن المرأة:",
+   "options": [
+    "انشغالها بأمور بيتها",
+    "نقص في أهليتها للصلاة",
+    "أنها لا تصلي الجمعة أصلًا",
+    "عدم صحة صلاتها في المسجد"
+   ],
+   "answer": "انشغالها بأمور بيتها",
+   "generated": true,
+   "sourcePage": 83,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ومن رحمة الشرع رفع الحرج عنها مع صحة أدائها إن حضرت."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|9#13",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|9",
+   "format": "mcq",
+   "prompt": "من أدرك الإمام في صلاة الجمعة وهو يصلي:",
+   "options": [
+    "صلى معه ما أدرك وبنى عليه",
+    "انتظر الجمعة القادمة",
+    "لا تصح له الجمعة",
+    "صلى الظهر أربعًا"
+   ],
+   "answer": "صلى معه ما أدرك وبنى عليه",
+   "generated": true,
+   "sourcePage": 83,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالمدار على إدراك الجماعة مع الإمام."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|9#14",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|9",
+   "format": "mcq",
+   "prompt": "إذا صعد الإمام المنبر يوم الجمعة فإن الناس:",
+   "options": [
+    "يخرجون من المسجد",
+    "يتركون الصلاة والكلام حتى يفرغ الإمام",
+    "يصلون النوافل حتى تبدأ الخطبة",
+    "يتكلمون في أمور الدنيا"
+   ],
+   "answer": "يتركون الصلاة والكلام حتى يفرغ الإمام",
+   "generated": true,
+   "sourcePage": 83,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأن الاستماع للخطبة من تمام الجمعة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|9#15",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|9",
+   "format": "mcq",
+   "prompt": "إذا أُذِّن لصلاة الجمعة فإن البيع والشراء:",
+   "options": [
+    "يبقى مباحًا",
+    "يُترك، وكل ما يشغل عن الصلاة",
+    "يجب تركه بعد الخطبة فقط",
+    "يبقى مباحًا لمن كان داخل المسجد"
+   ],
+   "answer": "يُترك، وكل ما يشغل عن الصلاة",
+   "generated": true,
+   "sourcePage": 83,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لقوله تعالى: ﴿فاسعوا إلى ذكر الله وذروا البيع﴾."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|9#16",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|9",
+   "format": "mcq",
+   "prompt": "حكم صلاة العيدين عند الحنفية على الأصح:",
+   "options": [
+    "واجبة",
+    "فرض كفاية",
+    "مباحة",
+    "سنة مؤكدة"
+   ],
+   "answer": "واجبة",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وقيل: سنة مؤكدة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|9#17",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|9",
+   "format": "mcq",
+   "prompt": "يستحب في يوم عيد الفطر أن يأكل قبل الخروج إلى المصلى، وفي عيد الأضحى:",
+   "options": [
+    "يؤخر الأكل إلى بعد الصلاة",
+    "يأكل قبل الخروج كالفطر",
+    "يأكل بعد الخطبة وبعد الذبح فقط",
+    "لا يأكل يومه كله"
+   ],
+   "answer": "يؤخر الأكل إلى بعد الصلاة",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ومن سنن العيد الاغتسال والتطيب وحسن الثياب والسواك."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|9#18",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|9",
+   "format": "mcq",
+   "prompt": "يكبر الإمام في الركعة الأولى من صلاة العيد بعد تكبيرة الإحرام ودعاء الاستفتاح:",
+   "options": [
+    "سبع تكبيرات",
+    "خمس تكبيرات",
+    "تكبيرة واحدة",
+    "ثلاث تكبيرات"
+   ],
+   "answer": "ثلاث تكبيرات",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويستحب أن يسكت بين كل تكبيرتين مقدار ثلاث تسبيحات."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|10#1",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|10",
+   "format": "mcq",
+   "prompt": "لفظ «الجَنازة» بفتح الجيم وبكسرها على الترتيب:",
+   "options": [
+    "اسم للميت، واسم للنعش",
+    "اسم للنعش، واسم للميت",
+    "اسم للصلاة، واسم للغسل",
+    "اسم للقبر، واسم للميت"
+   ],
+   "answer": "اسم للميت، واسم للنعش",
+   "generated": true,
+   "sourcePage": 94,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "الجنائز جمع جنازة، والفرق بين الفتح والكسر في معناها."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|10#2",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|10",
+   "format": "mcq",
+   "prompt": "يلقن المحتضر الشهادتين:",
+   "options": [
+    "ثلاث مرات متتابعة",
+    "بعد الوفاة فقط",
+    "مرة واحدة تكفيه",
+    "لا يلقن أصلًا"
+   ],
+   "answer": "مرة واحدة تكفيه",
+   "generated": true,
+   "sourcePage": 94,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "الغرض أن يكون آخر كلامه الشهادتين."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|10#3",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|10",
+   "format": "mcq",
+   "prompt": "إذا حضرت الوفاة يُوجَّه وجه المحتضر:",
+   "options": [
+    "إلى القبلة على شقه الأيمن",
+    "إلى الأرض على وجهه",
+    "إلى السماء على ظهره",
+    "إلى الشمال على شقه الأيسر"
+   ],
+   "answer": "إلى القبلة على شقه الأيمن",
+   "generated": true,
+   "sourcePage": 94,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويُلقَّن الشهادتين عند ذلك."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|10#4",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|10",
+   "format": "mcq",
+   "prompt": "من الذي يُستحب أن يتولى تغميض عيني الميت وشد فكيه؟",
+   "options": [
+    "أقربهم قرابة وإن لم يكن رفيقًا",
+    "أرفق أهله به",
+    "أي شخص من المارة",
+    "القاضي أو الإمام"
+   ],
+   "answer": "أرفق أهله به",
+   "generated": true,
+   "sourcePage": 94,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لما في ذلك من الرفق بالميت وحسن الهيئة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|10#5",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|10",
+   "format": "mcq",
+   "prompt": "يُغمَّض الميت عند الوفاة لأن ذلك:",
+   "options": [
+    "تحسين لهيئته",
+    "واجب عليه",
+    "سبب في غفران ذنوبه",
+    "شرط في صحة الصلاة عليه"
+   ],
+   "answer": "تحسين لهيئته",
+   "generated": true,
+   "sourcePage": 94,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويُشد فكاه ويُربط رأسه، ويُدعى له عند ذلك."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|10#6",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|10",
+   "format": "mcq",
+   "prompt": "يُستحب لأهل الميت أن يبادروا إلى قضاء دينه أو إبرائه منه لأن:",
+   "options": [
+    "الورثة لا يرثون قبل قضاء الدين كله",
+    "الدين يمنع الصلاة عليه",
+    "نفس الميت معلقة بدينه حتى يُقضى عنه",
+    "الدين يمنع الدفن"
+   ],
+   "answer": "نفس الميت معلقة بدينه حتى يُقضى عنه",
+   "generated": true,
+   "sourcePage": 94,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويُستحب كذلك الإسراع في تجهيزه."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|10#7",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|10",
+   "format": "mcq",
+   "prompt": "يُستحب الإسراع في تجهيز الميت، ومعناه:",
+   "options": [
+    "المبادرة إلى تجهيزه كاملًا",
+    "تأخير الدفن ليحضر أكبر عدد",
+    "تقديم الكفن على الغسل",
+    "تأخير الصلاة على الميت يومًا"
+   ],
+   "answer": "المبادرة إلى تجهيزه كاملًا",
+   "generated": true,
+   "sourcePage": 94,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "الإسراع في التجهيز من سنة النبي ﷺ."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|10#8",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|10",
+   "format": "mcq",
+   "prompt": "لماذا يوضع الميت على خشبة الغسل؟",
+   "options": [
+    "لكي ينزل الماء عن جسده",
+    "لكي يُمنع وصول الطيب إليه",
+    "لكي يُجفَّف بسرعة",
+    "لكي يُرفع عن الأرض للصلاة"
+   ],
+   "answer": "لكي ينزل الماء عن جسده",
+   "generated": true,
+   "sourcePage": 94,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وتُستر عورته ويكتفى بستر العورة الغليظة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|10#9",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|10",
+   "format": "mcq",
+   "prompt": "يُستحب عدم التأخر في نزع ثياب الميت بعد وفاته لأن:",
+   "options": [
+    "الثياب تمنع التبخير",
+    "الثياب تمنع وصول الماء إلى الجسد",
+    "الثياب تحبس الدعاء",
+    "أعضاؤه قد تتيبس فيصعب نزعها"
+   ],
+   "answer": "أعضاؤه قد تتيبس فيصعب نزعها",
+   "generated": true,
+   "sourcePage": 94,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويُوضَّأ إن كان ممن يؤمر بالصلاة ثم يُفاض عليه الماء."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|10#10",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|10",
+   "format": "mcq",
+   "prompt": "يُوضع في ماء غسل الميت الصابون والمنظفات لأن:",
+   "options": [
+    "ذلك شرط في صحة الغسل",
+    "ذلك يطيل مدة الغسل",
+    "ذلك أبلغ في استخراج الوسخ",
+    "ذلك يمنع انسداد الماء عن الجسد"
+   ],
+   "answer": "ذلك أبلغ في استخراج الوسخ",
+   "generated": true,
+   "sourcePage": 95,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويُغسل رأسه وحليته، ويُبدأ بشقه الأيمن."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|10#11",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|10",
+   "format": "mcq",
+   "prompt": "السنة في تكفين الرجل:",
+   "options": [
+    "إزار وقميص ولفافة",
+    "خمسة أثواب",
+    "ثوب واحد",
+    "ثوبان فقط: إزار ولفافة"
+   ],
+   "answer": "إزار وقميص ولفافة",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ومن اقتصر على إزار ولفافة جاز، وهو كفن الكفاية في حقه."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|10#12",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|10",
+   "format": "mcq",
+   "prompt": "السنة في تكفين المرأة:",
+   "options": [
+    "سبعة أثواب",
+    "ثوبان فقط",
+    "خمسة أثواب للمرأة",
+    "ثلاثة أثواب فقط"
+   ],
+   "answer": "خمسة أثواب للمرأة",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويجوز ثلاثة: إزار وخمار ولفافة، وهو كفن الكفاية في حقها."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|10#13",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|10",
+   "format": "mcq",
+   "prompt": "حكم تكفين المرأة في أقل من ثلاثة أثواب:",
+   "options": [
+    "يجوز بلا كراهة",
+    "يكره إلا لضرورة",
+    "واجب إن كان المال قليلًا",
+    "يصح في كل حال"
+   ],
+   "answer": "يكره إلا لضرورة",
+   "generated": true,
+   "sourcePage": 96,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فكفن الكفاية في حقها ثلاثة، والسنة خمسة."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|10#14",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|10",
+   "format": "mcq",
+   "prompt": "مواضع التبخير التي يُندب فيها وضع الميت ثلاثة هي:",
+   "options": [
+    "عند الوفاة وعند الدفن وبعده",
+    "عند تشييع الجنازة فقط",
+    "عند خروج روحه وغسله وتكفينه",
+    "عند الصلاة عليه فقط"
+   ],
+   "answer": "عند خروج روحه وغسله وتكفينه",
+   "generated": true,
+   "sourcePage": 97,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وتُبخَّر الأكفان والمواضع التي يوضع فيها الميت وترًا قبل وضعه."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|10#15",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|10",
+   "format": "mcq",
+   "prompt": "أولى الناس بالصلاة على الميت:",
+   "options": [
+    "الإمام أو مقدم الحي ثم الأولياء",
+    "من يحفظ القرآن ولو من غير الأقارب",
+    "الحاكم دون غيره",
+    "أبعد الأقارب عن الميت"
+   ],
+   "answer": "الإمام أو مقدم الحي ثم الأولياء",
+   "generated": true,
+   "sourcePage": 97,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ومن مات ولم يُصلَّ عليه صُلِّي عليه بعد."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|10#16",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|10",
+   "format": "mcq",
+   "prompt": "يقرأ المصلي في صلاة الجنازة بعد التكبيرة الأولى:",
+   "options": [
+    "الصلاة على النبي ﷺ",
+    "الدعاء للميت",
+    "الثناء، فيقول: سبحانك اللهم وبحمدك وتبارك اسمك وتعالى جدك ولا إله غيرك",
+    "التشهد"
+   ],
+   "answer": "الثناء، فيقول: سبحانك اللهم وبحمدك وتبارك اسمك وتعالى جدك ولا إله غيرك",
+   "generated": true,
+   "sourcePage": 98,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ثم يصلي على النبي ﷺ بعد التكبيرة الثانية، ويدعو للميت بعد الثالثة؛ وليس في صلاة الجنازة عند الحنفية قراءة قرآن."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|10#17",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|10",
+   "format": "mcq",
+   "prompt": "الدعاء للميت في صلاة الجنازة يكون بعد التكبيرة:",
+   "options": [
+    "الأولى",
+    "الثالثة",
+    "الرابعة",
+    "الثانية"
+   ],
+   "answer": "الثالثة",
+   "generated": true,
+   "sourcePage": 98,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويستحب أن يكون الدعاء بالمأثور."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|10#18",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|10",
+   "format": "mcq",
+   "prompt": "حكم التلقين في القبر عند الحنفية:",
+   "options": [
+    "بدعة لا تجوز",
+    "خاص بالشهيد",
+    "واجب على كل ميت",
+    "مشروع، وقيل لا يلقن"
+   ],
+   "answer": "مشروع، وقيل لا يلقن",
+   "generated": true,
+   "sourcePage": 99,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وقيل: لا يؤمر به ولا ينهى عنه."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|12#1",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|12",
+   "format": "mcq",
+   "prompt": "بأي شيء ترتبط زكاة الزروع والثمار؟",
+   "options": [
+    "يوم الحصاد لا بالحول",
+    "شهر رمضان",
+    "حولان الحول على الأرض",
+    "مرور الحول كزكاة المال"
+   ],
+   "answer": "يوم الحصاد لا بالحول",
+   "generated": true,
+   "sourcePage": 111,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالمزكي يخرجها يوم الحصاد."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|12#2",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|12",
+   "format": "mcq",
+   "prompt": "هل تجب زكاة الزروع على من عليه ديون؟",
+   "options": [
+    "تجب نصفها",
+    "تجب بعد الدين بسنة",
+    "لا تجب حتى يقضي دينه",
+    "نعم تجب ولو كانت عليه ديون"
+   ],
+   "answer": "نعم تجب ولو كانت عليه ديون",
+   "generated": true,
+   "sourcePage": 111,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأن الوجوب متعلق بالخارج من الأرض لا بذمة المالك."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|12#3",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|12",
+   "format": "mcq",
+   "prompt": "إذا كان صاحب الأرض صغيرًا أو مجنونًا أو كانت الأرض موقوفة للأعمال الخيرية فإن الزكاة:",
+   "options": [
+    "تجب بعد البلوغ",
+    "تجب في الخارج من الأرض",
+    "تجب على الولي وحده",
+    "لا تجب لعدم التكليف أصلًا"
+   ],
+   "answer": "تجب في الخارج من الأرض",
+   "generated": true,
+   "sourcePage": 111,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالخطاب في زكاة الزروع متعلق بالأرض وخارجها."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|12#4",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|12",
+   "format": "mcq",
+   "prompt": "مقدار الزكاة فيما تُسقى به الأرض بلا تكاليف مالية عند الإمام أبي حنيفة:",
+   "options": [
+    "ربع العشر",
+    "الخمس",
+    "نصف العشر، أي ٥٪ من الخارج",
+    "العشر، أي ١٠٪ من الخارج"
+   ],
+   "answer": "العشر، أي ١٠٪ من الخارج",
+   "generated": true,
+   "sourcePage": 111,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وقال الصاحبان: لا يجب العشر إلا فيما له ثمرة باقية إذا بلغ نصابًا."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|12#5",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|12",
+   "format": "mcq",
+   "prompt": "مقدار الزكاة فيما يُروى بآلات الري:",
+   "options": [
+    "نصف العشر، أي ٥٪",
+    "لا زكاة فيه",
+    "العشر، أي ١٠٪ من الخارج",
+    "الخمس"
+   ],
+   "answer": "نصف العشر، أي ٥٪",
+   "generated": true,
+   "sourcePage": 111,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ولا خلاف في ذلك داخل المذهب."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|12#6",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|12",
+   "format": "mcq",
+   "prompt": "إذا سُقيت الزروع بالمطر وبالآلة معًا فإن المعتبر:",
+   "options": [
+    "الآلة دائمًا",
+    "الغالب منهما، وإذا استويا فنصف العشر",
+    "الأقل دائمًا",
+    "المطر دائمًا"
+   ],
+   "answer": "الغالب منهما، وإذا استويا فنصف العشر",
+   "generated": true,
+   "sourcePage": 111,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وقيل عند الاستواء: ثلاثة أرباع العشر."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|12#7",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|12",
+   "format": "mcq",
+   "prompt": "الوسق مقدار خاص يساوي:",
+   "options": [
+    "مئة صاع",
+    "عشرين صاعًا بصاع النبي",
+    "أربعة أمداد",
+    "ستين صاعًا"
+   ],
+   "answer": "ستين صاعًا",
+   "generated": true,
+   "sourcePage": 111,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والصاع أربعة أمداد، والمد عند الحنفية ٨١٢٫٥ جرامًا."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|12#8",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|12",
+   "format": "mcq",
+   "prompt": "الصاع عند الحنفية يساوي:",
+   "options": [
+    "٢٫٠٤ كيلوجرام",
+    "١٠ كيلوجرامات تقريبًا",
+    "٨١٢٫٥ جرامًا",
+    "٣٫٢٥ كيلوجرام"
+   ],
+   "answer": "٣٫٢٥ كيلوجرام",
+   "generated": true,
+   "sourcePage": 111,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأن المد ٨١٢٫٥ جرامًا، والصاع أربعة أمداد: ٤ × ٨١٢٫٥ = ٣٢٥٠ جرامًا."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|12#9",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|12",
+   "format": "mcq",
+   "prompt": "عدد مصارف الزكاة:",
+   "options": [
+    "ثمانية",
+    "ستة مصارف",
+    "عشرة مصارف",
+    "سبعة مصارف"
+   ],
+   "answer": "ثمانية",
+   "generated": true,
+   "sourcePage": 112,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "جمعها الله في قوله تعالى: ﴿إنما الصدقات للفقراء والمساكين...﴾."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|12#10",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|12",
+   "format": "mcq",
+   "prompt": "الفقير في اصطلاح مصارف الزكاة هو:",
+   "options": [
+    "من يملك مالًا ولكنه لا يكفيه",
+    "المسافر المنقطع",
+    "من لا يملك شيئًا أصلًا ولا كسب",
+    "من لا يجد عملًا"
+   ],
+   "answer": "من يملك مالًا ولكنه لا يكفيه",
+   "generated": true,
+   "sourcePage": 112,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والمسكين أدنى حالًا منه، وهو من لا يملك شيئًا."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|12#11",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|12",
+   "format": "mcq",
+   "prompt": "المسكين في اصطلاح مصارف الزكاة هو:",
+   "options": [
+    "من عليه دين لا يقدر على سداده",
+    "المجاهد في سبيل الله",
+    "من لا يملك شيئًا أصلًا",
+    "من يملك مالًا لا يكفيه"
+   ],
+   "answer": "من لا يملك شيئًا أصلًا",
+   "generated": true,
+   "sourcePage": 112,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالفقير أعلى حالًا من المسكين في هذا الاصطلاح."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|12#12",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|12",
+   "format": "mcq",
+   "prompt": "الغارم الذي يستحق من الزكاة هو:",
+   "options": [
+    "من لا يملك شيئًا أصلًا",
+    "المسافر المنقطع عن بلده",
+    "من اقترض ليتاجر ويزيد ماله كثيرًا",
+    "من اقترض ولا يقدر على السداد"
+   ],
+   "answer": "من اقترض ولا يقدر على السداد",
+   "generated": true,
+   "sourcePage": 112,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فمن ملك نصابًا زائدًا على دينه لم يكن من الغارمين."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|12#13",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|12",
+   "format": "mcq",
+   "prompt": "من مصارف الزكاة الثمانية:",
+   "options": [
+    "المساجد وحدها",
+    "الورثة والأقارب الأغنياء",
+    "الأغنياء وأصحاب الأموال",
+    "العاملون عليها والمؤلفة قلوبهم"
+   ],
+   "answer": "العاملون عليها والمؤلفة قلوبهم",
+   "generated": true,
+   "sourcePage": 112,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويبقى منها الفقير والمسكين والغارم وابن السبيل."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|12#14",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|12",
+   "format": "mcq",
+   "prompt": "ابن السبيل في مصارف الزكاة هو:",
+   "options": [
+    "المسافر الذي له مال في وطنه",
+    "المسافر الذي لا مال له في وطنه ولا في غيره",
+    "الغريب المقيم في البلد سنوات",
+    "من عليه دين لا يقدر على سداده"
+   ],
+   "answer": "المسافر الذي له مال في وطنه",
+   "generated": true,
+   "sourcePage": 113,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فهو في مكان لا يملك فيه مالًا ولا يستطيع الحصول على ماله، فيأخذ ما يكفيه للرجوع إلى وطنه لا غير."
+  },
+  {
+   "id": "a|prep-1|fiqh-hanafi|any|12#15",
+   "lessonId": "a|prep-1|fiqh-hanafi|any|12",
+   "format": "mcq",
+   "prompt": "حكم صدقة الفطر:",
+   "options": [
+    "واجبة على كل مسلم مالك للنصاب",
+    "مستحبة لمن قدر عليها",
+    "فرض كفاية على المسلمين",
+    "سنة مؤكدة على المكلف القادر عليها"
+   ],
+   "answer": "واجبة على كل مسلم مالك للنصاب",
+   "generated": true,
+   "sourcePage": 115,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهي فاضلة عن حاجاته الأصلية، ويجب إخراجها بطلوع فجر يوم الفطر."
+  }
+ ],
+ "perLesson": [
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|0",
+   "title": "التعريف بصاحب المذهب",
+   "count": 16
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|1",
+   "title": "الوضوء وفرائضه",
+   "count": 18
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|2",
+   "title": "باب الغسل",
+   "count": 12
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|3",
+   "title": "أحكام عامة في التيمم",
+   "count": 18
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|4",
+   "title": "باب الحيض والاستحاضة والنفاس",
+   "count": 15
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|5",
+   "title": "كتاب الصلاة",
+   "count": 19
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|6",
+   "title": "سنن الصلاة",
+   "count": 17
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|7",
+   "title": "ما يكره فعله للمصلي",
+   "count": 19
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|8",
+   "title": "باب صلاة المريض",
+   "count": 16
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|9",
+   "title": "باب صلاة الجمعة",
+   "count": 18
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|10",
+   "title": "باب الجنائز",
+   "count": 18
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|11",
+   "title": "أهداف تدريس كتاب الزكاة",
+   "count": 0
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|12",
+   "title": "باب زكاة الزروع والثمار",
+   "count": 15
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|13",
+   "title": "أهداف تدريس كتاب الصيام",
+   "count": 0
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|14",
+   "title": "أهداف تدريس كتاب الحج",
+   "count": 0
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|15",
+   "title": "نموذج استرشادي",
+   "count": 0
+  }
+ ],
+ "lessons": [
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|0",
+   "title": "التعريف بصاحب المذهب",
+   "printedPage": 4,
+   "pageTo": 12
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|1",
+   "title": "الوضوء وفرائضه",
+   "printedPage": 13,
+   "pageTo": 22
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|2",
+   "title": "باب الغسل",
+   "printedPage": 23,
+   "pageTo": 30
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|3",
+   "title": "أحكام عامة في التيمم",
+   "printedPage": 31,
+   "pageTo": 39
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|4",
+   "title": "باب الحيض والاستحاضة والنفاس",
+   "printedPage": 40,
+   "pageTo": 47
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|5",
+   "title": "كتاب الصلاة",
+   "printedPage": 48,
+   "pageTo": 55
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|6",
+   "title": "سنن الصلاة",
+   "printedPage": 56,
+   "pageTo": 64
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|7",
+   "title": "ما يكره فعله للمصلي",
+   "printedPage": 65,
+   "pageTo": 73
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|8",
+   "title": "باب صلاة المريض",
+   "printedPage": 74,
+   "pageTo": 81
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|9",
+   "title": "باب صلاة الجمعة",
+   "printedPage": 82,
+   "pageTo": 93
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|10",
+   "title": "باب الجنائز",
+   "printedPage": 94,
+   "pageTo": 102
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|11",
+   "title": "أهداف تدريس كتاب الزكاة",
+   "printedPage": 103,
+   "pageTo": 110
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|12",
+   "title": "باب زكاة الزروع والثمار",
+   "printedPage": 111,
+   "pageTo": 120
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|13",
+   "title": "أهداف تدريس كتاب الصيام",
+   "printedPage": 121,
+   "pageTo": 131
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|14",
+   "title": "أهداف تدريس كتاب الحج",
+   "printedPage": 132,
+   "pageTo": 140
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-hanafi|any|15",
+   "title": "نموذج استرشادي",
+   "printedPage": 141,
+   "pageTo": 141
+  }
+ ]
+}

@@ -11,6 +11,8 @@
  */
 export const BANK_KEYS: string[] = [
   'a|prep-1|arabic|any',
+  'a|prep-1|fiqh-hanafi|any',
+  'a|prep-1|fiqh-shafii|any',
   'a|prep-1|science|ext-adwaa-t1',
   'a|prep-1|usul-din|any',
   'a|prep-2|arabic|any',

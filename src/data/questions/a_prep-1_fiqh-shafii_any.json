@@ -1,0 +1,3845 @@
+{
+ "bookKey": "a|prep-1|fiqh-shafii|any",
+ "sourceNoteAr": "أسئلة مؤلَّفة لدروس كتاب الفقه الشافعي — الصف الأول الإعدادي الأزهري (طبعة ٢٠٢٦/٢٠٢٧). قايمة الدروس وفهرسها من ملف كتب الأزهر في الريبو (term1-2026-27.ts، المفتاح a|prep-1|fiqh-shafii|any)، وأرقام الصفحات من الكتاب نفسه المنشور على mtrl.azhar.gov.eg. الأسئلة مكتوبة من نص الدرس بصياغتنا، وبعضها يتبع تدريبات الكتاب نفسها، ومفيش سؤال منقول من أي كتاب خارجي. من ١٥ إلى ٢٢ سؤالًا لكل درس محتوى، والمجموع 205 سؤالًا في عشرة دروس محتوى. الدروس ١٠ و١١ (صفحات أهداف تدريس) و١٢ (نماذج استرشادية) مسجّلة في overrides.json كـnonLessonLessons ومفيهاش أسئلة بقصد.",
+ "sourceNoteEn": "Authored questions for the Azhar prep-1 Shafi'i fiqh textbook (2026/2027 edition). The lesson list and index come from the Azhar book index in the repo (term1-2026-27.ts, key a|prep-1|fiqh-shafii|any), and page numbers from the book itself as published on mtrl.azhar.gov.eg. The questions are written from the lesson text in our own words, and some follow the book's own exercises; none is copied from an external book. 15 to 22 questions per content lesson, 205 in total across ten content lessons. Lessons 10 and 11 (objectives pages) and 12 (model exams) are recorded in overrides.json as nonLessonLessons and deliberately carry no questions.",
+ "generated": true,
+ "questions": [
+  {
+   "id": "a|prep-1|fiqh-shafii|any|0#1",
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "format": "mcq",
+   "prompt": "الكتاب الذي اختصره هذا الكتاب (تيسير التقريب) هو:",
+   "options": [
+    "تقريب فتح القريب للحسيني",
+    "الموطأ للإمام مالك",
+    "رسالة الإمام الشافعي",
+    "متن الغاية والتقريب للقاضي أبي شجاع مباشرة"
+   ],
+   "answer": "تقريب فتح القريب للحسيني",
+   "generated": true,
+   "sourcePage": 3,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والكتاب المقرر أصله متن الغاية والتقريب للقاضي أبي شجاع."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|0#2",
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "format": "mcq",
+   "prompt": "يوصف الإمام الشافعي بأنه:",
+   "options": [
+    "صاحب المذهب الحنفي",
+    "فقيه الأمة وسلطان الأئمة",
+    "أول من دون الفقه",
+    "مؤلف متن الغاية والتقريب"
+   ],
+   "answer": "فقيه الأمة وسلطان الأئمة",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو محمد بن إدريس بن العباس بن عثمان بن شافع."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|0#3",
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "format": "mcq",
+   "prompt": "وُلد الإمام الشافعي:",
+   "options": [
+    "بالمدينة سنة ٩٣ هجرية",
+    "بالقاهرة سنة ٨٥٩ هجرية",
+    "بغزة سنة ١٥٠ هجرية",
+    "بمكة سنة ١٥٠ هجرية"
+   ],
+   "answer": "بغزة سنة ١٥٠ هجرية",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ثم حُمل إلى مكة وهو ابن سنتين ونشأ بها."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|0#4",
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "format": "mcq",
+   "prompt": "حفظ الإمام الشافعي القرآن الكريم وهو ابن:",
+   "options": [
+    "سنتين",
+    "عشر سنين",
+    "خمس عشرة سنة",
+    "سبع سنين"
+   ],
+   "answer": "سبع سنين",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "حفظه في صغره قبل رحلته إلى المدينة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|0#5",
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "format": "mcq",
+   "prompt": "حفظ الإمام الشافعي كتاب الموطأ وهو ابن:",
+   "options": [
+    "عشر سنين",
+    "خمس عشرة سنة",
+    "عشرين سنة",
+    "سبع سنين"
+   ],
+   "answer": "عشر سنين",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهذا يدل على نبوغه المبكر في العلم."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|0#6",
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "format": "mcq",
+   "prompt": "تفقه الإمام الشافعي بمكة على:",
+   "options": [
+    "الإمام مالك بن أنس",
+    "مسلم بن خالد",
+    "ابن قاسم الغزي",
+    "الإمام أبي حنيفة"
+   ],
+   "answer": "مسلم بن خالد",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو مفتي مكة المعروف بالزنجي."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|0#7",
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "format": "mcq",
+   "prompt": "أُذن للإمام الشافعي في الإفتاء وهو ابن:",
+   "options": [
+    "سبع سنين",
+    "عشرين سنة",
+    "خمس عشرة",
+    "عشر سنين"
+   ],
+   "answer": "خمس عشرة",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو من أوائل ما ناله من المكانة العلمية."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|0#8",
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "format": "mcq",
+   "prompt": "رحل الإمام الشافعي إلى المدينة ولازم:",
+   "options": [
+    "مسلم بن خالد الزنجي",
+    "العبادي",
+    "الجوجري",
+    "الإمام مالك بن أنس"
+   ],
+   "answer": "الإمام مالك بن أنس",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ثم عاد إلى مكة ثم إلى بغداد ثم إلى مصر."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|0#9",
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "format": "mcq",
+   "prompt": "كان الإمام الشافعي في صباه:",
+   "options": [
+    "يجالس العلماء ويستفيد",
+    "يعتزل الناس للعبادة",
+    "يشتغل بالتجارة عن العلم",
+    "يحفظ الشعر دون الفقه"
+   ],
+   "answer": "يجالس العلماء ويستفيد",
+   "generated": true,
+   "sourcePage": 5,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهذا من أسباب نبوغه وسعة علمه."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|0#10",
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "format": "mcq",
+   "prompt": "مؤلف «فتح القريب» هو:",
+   "options": [
+    "الإمام الشافعي نفسه",
+    "محمد بن قاسم الغزي",
+    "الحسيني يوسف الشيخ",
+    "القاضي أبو شجاع"
+   ],
+   "answer": "محمد بن قاسم الغزي",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو شارح متن الغاية والتقريب."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|0#11",
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "format": "mcq",
+   "prompt": "وُلد مؤلف فتح القريب:",
+   "options": [
+    "بمكة سنة ١٥٠ هجرية",
+    "ببغداد سنة ٩١٨ هجرية",
+    "بغزة في رجب سنة ٨٥٩ هجرية",
+    "بالقاهرة سنة ٨٨١ هجرية تقريبًا"
+   ],
+   "answer": "بغزة في رجب سنة ٨٥٩ هجرية",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهي بلدته التي نشأ فيها."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|0#12",
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "format": "mcq",
+   "prompt": "قدم مؤلف فتح القريب إلى القاهرة سنة:",
+   "options": [
+    "سنة ٩١٨ هجرية",
+    "سنة ٨٥٩ هجرية",
+    "سنة ١٥٠ هجرية",
+    "٨٨١ هجرية"
+   ],
+   "answer": "٨٨١ هجرية",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فأخذ بها الفقه والقراءات والأصول والفرض."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|0#13",
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "format": "mcq",
+   "prompt": "أخذ مؤلف فتح القريب الفقه والقراءات والأصول على:",
+   "options": [
+    "العبادي والجوجري",
+    "القاضي أبي شجاع",
+    "مسلم بن خالد الزنجي",
+    "الإمام مالك"
+   ],
+   "answer": "العبادي والجوجري",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "من علماء القاهرة في عصره."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|0#14",
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "format": "mcq",
+   "prompt": "توفي مؤلف فتح القريب سنة:",
+   "options": [
+    "٧٩٠ هجرية",
+    "٩١٨ هجرية",
+    "٨٨١ هجرية",
+    "٨٥٩ هجرية"
+   ],
+   "answer": "٩١٨ هجرية",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ونفع الله بكتبه."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|0#15",
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "format": "mcq",
+   "prompt": "تولى مؤلف فتح القريب الإفتاء والتدريس والإمامة والخطابة في:",
+   "options": [
+    "المسجد الحرام بمكة",
+    "الأزهر فقط",
+    "مدرسة السلطان الغوري",
+    "المسجد النبوي بالمدينة المنورة"
+   ],
+   "answer": "مدرسة السلطان الغوري",
+   "generated": true,
+   "sourcePage": 6,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وتولى أعمالًا في الأزهر وغيره."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|0#16",
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "format": "mcq",
+   "prompt": "الطهارة في اللغة هي:",
+   "options": [
+    "استباحة الصلاة",
+    "رفع الحدث",
+    "إزالة النجاسة",
+    "النظافة"
+   ],
+   "answer": "النظافة",
+   "generated": true,
+   "sourcePage": 8,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وأما شرعًا: فعل ما تُستباح به الصلاة من وضوء وغسل وتيمم وإزالة نجاسة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|0#17",
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "format": "mcq",
+   "prompt": "مقاصد الطهارة أربعة هي:",
+   "options": [
+    "الوضوء والغسل والتيمم وإزالة النجاسة",
+    "الوضوء والغسل والماء والتراب",
+    "الوضوء والغسل والمسح على الخفين",
+    "الماء والتراب وحجر الاستنجاء وآلة الدبغ"
+   ],
+   "answer": "الوضوء والغسل والتيمم وإزالة النجاسة",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهي الأفعال التي تُطلب لاستباحة الصلاة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|0#18",
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "format": "mcq",
+   "prompt": "وسائل الطهارة أربعة هي:",
+   "options": [
+    "الوضوء والغسل والتيمم وإزالة النجاسة",
+    "الماء والتراب وحجر الاستنجاء وآلة الدبغ",
+    "الماء والصابون والتراب والجص",
+    "الوضوء والغسل والماء والتراب"
+   ],
+   "answer": "الماء والتراب وحجر الاستنجاء وآلة الدبغ",
+   "generated": true,
+   "sourcePage": 9,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وآلة الدبغ هي المواد التي تُستعمل في دبغ الجلود وإزالة ما عليها من الدم والفضلات."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|0#19",
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "format": "mcq",
+   "prompt": "عدد المياه التي يجوز التطهر بها:",
+   "options": [
+    "تسعة",
+    "خمسة",
+    "سبعة",
+    "ستة"
+   ],
+   "answer": "سبعة",
+   "generated": true,
+   "sourcePage": 10,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "منها ماء السماء وماء النهر وماء البحر وماء البئر وماء العين وماء الثلج وماء البرد."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|0#20",
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "format": "mcq",
+   "prompt": "الماء المتغير بطاهر إذا كان تغيره كثيرًا يمنع إطلاق اسم الماء عليه فهو:",
+   "options": [
+    "نجس لا يطهر",
+    "طاهر مطهر",
+    "مشكوك في طهوريته",
+    "طاهر غير مطهر"
+   ],
+   "answer": "طاهر غير مطهر",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "أما إذا كان التغير قليلًا لا يمنع كونه مطلقًا فهو طاهر مطهر."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|0#21",
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "format": "mcq",
+   "prompt": "القلتان بالتقدير المعاصر تساويان:",
+   "options": [
+    "مائتا لتر تقريبًا",
+    "خمسون لترًا تقريبًا",
+    "عشرة لترات تقريبًا",
+    "ألف لتر تقريبًا"
+   ],
+   "answer": "مائتا لتر تقريبًا",
+   "generated": true,
+   "sourcePage": 11,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والماء القليل ما كان أقل من القلتين."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|1#1",
+   "lessonId": "a|prep-1|fiqh-shafii|any|1",
+   "format": "mcq",
+   "prompt": "جلود الميتة تطهر بالدباغ:",
+   "options": [
+    "ظاهرًا وباطنًا",
+    "ظاهرًا فقط دون باطنها",
+    "إن كانت ميتة ما يؤكل لحمه فقط",
+    "إن كانت ميتة ما لا يؤكل لحمه فقط"
+   ],
+   "answer": "ظاهرًا وباطنًا",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالدبغ يطهر ظاهر الجلد وباطنه."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|1#2",
+   "lessonId": "a|prep-1|fiqh-shafii|any|1",
+   "format": "mcq",
+   "prompt": "الجلد الذي لا يطهر بالدباغ أبدًا:",
+   "options": [
+    "جلد الشاة المذكاة كاملًا",
+    "جلد الكلب والخنزير",
+    "جلد البقر المذكاة",
+    "جلد الإبل المذكاة"
+   ],
+   "answer": "جلد الكلب والخنزير",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو استثناء من قاعدة طهور جلود الميتة بالدباغ."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|1#3",
+   "lessonId": "a|prep-1|fiqh-shafii|any|1",
+   "format": "mcq",
+   "prompt": "الدبغ في اصطلاح الفقهاء هو:",
+   "options": [
+    "صبغ الجلد بلون جديد",
+    "تمليح الجلد قبل استعماله وتجفيفه",
+    "تخليص الجلد من الفضلات",
+    "غسل الجلد بالماء والملح"
+   ],
+   "answer": "تخليص الجلد من الفضلات",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويطهر الجلد بنزع هذه الفضلات بأي شيء يحقق ذلك."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|1#4",
+   "lessonId": "a|prep-1|fiqh-shafii|any|1",
+   "format": "mcq",
+   "prompt": "الجلد بعد دبغه يعتبر:",
+   "options": [
+    "كالثوب الطاهر لا يحتاج غسلًا",
+    "طاهرًا في نفسه طهارة أصلية تامة",
+    "نجسًا لا يطهر أبدًا",
+    "كالثوب المتنجس يجب غسله بالماء"
+   ],
+   "answer": "كالثوب المتنجس يجب غسله بالماء",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالدباغ يطهر الجلد، ويبقى تطهيره من النجاسة بالغسل."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|1#5",
+   "lessonId": "a|prep-1|fiqh-shafii|any|1",
+   "format": "mcq",
+   "prompt": "حكم استعمال أواني الذهب والفضة في الأكل والشرب وغيرهما:",
+   "options": [
+    "يحرم على الرجل والمرأة",
+    "يجوز مع الكراهة",
+    "يحرم على الرجل ويجوز للمرأة",
+    "يجوز بلا كراهة"
+   ],
+   "answer": "يحرم على الرجل والمرأة",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لقوله ﷺ: «لا تشربوا في آنية الذهب والفضة ولا تأكلوا في صحافها»."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|1#6",
+   "lessonId": "a|prep-1|fiqh-shafii|any|1",
+   "format": "mcq",
+   "prompt": "ذكر النبي ﷺ الأكل والشرب في النهي عن آنية الذهب والفضة مع أن غيرهما محرم مثلهما لأن:",
+   "options": [
+    "الأكل والشرب أشد إثمًا من غيرهما",
+    "الأكل والشرب غالب الاستعمال",
+    "الاستعمال في غير الأكل والشرب مباح",
+    "الأكل والشرب أباحه بعض العلماء"
+   ],
+   "answer": "الأكل والشرب غالب الاستعمال",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالنهي عن الغالب تنبيه على ما سواه."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|1#7",
+   "lessonId": "a|prep-1|fiqh-shafii|any|1",
+   "format": "mcq",
+   "prompt": "استعمال آنية الذهب والفضة عند الضرورة أو الحاجة:",
+   "options": [
+    "لا يجوز بحال",
+    "يجوز بلا كراهة في كل حال",
+    "يجوز للضرورة",
+    "يجوز للمرأة دون الرجل"
+   ],
+   "answer": "يجوز للضرورة",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فيُستثنى موضع الضرورة من أصل الحرمة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|1#8",
+   "lessonId": "a|prep-1|fiqh-shafii|any|1",
+   "format": "mcq",
+   "prompt": "حكم اتخاذ آنية الذهب والفضة واقتناؤها من غير استعمال:",
+   "options": [
+    "مباح",
+    "يجوز بلا كراهة",
+    "مكروه كراهة تنزيه",
+    "يحرم في الأصح"
+   ],
+   "answer": "يحرم في الأصح",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأنه يؤدي إلى الخيلاء وكسر قلوب الفقراء، ووسيلة المحرم محرمة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|1#9",
+   "lessonId": "a|prep-1|fiqh-shafii|any|1",
+   "format": "mcq",
+   "prompt": "حكم استعمال الإناء المطلي بالذهب أو الفضة:",
+   "options": [
+    "يحرم إن سال من الطلاء وزن له قيمة",
+    "يجوز إن كان الطلاء قليلًا",
+    "يجوز دائمًا",
+    "يحرم في كل حال ولو لم تكن للطلاء قيمة"
+   ],
+   "answer": "يحرم إن سال من الطلاء وزن له قيمة",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فإن لم يكن للطلاء قيمة عند العرض على النار فلا يحرم."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|1#10",
+   "lessonId": "a|prep-1|fiqh-shafii|any|1",
+   "format": "mcq",
+   "prompt": "حكم استعمال آنية الياقوت والماس وغيرها من الأواني النفيسة:",
+   "options": [
+    "مكروه كراهة تحريمية",
+    "يجوز، والأولى أن يتنزه عنها",
+    "مباح بلا كراهة ولا أولوية",
+    "يحرم كآنية الذهب والفضة تمامًا"
+   ],
+   "answer": "يجوز، والأولى أن يتنزه عنها",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "الحرمة خاصة بالذهب والفضة، والنفيس غيرهما خلاف الأولى."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|1#11",
+   "lessonId": "a|prep-1|fiqh-shafii|any|1",
+   "format": "mcq",
+   "prompt": "الضبة في الإناء هي:",
+   "options": [
+    "غطاء الإناء من أعلى",
+    "حلقة تُعلق بها الأواني",
+    "قطعة لإصلاح خلل الإناء",
+    "ما يُطلى به الإناء"
+   ],
+   "answer": "قطعة لإصلاح خلل الإناء",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وحكمها يختلف بحسب نوعها وغرضها وحجمها."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|1#12",
+   "lessonId": "a|prep-1|fiqh-shafii|any|1",
+   "format": "mcq",
+   "prompt": "ضبة الذهب في الإناء حكمها:",
+   "options": [
+    "مكروهة إن كانت للحاجة",
+    "حلال إن كانت صغيرة",
+    "حلال مطلقًا",
+    "حرام مطلقًا"
+   ],
+   "answer": "حرام مطلقًا",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأن الخيلاء في الذهب أشد، ومن هنا جاز للرجل التختم بالفضة دون الذهب."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|1#13",
+   "lessonId": "a|prep-1|fiqh-shafii|any|1",
+   "format": "mcq",
+   "prompt": "من فضائل السواك التي ذكرها الكتاب:",
+   "options": [
+    "أنه مرضاة للرب ومطهرة للفم",
+    "أنه يبيح الأكل في الصلاة",
+    "أنه يغني عن الوضوء",
+    "أنه يزيد في المال والولد"
+   ],
+   "answer": "أنه مرضاة للرب ومطهرة للفم",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ومن فضائله أيضًا: تطييب رائحة الفم، وتقوية البصر، ومضاعفة الأجر."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|1#14",
+   "lessonId": "a|prep-1|fiqh-shafii|any|1",
+   "format": "mcq",
+   "prompt": "يستاك الإنسان بيمينه ويبدأ ب:",
+   "options": [
+    "سقف حلقه أولًا",
+    "الجانب الأيمن من فمه",
+    "كراسي أضراسه أولًا",
+    "الجانب الأيسر من فمه"
+   ],
+   "answer": "الجانب الأيمن من فمه",
+   "generated": true,
+   "sourcePage": 16,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويمرره على سقف حلقه وعلى كراسي أضراسه تمريرًا خفيفًا."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|1#15",
+   "lessonId": "a|prep-1|fiqh-shafii|any|1",
+   "format": "mcq",
+   "prompt": "يزاد على شروط الوضوء لمن به سلس بول ونحوه:",
+   "options": [
+    "الطهارة والإقامة والستر",
+    "لا يزاد عليه شيء",
+    "دخول وقت الصلاة والموالاة والتحفظ",
+    "النية والإسلام والتمييز"
+   ],
+   "answer": "دخول وقت الصلاة والموالاة والتحفظ",
+   "generated": true,
+   "sourcePage": 20,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فيدخل الوقت، ويقدم الاستنجاء والتحفظ، ويوالي بين أفعال الوضوء."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|1#16",
+   "lessonId": "a|prep-1|fiqh-shafii|any|1",
+   "format": "mcq",
+   "prompt": "فروض الوضوء عند الشافعية:",
+   "options": [
+    "سبعة أشياء",
+    "أربعة أشياء",
+    "خمسة أشياء",
+    "ستة أشياء"
+   ],
+   "answer": "ستة أشياء",
+   "generated": true,
+   "sourcePage": 20,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "أولها النية وآخرها الترتيب."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|1#17",
+   "lessonId": "a|prep-1|fiqh-shafii|any|1",
+   "format": "mcq",
+   "prompt": "وقت النية في الوضوء:",
+   "options": [
+    "عند غسل أول جزء من الوجه",
+    "قبل دخول الخلاء",
+    "عند غسل الكفين",
+    "بعد الفراغ من الوضوء"
+   ],
+   "answer": "عند غسل أول جزء من الوجه",
+   "generated": true,
+   "sourcePage": 20,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والنية قصد الشيء مقترنًا بفعله."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|1#18",
+   "lessonId": "a|prep-1|fiqh-shafii|any|1",
+   "format": "mcq",
+   "prompt": "اللحية الكثيفة في الوضوء:",
+   "options": [
+    "يجب غسلها ثلاث مرات",
+    "يكفي غسل ظاهرها",
+    "يجب إيصال الماء إلى بشرتها",
+    "لا يجب غسلها أصلًا"
+   ],
+   "answer": "يكفي غسل ظاهرها",
+   "generated": true,
+   "sourcePage": 21,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "بخلاف الخفيفة فيجب إيصال الماء إلى بشرتها."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|1#19",
+   "lessonId": "a|prep-1|fiqh-shafii|any|1",
+   "format": "mcq",
+   "prompt": "الكوع في الوضوء هو:",
+   "options": [
+    "نهاية الكف عند المفصل",
+    "أصل الأصابع من باطن الكف",
+    "العظمة البارزة التي تلي الإبهام من الكف",
+    "العظم البارز أسفل القدم"
+   ],
+   "answer": "العظمة البارزة التي تلي الإبهام من الكف",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وإليه ينتهي غسل الكفين المسنون."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|1#20",
+   "lessonId": "a|prep-1|fiqh-shafii|any|1",
+   "format": "mcq",
+   "prompt": "المبالغة في المضمضة والاستنشاق:",
+   "options": [
+    "واجبة في كل وضوء",
+    "مكروهة في كل حال",
+    "مباحة بلا ترجيح",
+    "مطلوبة، إلا للصائم فهي مكروهة"
+   ],
+   "answer": "مطلوبة، إلا للصائم فهي مكروهة",
+   "generated": true,
+   "sourcePage": 22,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ومن سنن الوضوء: التسمية في أوله، وغسل الكفين، ومسح جميع الرأس."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|2#1",
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "format": "mcq",
+   "prompt": "الاستنجاء في الشرع هو:",
+   "options": [
+    "إزالة النجاسة عن المخرج",
+    "غسل اليدين بعد قضاء الحاجة جيدًا",
+    "الوضوء بعد دخول الخلاء",
+    "تنظيف الثوب من النجاسة"
+   ],
+   "answer": "إزالة النجاسة عن المخرج",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وأما لغة فطلبه قطع الأذى."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|2#2",
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "format": "mcq",
+   "prompt": "من نواقض الوضوء خروج شيء من أحد السبيلين:",
+   "options": [
+    "النادر فقط دون المعتاد",
+    "سواء كان معتادًا أو نادرًا",
+    "المعتاد فقط دون النادر مطلقًا",
+    "إن كان كثيرًا فقط"
+   ],
+   "answer": "سواء كان معتادًا أو نادرًا",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالخارج من السبيلين ناقض على كل حال."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|2#3",
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "format": "mcq",
+   "prompt": "النوم الذي ينتقض به الوضوء هو:",
+   "options": [
+    "كل نوم ولو كان متمكنًا من الأرض",
+    "النوم الطويل فقط",
+    "النوم على غير صورة المتمكن",
+    "النوم في الليل فقط"
+   ],
+   "answer": "النوم على غير صورة المتمكن",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "كأن نام قائمًا أو على ظهره أو قاعدًا غير متمكن."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|2#4",
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "format": "mcq",
+   "prompt": "مس الرجل المرأة الأجنبية:",
+   "options": [
+    "لا ينتقض به الوضوء بحال",
+    "ينتقض به الوضوء ولو كان بحائل",
+    "ينتقض به وضوء المرأة دون الرجل",
+    "ينتقض إن كان من غير حائل"
+   ],
+   "answer": "ينتقض إن كان من غير حائل",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فإن مسها بحائل لم ينتقض وضوؤه."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|2#5",
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "format": "mcq",
+   "prompt": "مس فرج الآدمي بباطن الكف ومس حلقة الدبر:",
+   "options": [
+    "من نواقض الوضوء",
+    "ينقض الوضوء إن كان بشهوة فقط",
+    "لا ينقض الوضوء",
+    "ينقض وضوء الصغير دون الكبير"
+   ],
+   "answer": "من نواقض الوضوء",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "عدّهما الكتاب في نواقض الوضوء."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|2#6",
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "format": "mcq",
+   "prompt": "المميز المحدث بالنسبة لمس المصحف:",
+   "options": [
+    "يمنع من اللوح دون المصحف",
+    "لا يمنع منه ولا من اللوح",
+    "يمنع منه مطلقًا",
+    "يمنع إن كان ذكرًا"
+   ],
+   "answer": "لا يمنع منه ولا من اللوح",
+   "generated": true,
+   "sourcePage": 24,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "تيسيرًا على الصغار في التعلم، مع بقاء حرمة المس على المكلف المحدث."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|2#7",
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "format": "mcq",
+   "prompt": "حكم الاستنجاء من خروج البول والغائط وغيرهما من كل نجس:",
+   "options": [
+    "سنة",
+    "مباح",
+    "واجب",
+    "مستحب"
+   ],
+   "answer": "واجب",
+   "generated": true,
+   "sourcePage": 25,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فهو إزالة نجاسة، وإزالة النجاسة واجبة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|2#8",
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "format": "mcq",
+   "prompt": "الأصل في إزالة النجاسة عند الاستنجاء:",
+   "options": [
+    "التراب",
+    "الحجر",
+    "المناديل الورقية",
+    "الماء"
+   ],
+   "answer": "الماء",
+   "generated": true,
+   "sourcePage": 25,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويجوز أن يقتصر المستنجي على ثلاثة أحجار أو ما في معناها."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|2#9",
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "format": "mcq",
+   "prompt": "من استنجى بحجر واحد فإنه يشترط أن يكون:",
+   "options": [
+    "له ثلاثة أطراف",
+    "جافًّا تمامًا",
+    "من الحجارة السوداء",
+    "صغير الحجم"
+   ],
+   "answer": "له ثلاثة أطراف",
+   "generated": true,
+   "sourcePage": 25,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فإن لم يحصل الإنقاء وجب الزيادة حتى ينقى المحل."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|2#10",
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "format": "mcq",
+   "prompt": "إذا لم يحصل الإنقاء بالأحجار الثلاثة فإنه:",
+   "options": [
+    "يترك المحل كما هو",
+    "يزيد حتى ينقى",
+    "ينتقل إلى التيمم",
+    "يعيد الوضوء فقط"
+   ],
+   "answer": "يزيد حتى ينقى",
+   "generated": true,
+   "sourcePage": 25,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "الغاية هي الإنقاء لا عدد الأحجار."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|2#11",
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "format": "mcq",
+   "prompt": "المناديل الورقية المعروفة اليوم في حكم الاستنجاء:",
+   "options": [
+    "لا تجزئ بحال",
+    "مكروهة الاستعمال",
+    "في معنى الحجر",
+    "تقوم مقام الماء دون الحجر"
+   ],
+   "answer": "في معنى الحجر",
+   "generated": true,
+   "sourcePage": 25,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فما كان في معنى الحجر أخذ حكمه في الاستنجاء."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|2#12",
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "format": "mcq",
+   "prompt": "يشترط لصحة الاستنجاء بالحجر أن يكون بثلاث مسحات:",
+   "options": [
+    "فقط إذا كان الخارج كثيرًا",
+    "إلا إذا حصل الإنقاء بمسحة واحدة",
+    "فقط في البول دون الغائط",
+    "ولو حصل الإنقاء بدونها"
+   ],
+   "answer": "ولو حصل الإنقاء بدونها",
+   "generated": true,
+   "sourcePage": 25,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالعدد شرط مع الإنقاء، لا بديلًا عنه."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|2#13",
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "format": "mcq",
+   "prompt": "من شروط صحة الاستنجاء بالحجر إنقاء المحل بحيث:",
+   "options": [
+    "لا يبقى إلا أثر يزيله الماء",
+    "لا يبقى أثر أصلًا ولو بالماء",
+    "يبقى أثر يزيله الحجر",
+    "لا يُرى للنجاسة أثر ولا رائحة"
+   ],
+   "answer": "لا يبقى إلا أثر يزيله الماء",
+   "generated": true,
+   "sourcePage": 25,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فما لا يزيله إلا الماء معفو عنه في الاستنجاء بالحجر."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|2#14",
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "format": "mcq",
+   "prompt": "إذا جف الخارج النجس قبل الاستنجاء بالحجر فإنه:",
+   "options": [
+    "يجزئ الحجر بثلاث مسحات",
+    "يتعين الماء",
+    "يجزئ الحجر",
+    "يسقط الاستنجاء"
+   ],
+   "answer": "يتعين الماء",
+   "generated": true,
+   "sourcePage": 25,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فإن تخلف شرط من شروط الاستنجاء بالحجر تعين الماء."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|2#15",
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "format": "mcq",
+   "prompt": "إذا انتقل الخارج النجس عن محل خروجه إلى ما حوله فإنه:",
+   "options": [
+    "يجزئ الحجر بلا كراهة",
+    "يسقط الاستنجاء",
+    "يتعين الماء للاستنجاء",
+    "يجزئ الحجر إن كان ثلاث مسحات"
+   ],
+   "answer": "يتعين الماء للاستنجاء",
+   "generated": true,
+   "sourcePage": 25,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأن انتقال النجاسة يخرجها عن محل الاستنجاء المعتاد."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|2#16",
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "format": "mcq",
+   "prompt": "الغسل في اللغة هو:",
+   "options": [
+    "إزالة النجاسة عن البدن",
+    "تعميم البدن بالماء مع النية",
+    "غسل الأعضاء الأربعة",
+    "جريان الماء على الشيء مطلقًا"
+   ],
+   "answer": "جريان الماء على الشيء مطلقًا",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وشرعًا: تعميم البدن بالماء مع النية، وحكمه الوجوب."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|2#17",
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "format": "mcq",
+   "prompt": "موجبات الغسل ستة، يشترك فيها الذكور والإناث:",
+   "options": [
+    "التقاء الختانين وإنزال المني والموت",
+    "إنزال المني والحيض والنفاس",
+    "التقاء الختانين والحيض والنفاس",
+    "الحيض والنفاس والولادة"
+   ],
+   "answer": "التقاء الختانين وإنزال المني والموت",
+   "generated": true,
+   "sourcePage": 28,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والثلاثة التي تنفرد بها الإناث: الحيض والنفاس والولادة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|2#18",
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "format": "mcq",
+   "prompt": "فرائض الغسل عند الشافعية:",
+   "options": [
+    "خمسة: النية والوضوء والمضمضة والاستنشاق وإيصال الماء",
+    "ثلاثة: النية وإزالة النجاسة وإيصال الماء",
+    "أربعة: النية والوضوء وإزالة النجاسة وإيصال الماء",
+    "ثلاثة: النية والمضمضة والاستنشاق"
+   ],
+   "answer": "ثلاثة: النية وإزالة النجاسة وإيصال الماء",
+   "generated": true,
+   "sourcePage": 29,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فلو توقف إيصال الماء على نقض الشعر المضفور وجب نقضه."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|2#19",
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "format": "mcq",
+   "prompt": "من سنن الغسل التي ذكرها الكتاب:",
+   "options": [
+    "تقديم غسل الرجلين على الرأس",
+    "الاغتسال مرة واحدة بلا نية",
+    "تخليل الشعر واستقبال القبلة والاغتسال ثلاث مرات",
+    "ترك تخليل الشعر مطلقًا"
+   ],
+   "answer": "تخليل الشعر واستقبال القبلة والاغتسال ثلاث مرات",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ومنها تتبع ثنايا الجلد والأماكن التي لا يصل إليها الماء بسهولة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|2#20",
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "format": "mcq",
+   "prompt": "مكروهات الغسل:",
+   "options": [
+    "لا مكروهات فيه أصلًا",
+    "خاصة بالنساء دون الرجال",
+    "أشد من مكروهات الوضوء",
+    "هي مكروهات الوضوء نفسها"
+   ],
+   "answer": "هي مكروهات الوضوء نفسها",
+   "generated": true,
+   "sourcePage": 30,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وقد سبقت في باب الوضوء."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|2#21",
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "format": "mcq",
+   "prompt": "من الأغسال المسنونة التي عدّها الكتاب:",
+   "options": [
+    "غسل العيدين والاستسقاء والكسوف ودخول مكة",
+    "غسل دخول المسجد والوضوء",
+    "غسل العيدين والجمعة فقط",
+    "غسل الجنابة والحيض والنفاس"
+   ],
+   "answer": "غسل العيدين والاستسقاء والكسوف ودخول مكة",
+   "generated": true,
+   "sourcePage": 31,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ومنها غسل الجمعة، وبعد تغسيل الميت، وللإحرام، وللوقوف بعرفة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|3#1",
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "format": "mcq",
+   "prompt": "الخف في اصطلاح الفقهاء هو:",
+   "options": [
+    "ملبوس للقدم كالجورب من جلد أو غيره",
+    "ما يستر القدم إلى نصف الساق",
+    "ما يلبس في القدم من جلد فقط",
+    "كل ما يلبس في القدم ولو لم يسهل المشي به"
+   ],
+   "answer": "ملبوس للقدم كالجورب من جلد أو غيره",
+   "generated": true,
+   "sourcePage": 32,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالمادة ليست شرطًا عند الشافعية، خلافًا لغيرهم."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|3#2",
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "format": "mcq",
+   "prompt": "حكم المسح على الخفين:",
+   "options": [
+    "واجب في الوضوء والغسل",
+    "جائز بدلًا من غسل القدمين",
+    "سنة مؤكدة لا بدل",
+    "جائز في الوضوء والغسل جميعًا"
+   ],
+   "answer": "جائز بدلًا من غسل القدمين",
+   "generated": true,
+   "sourcePage": 32,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فهو بدل عن الغسل في الوضوء لا في الغسل."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|3#3",
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "format": "mcq",
+   "prompt": "دليل جواز المسح على الخفين:",
+   "options": [
+    "الإجماع فقط دون سنة",
+    "القرآن الكريم نصًّا",
+    "مسحه ﷺ على الخفين",
+    "القياس على التيمم"
+   ],
+   "answer": "مسحه ﷺ على الخفين",
+   "generated": true,
+   "sourcePage": 32,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "رواه البخاري عن سعد بن أبي وقاص."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|3#4",
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "format": "mcq",
+   "prompt": "الحكمة في مشروعية المسح على الخفين:",
+   "options": [
+    "إباحة المشي بالخف في المسجد",
+    "الترخيص في ترك الصلاة عند البرد",
+    "الاستغناء عن الوضوء",
+    "التخفيف والتسهيل في البرد والسفر"
+   ],
+   "answer": "التخفيف والتسهيل في البرد والسفر",
+   "generated": true,
+   "sourcePage": 32,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "حتى لا يكون لأحد عذر في ترك الصلاة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|3#5",
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "format": "mcq",
+   "prompt": "عدد شروط صحة المسح على الخفين:",
+   "options": [
+    "أربعة",
+    "ستة شروط",
+    "خمسة شروط",
+    "ثلاثة شروط"
+   ],
+   "answer": "أربعة",
+   "generated": true,
+   "sourcePage": 32,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ابتداء اللبس بعد كمال الطهارة، والستر، وإمكان المشي، والطهارة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|3#6",
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "format": "mcq",
+   "prompt": "الشرط الأول من شروط المسح على الخفين:",
+   "options": [
+    "أن يكونا أسودين",
+    "أن يلبسهما بعد كامل الطهارة",
+    "أن يكونا جديدين",
+    "أن يكونا من الجلد"
+   ],
+   "answer": "أن يلبسهما بعد كامل الطهارة",
+   "generated": true,
+   "sourcePage": 32,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فلو لبسهما قبل الطهارة لم يصح المسح عليهما."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|3#7",
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "format": "mcq",
+   "prompt": "يشترط في الخفين أن يكونا ساترين:",
+   "options": [
+    "لأصابع القدم فقط",
+    "للعقب فقط",
+    "لمحل غسل الفرض",
+    "إلى نصف الساق"
+   ],
+   "answer": "لمحل غسل الفرض",
+   "generated": true,
+   "sourcePage": 32,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فما لا يستر محل الفرض لا يصح المسح عليه."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|3#8",
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "format": "mcq",
+   "prompt": "يشترط في الخفين أن يسهل بهما:",
+   "options": [
+    "الجري السريع",
+    "الوقوف الطويل",
+    "الصعود على السلم",
+    "تتابع المشي"
+   ],
+   "answer": "تتابع المشي",
+   "generated": true,
+   "sourcePage": 32,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فما لا يمكن المشي به عادة كالخشب لا يصح المسح عليه."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|3#9",
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "format": "mcq",
+   "prompt": "مدة المسح على الخفين للمقيم:",
+   "options": [
+    "يوم وليلة",
+    "يومان وليلتان",
+    "ثلاثة أيام بلياليهن",
+    "أربعون يومًا"
+   ],
+   "answer": "يوم وليلة",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويبدأ حسابها من وقت حصول الحدث."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|3#10",
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "format": "mcq",
+   "prompt": "مدة المسح على الخفين للمسافر:",
+   "options": [
+    "أربعة أيام بلياليها كاملة",
+    "ثلاثة أيام ولياليهن",
+    "عشرة أيام",
+    "يوم وليلة"
+   ],
+   "answer": "ثلاثة أيام ولياليهن",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "من حين انقضاء أول حدث بعد اللبس."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|3#11",
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "format": "mcq",
+   "prompt": "تبدأ مدة المسح على الخفين من:",
+   "options": [
+    "وقت أول صلاة بعد اللبس",
+    "وقت لبس الخف",
+    "وقت الحدث بعد اللبس",
+    "وقت السفر"
+   ],
+   "answer": "وقت الحدث بعد اللبس",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فلا تُحسب المدة من مجرد اللبس."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|3#12",
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "format": "mcq",
+   "prompt": "الواجب في مسح الخف:",
+   "options": [
+    "مسح جميع الخف من أعلاه وأسفله",
+    "مسح الخف ثلاث مرات",
+    "مسح أسفل الخف مما يلاقي الأرض",
+    "ما كان على ظاهر أعلى الخف"
+   ],
+   "answer": "ما كان على ظاهر أعلى الخف",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فلا يجب استيعاب الخف كله."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|3#13",
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "format": "mcq",
+   "prompt": "السنة في مسح الخف أن يكون:",
+   "options": [
+    "خطوطًا من الأعلى إلى الخلف",
+    "مسحة واحدة بأصبع واحد فقط",
+    "ثلاث مسحات متتابعة",
+    "مسحًا بباطن الكف من أسفل"
+   ],
+   "answer": "خطوطًا من الأعلى إلى الخلف",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "يضع أصابعه مفرقة على مقدم رجله من الأعلى ثم يسحبها إلى الخلف."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|3#14",
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "format": "mcq",
+   "prompt": "من مبطلات المسح على الخفين:",
+   "options": [
+    "المشي الكثير بالخف في الطريق",
+    "خلع الخف أو انخلاعه أو تمزقه",
+    "النوم متمكنًا",
+    "الأكل والشرب"
+   ],
+   "answer": "خلع الخف أو انخلاعه أو تمزقه",
+   "generated": true,
+   "sourcePage": 33,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ومبطلاته ثلاثة: الخلع أو التمزق، وانقضاء المدة، وحدوث ما يوجب الغسل."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|3#15",
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "format": "mcq",
+   "prompt": "التيمم في الشرع هو:",
+   "options": [
+    "غسل اليدين بالتراب عند فقد الماء",
+    "إيصال الماء إلى الوجه واليدين",
+    "إيصال تراب طهور للوجه واليدين بنية",
+    "مسح الرأس والقدمين بالتراب"
+   ],
+   "answer": "إيصال تراب طهور للوجه واليدين بنية",
+   "generated": true,
+   "sourcePage": 35,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ولغته: القصد، وحكمه الوجوب عند فقد الماء أو العجز عن استعماله."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|3#16",
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "format": "mcq",
+   "prompt": "فرائض التيمم عند الشافعية:",
+   "options": [
+    "أربعة: النية ومسح الوجه ومسح اليدين والترتيب",
+    "ثلاثة: النية ومسح الوجه ومسح اليدين",
+    "ستة: نقل التراب والنية ومسح الوجه ومسح اليدين والترتيب والتسمية",
+    "خمسة: نقل التراب والنية ومسح الوجه ومسح اليدين والترتيب"
+   ],
+   "answer": "خمسة: نقل التراب والنية ومسح الوجه ومسح اليدين والترتيب",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويكون مسح الوجه واليدين بضربتين."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|3#17",
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "format": "mcq",
+   "prompt": "النية في التيمم:",
+   "options": [
+    "تكفي نية استباحة ما يحتاج إلى طهارة",
+    "لا تشترط النية في التيمم",
+    "تكفي نية رفع الحدث فقط",
+    "يكفي أن ينوي رفع الحدث الأكبر"
+   ],
+   "answer": "تكفي نية استباحة ما يحتاج إلى طهارة",
+   "generated": true,
+   "sourcePage": 36,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأن التيمم لا يرفع حدثًا."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|3#18",
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "format": "mcq",
+   "prompt": "مبطلات التيمم ثلاثة هي:",
+   "options": [
+    "الردة، والسفر، والمرض",
+    "كل ما أبطل الوضوء، ورؤية الماء في غير وقت الصلاة، والردة",
+    "رؤية الماء في وقت الصلاة فقط، والردة",
+    "كل ما أبطل الوضوء، والأكل، والنوم"
+   ],
+   "answer": "كل ما أبطل الوضوء، ورؤية الماء في غير وقت الصلاة، والردة",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فإن رأى الماء في وقت الصلاة لم يبطل تيممه حتى يخرج الوقت."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|3#19",
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "format": "mcq",
+   "prompt": "الجبيرة في اصطلاح الفقهاء هي:",
+   "options": [
+    "الخرقة التي يمسح بها الوجه",
+    "الحجر الذي يستنجى به",
+    "الجبس أو الرباط الذي يوضع على موضع الكسر ويلتئم",
+    "التراب الذي يتيمم به"
+   ],
+   "answer": "الجبس أو الرباط الذي يوضع على موضع الكسر ويلتئم",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ولصاحب الجبائر حكم خاص في المسح عليها."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|3#20",
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "format": "mcq",
+   "prompt": "من سنن التيمم:",
+   "options": [
+    "تغميس الكفين في التراب بقوة",
+    "مسح الرأس مع الوجه",
+    "ترك مسح اليدين",
+    "تفريق أصابعه في كل ضربة وتخفيف التراب من كفيه"
+   ],
+   "answer": "تفريق أصابعه في كل ضربة وتخفيف التراب من كفيه",
+   "generated": true,
+   "sourcePage": 37,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ومنها ألا يرفع يده عن العضو حتى يتم مسحه."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|3#21",
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "format": "mcq",
+   "prompt": "نجاسة الكلب والخنزير تُزال:",
+   "options": [
+    "بغسل سبع مرات إحداهن بالتراب",
+    "برش الماء عليها مرة واحدة",
+    "بغسل ثلاث مرات بالماء الطهور",
+    "بغسل سبع مرات بالماء وحده"
+   ],
+   "answer": "بغسل سبع مرات إحداهن بالتراب",
+   "generated": true,
+   "sourcePage": 39,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهي النجاسة المغلظة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|3#22",
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "format": "mcq",
+   "prompt": "بول الصبي الذكر الذي لم يبلغ الحولين ولم يتناول مأكولًا أو مشروبًا للتغذي:",
+   "options": [
+    "طاهر لا ينجس الثوب",
+    "نجاسة مخففة تكفي فيها رش الماء",
+    "نجاسة مغلظة تغسل سبعًا",
+    "نجاسة متوسطة تغسل حتى تزول"
+   ],
+   "answer": "نجاسة مخففة تكفي فيها رش الماء",
+   "generated": true,
+   "sourcePage": 39,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ولا يشترط سيَلان الماء على ما أصابته."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|4#1",
+   "lessonId": "a|prep-1|fiqh-shafii|any|4",
+   "format": "mcq",
+   "prompt": "الدماء التي تخرج من المرأة ثلاثة هي:",
+   "options": [
+    "الحيض والنفاس والاستحاضة",
+    "النفاس والاستحاضة والقيح",
+    "الحيض والاستحاضة والجرح",
+    "الحيض والنفاس والرعاف"
+   ],
+   "answer": "الحيض والنفاس والاستحاضة",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ولكل نوع منها حكمه في الطهارة والصلاة والصوم."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|4#2",
+   "lessonId": "a|prep-1|fiqh-shafii|any|4",
+   "format": "mcq",
+   "prompt": "الحيض هو:",
+   "options": [
+    "الدم الخارج من الجرح",
+    "الدم الخارج من المرأة على سبيل الصحة",
+    "الدم الخارج في غير أيام الحيض على سبيل المرض",
+    "الدم الخارج عقب الولادة"
+   ],
+   "answer": "الدم الخارج من المرأة على سبيل الصحة",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو المعروف بالدورة الشهرية."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|4#3",
+   "lessonId": "a|prep-1|fiqh-shafii|any|4",
+   "format": "mcq",
+   "prompt": "النفاس هو:",
+   "options": [
+    "الدم الخارج من غير السبيل",
+    "الدم الخارج على سبيل الصحة",
+    "الدم الخارج عقب الولادة",
+    "الدم الخارج على سبيل المرض"
+   ],
+   "answer": "الدم الخارج عقب الولادة",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو أحد الدماء الثلاثة التي تخرج من المرأة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|4#4",
+   "lessonId": "a|prep-1|fiqh-shafii|any|4",
+   "format": "mcq",
+   "prompt": "الاستحاضة هي:",
+   "options": [
+    "الدم الخارج على سبيل الصحة",
+    "الدم الخارج عقب الولادة مباشرة",
+    "الدم الخارج من الجرح أو القيح",
+    "الدم الخارج على سبيل المرض"
+   ],
+   "answer": "الدم الخارج على سبيل المرض",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو دم يخرج على سبيل المرض في غير أيامهما."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|4#5",
+   "lessonId": "a|prep-1|fiqh-shafii|any|4",
+   "format": "mcq",
+   "prompt": "المستحاضة بالنسبة للصلاة والصوم:",
+   "options": [
+    "تتحفظ وتصلي وتصوم",
+    "لا تصلي ولا تصوم حتى تطهر",
+    "تصوم ولا تصلي",
+    "تصلي ولا تصوم"
+   ],
+   "answer": "تتحفظ وتصلي وتصوم",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فدم الاستحاضة لا يمنع الصلاة ولا الصوم."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|4#6",
+   "lessonId": "a|prep-1|fiqh-shafii|any|4",
+   "format": "mcq",
+   "prompt": "أقل زمن الحيض:",
+   "options": [
+    "ثلاثة أيام",
+    "يوم وليلة",
+    "لحظة",
+    "عشرة أيام"
+   ],
+   "answer": "يوم وليلة",
+   "generated": true,
+   "sourcePage": 40,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو أقل ما يتحقق به الحيض في مذهب الشافعي."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|4#7",
+   "lessonId": "a|prep-1|fiqh-shafii|any|4",
+   "format": "mcq",
+   "prompt": "أكثر زمن الحيض:",
+   "options": [
+    "عشرة أيام بلياليها كاملة",
+    "ستون يومًا",
+    "خمسة عشر يومًا بلياليها",
+    "أربعون يومًا"
+   ],
+   "answer": "خمسة عشر يومًا بلياليها",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وغالب الحيض ستة أو سبعة أيام."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|4#8",
+   "lessonId": "a|prep-1|fiqh-shafii|any|4",
+   "format": "mcq",
+   "prompt": "غالب مدة الحيض:",
+   "options": [
+    "خمسة عشر يومًا بلياليها",
+    "أربعون يومًا",
+    "يوم وليلة",
+    "ستة أيام أو سبعة"
+   ],
+   "answer": "ستة أيام أو سبعة",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والمرجع في الزيادة والنقصان إلى العادة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|4#9",
+   "lessonId": "a|prep-1|fiqh-shafii|any|4",
+   "format": "mcq",
+   "prompt": "أقل زمن النفاس:",
+   "options": [
+    "لحظة",
+    "أربعون يومًا",
+    "يوم وليلة",
+    "عشرة أيام"
+   ],
+   "answer": "لحظة",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فقد ينزل الدم ساعة ثم ينقطع."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|4#10",
+   "lessonId": "a|prep-1|fiqh-shafii|any|4",
+   "format": "mcq",
+   "prompt": "أكثر زمن النفاس:",
+   "options": [
+    "عشرة أيام",
+    "ستون يومًا",
+    "أربعون يومًا",
+    "خمسة عشر يومًا"
+   ],
+   "answer": "ستون يومًا",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ولا حد لأقل النفاس."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|4#11",
+   "lessonId": "a|prep-1|fiqh-shafii|any|4",
+   "format": "mcq",
+   "prompt": "غالب مدة النفاس:",
+   "options": [
+    "عشرة أيام",
+    "خمسة عشر يومًا",
+    "أربعون يومًا",
+    "ستون يومًا"
+   ],
+   "answer": "أربعون يومًا",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والأكثر ستون، فما زاد على الغالب يُنظر فيه."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|4#12",
+   "lessonId": "a|prep-1|fiqh-shafii|any|4",
+   "format": "mcq",
+   "prompt": "من الأمور التي تحرم بالحيض والنفاس:",
+   "options": [
+    "الصوم دون الصلاة",
+    "جماع الزوج دون الصلاة",
+    "الصلاة والصوم دون قراءة القرآن أصلًا",
+    "الصلاة والصوم والطواف والجماع"
+   ],
+   "answer": "الصلاة والصوم والطواف والجماع",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وكذلك مس المصحف ومحله والمكث في المسجد."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|4#13",
+   "lessonId": "a|prep-1|fiqh-shafii|any|4",
+   "format": "mcq",
+   "prompt": "حكم الصوم في زمن الحيض والنفاس:",
+   "options": [
+    "يحرم فرضًا كان أو نفلًا",
+    "يكره فقط",
+    "يحرم الفرض ويجوز النفل مع الكراهة",
+    "يجوز بلا كراهة"
+   ],
+   "answer": "يحرم فرضًا كان أو نفلًا",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويجب قضاء الفرض دون النفل."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|4#14",
+   "lessonId": "a|prep-1|fiqh-shafii|any|4",
+   "format": "mcq",
+   "prompt": "المكث في المسجد في زمن الحيض والنفاس:",
+   "options": [
+    "يجوز بلا كراهة",
+    "يحرم",
+    "يجوز مع الكراهة",
+    "يجوز إن كان للتعلم"
+   ],
+   "answer": "يحرم",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو من الأمور التي عدّها الكتاب في المحرمات بالحيض والنفاس."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|4#15",
+   "lessonId": "a|prep-1|fiqh-shafii|any|4",
+   "format": "mcq",
+   "prompt": "أباح الكتاب للمرأة الحائض عند الضرورة أن:",
+   "options": [
+    "تصوم الفرض",
+    "تدخل المسجد وتصلي",
+    "تلبس القفازين وتقرأ",
+    "تطوف بالبيت"
+   ],
+   "answer": "تلبس القفازين وتقرأ",
+   "generated": true,
+   "sourcePage": 41,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأن عذرها خارج عن إرادتها، بخلاف الجنب."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|4#16",
+   "lessonId": "a|prep-1|fiqh-shafii|any|4",
+   "format": "mcq",
+   "prompt": "الصلاة في اللغة:",
+   "options": [
+    "الطهارة والنية",
+    "التكبير والتسليم",
+    "القيام والركوع",
+    "الدعاء"
+   ],
+   "answer": "الدعاء",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وأما في الشرع فأقوال وأفعال مخصوصة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|4#17",
+   "lessonId": "a|prep-1|fiqh-shafii|any|4",
+   "format": "mcq",
+   "prompt": "الصلاة في الشرع:",
+   "options": [
+    "أقوال وأفعال مفتتحة بالتكبير مختتمة بالتسليم",
+    "دعاء مطلق في أي وقت",
+    "أقوال فقط بلا أفعال",
+    "أفعال فقط بلا أقوال"
+   ],
+   "answer": "أقوال وأفعال مفتتحة بالتكبير مختتمة بالتسليم",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهي الأقوال الخمسة والأفعال الثمانية."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|4#18",
+   "lessonId": "a|prep-1|fiqh-shafii|any|4",
+   "format": "mcq",
+   "prompt": "الأفعال في الصلاة:",
+   "options": [
+    "خمسة أشياء",
+    "ثمانية أشياء",
+    "ستة أشياء",
+    "عشرة أشياء"
+   ],
+   "answer": "ثمانية أشياء",
+   "generated": true,
+   "sourcePage": 47,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "أولها النية وآخرها الترتيب."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|4#19",
+   "lessonId": "a|prep-1|fiqh-shafii|any|4",
+   "format": "mcq",
+   "prompt": "فُرضت الصلاة ليلة الإرساء قبل الهجرة:",
+   "options": [
+    "سبع صلوات صارت خمسًا",
+    "ثلاث صلوات صارت خمسًا",
+    "خمسين صلاة صارت خمسًا في العمل",
+    "خمس صلوات من أول الأمر"
+   ],
+   "answer": "خمسين صلاة صارت خمسًا في العمل",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فهي خمس في العمل وخمسون في الأجر."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|5#1",
+   "lessonId": "a|prep-1|fiqh-shafii|any|5",
+   "format": "mcq",
+   "prompt": "عدد شروط وجوب الصلاة:",
+   "options": [
+    "أربعة: الإسلام والبلوغ والعقل والنقاء",
+    "ستة شروط",
+    "خمسة: الإسلام والبلوغ والعقل والذكورة والإقامة",
+    "ثلاثة: الإسلام والبلوغ والعقل"
+   ],
+   "answer": "أربعة: الإسلام والبلوغ والعقل والنقاء",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فلا تجب الصلاة على من فقد شرطًا منها."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|5#2",
+   "lessonId": "a|prep-1|fiqh-shafii|any|5",
+   "format": "mcq",
+   "prompt": "يأمر الولي الصبي بالصلاة بعد:",
+   "options": [
+    "البلوغ",
+    "سبع سنين، ويضرب على تركها بعد عشر",
+    "عشر سنين فقط",
+    "خمس سنين"
+   ],
+   "answer": "سبع سنين، ويضرب على تركها بعد عشر",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والضرب هنا تأديب وتعليم لا تعذيب."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|5#3",
+   "lessonId": "a|prep-1|fiqh-shafii|any|5",
+   "format": "mcq",
+   "prompt": "الحكمة في أمر الصبي بالصلاة منذ الصغر:",
+   "options": [
+    "ليثاب عليها ثواب المكلف في الصغر",
+    "لتجب عليه قبل البلوغ",
+    "ليتعودها فلا يتركها في الكبر",
+    "لتسقط عنه بعد البلوغ"
+   ],
+   "answer": "ليتعودها فلا يتركها في الكبر",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو مقصد تربوي في التربية على العبادة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|5#4",
+   "lessonId": "a|prep-1|fiqh-shafii|any|5",
+   "format": "mcq",
+   "prompt": "الصلاة لا تجب على المجنون والمغمى عليه والسكران غير المتعدي:",
+   "options": [
+    "ويقضون الصلاة دون الصوم",
+    "ويجب عليهم القضاء إذا أفاقوا",
+    "يقضون صلاة يوم واحد",
+    "ولا قضاء عليهم إذا أفاقوا"
+   ],
+   "answer": "ولا قضاء عليهم إذا أفاقوا",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأن التكليف مشروط بالعقل."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|5#5",
+   "lessonId": "a|prep-1|fiqh-shafii|any|5",
+   "format": "mcq",
+   "prompt": "الحائض والنفساء بالنسبة للصلاة:",
+   "options": [
+    "لا تجب عليهما ولا قضاء عليهما",
+    "تجب عليهما",
+    "لا تجب عليهما ويجب القضاء",
+    "تجب عليهما إن طهرتا في الوقت نفسه"
+   ],
+   "answer": "لا تجب عليهما ولا قضاء عليهما",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "بخلاف الصوم، فإنه يجب قضاؤه."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|5#6",
+   "lessonId": "a|prep-1|fiqh-shafii|any|5",
+   "format": "mcq",
+   "prompt": "عدد الصلوات التي تسن فيها الجماعة:",
+   "options": [
+    "أربع",
+    "خمس صلوات",
+    "ست",
+    "ثلاث"
+   ],
+   "answer": "خمس صلوات",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهي صلاة العيدين وصلاة الكسوف للشمس والخسوف للقمر وصلاة الاستسقاء."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|5#7",
+   "lessonId": "a|prep-1|fiqh-shafii|any|5",
+   "format": "mcq",
+   "prompt": "صلاة الكسوف تسن لها الجماعة، وهي:",
+   "options": [
+    "للخسوف والاستسقاء معًا",
+    "للعيدين",
+    "للشمس، وللقمر الخسوف",
+    "للقمر، وللشمس الخسوف"
+   ],
+   "answer": "للشمس، وللقمر الخسوف",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالكسوف للشمس والخسوف للقمر."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|5#8",
+   "lessonId": "a|prep-1|fiqh-shafii|any|5",
+   "format": "mcq",
+   "prompt": "عدد ركعات السنن التابعة للفرائض:",
+   "options": [
+    "إحدى عشرة ركعة",
+    "عشر ركعات",
+    "عشرون ركعة",
+    "سبع عشرة ركعة"
+   ],
+   "answer": "سبع عشرة ركعة",
+   "generated": true,
+   "sourcePage": 50,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهي السنن التابعة للفرائض."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|5#9",
+   "lessonId": "a|prep-1|fiqh-shafii|any|5",
+   "format": "mcq",
+   "prompt": "أقل الوتر وأكثره:",
+   "options": [
+    "أقله ركعة وأكثره إحدى عشرة",
+    "أقله ركعة، وأكثره ثلاث",
+    "أقله ثلاث، وأكثره عشرون",
+    "أقله ركعتان، وأكثره ثلاث ركعات"
+   ],
+   "answer": "أقله ركعة وأكثره إحدى عشرة",
+   "generated": true,
+   "sourcePage": 51,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ووقته بين صلاة العشاء وطلوع الفجر الصادق."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|5#10",
+   "lessonId": "a|prep-1|fiqh-shafii|any|5",
+   "format": "mcq",
+   "prompt": "وقت صلاة الوتر:",
+   "options": [
+    "بعد المغرب وقبل العشاء",
+    "بين العشاء وطلوع الفجر",
+    "بعد طلوع الفجر",
+    "في أي وقت من الليل والنهار"
+   ],
+   "answer": "بين العشاء وطلوع الفجر",
+   "generated": true,
+   "sourcePage": 51,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فلا يكون قبل العشاء ولا بعد طلوع الفجر."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|5#11",
+   "lessonId": "a|prep-1|fiqh-shafii|any|5",
+   "format": "mcq",
+   "prompt": "عدد الرواتب المؤكدة غير الوتر:",
+   "options": [
+    "سبع عشرة ركعة",
+    "اثنتا عشرة ركعة",
+    "عشر ركعات",
+    "ثماني ركعات"
+   ],
+   "answer": "عشر ركعات",
+   "generated": true,
+   "sourcePage": 51,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ركعتان قبل الصبح وقبل الظهر وبعده وبعد المغرب وبعد العشاء."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|5#12",
+   "lessonId": "a|prep-1|fiqh-shafii|any|5",
+   "format": "mcq",
+   "prompt": "ركعتا الفجر من:",
+   "options": [
+    "النوافل المستقلة",
+    "الصلوات التي تسن فيها الجماعة",
+    "السنن غير المؤكدة",
+    "الرواتب المؤكدة"
+   ],
+   "answer": "الرواتب المؤكدة",
+   "generated": true,
+   "sourcePage": 51,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهي أول الرواتب المؤكدة العشر."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|5#13",
+   "lessonId": "a|prep-1|fiqh-shafii|any|5",
+   "format": "mcq",
+   "prompt": "النوافل المؤكدة المستقلة غير التابعة للفرائض:",
+   "options": [
+    "ثلاث: التهجد والضحى والتراويح",
+    "خمس: التهجد والضحى والتراويح والعيدين والاستسقاء",
+    "اثنتان: الضحى والتراويح",
+    "أربع: التهجد والضحى والتراويح والوتر"
+   ],
+   "answer": "ثلاث: التهجد والضحى والتراويح",
+   "generated": true,
+   "sourcePage": 51,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهي غير التابعة للفرائض."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|5#14",
+   "lessonId": "a|prep-1|fiqh-shafii|any|5",
+   "format": "mcq",
+   "prompt": "عدد شروط صحة الصلاة عند الشافعية:",
+   "options": [
+    "خمسة شروط",
+    "سبعة شروط",
+    "ستة شروط",
+    "تسعة شروط"
+   ],
+   "answer": "سبعة شروط",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "أولها الطهارة من الحدث الأكبر والأصغر عند القدرة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|5#15",
+   "lessonId": "a|prep-1|fiqh-shafii|any|5",
+   "format": "mcq",
+   "prompt": "الفرق بين الشرط والركن في الصلاة:",
+   "options": [
+    "لا فرق بينهما في الحكم",
+    "الشرط يترك عمدًا، والركن لا يترك",
+    "الشرط يتوقف عليه صحتها وليس جزءًا منها، والركن جزء منها",
+    "الشرط جزء منها، والركن ليس جزءًا"
+   ],
+   "answer": "الشرط يتوقف عليه صحتها وليس جزءًا منها، والركن جزء منها",
+   "generated": true,
+   "sourcePage": 52,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "كتكبيرة الإحرام ركن، والطهارة شرط."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|5#16",
+   "lessonId": "a|prep-1|fiqh-shafii|any|5",
+   "format": "mcq",
+   "prompt": "عدد أركان الصلاة عند الشافعية وأولها:",
+   "options": [
+    "خمسة أركان، أولها النية",
+    "سبعة عشر ركنًا، أولها تكبيرة الإحرام",
+    "ثمانية أركان، أولها القيام",
+    "ثمانية عشر ركنًا، أولها النية"
+   ],
+   "answer": "ثمانية عشر ركنًا، أولها النية",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والركن الثاني: القيام عند القدرة عليه، فمن عجز قعد كيف شاء."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|5#17",
+   "lessonId": "a|prep-1|fiqh-shafii|any|5",
+   "format": "mcq",
+   "prompt": "يجوز ترك استقبال القبلة في الصلاة في حالتين هما:",
+   "options": [
+    "شدة الخوف، والنافلة في السفر على الراحلة",
+    "المرض، وصلاة العيدين",
+    "الخوف، وصلاة الجمعة",
+    "المرض، والسفر في البحر"
+   ],
+   "answer": "شدة الخوف، والنافلة في السفر على الراحلة",
+   "generated": true,
+   "sourcePage": 53,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالاستقبال شرط في غير هاتين الحالتين."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|5#18",
+   "lessonId": "a|prep-1|fiqh-shafii|any|5",
+   "format": "mcq",
+   "prompt": "الأذان في اللغة هو:",
+   "options": [
+    "الإقامة على الصلاة",
+    "الإعلام",
+    "ذكر مخصوص بدخول الوقت",
+    "النداء إلى المسجد"
+   ],
+   "answer": "الإعلام",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وشرعًا: ذكر مخصوص للإعلام بدخول وقت صلاة مفروضة معروفة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|5#19",
+   "lessonId": "a|prep-1|fiqh-shafii|any|5",
+   "format": "mcq",
+   "prompt": "ألفاظ الأذان:",
+   "options": [
+    "مثنى إلا التكبير في أوله ثلاثًا",
+    "كلها مفردة بلا استثناء",
+    "مثنى إلا التكبير أوله فأربع، وإلا التوحيد آخره فواحد",
+    "كلها مثنى بما فيها التوحيد، والتكبير أولًا مرتين"
+   ],
+   "answer": "مثنى إلا التكبير أوله فأربع، وإلا التوحيد آخره فواحد",
+   "generated": true,
+   "sourcePage": 55,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والأذان والإقامة من سنن الصلاة قبل الدخول فيها."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|5#20",
+   "lessonId": "a|prep-1|fiqh-shafii|any|5",
+   "format": "mcq",
+   "prompt": "هيئات الصلاة عند الشافعية:",
+   "options": [
+    "خمس هيئات، وهي أركان",
+    "عشر هيئات، وهي واجبات",
+    "سبع هيئات، وتُترك بسجود السهو",
+    "خمس عشرة هيئة، وهي السنة التي لا تُترك بسجود السهو"
+   ],
+   "answer": "خمس عشرة هيئة، وهي السنة التي لا تُترك بسجود السهو",
+   "generated": true,
+   "sourcePage": 57,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "منها رفع الكفين حذو منكبيه عند تكبيرة الإحرام."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|6#1",
+   "lessonId": "a|prep-1|fiqh-shafii|any|6",
+   "format": "mcq",
+   "prompt": "عدد ما تخالف فيه المرأة الرجل في الصلاة:",
+   "options": [
+    "خمسة أشياء",
+    "ثلاثة أشياء فقط",
+    "عشرة أشياء",
+    "سبعة أشياء"
+   ],
+   "answer": "خمسة أشياء",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهي في هيئة الركوع والسجود والجهر والتنبيه والعورة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|6#2",
+   "lessonId": "a|prep-1|fiqh-shafii|any|6",
+   "format": "mcq",
+   "prompt": "المرأة في الركوع والسجود:",
+   "options": [
+    "ترفع بطنها عن فخذيها",
+    "تضم مرفقيها إلى جنبيها",
+    "تمد ذراعيها على الأرض",
+    "تباعد مرفقيها عن جنبيها كالرجل"
+   ],
+   "answer": "تضم مرفقيها إلى جنبيها",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأن حالها مبني على الستر، بخلاف الرجل."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|6#3",
+   "lessonId": "a|prep-1|fiqh-shafii|any|6",
+   "format": "mcq",
+   "prompt": "الرجل في الركوع والسجود:",
+   "options": [
+    "يضم مرفقيه إلى جنبيه ويلصق بطنه",
+    "يلصق بطنه بفخذيه",
+    "يباعد مرفقيه ويرفع بطنه",
+    "يضع يديه على رأسه"
+   ],
+   "answer": "يباعد مرفقيه ويرفع بطنه",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والمرأة بخلافه في الأمرين."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|6#4",
+   "lessonId": "a|prep-1|fiqh-shafii|any|6",
+   "format": "mcq",
+   "prompt": "المرأة في موضع الجهر من الصلاة:",
+   "options": [
+    "تجهر في الفرائض دون النوافل",
+    "تجهر في الفجر والمغرب",
+    "تجهر كالرجل",
+    "تخفض صوتها"
+   ],
+   "answer": "تخفض صوتها",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأن صوتها قد يكون مظنة فتنة، ولأن حالها مبني على الستر."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|6#5",
+   "lessonId": "a|prep-1|fiqh-shafii|any|6",
+   "format": "mcq",
+   "prompt": "إذا احتاجت المرأة إلى تنبيه غيرها في الصلاة فإنها:",
+   "options": [
+    "تصفق",
+    "تقول سبحان الله",
+    "تنبه بالجهر",
+    "تتكلم"
+   ],
+   "answer": "تصفق",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "أما الرجل فيقول سبحان الله بقصد الذكر."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|6#6",
+   "lessonId": "a|prep-1|fiqh-shafii|any|6",
+   "format": "mcq",
+   "prompt": "عورة الرجل في الصلاة:",
+   "options": [
+    "ما بين الصدر والركبة",
+    "ما بين سرته وركبته",
+    "جميع بدنه إلا الوجه والكفين",
+    "العورة المغلظة فقط"
+   ],
+   "answer": "ما بين سرته وركبته",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والمرأة جميع بدنها عورة في الصلاة إلا الوجه والكفين."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|6#7",
+   "lessonId": "a|prep-1|fiqh-shafii|any|6",
+   "format": "mcq",
+   "prompt": "عورة المرأة في الصلاة:",
+   "options": [
+    "ما بين السرة والركبة",
+    "جميع بدنها إلا الوجه والكفين والقدمين",
+    "جميع بدنها إلا الوجه والكفين",
+    "جميع بدنها إلا الوجه"
+   ],
+   "answer": "جميع بدنها إلا الوجه والكفين",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو من المخالفات الخمس بينها وبين الرجل."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|6#8",
+   "lessonId": "a|prep-1|fiqh-shafii|any|6",
+   "format": "mcq",
+   "prompt": "عدد مبطلات الصلاة كما عدّها الكتاب:",
+   "options": [
+    "سبعة",
+    "ثلاثة عشر",
+    "تسعة",
+    "أحد عشر"
+   ],
+   "answer": "أحد عشر",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "منها الكلام والعمل الكثير والحدث وتغيير النية والقهقهة والردة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|6#9",
+   "lessonId": "a|prep-1|fiqh-shafii|any|6",
+   "format": "mcq",
+   "prompt": "الكلام الصالح لخطاب الآدميين في الصلاة:",
+   "options": [
+    "يبطلها",
+    "مكروه لا يبطل",
+    "يبطلها إن كان كثيرًا فقط",
+    "لا يبطلها إن كان قليلًا"
+   ],
+   "answer": "يبطلها",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فهو من مبطلات الصلاة بإطلاق."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|6#10",
+   "lessonId": "a|prep-1|fiqh-shafii|any|6",
+   "format": "mcq",
+   "prompt": "العمل الكثير المتوالي في الصلاة:",
+   "options": [
+    "لا يبطلها بحال",
+    "يبطلها، كثلاث خطوات متوالية",
+    "يبطلها إن كان أكثر من عشر خطوات",
+    "مكروه فقط"
+   ],
+   "answer": "يبطلها، كثلاث خطوات متوالية",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والقليل المعتاد لا يبطل."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|6#11",
+   "lessonId": "a|prep-1|fiqh-shafii|any|6",
+   "format": "mcq",
+   "prompt": "الحدث الأكبر أو الأصغر في الصلاة قبل التسليمة الأولى:",
+   "options": [
+    "لا يبطلها إن كان خطأ",
+    "يبطلها إن كان عمدًا فقط",
+    "يبطلها ولو سهوًا أو خطأ",
+    "لا يبطلها إن كان سهوًا أو خطأ"
+   ],
+   "answer": "يبطلها ولو سهوًا أو خطأ",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالحدث يقطع الصلاة قبل تمامها بالتسليمة الأولى."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|6#12",
+   "lessonId": "a|prep-1|fiqh-shafii|any|6",
+   "format": "mcq",
+   "prompt": "إذا كُشف بعض العورة في الصلاة عمدًا فإن الصلاة:",
+   "options": [
+    "لا تبطل مطلقًا",
+    "تبطل إن كان الكشف كثيرًا فقط",
+    "لا تبطل إن كان الكشف قليلًا",
+    "تبطل"
+   ],
+   "answer": "تبطل",
+   "generated": true,
+   "sourcePage": 59,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "أما إن كشفها الريح فسترها في الحال لم تبطل."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|6#13",
+   "lessonId": "a|prep-1|fiqh-shafii|any|6",
+   "format": "mcq",
+   "prompt": "القهقهة في الصلاة، وهي الضحك مع صوت:",
+   "options": [
+    "تبطل الصلاة",
+    "مكروهة فقط",
+    "لا تبطلها",
+    "تبطلها إن كانت ثلاث مرات"
+   ],
+   "answer": "تبطل الصلاة",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والتبسم بلا صوت لا يبطل."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|6#14",
+   "lessonId": "a|prep-1|fiqh-shafii|any|6",
+   "format": "mcq",
+   "prompt": "من عجز عن القيام في الفريضة لمشقة تذهب خشوعه أو كماله:",
+   "options": [
+    "صلى مضطجعًا",
+    "صلى جالسًا على أي صورة شاء",
+    "أومأ بأجفانه",
+    "صلى مستلقيًا على ظهره ورجلاه للقبلة"
+   ],
+   "answer": "صلى جالسًا على أي صورة شاء",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ثم إن عجز عن الجلوس صلى مضطجعًا."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|6#15",
+   "lessonId": "a|prep-1|fiqh-shafii|any|6",
+   "format": "mcq",
+   "prompt": "إن عجز المصلي عن الإيماء بأجفانه فإنه:",
+   "options": [
+    "يؤخر الصلاة",
+    "يصلي مستلقيًا",
+    "يجري الأركان على قلبه",
+    "يسقط عنه الفرض"
+   ],
+   "answer": "يجري الأركان على قلبه",
+   "generated": true,
+   "sourcePage": 60,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالصلاة لا تسقط ما دام العقل قائمًا."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|6#16",
+   "lessonId": "a|prep-1|fiqh-shafii|any|6",
+   "format": "mcq",
+   "prompt": "سجود السهو في اللغة هو:",
+   "options": [
+    "ترك السنة عمدًا",
+    "الخلل الواقع في الصلاة",
+    "الزيادة في الصلاة",
+    "نسيان الشيء والغفلة عنه"
+   ],
+   "answer": "نسيان الشيء والغفلة عنه",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وشرعًا: الخلل الواقع في الصلاة نتيجة النسيان."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|6#17",
+   "lessonId": "a|prep-1|fiqh-shafii|any|6",
+   "format": "mcq",
+   "prompt": "الحكمة في مشروعية سجود السهو:",
+   "options": [
+    "جبر الخلل الحاصل بترك سنة أو زيادة شيء",
+    "زيادة الأجر على كل صلاة",
+    "تعويض الصلاة الفائتة",
+    "إسقاط الفرض عن الناسي"
+   ],
+   "answer": "جبر الخلل الحاصل بترك سنة أو زيادة شيء",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فيسجد جبرًا لما وقع في صلاته."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|6#18",
+   "lessonId": "a|prep-1|fiqh-shafii|any|6",
+   "format": "mcq",
+   "prompt": "الأبعاض الستة التي تُجبر بسجود السهو منها:",
+   "options": [
+    "القيام والاعتدال والجلوس بين السجدتين",
+    "التشهد الأول والقعود له والقنوت في الصبح",
+    "الركوع والسجود والتسليمة الأولى",
+    "الفاتحة وتكبيرة الإحرام والنية"
+   ],
+   "answer": "التشهد الأول والقعود له والقنوت في الصبح",
+   "generated": true,
+   "sourcePage": 62,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهي الأبعاض الستة المذكورة في الكتاب."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|6#19",
+   "lessonId": "a|prep-1|fiqh-shafii|any|6",
+   "format": "mcq",
+   "prompt": "من أدرك الإمام في غير الركوع كالاعتدال وما بعده فإنه:",
+   "options": [
+    "يوافقه وتُحتسب له ركعة كاملة",
+    "لا يوافقه وينتظر الركعة التالية",
+    "يوافقه في أفعاله ولا تُحتسب له ركعة",
+    "تبطل صلاته من أولها"
+   ],
+   "answer": "يوافقه في أفعاله ولا تُحتسب له ركعة",
+   "generated": true,
+   "sourcePage": 66,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وله ثواب عمله في تلك الركعة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|6#20",
+   "lessonId": "a|prep-1|fiqh-shafii|any|6",
+   "format": "mcq",
+   "prompt": "الاقتداء بإمام تُذاع صلاته بالمذياع أو التلفاز:",
+   "options": [
+    "يجوز في الفرائض دون النوافل",
+    "يجوز إن كان عالمًا بانتقالاته",
+    "يجوز إن كان قريبًا من المسجد",
+    "لا يجوز لمن يسمعه أو يشاهده"
+   ],
+   "answer": "لا يجوز لمن يسمعه أو يشاهده",
+   "generated": true,
+   "sourcePage": 66,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وإن كان سامعًا لكلامه وعالمًا بانتقالاته."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|7#1",
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "format": "mcq",
+   "prompt": "القصر في الصلاة هو:",
+   "options": [
+    "أن يصلي الرباعية ركعتين في السفر",
+    "أن يصلي الصلاة قبل وقتها",
+    "أن يصلي الصلاة جالسًا",
+    "أن يجمع بين صلاتين في وقت واحد بلا عذر"
+   ],
+   "answer": "أن يصلي الرباعية ركعتين في السفر",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وحكمه الجواز بشروط، لا الوجوب."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|7#2",
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "format": "mcq",
+   "prompt": "حكم قصر الصلاة في السفر:",
+   "options": [
+    "مباح بلا شروط",
+    "جائز بشروط",
+    "سنة مؤكدة",
+    "واجب"
+   ],
+   "answer": "جائز بشروط",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فمن أتم فصلاته صحيحة، لكن القصر رخصة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|7#3",
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "format": "mcq",
+   "prompt": "يشترط للقصر أن يكون السفر:",
+   "options": [
+    "في معصية أو غيرها",
+    "في البحر أو الجو فقط",
+    "في غير معصية",
+    "في الطاعة فقط"
+   ],
+   "answer": "في غير معصية",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فرخصة السفر لا تُستعمل في معصية الله."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|7#4",
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "format": "mcq",
+   "prompt": "مسافة السفر التي يجوز بها القصر في الأصح:",
+   "options": [
+    "عشرة فراسخ",
+    "أربعة فراسخ",
+    "مئة كيلومتر",
+    "ستة عشر فرسخًا، نحو ٧٧ كم"
+   ],
+   "answer": "ستة عشر فرسخًا، نحو ٧٧ كم",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "والتقدير المعاصر المذكور في الكتاب ٧٧ كم و٢٣٢ مترًا."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|7#5",
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "format": "mcq",
+   "prompt": "القصر يكون في:",
+   "options": [
+    "الصلاة الرباعية فقط",
+    "الصلاة الثنائية والثلاثية والرباعية",
+    "الصلاة الثلاثية فقط",
+    "الصلاة الثنائية فقط"
+   ],
+   "answer": "الصلاة الرباعية فقط",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فلا تقصر الصبح ولا المغرب."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|7#6",
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "format": "mcq",
+   "prompt": "يشترط في نية القصر أن تكون:",
+   "options": [
+    "بعد الفراغ من الصلاة",
+    "مع الإحرام بالصلاة",
+    "بعد الركعة الأولى",
+    "قبل دخول الوقت"
+   ],
+   "answer": "مع الإحرام بالصلاة",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فلو نوى القصر بعد الإحرام لم يعتد بها."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|7#7",
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "format": "mcq",
+   "prompt": "من شروط القصر ألا:",
+   "options": [
+    "يصلي في المسجد جماعة",
+    "يصلي خلف مسافر",
+    "يأتم المسافر بمقيم",
+    "يصلي جماعة"
+   ],
+   "answer": "يأتم المسافر بمقيم",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فإن ائتم بمقيم لزمه الإتمام."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|7#8",
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "format": "mcq",
+   "prompt": "من شروط القصر دوام السفر و:",
+   "options": [
+    "أن يكون معه رفيق",
+    "أن يكون السفر إلى مكة",
+    "أن يكون في البر",
+    "أن يقصد موضعًا معلومًا"
+   ],
+   "answer": "أن يقصد موضعًا معلومًا",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فلا قصر في السفر بلا غاية معلومة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|7#9",
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "format": "mcq",
+   "prompt": "الحكمة في مشروعية القصر:",
+   "options": [
+    "التخفيف عن المسافر في سفره",
+    "تسهيل الجمع بين الصلوات فقط",
+    "الترخيص في ترك الصلاة",
+    "الإسراع في أداء الصلاة"
+   ],
+   "answer": "التخفيف عن المسافر في سفره",
+   "generated": true,
+   "sourcePage": 67,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "من ركوب ومشي وحمل أثقال وألم فراق الأهل."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|7#10",
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "format": "mcq",
+   "prompt": "الجمع الذي يجوز للمسافر:",
+   "options": [
+    "بين العصر والمغرب",
+    "بين الظهر والعصر، والمغرب والعشاء",
+    "بين العشاء والفجر",
+    "بين الصبح والظهر"
+   ],
+   "answer": "بين الظهر والعصر، والمغرب والعشاء",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فلا يجمع بين غير هذين الزوجين."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|7#11",
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "format": "mcq",
+   "prompt": "إذا نوى المسافر الإقامة ثلاثة أيام فما دونها فإنه:",
+   "options": [
+    "يتم الصلاة",
+    "يجب عليه الجمع",
+    "يقصر الصلاة",
+    "يقصر يومًا واحدًا ثم يتم"
+   ],
+   "answer": "يقصر الصلاة",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وإذا نوى الإقامة أربعة أيام فما فوقها أتم من أول يوم."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|7#12",
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "format": "mcq",
+   "prompt": "إذا نوى المسافر الإقامة أربعة أيام فما فوقها فإنه:",
+   "options": [
+    "يقصر يومين ثم يتم",
+    "يقصر حتى تنقضي الأربعة",
+    "يقصر إن كانت الإقامة لعمل",
+    "يتم الصلاة من أول يوم"
+   ],
+   "answer": "يتم الصلاة من أول يوم",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأن حكم السفر ينقطع بنية الإقامة المديدة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|7#13",
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "format": "mcq",
+   "prompt": "من شروط جمع التقديم:",
+   "options": [
+    "الترتيب بين الصلاتين ونية الجمع",
+    "عدم الترتيب بين الصلاتين",
+    "أن تكون الصلاتان في وقت الثانية",
+    "نية الجمع في الصلاة الثانية"
+   ],
+   "answer": "الترتيب بين الصلاتين ونية الجمع",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ومن شروطه أيضًا دوام السفر إلى الدخول في الصلاة الثانية."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|7#14",
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "format": "mcq",
+   "prompt": "الموالاة بين الصلاتين في جمع التقديم معناها:",
+   "options": [
+    "أن يقدم العصر على الظهر",
+    "ألا يفصل بينهما بفاصل طويل",
+    "أن يصليهما في وقت الثانية معًا",
+    "أن يصليهما منفردًا"
+   ],
+   "answer": "ألا يفصل بينهما بفاصل طويل",
+   "generated": true,
+   "sourcePage": 68,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فهي شرط ثالث من شروط جمع التقديم."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|7#15",
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "format": "mcq",
+   "prompt": "الجمع بين الصلاتين بسبب المطر:",
+   "options": [
+    "لا يجوز الجمع بسبب المطر",
+    "جمع تقديم وتأخير على السواء",
+    "جمع تقديم لا جمع تأخير",
+    "جمع تأخير لا جمع تقديم"
+   ],
+   "answer": "جمع تقديم لا جمع تأخير",
+   "generated": true,
+   "sourcePage": 69,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "بشرط أن يبل المطر ثوبه أو نعله وتلحقه مشقة في طريقه."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|7#16",
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "format": "mcq",
+   "prompt": "حكم صلاة الجمعة وعدد ركعاتها:",
+   "options": [
+    "سنة مؤكدة، وركعتان",
+    "فرض كفاية، وأربع ركعات",
+    "فرض عين، وأربع ركعات",
+    "فرض عين على من تحققت فيه شروطها، وركعتان"
+   ],
+   "answer": "فرض عين على من تحققت فيه شروطها، وركعتان",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لقوله تعالى: إذا نودي للصلاة من يوم الجمعة فاسعوا إلى ذكر الله."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|7#17",
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "format": "mcq",
+   "prompt": "الحكمة في مشروعية صلاة الجمعة:",
+   "options": [
+    "اجتماع أهل البلد أسبوعيًا لما فيه من الألفة والتراحم",
+    "التخفيف عن الناس في يوم الراحة",
+    "إسقاط الظهر عن أهل البلد",
+    "الاجتماع لسماع القرآن فقط"
+   ],
+   "answer": "اجتماع أهل البلد أسبوعيًا لما فيه من الألفة والتراحم",
+   "generated": true,
+   "sourcePage": 70,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فيجتمعون في مكان واحد مرة كل أسبوع."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|7#18",
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "format": "mcq",
+   "prompt": "من سنن يوم الجمعة:",
+   "options": [
+    "ترك الغسل والطيب",
+    "لبس الثياب البيض وقص الأظافر والطيب وقراءة الكهف",
+    "الصيام فيه دون سائر الأيام",
+    "الخطبة جالسًا"
+   ],
+   "answer": "لبس الثياب البيض وقص الأظافر والطيب وقراءة الكهف",
+   "generated": true,
+   "sourcePage": 72,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ومنها الإنصات والسكوت وقت الخطبة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|7#19",
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "format": "mcq",
+   "prompt": "الإنصات وقت الخطبة:",
+   "options": [
+    "لا يشرع في الجمعة",
+    "واجب على من بعُد عن الخطيب فقط",
+    "سنة لسامعها، والسكوت معه",
+    "مستحب للخطيب نفسه"
+   ],
+   "answer": "سنة لسامعها، والسكوت معه",
+   "generated": true,
+   "sourcePage": 72,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "قال ﷺ: إذا قلت لصاحبك يوم الجمعة أنصت والإمام يخطب فقد لغوت."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|7#20",
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "format": "mcq",
+   "prompt": "حكم صلاة العيدين عند الشافعية:",
+   "options": [
+    "فرض عين",
+    "فرض كفاية",
+    "مباحة",
+    "سنة مؤكدة"
+   ],
+   "answer": "سنة مؤكدة",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لِفعله ﷺ، وتصح من كل شخص ذكرًا كان أو أنثى."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|7#21",
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "format": "mcq",
+   "prompt": "وقت صلاة العيد:",
+   "options": [
+    "ما بين طلوع الشمس وزوالها",
+    "بعد الزوال مباشرة",
+    "في أي وقت من النهار والليل",
+    "ما بين طلوع الفجر وشروق الشمس"
+   ],
+   "answer": "ما بين طلوع الشمس وزوالها",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فلا تصح قبل الطلوع ولا بعد الزوال."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|7#22",
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "format": "mcq",
+   "prompt": "يكبر المصلي في الركعة الأولى من صلاة العيد:",
+   "options": [
+    "سبعًا مع تكبيرة الإحرام",
+    "سبعًا غير تكبيرة الإحرام وتكبيرة الركوع",
+    "تسعًا بعد القراءة",
+    "خمسًا سوى تكبيرة القيام"
+   ],
+   "answer": "سبعًا غير تكبيرة الإحرام وتكبيرة الركوع",
+   "generated": true,
+   "sourcePage": 73,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويكبر في الثانية خمسًا سوى تكبيرة القيام."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|8#1",
+   "lessonId": "a|prep-1|fiqh-shafii|any|8",
+   "format": "mcq",
+   "prompt": "يلزم المكلفين في شأن الميت المسلم على سبيل فرض الكفاية:",
+   "options": [
+    "أربعة: الغسل والتكفين والصلاة والدفن",
+    "شيئان: غسله ودفنه",
+    "خمسة أشياء",
+    "ثلاثة أشياء: غسله والصلاة عليه ودفنه فقط"
+   ],
+   "answer": "أربعة: الغسل والتكفين والصلاة والدفن",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهي فرض كفاية على المكلفين."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|8#2",
+   "lessonId": "a|prep-1|fiqh-shafii|any|8",
+   "format": "mcq",
+   "prompt": "حكم غسل الميت المسلم وتكفينه والصلاة عليه ودفنه:",
+   "options": [
+    "فرض عين على كل مكلف",
+    "فرض كفاية",
+    "سنة",
+    "مباح"
+   ],
+   "answer": "فرض كفاية",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "يسقط عن الجميع بفعل بعضهم."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|8#3",
+   "lessonId": "a|prep-1|fiqh-shafii|any|8",
+   "format": "mcq",
+   "prompt": "إذا لم يعلم بموت المسلم إلا شخص واحد فإن:",
+   "options": [
+    "سقط عنه الفرض",
+    "أخّر الدفن",
+    "تعين عليه الغسل والتكفين والدفن",
+    "انتظر وجود غيره"
+   ],
+   "answer": "تعين عليه الغسل والتكفين والدفن",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأن فرض الكفاية يصير عينيًا عند انفراد المكلف."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|8#4",
+   "lessonId": "a|prep-1|fiqh-shafii|any|8",
+   "format": "mcq",
+   "prompt": "الشهيد في المعركة مع المشركين البغاة:",
+   "options": [
+    "لا يغسل ولا يكفن ولا يدفن",
+    "يغسل ويكفن ويصلى عليه وجوبًا",
+    "يغسل ولا يصلى عليه",
+    "لا يغسل، ويكفن ويدفن وجوبًا"
+   ],
+   "answer": "لا يغسل، ويكفن ويدفن وجوبًا",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالتكفين والدفن واجبان، والغسل والصلاة ساقطان."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|8#5",
+   "lessonId": "a|prep-1|fiqh-shafii|any|8",
+   "format": "mcq",
+   "prompt": "السقط، وهو المولود قبل تمام أشهر الحمل الذي لم تظهر حياته ولم يتخلق:",
+   "options": [
+    "لا يغسل ولا يصلى عليه",
+    "يغسل ولا يدفن",
+    "يغسل ويصلى عليه وجوبًا",
+    "يلقى بلا دفن"
+   ],
+   "answer": "لا يغسل ولا يصلى عليه",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فلا تجب له الصلاة، ويسن تكفينه ودفنه."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|8#6",
+   "lessonId": "a|prep-1|fiqh-shafii|any|8",
+   "format": "mcq",
+   "prompt": "أقل غسل الميت:",
+   "options": [
+    "سبع مرات",
+    "تعميم بدنه بالماء مرة واحدة",
+    "مرة بالماء ومرة بالسدر",
+    "ثلاث مرات متوالية"
+   ],
+   "answer": "تعميم بدنه بالماء مرة واحدة",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويسن الإيتار بعد ذلك، أي الزيادة على الواحدة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|8#7",
+   "lessonId": "a|prep-1|fiqh-shafii|any|8",
+   "format": "mcq",
+   "prompt": "أقل الكفن الذي يجزئ في الميت:",
+   "options": [
+    "ثلاثة أثواب",
+    "إزار ورداء",
+    "ثوب واحد",
+    "ثوبان"
+   ],
+   "answer": "ثوب واحد",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويُستثنى رأس المحرم ووجه المحرمة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|8#8",
+   "lessonId": "a|prep-1|fiqh-shafii|any|8",
+   "format": "mcq",
+   "prompt": "يكون الكفن من جنس:",
+   "options": [
+    "أفخر الثياب وأغلاها",
+    "ما يلبس في الأعراس والأفراح",
+    "البياض خاصة",
+    "ما يلبس الشخص في حياته"
+   ],
+   "answer": "ما يلبس الشخص في حياته",
+   "generated": true,
+   "sourcePage": 75,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ولا يشترط لون معين."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|8#9",
+   "lessonId": "a|prep-1|fiqh-shafii|any|8",
+   "format": "mcq",
+   "prompt": "الصلاة على الميت:",
+   "options": [
+    "أربع تكبيرات",
+    "تكبيرة واحدة بلا سلام ولا دعاء",
+    "خمس تكبيرات",
+    "تكبيرتان"
+   ],
+   "answer": "أربع تكبيرات",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويسلم بعد الرابعة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|8#10",
+   "lessonId": "a|prep-1|fiqh-shafii|any|8",
+   "format": "mcq",
+   "prompt": "النية في صلاة الجنازة:",
+   "options": [
+    "لا تجب",
+    "يجب اقترانها بالأولى",
+    "تجب بعد التكبيرة الأولى",
+    "تجب قبل السلام"
+   ],
+   "answer": "يجب اقترانها بالأولى",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "كتكبيرة الإحرام في سائر الصلوات."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|8#11",
+   "lessonId": "a|prep-1|fiqh-shafii|any|8",
+   "format": "mcq",
+   "prompt": "الفاتحة في صلاة الجنازة تُقرأ:",
+   "options": [
+    "بعد الثالثة",
+    "بعد التكبيرة الثانية وجوبًا",
+    "بعد التكبيرة الأولى",
+    "لا تُقرأ فيها"
+   ],
+   "answer": "بعد التكبيرة الأولى",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فمحلها الأولى، ويجوز تأخيرها."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|8#12",
+   "lessonId": "a|prep-1|fiqh-shafii|any|8",
+   "format": "mcq",
+   "prompt": "الصلاة على النبي ﷺ في صلاة الجنازة:",
+   "options": [
+    "سنة بعد الرابعة",
+    "تجب بعد الثالثة لا الثانية",
+    "لا تُشرع",
+    "تجب بعد الثانية"
+   ],
+   "answer": "تجب بعد الثانية",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وأقلها: اللهم صل على سيدنا محمد."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|8#13",
+   "lessonId": "a|prep-1|fiqh-shafii|any|8",
+   "format": "mcq",
+   "prompt": "الدعاء للميت في صلاة الجنازة يجب:",
+   "options": [
+    "بعد التكبيرة الثالثة",
+    "قبل التكبيرة الأولى من الصلاة",
+    "بعد الرابعة",
+    "بعد الثانية"
+   ],
+   "answer": "بعد التكبيرة الثالثة",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وأقل الدعاء له: اللهم اغفر له."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|8#14",
+   "lessonId": "a|prep-1|fiqh-shafii|any|8",
+   "format": "mcq",
+   "prompt": "الدعاء بعد التكبيرة الرابعة في صلاة الجنازة:",
+   "options": [
+    "يجب الدعاء للمسلمين فقط",
+    "يدعو له وللمسلمين",
+    "يجب الدعاء للميت وحده",
+    "يجب قراءة الفاتحة"
+   ],
+   "answer": "يدعو له وللمسلمين",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ثم يسلم بعد الرابعة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|8#15",
+   "lessonId": "a|prep-1|fiqh-shafii|any|8",
+   "format": "mcq",
+   "prompt": "يدفن الميت وجوبًا:",
+   "options": [
+    "في أي اتجاه دون قصد القبلة",
+    "في قبر مستطيل عرضًا",
+    "في لحد أو شق مستقبل القبلة",
+    "في بناء مرتفع"
+   ],
+   "answer": "في لحد أو شق مستقبل القبلة",
+   "generated": true,
+   "sourcePage": 76,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "واللحد: ما يحفر في أسفل جانب القبر بعد أن يعمق نحو أربعة أذرع ونصف."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|8#16",
+   "lessonId": "a|prep-1|fiqh-shafii|any|8",
+   "format": "mcq",
+   "prompt": "من المحرم على أهل الميت عند المصيبة:",
+   "options": [
+    "البكاء من غير صوت",
+    "الصبر والاحتساب",
+    "الدعاء للميت بالمغفرة",
+    "شق الثياب ولطم الخدود وضرب الصدور"
+   ],
+   "answer": "شق الثياب ولطم الخدود وضرب الصدور",
+   "generated": true,
+   "sourcePage": 77,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "لأنه ينافي الرضا بالقضاء والقدر."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|8#17",
+   "lessonId": "a|prep-1|fiqh-shafii|any|8",
+   "format": "mcq",
+   "prompt": "التعزية هي:",
+   "options": [
+    "الأمر بالصبر والحث عليه والدعاء للميت بالمغفرة",
+    "قراءة القرآن على الميت بأجرة",
+    "زيارة القبر يوم الجمعة",
+    "تجهيز الميت ودفنه"
+   ],
+   "answer": "الأمر بالصبر والحث عليه والدعاء للميت بالمغفرة",
+   "generated": true,
+   "sourcePage": 77,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويُدعى للمصاب بجبر المصيبة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|8#18",
+   "lessonId": "a|prep-1|fiqh-shafii|any|8",
+   "format": "mcq",
+   "prompt": "زمن التعزية للحاضر:",
+   "options": [
+    "أسبوع كامل بعد الدفن",
+    "ثلاثة أيام من بعد الدفن",
+    "يوم واحد فقط",
+    "أربعون يومًا"
+   ],
+   "answer": "ثلاثة أيام من بعد الدفن",
+   "generated": true,
+   "sourcePage": 77,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ويكره تكرارها، وأما الغائب فمتى لقيه عزّاه."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|9#1",
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "format": "mcq",
+   "prompt": "الزكاة تجب في خمسة أشياء هي:",
+   "options": [
+    "المواشي والأثمان والزروع والثمار وعروض التجارة",
+    "المواشي والأثمان والعقار والثمار وعروض التجارة",
+    "المواشي والزروع والثمار والعبيد وعروض التجارة",
+    "المواشي والأثمان والزروع والثمار دون عروض التجارة"
+   ],
+   "answer": "المواشي والأثمان والزروع والثمار وعروض التجارة",
+   "generated": true,
+   "sourcePage": 83,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وعروض التجارة لها بابها في الكتاب، وهي ما أُعد للبيع والشراء بقصد الربح."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|9#2",
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "format": "mcq",
+   "prompt": "تجب الزكاة في ثلاثة أنواع من المواشي هي:",
+   "options": [
+    "الغنم والمعز والخيل",
+    "الإبل والبقر والغنم",
+    "الإبل والبقر والخيل",
+    "البقر والغنم والبغال"
+   ],
+   "answer": "الإبل والبقر والغنم",
+   "generated": true,
+   "sourcePage": 83,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فلا زكاة في الخيل والبغال والحمير عند الشافعية."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|9#3",
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "format": "mcq",
+   "prompt": "الملك التام شرط لوجوب الزكاة، ومعناه:",
+   "options": [
+    "أن يكون المال كثيرًا ناميًا في يده",
+    "أن يكون المال نقدًا حاضرًا لا دينًا",
+    "أن يكون المال مملوكًا له ملكًا مستقرًّا تحت تصرفه",
+    "أن يكون المال في بلد المالك نفسه"
+   ],
+   "answer": "أن يكون المال مملوكًا له ملكًا مستقرًّا تحت تصرفه",
+   "generated": true,
+   "sourcePage": 83,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فلا زكاة في غير المملوك كالمباح أو الموقوف على غير معين."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|9#4",
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "format": "mcq",
+   "prompt": "الحول في الزكاة معناه:",
+   "options": [
+    "أن يمر نصف عام",
+    "أن يمر عامان",
+    "أن يمر شهر كامل على ملك النصاب",
+    "أن يمر على النصاب عام كامل"
+   ],
+   "answer": "أن يمر على النصاب عام كامل",
+   "generated": true,
+   "sourcePage": 83,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فإن نقص العام فلا زكاة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|9#5",
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "format": "mcq",
+   "prompt": "السوم المشترط في زكاة المواشي معناه:",
+   "options": [
+    "الرعي في مرعى مباح بلا تكلفة",
+    "أن تُعلف المواشي من مال المالك",
+    "أن تُسام في السوق للبيع",
+    "أن تكون سائمة أي مهزولة"
+   ],
+   "answer": "الرعي في مرعى مباح بلا تكلفة",
+   "generated": true,
+   "sourcePage": 83,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالمعلوفة على صاحبها لا زكاة فيها عند الشافعية."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|9#6",
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "format": "mcq",
+   "prompt": "أول نصاب الإبل:",
+   "options": [
+    "أربعون، وفيها مسنة",
+    "خمس، وفيها شاة",
+    "ثلاثون، وفيها تبيع",
+    "عشر، وفيها شاتان"
+   ],
+   "answer": "خمس، وفيها شاة",
+   "generated": true,
+   "sourcePage": 84,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو أول نصاب المواشي في الإبل."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|9#7",
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "format": "mcq",
+   "prompt": "أول نصاب البقر:",
+   "options": [
+    "عشرون، وفيها شاة",
+    "أربعون، وفيها مسنة",
+    "ثلاثون، وفيها تبيع",
+    "خمس، وفيها شاة"
+   ],
+   "answer": "ثلاثون، وفيها تبيع",
+   "generated": true,
+   "sourcePage": 84,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو أول نصاب البقر."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|9#8",
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "format": "mcq",
+   "prompt": "التبيع في زكاة البقر هو:",
+   "options": [
+    "البقرة التي لها ثلاث سنوات",
+    "العجل الذي له سنتان ودخل في الثالثة",
+    "الشاة التي لها سنة",
+    "العجل الذي له سنة ودخل في الثانية"
+   ],
+   "answer": "العجل الذي له سنة ودخل في الثانية",
+   "generated": true,
+   "sourcePage": 84,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وفي الأربعين مسنة لها سنتان ودخلت في الثالثة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|9#9",
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "format": "mcq",
+   "prompt": "أول نصاب الغنم:",
+   "options": [
+    "أربعون، وفيها شاة",
+    "عشرون، وفيها شاة",
+    "خمس، وفيها شاة",
+    "ثلاثون، وفيها تبيع"
+   ],
+   "answer": "أربعون، وفيها شاة",
+   "generated": true,
+   "sourcePage": 84,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو نصاب الغنم في المذهب."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|9#10",
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "format": "mcq",
+   "prompt": "الأثمان التي تجب فيها الزكاة هي:",
+   "options": [
+    "الذهب والحلي المباح",
+    "الذهب والفضة والعملات الورقية",
+    "الذهب والفضة فقط دون العملات",
+    "العملات الورقية فقط"
+   ],
+   "answer": "الذهب والفضة والعملات الورقية",
+   "generated": true,
+   "sourcePage": 84,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فتجب الزكاة في العملات المتداولة بقيمتها من الذهب والفضة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|9#11",
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "format": "mcq",
+   "prompt": "شرائط وجوب الزكاة في الأثمان:",
+   "options": [
+    "الإسلام والملك التام والنصاب دون الحول",
+    "الإسلام والنصاب فقط",
+    "الإسلام والملك التام والنصاب والحول",
+    "الملك التام والحول فقط"
+   ],
+   "answer": "الإسلام والملك التام والنصاب والحول",
+   "generated": true,
+   "sourcePage": 84,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "أربعة شرائط كما عدّها الكتاب."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|9#12",
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "format": "mcq",
+   "prompt": "نصاب الذهب:",
+   "options": [
+    "أربعون مثقالًا",
+    "مائتا درهم",
+    "خمسة مثاقيل",
+    "عشرون مثقالًا، نحو ٨٥ جرامًا"
+   ],
+   "answer": "عشرون مثقالًا، نحو ٨٥ جرامًا",
+   "generated": true,
+   "sourcePage": 84,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهو النصاب الذي تجب فيه الزكاة، وما زاد فبحسابه."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|9#13",
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "format": "mcq",
+   "prompt": "نصاب الفضة (الورق):",
+   "options": [
+    "مائتا درهم، نحو ٥٩٥ جرامًا",
+    "أربعون درهمًا",
+    "ألف درهم",
+    "عشرون مثقالًا"
+   ],
+   "answer": "مائتا درهم، نحو ٥٩٥ جرامًا",
+   "generated": true,
+   "sourcePage": 84,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وما زاد على المائتين فبحسابه."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|9#14",
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "format": "mcq",
+   "prompt": "مقدار الواجب في الذهب والفضة إذا بلغا النصاب:",
+   "options": [
+    "العشر",
+    "ربع العشر",
+    "نصف العشر من المال",
+    "الخمس"
+   ],
+   "answer": "ربع العشر",
+   "generated": true,
+   "sourcePage": 84,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "أي اثنان ونصف في المئة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|9#15",
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "format": "mcq",
+   "prompt": "الحلي المباح من الذهب والفضة للبس:",
+   "options": [
+    "تجب فيه الزكاة كالنقود",
+    "تجب فيه الزكاة إن زاد على النصاب",
+    "لا تجب فيه الزكاة",
+    "تجب فيه الزكاة إن كان معدنًا"
+   ],
+   "answer": "لا تجب فيه الزكاة",
+   "generated": true,
+   "sourcePage": 84,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ولكن تجب الزكاة في الأوراق النقدية والعملات المتداولة كالجنيه والدولار."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|9#16",
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "format": "mcq",
+   "prompt": "يشترط في الخارج من الأرض لتجب فيه الزكاة أن يكون:",
+   "options": [
+    "من كل ما تنبته الأرض",
+    "من الخضروات والفواكه",
+    "قوتًا وغير قوت على السواء",
+    "قوتًا صالحًا للادخار اختيارًا"
+   ],
+   "answer": "قوتًا صالحًا للادخار اختيارًا",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فلو كان غير ذلك كالكمون والمشمش فلا زكاة فيه."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|9#17",
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "format": "mcq",
+   "prompt": "نصاب الزروع عند الشافعية:",
+   "options": [
+    "خمسة أوسق، وهي ما يعدل ٦٥٣ كيلوجرامًا",
+    "أربعون صاعًا فقط",
+    "عشرة أوسق، وهي ١٠٠٠ كيلوجرام",
+    "وسق واحد، وهو ١٩٥ كيلوجرامًا"
+   ],
+   "answer": "خمسة أوسق، وهي ما يعدل ٦٥٣ كيلوجرامًا",
+   "generated": true,
+   "sourcePage": 86,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وهي أربعة أرادب وستد بالكيل المصري."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|9#18",
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "format": "mcq",
+   "prompt": "فيما سُقي بآلة وبغيرها وكانا متساويين بالنسبة لعين الزرع:",
+   "options": [
+    "لا زكاة فيه",
+    "ثلاثة أرباع العشر",
+    "نصف العشر",
+    "العشر كاملًا"
+   ],
+   "answer": "ثلاثة أرباع العشر",
+   "generated": true,
+   "sourcePage": 87,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فالعشر فيما سُقي بغير آلة، ونصف العشر فيما سُقي بآلة."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|9#19",
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "format": "mcq",
+   "prompt": "وقت جواز إخراج زكاة الفطر:",
+   "options": [
+    "من أول شعبان",
+    "بعد صلاة العيد",
+    "من بداية شهر رمضان",
+    "من ليلة العيد فقط"
+   ],
+   "answer": "من بداية شهر رمضان",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "ووقت الوجوب غروب الشمس من آخر يوم من رمضان، ووقت الجواز قبله من بداية رمضان."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|9#20",
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "format": "mcq",
+   "prompt": "الفقير في قسمة الزكاة هو:",
+   "options": [
+    "من ليس له مال ولا كسب أصل فقط دون من له مال لا يكفيه",
+    "من عليه دين لا يقدر على سداده",
+    "المسافر المنقطع عن بلده",
+    "من ليس له مال ولا كسب أصل، أو له مال لا يكفيه"
+   ],
+   "answer": "من ليس له مال ولا كسب أصل، أو له مال لا يكفيه",
+   "generated": true,
+   "sourcePage": 88,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وأما المسكين فهو من يقدر على مال أو كسب لا يكفيه، والفقير أشد حاجة منه."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|9#21",
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "format": "mcq",
+   "prompt": "الغارم في مصارف الزكاة:",
+   "options": [
+    "المستدين",
+    "العامل الذي يستعمله الإمام",
+    "من لا يملك شيئًا أصلًا",
+    "المسافر في سفر مباح"
+   ],
+   "answer": "المستدين",
+   "generated": true,
+   "sourcePage": 89,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "وشرطه ألا يقدر على السداد."
+  },
+  {
+   "id": "a|prep-1|fiqh-shafii|any|9#22",
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "format": "mcq",
+   "prompt": "ابن السبيل في مصارف الزكاة:",
+   "options": [
+    "من انقطع عن بلده بلا سفر",
+    "المسافر في سفر مباح",
+    "المسافر في سفر معصية",
+    "الغريب المقيم في البلد"
+   ],
+   "answer": "المسافر في سفر مباح",
+   "generated": true,
+   "sourcePage": 89,
+   "source": "authored",
+   "answerSource": "generated",
+   "answerNote": "فيُعطى ما يكفيه للرجوع إلى وطنه."
+  }
+ ],
+ "perLesson": [
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "title": "كلمة عن الإمام الشافعي",
+   "count": 21
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|1",
+   "title": "فصل في بيان ما يطهر بالدباغ من الجلود",
+   "count": 20
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "title": "فصل في الاستنجاء",
+   "count": 21
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "title": "فصل في المسح على الخفين",
+   "count": 22
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|4",
+   "title": "فصل في أحكام الحيض والنفاس والاستحاضة",
+   "count": 19
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|5",
+   "title": "الصلوات المسنونة",
+   "count": 20
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|6",
+   "title": "ما تخالف فيه المرأة الرجل في الصلاة",
+   "count": 20
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "title": "فصل في قصر الصلاة وجمعها",
+   "count": 22
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|8",
+   "title": "فصل في ما يتعلق بالميت",
+   "count": 18
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "title": "ما تجب فيه الزكاة",
+   "count": 22
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|10",
+   "title": "أهداف تدريس كتاب الصيام",
+   "count": 0
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|11",
+   "title": "أهداف تدريس كتاب الحج والعمرة",
+   "count": 0
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|12",
+   "title": "نماذج استرشادية",
+   "count": 0
+  }
+ ],
+ "lessons": [
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|0",
+   "title": "كلمة عن الإمام الشافعي",
+   "printedPage": 3,
+   "pageTo": 12
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|1",
+   "title": "فصل في بيان ما يطهر بالدباغ من الجلود",
+   "printedPage": 13,
+   "pageTo": 23
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|2",
+   "title": "فصل في الاستنجاء",
+   "printedPage": 24,
+   "pageTo": 31
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|3",
+   "title": "فصل في المسح على الخفين",
+   "printedPage": 32,
+   "pageTo": 39
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|4",
+   "title": "فصل في أحكام الحيض والنفاس والاستحاضة",
+   "printedPage": 40,
+   "pageTo": 49
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|5",
+   "title": "الصلوات المسنونة",
+   "printedPage": 50,
+   "pageTo": 58
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|6",
+   "title": "ما تخالف فيه المرأة الرجل في الصلاة",
+   "printedPage": 59,
+   "pageTo": 66
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|7",
+   "title": "فصل في قصر الصلاة وجمعها",
+   "printedPage": 67,
+   "pageTo": 74
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|8",
+   "title": "فصل في ما يتعلق بالميت",
+   "printedPage": 75,
+   "pageTo": 82
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|9",
+   "title": "ما تجب فيه الزكاة",
+   "printedPage": 83,
+   "pageTo": 91
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|10",
+   "title": "أهداف تدريس كتاب الصيام",
+   "printedPage": 92,
+   "pageTo": 101
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|11",
+   "title": "أهداف تدريس كتاب الحج والعمرة",
+   "printedPage": 102,
+   "pageTo": 111
+  },
+  {
+   "lessonId": "a|prep-1|fiqh-shafii|any|12",
+   "title": "نماذج استرشادية",
+   "printedPage": 112,
+   "pageTo": 112
+  }
+ ]
+}
