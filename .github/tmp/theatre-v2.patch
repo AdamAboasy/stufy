@@ -1,0 +1,3232 @@
+diff --git a/next-app/public/data/questions/manifest.json b/next-app/public/data/questions/manifest.json
+index b50a037..fa1f4a7 100644
+--- a/next-app/public/data/questions/manifest.json
++++ b/next-app/public/data/questions/manifest.json
+@@ -165,6 +165,7 @@
+ {"bookKey":"g|prep-3|science|fr","file":"g_prep-3_science_fr.json","bytes":857570,"questions":814,"problems":0,"lessons":[["0","Leçon Un: Les types de réactions chimiques",2,14,49,47,96,0],["1","Leçon Deux: Les réactions de combustion et la pollution environnementale",15,24,49,37,85,1],["2","Leçon Trois: Le tabagisme et ses risques",25,34,67,19,86,0],["3","Leçon Un: Le courant électrique",35,45,71,27,98,0],["4","Leçon Deux: Les circuits électriques",46,53,42,32,73,1],["5","Leçon Trois: Les forces électriques et magnétiques",54,64,44,25,69,0],["6","Leçon Un: L'hérédité et la variation des caractères",65,74,49,32,81,0],["7","Leçon Deux: La sélection naturelle et la sélection artificielle",75,84,52,22,73,1],["8","Leçon Un: Les archives fossiles",85,94,29,52,81,0],["9","Leçon Deux: Le temps géologique",95,102,38,31,69,0]],"sourceNoteAr":"بنك أسئلة الكتاب المطبوعة من كتاب العلوم للصف الثالث الإعدادي (لغات) — النسخة الفرنسية، الترم الأول، من صفحة «Évaluation de la leçon» لكل درس: أسئلة «Choisis la bonne réponse» منقولة كما هي. الملف صور بلا طبقة نص فالنص مقروء بالعين من صور الصفحات بدقة 200 نقطة/بوصة. أسئلة الأشكال المرسومة والأسئلة المقالية القصيرة تُركت بدل تسليمها ناقصة. الدروس الأخيرة لم تُغطَّ بعد. تصحيح مدى صفحات آخر درس بعد مطابقة الكتاب: الدروس 6-9 كانت مسجّلة بترقيم صفحات ملف الPDF (+7 عن ترقيم الكتاب) فاتصلحت لترقيم الكتاب، و23 سؤال اتصلح رقم صفحته.","sourceNoteEn":"Bank of the book's own printed questions from the French edition of the third-preparatory science book, first term, taken from each lesson's own 'Évaluation de la leçon' page: the printed 'choose the correct answer' items are transcribed as they stand. The PDF is an image-only scan, so the text was read by eye from 200 dpi page renders. Printed items that depend on a drawn figure, and the short essay items, were left out rather than shipped partial. The last lessons are not covered yet."},
+ {"bookKey":"g|prep-3|second-english|en","file":"g_prep-3_second-english_en.json","bytes":402207,"questions":1186,"problems":0,"lessons":[["0","Unit 1 - Lesson 1: My School Day",0,0,99,0,0,99],["1","Unit 1 - Lesson 2: Learning Outside the Classroom",0,0,96,0,0,96],["2","Unit 1 - Lesson 3: Good Habits at School",0,0,97,0,0,97],["3","Unit 1 - Lesson 4: A Day in the Park",0,0,95,0,0,95],["4","Unit 2 - Lesson 1: Town Places",0,0,99,0,0,99],["5","Unit 2 - Lesson 2: A Creative Day at School",0,0,97,0,0,97],["6","Unit 2 - Lesson 3: A Walk Around Town",0,0,100,0,0,100],["7","Unit 2 - Lesson 4: Stories from My Town",0,0,100,0,0,100],["8","Unit 3 - Lesson 1: People Around Us",0,0,100,0,0,100],["9","Unit 3 - Lesson 2: Describe People",0,0,98,0,0,98],["10","Unit 3 - Lesson 3: My People Day",0,0,100,0,0,100],["11","Unit 3 - Lesson 4: Great Jobs, Great People",0,0,105,0,0,105]],"sourceNoteAr":"بنك أسئلة مؤلَّف من كتاب اللغة الإنجليزية (اللغة الأجنبية الثانية) للصف الثالث الإعدادي، الفصل الدراسي الأول 2026/2027.","sourceNoteEn":"Authored question bank based on the Grade 9 second foreign language textbook, term 1 2026/2027."},
+ {"bookKey":"g|prep-3|social|ar","file":"g_prep-3_social_ar.json","bytes":924735,"questions":1642,"problems":0,"lessons":[["0","الدرس الأول: موقع ومظاهر سطح قارات العالم الجديد",10,19,81,18,18,81],["1","الدرس الثاني: الحضارات القديمة في الأمريكيتين",20,25,92,12,12,92],["2","الدرس الثالث: الكشوف الجغرافية لقارات العالم الجديد",26,33,93,19,23,89],["3","تقييم ختامي على الوحدة الأولى",34,37,66,26,26,66],["4","الدرس الأول: تولية «محمد علي» حكم مصر وتثبيت دعائم حكمه",38,43,80,14,17,77],["5","الدرس الثاني: «محمد علي» وبناء الدولة الحديثة في مصر",44,51,99,21,24,96],["6","الدرس الثالث: مصر في عصر خلفاء «محمد علي»",52,59,109,16,16,109],["7","تقييم ختامي على الوحدة الثانية",60,63,76,18,21,73],["8","الدرس الأول: نظم الغابات والحشائش في قارات العالم الجديد",64,71,89,16,16,89],["9","الدرس الثاني: النظم البيئية الصحراوية والمائية في قارات العالم الجديد",72,79,93,16,16,93],["10","الدرس الثالث: التغير المناخي وتأثيره على النظم البيئية",80,87,80,17,17,80],["11","تقييم ختامي على الوحدة الثالثة",88,91,88,8,13,83],["12","الدرس الأول: الثورة العرابية وبداية الاحتلال البريطاني لمصر",92,99,85,22,22,85],["13","الدرس الثاني: كفاح الحركة الوطنية وبناء الوعي الوطني (مصطفى كامل ومحمد فريد)",100,105,86,12,12,86],["14","تقييم ختامي على الوحدة الرابعة",106,107,85,14,23,76],["15","المراجعة العامة على الفصل الدراسي الأول",108,111,75,16,28,63]],"sourceNoteAr":"بنك مختلط: أسئلة البنك السابق (منقولة/مولّدة من الكتاب) كما هي، وأسئلة مؤلَّفة جديدة من شرح كل درس، كل سؤال مربوط بدرسه وبالصفحة المطبوعة.","sourceNoteEn":"Mixed bank: existing questions kept as-is, plus new authored questions per lesson with printed-page references."},
++{"bookKey":"g|prep-3|theatre|any","file":"g_prep-3_theatre_any.json","bytes":114482,"questions":165,"problems":0,"lessons":[["0","مقدمة الكتاب: ارفع الستارة.. واكشف بطلك الداخلي!",4,7,0,0,0,0],["1","مخطط منهج الصف الثالث الإعدادي - الفصل الدراسي الأول",5,7,0,0,0,0],["2","الدرس الأول: مسرحية الفصل الواحد.. عالم كامل في مشهد مستمر",8,14,15,0,0,15],["3","الدرس الثاني: الدراماتورج.. من القصة إلى خشبة المسرح",15,20,15,0,0,15],["4","الدرس الثالث: الذاكرة الانفعالية.. سر الأداء الصادق",21,25,15,0,0,15],["5","الدرس الرابع: الميزانسين.. لغة الصورة المسرحية وتشكيل الفراغ",26,31,15,0,0,15],["6","الدرس الخامس: فن المونولوج والمحاورة.. كيف تتحدث وكيف تستمع؟",32,36,15,0,0,15],["7","الدرس السادس: فن الكوميديا الهادفة.. الضحك الذي يبني ولا يهدم",37,43,15,0,0,15],["8","الدرس السابع: المسرح الغنائي والأوبريت.. عندما تنطق الألحان بالدراما",44,49,15,0,0,15],["9","الدرس الثامن: السينوغرافيا التعبيرية والرمز.. كيف نرى المعاني المخفية؟",50,55,15,0,0,15],["10","الدرس التاسع: المدارس المسرحية العالمية.. لغات مختلفة لنفس الفن",56,60,15,0,0,15],["11","الدرس العاشر: مهرجان مسرح الفصل الواحد.. تتويج الإبداع وحصاد الرحلة",61,66,15,0,0,15],["12","نصيحة ذهبية: دليلك العملي لإتقان الفن المسرحي",67,70,15,0,0,15],["13","دليل المعلم لإنجاح منهج التربية المسرحية: من التنظير إلى التأثير",71,73,0,0,0,0],["14","نموذج تقييم أدائي مسرحي: (التقييم الذاتي)",74,74,0,0,0,0]],"sourceNoteAr":"بنك أسئلة مؤلَّف على كتاب التربية المسرحية — الصف الثالث الإعدادي، الفصل الدراسي الأول (طبعة الوزارة ٢٠٢٦/٢٠٢٧). قايمة الدروس من فهرس الكتاب نفسه ومن ملف term1-2026-27.ts (المفتاح g|prep-3|theatre|any)، وأرقام الصفحات من طبعة الوزارة. الأسئلة مكتوبة من نص الدرس بصياغتنا، ومن ١٥ إلى ٢٢ سؤالًا لكل درس محتوى. الدروس ٠ و١ و١٣ و١٤ مسجّلة في overrides.json كـnonLessonLessons ومفيهاش أسئلة بقصد.","sourceNoteEn":"Authored question bank for the Egyptian Ministry of Education prep-3 Theatre Education textbook, term 1 (2026/2027 edition). The lesson list comes from the book's own contents page and from term1-2026-27.ts (key g|prep-3|theatre|any); page numbers are from the ministry edition. Questions are written from the lesson text in our own words, 15 to 22 per content lesson. Lessons 0, 1, 13 and 14 are recorded in overrides.json as nonLessonLessons and deliberately carry no questions."},
+ {"bookKey":"g|sec-1|arabic-grammar|ar","file":"g_sec-1_arabic-grammar_ar.json","bytes":2883169,"questions":5870,"problems":0,"lessons":[["الكلام-المفيد-وأجزاؤه-وأقسام-الكلمة","أولًا: الكلام المفيد وأجزاؤه وأقسام الكلمة",1,1,96,0,0,96],["علامات-الاسم","ثانيًا: علامات الاسم",2,2,155,0,0,155],["علامات-الفعل","ثالثًا: علامات الفعل",2,2,163,0,0,163],["علامات-الحرف","رابعًا: علامات الحرف",3,3,157,0,0,157],["الاسم-مذكر-أو-مؤنث","أولًا: الاسم مذكر أو مؤنث",5,5,97,0,0,97],["الاسم-مفرد-مثنى-جمع","ثانيًا: الاسم: مفرد - مثنى - جمع",7,7,235,0,0,235],["الاسم-نكرة-معرفة","ثالثًا: الاسم: نكرة - معرفة",10,10,92,0,0,92],["الاسم-مقصور-منقوص-ممدود","رابعًا: الاسم: مقصور - منقوص - ممدود",12,12,96,0,0,96],["أقسام-الفعل-من-حيث-الزمن-الماضي-المضارع-الأمر","أولًا: أقسام الفعل من حيث الزمن: الماضي - المضارع - الأمر",25,25,87,0,0,87],["أقسام-الفعل-من-حيث-بنيته-معتل-صحيح","ثانيًا: أقسام الفعل من حيث بنيته: معتل - صحيح",28,28,92,0,0,92],["أقسام-الفعل-من-حيث-تضعيفه-جامد-متصرف","ثالثًا: أقسام الفعل من حيث تضعيفه: جامد - متصرف",29,29,163,0,0,163],["أقسام-الفعل-من-حيث-معموله","رابعًا: أقسام الفعل من حيث معموله",31,31,76,0,0,76],["أقسام-الفعل-من-حيث-تركيبه","خامسًا: أقسام الفعل من حيث تركيبه",0,1,172,0,0,172],["اسم-الفعل","اسم الفعل",0,1,184,0,0,184],["المعرب-والمبني-من-الأسماء","أولًا: المعرب والمبني من الأسماء",33,33,89,0,0,89],["الأسماء-الخمسة-وإعرابها","الأسماء الخمسة وإعرابها",45,45,97,0,0,97],["الممنوع-من-الصرف","الممنوع من الصرف",46,46,92,0,0,92],["المعرب-والمبني-من-الأفعال","ثانيًا: المعرب والمبني من الأفعال",50,50,179,0,0,179],["جزم-الفعل-المضارع-في-جواب-الطلب","جزم الفعل المضارع في جواب الطلب",53,53,137,0,0,137],["المبني-من-الأفعال-وأحوال-بنائها","ثالثًا: المبني من الأفعال وأحوال بنائها",54,54,91,0,0,91],["الأفعال-الخمسة-وإعرابها","رابعًا: الأفعال الخمسة وإعرابها",56,56,97,0,0,97],["المبتدأ-والخبر","أولًا: المبتدأ والخبر",57,57,86,0,0,86],["كان-وأخواتها","ثانيًا: كان وأخواتها",64,64,95,0,0,95],["أفعال-المقاربة-والرجاء-والشروع","ثالثًا: أفعال المقاربة والرجاء والشروع",66,66,97,0,0,97],["إن-وأخواتها","رابعًا: إن وأخواتها",71,71,97,0,0,97],["لا-النافية-للجنس","خامسًا: لا النافية للجنس",73,73,96,0,0,96],["الفاعل","سادسًا: الفاعل",78,78,97,0,0,97],["نائب-الفاعل","سابعًا: نائب الفاعل",1,1,93,0,0,93],["المفعول-به","أولًا: المفعول به",83,83,92,0,0,92],["المفعول-المطلق","ثانيًا: المفعول المطلق",84,84,93,0,0,93],["المفعول-لأجله","ثالثًا: المفعول لأجله",84,84,97,0,0,97],["المفعول-معه","رابعًا: المفعول معه",1,1,99,0,0,99],["ظرفا-الزمان-والمكان","خامسًا: ظرفا الزمان والمكان",84,84,96,0,0,96],["الحال-وأنواعها","سادسًا: الحال وأنواعها",88,88,97,0,0,97],["الاستثناء-وأنواعه","سابعًا: الاستثناء وأنواعه",90,90,95,0,0,95],["المنادى","ثامنًا: المنادى",93,93,94,0,0,94],["التمييز","تاسعًا: التمييز",96,96,96,0,0,96],["المجرور-بحرف-الجر","أولًا: المجرور بحرف الجر",103,103,91,0,0,91],["المجرور-بالإضافة","ثانيًا: المجرور بالإضافة",107,107,90,0,0,90],["النعت","أولًا: النعت",109,109,92,0,0,92],["العطف","ثانيًا: العطف",112,112,92,0,0,92],["التوكيد","ثالثًا: التوكيد",115,115,154,0,0,154],["البدل","رابعًا: البدل",118,118,137,0,0,137],["أسلوب-الشرط","أولًا: أسلوب الشرط",119,119,189,0,0,189],["أسلوب-القسم","ثانيًا: أسلوب القسم",123,123,143,0,0,143],["أسلوب-المدح-والذم","ثالثًا: أسلوب المدح والذم",125,125,148,0,0,148],["أسلوب-التعجب","رابعًا: أسلوب التعجب",126,126,146,0,0,146],["أسلوب-الإغراء-والتحذير","خامسًا: أسلوب الإغراء والتحذير",128,128,137,0,0,137],["أسلوب-الاختصاص","سادسًا: أسلوب الاختصاص",131,131,132,0,0,132],["أسلوب-الاستفهام","سابعًا: أسلوب الاستفهام",133,133,152,0,0,152]],"sourceNoteAr":"أسئلة مؤلَّفة من نص كتاب الوزارة — النحو — الصف الأول الثانوي — الفصل الدراسي الأول (2026/2027).","sourceNoteEn":"Authored from the Ministry textbook text."},
+ {"bookKey":"g|sec-1|arabic|ar","file":"g_sec-1_arabic_ar.json","bytes":345181,"questions":505,"problems":0,"lessons":[["معلقة-عمرو-بن-كلثوم","معلقة عمرو بن كلثوم",3,3,0,0,0,0],["لمسة-بلاغية-الحقيقة-والمجاز","لمسة بلاغية: الحقيقة والمجاز",3,3,1,1,2,0],["الأفعال-الناقصة-والتامة-وأفعال-المقاربة-والرجاء-والشروع","الأفعال الناقصة والتامة وأفعال المقاربة والرجاء والشروع",2,8,5,49,54,0],["نص-السموأل-الحفاظ-على-العرض","نص السموأل: الحفاظ على العرض",4,5,5,4,9,0],["نص-العبرة-بالكيف-لا-بالكم","نص: العبرة بالكيف لا بالكم",6,6,4,2,6,0],["نص-الكرم-والفخر-القبلي","نص: الكرم والفخر القبلي",7,8,3,5,8,0],["منهج-بناء-القصيدة-الجاهلية","منهج بناء القصيدة الجاهلية",2,4,1,1,2,0],["تعبير","تعبير",2,5,0,7,7,0],["مكارم-الأخلاق-وحاتم-الطائي","مكارم الأخلاق وحاتم الطائي",2,2,0,1,1,0],["لمسة-بلاغية-التشبيه","لمسة بلاغية: التشبيه",2,8,2,34,36,0],["رثاء-الخنساء-لأخيها-صخر","رثاء الخنساء لأخيها صخر",2,2,1,1,2,0],["نصوص-شعر-العصر-الجاهلي","نصوص شعر العصر الجاهلي",3,3,3,1,3,1],["معلقة-عنترة-بن-شداد","معلقة عنترة بن شداد",4,6,17,0,17,0],["ق-ي-م-الحياة-الزوجية-نثر-لأمانة-بنت-الحارث","قِيَم الحياة الزوجية (نثر) لأمانة بنت الحارث",2,6,15,6,21,0],["خطبة-هاشم-بن-عبد-مناف","خطبة هاشم بن عبد مناف",3,3,2,1,3,0],["قصة-أبو-الفوارس-عنترة","قصة أبو الفوارس عنترة",2,7,7,17,24,0],["حاتم-الطائي-وق-ر-ى-الضيفان","حاتم الطائي وقِرَى الضيفان",4,4,5,3,3,5],["الوصايا-في-النثر-الجاهلي","الوصايا في النثر الجاهلي",5,7,13,16,16,13],["نص-نثري-من-العصر-الجاهلي-الوصية","نص نثري من العصر الجاهلي (الوصية)",3,3,1,2,2,1],["التلوث-وأثره-على-البيئة","التلوث وأثره على البيئة",3,3,0,1,1,0],["عباس-بن-فرناس-ونهضته-العلمية","عباس بن فرناس ونهضته العلمية",2,2,0,1,1,0],["خطبة-قس-بن-ساعدة-النثر-الجاهلي","خطبة قس بن ساعدة (النثر الجاهلي)",3,3,1,1,1,1],["خطبة-عامر-بن-الظرب-النثر-الجاهلي","خطبة عامر بن الظرب (النثر الجاهلي)",2,2,2,1,1,2],["فن-الوصية-في-النثر-الجاهلي","فن الوصية في النثر الجاهلي",3,3,1,0,1,0],["القيم-في-العلوم-الإنسانية","القيم في العلوم الإنسانية",4,4,2,1,3,0],["وصية-أكثم-بن-صيفي","وصية أكثم بن صيفي",6,6,1,2,3,0],["الإسلام-وتحرير-العبيد","الإسلام وتحرير العبيد",4,4,2,2,4,0],["نص-العفو-مأمول-كعب-بن-زهير","نص العفو مأمول (كعب بن زهير)",2,4,5,3,8,0],["التغير-المناخي-وأثره","التغير المناخي وأثره",3,3,1,1,2,0],["الماء-قدراته-وإعجازه","الماء: قدراته وإعجازه",4,5,4,1,5,0],["نص-عروة-بن-الورد-طلب-المعاش","نص عروة بن الورد: طلب المعاش",6,6,2,0,2,0],["نص-قيس-بن-الخطيم-الفخر-بالأجداد","نص قيس بن الخطيم: الفخر بالأجداد",7,7,3,0,3,0],["نص-عنترة-الفخر-بالشجاعة","نص عنترة: الفخر بالشجاعة",8,8,3,0,3,0],["إعمال-اسم-الفاعل-وإعمال-صيغ-المبالغة","إعمال اسم الفاعل وإعمال صيغ المبالغة",2,7,9,46,55,0],["قصيدة-حسان-مغازي-بدر","قصيدة حسان: مغازي بدر",4,4,4,0,4,0],["قصيدة-حسان-اسم-النبي-في-الأذان","قصيدة حسان: اسم النبي في الأذان",5,5,4,0,4,0],["قصيدة-حسان-في-مدح-النبي","قصيدة حسان في مدح النبي",3,6,6,2,8,0],["قصيدة-حسان-في-الصحابة-الكرام","قصيدة حسان في الصحابة الكرام",2,2,3,0,3,0],["من-أجل-حياة-كريمة-نص-قرآني","من أجل حياة كريمة (نص قرآني)",2,6,17,4,21,0],["التعبير-التلخيص-في-سطرين","التعبير: التلخيص في سطرين",2,6,4,0,0,4],["الشعر-في-عصر-صدر-الإسلام","الشعر في عصر صدر الإسلام",2,6,5,4,4,5],["الاستعارة","الاستعارة",2,6,5,5,5,5],["قيم-اجتماعية-حياة-العرب-في-الجاهلية","قيم اجتماعية: حياة العرب في الجاهلية",2,2,1,2,3,0],["أدب-عصر-صدر-الإسلام-الخطابة-والرسائل","أدب عصر صدر الإسلام: الخطابة والرسائل",2,6,3,2,5,0],["الاستعارة-المكنية","الاستعارة المكنية",2,5,6,9,9,6],["نص-ابدأ-بنفسك","نص ابدأ بنفسك",2,6,23,14,37,0],["اسم-المفعول-وإعماله","اسم المفعول وإعماله",2,6,7,14,21,0],["تكنولوجيا-المعلومات-إبداع-الشباب-والشركات-الصغيرة","تكنولوجيا المعلومات: إبداع الشباب والشركات الصغيرة",3,4,2,0,2,0],["الاستعارة-التصريحية","الاستعارة التصريحية",3,6,6,8,8,6],["العصر-الأموي-سمات-الشعر-وأغراضه","العصر الأموي: سمات الشعر وأغراضه",2,5,5,5,5,5],["نثر-العصر-الأموي-آداب-صناعة-الكتاب","آداب صناعة الكتاب (نثر العصر الأموي) لعبد الحميد الكاتب",0,0,2,0,2,0],["الكناية","الكناية",0,0,1,0,1,0]],"sourceNoteAr":"أسئلة عربي أولى ثانوي العام المطبوعة من أوراق الوزارة الأسبوعية (13 ورقة)، والدروس على ترتيب دروس الكتاب المطبوع.","sourceNoteEn":"Arabic, first secondary general: the printed items of the 13 weekly ministerial papers, with lessons following the printed book's own lesson list."},
+ {"bookKey":"g|sec-1|english|any","file":"g_sec-1_english_any.json","bytes":385138,"questions":877,"problems":0,"lessons":[["0","Unit 1: Egypt's Heritage – Lesson 1: Pride in Our Beloved Egypt",12,14,10,4,10,4],["1","Unit 1: Egypt's Heritage – Lesson 2: Moments That Shaped Us",15,16,27,1,22,6],["2","Unit 1: Egypt's Heritage – Lesson 3: Now Starts Long Ago",17,18,11,5,15,1],["3","Unit 1: Egypt's Heritage – Lesson 4: Where Pride Begins",19,21,10,7,15,2],["4","Unit 1: Egypt's Heritage – Lesson 5: An Essay about Technology",22,23,20,8,20,8],["5","Unit 2: Hands Help, Hearts Care – Lesson 1: The Warm Bread",25,27,13,5,17,1],["6","Unit 2: Hands Help, Hearts Care – Lesson 2: Planting Trees, Growing Myself",28,29,20,1,19,2],["7","Unit 2: Hands Help, Hearts Care – Lesson 3: Voluntary Work",30,31,22,10,29,3],["8","Unit 2: Hands Help, Hearts Care – Lesson 4: Serving the Community in Times of Danger",32,33,10,7,15,2],["9","Unit 2: Hands Help, Hearts Care – Lesson 5: Show, Don't Just Tell",34,35,10,5,5,10],["10","Unit 3: Truth Vs. Lies – Lesson 1: When Appearances Lie",37,39,12,6,17,1],["11","Unit 3: Truth Vs. Lies – Lesson 2: Wise Choices in a World Full of Traps",40,41,28,5,18,15],["12","Unit 3: Truth Vs. Lies – Lesson 3: Fake Appearance",42,43,24,0,23,1],["13","Unit 3: Truth Vs. Lies – Lesson 4: The Truth Trap",44,45,10,6,11,5],["14","Unit 3: Truth Vs. Lies – Lesson 5: Essay Writing",46,47,10,4,6,8],["15","Review 1 (Units 1-3)",48,56,66,3,68,1],["16","Unit 4: Save and Shine – Lesson 1: Go Green",58,60,21,5,25,1],["17","Unit 4: Save and Shine – Lesson 2: One Bag at a Time",61,62,24,2,24,2],["18","Unit 4: Save and Shine – Lesson 3: Actions Can Make a Small Difference",63,64,24,1,24,1],["19","Unit 4: Save and Shine – Lesson 4: Helping Our Community",65,67,12,5,16,1],["20","Unit 4: Save and Shine – Lesson 5: Formal Email Writing",68,68,10,4,5,9],["21","Unit 5: Using Technology at Schools – Lesson 1: Why Learning a Foreign Language Matters",70,72,18,4,19,3],["22","Unit 5: Using Technology at Schools – Lesson 2: My Journey as a Multilingual",73,74,19,4,12,11],["23","Unit 5: Using Technology at Schools – Lesson 3: Modern Technology and Learning Foreign Languages",75,76,17,7,22,2],["24","Unit 5: Using Technology at Schools – Lesson 4: Ramy's Journey with English",77,78,10,1,8,3],["25","Unit 5: Using Technology at Schools – Lesson 5: Informal Email",79,79,10,2,6,6],["26","Unit 6: Job Hunting – Lesson 1: The Modern Job Hunt",81,83,29,5,33,1],["27","Unit 6: Job Hunting – Lesson 2: Job Interview",84,85,10,3,10,3],["28","Unit 6: Job Hunting – Lesson 3: Career Decisions",86,87,16,11,26,1],["29","Unit 6: Job Hunting – Lesson 4: My Resume",88,89,10,6,8,8],["30","Unit 6: Job Hunting – Lesson 5: Curriculum Vitae (CV)",90,91,18,4,21,1],["31","Review 2 (Units 4-6)",92,99,42,4,45,1],["32","The Old Man and the Sea – Introduction, Author, Characters and Themes",1,4,10,4,2,12],["33","The Old Man and the Sea – Chapter 1: The Old Man and His Luck",39,43,19,4,23,0],["34","The Old Man and the Sea – Chapter 2: Preparing for the Great Day",44,48,18,2,20,0],["35","The Old Man and the Sea – Chapter 3: The Big Fish Bites",49,53,19,1,20,0],["36","The Old Man and the Sea – Chapter 4: A Battle of Strength and Will",54,58,20,2,22,0],["37","The Old Man and the Sea – Chapter 5: The Great Marlin Revealed",59,63,18,2,20,0],["38","The Old Man and the Sea – Chapter 6: The Sharks Arrive",64,69,17,3,20,0]],"sourceNoteAr":"أسئلة الكتاب المطبوعة في صفحات التدريبات (مع أسئلة ربط بين الدروس وأسئلة تكميلية من متن الدرس). أرقام الصفحات مطبوعة ومتحقَّق منها من فوتر الصفحة: رقم PDF = رقم الصفحة المطبوعة.","sourceNoteEn":"The book's printed exercises (plus cross-lesson linking questions and questions authored from the lesson body). Pages are printed page numbers verified from the page footer; PDF page equals printed page in the units."},
+diff --git a/src/data/ministry/overrides.json b/src/data/ministry/overrides.json
+index 335adb6..2b2c353 100644
+--- a/src/data/ministry/overrides.json
++++ b/src/data/ministry/overrides.json
+@@ -1871,6 +1871,30 @@
+    "lessonId": "a|prep-1|fiqh-shafii|any|12",
+    "title": "نماذج استرشادية",
+    "why": "نماذج استرشادية — مش درس"
++  },
++  {
++   "book": "g|prep-3|theatre|any",
++   "lessonId": "g|prep-3|theatre|any|0",
++   "title": "مقدمة الكتاب: ارفع الستارة.. واكشف بطلك الداخلي!",
++   "why": "مقدمة الكتاب — مش درس"
++  },
++  {
++   "book": "g|prep-3|theatre|any",
++   "lessonId": "g|prep-3|theatre|any|1",
++   "title": "مخطط منهج الصف الثالث الإعدادي - الفصل الدراسي الأول",
++   "why": "صفحة مخطط المنهج — مفيش محتوى يتسأل عنه"
++  },
++  {
++   "book": "g|prep-3|theatre|any",
++   "lessonId": "g|prep-3|theatre|any|13",
++   "title": "دليل المعلم لإنجاح منهج التربية المسرحية: من التنظير إلى التأثير",
++   "why": "دليل المعلم — مش درس"
++  },
++  {
++   "book": "g|prep-3|theatre|any",
++   "lessonId": "g|prep-3|theatre|any|14",
++   "title": "نموذج تقييم أدائي مسرحي: (التقييم الذاتي)",
++   "why": "نموذج تقييم أدائي — مش درس"
+   }
+  ],
+  "_note_nonLesson": "nonLessonLessons: دروس مش محتوى (نواتج/أهداف/مراجع). البوابة بتتخطاها في فحص الدرس الفاضي، والشاشة بتحفيها أصلًا لأن lessonsWithAnyQuestions بتخفي أي درس صفر أسئلة. أي درس تاني فاضي بيفشل.",
+diff --git a/src/data/questions/bankKeys.ts b/src/data/questions/bankKeys.ts
+index 029b9e9..b3a8858 100644
+--- a/src/data/questions/bankKeys.ts
++++ b/src/data/questions/bankKeys.ts
+@@ -176,6 +176,7 @@ export const BANK_KEYS: string[] = [
+   'g|prep-3|science|fr',
+   'g|prep-3|second-english|en',
+   'g|prep-3|social|ar',
++  'g|prep-3|theatre|any',
+   'g|sec-1|arabic-grammar|ar',
+   'g|sec-1|arabic|ar',
+   'g|sec-1|english|any',
+diff --git a/src/data/questions/g_prep-3_theatre_any.json b/src/data/questions/g_prep-3_theatre_any.json
+new file mode 100644
+index 0000000..965b8f8
+--- /dev/null
++++ b/src/data/questions/g_prep-3_theatre_any.json
+@@ -0,0 +1,3147 @@
++{
++ "bookKey": "g|prep-3|theatre|any",
++ "sourceNoteAr": "بنك أسئلة مؤلَّف على كتاب التربية المسرحية — الصف الثالث الإعدادي، الفصل الدراسي الأول (طبعة الوزارة ٢٠٢٦/٢٠٢٧). قايمة الدروس من فهرس الكتاب نفسه ومن ملف term1-2026-27.ts (المفتاح g|prep-3|theatre|any)، وأرقام الصفحات من طبعة الوزارة. الأسئلة مكتوبة من نص الدرس بصياغتنا، ومن ١٥ إلى ٢٢ سؤالًا لكل درس محتوى. الدروس ٠ و١ و١٣ و١٤ مسجّلة في overrides.json كـnonLessonLessons ومفيهاش أسئلة بقصد.",
++ "sourceNoteEn": "Authored question bank for the Egyptian Ministry of Education prep-3 Theatre Education textbook, term 1 (2026/2027 edition). The lesson list comes from the book's own contents page and from term1-2026-27.ts (key g|prep-3|theatre|any); page numbers are from the ministry edition. Questions are written from the lesson text in our own words, 15 to 22 per content lesson. Lessons 0, 1, 13 and 14 are recorded in overrides.json as nonLessonLessons and deliberately carry no questions.",
++ "generated": true,
++ "questions": [
++  {
++   "id": "g|prep-3|theatre|any|2#1",
++   "lessonId": "g|prep-3|theatre|any|2",
++   "format": "mcq",
++   "prompt": "مسرحية الفصل الواحد تُقدَّم في:",
++   "options": [
++    "مشهد واحد متصل بلا انقطاع",
++    "عدة فصول بينها فترات راحة",
++    "عدة لوحات قصيرة متفرقة",
++    "مشهدين يفصلهما تغيير ديكور"
++   ],
++   "answer": "مشهد واحد متصل بلا انقطاع",
++   "generated": true,
++   "sourcePage": 9,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فهي مشهد واحد مستمر لا ينقطع."
++  },
++  {
++   "id": "g|prep-3|theatre|any|2#2",
++   "lessonId": "g|prep-3|theatre|any|2",
++   "format": "mcq",
++   "prompt": "تعتمد مسرحية الفصل الواحد على «الوحدات الثلاث» وهي:",
++   "options": [
++    "وحدة المكان ووحدة الديكور ووحدة الممثلين",
++    "وحدة المكان ووحدة الزمان ووحدة الحدث",
++    "وحدة الزمان ووحدة الإضاءة ووحدة الموسيقى",
++    "وحدة الحدث ووحدة الجمهور ووحدة النص"
++   ],
++   "answer": "وحدة المكان ووحدة الزمان ووحدة الحدث",
++   "generated": true,
++   "sourcePage": 9,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "وهي أساس فن التكثيف في هذا القالب."
++  },
++  {
++   "id": "g|prep-3|theatre|any|2#3",
++   "lessonId": "g|prep-3|theatre|any|2",
++   "format": "mcq",
++   "prompt": "وحدة المكان في مسرحية الفصل الواحد تعني:",
++   "options": [
++    "أن يقع الحدث في أماكن متعددة ومتباينة",
++    "أن تُفتح الستارة وتُغلق عدة مرات",
++    "أن تقع الأحداث في بقعة واحدة",
++    "أن يتغير الديكور بين المشاهد"
++   ],
++   "answer": "أن تقع الأحداث في بقعة واحدة",
++   "generated": true,
++   "sourcePage": 9,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فلا تُغلق الستارة لتغيير الديكور."
++  },
++  {
++   "id": "g|prep-3|theatre|any|2#4",
++   "lessonId": "g|prep-3|theatre|any|2",
++   "format": "mcq",
++   "prompt": "وحدة الزمان في مسرحية الفصل الواحد تعني:",
++   "options": [
++    "أن يُقفز بين الماضي والحاضر",
++    "أن تمتد الأحداث سنوات طويلة",
++    "أن تسبق الأحداث زمن الجمهور",
++    "وحدة الزمن المسرحي"
++   ],
++   "answer": "وحدة الزمن المسرحي",
++   "generated": true,
++   "sourcePage": 9,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "أي «هنا والآن» بلا قفزات زمنية."
++  },
++  {
++   "id": "g|prep-3|theatre|any|2#5",
++   "lessonId": "g|prep-3|theatre|any|2",
++   "format": "mcq",
++   "prompt": "وحدة الحدث في مسرحية الفصل الواحد تعني:",
++   "options": [
++    "أن تركز على ورطة واحدة",
++    "أن تجمع عدة قصص جانبية متوازية",
++    "أن تدور حول أزمات كثيرة متساوية",
++    "أن تعرض حياة البطل من أولها"
++   ],
++   "answer": "أن تركز على ورطة واحدة",
++   "generated": true,
++   "sourcePage": 9,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "دون تشتيت الجمهور في قصص جانبية."
++  },
++  {
++   "id": "g|prep-3|theatre|any|2#6",
++   "lessonId": "g|prep-3|theatre|any|2",
++   "format": "mcq",
++   "prompt": "الاستهلال الناجح في مسرحية الفصل الواحد يقوم على:",
++   "options": [
++    "حوار عن الطقس والحصص الدراسية",
++    "الدخول في منتصف الحدث",
++    "مشهد صامت يقدم المكان وحده",
++    "تمهيد طويل يشرح سيرة الشخصيات"
++   ],
++   "answer": "الدخول في منتصف الحدث",
++   "generated": true,
++   "sourcePage": 10,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فتسحب الجمهور وتلقيه في منتصف الحدث."
++  },
++  {
++   "id": "g|prep-3|theatre|any|2#7",
++   "lessonId": "g|prep-3|theatre|any|2",
++   "format": "mcq",
++   "prompt": "الصراع الدرامي في مسرحية الفصل الواحد يكون:",
++   "options": [
++    "خارجيًا بين شخصين فقط لا غير",
++    "بين الجمهور والممثلين على المسرح",
++    "خارجيًا أو داخليًا",
++    "داخليًا في عقل الشخصية فقط لا غير"
++   ],
++   "answer": "خارجيًا أو داخليًا",
++   "generated": true,
++   "sourcePage": 10,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "وكل جملة حوارية يجب أن تزيد من حدة الصراع."
++  },
++  {
++   "id": "g|prep-3|theatre|any|2#8",
++   "lessonId": "g|prep-3|theatre|any|2",
++   "format": "mcq",
++   "prompt": "الذروة في المسرحية هي:",
++   "options": [
++    "أول لحظة يظهر فيها البطل على المسرح",
++    "المشهد الذي يشرح خلفية الأحداث",
++    "اللحظة التي تُغلق فيها الستارة في النهاية",
++    "لحظة بلوغ التوتر ذروته"
++   ],
++   "answer": "لحظة بلوغ التوتر ذروته",
++   "generated": true,
++   "sourcePage": 10,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "وهي نقطة الغليان واللاعودة."
++  },
++  {
++   "id": "g|prep-3|theatre|any|2#9",
++   "lessonId": "g|prep-3|theatre|any|2",
++   "format": "mcq",
++   "prompt": "نهاية مسرحية الفصل الواحد (الحل والتنوير) يجب أن تكون:",
++   "options": [
++    "سريعة وتترك أثرًا",
++    "سعيدة دائمًا بلا استثناء",
++    "غامضة ليحتار فيها الجمهور",
++    "طويلة تشرح كل شيء بالتفصيل"
++   ],
++   "answer": "سريعة وتترك أثرًا",
++   "generated": true,
++   "sourcePage": 14,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "لأن القالب كله مبني على التكثيف."
++  },
++  {
++   "id": "g|prep-3|theatre|any|2#10",
++   "lessonId": "g|prep-3|theatre|any|2",
++   "format": "mcq",
++   "prompt": "الكاتب الروسي الذي ذكر الكتاب أنه من أعظم من كتب مسرحية الفصل الواحد في التاريخ:",
++   "options": [
++    "ألفريد فرج",
++    "أنطون تشيخوف",
++    "هنريك إبسن النرويجي",
++    "وليام شكسبير"
++   ],
++   "answer": "أنطون تشيخوف",
++   "generated": true,
++   "sourcePage": 13,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "ومسرحياته تُدرس في معاهد التمثيل العالمية."
++  },
++  {
++   "id": "g|prep-3|theatre|any|2#11",
++   "lessonId": "g|prep-3|theatre|any|2",
++   "format": "mcq",
++   "prompt": "من مسرحيات تشيخوف في قالب الفصل الواحد:",
++   "options": [
++    "هاملت والملك لير",
++    "البخيل والمريض الوهمي",
++    "الدب وطلب زواج",
++    "النورس والأخوات الثلاث"
++   ],
++   "answer": "الدب وطلب زواج",
++   "generated": true,
++   "sourcePage": 13,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "وتُعد أمثلة عبقرية على تكثيف الصراع في وقت قصير ومكان واحد."
++  },
++  {
++   "id": "g|prep-3|theatre|any|2#12",
++   "lessonId": "g|prep-3|theatre|any|2",
++   "format": "mcq",
++   "prompt": "قيمة تعلم هندسة الصراع على المسرح أن الطالب يتدرب به على:",
++   "options": [
++    "حفظ النصوص المسرحية واستظهارها بسرعة",
++    "الإخراج الفني وتصميم الإضاءة فقط",
++    "الكتابة الأدبية دون فهم للنفس",
++    "المرونة المعرفية والتعاطف"
++   ],
++   "answer": "المرونة المعرفية والتعاطف",
++   "generated": true,
++   "sourcePage": 11,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالمسرح هنا حياة نتدرب على عيشها بذكاء."
++  },
++  {
++   "id": "g|prep-3|theatre|any|2#13",
++   "lessonId": "g|prep-3|theatre|any|2",
++   "format": "mcq",
++   "prompt": "نشاط «بذرة الصراع» يهدف إلى أن يكتب الطالب:",
++   "options": [
++    "استهلالًا يبرز المشكلة فورًا",
++    "تقييمًا لأداء الممثلين على المسرح",
++    "نهاية المسرحية في ثلاثة أسطر",
++    "تصميمًا للديكور في ثلاث دقائق"
++   ],
++   "answer": "استهلالًا يبرز المشكلة فورًا",
++   "generated": true,
++   "sourcePage": 12,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "والمعيار: هل عرفنا المشكلة من الأسطر الأولى دون شرح إضافي؟"
++  },
++  {
++   "id": "g|prep-3|theatre|any|2#14",
++   "lessonId": "g|prep-3|theatre|any|2",
++   "format": "mcq",
++   "prompt": "في نشاط «سلّم التوتر» تُكتب ست جمل بحيث:",
++   "options": [
++    "تكون كلها غاضبة من الجملة الأولى",
++    "تتصاعد من الهدوء إلى الذروة",
++    "تبدأ بالذروة ثم تعود إلى الهدوء",
++    "تكون كلها هادئة ثم تنتهي فجأة"
++   ],
++   "answer": "تتصاعد من الهدوء إلى الذروة",
++   "generated": true,
++   "sourcePage": 12,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "الجملة الأولى هادئة والثانية متوترة وهكذا حتى السادسة."
++  },
++  {
++   "id": "g|prep-3|theatre|any|2#15",
++   "lessonId": "g|prep-3|theatre|any|2",
++   "format": "mcq",
++   "prompt": "التقييم النقدي لنصوص الزملاء معناه:",
++   "options": [
++    "تصحيح الأخطاء اللغوية والإملائية فقط",
++    "إخراج النص على المسرح أمام الجمهور",
++    "تبادل الآراء وتوضيح نقاط القوة",
++    "حفظ النص كما هو دون مناقشة"
++   ],
++   "answer": "تبادل الآراء وتوضيح نقاط القوة",
++   "generated": true,
++   "sourcePage": 14,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "وهو من نواتج تعلم الدرس."
++  },
++  {
++   "id": "g|prep-3|theatre|any|3#1",
++   "lessonId": "g|prep-3|theatre|any|3",
++   "format": "mcq",
++   "prompt": "الشخص الذي يحول القصة أو الرواية إلى نص مسرحي يسمى:",
++   "options": [
++    "الدراماتورج",
++    "المخرج",
++    "الممثل",
++    "مهندس الديكور"
++   ],
++   "answer": "الدراماتورج",
++   "generated": true,
++   "sourcePage": 16,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "ويسمى أيضًا المعد المسرحي."
++  },
++  {
++   "id": "g|prep-3|theatre|any|3#2",
++   "lessonId": "g|prep-3|theatre|any|3",
++   "format": "mcq",
++   "prompt": "كلمة «دراماتورج» يونانية الأصل ومعناها:",
++   "options": [
++    "كاتب الرواية",
++    "صانع الدراما",
++    "مدير المسرح",
++    "ناقد المسرح المحترف"
++   ],
++   "answer": "صانع الدراما",
++   "generated": true,
++   "sourcePage": 16,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "وهو المهندس الذي يفكك النص الأدبي ويعيد تركيبه."
++  },
++  {
++   "id": "g|prep-3|theatre|any|3#3",
++   "lessonId": "g|prep-3|theatre|any|3",
++   "format": "mcq",
++   "prompt": "الفرق الجوهري بين القصة والمسرحية كما في الدرس:",
++   "options": [
++    "أن القصة تعتمد على الحوار",
++    "أن المسرحية تُكتب بالنثر",
++    "المسرح فن الفعل",
++    "أن القصة أطول من المسرحية"
++   ],
++   "answer": "المسرح فن الفعل",
++   "generated": true,
++   "sourcePage": 16,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالمسرح لا يقف فيه مؤلف ليخبر الجمهور بما يشعر به البطل."
++  },
++  {
++   "id": "g|prep-3|theatre|any|3#4",
++   "lessonId": "g|prep-3|theatre|any|3",
++   "format": "mcq",
++   "prompt": "القاعدة الذهبية في الإعداد المسرحي هي:",
++   "options": [
++    "اقرأ ولا تناقش",
++    "اكتب النص ولا تحذف منه",
++    "أخبرني ولا ترني",
++    "أرين ولا تخبرني"
++   ],
++   "answer": "أرين ولا تخبرني",
++   "generated": true,
++   "sourcePage": 16,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فتجعل الجمهور يرى ما شعر به البطل بعينيه."
++  },
++  {
++   "id": "g|prep-3|theatre|any|3#5",
++   "lessonId": "g|prep-3|theatre|any|3",
++   "format": "mcq",
++   "prompt": "أول خطوات الإعداد المسرحي:",
++   "options": [
++    "القراءة العميقة للنص",
++    "كتابة الحوار قبل القراءة",
++    "تصميم الديكور أولًا",
++    "تصفية الشخصيات وحذف الثانوية"
++   ],
++   "answer": "القراءة العميقة للنص",
++   "generated": true,
++   "sourcePage": 17,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فيُستخرج من القصة فكرتها الأساسية ويُحدد صراعها."
++  },
++  {
++   "id": "g|prep-3|theatre|any|3#6",
++   "lessonId": "g|prep-3|theatre|any|3",
++   "format": "mcq",
++   "prompt": "«تصفية الشخصيات» عند الإعداد المسرحي تعني:",
++   "options": [
++    "تغيير أسماء الشخصيات",
++    "تصفية الشخصيات",
++    "إلغاء جميع الشخصيات",
++    "زيادة عدد الشخصيات"
++   ],
++   "answer": "تصفية الشخصيات",
++   "generated": true,
++   "sourcePage": 17,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "لأن كثرة الشخصيات تشتت الجمهور على المسرح."
++  },
++  {
++   "id": "g|prep-3|theatre|any|3#7",
++   "lessonId": "g|prep-3|theatre|any|3",
++   "format": "mcq",
++   "prompt": "أصعب مهام الدراماتورج وأكثرها متعة:",
++   "options": [
++    "اختيار الممثلين وملابسهم",
++    "إضاءة المسرح وتجهيز الديكور",
++    "تحويل الوصف إلى حوار",
++    "نقل النص كما هو بالحرف الواحد"
++   ],
++   "answer": "تحويل الوصف إلى حوار",
++   "generated": true,
++   "sourcePage": 17,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فأفكار البطل التي تدور في رأسه يجب أن تظهر على الخشبة."
++  },
++  {
++   "id": "g|prep-3|theatre|any|3#8",
++   "lessonId": "g|prep-3|theatre|any|3",
++   "format": "mcq",
++   "prompt": "لنقل صراع الشاب الداخلي بين فقره وأمانته إلى المسرح:",
++   "options": [
++    "نُضيف خمس شخصيات جديدة في الشارع",
++    "نكتب ما يدور في رأسه في ورقة تُقرأ",
++    "نلغي هذا الصراع من المسرحية",
++    "ضم صديق يمثل الإغراء"
++   ],
++   "answer": "ضم صديق يمثل الإغراء",
++   "generated": true,
++   "sourcePage": 17,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فيصبح الصراع الخارجي مرئيًا ومسموعًا."
++  },
++  {
++   "id": "g|prep-3|theatre|any|3#9",
++   "lessonId": "g|prep-3|theatre|any|3",
++   "format": "mcq",
++   "prompt": "الإبداع المسرحي الحقيقي يعني:",
++   "options": [
++    "البناء على ما قدمه الآخرون",
++    "نقل النص بلا تغيير أو إضافة",
++    "إلغاء مجهود الآخرين بالكامل",
++    "الاعتماد على الإلهام دون دراسة"
++   ],
++   "answer": "البناء على ما قدمه الآخرون",
++   "generated": true,
++   "sourcePage": 18,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالإبداع لا يعني إلغاء الآخر."
++  },
++  {
++   "id": "g|prep-3|theatre|any|3#10",
++   "lessonId": "g|prep-3|theatre|any|3",
++   "format": "mcq",
++   "prompt": "من أهم قواعد الملكية الفكرية عند إعداد مسرحية مأخوذة من قصة:",
++   "options": [
++    "تغيير أسماء الأبطال وتجاهل اسم المؤلف",
++    "ذكر المؤلف الأصلي",
++    "كتابة اسمك مؤلفًا وحيدًا للقصة",
++    "عدم كتابة أي اسم على المسرحية"
++   ],
++   "answer": "ذكر المؤلف الأصلي",
++   "generated": true,
++   "sourcePage": 20,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "احترام حقوق الملكية واجب أخلاقي وقانوني."
++  },
++  {
++   "id": "g|prep-3|theatre|any|3#11",
++   "lessonId": "g|prep-3|theatre|any|3",
++   "format": "mcq",
++   "prompt": "العديد من أعظم المسرحيات والأفلام في العالم أصلها:",
++   "options": [
++    "حوارات ارتجالية على المسرح",
++    "قصائد شعرية قصيرة",
++    "روايات تم إعدادها دراميًا",
++    "مقالات صحفية"
++   ],
++   "answer": "روايات تم إعدادها دراميًا",
++   "generated": true,
++   "sourcePage": 19,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "بفضل دراماتورج قادر على تحويل النص المكتوب."
++  },
++  {
++   "id": "g|prep-3|theatre|any|3#12",
++   "lessonId": "g|prep-3|theatre|any|3",
++   "format": "mcq",
++   "prompt": "من روايات نجيب محفوظ التي ذكرها الكتاب وتحولت إلى أعمال فنية:",
++   "options": [
++    "الأيام وزقاق المدق والسكرية",
++    "سيرة أهل القرية والليل",
++    "الحرامي والحارة",
++    "بداية ونهاية واللص والكلاب"
++   ],
++   "answer": "بداية ونهاية واللص والكلاب",
++   "generated": true,
++   "sourcePage": 19,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "تحولت إلى روائع سينمائية ومسرحية."
++  },
++  {
++   "id": "g|prep-3|theatre|any|3#13",
++   "lessonId": "g|prep-3|theatre|any|3",
++   "format": "mcq",
++   "prompt": "في نشاط «تحويل الوصف إلى فعل» يُطلب منك:",
++   "options": [
++    "إرشادات مسرحية فقط",
++    "تقييم نص زميلك",
++    "رسم الديكور على الورق",
++    "كتابة حوار من عشر جمل"
++   ],
++   "answer": "إرشادات مسرحية فقط",
++   "generated": true,
++   "sourcePage": 18,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "دون استخدام كلمة «خائف» أو «متوتر»."
++  },
++  {
++   "id": "g|prep-3|theatre|any|3#14",
++   "lessonId": "g|prep-3|theatre|any|3",
++   "format": "mcq",
++   "prompt": "يُقاس نجاح تحويل الوصف إلى فعل على المسرح ب:",
++   "options": [
++    "أن يُكتب الوصف في برنامج المسرحية",
++    "وصول المشاعر دون كلمات",
++    "أن يُقال الوصف على لسان البطل",
++    "أن يرويه المخرج قبل بدء المشهد"
++   ],
++   "answer": "وصول المشاعر دون كلمات",
++   "generated": true,
++   "sourcePage": 18,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فتُرى الحركة واستخدام الكشاف بدلًا من كلمة «خائف»."
++  },
++  {
++   "id": "g|prep-3|theatre|any|3#15",
++   "lessonId": "g|prep-3|theatre|any|3",
++   "format": "mcq",
++   "prompt": "من مهارات الدراماتورج التي يذكرها الدرس:",
++   "options": [
++    "كتابة النص الأصلي من جديد",
++    "حفظ النص الأصلي دون تدخل",
++    "تفكيك النص وإعادة تركيبه",
++    "إدارة الممثلين أثناء العرض"
++   ],
++   "answer": "تفكيك النص وإعادة تركيبه",
++   "generated": true,
++   "sourcePage": 16,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فهو الجسر بين نية المؤلف وما يراه الجمهور."
++  },
++  {
++   "id": "g|prep-3|theatre|any|4#1",
++   "lessonId": "g|prep-3|theatre|any|4",
++   "format": "mcq",
++   "prompt": "الذاكرة الانفعالية في التمثيل تعني:",
++   "options": [
++    "استدعاء مشاعر حقيقية",
++    "حفظ الكلمات وارتداء الأزياء",
++    "اصطناع البكاء والضحك أمام الجمهور",
++    "تقليد حركات ممثل آخر ببراعة"
++   ],
++   "answer": "استدعاء مشاعر حقيقية",
++   "generated": true,
++   "sourcePage": 21,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "بدلًا من افتعال المشاعر أمام الجمهور."
++  },
++  {
++   "id": "g|prep-3|theatre|any|4#2",
++   "lessonId": "g|prep-3|theatre|any|4",
++   "format": "mcq",
++   "prompt": "أساس الأداء الصادق عند الممثل:",
++   "options": [
++    "قوة الصوت وعلوّه",
++    "الصدق لا الاصطناع",
++    "دقة حفظ النص",
++    "فخامة الملابس والديكور"
++   ],
++   "answer": "الصدق لا الاصطناع",
++   "generated": true,
++   "sourcePage": 21,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالمسرح الحقيقي هو الصدق."
++  },
++  {
++   "id": "g|prep-3|theatre|any|4#3",
++   "lessonId": "g|prep-3|theatre|any|4",
++   "format": "mcq",
++   "prompt": "المشاعر لا تأتي بالأوامر، لأن العقل البشري يربطها ب:",
++   "options": [
++    "التمرين اليومي",
++    "عدد المشاهدين",
++    "الحواس الخمس",
++    "الكلمات المكتوبة"
++   ],
++   "answer": "الحواس الخمس",
++   "generated": true,
++   "sourcePage": 22,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فلا يمكنك أن تأمر عقلك بأن يحزن الآن."
++  },
++  {
++   "id": "g|prep-3|theatre|any|4#4",
++   "lessonId": "g|prep-3|theatre|any|4",
++   "format": "mcq",
++   "prompt": "المفتاح السحري لاستدعاء شعور من الماضي هو:",
++   "options": [
++    "رفع الصوت قبل المشهد",
++    "إغلاق العينين وتجاهل الآخرين",
++    "أمر العقل بأن يحزن الآن",
++    "استدعاء تفاصيله الحسية"
++   ],
++   "answer": "استدعاء تفاصيله الحسية",
++   "generated": true,
++   "sourcePage": 22,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فتتدفق المشاعر الحقيقية دون افتعال."
++  },
++  {
++   "id": "g|prep-3|theatre|any|4#5",
++   "lessonId": "g|prep-3|theatre|any|4",
++   "format": "mcq",
++   "prompt": "من التفاصيل الحسية التي تساعد على استدعاء المشاعر:",
++   "options": [
++    "تفاصيل المكان الحسية",
++    "أسماء الشخصيات وأدوارها",
++    "خطة الإخراج والديكور",
++    "نص الحوار كاملًا"
++   ],
++   "answer": "تفاصيل المكان الحسية",
++   "generated": true,
++   "sourcePage": 22,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "كصوت عقارب الساعة ورائحة المطر."
++  },
++  {
++   "id": "g|prep-3|theatre|any|4#6",
++   "lessonId": "g|prep-3|theatre|any|4",
++   "format": "mcq",
++   "prompt": "أول خطوة في تطبيق الذاكرة الانفعالية:",
++   "options": [
++    "قراءة النص بصوت عالٍ",
++    "البحث في ذكرياتك",
++    "السؤال عن رأي المخرج",
++    "تغيير نبرة الصوت قبل المشهد"
++   ],
++   "answer": "البحث في ذكرياتك",
++   "generated": true,
++   "sourcePage": 22,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فتبحث في نفسك قبل أن تفكر في الشخصية."
++  },
++  {
++   "id": "g|prep-3|theatre|any|4#7",
++   "lessonId": "g|prep-3|theatre|any|4",
++   "format": "mcq",
++   "prompt": "واضع أسس الذاكرة الانفعالية وقواعدها:",
++   "options": [
++    "أنطون تشيخوف",
++    "وليام شكسبير",
++    "قسطنطين ستانيسلافسكي",
++    "برتولد بريخت الألماني الشهير"
++   ],
++   "answer": "قسطنطين ستانيسلافسكي",
++   "generated": true,
++   "sourcePage": 24,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "وهو مخرج وممثل روسي عظيم."
++  },
++  {
++   "id": "g|prep-3|theatre|any|4#8",
++   "lessonId": "g|prep-3|theatre|any|4",
++   "format": "mcq",
++   "prompt": "المدرسة التي أسسها ستانيسلافسكي:",
++   "options": [
++    "المسرح الملحمي",
++    "مسرح العبث",
++    "الكلاسيكية الجديدة",
++    "الواقعية النفسية"
++   ],
++   "answer": "الواقعية النفسية",
++   "generated": true,
++   "sourcePage": 24,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "وتطلب من الممثل أن يكون صادقًا من الداخل."
++  },
++  {
++   "id": "g|prep-3|theatre|any|4#9",
++   "lessonId": "g|prep-3|theatre|any|4",
++   "format": "mcq",
++   "prompt": "رفض ستانيسلافسكي التمثيل المسرحي القديم لأنه كان يعتمد على:",
++   "options": [
++    "المبالغة والصراخ",
++    "الحوار الشعري",
++    "الديكور البسيط",
++    "الحركة الصامتة الطويلة"
++   ],
++   "answer": "المبالغة والصراخ",
++   "generated": true,
++   "sourcePage": 24,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فأسس مدرسة تقوم على الصدق الداخلي."
++  },
++  {
++   "id": "g|prep-3|theatre|any|4#10",
++   "lessonId": "g|prep-3|theatre|any|4",
++   "format": "mcq",
++   "prompt": "تطبيق الذاكرة الانفعالية يفيد الطالب في حياته الواقعية ب:",
++   "options": [
++    "إخفاء مشاعره عن أسرته",
++    "الصحة النفسية",
++    "التحدث بصوت عالٍ دائمًا",
++    "الهروب من مشاكله المدرسية"
++   ],
++   "answer": "الصحة النفسية",
++   "generated": true,
++   "sourcePage": 23,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "لأنه يتدرب على فهم مشاعره والتعبير عنها."
++  },
++  {
++   "id": "g|prep-3|theatre|any|4#11",
++   "lessonId": "g|prep-3|theatre|any|4",
++   "format": "mcq",
++   "prompt": "الممثل الصادق كما يصوره الدرس هو:",
++   "options": [
++    "من يحفظ أكبر قدر من النصوص",
++    "من يجيد المبالغة في الأداء",
++    "متصالح مع نفسه",
++    "من يتقن تقليد المشاهير"
++   ],
++   "answer": "متصالح مع نفسه",
++   "generated": true,
++   "sourcePage": 23,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "لأنه يملك مخزونًا من الإنسانية في ذاكرته."
++  },
++  {
++   "id": "g|prep-3|theatre|any|4#12",
++   "lessonId": "g|prep-3|theatre|any|4",
++   "format": "mcq",
++   "prompt": "نشاط «رحلة الحواس» يقوم على جدول من:",
++   "options": [
++    "عمود واحد للمشاعر فقط",
++    "ثلاثة أعمدة: الاسم والدور والحوار",
++    "أربعة أعمدة للحركة والصوت",
++    "المشاعر والتفصيلة الحسية"
++   ],
++   "answer": "المشاعر والتفصيلة الحسية",
++   "generated": true,
++   "sourcePage": 23,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "مثل الغضب ورائحة الدخان وصوت الباب."
++  },
++  {
++   "id": "g|prep-3|theatre|any|4#13",
++   "lessonId": "g|prep-3|theatre|any|4",
++   "format": "mcq",
++   "prompt": "كبت المشاعر كما يفهم من الدرس:",
++   "options": [
++    "يرهق النفس",
++    "شرط في الأداء الصادق",
++    "لا أثر له على الصحة",
++    "ضروري في الحياة اليومية"
++   ],
++   "answer": "يرهق النفس",
++   "generated": true,
++   "sourcePage": 24,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالمسرح يعلمنا ألا نهرب من مشاعرنا."
++  },
++  {
++   "id": "g|prep-3|theatre|any|4#14",
++   "lessonId": "g|prep-3|theatre|any|4",
++   "format": "mcq",
++   "prompt": "لكي يظهر الممثل الخوف والترقب أمام باب مغلق:",
++   "options": [
++    "يخبر الجمهور بأنه خائف",
++    "استدعاء خوف عاشه سابقًا",
++    "يقرأ الحوار بسرعة وبصوت مرتفع",
++    "يفتح عينيه ويصطنع الارتجاف"
++   ],
++   "answer": "استدعاء خوف عاشه سابقًا",
++   "generated": true,
++   "sourcePage": 25,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "ثم ينقله إلى الشخصية التي يؤديها."
++  },
++  {
++   "id": "g|prep-3|theatre|any|4#15",
++   "lessonId": "g|prep-3|theatre|any|4",
++   "format": "mcq",
++   "prompt": "التمثيل الصادق يعتمد في المقام الأول على:",
++   "options": [
++    "المؤثرات الصوتية",
++    "الديكورات المعقدة",
++    "مشاعر حقيقية داخل الممثل",
++    "الملابس باهظة الثمن والمكياج"
++   ],
++   "answer": "مشاعر حقيقية داخل الممثل",
++   "generated": true,
++   "sourcePage": 25,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "لا على المظاهر الخارجية."
++  },
++  {
++   "id": "g|prep-3|theatre|any|5#1",
++   "lessonId": "g|prep-3|theatre|any|5",
++   "format": "mcq",
++   "prompt": "الميزانسين في المسرح هو:",
++   "options": [
++    "تشكيل الفراغ",
++    "فن تصميم الملابس والديكور",
++    "فن إعداد النص من الرواية",
++    "فن كتابة الحوار المسرحي"
++   ],
++   "answer": "تشكيل الفراغ",
++   "generated": true,
++   "sourcePage": 26,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالجمهور يرى المسرحية قبل أن يسمعها."
++  },
++  {
++   "id": "g|prep-3|theatre|any|5#2",
++   "lessonId": "g|prep-3|theatre|any|5",
++   "format": "mcq",
++   "prompt": "إذا ألغينا الصوت تمامًا في مشهد مسرحي فإن فهم من هو القوي والضعيف يبقى ممكنًا عن طريق:",
++   "options": [
++    "المؤثرات الصوتية البديلة",
++    "الميزانسين وحده",
++    "اسم الشخصية في البرنامج",
++    "ملابس الشخصيات فقط"
++   ],
++   "answer": "الميزانسين وحده",
++   "generated": true,
++   "sourcePage": 26,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالموقع والمستوى والمسافة أدوات بصرية ناقلة للمعنى."
++  },
++  {
++   "id": "g|prep-3|theatre|any|5#3",
++   "lessonId": "g|prep-3|theatre|any|5",
++   "format": "mcq",
++   "prompt": "أدوات الممثل البصرية في الميزانسين هي:",
++   "options": [
++    "الإضاءة والموسيقى",
++    "الصوت والنبرة والإيقاع",
++    "الموقع والمستوى",
++    "الديكور والملابس"
++   ],
++   "answer": "الموقع والمستوى",
++   "generated": true,
++   "sourcePage": 26,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "تنقل المعاني دون نطق كلمة واحدة."
++  },
++  {
++   "id": "g|prep-3|theatre|any|5#4",
++   "lessonId": "g|prep-3|theatre|any|5",
++   "format": "mcq",
++   "prompt": "الموظف الجالس على كرسي منخفض مطأطئ الرأس يمثل بصريًا:",
++   "options": [
++    "الغربة والوحدة",
++    "القوة والسيطرة",
++    "الفرح والحماس",
++    "الخضوع والذنب"
++   ],
++   "answer": "الخضوع والذنب",
++   "generated": true,
++   "sourcePage": 28,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالمستوى المنخفض يظهر ميزان القوة قبل النطق."
++  },
++  {
++   "id": "g|prep-3|theatre|any|5#5",
++   "lessonId": "g|prep-3|theatre|any|5",
++   "format": "mcq",
++   "prompt": "البروكسيمكس في المسرح هو:",
++   "options": [
++    "لغة المسافات",
++    "لغة الإضاءة وتوزيعها",
++    "فن تصميم الحركة الجماعية",
++    "علم الأصوات والنبرات"
++   ],
++   "answer": "لغة المسافات",
++   "generated": true,
++   "sourcePage": 28,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالمسافة تعبر عن طبيعة العلاقة والحالة النفسية."
++  },
++  {
++   "id": "g|prep-3|theatre|any|5#6",
++   "lessonId": "g|prep-3|theatre|any|5",
++   "format": "mcq",
++   "prompt": "المسافة القريبة جدًا بين ممثلين قد تعبر عن:",
++   "options": [
++    "الاحترام الرسمي",
++    "الحميمية",
++    "الخوف والهروب",
++    "الغربة والانقطاع"
++   ],
++   "answer": "الحميمية",
++   "generated": true,
++   "sourcePage": 28,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فهي تحتمل المعنيين بحسب سياق المشهد."
++  },
++  {
++   "id": "g|prep-3|theatre|any|5#7",
++   "lessonId": "g|prep-3|theatre|any|5",
++   "format": "mcq",
++   "prompt": "المسافة البعيدة بين ممثلين تعبر عن:",
++   "options": [
++    "التحدي وكسر الحواجز",
++    "الحميمية والصداقة",
++    "الغربة أو الخوف",
++    "القوة والسيطرة"
++   ],
++   "answer": "الغربة أو الخوف",
++   "generated": true,
++   "sourcePage": 28,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "بخلاف المسافة القريبة التي ترمز للحميمية أو التهديد."
++  },
++  {
++   "id": "g|prep-3|theatre|any|5#8",
++   "lessonId": "g|prep-3|theatre|any|5",
++   "format": "mcq",
++   "prompt": "الموظف الذي يقترب جدًا من مكتب المدير ويضع يديه عليه يعبر بصريًا عن:",
++   "options": [
++    "الاحترام الرسمي",
++    "الخضوع والاعتذار",
++    "الغربة والخوف",
++    "التحدي"
++   ],
++   "answer": "التحدي",
++   "generated": true,
++   "sourcePage": 28,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالمسافة رسمت شخصية كل موظف."
++  },
++  {
++   "id": "g|prep-3|theatre|any|5#9",
++   "lessonId": "g|prep-3|theatre|any|5",
++   "format": "mcq",
++   "prompt": "التكوين البصري وتوجيه البؤرة في المسرح يهدف إلى:",
++   "options": [
++    "أن يعرف الجمهور أين ينظر",
++    "أن يكثر عدد الممثلين",
++    "أن يستغني عن الإضاءة",
++    "أن يخفي الممثلين عن الجمهور"
++   ],
++   "answer": "أن يعرف الجمهور أين ينظر",
++   "generated": true,
++   "sourcePage": 28,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "والتكوين المثلث يوجه العين إلى بؤرة الحدث."
++  },
++  {
++   "id": "g|prep-3|theatre|any|5#10",
++   "lessonId": "g|prep-3|theatre|any|5",
++   "format": "mcq",
++   "prompt": "التكوين المثلث في اللوحة المسرحية يستخدم ل:",
++   "options": [
++    "توزيع الممثلين على خشبتين",
++    "توجيه بؤرة الحدث",
++    "الاستغناء عن المستويات",
++    "إخفاء الشخصية الضعيفة"
++   ],
++   "answer": "توجيه بؤرة الحدث",
++   "generated": true,
++   "sourcePage": 30,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "مع استخدام مستويات ومسافات دقيقة."
++  },
++  {
++   "id": "g|prep-3|theatre|any|5#11",
++   "lessonId": "g|prep-3|theatre|any|5",
++   "format": "mcq",
++   "prompt": "تعلّم الميزانسين ينمي عند الطالب:",
++   "options": [
++    "الإلقاء والخطابة",
++    "قوة الحفظ والاستظهار",
++    "الذكاء المكاني",
++    "مهارات الكتابة الأدبية"
++   ],
++   "answer": "الذكاء المكاني",
++   "generated": true,
++   "sourcePage": 29,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فأنت تستخدمه في حياتك دون أن تدري."
++  },
++  {
++   "id": "g|prep-3|theatre|any|5#12",
++   "lessonId": "g|prep-3|theatre|any|5",
++   "format": "mcq",
++   "prompt": "المخرج الروسي الذي أسس «البيوميكانيك»:",
++   "options": [
++    "نجيب محفوظ",
++    "أنطون تشيخوف",
++    "قسطنطين ستانيسلافسكي",
++    "فسيفولود مايرهولد"
++   ],
++   "answer": "فسيفولود مايرهولد",
++   "generated": true,
++   "sourcePage": 30,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "واهتم بحركة الممثل وتكويناته الجسدية في الفراغ."
++  },
++  {
++   "id": "g|prep-3|theatre|any|5#13",
++   "lessonId": "g|prep-3|theatre|any|5",
++   "format": "mcq",
++   "prompt": "«البيوميكانيك» في المسرح تعني:",
++   "options": [
++    "الممثل آلة دقيقة",
++    "أن يتحرك الممثل بلا خطة",
++    "أن يستغنى الممثل عن جسده",
++    "أن يغني الممثل أثناء الحركة"
++   ],
++   "answer": "الممثل آلة دقيقة",
++   "generated": true,
++   "sourcePage": 30,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "لإنتاج لوحات بصرية تنقل المعنى أقوى من الكلمات."
++  },
++  {
++   "id": "g|prep-3|theatre|any|5#14",
++   "lessonId": "g|prep-3|theatre|any|5",
++   "format": "mcq",
++   "prompt": "في نشاط «تأثير المستوى» يقول الطالب الجملة الحازمة وهو جالس على الأرض ثم واقفًا على كرسي ليدرك:",
++   "options": [
++    "قيمة الملابس في الأداء",
++    "أثر مستوى الجسد",
++    "أثر الإضاءة على الصوت",
++    "أهمية الحفظ الجيد"
++   ],
++   "answer": "أثر مستوى الجسد",
++   "generated": true,
++   "sourcePage": 29,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فيختلف إحساسه الداخلي بالكلمات بين الوضعين."
++  },
++  {
++   "id": "g|prep-3|theatre|any|5#15",
++   "lessonId": "g|prep-3|theatre|any|5",
++   "format": "mcq",
++   "prompt": "في نشاط «الصورة المجمدة تنطق» يُطلب من المجموعة:",
++   "options": [
++    "تغيير الصورة إلى لوحة مرسومة",
++    "تصوير الصورة بكاميرا",
++    "إعادة تكوين الصورة",
++    "كتابة حوار جديد للصورة"
++   ],
++   "answer": "إعادة تكوين الصورة",
++   "generated": true,
++   "sourcePage": 27,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "ثم يثبتون كتمثال ثلاثين ثانية أمام الفصل."
++  },
++  {
++   "id": "g|prep-3|theatre|any|6#1",
++   "lessonId": "g|prep-3|theatre|any|6",
++   "format": "mcq",
++   "prompt": "المونولوج في المسرح هو:",
++   "options": [
++    "حديث شخصية واحدة",
++    "حركة صامتة بلا كلام",
++    "حوار بين شخصيتين متساويتين",
++    "غناء جماعي على المسرح"
++   ],
++   "answer": "حديث شخصية واحدة",
++   "generated": true,
++   "sourcePage": 33,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "يكشف أفكار الشخصية وصراعها الداخلي."
++  },
++  {
++   "id": "g|prep-3|theatre|any|6#2",
++   "lessonId": "g|prep-3|theatre|any|6",
++   "format": "mcq",
++   "prompt": "قد يتحدث الممثل في المونولوج مع:",
++   "options": [
++    "شخصية أخرى ترد عليه في الحال",
++    "نفسه أو الجمهور",
++    "الفرقة الموسيقية خلفه",
++    "المخرج أثناء العرض"
++   ],
++   "answer": "نفسه أو الجمهور",
++   "generated": true,
++   "sourcePage": 33,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فهو بوح داخلي لا خطبة مدرسية."
++  },
++  {
++   "id": "g|prep-3|theatre|any|6#3",
++   "lessonId": "g|prep-3|theatre|any|6",
++   "format": "mcq",
++   "prompt": "الديالوج (المحاورة) هو:",
++   "options": [
++    "حديث فردي طويل على المسرح",
++    "تعليق صوتي خارج المشهد",
++    "حوار بين شخصيتين",
++    "سرد يقرأه الراوي"
++   ],
++   "answer": "حوار بين شخصيتين",
++   "generated": true,
++   "sourcePage": 33,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فتتشابك الكلمات في صراع درامي متصاعد."
++  },
++  {
++   "id": "g|prep-3|theatre|any|6#4",
++   "lessonId": "g|prep-3|theatre|any|6",
++   "format": "mcq",
++   "prompt": "«التلوين الصوتي» في أداء المونولوج يعني:",
++   "options": [
++    "استخدام الموسيقى التصويرية",
++    "التحرك في مساحات مختلفة",
++    "تغيير الملابس بين المشاهد",
++    "تغيير طبقة الصوت"
++   ],
++   "answer": "تغيير طبقة الصوت",
++   "generated": true,
++   "sourcePage": 33,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "ويكون ذلك بحسب المشاعر لمنع ملل الجمهور."
++  },
++  {
++   "id": "g|prep-3|theatre|any|6#5",
++   "lessonId": "g|prep-3|theatre|any|6",
++   "format": "mcq",
++   "prompt": "أداء مونولوج شخصية نادمة يقتضي:",
++   "options": [
++    "صوت هامس ثم رفع الصوت",
++    "الصراخ من أول جملة إلى آخرها",
++    "نطق كل الكلام بنبرة بكاء واحدة",
++    "قراءة النص بأقصى سرعة"
++   ],
++   "answer": "صوت هامس ثم رفع الصوت",
++   "generated": true,
++   "sourcePage": 33,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فتغيير النبرة هو ما يجذب الجمهور."
++  },
++  {
++   "id": "g|prep-3|theatre|any|6#6",
++   "lessonId": "g|prep-3|theatre|any|6",
++   "format": "mcq",
++   "prompt": "قاعدة «التسليم والتسلم» في أداء الديالوج تعني:",
++   "options": [
++    "أن يقاطع الممثل زميله باستمرار",
++    "الاستماع قبل الرد",
++    "أن يتجاهل كلام زميله ويحفظ جمله",
++    "أن يتحدث الاثنان في وقت واحد"
++   ],
++   "answer": "الاستماع قبل الرد",
++   "generated": true,
++   "sourcePage": 35,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالرد يكون نابعًا من قوة الكلمة التي سمعها."
++  },
++  {
++   "id": "g|prep-3|theatre|any|6#7",
++   "lessonId": "g|prep-3|theatre|any|6",
++   "format": "mcq",
++   "prompt": "من أكبر مشكلات التواصل في حياتنا كما يذكر الدرس:",
++   "options": [
++    "أننا نتحدث قليلًا جدًا",
++    "أننا ننسى الكلمات",
++    "نستمع لنرد",
++    "أننا نرفع أصواتنا دائمًا"
++   ],
++   "answer": "نستمع لنرد",
++   "generated": true,
++   "sourcePage": 34,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "والتدريب المسرحي يعالج ذلك بالإنصات الفعال."
++  },
++  {
++   "id": "g|prep-3|theatre|any|6#8",
++   "lessonId": "g|prep-3|theatre|any|6",
++   "format": "mcq",
++   "prompt": "الكلام المسرحي يختلف عن الكلام العادي بأن له:",
++   "options": [
++    "طولًا دائمًا",
++    "قافية موزونة",
++    "لغة فصحى فقط",
++    "إيقاع ولون"
++   ],
++   "answer": "إيقاع ولون",
++   "generated": true,
++   "sourcePage": 33,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فليس مجرد حفظ وتحدث بصوت عالٍ."
++  },
++  {
++   "id": "g|prep-3|theatre|any|6#9",
++   "lessonId": "g|prep-3|theatre|any|6",
++   "format": "mcq",
++   "prompt": "في نشاط «صوت واحد، مشاعر متعددة» يُطلب من الطالب:",
++   "options": [
++    "تلوين صوتي للجملة",
++    "تحويل الجملة إلى أغنية",
++    "الفرق بين طبقات الصوت والحركة",
++    "اختصار الجملة إلى كلمة واحدة"
++   ],
++   "answer": "تلوين صوتي للجملة",
++   "generated": true,
++   "sourcePage": 32,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فيقول الجملة نفسها مرة بلهجة الصدمة ومرة بلهجة الغضب."
++  },
++  {
++   "id": "g|prep-3|theatre|any|6#10",
++   "lessonId": "g|prep-3|theatre|any|6",
++   "format": "mcq",
++   "prompt": "في نشاط «مباراة الكلمات المتصاعدة» يكرر الطالبان:",
++   "options": [
++    "جملة واحدة عشر مرات بصوت واحد",
++    "أربع جمل ثلاث مرات",
++    "ست جمل دون تصاعد",
++    "أربع جمل مرة واحدة فقط"
++   ],
++   "answer": "أربع جمل ثلاث مرات",
++   "generated": true,
++   "sourcePage": 35,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "مع التركيز على الاستماع لحدة صوت الآخر والرد بناء عليها."
++  },
++  {
++   "id": "g|prep-3|theatre|any|6#11",
++   "lessonId": "g|prep-3|theatre|any|6",
++   "format": "mcq",
++   "prompt": "نشاط «حوار متقاطع بلا فوضى» يهدف إلى:",
++   "options": [
++    "تدريب الممثل على الغناء",
++    "توزيع الملابس على الممثلين",
++    "إدارة محادثات متعددة",
++    "إلغاء الحوار من المسرحية"
++   ],
++   "answer": "إدارة محادثات متعددة",
++   "generated": true,
++   "sourcePage": 35,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فيتحدث ثنائي في موضوع وثنائي آخر في موضوع مختلف."
++  },
++  {
++   "id": "g|prep-3|theatre|any|6#12",
++   "lessonId": "g|prep-3|theatre|any|6",
++   "format": "mcq",
++   "prompt": "من ثمرات التدريب على المونولوج في حياة الطالب:",
++   "options": [
++    "القدرة على الكلام بلا توقف",
++    "حفظ النصوص بسرعة",
++    "الاستغناء عن الاستماع للآخرين",
++    "الثقة في التعبير"
++   ],
++   "answer": "الثقة في التعبير",
++   "generated": true,
++   "sourcePage": 34,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "وبلغة واضحة ومؤثرة."
++  },
++  {
++   "id": "g|prep-3|theatre|any|6#13",
++   "lessonId": "g|prep-3|theatre|any|6",
++   "format": "mcq",
++   "prompt": "المونولوج ليس:",
++   "options": [
++    "خطبة مدرسية",
++    "بوحًا داخليًا للشخصية",
++    "حديثًا موجهًا للجمهور",
++    "وسيلة لكشف الصراع الداخلي"
++   ],
++   "answer": "خطبة مدرسية",
++   "generated": true,
++   "sourcePage": 33,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "بل هو كلام درامي له إيقاع وهدف."
++  },
++  {
++   "id": "g|prep-3|theatre|any|6#14",
++   "lessonId": "g|prep-3|theatre|any|6",
++   "format": "mcq",
++   "prompt": "الإنصات الفعال في المسرح يعني:",
++   "options": [
++    "الانتظار حتى ينتهي الآخر لقول رأيك",
++    "الاستماع قبل الحكم",
++    "الاستماع فقط لالتقاط الأخطاء",
++    "تجاهل رأي الآخر"
++   ],
++   "answer": "الاستماع قبل الحكم",
++   "generated": true,
++   "sourcePage": 34,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "مع احترام رأيه والتفاعل اللحظي معه."
++  },
++  {
++   "id": "g|prep-3|theatre|any|6#15",
++   "lessonId": "g|prep-3|theatre|any|6",
++   "format": "mcq",
++   "prompt": "الفارق بين المونولوج والديالوج أن الديالوج:",
++   "options": [
++    "لا يحتوي على صراع",
++    "تنطق به شخصية واحدة",
++    "تبادل الكلام",
++    "يُؤدى بلا صوت"
++   ],
++   "answer": "تبادل الكلام",
++   "generated": true,
++   "sourcePage": 33,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "بينما المونولوج حديث ممتد لشخصية واحدة."
++  },
++  {
++   "id": "g|prep-3|theatre|any|7#1",
++   "lessonId": "g|prep-3|theatre|any|7",
++   "format": "mcq",
++   "prompt": "الكوميديا الهادفة في المسرح تعتمد أساسًا على:",
++   "options": [
++    "نقد عيوب المجتمع",
++    "السخرية من المظهر الخارجي للممثلين",
++    "إلقاء نكات لا علاقة لها بالقصة",
++    "العنف اللفظي والجسدي على المسرح"
++   ],
++   "answer": "نقد عيوب المجتمع",
++   "generated": true,
++   "sourcePage": 38,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فتجعل المشاهد يضحك ثم يقرر التغيير."
++  },
++  {
++   "id": "g|prep-3|theatre|any|7#2",
++   "lessonId": "g|prep-3|theatre|any|7",
++   "format": "mcq",
++   "prompt": "الكوميديا الهادفة تهاجم:",
++   "options": [
++    "المجتمع كله بلا استثناء",
++    "الأفكار والسلوكيات",
++    "الأشخاص وأجسادهم",
++    "الممثلين أنفسهم"
++   ],
++   "answer": "الأفكار والسلوكيات",
++   "generated": true,
++   "sourcePage": 38,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فهي مرآة نضعها أمام المجتمع."
++  },
++  {
++   "id": "g|prep-3|theatre|any|7#3",
++   "lessonId": "g|prep-3|theatre|any|7",
++   "format": "mcq",
++   "prompt": "الاستهزاء بشكل الزميل أو طريقة مشيه أو مظهره لإضحاك الناس يسمى:",
++   "options": [
++    "مفارقة مدروسة",
++    "سوء فهم متصاعد",
++    "تهريجًا",
++    "كوميديا هادفة"
++   ],
++   "answer": "تهريجًا",
++   "generated": true,
++   "sourcePage": 38,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "لأنه يهدم ويجرح ولا يبني."
++  },
++  {
++   "id": "g|prep-3|theatre|any|7#4",
++   "lessonId": "g|prep-3|theatre|any|7",
++   "format": "mcq",
++   "prompt": "آلية الإضحاك التي تجمع بين شيئين متناقضين تمامًا في نفس اللحظة تسمى:",
++   "options": [
++    "التلوين الصوتي",
++    "المبالغة المدروسة",
++    "سوء الفهم المتصاعد",
++    "المفارقة"
++   ],
++   "answer": "المفارقة",
++   "generated": true,
++   "sourcePage": 39,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "كمن يبدي شجاعة فائقة ثم ينهار رعبًا من فأر صغير."
++  },
++  {
++   "id": "g|prep-3|theatre|any|7#5",
++   "lessonId": "g|prep-3|theatre|any|7",
++   "format": "mcq",
++   "prompt": "«المبالغة المدروسة» في الكوميديا تعني:",
++   "options": [
++    "تضخيم العيب",
++    "إضافة عيوب لا وجود لها في الواقع",
++    "الاستهزاء بشخص الممثل",
++    "تكرار النكتة نفسها"
++   ],
++   "answer": "تضخيم العيب",
++   "generated": true,
++   "sourcePage": 39,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "كمن يغسل الأكواب الورقية ليعيد استخدامها للضيوف."
++  },
++  {
++   "id": "g|prep-3|theatre|any|7#6",
++   "lessonId": "g|prep-3|theatre|any|7",
++   "format": "mcq",
++   "prompt": "«سوء الفهم المتصاعد» يقوم على:",
++   "options": [
++    "ممثلان يتحدثان مع الجمهور",
++    "سوء فهم متبادل",
++    "ممثل يكرر جمله بصوت أعلى",
++    "حوار يقطعه المخرج"
++   ],
++   "answer": "سوء فهم متبادل",
++   "generated": true,
++   "sourcePage": 39,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "والجمهور يرى الكارثة تكبر بينما الشخصيات لا تدرك."
++  },
++  {
++   "id": "g|prep-3|theatre|any|7#7",
++   "lessonId": "g|prep-3|theatre|any|7",
++   "format": "mcq",
++   "prompt": "في مشهد إدمان الهواتف، طلب الأب من الأم كوب ماء فردت عليه:",
++   "options": [
++    "بكوب ماء حقيقي فورًا",
++    "بالصمت التام",
++    "رسالة نصية",
++    "بنداء الابن ليحضره"
++   ],
++   "answer": "رسالة نصية",
++   "generated": true,
++   "sourcePage": 40,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فتلك مفارقة تسلط الضوء على العزلة الأسرية."
++  },
++  {
++   "id": "g|prep-3|theatre|any|7#8",
++   "lessonId": "g|prep-3|theatre|any|7",
++   "format": "mcq",
++   "prompt": "عندما أخذ الجد هواتف الأسرة بدأت أيديهم تهتز كأنهم يعانون من:",
++   "options": [
++    "نوبة مرضية حقيقية",
++    "فرح شديد",
++    "خوف من الجد",
++    "أعراض انسحاب"
++   ],
++   "answer": "أعراض انسحاب",
++   "generated": true,
++   "sourcePage": 40,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "وهو استخدام للمبالغة المدروسة في المشهد."
++  },
++  {
++   "id": "g|prep-3|theatre|any|7#9",
++   "lessonId": "g|prep-3|theatre|any|7",
++   "format": "mcq",
++   "prompt": "رسالة التنوير في المشهد الكوميدي تكون:",
++   "options": [
++    "إدراك المعنى",
++    "نهاية مأساوية صامتة",
++    "بداية المشهد قبل الضحك",
++    "تعليق صوتي خارجي"
++   ],
++   "answer": "إدراك المعنى",
++   "generated": true,
++   "sourcePage": 40,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فتنتزع الضحكات التي تبني العقول."
++  },
++  {
++   "id": "g|prep-3|theatre|any|7#10",
++   "lessonId": "g|prep-3|theatre|any|7",
++   "format": "mcq",
++   "prompt": "الفنانان المصريان اللذان ذكرهما الكتاب في النقد الاجتماعي الراقي:",
++   "options": [
++    "نجيب محفوظ وتوفيق الحكيم معًا",
++    "نجيب الريحاني وفؤاد المهندس",
++    "تشيخوف وبريخت",
++    "ستانيسلافسكي ومايرهولد"
++   ],
++   "answer": "نجيب الريحاني وفؤاد المهندس",
++   "generated": true,
++   "sourcePage": 42,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "كانا ينتقدان النفاق والفساد بمواقف كوميدية راقية."
++  },
++  {
++   "id": "g|prep-3|theatre|any|7#11",
++   "lessonId": "g|prep-3|theatre|any|7",
++   "format": "mcq",
++   "prompt": "نشاط «عيادة المجتمع» يهدف إلى:",
++   "options": [
++    "تصميم ملابس الشخصيات",
++    "تحويل قصة إلى مسرحية",
++    "تأليف مشهد كوميدي",
++    "تدريب الطلاب على الإلقاء الخطابي"
++   ],
++   "answer": "تأليف مشهد كوميدي",
++   "generated": true,
++   "sourcePage": 41,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "كتصديق الشائعات بسرعة أو التظاهر بالمعرفة."
++  },
++  {
++   "id": "g|prep-3|theatre|any|7#12",
++   "lessonId": "g|prep-3|theatre|any|7",
++   "format": "mcq",
++   "prompt": "في نشاط سوء الفهم يختار الطالبان:",
++   "options": [
++    "موضوعًا واحدًا ويتبادلان الأدوار",
++    "حوارًا بلا موضوع",
++    "موضوعًا محظورًا على المسرح",
++    "موضوعين مختلفين للحوار"
++   ],
++   "answer": "موضوعين مختلفين للحوار",
++   "generated": true,
++   "sourcePage": 41,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فيبدو الحوار منطقيًا لكل شخصية ومضحكًا للجمهور."
++  },
++  {
++   "id": "g|prep-3|theatre|any|7#13",
++   "lessonId": "g|prep-3|theatre|any|7",
++   "format": "mcq",
++   "prompt": "الكوميديا الراقية كما يصورها الدرس:",
++   "options": [
++    "أداة نقدية حادة",
++    "فن قائم على الإسفاف",
++    "طريق للشهرة السريعة",
++    "وسيلة للترفيه فقط بلا هدف"
++   ],
++   "answer": "أداة نقدية حادة",
++   "generated": true,
++   "sourcePage": 37,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فيضحك من عيوبه ثم يقرر إصلاحها."
++  },
++  {
++   "id": "g|prep-3|theatre|any|7#14",
++   "lessonId": "g|prep-3|theatre|any|7",
++   "format": "mcq",
++   "prompt": "من العيوب التي تصلح الكوميديا الهادفة نقدها:",
++   "options": [
++    "لون البشرة والخلقة",
++    "البخل والكذب",
++    "الطول والقصر",
++    "اللهجة واللغة الأم"
++   ],
++   "answer": "البخل والكذب",
++   "generated": true,
++   "sourcePage": 38,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالكوميديا الهادفة تهاجم السلوك لا الشخص."
++  },
++  {
++   "id": "g|prep-3|theatre|any|7#15",
++   "lessonId": "g|prep-3|theatre|any|7",
++   "format": "mcq",
++   "prompt": "إضحاك الجمهور بذكاء كما يصفه الدرس:",
++   "options": [
++    "أمر لا يحتاج تدريبًا",
++    "أسهل من إبكائه",
++    "تحدٍّ أكبر من الإبكاء",
++    "هدف لا علاقة له بالمسرح"
++   ],
++   "answer": "تحدٍّ أكبر من الإبكاء",
++   "generated": true,
++   "sourcePage": 37,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "لأنه يحتاج بناء موقف لا نكات فقط."
++  },
++  {
++   "id": "g|prep-3|theatre|any|8#1",
++   "lessonId": "g|prep-3|theatre|any|8",
++   "format": "mcq",
++   "prompt": "العمل المسرحي الغنائي الخفيف الذي يمزج الحوار الكلامي بالمقاطع الغنائية والاستعراضية:",
++   "options": [
++    "الأوبريت",
++    "البانتومايم",
++    "مسرح الظل",
++    "المونودراما"
++   ],
++   "answer": "الأوبريت",
++   "generated": true,
++   "sourcePage": 45,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "وكلمة أوبريت تصغير لكلمة أوبرا."
++  },
++  {
++   "id": "g|prep-3|theatre|any|8#2",
++   "lessonId": "g|prep-3|theatre|any|8",
++   "format": "mcq",
++   "prompt": "الأغنية في المسرح الغنائي تعتبر:",
++   "options": [
++    "وسيلة لتشتيت الانتباه عن القصة",
++    "فعل درامي دافع للأحداث",
++    "استراحة ترفيهية للجمهور",
++    "فاصلًا إعلانيًا لتغيير الديكور"
++   ],
++   "answer": "فعل درامي دافع للأحداث",
++   "generated": true,
++   "sourcePage": 44,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فهي لغة درامية قوية لا مجرد استراحة."
++  },
++  {
++   "id": "g|prep-3|theatre|any|8#3",
++   "lessonId": "g|prep-3|theatre|any|8",
++   "format": "mcq",
++   "prompt": "المجموعة التي تقف على المسرح للرد على البطل ومشاركته الغناء والحركة تسمى:",
++   "options": [
++    "البانتومايم",
++    "المونودراما",
++    "الكورس",
++    "الدراماتورج"
++   ],
++   "answer": "الكورس",
++   "generated": true,
++   "sourcePage": 45,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "والأوبريت يعتمد عليه اعتمادًا كبيرًا."
++  },
++  {
++   "id": "g|prep-3|theatre|any|8#4",
++   "lessonId": "g|prep-3|theatre|any|8",
++   "format": "mcq",
++   "prompt": "يناقش الأوبريت غالبًا قضايا:",
++   "options": [
++    "علمية متخصصة",
++    "فلسفية مجردة معقدة",
++    "تاريخية قديمة بعيدة عن الواقع",
++    "اجتماعية أو وطنية"
++   ],
++   "answer": "اجتماعية أو وطنية",
++   "generated": true,
++   "sourcePage": 45,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "وهذا ما يميزه عن الأوبرا الجادة."
++  },
++  {
++   "id": "g|prep-3|theatre|any|8#5",
++   "lessonId": "g|prep-3|theatre|any|8",
++   "format": "mcq",
++   "prompt": "الشرط الأساسي لبدء الأغنية في المسرح الغنائي:",
++   "options": [
++    "أن تضيق الكلمات",
++    "أن يبدأ الفصل الثاني",
++    "أن يطلبها الجمهور",
++    "أن ينتهي الحوار تمامًا"
++   ],
++   "answer": "أن تضيق الكلمات",
++   "generated": true,
++   "sourcePage": 45,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فلا تبدأ الأغنية فجأة دون مبرر درامي."
++  },
++  {
++   "id": "g|prep-3|theatre|any|8#6",
++   "lessonId": "g|prep-3|theatre|any|8",
++   "format": "mcq",
++   "prompt": "في مشهد العمال الذين يبنون جدار المدرسة، تبدأ الأغنية عندما:",
++   "options": [
++    "ينتهي العمل تمامًا",
++    "يأس العمال",
++    "يبدأ المدير خطبته",
++    "يغادر العمال المسرح"
++   ],
++   "answer": "يأس العمال",
++   "generated": true,
++   "sourcePage": 45,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فتأتي الأغنية لتحفيز الهمم والتعبير عن شعور جامع."
++  },
++  {
++   "id": "g|prep-3|theatre|any|8#7",
++   "lessonId": "g|prep-3|theatre|any|8",
++   "format": "mcq",
++   "prompt": "من ثمار تعلم فلسفة المسرح الغنائي في حياة الطالب:",
++   "options": [
++    "الاعتماد على الموهبة الفردية وحدها",
++    "القدرة على الغناء الاحترافي",
++    "التناغم مع الفريق",
++    "الاستغناء عن العمل الجماعي"
++   ],
++   "answer": "التناغم مع الفريق",
++   "generated": true,
++   "sourcePage": 46,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالأوبريت يعلمك أن الفرد يحتاج إلى المجموعة."
++  },
++  {
++   "id": "g|prep-3|theatre|any|8#8",
++   "lessonId": "g|prep-3|theatre|any|8",
++   "format": "mcq",
++   "prompt": "أوبريت «الليلة الكبيرة» من تأليف:",
++   "options": [
++    "فؤاد المهندس ونجيب الريحاني",
++    "نجيب محفوظ وتوفيق الحكيم",
++    "ستانيسلافسكي ومايرهولد",
++    "صلاح جاهين وسيد مكاوي"
++   ],
++   "answer": "صلاح جاهين وسيد مكاوي",
++   "generated": true,
++   "sourcePage": 48,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "وتنبض لوحاته بروح الحارة المصرية."
++  },
++  {
++   "id": "g|prep-3|theatre|any|8#9",
++   "lessonId": "g|prep-3|theatre|any|8",
++   "format": "mcq",
++   "prompt": "«الليلة الكبيرة» يوضح كيف يتم توظيف:",
++   "options": [
++    "تنوع الشخصيات وألحانها",
++    "الديكور وحده في الاستعراض",
++    "الصمت الطويل في الأوبريت",
++    "الإضاءة بدلًا من الغناء"
++   ],
++   "answer": "تنوع الشخصيات وألحانها",
++   "generated": true,
++   "sourcePage": 48,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فتنبض اللوحة بروح الحارة المصرية."
++  },
++  {
++   "id": "g|prep-3|theatre|any|8#10",
++   "lessonId": "g|prep-3|theatre|any|8",
++   "format": "mcq",
++   "prompt": "في نشاط «إيقاع الكلمة» يستبدل الطالب إلقاءه العادي ب:",
++   "options": [
++    "كتابة الجملة على اللوح",
++    "نطقها على إيقاع",
++    "قراءة الجملة بصوت هامس",
++    "تأدية الجملة بصمت"
++   ],
++   "answer": "نطقها على إيقاع",
++   "generated": true,
++   "sourcePage": 46,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "ثم يسرّع الإيقاع تدريجيًا لإظهار تصاعد الحماس."
++  },
++  {
++   "id": "g|prep-3|theatre|any|8#11",
++   "lessonId": "g|prep-3|theatre|any|8",
++   "format": "mcq",
++   "prompt": "في نشاط «الحوار الموسيقي» يؤدي الطالبان الجدال كأنه:",
++   "options": [
++    "خطبة منبرية",
++    "مونولوج فردي",
++    "مباراة شعرية",
++    "حوار صامت بالإشارات"
++   ],
++   "answer": "مباراة شعرية",
++   "generated": true,
++   "sourcePage": 47,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فيرد الثاني على الأول بنفس الوزن والقافية والإيقاع الحركي."
++  },
++  {
++   "id": "g|prep-3|theatre|any|8#12",
++   "lessonId": "g|prep-3|theatre|any|8",
++   "format": "mcq",
++   "prompt": "في نشاط «لوحة الأوبريت الوطني» تتكون المجموعة من:",
++   "options": [
++    "ثلاثة طلاب كلهم كورس",
++    "خمسة طلاب كلهم أبطال",
++    "طالبين فقط",
++    "بطل وأربعة كورس"
++   ],
++   "answer": "بطل وأربعة كورس",
++   "generated": true,
++   "sourcePage": 47,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فتدمج اللوحة بين الفرد والكورس والحركة."
++  },
++  {
++   "id": "g|prep-3|theatre|any|8#13",
++   "lessonId": "g|prep-3|theatre|any|8",
++   "format": "mcq",
++   "prompt": "يقاس نجاح نشاط «إيقاع الكلمة» ب:",
++   "options": [
++    "وضوح مخارج الحروف",
++    "علو الصوت إلى أقصى درجة",
++    "عدد المستمعين",
++    "طول الجملة المختارة"
++   ],
++   "answer": "وضوح مخارج الحروف",
++   "generated": true,
++   "sourcePage": 47,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فلا يضيع المعنى مع الإيقاع."
++  },
++  {
++   "id": "g|prep-3|theatre|any|8#14",
++   "lessonId": "g|prep-3|theatre|any|8",
++   "format": "mcq",
++   "prompt": "الغناء والرقص على المسرح في المسرح الغنائي:",
++   "options": [
++    "بديل عن الحوار في كل المشاهد",
++    "لغة درامية قوية",
++    "وسيلة لإطالة العرض",
++    "نوع من الترفيه المنفصل عن القصة"
++   ],
++   "answer": "لغة درامية قوية",
++   "generated": true,
++   "sourcePage": 44,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فينفجر المسرح بالغناء حين تعجز الكلمات."
++  },
++  {
++   "id": "g|prep-3|theatre|any|8#15",
++   "lessonId": "g|prep-3|theatre|any|8",
++   "format": "mcq",
++   "prompt": "الأوبريت بالنسبة للأوبرا:",
++   "options": [
++    "نوع من الموسيقى الصامتة",
++    "ضد لها في كل شيء",
++    "عمل أخف يمزج الغناء",
++    "مرادف لها تمامًا"
++   ],
++   "answer": "عمل أخف يمزج الغناء",
++   "generated": true,
++   "sourcePage": 45,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فكلمة أوبريت تصغير لكلمة أوبرا."
++  },
++  {
++   "id": "g|prep-3|theatre|any|9#1",
++   "lessonId": "g|prep-3|theatre|any|9",
++   "format": "mcq",
++   "prompt": "السينوغرافيا في المسرح تعني:",
++   "options": [
++    "تصميم الخشبة",
++    "تدريب الممثلين على الحفظ",
++    "كتابة النص المسرحي وإعداده",
++    "إدارة العرض من غرفة التحكم"
++   ],
++   "answer": "تصميم الخشبة",
++   "generated": true,
++   "sourcePage": 51,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "وظيفتها ليست تزيين المسرح."
++  },
++  {
++   "id": "g|prep-3|theatre|any|9#2",
++   "lessonId": "g|prep-3|theatre|any|9",
++   "format": "mcq",
++   "prompt": "وظيفة السينوغرافيا كما يعرفها الدرس:",
++   "options": [
++    "أنها تزيين الخشبة للفت النظر",
++    "فضاء النص والشخصيات",
++    "أنها خلفية للتصوير الفوتوغرافي",
++    "أنها بديل عن الإضاءة"
++   ],
++   "answer": "فضاء النص والشخصيات",
++   "generated": true,
++   "sourcePage": 51,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فهي جزء من المعنى لا زينة عليه."
++  },
++  {
++   "id": "g|prep-3|theatre|any|9#3",
++   "lessonId": "g|prep-3|theatre|any|9",
++   "format": "mcq",
++   "prompt": "الفرق بين السينوغرافيا الواقعية والرمزية:",
++   "options": [
++    "لا فرق بينهما",
++    "الواقعية للمسرح الغنائي والرمزية للكوميدي",
++    "الرمزية تعبر عن روح الواقع",
++    "الواقعية أرخص والرمزية أغلى"
++   ],
++   "answer": "الرمزية تعبر عن روح الواقع",
++   "generated": true,
++   "sourcePage": 51,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "بدلًا من بناء غابة كاملة نعلّق شرائط قماش خضراء."
++  },
++  {
++   "id": "g|prep-3|theatre|any|9#4",
++   "lessonId": "g|prep-3|theatre|any|9",
++   "format": "mcq",
++   "prompt": "بدلًا من بناء غابة كاملة على المسرح الحديث نستخدم:",
++   "options": [
++    "أشجارًا حقيقية من الحديقة",
++    "ستارة سوداء فقط",
++    "صورًا مطبوعة كبيرة",
++    "قماش أخضر وإضاءة خضراء"
++   ],
++   "answer": "قماش أخضر وإضاءة خضراء",
++   "generated": true,
++   "sourcePage": 51,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فنعبر عن روح المكان لا صورته الحرفية."
++  },
++  {
++   "id": "g|prep-3|theatre|any|9#5",
++   "lessonId": "g|prep-3|theatre|any|9",
++   "format": "mcq",
++   "prompt": "«قوة الشيء الواحد» في الديكور الرمزي تعني:",
++   "options": [
++    "قوة الشيء الواحد",
++    "أن تكون القطعة غالية الثمن",
++    "أن يُستغنى عن الديكور تمامًا",
++    "أن يُكثر المخرج من قطع الديكور"
++   ],
++   "answer": "قوة الشيء الواحد",
++   "generated": true,
++   "sourcePage": 51,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "ككرسي مرتفع يرمز للسلطة أو التكبر."
++  },
++  {
++   "id": "g|prep-3|theatre|any|9#6",
++   "lessonId": "g|prep-3|theatre|any|9",
++   "format": "mcq",
++   "prompt": "استخدام كرسي واحد ضخم ومرتفع في منتصف المسرح يرمز إلى:",
++   "options": [
++    "ديكور واقعي لغرفة طعام",
++    "السلطة والتكبر",
++    "مكان لجلوس الممثل المتعب",
++    "خطأ إخراجي يجب إزالته"
++   ],
++   "answer": "السلطة والتكبر",
++   "generated": true,
++   "sourcePage": 55,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالقطعة الواحدة تحمل معنى المسرحية كلها."
++  },
++  {
++   "id": "g|prep-3|theatre|any|9#7",
++   "lessonId": "g|prep-3|theatre|any|9",
++   "format": "mcq",
++   "prompt": "الأزياء والمكياج في المسرح التعبيري تعبر عن:",
++   "options": [
++    "عمر الممثل الحقيقي",
++    "موضة الموسم وأحدث الألوان",
++    "طباع الشخصية لا الموضة",
++    "ثمن الإنتاج وميزانيته"
++   ],
++   "answer": "طباع الشخصية لا الموضة",
++   "generated": true,
++   "sourcePage": 52,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالزي يمهد للمشاهد معرفة الشخصية قبل أن تنطق."
++  },
++  {
++   "id": "g|prep-3|theatre|any|9#8",
++   "lessonId": "g|prep-3|theatre|any|9",
++   "format": "mcq",
++   "prompt": "للتعبير عن شخصية البخيل في المسرح التعبيري نستخدم:",
++   "options": [
++    "زيًا رياضيًا حديثًا",
++    "ملابس أنيقة جديدة تمامًا",
++    "زيًا ملكيًا فاخرًا",
++    "سترة أكبر من مقاسه"
++   ],
++   "answer": "سترة أكبر من مقاسه",
++   "generated": true,
++   "sourcePage": 52,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فتظهر طبعه قبل أن ينطق."
++  },
++  {
++   "id": "g|prep-3|theatre|any|9#9",
++   "lessonId": "g|prep-3|theatre|any|9",
++   "format": "mcq",
++   "prompt": "لتظهر قسوة شخصية الشرير في المكياج نستخدم:",
++   "options": [
++    "خطوط حادة للحواجب",
++    "مساحيق لامعة على الوجه",
++    "إخفاء ملامح الوجه تمامًا",
++    "ألوانًا زاهية ومبهجة"
++   ],
++   "answer": "خطوط حادة للحواجب",
++   "generated": true,
++   "sourcePage": 52,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالمكياج انعكاس لروح الشخصية."
++  },
++  {
++   "id": "g|prep-3|theatre|any|9#10",
++   "lessonId": "g|prep-3|theatre|any|9",
++   "format": "mcq",
++   "prompt": "رائد السينوغرافيا الرمزية والتعبيرية في القرن العشرين:",
++   "options": [
++    "نجيب الريحاني",
++    "أدولف آبيا",
++    "قسطنطين ستانيسلافسكي",
++    "فسيفولود مايرهولد"
++   ],
++   "answer": "أدولف آبيا",
++   "generated": true,
++   "sourcePage": 54,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "وهو مخرج وسينوغرافي سويسري."
++  },
++  {
++   "id": "g|prep-3|theatre|any|9#11",
++   "lessonId": "g|prep-3|theatre|any|9",
++   "format": "mcq",
++   "prompt": "ما فعله آبيا بدلًا من رسم المناظر الطبيعية على القماش:",
++   "options": [
++    "بنى مناظر ثلاثية الأبعاد واقعية",
++    "اعتمد على الصور الفوتوغرافية",
++    "الكتل والسالمل والمدرجات",
++    "استغنى عن الإضاءة تمامًا"
++   ],
++   "answer": "الكتل والسالمل والمدرجات",
++   "generated": true,
++   "sourcePage": 54,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فخلق مساحات تعبر عن المشاعر والدراما."
++  },
++  {
++   "id": "g|prep-3|theatre|any|9#12",
++   "lessonId": "g|prep-3|theatre|any|9",
++   "format": "mcq",
++   "prompt": "استخدام خامات البيئة المستهلكة في صنع ديكور مسرحي ينمي لدى الطالب:",
++   "options": [
++    "التلحين والغناء الاستعراضي",
++    "الكتابة الدرامية الكوميدية",
++    "حفظ النصوص السردية الطويلة",
++    "الابتكار وإعادة التدوير"
++   ],
++   "answer": "الابتكار وإعادة التدوير",
++   "generated": true,
++   "sourcePage": 55,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالإبداع يحتاج عقلًا مفكرًا لا مالًا كثيرًا."
++  },
++  {
++   "id": "g|prep-3|theatre|any|9#13",
++   "lessonId": "g|prep-3|theatre|any|9",
++   "format": "mcq",
++   "prompt": "في نشاط «صمم رمزك» يُطلب من الطالب:",
++   "options": [
++    "ثلاثة أشياء بسيطة ورموزها",
++    "تقييم إضاءة مشهد",
++    "تأليف نص مسرحي كامل",
++    "رسم لوحة للمسرح بألوانها"
++   ],
++   "answer": "ثلاثة أشياء بسيطة ورموزها",
++   "generated": true,
++   "sourcePage": 53,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "كالحبل الذي يرمز لتقييد الحرية أو التمسك بالأمل."
++  },
++  {
++   "id": "g|prep-3|theatre|any|9#14",
++   "lessonId": "g|prep-3|theatre|any|9",
++   "format": "mcq",
++   "prompt": "في نشاط «لغة الإضاءة» يقارن الطالب أثر الضوء:",
++   "options": [
++    "الإضاءة الطبيعية بالإضاءة الصناعية",
++    "الضوء الساطع مقابل لون آخر",
++    "ضوء النهار بضوء القمر",
++    "الأحمر وحده في كل المشاهد"
++   ],
++   "answer": "الضوء الساطع مقابل لون آخر",
++   "generated": true,
++   "sourcePage": 53,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فيرى كيف يتغير إحساس الأداء بتغير اللون."
++  },
++  {
++   "id": "g|prep-3|theatre|any|9#15",
++   "lessonId": "g|prep-3|theatre|any|9",
++   "format": "mcq",
++   "prompt": "الإبداع في السينوغرافيا الرمزية يقوم على:",
++   "options": [
++    "الميزانيات الضخمة والديكورات الثقيلة",
++    "نقل الواقع كما هو",
++    "تحويل الخامات البسيطة",
++    "الاعتماد على التقنيات الرقمية وحدها"
++   ],
++   "answer": "تحويل الخامات البسيطة",
++   "generated": true,
++   "sourcePage": 50,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالمسرح لا يحتاج ميزانيات ضخمة ليبهر العقول."
++  },
++  {
++   "id": "g|prep-3|theatre|any|10#1",
++   "lessonId": "g|prep-3|theatre|any|10",
++   "format": "mcq",
++   "prompt": "المدارس المسرحية الثلاث التي يعرضها الدرس:",
++   "options": [
++    "الكلاسيكية والواقعية والملحمية",
++    "الشعبية والنخبوية والتجارية",
++    "الكوميدية والتراجيدية والغنائية",
++    "الصامتة والتجريبية والتعبيرية"
++   ],
++   "answer": "الكلاسيكية والواقعية والملحمية",
++   "generated": true,
++   "sourcePage": 56,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "ولكل مدرسة أسلوبها في الأداء والعلاقة بالجمهور."
++  },
++  {
++   "id": "g|prep-3|theatre|any|10#2",
++   "lessonId": "g|prep-3|theatre|any|10",
++   "format": "mcq",
++   "prompt": "أبطال المسرح الكلاسيكي:",
++   "options": [
++    "الأطفال والفلاحون",
++    "الملوك والقادة",
++    "التجار والعمال",
++    "الناس العاديون في حياتهم اليومية"
++   ],
++   "answer": "الملوك والقادة",
++   "generated": true,
++   "sourcePage": 57,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فلا مكان فيه للشخص العادي."
++  },
++  {
++   "id": "g|prep-3|theatre|any|10#3",
++   "lessonId": "g|prep-3|theatre|any|10",
++   "format": "mcq",
++   "prompt": "الأداء في المدرسة الكلاسيكية يعتمد على:",
++   "options": [
++    "الارتجال العفوي",
++    "الهمس والصدق الداخلي",
++    "الفخامة والصوت الجهوري",
++    "الصمت والحركة البسيطة"
++   ],
++   "answer": "الفخامة والصوت الجهوري",
++   "generated": true,
++   "sourcePage": 57,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "مع لغة شعرية فصحى وديكور ضخم."
++  },
++  {
++   "id": "g|prep-3|theatre|any|10#4",
++   "lessonId": "g|prep-3|theatre|any|10",
++   "format": "mcq",
++   "prompt": "هدف المسرح الكلاسيكي عند رؤية بطل عظيم يسقط:",
++   "options": [
++    "إقناع الجمهور برأي سياسي",
++    "إضحاك الجمهور",
++    "تعليم الجمهور القيم العلمية",
++    "إثارة مشاعر الخوف والشفقة"
++   ],
++   "answer": "إثارة مشاعر الخوف والشفقة",
++   "generated": true,
++   "sourcePage": 57,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "وهذا ما يميز التراجيديا الكلاسيكية."
++  },
++  {
++   "id": "g|prep-3|theatre|any|10#5",
++   "lessonId": "g|prep-3|theatre|any|10",
++   "format": "mcq",
++   "prompt": "شعار المدرسة الواقعية:",
++   "options": [
++    "المسرح مرآة الواقع",
++    "المسرح عالم المثالية",
++    "المسرح منبر للأساطير",
++    "المسرح أداة للتغريب"
++   ],
++   "answer": "المسرح مرآة الواقع",
++   "generated": true,
++   "sourcePage": 57,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فظهرت حين ملّ الناس قصص الملوك وأرادوا رؤية أنفسهم."
++  },
++  {
++   "id": "g|prep-3|theatre|any|10#6",
++   "lessonId": "g|prep-3|theatre|any|10",
++   "format": "mcq",
++   "prompt": "«الجدار الرابع» في المدرسة الواقعية يعني:",
++   "options": [
++    "أربعة جدران حقيقية تغلق المسرح",
++    "ثلاثة جدران والرابع شفاف",
++    "جدارًا يُبنى في منتصف الخشبة",
++    "ستارة تفصل الممثلين عن الجمهور"
++   ],
++   "answer": "ثلاثة جدران والرابع شفاف",
++   "generated": true,
++   "sourcePage": 57,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالممثل لا يعترف بوجود الجمهور."
++  },
++  {
++   "id": "g|prep-3|theatre|any|10#7",
++   "lessonId": "g|prep-3|theatre|any|10",
++   "format": "mcq",
++   "prompt": "الممثل في المدرسة الواقعية:",
++   "options": [
++    "يوزع عليهم أوراق المشهد",
++    "يوقف المشهد ليسأل الجمهور",
++    "لا يعترف بوجودهم",
++    "يتحدث إلى الجمهور مباشرة"
++   ],
++   "answer": "لا يعترف بوجودهم",
++   "generated": true,
++   "sourcePage": 57,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "لأنه يعيش داخل الغرفة وكأن الجدار الرابع حقيقي."
++  },
++  {
++   "id": "g|prep-3|theatre|any|10#8",
++   "lessonId": "g|prep-3|theatre|any|10",
++   "format": "mcq",
++   "prompt": "رائد المدرسة الواقعية في التمثيل:",
++   "options": [
++    "برتولت بريخت",
++    "فسيفولود مايرهولد",
++    "أدولف آبيا",
++    "ستانيسلافسكي"
++   ],
++   "answer": "ستانيسلافسكي",
++   "generated": true,
++   "sourcePage": 59,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "وهو نفسه واضع أسس الذاكرة الانفعالية."
++  },
++  {
++   "id": "g|prep-3|theatre|any|10#9",
++   "lessonId": "g|prep-3|theatre|any|10",
++   "format": "mcq",
++   "prompt": "مؤسس المدرسة الملحمية:",
++   "options": [
++    "بريخت",
++    "آبيا",
++    "مايرهولد",
++    "ستانيسلافسكي"
++   ],
++   "answer": "بريخت",
++   "generated": true,
++   "sourcePage": 59,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "وهو ألماني الجنسية."
++  },
++  {
++   "id": "g|prep-3|theatre|any|10#10",
++   "lessonId": "g|prep-3|theatre|any|10",
++   "format": "mcq",
++   "prompt": "نظرية «التغريب» عند بريخت تعني:",
++   "options": [
++    "ترجمة النص إلى لغة أجنبية",
++    "جعل المألوف غريبًا",
++    "إبعاد الممثلين عن الجمهور في قاعة أخرى",
++    "استخدام الأقنعة في كل مشهد"
++   ],
++   "answer": "جعل المألوف غريبًا",
++   "generated": true,
++   "sourcePage": 59,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "بدلًا من الاستسلام العاطفي للمسرحية."
++  },
++  {
++   "id": "g|prep-3|theatre|any|10#11",
++   "lessonId": "g|prep-3|theatre|any|10",
++   "format": "mcq",
++   "prompt": "إذا أوقف الممثل المشهد وتحدث مع الجمهور يسألهم عن رأيهم فهو يطبق أسلوب المدرسة:",
++   "options": [
++    "الكلاسيكية",
++    "الصامتة",
++    "الملحمية",
++    "الواقعية"
++   ],
++   "answer": "الملحمية",
++   "generated": true,
++   "sourcePage": 60,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالتغريب يكسر حاجز الإيهام."
++  },
++  {
++   "id": "g|prep-3|theatre|any|10#12",
++   "lessonId": "g|prep-3|theatre|any|10",
++   "format": "mcq",
++   "prompt": "من أهم أهداف المدرسة الملحمية:",
++   "options": [
++    "إخفاء الممثلين خلف ستارة",
++    "إبكاء الجمهور بشدة",
++    "استخدام لغة شعرية معقدة",
++    "كسر الإيهام"
++   ],
++   "answer": "كسر الإيهام",
++   "generated": true,
++   "sourcePage": 60,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "بدلًا من الغرق في العواطف."
++  },
++  {
++   "id": "g|prep-3|theatre|any|10#13",
++   "lessonId": "g|prep-3|theatre|any|10",
++   "format": "mcq",
++   "prompt": "الأداء الطبيعي العفوي القائم على الصدق الداخلي أساس المدرسة:",
++   "options": [
++    "الواقعية",
++    "التجريدية",
++    "الكلاسيكية",
++    "الملحمية"
++   ],
++   "answer": "الواقعية",
++   "generated": true,
++   "sourcePage": 60,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالممثل يعيش المشكلة كإنسان عادي."
++  },
++  {
++   "id": "g|prep-3|theatre|any|10#14",
++   "lessonId": "g|prep-3|theatre|any|10",
++   "format": "mcq",
++   "prompt": "دراسة المدارس المسرحية تنمي عند الطالب قيمة:",
++   "options": [
++    "تقليد الآخرين دون وعي",
++    "التسامح والانفتاح",
++    "التعصب لرأي واحد",
++    "الانغلاق الفكري"
++   ],
++   "answer": "التسامح والانفتاح",
++   "generated": true,
++   "sourcePage": 58,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فاختلاف أساليب التعبير يثري العالم."
++  },
++  {
++   "id": "g|prep-3|theatre|any|10#15",
++   "lessonId": "g|prep-3|theatre|any|10",
++   "format": "mcq",
++   "prompt": "في نشاط «جملة واحدة، أسلوبان» يؤدي الطالب الجملة بأسلوب:",
++   "options": [
++    "غنائي استعراضي",
++    "ملحمي فقط",
++    "كلاسيكي ثم واقعي",
++    "صامت بلا كلام"
++   ],
++   "answer": "كلاسيكي ثم واقعي",
++   "generated": true,
++   "sourcePage": 58,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فتختلف الوقفة ونبرة الصوت وطريقة الجلوس."
++  },
++  {
++   "id": "g|prep-3|theatre|any|11#1",
++   "lessonId": "g|prep-3|theatre|any|11",
++   "format": "mcq",
++   "prompt": "مراحل إدارة المشروع المسرحي ثلاث، أولها:",
++   "options": [
++    "التحضير والتخطيط",
++    "التقييم بعد العرض",
++    "العرض أمام الجمهور",
++    "إغلاق الستارة"
++   ],
++   "answer": "التحضير والتخطيط",
++   "generated": true,
++   "sourcePage": 62,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "وفيها تُحدد الهوية وتُختار النصوص وتُوزع المهام."
++  },
++  {
++   "id": "g|prep-3|theatre|any|11#2",
++   "lessonId": "g|prep-3|theatre|any|11",
++   "format": "mcq",
++   "prompt": "من مهام مرحلة التحضير وما قبل الإنتاج:",
++   "options": [
++    "أداء المسرحية أمام جمهور غفير",
++    "توزيع الأدوار واختيار النص",
++    "تقييم العرض بعد انتهائه",
++    "تحية الجمهور بعد إغلاق الستارة"
++   ],
++   "answer": "توزيع الأدوار واختيار النص",
++   "generated": true,
++   "sourcePage": 66,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فتُحدد الهوية قبل بدء العمل."
++  },
++  {
++   "id": "g|prep-3|theatre|any|11#3",
++   "lessonId": "g|prep-3|theatre|any|11",
++   "format": "mcq",
++   "prompt": "إنتاج مسرحية يشبه كما يصفه الدرس:",
++   "options": [
++    "رحلة سياحية قصيرة",
++    "حصة دراسية عادية",
++    "بناء عمارة سكنية",
++    "كتابة قصيدة قصيرة"
++   ],
++   "answer": "بناء عمارة سكنية",
++   "generated": true,
++   "sourcePage": 62,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "لأنه يحتاج تخطيطًا وتوزيع أدوار والتزامًا صارمًا."
++  },
++  {
++   "id": "g|prep-3|theatre|any|11#4",
++   "lessonId": "g|prep-3|theatre|any|11",
++   "format": "mcq",
++   "prompt": "اختيار مخرج للعرض يشترط فيه:",
++   "options": [
++    "أن يكون من الصف الأعلى",
++    "أن يكون أكبر الفريق سنًا",
++    "أن يكون أكثرهم حفظًا للنص",
++    "أن يملك رؤية قيادية"
++   ],
++   "answer": "أن يملك رؤية قيادية",
++   "generated": true,
++   "sourcePage": 62,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالمسرح ليس مكانًا للأنانيين."
++  },
++  {
++   "id": "g|prep-3|theatre|any|11#5",
++   "lessonId": "g|prep-3|theatre|any|11",
++   "format": "mcq",
++   "prompt": "من مهارات الحياة التي تنميها إدارة العرض المسرحي:",
++   "options": [
++    "إدارة الوقت والعمل الجماعي",
++    "العمل الفردي بلا فريق",
++    "المنافسة بين أعضاء الفريق",
++    "الحفظ السريع والاستظهار"
++   ],
++   "answer": "إدارة الوقت والعمل الجماعي",
++   "generated": true,
++   "sourcePage": 63,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فهي دورة مكثفة في مهارات الحياة الحقيقية."
++  },
++  {
++   "id": "g|prep-3|theatre|any|11#6",
++   "lessonId": "g|prep-3|theatre|any|11",
++   "format": "mcq",
++   "prompt": "المسرح كما يصفه الدرس يبني الإنسان:",
++   "options": [
++    "إذا حصل على جائزة",
++    "قبل أن يبنيه فنانًا",
++    "إذا تفرغ له وحده",
++    "بعد أن يصبح فنانًا مشهورًا"
++   ],
++   "answer": "قبل أن يبنيه فنانًا",
++   "generated": true,
++   "sourcePage": 63,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فيعلمه المسؤولية والانتماء لكيان أكبر منه."
++  },
++  {
++   "id": "g|prep-3|theatre|any|11#7",
++   "lessonId": "g|prep-3|theatre|any|11",
++   "format": "mcq",
++   "prompt": "النجاح الحقيقي في العمل المسرحي كما في الدرس:",
++   "options": [
++    "يتحقق بالشهرة السريعة",
++    "يتحقق بالموهبة الفردية وحدها",
++    "لا يتحقق أبدًا بشكل فردي",
++    "يتحقق بكثرة التمويل"
++   ],
++   "answer": "لا يتحقق أبدًا بشكل فردي",
++   "generated": true,
++   "sourcePage": 63,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالفريق هو ما يصنع العرض."
++  },
++  {
++   "id": "g|prep-3|theatre|any|11#8",
++   "lessonId": "g|prep-3|theatre|any|11",
++   "format": "mcq",
++   "prompt": "في نشاط «خريطة الإنتاج» تكتب كل فرقة ورقة عمل تحدد فيها:",
++   "options": [
++    "ميزانية المهرجان كاملة",
++    "أسماء الحاضرين وعددهم",
++    "نتائج التقييم النهائي",
++    "اسم العرض وقضيته ومدرسته"
++   ],
++   "answer": "اسم العرض وقضيته ومدرسته",
++   "generated": true,
++   "sourcePage": 63,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فتُخطط قبل التنفيذ."
++  },
++  {
++   "id": "g|prep-3|theatre|any|11#9",
++   "lessonId": "g|prep-3|theatre|any|11",
++   "format": "mcq",
++   "prompt": "بعد أداء كل فرقة لمسرحيتها أمام الفصل:",
++   "options": [
++    "تجلس في المنتصف وتقيّم نفسها",
++    "يُلغى العرض التالي",
++    "يُعلن الفائز مباشرة",
++    "تخرج من القاعة فورًا"
++   ],
++   "answer": "تجلس في المنتصف وتقيّم نفسها",
++   "generated": true,
++   "sourcePage": 64,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "ثم يقدم الجمهور نقدًا علميًا."
++  },
++  {
++   "id": "g|prep-3|theatre|any|11#10",
++   "lessonId": "g|prep-3|theatre|any|11",
++   "format": "mcq",
++   "prompt": "يبدأ تقييم الفرقة لعملها بالسؤال عن:",
++   "options": [
++    "من الفائز بالجائزة",
++    "ماذا أجدنا وماذا أخطأنا",
++    "كم استغرق العرض",
++    "كم عدد الجمهور"
++   ],
++   "answer": "ماذا أجدنا وماذا أخطأنا",
++   "generated": true,
++   "sourcePage": 65,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالتقييم الذاتي يسبق نقد الجمهور."
++  },
++  {
++   "id": "g|prep-3|theatre|any|11#11",
++   "lessonId": "g|prep-3|theatre|any|11",
++   "format": "mcq",
++   "prompt": "نقد الجمهور للفرقة ينبغي أن يكون:",
++   "options": [
++    "سخرية من الأخطاء",
++    "إطراءً بلا ملاحظات",
++    "نقد علمي بقواعد المسرح",
++    "تبادلًا للاتهامات"
++   ],
++   "answer": "نقد علمي بقواعد المسرح",
++   "generated": true,
++   "sourcePage": 65,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "كملاحظة ضعف التلوين الصوتي أو نجاح الميزانسين."
++  },
++  {
++   "id": "g|prep-3|theatre|any|11#12",
++   "lessonId": "g|prep-3|theatre|any|11",
++   "format": "mcq",
++   "prompt": "تقييم التجربة المسرحية بعد انتهاء العرض يهدف إلى:",
++   "options": [
++    "السخرية من الأخطاء",
++    "توزيع الاتهامات",
++    "إحباط فريق العمل",
++    "معرفة نقاط القوة والضعف"
++   ],
++   "answer": "معرفة نقاط القوة والضعف",
++   "generated": true,
++   "sourcePage": 66,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فهو نقد موضوعي بناء."
++  },
++  {
++   "id": "g|prep-3|theatre|any|11#13",
++   "lessonId": "g|prep-3|theatre|any|11",
++   "format": "mcq",
++   "prompt": "مهرجانات المسرح المدرسي والجامعي كما يذكر الدرس:",
++   "options": [
++    "المصنع الحقيقي للنجوم",
++    "مناسبة للاحتفال فقط",
++    "بديل عن الدراسة",
++    "نشاط ترفيهي بلا أثر"
++   ],
++   "answer": "المصنع الحقيقي للنجوم",
++   "generated": true,
++   "sourcePage": 65,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "وتتبناه وزارة التربية والتعليم لاكتشاف الموهوبين."
++  },
++  {
++   "id": "g|prep-3|theatre|any|11#14",
++   "lessonId": "g|prep-3|theatre|any|11",
++   "format": "mcq",
++   "prompt": "مهرجان مسرح الفصل الواحد في الدرس يمثل:",
++   "options": [
++    "نشاطًا اختياريًا بلا تقييم",
++    "مشروع تخرج متكامل",
++    "اختبارًا تحريريًا",
++    "درسًا نظريًا جديدًا"
++   ],
++   "answer": "مشروع تخرج متكامل",
++   "generated": true,
++   "sourcePage": 61,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فهو حصاد الرحلة كلها."
++  },
++  {
++   "id": "g|prep-3|theatre|any|11#15",
++   "lessonId": "g|prep-3|theatre|any|11",
++   "format": "mcq",
++   "prompt": "إدارة الوقت في العمل المسرحي تعني:",
++   "options": [
++    "تأجيل العرض عند كل صعوبة",
++    "تمديد فترة العرض بلا خطة",
++    "تخطيط مشروع وتنفيذه في وقت محدد",
++    "تقسيم الوقت بين الممثلين بالتساوي"
++   ],
++   "answer": "تخطيط مشروع وتنفيذه في وقت محدد",
++   "generated": true,
++   "sourcePage": 63,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "وهي من مهارات الحياة التي يمنحها المسرح."
++  },
++  {
++   "id": "g|prep-3|theatre|any|12#1",
++   "lessonId": "g|prep-3|theatre|any|12",
++   "format": "mcq",
++   "prompt": "لماذا يُقرأ النص المسرحي بصوت عالٍ؟",
++   "options": [
++    "المسرح فن مسموع",
++    "لأن النص مكتوب للغناء",
++    "لأن القراءة الصامتة محرمة",
++    "لأن الصوت العالي يطرد الخجل"
++   ],
++   "answer": "المسرح فن مسموع",
++   "generated": true,
++   "sourcePage": 67,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فقراءة الحوارات بالعين فقط تفقدها إيقاعها."
++  },
++  {
++   "id": "g|prep-3|theatre|any|12#2",
++   "lessonId": "g|prep-3|theatre|any|12",
++   "format": "mcq",
++   "prompt": "«ما بين السطور» (Subtext) في النص المسرحي هو:",
++   "options": [
++    "عدد صفحات المشهد",
++    "المعاني الخفية للحوار",
++    "الملاحظات المكتوبة بين قوسين",
++    "عنوان المسرحية"
++   ],
++   "answer": "المعاني الخفية للحوار",
++   "generated": true,
++   "sourcePage": 67,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فنادرًا ما تقول الشخصيات ما تقصده بوضوح."
++  },
++  {
++   "id": "g|prep-3|theatre|any|12#3",
++   "lessonId": "g|prep-3|theatre|any|12",
++   "format": "mcq",
++   "prompt": "الإرشادات المسرحية المكتوبة بين قوسين:",
++   "options": [
++    "أسماء الشخصيات",
++    "زينة في النص يمكن تجاهلها",
++    "أوامر إخراجية للحركة",
++    "اقتباسات من المؤلف"
++   ],
++   "answer": "أوامر إخراجية للحركة",
++   "generated": true,
++   "sourcePage": 68,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فيجب دراستها بعناية."
++  },
++  {
++   "id": "g|prep-3|theatre|any|12#4",
++   "lessonId": "g|prep-3|theatre|any|12",
++   "format": "mcq",
++   "prompt": "الحفظ الببغائي للنص المسرحي:",
++   "options": [
++    "شرط في كل عرض",
++    "يغني عن التدريب",
++    "أفضل طريقة للأداء الصادق",
++    "يقتل الإبداع"
++   ],
++   "answer": "يقتل الإبداع",
++   "generated": true,
++   "sourcePage": 68,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فإذا فهمت «لماذا» تقول الشخصية الجملة تدفقت طبيعية."
++  },
++  {
++   "id": "g|prep-3|theatre|any|12#5",
++   "lessonId": "g|prep-3|theatre|any|12",
++   "format": "mcq",
++   "prompt": "فائدة ألعاب الإحماء قبل التمثيل:",
++   "options": [
++    "تفكيك التوتر وكسر الخجل",
++    "تطيل مدة العرض",
++    "تستبدل الإضاءة",
++    "تقوم مقام الحفظ"
++   ],
++   "answer": "تفكيك التوتر وكسر الخجل",
++   "generated": true,
++   "sourcePage": 68,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فتستعد لاستقبال المهارة الجديدة."
++  },
++  {
++   "id": "g|prep-3|theatre|any|12#6",
++   "lessonId": "g|prep-3|theatre|any|12",
++   "format": "mcq",
++   "prompt": "الغرض من تسجيل صوتك وسماعه:",
++   "options": [
++    "تسجيل العرض للبيع",
++    "تجنب الأداء الرتيب",
++    "إخفاء الأخطاء اللغوية",
++    "تقليد صوت ممثل مشهور"
++   ],
++   "answer": "تجنب الأداء الرتيب",
++   "generated": true,
++   "sourcePage": 68,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالأداء الرتيب (المونوتون) يمّل الجمهور."
++  },
++  {
++   "id": "g|prep-3|theatre|any|12#7",
++   "lessonId": "g|prep-3|theatre|any|12",
++   "format": "mcq",
++   "prompt": "التنفس من «الحجاب الحاجز» يمنح الصوت:",
++   "options": [
++    "سرعة في الكلام فقط",
++    "نبرة هامسة دائمة",
++    "الرنين وقوة الصوت",
++    "علوًا مؤقتًا مع إجهاد الصوت"
++   ],
++   "answer": "الرنين وقوة الصوت",
++   "generated": true,
++   "sourcePage": 68,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فهو تنفس عميق من أسفل الصدر."
++  },
++  {
++   "id": "g|prep-3|theatre|any|12#8",
++   "lessonId": "g|prep-3|theatre|any|12",
++   "format": "mcq",
++   "prompt": "«ارسم الميزانسين الخاص بك» يعني:",
++   "options": [
++    "رسم الملابس على الورق",
++    "تسجيل الصوت على شريط",
++    "كتابة الحوار قبل العرض",
++    "مسقط أفقي للخشبة"
++   ],
++   "answer": "مسقط أفقي للخشبة",
++   "generated": true,
++   "sourcePage": 69,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "لتنظيم الحركة وتكوين صورة بصرية جذابة."
++  },
++  {
++   "id": "g|prep-3|theatre|any|12#9",
++   "lessonId": "g|prep-3|theatre|any|12",
++   "format": "mcq",
++   "prompt": "فلسفة «الأقل هو الأكثر» في الديكور تعني:",
++   "options": [
++    "أقل قطع تخدم الدراما",
++    "الاستغناء عن الديكور تمامًا",
++    "الاعتماد على الخشبة الخالية",
++    "استخدام قطع كثيرة مبهرة"
++   ],
++   "answer": "أقل قطع تخدم الدراما",
++   "generated": true,
++   "sourcePage": 69,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "دون تشتيت الجمهور."
++  },
++  {
++   "id": "g|prep-3|theatre|any|12#10",
++   "lessonId": "g|prep-3|theatre|any|12",
++   "format": "mcq",
++   "prompt": "«بروتوكول المسافات» في المسرح يعني:",
++   "options": [
++    "أن الممثلين يبقون متباعدين دائمًا",
++    "مسافة جسدية تعني نفسية",
++    "أن المسافة لا تؤثر في المعنى",
++    "أن المسافات تُقاس بالمتر بدقة"
++   ],
++   "answer": "مسافة جسدية تعني نفسية",
++   "generated": true,
++   "sourcePage": 69,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالابتعاد يدل على الجفاء أو الخوف، والاقتراب على الحميمية أو التهديد."
++  },
++  {
++   "id": "g|prep-3|theatre|any|12#11",
++   "lessonId": "g|prep-3|theatre|any|12",
++   "format": "mcq",
++   "prompt": "«المسرح جسد واحد» يعني:",
++   "options": [
++    "أن العرض يحتاج ممثلًا واحدًا",
++    "أن الفريق يلبس زيًا موحدًا",
++    "لا نجاح فردي على الخشبة",
++    "أن الممثلين يتحركون في وقت واحد"
++   ],
++   "answer": "لا نجاح فردي على الخشبة",
++   "generated": true,
++   "sourcePage": 69,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فهم ينجحون معًا."
++  },
++  {
++   "id": "g|prep-3|theatre|any|12#12",
++   "lessonId": "g|prep-3|theatre|any|12",
++   "format": "mcq",
++   "prompt": "«نوتة المخرج» هي:",
++   "options": [
++    "قائمة أسماء الممثلين",
++    "فاتورة مصاريف العرض",
++    "جدول مواعيد التدريبات",
++    "دفتر أفكار المخرج"
++   ],
++   "answer": "دفتر أفكار المخرج",
++   "generated": true,
++   "sourcePage": 70,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فتُبنى منه أفكار المشاهد والديكور."
++  },
++  {
++   "id": "g|prep-3|theatre|any|12#13",
++   "lessonId": "g|prep-3|theatre|any|12",
++   "format": "mcq",
++   "prompt": "«رهبة المسرح» قبل العرض:",
++   "options": [
++    "شعور طبيعي يُحوَّل لطاقة",
++    "أمر لا يصيب أحدًا",
++    "دليل على ضعف الممثل",
++    "سبب لإلغاء العرض"
++   ],
++   "answer": "شعور طبيعي يُحوَّل لطاقة",
++   "generated": true,
++   "sourcePage": 70,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فيُحوَّل الخوف إلى حماس على الخشبة."
++  },
++  {
++   "id": "g|prep-3|theatre|any|12#14",
++   "lessonId": "g|prep-3|theatre|any|12",
++   "format": "mcq",
++   "prompt": "الالتزام بالكوميديا الهادفة يعني:",
++   "options": [
++    "السخرية من الأشخاص وخلقتهم",
++    "المفارقات الذكية ورفض التنمر",
++    "استخدام النكات الجاهزة فقط",
++    "إلغاء الكوميديا من المسرح"
++   ],
++   "answer": "المفارقات الذكية ورفض التنمر",
++   "generated": true,
++   "sourcePage": 70,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فالسخرية الجارحة مرفوضة تمامًا."
++  },
++  {
++   "id": "g|prep-3|theatre|any|12#15",
++   "lessonId": "g|prep-3|theatre|any|12",
++   "format": "mcq",
++   "prompt": "من النصائح التي تساعد على التطور المستمر في المسرح:",
++   "options": [
++    "ترك التدريب بعد أول عرض",
++    "الاقتصار على دور الممثل",
++    "المشاهدة بعين الناقد",
++    "رفض النقاش حول المشاهد"
++   ],
++   "answer": "المشاهدة بعين الناقد",
++   "generated": true,
++   "sourcePage": 70,
++   "source": "authored",
++   "answerSource": "generated",
++   "answerNote": "فتتسع مداركك وتثري لغتك وتأتي بأفكار جديدة."
++  }
++ ],
++ "perLesson": [
++  {
++   "lessonId": "g|prep-3|theatre|any|0",
++   "title": "مقدمة الكتاب: ارفع الستارة.. واكشف بطلك الداخلي!",
++   "count": 0
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|1",
++   "title": "مخطط منهج الصف الثالث الإعدادي - الفصل الدراسي الأول",
++   "count": 0
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|2",
++   "title": "الدرس الأول: مسرحية الفصل الواحد.. عالم كامل في مشهد مستمر",
++   "count": 15
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|3",
++   "title": "الدرس الثاني: الدراماتورج.. من القصة إلى خشبة المسرح",
++   "count": 15
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|4",
++   "title": "الدرس الثالث: الذاكرة الانفعالية.. سر الأداء الصادق",
++   "count": 15
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|5",
++   "title": "الدرس الرابع: الميزانسين.. لغة الصورة المسرحية وتشكيل الفراغ",
++   "count": 15
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|6",
++   "title": "الدرس الخامس: فن المونولوج والمحاورة.. كيف تتحدث وكيف تستمع؟",
++   "count": 15
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|7",
++   "title": "الدرس السادس: فن الكوميديا الهادفة.. الضحك الذي يبني ولا يهدم",
++   "count": 15
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|8",
++   "title": "الدرس السابع: المسرح الغنائي والأوبريت.. عندما تنطق الألحان بالدراما",
++   "count": 15
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|9",
++   "title": "الدرس الثامن: السينوغرافيا التعبيرية والرمز.. كيف نرى المعاني المخفية؟",
++   "count": 15
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|10",
++   "title": "الدرس التاسع: المدارس المسرحية العالمية.. لغات مختلفة لنفس الفن",
++   "count": 15
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|11",
++   "title": "الدرس العاشر: مهرجان مسرح الفصل الواحد.. تتويج الإبداع وحصاد الرحلة",
++   "count": 15
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|12",
++   "title": "نصيحة ذهبية: دليلك العملي لإتقان الفن المسرحي",
++   "count": 15
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|13",
++   "title": "دليل المعلم لإنجاح منهج التربية المسرحية: من التنظير إلى التأثير",
++   "count": 0
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|14",
++   "title": "نموذج تقييم أدائي مسرحي: (التقييم الذاتي)",
++   "count": 0
++  }
++ ],
++ "lessons": [
++  {
++   "lessonId": "g|prep-3|theatre|any|0",
++   "title": "مقدمة الكتاب: ارفع الستارة.. واكشف بطلك الداخلي!",
++   "printedPage": 4,
++   "pageTo": 7
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|1",
++   "title": "مخطط منهج الصف الثالث الإعدادي - الفصل الدراسي الأول",
++   "printedPage": 5,
++   "pageTo": 7
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|2",
++   "title": "الدرس الأول: مسرحية الفصل الواحد.. عالم كامل في مشهد مستمر",
++   "printedPage": 8,
++   "pageTo": 14
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|3",
++   "title": "الدرس الثاني: الدراماتورج.. من القصة إلى خشبة المسرح",
++   "printedPage": 15,
++   "pageTo": 20
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|4",
++   "title": "الدرس الثالث: الذاكرة الانفعالية.. سر الأداء الصادق",
++   "printedPage": 21,
++   "pageTo": 25
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|5",
++   "title": "الدرس الرابع: الميزانسين.. لغة الصورة المسرحية وتشكيل الفراغ",
++   "printedPage": 26,
++   "pageTo": 31
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|6",
++   "title": "الدرس الخامس: فن المونولوج والمحاورة.. كيف تتحدث وكيف تستمع؟",
++   "printedPage": 32,
++   "pageTo": 36
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|7",
++   "title": "الدرس السادس: فن الكوميديا الهادفة.. الضحك الذي يبني ولا يهدم",
++   "printedPage": 37,
++   "pageTo": 43
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|8",
++   "title": "الدرس السابع: المسرح الغنائي والأوبريت.. عندما تنطق الألحان بالدراما",
++   "printedPage": 44,
++   "pageTo": 49
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|9",
++   "title": "الدرس الثامن: السينوغرافيا التعبيرية والرمز.. كيف نرى المعاني المخفية؟",
++   "printedPage": 50,
++   "pageTo": 55
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|10",
++   "title": "الدرس التاسع: المدارس المسرحية العالمية.. لغات مختلفة لنفس الفن",
++   "printedPage": 56,
++   "pageTo": 60
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|11",
++   "title": "الدرس العاشر: مهرجان مسرح الفصل الواحد.. تتويج الإبداع وحصاد الرحلة",
++   "printedPage": 61,
++   "pageTo": 66
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|12",
++   "title": "نصيحة ذهبية: دليلك العملي لإتقان الفن المسرحي",
++   "printedPage": 67,
++   "pageTo": 70
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|13",
++   "title": "دليل المعلم لإنجاح منهج التربية المسرحية: من التنظير إلى التأثير",
++   "printedPage": 71,
++   "pageTo": 73
++  },
++  {
++   "lessonId": "g|prep-3|theatre|any|14",
++   "title": "نموذج تقييم أدائي مسرحي: (التقييم الذاتي)",
++   "printedPage": 74,
++   "pageTo": 74
++  }
++ ]
++}
+\ No newline at end of file
+diff --git a/src/data/questions/manifest.json b/src/data/questions/manifest.json
+index b50a037..fa1f4a7 100644
+--- a/src/data/questions/manifest.json
++++ b/src/data/questions/manifest.json
+@@ -165,6 +165,7 @@
+ {"bookKey":"g|prep-3|science|fr","file":"g_prep-3_science_fr.json","bytes":857570,"questions":814,"problems":0,"lessons":[["0","Leçon Un: Les types de réactions chimiques",2,14,49,47,96,0],["1","Leçon Deux: Les réactions de combustion et la pollution environnementale",15,24,49,37,85,1],["2","Leçon Trois: Le tabagisme et ses risques",25,34,67,19,86,0],["3","Leçon Un: Le courant électrique",35,45,71,27,98,0],["4","Leçon Deux: Les circuits électriques",46,53,42,32,73,1],["5","Leçon Trois: Les forces électriques et magnétiques",54,64,44,25,69,0],["6","Leçon Un: L'hérédité et la variation des caractères",65,74,49,32,81,0],["7","Leçon Deux: La sélection naturelle et la sélection artificielle",75,84,52,22,73,1],["8","Leçon Un: Les archives fossiles",85,94,29,52,81,0],["9","Leçon Deux: Le temps géologique",95,102,38,31,69,0]],"sourceNoteAr":"بنك أسئلة الكتاب المطبوعة من كتاب العلوم للصف الثالث الإعدادي (لغات) — النسخة الفرنسية، الترم الأول، من صفحة «Évaluation de la leçon» لكل درس: أسئلة «Choisis la bonne réponse» منقولة كما هي. الملف صور بلا طبقة نص فالنص مقروء بالعين من صور الصفحات بدقة 200 نقطة/بوصة. أسئلة الأشكال المرسومة والأسئلة المقالية القصيرة تُركت بدل تسليمها ناقصة. الدروس الأخيرة لم تُغطَّ بعد. تصحيح مدى صفحات آخر درس بعد مطابقة الكتاب: الدروس 6-9 كانت مسجّلة بترقيم صفحات ملف الPDF (+7 عن ترقيم الكتاب) فاتصلحت لترقيم الكتاب، و23 سؤال اتصلح رقم صفحته.","sourceNoteEn":"Bank of the book's own printed questions from the French edition of the third-preparatory science book, first term, taken from each lesson's own 'Évaluation de la leçon' page: the printed 'choose the correct answer' items are transcribed as they stand. The PDF is an image-only scan, so the text was read by eye from 200 dpi page renders. Printed items that depend on a drawn figure, and the short essay items, were left out rather than shipped partial. The last lessons are not covered yet."},
+ {"bookKey":"g|prep-3|second-english|en","file":"g_prep-3_second-english_en.json","bytes":402207,"questions":1186,"problems":0,"lessons":[["0","Unit 1 - Lesson 1: My School Day",0,0,99,0,0,99],["1","Unit 1 - Lesson 2: Learning Outside the Classroom",0,0,96,0,0,96],["2","Unit 1 - Lesson 3: Good Habits at School",0,0,97,0,0,97],["3","Unit 1 - Lesson 4: A Day in the Park",0,0,95,0,0,95],["4","Unit 2 - Lesson 1: Town Places",0,0,99,0,0,99],["5","Unit 2 - Lesson 2: A Creative Day at School",0,0,97,0,0,97],["6","Unit 2 - Lesson 3: A Walk Around Town",0,0,100,0,0,100],["7","Unit 2 - Lesson 4: Stories from My Town",0,0,100,0,0,100],["8","Unit 3 - Lesson 1: People Around Us",0,0,100,0,0,100],["9","Unit 3 - Lesson 2: Describe People",0,0,98,0,0,98],["10","Unit 3 - Lesson 3: My People Day",0,0,100,0,0,100],["11","Unit 3 - Lesson 4: Great Jobs, Great People",0,0,105,0,0,105]],"sourceNoteAr":"بنك أسئلة مؤلَّف من كتاب اللغة الإنجليزية (اللغة الأجنبية الثانية) للصف الثالث الإعدادي، الفصل الدراسي الأول 2026/2027.","sourceNoteEn":"Authored question bank based on the Grade 9 second foreign language textbook, term 1 2026/2027."},
+ {"bookKey":"g|prep-3|social|ar","file":"g_prep-3_social_ar.json","bytes":924735,"questions":1642,"problems":0,"lessons":[["0","الدرس الأول: موقع ومظاهر سطح قارات العالم الجديد",10,19,81,18,18,81],["1","الدرس الثاني: الحضارات القديمة في الأمريكيتين",20,25,92,12,12,92],["2","الدرس الثالث: الكشوف الجغرافية لقارات العالم الجديد",26,33,93,19,23,89],["3","تقييم ختامي على الوحدة الأولى",34,37,66,26,26,66],["4","الدرس الأول: تولية «محمد علي» حكم مصر وتثبيت دعائم حكمه",38,43,80,14,17,77],["5","الدرس الثاني: «محمد علي» وبناء الدولة الحديثة في مصر",44,51,99,21,24,96],["6","الدرس الثالث: مصر في عصر خلفاء «محمد علي»",52,59,109,16,16,109],["7","تقييم ختامي على الوحدة الثانية",60,63,76,18,21,73],["8","الدرس الأول: نظم الغابات والحشائش في قارات العالم الجديد",64,71,89,16,16,89],["9","الدرس الثاني: النظم البيئية الصحراوية والمائية في قارات العالم الجديد",72,79,93,16,16,93],["10","الدرس الثالث: التغير المناخي وتأثيره على النظم البيئية",80,87,80,17,17,80],["11","تقييم ختامي على الوحدة الثالثة",88,91,88,8,13,83],["12","الدرس الأول: الثورة العرابية وبداية الاحتلال البريطاني لمصر",92,99,85,22,22,85],["13","الدرس الثاني: كفاح الحركة الوطنية وبناء الوعي الوطني (مصطفى كامل ومحمد فريد)",100,105,86,12,12,86],["14","تقييم ختامي على الوحدة الرابعة",106,107,85,14,23,76],["15","المراجعة العامة على الفصل الدراسي الأول",108,111,75,16,28,63]],"sourceNoteAr":"بنك مختلط: أسئلة البنك السابق (منقولة/مولّدة من الكتاب) كما هي، وأسئلة مؤلَّفة جديدة من شرح كل درس، كل سؤال مربوط بدرسه وبالصفحة المطبوعة.","sourceNoteEn":"Mixed bank: existing questions kept as-is, plus new authored questions per lesson with printed-page references."},
++{"bookKey":"g|prep-3|theatre|any","file":"g_prep-3_theatre_any.json","bytes":114482,"questions":165,"problems":0,"lessons":[["0","مقدمة الكتاب: ارفع الستارة.. واكشف بطلك الداخلي!",4,7,0,0,0,0],["1","مخطط منهج الصف الثالث الإعدادي - الفصل الدراسي الأول",5,7,0,0,0,0],["2","الدرس الأول: مسرحية الفصل الواحد.. عالم كامل في مشهد مستمر",8,14,15,0,0,15],["3","الدرس الثاني: الدراماتورج.. من القصة إلى خشبة المسرح",15,20,15,0,0,15],["4","الدرس الثالث: الذاكرة الانفعالية.. سر الأداء الصادق",21,25,15,0,0,15],["5","الدرس الرابع: الميزانسين.. لغة الصورة المسرحية وتشكيل الفراغ",26,31,15,0,0,15],["6","الدرس الخامس: فن المونولوج والمحاورة.. كيف تتحدث وكيف تستمع؟",32,36,15,0,0,15],["7","الدرس السادس: فن الكوميديا الهادفة.. الضحك الذي يبني ولا يهدم",37,43,15,0,0,15],["8","الدرس السابع: المسرح الغنائي والأوبريت.. عندما تنطق الألحان بالدراما",44,49,15,0,0,15],["9","الدرس الثامن: السينوغرافيا التعبيرية والرمز.. كيف نرى المعاني المخفية؟",50,55,15,0,0,15],["10","الدرس التاسع: المدارس المسرحية العالمية.. لغات مختلفة لنفس الفن",56,60,15,0,0,15],["11","الدرس العاشر: مهرجان مسرح الفصل الواحد.. تتويج الإبداع وحصاد الرحلة",61,66,15,0,0,15],["12","نصيحة ذهبية: دليلك العملي لإتقان الفن المسرحي",67,70,15,0,0,15],["13","دليل المعلم لإنجاح منهج التربية المسرحية: من التنظير إلى التأثير",71,73,0,0,0,0],["14","نموذج تقييم أدائي مسرحي: (التقييم الذاتي)",74,74,0,0,0,0]],"sourceNoteAr":"بنك أسئلة مؤلَّف على كتاب التربية المسرحية — الصف الثالث الإعدادي، الفصل الدراسي الأول (طبعة الوزارة ٢٠٢٦/٢٠٢٧). قايمة الدروس من فهرس الكتاب نفسه ومن ملف term1-2026-27.ts (المفتاح g|prep-3|theatre|any)، وأرقام الصفحات من طبعة الوزارة. الأسئلة مكتوبة من نص الدرس بصياغتنا، ومن ١٥ إلى ٢٢ سؤالًا لكل درس محتوى. الدروس ٠ و١ و١٣ و١٤ مسجّلة في overrides.json كـnonLessonLessons ومفيهاش أسئلة بقصد.","sourceNoteEn":"Authored question bank for the Egyptian Ministry of Education prep-3 Theatre Education textbook, term 1 (2026/2027 edition). The lesson list comes from the book's own contents page and from term1-2026-27.ts (key g|prep-3|theatre|any); page numbers are from the ministry edition. Questions are written from the lesson text in our own words, 15 to 22 per content lesson. Lessons 0, 1, 13 and 14 are recorded in overrides.json as nonLessonLessons and deliberately carry no questions."},
+ {"bookKey":"g|sec-1|arabic-grammar|ar","file":"g_sec-1_arabic-grammar_ar.json","bytes":2883169,"questions":5870,"problems":0,"lessons":[["الكلام-المفيد-وأجزاؤه-وأقسام-الكلمة","أولًا: الكلام المفيد وأجزاؤه وأقسام الكلمة",1,1,96,0,0,96],["علامات-الاسم","ثانيًا: علامات الاسم",2,2,155,0,0,155],["علامات-الفعل","ثالثًا: علامات الفعل",2,2,163,0,0,163],["علامات-الحرف","رابعًا: علامات الحرف",3,3,157,0,0,157],["الاسم-مذكر-أو-مؤنث","أولًا: الاسم مذكر أو مؤنث",5,5,97,0,0,97],["الاسم-مفرد-مثنى-جمع","ثانيًا: الاسم: مفرد - مثنى - جمع",7,7,235,0,0,235],["الاسم-نكرة-معرفة","ثالثًا: الاسم: نكرة - معرفة",10,10,92,0,0,92],["الاسم-مقصور-منقوص-ممدود","رابعًا: الاسم: مقصور - منقوص - ممدود",12,12,96,0,0,96],["أقسام-الفعل-من-حيث-الزمن-الماضي-المضارع-الأمر","أولًا: أقسام الفعل من حيث الزمن: الماضي - المضارع - الأمر",25,25,87,0,0,87],["أقسام-الفعل-من-حيث-بنيته-معتل-صحيح","ثانيًا: أقسام الفعل من حيث بنيته: معتل - صحيح",28,28,92,0,0,92],["أقسام-الفعل-من-حيث-تضعيفه-جامد-متصرف","ثالثًا: أقسام الفعل من حيث تضعيفه: جامد - متصرف",29,29,163,0,0,163],["أقسام-الفعل-من-حيث-معموله","رابعًا: أقسام الفعل من حيث معموله",31,31,76,0,0,76],["أقسام-الفعل-من-حيث-تركيبه","خامسًا: أقسام الفعل من حيث تركيبه",0,1,172,0,0,172],["اسم-الفعل","اسم الفعل",0,1,184,0,0,184],["المعرب-والمبني-من-الأسماء","أولًا: المعرب والمبني من الأسماء",33,33,89,0,0,89],["الأسماء-الخمسة-وإعرابها","الأسماء الخمسة وإعرابها",45,45,97,0,0,97],["الممنوع-من-الصرف","الممنوع من الصرف",46,46,92,0,0,92],["المعرب-والمبني-من-الأفعال","ثانيًا: المعرب والمبني من الأفعال",50,50,179,0,0,179],["جزم-الفعل-المضارع-في-جواب-الطلب","جزم الفعل المضارع في جواب الطلب",53,53,137,0,0,137],["المبني-من-الأفعال-وأحوال-بنائها","ثالثًا: المبني من الأفعال وأحوال بنائها",54,54,91,0,0,91],["الأفعال-الخمسة-وإعرابها","رابعًا: الأفعال الخمسة وإعرابها",56,56,97,0,0,97],["المبتدأ-والخبر","أولًا: المبتدأ والخبر",57,57,86,0,0,86],["كان-وأخواتها","ثانيًا: كان وأخواتها",64,64,95,0,0,95],["أفعال-المقاربة-والرجاء-والشروع","ثالثًا: أفعال المقاربة والرجاء والشروع",66,66,97,0,0,97],["إن-وأخواتها","رابعًا: إن وأخواتها",71,71,97,0,0,97],["لا-النافية-للجنس","خامسًا: لا النافية للجنس",73,73,96,0,0,96],["الفاعل","سادسًا: الفاعل",78,78,97,0,0,97],["نائب-الفاعل","سابعًا: نائب الفاعل",1,1,93,0,0,93],["المفعول-به","أولًا: المفعول به",83,83,92,0,0,92],["المفعول-المطلق","ثانيًا: المفعول المطلق",84,84,93,0,0,93],["المفعول-لأجله","ثالثًا: المفعول لأجله",84,84,97,0,0,97],["المفعول-معه","رابعًا: المفعول معه",1,1,99,0,0,99],["ظرفا-الزمان-والمكان","خامسًا: ظرفا الزمان والمكان",84,84,96,0,0,96],["الحال-وأنواعها","سادسًا: الحال وأنواعها",88,88,97,0,0,97],["الاستثناء-وأنواعه","سابعًا: الاستثناء وأنواعه",90,90,95,0,0,95],["المنادى","ثامنًا: المنادى",93,93,94,0,0,94],["التمييز","تاسعًا: التمييز",96,96,96,0,0,96],["المجرور-بحرف-الجر","أولًا: المجرور بحرف الجر",103,103,91,0,0,91],["المجرور-بالإضافة","ثانيًا: المجرور بالإضافة",107,107,90,0,0,90],["النعت","أولًا: النعت",109,109,92,0,0,92],["العطف","ثانيًا: العطف",112,112,92,0,0,92],["التوكيد","ثالثًا: التوكيد",115,115,154,0,0,154],["البدل","رابعًا: البدل",118,118,137,0,0,137],["أسلوب-الشرط","أولًا: أسلوب الشرط",119,119,189,0,0,189],["أسلوب-القسم","ثانيًا: أسلوب القسم",123,123,143,0,0,143],["أسلوب-المدح-والذم","ثالثًا: أسلوب المدح والذم",125,125,148,0,0,148],["أسلوب-التعجب","رابعًا: أسلوب التعجب",126,126,146,0,0,146],["أسلوب-الإغراء-والتحذير","خامسًا: أسلوب الإغراء والتحذير",128,128,137,0,0,137],["أسلوب-الاختصاص","سادسًا: أسلوب الاختصاص",131,131,132,0,0,132],["أسلوب-الاستفهام","سابعًا: أسلوب الاستفهام",133,133,152,0,0,152]],"sourceNoteAr":"أسئلة مؤلَّفة من نص كتاب الوزارة — النحو — الصف الأول الثانوي — الفصل الدراسي الأول (2026/2027).","sourceNoteEn":"Authored from the Ministry textbook text."},
+ {"bookKey":"g|sec-1|arabic|ar","file":"g_sec-1_arabic_ar.json","bytes":345181,"questions":505,"problems":0,"lessons":[["معلقة-عمرو-بن-كلثوم","معلقة عمرو بن كلثوم",3,3,0,0,0,0],["لمسة-بلاغية-الحقيقة-والمجاز","لمسة بلاغية: الحقيقة والمجاز",3,3,1,1,2,0],["الأفعال-الناقصة-والتامة-وأفعال-المقاربة-والرجاء-والشروع","الأفعال الناقصة والتامة وأفعال المقاربة والرجاء والشروع",2,8,5,49,54,0],["نص-السموأل-الحفاظ-على-العرض","نص السموأل: الحفاظ على العرض",4,5,5,4,9,0],["نص-العبرة-بالكيف-لا-بالكم","نص: العبرة بالكيف لا بالكم",6,6,4,2,6,0],["نص-الكرم-والفخر-القبلي","نص: الكرم والفخر القبلي",7,8,3,5,8,0],["منهج-بناء-القصيدة-الجاهلية","منهج بناء القصيدة الجاهلية",2,4,1,1,2,0],["تعبير","تعبير",2,5,0,7,7,0],["مكارم-الأخلاق-وحاتم-الطائي","مكارم الأخلاق وحاتم الطائي",2,2,0,1,1,0],["لمسة-بلاغية-التشبيه","لمسة بلاغية: التشبيه",2,8,2,34,36,0],["رثاء-الخنساء-لأخيها-صخر","رثاء الخنساء لأخيها صخر",2,2,1,1,2,0],["نصوص-شعر-العصر-الجاهلي","نصوص شعر العصر الجاهلي",3,3,3,1,3,1],["معلقة-عنترة-بن-شداد","معلقة عنترة بن شداد",4,6,17,0,17,0],["ق-ي-م-الحياة-الزوجية-نثر-لأمانة-بنت-الحارث","قِيَم الحياة الزوجية (نثر) لأمانة بنت الحارث",2,6,15,6,21,0],["خطبة-هاشم-بن-عبد-مناف","خطبة هاشم بن عبد مناف",3,3,2,1,3,0],["قصة-أبو-الفوارس-عنترة","قصة أبو الفوارس عنترة",2,7,7,17,24,0],["حاتم-الطائي-وق-ر-ى-الضيفان","حاتم الطائي وقِرَى الضيفان",4,4,5,3,3,5],["الوصايا-في-النثر-الجاهلي","الوصايا في النثر الجاهلي",5,7,13,16,16,13],["نص-نثري-من-العصر-الجاهلي-الوصية","نص نثري من العصر الجاهلي (الوصية)",3,3,1,2,2,1],["التلوث-وأثره-على-البيئة","التلوث وأثره على البيئة",3,3,0,1,1,0],["عباس-بن-فرناس-ونهضته-العلمية","عباس بن فرناس ونهضته العلمية",2,2,0,1,1,0],["خطبة-قس-بن-ساعدة-النثر-الجاهلي","خطبة قس بن ساعدة (النثر الجاهلي)",3,3,1,1,1,1],["خطبة-عامر-بن-الظرب-النثر-الجاهلي","خطبة عامر بن الظرب (النثر الجاهلي)",2,2,2,1,1,2],["فن-الوصية-في-النثر-الجاهلي","فن الوصية في النثر الجاهلي",3,3,1,0,1,0],["القيم-في-العلوم-الإنسانية","القيم في العلوم الإنسانية",4,4,2,1,3,0],["وصية-أكثم-بن-صيفي","وصية أكثم بن صيفي",6,6,1,2,3,0],["الإسلام-وتحرير-العبيد","الإسلام وتحرير العبيد",4,4,2,2,4,0],["نص-العفو-مأمول-كعب-بن-زهير","نص العفو مأمول (كعب بن زهير)",2,4,5,3,8,0],["التغير-المناخي-وأثره","التغير المناخي وأثره",3,3,1,1,2,0],["الماء-قدراته-وإعجازه","الماء: قدراته وإعجازه",4,5,4,1,5,0],["نص-عروة-بن-الورد-طلب-المعاش","نص عروة بن الورد: طلب المعاش",6,6,2,0,2,0],["نص-قيس-بن-الخطيم-الفخر-بالأجداد","نص قيس بن الخطيم: الفخر بالأجداد",7,7,3,0,3,0],["نص-عنترة-الفخر-بالشجاعة","نص عنترة: الفخر بالشجاعة",8,8,3,0,3,0],["إعمال-اسم-الفاعل-وإعمال-صيغ-المبالغة","إعمال اسم الفاعل وإعمال صيغ المبالغة",2,7,9,46,55,0],["قصيدة-حسان-مغازي-بدر","قصيدة حسان: مغازي بدر",4,4,4,0,4,0],["قصيدة-حسان-اسم-النبي-في-الأذان","قصيدة حسان: اسم النبي في الأذان",5,5,4,0,4,0],["قصيدة-حسان-في-مدح-النبي","قصيدة حسان في مدح النبي",3,6,6,2,8,0],["قصيدة-حسان-في-الصحابة-الكرام","قصيدة حسان في الصحابة الكرام",2,2,3,0,3,0],["من-أجل-حياة-كريمة-نص-قرآني","من أجل حياة كريمة (نص قرآني)",2,6,17,4,21,0],["التعبير-التلخيص-في-سطرين","التعبير: التلخيص في سطرين",2,6,4,0,0,4],["الشعر-في-عصر-صدر-الإسلام","الشعر في عصر صدر الإسلام",2,6,5,4,4,5],["الاستعارة","الاستعارة",2,6,5,5,5,5],["قيم-اجتماعية-حياة-العرب-في-الجاهلية","قيم اجتماعية: حياة العرب في الجاهلية",2,2,1,2,3,0],["أدب-عصر-صدر-الإسلام-الخطابة-والرسائل","أدب عصر صدر الإسلام: الخطابة والرسائل",2,6,3,2,5,0],["الاستعارة-المكنية","الاستعارة المكنية",2,5,6,9,9,6],["نص-ابدأ-بنفسك","نص ابدأ بنفسك",2,6,23,14,37,0],["اسم-المفعول-وإعماله","اسم المفعول وإعماله",2,6,7,14,21,0],["تكنولوجيا-المعلومات-إبداع-الشباب-والشركات-الصغيرة","تكنولوجيا المعلومات: إبداع الشباب والشركات الصغيرة",3,4,2,0,2,0],["الاستعارة-التصريحية","الاستعارة التصريحية",3,6,6,8,8,6],["العصر-الأموي-سمات-الشعر-وأغراضه","العصر الأموي: سمات الشعر وأغراضه",2,5,5,5,5,5],["نثر-العصر-الأموي-آداب-صناعة-الكتاب","آداب صناعة الكتاب (نثر العصر الأموي) لعبد الحميد الكاتب",0,0,2,0,2,0],["الكناية","الكناية",0,0,1,0,1,0]],"sourceNoteAr":"أسئلة عربي أولى ثانوي العام المطبوعة من أوراق الوزارة الأسبوعية (13 ورقة)، والدروس على ترتيب دروس الكتاب المطبوع.","sourceNoteEn":"Arabic, first secondary general: the printed items of the 13 weekly ministerial papers, with lessons following the printed book's own lesson list."},
+ {"bookKey":"g|sec-1|english|any","file":"g_sec-1_english_any.json","bytes":385138,"questions":877,"problems":0,"lessons":[["0","Unit 1: Egypt's Heritage – Lesson 1: Pride in Our Beloved Egypt",12,14,10,4,10,4],["1","Unit 1: Egypt's Heritage – Lesson 2: Moments That Shaped Us",15,16,27,1,22,6],["2","Unit 1: Egypt's Heritage – Lesson 3: Now Starts Long Ago",17,18,11,5,15,1],["3","Unit 1: Egypt's Heritage – Lesson 4: Where Pride Begins",19,21,10,7,15,2],["4","Unit 1: Egypt's Heritage – Lesson 5: An Essay about Technology",22,23,20,8,20,8],["5","Unit 2: Hands Help, Hearts Care – Lesson 1: The Warm Bread",25,27,13,5,17,1],["6","Unit 2: Hands Help, Hearts Care – Lesson 2: Planting Trees, Growing Myself",28,29,20,1,19,2],["7","Unit 2: Hands Help, Hearts Care – Lesson 3: Voluntary Work",30,31,22,10,29,3],["8","Unit 2: Hands Help, Hearts Care – Lesson 4: Serving the Community in Times of Danger",32,33,10,7,15,2],["9","Unit 2: Hands Help, Hearts Care – Lesson 5: Show, Don't Just Tell",34,35,10,5,5,10],["10","Unit 3: Truth Vs. Lies – Lesson 1: When Appearances Lie",37,39,12,6,17,1],["11","Unit 3: Truth Vs. Lies – Lesson 2: Wise Choices in a World Full of Traps",40,41,28,5,18,15],["12","Unit 3: Truth Vs. Lies – Lesson 3: Fake Appearance",42,43,24,0,23,1],["13","Unit 3: Truth Vs. Lies – Lesson 4: The Truth Trap",44,45,10,6,11,5],["14","Unit 3: Truth Vs. Lies – Lesson 5: Essay Writing",46,47,10,4,6,8],["15","Review 1 (Units 1-3)",48,56,66,3,68,1],["16","Unit 4: Save and Shine – Lesson 1: Go Green",58,60,21,5,25,1],["17","Unit 4: Save and Shine – Lesson 2: One Bag at a Time",61,62,24,2,24,2],["18","Unit 4: Save and Shine – Lesson 3: Actions Can Make a Small Difference",63,64,24,1,24,1],["19","Unit 4: Save and Shine – Lesson 4: Helping Our Community",65,67,12,5,16,1],["20","Unit 4: Save and Shine – Lesson 5: Formal Email Writing",68,68,10,4,5,9],["21","Unit 5: Using Technology at Schools – Lesson 1: Why Learning a Foreign Language Matters",70,72,18,4,19,3],["22","Unit 5: Using Technology at Schools – Lesson 2: My Journey as a Multilingual",73,74,19,4,12,11],["23","Unit 5: Using Technology at Schools – Lesson 3: Modern Technology and Learning Foreign Languages",75,76,17,7,22,2],["24","Unit 5: Using Technology at Schools – Lesson 4: Ramy's Journey with English",77,78,10,1,8,3],["25","Unit 5: Using Technology at Schools – Lesson 5: Informal Email",79,79,10,2,6,6],["26","Unit 6: Job Hunting – Lesson 1: The Modern Job Hunt",81,83,29,5,33,1],["27","Unit 6: Job Hunting – Lesson 2: Job Interview",84,85,10,3,10,3],["28","Unit 6: Job Hunting – Lesson 3: Career Decisions",86,87,16,11,26,1],["29","Unit 6: Job Hunting – Lesson 4: My Resume",88,89,10,6,8,8],["30","Unit 6: Job Hunting – Lesson 5: Curriculum Vitae (CV)",90,91,18,4,21,1],["31","Review 2 (Units 4-6)",92,99,42,4,45,1],["32","The Old Man and the Sea – Introduction, Author, Characters and Themes",1,4,10,4,2,12],["33","The Old Man and the Sea – Chapter 1: The Old Man and His Luck",39,43,19,4,23,0],["34","The Old Man and the Sea – Chapter 2: Preparing for the Great Day",44,48,18,2,20,0],["35","The Old Man and the Sea – Chapter 3: The Big Fish Bites",49,53,19,1,20,0],["36","The Old Man and the Sea – Chapter 4: A Battle of Strength and Will",54,58,20,2,22,0],["37","The Old Man and the Sea – Chapter 5: The Great Marlin Revealed",59,63,18,2,20,0],["38","The Old Man and the Sea – Chapter 6: The Sharks Arrive",64,69,17,3,20,0]],"sourceNoteAr":"أسئلة الكتاب المطبوعة في صفحات التدريبات (مع أسئلة ربط بين الدروس وأسئلة تكميلية من متن الدرس). أرقام الصفحات مطبوعة ومتحقَّق منها من فوتر الصفحة: رقم PDF = رقم الصفحة المطبوعة.","sourceNoteEn":"The book's printed exercises (plus cross-lesson linking questions and questions authored from the lesson body). Pages are printed page numbers verified from the page footer; PDF page equals printed page in the units."},
+diff --git a/src/data/siteTotals.json b/src/data/siteTotals.json
+index a49e9e2..965688e 100644
+--- a/src/data/siteTotals.json
++++ b/src/data/siteTotals.json
+@@ -1 +1 @@
+-{"banks":246,"lessons":4849,"questions":199028}
++{"banks":247,"lessons":4864,"questions":199193}
