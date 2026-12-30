@@ -26,7 +26,15 @@ jobs:
             exit 1
           fi
           test -f "$PATCH_PATH" || { echo "missing patch file"; exit 1; }
-          git apply "$PATCH_PATH"
+          git apply \
+            --exclude=src/data/questions/manifest.json \
+            --exclude=next-app/public/data/questions/manifest.json \
+            --exclude=src/data/siteTotals.json \
+            "$PATCH_PATH"
+      - name: Install dependencies
+        run: npm ci
+      - name: Regenerate question index
+        run: npm run questions:index
       - name: Commit and push
         env:
           PATCH_PATH: ${{ inputs.patch }}
