@@ -194,7 +194,7 @@ export const createFirestoreDocument = async (
   const res = await fetch(url, {
     method: 'POST',
     headers: { Authorization: `Bearer ${token}`, 'content-type': 'application/json' },
-    body: JSON.stringify({ fields, currentDocument: { exists: false } })
+    body: JSON.stringify({ fields })
   });
   if (res.status === 409) return false;
   if (!res.ok) {
