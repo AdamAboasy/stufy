@@ -1,0 +1,501 @@
+{
+ "bookKey": "b|sec-2|accounting|fr",
+ "generated": true,
+ "sourceNoteAr": "أسئلة المحاسبة (بكالوريا - الصف الثاني الثانوي) مكتوبة داخليًا من كتاب الطالب Accounting-Fr-EB-part1.pdf. الكتاب مفيهوش فهرس دروس في المانيفست، فالفهرس اتقرأ من صورة صفحة «Tables de matières» واتكتب في derived-ranges، والدروس على مستوى الوحدات الخمس زي ما الكتاب قسمها.",
+ "sourceNoteEn": "Baccalaureate Accounting (French): questions authored in-house from the student book. The manifest carries no lesson list for this book, so the five unit ranges were read off the printed 'Tables de matières' page and written to a derived-ranges sidecar; lessons are unit-level as the book itself divides them.",
+ "questions": [
+  {
+   "id": "b|sec-2|accounting|fr|0#1",
+   "lessonId": "b|sec-2|accounting|fr|0",
+   "format": "mcq",
+   "prompt": "Qu'est-ce que la comptabilité ?",
+   "answer": "Le processus d'enregistrement, de synthèse et de présentation des transactions financières sous forme de rapports.",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "La gestion du personnel.",
+    "Le processus d'enregistrement, de synthèse et de présentation des transactions financières sous forme de rapports.",
+    "Le calcul des impôts à payer.",
+    "La vente des produits de l'entreprise."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|0#2",
+   "lessonId": "b|sec-2|accounting|fr|0",
+   "format": "mcq",
+   "prompt": "À quelles questions clés la comptabilité répond-elle ?",
+   "answer": "Ce que possède l'entreprise, quels sont ses passifs et si elle réalise des bénéfices.",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "Quel prix elle fixera l'an prochain.",
+    "Ce que possède l'entreprise, quels sont ses passifs et si elle réalise des bénéfices.",
+    "Qui sont ses clients et où ils habitent.",
+    "Combien d'employés elle embauchera."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|0#3",
+   "lessonId": "b|sec-2|accounting|fr|0",
+   "format": "mcq",
+   "prompt": "Quelle est l'équation fondamentale de la comptabilité ?",
+   "answer": "Actif = Passif + Capitaux propres.",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored",
+   "options": [
+    "Capitaux propres = Actif − Passif.",
+    "Actif = Passif + Capitaux propres.",
+    "Passif = Actif + Capitaux propres.",
+    "Actif = Capitaux propres − Passif."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|0#4",
+   "lessonId": "b|sec-2|accounting|fr|0",
+   "format": "mcq",
+   "prompt": "Pourquoi les propriétaires utilisent-ils les informations comptables ?",
+   "answer": "Pour déterminer si leur investissement croît ou non.",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "Pour choisir les fournisseurs.",
+    "Pour fixer les salaires des employés.",
+    "Pour calculer les taxes douanières.",
+    "Pour déterminer si leur investissement croît ou non."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|0#5",
+   "lessonId": "b|sec-2|accounting|fr|0",
+   "format": "mcq",
+   "prompt": "Pourquoi les gestionnaires utilisent-ils les informations comptables ?",
+   "answer": "Pour suivre les performances et maîtriser les coûts.",
+   "generated": true,
+   "sourcePage": 14,
+   "source": "authored",
+   "options": [
+    "Pour suivre les performances et maîtriser les coûts.",
+    "Pour vendre des actions.",
+    "Pour payer les impôts.",
+    "Pour recruter des employés."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|0#6",
+   "lessonId": "b|sec-2|accounting|fr|0",
+   "format": "mcq",
+   "prompt": "Que se passe-t-il si les informations financières ne sont pas fiables ?",
+   "answer": "Les entreprises peuvent s'effondrer, les investisseurs s'inquiètent et l'économie s'affaiblit.",
+   "generated": true,
+   "sourcePage": 13,
+   "source": "authored",
+   "options": [
+    "Les impôts diminuent.",
+    "Les banques prêtent plus facilement.",
+    "Les entreprises peuvent s'effondrer, les investisseurs s'inquiètent et l'économie s'affaiblit.",
+    "Les prix baissent partout."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|0#7",
+   "lessonId": "b|sec-2|accounting|fr|0",
+   "format": "blank",
+   "prompt": "L'équation fondamentale de la comptabilité est : Actif = Passif + ______.",
+   "answer": "Capitaux propres",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored",
+   "options": []
+  },
+  {
+   "id": "b|sec-2|accounting|fr|0#8",
+   "lessonId": "b|sec-2|accounting|fr|0",
+   "format": "open",
+   "prompt": "Explique pourquoi chaque opération financière affecte au moins deux éléments du système financier.",
+   "answer": "Parce que la comptabilité est un système équilibré : toute ressource acquise (actif) est financée soit par une dette (passif) soit par les apports des propriétaires (capitaux propres), donc l'égalité Actif = Passif + Capitaux propres doit rester vraie après chaque opération.",
+   "generated": true,
+   "sourcePage": 15,
+   "source": "authored",
+   "options": []
+  },
+  {
+   "id": "b|sec-2|accounting|fr|1#1",
+   "lessonId": "b|sec-2|accounting|fr|1",
+   "format": "mcq",
+   "prompt": "Quelle est l'idée essentielle de l'unité sur l'enregistrement des opérations ?",
+   "answer": "Toute opération financière a deux incidences, et la règle de la partie double assure un enregistrement précis, cohérent et équilibré.",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored",
+   "options": [
+    "La comptabilité est un ensemble de règles sans logique.",
+    "Les opérations se notent seulement en fin d'année.",
+    "Toute opération financière a deux incidences, et la règle de la partie double assure un enregistrement précis, cohérent et équilibré.",
+    "Chaque opération n'a qu'une seule incidence."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|1#2",
+   "lessonId": "b|sec-2|accounting|fr|1",
+   "format": "mcq",
+   "prompt": "Quelle question essentielle pose l'unité ?",
+   "answer": "La différence entre comprendre le débit et le crédit de manière mécanique et les comprendre de manière logique.",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored",
+   "options": [
+    "Combien d'employés embaucher.",
+    "Comment fixer le prix de vente.",
+    "Quel impôt payer.",
+    "La différence entre comprendre le débit et le crédit de manière mécanique et les comprendre de manière logique."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|1#3",
+   "lessonId": "b|sec-2|accounting|fr|1",
+   "format": "mcq",
+   "prompt": "Selon l'unité, qu'est-ce que la comptabilité ?",
+   "answer": "Un système logique conçu pour assurer une représentation fidèle des états financiers, et non un simple ensemble de règles.",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored",
+   "options": [
+    "Une méthode de calcul des salaires.",
+    "Un logiciel de gestion.",
+    "Un simple ensemble de règles à mémoriser.",
+    "Un système logique conçu pour assurer une représentation fidèle des états financiers, et non un simple ensemble de règles."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|1#4",
+   "lessonId": "b|sec-2|accounting|fr|1",
+   "format": "mcq",
+   "prompt": "Quels problèmes Mariam ne pouvait-elle pas résoudre sans un enregistrement correct ?",
+   "answer": "Le montant dû aux fournisseurs, le montant dû par les clients, le résultat réel de l'activité et sa capacité à se développer.",
+   "generated": true,
+   "sourcePage": 49,
+   "source": "authored",
+   "options": [
+    "Le prix du pain seulement.",
+    "Le nombre de ses clients seulement.",
+    "Le montant dû aux fournisseurs, le montant dû par les clients, le résultat réel de l'activité et sa capacité à se développer.",
+    "L'adresse de sa boulangerie."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|1#5",
+   "lessonId": "b|sec-2|accounting|fr|1",
+   "format": "open",
+   "prompt": "Explique la règle de la partie double et pourquoi elle garantit l'équilibre de l'enregistrement.",
+   "answer": "Chaque opération est enregistrée dans au moins deux comptes, un débit et un crédit d'égal montant ; comme chaque incidence est inscrite des deux côtés, la somme des débits reste égale à la somme des crédits et l'équilibre du système est conservé.",
+   "generated": true,
+   "sourcePage": 48,
+   "source": "authored",
+   "options": []
+  },
+  {
+   "id": "b|sec-2|accounting|fr|2#1",
+   "lessonId": "b|sec-2|accounting|fr|2",
+   "format": "mcq",
+   "prompt": "Pourquoi Hassan a-t-il changé de méthode d'enregistrement ?",
+   "answer": "Parce que le volume et la complexité des transactions ont augmenté et le journal général ne suffisait plus.",
+   "generated": true,
+   "sourcePage": 78,
+   "source": "authored",
+   "options": [
+    "Parce que la loi l'obligeait.",
+    "Parce qu'il a fermé son entreprise.",
+    "Parce que le volume et la complexité des transactions ont augmenté et le journal général ne suffisait plus.",
+    "Parce que le journal général coûtait trop cher."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|2#2",
+   "lessonId": "b|sec-2|accounting|fr|2",
+   "format": "mcq",
+   "prompt": "Que sont les journaux auxiliaires ?",
+   "answer": "Des journaux spécialisés qui enregistrent chacun un type d'opérations, à côté du journal général.",
+   "generated": true,
+   "sourcePage": 79,
+   "source": "authored",
+   "options": [
+    "Des comptes de résultat annuels.",
+    "Des factures adressées aux fournisseurs.",
+    "Des journaux spécialisés qui enregistrent chacun un type d'opérations, à côté du journal général.",
+    "Des rapports destinés aux clients."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|2#3",
+   "lessonId": "b|sec-2|accounting|fr|2",
+   "format": "mcq",
+   "prompt": "Quels exemples de journaux auxiliaires donne l'unité ?",
+   "answer": "Le journal des retours sur achats et le journal de caisse menue.",
+   "generated": true,
+   "sourcePage": 79,
+   "source": "authored",
+   "options": [
+    "Le journal des salaires et le journal des impôts.",
+    "Le journal des retours sur achats et le journal de caisse menue.",
+    "Le journal du personnel et le journal des stocks.",
+    "Le journal des ventes et le journal des banques."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|2#4",
+   "lessonId": "b|sec-2|accounting|fr|2",
+   "format": "mcq",
+   "prompt": "Quel avantage apporte l'utilisation des journaux auxiliaires ?",
+   "answer": "Un traitement plus rapide et plus précis des opérations.",
+   "generated": true,
+   "sourcePage": 79,
+   "source": "authored",
+   "options": [
+    "La réduction du nombre d'opérations.",
+    "La suppression des justificatifs.",
+    "La suppression du journal général.",
+    "Un traitement plus rapide et plus précis des opérations."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|2#5",
+   "lessonId": "b|sec-2|accounting|fr|2",
+   "format": "open",
+   "prompt": "Explique pourquoi l'utilisation des journaux auxiliaires améliore la précision du système comptable.",
+   "answer": "Parce que chaque journal ne traite qu'un type d'opérations, ce qui rend le travail plus simple et plus régulier, réduit les erreurs et permet de retrouver facilement chaque opération, alors qu'un seul journal général avec un grand nombre d'écritures devient confus et source d'erreurs.",
+   "generated": true,
+   "sourcePage": 79,
+   "source": "authored",
+   "options": []
+  },
+  {
+   "id": "b|sec-2|accounting|fr|3#1",
+   "lessonId": "b|sec-2|accounting|fr|3",
+   "format": "mcq",
+   "prompt": "Que permet de vérifier la balance de vérification ?",
+   "answer": "L'égalité entre le total des soldes débiteurs et le total des soldes créditeurs.",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored",
+   "options": [
+    "La valeur des stocks à la fin de la période.",
+    "L'égalité entre le total des soldes débiteurs et le total des soldes créditeurs.",
+    "Le montant du bénéfice net.",
+    "L'exactitude de toutes les écritures."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|3#2",
+   "lessonId": "b|sec-2|accounting|fr|3",
+   "format": "mcq",
+   "prompt": "Pourquoi un système équilibré n'est-il pas nécessairement exact ?",
+   "answer": "Parce que des erreurs comme une omission de vente ou un compte erroné peuvent laisser la balance équilibrée.",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored",
+   "options": [
+    "Parce que la balance ne concerne que les stocks.",
+    "Parce que la balance se prépare avant les écritures.",
+    "Parce que les soldes ne sont jamais calculés.",
+    "Parce que des erreurs comme une omission de vente ou un compte erroné peuvent laisser la balance équilibrée."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|3#3",
+   "lessonId": "b|sec-2|accounting|fr|3",
+   "format": "mcq",
+   "prompt": "À quel moment prépare-t-on la balance de vérification ?",
+   "answer": "À la fin de la période, avant la préparation des états financiers.",
+   "generated": true,
+   "sourcePage": 124,
+   "source": "authored",
+   "options": [
+    "Après la publication des états financiers.",
+    "Chaque jour avant l'ouverture de la caisse.",
+    "Au début de la période, avant tout enregistrement.",
+    "À la fin de la période, avant la préparation des états financiers."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|3#4",
+   "lessonId": "b|sec-2|accounting|fr|3",
+   "format": "mcq",
+   "prompt": "Quels exemples d'erreurs l'unité donne-t-elle ?",
+   "answer": "L'achat d'un équipement enregistré comme un stock, un règlement imputé à un compte erroné et une vente omise.",
+   "generated": true,
+   "sourcePage": 123,
+   "source": "authored",
+   "options": [
+    "Un prix de vente trop élevé.",
+    "Un client qui change d'adresse.",
+    "L'achat d'un équipement enregistré comme un stock, un règlement imputé à un compte erroné et une vente omise.",
+    "Un salarié absent."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|3#5",
+   "lessonId": "b|sec-2|accounting|fr|3",
+   "format": "open",
+   "prompt": "Explique pourquoi la correction des erreurs est nécessaire même quand la balance de vérification est équilibrée.",
+   "answer": "Parce que l'équilibre ne prouve que l'égalité arithmétique des débits et des crédits ; une opération peut être enregistrée dans un mauvais compte ou omise, et les états financiers seraient alors faux. La correction des erreurs est donc nécessaire pour obtenir une information exacte.",
+   "generated": true,
+   "sourcePage": 122,
+   "source": "authored",
+   "options": []
+  },
+  {
+   "id": "b|sec-2|accounting|fr|4#1",
+   "lessonId": "b|sec-2|accounting|fr|4",
+   "format": "mcq",
+   "prompt": "Que mesure le compte de négoce ?",
+   "answer": "Le bénéfice brut de l'activité commerciale principale de l'entreprise.",
+   "generated": true,
+   "sourcePage": 157,
+   "source": "authored",
+   "options": [
+    "Le total des salaires payés.",
+    "Le bénéfice brut de l'activité commerciale principale de l'entreprise.",
+    "Le montant des impôts dus.",
+    "La valeur des équipements."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|4#2",
+   "lessonId": "b|sec-2|accounting|fr|4",
+   "format": "mcq",
+   "prompt": "Comment calcule-t-on le coût des marchandises vendues ?",
+   "answer": "Stock au début de la période + achats − stock à la fin de la période.",
+   "generated": true,
+   "sourcePage": 158,
+   "source": "authored",
+   "options": [
+    "Stock au début + stock à la fin.",
+    "Ventes − stock à la fin de la période.",
+    "Achats + ventes.",
+    "Stock au début de la période + achats − stock à la fin de la période."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|4#3",
+   "lessonId": "b|sec-2|accounting|fr|4",
+   "format": "mcq",
+   "prompt": "Avec les données de l'exemple (ventes 400 000, stock initial 60 000, achats 250 000, stock final 80 000), quel est le coût des marchandises vendues ?",
+   "answer": "230 000.",
+   "generated": true,
+   "sourcePage": 158,
+   "source": "authored",
+   "options": [
+    "230 000.",
+    "310 000.",
+    "170 000.",
+    "330 000."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|4#4",
+   "lessonId": "b|sec-2|accounting|fr|4",
+   "format": "mcq",
+   "prompt": "Pourquoi les stocks non vendus ne sont-ils pas considérés comme des charges de la période ?",
+   "answer": "Parce qu'ils sont reportés sur les périodes suivantes.",
+   "generated": true,
+   "sourcePage": 158,
+   "source": "authored",
+   "options": [
+    "Parce qu'ils sont amortis immédiatement.",
+    "Parce qu'ils n'ont pas de valeur.",
+    "Parce qu'ils sont payés par les clients.",
+    "Parce qu'ils sont reportés sur les périodes suivantes."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|4#5",
+   "lessonId": "b|sec-2|accounting|fr|4",
+   "format": "mcq",
+   "prompt": "Pourquoi le bénéfice doit-il être mesuré après les ajustements ?",
+   "answer": "Parce que des éléments comme un loyer impayé, une assurance payée d'avance, un amortissement ou un client insolvable modifient le montant du bénéfice.",
+   "generated": true,
+   "sourcePage": 156,
+   "source": "authored",
+   "options": [
+    "Parce que la balance n'est jamais équilibrée.",
+    "Parce que des éléments comme un loyer impayé, une assurance payée d'avance, un amortissement ou un client insolvable modifient le montant du bénéfice.",
+    "Parce que les ventes ne sont jamais enregistrées.",
+    "Parce que les impôts sont payés à l'avance."
+   ]
+  },
+  {
+   "id": "b|sec-2|accounting|fr|4#6",
+   "lessonId": "b|sec-2|accounting|fr|4",
+   "format": "open",
+   "prompt": "Explique pourquoi une entreprise peut croire qu'elle réalise un bénéfice alors que sa performance réelle est plus faible.",
+   "answer": "Parce qu'un calcul rapide des ventes ne tient compte ni des charges non encore payées, ni des charges payées d'avance, ni de l'amortissement des équipements, ni des créances douteuses ; ces ajustements réduisent le bénéfice, donc la performance réelle est plus faible que le chiffre initial.",
+   "generated": true,
+   "sourcePage": 156,
+   "source": "authored",
+   "options": []
+  }
+ ],
+ "perLesson": [
+  {
+   "lessonId": "b|sec-2|accounting|fr|0",
+   "title": "Unité 1 : Pourquoi apprendre la comptabilité ?",
+   "count": 7
+  },
+  {
+   "lessonId": "b|sec-2|accounting|fr|1",
+   "title": "Unité 2 : Principes de l'enregistrement des opérations et les comptes du grand livre",
+   "count": 4
+  },
+  {
+   "lessonId": "b|sec-2|accounting|fr|2",
+   "title": "Unité 3 : Journaux auxiliaires",
+   "count": 4
+  },
+  {
+   "lessonId": "b|sec-2|accounting|fr|3",
+   "title": "Chapitre 4 : Balance de vérification et correction des erreurs",
+   "count": 4
+  },
+  {
+   "lessonId": "b|sec-2|accounting|fr|4",
+   "title": "Chapitre 5 : Les états financiers de l'entreprise individuelle",
+   "count": 5
+  }
+ ],
+ "lessons": [
+  {
+   "lessonId": "b|sec-2|accounting|fr|0",
+   "title": "Unité 1 : Pourquoi apprendre la comptabilité ?",
+   "printedPage": 13,
+   "pageTo": 47
+  },
+  {
+   "lessonId": "b|sec-2|accounting|fr|1",
+   "title": "Unité 2 : Principes de l'enregistrement des opérations et les comptes du grand livre",
+   "printedPage": 48,
+   "pageTo": 77
+  },
+  {
+   "lessonId": "b|sec-2|accounting|fr|2",
+   "title": "Unité 3 : Journaux auxiliaires",
+   "printedPage": 78,
+   "pageTo": 121
+  },
+  {
+   "lessonId": "b|sec-2|accounting|fr|3",
+   "title": "Chapitre 4 : Balance de vérification et correction des erreurs",
+   "printedPage": 122,
+   "pageTo": 155
+  },
+  {
+   "lessonId": "b|sec-2|accounting|fr|4",
+   "title": "Chapitre 5 : Les états financiers de l'entreprise individuelle",
+   "printedPage": 156,
+   "pageTo": 194
+  }
+ ]
+}
