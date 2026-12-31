@@ -346,6 +346,18 @@
    "from": "الموضوع التاسع: سر الحياة",
    "to": "الموضوع التاسع: مفتاح الحياة",
    "why": "العنوان المطبوع في الكتاب"
+  },
+  {
+   "book": "g|sec-1|integrated-science|fr",
+   "from": "1-1 La couverture aquatique sur la planète Terre",
+   "to": "1-1 L'hydrosphère sur la planète Terre",
+   "why": "العنوان الفرنسي العلمي المتعارف عليه: الغلاف المائي (hydrosphère)، وهو نفس المصطلح اللي البنك بيسأل عليه"
+  },
+  {
+   "book": "g|sec-1|integrated-science|fr",
+   "from": "1-9 Effet de la pression de l'eau sur les êtres vivants",
+   "to": "1-9 L'effet de la pression hydrostatique sur les êtres vivants",
+   "why": "الكتاب نفسه بيسمي الدرس pression hydrostatique، والبنك بيسأل على المصطلح ده"
   }
  ],
  "pageFixes": [],
@@ -1034,6 +1046,36 @@
    "book": "g|sec-2|arabic-grammar|ar",
    "issue": "source-wrong-grade",
    "note": "مسار src في الكتالوج بيشاور على 2026_2027/Secondry/Secondry1/Term1 (أولى ثانوي) لكتاب تانية ثانوي، والنص مش قابل للاستخراج (خط مشفر). الدرس 3 نطاقه صفحة واحدة (ص4-4) — غالبًا بسبب الملف الغلط"
+  },
+  {
+   "book": "b|sec-2|chemistry|ar",
+   "issue": "structural-page",
+   "note": "«الفصل الأول - حالات المادة» (ص6) واجهة فصل بتعرض قائمة دروس الفصل وأرقام صفحاتها، مش درس؛ سؤالها القائم مبني على الواجهة ومضفناش عليه أسئلة."
+  },
+  {
+   "book": "b|sec-2|chemistry|ar",
+   "issue": "structural-page",
+   "note": "«الفصل الثالث - المواد غير العضوية» (ص4) صفحة مقدمة الكتاب عن منهج البكالوريا ومهارات عمليات العلم، مش درس؛ سؤالاها القائمان كفاية ومضفناش عليهما."
+  },
+  {
+   "book": "b|sec-2|chemistry|ar",
+   "issue": "structural-page",
+   "note": "«الفصل الرابع - المركبات العضوية» في البنك مربوط بص64، والكتاب بيبدأ ترقيم الصفحات من جديد في كل فصل، فص64 دي صفحة تدريبات على الغرويات من الفصل الأول مش واجهة الفصل الرابع. محتاج إعادة ربط بالصفحة الصح قبل أي أسئلة جديدة."
+  },
+  {
+   "book": "b|sec-2|programming|ar",
+   "issue": "structural-page",
+   "note": "«6 التحليل والتواصل» (ص26) صفحة فاصل وحدة، مش درس؛ سؤالها الواحد قائم ومضفناش عليه."
+  },
+  {
+   "book": "b|sec-2|physics|fr",
+   "issue": "image-only-needs-ocr",
+   "note": "Physics-Fr-EB-Part1.pdf مسح ضوئي بالكامل: pdftotext بيرجّع صفر حرف على 154 صفحة، فمفيش طبقة نص نكتب منها. محتاج OCR بـtessdata_best فرنسي (حوالي 4.2 ثانية للصفحة) مع مراجعة كل صفحة يدويًا لأن الرموز واللوغاريتمات بتتلخبط، ومينفعش نبني بنك على نصوص مشوهة."
+  },
+  {
+   "book": "b|sec-2|business-admin|ar",
+   "issue": "glyph-mangled-needs-ocr",
+   "note": "Business-AR-EB-Part2.pdf طبقة النص فيه مشفّرة غلط (probe: 8234 حرف على 97 صفحة، scrambled=true)، يعني الكلمات بتطلع مقلوبة ومعناها مش معنى الكتاب. محتاج OCR عربي بمراجعة صفحة صفحة قبل أي بناء، ومينفعش نكتب أسئلة من الطبقة دي."
   }
  ],
  "partFiles": {
@@ -1286,6 +1328,22 @@
      "title": "الموضوع الأول: الهجرة إلى المدينة وأسبابها",
      "from": 164,
      "to": 172
+    }
+   ]
+  },
+  {
+   "book": "g|sec-1|integrated-science|fr",
+   "reason": "درس 1-10 كان بيدخل غلاف الوحدة التانية (ص 67) والصح إنه يقف عند 66 حيث تنتهي تدريباته، ودرس 2-4 كان مسجَّل صفحة واحدة (98) بينما الدرس كامل 98-108 وتدريباته في 108. المديات متأكد منها من الكتاب نفسه: الصفحة المطبوعة = صفحة الملف − 5.",
+   "ranges": [
+    {
+     "title": "1-10 L'équilibre écologique et le rôle de l'être humain dans la durabilité de la vie aquatique",
+     "from": 60,
+     "to": 66
+    },
+    {
+     "title": "2-4 L'atmosphère et le rôle de la science dans sa durabilité",
+     "from": 98,
+     "to": 108
     }
    ]
   }
@@ -11673,6 +11731,18 @@
      "lesson": 13,
      "from": 108,
      "to": 117
+    }
+   ]
+  },
+  {
+   "book": "g|sec-3|history|ar",
+   "reason": "مدى الفصل الثامن في المانيفست 140-140 لأن آخر درس في الكتاب، لكن متن الفصل بينتهي عند الصفحة 142، والصفحات 143-146 هي أسئلة الامتحان النموذجي في آخر الكتاب مش متن الفصل. المدى هنا اتأكد من صفحات الكتاب نفسه.",
+   "pages": [
+    {
+     "chapter": 0,
+     "lesson": 7,
+     "from": 140,
+     "to": 142
     }
    ]
   }
