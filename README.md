@@ -27,7 +27,7 @@ It is built for Arabic first, RTL by default, and it works on a phone as an inst
 - A mistake notebook with review flashcards, mixed exam simulation, placement diagnostic, lesson search, mastery map, and offline question packs for the week.
 - Daily quest, weekly challenge and review, shareable progress card, printable week, calendar export, lesson notes, and a study buddy check-in with a local streak and no backend.
 - Reminders at the student's own time, one a day, with a window rather than a nag.
-- A three-day trial that starts without an activation code.
+- A two-week (14-day) trial that starts without an activation code.
 
 **For the guardian**
 - Quiz results, early warnings, and a weekly digest when guardian reporting is in the student's plan; otherwise they belong to the student.
