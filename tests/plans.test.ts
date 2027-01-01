@@ -28,17 +28,17 @@ test('expired paid plan or trial falls back to Free; Free never expires', () => 
   assert.equal(subjectLimit({ subscriptionPlan: 'nonsense' }, now), 2);
 });
 
-test('trial: a 3-day code expires after exactly 3 days, not months', () => {
+test('trial: a trial code expires after exactly TRIAL_DAYS days, not months', () => {
   const base = new Date(now);
   const trial = codeExpiry(base, 0, TRIAL_DAYS);
-  assert.equal(trial.getTime() - now, 3 * DAY);
+  assert.equal(trial.getTime() - now, TRIAL_DAYS * DAY);
   const monthly = codeExpiry(base, 1);
   assert.ok(monthly.getTime() - now >= 28 * DAY);
   const student = { subscriptionPlan: 'Pro', subscriptionExpiryDate: trial.toISOString(), activationHistory: [{ isTrial: true }] };
   assert.equal(isTrial(student), true);
-  assert.equal(daysLeft(student, now), 3);
+  assert.equal(daysLeft(student, now), TRIAL_DAYS);
   assert.equal(effectivePlan(student, now), 'Pro');
-  assert.equal(effectivePlan(student, now + 4 * DAY), 'Free');
+  assert.equal(effectivePlan(student, now + (TRIAL_DAYS + 1) * DAY), 'Free');
   assert.equal(isTrial({ activationHistory: [{}] }), false);
 });
 
@@ -54,7 +54,7 @@ test('WhatsApp requests carry the plan, trial days and who is asking', () => {
   assert.ok(url.startsWith('mailto:'), url.slice(0, 40));
   assert.ok(url.includes(SUPPORT_EMAIL), 'support link goes to the support email');
   const text = decodeURIComponent(url.split(/[?&](?:text|body)=/)[1]);
-  assert.match(text, /تجربة مجانية 3 أيام/);
+  assert.match(text, new RegExp(`تجربة مجانية ${TRIAL_DAYS} يوم`));
   assert.match(text, /دحيح/); // الاسم المعروض لباقة Pro
   assert.match(text, /a@b\.com/);
   const sub = decodeURIComponent(planRequestUrl('subscribe', 'Basic', {}, false).split(/[?&](?:text|body)=/)[1]);
@@ -85,19 +85,19 @@ const trial = (startOffsetDays: number, extra: Record<string, unknown> = {}) => 
   ...extra
 });
 
-test('trial runs on the chosen plan for three days, then falls back to Free', () => {
+test('trial runs on the chosen plan for TRIAL_DAYS, then falls back to Free', () => {
   assert.equal(isTrial(trial(0)), true);
   assert.equal(isExpired(trial(0), now), false);
   assert.equal(effectivePlan(trial(0), now), 'Pro');
   assert.equal(subjectLimit(trial(0), now), Infinity);
   assert.equal(daysLeft(trial(0), now), TRIAL_DAYS);
 
-  // بعد يومين و١٢ ساعة: باقي يوم
-  assert.equal(daysLeft(trial(-2.5), now), 1);
-  // بعد ٣ أيام بالظبط: خلصت
-  assert.equal(isExpired(trial(-3), now), true);
-  assert.equal(effectivePlan(trial(-3), now), 'Free');
-  assert.equal(daysLeft(trial(-3), now), 0);
+  // فاضل نص يوم: باقي يوم
+  assert.equal(daysLeft(trial(-(TRIAL_DAYS - 0.5)), now), 1);
+  // بعد TRIAL_DAYS بالظبط: خلصت
+  assert.equal(isExpired(trial(-TRIAL_DAYS), now), true);
+  assert.equal(effectivePlan(trial(-TRIAL_DAYS), now), 'Free');
+  assert.equal(daysLeft(trial(-TRIAL_DAYS), now), 0);
 });
 
 test('a client-written expiry date cannot stretch a trial', () => {
@@ -107,6 +107,17 @@ test('a client-written expiry date cannot stretch a trial', () => {
   assert.equal(effectivePlan(cheating, now), 'Free');
   assert.equal(subjectLimit(cheating, now), 2);
   assert.equal(daysLeft(cheating, now), 0);
+});
+
+test('a trial created under the old 3-day rule keeps the date it was given', () => {
+  // الحساب اللي اتسجل وقت ما التجربة كانت ٣ أيام كتب تاريخ انتهاء = بدايته + ٣ أيام.
+  // تغيير TRIAL_DAYS مش المفروض يمدد للحساب ده ولا يوم.
+  const old = trial(-2, { subscriptionExpiryDate: iso(1) });
+  assert.equal(daysLeft(old, now), 1);
+  assert.equal(isExpired(old, now), false);
+  assert.equal(isExpired(old, now + 2 * DAY), true);
+  // والحد الأعلى شغال: تاريخ انتهاء بعيد بيتقص عند بداية التجربة + TRIAL_DAYS
+  assert.equal(daysLeft(trial(-1, { subscriptionExpiryDate: iso(3650) }), now), TRIAL_DAYS - 1);
 });
 
 test('a trial start in the future does not unlock anything early', () => {
@@ -124,7 +135,7 @@ test('a real paid subscription still expires by its own date', () => {
   assert.equal(daysLeft(paid, now), 5);
 });
 
-test('signup trial: a fresh trial on Basic is Basic now and Free after 3 days', () => {
+test('signup trial: a fresh trial on Basic is Basic now and Free after TRIAL_DAYS', () => {
   const fresh = {
     subscriptionPlan: 'Basic',
     trialStartedAt: new Date(now).toISOString(),
