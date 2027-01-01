@@ -67,7 +67,7 @@
   "crons": [
     {
       "path": "/api/send-reminders",
-      "schedule": "0 12 * * *"
+      "schedule": "*/15 * * * *"
     },
     {
       "path": "/api/parent-report",
