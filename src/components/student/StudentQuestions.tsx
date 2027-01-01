@@ -4,6 +4,7 @@ import { useQuery } from '@tanstack/react-query';
 import { loadBank, loadManifest } from '../../data/questions';
 import { BANK_STALE_MS, MANIFEST_STALE_MS } from '../../lib/queryClient';
 import { lessonForPagesIn, lessonsWithQuestions, lessonViews, visibleCounts, type BankMeta, type HiddenByLesson, type LessonView, type Manifest } from '../../lib/questionIndex';
+import { isNonLessonLessonId } from '../../data/ministry/nonLessons';
 import { banksForStudent, effectiveSubjectIds } from '../../lib/studentBanks';
 import {
   bankBookName,
@@ -285,7 +286,11 @@ export const StudentQuestions: React.FC<Props> = ({
     const map = new Map<string, { meta: BankMeta; lesson: LessonView }>();
     if (!searchResults.some(result => result.bankLessonId)) return map;
     for (const meta of metas) {
-      for (const lesson of lessonViews(meta)) map.set(lesson.lessonId, { meta, lesson });
+      for (const lesson of lessonViews(meta)) {
+        // صف مسجّل «مش درس» مابيتفتحش ولا من البحث
+        if (isNonLessonLessonId(lesson.lessonId)) continue;
+        map.set(lesson.lessonId, { meta, lesson });
+      }
     }
     return map;
   }, [metas, searchResults]);
@@ -320,7 +325,7 @@ export const StudentQuestions: React.FC<Props> = ({
     for (const meta of metas) {
       const external = isExternalBank(meta.bookKey);
       for (const lesson of lessonViews(meta)) {
-        if (lesson.total === 0) continue;
+        if (lesson.total === 0 || isNonLessonLessonId(lesson.lessonId)) continue;
         out.all += 1;
         if (external) out.external += 1;
         else out.ministry += 1;
@@ -392,6 +397,18 @@ export const StudentQuestions: React.FC<Props> = ({
    * المحاولة اللي بدأت في الحدود بتخلص مهما حصل.
    */
   const requestOpen = (meta: BankMeta, lesson: LessonView, opts?: OpenOpts) => {
+    // حارس الصفوف اللي مش دروس: رابط قديم، أو جلسة محفوظة في خطة قديمة، أو
+    // نتيجة بحث لصفحة فهرس/أهداف/جدول متابعة. مابنفتحش صفحة درس فاضية —
+    // بنقول للطالب إن الصفحة دي مش درس ونرجّعه لقايمة دروسه.
+    if (isNonLessonLessonId(lesson.lessonId)) {
+      setOpen(null);
+      setBlocked(
+        isArabic
+          ? `«${lesson.title}» مش درس: دي صفحة فهرس أو أهداف أو جدول متابعة أو نموذج إجابة في الكتاب، فمفيش عليها أسئلة. اختار درس من قايمة دروسك.`
+          : `“${lesson.title}” is not a lesson: it is a contents, objectives, tracking or answer-key page in the book, so it has no questions. Pick a lesson from your lesson list.`
+      );
+      return;
+    }
     const now = new Date();
     const current = readUsage(student?.id, student?.usage, now);
     const counts = visibleCounts(lesson, hiddenByLesson);
@@ -1212,7 +1229,11 @@ export const StudentQuestions: React.FC<Props> = ({
       ) : null}
 
       {sourceMetas.map(meta => {
-        const lessons = lessonsWithQuestions(meta, hiddenByLesson).filter(lessonInSource);
+        // الصفوف المسجّلة «مش درس» (فهرس/أهداف/جدول متابعة/نموذج إجابة) مش
+        // دروس، فمابتدخلش قايمة الطالب حتى لو عليها أسئلة في البنك
+        const lessons = lessonsWithQuestions(meta, hiddenByLesson)
+          .filter(lessonInSource)
+          .filter(lesson => !isNonLessonLessonId(lesson.lessonId));
         if (lessons.length === 0) return null;
         const external = isExternalBank(meta.bookKey);
         const bookName = external ? bankBookName(meta) : '';
