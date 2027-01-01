@@ -6,7 +6,7 @@ import { PathQuestions } from '../student/PathQuestions';
 import { PlansSection } from '../plans/PlansSection';
 import { formatHours, hoursHint, STUDY_HOUR_OPTIONS } from '../../lib/studyHours';
 import { monthLabel, priceFor } from '../../lib/pricing';
-import { PLAN_CATALOG, planDisplayName } from '../../lib/plans';
+import { PLAN_CATALOG, TRIAL_DAYS, planDisplayName } from '../../lib/plans';
 import { ERROR_TEXT, cleanActivationCode, cleanPhone, emptyDraft, firstStepError, parseRegStep, type RegStep, type RegistrationDraft } from '../../lib/registration';
 import { ContactField } from '../ui/ContactField';
 import { contactError, emailIssue, phoneIssue } from '../../lib/contact';
@@ -480,8 +480,8 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
           </div>
           <p className="text-[11px] text-slate-500 leading-relaxed">
             {isArabic
-              ? 'بعد ما تكمّل هتختار الباقة في الخطوة الأخيرة، وهناك تقدر تكتب كود التفعيل لو معاك. من غير كود تجربتك ٣ أيام تبدأ على طول. محمي بـ Google reCAPTCHA.'
-              : 'Next you pick your plan on the last step, where you can also enter an activation code if you have one. Without a code your 3-day trial starts right away. Protected by Google reCAPTCHA.'}
+              ? `بعد ما تكمّل هتختار الباقة في الخطوة الأخيرة، وهناك تقدر تكتب كود التفعيل لو معاك. من غير كود تجربتك ${TRIAL_DAYS} يوم تبدأ على طول. محمي بـ Google reCAPTCHA.`
+              : `Next you pick your plan on the last step, where you can also enter an activation code if you have one. Without a code your ${TRIAL_DAYS}-day trial starts right away. Protected by Google reCAPTCHA.`}
           </p>
         </div>
       )}
@@ -490,8 +490,8 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
         <div className="space-y-3">
           <p className="text-xs text-slate-500 leading-relaxed">
             {isArabic
-              ? 'آخر خطوة: اختار الباقة والمدة، مفيش دفع هنا. معاك كود تفعيل؟ اكتبه تحت وهيتفعّل على طول. مش معاك؟ سيب الخانة فاضية وهتبدأ تجربة ٣ أيام على الباقة اللي اخترتها.'
-              : 'Last step: pick a plan and a length, nothing is charged here. Have an activation code? Enter it below and it activates right away. No code? Leave it empty and your 3-day trial starts on the plan you picked.'}
+              ? `آخر خطوة: اختار الباقة والمدة، مفيش دفع هنا. معاك كود تفعيل؟ اكتبه تحت وهيتفعّل على طول. مش معاك؟ سيب الخانة فاضية وهتبدأ تجربة ${TRIAL_DAYS} يوم على الباقة اللي اخترتها.`
+              : `Last step: pick a plan and a length, nothing is charged here. Have an activation code? Enter it below and it activates right away. No code? Leave it empty and your ${TRIAL_DAYS}-day trial starts on the plan you picked.`}
           </p>
           <PlansSection
             isArabic={isArabic}
@@ -531,8 +531,8 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
             </div>
             <p className="text-[11px] text-slate-500 leading-relaxed">
               {isArabic
-                ? 'الكود بيفعّل الباقة المكتوبة عليه هو، مش اللي اخترتها فوق. لو الكود مش صح، الحساب مش هيتعمل وتقدر تكمّل بتجربة ٣ أيام من غير كود.'
-                : 'A code activates the plan written on it, not the one you picked above. If the code is not valid, no account is created and you can still continue on the 3-day trial without a code.'}
+                ? `الكود بيفعّل الباقة المكتوبة عليه هو، مش اللي اخترتها فوق. لو الكود مش صح، الحساب مش هيتعمل وتقدر تكمّل بتجربة ${TRIAL_DAYS} يوم من غير كود.`
+                : `A code activates the plan written on it, not the one you picked above. If the code is not valid, no account is created and you can still continue on the ${TRIAL_DAYS}-day trial without a code.`}
             </p>
           </div>
         </div>
@@ -556,8 +556,8 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
                   ? 'فعّل الكود وابدأ'
                   : 'Activate code & start'
                 : isArabic
-                ? 'ابدأ تجربة ٣ أيام'
-                : 'Start 3-day trial'}
+                ? `ابدأ تجربة ${TRIAL_DAYS} يوم`
+                : `Start ${TRIAL_DAYS}-day trial`}
             </>
           ) : (
             <>
@@ -579,7 +579,7 @@ export const RegistrationWizard: React.FC<Props> = ({ isArabic, onSubmit }) => {
           }}
           className={`${BTN_BACK} w-full`}
         >
-          {isArabic ? 'كمّل بتجربة ٣ أيام من غير الكود' : 'Continue on the 3-day trial without the code'}
+          {isArabic ? `كمّل بتجربة ${TRIAL_DAYS} يوم من غير الكود` : `Continue on the ${TRIAL_DAYS}-day trial without the code`}
         </button>
       )}
     </div>
