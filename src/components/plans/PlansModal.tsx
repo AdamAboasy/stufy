@@ -6,7 +6,7 @@ import { PlansSection } from './PlansSection';
 import { PaymentProofForm, PaymentTracking } from './PaymentProof';
 import type { PaymentRequest } from '../../lib/paymentRequests';
 import { subscribePaymentRequest } from '../../lib/paymentRequestsStore';
-import { daysLeft, effectivePlan, isExpired, isTrial, PAYMENT_WALLETS } from '../../lib/plans';
+import { TRIAL_DAYS, daysLeft, effectivePlan, isExpired, isTrial, PAYMENT_WALLETS } from '../../lib/plans';
 import type { SubscriptionPlan } from '../../types';
 
 interface PlansModalProps {
@@ -100,8 +100,8 @@ export const PlansModal: React.FC<PlansModalProps> = ({ isArabic, onClose, stude
               <p className="text-xs text-slate-500 mt-1 leading-relaxed">
                 {step.k === 'plans' && (
                   isArabic
-                    ? 'كل باقة بتحدد أقصى عدد مواد في خطتك (تقدر تختار أقل). جرّب أي باقة ٣ أيام مجاناً أو اشترك على طول.'
-                    : 'Each plan sets the maximum number of subjects (you can pick fewer). Try any plan free for 3 days or subscribe right away.'
+                    ? `كل باقة بتحدد أقصى عدد مواد في خطتك (تقدر تختار أقل). جرّب أي باقة ${TRIAL_DAYS} يوم مجاناً أو اشترك على طول.`
+                    : `Each plan sets the maximum number of subjects (you can pick fewer). Try any plan free for ${TRIAL_DAYS} days or subscribe right away.`
                 )}
               </p>
             </div>

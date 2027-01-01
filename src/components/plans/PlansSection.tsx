@@ -233,7 +233,7 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
                     className={`${BTN} bg-brand-blue text-white hover:bg-brand-blue-dark`}
                   >
                     <Play aria-hidden="true" className="w-4 h-4" />
-                    {isArabic ? `جرّب ${TRIAL_DAYS} أيام مجاناً` : `${TRIAL_DAYS}-day free trial`}
+                    {isArabic ? `جرّب ${TRIAL_DAYS} يوم مجاناً` : `${TRIAL_DAYS}-day free trial`}
                   </a>
                   <p className="text-xs text-slate-500 text-center">
                     {isArabic ? 'أو انسخ إيميلنا: ' : 'Or copy our email: '}
@@ -257,11 +257,11 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ isArabic, who = {}, 
       <p className="text-xs text-slate-500 leading-relaxed">
         {onRequestSubscribe
           ? isArabic
-            ? 'اختار الباقة والمدة واضغط «اطلب الاشتراك»: هتفتح لك شاشة التحويل ورفع الإثبات. بعد الموافقة الكود بيوصلك على إيميلك. كود التجربة مدته ٣ أيام من لحظة تفعيله.'
-            : 'Pick a plan and a length, then tap “Request”: the transfer and proof-upload screen opens. After approval the code reaches your email. A trial code lasts 3 days from activation.'
+            ? `اختار الباقة والمدة واضغط «اطلب الاشتراك»: هتفتح لك شاشة التحويل ورفع الإثبات. بعد الموافقة الكود بيوصلك على إيميلك. كود التجربة مدته ${TRIAL_DAYS} يوم من لحظة تفعيله.`
+            : `Pick a plan and a length, then tap “Request”: the transfer and proof-upload screen opens. After approval the code reaches your email. A trial code lasts ${TRIAL_DAYS} days from activation.`
           : isArabic
-            ? 'اختار الباقة والمدة واضغط «اطلب الاشتراك»: هتفتح لك رسالة إيميل جاهزة بالباقة والسعر. بعد التحويل بنبعتلك كود التفعيل. كود التجربة مدته ٣ أيام من لحظة تفعيله.'
-            : 'Pick a plan and a length, then tap “Request”: a ready email message opens with the plan and price. After you pay we send your activation code. A trial code lasts 3 days from activation.'}
+            ? `اختار الباقة والمدة واضغط «اطلب الاشتراك»: هتفتح لك رسالة إيميل جاهزة بالباقة والسعر. بعد التحويل بنبعتلك كود التفعيل. كود التجربة مدته ${TRIAL_DAYS} يوم من لحظة تفعيله.`
+            : `Pick a plan and a length, then tap “Request”: a ready email message opens with the plan and price. After you pay we send your activation code. A trial code lasts ${TRIAL_DAYS} days from activation.`}
       </p>
       )}
     </div>
