@@ -4,7 +4,10 @@
  */
 import type { SubscriptionPlan } from '../types/index.js';
 
-export const TRIAL_DAYS = 3;
+// التجربة المجانية أسبوعين (١٤ يوم). كانت ٣ أيام لحد ٢/١/٢٠٢٧.
+// الحسابات القديمة مش بتتأثر: `trialEndsAt` بتحترم تاريخ الانتهاء اللي اتكتب
+// للحساب وقت تسجيله، فمفيش حد بياخد تاريخ غير اللي اتقاله وقت ما سجّل.
+export const TRIAL_DAYS = 14;
 // رقم الدعم اتشال من الكود بطلب من صاحب المشروع (١٦/١٢/٢٠٢٦).
 // التواصل بقى على الإيميل ده. لو رجع رقم تاني، يتحط من إعدادات البيئة (VITE_SUPPORT_WHATSAPP) مش في الكود.
 export const SUPPORT_WHATSAPP: string = (import.meta as any)?.env?.VITE_SUPPORT_WHATSAPP ?? '';
@@ -280,10 +283,22 @@ const toMs = (value: unknown): number => {
   return NaN;
 };
 
-/** نهاية التجربة = بدايتها + ٣ أيام، والبداية من السيرفر مش من العميل */
+/**
+ * نهاية التجربة = بدايتها + مدّة التجربة، والبداية من السيرفر مش من العميل.
+ *
+ * بناخد الأقرب من تاريخ الانتهاء المكتوب على الحساب ومن «البداية + TRIAL_DAYS»:
+ * الحسابات اللي اتسجلت وقت ما التجربة كانت ٣ أيام كتبت لنفسها تاريخ انتهاء
+ * (بدايتها + ٣ أيام) ساعة التسجيل، ولازم تفضل على نفس التاريخ ده بالظبط —
+ * مينفعش طالب ف وسط تجربة يصحى يلاقي تاريخه اتغيّر. والحد الأعلى
+ * (البداية + TRIAL_DAYS) هو اللي بيمنع أي حساب يمدد نفسه فوق مدّة التجربة
+ * الحالية، حتى لو العميل كتب تاريخ بعيد (وقواعد Firestore بتقيّد التاريخ ده أصلًا).
+ */
 export const trialEndsAt = (s: PlanHolder): number => {
   const start = toMs(s.trialStartedAt);
-  return Number.isFinite(start) ? start + TRIAL_DAYS * DAY_MS : NaN;
+  if (!Number.isFinite(start)) return NaN;
+  const longest = start + TRIAL_DAYS * DAY_MS;
+  const written = s.subscriptionExpiryDate ? new Date(s.subscriptionExpiryDate).getTime() : NaN;
+  return Number.isFinite(written) ? Math.min(written, longest) : longest;
 };
 
 /**
@@ -418,7 +433,7 @@ export const planRequestUrl = (
     : '';
   const text = isArabic
     ? kind === 'trial'
-      ? `مرحباً، عايز كود تجربة مجانية ${TRIAL_DAYS} أيام لباقة ${p.nameAr} (${limitLabel(p.maxSubjects, true) === 'كل المواد' ? 'كل المواد' : `لحد ${p.maxSubjects} مواد`}) في SSP.${dur}${who(w, true)}`
+      ? `مرحباً، عايز كود تجربة مجانية ${TRIAL_DAYS} يوم لباقة ${p.nameAr} (${limitLabel(p.maxSubjects, true) === 'كل المواد' ? 'كل المواد' : `لحد ${p.maxSubjects} مواد`}) في SSP.${dur}${who(w, true)}`
       : `مرحباً، عايز أشترك في باقة ${p.nameAr} (${isUnlimited(p.maxSubjects) ? 'كل المواد' : `لحد ${p.maxSubjects} مواد`}) في SSP.${dur}${who(w, true)}`
     : kind === 'trial'
     ? `Hello, I would like a ${TRIAL_DAYS}-day free trial code for the ${p.nameEn} plan (${isUnlimited(p.maxSubjects) ? 'all subjects' : `up to ${p.maxSubjects} subjects`}) in SSP.${dur}${who(w, false)}`
