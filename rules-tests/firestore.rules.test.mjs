@@ -483,7 +483,7 @@ test('مفيش حد غير السوبر أدمن بيمسح مستند ولي أ
   await assertFails(deleteDoc(doc(as('elite1'), 'parentInvites/CODE1')));
 });
 
-// ---- تجربة ٣ أيام: تاريخ الانتهاء لازم يتقيّد ----
+// ---- تجربة أسبوعين (١٤ يوم): تاريخ الانتهاء لازم يتقيّد ----
 // نفس shape التجربة اللي التطبيق بيكتبه بالظبط (src/App.tsx):
 // كود ثابت TRIAL، صفر شهور، وTRIAL_DAYS أيام.
 const trial = (uid, expiresInMs, extra = {}) => ({
@@ -491,14 +491,14 @@ const trial = (uid, expiresInMs, extra = {}) => ({
   status: 'Active', subscriptionPlan: 'Elite',
   subscriptionExpiryDate: new Date(Date.now() + expiresInMs).toISOString(),
   activationHistory: [{
-    code: 'TRIAL', plan: 'Elite', durationMonths: 0, durationDays: 3,
+    code: 'TRIAL', plan: 'Elite', durationMonths: 0, durationDays: 14,
     isTrial: true, status: 'Active'
   }],
   trialStartedAt: serverTimestamp(), registrationDate: '2026-01-01', ...extra
 });
 
-test('trial signup with a 3-day expiry is allowed', async () => {
-  await assertSucceeds(setDoc(doc(as('t1'), 'students/t1'), trial('t1', 3 * 86400000)));
+test('trial signup with a 14-day expiry is allowed', async () => {
+  await assertSucceeds(setDoc(doc(as('t1'), 'students/t1'), trial('t1', 14 * 86400000)));
 });
 
 test('trial signup cannot set a far-future expiry (free forever)', async () => {
@@ -509,20 +509,20 @@ test('trial signup cannot set a far-future expiry (free forever)', async () => {
 
 test('سجل التجربة ما ينفعش يتزوّر (الاستحقاق لازم يبقى من السيرفر)', async () => {
   // كود مزوّر
-  await assertFails(setDoc(doc(as('t3'), 'students/t3'), trial('t3', 3 * 86400000, {
-    activationHistory: [{ code: 'CODE_PRO_1M', plan: 'Elite', durationMonths: 0, durationDays: 3, isTrial: true, status: 'Active' }]
+  await assertFails(setDoc(doc(as('t3'), 'students/t3'), trial('t3', 14 * 86400000, {
+    activationHistory: [{ code: 'CODE_PRO_1M', plan: 'Elite', durationMonths: 0, durationDays: 14, isTrial: true, status: 'Active' }]
   })));
   // مدّة أطول من المدّة الحقيقية
-  await assertFails(setDoc(doc(as('t3'), 'students/t3'), trial('t3', 3 * 86400000, {
+  await assertFails(setDoc(doc(as('t3'), 'students/t3'), trial('t3', 14 * 86400000, {
     activationHistory: [{ code: 'TRIAL', plan: 'Elite', durationMonths: 0, durationDays: 999, isTrial: true, status: 'Active' }]
   })));
   // باقة مختلفة عن الباقة الفعلية
-  await assertFails(setDoc(doc(as('t3'), 'students/t3'), trial('t3', 3 * 86400000, {
-    activationHistory: [{ code: 'TRIAL', plan: 'Pro', durationMonths: 0, durationDays: 3, isTrial: true, status: 'Active' }]
+  await assertFails(setDoc(doc(as('t3'), 'students/t3'), trial('t3', 14 * 86400000, {
+    activationHistory: [{ code: 'TRIAL', plan: 'Pro', durationMonths: 0, durationDays: 14, isTrial: true, status: 'Active' }]
   })));
   // شهر مدفوع جوّه سجل التجربة
-  await assertFails(setDoc(doc(as('t3'), 'students/t3'), trial('t3', 3 * 86400000, {
-    activationHistory: [{ code: 'TRIAL', plan: 'Elite', durationMonths: 12, durationDays: 3, isTrial: true, status: 'Active' }]
+  await assertFails(setDoc(doc(as('t3'), 'students/t3'), trial('t3', 14 * 86400000, {
+    activationHistory: [{ code: 'TRIAL', plan: 'Elite', durationMonths: 12, durationDays: 14, isTrial: true, status: 'Active' }]
   })));
 });
 

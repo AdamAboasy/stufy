@@ -24,7 +24,7 @@ const as = (uid) => env.authenticatedContext(uid, { email: `${uid}@x.com` }).fir
 /** نفس الحقول اللي الفورم بيكتبها، حرف بحرف */
 const signupPayload = (uid, plan) => {
   const nowIso = new Date().toISOString();
-  const trialEndIso = new Date(Date.now() + 3 * 24 * 3600 * 1000).toISOString();
+  const trialEndIso = new Date(Date.now() + 14 * 24 * 3600 * 1000).toISOString();
   return {
     id: uid,
     studentId: 'SSP-2026-0001',
@@ -53,7 +53,7 @@ const signupPayload = (uid, plan) => {
     subscriptionExpiryDate: trialEndIso,
     lastActivity: nowIso,
     overallProgress: 0,
-    notes: 'Registered with a 3-day trial on the chosen plan',
+    notes: 'Registered with a 14-day trial on the chosen plan',
     registeredDevices: [{ id: 'dev-1', name: 'Chrome', platform: 'web', lastSeen: nowIso }],
     uploadedPdfs: [],
     subjects: [],
@@ -67,7 +67,7 @@ const signupPayload = (uid, plan) => {
       averageDailyMinutes: 0, subjectMastery: [], weeklyActivity: []
     },
     activationHistory: [{
-      id: `trial-${Date.now()}`, code: 'TRIAL', plan, durationMonths: 0, durationDays: 3,
+      id: `trial-${Date.now()}`, code: 'TRIAL', plan, durationMonths: 0, durationDays: 14,
       isTrial: true, activatedAt: nowIso, expiresAt: trialEndIso, status: 'Active',
       paymentReference: 'TRIAL', paymentMethod: 'Free Trial'
     }],
