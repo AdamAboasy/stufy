@@ -8,6 +8,7 @@ import { RELIGIOUS_EDUCATION_SUBJECT } from './academicPath.ts';
 import type { CurriculumChapter, CurriculumSubject } from './curriculum.ts';
 import { estimateLessons } from './curriculum.ts';
 import { MINISTRY_TERM1, type MinistryBookData } from './ministry/term1-2026-27.ts';
+import { isNonLessonTitle, nonLessonRowIndices } from './ministry/nonLessons.ts';
 
 type Variant = 'ar' | 'en' | 'fr' | 'any';
 
@@ -32,18 +33,30 @@ const variantsFor = (ministryId: string, path: Partial<AcademicPath>): Variant[]
   return path.languageTrack === 'languages' ? ['en', 'fr', 'ar'] : ['ar', 'any'];
 };
 
+/**
+ * مفتاح الكتاب في فهرس الوزارة + الكتاب نفسه. المفتاح بيتنقل مع الكتاب لأن
+ * سجل «الدروس اللي مش دروس» (ministry/nonLessons) مفتاحه هو نفسه.
+ */
+export const findMinistryBookEntry = (
+  system: 'g' | 'b',
+  stageId: string,
+  ministryId: string,
+  path: Partial<AcademicPath>
+): { key: string; book: MinistryBookData } | undefined => {
+  for (const v of variantsFor(ministryId, path)) {
+    const key = `${system}|${stageId}|${ministryId}|${v}`;
+    const hit = MINISTRY_TERM1[key];
+    if (hit) return { key, book: hit };
+  }
+  return undefined;
+};
+
 export const findMinistryBook = (
   system: 'g' | 'b',
   stageId: string,
   ministryId: string,
   path: Partial<AcademicPath>
-): MinistryBookData | undefined => {
-  for (const v of variantsFor(ministryId, path)) {
-    const hit = MINISTRY_TERM1[`${system}|${stageId}|${ministryId}|${v}`];
-    if (hit) return hit;
-  }
-  return undefined;
-};
+): MinistryBookData | undefined => findMinistryBookEntry(system, stageId, ministryId, path)?.book;
 
 /** id المادة في التطبيق → id الكتاب في ملف الوزارة (حسب المرحلة والمسار) */
 export const ministryIdFor = (
@@ -71,25 +84,92 @@ export const ministryIdFor = (
   return direct.has(base) ? base : null;
 };
 
-const chapterFrom = (subjectId: string, stageId: string, c: MinistryBookData['chapters'][number], index: number): CurriculumChapter => {
-  const lessonList = c.l.map(([title, page, pageTo]) => ({ title, ...(page ? { page } : {}), ...(pageTo && page && pageTo > page ? { pageTo } : {}) }));
-  const estimated = lessonList.length === 0;
+/**
+ * باب واحد من فهرس الكتاب → باب في المنهج.
+ *
+ * الصفوف المسجّلة «مش درس» (فهرس، صفحة أهداف، جدول متابعة، نموذج إجابة، فاصل
+ * وحدة، مراجع) بتتشال من قايمة دروس الباب ومن عدده — عشان الخطة والواجهة
+ * يعدّوا الدروس الحقيقية بس. الصفوف نفسها بتفضل في فهرس الوزارة وفي البنوك
+ * وعداداتها؛ ده فلتر عرض وتخطيط، مش حذف بيانات.
+ *
+ * `rowOffset` = ترتيب أول صف في الباب وسط صفوف الكتاب كلها، لأن السجل بيسجّل
+ * الصفوف بالترتيب المسطّح (أبواب الكتاب ورا بعض).
+ */
+const chapterFrom = (
+  subjectId: string,
+  stageId: string,
+  c: MinistryBookData['chapters'][number],
+  index: number,
+  dropRows: ReadonlySet<number>,
+  rowOffset: number,
+  droppedByTitle: boolean,
+  bookTitles: { ar: string; en: string },
+  bookKey?: string
+): { chapter: CurriculumChapter; rows: number } => {
+  const lessonList = c.l
+    .map(([title, page, pageTo], row) => ({ row, title, page, pageTo }))
+    .filter(entry => !dropRows.has(rowOffset + entry.row))
+    .map(({ title, page, pageTo }) => ({ title, ...(page ? { page } : {}), ...(pageTo && page && pageTo > page ? { pageTo } : {}) }));
+  // باب مافيهوش صفوف خالص: الفهرس بيعرض وحدات بس، فالعدد تقديري — إلا لو
+  // العنوان نفسه مسجّل إنه مش درس، ساعتها الباب بيتشال قبل ما نوصل هنا.
+  const estimated = c.l.length === 0 && !droppedByTitle;
+  // باب عنوانه هو نفسه عنوان صف مسجّل «مش درس» (زي «الأهداف العامة للكتاب»)
+  // بيفضل فيه دروس حقيقية، فبياخد اسم الكتاب بدل عنوان الصفحة اللي اتشالت —
+  // وإلا صفحة الأهداف تفضل ظاهرة كعنوان الباب فوق كل درس.
+  const retitle = c.l.length > 0 && isNonLessonTitle(bookKey, c.t);
   return {
-    id: `${stageId}-${subjectId}-m${index + 1}`,
-    titleAr: c.t,
-    titleEn: c.t,
-    lessons: estimated ? estimateLessons(subjectId, c.t) : lessonList.length,
-    lessonsEstimated: estimated || undefined,
-    lessonList: estimated ? undefined : lessonList
+    chapter: {
+      id: `${stageId}-${subjectId}-m${index + 1}`,
+      titleAr: retitle ? bookTitles.ar : c.t,
+      titleEn: retitle ? bookTitles.en : c.t,
+      lessons: estimated ? estimateLessons(subjectId, c.t) : lessonList.length,
+      lessonsEstimated: estimated || undefined,
+      lessonList: estimated ? undefined : lessonList
+    },
+    rows: c.l.length
   };
 };
 
-export const subjectFromBook = (base: CurriculumSubject, stageId: string, book: MinistryBookData): CurriculumSubject => ({
-  ...base,
-  verified: true,
-  bookSource: book.src,
-  chapters: book.chapters.map((c, i) => chapterFrom(base.id, stageId, c, i))
-});
+export const subjectFromBook = (
+  base: CurriculumSubject,
+  stageId: string,
+  book: MinistryBookData,
+  bookKey?: string
+): CurriculumSubject => {
+  const dropRows = nonLessonRowIndices(bookKey);
+  const noRows = new Set<number>();
+  const build = (dropNonLessons: boolean): CurriculumChapter[] => {
+    let rowOffset = 0;
+    const chapters: CurriculumChapter[] = [];
+    book.chapters.forEach((c, i) => {
+      // الكتب اللي فهرسها جاي أبواب من غير صفوف: الصف المسجّل «مش درس» بيظهر
+      // كباب بعنوانه، فبيتشال بالعنوان
+      const droppedByTitle = dropNonLessons && c.l.length === 0 && isNonLessonTitle(bookKey, c.t);
+      const { chapter, rows } = chapterFrom(
+        base.id,
+        stageId,
+        c,
+        i,
+        dropNonLessons ? dropRows : noRows,
+        rowOffset,
+        droppedByTitle,
+        { ar: base.nameAr, en: base.name },
+        bookKey
+      );
+      rowOffset += rows;
+      if (droppedByTitle) return;
+      // باب كل صفوفه مسجّلة «مش درس» مالوش لازمة في قايمة الطالب
+      if (dropNonLessons && rows > 0 && chapter.lessons === 0) return;
+      chapters.push(chapter);
+    });
+    return chapters;
+  };
+  const filtered = build(true);
+  // كتاب كل صفوفه مسجّلة «مش درس» (زي كتب البكالوريا اللي فهرسها فاضي): مينفعش
+  // المادة تختفي من الخطة، فبنرجع لصفوف الكتاب زي ما هي بدل ما نسيبها من غير أبواب.
+  const chapters = filtered.length > 0 || book.chapters.length === 0 ? filtered : build(false);
+  return { ...base, verified: true, bookSource: book.src, chapters };
+};
 
 /** لو فيه كتاب للوزارة للمادة دي بنستبدل أبوابها بفهرس الكتاب الحقيقي */
 export const applyMinistry = (
@@ -101,18 +181,19 @@ export const applyMinistry = (
   if (!id) return subject;
   // البكالوريا مالهاش رجوع لكتب «عام»: منهجها مختلف، ولو مفيش كتاب بكالوريا
   // للمرحلة دي بنسيب الأبواب تقديرية ومعلّمة للطالب بدل ما ندّيله منهج مش منه.
-  const book = findMinistryBook(path.system === 'baccalaureate' ? 'b' : 'g', stageId, id, path);
-  return book ? subjectFromBook(subject, stageId, book) : subject;
+  const entry = findMinistryBookEntry(path.system === 'baccalaureate' ? 'b' : 'g', stageId, id, path);
+  return entry ? subjectFromBook(subject, stageId, entry.book, entry.key) : subject;
 };
 
 /** العلوم المتكاملة (أولى ثانوي): بتحل محل فيزياء/كيمياء/أحياء */
 export const integratedScience = (stageId: string, path: Partial<AcademicPath>): CurriculumSubject | null => {
-  const book = findMinistryBook('g', stageId, 'integrated-science', path);
-  if (!book) return null;
+  const entry = findMinistryBookEntry('g', stageId, 'integrated-science', path);
+  if (!entry) return null;
   return subjectFromBook(
     { id: 'integrated-science', name: 'Integrated Science', nameAr: 'العلوم المتكاملة', minutesPerLesson: 45, chapters: [] },
     stageId,
-    book
+    entry.book,
+    entry.key
   );
 };
 
@@ -121,9 +202,13 @@ export const secondLanguageBook = (
   stageId: string,
   code: string,
   path: Partial<AcademicPath>
-): MinistryBookData | undefined =>
-  (path.system === 'baccalaureate' ? MINISTRY_TERM1[`b|${stageId}|second-${code}|any`] : undefined) ||
-  MINISTRY_TERM1[`g|${stageId}|second-${code}|any`];
+): { key: string; book: MinistryBookData } | undefined => {
+  const key =
+    (path.system === 'baccalaureate' && MINISTRY_TERM1[`b|${stageId}|second-${code}|any`]
+      ? `b|${stageId}|second-${code}|any`
+      : null) || (MINISTRY_TERM1[`g|${stageId}|second-${code}|any`] ? `g|${stageId}|second-${code}|any` : null);
+  return key ? { key, book: MINISTRY_TERM1[key] } : undefined;
+};
 
 /** مواد الأزهر (كتب الوزارة/الأزهر) — الاسم بالعربي والإنجليزي */
 export const AZHAR_SUBJECT_NAMES: Record<string, { ar: string; en: string }> = {
@@ -164,8 +249,9 @@ export const applyAzhar = (subjects: CurriculumSubject[], stageId: string, path:
   let out = subjects.slice();
   const hasArabicSciences = ids.some(i => ['balagha', 'nahw', 'sarf', 'mutalaa', 'tarikh-adab'].includes(i));
   const make = (id: string, bookId: string, nameAr: string, name: string): CurriculumSubject | null => {
-    const book = MINISTRY_TERM1[`${prefix}${bookId}|any`];
-    return book ? subjectFromBook({ id, name, nameAr, minutesPerLesson: 45, chapters: [] }, stageId, book) : null;
+    const key = `${prefix}${bookId}|any`;
+    const book = MINISTRY_TERM1[key];
+    return book ? subjectFromBook({ id, name, nameAr, minutesPerLesson: 45, chapters: [] }, stageId, book, key) : null;
   };
   const arabic = ids.includes('arabic') ? make('arabic', 'arabic', 'اللغة العربية', 'Arabic') : null;
   if (arabic) out = out.map(s => (s.id === 'arabic' ? arabic : s));
@@ -218,14 +304,15 @@ export const addExtraSubjects = (
   for (const x of EXTRA_SUBJECTS) {
     if (pickedReligion && (x.id === 'religion-islamic' || x.id === 'religion-christian') && x.id !== pickedReligion) continue;
     if (out.some(s => s.id === x.id)) continue;
-    const book =
-      findMinistryBook(sys, stageId, x.id, path) ||
-      (sys === 'b' ? findMinistryBook('g', stageId, x.id, path) : undefined);
-    if (!book) continue;
+    const entry =
+      findMinistryBookEntry(sys, stageId, x.id, path) ||
+      (sys === 'b' ? findMinistryBookEntry('g', stageId, x.id, path) : undefined);
+    if (!entry) continue;
     const sub = subjectFromBook(
       { id: x.id, name: x.name, nameAr: x.nameAr, minutesPerLesson: x.minutes ?? 40, chapters: [] },
       stageId,
-      book
+      entry.book,
+      entry.key
     );
     out.push(x.optional ? { ...sub, optionalByDefault: true } : sub);
   }
