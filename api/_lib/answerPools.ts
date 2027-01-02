@@ -29,7 +29,12 @@ const MAX_CACHED = 60;
 const cache = new Map<string, { ids: Set<string>; at: number }>();
 
 /** اسم ملف البنك الساكن. الباني بيكتبه من المفتاح: `a|prep-1|arabic|any` → `a_prep-1_arabic_any.json` */
-export const bankFileName = (bookKey: string): string => `${String(bookKey || '').replace(/\|/g, '_')}.json`;
+export const bankFileName = (bookKey: string): string =>
+  // كل حاجة مش من [حروف/أرقام/شرطة/نقطة/شرطة سفلية] بتتحوّل لـ«_»:
+  // كده اسم الملف ما يقدرش يطلع من مجلد `data/questions/` أبدًا،
+  // حتى لو المفتاح وصل من مصدر مش متوقّع. (المفتاح بيتأكد منه في
+  // `isValidBookKey` قبل كده، بس ده خط دفاع تاني.)
+  `${String(bookKey || '').replace(/[^A-Za-z0-9._-]/g, '_')}.json`;
 
 /** إعدادات الكاش (للاختبارات) */
 export const clearAnswerPoolCache = (): void => {
@@ -38,9 +43,17 @@ export const clearAnswerPoolCache = (): void => {
 
 /**
  * عناوين النشر اللي السيرفر بيقرا منها نسخته الساكنة.
- * بالترتيب: عنوان الإنتاج، عنوان النشر، الهوست اللي الطلب جاي عليه.
+ * بالترتيب: عنوان الإنتاج، عنوان النشر، عنوان الموقع في الإعدادات.
+ *
+ * **من غير هدر الطلب (headers):** كان العنوان الثالث بيتبني من
+ * `x-forwarded-host`/`host` — وهما ترويسات بيبعتها العميل. ده كان بيعمل
+ * SSRF: السيرفر بيطلب عنوان بيعثه المهاجم (طلب خاارجي من السيرفر)،
+ * والأخطر إن الرد بيرجّع مجموعة الأسئلة المسموحة — فمهاجم باقة محدودة
+ * يقدر يوسّع المجموعة دي على كل أسئلة البنك ويكسر سقف الباقة.
+ * دلوقتي العناوين من إعدادات السيرفر بس (مصدر موثوق) + رابط الإنتاج
+ * الثابت. لو الإعدادات ناقصة، الطلب بيرجع 503 بدل ما نعمل طلب مش موثوق.
  */
-export const deployBaseUrls = (headers: Record<string, string | string[] | undefined> = {}): string[] => {
+export const deployBaseUrls = (): string[] => {
   const env = process.env;
   const out: string[] = [];
   const push = (value?: string) => {
@@ -49,8 +62,7 @@ export const deployBaseUrls = (headers: Record<string, string | string[] | undef
   };
   push(env.VERCEL_PROJECT_PRODUCTION_URL);
   push(env.VERCEL_URL);
-  const rawHost = headers['x-forwarded-host'] ?? headers.host;
-  push(Array.isArray(rawHost) ? rawHost[0] : rawHost);
+  push(env.SITE_URL);
   push('study-psi-ashen.vercel.app');
   return out;
 };
