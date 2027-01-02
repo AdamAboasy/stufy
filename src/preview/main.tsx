@@ -9,6 +9,9 @@ import { createRoot } from 'react-dom/client';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import '../index.css';
 import { StudentQuestions } from '../components/student/StudentQuestions';
+import { LessonQuiz } from '../components/student/LessonQuiz';
+import statisticsBankJson from '../data/questions/g_sec-3_statistics_ar.json';
+import type { QuestionBank } from '../lib/questions';
 import { PlanScreen } from '../components/student/PlanScreen';
 import { buildCurriculumPlan } from '../lib/curriculumPlanner';
 import { buildPathCurriculum } from '../data/pathCurriculum';
@@ -191,8 +194,55 @@ const Preview: React.FC = () => {
   );
 };
 
+/**
+ * معاينة شاشة الدرس نفسها (خريطة الدرس + طريقة المذاكرة + الأسئلة) من غير
+ * Firestore ولا سيرفر: البنك بيتقرأ من ملفه في الريبو، والإجابات معاه.
+ *
+ *   /preview.html?case=lesson&lesson=0&scroll=0
+ *
+ * `scroll` بيلفّ جوّه نافذة الدرس بعد التحميل، عشان صورة الموبايل تبان من
+ * مكان معيّن (الخريطة فوق، طريقة المذاكرة تحت).
+ */
+const LessonPreview: React.FC = () => {
+  const params = new URLSearchParams(location.search);
+  const lessonIndex = params.get('lesson') || '0';
+  const scroll = Number(params.get('scroll') || '0');
+  const bank = statisticsBankJson as unknown as QuestionBank;
+  const lessonId = `g|sec-3|statistics|ar|${lessonIndex}`;
+  const lessonTitle = bank.lessons?.find(item => item.lessonId === lessonId)?.title ?? lessonId;
+
+  React.useEffect(() => {
+    // تركيز الحوار بيرسم حلقة تركيز على زرار الإقفال؛ المعاينة بتشيلها عشان
+    // الصورة تبان زي الشاشة العادية، وبعدها بتلفّ لمكان معيّن لو اتطلب.
+    const blur = window.setInterval(() => (document.activeElement as HTMLElement | null)?.blur(), 250);
+    const timer = window.setTimeout(() => {
+      const dialog = document.querySelector('[role="dialog"]') as HTMLElement | null;
+      if (dialog && scroll) dialog.scrollTop = scroll;
+    }, 700);
+    const stop = window.setTimeout(() => window.clearInterval(blur), 3000);
+    return () => {
+      window.clearInterval(blur);
+      window.clearTimeout(timer);
+      window.clearTimeout(stop);
+    };
+  }, [scroll]);
+
+  return (
+    <div className="min-h-screen bg-surface p-3">
+      <LessonQuiz
+        isArabic
+        bank={bank}
+        lessonId={lessonId}
+        lessonTitle={lessonTitle}
+        mode="practice"
+        onClose={() => undefined}
+      />
+    </div>
+  );
+};
+
 createRoot(document.getElementById('root') as HTMLElement).render(
   <QueryClientProvider client={client}>
-    <Preview />
+    {caseName === 'lesson' ? <LessonPreview /> : <Preview />}
   </QueryClientProvider>
 );

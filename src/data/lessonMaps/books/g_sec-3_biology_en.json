@@ -1,0 +1,937 @@
+{
+ "bookKey": "g|sec-3|biology|en",
+ "bookTitleAr": "Biology, Third Secondary, Term 1 (English edition)",
+ "lang": "en",
+ "bookIssues": [
+  {
+   "code": "missing-text",
+   "note": "The book has no readable text layer (8322 characters over 184 pages). It was OCR'd with the tessdata_best English model, 184 pages. Prose quality is good; figure labels and numbers are unreliable, so no number in these maps was taken from the OCR."
+  }
+ ],
+ "lessons": [
+  {
+   "lessonId": "g|sec-3|biology|en|0",
+   "index": 0,
+   "mindMap": {
+    "center": "Support holds the body up and movement needs bones, joints and muscles working as levers",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Support in plants",
+      "points": [
+       "Cell walls thicken with cellulose, lignin or suberin to hold the plant up",
+       "Cutin on the epidermis stops water loss, and cork, collenchyma and sclerenchyma strengthen the stem"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "The human skeleton",
+      "points": [
+       "206 bones split into axial (skull, vertebral column, thoracic cage) and appendicular (girdles and limbs)",
+       "The vertebral column carries the body, protects the spinal cord and allows head movement"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Bones and joints",
+      "points": [
+       "A vertebra has a centrum, transverse processes and a neural arch around the spinal cord",
+       "Joints, ligaments and tendons join bone to bone and bone to muscle"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Muscles and movement",
+      "points": [
+       "A muscle has bundles of fibres that shorten when stimulated",
+       "Antagonistic muscles pull on bones across a joint, so one contracts while the other relaxes"
+      ]
+     },
+     {
+      "id": "b5",
+      "title": "Movement in plants",
+      "points": [
+       "Tendrils coil around a support in a pulling movement",
+       "Corms and bulbs are pulled deeper by contractile roots"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b5",
+      "relation": "compares with"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b3",
+      "to": "b4",
+      "relation": "requires"
+     },
+     {
+      "from": "b4",
+      "to": "b2",
+      "relation": "depends on"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 48,
+    "steps": [
+     {
+      "minutes": 8,
+      "branch": "b1",
+      "do": "اقرأ صفحة الدعامة في النبات، واكتب ثلاث مواد تقوّي الجدار الخلوي."
+     },
+     {
+      "minutes": 10,
+      "branch": "b2",
+      "do": "قسّم الهيكل إلى محوري وطرفي، واذكر مكونات كل قسم."
+     },
+     {
+      "minutes": 8,
+      "branch": "b3",
+      "do": "ارسم فقرة واحدة، وسمِّ الجسم المركزي والنواتئ والقوس العصبي."
+     },
+     {
+      "minutes": 10,
+      "branch": "b4",
+      "do": "اشرح كيف يتقلص العضل ويشد العظم، واذكر مثالاً لزوج متضاد."
+     },
+     {
+      "minutes": 6,
+      "branch": "b5",
+      "do": "اكتب مثالين لحركة في النبات: محلاج وقرمة."
+     },
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "حل أسئلة الفصل، وراجع المصطلحات قبل الحل."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "Axial skeleton = skull + vertebral column + thoracic cage; appendicular = girdles + limbs"
+     },
+     {
+      "text": "A muscle shortens by contraction and pulls on a bone across a joint"
+     }
+    ],
+    "practice": [
+     "ارسم فقرة واحدة بالتعليمات، وقارن بين الدعامة في النبات والإنسان"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Saying a muscle pushes a bone",
+      "right": "Muscles only pull, which is why they work in antagonistic pairs"
+     },
+     {
+      "wrong": "Mixing axial and appendicular bones",
+      "right": "Axial is the axis of the body; girdles and limbs are appendicular"
+     }
+    ]
+   },
+   "title": "Chapter One: Support and movement in living organisms",
+   "pages": [
+    5,
+    22
+   ]
+  },
+  {
+   "lessonId": "g|sec-3|biology|en|1",
+   "index": 1,
+   "mindMap": {
+    "center": "Hormones are blood-borne messengers, and the pituitary conducts most glands",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "What a hormone is",
+      "points": [
+       "A chemical made by a ductless gland and carried by blood to a target organ",
+       "It works in micrograms and keeps homeostasis, growth, maturity and metabolism"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Discovery",
+      "points": [
+       "Starling in 1905 showed pancreatic secretion continues after cutting its nerves",
+       "Jensen in 1913 explained phototropism by auxins, made at the coleoptile tip"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Gland types",
+      "points": [
+       "Exocrine glands have ducts, endocrine glands have none, and some glands are mixed",
+       "The pancreas is mixed: digestive juice by duct, insulin and glucagon to blood"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Pituitary gland",
+      "points": [
+       "The master gland under the brain, with adenohypophysis and neurohypophysis",
+       "Growth hormone shortage gives dwarfism, excess gives gigantism, and in adults acromegaly"
+      ]
+     },
+     {
+      "id": "b5",
+      "title": "Thyroid, parathyroid, adrenal",
+      "points": [
+       "Thyroid hormone sets metabolic rate; shortage in childhood gives cretinism",
+       "Parathyroid raises blood calcium and the adrenal cortex and medulla handle salts and stress"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b3",
+      "relation": "explains"
+     },
+     {
+      "from": "b2",
+      "to": "b1",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b3",
+      "to": "b4",
+      "relation": "depends on"
+     },
+     {
+      "from": "b4",
+      "to": "b5",
+      "relation": "leads to"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 52,
+    "steps": [
+     {
+      "minutes": 8,
+      "branch": "b1",
+      "do": "اقرأ تعريف الهرمون، واكتبه في سطر مع شروط الإفراز."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "اكتب تجربة ستارلينج في ثلاث خطوات، ونتيجتها."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "فرّق بين الغدد الصماء والقنوية والمختلطة بمثال لكل نوع."
+     },
+     {
+      "minutes": 10,
+      "branch": "b4",
+      "do": "احفظ هرمونات الفص الأمامي، واذكر مرض النقص والزيادة لكل هرمون."
+     },
+     {
+      "minutes": 10,
+      "branch": "b5",
+      "do": "اعمل جدولاً للغدة والهرمون والأثر عند النقص والزيادة."
+     },
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "حل أسئلة الفصل، ثم قارن بين التنظيم العصبي والهرموني في جدول."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "A hormone is a chemical made by an endocrine gland, carried by blood, acting on a target organ"
+     },
+     {
+      "text": "The pituitary is the master gland: it controls the secretion of most endocrine glands"
+     }
+    ],
+    "practice": [
+     "اعمل جدولاً للغدد وهرموناتها وأمراض النقص والزيادة"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Calling the pituitary an exocrine gland",
+      "right": "It has no duct and pours its hormones straight into the blood"
+     },
+     {
+      "wrong": "Reversing hypo and hyper secretion",
+      "right": "Hypo means too little and gives dwarfism; hyper means too much and gives gigantism"
+     }
+    ]
+   },
+   "title": "Chapter Two: Hormonal Co-ordination in living organisms",
+   "pages": [
+    23,
+    37
+   ]
+  },
+  {
+   "lessonId": "g|sec-3|biology|en|2",
+   "index": 2,
+   "mindMap": {
+    "center": "Reproduction keeps the species alive: asexual copies one parent, sexual mixes two",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Why it matters",
+      "points": [
+       "An organism can live without breeding, but the species cannot",
+       "It depends on all other functions, yet only it prevents extinction"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Asexual reproduction",
+      "points": [
+       "One parent, mitosis, offspring identical to the parent",
+       "Binary fission in Amoeba, budding, spores and vegetative propagation"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Sexual reproduction",
+      "points": [
+       "Two parents, gametes and fertilisation, offspring with new combinations",
+       "In plants it ends with seed and fruit formation after pollination"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Human reproduction",
+      "points": [
+       "Spermatogenesis in the testis and oogenesis in the ovary",
+       "The menstrual cycle is run by hormones, and the embryo implants in the uterus"
+      ]
+     },
+     {
+      "id": "b5",
+      "title": "Applied side",
+      "points": [
+       "Contraception, twins, embryo culture and nuclear transfer",
+       "Extra-uterine fertilisation, the test tube baby, helps infertile couples"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "explains"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "compares with"
+     },
+     {
+      "from": "b3",
+      "to": "b4",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b4",
+      "to": "b5",
+      "relation": "leads to"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 56,
+    "steps": [
+     {
+      "minutes": 8,
+      "branch": "b1",
+      "do": "اقرأ مقدمة الفصل، واكتب لماذا التكاثر أقل أهمية للفرد وأهم للنوع."
+     },
+     {
+      "minutes": 10,
+      "branch": "b2",
+      "do": "اكتب أربع طرق للتكاثر اللاجنسي، ومثالاً لكل طريقة."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "قارن بين التكاثر الجنسي واللاجنسي في جدول من ثلاثة صفوف."
+     },
+     {
+      "minutes": 12,
+      "branch": "b4",
+      "do": "رتّب مراحل تكوين الحيوان المنوي والبويضة، ثم دورة الطمث بالهرمونات."
+     },
+     {
+      "minutes": 10,
+      "branch": "b5",
+      "do": "اكتب تعريف الإخصاب الخارجي والاستنساخ، وفرّق بينهما في سطرين."
+     },
+     {
+      "minutes": 6,
+      "branch": "b2",
+      "do": "حل أسئلة الفصل، وابدأ بأسئلة المقارنة."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "Asexual reproduction uses mitosis and gives identical offspring; sexual uses gametes and gives variation"
+     },
+     {
+      "text": "Reproduction assures continuity of the species, not the life of the individual"
+     }
+    ],
+    "practice": [
+     "اعمل جدول مقارنة بين التكاثر الجنسي واللاجنسي، واذكر أربع طرائق لاجنسية"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Saying asexual offspring vary",
+      "right": "Asexual reproduction by mitosis gives identical offspring unless mutation occurs"
+     },
+     {
+      "wrong": "Mixing the menstrual cycle hormones",
+      "right": "Oestrogen and progesterone rise and fall in a set order, and the drop triggers menstruation"
+     }
+    ]
+   },
+   "title": "Chapter Three: Reproduction in living organisms",
+   "pages": [
+    38,
+    81
+   ]
+  },
+  {
+   "lessonId": "g|sec-3|biology|en|3",
+   "index": 3,
+   "mindMap": {
+    "center": "Immunity is the body's defence: plants build barriers, humans add antibodies",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "What immunity is",
+      "points": [
+       "The ability of the body to resist pathogens",
+       "Innate immunity works first and acquired immunity builds on it"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Plant structural defence",
+      "points": [
+       "Cutin, hairs and thorns on the epidermis keep pathogens out",
+       "A thickened cell wall of cellulose and lignin resists penetration"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Plant induced defence",
+      "points": [
+       "Cork re-forms when the stem is cut or torn",
+       "Tyloses block xylem vessels so invaders cannot spread"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Human immune organs",
+      "points": [
+       "Lymphatic organs: thymus, spleen, lymph nodes and bone marrow",
+       "Lymphocytes are the cells that recognise and answer the pathogen"
+      ]
+     },
+     {
+      "id": "b5",
+      "title": "Antibodies and acquired immunity",
+      "points": [
+       "An antibody is a protein that binds a specific antigen",
+       "The first exposure builds memory, so the second answer is faster and stronger"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "explains"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b1",
+      "to": "b4",
+      "relation": "requires"
+     },
+     {
+      "from": "b4",
+      "to": "b5",
+      "relation": "produces"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 52,
+    "steps": [
+     {
+      "minutes": 8,
+      "branch": "b1",
+      "do": "اقرأ تعريف المناعة، وفرّق بين المناعة الطبيعية والمكتسبة."
+     },
+     {
+      "minutes": 10,
+      "branch": "b2",
+      "do": "اكتب ثلاث وسائل دفاع تركيبية موجودة أصلاً في النبات."
+     },
+     {
+      "minutes": 8,
+      "branch": "b3",
+      "do": "اشرح تكوين الفلين والتيلوزات، ووقت كل منهما."
+     },
+     {
+      "minutes": 10,
+      "branch": "b4",
+      "do": "اذكر أعضاء المناعة في الإنسان ووظيفة كل عضو في سطر."
+     },
+     {
+      "minutes": 10,
+      "branch": "b5",
+      "do": "اشرح كيف يعمل الجسم المناعي عند التطعيم، من أول تعرض لتاني تعرض."
+     },
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "حل أسئلة الفصل، وراجع الفرق بين الاستجابة الأولى والثانية."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "Immunity = the body's ability to resist pathogens through the immune system"
+     },
+     {
+      "text": "An antibody is a protein that binds a specific antigen and marks it for destruction"
+     }
+    ],
+    "practice": [
+     "اعمل جدولاً لأعضاء المناعة ووظائفها، واشرح الاستجابة الأولى والثانية"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Mixing innate and acquired immunity",
+      "right": "Innate is present from birth and non-specific; acquired is built after exposure and specific"
+     },
+     {
+      "wrong": "Thinking plant defence is only chemical",
+      "right": "The chapter separates structural defence from biochemical defence"
+     }
+    ]
+   },
+   "title": "Chapter Four: Immunity in living organisms",
+   "pages": [
+    82,
+    110
+   ]
+  },
+  {
+   "lessonId": "g|sec-3|biology|en|4",
+   "index": 4,
+   "mindMap": {
+    "center": "DNA is the genetic material: proved by transformation, explained by the double helix",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Finding the genetic material",
+      "points": [
+       "Chromosomes hold DNA and protein, and proteins first seemed the likely carrier",
+       "Griffith 1928 saw bacterial transformation, and Avery showed the transforming substance is DNA"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Structure of DNA",
+      "points": [
+       "A nucleotide is a sugar, a nitrogenous base and a phosphate",
+       "Two complementary strands twist into a double helix held by hydrogen bonds"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Replication",
+      "points": [
+       "The strands separate and each one templates a new strand",
+       "The result is two identical molecules, so each daughter cell keeps the full set"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Prokaryote and eukaryote DNA",
+      "points": [
+       "Prokaryote DNA is circular and free in the cytoplasm",
+       "Eukaryote DNA is linear, wrapped on histones and packed into chromosomes"
+      ]
+     },
+     {
+      "id": "b5",
+      "title": "Genome and mutation",
+      "points": [
+       "The genome is the whole set of genetic information of an organism",
+       "A mutation is a change in the base sequence, caused by radiation or chemicals"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "leads to"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "requires"
+     },
+     {
+      "from": "b3",
+      "to": "b4",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b4",
+      "to": "b5",
+      "relation": "compares with"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 52,
+    "steps": [
+     {
+      "minutes": 10,
+      "branch": "b1",
+      "do": "اكتب تجربة جريفيث في أربع خطوات، واستنتاج أفري بعدها."
+     },
+     {
+      "minutes": 10,
+      "branch": "b2",
+      "do": "ارسم تركيب النيوكليوتيدة، وسمِّ السكر والقاعدة والفوسفات."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "اشرح خطوات التضاعف، واذكر إنزيمات كل خطوة."
+     },
+     {
+      "minutes": 8,
+      "branch": "b4",
+      "do": "قارن بين DNA في الخلية البدائية والراكزة في ثلاث نقاط."
+     },
+     {
+      "minutes": 8,
+      "branch": "b5",
+      "do": "اكتب تعريف الطفرة، واذكر ثلاثة أسباب لها."
+     },
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "حل أسئلة الفصل، وابدأ بسؤال التجارب."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "A nucleotide = sugar + nitrogenous base + phosphate group"
+     },
+     {
+      "text": "Transformation proved that DNA, not protein, carries genetic information"
+     }
+    ],
+    "practice": [
+     "اشرح تجربة جريفيث، وارسم تركيب النيوكليوتيدة"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Saying protein carries the genetic information",
+      "right": "Avery showed the transforming substance is DNA"
+     },
+     {
+      "wrong": "Saying replication is conservative",
+      "right": "Each strand templates a new one, so each new molecule keeps one old strand"
+     }
+    ]
+   },
+   "title": "Chapter Five: Nucleic acid DNA",
+   "pages": [
+    111,
+    130
+   ]
+  },
+  {
+   "lessonId": "g|sec-3|biology|en|5",
+   "index": 5,
+   "mindMap": {
+    "center": "From gene to protein: RNA reads the code and ribosomes build the chain",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Kinds of protein",
+      "points": [
+       "Structural proteins build: actin, myosin, collagen, keratin",
+       "Regulatory proteins run the body: enzymes, antibodies and hormones"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Building a protein",
+      "points": [
+       "Twenty amino acids join by peptide bonds in a dehydration reaction",
+       "The order and number of amino acids decide which protein is made"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "RNA and its kinds",
+      "points": [
+       "RNA has ribose and uracil instead of thymine, and is usually single stranded",
+       "Messenger, transfer and ribosomal RNA each take one step of the job"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "The genetic code and synthesis",
+      "points": [
+       "A codon of three bases codes for one amino acid",
+       "Transcription copies the gene, then translation at the ribosome links the amino acids"
+      ]
+     },
+     {
+      "id": "b5",
+      "title": "Modern uses",
+      "points": [
+       "The human genome is mapped and used to design drugs",
+       "Genetic engineering moves a gene from one organism to another"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "explains"
+     },
+     {
+      "from": "b3",
+      "to": "b4",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b2",
+      "to": "b4",
+      "relation": "depends on"
+     },
+     {
+      "from": "b4",
+      "to": "b5",
+      "relation": "leads to"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 54,
+    "steps": [
+     {
+      "minutes": 8,
+      "branch": "b1",
+      "do": "اقرأ أنواع البروتين، واذكر مثالين لكل نوع."
+     },
+     {
+      "minutes": 10,
+      "branch": "b2",
+      "do": "اشرح كيف يرتبط حمضان أمينيان، وسمِّ الرابطة."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "قارن بين أنواع RNA الثلاثة في جدول من حيث الوظيفة."
+     },
+     {
+      "minutes": 12,
+      "branch": "b4",
+      "do": "اشرح النسخ ثم الترجمة، وحدد أين يحدث كل منهما."
+     },
+     {
+      "minutes": 8,
+      "branch": "b5",
+      "do": "اكتب فائدتين للجينوم البشري في صناعة الدواء."
+     },
+     {
+      "minutes": 6,
+      "branch": "b3",
+      "do": "حل أسئلة الفصل، وراجع الشفرة الوراثية قبل الحل."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "A codon of three bases codes for one amino acid"
+     },
+     {
+      "text": "Transcription copies DNA into mRNA; translation builds the protein at the ribosome"
+     }
+    ],
+    "practice": [
+     "اشرح النسخ والترجمة بالترتيب، وقارن بين أنواع RNA الثلاثة"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Putting transcription at the ribosome",
+      "right": "Transcription happens in the nucleus; translation happens at the ribosome"
+     },
+     {
+      "wrong": "Saying RNA has thymine",
+      "right": "RNA has uracil in place of thymine and ribose in place of deoxyribose"
+     }
+    ]
+   },
+   "title": "Chapter Six: Nucleic acids and protein synthesis",
+   "pages": [
+    131,
+    152
+   ]
+  },
+  {
+   "lessonId": "g|sec-3|biology|en|6",
+   "index": 6,
+   "mindMap": {
+    "center": "Earth science reads the planet: structures in the crust, minerals, and the rock cycle",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Geology and its branches",
+      "points": [
+       "Geology studies the Earth, its components, movements and wealth",
+       "Branches: physical geology, mineralogy, hydrogeology, structural geology, stratigraphy, palaeontology"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Geological structures",
+      "points": [
+       "Folds, faults and joints are the main structures in the crust",
+       "An unconformity is a gap in the record where deposition stopped and erosion cut in"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Minerals",
+      "points": [
+       "A mineral has a fixed chemical composition and a crystal system",
+       "It is identified by optical properties and by hardness, cleavage and streak"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "The rock cycle",
+      "points": [
+       "Igneous rock forms from cooling magma or lava",
+       "Sedimentary forms from deposited fragments and metamorphic forms under heat and pressure"
+      ]
+     },
+     {
+      "id": "b5",
+      "title": "Igneous detail",
+      "points": [
+       "Plutonic rock cools slowly underground and is coarse grained",
+       "Volcanic rock cools fast at the surface and is fine grained"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b2",
+      "to": "b4",
+      "relation": "depends on"
+     },
+     {
+      "from": "b3",
+      "to": "b4",
+      "relation": "explains"
+     },
+     {
+      "from": "b4",
+      "to": "b5",
+      "relation": "leads to"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 52,
+    "steps": [
+     {
+      "minutes": 8,
+      "branch": "b1",
+      "do": "اقرأ تعريف الجيولوجيا، واكتب أربعة فروع وموضوع كل فرع."
+     },
+     {
+      "minutes": 10,
+      "branch": "b2",
+      "do": "ارسم طية وصدعاً، واكتب الفرق بينهما في سطرين."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "احفظ خواص المعدن التي تُميزه، وطبقها على معدن واحد."
+     },
+     {
+      "minutes": 10,
+      "branch": "b4",
+      "do": "ارسم دورة الصخور، وحدد اتجاه كل تحول على الرسم."
+     },
+     {
+      "minutes": 8,
+      "branch": "b5",
+      "do": "قارن بين الصخور الجوفية والبركانية في ثلاث نقاط."
+     },
+     {
+      "minutes": 6,
+      "branch": "b2",
+      "do": "حل أسئلة الفصل، وابدأ بأسئلة التراكيب الجيولوجية."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "Geology is the science of the Earth: its components, movements, history and wealth"
+     },
+     {
+      "text": "Igneous rock cools from magma or lava; sedimentary from deposits; metamorphic under heat and pressure"
+     }
+    ],
+    "practice": [
+     "ارسم دورة الصخور، وقارن بين الصخور الجوفية والبركانية"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Mixing joints with faults",
+      "right": "A joint is a crack with no movement; a fault is a crack where the two sides moved"
+     },
+     {
+      "wrong": "Calling all igneous rock volcanic",
+      "right": "Plutonic rock cools underground and is coarse; volcanic cools at the surface and is fine"
+     }
+    ]
+   },
+   "title": "Chapter Seven: Earth science",
+   "pages": [
+    153,
+    184
+   ]
+  }
+ ]
+}

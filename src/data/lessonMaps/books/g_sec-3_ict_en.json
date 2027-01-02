@@ -1,0 +1,1004 @@
+{
+ "bookKey": "g|sec-3|ict|en",
+ "bookTitleAr": "Information and Communication Technology, Third Secondary, Term 1 (English edition)",
+ "lang": "en",
+ "bookIssues": [
+  {
+   "code": "page-range",
+   "lessonId": "g|sec-3|ict|en|9",
+   "note": "The ministry index gives the tenth subject one page (82-82) while the subject continues to the end of the unit (about printed page 87). The map was written from the subject's own text on pages 82-87. The index was not edited."
+  },
+  {
+   "code": "missing-text",
+   "note": "The book's printed page = PDF page minus one; the pipeline's automatic offset picked 0 and sliced every lesson one page late, so each window opened on the previous subject's last page. Re-extracted with CURRICULUM_OFFSET=1 after checking a printed folio against the PDF page. No manifest change."
+  }
+ ],
+ "lessons": [
+  {
+   "lessonId": "g|sec-3|ict|en|0",
+   "index": 0,
+   "title": "First subject: The logic AND gate",
+   "pages": [
+    10,
+    18
+   ],
+   "mindMap": {
+    "center": "AND gate: output is 1 only when every input is 1",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "What the gate is",
+      "points": [
+       "Called the compatibility gate",
+       "Two or more inputs and a single output",
+       "Inputs are binary variables A and B, output is the lamp L"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Electrical model",
+      "points": [
+       "Two switches connected in series",
+       "Opening any switch breaks the circuit, so the lamp goes off",
+       "Lamp lights only when both switches are on"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Truth table",
+      "points": [
+       "Number of rows = 2 to the power of the number of inputs",
+       "Two inputs give four rows",
+       "Boolean form: Y = A . B, written also as Y = AB"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "explains"
+     },
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "explains"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 30,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "اكتب تعريف بوابة AND، واذكر عدد المداخل والمخارج."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "ارسم الدايرة بمفتاحين على التوالي، وحدد إمتى اللمبة تنور."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "اكتب جدول الاحتمالات الأربع، وتحقق من الصيغة Y = A . B."
+     },
+     {
+      "minutes": 6,
+      "branch": "b3",
+      "do": "احسب عدد صفوف جدول لثلاثة مداخل، وحل أسئلة الدرس."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "AND: المخرج 1 بس لما كل المداخل 1"
+     },
+     {
+      "text": "عدد صفوف جدول الاحتمالات = 2 أس عدد المداخل"
+     }
+    ],
+    "practice": [
+     "ارسم جدول احتمالات بوابة AND من غير الكتاب، وقارن"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "بيفتكر إن المخرج 1 لو مدخل واحد بس 1",
+      "right": "AND محتاجة كل المداخل 1 عشان المخرج يبقى 1"
+     },
+     {
+      "wrong": "بيوصل المفتاحين على التوازي",
+      "right": "AND مفتاحين على التوالي، والتوازي هو OR"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|ict|en|1",
+   "index": 1,
+   "title": "Second subject: Producing a project of the logic gate simulation AND by using visual basic.net",
+   "pages": [
+    19,
+    31
+   ],
+   "mindMap": {
+    "center": "Building the AND simulation in Visual Studio: interface, properties, code, run",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Stages of the project",
+      "points": [
+       "Design the user interface in Visual Studio.NET",
+       "Set the properties of the controls",
+       "Write the code, then run and check the result"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Interface",
+      "points": [
+       "Two input switches and one output lamp image",
+       "Labels name every control",
+       "Each control has properties that fit its role"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Code behaviour",
+      "points": [
+       "Clicking a switch changes its state from off to on or back",
+       "The lamp image changes with the state of both switches",
+       "The result must match the AND truth table"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "leads to"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 40,
+    "steps": [
+     {
+      "minutes": 8,
+      "branch": "b1",
+      "do": "اكتب مراحل المشروع بالترتيب من الذاكرة قبل ما تفتح البرنامج."
+     },
+     {
+      "minutes": 10,
+      "branch": "b2",
+      "do": "ارسم الواجهة على ورقة: مفتاحين ولمبة وتسميات."
+     },
+     {
+      "minutes": 14,
+      "branch": "b3",
+      "do": "اقرا الكود سطر سطر، واكتب جنب كل سطر وظيفته."
+     },
+     {
+      "minutes": 8,
+      "branch": "b3",
+      "do": "نفّذ المشروع وجرب الحالات الأربع، وقارنها بجدول AND."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "مراحل المشروع: تصميم الواجهة، ضبط الخصائص، كتابة الكود، التنفيذ والتحقق"
+     },
+     {
+      "text": "النتيجة لازم تطابق جدول احتمالات البوابة"
+     }
+    ],
+    "practice": [
+     "نفّذ المشروع وجرب الحالات الأربع وسجّل الناتج"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "بيبدأ بالكود قبل تصميم الواجهة",
+      "right": "الواجهة والخصائص الأول، وبعدها الكود"
+     },
+     {
+      "wrong": "بيشغّل المشروع من غير ما يقارن الناتج بالجدول",
+      "right": "التحقق معناه مقارنة كل حالة بالجدول"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|ict|en|2",
+   "index": 2,
+   "title": "Third subject: Producing a project of the logic AND gate simulation by using PHP",
+   "pages": [
+    32,
+    39
+   ],
+   "mindMap": {
+    "center": "The same AND simulation on a web page in PHP",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Web page structure",
+      "points": [
+       "Form controls for the two inputs and the result",
+       "Buttons send the state of the switches",
+       "The page runs on the browser, the code runs on the server"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "PHP code",
+      "points": [
+       "Each button click sends its value to the code",
+       "The code tests the two switch states",
+       "The lamp image shown depends on both values"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Same logic, other tool",
+      "points": [
+       "The truth table does not change with the language",
+       "VB.NET and PHP differ in how they read the inputs and show the result"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b3",
+      "to": "b2",
+      "relation": "explains"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 35,
+    "steps": [
+     {
+      "minutes": 8,
+      "branch": "b1",
+      "do": "اكتب عناصر الصفحة اللي بتحتاجها قبل الكود."
+     },
+     {
+      "minutes": 12,
+      "branch": "b2",
+      "do": "اقرا كود PHP سطر سطر، وحدد فين بيتقرا كل مدخل."
+     },
+     {
+      "minutes": 8,
+      "branch": "b3",
+      "do": "قارن نفس الحالة في VB.NET وفي PHP، واكتب الفرق."
+     },
+     {
+      "minutes": 7,
+      "branch": "b2",
+      "do": "جرب الحالات الأربع على الصفحة، وقارن بجدول AND."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "جدول الحقيقة مش بيتغير مع لغة البرمجة"
+     },
+     {
+      "text": "زر الضغط بيبعت حالة المفتاح للكود، والكود بيقرر صورة اللمبة"
+     }
+    ],
+    "practice": [
+     "اكتب حالات الأربع على ورقة، وجربها على صفحة المشروع"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "بيغير منطق البوابة عشان اللغة اتغيرت",
+      "right": "المنطق ثابت، واللغة بتغير طريقة القراءة والعرض بس"
+     },
+     {
+      "wrong": "بيختبر حالة واحدة ويعتبر المشروع صح",
+      "right": "لازم الأربع حالات، وإلا الغلط مش بيبان"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|ict|en|3",
+   "index": 3,
+   "title": "Forth subject: The logic OR gate",
+   "pages": [
+    40,
+    47
+   ],
+   "mindMap": {
+    "center": "OR gate: output is 1 when any input is 1",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "What the gate is",
+      "points": [
+       "Called the selecting gate",
+       "Two or more inputs and one output",
+       "Output is 1 if at least one input is 1"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Electrical model",
+      "points": [
+       "Two switches connected in parallel",
+       "Closing either switch completes the circuit",
+       "Lamp stays off only when both switches are open"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Truth table and formula",
+      "points": [
+       "Four rows for two inputs",
+       "Boolean form: Y = A + B",
+       "The plus here means OR, not addition"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "explains"
+     },
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "explains"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 30,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "اكتب تعريف بوابة OR، واذكر اسمها التاني."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "ارسم مفتاحين على التوازي، وحدد إمتى اللمبة تنور."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "اكتب جدول الاحتمالات، وتأكد من الحالة اللي فيها مدخلين صفر."
+     },
+     {
+      "minutes": 6,
+      "branch": "b3",
+      "do": "قارن جدول OR بجدول AND، وحل أسئلة الدرس."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "OR: المخرج 1 لو أي مدخل 1"
+     },
+     {
+      "text": "صيغة OR: Y = A + B، والزائد هنا معناها أو"
+     }
+    ],
+    "practice": [
+     "قارن جدولي AND و OR جنب بعض، وسجّل الفرق في صف واحد"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "بيوصل مفتاحين OR على التوالي",
+      "right": "OR توازي، والتوالي هو AND"
+     },
+     {
+      "wrong": "بيفتكر إن A + B جمع حسابي",
+      "right": "الزائد في منطق البوابات معناها OR"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|ict|en|4",
+   "index": 4,
+   "title": "Fifth subject: Producing a project of the logic OR gate simulation",
+   "pages": [
+    48,
+    59
+   ],
+   "mindMap": {
+    "center": "Building the OR simulation in VB.NET, same stages as AND",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Stages",
+      "points": [
+       "Design the interface in Visual Studio.NET",
+       "Set properties, then write the code",
+       "Run and verify against the OR truth table"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Interface",
+      "points": [
+       "Two switches and one lamp",
+       "The lamp lights when either switch is on",
+       "Properties decide what the user can change"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Code",
+      "points": [
+       "Each click toggles a switch state",
+       "The lamp image follows the OR result",
+       "The code must handle the case where both switches are off"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "leads to"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 35,
+    "steps": [
+     {
+      "minutes": 8,
+      "branch": "b1",
+      "do": "اكتب مراحل المشروع، وقارنها بمراحل مشروع AND."
+     },
+     {
+      "minutes": 10,
+      "branch": "b2",
+      "do": "ارسم الواجهة وحدد خصائص كل عنصر."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "اقرا الكود وحدد السطر اللي بيقرر صورة اللمبة."
+     },
+     {
+      "minutes": 7,
+      "branch": "b3",
+      "do": "جرب الحالة اللي فيها المفتاحين مقفولين، وحل أسئلة الدرس."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "نفس مراحل مشروع AND بتتكرر مع OR، والمنطق بس هو اللي بيتغير"
+     },
+     {
+      "text": "الحالة الحرجة في OR هي إن المفتاحين مقفولين"
+     }
+    ],
+    "practice": [
+     "جرب الحالات الأربع على مشروع OR وسجّل الناتج"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "بيفترض إن الكود هيتغير كله من AND لـ OR",
+      "right": "الواجهة والمراحل زي ما هي، والشرط المنطقي هو اللي بيتغير"
+     },
+     {
+      "wrong": "بيختبر الحالات اللي فيها مدخل شغال بس",
+      "right": "اختبر الحالة اللي فيها الاتنين مقفولين، هي اللي بتكشف الغلط"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|ict|en|5",
+   "index": 5,
+   "title": "Sixth subject: Producing a project of the logic gate OR simulation by PHP language",
+   "pages": [
+    60,
+    64
+   ],
+   "mindMap": {
+    "center": "The OR simulation on a web page in PHP",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Page and controls",
+      "points": [
+       "Inputs and result shown as form controls",
+       "Buttons carry the switch states",
+       "The result appears as a lamp image"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Code path",
+      "points": [
+       "The click sends the value to the server-side code",
+       "The code applies the OR condition",
+       "The returned page shows the matching lamp image"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Verification",
+      "points": [
+       "Four states must be tested",
+       "The web result must match the VB.NET result",
+       "Same truth table, different tool"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "leads to"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 30,
+    "steps": [
+     {
+      "minutes": 8,
+      "branch": "b1",
+      "do": "اكتب عناصر الصفحة ووظيفة كل عنصر."
+     },
+     {
+      "minutes": 12,
+      "branch": "b2",
+      "do": "اقرا الكود وحدد شرط OR فيه بالظبط."
+     },
+     {
+      "minutes": 6,
+      "branch": "b3",
+      "do": "قارن ناتج الصفحة بناتج مشروع VB.NET في الأربع حالات."
+     },
+     {
+      "minutes": 4,
+      "branch": "b3",
+      "do": "حل أسئلة الدرس، وراجع الغلطات تحت."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "شرط OR في الكود: أي مدخل بقيمة 1 يكفي"
+     },
+     {
+      "text": "التحقق دايما على الأربع حالات، مش على حالة واحدة"
+     }
+    ],
+    "practice": [
+     "اختبر الأربع حالات على الصفحة وقارنها بمشروع VB.NET"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "بيكتب شرط AND بالغلط جوه مشروع OR",
+      "right": "راجع الشرط: OR بيقبل أي مدخل 1، مش الاتنين"
+     },
+     {
+      "wrong": "بيعتبر الناتج صح من غير مقارنة",
+      "right": "قارن بالجدول أو بمشروع تاني شغال"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|ict|en|6",
+   "index": 6,
+   "title": "Sevens subject: The logic NOT gate",
+   "pages": [
+    65,
+    70
+   ],
+   "mindMap": {
+    "center": "NOT gate: one input, and the output is its opposite",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "What the gate is",
+      "points": [
+       "Called the inverter gate",
+       "One input and one output",
+       "It flips the logic value: 1 becomes 0 and 0 becomes 1"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Electrical model",
+      "points": [
+       "A single switch with a lamp that is on when the switch is off",
+       "The circuit inverts the state"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Truth table and formula",
+      "points": [
+       "Two rows only, because there is one input",
+       "Boolean form: Y = A with a bar over A",
+       "The bar means the opposite value"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "explains"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "leads to"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 25,
+    "steps": [
+     {
+      "minutes": 5,
+      "branch": "b1",
+      "do": "اكتب تعريف NOT، واذكر اسمها التاني وعدد مداخلها."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "ارسم الدايرة وحدد إمتى اللمبة تنور."
+     },
+     {
+      "minutes": 8,
+      "branch": "b3",
+      "do": "اكتب جدول الاحتمالات، واشرح معنى الشرطة فوق A."
+     },
+     {
+      "minutes": 4,
+      "branch": "b3",
+      "do": "قارن عدد صفوف جدول NOT بجدول AND، وحل أسئلة الدرس."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "NOT: مدخل واحد، والمخرج عكس المدخل"
+     },
+     {
+      "text": "الشرطة فوق الرمز معناها القيمة المعاكسة"
+     }
+    ],
+    "practice": [
+     "اكتب جدول NOT من الذاكرة، وقارنه بالكتاب"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "بيفتكر إن NOT ليها مدخلين",
+      "right": "NOT مدخل واحد ومخرج واحد"
+     },
+     {
+      "wrong": "بيحسب جدول NOT بأربع صفوف زي AND",
+      "right": "عدد الصفوف 2 أس عدد المداخل، فمدخل واحد يعني صفين"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|ict|en|7",
+   "index": 7,
+   "title": "Eighth subject: Producing a project of the logic NOT gate simulation",
+   "pages": [
+    71,
+    77
+   ],
+   "mindMap": {
+    "center": "The NOT simulation in VB.NET: one switch, inverted lamp",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Stages",
+      "points": [
+       "Design the interface in Visual Studio.NET",
+       "Set properties, write code, run and check"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Interface",
+      "points": [
+       "One switch and one lamp",
+       "The lamp state is the opposite of the switch state",
+       "Labels make the inversion visible to the user"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Code",
+      "points": [
+       "The click toggles the switch value",
+       "The lamp image is set to the inverted value",
+       "Two states only, so testing is quick and complete"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "leads to"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 30,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "اكتب مراحل المشروع وقارنها بمشروع AND."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "ارسم الواجهة، وحدد العلاقة بين حالة المفتاح واللمبة."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "اقرا الكود وحدد السطر اللي بيعكس القيمة."
+     },
+     {
+      "minutes": 6,
+      "branch": "b3",
+      "do": "جرب الحالتين وقارنهم بجدول NOT، وحل أسئلة الدرس."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "NOT مشروع بحالتين بس: مفتاح مفتوح أو مقفول"
+     },
+     {
+      "text": "الكود بيعكس قيمة المدخل قبل ما يعرض اللمبة"
+     }
+    ],
+    "practice": [
+     "جرب الحالتين على المشروع وسجّل الناتج"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "بيخلي اللمبة تنور مع المفتاح بدل ما تعكسه",
+      "right": "NOT بتعكس: مفتاح شغال معناها لمبة مقفولة"
+     },
+     {
+      "wrong": "بيختبر حالة واحدة",
+      "right": "الحالتين سهلين، فاختبرهم كلهم"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|ict|en|8",
+   "index": 8,
+   "title": "Ninth subject: Producing a project of the logic NOT gate simulation by PHP language",
+   "pages": [
+    78,
+    81
+   ],
+   "mindMap": {
+    "center": "The NOT simulation on a web page in PHP",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Page",
+      "points": [
+       "One input control and one result image",
+       "A button sends the switch state",
+       "The page shows the inverted result"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Code",
+      "points": [
+       "The sent value is inverted by the condition",
+       "The matching lamp image is displayed",
+       "Two states, so the code has two branches"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Same logic, other tool",
+      "points": [
+       "PHP and VB.NET both invert, they differ in where the code runs",
+       "The truth table is identical"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b3",
+      "to": "b2",
+      "relation": "explains"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 25,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "اكتب عناصر الصفحة ووظيفة كل عنصر."
+     },
+     {
+      "minutes": 10,
+      "branch": "b2",
+      "do": "اقرا الكود وحدد فين بيحصل العكس."
+     },
+     {
+      "minutes": 5,
+      "branch": "b3",
+      "do": "قارن PHP و VB.NET في مكان تنفيذ الكود."
+     },
+     {
+      "minutes": 4,
+      "branch": "b2",
+      "do": "جرب الحالتين، وحل أسئلة الدرس."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "نفس جدول NOT في PHP و VB.NET"
+     },
+     {
+      "text": "PHP بيشتغل على السيرفر والصفحة بتعرض الناتج"
+     }
+    ],
+    "practice": [
+     "جرب الحالتين على صفحة المشروع وقارنها بمشروع VB.NET"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "بينسى يعكس القيمة في الكود",
+      "right": "راجع الشرط: القيمة المعروضة لازم تكون عكس المدخل"
+     },
+     {
+      "wrong": "بيغير جدول الحقيقة عشان اللغة اتغيرت",
+      "right": "الجدول ثابت، واللغة بتغير التنفيذ بس"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|ict|en|9",
+   "index": 9,
+   "title": "Tenth subject: Employing the logic gates in taking life decisions",
+   "pages": [
+    82,
+    82
+   ],
+   "mindMap": {
+    "center": "Logic gates turn a life decision into inputs and a required output",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Framing the problem",
+      "points": [
+       "List the possible inputs of the situation",
+       "State the output you need",
+       "The decision becomes a condition over those inputs"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Choosing the gate",
+      "points": [
+       "All conditions must hold, so the gate is AND",
+       "Any one condition is enough, so the gate is OR",
+       "The opposite of a single condition is NOT"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Checking the decision",
+      "points": [
+       "Test every input combination against the truth table",
+       "If the table does not match what you want, the gate is wrong",
+       "The same method works for combined gates"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "leads to"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "leads to"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 25,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "خد قرار من يومك واكتب مدخلاته والمخرج المطلوب منه."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "حدد البوابة المناسبة: كل الشروط AND، أو أي شرط OR."
+     },
+     {
+      "minutes": 7,
+      "branch": "b3",
+      "do": "اختبر كل الحالات على الجدول، وشوف النتيجة منطقية ولا لأ."
+     },
+     {
+      "minutes": 4,
+      "branch": "b3",
+      "do": "حل أسئلة الدرس، وراجع الغلطات تحت."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "قرار محتاج كل الشروط = AND، وأي شرط يكفي = OR"
+     },
+     {
+      "text": "التحقق على كل الحالات، مش على الحالة اللي تعجبك"
+     }
+    ],
+    "practice": [
+     "حوّل قرار شراء حاجة إلى مداخل ومخرج وبوابة"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "بيختار البوابة قبل ما يحدد المداخل",
+      "right": "المداخل والمخرج الأول، والبواية بتتحدد منهم"
+     },
+     {
+      "wrong": "بيختبر الحالة اللي فيها كل الشروط متحققة بس",
+      "right": "اختبر كل الحالات، وإلا القرار بيبان صح وهو غلط"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1583 @@
+{
+ "bookKey": "g|sec-3|statistics|fr",
+ "bookTitleAr": "Statistiques, Troisième secondaire (littéraire), Trimestre 1 (édition française)",
+ "lang": "fr",
+ "bookIssues": [
+  {
+   "code": "page-range",
+   "lessonId": "g|sec-3|statistics|fr|14",
+   "note": "The ministry index gives the last subject one page (138-138); it continues past that in the PDF. The map was written from the subject text that is available plus the lesson bank; the index was not edited."
+  }
+ ],
+ "lessons": [
+  {
+   "lessonId": "g|sec-3|statistics|fr|0",
+   "index": 0,
+   "title": "1 - 1 Corrélation",
+   "pages": [
+    4,
+    15
+   ],
+   "mindMap": {
+    "center": "La corrélation décrit le sens et la force du lien entre deux variables",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Notion",
+      "points": [
+       "Donne le degré et le type de la relation entre deux variables",
+       "Les deux augmentent ou diminuent ensemble : corrélation directe",
+       "L'une monte quand l'autre descend : corrélation inverse"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Nuage de dispersion",
+      "points": [
+       "Chaque point est un couple (x, y)",
+       "Points dispersés partout : pas de corrélation",
+       "Points alignés vers le haut : directe, vers le bas : inverse"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Coefficient de corrélation",
+      "points": [
+       "Compris entre -1 et 1",
+       "r = 1 parfaite directe, r = -1 parfaite inverse, r = 0 pas de lien linéaire",
+       "La force se lit en valeur absolue : -0,8 est plus fort que 0,5"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Pearson et Spearman",
+      "points": [
+       "Pearson travaille sur les valeurs et demande des données quantitatives",
+       "Spearman travaille sur les rangs ; les valeurs répétées prennent le rang moyen"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b4",
+      "to": "b3",
+      "relation": "produces"
+     },
+     {
+      "from": "b3",
+      "to": "b1",
+      "relation": "explains"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 45,
+    "steps": [
+     {
+      "minutes": 5,
+      "branch": "b1",
+      "do": "اقرا مثال ضغط الدم والعمر، وحدد نوع العلاقة قبل ما تكمل."
+     },
+     {
+      "minutes": 5,
+      "branch": "b2",
+      "do": "ارسم شكل الانتشار لأي جدول قدامك."
+     },
+     {
+      "minutes": 6,
+      "branch": "b3",
+      "do": "احفظ مدى r من -1 لـ 1، وقارن القيم بالقيمة المطلقة."
+     },
+     {
+      "minutes": 13,
+      "branch": "b4",
+      "do": "حل مسألة بيرسون بالتعويض في القانون."
+     },
+     {
+      "minutes": 12,
+      "branch": "b4",
+      "do": "رتّب القيمتين، اطرح الرتب، وعوّض في سبيرمان."
+     },
+     {
+      "minutes": 4,
+      "branch": "b3",
+      "do": "راجع الغلطات، وحل 5 أسئلة من البنك."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "r est entre -1 et 1 ; |r| = 1 signifie une corrélation parfaite"
+     },
+     {
+      "label": "Spearman",
+      "formula": "r = 1 - (6 × Σd²) ÷ n(n² - 1)"
+     }
+    ],
+    "practice": [
+     "احسب بيرسون وسبيرمان لنفس البيانات وقارن"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "On lit la force sur le signe, donc -0,8 paraît plus faible que 0,5",
+      "right": "La force se lit sur la valeur absolue ; le signe donne seulement le sens"
+     },
+     {
+      "wrong": "On applique Spearman aux valeurs brutes sans les classer",
+      "right": "On classe en rangs avant de soustraire"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|fr|1",
+   "index": 1,
+   "title": "1 - 2 Régression",
+   "pages": [
+    16,
+    27
+   ],
+   "mindMap": {
+    "center": "La régression transforme une relation en équation qui prédit une variable",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Notion",
+      "points": [
+       "Prédit une variable à partir de l'autre",
+       "La variable dépendante est celle qu'on prédit",
+       "Régression simple, multiple, linéaire ou non linéaire"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Droite d'ajustement",
+      "points": [
+       "y = a + b x, où b est le coefficient de régression",
+       "Le signe de b suit le signe de r",
+       "a est l'ordonnée à l'origine"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Moindres carrés",
+      "points": [
+       "Choisit a et b pour minimiser la somme des carrés des erreurs",
+       "a = moyenne de y moins b fois moyenne de x"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Limites de la prédiction",
+      "points": [
+       "Prédire à l'intérieur de l'intervalle des x utilisés",
+       "Erreur = valeur réelle moins valeur prédite"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b3",
+      "to": "b2",
+      "relation": "produces"
+     },
+     {
+      "from": "b2",
+      "to": "b4",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b4",
+      "to": "b1",
+      "relation": "depends on"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 40,
+    "steps": [
+     {
+      "minutes": 5,
+      "branch": "b1",
+      "do": "حدد في مسألة السيارات مين التابع ومين المستقل."
+     },
+     {
+      "minutes": 6,
+      "branch": "b2",
+      "do": "احفظ y = a + b x، واربط إشارة b بإشارة r."
+     },
+     {
+      "minutes": 14,
+      "branch": "b3",
+      "do": "احسب b، وبعدها a من المتوسطات، واكتب المعادلة."
+     },
+     {
+      "minutes": 10,
+      "branch": "b4",
+      "do": "احسب تنبؤ جوه المدى، والخطأ عند نقطة معروفة."
+     },
+     {
+      "minutes": 5,
+      "branch": "b3",
+      "do": "راجع الغلطات، وحل مسألتين من البنك."
+     }
+    ],
+    "memorize": [
+     {
+      "label": "Pente",
+      "formula": "b = [nΣxy - ΣxΣy] ÷ [nΣx² - (Σx)²]"
+     },
+     {
+      "label": "Ordonnée",
+      "formula": "a = ȳ - b x̄"
+     }
+    ],
+    "practice": [
+     "احسب معادلة الدرس وتنبأ عند x = 35 وقارن بالكتاب"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "On échange la variable dépendante et la variable indépendante",
+      "right": "La variable dépendante est celle qu'on prévoit"
+     },
+     {
+      "wrong": "On prévoit loin en dehors de l'intervalle des données",
+      "right": "La prévision ne vaut que dans l'intervalle ajusté"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|fr|2",
+   "index": 2,
+   "title": "2 - 1 Affichage des données à l'aide de la méthode Tige et feuilles",
+   "pages": [
+    28,
+    33
+   ],
+   "mindMap": {
+    "center": "Le diagramme tige-feuille garde chaque valeur et montre ses répétitions",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Tige et feuille",
+      "points": [
+       "La tige porte les dizaines, la feuille les unités",
+       "Une feuille est un seul chiffre",
+       "La clé fixe la lecture, par exemple 2|5 veut dire 25"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Ordonner",
+      "points": [
+       "Les feuilles sont rangées en ordre croissant dans chaque tige",
+       "Le nombre de feuilles égale le nombre de valeurs"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Mesures lues sur le diagramme",
+      "points": [
+       "Médiane : valeur du milieu après rangement",
+       "Mode : valeur la plus fréquente",
+       "Étendue : la plus grande moins la plus petite"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b3",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "depends on"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 25,
+    "steps": [
+     {
+      "minutes": 4,
+      "branch": "b1",
+      "do": "اقرا المفتاح، وحوّل 5 أوراق لأرقام كاملة."
+     },
+     {
+      "minutes": 5,
+      "branch": "b2",
+      "do": "رتّب أوراق مجموعة تصاعدي، وعدّهم."
+     },
+     {
+      "minutes": 8,
+      "branch": "b3",
+      "do": "طلع الوسيط والمنوال والمدى من التمثيل."
+     },
+     {
+      "minutes": 8,
+      "branch": "b1",
+      "do": "حل 5 أسئلة من البنك، وراجع الغلطات."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "Tige = dizaines, feuille = unités, et la clé fixe la lecture"
+     },
+     {
+      "text": "Médiane = valeur du milieu, mode = la plus fréquente"
+     }
+    ],
+    "practice": [
+     "حوّل جدول 30 قيمة لتمثيل تيج وفولية"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "On lit 2|5 comme 2,5 ou comme 52",
+      "right": "La clé de la tige et feuilles fixe la lecture : 2|5 = 25"
+     },
+     {
+      "wrong": "On oublie de ranger les feuilles",
+      "right": "On range les feuilles avant de compter jusqu'au milieu"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|fr|3",
+   "index": 3,
+   "title": "2 - 2 Les quartiles et leur représentation graphique",
+   "pages": [
+    34,
+    43
+   ],
+   "mindMap": {
+    "center": "Les quartiles coupent les données ordonnées en quatre parts égales",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Les trois quartiles",
+      "points": [
+       "Q1 laisse un quart des données avant lui",
+       "Q2 est la médiane",
+       "Q3 laisse trois quarts avant lui"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Rangs",
+      "points": [
+       "Si n+1 est divisible par 4 : rang de Q1 = (n+1)/4",
+       "Rang de Q3 = 3(n+1)/4",
+       "Sinon on coupe en deux moitiés et on prend la médiane de chacune"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Boîte à moustaches",
+      "points": [
+       "La boîte va de Q1 à Q3",
+       "Le trait intérieur est la médiane",
+       "Les moustaches vont au minimum et au maximum"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "depends on"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 35,
+    "steps": [
+     {
+      "minutes": 5,
+      "branch": "b1",
+      "do": "افهم إن Q2 هو الوسيط، وإن Q1 و Q3 بيقسموا البيانات."
+     },
+     {
+      "minutes": 10,
+      "branch": "b2",
+      "do": "رتّب القيم، احسب رتبة Q1 و Q3، وطلع القيم."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "ارسم الصندوق من Q1 لـ Q3، وحط الوسيط."
+     },
+     {
+      "minutes": 10,
+      "branch": "b2",
+      "do": "حل مسألة جدول تكراري، وحل أسئلة البنك."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "Q2 est la médiane ; la boîte va de Q1 à Q3"
+     },
+     {
+      "label": "Rangs",
+      "formula": "Q1 = (n+1)/4, Q3 = 3(n+1)/4"
+     }
+    ],
+    "practice": [
+     "طلع الرباعيات لمجموعتين وقارن الصندوقين"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "On applique n/4 alors que n+1 n'est pas divisible par 4",
+      "right": "Sinon on coupe la série en deux moitiés et on prend chaque médiane"
+     },
+     {
+      "wrong": "On dessine la boîte de Q1 au maximum",
+      "right": "La boîte va de Q1 à Q3 ; la moustache atteint la valeur extrême"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|fr|4",
+   "index": 4,
+   "title": "2 - 3 la moitié de l'étendue de quartiles",
+   "pages": [
+    44,
+    49
+   ],
+   "mindMap": {
+    "center": "L'écart semi-interquartile mesure la dispersion de la moitié centrale",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Idée",
+      "points": [
+       "Mesure la dispersion du milieu des données",
+       "Peu sensible aux valeurs extrêmes, contrairement à l'étendue"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Formule",
+      "points": [
+       "Écart semi-interquartile = (Q3 - Q1) / 2",
+       "L'écart quartile est la même quantité"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Force et faiblesse",
+      "points": [
+       "Simple à calculer et robuste aux valeurs aberrantes",
+       "Faiblesse : il ignore les valeurs hors de la moitié centrale"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "explains"
+     },
+     {
+      "from": "b3",
+      "to": "b2",
+      "relation": "compares with"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 25,
+    "steps": [
+     {
+      "minutes": 4,
+      "branch": "b1",
+      "do": "افهم إنه بيقيس النص الأوسط بس."
+     },
+     {
+      "minutes": 6,
+      "branch": "b2",
+      "do": "احفظ القانون وطبّقه على مثال الكتاب."
+     },
+     {
+      "minutes": 7,
+      "branch": "b3",
+      "do": "اكتب ميزة وعيب، وقارن بالمدى."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "حل مسألة جدول تكراري، وحل 4 أسئلة من البنك."
+     }
+    ],
+    "memorize": [
+     {
+      "label": "Écart semi-interquartile",
+      "formula": "SIR = (Q3 - Q1) ÷ 2"
+     },
+     {
+      "text": "Dans le tableau d'effectifs, le rang de Q1 est n ÷ 4 et celui de Q3 est 3n ÷ 4"
+     }
+    ],
+    "practice": [
+     "احسب نصف المدى للاختبارين وقارن التشتت"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "On calcule Q3 - Q1 sans diviser par 2",
+      "right": "L'écart semi-interquartile est la moitié de l'écart interquartile"
+     },
+     {
+      "wrong": "On prend la plus petite et la plus grande valeur au lieu des quartiles",
+      "right": "La formule utilise Q1 et Q3"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|fr|5",
+   "index": 5,
+   "title": "3 - 1 Calcul de probabilité",
+   "pages": [
+    50,
+    67
+   ],
+   "mindMap": {
+    "center": "La probabilité compte les issues favorables dans l'univers",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Expérience et univers",
+      "points": [
+       "Expérience aléatoire : issues connues, résultat inconnu",
+       "L'univers est l'ensemble de toutes les issues",
+       "Deux lancers de pièce donnent 4 issues, trois en donnent 8",
+       "L'arbre liste les issues sans en oublier"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Opérations sur les événements",
+      "points": [
+       "Réunion, intersection, différence, complémentaire",
+       "Lois de De Morgan pour passer le complémentaire sur une réunion",
+       "Événement certain : probabilité 1, impossible : 0"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Calcul",
+      "points": [
+       "P(A) = nombre d'issues de A divisé par le nombre d'issues de l'univers",
+       "La somme des probabilités vaut 1",
+       "P(complémentaire de A) = 1 - P(A)"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Événements incompatibles",
+      "points": [
+       "Incompatibles : intersection vide, on additionne",
+       "Sinon on retire l'intersection"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b3",
+      "relation": "depends on"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b4",
+      "to": "b3",
+      "relation": "explains"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 85,
+    "steps": [
+     {
+      "minutes": 12,
+      "branch": "b1",
+      "do": "اكتب فضاء العينة لرمي حجر مرتين، وعدّ عناصره."
+     },
+     {
+      "minutes": 16,
+      "branch": "b2",
+      "do": "طلع الاتحاد والتقاطع والفرق من نفس الفضاء."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "جرّب قانوني دي مورجان على نفس المثال."
+     },
+     {
+      "minutes": 16,
+      "branch": "b3",
+      "do": "احسب P(A) بعدّ العناصر، وتأكد إن المجموع 1."
+     },
+     {
+      "minutes": 12,
+      "branch": "b4",
+      "do": "حل مسألة حدثين متنافيين وغير متنافيين."
+     },
+     {
+      "minutes": 11,
+      "branch": "b3",
+      "do": "حل 10 أسئلة من البنك."
+     },
+     {
+      "minutes": 10,
+      "branch": "b1",
+      "do": "راجع شجرة النواتج وتأكد إنك ما نسيتش ناتج."
+     }
+    ],
+    "memorize": [
+     {
+      "label": "Probabilité",
+      "formula": "P(A) = n(A) ÷ n(univers)"
+     },
+     {
+      "label": "Addition",
+      "formula": "P(A ∪ B) = P(A) + P(B) - P(A ∩ B)"
+     }
+    ],
+    "practice": [
+     "مثّل سحب بطاقتين بإحالة بالشجرة وعدّ العناصر"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "On additionne les probabilités d'événements qui se recoupent",
+      "right": "On retranche l'intersection"
+     },
+     {
+      "wrong": "On compte les arrangements au lieu des combinaisons",
+      "right": "Sans ordre on divise par la factorielle du nombre d'objets"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|fr|6",
+   "index": 6,
+   "title": "3 - 2 Probabilité conditionnelle",
+   "pages": [
+    68,
+    76
+   ],
+   "mindMap": {
+    "center": "La probabilité conditionnelle recalcule la chance quand on sait qu'un événement a eu lieu",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Notion",
+      "points": [
+       "P(A sachant B) : chance de A quand B est réalisé",
+       "La condition réduit l'univers à B",
+       "L'ordre compte : P(A|B) n'est pas P(B|A)"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Formule",
+      "points": [
+       "P(A|B) = P(A ∩ B) / P(B), avec P(B) non nul",
+       "Donc P(A ∩ B) = P(A|B) × P(B)"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Complémentaire et addition",
+      "points": [
+       "P(A) = P(A ∩ B) + P(A ∩ B complémentaire)",
+       "Incompatibles : on additionne, sinon on retire l'intersection"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b2",
+      "to": "b1",
+      "relation": "explains"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 40,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "افهم إن الشرط بيقلل فضاء العينة."
+     },
+     {
+      "minutes": 12,
+      "branch": "b2",
+      "do": "احفظ القانون، وحل مسألة تجيب التقاطع من الشرط."
+     },
+     {
+      "minutes": 12,
+      "branch": "b3",
+      "do": "حل مسألة فيها B و B'، واطلع P(A)."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "راجع قانون الجمع، وحل 5 أسئلة من البنك."
+     }
+    ],
+    "memorize": [
+     {
+      "label": "Conditionnelle",
+      "formula": "P(A|B) = P(A ∩ B) ÷ P(B)"
+     },
+     {
+      "label": "Multiplication",
+      "formula": "P(A ∩ B) = P(A|B) × P(B)"
+     }
+    ],
+    "practice": [
+     "احسب P(A|B) و P(B|A) وقارن"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "On divise par P(A) au lieu de P(B)",
+      "right": "Le dénominateur est l'événement conditionnant"
+     },
+     {
+      "wrong": "On traite P(A|B) et P(B|A) comme égales",
+      "right": "Changer l'ordre change le dénominateur"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|fr|7",
+   "index": 7,
+   "title": "3 - 3 Evénements indépendantes",
+   "pages": [
+    77,
+    85
+   ],
+   "mindMap": {
+    "center": "Deux événements sont indépendants quand l'un ne change pas la chance de l'autre",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Définition",
+      "points": [
+       "Indépendants si et seulement si P(A ∩ B) = P(A) × P(B)",
+       "On vérifie avec les nombres, pas à l'allure des événements"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Quand cela tient",
+      "points": [
+       "Tirage avec remise : les événements restent indépendants",
+       "Tirage sans remise : ils ne le sont pas",
+       "Un dé et une pièce en même temps sont indépendants"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Indépendance et complémentaire",
+      "points": [
+       "Si A et B sont indépendants, A et le complémentaire de B le sont aussi",
+       "Idem pour les deux complémentaires"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "explains"
+     },
+     {
+      "from": "b3",
+      "to": "b1",
+      "relation": "depends on"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 40,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "احفظ شرط الاستقلال، وجرّبه على مثال رقمي."
+     },
+     {
+      "minutes": 12,
+      "branch": "b2",
+      "do": "صنّف 6 مواقف: بإحالة ولا بدون، ومستقلين ولا لأ."
+     },
+     {
+      "minutes": 12,
+      "branch": "b1",
+      "do": "حل مسألة اتحاد حدثين مستقلين بالمضروب."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "برهن إن A و B' مستقلين، وحل 5 أسئلة من البنك."
+     }
+    ],
+    "memorize": [
+     {
+      "label": "Indépendance",
+      "formula": "P(A ∩ B) = P(A) × P(B)"
+     },
+     {
+      "label": "Réunion",
+      "formula": "P(A ∪ B) = P(A) + P(B) - P(A)×P(B)"
+     }
+    ],
+    "practice": [
+     "حل مسألة سحب كرتين بإحالة وبدونها وقارن"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "On suppose indépendants deux événements différents",
+      "right": "On vérifie la règle du produit avec les nombres"
+     },
+     {
+      "wrong": "On additionne en oubliant le produit",
+      "right": "On retranche P(A) × P(B)"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|fr|8",
+   "index": 8,
+   "title": "4 - 1 Variable aléatoire discrète",
+   "pages": [
+    86,
+    92
+   ],
+   "mindMap": {
+    "center": "Une variable aléatoire transforme chaque issue en un nombre",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Variable aléatoire",
+      "points": [
+       "Fonction de l'univers vers les réels",
+       "Discrète : ensemble fini ou dénombrable de valeurs"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Loi de probabilité",
+      "points": [
+       "Tableau de chaque valeur avec sa probabilité",
+       "La somme des probabilités vaut 1",
+       "Une probabilité manquante se trouve par soustraction"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Fonction de répartition",
+      "points": [
+       "Une règle donne la probabilité de chaque valeur",
+       "La constante inconnue vient de la condition somme = 1"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "produces"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "compares with"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 35,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "حوّل نواتج تجربة لرقم، واكتب المدى."
+     },
+     {
+      "minutes": 14,
+      "branch": "b2",
+      "do": "اعمل جدول التوزيع، واتأكد إن المجموع 1."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "طلع الثابت من شرط المجموع = 1."
+     },
+     {
+      "minutes": 5,
+      "branch": "b2",
+      "do": "حل 5 أسئلة من البنك."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "La somme des probabilités de la loi vaut 1"
+     },
+     {
+      "text": "Une variable discrète a un ensemble de valeurs fini ou dénombrable"
+     }
+    ],
+    "practice": [
+     "اكتب توزيع مجموع كرتين مسحوبتين"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "On laisse la loi sans vérifier le total",
+      "right": "La probabilité manquante vaut 1 moins la somme des autres"
+     },
+     {
+      "wrong": "On met des valeurs impossibles dans l'ensemble des valeurs",
+      "right": "Seules les valeurs de probabilité non nulle en font partie"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|fr|9",
+   "index": 9,
+   "title": "4 - 2 Espérance (moyenne) et variance de la variable aléatoire discrète",
+   "pages": [
+    93,
+    99
+   ],
+   "mindMap": {
+    "center": "L'espérance est le centre de la loi, la variance mesure l'écart autour",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Espérance",
+      "points": [
+       "μ = somme de x fois d(x)",
+       "C'est la moyenne autour de laquelle la loi se centre"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Variance",
+      "points": [
+       "Variance = somme de x² fois d(x) moins μ²",
+       "Le coefficient de variation sert à comparer deux lois"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Écart type",
+      "points": [
+       "Écart type = racine de la variance",
+       "Il s'exprime dans la même unité que la variable"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "depends on"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "produces"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 30,
+    "steps": [
+     {
+      "minutes": 8,
+      "branch": "b1",
+      "do": "احسب التوقع: اضرب كل قيمة في احتمالها واجمع."
+     },
+     {
+      "minutes": 12,
+      "branch": "b2",
+      "do": "اطلع x² × d(x)، اجمع، واطرح مربع التوقع."
+     },
+     {
+      "minutes": 6,
+      "branch": "b3",
+      "do": "خد جذر التباين (الانحراف المعياري)، وقارنه بحجم القيم."
+     },
+     {
+      "minutes": 4,
+      "branch": "b1",
+      "do": "حل 5 أسئلة من البنك."
+     }
+    ],
+    "memorize": [
+     {
+      "label": "Espérance",
+      "formula": "μ = Σ x·d(x)"
+     },
+     {
+      "label": "Variance",
+      "formula": "σ² = Σ x²·d(x) - μ²"
+     }
+    ],
+    "practice": [
+     "احسب التوقع والتباين لتوزيع فيه احتمال مجهول"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "On retranche μ au lieu de μ²",
+      "right": "La variance retranche le carré de la moyenne"
+     },
+     {
+      "wrong": "On prend la variance pour l'écart type",
+      "right": "L'écart type est la racine carrée de la variance"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|fr|10",
+   "index": 10,
+   "title": "4 - 3 Distributions géométriques et binomiales",
+   "pages": [
+    100,
+    109
+   ],
+   "mindMap": {
+    "center": "Les deux lois partent de l'épreuve de Bernoulli, la différence est l'arrêt du comptage",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Épreuve de Bernoulli",
+      "points": [
+       "Deux issues : succès et échec",
+       "La probabilité p du succès reste fixe"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Loi géométrique",
+      "points": [
+       "Compte les essais jusqu'au premier succès",
+       "P(X = k) = (1 - p) puissance k-1, fois p",
+       "La moyenne de la loi géométrique est 1 sur p"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Loi binomiale",
+      "points": [
+       "Compte les succès sur n essais indépendants",
+       "P(X = k) = combinaison de n et k, fois p puissance k, fois (1-p) puissance n-k",
+       "Moyenne n p, variance n p (1-p)"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "produces"
+     },
+     {
+      "from": "b1",
+      "to": "b3",
+      "relation": "produces"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 40,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "حدد شروط بيرنولي في مثال من الكتاب."
+     },
+     {
+      "minutes": 12,
+      "branch": "b2",
+      "do": "حل مسألة أول نجاح في المحاولة التالتة."
+     },
+     {
+      "minutes": 14,
+      "branch": "b3",
+      "do": "حل مسألة ذي الحدين بالتوافيق."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "قارن مسألتين وحدد نوع التوزيع، وحل 5 أسئلة."
+     }
+    ],
+    "memorize": [
+     {
+      "label": "Géométrique",
+      "formula": "P(X = k) = (1 - p)^(k-1) × p"
+     },
+     {
+      "label": "Binomiale",
+      "formula": "P(X = k) = C(n,k) × p^k × (1 - p)^(n-k)"
+     }
+    ],
+    "practice": [
+     "احسب أول نجاح بعد 3 فشل، وقارنه بالنجاح في المحاولة الرابعة"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "On utilise la formule binomiale pour une première réussite",
+      "right": "Une première réussite se traite par la loi géométrique"
+     },
+     {
+      "wrong": "On lit trois échecs comme k = 3",
+      "right": "Trois échecs signifient un quatrième essai, k = 4"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|fr|11",
+   "index": 11,
+   "title": "4 - 4 Fonction de densité d'une variable aléatoire continue",
+   "pages": [
+    110,
+    117
+   ],
+   "mindMap": {
+    "center": "Pour une variable continue, la probabilité est une aire sous la courbe",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Variable continue",
+      "points": [
+       "Son domaine est un intervalle de réels",
+       "La probabilité d'une valeur exacte est nulle"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Fonction de densité",
+      "points": [
+       "d(x) positive sur l'intervalle",
+       "L'aire totale sous la courbe vaut 1",
+       "P(a < X < b) est l'aire entre a et b"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Constante et calcul",
+      "points": [
+       "On intègre sur le domaine et on égale à 1 pour trouver la constante",
+       "Puis on intègre seulement entre les bornes demandées"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "produces"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 30,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "افهم ليه احتمال قيمة واحدة صفر."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "ارسم المنحنى، وتأكد إن المساحة الكلية 1."
+     },
+     {
+      "minutes": 8,
+      "branch": "b3",
+      "do": "طلع الثابت من التكامل على المدى = 1."
+     },
+     {
+      "minutes": 8,
+      "branch": "b3",
+      "do": "احسب P(a<X<b) بالتكامل بين الحدين."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "L'aire sous la courbe de densité vaut 1"
+     },
+     {
+      "text": "P(a < X < b) = l'aire comprise entre a et b"
+     }
+    ],
+    "practice": [
+     "طلع الثابت في دالة كثافة، وبعدها احسب احتمال جزئي"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "On donne une probabilité positive à une valeur isolée",
+      "right": "Pour une variable continue, la probabilité d'une valeur isolée est nulle"
+     },
+     {
+      "wrong": "On intègre sur tout l'intervalle pour une probabilité partielle",
+      "right": "On intègre seulement entre les bornes demandées"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|fr|12",
+   "index": 12,
+   "title": "5 - 1 Distribution normale",
+   "pages": [
+    118,
+    131
+   ],
+   "mindMap": {
+    "center": "La courbe normale est fixée par sa moyenne et son écart type",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Forme",
+      "points": [
+       "Courbe en cloche, un seul sommet",
+       "Symétrique autour de μ, une moitié d'aire de chaque côté",
+       "Aire totale = 1"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Variable centrée réduite",
+      "points": [
+       "z = (x - μ) / σ",
+       "Ramène toute loi normale à moyenne 0 et écart 1"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Lecture de la table",
+      "points": [
+       "La table donne l'aire de 0 à z",
+       "P(z > k) = 0,5 moins cette aire",
+       "Pour z négatif on retire de 0,5, pour z positif on ajoute"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Trouver k",
+      "points": [
+       "On part de l'aire pour retrouver z",
+       "Aire supérieure à 0,5 : on retire de 1 et on prend le signe négatif"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "explains"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b3",
+      "to": "b4",
+      "relation": "compares with"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 60,
+    "steps": [
+     {
+      "minutes": 8,
+      "branch": "b1",
+      "do": "ارسم المنحنى، وحدد التماثل والمساحات."
+     },
+     {
+      "minutes": 14,
+      "branch": "b2",
+      "do": "حوّل قيمتين لـ z، وتأكد من الترتيب."
+     },
+     {
+      "minutes": 16,
+      "branch": "b3",
+      "do": "حل مسألتين من الجدول: مساحة من 0 لـ z، و P(z>k)."
+     },
+     {
+      "minutes": 16,
+      "branch": "b4",
+      "do": "حل بالعكس: من مساحة معروفة طلع k."
+     },
+     {
+      "minutes": 6,
+      "branch": "b2",
+      "do": "حل 6 أسئلة من البنك."
+     }
+    ],
+    "memorize": [
+     {
+      "label": "Score réduit",
+      "formula": "z = (x - μ) ÷ σ"
+     },
+     {
+      "text": "L'aire totale vaut 1, chaque côté 0,5, et la table donne l'aire de 0 à z"
+     }
+    ],
+    "practice": [
+     "حوّل مسألة درجات لمساحات وقارن بالكتاب"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "On lit x dans la table sans convertir en z",
+      "right": "La table ne donne que les aires pour z"
+     },
+     {
+      "wrong": "On ajoute toujours 0,5 quand z est négatif",
+      "right": "Pour z négatif, on retranche l'aire de 0,5"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|fr|13",
+   "index": 13,
+   "title": "5 - 2 Applications sur la distribution normale",
+   "pages": [
+    132,
+    137
+   ],
+   "mindMap": {
+    "center": "Tout problème appliqué suit trois étapes : convertir, lire, ajuster",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Étapes",
+      "points": [
+       "Lire μ et σ dans l'énoncé",
+       "Convertir la borne en z",
+       "Lire l'aire et l'ajuster au sens demandé"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "De la probabilité à l'effectif",
+      "points": [
+       "Multiplier la probabilité par la taille de l'échantillon",
+       "Arrondir à l'entier, car le résultat est un nombre de personnes"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "D'un pourcentage à σ",
+      "points": [
+       "Le pourcentage est l'aire",
+       "L'aire fixe z dans la table",
+       "Puis on résout pour σ ou μ"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "leads to"
+     },
+     {
+      "from": "b1",
+      "to": "b3",
+      "relation": "depends on"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 30,
+    "steps": [
+     {
+      "minutes": 8,
+      "branch": "b1",
+      "do": "حل مثال الأسطوانات بالخطوات التلاتة."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "طلع عدد الأسر: اضرب الاحتمال في العدد وقرّب."
+     },
+     {
+      "minutes": 8,
+      "branch": "b3",
+      "do": "حل مسألة نسبة مئوية، واطلع σ بالعكس."
+     },
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "خد الجذر لو المسألة قالت تباين، وحل 5 أسئلة."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "Les étapes : μ et σ, puis z, puis l'aire"
+     },
+     {
+      "text": "L'effectif attendu = probabilité × taille de l'échantillon"
+     }
+    ],
+    "practice": [
+     "حل مسألة 2000 طالب وطلع عدد اللي أقل من 176 سم"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "On s'arrête à la probabilité quand on demande un effectif",
+      "right": "On multiplie par la taille de l'échantillon puis on arrondit"
+     },
+     {
+      "wrong": "On utilise la variance au lieu de σ",
+      "right": "On prend d'abord la racine carrée"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|fr|14",
+   "index": 14,
+   "title": "5 - 3 Estimation statistiques et les intervalles de confiance",
+   "pages": [
+    138,
+    138
+   ],
+   "mindMap": {
+    "center": "L'intervalle de confiance est une plage où la moyenne de la population devrait se trouver",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Paramètre et estimation",
+      "points": [
+       "Le paramètre est une valeur fixe de la population, souvent inconnue",
+       "L'estimation vient d'un échantillon",
+       "Estimation ponctuelle : un nombre ; par intervalle : une plage"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Valeur critique",
+      "points": [
+       "95 pour cent donne 1,96",
+       "99 pour cent donne 2,58"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Erreur et intervalle",
+      "points": [
+       "Erreur = valeur critique fois σ divisé par racine de n",
+       "Intervalle = moyenne de l'échantillon plus ou moins l'erreur"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b1",
+      "to": "b3",
+      "relation": "explains"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 30,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "فرّق بين المعلمة والإحصاءة، وبين التقدير بنقطة وبفترة."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "احفظ 1.96 لـ 95% و 2.58 لـ 99%."
+     },
+     {
+      "minutes": 8,
+      "branch": "b3",
+      "do": "احسب الخطأ من σ و n والقيمة الحرجة."
+     },
+     {
+      "minutes": 8,
+      "branch": "b3",
+      "do": "اطلع الفترة من المتوسط والخطأ، وفسّرها."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "La valeur critique est 1,96 pour 95% et 2,58 pour 99%"
+     },
+     {
+      "label": "Erreur d'estimation",
+      "formula": "e = z × σ ÷ √n"
+     }
+    ],
+    "practice": [
+     "طلع فترة الثقة لمتوسط 76.5 وخطأ 3.5"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "On utilise σ sans diviser par racine de n",
+      "right": "L'erreur divise σ par racine de n"
+     },
+     {
+      "wrong": "On lit 95% comme la probabilité de cet intervalle précis",
+      "right": "Les 95% décrivent des échantillons répétés : environ 95 intervalles sur 100 contiennent la moyenne"
+     }
+    ]
+   }
+  }
+ ]
+}

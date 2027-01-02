@@ -16,7 +16,10 @@
     "questions:index": "tsx scripts/build-question-index.ts && tsx scripts/sync-next-app-banks.ts",
     "questions:sync": "tsx scripts/sync-next-app-banks.ts",
     "questions:protect": "tsx scripts/protect-question-answers.ts",
-    "questions:leak-check": "tsx scripts/check-answer-leaks.ts"
+    "questions:leak-check": "tsx scripts/check-answer-leaks.ts",
+    "maps:build": "tsx scripts/build-lesson-maps.ts build",
+    "maps:check": "tsx scripts/build-lesson-maps.ts build --check",
+    "maps:scaffold": "tsx scripts/build-lesson-maps.ts scaffold"
   },
   "dependencies": {
     "@tanstack/react-query": "^5.108.7",
