@@ -252,8 +252,9 @@ test('pass4: a trial code redeemed after the original signup trial is not instan
   assert.equal(isExpired(originalTrial, now), true);
   assert.equal(daysLeft(originalTrial, now), 0);
 
-  // حدود التجربة بالمللي: قبل النهاية بلحظة شغالة، وعندها بالظبط خلصت
-  // المدة تجية التجربة هي المدة الحقيقية (TRIAL_DAYS) — التحديث لا يتكسر على عدد أيام.
+  // حدود التجربة بالمللي: قبل النهاية بلحظة شغالة، وعندها بالظبط خلصت.
+  // البداية بتتحسب من TRIAL_DAYS نفسه مش من رقم مكتوب هنا، عشان تغيير مدّة
+  // التجربة ما يخلّيش الاختبار يفشل على تاريخ قديم (حصل مع ٣ أيام -> ١٤).
   const start = now - TRIAL_DAYS * day;
   const trial = {
     subscriptionPlan: 'Basic',
