@@ -286,6 +286,8 @@ export const patchFirestoreDocument = async (
 interface FsValueExtras {
   mapValue?: { fields?: Record<string, FirestoreField> };
   arrayValue?: { values?: FirestoreField[] };
+  /** طوابع الوقت — Firestore بيرجّعها كسلسلة ISO */
+  timestampValue?: string;
 }
 
 /**
@@ -299,6 +301,9 @@ export const decodeFsValue = (field: (FirestoreField & FsValueExtras) | undefine
   if (field.doubleValue !== undefined) return Number(field.doubleValue);
   if (field.booleanValue !== undefined) return field.booleanValue;
   if (field.nullValue !== undefined) return null;
+  // طوابع الوقت: بتحوّل لسنة ISO. من غيرها كل طوابع الوقت (مثل `trialStartedAt`)
+  // كانت بتطلع `null` — فحساب نهاية التجربة على السيرفر كان بعتمد على التاريخ اللي كتبه العميل.
+  if (field.timestampValue !== undefined) return field.timestampValue;
   if (field.mapValue) {
     const out: Record<string, unknown> = {};
     for (const [key, value] of Object.entries(field.mapValue.fields || {})) out[key] = decodeFsValue(value);
