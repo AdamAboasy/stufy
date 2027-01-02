@@ -13,6 +13,14 @@ interface LandingHeroProps {
 /** أرقام المحتوى الحية — من totals.json اللي بيولّده build-question-index مع كل بناء */
 const num = (value: number): string => value.toLocaleString('en-US');
 
+/**
+ * عدد الأسئلة على الصفحة الرئيسية بيتعرض «+200,000» مش رقم دقيق: بنقرّب لتحت
+ * لأقرب ١٠٠ ألف ونحط قبله +. الرقم الدقيق فضل زي ما هو في siteTotals.json
+ * لأي استخدام داخلي (تقارير، لوحة الإدارة، إلخ).
+ */
+const QUESTIONS_MILESTONE = 100_000;
+const questionsHeadline = (value: number): string => `+${num(Math.floor(value / QUESTIONS_MILESTONE) * QUESTIONS_MILESTONE)}`;
+
 /** صف في المعاينة المصغّرة للجدول الأسبوعي (زينة — aria-hidden) */
 const mockRows: { dayAr: string; dayEn: string; subjectAr: string; subjectEn: string; minutes: number; fill: number }[] = [
   { dayAr: 'الأحد', dayEn: 'Sun', subjectAr: 'أحياء', subjectEn: 'Biology', minutes: 60, fill: 86 },
@@ -39,7 +47,7 @@ export const LandingHero = ({ isArabic, onShowPlans, onStart }: LandingHeroProps
       ];
 
   const stats: { value: string; labelAr: string; labelEn: string }[] = [
-    { value: num(totals.questions), labelAr: 'سؤال', labelEn: 'Questions' },
+    { value: questionsHeadline(totals.questions), labelAr: 'سؤال', labelEn: 'Questions' },
     { value: num(totals.lessons), labelAr: 'درس', labelEn: 'Lessons' },
     { value: num(totals.banks), labelAr: 'كتاب', labelEn: 'Books' }
   ];
@@ -66,7 +74,8 @@ export const LandingHero = ({ isArabic, onShowPlans, onStart }: LandingHeroProps
       <dl className="grid grid-cols-3 gap-2 sm:gap-3 max-w-xl">
         {stats.map(stat => (
           <div key={stat.labelEn} className="rounded-2xl border border-slate-200 bg-white px-2 py-3 text-center shadow-sm">
-            <dt className="text-lg sm:text-2xl font-black text-brand-blue-dark tabular-nums">{stat.value}</dt>
+            {/* dir=ltr عشان علامة + تفضل على شمال الرقم حتى جوّه صفحة RTL */}
+            <dt dir="ltr" className="text-lg sm:text-2xl font-black text-brand-blue-dark tabular-nums">{stat.value}</dt>
             <dd className="text-[11px] font-semibold text-slate-500 mt-0.5">{isArabic ? stat.labelAr : stat.labelEn}</dd>
           </div>
         ))}
