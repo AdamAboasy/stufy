@@ -323,7 +323,7 @@ export const buildPathCurriculum = ({ stageId, path }: PathCurriculumInput): Sta
   if (school && p.secondLanguage) {
     const sl = secondLanguageSubject(p.secondLanguage, p.bacSpecialization === 'second-language');
     const slBook = p.system === 'azhar' ? undefined : secondLanguageBook(stageId, p.secondLanguage, p);
-    subjects.push(slBook ? subjectFromBook(sl, stageId, slBook) : sl);
+    subjects.push(slBook ? subjectFromBook(sl, stageId, slBook.book, slBook.key) : sl);
   }
 
   if (p.languageTrack === 'languages') subjects = subjects.map(localizeForLanguages);

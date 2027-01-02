@@ -270,6 +270,17 @@ type Lesson = {
   minutes: number;
 };
 
+/**
+ * جزء «اسم الباب» في عنوان الجلسة. الباب اللي عنوانه بقى اسم الكتاب نفسه
+ * (بعد ما عنوان صفحة مش درس اتشال) مش بيتكرر في العنوان:
+ * «اللغة العربية: أجزاء الكلام (ص 13–20)» بدل «اللغة العربية، اللغة العربية: …».
+ */
+const chapterPart = (chapterTitle: string, subjectName: string, separator: string): string => {
+  const chapter = (chapterTitle || '').trim();
+  if (!chapter || chapter === (subjectName || '').trim()) return '';
+  return `${separator}${chapter}`;
+};
+
 /** ترتيب الدروس: داخل كل مادة بترتيب الأبواب، وبين المواد بالتناوب حسب نسبة الإنجاز */
 const orderLessons = (
   stageId: string,
@@ -387,11 +398,11 @@ export const buildCurriculumPlan = (input: CurriculumPlanInput): GeneratedPlan =
         kind: 'study',
         roundNumber: 0,
         title: lesson.lessonTitle
-          ? `${lesson.subject.name} — ${lesson.chapterTitleEn}: ${lesson.lessonTitle}${lesson.page ? ` (p. ${lesson.page}${lesson.pageTo ? `–${lesson.pageTo}` : ''})` : ''}`
-          : `${lesson.subject.name} — ${lesson.chapterTitleEn} (${lesson.lessonNo}/${lesson.lessonsInChapter})`,
+          ? `${lesson.subject.name}${chapterPart(lesson.chapterTitleEn, lesson.subject.name, ' — ')}: ${lesson.lessonTitle}${lesson.page ? ` (p. ${lesson.page}${lesson.pageTo ? `–${lesson.pageTo}` : ''})` : ''}`
+          : `${lesson.subject.name}${chapterPart(lesson.chapterTitleEn, lesson.subject.name, ' — ')} (${lesson.lessonNo}/${lesson.lessonsInChapter})`,
         titleAr: lesson.lessonTitle
-          ? `${lesson.subject.nameAr}، ${lesson.chapterTitleAr}: ${lesson.lessonTitle}${lesson.page ? ` (ص ${lesson.page}${lesson.pageTo ? `–${lesson.pageTo}` : ''})` : ''}`
-          : `${lesson.subject.nameAr}، ${lesson.chapterTitleAr} (درس ${lesson.lessonNo} من ${lesson.lessonsInChapter})`,
+          ? `${lesson.subject.nameAr}${chapterPart(lesson.chapterTitleAr, lesson.subject.nameAr, '، ')}: ${lesson.lessonTitle}${lesson.page ? ` (ص ${lesson.page}${lesson.pageTo ? `–${lesson.pageTo}` : ''})` : ''}`
+          : `${lesson.subject.nameAr}${chapterPart(lesson.chapterTitleAr, lesson.subject.nameAr, '، ')} (درس ${lesson.lessonNo} من ${lesson.lessonsInChapter})`,
         isCompleted: false
       });
       dayMinutes += lesson.minutes;

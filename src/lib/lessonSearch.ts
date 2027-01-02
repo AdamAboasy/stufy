@@ -31,6 +31,7 @@ import {
   type HiddenByLesson,
   type LessonView
 } from './questionIndex.ts';
+import { isNonLessonLessonId } from '../data/ministry/nonLessons.ts';
 import { banksForStudent, bankSubjectsFor, partsOf, type StudentBankFilter } from './studentBanks.ts';
 import { subjectLabel } from './subjects.ts';
 import { normalizeSearchText } from './teacherReviewQueue.ts';
@@ -256,6 +257,9 @@ export const buildLessonSearchIndex = (input: LessonSearchIndexInput): LessonSea
       )
     };
     for (const view of lessonViews(safeMeta)) {
+      // صف مسجّل «مش درس» (فهرس/أهداف/جدول متابعة/نموذج إجابة) مابيدخلش فهرس
+      // البحث أصلًا، فمش بيظهر كدرس في نتايج الطالب
+      if (isNonLessonLessonId(view.lessonId)) continue;
       const lesson: LessonView = {
         ...view,
         printedPage: asPage(view.printedPage) ?? 0,
