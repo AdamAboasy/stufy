@@ -49,9 +49,12 @@ globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit): Promis
   if (url.includes('oauth2.googleapis.com')) {
     return json({ access_token: 'token', expires_in: 3600 });
   }
-  const key = decodeURIComponent(url.split('/documents/')[1]?.split('?')[0] || '');
+  const [rawPath = '', rawQuery = ''] = (url.split('/documents/')[1] || '').split('?');
+  const createId = new URLSearchParams(rawQuery).get('documentId');
+  const key = createId ? `${decodeURIComponent(rawPath)}/${createId}` : decodeURIComponent(rawPath);
   const current = store.get(key);
-  if (method === 'POST' && url.includes('currentDocument.exists=false')) {
+  if (method === 'POST' && createId) {
+    // createDocument(?documentId=): الحصرية من 409 — الوثيقة موجودة ⇒ مرفوض
     if (current) return json({ error: 'exists' }, 409);
     store.set(key, { fields: JSON.parse(String(init?.body || '{}')).fields || {}, updateTime: bump() });
     return json({ name: key });
