@@ -20,6 +20,9 @@ import { LimitNotice } from './LimitNotice';
 import { SourceBookNote } from './SourceBookNote';
 import { QuestionPassage } from './QuestionPassage';
 import { LessonExplanation } from './LessonExplanation';
+import { LessonMapPanel } from './LessonMapPanel';
+import { loadLessonMapBook } from '../../data/lessonMaps';
+import type { LessonMap, LessonMapLang } from '../../lib/lessonMap';
 import { PrintQuestionsSheet } from './PrintQuestionsSheet';
 import { buildQuestionSheet, type QuestionSheet } from '../../lib/printableQuestions';
 import { useDialogFocus } from '../../lib/useDialogFocus';
@@ -143,6 +146,28 @@ export const LessonQuiz: React.FC<Props> = ({
 }) => {
   /** اسم الكتاب اللي البنك ده منه، عشان قسم الأسئلة المطبوعة يسمّي كتابه */
   const bankName = useMemo(() => bankFileBookName(bank), [bank]);
+
+  /**
+   * خريطة الدرس وطريقة مذاكرته: ملف الكتاب بيتحمّل مرة واحدة وبعدها بيتخزّن.
+   * الدرس اللي مالوش خريطة (كتب لسه ما اتعملتش) بيرجع null والشاشة ما بتعرضش حاجة.
+   */
+  const [lessonMap, setLessonMap] = useState<LessonMap | null>(null);
+  const [mapLang, setMapLang] = useState<LessonMapLang>('ar');
+  useEffect(() => {
+    let alive = true;
+    setLessonMap(null);
+    void loadLessonMapBook(bank.bookKey).then(book => {
+      if (!alive || !book) return;
+      setMapLang(book.lang);
+      setLessonMap(book.lessons.find(lesson => lesson.lessonId === lessonId) ?? null);
+    });
+    return () => {
+      alive = false;
+    };
+  }, [bank.bookKey, lessonId]);
+
+  /** شاشة ما قبل الامتحان: الخريطة بتتفتح قبل البدء، وبعد البدء بتتقفل */
+  const [prep, setPrep] = useState(false);
 
   const allSections = useMemo<QuizSection[]>(
     () => lessonQuizSections(bank, lessonId, isArabic, onlySource),
@@ -418,30 +443,71 @@ export const LessonQuiz: React.FC<Props> = ({
         </div>
 
         {mode === 'exam' && !started && (
-          <div className="absolute inset-0 z-20 flex flex-col justify-center gap-3 rounded-2xl bg-surface-raised p-5">
-            <p className="text-sm font-black text-slate-900">
-              {isArabic ? 'هتبدأ امتحان الدرس' : 'Start the lesson exam'}
-            </p>
-            <p className="text-xs leading-relaxed text-slate-600">
-              {isArabic
-                ? `${gradedFlat.length} أسئلة بتتصحح. أول ما تبدأ مش هتقدر تخرج قبل ما تسلّم، والامتحان بيتحسب من حد باقتك.`
-                : `${gradedFlat.length} questions, auto-marked. Once you start you cannot leave until you submit, and the exam counts against your plan.`}
-            </p>
-            <button
-              type="button"
-              data-autofocus
-              onClick={() => setStarted(true)}
-              className="min-h-[44px] w-full rounded-xl bg-brand-blue text-xs font-bold text-white"
-            >
-              {isArabic ? 'ابدأ الامتحان' : 'Start exam'}
-            </button>
-            <button
-              type="button"
-              onClick={onClose}
-              className="min-h-[44px] w-full rounded-xl border border-slate-300 bg-white text-xs font-bold text-slate-700"
-            >
-              {isArabic ? 'رجوع' : 'Back'}
-            </button>
+          <div
+            className={`absolute inset-0 z-20 flex flex-col gap-3 rounded-2xl bg-surface-raised p-5 ${
+              prep ? 'justify-start overflow-y-auto' : 'justify-center'
+            }`}
+          >
+            {prep ? (
+              <>
+                <p className="text-sm font-black text-slate-900">
+                  {isArabic ? 'راجع الخريطة قبل ما تبدأ' : 'Review the map before you start'}
+                </p>
+                <LessonMapPanel map={lessonMap} lang={mapLang} isArabic={isArabic} flush />
+                <div className="flex flex-col gap-2 pt-1">
+                  <button
+                    type="button"
+                    data-autofocus
+                    onClick={() => setStarted(true)}
+                    className="min-h-[44px] w-full rounded-xl bg-brand-blue text-xs font-bold text-white"
+                  >
+                    {isArabic ? 'ابدأ الامتحان' : 'Start exam'}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setPrep(false)}
+                    className="min-h-[44px] w-full rounded-xl border border-slate-300 bg-white text-xs font-bold text-slate-700"
+                  >
+                    {isArabic ? 'رجوع للتأكيد' : 'Back to confirmation'}
+                  </button>
+                </div>
+              </>
+            ) : (
+              <>
+                <p className="text-sm font-black text-slate-900">
+                  {isArabic ? 'هتبدأ امتحان الدرس' : 'Start the lesson exam'}
+                </p>
+                <p className="text-xs leading-relaxed text-slate-600">
+                  {isArabic
+                    ? `${gradedFlat.length} أسئلة بتتصحح. أول ما تبدأ مش هتقدر تخرج قبل ما تسلّم، والامتحان بيتحسب من حد باقتك.`
+                    : `${gradedFlat.length} questions, auto-marked. Once you start you cannot leave until you submit, and the exam counts against your plan.`}
+                </p>
+                <button
+                  type="button"
+                  data-autofocus
+                  onClick={() => setStarted(true)}
+                  className="min-h-[44px] w-full rounded-xl bg-brand-blue text-xs font-bold text-white"
+                >
+                  {isArabic ? 'ابدأ الامتحان' : 'Start exam'}
+                </button>
+                {lessonMap && (
+                  <button
+                    type="button"
+                    onClick={() => setPrep(true)}
+                    className="min-h-[44px] w-full rounded-xl border border-brand-blue/40 bg-brand-blue/5 text-xs font-bold text-brand-blue-dark"
+                  >
+                    {isArabic ? 'شوف الخريطة وطريقة المذاكرة' : 'See the map and study method'}
+                  </button>
+                )}
+                <button
+                  type="button"
+                  onClick={onClose}
+                  className="min-h-[44px] w-full rounded-xl border border-slate-300 bg-white text-xs font-bold text-slate-700"
+                >
+                  {isArabic ? 'رجوع' : 'Back'}
+                </button>
+              </>
+            )}
           </div>
         )}
 
@@ -472,6 +538,10 @@ export const LessonQuiz: React.FC<Props> = ({
             </button>
           </div>
         )}
+
+        {/* الخريطة وطريقة المذاكرة فوق الشرح. في الامتحان بتظهر قبل البدء (شاشة
+            المراجعة) وبعد التسليم، ومش وسط المحاولة. */}
+        {(mode !== 'exam' || !!result) && <LessonMapPanel map={lessonMap} lang={mapLang} isArabic={isArabic} />}
 
         {/* الشرح بيتعرض في التدريب والمراجعة بس: الامتحان ما فيهوش مساعدة */}
         {mode !== 'exam' && <LessonExplanation isArabic={isArabic} bookKey={bank.bookKey} lessonId={lessonId} />}
