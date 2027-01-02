@@ -14,6 +14,7 @@ import {
 import { cairoTodayIso, daysToExam, examPhase } from '../src/lib/examCountdown.ts';
 import {
   PLAN_LIMITS,
+  TRIAL_DAYS,
   codeExpiry,
   codeStatusIssue,
   daysLeft,
@@ -252,7 +253,8 @@ test('pass4: a trial code redeemed after the original signup trial is not instan
   assert.equal(daysLeft(originalTrial, now), 0);
 
   // حدود التجربة بالمللي: قبل النهاية بلحظة شغالة، وعندها بالظبط خلصت
-  const start = now - 3 * day;
+  // المدة تجية التجربة هي المدة الحقيقية (TRIAL_DAYS) — التحديث لا يتكسر على عدد أيام.
+  const start = now - TRIAL_DAYS * day;
   const trial = {
     subscriptionPlan: 'Basic',
     trialStartedAt: new Date(start).toISOString(),

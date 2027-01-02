@@ -9,6 +9,7 @@ import { Logo } from './components/brand/Logo';
 import { Button } from './components/ui/button';
 import { Tab, TabList, tabBadgeClass, bottomTabClass } from './components/ui/tabs';
 import { UPDATE_EVENT, applyUpdate } from './lib/pwa';
+import { setPackOwner } from './lib/packOwner';
 const StudentMonitoring = lazy(() => import('./components/admin/StudentMonitoring').then(m => ({ default: m.StudentMonitoring })));
 const StudentDeletionPanel = lazy(() => import('./components/admin/StudentDeletionPanel').then(m => ({ default: m.StudentDeletionPanel })));
 const ActivationCodeGenerator = lazy(() => import('./components/admin/ActivationCodeGenerator').then(m => ({ default: m.ActivationCodeGenerator })));
@@ -313,6 +314,13 @@ export const App: React.FC = () => {
   }, [session?.uid, session?.role]);
 
   // ---------- Firebase Auth session ----------
+  // ملكية حزمة الأوفلاين: الـservice worker لازم يعرف uid صاحب الجلسة
+  // عشان ما يرجّعش نسخة حد تاني (والنسخة فيها إجابات). من غير UID
+  // (زائر أو بعد الخروج) الـworker مش بيرجّع أي نسخة فيها إجابات.
+  useEffect(() => {
+    setPackOwner(session?.uid ?? null);
+  }, [session?.uid]);
+
   useEffect(() => {
     const unsubscribe = watchSession(next => {
       setSession(next);

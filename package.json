@@ -15,7 +15,8 @@
     "typecheck:api": "tsc -p tsconfig.api.json",
     "questions:index": "tsx scripts/build-question-index.ts && tsx scripts/sync-next-app-banks.ts",
     "questions:sync": "tsx scripts/sync-next-app-banks.ts",
-    "questions:protect": "tsx scripts/protect-question-answers.ts"
+    "questions:protect": "tsx scripts/protect-question-answers.ts",
+    "questions:leak-check": "tsx scripts/check-answer-leaks.ts"
   },
   "dependencies": {
     "@tanstack/react-query": "^5.108.7",
@@ -26,17 +27,21 @@
     "react-dom": "^18.3.1",
     "tailwind-merge": "^2.5.4"
   },
+  "overrides": {
+    "@grpc/grpc-js": "^1.14.7",
+    "websocket-driver": "^0.8.3"
+  },
   "devDependencies": {
     "@resvg/resvg-js": "^2.6.2",
     "@types/node": "^26.6.12",
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
-    "@vitejs/plugin-react": "^4.3.3",
+    "@vitejs/plugin-react": "^5.2.0",
     "autoprefixer": "^10.4.20",
     "postcss": "^8.4.49",
     "tailwindcss": "^3.4.15",
     "tsx": "^4.23.16",
     "typescript": "^5.6.3",
-    "vite": "^5.4.11"
+    "vite": "^7.3.8"
   }
 }

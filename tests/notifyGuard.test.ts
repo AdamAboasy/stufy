@@ -55,6 +55,7 @@ globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit): Promis
   const current = store.get(key);
   if (method === 'POST' && createId) {
     // createDocument(?documentId=): الحصرية من 409 — الوثيقة موجودة ⇒ مرفوض
+    // (Firestore بيرجّع 409 ALREADY_EXISTS ومايكتبش — فمفيش سباق بين نسختين.)
     if (current) return json({ error: 'exists' }, 409);
     store.set(key, { fields: JSON.parse(String(init?.body || '{}')).fields || {}, updateTime: bump() });
     return json({ name: key });
