@@ -228,7 +228,7 @@ export const registerStudent = async (data: RegisterInput): Promise<RegisterResu
 /**
  * تسجيل بالمعالج (٤ خطوات) — منقول من `handleRegisterPending`.
  *
- * بيعمل حساب Auth + ملف طالب بتجربة ٣ أيام على الباقة المختارة. مفيش كود
+ * بيعمل حساب Auth + ملف طالب بتجربة ١٤ يوم على الباقة المختارة. مفيش كود
  * تفعيل هنا: الطالب يقدر يجدد بعدين من `/activation_page`.
  */
 export const registerPending = async (p: RegistrationPayload): Promise<RegisterResult> => {
@@ -242,7 +242,7 @@ export const registerPending = async (p: RegistrationPayload): Promise<RegisterR
   }
   const uid = account.uid;
   const nowIso = new Date().toISOString();
-  // التجربة ٣ أيام من دلوقتي: الانتهاء لازم يبقى في المستقبل، وإلا الباقة بتتحسب
+  // التجربة ١٤ يوم من دلوقتي: الانتهاء لازم يبقى في المستقبل، وإلا الباقة بتتحسب
   // منتهية من أول لحظة والطالب بيشوف Free.
   const trialEndIso = new Date(Date.now() + TRIAL_DAYS * DAY_MS).toISOString();
   const stageInfo = findAcademicStage(p.stage);
@@ -262,7 +262,7 @@ export const registerPending = async (p: RegistrationPayload): Promise<RegisterR
     subscriptionPlan: p.plan, requestedPlan: p.plan, requestedMonths: p.months,
     registrationDate: nowIso, subscriptionExpiryDate: trialEndIso, lastActivity: nowIso,
     overallProgress: 0,
-    notes: 'Registered with a 3-day trial on the chosen plan',
+    notes: `Registered with a ${TRIAL_DAYS}-day trial on the chosen plan`,
     registeredDevices: [currentDeviceInfo(nowIso)],
     uploadedPdfs: [], subjects: [], studyPreferences: null, generatedPlan: null,
     dailyTasks: [], studyPlans: [],
@@ -282,7 +282,7 @@ export const registerPending = async (p: RegistrationPayload): Promise<RegisterR
   if (!created.ok) {
     const message =
       created.error === 'trial-used'
-        ? 'الرقم ده أخد تجربة ٣ أيام قبل كده. تقدر تكمّل بكود تفعيل، أو تكلّم الدعم.'
+        ? `الرقم ده أخد تجربة ${TRIAL_DAYS} يوم قبل كده. تقدر تكمّل بكود تفعيل، أو تكلّم الدعم.`
         : describeDataError(created.error || 'unknown', true);
     // التراجع **بعد** إرجاع الرسالة مش قبلها: مسح حساب Auth بيرجّع حدث «مفيش
     // جلسة» بيعيد رسم الشاشة، فلو مسحناه الأول الطالب بيشوف الفورم فاضي من غير سبب.

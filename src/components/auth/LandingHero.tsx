@@ -1,5 +1,5 @@
 import { CalendarCheck, CheckCircle2, ChevronDown, Mail } from 'lucide-react';
-import { SUPPORT_EMAIL, supportMailtoUrl } from '../../lib/plans';
+import { SUPPORT_EMAIL, TRIAL_DAYS, supportMailtoUrl } from '../../lib/plans';
 import totals from '../../data/siteTotals.json';
 
 interface LandingHeroProps {
@@ -57,7 +57,7 @@ export const LandingHero = ({ isArabic, onShowPlans, onStart }: LandingHeroProps
       {/* شارة التجربة المجانية */}
       <span className="inline-flex w-fit items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-[11px] font-bold text-emerald-700">
         <CalendarCheck aria-hidden="true" className="w-3.5 h-3.5" />
-        {isArabic ? 'جرّب ٣ أيام مجانًا' : 'Free 3-day trial'}
+        {isArabic ? `جرّب ${TRIAL_DAYS} يوم مجانًا` : `Free ${TRIAL_DAYS}-day trial`}
       </span>
 
       <h1 className="text-3xl sm:text-4xl font-black leading-[1.4] text-slate-900">
@@ -130,7 +130,7 @@ export const LandingHero = ({ isArabic, onShowPlans, onStart }: LandingHeroProps
           onClick={onStart}
           className="w-fit min-h-[48px] px-6 rounded-xl bg-brand-blue hover:bg-brand-blue-dark text-white text-sm font-black transition-colors"
         >
-          {isArabic ? 'جرّب 3 أيام مجاناً' : 'Try 3 days free'}
+          {isArabic ? `جرّب ${TRIAL_DAYS} يوم مجاناً` : `Try ${TRIAL_DAYS} days free`}
         </button>
       )}
 
@@ -151,7 +151,7 @@ export const LandingHero = ({ isArabic, onShowPlans, onStart }: LandingHeroProps
           },
           {
             q: isArabic ? 'أبدأ إزاي؟' : 'How do I start?',
-            a: isArabic ? 'اعمل حساب وجرّب 3 أيام مجاناً، ولو عايز باقة معينة كلّمنا على الإيميل من زرار الباقة نفسها.' : 'Create an account and try 3 days free. For a specific plan, email us from that plan card.'
+            a: isArabic ? `اعمل حساب وجرّب ${TRIAL_DAYS} يوم مجاناً، ولو عايز باقة معينة كلّمنا على الإيميل من زرار الباقة نفسها.` : `Create an account and try ${TRIAL_DAYS} days free. For a specific plan, email us from that plan card.`
           }
         ].map(item => (
           <details key={item.q} className="rounded-2xl border border-slate-200 bg-white px-4 py-3">

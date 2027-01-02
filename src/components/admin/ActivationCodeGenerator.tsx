@@ -423,7 +423,7 @@ export const ActivationCodeGenerator: React.FC<ActivationCodeGeneratorProps> = (
                   <label className="block font-semibold text-slate-600 mb-1">{isArabic ? 'مدة الصلاحية' : 'Duration'}</label>
                   <label className="flex items-center gap-2 mb-1.5 text-[11px] text-slate-600 cursor-pointer">
                     <input type="checkbox" checked={trialMode} onChange={e => setTrialMode(e.target.checked)} />
-                    {isArabic ? `كود تجربة مجانية (${TRIAL_DAYS} أيام)` : `Free trial code (${TRIAL_DAYS} days)`}
+                    {isArabic ? `كود تجربة مجانية (${TRIAL_DAYS} يوم)` : `Free trial code (${TRIAL_DAYS} days)`}
                   </label>
                   <select
                     disabled={trialMode}

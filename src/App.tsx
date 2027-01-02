@@ -851,7 +851,7 @@ export const App: React.FC = () => {
    * آخر خطوة بقت الباقة وفيها خانة كود اختيارية (بطلب آدم، ٢٠/١٢/٢٠٢٦):
    *  - معاه كود صالح ⇒ الحساب بيتعمل **مفعّل** على باقة الكود، في نفس المعاملة
    *    اللي بتعلّم الكود Redeemed (القواعد بتتحقق من الاتنين بـgetAfter).
-   *  - من غير كود ⇒ تجربة ٣ أيام على الباقة اللي اختارها.
+   *  - من غير كود ⇒ تجربة ١٤ يوم على الباقة اللي اختارها.
    *  - كود غلط/مستخدم ⇒ مفيش حساب خالص، ورسالة واضحة، والتجربة تفضل متاحة.
    */
   const handleRegisterPending = async (
@@ -874,8 +874,8 @@ export const App: React.FC = () => {
           success: false,
           codeRejected: true,
           error: isArabic
-            ? '❌ الكود ده مش موجود. راجع الكود، أو كمّل من غير كود بتجربة ٣ أيام.'
-            : '❌ This activation code was not found. Check it, or continue on the 3-day trial without a code.'
+            ? `❌ الكود ده مش موجود. راجع الكود، أو كمّل من غير كود بتجربة ${TRIAL_DAYS} يوم.`
+            : `❌ This activation code was not found. Check it, or continue on the ${TRIAL_DAYS}-day trial without a code.`
         };
       }
       const matched = codeResult.data as GeneratedActivationCode;
@@ -884,8 +884,8 @@ export const App: React.FC = () => {
           success: false,
           codeRejected: true,
           error: isArabic
-            ? '❌ الكود ده اتستخدم قبل كده. تقدر تكمّل بتجربة ٣ أيام، أو تطلب كود جديد على الإيميل.'
-            : '❌ This code was already used. You can continue on the 3-day trial, or ask for a new code by email.'
+            ? `❌ الكود ده اتستخدم قبل كده. تقدر تكمّل بتجربة ${TRIAL_DAYS} يوم، أو تطلب كود جديد على الإيميل.`
+            : `❌ This code was already used. You can continue on the ${TRIAL_DAYS}-day trial, or ask for a new code by email.`
         };
       }
       if (matched.status === 'Revoked') {
@@ -893,8 +893,8 @@ export const App: React.FC = () => {
           success: false,
           codeRejected: true,
           error: isArabic
-            ? '❌ الكود ده ملغي من الإدارة. تقدر تكمّل بتجربة ٣ أيام، أو تطلب كود جديد على الإيميل.'
-            : '❌ This code was revoked by admin. You can continue on the 3-day trial, or ask for a new code by email.'
+            ? `❌ الكود ده ملغي من الإدارة. تقدر تكمّل بتجربة ${TRIAL_DAYS} يوم، أو تطلب كود جديد على الإيميل.`
+            : `❌ This code was revoked by admin. You can continue on the ${TRIAL_DAYS}-day trial, or ask for a new code by email.`
         };
       }
       if (codeStatusIssue(matched.status)) {
@@ -902,8 +902,8 @@ export const App: React.FC = () => {
           success: false,
           codeRejected: true,
           error: isArabic
-            ? '❌ الكود ده منتهي الصلاحية. تقدر تكمّل بتجربة ٣ أيام، أو تطلب كود جديد على الإيميل.'
-            : '❌ This code has expired. You can continue on the 3-day trial, or ask for a new code by email.'
+            ? `❌ الكود ده منتهي الصلاحية. تقدر تكمّل بتجربة ${TRIAL_DAYS} يوم، أو تطلب كود جديد على الإيميل.`
+            : `❌ This code has expired. You can continue on the ${TRIAL_DAYS}-day trial, or ask for a new code by email.`
         };
       }
       const codeMonths = Number(matched.durationMonths) || 0;
@@ -923,7 +923,7 @@ export const App: React.FC = () => {
     }
     const uid = account.uid;
     const nowIso = new Date().toISOString();
-    // التجربة ٣ أيام من دلوقتي: تاريخ الانتهاء لازم يبقى في المستقبل، وإلا الباقة
+    // التجربة ١٤ يوم من دلوقتي: تاريخ الانتهاء لازم يبقى في المستقبل، وإلا الباقة
     // بتتحسب منتهية من أول لحظة والطالب بيشوف Free في الداشبورد وإعداداته Basic.
     const trialEndIso = new Date(Date.now() + TRIAL_DAYS * DAY_MS).toISOString();
     // باقة الكود هي اللي بتتطبّق لو الطالب كتب كود: القواعد بتشترط إن
@@ -962,7 +962,7 @@ export const App: React.FC = () => {
       subscriptionExpiryDate: expiryIso,
       lastActivity: nowIso,
       overallProgress: 0,
-      notes: codePlan ? `Activated with code ${cleanCode}` : 'Registered with a 3-day trial on the chosen plan',
+      notes: codePlan ? `Activated with code ${cleanCode}` : `Registered with a ${TRIAL_DAYS}-day trial on the chosen plan`,
       registeredDevices: [currentDeviceInfo(nowIso)],
       uploadedPdfs: [],
       subjects: [],
@@ -1006,7 +1006,7 @@ export const App: React.FC = () => {
     };
 
     // ٢) الكتابة: بكود ⇒ ملف الطالب + تعليم الكود Redeemed في معاملة واحدة.
-    //    من غير كود ⇒ ملف تجربة ٣ أيام (نفس الشكل اللي القواعد بتقبله).
+    //    من غير كود ⇒ ملف تجربة ١٤ يوم (نفس الشكل اللي القواعد بتقبله).
     const created = codePlan
       ? await redeemCodeAndCreateStudent({
           code: cleanCode,
@@ -1028,28 +1028,28 @@ export const App: React.FC = () => {
       const message =
         created.error === 'code-redeemed'
           ? isArabic
-            ? '❌ الكود ده اتستخدم للتوّ على جهاز تاني. تقدر تكمّل بتجربة ٣ أيام.'
-            : '❌ This code was just redeemed on another device. You can continue on the 3-day trial.'
+            ? `❌ الكود ده اتستخدم للتوّ على جهاز تاني. تقدر تكمّل بتجربة ${TRIAL_DAYS} يوم.`
+            : `❌ This code was just redeemed on another device. You can continue on the ${TRIAL_DAYS}-day trial.`
           : created.error === 'code-revoked'
           ? isArabic
-            ? '❌ الكود ده ملغي من الإدارة. تقدر تكمّل بتجربة ٣ أيام.'
-            : '❌ This activation code was revoked. You can continue on the 3-day trial.'
+            ? `❌ الكود ده ملغي من الإدارة. تقدر تكمّل بتجربة ${TRIAL_DAYS} يوم.`
+            : `❌ This activation code was revoked. You can continue on the ${TRIAL_DAYS}-day trial.`
           : created.error === 'code-expired'
           ? isArabic
-            ? '❌ الكود ده منتهي الصلاحية. تقدر تكمّل بتجربة ٣ أيام.'
-            : '❌ This code has expired. You can continue on the 3-day trial.'
+            ? `❌ الكود ده منتهي الصلاحية. تقدر تكمّل بتجربة ${TRIAL_DAYS} يوم.`
+            : `❌ This code has expired. You can continue on the ${TRIAL_DAYS}-day trial.`
           : created.error === 'code-missing'
           ? isArabic
-            ? '❌ الكود مش موجود في قاعدة البيانات، تأكد منه أو كمّل بتجربة ٣ أيام.'
-            : '❌ The code is not in the database. Check it or continue on the 3-day trial.'
+            ? `❌ الكود مش موجود في قاعدة البيانات، تأكد منه أو كمّل بتجربة ${TRIAL_DAYS} يوم.`
+            : `❌ The code is not in the database. Check it or continue on the ${TRIAL_DAYS}-day trial.`
           : created.error === 'student-exists'
           ? isArabic
             ? '❌ فيه ملف طالب بالإيميل ده بالفعل. جرّب تسجيل الدخول.'
             : '❌ A student profile already exists for this email. Try signing in.'
           : created.error === 'trial-used'
           ? isArabic
-            ? '❌ الرقم ده أخد تجربة ٣ أيام قبل كده. تقدر تكمّل بكود تفعيل، أو تكلّم الدعم.'
-            : '❌ This phone number already used the 3-day trial. Continue with an activation code, or contact support.'
+            ? `❌ الرقم ده أخد تجربة ${TRIAL_DAYS} يوم قبل كده. تقدر تكمّل بكود تفعيل، أو تكلّم الدعم.`
+            : `❌ This phone number already used the ${TRIAL_DAYS}-day trial. Continue with an activation code, or contact support.`
           : describeDataError(created.error || 'unknown', isArabic);
       const rollback = () =>
         account.created ? deleteCurrentAuthUser() : adminSignOut();
@@ -1095,8 +1095,8 @@ export const App: React.FC = () => {
     } else {
       showToast(
         isArabic
-          ? `أهلاً يا ${p.nameAr}! تجربتك ٣ أيام بدأت على باقة ${planDisplayName(plan, true)}.`
-          : `Welcome ${p.nameAr}! Your 3-day trial started on ${planDisplayName(plan, false)}.`
+          ? `أهلاً يا ${p.nameAr}! تجربتك ${TRIAL_DAYS} يوم بدأت على باقة ${planDisplayName(plan, true)}.`
+          : `Welcome ${p.nameAr}! Your ${TRIAL_DAYS}-day trial started on ${planDisplayName(plan, false)}.`
       );
     }
 

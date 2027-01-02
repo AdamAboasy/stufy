@@ -23,7 +23,10 @@ const UID = 'student-1';
 const student = (over = {}) => ({
   id: UID, studentId: 'SSP-2026-0001', ownerUid: UID, email: 'a@b.com',
   isAdmin: false, status: 'Active', subscriptionPlan: 'Pro',
-  activationHistory: [{ id: 'trial-1', code: 'TRIAL', plan: 'Pro', durationDays: 3, isTrial: true, status: 'Active' }],
+  // القواعد بتشترط تاريخ انتهاء بصيغة ISO وبحد أقصى TRIAL_DAYS + يوم سماحية،
+  // فالفيكستشر لازم يكتبه زي ما الفورم بيكتبه بالظبط.
+  subscriptionExpiryDate: new Date(Date.now() + 14 * 86400000).toISOString(),
+  activationHistory: [{ id: 'trial-1', code: 'TRIAL', plan: 'Pro', durationDays: 14, isTrial: true, status: 'Active' }],
   trialStartedAt: serverTimestamp(),
   ...over
 });
