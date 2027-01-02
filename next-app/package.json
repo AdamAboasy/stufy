@@ -25,6 +25,10 @@
     "react-dom": "^19.3.1",
     "tailwind-merge": "^2.5.4"
   },
+  "overrides": {
+    "@grpc/grpc-js": "^1.14.7",
+    "websocket-driver": "^0.8.3"
+  },
   "devDependencies": {
     "@types/node": "^26.6.12",
     "@types/react": "^19.0.0",
