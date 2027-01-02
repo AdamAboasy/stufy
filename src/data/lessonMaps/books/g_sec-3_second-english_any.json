@@ -1,0 +1,1396 @@
+{
+ "bookKey": "g|sec-3|second-english|any",
+ "bookTitleAr": "English (Second Language), Third Secondary, Term 1",
+ "lang": "en",
+ "bookIssues": [
+  {
+   "code": "page-range",
+   "note": "The ministry index page ranges drift behind the book's printed folios, and the drift grows: lesson 1 is printed 8-10 while the index says 7-9, and by Unit 3 the index is three pages behind (Jobs around Us is printed 32-34, the index says 35-37). Every lesson was re-sliced from the book's own printed lesson headings and page footers before authoring, the same way ict|en was handled; the index was not edited."
+  }
+ ],
+ "skipped": [
+  {
+   "lessonId": "g|sec-3|second-english|any|12",
+   "reason": "Review 1 is an end-of-unit revision test (vocabulary, structure and a reading passage) spread over printed pages 43-46. It teaches no new content, so there is no map to draw from it."
+  }
+ ],
+ "lessons": [
+  {
+   "lessonId": "g|sec-3|second-english|any|0",
+   "index": 0,
+   "mindMap": {
+    "center": "Learning is the daily work that turns an ambition into a future",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Why we learn",
+      "points": [
+       "Learning helps us reach our dreams",
+       "Every student has a different goal for the future"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "What students do",
+      "points": [
+       "Study hard every day to learn new things and prepare for exams",
+       "Do the homework so what was taught in class gets practised"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "What learning gives",
+      "points": [
+       "Passing exams makes a student feel proud and happy",
+       "Education is the key to a bright future for everyone"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Ambition",
+      "points": [
+       "Ambition is the strong desire that gives you a reason to work hard",
+       "A clear goal keeps you moving forward even when the work is difficult"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "leads to"
+     },
+     {
+      "from": "b4",
+      "to": "b2",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "produces"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 40,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "اقرأ النص مرة، وحدد الجملة اللي بتقول ليه بنتعلم."
+     },
+     {
+      "minutes": 10,
+      "branch": "b1",
+      "do": "احفظ goal و ambition و education، واكتب تعريف كل واحدة في سطر."
+     },
+     {
+      "minutes": 10,
+      "branch": "b2",
+      "do": "اربط الكلمات الستة بتعريفاتها من تمرين 5، وبعدين اكتبها في الفقرة الناقصة."
+     },
+     {
+      "minutes": 8,
+      "branch": "b4",
+      "do": "اكتب هدفك للسنة الجاية في جملة، وسببك في جملة تانية."
+     },
+     {
+      "minutes": 6,
+      "branch": "b3",
+      "do": "حل أسئلة الاختيار الخمسة من غير ما ترجع للنص."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "goal = something you want to achieve"
+     },
+     {
+      "text": "ambition = a strong desire to do something"
+     },
+     {
+      "text": "education = getting new knowledge and skills"
+     }
+    ],
+    "practice": [
+     "كمّل تمرين الفقرة الناقصة، وبعده اكتب هدفك وخطتك في جملتين"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Studying only the night before the exam",
+      "right": "The text says students study hard every day, not once"
+     },
+     {
+      "wrong": "Using ambition and goal as one word",
+      "right": "Ambition is the strong desire; the goal is the thing you want to reach"
+     }
+    ]
+   },
+   "title": "Lesson 1: Learning for the Future",
+   "pages": [
+    7,
+    9
+   ]
+  },
+  {
+   "lessonId": "g|sec-3|second-english|any|1",
+   "index": 1,
+   "mindMap": {
+    "center": "The present continuous says what is happening at this moment, not every day",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Form",
+      "points": [
+       "am, is or are plus the verb with ing",
+       "He is working, they are studying, I am doing my homework"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Signals",
+      "points": [
+       "Look, Shh, right now, at the moment and this week point to the present continuous",
+       "A daily habit takes the present simple instead"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "What goes wrong",
+      "points": [
+       "Matching be with the wrong subject: I is studying is wrong",
+       "Leaving the verb without ing: she is read is wrong"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Omar and Ali",
+      "points": [
+       "Omar is studying plants for his science project",
+       "The two boys are trying their best because they have a big ambition"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b2",
+      "to": "b1",
+      "relation": "leads to"
+     },
+     {
+      "from": "b1",
+      "to": "b3",
+      "relation": "produces"
+     },
+     {
+      "from": "b4",
+      "to": "b1",
+      "relation": "depends on"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 40,
+    "steps": [
+     {
+      "minutes": 5,
+      "branch": "b4",
+      "do": "اقرأ الحوار، وحدد إيه اللي بيتعمل دلوقتي وإيه اللي عادة."
+     },
+     {
+      "minutes": 10,
+      "branch": "b1",
+      "do": "احفظ التركيب: فاعل + am/is/are + فعل + ing، واكتب 4 جمل عن نفسك."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "حدد كلمات الإشارة في تمارين الدرس، وقل كل واحدة بتدل على إيه."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "صحح الجمل الأربعة الغلط، واكتب سبب الغلط في كل واحدة."
+     },
+     {
+      "minutes": 7,
+      "branch": "b4",
+      "do": "اكتب 6 جمل عن مشروعك الحالي بالزمن المضارع المستمر."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "am, is, are + verb ing for what happens now"
+     },
+     {
+      "text": "Look, right now, at the moment, this week are the signals"
+     }
+    ],
+    "practice": [
+     "صحح جمل التمرين 3b، وبعدها اكتب فقرة عن مشروعك الحالي"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "I is studying for my exam",
+      "right": "I am studying, because I takes am"
+     },
+     {
+      "wrong": "She is read a book",
+      "right": "She is reading, because be must be followed by the ing form"
+     },
+     {
+      "wrong": "He work hard this year",
+      "right": "He is working hard, because this year can mean around now"
+     }
+    ]
+   },
+   "title": "Lesson 2: A School Project",
+   "pages": [
+    10,
+    11
+   ]
+  },
+  {
+   "lessonId": "g|sec-3|second-english|any|2",
+   "index": 2,
+   "mindMap": {
+    "center": "Success is a journey: set the goal, share the work, and keep the steps small",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "First step",
+      "points": [
+       "Setting goals is the first step to succeed",
+       "A clear ambition helps a student focus on the studies"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Obstacles",
+      "points": [
+       "Learning is not always easy and students meet challenges",
+       "Overcoming them needs effort and patience"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Teamwork",
+      "points": [
+       "Working together lets students share ideas and finish big projects on time",
+       "In a science project one draws the pictures while another writes the report"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Small steps",
+      "points": [
+       "Every small step is important to reach a great achievement",
+       "Success is a journey that requires patience"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "leads to"
+     },
+     {
+      "from": "b3",
+      "to": "b2",
+      "relation": "limits"
+     },
+     {
+      "from": "b2",
+      "to": "b4",
+      "relation": "feeds into"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 42,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "اقرأ النص، وسطّر الجملة اللي بتقول أول خطوة للنجاح."
+     },
+     {
+      "minutes": 10,
+      "branch": "b2",
+      "do": "اكتب التحديات اللي بتقابلك في المذاكرة، وجنب كل واحد حل."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "قسّم مشروع من موادك على شخصين، واكتب مين بيعمل إيه."
+     },
+     {
+      "minutes": 8,
+      "branch": "b4",
+      "do": "اكتب 3 خطوات صغيرة تقدر تعملها الأسبوع ده."
+     },
+     {
+      "minutes": 8,
+      "branch": "b1",
+      "do": "حل تمرين المرادفات والأضداد للكلمات الستة."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "setting goals is the first step to succeed"
+     },
+     {
+      "text": "success is a journey that requires patience and effort"
+     }
+    ],
+    "practice": [
+     "حل تمرين المرادفات والأضداد، وبعده اكتب خطتك في 3 خطوات"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Waiting for the big project to be easy",
+      "right": "The text says every small step counts, so start with one step"
+     },
+     {
+      "wrong": "Doing the whole project alone to save time",
+      "right": "Teamwork shares ideas and finishes the project on time"
+     }
+    ]
+   },
+   "title": "Lesson 3: Planning for Success",
+   "pages": [
+    12,
+    15
+   ]
+  },
+  {
+   "lessonId": "g|sec-3|second-english|any|3",
+   "index": 3,
+   "mindMap": {
+    "center": "A reflection post says what I want, how I will do it, and what I advise",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Headline",
+      "points": [
+       "A catchy title, and emojis are allowed",
+       "It tells the reader the topic before the first line"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "The goal",
+      "points": [
+       "State what you want to achieve",
+       "In the model post the goal is to improve English this year"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "The plan",
+      "points": [
+       "Explain how: how long and how often you will study",
+       "The model post plans thirty minutes every night"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Advice",
+      "points": [
+       "Share a tip or a positive thought using can or will",
+       "End on something the reader can do, like believing in yourself"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "leads to"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b3",
+      "to": "b4",
+      "relation": "produces"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 42,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "اقرأ البوست، وحدد العنوان والهدف والخطة والنصيحة في أربع سطور."
+     },
+     {
+      "minutes": 10,
+      "branch": "b2",
+      "do": "اكتب هدفك في جملة واحدة واضحة، من غير كلام زيادة."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "اكتب خطتك: كام دقيقة، كام مرة في الأسبوع، وهتعمل إيه."
+     },
+     {
+      "minutes": 8,
+      "branch": "b4",
+      "do": "اكتب نصيحة لزميلك بجملة فيها can أو will."
+     },
+     {
+      "minutes": 8,
+      "branch": "b1",
+      "do": "كمّل الفقرة الناقصة بالكلمات الستة، وراجع ترتيب أفكارك."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "headline, goal, plan, advice: the four parts of the post"
+     },
+     {
+      "text": "use can or will in the advice sentence"
+     }
+    ],
+    "practice": [
+     "اكتب بوست 6 جمل عن عاداتك وخطتك للسنة الجاية"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Writing the plan without a number",
+      "right": "The model post says thirty minutes every night, so give a time and a frequency"
+     },
+     {
+      "wrong": "Ending with a question only",
+      "right": "The tip asks for a positive thought with can or will"
+     }
+    ]
+   },
+   "title": "Lesson 4: A Social Media Reflection",
+   "pages": [
+    16,
+    20
+   ]
+  },
+  {
+   "lessonId": "g|sec-3|second-english|any|4",
+   "index": 4,
+   "mindMap": {
+    "center": "Sport builds a community through responsibility, respect and volunteering",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Responsibility",
+      "points": [
+       "Every player in the team has a big responsibility",
+       "It is our responsibility to help our community"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Respect",
+      "points": [
+       "Show respect to your team and to the other players",
+       "The coach says being a good person matters as much as being a good athlete"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Volunteering",
+      "points": [
+       "Volunteers give their time for free",
+       "They keep the local sports centre clean and safe"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Team",
+      "points": [
+       "A team plays and works together",
+       "Working together builds a stronger and happier community"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "leads to"
+     },
+     {
+      "from": "b3",
+      "to": "b4",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b2",
+      "to": "b4",
+      "relation": "produces"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 40,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "اقرأ النص، وحدد الجملة اللي بتقول المسؤولية على مين."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "فرّق بين good person و good athlete زي ما المدرب بيقول."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "اكتب ثلاث حاجات المتطوعين بيعملوها في المركز الرياضي."
+     },
+     {
+      "minutes": 8,
+      "branch": "b4",
+      "do": "اربط الكلمات السبع بتعريفاتها من تمرين 6."
+     },
+     {
+      "minutes": 8,
+      "branch": "b4",
+      "do": "حل أسئلة الصح والغلط، وبعدها اسأل زميلك سؤالين من تمرين Speaking."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "coach = a person who teaches people how to play a sport"
+     },
+     {
+      "text": "volunteer = a person who works for free to help others"
+     },
+     {
+      "text": "responsibility = something that is your duty to take care of"
+     }
+    ],
+    "practice": [
+     "اربط الكلمات بتعريفاتها، وبعدها جاوب أسئلة النص الخمسة"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Thinking sport is only about winning",
+      "right": "The text opens by saying sport is about more than winning games"
+     },
+     {
+      "wrong": "Saying the coach cares only about skills",
+      "right": "The coach says being a good person is as important as being a good athlete"
+     }
+    ]
+   },
+   "title": "Lesson 1: Sports for a Better Community",
+   "pages": [
+    21,
+    23
+   ]
+  },
+  {
+   "lessonId": "g|sec-3|second-english|any|5",
+   "index": 5,
+   "mindMap": {
+    "center": "Comparatives compare two things; superlatives single one out of a group",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Long adjectives",
+      "points": [
+       "more plus the adjective plus than, as in more expensive than silver",
+       "the most plus the adjective for the group, as in the most expensive phone"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Irregular forms",
+      "points": [
+       "good, better, the best",
+       "bad, worse, the worst"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Two or a group",
+      "points": [
+       "Two people or things take the comparative",
+       "One against the whole group takes the superlative"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "The community sports day",
+      "points": [
+       "It is on Saturday at nine in the morning at the local club",
+       "Children can play too, entry is free, bring a water bottle and wear sports shoes"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b3",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 44,
+    "steps": [
+     {
+      "minutes": 8,
+      "branch": "b4",
+      "do": "اقرأ بيانات اليوم الرياضي، وسجّل اليوم والوقت والمكان والدخول."
+     },
+     {
+      "minutes": 10,
+      "branch": "b1",
+      "do": "احفظ more + adjective + than و the most + adjective، واكتب مثالين لكل واحدة."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "احفظ good و better و the best، وكتب bad و worse و the worst."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "صحح الجمل الخمسة الغلط في تمرين Language in Use."
+     },
+     {
+      "minutes": 8,
+      "branch": "b3",
+      "do": "رتّب كلمات الجملتين، وبعدها اكتب فقرة عن لاعبك المفضل."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "long adjectives take more for the comparative and the most for the superlative"
+     },
+     {
+      "text": "good, better, the best and bad, worse, the worst are irregular"
+     }
+    ],
+    "practice": [
+     "صحح الجمل الخمسة الغلط، واكتب فقرة عن لاعبك المفضل"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Ali is most intelligent than Omar",
+      "right": "more intelligent than, because intelligent is a long adjective"
+     },
+     {
+      "wrong": "Gold is expensiver than silver",
+      "right": "more expensive than, because expensiver is not a word"
+     },
+     {
+      "wrong": "This is the worse film",
+      "right": "the worst film, because worse is the comparative"
+     }
+    ]
+   },
+   "title": "Lesson 2: Community Sports Events",
+   "pages": [
+    24,
+    26
+   ]
+  },
+  {
+   "lessonId": "g|sec-3|second-english|any|6",
+   "index": 6,
+   "mindMap": {
+    "center": "A sports hero is admired for the effort and the character, not only the medals",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "The heroes named",
+      "points": [
+       "Mohamed Salah is a footballer and the most successful Egyptian athlete",
+       "Farida Osman is a champion swimmer and Hassan Shehata was a coach and leader of the national team"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "What makes them heroes",
+      "points": [
+       "Salah shows respect to everyone and helps people in his village",
+       "Farida teaches that hard work is a big responsibility, and the heroes volunteer their time"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "The words for them",
+      "points": [
+       "heroes are admired for courage or great acts",
+       "champion, leader, national team and proud"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Talking about them",
+      "points": [
+       "In fast speech words join: help us sounds like hel-pus",
+       "Short and long vowels separate words like app, help, clean and online"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "produces"
+     },
+     {
+      "from": "b4",
+      "to": "b1",
+      "relation": "depends on"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 42,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "اقرأ النص، وحدد كل بطل ورياضته في جدول."
+     },
+     {
+      "minutes": 10,
+      "branch": "b2",
+      "do": "اكتب لكل بطل صفة واحدة عملها عشانها بطل."
+     },
+     {
+      "minutes": 8,
+      "branch": "b3",
+      "do": "اربط الكلمات الخمسة بتعريفاتها، واستخدم كل واحدة في جملة."
+     },
+     {
+      "minutes": 8,
+      "branch": "b4",
+      "do": "اقرأ الجمل بصوت عالي، ووصل الكلمات زي help us و clean it."
+     },
+     {
+      "minutes": 10,
+      "branch": "b1",
+      "do": "حل أسئلة النص، وبعدها اتكلم عن بطلك المفضل في 4 جمل."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "hero = a person admired for courage or great acts"
+     },
+     {
+      "text": "champion = a person who has defeated all others in a competition"
+     },
+     {
+      "text": "national team = the best players who play for their country"
+     }
+    ],
+    "practice": [
+     "اربط الكلمات بتعريفاتها، واكتب أربع جمل عن بطل رياضي"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Saying Hassan Shehata was a player",
+      "right": "The text says he was a great coach and leader of the national team"
+     },
+     {
+      "wrong": "Giving hero only to the winner",
+      "right": "The text adds volunteering and respect, not only medals"
+     }
+    ]
+   },
+   "title": "Lesson 3: Sports & Community Heroes",
+   "pages": [
+    27,
+    29
+   ]
+  },
+  {
+   "lessonId": "g|sec-3|second-english|any|7",
+   "index": 7,
+   "mindMap": {
+    "center": "Civic engagement is action in your own town, not talk",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "What it is",
+      "points": [
+       "Civic engagement means working together to make the community a better place",
+       "You do not have to be famous to be a hero"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "What the students did",
+      "points": [
+       "They decided to take action and became volunteers",
+       "Some cleaned the local park while others helped at the library"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "What it shows",
+      "points": [
+       "They showed great responsibility",
+       "They showed respect for their neighbours"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Writing about it",
+      "points": [
+       "I can help my community, we clean, helping others makes us proud",
+       "A paragraph of six to eight sentences about community participation"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "leads to"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "produces"
+     },
+     {
+      "from": "b4",
+      "to": "b2",
+      "relation": "depends on"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 40,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "اقرأ النص، وحدد معنى civic engagement في جملة واحدة."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "اكتب الحاجات اللي عملها الطلبة في المكانين."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "كمّل الفقرة الناقصة بالكلمات الستة، وراجع كل فراغ."
+     },
+     {
+      "minutes": 8,
+      "branch": "b4",
+      "do": "اكتب 3 جمل: أعمل إيه، نعمل إيه مع بعض، وإيه اللي بيحسسني بالفخر."
+     },
+     {
+      "minutes": 8,
+      "branch": "b4",
+      "do": "اقرأ فقرتك على زميل، وصحح أي جملة ناقصة فاعل أو فعل."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "civic engagement = working together to help others and improve the community"
+     },
+     {
+      "text": "responsibility and respect are what the students showed"
+     }
+    ],
+    "practice": [
+     "كمّل الفقرة الناقصة، واكتب فقرة عن مشاركتك في المجتمع"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Thinking a hero must be famous",
+      "right": "The text says you can be a hero by taking action in your own town"
+     },
+     {
+      "wrong": "Writing only about feelings",
+      "right": "The model paragraph asks for actions: what we clean, who we help"
+     }
+    ]
+   },
+   "title": "Lesson 4: Taking Action!",
+   "pages": [
+    30,
+    34
+   ]
+  },
+  {
+   "lessonId": "g|sec-3|second-english|any|8",
+   "index": 8,
+   "mindMap": {
+    "center": "Every job pairs a tool with people: code for the programmer, medicine for the doctor",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Amir the programmer",
+      "points": [
+       "He works in a small office and uses a computer every day",
+       "He can write code and create simple apps, and he shares ideas with his team"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Sana the doctor",
+      "points": [
+       "She works in a hospital and helps sick people",
+       "She gives medicine and talks to patients kindly"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "What they share",
+      "points": [
+       "Both use technology in their jobs",
+       "Both communicate with others and work together"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "The job words",
+      "points": [
+       "programmer, office, code, apps, medicine, patient, communicate",
+       "Each word matches one definition in the vocabulary task"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b3",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 40,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "اقرأ النص، وحدد شغل أمير ومكانه."
+     },
+     {
+      "minutes": 6,
+      "branch": "b2",
+      "do": "حدد شغل سنا وإيه اللي بتعمله كل يوم."
+     },
+     {
+      "minutes": 10,
+      "branch": "b4",
+      "do": "اربط الكلمات السبع بتعريفاتها، واكتب كل واحدة في جملة."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "حل أسئلة النص الأربعة، وبعدها قارن بين الوظيفتين في سطرين."
+     },
+     {
+      "minutes": 8,
+      "branch": "b4",
+      "do": "اسأل زميلك: عايز تشتغل مع الناس ولا مع الكمبيوتر، وليه."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "programmer = a person who writes code on a computer"
+     },
+     {
+      "text": "patient = a person who is sick and needs help"
+     },
+     {
+      "text": "communicate = to talk or share information with others"
+     }
+    ],
+    "practice": [
+     "اربط الكلمات السبع بتعريفاتها، واكتب فقرة قصيرة عن وظيفة تحبها"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Saying Sana builds apps",
+      "right": "Sana is a doctor: she gives medicine and talks to patients"
+     },
+     {
+      "wrong": "Forgetting that both jobs use technology",
+      "right": "The text ends by saying both use technology and work in a team"
+     }
+    ]
+   },
+   "title": "Lesson 1: Jobs around Us",
+   "pages": [
+    35,
+    37
+   ]
+  },
+  {
+   "lessonId": "g|sec-3|second-english|any|9",
+   "index": 9,
+   "mindMap": {
+    "center": "Can says what you are able to do; should says what is wise to do",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Can for ability",
+      "points": [
+       "subject plus can plus the base verb: she can read English",
+       "Negative cannot or can't, and the question puts can first: can you swim"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Should for advice",
+      "points": [
+       "subject plus should plus the base verb: he should sleep early",
+       "Negative shouldn't, and the question puts should first: should I drink more water"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Omar at work",
+      "points": [
+       "He logs in and checks his emails",
+       "He types reports and sends messages, and sometimes shares information online"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Staying safe",
+      "points": [
+       "Do not share personal information at work",
+       "Use the internet safely and responsibly"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b3",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b2",
+      "to": "b4",
+      "relation": "leads to"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 44,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b3",
+      "do": "اقرأ بيانات عمر، وسجّل هو بيعمل إيه كل يوم."
+     },
+     {
+      "minutes": 10,
+      "branch": "b1",
+      "do": "احفظ can + المصدر، واكتب 4 جمل عن قدراتك."
+     },
+     {
+      "minutes": 10,
+      "branch": "b2",
+      "do": "احفظ should + المصدر، واكتب 3 نصائح لزميلك."
+     },
+     {
+      "minutes": 10,
+      "branch": "b2",
+      "do": "صحح الجمل الخمسة الغلط: can plays، should to eat، can drives."
+     },
+     {
+      "minutes": 8,
+      "branch": "b4",
+      "do": "اكتب 3 حاجات مينفعش تشاركها أونلاين، وجنبها النصيحة بـ shouldn't."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "can and should are followed by the base verb without to"
+     },
+     {
+      "text": "cannot, can't, should not and shouldn't are the negatives"
+     }
+    ],
+    "practice": [
+     "صحح الجمل الخمسة، واكتب فقرة عن وظيفة أحلامك بـ can و should"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "She can plays tennis",
+      "right": "She can play tennis, because can takes the base verb"
+     },
+     {
+      "wrong": "You should to eat healthy food",
+      "right": "You should eat, with no to after should"
+     },
+     {
+      "wrong": "Sharing personal information at work",
+      "right": "The tip says you shouldn't share your information"
+     }
+    ]
+   },
+   "title": "Lesson 2: Technology at Work",
+   "pages": [
+    38,
+    40
+   ]
+  },
+  {
+   "lessonId": "g|sec-3|second-english|any|10",
+   "index": 10,
+   "mindMap": {
+    "center": "Good teamwork plus technology makes work easier, faster and better",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Teams in every job",
+      "points": [
+       "A teacher works with other teachers at school",
+       "A doctor works with nurses and an engineer with other engineers"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Why teams work",
+      "points": [
+       "People share ideas and help each other",
+       "Together they solve problems that one person cannot"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Technology in the team",
+      "points": [
+       "They send emails and share files",
+       "They can talk online, so distance stops mattering"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Stress in job words",
+      "points": [
+       "DOCtor and HOSpital are strong on the first part",
+       "comPUter and proGRAMmer are strong in the middle"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "leads to"
+     },
+     {
+      "from": "b3",
+      "to": "b2",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b4",
+      "to": "b1",
+      "relation": "compares with"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 42,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "اقرأ النص، وحدد مع مين بيشتغل كل واحد فيه."
+     },
+     {
+      "minutes": 10,
+      "branch": "b2",
+      "do": "اكتب فايدتين للشغل في فريق من النص."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "اكتب 4 جمل عن إزاي التكنولوجيا بتخلي الفريق يشتغل أسهل."
+     },
+     {
+      "minutes": 8,
+      "branch": "b4",
+      "do": "حدد المقطع القوي في doctor و computer و programmer و hospital."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "حل تمرين المرادفات للكلمات الثمانية."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "teamwork shares ideas and makes work easier, faster and better"
+     },
+     {
+      "text": "technology lets a team send emails, share files and talk online"
+     }
+    ],
+    "practice": [
+     "حل تمرين المرادفات، واكتب فقرة عن الشغل في فريق"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Saying technology replaces the team",
+      "right": "The text says technology helps the team communicate, not replace it"
+     },
+     {
+      "wrong": "Stressing the last part of DOCtor",
+      "right": "DOCtor is strong on the first part, comPUter in the middle"
+     }
+    ]
+   },
+   "title": "Lesson 3: Teamwork & Jobs",
+   "pages": [
+    41,
+    42
+   ]
+  },
+  {
+   "lessonId": "g|sec-3|second-english|any|11",
+   "index": 11,
+   "mindMap": {
+    "center": "Technology changes what each job can do, and safety is the same in all of them",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Three jobs, three uses",
+      "points": [
+       "A teacher uses technology to create lessons and videos",
+       "A doctor checks patients and writes reports, and a programmer writes code and creates apps"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "What technology gives",
+      "points": [
+       "People work faster and better",
+       "They learn new things every day"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "The blog post shape",
+      "points": [
+       "A title, a short introduction of one or two sentences, a body of two to four sentences and one ending sentence",
+       "Linking words: and, but, because, so, then"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Safety",
+      "points": [
+       "We should use technology safely and responsibly",
+       "It is dangerous to share personal information online"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "produces"
+     },
+     {
+      "from": "b3",
+      "to": "b1",
+      "relation": "requires"
+     },
+     {
+      "from": "b4",
+      "to": "b2",
+      "relation": "limits"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 40,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "اقرأ البوست، وسجّل استخدام كل وظيفة للتكنولوجيا."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "اكتب فايدتين للتكنولوجيا من النص، وواحدة من عندك."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "رتّب بوستك: عنوان، مقدمة سطرين، جسم 4 جمل، خاتمة جملة."
+     },
+     {
+      "minutes": 8,
+      "branch": "b4",
+      "do": "اكتب 3 قواعد أمان، وابدأ كل واحدة بـ should أو shouldn't."
+     },
+     {
+      "minutes": 8,
+      "branch": "b3",
+      "do": "كمّل الفقرة الناقصة بالكلمات الستة، وبعدها اكتب بوست 6 جمل."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "technology helps people work faster and better and learn new things"
+     },
+     {
+      "text": "a blog post: title, short introduction, body, one-sentence ending"
+     }
+    ],
+    "practice": [
+     "كمّل الفقرة الناقصة، واكتب بوست 6 جمل عن إزاي التكنولوجيا بتساعد الناس"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Writing the post as one long paragraph with no title",
+      "right": "The tip asks for a title, a short introduction, a body and an ending"
+     },
+     {
+      "wrong": "Using technology without limits",
+      "right": "The text says we should use it safely and responsibly"
+     }
+    ]
+   },
+   "title": "Lesson 4: Jobs and Technology",
+   "pages": [
+    43,
+    46
+   ]
+  }
+ ]
+}

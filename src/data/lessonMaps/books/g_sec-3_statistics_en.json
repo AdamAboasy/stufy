@@ -1,0 +1,1741 @@
+{
+ "bookKey": "g|sec-3|statistics|en",
+ "bookTitleAr": "Statistics, Third Secondary (literary), Term 1 (English edition)",
+ "lang": "en",
+ "bookIssues": [
+  {
+   "code": "page-range",
+   "lessonId": "g|sec-3|statistics|en|14",
+   "note": "The ministry index gives the last subject one page (136-136); it continues past that in the PDF. The map was written from the subject text that is available plus the lesson bank, and the index was not edited."
+  }
+ ],
+ "lessons": [
+  {
+   "lessonId": "g|sec-3|statistics|en|0",
+   "index": 0,
+   "title": "1 - 1 Correlation",
+   "pages": [
+    4,
+    15
+   ],
+   "mindMap": {
+    "center": "Correlation describes the direction and strength of a relation between two variables",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Meaning",
+      "points": [
+       "It gives the degree and the type of the relation between two variables",
+       "Both rise or both fall: direct correlation",
+       "One rises while the other falls: inverse correlation",
+       "A weak relation means one variable does not help predict the other"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Scatter diagram",
+      "points": [
+       "A plot of ordered pairs (x, y)",
+       "Points spread everywhere means no correlation",
+       "Points rising on a line means direct, falling means inverse"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Correlation coefficient",
+      "points": [
+       "Bounded between -1 and 1",
+       "r = 1 is perfect direct, r = -1 is perfect inverse, r = 0 means no linear relation",
+       "Strength is read from the absolute value: -0.8 is stronger than 0.5"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Pearson and Spearman",
+      "points": [
+       "Pearson works on the values themselves and needs quantitative data",
+       "Spearman works on ranks, so repeated values take the mean rank",
+       "Spearman: r = 1 - 6 times the sum of d squared over n(n squared - 1)"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b4",
+      "to": "b3",
+      "relation": "produces"
+     },
+     {
+      "from": "b3",
+      "to": "b1",
+      "relation": "explains"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 45,
+    "steps": [
+     {
+      "minutes": 5,
+      "branch": "b1",
+      "do": "اقرا مثال ضغط الدم والعمر، وحدد نوع العلاقة قبل ما تكمل."
+     },
+     {
+      "minutes": 5,
+      "branch": "b2",
+      "do": "ارسم شكل الانتشار لأي جدول قدامك، وشوف النقط بتصعد ولا بتنزل."
+     },
+     {
+      "minutes": 6,
+      "branch": "b3",
+      "do": "احفظ مدى r من -1 لـ 1، وقارن القيم بالقيمة المطلقة."
+     },
+     {
+      "minutes": 13,
+      "branch": "b4",
+      "do": "حل مسألة بيرسون: اطلع مج س، مج ص، مج س ص، مج س²، مج ص²، وبعدين عوّض."
+     },
+     {
+      "minutes": 12,
+      "branch": "b4",
+      "do": "رتّب القيمتين، اطرح الرتب، اطلع مج د²، وعوّض في سبيرمان."
+     },
+     {
+      "minutes": 4,
+      "branch": "b3",
+      "do": "راجع الغلطات اللي تحت، وحل 5 أسئلة من البنك."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "r بين -1 و 1، و|r| = 1 معناها ارتباط تام"
+     },
+     {
+      "label": "Spearman",
+      "formula": "r = 1 - (6 × Σd²) ÷ n(n² - 1)"
+     }
+    ],
+    "practice": [
+     "احسب بيرسون وسبيرمان لنفس البيانات وقارن الرقمين",
+     "حوّل جدولين لشكل انتشار قبل أي حساب"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Reading strength from the sign, so -0.8 looks weaker than 0.5",
+      "right": "Strength is the absolute value; the sign only gives the direction"
+     },
+     {
+      "wrong": "Running Spearman on the raw values without ranking",
+      "right": "Rank each variable first, then subtract the ranks"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|en|1",
+   "index": 1,
+   "title": "1 - 2 Regression",
+   "pages": [
+    16,
+    27
+   ],
+   "mindMap": {
+    "center": "Regression turns a relation into an equation that predicts one variable from the other",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Meaning",
+      "points": [
+       "Predicts one variable given the value of the other",
+       "The dependent variable is the one being predicted",
+       "Simple, multiple and non-linear are the types named in the lesson"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "The line",
+      "points": [
+       "y = a + b x, where b is the regression coefficient or slope",
+       "The sign of b matches the sign of r",
+       "a is where the line cuts the y axis"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Least squares",
+      "points": [
+       "Chooses a and b so the sum of squared errors is smallest",
+       "b uses the sums of x, y, xy and x squared",
+       "a = mean of y minus b times mean of x"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Limits of prediction",
+      "points": [
+       "Predict inside the range of x used to fit the line",
+       "Error = actual value minus predicted value",
+       "Points exactly on the line give r = 1 or -1 and zero error"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b3",
+      "to": "b2",
+      "relation": "produces"
+     },
+     {
+      "from": "b2",
+      "to": "b4",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b4",
+      "to": "b1",
+      "relation": "depends on"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 40,
+    "steps": [
+     {
+      "minutes": 5,
+      "branch": "b1",
+      "do": "حدد في مسألة السيارات مين المتغير التابع ومين المستقل."
+     },
+     {
+      "minutes": 6,
+      "branch": "b2",
+      "do": "احفظ y = a + b x، واربط إشارة b بإشارة r."
+     },
+     {
+      "minutes": 14,
+      "branch": "b3",
+      "do": "احسب b من القانون، وبعدها a من المتوسطات، واكتب المعادلة."
+     },
+     {
+      "minutes": 10,
+      "branch": "b4",
+      "do": "احسب تنبؤ عند قيمة جوه المدى، وقارنه بالقيمة الفعلية."
+     },
+     {
+      "minutes": 5,
+      "branch": "b3",
+      "do": "راجع الغلطات، وحل مسألتين تنبؤ من البنك."
+     }
+    ],
+    "memorize": [
+     {
+      "label": "Least squares slope",
+      "formula": "b = [nΣxy - ΣxΣy] ÷ [nΣx² - (Σx)²]"
+     },
+     {
+      "label": "Intercept",
+      "formula": "a = ȳ - b x̄"
+     }
+    ],
+    "practice": [
+     "احسب معادلة الدرس وتنبأ عند x = 35 وقارن بالكتاب"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Swapping dependent and independent variables",
+      "right": "The dependent variable is the one you predict"
+     },
+     {
+      "wrong": "Predicting far outside the fitted range of x",
+      "right": "Prediction is only meaningful inside the range used to fit"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|en|2",
+   "index": 2,
+   "title": "2 - 1 Stem-and-Leaf Data Representation",
+   "pages": [
+    28,
+    33
+   ],
+   "mindMap": {
+    "center": "A stem-and-leaf plot keeps every value and shows its repetition",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Stem and leaf",
+      "points": [
+       "The stem holds the tens, the leaf holds the units",
+       "A leaf is a single digit, so the stem carries the rest",
+       "The key states how to read it, for example 2|5 means 25"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Ordering",
+      "points": [
+       "Leaves are sorted ascending inside each stem",
+       "The number of leaves equals the number of values",
+       "A stem with no leaves is dropped"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Double plot",
+      "points": [
+       "Two data sets share one stem, leaves right and left",
+       "The comparison becomes visible at a glance"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Measures from the plot",
+      "points": [
+       "Median is the middle value after ordering",
+       "Mode is the most frequent value",
+       "Range is the largest minus the smallest",
+       "Mean is the sum over the count"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b4",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b2",
+      "to": "b4",
+      "relation": "depends on"
+     },
+     {
+      "from": "b3",
+      "to": "b2",
+      "relation": "compares with"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 25,
+    "steps": [
+     {
+      "minutes": 4,
+      "branch": "b1",
+      "do": "اقرا المفتاح، وحوّل 5 أوراق لأرقام كاملة."
+     },
+     {
+      "minutes": 5,
+      "branch": "b2",
+      "do": "رتّب أوراق مجموعة تصاعدي، وعدّهم يقابلوا عدد القيم."
+     },
+     {
+      "minutes": 4,
+      "branch": "b3",
+      "do": "ارسم تمثيل مزدوج لمجموعتين في نفس الشكل."
+     },
+     {
+      "minutes": 8,
+      "branch": "b4",
+      "do": "طلع الوسيط والمنوال والمدى من التمثيل من غير ما تكتب القيم كلها."
+     },
+     {
+      "minutes": 4,
+      "branch": "b1",
+      "do": "راجع الغلطات، وحل 5 أسئلة من البنك."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "Stem = tens, leaf = units, and the key fixes the reading"
+     },
+     {
+      "text": "Median is the middle after ordering, mode is the most frequent"
+     }
+    ],
+    "practice": [
+     "حوّل جدول 30 قيمة لتمثيل ساق وأوراق وتأكد إن عدد الأوراق 30"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Reading 2|5 as 2.5 or 52",
+      "right": "The key says 2|5 = 25: stem tens, leaf units"
+     },
+     {
+      "wrong": "Forgetting to order the leaves",
+      "right": "Order first, then count to the middle value"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|en|3",
+   "index": 3,
+   "title": "2 - 2 Quartiles and their graphic representation",
+   "pages": [
+    34,
+    43
+   ],
+   "mindMap": {
+    "center": "Quartiles cut ordered data into four parts, and the box plot draws them",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "The three quartiles",
+      "points": [
+       "Three values divide ordered data into four equal parts",
+       "Q1 has a quarter of the data before it",
+       "Q3 has three quarters before it",
+       "Q2 is the median itself"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Ranks",
+      "points": [
+       "If n+1 is divisible by 4, rank of Q1 = (n+1)/4",
+       "Rank of Q3 = 3(n+1)/4",
+       "Otherwise split the data in halves and take each half's median"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Box plot",
+      "points": [
+       "The box runs from Q1 to Q3",
+       "The line inside the box is the median",
+       "Whiskers reach the smallest and largest values",
+       "Box length = Q3 minus Q1"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "From a frequency table",
+      "points": [
+       "Build the cumulative frequency first",
+       "Rank of Q1 = n/4 and rank of Q3 = 3n/4",
+       "Interpolate inside the class"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "depends on"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b4",
+      "to": "b2",
+      "relation": "produces"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 35,
+    "steps": [
+     {
+      "minutes": 4,
+      "branch": "b1",
+      "do": "افهم إن Q1 و Q3 بيقسموا البيانات لأربع أقسام، وإن Q2 هو الوسيط."
+     },
+     {
+      "minutes": 9,
+      "branch": "b2",
+      "do": "رتّب القيم، احسب رتبة Q1 و Q3، وطلع القيم."
+     },
+     {
+      "minutes": 8,
+      "branch": "b3",
+      "do": "ارسم الصندوق من Q1 لـ Q3، وحط الوسيط، وقيس الطول."
+     },
+     {
+      "minutes": 10,
+      "branch": "b4",
+      "do": "حل مسألة جدول تكراري: تكرار متجمع، رتبة Q1 و Q3، واستكمال."
+     },
+     {
+      "minutes": 4,
+      "branch": "b1",
+      "do": "راجع الغلطات، وحل 5 أسئلة من البنك."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "Q2 is the median; the box runs from Q1 to Q3"
+     },
+     {
+      "label": "Quartile ranks",
+      "formula": "Q1 = (n+1)/4, Q3 = 3(n+1)/4"
+     }
+    ],
+    "practice": [
+     "طلع الرباعيات لمجموعتين وقارن الصندوقين"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Using n/4 as the rank even when n+1 is not divisible by 4",
+      "right": "Otherwise split into halves and take each half's median"
+     },
+     {
+      "wrong": "Taking the box length as Q1 to the largest value",
+      "right": "Box length is Q3 minus Q1; whiskers are separate"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|en|4",
+   "index": 4,
+   "title": "2 - 3 Semi-interquartile range",
+   "pages": [
+    44,
+    49
+   ],
+   "mindMap": {
+    "center": "Semi-interquartile range measures the spread of the middle half",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Idea",
+      "points": [
+       "Measures the spread of the middle of the data, not all of it",
+       "Less affected by extreme values than the range",
+       "Read with the median, not instead of it"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Formula",
+      "points": [
+       "Semi-interquartile range = (Q3 - Q1) / 2",
+       "The quartile deviation is the same quantity under another name"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Strength and weakness",
+      "points": [
+       "Simple to compute",
+       "Works with data that contains outliers",
+       "Weakness: it ignores values outside the middle half"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "From a frequency table",
+      "points": [
+       "Rank of Q1 = n/4, rank of Q3 = 3n/4",
+       "Read Q1 and Q3 from the cumulative frequency",
+       "Then apply the formula"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b4",
+      "to": "b2",
+      "relation": "produces"
+     },
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "explains"
+     },
+     {
+      "from": "b3",
+      "to": "b2",
+      "relation": "compares with"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 25,
+    "steps": [
+     {
+      "minutes": 4,
+      "branch": "b1",
+      "do": "افهم إنه بيقيس النص الأوسط، فالقيم الشاذة ما بتقلبهوش."
+     },
+     {
+      "minutes": 5,
+      "branch": "b2",
+      "do": "احفظ القانون (Q3 - Q1) ÷ 2، وطبّقه على مثال الكتاب."
+     },
+     {
+      "minutes": 6,
+      "branch": "b3",
+      "do": "اكتب ميزة وعيب، وقارن بالمدى على نفس البيانات."
+     },
+     {
+      "minutes": 7,
+      "branch": "b4",
+      "do": "حل مسألة الجدول التكراري: رتبة Q1 = n ÷ 4 ورتبة Q3 = 3n ÷ 4."
+     },
+     {
+      "minutes": 3,
+      "branch": "b2",
+      "do": "حل 4 أسئلة من البنك."
+     }
+    ],
+    "memorize": [
+     {
+      "label": "Semi-interquartile range",
+      "formula": "SIR = (Q3 - Q1) ÷ 2"
+     },
+     {
+      "text": "رتبة Q1 = n ÷ 4 ورتبة Q3 = 3n ÷ 4 في الجدول التكراري"
+     }
+    ],
+    "practice": [
+     "احسب نصف المدى للاختبارين وقارن تشتت الدرجات"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Computing Q3 - Q1 and forgetting to halve it",
+      "right": "The semi range is half the interquartile range"
+     },
+     {
+      "wrong": "Using the smallest and largest values",
+      "right": "The formula uses Q1 and Q3, which is why outliers do not move it"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|en|5",
+   "index": 5,
+   "title": "3 - 1 Calculating Probability",
+   "pages": [
+    50,
+    67
+   ],
+   "mindMap": {
+    "center": "Probability counts the outcomes of an event against the sample space",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Experiment and sample space",
+      "points": [
+       "A random experiment has known possible outcomes and an unknown result",
+       "The sample space is the set of all outcomes",
+       "Two coin tosses give 4 outcomes, three give 8",
+       "A tree diagram lists the outcomes without missing one"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Events and operations",
+      "points": [
+       "Union, intersection, difference and complement",
+       "De Morgan's laws move a complement over a union or an intersection",
+       "A sure event has probability 1, an impossible event 0"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Calculating probability",
+      "points": [
+       "P(A) = number of outcomes in A over the number in the sample space",
+       "All probabilities in the sample space add to 1",
+       "P(A complement) = 1 - P(A)"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Mutually exclusive events",
+      "points": [
+       "Exclusive means the intersection is empty, so add the probabilities",
+       "Otherwise subtract the intersection",
+       "General rule: P(A union B) = P(A) + P(B) - P(A intersect B)"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b3",
+      "relation": "depends on"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b4",
+      "to": "b3",
+      "relation": "explains"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 85,
+    "steps": [
+     {
+      "minutes": 12,
+      "branch": "b1",
+      "do": "اكتب فضاء العينة لرمي حجر نرد مرتين، وعدّ عناصره."
+     },
+     {
+      "minutes": 16,
+      "branch": "b2",
+      "do": "طلع أ ∪ ب و أ ∩ ب و أ ناقص ب من نفس الفضاء، وقارن العناصر."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "جرّب قانوني دي مورجان على نفس المثال."
+     },
+     {
+      "minutes": 16,
+      "branch": "b3",
+      "do": "احسب P(A) بعدّ العناصر، وتأكد إن المجموع 1."
+     },
+     {
+      "minutes": 12,
+      "branch": "b4",
+      "do": "حل مسألة حدثين متنافيين وغير متنافيين، ولاحظ الطرح."
+     },
+     {
+      "minutes": 11,
+      "branch": "b3",
+      "do": "حل 10 أسئلة من البنك."
+     },
+     {
+      "minutes": 10,
+      "branch": "b1",
+      "do": "راجع شجرة النواتج، وتأكد إنك ما نسيتش ناتج."
+     }
+    ],
+    "memorize": [
+     {
+      "label": "Probability",
+      "formula": "P(A) = n(A) ÷ n(sample space)"
+     },
+     {
+      "label": "Addition rule",
+      "formula": "P(A ∪ B) = P(A) + P(B) - P(A ∩ B)"
+     }
+    ],
+    "practice": [
+     "مثّل فضاء عينة سحب بطاقتين بإحالة بالشجرة وعدّ العناصر"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Counting the sample space wrongly with replacement (8 instead of 64)",
+      "right": "With replacement each draw multiplies: 8 × 8 = 64"
+     },
+     {
+      "wrong": "Adding probabilities of events that are not exclusive",
+      "right": "Subtract the intersection when the events overlap"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|en|6",
+   "index": 6,
+   "title": "3 - 2 Conditional Probability",
+   "pages": [
+    68,
+    76
+   ],
+   "mindMap": {
+    "center": "Conditional probability recomputes a chance after we know something happened",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Meaning",
+      "points": [
+       "P(A given B) is the chance of A when B is known to have happened",
+       "The condition shrinks the sample space to B",
+       "Order matters: P(A given B) is not P(B given A)"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Formula",
+      "points": [
+       "P(A given B) = P(A intersect B) / P(B), with P(B) above zero",
+       "So P(A intersect B) = P(A given B) times P(B)"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Condition and complement",
+      "points": [
+       "P(A) = P(A intersect B) + P(A intersect B complement)",
+       "The same formula works on the complement event"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Addition rules",
+      "points": [
+       "Exclusive events: P(A intersect B) = 0, so just add",
+       "Otherwise subtract the intersection",
+       "P(A complement) = 1 - P(A)"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b2",
+      "to": "b1",
+      "relation": "explains"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b4",
+      "to": "b3",
+      "relation": "depends on"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 40,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "افهم إن الشرط بيقلل فضاء العينة، واقرا P(A|B) بالترتيب الصح."
+     },
+     {
+      "minutes": 10,
+      "branch": "b2",
+      "do": "احفظ القانون، وحل مسألة تجيب P(A∩B) من P(A|B) و P(B)."
+     },
+     {
+      "minutes": 10,
+      "branch": "b3",
+      "do": "حل مسألة فيها B و B'، واطلع P(A) من مجموع الحدين."
+     },
+     {
+      "minutes": 10,
+      "branch": "b4",
+      "do": "راجع قانون الجمع، وحدد إمتى تطرح التقاطع."
+     },
+     {
+      "minutes": 4,
+      "branch": "b2",
+      "do": "حل 5 أسئلة من البنك."
+     }
+    ],
+    "memorize": [
+     {
+      "label": "Conditional probability",
+      "formula": "P(A|B) = P(A ∩ B) ÷ P(B)"
+     },
+     {
+      "label": "Multiplication",
+      "formula": "P(A ∩ B) = P(A|B) × P(B)"
+     }
+    ],
+    "practice": [
+     "احسب P(A|B) و P(B|A) من نفس المعطيات وقارن"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Dividing by P(A) instead of P(B)",
+      "right": "The denominator is the condition event"
+     },
+     {
+      "wrong": "Treating P(A|B) and P(B|A) as the same number",
+      "right": "Swapping the order changes the denominator"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|en|7",
+   "index": 7,
+   "title": "3 - 3 Independent Events",
+   "pages": [
+    77,
+    85
+   ],
+   "mindMap": {
+    "center": "Independent events: one happening does not change the other's chance",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Definition",
+      "points": [
+       "Independent exactly when P(A intersect B) = P(A) times P(B)",
+       "Tested with numbers, not with how the events look"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "When it holds",
+      "points": [
+       "Drawing with replacement keeps the ratio, so events are independent",
+       "Drawing without replacement changes the ratio, so they are not",
+       "A die and a coin at the same time are independent"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Independence and complements",
+      "points": [
+       "If A and B are independent, so are A and B complement",
+       "Same for the complements of both"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Rules that use independence",
+      "points": [
+       "P(A intersect B) = P(A) times P(B)",
+       "P(A union B) = P(A) + P(B) - P(A) times P(B)",
+       "P(A minus B) = P(A) times P(B complement)"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b4",
+      "relation": "produces"
+     },
+     {
+      "from": "b2",
+      "to": "b1",
+      "relation": "explains"
+     },
+     {
+      "from": "b3",
+      "to": "b1",
+      "relation": "depends on"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 40,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "احفظ شرط الاستقلال، وجرّبه على مثال رقمي."
+     },
+     {
+      "minutes": 10,
+      "branch": "b2",
+      "do": "صنّف 6 مواقف من الدرس: بإحالة ولا بدون، ومستقلين ولا لأ."
+     },
+     {
+      "minutes": 12,
+      "branch": "b4",
+      "do": "حل مسألة اتحاد حدثين مستقلين، وطبّق الطرح بالمضروب."
+     },
+     {
+      "minutes": 8,
+      "branch": "b3",
+      "do": "برهن إن A و B' مستقلين."
+     },
+     {
+      "minutes": 4,
+      "branch": "b1",
+      "do": "حل 5 أسئلة من البنك."
+     }
+    ],
+    "memorize": [
+     {
+      "label": "Independence",
+      "formula": "P(A ∩ B) = P(A) × P(B)"
+     },
+     {
+      "label": "Union of independent events",
+      "formula": "P(A ∪ B) = P(A) + P(B) - P(A)×P(B)"
+     }
+    ],
+    "practice": [
+     "حل مسألة سحب كرتين بإحالة وبدونها وقارن الاحتمالين"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Assuming any two different events are independent",
+      "right": "Check the numbers against the product rule"
+     },
+     {
+      "wrong": "Using the plain addition rule and forgetting the product term",
+      "right": "For independent events subtract P(A) times P(B)"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|en|8",
+   "index": 8,
+   "title": "4 - 1 Discrete random variable",
+   "pages": [
+    86,
+    92
+   ],
+   "mindMap": {
+    "center": "A random variable turns every outcome into a number",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Random variable",
+      "points": [
+       "A function from the sample space to the real numbers",
+       "Its domain is the sample space, its image is real numbers",
+       "Discrete means a finite or countable range"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Range",
+      "points": [
+       "The range is every value the variable can take",
+       "Number of heads in three tosses: 0, 1, 2, 3",
+       "Values with probability zero are not in the range"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Probability distribution",
+      "points": [
+       "A table of each value with its probability",
+       "The probabilities must add to 1",
+       "A missing probability is found by subtracting the rest from 1"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Distribution function",
+      "points": [
+       "d(x) is a rule that gives the probability of each value",
+       "The unknown constant is found from the sum equals 1 condition"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "produces"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b3",
+      "to": "b4",
+      "relation": "compares with"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 35,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "حوّل نواتج تجربة لرقم: عدد الصور، مجموع العددين."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "اكتب مدى المتغير للتجربة، وتأكد إنه فيه كل القيم الممكنة بس."
+     },
+     {
+      "minutes": 14,
+      "branch": "b3",
+      "do": "اعمل جدول التوزيع، واتأكد إن مجموع الاحتمالات 1."
+     },
+     {
+      "minutes": 7,
+      "branch": "b4",
+      "do": "طلع الثابت من شرط المجموع = 1، واكتب التوزيع كامل."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "مجموع احتمالات التوزيع = 1"
+     },
+     {
+      "text": "المتقطع مداه مجموعة منتهية أو قابلة للحصر"
+     }
+    ],
+    "practice": [
+     "اكتب توزيع مجموع كرتين مسحوبتين من صندوقين"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Leaving the distribution without checking the sum",
+      "right": "The missing probability is 1 minus the rest"
+     },
+     {
+      "wrong": "Including impossible values in the range",
+      "right": "The range holds only values with positive probability"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|en|9",
+   "index": 9,
+   "title": "4 - 2 Expectation (mean) and Variance of a Discrete Random Variable",
+   "pages": [
+    93,
+    99
+   ],
+   "mindMap": {
+    "center": "Expectation is the centre of the distribution, variance is the spread around it",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Expectation",
+      "points": [
+       "Mu = the sum of x times d(x)",
+       "It is the mean the distribution centres on"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Variance",
+      "points": [
+       "Variance = sum of x squared times d(x), minus mu squared",
+       "It measures spread around the mean",
+       "Always positive"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "الانحراف المعياري ومعامل الاختلاف",
+      "points": [
+       "Standard deviation is the square root of the variance",
+       "Coefficient of variation = standard deviation over mean, as a percentage",
+       "Used to compare distributions with different units"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "depends on"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "produces"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 30,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "احسب التوقع: اضرب كل قيمة في احتمالها واجمع."
+     },
+     {
+      "minutes": 10,
+      "branch": "b2",
+      "do": "اطلع x² × d(x)، اجمعهم، واطرح مربع التوقع."
+     },
+     {
+      "minutes": 8,
+      "branch": "b3",
+      "do": "خد جذر التباين، وقارن حجمه بحجم القيم."
+     },
+     {
+      "minutes": 6,
+      "branch": "b3",
+      "do": "احسب معامل الاختلاف لتوزيعين، وقول أنهي واحد أكثر تشتتًا."
+     }
+    ],
+    "memorize": [
+     {
+      "label": "Expectation",
+      "formula": "μ = Σ x·d(x)"
+     },
+     {
+      "label": "Variance",
+      "formula": "σ² = Σ x²·d(x) - μ²"
+     }
+    ],
+    "practice": [
+     "احسب التوقع والتباين لتوزيع فيه احتمال مجهول بعد ما تطلعه"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Subtracting mu instead of mu squared",
+      "right": "Variance subtracts the square of the mean"
+     },
+     {
+      "wrong": "Taking the variance as the standard deviation",
+      "right": "The standard deviation is its square root"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|en|10",
+   "index": 10,
+   "title": "4 - 3 Geometric and Binomial Distributions",
+   "pages": [
+    100,
+    107
+   ],
+   "mindMap": {
+    "center": "Bernoulli trials underlie both distributions; the difference is when we stop counting",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Bernoulli trial",
+      "points": [
+       "Two outcomes only: success and failure",
+       "The success probability p stays fixed each trial"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Geometric distribution",
+      "points": [
+       "Counts trials until the first success",
+       "P(X = k) = (1 - p) to the k - 1, times p",
+       "Mean = 1/p and variance = (1 - p)/p squared"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Binomial distribution",
+      "points": [
+       "Counts successes in n independent trials",
+       "P(X = k) = n choose k times p to the k times (1 - p) to the n - k",
+       "Mean = n p and variance = n p (1 - p)"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Telling them apart",
+      "points": [
+       "First success: geometric",
+       "Fixed number of trials with a count of successes: binomial"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "produces"
+     },
+     {
+      "from": "b1",
+      "to": "b3",
+      "relation": "produces"
+     },
+     {
+      "from": "b4",
+      "to": "b3",
+      "relation": "compares with"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 40,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "حدد شروط بيرنولي في مثال من الكتاب."
+     },
+     {
+      "minutes": 10,
+      "branch": "b2",
+      "do": "حل مسألة أول نجاح في المحاولة التالتة."
+     },
+     {
+      "minutes": 12,
+      "branch": "b3",
+      "do": "حل مسألة ذي الحدين: اكتب n choose k، وبعدها اضرب."
+     },
+     {
+      "minutes": 8,
+      "branch": "b4",
+      "do": "قارن مسألتين: واحدة عن أول نجاح وواحدة عن عدد النجاحات."
+     },
+     {
+      "minutes": 4,
+      "branch": "b2",
+      "do": "حل 5 أسئلة من البنك."
+     }
+    ],
+    "memorize": [
+     {
+      "label": "Geometric",
+      "formula": "P(X = k) = (1 - p)^(k-1) × p"
+     },
+     {
+      "label": "Binomial",
+      "formula": "P(X = k) = nCk × p^k × (1 - p)^(n-k)"
+     }
+    ],
+    "practice": [
+     "احسب احتمال أول نجاح بعد 3 فشل، وقارنه باحتمال النجاح في المحاولة الرابعة"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Using the binomial formula for a first-success question",
+      "right": "First success is geometric"
+     },
+     {
+      "wrong": "Reading first success after 3 failures as k = 3",
+      "right": "That is the fourth trial, so k = 4"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|en|11",
+   "index": 11,
+   "title": "4 - 4 Density function of the continuous random variable",
+   "pages": [
+    108,
+    115
+   ],
+   "mindMap": {
+    "center": "For a continuous variable, probability is an area under a curve",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Continuous variable",
+      "points": [
+       "Its range is an interval of real numbers",
+       "Takes any value inside the interval",
+       "The probability of one exact value is zero"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Density function",
+      "points": [
+       "d(x) is never negative on the range",
+       "The area under the curve is 1",
+       "P(a < X < b) is the area between a and b"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Finding the constant",
+      "points": [
+       "Integrate the function over the range and set it equal to 1",
+       "Then integrate only between the required bounds"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "produces"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 30,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "افهم ليه احتمال قيمة واحدة في المتصل يساوي صفر."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "ارسم المنحنى، وشوف إن المساحة الكلية 1."
+     },
+     {
+      "minutes": 8,
+      "branch": "b3",
+      "do": "طلع الثابت من تكامل الدالة على المدى = 1."
+     },
+     {
+      "minutes": 8,
+      "branch": "b3",
+      "do": "احسب P(a<X<b) بتكامل الجزء بين الحدين."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "المساحة تحت منحنى الكثافة = 1"
+     },
+     {
+      "text": "P(a < X < b) = المساحة بين a و b"
+     }
+    ],
+    "practice": [
+     "طلع k في د(س) = k س على 2 < س < 4، وبعدها احسب P(X<3)"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Giving a positive probability to one exact value",
+      "right": "For a continuous variable that probability is zero"
+     },
+     {
+      "wrong": "Integrating over the whole range for a partial probability",
+      "right": "Integrate only between the two bounds asked"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|en|12",
+   "index": 12,
+   "title": "5 - 1 Normal distribution",
+   "pages": [
+    116,
+    129
+   ],
+   "mindMap": {
+    "center": "The normal curve is fixed by its mean and standard deviation alone",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Shape",
+      "points": [
+       "Bell curve, one peak, tails to infinity both ways",
+       "Symmetric about the mean, half the area on each side",
+       "Total area under the curve is 1"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Standard variable",
+      "points": [
+       "z = (x - mu) / sigma",
+       "Converts any normal distribution to mean 0 and deviation 1",
+       "One table then serves every normal problem"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Reading the table",
+      "points": [
+       "The table gives the area from 0 to z",
+       "P(z > k) = 0.5 minus that area",
+       "For negative k subtract from 0.5, for positive add"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Finding k from an area",
+      "points": [
+       "Work backwards from the area to z",
+       "If the area is above 0.5, subtract it from 1 and take the negative sign"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "explains"
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b3",
+      "to": "b4",
+      "relation": "compares with"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 60,
+    "steps": [
+     {
+      "minutes": 8,
+      "branch": "b1",
+      "do": "ارسم المنحنى، وحدد التماثل والمساحة على كل ناحية."
+     },
+     {
+      "minutes": 14,
+      "branch": "b2",
+      "do": "حوّل قيمتين لـ z، وتأكد إن التحويل بيحافظ على الترتيب."
+     },
+     {
+      "minutes": 16,
+      "branch": "b3",
+      "do": "حل مسألتين من الجدول: واحدة مساحة من 0 لـ z، وواحدة P(z>k)."
+     },
+     {
+      "minutes": 16,
+      "branch": "b4",
+      "do": "حل بالعكس: من مساحة معروفة طلع k، وجرّب مساحة أكبر من 0.5."
+     },
+     {
+      "minutes": 6,
+      "branch": "b2",
+      "do": "حل 6 أسئلة من البنك."
+     }
+    ],
+    "memorize": [
+     {
+      "label": "Standard score",
+      "formula": "z = (x - μ) ÷ σ"
+     },
+     {
+      "text": "المساحة الكلية 1، وكل ناحية 0.5، والجدول بيدي المساحة من 0 لـ z"
+     }
+    ],
+    "practice": [
+     "حوّل مسألة درجات لمتوسط وانحراف معروف لمساحات وقارن بالكتاب"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Using x in the table without converting to z",
+      "right": "The table works on z only"
+     },
+     {
+      "wrong": "Always adding 0.5 when z is negative",
+      "right": "For negative z subtract the area from 0.5"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|en|13",
+   "index": 13,
+   "title": "5 - 2 Some practical applications of the normal distribution",
+   "pages": [
+    130,
+    135
+   ],
+   "mindMap": {
+    "center": "Every applied normal problem follows the same three steps: convert, look up, adjust",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Steps",
+      "points": [
+       "Read mu and sigma from the problem",
+       "Convert the bound to z",
+       "Look up the area and adjust for the direction asked"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "From probability to a count",
+      "points": [
+       "Multiply the probability by the sample size",
+       "Round to a whole number, since the answer is people or families"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "From a percentage to sigma or mu",
+      "points": [
+       "The percentage is the area",
+       "The area fixes z from the table",
+       "Then solve for sigma or mu"
+      ]
+     },
+     {
+      "id": "b4",
+      "title": "Variance versus deviation",
+      "points": [
+       "If the problem gives the variance, take its square root first",
+       "z uses sigma, never the variance"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b1",
+      "to": "b2",
+      "relation": "leads to"
+     },
+     {
+      "from": "b1",
+      "to": "b3",
+      "relation": "depends on"
+     },
+     {
+      "from": "b4",
+      "to": "b1",
+      "relation": "feeds into"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 30,
+    "steps": [
+     {
+      "minutes": 8,
+      "branch": "b1",
+      "do": "حل مثال الأسطوانات بالخطوات التلاتة واكتب كل خطوة."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "طلع عدد الأسر: اضرب الاحتمال في العدد، وقرّب."
+     },
+     {
+      "minutes": 8,
+      "branch": "b3",
+      "do": "حل مسألة فيها نسبة مئوية، واطلع sigma من الجدول بالعكس."
+     },
+     {
+      "minutes": 6,
+      "branch": "b4",
+      "do": "خد الجذر لو المسألة قالت تباين، قبل أي حساب."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "الخطوات: mu و sigma، بعدها z، بعدها المساحة"
+     },
+     {
+      "text": "العدد المتوقع = الاحتمال × حجم العينة"
+     }
+    ],
+    "practice": [
+     "حل مسألة 2000 طالب وطلع عدد اللي أقل من 176 سم"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Stopping at the probability when the question asks for a count",
+      "right": "Multiply by the sample size and round"
+     },
+     {
+      "wrong": "Using the variance where sigma belongs",
+      "right": "Take the square root of the variance first"
+     }
+    ]
+   }
+  },
+  {
+   "lessonId": "g|sec-3|statistics|en|14",
+   "index": 14,
+   "title": "5 - 3 Estimation and Confidence Intervals",
+   "pages": [
+    136,
+    136
+   ],
+   "mindMap": {
+    "center": "A confidence interval is a range the population mean is expected to fall in",
+    "branches": [
+     {
+      "id": "b1",
+      "title": "Parameter and estimate",
+      "points": [
+       "A parameter is a fixed but usually unknown population value",
+       "An estimate is a statistic computed from the sample",
+       "Point estimate is one number, interval estimate is a range"
+      ]
+     },
+     {
+      "id": "b2",
+      "title": "Critical value",
+      "points": [
+       "95 percent confidence uses 1.96",
+       "99 percent uses 2.58",
+       "Read from the areas table at (1 - alpha)/2"
+      ]
+     },
+     {
+      "id": "b3",
+      "title": "Estimation error and interval",
+      "points": [
+       "Error = critical value times sigma over the square root of n",
+       "Interval = sample mean minus error to sample mean plus error",
+       "Interval length is twice the error and its centre is the sample mean"
+      ]
+     }
+    ],
+    "links": [
+     {
+      "from": "b2",
+      "to": "b3",
+      "relation": "feeds into"
+     },
+     {
+      "from": "b1",
+      "to": "b3",
+      "relation": "explains"
+     }
+    ]
+   },
+   "study": {
+    "totalMinutes": 30,
+    "steps": [
+     {
+      "minutes": 6,
+      "branch": "b1",
+      "do": "فرّق بين المعلمة والإحصاءة، وبين تقدير بنقطة وتقدير بفترة."
+     },
+     {
+      "minutes": 8,
+      "branch": "b2",
+      "do": "احفظ 1.96 لـ 95% و 2.58 لـ 99%، واعرف منين بتتطلع."
+     },
+     {
+      "minutes": 8,
+      "branch": "b3",
+      "do": "احسب الخطأ من sigma و n والقيمة الحرجة."
+     },
+     {
+      "minutes": 8,
+      "branch": "b3",
+      "do": "اطلع الفترة من المتوسط والخطأ، وفسّرها بجملة واحدة."
+     }
+    ],
+    "memorize": [
+     {
+      "text": "القيمة الحرجة 1.96 لـ 95% و 2.58 لـ 99%"
+     },
+     {
+      "label": "Estimation error",
+      "formula": "e = z × σ ÷ √n"
+     }
+    ],
+    "practice": [
+     "طلع فترة الثقة لمتوسط 76.5 وخطأ 3.5 وقارن بفترة الكتاب"
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Using sigma without dividing by the square root of n",
+      "right": "The error divides by root n, and that is what shrinks it"
+     },
+     {
+      "wrong": "Reading 95 percent as the probability that the true mean is inside this one interval",
+      "right": "The statement is about repeating samples: about 95 of 100 intervals cover it"
+     }
+    ]
+   }
+  }
+ ]
+}
