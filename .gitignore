@@ -32,3 +32,11 @@ firebase-debug.log
 
 # صور الأشكال بتتنسخ لـnext-app وقت البناء (next-app/scripts/copy-figures.mjs)
 next-app/public/questions/
+
+# أرشيف بنوك فيها إجابات — مش part من التطبيق (مفيش حاجة في الكود بتبعتها)،
+# وبقاءها متتبَّعة في الريبو العام كان بيعني إجابات المنهج متاحة للكل.
+# المحتوى بيفضل على القرص عند المطور، بس مش داخل الريبو.
+# الفحص: `npm run questions:leak-check`
+review/*.json
+src/data/questions-parked/
+src/data/pending-lessons/

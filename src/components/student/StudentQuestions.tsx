@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { GraduationCap, ListChecks, Printer, Search, Sparkles, X } from 'lucide-react';
+import { FileText, GraduationCap, ListChecks, Lock, Printer, Search, Sparkles, X } from 'lucide-react';
 import { useQuery } from '@tanstack/react-query';
 import { loadBank, loadManifest } from '../../data/questions';
 import { BANK_STALE_MS, MANIFEST_STALE_MS } from '../../lib/queryClient';
@@ -27,6 +27,7 @@ import { LessonQuiz, type QuizMode } from './LessonQuiz';
 import { PrintQuestionsSheet } from './PrintQuestionsSheet';
 import { buildQuestionSheet, type QuestionSheet } from '../../lib/printableQuestions';
 import { buildPrintSections } from '../../lib/printLessons';
+import { loadPaperMap, paperStatus, papersFor, type PaperCoverage } from '../../lib/paperRevision';
 import { ScopePracticeCard } from './ScopePracticeCard';
 import { LazyCardBoundary, LazyCardFallback } from '../LazyCardFallback';
 // كروت تقيلة في شاشة الأسئلة: chunks لوحدها بعد ما الشاشة ترسم،
@@ -203,6 +204,25 @@ export const StudentQuestions: React.FC<Props> = ({
     staleTime: MANIFEST_STALE_MS
   });
   const manifest: Manifest | null = manifestQuery.data ?? null;
+
+  // خريطة الأوراق: صف الورقة في البنك مش درس، فبيتقفل بسبب لحد ما دروسه تخلص
+  // (شوف paperRevision.ts). المرحلة اللي مش في الخريطة ما بتتأثرش بحاجة.
+  const paperMapQuery = useQuery({
+    queryKey: ['paper-map'],
+    queryFn: loadPaperMap,
+    staleTime: MANIFEST_STALE_MS
+  });
+  const paperByLesson = useMemo(() => {
+    const out = new Map<string, PaperCoverage>();
+    const map = paperMapQuery.data;
+    if (!map) return out;
+    for (const paper of papersFor(map, { stageId })) out.set(paper.paperId, paper);
+    return out;
+  }, [paperMapQuery.data, stageId]);
+  const completedLessonIds = useMemo(
+    () => new Set(planSessions.filter(session => session.isCompleted && session.lessonId).map(session => session.lessonId!)),
+    [planSessions]
+  );
 
   // الباقة الفعلية وحدودها: بيتحسبوا قبل فلتر المواد، لأن حد المواد في الباقة
   // هو اللي بيقصّ المواد اللي الطالب اختارها (مجاني مادتين، شاطر ٤، دحيح وبطل
@@ -1284,6 +1304,51 @@ export const StudentQuestions: React.FC<Props> = ({
                   ? Math.min(sourceTotal, Math.max(0, perLesson))
                   : sourceTotal;
                 const cappedHere = servedHere < sourceTotal;
+                const paper = paperByLesson.get(lesson.lessonId);
+                if (paper) {
+                  // الورقة: مقفولة بسبب لحد ما دروسها تخلص، ومفتوحة بعدها.
+                  const status = paperStatus(
+                    paper,
+                    completedLessonIds,
+                    Object.fromEntries(paper.lessonEvidence.map(item => [item.lessonId, item.title]))
+                  );
+                  if (status.state !== 'available') {
+                    return (
+                      <li key={lesson.lessonId} className="flex items-stretch bg-amber-50/40">
+                        <div className="flex-1 min-w-0 min-h-[44px] flex items-start justify-between gap-2 px-3 py-2">
+                          <span className="min-w-0">
+                            <span className="flex items-start gap-1.5 text-xs font-bold text-slate-800">
+                              <Lock aria-hidden="true" className="w-3.5 h-3.5 mt-0.5 shrink-0 text-amber-600" />
+                              <span className="break-words" {...dirProps(lesson.title)}>{lesson.title}</span>
+                            </span>
+                            <span className="block text-[11px] text-amber-900 mt-0.5 break-words">
+                              {isArabic ? status.reasonAr : status.reasonEn}
+                            </span>
+                          </span>
+                          <span className="shrink-0 rounded-full border border-amber-300/60 bg-amber-100/60 px-2 py-0.5 text-[10px] font-bold text-amber-900">
+                            {isArabic ? 'ورقة' : 'Paper'}
+                          </span>
+                        </div>
+                      </li>
+                    );
+                  }
+                  return (
+                    <li key={lesson.lessonId} className="flex items-stretch">
+                      <button
+                        onClick={() => openLesson(meta, lesson)}
+                        className="flex-1 min-w-0 min-h-[44px] flex items-center justify-between gap-2 px-3 py-2 text-start"
+                      >
+                        <span className="min-w-0 flex items-center gap-1.5">
+                          <FileText aria-hidden="true" className="w-3.5 h-3.5 shrink-0 text-brand-blue-dark" />
+                          <span className="text-xs font-semibold text-slate-800 break-words" {...dirProps(lesson.title)}>{lesson.title}</span>
+                        </span>
+                        <span className="text-[11px] text-brand-blue-dark font-bold text-end leading-tight whitespace-nowrap shrink-0">
+                          {isArabic ? 'ورقة مراجعة' : 'Revision paper'}
+                        </span>
+                      </button>
+                    </li>
+                  );
+                }
                 return (
                   <li key={lesson.lessonId} className="flex items-stretch">
                     <button

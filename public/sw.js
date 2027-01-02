@@ -8,6 +8,12 @@ const VERSION = 'ssp-__BUILD__';
 // مع تحديث التطبيق. الاسم والهيدر لازم يطابقوا src/lib/offlinePacks.ts
 const PACK_CACHE = 'ssp-question-packs-v1';
 const PACK_DOWNLOAD_HEADER = 'x-ssp-pack-download';
+// هيدر ملكية النسخة المخزّنة: فيه uid صاحب الحزمة. من غير هيدر معناها
+// النسخة الساكنة العامة (من غير إجابات) — دي مش محتاجة مالك.
+const PACK_OWNER_HEADER = 'x-ssp-pack-owner';
+// المفتاح اللي بنحفظ فيه مالك النسخة جوه كاش الحزمة (عشان الـworker لما
+// يرجع من جديد (اتقفل من المتصفح) يعرف مين صاحب النسخة المخزّنة).
+const PACK_OWNER_KEY = '/__ssp_pack_owner__';
 const SHELL = ['/', '/manifest.webmanifest', '/brand/mobile-icon.png', '/brand/app-icon.png', '/brand/favicon.svg'];
 // ملفات البناء نفسها (JS/CSS/الخط) — postbuild بيحقنها هنا من index.html،
 // عشان أول زيارة وبعدها قطع نت ما يسيبش الطالب قدام شاشة بداية واقفة.
@@ -29,7 +35,80 @@ self.addEventListener('install', event => {
 // النسخة الجديدة بتاخد مكان القديمة فوراً لما التطبيق يقول للطالب «فيه نسخة جديدة»
 self.addEventListener('message', event => {
   if (event.data && event.data.type === 'SKIP_WAITING') self.skipWaiting();
+  // مالك النسخة الحالي (uid صاحب الجلسة). من غير رسايل دي الـworker
+  // بيرجّعش أي نسخة فيها إجابات — قفل افتراضي (fail-closed).
+  if (event.data && event.data.type === 'SET_PACK_OWNER') {
+    const owner = typeof event.data.owner === 'string' ? event.data.owner : '';
+    setCurrentOwner(owner);
+  }
 });
+
+/* ------------------------------------------------------------------ */
+/*  ملكية حزمة الأوفلاين (الإجابات المخزّنة على الجهاز)                 */
+/* ------------------------------------------------------------------ */
+
+let currentOwner = '';
+
+/** UID بتاع Firebase: حروف وأرقام وشرطات بس */
+const normalizeOwner = value => {
+  const text = typeof value === 'string' ? value.trim() : '';
+  return /^[A-Za-z0-9_-]{1,128}$/.test(text) ? text : '';
+};
+
+/** يحفظ المالك في الذاكرة وفي كاش الحزمة (عشان يفضل بعد إعادة تشغيل الـworker) */
+const setCurrentOwner = owner => {
+  currentOwner = normalizeOwner(owner);
+  caches
+    .open(PACK_CACHE)
+    .then(cache => cache.put(PACK_OWNER_KEY, new Response(currentOwner, { headers: { 'content-type': 'text/plain' } })))
+    .catch(() => undefined);
+  // النسخة اللي ملكها حد تاني ما تفضلش على الجهاز
+  purgeForeignPacks();
+};
+
+/** يقرأ المالك المحفوظ (لما الـworker يرجع من جديد) */
+const restoreOwner = async () => {
+  if (currentOwner) return currentOwner;
+  try {
+    const cache = await caches.open(PACK_CACHE);
+    const res = await cache.match(PACK_OWNER_KEY);
+    if (res) currentOwner = normalizeOwner(await res.text());
+  } catch {
+    /* كاش مش متاح — نفضل بمالك فاضي (قفل افتراضي) */
+  }
+  return currentOwner;
+};
+
+/**
+ * النسخة المخزّنة دي ملكها الجلسة الحالية؟
+ * - من غير هيدر ⇒ النسخة الساكنة العامة (من غير إجابات) ⇒ أي حد ياخدها.
+ * - مع هيدر ⇒ لازم يطابق المالك الحالي بالظبط.
+ */
+const belongsToCurrentOwner = res => {
+  if (!res) return false;
+  const owner = normalizeOwner(res.headers.get(PACK_OWNER_HEADER));
+  if (!owner) return true;
+  return !!currentOwner && owner === currentOwner;
+};
+
+/** يمسح النسخ المخزّنة اللي ملكها حد تاني (تلميح: الباقة اللي بتتنزّل تنتمي لصاحبها) */
+const purgeForeignPacks = async () => {
+  try {
+    const cache = await caches.open(PACK_CACHE);
+    const requests = await cache.keys();
+    for (const request of requests) {
+      if (request.url.endsWith(PACK_OWNER_KEY)) continue;
+      const res = await cache.match(request);
+      if (!res) continue;
+      const owner = normalizeOwner(res.headers.get(PACK_OWNER_HEADER));
+      if (owner && owner !== currentOwner) {
+        await cache.delete(request);
+      }
+    }
+  } catch {
+    /* تنظيف best-effort */
+  }
+};
 
 self.addEventListener('activate', event => {
   event.waitUntil(
@@ -63,6 +142,27 @@ self.addEventListener('fetch', event => {
           return res;
         })
         .catch(() => caches.match('/'))
+    );
+    return;
+  }
+
+  // بنك الأسئلة: لو النسخة المخزّنة فيها إجابات (حزمة الأوفلاين) لازم
+  // تكون ملك الجلسة الحالية — غير كده بنجيبها من الشبكة بدل ما نرجّع
+  // إجابات حد تاني من على نفس الجهاز.
+  if (url.pathname.startsWith('/data/questions/')) {
+    event.respondWith(
+      restoreOwner()
+        .then(() => caches.match(req))
+        .then(hit => {
+          if (hit && belongsToCurrentOwner(hit)) return hit;
+          return fetch(req).then(res => {
+            if (res.ok && res.type === 'basic') {
+              const copy = res.clone();
+              caches.open(VERSION).then(c => c.put(req, copy));
+            }
+            return res;
+          });
+        })
     );
     return;
   }

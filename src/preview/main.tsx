@@ -9,6 +9,8 @@ import { createRoot } from 'react-dom/client';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import '../index.css';
 import { StudentQuestions } from '../components/student/StudentQuestions';
+import { PlanScreen } from '../components/student/PlanScreen';
+import { buildCurriculumPlan } from '../lib/curriculumPlanner';
 import { buildPathCurriculum } from '../data/pathCurriculum';
 import type { AcademicPath, Student } from '../types';
 
@@ -52,6 +54,29 @@ const student = {
 const client = new QueryClient({ defaultOptions: { queries: { retry: false } } });
 
 const step = new URLSearchParams(location.search).get('step') || 'collapsed';
+const view = new URLSearchParams(location.search).get('view') || 'questions';
+const state = new URLSearchParams(location.search).get('state') || 'before';
+
+// نفس طالب التجربة في الخطة: ٣ ساعات في اليوم، امتحان ٢٠٢٧-٠٥-٢٠
+const basePlan = buildCurriculumPlan({
+  curriculum: curriculum!,
+  examDate: '2027-05-20',
+  dailyHours: 3,
+  daysOff: [5],
+  revisionRounds: 1,
+  startDate: '2026-12-06'
+});
+
+/** «بعد»: الطالب خلّص درس النحو الأول وفصل الفيزياء الأول، فالأوراق بتاعتهم بتفتح */
+const DONE_AFTER = ['sec-3|arabic|sec-3-arabic-m5|1', 'sec-3|physics|sec-3-physics-m1|1'];
+const plan = {
+  ...basePlan,
+  sessions: basePlan.sessions.map(session =>
+    state === 'after' && session.lessonId && DONE_AFTER.includes(session.lessonId)
+      ? { ...session, isCompleted: true, completedAt: session.date }
+      : session
+  )
+};
 
 const clickByText = (needle: string): void => {
   const button = [...document.querySelectorAll('button')].find(node => (node.textContent || '').includes(needle));
@@ -65,6 +90,17 @@ const clickExact = (label: string): void => {
 };
 
 const Preview: React.FC = () => {
+  // للقطات: بنزحلق جدول الخطة لجوه عشان صفوف الأوراق تبان في الصورة
+  React.useEffect(() => {
+    const px = Number(new URLSearchParams(location.search).get('scroll') || '0');
+    if (!px) return;
+    const timer = window.setTimeout(() => {
+      const box = document.querySelector('.overflow-y-auto') as HTMLElement | null;
+      if (box) box.scrollTop = px;
+      window.scrollTo(0, px);
+    }, 2500);
+    return () => window.clearTimeout(timer);
+  }, []);
   React.useEffect(() => {
     if (step === 'collapsed') return;
     const timers: number[] = [];
@@ -110,10 +146,33 @@ const Preview: React.FC = () => {
     }
     return () => timers.forEach(id => window.clearTimeout(id));
   }, []);
+  if (view === 'plan') {
+    const full = new URLSearchParams(location.search).get('schedule') === 'full';
+    return (
+      <div className="mx-auto max-w-lg p-3">
+        {full && (
+          <style>{'.overflow-y-auto{max-height:none!important;overflow:visible!important}'}</style>
+        )}
+        <div className="mb-2 rounded-xl border border-dashed border-slate-300 bg-white px-3 py-2 text-[11px] text-slate-600">
+          معاينة تطوير: الخطة · {state === 'after' ? 'بعد إتمام دروس' : 'قبل أي إتمام'}
+        </div>
+        <PlanScreen
+          plan={plan}
+          isArabic
+          progress={0}
+          today={new Date().toISOString().slice(0, 10)}
+          estimatedSubjects={0}
+          onDelete={() => undefined}
+          onToggleSession={() => undefined}
+          onRebuild={() => undefined}
+        />
+      </div>
+    );
+  }
   return (
   <div className="mx-auto max-w-lg p-3">
     <div className="mb-2 rounded-xl border border-dashed border-slate-300 bg-white px-3 py-2 text-[11px] text-slate-600">
-      معاينة تطوير: {caseName} · {config.plan} · {config.subjects.join(' + ')}
+      معاينة تطوير: {caseName} · {config.plan} · {config.subjects.join(' + ')} · {state === 'after' ? 'بعد إتمام دروس' : 'قبل'}
     </div>
     <StudentQuestions
       isArabic
@@ -123,7 +182,7 @@ const Preview: React.FC = () => {
       subjectIds={config.subjects}
       student={student}
       curriculum={curriculum}
-      planSessions={[]}
+      planSessions={plan.sessions}
       today={new Date().toISOString().slice(0, 10)}
       onQuizResults={() => undefined}
       onQuizResult={() => undefined}

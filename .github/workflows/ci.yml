@@ -28,6 +28,9 @@ jobs:
       # الفحص ده بيفشل لو أي نسخة فيها إجابة (أو رجعت أقدم من المصدر).
       - name: Verify the static banks carry no answers
         run: npx tsx scripts/build-question-index.ts --check
+      # الريبو عام: أي ملف متتبَّع فيه إجابات = تسريب مباشر للمنهج.
+      - name: Verify no tracked file outside the corpus carries answers
+        run: npm run questions:leak-check
       # الأنواع بقت نضيفة — نمنع الدمج على أي خطأ type جديد.
       - name: Type check
         run: npx tsc --noEmit

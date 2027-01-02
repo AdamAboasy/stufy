@@ -4,6 +4,7 @@ import {
   MANIFEST_URL,
   PACK_CACHE_NAME,
   PACK_DOWNLOAD_HEADER,
+  PACK_OWNER_HEADER,
   addDaysIso,
   buildOfflinePack,
   capBankQuestions,
@@ -332,11 +333,17 @@ class FakeCacheStorage implements PackCacheStorageLike {
   }
 }
 
-const response = (body: unknown, ok = true, status = 200): PackResponseLike => ({
+const response = (
+  body: unknown,
+  ok = true,
+  status = 200,
+  headers?: Record<string, string>
+): PackResponseLike => ({
   ok,
   status,
-  clone: () => response(body, ok, status),
-  json: async () => body
+  clone: () => response(body, ok, status, headers),
+  json: async () => body,
+  headers: headers ? { get: (name: string) => headers[name] ?? headers[name.toLowerCase()] ?? null } : undefined
 });
 
 const twoBookPack = () =>
@@ -402,6 +409,7 @@ test('الحزمة بتخزّن البنك بالإجابات اللي جت من
   const result = await downloadOfflinePack(twoBookPack(), {
     fetchFn,
     cacheStorage: storage,
+    ownerUid: 'uid-student',
     fetchAnswers: async bookKey => ({ q1: { answer: `إجابة ${bookKey}` } })
   });
   assert.equal(result.banksStored, 2);
@@ -410,6 +418,8 @@ test('الحزمة بتخزّن البنك بالإجابات اللي جت من
   assert.ok(stored, 'البنك مفروض يكون متخزّن في كاش الحزمة');
   const bank = (await stored.json()) as { questions: { id: string; answer?: string }[] };
   assert.equal(bank.questions[0].answer, 'إجابة g|sec-1|arabic|ar');
+  // النسخة بتتحمل مالكها: السيرفر مش بيرجّعها لحد تاني على نفس الجهاز
+  assert.equal(stored.headers?.get(PACK_OWNER_HEADER) ?? null, 'uid-student');
 });
 
 test('بنك من غير إجابات (=السيرفر رافض) مش بيتخزّن: مذاكرة أوفلاين من غير إجابة مفيش', async () => {
@@ -421,6 +431,7 @@ test('بنك من غير إجابات (=السيرفر رافض) مش بيتخز
   const result = await downloadOfflinePack(twoBookPack(), {
     fetchFn,
     cacheStorage: storage,
+    ownerUid: 'uid-student',
     fetchAnswers: async () => {
       throw new Error('sign-in-required');
     }
@@ -431,6 +442,32 @@ test('بنك من غير إجابات (=السيرفر رافض) مش بيتخز
   assert.match(result.failed[0].reason, /sign-in-required/);
   const packCache = storage.caches.get(PACK_CACHE_NAME) as FakeCache;
   assert.equal(packCache.store.has('/data/questions/g_sec-1_arabic_ar.json'), false);
+});
+
+test('من غير مالك النسخة: البنك بيتخزّن من غير إجابات (قفل افتراضي)', async () => {
+  const storage = new FakeCacheStorage();
+  const fetchFn: PackFetch = async url => {
+    if (url === MANIFEST_URL) return response({ version: 1, banks: [] });
+    return response({ questions: [{ id: 'q1', lessonId: 'g|sec-1|arabic|ar|1' }] });
+  };
+  let asked = 0;
+  const result = await downloadOfflinePack(twoBookPack(), {
+    fetchFn,
+    cacheStorage: storage,
+    fetchAnswers: async () => {
+      asked += 1;
+      return { q1: { answer: 'إجابة' } };
+    }
+  });
+  // من مالك معروف: السيرفر ماتبعثش إلى السرير بالعنوان
+  assert.equal(asked, 0, 'من مالك منُستغل عن السرير');
+  assert.equal(result.banksStored, 2);
+  const packCache = storage.caches.get(PACK_CACHE_NAME) as FakeCache;
+  const stored = packCache.store.get('/data/questions/g_sec-1_arabic_ar.json');
+  assert.ok(stored);
+  const bank = (await stored.json()) as { questions: { id: string; answer?: string }[] };
+  assert.equal(bank.questions[0].answer, undefined, 'النسخة مافيها إجابة');
+  assert.equal(stored.headers?.get(PACK_OWNER_HEADER) ?? null, null, 'مفيش مالك يعنى النسخة');
 });
 
 test('a failed file is reported per file and the rest still downloads', async () => {
