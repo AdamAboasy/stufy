@@ -30,6 +30,7 @@ import {
 import { bankSubjectsFor, partsOf } from './studentBanks.ts';
 import { isAutoMarkable, isOpenQuestion, isPrintedQuestion, type GeneratedQuestion, type QuestionBank } from './questions.ts';
 import { bankHasAnswers, mergeBankAnswers, type BankAnswers } from './protectedQuestions.ts';
+import { normalizePackOwner } from './packOwner.ts';
 import { fetchBankAnswers } from './questionAnswers.ts';
 import { weakLessons } from './lessonWeakness.ts';
 import type { MistakeEntry, QuizResult, StudySession } from '../types/index.ts';
@@ -39,6 +40,15 @@ import { capBankQuestions } from './questionPool.ts';
 export const PACK_CACHE_NAME = 'ssp-question-packs-v1';
 /** هيدر التنزيل اللي بيخلي الـservice worker يسيب الطلب يروح للشبكة */
 export const PACK_DOWNLOAD_HEADER = 'x-ssp-pack-download';
+/**
+ * هيدر ملكية النسخة المخزّنة (uid صاحب الحزمة).
+ *
+ * النسخة المخزّنة فيها **إجابات**، والكاش مشترك بين كل الحسابات على
+ * نفس المتصفح. من غير الهيدر ده، أي حد يدخل على الجهاز بعد صاحب
+ * الحزمة بياخد إجاباته — من غير تحقق من الهوية ولا من حدود الباقة.
+ * الـservice worker (public/sw.js) بيرفض يرجّع أي نسخة ملكها حد تاني.
+ */
+export const PACK_OWNER_HEADER = 'x-ssp-pack-owner';
 /** مكان البنوك الساكنة. لازم يطابق `BASE` في src/data/questions/index.ts */
 export const BANK_BASE_URL = '/data/questions/';
 export const MANIFEST_URL = `${BANK_BASE_URL}manifest.json`;
@@ -361,6 +371,11 @@ export interface PackResponseLike {
   status: number;
   clone: () => PackResponseLike;
   json: () => Promise<unknown>;
+  /**
+   * هيدرات الرد (اختياري). النسخة المخزّنة بتحمل هيدر ملكيتها
+   * (`PACK_OWNER_HEADER`) عشان الـservice worker ما يرجّعهاش لحد تاني.
+   */
+  headers?: { get(name: string): string | null };
 }
 
 export type PackFetch = (
@@ -426,15 +441,23 @@ export const downloadOfflinePack = async (
     maxImages?: number;
     /**
      * جلب إجابات البنك من السيرفر. الإجابة مش في الملف الساكن (بتترجع من
-     * `/api/question-answers` بعد تحقق الهوية والاستحقاق)، فلازم تتخزّن مع
+     * `/api/question-answers` بعد تحقق الهوية والاستحقاق)، فلاسم تتخزّن مع
      * البنك عشان المذاكرة أوفلاين تشتغل. بيتحقن في الاختبارات.
      */
     fetchAnswers?: (bookKey: string) => Promise<BankAnswers>;
+    /**
+     * uid صاحب الحزمة (الحساب اللي نزلها). النسخة المخزّنة بتتحمله في
+     * هيدر `x-ssp-pack-owner` عشان حد تاني على نفس الجهاز ما ياخدش
+     * إجاباته. من غير uid ⇒ النسخة بتتخزّن **من غير إجابات** (قفل افتراضي).
+     */
+    ownerUid?: string | null;
   } = {}
 ): Promise<PackDownloadResult> => {
   const fetchFn = deps.fetchFn ?? defaultFetch;
   const cacheStorage = deps.cacheStorage === undefined ? defaultCaches() : deps.cacheStorage;
   const fetchAnswers = deps.fetchAnswers ?? fetchBankAnswers;
+  // مالك النسخة: uid صاحب الحساب اللي نزل الحزمة (فاضي = قفل افتراضي).
+  const owner = normalizePackOwner(deps.ownerUid);
   const result: PackDownloadResult = {
     storedUrls: [],
     failed: [],
@@ -512,7 +535,15 @@ export const downloadOfflinePack = async (
       });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const raw = (await response.json()) as QuestionBank;
-      bank = bankHasAnswers(raw) ? raw : mergeBankAnswers(raw, await fetchAnswers(file.bookKey));
+      // من غير مالك معروف النسخة ما بتتخزّنش بإجابات: قفل افتراضي، لأن
+      // الإجابات المخزّنة بتتخدم لكل من يفتح نفس المتصفح.
+      const canStoreAnswers = !!owner;
+      bank =
+        canStoreAnswers && bankHasAnswers(raw)
+          ? raw
+          : canStoreAnswers
+            ? mergeBankAnswers(raw, await fetchAnswers(file.bookKey))
+            : raw;
     } catch (err) {
       if (deps.signal?.aborted || (err instanceof Error && err.name === 'AbortError')) {
         result.cancelled = true;
@@ -534,7 +565,13 @@ export const downloadOfflinePack = async (
       const capped = capBankQuestions(bank, pack.perLessonCap);
       await cache.put(
         file.url,
-        new Response(JSON.stringify(capped), { headers: { 'Content-Type': 'application/json' } })
+        new Response(JSON.stringify(capped), {
+          headers: {
+            'Content-Type': 'application/json',
+            // ملكية النسخة: الـservice worker مش بيرجّعها لحد تاني.
+            ...(owner ? { [PACK_OWNER_HEADER]: owner } : {})
+          }
+        })
       );
       // نسخة الحزمة هي اللي تتقدم: أي نسخة أقدم في كاش تاني بتتشال
       for (const name of await cacheStorage.keys()) {
