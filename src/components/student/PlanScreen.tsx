@@ -1,6 +1,9 @@
 import React from 'react';
+import { useQuery } from '@tanstack/react-query';
 import type { GeneratedPlan, StudySession } from '../../types';
-import { Calendar, CheckCircle, RefreshCw, Trash2 } from 'lucide-react';
+import { Calendar, CheckCircle, FileText, RefreshCw, Trash2 } from 'lucide-react';
+import { MANIFEST_STALE_MS } from '../../lib/queryClient';
+import { attachPapersToPlan, loadPaperMap, papersFor } from '../../lib/paperRevision';
 import { kindStyles } from '../../lib/sessionKind';
 import { formatDateAr } from '../../lib/planEngine';
 import { LazyCardBoundary, LazyCardFallback } from '../LazyCardFallback';
@@ -31,8 +34,31 @@ interface PlanScreenProps {
 
 /** جدول المذاكرة كامل: قائمة يوم بيوم على الموبايل، مش جدول بيتسحب أفقي */
 export const PlanScreen: React.FC<PlanScreenProps> = ({ plan, isArabic, progress, today, studentName, stageLabel, daysOff, estimatedSubjects, onDelete, onToggleSession, onRebuild }) => {
-  const days = plan
-    ? Array.from(new Set(plan.sessions.map(s => s.date))).sort()
+  // الأوراق بتتحط في الجدول بعد دروسها كبند مراجعة. الخطة نفسها مش بتتعدل في
+  // مكانها: اللي بيتعرض هو الخطة + بنود الأوراق اللي استحقت (paperRevision.ts).
+  const paperMapQuery = useQuery({ queryKey: ['paper-map'], queryFn: loadPaperMap, staleTime: MANIFEST_STALE_MS });
+  const papers = React.useMemo(() => {
+    const map = paperMapQuery.data;
+    if (!map || !plan) return [];
+    // الخطة القديمة ممكن مايكونش فيها `stageId`؛ هوية الدرس في الجلسة بتبدأ
+    // بالمرحلة، فبناخدها من هناك بدل ما الأوراق تختفي بصمت.
+    const stageId = plan.stageId ?? plan.sessions.find(session => session.lessonId)?.lessonId?.split('|')[0];
+    if (!stageId) return [];
+    const subjects = new Set(plan.sessions.map(session => session.subjectId).filter(Boolean) as string[]);
+    return papersFor(map, { stageId }).filter(paper => subjects.size === 0 || subjects.has(paper.subject));
+  }, [paperMapQuery.data, plan]);
+
+  const schedule = React.useMemo(() => {
+    if (!plan) return null;
+    const completed = plan.sessions.filter(session => session.isCompleted && session.lessonId).map(session => session.lessonId!);
+    const subjectNames = Object.fromEntries(
+      plan.sessions.filter(session => session.subjectId).map(session => [session.subjectId!, session.subjectNameAr ?? ''])
+    );
+    return attachPapersToPlan(plan, papers, completed, { subjectNames }).plan;
+  }, [plan, papers]);
+
+  const days = schedule
+    ? Array.from(new Set(schedule.sessions.map(s => s.date))).sort()
     : [];
   return (
           <div className="space-y-4">
@@ -184,7 +210,7 @@ export const PlanScreen: React.FC<PlanScreenProps> = ({ plan, isArabic, progress
 
                   <div className="max-h-[26rem] overflow-y-auto pe-1 space-y-3">
                     {days.map(date => {
-                      const daySessions = plan.sessions.filter(s => s.date === date);
+                      const daySessions = (schedule ?? plan).sessions.filter(s => s.date === date);
                       const done = daySessions.filter(s => s.isCompleted).length;
                       const minutes = daySessions.reduce((sum, s) => sum + s.durationMinutes, 0);
                       return (
@@ -198,6 +224,38 @@ export const PlanScreen: React.FC<PlanScreenProps> = ({ plan, isArabic, progress
                           <ul className="space-y-1.5">
                             {daySessions.map(session => {
                               const st = kindStyles(session.kind);
+                              if (session.paper) {
+                                // ورقة مراجعة: بند مستقل، بيتفتح من «أسئلتي» بعد
+                                // دروسه، ومش بيتعلّم خلص من هنا لأنه مش جلسة خطة.
+                                return (
+                                  <li key={session.id}>
+                                    <div className="w-full min-h-[44px] p-2.5 rounded-xl border border-brand-blue/40 bg-white text-start flex items-center gap-2.5">
+                                      <FileText aria-hidden="true" className="w-4 h-4 shrink-0 text-brand-blue-dark" />
+                                      <span className="min-w-0 flex-1">
+                                        <span className="block text-[11px] font-semibold leading-snug text-slate-800">
+                                          {isArabic ? session.titleAr : session.title}
+                                        </span>
+                                        <span className="flex flex-wrap items-center gap-1.5 text-[10px] text-slate-500 mt-0.5">
+                                          <span className="px-1 rounded bg-brand-blue/15 text-brand-blue-dark font-bold">
+                                            {isArabic ? 'ورقة مراجعة' : 'Revision paper'}
+                                          </span>
+                                          <span>· {session.durationMinutes} {isArabic ? 'دقيقة' : 'min'}</span>
+                                          <span>
+                                            ·{' '}
+                                            {(() => {
+                                              const count = session.paper.covers.length;
+                                              if (!isArabic) return `after ${count} ${count === 1 ? 'lesson' : 'lessons'}`;
+                                              if (count === 1) return 'بعد درس واحد';
+                                              if (count === 2) return 'بعد درسين';
+                                              return `بعد ${count} دروس`;
+                                            })()}
+                                          </span>
+                                        </span>
+                                      </span>
+                                    </div>
+                                  </li>
+                                );
+                              }
                               return (
                                 <li key={session.id}>
                                   <button
