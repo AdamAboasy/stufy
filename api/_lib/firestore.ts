@@ -175,8 +175,12 @@ export const runQueryFirestore = async (
 };
 
 /**
- * إنشاء وثيقة **بس لو مش موجودة** (`currentDocument.exists=false`).
- * ذرّي: لو وثيقة موجودة السيرفر بيرجّع 409 — مفيش سباق بين نسختين.
+ * إنشاء وثيقة **بس لو مش موجودة** — عبر `createDocument` بالمعرّف اللي بنختاره
+ * (`?documentId=`). ذرّي: Firestore بيرجّع `ALREADY_EXISTS` (409) لو الوثيقة
+ * موجودة، فمفيش سباق بين نسختين ومفيش كتابة بتدوس على اللي قبلها.
+ *
+ * ملاحظة: الشرط `currentDocument.exists=false` مبيتحملش على `createDocument`
+ * (ده شرط `patch` بس)، فالحصرية بتيجي من 409 نفسه.
  * `null` = مقدرناش نوصل Firestore (الحد مش متاح).
  */
 export const createFirestoreDocument = async (
@@ -190,7 +194,7 @@ export const createFirestoreDocument = async (
   const token = await accessToken(loadServiceAccount());
   const url =
     `https://firestore.googleapis.com/v1/projects/${project}/databases/(default)/documents/` +
-    `${collection}/${encodeURIComponent(id)}?key=${key}`;
+    `${collection}?documentId=${encodeURIComponent(id)}&key=${key}`;
   const res = await fetch(url, {
     method: 'POST',
     headers: { Authorization: `Bearer ${token}`, 'content-type': 'application/json' },
