@@ -64,7 +64,7 @@ async function handler(req: ApiRequest, res: ApiResponse): Promise<unknown> {
   const cap = access.maxQuestionsPerLesson ?? Infinity;
   let served = answers;
   if (Number.isFinite(cap)) {
-    const pool = await loadLessonPool(bookKey, cap, deployBaseUrls(req.headers));
+    const pool = await loadLessonPool(bookKey, cap, deployBaseUrls());
     // مقدرناش نقرا البنك الساكن: بنرفض بدل ما نرجّع مفتاح الإجابات كله.
     // (الملف بيتخدم من نفس النشر، فالحالة دي نادرة ومؤقتة.)
     if (!pool) return res.status(503).json({ ok: false, error: 'answers-unavailable' });

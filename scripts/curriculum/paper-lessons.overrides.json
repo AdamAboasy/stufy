@@ -1,0 +1,7 @@
+{
+ "note": "Hand decisions for the paper-lesson mapping. `include`/`exclude` take a paper row id (`<bankKey>|<rowSlug>`); `forceCovers` pins a row's lesson ids; `bookOverrides` points a paper bank at a different ministry book. The generator applies these; the generated file is never edited by hand.",
+ "include": [],
+ "exclude": [],
+ "forceCovers": {},
+ "bookOverrides": {}
+}

@@ -1,5 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { CheckCircle2, Download, RefreshCw, Trash2, WifiOff } from 'lucide-react';
+import { onAuthStateChanged } from 'firebase/auth';
+import { auth } from '../../lib/firebase';
 import type { BankMeta, HiddenByLesson } from '../../lib/questionIndex';
 import {
   MANIFEST_URL,
@@ -82,6 +84,19 @@ export const OfflinePackCard: React.FC<Props> = ({
   const packUrlsKey = packUrls.join('|');
   const supported = packCacheSupported();
 
+  /**
+   * مالك النسخة = uid بتاع Firebase Auth (مش معرّف ملف الطالب).
+   * ليش؟ لأن هوية الحساب عند السيرفر هي الـID token (_uid)، والـservice worker
+   * بيقارن الهيدر بيه. لو استعملنا معرّف ملف الطالب، فالطلاب القدامى
+   * (ملفهم اتعمل قبل نظام الحسابات) هيبقى عندهم معرّف مختلف عن الـuid،
+   * فالنسخة المخزّنة بتتعتبر «ملكها حد تاني» وبتتشال. من غير uid ⇒ قفل افتراضي.
+   */
+  const [ownerUid, setOwnerUid] = useState<string | null>(null);
+  useEffect(() => {
+    const unsubscribe = onAuthStateChanged(auth, user => setOwnerUid(user?.uid ?? null));
+    return () => unsubscribe();
+  }, []);
+
   const [online, setOnline] = useState(() => typeof navigator === 'undefined' || navigator.onLine);
   const [cached, setCached] = useState<Set<string> | null>(null);
   const [record, setRecord] = useState<PackRecord | null>(null);
@@ -136,7 +151,9 @@ export const OfflinePackCard: React.FC<Props> = ({
     try {
       const result = await downloadOfflinePack(pack, {
         signal: controller.signal,
-        onProgress: setProgress
+        onProgress: setProgress,
+        // ملكية النسخة: من غيرها النسخة بتتخزّن من غير إجابات (قفل افتراضي)
+        ownerUid
       });
       if (!result.cancelled && result.storedUrls.length > 0) {
         const urls = [...new Set([...(record?.urls ?? []), ...result.storedUrls])];

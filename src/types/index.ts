@@ -180,6 +180,26 @@ export interface StudySession {
   sourceUrl?: string;
   /** خلّصها فين فعلاً — بيتسجل وقت التعليم «خلصت» وبيتشال لو الإتمام اتلغى */
   doneAtSource?: SessionDoneSource;
+  /**
+   * لو الجلسة دي ورقة امتحان/مراجعة مش درس: مين الورقة وإيه الدروس اللي
+   * بتغطيها. الورقة بتتحط بعد دروسها كبند مراجعة (شوف `paperRevision.ts`)،
+   * و`lessonId` بيفضل فاضي لأنها بتغطي أكتر من درس.
+   */
+  paper?: PaperSessionRef;
+}
+
+/** مرجع الورقة على جلسة المراجعة بتاعتها */
+export interface PaperSessionRef {
+  /** مفتاح بنك الورقة (`g|sec-3|arabic|ext-kyan-nahw`) */
+  bankKey: string;
+  /** هوية صف الورقة في بنكها (`<bankKey>|<slug>`) */
+  paperId: string;
+  rowSlug: string;
+  title: string;
+  /** هويات دروس المنهج اللي الورقة بتغطيها */
+  covers: string[];
+  /** أصل التغطية: محتوى الأسئلة، أو وحدة/باب من فهرس الكتاب */
+  basis: 'content' | 'unit' | 'chapter' | 'override' | 'none';
 }
 
 export interface BookChapterMap {
